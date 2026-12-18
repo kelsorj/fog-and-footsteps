@@ -6,19 +6,21 @@
 
 ## Photo comparisons
 
-As of December 18, 2026, Codex has compared **530 of 176,347 buildings (0.30%)** across 685 pairs of street photos and game renders, including two views of Unity Plaza. Of the 530 buildings, 321 showed a difference, 183 were only partly assessable and 26 had no usable view. Each building counts once, with a visible difference taking precedence over a partial view, then a blocked or misaligned view. These are observations before corrections. **No building has passed all five checks.** These targeted comparisons do not estimate the citywide error rate.
+As of December 18, 2026, Codex has compared **562 of 176,347 buildings (0.32%)** across 728 pairs of street photos and game renders, including two views of Unity Plaza. Of the 562 buildings, 338 showed a difference, 205 were only partly assessable and 19 had no usable view. Each building counts once, with a visible difference taking precedence over a partial view, then a blocked or misaligned view. These are observations before corrections. **No building has passed all five checks.** These targeted comparisons do not estimate the citywide error rate.
 
-The [comparison notes](visual-audit.json) preserve the first 298 pairs across 285 buildings and the plaza. The next 182 pairs include another look at Ocean Avenue, a fire station survey and one flagged site in each of 41 neighborhoods plus one outside the neighborhood boundaries. A further 205 pairs cover every assigned footprint on five street segments. The 126 follow-up renders across 104 buildings are counted separately. These include 27 rechecks of [26 revised fire station fronts](../public/audit/fire-stations.json). [Station 35](http://127.0.0.1:5175/survey.html#12550202/0002522) uses a separate footprint for the historic fireboat house.
+The [comparison notes](visual-audit.json) preserve the first 298 pairs across 285 buildings and the plaza. The next 182 pairs include another look at Ocean Avenue, a fire station survey and one flagged site in each of 41 neighborhoods plus one outside the neighborhood boundaries. Another 248 pairs cover every assigned footprint on seven street segments. They include 11 alternate views on Dewey that partially resolved seven previously obstructed comparisons. The 126 follow-up renders across 104 buildings are counted separately. These include 27 rechecks of [26 revised fire station fronts](../public/audit/fire-stations.json). [Station 35](http://127.0.0.1:5175/survey.html#12550202/0002522) uses a separate footprint for the historic fireboat house.
 
 | Street segment | Buildings compared | Follow-up work |
 | --- | ---: | --- |
+| [Clearfield Drive north of Ocean](http://127.0.0.1:5175/survey.html#4145000/0063853) | 16 of 16 | Several photo walls show only half of a double garage. |
 | [Clearfield Drive at Ocean](http://127.0.0.1:5175/survey.html#4146000/0064473) | 26 of 26 | Revised garage doors, curb cuts, roof shapes, trim and corner returns. Three incorrect photo placements were removed. |
+| [Clearfield Drive farther south](http://127.0.0.1:5175/survey.html#4147000/0017081) | 16 of 16 | The bend has split-height corner houses, missing hedges and misplaced window rows. |
 | [Panorama Drive](http://127.0.0.1:5175/survey.html#10245000/0111735) | 22 of 22 | Revised 21 homes on sloping ground. Scaffolding obscures the ground floor of 0118800. |
 | [28th Avenue](http://127.0.0.1:5175/survey.html#1588000/0042133) | 43 of 43 | Several gables, projecting bays, garage doors and exterior stairs still differ. |
 | [25th Avenue](http://127.0.0.1:5175/survey.html#1379000/0007692) | 37 of 37 | Restored openings below two photo crops that hid parked vehicles. The shape below each crop is estimated. |
 | [Dewey Boulevard](http://127.0.0.1:5175/survey.html#4734000/0030773) | 32 of 32 | Trees, traffic and oblique views leave several houses unresolved. |
 
-The 65 rechecks for these five segments include alternate views and an unchanged scaffolded house beside revised neighbors. Roof profiles, side walls, openings, planting and street access still need review.
+The 65 rechecks for these seven segments include alternate views and an unchanged scaffolded house beside revised neighbors. Roof profiles, side walls, openings, planting and street access still need review.
 
 On Ocean Avenue, 279 of 284 primary footprints have a comparison. Four lack a street reference (0158748, 0166581, 0166748 and 0168477). The lead for 0168858 did not yield an aligned view. The first pass also covered four nearby buildings assigned to other streets and two waterfront buildings, including [Pier 23](http://127.0.0.1:5175/survey.html#12556202/0000010).
 
