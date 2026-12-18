@@ -7,7 +7,6 @@ export type BaySpan = {
   north: Point[]
   south: Point[]
   ramps: Point[][]
-  rincon: Point[]
   eastApproach: Point[][]
   oakland: Point[]
   terminals: Point[][]
@@ -57,7 +56,7 @@ function deck(
         c = at(start + (w.len * (i + 1)) / count)
       const band = (l: number, r: number, y: number, col: number) =>
         b.quad('flat', col, a(l, y), a(r, y), c(r, y), c(l, y))
-      band(-half, half, 0, half > 12 ? 0x696866 : 0x828585)
+      band(-half, half, 0, half < 10 ? 0x828585 : half > 12 ? 0x696866 : 0x54575b)
       band(half, -half, -depth, color)
       for (const s of [-1, 1]) {
         const x = s * half
@@ -74,7 +73,8 @@ function deck(
       }
       if (half >= 10) {
         for (const s of [-1, 1]) band(s * (half - 1.2) - 0.11, s * (half - 1.2) + 0.11, 0.04, white)
-        for (const k of [-7.5, -2.5, 2.5, 7.5]) {
+        for (const lane of [-3, -1, 1, 3]) {
+          const k = lane * (half > 12 ? 2.5 : (half - 1.2) / 5)
           const m = at(start + (w.len * (i + 0.43)) / count)
           b.quad('flat', white, a(k - 0.09, 0.05), a(k + 0.09, 0.05), m(k + 0.09, 0.05), m(k - 0.09, 0.05))
         }
@@ -112,49 +112,49 @@ function deck(
   return { at, length }
 }
 
-function western(b: Batch, { west, rincon }: BaySpan) {
+function western(b: Batch, { west }: BaySpan) {
   const [approach, a, c, anchor, d, e, rim, portal] = west
   const line = [approach, a, c, anchor, d, e, rim, portal]
-  const height = (s: number, l: number) => Math.min(69, 42 + s * 0.044, 56 + (l - s) * 0.039)
-  const { at, length } = deck(b, line, 14, 2.4, steel, height)
-  deck(b, line, 14, 2, steel, (s, l) => height(s, l) - 9)
+  const height = (s: number, l: number) => Math.min(69, 45 + s * 0.039, 56 + (l - s) * 0.039)
+  const { at, length } = deck(b, line, 10.8, 2.4, steel, height)
+  deck(b, line, 10.8, 2, steel, (s, l) => height(s, l) - 9)
   const stations = line.map((p, i) =>
     line.slice(1, i + 1).reduce((v, q, j) => v + Math.hypot(q[0] - line[j][0], q[1] - line[j][1]), 0),
   )
-  // Carry both levels into Rincon Hill. Blend back into the existing surface
-  // freeway on the mainland side of the hill, outside the suspension bridge.
-  const street = b.at(...rincon.at(-1)!)
-  const approachLine = [approach, ...rincon]
-  deck(b, approachLine, 14, 2.4, steel, (s, l) => 42 + ((street - 42) * s) / l, 58)
-  deck(b, approachLine, 14, 2, steel, (s, l) => 33 + ((street - 33) * s) / l)
   const start = stations[1] - 356
   for (const s of [0, 100, 200, start, stations[3], stations[6]]) {
     const f = at(s),
-      [x, y, z] = f(0, -2)
+      [x, y, z] = f(0, -11)
     const anchorage = s === stations[3]
-    b.box(0x858783, x, (y - 9) / 2, z, anchorage ? 37 : 16, y - 4, anchorage ? 37 : 16, 0.71)
-    b.box(0xacada5, x, y - 11, z, anchorage ? 42 : 30, 5, anchorage ? 41 : 15, 0.71)
-    if (anchorage) for (const side of [-1, 1]) b.box(steel, ...f(16 * side, 0), 4, 12, 34, -0.86)
+    b.box(0x858783, x, (y - 3) / 2, z, anchorage ? 37 : 16, y + 3, anchorage ? 37 : 16, 0.71)
+    b.box(0xacada5, x, y - 2.5, z, anchorage ? 42 : 30, 5, anchorage ? 41 : 15, 0.71)
+    if (anchorage) for (const side of [-1, 1]) b.box(steel, ...f(14 * side, 5), 4, 12, 34, -0.86)
   }
   for (const index of [1, 2, 4, 5]) {
     const f = at(stations[index]),
       top = 160 - f(0, 0)[1]
     for (const side of [-1, 1]) {
-      const [x, , z] = f(side * 15, 0)
+      const [x, , z] = f(side * 13.95, 0)
       b.box(steel, x, 78, z, 6.1, 165, 8, 0.71)
       b.box(0x817f74, x, 2, z, 13, 7, 17, 0.71)
     }
     for (let tier = 0; tier <= 5; tier++) {
       const y = 14 + ((top - 16) * tier) / 5
-      b.rod(steel, f(-15, y), f(15, y), 2.5, 'matte', 'box')
+      b.rod(steel, f(-14, y), f(14, y), 2.5, 'matte', 'box')
       if (tier < 5)
         for (const sign of [-1, 1])
-          b.rod(steel, f(-15 * sign, y), f(15 * sign, y + (top - 16) / 5), 1.45, 'matte', 'box')
+          b.rod(steel, f(-14 * sign, y), f(14 * sign, y + (top - 16) / 5), 1.45, 'matte', 'box')
     }
   }
   for (const side of [-1, 1]) {
-    for (let s = 0; s < length; s += 14)
-      b.rod(steel, at(s)(14 * side, -1), at(Math.min(s + 14, length))(14 * side, -9), 1, 'matte', 'box')
+    for (let s = 0; s < length; s += 14) {
+      const f = at(s),
+        g = at(Math.min(s + 14, length)),
+        edge = 11.15 * side
+      b.rod(steel, f(edge, -1), g(edge, -9), 0.53, 'matte', 'box')
+      b.rod(steel, f(edge, -9), g(edge, -1), 0.53, 'matte', 'box')
+      b.rod(steel, f(edge, -9), f(edge, -1), 0.68, 'matte', 'box')
+    }
     // Two suspensions meet at the concrete center anchorage.
     const spans = [start, ...stations.slice(1, 7)]
     for (let j = 1; j < spans.length; j++) {
@@ -164,12 +164,12 @@ function western(b: Batch, { west, rincon }: BaySpan) {
       const cable = (t: number): V => {
         const frame = at(s + gap * t)
         const bend = j === 2 || j === 5 ? (2 * t - 1) ** 2 : (j % 3 === 1 ? t : 1 - t) ** 2
-        return frame(side * 15, 6 + (154 - frame(0, 0)[1]) * bend)
+        return frame(side * 13.95, 6 + (154 - frame(0, 0)[1]) * bend)
       }
       for (let n = 0; n < steps; n++) {
         const t = n / steps
         b.rod(steel, cable(t), cable((n + 1) / steps), 1.65)
-        b.rod(steel, at(s + gap * t)(side * 14, 0), cable(t), 0.45)
+        b.rod(steel, at(s + gap * t)(side * 11.15, 0), cable(t), 0.45)
       }
     }
   }

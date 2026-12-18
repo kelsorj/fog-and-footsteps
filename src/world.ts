@@ -1,9 +1,11 @@
+import { westApproach } from './westApproach'
 import { Islands, type IslandData } from './islands'
 import {
   StreetDetail,
   streetGround,
   laneLines,
   paintCrossings,
+  shadeUnderpasses,
   type StreetData,
   type Street,
 } from './streetDetail'
@@ -268,6 +270,7 @@ function groundTexture(
     }
     g.putImageData(image, 0, 0)
   }
+  shadeUnderpasses(g, block.details)
   const openings = near && stairOpenings(g, x, z)
   const map = new T.CanvasTexture(c)
   map.colorSpace = T.SRGBColorSpace
@@ -592,6 +595,7 @@ export class CityWorld {
     islandData.trees = parkTrees(planting, islandData.trees)
     const islands = new Islands(new Batch(this.terrain, finish), scene, islandData)
     const { west, north, south } = islandData.span
+    westApproach(new Batch(this.terrain, finish), scene, streetData.approach, west)
     if (net.atlas.names) {
       for (const path of [west, [west.at(-1)!, north[0]], north, south]) {
         net.atlas.names.push('San Francisco–Oakland Bay Bridge')
@@ -700,6 +704,7 @@ export class CityWorld {
                 stadiumLots.has(lot.id)
               )
                 return []
+              if (lot.id === '0015294') return [] // 5th St ramp footprint
               if (lot.id === '0168809') return [] // Plaza infrastructure, not a residential lot
               if (!skylineLots.has(lot.id)) return [lot]
               const tower = this.skyline.lots.get(lot.id)

@@ -93,9 +93,8 @@ test('Treasure Island streets replace old routing lines without drawing the tunn
       assert.ok(lines.has(JSON.stringify(road)), key + ' ' + road[0])
     }
   }
-  const { west, north, south, eastApproach, tower, rincon } = islands.span
+  const { west, north, south, eastApproach, tower } = islands.span
   const gap = ([x, z], [u, v]) => Math.hypot(x - u, z - v)
-  assert.ok(gap(rincon[0], west[0]) < 30)
   assert.equal(west.length, 8)
   assert.ok(gap(west.at(-1), north[0]) > 150 && gap(west.at(-1), north[0]) < 190)
   assert.ok(gap(north[0], south[0]) < 5)
@@ -104,6 +103,69 @@ test('Treasure Island streets replace old routing lines without drawing the tunn
     assert.ok(path.at(-1)[0] > 7500)
     assert.ok(path.some((p) => gap(p, tower) < 230))
     for (let k = 1; k < path.length; k++) assert.ok(gap(path[k - 1], path[k]) > 0.01)
+  }
+})
+
+test('The western span stays stacked through Rincon and separates by 3rd Street', () => {
+  const [anchor] = json('world/islands').span.west
+  const roads = new Map(data.approach.map(({ name, points }) => [name, points]))
+  const upper = roads.get('I-80 Westbound'),
+    lower = roads.get('I-80 Eastbound')
+  assert.deepEqual(upper[0].slice(0, 4), [...anchor, 45, 10.8])
+  assert.deepEqual(lower.at(-1).slice(0, 4), [...anchor, 36, 10.8])
+  const closest = (points, x) => points.reduce((a, b) => (Math.abs(a[0] - x) < Math.abs(b[0] - x) ? a : b))
+  const a = closest(upper, 1440),
+    b = closest(lower, 1440)
+  assert.ok(a[2] - b[2] > 8 && Math.abs(a[1] - b[1]) < 10)
+  assert.ok(closest(lower, 750)[1] - closest(upper, 750)[1] > 30)
+
+  assert.equal(roads.get('Fremont St fork').at(-1)[4], 2)
+  assert.equal(roads.get('Folsom St fork').at(-1)[4], 1)
+
+  // Endpoints are in driving order. Sharing a 2D node on the wrong level
+  // would make the corresponding turn physically impossible.
+  for (const [road, exits, entrances] of [
+    [upper, ['Harrison St exit', 'Fremont St exit', '5th St exit'], ['4th St entrance']],
+    [
+      lower,
+      ['4th St exit'],
+      [
+        '1st St entrance',
+        'Essex St entrance',
+        'Sterling St entrance',
+        '5th St entrance',
+        'Transbay bus ramp',
+      ],
+    ],
+    [roads.get('Fremont St exit'), ['Fremont St fork', 'Folsom St fork', 'Transbay from I-80'], []],
+  ]) {
+    for (const name of [...exits, ...entrances]) {
+      const [x, z, y, , , barriers] = roads.get(name).at(exits.includes(name) ? 0 : -1)
+      const joint = road.find(([u, v]) => u === x && v === z)
+      assert.equal(joint?.[2], y, name)
+      assert.equal(barriers, 0, name + ' must open into the parent road')
+    }
+  }
+})
+
+test('Elevated freeway routes appear on the inset and leave the actual surface streets clear', () => {
+  for (const key of ['4_4', '5_3', '2_6']) {
+    assert.ok(json('world/' + key).r.some(([name]) => name.startsWith('I-80 ')))
+    assert.ok(!tile(key).roads.some(([name]) => name.startsWith('I-80 ')))
+  }
+  for (const key of ['-1_7', '-1_10', '-4_24', '-19_28', '-2_34']) {
+    const original = json('world/' + key).r
+    const freeway = ([name]) => /^(I-80 |I-280 |Hwy 101 )/.test(name)
+    assert.ok(original.some(freeway), key)
+    assert.ok(!tile(key).roads.some(freeway), key)
+  }
+  for (const { name, points } of data.approach) {
+    const i = atlas.names.lastIndexOf(name)
+    assert.deepEqual(
+      atlas.streets[i],
+      points.map(([x, z]) => [x, z]),
+      name,
+    )
   }
 })
 
@@ -129,8 +191,93 @@ test('Island features have stable footprints, retained review images and no dupl
   assert.equal(omitted.size, 0)
   const rows = JSON.parse(readFileSync('public/audit/sites.js', 'utf8').split(' = ')[1])
   for (const r of rows.filter(
-    (r) => r.name === 'Treasure Island' || ['west-span', 'rincon'].includes(r.id),
+    (r) =>
+      r.name === 'Treasure Island' ||
+      [
+        'west-span',
+        'rincon',
+        'double-deck',
+        'harrison-loop',
+        'first-essex',
+        'fremont-exit',
+        'third-decks',
+        'fourth-fifth',
+      ].includes(r.id),
   )) {
     assert.ok(existsSync('public/audit/previous/' + r.id + '.jpg'), r.id)
   }
+})
+test('SoMa ramps meet the correct directional roadway and fork without a gap', () => {
+  const roads = new Map(data.approach.map(({ name, points }) => [name, points]))
+  const meet = (ramp, end, parent) => {
+    const [x, z, y] = roads.get(ramp).at(end)
+    const joint = roads.get(parent).find(([u, v]) => u === x && v === z)
+    assert.equal(joint?.[2], y, ramp + ' / ' + parent)
+  }
+  for (const [parent, exits, entries] of [
+    ['I-80 Westbound', ['8th and 9th St exit', 'I-80 West to US 101 North'], ['Harrison St to I-80 West']],
+    ['I-80 Eastbound', ['7th and Bryant exit'], ['Bryant St to I-80 East', 'US 101 South to I-80 East']],
+    [
+      'US 101 Southbound',
+      ['US 101 South to I-80 East', 'Candlestick exit'],
+      ['10th St entrance', 'I-80 Westbound', 'Central Freeway Southbound'],
+    ],
+    [
+      'US 101 Northbound',
+      ['I-80 Eastbound', '9th St exit from US 101', 'Central Freeway Northbound'],
+      ['I-80 West to US 101 North'],
+    ],
+    ['8th and 9th St exit', ['8th St fork', '9th St fork'], []],
+    ['7th and Bryant exit', ['7th St fork', 'Bryant St fork'], []],
+    ['I-280 Northbound', ['6th St exit'], ['John Daly Blvd entrance']],
+    ['I-280 Southbound', ['John Daly Blvd exit'], ['6th St entrance']],
+  ]) {
+    for (const name of exits) meet(name, 0, parent)
+    for (const name of entries) meet(name, -1, parent)
+  }
+  // Follow the common collector at the two interchanges, including
+  // movements where more than one branch shares the same pavement.
+  for (const [a, b, c] of [
+    ['US 101 Southbound', 'US 101 South to I-280 South', 'I-280 South connector'],
+    ['I-280 Southbound', 'I-280 South to US 101 South', 'US 101 South connector'],
+    ['I-280 Northbound', 'I-280 North to US 101 South', 'US 101 South connector'],
+    ['US 101 Northbound', 'US 101 North to I-280 split', 'US 101 North to I-280 South'],
+    ['US 101 Northbound', 'US 101 North to I-280 split', 'US 101 North to I-280 North'],
+  ]) {
+    meet(b, 0, a)
+    meet(c, 0, b)
+  }
+  assert.ok(roads.get('I-280 Southbound').at(-1)[0] < -6600)
+  assert.ok(roads.get('I-280 Northbound')[0][0] < -6600)
+  assert.ok(roads.get('US 101 Southbound').at(-1)[1] > 9330)
+  assert.ok(roads.get('US 101 Northbound')[0][1] > 9330)
+})
+
+test('Shared pavement has one elevation and an open edge at every freeway junction', () => {
+  const nodes = new Map()
+  for (const { name, points } of data.approach) {
+    for (const [x, z, y, w, lanes, mask] of points) {
+      assert.ok(w > 0 && lanes >= 1 && Number.isFinite(y), name)
+      // The two decks at the bridge anchor have the same plan coordinate.
+      if (x > 400 && z < 1900) continue
+      const key = x + ',' + z
+      if (!nodes.has(key)) nodes.set(key, [])
+      nodes.get(key).push({ name, y, mask })
+    }
+  }
+  let joins = 0
+  for (const [key, entries] of nodes) {
+    if (entries.length === 1) continue
+    const label = key + ' ' + entries.map((o) => o.name).join(', ')
+    assert.ok(
+      entries.every((o) => o.y === entries[0].y),
+      label,
+    )
+    assert.ok(
+      entries.some((o) => o.mask === 0),
+      label,
+    )
+    joins++
+  }
+  assert.ok(joins >= 100)
 })

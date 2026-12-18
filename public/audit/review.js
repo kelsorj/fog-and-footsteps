@@ -1,6 +1,28 @@
 // A captured view, an automated lead and a reviewer's judgement are separate records.
 const $ = (id) => document.getElementById(id)
 // Preserve the old lead IDs so notes survive the surface corrections.
+const freeways = [
+  'sixth-seventh',
+  'eighth-ninth',
+  'bryant-ten',
+  'central-split',
+  'bayshore-split',
+  'octavia-ramps',
+  'vermont-ramp',
+  'potrero-ramps',
+  'king-sixth',
+  'mariposa-ramps',
+  'pennsylvania-ramps',
+  'alemany-split',
+  'silver-ramps',
+  'paul-ramps',
+  'third-bayshore',
+  'alemany-west',
+  'bosworth-ramps',
+  'geneva-ramps',
+  'san-jose-ramps',
+  'daly-border',
+]
 const west = [
   'treasure-island',
   'east-span',
@@ -21,9 +43,17 @@ const west = [
   'ti-landing',
   'yerba-buena',
   'west-span',
+  'double-deck',
   'rincon',
+  'harrison-loop',
+  'first-essex',
+  'fremont-exit',
+  'third-decks',
+  'fourth-fifth',
   'mission-first',
+  ...freeways,
 ]
+const tour = (mode) => (mode === 'west' ? west : mode === 'freeways' ? freeways : null)
 const observations = {
   'treasure-island': [
     'Updated',
@@ -101,15 +131,119 @@ const observations = {
     'Updated',
     'Follow the two suspension sections over the central anchorage to San Francisco. Check tower spacing and the two decks.',
   ],
+  'double-deck': [
+    'Updated',
+    'Follow the upper deck into San Francisco and the lower deck toward Oakland. Check the gap between them where the steel trusses end.',
+  ],
   rincon: [
-    'Check',
-    'The elevated span reaches Rincon Hill. Trace its transition to the city streets and ramps. The freeway network inland still needs review.',
+    'Updated',
+    'Both decks now carry through Rincon Hill above the streets. Check the approaches where the ramps start to peel away.',
+  ],
+  'harrison-loop': [
+    'Updated',
+    'Trace the Harrison exit from the upper deck, over the Sterling entrance and back under both decks. Check the opening at each merge.',
+  ],
+  'first-essex': [
+    'Updated',
+    'Follow the entrances from 1st and Essex to the lower deck. Check the clearance beneath the westbound exits.',
+  ],
+  'fremont-exit': [
+    'Updated',
+    'Follow the upper deck exit to the Fremont and Folsom split. Check the separate elevated bus connection to the Transbay terminal.',
+  ],
+  'third-decks': [
+    'Updated',
+    'Look east from the parallel roadways at 3rd. The eastbound lanes should pass under the westbound lanes toward the bridge.',
+  ],
+  'fourth-fifth': [
+    'Updated',
+    'Trace the 4th and 5th Street entrances and exits across the freeway. Check the crossings at different heights and where each ramp meets the street.',
   ],
   'mission-first': [
     'Updated',
     'Four tree records shared one spot inside the junction. Check the clear lane and crosswalk ahead, then walk past 1st to inspect the sidewalk trees.',
   ],
 
+  'sixth-seventh': [
+    'Updated',
+    'Follow both directions from 6th. Check the 7th Street split and where the Bryant entrance joins the eastbound lanes.',
+  ],
+  'eighth-ninth': [
+    'Updated',
+    'Follow the exit above the Harrison entrance to the separate 8th Street and 9th Street branches.',
+  ],
+  'bryant-ten': [
+    'Updated',
+    'Trace the US 101 northbound exit to 9th at Bryant, then follow the separate 10th Street entrance south over Brannan.',
+  ],
+  'central-split': [
+    'Updated',
+    'Check both flyovers between the Central Freeway and I-80. Look underneath for the 10th Street ramp and Potrero Avenue.',
+  ],
+  'bayshore-split': [
+    'Updated',
+    'Follow the westbound merge onto US 101 South. The northbound road crosses above it on its way to the Central Freeway.',
+  ],
+  'octavia-ramps': [
+    'Updated',
+    'Trace both directions to Market at Octavia. Check the Mission and Duboce split and the 13th Street entrance loop.',
+  ],
+  'vermont-ramp': [
+    'Updated',
+    'Follow the northbound exit up to Vermont at Mariposa and look for a step where it leaves the freeway.',
+  ],
+  'potrero-ramps': [
+    'Updated',
+    'Check the separate Potrero, Bayshore and Cesar Chavez branches. Follow both approaches over the lower streets.',
+  ],
+  'king-sixth': [
+    'Updated',
+    'Follow King and 6th separately across Mission Creek. The northbound 6th exit crosses over both through roads.',
+  ],
+  'mariposa-ramps': [
+    'Updated',
+    'Check the stacked Mariposa and 18th Street movements on both sides. Pay particular attention to the steep uphill transitions.',
+  ],
+  'pennsylvania-ramps': [
+    'Updated',
+    'Check the 25th Street fork, Pennsylvania entrances and long northbound exit. The warehouses should clear both decks.',
+  ],
+  'alemany-split': [
+    'Updated',
+    'Trace the four turns from US 101 to I-280 and the four in reverse. Check that the Alemany branches remain accessible below.',
+  ],
+  'silver-ramps': [
+    'Updated',
+    'Follow the southbound and northbound Silver exits below the freeway connectors. Check the divided Silver Avenue bridge.',
+  ],
+  'paul-ramps': [
+    'Updated',
+    'Follow the Paul exit to San Bruno and Mansell, then check the Bayshore entrances and the Paul Avenue underpass.',
+  ],
+  'third-bayshore': [
+    'Updated',
+    'Check the split to 3rd and the beginning of the Candlestick exit. The southern continuation is outside the terrain.',
+  ],
+  'alemany-west': [
+    'Updated',
+    'Check both pairs of Alemany ramps and the crossings at the ends of this section.',
+  ],
+  'bosworth-ramps': [
+    'Updated',
+    'Trace the Bosworth and San Jose entrances, then check the Monterey crossings and San Jose exit beneath I-280.',
+  ],
+  'geneva-ramps': [
+    'Updated',
+    'Follow the Ocean and Geneva approaches on either side. Both divided streets cross above the freeway.',
+  ],
+  'san-jose-ramps': [
+    'Updated',
+    'Trace the San Jose exit and entrance near Mission. Inspect the return to ground level and clearance over the lower road.',
+  ],
+  'daly-border': [
+    'Updated',
+    'Check where the John Daly ramps peel away from I-280. The far ends of the ramps lie outside the city model.',
+  ],
   'twin-peaks': [
     'Updated',
     'Christmas Tree Point now has two radio towers, a low transmission building, a loop, parking, a viewing terrace and hillside trails. Check the turns and views from the wall. Stall layout and planting are approximate.',
@@ -311,10 +445,8 @@ function card(row) {
   const custom = row.id.startsWith('pin-')
   const line = find('small')
   function update() {
-    const stop =
-      $('filter').value === 'west'
-        ? String(west.indexOf(row.id) + 1).padStart(2, '0') + ' / ' + west.length
-        : ''
+    const route = tour($('filter').value)
+    const stop = route ? String(route.indexOf(row.id) + 1).padStart(2, '0') + ' / ' + route.length : ''
     line.textContent = [stop, status(row), row.name, row.kind].filter(Boolean).join(' · ').toUpperCase()
     line.style.color = colors[status(row)] || colors.Check
   }
@@ -373,15 +505,15 @@ function render() {
   const mode = $('filter').value,
     area = $('area').value,
     query = $('search').value.toLowerCase().trim()
+  const route = tour(mode)
   const selected = rows.filter(
     (r) =>
       (!focusId || r.id === focusId) &&
       (!area || r.name === area) &&
-      (!mode ||
-        (mode === 'west' ? west.includes(r.id) : mode === 'mine' ? notes[r.id] : status(r) === mode)) &&
+      (!mode || (route ? route.includes(r.id) : mode === 'mine' ? notes[r.id] : status(r) === mode)) &&
       [r.name, r.label, r.kind, r.id, notes[r.id]?.text].join(' ').toLowerCase().includes(query),
   )
-  if (mode === 'west') selected.sort((a, b) => west.indexOf(a.id) - west.indexOf(b.id))
+  if (route) selected.sort((a, b) => route.indexOf(a.id) - route.indexOf(b.id))
   for (const [name, path] of districtPaths) path.classList.toggle('active', name === area)
   svg.querySelectorAll('circle').forEach((c) => c.remove())
   for (const row of selected.slice().reverse()) {
@@ -412,7 +544,7 @@ function navigate() {
       save(row, '', 'Check')
       rows.unshift(row)
     }
-  } else if (target === 'west') $('filter').value = 'west'
+  } else if (tour(target)) $('filter').value = target
   else if (rows.some((row) => row.id === target)) focusId = target
   render()
   window.scrollTo(0, 0)
@@ -436,7 +568,11 @@ $('clear').onclick = () => {
 for (const input of ['area', 'filter', 'search'])
   $(input).oninput = () => {
     focusId = ''
-    history.replaceState(null, '', location.pathname + ($('filter').value === 'west' ? '#west' : ''))
+    history.replaceState(
+      null,
+      '',
+      location.pathname + (tour($('filter').value) ? '#' + $('filter').value : ''),
+    )
     render()
   }
 window.addEventListener('hashchange', navigate)

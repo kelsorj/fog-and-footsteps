@@ -45,16 +45,24 @@ test('streamed trees and park stands clear roads, service drives and crossing st
     [islands.ground.service, 4],
     [streets.summit.drives, 5.4],
   ]
+  for (const { name, points } of streets.approach) {
+    for (let i = 1; i < points.length; i++) {
+      const a = points[i - 1],
+        b = points[i]
+      paths.push([[[a, b]], 2 * Math.max(a[3], b[3]), name])
+    }
+  }
   const drives = new Map()
-  for (const [lines, width] of paths) {
+  for (const [lines, width, name = 'service drive'] of paths) {
+    const pad = width / 2 + 1
     for (const line of lines) {
       const xs = line.map((p) => p[0]),
         zs = line.map((p) => p[1])
-      for (let i = Math.floor((Math.min(...xs) - 5) / 250); i <= (Math.max(...xs) + 5) / 250; i++)
-        for (let j = Math.floor((Math.min(...zs) - 5) / 250); j <= (Math.max(...zs) + 5) / 250; j++) {
+      for (let i = Math.floor((Math.min(...xs) - pad) / 250); i <= (Math.max(...xs) + pad) / 250; i++)
+        for (let j = Math.floor((Math.min(...zs) - pad) / 250); j <= (Math.max(...zs) + pad) / 250; j++) {
           const key = i + '_' + j
           if (!drives.has(key)) drives.set(key, [])
-          drives.get(key).push(['service drive', width, line])
+          drives.get(key).push([name, width, line])
         }
     }
   }

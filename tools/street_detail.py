@@ -6,13 +6,22 @@ actually render. Use only mapped surface parking, never structures or garages.
 """
 
 import json
+from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
 import osmium
 import shapely as sh
+from freeway_routes import OVERPASSES
 from geo import local
 from street_rules import replaced
+from west_approach import WAY_IDS, approach
+
+freeway = {}
+surface = []
+banks = defaultdict(lambda: defaultdict(list))
+bridge_names = {}
+bridge_ids = {i for group in OVERPASSES.values() for i in group}
 
 world = Path("public/world")
 keys = set(json.loads((world / "index.json").read_text())["tiles"])
@@ -53,6 +62,27 @@ paths = {
     225269882,
 }
 services = {46944751, 46944753}
+frontage = {
+    # The city graph carries only the opposite carriageway by the 3rd
+    # Street split. Restore the missing southbound street and the short
+    # connections at the other ramp mouths beyond the routing strokes.
+    549278886: ("Bayshore Blvd", 5),
+    26786450: ("Bayshore Blvd", 5),
+    255351707: ("Bayshore Blvd", 8),
+    525066119: ("Bayshore Blvd", 11),
+    397094264: ("Bayshore Blvd", 8),
+    397094263: ("Bayshore Blvd", 8),
+    397094265: ("Bayshore Blvd", 8),
+    397094266: ("Bayshore Blvd", 8),
+    186398871: ("Hester Ave", 5),
+    48196912: ("Bayshore Blvd", 8),
+    27659928: ("5th St", 9),
+    8916210: ("Jerrold Ave", 5),
+    113511445: ("Sterling St", 5.5),
+    135110259: ("Rincon St", 5.5),
+    617731168: ("Transbay Bus Ramp", 3.8),
+    617731169: ("Transbay Bus Ramp", 3.8),
+}
 benches = {1035898442, 1035898445, 1035898446, 1035898447, 1035898448}
 summit.update(trails=[], drives=[], benches=[])
 
@@ -68,6 +98,26 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
     if not (-122.52 < n.lon < -122.355 and 37.7 < n.lat < 37.837):
         continue
     i, t = f.id, f.tags
+    if (
+        i not in WAY_IDS
+        and n.lat < 37.784
+        and not t.get("tunnel")
+        and t.get("highway")
+        in (
+            "primary",
+            "secondary",
+            "tertiary",
+            "residential",
+            "unclassified",
+            "primary_link",
+            "trunk_link",
+        )
+    ):
+        p = list(zip(*local(*zip(*[(q.lon, q.lat) for q in f.nodes]))))
+        surface.append(sh.LineString(p))
+        if t.get("name"):
+            banks[t["name"]][p[0]].append(p)
+            banks[t["name"]][p[-1]].append(p[::-1])
     cross = t.get("footway") == "crossing"
     lot = (
         t.get("amenity") == "parking"
@@ -90,6 +140,8 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
         or cross
         or waterfront
         or walk
+        or i in frontage
+        or i in WAY_IDS
         or i in by_id
         or i in details.values()
         or i in paths | services | benches
@@ -98,9 +150,21 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
     a = np.array([(p.lon, p.lat) for p in f.nodes])
     line = sh.LineString(np.column_stack(local(*a.T)))
     x, z = line.coords[0]
-    if f"{int(x // 250)}_{int(z // 250)}" not in keys:
+    if i not in WAY_IDS and f"{int(x // 250)}_{int(z // 250)}" not in keys:
         continue
-    if i in by_id or waterfront:
+    if i in WAY_IDS:
+        if i in bridge_ids and t.get("name"):
+            bridge_names[i] = t["name"]
+        default = "2" if i in bridge_ids and t.get("oneway") != "yes" else "1"
+        freeway[i] = (
+            line,
+            int(t.get("lanes", default).split(";")[0]),
+            int(t.get("layer", "1" if "bridge" in t else "0")),
+        )
+    elif i in frontage:
+        name, width = frontage[i]
+        roads.append([name, width, coords(line), 1])
+    elif i in by_id or waterfront:
         name = by_id.get(i, "The Embarcadero")
         lanes = int(t.get("lanes", "2").split(";")[0]) if waterfront else 0
         width = {
@@ -154,8 +218,20 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
 assert details.keys() <= summit.keys() and len(roads) > 110
 # A second copy of a city segment may appear in each bordering tile.
 asphalt = {}
+obstacles = []
+corridor = sh.STRtree([p for p, _, _ in freeway.values()])
 for key in sorted(keys):
-    for name, w, p in json.loads((world / (key + ".json")).read_text())["r"]:
+    tile = json.loads((world / (key + ".json")).read_text())
+    i, j = map(int, key.split("_"))
+    if len(
+        corridor.query(
+            sh.box(i * 250, j * 250, i * 250 + 250, j * 250 + 250),
+            predicate="dwithin",
+            distance=170,
+        )
+    ):
+        obstacles.extend(sh.Polygon(lot["p"]) for lot in tile["b"])
+    for name, w, p in tile["r"]:
         if replaced(name, p):
             continue
         asphalt[tuple(map(tuple, p))] = w
@@ -163,6 +239,28 @@ islands = json.loads((world / "islands.json").read_text())
 roads.extend(islands["roads"])
 for name, w, p, _ in roads:
     asphalt[tuple(map(tuple, p))] = w
+west, north, nx, nz, res = json.loads((world / "index.json").read_text())["grid"]
+relief = np.fromfile(world / "relief.bin", dtype="<i2").reshape(nz, nx) / 100
+
+
+def ground(x, z):
+    u, v = (x - west) / res, (z - north) / res
+    i, j = int(u), int(v)
+    a, b = u - i, v - j
+    return (1 - b) * ((1 - a) * relief[j, i] + a * relief[j, i + 1]) + b * (
+        (1 - a) * relief[j + 1, i] + a * relief[j + 1, i + 1]
+    )
+
+
+obstacles.extend(
+    sh.LineString(p).buffer(w / 2)
+    for p, w in asphalt.items()
+    if len(corridor.query(sh.LineString(p), predicate="dwithin", distance=170))
+)
+streets = {i: banks[bridge_names.get(i)] for i in bridge_ids}
+decks = approach(
+    freeway, islands["span"]["west"], ground, obstacles, streets, sh.STRtree(surface)
+)
 summit["clearance"] = [
     p for p in asphalt if sh.LineString(p).intersects(sh.box(-4100, 3370, -3740, 3720))
 ]
@@ -187,6 +285,7 @@ for line, parallel in crossings:
 data = {
     "source": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",
     "roads": roads,
+    "approach": decks,
     "marks": marks,
     "walks": promenade,
     "parking": parking,

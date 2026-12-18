@@ -67,18 +67,26 @@ export async function checkAudit(page) {
     )
     await board.click('a[href="#west"]')
     await board.waitForFunction(() => document.querySelector('#filter').value === 'west')
-    assert.equal(await board.locator('article').count(), 21)
-    assert.equal(await board.locator('article .compare:visible').count(), 21)
+    assert.equal(await board.locator('article').count(), 47)
+    assert.equal(await board.locator('article .compare:visible').count(), 47)
     assert.match(await board.locator('article h2').first().innerText(), /Treasure Island and Yerba Buena/)
-    assert.match(await board.locator('article h2').last().innerText(), /Mission St & 1st St/)
+    assert.match(await board.locator('article h2').last().innerText(), /John Daly split/)
     assert.equal(
       await board.locator('article .play').last().getAttribute('href'),
-      '../index.html#walk-1001_387',
+      '../index.html#daly-border',
     )
     await board.locator('article .compare').first().click()
     assert.equal(await board.locator('.image').first().getAttribute('href'), 'previous/treasure-island.jpg')
     await board.reload()
-    await board.waitForFunction(() => document.querySelectorAll('article').length === 21)
+    await board.waitForFunction(() => document.querySelectorAll('article').length === 47)
+    await board.selectOption('#filter', 'freeways')
+    assert.equal(await board.locator('article').count(), 20)
+    assert.equal(
+      await board.locator('article .play').first().getAttribute('href'),
+      '../index.html#sixth-seventh',
+    )
+    await board.reload()
+    await board.waitForFunction(() => document.querySelectorAll('article').length === 20)
     await board.click('#clear')
     await board.fill('#search', 'Crane Cove Park')
     assert.equal(await board.locator('article').count(), 1)
@@ -104,7 +112,7 @@ export async function checkAudit(page) {
   const island = await page.evaluate(() => {
     const { city, world, traffic } = demo
     const group = city.getObjectByName('Treasure Island and Yerba Buena Island')
-    const extents = ['Bay Bridge', 'Bay Bridge East Span'].map((name) => {
+    const extents = ['Bay Bridge', 'Bay Bridge East Span', 'Bay Bridge West Approach'].map((name) => {
       const g = city.getObjectByName(name).children.find((m) => m.name === 'flat').geometry
       g.computeBoundingBox()
       return [g.boundingBox.min.x, g.boundingBox.max.x]
@@ -126,8 +134,41 @@ export async function checkAudit(page) {
       tepper: paint(4250, -3000, 250, 250, 4435, -2877),
     }
   })
-  assert.ok(island.extents[0][0] < 1300 && island.extents[0][1] > 4000)
+  assert.ok(island.extents[0][0] < 1522 && island.extents[0][1] > 4000)
   assert.ok(island.extents[1][0] < 4200 && island.extents[1][1] > 7500)
+  assert.ok(island.extents[2][0] < 35 && island.extents[2][1] > 1520)
+  // Probe the rendered slabs as well as the route data. The Harrison loop
+  // doubles back under both carriageways before it reaches the surface.
+  const decks = await page.evaluate(async () => {
+    const { elevations } = await import('/tools/park-ray.ts')
+    return [
+      elevations(demo.city.getObjectByName('Bay Bridge'), 1643.075, 776.55),
+      elevations(demo.city.getObjectByName('Bay Bridge West Approach'), 1430, 945),
+      // Harrison under the 8th/9th exit, both freeway interchanges,
+      // and the local overpasses above the I-280 cut.
+      ...[
+        [-82, 1921],
+        [-95, 2706],
+        [-198, 2561],
+        [-791, 6249],
+        [-4579, 7038],
+        [-4616, 7223],
+      ].map(([x, z]) => elevations(demo.city.getObjectByName('Bay Bridge West Approach'), x, z)),
+    ]
+  })
+  for (const [i, expected] of [
+    [0, [51.25, 42.25]],
+    [1, [44.3, 35.6, 26.4]],
+  ])
+    for (const height of expected)
+      assert.ok(
+        decks[i].some((y) => Math.abs(y - height) < 0.35),
+        'Deck at ' + height + ' missing from ' + decks[i],
+      )
+  for (const hits of decks.slice(2)) {
+    const levels = hits.filter((h, i) => !i || hits[i - 1] - h > 3)
+    assert.ok(levels.length >= 2 && levels[0] - levels[1] > 6.4, 'Overlapping decks ' + hits)
+  }
   for (const name of ['Isle House', 'Building One', 'Building 2', 'Building 3', 'The Bristol'])
     assert.ok(island.models.includes(name))
   assert.ok(island.street && island.field && island.overview && island.tepper, JSON.stringify(island))
@@ -143,6 +184,6 @@ export async function checkAudit(page) {
       demo.zoom() === 0.76 && document.querySelector('#edge').hidden && demo.world.loaded.get('3_-6')?.near,
   )
   console.log(
-    'Both islands, Bay Bridge spans, westbound review, Twin Peaks, waterfront, nine water features, aerial review links, notes and export passed.',
+    'Both islands, Bay Bridge spans, stacked approach and Harrison loop, westbound review, Twin Peaks, waterfront, nine water features, aerial review links, notes and export passed.',
   )
 }

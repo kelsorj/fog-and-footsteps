@@ -71,12 +71,18 @@ Open `/audit/index.html` on the game server to filter [the review](docs/landmark
 
 | Shortcut | View |
 | --- | --- |
-| `/audit/index.html#west` | 21 numbered stops with previous and current game views, from Treasure Island to Mission and 1st |
+| `/audit/index.html#west` | 47 numbered stops from Treasure Island to the southern city line |
+| `/audit/index.html#freeways` | [20 freeway comparisons](docs/landmark-review.md#freeway-review-from-6th-street-south) from 6th Street through the US 101 and I-280 interchanges |
+| `/#eighth-ninth`, `/#central-split` | [8th and 9th Street exits](public/audit/views/eighth-ninth.jpg) and the [I-80 and US 101 junction](public/audit/views/central-split.jpg) |
+| `/#alemany-split`, `/#geneva-ramps` | [Alemany interchange](public/audit/views/alemany-split.jpg) and [Ocean and Geneva over I-280](public/audit/views/geneva-ramps.jpg) |
 | `/#treasure-island` | [Both islands and the causeway](public/audit/views/treasure-island.jpg) |
 | `/#east-span` | [Bay Bridge East Span](public/audit/views/east-span.jpg) and the Oakland landing |
 | `/#cityside`, `/#hangars`, `/#ti-landing` | [Isle House](public/audit/views/cityside.jpg), [the hangars](public/audit/views/hangars.jpg) and [ferry landing](public/audit/views/ti-landing.jpg) |
 | `/#yerba-buena` | [Panorama Park and the island roads](public/audit/views/yerba-buena.jpg) |
 | `/#west-span`, `/#rincon` | [The suspension spans](public/audit/views/west-span.jpg) and [Rincon Hill approach](public/audit/views/rincon.jpg) |
+| `/#double-deck`, `/#harrison-loop` | [Both decks](public/audit/views/double-deck.jpg) and the [Harrison exit passing over the Sterling entrance](public/audit/views/harrison-loop.jpg) |
+| `/#first-essex`, `/#fremont-exit` | [1st and Essex entrances](public/audit/views/first-essex.jpg) and the [Fremont and Folsom exit](public/audit/views/fremont-exit.jpg) |
+| `/#third-decks`, `/#fourth-fifth` | [Deck separation at 3rd](public/audit/views/third-decks.jpg) and the [ramps at 4th and 5th](public/audit/views/fourth-fifth.jpg) |
 | `/#twin-peaks` | [Christmas Tree Point](public/audit/views/twin-peaks.jpg) with the parking loop, hillside and radio towers |
 | `/#overlook` | The city from the overlook wall |
 | `/#embarcadero` | [The Embarcadero](public/audit/views/embarcadero.jpg) near Chestnut and Lombard |
@@ -133,6 +139,7 @@ The [local landscape database](public/world/landscapes.json) uses [© OpenStreet
 ```sh
 .venv/bin/python tools/islands.py
 .venv/bin/python tools/street_detail.py
+.venv/bin/python tools/audit_freeways.py
 .venv/bin/python tools/overview.py
 npm run audit:city
 npm run review:city

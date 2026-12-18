@@ -1,22 +1,34 @@
 import type { Point } from './geometry'
 import type { Atlas } from './traffic/service'
+import type { ApproachRoad } from './westApproach'
 import type { Summit } from './twinPeaks'
 
 export type Street = [string, number, Point[], number?]
 type Mark = [number, number, number, number, number]
 export type StreetData = {
+  approach: ApproachRoad[]
   roads: Street[]
   marks: Mark[]
   walks: Point[][]
   parking: Point[][]
   summit: Summit
 }
-type Detail = { roads: Street[]; marks: Mark[]; walks: Point[][]; parking: Point[][] }
+type Detail = { underpasses: Point[][]; roads: Street[]; marks: Mark[]; walks: Point[][]; parking: Point[][] }
 
 // Identify the original routing segments by name and junction. The inset
 // atlas rounds coordinates to metres and includes each street's suffix.
 function replaced(name: string, p: Point[]) {
   if (p.some(([x, z]) => x > 3100 && x < 5000 && z > -4200 && z < -900)) return true
+  if (
+    name.startsWith('I-80 ') ||
+    name.startsWith('I-280 ') ||
+    /^(Alemany Blvd Off|Bay Shore Blvd (On|Off))( Ramp)?$/.test(name)
+  )
+    return true
+  if (name.startsWith('Hwy 101 ') && p.every(([, z]) => z > 1500)) return true
+  if (name === 'Sterling' || name === 'Sterling St') return true
+  if (name === 'Perry' || name === 'Perry St') return p.some(([x]) => x < 500)
+  if (name === 'Rincon' || name === 'Rincon St') return p.some(([x]) => x < 1320)
   if (name === 'The Embarcadero' || name === 'Christmas Tree Point' || name === 'Christmas Tree Point Rd')
     return true
   if (name === 'Twin Peaks' || name === 'Twin Peaks Blvd')
@@ -41,7 +53,8 @@ export class StreetDetail {
       for (let i = Math.floor((w - 15) / 250); i <= Math.floor((e + 15) / 250); i++) {
         for (let j = Math.floor((n - 15) / 250); j <= Math.floor((s + 15) / 250); j++) {
           const key = i + '_' + j
-          if (!this.cells.has(key)) this.cells.set(key, { roads: [], marks: [], walks: [], parking: [] })
+          if (!this.cells.has(key))
+            this.cells.set(key, { underpasses: [], roads: [], marks: [], walks: [], parking: [] })
           add(this.cells.get(key)!)
         }
       }
@@ -57,11 +70,38 @@ export class StreetDetail {
       )
     for (const p of data.walks) put(p, (cell) => cell.walks.push(p))
     for (const p of data.parking) put(p, (cell) => cell.parking.push(p))
+    // Keep a faint shadow under the elevated sections even outside the
+    // moving sun shadow map. Use one fill so stacked spans do not double it.
+    for (const { points } of data.approach) {
+      const left: Point[] = [],
+        right: Point[] = []
+      for (const [i, [x, z, , w]] of points.entries()) {
+        const a = points[i - 1] ?? points[i],
+          b = points[i + 1] ?? points[i]
+        const dx = b[0] - a[0],
+          dz = b[1] - a[1]
+        const scale = w / (Math.hypot(dx, dz) || 1)
+        left.push([x + dz * scale, z - dx * scale])
+        right.push([x - dz * scale, z + dx * scale])
+        // Split long, curving corridors so a tile sees only nearby sections.
+        if (left.length === 51 || i === points.length - 1) {
+          const contour = left.concat(right.slice().reverse())
+          put(contour, (cell) => cell.underpasses.push(contour))
+          left.splice(0, left.length - 1)
+          right.splice(0, right.length - 1)
+        }
+      }
+    }
     if (atlas.names) {
       const names = atlas.names
       const keep = atlas.streets.map((p, i) => !replaced(names[i], p))
       atlas.streets = atlas.streets.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[2]))
       atlas.names = names.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[0]))
+      // The inset can show elevated connections without painting them onto sidewalks.
+      for (const { name, points } of data.approach) {
+        atlas.names.push(name)
+        atlas.streets.push(points.map(([x, z]) => [x, z]))
+      }
     }
   }
   tile(key: string, original: Street[]) {
@@ -91,6 +131,23 @@ export function streetGround(g: CanvasRenderingContext2D, cell?: Detail) {
     g.lineWidth = 6.6
     g.stroke()
   }
+  g.restore()
+}
+
+export function shadeUnderpasses(g: CanvasRenderingContext2D, cell?: Detail) {
+  if (!cell?.underpasses.length) return
+  g.save()
+  g.beginPath()
+  for (const ring of cell.underpasses) {
+    g.moveTo(...ring[0])
+    for (const p of ring) g.lineTo(...p)
+    g.closePath()
+  }
+  g.fillStyle = '#171d2b3d'
+  g.fill()
+  g.lineWidth = 2.4
+  g.strokeStyle = '#171d2b14'
+  g.stroke()
   g.restore()
 }
 

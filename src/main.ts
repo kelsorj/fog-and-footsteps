@@ -124,7 +124,175 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     ['ti-landing', { name: 'Treasure Island Landing', x: 3650, z: -2185, yaw: -0.7, pitch: 0.52, zoom: 0.6 }],
     ['yerba-buena', { name: 'Yerba Buena Island', x: 3848, z: -1462, yaw: 1.25, pitch: 0.6, zoom: 1.18 }],
     ['west-span', { name: 'Bay Bridge West Span', x: 1758, z: 698, yaw: 2.12, pitch: 0.53, zoom: 1.415 }],
+    [
+      'double-deck',
+      { name: 'Bay Bridge · Two Decks', x: 1597, z: 816, yaw: -2.308, pitch: 0.48, zoom: 0.49 },
+    ],
     ['rincon', { name: 'Rincon Hill', x: 1517, z: 879, yaw: 2.62, pitch: 0.55, zoom: 0.92 }],
+    [
+      'harrison-loop',
+      { name: 'Harrison Street Loop', x: 1339, z: 1031, yaw: -2.263, pitch: 0.66, zoom: 0.78 },
+    ],
+    ['first-essex', { name: '1st and Essex Ramps', x: 1281, z: 977, yaw: -2.21, pitch: 1.02, zoom: 0.765 }],
+    [
+      'fremont-exit',
+      { name: 'Fremont and Folsom Exit', x: 1081, z: 818, yaw: -0.196, pitch: 1.05, zoom: 0.89 },
+    ],
+    ['third-decks', { name: 'I-80 at 3rd Street', x: 883, z: 1297, yaw: -0.643, pitch: 0.49, zoom: 0.655 }],
+    [
+      'fourth-fifth',
+      { name: '4th and 5th Street Ramps', x: 562, z: 1528, yaw: 0.875, pitch: 0.66, zoom: 0.975 },
+    ],
+    [
+      'sixth-seventh',
+      { name: 'I-80 · 6th and 7th Streets', x: 48, z: 1896, yaw: 2.516, pitch: 0.756, zoom: 0.956 },
+    ],
+    [
+      'eighth-ninth',
+      {
+        name: 'Harrison, 8th and 9th Street exits',
+        x: -136,
+        z: 2070,
+        yaw: -2.537,
+        pitch: 0.737,
+        zoom: 0.949,
+      },
+    ],
+    [
+      'bryant-ten',
+      { name: 'Bryant · 9th and 10th Street ramps', x: -311, z: 2385, yaw: 0.884, pitch: 0.705, zoom: 0.992 },
+    ],
+    [
+      'central-split',
+      {
+        name: 'I-80 and US 101 · Central Freeway split',
+        x: -133,
+        z: 2510,
+        yaw: -2.524,
+        pitch: 0.794,
+        zoom: 1.079,
+      },
+    ],
+    [
+      'bayshore-split',
+      { name: 'US 101 · Bay Bridge connections', x: -135, z: 2790, yaw: -1.239, pitch: 0.695, zoom: 0.982 },
+    ],
+    [
+      'octavia-ramps',
+      {
+        name: 'Central Freeway · Octavia and Mission',
+        x: -1264,
+        z: 2250,
+        yaw: 2.205,
+        pitch: 0.69,
+        zoom: 1.05,
+      },
+    ],
+    [
+      'vermont-ramp',
+      { name: 'US 101 · Vermont Street exit', x: -157, z: 3280, yaw: -2.73, pitch: 0.641, zoom: 0.91 },
+    ],
+    [
+      'potrero-ramps',
+      { name: 'US 101 · Cesar Chavez and Potrero', x: -313, z: 4740, yaw: -2.851, pitch: 0.753, zoom: 1.066 },
+    ],
+    [
+      'king-sixth',
+      { name: 'I-280 · King and 6th Street ramps', x: 758, z: 2474, yaw: 0.0, pitch: 0.727, zoom: 1.092 },
+    ],
+    [
+      'mariposa-ramps',
+      { name: 'I-280 · Mariposa and 18th', x: 892, z: 3350, yaw: -0.208, pitch: 0.753, zoom: 1.046 },
+    ],
+    [
+      'pennsylvania-ramps',
+      {
+        name: 'I-280 · Pennsylvania and Cesar Chavez',
+        x: 786,
+        z: 4620,
+        yaw: -2.785,
+        pitch: 0.77,
+        zoom: 1.062,
+      },
+    ],
+    [
+      'alemany-split',
+      {
+        name: 'I-280 and US 101 · Alemany interchange',
+        x: -850,
+        z: 6147,
+        yaw: -0.653,
+        pitch: 0.724,
+        zoom: 1.105,
+      },
+    ],
+    [
+      'silver-ramps',
+      {
+        name: 'US 101 · Silver and I-280 connectors',
+        x: -623,
+        z: 6750,
+        yaw: -2.543,
+        pitch: 0.734,
+        zoom: 1.082,
+      },
+    ],
+    [
+      'paul-ramps',
+      {
+        name: 'US 101 · Paul, Mansell and Bayshore',
+        x: -463,
+        z: 7877,
+        yaw: -0.14,
+        pitch: 0.737,
+        zoom: 1.041,
+      },
+    ],
+    [
+      'third-bayshore',
+      {
+        name: 'US 101 · 3rd Street and Candlestick',
+        x: -288,
+        z: 8791,
+        yaw: 2.671,
+        pitch: 0.753,
+        zoom: 1.099,
+      },
+    ],
+    [
+      'alemany-west',
+      { name: 'I-280 · Alemany Boulevard ramps', x: -1834, z: 6459, yaw: -1.799, pitch: 0.718, zoom: 1.027 },
+    ],
+    [
+      'bosworth-ramps',
+      {
+        name: 'I-280 · Bosworth, San Jose and Monterey',
+        x: -3276,
+        z: 6238,
+        yaw: 1.335,
+        pitch: 0.721,
+        zoom: 1.038,
+      },
+    ],
+    [
+      'geneva-ramps',
+      { name: 'I-280 · Ocean and Geneva', x: -4535, z: 7020, yaw: 0.732, pitch: 0.76, zoom: 1.089 },
+    ],
+    [
+      'san-jose-ramps',
+      { name: 'I-280 · San Jose Avenue', x: -5335, z: 8158, yaw: 1.311, pitch: 0.723, zoom: 0.975 },
+    ],
+    [
+      'daly-border',
+      {
+        name: 'I-280 · John Daly split at city line',
+        x: -6458,
+        z: 8257,
+        yaw: 1.231,
+        pitch: 0.614,
+        zoom: 0.88,
+      },
+    ],
     ['twin-peaks', { name: 'Christmas Tree Point', x: -3930, z: 3551, yaw: -2.15, pitch: 0.71, zoom: 0.67 }],
     ['overlook', { name: 'Twin Peaks overlook', x: -3908, z: 3540.7, yaw: -0.71, pitch: -0.14, zoom: 0 }],
     ['embarcadero', { name: 'The Embarcadero', x: 780, z: -1300, yaw: 0.973, pitch: 0.67, zoom: 0.76 }],
@@ -555,6 +723,7 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
       pitch = clamp(pitch - e.movementY * 0.0027, -1.5, 1.5)
     }
   })
+  return landmarks
 }
 
 function streetName(x: number, z: number) {
@@ -585,7 +754,7 @@ function run(
   world: CityWorld,
   subway: Subway,
 ) {
-  controls(player, traffic, world, subway)
+  const landmarks = controls(player, traffic, world, subway)
   const labels = new CityLabels(world.terrain, traffic.net.atlas.labels)
   const inset = new Inset(world, traffic, district.rotation)
   const hover = new VehicleHover(canvas, traffic.street, player, inset)
@@ -760,6 +929,9 @@ function run(
     if (frame % 5 === 0) {
       show('credits', 'Credits · © OpenStreetMap contributors')
       show('area', world.districtName(x, z))
+      // An elevated review stop can sit directly above a different street.
+      const place = high && !follow ? landmarks.get(location.hash.slice(1)) : undefined
+      const atStop = place?.zoom && Math.hypot(place.x - x, place.z - z) < 5
       show(
         'where',
         (Math.hypot(x + 3930, z - 3570) < 80
@@ -798,9 +970,11 @@ function run(
                     ? 'Hallidie Plaza'
                     : atPalace(x, z)
                       ? 'Palace of Fine Arts'
-                      : world.terrain.district(x, z)
-                        ? streetName(x, z)
-                        : inset.street(x, z) || world.name(x, z)),
+                      : atStop
+                        ? place.name
+                        : world.terrain.district(x, z)
+                          ? streetName(x, z)
+                          : inset.street(x, z) || world.name(x, z)),
       )
       show('alt', Math.round(follow ? follow.position.y : high ? camera.position.y : eye.y - 0.88) + ' m')
     }

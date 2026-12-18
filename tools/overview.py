@@ -101,6 +101,7 @@ def bake(land_only=False):
 def bake_buildings(buildings, counts, district, grid, info):
     west, north, nx, nz, res = info
     omit = set(json.loads((WORLD / "islands.json").read_text())["omit"])
+    omit.add("0015294")  # overlapping 5th St ramp footprint, also omitted in world.ts
     blocks = []
     core = [
         b

@@ -9,6 +9,12 @@ def planting(trees, roads, lots, streets, landscape, islands):
     # Use a citywide index so intersections, buildings and moves can cross tile edges.
     paths = list(roads)
     widths = list(roads.values())
+    # Reserve the right of way under the viaduct, including the low ends
+    # where a street tree can grow through the deck.
+    for road in streets.get("approach", []):
+        for a, b in zip(road["points"], road["points"][1:]):
+            paths.append((a[:2], b[:2]))
+            widths.append(2 * max(a[3], b[3]))
     for lines, width in (
         (landscape["features"]["drive"], 6),
         (landscape["features"]["aisle"], 5.5),
