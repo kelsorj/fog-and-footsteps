@@ -65,6 +65,11 @@ for (const [street, count, gaps = []] of [
   ['LAKESHORE PLZ', 2],
   ['ESCOLTA WAY', 32],
   ['CRESTLAKE DR', 113, ['0053003', '0174578']],
+  ['FOREST VIEW DR', 76, ['0169028', '0174690']],
+  ['MEADOWBROOK DR', 76],
+  ['SYLVAN DR', 70],
+  ['MIDDLEFIELD DR', 78, ['0052709']],
+  ['MORNINGSIDE DR', 77, ['0173561']],
 ]) {
   test(`${street} has ${count - gaps.length} of ${count} assignments compared`, () => {
     const assigned = new Set()
