@@ -97,6 +97,7 @@ import { urbanTrees } from './trees'
 import { parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
+import { clearfieldCuts, clearfieldFront } from './clearfield'
 import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
 import { railHeight } from './railMesh'
@@ -486,6 +487,7 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
+    if (near && clearfieldFront(w, id, i, base, top, !!mapped)) continue
     if (stationFront(w, id, i, base, top, entry.owned, near)) continue
     if ((id === '0000005' || id === '0000010') && pierFront(w, id, i, base, top, entry.owned, p)) continue
     if (!mapped && height > 32 && a[0] > 0 && a[0] < 1750 && a[1] > -565 && a[1] < 1240) {
@@ -911,6 +913,7 @@ export class CityWorld {
       data.r,
       data.details,
       (cut) => {
+        clearfieldCuts(x, z, cut)
         // Ocean Avenue, across both tiles at the apparatus driveway.
         if (z === 6750 && (x === -5250 || x === -5000)) {
           cut([-5015.4, 6922.9], [-4996.4, 6931.4], 2.35)
