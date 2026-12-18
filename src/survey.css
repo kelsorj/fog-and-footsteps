@@ -305,6 +305,16 @@ footer {
 #reference figcaption + img {
   margin-top: 8px;
 }
+#reference button[aria-pressed] {
+  display: block;
+}
+#reference button[aria-pressed='true'] {
+  color: var(--mint);
+  border-color: var(--mint);
+}
+#reference button[aria-pressed='true']::before {
+  content: '✓ ' / '';
+}
 #reference button + div {
   margin: 8px 0;
 }

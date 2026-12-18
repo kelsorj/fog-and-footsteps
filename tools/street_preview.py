@@ -37,7 +37,7 @@ def preview(key, east, north):
         key, preview=True, allow_flat=True, allow_half_turn=True
     )
     meta = upright_camera(meta)
-    photo = mapillary_source(key, meta, credit)
+    photo = mapillary_source(key, meta, credit, survey_preview=True)
     e, n = float(east) - E, float(north) - N
     dx = e * C + n * S - photo["x"]
     dz = e * S - n * C - photo["z"]

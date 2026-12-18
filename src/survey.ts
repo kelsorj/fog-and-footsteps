@@ -256,7 +256,9 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
       img.src = image
       await img.decode()
       if (!load.isConnected) return
-      const projected = panorama || photo.lens ? towardBuilding(img, photo, yaw) : undefined
+      const tilt = panorama && photo.tiltedFrame
+      const pose = tilt ? { ...photo, frame: tilt } : photo
+      const projected = panorama || photo.lens ? towardBuilding(img, pose, yaw) : undefined
       const by = document.createElement('figcaption')
       by.append(
         link(photo.source, photo.by + ' · ' + photo.date + ' on Mapillary'),
@@ -267,6 +269,24 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
         ' · Check the address.',
       )
       result.replaceChildren(projected ?? img, by)
+      if (tilt && projected) {
+        // Some panoramas were levelled before upload. Keep the mounted
+        // canvas so this also works after starting the split comparison.
+        const toggle = document.createElement('button')
+        toggle.type = 'button'
+        toggle.textContent = 'Correct camera tilt'
+        toggle.setAttribute('aria-pressed', 'true')
+        toggle.onclick = () => {
+          const apply = toggle.getAttribute('aria-pressed') !== 'true'
+          const crop = towardBuilding(img, apply ? pose : photo, yaw)
+          if (!crop) return
+          const ctx = projected.getContext('2d')!
+          ctx.clearRect(0, 0, projected.width, projected.height)
+          ctx.drawImage(crop, 0, 0)
+          toggle.setAttribute('aria-pressed', String(apply))
+        }
+        by.append(toggle)
+      }
       if (outside)
         by.append(' This footprint is outside the base terrain. Check map coverage before comparing in 3D.')
       else if (projected) compare(result, id, photo, yaw, projected)

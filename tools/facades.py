@@ -242,7 +242,7 @@ def survey():
     print(stats)
 
 
-def mapillary_source(key, meta, credit):
+def mapillary_source(key, meta, credit, *, survey_preview=False):
     """Mapillary computed positions and headings share the census reference frame."""
     geometry = meta.get("computed_geometry") or meta["geometry"]
     x, z = local(*geometry["coordinates"][:2])
@@ -268,8 +268,15 @@ def mapillary_source(key, meta, credit):
         grid_to_enu = np.array([[c, 0, s], [s, 0, -c], [0, 1, 0]])
         frame = Rotation.from_rotvec(rotation).as_matrix() @ grid_to_enu
         # Grossly tilted reconstructions sometimes conflict with a levelled JPEG.
+        # Only offer the extra orientation in the interactive panorama viewer.
         if frame[1, 1] < -0.90:
             source["frame"] = np.round(frame, 8).ravel().tolist()
+        elif (
+            survey_preview
+            and frame[1, 1] < 0
+            and meta.get("camera_type") in ("spherical", "equirectangular")
+        ):
+            source["tiltedFrame"] = np.round(frame, 8).ravel().tolist()
     return source
 
 

@@ -36,6 +36,25 @@ class Matching(unittest.TestCase):
         pose["computed_compass_angle"] = None
         self.assertEqual(mapillary_source("123", pose, {})["heading"], 167)
 
+    def test_large_tilt_can_be_previewed_without_affecting_wall_textures(self):
+        pose = {
+            "geometry": {"coordinates": [-122.48, 37.73]},
+            "compass_angle": 82,
+            "computed_rotation": [0.66247, -1.16597, 0.63026],
+            "captured_at": 1609459200000,
+        }
+        for kind in ("spherical", "equirectangular", "perspective", "fisheye"):
+            pose["camera_type"] = kind
+            normal = mapillary_source("123", pose, {})
+            self.assertNotIn("frame", normal)
+            self.assertNotIn("tiltedFrame", normal)
+            preview = mapillary_source("123", pose, {}, survey_preview=True)
+            if kind in ("spherical", "equirectangular"):
+                frame = np.array(preview.pop("tiltedFrame")).reshape(3, 3)
+                np.testing.assert_allclose(frame @ frame.T, np.eye(3), atol=1e-7)
+                self.assertAlmostEqual(frame[1, 1], -0.750, places=3)
+            self.assertEqual(normal, preview)
+
     def test_adjusted_camera_must_still_face_wall(self):
         building = {"p": [[0, 0], [0, 16], [16, 16], [16, 0]]}
         tree = sh.STRtree([sh.Polygon(building["p"])])

@@ -350,7 +350,10 @@ try {
   // Exercise changing the camera after rendering. Never request a real street photo in tests.
   const image = await p.evaluate(() => {
     const c = document.createElement('canvas')
-    c.getContext('2d').fillRect(0, 0, c.width, c.height)
+    const ctx = c.getContext('2d')
+    ctx.fillRect(0, 0, c.width, c.height)
+    ctx.fillStyle = 'gold'
+    ctx.fillRect(0, 0, c.width, c.height / 2)
     return c.toDataURL()
   })
   await p.route('**/api/street-survey/0002522', (r) =>
@@ -367,6 +370,7 @@ try {
       source: 'https://www.mapillary.com/',
       date: '2025-08-23',
       license: 'CC-BY-SA-4.0',
+      tiltedFrame: by === 'First' ? [0.8, 0.6, 0, 0.6, -0.8, 0, 0, 0, -1] : undefined,
     }
     await r.fulfill({ json: { photo, image, panorama: true, yaw: by === 'Second' ? 2.64726 : -0.49433 } })
   })
@@ -380,6 +384,14 @@ try {
   assert.match(await by.innerText(), /^First /)
   await p.getByRole('button', { name: 'Compare 3D from here' }).click()
   await p.getByRole('button', { name: 'Slide to compare' }).click({ timeout: 75000 })
+  const tilt = p.getByRole('button', { name: 'Correct camera tilt' })
+  const crop = () => p.locator('#reference canvas').evaluate((canvas) => canvas.toDataURL())
+  const levelled = await crop()
+  assert.equal(await tilt.getAttribute('aria-pressed'), 'true')
+  await tilt.click()
+  assert.notEqual(await crop(), levelled)
+  await tilt.click()
+  assert.equal(await crop(), levelled)
   const slider = p.getByRole('slider', { name: 'Street photo share' })
   const bounds = await p.locator('.split-view').evaluate((el) =>
     [...el.children].map((layer) => {
@@ -400,6 +412,7 @@ try {
     document.querySelector('#reference figcaption')?.textContent.startsWith('Second '),
   )
   assert.equal(await p.locator('#reference img').count(), 0)
+  assert.equal(await tilt.count(), 0)
   await p.getByRole('button', { name: 'Compare 3D from here' }).click()
   const warning = p.locator('#reference .alignment-warning')
   await warning.waitFor()
