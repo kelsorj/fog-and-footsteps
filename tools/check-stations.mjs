@@ -51,6 +51,11 @@ export async function checkStations(page) {
   const tip = page.locator('#hud .vehicle-tip')
   await tip.waitFor({ state: 'visible', timeout: 4000 })
   assert.match(await tip.innerText(), /Antioch/)
+  const signs = await page.evaluate(() => {
+    const slot = demo.subway.model.trains.find((t) => t.id === 'train-test')
+    return slot.group.children.map((car) => car.getObjectByName('destination-side').material.name)
+  })
+  assert.deepEqual(signs, Array(6).fill('ANTIOCH #ffdf19'))
   assert.match(await tip.innerText(), /Arrival estimate/)
   await page.evaluate(() => {
     demo.traffic.tick = demo.traffic.savedTick

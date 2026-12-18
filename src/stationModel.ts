@@ -1,6 +1,7 @@
 import * as T from 'three'
 import { Batch, Wall, type Elevation, type Finish } from './geometry'
-import { train, length } from './traffic/rail'
+import { template, carSize } from './traffic/fleet'
+import { Displays, signChanged } from './traffic/displays'
 import type { Sample } from './traffic/service'
 import { Boards, type Station, accent, agency, stations } from './stationAccess'
 import {
@@ -503,13 +504,21 @@ function platform(b: Batch, boards: Boards, plan: Layout, i: number, site: Stati
   elevator(b, boards, y)
 }
 
-type TrainSlot = { group: T.Group; deck: number; side: number; id?: string; sample?: Sample }
+type TrainSlot = {
+  group: T.Group
+  deck: number
+  side: number
+  id?: string
+  sample?: Sample
+  detach?: (() => void)[]
+}
 export class StationModel {
   scene = new T.Scene()
   private boards = new Boards(8)
   private ceramic = tileMaterial()
   private lamp = new T.PointLight(0xffefdc, 19, 10, 1.65)
   private trains: TrainSlot[] = []
+  private displays = new Displays()
   constructor(
     public site: Station,
     public plan: Layout,
@@ -534,14 +543,10 @@ export class StationModel {
         style = bart ? 'BART' : 'Metro'
       for (const side of [-1, 1]) {
         const group = new T.Group()
-        const cars = bart ? 8 : 4
+        const cars = bart ? 6 : 2
         for (let j = 0; j < cars; j++) {
-          const part = new T.Group()
-          const car = new Batch(terrain, finish)
-          train(car, style, j === 0 || j === cars - 1)
-          car.build(part, false)
-          if (j === cars - 1) part.rotation.y = Math.PI
-          part.position.x = ((cars - 1) / 2 - j) * length[style]
+          const part = template(finish, style, carSize[style], j, cars).clone()
+          part.position.x = ((cars - 1) / 2 - j) * (carSize[style] + 0.28)
           group.add(part)
         }
         group.rotation.y = side === 1 ? Math.PI : 0
@@ -573,6 +578,11 @@ export class StationModel {
         best = Math.abs(d)
         match = s
         along = d
+      }
+      if (signChanged(slot.sample, match)) {
+        slot.detach?.forEach((release) => release())
+        const train = match
+        slot.detach = train ? slot.group.children.map((car) => this.displays.connect(car, train)) : undefined
       }
       slot.sample = match
       slot.group.visible = !!match
@@ -616,6 +626,14 @@ export class StationModel {
       .map((t) => t.sample!)[0]
   }
   dispose() {
+    // Leave shared fleet geometry intact when this station is unloaded.
+    for (const slot of this.trains) {
+      slot.detach?.forEach((release) => release())
+      slot.group.removeFromParent()
+      slot.group.traverse((o) => {
+        if (o instanceof T.InstancedMesh) o.dispose()
+      })
+    }
     this.scene.traverse((o) => {
       if (o instanceof T.InstancedMesh) o.dispose()
       else if (o instanceof T.Mesh) o.geometry.dispose()

@@ -10,6 +10,7 @@ export type Sample = AircraftIdentity & {
   id: string
   kind: Mode
   route: string
+  routeName?: string
   destination: string
   next: string
   x: number
@@ -246,12 +247,13 @@ function scheduled(
     span = offsets[k * 2] - offsets[j * 2 + 1]
   const speed = span > 0 && t >= offsets[j * 2 + 1] ? (meters[k] - meters[j]) / span : 0
   const d = meters[j] + speed * Math.max(0, t - offsets[j * 2 + 1])
-  const [kind, route] = s.routes[r]
+  const [kind, route, routeName] = s.routes[r]
   const loc = along(s.shapes[sid], d)
   return {
     id: agency + '-' + id,
     kind,
     route,
+    routeName,
     destination: dest,
     next: s.stops[stops[k]][0],
     ...loc,
@@ -340,7 +342,9 @@ export class Network {
     const dir = Number.isFinite(v.heading) ? heading(v.heading) : { dx: match?.dx ?? 1, dz: match?.dz ?? 0 }
     let loc = { x: x + dir.dx * dist, z: z + dir.dz * dist, ...dir }
     let distance: number | undefined
-    let next = match?.next ?? ''
+    // A nearby vehicle on the same line may be going the other way.
+    // Only a trip match can supply passenger-facing stop information.
+    let next = trip ? (match?.next ?? '') : ''
     let velocity = age > 35 ? 0 : speed
     if (pattern && trip) {
       const path = s.shapes[pattern[0]],
@@ -369,7 +373,8 @@ export class Network {
       id: key,
       kind,
       route: label,
-      destination: pattern?.[2] ?? route[2],
+      routeName: route[2],
+      destination: pattern?.[2] ?? '',
       next,
       ...loc,
       speed: velocity,

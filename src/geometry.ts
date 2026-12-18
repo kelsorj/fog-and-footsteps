@@ -71,6 +71,7 @@ const full: Rect = [0, 0, 1, 1]
 const solids: Record<string, T.BufferGeometry> = {
   box: new T.BoxGeometry(),
   post: new T.CylinderGeometry(0.5, 0.5, 1, 10),
+  wheel: new T.CylinderGeometry(0.5, 0.5, 1, 24),
   trunk: new T.CylinderGeometry(0.17, 0.5, 1, 4, 1, true),
   crown: new T.IcosahedronGeometry(0.56, 0),
   cone: new T.CylinderGeometry(0.18, 0.5, 1, 12),

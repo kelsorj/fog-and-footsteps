@@ -1,78 +1,48 @@
 import type { RailNetwork } from '../railNetwork'
 import * as T from 'three'
 import * as R from '@dimforge/rapier3d-compat'
-import { Batch, Elevation, Wall, white, type Finish } from '../geometry'
-import { shadow } from '../streets'
-import { cableCar } from '../vehicles'
+import { Elevation, type Finish } from '../geometry'
+import { template, carSize } from './fleet'
+import { Displays, signChanged } from './displays'
 import { trolleybus } from './details'
 import type { Walker } from '../physics'
 import { carAlong, type Sample } from './service'
-import { tunnel, bore, length, train, type RailStyle } from './rail'
+import { tunnel, bore } from './rail'
 
-const grey = 0xc2c8c8,
-  charcoal = 0x19252c,
-  red = 0xb13629
 const flat = new Elevation([0, 0, 2, 2, 1], new Float32Array(4))
 
-function bus(b: Batch, route: string) {
-  const box = (c: number, x: number, y: number, z: number, w: number, h: number, d: number) =>
-    b.box(c, x, y, z, w, h, d, 0, 'paint')
-  const rubber = 0x141618
-  box(rubber, 0, 0.48, 0, 11.9, 0.52, 2.39)
-  box(grey, 0, 1.1, 0, 12, 1.14, 2.48)
-  box(charcoal, 0, 2.12, 0, 11.95, 1.38, 2.49)
-  box(0xe0e1db, 0, 2.88, 0, 12.02, 0.17, 2.54)
-  box(grey, -1, 3.1, 0, 7.6, 0.31, 1.84)
-  box(red, 0, 1.24, 0, 12.06, 0.31, 2.55)
-  for (const s of [-1, 1]) {
-    for (let i = 0; i < 9; i++) {
-      const x = i * 1.28 - 5.24
-      box(0x294457, x, 2.1, 1.25 * s, 1.18, 1.05, 0.037)
-      box(0x182737, x, 2.35, 1.28 * s, 1.23, 0.035, 0.02)
+// 511 usually identifies the trip, not the equipment assignment. These
+// are representative consists and coach lengths for each service.
+const articulated = new Set(['5R', '8', '8AX', '8BX', '9R', '14', '14R', '30', '38', '38R', '49'])
+function equipment(s: Sample): [string, number, number] {
+  switch (s.kind) {
+    case 'air':
+      return ['Aircraft', 34, 1]
+    case 'caltrain':
+      return ['Caltrain', carSize.Caltrain, 7]
+    case 'bart':
+      return ['BART', carSize.BART, 6]
+    case 'tram':
+      return s.route === 'F' ? ['Streetcar', 14, 1] : ['Metro', carSize.Metro, 2]
+    case 'cable':
+      return s.route === 'CA' ? ['California', 9.6, 1] : ['Powell', 8.35, 1]
+    case 'bus': {
+      const long = articulated.has(s.route)
+      return [trolleybus(s.route) ? 'Trolleybus' : 'Bus', long ? 9 : 12.2, long ? 2 : 1]
     }
-    for (const x of [-3.74, 3.85]) {
-      b.rod(rubber, [x, 0.5, s * 0.86], [x, 0.5, s * 1.29], 1.04)
-      b.rod(grey, [x, 0.5, s * 1.29], [x, 0.5, s * 1.31], 0.65, 'metal')
-      b.rod(0x5f6565, [x, 0.5, s * 1.31], [x, 0.5, s * 1.33], 0.37, 'metal')
-      for (let i = 0; i < 8; i++) {
-        const a = (i * Math.PI) / 4
-        b.post(charcoal, x + 0.25 * Math.cos(a), 0.49 + 0.25 * Math.sin(a), s * 1.32, 0.055, 0.052)
-      }
-    }
-    for (const x of [-1.7, 5.15]) {
-      box(charcoal, x, 1.53, 1.3, 1.2, 2.32, 0.09)
-      for (const delta of [-0.27, 0.27]) box(0x425866, x + delta, 1.59, 1.355, 0.45, 1.9, 0.04)
-    }
-    box(rubber, 5.7, 2.46, s * 1.45, 0.1, 0.09, 0.59)
-    box(charcoal, 5.62, 2.32, s * 1.66, 0.16, 0.39, 0.15)
-    box(0x40596b, 6.01, 1.96, s * 0.575, 0.045, 1.11, 1.09)
-    box(0xfff7bf, 6.05, 0.84, s * 0.87, 0.07, 0.21, 0.48)
-    box(0xd52316, -6.05, 0.92, s * 1.03, 0.055, 0.53, 0.18)
-    box(charcoal, s * 6, 0.49, 0, 0.32, 0.18, 2.57)
   }
-  for (let i = 0; i < 9; i++) box(0x5c6062, -6.02, 0.67 + 0.06 * i, 0, 0.04, 0.025, 1.48)
-  new Wall(b, 6.075, 1.18, 6.075, -1.18).face('bus-display', white, 0, 2.52, 2.36, 0.35)
-  // Front grille, marker lamps, windscreen wipers and bumper trim.
-  for (const s of [-1, 1]) {
-    b.rod(charcoal, [6.08, 1.46, s * 0.24], [6.08, 2.08, s * 0.81], 0.032)
-    box(0xeb991a, 6.06, 2.95, s * 0.93, 0.06, 0.065, 0.21)
-    box(0x525659, 6.11, 0.56, s * 0.85, 0.13, 0.065, 0.58)
-  }
-  for (let j = 0; j < 5; j++) box(charcoal, 6.053, 0.68 + 0.084 * j, 0, 0.05, 0.036, 1.03)
-  // Twin trolley poles on the electric route.
-  if (route === '1' || route === 'Trolleybus')
-    for (const s of [-1, 1]) {
-      b.rod(charcoal, [-1, 3.21, s * 0.41], [-6.5, 5.43, s * 0.41], 0.056, 'metal')
-      box(charcoal, -6.5, 5.43, s * 0.41, 0.38, 0.09, 0.09)
-    }
-  for (const x of [-4, 0, 4]) shadow(b, x, 0, 8, 4.1)
 }
 
 // Low-poly twinjet in metres. The aircraft icon and this mesh use the same
 // observation and track. Atmospheric fog is disabled for high-altitude objects.
 function jet() {
   const group = new T.Group()
-  const paint = new T.MeshStandardMaterial({ color: 0xf8f9fc, fog: false, roughness: 0.43, side: T.DoubleSide })
+  const paint = new T.MeshStandardMaterial({
+    color: 0xf8f9fc,
+    fog: false,
+    roughness: 0.43,
+    side: T.DoubleSide,
+  })
   const accent = new T.MeshStandardMaterial({ color: 0x21516c, fog: false, side: T.DoubleSide })
   const body = new T.Mesh(new T.CapsuleGeometry(1.86, 30, 6, 12), paint)
   body.rotation.z = Math.PI / 2
@@ -143,6 +113,7 @@ function jet() {
 
 type Actor = {
   sample: Sample
+  detach?: () => void
   mesh: T.Group
   collider?: R.Collider
   target: T.Vector3
@@ -156,69 +127,19 @@ export class StreetTraffic {
   private tunnelMesh: T.Group
   private distance = 0
   private active = new Map<string, Actor>()
-  private displays = new Map<string, T.MeshBasicMaterial>()
-  private templates = new Map<string, T.Group>()
+  private displays = new Displays()
+  private aircraft = jet()
   private layer = new T.Group()
   constructor(
     scene: T.Scene,
     private walker: Walker,
-    finish: Finish,
+    private finish: Finish,
     private tracks: RailNetwork,
   ) {
-    finish['bus-display'] = new T.MeshBasicMaterial()
     this.layer.name = 'Moving traffic'
     scene.add(this.layer)
-    for (const [route, name] of Object.entries({
-      CA: 'CALIFORNIA ST',
-      PM: 'POWELL · MASON',
-      PH: 'POWELL · HYDE',
-      '1': '',
-      '1X': '',
-      Bus: '',
-      Trolleybus: '',
-    })) {
-      const b = new Batch(flat, finish),
-        mesh = new T.Group()
-      if (name) cableCar(b, name)
-      else bus(b, route)
-      b.build(mesh, false)
-      for (const child of mesh.children)
-        if (child instanceof T.Mesh && child.name !== 'shadow') child.receiveShadow = true
-      this.templates.set(route, mesh)
-    }
-    this.templates.set('Aircraft', jet())
-    for (const style of ['Metro', 'Streetcar', 'BART', 'Caltrain'] as const)
-      for (const lead of [true, false]) {
-        const group = new T.Group(),
-          b = new Batch(flat, finish)
-        train(b, style, lead)
-        b.build(group, false)
-        this.templates.set(style + (lead ? '' : '-coach'), group)
-      }
     this.tunnelMesh = bore(flat, finish)
     scene.add(this.tunnelMesh)
-  }
-  private display(route: string) {
-    let mat = this.displays.get(route)
-    if (!mat) {
-      const board = document.createElement('canvas')
-      board.width = 512
-      board.height = 80
-      const g = board.getContext('2d')!
-      g.fillStyle = '#11181b'
-      g.fillRect(0, 0, 512, 80)
-      g.fillStyle = '#ffba4a'
-      g.font = 'bold 60px monospace'
-      g.textBaseline = 'middle'
-      g.fillText(route, 18, 43, 125)
-      g.textAlign = 'right'
-      g.fillText(route === '1' || route === '1X' ? 'CALIFORNIA' : 'MUNI', 490, 43, 316)
-      const map = new T.CanvasTexture(board)
-      map.colorSpace = T.SRGBColorSpace
-      mat = new T.MeshBasicMaterial({ map, toneMapped: false })
-      this.displays.set(route, mat)
-    }
-    return mat
   }
   get actors() {
     return this.active.values()
@@ -237,29 +158,14 @@ export class StreetTraffic {
     for (const s of local) {
       const air = s.kind === 'air',
         cable = s.kind === 'cable'
-      const style: RailStyle | undefined =
-        s.kind === 'caltrain'
-          ? 'Caltrain'
-          : s.kind === 'bart'
-            ? 'BART'
-            : s.kind === 'tram'
-              ? s.route === 'F'
-                ? 'Streetcar'
-                : 'Metro'
-              : undefined
-      const busKey = trolleybus(s.route) ? 'Trolleybus' : 'Bus'
-      const name = air
-        ? 'Aircraft'
-        : (style ?? (cable || s.route === '1' || s.route === '1X' ? s.route : busKey))
-      const n = style === 'Caltrain' ? 7 : style === 'BART' ? 6 : style === 'Metro' ? 2 : 1
-      const size = style ? length[style] : cable ? 9.6 : 12
+      const [name, size, n] = equipment(s)
+      const rail = s.kind === 'tram' || s.kind === 'bart' || s.kind === 'caltrain'
       for (let j = 0; j < n; j++) {
-        const model = this.templates.get(name + (j ? '-coach' : ''))
-        if (!model) continue
+        const model = air ? this.aircraft : template(this.finish, name, size, j, n)
         const id = j ? s.id + '-coach-' + j : s.id
         let { x, z, dx, dz } = s
-        if (style && s.path && s.distance !== undefined) {
-          const car = carAlong(s.path, s.distance, size, j, n, style === 'Caltrain')
+        if ((rail || n > 1) && s.path && s.distance !== undefined) {
+          const car = carAlong(s.path, s.distance, size, j, n, s.kind === 'caltrain')
           x = car.x
           z = car.z
           dx = car.dx
@@ -285,13 +191,13 @@ export class StreetTraffic {
           dx = track.dx
           dz = track.dz
         } else if (!air) {
-          const lane = cable || s.kind === 'tram' ? 1.75 : style ? 2.25 : 1.46
+          const lane = cable || s.kind === 'tram' ? 1.75 : rail ? 2.25 : 1.46
           x -= dz * lane
           z += dx * lane
         }
         seen.add(id)
         let actor = this.active.get(id)
-        if (actor && actor.mesh.userData.type !== name) {
+        if (actor && actor.mesh.userData.variant !== model.userData.variant) {
           this.release(actor)
           this.active.delete(id)
           actor = undefined
@@ -299,15 +205,12 @@ export class StreetTraffic {
         const created = !actor
         if (!actor) {
           const mesh = model.clone()
-          mesh.name = s.route
-          const board = mesh.getObjectByName('bus-display')
-          if (board instanceof T.Mesh) board.material = this.display(s.route)
           mesh.userData.type = name
           mesh.userData.length = size
           this.layer.add(mesh)
           const collider = air
             ? undefined
-            : this.walker.world.createCollider(R.ColliderDesc.cuboid(size / 2, 1.57, style ? 1.42 : 1.21))
+            : this.walker.world.createCollider(R.ColliderDesc.cuboid(size / 2, 1.57, rail ? 1.42 : 1.21))
           actor = {
             sample: s,
             mesh,
@@ -318,10 +221,15 @@ export class StreetTraffic {
           }
           this.active.set(id, actor)
         }
+        if (!air && (created || signChanged(actor.sample, s))) {
+          actor.detach?.()
+          actor.mesh.name = s.route
+          actor.detach = this.displays.connect(actor.mesh, s)
+        }
         actor.sample = s
         actor.mesh.userData.underground = below
         actor.mesh.userData.source = s.source
-        const span = style ? size * 0.4 : 3
+        const span = rail ? size * 0.4 : 3
         const front = this.walker.at(x + dx * span, z + dz * span),
           back = this.walker.at(x - dx * span, z - dz * span)
         const slope = air ? (s.climb ?? 0) / Math.max(s.speed, 1) : below ? 0 : (front - back) / (span * 2)
@@ -344,6 +252,7 @@ export class StreetTraffic {
       }
   }
   private release(a: Actor) {
+    a.detach?.()
     this.layer.remove(a.mesh)
     if (a.collider) this.walker.world.removeCollider(a.collider, true)
     for (const part of a.mesh.children) if (part instanceof T.InstancedMesh) part.dispose()

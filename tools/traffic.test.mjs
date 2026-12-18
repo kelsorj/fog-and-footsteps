@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import gtfs from 'gtfs-realtime-bindings'
 import { flights, positions, predictions, sources } from '../server/feeds.mjs'
 import { Network, advanceOnRoute, along, serviceDay, runs, project } from '../src/traffic/service.ts'
-import { details } from '../src/traffic/details.ts'
+import { details, headsign } from '../src/traffic/details.ts'
 
 const { FeedMessage } = gtfs.transit_realtime
 const when = Date.parse('2026-12-17T08:16:47-08:00') / 1000
@@ -100,10 +100,32 @@ test('511 protobuf position replaces the scheduled trip and reverts when stale',
   const loc = current.find((o) => o.id === cable.id)
   assert.equal(loc.source, 'Position')
   assert.equal(loc.vehicleId, v.vehicles[0].id)
+  assert.deepEqual(headsign(loc), headsign(cable))
   assert.ok(Math.abs(loc.x) < 1)
   assert.ok(n.sample(when + 5).find((o) => o.id === cable.id).x < loc.x - 8)
   v.vehicles[0].at = when - 180
   assert.equal(n.sample(when).find((o) => o.id === cable.id).source, 'Schedule')
+})
+test('unmatched Muni fixes show their line without borrowing a terminal or next stop', () => {
+  const n = new Network(archive, atlas)
+  const nearby = n.sample(when).find((v) => v.route === 'CA' && Math.abs(v.x) < 50)
+  assert.ok(nearby.next && nearby.destination)
+  n.feeds.muni = {
+    timestamp: when,
+    vehicles: [
+      { id: 'cable', route: 'CA', lat: 37.79204, lon: -122.40917, at: when },
+      { id: 'metro', route: 'N', trip: 'unknown', lat: 37.761, lon: -122.482, at: when },
+    ],
+  }
+  const current = n.sample(when)
+  const cable = current.find((s) => s.id === 'muni-gps-cable')
+  const metro = current.find((s) => s.id === 'muni-gps-metro')
+  assert.equal(headsign(cable).title, 'CALIFORNIA')
+  assert.deepEqual(headsign(metro), { code: 'N', title: 'JUDAH', detail: '' })
+  for (const s of [cable, metro]) {
+    assert.equal(details(s, when).subtitle, '')
+    assert.equal(details(s, when).stats, '')
+  }
 })
 test('ADS-B decoding rejects grounded or stale flights and projects eastbound movement', () => {
   const n = new Network(archive, atlas)
@@ -289,4 +311,43 @@ test('Caltrain matches the service calendar, local trip window and report age', 
   assert.deepEqual(sample('18T05:10:01'), [])
   assert.ok(!sample('18T06:47:59').some((v) => v.id === 'caltrain-404'))
   assert.ok(sample('18T06:48:00').some((v) => v.id === 'caltrain-404' && v.source === 'Position'))
+})
+
+test('every scheduled pattern has a readable headsign and keeps its own route or line color', () => {
+  for (const schedule of Object.values(archive)) {
+    for (const [, key, destination] of schedule.patterns) {
+      const [kind, route, routeName] = schedule.routes[key]
+      const board = headsign({ kind, route, routeName, destination, id: '' })
+      assert.ok(board.title || board.code, route)
+      if (kind === 'bart') assert.ok(board.color, route)
+      if (kind === 'tram' || kind === 'bus') assert.equal(board.code, route)
+    }
+  }
+  const n = new Network(archive, atlas)
+  const train = n.sample(when).find((s) => s.route === 'N')
+  assert.equal(headsign(train).title, 'JUDAH')
+  assert.equal(headsign(train).detail, train.destination.toUpperCase())
+})
+
+test('terminals, short turns, and train numbers are formatted without losing station names', () => {
+  assert.equal(
+    headsign({ kind: 'bart', route: 'Blue-N', destination: 'SF / OAK Airport / Dublin/Pleasanton' }).title,
+    'DUBLIN/PLEASANTON',
+  )
+  assert.equal(
+    headsign({ kind: 'bart', route: 'Yellow-S', destination: 'San Francisco International Airport' }).title,
+    'SFO',
+  )
+  assert.equal(
+    headsign({ kind: 'tram', route: 'F', destination: 'Fisherman`s Wharf' }).title,
+    "FISHERMAN'S WHARF",
+  )
+  assert.equal(
+    headsign({ kind: 'caltrain', route: 'Limited', destination: 'San Francisco', id: 'caltrain-M404' }).code,
+    '404',
+  )
+  assert.equal(
+    headsign({ kind: 'bus', route: '38R', routeName: 'GEARY RAPID', destination: 'GEARY RAPID' }).detail,
+    '',
+  )
 })

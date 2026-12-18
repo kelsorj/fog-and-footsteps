@@ -342,7 +342,8 @@ function hydeBridge(b: Batch, player: Walker) {
   b.box(0x48494b, x, h - 0.07, z, 11, 0.14, 42)
   player.box(x, h - 0.32, z, 18.8, 0.64, 42)
   for (const s of [-1, 1]) {
-    b.box(0xc4bcac, x + 7.4 * s, h, z, 3.8, 0.14, 42)
+    b.box(0xc4bcac, x + 7.4 * s, h + 0.065, z, 3.8, 0.17, 42)
+    player.box(x + 7.4 * s, h + 0.065, z, 3.8, 0.17, 42)
     b.box(0xdad2c5, x + 9.2 * s, h + 0.61, -596, 0.44, 1.42, 33)
     player.box(x + 9.2 * s, h + 0.6, -596, 0.44, 1.4, 33)
     b.box(0xb6af9f, x, h - 3.25, -596 + 11.2 * s, 18.8, 6.35, 1.7)

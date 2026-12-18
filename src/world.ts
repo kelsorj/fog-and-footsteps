@@ -43,7 +43,7 @@ import { mastLots, towerFeet, sutroX, sutroZ } from './sutro'
 import { buildPlaza } from './hallidie'
 import { gradeHallidie, paving, plazaCell, plazaHeight, plazaSurface } from './hallidieSite'
 import { eraseCars } from './vehicleMasks'
-import { entrances, stairOpenings } from './stationAccess'
+import { access, entrances, stairOpenings } from './stationAccess'
 import * as T from 'three'
 import type * as R from '@dimforge/rapier3d-compat'
 import {
@@ -90,7 +90,10 @@ import { urbanTrees } from './trees'
 import { parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
-import { RailNetwork, type RailData } from './railNetwork'
+import { curbMesh } from './curbs'
+import { gutters, sidewalk } from './curbSurface'
+import { railHeight } from './railMesh'
+import { profiles, RailNetwork, type RailData } from './railNetwork'
 import { RailSurface, railDetails, railShelter } from './railSurface'
 
 type Info = { grid: number[]; size: number; tiles: string[]; areas: [string, Point[]][] }
@@ -172,6 +175,7 @@ function groundTexture(
   near: boolean,
   land: LandscapesMap,
   waterfront: Waterfront,
+  curbs: ReturnType<typeof curbMesh>,
 ) {
   const c = document.createElement('canvas')
   const n = near ? 1536 : 256
@@ -230,6 +234,7 @@ function groundTexture(
     }
   }
   g.lineCap = 'round'
+  if (curbs) gutters(g, curbs)
   // Keep the narrow parking aisles inside the mapped Marine Drive loop.
   if (x === -5750 && z === -3000) {
     const lot = block.details?.parking.find((p) => p.some(([a, b]) => a < -5520 && b < -2940))
@@ -818,12 +823,37 @@ export class CityWorld {
       if (obj instanceof T.InstancedMesh) obj.dispose()
       else if (obj instanceof T.Mesh) obj.geometry.dispose()
     })
-    for (const mat of entry.owned) {
-      mat.map?.dispose()
-      mat.dispose()
-    }
+    const textures = new Set(entry.owned.map((material) => material.map))
+    for (const map of textures) map?.dispose()
+    for (const mat of entry.owned) mat.dispose()
     this.loaded.delete(key)
     this.overview?.show(key, true)
+  }
+  private curbs(data: Block, x: number, z: number) {
+    const ground = (u: number, v: number) => this.terrain.at(u, v)
+    return curbMesh(
+      x,
+      z,
+      data.r,
+      data.details,
+      (cut) => {
+        for (const s of this.railways.at(x, z))
+          if (s.role !== 'tunnel') cut(s.a, s.b, profiles[s.kind].width / 2 + 0.65)
+        for (const { door } of access) {
+          const half = door.kind === 'lift' ? 1.15 : 2.7
+          const dx = Math.cos(door.angle) * half,
+            dz = Math.sin(door.angle) * half
+          cut([door.x - dx, door.z - dz], [door.x + dx, door.z + dz], 1.95)
+        }
+      },
+      (a, b) => railHeight(ground, a, b),
+      (u, v) =>
+        this.terrain.district(u, v) ||
+        plazaCell(u, v) ||
+        hydeDeck(u, v) !== undefined ||
+        creekDeck(u, v) !== undefined ||
+        (u > -5590 && u < -5440 && v > -2650 && v < -2500),
+    )
   }
   private install(key: string, data: Block, near: boolean) {
     if (this.loaded.get(key)?.near === near) return
@@ -833,7 +863,8 @@ export class CityWorld {
       z = j * 250
     const root = new T.Group()
     root.name = 'SF ' + key
-    const mat = groundTexture(data, x, z, near, this.land, this.waterfront)
+    const curbs = near ? this.curbs(data, x, z) : undefined
+    const mat = groundTexture(data, x, z, near, this.land, this.waterfront, curbs)
     if (near) {
       // The street canvas carries road layout. Tile the local asphalt up close
       // to retain pavement texture when a single map texel spans many pixels.
@@ -861,11 +892,18 @@ export class CityWorld {
     this.trackSurface.add(root, this.railways.at(x, z), x, z, (u, v) =>
       Math.max(this.terrain.at(u, v), hydeDeck(u, v) ?? creekDeck(u, v) ?? -Infinity),
     )
-    if (near)
+    if (near) {
+      if (curbs) {
+        const walk = sidewalk(curbs, x, z, mat, this.finish.concrete)
+        block.owned.push(walk.material)
+        root.add(walk)
+        block.colliders.push(this.player.ground(walk))
+      }
       block.colliders.push(
         this.player.ground(mesh),
         ...entrances(root, this.terrain, this.finish, this.player, x, z),
       )
+    }
     const b = new Batch(this.terrain, { ...this.finish })
     railDetails(b, this.railways, x, z)
     for (const item of data.b) {

@@ -46,6 +46,54 @@ function service(s: Sample) {
   }
 }
 
+const lineColors: Record<string, string> = {
+  Yellow: '#ffdf19',
+  Red: '#ff3931',
+  Green: '#29cf77',
+  Blue: '#258cff',
+  Orange: '#ff9534',
+}
+const cableLines: Record<string, string> = { CA: 'CALIFORNIA', PM: 'POWELL & MASON', PH: 'POWELL & HYDE' }
+const clean = (s: string) =>
+  s
+    .replace(/\x60/g, "'")
+    .replace(/\s\+\s/g, ' & ')
+    .trim()
+    .toUpperCase()
+
+export function trainNumber(s: Sample) {
+  return s.kind === 'caltrain' ? /^caltrain-M?(\d+)$/.exec(s.id)?.[1] : undefined
+}
+
+// Keep short turns. Multiple trips on the same line can have different terminals.
+export function headsign(s: Sample) {
+  const name = clean(s.routeName ?? '')
+  const to = clean(s.destination)
+  const route = clean(s.route)
+  if (s.kind === 'bart') {
+    const line = s.route.split('-')[0]
+    // GTFS separates via points with spaces around the slash. Keep the
+    // slashes within station names such as Dublin/Pleasanton intact.
+    const stop = to
+      .split(' / ')
+      .at(-1)!
+      .replace(/ \(CALTRAIN TRANSFER PLATFORM\)/, '')
+      .replace(/SAN FRANCISCO (INT'L|INTERNATIONAL) AIRPORT/, 'SFO')
+    return { code: '', title: stop || clean(line), detail: '', color: lineColors[line] }
+  }
+  if (s.kind === 'caltrain')
+    return {
+      code: trainNumber(s) ?? '',
+      title: to || route,
+      detail: to ? route.replace(/ (WEEKDAY|WEEKEND)$/, '') : '',
+    }
+  if (s.kind === 'cable')
+    return { code: '', title: cableLines[route] || name || route, detail: to === name ? '' : to }
+  if (s.kind === 'tram' && route === 'F') return { code: route, title: to || name, detail: '' }
+  const title = name || to
+  return { code: route, title, detail: title === to ? '' : to }
+}
+
 export function details(s: Sample, now: number) {
   const age = s.at === undefined ? '' : ' · ' + Math.max(0, Math.round(now - s.at)) + 's ago'
   if (s.kind === 'air') {
@@ -67,8 +115,7 @@ export function details(s: Sample, now: number) {
   const speed = s.source === 'Position' ? s.reportedSpeed : s.speed
   const mph =
     speed === undefined ? '' : Math.round(speed * 2.237) + ' mph' + (s.source === 'Position' ? '' : ' est.')
-  // The modified weekday calendar prefixes the same train numbers with M.
-  const number = (s.kind === 'caltrain' && /^caltrain-M?(\d+)$/.exec(s.id)?.[1]) || s.vehicleId
+  const number = trainNumber(s) || s.vehicleId
   return {
     badge: s.route,
     title: service(s),

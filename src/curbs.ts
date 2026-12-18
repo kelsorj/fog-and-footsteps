@@ -1,0 +1,210 @@
+import type { Point } from './geometry'
+import type { Street, StreetData } from './streetDetail'
+
+// One metre divides the terrain's five metre triangles exactly. All tiles
+// sample the same world grid, including their shared row of boundary points.
+const size = 250
+const stride = size + 1
+const height = 0.15
+const width = 3.3
+const unit = (x: number) => Math.max(0, Math.min(1, x))
+
+function sidewalkStreet(name: string, w: number) {
+  return w >= 4 && !/^(Hwy |I-\d+ |Christmas Tree Point Rd$|Twin Peaks Blvd$)| (Ramp|On|Off)$/.test(name)
+}
+
+// Minimum distance to a round-ended pavement stroke. Taking the minimum
+// across *all* roads removes the inside edges at T junctions, splits and
+// bends. Alleys and slips cut an opening even when they have no sidewalk.
+function stroke(
+  field: Float32Array,
+  x: number,
+  z: number,
+  u: number,
+  v: number,
+  radius: number,
+  margin: number,
+  bearings?: Float32Array,
+) {
+  const reach = radius + margin
+  const left = Math.max(0, Math.ceil(Math.min(x, u) - reach))
+  const right = Math.min(size, Math.floor(Math.max(x, u) + reach))
+  const top = Math.max(0, Math.ceil(Math.min(z, v) - reach))
+  const bottom = Math.min(size, Math.floor(Math.max(z, v) + reach))
+  const dx = u - x,
+    dz = v - z
+  const inverse = 1 / (dx * dx + dz * dz || 1)
+  const heading = Math.atan2(dz, dx)
+  for (let j = top; j <= bottom; j++) {
+    for (let i = left; i <= right; i++) {
+      const t = unit(((i - x) * dx + (j - z) * dz) * inverse)
+      const a = i - x - dx * t,
+        b = j - z - dz * t
+      const k = j * stride + i
+      const gap = Math.sqrt(a * a + b * b) - radius
+      const previous = field[k]
+      let nearest = Math.min(previous, gap)
+      if (bearings) {
+        // Round the inside corner where two roads meet. Parallel strokes,
+        // including the two sides of a divided boulevard, retain their width.
+        if (previous < 5 && Math.abs(previous - gap) < 3) {
+          const angle = Math.sin(bearings[k] - heading)
+          const blend = 3 * angle * angle
+          const overlap = blend - Math.abs(previous - gap)
+          if (overlap > 0) nearest -= (overlap * overlap) / (4 * blend)
+        }
+        if (gap < previous) bearings[k] = heading
+      }
+      // Snap the field once. Snapping individual intersections can move
+      // one end of a short edge onto a tile seam but leave its twin behind.
+      field[k] = Math.abs(nearest) < 0.0015 ? 0 : nearest
+    }
+  }
+}
+
+type Detail = Pick<StreetData, 'marks' | 'paths'>
+type Cut = (a: Point, b: Point, radius: number) => void
+
+export function curbMesh(
+  x: number,
+  z: number,
+  roads: Street[],
+  details: Detail | undefined,
+  clear: (cut: Cut) => void,
+  ground: (x: number, z: number) => number,
+  customSurface?: (x: number, z: number) => boolean,
+) {
+  if (!roads.some(([name, w]) => sidewalkStreet(name, w))) return
+  const distance = new Float32Array(stride * stride).fill(6)
+  const bearings = new Float32Array(distance.length)
+  const crossings = new Float32Array(distance.length).fill(4)
+  const clearance = new Float32Array(distance.length).fill(4)
+  const cut: Cut = ([a, b], [u, v], radius) => stroke(clearance, a - x, b - z, u - x, v - z, radius, 3)
+  for (const [name, w, path] of roads) {
+    const raised = sidewalkStreet(name, w)
+    for (let j = 1; j < path.length; j++) {
+      const [a, b] = path[j - 1],
+        [u, v] = path[j]
+      stroke(distance, a - x, b - z, u - x, v - z, w / 2, 5, bearings)
+      if (!raised) cut(path[j - 1], path[j], w / 2 + width)
+    }
+  }
+  // Use the full pedestrian routes, before the stripe ends were trimmed.
+  // Crossing lines end just inside the road. Carry the center of each
+  // landing into the sidewalk so a sloped approach can meet the paint.
+  for (const [a, b, u, v] of details?.marks ?? []) {
+    const scale = 1.4 / (Math.hypot(u - a, v - b) || 1)
+    const dx = (u - a) * scale,
+      dz = (v - b) * scale
+    stroke(crossings, a - x - dx, b - z - dz, u - x + dx, v - z + dz, 0, 4)
+  }
+  for (const [, w, p] of details?.paths ?? [])
+    for (let i = 1; i < p.length; i++) cut(p[i - 1], p[i], w / 2 + 0.35)
+  clear(cut)
+  if (customSurface) {
+    for (let j = 0; j <= size; j++)
+      for (let i = 0; i <= size; i++) {
+        const k = j * stride + i
+        if (distance[k] < 5 && distance[k] > -2 && customSurface(x + i, z + j)) clearance[k] = -1
+      }
+  }
+
+  const positions: number[] = [],
+    indices: number[] = [],
+    profile: number[] = []
+  const gutter: number[] = []
+  const nodes = new Int32Array(distance.length).fill(-1)
+  const edges = new Map<number, number>()
+  const bottom = new Map<number, number>()
+  // The back of the sidewalk feathers into the original grade. This
+  // preserves existing doorways without adding a second step behind them.
+  function vertex(i: number, j: number, d: number, gap: number, crossing: number) {
+    const id = positions.length / 3
+    const apron = unit(Math.max(0, crossing - 1.25) / 1.5 + Math.max(0, d) / 1.8)
+    const lift = height * unit((width - d) / 1.25) * unit(gap / 1.5) * apron
+    const y = ground(x + i, z + j)
+    positions.push(x + i, y + lift, z + j)
+    profile.push(d, lift, crossing)
+    return id
+  }
+  function node(k: number) {
+    if (nodes[k] < 0)
+      nodes[k] = vertex(k % stride, Math.floor(k / stride), distance[k], clearance[k], crossings[k])
+    return nodes[k]
+  }
+  // Split each triangle at the street edge. Cache cuts in either direction
+  // so the walk, curb face and Rapier collider share identical vertices.
+  function edge(a: number, b: number) {
+    const t = distance[a] / (distance[a] - distance[b])
+    if (t === 0) return node(a)
+    if (t === 1) return node(b)
+    const key = Math.min(a, b) * distance.length + Math.max(a, b)
+    const old = edges.get(key)
+    if (old !== undefined) return old
+    const id = vertex(
+      (a % stride) * (1 - t) + (b % stride) * t,
+      Math.floor(a / stride) * (1 - t) + Math.floor(b / stride) * t,
+      0,
+      clearance[a] * (1 - t) + clearance[b] * t,
+      crossings[a] * (1 - t) + crossings[b] * t,
+    )
+    edges.set(key, id)
+    return id
+  }
+  function foot(top: number) {
+    const h = profile[3 * top + 1]
+    if (!h) return top
+    const old = bottom.get(top)
+    if (old !== undefined) return old
+    const id = positions.length / 3
+    positions.push(positions[3 * top], positions[3 * top + 1] - h, positions[3 * top + 2])
+    profile.push(-1, 0, 4)
+    bottom.set(top, id)
+    return id
+  }
+  function face(a: number, b: number, c: number) {
+    if (a !== b && b !== c && a !== c && (profile[3 * a + 1] || profile[3 * b + 1] || profile[3 * c + 1]))
+      indices.push(a, b, c)
+  }
+  function triangle(a: number, b: number, c: number) {
+    const da = distance[a],
+      db = distance[b],
+      dc = distance[c]
+    if (Math.min(da, db, dc) >= width || Math.max(da, db, dc) <= 0) return
+    if (Math.max(clearance[a], clearance[b], clearance[c]) <= 0) return
+    if (Math.min(da, db, dc) > 0) {
+      face(node(a), node(b), node(c))
+      return
+    }
+    // Rotate to put the lone vertex (on either side) first.
+    if (db > 0 !== dc > 0) {
+      if (da > 0 === db > 0) [a, b, c] = [c, a, b]
+      else [a, b, c] = [b, c, a]
+    }
+    let p = edge(a, b),
+      q = edge(a, c)
+    if (distance[a] > 0) {
+      face(node(a), p, q)
+    } else {
+      face(p, node(b), node(c))
+      face(p, node(c), q)
+      const temp = p
+      p = q
+      q = temp
+    }
+    if (p === q) return
+    gutter.push(p, q)
+    const lo = foot(p),
+      hi = foot(q)
+    face(p, lo, q)
+    face(q, lo, hi)
+  }
+  for (let j = 0; j < size; j++)
+    for (let i = 0; i < size; i++) {
+      const k = j * stride + i
+      if (distance[k] >= 6 || distance[k] < -3) continue
+      triangle(k, k + stride, k + 1)
+      triangle(k + 1, k + stride, k + stride + 1)
+    }
+  if (indices.length) return { positions, indices, profile, gutter }
+}

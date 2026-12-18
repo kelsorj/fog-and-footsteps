@@ -1,3 +1,4 @@
+import { checkFleet } from './check-fleet.mjs'
 import assert from 'node:assert/strict'
 
 // Run in the same browser context so the reload also tests persisted docking.
@@ -166,6 +167,7 @@ export async function checkCity(page, base, reload = (url) => page.goto(url)) {
   assert.match(train, /Caltrain/)
   assert.match(train, /Timetable/)
   await page.screenshot({ path: '.cache/train-hover.jpg' })
+  await checkFleet(page)
   await page.evaluate(() => {
     demo.traffic.net.sample = () => []
   })
@@ -209,6 +211,30 @@ export async function checkCity(page, base, reload = (url) => page.goto(url)) {
     )
     assert.ok(Math.abs(motion.dy - 0.88) < 0.25 && motion.distance > 0.3, name + ' walk on generated terrain')
   }
+  // Cross California Street at the join between two independently
+  // streamed tiles, then check the lowered landing at Stockton Street.
+  const curb = await page.evaluate(async () => {
+    const { world, walker } = demo
+    await world.arrive(250, 7, true)
+    const walk = (z, direction) => {
+      walker.spawn(250, z)
+      const gap = () => {
+        const p = walker.position
+        return p.y - world.terrain.at(p.x, p.z)
+      }
+      const start = gap()
+      for (let i = 0; i < 82; i++) walker.tick(0, direction, 2.6)
+      return [direction * (walker.position.z - z), direction * (gap() - start), walker.grounded]
+    }
+    const { surfaceAt } = await import('/tools/park-ray.ts')
+    const surface = world.loaded.get('0_0').root.getObjectByName('Sidewalks and curbs')
+    const rise = (x, z) => surfaceAt(surface, x, z)[1] - world.terrain.at(x, z)
+    return { up: walk(7, 1), down: walk(10.8, -1), edge: rise(120, 9.1), ramp: rise(153, 10) }
+  })
+  for (const [distance, step, grounded] of [curb.up, curb.down]) {
+    assert.ok(distance > 2.8 && Math.abs(step - 0.15) < 0.03 && grounded, JSON.stringify(curb))
+  }
+  assert.ok(Math.abs(curb.edge - 0.15) < 0.01 && Math.abs(curb.ramp) < 0.05, JSON.stringify(curb))
   await page.keyboard.press('g')
   await page.getByRole('button', { name: 'Palace of Fine Arts' }).click()
   await page.waitForFunction(

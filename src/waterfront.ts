@@ -92,7 +92,9 @@ function bridgeDecks(b: Batch, walker: Walker) {
     walker.box(c.x, roadLevel - 0.6, c.z, c.length, 1.2, c.width, w.yaw)
     for (const side of [-1, 1]) {
       const d = side * (half - 0.12)
-      w.ledge(0xc0b7a7, 0, roadLevel - 0.03, c.length, 0.12, 2.51, side * (half - 1.25))
+      const walk = side * (half - 1.25)
+      w.ledge(0xc0b7a7, 0, roadLevel + 0.065, c.length, 0.17, 2.5, walk)
+      walker.box(...w.pt(0, roadLevel + 0.065, walk), c.length, 0.17, 2.5, w.yaw)
       w.ledge(0x506962, 0, 5.18, c.length, 0.18, 0.24, d)
       walker.box(...w.pt(0, 4.65, d), c.length, 1.2, 0.22, w.yaw)
       for (let u = 1 - c.length / 2; u <= c.length / 2; u += 3) w.ledge(0x506962, u, 4.68, 0.16, 1.12, 0.17, d)
