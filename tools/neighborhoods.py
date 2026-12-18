@@ -1,0 +1,122 @@
+"""Recent street and residential changes south of downtown."""
+
+import math
+
+import numpy as np
+import shapely as sh
+
+RETIRED = {
+    (323, 4522, 312, 4648),  # Arkansas service drive
+    (1617, 6523, 1661, 6645),  # Memory Lane at Fairfax
+    (1661, 6645, 1585, 6719),
+    (2599, 6127, 1204, 5391),  # Amador / Pier 96
+}
+ROUTES = [
+    ("Arkansas St", 5, [1435843069]),
+    ("Memory Ln", 7, [1151374873, 1292771817, 8916746]),
+]
+
+# Superseded rows within Hunters View Phase III and Potrero blocks A/B.
+# Leave houses on the opposite sides of Middle Point and Connecticut intact.
+OMIT = [
+    "0008307",
+    "0008338",
+    "0008930",
+    "0010046",
+    "0010284",
+    "0010347",
+    "0010379",
+    "0010693",
+    "0010724",
+    "0012512",
+    "0012587",
+    "0012705",
+    "0031462",
+    "0041691",
+    "0042173",
+    "0051668",
+    "0055992",
+    "0056501",
+    "0095294",
+    "0131277",
+    "0142402",
+    "0008247",
+    "0010297",
+    "0014862",
+    "0008357",
+    "0010247",
+    "0010414",
+    "0010427",
+    "0010569",
+    # The island already uses the newer road network. The former tank
+    # now overlaps Macalla and parking 1228080324. The old small Healy
+    # footprint cuts across both the private drive and footway 864160255.
+    "0005331",
+    "0092140",
+    # Two low survey returns centered in through streets (median heights
+    # 0.61 m and 0.10 m), also crossed by ways 23798318 and 29482568.
+    "0163985",
+    "0164922",
+    # Unconfirmed 2010 box at Rankin. Both street datasets put Kirkwood
+    # through its middle. Keep the current through route, no invented shed.
+    "0158481",
+]
+BLOCKS = {1569608993: "eve", 1503472415: "north", 1503472416: "south"}
+
+
+def building_plans(shells):
+    assert shells.keys() == BLOCKS.keys()
+    plans = {}
+    for key, name in BLOCKS.items():
+        p = shells[key]
+        if name == "eve":
+            # The map has a single outer ring. Model the two wings and
+            # courtyard within it. The setback dimensions are estimates.
+            def court(left, right, start, end):
+                return sh.Polygon(
+                    [
+                        (361 + u - v * 0.079, 4588 + v + u * 0.079)
+                        for u, v in (
+                            (left, start),
+                            (left, end),
+                            (right, end),
+                            (right, start),
+                        )
+                    ]
+                )
+
+            p = p.difference(court(-16, 16, -31, 31)).difference(court(-55, 55, -3, 3))
+        for i, q in enumerate(sorted(sh.get_parts(p), key=lambda a: a.centroid.y)):
+            # World walls use a clockwise exterior.
+            q = sh.orient_polygons(q.simplify(0.42), exterior_cw=True)
+            assert q.is_valid and not q.interiors
+            plans[name + str(i)] = np.round(q.exterior.coords[:-1], 2).tolist()
+    assert set(plans) == {"eve0", "eve1", "north0", "south0"}
+    return plans
+
+
+def low_structures(pages, lots):
+    # Do not downgrade a tall building based solely on its median, which
+    # can include a courtyard. Require an independent low first-return peak.
+    confirmed = {}
+    for page in pages:
+        for row in page:
+            h = float(row.get("hgt_median_m") or 0)
+            if not 0 < h <= 2 or not row.get("peak_1st_m") or not row.get("gnd_min_m"):
+                continue
+            peak = float(row["peak_1st_m"]) - float(row["gnd_min_m"])
+            if h <= peak <= 2:
+                confirmed[row["sf16_bldgid"].split(".")[-1]] = round(h, 2)
+    return {
+        b["id"]: confirmed[b.get("sourceId", b["id"])]
+        for b in lots
+        if b.get("sourceId", b["id"]) in confirmed
+        and math.isclose(b["top"] - b["base"], 9, abs_tol=0.01)
+    }
+
+
+def pier_access(survey, line):
+    # Preserve the full surveyed approach up to the gate. Continue along
+    # way 1351426232 past the small gatehouse, allowing 3 m to its wall.
+    points = [(x, z + 1.4) for x, z in line.coords]
+    return ["Amador", 5.6, [*survey[:2], *reversed(points), *survey[2:]], 1]

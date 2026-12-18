@@ -1,3 +1,4 @@
+import { checkDowntown } from './check-downtown.mjs'
 import { checkWaterfront } from './check-waterfront.mjs'
 import { checkAudit } from './check-audit.mjs'
 import { checkWest } from './check-west.mjs'
@@ -14,7 +15,11 @@ const district = JSON.parse(await readFile('public/city/district.json', 'utf8'))
 const heights = new Float32Array((await readFile('public/city/heights.bin')).buffer)
 assert.equal(heights.length, district.grid[2] * district.grid[3])
 assert.ok(heights.every(Number.isFinite))
-const server = await createServer({ server: { host: '127.0.0.1', port: 0 }, logLevel: 'error' })
+// A live reload during a walk aborts in-flight terrain and skyline requests.
+const server = await createServer({
+  server: { host: '127.0.0.1', port: 0, watch: null, hmr: false },
+  logLevel: 'error',
+})
 await server.listen()
 const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-gpu', '--ignore-gpu-blocklist'] })
 const errors = []
@@ -25,7 +30,23 @@ try {
   page.on('console', (m) => {
     if (m.type() === 'error') errors.push(m.text())
   })
-  page.on('requestfailed', (r) => errors.push('Failed ' + r.url()))
+  page.on('requestfailed', (r) => {
+    const reason = r.failure()?.errorText
+    // A checkCity reload can cancel a pending mocked service poll. Report
+    // all other failures, including cancellations outside those navigations.
+    if (reloading && reason === 'net::ERR_ABORTED' && new URL(r.url()).pathname.startsWith('/api/traffic/'))
+      return
+    errors.push(`Failed ${r.url()} (${reason})`)
+  })
+  let reloading = false
+  const reloadCity = async (url) => {
+    reloading = true
+    try {
+      await page.goto(url)
+    } finally {
+      reloading = false
+    }
+  }
   // Reproducible route checks use published service, even if live feeds
   // are temporarily down or a 511 token is configured on this machine.
   await page.route('**/api/traffic/*', (route) => route.fulfill({ json: { status: 'unavailable' } }))
@@ -210,10 +231,21 @@ try {
     'rifdanzz',
   ])
     assert.ok(creditText.includes(author), author)
+  // Wait for simulation progress, even if the first frame stalls during loading.
   await page.keyboard.down('w')
-  await page.waitForTimeout(550)
-  await page.keyboard.up('w')
-  await page.waitForTimeout(350)
+  try {
+    await page.waitForFunction((x) => demo.walker.position.x > x + 0.25, start.x, { timeout: 10000 })
+  } finally {
+    await page.keyboard.up('w')
+  }
+  await page.waitForFunction(
+    () => {
+      const { x, z } = demo.walker.velocity
+      return Math.hypot(x, z) < 0.02
+    },
+    null,
+    { timeout: 10000 },
+  )
   const moved = await state()
   assert.ok(moved.x > start.x + 0.25, 'keyboard movement')
   await page.mouse.move(950, 545)
@@ -401,7 +433,10 @@ try {
   assert.deepEqual(patch.facade, [64, 96, 128, 255])
   for (const pixel of [patch.vehicle, patch.edge]) {
     assert.equal(pixel[3], 255)
-    assert.ok(pixel.every((channel, i) => Math.abs(channel - patch.facade[i]) < 10), JSON.stringify(pixel))
+    assert.ok(
+      pixel.every((channel, i) => Math.abs(channel - patch.facade[i]) < 10),
+      JSON.stringify(pixel),
+    )
   }
   const catalog = JSON.parse(await readFile('public/world/photos.json', 'utf8')).catalog
   const { excluded } = JSON.parse(await readFile('public/facades/reviewed/reviewed.json', 'utf8'))
@@ -474,12 +509,13 @@ try {
   await atlas.keyboard.press('ArrowLeft')
   assert.equal(await atlas.locator('#building').textContent(), label)
   await atlas.close()
-  await checkCity(page, server.resolvedUrls.local[0])
+  await checkCity(page, server.resolvedUrls.local[0], reloadCity)
   await checkStations(page)
   await checkSites(page)
   await checkPark(page)
   await checkWest(page)
   await checkWaterfront(page)
+  await checkDowntown(page)
   await checkAudit(page)
   assert.deepEqual(errors, [])
   assert.ok(report.route < -293 && report.samples.length === 4, 'complete route')

@@ -1,3 +1,4 @@
+import { coveWater } from './pier70'
 import { paintKezar } from './kezarSite'
 import type { CityWorld } from './world'
 import { cx, cz, shore, palaceLots, hall, supports } from './palaceSite'
@@ -226,6 +227,13 @@ export class Inset {
       for (let i = 1; i < p.length; i++) g.lineTo(...p[i])
     }
     const r = Math.hypot(w, h) / 2 / s
+    if (Math.hypot(x + 670, z + 2050) < r + 270) {
+      for (const p of Object.values(this.world.land.spaces.data.harbor.piers)) {
+        g.beginPath()
+        draw(p)
+        g.fill()
+      }
+    }
     this.world.land.islands.paint(g, x - r, z - r, 2 * r, 2 * r, true)
     this.world.waterfront.inset(g, x, z, r)
     const roads = new Set<Segment>()
@@ -241,6 +249,7 @@ export class Inset {
           draw(p)
           g.fill()
         }
+        this.world.land.spaces.paint(g, i * 250, j * 250, true)
         g.fillStyle = '#293d48'
         g.beginPath()
         for (const b of data.b) {
@@ -250,6 +259,17 @@ export class Inset {
         }
         g.fill()
       }
+    if (Math.hypot(x - 1450, z - 3440) < r + 130) {
+      const yard = this.world.land.spaces.data.yard
+      g.fillStyle = '#476159'
+      for (const p of [yard.beach, yard.slip]) {
+        g.beginPath()
+        draw(p)
+        g.fill()
+      }
+      g.fillStyle = '#1b4d64'
+      g.fill(coveWater(yard.shore))
+    }
     this.world.land.waterMap(g, x - r, z - r, r * 2, r * 2, true)
     paintKezar(g, x - r, z - r, r * 2, r * 2, true)
     if (Math.hypot(x - cx, z - cz) < r + 170) {

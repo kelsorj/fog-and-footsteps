@@ -14,11 +14,15 @@ const read = (key) =>
   )
 const samples = read('sites')
 const sampleIds = new Set(samples.map((r) => r.id))
-const list = [...samples, ...read('coverage').leads.filter((r) => !sampleIds.has(r.id))]
+const { leads, rechecks } = read('coverage')
+const list = [...samples, ...[...leads, ...rechecks].filter((r) => !sampleIds.has(r.id))]
 const args = process.argv.slice(2)
 for (const arg of args) if (!list.some((r) => r.id === arg)) throw Error('Unknown review site ' + arg)
 fs.mkdirSync(out, { recursive: true })
-const server = await createServer({ server: { host: '127.0.0.1', port: 0, watch: null }, logLevel: 'error' })
+const server = await createServer({
+  server: { host: '127.0.0.1', port: 0, watch: null, hmr: false },
+  logLevel: 'error',
+})
 await server.listen()
 const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-gpu', '--ignore-gpu-blocklist'] })
 try {
@@ -76,10 +80,17 @@ try {
         cam.position.set(px, walker.at(px, pz) + 1.73, pz)
         cam.lookAt(px + Math.cos(a) * 40, cam.position.y + 2.35, pz + Math.sin(a) * 40)
       } else {
-        const u = x + h * 0.215,
+        const center = [x, y + Math.max(3, 0.37 * (aim - y)), z]
+        // An adjacent high-rise can hide a whole plaza in an oblique view.
+        // Match the flight camera's wall test and move over the feature.
+        let u = x + h * 0.215,
           v = z + h * 0.52
+        if (kind !== 'landmark' && walker.blocksView(center, [u, y + h, v])) {
+          u = x + 1
+          v = z + 2
+        }
         cam.position.set(u, Math.max(y + h, world.roofAt(u, v) + 35), v)
-        cam.lookAt(x, y + Math.max(3, 0.37 * (aim - y)), z)
+        cam.lookAt(...center)
         cam.near = 0.9
         cam.updateProjectionMatrix()
       }

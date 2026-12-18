@@ -6,11 +6,12 @@ import json
 from pathlib import Path
 
 import numpy as np
+import pier70
 import rasterio as rio
 import shapely as sh
 from planting import planting
 from rasterio.features import rasterize
-from street_rules import replaced
+from street_rules import replaced, retired_segments
 
 WORLD = Path("public/world")
 CORE = Path("public/city")
@@ -29,27 +30,40 @@ def bake(land_only=False):
     counts = []
     detail_path = WORLD / "street-detail.json"
     detail = json.loads(detail_path.read_text()) if detail_path.exists() else None
+    retired = retired_segments(detail) if detail else set()
     for key in keys:
         b = json.loads((WORLD / (key + ".json")).read_text())
         counts.append(len(b["b"]))
         buildings.extend(b["b"])
         parks.extend(p for p in b["p"] if len(p) >= 3)
         for name, width, line in b["r"]:
-            if detail and replaced(name, line):
+            if detail and replaced(name, line, retired):
                 continue
             path = tuple(map(tuple, line))
             roads[path] = max(width, roads.get(path, 0))
         trees.extend(b["t"])
+    spaces = json.loads((WORLD / "open-spaces.json").read_text())
     if detail:
         for _, width, line, _ in detail["roads"]:
             path = tuple(map(tuple, line))
             roads[path] = max(width, roads.get(path, 0))
+        planting_roads = roads.copy()
+        for p in spaces["works"]:
+            planting_roads[tuple(map(tuple, p))] = 8
+        landscape = json.loads((WORLD / "landscapes.json").read_text())
+        landscape["planting"].extend(spaces["trees"])
         trees, edits = planting(
             trees,
-            roads,
-            buildings,
+            planting_roads,
+            buildings
+            + [{"p": spaces["yard"][name]} for name in pier70.SHELLS.values()]
+            + [{"p": p} for p in spaces["sunnydale"].values()]
+            + [{"p": p} for p in spaces["harbor"]["sheds"].values()]
+            + [{"p": p} for p in spaces["housing"].values()]
+            + [{"p": detail["toll"]["patrol"]}]
+            + [{"p": spaces["fort"]["walls"]}],
             detail,
-            json.loads((WORLD / "landscapes.json").read_text()),
+            landscape,
             json.loads((WORLD / "islands.json").read_text()),
         )
         assert edits["add"].keys() <= set(keys)
@@ -74,6 +88,28 @@ def bake(land_only=False):
     surfaces.extend((sh.Polygon(p), 1) for p in waterfront["paving"])
     surfaces.append((sh.Polygon(waterfront["field"]), 2))
     surfaces.append((sh.Polygon(waterfront["creek"]), 0))
+    for key, tone in (
+        ("park", 2),
+        ("paving", 1),
+        ("wetland", 2),
+        ("grass", 2),
+        ("wood", 5),
+        ("garden", 5),
+        ("scrub", 2),
+        ("sand", 1),
+        ("beach", 1),
+        ("parking", 1),
+    ):
+        surfaces.extend((sh.Polygon(p[0], p[1:]), tone) for p in spaces[key])
+    surfaces.extend(
+        (sh.Polygon(f["rings"][0], f["rings"][1:]), 2) for f in spaces["fields"]
+    )
+    if detail:
+        surfaces.extend((sh.Polygon(p[0], p[1:]), 5) for p in detail["stairGardens"])
+        surfaces.extend(
+            (sh.LineString(p).buffer(w / 2), 1) for _, w, p, _ in detail["paths"]
+        )
+    surfaces.extend((sh.Polygon(spaces["yard"][key]), 1) for key in ("slip", "beach"))
     for path, width in roads.items():
         surfaces.append(
             (
@@ -109,6 +145,8 @@ def bake_buildings(buildings, counts, district, grid, info):
     west, north, nx, nz, res = info
     omit = set(json.loads((WORLD / "islands.json").read_text())["omit"])
     omit.update(json.loads((WORLD / "waterfront.json").read_text())["omit"])
+    spaces = json.loads((WORLD / "open-spaces.json").read_text())
+    omit.update(spaces["omit"])
     omit.add("0015294")  # overlapping 5th St ramp footprint, also omitted in world.ts
     blocks = []
     core = [
@@ -155,6 +193,9 @@ def bake_buildings(buildings, counts, district, grid, info):
         top = np.maximum(
             high + 2, levels + np.asarray([b["top"] - b["base"] for b in batch])
         )
+        for i, lot in enumerate(batch):
+            if lot["id"] in spaces["low"]:
+                top[i] = high[i] + spaces["low"][lot["id"]]
         # 25 cm horizontal offsets, 10 cm elevations and dimensions, angle in radians.
         rows = np.column_stack(
             (

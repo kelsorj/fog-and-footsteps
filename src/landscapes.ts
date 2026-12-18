@@ -1,3 +1,4 @@
+import type { OpenSpaces } from './openSpaces'
 import type { Islands } from './islands'
 import { summitGround, type Summit } from './twinPeaks'
 import type { WesternSites } from './landsEnd'
@@ -36,11 +37,11 @@ const style: [string, string, number?][] = [
   ['ruin', '#a3947c'],
   ['garden', '#608448'],
   ['forest', '#465f37'],
+  ['plaza', '#cbbca1'],
   ['lawn', '#8eaa5b'],
   ['flowers', '#cc9861'],
   ['stadium', '#77964b'],
   ['track', '#b09470'],
-  ['plaza', '#cbbca1'],
   ['field', '#7b9f57'],
   ['diamond', '#84a04f'],
   ['court', '#50818b'],
@@ -91,6 +92,8 @@ export class LandscapesMap {
     finish: Finish,
     private summit: Summit,
     readonly islands: Islands,
+    readonly spaces: OpenSpaces,
+    mallGround: Point[][],
   ) {
     this.va = new Set(data.west.campus)
     this.shapes = layer(data)
@@ -134,7 +137,7 @@ export class LandscapesMap {
     boatGrade(t)
     boathouse(scene, t, finish)
     sutro(scene, t, finish)
-    mall(scene, t, finish)
+    mall(scene, t, finish, mallGround)
     parking(
       data.features,
       this.shapes.filter((f) => f.key === 'parking').map((f) => f.path),

@@ -45,7 +45,7 @@ test('model and landing heights share a terrain datum independent of the old med
     assert.equal(lots.get(id).top, 5 + height)
     assert.ok(replacesFacade(id))
   }
-  for (const id of ['0007679', '0000060', '0001035', '0001104']) {
+  for (const id of ['0007679', '0000060', '0001035', '0001104', '0000909', '0000633']) {
     assert.ok(skylineLots.has(id) && replacesFacade(id) && !lots.has(id))
   }
   const office = lots.get('0001244')

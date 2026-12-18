@@ -20,7 +20,7 @@ export class Walker {
     this.controller.setMinSlopeSlideAngle(Math.PI / 4)
   }
   canEnter = (x: number, z: number) => true
-  at(x: number, z: number) {
+  at(x: number, z: number, _height?: number) {
     return this.terrain.at(x, z)
   }
   box(x: number, y: number, z: number, w: number, h: number, d: number, yaw: number | T.Quaternion = 0) {
@@ -84,7 +84,10 @@ export class Walker {
     this.position.add(delta)
     this.body.setNextKinematicTranslation(this.position)
     this.world.step()
-    if (this.position.y < this.at(this.position.x, this.position.z) - 5) this.spawn()
+    // A bridge deck is a valid landing height, but walking on the road
+    // underneath it is not a fall through the ground.
+    const p = this.position
+    if (p.y < this.at(p.x, p.z, p.y) - 5) this.spawn()
   }
   blocksView(a: V, b: V, ignore?: R.Collider) {
     const dir = new T.Vector3(...b).sub(new T.Vector3(...a))

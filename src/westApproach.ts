@@ -15,11 +15,19 @@ const concrete = 0xb6b5ac,
   stripe = 0xf6f4e3,
   asphalt = 0x54575b
 
-export function westApproach(b: Batch, scene: T.Scene, roads: ApproachRoad[], west: Point[]) {
+export function westApproach(
+  b: Batch,
+  scene: T.Scene,
+  roads: ApproachRoad[],
+  west: Point[],
+  title = 'Bay Bridge West Approach',
+) {
   const group = new T.Group()
-  group.name = 'Bay Bridge West Approach'
+  group.name = title
   for (const { name, points, supports } of roads) {
-    const main = /^(I-80|I-280|US 101|Central Freeway) (North|South|East|West)bound$/.test(name)
+    const main = /^(I-80|I-280|US 101|Central Freeway|Presidio Parkway) (North|South|East|West)bound$/.test(
+      name,
+    )
     const bus = name.startsWith('Transbay')
     const depth = main ? 1.65 : 1.15
     const angles = points.slice(1).map(([x, z], i) => Math.atan2(z - points[i][1], x - points[i][0]))

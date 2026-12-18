@@ -1,3 +1,4 @@
+import { bridge } from './goldenGate'
 import { atKezar, kezar, stadiumPoint } from './kezarSite'
 import { Subway } from './subway'
 import { stations, outside, agency } from './stationAccess'
@@ -15,7 +16,7 @@ import * as R from '@dimforge/rapier3d-compat'
 import { Batch, clamp, type V } from './geometry'
 import { materials } from './materials'
 import { Walker, STEP } from './physics'
-import { data, elevation, tile, bridge, ambientShade, type District } from './terrain'
+import { data, elevation, tile, ambientShade, type District } from './terrain'
 import { architecture } from './buildings'
 import { groves, park } from './trees'
 import { streets } from './streets'
@@ -364,6 +365,400 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     [
       'turnaround',
       { name: 'Powell cable car turnaround', x: 0.25, z: 836, yaw: -1.44, pitch: 0.02, zoom: 0 },
+    ],
+    ['beale-plaza', { name: '50 Beale Street Plaza', x: 1055, z: 228, yaw: -2.2, pitch: 0.04, zoom: 0 }],
+    ['salesforce-park', { name: 'Salesforce Park', x: 1021, z: 491, yaw: -2.19, pitch: 1.05, zoom: 0.86 }],
+    [
+      'transbay-hall',
+      { name: 'Transit Center · Fremont Street', x: 1080, z: 376, yaw: 0.935, pitch: 0.212, zoom: 0 },
+    ],
+    [
+      'moscone-west',
+      {
+        name: 'Moscone West · Fourth & Howard',
+        x: 406.99,
+        z: 1053.58,
+        yaw: -3.0436,
+        pitch: 0.5535,
+        zoom: 0.618,
+      },
+    ],
+    [
+      'moscone-south',
+      { name: 'Moscone South · Howard Street', x: 503.83, z: 967.37, yaw: 0.4079, pitch: 0.1888, zoom: 0.0 },
+    ],
+    [
+      'howard-bridges',
+      { name: 'Howard Street bridges', x: 507.41, z: 980.83, yaw: -0.6126, pitch: 0.6605, zoom: 0.577 },
+    ],
+    [
+      'howard-walk',
+      { name: 'Howard Street · east bridge', x: 500.12, z: 986.11, yaw: -0.646, pitch: 0.0753, zoom: 0.0 },
+    ],
+    [
+      'creativity',
+      { name: 'Children’s Creativity Museum', x: 504.99, z: 1054.2, yaw: 0.039, pitch: 0.7056, zoom: 0.527 },
+    ],
+    [
+      'carousel',
+      { name: 'LeRoy King Carousel', x: 435.23, z: 1051.65, yaw: -0.0286, pitch: 0.1152, zoom: 0.0 },
+    ],
+    [
+      'sfmoma',
+      { name: 'SFMOMA · Third Street', x: 584.98, z: 813.49, yaw: -0.9974, pitch: 0.6025, zoom: 0.48 },
+    ],
+    [
+      'sfmoma-oculus',
+      { name: 'SFMOMA · brick entrance', x: 564.15, z: 827.34, yaw: -0.6269, pitch: 0.3034, zoom: 0.0 },
+    ],
+    [
+      'sfmoma-east',
+      { name: 'SFMOMA · Howard Street', x: 690.5, z: 843.23, yaw: -2.9589, pitch: 0.4841, zoom: 0.427 },
+    ],
+    [
+      'minna',
+      { name: 'Minna Street · Fifth to Mary', x: 105, z: 1115, yaw: 2.5161, pitch: 0.008, zoom: 0.0 },
+    ],
+    ['ross-alley', { name: 'Ross Alley', x: 217, z: -391, yaw: 1.577, pitch: 0.043, zoom: 0.0 }],
+    [
+      'broadway-east',
+      { name: 'Broadway Tunnel · Chinatown', x: -34, z: -602, yaw: 3.057, pitch: 0.2161, zoom: 0.182 },
+    ],
+    [
+      'broadway-west',
+      { name: 'Broadway Tunnel · Russian Hill', x: -757, z: -595, yaw: 0.0, pitch: 0.251, zoom: 0.232 },
+    ],
+    [
+      'four-blocks',
+      { name: 'Embarcadero Center · four towers', x: 1031, z: -165, yaw: 2.3727, pitch: 0.5587, zoom: 1.1 },
+    ],
+    [
+      'commercial-walk',
+      { name: 'Commercial Street · west entrance', x: 770, z: -155, yaw: -0.0127, pitch: 0.0934, zoom: 0.0 },
+    ],
+    [
+      'front-link',
+      { name: 'Front Street · promenade', x: 926, z: -155.8, yaw: 0.0715, pitch: 0.1024, zoom: 0.0 },
+    ],
+    [
+      'davis-link',
+      { name: 'Davis Street · lower level', x: 1031, z: -180, yaw: 1.5708, pitch: 0.108, zoom: 0.0 },
+    ],
+    [
+      'drumm-link',
+      { name: 'Drumm Street · east crossing', x: 1138, z: -179, yaw: 1.6345, pitch: 0.9719, zoom: 0.456 },
+    ],
+    [
+      'portsmouth',
+      { name: 'Kearny Street · Portsmouth Square', x: 423, z: -269, yaw: -0.48, pitch: 0.6696, zoom: 0.577 },
+    ],
+    [
+      'park-tower',
+      { name: 'Park Tower · Beale Street', x: 1225, z: 372, yaw: -2.8066, pitch: 0.88, zoom: 1.086 },
+    ],
+    [
+      'saint-george',
+      { name: 'Saint George Alley', x: 394.3, z: 116, yaw: 1.5687, pitch: -0.0017, zoom: 0.0 },
+    ],
+    ['decker', { name: 'Decker Alley', x: -206, z: 1783, yaw: -0.7419, pitch: 0.7103, zoom: 0.28 }],
+    [
+      'grove-block',
+      { name: 'Grove Street · Opera House', x: -1291, z: 1364, yaw: 0.0, pitch: 0.0788, zoom: 0.0 },
+    ],
+    [
+      'webster-bridge',
+      { name: 'Webster Street · Japan Center', x: -2052, z: 424, yaw: 1.3734, pitch: 0.1013, zoom: 0.0 },
+    ],
+    ['cottage-row', { name: 'Cottage Row', x: -2106, z: 310, yaw: -1.5708, pitch: 0.1445, zoom: 0.0 }],
+    [
+      'long-bridge',
+      { name: 'Long Bridge Street · Mission Bay', x: 902, z: 2528, yaw: -0.9299, pitch: 0.8902, zoom: 0.771 },
+    ],
+    [
+      'campus-path',
+      { name: 'City College · Wellness Center', x: -4762, z: 6987, yaw: -1.0204, pitch: 0.6387, zoom: 0.597 },
+    ],
+    [
+      'winston',
+      { name: 'Winston Drive · west portal', x: -7129, z: 6170, yaw: 0.155, pitch: 0.0438, zoom: 0.0 },
+    ],
+    [
+      'winston-east',
+      { name: 'Winston Drive · east portal', x: -7016, z: 6186, yaw: -2.9442, pitch: 0.0028, zoom: 0.0 },
+    ],
+    ['toll-plaza', { name: 'Golden Gate · toll plaza', x: -5533, z: -2602, yaw: 0.9330, pitch: 0.5910, zoom: 0.463 }],
+    ['toll-lanes', { name: 'Golden Gate · southbound lanes', x: -5536, z: -2611, yaw: 1.0122, pitch: 0.0458, zoom: 0.000 }],
+    ['bridge-patrol', { name: 'Bridge Patrol', x: -5512, z: -2534, yaw: -2.2502, pitch: 0.4784, zoom: 0.392 }],
+    ['toll-tunnel', { name: 'Toll Plaza Tunnel', x: -5456, z: -2605, yaw: 2.5930, pitch: -0.0106, zoom: 0.000 }],
+    ['girard', { name: 'Presidio Parkway · Girard Road', x: -3536, z: -1780, yaw: -1.8816, pitch: 0.6795, zoom: 0.661 }],
+    ['girard-under', { name: 'Girard Road · under US 101', x: -3522, z: -1805, yaw: -0.5494, pitch: 0.0397, zoom: 0.000 }],
+    ['girard-exit', { name: 'US 101 · Marina Boulevard ramps', x: -3454, z: -1832, yaw: 2.5329, pitch: 0.5738, zoom: 0.486 }],
+    ['macalla', { name: 'Macalla Road · bend', x: 3837, z: -1560, yaw: 0.5962, pitch: 0.1415, zoom: 0.000 }],
+    ['healy', { name: 'Healy Avenue · east bend', x: 4522, z: -1612, yaw: -2.6779, pitch: 0.4725, zoom: 0.257 }],
+    ['potrero-eve', { name: 'EVE Community Village', x: 314, z: 4581, yaw: -2.3019, pitch: 0.5467, zoom: 0.563 }],
+    ['arkansas', { name: 'Arkansas Street · service drive', x: 312, z: 4611, yaw: -1.5084, pitch: 0.1636, zoom: 0.000 }],
+    ['memory-lane', { name: 'Memory Lane · Fairfax Avenue', x: 1657, z: 6651, yaw: -0.4354, pitch: 0.7326, zoom: 0.631 }],
+    ['memory-north', { name: 'Hunters View · north block', x: 1671, z: 6576, yaw: 0.7153, pitch: 0.3113, zoom: 0.269 }],
+    ['memory-south', { name: 'Hunters View · south block', x: 1649, z: 6700, yaw: -1.4869, pitch: 0.4734, zoom: 0.404 }],
+    ['pier-96', { name: 'Pier 96 · Amador gate', x: 2316, z: 6152, yaw: -1.5143, pitch: 0.5562, zoom: 0.306 }],
+    ['medical-center', { name: 'Medical Center Way', x: -4636, z: 2601, yaw: 2.4009, pitch: 0.1285, zoom: 0.000 }],
+    ['connecticut', { name: 'Connecticut Street', x: 495, z: 3467, yaw: 1.6539, pitch: 0.1151, zoom: 0.000 }],
+    ['kirkwood', { name: 'Kirkwood Avenue · Rankin Street', x: 269, z: 5712, yaw: 0.8023, pitch: -0.0007, zoom: 0.000 }],
+    ['cooper-alley', { name: 'Cooper Alley', x: 358.1, z: -367, yaw: -1.5658, pitch: -0.007, zoom: 0.0 }],
+    ['zeno', { name: 'Zeno Place', x: 1317, z: 642, yaw: 0.9346, pitch: 0.0291, zoom: 0.0 }],
+    [
+      'filbert-west',
+      { name: 'Filbert Steps · Pioneer Park', x: 440, z: -1017.3, yaw: 0.01, pitch: 0.22, zoom: 0.0 },
+    ],
+    [
+      'filbert-steps',
+      { name: 'Filbert Steps · gardens', x: 646, z: -1027.7, yaw: -3.1249, pitch: 0.22, zoom: 0.0 },
+    ],
+    [
+      'filbert-bend',
+      { name: 'Filbert Steps · lower turn', x: 665, z: -1027, yaw: -2.8083, pitch: 0.592, zoom: 0.326 },
+    ],
+    ['greenwich-steps', { name: 'Greenwich Steps', x: 596, z: -1124, yaw: 3.1416, pitch: 0.22, zoom: 0.0 }],
+    [
+      'greenwich-bend',
+      { name: 'Greenwich Steps · east landing', x: 660, z: -1129, yaw: -2.7283, pitch: 0.6046, zoom: 0.354 },
+    ],
+    [
+      'fort-mason-lanes',
+      { name: 'Fort Mason · service lanes', x: -1255.5, z: -1633, yaw: -2.1157, pitch: 0.9262, zoom: 0.695 },
+    ],
+    ['birmingham', { name: 'Birmingham Road', x: -3459, z: -1662, yaw: -1.0089, pitch: 0.8724, zoom: 0.594 }],
+    ['catherine', { name: 'Catherine Court', x: -1441, z: 3571.1, yaw: 0.0861, pitch: 0.01, zoom: 0.0 }],
+    [
+      'treat-end',
+      { name: 'Treat Avenue · Mistral Street', x: -953, z: 3449, yaw: 2.4669, pitch: 0.9371, zoom: 0.427 },
+    ],
+    ['vulcan', { name: 'Vulcan Stairway', x: -3221, z: 2694.5, yaw: -2.9655, pitch: 0.22, zoom: 0.0 }],
+    ['monument-way', { name: 'Monument Way', x: -3761, z: 2756, yaw: -3.0073, pitch: 0.9659, zoom: 0.4 }],
+    [
+      'copper-alley',
+      { name: 'Copper Alley', x: -3642.4, z: 3387.4, yaw: -0.6261, pitch: -0.0968, zoom: 0.0 },
+    ],
+    ['lamson', { name: 'Lamson Lane', x: -3263.5, z: 3142, yaw: -1.4978, pitch: -0.2164, zoom: 0.0 }],
+    ['ohlone', { name: 'Ohlone Way', x: -3239, z: 5774, yaw: 0.0526, pitch: 0.8725, zoom: 0.651 }],
+    ['hamerton', { name: 'Hamerton Avenue', x: -3483, z: 5955, yaw: 1.9513, pitch: 0.22, zoom: 0.0 }],
+    ['ingleside-path', { name: 'Ingleside Path', x: -5897, z: 6575, yaw: -0.9391, pitch: 0.0899, zoom: 0.0 }],
+    [
+      'parkmerced-approach',
+      { name: 'Parkmerced · service drive', x: -6956, z: 7187, yaw: 1.2341, pitch: 0.9712, zoom: 0.43 },
+    ],
+    [
+      'tiled-steps',
+      { name: '16th Avenue Tiled Steps', x: -6231.5, z: 3028.6, yaw: 0.1063, pitch: 0.22, zoom: 0.0 },
+    ],
+    [
+      'moraga-walk',
+      { name: 'Moraga Street · 7th to 8th', x: -5405, z: 3104, yaw: 1.2068, pitch: 0.8643, zoom: 0.489 },
+    ],
+    [
+      'park-golf',
+      {
+        name: 'Golden Gate Park · golf course drive',
+        x: -8945,
+        z: 1132,
+        yaw: 1.916,
+        pitch: 0.7765,
+        zoom: 0.607,
+      },
+    ],
+    ['hyde-pier', { name: 'Hyde Street Pier', x: -735, z: -1887, yaw: -0.2729, pitch: 0.69, zoom: 0.877 }],
+    [
+      'hyde-gate',
+      { name: 'Hyde · museum approach', x: -735, z: -1884, yaw: -1.5708, pitch: -0.03, zoom: 0.0 },
+    ],
+    [
+      'jones-wharf',
+      { name: 'Jones at Jefferson', x: -441, z: -1864, yaw: -2.3342, pitch: 0.7026, zoom: 0.58 },
+    ],
+    [
+      'pier-47',
+      { name: 'Pier 47 · Al Scoma Way', x: -465, z: -1917, yaw: -1.8119, pitch: 0.68, zoom: 0.852 },
+    ],
+    [
+      'scoma-walk',
+      { name: 'Pier 47 · waterside path', x: -521, z: -1974, yaw: -0.7291, pitch: 0.4453, zoom: 0.375 },
+    ],
+    [
+      'pier-45',
+      { name: 'Pier 45 · sheds and apron', x: -435, z: -2108, yaw: -2.1619, pitch: 0.6122, zoom: 0.897 },
+    ],
+    ['pampanito', { name: 'USS Pampanito', x: -295, z: -2019, yaw: 2.559, pitch: 0.408, zoom: 0.358 }],
+    [
+      'hyde-harbor',
+      { name: 'Hyde Street Harbor', x: -735, z: -1887, yaw: 2.2448, pitch: 0.5937, zoom: 0.676 },
+    ],
+    ['edgardo', { name: 'Edgardo Place', x: 277, z: -1196, yaw: -3.1241, pitch: -0.0344, zoom: 0.0 }],
+    ['reno-stairs', { name: 'Reno Place steps', x: 459, z: -812, yaw: 1.5486, pitch: 0.8175, zoom: 0.375 }],
+    ['san-antonio', { name: 'San Antonio Place', x: 409, z: -766, yaw: -2.6422, pitch: 1.181, zoom: 0.427 }],
+    ['redfield', { name: 'Redfield Alley', x: -347, z: -985, yaw: 0.4266, pitch: 1.2875, zoom: 0.502 }],
+    ['attridge', { name: 'Attridge Alley', x: -474, z: -1032, yaw: -1.8805, pitch: 1.1325, zoom: 0.408 }],
+    ['houston-steps', { name: 'Houston Street steps', x: -437, z: -1395, yaw: 0.0, pitch: -0.22, zoom: 0.0 }],
+    ['goldberg', { name: 'Goldberg Lane', x: -2163, z: -191, yaw: 1.5708, pitch: 1.1354, zoom: 0.354 }],
+    [
+      'broderick',
+      { name: 'Broderick · winding drive', x: -2939, z: -625, yaw: -1.7154, pitch: 0.8264, zoom: 0.591 },
+    ],
+    [
+      'locust',
+      { name: 'Locust · California Street passage', x: -3799, z: 9, yaw: 1.5708, pitch: -0.001, zoom: 0.0 },
+    ],
+    [
+      'pacific-ave',
+      { name: 'Pacific at Locust', x: -3880, z: -474, yaw: -1.4056, pitch: 1.1638, zoom: 0.628 },
+    ],
+    [
+      'thomas-ave',
+      { name: 'Presidio · Thomas Avenue', x: -4545, z: -1102, yaw: -2.1056, pitch: 0.7471, zoom: 0.729 },
+    ],
+    ['pinar', { name: 'Pinar Lane', x: -3035, z: 853, yaw: -0.0713, pitch: 1.2127, zoom: 0.476 }],
+    ['vista-steps', { name: 'Vista Lane steps', x: -3845, z: 3828, yaw: 1.5375, pitch: 0.9446, zoom: 0.502 }],
+    [
+      'glen-walk',
+      { name: 'Glen Park · Chenery footpath', x: -3077, z: 5945, yaw: -1.2737, pitch: 1.0484, zoom: 0.521 },
+    ],
+    [
+      'west-access',
+      { name: 'West Access Road', x: -2507, z: 8492, yaw: -2.8753, pitch: 0.9179, zoom: 0.718 },
+    ],
+    [
+      'sunnydale',
+      { name: 'Sunnydale · Santos Street', x: -2159, z: 8594, yaw: 0.5233, pitch: 0.8, zoom: 1.044 },
+    ],
+    [
+      'sunnydale-hub',
+      { name: 'The Hub at Sunnydale', x: -2052, z: 8652, yaw: -0.8669, pitch: 0.6042, zoom: 0.375 },
+    ],
+    ['amani', { name: 'Amani and Nia', x: -2046, z: 8655, yaw: 2.8623, pitch: 0.6499, zoom: 0.56 }],
+    [
+      'malosi',
+      { name: '290 Malosi · Sunrise Way', x: -2214, z: 8827, yaw: -0.5942, pitch: 0.6031, zoom: 0.618 },
+    ],
+    ['golden-gate', { name: 'Golden Gate Bridge', x: -5487, z: -2799, yaw: -2.471, pitch: 0.53, zoom: 1.26 }],
+    [
+      'gate-approach',
+      { name: 'US 101 · south approach', x: -5568, z: -2679, yaw: -2.1214, pitch: 0.76, zoom: 0.834 },
+    ],
+    ['fort-arch', { name: 'Fort Point Arch', x: -5552, z: -2937, yaw: 3.0389, pitch: 0.68, zoom: 0.656 }],
+    ['fort-point', { name: 'Fort Point', x: -5567, z: -2937, yaw: -2.4347, pitch: 0.76, zoom: 0.512 }],
+    [
+      'sally-port',
+      { name: 'Fort Point · sally port', x: -5566, z: -2935, yaw: -2.0344, pitch: 0.1748, zoom: 0.0 },
+    ],
+    [
+      'fort-court',
+      { name: 'Fort Point · parade ground', x: -5578, z: -2961, yaw: -2.3162, pitch: 0.2786, zoom: 0.0 },
+    ],
+    ['fort-light', { name: 'Fort Point Light', x: -5590, z: -2970, yaw: 2.7468, pitch: 0.58, zoom: 0.375 }],
+    [
+      'marine-drive',
+      { name: 'Marine Drive · turnaround', x: -5537, z: -2915, yaw: -2.3778, pitch: 0.5254, zoom: 0.411 },
+    ],
+    ['pier-70', { name: 'Pier 70 · shipyard', x: 1634, z: 4052, yaw: -2.352, pitch: 0.86, zoom: 1.086 }],
+    [
+      'loft-roof',
+      { name: 'Building 12 · roof monitors', x: 1637, z: 4025, yaw: -2.5899, pitch: 0.425, zoom: 0.48 },
+    ],
+    [
+      'loft-entry',
+      { name: 'Building 12 · Maryland entrance', x: 1642, z: 4017, yaw: -2.433, pitch: 0.22, zoom: 0.0 },
+    ],
+    [
+      'frame-15',
+      { name: '22nd Street · Building 15', x: 1524, z: 4044, yaw: 0.0535, pitch: 0.094, zoom: 0.0 },
+    ],
+    [
+      'shops-21',
+      { name: '21st Street · west workshops', x: 1450, z: 3899, yaw: -2.0257, pitch: 0.5004, zoom: 0.408 },
+    ],
+    [
+      'iron-works',
+      { name: '20th Street · machine shop', x: 1503, z: 3762, yaw: 0.7157, pitch: 0.4834, zoom: 0.438 },
+    ],
+    [
+      'maryland',
+      { name: 'Maryland Street · north approach', x: 1655, z: 3804, yaw: 1.6695, pitch: 0.016, zoom: 0.0 },
+    ],
+    [
+      'louisiana',
+      {
+        name: 'Louisiana Street · brick and concrete',
+        x: 1543,
+        z: 3909,
+        yaw: 0.6018,
+        pitch: 0.4203,
+        zoom: 0.362,
+      },
+    ],
+    ['crane-cove', { name: 'Crane Cove Park', x: 1411, z: 3522, yaw: 2.8128, pitch: 0.5891, zoom: 0.683 }],
+    [
+      'keel-park',
+      { name: 'Slipway 4 · Keel Park', x: 1402, z: 3595, yaw: -1.0197, pitch: 0.0111, zoom: 0.0 },
+    ],
+    ['crane-beach', { name: 'Crane Cove Beach', x: 1408, z: 3430, yaw: 0.7188, pitch: 0.078, zoom: 0.0 }],
+    [
+      'station-a',
+      { name: 'Georgia Lane · Station A', x: 1473, z: 4249, yaw: -0.6066, pitch: 0.6136, zoom: 0.506 },
+    ],
+    [
+      'sophie-maxwell',
+      { name: 'Sophie Maxwell Building', x: 1621, z: 4227, yaw: 2.53, pitch: 0.4719, zoom: 0.375 },
+    ],
+    [
+      'power-stack',
+      { name: 'Potrero Power Station · stack', x: 1681, z: 4348, yaw: -0.764, pitch: 0.3909, zoom: 0.58 },
+    ],
+    ['yerba-gardens', { name: 'Yerba Buena Gardens', x: 445, z: 894, yaw: 0.872, pitch: 0.88, zoom: 0.735 }],
+    ['mlk-memorial', { name: 'MLK Memorial waterfall', x: 456, z: 889, yaw: 0.91, pitch: 0.047, zoom: 0 }],
+    ['union-square', { name: 'Union Square', x: 70, z: 487, yaw: -1.81, pitch: 0.95, zoom: 0.59 }],
+    ['dewey', { name: 'Dewey Monument', x: 73, z: 505, yaw: -1.602, pitch: 0.39, zoom: 0 }],
+    ['civic-plaza', { name: 'Civic Center Plaza', x: -958, z: 1260, yaw: -2.62, pitch: 0.723, zoom: 0.675 }],
+    [
+      'city-hall',
+      { name: 'San Francisco City Hall', x: -1021, z: 1259, yaw: -2.71, pitch: 0.52, zoom: 0.568 },
+    ],
+    [
+      'city-hall-steps',
+      { name: 'City Hall · Polk Street', x: -945, z: 1260, yaw: Math.PI, pitch: 0.23, zoom: 0 },
+    ],
+    [
+      'stockton-crossing',
+      { name: 'Stockton & O’Farrell', x: 146, z: 633, yaw: -Math.PI / 2, pitch: 1.53, zoom: 0.305 },
+    ],
+    [
+      'hyde-lombard',
+      { name: 'Hyde & Lombard', x: -735, z: -1235, yaw: -Math.PI / 2, pitch: 1.47, zoom: 0.316 },
+    ],
+    ['cathedral', { name: 'St. Mary’s Cathedral', x: -1546, z: 588, yaw: 2.225, pitch: 0.696, zoom: 0.642 }],
+    [
+      'geary-plaza',
+      { name: 'Cathedral · Geary approach', x: -1546, z: 540, yaw: Math.PI / 2, pitch: 0.345, zoom: 0 },
+    ],
+    [
+      'peace-plaza',
+      { name: 'Japantown Peace Plaza', x: -1910, z: 465, yaw: 2.118, pitch: 0.92, zoom: 0.404 },
+    ],
+    [
+      'peace-pagoda',
+      { name: 'Peace Pagoda · Post Street', x: -1907, z: 445, yaw: 1.951, pitch: 0.355, zoom: 0 },
+    ],
+    ['music-concourse', { name: 'Music Concourse', x: -5431, z: 1527, yaw: 2.57, pitch: 0.83, zoom: 0.994 }],
+    ['de-young', { name: 'de Young Museum', x: -5500, z: 1459, yaw: -2.46, pitch: 0.75, zoom: 0.693 }],
+    [
+      'hamon-tower',
+      { name: 'Hamon Observation Tower', x: -5450, z: 1362, yaw: 2.949, pitch: 0.426, zoom: 0 },
+    ],
+    [
+      'living-roof',
+      { name: 'California Academy of Sciences', x: -5374, z: 1592, yaw: 1.04, pitch: 0.94, zoom: 0.701 },
+    ],
+    [
+      'bandshell',
+      { name: 'Spreckels Temple of Music', x: -5501, z: 1571, yaw: 2.571, pitch: 0.093, zoom: 0 },
     ],
     ['downtown', { name: 'Downtown skyline', x: 822, z: 180, yaw: -0.29, pitch: 0.47, zoom: 1.125 }],
     ['coit', { name: 'Coit Tower', x: 464, z: -1137, yaw: 1.433, pitch: 0.455, zoom: 0 }],
@@ -974,7 +1369,7 @@ function run(
             ? 'Lake Merced Boathouse'
             : Math.hypot(x + 4440, z - 3427) < 95
               ? 'Sutro Tower'
-              : Math.hypot(x + 7010, z - 6090) < 188
+              : !atStop && Math.hypot(x + 7010, z - 6090) < 188
                 ? 'Stonestown Galleria'
                 : Math.hypot(x + 8330, z - 6540) < 450
                   ? 'TPC Harding Park'

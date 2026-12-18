@@ -71,6 +71,32 @@ Open `/audit/index.html` on the game server to filter [the review](docs/landmark
 
 | Shortcut | View |
 | --- | --- |
+| `/audit/index.html#downtown` | [Ten paired views](docs/landmark-review.md#downtown-from-transbay-to-civic-center) from 50 Beale Street to City Hall |
+| `/audit/index.html#howard` | [13 paired views](docs/landmark-review.md#howard-street-to-broadway) of Moscone, the garden bridge, SFMOMA, downtown lanes and both Broadway Tunnel portals |
+| `/audit/index.html#passages` | [16 paired views](docs/landmark-review.md#embarcadero-center-to-winston-drive) from Embarcadero Center through Chinatown and Japantown to Stonestown |
+| `/#commercial-walk`, `/#front-link`, `/#davis-link`, `/#winston` | Climb to the promenade, start on the elevated crossing, walk underneath on Davis or follow Winston Drive under the mall |
+| `/audit/index.html#shipyard` | [14 paired views](docs/landmark-review.md#pier-70-and-crane-cove) across Pier 70, Crane Cove and Potrero Power Station |
+| `/#frame-15`, `/#crane-cove`, `/#power-stack` | Walk under the steel frame on 22nd, look over the beach or fly above the power plant |
+| `/audit/index.html#gate` | [Eight paired views](docs/landmark-review.md#golden-gate-bridge-and-fort-point) from the Golden Gate Bridge to the Marine Drive turnaround |
+| `/#fort-arch`, `/#sally-port`, `/#fort-court` | Inspect the steel arch, walk through Fort Point’s entrance or start inside the courtyard |
+| `/audit/index.html#wharf` | [Eight paired views](docs/landmark-review.md#fishermans-wharf-neighborhood-lanes-and-sunnydale) of Hyde Street Pier, Pier 47, Pier 45 and the fishing harbor |
+| `/audit/index.html#lanes` | 14 paired views of neighborhood passages, alleys and stairs, including the covered walk at `/#locust` |
+| `/audit/index.html#village` | Five paired views of West Access Road, Santos, the Hub and Sunnydale housing |
+| `/audit/index.html#hillwalks` | [22 paired views](docs/landmark-review.md#hill-walks-and-rights-of-way) of Telegraph Hill, downtown alleys, service lanes and the 16th Avenue Tiled Steps |
+| `/audit/index.html#parkway` | [Seven paired views](docs/landmark-review.md#golden-gate-toll-plaza-and-girard-road) of the toll lanes, pedestrian tunnel, Girard Road and elevated parkway |
+| `/audit/index.html#blocks` | [Eleven paired views](docs/landmark-review.md#neighborhood-streets-and-building-heights) of Yerba Buena Island, Potrero Hill, Hunters View, Pier 96, the Inner Sunset and Bayview |
+| `/audit/index.html#roads` | [Street and building overlaps](docs/landmark-review.md#street-overlaps) ranked by length with footprint diagrams, game links and notes |
+| `/#howard-bridges`, `/#sfmoma`, `/#broadway-west` | Walk under the two Howard Street bridges, see the museum from Third or check the Hyde Street overpass |
+| `/audit/index.html#crosstown` | [Eleven paired views](docs/landmark-review.md#crosstown-from-stockton-to-golden-gate-park) covering crossings, St. Mary’s Cathedral, Peace Plaza and the Music Concourse |
+| `/#cathedral`, `/#geary-plaza` | [Cathedral roof](public/audit/views/cathedral.jpg) and walk from Geary Boulevard |
+| `/#peace-plaza`, `/#peace-pagoda` | [Japantown plaza](public/audit/views/peace-plaza.jpg) and the five tiers of the pagoda |
+| `/#music-concourse`, `/#de-young`, `/#hamon-tower`, `/#living-roof`, `/#bandshell` | [Museum approaches](public/audit/views/music-concourse.jpg), observation tower, Academy of Sciences and stage |
+| `/#beale-plaza` | [Seating and pedestrian approaches](public/audit/views/beale-plaza.jpg) at 50 Beale Street |
+| `/#salesforce-park`, `/#transbay-hall` | [Roof garden](public/audit/views/salesforce-park.jpg) and the walk underneath on Fremont Street |
+| `/#yerba-gardens`, `/#mlk-memorial` | Great Lawn and the [waterfall](public/audit/views/mlk-memorial.jpg) |
+| `/#union-square`, `/#dewey` | Plaza and [Dewey Monument](public/audit/views/dewey.jpg) |
+| `/#civic-plaza`, `/#city-hall`, `/#city-hall-steps` | Civic Center Plaza, [dome](public/audit/views/city-hall.jpg) and approach from Polk Street |
+| `/audit/index.html#surfaces` | 133 parks and playing fields with before and after measurements and game views |
 | `/audit/index.html#west` | 57 numbered stops from Treasure Island to the southern city line |
 | `/audit/index.html#waterfront` | [10 before-and-after views](docs/landmark-review.md#ferry-building-to-mission-bay) from the Ferry Building to Chase Center |
 | `/#ferry-building`, `/#harry-bridges`, `/#embarcadero-plaza`, `/#ferry-plaza` | [Clock tower](public/audit/views/harry-bridges.jpg) showing San Francisco time, plazas and ferry slips |
@@ -138,13 +164,22 @@ Press **G** to choose a view or append its shortcut to the game URL.
 
 The tower proportions follow the [SF Planning section drawing](https://sfplanning.s3.amazonaws.com/archives/documents/6728-Sutro%20Tower%20DEIR%2008-0517%281%29.pdf#page=42). The [mall](src/stonestown.ts) uses the outlines of three surveyed buildings. The [Hallidie model](src/hallidie.ts) uses the [Public Works plan](https://sfpublicworks.org/sites/default/files/2025-08/Hallidie%20Plaza_First%20Open%20House_2025_07_23_webpage.pdf#page=8) to approximate the sunken plaza separately from street level. Exterior details, tenants, trees, vehicles and dock dimensions are illustrative. Cars in the lots do not indicate live occupancy. Walk along the dock toward the [boathouse](https://www.pacificrowingclub.org/contact-us), turn right and take the gangway to shore. Open water blocks walking and landing.
 
-The [local landscape database](public/world/landscapes.json) uses [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). To rebuild, install `tools/requirements.txt`, generate the world tiles, save the [BBBike San Francisco extract](https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf) as `.cache/SanFrancisco.osm.pbf` and run `.venv/bin/python tools/landscapes.py`. The script uses local feature IDs and checks the island in Blue Heron Lake, the three Lake Merced basins, the 18 Lincoln Park holes and the 27 Harding and Fleming holes. Check the source IDs if the map changes. The game serves the included database locally. The [island](public/world/islands.json) and [waterfront](public/world/waterfront.json) data use the same extract and license. After rebuilding the landscape, refresh the layers in this order. Keep the full overview step when building replacements change so old buildings disappear from the distant view too.
+The [local landscape database](public/world/landscapes.json) uses [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). To rebuild, install `tools/requirements.txt`, generate the world tiles, save the [BBBike San Francisco extract](https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf) as `.cache/SanFrancisco.osm.pbf` and run `.venv/bin/python tools/landscapes.py`. The script uses local feature IDs and checks the island in Blue Heron Lake, the three Lake Merced basins, the 18 Lincoln Park holes and the 27 Harding and Fleming holes. Check the source IDs if the map changes. The game serves the included database locally. The [island](public/world/islands.json), [waterfront](public/world/waterfront.json) and [open space](public/world/open-spaces.json) data use the same extract and license.
+
+The open-space rebuild also needs the [2021 ESA WorldCover v200](https://doi.org/10.5281/zenodo.7254221) tile for the Bay Area. It supplies approximate vegetation where mapped surfaces are missing at Candlestick Point, Fort Mason and the Presidio. The game uses the processed polygons locally. See [credits](public/credits.html#citywide) and [review notes](docs/landmark-review.md#shoreline-parks-and-presidio-parkway).
+
+After rebuilding the landscape, refresh the layers in this order. Street detail also reads `public/transit/map.json` to check inset alignment. The open-space step reads [DataSF building heights](https://data.sf.gov/d/ynuv-fyni) through the cache at `.cache/facades/city-*.json` and downloads missing pages. It also downloads the [USGS elevation tile for the distant Marin Headlands](https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1/TIFF/current/n38w123/USGS_1_n38w123.tif) to `.cache/USGS_1_n38w123.tif` on first use. Keep the full overview step when building replacements change so old buildings disappear from the distant view too.
 
 ```sh
 .venv/bin/python tools/islands.py
 .venv/bin/python tools/street_detail.py
 .venv/bin/python tools/audit_freeways.py
 .venv/bin/python tools/waterfront.py
+mkdir -p .cache/cover
+tile=ESA_WorldCover_10m_2021_v200_N36W123_Map.tif
+curl -fL --retry 2 "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/$tile" -o ".cache/cover/$tile"
+echo "cd255268fb81c7073bf10e5325e1d11c601dde5dc5ccd9c1f0b40a8bcb8a9b29  .cache/cover/$tile" | shasum -a 256 -c -
+.venv/bin/python tools/open_spaces.py
 .venv/bin/python tools/overview.py
 npm run audit:city
 npm run review:city

@@ -65,7 +65,7 @@ test('All city tiles were screened, all neighborhood samples and leads have loca
         .join(' = '),
     )
   const sites = read('sites'),
-    { tiles, leads } = read('coverage')
+    { tiles, leads, rechecks } = read('coverage')
   assert.deepEqual(Object.keys(tiles).sort(), json('world/index').tiles.sort())
   const names = new Set(atlas.labels.map(([name]) => name))
   assert.equal(names.size, 41)
@@ -73,8 +73,12 @@ test('All city tiles were screened, all neighborhood samples and leads have loca
     for (const kind of ['landmark', 'open', 'junction'])
       assert.equal(sites.filter((s) => /^\d+-/.test(s.id) && s.name === n && s.kind === kind).length, 1)
   }
+  for (const row of [...leads, ...rechecks]) {
+    assert.ok(row.initial <= row.coverage && row.coverage <= 100, row.id)
+    assert.ok(existsSync('public/audit/previous/' + row.id + '.jpg'), row.id)
+  }
   const ids = new Set()
-  for (const { id } of [...sites, ...leads]) {
+  for (const { id } of [...sites, ...leads, ...rechecks]) {
     assert.ok(!ids.has(id) && existsSync('public/audit/views/' + id + '.jpg'), id)
     ids.add(id)
   }
@@ -312,4 +316,340 @@ test('Waterfront additions have one footprint per part and retire both solid roo
   for (const id of ['1204801755', '1311373439', '1311373437', '1204801750']) {
     assert.ok(data.lots.some((l) => l.id === 'osm-' + id))
   }
+})
+
+test('Paint clears shared curb ramps citywide without moving or turning any mapped route', () => {
+  const bands = new Map()
+  const cells = new Set()
+  for (const mark of data.marks) {
+    const [x, z, u, v, style] = mark
+    const length = Math.hypot(u - x, v - z)
+    const dx = (u - x) / length,
+      dz = (v - z) / length
+    const cell = map.tile(Math.floor(x / 250) + '_' + Math.floor(z / 250), []).details
+    cells.add(cell)
+    const paint = cell.paint[cell.marks.indexOf(mark)]
+    const [a, b, c, d, kind] = paint
+    assert.equal(kind, style)
+    for (const [p, q] of [
+      [a, b],
+      [c, d],
+    ]) {
+      assert.ok(Math.abs((p - x) * dz - (q - z) * dx) < 1e-6)
+      const along = (p - x) * dx + (q - z) * dz
+      assert.ok(along >= -1e-6 && along <= length + 1e-6)
+    }
+    const span = (c - a) * dx + (d - b) * dz
+    assert.ok(span >= 2 - 1e-6)
+    bands.set(paint, {
+      x: (a + c) / 2,
+      z: (b + d) / 2,
+      axes: [
+        [dx, dz],
+        [-dz, dx],
+      ],
+      half: span / 2,
+    })
+  }
+  // Independently check the four separating axes of each pair of paint rectangles.
+  const radius = (r, x, z) =>
+    r.half * Math.abs(r.axes[0][0] * x + r.axes[0][1] * z) +
+    1.5 * Math.abs(r.axes[1][0] * x + r.axes[1][1] * z)
+  for (const { paint } of cells) {
+    for (let i = 0; i < paint.length; i++)
+      for (let j = 0; j < i; j++) {
+        const a = bands.get(paint[i]),
+          b = bands.get(paint[j])
+        if (Math.hypot(a.x - b.x, a.z - b.z) > a.half + b.half + 3) continue
+        assert.ok(
+          [...a.axes, ...b.axes].some(
+            ([x, z]) => Math.abs((a.x - b.x) * x + (a.z - b.z) * z) >= radius(a, x, z) + radius(b, x, z),
+          ),
+          'Overlapping paint at ' + paint[i] + ' and ' + paint[j],
+        )
+      }
+  }
+})
+
+test('The two Presidio tunnels leave pedestrian ground clear on the street, inset and overview maps', () => {
+  const [west, north, width, , step] = json('world/index').grid
+  const ground = readFileSync('public/world/land.bin')
+  const atlas101 = atlas.streets.filter((_, i) => atlas.names[i].startsWith('Hwy 101 '))
+  const assertGap = (lines, x) => {
+    for (const p of lines) {
+      for (let i = 1; i < p.length; i++) {
+        const [a, z] = p[i - 1]
+        const [b, v] = p[i]
+        if (Math.max(z, v) < -1950 || Math.min(z, v) > -1650) continue
+        assert.ok((x - a) * (x - b) > 0, 'Surface line across tunnel at ' + x)
+      }
+    }
+  }
+  for (const [x, z] of [
+    [-3890, -1840],
+    [-3890, -1855],
+    [-4510, -1800],
+    [-4510, -1815],
+  ]) {
+    assertGap(atlas101, x)
+    const key = Math.floor(x / 250) + '_' + Math.floor(z / 250)
+    assertGap(
+      tile(key)
+        .roads.filter(([n]) => n.startsWith('Hwy 101 '))
+        .map((r) => r[2]),
+      x,
+    )
+    const pixel = ground[Math.round((x - west) / step) + width * Math.round((z - north) / step)]
+    assert.ok(pixel !== 3 && pixel !== 4, 'Road in overview at ' + [x, z])
+  }
+  const visible = atlas101.filter((p) => p.some(([x, z]) => x < -4200 && x > -4300 && z < -1700))
+  assert.equal(visible.length, 2, 'both directions are visible between the tunnels')
+  const halleck = tile('-15_-8').roads.find(([n]) => n === 'Halleck St')
+  assert.ok(
+    halleck?.[2].some(([x, z]) => Math.hypot(x + 3705, z + 1958) < 2),
+    'Halleck reaches Mason',
+  )
+})
+
+test('Broadway stops at both bores while the smaller streets continue across Russian Hill', () => {
+  assert.ok(!atlas.names.includes('Robert C Levy Tunl'))
+  const roads = tile('-2_-3').roads
+  assert.ok(!roads.some(([name]) => name === 'Robert C Levy'))
+  const upper = roads.filter(([name]) => name === 'Broadway')
+  assert.ok(upper.length > 0)
+  assert.ok(upper.every(([, w, p]) => w < 7 && p.every(([, z]) => z < -604)))
+  const mouths = data.roads.filter(([name, , , lanes]) => name === 'Broadway' && lanes === 2)
+  for (const x of [-679, -93]) {
+    const endpoints = mouths.flatMap(([, , p]) => [p[0], p.at(-1)]).filter(([u]) => Math.abs(u - x) < 1)
+    assert.equal(endpoints.length, 2)
+    assert.ok(Math.abs(endpoints[0][1] - endpoints[1][1]) > 8)
+  }
+  assert.ok(!mouths.some(([, , p]) => p.some(([x]) => x > -678 && x < -94)))
+})
+
+test('Downtown alleys use the same narrow centerlines on the ground and inset', () => {
+  for (const [key, old, name] of [
+    ['0_-2', 'Ross', 'Ross Aly'],
+    ['1_0', 'Mark', 'Mark Ln'],
+    ['0_0', 'Emma', 'Emma St'],
+    ['0_-2', 'Old Chinatown', 'Old Chinatown Ln'],
+  ]) {
+    const roads = tile(key).roads
+    assert.ok(!roads.some(([n]) => n === old))
+    const alleys = roads.filter(([n]) => n === name)
+    assert.ok(alleys.length > 0)
+    assert.ok(alleys.every(([, w, p]) => w <= 3.5 && atlas.streets.includes(p)))
+  }
+  assert.ok(!atlas.names.includes('Lick Pl'))
+})
+
+test('Superseded streets disappear from the inset and ground tiles together', () => {
+  const raw = json('transit/map')
+  const key = (p) => [...p[0], ...p.at(-1)].map(Math.round).join()
+  const old = new Set(data.retired.map((p) => p.join()))
+  const updated = { streets: raw.streets, names: raw.names }
+  const revisions = new StreetDetail(data, updated)
+  const current = new Set(updated.streets)
+  const found = new Set()
+  raw.streets.forEach((p, i) => {
+    const id = data.insetAliases[key(p)] ?? key(p)
+    if (!old.has(id)) return
+    found.add(id)
+    assert.ok(!current.has(p), id)
+    const [x, z, u, v] = id.split(',').map(Number)
+    const entry = [
+      raw.names[i],
+      6,
+      [
+        [x, z],
+        [u, v],
+      ],
+    ]
+    assert.ok(
+      !revisions.tile(Math.floor(x / 250) + '_' + Math.floor(z / 250), [entry]).roads.includes(entry),
+      id,
+    )
+  })
+  assert.equal(old.size, 1007)
+  assert.deepEqual(found, old)
+})
+
+test('Walkways stay separate from roads and both directions pass through Stonestown', () => {
+  assert.ok(data.paths.some((r) => r[3] === 'steps'))
+  assert.ok(data.paths.some((r) => r[3] === 'cycleway' && r[0] === 'Fulton St'))
+  for (const row of data.paths) {
+    const [[x, z]] = row[2]
+    const { roads, details } = tile(Math.floor(x / 250) + '_' + Math.floor(z / 250))
+    assert.ok(details.paths.includes(row))
+    assert.ok(atlas.streets.includes(row[2]))
+    assert.ok(!roads.some((r) => r[2] === row[2]))
+  }
+  const winston = tile('-29_24').roads.filter(
+    ([name, , p]) => name === 'Winston Dr' && p.some(([x]) => x < -7100) && p.some(([x]) => x > -7040),
+  )
+  assert.equal(winston.length, 2)
+  assert.deepEqual(winston.map(([, , p]) => Math.sign(p.at(-1)[0] - p[0][0])).sort(), [-1, 1])
+})
+
+test('Pier 70 has a continuous 22nd Street and only mapped finished roads reach the inset', () => {
+  const across = data.roads.filter(([name, , p]) => name === '22nd St' && p.some(([x]) => x >= 1305))
+  assert.equal(across.length, 5)
+  const junctions = new Map()
+  for (const [, , p] of across) {
+    assert.ok(atlas.streets.includes(p))
+    for (const end of [p[0], p.at(-1)]) junctions.set(end.join(), (junctions.get(end.join()) ?? 0) + 1)
+  }
+  assert.deepEqual([...junctions.values()].sort(), [1, 1, 2, 2, 2, 2])
+  assert.ok(tile('6_16').roads.some(([name, , p]) => name === '22nd St' && p[0][0] === 1543.5))
+  assert.ok(!tile('6_16').roads.some(([name, , p]) => name.startsWith('Humboldt') && p[0][0] > 1500))
+  assert.ok(!atlas.streets.some((p, i) => atlas.names[i] === 'Humboldt St' && p[0][0] > 1500))
+  const { works } = json('world/open-spaces')
+  assert.equal(works.length, 6)
+  const lines = new Set(atlas.streets.map((p) => JSON.stringify(p)))
+  for (const p of works) assert.ok(!lines.has(JSON.stringify(p)))
+})
+
+test('US 101 ends on land at the Golden Gate abutment and leaves Marine Drive at ground level', () => {
+  const { fort, omit, headlands } = json('world/open-spaces')
+  assert.ok(omit.includes('0000856') && fort.court.length > 10)
+  assert.equal(headlands[4].length % headlands[3], 0)
+  const approaches = data.roads.filter(([name, , p]) => name.startsWith('Hwy 101 ') && p[0][1] < -2500)
+  assert.equal(approaches.length, 4)
+  const toll = data.roads.filter(([name]) => name === 'Golden Gate Toll Plaza')
+  assert.equal(toll.length, 8)
+  assert.equal(data.toll.booths.length, 8)
+  assert.equal(data.toll.islands.length, 8)
+  const south = approaches.find(([name]) => name === 'Hwy 101 Southbound')[2]
+  for (const [, width, p, lanes] of toll) {
+    assert.equal(lanes, 1)
+    assert.ok(width > 3 && width < 4)
+    assert.deepEqual(p[0], south.at(-1))
+    assert.deepEqual(p.at(-1), toll[0][2].at(-1))
+    assert.ok(p.every(([, z]) => z >= -2696))
+  }
+  for (const [, , p, lanes] of approaches) {
+    assert.equal(lanes, 3)
+    assert.ok(p.every(([, z]) => z >= -2696))
+  }
+  const { roads } = tile('-23_-12')
+  assert.equal(roads.filter(([name]) => name === 'Marine Dr').length, 4)
+  assert.ok(!roads.some(([n]) => n.startsWith('Hwy 101 ')))
+  const [west, north, width, , step] = json('world/index').grid
+  const ground = readFileSync('public/world/land.bin')
+  for (const [x, z] of [
+    [-5610, -2960],
+    [-5615, -2850],
+  ]) {
+    const v = ground[Math.round((x - west) / step) + width * Math.round((z - north) / step)]
+    assert.ok(v !== 3 && v !== 4, 'US 101 across fort in overview')
+  }
+})
+
+test('The wharf uses the three remaining sheds, working pier and harbor basins', () => {
+  const { harbor, omit } = json('world/open-spaces')
+  assert.deepEqual(Object.keys(harbor.sheds).sort(), ['restaurant', 'shedA', 'shedB', 'shedD'])
+  for (const id of ['0000164', '0000166', '0000201', '0003032', '0000150']) assert.ok(omit.includes(id))
+  assert.equal(harbor.water.length, 3)
+  assert.ok(harbor.docks.length >= 40)
+  const [[x, z], [u, v]] = harbor.sub
+  assert.ok(Math.abs(Math.hypot(x - u, z - v) - 94) < 2)
+  for (const name of ['Pier 45', 'Al Scoma Way', 'West Access Rd']) {
+    const rows = data.roads.filter((r) => r[0] === name)
+    assert.ok(rows.length)
+    for (const row of rows) {
+      const [[x, z]] = row[2]
+      assert.ok(tile(Math.floor(x / 250) + '_' + Math.floor(z / 250)).roads.some((r) => r[2] === row[2]))
+      assert.ok(atlas.streets.includes(row[2]))
+    }
+  }
+})
+
+test('Stairs and passages remain walks and the Locust passage has two separate wings', () => {
+  for (const name of ['Reno Pl', 'Vista Ln', 'Houston St'])
+    assert.ok(data.paths.some((r) => r[0] === name && r[3] === 'steps'))
+  for (const name of ['Pinar Ln', 'Goldberg Ln', 'Locust St', 'Redfield Aly'])
+    assert.ok(data.paths.some((r) => r[0] === name && r[3] === 'footway'))
+  const wings = data.groundPlans['0006129']
+  assert.equal(wings.length, 2)
+  const bounds = wings.map((p) => p.map(([x]) => x)).sort((a, b) => Math.min(...a) - Math.min(...b))
+  assert.ok(Math.max(...bounds[0]) < -3800 && Math.min(...bounds[1]) > -3798)
+})
+
+test('Sunnydale keeps replacement blocks and the access road separate from the retired rows', () => {
+  const { sunnydale, omit } = json('world/open-spaces')
+  for (const key of ['hub', 'amani', 'nia', 'malosi', 'cielo', 'luca'])
+    assert.ok(sunnydale[key].length >= 4, key)
+  for (const id of ['0006210', '0012672', '0002304', '0169300']) assert.ok(omit.includes(id))
+  const bypass = data.roads.find((r) => r[0] === 'West Access Rd')[2]
+  assert.ok(bypass.length >= 6 && Math.abs(bypass.at(-1)[1] - 8580) < 1)
+})
+
+test('Girard carries local traffic under two distinct Presidio Parkway decks', () => {
+  const decks = data.parkway
+  assert.equal(decks.length, 4)
+  assert.equal(new Set(decks.map((d) => d.name)).size, 4)
+  const roads = tile('-14_-8').roads
+  assert.ok(roads.some(([name]) => name === 'Girard Rd'))
+  for (const { name, points, supports } of decks) {
+    const i = atlas.names.lastIndexOf(name)
+    assert.deepEqual(
+      atlas.streets[i],
+      points.map(([x, z]) => [x, z]),
+      name,
+    )
+    assert.ok(points.every((p) => p.every(Number.isFinite)))
+    for (const [index] of supports) assert.ok(index > 0 && index < points.length - 1)
+    // All four structures have physical approaches at both ends.
+    for (const [x, z] of [points[0], points.at(-1)]) {
+      assert.ok(
+        data.roads.some(([, , p]) => p.some(([u, v]) => Math.hypot(u - x, v - z) < 0.18)),
+        name + ' detached at ' + [x, z],
+      )
+    }
+  }
+  for (const [name, x, z] of [
+    ['Southbound', -3499, -1819.5],
+    ['Northbound', -3483, -1829.5],
+  ]) {
+    const { points } = decks.find((r) => r.name === 'Presidio Parkway ' + name)
+    assert.ok(points.some(([u, v, h]) => Math.hypot(x - u, z - v) < 2.5 && h > 9.8))
+    assert.ok(
+      !roads.some(
+        ([, , p]) =>
+          p.some(([u, v]) => Math.hypot(u - x, v - z) < 2.5) &&
+          p.some(([u, v]) => Math.hypot(u - x, v - z) > 160),
+      ),
+    )
+  }
+  assert.ok(!tile('-23_-11').roads.some(([name]) => name === 'Toll Plaza Tunnel'))
+  assert.equal(atlas.names.filter((name) => name === 'Toll Plaza Tunnel').length, 1)
+})
+
+test('Street review includes updated ground plans and excludes superseded survey roofs', () => {
+  const { omit, housing, low } = json('world/open-spaces')
+  const previous = [
+    '0006698',
+    '0001323',
+    '0005331',
+    '0092140',
+    '0010347',
+    '0055992',
+    '0010427',
+    '0010569',
+    '0163985',
+    '0164922',
+    '0158481',
+  ]
+  for (const key of previous) assert.ok(omit.includes(key), key)
+  assert.ok(!omit.includes('0162033'), 'Pier 96 gatehouse remains')
+  assert.equal(low['0164922'], 0.1)
+  assert.equal(low['0163985'], undefined, 'large first-return peak needs individual review')
+  assert.ok(Object.values(low).every((h) => h > 0 && h <= 2))
+  assert.deepEqual(Object.keys(housing).sort(), ['eve0', 'eve1', 'north0', 'south0'])
+  assert.ok(Object.values(housing).every((p) => p.length >= 4))
+  // Inset, planting and visible road geometry must agree at the private gate.
+  const access = data.roads.find(([name]) => name === 'Amador')
+  assert.equal(access[1], 5.6)
+  assert.ok(access[2].some(([x, z]) => Math.hypot(x - 2355, z - 6155.4) < 0.2))
+  assert.ok(atlas.streets.includes(access[2]))
 })

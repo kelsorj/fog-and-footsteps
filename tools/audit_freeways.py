@@ -15,7 +15,7 @@ import shapely as sh
 from freeway_grade import MAIN
 from freeway_routes import FREEWAYS
 from geo import local
-from street_rules import replaced
+from street_rules import replaced, retired_segments
 from west_approach import WAY_IDS
 
 
@@ -57,11 +57,12 @@ def inventory():
 def street_ends(data, paths, nodes):
     """Every street end should touch a street stroke or a raised bridge."""
     world = Path("public/world")
+    retired = retired_segments(data)
     streets = [(sh.LineString(p), w) for _, w, p, _ in data["roads"]]
     for key in json.loads((world / "index.json").read_text())["tiles"]:
         tile = json.loads((world / (key + ".json")).read_text())
         streets.extend(
-            (sh.LineString(p), w) for n, w, p in tile["r"] if not replaced(n, p)
+            (sh.LineString(p), w) for n, w, p in tile["r"] if not replaced(n, p, retired)
         )
     index = sh.STRtree([line for line, _ in streets])
     bridges = {

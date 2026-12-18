@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 
 // Run in the same browser context so the reload also tests persisted docking.
-export async function checkCity(page, base) {
+export async function checkCity(page, base, reload = (url) => page.goto(url)) {
   await page.setViewportSize({ width: 1280, height: 800 })
   await page.route('**/facades/reviewed/reviewed.json', (route) => route.fulfill({ json: {} }))
   await page.route('**/world/photos.json', (route) => route.fulfill({ json: { catalog: {} } }))
@@ -32,7 +32,7 @@ export async function checkCity(page, base) {
       },
     })
   })
-  await page.goto(base + '?inspect&city-test')
+  await reload(base + '?inspect&city-test')
   await page.waitForFunction(() => window.demo?.world.overview && demo.world.loaded.size > 20)
   const map = page.locator('#inset-map')
   await page.waitForFunction(() => document.querySelector('#inset-map').dataset.streets?.includes('Powell St'))
@@ -170,7 +170,7 @@ export async function checkCity(page, base) {
     demo.traffic.net.sample = () => []
   })
   await tip.waitFor({ state: 'hidden', timeout: 3000 })
-  await page.goto(base + '?inspect#city')
+  await reload(base + '?inspect#city')
   await page.waitForFunction(() => window.demo?.zoom() > 1.975)
   assert.equal(await page.locator('#hud').getAttribute('data-inset'), 'bl')
   assert.ok((await page.locator('#city-labels span:visible').count()) > 5)

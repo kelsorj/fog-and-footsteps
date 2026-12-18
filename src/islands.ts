@@ -229,7 +229,11 @@ export class Islands {
     this.shapes = style.flatMap(([key, color, width]) =>
       data.ground[key].map((p) => ({ key, p, color, width, path: trace(p), ...bounds(p) })),
     )
-    bayBridge(b, scene, data.span)
+    const approaches: Street[] = [...data.roads]
+    for (const k of ['service', 'trail', 'promenade']) {
+      for (const path of data.ground[k]) approaches.push(['', k === 'trail' ? 2 : 4, path])
+    }
+    bayBridge(b, scene, data.span, approaches)
     const group = new T.Group()
     group.name = 'Treasure Island and Yerba Buena Island'
     for (const lot of data.lots) {

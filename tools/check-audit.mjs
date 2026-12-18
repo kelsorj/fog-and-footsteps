@@ -1,6 +1,24 @@
 import assert from 'node:assert/strict'
 
 export async function checkAudit(page) {
+  const tunnelTops = await page.evaluate(async () => {
+    const { world, walker, city } = demo
+    await world.arrive(-3890, -1809, true)
+    const start = walker.position.z
+    for (let i = 0; i < 1520; i++) walker.tick(0, -1, 3)
+    return {
+      distance: start - walker.position.z,
+      end: walker.position.z,
+      mouths: city.getObjectByName('Presidio Parkway portals').children.length,
+      blocked: Array.from(world.loaded.values()).some(({ data }) =>
+        data.b.some((lot) => lot.id === '0002752'),
+      ),
+    }
+  })
+  assert.ok(
+    tunnelTops.mouths && !tunnelTops.blocked && tunnelTops.end < -1870 && tunnelTops.distance > 70,
+    JSON.stringify(tunnelTops),
+  )
   const wet = await page.evaluate(async () => {
     const { city, world } = demo
     const { surfaceAt } = await import('/tools/park-ray.ts')
@@ -97,10 +115,105 @@ export async function checkAudit(page) {
     )
     await board.reload()
     await board.waitForFunction(() => document.querySelectorAll('article').length === 20)
+    await board.click('a[href="#downtown"]')
+    await board.waitForFunction(() => document.querySelector('#filter').value === 'downtown')
+    assert.equal(await board.locator('article').count(), 10)
+    assert.equal(await board.locator('.compare:visible').count(), 10)
+    assert.equal(await board.locator('.play').last().getAttribute('href'), '../index.html#city-hall-steps')
+    await board.locator('.compare').first().click()
+    await board.waitForFunction(() => document.querySelector('article img').naturalWidth > 0)
+    assert.equal(await board.locator('.image').first().getAttribute('href'), 'previous/beale-plaza.jpg')
+    await board.click('a[href="#crosstown"]')
+    await board.waitForFunction(() => document.querySelector('#filter').value === 'crosstown')
+    assert.equal(await board.locator('article').count(), 11)
+    assert.equal(await board.locator('.compare:visible').count(), 11)
+    assert.equal(await board.locator('.play').last().getAttribute('href'), '../index.html#bandshell')
+    await board.click('a[href="#howard"]')
+    await board.waitForFunction(() => document.querySelector('#filter').value === 'howard')
+    assert.equal(await board.locator('article .compare:visible').count(), 13)
+    assert.equal(await board.locator('.play').last().getAttribute('href'), '../index.html#broadway-west')
+    await board.click('a[href="#passages"]')
+    await board.waitForFunction(() => document.querySelector('#filter').value === 'passages')
+    assert.equal(await board.locator('article .compare:visible').count(), 16)
+    assert.equal(await board.locator('.play').last().getAttribute('href'), '../index.html#winston-east')
+    await board.locator('.compare').first().click()
+    assert.equal(await board.locator('.image').first().getAttribute('href'), 'previous/four-blocks.jpg')
+    await board.click('a[href="#shipyard"]')
+    await board.waitForFunction(() => document.querySelector('#filter').value === 'shipyard')
+    assert.equal(await board.locator('article .compare:visible').count(), 14)
+    assert.equal(await board.locator('.play').last().getAttribute('href'), '../index.html#power-stack')
+    await board.locator('.compare').first().click()
+    assert.equal(await board.locator('.image').first().getAttribute('href'), 'previous/pier-70.jpg')
+    await board.click('a[href="#gate"]')
+    await board.waitForFunction(() => document.querySelector('#filter').value === 'gate')
+    assert.equal(await board.locator('article .compare:visible').count(), 8)
+    assert.equal(await board.locator('.play').last().getAttribute('href'), '../index.html#marine-drive')
+    await board.locator('.compare').first().click()
+    assert.equal(await board.locator('.image').first().getAttribute('href'), 'previous/golden-gate.jpg')
+    for (const [group, total, start, last] of [
+      ['wharf', 8, 'hyde-pier', 'hyde-harbor'],
+      ['lanes', 14, 'edgardo', 'glen-walk'],
+      ['village', 5, 'west-access', 'malosi'],
+      ['hillwalks', 22, 'cooper-alley', 'park-golf'],
+      ['parkway', 7, 'toll-plaza', 'girard-exit'],
+      ['blocks', 11, 'macalla', 'kirkwood'],
+    ]) {
+      await board.click('a[href="#' + group + '"]')
+      await board.waitForFunction((key) => document.querySelector('#filter').value === key, group)
+      assert.equal(await board.locator('article .compare:visible').count(), total)
+      assert.equal(await board.locator('.play').last().getAttribute('href'), '../index.html#' + last)
+      await board.locator('.compare').first().click()
+      assert.equal(await board.locator('.image').first().getAttribute('href'), 'previous/' + start + '.jpg')
+    }
+    // A pin inside a building makes arrival snap to a nearby street and
+    // silently lose the selected stop's label. Check the newest stops.
+    const blocked = await board.evaluate(async () => {
+      const { contains } = await import('/src/geometry.ts')
+      const tiles = new Map()
+      const hits = []
+      for (const { id, x, z } of sites.filter((row) =>
+        [...hillwalks, ...parkway, ...blocks].includes(row.id),
+      )) {
+        const key = Math.floor(x / 250) + '_' + Math.floor(z / 250)
+        if (!tiles.has(key)) tiles.set(key, await (await fetch('/world/' + key + '.json')).json())
+        if (tiles.get(key).b.some(({ p }) => contains(p, x, z))) hits.push(id)
+      }
+      return hits
+    })
+    assert.deepEqual(blocked, [])
+    await board.click('a[href="#roads"]')
+    await board.waitForFunction(() => document.querySelector('#filter').value === 'roads')
+    const count = await board.evaluate(() => coverage.roads.locations.length)
+    if (!count) {
+      assert.match(await board.locator('#cards').innerText(), /No overlaps of four meters/)
+      await board.click('#cards a[href="#blocks"]')
+      await board.waitForFunction(() => document.querySelectorAll('article').length === 11)
+    } else {
+      const plans = board.locator('article .photo svg')
+      assert.ok((await plans.count()) > 0)
+      assert.equal(await plans.count(), await board.locator('article').count())
+      assert.equal(await board.locator('article img').count(), 0)
+      assert.match(await board.locator('.play').first().getAttribute('href'), /#audit-(-?\d+)_(-?\d+)$/)
+      const planHash = await board.locator('.pin').first().getAttribute('href')
+      await board.locator('.pin').first().click()
+      await board.waitForFunction(() => document.querySelectorAll('article').length === 1)
+      assert.equal(await board.locator('.pin').getAttribute('href'), planHash)
+      assert.match(await board.locator('.reason').innerText(), /centerline/)
+    }
+    await board.selectOption('#filter', 'surfaces')
+    assert.equal(await board.locator('article').count(), 133)
+    assert.equal(await board.locator('.compare:visible').count(), 133)
+    const candlestick = board.locator('article').filter({ has: board.locator('a.pin[href="#way-40060675"]') })
+    assert.match(await candlestick.locator('.reason').innerText(), /from 0% to [5-9]\d%/)
+    // A second angle at the gardens shares its source but has a different pin.
+    await board.evaluate(() => (location.hash = 'way-28842443'))
+    await board.waitForFunction(() => document.querySelectorAll('article').length === 1)
+    assert.equal(await board.locator('.pin').getAttribute('href'), '#35-open')
     await board.click('#clear')
     await board.fill('#search', 'Crane Cove Park')
-    assert.equal(await board.locator('article').count(), 1)
-    assert.match(await board.locator('.reason').innerText(), /matching ground layer/)
+    assert.equal(await board.locator('article').count(), 2)
+    const cove = board.locator('article').filter({ has: board.locator('a.pin[href="#8-open"]') })
+    assert.match(await cove.locator('.reason').innerText(), /matching ground layer/)
     await board.fill('#search', 'The Embarcadero')
     assert.equal(await board.locator('article').count(), 1)
     await board.click('.compare')
@@ -119,7 +232,8 @@ export async function checkAudit(page) {
   assert.ok(trees.some(([x, z]) => x > 940 && x < 965 && z > 425 && z < 445))
   await page.evaluate(() => (location.hash = 'treasure-island'))
   await page.waitForFunction(() => demo.zoom() === 1.32 && document.querySelector('#edge').hidden)
-  const island = await page.evaluate(() => {
+  const island = await page.evaluate(async () => {
+    const { islandPiers } = await import('/tools/park-ray.ts')
     const { city, world, traffic } = demo
     const group = city.getObjectByName('Treasure Island and Yerba Buena Island')
     const extents = ['Bay Bridge', 'Bay Bridge East Span', 'Bay Bridge West Approach'].map((name) => {
@@ -137,6 +251,7 @@ export async function checkAudit(page) {
     }
     return {
       extents,
+      piers: islandPiers(city.getObjectByName('Bay Bridge East Span'), world.land.islands.data),
       models: group.children.map((m) => m.name),
       street: traffic.net.atlas.names.includes('Seven Seas Avenue'),
       field: paint(4000, -3250, 250, 250, 4155, -3082),
@@ -144,6 +259,7 @@ export async function checkAudit(page) {
       tepper: paint(4250, -3000, 250, 250, 4435, -2877),
     }
   })
+  assert.ok(island.piers.count > 0 && island.piers.clearance > 0.95, JSON.stringify(island.piers))
   assert.ok(island.extents[0][0] < 1522 && island.extents[0][1] > 4000)
   assert.ok(island.extents[1][0] < 4200 && island.extents[1][1] > 7500)
   assert.ok(island.extents[2][0] < 35 && island.extents[2][1] > 1520)

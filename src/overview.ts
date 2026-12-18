@@ -92,9 +92,9 @@ export class Overview {
     if (start !== data.length) throw Error('Incomplete skyline data')
     for (const [key, blocks] of buckets) {
       const [a, b] = key.split('_').map(Number)
-      // Resolve the island causeway and edges at relief-grid spacing.
+      // Resolve the island causeway and Crane Cove beach at relief-grid spacing.
       // A full sector still fits in Uint16 indices (25 * 51 * 51 vertices).
-      const cells = a >= 2 && a <= 3 && b < 0 ? 50 : 10
+      const cells = (a >= 2 && a <= 3 && b < 0) || (a === 1 && b === 2) ? 50 : 10
       const perTile = cells * cells * 6
       const size = blocks.filter((t) => t.key !== 'district').length
       const n = blocks.reduce((s, t) => s + t.count, 0)

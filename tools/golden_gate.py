@@ -136,6 +136,14 @@ def park_data(records, beds, trees, coords):
         elif kind == "sand":
             key = "sand"
         elif t.get("amenity") == "parking":
+            # The Music Concourse garage extends below both museum approaches.
+            # Leave that space clear of random trees, without painting asphalt.
+            if (
+                t.get("parking") in ("underground", "multi-storey")
+                or t.get("location") == "underground"
+            ):
+                clear.append(g.buffer(2))
+                continue
             key = "parking"
         elif i == 30899551:
             key = "plaza"

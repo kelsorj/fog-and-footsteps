@@ -9,9 +9,12 @@ def planting(trees, roads, lots, streets, landscape, islands):
     # Use a citywide index so intersections, buildings and moves can cross tile edges.
     paths = list(roads)
     widths = list(roads.values())
+    for _, width, path, _ in streets.get("paths", []):
+        paths.append(path)
+        widths.append(width)
     # Reserve the right of way under the viaduct, including the low ends
     # where a street tree can grow through the deck.
-    for road in streets.get("approach", []):
+    for road in streets.get("approach", []) + streets.get("parkway", []):
         for a, b in zip(road["points"], road["points"][1:]):
             paths.append((a[:2], b[:2]))
             widths.append(2 * max(a[3], b[3]))
@@ -51,6 +54,10 @@ def planting(trees, roads, lots, streets, landscape, islands):
     xy = np.array(list(dict.fromkeys(map(tuple, trees))))
     points = sh.points(xy)
     blocked, i, j, gap = conflicts(points, 0.65)
+    # Third Street trees surveyed under the SFMOMA entrance canopy and
+    # its two brick piers. Keep both rows outside the entry bays.
+    canopy = sh.LineString([(581.1, 800.5), (591.8, 815.6)]).buffer(1.5)
+    blocked |= sh.contains(canopy, points)
     # Start with the stroke covering the trunk most deeply. Project toward
     # its own curb, then recheck the result against all nearby pavement.
     order = np.lexsort((j, gap, i))
@@ -70,6 +77,7 @@ def planting(trees, roads, lots, streets, landscape, islands):
     candidates = sh.points(proposed)
     reject = conflicts(candidates, 0.65)[0]
     obstacles = [sh.Polygon(b["p"]) for b in lots + islands["lots"]]
+    obstacles.append(canopy)
     obstacles.extend(sh.Polygon(b["rings"][0]) for b in landscape["basins"])
     obstacles.extend(sh.Polygon(p) for p in streets["parking"])
     reject[

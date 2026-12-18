@@ -16,7 +16,8 @@ export type Site = (typeof sites)[keyof typeof sites]
 const custom = new Map<string, Site>(Object.values(sites).map((s) => [s.id, s]))
 // Two parcels under 181 Fremont. The three former excavation pits along
 // the transit center now have an elevated deck, open at street level.
-const cleared = new Set(['0007679', '0000060', '0001035', '0001104'])
+// One and Four Embarcadero Center are part of the four-block model.
+const cleared = new Set(['0000909', '0000633', '0007679', '0000060', '0001035', '0001104'])
 export function replacesFacade(id: string) {
   return id === '0000866' || custom.has(id) || cleared.has(id)
 }

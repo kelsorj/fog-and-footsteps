@@ -240,3 +240,13 @@ export function roof(b: Batch, p: Point[], y: number, c: number, key = 'flat') {
   }
   for (const [i, j, k] of T.ShapeUtils.triangulateShape(coords, [])) m.index.push(n + k, n + j, n + i)
 }
+
+export function contains(p: Point[], x: number, z: number) {
+  let inside = false
+  for (let i = 0, j = p.length - 1; i < p.length; j = i++) {
+    const [a, b] = p[i],
+      [c, d] = p[j]
+    if (b > z !== d > z && x < ((c - a) * (z - b)) / (d - b) + a) inside = !inside
+  }
+  return inside
+}

@@ -36,10 +36,13 @@ function checkStroke([x, z], line, radius, label) {
 
 test('streamed trees and park stands clear roads, service drives and crossing stripes citywide', () => {
   const land = read('landscapes')
+  land.planting.push(...read('open-spaces').trees)
   const islands = read('islands')
   const keyAt = ([x, z]) => Math.floor(x / 250) + '_' + Math.floor(z / 250)
   const parks = Object.groupBy(parkTrees(plan, land.planting.concat(islands.trees)), keyAt)
   const paths = [
+    ...read('open-spaces').works.map((p) => [[p], 8, 'worksite']),
+    ...streets.paths.map(([name, w, path]) => [[path], w, name]),
     [land.features.drive, 6],
     [land.features.aisle, 5.5],
     [islands.ground.service, 4],

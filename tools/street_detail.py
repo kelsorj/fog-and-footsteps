@@ -9,14 +9,36 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
+import neighborhoods
 import numpy as np
 import osmium
+import parkway as presidio
 import shapely as sh
+from crossings import crossing_trims
 from freeway_routes import OVERPASSES
 from geo import local
-from street_rules import replaced
+from hillside_routes import garden_extent, stair_gardens
+from street_layers import RightsOfWay, city_layers
+from street_revisions import (
+    RECESSES,
+    RETIRED,
+    ROUTES,
+    SURVEY_PATHS,
+    SURVEY_ROADS,
+    align,
+    endpoints,
+    ground_plans,
+)
+from street_rules import parkway, parkway_surface, replaced
 from west_approach import WAY_IDS, approach
 
+pier_access = None
+amador = None
+parkway_lines = {}
+revisions = {i: (name, width) for name, width, ways in ROUTES for i in ways}
+rights = RightsOfWay(city_layers())
+retire = RETIRED | rights.blocks.keys()
+walkways = []
 freeway = {}
 surface = []
 banks = defaultdict(lambda: defaultdict(list))
@@ -26,7 +48,52 @@ bridge_ids = {i for group in OVERPASSES.values() for i in group}
 world = Path("public/world")
 keys = set(json.loads((world / "index.json").read_text())["tiles"])
 roads, crossings, promenade, parking, summit = [], [], [], [], {}
+# Surface approaches stop at the Broadway tunnel mouths. Mapped lanes
+# replace full-width survey streets, including two pedestrian passages.
+alleys = {
+    "Robert Kirk Ln": (3.0, [8917030]),
+    "Mark Ln": (1.7, [8919703]),
+    "Harlan Pl": (3.0, [8921110, 721174651]),
+    "Emma St": (3.4, [8921336]),
+    "Old Chinatown Ln": (1.8, [8917308]),
+    "Ross Aly": (2.4, [8917474, 1559829851]),
+    "Keyes Aly": (2.7, [8920879]),
+    "Turk Murphy Ln": (3.4, [8918974, 693883748]),
+    "Winter Pl": (2.9, [8916638]),
+    "August Aly": (2.7, [8922665]),
+}
+upper_broadway = {
+    8918983,
+    8918992,
+    26938257,
+    26938293,
+    26938338,
+    30028988,
+    72981813,
+    87376666,
+    563092519,
+    1349389964,
+    1349389965,
+}
 approaches = {
+    **{name: ids for name, (_, ids) in alleys.items()},
+    "Broadway": [
+        *upper_broadway,
+        26938401,
+        87297166,
+        133376103,
+        8921173,
+        417092428,
+        85644944,
+        87297169,
+        1553078909,
+        1553078910,
+        26938247,
+    ],
+    "Minna St": [693633429, 24306388],
+    "Halleck St": [159831985],
+    "Graham St": [854340576, 682030994],
+    "French Ct": [8922752],
     "Sansome St": [997431147, 399156533, 1218560883],
     "Chestnut St": [997431149, 196831109],
     "Lombard St": [793183572, 88142685],
@@ -140,19 +207,27 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
         or cross
         or waterfront
         or walk
+        or i == 1351426232
+        or i in presidio.WAYS
+        or i in revisions
         or i in frontage
         or i in WAY_IDS
         or i in by_id
         or i in details.values()
         or i in paths | services | benches
     ):
+        rights.collect(f, roads, walkways)
         continue
     a = np.array([(p.lon, p.lat) for p in f.nodes])
     line = sh.LineString(np.column_stack(local(*a.T)))
     x, z = line.coords[0]
     if i not in WAY_IDS and f"{int(x // 250)}_{int(z // 250)}" not in keys:
         continue
-    if i in WAY_IDS:
+    if i == 1351426232:
+        pier_access = line
+    elif i in presidio.WAYS:
+        parkway_lines[i] = line
+    elif i in WAY_IDS:
         if i in bridge_ids and t.get("name"):
             bridge_names[i] = t["name"]
         default = "2" if i in bridge_ids and t.get("oneway") != "yes" else "1"
@@ -161,6 +236,14 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
             int(t.get("lanes", default).split(";")[0]),
             int(t.get("layer", "1" if "bridge" in t else "0")),
         )
+    elif i in revisions:
+        name, width = revisions.pop(i)
+        line = align(i, line)
+        if t.get("highway") in ("steps", "footway", "pedestrian", "cycleway", "path"):
+            walkways.append([name, width, coords(line, 0.07), t.get("highway")])
+        else:
+            lanes = 3 if name.startswith("Hwy 101 ") else 1
+            roads.append([name, width, coords(line, 0.07), lanes])
     elif i in frontage:
         name, width = frontage[i]
         roads.append([name, width, coords(line), 1])
@@ -168,12 +251,23 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
         name = by_id.get(i, "The Embarcadero")
         lanes = int(t.get("lanes", "2").split(";")[0]) if waterfront else 0
         width = {
+            "Halleck St": 9,
+            "Graham St": 9,
+            "French Ct": 7,
             "Sansome St": 11,
             "Chestnut St": 10,
             "Lombard St": 13,
             "Christmas Tree Point Rd": 6.4,
             "Twin Peaks Blvd": 6,
         }.get(name, round(3.2 * lanes + 2.5, 1))
+        if name in alleys:
+            width = alleys[name][0]
+        if name == "Broadway":
+            width, lanes = (6.2, 0) if i in upper_broadway else (7.6, 2)
+        if name == "Minna St":
+            width = 6.5
+            if i == 693633429:
+                line = sh.LineString([*line.coords, (33.28, 1169.47)])
         roads.append([name, width, coords(line), lanes])
     elif cross:
         marking = t.get("crossing:markings")
@@ -217,24 +311,75 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
         parking.append(coords(line, 0.5))
 assert details.keys() <= summit.keys() and len(roads) > 110
 # A second copy of a city segment may appear in each bordering tile.
+assert not revisions, revisions
+plaza, spans = presidio.build(parkway_lines, roads)
+rights.finish(walkways)
+walkways.extend(SURVEY_PATHS)
+roads.extend(SURVEY_ROADS)
+recesses = {}
+retired = {}
+# Some paper streets are entirely offshore and only occur in the inset.
+retired_points = {
+    code: (*p.coords[0], *p.coords[-1]) for code, (p, _) in rights.blocks.items()
+}
 asphalt = {}
+portals = set()
 obstacles = []
+garden_walls = []
+gardens = garden_extent(walkways)
+sh.prepare(gardens)
 corridor = sh.STRtree([p for p, _, _ in freeway.values()])
 for key in sorted(keys):
     tile = json.loads((world / (key + ".json")).read_text())
+    for lot in tile["b"]:
+        if lot["id"] in RECESSES:
+            recesses[lot["id"]] = lot["p"]
     i, j = map(int, key.split("_"))
+    bounds = sh.box(i * 250, j * 250, i * 250 + 250, j * 250 + 250)
+    if sh.dwithin(gardens, bounds, 120):
+        garden_walls.extend(lot["p"] for lot in tile["b"])
     if len(
         corridor.query(
-            sh.box(i * 250, j * 250, i * 250 + 250, j * 250 + 250),
+            bounds,
             predicate="dwithin",
             distance=170,
         )
     ):
         obstacles.extend(sh.Polygon(lot["p"]) for lot in tile["b"])
     for name, w, p in tile["r"]:
-        if replaced(name, p):
+        if parkway(name, p) and tuple(map(tuple, p)) not in portals:
+            portals.add(tuple(map(tuple, p)))
+            roads.extend(parkway_surface(name, w, p))
+        code = endpoints(p)
+        if code == (2599, 6127, 1204, 5391):
+            amador = p
+        if code in RETIRED:
+            assert retired.setdefault(code, name) == name
+            retired_points[code] = (*p[0], *p[-1])
+        if replaced(name, p, retire):
             continue
         asphalt[tuple(map(tuple, p))] = w
+assert amador and pier_access is not None
+roads.append(neighborhoods.pier_access(amador, pier_access))
+assert retired.keys() == RETIRED, RETIRED - retired.keys()
+# The inset rounds from full precision. A junction at 1719.50 m on the
+# centimeter grid may round to 1719 m there, e.g. Humboldt at Delaware.
+# Only alias an unambiguous match at both ends within the rounding error.
+inset = {
+    endpoints(line)
+    for line in json.loads(Path("public/transit/map.json").read_text())["streets"]
+}
+inset_aliases = {}
+for code in sorted(retire - inset):
+    matches = [
+        key
+        for key in inset
+        if all(abs(a - b) <= 0.5 for a, b in zip(key, retired_points[code]))
+    ]
+    assert len(matches) == 1 and matches[0] not in retire, (code, matches)
+    key = ",".join(map(str, matches[0]))
+    assert key not in inset_aliases
+    inset_aliases[key] = ",".join(map(str, code))
 islands = json.loads((world / "islands.json").read_text())
 roads.extend(islands["roads"])
 for name, w, p, _ in roads:
@@ -285,8 +430,18 @@ for line, parallel in crossings:
 data = {
     "source": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",
     "roads": roads,
+    "retired": sorted(retire),
+    "insetAliases": inset_aliases,
+    "paths": walkways,
+    "stairGardens": stair_gardens(gardens, walkways, asphalt, garden_walls),
+    "groundPlans": ground_plans(
+        json.loads(Path("src/stonestown.json").read_text()), recesses
+    ),
     "approach": decks,
+    "parkway": presidio.decks(spans, roads, ground),
+    "toll": plaza,
     "marks": marks,
+    "trims": crossing_trims(marks),
     "walks": promenade,
     "parking": parking,
     "summit": summit,

@@ -1,5 +1,21 @@
+import { gradeWharf, pierHeight } from './wharf'
+import { housingGround } from './housing'
+import { sunnydaleGround } from './sunnydale'
+import { gradeFort, parade } from './fortPoint'
+import { gateLanes, headlands, gradeLanding } from './goldenGate'
+import { gradeShipyard, yardPaving } from './pier70'
+import { promenade } from './downtownTowers'
+import { gardenPaving } from './moscone'
+import { concoursePaving, concourseRoof } from './concourse'
+import { cathedral, cathedralColliders, cathedralFloor } from './cathedral'
+import { bealePaving, buildDowntown, hydeDeck } from './downtown'
+import { cityHall, hallStepHeight, hallColliders } from './civic'
+import { deckHeight } from './transbay'
+import { OpenSpaces, type SpaceData } from './openSpaces'
 import { creekDeck, Waterfront, type WaterfrontData } from './waterfront'
 import { westApproach } from './westApproach'
+import { buildTollPlaza, tollHeight, lowerRoad, portalCell, tollPaving } from './tollPlaza'
+import { parkwayPortals } from './presidio'
 import { Islands, type IslandData } from './islands'
 import {
   StreetDetail,
@@ -7,9 +23,12 @@ import {
   laneLines,
   paintCrossings,
   shadeUnderpasses,
+  paintWalkways,
   type StreetData,
   type Street,
 } from './streetDetail'
+import { stairGardens } from './stairGardens'
+import { gradeTelegraphHill, stairways } from './stairways'
 import { buildSummit, gradeSummit, masts, radioLots } from './twinPeaks'
 import { courtCrossing } from './legion'
 import { buildWest, hospital, gradeCoast } from './landsEnd'
@@ -29,6 +48,7 @@ import * as T from 'three'
 import type * as R from '@dimforge/rapier3d-compat'
 import {
   Batch,
+  contains,
   Wall,
   Elevation,
   type Point,
@@ -96,15 +116,11 @@ async function read<T>(path: string): Promise<T> {
   if (!r.ok) throw Error('Unable to load ' + path)
   return r.json()
 }
-function contains(p: Point[], x: number, z: number) {
-  let inside = false
-  for (let i = 0, j = p.length - 1; i < p.length; j = i++) {
-    const [a, b] = p[i],
-      [c, d] = p[j]
-    if (b > z !== d > z && x < ((c - a) * (z - b)) / (d - b) + a) inside = !inside
-  }
-  return inside
+function routes(data: Block) {
+  if (!data.details?.paths.length) return data.r
+  return data.r.concat(data.details.paths.map(([name, w, p]): Street => [name, w, p]))
 }
+
 function nearest(roads: Street[], x: number, z: number) {
   let best = Infinity,
     name = '',
@@ -145,7 +161,8 @@ export class Relief extends Elevation {
   }
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
-    return super.at(x, z)
+    const h = super.at(x, z)
+    return x < -5410 && z < -2480 ? tollHeight(x, z, h) : h
   }
 }
 function groundTexture(
@@ -176,8 +193,16 @@ function groundTexture(
   }
   g.lineJoin = 'round'
   g.lineCap = 'round'
+  land.spaces.paint(g, x, z)
+  if (x === -5750 && (z === -3000 || z === -3250)) parade(g, land.spaces.data.fort)
+  if (x === 1000 && z === 0) bealePaving(g)
+  yardPaving(g, land.spaces.data.yard, land.spaces.data.works, x, z)
+  if (x >= -2500 && x <= -2000 && z >= 8250 && z <= 8750) sunnydaleGround(g)
   streetGround(g, block.details)
   land.paint(g, x, z)
+  housingGround(g, x, z)
+  if (x >= -5750 && x <= -5250 && z >= 1250 && z <= 1500) concoursePaving(g)
+  if (x >= 250 && x <= 500 && z === 1000) gardenPaving(g, land.spaces.data.soma.square)
   waterfront.paint(g, x, z)
   palaceGround(g, x, z)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
@@ -189,17 +214,44 @@ function groundTexture(
     g.fillRect(-4.4, -37, 8.8, 26)
     g.restore()
   }
+  paintWalkways(g, block.details)
   for (const [color, pad] of [
     ['#c4bcac', 6.6],
     ['#807766', 0.58],
     ['#46474b', 0],
   ] as const) {
     g.strokeStyle = color
-    for (const [name, w, p] of block.r) {
+    for (const [name, w, p, lanes] of block.r) {
+      // Stop the pavement at the face of each Presidio tunnel.
+      g.lineCap = lanes && name.startsWith('Hwy 101 ') ? 'butt' : 'round'
       if (pad && (name === 'Christmas Tree Point Rd' || name === 'Twin Peaks Blvd')) continue
       g.lineWidth = w + pad
       draw(p)
       g.stroke()
+    }
+  }
+  g.lineCap = 'round'
+  // Keep the narrow parking aisles inside the mapped Marine Drive loop.
+  if (x === -5750 && z === -3000) {
+    const lot = block.details?.parking.find((p) => p.some(([a, b]) => a < -5520 && b < -2940))
+    if (lot) {
+      g.save()
+      draw(lot)
+      g.fillStyle = '#696867'
+      g.fill()
+      g.clip()
+      for (const [name, width, p] of block.r) {
+        if (name !== 'Marine Dr') continue
+        draw(p)
+        g.strokeStyle = '#4c4b4b'
+        g.lineWidth = width
+        g.stroke()
+      }
+      g.translate(-5528.2, -2972.5)
+      g.rotate(-0.146)
+      g.fillStyle = '#d8d1bf'
+      for (let v = 1; v < 49; v += 2.65) g.fillRect(-4.92, v, 4.8, 0.115)
+      g.restore()
     }
   }
   courtCrossing(g, x, z)
@@ -273,6 +325,24 @@ function groundTexture(
     }
     g.putImageData(image, 0, 0)
   }
+  // The cable car rails are on the Hyde deck. Continue the pavement of
+  // both Broadway carriageways underneath, over the projected tracks.
+  if (x === -750 && z === -750) {
+    g.save()
+    g.beginPath()
+    g.rect(-744, -606, 20, 20)
+    g.clip()
+    for (const [name, w, p, lanes] of block.r) {
+      if (name !== 'Broadway' || lanes !== 2) continue
+      g.lineWidth = w
+      g.strokeStyle = '#34353a'
+      draw(p)
+      g.stroke()
+      if (near) laneLines(g, w, p, lanes)
+    }
+    g.restore()
+  }
+  if ((x === -5750 || x === -5500) && z === -2750) tollPaving(g)
   shadeUnderpasses(g, block.details)
   const openings = near && stairOpenings(g, x, z)
   const map = new T.CanvasTexture(c)
@@ -291,17 +361,24 @@ const brickJoints = `
     diffuseColor.rgb*=1.-.38*joint*closeUp;
 `
 function surface(terrain: Relief, x: number, z: number, material: T.Material) {
-  const positions = [],
-    uv = [],
-    indices = []
+  const positions: number[] = [],
+    uv: number[] = [],
+    indices: number[] = []
+  const toll = (x === -5750 || x === -5500) && z === -2750
   for (let j = 0; j <= 50; j++)
     for (let i = 0; i <= 50; i++) {
       const u = x + i * 5,
-        v = z + j * 5,
-        k = i + j * 51
+        v = z + j * 5
       positions.push(u, terrain.at(u, v), v)
       uv.push(i / 50, 1 - j / 50)
-      if (i < 50 && j < 50 && !plazaCell(u, v) && !terrain.district(u + 2.5, v + 2.5))
+    }
+  for (let j = 0; j < 50; j++)
+    for (let i = 0; i < 50; i++) {
+      const u = x + i * 5,
+        v = z + j * 5,
+        k = i + j * 51
+      if (toll && portalCell(u, v, x, z, terrain, positions, uv, indices)) continue
+      if (!plazaCell(u, v) && !terrain.district(u + 2.5, v + 2.5))
         indices.push(k, k + 51, k + 1, k + 1, k + 51, k + 52)
     }
   if (x === -250 && z === 750) plazaSurface(positions, uv, indices)
@@ -349,6 +426,26 @@ function architecture(
     if (near && id === hall) entry.colliders.push(world.wall(p, 0, item.top))
     return
   }
+  // Shallow survey features get a plain cap. The two one-storey
+  // structures at the east portal start on its roof, above the tunnel.
+  const rise = item.top - item.base
+  const onPortal = id === '0163154' || id === '0161716'
+  if (rise <= 2 || onPortal) {
+    const ys = p.map(([x, z]) => batch.at(x, z))
+    const lo = onPortal ? 54.75 : Math.min(...ys) - 0.12
+    const hi = onPortal ? 58 : Math.max(...ys) + rise
+    roof(batch, p, hi, onPortal ? 0xb45235 : 0xa8a499)
+    for (const [i, point] of p.entries()) {
+      const w = new Wall(batch, ...point, ...p[(i + 1) % p.length])
+      w.face('flat', onPortal ? 0xd1ae8b : 0x91897b, 0, lo, w.len, hi - lo)
+      if (onPortal) {
+        w.face('flat', 0x43565c, 0.12, 56, Math.max(0.1, w.len - 0.24), 1.35, 0.04)
+        w.ledge(0xac4c33, w.len / 2, 57.9, w.len, 0.22, 0.28)
+      }
+    }
+    if (near) entry.colliders.push(world.wall(p, lo, hi))
+    return
+  }
   const persistent = skylineLots.has(id)
   if (persistent) {
     if (!near) return
@@ -359,7 +456,10 @@ function architecture(
     }
     if (replacesFacade(id)) return
   }
-  const elevations = p.map(([x, z]) => batch.at(x, z)),
+  // Survey buildings on timber piers stand on the deck above the tidal basin.
+  const elevations = p.map(([x, z]) =>
+      z < -1937 && z > -2290 && x > -876 && x < -240 ? world.at(x, z) : batch.at(x, z),
+    ),
     base = Math.min(...elevations) - 2
   if (Math.max(...elevations) <= 0) return // Entirely outside the land survey
   const height = item.top - item.base
@@ -514,23 +614,26 @@ export class CityWorld {
   private palace: Palace
   readonly waterfront: Waterfront
   private additions: Building[]
+  private central: Building[]
   private streets: StreetDetail
   overview?: Overview
   private wide = false
   static async load(city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[]) {
-    const [info, relief, photos, landscapes, streets, islands, planting, waterfront] = await Promise.all([
-      read<Info>('index'),
-      fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
-      loadWalls().catch(() => ({
-        catalog: {} as Pack,
-        revision: undefined,
-      })),
-      read<Landscapes>('landscapes'),
-      read<StreetData>('street-detail'),
-      read<IslandData>('islands'),
-      read<Planting>('planting'),
-      read<WaterfrontData>('waterfront'),
-    ])
+    const [info, relief, photos, landscapes, streets, islands, planting, waterfront, spaces] =
+      await Promise.all([
+        read<Info>('index'),
+        fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
+        loadWalls().catch(() => ({
+          catalog: {} as Pack,
+          revision: undefined,
+        })),
+        read<Landscapes>('landscapes'),
+        read<StreetData>('street-detail'),
+        read<IslandData>('islands'),
+        read<Planting>('planting'),
+        read<WaterfrontData>('waterfront'),
+        read<SpaceData>('open-spaces'),
+      ])
     if (relief.byteLength !== info.grid[2] * info.grid[3] * 2) throw Error('Bad elevation grid')
     const world = new CityWorld(
       city,
@@ -546,6 +649,7 @@ export class CityWorld {
       islands,
       planting,
       waterfront,
+      spaces,
       photos.revision,
     )
     // The nearby terrain, buildings and physics do not depend on the distant layer.
@@ -586,49 +690,80 @@ export class CityWorld {
     islandData: IslandData,
     private planting: Planting,
     waterfront: WaterfrontData,
+    spaces: SpaceData,
     private revision?: string,
   ) {
     this.cores = cores
     this.known = new Set(info.tiles)
     this.terrain = new Relief(info.grid, relief, player.terrain)
     this.waterfront = new Waterfront(scene, this.terrain, finish, waterfront, player)
+    gradeTelegraphHill(this.terrain)
     gradeCoast(this.terrain, landscapes.west.shore)
+    gradeFort(this.terrain)
+    gradeWharf(this.terrain, spaces.harbor)
+    gradeLanding(this.terrain)
+    headlands(scene, spaces.headlands)
+    gradeShipyard(this.terrain, spaces.yard.shore)
     gradePalace(this.terrain)
     gradeHallidie(this.terrain)
     gradeKezar(this.terrain)
     buildKezar(scene, this.terrain, finish, player)
     this.streets = new StreetDetail(streetData, net.atlas)
     gradeSummit(this.terrain, streetData.summit)
-    landscapes.planting = parkTrees(planting, landscapes.planting)
+    landscapes.planting = parkTrees(planting, landscapes.planting.concat(spaces.trees))
     islandData.trees = parkTrees(planting, islandData.trees)
     const islands = new Islands(new Batch(this.terrain, finish), scene, islandData)
     const { west, north, south } = islandData.span
     westApproach(new Batch(this.terrain, finish), scene, streetData.approach, west)
+    westApproach(new Batch(this.terrain, finish), scene, streetData.parkway, west, 'Girard interchange')
     if (net.atlas.names) {
+      for (const path of gateLanes()) {
+        net.atlas.names.push('Golden Gate Bridge')
+        net.atlas.streets.push(path)
+      }
       for (const path of [west, [west.at(-1)!, north[0]], north, south]) {
         net.atlas.names.push('San Francisco–Oakland Bay Bridge')
         net.atlas.streets.push(path)
       }
     }
-    this.land = new LandscapesMap(landscapes, scene, this.terrain, finish, streetData.summit, islands)
+    this.land = new LandscapesMap(
+      landscapes,
+      scene,
+      this.terrain,
+      finish,
+      streetData.summit,
+      islands,
+      new OpenSpaces(spaces),
+      streetData.groundPlans['0000004'],
+    )
     buildSummit(scene, this.terrain, finish, streetData.summit)
     this.additions = buildWest(scene, this.terrain, finish, landscapes.west, landscapes.basins)
-    this.additions.push(...islandData.lots, ...this.waterfront.lots)
+    hallColliders(player)
+    cathedralColliders(player)
+    this.central = buildDowntown(scene, this.terrain, finish, spaces, player)
+    this.central.push(...buildTollPlaza(scene, this.terrain, finish, player, streetData.toll))
+    this.central.push(...parkwayPortals(scene, this.terrain, finish, streetData.roads))
+    this.additions.push(...this.central, ...islandData.lots, ...this.waterfront.lots)
     this.additions.push({ id: 'radio-yard', p: streetData.summit.yard.slice(0, -1), base: 252, top: 265.45 })
     for (const bridge of this.land.bridges) bridge.colliders(player)
     parkLandmarks(scene, this.terrain, finish, player, this.land.lakes, landscapes.features.creek)
     this.skyline = new Skyline(scene, this.terrain, finish)
     this.palace = new Palace(scene, this.terrain, finish, player)
-    player.at = (x, z) =>
+    player.at = (x, z, height) =>
+      lowerRoad(x, z, height) ??
+      promenade(x, z, height) ??
+      hydeDeck(x, z, height) ??
+      hallStepHeight(x, z) ??
+      cathedralFloor(x, z) ??
       plazaHeight(x, z) ??
       terraceHeight(x, z) ??
-      creekDeck(x, z) ??
+      this.deckAt(x, z) ??
       this.land.bridgeHeight(x, z) ??
       (onDock(x, z) ? 6.24 : this.terrain.at(x, z))
     player.canEnter = (x, z) =>
       this.terrain.district(x, z) ||
       !!(
-        (creekDeck(x, z) ?? this.terrain.at(x, z)) > 0.05 &&
+        (this.deckAt(x, z) ?? this.terrain.at(x, z)) > 0.05 &&
         this.loaded.get(keyAt(x, z))?.near &&
         !inLagoon(x, z) &&
         !this.land.submerged(x, z)
@@ -680,7 +815,7 @@ export class CityWorld {
   }
   name(x: number, z: number) {
     const t = this.loaded.get(keyAt(x, z))
-    const road = nearest(t?.data.r ?? [], x, z)
+    const road = nearest(t ? routes(t.data) : [], x, z)
     return road.distance > 45
       ? 'Open space'
       : road.name.replace(/(\d)(Th|Nd|Rd|St)\b/g, (word) => word.toLowerCase()) || 'San Francisco'
@@ -707,9 +842,14 @@ export class CityWorld {
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
               if (retailLots.has(lot.id)) lot.top = lotRoof(lot.id)
+              const low = this.land.spaces.data.low[lot.id]
+              if (low !== undefined) lot.top = lot.base + low
+              const ground = this.streets.groundPlans[lot.id]
+              if (ground) return ground.map((p) => ({ ...lot, p }))
               if (
                 this.land.islands.omit.has(lot.id) ||
                 this.waterfront.omit.has(lot.id) ||
+                this.land.spaces.omit.has(lot.id) ||
                 radioLots.has(lot.id) ||
                 mastLots.has(lot.id) ||
                 boatLots.has(lot.id) ||
@@ -802,7 +942,11 @@ export class CityWorld {
       )
     const b = new Batch(this.terrain, { ...this.finish })
     for (const item of data.b) {
-      if (this.land.islands.lots.has(item.id) || this.waterfront.models.has(item.id)) {
+      if (
+        item.id.startsWith('central-') ||
+        this.land.islands.lots.has(item.id) ||
+        this.waterfront.models.has(item.id)
+      ) {
         if (near) block.colliders.push(this.player.wall(item.p, item.base - 4, item.top))
       } else if (this.land.va.has(item.id)) {
         hospital(b, item)
@@ -811,6 +955,10 @@ export class CityWorld {
     }
     if (near) {
       this.land.details(b, x, z)
+      if (data.details) {
+        stairways(b, data.details.paths, x, z)
+        stairGardens(b, data.details.stairGardens, x, z)
+      }
       if (key === '-18_13') block.colliders.push(...towerFeet(this.player))
       if (key === '-37_24') block.colliders.push(...boatColliders(this.player))
     }
@@ -887,8 +1035,12 @@ export class CityWorld {
   cancel() {
     this.generation++
   }
+  private deckAt(x: number, z: number) {
+    return creekDeck(x, z) ?? pierHeight(this.land.spaces.data.harbor.piers, x, z)
+  }
   roofAt(x: number, z: number) {
-    let top = this.terrain.at(x, z)
+    let top = promenade(x, z) ?? hydeDeck(x, z) ?? this.deckAt(x, z) ?? this.terrain.at(x, z)
+    if (x > -3801 && x < -3797.3 && z >= 20 && z <= 46.6) top = 89.09
     for (const [a, b] of masts) if (Math.hypot(x - a, z - b) < 5) top = 319
     if (Math.hypot(x - sutroX, z - sutroZ) < 24) top = 552.1
     if (Math.hypot(x - cx, z - cz) < 27) top = palaceFloor + 49.38
@@ -906,6 +1058,29 @@ export class CityWorld {
           top = lot.top
       }
     }
+    if (x > 320 && x < 1320 && z > -310 && z < 430) check(this.central)
+    if (x > -700 && x < -70 && z > -620 && z < -570) check(this.central)
+    if (x > -5600 && x < -5450 && z > -2640 && z < -2520) check(this.central)
+    if (x > -4690 && x < -3680 && z > -1890 && z < -1720) check(this.central)
+    if (x > -5650 && x < -5200 && z > 1320 && z < 1760) {
+      check(this.central)
+      top = Math.max(top, concourseRoof(x, z))
+    }
+    if (x > -2100 && x < 1250 && z > 310 && z < 1350) {
+      check(this.central)
+      const radius = Math.max(Math.abs(x - cathedral.x), Math.abs(z - cathedral.z))
+      if (radius <= 31.4) top = cathedral.base + (radius < 5 ? 77.72 : 61)
+      else top = Math.max(top, cathedralFloor(x, z) ?? 0)
+      if (Math.hypot(x - cityHall.x, z - cityHall.z) < 19) top = cityHall.base + cityHall.height
+      if (x > 820 && z < 650 && contains(this.land.spaces.data.roof.deck[0][0], x, z))
+        top = Math.max(top, deckHeight)
+    }
+    if (x > -5660 && x < -5510 && z > -3050 && z < -2770) check(this.central)
+    if (x > -665 && x < -250 && z > -2290 && z < -1950) check(this.central)
+    if ((x > 300 && x < 420 && z > 4510 && z < 4660) || (x > 1640 && x < 1750 && z > 6590 && z < 6750))
+      check(this.central)
+    if (x > -2300 && x < -1970 && z > 8470 && z < 8860) check(this.central)
+    if (x > 1320 && x < 1785 && z > 3350 && z < 4360) check(this.central)
     if (x > 450 && x < 1750 && z > -320 && z < 3400) check(this.waterfront.lots)
     if (Math.hypot(x - 1409, z + 154) < 8) top = 75
     if (x > 3100) check(this.land.islands.data.lots)
@@ -921,7 +1096,7 @@ export class CityWorld {
     if (
       !Number.isFinite(x + z) ||
       !this.known.has(keyAt(x, z)) ||
-      (creekDeck(x, z) ?? this.terrain.at(x, z)) < 0.1 ||
+      (this.deckAt(x, z) ?? this.terrain.at(x, z)) < 0.1 ||
       inLagoon(x, z) ||
       this.land.submerged(x, z)
     )
@@ -936,7 +1111,7 @@ export class CityWorld {
     const rows = await Promise.all(nearby.map((k) => this.fetch(k)))
     if (request !== this.generation) return
     const road = nearest(
-      rows.flatMap((t) => t.r),
+      rows.flatMap((t) => routes(t)),
       x,
       z,
     )
@@ -945,7 +1120,7 @@ export class CityWorld {
       ...rows.flatMap((t) => t.b).filter((b) => !palaceLots.has(b.id) || b.id === hall),
     ]
     const valid = (a: number, b: number) =>
-      (creekDeck(a, b) ?? this.terrain.at(a, b)) > 0.15 &&
+      (this.deckAt(a, b) ?? this.terrain.at(a, b)) > 0.15 &&
       !inLagoon(a, b) &&
       !this.land.submerged(a, b) &&
       !onSupport(a, b) &&
@@ -953,6 +1128,7 @@ export class CityWorld {
     if (
       !exact &&
       !atKezar(x, z) &&
+      promenade(x, z) === undefined &&
       this.land.bridgeHeight(x, z) === undefined &&
       road.distance < 65 &&
       valid(road.x, road.z)

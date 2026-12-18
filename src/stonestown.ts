@@ -14,7 +14,7 @@ function point(u: number, y: number, v: number): V {
 const trim = 0xe4dfd0,
   glass = 0x305361,
   teal = 0x35606b
-export function mall(scene: T.Scene, t: Elevation, finish: Finish) {
+export function mall(scene: T.Scene, t: Elevation, finish: Finish, groundPlan: Point[][]) {
   const boards = new Boards(3),
     b = new Batch(t, { ...finish, wayfinding: boards.material })
   const box = (color: number, u: number, y: number, v: number, w: number, h: number, d: number) =>
@@ -27,31 +27,60 @@ export function mall(scene: T.Scene, t: Elevation, finish: Finish) {
       north = lot.id === '0000087'
     const top = lotRoof(lot.id)
     roof(b, p, top, 0xd0cfc6)
-    for (let i = 0; i < p.length; i++) {
-      const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length]),
-        l = w.len
-      if (l < 0.08) continue
-      const color = north ? 0xc0b9a9 : center ? 0xdcc6ac : 0xe0dbca
-      w.face('flat', color, 0, 39, l, top - 39)
-      w.ledge(trim, l / 2, top, l + 0.1, 0.64, 0.56)
-      w.ledge(0x817c75, l / 2, top - 0.58, l + 0.08, 0.27, 0.26)
-      if (l < 4) continue
-      const n = Math.ceil(l / 8)
-      for (let j = 0; j < n; j++) {
-        const u = ((j + 0.5) * l) / n,
-          [x, , z] = w.pt(u, 0)
-        const ground = t.at(x, z)
-        w.ledge(0xc2ae95, (l * j) / n, (top + 40) / 2, 0.48, top - 40, 0.46)
-        if (-w.dz > 0.45 || (w.dz > 0.75 && center)) {
-          const width = l / n - 0.46
-          w.ledge(glass, u, ground + 1.85, width, 5.54, 0.15, 0.08)
-          w.ledge(0x404a50, u, ground + 5, width, 0.88, 0.27, 0.14)
-          w.ledge(trim, u, ground + 4.55, width + 0.09, 0.17, 1.82, 0.83)
-          for (let k = -2; k <= 2; k++)
-            w.ledge(0x859b9b, u + (k * width) / 5, ground + 1.87, 0.084, 5.44, 0.16, 0.18)
-        }
+    const color = north ? 0xc0b9a9 : center ? 0xdcc6ac : 0xe0dbca
+    // The upper floors span both directions of Winston. Below the soffit
+    // use the same split footprint as the walker's collision and landing.
+    const soffit = 52.8
+    if (center) {
+      for (let i = 0; i < p.length; i++) {
+        const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
+        if (w.len < 0.08) continue
+        w.face('flat', color, 0, soffit, w.len, top - soffit)
+        w.ledge(trim, w.len / 2, top, w.len + 0.1, 0.64, 0.56)
+        w.ledge(0x817c75, w.len / 2, top - 0.58, w.len + 0.08, 0.27, 0.26)
+      }
+      box(0x797873, -75, soffit, 69.45, 82, 0.4, 17.2)
+      for (let u = -113; u < -34; u += 8) {
+        box(0x777975, u, 52.38, 69.45, 0.64, 0.6, 17.14)
+        for (const v of [63, 75.9]) box(0xffecc7, u + 2, 52.47, v, 3.5, 0.34, 0.34)
+      }
+      for (const u of [-115, -34]) {
+        box(teal, u, 53.7, 69.45, 1.2, 1.9, 17.6)
+        box(trim, u, 54.75, 69.45, 1.35, 0.23, 18)
       }
     }
+    for (const ring of center ? groundPlan : [p])
+      for (let i = 0; i < ring.length; i++) {
+        const w = new Wall(b, ...ring[i], ...ring[(i + 1) % ring.length]),
+          l = w.len
+        if (l < 0.08) continue
+        const wallTop = center ? soffit : top
+        w.face('flat', color, 0, 39, l, wallTop - 39)
+        if (!center) {
+          w.ledge(trim, l / 2, top, l + 0.1, 0.64, 0.56)
+          w.ledge(0x817c75, l / 2, top - 0.58, l + 0.08, 0.27, 0.26)
+        }
+        if (center && l > 70 && Math.abs(w.dx) > 0.95) {
+          w.ledge(teal, l / 2, 48.6, l, 0.48, 0.12)
+          continue
+        }
+        if (l < 4) continue
+        const n = Math.ceil(l / 8)
+        for (let j = 0; j < n; j++) {
+          const u = ((j + 0.5) * l) / n,
+            [x, , z] = w.pt(u, 0)
+          const ground = t.at(x, z)
+          w.ledge(0xc2ae95, (l * j) / n, (wallTop + 40) / 2, 0.48, wallTop - 40, 0.46)
+          if (-w.dz > 0.45 || (w.dz > 0.75 && center)) {
+            const width = l / n - 0.46
+            w.ledge(glass, u, ground + 1.85, width, 5.54, 0.15, 0.08)
+            w.ledge(0x404a50, u, ground + 5, width, 0.88, 0.27, 0.14)
+            w.ledge(trim, u, ground + 4.55, width + 0.09, 0.17, 1.82, 0.83)
+            for (let k = -2; k <= 2; k++)
+              w.ledge(0x859b9b, u + (k * width) / 5, ground + 1.87, 0.084, 5.44, 0.16, 0.18)
+          }
+        }
+      }
   }
   // Raised glazed spine, ribs, cross galleries and octagonal skylights.
   for (const [u, v, d] of [

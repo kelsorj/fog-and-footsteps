@@ -95,17 +95,17 @@ svg {
   border-radius: 12px;
   border: 1px solid var(--line);
 }
-path {
+#map path {
   fill: #263f4b;
   stroke: #65818a;
   stroke-width: 22;
   cursor: pointer;
 }
-path:hover,
-path.active {
+#map path:hover,
+#map path.active {
   fill: #38685f;
 }
-circle {
+#map circle {
   cursor: pointer;
   stroke: #0b1820;
   stroke-width: 25;
@@ -260,7 +260,7 @@ footer {
     position: static;
     max-height: none;
   }
-  svg {
+  #map {
     max-height: 240px;
   }
   #filters {

@@ -10,6 +10,20 @@
       <h1>Citywide map review</h1>
     </div>
     <div class="actions">
+      <a href="#downtown">Downtown</a>
+      <a href="#howard">Howard to Broadway</a>
+      <a href="#passages">Embarcadero Center &amp; passages</a>
+      <a href="#shipyard">Pier 70 &amp; Crane Cove</a>
+      <a href="#gate">Golden Gate &amp; Fort Point</a>
+      <a href="#wharf">Fisherman’s Wharf</a>
+      <a href="#lanes">Lanes &amp; stairs</a>
+      <a href="#village">Sunnydale</a>
+      <a href="#hillwalks">Hill walks</a>
+      <a href="#parkway">Golden Gate &amp; Girard</a>
+      <a href="#blocks">Neighborhood streets</a>
+      <a href="#roads">Street overlaps</a>
+      <a href="#crosstown">Crosstown</a>
+      <a href="#surfaces">Parks &amp; fields</a>
       <a href="#waterfront">Waterfront</a>
       <a href="#west">Treasure Island → Southern city line</a>
       <a href="../index.html" target="_blank" rel="noopener">Open game ↗</a
@@ -35,12 +49,29 @@
       <details>
         <summary>How this review works</summary>
         <p>
-          Three samples per neighborhood cover a landmark, an intersection and an open space. The westbound review follows both islands and the Bay Bridge through Rincon Hill and SoMa, visits the Ferry Building and Mission Bay, then follows US 101 and I-280 to the southern city line. Select Show before to compare game versions.
+          Downtown pairs aerial and street views from 50 Beale Street to City Hall. Pier 70 follows the
+          shipyard streets, Crane Cove and the power station. Golden Gate covers the elevated crossing and the
+          fort below it. Fisherman’s Wharf follows the piers from Hyde to Pier 45. Lanes and stairs checks
+          narrow passages. Sunnydale covers the realigned streets, housing and community hub. The hill walk
+          tour follows the stairs from Telegraph Hill to the Inner Sunset. Golden Gate and Girard checks
+          the toll lanes, lower tunnel and freeway decks. Neighborhood streets covers the island roads,
+          housing and local streets. Crosstown checks shared crossings,
+          Cathedral Hill, Japantown and the Music Concourse. Three samples per neighborhood cover a landmark,
+          an intersection and an open space. The westbound review follows both islands and the Bay Bridge
+          through Rincon Hill and SoMa, visits the Ferry Building and Mission Bay, then follows US 101 and
+          I-280 to the southern city line. Select Show before to compare game versions.
         </p>
         <p>
           We screened the raw 250 m tiles for valid road and building records. The map also compares mapped
           parks, playing fields and water with the game’s surface layers. An overlap below 25% is a lead for
-          review. Custom models, outdated data and seasonal conditions can all affect the comparison.
+          review. The percentages measure area only. Check orientation, access and appearance separately.
+          Custom models, outdated data and seasonal conditions can all affect the comparison.
+        </p>
+        <p>
+          Street overlaps show where at least four meters of road centerline run inside a survey building.
+          Orange shows the shared area in plan. Open the game to check the height and the reference to check
+          the alignment. Most custom landmarks are excluded. The screen includes updated ground plans at the
+          central waterfront, Fort Point, Fisherman’s Wharf, Sunnydale, the toll plaza, Potrero and Hunters View.
         </p>
         <p>
           Marker positions are approximate. Check the independent source before accepting a correction. Notes
@@ -60,6 +91,20 @@
         </select>
         <select id="filter" aria-label="Review status">
           <option value="">All findings</option>
+          <option value="howard">Howard Street to Broadway</option>
+          <option value="passages">Embarcadero Center to Winston Drive</option>
+          <option value="shipyard">Pier 70 to Potrero Power Station</option>
+          <option value="gate">Golden Gate Bridge to Fort Point</option>
+          <option value="wharf">Fisherman’s Wharf</option>
+          <option value="lanes">Lanes &amp; stairs</option>
+          <option value="village">Sunnydale</option>
+          <option value="hillwalks">Hill walks</option>
+          <option value="parkway">Golden Gate &amp; Girard</option>
+          <option value="blocks">Neighborhood streets</option>
+          <option value="roads">Street overlaps · longest first</option>
+          <option value="crosstown">Crosstown · Stockton to Golden Gate Park</option>
+          <option value="downtown">Downtown · 50 Beale to City Hall</option>
+          <option value="surfaces">Parks &amp; fields · compare coverage</option>
           <option value="waterfront">Ferry Building to Mission Bay</option>
           <option value="west">Westbound review</option>
           <option value="freeways">Freeways · 6th to city line</option>

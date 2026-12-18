@@ -1,4 +1,5 @@
 import * as T from 'three'
+import type { Street } from './streetDetail'
 import { Batch, Wall, roof, type Point, type V } from './geometry'
 
 export type BaySpan = {
@@ -28,6 +29,7 @@ function deck(
   grade: (dist: number, length: number) => number,
   spacing = 0,
   bike = false,
+  roads: Street[] = [],
 ) {
   const segments = path.slice(1).map(([x, z], i) => new Wall(b, ...path[i], x, z))
   const length = segments.reduce((a, w) => a + w.len, 0)
@@ -92,9 +94,15 @@ function deck(
         const [x, , z] = at(s)(0, 0)
         if (Math.hypot(x - 4809, z + 1845) < 280) continue
       }
-      const frame = at(s),
-        [x, y, z] = frame(0, -depth)
       const w = half > 10 ? 7 : 2.5
+      // A regular pitch puts two columns across Healy Avenue. Move a
+      // bent along its deck before trying a short offset under its cap.
+      const [cx, , cz] = at(s)(0, 0)
+      const island = roads.length && cx < 4660 && cz > -2060
+      const support = island ? clearSupport(roads, at, s, spacing, length, half, w) : [s, 0]
+      if (!support) continue
+      const frame = at(support[0]),
+        [x, y, z] = frame(support[1], -depth)
       if (y > 1) {
         b.box(concrete, x, (y - 3) / 2, z, w, y + 3, w)
         b.rod(
@@ -175,9 +183,46 @@ function western(b: Batch, { west }: BaySpan) {
   }
 }
 
-function eastern(b: Batch, span: BaySpan) {
+function clearSupport(
+  roads: Street[],
+  frame: (d: number) => Frame,
+  s: number,
+  spacing: number,
+  length: number,
+  half: number,
+  width: number,
+) {
+  // Reserve the box diagonal and a shoulder outside the painted lane.
+  const radius = width / Math.SQRT2 + 1
+  const segments = roads.flatMap(([, w, points]) =>
+    points.slice(1).map(([x, z], i) => {
+      const [a, b] = points[i],
+        dx = x - a,
+        dz = z - b
+      return { a, b, dx, dz, limit: (radius + w / 2) ** 2 }
+    }),
+  )
+  for (let step = 0; step <= spacing * 0.44; step += 2) {
+    for (const d of step ? [s - step, s + step] : [s]) {
+      if (d < 10 || d > length - 10) continue
+      const at = frame(d)
+      for (const side of [0, -half * 0.4, half * 0.4]) {
+        const [x, , z] = at(side, 0)
+        if (
+          segments.every(({ a, b, dx, dz, limit }) => {
+            const k = T.MathUtils.clamp(((x - a) * dx + (z - b) * dz) / (dx * dx + dz * dz || 1), 0, 1)
+            return (x - a - k * dx) ** 2 + (z - b - k * dz) ** 2 >= limit
+          })
+        )
+          return [d, side]
+      }
+    }
+  }
+}
+
+function eastern(b: Batch, span: BaySpan, roads: Street[]) {
   const grade = (s: number, l: number) => Math.min(59, 4.7 + (l - s) * 0.024)
-  const north = deck(b, span.north, 12.2, 5.1, white, grade, 155)
+  const north = deck(b, span.north, 12.2, 5.1, white, grade, 155, false, roads)
   const south = deck(
     b,
     span.south,
@@ -187,6 +232,7 @@ function eastern(b: Batch, span: BaySpan) {
     (s, l) => grade(s, l) - 9 * Math.max(0, 1 - s / 415),
     155,
     true,
+    roads,
   )
   for (const approach of span.eastApproach)
     deck(b, approach, 12.2, 1, concrete, (s, l) => 4.7 - (1.5 * s) / l)
@@ -260,6 +306,8 @@ function eastern(b: Batch, span: BaySpan) {
         return 52 + (end - 52) * k
       },
       50,
+      false,
+      roads,
     )
   }
   for (const ring of span.terminals) roof(b, ring, 2.7, 0x808688)
@@ -284,7 +332,7 @@ function eastern(b: Batch, span: BaySpan) {
   }
 }
 
-export function bayBridge(b: Batch, scene: T.Scene, span: BaySpan) {
+export function bayBridge(b: Batch, scene: T.Scene, span: BaySpan, roads: Street[]) {
   // Soften the boundary where the extract ends inland. This shoreline provides
   // context for the eastern landing and is separate from the playable SF grid.
   const land = new T.Shape(span.oakland.map(([x, z]) => new T.Vector2(x, -z)))
@@ -310,7 +358,7 @@ export function bayBridge(b: Batch, scene: T.Scene, span: BaySpan) {
   scene.add(backdrop)
   for (const [name, make] of [
     ['Bay Bridge', () => western(b, span)],
-    ['Bay Bridge East Span', () => eastern(b, span)],
+    ['Bay Bridge East Span', () => eastern(b, span, roads)],
   ] as const) {
     const group = new T.Group()
     group.name = name

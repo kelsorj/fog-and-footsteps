@@ -1,23 +1,53 @@
 import type { Point } from './geometry'
 import type { Atlas } from './traffic/service'
 import type { ApproachRoad } from './westApproach'
+import type { TollPlaza } from './tollPlaza'
 import type { Summit } from './twinPeaks'
 
 export type Street = [string, number, Point[], number?]
+type Walkway = [string, number, Point[], 'steps' | 'footway' | 'pedestrian' | 'cycleway' | 'path']
 type Mark = [number, number, number, number, number]
 export type StreetData = {
+  retired: number[][]
+  insetAliases: Record<string, string>
+  groundPlans: Record<string, Point[][]>
+  paths: Walkway[]
+  stairGardens: Point[][][]
   approach: ApproachRoad[]
+  parkway: ApproachRoad[]
+  toll: TollPlaza
   roads: Street[]
   marks: Mark[]
+  trims: Record<number, [number, number]>
   walks: Point[][]
   parking: Point[][]
   summit: Summit
 }
-type Detail = { underpasses: Point[][]; roads: Street[]; marks: Mark[]; walks: Point[][]; parking: Point[][] }
+type Detail = {
+  paths: Walkway[]
+  stairGardens: Point[][][]
+  underpasses: Point[][]
+  roads: Street[]
+  marks: Mark[]
+  paint: Mark[]
+  walks: Point[][]
+  parking: Point[][]
+}
 
 // Identify the original routing segments by name and junction. The inset
 // atlas rounds coordinates to metres and includes each street's suffix.
 function replaced(name: string, p: Point[]) {
+  // Mirror street_rules.py on the surface tiles and the rounded inset.
+  if (name === 'Broadway' && p.every(([x]) => x > -890 && x < 0)) return true
+  if (name === 'Robert C Levy' || name === 'Robert C Levy Tunl') return true
+  if (
+    /^(Old Chinatown( Ln)?|Ross( Aly)?|Mark( Ln)?|Harlan( Pl)?|Robert Kirk( Ln)?|Emma( St)?|Keyes( Aly)?|Winter( Pl)?|August( Aly)?|Turk Murphy( Ln)?|Lick( Pl)?)$/.test(
+      name,
+    ) &&
+    p.every(([x, z]) => x > -165 && x < 525 && z > -940 && z < 430)
+  )
+    return true
+  if ((name === 'Minna' || name === 'Minna St') && p.every(([x]) => x > 30 && x < 115)) return true
   if (p.some(([x, z]) => x > 3100 && x < 5000 && z > -4200 && z < -900)) return true
   if (
     name.startsWith('I-80 ') ||
@@ -34,6 +64,14 @@ function replaced(name: string, p: Point[]) {
     return true
   if (name.startsWith('Terry A Francois') && p.some(([x, z]) => x > 1620 && z > 2900 && z < 3010)) return true
   if (name.startsWith('Hwy 101 ') && p.every(([, z]) => z > 1500)) return true
+  // The surface pieces outside the Presidio tunnels arrive in data.roads.
+  if (name.startsWith('Hwy 101 ') && p.some(([x, z]) => x > -4670 && x < -3720 && z > -1900 && z < -1720))
+    return true
+  if (
+    /^(French( Ct)?|Graham( St)?|Halleck( St)?)$/.test(name) &&
+    p.every(([x, z]) => x > -3930 && x < -3700 && z > -1960 && z < -1690)
+  )
+    return true
   if (name === 'Sterling' || name === 'Sterling St') return true
   if (name === 'Perry' || name === 'Perry St') return p.some(([x]) => x < 500)
   if (name === 'Rincon' || name === 'Rincon St') return p.some(([x]) => x < 1320)
@@ -46,7 +84,17 @@ function replaced(name: string, p: Point[]) {
 
 export class StreetDetail {
   private cells = new Map<string, Detail>()
+  readonly groundPlans: StreetData['groundPlans']
+  private retired: Set<string>
+  private replaced(name: string, p: Point[], aliases?: StreetData['insetAliases']) {
+    const [x, z] = p[0],
+      [u, v] = p[p.length - 1]
+    const key = [x, z, u, v].map(Math.round).join()
+    return this.retired.has(aliases?.[key] ?? key) || replaced(name, p)
+  }
   constructor(data: StreetData, atlas: Atlas) {
+    this.groundPlans = data.groundPlans
+    this.retired = new Set(data.retired.map((p) => p.join()))
     const put = (path: Point[], add: (cell: Detail) => void) => {
       let w = Infinity,
         n = Infinity,
@@ -62,25 +110,52 @@ export class StreetDetail {
         for (let j = Math.floor((n - 15) / 250); j <= Math.floor((s + 15) / 250); j++) {
           const key = i + '_' + j
           if (!this.cells.has(key))
-            this.cells.set(key, { underpasses: [], roads: [], marks: [], walks: [], parking: [] })
+            this.cells.set(key, {
+              paths: [],
+              stairGardens: [],
+              underpasses: [],
+              roads: [],
+              marks: [],
+              paint: [],
+              walks: [],
+              parking: [],
+            })
           add(this.cells.get(key)!)
         }
       }
     }
+    for (const bed of data.stairGardens) put(bed[0], (cell) => cell.stairGardens.push(bed))
+    for (const path of data.paths) put(path[2], (cell) => cell.paths.push(path))
     for (const r of data.roads) put(r[2], (cell) => cell.roads.push(r))
-    for (const m of data.marks)
+    // Tile membership and tree clearance still use the full pedestrian route.
+    // All tiles sharing a corner must paint the same inset along each axis.
+    for (const [index, m] of data.marks.entries()) {
+      const inset = data.trims?.[index]
+      let paint = m
+      if (inset) {
+        const [x, z, u, v, style] = m
+        const length = Math.hypot(u - x, v - z)
+        const dx = (u - x) / length
+        const dz = (v - z) / length
+        paint = [x + dx * inset[0], z + dz * inset[0], u - dx * inset[1], v - dz * inset[1], style]
+      }
       put(
         [
           [m[0], m[1]],
           [m[2], m[3]],
         ],
-        (cell) => cell.marks.push(m),
+        (cell) => {
+          cell.marks.push(m)
+          cell.paint.push(paint)
+        },
       )
+    }
     for (const p of data.walks) put(p, (cell) => cell.walks.push(p))
     for (const p of data.parking) put(p, (cell) => cell.parking.push(p))
     // Keep a faint shadow under the elevated sections even outside the
     // moving sun shadow map. Use one fill so stacked spans do not double it.
-    for (const { points } of data.approach) {
+    const decks = data.approach.concat(data.parkway)
+    for (const { points } of decks) {
       const left: Point[] = [],
         right: Point[] = []
       for (const [i, [x, z, , w]] of points.entries()) {
@@ -102,11 +177,17 @@ export class StreetDetail {
     }
     if (atlas.names) {
       const names = atlas.names
-      const keep = atlas.streets.map((p, i) => !replaced(names[i], p))
+      const keep = atlas.streets.map((p, i) => !this.replaced(names[i], p, data.insetAliases))
       atlas.streets = atlas.streets.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[2]))
       atlas.names = names.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[0]))
+      for (const [name, , p] of data.paths) {
+        atlas.names.push(name)
+        atlas.streets.push(p)
+      }
       // The inset can show elevated connections without painting them onto sidewalks.
-      for (const { name, points } of data.approach) {
+      atlas.names.push('Toll Plaza Tunnel')
+      atlas.streets.push(data.toll.tunnel)
+      for (const { name, points } of decks) {
         atlas.names.push(name)
         atlas.streets.push(points.map(([x, z]) => [x, z]))
       }
@@ -114,10 +195,47 @@ export class StreetDetail {
   }
   tile(key: string, original: Street[]) {
     const details = this.cells.get(key)
-    const roads = original.filter(([name, , path]) => !replaced(name, path))
+    const roads = original.filter(([name, , path]) => !this.replaced(name, path))
     if (details) roads.push(...details.roads)
     return { roads, details }
   }
+}
+
+// Walkways use their measured route and a narrow border. Paint steps on
+// the terrain so the stair pattern follows curves without adding barriers.
+export function paintWalkways(g: CanvasRenderingContext2D, cell?: Detail) {
+  if (!cell) return
+  g.save()
+  g.lineJoin = g.lineCap = 'round'
+  g.fillStyle = '#748750'
+  for (const bed of cell.stairGardens) {
+    g.beginPath()
+    for (const ring of bed) {
+      g.moveTo(...ring[0])
+      for (const p of ring) g.lineTo(...p)
+      g.closePath()
+    }
+    g.fill('evenodd')
+  }
+  for (const [, width, path, kind] of cell.paths) {
+    g.beginPath()
+    for (const p of path) g.lineTo(...p)
+    g.lineWidth = width + 0.34
+    g.strokeStyle = '#968677'
+    g.stroke()
+    g.lineWidth = width
+    g.strokeStyle = kind === 'cycleway' ? '#85998c' : '#dbcab1'
+    g.stroke()
+    if (kind === 'steps') {
+      g.lineCap = 'butt'
+      g.setLineDash([0.12, 0.32])
+      g.strokeStyle = '#988e80'
+      g.stroke()
+      g.setLineDash([])
+      g.lineCap = 'round'
+    }
+  }
+  g.restore()
 }
 
 export function streetGround(g: CanvasRenderingContext2D, cell?: Detail) {
@@ -163,7 +281,7 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
   if (!cell) return
   g.save()
   g.fillStyle = '#e7e5dc'
-  for (const [x, z, u, v, parallel] of cell.marks) {
+  for (const [x, z, u, v, parallel] of cell.paint) {
     const length = Math.hypot(u - x, v - z)
     g.save()
     g.translate(x, z)

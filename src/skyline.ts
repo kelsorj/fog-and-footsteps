@@ -388,36 +388,6 @@ function rincon(b: Batch, lot: Tower) {
   for (let j = 1; j <= 5; j++) skin(b, p, lot.top - j * 1.8, p, lot.top - j * 1.8 + 0.65, 0x657780)
 }
 
-function transitCenter(b: Batch) {
-  // Span Fremont St above traffic. Local u follows the Transbay right of way.
-  const axis = (u: number, v: number) => transform(1069, 454, market, u, v)
-  const span = rectangle(1069, 454, 326, 39, market)
-  const middle = rectangle(1069, 454, 326, 32, market)
-  const bottom = rectangle(1069, 454, 326, 28, market)
-  skin(b, bottom, 13, middle, 19, 0xb1bbc0, 'curtain', 2)
-  skin(b, middle, 19, span, 25, silver)
-  roof(b, bottom, 13, 0x82837e)
-  roof(b, span, 25, 0x788c50)
-  b.box(0xd9c7a5, 1069, 25, 454, 325, 0.18, 4, market)
-  const r = random(195)
-  for (const s of [-1, 1]) {
-    for (let i = -160; i <= 160; i += 4) {
-      for (const a of [-1, 1])
-        b.rod(white, point(axis(i, 14 * s), 13), point(axis(i + 3 * a, 19.5 * s), 25), 0.29, 'matte', 'box')
-    }
-    for (let j = -150; j <= 150; j += 9) {
-      const [x, z] = axis(j, s * (6 + r() * 9))
-      const d = 3 + r() * 4
-      b.post(0x6c503a, x, 25, z, 3, 0.35)
-      b.solid('ball', choose([0x547837, 0x859b4b, 0x5e8749], r), x, 29, z, d, 3.1 + r() * 4, d)
-    }
-    for (const j of [-146, -78, -45, -12, 19, 69, 102, 136]) {
-      const [x, z] = axis(j, s * 9)
-      b.post(0xbdbab5, x, b.at(x, z) - 1, z, 14 - b.at(x, z), 1.45)
-    }
-  }
-}
-
 function highRise(b: Batch, lot: Tower) {
   if (lot.id === '0000866') return marketFront(b, lot)
   const {
@@ -502,7 +472,6 @@ export class Skyline {
       part.build(group)
       this.group.add(group)
     }
-    transitCenter(b)
     b.build(this.group)
     scene.add(this.group)
   }
