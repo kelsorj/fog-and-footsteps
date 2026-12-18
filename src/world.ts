@@ -96,8 +96,10 @@ import { urbanTrees } from './trees'
 import { parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
-import { entryBelowCrop, houseCuts, houseFront } from './houseFronts'
+import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
 import { duneWall } from './greatHighway'
+import { sloatCourt } from './sloatCourt'
+import { sloatWings } from './sloatPlan'
 import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
 import { railHeight } from './railMesh'
@@ -408,6 +410,10 @@ function architecture(
   const { p, id } = item,
     r = random(+id)
   if (oceanBuilding(batch, item, world, entry.owned, near ? entry.colliders : undefined)) return
+  if (sloatCourt(batch, item)) {
+    if (near) entry.colliders.push(world.wall(p, item.base - 3, item.top))
+    return
+  }
   if (id.startsWith('west-') || id === 'radio-yard') {
     if (near) entry.colliders.push(world.wall(p, item.base, item.top))
     return
@@ -528,7 +534,10 @@ function architecture(
       // Preserve the photographed extent without stretching it over a rooftop.
       const photoTop = persistent ? Math.min(item.top, photo.roof) : top
       const span = photo.roof - photo.bottom
-      const start = photo.bottom + span * (photo.cut ?? 0)
+      const aligned = photo.recovery && !photo.cut && !persistent
+        ? maskedEntry(w, name, photo.photo, base, floor, photoTop)
+        : undefined
+      const start = aligned ?? photo.bottom + span * (photo.cut ?? 0)
       if (photo.cut && !entryBelowCrop(w, name, photo.photo, base, start)) {
         w.face(
           'stucco',
@@ -551,7 +560,7 @@ function architecture(
         l,
         photoTop - start,
         0.041,
-        [0, photo.cut ?? 0, 1, Math.min(1, (photoTop - photo.bottom) / span)],
+        [0, photo.cut ?? 0, 1, aligned === undefined ? Math.min(1, (photoTop - photo.bottom) / span) : 1],
         0.88,
       )
       const texture = (key: string) => {
@@ -848,6 +857,8 @@ export class CityWorld {
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
               if (lot.id === fireboatHouse.id) return [fireboatHouse]
+              const wings = sloatWings.get(lot.id)
+              if (wings) return wings
               if (retailLots.has(lot.id)) lot.top = lotRoof(lot.id)
               const low = this.land.spaces.data.low[lot.id]
               if (low !== undefined) lot.top = lot.base + low

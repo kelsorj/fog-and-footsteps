@@ -25,10 +25,38 @@ try {
   // Check every inspected entrance against its real outline, including the
   // replacement for the pier. Only one elevation should accept engine bays.
   const { stationFront, fireboatHouse } = await server.ssrLoadModule('/src/fireStations.ts')
-  const { Wall, Batch } = await server.ssrLoadModule('/src/geometry.ts')
+  const { Wall, Batch, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const sources = JSON.parse(await readFile('public/audit/fire-stations.json'))
   assert.deepEqual(fireboatHouse.p, sources.fireboatHouse)
   const { entries } = JSON.parse(await readFile('docs/visual-audit.json'))
+  const { sloatWings } = await server.ssrLoadModule('/src/sloatPlan.ts')
+  const { sloatCourt } = await server.ssrLoadModule('/src/sloatCourt.ts')
+  const original = JSON.parse(await readFile('public/world/-38_19.json')).b
+  assert.equal(sloatWings.size, 3)
+  for (const [id, x, z, count] of [
+    ['0009292', -9322, 4821, 3],
+    ['0003601', -9296, 4826, 3],
+    ['0156166', -9269, 4830, 2],
+  ]) {
+    const parts = sloatWings.get(id)
+    assert.equal(parts.length, count)
+    assert.ok(contains(parts[0].p, x, z))
+    assert.ok(original.some((b) => b.id === id))
+    assert.equal(entries.filter((e) => e.id === id && e.recheck?.revision === 'sloat-1').length, 4)
+    for (const part of parts) {
+      assert.equal(part.id, id)
+      assert.ok(part.top > part.base)
+      assert.equal(part.top > 26, part === parts[0])
+      const batch = new Batch({ at: () => part.base }, {})
+      assert.ok(sloatCourt(batch, part))
+      assert.ok(batch.surfaces.get('flat').xyz.length)
+      for (const surface of batch.surfaces.values()) assert.ok(surface.xyz.every(Number.isFinite), id)
+      for (const group of batch.instances.values()) assert.ok(group.matrices.every(Number.isFinite), id)
+    }
+  }
+  // A former solid wall at the entrance must remain open for walking.
+  assert.ok(contains(original.find((b) => b.id === '0009292').p, -9312, 4843))
+  assert.ok([...sloatWings.values()].flat().every((part) => !contains(part.p, -9312, 4843)))
   const { duneWall } = await server.ssrLoadModule('/src/greatHighway.ts')
   for (const [tile, id] of [['-38_16', '0036363'], ['-38_18', '0166173'], ['-38_18', '0153610']]) {
     const lot = JSON.parse(await readFile('public/world/' + tile + '.json')).b.find((b) => b.id === id)
@@ -282,15 +310,32 @@ try {
   assert.match(await p.textContent('#comparison'), /Rechecked/)
   const counts = (await p.textContent('#comparison-count')).replaceAll(',', '').match(/\d+/g).map(Number)
   assert.equal(counts[0], counts[1] + counts[2] + counts[3])
-  await p.selectOption('#filter', 'roof')
+  const total = Number((await p.locator('#stats strong').nth(1).textContent()).replaceAll(',', ''))
+  const matching = async (count) =>
+    assert.equal(await p.textContent('#result-total'), count.toLocaleString('en-US') + ' matching footprints')
+  await p.selectOption('#filter', 'usable')
+  await matching(counts[1] + counts[2])
+  assert.ok((await p.textContent('#stats')).includes((counts[1] + counts[2]).toLocaleString('en-US') + ' · '))
+  await p.selectOption('#filter', 'untouched')
   const roofs = JSON.parse(await readFile('docs/aerial-checks.json'))
-  assert.equal(await p.textContent('#result-total'), roofs.entries.length.toLocaleString('en-US') + ' matching footprints')
+  const done = new Set([...entries, ...roofs.entries].map((e) => e.id))
+  done.delete('unity')
+  await matching(total - done.size)
+  await p.fill('#search', '2076000')
+  assert.equal(await p.textContent('#result'), 'No results')
+  await p.fill('#search', '')
+  await p.selectOption('#filter', 'roof')
+  await matching(roofs.entries.length)
   await p.fill('#search', '0174227')
   assert.match(await p.textContent('#roof-comparison'), /USDA NAIP 2022.*Rechecked in 3D/)
   assert.equal(await p.isVisible('#comparison'), false)
   await p.fill('#search', '')
   await p.selectOption('#filter', 'difference')
   assert.match(await p.textContent('#comparison'), /Difference/)
+  await p.fill('#search', '0009292')
+  assert.match(await p.textContent('#height'), /Revised Sloat wing, about 18.5 m tall/)
+  assert.match(await p.textContent('#comparison'), /Rechecked · sloat-1/)
+  await p.fill('#search', '')
   await p.selectOption('#filter', 'obstructed')
   assert.match(await p.textContent('#comparison'), /Obscured/)
   assert.doesNotMatch(await p.textContent('#comparison'), /Difference|Partial view/)

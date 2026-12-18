@@ -8,6 +8,7 @@ import { sites } from './buildingReview'
 import { readWallState, loadWalls, wallUrl, type Face, type WallState } from './wallPhotos'
 import roofs from '../docs/roof-survey.json'
 import aerialChecks from '../docs/aerial-checks.json'
+import { sloatWings } from './sloatPlan'
 
 // An overhead comparison can help where the street view is blocked. It
 // cannot establish a facade match or change a reviewer's saved decision.
@@ -396,10 +397,13 @@ async function run() {
       num(sideStats.everySample) +
       ' have one at every sample.',
   )
-  const partial = inspected.size - differences.size - obstructed.size
+  const usable = (id: string) => inspected.has(id) && !obstructed.has(id)
+  const assessed = inspected.size - obstructed.size
+  const partial = assessed - differences.size
+  const roofOnly = [...roofChecks.keys()].filter((id) => !inspected.has(id)).length
   text(
     'comparison-count',
-    `Of ${num(inspected.size)} buildings compared at street level, ${num(differences.size)} showed differences, ${num(partial)} had only partial views and ${num(obstructed.size)} had no usable view. Codex rechecked ${num(revisited.size)} in 3D. The ${num(roofChecks.size)} aerial comparisons are tracked separately. Comparisons do not grant approval.`,
+    `Of ${num(inspected.size)} buildings compared at street level, ${num(differences.size)} showed differences, ${num(partial)} had only partial views and ${num(obstructed.size)} had no usable view. Codex rechecked ${num(revisited.size)} in 3D. Of ${num(roofChecks.size)} roof comparisons, ${num(roofOnly)} were on buildings without a street comparison. Comparisons do not grant approval.`,
   )
   const rules = Object.entries(reasons)
   const photos = new Map<string, [string, Face][]>()
@@ -450,8 +454,8 @@ async function run() {
       [num(count), 'footprints indexed'],
       [num(leads) + ' · ' + ((100 * leads) / count).toFixed(1) + '%', 'street-level leads'],
       [
-        num(inspected.size) + ' · ' + ((100 * inspected.size) / count).toFixed(2) + '%',
-        'footprints compared by Codex',
+        num(assessed) + ' · ' + ((100 * assessed) / count).toFixed(2) + '%',
+        'usable street comparisons',
       ],
       [num(summary.leads['Needs photography']), 'need street imagery'],
       [num(roofs.screened - roofs.results['no pixels']), 'with aerial samples'],
@@ -476,6 +480,10 @@ async function run() {
     switch (filter.value) {
       case 'compared':
         return inspected.has(b[0])
+      case 'usable':
+        return usable(b[0])
+      case 'untouched':
+        return !inspected.has(b[0]) && !roofChecks.has(b[0])
       case 'roof':
         return roofChecks.has(b[0])
       case 'difference':
@@ -630,6 +638,8 @@ async function run() {
     text('street', label(name) + ' · ' + cnn)
     const compared = members.filter(([id]) => inspected.has(id)).length
     const rechecked = members.filter(([id]) => revisited.has(id)).length
+    const streetCount = members.filter(([id]) => usable(id)).length
+    const roofCount = members.filter(([id]) => roofChecks.has(id)).length
     text(
       'cross',
       districts[d] +
@@ -647,7 +657,7 @@ async function run() {
         n +
         ' near a panorama.' +
         (members.length
-          ? ` Codex compared ${compared} of ${members.length} buildings and rechecked ${rechecked}.`
+          ? ` Codex compared ${compared} of ${members.length} buildings and rechecked ${rechecked}. Usable street views · ${streetCount}. Roof comparisons · ${roofCount}.`
           : ''),
     )
     const target = active ? [active[2], active[3]] : [x, z]
@@ -777,7 +787,11 @@ async function run() {
     height.replaceChildren(
       link('https://www.fisheries.noaa.gov/inport/item/73386/full-list', '2023 USGS lidar ↗'),
     )
-    if (!n || median === null || spread === null || delta === null) height.append(' · No interior returns.')
+    const wing = sloatWings.get(id)?.[0]
+    if (wing) {
+      height.append(' · Revised Sloat wing, about ' + (wing.top - wing.base).toFixed(1) +
+        ' m tall. The old footprint crosses a courtyard. Check the entrances from Sloat.')
+    } else if (!n || median === null || spread === null || delta === null) height.append(' · No interior returns.')
     else {
       height.append(' · ' + num(n) + ' points · median elevation ' + median.toFixed(1) + ' m.')
       if (n < 8) height.append(' Too few points for a comparison.')
@@ -869,6 +883,15 @@ async function run() {
       )
     }
     if (!roof) return
+    if (wing) {
+      const { x, z } = roofCamera(roof[0], roof[1], 0)
+      const outline = wing.p.map(([u, v]): [number, number] => [
+        (u - x) * gridCos + (v - z) * gridSin,
+        (v - z) * gridCos - (u - x) * gridSin,
+      ])
+      await aerial(roof[0], roof[1], 'revised main wing', request, outline)
+      return
+    }
     await aerial(roof[0], roof[1], roof[2], request, roof[4])
   }
   async function aerial(e: number, n: number, reason: string, request: number, outline?: [number, number][]) {

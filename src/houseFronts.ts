@@ -1418,3 +1418,49 @@ export function entryBelowCrop(w: Wall, key: string, photo: string, base: number
   }
   return true
 }
+
+// The parked-car masks on these frames also remove the driveway below the
+// door threshold. Register that row to grade, then continue the visible
+// jambs behind the transparent areas. Coordinates refer to the source WebP.
+export function maskedEntry(
+  w: Wall,
+  key: string,
+  photo: string,
+  base: number,
+  floor: number,
+  top: number,
+) {
+  const shop = key === '0080278-8' && photo === '216880086544849'
+  const aqua = key === '0138258-4' && photo === '616765459721839'
+  const cream = key === '0124100-6' && photo === '1107108573145113'
+  if (!shop && !aqua && !cream) return
+  const width = shop ? 282 : aqua ? 292 : 296
+  const panel = (a: number, b: number, color: number, depth = 0.012) =>
+    w.face('flat', color, (a / width) * w.len, base, ((b - a) / width) * w.len, floor + 1.9 - base, depth)
+  if (shop) {
+    panel(0, 167, 0x676f84)
+    panel(167, width, 0x214452)
+    panel(0, 31, 0x98949d, 0.025)
+    panel(72, 86, 0x29242f, 0.025)
+    panel(100, 131, 0x97919d, 0.025)
+    panel(188, 260, 0x517e87, 0.025)
+  } else if (aqua) {
+    panel(0, width, 0x9f9f98)
+    panel(56, 91, 0x151213, 0.025)
+    panel(164, 245, 0x432c29, 0.025)
+  } else {
+    panel(0, 217, 0x817969)
+    panel(0, 14, 0x310f0a, 0.025)
+    panel(217, width, 0xa8a096)
+    panel(42, 87, 0x130f10, 0.025)
+    panel(139, 198, 0x837c74, 0.025)
+    panel(144, 146, 0xa99f8c, 0.033)
+    for (const y of [0.28, 0.7, 1.12])
+      w.face('flat', 0xaaa597, (139 / width) * w.len, floor + y, (59 / width) * w.len, 0.038, 0.033)
+    panel(239, 282, 0x282321, 0.025)
+    for (const x of [246, 256, 266, 276])
+      w.face('flat', 0x706057, (x / width) * w.len, base, 0.035, floor + 1.3 - base, 0.033)
+  }
+  const sill = shop ? 177 / 245 : aqua ? 193 / 242 : 171 / 225
+  return top - (top - floor) / sill
+}

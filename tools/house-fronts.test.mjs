@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { curbMesh } from '../src/curbs.ts'
-import { houseFront, houseCuts, entryBelowCrop } from '../src/houseFronts.ts'
+import { houseFront, houseCuts, entryBelowCrop, maskedEntry } from '../src/houseFronts.ts'
 
 const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
@@ -207,6 +207,46 @@ test('Door continuations are specific to the photographed edge and extend to gra
     assert.ok(panels.length >= 3)
     for (const [, , x, , width] of panels) assert.ok(x >= 0 && x + width <= w.len)
   }
+})
+
+test('Outer Sunset thresholds reach grade only on the measured source frames', () => {
+  for (const [key, photo, height, sill] of [
+    ['0080278-8', '216880086544849', 245, 177],
+    ['0138258-4', '616765459721839', 242, 193],
+    ['0124100-6', '1107108573145113', 225, 171],
+  ]) {
+    const w = wall(7.5, 8)
+    assert.equal(maskedEntry(w, key, 'new-frame', 6, 8, 14), undefined)
+    assert.equal(maskedEntry(w, 'other-edge', photo, 6, 8, 14), undefined)
+    assert.equal(w.faces.length, 0)
+    const bottom = maskedEntry(w, key, photo, 6, 8, 14)
+    assert.ok(Math.abs(14 - ((14 - bottom) * sill) / height - 8) < 1e-6)
+    assert.ok(w.faces.length >= 3)
+    for (const [, , x, , width, , out] of w.faces) {
+      assert.ok(x >= 0 && x + width <= w.len + 1e-6)
+      assert.ok(out > 0 && out < 0.041, 'Fills sit behind the masked photo')
+    }
+    assert.ok(entries.some((e) => e.id === key.split('-')[0] && e.recheck?.revision === 'outer-sunset-1'))
+  }
+})
+
+test('All 250 footprints on the seven new 47th and 48th Avenue segments have a photo or roof comparison', () => {
+  const roofs = JSON.parse(readFileSync('docs/aerial-checks.json')).entries
+  const streets = new Set()
+  const aerial = new Set()
+  for (const cnn of ['2057000', '2055000', '2054000', '2078000', '2077000', '2076000', '2075000']) {
+    for (const id of members(cnn)) {
+      const views = entries.filter((e) => e.id === id && e.segment === cnn)
+      if (views.length) streets.add(id)
+      if (views.every((e) => e.finding === 'obscured' && !e.recheck?.photo)) {
+        assert.ok(roofs.some((e) => e.id === id && e.segment === cnn && e.note), id)
+        aerial.add(id)
+      }
+    }
+  }
+  assert.equal(streets.size, 223)
+  assert.equal(aerial.size, 45)
+  assert.equal(new Set([...streets, ...aerial]).size, 250)
 })
 
 test('Eucalyptus garages face real curb openings, including both side streets', () => {

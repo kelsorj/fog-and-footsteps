@@ -156,10 +156,18 @@ def bake_buildings(buildings, counts, district, grid, info):
     ]
     counts.append(len(core))
     buildings.extend(core)
+    # Preserve one overview slot per source ID. The near mesh adds the
+    # lower courtyard links between the three main wings on Sloat.
+    sloat = json.loads(Path("src/sloatCourt.json").read_text())
+    c, s = np.cos(sloat["rotation"]), np.sin(sloat["rotation"])
+    wings = {
+        b["id"]: {**b, "p": np.asarray(b["p"]) @ [[c, s], [-s, c]] + sloat["origin"]}
+        for b in sloat["wings"]
+    }
     # Fit a rotated box to each actual exterior ring. Shrink very concave lots
     # to limit overlaps. Store one transform per building, grouped by tile.
     for start in range(0, len(buildings), 4096):
-        batch = buildings[start : start + 4096]
+        batch = [wings.get(b["id"], b) for b in buildings[start : start + 4096]]
         rings = [b["p"] for b in batch]
         pts = np.concatenate(rings)
         owners = np.repeat(np.arange(len(batch)), list(map(len, rings)))
