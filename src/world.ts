@@ -40,6 +40,7 @@ import { buildWest, hospital, gradeCoast } from './landsEnd'
 import { gradeKezar, stadiumLots, atKezar, terraceHeight } from './kezarSite'
 import { buildKezar } from './kezar'
 import { marketFront } from './marketBuildings'
+import { fireboatHouse, stationFront } from './fireStations'
 import { pierFront } from './pierFront'
 import { boatLots, parkLandmarks } from './parkShore'
 import { LandscapesMap, type Landscapes } from './landscapes'
@@ -485,6 +486,7 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
+    if (stationFront(w, id, i, base, top, entry.owned, near)) continue
     if ((id === '0000005' || id === '0000010') && pierFront(w, id, i, base, top, entry.owned, p)) continue
     if (!mapped && height > 32 && a[0] > 0 && a[0] < 1750 && a[1] > -565 && a[1] < 1240) {
       w.face(
@@ -840,6 +842,7 @@ export class CityWorld {
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
+              if (lot.id === fireboatHouse.id) return [fireboatHouse]
               if (retailLots.has(lot.id)) lot.top = lotRoof(lot.id)
               const low = this.land.spaces.data.low[lot.id]
               if (low !== undefined) lot.top = lot.base + low

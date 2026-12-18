@@ -12,9 +12,13 @@ for (const entry of report.entries) {
 
 export const inspected = new Set([...records.keys()].filter((key) => key !== 'unity'))
 export const needsAngle = new Set(
-  [...inspected].filter((id) =>
-    records.get(id)!.some((r) => r.finding === 'partial' || (r.finding === 'obscured' && !r.recheck?.photo)),
-  ),
+  [...inspected].filter((id) => {
+    const views = records.get(id)!
+    return (
+      views.some((r) => r.finding === 'partial') ||
+      views.every((r) => r.finding === 'obscured' && !r.recheck?.photo)
+    )
+  }),
 )
 
 export function showComparison(target: HTMLElement, id: string, angle?: string) {
@@ -29,8 +33,9 @@ export function showComparison(target: HTMLElement, id: string, angle?: string) 
     const note = document.createElement('p')
     const label =
       r.finding === 'mismatch' ? 'Difference' : r.finding === 'obscured' ? 'Obscured' : 'Partial view'
+    const camera = r.angle ? 'Alternate ' + r.angle : r.view
     note.textContent =
-      [angle ? '' : r.view, label, r.date + ' photo'].filter(Boolean).join(' · ') + ' — ' + r.note
+      [angle ? '' : camera, label, r.date + ' photo'].filter(Boolean).join(' · ') + ' — ' + r.note
     target.append(note)
     if (r.recheck) {
       const follow = document.createElement('p')

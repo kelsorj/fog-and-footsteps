@@ -17,6 +17,12 @@ async function index(file) {
   }
   return entry.data
 }
+async function alternateAngles(id, primary) {
+  if (!primary) return []
+  const group = (await index('angles.json').catch(() => ({})))[id]
+  return group?.[0] === primary ? group.slice(1, 4) : []
+}
+
 export function streetSurvey(enabled = false) {
   return async (req, res, next) => {
     if (!req.url?.startsWith('/api/street-survey/')) return next()
@@ -72,7 +78,8 @@ export function streetSurvey(enabled = false) {
       // The same restricted lookup serves both links and perspective previews.
       // Accept only indexed views. Never relay a caller-provided photo ID or pose.
       const preview = key.startsWith('photo/')
-      const ref = preview ? key.slice(6) : key
+      const slot = preview && /^photo\/(\d{7}(?:\.\d+)?)\/([123])$/.exec(key)
+      const ref = slot ? slot[1] : preview ? key.slice(6) : key
       const side = /^side\/(\d{6,8}\/[01])\/(\d{1,4})$/.exec(ref)
       const footprint = /^\d{7}(?:\.\d+)?$/.test(ref)
       let frame
@@ -89,9 +96,13 @@ export function streetSurvey(enabled = false) {
       }
       if (preview) {
         if (!enabled || (!side && !footprint)) return reply(404, '{}')
-        const key = frame ? frame[2] : (await index('leads.json'))[ref]
-        const target =
-          frame ?? (await index('aim.json').catch(() => ({})))[ref] ?? (await index('naip/index.json'))[ref]
+        const primary = frame ? frame[2] : (await index('leads.json'))[ref]
+        const angle = slot && (await alternateAngles(ref, primary))[Number(slot[2]) - 1]
+        if (slot && !angle) return reply(404, '{}')
+        const key = angle ? angle[0] : primary
+        const target = angle
+          ? angle.slice(1)
+          : frame ?? (await index('aim.json').catch(() => ({})))[ref] ?? (await index('naip/index.json'))[ref]
         if (!key || !/^\d+$/.test(key) || !target) return reply(404, '{}')
         if (loading.size >= 2 || loading.has(key)) return reply(429, '{}')
         loading.add(key)
@@ -117,6 +128,7 @@ export function streetSurvey(enabled = false) {
         200,
         JSON.stringify({
           preview: enabled,
+          alternates: enabled ? (await alternateAngles(key, leads[key])).length : 0,
           roof: roofs[key],
           lead: leads[key],
           use: uses[key],

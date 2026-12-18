@@ -22,6 +22,30 @@ const server = await createServer({
 await server.listen()
 const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-gpu', '--ignore-gpu-blocklist'] })
 try {
+  // Check every inspected entrance against its real outline, including the
+  // replacement for the pier. Only one elevation should accept engine bays.
+  const { stationFront, fireboatHouse } = await server.ssrLoadModule('/src/fireStations.ts')
+  const { Wall, Batch } = await server.ssrLoadModule('/src/geometry.ts')
+  const sources = JSON.parse(await readFile('public/audit/fire-stations.json'))
+  assert.deepEqual(fireboatHouse.p, sources.fireboatHouse)
+  const { entries } = JSON.parse(await readFile('docs/visual-audit.json'))
+  for (const { id, tile } of sources.stations) {
+    const lot = JSON.parse(await readFile('public/world/' + tile + '.json')).b.find((b) => b.id === id)
+    const { p: ring, base, top } = id === fireboatHouse.id ? fireboatHouse : lot
+    const batch = new Batch({ at: () => base }, {})
+    const sides = ring.filter((a, i) => {
+      const wall = new Wall(batch, ...a, ...ring[(i + 1) % ring.length])
+      assert.equal(stationFront(wall, 'unknown', i, base, top, [], false), false)
+      return stationFront(wall, id, i, base, top, [], false)
+    })
+    assert.equal(sides.length, 1, id)
+    assert.ok(batch.surfaces.get('flat').xyz.length > 0)
+    for (const surface of batch.surfaces.values()) assert.ok(surface.xyz.every(Number.isFinite), id)
+    assert.ok(
+      entries.some((e) => e.id === id && e.recheck?.revision === 'stations-1'),
+      id,
+    )
+  }
   const p = await browser.newPage({ viewport: { width: 1490, height: 900 } })
   const errors = []
   p.on('pageerror', (e) => {
@@ -292,6 +316,67 @@ try {
     ).status,
     403,
   )
+  for (const suffix of ['/0', '/4', '/01', '/1/2', '/1?camera=other'])
+    assert.equal((await fetch(url + 'api/street-survey/photo/0017243' + suffix, { headers })).status, 404)
+
+  // Exercise changing the camera after rendering. Never request a real street photo in tests.
+  const image = await p.evaluate(() => {
+    const c = document.createElement('canvas')
+    c.getContext('2d').fillRect(0, 0, c.width, c.height)
+    return c.toDataURL()
+  })
+  await p.route('**/api/street-survey/0002522', (r) =>
+    r.fulfill({ json: { preview: true, lead: '121', roof: [551000, 4181000, 'test'], alternates: 2 } }),
+  )
+  await p.route('**/api/street-survey/photo/**', async (r) => {
+    const path = new URL(r.request().url()).pathname
+    const by = path.endsWith('/2') ? 'Second' : path.endsWith('/1') ? 'First' : 'Primary'
+    const photo = {
+      x: 1734.1,
+      z: 502.92,
+      heading: 90,
+      by,
+      source: 'https://www.mapillary.com/',
+      date: '2025-08-23',
+      license: 'CC-BY-SA-4.0',
+    }
+    await r.fulfill({ json: { photo, image, panorama: true, yaw: -0.49433 } })
+  })
+  await p.goto(url + 'survey.html#12550202/0002522')
+  await p.reload()
+  const camera = p.getByLabel('Street photo angle')
+  await camera.selectOption('/1')
+  await p.getByRole('button', { name: 'View street photo' }).click()
+  const by = p.locator('#reference figcaption').first()
+  await by.waitFor()
+  assert.match(await by.innerText(), /^First /)
+  await p.getByRole('button', { name: 'Compare 3D from here' }).click()
+  await p.getByRole('button', { name: 'Slide to compare' }).click({ timeout: 75000 })
+  const slider = p.getByRole('slider', { name: 'Street photo share' })
+  const bounds = await p.locator('.split-view').evaluate((el) =>
+    [...el.children].map((layer) => {
+      const { x, y, width, height } = layer.getBoundingClientRect()
+      return [x, y, width, height]
+    }),
+  )
+  assert.equal(bounds.length, 2)
+  assert.deepEqual(bounds[0], bounds[1])
+  await slider.press('Home')
+  assert.equal(await slider.getAttribute('aria-valuetext'), '0% photo, 100% model')
+  await slider.press('End')
+  assert.equal(await p.locator('.split-view').evaluate((el) => el.style.getPropertyValue('--split')), '100%')
+  await p.getByRole('button', { name: 'Stack both views' }).click()
+  assert.equal(await slider.isVisible(), false)
+  await camera.selectOption('/2')
+  await p.waitForFunction(() =>
+    document.querySelector('#reference figcaption')?.textContent.startsWith('Second '),
+  )
+  assert.equal(await p.locator('#reference img').count(), 0)
+  await camera.selectOption('')
+  await p.waitForFunction(() =>
+    document.querySelector('#reference figcaption')?.textContent.startsWith('Primary '),
+  )
+  assert.equal(await p.evaluate(() => document.body.scrollWidth <= innerWidth), true)
   assert.deepEqual(errors, [])
   console.log('Ocean Avenue review and street checks passed')
 } finally {

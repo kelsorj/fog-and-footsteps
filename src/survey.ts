@@ -156,7 +156,36 @@ async function renderer() {
   game = undefined
   throw Error('Unable to initialize game')
 }
-function compare(section: HTMLElement, photo: CameraPose, yaw: number) {
+function splitView(reference: HTMLCanvasElement, model: HTMLImageElement) {
+  const pair = document.createElement('div')
+  const control = document.createElement('label')
+  const slider = document.createElement('input')
+  slider.type = 'range'
+  slider.setAttribute('aria-label', 'Street photo share')
+  const updateSplit = () => {
+    pair.style.setProperty('--split', slider.value + '%')
+    slider.setAttribute(
+      'aria-valuetext',
+      slider.value + '% photo, ' + (100 - slider.valueAsNumber) + '% model',
+    )
+  }
+  slider.oninput = updateSplit
+  updateSplit()
+  const credit = model.previousElementSibling!
+  control.append('Photo on left · model on right', slider)
+  const toggle = button('Slide to compare', false, () => {
+    const split = pair.classList.toggle('split-view')
+    control.hidden = !split
+    if (split) pair.append(model)
+    else credit.after(model)
+    toggle.textContent = split ? 'Stack both views' : 'Slide to compare'
+  })
+  control.hidden = true
+  reference.replaceWith(toggle, pair, control)
+  pair.append(reference)
+}
+
+function compare(section: HTMLElement, photo: CameraPose, yaw: number, reference: HTMLCanvasElement) {
   const load = button('Compare 3D from here', false, async () => {
     load.disabled = true
     load.textContent = 'Rendering this view…'
@@ -171,6 +200,7 @@ function compare(section: HTMLElement, photo: CameraPose, yaw: number) {
       const caption = document.createElement('figcaption')
       caption.textContent = 'Current model · approximate lens and mounting height'
       load.replaceWith(img, caption)
+      splitView(reference, img)
     } catch (error) {
       if (String(error).includes('Choose a spot on land')) {
         load.replaceWith(
@@ -185,13 +215,23 @@ function compare(section: HTMLElement, photo: CameraPose, yaw: number) {
   section.append(load)
 }
 
-function previewLink(id: string, outside: boolean) {
+function previewLink(id: string, outside: boolean, alternates = 0) {
   const section = get('reference')
+  const result = document.createElement('div')
+  const camera = document.createElement('select')
+  if (alternates) {
+    camera.setAttribute('aria-label', 'Street photo angle')
+    camera.add(new Option('Primary view', ''))
+    for (let i = 1; i <= alternates; i++) camera.add(new Option('Alternate view ' + i, '/' + i))
+    section.append(camera)
+  }
   const load = button('View street photo', false, async () => {
+    result.replaceChildren(load)
     load.disabled = true
+    camera.disabled = true
     load.textContent = 'Loading photo…'
     try {
-      const { image, photo, yaw, panorama } = await data('photo/' + id)
+      const { image, photo, yaw, panorama } = await data('photo/' + id + camera.value)
       if (!photo || photo.license !== 'CC-BY-SA-4.0') throw Error('No licensed image')
       const img = new Image()
       img.alt = 'Nearby photo for review'
@@ -208,16 +248,23 @@ function previewLink(id: string, outside: boolean) {
         projected && !panorama ? ' · dark borders are outside the camera view.' : '',
         ' · Check the address.',
       )
-      section.replaceChildren(projected ?? img, by)
+      result.replaceChildren(projected ?? img, by)
       if (outside)
         by.append(' This footprint is outside the base terrain. Check map coverage before comparing in 3D.')
-      else if (projected) compare(section, photo, yaw)
+      else if (projected) compare(result, photo, yaw, projected)
     } catch {
       load.textContent = 'Photo unavailable · retry'
+    } finally {
+      camera.disabled = false
       load.disabled = false
     }
   })
-  section.append(load)
+  camera.onchange = () => {
+    if (!load.isConnected) load.click()
+    else load.textContent = 'View street photo'
+  }
+  result.append(load)
+  section.append(result)
 }
 
 async function loadIndex<T>(name: string): Promise<T> {
@@ -670,9 +717,9 @@ async function run() {
       figure(img, caption)
     }
     if (photos.has(id)) get('links').append(link('./facades.html#' + id, 'Inspect wall ↗'))
-    const { preview, roof, lead, use, story } = await data(id).catch(() => ({}))
+    const { preview, roof, lead, use, story, alternates } = await data(id).catch(() => ({}))
     if (request !== token) return
-    if (preview && roof && lead && /^\d+$/.test(lead)) previewLink(id, !!(flags[id] & 256))
+    if (preview && roof && lead && /^\d+$/.test(lead)) previewLink(id, !!(flags[id] & 256), alternates)
     if (lead && /^\d+$/.test(lead))
       get('links').append(link('https://www.mapillary.com/app/?pKey=' + lead, 'Mapillary lead ↗'))
     if (code & 2) {

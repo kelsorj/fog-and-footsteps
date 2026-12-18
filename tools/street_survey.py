@@ -199,7 +199,7 @@ def camera_headings(keys):
     return heading, border
 
 
-def additional_sightlines(polys, missing, tree, keys, heading=None):
+def additional_sightlines(polys, missing, tree, keys, heading=None, *, visit=None):
     # A street-facing photo can help an audit even if the whole wall cannot
     # be textured. Exclude lines blocked by another footprint. Do not infer
     # visibility of a doorway, camera height or permission for redistribution.
@@ -235,6 +235,10 @@ def additional_sightlines(polys, missing, tree, keys, heading=None):
         )
         clear = np.ones(len(ri), dtype=bool)
         clear[buildings.query(ray, predicate="intersects")[0]] = False
+        if visit is not None:
+            ends = sh.get_coordinates(sh.get_point(view[clear], -1))
+            for r, c, end in zip(rows[ri[clear]], idx[clear], ends):
+                visit(r, c, end)
         for r, c in zip(rows[ri[clear]], idx[clear]):
             found.setdefault(r, keys[c])
     return found

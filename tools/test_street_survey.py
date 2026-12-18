@@ -5,6 +5,7 @@ from unittest.mock import patch
 
 from geo import E, N, utm
 from street_preview import preview
+from street_angles import add_angle
 
 import numpy as np
 import shapely as sh
@@ -150,11 +151,34 @@ class StreetSurvey(unittest.TestCase):
         frames[-1][1] = "79"
         self.assertFalse(reliable(frames))
 
+    def test_alternate_views(self):
+        selected = []
+        points = [("9007199254740992", 0, 0)]
+        for camera, x in [
+            ("9007199254740992", 10),  # Same frame.
+            ("2", 4.99),  # Same position.
+            ("9007199254740993", 5),
+            ("3", 9),
+            ("4", 10),
+            ("5", 15),
+            ("6", 20),  # Fourth alternate.
+        ]:
+            add_angle(selected, points, camera, x, 0, (117, -93))
+        self.assertEqual([a[0] for a in selected], ["9007199254740993", "4", "5"])
+        np.testing.assert_allclose(selected[0][1:], utm(117, -93), atol=0.006, rtol=0)
+
     def test_visibility(self):
         p = np.array([sh.box(10, -3, 15, 3), sh.box(5, -1, 6, 1)])
         t = cKDTree([[0, 0]])
         ids = np.array([42])
-        self.assertFalse(additional_sightlines(p, [0], t, ids))
+        hits = []
+        def collect(row, camera, end):
+            hits.append((row, camera, tuple(end)))
+
+        self.assertFalse(additional_sightlines(p, [0], t, ids, visit=collect))
+        self.assertFalse(hits)
+        additional_sightlines(p[:1], [0], t, ids, visit=collect)
+        self.assertEqual(hits, [(0, 0, (10, 0))])
         self.assertEqual(
             additional_sightlines(p[:1], [0], t, ids, np.array([80.96])), {0: 42}
         )

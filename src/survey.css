@@ -278,9 +278,15 @@ footer {
 #reference:not(:empty) {
   margin-top: 12px;
 }
+#reference select {
+  display: block;
+  max-width: 100%;
+  margin-bottom: 8px;
+}
 #reference img,
 #reference canvas {
   display: block;
+  margin: 0;
   width: 100%;
   height: auto;
   cursor: default;
@@ -289,6 +295,35 @@ footer {
 #reference button,
 #reference figcaption + img {
   margin-top: 8px;
+}
+#reference button + div {
+  margin: 8px 0;
+}
+#reference .split-view {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+#reference .split-view img {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 0 0 var(--split));
+}
+#reference .split-view::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 var(--split);
+  width: 2px;
+  background: var(--mint);
+  box-shadow: 0 0 4px #000;
+  pointer-events: none;
+}
+#reference input[type='range'] {
+  display: block;
+  margin: 0;
+  padding: 6px 0;
+  accent-color: var(--mint);
+  cursor: ew-resize;
 }
 #reference canvas {
   background: #09141d;

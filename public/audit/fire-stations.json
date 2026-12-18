@@ -1,0 +1,265 @@
+{
+  "credit": "© OpenStreetMap contributors",
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "description": "Fire station matches to local building IDs. Station 35 uses a simplified four-corner outline of the landward house, in local game meters (x, z).",
+  "imagery": "Mapillary contributors listed by account for each location. CC BY-SA 4.0. Dated observations in docs/visual-audit.json. No images included.",
+  "fireboatHouse": [
+    [
+      1758.87,
+      479.06
+    ],
+    [
+      1763.84,
+      499.36
+    ],
+    [
+      1777.56,
+      496.04
+    ],
+    [
+      1772.59,
+      475.74
+    ]
+  ],
+  "stations": [
+    {
+      "station": 1,
+      "id": "0005259",
+      "tile": "0_5",
+      "source": "https://www.openstreetmap.org/way/225733614",
+      "references": [
+        "GoProMAX3M"
+      ]
+    },
+    {
+      "station": 3,
+      "id": "0011694",
+      "tile": "-4_1",
+      "source": "https://www.openstreetmap.org/way/260026187",
+      "references": [
+        "marker_geo1"
+      ]
+    },
+    {
+      "station": 5,
+      "id": "0004470",
+      "tile": "-9_3",
+      "source": "https://www.openstreetmap.org/way/547224749",
+      "references": [
+        "compassdata"
+      ]
+    },
+    {
+      "station": 6,
+      "id": "0005849",
+      "tile": "-10_9",
+      "source": "https://www.openstreetmap.org/way/115433822",
+      "references": [
+        "networklanman"
+      ]
+    },
+    {
+      "station": 10,
+      "id": "0003157",
+      "tile": "-14_0",
+      "source": "https://www.openstreetmap.org/way/36950390",
+      "references": [
+        "fryanpan",
+        "networklanman"
+      ]
+    },
+    {
+      "station": 11,
+      "id": "0004379",
+      "tile": "-10_17",
+      "source": "https://www.openstreetmap.org/way/161502396",
+      "references": [
+        "bhousel"
+      ]
+    },
+    {
+      "station": 12,
+      "id": "0004939",
+      "tile": "-18_10",
+      "source": "https://www.openstreetmap.org/way/161504247",
+      "references": [
+        "marker_geo1"
+      ]
+    },
+    {
+      "station": 13,
+      "id": "0003707",
+      "tile": "2_-2",
+      "source": "https://www.openstreetmap.org/way/35266543",
+      "references": [
+        "mhorwege"
+      ]
+    },
+    {
+      "station": 16,
+      "id": "0006842",
+      "tile": "-10_-5",
+      "source": "https://www.openstreetmap.org/way/161504253",
+      "references": [
+        "networklanman"
+      ]
+    },
+    {
+      "station": 17,
+      "id": "0005277",
+      "tile": "3_29",
+      "source": "https://www.openstreetmap.org/way/161585358",
+      "references": [
+        "bhousel"
+      ]
+    },
+    {
+      "station": 19,
+      "id": "0005268",
+      "tile": "-29_24",
+      "source": "https://www.openstreetmap.org/way/288963123",
+      "references": [
+        "marker_geo1"
+      ]
+    },
+    {
+      "station": 20,
+      "id": "0005468",
+      "tile": "-20_15",
+      "source": "https://www.openstreetmap.org/way/265868527",
+      "references": [
+        "marker_geo1",
+        "sstasio"
+      ]
+    },
+    {
+      "station": 21,
+      "id": "0007777",
+      "tile": "-12_5",
+      "source": "https://www.openstreetmap.org/way/261466912",
+      "references": [
+        "compassdata"
+      ]
+    },
+    {
+      "station": 24,
+      "id": "0008156",
+      "tile": "-14_15",
+      "source": "https://www.openstreetmap.org/way/265622325",
+      "references": [
+        "marker_geo1"
+      ]
+    },
+    {
+      "station": 25,
+      "id": "0007587",
+      "tile": "4_21",
+      "source": "https://www.openstreetmap.org/way/287906465",
+      "references": [
+        "anttonij"
+      ]
+    },
+    {
+      "station": 28,
+      "id": "0018717",
+      "tile": "0_-5",
+      "source": "https://www.openstreetmap.org/way/161843742",
+      "references": [
+        "GoProMAX3M",
+        "compassdata"
+      ]
+    },
+    {
+      "station": 29,
+      "id": "0008081",
+      "tile": "-1_11",
+      "source": "https://www.openstreetmap.org/way/218148097",
+      "references": [
+        "marker_geo1"
+      ]
+    },
+    {
+      "station": 31,
+      "id": "0006726",
+      "tile": "-23_1",
+      "source": "https://www.openstreetmap.org/way/162518021",
+      "references": [
+        "networklanman"
+      ]
+    },
+    {
+      "station": 32,
+      "id": "0010648",
+      "tile": "-9_23",
+      "source": "https://www.openstreetmap.org/way/272841233",
+      "references": [
+        "bhousel"
+      ]
+    },
+    {
+      "station": 35,
+      "id": "0002522",
+      "tile": "7_1",
+      "source": "https://www.openstreetmap.org/way/104599984",
+      "references": [
+        "marker_geo1",
+        "mhorwege"
+      ]
+    },
+    {
+      "station": 37,
+      "id": "0013176",
+      "tile": "1_15",
+      "source": "https://www.openstreetmap.org/way/161380478",
+      "references": [
+        "nharada1"
+      ]
+    },
+    {
+      "station": 38,
+      "id": "0004957",
+      "tile": "-8_-1",
+      "source": "https://www.openstreetmap.org/way/256998543",
+      "references": [
+        "WavyPanels"
+      ]
+    },
+    {
+      "station": 39,
+      "id": "0008101",
+      "tile": "-21_20",
+      "source": "https://www.openstreetmap.org/way/277445961",
+      "references": [
+        "marker_geo1"
+      ]
+    },
+    {
+      "station": 40,
+      "id": "0010508",
+      "tile": "-27_15",
+      "source": "https://www.openstreetmap.org/way/269223488",
+      "references": [
+        "bhousel"
+      ]
+    },
+    {
+      "station": 41,
+      "id": "0014574",
+      "tile": "-3_-1",
+      "source": "https://www.openstreetmap.org/way/259222511",
+      "references": [
+        "WavyPanels",
+        "milam"
+      ]
+    },
+    {
+      "station": 51,
+      "id": "0005341",
+      "tile": "-16_-7",
+      "source": "https://www.openstreetmap.org/way/32650734",
+      "references": [
+        "DonWhite"
+      ]
+    }
+  ]
+}
