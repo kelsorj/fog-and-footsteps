@@ -1,0 +1,65 @@
+import { readFile } from 'node:fs/promises'
+import { defineConfig, loadEnv } from 'vite'
+import { imagery } from './server/imagery.mjs'
+import { middleware } from './server/feeds.mjs'
+
+export default defineConfig(({ mode }) => {
+  const { SF_511_TOKEN, MAPILLARY_ACCESS_TOKEN } = loadEnv(mode, process.cwd(), [
+    'SF_',
+    'MAPILLARY_ACCESS_TOKEN',
+  ])
+  function install(server) {
+    // Vite indexes public files at startup. Serve new walls immediately even
+    // when the dev watcher ignores them to prevent full-page reloads.
+    server.middlewares.use(async (req, res, next) => {
+      const path = req.url?.split('?')[0]
+      if (
+        !['GET', 'HEAD'].includes(req.method) ||
+        !/^\/(?:world\/(?:(?:revision|photos)\.json|photos\/\d{7}-\d+\.webp)|facades\/audit\/[a-f0-9]{64}\.json)$/.test(
+          path,
+        )
+      )
+        return next()
+      try {
+        const data = await readFile('public' + path)
+        res.setHeader('Content-Type', path.endsWith('webp') ? 'image/webp' : 'application/json')
+        res.setHeader('Content-Length', data.length)
+        res.setHeader('Cache-Control', 'no-store')
+        res.end(req.method === 'HEAD' ? undefined : data)
+      } catch (err) {
+        next(err.code === 'ENOENT' ? undefined : err)
+      }
+    })
+    server.middlewares.use(middleware(SF_511_TOKEN))
+    server.middlewares.use(imagery(!!MAPILLARY_ACCESS_TOKEN))
+  }
+  return {
+    // Keep Vite's default exclusions and protect the private imagery cache, too.
+    server: {
+      // The importer updates textures in place. The game polls the revision marker.
+      watch: {
+        ignored: [
+          '**/.cache/**',
+          '**/public/world/photos/**',
+          '**/public/facades/audit/**',
+          '**/public/world/photos.{json,tmp}',
+          '**/public/world/revision.{json,tmp}',
+        ],
+      },
+      fs: {
+        deny: [
+          '.env',
+          '.env.*',
+          '*.{crt,pem,key,p12,pfx,cer,der}',
+          '.npmrc',
+          '.yarnrc.yml',
+          '**/.git/**',
+          '**/.cache/**',
+          '**/.venv/**',
+        ],
+      },
+    },
+    build: { rolldownOptions: { input: ['index.html', 'facades.html'] } },
+    plugins: [{ name: 'sf-local-data', configureServer: install, configurePreviewServer: install }],
+  }
+})

@@ -1,0 +1,178 @@
+"""Build lightweight, oriented city blocks and a land-use map for distant views.
+All inputs are local game geometry. Does not read the imagery cache or credentials.
+"""
+
+import json
+from pathlib import Path
+
+import numpy as np
+import rasterio as rio
+import shapely as sh
+from planting import planting
+from rasterio.features import rasterize
+from street_rules import replaced
+
+WORLD = Path("public/world")
+CORE = Path("public/city")
+
+
+def bake(land_only=False):
+    index = json.loads((WORLD / "index.json").read_text())
+    west, north, nx, nz, res = index["grid"]
+    grid = np.fromfile(WORLD / "relief.bin", dtype="<i2").reshape(nz, nx) / 100
+    district = json.loads((CORE / "district.json").read_text())
+    keys = index["tiles"]
+    buildings = []
+    parks = []
+    roads = {}
+    trees = []
+    counts = []
+    detail_path = WORLD / "street-detail.json"
+    detail = json.loads(detail_path.read_text()) if detail_path.exists() else None
+    for key in keys:
+        b = json.loads((WORLD / (key + ".json")).read_text())
+        counts.append(len(b["b"]))
+        buildings.extend(b["b"])
+        parks.extend(p for p in b["p"] if len(p) >= 3)
+        for name, width, line in b["r"]:
+            if detail and replaced(name, line):
+                continue
+            path = tuple(map(tuple, line))
+            roads[path] = max(width, roads.get(path, 0))
+        trees.extend(b["t"])
+    if detail:
+        for _, width, line, _ in detail["roads"]:
+            path = tuple(map(tuple, line))
+            roads[path] = max(width, roads.get(path, 0))
+        trees, edits = planting(
+            trees,
+            roads,
+            buildings,
+            detail,
+            json.loads((WORLD / "landscapes.json").read_text()),
+            json.loads((WORLD / "islands.json").read_text()),
+        )
+        assert edits["add"].keys() <= set(keys)
+        (WORLD / "planting.json").write_text(json.dumps(edits, separators=(",", ":")))
+    if not land_only:
+        bake_buildings(buildings, counts, district, grid, index["grid"])
+    # One byte per terrain sample. The game shades this land-use layer and
+    # draws streets and public parks even where there are no buildings.
+    transform = rio.Affine(res, 0, west - res / 2, 0, res, north - res / 2)
+    surfaces = [(sh.Polygon(p), 2) for p in parks]
+    if detail:
+        summit = detail["summit"]
+        surfaces.extend((sh.Polygon(p), 2) for p in (summit["west"], summit["east"]))
+        surfaces.extend(
+            (sh.Polygon(p), 3)
+            for p in [*detail["parking"], summit["north"], summit["inner"]]
+        )
+    for path, width in roads.items():
+        surfaces.append(
+            (
+                sh.LineString(path).buffer(width * 0.52, quad_segs=2),
+                3 if width < 14 else 4,
+            )
+        )
+    land = rasterize(
+        surfaces, out_shape=grid.shape, transform=transform, fill=1, dtype=np.uint8
+    )
+    x, z = np.asarray(trees).T
+    i, j = np.rint((x - west) / res).astype(int), np.rint((z - north) / res).astype(int)
+    # The 5 m grid can round a sidewalk tree back onto a road pixel.
+    i, j = np.clip(i, 0, nx - 1), np.clip(j, 0, nz - 1)
+    clear = land[j, i] < 3
+    land[j[clear], i[clear]] = 5
+    land[grid < 0] = 0
+    land.tofile(WORLD / "land.bin")
+    print(
+        "Overview",
+        len(buildings),
+        "footprints",
+        len(roads),
+        "road segments",
+        len(trees),
+        "trees",
+        len(parks),
+        "park fragments",
+    )
+
+
+def bake_buildings(buildings, counts, district, grid, info):
+    west, north, nx, nz, res = info
+    omit = set(json.loads((WORLD / "islands.json").read_text())["omit"])
+    blocks = []
+    core = [
+        b
+        for tile in district["tiles"]
+        for b in json.loads((CORE / (tile["id"] + ".json")).read_text())["buildings"]
+    ]
+    counts.append(len(core))
+    buildings.extend(core)
+    # Fit a rotated box to each actual exterior ring. Shrink very concave lots
+    # to limit overlaps. Store one transform per building, grouped by tile.
+    for start in range(0, len(buildings), 4096):
+        batch = buildings[start : start + 4096]
+        rings = [b["p"] for b in batch]
+        pts = np.concatenate(rings)
+        owners = np.repeat(np.arange(len(batch)), list(map(len, rings)))
+        polys = sh.polygons(sh.linearrings(pts, indices=owners))
+        # GEOS tests zero-length edges on some repeated ring vertices.
+        with np.errstate(divide="ignore", invalid="ignore"):
+            rect = sh.oriented_envelope(polys)
+        coords = sh.get_coordinates(rect)
+        if len(coords) != len(batch) * 5 or not np.isfinite(coords).all():
+            raise ValueError("Invalid footprint envelope")
+        a, b, c = coords.reshape(-1, 5, 2)[:, :3, :].transpose(1, 0, 2)
+        x, z = ((a + c) / 2).T
+        u, v = b - a, c - b
+        shrink = np.sqrt(
+            np.clip(sh.area(polys) / np.maximum(1, sh.area(rect)), 0.34, 1)
+        )
+        width = np.linalg.norm(u, axis=1) * shrink
+        depth = np.linalg.norm(v, axis=1) * shrink
+        angle = np.arctan2(u[:, 1], u[:, 0])
+        px, pz = pts.T
+        y = grid[
+            np.clip(np.rint((pz - north) / res).astype(int), 0, nz - 1),
+            np.clip(np.rint((px - west) / res).astype(int), 0, nx - 1),
+        ]
+        levels = np.bincount(owners, weights=y) / np.bincount(owners)
+        low = np.full(len(batch), np.inf)
+        high = np.full(len(batch), -np.inf)
+        np.minimum.at(low, owners, y)
+        np.maximum.at(high, owners, y)
+        bottom = low - 3
+        top = np.maximum(
+            high + 2, levels + np.asarray([b["top"] - b["base"] for b in batch])
+        )
+        # 25 cm horizontal offsets, 10 cm elevations and dimensions, angle in radians.
+        rows = np.column_stack(
+            (
+                (x - west) * 4,
+                (z - north) * 4,
+                (bottom + top + 20) * 5,
+                width * 10,
+                (top - bottom) * 10,
+                depth * 10,
+                (angle + np.pi) * 10000,
+            )
+        )
+        # Some city source records extend south into Daly City, beyond
+        # the playable terrain. Retain their slots but omit floating proxies.
+        rows[high <= 0, 4] = 0
+        rows[[b["id"] in omit for b in batch], 4] = 0
+        blocks.append(np.clip(np.rint(rows), 0, 65535).astype("<u2"))
+    with (WORLD / "skyline.bin").open("wb") as out:
+        np.asarray([1, len(counts), *counts], dtype="<u2").tofile(out)
+        np.concatenate(blocks).tofile(out)
+    from skyline import bake as bake_skyline
+
+    n = len(buildings) - len(core)
+    bake_skyline(buildings[:n], np.concatenate(blocks)[:n], west, north)
+
+
+if __name__ == "__main__":
+    import sys
+
+    bake("--land-only" in sys.argv)

@@ -1,0 +1,135 @@
+import type { Point } from './geometry'
+import type { Atlas } from './traffic/service'
+import type { Summit } from './twinPeaks'
+
+export type Street = [string, number, Point[], number?]
+type Mark = [number, number, number, number, number]
+export type StreetData = {
+  roads: Street[]
+  marks: Mark[]
+  walks: Point[][]
+  parking: Point[][]
+  summit: Summit
+}
+type Detail = { roads: Street[]; marks: Mark[]; walks: Point[][]; parking: Point[][] }
+
+// Identify the original routing segments by name and junction. The inset
+// atlas rounds coordinates to metres and includes each street's suffix.
+function replaced(name: string, p: Point[]) {
+  if (p.some(([x, z]) => x > 3100 && x < 5000 && z > -4200 && z < -900)) return true
+  if (name === 'The Embarcadero' || name === 'Christmas Tree Point' || name === 'Christmas Tree Point Rd')
+    return true
+  if (name === 'Twin Peaks' || name === 'Twin Peaks Blvd')
+    return p.some(([x, z]) => Math.abs(x + 3770) < 4 && Math.abs(z - 3458) < 5)
+  return /^(Chestnut|Lombard|Sansome)( St)?$/.test(name) && p.some(([x, z]) => x > 725 && z < -1200)
+}
+
+export class StreetDetail {
+  private cells = new Map<string, Detail>()
+  constructor(data: StreetData, atlas: Atlas) {
+    const put = (path: Point[], add: (cell: Detail) => void) => {
+      let w = Infinity,
+        n = Infinity,
+        e = -Infinity,
+        s = -Infinity
+      for (const [x, z] of path) {
+        w = Math.min(w, x)
+        e = Math.max(e, x)
+        n = Math.min(n, z)
+        s = Math.max(s, z)
+      }
+      for (let i = Math.floor((w - 15) / 250); i <= Math.floor((e + 15) / 250); i++) {
+        for (let j = Math.floor((n - 15) / 250); j <= Math.floor((s + 15) / 250); j++) {
+          const key = i + '_' + j
+          if (!this.cells.has(key)) this.cells.set(key, { roads: [], marks: [], walks: [], parking: [] })
+          add(this.cells.get(key)!)
+        }
+      }
+    }
+    for (const r of data.roads) put(r[2], (cell) => cell.roads.push(r))
+    for (const m of data.marks)
+      put(
+        [
+          [m[0], m[1]],
+          [m[2], m[3]],
+        ],
+        (cell) => cell.marks.push(m),
+      )
+    for (const p of data.walks) put(p, (cell) => cell.walks.push(p))
+    for (const p of data.parking) put(p, (cell) => cell.parking.push(p))
+    if (atlas.names) {
+      const names = atlas.names
+      const keep = atlas.streets.map((p, i) => !replaced(names[i], p))
+      atlas.streets = atlas.streets.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[2]))
+      atlas.names = names.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[0]))
+    }
+  }
+  tile(key: string, original: Street[]) {
+    const details = this.cells.get(key)
+    const roads = original.filter(([name, , path]) => !replaced(name, path))
+    if (details) roads.push(...details.roads)
+    return { roads, details }
+  }
+}
+
+export function streetGround(g: CanvasRenderingContext2D, cell?: Detail) {
+  if (!cell) return
+  g.save()
+  g.fillStyle = '#767878'
+  for (const ring of cell.parking) {
+    g.beginPath()
+    for (const p of ring) g.lineTo(...p)
+    g.fill()
+  }
+  for (const path of cell.walks) {
+    g.beginPath()
+    for (const p of path) g.lineTo(...p)
+    g.strokeStyle = '#b0967d'
+    g.lineWidth = 8.4
+    g.stroke()
+    g.strokeStyle = '#c4b399'
+    g.lineWidth = 6.6
+    g.stroke()
+  }
+  g.restore()
+}
+
+export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
+  if (!cell) return
+  g.save()
+  g.fillStyle = '#e7e5dc'
+  for (const [x, z, u, v, parallel] of cell.marks) {
+    const length = Math.hypot(u - x, v - z)
+    g.save()
+    g.translate(x, z)
+    g.rotate(Math.atan2(v - z, u - x))
+    if (parallel) {
+      for (const y of [-1.5, 1.3]) g.fillRect(0.14, y, length - 0.28, 0.2)
+    } else {
+      const count = Math.max(2, Math.round(length / 1.05))
+      for (let i = 0; i < count; i++) g.fillRect(((i + 0.5) * length) / count - 0.23, -1.49, 0.46, 2.98)
+    }
+    g.restore()
+  }
+  g.restore()
+}
+
+export function laneLines(g: CanvasRenderingContext2D, width: number, path: Point[], lanes: number) {
+  g.save()
+  g.lineWidth = 0.16
+  g.strokeStyle = '#dfdfd6'
+  g.setLineDash([3.4, 5])
+  for (let i = 1; i < lanes; i++) {
+    const offset = width * (i / lanes - 0.5)
+    g.beginPath()
+    for (let k = 1; k < path.length; k++) {
+      const [x, z] = path[k - 1],
+        [u, v] = path[k]
+      const d = offset / (Math.hypot(u - x, v - z) || 1)
+      g.lineTo(x - (v - z) * d, z + (u - x) * d)
+      g.lineTo(u - (v - z) * d, v + (u - x) * d)
+    }
+    g.stroke()
+  }
+  g.restore()
+}

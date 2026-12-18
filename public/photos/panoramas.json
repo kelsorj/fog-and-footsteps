@@ -1,0 +1,67 @@
+[
+  {
+    "id": "5d534ce6-e01c-4d77-aa48-034478d78cb2",
+    "name": "California & Powell",
+    "x": -4,
+    "z": -6,
+    "bearing": 260,
+    "photo": "GSAD5527.JPG",
+    "source": "https://pano.locus.sbs/api/pictures/5d534ce6-e01c-4d77-aa48-034478d78cb2/hd.jpg",
+    "license": "CC-BY-SA-4.0",
+    "by": "LowestPotential",
+    "date": "2026-07-17",
+    "collection": "8c668246-88aa-4b2e-b2d9-896258fa2ced"
+  },
+  {
+    "id": "06490213-18fa-4935-ac78-1c2d098c9f00",
+    "name": "California Street",
+    "x": -96,
+    "z": -6,
+    "bearing": 264,
+    "photo": "GSAD5533.JPG",
+    "source": "https://pano.locus.sbs/api/pictures/06490213-18fa-4935-ac78-1c2d098c9f00/hd.jpg",
+    "license": "CC-BY-SA-4.0",
+    "by": "LowestPotential",
+    "date": "2026-07-17",
+    "collection": "8c668246-88aa-4b2e-b2d9-896258fa2ced"
+  },
+  {
+    "id": "194cf9f2-dd74-40ad-a85b-5c380abfb661",
+    "name": "Fairmont on Mason",
+    "x": -146,
+    "z": -60,
+    "bearing": 347,
+    "photo": "GSAD5543.JPG",
+    "source": "https://pano.locus.sbs/api/pictures/194cf9f2-dd74-40ad-a85b-5c380abfb661/hd.jpg",
+    "license": "CC-BY-SA-4.0",
+    "by": "LowestPotential",
+    "date": "2026-07-17",
+    "collection": "8c668246-88aa-4b2e-b2d9-896258fa2ced"
+  },
+  {
+    "id": "a85be4fd-d165-494e-b41c-b1df0548ac42",
+    "name": "Huntington Park",
+    "x": -224,
+    "z": -7,
+    "bearing": 262,
+    "photo": "GSAD5683.JPG",
+    "source": "https://pano.locus.sbs/api/pictures/a85be4fd-d165-494e-b41c-b1df0548ac42/hd.jpg",
+    "license": "CC-BY-SA-4.0",
+    "by": "LowestPotential",
+    "date": "2026-07-17",
+    "collection": "8c668246-88aa-4b2e-b2d9-896258fa2ced"
+  },
+  {
+    "id": "42c97ef9-e413-4395-9ab2-2c10dda0d3a9",
+    "name": "California & Taylor",
+    "x": -283,
+    "z": -7,
+    "bearing": 261,
+    "photo": "GSAD5687.JPG",
+    "source": "https://pano.locus.sbs/api/pictures/42c97ef9-e413-4395-9ab2-2c10dda0d3a9/hd.jpg",
+    "license": "CC-BY-SA-4.0",
+    "by": "LowestPotential",
+    "date": "2026-07-17",
+    "collection": "8c668246-88aa-4b2e-b2d9-896258fa2ced"
+  }
+]

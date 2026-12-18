@@ -1,0 +1,649 @@
+[
+  {
+    "id": "embr",
+    "name": "Embarcadero",
+    "x": 1067.67,
+    "z": 88.99,
+    "angle": -0.625,
+    "muni": "JKLMN",
+    "bart": true,
+    "doors": [
+      {
+        "x": 1071.13,
+        "z": 75.1,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "EMBR_3"
+      },
+      {
+        "x": 1121.26,
+        "z": 79.76,
+        "angle": 0.9458,
+        "kind": "stairs",
+        "offset": 16,
+        "gtfs": "EMBR_4"
+      },
+      {
+        "x": 983.18,
+        "z": 138.33,
+        "angle": 2.51659,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "EMBR_5"
+      },
+      {
+        "x": 989.94,
+        "z": 174.01,
+        "angle": 0.9458,
+        "kind": "stairs",
+        "offset": 22,
+        "gtfs": "EMBR_6"
+      },
+      {
+        "x": 1167.73,
+        "z": 7.09,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 22,
+        "gtfs": "EMBR_1"
+      },
+      {
+        "x": 1172.23,
+        "z": 2.95,
+        "angle": 2.51659,
+        "kind": "stairs",
+        "offset": 1,
+        "gtfs": "EMBR_2"
+      },
+      {
+        "x": 1129.48,
+        "z": 29.39,
+        "angle": -0.625,
+        "kind": "lift",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "mont",
+    "name": "Montgomery Street",
+    "x": 609.48,
+    "z": 419.34,
+    "angle": -0.625,
+    "muni": "JKLMN",
+    "bart": true,
+    "doors": [
+      {
+        "x": 594.34,
+        "z": 415.66,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "MONT_3"
+      },
+      {
+        "x": 646.98,
+        "z": 419.36,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 23,
+        "gtfs": "MONT_4"
+      },
+      {
+        "x": 552.75,
+        "z": 438.26,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "MONT_1"
+      },
+      {
+        "x": 562.83,
+        "z": 479.85,
+        "angle": 0.9458,
+        "kind": "stairs",
+        "offset": 14,
+        "gtfs": "MONT_2"
+      },
+      {
+        "x": 697.14,
+        "z": 345.59,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 1,
+        "gtfs": "MONT_5"
+      },
+      {
+        "x": 723.4,
+        "z": 364.13,
+        "angle": 2.51659,
+        "kind": "stairs",
+        "offset": 10,
+        "gtfs": "MONT_7"
+      },
+      {
+        "x": 710.11,
+        "z": 286.14,
+        "angle": 2.51659,
+        "kind": "stairs",
+        "offset": 1,
+        "gtfs": "MONT_6"
+      },
+      {
+        "x": 602.22,
+        "z": 412.91,
+        "angle": 2.51659,
+        "kind": "lift",
+        "offset": 0
+      }
+    ]
+  },
+  {
+    "id": "powl",
+    "name": "Powell Street",
+    "x": 30.38,
+    "z": 840.31,
+    "angle": -0.625,
+    "muni": "JKLMN",
+    "bart": true,
+    "doors": [
+      {
+        "x": 23.12,
+        "z": 867.08,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 6,
+        "gtfs": "POWL_6"
+      },
+      {
+        "x": -9.58,
+        "z": 838.29,
+        "angle": 2.51659,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "POWL_7"
+      },
+      {
+        "x": 113.06,
+        "z": 767.26,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 23,
+        "gtfs": "POWL_5"
+      },
+      {
+        "x": 121.86,
+        "z": 760.75,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 1,
+        "gtfs": "POWL_4"
+      },
+      {
+        "x": -83.36,
+        "z": 908.27,
+        "angle": 2.51659,
+        "kind": "stairs",
+        "offset": 23,
+        "gtfs": "POWL_8"
+      },
+      {
+        "x": 136.82,
+        "z": 726.42,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 11,
+        "gtfs": "POWL_3"
+      },
+      {
+        "x": 198.54,
+        "z": 705.47,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 2,
+        "gtfs": "POWL_1"
+      },
+      {
+        "x": 203.36,
+        "z": 701.83,
+        "angle": 2.51659,
+        "kind": "stairs",
+        "offset": 22,
+        "gtfs": "POWL_2"
+      },
+      {
+        "x": 111.26,
+        "z": 764.7,
+        "angle": -0.625,
+        "kind": "lift",
+        "offset": 2
+      }
+    ]
+  },
+  {
+    "id": "civc",
+    "name": "Civic Center / UN Plaza",
+    "x": -625.1,
+    "z": 1319.98,
+    "angle": -0.625,
+    "muni": "JKLMN",
+    "bart": true,
+    "doors": [
+      {
+        "x": -601.26,
+        "z": 1318.57,
+        "angle": 0.9458,
+        "kind": "stairs",
+        "offset": 8,
+        "gtfs": "CIVC_3"
+      },
+      {
+        "x": -655.91,
+        "z": 1275.54,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "CIVC_2"
+      },
+      {
+        "x": -686.85,
+        "z": 1378.88,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 6,
+        "gtfs": "CIVC_7"
+      },
+      {
+        "x": -706.32,
+        "z": 1357.58,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "CIVC_6"
+      },
+      {
+        "x": -519.83,
+        "z": 1257.97,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 5,
+        "gtfs": "CIVC_5"
+      },
+      {
+        "x": -528.11,
+        "z": 1228.96,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "CIVC_4"
+      },
+      {
+        "x": -609.7,
+        "z": 1288.2,
+        "angle": -0.625,
+        "kind": "lift",
+        "offset": 1,
+        "gtfs": "CIVC_1"
+      }
+    ]
+  },
+  {
+    "id": "vann",
+    "name": "Van Ness",
+    "x": -1174.57,
+    "z": 1707.45,
+    "angle": -0.625,
+    "muni": "JKLMN",
+    "bart": false,
+    "doors": [
+      {
+        "x": -1188.94,
+        "z": 1702.64,
+        "angle": -2.1958,
+        "kind": "stairs",
+        "offset": 9
+      },
+      {
+        "x": -1157.44,
+        "z": 1719.85,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 9
+      },
+      {
+        "x": -1189.28,
+        "z": 1706.61,
+        "angle": 0.9458,
+        "kind": "lift",
+        "offset": 2
+      }
+    ]
+  },
+  {
+    "id": "church",
+    "name": "Church Street",
+    "x": -2178.09,
+    "z": 2437.41,
+    "angle": -0.625,
+    "muni": "KLM",
+    "bart": false,
+    "doors": [
+      {
+        "x": -2189.11,
+        "z": 2423.23,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 4
+      },
+      {
+        "x": -2162.97,
+        "z": 2449.8,
+        "angle": 0.9458,
+        "kind": "stairs",
+        "offset": 7
+      },
+      {
+        "x": -2143.1,
+        "z": 2425.69,
+        "angle": -0.625,
+        "kind": "lift",
+        "offset": 12
+      }
+    ]
+  },
+  {
+    "id": "castro",
+    "name": "Castro Street",
+    "x": -2781.81,
+    "z": 2859.01,
+    "angle": -0.625,
+    "muni": "KLM",
+    "bart": false,
+    "doors": [
+      {
+        "x": -2790.5,
+        "z": 2846.79,
+        "angle": -2.1958,
+        "kind": "stairs",
+        "offset": 1
+      },
+      {
+        "x": -2783.45,
+        "z": 2877.25,
+        "angle": -0.625,
+        "kind": "stairs",
+        "offset": 12
+      },
+      {
+        "x": -2782.01,
+        "z": 2885.29,
+        "angle": -0.625,
+        "kind": "lift",
+        "offset": 4
+      }
+    ]
+  },
+  {
+    "id": "forest",
+    "name": "Forest Hill",
+    "x": -5090.49,
+    "z": 4107.55,
+    "angle": -0.47,
+    "muni": "KLM",
+    "bart": false,
+    "doors": [
+      {
+        "x": -5090.13,
+        "z": 4087.64,
+        "angle": 1.1008,
+        "kind": "stairs",
+        "offset": 10
+      },
+      {
+        "x": -5097.38,
+        "z": 4122.61,
+        "angle": -0.47,
+        "kind": "lift",
+        "offset": 7
+      }
+    ]
+  },
+  {
+    "id": "rose",
+    "name": "Chinatown – Rose Pak",
+    "x": 143.27,
+    "z": -287.79,
+    "angle": -1.57,
+    "muni": "T",
+    "bart": false,
+    "doors": [
+      {
+        "x": 137.27,
+        "z": -287.8,
+        "angle": -1.57,
+        "kind": "stairs",
+        "offset": 5
+      },
+      {
+        "x": 139.12,
+        "z": -307.53,
+        "angle": -1.57,
+        "kind": "lift",
+        "offset": 3
+      }
+    ]
+  },
+  {
+    "id": "union",
+    "name": "Union Square / Market",
+    "x": 146.85,
+    "z": 573.93,
+    "angle": -1.57,
+    "muni": "T",
+    "bart": false,
+    "doors": [
+      {
+        "x": 154.39,
+        "z": 575.94,
+        "angle": 1.57159,
+        "kind": "stairs",
+        "offset": 4
+      },
+      {
+        "x": 137.85,
+        "z": 573.92,
+        "angle": -1.57,
+        "kind": "stairs",
+        "offset": 2
+      },
+      {
+        "x": 154.35,
+        "z": 559.19,
+        "angle": -1.57,
+        "kind": "lift",
+        "offset": 12
+      }
+    ]
+  },
+  {
+    "id": "yerba",
+    "name": "Yerba Buena / Moscone",
+    "x": 486.26,
+    "z": 1164.15,
+    "angle": -0.99,
+    "muni": "T",
+    "bart": false,
+    "doors": [
+      {
+        "x": 478.62,
+        "z": 1164.94,
+        "angle": -0.99,
+        "kind": "stairs",
+        "offset": 7
+      },
+      {
+        "x": 477.05,
+        "z": 1172.52,
+        "angle": -0.99,
+        "kind": "lift",
+        "offset": 1
+      }
+    ]
+  },
+  {
+    "id": "16th",
+    "name": "16th Street / Mission",
+    "x": -1384.68,
+    "z": 2798.33,
+    "angle": -1.49,
+    "muni": "",
+    "bart": true,
+    "doors": [
+      {
+        "x": -1351.0,
+        "z": 2791.76,
+        "angle": -1.49,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "16TH_2"
+      },
+      {
+        "x": -1421.82,
+        "z": 2840.82,
+        "angle": 1.65159,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "16TH_1"
+      },
+      {
+        "x": -1368.44,
+        "z": 2780.62,
+        "angle": -1.49,
+        "kind": "lift",
+        "offset": 0,
+        "gtfs": "16TH_3"
+      }
+    ]
+  },
+  {
+    "id": "24th",
+    "name": "24th Street / Mission",
+    "x": -1499.69,
+    "z": 4212.91,
+    "angle": -1.49,
+    "muni": "",
+    "bart": true,
+    "doors": [
+      {
+        "x": -1467.55,
+        "z": 4210.76,
+        "angle": -1.49,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "24TH_2"
+      },
+      {
+        "x": -1539.24,
+        "z": 4260.28,
+        "angle": -1.49,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "24TH_3"
+      },
+      {
+        "x": -1480.81,
+        "z": 4196.83,
+        "angle": -1.49,
+        "kind": "lift",
+        "offset": 4,
+        "gtfs": "24TH_1"
+      }
+    ]
+  },
+  {
+    "id": "glen",
+    "name": "Glen Park",
+    "x": -3143.79,
+    "z": 6106.3,
+    "angle": -1.02,
+    "muni": "",
+    "bart": true,
+    "doors": [
+      {
+        "x": -3179.11,
+        "z": 6105.21,
+        "angle": 2.12159,
+        "kind": "stairs",
+        "offset": 3,
+        "gtfs": "GLEN_1"
+      },
+      {
+        "x": -3180.55,
+        "z": 6102.67,
+        "angle": -1.02,
+        "kind": "lift",
+        "offset": 3
+      }
+    ]
+  },
+  {
+    "id": "balb",
+    "name": "Balboa Park",
+    "x": -4557.81,
+    "z": 7171.5,
+    "angle": -1.28,
+    "muni": "",
+    "bart": true,
+    "doors": [
+      {
+        "x": -4556.27,
+        "z": 7218.27,
+        "angle": 1.86159,
+        "kind": "stairs",
+        "offset": 3,
+        "gtfs": "BALB_4"
+      },
+      {
+        "x": -4552.73,
+        "z": 7234.98,
+        "angle": -1.28,
+        "kind": "stairs",
+        "offset": 5,
+        "gtfs": "BALB_3"
+      },
+      {
+        "x": -4588.76,
+        "z": 7270.83,
+        "angle": 1.86159,
+        "kind": "stairs",
+        "offset": 0,
+        "gtfs": "BALB_2"
+      },
+      {
+        "x": -4541.8,
+        "z": 7150.08,
+        "angle": 1.86159,
+        "kind": "ramp",
+        "offset": 1,
+        "gtfs": "BALB_6"
+      },
+      {
+        "x": -4560.33,
+        "z": 7144.3,
+        "angle": 0.2908,
+        "kind": "ramp",
+        "offset": 2,
+        "gtfs": "BALB_1"
+      },
+      {
+        "x": -4573.85,
+        "z": 7226.37,
+        "angle": -1.28,
+        "kind": "lift",
+        "offset": 4,
+        "gtfs": "BALB_5"
+      }
+    ]
+  }
+]

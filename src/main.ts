@@ -1,0 +1,927 @@
+import { atKezar, kezar, stadiumPoint } from './kezarSite'
+import { Subway } from './subway'
+import { stations, outside, agency } from './stationAccess'
+import { sites } from './skylineSite'
+import { CityLabels } from './overview'
+import { Inset } from './inset'
+import { boatHeading, boatView } from './rowing'
+import { atHallidie } from './hallidieSite'
+import { palaceView, atPalace } from './palaceSite'
+import { direction, flightSpeed, overheadHeight } from './flight'
+import { CityWorld } from './world'
+import { loadFacades } from './facades'
+import * as T from 'three'
+import * as R from '@dimforge/rapier3d-compat'
+import { Batch, clamp, type V } from './geometry'
+import { materials } from './materials'
+import { Walker, STEP } from './physics'
+import { data, elevation, tile, bridge, ambientShade, type District } from './terrain'
+import { architecture } from './buildings'
+import { groves, park } from './trees'
+import { streets } from './streets'
+import { fleet, vehicles } from './vehicles'
+import { Panorama } from './panorama'
+import { network } from './traffic/service'
+import { Traffic } from './traffic'
+import { VehicleHover } from './traffic/hover'
+
+const el = (id: string) => document.getElementById(id)!
+const canvas = el('view') as HTMLCanvasElement
+const city = new T.Scene()
+const camera = new T.PerspectiveCamera(63, 1, 0.09, 70000)
+const photos = new Panorama()
+const pressed = new Set<string>()
+let heading = -0.16,
+  pitch = 0.006,
+  orbit = 0,
+  angle = 0.94,
+  zoom = 0,
+  target = 0,
+  drag = false,
+  moved = 0
+const locked = () => document.pointerLockElement === canvas
+// Orbiting without moving still returns to exactly the same street position.
+let flight: T.Vector3 | undefined
+let landing = false
+
+function hints() {
+  el('keys').innerHTML =
+    target > 0
+      ? '<span><kbd>WASD</kbd> Fly</span><span><kbd>Shift</kbd> Fast</span><span><kbd>Drag</kbd> Orbit</span>' +
+        (target > 1.23
+          ? '<span><kbd>Click</kbd> Walk here</span><span><kbd>V</kbd> Land</span>'
+          : '<span><kbd>Scroll</kbd> Zoom</span><span><kbd>M</kbd> Land</span>')
+      : '<span><kbd>WASD</kbd> Walk</span><span><kbd>Shift</kbd> Run</span>' +
+        (locked() ? '<span><kbd>Esc</kbd> Release</span>' : '<span><kbd>Click</kbd> Look</span>') +
+        '<span><kbd>Scroll</kbd> Overhead</span>'
+}
+function aerial(t: number) {
+  photos.close()
+  if (!target && t > 0) {
+    orbit = t >= 1.9 ? -Math.PI / 2 + 0.164123 : heading
+    angle = 0.94
+    if (locked()) document.exitPointerLock()
+  }
+  target = t
+  hints()
+}
+// Local links open at the same walkable viewpoints as the keyboard shortcuts.
+const views = new Map<string, [number, number, number, number]>([
+  ['powell', [1.5, 4.7, -0.16, 0.006]],
+  ['cars', [11.1, 4.1, 0.66, -0.29]],
+  ['fairmont', [-158, -55.8, 0, 0.45]],
+  ['grace', [-290, -38.5, Math.PI, 0.43]],
+  ['facades', [-288, -6, 0.68, 0.255]],
+  ['mapillary', [1.8, -100, -2.5, 0.36]],
+  ['sacramento', [1.2, -104.3, 0.21, 0.018]],
+])
+let transitView = false,
+  loadingPlace = false
+function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Subway) {
+  const map = traffic.map,
+    street = traffic.street
+  const stop = () => {
+    street.focus = undefined
+    transitView = false
+    el('tracking').hidden = true
+  }
+  let photosList = map.shots
+  function refreshShots() {
+    photosList = Object.values(world.photos)
+      .flatMap((rows) => Object.entries(rows))
+      .map(([key, p]) => ({
+        key,
+        x: p.x,
+        z: p.z,
+        resolution: Math.min(p.w, p.h),
+        yaw: Math.atan2((p.a[1] + p.b[1]) / 2 - p.z, (p.a[0] + p.b[0]) / 2 - p.x),
+        score: p.score,
+      }))
+      .sort((a, b) => b.score - a.score || b.resolution - a.resolution)
+    map.shots = photosList
+    el('discover').hidden = !photosList.length
+    el('photo-count').textContent =
+      photosList.length + ' photographed walls shown in mint. Click a dot to face the building.'
+  }
+  refreshShots()
+  async function watchPhotos() {
+    try {
+      if (!document.hidden && (await world.refreshPhotos())) refreshShots()
+    } catch {
+      // Retain the last working catalog while the local server is offline.
+    } finally {
+      window.setTimeout(watchPhotos, 30000)
+    }
+  }
+  window.setTimeout(watchPhotos, 30000)
+  let seq = 0
+  const [fieldX, , fieldZ] = stadiumPoint(-15, 0, 40.2)
+  const landmarks = new Map([
+    ['treasure-island', { name: 'Treasure Island', x: 3698, z: -2175, yaw: -0.18, pitch: 0.62, zoom: 1.32 }],
+    ['east-span', { name: 'Bay Bridge East Span', x: 4631, z: -1750, yaw: 0.8, pitch: 0.5, zoom: 1.29 }],
+    ['hangars', { name: 'Treasure Island Hangars', x: 4067, z: -2243, yaw: -2, pitch: 0.55, zoom: 0.88 }],
+    ['cityside', { name: 'Cityside Park', x: 3606, z: -2516, yaw: 0.2, pitch: 0.52, zoom: 0.8 }],
+    ['ti-landing', { name: 'Treasure Island Landing', x: 3650, z: -2185, yaw: -0.7, pitch: 0.52, zoom: 0.6 }],
+    ['yerba-buena', { name: 'Yerba Buena Island', x: 3848, z: -1462, yaw: 1.25, pitch: 0.6, zoom: 1.18 }],
+    ['west-span', { name: 'Bay Bridge West Span', x: 1758, z: 698, yaw: 2.12, pitch: 0.53, zoom: 1.415 }],
+    ['rincon', { name: 'Rincon Hill', x: 1517, z: 879, yaw: 2.62, pitch: 0.55, zoom: 0.92 }],
+    ['twin-peaks', { name: 'Christmas Tree Point', x: -3930, z: 3551, yaw: -2.15, pitch: 0.71, zoom: 0.67 }],
+    ['overlook', { name: 'Twin Peaks overlook', x: -3908, z: 3540.7, yaw: -0.71, pitch: -0.14, zoom: 0 }],
+    ['embarcadero', { name: 'The Embarcadero', x: 780, z: -1300, yaw: 0.973, pitch: 0.67, zoom: 0.76 }],
+    ['legion', { name: 'Legion of Honor', x: -8032.7, z: -487.2, yaw: 2.26, pitch: 0.77, zoom: 0.61 }],
+    [
+      'legion-court',
+      { name: 'Court of Honor', x: -8040.33, z: -482.46, yaw: Math.PI - 0.5564, pitch: 0.247, zoom: 0 },
+    ],
+    ['lincoln-park', { name: 'Lincoln Park', x: -7970, z: -426, yaw: 1.65, pitch: 1.02, zoom: 1.185 }],
+    ['va', { name: 'SF VA Medical Center', x: -8512, z: -371, yaw: 1.79, pitch: 0.84, zoom: 0.894 }],
+    ['sutro-baths', { name: 'Sutro Baths', x: -9270, z: -130, yaw: -2.17, pitch: 0.825, zoom: 0.596 }],
+    ['cliff-house', { name: 'Cliff House', x: -9326, z: 17, yaw: -0.39, pitch: 0.369, zoom: 0.466 }],
+    [
+      'kezar',
+      {
+        name: 'Kezar Stadium',
+        x: kezar.x,
+        z: kezar.z,
+        yaw: kezar.yaw + Math.PI / 2,
+        pitch: 0.82,
+        zoom: 0.672,
+      },
+    ],
+    [
+      'kezar-field',
+      { name: 'Kezar running track', x: fieldX, z: fieldZ, yaw: kezar.yaw - 2.62, pitch: 0.045, zoom: 0 },
+    ],
+    [
+      'golden-gate-park',
+      { name: 'Golden Gate Park', x: -6770, z: 1510, yaw: -1.48, pitch: 1.37, zoom: 1.535 },
+    ],
+    ['blue-heron', { name: 'Blue Heron Lake', x: -6110, z: 1609, yaw: -1.22, pitch: 1.06, zoom: 1.07 }],
+    [
+      'strawberry-hill',
+      { name: 'Strawberry Hill bridge', x: -6278.15, z: 1716.71, yaw: -1.51, pitch: -0.095, zoom: 0 },
+    ],
+    ['spreckels', { name: 'Spreckels Lake', x: -7740, z: 1200, yaw: -1.54, pitch: 0.02, zoom: 0 }],
+    [
+      'merced',
+      { name: 'Lake Merced & Harding Park', x: -8398, z: 6580, yaw: -2.98, pitch: 1.21, zoom: 1.42 },
+    ],
+    [
+      'boathouse',
+      {
+        name: 'Pacific Rowing Club',
+        x: boatView[0],
+        z: boatView[2],
+        yaw: boatHeading,
+        pitch: 0.077,
+        zoom: 0,
+      },
+    ],
+    ['sutro', { name: 'Sutro Tower', x: -4441, z: 3399, yaw: 1.53, pitch: 0.68, zoom: 1.1 }],
+    ['stonestown', { name: 'Stonestown Galleria', x: -6948, z: 6105, yaw: -2.94, pitch: 0.67, zoom: 0.688 }],
+    ['hallidie', { name: 'Hallidie Plaza', x: -7, z: 836.39, yaw: 2.51659, pitch: -0.18, zoom: 0 }],
+    [
+      'turnaround',
+      { name: 'Powell cable car turnaround', x: 0.25, z: 836, yaw: -1.44, pitch: 0.02, zoom: 0 },
+    ],
+    ['downtown', { name: 'Downtown skyline', x: 822, z: 180, yaw: -0.29, pitch: 0.47, zoom: 1.125 }],
+    ['coit', { name: 'Coit Tower', x: 464, z: -1137, yaw: 1.433, pitch: 0.455, zoom: 0 }],
+    [
+      'palace',
+      {
+        name: 'Palace of Fine Arts',
+        x: palaceView[0],
+        z: palaceView[1],
+        yaw: Math.PI,
+        pitch: 0.139,
+        zoom: 0,
+      },
+    ],
+    ['salesforce', { name: 'Salesforce Tower', x: 1094, z: 319, yaw: 2.175, pitch: 0.812, zoom: 0 }],
+    ['transamerica', { name: 'Transamerica Pyramid', x: 569, z: -315, yaw: 0.967, pitch: 0.82, zoom: 0 }],
+  ])
+  const travel = async (x: number, z: number, yaw?: number, id?: string, descend = false) => {
+    subway.reset()
+    const request = ++seq
+    pressed.clear()
+    photos.close()
+    loadingPlace = true
+    el('walk-error').textContent = 'Loading nearby blocks…'
+    el('edge').hidden = false
+    el('edge').textContent = 'Loading nearby blocks…'
+    try {
+      const bearing = await world.arrive(x, z, !!id || descend)
+      if (request !== seq || bearing === undefined) return
+      map.dialog.close()
+      stop()
+      heading = yaw ?? bearing
+      const place = landmarks.get(id ?? '')
+      pitch = id?.startsWith('station-')
+        ? 0.02
+        : place?.zoom
+          ? 0.08
+          : (place?.pitch ?? (id && id !== 'return' ? 0.25 : 0.056))
+      flight = undefined
+      landing = descend
+      target = 0
+      if (!descend) zoom = 0
+      else {
+        x = player.position.x
+        z = player.position.z
+      }
+      if (place?.zoom) {
+        aerial(place.zoom)
+        zoom = target
+        angle = place.pitch
+        if (id === 'golden-gate-park' || id === 'treasure-island' || id === 'west-span')
+          flight = player.position.clone()
+      }
+      hints()
+      history.replaceState(
+        null,
+        '',
+        place || id?.startsWith('station-')
+          ? '#' + id
+          : id && id !== 'return'
+            ? '#wall-' + id
+            : '#walk-' + Math.round(x) + '_' + Math.round(z),
+      )
+      el('walk-error').textContent = ''
+    } catch (e) {
+      if (request !== seq) return
+      el('walk-error').textContent = e instanceof Error ? e.message : 'Choose a nearby street'
+      el('edge').textContent = el('walk-error').textContent
+    } finally {
+      if (request === seq) {
+        loadingPlace = false
+        el('edge').hidden = !(descend && flight)
+      }
+    }
+  }
+  const changeAltitude = (t: number) => {
+    if (loadingPlace || subway.active || subway.frozen) return
+    if (!t && flight) {
+      void travel(flight.x, flight.z, orbit, undefined, true)
+      return
+    }
+    aerial(t)
+  }
+  subway.onExit = ({ site, door }) => {
+    const point = outside(door, 1.55)
+    void travel(
+      point.x,
+      point.z,
+      door.angle + Math.PI,
+      'station-' + site.id + (door.kind === 'lift' ? '-lift' : ''),
+    )
+  }
+  const visitStation = (hash: string) => {
+    const site = stations.find((s) => hash === 'station-' + s.id || hash === 'station-' + s.id + '-lift')
+    if (!site) return false
+    const door = hash.endsWith('-lift') ? site.doors.find((d) => d.kind === 'lift')! : site.doors[0]
+    const { x, z } = outside(door)
+    void travel(x, z, door.angle, hash)
+    return true
+  }
+  for (const site of stations) {
+    const option = document.createElement('option')
+    option.value = 'station-' + site.id
+    option.textContent = site.name + ' · ' + agency(site)
+    el('station-select').append(option)
+  }
+  const selectStation = () => (el('station-select') as HTMLSelectElement).value
+  el('visit-stairs').onclick = () => visitStation(selectStation())
+  el('visit-lift').onclick = () => visitStation(selectStation() + '-lift')
+  map.onWalk = travel
+  const visitLandmark = (id: string) => {
+    const place = landmarks.get(id)!
+    void travel(place.x, place.z, place.yaw, id)
+  }
+  const places: [string, number, number, (() => void)?][] = [
+    ...Array.from(landmarks, ([id, place]): [string, number, number, () => void] => [
+      place.name,
+      place.x,
+      place.z,
+      () => visitLandmark(id),
+    ]),
+    ['Ferry Building', 1295, 15],
+    ['Mission · 16th Street', -1389, 2797],
+    ['Castro', -2782, 2852],
+    ['4th & King · Caltrain', 949, 1894],
+    ['Outer Richmond', -7431, 384],
+    ['North Beach', 179, -1388],
+  ]
+  for (const [name, x, z, visitPlace] of places) {
+    const link = document.createElement('button')
+    link.textContent = name
+    link.onclick = visitPlace ?? (() => void travel(x, z))
+    el('destinations').append(link)
+  }
+  let photoIndex = 0
+  el('discover').onclick = () => {
+    const next = photosList[photoIndex++ % photosList.length]
+    if (next) void travel(next.x, next.z, next.yaw, next.key)
+  }
+  map.onFollow = (id) => {
+    if (id.startsWith('air-')) return
+    subway.reset()
+    seq++
+    world.cancel()
+    loadingPlace = false
+    pressed.clear()
+    map.dialog.close()
+    photos.close()
+    if (locked()) document.exitPointerLock()
+    street.focus = id
+    street.set(traffic.samples, true)
+    transitView = !!street.followed
+    flight = undefined
+    landing = false
+    el('edge').hidden = true
+    target = zoom = 0
+  }
+  const endFollow = () => {
+    if (!transitView || loadingPlace) return
+    void travel(player.position.x, player.position.z, heading, 'return')
+  }
+  el('tracking').onclick = endFollow
+  el('explore').onclick = () => {
+    photos.close()
+    pressed.clear()
+    map.toggle(true)
+  }
+
+  const compare = () => {
+    if (
+      subway.active ||
+      subway.frozen ||
+      flight ||
+      transitView ||
+      !world.terrain.district(player.position.x, player.position.z)
+    )
+      return
+    if (target > 0 || zoom > 0) {
+      aerial(0)
+      zoom = 0
+    }
+    pressed.clear()
+    void photos.toggle(player.position.x, player.position.z)
+  }
+  const trafficMap = () => {
+    photos.close()
+    pressed.clear()
+    traffic.map.toggle()
+  }
+  el('open-traffic').onclick = trafficMap
+  el('atlas').onclick = () => {
+    location.href = './facades.html'
+  }
+  el('panorama').onclick = compare
+  const visit = (place: string) => {
+    const view = views.get(place)
+    if (!view) return
+    subway.reset()
+    seq++
+    world.cancel()
+    stop()
+    loadingPlace = false
+    flight = undefined
+    landing = false
+    el('edge').hidden = true
+    const [x, z, yaw, tilt] = view
+    pressed.clear()
+    heading = yaw
+    pitch = tilt
+    zoom = 0
+    aerial(0)
+    player.spawn(x, z)
+  }
+  const home = () => visit('powell')
+  const fromLink = () => {
+    const hash = location.hash.slice(1)
+    if (visitStation(hash)) return
+    if (landmarks.has(hash)) return visitLandmark(hash)
+    if (hash === 'city') {
+      subway.reset()
+      map.dialog.close()
+      stop()
+      if (world.overview && target < 1.23) el('city-view').click()
+      return
+    }
+    if (hash === 'explore' || hash === 'traffic') {
+      if (map.dialog.open) map.dialog.close()
+      photos.close()
+      pressed.clear()
+      map.toggle(hash === 'explore')
+      return
+    }
+    if (map.dialog.open) map.dialog.close()
+    const shot = photosList.find((p) => 'wall-' + p.key === hash)
+    if (shot) return void travel(shot.x, shot.z, shot.yaw, shot.key)
+    const view = hash.match(/^audit-(-?\d+)_(-?\d+)$/)
+    if (view) {
+      const x = Number(view[1]),
+        z = Number(view[2])
+      if (Math.abs(x) > 10000 || Math.abs(z) > 10000) return
+      subway.reset()
+      world.cancel()
+      seq++
+      stop()
+      loadingPlace = false
+      el('edge').hidden = true
+      pressed.clear()
+      landing = false
+      aerial(0.85)
+      zoom = target
+      angle = 1.28
+      orbit = -1.407
+      flight = new T.Vector3(x, Math.max(0, player.at(x, z)) + 0.88, z)
+      return
+    }
+    const match = hash.match(/^walk-(-?\d+)_(-?\d+)$/)
+    if (match) return void travel(+match[1], +match[2])
+    visit(hash || 'powell')
+  }
+  window.addEventListener('hashchange', fromLink)
+
+  const toggle = () => changeAltitude(target ? 0 : 0.78)
+  const overview = () => {
+    if (subway.active || subway.frozen || transitView || !world.overview) return
+    if (target > 1.23) changeAltitude(0)
+    else {
+      aerial(2)
+      orbit = -Math.PI / 2 + 0.164123
+    }
+  }
+  el('city-view').onclick = overview
+  if (location.hash) fromLink()
+  el('toggle').onclick = toggle
+  el('home').onclick = home
+  window.addEventListener('keydown', (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return
+    if (!traffic.map.dialog.open && !loadingPlace && !transitView && !zoom && !target && !photos.open) {
+      if (!e.repeat && subway.key(e.code)) {
+        e.preventDefault()
+        pressed.clear()
+        return
+      }
+      if (subway.frozen) return
+    }
+    if (e.code === 'KeyG' && !e.repeat) {
+      el('explore').click()
+      return
+    }
+    if (e.code === 'KeyT' && !e.repeat) {
+      trafficMap()
+      return
+    }
+    if (traffic.map.dialog.open) return
+    if (transitView && e.code === 'Escape') {
+      endFollow()
+      return
+    }
+    if (transitView && e.code === 'KeyM') return
+    if (e.code === 'KeyP' && !e.repeat) {
+      compare()
+      return
+    }
+    if (['KeyA', 'KeyW', 'KeyS', 'KeyD'].includes(e.code)) photos.close()
+    pressed.add(e.code)
+    if (e.repeat) return
+    if (e.code === 'KeyM') toggle()
+    if (e.code === 'KeyV') overview()
+    if (e.code === 'KeyI' && !transitView && !photos.open) {
+      const center = flight ?? player.position
+      const blend = flight ? 0 : T.MathUtils.smoothstep(zoom, 1.35, 2)
+      const x = Math.round(T.MathUtils.lerp(center.x, -2550, blend))
+      const z = Math.round(T.MathUtils.lerp(center.z, 2750, blend))
+      pressed.clear()
+      if (locked()) document.exitPointerLock()
+      window.open('./audit/index.html#' + x + '_' + z, '_blank', 'noopener')
+    }
+    if (e.code === 'KeyR') home()
+    if (/^Digit[1-6]$/.test(e.code)) visit([...views.keys()][Number(e.code.slice(-1)) - 1])
+    if (e.code === 'Escape') changeAltitude(0)
+  })
+  window.addEventListener('keyup', (e) => pressed.delete(e.code))
+  window.addEventListener('blur', () => {
+    pressed.clear()
+    drag = false
+  })
+  document.addEventListener('pointerlockchange', hints)
+  canvas.addEventListener(
+    'wheel',
+    (e) => {
+      e.preventDefault()
+      if (transitView) return
+      const step = clamp(e.deltaY * (e.deltaMode === 1 ? 0.022 : 0.00145), -0.27, 0.27)
+      let t = clamp(target + step, 0, world.overview ? 2 : 1)
+      if (step < 0 && t < 0.083) t = 0
+      if (!target && t > 0) t = Math.max(0.15, t)
+      changeAltitude(t)
+    },
+    { passive: false },
+  )
+  canvas.onpointerdown = (e) => {
+    if (e.button !== 0 || transitView || subway.frozen) return
+    canvas.focus()
+    drag = true
+    moved = 0
+    if (!locked()) canvas.setPointerCapture(e.pointerId)
+  }
+  canvas.onpointercancel = () => {
+    drag = false
+  }
+  canvas.onpointerup = (e) => {
+    if (drag && moved < 4 && zoom > 1.23 && world.overview) {
+      const hit = world.overview.pick(
+        camera,
+        (2 * e.clientX) / innerWidth - 1,
+        1 - (2 * e.clientY) / innerHeight,
+      )
+      if (hit && world.terrain.at(hit.x, hit.z) > 0.1) void travel(hit.x, hit.z)
+    }
+    if (drag && moved < 4 && !target && !locked()) canvas.requestPointerLock?.()?.catch(() => {})
+    drag = false
+  }
+  document.addEventListener('mousemove', (e) => {
+    if (!locked() && !drag) return
+    moved += Math.abs(e.movementX) + Math.abs(e.movementY)
+    if (target > 0) {
+      orbit -= e.movementX * 0.006
+      angle = clamp(angle + e.movementY * 0.005, 0.47, 1.55)
+    } else {
+      heading += e.movementX * 0.0027
+      pitch = clamp(pitch - e.movementY * 0.0027, -1.5, 1.5)
+    }
+  })
+}
+
+function streetName(x: number, z: number) {
+  const xStreets: [number, string][] = [
+    [0, 'Powell'],
+    [-146.77, 'Mason'],
+    [-293.28, 'Taylor'],
+  ]
+  const zStreets: [number, string][] = [
+    [0, 'California'],
+    [-104, 'Sacramento'],
+    [107, 'Pine'],
+  ]
+  if (x < -228 && x > -289 && z < -11 && z > -100) return 'Huntington Park'
+  if (x < -301 && z < -11 && z > -96) return 'Grace Cathedral'
+  const [xx, ns] = xStreets.sort(([a], [b]) => Math.abs(a - x) - Math.abs(b - x))[0]
+  const [zz, ew] = zStreets.sort(([a], [b]) => Math.abs(a - z) - Math.abs(b - z))[0]
+  if (Math.abs(x - xx) < 22 && Math.abs(z - zz) < 22) return ew + ' & ' + ns
+  return (Math.abs(x - xx) < Math.abs(z - zz) ? ns : ew) + ' Street'
+}
+
+function run(
+  renderer: T.WebGLRenderer,
+  player: Walker,
+  sun: T.DirectionalLight,
+  district: District,
+  traffic: Traffic,
+  world: CityWorld,
+  subway: Subway,
+) {
+  controls(player, traffic, world, subway)
+  const labels = new CityLabels(world.terrain, traffic.net.atlas.labels)
+  const inset = new Inset(world, traffic, district.rotation)
+  const hover = new VehicleHover(canvas, traffic.street, player, inset)
+  const clock = new T.Timer()
+  clock.connect(document)
+  const eye = new T.Vector3()
+  const lead = new T.Vector3()
+  const aim = new T.Vector3()
+  let time = 0,
+    tilt = angle,
+    acc = 0
+  const key = (code: string) => Number(pressed.has(code))
+  const show = (id: string, s: string) => {
+    if (el(id).textContent !== s) el(id).textContent = s
+  }
+  let frame = 0
+  function render(stamp: number) {
+    clock.update(stamp)
+    const dt = Math.min(0.1, clock.getDelta())
+    traffic.tick(dt)
+    zoom = T.MathUtils.damp(zoom, target, 7.6, dt)
+    if (Math.abs(zoom - target) < 0.0004) zoom = target
+    if (zoom === 0) landing = false
+    const free = !transitView && !loadingPlace && !traffic.map.dialog.open && !photos.open
+    const f = key('KeyW') - key('KeyS'),
+      s = key('KeyD') - key('KeyA')
+    const fast = !!(key('ShiftLeft') || key('ShiftRight'))
+    if (subway.active) {
+      if (free && !subway.frozen) {
+        heading += (key('ArrowRight') - key('ArrowLeft')) * 1.65 * dt
+        pitch = clamp(pitch + (key('ArrowUp') - key('ArrowDown')) * 1.32 * dt, -1.5, 1.5)
+      }
+      const { x: dx, z: dz } = direction(f, s, heading)
+      const step = free ? dt * (fast ? 4.7 : 1.76) : 0
+      subway.draw(dt, dx * step, dz * step, heading, pitch, camera, renderer, traffic.samples)
+      const interactive = free && !subway.frozen && !!subway.model && !drag
+      el('reticle').hidden = !interactive || !locked()
+      hover.update(stamp, camera, traffic.map.seconds, interactive, locked(), subway.model?.pick)
+      requestAnimationFrame(render)
+      return
+    }
+    subway.street(player.position.x, player.position.z, heading, free && !zoom && !target)
+    const height = overheadHeight(zoom, camera.aspect)
+    const cityScale = T.MathUtils.smoothstep(zoom, 1.35, 2)
+    if (zoom === 0 && free && !subway.frozen) {
+      heading += (key('ArrowRight') - key('ArrowLeft')) * 1.65 * dt
+      pitch = clamp(pitch + (key('ArrowUp') - key('ArrowDown')) * 1.32 * dt, -1.5, 1.5)
+      const { x: dx, z: dz } = direction(f, s, heading)
+      const speed = f || s ? (fast ? 4.7 : 1.76) : 0
+      acc += dt
+      while (acc >= STEP) {
+        player.tick(dx, dz, speed)
+        acc -= STEP
+      }
+      time += Math.hypot(player.velocity.x, player.velocity.z) * dt
+    } else if (free && target > 0 && zoom > 0.08) {
+      orbit += (key('ArrowRight') - key('ArrowLeft')) * 1.65 * dt
+      angle = clamp(angle + (key('ArrowDown') - key('ArrowUp')) * dt, 0.47, 1.55)
+      if (f || s) {
+        // Use the current view center, including when completely zoomed out.
+        if (!flight) {
+          flight = player.position.clone()
+          if (!landing) flight.lerp(new T.Vector3(-2550, flight.y, 2750), cityScale)
+          landing = false
+        }
+        el('edge').hidden = true
+        const step = flightSpeed(height, fast) * dt
+        const delta = direction(f, s, orbit)
+        const terrain = world.terrain
+        flight.x = clamp(flight.x + step * delta.x, terrain.west, terrain.west + terrain.width)
+        flight.z = clamp(flight.z + step * delta.z, terrain.north, terrain.north + terrain.depth)
+      }
+      if (flight)
+        flight.y = T.MathUtils.damp(flight.y, Math.max(0, player.at(flight.x, flight.z)) + 0.88, 10, dt)
+    }
+    eye.lerpVectors(player.previous, player.position, acc / STEP)
+    if (flight) eye.copy(flight)
+    const follow = traffic.street.followed
+    if (transitView && !follow && !loadingPlace) el('tracking').click()
+    const { x, z } = follow ? follow.position : eye,
+      y = follow ? follow.position.y + 2 : eye.y + 0.795
+    world.tick(x, z, sun, zoom)
+    const high = zoom > 0.001 && !transitView
+    if (follow) {
+      const sample = traffic.samples.find((s) => s.id === traffic.street.focus)
+      const below = !!follow.userData.underground
+      const rail = sample?.kind === 'caltrain' || sample?.kind === 'bart'
+      const offset = below ? 7.5 : rail ? 12 : 7
+      lead.set(rail ? 19 : 11, below ? 3.35 : 5.05, offset).applyQuaternion(follow.quaternion)
+      camera.position.copy(follow.position).add(lead)
+      if (!below)
+        camera.position.y = Math.max(camera.position.y, player.at(camera.position.x, camera.position.z) + 2.4)
+      aim.copy(follow.position)
+      aim.y += rail ? 2 : 1.6
+      if (sample) {
+        const source =
+          sample.source === 'Position'
+            ? '511 position'
+            : sample.source === 'Prediction'
+              ? 'Arrival estimate'
+              : sample.source
+        const age = sample.at
+          ? ' · ' + Math.max(0, Math.round(traffic.map.seconds - sample.at)) + 's ago'
+          : ''
+        show(
+          'tracking',
+          (sample.kind === 'cable' ? 'Cable car' : follow.userData.type) +
+            ' · ' +
+            sample.route +
+            ' · ' +
+            source +
+            age +
+            (below ? ' · Tunnel' : '') +
+            '    ×  Back to walk',
+        )
+      }
+    } else if (!high) {
+      const bob = 0.016 * Math.min(1, player.velocity.length() / 1.5) * Math.sin(time * 7.4)
+      camera.position.set(x, y + bob, z)
+      aim.set(
+        x + Math.cos(pitch) * Math.cos(heading),
+        y + bob + Math.sin(pitch),
+        z + Math.cos(pitch) * Math.sin(heading),
+      )
+    } else {
+      const cx = flight || landing ? x : T.MathUtils.lerp(x, -2550, cityScale)
+      const cz = flight || landing ? z : T.MathUtils.lerp(z, 2750, cityScale)
+      const blend = flight ? 1 : T.MathUtils.smoothstep(zoom, 0, 0.19)
+      const yaw = heading + blend * Math.atan2(Math.sin(orbit - heading), Math.cos(orbit - heading))
+      const point = (a: number): V => [
+        cx - (Math.cos(yaw) * height) / Math.tan(a),
+        y + height,
+        cz - (Math.sin(yaw) * height) / Math.tan(a),
+      ]
+      let desired = T.MathUtils.lerp(angle, clamp(1.2 + (angle - 0.94) * 0.48, 1.0, 1.53), cityScale)
+      // Once above the tallest roof, walls between the camera and the
+      // ground marker should no longer force a top-down view.
+      while (height < 350 && desired < 1.54 && player.blocksView([x, y, z], point(desired))) desired += 0.083
+      tilt = clamp(Math.max(desired, T.MathUtils.damp(tilt, desired, 6, dt)), 0.47, 1.56)
+      camera.position.set(...point(tilt))
+      if (flight && height < 350) {
+        const floor = world.roofAt(camera.position.x, camera.position.z)
+        camera.position.y = Math.max(camera.position.y, floor + 3)
+      }
+      const down = flight
+        ? Math.atan2(camera.position.y - y, Math.hypot(camera.position.x - x, camera.position.z - z))
+        : T.MathUtils.lerp(-pitch, tilt, blend)
+      aim
+        .set(Math.cos(yaw) * Math.cos(down), -Math.sin(down), Math.sin(yaw) * Math.cos(down))
+        .add(camera.position)
+    }
+    camera.lookAt(aim)
+    const near = zoom > 1.23 ? 20 : height > 350 ? 4 : zoom > 0.23 ? 1 : 0.09
+    if (camera.near !== near) {
+      camera.near = near
+      camera.updateProjectionMatrix()
+    }
+    if (frame === 0 || Math.hypot(sun.target.position.x - x, sun.target.position.z - z) > 26) {
+      sun.target.position.set(x, y, z)
+      sun.position.copy(sun.target.position).add(new T.Vector3(-114, 138, 68))
+      sun.shadow.needsUpdate = true
+    }
+    el('rose').style.transform =
+      'rotate(' + (-(high ? orbit : heading) - Math.PI / 2 + district.rotation) + 'rad)'
+    el('locator').hidden = !flight && (zoom < 0.19 || zoom > 1.23)
+    el('city-view').setAttribute('aria-pressed', String(target > 1.23))
+    el('city-view').title = target > 1.23 ? 'Return to street (V)' : 'View the entire city in 3D (V)'
+    el('tracking').hidden = !transitView
+    el('panorama').hidden = high || transitView || !world.terrain.district(x, z)
+    el('controls').hidden = transitView
+    el('compass').hidden = transitView
+    if (frame % 5 === 0) {
+      show('credits', 'Credits · © OpenStreetMap contributors')
+      show('area', world.districtName(x, z))
+      show(
+        'where',
+        (Math.hypot(x + 3930, z - 3570) < 80
+          ? 'Christmas Tree Point'
+          : Math.hypot(x + 8077, z + 460) < 96
+            ? 'Legion of Honor'
+            : Math.hypot(x + 7970, z + 426) < 92
+              ? 'Lincoln Park'
+              : x > -8760 && x < -8310 && z > -448 && z < -130
+                ? 'San Francisco VA Medical Center'
+                : Math.hypot(x + 9304, z + 146) < 103
+                  ? 'Sutro Baths'
+                  : Math.hypot(x + 9352, z - 25) < 66
+                    ? 'Cliff House'
+                    : atKezar(x, z)
+                      ? 'Kezar Stadium'
+                      : Math.hypot(x + 6110, z - 1615) < 295
+                        ? 'Blue Heron Lake'
+                        : Math.hypot(x + 7740, z - 1110) < 167
+                          ? 'Spreckels Lake'
+                          : Math.hypot(x + 6725, z - 1490) < 80
+                            ? 'Golden Gate Park'
+                            : undefined) ??
+          Object.values(sites).find(
+            (site) => Math.hypot(site.x - x, site.z - z) < (site === sites.coit ? 58 : 48),
+          )?.name ??
+          (Math.hypot(x + 9020, z - 6026) < 94
+            ? 'Lake Merced Boathouse'
+            : Math.hypot(x + 4440, z - 3427) < 95
+              ? 'Sutro Tower'
+              : Math.hypot(x + 7010, z - 6090) < 188
+                ? 'Stonestown Galleria'
+                : Math.hypot(x + 8330, z - 6540) < 450
+                  ? 'TPC Harding Park'
+                  : atHallidie(x, z)
+                    ? 'Hallidie Plaza'
+                    : atPalace(x, z)
+                      ? 'Palace of Fine Arts'
+                      : world.terrain.district(x, z)
+                        ? streetName(x, z)
+                        : inset.street(x, z) || world.name(x, z)),
+      )
+      show('alt', Math.round(follow ? follow.position.y : high ? camera.position.y : eye.y - 0.88) + ' m')
+    }
+    const tracked = follow && traffic.samples.find((s) => s.id === traffic.street.focus)
+    inset.draw(stamp, x, z, tracked ? Math.atan2(tracked.dz, tracked.dx) : high ? orbit : heading)
+    labels.draw(camera, x, y, z, zoom)
+    traffic.street.occlude(camera, innerHeight)
+    const interactive = !photos.open && !traffic.map.dialog.open && !loadingPlace && !drag && zoom <= 1.23
+    el('reticle').hidden = !interactive || !locked()
+    if (photos.open) photos.draw(renderer, camera)
+    else renderer.render(city, camera)
+    hover.update(stamp, camera, traffic.map.seconds, interactive, locked())
+    if (frame++ === 0) {
+      el('loading').hidden = true
+      el('hud').hidden = false
+    }
+    requestAnimationFrame(render)
+  }
+  requestAnimationFrame(render)
+}
+
+async function boot() {
+  const renderer = new T.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' })
+  renderer.toneMapping = T.ACESFilmicToneMapping
+  renderer.toneMappingExposure = 1
+  renderer.shadowMap.enabled = true
+  renderer.shadowMap.type = T.PCFShadowMap
+  renderer.shadowMap.autoUpdate = true
+  renderer.shadowMap.needsUpdate = true
+  function resize() {
+    renderer.setPixelRatio(
+      Math.min(devicePixelRatio, Math.max(1, Math.sqrt(2200000 / (innerWidth * innerHeight)))),
+    )
+    renderer.setSize(innerWidth, innerHeight, false)
+    camera.aspect = innerWidth / innerHeight
+    camera.updateProjectionMatrix()
+  }
+  window.addEventListener('resize', resize)
+  resize()
+  city.fog = new T.Fog(0xc1d3de, 96, 722)
+  const sun = new T.DirectionalLight(0xffe3c3, 3.04)
+  sun.castShadow = true
+  sun.shadow.mapSize.set(3072, 3072)
+  sun.shadow.autoUpdate = false
+  Object.assign(sun.shadow.camera, { left: -115, right: 115, top: 115, bottom: -115, near: 8, far: 430 })
+  sun.shadow.camera.updateProjectionMatrix()
+  sun.shadow.normalBias = 0.081
+  sun.shadow.bias = -0.00011
+  sun.shadow.radius = 2
+  city.add(sun, sun.target, new T.HemisphereLight(0xd5e7ff, 0xb69f8d, 1.09))
+  const [district, finish, cars, transit] = await Promise.all([
+    data<District>('district'),
+    materials(city),
+    fleet(),
+    network(),
+    R.init(),
+  ])
+  const [heights, facades] = await Promise.all([elevation(district.grid, 'heights'), loadFacades(finish)])
+  const walker = new Walker(heights)
+  const parts = await Promise.all(district.tiles.map((t) => tile(t.id, finish, walker, city)))
+  el('status').textContent = 'Building the streets…'
+  await new Promise((resolve) => requestAnimationFrame(resolve))
+  ambientShade(parts, finish, heights)
+  for (const part of parts) {
+    const b = new Batch(heights, finish)
+    architecture(b, part.buildings, walker, facades)
+    groves(b, walker, part.trees)
+    b.build(city)
+  }
+  const core = new T.Group()
+  core.name = 'Nob Hill district'
+  for (const child of [...city.children])
+    if (child !== sun && child !== sun.target && !(child instanceof T.Light)) core.add(child)
+  city.add(core)
+  const world = await CityWorld.load(
+    city,
+    walker,
+    finish,
+    transit,
+    parts.flatMap((t) => t.buildings),
+  )
+  bridge(new Batch(world.terrain, finish), city)
+  const street = new Batch(heights, finish)
+  streets(street, walker)
+  vehicles(street, walker, city, cars)
+  park(street, walker)
+  street.build(core)
+  const traffic = new Traffic(transit, city, walker, finish)
+  walker.spawn()
+  const subway = new Subway(world.terrain, finish, (h, p) => {
+    heading = h
+    pitch = p
+  })
+  if (import.meta.env.DEV && location.search.includes('inspect')) {
+    Object.assign(window, {
+      demo: {
+        walker,
+        subway,
+        world,
+        traffic,
+        photos,
+        city,
+        camera,
+        renderer,
+        heading: () => heading,
+        zoom: () => zoom,
+        flight: () => flight?.toArray(),
+        view: (x: number, z: number, yaw: number, p: number) => {
+          walker.spawn(x, z)
+          flight = undefined
+          landing = false
+          heading = yaw
+          pitch = p
+          target = zoom = 0
+        },
+      },
+    })
+  }
+  run(renderer, walker, sun, district, traffic, world, subway)
+}
+boot().catch((e) => {
+  console.error(e)
+  el('status').textContent = 'Unable to load San Francisco. Check WebGL 2 and reload the page.'
+})

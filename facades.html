@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>Street photos · San Francisco</title>
+    <link rel="stylesheet" href="./src/atlas.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <span class="eyebrow">San Francisco &nbsp; / &nbsp; December 2026</span>
+        <h1>Street photography</h1>
+      </div>
+      <a id="walk-here" class="button" href="./#explore">Walk nearby ↗</a>
+    </header>
+    <main>
+      <section class="map">
+        <div class="caption">
+          <h2>Where can we see a building?</h2>
+          <p id="context">
+            Choose a dot to inspect a building. Blue squares show potential matches from Mapillary coordinates.
+            Brighter squares have a higher share of matches.
+          </p>
+        </div>
+        <div class="plot">
+          <canvas
+            id="coverage"
+            aria-label="Map of San Francisco showing nearby panoramas and 3D previews"
+          ></canvas>
+          <div id="cell"></div>
+          <div class="zoom">
+            <button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button
+            ><button id="reset">Fit</button><button id="audit" hidden>Show withheld</button>
+          </div>
+        </div>
+        <footer><span id="mly"></span><span id="pan"></span></footer>
+      </section>
+      <section class="detail">
+        <div class="caption">
+          <span class="eyebrow" id="district">3D preview</span>
+          <div class="row">
+            <h2 id="building">Loading footprints…</h2>
+            <div class="buttons">
+              <button id="prev" aria-label="Previous building">←</button
+              ><button id="next" aria-label="Next building">→</button>
+            </div>
+          </div>
+        </div>
+        <div class="plot">
+          <canvas
+            id="model"
+            aria-label="3D building with projected photography. Drag to rotate and scroll to zoom."
+          ></canvas>
+          <div id="message" role="status">Loading photos…</div>
+          <span class="hint">Drag to orbit &nbsp; · &nbsp; Scroll to zoom</span>
+        </div>
+        <footer>
+          <span id="credit"></span><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+        </footer>
+      </section>
+    </main>
+    <div class="notes">
+      <p>
+        Photos come from Mapillary and Panoramax. Camera alignment and roof heights are estimates. Trees, cars
+        and nearby buildings can obscure a wall. Unmatched walls stay gray.
+      </p>
+      <p id="review-stats"></p>
+      <p id="stats"></p>
+      <p>
+        <a href="./facades.html">Citywide</a> ·
+        <a href="./facades.html?tile=-12_13#0020673">Castro offline</a> ·
+        <a href="./facades.html?tile=-23_0">Inner Richmond offline</a> ·
+        <a href="https://www.mapillary.com/">Mapillary</a> ·
+        <a href="https://makeabilitylab.cs.washington.edu/public/streetscape-tracker/streets.html"
+          >UW Streetscape Tracker</a
+        >
+        · <a href="https://data.sf.gov/d/ynuv-fyni">DataSF footprints</a> ·
+        <a href="./credits.html">Credits</a> · <a href="./facades/manifest.json">Game texture sources</a>
+      </p>
+    </div>
+    <script type="module" src="./src/atlas.ts"></script>
+  </body>
+</html>

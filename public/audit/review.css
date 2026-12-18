@@ -1,0 +1,275 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  font:
+    15px/1.5 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    sans-serif;
+  color: #eef5f4;
+  background: #0d1b23;
+  --mint: #9ce8d4;
+  --line: #324550;
+  --dim: #b3c5cb;
+  --bg: #162832;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+}
+header,
+main {
+  width: min(97%, 1600px);
+  margin: auto;
+  padding: 24px;
+}
+header,
+header .actions,
+#filters,
+.controls,
+.links,
+.key,
+#summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+header {
+  border-bottom: 1px solid var(--line);
+}
+h1,
+h2,
+p {
+  margin: 0;
+}
+h1 {
+  font:
+    500 clamp(30px, 3vw, 44px)/1.16 Georgia,
+    serif;
+  letter-spacing: -0.03em;
+  margin-top: 4px;
+}
+small {
+  color: var(--mint);
+  font-weight: 650;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+h2 {
+  font-size: 19px;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  margin-top: 6px;
+  text-wrap: balance;
+}
+main {
+  display: grid;
+  grid-template-columns: minmax(235px, 24%) 1fr;
+  gap: 32px;
+  align-items: start;
+}
+aside {
+  position: sticky;
+  top: 16px;
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  padding: 2px 8px 20px 0;
+}
+p,
+footer {
+  color: var(--dim);
+  margin: 10px 0 16px;
+  font-size: 14px;
+}
+#progress {
+  font-weight: 600;
+  color: var(--mint);
+}
+svg {
+  width: 100%;
+  display: block;
+  background: #0b171e;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+path {
+  fill: #263f4b;
+  stroke: #65818a;
+  stroke-width: 22;
+  cursor: pointer;
+}
+path:hover,
+path.active {
+  fill: #38685f;
+}
+circle {
+  cursor: pointer;
+  stroke: #0b1820;
+  stroke-width: 25;
+}
+button,
+select,
+input,
+textarea,
+kbd {
+  font: inherit;
+  border: 1px solid #46616e;
+  border-radius: 8px;
+  background: #1b303c;
+  padding: 9px 12px;
+  color: #eff9f8;
+  min-width: 0;
+  max-width: 100%;
+}
+select,
+input,
+button {
+  font-size: 14px;
+}
+select,
+button,
+summary {
+  cursor: pointer;
+}
+summary {
+  font-weight: 600;
+}
+button:hover,
+select:hover {
+  background: #25424e;
+  border-color: var(--mint);
+}
+#export {
+  background: var(--mint);
+  color: #0d2626;
+  font-weight: 650;
+  border-color: transparent;
+}
+kbd {
+  padding: 1px 6px;
+}
+a {
+  color: var(--mint);
+  text-underline-offset: 3px;
+}
+#filters > *:not(button) {
+  flex: 1 1 150px;
+}
+#summary {
+  padding: 17px 0;
+  font-size: 13px;
+  color: var(--dim);
+}
+#count {
+  color: #fff;
+}
+#cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(390px, 100%), 1fr));
+  gap: 20px;
+  align-items: start;
+}
+article {
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  scroll-margin: 20px;
+}
+article:target {
+  outline: 2px solid var(--mint);
+}
+.content {
+  padding: 16px 18px 17px;
+}
+.photo {
+  position: relative;
+}
+img {
+  display: block;
+  aspect-ratio: 5/3;
+  width: 100%;
+  background: #263f4b;
+}
+.compare {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  background: #0c1922e6;
+  border-color: #94b0b0;
+  font-size: 12px;
+}
+.links {
+  justify-content: start;
+  font-size: 13px;
+  gap: 18px;
+  margin: 15px 0;
+}
+.pin {
+  color: var(--dim);
+}
+.controls {
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+.controls > * {
+  font-size: 13px;
+  flex: auto;
+}
+textarea {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  resize: vertical;
+  font-size: 14px;
+}
+[hidden] {
+  display: none !important;
+}
+.key {
+  font-size: 12px;
+  gap: 4px;
+}
+.key span:nth-child(1) {
+  color: var(--mint);
+}
+.key span:nth-child(2) {
+  color: #ffa781;
+}
+.key span:nth-child(3) {
+  color: #e9c875;
+}
+footer {
+  font-size: 12px;
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  margin-top: 18px;
+}
+@media (max-width: 780px) {
+  main {
+    display: block;
+  }
+  header,
+  main {
+    padding: 16px;
+  }
+  aside {
+    position: static;
+    max-height: none;
+  }
+  svg {
+    max-height: 240px;
+  }
+  #filters {
+    gap: 8px;
+  }
+  #filters > *:not(button) {
+    flex-basis: 130px;
+  }
+  #filters input {
+    flex-basis: 66%;
+  }
+}

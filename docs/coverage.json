@@ -1,0 +1,33 @@
+{
+  "mapillarySurvey": {
+    "run_date": "2026-12-03",
+    "spacing_m": 15.0,
+    "match_dist_m": 25.0,
+    "coverage_pct_by_length": 53.1,
+    "coverage_pct_by_length_any": 95.9,
+    "length_km": 1837.76,
+    "length_km_covered": 975.578,
+    "length_km_covered_any": 1762.039,
+    "source": "https://makeabilitylab.cs.washington.edu/public/streetscape-tracker/streets.html"
+  },
+  "mapillaryCensus": {
+    "source": "https://makeabilitylab.cs.washington.edu/public/streetscape-tracker/data/san-francisco--california--united-states_width_14000_height_15000_step_20_mapillary_2026-12-03.csv.gz",
+    "panoramasInSurveyRectangle": 550876,
+    "dataSFWithin25mPercent": 49.4,
+    "dataSFWithin25mInSurveyPercent": 51.7,
+    "dataSFKmInsideSurvey": 1902.9
+  },
+  "auditDate": "2026-12-17",
+  "bbox": [
+    -122.52,
+    37.706,
+    -122.35,
+    37.816
+  ],
+  "samplePoints": 107645,
+  "streetKm": 1991.9,
+  "panoramaxSequences": 13,
+  "panoramaxWithin25mPercent": 5.6,
+  "kartaViewTileOverlapPercent": 49.1,
+  "eitherProxyPercent": 49.9
+}

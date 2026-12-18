@@ -1,0 +1,245 @@
+# Walk San Francisco
+
+A 3D walking game for San Francisco in a desktop browser. Start at California and Powell, facing downhill. Turn around and follow California Street west past Mason to Huntington Park and Grace Cathedral. Press **G** to pick a street anywhere on the city map or choose a mint dot to face a photographed building. Press **T** and choose a transit service to follow a vehicle.
+
+![Looking east along California Street](docs/nob-hill.jpg)
+
+[3D city overview](docs/city-overview.jpg) · [Street inset](docs/street-inset.jpg) · [Transit hover](docs/transit-hover.jpg) · [Aircraft hover](docs/live-flight.jpg) · [Explore SF](docs/explore.jpg) · [Noe Valley](docs/noe-valley.jpg) · [3D trolleybus](docs/trolleybus.jpg) · [Caltrain](docs/caltrain.jpg) · [BART](docs/bart.jpg) · [Projected facades](docs/facades.jpg) · [Citywide photo map](docs/photo-map.jpg) · [City traffic](docs/traffic.jpg) · [360° comparison](docs/photograph.jpg) · [Overhead view](docs/overhead.jpg) · [Parked cars](docs/cars.jpg) · [Fairmont](docs/fairmont.jpg) · [Grace Cathedral](docs/grace.jpg) · [Photo and model credits](public/credits.html)
+
+## Run locally
+
+Use Node 22.12 or newer and a WebGL 2 browser. From the project directory run
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. The district, textures, schedules, sky lighting and physics are served locally. The optional live feeds use the local relay. No API keys or Python installation are needed to play. For a static deployment, run `npm run build` and serve `dist/` at the site root over HTTP. Use `npm run preview` for local testing of that build.
+
+| Control | Action |
+|---|---|
+| WASD | Walk on the street or fly in the direction of the overhead view |
+| Shift + WASD | Run or fly three times faster overhead |
+| Click and move the mouse | Look around with pointer capture |
+| Drag or use arrow keys | Look without capturing the mouse |
+| Escape | Release the mouse or return to the street |
+| Scroll down / up | Pull back / return to street level |
+| M or map button | Toggle the neighborhood view or land after flying |
+| V or buildings button | Show the entire city in 3D. Click land to walk there. Press V again to return. |
+| Drag the street map | Snap the inset to any corner. Tab to the map and use the arrow keys for keyboard placement. |
+| Scroll over the inset or use its + and − buttons | Zoom the street map independently. The browser remembers the corner and zoom. |
+| Hover over transit or aircraft | Show details in the scene or on the City traffic map. When looking with mouse capture, aim the center dot at a vehicle. |
+| Drag in overhead view | Orbit and adjust the angle |
+| R or reset button | Return to California and Powell |
+| I | Pin the current walking location or center of the aerial view on the local review board |
+| G | Explore SF, choose an underground station, jump to a street or choose a photographed wall |
+| E | Use the signed station entrance, call an elevator or transfer between Powell and Union Square |
+| M underground | Return to the street |
+| 0–3 in an elevator | Select a level. 0 goes to the street and 1 goes to the concourse. |
+| T | Open the traffic map and select a service or vehicle, then choose **Follow in 3D** |
+| Escape during follow | Return to your last walking location |
+| P | Compare the nearest 360° photo |
+| Photo map | Inspect citywide coverage and individual 3D buildings |
+| 5 | Visit the projected facades on California Street |
+| 6 | See the Mapillary photographs at Sacramento and Powell |
+| 1 / 2 / 3 / 4 | Jump to Powell, the cars, the Fairmont or Grace Cathedral |
+
+Fly with **WASD** at any overhead zoom. Drag to turn, scroll out to fly faster, and press **M** or zoom back in to land at the center marker. If a building blocks the landing, the game looks for a nearby street or clear ground. Over water, keep flying until you reach land. Orbiting without flying preserves your position and heading. The world streams 250 m tiles across the mainland, Treasure Island and Yerba Buena Island. To reach an island, fly over or select it on the map. Water and the edge of the land survey stop the walker. A jump selects a nearby street when possible. DataSF footprints define building collisions. Interiors, pedestrians and private-car traffic are outside this build.
+
+The north-up inset follows the player or the vehicle being tracked. Its mint arrow turns with the view. It uses local street names and footprint geometry. Hover over a colored dot for details about nearby surface transit. Press **Esc** to release mouse capture before dragging the inset.
+
+Open `/#city` for a citywide 3D view, `/#explore` for the city picker, `/#traffic` for transit or `/#wall-0020373-6` for Church Street in Noe Valley. The photo map's **Walk nearby** link jumps to the neighborhood of a preview. The live preview gallery includes unscreened candidates and has more images than the game.
+
+## Landmark views
+
+Press **G** and choose **Downtown skyline** or open `/#downtown` to fly above the Financial District. Try `/#salesforce` from Mission Street, `/#transamerica` from Montgomery Street and [Coit Tower](docs/coit-tower.jpg) at `/#coit` from the north approach in Pioneer Park.
+
+![Looking across the Financial District toward the Bay Bridge](docs/downtown.jpg)
+
+The [skyline](src/skyline.ts) replaces 181 survey footprints with seven individually modeled towers, 170 surrounding high-rises and a raised transit center. The same models stay visible as the street tiles unload. The towers use the [published San Francisco heights](https://www.skyscrapercenter.com/city/san-francisco), [Salesforce Tower architect's description](https://pcparch.com/work/salesforce-tower), [USGS drawings of the Pyramid](https://pubs.usgs.gov/of/1989/0568/report.pdf#page=10) and [National Register description of Coit Tower](https://npgallery.nps.gov/NRHP/GetAsset/5b02a09a-bc9f-404c-b635-da88f5a1cd8b#page=41). The game uses 182 feet for Coit Tower from the National Register's exterior description. Its stairs are climbable. Interiors, rooftop equipment, glass and surrounding architectural details are approximations.
+
+Run `.venv/bin/python tools/skyline.py` to regenerate `src/skyline.json` from the existing city tiles, binary overview and DataSF building survey. The world build also runs this step. Each secondary tower uses the median roof for the main facade and a bounded first-return elevation for rooftop structures. Screened photos can cover matching walls on those buildings. The custom models skip projections associated with obsolete geometry. Rebuilding leaves the delivered photo catalog unchanged.
+
+For the [Palace of Fine Arts](docs/palace-of-fine-arts.jpg), open `/#palace` or press **G** and choose **Palace of Fine Arts**. You start on the eastern bank of the lagoon looking west. Walk around either end of the water to reach the colonnades, or fly to the center of the rotunda and land beneath the dome.
+
+The [landmark model](src/palace.ts) uses the [California historical landmark record](https://ohp.parks.ca.gov/pages/1067/files/CHL_San%20Francisco_Palace%20of%20Fine%20Arts.pdf#page=5) for proportions and the city survey for placement. The 162-foot dome, open arches, curved wings and exhibition hall replace six automatic building shapes, including two detached pylons. The sculpture, planting and shoreline are approximate. [Site geometry](src/palaceSite.ts) keeps the walking surface, flight view, distant buildings and inset map aligned. The game skips generic wall projections on those six footprints. Their source data stays in the survey catalog.
+
+### Citywide review
+
+Open `/audit/index.html` on the game server to filter [the review](docs/landmark-review.md) by neighborhood, place or status. Use **Show before** to compare the earlier and current game views where available. Press **I** in the game to add a pin. Notes stay in the browser until you share the **Export notes** file.
+
+| Shortcut | View |
+| --- | --- |
+| `/audit/index.html#west` | 21 numbered stops with previous and current game views, from Treasure Island to Mission and 1st |
+| `/#treasure-island` | [Both islands and the causeway](public/audit/views/treasure-island.jpg) |
+| `/#east-span` | [Bay Bridge East Span](public/audit/views/east-span.jpg) and the Oakland landing |
+| `/#cityside`, `/#hangars`, `/#ti-landing` | [Isle House](public/audit/views/cityside.jpg), [the hangars](public/audit/views/hangars.jpg) and [ferry landing](public/audit/views/ti-landing.jpg) |
+| `/#yerba-buena` | [Panorama Park and the island roads](public/audit/views/yerba-buena.jpg) |
+| `/#west-span`, `/#rincon` | [The suspension spans](public/audit/views/west-span.jpg) and [Rincon Hill approach](public/audit/views/rincon.jpg) |
+| `/#twin-peaks` | [Christmas Tree Point](public/audit/views/twin-peaks.jpg) with the parking loop, hillside and radio towers |
+| `/#overlook` | The city from the overlook wall |
+| `/#embarcadero` | [The Embarcadero](public/audit/views/embarcadero.jpg) near Chestnut and Lombard |
+
+### Lincoln Park and Lands End
+
+Press **G** to open these locations. The [landmark review plan](docs/landmark-review.md) covers the reference sources, checks and limits of the reconstruction. Run `npm run review:landmarks` to generate a local review sheet with twenty game views and independent reference links.
+
+| Shortcut | View |
+| --- | --- |
+| `/#lincoln-park` | [Lincoln Park](docs/lincoln-park.jpg) looking south across the fairways toward the museum and the VA |
+| `/#legion` | [Legion of Honor](docs/legion.jpg) from the fountain |
+| `/#legion-court` | [Court of Honor](docs/legion-court.jpg) through the entrance arch |
+| `/#va` | [San Francisco VA Medical Center](docs/va.jpg) at Fort Miley |
+| `/#sutro-baths` | [Sutro Baths](docs/sutro-baths.jpg) with pools, breakwaters and ruin fragments |
+| `/#cliff-house` | [Cliff House](docs/cliff-house.jpg) and Camera Obscura from the Pacific |
+
+The [Lands End importer](tools/lands_end.py) uses OpenStreetMap outlines and the city building survey. The [museum](src/legion.ts) has a walkable courtyard. The [VA buildings and coastal landmarks](src/landsEnd.ts) have modeled exteriors. Vegetation, small architectural details and ruin fragments are approximate.
+
+### Kezar Stadium and Golden Gate Park
+
+Press **G** to select a landmark or open a shortcut directly.
+
+| Shortcut | View |
+| --- | --- |
+| `/#kezar` | [Kezar Stadium](docs/kezar.jpg) facing south across the bowl toward Frederick Street |
+| `/#kezar-field` | [On the track](docs/kezar-field.jpg) looking west toward the arch |
+| `/#golden-gate-park` | [Park overview](docs/golden-gate-park.jpg) with the lakes, trails and playing fields |
+| `/#blue-heron` | [Blue Heron Lake](docs/blue-heron.jpg) surrounding Strawberry Hill |
+| `/#strawberry-hill` | [Western stone bridge](docs/strawberry-hill.jpg) leading onto the island |
+| `/#spreckels` | [Spreckels Lake](docs/spreckels.jpg) from the south shore |
+
+At Kezar, run a lap, walk through the [west arch](docs/kezar-arch.jpg) or climb the [grandstand aisles](docs/kezar-stand.jpg). The [stadium model](src/kezar.ts) uses the [nine-lane resurfacing](https://verdedesigninc.com/kezar-stadium-track-san-francisco/), the [west arch described by Rec and Park](https://recpark.sf.gov/Facilities/Facility/Details/Kezar-Stadium-417) and a [110 by 72 yard soccer field](https://usfdons.com/sports/2012/8/5/Facilities_0805120702). The local map sets the position and angle. The stands, lamps, scoreboard and arch details are approximate. The field depicts the soccer setup.
+
+The [park importer](tools/golden_gate.py) preserves islands in the shoreline polygons and estimates each water level from the elevation grid. The bundled extract includes 34 water features, including small garden ponds and the fly casting pools. See [Rec and Park’s lake guide](https://recpark.sf.gov/1870/Golden-Gate-Park-Lakes). The walking view, inset and city overview share the same outlines. Open lake water blocks walking and landing. Six footbridges cross mapped basins. Trees, boats, the pavilion and Huntington Falls are illustrative. Water levels are fixed.
+
+### Western and southern landmarks
+
+Press **G** to choose a view or append its shortcut to the game URL.
+
+| Shortcut | View |
+| --- | --- |
+| `/#sutro` | [Sutro Tower](docs/sutro.jpg) with three open truss legs, equipment decks and separate antenna masts |
+| `/#stonestown` | [Stonestown Galleria](docs/stonestown.jpg) with stepped rooflines, skylights, shop entrances and parking aisles |
+| `/#merced` | [Lake Merced and Harding Park](docs/merced.jpg) with water in all three mapped basins, fairways, bunkers and cart paths |
+| `/#boathouse` | [Pacific Rowing Club](docs/boathouse.jpg) from a floating dock at the Lake Merced Boathouse |
+| `/#hallidie` | [Hallidie Plaza](docs/hallidie.jpg) looking down the steps toward the Powell Street concourse |
+| `/#turnaround` | [Powell and Market](docs/turnaround.jpg) facing the cable car turntable and ticket kiosk |
+
+The tower proportions follow the [SF Planning section drawing](https://sfplanning.s3.amazonaws.com/archives/documents/6728-Sutro%20Tower%20DEIR%2008-0517%281%29.pdf#page=42). The [mall](src/stonestown.ts) uses the outlines of three surveyed buildings. The [Hallidie model](src/hallidie.ts) uses the [Public Works plan](https://sfpublicworks.org/sites/default/files/2025-08/Hallidie%20Plaza_First%20Open%20House_2025_07_23_webpage.pdf#page=8) to approximate the sunken plaza separately from street level. Exterior details, tenants, trees, vehicles and dock dimensions are illustrative. Cars in the lots do not indicate live occupancy. Walk along the dock toward the [boathouse](https://www.pacificrowingclub.org/contact-us), turn right and take the gangway to shore. Open water blocks walking and landing.
+
+The [local landscape database](public/world/landscapes.json) uses [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). To rebuild, install `tools/requirements.txt`, generate the world tiles, save the [BBBike San Francisco extract](https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf) as `.cache/SanFrancisco.osm.pbf` and run `.venv/bin/python tools/landscapes.py`. The script uses local feature IDs and checks the island in Blue Heron Lake, the three Lake Merced basins, the 18 Lincoln Park holes and the 27 Harding and Fleming holes. Check the source IDs if the map changes. The game serves the included database locally. After rebuilding the landscape or island data, refresh the layers in this order. The [island data](public/world/islands.json) uses the same extract and license. Keep the full overview step when building replacements change so old buildings disappear from the distant view too.
+
+```sh
+.venv/bin/python tools/islands.py
+.venv/bin/python tools/street_detail.py
+.venv/bin/python tools/overview.py
+npm run audit:city
+npm run review:city
+```
+
+## Underground stations
+
+[Entrance](docs/powell-stairs.jpg) · [Stairs](docs/powell-descent.jpg) · [Concourse](docs/powell-concourse.jpg) · [Muni](docs/powell-muni.jpg) · [BART stairs](docs/powell-bart-stairs.jpg) · [BART](docs/powell-bart.jpg)
+
+Open **Explore SF** and choose a station, then **Stairs** or **Elevator**. At the canopy or lift, press **E** or click the prompt. At the four shared Market Street stations, choose the blue gates on the left for BART or the red gates on the right for Muni. From the street stairs, walking straight ahead takes you down the blue route. From Hallidie Plaza you can also walk down the outdoor steps and press **E** at the signed glass entrance. Walk back up to retrace the route, or press **M** to return to street level. At Powell and Union Square a signed side passage leads to the connecting station. Follow the passage and press **E** at the end. Test a shared station at `/#station-powl` or try `/#station-rose-lift`.
+
+The game represents 11 underground Muni stops and eight San Francisco BART stops across 15 sites. At Powell, Montgomery, Civic Center and Embarcadero the [SFMTA level order](https://www.sfmta.com/getting-around/accessibility/muni-accessibility/muni-access-guide/access-muni-metro) is B1 concourse, B2 Muni and B3 BART. Each platform has its own stairs to the concourse. Depths and horizontal distances are approximations. Balboa Park has an open platform. Trains use the same 511 and timetable samples as the traffic map. Hover to see the source. The trains are scenery and cannot be boarded.
+
+Rebuild the station index with `.venv/bin/python tools/stations.py` after building the city and caching the timetables. The generator takes station and platform centers and 41 entrances from the [BART feed](https://www.bart.gov/schedules/developers/gtfs) and [Muni feed](https://muni-gtfs.apps.sfmta.com/data/muni_gtfs-current.zip). Extra entrances and lifts use estimated locations. The generator shifts entrances to clear the buildings, trees and roads in the game. The [Muni elevator list](https://www.sfmta.com/travel-updates/muni-metro-elevator-status), [Powell station guide](https://www.bart.gov/stations/powl) and [Union Square transfer description](https://www.sfmta.com/places/union-squaremarket-street-station) informed the connections.
+
+Each station loads its own 3D interior. Entrances share an interior approach. Architecture, track placement, depths, train lengths, stair runs, the shortened transfer and direct elevator trips are gameplay approximations. In-game lifts operate independently of real outages. Use the operators’ maps and service notices for travel.
+
+## Street photography and cars
+
+Open `/#sacramento` to look downhill at the [cleaned frontage](docs/sacramento-downhill.jpg) or see the [opposite view](docs/sacramento-clean.jpg). The [visual review](docs/facades.md#automatic-visual-review-and-vehicle-removal) checks obstructions and partial frontages before publication. The citywide catalog count includes held textures, while the game and the default photo map show accepted surfaces.
+
+Add `#powell`, `#cars`, `#fairmont` or `#grace` to the URL to open at a specific viewpoint.
+
+Open `#mapillary` or press **6** for [Sacramento and Powell](docs/mapillary.jpg). Press **5** for California and Taylor. The detailed Nob Hill district uses 19 Mapillary and 17 Panoramax photographs on 37 reviewed walls across 27 building footprints. Press **G** for the current count of screened and reviewed Mapillary walls around SF. Select a mint dot to walk there. The game loads the textures locally. See [the citywide photo pipeline](docs/facades.md) for sources, coverage and rebuilding.
+
+Run `npm run photos:status` to see where the survey is running, its latest checkpoint and the number of walls installed in the game. Use `npm run photos:stop` to pause and `npm run photos:start` to resume. [Sparky](docs/facades.md#sparky-and-staged-delivery) delivers the 50,000-photo coverage pass first, then sends changes from the full survey and finally the GPU recovery pass. Selected source photos stay on Sparky. The Mac receives finished textures while awake and logged in. A new checkout without a remote handoff uses the [local macOS worker](docs/facades.md#background-survey-on-macos).
+
+Eight additional San Francisco photographs supply the street-facing details. The University Club arches, Fairmont entrance, 1055 California Street, Grace Cathedral and Powell signal tower use sections of the photos mapped onto 3D geometry. Windows and fire escapes repeat on some neighboring buildings. The pavement combines an asphalt sample from California and Powell with a normal map. Cistern and utility covers follow the terrain. This is a selective reconstruction. No Google Street View imagery is used.
+
+The parked cars are independently modeled depictions of the Mazda MX-5 Miata, Tesla Model 3, Tesla Cybertruck, Honda Civic EG6 and Ferrari 458 Italia. Each local GLB includes two detail levels and the original attribution. The renderer shares geometry, switches detail at about 34 m and aligns collision boxes with the street grade. Driving is outside this walking prototype.
+
+Keep [the credits](public/credits.html) with distributions, including the licences and modification notices for the photo textures. Review brand usage and any other rights separately before publication. The model licences cover the artists’ work and do not grant trademark rights.
+
+## City traffic
+
+Press **T** or click **City traffic** to open a north-up city map. Select a mode to isolate it, drag to pan, scroll to zoom and hover over a moving symbol for details. Click to keep a selection. The orange dot marks the walker. Counts include active journeys in and approaching San Francisco, including vehicles outside the current viewport. The map and street scene share a clock and vehicle positions.
+
+Hover over any car of a train, a bus, a trolley or a cable car to see its route, destination, next stop and source when available. For ground transit, choose a service or click its symbol and press **Follow in 3D**. Nearby transit also appears while walking. The models are procedural approximations. Car counts, trolley poles, track alignments, tunnel portals, depths, lane positions and overhead equipment are illustrative. The terrain is a single elevation surface, so some tracks and vehicles can intersect other features at grades, portals, bridges or turns. The time and source in the follow indicator describe the data used to animate the model.
+
+**Now** follows San Francisco time, including service after midnight and calendar exceptions. **Morning replay** uses a weekday timetable starting at 8:16:47 a.m. on December 17, 2026. Close the map at Powell to see the cable car, then click **Return to now** to resume current time. Replay excludes live observations.
+
+| Service | Source and representation |
+|---|---|
+| Buses and trolleybuses | [SFMTA GTFS](https://www.sfmta.com/reports/gtfs-transit-data) on the city map. 3D buses throughout the city, with trolley poles on selected electric routes. |
+| Historic streetcars, light rail and cable cars | SFMTA routes with cable cars, historic F streetcars and two-section Metro models in 3D. |
+| Caltrain | [PCJPB schedules](https://www.caltrain.com/developer-resources) and 511 reports drive a seven-car, double-deck model in 3D. |
+| BART | [Trip updates](https://www.bart.gov/schedules/developers/gtfs-realtime) matched to scheduled trips and stations. Positions between stops are estimates. Use Follow in 3D to view a six-car model inside an illustrative tunnel. |
+| Aircraft | [adsb.lol](https://www.adsb.lol/docs/open-data/free-adsb-api) reports around San Francisco. Aircraft fly in the regular 3D sky at projected positions. Distant jets are enlarged for visibility. Hover for callsign, type, registration, altitude in feet, ground speed in knots, track and report age when available. Altitudes can be barometric. Projected tracks expire after 75 seconds. |
+
+Use `npm run dev` or `npm run preview` to serve the included [feed relay](server/feeds.mjs). It polls only when the game is open, caches requests across tabs and backs off when rate limited. Static hosting without this relay provides schedules and replay only. A production host can mount `middleware(token)` on the same origin using the four fixed GET paths under `/api/traffic/`. Use a shared cache for multiple server instances.
+
+BART and aircraft observations work without credentials, subject to availability and provider quotas. A [free 511 token](https://511.org/open-data/token) enables [Muni and Caltrain vehicle positions](https://511.org/open-data/transit). Set `SF_511_TOKEN` in the environment or in a gitignored `.env.local`, then restart the server. Never use a `VITE_` prefix. The relay requests a shared regional vehicle snapshot at most once every 70 seconds per process. It separates SF and CT records by agency prefix and skips unassigned vehicles. It uses the latest position and up to ten seconds of measured speed, then estimates progress along the route using published running and dwell times. Review the [511 agreement](https://511.org/media/6658/show) before launching publicly, including acknowledgement and documentation requirements.
+
+To connect both agencies, request or retrieve one key on the [511 form](https://511.org/open-data/token). It requires accepting the agreement and consenting to email updates. Run `npm run connect:511` in your terminal. The hidden prompt checks the [Muni SF](https://mobilitydatabase.org/feeds/gtfs_rt/mdb-1843) and [Caltrain CT](https://mobilitydatabase.org/feeds/gtfs_rt/mdb-3053) records in the regional vehicle feed and saves the token locally if the feed validates. Restart Vite and press **T** to check each agency. Use `npm run check:511` to test an existing key or `npm run connect:511 -- --replace` to replace a local key. Each check uses one request against the [511 quota](https://511.org/open-data/faqs). A key provided by the shell takes precedence over the file.
+
+When the tab is visible, it checks the relay every 14 seconds for Muni and Caltrain, 16 seconds for BART and 15.5 seconds for aircraft. The relay waits at least 70, 30 and 45 seconds respectively between upstream requests. Hover ages measure elapsed time since the observation. They can include time spent at the agency before publication, in the relay cache and between checks.
+
+**Schedule** means interpolation along published GTFS shapes. **Live predictions** means BART stop-time updates. **511 positions** and **ADS-B** mean recent observed positions extrapolated between reports. Aircraft can be absent. Late trips, cancellations, diversions, changing weather and GPS error can all affect the picture. This simulation is for gameplay only.
+
+The bundled service calendars run into January 2027. Run `npm run transit` with the Python environment below to refresh the three source archives and regenerate the local data. Recheck the example replay day against the new service calendars when replacing the bundled timetable. The packer keeps the original feeds in `.cache/mobility/`, reduces route geometry, retains station timing and deduplicates repeated patterns. [Traffic licences and attribution](public/credits.html#traffic) travel with the build.
+
+## Street imagery coverage
+
+**Photo map** opens `/facades.html`. The [December survey](docs/facades.md) found 46,455 possible Mapillary matches and 1,837 Panoramax preview footprints. Select an orange dot to inspect a building. Installed facades appear automatically, including the [reviewed example](public/facades/reviewed/reviewed.json) at `/facades.html#0027417`. With the local Mapillary relay enabled, choose a blue square to load that block's candidate buildings and project a photo onto the selected wall. Use the arrow keys to switch buildings and Escape to return to the city. The survey includes unverified camera positions. Some images may be missing or obscured.
+
+In Nob Hill, press **P** for the closest of five [Panoramax photographs](public/credits.html#panoramas) along California and Mason. Look around with the mouse or arrow keys. **P** or walking returns to 3D. Each photo is loaded locally on demand. The image comes from a nearby camera position, with its distance shown. The photographic view is independent of the live simulation.
+
+The [December coverage audit](docs/coverage.json) compares DataSF active street centerlines inside the recorded bounding box against [KartaView coverage tiles](https://kartaview.org/doc/maptiles-coverage) and [Panoramax sequence geometry](https://docs.panoramax.fr/backend/api/map_tiles/). Run `.venv/bin/python tools/coverage.py` to repeat it. Cached tiles and street records are reused. The script samples every 20 metres or less, weights samples by represented street length and reports overlap with the KartaView coverage stroke or distance within about 25 m of a Panoramax sequence. These are approximate leads for photo sourcing. They say nothing about line of sight, facade quality, age, completeness or permission for a specific picture.
+
+For more blocks, check the [KartaView terms](https://kartaview.org/terms), [Panoramax per-image licences](https://docs.panoramax.fr/how-to-contribute/use-panoramax/) and [Mapillary imagery terms](https://help.mapillary.com/hc/en-us/articles/115001770409-CC-BY-SA-license-for-open-data). Keep track of creator, original link, licence and modifications for each asset. Check platform access rules before any large export. Keep share-alike adaptations available on their applicable terms. Fill remaining gaps with owned photography or the existing procedural materials.
+
+## Verify
+
+`npm test` tests the schedule clock, observation expiry, transit and flight feed decoding, cancellation, interpolation and quotas. It then starts its own local server and uses installed Google Chrome through Playwright. It checks the height grid, traverses the full hill with the Rapier controller, samples four surveyed intersections, and tests curb, building, park, vehicle, cathedral stair, keyboard, overhead and reset behavior. It also verifies the photo materials, car detail levels and credits. It also checks street labels, corner snapping, the city view, ground transit tracking, aircraft and transit hover, occlusion and walking with empty photo catalogs. Run `ALL_NEIGHBORHOODS=1 npm test` to visit all 41 neighborhood reference points. It saves screenshots in `.cache/`.
+
+`BENCH=1 ROUTE=1 npm test` adds a continuous keyboard run of about a minute and four stationary frame-rate samples at 1920 × 1080. Frame timing depends on hardware, GPU acceleration and other work on the machine.
+
+## Bake map data
+
+The generated district is included in `public/city`. To regenerate on macOS or Linux with Python 3.12, run
+
+```sh
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r tools/requirements.txt
+npm run map
+```
+
+The first bake downloads an 86 MB USGS raster and bounded DataSF exports into `.cache/`. Subsequent bakes reuse the cache. Move the cached data files aside to request fresh versions. DataSF records can change. The material pack is separate and can be fetched again with `.venv/bin/python tools/materials.py`.
+
+To restore missing photo files or rebuild the car meshes, run the following commands from the repository root. The latter fetches the original GLBs from the Objaverse archive into `.cache/assets/` on first use. Keep the file credits and the surface coordinates in `src/photos.ts` and `src/buildings.ts` in sync with any changes.
+
+```sh
+.venv/bin/python tools/photos.py
+.venv/bin/python tools/cars.py
+```
+
+The origin is the California and Powell intersection in NAD83 / UTM zone 10N. One world unit is one meter. Positive X runs downhill toward downtown, Y is elevation, and Z points toward Pine. The district manifest records the projection, origin, rotation, grid sizes and tile list. The 1 m source terrain is lightly smoothed and sampled on a 2 m street grid with additional vertices along curbs and park paths.
+
+Each 160 m tile has a GLB with the walkable surface and curb meshes, plus a JSON file of nearby building footprints, height estimates and tree positions. All six tiles load at startup. The same surface triangles are passed to Rapier and Three.js. Facades and street furniture are batched at load time. The outer neighborhood uses coarser terrain and simplified buildings.
+
+Run `npm run world` to regenerate the larger city. It uses the four USGS San Francisco B23 DEM files in UTM zone 10N, DataSF land polygons, streets, parks, trees and footprints. The relief grid uses 5 m spacing outside the original district. The renderer streams up to 37 nearby tiles and uses nine for detailed walls, street trees and colliders. Buildings use generated materials until a passing image is available. The distant view uses a lower-resolution mesh and oriented boxes fitted to building footprints, with terrain colors from roads, parks and trees. The Golden Gate and Bay bridges are visual landmarks. Their decks are outside the walkable terrain. Run `.venv/bin/python tools/overview.py` to rebuild the distant layers and tree placements. The `--land-only` option refreshes [tree placement corrections](public/world/planting.json) and the ground colors without rebuilding the skyline. Run it after changing road widths, crossings or tree coordinates. See the [Mission and 1st comparison](docs/landmark-review.md#treasure-island-to-mission-and-1st). The prebuilt transit map includes DataSF street names, which refresh with the transit map bake. Ground markings, roofs, curb positions, materials and window arrangements are approximate. Nob Hill has additional hand-built streets and landmarks. This scene is unsuitable for navigation or survey work.
+
+See [screening and expanding imagery](docs/facades.md#citywide-quality-screening) for the bounded, resumable importer and attribution records.
+
+## Data and asset credits
+
+- [Wikimedia Commons photos and Objaverse model credits](public/credits.html), including links to the original works, archived models and individual licences. The [Objaverse dataset](https://huggingface.co/datasets/allenai/objaverse) is made available under [ODC-By 1.0](https://opendatacommons.org/licenses/by/1-0/).
+- City and County of San Francisco, DataSF. [Building Footprints](https://data.sf.gov/d/ynuv-fyni), [Streets](https://data.sf.gov/d/3psu-pn9h), [Curbs and Islands](https://data.sf.gov/d/emxt-b6yg), [Street Tree Inventory](https://data.sf.gov/d/tkzw-k3nq), and [Recreation and Parks Properties](https://data.sf.gov/d/gtr9-ntp6). DataSF lists these exports under the [Open Data Commons Public Domain Dedication and License](https://opendatacommons.org/licenses/pddl/1-0/).
+- U.S. Geological Survey, [3D Elevation Program](https://www.usgs.gov/3d-elevation-program), 1 m bare-earth DEM, CA San Francisco B23, tile 10 x55y419. [Original GeoTIFF](https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_SanFrancisco_B23/TIFF/USGS_1M_10_x55y419_CA_SanFrancisco_B23.tif).
+- Poly Haven [CC0 assets](https://polyhaven.com/license). [Asphalt 02](https://polyhaven.com/a/asphalt_02), [Concrete Pavement](https://polyhaven.com/a/concrete_pavement), [Brick Wall 001](https://polyhaven.com/a/brick_wall_001), [Grey Plaster](https://polyhaven.com/a/grey_plaster), [Grass Ground](https://polyhaven.com/a/grass_ground), and [Kloofendal 38d Partly Cloudy](https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky).

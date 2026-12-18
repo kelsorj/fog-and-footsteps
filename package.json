@@ -1,0 +1,40 @@
+{
+  "name": "nob-hill",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "review:landmarks": "node tools/review-landmarks.mjs",
+    "map": ".venv/bin/python tools/city.py",
+    "test": "node --experimental-strip-types --test tools/*.test.mjs && node tools/check.mjs",
+    "transit": ".venv/bin/python tools/transit.py --refresh",
+    "facades": ".venv/bin/python tools/facades.py",
+    "facades:city": ".venv/bin/python tools/facades.py --city",
+    "facades:mapillary": ".venv/bin/python tools/facades.py --mapillary",
+    "coverage": ".venv/bin/python tools/coverage.py",
+    "connect:511": "node tools/connect-511.mjs",
+    "check:511": "node tools/connect-511.mjs --check",
+    "facades:reviewed": ".venv/bin/python tools/facades.py --mapillary --reviewed",
+    "world": ".venv/bin/python tools/world.py",
+    "world:photos": ".venv/bin/python tools/world_photos.py",
+    "photos:start": ".venv/bin/python tools/photo_agent.py start",
+    "photos:status": ".venv/bin/python tools/photo_agent.py status",
+    "photos:stop": ".venv/bin/python tools/photo_agent.py stop",
+    "review:city": "node tools/review-city.mjs",
+    "audit:city": ".venv/bin/python tools/audit_city.py"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "gtfs-realtime-bindings": "^3.0.0",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright": "^1.66.0",
+    "sharp": "^0.35.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  }
+}

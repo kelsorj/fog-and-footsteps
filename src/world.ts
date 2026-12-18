@@ -1,0 +1,974 @@
+import { Islands, type IslandData } from './islands'
+import {
+  StreetDetail,
+  streetGround,
+  laneLines,
+  paintCrossings,
+  type StreetData,
+  type Street,
+} from './streetDetail'
+import { buildSummit, gradeSummit, masts, radioLots } from './twinPeaks'
+import { courtCrossing } from './legion'
+import { buildWest, hospital, gradeCoast } from './landsEnd'
+import { gradeKezar, stadiumLots, atKezar, terraceHeight } from './kezarSite'
+import { buildKezar } from './kezar'
+import { marketFront } from './marketBuildings'
+import { boatLots, parkLandmarks } from './parkShore'
+import { LandscapesMap, type Landscapes } from './landscapes'
+import { boatColliders, onDock } from './rowing'
+import { retailLots, lotRoof } from './stonestown'
+import { mastLots, towerFeet, sutroX, sutroZ } from './sutro'
+import { buildPlaza } from './hallidie'
+import { gradeHallidie, paving, plazaCell, plazaHeight, plazaSurface } from './hallidieSite'
+import { eraseCars } from './vehicleMasks'
+import { entrances, stairOpenings } from './stationAccess'
+import * as T from 'three'
+import type * as R from '@dimforge/rapier3d-compat'
+import {
+  Batch,
+  Wall,
+  Elevation,
+  type Point,
+  type Finish,
+  type Building,
+  random,
+  choose,
+  roof,
+  white,
+  clamp,
+} from './geometry'
+import {
+  photoVersion,
+  type PhotoMarker,
+  loadWalls,
+  matches,
+  wallUrl,
+  groundFront,
+  type Face,
+  type Pack,
+} from './wallPhotos'
+import { Skyline } from './skyline'
+import { skylineLots, replacesFacade, sites, entranceSteps } from './skylineSite'
+import { Overview } from './overview'
+import { Palace } from './palace'
+import {
+  cx,
+  cz,
+  floor as palaceFloor,
+  gradePalace,
+  hall,
+  inLagoon,
+  onSupport,
+  palaceGround,
+  palaceLots,
+} from './palaceSite'
+import { cell } from './materials'
+import { urbanTrees } from './trees'
+import { parkTrees, streetTrees, type Planting } from './planting'
+import type { Walker } from './physics'
+import type { Network } from './traffic/service'
+import { tunnel } from './traffic/rail'
+
+type Info = { grid: number[]; size: number; tiles: string[]; areas: [string, Point[]][] }
+type Block = {
+  details?: ReturnType<StreetDetail['tile']>['details']
+  b: Building[]
+  r: Street[]
+  p: Point[][]
+  t: Point[]
+}
+type Loaded = {
+  data: Block
+  root: T.Group
+  colliders: R.Collider[]
+  owned: T.MeshLambertMaterial[]
+  near: boolean
+}
+type Rail = [Point, Point, number]
+const tileKey = (i: number, j: number) => i + '_' + j
+const keyAt = (x: number, z: number) => tileKey(Math.floor(x / 250), Math.floor(z / 250))
+const url = './world/'
+async function read<T>(path: string): Promise<T> {
+  const r = await fetch(url + path + '.json')
+  if (!r.ok) throw Error('Unable to load ' + path)
+  return r.json()
+}
+function contains(p: Point[], x: number, z: number) {
+  let inside = false
+  for (let i = 0, j = p.length - 1; i < p.length; j = i++) {
+    const [a, b] = p[i],
+      [c, d] = p[j]
+    if (b > z !== d > z && x < ((c - a) * (z - b)) / (d - b) + a) inside = !inside
+  }
+  return inside
+}
+function nearest(roads: Street[], x: number, z: number) {
+  let best = Infinity,
+    name = '',
+    px = x,
+    pz = z,
+    yaw = 0
+  for (const [street, , line] of roads) {
+    for (let k = 1; k < line.length; k++) {
+      const [a, b] = line[k - 1],
+        dx = line[k][0] - a,
+        dz = line[k][1] - b
+      const f = clamp(((x - a) * dx + (z - b) * dz) / (dx * dx + dz * dz || 1), 0, 1)
+      const u = a + dx * f,
+        v = b + dz * f,
+        d = (x - u) ** 2 + (z - v) ** 2
+      if (d < best) {
+        best = d
+        name = street
+        px = u
+        pz = v
+        yaw = Math.atan2(dz, dx)
+      }
+    }
+  }
+  return { x: px, z: pz, name, yaw, distance: Math.sqrt(best) }
+}
+export class Relief extends Elevation {
+  constructor(
+    info: number[],
+    values: Float32Array,
+    private core: Elevation,
+  ) {
+    super(info, values)
+  }
+  district(x: number, z: number) {
+    const c = this.core
+    return x >= c.west && x <= c.west + c.width && z >= c.north && z <= c.north + c.depth
+  }
+  at(x: number, z: number) {
+    if (this.district(x, z)) return this.core.at(x, z)
+    return super.at(x, z)
+  }
+}
+function groundTexture(
+  block: Block,
+  x: number,
+  z: number,
+  near: boolean,
+  rails: Rail[],
+  land: LandscapesMap,
+) {
+  const c = document.createElement('canvas')
+  const n = near ? 1536 : 256
+  c.width = c.height = n
+  const g = c.getContext('2d')!
+  g.scale(n / 250, n / 250)
+  g.translate(-x, -z)
+  g.fillStyle = '#ab9f8e'
+  g.fillRect(x, z, 250, 250)
+  const draw = (ring: Point[]) => {
+    g.beginPath()
+    for (const [u, v] of ring) g.lineTo(u, v)
+  }
+  g.fillStyle = '#788758'
+  for (const ring of block.p) {
+    draw(ring)
+    g.fill()
+  }
+  g.lineJoin = 'round'
+  g.lineCap = 'round'
+  streetGround(g, block.details)
+  land.paint(g, x, z)
+  palaceGround(g, x, z)
+  if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
+    g.save()
+    g.translate(sites.coit.x, sites.coit.z)
+    g.rotate(-0.104)
+    g.fillStyle = '#bab3a2'
+    g.fillRect(-12.5, -12.5, 25, 25)
+    g.fillRect(-4.4, -37, 8.8, 26)
+    g.restore()
+  }
+  for (const [color, pad] of [
+    ['#c4bcac', 6.6],
+    ['#807766', 0.58],
+    ['#46474b', 0],
+  ] as const) {
+    g.strokeStyle = color
+    for (const [name, w, p] of block.r) {
+      if (pad && (name === 'Christmas Tree Point Rd' || name === 'Twin Peaks Blvd')) continue
+      g.lineWidth = w + pad
+      draw(p)
+      g.stroke()
+    }
+  }
+  courtCrossing(g, x, z)
+  if (near) {
+    g.lineCap = 'butt'
+    for (const [, w, p, lanes] of block.r) {
+      if (lanes !== undefined) {
+        if (lanes > 1) laneLines(g, w, p, lanes)
+        continue
+      }
+      // Only simple spans get a center stripe. Routing endpoints are not crossings.
+      if (w < 8 || p.length > 3) continue
+      const a = p[0],
+        b = p[p.length - 1]
+      if (Math.hypot(a[0] - b[0], a[1] - b[1]) < 34) continue
+      const inset = (a: Point, b: Point): Point => {
+        const f = Math.min(0.9, 13 / Math.hypot(b[0] - a[0], b[1] - a[1]))
+        return [a[0] + f * (b[0] - a[0]), a[1] + f * (b[1] - a[1])]
+      }
+      g.lineWidth = 0.18
+      g.strokeStyle = '#d9a33e'
+      draw([inset(a, p[1]), ...p.slice(1, -1), inset(b, p[p.length - 2])])
+      g.stroke()
+    }
+    paintCrossings(g, block.details)
+    g.lineCap = 'round'
+    for (const [a, b, width] of rails) {
+      const dx = b[0] - a[0],
+        dz = b[1] - a[1],
+        len = Math.hypot(dx, dz) || 1
+      for (const direction of [-1, 1]) {
+        const line = (side: number) => {
+          const d = (direction * width + side) / len
+          draw([
+            [a[0] - dz * d, a[1] + dx * d],
+            [b[0] - dz * d, b[1] + dx * d],
+          ])
+          g.stroke()
+        }
+        g.strokeStyle = width > 2 ? '#786f65' : '#777572'
+        g.lineWidth = width > 2 ? 3.5 : 2.18
+        line(0)
+        for (const side of [-0.74, 0.74]) {
+          g.lineWidth = 0.24
+          g.strokeStyle = '#313336'
+          line(side)
+          g.lineWidth = 0.092
+          g.strokeStyle = '#c0bdad'
+          line(side)
+        }
+      }
+    }
+    for (const { p, id } of block.b) {
+      if (palaceLots.has(id)) continue
+      draw(p)
+      g.closePath()
+      g.strokeStyle = '#1a16132d'
+      g.lineWidth = 2.6
+      g.stroke()
+      g.lineWidth = 0.65
+      g.stroke()
+    }
+    paving(g, x, z)
+    const image = g.getImageData(0, 0, n, n),
+      pixels = image.data
+    let seed = 53
+    for (let i = 0; i < pixels.length; i += 4) {
+      seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0
+      const grain = (seed >>> 28) - 7
+      for (let k = 0; k < 3; k++) pixels[i + k] += grain
+    }
+    g.putImageData(image, 0, 0)
+  }
+  const openings = near && stairOpenings(g, x, z)
+  const map = new T.CanvasTexture(c)
+  map.colorSpace = T.SRGBColorSpace
+  map.anisotropy = 4
+  return new T.MeshLambertMaterial({ map, alphaTest: openings ? 0.45 : 0 })
+}
+// The ground canvas resolves the paving colour but not mortar at walking height.
+const brickJoints = `
+  vec2 cell=vec2(vMapUv.x,1.-vMapUv.y)*vec2(500.,1000.);
+  float closeUp=1.-smoothstep(.12,.72,length(fwidth(cell)));
+  cell.x-=.5*mod(floor(cell.y),2.);
+  vec2 edges=abs(fract(cell)-.5);
+  float joint=smoothstep(.435,.495,max(edges.x,edges.y));
+  if(diffuseColor.r>1.5*diffuseColor.g && diffuseColor.g>1.12*diffuseColor.b)
+    diffuseColor.rgb*=1.-.38*joint*closeUp;
+`
+function surface(terrain: Relief, x: number, z: number, material: T.Material) {
+  const positions = [],
+    uv = [],
+    indices = []
+  for (let j = 0; j <= 50; j++)
+    for (let i = 0; i <= 50; i++) {
+      const u = x + i * 5,
+        v = z + j * 5,
+        k = i + j * 51
+      positions.push(u, terrain.at(u, v), v)
+      uv.push(i / 50, 1 - j / 50)
+      if (i < 50 && j < 50 && !plazaCell(u, v) && !terrain.district(u + 2.5, v + 2.5))
+        indices.push(k, k + 51, k + 1, k + 1, k + 51, k + 52)
+    }
+  if (x === -250 && z === 750) plazaSurface(positions, uv, indices)
+  const geometry = new T.BufferGeometry()
+  geometry.setAttribute('position', new T.Float32BufferAttribute(positions, 3))
+  geometry.setAttribute('uv', new T.Float32BufferAttribute(uv, 2))
+  geometry.setIndex(indices)
+  geometry.computeVertexNormals()
+  const mesh = new T.Mesh(geometry, material)
+  mesh.receiveShadow = true
+  return mesh
+}
+
+function architecture(
+  batch: Batch,
+  item: Building,
+  near: boolean,
+  faces: Record<string, Face>,
+  world: Walker,
+  entry: Loaded,
+) {
+  const { p, id } = item,
+    r = random(+id)
+  if (id.startsWith('west-') || id === 'radio-yard') {
+    if (near) entry.colliders.push(world.wall(p, item.base, item.top))
+    return
+  }
+  if (retailLots.has(id)) {
+    if (near) entry.colliders.push(world.wall(p, 38, lotRoof(id)))
+    return
+  }
+  if (id === '0000049' || id === '0001431') {
+    // Covered reservoir. Keep the earth-toned berm clear of window textures.
+    roof(batch, p, item.top, 0x93988b)
+    for (let j = 0; j < p.length; j++) {
+      const wall = new Wall(batch, ...p[j], ...p[(j + 1) % p.length])
+      wall.face('flat', 0x8b8878, 0, 228, wall.len, item.top - 228)
+      wall.ledge(0xa89e8e, wall.len / 2, item.top, wall.len, 0.54, 0.56)
+    }
+    if (near) entry.colliders.push(world.wall(p, 228, item.top))
+    return
+  }
+  if (id === '0002677') return // Persistent Lake Merced boathouse
+  if (palaceLots.has(id)) {
+    if (near && id === hall) entry.colliders.push(world.wall(p, 0, item.top))
+    return
+  }
+  const persistent = skylineLots.has(id)
+  if (persistent) {
+    if (!near) return
+    entry.colliders.push(world.wall(p, item.base, item.top))
+    if (id === sites.coit.id) {
+      const y = batch.at(sites.coit.x, sites.coit.z)
+      for (const step of entranceSteps(y)) entry.colliders.push(world.box(...step))
+    }
+    if (replacesFacade(id)) return
+  }
+  const elevations = p.map(([x, z]) => batch.at(x, z)),
+    base = Math.min(...elevations) - 2
+  if (Math.max(...elevations) <= 0) return // Entirely outside the land survey
+  const height = item.top - item.base
+  const top = persistent
+    ? item.top
+    : Math.max(Math.max(...elevations) + 2, elevations.reduce((a, b) => a + b, 0) / p.length + height)
+  const color = choose([0xced9d4, 0xe9d6b9, 0xf4ead9, 0xecd7c6, 0xacc2c2, 0xdec38d, 0xe7e0d4, 0xd8b7b3], r)
+  const trim = choose([0xfff5df, 0xeae6d9, 0x485864, 0xeee5d4], r)
+  if (near && !persistent) entry.colliders.push(world.wall(p, base, top))
+  if (id === '0000139') return marketFront(batch, { ...item, base, top })
+  if (!persistent) roof(batch, p, top, choose([0xaba69d, 0xd5d0c7, 0x918c84], r), 'roof')
+  for (let i = 0; i < p.length; i++) {
+    const a = p[i],
+      end = p[(i + 1) % p.length],
+      w = new Wall(batch, ...a, ...end),
+      l = w.len
+    if (l < 0.04) continue
+    const name = id + '-' + i,
+      photo = faces[name]
+    const h = top - base
+    const mapped = near && photo && matches(photo, a, end)
+    if (persistent && !mapped) continue
+    if (!mapped && height > 32 && a[0] > 0 && a[0] < 1750 && a[1] > -565 && a[1] < 1240) {
+      w.face(
+        ['precast', 'ribbon', 'curtain'][+id % 3],
+        0xfff6ed,
+        0,
+        base,
+        l,
+        h,
+        0,
+        [0, 0, l / 48, Math.round(h / 3.6) / 16],
+        0.59,
+      )
+      continue
+    }
+    if (!mapped && (!near || height > 32 || l < 2)) {
+      w.face(
+        height > 32 ? 'office1' : 'distant',
+        color,
+        0,
+        base,
+        l,
+        h,
+        0,
+        [0, 0, Math.max(1, Math.round(l / 2.9)) / (height > 32 ? 16 : 8), h / (height > 32 ? 53 : 27)],
+        0.54,
+      )
+      continue
+    }
+    const floor = batch.at((a[0] + end[0]) / 2, (a[1] + end[1]) / 2)
+    if (!persistent) w.face('stucco', color, 0, base, l, h, 0, [0, 0, l / 5, h / 5], 0.6)
+    if (!persistent) w.ledge(trim, l / 2, top - 0.16, l + 0.08, 0.32, 0.25)
+    if (mapped) {
+      // Preserve the photographed extent without stretching it over a rooftop.
+      const photoTop = persistent ? Math.min(item.top, photo.roof) : top
+      const span = photo.roof - photo.bottom
+      const start = photo.bottom + span * (photo.cut ?? 0)
+      if (photo.cut) {
+        w.face(
+          'stucco',
+          color,
+          0,
+          photo.bottom,
+          l,
+          start - photo.bottom,
+          0.025,
+          [0, 0, l / 4, (start - photo.bottom) / 4],
+          0.68,
+        )
+        w.ledge(trim, l / 2, start - 0.04, l, 0.095, 0.12, 0.06)
+      }
+      w.face(
+        name,
+        white,
+        0,
+        start,
+        l,
+        photoTop - start,
+        0.041,
+        [0, photo.cut ?? 0, 1, Math.min(1, (photoTop - photo.bottom) / span)],
+        0.88,
+      )
+      const texture = (key: string) => {
+        const mat = new T.MeshLambertMaterial({
+          color,
+          vertexColors: true,
+          alphaTest: photo.recovery ? 0.5 : 0,
+        })
+        entry.owned.push(mat)
+        batch.materials[key] = mat
+        loader.load(wallUrl(key, photo), (map) => {
+          if (!entry.root.parent) {
+            map.dispose()
+            return
+          }
+          if (key === name) eraseCars(map, photo.mask)
+          map.colorSpace = T.SRGBColorSpace
+          map.anisotropy = 4
+          mat.map = map
+          mat.color.set(white)
+          mat.needsUpdate = true
+        })
+      }
+      texture(name)
+      if (photo.ground) {
+        const key = name + '-ground'
+        const ring = groundFront(w, p, key, photo, photo.bottom, 'stucco')
+        entry.colliders.push(world.wall(ring, photo.bottom, photo.bottom + photo.ground.height))
+        texture(key)
+      }
+      continue
+    }
+    const cols = Math.min(24, Math.max(1, Math.round(l / 2.85)))
+    const rows = Math.max(1, Math.round((top - floor) / 3.22))
+    const pitch = l / cols,
+      level = (top - floor) / rows
+    for (let j = 0; j < rows; j++) {
+      const y = top - level * (j + 1)
+      for (let k = 0; k < cols; k++) {
+        const u = pitch * (k + 0.5),
+          ww = Math.min(pitch * 0.64, 1.98)
+        if (j === rows - 1 && k === 0) {
+          w.ledge(0x414846, u, y + 0.98, 1.52, 2.96, 0.14)
+          w.face('glass', 0xcbbba5, u - 0.52, y + 0.94, 1.04, 1.24, 0.11, cell(Math.floor(r() * 64)))
+          w.ledge(trim, u, y + 2.53, 1.94, 0.17, 0.46)
+        } else {
+          const bottom = y + level * 0.22
+          w.face('glass', white, u - ww / 2, bottom, ww, level * 0.62, 0.055, cell(Math.floor(r() * 64)))
+          w.ledge(trim, u, bottom - 0.06, ww + 0.21, 0.15, 0.22)
+        }
+      }
+    }
+  }
+}
+const loader = new T.TextureLoader()
+
+export class CityWorld {
+  readonly loaded = new Map<string, Loaded>()
+  private pending = new Map<string, Promise<Block>>()
+  private known: Set<string>
+  private lines = new Map<string, Rail[]>()
+  private center = ''
+  private wanted = new Map<string, boolean>()
+  private queue: string[] = []
+  private generation = 0
+  private failed = new Set<string>()
+  readonly cores: Building[]
+  readonly land: LandscapesMap
+  readonly terrain: Relief
+  readonly skyline: Skyline
+  private palace: Palace
+  private additions: Building[]
+  private streets: StreetDetail
+  overview?: Overview
+  private wide = false
+  static async load(city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[]) {
+    const [info, relief, photos, landscapes, streets, islands, planting] = await Promise.all([
+      read<Info>('index'),
+      fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
+      loadWalls().catch(() => ({
+        catalog: {} as Pack,
+        revision: undefined,
+      })),
+      read<Landscapes>('landscapes'),
+      read<StreetData>('street-detail'),
+      read<IslandData>('islands'),
+      read<Planting>('planting'),
+    ])
+    if (relief.byteLength !== info.grid[2] * info.grid[3] * 2) throw Error('Bad elevation grid')
+    const world = new CityWorld(
+      city,
+      player,
+      finish,
+      net,
+      info,
+      Float32Array.from(new Int16Array(relief), (x) => x / 100),
+      photos.catalog,
+      cores,
+      landscapes,
+      streets,
+      islands,
+      planting,
+      photos.revision,
+    )
+    // The nearby terrain, buildings and physics do not depend on the distant layer.
+    const binary = async (file: string) => {
+      const r = await fetch(url + file)
+      if (!r.ok) throw Error(file)
+      return r.arrayBuffer()
+    }
+    void Promise.all([binary('skyline.bin'), binary('land.bin')])
+      .then(([skyline, land]) => {
+        const overview = new Overview(
+          world.terrain,
+          info.tiles,
+          new Uint16Array(skyline),
+          new Uint8Array(land),
+          world.land,
+        )
+        world.overview = overview
+        for (const key of world.loaded.keys()) overview.show(key, false)
+        city.add(overview.group)
+        document.getElementById('city-view')?.removeAttribute('disabled')
+        if (location.hash === '#city') document.getElementById('city-view')?.click()
+      })
+      .catch(() => console.warn('Distant view unavailable. Local streets remain playable.'))
+    return world
+  }
+  constructor(
+    private scene: T.Scene,
+    private player: Walker,
+    private finish: Finish,
+    net: Network,
+    private info: Info,
+    relief: Float32Array,
+    public photos: Pack,
+    cores: Building[],
+    landscapes: Landscapes,
+    streetData: StreetData,
+    islandData: IslandData,
+    private planting: Planting,
+    private revision?: string,
+  ) {
+    this.cores = cores
+    this.known = new Set(info.tiles)
+    this.terrain = new Relief(info.grid, relief, player.terrain)
+    gradeCoast(this.terrain, landscapes.west.shore)
+    gradePalace(this.terrain)
+    gradeHallidie(this.terrain)
+    gradeKezar(this.terrain)
+    buildKezar(scene, this.terrain, finish, player)
+    this.streets = new StreetDetail(streetData, net.atlas)
+    gradeSummit(this.terrain, streetData.summit)
+    landscapes.planting = parkTrees(planting, landscapes.planting)
+    islandData.trees = parkTrees(planting, islandData.trees)
+    const islands = new Islands(new Batch(this.terrain, finish), scene, islandData)
+    const { west, north, south } = islandData.span
+    if (net.atlas.names) {
+      for (const path of [west, [west.at(-1)!, north[0]], north, south]) {
+        net.atlas.names.push('San Francisco–Oakland Bay Bridge')
+        net.atlas.streets.push(path)
+      }
+    }
+    this.land = new LandscapesMap(landscapes, scene, this.terrain, finish, streetData.summit, islands)
+    buildSummit(scene, this.terrain, finish, streetData.summit)
+    this.additions = buildWest(scene, this.terrain, finish, landscapes.west, landscapes.basins)
+    this.additions.push(...islandData.lots)
+    this.additions.push({ id: 'radio-yard', p: streetData.summit.yard.slice(0, -1), base: 252, top: 265.45 })
+    for (const bridge of this.land.bridges) bridge.colliders(player)
+    parkLandmarks(scene, this.terrain, finish, player, this.land.lakes, landscapes.features.creek)
+    this.skyline = new Skyline(scene, this.terrain, finish)
+    this.palace = new Palace(scene, this.terrain, finish, player)
+    player.at = (x, z) =>
+      plazaHeight(x, z) ??
+      terraceHeight(x, z) ??
+      this.land.bridgeHeight(x, z) ??
+      (onDock(x, z) ? 6.24 : this.terrain.at(x, z))
+    player.canEnter = (x, z) =>
+      this.terrain.district(x, z) ||
+      !!(
+        this.terrain.at(x, z) > 0.05 &&
+        this.loaded.get(keyAt(x, z))?.near &&
+        !inLagoon(x, z) &&
+        !this.land.submerged(x, z)
+      )
+    const sea = new T.Mesh(
+      new T.PlaneGeometry(120000, 120000),
+      new T.MeshStandardMaterial({ color: 0x467f92, roughness: 0.31 }),
+    )
+    sea.rotation.x = -Math.PI / 2
+    scene.add(sea)
+    // Centerline guideways use the same GTFS polylines as the vehicles.
+    for (const agency of ['muni', 'caltrain', 'bart'] as const) {
+      const table = net.tables[agency],
+        used = new Set<string>()
+      // Prefer a full run over a short turn when drawing the shared tracks.
+      const runLength = (id: string) => table.shapes[id].at(-1)?.[2] ?? 0
+      for (const [shape, r] of [...table.patterns].sort((a, b) => runLength(b[0]) - runLength(a[0]))) {
+        const [mode, route] = table.routes[r]
+        if (mode === 'bus' || used.has(route)) continue
+        used.add(route)
+        const path = table.shapes[shape]
+        for (let k = 1; k < path.length; k++) {
+          const [x, z] = path[k - 1],
+            [u, v] = path[k]
+          if (tunnel(mode, route, (x + u) / 2, (z + v) / 2)) continue
+          const rail: Rail = [[x, z], [u, v], mode === 'caltrain' || mode === 'bart' ? 2.25 : 1.75]
+          for (
+            let i = Math.floor((Math.min(x, u) - 6) / 250);
+            i <= Math.floor((Math.max(x, u) + 6) / 250);
+            i++
+          )
+            for (
+              let j = Math.floor((Math.min(z, v) - 6) / 250);
+              j <= Math.floor((Math.max(z, v) + 6) / 250);
+              j++
+            ) {
+              const key = tileKey(i, j)
+              if (!this.lines.has(key)) this.lines.set(key, [])
+              this.lines.get(key)!.push(rail)
+            }
+        }
+      }
+    }
+  }
+  districtName(x: number, z: number) {
+    return this.terrain.district(x, z)
+      ? 'Nob Hill'
+      : (this.info.areas.find(([, ring]) => contains(ring, x, z))?.[0] ?? 'San Francisco')
+  }
+  name(x: number, z: number) {
+    const t = this.loaded.get(keyAt(x, z))
+    const road = nearest(t?.data.r ?? [], x, z)
+    return road.distance > 45
+      ? 'Open space'
+      : road.name.replace(/(\d)(Th|Nd|Rd|St)\b/g, (word) => word.toLowerCase()) || 'San Francisco'
+  }
+  private async fetch(key: string) {
+    if (this.loaded.has(key)) return this.loaded.get(key)!.data
+    if (!this.pending.has(key))
+      this.pending.set(
+        key,
+        read<Block>(key)
+          .then((data) => {
+            const { roads, details } = this.streets.tile(key, data.r)
+            data.r = roads
+            data.details = details
+            data.t = streetTrees(this.planting, key, data.t)
+            // Surface tracks depend on the current transit feed, outside the static road bake.
+            const tracks = this.lines.get(key)
+            if (tracks) {
+              const rails: Street[] = tracks.map(([a, b]) => ['', 0, [a, b]])
+              data.t = data.t.filter(([x, z]) => nearest(rails, x, z).distance > 4.5)
+            }
+            // The same plan drives the exterior, streamed colliders, inset and landing tests.
+            data.b = data.b.flatMap((lot) => {
+              if (retailLots.has(lot.id)) lot.top = lotRoof(lot.id)
+              if (
+                this.land.islands.omit.has(lot.id) ||
+                radioLots.has(lot.id) ||
+                mastLots.has(lot.id) ||
+                boatLots.has(lot.id) ||
+                stadiumLots.has(lot.id)
+              )
+                return []
+              if (lot.id === '0168809') return [] // Plaza infrastructure, not a residential lot
+              if (!skylineLots.has(lot.id)) return [lot]
+              const tower = this.skyline.lots.get(lot.id)
+              return tower ? [tower] : []
+            })
+            for (const lot of this.additions) {
+              const [x, z] = lot.p[0]
+              if (keyAt(x, z) === key) data.b.push(lot)
+            }
+            return data
+          })
+          .finally(() => this.pending.delete(key)),
+      )
+    return this.pending.get(key)!
+  }
+  async refreshPhotos() {
+    const marker = await read<PhotoMarker>('revision')
+    if (photoVersion(marker) === this.revision) return false
+    const next = await loadWalls()
+    const old = this.photos
+    this.photos = next.catalog
+    this.revision = next.revision
+    for (const [key, entry] of [...this.loaded]) {
+      if (!entry.near || JSON.stringify(old[key]) === JSON.stringify(next.catalog[key])) continue
+      this.remove(key)
+      this.install(key, entry.data, true)
+    }
+    return true
+  }
+  private remove(key: string) {
+    const entry = this.loaded.get(key)
+    if (!entry) return
+    this.scene.remove(entry.root)
+    for (const c of entry.colliders) this.player.world.removeCollider(c, false)
+    entry.root.traverse((obj) => {
+      if (obj instanceof T.InstancedMesh) obj.dispose()
+      else if (obj instanceof T.Mesh) obj.geometry.dispose()
+    })
+    for (const mat of entry.owned) {
+      mat.map?.dispose()
+      mat.dispose()
+    }
+    this.loaded.delete(key)
+    this.overview?.show(key, true)
+  }
+  private install(key: string, data: Block, near: boolean) {
+    if (this.loaded.get(key)?.near === near) return
+    this.remove(key)
+    const [i, j] = key.split('_').map(Number),
+      x = i * 250,
+      z = j * 250
+    const root = new T.Group()
+    root.name = 'SF ' + key
+    const mat = groundTexture(data, x, z, near, this.lines.get(key) ?? [], this.land)
+    if (near) {
+      // The street canvas carries road layout. Tile the local asphalt up close
+      // to retain pavement texture when a single map texel spans many pixels.
+      const plaza = (x === 0 || x === -250) && z === 750
+      mat.customProgramCacheKey = () => (plaza ? 'hallidie-ground' : 'city-ground')
+      mat.onBeforeCompile = (shader) => {
+        shader.uniforms.grainMap = { value: (this.finish.asphalt as T.MeshStandardMaterial).map }
+        shader.fragmentShader =
+          'uniform sampler2D grainMap;\n' +
+          shader.fragmentShader.replace(
+            '#include <map_fragment>',
+            `#include <map_fragment>
+          vec3 grit = texture2D(grainMap, vMapUv * 44.0).rgb;
+          float variation=clamp(dot(grit,vec3(.3333))*3.4,0.62,1.4);
+          diffuseColor.rgb *= mix(variation,1.0,0.48);
+          ${plaza ? brickJoints : ''}
+        `,
+          )
+      }
+    }
+    const block: Loaded = { data, root, near, colliders: [], owned: [mat] }
+    const mesh = surface(this.terrain, x, z, mat)
+    if (Math.abs(x + 125 - cx) < 300 && Math.abs(z + 125 - cz) < 300) mesh.layers.enable(2)
+    root.add(mesh)
+    if (near)
+      block.colliders.push(
+        this.player.ground(mesh),
+        ...entrances(root, this.terrain, this.finish, this.player, x, z),
+      )
+    const b = new Batch(this.terrain, { ...this.finish })
+    for (const item of data.b) {
+      if (this.land.islands.lots.has(item.id)) {
+        if (near) block.colliders.push(this.player.wall(item.p, item.base - 4, item.top))
+      } else if (this.land.va.has(item.id)) {
+        hospital(b, item)
+        if (near) block.colliders.push(this.player.wall(item.p, item.base - 6, item.top))
+      } else architecture(b, item, near, this.photos[key] ?? {}, this.player, block)
+    }
+    if (near) {
+      this.land.details(b, x, z)
+      if (key === '-18_13') block.colliders.push(...towerFeet(this.player))
+      if (key === '-37_24') block.colliders.push(...boatColliders(this.player))
+    }
+    if (x === -250 && z === 750) block.colliders.push(...buildPlaza(b, this.player, near))
+    if (near)
+      urbanTrees(
+        b,
+        data.t.filter(([a, d]) => plazaHeight(a, d) === undefined),
+      )
+    b.build(root, near)
+    this.scene.add(root)
+    this.loaded.set(key, block)
+    root.visible = !this.wide
+    this.overview?.show(key, this.wide)
+  }
+  private plan(x: number, z: number) {
+    const center = keyAt(x, z)
+    if (this.center === center) return
+    this.center = center
+    this.failed.clear()
+    const [i, j] = center.split('_').map(Number)
+    this.wanted.clear()
+    const keys: [string, number][] = []
+    for (let a = -3; a <= 3; a++)
+      for (let b = -3; b <= 3; b++) {
+        const k = tileKey(i + a, j + b)
+        if (!this.known.has(k) || a * a + b * b > 10) continue
+        const near = Math.max(Math.abs(a), Math.abs(b)) <= 1
+        this.wanted.set(k, near)
+        if (this.loaded.get(k)?.near !== near) keys.push([k, Math.hypot(a, b)])
+      }
+    for (const k of this.loaded.keys()) if (!this.wanted.has(k)) this.remove(k)
+    this.queue = keys.sort((a, b) => a[1] - b[1]).map(([key]) => key)
+  }
+  tick(x: number, z: number, sun: T.DirectionalLight, zoom: number) {
+    const wide = !!this.overview && zoom > 1.23
+    const district = !wide && Math.hypot(x + 160, z) < 1100
+    this.scene.getObjectByName('Nob Hill district')!.visible = district
+    const range = this.overview ? 2950 + T.MathUtils.smoothstep(zoom, 0.35, 1.65) * 22500 : 722
+    const fog = this.scene.fog as T.Fog
+    fog.near = 96 + T.MathUtils.smoothstep(zoom, 0.8, 1.97) * 11900
+    fog.far = range
+    this.skyline.group.visible = Math.hypot(x - 828, z - 80) < range + 1510
+    this.land.tick(wide, this.loaded)
+    this.palace.tick(x, z, zoom, range, sun)
+    if (wide !== this.wide) {
+      this.wide = wide
+      for (const [key, block] of this.loaded) {
+        block.root.visible = !wide
+        this.overview?.show(key, wide)
+      }
+      sun.shadow.needsUpdate = true
+    }
+    this.overview?.show('district', !district)
+    this.overview?.tick(x, z, range)
+    if (wide) return
+    this.plan(x, z)
+    if (!this.queue.length || this.pending.size >= 3) return
+    const key = this.queue.shift()!
+    void this.fetch(key)
+      .then((data) => {
+        if (!this.wanted.has(key)) return
+        this.install(key, data, this.wanted.get(key)!)
+        sun.shadow.needsUpdate = true
+      })
+      .catch(() => {
+        if (!this.wanted.has(key)) return
+        if (!this.failed.has(key)) {
+          this.failed.add(key)
+          this.queue.push(key)
+        } else console.warn('City tile unavailable', key)
+      })
+  }
+  cancel() {
+    this.generation++
+  }
+  roofAt(x: number, z: number) {
+    let top = this.terrain.at(x, z)
+    for (const [a, b] of masts) if (Math.hypot(x - a, z - b) < 5) top = 319
+    if (Math.hypot(x - sutroX, z - sutroZ) < 24) top = 552.1
+    if (Math.hypot(x - cx, z - cz) < 27) top = palaceFloor + 49.38
+    const check = (buildings: Building[]) => {
+      for (const b of buildings) if (b.top > top && contains(b.p, x, z)) top = b.top
+    }
+    if (x > -50 && x < 1850 && z > -1150 && z < 1350) {
+      for (const lot of this.skyline.lots.values()) {
+        if (
+          lot.top > top &&
+          Math.abs(lot.plant[0] - x) < 185 &&
+          Math.abs(lot.plant[1] - z) < 185 &&
+          contains(lot.p, x, z)
+        )
+          top = lot.top
+      }
+    }
+    if (x > 3100) check(this.land.islands.data.lots)
+    if (this.terrain.district(x, z)) check(this.cores)
+    for (const [key, block] of this.loaded) {
+      const [i, j] = key.split('_').map(Number)
+      if (Math.abs(x - 250 * i - 125) <= 230 && Math.abs(z - 250 * j - 125) <= 230) check(block.data.b)
+    }
+    return top
+  }
+  async arrive(x: number, z: number, exact = false) {
+    const request = ++this.generation
+    if (
+      !Number.isFinite(x + z) ||
+      !this.known.has(keyAt(x, z)) ||
+      this.terrain.at(x, z) < 0.1 ||
+      inLagoon(x, z) ||
+      this.land.submerged(x, z)
+    )
+      throw Error('Choose a spot on land')
+    const [i, j] = keyAt(x, z).split('_').map(Number)
+    const nearby: string[] = []
+    for (let a = -1; a <= 1; a++)
+      for (let b = -1; b <= 1; b++) {
+        const k = tileKey(i + a, j + b)
+        if (this.known.has(k)) nearby.push(k)
+      }
+    const rows = await Promise.all(nearby.map((k) => this.fetch(k)))
+    if (request !== this.generation) return
+    const road = nearest(
+      rows.flatMap((t) => t.r),
+      x,
+      z,
+    )
+    const walls = [
+      ...this.cores,
+      ...rows.flatMap((t) => t.b).filter((b) => !palaceLots.has(b.id) || b.id === hall),
+    ]
+    const valid = (a: number, b: number) =>
+      this.terrain.at(a, b) > 0.15 &&
+      !inLagoon(a, b) &&
+      !this.land.submerged(a, b) &&
+      !onSupport(a, b) &&
+      !walls.some((w) => contains(w.p, a, b))
+    if (
+      !exact &&
+      !atKezar(x, z) &&
+      this.land.bridgeHeight(x, z) === undefined &&
+      road.distance < 65 &&
+      valid(road.x, road.z)
+    ) {
+      x = road.x
+      z = road.z
+    }
+    if (!valid(x, z)) {
+      if (road.distance < 100 && valid(road.x, road.z)) {
+        x = road.x
+        z = road.z
+      } else {
+        // A map click may be on a large building or a covered road. Look
+        // for the nearest clear ground around the footprint before giving up.
+        let found = false
+        for (let radius = 3; radius <= 150 && !found; radius += 3) {
+          const steps = Math.ceil(radius * 1.5)
+          for (let j = 0; j < steps; j++) {
+            const angle = (j / steps) * Math.PI * 2
+            const a = x + radius * Math.cos(angle),
+              b = z + radius * Math.sin(angle)
+            if (!valid(a, b)) continue
+            x = a
+            z = b
+            found = true
+            break
+          }
+        }
+        if (!found) throw Error('Pick a nearby street')
+      }
+    }
+    this.plan(x, z)
+    for (const [idx, k] of nearby.entries()) if (this.wanted.get(k)) this.install(k, rows[idx], true)
+    this.queue = this.queue.filter((k) => this.loaded.get(k)?.near !== this.wanted.get(k))
+    this.player.spawn(x, z)
+    return road.yaw
+  }
+}
