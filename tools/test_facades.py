@@ -9,11 +9,32 @@ from unittest.mock import Mock, patch
 import imagery
 import numpy as np
 import shapely as sh
-from facades import mapillary_source, match, still_visible, walls
+from facades import city, mapillary_source, match, still_visible, walls
 from geo import local
 
 
 class Matching(unittest.TestCase):
+    @patch("facades.city_pages")
+    def test_sloat_canopy_correction_only_applies_to_original_measurement(self, pages):
+        ring = [
+            [-122.4793, 37.7357], [-122.4792, 37.7357], [-122.4792, 37.7358],
+            [-122.4793, 37.7358], [-122.4793, 37.7357],
+        ]
+        original = {
+            "shape": {"type": "MultiPolygon", "coordinates": [[ring]]},
+            "sf16_bldgid": "sf.0075945",
+            "gnd_min_m": 32.63,
+            "hgt_median_m": 51.87,
+        }
+        pages.return_value = [[
+            original,
+            dict(original, sf16_bldgid="sf.0070956"),
+            dict(original, hgt_median_m=6),
+            dict(original, gnd_min_m=30),
+        ]]
+        buildings, _ = city()
+        self.assertEqual([b["top"] for b in buildings], [36.89, 84.50, 38.63, 81.87])
+
     def test_corrected_pose_and_zero_heading(self):
         pose = {
             "computed_geometry": {"coordinates": [-122.41, 37.79]},

@@ -73,9 +73,14 @@ def city():
             item = page[k]
             base = float(item.get("gnd_min_m") or 0)
             h = float(item.get("hgt_median_m") or 9)
+            key = item["sf16_bldgid"].split(".")[-1]
+            # Under the trees north of Sloat the source height includes canopy.
+            # USGS 2023 last returns inside this ring put the roof at 36.89 m.
+            if key == "0075945" and round(base, 2) == 32.63 and round(h, 2) == 51.87:
+                h = 36.89 - base
             buildings.append(
                 {
-                    "id": item["sf16_bldgid"].split(".")[-1],
+                    "id": key,
                     "p": np.round(sh.get_coordinates(sh.get_exterior_ring(p))[:-1], 2),
                     "base": round(base, 2),
                     "top": round(base + (h if 2 < h < 330 else 9), 2),

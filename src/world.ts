@@ -99,6 +99,7 @@ import type { Network } from './traffic/service'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
+import { groveBuilding, groveTrees } from './sloatGrove'
 import { sloatWings } from './sloatPlan'
 import { zooFront, zooGround } from './zooFront'
 import { curbMesh } from './curbs'
@@ -412,6 +413,11 @@ function architecture(
   const { p, id } = item,
     r = random(+id)
   if (oceanBuilding(batch, item, world, entry.owned, near ? entry.colliders : undefined)) return
+  if (id === '0075945' && p.length === 5 && p[0][0] === -7072.35) {
+    const { base, top } = groveBuilding(batch, p, near)
+    if (near) entry.colliders.push(world.wall(p, base, top))
+    return
+  }
   if (sloatCourt(batch, item)) {
     if (near) entry.colliders.push(world.wall(p, item.base - 3, item.top))
     return
@@ -477,6 +483,26 @@ function architecture(
     ),
     base = Math.min(...elevations) - 2
   if (Math.max(...elevations) <= 0) return // Entirely outside the land survey
+  // Two distinct roof planes on Sloat. Preserve the original survey ID
+  // and street edge numbers while giving the wings separate colliders.
+  if (id === '0034217' && p.length === 6 && p[3][0] === -8760.31) {
+    const rear: Point = [(p[0][0] + p[1][0]) / 2, (p[0][1] + p[1][1]) / 2]
+    const grade = elevations.reduce((a, b) => a + b, 0) / p.length
+    const wings: [Point[], number, number][] = [
+      [[rear, p[1], p[2], p[3]], grade + 4.3, 2],
+      [[p[0], rear, p[3], p[4], p[5]], grade + 6.2, 4],
+    ]
+    for (const [ring, y, front] of wings) {
+      if (near) entry.colliders.push(world.wall(ring, base, y))
+      roof(batch, ring, y, 0x87504e, 'roof')
+      for (const [i, point] of ring.entries()) {
+        const wall = new Wall(batch, ...point, ...ring[(i + 1) % ring.length])
+        if (near && houseFront(wall, id, i === ring.length - 2 ? front : -1, base, y, false)) continue
+        wall.face('flat', 0xe6a4b3, 0, base, wall.len, y - base)
+      }
+    }
+    return
+  }
   const height = item.top - item.base
   const top = persistent
     ? item.top
@@ -1037,6 +1063,10 @@ export class CityWorld {
         stairGardens(b, data.details.stairGardens, x, z)
       }
       if (key === '-18_13') block.colliders.push(...towerFeet(this.player))
+      if (key === '-29_20')
+        groveTrees(b, (a, y, c, width) =>
+          block.colliders.push(this.player.box(a, y + 2, c, width, 4.2, width)),
+        )
       if (key === '-21_27') block.colliders.push(...unityDetails(b, this.player))
       if (key === '-37_24') block.colliders.push(...boatColliders(this.player))
     }

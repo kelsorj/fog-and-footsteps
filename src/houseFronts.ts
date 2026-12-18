@@ -842,6 +842,198 @@ const panorama: Point[] = [
   [-4355.67, 3591.36],
   [-4446.8, 3616.9],
 ]
+// North side of Sloat, segment 11960201. Drive distances run east along
+// the northern carriageway. Left and right refer to the view from the road.
+const sloat: Point[] = [
+  [-8790.91, 5097.25],
+  [-8743.63, 5122.66],
+  [-8698.09, 5141.45],
+  [-8644.21, 5156.65],
+]
+type SloatFront = Front & { chimney?: number; lower?: number; pair?: boolean }
+const sloatFronts = new Map<string, SloatFront>([
+  [
+    '0086419',
+    {
+      edge: 2,
+      width: 7.75,
+      drive: -19.63,
+      paint: 0x909692,
+      door: 0x90b9ae,
+      rightGarage: true,
+      hip: true,
+      panels: 'solid',
+    },
+  ],
+  [
+    '0034217',
+    { edge: 4, width: 7.29, drive: -34.04, paint: 0xe6a4b3, door: 0xcf8696, pair: true, split: [2, 7.03] },
+  ],
+  [
+    '0074535',
+    {
+      edge: 6,
+      width: 9.52,
+      drive: -44.74,
+      paint: 0xe5dece,
+      door: 0xe8e1d5,
+      pair: true,
+      split: [4, 3.31],
+      chimney: 5.69,
+      panels: 'solid',
+    },
+  ],
+  [
+    '0122419',
+    { edge: 2, width: 9.21, drive: 0, paint: 0xe3e4df, door: ivory, siding: true, lower: 0xbcbcb7 },
+  ],
+  [
+    '0131955',
+    {
+      edge: 2,
+      width: 7.77,
+      drive: -64.52,
+      paint: 0xe9e8e2,
+      door: 0xf0f0ef,
+      hip: true,
+      chimney: 3.7,
+      lower: 0x39373b,
+      shutter: true,
+    },
+  ],
+  [
+    '0117069',
+    {
+      edge: 4,
+      width: 7.68,
+      drive: -73.08,
+      paint: 0xc18c61,
+      door: 0x986845,
+      balcony: 'left',
+      peak: 'right',
+      chimney: 3.64,
+      cap: 0x754d39,
+    },
+  ],
+  [
+    '0132798',
+    {
+      edge: 2,
+      width: 7.58,
+      drive: -80.51,
+      paint: 0xc5ab93,
+      door: ivory,
+      hip: true,
+      chimney: 3.65,
+      lower: 0x977664,
+    },
+  ],
+  [
+    '0129447',
+    {
+      edge: 3,
+      width: 6.98,
+      drive: -89.51,
+      paint: 0xdbbfb2,
+      door: 0xe4c4af,
+      balcony: 'left',
+      cap: 0x863e34,
+      panels: 'solid',
+      chimney: 0.26,
+    },
+  ],
+  [
+    '0133317',
+    { edge: 2, width: 7.7, drive: -96.26, paint: 0xeae9db, door: 0xf1e6c3, peak: 'right', chimney: 3.66 },
+  ],
+  [
+    '0132376',
+    {
+      edge: 2,
+      width: 7.61,
+      drive: -105.12,
+      paint: 0xd5aa9f,
+      door: ivory,
+      lower: brick,
+      chimney: 0.33,
+      cap: 0x814c3f,
+      siding: true,
+      shutter: true,
+    },
+  ],
+  [
+    '0124512',
+    {
+      edge: 3,
+      width: 7.6,
+      drive: -117.22,
+      paint: 0xa3acba,
+      door: 0xe4e4e4,
+      rightGarage: true,
+      peak: 'left',
+      chimney: 7.17,
+      lower: 0x915845,
+    },
+  ],
+  [
+    '0088580',
+    {
+      edge: 5,
+      width: 7.62,
+      drive: -125.54,
+      paint: 0xd9bfa9,
+      door: 0xe9d6c7,
+      rightGarage: true,
+      peak: 'left',
+      chimney: 7.25,
+      cap: 0x72483a,
+    },
+  ],
+  [
+    '0056637',
+    {
+      edge: 2,
+      width: 7.61,
+      drive: -132.66,
+      paint: 0x384c5b,
+      door: 0xdbddda,
+      rightGarage: true,
+      balcony: 'right',
+      chimney: 3.72,
+      panels: 'solid',
+      cap: 0x39373a,
+    },
+  ],
+  [
+    '0136661',
+    {
+      edge: 4,
+      width: 3.02,
+      drive: -139.95,
+      paint: 0xe9e7e1,
+      door: 0xf2eeea,
+      rightGarage: true,
+      split: [2, 3.77],
+      panels: 'solid',
+    },
+  ],
+  [
+    '0130344',
+    {
+      edge: 2,
+      width: 7.73,
+      drive: -144.36,
+      paint: 0x95563f,
+      door: 0x382f2c,
+      balcony: 'left',
+      peak: 'right',
+      cap: 0x47433e,
+      chimney: 3.91,
+      panels: 'solid',
+    },
+  ],
+])
+
 function roadAt(path: Point[], distance: number) {
   let remaining = Math.abs(distance)
   for (let i = 1; ; i++) {
@@ -859,12 +1051,13 @@ function roadAt(path: Point[], distance: number) {
 
 // Stamp both tiles at a boundary so the curb and the walk collider agree.
 export function houseCuts(x: number, z: number, cut: (a: Point, b: Point, r: number) => void) {
+  const alongSloat = (x === -9000 || x === -8750) && z === 5000
   const west = x === -8250 && (z === 5250 || z === 5500)
   const alongEucalyptus = x === -8000 && z === 5500
   const alongSylvan = x === -7750 && z === 5500
-  if (!west && !alongEucalyptus && !alongSylvan && !(x === -4500 && z === 3500)) return
+  if (!alongSloat && !west && !alongEucalyptus && !alongSylvan && !(x === -4500 && z === 3500)) return
   function open(path: Point[], drive: number, single = false) {
-    const side = Math.sign(drive) * 4.5
+    const side = Math.sign(drive) * (path === sloat ? 7 : 4.5)
     const line = roadAt(path, drive)
     const point = (s: number): Point => [
       line.x + s * line.dx - side * line.dz,
@@ -872,6 +1065,10 @@ export function houseCuts(x: number, z: number, cut: (a: Point, b: Point, r: num
     ]
     const half = single ? 0.68 : 2.6
     cut(point(-half), point(half), 1.15)
+  }
+  if (alongSloat) {
+    for (const f of sloatFronts.values()) if (f.drive) open(sloat, f.drive, !f.pair)
+    return
   }
   if (alongSylvan) {
     for (const f of sylvanFronts.values()) open(sylvan, f.drive, f.single)
@@ -964,7 +1161,7 @@ function garage(w: Wall, f: Front, mid: number, width: number, h: number) {
   w.ledge(f.paint, mid, y + height + 0.14, width + 0.27, 0.19, 0.19, 0.055)
 }
 
-function roofForm(w: Wall, f: Front, left: number, width: number, y: number, right: boolean) {
+function roofForm(w: Wall, f: Front, left: number, width: number, y: number, right: boolean, front = 0.28) {
   const center = left + width / 2
   const deep = f.hip ? 1.38 : 0
   let rise = f.rise ?? (right ? 1.38 : 1.57)
@@ -972,9 +1169,9 @@ function roofForm(w: Wall, f: Front, left: number, width: number, y: number, rig
   else if (f.hip) rise = Math.min(width * 0.3, 1.68)
   else if (f.single && right && f.gables) rise = 0.8
   const rafters = f.timber ? 0x562f25 : ivory
-  const a = w.pt(left - 0.12, y, 0.28),
-    b = w.pt(left + width + 0.12, y, 0.28)
-  const ridge = w.pt(center, y + rise, 0.28 - deep),
+  const a = w.pt(left - 0.12, y, front),
+    b = w.pt(left + width + 0.12, y, front)
+  const ridge = w.pt(center, y + rise, front - deep),
     back = w.pt(center, y + rise, -5)
   const color = f.timber ? 0x884934 : (f.cap ?? (f.door === brick ? brick : 0x61584f))
   w.b.triangle('flat', f.hip ? color : f.paint, a, b, ridge)
@@ -1138,7 +1335,203 @@ function eucalyptusCorner(w: Wall, id: string, edge: number, base: number, top: 
   return true
 }
 
+function sloatHouse(w: Wall, id: string, f: SloatFront, edge: number, base: number, top: number) {
+  const width = w.len
+  const wing = edge === f.split?.[0]
+  const expected = wing && f.split ? f.split[1] : f.width
+  if (Math.abs(width - expected) > 0.1 || w.dx < 0.94) return false
+  const half = width / 2
+  const [x, , z] = w.pt(half, 0)
+  const floor = w.b.at(x, z)
+  const belt = floor + 2.59
+  const cap = f.cap ?? 0x544f49
+  const corner = id === '0034217'
+  const splitBay = id === '0136661'
+  const wide = id === '0074535'
+  const garageFraction = f.rightGarage ? 0.75 : 0.25
+  const center = splitBay || corner ? half : width * (wide ? 0.35 : garageFraction)
+  if (f.drive) {
+    const line = roadAt(sloat, f.drive)
+    const cosine = line.dx * w.dx + line.dz * w.dz
+    const skew = (w.dx * line.dz - w.dz * line.dx) / cosine
+    const depth = ((x - line.x) * line.dz - (z - line.z) * line.dx - 10.3) / cosine
+    paving(w, 0, width, depth, 0xbca995, 0, skew)
+    if (!wing) {
+      const spread = f.pair ? 3.18 : Math.min(1.55, half)
+      paving(w, center - spread, center + spread, depth, 0xcfc2b4, 0.015, skew)
+      if (id === '0086419') {
+        for (const u of [0.93, 3.28]) {
+          paving(w, u - 0.85, u + 0.85, depth, ivory, 0.02, skew)
+          for (const d of [1.4, 3.7]) {
+            const diamond = (a: number, b: number) => {
+              const p = w.pt(u + a, 0, d + b)
+              p[1] = w.b.at(p[0], p[2]) + 0.085
+              return p
+            }
+            w.b.quad('flat', brick, diamond(-0.62, 0), diamond(0, 0.77), diamond(0.62, 0), diamond(0, -0.77))
+          }
+        }
+      }
+    }
+  }
+  w.face('flat', f.paint, 0, base, width, top - base)
+  if (wing && corner) {
+    w.ledge(0x975448, half, floor + 0.36, width, 0.78, 0.05)
+    windows(w, 2.07, floor + 1.15, 2.79, 1.79, 0.11)
+    w.ledge(0x65444a, 5.54, floor + 1.23, 1.68, 2.54, 0.11, 0.09)
+    w.ledge(0x9b5862, half, top, width, 0.16, 0.53)
+    shrub(w, 1.15, 0.71, 1.14, 1.15)
+    return
+  }
+  if (f.lower) w.face('flat', f.lower, 0, base, width, belt - base, 0.014)
+  if (f.lower === brick)
+    for (let y = floor; y < belt; y += 0.14) w.face('flat', 0xc38373, 0, y, width, 0.016, 0.022)
+  if (f.drive && !wing) {
+    if (f.pair) {
+      for (const side of [-1, 1]) garage(w, f, center + side * 1.57, 2.79, belt)
+    } else garage(w, f, center, Math.min(width - 0.32, 2.92), belt)
+  }
+  if ((!corner && !wing && !splitBay) || (wing && splitBay)) {
+    const entry = wing ? half : width * (wide ? 0.84 : f.rightGarage ? 0.25 : 0.756)
+    const gate = id === '0129447' || id === '0132798' || wing || id === '0086419'
+    const span = wide || !f.drive ? 2.81 : gate ? 1.88 : id === '0131955' ? 2.32 : 1.47
+    w.face('flat', 0x352d2b, entry - span / 2, base, span, belt - base - 0.17, 0.054)
+    w.ledge(f.lower ?? f.paint, entry, belt - 0.12, span + 0.31, 0.21, 0.24, 0.09)
+    if (gate) {
+      for (let i = 0; i <= 9; i++)
+        w.ledge(0x797676, entry - span / 2 + (i * span) / 9, floor + 1.12, 0.035, 2.54, 0.045, 0.09)
+      for (const h of [0.73, 1.92]) w.ledge(0x878177, entry, floor + h, span, 0.064, 0.07, 0.089)
+    }
+    if (!gate) {
+      const offset = entry - (span > 2 ? 0.16 : 0.48)
+      w.face('flat', 0x544238, offset, floor - 0.05, 0.96, 2.12, 0.065)
+      w.face('flat', 0x2d383d, offset + 0.13, floor + 1.08, 0.7, 0.81, 0.078)
+      w.ledge(0xcca671, offset + 0.79, floor + 0.95, 0.082, 0.082, 0.052, 0.097)
+      if (span > 2) windows(w, entry - 0.74, floor + 0.82, 0.72, 1.11, 0.077, true)
+    }
+    if (id === '0124512' || id === '0056637') {
+      for (let i = 0; i < 10; i++) {
+        const arc = (k: number) =>
+          w.pt(
+            entry + (span / 2) * Math.cos((k * Math.PI) / 10),
+            belt - 0.74 + 0.62 * Math.sin((k * Math.PI) / 10),
+            0.105,
+          )
+        const a = arc(i),
+          b = arc(i + 1)
+        w.b.quad('flat', f.paint, b, a, [a[0], belt - 0.1, a[2]], [b[0], belt - 0.1, b[2]])
+      }
+    }
+  }
+  if (!f.drive) {
+    for (const u of [2.53, 3.39, 4.28]) shrub(w, u, 1.05, 1.57, 1.68)
+  }
+  if (id === '0088580') {
+    for (const u of [0.32, 3.39]) shrub(w, u, 0.98, 0.94, 1.52)
+  }
+  const bays = wing || splitBay ? 1 : 2
+  const bay = width / bays
+  for (let j = 0; j < bays; j++) {
+    const mid = bay * (j + 0.5)
+    const side = j === 0 ? 'left' : 'right'
+    const balcony = f.balcony === side
+    const peak = f.peak === side
+    const out = balcony ? 0.08 : peak || wing || (f.rightGarage ? !j : j) ? 0.52 : 0.26
+    const high = top - belt
+    w.ledge(balcony ? 0x644d41 : f.paint, mid, belt + high / 2, bay, high, out, out / 2)
+    if (id === '0132798' && j === 0) {
+      for (let y = belt + 0.22; y < top; y += 0.44) w.face('flat', 0x997c6d, 0, y, bay, 0.024, out + 0.012)
+    }
+    if (f.siding || id === '0056637') {
+      for (let y = belt + 0.1; y < top; y += 0.18)
+        w.face('flat', 0x696369, bay * j, y, bay, 0.017, out + 0.012)
+    }
+    const span = corner ? 1.36 : wide && j ? 1.7 : peak ? 1.86 : Math.min(2.72, bay * 0.67)
+    windows(w, mid, belt + (balcony ? 0.16 : 0.68), span, balcony ? 2.11 : 1.55, out + 0.04)
+    if (balcony) {
+      w.ledge(f.paint, mid, belt, bay, 0.18, 1.08, 0.47)
+      for (let k = 0; k <= 14; k++)
+        w.ledge(0x503d34, bay * (j + k / 14), belt + 0.53, 0.045, 1.05, 0.04, 0.94)
+      w.ledge(0x49342f, mid, belt + 1.05, bay, 0.079, 0.09, 0.94)
+      for (const k of [0.04, 0.96]) w.ledge(f.paint, bay * (j + k), belt + high / 2, 0.108, high, 0.11, 0.91)
+    }
+    if (id === '0056637' && j === 0) {
+      for (let i = -4; i <= 4; i++)
+        w.ledge(ivory, mid + i * 0.264, belt + 1.46, 0.026, 1.54, 0.03, out + 0.106)
+      for (const h of [1.14, 1.74]) w.ledge(ivory, mid, belt + h, span, 0.028, 0.035, out + 0.106)
+    }
+    if (f.shutter)
+      for (const s of [-1, 1])
+        w.ledge(
+          id === '0131955' ? coal : 0x55716d,
+          mid + s * (span / 2 + 0.15),
+          belt + 1.42,
+          0.23,
+          1.56,
+          0.12,
+          out + 0.08,
+        )
+    if (id === '0133317') w.ledge(0xd3bc88, mid, belt + 0.58, span + 0.13, 0.09, 0.18, out + 0.12)
+    w.ledge(
+      corner ? 0x9c545c : cap,
+      mid,
+      top,
+      bay + 0.04,
+      0.14,
+      balcony ? 1.18 : out + 0.28,
+      balcony ? 0.49 : out / 2,
+    )
+    if (peak) roofForm(w, { ...f, rise: 1.12 }, j * bay, bay, top, !!j, out + 0.17)
+  }
+  if (f.hip) roofForm(w, f, 0, width, top, false, 0.62)
+  if (f.chimney && !wing) {
+    const u = f.chimney
+    const frontStack = wide || id === '0088580' || id === '0132376'
+    const bottom = frontStack ? belt : top - 0.3
+    const stackTop = top + (f.hip ? 2.1 : 1.14)
+    const height = stackTop - bottom
+    const breadth = wide ? 1.19 : 0.65
+    const depth = frontStack ? 0.38 : -0.53
+    w.ledge(f.paint, u, bottom + height / 2, breadth, height, 0.76, depth)
+    w.ledge(cap, u, stackTop, breadth + 0.12, 0.11, 0.83, depth)
+  }
+  if (id === '0056637') {
+    for (let i = 0; i < 18; i++) {
+      const h = belt + 0.39 + 0.32 * Math.sin(i * 2.46) + Math.sin(i * 0.74) * 0.11
+      w.b.solid(
+        'crown',
+        [0x672332, 0x7b1d37, 0x472129][i % 3],
+        ...w.pt(4.09 + 0.195 * i, h, 1.02),
+        0.83,
+        0.72,
+        0.84,
+        w.yaw + i,
+      )
+    }
+    for (const u of [4.06, 7.43]) shrub(w, u, 0.86, 0.72, 2.84)
+  }
+  if (id === '0130344') {
+    for (let i = 0; i < 24; i++)
+      w.ledge(
+        0x845943,
+        width + 0.1 + i * 0.185,
+        floor + 0.82 + 0.048 * Math.sin(i * 7),
+        0.16,
+        1.83,
+        0.08,
+        -0.17,
+      )
+    for (const h of [0.3, 1.51]) w.ledge(0x63402f, width + 2.24, floor + h, 4.45, 0.09, 0.08, -0.11)
+  }
+}
+
 export function houseFront(w: Wall, id: string, edge: number, base: number, top: number, mapped: boolean) {
+  const row = sloatFronts.get(id)
+  if (row) {
+    if (mapped) return false
+    if (edge === row.edge || edge === row.split?.[0]) return sloatHouse(w, id, row, edge, base, top) !== false
+    return houseSide(w, row.paint, base, top, mapped)
+  }
   // On Sloat, a covered vehicle obscures the lower story in the wall
   // crop. The garage and inset entry can be seen from the next house.
   if (id === '0137278' && !mapped) {

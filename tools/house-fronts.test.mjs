@@ -266,19 +266,98 @@ test('The Sloat house with the covered vehicle keeps a clear garage and projecti
   assert.equal(houseFront(wall(4, base), '0137278', 2, base - 2, top, false), false)
 })
 
-test('The 76 new Sloat assignments have street evidence or a separate roof comparison', () => {
+test('Every Sloat assignment has street evidence or a separate overhead comparison', () => {
   const roofs = JSON.parse(readFileSync('docs/aerial-checks.json')).entries
   const ids = new Set()
-  for (const cnn of [
-    '11964101', '11964201', '11963101', '11962202', '11962101', '11962201', '11961202', '11961101', '11961201',
-  ]) {
+  for (const [cnn, name] of segments) {
+    if (name !== 'SLOAT BLVD') continue
     for (const id of members(cnn)) {
       const usable = entries.some((e) => e.id === id && e.segment === cnn && e.finding !== 'obscured')
-      if (!usable) assert.ok(roofs.some((e) => e.id === id && e.segment === cnn && e.note), id)
+      if (!usable)
+        assert.ok(
+          roofs.some((e) => e.id === id && e.segment === cnn && e.note),
+          id,
+        )
+      assert.ok(!ids.has(id), id)
       ids.add(id)
     }
   }
-  assert.equal(ids.size, 76)
+  assert.equal(ids.size, 182)
+})
+
+test('Sloat garages reach lowered curbs on the bend, including the tile boundary', () => {
+  const ids = members('11960201')
+  const cuts = []
+  const houses = []
+  for (const x of [-9000, -8750]) {
+    const { b, r } = JSON.parse(readFileSync(`public/world/${x / 250}_20.json`))
+    houses.push(...b.filter((b) => ids.includes(b.id)))
+    const row = []
+    const mesh = curbMesh(
+      x,
+      5000,
+      r,
+      undefined,
+      (cut) =>
+        houseCuts(x, 5000, (a, end, radius) => {
+          cut(a, end, radius)
+          row.push([(a[0] + end[0]) / 2, (a[1] + end[1]) / 2])
+        }),
+      () => 0,
+    )
+    assert.equal(row.length, 14)
+    if (cuts.length) assert.deepEqual(row, cuts)
+    else cuts.push(...row)
+    const vertices = Array.from(new Set(mesh.indices), (i) => mesh.positions.slice(i * 3, i * 3 + 3))
+    for (const [u, v] of row) {
+      if (u < x || u >= x + 250) continue
+      const landing = vertices.filter(([a, , b]) => Math.hypot(a - u, b - v) < 1.15)
+      assert.ok(landing.length && landing.every(([, h]) => h === 0), String([u, v]))
+    }
+  }
+  assert.equal(houses.length, 15)
+  const used = new Set()
+  for (const { id, p, base, top } of houses) {
+    const doors = []
+    for (const [edge, [x, z]] of p.entries()) {
+      const [a, b] = p[(edge + 1) % p.length]
+      const w = wall(Math.hypot(a - x, b - z), base)
+      w.dx = (a - x) / w.len
+      w.dz = (b - z) / w.len
+      w.yaw = Math.atan2(-w.dz, w.dx)
+      w.pt = (u, y, out = 0) => [x + w.dx * u - w.dz * out, y, z + w.dz * u + w.dx * out]
+      w.b.at = (u, v) => base + (u - x) * 0.025 - (v - z) * 0.04
+      assert.equal(houseFront(w, id, edge, base - 2, top, true), false)
+      assert.equal(houseFront(w, id, edge, base - 2, top, false), true, id)
+      for (const [k, c, u, , width] of w.faces) {
+        if (k === 'flat' && c === 0x332f30) {
+          assert.ok(w.dx > 0.94, id)
+          doors.push({ w, mid: u + width / 2 })
+        }
+      }
+    }
+    assert.equal(doors.length, id === '0122419' ? 0 : ['0034217', '0074535'].includes(id) ? 2 : 1, id)
+    if (doors.length) {
+      const w = doors[0].w
+      const [x, , z] = w.pt(doors.reduce((n, d) => n + d.mid, 0) / doors.length, 0)
+      // Project along the driveway. The curb and house aren't parallel.
+      const opening = cuts.find(([u, v]) => Math.abs((u - x) * w.dx + (v - z) * w.dz) < 0.16)
+      assert.ok(opening && !used.has(opening), id)
+      used.add(opening)
+    }
+  }
+  assert.equal(used.size, cuts.length)
+})
+
+test('Sloat trees do not set the height of the low timber building', () => {
+  const { b } = JSON.parse(readFileSync('public/world/-29_20.json'))
+  const lot = b.find((r) => r.id === '0075945')
+  assert.ok(Math.abs(lot.top - lot.base - 4.26) < 0.01)
+  const [count, median, spread, delta] = JSON.parse(gunzipSync(readFileSync('public/audit/lidar.json.gz')))[
+    lot.id
+  ]
+  assert.ok(count > 0 && spread > 50)
+  assert.ok(Math.abs(lot.top - median - delta) < 0.01)
 })
 
 test('Eucalyptus garages face real curb openings, including both side streets', () => {
