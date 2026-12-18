@@ -90,7 +90,8 @@ import { urbanTrees } from './trees'
 import { parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
-import { tunnel } from './traffic/rail'
+import { RailNetwork, type RailData } from './railNetwork'
+import { RailSurface, railDetails, railShelter } from './railSurface'
 
 type Info = { grid: number[]; size: number; tiles: string[]; areas: [string, Point[]][] }
 type Block = {
@@ -107,7 +108,6 @@ type Loaded = {
   owned: T.MeshLambertMaterial[]
   near: boolean
 }
-type Rail = [Point, Point, number]
 const tileKey = (i: number, j: number) => i + '_' + j
 const keyAt = (x: number, z: number) => tileKey(Math.floor(x / 250), Math.floor(z / 250))
 const url = './world/'
@@ -170,7 +170,6 @@ function groundTexture(
   x: number,
   z: number,
   near: boolean,
-  rails: Rail[],
   land: LandscapesMap,
   waterfront: Waterfront,
 ) {
@@ -278,32 +277,6 @@ function groundTexture(
     }
     paintCrossings(g, block.details)
     g.lineCap = 'round'
-    for (const [a, b, width] of rails) {
-      const dx = b[0] - a[0],
-        dz = b[1] - a[1],
-        len = Math.hypot(dx, dz) || 1
-      for (const direction of [-1, 1]) {
-        const line = (side: number) => {
-          const d = (direction * width + side) / len
-          draw([
-            [a[0] - dz * d, a[1] + dx * d],
-            [b[0] - dz * d, b[1] + dx * d],
-          ])
-          g.stroke()
-        }
-        g.strokeStyle = width > 2 ? '#786f65' : '#777572'
-        g.lineWidth = width > 2 ? 3.5 : 2.18
-        line(0)
-        for (const side of [-0.74, 0.74]) {
-          g.lineWidth = 0.24
-          g.strokeStyle = '#313336'
-          line(side)
-          g.lineWidth = 0.092
-          g.strokeStyle = '#c0bdad'
-          line(side)
-        }
-      }
-    }
     for (const { p, id } of block.b) {
       if (palaceLots.has(id)) continue
       draw(p)
@@ -324,23 +297,6 @@ function groundTexture(
       for (let k = 0; k < 3; k++) pixels[i + k] += grain
     }
     g.putImageData(image, 0, 0)
-  }
-  // The cable car rails are on the Hyde deck. Continue the pavement of
-  // both Broadway carriageways underneath, over the projected tracks.
-  if (x === -750 && z === -750) {
-    g.save()
-    g.beginPath()
-    g.rect(-744, -606, 20, 20)
-    g.clip()
-    for (const [name, w, p, lanes] of block.r) {
-      if (name !== 'Broadway' || lanes !== 2) continue
-      g.lineWidth = w
-      g.strokeStyle = '#34353a'
-      draw(p)
-      g.stroke()
-      if (near) laneLines(g, w, p, lanes)
-    }
-    g.restore()
   }
   if ((x === -5750 || x === -5500) && z === -2750) tollPaving(g)
   shadeUnderpasses(g, block.details)
@@ -601,7 +557,8 @@ export class CityWorld {
   readonly loaded = new Map<string, Loaded>()
   private pending = new Map<string, Promise<Block>>()
   private known: Set<string>
-  private lines = new Map<string, Rail[]>()
+  readonly railways: RailNetwork
+  private trackSurface = new RailSurface()
   private center = ''
   private wanted = new Map<string, boolean>()
   private queue: string[] = []
@@ -619,7 +576,7 @@ export class CityWorld {
   overview?: Overview
   private wide = false
   static async load(city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[]) {
-    const [info, relief, photos, landscapes, streets, islands, planting, waterfront, spaces] =
+    const [info, relief, photos, landscapes, streets, islands, planting, waterfront, spaces, tracks] =
       await Promise.all([
         read<Info>('index'),
         fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
@@ -633,6 +590,7 @@ export class CityWorld {
         read<Planting>('planting'),
         read<WaterfrontData>('waterfront'),
         read<SpaceData>('open-spaces'),
+        read<RailData>('railways'),
       ])
     if (relief.byteLength !== info.grid[2] * info.grid[3] * 2) throw Error('Bad elevation grid')
     const world = new CityWorld(
@@ -650,6 +608,7 @@ export class CityWorld {
       planting,
       waterfront,
       spaces,
+      tracks,
       photos.revision,
     )
     // The nearby terrain, buildings and physics do not depend on the distant layer.
@@ -666,6 +625,7 @@ export class CityWorld {
           new Uint16Array(skyline),
           new Uint8Array(land),
           world.land,
+          world.railways,
         )
         world.overview = overview
         for (const key of world.loaded.keys()) overview.show(key, false)
@@ -691,6 +651,7 @@ export class CityWorld {
     private planting: Planting,
     waterfront: WaterfrontData,
     spaces: SpaceData,
+    tracks: RailData,
     private revision?: string,
   ) {
     this.cores = cores
@@ -774,39 +735,7 @@ export class CityWorld {
     )
     sea.rotation.x = -Math.PI / 2
     scene.add(sea)
-    // Centerline guideways use the same GTFS polylines as the vehicles.
-    for (const agency of ['muni', 'caltrain', 'bart'] as const) {
-      const table = net.tables[agency],
-        used = new Set<string>()
-      // Prefer a full run over a short turn when drawing the shared tracks.
-      const runLength = (id: string) => table.shapes[id].at(-1)?.[2] ?? 0
-      for (const [shape, r] of [...table.patterns].sort((a, b) => runLength(b[0]) - runLength(a[0]))) {
-        const [mode, route] = table.routes[r]
-        if (mode === 'bus' || used.has(route)) continue
-        used.add(route)
-        const path = table.shapes[shape]
-        for (let k = 1; k < path.length; k++) {
-          const [x, z] = path[k - 1],
-            [u, v] = path[k]
-          if (tunnel(mode, route, (x + u) / 2, (z + v) / 2)) continue
-          const rail: Rail = [[x, z], [u, v], mode === 'caltrain' || mode === 'bart' ? 2.25 : 1.75]
-          for (
-            let i = Math.floor((Math.min(x, u) - 6) / 250);
-            i <= Math.floor((Math.max(x, u) + 6) / 250);
-            i++
-          )
-            for (
-              let j = Math.floor((Math.min(z, v) - 6) / 250);
-              j <= Math.floor((Math.max(z, v) + 6) / 250);
-              j++
-            ) {
-              const key = tileKey(i, j)
-              if (!this.lines.has(key)) this.lines.set(key, [])
-              this.lines.get(key)!.push(rail)
-            }
-        }
-      }
-    }
+    this.railways = new RailNetwork(tracks)
   }
   districtName(x: number, z: number) {
     return this.terrain.district(x, z)
@@ -830,21 +759,15 @@ export class CityWorld {
             const { roads, details } = this.streets.tile(key, data.r)
             data.r = roads
             data.details = details
-            data.t = streetTrees(this.planting, key, data.t).filter(([x, z]) =>
-              this.waterfront.keepTree(x, z),
+            data.t = streetTrees(this.planting, key, data.t).filter(
+              ([x, z]) => this.waterfront.keepTree(x, z) && !this.railways.near(x, z),
             )
-            // Surface tracks depend on the current transit feed, outside the static road bake.
-            const tracks = this.lines.get(key)
-            if (tracks) {
-              const rails: Street[] = tracks.map(([a, b]) => ['', 0, [a, b]])
-              data.t = data.t.filter(([x, z]) => nearest(rails, x, z).distance > 4.5)
-            }
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
               if (retailLots.has(lot.id)) lot.top = lotRoof(lot.id)
               const low = this.land.spaces.data.low[lot.id]
               if (low !== undefined) lot.top = lot.base + low
-              const ground = this.streets.groundPlans[lot.id]
+              const ground = this.railways.data.clearance[lot.id] ?? this.streets.groundPlans[lot.id]
               if (ground) return ground.map((p) => ({ ...lot, p }))
               if (
                 this.land.islands.omit.has(lot.id) ||
@@ -910,7 +833,7 @@ export class CityWorld {
       z = j * 250
     const root = new T.Group()
     root.name = 'SF ' + key
-    const mat = groundTexture(data, x, z, near, this.lines.get(key) ?? [], this.land, this.waterfront)
+    const mat = groundTexture(data, x, z, near, this.land, this.waterfront)
     if (near) {
       // The street canvas carries road layout. Tile the local asphalt up close
       // to retain pavement texture when a single map texel spans many pixels.
@@ -935,13 +858,18 @@ export class CityWorld {
     const mesh = surface(this.terrain, x, z, mat)
     if (Math.abs(x + 125 - cx) < 300 && Math.abs(z + 125 - cz) < 300) mesh.layers.enable(2)
     root.add(mesh)
+    this.trackSurface.add(root, this.railways.at(x, z), x, z, (u, v) =>
+      Math.max(this.terrain.at(u, v), hydeDeck(u, v) ?? creekDeck(u, v) ?? -Infinity),
+    )
     if (near)
       block.colliders.push(
         this.player.ground(mesh),
         ...entrances(root, this.terrain, this.finish, this.player, x, z),
       )
     const b = new Batch(this.terrain, { ...this.finish })
+    railDetails(b, this.railways, x, z)
     for (const item of data.b) {
+      if (railShelter(b, item, this.railways)) continue
       if (
         item.id.startsWith('central-') ||
         this.land.islands.lots.has(item.id) ||

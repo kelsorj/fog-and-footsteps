@@ -271,9 +271,6 @@ export async function materials(scene: T.Scene) {
     }
   const remote = texture(facade)
   remote.wrapS = remote.wrapT = T.RepeatWrapping
-  const roadPaint = asphalt.map!.clone()
-  roadPaint.repeat.set(0.35, 0.35)
-  roadPaint.needsUpdate = true
   const finish: Finish = {
     ...photos,
     asphalt,
@@ -299,14 +296,6 @@ export async function materials(scene: T.Scene) {
     glass: new T.MeshStandardMaterial({ map: windows(), vertexColors: true, roughness: 0.21, metalness: 0.32 }),
     label: new T.MeshStandardMaterial({ map: texture(signs), vertexColors: true, side: T.DoubleSide }),
     mark: new T.MeshStandardMaterial({
-      vertexColors: true,
-      side: T.DoubleSide,
-      polygonOffset: true,
-      polygonOffsetFactor: -1,
-      polygonOffsetUnits: -1,
-    }),
-    rails: new T.MeshStandardMaterial({
-      map: roadPaint,
       vertexColors: true,
       side: T.DoubleSide,
       polygonOffset: true,

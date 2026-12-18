@@ -1,3 +1,4 @@
+import type { RailNetwork } from '../railNetwork'
 import type * as T from 'three'
 import type { Walker } from '../physics'
 import type { Finish } from '../geometry'
@@ -16,9 +17,10 @@ export class Traffic {
     scene: T.Scene,
     private player: Walker,
     finish: Finish,
+    tracks: RailNetwork,
   ) {
     this.map = new TrafficMap(net)
-    this.street = new StreetTraffic(scene, player, finish)
+    this.street = new StreetTraffic(scene, player, finish, tracks)
   }
   tick(dt: number) {
     const now = this.map.seconds

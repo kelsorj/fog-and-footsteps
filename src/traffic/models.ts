@@ -1,3 +1,4 @@
+import type { RailNetwork } from '../railNetwork'
 import * as T from 'three'
 import * as R from '@dimforge/rapier3d-compat'
 import { Batch, Elevation, Wall, white, type Finish } from '../geometry'
@@ -5,7 +6,7 @@ import { shadow } from '../streets'
 import { cableCar } from '../vehicles'
 import { trolleybus } from './details'
 import type { Walker } from '../physics'
-import { along, type Sample } from './service'
+import { carAlong, type Sample } from './service'
 import { tunnel, bore, length, train, type RailStyle } from './rail'
 
 const grey = 0xc2c8c8,
@@ -162,6 +163,7 @@ export class StreetTraffic {
     scene: T.Scene,
     private walker: Walker,
     finish: Finish,
+    private tracks: RailNetwork,
   ) {
     finish['bus-display'] = new T.MeshBasicMaterial()
     this.layer.name = 'Moving traffic'
@@ -232,7 +234,6 @@ export class StreetTraffic {
         ? Math.hypot(s.x - center.x, s.z - center.z, s.altitude!) < 34000
         : Math.hypot(s.x - center.x, s.z - center.z) < 560,
     )
-    const inCore = (s: Sample) => Number(s.x >= -395 && s.x <= 75 && Math.abs(s.z) < 154)
     for (const s of local) {
       const air = s.kind === 'air',
         cable = s.kind === 'cable'
@@ -252,27 +253,19 @@ export class StreetTraffic {
         : (style ?? (cable || s.route === '1' || s.route === '1X' ? s.route : busKey))
       const n = style === 'Caltrain' ? 7 : style === 'BART' ? 6 : style === 'Metro' ? 2 : 1
       const size = style ? length[style] : cable ? 9.6 : 12
-      const below = tunnel(s.kind, s.route, s.x, s.z)
-      const depth = below ? (s.kind === 'bart' ? 24 : 13) : 0
       for (let j = 0; j < n; j++) {
         const model = this.templates.get(name + (j ? '-coach' : ''))
         if (!model) continue
         const id = j ? s.id + '-coach-' + j : s.id
         let { x, z, dx, dz } = s
-        const offset = j * (size + 0.28)
         if (style && s.path && s.distance !== undefined) {
-          const d = s.distance - offset
-          const mid = along(s.path, Math.max(0, d))
-          const start = along(s.path, Math.max(0, d - size * 0.45)),
-            end = along(s.path, Math.max(0, d) + size * 0.45)
-          const span = Math.hypot(end.x - start.x, end.z - start.z)
-          if (span > 0.01) {
-            dx = (end.x - start.x) / span
-            dz = (end.z - start.z) / span
-          }
-          x = mid.x + Math.min(0, d) * dx
-          z = mid.z + Math.min(0, d) * dz
+          const car = carAlong(s.path, s.distance, size, j, n, style === 'Caltrain')
+          x = car.x
+          z = car.z
+          dx = car.dx
+          dz = car.dz
         } else {
+          const offset = j * (size + 0.28)
           x -= dx * offset
           z -= dz * offset
         }
@@ -281,17 +274,16 @@ export class StreetTraffic {
           z = Math.min(z, 824.5)
           dz = Math.sign(dz) || 1
           dx = 0
-          x = -dz * 1.75 * Math.min(1, Math.max(0, (819 - z) / 11))
-        } else if (cable && inCore(s)) {
-          if (s.route === 'CA') {
-            z = Math.sign(dx) * 1.75
-            dx = Math.sign(dx)
-            dz = 0
-          } else {
-            x = -Math.sign(dz) * 1.75
-            dz = Math.sign(dz)
-            dx = 0
-          }
+          x = 0
+        }
+        const track = this.tracks.snap(s.kind, s.route, x, z, dx, dz)
+        const below = track?.tunnel ?? tunnel(s.kind, s.route, x, z)
+        const depth = below ? (s.kind === 'bart' ? 24 : 13) : 0
+        if (track) {
+          x = track.x
+          z = track.z
+          dx = track.dx
+          dz = track.dz
         } else if (!air) {
           const lane = cable || s.kind === 'tram' ? 1.75 : style ? 2.25 : 1.46
           x -= dz * lane

@@ -3,6 +3,7 @@ import { parkProxy } from './parkShore'
 import type { LandscapesMap } from './landscapes'
 import * as T from 'three'
 import type { Elevation } from './geometry'
+import type { RailNetwork } from './railNetwork'
 import { skylineProxy } from './skylineSite'
 import { palaceProxy } from './palaceSite'
 
@@ -20,7 +21,14 @@ const palette = [0xd7c8b2, 0xcabeb3, 0xb4b7af, 0xd3cbc2, 0xdec7b3, 0xc8b0a5, 0xa
 )
 const tower = new T.Color(0x90a4af)
 
-function landMaterial(data: Uint8Array, width: number, height: number, land: LandscapesMap, t: Elevation) {
+function landMaterial(
+  data: Uint8Array,
+  width: number,
+  height: number,
+  land: LandscapesMap,
+  t: Elevation,
+  tracks: RailNetwork,
+) {
   if (data.length !== width * height) throw Error('Invalid land-use data')
   const rgb = [0x567a87, 0xb9af99, 0x728854, 0x727173, 0x54565b, 0x435f3a]
   const pixels = new Uint8Array(data.length * 4)
@@ -33,6 +41,18 @@ function landMaterial(data: Uint8Array, width: number, height: number, land: Lan
     pixels[i * 4 + 3] = 255
   }
   land.overview(pixels, width, t)
+  // At skyline resolution each texel covers five metres. Continue the same
+  // corridors beyond the edge of the streamed street meshes.
+  const [west, north, , , step] = t.info
+  for (const { a, dx, dz, role, length } of tracks.segments) {
+    if (role === 'tunnel') continue
+    for (let d = 0; d < length; d += step / 2) {
+      const x = Math.round((a[0] + d * dx - west) / step)
+      const z = Math.round((a[1] + d * dz - north) / step)
+      const k = x + z * width
+      if (data[k]) pixels.set([100, 96, 93], k * 4)
+    }
+  }
   const map = new T.DataTexture(pixels, width, height)
   map.colorSpace = T.SRGBColorSpace
   map.magFilter = T.LinearFilter
@@ -71,12 +91,13 @@ export class Overview {
     private data: Uint16Array,
     cover: Uint8Array,
     sites: LandscapesMap,
+    tracks: RailNetwork,
   ) {
     this.group.name = 'San Francisco skyline'
     const [west, north, w, h] = terrain.info
     this.west = west
     this.north = north
-    const land = landMaterial(cover, w, h, sites, terrain)
+    const land = landMaterial(cover, w, h, sites, terrain, tracks)
     const tileCount = data[1]
     if (data[0] !== 1 || tileCount !== keys.length + 1) throw Error('Invalid skyline data')
     let start = tileCount + 2

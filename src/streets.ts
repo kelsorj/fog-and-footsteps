@@ -41,21 +41,6 @@ export function shadow(b: Batch, x: number, z: number, w: number, d: number, dy 
   b.quad('shadow', white, corners[0], corners[1], corners[2], corners[3])
 }
 
-function tracks(b: Batch, vertical: boolean, from: number, to: number) {
-  for (const s of [-1, 1]) {
-    const mid = s * 1.75
-    stripe(b, vertical, from, to, mid, 2.13, 0xf0eee7, 0.015, 'rails')
-    for (const v of [-0.535, 0, 0.535]) {
-      stripe(b, vertical, from, to, mid + v, v === 0 ? 0.13 : 0.19, 0x242221, 0.029)
-      const offset = mid + v + (v < 0 ? -0.035 : 0.035)
-      stripe(b, vertical, from, to, offset, 0.07, 0xbdbbb2, 0.041)
-    }
-    for (let i = from; i < to; i += 3.3) {
-      stripe(b, vertical, i, i + 0.026, mid, 2.13, 0x474641, 0.025)
-    }
-  }
-}
-
 function lamp(b: Batch, x: number, z: number, y: number, side: number) {
   b.post(iron, x, y, z, 7.3, 0.132, 'metal')
   b.solid('cone', iron, x, y + 0.6, z, 0.39, 1.2, 0.39)
@@ -191,8 +176,6 @@ export function streets(b: Batch, world: Walker) {
       }
     }
   }
-  tracks(b, false, -400, 80)
-  tracks(b, true, -160, 160)
   for (const s of [-1, 1]) {
     for (const x of [-368, -332, -271, -241, -203, -166, -125, -94, -62, -32, 20, 56]) {
       const z = s * (x > 0 && s < 0 ? 9.55 : 10.1)

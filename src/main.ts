@@ -1469,7 +1469,7 @@ async function boot() {
   vehicles(street, walker, city, cars)
   park(street, walker)
   street.build(core)
-  const traffic = new Traffic(transit, city, walker, finish)
+  const traffic = new Traffic(transit, city, walker, finish, world.railways)
   walker.spawn()
   const subway = new Subway(world.terrain, finish, (h, p) => {
     heading = h

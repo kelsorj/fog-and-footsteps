@@ -67,12 +67,14 @@ export function details(s: Sample, now: number) {
   const speed = s.source === 'Position' ? s.reportedSpeed : s.speed
   const mph =
     speed === undefined ? '' : Math.round(speed * 2.237) + ' mph' + (s.source === 'Position' ? '' : ' est.')
+  // The modified weekday calendar prefixes the same train numbers with M.
+  const number = (s.kind === 'caltrain' && /^caltrain-M?(\d+)$/.exec(s.id)?.[1]) || s.vehicleId
   return {
     badge: s.route,
     title: service(s),
     subtitle: s.destination ? 'To ' + s.destination : '',
     stats: s.next ? 'Next · ' + s.next : '',
-    source: [source + age, s.vehicleId && '#' + s.vehicleId, mph].filter(Boolean).join(' · '),
+    source: [source + age, number && '#' + number, mph].filter(Boolean).join(' · '),
   }
 }
 
@@ -84,7 +86,9 @@ export class VehicleTip {
   private subtitle = document.createElement('div')
   private stats = document.createElement('div')
   private source = document.createElement('small')
-  constructor(private parent: HTMLElement) {
+  private readonly parent: HTMLElement
+  constructor(parent: HTMLElement) {
+    this.parent = parent
     const head = document.createElement('div')
     head.append(this.badge, this.title)
     this.card.className = 'vehicle-tip'

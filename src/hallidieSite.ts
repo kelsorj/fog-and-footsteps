@@ -107,13 +107,6 @@ export function paving(g: CanvasRenderingContext2D, x: number, z: number) {
   g.fillStyle = '#dbb94a'
   g.fillRect(-54, -28.1, 142, 0.2)
   for (const side of [-1, 1]) {
-    for (const delta of [-0.72, 0.72]) {
-      const v = -28 + side * 1.75 + delta
-      g.fillStyle = '#303036'
-      g.fillRect(-54, v - 0.16, 142, 0.32)
-      g.fillStyle = '#c1beb0'
-      g.fillRect(-54, v - 0.05, 142, 0.1)
-    }
     g.fillStyle = '#eee6d2'
     for (let u = -52; u < 87; u += 7) g.fillRect(u, -28 + side * 3.9, 3.5, 0.18)
     g.fillRect(-20, -28 + side * 9.5, 74, 0.26)
@@ -123,21 +116,6 @@ export function paving(g: CanvasRenderingContext2D, x: number, z: number) {
   // Cable car slots converge on a timber turntable at the foot of Powell.
   g.save()
   g.translate(0, 824.5)
-  for (const side of [-1, 1])
-    for (const d of [-0.54, 0, 0.54]) {
-      g.beginPath()
-      g.moveTo(side * 1.75 + d, -75)
-      g.lineTo(side * 1.75 + d, -17)
-      g.bezierCurveTo(side * 1.75 + d, -12, d, -10, d, -4)
-      g.strokeStyle = '#353637'
-      g.lineWidth = 0.26
-      g.stroke()
-      if (d) {
-        g.strokeStyle = '#bebbb2'
-        g.lineWidth = 0.1
-        g.stroke()
-      }
-    }
   g.beginPath()
   g.arc(0, 0, 5.25, 0, Math.PI * 2)
   g.lineWidth = 0.6
@@ -150,7 +128,5 @@ export function paving(g: CanvasRenderingContext2D, x: number, z: number) {
     g.fillStyle = j % 3 ? '#b39671' : '#937956'
     g.fillRect(-6, j * 0.32, 12, 0.29)
   }
-  g.fillStyle = '#292b2a'
-  for (const a of [-0.54, 0, 0.54]) g.fillRect(a - 0.1, -6, 0.2, 12)
   g.restore()
 }

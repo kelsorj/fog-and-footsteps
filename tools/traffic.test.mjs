@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs'
 import gtfs from 'gtfs-realtime-bindings'
 import { flights, positions, predictions, sources } from '../server/feeds.mjs'
 import { Network, advanceOnRoute, along, serviceDay, runs, project } from '../src/traffic/service.ts'
+import { details } from '../src/traffic/details.ts'
 
 const { FeedMessage } = gtfs.transit_realtime
 const when = Date.parse('2026-12-17T08:16:47-08:00') / 1000
@@ -60,7 +61,9 @@ test('all operators animate and BART predictions are joined by stop ID with canc
   const trip = archive.bart.trips.find((t) => t[0] === id)
   const stopId = archive.bart.patterns[trip[2]][3].at(-1)
   const update = predictions(
-    encode([{ id, tripUpdate: { trip: { tripId: id }, stopTimeUpdate: [{ stopId, arrival: { delay: 5 } }] } }]),
+    encode([
+      { id, tripUpdate: { trip: { tripId: id }, stopTimeUpdate: [{ stopId, arrival: { delay: 5 } }] } },
+    ]),
   )
   n.feeds.bart = update
   const observed = n.sample(when).find((o) => o.id === v.id)
@@ -173,7 +176,7 @@ test('regional feed splits agencies once, ignores unassigned vehicles, expires a
       id: 'pilot',
       vehicle: {
         timestamp: when,
-        trip: { tripId: 'CT:113', routeId: 'CT:Local Weekday' },
+        trip: { tripId: 'CT:507', routeId: 'CT:Express' },
         position: { latitude: 37.776, longitude: -122.3946, bearing: 174, speed: 6 },
       },
     },
@@ -194,7 +197,7 @@ test('regional feed splits agencies once, ignores unassigned vehicles, expires a
   assert.equal(calls, 1)
   assert.deepEqual(
     n.feeds.caltrain.vehicles.map((v) => v.trip),
-    ['113'],
+    ['507'],
   )
   assert.deepEqual(
     n.feeds.muni.vehicles.map((v) => v.route),
@@ -219,4 +222,71 @@ test('position estimates progress after 35s, honor dwell and stop at the termina
   assert.deepEqual(predict(65), { distance: 600, speed: 0, next: 2 })
   assert.equal(predict(80).distance, 700)
   assert.deepEqual(predict(150), { distance: 1200, speed: 0, next: 2 })
+})
+
+test('511 equipment at 4th and King cannot start future Caltrain trips at 04:58 PST', () => {
+  const n = new Network(archive, atlas)
+  const morning = Date.parse('2026-12-18T04:58:10-08:00') / 1000
+  const trains = (now) => n.sample(now).filter((v) => v.kind === 'caltrain')
+  const report = (trip, at) => ({ id: trip, trip, lat: 37.7757, lon: -122.3955, at })
+  const fix = { ...report('102', morning - 64), lat: 37.769, lon: -122.396 }
+  n.feeds.caltrain = {
+    status: 'ok',
+    timestamp: morning - 56,
+    vehicles: [
+      fix,
+      ...['104', '106', '502', '404', 'M102', 'unknown', '102'].map((id) => report(id, morning - 75)),
+    ],
+  }
+  const current = trains(morning)
+  assert.deepEqual(
+    current.map((v) => v.id),
+    ['caltrain-102'],
+  )
+  assert.equal(current[0].source, 'Position')
+  assert.equal(current[0].at, fix.at)
+  assert.match(details(current[0], morning).source, /#102/)
+  assert.match(current[0].next, /22nd Street/)
+  assert.equal(n.sample(morning, true).find((v) => v.kind === 'caltrain').source, 'Schedule')
+
+  const departure = serviceDay(morning).epoch + 5 * 3600 + 30 * 60
+  n.feeds.caltrain = { status: 'ok', timestamp: departure - 65, vehicles: [report('104', departure - 70)] }
+  assert.deepEqual(trains(departure - 1), [])
+  const [start] = trains(departure)
+  assert.equal(start.id, 'caltrain-104')
+  assert.equal(start.source, 'Schedule')
+  assert.match(details(start, departure).source, /#104/)
+  assert.equal(start.distance, 0)
+  n.feeds.caltrain.vehicles = [{ ...report('104', departure), speed: 0 }]
+  assert.equal(trains(departure + 60)[0].source, 'Position')
+  assert.equal(trains(departure + 60)[0].speed, 0)
+  assert.equal(trains(departure + 60)[0].distance, trains(departure)[0].distance)
+})
+
+test('Caltrain matches the service calendar, local trip window and report age', () => {
+  const n = new Network(archive, atlas)
+  function sample(time, age = 0) {
+    const now = Date.parse('2026-12-' + time + '-08:00') / 1000
+    n.feeds.caltrain = {
+      status: 'ok',
+      timestamp: now,
+      vehicles: ['102', 'M102', '404'].map((trip) => ({
+        id: 'equipment',
+        trip,
+        lat: 37.7757,
+        lon: -122.3955,
+        at: now - age,
+      })),
+    }
+    return n.sample(now).filter((v) => v.kind === 'caltrain')
+  }
+  assert.deepEqual(sample('19T04:58:10'), []) // Saturday
+  const [modified] = sample('24T04:58:10')
+  assert.equal(modified.id, 'caltrain-M102')
+  assert.equal(modified.source, 'Position')
+  assert.match(details(modified, modified.at).source, /#102/)
+  assert.equal(sample('18T04:58:10', 170)[0].source, 'Schedule')
+  assert.deepEqual(sample('18T05:10:01'), [])
+  assert.ok(!sample('18T06:47:59').some((v) => v.id === 'caltrain-404'))
+  assert.ok(sample('18T06:48:00').some((v) => v.id === 'caltrain-404' && v.source === 'Position'))
 })

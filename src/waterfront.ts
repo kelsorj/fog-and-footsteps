@@ -25,16 +25,19 @@ const inBounds = (x: number, z: number) =>
   (x > 1180 && x < 1690 && z > -330 && z < 60) || (x > 440 && x < 1770 && z > 1580 && z < 3360)
 // Local frame of each bascule span. Keep the ground under the deck wet.
 const crossings = [
-  { x: 1380, z: 1941, angle: Math.atan2(82, 35), width: 23.2 },
-  { x: 1167, z: 2097, angle: Math.atan2(47, 33), width: 16.6 },
+  { x: 1380, z: 1941, angle: Math.atan2(82, 35), width: 23.2, length: 76 },
+  { x: 1167, z: 2097, angle: Math.atan2(47, 33), width: 16.6, length: 76 },
+  // Islais Creek. The T runs on Third Street, west of the freight bridge.
+  { x: 1122, z: 5197, angle: Math.atan2(67, -5.6), width: 29, length: 86 },
+  { x: 1218, z: 5198, angle: Math.atan2(159, -13.2), width: 11, length: 172 },
 ].map((c) => ({ ...c, dx: Math.cos(c.angle), dz: Math.sin(c.angle) }))
 const roadLevel = 4.12
 export function creekDeck(x: number, z: number) {
-  if (x < 1120 || x > 1430 || z < 1890 || z > 2150) return
+  if (x < 1090 || x > 1430 || z < 1890 || z > 5300 || (z > 2150 && z < 5100)) return
   for (const c of crossings) {
     const a = x - c.x,
       d = z - c.z
-    if (Math.abs(a * c.dx + d * c.dz) <= 38 && Math.abs(a * c.dz - d * c.dx) < c.width / 2) return roadLevel
+    if (Math.abs(a * c.dx + d * c.dz) <= c.length / 2 && Math.abs(a * c.dz - d * c.dx) < c.width / 2) return roadLevel
   }
 }
 function grade(t: Elevation, { field, creek }: WaterfrontData) {
@@ -84,17 +87,16 @@ function bridgeDecks(b: Batch, walker: Walker) {
   for (const [i, c] of crossings.entries()) {
     const w = new Wall(b, c.x, c.z, c.x + c.dx, c.z + c.dz)
     const half = c.width / 2
-    w.ledge(0x606965, 0, roadLevel - 0.59, 76, 1.1, c.width)
-    w.ledge(0x444449, 0, roadLevel - 0.05, 76, 0.1, c.width - 5)
-    walker.box(c.x, roadLevel - 0.6, c.z, 76, 1.2, c.width, w.yaw)
+    w.ledge(0x606965, 0, roadLevel - 0.59, c.length, 1.1, c.width)
+    w.ledge(0x444449, 0, roadLevel - 0.05, c.length, 0.1, c.width - 5)
+    walker.box(c.x, roadLevel - 0.6, c.z, c.length, 1.2, c.width, w.yaw)
     for (const side of [-1, 1]) {
       const d = side * (half - 0.12)
-      w.ledge(0xc0b7a7, 0, roadLevel - 0.03, 76, 0.12, 2.51, side * (half - 1.25))
-      w.ledge(0x506962, 0, 5.18, 76, 0.18, 0.24, d)
-      walker.box(...w.pt(0, 4.65, d), 76, 1.2, 0.22, w.yaw)
-      for (let u = -37; u <= 37; u += 3) w.ledge(0x506962, u, 4.68, 0.16, 1.12, 0.17, d)
-      if (i === 1) w.ledge(0xe2b156, 0, 4.14, 76, 0.04, 0.11, side * 0.14)
-      else for (const offset of [1.2, 2.65]) w.ledge(0x99978d, 0, 4.14, 76, 0.04, 0.15, side * offset)
+      w.ledge(0xc0b7a7, 0, roadLevel - 0.03, c.length, 0.12, 2.51, side * (half - 1.25))
+      w.ledge(0x506962, 0, 5.18, c.length, 0.18, 0.24, d)
+      walker.box(...w.pt(0, 4.65, d), c.length, 1.2, 0.22, w.yaw)
+      for (let u = 1 - c.length / 2; u <= c.length / 2; u += 3) w.ledge(0x506962, u, 4.68, 0.16, 1.12, 0.17, d)
+      if (i === 1) w.ledge(0xe2b156, 0, 4.14, c.length, 0.04, 0.11, side * 0.14)
     }
   }
 }

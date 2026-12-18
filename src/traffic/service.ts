@@ -112,6 +112,40 @@ export function along(path: Path, d: number) {
   const len = Math.hypot(u - x, v - z) || 1
   return { x: x + (u - x) * f, z: z + (v - z) * f, dx: (u - x) / len, dz: (v - z) / len }
 }
+// Orient the coach over its wheelbase. The short lateral jog to a station
+// coordinate (notably at Bayshore) is not a change of running direction.
+export function carAlong(
+  path: Path,
+  distance: number,
+  size: number,
+  index: number,
+  count: number,
+  terminal: boolean,
+) {
+  const spacing = size + 0.28
+  let lead = distance
+  if (terminal) {
+    // Caltrain's San Francisco stop is at the buffer end of the platform.
+    // Fit the entire consist inside the stub and ease back to the reported
+    // distance by the end of the station approach.
+    const rear = (count - 1) * spacing + size / 2
+    lead += rear * Math.max(0, 1 - distance / (3 * rear))
+    lead = Math.min(lead, path.at(-1)![2] - size / 2)
+  }
+  const d = lead - index * spacing
+  const mid = along(path, d)
+  const start = along(path, d - size * 0.45),
+    end = along(path, Math.max(0, d) + size * 0.45)
+  const span = Math.hypot(end.x - start.x, end.z - start.z)
+  if (span > 0.01) {
+    mid.dx = (end.x - start.x) / span
+    mid.dz = (end.z - start.z) / span
+  }
+  mid.x += Math.min(0, d) * mid.dx
+  mid.z += Math.min(0, d) * mid.dz
+  return mid
+}
+
 function onShape(path: Path, x: number, z: number) {
   let best = Infinity,
     d = 0
@@ -262,7 +296,13 @@ export class Network {
       }
     }
   }
-  private observe(a: Agency, v: Fix, now: number, vehicles: Map<string, Sample>, muniIds: Map<string, string>) {
+  private observe(
+    a: Agency,
+    v: Fix,
+    now: number,
+    vehicles: Map<string, Sample>,
+    muniIds: Map<string, string>,
+  ) {
     if (now - v.at > 165 || v.at > now + 30) return
     const s = this.tables[a]
     let id = a + '-' + v.trip
@@ -276,10 +316,8 @@ export class Network {
     const trip = this.lookup.get(id)
     const pattern = trip && s.patterns[trip[2]]
     const routeId = pattern?.[1] ?? v.route
-    if (!routeId && a !== 'caltrain') return
-    const route =
-      s.routes[routeId ?? ''] ??
-      (a === 'caltrain' ? (['caltrain', 'Caltrain', 'Peninsula'] as const) : undefined)
+    if (!routeId) return
+    const route = s.routes[routeId]
     if (!route) return
     const [kind, label] = route
     const [x, z] = project(v.lat, v.lon)
@@ -288,12 +326,7 @@ export class Network {
       // A regional identifier can differ from the local timetable ID.
       let best = 450
       for (const sample of vehicles.values()) {
-        if (
-          sample.kind !== kind ||
-          (a !== 'caltrain' && sample.route !== label) ||
-          sample.source !== 'Schedule'
-        )
-          continue
+        if (sample.kind !== kind || sample.route !== label || sample.source !== 'Schedule') continue
         const d = Math.hypot(sample.x - x, sample.z - z)
         if (d < best) {
           match = sample
@@ -313,8 +346,10 @@ export class Network {
       const path = s.shapes[pattern[0]],
         offset = onShape(path, x, z)
       if (offset.best < 100 ** 2) {
-        // A stationary vehicle staged at the first stop is not yet underway.
-        const staged = offset.d <= pattern[4][0] + 25 && (v.speed ?? 0) === 0 && !match
+        // Do not turn an explicit stop into motion as the report ages.
+        const staged =
+          (a === 'caltrain' && v.speed === 0) ||
+          (offset.d <= pattern[4][0] + 25 && (v.speed ?? 0) === 0 && !match)
         const estimate = advanceOnRoute(
           pattern[4],
           s.times[trip[4]],
@@ -352,19 +387,35 @@ export class Network {
     const bart = fresh(data.bart, now, 150)
     const vehicles = new Map<string, Sample>()
     const muniIds = new Map<string, string>()
+    const departures = new Map<string, number>()
     for (const { agency, trip, epoch } of this.active) {
       const elapsed = now - epoch - trip[3]
       const times = this.tables[agency].times[trip[4]]
-      if ((elapsed < 0 || elapsed > times[times.length - 1]) && !(agency === 'bart' && bart?.trips?.[trip[0]]))
+      if (
+        (elapsed < 0 || elapsed > times[times.length - 1]) &&
+        !(agency === 'bart' && bart?.trips?.[trip[0]])
+      )
         continue
       const v = scheduled(agency, this.tables[agency], trip, epoch, now, agency === 'bart' ? bart : undefined)
       if (v) {
         vehicles.set(v.id, v)
         if (agency === 'muni') muniIds.set(trip[0].replace(/_M\d+$/, ''), v.id)
+        if (agency === 'caltrain') departures.set(trip[0], epoch + trip[3] + times[1])
       }
     }
-    for (const a of ['muni', 'caltrain'] as const)
-      for (const v of fresh(data[a], now, 165)?.vehicles ?? []) this.observe(a, v, now, vehicles, muniIds)
+    for (const v of fresh(data.muni, now, 165)?.vehicles ?? [])
+      this.observe('muni', v, now, vehicles, muniIds)
+    // 511 assigns train numbers to equipment in the terminal well before
+    // departure. A fix may refine an active trip, never start a new one.
+    // Also reject pre-departure fixes still cached when a trip starts.
+    for (const v of fresh(data.caltrain, now, 165)?.vehicles ?? []) {
+      if (!v.trip) continue
+      const departure = departures.get(v.trip)
+      if (departure === undefined || now < departure || v.at < departure) continue
+      const previous = vehicles.get('caltrain-' + v.trip)
+      if (previous?.at !== undefined && previous.at >= v.at) continue
+      this.observe('caltrain', v, now, vehicles, muniIds)
+    }
     for (const v of fresh(data.air, now, 75)?.aircraft ?? []) {
       const age = now - v.at
       if (age > 75 || age < -15) continue
