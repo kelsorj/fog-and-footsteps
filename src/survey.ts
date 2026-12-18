@@ -1,5 +1,8 @@
 import { differences, inspected, needsAngle, obstructed, revisited, showComparison } from './visualAudit'
-import { alignmentWarning, frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
+import {
+  aerialHeight, aerialWidth, alignmentWarning, frameWidth, frameHeight, focal, gridCos, gridSin, horizon,
+  roofCamera, type SurveyCamera, type SurveyRender,
+} from './surveyCamera'
 import { projectPhoto, type CameraPose } from './projection'
 import { sites } from './buildingReview'
 import { readWallState, loadWalls, wallUrl, type Face, type WallState } from './wallPhotos'
@@ -95,6 +98,7 @@ function figure(content: HTMLElement, caption: string | HTMLElement) {
   c.append(caption)
   f.append(content, c)
   get('images').append(f)
+  return f
 }
 // Leave any rays outside a flat camera’s field of view transparent.
 function towardBuilding(img: HTMLImageElement, pose: CameraPose, yaw: number) {
@@ -156,12 +160,12 @@ async function renderer() {
   game = undefined
   throw Error('Unable to initialize game')
 }
-function splitView(reference: HTMLCanvasElement, model: HTMLImageElement) {
+function splitView(reference: HTMLCanvasElement, model: HTMLImageElement, label: string) {
   const pair = document.createElement('div')
   const control = document.createElement('label')
   const slider = document.createElement('input')
   slider.type = 'range'
-  slider.setAttribute('aria-label', 'Street photo share')
+  slider.setAttribute('aria-label', label)
   const updateSplit = () => {
     pair.style.setProperty('--split', slider.value + '%')
     slider.setAttribute(
@@ -188,25 +192,27 @@ function splitView(reference: HTMLCanvasElement, model: HTMLImageElement) {
 function compare(
   section: HTMLElement,
   id: string,
-  photo: CameraPose,
-  yaw: number,
+  camera: SurveyCamera,
   reference: HTMLCanvasElement,
 ) {
-  const load = button('Compare 3D from here', false, async () => {
+  const roof = 'roofWidth' in camera
+  const load = button(roof ? 'Compare roof in 3D' : 'Compare 3D from here', false, async () => {
     load.disabled = true
     load.textContent = 'Rendering this view…'
     try {
       const render = await renderer()
       if (!load.isConnected) return
       const img = new Image()
-      const { image, centerBuilding } = await render({ x: photo.x, z: photo.z, yaw })
+      const { image, centerBuilding } = await render(camera)
       img.src = image
-      img.alt = 'Current 3D model from the same camera coordinates'
+      img.alt = roof ? 'Current 3D roof from above' : 'Current 3D model from the same camera coordinates'
       await img.decode()
       if (!load.isConnected) return
       const caption = document.createElement('figcaption')
-      caption.textContent = 'Current model · approximate lens and mounting height'
-      const warning = alignmentWarning(id, centerBuilding)
+      caption.textContent = roof
+        ? 'Current model · north up · ' + camera.roofWidth + ' m across'
+        : 'Current model · approximate lens and mounting height'
+      const warning = !roof && alignmentWarning(id, centerBuilding)
       if (warning) {
         const hint = document.createElement('strong')
         hint.className = 'alignment-warning'
@@ -214,7 +220,8 @@ function compare(
         caption.prepend(hint)
       }
       load.replaceWith(img, caption)
-      splitView(reference, img)
+      if (roof) section.classList.add('roof-pair')
+      splitView(reference, img, roof ? 'Aerial photo share' : 'Street photo share')
     } catch (error) {
       if (String(error).includes('Choose a spot on land')) {
         load.replaceWith(
@@ -226,6 +233,7 @@ function compare(
       load.disabled = false
     }
   })
+  if (roof) load.className = 'outline-toggle'
   section.append(load)
 }
 
@@ -300,7 +308,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
       }
       if (outside)
         by.append(' This footprint is outside the base terrain. Check map coverage before comparing in 3D.')
-      else if (projected) compare(result, id, photo, yaw, projected)
+      else if (projected) compare(result, id, { x: photo.x, z: photo.z, yaw }, projected)
     } catch {
       load.textContent = 'Photo unavailable · retry'
     } finally {
@@ -493,8 +501,8 @@ async function run() {
     ctx = map.getContext('2d')!
   // World axes are rotated relative to true east and north.
   const project = (x: number, z: number) => [
-    465 + (x * 0.98656 + z * 0.16339) * 0.042,
-    210 + (z * 0.98656 - x * 0.16339) * 0.042,
+    465 + (x * gridCos + z * gridSin) * 0.042,
+    210 + (z * gridCos - x * gridSin) * 0.042,
   ]
   function drawMap() {
     ctx.clearRect(0, 0, map.width, map.height)
@@ -850,8 +858,8 @@ async function run() {
     }
     if (request !== token) return
     const tile = document.createElement('canvas')
-    tile.width = 600
-    tile.height = 420
+    tile.width = aerialWidth
+    tile.height = aerialHeight
     const c = tile.getContext('2d')!
     // A footprint's representative point need not be its bounding-box center.
     // Fit the furthest vertex on each axis. The tile has a 140 m margin.
@@ -860,7 +868,7 @@ async function run() {
     const height = width * 0.7
     const scale = tile.width / width
     function draw(show: boolean) {
-      c.drawImage(img, e - x + 140 - width / 2, y + 3140 - n - height / 2, width, height, 0, 0, 600, 420)
+      c.drawImage(img, e - x + 140 - width / 2, y + 3140 - n - height / 2, width, height, 0, 0, tile.width, tile.height)
       if (!show) return
       c.beginPath()
       if (outline?.length) {
@@ -890,7 +898,8 @@ async function run() {
       caption.append(toggle)
       if (extent > width / 2) caption.append(' Only part of the footprint fits in this view.')
     }
-    figure(tile, caption)
+    const section = figure(tile, caption)
+    if (extent) compare(section, '', roofCamera(e, n, width), tile)
   }
   function options() {
     for (const d of [...districts].sort()) area.add(new Option(d, String(districts.indexOf(d))))

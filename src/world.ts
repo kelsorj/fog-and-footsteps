@@ -1151,6 +1151,18 @@ export class CityWorld {
     }
     return top
   }
+  // A roof camera can be inside the footprint or over a pier. Load the
+  // detailed tiles at that point without trying to land a pedestrian.
+  async loadOverhead(x: number, z: number) {
+    if (!this.known.has(keyAt(x, z))) throw Error('Choose a spot on land')
+    this.plan(x, z)
+    const nearby = [...this.wanted].filter(([key, near]) => near && !this.loaded.get(key)?.near)
+    const rows = await Promise.all(nearby.map(([key]) => this.fetch(key)))
+    for (const [i, [key]] of nearby.entries()) {
+      if (this.wanted.get(key) && !this.loaded.get(key)?.near) this.install(key, rows[i], true)
+    }
+    this.queue = this.queue.filter((key) => this.loaded.get(key)?.near !== this.wanted.get(key))
+  }
   async arrive(x: number, z: number, exact = false, facing?: string) {
     const request = ++this.generation
     if (

@@ -4,8 +4,20 @@ export const frameWidth = 640
 export const frameHeight = 400
 export const focal = 340
 export const horizon = 240
-export type SurveyCamera = { x: number; z: number; yaw: number }
+export type SurveyCamera = { x: number; z: number } & ({ yaw: number } | { roofWidth: number })
 export type SurveyRender = (camera: SurveyCamera) => Promise<{ image: string; centerBuilding?: string }>
+
+// Inverse of tools/geo.py utm(). The aerial tile is in EPSG:26910, while
+// game +x follows California Street from Powell and +z points toward Pine.
+export const gridCos = 0.9865620003304955
+export const gridSin = 0.16338732969202807
+export const aerialWidth = 600
+export const aerialHeight = 420
+export function roofCamera(east: number, north: number, width: number) {
+  const e = east - 552019.5488426968
+  const n = north - 4182906.4753574203
+  return { x: e * gridCos + n * gridSin, z: e * gridSin - n * gridCos, roofWidth: width }
+}
 
 // The lens shift puts the middle of the picture above eye level. If it
 // clears a low roof, require two lower rays to agree on the same building.

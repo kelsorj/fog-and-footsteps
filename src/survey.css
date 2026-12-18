@@ -207,11 +207,13 @@ i:nth-child(3) {
   margin: 0;
   background: #0a151e;
 }
-#images canvas {
+#images canvas,
+#images .roof-pair img {
   cursor: default;
   height: auto;
 }
-#images figure:only-child:has(canvas) {
+#images figure:only-child:has(canvas),
+#images figure.roof-pair {
   width: 100%;
 }
 .outline-toggle {
@@ -315,20 +317,20 @@ footer {
 #reference button[aria-pressed='true']::before {
   content: '✓ ' / '';
 }
-#reference button + div {
+:is(#reference, #images) button + div {
   margin: 8px 0;
 }
-#reference .split-view {
+:is(#reference, #images) .split-view {
   position: relative;
   overflow: hidden;
   border-radius: 8px;
 }
-#reference .split-view img {
+:is(#reference, #images) .split-view img {
   position: absolute;
   inset: 0;
   clip-path: inset(0 0 0 var(--split));
 }
-#reference .split-view::after {
+:is(#reference, #images) .split-view::after {
   content: '';
   position: absolute;
   inset: 0 auto 0 var(--split);
@@ -337,7 +339,7 @@ footer {
   box-shadow: 0 0 4px #000;
   pointer-events: none;
 }
-#reference input[type='range'] {
+:is(#reference, #images) input[type='range'] {
   display: block;
   margin: 0;
   padding: 6px 0;

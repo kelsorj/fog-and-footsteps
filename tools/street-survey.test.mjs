@@ -4,10 +4,23 @@ import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { lookup, roofTone, storyRows } from '../src/roofTones.ts'
 import { parcelFront } from '../src/parcelFront.ts'
-import { alignmentWarning, frameHeight, horizon, surveyBuilding } from '../src/surveyCamera.ts'
+import { alignmentWarning, frameHeight, gridCos, gridSin, horizon, roofCamera, surveyBuilding } from '../src/surveyCamera.ts'
 
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
+
+test('Aerial and game crops share their center, north and scale on 44th Avenue', () => {
+  // tools/geo.py utm(-9025, 4511)
+  const east = 543852.8670339548
+  const north = 4176981.5235234587
+  const center = roofCamera(east, north, 42)
+  assert.equal(center.roofWidth, 42)
+  assert.ok(Math.hypot(center.x + 9025, center.z - 4511) < 1e-6)
+  const up = roofCamera(east, north + 1, 42)
+  const right = roofCamera(east + 1, north, 42)
+  assert.ok(Math.hypot(up.x - center.x - gridSin, up.z - center.z + gridCos) < 1e-6)
+  assert.ok(Math.hypot(right.x - center.x - gridCos, right.z - center.z - gridSin) < 1e-6)
+})
 
 test('Warn when the selected building differs from the model at the center of the frame', () => {
   assert.match(alignmentWarning('0023345', '0026195'), /0026195.*0023345/)

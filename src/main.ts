@@ -1,4 +1,7 @@
-import { frameWidth, frameHeight, focal, horizon, surveyBuilding, type SurveyRender } from './surveyCamera'
+import {
+  aerialHeight, aerialWidth, frameWidth, frameHeight, focal, gridCos, gridSin, horizon,
+  surveyBuilding, type SurveyRender,
+} from './surveyCamera'
 import { sites as auditSites } from './buildingReview'
 import { oceanAudit, pickBuilding } from './oceanAudit'
 import { bridge } from './goldenGate'
@@ -1512,15 +1515,19 @@ async function boot() {
   street.build(core)
   if (window.parent !== window && location.search === '?survey-frame') {
     renderer.setPixelRatio(1)
-    renderer.setSize(frameWidth, frameHeight, false)
     const view = camera.clone()
     view.aspect = frameWidth / frameHeight
     view.fov = T.MathUtils.radToDeg(2 * Math.atan(frameHeight / (2 * focal)))
     view.setViewOffset(frameWidth, frameHeight, 0, frameHeight / 2 - horizon, frameWidth, frameHeight)
     let generation = 0
-    const surveySnapshot: SurveyRender = async ({ x, z, yaw }) => {
+    const surveySnapshot: SurveyRender = async (shot) => {
+      const { x, z } = shot
       const request = ++generation
-      if (!Number.isFinite(x + z + yaw) || (await world.arrive(x, z, true)) === undefined)
+      if (!Number.isFinite(x + z)) throw Error('Camera unavailable')
+      if ('roofWidth' in shot) {
+        if (!(shot.roofWidth > 0 && shot.roofWidth <= 276)) throw Error('Invalid aerial width')
+        await world.loadOverhead(x, z)
+      } else if (!Number.isFinite(shot.yaw) || (await world.arrive(x, z, true)) === undefined)
         throw Error('Camera unavailable')
       // Let the normal streaming queue fetch surrounding streets and textures.
       for (let i = 0; i < 40; i++) {
@@ -1528,12 +1535,26 @@ async function boot() {
         world.tick(x, z, sun, 0)
         await new Promise((done) => setTimeout(done, 25))
       }
-      const y = walker.at(x, z) + 2.45
-      view.position.set(x, y, z)
-      view.lookAt(x + Math.cos(yaw), y, z + Math.sin(yaw))
+      if (request !== generation) throw Error('Changed viewpoint')
+      const y = 'roofWidth' in shot ? world.terrain.at(x, z) : walker.at(x, z) + 2.45
       sun.target.position.set(x, y, z)
       sun.position.set(x - 114, y + 138, z + 68)
       sun.shadow.needsUpdate = true
+      if ('roofWidth' in shot) {
+        // Parallel rays preserve ground scale even for tall towers.
+        const w = shot.roofWidth / 2
+        const h = w * aerialHeight / aerialWidth
+        const top = new T.OrthographicCamera(-w, w, h, -h, 1, 900)
+        top.up.set(gridSin, 0, -gridCos)
+        top.position.set(x, y + 450, z)
+        top.lookAt(x, y, z)
+        renderer.setSize(aerialWidth, aerialHeight, false)
+        renderer.render(city, top)
+        return { image: canvas.toDataURL('image/png') }
+      }
+      renderer.setSize(frameWidth, frameHeight, false)
+      view.position.set(x, y, z)
+      view.lookAt(x + Math.cos(shot.yaw), y, z + Math.sin(shot.yaw))
       renderer.render(city, view)
       // Use the same footprint test as shift-click, after rendering has
       // updated the camera matrices. This cannot establish photo alignment.
