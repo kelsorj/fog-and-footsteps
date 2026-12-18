@@ -18,6 +18,7 @@ const leadNames: Record<number, string> = {
   64: 'KartaView · check date and direction',
   128: 'Mapillary sightline from beyond the land boundary',
   256: 'Possible partial wall · check the visible section',
+  512: 'Narrow or distant wall panel · check details and scale',
 }
 type Building = [
   id: string,
@@ -45,6 +46,17 @@ type Index = {
   segments: Segment[]
   districts: string[]
   summary: { km: number; cameraKm: number; footprints: number; leads: Record<string, number> }
+}
+type SideIndex = {
+  summary: { sides: number; withLead: number; everySample: number }
+  sides: Record<string, [string, string]>
+}
+const sideNames = ['N/W', 'S/E']
+const kinds: Record<string, string> = {
+  P: 'Panorama lead',
+  D: 'Directional lead',
+  X: 'Check building overlap or centerline geometry',
+  '-': 'No usable street angle found',
 }
 type Entry = { status: string; note: string; time: string }
 const get = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T
@@ -114,7 +126,7 @@ function towardBuilding(img: HTMLImageElement, pose: CameraPose, yaw: number) {
     }
   if (covered < buffer.length * 0.28 || !buffer[Math.round(horizon) * view.width + view.width / 2]) return
   out.putImageData(raw, 0, 0)
-  view.setAttribute('aria-label', 'Approximate view toward the building from a nearby panorama')
+  view.setAttribute('aria-label', 'Approximate view toward the selected location')
   return view
 }
 
@@ -240,10 +252,23 @@ function otherViews() {
 
 async function run() {
   type Checks = { reasons: Record<string, string>; flags: Record<string, number> }
-  const [{ segments, districts, summary }, { reasons, flags }] = await Promise.all([
-    loadIndex<Index>('streets'),
-    loadIndex<Checks>('review'),
-  ])
+  type Elevations = Record<string, [number, number | null, number | null, number | null]>
+  const [{ segments, districts, summary }, { reasons, flags }, { sides, summary: sideStats }, heights] =
+    await Promise.all([
+      loadIndex<Index>('streets'),
+      loadIndex<Checks>('review'),
+      loadIndex<SideIndex>('sides'),
+      loadIndex<Elevations>('lidar'),
+    ])
+  text(
+    'side-count',
+    num(sideStats.withLead) +
+      ' of ' +
+      num(sideStats.sides) +
+      ' street sides have at least one camera lead. ' +
+      num(sideStats.everySample) +
+      ' have one at every sample.',
+  )
   const rules = Object.entries(reasons)
   const photos = new Map<string, [string, Face][]>()
   let held = new Set<string>(),
@@ -323,6 +348,8 @@ async function run() {
         return photos.has(b[0])
       case 'upper':
         return !!(b[5] & 32)
+      case 'panel':
+        return !!(b[5] & 512)
       case 'partial':
         return !!(b[5] & 256)
       case 'edge':
@@ -358,9 +385,17 @@ async function run() {
       const isMatch = relevant.has(s)
       for (const b of s[10]) {
         const [x, y] = project(b[2], b[3])
-        ctx.globalAlpha = isMatch && matches(s, b) ? 0.95 : 0.12
+        ctx.globalAlpha = isMatch && !sideFilter() && matches(s, b) ? 0.95 : 0.12
         ctx.fillStyle = colors[eligible(b)]
         ctx.fillRect(x, y, 1.75, 1.75)
+      }
+    }
+    if (sideFilter()) {
+      ctx.globalAlpha = 0.95
+      for (const s of filtered) {
+        const [x, y] = project(s[4], s[5])
+        ctx.fillStyle = /[-X]/.test(sides[s[0]].join('')) ? colors[0] : colors[1]
+        ctx.fillRect(x - 1.4, y - 1.4, 2.8, 2.8)
       }
     }
     ctx.globalAlpha = 1
@@ -396,6 +431,11 @@ async function run() {
     get('segments').scrollTop = 0
     drawMap()
   }
+  const samplePositions = new Map<string, number>()
+  const sideFilter = () => ['sides', 'side-gap', 'conflict'].includes(filter.value)
+  const matchPoint = (code: string) =>
+    filter.value === 'conflict' ? code === 'X' : filter.value === 'side-gap' ? /[-X]/.test(code) : true
+  const sideQueue = (s: Segment) => sideNames.filter((_, i) => Array.from(sides[s[0]][i]).some(matchPoint))
   function refine(preferred?: Segment, id?: string) {
     const q = search.value.toUpperCase().trim()
     filtered = segments.filter(
@@ -403,13 +443,20 @@ async function run() {
         (!q || s[1].includes(q) || s[0] === q || s === profiles.get(q)) &&
         (!area.value || s[2] === Number(area.value)) &&
         (!filter.value ||
-          (filter.value === 'none'
-            ? !s[10].length
-            : s[10].some((b) => matches(s, b)) ||
-              (filter.value === 'issue' && ['N/W', 'S/E'].some((side) => flagged(s[0] + '/' + side))))),
+          (sideFilter()
+            ? sideQueue(s).length > 0
+            : filter.value === 'none'
+              ? !s[10].length
+              : s[10].some((b) => matches(s, b)) ||
+                (filter.value === 'issue' && ['N/W', 'S/E'].some((side) => flagged(s[0] + '/' + side))))),
     )
     const total = filtered.reduce((sum, s) => sum + s[10].reduce((n, b) => n + Number(!!matches(s, b)), 0), 0)
-    text('result-total', num(total) + ' matching footprints')
+    text(
+      'result-total',
+      sideFilter()
+        ? num(filtered.reduce((sum, s) => sum + sideQueue(s).length, 0)) + ' matching street sides'
+        : num(total) + ' matching footprints',
+    )
     get('details').hidden = !filtered.length
     if (filtered.length) choose(preferred && filtered.includes(preferred) ? preferred : filtered[0], id || q)
     else {
@@ -422,6 +469,7 @@ async function run() {
   function choose(s: Segment, id = selections.get(s)) {
     current = s
     const [cnn, name, d, layer, x, z, length, n, near, pano, members] = s
+    if (sideFilter() && !sideNames.includes(id ?? '')) id = sideQueue(s)[0]
     active = members.find((b) => b[0] === id)
     if (!active && id !== 'N/W' && id !== 'S/E') active = orderedMembers(s)[0]
     const pickSouth = id === 'S/E' || (filter.value === 'issue' && id !== 'N/W' && flagged(cnn + '/S/E'))
@@ -455,12 +503,26 @@ async function run() {
     comparison.href = './#building-' + key
     const queue = orderedMembers(s)
     get<HTMLButtonElement>('advance').disabled =
-      filtered.at(-1) === current && (queue.length === 0 || queue.at(-1) === active)
+      filtered.at(-1) === current &&
+      (sideFilter()
+        ? !sideQueue(s).some((v) => sideNames.indexOf(v) > sideNames.indexOf(key))
+        : queue.length === 0 || queue.at(-1) === active)
     const faces = get('faces')
     faces.replaceChildren()
-    for (const side of ['N/W', 'S/E']) {
+    for (const [i, side] of sideNames.entries()) {
       const row = document.createElement('div')
-      const head = button(side + ' side', key === side, () => choose(s, side))
+      const code = sides[cnn][i]
+      const head = button(
+        side +
+          ' side · ' +
+          code.replace(/[-X]/g, '').length +
+          '/' +
+          code.length +
+          (notes[cnn + '/' + side]?.status ? ' •' : ''),
+        key === side,
+        () => choose(s, side),
+      )
+      head.title = 'Samples with camera leads / total samples'
       head.className = 'side'
       row.append(head)
       const sorted = members.filter((b) => side.includes(b[1])).sort((a, b) => b[2] - a[2] || a[3] - b[3])
@@ -484,20 +546,91 @@ async function run() {
       drafts.has(subject) ? 'Unsaved note' : saved ? 'Saved on this browser' : 'Notes stay in this browser.',
     )
     text('subject', active ? 'Building ' + key : sideTitle(key))
-    get('focus').hidden = !active
+    get('strip').hidden = !!active
+    get('height').hidden = !active
     get('reference').replaceChildren()
     get('links').replaceChildren()
     get('images').replaceChildren()
     token++
     if (active) void show(active, token)
+    else showSide(s, key)
     list()
   }
   function sideTitle(side: string) {
     return side + ' side · check crossings, paths and open spaces'
   }
+  function showSide(s: Segment, side: string) {
+    const index = sideNames.indexOf(side)
+    const codes = Array.from(sides[s[0]][index])
+    const strip = get('strip')
+    const samples = codes.map((code, i) => {
+      const item = button(String(i + 1), false, () => void sample(i))
+      item.dataset.kind = code
+      item.title = 'Sample ' + (i + 1) + ' · ' + kinds[code]
+      item.setAttribute('aria-label', item.title)
+      return item
+    })
+    strip.replaceChildren(...samples)
+    text('checks', '')
+    const missingOnly = filter.value === 'side-gap' || filter.value === 'conflict'
+    const first = codes.findIndex((c) => (missingOnly ? matchPoint(c) : /[PD]/.test(c)))
+    const previous = samplePositions.get(subject) ?? -1
+    void sample(
+      previous >= 0 && previous < codes.length && matchPoint(codes[previous]) ? previous : Math.max(0, first),
+    )
+    async function sample(i: number) {
+      samplePositions.set(subject, i)
+      history.replaceState(null, '', '#' + subject + '/' + (i + 1))
+      const request = ++token
+      samples.forEach((item, j) => item.setAttribute('aria-current', String(i === j)))
+      strip.scrollLeft = samples[i].offsetLeft - strip.offsetLeft - strip.clientWidth / 2
+      const code = codes[i]
+      text('title', side + ' side · sample ' + (i + 1) + ' of ' + codes.length)
+      text(
+        'source',
+        kinds[code] +
+          ' · ' +
+          Math.round(((i + 0.5) * s[6]) / codes.length) +
+          ' m along the mapped segment. Notes cover this whole side.',
+      )
+      get('links').replaceChildren()
+      get('images').replaceChildren()
+      get('reference').replaceChildren()
+      get<HTMLAnchorElement>('walk').href = './#walk-' + s[4] + '_' + s[5]
+      const ref = 'side/' + s[0] + '/' + index + '/' + i
+      const { target, center, lead, preview } = await data(ref).catch(() => ({}))
+      if (request !== token) return
+      if (!center) {
+        get('source').append(' Open the local survey with its side index for imagery.')
+        return
+      }
+      get<HTMLAnchorElement>('walk').href = './#walk-' + center.join('_')
+      if (/^[0-9]+$/.test(lead) && /[PD]/.test(code)) {
+        if (preview) previewLink(ref, false)
+        get('links').append(link('https://www.mapillary.com/app/?pKey=' + lead, 'Mapillary lead ↗'))
+      }
+      if (target) await aerial(target[0], target[1], 'approximate side target', request)
+    }
+  }
   async function show(b: Building, request: number) {
     const [id, , , , gap, code] = b
     const label = leadNames[code]
+    const [n, median, spread, delta] = heights[id]
+    const height = get('height')
+    height.replaceChildren(
+      link('https://www.fisheries.noaa.gov/inport/item/73386/full-list', '2023 USGS lidar ↗'),
+    )
+    if (!n || median === null || spread === null || delta === null) height.append(' · No interior returns.')
+    else {
+      height.append(' · ' + num(n) + ' points · median elevation ' + median.toFixed(1) + ' m.')
+      if (n < 8) height.append(' Too few points for a comparison.')
+      else if (spread > 1.8) height.append(' Mixed elevations. Check trees, slopes and roof levels.')
+      else if (Math.abs(delta) < 0.05) height.append(' Model roof is within 5 cm of the median.')
+      else
+        height.append(
+          ' Model roof is ' + Math.abs(delta).toFixed(1) + ' m ' + (delta > 0 ? 'higher.' : 'lower.'),
+        )
+    }
     text('title', ocean.get(id)?.name ?? 'Footprint ' + id)
     const checks = rules.filter(([bit]) => flags[id] & Number(bit)).map(([, reason]) => reason)
     text('checks', checks.length ? 'Review · ' + checks.join(' · ') : '')
@@ -579,7 +712,9 @@ async function run() {
       )
     }
     if (!roof) return
-    const [e, n, reason] = roof
+    await aerial(roof[0], roof[1], roof[2], request)
+  }
+  async function aerial(e: number, n: number, reason: string, request: number) {
     const x = Math.floor(e / 3000) * 3000,
       y = Math.floor(n / 3000) * 3000
     const img = new Image()
@@ -618,6 +753,10 @@ async function run() {
         const [u, v] = project(s[4], s[5])
         return (x - u) ** 2 + (y - v) ** 2
       }
+      if (sideFilter() && filtered.length) {
+        const closest = filtered.reduce((a, b) => (distance(a) < distance(b) ? a : b))
+        return choose(closest)
+      }
       const nearest = segments.reduce((a, b) => (distance(a) < distance(b) ? a : b))
       area.value = filter.value = ''
       search.value = nearest[1]
@@ -629,9 +768,14 @@ async function run() {
       text('message', 'Unsaved note')
     }
     get('advance').onclick = () => {
+      if (sideFilter()) {
+        const i = sideNames.indexOf(selections.get(current) ?? '')
+        const other = sideQueue(current).find((v) => sideNames.indexOf(v) > i)
+        if (other) return choose(current, other)
+      }
       const queue = orderedMembers(current)
       const i = queue.findIndex((b) => b[0] === active?.[0])
-      if (i + 1 < queue.length) return choose(current, queue[i + 1][0])
+      if (!sideFilter() && i + 1 < queue.length) return choose(current, queue[i + 1][0])
       const next = filtered[filtered.indexOf(current) + 1]
       if (next) choose(next, '')
     }
@@ -749,6 +893,10 @@ async function run() {
   options()
   stats()
   const [cnn, ...id] = location.hash.slice(1).split('/')
+  if (id.length === 3 && sideNames.includes(id.slice(0, 2).join('/')) && /^\d+$/.test(id[2])) {
+    const position = Number(id.pop()) - 1
+    samplePositions.set(cnn + '/' + id.join('/'), position)
+  }
   const direct = cnn.match(/^building-(\d{7})$/)?.[1]
   const initial = direct ? profiles.get(direct) : segments.find((s) => s[0] === (cnn || '9820101'))
   search.value = initial?.[1] ?? ''

@@ -28,6 +28,7 @@ test('All streets and primary building assignments are accounted for once', () =
     [64, 'KartaView directional lead'],
     [128, 'Mapillary edge sightline'],
     [256, 'Partial wall sightline'],
+    [512, 'Wall panel sightline'],
   ])
   const totals = {}
   let missing = 0,
@@ -139,4 +140,63 @@ test('Neighborhood totals reconcile to unique street leads, gaps and overlapping
   const total = counts.reduce((a, b) => a.map((n, i) => n + b[i]))
   assert.equal(rows.pop(), ['Total', ...total].join(','))
   assert.deepEqual(rows.sort(), counts.map((c, i) => [data.districts[i], ...c].join(',')).sort())
+})
+
+test('Both street sides reconcile to the original sampling intervals, without public camera IDs', () => {
+  const { sides, summary: stats } = JSON.parse(gunzipSync(readFileSync('public/audit/sides.json.gz')))
+  assert.deepEqual(stats, summary('side'))
+  assert.equal(Object.keys(sides).length, data.summary.segments)
+  let withLead = 0,
+    everySample = 0
+  const types = {}
+  for (const [id, , , , , , , n] of data.segments) {
+    assert.equal(sides[id].length, 2)
+    for (const codes of sides[id]) {
+      assert.equal(codes.length, n)
+      assert.match(codes, /^[DPX-]+$/)
+      if (/[DP]/.test(codes)) withLead++
+      if (!/[-X]/.test(codes)) everySample++
+      for (const code of codes) types[code] = (types[code] ?? 0) + 1
+    }
+  }
+  assert.equal(stats.sides, data.summary.sides)
+  assert.equal(stats.samples, 2 * data.summary.samples)
+  assert.equal(stats.everySample, everySample)
+  assert.equal(stats.withLead, withLead)
+  assert.deepEqual(stats.types, types)
+  assert.ok(stats.aerialContext <= stats.samples)
+})
+
+test('Lidar samples and gaps reconcile to all footprints without treating mixed roofs as mismatches', () => {
+  const elevation = JSON.parse(gunzipSync(readFileSync('public/audit/lidar.json.gz')))
+  const { flags } = JSON.parse(gunzipSync(readFileSync('public/audit/review.json.gz')))
+  const stats = summary('lidar')
+  const totals = {},
+    missing = {}
+  let points = 0
+  for (const segment of data.segments)
+    for (const [id, , , , , lead] of segment[10]) {
+      const [n, median, spread, delta] = elevation[id]
+      points += n
+      assert.ok(Number.isInteger(n) && n >= 0)
+      if (n) assert.ok([median, spread, delta].every(Number.isFinite) && spread >= 0)
+      else assert.deepEqual(elevation[id], [0, null, null, null])
+      const reason = !n
+        ? 'no sample'
+        : n < 8
+          ? 'sparse'
+          : spread > 1.8
+            ? 'mixed heights'
+            : Math.abs(delta) >= 3
+              ? 'check elevation'
+              : 'within tolerance'
+      assert.equal(Boolean(flags[id] & 1024), reason === 'check elevation')
+      assert.equal(Boolean(flags[id] & 2048), n < 8)
+      totals[reason] = (totals[reason] ?? 0) + 1
+      if (!lead) missing[reason] = (missing[reason] ?? 0) + 1
+    }
+  assert.equal(Object.keys(elevation).length, data.summary.footprints)
+  assert.equal(stats.firstReturns, points)
+  assert.deepEqual(stats.results, totals)
+  assert.deepEqual(stats.withoutStreetLead, missing)
 })

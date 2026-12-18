@@ -303,3 +303,28 @@ footer {
   margin-bottom: 10px;
   font-size: 13px;
 }
+#strip:not([hidden]) {
+  display: flex;
+  gap: 5px;
+  padding: 10px 0 3px;
+  overflow-x: auto;
+}
+#strip button {
+  flex: 0 0 auto;
+  min-width: 34px;
+  border-radius: 6px;
+  color: var(--muted);
+  padding: 6px 9px;
+}
+#strip button[data-kind='P'],
+#strip button[data-kind='D'] {
+  color: var(--mint);
+}
+#strip button[data-kind='X'],
+#strip button[data-kind='-'] {
+  color: #ffaf90;
+}
+#strip button[aria-current='true'] {
+  color: #103731;
+  background: var(--mint);
+}

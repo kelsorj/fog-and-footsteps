@@ -1,4 +1,4 @@
-// The dev server exposes a single building's viewer link and local USDA photo.
+// The dev server exposes a single building or street sample's viewer link and local USDA photo.
 // Never serve queue contents, private photos, credentials or user-supplied paths.
 import { readFile, stat } from 'node:fs/promises'
 import { execFile } from 'node:child_process'
@@ -69,12 +69,29 @@ export function streetSurvey(enabled = false) {
           }),
         )
       }
-      const photo = key.match(/^photo\/(\d{7}(?:\.\d+)?)$/)
-      if (enabled && photo) {
-        const id = photo[1]
-        const key = (await index('leads.json'))[id]
-        const aim = await index('aim.json').catch(() => ({}))
-        const target = aim[id] ?? (await index('naip/index.json'))[id]
+      // The same restricted lookup serves both links and perspective previews.
+      // Accept only indexed views. Never relay a caller-provided photo ID or pose.
+      const preview = key.startsWith('photo/')
+      const ref = preview ? key.slice(6) : key
+      const side = /^side\/(\d{6,8}\/[01])\/(\d{1,4})$/.exec(ref)
+      const footprint = /^\d{7}(?:\.\d+)?$/.test(ref)
+      let frame
+      if (side) {
+        frame = (await index('side-views.json'))[side[1]]?.[Number(side[2])]
+        if (!frame) return reply(404, '{}')
+        if (!preview) {
+          const [e, n, lead, x, z, aerial] = frame
+          return reply(
+            200,
+            JSON.stringify({ preview: enabled, lead, center: [x, z], target: aerial ? [e, n] : null }),
+          )
+        }
+      }
+      if (preview) {
+        if (!enabled || (!side && !footprint)) return reply(404, '{}')
+        const key = frame ? frame[2] : (await index('leads.json'))[ref]
+        const target =
+          frame ?? (await index('aim.json').catch(() => ({})))[ref] ?? (await index('naip/index.json'))[ref]
         if (!key || !/^\d+$/.test(key) || !target) return reply(404, '{}')
         if (loading.size >= 2 || loading.has(key)) return reply(429, '{}')
         loading.add(key)
@@ -89,7 +106,7 @@ export function streetSurvey(enabled = false) {
           loading.delete(key)
         }
       }
-      if (!/^\d{7}(?:\.\d+)?$/.test(key)) return reply(404, '{}')
+      if (!footprint) return reply(404, '{}')
       const [roofs, leads, uses, stories] = await Promise.all([
         index('naip/index.json').catch(() => ({})),
         index('leads.json').catch(() => ({})),

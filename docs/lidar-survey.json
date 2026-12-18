@@ -1,0 +1,21 @@
+{
+  "source": "https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json",
+  "metadata": "https://www.fisheries.noaa.gov/inport/item/73386/full-list",
+  "year": 2023,
+  "footprints": 176347,
+  "firstReturns": 4503604,
+  "results": {
+    "mixed heights": 136985,
+    "within tolerance": 36513,
+    "check elevation": 2638,
+    "no sample": 198,
+    "sparse": 13
+  },
+  "withoutStreetLead": {
+    "within tolerance": 3313,
+    "mixed heights": 8820,
+    "no sample": 38,
+    "check elevation": 1028,
+    "sparse": 5
+  }
+}

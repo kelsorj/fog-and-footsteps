@@ -3,9 +3,11 @@ import unittest
 import numpy as np
 import shapely as sh
 from karta_survey import reliable
+from lidar_survey import elevation_check, summarize
 from parcel_survey import category
 from roof_survey import classify
 from scipy.spatial import cKDTree
+from side_survey import select_frames, stations
 from story_survey import decision
 from street_survey import (
     additional_sightlines,
@@ -15,9 +17,68 @@ from street_survey import (
     street_gaps,
     upper_views,
 )
+from survey_sightlines import panel_views
 
 
 class StreetSurvey(unittest.TestCase):
+    def test_angular_width_and_unobstructed_panel(self):
+        def match(distance, depth, heading, extra=(), hill=0):
+            lot = sh.box(distance, -depth / 2, distance + 2, depth / 2)
+            return panel_views(
+                np.array([lot, *extra]),
+                [0],
+                np.array([[0.0, 0.0]]),
+                np.array([42]),
+                np.array([heading]),
+                lambda p: np.where((p[:, 0] > 15) & (p[:, 0] < 30), hill, 0.0),
+                {},
+            )
+
+        self.assertEqual(match(90, 8, 80.96), {0: 42})
+        self.assertFalse(match(90, 4, -999))
+        self.assertFalse(match(90, 8, 260.96))
+        self.assertFalse(match(90, 8, 80.96, [sh.box(16, 0.2, 17, 0.4)]))
+        self.assertFalse(match(90, 8, 80.96, hill=5))
+        # A close range panorama can fit a panel outside a normal lens.
+        self.assertTrue(match(1.8, 2.4, -999))
+        self.assertFalse(match(1.8, 2.4, 80.96))
+
+    def test_both_street_sides_and_occlusion(self):
+        street = sh.LineString([(-9, 0), (9, 0)])
+        for line in [street, sh.reverse(street)]:
+            obs = sh.STRtree([])
+            count, center, normal, targets, usable = stations(np.array([line]), obs)
+            self.assertEqual(count.tolist(), [1])
+            np.testing.assert_allclose(targets, [[0, -9], [0, 9]])
+
+            def frames(
+                headings,
+                obstacles=obs,
+                center=center,
+                normal=normal,
+                targets=targets,
+                usable=usable,
+            ):
+                return select_frames(
+                    center,
+                    normal,
+                    targets.copy(),
+                    usable,
+                    obstacles,
+                    np.zeros((len(headings), 2)),
+                    np.array(headings),
+                    lambda p: np.zeros(len(p)),
+                )
+
+            self.assertEqual(frames([-999]).tolist(), [0, 0])
+            self.assertEqual(frames([350.96]).tolist(), [0, -1])
+            self.assertEqual(frames([170.96]).tolist(), [-1, 0])
+            obs = sh.STRtree([sh.box(-2, -5, 2, -2)])
+            self.assertEqual(frames([-999], obs).tolist(), [-1, 0])
+            self.assertEqual(
+                stations(np.array([line]), obs)[-1].tolist(), [False, True]
+            )
+
     def test_wall_end_must_have_visible_width(self):
         # Clockwise, with the visible west wall along x=10.
         lot = sh.Polygon([(10, -6), (10, 6), (18, 6), (18, -6)])
@@ -93,6 +154,20 @@ class StreetSurvey(unittest.TestCase):
             self.assertEqual(list(gap), [6, 2])
             n, a, b = sample(lines, cKDTree([[0, 0]]), cKDTree([[100, 100]]))
             self.assertEqual([n.item(), a.item(), b.item()], [3, 3, 0])
+
+    def test_roof_statistics_and_review_thresholds(self):
+        owners = np.array([2, 0, 2, 2, 0, 2, 2, 2, 2, 2])
+        z = np.array([3, 10, 1, 5, 14, 7, 4, 2, 6, 8])
+        count, median, spread = summarize(3, owners, z)
+        self.assertEqual(count.tolist(), [2, 0, 8])
+        self.assertTrue(np.isnan(median[1]))
+        self.assertEqual(median[[0, 2]].tolist(), [12, 4.5])
+        np.testing.assert_allclose(spread[[0, 2]], [3.2, 5.6])
+        self.assertEqual(elevation_check(0, None, None), "no sample")
+        self.assertEqual(elevation_check(7, 0.4, 6), "sparse")
+        self.assertEqual(elevation_check(8, 1.81, -6), "mixed heights")
+        self.assertEqual(elevation_check(8, 1.8, -3), "check elevation")
+        self.assertEqual(elevation_check(8, 1.8, 2.99), "within tolerance")
 
     def test_exclude_bad_roof_samples(self):
         self.assertEqual(classify([], 2), ("no pixels", 0))

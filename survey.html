@@ -29,6 +29,7 @@
         ></canvas>
         <div id="legend"><i></i> Wall photo <i></i> Lead <i></i> Gap</div>
         <p><a href="./audit/neighborhoods.csv" download>Neighborhood totals ↓</a></p>
+        <p id="side-count"></p>
         <p id="reviewed"></p>
         <p id="pipeline"></p>
         <p id="catalog"></p>
@@ -50,6 +51,10 @@
         </select>
         <select id="filter" aria-label="Evidence">
           <option value="">All segments</option>
+          <option value="sides">Both street sides</option>
+          <option value="side-gap">Street sides · missing views</option>
+          <option value="conflict">Street sides · possible building overlap</option>
+          <option value="panel">Narrow or distant wall views</option>
           <option value="gap">Needs photography</option>
           <option value="clear">Gaps · possible street view</option>
           <option value="hidden">Gaps · no clear sightline</option>
@@ -84,6 +89,8 @@
           <h3 id="title"></h3>
           <p id="source"></p>
           <p id="checks"></p>
+          <p id="height"></p>
+          <div id="strip" hidden></div>
           <div id="reference"></div>
           <div id="images"></div>
           <div id="links"></div>

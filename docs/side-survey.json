@@ -1,0 +1,13 @@
+{
+  "sides": 32756,
+  "withLead": 31278,
+  "everySample": 25800,
+  "samples": 218794,
+  "types": {
+    "D": 91352,
+    "P": 101709,
+    "X": 2301,
+    "-": 23432
+  },
+  "aerialContext": 218787
+}

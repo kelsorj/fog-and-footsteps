@@ -27,6 +27,8 @@
     "review:city": "node tools/review-city.mjs",
     "audit:city": ".venv/bin/python tools/audit_city.py",
     "survey:streets": ".venv/bin/python tools/street_survey.py",
+    "survey:lidar": ".venv/bin/python tools/lidar_survey.py",
+    "survey:sides": ".venv/bin/python tools/side_survey.py",
     "survey:roofs": ".venv/bin/python tools/roof_survey.py",
     "survey:parcels": ".venv/bin/python tools/parcel_survey.py",
     "survey:stories": ".venv/bin/python tools/story_survey.py",

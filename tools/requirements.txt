@@ -5,6 +5,8 @@ charset-normalizer==3.5.3
 click==8.5.1
 fast-simplification==0.2.0
 idna==3.22
+laspy==2.7.0
+lazrs==0.8.2
 mapbox-vector-tile==2.3.0
 mapbox_earcut==2.1.0
 numpy==2.5.5

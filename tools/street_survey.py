@@ -19,6 +19,7 @@ from imagery import census, panoramax, permitted
 from karta_survey import candidates as karta_candidates
 from photo_inventory import COVERAGE, ROOT, WORLD, points
 from scipy.spatial import cKDTree
+from survey_sightlines import panel_views
 from transit import DATA
 
 OUT = Path(".cache/building-audit")
@@ -484,6 +485,35 @@ def main():
         aim=aim,
     )
     needs = [i for i in needs if i not in partial]
+    # Narrow alleys, broad setbacks and the ends of obstructed upper floors
+    # still have useful review views. Do not pass these to the wall baker.
+    all_xy = np.vstack((cams, np.column_stack(local(border["lon"], border["lat"]))))
+    all_keys = np.r_[keys, border["id"]]
+    all_heading = np.r_[direction, np.where(border["pano"], -999, border["degrees"])]
+    print(len(needs), "remaining for full-panel checks", flush=True)
+    panels = panel_views(
+        polygons,
+        [i for i in needs if polygons[i].is_valid],
+        all_xy,
+        all_keys,
+        all_heading,
+        terrain(),
+        aim,
+    )
+    needs = [i for i in needs if i not in panels]
+    upper.update(
+        corner_views(
+            polygons,
+            [i for i in needs if heights[i] >= 5 and polygons[i].is_valid],
+            all_xy,
+            all_keys,
+            all_heading,
+            tops=tops,
+            partial=True,
+            aim=aim,
+        )
+    )
+    needs = [i for i in needs if i not in upper]
     clear = street_gaps(polygons, needs, lines)
     (OUT / "aim.json").write_text(
         json.dumps({ids[i]: point for i, point in aim.items()}, separators=(",", ":"))
@@ -573,6 +603,8 @@ def main():
                 source, key = "Mapillary edge sightline", fringe[i]
             elif i in partial:
                 source, key = "Partial wall sightline", partial[i]
+            elif i in panels:
+                source, key = "Wall panel sightline", panels[i]
             elif i in historic:
                 source, key = "KartaView directional lead", str(historic[i])
             else:
@@ -617,7 +649,8 @@ def main():
                     + 32 * int(i in upper)
                     + 64 * int(i in historic)
                     + 128 * int(i in fringe)
-                    + 256 * int(i in partial),
+                    + 256 * int(i in partial)
+                    + 512 * int(i in panels),
                     *([names[clear[i][1]]] if i in clear else []),
                 ]
             )

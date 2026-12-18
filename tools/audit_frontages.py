@@ -11,6 +11,7 @@ from pathlib import Path
 
 import numpy as np
 import shapely as sh
+from lidar_survey import elevation_check
 from scipy.ndimage import map_coordinates
 from street_survey import OUT, WORLD, footprints, read
 
@@ -26,6 +27,8 @@ REASONS = {
     128: "No street reference",
     256: "Outside base terrain",
     512: "Straddles terrain edge",
+    1024: "Lidar elevation mismatch",
+    2048: "Sparse or missing lidar",
 }
 
 
@@ -52,6 +55,9 @@ def main():
     roofs = read(OUT / "naip/index.json")
     front = set(np.fromfile(WORLD / "parcel-uses.bin", dtype="<u4")[::2])
     survey = json.loads(gzip.decompress((PUBLIC / "streets.json.gz").read_bytes()))
+    elevations = json.loads(gzip.decompress((PUBLIC / "lidar.json.gz").read_bytes()))
+    if set(ids) != set(elevations):
+        raise ValueError("Rebuild lidar index before generating flags")
     areas = {n: Counter() for n in survey["districts"]}
     flags = {}
     rejected = []
@@ -80,6 +86,12 @@ def main():
                 value |= 64
             if not lead:
                 value |= 128
+            count, _, spread, delta = elevations[bid]
+            status = elevation_check(count, spread, delta)
+            if status == "check elevation":
+                value |= 1024
+            elif status in ("sparse", "no sample"):
+                value |= 2048
             flags[bid] = value
             totals["footprints"] += 1
             if lead:
