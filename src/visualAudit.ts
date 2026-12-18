@@ -11,6 +11,7 @@ for (const entry of report.entries) {
 }
 
 export const inspected = new Set([...records.keys()].filter((key) => key !== 'unity'))
+export const revisited = new Set([...inspected].filter((id) => records.get(id)!.some((r) => r.recheck)))
 export const needsAngle = new Set(
   [...inspected].filter((id) => {
     const views = records.get(id)!

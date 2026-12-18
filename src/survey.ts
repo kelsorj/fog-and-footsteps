@@ -1,4 +1,4 @@
-import { inspected, needsAngle, showComparison } from './visualAudit'
+import { inspected, needsAngle, revisited, showComparison } from './visualAudit'
 import { frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
 import { projectPhoto, type CameraPose } from './projection'
 import { sites } from './buildingReview'
@@ -365,7 +365,10 @@ async function run() {
       [num(segments.length), 'DataSF segments'],
       [num(count), 'footprints indexed'],
       [num(leads) + ' · ' + ((100 * leads) / count).toFixed(1) + '%', 'street-level leads'],
-      [num(inspected.size), 'footprints compared by Codex'],
+      [
+        num(inspected.size) + ' · ' + ((100 * inspected.size) / count).toFixed(2) + '%',
+        'footprints compared by Codex',
+      ],
       [num(summary.leads['Needs photography']), 'need street imagery'],
       [num(roofs.screened - roofs.results['no pixels']), 'with aerial samples'],
       [revision ? num(photos.size) : '—', 'with eligible wall photos'],
@@ -389,6 +392,10 @@ async function run() {
     switch (filter.value) {
       case 'compared':
         return inspected.has(b[0])
+      case 'uncompared':
+        return !inspected.has(b[0]) && eligible(b) > 0
+      case 'revisited':
+        return revisited.has(b[0])
       case 'angle':
         return needsAngle.has(b[0])
       case 'gap':
@@ -531,6 +538,8 @@ async function run() {
     subject = cnn + '/' + key
     history.replaceState(null, '', '#' + subject)
     text('street', label(name) + ' · ' + cnn)
+    const compared = members.filter(([id]) => inspected.has(id)).length
+    const rechecked = members.filter(([id]) => revisited.has(id)).length
     text(
       'cross',
       districts[d] +
@@ -546,7 +555,10 @@ async function run() {
         pano +
         '/' +
         n +
-        ' near a panorama.',
+        ' near a panorama.' +
+        (members.length
+          ? ` Codex compared ${compared} of ${members.length} buildings and rechecked ${rechecked}.`
+          : ''),
     )
     const target = active ? [active[2], active[3]] : [x, z]
     get<HTMLAnchorElement>('walk').href =
