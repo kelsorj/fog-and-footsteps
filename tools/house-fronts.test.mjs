@@ -2,6 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
+import { curbMesh } from '../src/curbs.ts'
 import { houseFront, houseCuts, entryBelowCrop } from '../src/houseFronts.ts'
 
 const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
@@ -49,11 +50,23 @@ test('Every member of twenty-nine surveyed segments has its own photo comparison
   }
 })
 
-test('Both Eucalyptus segments have two distinct camera comparisons per building', () => {
+test('All 98 Eucalyptus Drive assignments have comparisons, with follow-ups on both revised blocks', () => {
+  const blocks = segments.filter(([, name]) => name === 'EUCALYPTUS DR')
+  const assigned = new Set()
+  for (const [cnn] of blocks) {
+    const actual = entries.filter((e) => e.segment === cnn).map((e) => e.id)
+    assert.deepEqual(new Set(actual), new Set(members(cnn)), cnn)
+    for (const id of actual) assigned.add(id)
+  }
+  assert.equal(assigned.size, 98)
   for (const cnn of ['5283000', '5284000']) {
     for (const id of members(cnn)) {
       const pairs = entries.filter((e) => e.segment === cnn && e.id === id)
       assert.ok(new Set(pairs.map((e) => e.source)).size >= 2, id)
+      assert.ok(
+        pairs.some((e) => e.recheck?.revision === 'eucalyptus-1' && e.recheck.note),
+        id,
+      )
     }
   }
 })
@@ -66,7 +79,12 @@ test('Unphotographed lots on Lakeshore and Country Club remain open', () => {
     ['4471000', ['0173357', '0175273']],
   ]) {
     const seen = new Set(entries.filter((e) => e.segment === cnn).map((e) => e.id))
-    assert.deepEqual(members(cnn).filter((id) => !seen.has(id)).sort(), missing)
+    assert.deepEqual(
+      members(cnn)
+        .filter((id) => !seen.has(id))
+        .sort(),
+      missing,
+    )
   }
 })
 
@@ -82,7 +100,7 @@ function wall(len, y) {
     len,
     faces,
     pt: (u, h, out = 0) => [u, h, out],
-    b: { at: (x, z) => y + x * 0.065 - z * 0.04, quad: record, rod: record, triangle: record },
+    b: { at: (x, z) => y + x * 0.065 - z * 0.04, quad: record, rod: record, triangle: record, solid: record },
     face(...args) {
       assert.ok(args[4] > 0 && args[5] > 0)
       record(...args)
@@ -146,4 +164,83 @@ test('Door continuations are specific to the photographed edge and extend to gra
     assert.ok(panels.length >= 3)
     for (const [, , x, , width] of panels) assert.ok(x >= 0 && x + width <= w.len)
   }
+})
+
+test('Eucalyptus garages face real curb openings, including both side streets', () => {
+  const { b, r } = JSON.parse(readFileSync('public/world/-32_22.json'))
+  const cuts = []
+  houseCuts(-8000, 5500, ([x, z], [u, v]) => {
+    const length = Math.hypot(u - x, v - z)
+    cuts.push({ x: (x + u) / 2, z: (z + v) / 2, dx: (u - x) / length, dz: (v - z) / length, centers: [] })
+  })
+  const mesh = curbMesh(
+    -8000,
+    5500,
+    r,
+    undefined,
+    (cut) => houseCuts(-8000, 5500, cut),
+    () => 0,
+  )
+  const vertices = Array.from(new Set(mesh.indices), (i) => mesh.positions.slice(i * 3, i * 3 + 3))
+  const row = new Map([
+    ['0090762', 0xc7b299],
+    ['0089034', 0xc3c5c6],
+    ['0093322', 0xdce5c9],
+  ])
+  for (const id of [...members('5283000'), ...members('5284000')]) {
+    const { p, base, top } = b.find((item) => item.id === id)
+    let doors = 0
+    for (let i = 0; i < p.length; i++) {
+      const [x, z] = p[i],
+        [u, v] = p[(i + 1) % p.length]
+      const w = wall(Math.hypot(u - x, v - z), base)
+      w.dx = (u - x) / w.len
+      w.dz = (v - z) / w.len
+      w.yaw = Math.atan2(-w.dz, w.dx)
+      w.pt = (a, h, out = 0) => [x + w.dx * a - w.dz * out, h, z + w.dz * a + w.dx * out]
+      w.b.at = (a, c) => base + (a - x) * 0.02 - (c - z) * 0.03
+      // Only the misregistered photo fronts should be replaced on this row.
+      const mapped = row.has(id)
+      const handled = houseFront(w, id, i, base - 2, top, mapped)
+      if (mapped) {
+        assert.equal(handled, i === 2, id)
+        if (handled)
+          assert.ok(
+            w.faces.some(([k, c]) => k === 'flat' && c === row.get(id)),
+            id,
+          )
+      }
+      for (const [kind, color, a, , width] of w.faces) {
+        if (kind !== 'flat' || color !== 0x332f30) continue
+        doors++
+        const [px, , pz] = w.pt(a + width / 2, 0)
+        const dist = (c) => Math.hypot(px - c.x, pz - c.z)
+        const cut = cuts.reduce((best, c) => (dist(c) < dist(best) ? c : best))
+        cut.centers.push((px - cut.x) * cut.dx + (pz - cut.z) * cut.dz)
+      }
+    }
+    const expected = ['0016964', '0021397'].includes(id)
+      ? 0
+      : id === '0021146'
+        ? 3
+        : ['0026635', '0039992', '0077089', '0084042', '0090053', '0092001'].includes(id)
+          ? 1
+          : 2
+    assert.equal(doors, expected, id)
+  }
+  assert.equal(cuts.length, 20)
+  for (const { x, z, centers } of cuts) {
+    assert.ok(centers.length > 0 && centers.length <= 2)
+    assert.ok(Math.abs(centers.reduce((a, b) => a + b, 0) / centers.length) < 0.5)
+    const landing = vertices.filter(([a, , b]) => Math.hypot(a - x, b - z) < 1.15)
+    assert.ok(landing.length && landing.every(([, h]) => h === 0))
+  }
+})
+
+test('A changed Eucalyptus edge facing away from the street falls back to the ordinary wall', () => {
+  const w = wall(8.2, 50)
+  w.dx = -1
+  w.dz = 0
+  assert.equal(houseFront(w, '0093322', 2, 48, 56, false), false)
+  assert.deepEqual(w.faces, [])
 })

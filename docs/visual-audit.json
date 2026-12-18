@@ -17776,7 +17776,12 @@
       "photo": "6f35ccdaa919fe3040d2b8ceb2d89f7db318d690487b59f278d240ef86cb95b7",
       "model": "1661f5d7dec322c7913d5d8abb19aed943a22744511891f9e167a998d91f8f35",
       "finding": "partial",
-      "note": "A cream low corner house with shrubs fills the left, while the selected green block is centered. Check the cross street offset."
+      "note": "A cream low corner house with shrubs fills the left, while the selected green block is centered. Check the cross street offset.",
+      "recheck": {
+        "model": "0214fe3a22a88c2a3040e373e0a9a9cfa41c80a77b4a8b3dd2b57468bde60eba",
+        "revision": "eucalyptus-1",
+        "note": "The dark left bay and uninterrupted cream base now face the corner. The clipped shrubs and depth of the side lawn are approximate."
+      }
     },
     {
       "id": "0026635",
@@ -17789,7 +17794,12 @@
       "photo": "b6eabb12875b14a9ab5750a5be21a6fb8756b3efbf771618528f23e7a364c09e",
       "model": "053435df652c50951ed75097ceafcfb52a3678ff411a987f1b66717b73ab68b7",
       "finding": "mismatch",
-      "note": "The corner house has a peaked bay, smaller gable above a white garage and hedge. The game shows a straight two-story window grid at the corner."
+      "note": "The corner house has a peaked bay, smaller gable above a white garage and hedge. The game shows a straight two-story window grid at the corner.",
+      "recheck": {
+        "model": "a4cce5bf538a0c4ef95d68d785113306908e31921cfc25aea4a2c53b529fd397",
+        "revision": "eucalyptus-1",
+        "note": "One wide garage now sits under a lower peak beside the taller window bay. The upper wall should step back farther over the garage."
+      }
     },
     {
       "id": "0039992",
@@ -17802,7 +17812,12 @@
       "photo": "db3c0a7047c72954a88913420c32694dc02ddbd39798d67d11925c1700bc7d6a",
       "model": "7aaf41fd01c0ed1a3b732a44b2e5af14022fe44be6815a6ced7f31b402fabb46",
       "finding": "partial",
-      "note": "The narrow white house with raised peak and red paving adjoins a brown gable. Confirm the lot break against the three-bay game front."
+      "note": "The narrow white house with raised peak and red paving adjoins a brown gable. Confirm the lot break against the three-bay game front.",
+      "recheck": {
+        "model": "df4013219e6de3607608e191941bfaeb3f4b49d53c21c2fe8d18aa4f62ea645c",
+        "revision": "eucalyptus-1",
+        "note": "The white house now has a taller right bay, dark caps, a red drive and a low hedge. The front railing is still missing."
+      }
     },
     {
       "id": "0077089",
@@ -17815,7 +17830,12 @@
       "photo": "c9b56dfc266da92ac81325812687c2f76dcf52db255954c5f811c9c9c104a3d8",
       "model": "329fd86235185a149fb31a2a3b0c9976f01d161a6d09e56928d56df28beeef7c",
       "finding": "partial",
-      "note": "Low pale bay beside a dark projecting gable shows left of the streetlight. The oblique row makes the exact frontage unclear."
+      "note": "Low pale bay beside a dark projecting gable shows left of the streetlight. The oblique row makes the exact frontage unclear.",
+      "recheck": {
+        "model": "98a102de4aa4e22a02e9c32a218d4132db0a4929fd9b7acbad0568c90868aeec",
+        "revision": "eucalyptus-1",
+        "note": "The projecting dark bay and gap beside the white drive are in place. Check the farther garage from the other side."
+      }
     },
     {
       "id": "0084042",
@@ -17828,7 +17848,12 @@
       "photo": "baea09539d54301260b5eca3468722c5e0208b4ff0e26bc8b8d60bcdce7c6af8",
       "model": "58863aee1362e9dbc9da2153ef20f3d5cecdc982e677c38550cdf2ecb86c073d",
       "finding": "partial",
-      "note": "A cream single garage and a green rounded upper bay flank the gap at center. The render instead centers on two dark doors."
+      "note": "A cream single garage and a green rounded upper bay flank the gap at center. The render instead centers on two dark doors.",
+      "recheck": {
+        "model": "ae4c2e243525f2764905c940d77d1a1388df95303dfc4d2835dc4aaf67dad0cb",
+        "revision": "eucalyptus-1",
+        "note": "Three shrubs and the cream sided bay sit beside the white garage. The left parapet is too tall and the glazing is wider."
+      }
     },
     {
       "id": "0088347",
@@ -17841,7 +17866,12 @@
       "photo": "02a60fc5fccc58cf3669fcecdbaa0a5953feb3a94bf3e464963304b9bf716472",
       "model": "d5c7935a13e0817ceb0f817c09a8be0d50686e7df1ade61c58b029cadd48221f",
       "finding": "obscured",
-      "note": "The camera crosses the intersection between parked vehicles. The game center misses the building across the road."
+      "note": "The camera crosses the intersection between parked vehicles. The game center misses the building across the road.",
+      "recheck": {
+        "model": "15812c4a4857b49cf9094620752dae2d6af18f7f43d2d64b9be69f761dc05c15",
+        "revision": "eucalyptus-1",
+        "note": "Twin tan garages are visible beside the white tower but the camera looks through traffic across the intersection. Check the setback closer up."
+      }
     },
     {
       "id": "0089034",
@@ -17854,7 +17884,12 @@
       "photo": "ee5a2a32ff09b7e278af133e6a82edc841abba860d3d382532f5b9c7d52cdbd3",
       "model": "15637c0054bb53cae016121387b347993ba2b20fec87b6525138304bf7f1fff4",
       "finding": "partial",
-      "note": "The gap between the gray garage and pale green brick-trimmed garage aligns with a full brown building in the render. Check for an offset or duplicate footprint."
+      "note": "The gap between the gray garage and pale green brick-trimmed garage aligns with a full brown building in the render. Check for an offset or duplicate footprint.",
+      "recheck": {
+        "model": "1d50d644128026bc40a16029c5e71798c9911dab4b8cf6014b815ce062c885a1",
+        "revision": "eucalyptus-1",
+        "note": "The gray pair now adjoins the green pair directly. The slats appear over the right garage. The narrow passage still lacks its stairs."
+      }
     },
     {
       "id": "0090762",
@@ -17867,7 +17902,12 @@
       "photo": "eb1b85933152c503cd376e50aeb06021baf5ec69282c8f476b2b50386b0d8223",
       "model": "8dce6aca7c4b39223756b52a2b8976e59471d9cfe0ccdf2675c266020d738984",
       "finding": "mismatch",
-      "note": "The light gray house has two paneled garage doors and a broad upper window. The game crops one garage and shows a blank band in place of the upper story."
+      "note": "The light gray house has two paneled garage doors and a broad upper window. The game crops one garage and shows a blank band in place of the upper story.",
+      "recheck": {
+        "model": "c6a72ca671c8b60a495c08759b4e1360cc15879a039835570a6764cfbc56a4ee",
+        "revision": "eucalyptus-1",
+        "note": "The tan garages now sit between the gabled corner and the gray house. The image center is on the gray neighbor. The tan house needs fuller planting."
+      }
     },
     {
       "id": "0092001",
@@ -17880,7 +17920,12 @@
       "photo": "4910f6e64b224deb5beaa5e11f1cba5204881358e5401899faf3ef0dc92c8532",
       "model": "ff729a4975dba0fc29efc5b29d229541c8c9389503e80069c1d067b8c0242fd7",
       "finding": "mismatch",
-      "note": "A green bay over a planted front garden occupies the center. The game has a brown flat front, three upper windows and a door at grade."
+      "note": "A green bay over a planted front garden occupies the center. The game has a brown flat front, three upper windows and a door at grade.",
+      "recheck": {
+        "model": "9c4f274bd13a822ed7c60644e437d07b125df5aaf04c1747cb1f89e85a52a901",
+        "revision": "eucalyptus-1",
+        "note": "The tall central planting and smaller shrub now cover part of the green bay. The crown is more angular and the single garage is an estimate behind foliage."
+      }
     },
     {
       "id": "0093322",
@@ -17893,7 +17938,12 @@
       "photo": "4e34264501d23a8315ffba13b71101760139f9f87d90f72bf0f718f25c38edf6",
       "model": "87373deeaa871946c50cc13ffffa557a1979898d340a959c349807eb59f82cc4",
       "finding": "mismatch",
-      "note": "The light green house has two pale garages with red brick surrounds and separate drives. Only half the garage front shows in the game."
+      "note": "The light green house has two pale garages with red brick surrounds and separate drives. Only half the garage front shows in the game.",
+      "recheck": {
+        "model": "fa8dcf424841978f6c72c982a7697ff912ef31c121308a1014d2b7d3aa9a00e7",
+        "revision": "eucalyptus-1",
+        "note": "Both full green garage doors are visible with brick piers and a planted divider. The upper windows remain wider and the right projection is shallow."
+      }
     },
     {
       "id": "0093644",
@@ -17906,7 +17956,12 @@
       "photo": "31f4e37279d7171afdf9df551c640dfe88ca9f54784412f95e3603f384f1e451",
       "model": "d428a3bdb7599f68af118896f6520bfc94cd45e2d4dd46ae65209c19b3e90262",
       "finding": "partial",
-      "note": "A gray pair of garage doors and a cream front lead toward a white gable with green garage doors. Verify the parcel order along this oblique view."
+      "note": "A gray pair of garage doors and a cream front lead toward a white gable with green garage doors. Verify the parcel order along this oblique view.",
+      "recheck": {
+        "model": "150d76709729d60a90a98cfd80077232071998bfa820eae6ebcee152c62daa7f",
+        "revision": "eucalyptus-1",
+        "note": "Both gray garage grids and the small upper railing are visible. The roof and planting remain simplified."
+      }
     },
     {
       "id": "0096374",
@@ -17919,7 +17974,12 @@
       "photo": "19f684de6c6f87c6926d4e2ce6f54dc8c0c9dd42578b973ee2622a6392265ed7",
       "model": "c3c7743520acdfb5149bca40ad5dba771d290f7a5f5a2a6d2b3873d538483356",
       "finding": "partial",
-      "note": "The photo centers the narrow gap between gray and cream double garages while the modeled front has doors on each side. Check the camera offset."
+      "note": "The photo centers the narrow gap between gray and cream double garages while the modeled front has doors on each side. Check the camera offset.",
+      "recheck": {
+        "model": "9bf20aae0d03f54a526b922645fe6b1cb20e666e514dfc054430601cc3f3a324",
+        "revision": "eucalyptus-1",
+        "note": "The cream double garage has a divided grid again. Its glass appears much darker and the projecting trim is still shallow."
+      }
     },
     {
       "id": "0099665",
@@ -17932,7 +17992,12 @@
       "photo": "c294710e0e794db4378b47c1a3c1d4878cc2d13e61cb5a51add5e8d82ea034df",
       "model": "09c56cc70383516e6362060068b6f7ae5392c5c073efd03f2fb073ba4c5caa9c",
       "finding": "obscured",
-      "note": "The game view centers on the junction with two possible rows. The selected corner cannot be tied to a specific front."
+      "note": "The game view centers on the junction with two possible rows. The selected corner cannot be tied to a specific front.",
+      "recheck": {
+        "model": "89c1ca25ca22993d05a95c3b036e7dc361e2a0baa4242c6be405f9c77b177df7",
+        "revision": "eucalyptus-1",
+        "note": "Green doors beneath white gables now stand out across the intersection. The distant view misses the center and cannot resolve the details."
+      }
     },
     {
       "id": "0016964",
@@ -17945,7 +18010,12 @@
       "photo": "ddd01808f362c6f0a6330052b8ab107224ba79bab256e50d538417245e22bdfd",
       "model": "aef322e224dcff49316e351dae4924d9752a750f631064334474a1d94c6c3591",
       "finding": "mismatch",
-      "note": "A tall hedge and red mulch wrap the pale corner house below wide windows and projecting eaves. The model has an exposed front door and flat parapet."
+      "note": "A tall hedge and red mulch wrap the pale corner house below wide windows and projecting eaves. The model has an exposed front door and flat parapet.",
+      "recheck": {
+        "model": "a390e3f254e23743198667453f66c8e8a6d59429613ff7383ad241ccd2aa9b1c",
+        "revision": "eucalyptus-1",
+        "note": "A rounded continuous hedge now covers the base. The mulch should extend farther around the corner and the eaves should project more."
+      }
     },
     {
       "id": "0021146",
@@ -17958,7 +18028,12 @@
       "photo": "c20f71234a5344ac6b1e1324adab929c72cef6d63c838ec00538d70e894f1f7c",
       "model": "80ee9b772dc94952abc766519e1549dd004e121a17523da69425a2d8bcf515ab",
       "finding": "mismatch",
-      "note": "The cream corner fronts a lawn with a garage on the right and high rectangular windows. The brown model puts a narrow entrance on the left."
+      "note": "The cream corner fronts a lawn with a garage on the right and high rectangular windows. The brown model puts a narrow entrance on the left.",
+      "recheck": {
+        "model": "fcba2434860ab48fe05c73f32255c3bdbcac594b4ba0dd44038e23ad7e9dc87b",
+        "revision": "eucalyptus-1",
+        "note": "The single garage is on the right of the Everglade front, beside a planted lawn. The roof overhang and garage panels need more detail."
+      }
     },
     {
       "id": "0074524",
@@ -17971,7 +18046,12 @@
       "photo": "b779bfb29489218292acc55899b6b199ea77d242e085a5b47bac84c83fd52ba8",
       "model": "40d96cf6c6a763e77c60b11803d7ca4364ffc5edf5b607216020fc72c9fa0260",
       "finding": "partial",
-      "note": "Two yellow garage doors show beside an exterior stair and the brown garage next door. Confirm the offset and the boundary between the garages."
+      "note": "Two yellow garage doors show beside an exterior stair and the brown garage next door. Confirm the offset and the boundary between the garages.",
+      "recheck": {
+        "model": "48b0e5c943e765ed48fd7b85fc63f6a5aa19fb91a1ae198391719bcf0db6a7ec",
+        "revision": "eucalyptus-1",
+        "note": "The two ochre garage doors line up behind the parked car. The left return is too wide and the side steps are missing."
+      }
     },
     {
       "id": "0090053",
@@ -17984,7 +18064,12 @@
       "photo": "1bf3ca2ac8f4c2e4ecf6b4844438bb1350ce89652750c6ac79ffa40411695f67",
       "model": "9b5406c0891f5a36040b5c42bfdf87fe3ae23d18e899cd957465bca1c4b77c8a",
       "finding": "partial",
-      "note": "A gabled front and a darker twin garage flank the center. The model spacing makes the precise lot unclear."
+      "note": "A gabled front and a darker twin garage flank the center. The model spacing makes the precise lot unclear.",
+      "recheck": {
+        "model": "5501565fcc539ea62ef6112e9788839eec63373a3c6026f868ae906178470cf4",
+        "revision": "eucalyptus-1",
+        "note": "A tan garage now sits left of a low window under the right peak. The roof still lacks the smaller left peak and chimney."
+      }
     },
     {
       "id": "0090355",
@@ -17997,7 +18082,12 @@
       "photo": "1b0a3f6d9b515f793d45b1c06151f0502f47ea673582a5cd2d3bc83309b2afae",
       "model": "39c9ca60fa798d952fc5a85f92e25ac76428b6cac11a4d2023ef7714d128dff3",
       "finding": "mismatch",
-      "note": "The low front has paired projecting upper windows and two garage doors below. The game shows a flat three-bay wall and no driveway."
+      "note": "The low front has paired projecting upper windows and two garage doors below. The game shows a flat three-bay wall and no driveway.",
+      "recheck": {
+        "model": "35cb680e6ad847a59a50561e9fae4cf91923eb11d9b3e14d5bbe52f0973c0603",
+        "revision": "eucalyptus-1",
+        "note": "The shuttered upper windows and paired garages are visible beside the corner. The driveway beds and short boundary wall are missing."
+      }
     },
     {
       "id": "0092045",
@@ -18010,7 +18100,12 @@
       "photo": "13624abb088ae56498773a775e7c1d4a7e34cd4bf763f95d2010d353dd1297af",
       "model": "e9ee869df0cc8d59d14012e2404b66452f1ffd43e4b64a76e5cd6a0f6cabc921",
       "finding": "partial",
-      "note": "A pale house behind the silver car has yellow garage doors. The house to its left has dark doors. The model alignment is uncertain."
+      "note": "A pale house behind the silver car has yellow garage doors. The house to its left has dark doors. The model alignment is uncertain.",
+      "recheck": {
+        "model": "aee4b2500dc53174c5b3d84123275d01ffb812e06388d17666c639b23cda2622",
+        "revision": "eucalyptus-1",
+        "note": "Dark garage doors and planting now occupy the lower level. The right upper bay needs darker siding."
+      }
     },
     {
       "id": "0094952",
@@ -18023,7 +18118,12 @@
       "photo": "0b94b9ff625b291a78f0e5b2cb1830a74ad3166bacd9c4bd32a43104e6e6dfed",
       "model": "b4de75f7b7f958dd1bc1df5207fa47f41646648ab05cd96e810a87ba5e3d8771",
       "finding": "partial",
-      "note": "Several small gables and green garage doors appear across the crossing. The association with the repeated game fronts needs a closer angle."
+      "note": "Several small gables and green garage doors appear across the crossing. The association with the repeated game fronts needs a closer angle.",
+      "recheck": {
+        "model": "2bc26a6a8b839f2d95e8a661db081ce0f9a147f7320cf3ba718923a681b232ee",
+        "revision": "eucalyptus-1",
+        "note": "The pale frontage with a small rail now sits between the green garages and tan house. The dark sloping roof remains too low."
+      }
     },
     {
       "id": "0095772",
@@ -18036,7 +18136,12 @@
       "photo": "159cb2718e56f8ae55d2e6f6d13c8d8407b3f7aa81b94181ee8125315b8e7fce",
       "model": "acf0c46476dadda0baf719169049dcd99327e875e48525b847885e94f0bc9fa0",
       "finding": "partial",
-      "note": "The photo centers a wood fence and side yard next to a single pale garage while the render centers a complete building. Check for a position error."
+      "note": "The photo centers a wood fence and side yard next to a single pale garage while the render centers a complete building. Check for a position error.",
+      "recheck": {
+        "model": "57463747c0276efa6c4aa4870c73ae0e4318a56030f67017da97bb911c62c04f",
+        "revision": "eucalyptus-1",
+        "note": "A brown fence now adjoins the left garage. Its top is flat and the pale return and shaped planting are still missing."
+      }
     },
     {
       "id": "0021397",
@@ -18049,7 +18154,12 @@
       "photo": "0baafca089f2826b3c338395284e497fee71570c6db339c48483cd0f75f6edeb",
       "model": "182a97ac8dbcd4396b16b104e7266ac5aa622a25755b2b8df9befafe41be84a9",
       "finding": "mismatch",
-      "note": "Second approach shows a low cream corner with wraparound windows, projecting eaves and a planted setback. The model extends a full green story to the ground."
+      "note": "Second approach shows a low cream corner with wraparound windows, projecting eaves and a planted setback. The model extends a full green story to the ground.",
+      "recheck": {
+        "model": "c3846b1b0149f08fe667b1c13d3899e7b10baf3dd8d51149f9e409248f2620aa",
+        "revision": "eucalyptus-1",
+        "note": "The right edge faces the crossing without an extra door. The long planted side yard and overhanging roof need a closer view."
+      }
     },
     {
       "id": "0026635",
@@ -18101,7 +18211,12 @@
       "photo": "9d4029476adfe89a581fb2c5139a47e924cf128d8f7a519b077c9f99c1e53ddf",
       "model": "f086fe4cebf75212d815e35b173d4aabb77a159692b7c0cdc5ff371eb56bdec0",
       "finding": "mismatch",
-      "note": "The cream house has one recessed white garage on the right and a low broad window above a lawn on the left. The game shows two small doors."
+      "note": "The cream house has one recessed white garage on the right and a low broad window above a lawn on the left. The game shows two small doors.",
+      "recheck": {
+        "model": "041450f3365557771f686eed50e26342ad5da529d812399d7c4c62c816fa8e31",
+        "revision": "eucalyptus-1",
+        "note": "A cream sided front, three shrubs and a single light garage are present. The garage wing is partly hidden at this angle."
+      }
     },
     {
       "id": "0088347",
@@ -18114,7 +18229,12 @@
       "photo": "8a6a55238ab6ae48c71256792639b479105ec4135755e022610769c5b69abfd8",
       "model": "a2fd75c8b6197ebffe8fdbfeb1870644a8ed6f80b3109289b48bfd1485506306",
       "finding": "partial",
-      "note": "The view across the crossing shows a tan house and a peaked white front beside a red driveway. The selected game front appears farther left."
+      "note": "The view across the crossing shows a tan house and a peaked white front beside a red driveway. The selected game front appears farther left.",
+      "recheck": {
+        "model": "fa55f51d5f050edb4b4633482d51b5d4f8a1c0d4a7631637cdf8008f67a8c924",
+        "revision": "eucalyptus-1",
+        "note": "The olive second bay now sits beside the taller white house. The tan frontage still lacks its clipped shrubs and chimney."
+      }
     },
     {
       "id": "0089034",
@@ -18127,7 +18247,12 @@
       "photo": "0eb226a737bb99d0acd09a78a7f2847bbd65d329046632fbf231c2a79d7593b2",
       "model": "aa9bd36fe5672184e6d6606e9c6bb297bfe47bba0ee27b9774db52520b1dc82a",
       "finding": "partial",
-      "note": "A wider view again places a brown game front between the cropped gray and green garages. The actual two houses adjoin with a side path."
+      "note": "A wider view again places a brown game front between the cropped gray and green garages. The actual two houses adjoin with a side path.",
+      "recheck": {
+        "model": "e5b222574cb67abc3bfa5923d7c498798cfa54c57acdcef19025dd16407b186e",
+        "revision": "eucalyptus-1",
+        "note": "The green and gray pairs now touch the same passage. This shot still places the green house near center and the gray house left."
+      }
     },
     {
       "id": "0090762",
@@ -18140,7 +18265,12 @@
       "photo": "417266011126a69d06e03ca9210798bb93dc4408b77fe80cf2b71a060a312b6f",
       "model": "5126d70e7d0cd5a4b41b011d497b440338b2866b0561f313d72b51e25b25b282",
       "finding": "mismatch",
-      "note": "Second angle confirms the game shows garage doors but omits the upper windows and overhanging right bay of the gray house."
+      "note": "Second angle confirms the game shows garage doors but omits the upper windows and overhanging right bay of the gray house.",
+      "recheck": {
+        "model": "f1d8859bdab9b2b807e9979cb5fe08ae878e69324b78cab9c21597350826c9d5",
+        "revision": "eucalyptus-1",
+        "note": "The tan house can now be seen between the gray garages and the corner. The oblique view obscures its left boundary."
+      }
     },
     {
       "id": "0092001",
@@ -18166,7 +18296,12 @@
       "photo": "f94d5f6f401127a0e64a0795b541fdcccaef469f22d5407033f2cb7c3437ccf8",
       "model": "87ca3ceff1646d993895b1fc957a9bac7fb6cdc724cf1b2c7d31b82bc36029aa",
       "finding": "partial",
-      "note": "The pale green house appears just left of the cream corner. The rendered green facade has a blank recess where the second garage should be."
+      "note": "The pale green house appears just left of the cream corner. The rendered green facade has a blank recess where the second garage should be.",
+      "recheck": {
+        "model": "3c0ef59406dfb0d6263210b39fe43c04c6da38431116b0ded6c51c4941bec8a9",
+        "revision": "eucalyptus-1",
+        "note": "Two green doors appear left of the dark corner bay. The camera points farther toward the intersection than the model."
+      }
     },
     {
       "id": "0093644",
@@ -18192,7 +18327,12 @@
       "photo": "69055691f896f00c0adb3bd225d25cdfc4ea1ea58dac0f485d6d333239dbd4c1",
       "model": "a1f823bc714747059f2327ed42de7f277b6f36244b6c9510b29dd026b49d8046",
       "finding": "partial",
-      "note": "The cream double garage and white gable with green doors show to the left but the camera points along the sidewalk."
+      "note": "The cream double garage and white gable with green doors show to the left but the camera points along the sidewalk.",
+      "recheck": {
+        "model": "c45a8edf44f44e6fc041f1fa16e596e9679b59f2761b650ee8fd8d75d79d8434",
+        "revision": "eucalyptus-1",
+        "note": "The cream front is beyond a gray pair and before the green doors. The projecting sill is still too shallow to read at this angle."
+      }
     },
     {
       "id": "0099665",
@@ -18205,7 +18345,12 @@
       "photo": "ad58ec890ca7f62703473e0301d19741c11e3de1f8193cdef9137a43abe4df0c",
       "model": "86dd287a0c82a863163c375492713ca0143d9196fc50c0c8bd10ec0e60609dda",
       "finding": "partial",
-      "note": "A narrow stair separates two white doors from two bright green garage doors. The game centers a window between two entrances."
+      "note": "A narrow stair separates two white doors from two bright green garage doors. The game centers a window between two entrances.",
+      "recheck": {
+        "model": "fce094c85009fc9e04fe40f4428ab41f0053bc7ddafb9836cd4e7e7add41bbff",
+        "revision": "eucalyptus-1",
+        "note": "Two solid green doors face the road beneath white bays. The projection of the narrow gable and side steps still differ."
+      }
     },
     {
       "id": "0016964",
@@ -18218,7 +18363,12 @@
       "photo": "efb1d69febd076853e343d900d0673a36b793cf7e13418f579688acf8b97fdb4",
       "model": "89d1d7f4d63e624464c730f73c6698c23576634e417bf1eee1a6ec83adef4464",
       "finding": "mismatch",
-      "note": "The oblique angle confirms the clipped hedge, red ground cover and low roof wrapping the corner. All three are absent in the render."
+      "note": "The oblique angle confirms the clipped hedge, red ground cover and low roof wrapping the corner. All three are absent in the render.",
+      "recheck": {
+        "model": "2c3db4d6bf8e26925da6a18ec4f6d82dec7c4d54df1c92e358f70acf75327a38",
+        "revision": "eucalyptus-1",
+        "note": "Rounded foliage covers the lower story. The reference hedge and red ground cover continue much farther along the side."
+      }
     },
     {
       "id": "0021146",
@@ -18231,7 +18381,12 @@
       "photo": "3f3a68effcf7ddde5010ecc6939938137ccc3bfd987ef3ddce4bef81590b1f3d",
       "model": "cbbf8139a94531bee9ce4575e35377644065718f9a8b02f72d9514bfb98cd0be",
       "finding": "mismatch",
-      "note": "The second view shows the patterned right garage below the wide window and a red side path. The model puts two windows at driveway level."
+      "note": "The second view shows the patterned right garage below the wide window and a red side path. The model puts two windows at driveway level.",
+      "recheck": {
+        "model": "fac1a0cc0d96fa5705b4637a6cf71f8fdd981bbbf926c1d39fde01ef7b7709fa",
+        "revision": "eucalyptus-1",
+        "note": "The Everglade door faces a separate apron and the adjacent upper window is wider. The red path at the side is missing."
+      }
     },
     {
       "id": "0074524",
@@ -18270,7 +18425,12 @@
       "photo": "8476cd427f7aa022fe05a53449ee0578f085a3256d7a11ddfbda01647f4a5053",
       "model": "a40a254f026e1019b36c4996d973140a25a35192224c1c542bd37abb2e112fff",
       "finding": "mismatch",
-      "note": "Both projecting bays and both garage doors are clear here. The flat model has small lower windows and no apron."
+      "note": "Both projecting bays and both garage doors are clear here. The flat model has small lower windows and no apron.",
+      "recheck": {
+        "model": "cc40c0eb157a41de55056a2a3371bf3ff42e60137bcd6b2693b8c5b2771cbb5a",
+        "revision": "eucalyptus-1",
+        "note": "Two upper bays now have shutters above separate doors. The center planting strip and side wall are absent."
+      }
     },
     {
       "id": "0092045",
@@ -18283,7 +18443,12 @@
       "photo": "abd20ddf6155ce30043889c8f4ff780171393f21028dbec23c8513f4ac1cf82d",
       "model": "8f22815dd06ce008ed49f2d16b85cb8747047d4517f0ed64a200bbbec9ff2bee",
       "finding": "mismatch",
-      "note": "Closer view puts the dark twin garage, red planting beds and left stair at center. The brick-colored model lacks both garage openings. Confirm colors from a third angle."
+      "note": "Closer view puts the dark twin garage, red planting beds and left stair at center. The brick-colored model lacks both garage openings. Confirm colors from a third angle.",
+      "recheck": {
+        "model": "ff1b7f80235eb6af67f804d4816a455fce631e4a8c069187fdbc3bc38a4c39b2",
+        "revision": "eucalyptus-1",
+        "note": "The two dark brown openings are distinct. The side steps and red planting beds still need work."
+      }
     },
     {
       "id": "0094952",
@@ -18296,7 +18461,12 @@
       "photo": "700a89f2ab148d1a101a04709a343d7c448149d8abc53d738dcdb0149a44b284",
       "model": "fefe293fdb7fb4ea99ed9ba5ea7678c7f6fb6d9de1720779bb7d16e627b1136d",
       "finding": "obscured",
-      "note": "The model misses the target at the crossing. Several possible garage fronts appear on the far side."
+      "note": "The model misses the target at the crossing. Several possible garage fronts appear on the far side.",
+      "recheck": {
+        "model": "356e5cd52beb5e6fe96f91457d8094e65b1c7dd2e5adb52a7c7855895ff6500e",
+        "revision": "eucalyptus-1",
+        "note": "The tan balcony house is now visible beside the green garages. The opposite corner fills too much of the view to judge the rail."
+      }
     },
     {
       "id": "0095772",
@@ -18322,7 +18492,12 @@
       "photo": "40adf2a254e2ecba71911c39589cba1e1342fe9a2c000141b7675eb790a6f3a5",
       "model": "575662e9bed294a3cc57de94f650ec81b6c49703624b1e543e72fce53601a05b",
       "finding": "mismatch",
-      "note": "The house to the left of the side stairs has two dark garages and a narrower right bay. The red-brown game front on that side has flush lower windows."
+      "note": "The house to the left of the side stairs has two dark garages and a narrower right bay. The red-brown game front on that side has flush lower windows.",
+      "recheck": {
+        "model": "4ac87002d281cb254176ea97a36466217176c486d5035857cd878d6b13ffe478",
+        "revision": "eucalyptus-1",
+        "note": "The brown pair is beside the ochre garages. The dark striped right bay and planted central strip are still understated."
+      }
     },
     {
       "id": "0089034",
@@ -18335,7 +18510,12 @@
       "photo": "4a21cf0becd19a13c190fac539133c1ba752d0c4791c23ceff841b4b538af5bf",
       "model": "f82e1098d4e3c0a6f422aae5c1397152a2ad9bb1aae5ba5f6ae5b7d6d2f67afe",
       "finding": "partial",
-      "note": "The game again inserts a generic brown front between two recognizable photo walls. The aerial crop shows a distinct roof here. Check photo registration before editing the footprint."
+      "note": "The game again inserts a generic brown front between two recognizable photo walls. The aerial crop shows a distinct roof here. Check photo registration before editing the footprint.",
+      "recheck": {
+        "model": "4d2a41f5ec8395191104ec37b5693b2d80df384b3c0392851f121ce892263f01",
+        "revision": "eucalyptus-1",
+        "note": "The paired gray doors are between tan and green fronts. The center viewpoint is shifted but the intervening brown facade is gone."
+      }
     },
     {
       "id": "0093322",
@@ -18348,7 +18528,12 @@
       "photo": "d7c27951e3a8ae1307d24831c3afd94ae92fc9f491b967b6c3c519708637edf8",
       "model": "da5572ff966345a0ebe7c26b7df303a3450704e240f1b4edf8f01bdfb818c03c",
       "finding": "partial",
-      "note": "The pale green twin garage adjoins the low cream corner house with a planted setback. Only one panel shows on the rendered photo wall."
+      "note": "The pale green twin garage adjoins the low cream corner house with a planted setback. Only one panel shows on the rendered photo wall.",
+      "recheck": {
+        "model": "15f29760fad74bb13b368d089bd2ac20e8f7ada6021c3875634c1c0d4ed3da21",
+        "revision": "eucalyptus-1",
+        "note": "The complete green garage pair is visible beside the cream corner. The driveway spacing is similar but the upper bay needs more depth."
+      }
     },
     {
       "id": "0090762",
@@ -18361,7 +18546,12 @@
       "photo": "3ba05a544fa1d4c1b049b2297ad9d4c7922b3ed29c12d990af92939d29690822",
       "model": "7af79310c2390e17d7a149aa92876d0c87f809c07a723111daf3391c521b7135",
       "finding": "partial",
-      "note": "The garage on the left is visible below a broad gray bay. The rendered image shows one full door and a cropped neighbor, with the center off target."
+      "note": "The garage on the left is visible below a broad gray bay. The rendered image shows one full door and a cropped neighbor, with the center off target.",
+      "recheck": {
+        "model": "d82eaada70754d2b92a00c16ee52178b7aea7cd8c0ad4d88a087e753d0d97d87",
+        "revision": "eucalyptus-1",
+        "note": "The tan pair is visible at the edge of the gray house. The camera points past the target, so this angle only supports the order."
+      }
     },
     {
       "id": "0093644",
@@ -18374,7 +18564,12 @@
       "photo": "1eccc5ac90f91ade20b1bde75ad9696d7b14942a6ce7f1c880338660cf9941da",
       "model": "8f6c6cf9b180f4983587d237a6563dec3ad2b63cdf66409c42abb815f45d748b",
       "finding": "partial",
-      "note": "This angle looks along the sidewalk toward the gray garage. The nearest cream bay lies behind a car and the center is offset."
+      "note": "This angle looks along the sidewalk toward the gray garage. The nearest cream bay lies behind a car and the center is offset.",
+      "recheck": {
+        "model": "def90faa505f1360b50a9943e2bedeca7a53a81d5baa8391f75c5ec0c7b06c9e",
+        "revision": "eucalyptus-1",
+        "note": "Both gray doors are present behind the cream row. Perspective compresses the small balcony and the curbside hedge is missing."
+      }
     },
     {
       "id": "0096374",
@@ -18387,7 +18582,12 @@
       "photo": "d38d35482e059ddcb999aff066a1fe6a0331c1a21d456b9a79ad433af6431ea7",
       "model": "1668b09ee66118b313d173b12f408bdde62f1efcdd42400a91ad96d0c3716e38",
       "finding": "partial",
-      "note": "A cream pair of garages is visible between a gray front and green garage doors. The model looks past this front toward the corner."
+      "note": "A cream pair of garages is visible between a gray front and green garage doors. The model looks past this front toward the corner.",
+      "recheck": {
+        "model": "3d326c5ee4d8b196d9ac1f72676643bbb47b0222c42d0892fdeb68427116cb89",
+        "revision": "eucalyptus-1",
+        "note": "The cream garage pair now separates the gray and white fronts. The dark panels and missing flowers still stand out."
+      }
     },
     {
       "id": "0099665",
@@ -18400,7 +18600,12 @@
       "photo": "04d6afc0925c5a48da215471d40315ce0b9f7adfc724ee1c5b14b3fe6dfc0341",
       "model": "925942f67abafc023dac566f299c59ab733f397f08464b1d344f96cc8e0b5e30",
       "finding": "partial",
-      "note": "The white house with two green garages is clearer along the left edge but the rendered view follows the sidewalk beyond it."
+      "note": "The white house with two green garages is clearer along the left edge but the rendered view follows the sidewalk beyond it.",
+      "recheck": {
+        "model": "e4f37eb2e65eaaeb159b49628d584106914a3695a76041195039c8c6c39de90a",
+        "revision": "eucalyptus-1",
+        "note": "The green garage is visible in the oblique row, partly behind the cream bay in the game. The reference shows more of both doors."
+      }
     },
     {
       "id": "0094952",
@@ -18413,7 +18618,12 @@
       "photo": "dc294dd05ed6df65897f3022d820f9977d423f38958dad879d42a3d97bd3a658",
       "model": "f39c1666e98af39e90c7dda85bdd78d1cc7149e9b55c4ff4afa7f05877d702f4",
       "finding": "partial",
-      "note": "A stair divides green garages from a stucco house with a small balcony and two white doors. Check the lot break against the centered model door."
+      "note": "A stair divides green garages from a stucco house with a small balcony and two white doors. Check the lot break against the centered model door.",
+      "recheck": {
+        "model": "2329a860d437337975471d866a5df56f04e39c0bb64ef6ca635ddc2461df90cc",
+        "revision": "eucalyptus-1",
+        "note": "The right upper railing and two white garage doors are now distinct. The roof pitch, planting and center approach are simplified."
+      }
     },
     {
       "id": "0090053",
@@ -18426,7 +18636,12 @@
       "photo": "6055b2f7ee9d7d13add9a9845c0d906b4a1aa74987e455c251299e1789dc00e7",
       "model": "27a4869e067991c2516b8861022fb909ee19248e94aa3022a140bce645b470d0",
       "finding": "obscured",
-      "note": "Across the crossing the peaked front remains distant and the camera misses the selected model."
+      "note": "Across the crossing the peaked front remains distant and the camera misses the selected model.",
+      "recheck": {
+        "model": "345a4a0ae690e7026f086db680060e2cdf3221d7f375d518d822874d0a050bd3",
+        "revision": "eucalyptus-1",
+        "note": "The single garage and small lower window appear across the junction. The near wall blocks much of the view and the center misses this house."
+      }
     },
     {
       "id": "0095772",
@@ -18439,7 +18654,12 @@
       "photo": "ca9e478bbbfc1655207fb74b6928099b714e7caab09ffbd08f59d7f006ea6d68",
       "model": "b6a8de46bb6700737b857b7ec900387437f74cd55ff6af7a35e591b130458638",
       "finding": "partial",
-      "note": "Side path between white and gray double garages is centered. The right house has two projecting bays. The game puts a narrow door at left."
+      "note": "Side path between white and gray double garages is centered. The right house has two projecting bays. The game puts a narrow door at left.",
+      "recheck": {
+        "model": "592817b9cf000d90b508cf73dfee087495bc665836a0723c162efe70c1920508",
+        "revision": "eucalyptus-1",
+        "note": "The first tan pair is visible beside the fence. Its side plantings and window proportions still differ."
+      }
     },
     {
       "id": "0074524",
@@ -18452,7 +18672,2272 @@
       "photo": "5546fc5f272b4953d38193ef6432c72e30c4ff2d2e8f51c32e7ac514720dee25",
       "model": "5c5162d7cb488485268e17deee9269adae05845052aecdeb5e43eeed7a0e4025",
       "finding": "partial",
-      "note": "The yellow paired garage is visible behind a pole and parked car. The angle along the sidewalk leaves the side stair unclear."
+      "note": "The yellow paired garage is visible behind a pole and parked car. The angle along the sidewalk leaves the side stair unclear.",
+      "recheck": {
+        "model": "4663c5846811cd22a015de9cd186ce7d0b7a949d98ef1d2613dfcbabe45c9852",
+        "revision": "eucalyptus-1",
+        "note": "The pale pair lies beyond the dark garage front. The street angle hides its lower level in the render."
+      }
+    },
+    {
+      "id": "0015353",
+      "segment": "5267000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2025-10-16",
+      "source": "aeca48752ee7d4bb936634f560eec2e3c56ce0dd8073626f1fc0938507dad327",
+      "yaw": 1.9047532,
+      "photo": "a92375ed3303c8d226166f0029829a3a86cf2c516b25985ca619127ab9b9c419",
+      "model": "c32cd249bec65e712f975041be6c6325583a0d914800359132f77b8c68779e78",
+      "finding": "mismatch",
+      "note": "Curved white corner bays, recessed entrance and taller central window stack differ from the straight brown two-story row."
+    },
+    {
+      "id": "0010463",
+      "segment": "5267000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2026-10-07",
+      "source": "9d3b0238e4a19c86c2bb58ae9735a59d2c9b163ad5698b17ab17720c912b19f6",
+      "yaw": 2.5880207,
+      "photo": "450c49c5db61d3a80013914e0af705bc535839f765d7ee5cbd9f539eac69dfde",
+      "model": "0daddbe19afbb4252cdf1fe503ec9dceb26b1790b85243594b6af553a7f30fa0",
+      "finding": "mismatch",
+      "note": "The shaded frontage has a pediment and parking forecourt. The model has an extra row of windows and trees across the frontage."
+    },
+    {
+      "id": "0174352",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2025-10-16",
+      "source": "bcc41154231ea731b79de62a30a660d7d66496b2416bebbea70b3711f5cffc3f",
+      "yaw": 2.8987582,
+      "photo": "fd343954dd034626abdf375fd96874d0922a1db76f54e60d1810ce8f387faba0",
+      "model": "c3bdb246ca4f222bb2908050937787fbbe17574433e3a594680fd8b9a777b2d9",
+      "finding": "partial",
+      "note": "A stepped vertical tower and round canopy mark the corner. The camera center misses the model so check which footprint carries them."
+    },
+    {
+      "id": "0021093",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-10",
+      "source": "350db8a1965b13ceb9cce2f556131ba862eeeac5810db53a8c8b9e7eb505230e",
+      "yaw": -2.6225866,
+      "photo": "1af8e97b58d6b3166793d90353c18e9787c4c308e67b30f4f48f30140f1d3b4c",
+      "model": "e7f2ddfb32e1f8094e86aec518bf88c52586dcd8c0a41888b4b6a7f8afad6941",
+      "finding": "partial",
+      "note": "Light projecting stories show over parked cars, but glare washes out the lower facade and the near right wall is clipped."
+    },
+    {
+      "id": "0087158",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-10",
+      "source": "2eacf07234d08746e49b86569b384e3847babc4d77f07d40ecc0b4e9f6ca629a",
+      "yaw": -0.322334,
+      "photo": "f9e5338c5a9e1eb06fdef74929cba2ad81d11fed31bd6cbb1b43fd418fca777b",
+      "model": "24a5203f913934af76864d5624eb5238acf7105d25c5e10d4272d3b9661355f6",
+      "finding": "obscured",
+      "note": "The left row is overexposed and partly masked. The nearest game frontage is outside the usable image."
+    },
+    {
+      "id": "0078599",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-10",
+      "source": "18848ebc25c31b421897cc8d4195bc959048bd5b407e493e78f2d029d0421e13",
+      "yaw": -2.5154607,
+      "photo": "bd9abaafb0b3d96fd378e57cabd412aa4d76ec28016b004481de52cc1904b9ba",
+      "model": "0388115c4449d9e7b534bc3bf2038dad391caf94ed663662a684b8479ac79a9b",
+      "finding": "obscured",
+      "note": "The road fills the center, with the row at right obscured by glare, trees and cars."
+    },
+    {
+      "id": "0051797",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-10",
+      "source": "8af11a54c047bca93552d85184965dde418ddefd91a956786f111ec57f66ac62",
+      "yaw": -0.2953847,
+      "photo": "a17523b0ec158e417fe089d156f1444fb1066318fc8692e2405e650429909093",
+      "model": "ea0b0515bdb363655d8529caadb3b9077b5e53f72592f046b5d7edf6c012fb9f",
+      "finding": "partial",
+      "note": "A small pitched roof beside a lawn is visible at the left edge. The street perspective makes the lot uncertain."
+    },
+    {
+      "id": "0075159",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-10",
+      "source": "de619d5068977aa3378ff2e0980f681df7dc367cd154b30a36cf31c58b286a77",
+      "yaw": -2.5856618,
+      "photo": "31d0d7f3b3b4030222e8a7bfae801258937dbee2696501528e89dc778d8699b9",
+      "model": "e5fbd0c36247179ce01ab81258ed4748ff1803238d447fc200f817543ea34839",
+      "finding": "obscured",
+      "note": "The right row lies behind cars and a fence while the camera looks past the modeled building."
+    },
+    {
+      "id": "0063670",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-10",
+      "source": "c3cd5fcf66c9f2af3dd317baac2e38b2822a2929d13794ccca12190f58c12447",
+      "yaw": -2.1120016,
+      "photo": "56eb1ce3e7e800ec6930a2e1d3f282aa3f88e62b81081d12478b4beed0ddda33",
+      "model": "de8a34824a02892b25737d4b869f0479f9c4fd2fc6c0952df40d0b6cd721d2da",
+      "finding": "partial",
+      "note": "A tan upper bay beside a pale gable is visible beyond the pickup. The black border cuts through the likely target."
+    },
+    {
+      "id": "0050179",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-10",
+      "source": "79e00cfdd0deabda4afd9568b5d9d08b5da1800515d3551161d76f0901e7cede",
+      "yaw": -0.3591851,
+      "photo": "e1d7e57616bc1398d9f7b677fb7af1946109f298f1d12650b08fea7ebc8ecec1",
+      "model": "f8cc8045fbc7b48feb12997187b5332aa2fcca977fabdcc96a83cf5c17e6cbd6",
+      "finding": "obscured",
+      "note": "The view crosses tracks and a stop line without a center hit. No individual lot can be assigned."
+    },
+    {
+      "id": "0025338",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2023-10-04",
+      "source": "aa6cc538a90907716f86637dd3f695116acd370f4be76a81df4b7b433f3669b7",
+      "yaw": -0.31201,
+      "photo": "d0865622b6d2531a917ed5cdc796ab8fec3fa3d712bdb911d2b2f4e17c3a8cb0",
+      "model": "5339cdaccfebc96b0277fa85a333497a6e67ae4f596e474cd0bc89254650eac9",
+      "finding": "obscured",
+      "note": "Two trees and a white fence hide the front. The corresponding model looks across a track junction."
+    },
+    {
+      "id": "0066349",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2023-10-04",
+      "source": "0ba9afa261d75709a9ce5ea9d3c8d68d9036ae01bfbfd1d6e84c44e22bbf51ad",
+      "yaw": 0.5568912,
+      "photo": "626797260c7e56655c4aa54cff580e43434d2743b3bbac936b4ccda3dabd7953",
+      "model": "507f08b890eb5d35d368f9ad4857e15705910a0a9b0a8c93ff5c9ecc4c4eeb87",
+      "finding": "mismatch",
+      "note": "Low pale green house with dark shutters, a small gable and white fence. The game shows a flat brown block without the planted setback."
+    },
+    {
+      "id": "0030784",
+      "segment": "5269000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2023-10-04",
+      "source": "0ba9afa261d75709a9ce5ea9d3c8d68d9036ae01bfbfd1d6e84c44e22bbf51ad",
+      "yaw": -2.3335769,
+      "photo": "8a6f359607e551c95b9b5309dca40f468dfc1b77e238398e00680d1b5f08f129",
+      "model": "c8941f870a60104b8da9f3820c70022f011656690ea5abde5b5afafbb1707418",
+      "finding": "obscured",
+      "note": "Camera looks diagonally across the intersection through traffic. The opposite corner is indistinct."
+    },
+    {
+      "id": "0054040",
+      "segment": "5269000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2023-10-04",
+      "source": "9c3547f976743cbc54a650862835c7b273427e4220ae8c08ee00aba6ce831152",
+      "yaw": -3.1018402,
+      "photo": "a42e6e35a001a78e911c63159dd90ebf9c670f663a4bd993e2f869ccbb126e8e",
+      "model": "f7d971f9d11f7626a2843b18e08a1309e0c6010dc6b14005cf536e8d75821dff",
+      "finding": "partial",
+      "note": "A dark peaked entrance and a hedge are visible beyond cars but the center misses the model."
+    },
+    {
+      "id": "0025331",
+      "segment": "5270000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "2f87a7b20f2243ef440a3faf9ade89da7c436a7911eebabdc99828acc2519d6c",
+      "yaw": -3.0399548,
+      "photo": "45eb8dc3ce497a1d003f78111e40849e40f7605ae86149410c2fe04ab7b658b2",
+      "model": "589d5602ab0bb710919bb3f513ab20728a7bcb6f74b0e75842cb1355bc7b70fd",
+      "finding": "mismatch",
+      "note": "A hip roof, tall chimney, raised entrance and continuous clipped hedge are absent from the flat game front."
+    },
+    {
+      "id": "0000131",
+      "segment": "5271000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "266ea2052d62b3e471e172ff20678b3aa052ba4edd24fb90acd70edc3fb7fea9",
+      "yaw": -1.4325708,
+      "photo": "65f5bb2fdfeb7e77fdfd0e8544331a117b749ff3a0a48fc2fff7c4d213500654",
+      "model": "fd4ec7ba7f91b5c1888a49deb071c0e0962b5fd9c34e11cee260c5236ffa1fde",
+      "finding": "partial",
+      "note": "The photo shows a long commercial arcade under horizontal balconies. Check the assignment because the camera misses the building center."
+    },
+    {
+      "id": "0028559",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "f5befb756b2f9f3c5233ad285e66d9e3255ef32496d5e8950fcc7cc0c62e057e",
+      "yaw": -1.4970835,
+      "photo": "0851e0f9f0842998f5b5dd55ca02999bf61bfe4fac4ac7e29d2dabdda7b268ec",
+      "model": "15a532e7d2b754983d3ce5741e9aaafe171592d2682839f6551c36bd7143cbe4",
+      "finding": "mismatch",
+      "note": "The white building has stepped wings and red tiled eaves behind a planted garden. The model is a continuous brown two-story facade."
+    },
+    {
+      "id": "0002825",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "11c4b80274cb75ba66ed8eeb9a9406ae7b8e17293d06911e5567823420f10dab",
+      "yaw": 2.9296597,
+      "photo": "715e8ed740548b260ae0fd31d080dfeb557587d4646229c737293724d7d01390",
+      "model": "b7a218a784f71c03ac3e29e8bdd3fe2bd75b184bf315975c0365299304052d9b",
+      "finding": "partial",
+      "note": "A tall arched dark opening dominates the pale building on the left. The camera points just past the building at the crosswalk."
+    },
+    {
+      "id": "0060751",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "3ec10b9c3193c611b13f3295cf0244d9c009601a60e8fa2b528c589ddc6bbb6d",
+      "yaw": -1.2744407,
+      "photo": "60ac966053ae604f864316c2ed301cc7787e46a141c7689dd1ff9781922338d8",
+      "model": "c52014fe7330fcba3830fb186e88ed8c1a9a1ae095e5b8486bb91876be670732",
+      "finding": "partial",
+      "note": "A narrow cream upper window above a garage shows between tall shrubs beside a white gable. Check whether the small modeled part belongs to the garage."
+    },
+    {
+      "id": "0035566",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "9aab50027f5d5cc8b18ef89ac7d35088a10daa8835bfc703dc0cb582575e1669",
+      "yaw": 2.9412485,
+      "photo": "a9cac32dddf18e1a3bde351e2459ef29910cfcff1db1c35e6799af2ae293d2f5",
+      "model": "5b195d4d9ee1cc306b6e084d249244302017b2e08188863f3257b98ce506d404",
+      "finding": "obscured",
+      "note": "Camera follows the road past a white wall at the far left edge. The near model is not centered."
+    },
+    {
+      "id": "0035121",
+      "segment": "5273000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "7257533ac774bb571c53b8621b2f92314b203ad021726b319c0eac832e70b4ee",
+      "yaw": 1.6581764,
+      "photo": "52fd5976de286cd4d0be20fd0e39da58550961968485e0dc925341c680ec00d2",
+      "model": "f696053cb32de67c97e62654bdc49a6e2b0f1dc1b3cdd0ccd0831835e073b26d",
+      "finding": "mismatch",
+      "note": "The white two-bay house has glazed garage doors and a railed upper balcony. The game shows a narrow door and two ground windows."
+    },
+    {
+      "id": "0045648",
+      "segment": "5273000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "c3af257465533c7bc35daaf3dae18e22e4bd775fb71e8f805a44f3f8565b5d37",
+      "yaw": 2.9613155,
+      "photo": "9c84b08523a118021cacc1f9d734cd1255adc784a52c7fc11e6def89f91ac199",
+      "model": "193f3bc067c340a1ee914fce0e613c18ba423ee19313730969fdba77ad17995e",
+      "finding": "obscured",
+      "note": "View down the roadway, with the possible orange front receding behind a parked car. No center hit."
+    },
+    {
+      "id": "0045300",
+      "segment": "5273000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "78492c40c28baaa22b1cee6b114bfdd33ef1da36afd5ebbbc8b0eedd1932a09f",
+      "yaw": -1.3414398,
+      "photo": "5263bf235d850cf973509462270778879ea36f12c2ed70f08fdd862ca5b5b301",
+      "model": "896355c5a9cae21e28a6a94b193bbe6a298e8f713efba8bffb541d6ed31a80bd",
+      "finding": "mismatch",
+      "note": "The beige corner has a raised central parapet, narrow stepped tower and low planting. The model has a flat roofline and uniform windows."
+    },
+    {
+      "id": "0001813",
+      "segment": "5274000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "b52059e70b5c7a844f3fb22dc748e44625b2944146e0cfb94415f4098575b9a2",
+      "yaw": 1.2883388,
+      "photo": "dd6bf00c64f619157261e57ff1bac715dc042ffbd4674126842b40e95ab7f4ec",
+      "model": "7249c94b923ab7a4c695d5c46a7e498631c9ffa390fb36f737082534ccb75a61",
+      "finding": "mismatch",
+      "note": "Long pale wall with a tiled belt and arched high windows wraps the corner. The rendered block has three rows of rectangular windows and blue storefronts."
+    },
+    {
+      "id": "0034852",
+      "segment": "5274000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "7c75c09743faa1eff712b78f6a8b331fff769fea735c2621becb5f26a27f98e9",
+      "yaw": -2.5411094,
+      "photo": "e3de9d30b03c5309caec638eeac71bf5db990082175bc87e20d3758af0ff275c",
+      "model": "faaeb0f11f9252ceee538f5ca0e4969f8b83b99f78e6b205794d2683a5e33558",
+      "finding": "obscured",
+      "note": "White wall with an upper window and exterior stairs is cut off on the right. The game center passes the target."
+    },
+    {
+      "id": "0037229",
+      "segment": "5275000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "5419516bbd4e0a890a5ad29f05a08750151d6c4a3fa3cec1b9f0058076f578b3",
+      "yaw": -2.9817386,
+      "photo": "eb0c53932c987c89c562f5b87214294e58f011c0d681b3fe44596715245a96e6",
+      "model": "93a01127930df9d95fe79983997842a901ff77dd45bb2094176c17870e31bb79",
+      "finding": "mismatch",
+      "note": "A tall arched window and decorative railing sit beneath a red tiled peak. Model has three flat rows of square windows with no lawn."
+    },
+    {
+      "id": "0096842",
+      "segment": "5276000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "7634fce5a869099bf719b72cd932cb0873f0894e2530ee9969e5ac26be63990f",
+      "yaw": -1.534171,
+      "photo": "8fd744fedf350f4f62bffddec8bf9791a61d9e03dc87643576f614447624e3b2",
+      "model": "426ce387ee43cd128aaae5cdb7cc321018eaa38bab9e9e8effc4adf5f6de6010",
+      "finding": "mismatch",
+      "note": "Ochre rounded corner with a tall glass block strip, raised porch and curved steps differs from the angled apartment-like grid."
+    },
+    {
+      "id": "0068532",
+      "segment": "5276000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "2ddb02982eacbd75d2767892f8746d8d69eaa75ea371ca723921707781a1bcc5",
+      "yaw": -0.3694644,
+      "photo": "86f6f89b9453420e05676d293647f2a4447f80f471c655e82eeb88c1038c0257",
+      "model": "352a91ead071e5f280fcfe0f38e580b341ae30b25f592b38fec3756aad9daee6",
+      "finding": "partial",
+      "note": "Steps and a tall dark arch appear across a yellow crossing. Camera looks past the corner so check the lot edge."
+    },
+    {
+      "id": "0021757",
+      "segment": "5277000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "beeea75b5e2a2374e2dd301a091d68a4c616460193dcd9e0e87f04e148e402e4",
+      "yaw": -1.4867124,
+      "photo": "36f7166aac8b995004de2beeb5954a3800d6ffa7851f55ba8d3b5223b809cabb",
+      "model": "bf5b90ce3bddb425083328e5c55aed35ce17f03d8aecf22205157e61922cabdd",
+      "finding": "mismatch",
+      "note": "Brown stucco corner with red tile eaves and arched side window has a raised entry. The game shows repeated two-story bays without the stairs."
+    },
+    {
+      "id": "0031842",
+      "segment": "5278000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "2d864c67b15c818106653f7ae609dd3174a3a5be3a63db8e700b24f535834707",
+      "yaw": -1.6484926,
+      "photo": "c588c9c7c22a0d60f49a6bde7d809ef94f8e83e81100584a001fe981e5f6b37b",
+      "model": "0047295807b20e8975dae7e091f2844bd3a48e81a12c2cac5f743357ee0f4803",
+      "finding": "partial",
+      "note": "A low pale green bay and wide chimney sit near the intersection. The selected front stretches much farther along the road in the game."
+    },
+    {
+      "id": "0039564",
+      "segment": "5278000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "6112d8fab03642573ea734825bcba9c9b60219a2c3be03034253426f66fc7b17",
+      "yaw": -0.4138869,
+      "photo": "3042c0233eeefe54c826f2bfabbd43c4f50c8aa69356e1d1ea3efb552fd72719",
+      "model": "706d54a494a42d9a015d071f47924e9b80939177dde107177a3914eccd3d729c",
+      "finding": "obscured",
+      "note": "Dense corner trees and a view along the road leave no clear match."
+    },
+    {
+      "id": "0000025",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "9b7a9036f133e2bd279cb5f47f5301f274b7bfc63dd5e82d69b29c96b553fc98",
+      "yaw": 2.0626242,
+      "photo": "87239692ada31fe16382e9ab617e6d25afc1baaddbf77a66e6d26ca49260cc9c",
+      "model": "50b51a76481134243834ef07096aee27003fd6f2cc154829f9a473dca3e35f94",
+      "finding": "partial",
+      "note": "A tall gray wall, red sign and entry canopy face the crossing. The modeled center misses the large block beyond the junction."
+    },
+    {
+      "id": "0033447",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "858fd25a28b7b10da5eaf5bfadcf5f982e3da351feb015e56394c220dd08e5d9",
+      "yaw": -2.9024066,
+      "photo": "0833740e9574284cc10860fd70153a57de927d2b83f1209659e05e27399929e4",
+      "model": "fb9bb6214f4832e8321f189bd7bd8cf6fdf289d9650746be61eb574c1cb7a1ab",
+      "finding": "mismatch",
+      "note": "The yellow projecting corner with a high chimney and small fence appears as a flat two-story wall with small lower doors."
+    },
+    {
+      "id": "0032808",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "57282bac187189f61a0086bc248ed1ab32909e9e530f237cb27fd4010d44c95d",
+      "yaw": -0.3783401,
+      "photo": "007c0c7c3c4c1ad41649156a9fb223e9f3e4bd4c87ceecbf08a737a73eba4c9c",
+      "model": "d28e77a37a2d5f5317174142362159bd17c8b242f2de635885f0ba826d5a19f2",
+      "finding": "partial",
+      "note": "A brown house with a tall chimney and peaked side roof is visible across the crossing. Alignment with the brick model is uncertain."
+    },
+    {
+      "id": "0169168",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "e7beafb8a0a74df0d39f4b55b1d986d9f2b64a9be44e1005f6c001eaa17e5cf1",
+      "yaw": 1.6708084,
+      "photo": "1f77c3c4697021143b15cc88ab6c751ea456169b2db068a091b05e514492ad06",
+      "model": "96f2c92af3146179890e772260e79035e706648c9a27bcd86653248c83375f40",
+      "finding": "obscured",
+      "note": "A tall blank tower fills the center with a fence beside it. Cannot locate the small selected structure in this view."
+    },
+    {
+      "id": "0169170",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "e7beafb8a0a74df0d39f4b55b1d986d9f2b64a9be44e1005f6c001eaa17e5cf1",
+      "yaw": 1.7383572,
+      "photo": "8e2eafe2f5a8216f8424b8d989ea3b3ed67d23a14b854a7e61c312b19bc7907f",
+      "model": "4459f6273b78db7048b6ae53cb1a1963dd5b4c269abb7466580380f534f9c24a",
+      "finding": "obscured",
+      "note": "Same tower and fenced yard as 0169168. The shot cannot separate the small structures in the game."
+    },
+    {
+      "id": "0060493",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "74b6a88436d60601ff564230ff7a8af6483a090320458b03e0d651177df76874",
+      "yaw": -1.4585997,
+      "photo": "5a142a6121f4686bb2d7c4e495cc7ddfa2588c4253ca99dbcdb5e78f7b462993",
+      "model": "10fa5d9f83b88a92350ec474e00270b8c62257bfde41064e5d96cb646ff4f51e",
+      "finding": "mismatch",
+      "note": "Gray corner house with a low projecting eave, inset entrance and shrubs appears as six even bays over two full floors."
+    },
+    {
+      "id": "0175183",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "a198da18efad8d13ebc6a7a5011801969cf69975f9721e4b8eaadba0414806ef",
+      "yaw": -1.3069933,
+      "photo": "6894a73293799ec2af1ccd58b249668133eadb5613fc452ea3cc7c6105ff1bc5",
+      "model": "faa3607aca2c42acdbe9e404c3593f228bcb7caa2cfb7aecf37aeb49411d2459",
+      "finding": "obscured",
+      "note": "The camera looks through shrubs beside a gray garage. The tiny object in the broad game yard cannot be identified."
+    },
+    {
+      "id": "0168715",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "7891c51ed47f1a80dade701fc689ebf0d8eff462ad871636384163e5dc1670fb",
+      "yaw": 1.7348389,
+      "photo": "ee779ffbf353a05e31e8b8e291301ca072b3dd59689a2e981deecf33062aec37",
+      "model": "babd93f626a1ba3869a1a5c91e89e50e294bc670a75160d314ed825ebeac7f92",
+      "finding": "obscured",
+      "note": "Trees hide the site behind a fence. White flat roof and banded windows at right do not locate the selected object."
+    },
+    {
+      "id": "0122967",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "bb670f245dd53fd6a6b79ef4d6394b9f0eb7f331790846033aaba215f1c8b405",
+      "yaw": 1.3209309,
+      "photo": "65dd5a8ebf5b3d905318def31d6cafe3ebdad99c0be2837f0a5c8c488e76f617",
+      "model": "20c2f69f42b6dd03d489d5246c57cf5411bea94c09b0487ad06bd4a0b612d6c9",
+      "finding": "partial",
+      "note": "Long low classroom-like building with rows of blue window panes below the sidewalk. A pole and tree obscure the selected end."
+    },
+    {
+      "id": "0123401",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "bb670f245dd53fd6a6b79ef4d6394b9f0eb7f331790846033aaba215f1c8b405",
+      "yaw": 1.7193442,
+      "photo": "4d24b276ede0cdf37f50caec19155c1472a359b042411b627193699f2c986571",
+      "model": "129a85d8ff2fe5108356e9342a226b50fb1257b8ace28e41cb3274ca5ca258e5",
+      "finding": "partial",
+      "note": "White low wings show behind fencing and a narrow grass strip. The view misses the individual model center."
+    },
+    {
+      "id": "0120174",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "c6de16de3df07c94b0c0004e1e321bcc027f672e1b74ba1c31501101071339aa",
+      "yaw": 2.1438162,
+      "photo": "d4add9a74737e8d0dddb5b4880e19033e01086227ca8713bc98dca547a8bb7d2",
+      "model": "eab35f044da30c4c8f8f35ce411e86e67dbb7866e80455f040152c69aac8b043",
+      "finding": "obscured",
+      "note": "Fence and large tree cover the center. No exact wall can be assigned."
+    },
+    {
+      "id": "0121546",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "bb670f245dd53fd6a6b79ef4d6394b9f0eb7f331790846033aaba215f1c8b405",
+      "yaw": 1.9584701,
+      "photo": "801bb98f983627acf070cee1248ed4cb1b27781ae58344d6565a61b79e3a487b",
+      "model": "44d5d52cce705cd5427d2efbc37365e1f2d3fd384829cff972ab92422feb2854",
+      "finding": "partial",
+      "note": "The pale repeated wings sit lower than the street behind a fence. Their junction is indistinct behind the pole."
+    },
+    {
+      "id": "0121500",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "47582b2f8a69973a5346fb7b39795eaf4782a2c242e92ee9d8cce1fa27ce627f",
+      "yaw": 1.760455,
+      "photo": "f94f0378903382a6c939712771cab1021b848ca17647443f27a81f99103f1645",
+      "model": "67a7504fe0648bb2ec69a7337c6abb9cf331d96d1d49917464f3084acf5614ac",
+      "finding": "partial",
+      "note": "Paired banks of blue windows sit under a long shallow eave. The fence and sign obscure the base and the camera misses the selected unit."
+    },
+    {
+      "id": "0118262",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "2223db89122dc6b3812ffe18f847a6c81945caababf3954d3975172f53a45b2d",
+      "yaw": 1.5537725,
+      "photo": "0291eb20668825e0abf34946e04375f15e84947bc29ec22220e85794a6bbc27c",
+      "model": "622631c69c360ffcbad1b6ccfd3dd7df902611ce877bf63f120d995597e753ea",
+      "finding": "obscured",
+      "note": "The frame centers on a fenced open lot beside a pale wing. There is no clear matching front."
+    },
+    {
+      "id": "0118267",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2020-03-01",
+      "source": "d52cf2d50ee300a73cb0f90e7571084a3b80254cbd6b2b6d6167dcb399058e94",
+      "yaw": -0.9022285,
+      "photo": "6187c7fdba83f24d13d392494e5d7cee22dfa846728951de9263f744ed87d659",
+      "model": "38404c49fc24904a8904545b4e2528648ff762ad2b837e2b466673c237b83054",
+      "finding": "obscured",
+      "note": "Dense tree canopy and a masked foreground cover nearly all of this view. Check the site from another street."
+    },
+    {
+      "id": "0120146",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "17a620e02ef9159710141ee442dc5dae5a8e0299c3e4ee8d8502f0ce8b93fa9b",
+      "yaw": 1.3020591,
+      "photo": "aa32bb66b3467d0167127586d937924b83048a79908e48daab63568c6c1d0a6b",
+      "model": "dfd396924e9e50be81075a46c8183cedf24c7d12261ef3928efeadadc8d3ed40",
+      "finding": "obscured",
+      "note": "The stop sign and shrubs obscure the fenced yard. No individual front is identifiable."
+    },
+    {
+      "id": "0118868",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "b8ea27bcefd8658985ccee65b1f17f6f84c571683b19d4ebcfffe2229d9dbb4d",
+      "yaw": 1.6609955,
+      "photo": "318e145691b7afbed158307c05599f72057df63469d9f4c60cbb1db7a77ff04c",
+      "model": "1179ecf870e48387d42eeb93e06a300bb6c4ddca42208846c4d3bd73f0a05d83",
+      "finding": "obscured",
+      "note": "Trees, chain link and a gate fill the view. The block in the model is across a large open area."
+    },
+    {
+      "id": "0025039",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "775e41b85002b737d8c7c77fa93c0b700e494a1a426439123dd2199495ae80c3",
+      "yaw": -1.2713381,
+      "photo": "8c55d3428777829f2594744770748585e26da9545b618e507c62619b616822c5",
+      "model": "9ffaf5f1621bb45ea7ff91f54131263008ea9aa90ef327b7a8c2a4c9725a8d74",
+      "finding": "mismatch",
+      "note": "Low corner roof, red entrance steps and a garage at left are missing from the long repetitive two-story wall."
+    },
+    {
+      "id": "0118869",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "2223db89122dc6b3812ffe18f847a6c81945caababf3954d3975172f53a45b2d",
+      "yaw": 2.1312241,
+      "photo": "d89bfdb1c62ef5d8d85e83a4f5c471afc413943bdbd623386d17903266d94f61",
+      "model": "fa91e15f04757b543bcb9e687be59e4e7ed8ed840eeaaf3d338a2d5410489738",
+      "finding": "obscured",
+      "note": "A vacant area behind fencing is visible between low buildings. No clear match for the selected footprint."
+    },
+    {
+      "id": "0004024",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "135948198394d5727ef57c8e9b28adb1eb3c5b97b68d7ffc8bc2cba2575cde78",
+      "yaw": 1.6507257,
+      "photo": "43dc018695c28b69e306d34aa161e6b522a3c8756fc68b99207fcb339baf0cbe",
+      "model": "d49d7eef16a350a27c6f8249d73d9a0072bd3fd521e2dc73e3e9afd3ca1e53a0",
+      "finding": "partial",
+      "note": "White building with high windows and a broad dark opening appears beyond overgrowth. The game centers on bare ground beside a low row."
+    },
+    {
+      "id": "0019922",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "3201c1e65fdf59b6ea643d953a0c3ae621b79f18edfbca44d2eaf3efd40572ba",
+      "yaw": 2.4087523,
+      "photo": "e39b7f5c56bdd4e4eb13e6860ca25cff567035adc5827a4b9b23817db6d4d7a5",
+      "model": "e24f4554c5b441529f58788251d90e2c46494187f4274fd7191e1e4ff67bda68",
+      "finding": "partial",
+      "note": "A low fenced corner and parked cars show beyond the crosswalk. The target lies outside the model center."
+    },
+    {
+      "id": "0024226",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "d84413ea03981079380ef469df72a285bbdaf45107df3db08608ebd270128883",
+      "yaw": -1.341102,
+      "photo": "baad27f030211fdaeb5d1259601a9183cdab7bcbbe4b8c9c473215c77d0e7c77",
+      "model": "09f572dfc21f87e1491a9edffdd2f310df8964d3f725e6b9565b13d00fcd393d",
+      "finding": "mismatch",
+      "note": "A stepped roof, off-center red stairs and a broad horizontal window are replaced by two uniform rows of windows."
+    },
+    {
+      "id": "0030922",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "0c1375ae75211997ed6e54014c70088cf346062e73aff30cdbb011fc59442abf",
+      "yaw": 1.6335448,
+      "photo": "77b8ec695011a67057fc65c47fde24f1ae6d4f77adc5db0a931efc4cba718ddf",
+      "model": "20e912ffd4a77ff0eba5384503c7171afbb9cc8f9078310a884678490bfc0e1f",
+      "finding": "partial",
+      "note": "The camera looks across a wooden fence toward the edge of a light garage and red surround. The modeled front occupies most of the gap."
+    },
+    {
+      "id": "0028012",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "9abd104020c9de139cef7b96a693f1b780be0b45ec63b32a27ce1bf67fcb575a",
+      "yaw": 1.5283511,
+      "photo": "89078e42a053027abbbd50f42f965f3187904179f4d82538fbfec6f3c9890310",
+      "model": "d0c51ffa3c236395e5066526d0fe8cb077c3a34f4207651bf210c418e045f061",
+      "finding": "partial",
+      "note": "A double garage with red trim, side stairs and upper grid windows is visible. Check the lateral shift before assigning it to this model."
+    },
+    {
+      "id": "0071480",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "69c240fd6bfb4c933300ffe2a0406fb3217c2d8241a7ab1338424750bea4a9a8",
+      "yaw": 1.7231735,
+      "photo": "e5322fcdd9b31ca755063de87073cce2da7616f8e6bd7f6991e56179eb194caf",
+      "model": "ca397e5116af8004292ba2fd8b1549dc7f1d16570cc42dc37e359e6da3a3a4fd",
+      "finding": "partial",
+      "note": "Two white double garages and stepped upper bays are visible on either side of a gap. Confirm lot alignment with the selected red front."
+    },
+    {
+      "id": "0015353",
+      "segment": "5267000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2026-10-06",
+      "source": "df4a35ddbd4b8cb7d8231939aa6a40de5c9eac35e981ae3e6319b57a1754d1d5",
+      "yaw": 3.1024669,
+      "photo": "c34d890a2187ec379f7764e2ce1cd81dce43b73167d041e6c674e2898579f7df",
+      "model": "df1f3090fde6eeb69329ace53916b0e96d986c2337b06b3490cba20ec3df2d4c",
+      "finding": "partial",
+      "note": "The curved bay beside the tower is visible behind traffic signals, though the center falls in the intersection."
+    },
+    {
+      "id": "0010463",
+      "segment": "5267000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2026-10-07",
+      "source": "b21b02d880b68297b99266c0aa367bcbcc72136d33201a9f01ca747865659be0",
+      "yaw": 2.7211771,
+      "photo": "15f4255e7408030d1688c194e5c892231fff367c68dc4b9a1d3c685fe0636621",
+      "model": "d859e587e1e714fcbc8af5a4e964b431a6f77f3ac8ce3566921f77232d1b0d64",
+      "finding": "mismatch",
+      "note": "Angled parking and the shadowed lower level under a long horizontal band are missing. The game has a row of trees beside regular windows."
+    },
+    {
+      "id": "0174352",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-10",
+      "source": "0be418411f1ec4534e9b3d16715b5acb0ede2d467f8e321e0adbb2680fec66a7",
+      "yaw": 1.7757665,
+      "photo": "2fbc03afb5cbe74564baac6e9f0c637dfecdd8b286788afca1bed17c8b81aad9",
+      "model": "e632779eaf545d357ca233279ef3a59f0492fab61c733013a8ede3bceea35959",
+      "finding": "obscured",
+      "note": "The wooden fence and car hide a nearby low green wall. A very narrow tall block occupies the game center. Check the selection."
+    },
+    {
+      "id": "0050179",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-10",
+      "source": "593a747fde0fe28b47e20be1a9eafd6430955f87e5552ad3bf8887ba6c5bc07b",
+      "yaw": -0.5038705,
+      "photo": "852d80109ac0ca02ded52c9af466d48cdddd287878019463799cd2d734c79a59",
+      "model": "6be21d72d4fbf3187e207b0fc6293d0c0549e8a6d6f7d09015c5a7391bf164c7",
+      "finding": "partial",
+      "note": "The image catches a yellow low building on the left of the tracks. Confirm the position against the much taller game block."
+    },
+    {
+      "id": "0025338",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2023-10-04",
+      "source": "01989521e31936bd9a448edab1aabac82d138018b2000c661a7c43f344095141",
+      "yaw": -0.4671988,
+      "photo": "17167331527fab21b68c3b2c1f9e4c1186f3b0e475982841a502a37ff4c893a5",
+      "model": "bf7ece453644c0f8bfd945b47a33d47298c00c505b27b3fa644c3d0e7e952d4a",
+      "finding": "obscured",
+      "note": "The picket fence ends beside a low railing. Trees cover most of the site and no model wall is centered."
+    },
+    {
+      "id": "0066349",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2023-10-04",
+      "source": "de55164e293cf4d292385f306c732ae1d4a526d454b83f211114f45f6ae31785",
+      "yaw": 1.2538891,
+      "photo": "f5817ef821958e7ad66e14c1813e994de405252ca1a55d6edf0251a5fe1f7884",
+      "model": "214cfca40cfcd38d0cbe6699da807fa355c9ef669a0752dda7cb7d214885a8cf",
+      "finding": "obscured",
+      "note": "Blur and water droplets hide the far corner and its light-colored building."
+    },
+    {
+      "id": "0030784",
+      "segment": "5269000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2023-10-04",
+      "source": "70b82ed04a05d562522cc7026a34646aafa7461022588dac74f5f64fbf372876",
+      "yaw": 2.6936902,
+      "photo": "d737b42e4c1e965fca33f1e7494dd81befbaa5e4fefe63deae4e7fbf1d21265e",
+      "model": "87a3f189f18ed4e69f39ea708fd5a13f10c5a8619054f91e711563faaf4ac33f",
+      "finding": "partial",
+      "note": "A steeple stands to the left and small houses to the right. The view crosses the median without hitting the selected wall."
+    },
+    {
+      "id": "0025331",
+      "segment": "5270000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "72e8d0b27bba05cf74b4053989b9a8c6ffa95c022b3339e218ecc351392dd2c3",
+      "yaw": -2.8666532,
+      "photo": "a67f13647c1aecbcf92d8a4d193012cc9af8ac9d2efe424b10b9ae646797503b",
+      "model": "4c5a029776b570284b46fc79d9fe1a614793d355e612f4bd4d1bd49654a9289f",
+      "finding": "mismatch",
+      "note": "Both sides of the clipped corner hedge and the projecting chimney are clear. The rendered wall has two small doors and no hedge."
+    },
+    {
+      "id": "0000131",
+      "segment": "5271000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "7f5e69626eb9f3aa01819488fb42b842ce4711526ae1fc8eaa8111a07f4651c1",
+      "yaw": 2.8124697,
+      "photo": "2dca549df526aa20d3b58f23b8b4c32e1d5f88d6c222ee3d9dba8705386516eb",
+      "model": "7186ed6629fd370acbcb4983ba9e70d2ee11b8b4e3bcedfcbe273293d16e02de",
+      "finding": "obscured",
+      "note": "A tree hides the left wall and parked cars line the road. The selected building falls outside the center."
+    },
+    {
+      "id": "0028559",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "c084dd4e37f4ac622d11fafa88008531eaa119d24534fc3e832dc7c047e6a33b",
+      "yaw": -1.0200473,
+      "photo": "30b1bb94860fccd8339e34d8697336cf70441dc7b8858fb301aefe33d295eed0",
+      "model": "ba4e7faafe5bdd9397baa1b4f3c56497bc0887798d1c55bacd5555ff3e0d7be3",
+      "finding": "mismatch",
+      "note": "A second viewpoint shows the white stepped wings and rounded right bay behind a hedge. The game corner angles inward."
+    },
+    {
+      "id": "0002825",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "6e22693025f911ea572a6a15c6a41247583fe8095b37581b0a331e5783c4ff1d",
+      "yaw": 2.8543525,
+      "photo": "86b954a7021da51a5d58503b7c98c7c1583f808049402bad53ce06b32aabffcd",
+      "model": "94b4472f7cda3c63c8f99599c4a3d17c1d68f790d7c2f4cddc2b9865fde7e458",
+      "finding": "partial",
+      "note": "The large arch near the curb at left and side wings can be seen together. The game center passes the building."
+    },
+    {
+      "id": "0060751",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "d9f1e785c437aba8138d2f3177e968e5f2cf8902755cc0aea000c8f7dbd7105a",
+      "yaw": -1.8510251,
+      "photo": "20adad585467398017e95b9f25ef9a0d619f8ee3fecff22b4d2fbf907ec90413",
+      "model": "ff4bebc3175234f4236f731f700a3ca68467af7c8bd2668dd146ddae0774ee8f",
+      "finding": "partial",
+      "note": "White double garage under a shallow gable is visible beside the cream house. The selected game footprint is not centered."
+    },
+    {
+      "id": "0035566",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "d1898029d37fd38e602c5e19a8591a52a9ede7624ac680d476335ea0fb560eec",
+      "yaw": 2.8060902,
+      "photo": "64a98b41cd2da73c964bb6ae1adc6f7909caa1ea0dd28c6bbf23319d3b9b49cf",
+      "model": "4a7d149a1f5600509ad246d1af32539824857fa1b33c931c0395486ff29f935a",
+      "finding": "obscured",
+      "note": "The camera follows the street. The near facade is masked at left and only the next white building is visible."
+    },
+    {
+      "id": "0035121",
+      "segment": "5273000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "bc8f75401901451477cf7da278c34bb164d718bca9127029c86f827b48239021",
+      "yaw": 2.9466947,
+      "photo": "0d5a4fd6c5ef5e404ed73a618c91c66e85541c6e2102cc754ee18390e99f8640",
+      "model": "3437c8076458c9da8b7ffc0539c0d763f2cb188e5f83880b40a3170780831196",
+      "finding": "partial",
+      "note": "Oblique view shows the white corner and first garage, partly behind a pole and outside the model center."
+    },
+    {
+      "id": "0045300",
+      "segment": "5273000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "bc8f75401901451477cf7da278c34bb164d718bca9127029c86f827b48239021",
+      "yaw": -2.4456679,
+      "photo": "a367bf529d53c177a03b2047736066888efe58dea73008dafaf5942df1a45f96",
+      "model": "4d636fc43537fc96fbc8fe7daf01194adb1ba7dabaa95ffc3d00d35131dcea52",
+      "finding": "obscured",
+      "note": "Right edge cuts through the wall with the tiled roof. No clear front is visible near the center."
+    },
+    {
+      "id": "0001813",
+      "segment": "5274000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "6c5c05f30797bf582cd72faad2b7115fc6806543f8bc627f2ddb220358d39591",
+      "yaw": 1.7854816,
+      "photo": "6ceba3b10c528f4807daa674495bb296a32f2f7d14c309725c082ec1033562ac",
+      "model": "a1fb1c2183eddfb389f6eee32ec5f82237443fc0495d518d5356e622ba070e1e",
+      "finding": "mismatch",
+      "note": "The closer angle shows stepped roof heights, narrow arched upper windows, clipped shrubs and red tile trim. The game has an apartment facade."
+    },
+    {
+      "id": "0034852",
+      "segment": "5274000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "90fd25ee9fa6eee1db8d6db57c55d0254c8f0683025cdffe8cb20f2607106762",
+      "yaw": -2.4229894,
+      "photo": "07ac3f304dd652a918c36c91cc9c0755705610f98d6f47d8ae7689e00d2f0509",
+      "model": "e93774b0722145433241c1ac59a62c68ccd93a3755f0592fc0e8a4aef7ee076c",
+      "finding": "partial",
+      "note": "A light peaked front beyond a planted corner is visible. The camera centers on the crosswalk."
+    },
+    {
+      "id": "0037229",
+      "segment": "5275000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "a0d460c2a537310993daba2914feb45e287f468e4b31212237d7aedd3e8e52a9",
+      "yaw": -2.4477241,
+      "photo": "0ea9768238e45e93df4524c773edcdff6859b7378dc185401cbb18ad3b6c471a",
+      "model": "5c01b59e2c04db0df3607c4d9d5196d296dd90def6765784ea8fbd2689c762de",
+      "finding": "obscured",
+      "note": "The dark clipped hedge hides the likely front on the right and the street takes up most of the view."
+    },
+    {
+      "id": "0096842",
+      "segment": "5276000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "aa6a2884bfc29d4f0ed911e520bebfdafd40f8cfc2c7cca93534d2ad71664c44",
+      "yaw": -2.4625997,
+      "photo": "78b4b7d0c92a24ebda6c80f01e24168d4572fa6eecbeebada851c743d450fc71",
+      "model": "750a83e2ebccc0f11526285d3a3c5213385d7ef2936a7848740de6d74006257e",
+      "finding": "partial",
+      "note": "The ochre rounded corner is visible from farther along the road. A dark vehicle masks the right entrance."
+    },
+    {
+      "id": "0068532",
+      "segment": "5276000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "76e6e7c4884ecfbab0a385e115b59454f5c9408bc310cf865abe05f72cc7da69",
+      "yaw": 0.1255291,
+      "photo": "a365d2bed7a49683ae8c0cbce12a7457dacbb5aeb4e19ad72997d7a14351ce09",
+      "model": "cb63538690a4f8cfbcbc256d50c44d0e26c66e187a31c3975d425b811ef904fe",
+      "finding": "mismatch",
+      "note": "The cream corner has a large arched shutter, side steps, red roof tiles and a low hedge instead of two full rows of windows."
+    },
+    {
+      "id": "0021757",
+      "segment": "5277000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "ddc47b0ab737aced41b7a6b42c7be738f9de5433427d4af2610850fa9280ee38",
+      "yaw": -0.4507494,
+      "photo": "2b48d13e0197d23493f593455eb8ef0e7ccf19e7208388e3c1ab49df6428a607",
+      "model": "cfa40934ec7462fcc9f9a5f984ea83d9d5d42e31f5a4dcbba97f0c09a169bfeb",
+      "finding": "partial",
+      "note": "A tall exterior stair is visible down the side street but the foreground garage belongs to a neighboring house."
+    },
+    {
+      "id": "0031842",
+      "segment": "5278000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "fb7739ddbb9f3844e4b6f08bf279de13bff17c4da4bcc51d86f6a55a4ea76e09",
+      "yaw": -1.3338372,
+      "photo": "bd11b08e7314e5a6644046b6e28b105ff444c8f3b650685e65a1875c599a92c1",
+      "model": "659da4fefeef3ddf25faf0b9c6290f3144f47f1a78295de46b2a582dae0ec9ae",
+      "finding": "mismatch",
+      "note": "The green upper story projects over two garage doors and a planted side path. The game shows two rows of windows below a raised rear block."
+    },
+    {
+      "id": "0039564",
+      "segment": "5278000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "2f0db2786535fa0e5233369df12b7294a4863842baa8f68eef189b9d14ec243b",
+      "yaw": 0.7437103,
+      "photo": "71fa929305486ce1f8ff1313805d42886843a6bcffe7199ba68a97638f5389dd",
+      "model": "71d0188f68beac321775093ff814cc1279d992e223b5ac89636ad3d8496ac547",
+      "finding": "partial",
+      "note": "Two narrow fronts have a black garage and a white garage below separate balconies. Confirm which one aligns with the selected building."
+    },
+    {
+      "id": "0000025",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "8d3111dbae3df8becb2d8f0e4ca83d34a36c2e7d15948a792c823f76419c8d5c",
+      "yaw": 2.3432448,
+      "photo": "1969f32d5bba1594b16db9e29c386e3654b3829e69e286f8c5cf445c783dfef4",
+      "model": "f95df5af5046a54535a2eaf4a701f9803e5ba429a6931525e278abb4559ee579",
+      "finding": "partial",
+      "note": "The gray hall behind the hedge has a shield sign. The render centers on the road and only one panel shows a light facade."
+    },
+    {
+      "id": "0033447",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "dba1d46830d69aa8af1b29b7728e330b0f33dcf6909e1d6645c9f4f14ec9049a",
+      "yaw": -1.3816118,
+      "photo": "35723390020e6f25304246d46d59938ee7932c6ecd3f8e7454507644e10c101b",
+      "model": "da402c0fc65e9914c973cff0010954caf019239f753f1395ee6290b509baa536",
+      "finding": "mismatch",
+      "note": "A second view confirms the strong chimney, projecting yellow bay and picket fence around the curved lawn. The flat game front meets the walk."
+    },
+    {
+      "id": "0032808",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "00d3d89ab68bc2133d9367e5ed0bf6a44e54beede312b544e419ee4d00251d91",
+      "yaw": -2.676909,
+      "photo": "91826847b52d16f1f6bf5d365cf1abad163cbbfd0bf028345760d60185a63241",
+      "model": "0952741eb0be1c1918be8cc102f36d4e59ed0e7810d7a94c125c5b8dcbfc37da",
+      "finding": "obscured",
+      "note": "The gabled house across the intersection is partly hidden behind a signal and the center misses the model."
+    },
+    {
+      "id": "0169168",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "c599258d1c168021fa19bee15dc2d024603aa7b0df1091d25d6f0394df07d71c",
+      "yaw": 1.9038692,
+      "photo": "1ec82ca41d09875bb69c9f83eb1eda3963a0c481aec3cbff135ac3577bd88e8e",
+      "model": "c66775689738bd81b10e2eaf3f06a5c86afc3df62f32ce4fef2beb633b20fc4b",
+      "finding": "obscured",
+      "note": "The red door and tall wall are clear. The fence screens the small lot behind and the camera misses its model."
+    },
+    {
+      "id": "0169170",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "c15e56d80f9aba21bf7d29b297623910b07ae30a081868812a8103cffa731136",
+      "yaw": 1.4360733,
+      "photo": "2a646d99508fe70ed5d2be29215b0df214020e6b1e7c31e4dc2b3227a655ddb3",
+      "model": "933aac02222f3b205878e241640647ac29f75b9147d780e38e2fb0f6f998d78d",
+      "finding": "partial",
+      "note": "A small pale shed or enclosure behind the chain link sits beside the tower. Cannot pin it to one of the several small model structures."
+    },
+    {
+      "id": "0060493",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "f35918faab0a806b8f160172262215aa3212d156eb2a5d37ba248dfad7eef59c",
+      "yaw": -0.3884123,
+      "photo": "6c7ca37df2d7ae93060a3b048d22622727ff31ca0a81e6795c106b00fc46d691",
+      "model": "37ac0cfcbe81d40d966770dd0ab0c9ed1826297c9872a555a75a25c8673b50a4",
+      "finding": "partial",
+      "note": "Gray upper corner bay behind the fence is visible, but the selected model is outside the center and the garage is too far away."
+    },
+    {
+      "id": "0175183",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "efd2bfa1952135c4e64d95f95004f032d8eb60784c6c2fe91ab2c924a38f4c66",
+      "yaw": -1.5258388,
+      "photo": "be157d2c0e5b4b01740e409122b1a7105107f6bb388ff5a5c4937165e7428bc6",
+      "model": "a5eff6b242a313b8a9b81061a0272240555be1f2961c47d8850dcc933a524b01",
+      "finding": "obscured",
+      "note": "The gray house and large white garage are visible behind the blue car. The small separate model is not identifiable."
+    },
+    {
+      "id": "0122967",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "aa8c8eeb67309dfebd7868c5ef23e7a39e33b3fb86e5d4463ed1cc6d03d7706e",
+      "yaw": 1.7773068,
+      "photo": "3fe54a02a408df3e7c26c0941c0129bc2b01dc1c94864dec88c64f0e3657e7e3",
+      "model": "6db2a0b2129aefff4eb2577a08e49048f159f9faf54ccf448f4eef0b85ae8f3e",
+      "finding": "partial",
+      "note": "White low wall with blue window mullions and tree at center. Camera overshoots the model roof."
+    },
+    {
+      "id": "0123401",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "aa8c8eeb67309dfebd7868c5ef23e7a39e33b3fb86e5d4463ed1cc6d03d7706e",
+      "yaw": 2.0883968,
+      "photo": "3cee258fce1f65b42a1f6b0f4f3612d2f6fc8fd3e56142c3e25308db38c49c84",
+      "model": "a84ac9ded8be56a48ed2c4cfe5fba84d1f3be0613ad29b8cfb5f5593501f14e0",
+      "finding": "partial",
+      "note": "The narrow passage between white units is visible beside a tree. The model looks over the roof toward distant blocks."
+    },
+    {
+      "id": "0121546",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "47582b2f8a69973a5346fb7b39795eaf4782a2c242e92ee9d8cce1fa27ce627f",
+      "yaw": 1.6141338,
+      "photo": "3ca06606a6604cbebdc1470eaf13c9af74ef594f19d7b91a3e3a0600d6dab979",
+      "model": "30f02b260d2867b2092860e872d058ad5bbe6c1efe3fcb2c78a812498d962792",
+      "finding": "partial",
+      "note": "Individual blue window banks and a dark recessed connection show behind fencing. The center misses the low roof."
+    },
+    {
+      "id": "0121500",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "ccff9eef7ec134f1d723ed9cfaafe5f39800ec343df2538228ffbc08dc7768b4",
+      "yaw": 1.571994,
+      "photo": "4f10cceafbf92c5b9c2a3c5192e5950aaf2e4959fd193a56aa8392ee73d3eb96",
+      "model": "36d70e7c23b4c50f5258d4bc4656f5fe4febf30330c54a2d900aa89c2bd087a2",
+      "finding": "partial",
+      "note": "The sidewalk and right end of the classroom row show next to the fence but not the exact footprint boundary."
+    },
+    {
+      "id": "0118262",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "3a4d84177da00e0f9e4013c8f068a0fffde37f44c2ff3938e963b8a162d515a2",
+      "yaw": 1.3726535,
+      "photo": "c1e4a2a5a95b27367694c16cfa9735582511b3628bb68b1dd16a3574c9a4575d",
+      "model": "915908e0fb5844920808de9210975110d3006cc7af1417ab2dd91cce9951298b",
+      "finding": "obscured",
+      "note": "Blue wall at left and bare lot behind a closed gate. No centered structure."
+    },
+    {
+      "id": "0120146",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "47582b2f8a69973a5346fb7b39795eaf4782a2c242e92ee9d8cce1fa27ce627f",
+      "yaw": 2.2398782,
+      "photo": "084ab197986ef1bb68f5bebd2cc553cfd9b403cd18f5f507af909d6130458b97",
+      "model": "e0a314fc0a9359c80ba3e27fb4c52a89a4adfb7fb79275f1a36754fc0f835ebd",
+      "finding": "obscured",
+      "note": "The low wing lies along the bottom of a tilted frame with a large black mask. The model center reaches a farther building."
+    },
+    {
+      "id": "0118868",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "3a4d84177da00e0f9e4013c8f068a0fffde37f44c2ff3938e963b8a162d515a2",
+      "yaw": 1.8634084,
+      "photo": "2a030d14bb8b9d6fcfb67f431a3125050fb921e5e1acfecbda3b2eee1bfb34f1",
+      "model": "5a6a905165e014499c0229f15e8bf8ddbca7ecbc5ea60f281e6529cb50af29b1",
+      "finding": "obscured",
+      "note": "Gate and tree again. Only a narrow part of a white wall is visible at right."
+    },
+    {
+      "id": "0025039",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "e6fa01d773727bf4be1d9c24c3a6c26116fcbf1dfe930df27ed6e7cd3857cee6",
+      "yaw": -1.6729263,
+      "photo": "0b65d898a684972aa465c02221bbd371bf585d4d169500747f74bb357ca2a4b3",
+      "model": "3eca5842405475c43b24234dfb865945a9ddadb871ec00a96bf99bedbe0a7684",
+      "finding": "mismatch",
+      "note": "The two garage doors, central steps, low bay and grass strip around the corner are clear. No equivalent openings or roof steps in the game."
+    },
+    {
+      "id": "0004024",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "5a07936f88ca741dff2a128b7df73fdc9fdd83b60995cab5c671811316f51608",
+      "yaw": 1.9206606,
+      "photo": "ab8d8e87c05dfd0d3423b3bb612cc15f9aa30fd150e5a7af3f3edc9714a83089",
+      "model": "f74694e031e00fa2437bf497a15264caab9f6f7ccfd9a78b809d26cd24f378a2",
+      "finding": "partial",
+      "note": "This view shows a wide dark recessed opening and a pale chimney beyond the fence. The rendered low row misses center."
+    },
+    {
+      "id": "0019922",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "f49b54fa215f881b149b837ef1a88956cb3677eaf4fe41f317530e3ec9832d50",
+      "yaw": 0.5296815,
+      "photo": "02142ac3b111a378f6658491d0e6fe45a4d6de9df374d23a87d8d5dcacc748a2",
+      "model": "b1763c6423f57fd6e85e58780a6eee56be69944bb0cb841196664c85838d4fce",
+      "finding": "obscured",
+      "note": "Parked cars mask the long fence at right and the camera looks along the street past the selected lot."
+    },
+    {
+      "id": "0024226",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "ec4fc60ea39a15fa3f9e465f7a0c75186707fdb31d58910ceaee0862503651ca",
+      "yaw": -2.541011,
+      "photo": "ad2baa3ac3632c87389d1e6f6cf677d45ca663e6b8829c5846b3161a0ca1773b",
+      "model": "a8f3b88c6853f5eb698a3f411325894c8cdad84a6bac404af3ab143cd769828a",
+      "finding": "obscured",
+      "note": "The intersection dominates the photo and the near right wing is clipped. The game center misses the building."
+    },
+    {
+      "id": "0030922",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "2f7ea68edceefc36051b26dbf1c95833a2ada225b223055a3b155cf915f1762f",
+      "yaw": 2.7483206,
+      "photo": "8b43130fd7b6b5e2c112dd0a851a0ea7e6b1020e444523f26651ac5dd2fdbafd",
+      "model": "925a67f2e04264ebdb0caf4fa5b768086f4f7bcce836b58531c6691e048bc8df",
+      "finding": "partial",
+      "note": "The cream double garage is visible at left behind a parked car and hedge. The relationship with the modeled left edge is uncertain."
+    },
+    {
+      "id": "0028012",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "8cf8a875ecf6a9716c2002edd4e53236e739d1188ecc7c1fda3a363a5fbfd1f6",
+      "yaw": 2.1375172,
+      "photo": "e80eeea4f1c83b759754bcaacbb02694aa6aa59aff11a5da32a22daaf4036d51",
+      "model": "f1cf392febe0dd50e8b32a0605c4e91283ee69e2ad6cc9bf24a09416e4599980",
+      "finding": "mismatch",
+      "note": "Both garage openings under the stepped roof have red trim. The brown and green models instead have narrow doors and dark ground windows."
+    },
+    {
+      "id": "0071480",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "984a4ae27e425461d0eec8aa7180400a40235e9735ac77fabe094dcc8e0cd102",
+      "yaw": 2.4290236,
+      "photo": "e6b5fd03dbd224a3794a92629aecf833dd97a8ad5b53a29c59a55a9d6c9523e4",
+      "model": "01a65a35e9f9cc15f30c61d0620f96b9c6a965d77eeb98ce1eb24c387a01219e",
+      "finding": "mismatch",
+      "note": "The center house has paired cream garages, two upper windows and white horizontal trim. The model has doors on both sides of a central window."
+    },
+    {
+      "id": "0174352",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-10",
+      "source": "0a3bd27674280934604702a0388285db279c33794d322cb523f51474d747386f",
+      "yaw": -1.3945939,
+      "photo": "783388c05ce2212de9140ac165b03a1dc0df9dca8e022b41e506347da261ffc1",
+      "model": "3c6a20341337a798a5a1f6aaaa3743c958509335ddab8f0f624c58a893f3a244",
+      "finding": "partial",
+      "note": "A white picket fence runs past a projecting cream bay and an adjoining dark green garage. Other views show a much larger structure, so confirm the lot."
+    },
+    {
+      "id": "0078599",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-10",
+      "source": "6daf75f8f85fc52051a9a640da8c8a7c21804204a86c3ceadd9077a09cbd0dea",
+      "yaw": -2.6488525,
+      "photo": "86f98cf5b03d09c94b82da9b0386f41a23c9cdccfe6af2f5dd480407d1e62213",
+      "model": "bedde0750340061f844cefa6292ab6730a0e2dee44842ada4a70aa0460654cb9",
+      "finding": "obscured",
+      "note": "Parked cars and a tree hide the right-hand houses. The camera is looking along the roadway."
+    },
+    {
+      "id": "0075159",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-10",
+      "source": "1d91c02e1401621b7909c8d01cfe85f0ef432e57d7d31257692d9ac36dd17e1b",
+      "yaw": -2.6910032,
+      "photo": "e9ef619ab3f56bfca90cc1607c6a2db76f490ae98e1b6ac429d1efb7b6ac961b",
+      "model": "a43edb6261085ce896542933b61a210266d58b477f205b3602351b10665cf85c",
+      "finding": "obscured",
+      "note": "Looking down the road, the right-hand hedge and cars interrupt the view of the yellow house."
+    },
+    {
+      "id": "0050179",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2023-10-04",
+      "source": "51348be4fd2bc92437f080e16b691bef5548e79bd7293a2787a70a714249e9da",
+      "yaw": 0.0362607,
+      "photo": "b5011ace503a068bec07e9d1890b8792b9ea9b8e68e6ce9dd29a1d91d9704475",
+      "model": "851e0a46a9234cc275098fe6c75181bad7ca481442ab9c00394afa4cc867b415",
+      "finding": "partial",
+      "note": "A pale bay with a clipped hedge is visible left of the traffic lights. The camera center is in the intersection."
+    },
+    {
+      "id": "0025338",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2023-10-04",
+      "source": "3c4704c79ad5608321d961422b180488f49708f921905828a8467105a616753b",
+      "yaw": -0.1148733,
+      "photo": "1099eef5496152c75140d65efce5e845768f47cfcdbbffbd88518b4c1775aec0",
+      "model": "87844352f6c1b166c8948ef4c26d3bb96e07da46d87528fd41706a381525aeb6",
+      "finding": "obscured",
+      "note": "The picket fence and tree trunks conceal most of the front. The model centers on tracks."
+    },
+    {
+      "id": "0030784",
+      "segment": "5269000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2023-10-04",
+      "source": "de55164e293cf4d292385f306c732ae1d4a526d454b83f211114f45f6ae31785",
+      "yaw": -2.8202375,
+      "photo": "e2deb5300967fe3930e97113445d0756e718f53d753410ff2f74d261762f6f4b",
+      "model": "62332cf306d03ff04df98f9c571b7a1236158e0053136351fb9e57a04312ec22",
+      "finding": "partial",
+      "note": "Two low pale fronts sit beyond a planted median. A vehicle and a light pole obscure the approach and the selected lot is uncertain."
+    },
+    {
+      "id": "0054040",
+      "segment": "5269000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2023-10-04",
+      "source": "70b82ed04a05d562522cc7026a34646aafa7461022588dac74f5f64fbf372876",
+      "yaw": 2.9984978,
+      "photo": "f434c20ab9255a443d5b7abe0f2ee68e0533c09e9bd1a7b4cd1406a5bf7c0c0f",
+      "model": "6894f33e0569e6474ecad5aeb893e9bdd90aac29d80dec515965fe102a98f2f7",
+      "finding": "partial",
+      "note": "A pink front with a raised center is visible through branches across traffic. No firm center match."
+    },
+    {
+      "id": "0000131",
+      "segment": "5271000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "5d258faa9a5111d1317234ba4b60201e7076b0f0f96c46f2597e812368eb7978",
+      "yaw": 1.8927553,
+      "photo": "2581081f1e603a0da9ce7d4467db019347cd6d1309b6457e8449908e294ba4fc",
+      "model": "36586d85adec732d63dd69fc4bd7fc4b4910d922820376c3eadb8e16978aabbd",
+      "finding": "obscured",
+      "note": "The shot faces a crossing with a low orange fence and traffic. The selected commercial frontage is unclear."
+    },
+    {
+      "id": "0002825",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "4b9482874db67832556967ccdc8cb5c3a647151dfc0d485b335d83d150db67e3",
+      "yaw": 2.7521152,
+      "photo": "8240c44bf1aead75f6f4afe84cbb05f54f83163987e348bbc3b4b731a57f1aa1",
+      "model": "beb15e3d3bd360009125737a9d8d0be1b2d58f84c4ea37bc8f3027370b1add1d",
+      "finding": "mismatch",
+      "note": "The white arched front has a tall dark glazed opening and a side wing under a tiled roof. The game has three floors of uniform windows."
+    },
+    {
+      "id": "0035566",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "c7b95384f9c2c8f82181a0fcd0688205b82819845db0e4b4f7f8ad5521a6360f",
+      "yaw": 1.3226334,
+      "photo": "740440433b74fb56f37ccc4bc0155f381b82b6e9021c24c666d185bef6395881",
+      "model": "870efe7e9917f8900946dd57f8bf3a8aab3d77378d0b6f3444e90f79b72d828e",
+      "finding": "partial",
+      "note": "A driveway and grass separate a large blank side wall from narrow exterior steps. The game puts a green two-story front in that opening. Check footprint date."
+    },
+    {
+      "id": "0045648",
+      "segment": "5273000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "bc8f75401901451477cf7da278c34bb164d718bca9127029c86f827b48239021",
+      "yaw": 3.0569004,
+      "photo": "14a12b99262dce30121ca3f341d4d0bd1aa4c50f0bb9d7cb9eeed6898d047d86",
+      "model": "af65e55050e483632774a96ea1fcba386e7bda8f5ae7dd1c4f5192704dd83e53",
+      "finding": "obscured",
+      "note": "Distant wall faces on both sides of the road are too small to identify this lot."
+    },
+    {
+      "id": "0034852",
+      "segment": "5274000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "4b930bfee86f8532dffb19070e7d56ac4ecd0740fb78a744f1528c39ed6a3392",
+      "yaw": -1.5034646,
+      "photo": "ea834703add8ab7551c9f8efc7c562e2437fe566fd94e0c03154eaed5ac7de8f",
+      "model": "5778e5a833fecf9c012d40bcf869975bd91d9d1b8267aaa7b1bdfaeefa59a365",
+      "finding": "partial",
+      "note": "Red tile eaves over white stucco show above dense shrubs. The street corner is clear but the lower level is hidden."
+    },
+    {
+      "id": "0039564",
+      "segment": "5278000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "082b3b9725514ee6c2e3c3119c75c8f86e80c9c8c4b2850662a41f8ea241677c",
+      "yaw": -1.3904767,
+      "photo": "eef4320121b380d2354d1619587cedae271c4ec1e8b162cbe374390526f31f11",
+      "model": "660a35957096a5076fa6f1837468fea40b5c322308fcd790298170bc46bf4618",
+      "finding": "mismatch",
+      "note": "A wide white garage and upper siding sit beneath a shallow hip roof. The rendered front has a narrow entry and dark windows over two floors."
+    },
+    {
+      "id": "0000025",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "442733a0297b8d213c50085468ddd20229925317feee5d6f31bfe8835d143eff",
+      "yaw": 1.4081841,
+      "photo": "ef7b75149c30c79e370ab0c69d770b1d0d651ea360da42c985b1fc810cf8b2c8",
+      "model": "543b690ae5de878b2a7f364aaa29edd397d41f5e7fdc3cf6f503982df280f785",
+      "finding": "partial",
+      "note": "Fencing, signage and a gray wall flank a low covered entry. The model centers on the roadway beside a repetitive brown block."
+    },
+    {
+      "id": "0169168",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "1272768afa6fe828a09642b19bc8a7680e55eb83663fc528c56b953f0863a5ed",
+      "yaw": 2.1549035,
+      "photo": "bcb48666325758bf2dedc068316357a7c18e064dcb51995fc6e4d65a8f5bca3a",
+      "model": "5c64e7e6c742007eeb1244602ca72c5e7d661dae856c0ff5990a8cdc00ecb997",
+      "finding": "obscured",
+      "note": "The gray wall abuts a taller cream wall behind shrubs. No separate structure can be distinguished at the selected position."
+    },
+    {
+      "id": "0169170",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "c599258d1c168021fa19bee15dc2d024603aa7b0df1091d25d6f0394df07d71c",
+      "yaw": 1.9826595,
+      "photo": "3efb10e340b74d89bf757599c8d34d2cb62a99ae44234a3d06a72233a0368ff2",
+      "model": "71b4febebd56396942b1bc84e4b35fca2d13e9d8592d498bd691a390bb8bbbc3",
+      "finding": "obscured",
+      "note": "A driveway beside the tall cream wall leads to fencing. No distinct building at the camera center."
+    },
+    {
+      "id": "0175183",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "88bc2e5be3d4ccfa059d2952105449b42c6b2e29b2782551daa7fba2b62df747",
+      "yaw": -1.710573,
+      "photo": "8372bde23aab6a7efb5bccb2db6be05bd9636c02d12b058e3d86b0d3d115dd8e",
+      "model": "4033d910d4b88ba95e1813605931ca572a1193f33820562328e26f6df194a551",
+      "finding": "obscured",
+      "note": "The gray house has red steps and a white garage, but there is no clear view of the small selected object in the gap."
+    },
+    {
+      "id": "0122967",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "7891c51ed47f1a80dade701fc689ebf0d8eff462ad871636384163e5dc1670fb",
+      "yaw": 2.0757286,
+      "photo": "9edcead0f8a11267f489bcc79e945b73b4c79fc975d83c46bafeefb77a269f65",
+      "model": "7ac26956b791a4ac246f1771736f97d5fe56c34339f79b90e9c1927e0077f00c",
+      "finding": "partial",
+      "note": "The low white wall and broad blue window frames show below the tree canopy. The near end disappears behind the slope."
+    },
+    {
+      "id": "0123401",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "a777fcec1eaeaeb30e0adf95961f43c9ae5e5d4558d7207e838cb2f351b2f990",
+      "yaw": 1.4035605,
+      "photo": "c889706c324242b11d2359e30d54683d98cbbfb90c1566eb61ea723c7d7fd778",
+      "model": "d4dc6fe3ebd4953eff2c81f3097ca9fb28c28e8d59c08a0b5fb321f4f7118f51",
+      "finding": "partial",
+      "note": "A dark gap in the long white classroom row is visible beside a pole. The game looks down from much higher up."
+    },
+    {
+      "id": "0121546",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "a777fcec1eaeaeb30e0adf95961f43c9ae5e5d4558d7207e838cb2f351b2f990",
+      "yaw": 1.6131055,
+      "photo": "cffecfe960f88796992271aefab8ed5015166e4dd4a8aa34cd7a84cf8804048c",
+      "model": "2c6227ea58977e26d08e78c29cce66484f183ff483fb9e14e8e6bd7ab1ec418d",
+      "finding": "partial",
+      "note": "Blue window banks line the pale wall behind a fence. The pole at right and the camera height complicate the assignment."
+    },
+    {
+      "id": "0121500",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "a777fcec1eaeaeb30e0adf95961f43c9ae5e5d4558d7207e838cb2f351b2f990",
+      "yaw": 1.9080462,
+      "photo": "076d895633ced991614b413b8358e894493d037d994ec9b0fd49cd6618928a3a",
+      "model": "a5707019fcf35921c28cfe8b9289667a34d49ffb6e02e58c2dc89cf599ecc363",
+      "finding": "partial",
+      "note": "A narrow strip of wall separates two clusters of windows behind a grass verge. The end of the row is cut off."
+    },
+    {
+      "id": "0118262",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "ccff9eef7ec134f1d723ed9cfaafe5f39800ec343df2538228ffbc08dc7768b4",
+      "yaw": 1.7915352,
+      "photo": "1cca2e2c115d4096198feab8ea94f1f04a5b69cc92c3ec0c2e842ea6b862adbd",
+      "model": "39c11326a0c9ad670dd5953604e437323d91420b3ba153b104132f91e16f6585",
+      "finding": "obscured",
+      "note": "The last low wing borders a fenced open area. The street view does not show the target farther back."
+    },
+    {
+      "id": "0120146",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "2223db89122dc6b3812ffe18f847a6c81945caababf3954d3975172f53a45b2d",
+      "yaw": 1.7897998,
+      "photo": "b3b2389cd49e2907dc274282d6e486ffc4b69a44315a091b95604f23946070f4",
+      "model": "ae49e9eacc1b6439bbb46f3e335023bc510be519d6ca52e074e0f940a2e25570",
+      "finding": "obscured",
+      "note": "A construction fence crosses an empty space between two low buildings. There is no centered wall to compare."
+    },
+    {
+      "id": "0118868",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "e3716c6eae92036872fb05b653713f48453f584fe92a338bb98c6705f8076328",
+      "yaw": 1.5861945,
+      "photo": "230e078b0f2654b6aa99615bf97aa588ac19e95ca1d5da4267ef02fb9733225e",
+      "model": "7dc32b4ab1ed37ebbd23b82d8036cc0fd7fc142313f535f541e7cd739b4fd1f3",
+      "finding": "obscured",
+      "note": "Brush and a fence obscure everything except a strip of high white windows."
+    },
+    {
+      "id": "0004024",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "e3716c6eae92036872fb05b653713f48453f584fe92a338bb98c6705f8076328",
+      "yaw": 1.9921479,
+      "photo": "d878c5e151689fa8be4bdb7dd19c874c85b01dd5bcc4c2dc8b6f2c1cb273fb5b",
+      "model": "fb29b308ccaf54e7fd510a36d083e416f05d7dba55567c7b9daa0a0290c878d0",
+      "finding": "partial",
+      "note": "A long light wall with upper windows is visible above vines. A dark opening at the far right is partly clipped."
+    },
+    {
+      "id": "0019922",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "369f4b533c8d9524bfa77ab17eb1ff0c7f919806accc0412a49e42d64a14846e",
+      "yaw": 2.2884185,
+      "photo": "d4d9e60f5cbf656090f25bcdfd76f6a836d806d192e1636526c20f83737e574b",
+      "model": "b72d820842e104331906c1fd17db09d43d2abb45ce07904d1befaf28b7d31156",
+      "finding": "obscured",
+      "note": "A broad yellow crossing leads past a low fence, with the opposite corner too distant to assign."
+    },
+    {
+      "id": "0078599",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-10",
+      "source": "3cbf7d7cfdf50949d6635a93e225713b8197340473967e325dcca1138a115d3e",
+      "yaw": -0.271736,
+      "photo": "019050055e3854b6060af32386b682e9d26e2543c3241d4567b282db0fe006b9",
+      "model": "360c3921e24ae935dcefda36c2c389dea0727759ff14755014c5d12464c8bfc1",
+      "finding": "obscured",
+      "note": "The camera looks toward the bright end of the street. The rendered center lands on 0051797."
+    },
+    {
+      "id": "0075159",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-10",
+      "source": "c9542e45aea7ca327fc3ac57a55e82ac163aedf17b348ab58f651b9835a9efaa",
+      "yaw": -0.274706,
+      "photo": "de73fabe79292fa39cc4c169a574420c45b70d86c960adfac18ee514c035cb0d",
+      "model": "fddde08f9404a711d0b1db02cdadb9aef7f1675d2debaf93d6af99511e867056",
+      "finding": "obscured",
+      "note": "The nearer homes are at the left edge behind cars. The game centers on 0063670 instead."
+    },
+    {
+      "id": "0050179",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-10",
+      "source": "18b94386f42356aeb4db450d2db6ada6c42d7cd02518958e13c4cc0830e4a734",
+      "yaw": -2.6080853,
+      "photo": "2e1bb0044cc08e9b17e2c3c8b04a29588fae32820574c41de22b7db30d9b413d",
+      "model": "75fd384c40403e988a5ac2011e85b531ff2a0cc91094340f2c31dc34d2bf5824",
+      "finding": "obscured",
+      "note": "Glare and parked cars wash out the row at right. There is no clear match along the street."
+    },
+    {
+      "id": "0025338",
+      "segment": "5268000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-10",
+      "source": "b3e202a528aaabc3bfdfc97187d8a9e8ad9e68566b38761d771d50017e913e1b",
+      "yaw": 0.4870629,
+      "photo": "dbfe4850ca58f1590972ce893978fcb23ec5edb2110e5fa25808177c3f4e947d",
+      "model": "40f3d7dc007876a730a1737c351549dd19d11e22e65a526219dedfca7996a8b9",
+      "finding": "partial",
+      "note": "A low gable appears behind a gray fence and tree at the right corner. The road occupies the center."
+    },
+    {
+      "id": "0030784",
+      "segment": "5269000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2023-10-04",
+      "source": "511ecb0effcc79cc62f4b4525d57c5b19441e3eec712676644f45bd37c316b41",
+      "yaw": -3.0923604,
+      "photo": "78130dc5d65aa5ced14cc320b48c87a19e6df8a985728b80c012981dbac0a620",
+      "model": "f3a313a7d3faeb7f1e67c6f47654c485d3cb1709a0703d92282caa361fd960c7",
+      "finding": "partial",
+      "note": "A pale pink projecting bay with a darker band is visible across the planted strip. The view looks between modeled buildings."
+    },
+    {
+      "id": "0000131",
+      "segment": "5271000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "9679f3fd1bc33de7a43a2bf8056e06c08aa78d0a168f024f0ea7019c0f6bd4f5",
+      "yaw": -1.2355821,
+      "photo": "5dc5229dc5f1d187057f5a99c424dd9e3188fcd706991ac6f146a68e5f8b3e53",
+      "model": "d659761b27c887dccffbc2e0afaa4e6a39b6e22448e2fc91bf45138df7a6bc32",
+      "finding": "partial",
+      "note": "Storefronts under red awnings and horizontal balconies differ from the repeated ground-level doors. Confirm the selected portion of this large site."
+    },
+    {
+      "id": "0002825",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "c9dcd38d2bcb5ff45f648f7d8781b8857d904129e63b10ce44026888466f751a",
+      "yaw": 1.7458458,
+      "photo": "b9748b3d9f2ad885a0af4ef9e65ddfc11206e1a5352002148fd2e5532f9026b5",
+      "model": "72a98be9b228cb4a18a079ab0436e42a4a68353b99bf9d3d17839a1260374779",
+      "finding": "mismatch",
+      "note": "The side wall has a red tile canopy along its full length and small high windows behind trees. The model has tall rectangular bays."
+    },
+    {
+      "id": "0035566",
+      "segment": "5272000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "f4fb14dc5fdb8b624ff7d0fd3b490c20f718f4880a1587584228533e281212d9",
+      "yaw": 2.1297332,
+      "photo": "4eed27ee3a0ae4c8c9808df5fb511b281ec71da20d6b3be7d7f565a6bc9092a4",
+      "model": "8b04012ef0f3235097bbc36256c12693ffcf70d394a733c40c64082873a973ff",
+      "finding": "partial",
+      "note": "A second view shows open grass and a driveway next to a white wall where a dark two-story block fills the render. Check for construction since 2016."
+    },
+    {
+      "id": "0045648",
+      "segment": "5273000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "41e054a23bc6d596cad8048b1ce448718d5fde76c61ea8b993d40cc0f7cb6f54",
+      "yaw": 0.4833545,
+      "photo": "e566b9407d0b707c6a06d5d07d5b691e5f13287a85dca6fc7c2acff11dacb4b6",
+      "model": "82e6c39948a219cb4b046a4e4ade15e039441e00be6f86e438f9a7602b09373b",
+      "finding": "obscured",
+      "note": "The camera looks past a tree and parked cars toward the intersection. The nearest modeled wall falls outside the clear part of the photo."
+    },
+    {
+      "id": "0034852",
+      "segment": "5274000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "fd6f608a00091f6386e116439837b1e900cecfc5cfad1558f7c75aa8259b4f9b",
+      "yaw": -1.5506052,
+      "photo": "3da9108b231978ab90a29035b238d503728c1eb541fa2e138017039316b5d684",
+      "model": "5aa6ae9da5a64363d3859e7c986ad6534319cd8520153985f8eb2f740e04dfb4",
+      "finding": "partial",
+      "note": "Tile roof edges and pale stucco are visible above a continuous hedge. Most openings remain hidden."
+    },
+    {
+      "id": "0039564",
+      "segment": "5278000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "6b91253410792a7d3425a6d8b3eddc0c48121520a14b691caae46a0efe199a38",
+      "yaw": -1.6295434,
+      "photo": "92444ab509dd3991964bbfdf0530de114a949e058e79f28a72d5542387e4b59f",
+      "model": "70af42f789d8b7299b823234826f8c58c323a4859182edc48863b7908f29b258",
+      "finding": "mismatch",
+      "note": "A pale upper bay and one wide garage are framed by a tall hedge. The model repeats two rows of glazed openings."
+    },
+    {
+      "id": "0000025",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "f1e750fb169a727c8e1956a87600d83c0d207ae67a9da64a08634361107c01bd",
+      "yaw": 2.8547916,
+      "photo": "f4405a9c70c82bcfd3bf7c5e0990dd75d7a6304bf069a687bfd6bc5dce27bf6a",
+      "model": "b405d9cd6554325128abfc340a8e82da8bc5a818de5c29bc507caaccc0962116",
+      "finding": "obscured",
+      "note": "The view faces houses with garages and a dark projecting bay. It does not locate the larger building across the road."
+    },
+    {
+      "id": "0169170",
+      "segment": "5279000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "16779e9553c82afb195137e2bc5a2afd2f1b53ea1b3227ec136031eeff214250",
+      "yaw": 1.3221216,
+      "photo": "bd512cdbd6ab9b324c1fdbdb1aacef7f370a6db490e9960dceaa88df8c3bafc1",
+      "model": "452eb49aa73bca17b46c8b96a68dc0dc6176a7924e86f47e2872e43012a655c8",
+      "finding": "obscured",
+      "note": "The tall blank end wall hides the space behind the fence. The small modeled structure cannot be isolated."
+    },
+    {
+      "id": "0175183",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "a7936bcc9ecff205e72989eb5a89e6faedbdb7ba2adff61d313b86a608fe4cff",
+      "yaw": -1.231899,
+      "photo": "96a1b6c8d46dd05931b87c2ed76bef0f075219db7c06da8c4f688b9103cccec5",
+      "model": "b6ba4ada41f00ceeda27623ccd70c1de698309321ef86b04be18e1d44aeef205",
+      "finding": "obscured",
+      "note": "A timber fence and shrubs close the gap between two houses. The small object behind them cannot be identified."
+    },
+    {
+      "id": "0122967",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "41c13adf3a1d29a92ed90cf5e416ec497326681a695e213b4263cc2ca69be6fe",
+      "yaw": 2.2602685,
+      "photo": "322ee51ab0048abf5d5e3355c2446685dab6c0db482793175f6ed110ac2c8eea",
+      "model": "6d283741f9fb1bff758823e85d3775a7d84e290978089ae16b5abe8a029bc35e",
+      "finding": "partial",
+      "note": "A blue end panel is visible beneath tall trees beside long window banks. The view crosses several joined wings."
+    },
+    {
+      "id": "0123401",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "17167de802eadf116e9959baa8515bc6c4a4064821f9aae379761882ab0fa9e7",
+      "yaw": 2.4765894,
+      "photo": "47c01f12894fb9fc0f8fed5c3974b041f7a8f9f9133b8ca4688565b8f62f942e",
+      "model": "6d5f138b737401fa64e382e0ff2397ee34b53ab320e7199b518bdcedf5d86f6b",
+      "finding": "obscured",
+      "note": "The car at the crosswalk and trees block the near end of the low row. The camera points down the street."
+    },
+    {
+      "id": "0121546",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "49b76cd6783f5711ea2d9c49bf227bac60e223ac009f1d23d970d57eb0b63abe",
+      "yaw": 1.3868219,
+      "photo": "57c65ad6620c1a01fc1ccb4277906f55b1b592896a15c1a0d7c6b5dd35094c5a",
+      "model": "260900c4d8508ffd913783eca279d8dd359c388365f0b4c982b6ff2237fc6a00",
+      "finding": "partial",
+      "note": "A slender post crosses the gap between two banks of windows. The corresponding game view is high above the roof."
+    },
+    {
+      "id": "0121500",
+      "segment": "5280000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "e0fa598654c9173a49f53234f4caa0bf076e1a0b27355fd090be36497be9d76d",
+      "yaw": 1.4958813,
+      "photo": "263d8e2c5ad6c0786242e61ed5f928fa67802b8f2362fe50e6b1806b8a2a3979",
+      "model": "4e7b0853860a812b16a235db4b664c422c18f5bc125be685e1da6f0b6a948825",
+      "finding": "partial",
+      "note": "The window band ends at a chain link fence and open area. The selected portion of the low row remains uncertain."
+    },
+    {
+      "id": "0118262",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "b8ea27bcefd8658985ccee65b1f17f6f84c571683b19d4ebcfffe2229d9dbb4d",
+      "yaw": 1.2282423,
+      "photo": "1b69f8088eac8f3058574787c270a5a3c81c939021ec0aaf3d48051c4be5926c",
+      "model": "b5c47efe6e6df71a6b07f1147b4435080c996237a119a7a11f234d980710d848",
+      "finding": "obscured",
+      "note": "The camera faces a fenced yard between a tree and the blue end of a low structure. No target wall is visible."
+    },
+    {
+      "id": "0120146",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "3a4d84177da00e0f9e4013c8f068a0fffde37f44c2ff3938e963b8a162d515a2",
+      "yaw": 1.593636,
+      "photo": "01291101b83cebc3bdc01f467b4539de39b446b0230570a09e14dc5afb2748ce",
+      "model": "18dda8f60b078620ccb2e8a72ea5fcca288b47d9819c0b9e40dc53401da73493",
+      "finding": "obscured",
+      "note": "A gate and paved yard fill the center between a low blue wing and white outbuilding."
+    },
+    {
+      "id": "0118868",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "2223db89122dc6b3812ffe18f847a6c81945caababf3954d3975172f53a45b2d",
+      "yaw": 1.9815865,
+      "photo": "61716ce1188c8b6c2471130367ef0cf813a8e20a3a8e7aa0e396352e9bbd10cb",
+      "model": "4c4cb6f1a6c6384615fabcb399c3f0b2d70db767015f4f160ff07336335b7a84",
+      "finding": "obscured",
+      "note": "Open ground behind fencing separates a low window row from a white shed. No secure match to the selected part."
+    },
+    {
+      "id": "0004024",
+      "segment": "5281000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "46f64814c095a3ee23f559bea9822cf9e58856dea692a2f4e589adc98808edf2",
+      "yaw": 0.4895677,
+      "photo": "51a2dcdc35c910044a272ed4fd741b02f800dd019129c344eada8b90c4cb51fc",
+      "model": "1a848911088c41a39b05bb238c3e8281450314b12b5e27f835baafcdc45c95de",
+      "finding": "obscured",
+      "note": "Camera looks along a street across yellow crosswalks. A white corner building on the right is too far away to identify."
+    },
+    {
+      "id": "0019922",
+      "segment": "5282000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "1984a2e13136d003e245d35b8a6d029d600b87b0681a2b4ad8faf343a2025e40",
+      "yaw": 1.3962663,
+      "photo": "e4be73afcfa16920019ac361e4893e3c116655c0f625740934fe4e2a8549f651",
+      "model": "02d7306cedcd53632e34fc88542908bb3e9a67358c0dd8c968bdee31daed6cca",
+      "finding": "partial",
+      "note": "A low tan building with a wide garage and wood fence is behind a white SUV. The game has a brown wall with regular windows, but the selected position is offset."
+    },
+    {
+      "id": "0021397",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "073572454e7181062384b1f38ac715f6ee305f33dcd340b27abb478430bb5d3a",
+      "yaw": -1.1199327,
+      "photo": "71b3caa5b5b2b0cd7655e39be7b6f83d4c2b7d1b0915139a419de3a57add1e99",
+      "model": "8b63d4a73bc95fed1756a2ebcd393c1ba2be76210bf1076a440ffdd1abf22b99",
+      "finding": "mismatch",
+      "note": "The corner house beside the green garages has dark vertical siding around the left bay, low shrubs and a deep eave. No street door shows on this side.",
+      "recheck": {
+        "model": "af431ea1549a5b05aef63e84854b666292b4bd67b34240aefad86c7689c7ac9b",
+        "revision": "eucalyptus-1",
+        "note": "The dark accent and cream wall remain visible beside the green garage. The roof overhang should extend farther and the side stairs are missing."
+      }
+    },
+    {
+      "id": "0026635",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "7e54fa8d1acf8bc63802818529ae1399f9189da57ecc1d1b5999ecd0394deaad",
+      "yaw": 0.1108881,
+      "photo": "f1e82cb0299625cb5c140b34b180186e40e405372e4f84843fca278ad3475789",
+      "model": "0b8798c7a64c8d1c06904e12f5a7622d19ca0ef5c47fedd6c73ea477563f9602",
+      "finding": "mismatch",
+      "note": "The double garage faces the side street under a separate small gable. The upper bay projects below a second peak. Neither is present on the modeled side wall.",
+      "recheck": {
+        "model": "5124efec133a32bcae31a404e623b83a7439239550ce63be003ce812dfea1b79",
+        "revision": "eucalyptus-1",
+        "note": "The Springfield elevation now has one wide door under its own peak and two windows to the right. The upper bay is too flat and the lower roof is shallow."
+      }
+    },
+    {
+      "id": "0039992",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "e5ce17b6853103a097ea963dc5ab94240198856f546bd0b6dae73a6a08652f72",
+      "yaw": 2.2035157,
+      "photo": "bb1f2e348fecf03240fd9a2ec0d3c11153c4e137e6f7a1a042d634b3e155ceb0",
+      "model": "226ca2560401f33419ad0930e8354e791795ee5a58b8fd95870d3bd61bbc4e64",
+      "finding": "mismatch",
+      "note": "Between tan and brown houses, a white left bay and raised right garage tower sit beside a red drive. The game has small doors below two flush windows.",
+      "recheck": {
+        "model": "e8d3ff53cfa313f2bc01e6ba35d7e161583ff0403884c5f007ddb557b02d4bf0",
+        "revision": "eucalyptus-1",
+        "note": "A higher white right bay and red driveway now separate the tan and brown homes. The front railing and cap profile still differ."
+      }
+    },
+    {
+      "id": "0077089",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "34579fe2667979b3cfdbacbb35b63fe96b25e83daa3b2f831aeba92f45697beb",
+      "yaw": 1.5319937,
+      "photo": "8346fa52b5fb5700124340e86c6a69ab87e7b2f2f6d9c40a767f78ae5cf78726",
+      "model": "7c85fb15f1076382cb8160e097b4f87af2cd89464cac8d5a0bf0312d24a09264",
+      "finding": "mismatch",
+      "note": "Behind the lamp post a dark faced projecting gable adjoins one recessed brown garage. The game puts a small door under each bay.",
+      "recheck": {
+        "model": "504ac51902676cdfecfeed3fc1de412e2fa4792550a0ee1f1b1fdfbcac3223e9",
+        "revision": "eucalyptus-1",
+        "note": "A projecting brown bay now steps back to a single dark door. The recess and gable trim remain approximate."
+      }
+    },
+    {
+      "id": "0084042",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "7c54f263a4d99539a1771cc3418fc1fddb92e0170c727079073e6128ed0afa5a",
+      "yaw": 1.7018794,
+      "photo": "c13e63b9731f9dd86b776bfad669eec0bd2edc187572990bc04228c138c96d42",
+      "model": "d6fd0f518bae76c64a99560604a80c3eb03b12788d4d5484a773253d6a0bd899",
+      "finding": "partial",
+      "note": "The cream flat roof and short white garage on the left adjoin the green house with two tall trees. The center falls between them."
+    },
+    {
+      "id": "0088347",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "285a435c2ea6a8acca57d3db177a00ad39c109657ec030e2ff3c44a2ad3b7fb6",
+      "yaw": 1.5974359,
+      "photo": "6223b7019c1e7f844836cd0fa9db8ab3aadb8281f1c7b8f817853a9dc3dc5cf1",
+      "model": "8b691221508aa9092f0da6f60c1ea112f585810d513641232c87286eca0cf7ab",
+      "finding": "mismatch",
+      "note": "The tan house next to the white gable has a green accent around the right bay, two garage doors and red driveway edges. The game substitutes windows.",
+      "recheck": {
+        "model": "77b787756f50a967fd50f93ef2b9be3aff83d2b68a9c9efc8b2aff24fa5fdbeb",
+        "revision": "eucalyptus-1",
+        "note": "The tan garage pair has a raised left eave and olive right bay. Red apron borders, low hedges and chimney remain absent."
+      }
+    },
+    {
+      "id": "0089034",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "671da05add805d337f002aeb3d848eb23ace5a4d31254a5bffedcfd65e832d4e",
+      "yaw": -1.0030975,
+      "photo": "722435fcafeb92b95cb658c93604fe4657c4d12b3c95132501ca9bc771d355c2",
+      "model": "460b78324a4478ced68e5752621ec827dde752dfd3d035ce9e95c0b4c72b08a7",
+      "finding": "mismatch",
+      "note": "A wider sequence puts the gray house immediately west of the green pair. This middle lot has a brown generic wall, with the gray garage image shifted onto the next lot.",
+      "recheck": {
+        "model": "ae1ee9d3d4f91f84a7c814b3c2696494c0e53ccd54157a085fd18b97c5c19d57",
+        "revision": "eucalyptus-1",
+        "note": "The gray pair with upper slats and green pair with brick piers now share a narrow passage. The passage still lacks steps."
+      }
+    },
+    {
+      "id": "0090762",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "b2e6acbdbc356113bc5850751020693118d850910cf04b7880779bd9a7acb5ae",
+      "yaw": -1.0647714,
+      "photo": "7b905e7724a4b862bfd720efb99cdf836c095eb0d03f4cf9fd821dfd229f6ced",
+      "model": "a4b056c40e640a474f44157d6e2bd7d0b31dbd0475d4b8496ffc5f403ee3d447",
+      "finding": "mismatch",
+      "note": "Three successive houses show tan, gray and green garages. Counting east from the gabled corner puts the tan twin garage here, not the cropped gray garage image.",
+      "recheck": {
+        "model": "a4ddde1879532cf6e14819e7506f844a9d0d15805d3cc6ca925b191cb907ca24",
+        "revision": "eucalyptus-1",
+        "note": "The sequence is now tan, gray, green from the gabled corner. The game centers on the tan house while the photo centers on the gray one."
+      }
+    },
+    {
+      "id": "0092001",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "a0fddd51269e5bc412f44a3bd3f6bc879da175baed83fd50adf9be37e155d382",
+      "yaw": 0.7611483,
+      "photo": "dfbc7579421ece56052061201ead655dd088a1c8f943bd64771aba9c69654cc5",
+      "model": "d5db070fb9614a96cec79be9be8eade3a32e991e98c7a09f3a1fe0a8bc2dda4f",
+      "finding": "partial",
+      "note": "The green house behind trees sits beside the gray double garage. An oblique view limits the entrance detail."
+    },
+    {
+      "id": "0093322",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "1f8e6d44717300f81d448677d00fd8161c90a60e98a53a8271a2fd85831d6eb6",
+      "yaw": -0.7230102,
+      "photo": "bf49815aad629612ce2e940586c5094d1e0597f78c347cfaa65a9e21bbe43c9d",
+      "model": "b0b197db1a381e8fa95493080ac9d0a7e835ec4d700790d76181f33a83d36d49",
+      "finding": "mismatch",
+      "note": "The green front between the gray and cream houses has brick jambs and separate garage doors with a lawn strip. The photograph on the model cuts off the second bay.",
+      "recheck": {
+        "model": "46b08c83d70c606a523753dc992ed43dfdb821f32b0eb7f2c17bb2390eb58a40",
+        "revision": "eucalyptus-1",
+        "note": "The whole green frontage is visible from this side, including the narrow planted divider. Its right bay is less pronounced."
+      }
+    },
+    {
+      "id": "0093644",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "1dae80793408c2aefbe164c6b327b5bae952398c4f4bb7edf36086787a620242",
+      "yaw": 0.7258726,
+      "photo": "08ec0aa0b5e6563a16da507d87798d7b5ebdb2f9e3a25e63b79831e3d1189f3f",
+      "model": "49ebf0392cb6228e9c714375075c7217ddcc16da66648d6d2e233c8e0d686592",
+      "finding": "partial",
+      "note": "The gray garage row is visible beyond the white and green gable. The oblique view looks down the road."
+    },
+    {
+      "id": "0096374",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "8858da33580a92e0e7ee513d9344e383a682c283177a85a83271416dd06be5ea",
+      "yaw": -2.8223433,
+      "photo": "0c3db9196304c2c49cf9d424784eae1ed287fce8a93525fa541708430b8c9352",
+      "model": "1ee315dc3e3401dcc092e5b110b178d3976768648d65835d291a1ed8ec29ca22",
+      "finding": "partial",
+      "note": "The cream garage front is next to the gray balcony on the left. Perspective compresses the upper windows."
+    },
+    {
+      "id": "0099665",
+      "segment": "5283000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "35200210094e5164d45f80f58dc2e3d40803a82082126be8e44283ed19baf191",
+      "yaw": 1.0535206,
+      "photo": "12ee5da990ba5c929c953f8fb7c59e9e2dfab0b53140966215e28db3a0f84f4c",
+      "model": "2adcad80c11b15d454342a73708bf3fb40ceda19fed31617da960a81b1a9a9d8",
+      "finding": "partial",
+      "note": "White gables and two green garages are visible uphill of the cream balcony house. The selected render is too far along the sidewalk."
+    },
+    {
+      "id": "0016964",
+      "segment": "5284000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "a41b69f858a530afd99e1198e1c41f23530c7b98e19186070953faa8021516dc",
+      "yaw": -2.1258656,
+      "photo": "11b7c80bed670906c5a5aaa155cebb4a29f06c7129740b0862ce8da8a24fce4f",
+      "model": "a05c721c13e2674462c1b7a7d53e82498fa4935ed9dc2d23ae0361e13fa0f05a",
+      "finding": "obscured",
+      "note": "The camera looks across the corner toward a distant hedge. It misses the selected building."
+    },
+    {
+      "id": "0021146",
+      "segment": "5284000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "f9aee6aeaeb20d411793d34aedc5d6a7967510a380f4142279fedf1b9a172390",
+      "yaw": 1.9998266,
+      "photo": "fc915bc1159b8dd805b962ec789d38ddead01ab9ef93b9c34e402ddd1754ebee",
+      "model": "63df2c8c2d257ac466a3f582821c22db176cfa12b24061072f7a932e4bc501be",
+      "finding": "mismatch",
+      "note": "The long side of the cream corner house has two low garages at left, a roof terrace and red steps at the right. The model has regular windows and one small door.",
+      "recheck": {
+        "model": "d977026ba0d1263c90320400f937e7eaddf2bdc3a359398a235fb075929114c7",
+        "revision": "eucalyptus-1",
+        "note": "Two doors now face Eucalyptus below a terrace rail with a pair of low windows to the right. The red entry steps fall outside this crop."
+      }
+    },
+    {
+      "id": "0074524",
+      "segment": "5284000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "3f4044987e1f2ff3796099548ab0ad4c620fff915604e70aaddfae275891d641",
+      "yaw": 0.939884,
+      "photo": "138a3e7810e0d390aba7c064c39ce8885e8150dda1814037752935f83f96c851",
+      "model": "d6992e78afc179232943ede2b04200fbf3e4435f265e089b2451b521429f96b7",
+      "finding": "partial",
+      "note": "A pale bay sits left of the large hedge on the far side of the road. The garage is distant and vehicles cover its lower edge."
+    },
+    {
+      "id": "0090053",
+      "segment": "5284000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "fca10a0c507c1cdca420147d79926fb7867a15510ab7bc0dd819bd48bddb5cb1",
+      "yaw": 2.0143597,
+      "photo": "ed3cb50cd57ef88a35129bacb96224ef68c5435cc6c0f1b9ecc6d48b1baaa3a7",
+      "model": "59a21a56f8dd89d8d38808327a650106d15c1f87afe02bcf1507191c02d39cd1",
+      "finding": "obscured",
+      "note": "The crosswalk and foreground wall separate the camera from a row of small houses. The center does not hit the target."
+    },
+    {
+      "id": "0090355",
+      "segment": "5284000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "cb70ba853eaa4a9187d602a770047733cd9e6db81115cc9103ed8c232957ea31",
+      "yaw": -1.4333239,
+      "photo": "55793ba5ae185b5c7757c6c1b0c14e6332db4924ff29f85d564852655fb4018e",
+      "model": "1d7ecc324a5171c0247e52181725ee9d590fd8775b04d21aa50f7a0fea6830f0",
+      "finding": "partial",
+      "note": "A minivan masks both driveways between the stepped upper bays and the corner hedge."
+    },
+    {
+      "id": "0092045",
+      "segment": "5284000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "70f365e9c19fa8f75cdb02e8acd8603fd12c83f96c0e6f566b2f4df8d70b7b82",
+      "yaw": -2.8083189,
+      "photo": "3835e511334046f2e4554a5d83f2aa3b18b146afe1938bee8884a815b4ce3326",
+      "model": "9f859a732ce4fc90de5710fd59df98781310589d97e821f508e1d9b68db6bec6",
+      "finding": "partial",
+      "note": "The pair of dark doors are visible on the left and a lighter garage lies farther down the block. The road fills most of this view."
+    },
+    {
+      "id": "0094952",
+      "segment": "5284000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "fca10a0c507c1cdca420147d79926fb7867a15510ab7bc0dd819bd48bddb5cb1",
+      "yaw": 1.6174036,
+      "photo": "e8aabfc991226640fbd1d42bbbd198ce40d33879255a1c47e21dd4ac44967898",
+      "model": "10ac8957c8e926bf3e1ec6823d80ac27ccad211160679d0258e678879478855c",
+      "finding": "partial",
+      "note": "A dark pitched roof and little balcony beside green garages appear across the crossing. The intersection view misses the chosen footprint."
+    },
+    {
+      "id": "0095772",
+      "segment": "5284000",
+      "baseline": "fff734bdc20146d0de44e453b131d0a56dabd5fb",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "0581b59215f7c74d972a28daf4ebd46f86f99ae6d86fc8a1065bdb83536d7931",
+      "yaw": -0.7897751,
+      "photo": "de83ef535cf8e471a76f8d14719b68e8bf0ca894b2606028a42b2f6442beecd7",
+      "model": "454b47111df6bf5f5627a621d5442f89721aa0f96079ae4798369430ef970491",
+      "finding": "mismatch",
+      "note": "The first house beside the wood fence has a staggered tan upper floor, two white garage openings and trimmed shrubs. The model has dark windows at grade.",
+      "recheck": {
+        "model": "62e866b040c4807c2f89ede2c320f3d8ae2ef64bb95b38946b2efcc86d2058d0",
+        "revision": "eucalyptus-1",
+        "note": "The short brown fence now reaches the tan house. The pale return, wider lawn and tiered shrubs still differ."
+      }
     }
   ]
 }
