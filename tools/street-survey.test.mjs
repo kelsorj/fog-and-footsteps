@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { lookup, roofTone, storyRows } from '../src/roofTones.ts'
 import { parcelFront } from '../src/parcelFront.ts'
-import { alignmentWarning } from '../src/surveyCamera.ts'
+import { alignmentWarning, frameHeight, horizon, surveyBuilding } from '../src/surveyCamera.ts'
 
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
@@ -14,6 +14,21 @@ test('Warn when the selected building differs from the model at the center of th
   assert.match(alignmentWarning('0023345'), /No building.*0023345/)
   assert.equal(alignmentWarning('0023345', '0023345'), '')
   assert.equal(alignmentWarning('9378000/N/W/3', '0023345'), '')
+})
+
+test('Crestlake low roofs need consistent lower hits when the shifted frame clears the roof', () => {
+  const rows = []
+  const picked = surveyBuilding((y) => {
+    const row = Math.round(((1 - y) * frameHeight) / 2)
+    rows.push(row)
+    return row >= horizon ? '0037141' : undefined
+  })
+  assert.deepEqual(rows, [200, 240, 260])
+  assert.equal(picked, '0037141')
+  assert.equal(surveyBuilding((y) => (y === 0 ? '0024340' : '0160490')), '0024340')
+  assert.equal(surveyBuilding((y) => (y === 0 ? undefined : y < -0.25 ? '0024123' : '0046829')), undefined)
+  assert.equal(surveyBuilding((y) => (y < -0.25 ? '0024123' : undefined)), undefined)
+  assert.equal(surveyBuilding(() => undefined), undefined)
 })
 
 test('Visual comparisons resolve to the exact footprint on the surveyed block', () => {

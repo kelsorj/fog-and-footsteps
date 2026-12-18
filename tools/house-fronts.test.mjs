@@ -50,7 +50,7 @@ test('Every member of twenty-nine surveyed segments has its own photo comparison
   }
 })
 
-for (const [street, count] of [
+for (const [street, count, gaps = []] of [
   ['EUCALYPTUS DR', 98],
   ['CLEARFIELD DR', 59],
   ['GELLERT DR', 60],
@@ -64,16 +64,21 @@ for (const [street, count] of [
   ['ESCONDIDO AVE', 29],
   ['LAKESHORE PLZ', 2],
   ['ESCOLTA WAY', 32],
+  ['CRESTLAKE DR', 113, ['0053003', '0174578']],
 ]) {
-  test(`All ${count} assignments on ${street} have recorded comparisons`, () => {
+  test(`${street} has ${count - gaps.length} of ${count} assignments compared`, () => {
     const assigned = new Set()
+    const missing = []
     for (const [cnn, name] of segments) {
       if (name !== street) continue
       const actual = entries.filter((e) => e.segment === cnn).map((e) => e.id)
-      assert.deepEqual(new Set(actual), new Set(members(cnn)), cnn)
+      const expected = members(cnn)
+      missing.push(...expected.filter((id) => !actual.includes(id)))
+      assert.deepEqual(new Set(actual), new Set(expected.filter((id) => !gaps.includes(id))), cnn)
       for (const id of actual) assigned.add(id)
     }
-    assert.equal(assigned.size, count)
+    assert.deepEqual(missing.sort(), gaps)
+    assert.equal(assigned.size, count - gaps.length)
   })
 }
 

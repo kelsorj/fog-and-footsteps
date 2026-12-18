@@ -1,4 +1,4 @@
-import { frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
+import { frameWidth, frameHeight, focal, horizon, surveyBuilding, type SurveyRender } from './surveyCamera'
 import { sites as auditSites } from './buildingReview'
 import { oceanAudit, pickBuilding } from './oceanAudit'
 import { bridge } from './goldenGate'
@@ -1537,10 +1537,11 @@ async function boot() {
       renderer.render(city, view)
       // Use the same footprint test as shift-click, after rendering has
       // updated the camera matrices. This cannot establish photo alignment.
-      const centerBuilding = pickBuilding(view, 0, 0, [
+      const buildings = [
         ...world.cores,
         ...Array.from(world.loaded.values()).flatMap((tile) => tile.data.b),
-      ])
+      ]
+      const centerBuilding = surveyBuilding((v) => pickBuilding(view, 0, v, buildings))
       return { image: canvas.toDataURL('image/png'), centerBuilding }
     }
     Object.assign(window, { surveySnapshot })
