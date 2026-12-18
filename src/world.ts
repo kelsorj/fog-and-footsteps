@@ -100,6 +100,7 @@ import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFront
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { sloatWings } from './sloatPlan'
+import { zooFront, zooGround } from './zooFront'
 import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
 import { railHeight } from './railMesh'
@@ -218,6 +219,7 @@ function groundTexture(
   if (x >= 250 && x <= 500 && z === 1000) gardenPaving(g, land.spaces.data.soma.square)
   waterfront.paint(g, x, z)
   palaceGround(g, x, z)
+  if (z === 4750 && (x === -9500 || x === -9250)) zooGround(g)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
     g.save()
     g.translate(sites.coit.x, sites.coit.z)
@@ -1028,6 +1030,8 @@ export class CityWorld {
     }
     if (near) {
       this.land.details(b, x, z)
+      if (key === '-38_19' || key === '-37_19')
+        block.colliders.push(...zooFront(b, key === '-38_19', this.player, block.owned))
       if (data.details) {
         stairways(b, data.details.paths, x, z)
         stairGardens(b, data.details.stairGardens, x, z)

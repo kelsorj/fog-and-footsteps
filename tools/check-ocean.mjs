@@ -113,6 +113,41 @@ try {
     400,
   )
   await p.goto(url + '?inspect#building-0004399')
+  // Use the actual canvas sign, both adjoining tiles, and a slope. The
+  // walkway must stay open even where it passes the sign and planters.
+  const zoo = await p.evaluate(async () => {
+    const { Batch } = await import('/src/geometry.ts')
+    const { zooFront } = await import('/src/zooFront.ts')
+    const terrain = { at: (x) => 7.5 + 0.015 * (x + 9440) }
+    const b = new Batch(terrain, {})
+    const owned = []
+    const boxes = [true, false].flatMap((west) => zooFront(b, west, { box: (...args) => args }, owned))
+    function blocked(u, v) {
+      const x = u - 9440, z = 4865 + 0.15 * u + v
+      return boxes.some(([cx, y, cz, w, h, d, yaw]) => {
+        const dx = x - cx, dz = z - cz
+        return Math.abs(Math.cos(yaw) * dx - Math.sin(yaw) * dz) <= w / 2 + 0.32 &&
+          Math.abs(Math.sin(yaw) * dx + Math.cos(yaw) * dz) <= d / 2 + 0.32 &&
+          Math.abs(y - terrain.at(x) - 1) < h / 2
+      })
+    }
+    const sign = b.surfaces.get('zooSign')
+    const finite = boxes.flat().every(Number.isFinite) &&
+      [...b.instances.values()].every((group) => group.matrices.every(Number.isFinite))
+    for (const material of owned) {
+      material.map.dispose()
+      material.dispose()
+    }
+    return {
+      finite,
+      signFaces: sign.index.length / 6,
+      opening: Array.from({ length: 18 }, (_, i) => i + 2).every((v) => !blocked(71 - v * 0.15, v)),
+      fence: blocked(120, 9.93) && blocked(190, 10.7) && blocked(257, 7.17),
+      gates: blocked(226.75, 6.6) && blocked(280.25, 7.6),
+      street: !blocked(120, -4) && !blocked(226.75, -4) && !blocked(280.25, -4),
+    }
+  })
+  assert.deepEqual(zoo, { finite: true, signFaces: 2, opening: true, fence: true, gates: true, street: true })
   const ready = () =>
     p.waitForFunction(
       () =>

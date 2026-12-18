@@ -249,6 +249,38 @@ test('All 250 footprints on the seven new 47th and 48th Avenue segments have a p
   assert.equal(new Set([...streets, ...aerial]).size, 250)
 })
 
+test('The Sloat house with the covered vehicle keeps a clear garage and projecting bay', () => {
+  const { p, base, top } = JSON.parse(readFileSync('public/world/-36_19.json')).b.find(
+    (b) => b.id === '0137278',
+  )
+  for (const [edge, [x, z]] of p.entries()) {
+    const [a, c] = p[(edge + 1) % p.length]
+    const w = wall(Math.hypot(a - x, c - z), base)
+    assert.equal(houseFront(w, '0137278', edge, base - 2, top, true), false)
+    assert.equal(houseFront(w, '0137278', edge, base - 2, top, false), edge === 1 || edge === 2)
+    if (edge === 2) {
+      assert.ok(w.faces.some((f) => f[1] === 0xd5d7d6 && f[4] > 2.8))
+      assert.ok(w.faces.some((f) => f[0] === 0xe3e6e5 && f[5] > 0.6))
+    }
+  }
+  assert.equal(houseFront(wall(4, base), '0137278', 2, base - 2, top, false), false)
+})
+
+test('The 76 new Sloat assignments have street evidence or a separate roof comparison', () => {
+  const roofs = JSON.parse(readFileSync('docs/aerial-checks.json')).entries
+  const ids = new Set()
+  for (const cnn of [
+    '11964101', '11964201', '11963101', '11962202', '11962101', '11962201', '11961202', '11961101', '11961201',
+  ]) {
+    for (const id of members(cnn)) {
+      const usable = entries.some((e) => e.id === id && e.segment === cnn && e.finding !== 'obscured')
+      if (!usable) assert.ok(roofs.some((e) => e.id === id && e.segment === cnn && e.note), id)
+      ids.add(id)
+    }
+  }
+  assert.equal(ids.size, 76)
+})
+
 test('Eucalyptus garages face real curb openings, including both side streets', () => {
   const row = new Map([
     ['0090762', 0xc7b299],

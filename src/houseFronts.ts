@@ -1139,6 +1139,35 @@ function eucalyptusCorner(w: Wall, id: string, edge: number, base: number, top: 
 }
 
 export function houseFront(w: Wall, id: string, edge: number, base: number, top: number, mapped: boolean) {
+  // On Sloat, a covered vehicle obscures the lower story in the wall
+  // crop. The garage and inset entry can be seen from the next house.
+  if (id === '0137278' && !mapped) {
+    if (edge === 1 && Math.abs(w.len - 12.06) < 0.2) {
+      w.face('flat', 0x9e604e, 0, base, w.len, top - base)
+      windows(w, 4.65, top - 2.28, 1.24, 1.37, 0.04)
+      return true
+    }
+    if (edge !== 2 || Math.abs(w.len - 7.59) > 0.16) return false
+    const [x, , z] = w.pt(3.8, 0)
+    const floor = w.b.at(x, z)
+    const belt = top - 3.08
+    const paint = 0xe3e6e5
+    w.face('flat', paint, 0, base, w.len, top - base)
+    w.ledge(paint, 5.94, top - 1.49, 3.29, 3.18, 0.68, 0.34)
+    w.ledge(ivory, 2.15, top - 0.1, 4.32, 0.15, 0.18, 0.09)
+    w.ledge(ivory, 5.94, top - 0.015, 3.34, 0.15, 0.81, 0.38)
+    windows(w, 2.18, top - 2.46, 2.41, 1.66, 0.06)
+    windows(w, 5.88, top - 2.44, 1.28, 1.63, 0.7)
+    w.ledge(paint, 4.38, top + 0.34, 0.52, 0.83, 0.56, -0.85)
+    w.ledge(coal, 4.38, top + 0.79, 0.49, 0.14, 0.5, -0.85)
+    garage(w, { edge, width: w.len, drive: 0, paint, door: 0xd5d7d6, panels: 'solid' }, 2.23, 2.92, belt)
+    w.ledge(0x41403b, 5.97, (floor + belt) / 2, 1.23, belt - floor + 0.09, 0.055, 0.041)
+    for (let i = 0; i < 7; i++)
+      w.ledge(0x8d908b, 5.44 + i * 0.175, (floor + belt) / 2, 0.024, belt - floor, 0.043, 0.089)
+    w.ledge(0xb5b5ae, 5.97, floor + 1.06, 1.2, 0.08, 0.06, 0.095)
+    paving(w, 0.25, 7.17, 4.2, 0xc9b4a0)
+    return true
+  }
   if (id === '0026635' || id === '0021146' || id === '0016964' || id === '0021397')
     return (
       eucalyptusCorner(w, id, edge, base, top) ||
