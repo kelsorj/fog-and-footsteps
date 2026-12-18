@@ -3,29 +3,29 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from geo import E, N, utm
-from street_preview import preview, upright_camera
-from street_angles import add_angle, faces_wall
-
 import numpy as np
 import shapely as sh
+from geo import E, N, utm
 from karta_survey import reliable
 from lidar_survey import elevation_check, summarize
 from parcel_survey import category
-from roof_survey import classify
+from roof_survey import aerial_record, classify
 from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation
 from side_survey import select_frames, stations
 from story_survey import decision
+from street_angles import add_angle, faces_wall
+from street_preview import preview, upright_camera
 from street_survey import (
     additional_sightlines,
     assign,
+    camera_priority,
     corner_views,
     long_frontages,
-    camera_priority,
     sample,
     street_gaps,
     upper_views,
+    wall_priority,
 )
 from survey_sightlines import panel_views
 
@@ -40,7 +40,9 @@ class StreetSurvey(unittest.TestCase):
         }
         adjusted = upright_camera(meta)
         actual = Rotation.from_rotvec(adjusted["computed_rotation"]).as_matrix()
-        np.testing.assert_allclose(actual, np.diag([-1, -1, 1]) @ frame.as_matrix(), atol=1e-8)
+        np.testing.assert_allclose(
+            actual, np.diag([-1, -1, 1]) @ frame.as_matrix(), atol=1e-8
+        )
         self.assertEqual(meta["exif_orientation"], 3)
         self.assertEqual(adjusted["exif_orientation"], 1)
         self.assertIs(upright_camera(adjusted), adjusted)
@@ -58,14 +60,49 @@ class StreetSurvey(unittest.TestCase):
         heading = np.array([170.96] * 32 + [110.96, 80.96])
         self.assertFalse(additional_sightlines(p, [0], t, keys, heading, neighbors=1))
         self.assertFalse(additional_sightlines(p, [0], t, keys, heading))
-        self.assertEqual(additional_sightlines(p, [0], t, keys, heading, neighbors=128), {0: 32})
-        found = additional_sightlines(p, [0], t, keys, heading, neighbors=128, half_angle=24)
+        self.assertEqual(
+            additional_sightlines(p, [0], t, keys, heading, neighbors=128), {0: 32}
+        )
+        found = additional_sightlines(
+            p, [0], t, keys, heading, neighbors=128, half_angle=24
+        )
         self.assertEqual(found, {0: 33})
 
     def test_rechecked_camera_respects_wall_exclusions(self):
         source = hashlib.sha256(b"123").hexdigest()
-        self.assertLess(camera_priority(123, 1, (), source), camera_priority(1, 1, (), source))
-        self.assertGreater(camera_priority(123, 1, ["123"], source), camera_priority(1, 0, (), None))
+        self.assertLess(
+            camera_priority(123, 1, (), source), camera_priority(1, 1, (), source)
+        )
+        self.assertGreater(
+            camera_priority(123, 1, ["123"], source), camera_priority(1, 0, (), None)
+        )
+
+    def test_outline_uses_rounded_center_and_screen_coordinates(self):
+        roof = sh.box(500000.2, 4170000.7, 500003.2, 4170004.7)
+        row = aerial_record(roof, [500001.7, 4170002.7], "test", None)
+        self.assertEqual(row[:4], [500002, 4170003, "test", None])
+        self.assertEqual(len(row[4]), 4)
+        np.testing.assert_allclose(
+            sorted(row[4]), [[-1.8, -1.7], [-1.8, 2.3], [1.2, -1.7], [1.2, 2.3]]
+        )
+
+    def test_primary_wall_view_prioritizes_orientation_within_flat_frames(self):
+        ring = [(10, -3), (10, 3)]
+
+        def rank(heading, priority=1, edge=0):
+            return wall_priority(priority, 0, 0, heading, ring, edge)
+
+        self.assertLess(rank(260, -1), rank(260, 0))
+        self.assertLess(rank(260, 0), rank(80))
+        self.assertLess(rank(80), rank(110))
+        self.assertLess(rank(110), rank(170))
+        self.assertEqual(rank(170), rank(float("nan")))
+        self.assertEqual(rank(170), rank(80, edge=99))
+        self.assertLess(rank(170), rank(80, 2))
+        aim = long_frontages(
+            ["home"], [sh.Polygon([*ring, (15, 0)])], {"home": (1, 5, 10, 0)}
+        )
+        np.testing.assert_allclose(aim[0], utm(10, 0), atol=0.006, rtol=0)
 
     def test_long_pier_aims_at_recorded_wall(self):
         pier = sh.Polygon([(0, 0), (0, 8), (430, 8), (430, 0)])
@@ -116,6 +153,48 @@ class StreetSurvey(unittest.TestCase):
         # A close range panorama can fit a panel outside a normal lens.
         self.assertTrue(match(1.8, 2.4, -999))
         self.assertFalse(match(1.8, 2.4, 80.96))
+
+    def test_upper_panel_clears_only_short_obstacles(self):
+        def lookup(top, hill=0):
+            return panel_views(
+                np.array([sh.box(90, -4, 93, 4), sh.box(45, 0.6, 47, 1)]),
+                [0],
+                np.array([[0.0, 0.0]]),
+                np.array([88]),
+                np.array([80.96]),
+                lambda pts: np.where((pts[:, 1] > 0.6) & (pts[:, 0] > 20), hill, 0.0),
+                {},
+                tops=np.array([14.0, top]),
+            )
+
+        self.assertEqual(lookup(4), {0: 88})
+        self.assertFalse(lookup(7))
+        self.assertFalse(lookup(4, hill=10))
+
+    def test_small_opening_between_obstacles_requires_subdivision(self):
+        def lookup(subdivide, extra=()):
+            return panel_views(
+                np.array(
+                    [
+                        sh.box(10, -4, 13, 4),
+                        sh.box(5, -0.2, 6, 0.2),
+                        sh.box(5, 1.7, 6, 3),
+                        sh.box(5, -3, 6, -1.7),
+                        *extra,
+                    ]
+                ),
+                [0],
+                np.array([[0.0, 0.0]]),
+                np.array([74]),
+                np.array([80.96]),
+                lambda pts: np.zeros(len(pts)),
+                {},
+                subdivide=subdivide,
+            )
+
+        self.assertFalse(lookup(False))
+        self.assertEqual(lookup(True), {0: 74})
+        self.assertFalse(lookup(True, [sh.box(4, -3, 5, 3)]))
 
     def test_both_street_sides_and_occlusion(self):
         street = sh.LineString([(-9, 0), (9, 0)])
@@ -204,6 +283,7 @@ class StreetSurvey(unittest.TestCase):
         t = cKDTree([[0, 0]])
         ids = np.array([42])
         hits = []
+
         def collect(row, camera, end):
             hits.append((row, camera, tuple(end)))
 

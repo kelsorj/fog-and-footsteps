@@ -20,7 +20,7 @@ from imagery import census, panoramax, permitted
 from karta_survey import candidates as karta_candidates
 from photo_inventory import COVERAGE, ROOT, WORLD, points
 from scipy.spatial import cKDTree
-from survey_sightlines import panel_views
+from survey_sightlines import faces_wall, panel_views
 from transit import DATA
 
 OUT = Path(".cache/building-audit")
@@ -60,13 +60,14 @@ def long_frontages(ids, polygons, best):
 
     A representative point for sampling a roof can be hundreds of metres
     along the pier. Use the index of the photographed wall instead. Keep
-    normal framing for compact buildings and skip obsolete edge indices.
+    normal framing for compact panoramic views and skip obsolete edge indices.
     """
     west, south, east, north = sh.bounds(polygons).T
     aim = {}
-    for i in np.flatnonzero(np.hypot(east - west, north - south) > 100):
+    large = np.hypot(east - west, north - south) > 100
+    for i in range(len(ids)):
         match = best.get(ids[i])
-        if match is None:
+        if match is None or (match[0] <= 0 and not large[i]):
             continue
         edge = match[3]
         ring = polygons[i].exterior.coords
@@ -85,13 +86,33 @@ def camera_priority(key, sphere, excluded, preferred):
     return 1 - sphere
 
 
-def inventory():
+def wall_priority(priority, x, z, heading, ring, edge):
+    """Keep rechecks and panoramas first and rejected views last."""
+    if priority != 1:
+        return 4 if priority == 2 else priority
+    if ring is None or not 0 <= edge < len(ring) - 1:
+        return 3
+    a, b = ring[edge], ring[edge + 1]
+    mid = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+    if faces_wall(x, z, mid, heading, 24):
+        return 1
+    return 2 if faces_wall(x, z, mid, heading) else 3
+
+
+def inventory(outlines=None):
     # No second download, reset or modification of the live survey.
     with sqlite3.connect(f"file:{ROOT}/queue.sqlite3?mode=ro", uri=True) as db:
         count = db.execute("SELECT count(*) FROM camera").fetchone()[0]
         points = np.empty((count, 2))
         pano = np.empty(count, dtype=bool)
         keys = np.empty(count, dtype=np.int64)
+        if outlines is not None:
+            keys[:] = np.fromiter(
+                (row[0] for row in db.execute("SELECT id FROM camera ORDER BY id")),
+                dtype=np.int64,
+                count=count,
+            )
+            bearings, _ = camera_headings(keys)
         best = {}
         excluded = read(Path("public/facades/reviewed/reviewed.json"))["excluded"]
         preferred = {
@@ -113,9 +134,17 @@ def inventory():
                     priority = camera_priority(
                         key, sphere, excluded.get(wall, ()), preferred.get(wall)
                     )
-                    # Prefer spheres for manual inspection of the surrounding block.
+                    if outlines is not None:
+                        priority = wall_priority(
+                            priority,
+                            x,
+                            z,
+                            float(bearings[i]),
+                            outlines.get(building),
+                            int(edge),
+                        )
                     best[building] = min(
-                        best.get(building, (3,)), (priority, rank, key, int(edge))
+                        best.get(building, (5,)), (priority, rank, key, int(edge))
                     )
     return points, keys, pano, best
 
@@ -467,7 +496,14 @@ def main():
     )
     neighborhoods[row] = area
     roads, gap, side, targets = assign(lines, polygons)
-    cams, keys, pano, best = inventory()
+    cams, keys, pano, best = inventory(
+        {key: poly.exterior.coords[:] for key, poly in zip(ids, polygons)}
+    )
+    # Link suggestions to the current primary so a stale suggestion cannot
+    # override a manually rechecked camera in a later inventory.
+    weak = {i: str(v[2]) for i, v in best.items() if v[0] >= 3}
+    (OUT / "off-axis.json").write_text(json.dumps(weak, separators=(",", ":")))
+    print(len(weak), "wall leads needing a better angle", flush=True)
     print(len(cams), "cameras,", len(best), "building leads", flush=True)
     all_cams, spheres = cKDTree(cams), cKDTree(cams[pano])
     counts, near, pan = sample(lines, all_cams, spheres)
@@ -491,7 +527,7 @@ def main():
     left = [i for i in remaining if i not in flat]
     print(len(left), "remaining for corner search", flush=True)
     aim = long_frontages(ids, polygons, best)
-    print(len(aim), "large footprints aimed at matching walls", flush=True)
+    print(len(aim), "footprints aimed at matching walls", flush=True)
     corners = corner_views(polygons, left, cams, keys, direction, aim=aim)
     alternate, secondary = secondary_views(
         polygons, [i for i in left if i not in corners], keys
@@ -567,6 +603,36 @@ def main():
         )
     )
     needs = [i for i in needs if i not in upper]
+    print(len(needs), "remaining for intermediate wall panels", flush=True)
+    panels.update(
+        panel_views(
+            polygons,
+            [i for i in needs if polygons[i].is_valid],
+            all_xy,
+            all_keys,
+            all_heading,
+            terrain(),
+            aim,
+            subdivide=True,
+        )
+    )
+    needs = [i for i in needs if i not in panels]
+    for subdivide in (False, True):
+        print(len(needs), "remaining for upper panels", flush=True)
+        upper.update(
+            panel_views(
+                polygons,
+                [i for i in needs if heights[i] >= 5 and polygons[i].is_valid],
+                all_xy,
+                all_keys,
+                all_heading,
+                terrain(),
+                aim,
+                tops=tops,
+                subdivide=subdivide,
+            )
+        )
+        needs = [i for i in needs if i not in upper]
     clear = street_gaps(polygons, needs, lines)
     (OUT / "aim.json").write_text(
         json.dumps({ids[i]: point for i, point in aim.items()}, separators=(",", ":"))

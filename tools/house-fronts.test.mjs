@@ -11,7 +11,7 @@ const buildings = ['-33_21', '-33_22', '-18_14'].flatMap(
   (key) => JSON.parse(readFileSync('public/world/' + key + '.json')).b,
 )
 
-test('Every member of sixteen surveyed segments has its own photo comparison', () => {
+test('Every member of twenty-nine surveyed segments has its own photo comparison', () => {
   for (const cnn of [
     '4145000',
     '4146000',
@@ -24,15 +24,49 @@ test('Every member of sixteen surveyed segments has its own photo comparison', (
     '6122000',
     '6784000',
     '13587000',
+    '5283000',
+    '5284000',
     '5285000',
     '5286000',
     '5287000',
     '6119000',
     '6120000',
+    '4465000',
+    '4470000',
+    '4472000',
+    '7098000',
+    '7099000',
+    '4469000',
+    '4466000',
+    '4468000',
+    '8056000',
+    '8057000',
+    '8058000',
   ]) {
     const views = entries.filter((e) => e.segment === cnn)
     assert.deepEqual(new Set(views.map((e) => e.id)), new Set(members(cnn)))
     for (const e of views) if (e.recheck) assert.notEqual(e.recheck.model, e.model)
+  }
+})
+
+test('Both Eucalyptus segments have two distinct camera comparisons per building', () => {
+  for (const cnn of ['5283000', '5284000']) {
+    for (const id of members(cnn)) {
+      const pairs = entries.filter((e) => e.segment === cnn && e.id === id)
+      assert.ok(new Set(pairs.map((e) => e.source)).size >= 2, id)
+    }
+  }
+})
+
+test('Unphotographed lots on Lakeshore and Country Club remain open', () => {
+  for (const [cnn, missing] of [
+    ['8055000', ['0175723']],
+    ['4467000', ['0171274']],
+    ['8059000', ['0168834']],
+    ['4471000', ['0173357', '0175273']],
+  ]) {
+    const seen = new Set(entries.filter((e) => e.segment === cnn).map((e) => e.id))
+    assert.deepEqual(members(cnn).filter((id) => !seen.has(id)).sort(), missing)
   }
 })
 

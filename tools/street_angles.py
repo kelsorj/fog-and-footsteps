@@ -1,15 +1,13 @@
 """Index alternate local survey angles without fetching or publishing photographs."""
 
 import json
-import math
 import sqlite3
 from collections import Counter
 from pathlib import Path
 
 import numpy as np
-from scipy.spatial import cKDTree
-
 from geo import utm
+from scipy.spatial import cKDTree
 from street_survey import (
     OUT,
     ROOT,
@@ -18,6 +16,7 @@ from street_survey import (
     footprints,
     read,
 )
+from survey_sightlines import faces_wall
 
 # A nearby frame in the same burst rarely clears a bus or a tree.
 SEPARATION = 5
@@ -32,18 +31,6 @@ def add_angle(selected, points, key, x, z, target):
         return
     points.append((key, x, z))
     selected.append([key, *[round(float(value), 2) for value in utm(*target)]])
-
-
-def faces_wall(x, z, target, heading):
-    # A camera facing along the road may be close to a wall beside it
-    # while the wall is wholly outside the frame.
-    if not 0 <= heading <= 360:
-        return False
-    angle = math.radians(heading - 80.96)
-    dx, dz = target[0] - x, target[1] - z
-    return dx * math.cos(angle) + dz * math.sin(angle) > math.cos(
-        math.radians(32)
-    ) * math.hypot(dx, dz)
 
 
 def main():

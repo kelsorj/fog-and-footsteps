@@ -84,6 +84,18 @@ def classify(pixels, height):
     return "tone estimate", int(r) * 65536 + int(g) * 256 + int(b)
 
 
+def aerial_record(poly, center, reason, tone):
+    """Local-only outline relative to the pixel crop's rounded UTM center.
+
+    Screen coordinates point south. Preserve the sub-meter difference between
+    the actual footprint and the rounded center, especially for sheds.
+    """
+    e, n = np.rint(center).astype(int).tolist()
+    ring = np.asarray(poly.exterior.coords)[:-1]
+    offsets = (ring - [e, n]) * [1, -1]
+    return [e, n, reason, tone, offsets.round(2).tolist()]
+
+
 def main():
     CACHE.mkdir(parents=True, exist_ok=True)
     ids, polys, heights = footprints()
@@ -130,14 +142,16 @@ def main():
                 reason = "narrow footprint"
             if tone and ids[i].isdigit():
                 tones.append((int(ids[i]), tone))
-            rows[ids[i]] = [*np.round(centers[i]).astype(int).tolist(), reason, tone]
+            rows[ids[i]] = aerial_record(polys[i], centers[i], reason, tone)
     stats = {
         s: sum(v[2] == s for v in rows.values())
         for s in sorted({v[2] for v in rows.values()})
     }
     stats.setdefault("no pixels", 0)
     print(stats)
-    (CACHE / "index.json").write_text(json.dumps(rows, separators=(",", ":")))
+    tmp = CACHE / "index.tmp"
+    tmp.write_text(json.dumps(rows, separators=(",", ":"), allow_nan=False))
+    tmp.replace(CACHE / "index.json")
     np.array(sorted(tones), dtype="<u4").tofile(WORLD / "roof-tones.bin")
     Path("docs/roof-survey.json").write_text(
         json.dumps(

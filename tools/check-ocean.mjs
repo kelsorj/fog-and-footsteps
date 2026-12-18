@@ -321,7 +321,20 @@ try {
     if (row.target) await p.waitForSelector('#images canvas')
   }
   const evidence = await fetch(url + 'api/street-survey/0017243', { headers: { 'X-Street-Survey': '1' } })
-  if (evidence.ok && (await evidence.json()).roof) await p.waitForSelector('#images canvas')
+  if (evidence.ok && (await evidence.json()).roof?.[4]?.length) {
+    await p.goto(url + 'survey.html#building-0017243')
+    await p.reload()
+    const crop = p.locator('#images canvas').first()
+    const pixels = () => crop.evaluate((canvas) => canvas.toDataURL())
+    const hide = p.getByRole('button', { name: 'Hide game outline' })
+    await hide.waitFor()
+    const marked = await pixels()
+    await hide.click()
+    assert.notEqual(await pixels(), marked)
+    await p.getByRole('button', { name: 'Show game outline' }).click()
+    assert.equal(await pixels(), marked)
+    assert.equal(await p.evaluate(() => document.body.scrollWidth <= innerWidth), true)
+  }
   assert.equal((await fetch(url + 'api/street-survey/0017243')).status, 403)
   assert.equal(
     (
@@ -341,7 +354,7 @@ try {
     return c.toDataURL()
   })
   await p.route('**/api/street-survey/0002522', (r) =>
-    r.fulfill({ json: { preview: true, lead: '121', roof: [551000, 4181000, 'test'], alternates: 2 } }),
+    r.fulfill({ json: { preview: true, lead: '121', roof: [551000, 4181000, 'test'], alternates: 2, preferAlternate: true } }),
   )
   await p.route('**/api/street-survey/photo/**', async (r) => {
     const path = new URL(r.request().url()).pathname
@@ -360,7 +373,7 @@ try {
   await p.goto(url + 'survey.html#12550202/0002522')
   await p.reload()
   const camera = p.getByLabel('Street photo angle')
-  await camera.selectOption('/1')
+  assert.equal(await camera.inputValue(), '/1')
   await p.getByRole('button', { name: 'View street photo' }).click()
   const by = p.locator('#reference figcaption').first()
   await by.waitFor()

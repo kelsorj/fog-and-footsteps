@@ -12,10 +12,10 @@
     "sparse": 13
   },
   "withoutStreetLead": {
-    "within tolerance": 3312,
-    "mixed heights": 8820,
+    "within tolerance": 3267,
+    "mixed heights": 8611,
     "no sample": 38,
-    "check elevation": 1028,
+    "check elevation": 1006,
     "sparse": 5
   }
 }

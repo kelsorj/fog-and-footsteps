@@ -11,7 +11,7 @@ from pathlib import Path
 
 import numpy as np
 import shapely as sh
-from lidar_survey import elevation_check
+from lidar_survey import elevation_check, publish_summary
 from scipy.ndimage import map_coordinates
 from street_survey import OUT, WORLD, footprints, read
 
@@ -120,6 +120,7 @@ def main():
                 )
     if set(ids) != set(flags):
         raise ValueError("Rebuild the street index before generating flags")
+    publish_summary(elevations, {bid for bid, value in flags.items() if not value & 128})
     labels = [
         "segments",
         "footprints",

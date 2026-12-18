@@ -118,17 +118,20 @@ export function streetSurvey(enabled = false) {
         }
       }
       if (!footprint) return reply(404, '{}')
-      const [roofs, leads, uses, stories] = await Promise.all([
+      const [roofs, leads, uses, stories, offAxis] = await Promise.all([
         index('naip/index.json').catch(() => ({})),
         index('leads.json').catch(() => ({})),
         index('land-use/index.json').catch(() => ({})),
         index('stories/index.json').catch(() => ({})),
+        enabled ? index('off-axis.json').catch(() => ({})) : {},
       ])
+      const alternates = enabled ? (await alternateAngles(key, leads[key])).length : 0
       return reply(
         200,
         JSON.stringify({
           preview: enabled,
-          alternates: enabled ? (await alternateAngles(key, leads[key])).length : 0,
+          alternates,
+          preferAlternate: alternates > 0 && offAxis[key] === leads[key],
           roof: roofs[key],
           lead: leads[key],
           use: uses[key],

@@ -13,17 +13,17 @@
     "Mapillary wall candidate": 124396,
     "Mapillary sightline only": 14827,
     "Oblique sightline only": 4449,
-    "Upper wall only": 398,
+    "Upper wall only": 559,
     "Directional sightline only": 15602,
-    "Needs photography": 13203,
+    "Needs photography": 12927,
     "Partial wall sightline": 146,
-    "Wall panel sightline": 569,
+    "Wall panel sightline": 683,
     "Mapillary edge sightline": 2655,
     "Panoramax candidate": 80,
-    "KartaView directional lead": 22
+    "KartaView directional lead": 23
   },
-  "gapWithStreetSightline": 5804,
-  "gapWithoutStreetSightline": 7399,
+  "gapWithStreetSightline": 5623,
+  "gapWithoutStreetSightline": 7304,
   "largeSetbacks": 7020,
   "shallow": 0,
   "invalidRings": 85

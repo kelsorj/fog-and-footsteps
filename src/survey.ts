@@ -229,7 +229,7 @@ function compare(
   section.append(load)
 }
 
-function previewLink(id: string, outside: boolean, alternates = 0) {
+function previewLink(id: string, outside: boolean, alternates = 0, preferAlternate = false) {
   const section = get('reference')
   const result = document.createElement('div')
   const camera = document.createElement('select')
@@ -237,6 +237,10 @@ function previewLink(id: string, outside: boolean, alternates = 0) {
     camera.setAttribute('aria-label', 'Street photo angle')
     camera.add(new Option('Primary view', ''))
     for (let i = 1; i <= alternates; i++) camera.add(new Option('Alternate view ' + i, '/' + i))
+    if (preferAlternate) {
+      camera.value = '/1'
+      camera.options[1].text = 'Alternate view 1 · suggested'
+    }
     section.append(camera)
   }
   const load = button('View street photo', false, async () => {
@@ -752,9 +756,9 @@ async function run() {
       figure(img, caption)
     }
     if (photos.has(id)) get('links').append(link('./facades.html#' + id, 'Inspect wall ↗'))
-    const { preview, roof, lead, use, story, alternates } = await data(id).catch(() => ({}))
+    const { preview, roof, lead, use, story, alternates, preferAlternate } = await data(id).catch(() => ({}))
     if (request !== token) return
-    if (preview && roof && lead && /^\d+$/.test(lead)) previewLink(id, !!(flags[id] & 256), alternates)
+    if (preview && roof && lead && /^\d+$/.test(lead)) previewLink(id, !!(flags[id] & 256), alternates, preferAlternate)
     if (lead && /^\d+$/.test(lead))
       get('links').append(link('https://www.mapillary.com/app/?pKey=' + lead, 'Mapillary lead ↗'))
     if (code & 2) {
@@ -801,9 +805,9 @@ async function run() {
       )
     }
     if (!roof) return
-    await aerial(roof[0], roof[1], roof[2], request)
+    await aerial(roof[0], roof[1], roof[2], request, roof[4])
   }
-  async function aerial(e: number, n: number, reason: string, request: number) {
+  async function aerial(e: number, n: number, reason: string, request: number, outline?: [number, number][]) {
     const x = Math.floor(e / 3000) * 3000,
       y = Math.floor(n / 3000) * 3000
     const img = new Image()
@@ -815,16 +819,47 @@ async function run() {
     }
     if (request !== token) return
     const tile = document.createElement('canvas')
-    tile.width = 200
-    tile.height = 140
+    tile.width = 600
+    tile.height = 420
     const c = tile.getContext('2d')!
-    c.drawImage(img, e - x + 90, y + 3140 - n - 35, 100, 70, 0, 0, 200, 140)
-    c.strokeStyle = '#ff663c'
-    c.lineWidth = 2
-    c.beginPath()
-    c.arc(100, 70, 8, 0, Math.PI * 2)
-    c.stroke()
-    figure(tile, 'USDA NAIP 2022 · ' + reason)
+    // A footprint's representative point need not be its bounding-box center.
+    // Fit the furthest vertex on each axis. The tile has a 140 m margin.
+    const extent = outline?.reduce((a, [u, v]) => Math.max(a, Math.abs(u), Math.abs(v) / 0.7), 0) ?? 0
+    const width = extent ? Math.min(276, Math.max(24, Math.ceil(extent * 2.6))) : 100
+    const height = width * 0.7
+    const scale = tile.width / width
+    function draw(show: boolean) {
+      c.drawImage(img, e - x + 140 - width / 2, y + 3140 - n - height / 2, width, height, 0, 0, 600, 420)
+      if (!show) return
+      c.beginPath()
+      if (outline?.length) {
+        for (const [u, v] of outline) c.lineTo(300 + u * scale, 210 + v * scale)
+        c.closePath()
+      } else c.arc(300, 210, 24, 0, Math.PI * 2)
+      c.lineJoin = 'round'
+      c.strokeStyle = '#101e28'
+      c.lineWidth = 8
+      c.stroke()
+      c.strokeStyle = '#ffad60'
+      c.lineWidth = 4
+      c.stroke()
+    }
+    draw(true)
+    tile.setAttribute('aria-label', 'North-up aerial image, ' + width + ' m across')
+    const caption = document.createElement('span')
+    caption.append('USDA NAIP 2022 · ' + reason + ' · ' + width + ' m across')
+    if (extent) {
+      let visible = true
+      const toggle = button('Hide game outline', false, () => {
+        visible = !visible
+        draw(visible)
+        toggle.textContent = visible ? 'Hide game outline' : 'Show game outline'
+      })
+      toggle.className = 'outline-toggle'
+      caption.append(toggle)
+      if (extent > width / 2) caption.append(' Only part of the footprint fits in this view.')
+    }
+    figure(tile, caption)
   }
   function options() {
     for (const d of [...districts].sort()) area.add(new Option(d, String(districts.indexOf(d))))

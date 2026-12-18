@@ -209,7 +209,16 @@ i:nth-child(3) {
 }
 #images canvas {
   cursor: default;
-  object-fit: cover;
+  height: auto;
+}
+#images figure:only-child:has(canvas) {
+  width: 100%;
+}
+.outline-toggle {
+  display: block;
+  font-size: 12px;
+  margin-top: 4px;
+  padding: 5px 9px;
 }
 figcaption {
   font-size: 11px;

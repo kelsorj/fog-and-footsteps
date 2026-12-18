@@ -183,10 +183,7 @@ def publish(ids, tops, owners, elevation):
     counts, medians, spreads = summarize(len(ids), owners, elevation)
     # Store signed model-minus-return differences. Neither a low spread nor
     # a close correspondence proves the returns came from the roof.
-    results = Counter()
     models = {}
-    with_lead = set(json.loads((OUT / "leads.json").read_bytes()))
-    no_lead = Counter()
     for bid, top, count, mid, spread in zip(
         ids, tops, counts, medians, spreads, strict=True
     ):
@@ -199,27 +196,35 @@ def publish(ids, tops, owners, elevation):
                 round(float(spread), 2),
                 round(float(top - mid), 2),
             ]
-        state = elevation_check(row[0], row[2], row[3])
-        results[state] += 1
-        if bid not in with_lead:
-            no_lead[state] += 1
         models[bid] = row
-    summary = {
-        "source": BASE + "/ept.json",
-        "metadata": "https://www.fisheries.noaa.gov/inport/item/73386/full-list",
-        "year": 2023,
-        "footprints": len(ids),
-        "firstReturns": int(counts.sum()),
-        "results": results,
-        "withoutStreetLead": no_lead,
-    }
-    print(json.dumps(summary, indent=2))
-    Path("docs/lidar-survey.json").write_text(json.dumps(summary, indent=2) + "\n")
+    publish_summary(models, set(json.loads((OUT / "leads.json").read_bytes())))
     Path("public/audit/lidar.json.gz").write_bytes(
         gzip.compress(
             json.dumps(models, separators=(",", ":"), allow_nan=False).encode(), mtime=0
         )
     )
+
+
+def publish_summary(models, with_lead):
+    """Reconcile street gaps without remeasuring unchanged lidar returns."""
+    results = Counter()
+    no_lead = Counter()
+    for bid, (count, _, spread, delta) in models.items():
+        state = elevation_check(count, spread, delta)
+        results[state] += 1
+        if bid not in with_lead:
+            no_lead[state] += 1
+    summary = {
+        "source": BASE + "/ept.json",
+        "metadata": "https://www.fisheries.noaa.gov/inport/item/73386/full-list",
+        "year": 2023,
+        "footprints": len(models),
+        "firstReturns": sum(row[0] for row in models.values()),
+        "results": results,
+        "withoutStreetLead": no_lead,
+    }
+    print(json.dumps(summary, indent=2))
+    Path("docs/lidar-survey.json").write_text(json.dumps(summary, indent=2) + "\n")
 
 
 if __name__ == "__main__":
