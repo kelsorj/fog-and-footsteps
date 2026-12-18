@@ -4,8 +4,8 @@ from pathlib import Path
 from unittest.mock import patch
 
 from geo import E, N, utm
-from street_preview import preview
-from street_angles import add_angle
+from street_preview import preview, upright_camera
+from street_angles import add_angle, faces_wall
 
 import numpy as np
 import shapely as sh
@@ -14,6 +14,7 @@ from lidar_survey import elevation_check, summarize
 from parcel_survey import category
 from roof_survey import classify
 from scipy.spatial import cKDTree
+from scipy.spatial.transform import Rotation
 from side_survey import select_frames, stations
 from story_survey import decision
 from street_survey import (
@@ -30,6 +31,37 @@ from survey_sightlines import panel_views
 
 
 class StreetSurvey(unittest.TestCase):
+    def test_half_turn_is_in_camera_space_only(self):
+        frame = Rotation.from_rotvec([0.15, -1.8, 2.55])
+        meta = {
+            "camera_type": "perspective",
+            "exif_orientation": 3,
+            "computed_rotation": frame.as_rotvec().tolist(),
+        }
+        adjusted = upright_camera(meta)
+        actual = Rotation.from_rotvec(adjusted["computed_rotation"]).as_matrix()
+        np.testing.assert_allclose(actual, np.diag([-1, -1, 1]) @ frame.as_matrix(), atol=1e-8)
+        self.assertEqual(meta["exif_orientation"], 3)
+        self.assertEqual(adjusted["exif_orientation"], 1)
+        self.assertIs(upright_camera(adjusted), adjusted)
+        with self.assertRaisesRegex(ValueError, "rotation"):
+            upright_camera(dict(meta, computed_rotation=None))
+
+    def test_dense_sequences_do_not_hide_a_forward_view(self):
+        self.assertTrue(faces_wall(0, 0, [15, 0], 80.96))
+        self.assertFalse(faces_wall(0, 0, [15, 0], 170.96))
+        self.assertFalse(faces_wall(0, 0, [15, 0], float("nan")))
+        self.assertFalse(faces_wall(0, 0, [0, 0], 80.96))
+        p = np.array([sh.box(10, -3, 15, 3)])
+        t = cKDTree([[0, 0]] * 32 + [[-10, 0], [-11, 0]])
+        keys = np.arange(34)
+        heading = np.array([170.96] * 32 + [110.96, 80.96])
+        self.assertFalse(additional_sightlines(p, [0], t, keys, heading, neighbors=1))
+        self.assertFalse(additional_sightlines(p, [0], t, keys, heading))
+        self.assertEqual(additional_sightlines(p, [0], t, keys, heading, neighbors=128), {0: 32})
+        found = additional_sightlines(p, [0], t, keys, heading, neighbors=128, half_angle=24)
+        self.assertEqual(found, {0: 33})
+
     def test_rechecked_camera_respects_wall_exclusions(self):
         source = hashlib.sha256(b"123").hexdigest()
         self.assertLess(camera_priority(123, 1, (), source), camera_priority(1, 1, (), source))

@@ -1,4 +1,4 @@
-import { inspected, needsAngle, revisited, showComparison } from './visualAudit'
+import { differences, inspected, needsAngle, obstructed, revisited, showComparison } from './visualAudit'
 import { frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
 import { projectPhoto, type CameraPose } from './projection'
 import { sites } from './buildingReview'
@@ -317,6 +317,11 @@ async function run() {
       num(sideStats.everySample) +
       ' have one at every sample.',
   )
+  const partial = inspected.size - differences.size - obstructed.size
+  text(
+    'comparison-count',
+    `Of ${num(inspected.size)} buildings compared, ${num(differences.size)} showed differences, ${num(partial)} had only partial views and ${num(obstructed.size)} had no usable view. Codex rechecked ${num(revisited.size)} in 3D. Comparisons do not grant approval.`,
+  )
   const rules = Object.entries(reasons)
   const photos = new Map<string, [string, Face][]>()
   let held = new Set<string>(),
@@ -392,6 +397,10 @@ async function run() {
     switch (filter.value) {
       case 'compared':
         return inspected.has(b[0])
+      case 'difference':
+        return differences.has(b[0])
+      case 'obstructed':
+        return obstructed.has(b[0])
       case 'uncompared':
         return !inspected.has(b[0]) && eligible(b) > 0
       case 'revisited':

@@ -199,7 +199,9 @@ def camera_headings(keys):
     return heading, border
 
 
-def additional_sightlines(polys, missing, tree, keys, heading=None, *, visit=None):
+def additional_sightlines(
+    polys, missing, tree, keys, heading=None, *, visit=None, half_angle=32, neighbors=32
+):
     # A street-facing photo can help an audit even if the whole wall cannot
     # be textured. Exclude lines blocked by another footprint. Do not infer
     # visibility of a doorway, camera height or permission for redistribution.
@@ -208,7 +210,10 @@ def additional_sightlines(polys, missing, tree, keys, heading=None, *, visit=Non
     for offset in range(0, len(missing), 1000):
         rows = np.asarray(missing[offset : offset + 1000], dtype=int)
         pts = sh.get_coordinates(sh.point_on_surface(polys[rows]))
-        dist, cameras = tree.query(pts, k=32, distance_upper_bound=75)
+        # Keep the neighbor dimension even when asking for just one camera.
+        dist, cameras = tree.query(
+            pts, k=[1] if neighbors == 1 else neighbors, distance_upper_bound=75
+        )
         ri, ci = np.nonzero(np.isfinite(dist))
         if not len(ri):
             continue
@@ -220,7 +225,7 @@ def additional_sightlines(polys, missing, tree, keys, heading=None, *, visit=Non
             toward = sh.get_coordinates(sh.get_point(view, -1)) - tree.data[idx]
             valid &= np.cos(bearing) * toward[:, 0] + np.sin(bearing) * toward[
                 :, 1
-            ] > np.cos(np.deg2rad(32)) * sh.length(view)
+            ] > np.cos(np.deg2rad(half_angle)) * sh.length(view)
         ri, idx, view = ri[valid], idx[valid], view[valid]
         if not len(ri):
             continue

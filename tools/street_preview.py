@@ -5,14 +5,38 @@ import json
 import math
 import sys
 
+from scipy.spatial.transform import Rotation
+
 from facades import mapillary_source
 from geo import C, E, N, S
 from imagery import mapillary_photo
 from photo_worker import pose_for
 
 
+def upright_camera(meta):
+    # The 2048px preview is already upright. Rotate the raw sensor's right
+    # and down axes into the displayed frame, preserving its viewing ray.
+    if (
+        meta.get("camera_type") not in ("perspective", "fisheye")
+        or meta.get("exif_orientation") != 3
+    ):
+        return meta
+    rotation = meta.get("computed_rotation")
+    if not rotation or len(rotation) != 3 or not all(map(math.isfinite, rotation)):
+        raise ValueError("Missing camera rotation")
+    upright = Rotation.from_rotvec([0, 0, math.pi]) * Rotation.from_rotvec(rotation)
+    return {
+        **meta,
+        "computed_rotation": upright.as_rotvec().tolist(),
+        "exif_orientation": 1,
+    }
+
+
 def preview(key, east, north):
-    path, meta, credit = mapillary_photo(key, preview=True, allow_flat=True)
+    path, meta, credit = mapillary_photo(
+        key, preview=True, allow_flat=True, allow_half_turn=True
+    )
+    meta = upright_camera(meta)
     photo = mapillary_source(key, meta, credit)
     e, n = float(east) - E, float(north) - N
     dx = e * C + n * S - photo["x"]

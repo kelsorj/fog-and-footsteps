@@ -12,14 +12,16 @@ for (const entry of report.entries) {
 
 export const inspected = new Set([...records.keys()].filter((key) => key !== 'unity'))
 export const revisited = new Set([...inspected].filter((id) => records.get(id)!.some((r) => r.recheck)))
+// Group by footprint, so a second angle can resolve an obstruction without
+// double-counting a house or erasing a difference in another view.
+export const differences = new Set(
+  [...inspected].filter((id) => records.get(id)!.some((r) => r.finding === 'mismatch')),
+)
+export const obstructed = new Set(
+  [...inspected].filter((id) => records.get(id)!.every((r) => r.finding === 'obscured' && !r.recheck?.photo)),
+)
 export const needsAngle = new Set(
-  [...inspected].filter((id) => {
-    const views = records.get(id)!
-    return (
-      views.some((r) => r.finding === 'partial') ||
-      views.every((r) => r.finding === 'obscured' && !r.recheck?.photo)
-    )
-  }),
+  [...inspected].filter((id) => obstructed.has(id) || records.get(id)!.some((r) => r.finding === 'partial')),
 )
 
 export function showComparison(target: HTMLElement, id: string, angle?: string) {

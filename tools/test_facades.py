@@ -86,6 +86,38 @@ class Matching(unittest.TestCase):
         p["pers:interior_orientation"]["field_of_view"] = 72
         self.assertFalse(imagery.permitted(f))
 
+    @patch.dict(os.environ, MAPILLARY_ACCESS_TOKEN="test")
+    @patch("imagery.requests.get")
+    def test_half_turn_is_opt_in_for_previews_even_after_cache_hit(self, get):
+        key = "123456789123456789"
+        photo = {
+            "id": key,
+            "camera_type": "perspective",
+            "camera_parameters": [0.75, 0.01, 0.02],
+            "computed_rotation": [0, -1.8, 2.5],
+            "exif_orientation": 3,
+            "width": 4032,
+            "height": 3024,
+            "creator": {"username": "photographer"},
+            "thumb_2048_url": "https://sample.fbcdn.net/image",
+        }
+        response = Mock(status_code=200)
+        response.json.return_value = photo
+        get.side_effect = [response, Mock(status_code=200, content=b"\xff\xd8jpeg"), response, response, response]
+        with tempfile.TemporaryDirectory() as folder, patch.object(imagery, "CACHE", Path(folder)):
+            for _ in range(2):
+                _, meta, _ = imagery.mapillary_photo(key, preview=True, allow_flat=True, allow_half_turn=True)
+                self.assertEqual(meta["exif_orientation"], 3)
+            self.assertEqual(get.call_count, 2)
+            with self.assertRaisesRegex(ValueError, "Unsupported camera"):
+                imagery.mapillary_photo(key, preview=True, allow_flat=True)
+            with self.assertRaisesRegex(ValueError, "Unsupported camera"):
+                imagery.mapillary_photo(key, allow_flat=True, allow_half_turn=True)
+            photo["exif_orientation"] = 6
+            photo["id"] = "12345"
+            with self.assertRaisesRegex(ValueError, "Unsupported camera"):
+                imagery.mapillary_photo("12345", preview=True, allow_flat=True, allow_half_turn=True)
+
     @patch.dict(os.environ, MAPILLARY_ACCESS_TOKEN="only-for-graph")
     @patch("imagery.requests.get")
     def test_graph_credentials_and_credit(self, get):

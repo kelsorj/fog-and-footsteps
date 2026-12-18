@@ -188,19 +188,21 @@ def mapillary_photo(
     metadata=None,
     client=requests,
     before_request=None,
+    allow_half_turn=False,
 ):
     """Only for selected IDs with API access. Never save Graph responses or temporary URLs publicly."""
     from urllib.parse import quote, urlparse
 
     if not str(image_id).isdecimal():
         raise ValueError("Invalid image ID")
+    orientations = (1, 3) if preview and allow_half_turn else (1,)
     variant = "-preview" if preview else ""
     path = (directory or CACHE) / f"mly-{image_id}{variant}.jpg"
     record = path.with_suffix(".json")
     if path.exists() and record.exists():
         item = json.loads(record.read_text())
         if item["id"] == str(image_id) and (
-            allow_flat
+            (allow_flat and item["camera"].get("exif_orientation", 1) in orientations)
             or item["camera"].get("camera_type", "spherical") in ("spherical", "equirectangular")
         ):
             return path, item["camera"], item["credit"]
@@ -238,7 +240,7 @@ def mapillary_photo(
             and info["camera_type"] in ("perspective", "fisheye")
             and len(info.get("camera_parameters") or []) == 3
             and info.get("computed_rotation")
-            and info.get("exif_orientation", 1) == 1
+            and info.get("exif_orientation", 1) in orientations
             and info.get("width")
             and info.get("height")
         ):
