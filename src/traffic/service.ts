@@ -54,6 +54,8 @@ type Fix = Observation & { trip?: string; route?: string }
 type Flight = Observation & AircraftIdentity & { altitude: number; climb: number }
 type Feed = {
   status: string
+  provider?: 'adsb.fi' | 'adsb.lol'
+  retryAt?: number
   reason?: string
   timestamp: number
   trips?: Record<string, Prediction>
@@ -455,8 +457,51 @@ export class Network {
   }
 }
 
-async function json(path: string) {
-  const r = await fetch(path)
+export function airStatus(feed: Feed | undefined, now: number, count: number, replay: boolean) {
+  if (replay) return 'Off in replay'
+  if (!feed) return 'Checking aircraft…'
+  if (count && fresh(feed, now, 75)) {
+    const ago = Math.max(0, Math.round(now - feed.timestamp))
+    return (feed.status === 'ok' ? 'ADS-B' : 'Cached') + ' · ' + ago + 's ago'
+  }
+  if (feed.status === 'ok' && fresh(feed, now, 75)) return 'No nearby flights'
+  const wait = Math.ceil((feed.retryAt ?? 0) - now)
+  const message =
+    feed.reason === 'rate limited'
+      ? 'Rate limited'
+      : feed.status === 'offline'
+        ? 'Relay offline'
+        : feed.status === 'ok'
+          ? 'Refreshing'
+          : 'Retrying'
+  return wait > 0 ? message + ' · ' + (wait >= 120 ? Math.ceil(wait / 60) + 'm' : wait + 's') : message
+}
+
+export function airUpdate(previous: Feed | undefined, incoming: Feed | undefined, now: number): Feed {
+  if (
+    incoming?.status === 'ok' &&
+    fresh(incoming, now, 75) &&
+    Array.isArray(incoming.aircraft) &&
+    (!fresh(previous, now, 75) || incoming.timestamp >= (previous?.timestamp ?? 0))
+  )
+    return incoming
+  // A network error must not immediately clear the sky. Never move the
+  // timestamp forward or hold flights past their observation expiry.
+  const cached = fresh(previous, now, 75)
+  const latest = fresh(incoming, now, 75)
+  const chosen = !latest?.aircraft || (cached && cached.timestamp > latest.timestamp) ? cached : latest
+  return {
+    status: incoming ? 'unavailable' : 'offline',
+    provider: chosen?.provider ?? incoming?.provider,
+    retryAt: incoming?.retryAt,
+    reason: incoming?.reason,
+    timestamp: chosen?.timestamp ?? 0,
+    aircraft: chosen?.aircraft,
+  }
+}
+
+async function json(path: string, signal?: AbortSignal) {
+  const r = await fetch(path, { signal })
   if (!r.ok || !r.headers.get('content-type')?.includes('application/json')) throw Error(path)
   return r.json()
 }
@@ -466,16 +511,33 @@ export async function network() {
   )
   const n = new Network({ muni, bart, caltrain }, atlas)
   for (const name of [...agencies, 'air'] as const) {
+    let timer: ReturnType<typeof setTimeout>,
+      polling = false
     const poll = async () => {
+      if (polling) return
+      polling = true
+      clearTimeout(timer)
       if (!document.hidden) {
         try {
-          n.feeds[name] = await json('./api/traffic/' + name)
+          const response = await json(
+            './api/traffic/' + name,
+            name === 'air' ? AbortSignal.timeout(13000) : undefined,
+          )
+          n.feeds[name] = name === 'air' ? airUpdate(n.feeds.air, response, Date.now() / 1000) : response
         } catch {
-          n.feeds[name] = { status: 'offline', timestamp: 0 }
+          n.feeds[name] =
+            name === 'air'
+              ? airUpdate(n.feeds.air, undefined, Date.now() / 1000)
+              : { status: 'offline', timestamp: 0 }
         }
       }
-      setTimeout(poll, name === 'air' ? 15500 : name === 'bart' ? 16000 : 14000)
+      polling = false
+      timer = setTimeout(poll, name === 'air' ? 10500 : name === 'bart' ? 16000 : 14000)
     }
+    if (name === 'air')
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) void poll()
+      })
     void poll()
   }
   return n

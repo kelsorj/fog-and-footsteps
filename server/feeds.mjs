@@ -1,5 +1,7 @@
 // Fixed upstreams only. Never forward a client-supplied URL or expose a 511 key.
 import gtfs from 'gtfs-realtime-bindings'
+import { aircraftSource, localAircraftRequest } from './aircraft.mjs'
+export { flights } from './aircraft.mjs'
 const { FeedMessage } = gtfs.transit_realtime
 const city = (lat, lon) =>
   Number.isFinite(lat) && Number.isFinite(lon) && lat > 37.62 && lat < 37.91 && lon > -122.59 && lon < -122.25
@@ -17,7 +19,8 @@ export function predictions(buffer) {
       stops[stop.stopId] = {
         arrive: Number(a?.time) || undefined,
         depart: Number(d?.time) || undefined,
-        delay: a && Object.hasOwn(a, 'delay') ? a.delay : d && Object.hasOwn(d, 'delay') ? d.delay : undefined,
+        delay:
+          a && Object.hasOwn(a, 'delay') ? a.delay : d && Object.hasOwn(d, 'delay') ? d.delay : undefined,
         skipped: stop.scheduleRelationship === 1,
       }
     }
@@ -45,39 +48,6 @@ export function positions(buffer) {
   }
   return { timestamp, vehicles }
 }
-export function flights(data) {
-  const timestamp = Math.floor(data.now / 1000)
-  const aircraft = []
-  for (const v of data.ac) {
-    const altitude = v.alt_geom ?? v.alt_baro
-    if (
-      !city(v.lat, v.lon) ||
-      v.alt_baro === 'ground' ||
-      !Number.isFinite(altitude) ||
-      altitude < 100 ||
-      !Number.isFinite(v.track) ||
-      !Number.isFinite(v.gs) ||
-      v.gs < 35 ||
-      v.seen_pos > 30
-    )
-      continue
-    aircraft.push({
-      id: v.hex,
-      callsign: v.flight?.trim() || undefined,
-      aircraftType: v.t?.trim() || undefined,
-      registration: v.r?.trim() || undefined,
-      lat: v.lat,
-      lon: v.lon,
-      heading: v.track,
-      speed: v.gs * 0.514444,
-      altitude: altitude * 0.3048,
-      climb: (v.geom_rate ?? v.baro_rate ?? 0) * 0.00508,
-      at: timestamp - (v.seen_pos ?? 0),
-    })
-  }
-  return { timestamp, aircraft }
-}
-
 // Concurrent tabs share the same request and quota. Keep the last observation
 // through a brief outage. Clients enforce per-source expiry by observation time.
 function endpoint(url, decode, seconds, fetcher) {
@@ -103,10 +73,7 @@ function endpoint(url, decode, seconds, fetcher) {
           }
           throw new Error('feed unavailable')
         }
-        const feed =
-          decode === flights
-            ? flights(await response.json())
-            : decode(new Uint8Array(await response.arrayBuffer()))
+        const feed = decode(new Uint8Array(await response.arrayBuffer()))
         if (!feed.timestamp) throw new Error('missing timestamp')
         last = { ...feed, status: 'ok' }
       } catch {
@@ -122,7 +89,7 @@ function endpoint(url, decode, seconds, fetcher) {
   }
 }
 
-export function sources(token, fetcher = fetch) {
+export function sources(token, fetcher = fetch, airOptions) {
   // One regional snapshot carries both agencies, sharing quota and timestamps.
   // Unassigned vehicles have no agency prefix and must not be attributed to either.
   const regional = endpoint(
@@ -145,18 +112,19 @@ export function sources(token, fetcher = fetch) {
   }
   return {
     bart: endpoint('https://api.bart.gov/gtfsrt/tripupdate.aspx', predictions, 30, fetcher),
-    air: endpoint('https://api.adsb.lol/v2/point/37.77/-122.43/25', flights, 45, fetcher),
+    air: aircraftSource(fetcher, airOptions),
     muni: transit('SF'),
     caltrain: transit('CT'),
   }
 }
 
-export function middleware(token) {
-  const feeds = sources(token)
+export function middleware(token, { personalAir = false, cooldownFile } = {}) {
+  const feeds = sources(token, fetch, { file: cooldownFile })
   return async (req, res, next) => {
     const name = req.url?.match(/^\/api\/traffic\/(air|bart|muni|caltrain)$/)?.[1]
     if (!name || req.method !== 'GET') return next()
-    const data = await feeds[name]()
+    const data =
+      name === 'air' ? await feeds.air(personalAir && localAircraftRequest(req)) : await feeds[name]()
     res.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' })
     res.end(JSON.stringify(data))
   }

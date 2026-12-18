@@ -1,4 +1,4 @@
-import { agencies, modes, fresh, type Network, type Sample, type Mode } from './service'
+import { agencies, modes, fresh, airStatus, type Network, type Sample, type Mode } from './service'
 import type { Point } from '../geometry'
 
 import { info, details, VehicleTip } from './details'
@@ -339,20 +339,15 @@ export class TrafficMap {
           : types.has('ADS-B')
             ? 'ADS-B'
             : ''
-      const idle =
-        mode === 'air'
-          ? this.started
-            ? 'Off in replay'
-            : fresh(this.net.feeds.air, now, 75)
-              ? 'No nearby flights'
-              : 'Feed unavailable'
-          : 'No current trips'
       button.querySelector('b')!.textContent = String(list.length)
-      button.querySelector('small')!.textContent = !list.length
-        ? idle
-        : source
-          ? source + (types.has('Schedule') ? ' + schedule' : '')
-          : 'Schedule'
+      button.querySelector('small')!.textContent =
+        mode === 'air'
+          ? airStatus(this.net.feeds.air, now, list.length, !!this.started)
+          : !list.length
+            ? 'No current trips'
+            : source
+              ? source + (types.has('Schedule') ? ' + schedule' : '')
+              : 'Schedule'
     }
     const missing = [this.net.feeds.muni, this.net.feeds.caltrain].some(
       (feed) => feed?.status === 'unconfigured' || feed?.reason === 'key rejected',

@@ -30,7 +30,18 @@ export class Traffic {
       this.last = now
       this.samples = this.net.sample(now, !!this.mode)
       const has511 = this.samples.some((v) => v.source === 'Position')
-      document.getElementById('feed-credit')!.hidden = !has511
+      const hasAir = this.samples.some((v) => v.kind === 'air')
+      document.getElementById('feed-credit')!.hidden = !has511 && !hasAir
+      document.getElementById('transit-credit')!.hidden = !has511
+      document.getElementById('sky-credit')!.hidden = !hasAir
+      const personal = this.net.feeds.air?.provider === 'adsb.fi'
+      const name = personal ? 'adsb.fi' : 'adsb.lol · ODbL'
+      for (const id of ['air-credit', 'sky-credit']) {
+        const credit = document.getElementById(id) as HTMLAnchorElement
+        if (credit.textContent === name) continue
+        credit.textContent = name
+        credit.href = personal ? 'https://adsb.fi/' : 'https://www.adsb.lol/'
+      }
       document.getElementById('map-credit')!.hidden = !has511
       this.street.set(this.samples, jump)
     }

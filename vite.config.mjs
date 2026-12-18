@@ -6,7 +6,7 @@ import { imagery } from './server/imagery.mjs'
 import { middleware } from './server/feeds.mjs'
 
 export default defineConfig(({ mode }) => {
-  const { SF_511_TOKEN, MAPILLARY_ACCESS_TOKEN } = loadEnv(mode, process.cwd(), [
+  const { SF_511_TOKEN, SF_PERSONAL_AIR, MAPILLARY_ACCESS_TOKEN } = loadEnv(mode, process.cwd(), [
     'SF_',
     'MAPILLARY_ACCESS_TOKEN',
   ])
@@ -34,7 +34,12 @@ export default defineConfig(({ mode }) => {
     })
     server.middlewares.use(buildingReview())
     server.middlewares.use(streetSurvey(!!MAPILLARY_ACCESS_TOKEN))
-    server.middlewares.use(middleware(SF_511_TOKEN))
+    server.middlewares.use(
+      middleware(SF_511_TOKEN, {
+        personalAir: SF_PERSONAL_AIR === '1',
+        cooldownFile: '.cache/traffic/air-cooldown.json',
+      }),
+    )
     server.middlewares.use(imagery(!!MAPILLARY_ACCESS_TOKEN))
   }
   return {
