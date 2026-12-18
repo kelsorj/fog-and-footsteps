@@ -328,3 +328,16 @@ footer {
   color: #103731;
   background: var(--mint);
 }
+
+#comparison {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 12px 0;
+}
+#comparison summary {
+  color: var(--mint);
+  cursor: pointer;
+}
+#comparison p {
+  margin-top: 6px;
+}

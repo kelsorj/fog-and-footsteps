@@ -1,10 +1,17 @@
 // A survey ID identifies a building, a view key identifies the evidence.
 // A new model revision must get a fresh verdict, with the old notes retained.
-export const revision = 'ocean-4'
+export const revision = 'ocean-5'
 // A new site or a change to one model must not invalidate other reviews.
 const modelRevisions = new Map([
   ['0116944', 'ocean-2'],
   ['unity', 'ocean-3'],
+  ['0136561', 'ocean-5'],
+  ['0010280', 'ocean-5'],
+  ['0004151', 'ocean-5'],
+  ['0000496', 'ocean-5'],
+  ['0000685', 'ocean-5'],
+  ['0005025', 'ocean-5'],
+  ['0117498', 'ocean-5'],
 ])
 export function modelRevision(site: string) {
   return modelRevisions.get(site) ?? (sites.find((s) => s.id === site)?.block ? 'ocean-4' : 'ocean-1')

@@ -1,3 +1,4 @@
+import { showComparison } from './visualAudit'
 import './oceanAudit.css'
 import { plazaOutline, platformLanes, terminalDrive, origin, a, b } from './unityLayout'
 import * as T from 'three'
@@ -264,6 +265,7 @@ export function oceanAudit(walk: (pose: Pose) => void) {
     const items = s.checks ?? checks
     get('checklist').innerHTML = items.map((c) => `<label><input type="checkbox"> ${c}</label>`).join('')
     get('focus').textContent = s.focus
+    showComparison(get('comparison'), s.id, view)
     get('views').innerHTML = Object.entries(s.views)
       .map(([v, n]) => {
         const current = lastReview(log, s.id, v)
@@ -387,6 +389,7 @@ export function oceanAudit(walk: (pose: Pose) => void) {
      </div>
      <div class="oa-line oa-credit"><span id="oa-sources"></span><span id="oa-more"></span></div>
      <div class="oa-line oa-callout"><p id="oa-focus"></p><button id="oa-walk">Walk here ↗</button></div>
+     <details id="oa-comparison" hidden></details>
      <p id="oa-update" hidden></p>
      <div class="oa-review">
        <div><h3>Details that match</h3><div id="oa-checklist"></div></div>

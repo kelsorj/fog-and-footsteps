@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
 import { readFile, stat } from 'node:fs/promises'
 import {
   plazaOutline,
@@ -20,6 +21,38 @@ import {
 } from '../src/buildingReview.ts'
 
 const station = sites[0]
+test('Visual comparisons are traceable observations, separate from review decisions', async () => {
+  const { entries } = JSON.parse(await readFile('docs/visual-audit.json'))
+  const gallery = JSON.parse(await readFile('public/ocean/views.json'))
+  const digest = (bytes) => createHash('sha256').update(bytes).digest('hex')
+  const seen = new Set()
+  for (const entry of entries) {
+    const { id, view, finding, note, recheck } = entry
+    const key = id + '/' + (view ?? entry.source)
+    assert.ok(!seen.has(key), key)
+    seen.add(key)
+    assert.ok(['mismatch', 'partial', 'obscured'].includes(finding) && note.trim())
+    for (const observation of [entry, recheck].filter(Boolean)) {
+      assert.equal(validReview(observation), false)
+      assert.ok(!('status' in observation || 'passed' in observation))
+      assert.match(observation.model, /^[a-f0-9]{64}$/)
+      if (observation === entry || observation.photo) {
+        assert.match(observation.photo, /^[a-f0-9]{64}$/)
+        assert.match(observation.source, /^[a-f0-9]{64}$/)
+        assert.match(observation.date, /^\d{4}-\d{2}-\d{2}$/)
+      }
+    }
+    if (!view) continue
+    assert.ok(sites.some((s) => s.id === id && Object.hasOwn(s.views, view)))
+    assert.equal(entry.source, digest(gallery[view].id))
+    assert.equal(entry.photo, digest(await readFile('public/ocean/' + view + '.webp')))
+    if (recheck?.revision === modelRevision(id))
+      assert.equal(recheck.model, digest(await readFile('public/ocean/' + view + '-model.webp')))
+  }
+  for (const site of sites)
+    for (const view of Object.keys(site.views)) assert.ok(seen.has(site.id + '/' + view))
+})
+
 const good = (view) => ({
   site: station.id,
   view,

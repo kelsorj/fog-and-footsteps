@@ -1,4 +1,10 @@
+import hashlib
 import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from geo import E, N, utm
+from street_preview import preview
 
 import numpy as np
 import shapely as sh
@@ -13,6 +19,8 @@ from street_survey import (
     additional_sightlines,
     assign,
     corner_views,
+    long_frontages,
+    camera_priority,
     sample,
     street_gaps,
     upper_views,
@@ -21,6 +29,39 @@ from survey_sightlines import panel_views
 
 
 class StreetSurvey(unittest.TestCase):
+    def test_rechecked_camera_respects_wall_exclusions(self):
+        source = hashlib.sha256(b"123").hexdigest()
+        self.assertLess(camera_priority(123, 1, (), source), camera_priority(1, 1, (), source))
+        self.assertGreater(camera_priority(123, 1, ["123"], source), camera_priority(1, 0, (), None))
+
+    def test_long_pier_aims_at_recorded_wall(self):
+        pier = sh.Polygon([(0, 0), (0, 8), (430, 8), (430, 0)])
+        match = (0, -500, 101, 0)
+        aim = long_frontages(
+            ["pier", "compact", "other", "obsolete"],
+            [pier, sh.box(0, 0, 12, 15), pier, pier],
+            {"pier": match, "compact": match, "obsolete": (0, 1, 102, 99)},
+        )
+        self.assertEqual(set(aim), {0})
+        np.testing.assert_allclose(aim[0], utm(0, 4), atol=0.006, rtol=0)
+
+    def test_legacy_panorama_and_calibrated_camera(self):
+        with (
+            patch("street_preview.mapillary_photo") as get,
+            patch("street_preview.mapillary_source", return_value={"x": 0, "z": 0}),
+            patch("street_preview.pose_for", return_value={"lens": [1]}) as pose,
+        ):
+            get.return_value = (Path(__file__), {}, {})
+            self.assertTrue(preview("100", E + 3, N)["panorama"])
+            pose.assert_not_called()
+            with self.assertRaisesRegex(ValueError, "outside the block"):
+                preview("100", E + 200, N)
+            get.return_value = (Path(__file__), {"camera_type": "perspective"}, {})
+            result = preview("100", E + 3, N)
+            self.assertFalse(result["panorama"])
+            self.assertIn("lens", result["photo"])
+            pose.assert_called_once()
+
     def test_angular_width_and_unobstructed_panel(self):
         def match(distance, depth, heading, extra=(), hill=0):
             lot = sh.box(distance, -depth / 2, distance + 2, depth / 2)

@@ -15,14 +15,14 @@
     "Oblique sightline only": 4449,
     "Upper wall only": 398,
     "Directional sightline only": 15602,
-    "Needs photography": 13204,
+    "Needs photography": 13203,
     "Partial wall sightline": 146,
     "Wall panel sightline": 569,
     "Mapillary edge sightline": 2655,
     "Panoramax candidate": 80,
-    "KartaView directional lead": 21
+    "KartaView directional lead": 22
   },
-  "gapWithStreetSightline": 5805,
+  "gapWithStreetSightline": 5804,
   "gapWithoutStreetSightline": 7399,
   "largeSetbacks": 7020,
   "shallow": 0,

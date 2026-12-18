@@ -40,6 +40,7 @@ import { buildWest, hospital, gradeCoast } from './landsEnd'
 import { gradeKezar, stadiumLots, atKezar, terraceHeight } from './kezarSite'
 import { buildKezar } from './kezar'
 import { marketFront } from './marketBuildings'
+import { pierFront } from './pierFront'
 import { boatLots, parkLandmarks } from './parkShore'
 import { LandscapesMap, type Landscapes } from './landscapes'
 import { boatColliders, onDock } from './rowing'
@@ -484,6 +485,7 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
+    if ((id === '0000005' || id === '0000010') && pierFront(w, id, i, base, top, entry.owned, p)) continue
     if (!mapped && height > 32 && a[0] > 0 && a[0] < 1750 && a[1] > -565 && a[1] < 1240) {
       w.face(
         ['precast', 'ribbon', 'curtain'][+id % 3],
@@ -830,7 +832,11 @@ export class CityWorld {
             data.r = roads
             data.details = details
             data.t = streetTrees(this.planting, key, data.t).filter(
-              ([x, z]) => this.waterfront.keepTree(x, z) && !this.railways.near(x, z),
+              ([x, z]) =>
+                this.waterfront.keepTree(x, z) &&
+                !this.railways.near(x, z) &&
+                // The surveyed trunk behind the Brighton storefront projects through the upper floors.
+                !(x === -5181.8 && z === 6870.6),
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {

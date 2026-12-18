@@ -11,11 +11,15 @@ const cream = 0xefe1c9,
   red = 0x883b32,
   glass = 0x2c424c
 const signs = {
+  medical: ['LAKESIDE MEDICAL', '#293948', 'transparent'],
+  lakeside: ['CENTER', '#293948', 'transparent'],
   randys: ['RANDY’S PLACE', '#582f28', '#f4e5cf'],
   dim: ['Dim the Way', '#ef864a', '#183e34'],
   bank: ['WELLS FARGO', '#edc273', '#742822'],
   diamond: ['Diamond Coffee', '#faf2d9', '#392d27'],
   whole: ['WHOLE FOODS', '#f7f7ed', '#235949'],
+  wholeUpper: ['WHOLE', '#f7f7ed', '#235949'],
+  wholeLower: ['FOODS', '#f7f7ed', '#235949'],
   restaurant: ['McDonald’s', '#fff9ef', 'transparent'],
   branch: ['I N G L E S I D E   B R A N C H', '#4c423b', 'transparent'],
   auto: ['INTEGRITY AUTOMOTIVE SERVICES', '#242429', 'transparent'],
@@ -36,6 +40,9 @@ const signs = {
   coffee: ['Philz Coffee', '#faf7ee', '#414443'],
   acai: ['Açaí R', '#f1dc56', '#2c393c'],
   pakwan: ['PAKWAN', '#f9f5df', '#3f4847'],
+  nails: ['TOP NAILS', '#803838', '#f1e3d6'],
+  plumbing: ['B J   WATER   PLUMBING', '#f4e5da', '#613c2f'],
+  hair: ['OCEAN HAIR DESIGN', '#f6ebdf', 'transparent'],
   gas: ['76', '#fbf5de', '#224689'],
   keepOut: ['DO NOT', '#fff9ef', '#c43328'],
   enter: ['ENTER', '#fff9ef', '#c43328'],
@@ -315,8 +322,14 @@ function hospital(b: Batch, p: Point[], y: number) {
     side.ledge(0x303642, a, y + 3.52, 0.68, 8.42, 1.02, 0.34)
     side.ledge(0xb3b7b2, a - 0.26, y + 3.52, 0.085, 8.49, 0.18, 0.89)
   }
-  glazing(side, 5.4, y - 0.16, 5.53, 3.52, 5, 0.54)
-  doorway(side, 8.18, y, 0.69)
+  // Harold has two recessed openings separated by a masonry pier.
+  for (const u of [6.45, 9.84]) {
+    glazing(side, u - 1.06, y - 0.16, 2.12, 3.52, 2, 0.36)
+    doorway(side, u, y, 0.52)
+  }
+  side.ledge(0xd4c6b3, 8.14, y + 1.5, 1.16, 3.45, 0.66, 0.61)
+  for (let j = 0; j < 12; j++) side.ledge(0x8e8277, 8.14, y + j * 0.25, 1.17, 0.018, 0.03, 0.95)
+  for (let i = 0; i <= 12; i++) side.ledge(0x7c7c7a, 5.42 + i * 0.46, y + 6.85, 0.045, 1.04, 0.13, 0.61)
   glazing(side, 5.4, y + 4.51, 5.53, 1.76, 6, 0.54)
   glazing(side, 1.12, y + 5.76, 2.09, 0.45, 1)
   side.ledge(cream, 8.18, y + 3.93, 5.57, 1.38, 0.44, 0.66)
@@ -519,6 +532,15 @@ function canopy(
   w.ledge(0x2a5286, mid, y + 4.45, w.len, 0.9, length, -length / 2)
   w.ledge(0xf8f5e7, mid, y + 3.99, w.len, 0.12, length, -length / 2)
   sign(w, 'gas', mid, y + 4.05, 0.98, 0.82, 0.02)
+  // Freestanding forecourt sign. Prices change, so leave the board unpriced.
+  const [sx, sz] = oceanPoint([121.9, 14.5])
+  const sy = b.at(sx, sz)
+  const pole = new Wall(b, sx, sz, ...oceanPoint([120.9, 14.5]))
+  b.post(0x325885, sx, sy - 0.1, sz, 5.78, 0.22)
+  pole.ledge(0xede9dc, 0, sy + 4.67, 1.82, 2.35, 0.3)
+  sign(pole, 'gas', 0, sy + 4.75, 1.66, 1.0, 0.17)
+  for (const h of [3.84, 4.37]) pole.ledge(0xa34331, 0, sy + h, 1.65, 0.4, 0.34)
+  place(sx, sy + 1.43, sz, 0.25, 3.06, 0.25, w.yaw)
   const street = new Wall(b, ...p[1], ...p[2])
   sign(street, 'gas', street.len / 2, y + 4.05, 1.05, 0.82, 0.02)
   for (const d of [-2.6, 2.6 - length]) {
@@ -747,6 +769,9 @@ function brightonBank(b: Batch, p: Point[], y: number) {
       }
     }
   }
+  const returnWall = new Wall(b, ...p[4], ...p[5])
+  for (let k = 0; k < 3; k++)
+    glazing(returnWall, 0.31, y + 4.55 + k * 3.02, returnWall.len - 0.62, 1.62, 2, 0.08)
   w.ledge(cream, 0.17, y + 8.73, 0.32, 9.55, 1.27, 0.53)
   for (const u of [5.96, 14.72]) doorway(w, u, y, 0.31)
   sign(w, 'diamond', 4.24, y + 2.55, 4.8, 0.56, 0.24)
@@ -755,6 +780,21 @@ function brightonBank(b: Batch, p: Point[], y: number) {
     w.ledge(0xc4933c, u, y + 1.15, 1.68, 2.28, 0.32, 0.22)
     w.ledge(red, u, y + 1.94, 1.57, 0.47, 0.09, 0.41)
     w.ledge(charcoal, u, y + 1.18, 0.8, 0.68, 0.13, 0.43)
+  }
+  // Short lengths of raised edging and rail. Leave both entrances and
+  // the two ATMs open and keep the rails behind the curb.
+  for (const [lo, hi] of [
+    [0.3, 4.61],
+    [7.24, 8.28],
+    [16.1, 20.54],
+  ]) {
+    const mid = (lo + hi) / 2
+    const [x, , z] = w.pt(mid, 0, 1.02)
+    const base = b.at(x, z)
+    w.ledge(0xbaa787, mid, base + 0.18, hi - lo, 0.77, 0.9, 0.7)
+    for (let j = 0; j <= 3; j++)
+      w.ledge(charcoal, lo + ((hi - lo) * j) / 3, base + 0.95, 0.068, 0.84, 0.068, 1.1)
+    for (const h of [0.82, 1.35]) w.ledge(0x514e49, mid, base + h, hi - lo, 0.073, 0.08, 1.1)
   }
 }
 
@@ -773,19 +813,20 @@ function oceanApartments(b: Batch, p: Point[], y: number, grocery: boolean) {
     const column = grocery ? i === 0 || i === 18 || (i >= 8 && i <= 10) : i < 9 && i % 3 === 0
     const bay = grocery ? (i >= 3 && i <= 7) || [12, 14, 16].includes(i) : [9, 10, 13].includes(i)
     const color = column ? 0xc47b62 : bay ? 0xe2e4e2 : i % 4 === 0 ? 0xede6d5 : 0xe3d7c1
-    const sill = top - 10.43
+    const entryWing = !grocery && i >= 9
+    const sill = top - (entryWing ? 12.48 : 10.43)
     const rise = bay && grocery ? 2.9 : 0
     w.ledge(color, u, (top + sill + rise) / 2, pitch, top - sill - rise, bay ? 0.86 : 0.22, bay ? 0.4 : 0.09)
     if (bay && grocery)
       for (let j = 0; j < 28; j++)
         w.face('flat', 0xb8bfc0, u - pitch / 2, sill + rise + j * 0.264, pitch, 0.023, 0.84)
-    for (let k = 0; k < 3; k++) {
+    for (let k = 0; k < (entryWing ? 4 : 3); k++) {
       const projecting = bay && (!grocery || k > 0)
       const ww = pitch * (column ? 0.61 : i % 3 === 1 ? 0.39 : 0.53)
       glazing(
         w,
         u - ww / 2,
-        sill + 0.38 + k * 3.04,
+        sill + 0.38 + k * (entryWing ? 2.93 : 3.04),
         ww,
         1.88,
         column ? 3 : 2,
@@ -798,20 +839,36 @@ function oceanApartments(b: Batch, p: Point[], y: number, grocery: boolean) {
     if (grocery) {
       w.ledge(0x664738, u, sill - 1.02, pitch, 1.99, 0.29, 0.12)
       for (let j = 0; j < 7; j++) w.ledge(0x432d27, u, sill - 0.14 - j * 0.27, pitch, 0.058, 0.14, 0.26)
+      if (i === 1) {
+        // The Brighton sign is on a solid slatted pier, not across a doorway.
+        w.ledge(0x654336, u, foot + h / 2, pitch - 0.21, h + 0.38, 0.39, 0.25)
+        for (let t = 0.17; t < h; t += 0.21) w.ledge(0x422d27, u, foot + t, pitch - 0.2, 0.021, 0.046, 0.46)
+        w.ledge(0x235949, u, foot + 3.08, 2.78, 2.11, 0.24, 0.59)
+        sign(w, 'wholeUpper', u, foot + 3.05, 2.69, 0.97, 0.73)
+        sign(w, 'wholeLower', u, foot + 2.2, 2.64, 0.92, 0.73)
+        continue
+      }
     }
     glazing(w, u - pitch * 0.45, foot - 0.24, pitch * 0.9, h - (grocery ? 1.82 : 0.83), 3, 0.08, 0x4f514e)
     w.ledge(0x524c46, u, sill - (grocery ? 2 : 0.97), pitch, 0.17, 1.18, 0.46)
-    if (i === 1 || i === n - 2) doorway(w, u, foot, 0.25)
+    if (i === (grocery ? 0 : 1) || i === n - 2) doorway(w, u, foot, 0.25)
   }
+  const terrace = grocery ? 1.5 * pitch : 11.5 * pitch
+  const floor = top - (grocery ? 10.43 : 9.55)
+  w.ledge(charcoal, terrace, floor, pitch, 0.23, 1.64, 0.8)
+  for (const h of [0.15, 1.09]) w.ledge(charcoal, terrace, floor + h, pitch, 0.07, 0.07, 1.59)
+  for (let k = 0; k <= 15; k++)
+    w.ledge(charcoal, terrace + (k / 15 - 0.5) * pitch, floor + 0.63, 0.05, 0.96, 0.05, 1.59)
   if (grocery) {
-    for (const u of [7.2, w.len - 6.9]) {
-      w.ledge(0x235949, u, y + 3.81, 4.04, 1.95, 0.28, 0.42)
-      sign(w, 'whole', u, y + 3.06, 3.75, 1.56, 0.58)
-    }
-    palm(w, 3.3, 2.14, 10.3)
+    const u = w.len - 3.3
+    w.ledge(0x235949, u, y + 4.68, 4.04, 1.27, 0.28, 0.5)
+    sign(w, 'whole', u, y + 4.18, 3.75, 1.02, 0.67)
+    palm(w, 0.67, 2.14, 10.3)
   } else {
     w.ledge(0x686460, 18.9, top + 0.15, 38.2, 0.36, 3.1, 1.01)
-    sign(w, 'avalon', w.len - 6.15, y + 5.02, 5.35, 0.72, 0.41)
+    const entrance = w.len - 1.5 * pitch
+    w.ledge(charcoal, entrance, y + 3.55, 5.65, 0.19, 1.77, 0.84)
+    sign(w, 'avalon', entrance, y + 3.36, 5.35, 0.62, 1.76)
     sign(w, 'poke', 12.8, y + 4.02, 4.23, 0.62, 0.28)
     for (const u of [w.len - 4.13, w.len - 9.21]) palm(w, u, 2.32, 10.22)
   }
@@ -863,12 +920,16 @@ function branchLibrary(b: Batch, p: Point[], y: number) {
   w.ledge(0x876960, 6.37, y + 2.7, 12.76, 6.5, 0.97, 0.35)
   for (let i = 0; i < 9; i++) w.ledge(0xd6cbaf, 6.4, y + 4.69 + i * 0.17, 13.01, 0.09, 1.48, 0.74)
   glazing(w, 0.18, y + 0.41, 7.22, 3.18, 5, 1.01, cream, 0x395650)
-  glazing(w, 13.14, y - 0.22, 5.61, 3.37, 5, 0.11, 0xbcb7a9)
-  doorway(w, 16.12, y + 0.16, 0.28)
-  w.ledge(0x60676b, 16.02, y + 3.4, 6.57, 0.27, 1.18, 0.54)
+  glazing(w, 13.14, y - 0.22, 3.01, 3.58, 3, 0.11, 0x879795)
+  doorway(w, 14.63, y + 0.1, 0.28)
+  w.ledge(0x60676b, 14.57, y + 3.62, 3.23, 0.56, 1.05, 0.48)
+  w.ledge(0x78604d, 17.67, y + 0.44, 2.9, 1.25, 1.16, 0.6)
+  glazing(w, 16.36, y + 1.05, 2.65, 1.71, 3, 1.07, cream, 0x233637)
+  for (const h of [1.01, 2.86]) w.ledge(cream, 17.69, y + h, 3.12, 0.12, 1.48, 0.71)
+  b.post(0xfbf7e6, ...w.pt(14.61, y + 6.21, 0.91), 0.06, 1.07)
   glazing(w, 25.54, y + 0.27, 8.84, 2.18, 6, 0.11, cream)
-  sign(w, 'branch', 21.48, y + 2.97, 5.19, 0.49, 0.15)
-  for (const u of [20.9, 30.65]) palm(w, u, 1.37, 10.5)
+  sign(w, 'branch', 21.48, y + 2.97, 5.19, 0.49, 0.42)
+  for (const u of [24.97, 33.4]) palm(w, u, 2.45, 10.5)
   for (let k = 0; k < 6; k++) lowPlant(w, 7.5 + k * 0.94, 1.72, 0.75)
 }
 
@@ -879,13 +940,26 @@ function plymouthShops(b: Batch, p: Point[], y: number, yard: boolean) {
   if (yard) {
     w.ledge(0x636760, mid, y + 3.72, w.len + 0.48, 0.22, 0.84, 0.35)
     w.face('flat', 0x949486, 1.6, y + 0.21, w.len - 3.2, 2.52, 0.08)
+    for (const u of [1.08, w.len - 1.08]) glazing(w, u - 0.58, y + 2.32, 1.16, 0.52, 2)
     const fence = new Wall(b, ...oceanPoint([-194, 12.5]), ...oceanPoint([-211, 12.5]))
     for (let i = 0; i <= 8; i++) {
       const u = (fence.len * i) / 8
       const [x, , z] = fence.pt(u, 0)
       const base = b.at(x, z)
       fence.ledge(0x787674, u, base + 1.12, 0.086, 2.31, 0.086)
-      if (i < 8) fence.ledge(0x787674, u + fence.len / 16, base + 2.18, fence.len / 8, 0.068, 0.075)
+      if (i === 8) continue
+      const width = fence.len / 8
+      for (const h of [0.16, 2.18]) fence.ledge(0x787674, u + width / 2, base + h, width, 0.068, 0.075)
+      // Thin diagonal mesh leaves the yard visible through the gates.
+      for (const dir of [-1, 1]) {
+        for (let k = -5; k <= 5; k++) {
+          const t = k / 6
+          const left = Math.max(t, 0),
+            right = Math.min(1, 1 + t)
+          const node = (f: number) => fence.pt(u + width * f, base + 1.17 + dir * (f - t - 0.5) * 2.02)
+          b.rod(0x8f8880, node(left), node(right), 0.012)
+        }
+      }
     }
     return
   }
@@ -933,7 +1007,217 @@ export function brightonGround(g: CanvasRenderingContext2D) {
   g.restore()
 }
 
+// Front edge, approximate parapet height and base finish for the next blocks.
+// Keep separate entrances even where two shops share a surveyed footprint.
+const westFronts: Record<string, [number, number, number]> = {
+  '0021599': [2, 5.81, 0xefdaca],
+  '0114780': [0, 4.03, 0xc8b29e],
+  '0056199': [2, 4.23, 0xc8b9a2],
+  '0070510': [1, 9.88, 0xc4b3a1],
+  '0005649': [0, 5.62, 0xecdecd],
+  '0070587': [7, 5.25, 0xeee6dc],
+  '0005409': [0, 5.22, 0xddae99],
+  '0005924': [2, 7.43, 0xf0ede5],
+  '0029670': [2, 5.83, 0x2687a3],
+}
+function westShops(b: Batch, { p, id }: Building, y: number) {
+  const [edge, h, color] = westFronts[id]
+  const w = new Wall(b, ...p[edge], ...p[(edge + 1) % p.length])
+  const l = w.len,
+    mid = l / 2
+  shell(b, p, y - 2, y + h, color)
+  w.ledge(cream, mid, y + h, l + 0.07, 0.16, 0.43)
+  function store(left: number, right: number, tone: number, door: number) {
+    const width = right - left
+    const center = (right + left) / 2
+    const [x, , z] = w.pt(center, 0)
+    const base = b.at(x, z)
+    glazing(w, left + 0.16, base + 0.34, width - 0.32, 2.36, 4, 0.07, cream)
+    w.ledge(tone, center, base + 0.13, width - 0.28, 0.55, 0.23, 0.1)
+    glazing(w, door - 0.84, base - 0.1, 1.68, 2.6, 2, 0.28)
+    doorway(w, door, base, 0.39)
+    w.ledge(tone, center, base + 3.11, width - 0.04, 0.94, 0.58, 0.27)
+    w.ledge(charcoal, center, base + 2.68, width, 0.085, 0.86, 0.36)
+    return base
+  }
+  if (id === '0021599') {
+    glazing(w, 0.26, y + 0.55, l * 0.67, 2.14, 4, 0.13, cream)
+    glazing(w, 0.33, y - 0.21, 1.39, 2.87, 2, 0.22, cream)
+    for (let i = 0; i < 14; i++) w.ledge(0xb6a095, l * 0.85, y + 0.22 + i * 0.17, l * 0.27, 0.035, 0.05, 0.08)
+    sign(w, 'plumbing', mid, y + 2.8, l - 0.22, 0.78, 0.17)
+    glazing(w, 0.16, y + 3.71, l - 0.32, 1.01, 16, 0.13, cream)
+    w.ledge(cream, mid, y + 5.06, l, 0.26, 0.92, 0.36)
+    for (let i = 1; i < 19; i++) w.ledge(cream, (l * i) / 19, y + 4.87, 0.18, 0.23, 0.56, 0.27)
+    w.ledge(color, mid, y + h, 4.5, 0.82, 0.46)
+  } else if (id === '0114780') {
+    const base = store(0, l, 0xc1554a, l - 1.39)
+    sign(w, 'nails', mid, base + 2.67, l - 0.08, 1.04, 0.58)
+    for (const u of [0.91, 2.17]) {
+      w.ledge(0xd5bc94, u, base + 0.31, 0.91, 0.66, 0.73, 1.25)
+      lowPlant(w, u, 1.25, 0.9)
+    }
+  } else if (id === '0056199') {
+    store(0, l * 0.54, 0x714457, l * 0.41)
+    store(l * 0.54, l, 0xe8ded3, l * 0.67)
+  } else if (id === '0070510') {
+    const base = store(0, l, 0xb43133, l * 0.32)
+    for (let j = 0; j < 2; j++) {
+      const sill = base + 3.66 + j * 3.02
+      const bay = [
+        [0.12, 0.02],
+        [1.34, 0.76],
+        [l - 1.34, 0.76],
+        [l - 0.12, 0.02],
+      ]
+      for (let k = 0; k < 3; k++) {
+        const end = (i: number): Point => {
+          const [x, , z] = w.pt(bay[i][0], 0, bay[i][1])
+          return [x, z]
+        }
+        const panel = new Wall(b, ...end(k), ...end(k + 1))
+        panel.ledge(0xb19781, panel.len / 2, sill + 1.5, panel.len, 3.04, 0.16)
+        glazing(panel, 0.17, sill + 0.47, panel.len - 0.34, 1.77, 1, 0.14, cream)
+        panel.ledge(cream, panel.len / 2, sill, panel.len, 0.12, 0.25)
+      }
+    }
+    w.ledge(cream, mid, y + h, l + 0.18, 0.24, 1.02, 0.4)
+  } else if (id === '0005649') {
+    // Shallow tiled arcade. Recess the glass behind the arch trim.
+    for (let i = 0; i < 3; i++) {
+      const span = l / 3,
+        center = span * (i + 0.5)
+      glazing(w, i * span + 0.26, y - 0.23, span - 0.52, 3.1, 4, 0.07)
+      const arc = (j: number) =>
+        w.pt(
+          center - (span / 2 - 0.23) * Math.cos((j * Math.PI) / 16),
+          y + 2.83 + 1.25 * Math.sin((j * Math.PI) / 16),
+          0.16,
+        )
+      for (let j = 0; j < 16; j++) {
+        b.triangle('flat', glass, w.pt(center, y + 2.83, 0.16), arc(j + 1), arc(j))
+        b.rod(0xc4ac95, arc(j), arc(j + 1), 0.07)
+      }
+    }
+    doorway(w, mid, y, 0.24)
+    const step = l / 3
+    w.ledge(0x985838, step / 2, y + h, step, 0.23, 0.64, 0.25)
+    w.ledge(color, 2 * step, y + h + 0.37, 2 * step, 0.92, 0.51, 0.16)
+    w.ledge(0x985838, 2 * step, y + h + 0.92, 2 * step, 0.23, 0.64, 0.25)
+    for (const u of [step, l - 0.24]) w.ledge(cream, u, y + h + 0.36, 0.45, 1.85, 0.72, 0.32)
+  } else if (id === '0070587') {
+    glazing(w, 1.28, y - 0.14, l - 2.56, 3.09, 3, 0.12)
+    for (const u of [0.61, l - 0.61]) glazing(w, u - 0.43, y - 0.14, 0.86, 2.82, 1)
+    w.ledge(0x7c4141, mid, y + h, l + 0.13, 0.14, 0.66, 0.26)
+    b.triangle('flat', color, w.pt(0.83, y + h, 0), w.pt(l - 0.83, y + h, 0), w.pt(mid, y + h + 0.94, 0))
+    for (const u of [0.83, l - 0.83]) b.rod(0x7c4141, w.pt(u, y + h, 0), w.pt(mid, y + h + 0.94, 0), 0.1)
+  } else if (id === '0005409') {
+    const colors = [0x37855f, 0x9e4a44, 0x563a36, 0x627892, 0xb33733]
+    const ends = [0, 0.31, 0.48, 0.69, 0.84, 1]
+    for (const [i, tone] of colors.entries()) {
+      const lo = l * ends[i],
+        hi = l * ends[i + 1]
+      const base = store(lo, hi, tone, (lo + hi) / 2)
+      if (i === 2) sign(w, 'hair', (lo + hi) / 2, base + 2.87, hi - lo - 0.24, 0.56, 0.58)
+    }
+    w.ledge(0x705751, mid, y + h - 0.14, l, 0.56, 1.31, 0.43)
+  } else if (id === '0005924') {
+    w.ledge(cream, 0.48, y + 4.62, 0.41, 9.62, 0.81, 0.37)
+    for (const u of [2.19, 10.91, 14.36, 17.74]) glazing(w, u - 1.15, y + 0.48, 2.3, 2.37, 2)
+    w.ledge(0xc58664, 6.44, y + 1.59, 4.3, 3.95, 0.45, 0.2)
+    for (let i = 0; i < 17; i++) w.ledge(0xafb2b1, 6.44, y - 0.21 + i * 0.203, 3.78, 0.19, 0.11, 0.51)
+  } else if (id === '0029670') {
+    glazing(w, 1.45, y + 0.34, l - 2.24, 2.36, 4, 0.08, 0xa8bcb7)
+    glazing(w, 1.45, y + 3.29, l - 2.24, 1.98, 4, 0.08, 0xa8bcb7)
+    doorway(w, 2.36, y, 0.26)
+    for (const u of [1.38, l - 0.72]) w.ledge(0x236b7d, u, y + 2.82, 0.13, 5.99, 0.21, 0.1)
+  }
+}
+
+// Ocean Avenue at Lakeside. Use the actual surveyed shed and hall outlines.
+// Small rear structures are screened by the fence. Leave their openings
+// unspecified until there is an independent sightline.
+const utilityYard = new Set(['0011067', '0031565', '0174113', '0174207', '0176003', '0101447'])
+function utilityBuildings(b: Batch, item: Building, walker: Walker, colliders?: Collision[]) {
+  const { id, p } = item
+  const hall = id === '0011067',
+    shed = id === '0031565'
+  const edge = hall ? 2 : shed ? 1 : 0
+  const y = b.at(...p[edge]),
+    top = y + item.top - item.base
+  const stone = 0xe7e9e7,
+    gray = 0x858d8d
+  shell(b, p, y - 3, top, hall || shed ? stone : gray)
+  colliders?.push(walker.wall(p, y - 3, top))
+  if (!hall && !shed) return
+  for (const [i, point] of p.entries()) {
+    const w = new Wall(b, ...point, ...p[(i + 1) % p.length])
+    const mid = w.len / 2
+    w.ledge(stone, mid, top - 0.3, w.len + 0.1, 0.58, 0.46)
+    w.ledge(0xb8b9b6, mid, top - 0.74, w.len + 0.16, 0.19, 0.61)
+    w.face('flat', gray, 0, y - 1.5, w.len, 3.2, 0.03)
+    if (hall && (i === 2 || i === 9)) {
+      const n = Math.round(w.len / 4)
+      for (let j = 0; j < n; j++) {
+        const l = w.len / n
+        w.face('flat', 0xc6cbcd, j * l + 0.28, y + 4.2, l - 0.56, 5.56, 0.05)
+        w.ledge(stone, j * l + 0.14, y + 7, 0.29, 5.8, 0.33)
+      }
+    } else if (shed && i === 1) {
+      w.ledge(stone, mid, y + 2.1, 4.32, 4.36, 0.36)
+      w.face('flat', gray, mid - 1.9, y - 0.05, 3.8, 4, 0.2)
+      for (let j = 1; j < 24; j++) w.face('flat', 0x666968, mid - 1.9, y + j * 0.16, 3.8, 0.02, 0.23)
+    }
+  }
+  if (!shed) return
+  const fence = new Wall(b, ...p[1], -6455.65, 5880.01)
+  for (let j = 0; j <= 8; j++) {
+    const u = (fence.len * j) / 8
+    const [x, , z] = fence.pt(u, 0)
+    const h = b.at(x, z)
+    fence.ledge(0x635c57, u, h + 1.25, 0.12, 2.7, 0.13)
+    if (j === 8) break
+    const span = fence.len / 8
+    for (let i = 0; i < 18; i++)
+      fence.ledge(0x503c3b, u + ((i + 0.5) * span) / 18, h + 1.17, span / 23, 2.57, 0.07)
+    if (j === 1 || j === 3 || j === 6) fence.ledge(stone, u + span / 2, h + 1.64, 0.51, 0.31, 0.04, 0.07)
+    colliders?.push(walker.box(...fence.pt(u + span / 2, h + 1.18), span, 2.65, 0.11, fence.yaw))
+  }
+}
+
+function lakesideMedical(b: Batch, p: Point[], y: number) {
+  const h = 12.49,
+    stone = 0xd5d0c8,
+    steel = 0x959da1
+  shell(b, p, y - 3, y + h, stone)
+  const w = new Wall(b, ...p[14], ...p[15]),
+    l = w.len
+  const pier = 0.57 * l
+  w.face('flat', 0x35414b, 0, y - 1, l, h + 1, 0.06)
+  for (const [u, end] of [
+    [0.25, pier - 0.79],
+    [pier + 0.79, l - 0.25],
+  ]) {
+    const width = end - u,
+      n = Math.round(width / 0.96)
+    for (let row = 0; row < 3; row++) {
+      const low = y + 3.45 + row * 3
+      w.face('flat', 0x546979, u, low, width, 1.73, 0.12)
+      w.face('flat', 0x262f3a, u, low + 1.73, width, 1.27, 0.12)
+      w.ledge(steel, (u + end) / 2, low, width, 0.055, 0.11, 0.15)
+    }
+    for (let j = 0; j <= n; j++) w.ledge(steel, u + (width * j) / n, y + 7.96, 0.045, 9.04, 0.14, 0.21)
+  }
+  w.ledge(stone, pier, y + 7.98, 1.58, 9.13, 0.63, 0.25)
+  glazing(w, 0.4, y + 0.07, pier - 1.37, 3.19, 10, 0.18, steel)
+  w.face('flat', 0x171d26, pier - 0.78, y - 0.21, 7.31, 3.49, 0.14)
+  w.ledge(steel, pier + 2.84, y + 3.35, 7.45, 0.26, 0.62, 0.28)
+  w.ledge(stone, pier + 3.67, y + 4.04, 5.37, 1.16, 0.33, 0.39)
+  sign(w, 'lakeside', pier + 3.67, y + 3.53, 5.04, 0.55, 0.59)
+  sign(w, 'medical', pier + 3.67, y + 4.04, 5.04, 0.55, 0.59)
+}
+
 const fronts: Record<string, number> = {
+  '0002047': 14,
   '0017243': 4,
   '0042130': 5,
   '0003654': 7,
@@ -959,7 +1243,11 @@ export function oceanBuilding(
   colliders?: Collision[],
 ) {
   const { p, id } = item
-  const edge = fronts[id] ?? shops[id]?.[0]
+  if (utilityYard.has(id)) {
+    utilityBuildings(b, item, walker, colliders)
+    return true
+  }
+  const edge = fronts[id] ?? shops[id]?.[0] ?? westFronts[id]?.[0]
   if (edge === undefined) return false
   labels(b, owned)
   const y = b.at(...p[edge]) + 0.08
@@ -968,6 +1256,7 @@ export function oceanBuilding(
     return true
   }
   if (id === '0004399') station(b, p, y, owned)
+  else if (id === '0002047') lakesideMedical(b, p, y)
   else if (id === '0010280') hospital(b, p, y)
   else if (id === '0116944') {
     beeps(b, p, y)
@@ -981,7 +1270,8 @@ export function oceanBuilding(
   else if (id === '0009661') restaurant(b, p, y)
   else if (id === '0005025') branchLibrary(b, p, y)
   else if (id === '0117498' || id === '0011140') plymouthShops(b, p, y, id === '0117498')
+  else if (westFronts[id]) westShops(b, item, y)
   else retail(b, item, y)
-  colliders?.push(walker.wall(p, y - 3, y + Math.max(4, item.top - item.base)))
+  colliders?.push(walker.wall(p, y - 3, y + (westFronts[id]?.[1] ?? Math.max(4, item.top - item.base))))
   return true
 }

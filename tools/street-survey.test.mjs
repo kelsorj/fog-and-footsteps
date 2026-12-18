@@ -8,6 +8,13 @@ import { parcelFront } from '../src/parcelFront.ts'
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
 
+test('Visual comparisons resolve to the exact footprint on the surveyed block', () => {
+  const blocks = new Map(data.segments.map((s) => [String(s[0]), s[10]]))
+  for (const { segment, id } of JSON.parse(readFileSync('docs/visual-audit.json')).entries) {
+    if (segment) assert.ok(blocks.get(segment)?.some(([key]) => key === id), segment + '/' + id)
+  }
+})
+
 test('All streets and primary building assignments are accounted for once', () => {
   const { summary: stats, segments, districts } = data
   assert.deepEqual(stats, summary('street'))

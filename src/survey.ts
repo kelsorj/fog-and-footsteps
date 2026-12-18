@@ -1,3 +1,4 @@
+import { inspected, needsAngle, showComparison } from './visualAudit'
 import { frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
 import { projectPhoto, type CameraPose } from './projection'
 import { sites } from './buildingReview'
@@ -317,6 +318,7 @@ async function run() {
       [num(segments.length), 'DataSF segments'],
       [num(count), 'footprints indexed'],
       [num(leads) + ' · ' + ((100 * leads) / count).toFixed(1) + '%', 'street-level leads'],
+      [num(inspected.size), 'footprints compared by Codex'],
       [num(summary.leads['Needs photography']), 'need street imagery'],
       [num(roofs.screened - roofs.results['no pixels']), 'with aerial samples'],
       [revision ? num(photos.size) : '—', 'with eligible wall photos'],
@@ -338,6 +340,10 @@ async function run() {
   function matches(s: Segment, b: Building) {
     if (filter.value.startsWith('check-')) return !!(flags[b[0]] & Number(filter.value.slice(6)))
     switch (filter.value) {
+      case 'compared':
+        return inspected.has(b[0])
+      case 'angle':
+        return needsAngle.has(b[0])
       case 'gap':
         return !b[5] && !photos.has(b[0])
       case 'clear':
@@ -546,6 +552,7 @@ async function run() {
       drafts.has(subject) ? 'Unsaved note' : saved ? 'Saved on this browser' : 'Notes stay in this browser.',
     )
     text('subject', active ? 'Building ' + key : sideTitle(key))
+    showComparison(get('comparison'), active ? key : '')
     get('strip').hidden = !!active
     get('height').hidden = !active
     get('reference').replaceChildren()

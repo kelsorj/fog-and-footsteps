@@ -6,6 +6,7 @@ coordinates go in the public index. The local lead file links to the viewer.
 
 import csv
 import gzip
+import hashlib
 import itertools
 import json
 import sqlite3
@@ -54,6 +55,36 @@ def footprints(*, include_tops=False):
     )
 
 
+def long_frontages(ids, polygons, best):
+    """Aim at the matched edge on long sites such as piers and warehouses.
+
+    A representative point for sampling a roof can be hundreds of metres
+    along the pier. Use the index of the photographed wall instead. Keep
+    normal framing for compact buildings and skip obsolete edge indices.
+    """
+    west, south, east, north = sh.bounds(polygons).T
+    aim = {}
+    for i in np.flatnonzero(np.hypot(east - west, north - south) > 100):
+        match = best.get(ids[i])
+        if match is None:
+            continue
+        edge = match[3]
+        ring = polygons[i].exterior.coords
+        if 0 <= edge < len(ring) - 1:
+            mid = np.mean([ring[edge], ring[edge + 1]], axis=0)
+            aim[i] = [round(float(v), 2) for v in utm(*mid)]
+    return aim
+
+
+def camera_priority(key, sphere, excluded, preferred):
+    """Prefer the rechecked view only if the queue still links it to this wall."""
+    if str(key) in excluded:
+        return 2
+    if preferred and hashlib.sha256(str(key).encode()).hexdigest() == preferred:
+        return -1
+    return 1 - sphere
+
+
 def inventory():
     # No second download, reset or modification of the live survey.
     with sqlite3.connect(f"file:{ROOT}/queue.sqlite3?mode=ro", uri=True) as db:
@@ -62,6 +93,12 @@ def inventory():
         pano = np.empty(count, dtype=bool)
         keys = np.empty(count, dtype=np.int64)
         best = {}
+        excluded = read(Path("public/facades/reviewed/reviewed.json"))["excluded"]
+        preferred = {
+            f"{entry['id']}-{view['edge']}": view["source"]
+            for entry in read(Path("docs/visual-audit.json"))["entries"]
+            if (view := entry.get("recheck")) and "edge" in view and "source" in view
+        }
         for i, (key, x, z, sphere, views, rank) in enumerate(
             db.execute("SELECT id,x,z,pano,views,rank FROM camera ORDER BY id")
         ):
@@ -69,10 +106,16 @@ def inventory():
             keys[i], pano[i] = key, sphere
             if views:
                 for ref in views.split(","):
-                    building = ref.split(":")[1].split("-")[0]
+                    wall = ref.split(":")[1]
+                    building, edge = wall.rsplit("-", 1)
+                    # Keep an occluded frame as a last resort for context when
+                    # there is no other lead. Never install its wall texture.
+                    priority = camera_priority(
+                        key, sphere, excluded.get(wall, ()), preferred.get(wall)
+                    )
                     # Prefer spheres for manual inspection of the surrounding block.
                     best[building] = min(
-                        best.get(building, (2,)), (1 - sphere, rank, key)
+                        best.get(building, (3,)), (priority, rank, key, int(edge))
                     )
     return points, keys, pano, best
 
@@ -438,7 +481,8 @@ def main():
     )
     left = [i for i in remaining if i not in flat]
     print(len(left), "remaining for corner search", flush=True)
-    aim = {}
+    aim = long_frontages(ids, polygons, best)
+    print(len(aim), "large footprints aimed at matching walls", flush=True)
     corners = corner_views(polygons, left, cams, keys, direction, aim=aim)
     alternate, secondary = secondary_views(
         polygons, [i for i in left if i not in corners], keys

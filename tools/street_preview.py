@@ -19,7 +19,9 @@ def preview(key, east, north):
     dz = e * S - n * C - photo["z"]
     if math.hypot(dx, dz) > 180:
         raise ValueError("Camera has moved outside the block")
-    if meta["camera_type"] in ("perspective", "fisheye"):
+    # Early preview caches predate flat-camera support and contain only panoramas.
+    kind = meta.get("camera_type", "spherical")
+    if kind in ("perspective", "fisheye"):
         try:
             photo = pose_for(key, photo["x"], photo["z"], meta, credit)
         except ValueError:
@@ -28,7 +30,7 @@ def preview(key, east, north):
     return {
         "photo": photo,
         "yaw": math.atan2(dz, dx),
-        "panorama": meta["camera_type"] in ("spherical", "equirectangular"),
+        "panorama": kind in ("spherical", "equirectangular"),
         "image": "data:image/jpeg;base64,"
         + base64.b64encode(path.read_bytes()).decode("ascii"),
     }

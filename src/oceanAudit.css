@@ -456,3 +456,16 @@
   margin-bottom: 8px;
   grid-column: 1/-1;
 }
+
+#oa-comparison {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 12px 0;
+}
+#oa-comparison summary {
+  color: var(--oa-accent);
+  cursor: pointer;
+}
+#oa-comparison p {
+  margin-top: 6px;
+}

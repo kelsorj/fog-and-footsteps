@@ -60,6 +60,8 @@ try {
       await p.screenshot({ path: process.env.OCEAN_SCREENSHOTS + '/' + name + '.jpg', quality: 94 })
   }
   await snap('desktop')
+  assert.match(await p.textContent('#oa-comparison'), /three recessed red bays/i)
+  assert.equal(await p.locator('#ocean-audit input:checked').count(), 0)
   assert.equal(await p.locator('#oa-name').textContent(), 'Fire Station 15')
   assert.equal(await p.locator('#oa-list button').count(), 11)
   assert.equal(await p.locator('#oa-views button').count(), 3)
@@ -205,6 +207,8 @@ try {
   assert.match(await p.textContent('#title'), /Randy/)
   assert.equal(await p.getAttribute('#matched', 'href'), './#building-0017243')
   assert.match(await p.getAttribute('#walk', 'href'), /_0017243$/)
+  assert.match(await p.textContent('#comparison'), /mansard/)
+  assert.equal(await p.inputValue('#note'), '')
   await p.fill('#note', 'Corner needs a second view')
   await p.click('#next')
   await p.click('#prev')
@@ -227,6 +231,10 @@ try {
     (building) => document.getElementById('subject')?.innerText !== building,
     currentBuilding,
   )
+  await p.selectOption('#filter', 'compared')
+  assert.match(await p.textContent('#comparison'), /Codex visual comparison/)
+  await p.selectOption('#filter', 'angle')
+  assert.match(await p.textContent('#comparison'), /Obscured|Partial view/)
   await p.selectOption('#filter', 'check-256')
   assert.match(await p.textContent('#checks'), /Outside base terrain/)
   await p.selectOption('#filter', 'partial')
@@ -244,6 +252,7 @@ try {
   assert.match(await p.textContent('#title'), /Randy/)
   await p.selectOption('#filter', 'sides')
   assert.match(await p.textContent('#title'), /N\/W side/)
+  assert.equal(await p.locator('#comparison').isVisible(), false)
   const segment = await p.textContent('#street')
   await p.click('#advance')
   assert.match(await p.textContent('#title'), /S\/E side/)
