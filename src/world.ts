@@ -97,6 +97,7 @@ import { parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { entryBelowCrop, houseCuts, houseFront } from './houseFronts'
+import { duneWall } from './greatHighway'
 import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
 import { railHeight } from './railMesh'
@@ -483,6 +484,7 @@ function architecture(
       w = new Wall(batch, ...a, ...end),
       l = w.len
     if (l < 0.04) continue
+    if (duneWall(w, id, i, base, top)) continue
     const name = id + '-' + i,
       photo = faces[name]
     const h = top - base

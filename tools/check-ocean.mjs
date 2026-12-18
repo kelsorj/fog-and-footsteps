@@ -29,6 +29,21 @@ try {
   const sources = JSON.parse(await readFile('public/audit/fire-stations.json'))
   assert.deepEqual(fireboatHouse.p, sources.fireboatHouse)
   const { entries } = JSON.parse(await readFile('docs/visual-audit.json'))
+  const { duneWall } = await server.ssrLoadModule('/src/greatHighway.ts')
+  for (const [tile, id] of [['-38_16', '0036363'], ['-38_18', '0166173'], ['-38_18', '0153610']]) {
+    const lot = JSON.parse(await readFile('public/world/' + tile + '.json')).b.find((b) => b.id === id)
+    const { p, base, top } = lot
+    const batch = new Batch({ at: () => base }, {})
+    for (const [edge, point] of p.entries()) {
+      const wall = new Wall(batch, ...point, ...p[(edge + 1) % p.length])
+      if (edge === 0) assert.ok(wall.dz < -0.99, 'Dune frontage faces east')
+      assert.equal(duneWall(wall, 'unrelated', edge, base - 2, top), false)
+      assert.equal(duneWall(wall, id, edge, base - 2, top), true)
+    }
+    assert.deepEqual([...batch.surfaces.keys()], ['flat'])
+    assert.ok(batch.surfaces.get('flat').xyz.every(Number.isFinite))
+    for (const group of batch.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
+  }
   for (const { id, tile } of sources.stations) {
     const lot = JSON.parse(await readFile('public/world/' + tile + '.json')).b.find((b) => b.id === id)
     const { p: ring, base, top } = id === fireboatHouse.id ? fireboatHouse : lot

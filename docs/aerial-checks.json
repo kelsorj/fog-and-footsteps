@@ -682,6 +682,69 @@
       "outline": "5ea43c5b33d23119b6d63993454e87d634ce3a4dd068402f7d3f8260e33ae404",
       "model": "92ca9ac98069a5bd6ea76547c52a266f1ec2c0a3abf42068673ee6d200215f65",
       "note": "The tiny cap touches the dark band on the west side of the long white roof. The image cannot establish a separate structure."
+    },
+    {
+      "id": "0165144",
+      "segment": "8521000",
+      "width": 24,
+      "photo": "e1f0a083a4774ab431c9057244843def3b2b382a54be3a31d17b5f4221eb2653",
+      "outline": "3f8d190cace4901e0685ccd9998df7f1c195d179fa299c6899ada07a0df41ea9",
+      "model": "9be15d9e7a5f17e6f4d57b554247e537254b66f1c3b45afae20961efa8760826",
+      "note": "The longer north-south rectangle is over a pale strip east of a dark line. The game shows bare ground where the image shows darker green."
+    },
+    {
+      "id": "0169689",
+      "segment": "8521000",
+      "width": 24,
+      "photo": "fcb57228c592e33b915ef52399f3d85c0657bf484feca76d0ae212f8cfafab8c",
+      "outline": "1486a3d7262bc6ac652f99434c8c5b948907bd4733de68eaa3dbad490c2cc87f",
+      "model": "26cf8de8e647dca6d845cfad121ea97d3f0e834d0de7775ac925bd342b6f4dfc",
+      "note": "The narrow roof lies in a pale strip just west of a dark vertical boundary. The long shadow and mixed lidar returns call for a height check."
+    },
+    {
+      "id": "0169758",
+      "segment": "8521000",
+      "width": 24,
+      "photo": "7673385ab479f8a2c2eca82cb4a3ff475f5746419def3562907107d846d88d9c",
+      "outline": "fac46769a6a50ad16d49299cd9d52d437572309679b820b91a089dbff1c87a38",
+      "model": "8294c0dfa9fcd7209d4e0da97fcbfc9fdab6f5e7bbc9109f468816ad3321d94c",
+      "note": "The square cap coincides with a small bright patch next to a darker strip. The outline edges are indistinct."
+    },
+    {
+      "id": "0163904",
+      "segment": "8521000",
+      "width": 24,
+      "photo": "416e6114f09fe81aa5f323cb5a39691dced0c0c4de59eff18c810c775ffa8a5a",
+      "outline": "827f3d4212c098ab86d652bd7898717787aee05e15322c79fac48c5fb9147f18",
+      "model": "1e4f5747ea70a0793eadecc44f26dd50c36a76118bf711ea193229529f243d5a",
+      "note": "The outline behind the fence lies over mixed green and gray pixels. The model casts a long shadow. The mixed elevations cannot resolve the roof height."
+    },
+    {
+      "id": "0165576",
+      "segment": "8522000",
+      "width": 24,
+      "photo": "44e0f7857169e40ef37fb818d24fcc9968d3e6be940b10aa63510e4773d07714",
+      "outline": "7dd1954b00a67716bd72c24deb4f3db808b48ac136549dee262777f1e79de4ff",
+      "model": "7264ba9864c01c6f211bcf282217617d19168d5f2e8d4e68724853b5a3406b2e",
+      "note": "A blue-gray patch between two narrow dark bands could be the small detached roof hidden from the street. The image does not establish whether it is still standing."
+    },
+    {
+      "id": "0169975",
+      "segment": "8523000",
+      "width": 24,
+      "photo": "d8f4d83b4758444094e5a4f33cf8df692b11f36c58b6401ea71c4ac297fc8409",
+      "outline": "3b90596fd587fa13cfe7b7004bb0e4f8c32530588ad3c49cd6be9c96bb561745",
+      "model": "b7e6699be63963ae081b1868e6d064b9e0b7d404b27d2846c7287ea43b54434c",
+      "note": "The northern of the two roofs touches the edge of a larger pale area. The game shows open ground between these structures."
+    },
+    {
+      "id": "0174345",
+      "segment": "8523000",
+      "width": 24,
+      "photo": "d619790d52903eea0fb42c02e20e4f36591ee4dbbedc0af343abb8fc97dff36b",
+      "outline": "4f1e87e7f56f952c3728486a24578488baaab054828f2a73356d13ec3a14d9c0",
+      "model": "7da1dfea9724d1c44db8ddb2cbfbc9c6f7755e064ff33639e501e2768b1ac18b",
+      "note": "The small square at the edge of a long game shadow sits over a bright speck. The gap behind the northern building is too small to judge."
     }
   ]
 }
