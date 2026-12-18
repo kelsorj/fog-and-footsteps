@@ -100,6 +100,7 @@ import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFront
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { groveBuilding, groveTrees } from './sloatGrove'
+import { motorCourt, oceanPark } from './oceanPark'
 import { sloatWings } from './sloatPlan'
 import { zooFront, zooGround } from './zooFront'
 import { curbMesh } from './curbs'
@@ -221,6 +222,7 @@ function groundTexture(
   waterfront.paint(g, x, z)
   palaceGround(g, x, z)
   if (z === 4750 && (x === -9500 || x === -9250)) zooGround(g)
+  if (x === -9250 && z === 4750) motorCourt(g)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
     g.save()
     g.translate(sites.coit.x, sites.coit.z)
@@ -413,6 +415,11 @@ function architecture(
   const { p, id } = item,
     r = random(+id)
   if (oceanBuilding(batch, item, world, entry.owned, near ? entry.colliders : undefined)) return
+  const motel = oceanPark(batch, item, entry.owned, near)
+  if (motel) {
+    if (near) for (const part of motel) entry.colliders.push(world.wall(part.p, part.base, part.top))
+    return
+  }
   if (id === '0075945' && p.length === 5 && p[0][0] === -7072.35) {
     const { base, top } = groveBuilding(batch, p, near)
     if (near) entry.colliders.push(world.wall(p, base, top))
@@ -956,6 +963,8 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        // 46th Avenue entrance between the two motel wings.
+        if (x === -9250 && z === 4750) cut([-9235.15, 4757.6], [-9235.84, 4764.45], 1.08)
         // Ocean Avenue, across both tiles at the apparatus driveway.
         if (z === 6750 && (x === -5250 || x === -5000)) {
           cut([-5015.4, 6922.9], [-4996.4, 6931.4], 2.35)

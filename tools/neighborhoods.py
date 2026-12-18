@@ -60,6 +60,14 @@ OMIT = [
     # Unconfirmed 2010 box at Rankin. Both street datasets put Kirkwood
     # through its middle. Keep the current through route, no invented shed.
     "0158481",
+    # Backyard outlines on 46th and 47th. The 2023 point cloud sees
+    # ground through the centers, with no continuous roof. Keep their
+    # source records for review but leave the yards open in the game.
+    "0175658",
+    "0162756",
+    "0173877",
+    "0172511",
+    "0164903",
 ]
 BLOCKS = {1569608993: "eve", 1503472415: "north", 1503472416: "south"}
 
