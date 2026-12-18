@@ -68,8 +68,7 @@ import {
   clamp,
 } from './geometry'
 import {
-  photoVersion,
-  type PhotoMarker,
+  readWallState,
   loadWalls,
   matches,
   wallUrl,
@@ -878,9 +877,9 @@ export class CityWorld {
     return this.pending.get(key)!
   }
   async refreshPhotos() {
-    const marker = await read<PhotoMarker>('revision')
-    if (photoVersion(marker) === this.revision) return false
-    const next = await loadWalls()
+    const state = await readWallState()
+    if (state.revision === this.revision) return false
+    const next = await loadWalls(state)
     const old = this.photos
     this.photos = next.catalog
     this.revision = next.revision

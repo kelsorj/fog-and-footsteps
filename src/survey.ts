@@ -2,7 +2,7 @@ import { differences, inspected, needsAngle, obstructed, revisited, showComparis
 import { alignmentWarning, frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
 import { projectPhoto, type CameraPose } from './projection'
 import { sites } from './buildingReview'
-import { photoVersion, loadWalls, wallUrl, type Face } from './wallPhotos'
+import { readWallState, loadWalls, wallUrl, type Face, type WallState } from './wallPhotos'
 import roofs from '../docs/roof-survey.json'
 
 // Public index has no remote camera identifiers. The dev server can look up one
@@ -989,18 +989,18 @@ async function run() {
     }
     // The receiver only updates the marker after checking the entire delivery.
     try {
-      const r = await fetch('./world/revision.json', { cache: 'no-store' })
-      if (r.ok && photoVersion(await r.json()) !== revision) {
-        await refresh()
+      const state = await readWallState()
+      if (state.revision !== revision) {
+        await refresh(state)
         refine(current, subject.slice(subject.indexOf('/') + 1))
       }
     } catch {
       /* Keep the last good catalog until the next poll. */
     }
   }
-  async function refresh() {
+  async function refresh(state?: WallState) {
     try {
-      const walls = await loadWalls()
+      const walls = await loadWalls(state)
       if (revision && revision !== walls.revision) {
         game?.remove()
         game = undefined

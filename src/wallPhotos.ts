@@ -27,7 +27,7 @@ export type Face = Attribution & {
   ground?: { endEdge: number; height: number }
 }
 export type Pack = Record<string, Record<string, Face>>
-type Review = { catalog?: Pack; excluded?: Record<string, string[]> }
+type Review = { catalog?: Pack; excluded: Record<string, string[]> }
 
 export type PhotoMarker = { revision: string; audit?: string }
 export type Audit = {
@@ -40,8 +40,29 @@ export type Audit = {
 }
 export type Held = { blockKey: string; p: Point[]; edges: number[]; reasons: string[] }
 
-export const photoVersion = (marker: PhotoMarker) =>
-  marker.audit ? marker.revision + '-' + marker.audit : marker.revision
+// Hand reviews can change between deliveries. Compare the small review file on
+// each poll so a withdrawal takes effect without reloading the full catalog.
+export async function readWallState() {
+  const [delivery, review] = await Promise.all([
+    fetch('./world/revision.json', { cache: 'no-store' }),
+    fetch('./facades/reviewed/reviewed.json', { cache: 'no-cache' }),
+  ])
+  if (!delivery.ok || !review.ok) throw Error('Wall delivery or review unavailable')
+  const marker: PhotoMarker = await delivery.json()
+  const reviewed: Review = await review.json()
+  if (
+    !marker.revision ||
+    !reviewed.excluded ||
+    Array.isArray(reviewed.excluded) ||
+    typeof reviewed.excluded !== 'object' ||
+    Object.values(reviewed.excluded).some(
+      (ids) => !Array.isArray(ids) || ids.some((id) => typeof id !== 'string'),
+    )
+  )
+    throw Error('Incomplete wall delivery or review')
+  const revision = JSON.stringify([marker.revision, marker.audit, reviewed])
+  return { marker, reviewed, revision }
+}
 
 async function readAudit(
   marker: PhotoMarker,
@@ -69,16 +90,15 @@ async function readAudit(
   return report
 }
 
-export async function loadWalls() {
-  const [survey, reviewed, marker] = await Promise.all([
+export type WallState = Awaited<ReturnType<typeof readWallState>>
+
+export async function loadWalls(state?: WallState) {
+  const [survey, { reviewed, marker, revision }] = await Promise.all([
     fetch('./world/photos.json', { cache: 'no-cache' }).then((r) => {
       if (!r.ok) throw Error('Missing photo catalog')
       return r.json()
     }),
-    fetch('./facades/reviewed/reviewed.json', { cache: 'no-cache' })
-      .then((r): Promise<Review> => r.json())
-      .catch((): Review => ({})),
-    fetch('./world/revision.json', { cache: 'no-store' }).then((r): Promise<PhotoMarker> => r.json()),
+    state ?? readWallState(),
   ])
   const report = await readAudit(marker, survey)
   const catalog: Pack = survey.catalog
@@ -102,7 +122,7 @@ export async function loadWalls() {
         delete faces[key]
         continue
       }
-      if (!rule && !reviewed.excluded?.[key]?.includes(face.photo)) continue
+      if (!rule && !reviewed.excluded[key]?.includes(face.photo)) continue
       const entry: Held = held.get(id) ?? { blockKey, p: [face.a, face.b], edges: [], reasons: [] }
       entry.edges.push(Number(edge))
       entry.reasons.push(...(rule ? rule.slice(1) : ['manual']))
@@ -116,7 +136,7 @@ export async function loadWalls() {
   return {
     catalog,
     held,
-    revision: photoVersion(marker),
+    revision,
     audited: !!report,
     checked: report?.checked ?? 0,
     masked: Object.keys(report?.masks ?? {}).length,

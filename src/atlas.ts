@@ -6,7 +6,7 @@ import { projectPhoto, type CameraPose } from './projection'
 import type { Facades } from './facades'
 import type { Atlas } from './traffic/service'
 import {
-  photoVersion,
+  readWallState,
   type Held,
   loadWalls,
   wallUrl,
@@ -772,9 +772,9 @@ async function start() {
   async function refresh() {
     try {
       if (document.hidden) return
-      const marker = await (await fetch('./world/revision.json', { cache: 'no-store' })).json()
-      if (photoVersion(marker) === revision) return
-      const next = await loadWalls()
+      const state = await readWallState()
+      if (state.revision === revision) return
+      const next = await loadWalls(state)
       const item = buildings[current]
       catalog = next.catalog
       revision = next.revision

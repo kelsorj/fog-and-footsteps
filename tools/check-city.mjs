@@ -4,8 +4,10 @@ import assert from 'node:assert/strict'
 // Run in the same browser context so the reload also tests persisted docking.
 export async function checkCity(page, base, reload = (url) => page.goto(url)) {
   await page.setViewportSize({ width: 1280, height: 800 })
-  await page.route('**/facades/reviewed/reviewed.json', (route) => route.fulfill({ json: {} }))
-  await page.route('**/world/photos.json', (route) => route.fulfill({ json: { catalog: {} } }))
+  let review = { excluded: {} }
+  let catalog = {}
+  await page.route('**/facades/reviewed/reviewed.json', (route) => route.fulfill({ json: review }))
+  await page.route('**/world/photos.json', (route) => route.fulfill({ json: { catalog } }))
   await page.route('**/facades/manifest.json', (route) =>
     route.fulfill({ json: { pages: 0, walls: {}, photos: {} } }),
   )
@@ -35,6 +37,24 @@ export async function checkCity(page, base, reload = (url) => page.goto(url)) {
   })
   await reload(base + '?inspect&city-test')
   await page.waitForFunction(() => window.demo?.world.overview && demo.world.loaded.size > 20)
+  // The delivery marker never changes during this test. A review alone must
+  // remove the offending image while allowing a different shot on that wall.
+  const refresh = () => page.evaluate(() => demo.world.refreshPhotos())
+  const currentPhoto = () => page.evaluate(() => demo.world.photos.test?.['0019263-0']?.photo)
+  catalog = { test: { '0019263-0': { photo: '889345762220679', a: [0, 0], b: [1, 0] } } }
+  review = { excluded: { '0019263-0': ['another'] } }
+  await refresh()
+  assert.equal(await currentPhoto(), '889345762220679')
+  review = { excluded: { '0019263-0': ['889345762220679'] } }
+  await refresh()
+  assert.equal(await currentPhoto(), undefined)
+  review = {}
+  await assert.rejects(refresh, /Incomplete wall delivery or review/)
+  assert.equal(await currentPhoto(), undefined)
+  review = { excluded: {} }
+  catalog = {}
+  await refresh()
+  assert.equal(await refresh(), false)
   const map = page.locator('#inset-map')
   await page.waitForFunction(() => document.querySelector('#inset-map').dataset.streets?.includes('Powell St'))
   assert.match(await map.getAttribute('data-streets'), /California St/)
