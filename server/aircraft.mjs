@@ -3,8 +3,7 @@ import { mkdirSync, readFileSync, renameSync, writeFileSync } from 'node:fs'
 import { dirname } from 'node:path'
 
 const providers = {
-  // 480 requests per 24 hours at most, under the anonymous 500/day quota.
-  'adsb.lol': { url: 'https://api.adsb.lol/v2/point/37.77/-122.43/25', seconds: 180 },
+  'adsb.lol': { url: 'https://api.adsb.lol/v2/point/37.77/-122.43/25', seconds: 45 },
   'adsb.fi': { url: 'https://opendata.adsb.fi/api/v3/lat/37.77/lon/-122.43/dist/25', seconds: 20 },
 }
 
@@ -67,7 +66,7 @@ function cooldowns(file) {
   if (file) {
     try {
       const saved = JSON.parse(readFileSync(file, 'utf8'))
-      for (const name of Object.keys(providers)) {
+      for (const name of [...Object.keys(providers), 'refillAt']) {
         if (Number.isFinite(saved[name])) state[name] = saved[name]
       }
     } catch {
@@ -76,6 +75,18 @@ function cooldowns(file) {
   }
   return {
     get: (name) => state[name] ?? 0,
+    reserve(name, now, seconds) {
+      let next = now + seconds * 1000
+      if (name === 'adsb.lol') {
+        // Bank up to 96 requests while idle. One more becomes available every
+        // 225 seconds, so even a full bank allows at most 96 + 384 per day.
+        // refillAt is when *all* spent requests will have been replenished.
+        const interval = 225000
+        state.refillAt = Math.max(now, state.refillAt ?? 0) + interval
+        next = Math.max(next, state.refillAt - 95 * interval)
+      }
+      this.set(name, next)
+    },
     set(name, next) {
       state[name] = next
       if (!file) return
@@ -107,7 +118,7 @@ export function aircraftSource(fetcher = fetch, { clock = Date.now, file } = {})
       retryAt: Math.ceil(next.get(name) / 1000),
     })
     async function refresh() {
-      next.set(name, clock() + seconds * 1000)
+      next.reserve(name, clock(), seconds)
       try {
         const response = await fetcher(url, { signal: AbortSignal.timeout(5200), redirect: 'error' })
         if (!response.ok) {

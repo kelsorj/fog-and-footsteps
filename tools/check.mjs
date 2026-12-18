@@ -11,6 +11,56 @@ import { chromium } from 'playwright'
 import { createServer } from 'vite'
 import { readFile, mkdir } from 'node:fs/promises'
 
+async function checkAircraftRecovery(page) {
+  const path = '**/api/traffic/air'
+  let phase = 'live'
+  await page.route(path, (route) => {
+    const timestamp = Math.floor(Date.now() / 1000)
+    if (phase === 'limited')
+      return route.fulfill({ json: { status: 'unavailable', reason: 'rate limited', retryAt: timestamp + 60 } })
+    const plane = {
+      id: phase,
+      lat: 37.78,
+      lon: -122.42,
+      altitude: 1200,
+      heading: 180,
+      speed: 90,
+      climb: 0,
+      at: timestamp,
+    }
+    return route.fulfill({
+      json: {
+        status: 'ok',
+        timestamp,
+        provider: phase === 'live' ? 'adsb.fi' : 'adsb.lol',
+        aircraft: [plane],
+      },
+    })
+  })
+  const check = async (label, id, credit) => {
+    await page.waitForFunction(
+      ([label, id, credit]) =>
+        document.querySelector('[data-mode=air] small').textContent.startsWith(label) &&
+        document.querySelector('[data-mode=air] b').textContent === '1' &&
+        demo.traffic.street.active.get('air-' + id)?.mesh.visible &&
+        ['sky-credit', 'air-credit'].every((key) => document.getElementById(key).textContent.startsWith(credit)),
+      [label, id, credit],
+    )
+  }
+  const wake = () => page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))
+  await wake()
+  await check('ADS-B', 'live', 'adsb.fi')
+  phase = 'limited'
+  await wake()
+  await check('Cached', 'live', 'adsb.fi')
+  // Leave the page alone for this transition. The normal poll has to recover
+  // both the 3D sky and the map, even when the original provider is cooling down.
+  phase = 'backup'
+  await check('ADS-B', 'backup', 'adsb.lol')
+  assert.equal(await page.evaluate(() => demo.traffic.street.active.has('air-live')), false)
+  await page.unroute(path)
+}
+
 const district = JSON.parse(await readFile('public/city/district.json', 'utf8'))
 const heights = new Float32Array((await readFile('public/city/heights.bin')).buffer)
 assert.equal(heights.length, district.grid[2] * district.grid[3])
@@ -69,6 +119,7 @@ try {
       document.querySelector('#muni-status').textContent.includes('unavailable') ||
       document.querySelector('#muni-status').textContent.includes('stale'),
   )
+  await checkAircraftRecovery(page)
   await page.click('#replay')
   await page.waitForFunction(() => demo.traffic.samples.some((v) => v.route === 'CA' && Math.abs(v.x) < 50))
   for (const mode of ['bus', 'tram', 'cable', 'caltrain', 'bart']) {

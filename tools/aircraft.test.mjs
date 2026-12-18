@@ -33,7 +33,7 @@ test('Only a direct loopback client is eligible for the personal feed', () => {
   assert.equal(localAircraftRequest({ ...req, socket: { remoteAddress: '192.0.2.2' } }), false)
 })
 
-test('A running public relay stays below 500 daily requests, even across tabs', async () => {
+test('Short sessions keep the public sky fresh without spending the daily quota across tabs', async () => {
   let now = epoch,
     calls = 0
   const get = aircraftSource(
@@ -44,8 +44,39 @@ test('A running public relay stays below 500 daily requests, even across tabs', 
     },
     { clock: () => now * 1000 },
   )
-  for (; now < epoch + 86400; now += 10) await Promise.all([get(), get(), get()])
-  assert.equal(calls, 480)
+  for (; now < epoch + 86400; now += 10) {
+    const [feed] = await Promise.all([get(), get(), get()])
+    if (now < epoch + 5400) assert.equal(feed.status, 'ok')
+  }
+  assert.ok(calls >= 479 && calls <= 480)
+})
+
+test('The public allowance survives restarts, refills while idle and never bursts past its cap', async (t) => {
+  const dir = mkdtempSync(join(tmpdir(), 'sf-air-'))
+  t.after(() => rmSync(dir, { recursive: true, force: true }))
+  const file = join(dir, 'cooldowns.json')
+  let now = epoch
+  const times = []
+  const request = async () => {
+    times.push(now)
+    return snapshot(now)
+  }
+  const create = () => aircraftSource(request, { clock: () => now * 1000, file })
+  let get = create()
+  for (let i = 0; i < 650; i++) {
+    const { retryAt } = await get()
+    assert.ok(retryAt >= now + 45)
+    if (i % 10 === 0) {
+      get = create()
+      await get()
+      assert.equal(times.length, i + 1)
+    }
+    now = retryAt
+    if (i === 460) now += 10 * 3600
+    if (i === 461) assert.equal(retryAt - times[i], 45)
+  }
+  assert.equal(times.length, 650)
+  for (let i = 480; i < times.length; i++) assert.ok(times[i] - times[i - 480] >= 86400)
 })
 
 test('429 fails over once, honors Retry-After across reloads, then returns to the primary', async (t) => {
