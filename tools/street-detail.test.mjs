@@ -2,6 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, existsSync } from 'node:fs'
 import { StreetDetail } from '../src/streetDetail.ts'
+import { curbMesh } from '../src/curbs.ts'
 const json = (path) => JSON.parse(readFileSync('public/' + path + '.json'))
 const data = json('world/street-detail')
 const atlas = json('transit/map')
@@ -441,6 +442,47 @@ test('Downtown alleys use the same narrow centerlines on the ground and inset', 
     assert.ok(alleys.every(([, w, p]) => w <= 3.5 && atlas.streets.includes(p)))
   }
   assert.ok(!atlas.names.includes('Lick Pl'))
+})
+
+test('The five Sloat alleys have clear curb openings and only four reach Crestlake', () => {
+  const alleys = data.roads.filter(([name]) => name === 'Service alley')
+  assert.equal(alleys.length, 5)
+  const keyAt = ([x, z]) => Math.floor(x / 250) + '_' + Math.floor(z / 250)
+  function within(point, path, radius) {
+    const [x, z] = point
+    return path.slice(1).some(([u, v], j) => {
+      const [a, b] = path[j]
+      const dx = u - a
+      const dz = v - b
+      const t = Math.max(0, Math.min(1, ((x - a) * dx + (z - b) * dz) / (dx * dx + dz * dz)))
+      return Math.hypot(x - a - t * dx, z - b - t * dz) < radius
+    })
+  }
+  function joins(point, name) {
+    return tile(keyAt(point)).roads.some(
+      ([street, width, path]) => street === name && within(point, path, width / 2),
+    )
+  }
+  let through = 0
+  for (const [name, width, path, lanes] of alleys) {
+    assert.ok(width < 4 && width >= 2.5 && lanes === 1)
+    assert.equal(atlas.names[atlas.streets.indexOf(path)], name)
+    const [north, south] = [path[0], path.at(-1)].sort((a, b) => a[1] - b[1])
+    for (const key of new Set(path.map(keyAt))) {
+      const [x, z] = key.split('_').map((n) => Number(n) * 250)
+      const { roads, details } = tile(key)
+      assert.ok(roads.some((r) => r[2] === path))
+      const { positions } = curbMesh(x, z, roads, details, () => {}, () => 0)
+      for (let i = 0; i < positions.length; i += 3) {
+        if (positions[i + 1] <= 0) continue
+        assert.ok(!within([positions[i], positions[i + 2]], path, width / 2), key)
+      }
+    }
+    assert.ok(joins(south, 'Sloat'))
+    if (joins(north, 'Crestlake')) through++
+    else assert.ok(north[1] > 5260, 'short dead end')
+  }
+  assert.equal(through, 4)
 })
 
 test('Superseded streets disappear from the inset and ground tiles together', () => {

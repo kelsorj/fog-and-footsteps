@@ -57,6 +57,13 @@ for (const [street, count] of [
   ['EVERGLADE DR', 36],
   ['SPRINGFIELD DR', 47],
   ['RIVERTON DR', 66],
+  ['VALE AVE', 14],
+  ['PALOS PL', 7],
+  ['EL MIRASOL PL', 4],
+  ['CONSTANSO WAY', 5],
+  ['ESCONDIDO AVE', 29],
+  ['LAKESHORE PLZ', 2],
+  ['ESCOLTA WAY', 32],
 ]) {
   test(`All ${count} assignments on ${street} have recorded comparisons`, () => {
     const assigned = new Set()
@@ -83,8 +90,10 @@ test('Both revised Eucalyptus Drive blocks have follow-ups from multiple angles'
   }
 })
 
-test('Unphotographed lots on Lakeshore and Country Club remain open', () => {
+test('Unphotographed lots and the off-camera house on Emerald remain open', () => {
   for (const [cnn, missing] of [
+    ['5223000', ['0081769']],
+    ['5224000', []],
     ['8055000', ['0175723']],
     ['4467000', ['0171274']],
     ['8059000', ['0168834']],

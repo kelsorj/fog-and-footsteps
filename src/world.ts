@@ -266,6 +266,7 @@ function groundTexture(
     for (const [name, w, p, lanes] of block.r) {
       // Stop the pavement at the face of each Presidio tunnel.
       g.lineCap = lanes && name.startsWith('Hwy 101 ') ? 'butt' : 'round'
+      if (pad && name === 'Service alley') continue
       if (pad && (name === 'Christmas Tree Point Rd' || name === 'Twin Peaks Blvd')) continue
       g.lineWidth = w + pad
       draw(p)

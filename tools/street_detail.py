@@ -75,7 +75,18 @@ upper_broadway = {
     1349389964,
     1349389965,
 }
+# Unnamed service alleys on the north side of Sloat. OSM has no sidewalks
+# here. Estimate the pavement from the gaps between the rear garages.
+# The eastern stub stops inside the block, short of Crestlake.
+sloat_alleys = {
+    39211261: 3.6,
+    39211268: 2.5,
+    39211347: 3.6,
+    39211361: 3.6,
+    39211369: 3.2,
+}
 approaches = {
+    "Service alley": list(sloat_alleys),
     **{name: ids for name, (_, ids) in alleys.items()},
     "Broadway": [
         *upper_broadway,
@@ -262,6 +273,9 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
         }.get(name, round(3.2 * lanes + 2.5, 1))
         if name in alleys:
             width = alleys[name][0]
+        if i in sloat_alleys:
+            assert t.get("service") == "alley" and t.get("sidewalk") == "no"
+            width, lanes = sloat_alleys[i], 1
         if name == "Broadway":
             width, lanes = (6.2, 0) if i in upper_broadway else (7.6, 2)
         if name == "Minna St":
