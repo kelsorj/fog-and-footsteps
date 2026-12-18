@@ -7,6 +7,28 @@ import { projectPhoto, type CameraPose } from './projection'
 import { sites } from './buildingReview'
 import { readWallState, loadWalls, wallUrl, type Face, type WallState } from './wallPhotos'
 import roofs from '../docs/roof-survey.json'
+import aerialChecks from '../docs/aerial-checks.json'
+
+// An overhead comparison can help where the street view is blocked. It
+// cannot establish a facade match or change a reviewer's saved decision.
+const roofChecks = new Map(aerialChecks.entries.map((entry) => [entry.id, entry]))
+function showRoofComparison(id: string) {
+  const target = get('roof-comparison')
+  const entry = roofChecks.get(id)
+  target.replaceChildren()
+  target.hidden = !entry
+  if (!entry) return
+  const heading = document.createElement('summary')
+  heading.textContent = 'Roof comparison · ' + aerialChecks.inspected
+  const note = document.createElement('p')
+  note.textContent = 'USDA NAIP 2022 · ' + entry.width + ' m across — ' + entry.note
+  target.append(heading, note)
+  if (entry.recheck) {
+    const follow = document.createElement('p')
+    follow.textContent = 'Rechecked in 3D — ' + entry.recheck.note
+    target.append(follow)
+  }
+}
 
 // Public index has no remote camera identifiers. The dev server can look up one
 // source link and local aerial tile for a selected footprint.
@@ -377,7 +399,7 @@ async function run() {
   const partial = inspected.size - differences.size - obstructed.size
   text(
     'comparison-count',
-    `Of ${num(inspected.size)} buildings compared, ${num(differences.size)} showed differences, ${num(partial)} had only partial views and ${num(obstructed.size)} had no usable view. Codex rechecked ${num(revisited.size)} in 3D. Comparisons do not grant approval.`,
+    `Of ${num(inspected.size)} buildings compared at street level, ${num(differences.size)} showed differences, ${num(partial)} had only partial views and ${num(obstructed.size)} had no usable view. Codex rechecked ${num(revisited.size)} in 3D. The ${num(roofChecks.size)} aerial comparisons are tracked separately. Comparisons do not grant approval.`,
   )
   const rules = Object.entries(reasons)
   const photos = new Map<string, [string, Face][]>()
@@ -454,6 +476,8 @@ async function run() {
     switch (filter.value) {
       case 'compared':
         return inspected.has(b[0])
+      case 'roof':
+        return roofChecks.has(b[0])
       case 'difference':
         return differences.has(b[0])
       case 'obstructed':
@@ -678,6 +702,7 @@ async function run() {
     )
     text('subject', active ? 'Building ' + key : sideTitle(key))
     showComparison(get('comparison'), active ? key : '')
+    showRoofComparison(active ? key : '')
     get('strip').hidden = !!active
     get('height').hidden = !active
     get('reference').replaceChildren()

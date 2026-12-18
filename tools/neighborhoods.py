@@ -109,8 +109,8 @@ def low_structures(pages, lots, lidar=None):
             key = row["sf16_bldgid"].split(".")[-1]
             if h <= peak <= 2:
                 confirmed[key] = round(h, 2)
-            elif 2 < peak <= 2.6:
-                small[key] = round(h, 2)
+            elif 2 < peak <= 3.5:
+                small[key] = round(h, 2), peak
 
     result = {}
     for b in lots:
@@ -127,8 +127,18 @@ def low_structures(pages, lots, lidar=None):
             if count < 8 or spread > 3 or not 0 <= median - b["base"] <= 3:
                 continue
             ring = sh.Polygon(b["p"])
-            if ring.is_valid and 0 < ring.area <= 30:
-                result[b["id"]] = small[key]
+            if not ring.is_valid or not 0 < ring.area <= 30:
+                continue
+            height, peak = small[key]
+            # Near walls or foliage the peak can be well above the median.
+            # For these tiny roofs require denser, consistent returns and
+            # agreement between the two surveys before replacing a fallback.
+            if peak > 2.6 and not (
+                ring.area <= 10 and count >= 20 and spread <= 1.8
+                and abs(median - b["base"] - height) <= 1.25
+            ):
+                continue
+            result[b["id"]] = height
     return result
 
 

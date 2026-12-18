@@ -391,15 +391,15 @@ footer {
   background: var(--mint);
 }
 
-#comparison {
+:is(#comparison, #roof-comparison) {
   font-size: 13px;
   line-height: 1.5;
   margin: 12px 0;
 }
-#comparison summary {
+:is(#comparison, #roof-comparison) summary {
   color: var(--mint);
   cursor: pointer;
 }
-#comparison p {
+:is(#comparison, #roof-comparison) p {
   margin-top: 6px;
 }

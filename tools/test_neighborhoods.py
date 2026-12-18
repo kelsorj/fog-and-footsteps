@@ -45,6 +45,11 @@ class NeighborhoodPlans(unittest.TestCase):
 
         self.assertEqual(resolve(), {"0172628": 1.95})
         self.assertEqual(resolve(peak=12.61), {})
+        self.assertEqual(resolve(peak=13.5, n=20), {"0172628": 1.95})
+        self.assertEqual(resolve(peak=13.51, n=20), {})
+        self.assertEqual(resolve(peak=13.5, n=20, area=11), {})
+        self.assertEqual(resolve(peak=13.5, n=20, spread=1.81), {})
+        self.assertEqual(resolve(peak=13.5, n=20, median=10.5), {})
         self.assertEqual(resolve(area=31), {})
         self.assertEqual(resolve(top=15), {})
         self.assertEqual(resolve(n=7), {})
