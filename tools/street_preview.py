@@ -8,7 +8,7 @@ import sys
 from scipy.spatial.transform import Rotation
 
 from facades import mapillary_source
-from geo import C, E, N, S
+from geo import C, E, N, S, project
 from imagery import mapillary_photo
 from photo_worker import pose_for
 
@@ -32,6 +32,21 @@ def upright_camera(meta):
     }
 
 
+def position_shift(meta):
+    """Distance in meters between the recorded and reconstructed camera points."""
+    points = []
+    for name in ("geometry", "computed_geometry"):
+        geometry = meta.get(name)
+        coords = geometry.get("coordinates") if isinstance(geometry, dict) else None
+        if not isinstance(coords, (list, tuple)) or len(coords) < 2:
+            return None
+        if not all(isinstance(v, (int, float)) and math.isfinite(v) for v in coords[:2]):
+            return None
+        points.append(project(*coords[:2]))
+    distance = math.dist(*points)
+    return round(distance) if math.isfinite(distance) else None
+
+
 def preview(key, east, north):
     path, meta, credit = mapillary_photo(
         key, preview=True, allow_flat=True, allow_half_turn=True
@@ -53,6 +68,7 @@ def preview(key, east, north):
             pass
     return {
         "photo": photo,
+        "positionShift": position_shift(meta),
         "yaw": math.atan2(dz, dx),
         "panorama": kind in ("spherical", "equirectangular"),
         "image": "data:image/jpeg;base64,"

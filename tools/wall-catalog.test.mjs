@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs'
 
 const digest = (data) => createHash('sha256').update(data).digest('hex')
 
-test('Pacific moving truck and Muni door crops stay excluded on their reviewed walls', () => {
+test('Misplaced truck, Muni, dumpster and storefront photos stay excluded on their reviewed walls', () => {
   const { excluded } = JSON.parse(readFileSync('public/facades/reviewed/reviewed.json'))
   for (const [wall, photo] of [
     ['0019263-0', '889345762220679'],
@@ -15,6 +15,9 @@ test('Pacific moving truck and Muni door crops stay excluded on their reviewed w
     ['0067411-2', '383853404777715'],
     ['0151640-2', '770327930336296'],
     ['0151910-0', '1160469777750202'],
+    ['0128539-4', '1316954742031529'],
+    ['0142158-2', '468035991098510'],
+    ['0014148-9', '3252277898321716'],
   ])
     assert.ok(excluded[wall]?.includes(photo), wall)
 })

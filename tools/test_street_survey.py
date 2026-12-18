@@ -15,7 +15,7 @@ from scipy.spatial.transform import Rotation
 from side_survey import select_frames, stations
 from story_survey import decision
 from street_angles import add_angle, faces_wall, fill_weak_angles
-from street_preview import preview, upright_camera
+from street_preview import position_shift, preview, upright_camera
 from street_survey import (
     additional_sightlines,
     assign,
@@ -31,6 +31,15 @@ from survey_sightlines import panel_views
 
 
 class StreetSurvey(unittest.TestCase):
+    def test_camera_shift_uses_planar_meters_and_tolerates_missing_metadata(self):
+        recorded = {"coordinates": [-122.374614, 37.737958, 10]}
+        computed = {"coordinates": [-122.375013, 37.739772, 80]}
+        meta = {"geometry": recorded, "computed_geometry": computed}
+        self.assertAlmostEqual(position_shift(meta), 204, delta=1)
+        self.assertEqual(position_shift(dict(meta, geometry=computed)), 0)
+        for invalid in [None, {}, {"coordinates": [1]}, {"coordinates": [1, None]}]:
+            self.assertIsNone(position_shift(dict(meta, geometry=invalid)))
+
     def test_half_turn_is_in_camera_space_only(self):
         frame = Rotation.from_rotvec([0.15, -1.8, 2.55])
         meta = {
@@ -129,6 +138,7 @@ class StreetSurvey(unittest.TestCase):
             get.return_value = (Path(__file__), {"camera_type": "perspective"}, {})
             result = preview("100", E + 3, N)
             self.assertFalse(result["panorama"])
+            self.assertIsNone(result["positionShift"])
             self.assertIn("lens", result["photo"])
             pose.assert_called_once()
 

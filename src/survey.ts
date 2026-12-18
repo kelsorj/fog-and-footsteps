@@ -249,7 +249,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
     camera.disabled = true
     load.textContent = 'Loading photo…'
     try {
-      const { image, photo, yaw, panorama } = await data('photo/' + id + camera.value)
+      const { image, photo, yaw, panorama, positionShift } = await data('photo/' + id + camera.value)
       if (!photo || photo.license !== 'CC-BY-SA-4.0') throw Error('No licensed image')
       const img = new Image()
       img.alt = 'Nearby photo for review'
@@ -269,6 +269,17 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
         ' · Check the address.',
       )
       result.replaceChildren(projected ?? img, by)
+      // A corrected position may be more accurate. Warn without rejecting a
+      // potentially useful angle or moving it back to the recorded location.
+      if (Number.isFinite(positionShift) && positionShift >= 40) {
+        const hint = document.createElement('strong')
+        hint.className = 'alignment-warning'
+        hint.textContent =
+          'Recorded and computed camera positions differ by ' +
+          num(positionShift) +
+          ' m. Check the street and neighboring buildings against another view.'
+        by.prepend(hint)
+      }
       if (tilt && projected) {
         // Some panoramas were levelled before upload. Keep the mounted
         // canvas so this also works after starting the split comparison.
