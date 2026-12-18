@@ -1,6 +1,8 @@
 """The offline GPU runner receives no credentials. Exercise its job and receipt logic locally."""
 
 import json
+import subprocess
+import sys
 import tempfile
 import unittest
 from pathlib import Path
@@ -105,6 +107,24 @@ class Recovery(unittest.TestCase):
         self.archive.save([self.input], set(), {})
         self.archive.db.close()
         return (self.archive.path, self.world, self.out, {"manifest": d.digest(self.live)}, self.review)
+
+    def test_stalled_native_work_exits_and_normal_work_disarms_timer(self):
+        command = """
+import sys, time
+from remote.recover import watchdog
+watchdog(time.sleep, timeout=0.25)(float(sys.argv[1]))
+time.sleep(0.4)
+"""
+        for delay, expected in [(0, 0), (5, 1)]:
+            child = subprocess.run(
+                [sys.executable, "-c", command, str(delay)],
+                cwd=Path(__file__).parent,
+                capture_output=True,
+                timeout=4,
+            )
+            self.assertEqual(child.returncode, expected, child.stderr)
+            if expected:
+                self.assertIn(b"Timeout", child.stderr)
 
     def test_checkpoint_restart_and_sealed_delivery(self):
         args = self.prepare()

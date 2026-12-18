@@ -1,6 +1,7 @@
 """Resumable, offline pass over sealed survey inputs. Never edit a previous delivery."""
 
 import datetime as dt
+import faulthandler
 import fcntl
 import hashlib
 import json
@@ -42,6 +43,20 @@ def valid_wall(world, key, job):
         and job["a"] == ring[i]
         and job["b"] == ring[(i + 1) % len(ring)]
     )
+
+
+def watchdog(restore, timeout=180):
+    """Exit a stalled native call so systemd can resume at the last committed wall."""
+    def guarded(records):
+        # The native timer works even if an image or GPU operation holds the
+        # GIL. Keep it disarmed during SQLite writes and delivery checks.
+        faulthandler.dump_traceback_later(timeout, exit=True)
+        try:
+            return restore(records)
+        finally:
+            faulthandler.cancel_dump_traceback_later()
+
+    return guarded
 
 
 def recover(source, world, out, ticket, review, restore):
@@ -185,5 +200,5 @@ if __name__ == "__main__":
             out,
             json.loads(Path("/ticket.json").read_bytes()),
             json.loads(Path("/review.json").read_bytes()),
-            lambda records: restore(records, model),
+            watchdog(lambda records: restore(records, model)),
         )
