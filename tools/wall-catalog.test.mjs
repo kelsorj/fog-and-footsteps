@@ -1,0 +1,50 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { createHash } from 'node:crypto'
+import { readFileSync } from 'node:fs'
+
+const digest = (data) => createHash('sha256').update(data).digest('hex')
+
+test('The wall inspection matches the installed delivery and every recovery donor has credit', () => {
+  const marker = JSON.parse(readFileSync('public/world/revision.json'))
+  assert.match(marker.audit, /^[a-f0-9]{64}$/)
+  const data = readFileSync('public/world/photos.json')
+  const check = readFileSync('public/facades/audit/' + marker.audit + '.json')
+  assert.equal(digest(check), marker.audit)
+  const report = JSON.parse(check)
+  assert.equal(digest(data), report.manifest)
+  const { revision, summary, catalog } = JSON.parse(data)
+  assert.equal(revision, marker.revision)
+  assert.equal(report.revision, revision)
+  assert.equal(report.checked, summary.accepted)
+  assert.equal(marker.accepted, summary.accepted)
+
+  const seen = new Set()
+  const kept = new Set()
+  let recovered = 0
+  function checkCredit(key, credit) {
+    assert.ok(credit.by && credit.profile.startsWith('https://www.mapillary.com/app/user/') && credit.photo, key)
+    assert.equal(credit.license, 'CC-BY-SA-4.0', key)
+    assert.equal(credit.source, 'https://www.mapillary.com/app/?pKey=' + credit.photo, key)
+  }
+  for (const faces of Object.values(catalog)) {
+    for (const [key, face] of Object.entries(faces)) {
+      assert.ok(!seen.has(key), 'Duplicate wall ' + key)
+      seen.add(key)
+      if (face.recovery) {
+        recovered++
+        for (const donor of face.recovery.donors) checkCredit(key, donor)
+      }
+      const hidden = report.hidden[key]
+      if (hidden) assert.equal(hidden[0], face.photo, key)
+      else kept.add(key.split('-')[0])
+      if (report.masks[key]) assert.equal(report.masks[key][0], face.photo, key)
+    }
+  }
+  assert.equal(seen.size, report.checked)
+  assert.equal(recovered, summary.recovered ?? 0)
+  assert.equal(kept.size, report.buildings)
+  assert.equal(seen.size - Object.keys(report.hidden).length, report.kept)
+  for (const key of Object.keys(report.hidden)) assert.ok(seen.has(key), key)
+  for (const key of Object.keys(report.masks)) assert.ok(seen.has(key) && !report.hidden[key], key)
+})

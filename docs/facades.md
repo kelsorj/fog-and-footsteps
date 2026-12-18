@@ -48,6 +48,14 @@ Both the walking map and the photo viewer check the revision every 30 seconds wh
 
 For maintenance, use `ssh sparky systemctl --user status sf-photo-survey` and `ssh sparky journalctl --user -u sf-photo-survey -n 20`. The service unit and CUDA build script live under [tools/remote](../tools/remote). Run `sh tools/remote/build-gpu.sh` on Sparky after changing the projection kernel. Check the CPU and GPU paths with `node --experimental-strip-types tools/remote/test-project.mjs --gpu`. The Mac receiver uses `.cache/facades/pipeline/remote.json` to identify the original catalog, `first-delivered.json` for the first receipt, `survey-delivered.json` for the complete survey and `delivered.json` for final installation.
 
+### December 18 recovery delivery
+
+The recovery pass examined 90,211 wall candidates and supplied 20,499 new panels. The [inspection report](../public/facades/audit/0ff23713b280526613b54d3d5d58de52c6b2d4df2a531dae9eda6a961fe82473.json) evaluates the whole updated catalog, including adjacent panels. It retains 22,104 of 103,893 panels on 20,111 buildings before game overrides. It withholds 81,789 panels. Reason counts overlap.
+
+After overrides and the street survey's footprint exclusions, **20,100 of 176,347 footprints (11.40%)** have at least one eligible wall photo, up from 9,014. The survey uses this count for the photo filter. The [visual comparison log](city-survey.md) counts a building only after a separate side-by-side inspection. A photo can be eligible while its address, roof, entrances and even the wall alignment remain uncertain.
+
+The catalog, marker, report and WebP files travel together. Run `node --test tools/wall-catalog.test.mjs tools/world.test.mjs` to verify the catalog and report hashes, mask references, credits including recovery donors, wall geometry, files and dimensions. After installing on a running server, allow one minute for the survey to detect the marker.
+
 ### Selective retention and recovery
 
 The [archive](../tools/photo_archive.py) began at 45,614 processed cameras. Earlier discarded photos are unavailable to the offline pass. Each unmatched wall can retain up to six calibrated views, favoring quality and different angles. Partly cropped views can contribute pixels if their coverage is sufficient. One photo can serve multiple walls. A winning survey texture releases those references. The last reference releases the image for storage reuse.
