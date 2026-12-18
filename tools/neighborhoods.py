@@ -95,24 +95,41 @@ def building_plans(shells):
     return plans
 
 
-def low_structures(pages, lots):
+def low_structures(pages, lots, lidar=None):
     # Do not downgrade a tall building based solely on its median, which
     # can include a courtyard. Require an independent low first-return peak.
     confirmed = {}
+    small = {}
     for page in pages:
         for row in page:
             h = float(row.get("hgt_median_m") or 0)
             if not 0 < h <= 2 or not row.get("peak_1st_m") or not row.get("gnd_min_m"):
                 continue
-            peak = float(row["peak_1st_m"]) - float(row["gnd_min_m"])
+            peak = round(float(row["peak_1st_m"]) - float(row["gnd_min_m"]), 2)
+            key = row["sf16_bldgid"].split(".")[-1]
             if h <= peak <= 2:
-                confirmed[row["sf16_bldgid"].split(".")[-1]] = round(h, 2)
-    return {
-        b["id"]: confirmed[b.get("sourceId", b["id"])]
-        for b in lots
-        if b.get("sourceId", b["id"]) in confirmed
-        and math.isclose(b["top"] - b["base"], 9, abs_tol=0.01)
-    }
+                confirmed[key] = round(h, 2)
+            elif 2 < peak <= 2.6:
+                small[key] = round(h, 2)
+
+    result = {}
+    for b in lots:
+        if not math.isclose(b["top"] - b["base"], 9, abs_tol=0.01):
+            continue
+        key = b.get("sourceId", b["id"])
+        if key in confirmed:
+            result[b["id"]] = confirmed[key]
+        elif key in small and lidar and b["id"] in lidar:
+            # A low roof can have a ridge above 2 m. Only extend the rule
+            # to small footprints with independent support from 2023. The
+            # final column (model minus median) depends on this adjustment.
+            count, median, spread, _ = lidar[b["id"]]
+            if count < 8 or spread > 3 or not 0 <= median - b["base"] <= 3:
+                continue
+            ring = sh.Polygon(b["p"])
+            if ring.is_valid and 0 < ring.area <= 30:
+                result[b["id"]] = small[key]
+    return result
 
 
 def pier_access(survey, line):

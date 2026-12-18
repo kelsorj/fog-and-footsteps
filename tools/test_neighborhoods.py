@@ -33,6 +33,26 @@ class NeighborhoodPlans(unittest.TestCase):
         )
         self.assertEqual(low_structures(pages, lots), {"a": 0.3, "part": 0.3, "f": 2})
 
+    def test_small_roof_needs_a_low_peak_and_independent_lidar_support(self):
+        def resolve(peak=12.4, area=8, n=10, median=11.7, spread=1.4, top=19):
+            pages = [[{
+                "sf16_bldgid": "sf.0172628", "gnd_min_m": "10",
+                "hgt_median_m": "1.95", "peak_1st_m": str(peak),
+            }]]
+            lot = {"id": "0172628", "base": 10, "top": top,
+                   "p": [[0, 0], [area / 2, 0], [area / 2, 2], [0, 2]]}
+            return low_structures(pages, [lot], {"0172628": [n, median, spread, 7.3]})
+
+        self.assertEqual(resolve(), {"0172628": 1.95})
+        self.assertEqual(resolve(peak=12.61), {})
+        self.assertEqual(resolve(area=31), {})
+        self.assertEqual(resolve(top=15), {})
+        self.assertEqual(resolve(n=7), {})
+        self.assertEqual(resolve(n=0, median=None, spread=None), {})
+        self.assertEqual(resolve(median=13.1), {})
+        self.assertEqual(resolve(median=9), {})
+        self.assertEqual(resolve(spread=3.1), {})
+
     def test_eve_keeps_a_court_and_crossing_on_the_slope(self):
         shapes = {
             1569608993: sh.box(325, 4536, 391, 4640),

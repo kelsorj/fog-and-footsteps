@@ -2,6 +2,7 @@
 © OpenStreetMap contributors, ODbL. All heights are metres in the game datum.
 """
 
+import gzip
 import json
 from collections import defaultdict
 from pathlib import Path
@@ -436,7 +437,8 @@ data["headlands"] = headlands()
 data["harbor"] = harbor.record()
 data["sunnydale"] = sunnydale.plan()
 data["housing"] = neighborhoods.building_plans(housing)
-data["low"] = neighborhoods.low_structures(city_pages(), low_candidates)
+lidar = json.loads(gzip.decompress(Path("public/audit/lidar.json.gz").read_bytes()))
+data["low"] = neighborhoods.low_structures(city_pages(), low_candidates, lidar)
 data["omit"] = [
     *neighborhoods.OMIT,
     *parkway.OMIT,

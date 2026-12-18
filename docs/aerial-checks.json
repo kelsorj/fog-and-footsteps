@@ -39,7 +39,12 @@
       "photo": "67bcdff0d5eed7bac04ca8606bb7f8bec473ac82a4b104422de50329f69a2cec",
       "outline": "24c574e3705b0b211ec8b074df41097b50faf72a42fe00f951de3ca0480ba2ac",
       "model": "9246427ebea0572417e3bda358ea069feee2a36693bfb5aba92f59f011b4a247",
-      "note": "The south part of the outline reaches a pale east-west band and the north part is dark. The detached game roof has a much longer shadow than adjacent structures. Check its height."
+      "note": "The south part of the outline reaches a pale east-west band and the north part is dark. The detached game roof has a much longer shadow than adjacent structures. Check its height.",
+      "recheck": {
+        "revision": "low-roofs-2",
+        "model": "d5ca8ecbc3f9be243a7558397fbba5510497fdd91ef3e30b6dbefa110aef9085",
+        "note": "The long shadow reaching northeast has shortened to the yard around the 1.85 m cap."
+      }
     },
     {
       "id": "0169924",
@@ -147,7 +152,12 @@
       "photo": "d9e5729ffeca814efcd154cd76a01b55e004e2003a959c1897594b53c7f6c629",
       "outline": "1f10895fad9b2cba1ce00574b7e19b3adb11997d3ad83d06fd34000be815e54a",
       "model": "126787a6da59f966fa778db603457e1ce8aa715f4370b431f5590a648324d25c",
-      "note": "The small L-shaped roof in the model sits in a larger gray patch. The aerial view does not resolve its inside corner."
+      "note": "The small L-shaped roof in the model sits in a larger gray patch. The aerial view does not resolve its inside corner.",
+      "recheck": {
+        "revision": "low-roofs-2",
+        "model": "f7455876bfc11445771018c8419032c91d6240fcd4cd4183196337286b50a286",
+        "note": "The L-shaped cap remains at 0.94 m. The shadow from the southern neighbor no longer reaches it."
+      }
     },
     {
       "id": "0172628",
@@ -156,7 +166,12 @@
       "photo": "3a3b3701436239fffca4142e4704529feeac810065fed1d13436a33ad1241f7b",
       "outline": "5bc0f17c63ac19c039d95b198df6f0cc1bae08cbc851b802b6df81a92856bd4e",
       "model": "db042a66dfc78b536f38130059072f5881d6190785431fe9dfed1bd4e5cbd4cb",
-      "note": "A dark gray patch sits behind the broad light row. The edges of the small game roof are indistinct in this shadow."
+      "note": "A dark gray patch sits behind the broad light row. The edges of the small game roof are indistinct in this shadow.",
+      "recheck": {
+        "revision": "low-roofs-2",
+        "model": "f1e4f1bbdfdae58d0fbde3195eb5eb24a64acada0da2abbea46847d41ab04f30",
+        "note": "The 1.95 m cap casts a short shadow and the northern yard is clear."
+      }
     },
     {
       "id": "0173839",
@@ -165,7 +180,12 @@
       "photo": "825e3837f150a23f9e0114d8b63337927dd4c852768531496f8764e58ec3f1f4",
       "outline": "37a6504fc9d0683f392f371f9640cbb1e16504a15a40d7c92cdd0e9c54c9de52",
       "model": "01a02476654d4d741b985de55adab108b367462b078c21dd1b9b062cc18a1e34",
-      "note": "The rectangle behind the house overlaps both gray and dark pixels. The image does not show the narrow gap between the two game roofs clearly."
+      "note": "The rectangle behind the house overlaps both gray and dark pixels. The image does not show the narrow gap between the two game roofs clearly.",
+      "recheck": {
+        "revision": "low-roofs-2",
+        "model": "7b99009c6af06e45e59a3f55d250facd2f8370c8d53893a45fbf322bf3d78921",
+        "note": "The short shadow at 1.71 m leaves a light gap between the two roofs."
+      }
     },
     {
       "id": "0174859",

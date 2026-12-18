@@ -9,6 +9,23 @@ import { alignmentWarning, frameHeight, gridCos, gridSin, horizon, roofCamera, s
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
 
+test('The survey measures the same low roofs as the game on 44th Avenue', () => {
+  const { low } = JSON.parse(readFileSync('public/world/open-spaces.json'))
+  const elevation = JSON.parse(gunzipSync(readFileSync('public/audit/lidar.json.gz')))
+  assert.equal(Object.keys(low).length, data.summary.shallow)
+  for (const [id, tile, height] of [
+    ['0174227', '-36_17', 1.85],
+    ['0172628', '-37_18', 1.95],
+    ['0173839', '-37_18', 1.71],
+    ['0167618', '-37_18', 0.94],
+  ]) {
+    const { base } = JSON.parse(readFileSync('public/world/' + tile + '.json')).b.find((b) => b.id === id)
+    const [, median, , delta] = elevation[id]
+    assert.equal(low[id], height)
+    assert.ok(Math.abs(delta - (base + height - median)) < 0.011, id)
+  }
+})
+
 test('Aerial and game crops share their center, north and scale on 44th Avenue', () => {
   // tools/geo.py utm(-9025, 4511)
   const east = 543852.8670339548

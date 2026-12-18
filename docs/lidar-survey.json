@@ -6,16 +6,16 @@
   "firstReturns": 4503604,
   "results": {
     "mixed heights": 136985,
-    "within tolerance": 36513,
-    "check elevation": 2638,
+    "within tolerance": 37455,
+    "check elevation": 1696,
     "no sample": 198,
     "sparse": 13
   },
   "withoutStreetLead": {
-    "within tolerance": 3267,
+    "within tolerance": 3763,
     "mixed heights": 8611,
     "no sample": 38,
-    "check elevation": 1006,
+    "check elevation": 510,
     "sparse": 5
   }
 }

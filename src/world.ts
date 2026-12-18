@@ -435,7 +435,8 @@ function architecture(
   // structures at the east portal start on its roof, above the tunnel.
   const rise = item.top - item.base
   const onPortal = id === '0163154' || id === '0161716'
-  if (rise <= 2 || onPortal) {
+  // Subtracting elevations can put an exact 2 m cap a few ulps above 2.
+  if (rise <= 2.000001 || onPortal) {
     const ys = p.map(([x, z]) => batch.at(x, z))
     const lo = onPortal ? 54.75 : Math.min(...ys) - 0.12
     const hi = onPortal ? 58 : Math.max(...ys) + rise

@@ -33,8 +33,13 @@ def read(file):
 
 def footprints(*, include_tops=False):
     records = []
+    low = read(WORLD / "open-spaces.json")["low"]
     for key in read(WORLD / "index.json")["tiles"]:
-        records.extend(read(WORLD / (key + ".json"))["b"])
+        for lot in read(WORLD / (key + ".json"))["b"]:
+            # Match the same shallow structures used by the game and skyline.
+            if lot["id"] in low:
+                lot["top"] = round(lot["base"] + low[lot["id"]], 2)
+            records.append(lot)
     for tile in read(DISTRICT / "district.json")["tiles"]:
         records.extend(read(DISTRICT / (tile["id"] + ".json"))["buildings"])
     # Two legacy district lots have separate rings under a common survey ID.
@@ -50,7 +55,7 @@ def footprints(*, include_tops=False):
     return (
         ids,
         np.array([sh.Polygon(b["p"]) for b in records]),
-        np.array([b["top"] - b["base"] for b in records]),
+        np.round([b["top"] - b["base"] for b in records], 2),
         *((np.array([b["top"] for b in records]),) if include_tops else ()),
     )
 
