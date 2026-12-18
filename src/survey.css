@@ -328,7 +328,13 @@ footer {
 #reference canvas {
   background: #09141d;
 }
-#checks {
+#reference .alignment-warning {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+#checks,
+#reference .alignment-warning {
   color: #ffc99b;
 }
 #checks:empty {

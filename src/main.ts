@@ -1535,7 +1535,13 @@ async function boot() {
       sun.position.set(x - 114, y + 138, z + 68)
       sun.shadow.needsUpdate = true
       renderer.render(city, view)
-      return canvas.toDataURL('image/png')
+      // Use the same footprint test as shift-click, after rendering has
+      // updated the camera matrices. This cannot establish photo alignment.
+      const centerBuilding = pickBuilding(view, 0, 0, [
+        ...world.cores,
+        ...Array.from(world.loaded.values()).flatMap((tile) => tile.data.b),
+      ])
+      return { image: canvas.toDataURL('image/png'), centerBuilding }
     }
     Object.assign(window, { surveySnapshot })
     return

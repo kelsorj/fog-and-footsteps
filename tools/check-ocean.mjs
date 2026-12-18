@@ -355,7 +355,7 @@ try {
       date: '2025-08-23',
       license: 'CC-BY-SA-4.0',
     }
-    await r.fulfill({ json: { photo, image, panorama: true, yaw: -0.49433 } })
+    await r.fulfill({ json: { photo, image, panorama: true, yaw: by === 'Second' ? 2.64726 : -0.49433 } })
   })
   await p.goto(url + 'survey.html#12550202/0002522')
   await p.reload()
@@ -387,10 +387,15 @@ try {
     document.querySelector('#reference figcaption')?.textContent.startsWith('Second '),
   )
   assert.equal(await p.locator('#reference img').count(), 0)
+  await p.getByRole('button', { name: 'Compare 3D from here' }).click()
+  const warning = p.locator('#reference .alignment-warning')
+  await warning.waitFor()
+  assert.match(await warning.innerText(), /0002522/)
   await camera.selectOption('')
   await p.waitForFunction(() =>
     document.querySelector('#reference figcaption')?.textContent.startsWith('Primary '),
   )
+  assert.equal(await warning.count(), 0)
   assert.equal(await p.evaluate(() => document.body.scrollWidth <= innerWidth), true)
   assert.deepEqual(errors, [])
   console.log('Ocean Avenue review and street checks passed')

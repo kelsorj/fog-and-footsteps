@@ -1,5 +1,5 @@
 import { differences, inspected, needsAngle, obstructed, revisited, showComparison } from './visualAudit'
-import { frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
+import { alignmentWarning, frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
 import { projectPhoto, type CameraPose } from './projection'
 import { sites } from './buildingReview'
 import { photoVersion, loadWalls, wallUrl, type Face } from './wallPhotos'
@@ -185,7 +185,13 @@ function splitView(reference: HTMLCanvasElement, model: HTMLImageElement) {
   pair.append(reference)
 }
 
-function compare(section: HTMLElement, photo: CameraPose, yaw: number, reference: HTMLCanvasElement) {
+function compare(
+  section: HTMLElement,
+  id: string,
+  photo: CameraPose,
+  yaw: number,
+  reference: HTMLCanvasElement,
+) {
   const load = button('Compare 3D from here', false, async () => {
     load.disabled = true
     load.textContent = 'Rendering this view…'
@@ -193,12 +199,20 @@ function compare(section: HTMLElement, photo: CameraPose, yaw: number, reference
       const render = await renderer()
       if (!load.isConnected) return
       const img = new Image()
-      img.src = await render({ x: photo.x, z: photo.z, yaw })
+      const { image, centerBuilding } = await render({ x: photo.x, z: photo.z, yaw })
+      img.src = image
       img.alt = 'Current 3D model from the same camera coordinates'
       await img.decode()
       if (!load.isConnected) return
       const caption = document.createElement('figcaption')
       caption.textContent = 'Current model · approximate lens and mounting height'
+      const warning = alignmentWarning(id, centerBuilding)
+      if (warning) {
+        const hint = document.createElement('strong')
+        hint.className = 'alignment-warning'
+        hint.textContent = warning
+        caption.prepend(hint)
+      }
       load.replaceWith(img, caption)
       splitView(reference, img)
     } catch (error) {
@@ -251,7 +265,7 @@ function previewLink(id: string, outside: boolean, alternates = 0) {
       result.replaceChildren(projected ?? img, by)
       if (outside)
         by.append(' This footprint is outside the base terrain. Check map coverage before comparing in 3D.')
-      else if (projected) compare(result, photo, yaw, projected)
+      else if (projected) compare(result, id, photo, yaw, projected)
     } catch {
       load.textContent = 'Photo unavailable · retry'
     } finally {

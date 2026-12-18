@@ -4,14 +4,26 @@ import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { lookup, roofTone, storyRows } from '../src/roofTones.ts'
 import { parcelFront } from '../src/parcelFront.ts'
+import { alignmentWarning } from '../src/surveyCamera.ts'
 
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
 
+test('Warn when the selected building differs from the model at the center of the frame', () => {
+  assert.match(alignmentWarning('0023345', '0026195'), /0026195.*0023345/)
+  assert.match(alignmentWarning('0023345'), /No building.*0023345/)
+  assert.equal(alignmentWarning('0023345', '0023345'), '')
+  assert.equal(alignmentWarning('9378000/N/W/3', '0023345'), '')
+})
+
 test('Visual comparisons resolve to the exact footprint on the surveyed block', () => {
   const blocks = new Map(data.segments.map((s) => [String(s[0]), s[10]]))
   for (const { segment, id } of JSON.parse(readFileSync('docs/visual-audit.json')).entries) {
-    if (segment) assert.ok(blocks.get(segment)?.some(([key]) => key === id), segment + '/' + id)
+    if (segment)
+      assert.ok(
+        blocks.get(segment)?.some(([key]) => key === id),
+        segment + '/' + id,
+      )
   }
 })
 

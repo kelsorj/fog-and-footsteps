@@ -11,7 +11,7 @@ const buildings = ['-33_21', '-33_22', '-18_14'].flatMap(
   (key) => JSON.parse(readFileSync('public/world/' + key + '.json')).b,
 )
 
-test('Every member of ten surveyed segments has its own photo comparison', () => {
+test('Every member of sixteen surveyed segments has its own photo comparison', () => {
   for (const cnn of [
     '4145000',
     '4146000',
@@ -23,6 +23,12 @@ test('Every member of ten surveyed segments has its own photo comparison', () =>
     '9378000',
     '6122000',
     '6784000',
+    '13587000',
+    '5285000',
+    '5286000',
+    '5287000',
+    '6119000',
+    '6120000',
   ]) {
     const views = entries.filter((e) => e.segment === cnn)
     assert.deepEqual(new Set(views.map((e) => e.id)), new Set(members(cnn)))
