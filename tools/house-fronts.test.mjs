@@ -50,15 +50,27 @@ test('Every member of twenty-nine surveyed segments has its own photo comparison
   }
 })
 
-test('All 98 Eucalyptus Drive assignments have comparisons, with follow-ups on both revised blocks', () => {
-  const blocks = segments.filter(([, name]) => name === 'EUCALYPTUS DR')
-  const assigned = new Set()
-  for (const [cnn] of blocks) {
-    const actual = entries.filter((e) => e.segment === cnn).map((e) => e.id)
-    assert.deepEqual(new Set(actual), new Set(members(cnn)), cnn)
-    for (const id of actual) assigned.add(id)
-  }
-  assert.equal(assigned.size, 98)
+for (const [street, count] of [
+  ['EUCALYPTUS DR', 98],
+  ['CLEARFIELD DR', 59],
+  ['GELLERT DR', 60],
+  ['EVERGLADE DR', 36],
+  ['SPRINGFIELD DR', 47],
+  ['RIVERTON DR', 66],
+]) {
+  test(`All ${count} assignments on ${street} have recorded comparisons`, () => {
+    const assigned = new Set()
+    for (const [cnn, name] of segments) {
+      if (name !== street) continue
+      const actual = entries.filter((e) => e.segment === cnn).map((e) => e.id)
+      assert.deepEqual(new Set(actual), new Set(members(cnn)), cnn)
+      for (const id of actual) assigned.add(id)
+    }
+    assert.equal(assigned.size, count)
+  })
+}
+
+test('Both revised Eucalyptus Drive blocks have follow-ups from multiple angles', () => {
   for (const cnn of ['5283000', '5284000']) {
     for (const id of members(cnn)) {
       const pairs = entries.filter((e) => e.segment === cnn && e.id === id)

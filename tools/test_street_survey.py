@@ -14,7 +14,7 @@ from scipy.spatial import cKDTree
 from scipy.spatial.transform import Rotation
 from side_survey import select_frames, stations
 from story_survey import decision
-from street_angles import add_angle, faces_wall
+from street_angles import add_angle, faces_wall, fill_weak_angles
 from street_preview import preview, upright_camera
 from street_survey import (
     additional_sightlines,
@@ -277,6 +277,66 @@ class StreetSurvey(unittest.TestCase):
             add_angle(selected, points, camera, x, 0, (117, -93))
         self.assertEqual([a[0] for a in selected], ["9007199254740993", "4", "5"])
         np.testing.assert_allclose(selected[0][1:], utm(117, -93), atol=0.006, rtol=0)
+
+    def test_springfield_clipped_edge(self):
+        # The original 1.5 m strip subtends only 2.59 degrees. The whole
+        # garage leaves the frame, but a 1.75 m strip just fits.
+        lot = sh.Polygon(
+            [
+                (-7911.67, 5366.05),
+                (-7911.27, 5362.41),
+                (-7924.86, 5361.05),
+                (-7925.78, 5369.38),
+                (-7909.4, 5371.09),
+                (-7908.94, 5366.31),
+            ]
+        )
+        args = (
+            np.array([lot]),
+            [0],
+            np.array([[-7902.83, 5381.79]]),
+            np.array([42]),
+            np.array([356.0633]),
+            lambda p: np.zeros(len(p)),
+        )
+        self.assertFalse(panel_views(*args, {}))
+        aim = {}
+        self.assertEqual(panel_views(*args, aim, edge_widths=(1.5, 1.75)), {0: 42})
+        np.testing.assert_allclose(aim[0], [545093.75, 4176319.03], atol=0.006, rtol=0)
+
+    def test_weak_angles_skip_ineligible_cameras_and_preserve_existing_views(self):
+        def lookup(weak="1", prior=(), blocked=False):
+            views = {"lot": list(prior)}
+            candidates = np.array(
+                [
+                    (1, 15, 0, True),
+                    (2, 12, 0, True),
+                    (3, 10, 0, True),
+                    (4, 8, 0, False),
+                    (9007199254740993, 0, 0, False),
+                ],
+                dtype=[("id", "i8"), ("x", "f8"), ("z", "f8"), ("pano", "?")],
+            )
+            polys = [sh.box(25, -3, 30, 3)]
+            if blocked:
+                polys.append(sh.box(18, -6, 19, 6))
+            fill_weak_angles(
+                ["lot"],
+                np.array(polys),
+                {"lot": weak},
+                views,
+                {"lot": [("1", 15, 0)]},
+                {("lot", "3")},
+                candidates,
+                np.array([0, 0, 0, -1, 80.96]),
+                lambda p: np.zeros(len(p)),
+            )
+            return views["lot"]
+
+        self.assertEqual([v[0] for v in lookup()], ["9007199254740993"])
+        self.assertFalse(lookup(blocked=True))
+        self.assertFalse(lookup(weak="stale"))
+        self.assertEqual(lookup(prior=[["existing", 7, 8]]), [["existing", 7, 8]])
 
     def test_visibility(self):
         p = np.array([sh.box(10, -3, 15, 3), sh.box(5, -1, 6, 1)])

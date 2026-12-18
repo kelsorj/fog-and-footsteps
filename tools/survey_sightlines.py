@@ -30,7 +30,7 @@ def in_frame(toward, headings, half_angle=30):
     )
 
 
-def panels(polys, missing, subdivide=False):
+def panels(polys, missing, subdivide=False, edge_widths=(1.5,)):
     for i in missing:
         ring = polys[i].exterior
         orientation = -1 if ring.is_ccw else 1
@@ -62,8 +62,12 @@ def panels(polys, missing, subdivide=False):
             for t in np.linspace(0.15 + width / 2, length - 0.15 - width / 2, count):
                 yield i, a + tangent * t, normal, tangent * width / 2
             if length > 2.5:
-                for t in (0.9, length - 0.9):
-                    yield i, a + tangent * t, normal, tangent * 0.75
+                for size in edge_widths:
+                    if size >= width:
+                        continue
+                    inset = 0.15 + size / 2
+                    for t in (inset, length - inset):
+                        yield i, a + tangent * t, normal, tangent * size / 2
 
 
 def upper_panels(obstacles, fans, source, end, half, owner, heading, at, tops):
@@ -104,7 +108,18 @@ def upper_panels(obstacles, fans, source, end, half, owner, heading, at, tops):
 
 
 def panel_views(
-    polys, missing, cameras, keys, heading, at, aim, *, subdivide=False, tops=None
+    polys,
+    missing,
+    cameras,
+    keys,
+    heading,
+    at,
+    aim,
+    *,
+    subdivide=False,
+    tops=None,
+    edge_widths=(1.5,),
+    allow=None,
 ):
     """Find additional close or set-back panels without relaxing the camera FOV.
     Require the whole patch (>=1.5 m and >=3 degrees) to be unobstructed.
@@ -113,7 +128,7 @@ def panel_views(
     obstacles = sh.STRtree(polys)
     tree = cKDTree(cameras)
     results = {}
-    stream = iter(panels(polys, missing, subdivide))
+    stream = iter(panels(polys, missing, subdivide, edge_widths))
     while group := list(itertools.islice(stream, 384)):
         owner, mid, normal, half = map(np.asarray, zip(*group))
         width = 2 * np.linalg.norm(half, axis=1)
@@ -171,6 +186,8 @@ def panel_views(
         for j in np.flatnonzero(ok):
             ix = owner[k[j]]
             if ix not in results or results[ix][0] < score[j]:
+                if allow is not None and not allow(ix, c[j]):
+                    continue
                 results[ix] = (score[j], keys[c[j]])
                 aim[ix] = [round(float(v), 2) for v in utm(*mid[k[j]])]
     return {i: key for i, (_, key) in results.items()}
