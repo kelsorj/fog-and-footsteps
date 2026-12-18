@@ -32145,7 +32145,12 @@
       "photo": "31a1feebc70c407be009e1f1be7f8f802b8ed8f1eea3aaa8c04878a98794fb2a",
       "model": "32a625f5d216037e0ee2868e61cf73a6e8d8e2656c8f7b747d0db8ac858ce28d",
       "finding": "mismatch",
-      "note": "Red house with two garage doors, stepped upper projections and white trim. Three columns of windows and one small door rendered."
+      "note": "Red house with two garage doors, stepped upper projections and white trim. Three columns of windows and one small door rendered.",
+      "recheck": {
+        "model": "c41ff93e33c7f4c916fc24ef936f63ea5902da5f78102120e560c40327d747f4",
+        "revision": "sylvan-1",
+        "note": "Red stepped front, twin garage doors and grass dividers now visible. White surround at the upper right and side stair need more detail."
+      }
     },
     {
       "id": "0063019",
@@ -32158,7 +32163,12 @@
       "photo": "6a0408b3545dbaccf27d398df2019f7e2985ed5432e0772603123950af183884",
       "model": "4c1c9b4f2b8b603639855a71c9245dbf903a7a44ea3857b2f253ff754c5d54f4",
       "finding": "mismatch",
-      "note": "Two beige garage doors under projecting upper windows with stone-colored band and side steps. Replaced with single pedestrian door and flat windows."
+      "note": "Two beige garage doors under projecting upper windows with stone-colored band and side steps. Replaced with single pedestrian door and flat windows.",
+      "recheck": {
+        "model": "a0f982ade818487e2d543a0fbe2d84898b1f9ad58b54e0bb6a51d539316eea10",
+        "revision": "sylvan-1",
+        "note": "Tan band, strip of grass and two upper window bays now present. Stairs and railings at right are missing."
+      }
     },
     {
       "id": "0070394",
@@ -32171,7 +32181,12 @@
       "photo": "bb3c43983537ef9fe1fe79517823fa69e338269d86702ebe1bd056a88e0a3ec0",
       "model": "5ae67a557b337a2016dcdeaa5963a2137592d231a4300b087f1eccd230acd8fc",
       "finding": "mismatch",
-      "note": "Twin white garage doors, pink horizontal trim and offset upper roof. Render uses green wall with two ground windows."
+      "note": "Twin white garage doors, pink horizontal trim and offset upper roof. Render uses green wall with two ground windows.",
+      "recheck": {
+        "model": "9a2df38920edf0bc7563d155f907b2bc80bd6f263a85c4006089310b61d24579",
+        "revision": "sylvan-1",
+        "note": "Red-edged drive strips, pink band, two upper windows and light garage panels visible. Corner blocks and roof tiles are simplified."
+      }
     },
     {
       "id": "0063656",
@@ -32184,7 +32199,12 @@
       "photo": "1fbed3bd925e38a9c04da4a26e35cca5ae90e603aa2cfb4329317b0aff1f25af",
       "model": "3fa85997d8cc7ea0470ab75c84ca4dec2d46444bf7adc1b410340bed838de232",
       "finding": "mismatch",
-      "note": "Two wide upper windows below offset gables with two garages behind parked cars. Model has three narrow bays and no garage doors."
+      "note": "Two wide upper windows below offset gables with two garages behind parked cars. Model has three narrow bays and no garage doors.",
+      "recheck": {
+        "model": "bc08319584c7b5f94cdbcd74bc333d61a6f3c271162c593906d6ffcec44eda27",
+        "revision": "sylvan-1",
+        "note": "Two garage doors and large upper windows now visible. This angle cuts off the gable tips. Cars hide much of the reference."
+      }
     },
     {
       "id": "0067700",
@@ -32223,7 +32243,12 @@
       "photo": "b598c114bcbfe13f1ae1f20a37a3be503dca8a6bb7afbd55d7b0145b3b402ea4",
       "model": "7f63383467447ebeb14afb3803735198a2ac4481d858643d9c623465abdcdb02",
       "finding": "mismatch",
-      "note": "Two garages separated by a large clipped shrub under paired wide upper windows. Game has pedestrian entry and dark windows at ground level."
+      "note": "Two garages separated by a large clipped shrub under paired wide upper windows. Game has pedestrian entry and dark windows at ground level.",
+      "recheck": {
+        "model": "038dfd0905434897083f528739ad9b7b757816a75a9015525468672e66156ecd",
+        "revision": "sylvan-1",
+        "note": "Two garage doors and three tall shrubs now visible. Check hedge volume and shutter proportions."
+      }
     },
     {
       "id": "0064750",
@@ -32236,7 +32261,12 @@
       "photo": "1800d766a2dd172bd75ea17200bcd9e852ca26e69298d62a8687124553e24b3c",
       "model": "b6e9fd027f55162012aef22ba737bc953fcc17b3c58a6652c9ea37ab082fd62a",
       "finding": "mismatch",
-      "note": "Blue balcony band above two white garages with patterned drive strips. Model gives it a flat brown front with narrow door."
+      "note": "Blue balcony band above two white garages with patterned drive strips. Model gives it a flat brown front with narrow door.",
+      "recheck": {
+        "model": "6c09ac10976b4d5b8430feb0fa7c4cbb571cbedc748ed4a1812c921132c22cc2",
+        "revision": "sylvan-1",
+        "note": "The camera points one house north in the photo. Counting from Ocean puts yellow and blue at 0062298, followed by the tan shingled pair here. Model shows the blue band at left."
+      }
     },
     {
       "id": "0069522",
@@ -32249,7 +32279,12 @@
       "photo": "3f495b3e74faec7c7a272b494e155fac20df3a861f8a07a922699db5c2dc28ef",
       "model": "b49d76bc6dbb4b3e60d47d70e3bdcf9ca5ff0e88416b7c94554db688c63d3be7",
       "finding": "partial",
-      "note": "Pair of white houses separated by evergreen, two side-by-side driveways at right. Check which portion of rendered row includes both bays."
+      "note": "Pair of white houses separated by evergreen, two side-by-side driveways at right. Check which portion of rendered row includes both bays.",
+      "recheck": {
+        "model": "f780f2eddfcac311ad5cdd70f15a6d3a7fb4182e828435c9a9f3896e856d6597",
+        "revision": "sylvan-1",
+        "note": "Balcony and two white garage doors now visible left of the clipped shrubs. Tall evergreen and roof color remain unresolved."
+      }
     },
     {
       "id": "0172302",
@@ -32275,7 +32310,12 @@
       "photo": "d42d83542cd5ce87c8dea0b89838d6b3bf0590e65d6b2b08792de4af12ebede5",
       "model": "5fc3ab5bc2891ab821f1163fcc3542ff4f7ce46a08619f9682b15be2a7fe058e",
       "finding": "mismatch",
-      "note": "Twin dark garage openings under staggered pale gray gables. Two green projections with ordinary doors in game."
+      "note": "Twin dark garage openings under staggered pale gray gables. Two green projections with ordinary doors in game.",
+      "recheck": {
+        "model": "a1bdc1462690681c553ecae1bbcaf20b6a2148ed5f63751884323e02508e3e45",
+        "revision": "sylvan-1",
+        "note": "Two dark garage doors and two gables now clear, with planting on the divider. Roof ridges and crosswalk sign need checking."
+      }
     },
     {
       "id": "0090213",
@@ -32288,7 +32328,12 @@
       "photo": "ded819731fa72c13de07ef43642973c39f297163e0ab8db6fbc171d52b03f28b",
       "model": "5939ff10a49e64e114954b3c3681e80f9d8dda07c59fbe8d6ecda982f87b8017",
       "finding": "mismatch",
-      "note": "Two garages below offset shingled and white bays, with entry steps at left. Game only has single narrow doors."
+      "note": "Two garages below offset shingled and white bays, with entry steps at left. Game only has single narrow doors.",
+      "recheck": {
+        "model": "99eec8c57a572b87fa587ca722202f86573d5cae8114ebb549f6d6f016514c49",
+        "revision": "sylvan-1",
+        "note": "Primary image centers on the previous tan pair. White gable is at far right of the photo. Single garage and red brick base now appear here. Check alternate 1."
+      }
     },
     {
       "id": "0084830",
@@ -32301,7 +32346,12 @@
       "photo": "acec817f858f9f19472b492e7b92b332e20adb0b988b19d66646fed8b2222c70",
       "model": "9c6a728464e36f589ae1b1adc8d859ba9232acec422ac0c63d1dd51d91686467",
       "finding": "partial",
-      "note": "White house with raised front over red masonry base, chimney and steps beside gray garage. Confirm lot assignment near side path."
+      "note": "White house with raised front over red masonry base, chimney and steps beside gray garage. Confirm lot assignment near side path.",
+      "recheck": {
+        "model": "3ce5b84dfd7f896b1ed1fcb4c3e0a27e64f9b244b69331570b0ed26d95a9504a",
+        "revision": "sylvan-1",
+        "note": "Green wing with recessed garage now follows the white house and red base. Photo includes both houses, with the white one nearer the center."
+      }
     },
     {
       "id": "0087862",
@@ -32340,7 +32390,12 @@
       "photo": "43cbdcd155a92261f88bae08179aa64f81c3caf13341e54357d1395d6122584b",
       "model": "fe8799adb421a8d76e012bdc2434093e03357b8e50050e66970fb57887f77b42",
       "finding": "partial",
-      "note": "Dark vertical cladding alongside pale upper window over planted lawn. Check alignment with the attached garage and side stairs."
+      "note": "Dark vertical cladding alongside pale upper window over planted lawn. Check alignment with the attached garage and side stairs.",
+      "recheck": {
+        "model": "f7b3896f32d50d80aabcce6f661b1bbafb92fce9a50d44f8f096d8a6dd626485",
+        "revision": "sylvan-1",
+        "note": "Off-white single garage now between green and pink houses. Reference shows this garage at right. Darker planting still missing."
+      }
     },
     {
       "id": "0032244",
@@ -32366,7 +32421,12 @@
       "photo": "9e60e0d9df747e5f922b3e26aef48bc3baafc675387f7291cb1c9f7ee7d5408e",
       "model": "db1f609a84001531bacaba3ac4863bca843da61923029c6118dedc6bb32af06e",
       "finding": "partial",
-      "note": "White stepped front with clipped hedges at base and driveway at left. Trees hide the corresponding model center."
+      "note": "White stepped front with clipped hedges at base and driveway at left. Trees hide the corresponding model center.",
+      "recheck": {
+        "model": "791ac1b9823e71343ab582f3355c43e939620aff55f5e7ce670cc69803e81e06",
+        "revision": "sylvan-1",
+        "note": "Pink house with balcony and gable follows the white garage house. Street trees obscure the revised balcony. Check tree position."
+      }
     },
     {
       "id": "0080561",
@@ -32392,7 +32452,12 @@
       "photo": "62096503d68fb03ce0eccdda27be2591e41e4e4b528909383f21fc5050f2b510",
       "model": "7aede069bd53e0a57268eb609ac2de886f677876bcfd5707b6dca000472c3bcb",
       "finding": "mismatch",
-      "note": "Pink two-part frontage with garage below small balcony and gabled window wing. Model shows a brown square bay with windows at ground level."
+      "note": "Pink two-part frontage with garage below small balcony and gabled window wing. Model shows a brown square bay with windows at ground level.",
+      "recheck": {
+        "model": "de3f30f0dc6aedd190762c655e2b29a24dcacc6c2b1349ee223cf77d15b7c2b5",
+        "revision": "sylvan-1",
+        "note": "Blue split roof, shuttered bay and single garage after the pink house. The photo centers on pink. Use alternate 1 for the blue front."
+      }
     },
     {
       "id": "0023808",
@@ -32548,7 +32613,849 @@
       "photo": "10bebd72a1030a87d08b2159a5f7f91ac532d6ce089cd21379b0ae66e28abe41",
       "model": "f1e4606d245f1fa48ecd3de553ff7e8dfabc22550b439da8893e4cedd159c887",
       "finding": "partial",
-      "note": "Right row has two garages under projecting windows beside a dark raised bay, but steep angle limits lot identification."
+      "note": "Right row has two garages under projecting windows beside a dark raised bay, but steep angle limits lot identification.",
+      "recheck": {
+        "model": "df6da93acf4e3a6164b5a2842d9d27a2dfbf1783f19d757d78925ec2aeb7881e",
+        "revision": "sylvan-1",
+        "note": "Looking north, blue trim on the yellow house now lies beyond the white gable and tan pair on right. The angle limits panel checks."
+      }
+    },
+    {
+      "id": "0032244",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 0,
+      "date": "2016-11-11",
+      "source": "8b376c4dabe90134847b257a958161751239c09ea19ec410fdfcb1f5c910e552",
+      "yaw": -2.4900437,
+      "photo": "451be853c6ef8d793674690c73f2729692433d3897d84cc17b85decb5f829e67",
+      "model": "33a44a9e54a73e32b48c746c3d729bbfccb5f32262d731d5d90f11b26ac66d8c",
+      "finding": "partial",
+      "note": "Tall clipped shrubs obscure lower front next to a single garage at left. Side wall fills game foreground."
+    },
+    {
+      "id": "0030944",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "3e052cf708584de0e1f0723cc241340b6c33097437201c4e15c1195160473acc",
+      "yaw": 2.6476044,
+      "photo": "4eea43ddba785f21b0b291e65effff8575d4006ba8d4d81ae46e96b30ce90095",
+      "model": "1dacdce084c0a5655dfff83973ca3f195bd6ac13e1bfd3af5e5269c3fdd8ba29",
+      "finding": "partial",
+      "note": "From along Ocean the corner has a hipped roof and light upper windows behind hedge. Foreground balcony belongs to another building."
+    },
+    {
+      "id": "0068393",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "315a5bde3e1d6ecbf60b4b34470e7e5bb9e1d7732c1e73e5f6e81ba0c21eea25",
+      "yaw": 0.469344,
+      "photo": "b90f6c53486d67f0fcaf041edc0ebacee24e38cf336c212541a6ce717022a464",
+      "model": "ac7e8bb91b98559344ba65f914ae201599325262a2f8215b8d81ceb21ec0b173",
+      "finding": "mismatch",
+      "note": "Blue-gray house between the tan corner and pink house, two garage doors under shuttered windows. Model shows brown wall with no garages.",
+      "recheck": {
+        "model": "0695f4da97cb03821a3581f964e072c44d2b7e5019aaa1bacd9470b258c6589c",
+        "revision": "sylvan-1",
+        "note": "Twin pale gray garages and chimney visible beside pink front. Needs shutter detailing and side stair."
+      }
+    },
+    {
+      "id": "0068535",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "3f40c3e8b5f4086aa7cce7d414cd18050e0cad65408e0fd5b643f3754b36bed8",
+      "yaw": 1.7251491,
+      "photo": "7035270554e9404f0c73c572e0fd4781dea8ed8b2faa4fd26a7f90b3b9fe8fd5",
+      "model": "f05d143bac7b0eb22460d5e30fe1c80435d2213cb1fb3abbb9b753290984cee2",
+      "finding": "obscured",
+      "note": "Looking along Sylvan beside low side wall at right. Red house is largely hidden around the corner."
+    },
+    {
+      "id": "0063019",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "3f40c3e8b5f4086aa7cce7d414cd18050e0cad65408e0fd5b643f3754b36bed8",
+      "yaw": 1.6968102,
+      "photo": "199565192a6b9eac67a04cf9a2faa0420276b1d752fc856689aeafc64ad52586",
+      "model": "d1292808d52a00f4453ead90bcdcfb03d850f76708a6236b5fc813b3f272a20c",
+      "finding": "obscured",
+      "note": "Same low corner blocks the beige house farther along the street."
+    },
+    {
+      "id": "0070394",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "074df533d2b545ee73aa85703d15d1e4a765962dcbfe1c94926bbd112f28fdd7",
+      "yaw": 1.570227,
+      "photo": "705a40df7afd496c0a65a1d1947c688905de3fad64ba0997ae836b4db0543dcb",
+      "model": "ec0ba03871d201dde8c411e07367192667ca5f096302c9f4fea8b462a049bb47",
+      "finding": "obscured",
+      "note": "Looking south from Ocean behind tan corner with red steps. Paired doors not visible here."
+    },
+    {
+      "id": "0063656",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "074df533d2b545ee73aa85703d15d1e4a765962dcbfe1c94926bbd112f28fdd7",
+      "yaw": 1.5879692,
+      "photo": "9062628ec5b6756eae0a74cb2f40e99376d5ab8fa83434f5ccc4266b48fac6b1",
+      "model": "c68bec3dc7aa95b7c74c6c0364e9416b9f302fcb57a1ff28f5b4892517a1f36e",
+      "finding": "obscured",
+      "note": "Same view past tan corner and narrow side window. Garage hidden."
+    },
+    {
+      "id": "0069518",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "22de6d48e632f4016e3a25b9bd743dcedb0ef92b0e9f598523ec5648462e6b57",
+      "yaw": 2.0623522,
+      "photo": "c6276b6179ef0d85a50b70c6ec3ef2db53e6d1540d9de27c11ca47a553c2fff5",
+      "model": "516ff308a10a8b635df15668036b39816bdaf9da4bd88c7193654405ad558b5b",
+      "finding": "partial",
+      "note": "Evergreen and row of tall clipped shrubs at right, paired garages mostly out of frame."
+    },
+    {
+      "id": "0064750",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "342370999579937254f9f98ffcd9567787aba4de57cc2f35d900d4e13580226d",
+      "yaw": -0.1201308,
+      "photo": "3a9abb00765f08e443e2761525df36cf86bdd8855de1d05ecb0e7e2e45e6063b",
+      "model": "86c2e53e51df4000d0fb5653bdb806763c3dec411f6cd2e011fd824e19be4039",
+      "finding": "mismatch",
+      "note": "Frame contains yellow house on left and tan house with shingled bay on right. The tan one is the last double garage before single garages. Game lacks these openings.",
+      "recheck": {
+        "model": "f5e80e593aac05db66c05b4da67167bd1bc41cfbfe957697ee2347477e9bc9e3",
+        "revision": "sylvan-1",
+        "note": "Shingled upper projection and two tan garage doors now between blue trim and first single garage. Camera offset still affects this view."
+      }
+    },
+    {
+      "id": "0069522",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "06360a8ca2dcd3dbddf5acce0fd046a8281de732c0cf04d98922772367d5bcc5",
+      "yaw": -2.3726355,
+      "photo": "99a8fbb648e4a88280d1850ca8839a3b853c9ac07813449712a23ce393d03209",
+      "model": "689f084c58c24a6a624d2cddb5819ec7d5e2b477aa9c16ca1c73a1179d246896",
+      "finding": "mismatch",
+      "note": "Recessed pale balcony above left garage, red hip roof and tall evergreen at right. Render shows neither garage nor balcony.",
+      "recheck": {
+        "model": "bda998b4e9a2cdf890b03366f68519580e4b5bef4f0db592f1944a1b5257b6e9",
+        "revision": "sylvan-1",
+        "note": "Light doors with central planting and white balcony above left side now visible. Check red roof and tree on right."
+      }
+    },
+    {
+      "id": "0044691",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "06360a8ca2dcd3dbddf5acce0fd046a8281de732c0cf04d98922772367d5bcc5",
+      "yaw": 3.0974176,
+      "photo": "718bdf75b6f05cbaf80c71693080a78a503c88d3336e81e98dbc2a1a8bc4583a",
+      "model": "1d301034a3fc7c31400b87355a0ee50509682aed3cf512064f786be3f5ff26ca",
+      "finding": "partial",
+      "note": "Dark twin garages and gables left of the white balcony. Confirm stepped front across the shared side stair.",
+      "recheck": {
+        "model": "6ac7921a78a6d5f76a7566d82dd4b67916b8d4175361e6e12e31d34cd3c9fecf",
+        "revision": "sylvan-1",
+        "note": "Dark doors and gable pair to left of white balcony. Chimney now visible, side stair still missing."
+      }
+    },
+    {
+      "id": "0090213",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "e19d49f967d97901b0d785403dedb2e38dbd90d70010d7ab4a060ea354a4e7c8",
+      "yaw": 0.0630199,
+      "photo": "133614256854b749226967e26ef20fe13bd6862be4bc7b86bbc729eb7e9856c4",
+      "model": "77a35a79711011bc49cba2075e22ee59250c84e1af256e21e7d565bc4453d6fc",
+      "finding": "mismatch",
+      "note": "First single garage on this side under a short peaked roof, with red brick window base to its right. The double garage left of it belongs to the previous lot. Game has two pedestrian doors.",
+      "recheck": {
+        "model": "9939a09187ab99960889e7f963fb1ef85cb7bac8152e2cea79c204e961c62a69",
+        "revision": "sylvan-1",
+        "note": "White wing with red base and single garage between tan and green houses. Chimney visible, window trim and side step still differ."
+      }
+    },
+    {
+      "id": "0084830",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "a198da18efad8d13ebc6a7a5011801969cf69975f9721e4b8eaadba0414806ef",
+      "yaw": -1.6246359,
+      "photo": "ea34a6b91155925c18684b237a892fcadcce970ff065c17640254cae73049181",
+      "model": "9298d7dc48e7c5541f7d0fbbcf295b23b53fea4664caa44710b3acdf393576e8",
+      "finding": "obscured",
+      "note": "Fence and parked blue car between buildings on another street, rear cannot be assigned."
+    },
+    {
+      "id": "0084569",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "7cc04d4277a21901f2fc7248394e8e810a709590f971a7c2fb53400eef3c21db",
+      "yaw": 0.4378283,
+      "photo": "7966a904595624a21fb058ed54ccf5005c2e72500ee0d0aabe07e6a851743ced",
+      "model": "0d05cfe61a5973c9e29e6246c9f5a7bcb3c4dd683cd62cbf563e928c28933168",
+      "finding": "partial",
+      "note": "Gray-green garage front in center. Adjoining white garage at far right. The camera position puts the central house one lot north of this assignment.",
+      "recheck": {
+        "model": "dbeebbd95b2ab987a000deee47fdcddae86f5ce95c4d9b2fa009f079ac475b49",
+        "revision": "sylvan-1",
+        "note": "Photo points north to the green bay. White garage at right edge belongs here, visible between green and pink in game."
+      }
+    },
+    {
+      "id": "0084239",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "eedbbabd57e00955f6fccce5552f6bb054bba735611e4e893e8b1fc95a6b25a9",
+      "yaw": 0.4966718,
+      "photo": "e26d2e72099aee79e2603bb872df91e7898a724807580e6dd139850b6774ca19",
+      "model": "91af414229e580ff90f9316f5b21b55f87a722ea4cef67652a1f38fcce2da428",
+      "finding": "partial",
+      "note": "White house with clipped shrubs at center and pink balcony to right. Compare order south of the double garages before modeling.",
+      "recheck": {
+        "model": "f1cd557b038dd169ac3fcde4c067b140693142cd2b58d6ae3eaef1e67c5fc4fd",
+        "revision": "sylvan-1",
+        "note": "Upper railing over pink garage visible next to off-white house, much of window wing hidden by tree."
+      }
+    },
+    {
+      "id": "0080561",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "a3aa3b2b886dd4934403058a04bb188021672375c6ed66b7d9c62fb58a9b3bcd",
+      "yaw": -1.977822,
+      "photo": "c25c4b479722ad96381857e15c2ebafeac9ad397d4fbd8ce85d6ad6ee54c3748",
+      "model": "d0293912148305930295d3fd53f11233eef756e3194ca0b69a63e2d51b363b96",
+      "finding": "partial",
+      "note": "Olive projecting gable and stair on left beyond cream corner. Hard to see lower part from this approach."
+    },
+    {
+      "id": "0096648",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "7544f961ab4355273126c2edc5018d33b609e43ffa1c701e7d0b036d14149258",
+      "yaw": -0.325859,
+      "photo": "58a66b46833995fa32d7303e1620139f200dc9755c4f5d7632ef5e62c3da5986",
+      "model": "f043b7aa4c7ae2ff6f5952c8af8bec3e8d2aa418346805533a27e610a7d47634",
+      "finding": "partial",
+      "note": "Pink gable at left and blue twin peaks over driveway and window at right. Camera spans adjacent lots near corner.",
+      "recheck": {
+        "model": "227c0e8a3170466507007fc070808b21ff4258b2197aaeb25a6c3a95308973bb",
+        "revision": "sylvan-1",
+        "note": "Two roof peaks visible beside the pink house, single driveway to left. Roof material, grille and vertical trim still need work."
+      }
+    },
+    {
+      "id": "0023808",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 1,
+      "date": "2016-11-11",
+      "source": "7544f961ab4355273126c2edc5018d33b609e43ffa1c701e7d0b036d14149258",
+      "yaw": 0.3341461,
+      "photo": "3c2bb269319f79dbe13e28778665a21c3c4d81d957e8779c663ccf90e5b7f1e0",
+      "model": "f472acbfcd6882f6e5492368edfd3a15968067e4e9553a37446ed43ae4e6bcee",
+      "finding": "partial",
+      "note": "Blue two-part house beside low pale corner wing on right. Confirm lot line from cross street."
+    },
+    {
+      "id": "0030944",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "e0ec01b0177e16d8cdbf8c9b0d19465c701c834ec4af42d4fff9965dfa418729",
+      "yaw": 1.3948781,
+      "photo": "8c5156848b6f1f46a4fcbce89c50c694f2ef9a3b3de423f46b1dd49de23f1324",
+      "model": "b29f15d794928ad97419f5ff210cb70a74560ae7aac8cdc74aac7a794ce4b9af",
+      "finding": "mismatch",
+      "note": "Oblique confirms two glazed doors, red stair and the drop to a low wing facing Ocean. Game has two complete rows of windows."
+    },
+    {
+      "id": "0068393",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "5d5df00d27a43880ce2bfe145dacd36e9059a3362277f58f4a7ad6a3e2087918",
+      "yaw": -0.3771089,
+      "photo": "9f4ec9e3f39468d142c8accf7bac5608adbcb7d039a2f25325360822e6b07175",
+      "model": "8941423c70eec3c11018cbd934bd6de759280899057398229959fa965d47f89c",
+      "finding": "mismatch",
+      "note": "Second angle confirms two gray garages, white horizontal trim, chimney and driveway with central grass instead of window row.",
+      "recheck": {
+        "model": "aca2c70033436e6a2720dcbc0c401735abc4a41504d537690078d9ab261b3e12",
+        "revision": "sylvan-1",
+        "note": "Second angle shows the new pair of garage doors and chimney. Check the vertical trim between windows and grass along outer drive."
+      }
+    },
+    {
+      "id": "0068535",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "253c742030add6d9b144fa4cfb9c7fd87a025d13a7193a386bcc9bfe5a882d22",
+      "yaw": 2.0093995,
+      "photo": "ef24fe87ea268c1e6fcd0aec47d28e48c01f5494189473dcc2236180906f30f4",
+      "model": "4bfc139b09d60126c921ce909ffcdbf40c61659f1786e0e1f64cff5b25bd08b2",
+      "finding": "partial",
+      "note": "Looking past low corner at red upper story in distance. Check setback from the first tree."
+    },
+    {
+      "id": "0063019",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "253c742030add6d9b144fa4cfb9c7fd87a025d13a7193a386bcc9bfe5a882d22",
+      "yaw": 1.8965404,
+      "photo": "25e2e6e9c52ddd72fab8ed20348c5e2f02b29fcce9859b321bb88491dcbb6d26",
+      "model": "30328bdd6d9b6259b6e8556589a0b48fbd1a518603e639eb44af9ac8bff92631",
+      "finding": "obscured",
+      "note": "Angle along street from Ocean behind low corner with chimney. Garage pair not visible."
+    },
+    {
+      "id": "0070394",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "051efa24270bfa8d93365274a1cb0faa649a039d86deb3092d9991430bb91122",
+      "yaw": 1.3652384,
+      "photo": "b747a7859de306007a6f3d77f812a1a79e67aac4e5b775057b2beb0728f4e82b",
+      "model": "6b457eb1974df81155fae676263b304136491dccf881cd2c7fdd801e141363ee",
+      "finding": "partial",
+      "note": "Position past the blue-gray house is consistent with pink upper story, though shallow angle hides door details."
+    },
+    {
+      "id": "0063656",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "d1a864b88ed694f08d624fdccbfaf6fc5ea4643cc1d97aa131c4287203ffbcce",
+      "yaw": 1.8308011,
+      "photo": "dd79b6b3a086f98ee3fa7687f273f217955811d1525ec1ca187bc75d56808014",
+      "model": "a7b6e17a5a64ea38b0b9c37a5552322fa421d9df2be86dc3876b05d1dd94d701",
+      "finding": "obscured",
+      "note": "Rear view from Ocean aimed at tan corner house and wall."
+    },
+    {
+      "id": "0067700",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "051efa24270bfa8d93365274a1cb0faa649a039d86deb3092d9991430bb91122",
+      "yaw": 1.926932,
+      "photo": "e2ef1c3858f7bcc6a6f14cb26d9ca0f447a333630cdde63033aea5afcb68d6d4",
+      "model": "512f3366bc8c5ec5d22c8d75b0a0c1ae5bf3cdf78a2d958d2b75c0ddd4d6a34f",
+      "finding": "obscured",
+      "note": "Looking past hood at low brown corner and distant receding fronts. Cannot identify this lot."
+    },
+    {
+      "id": "0069518",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "ec69221d58584c9bc32765fc5e6f672f5fdfeebd447e8c53145e975e274ebb75",
+      "yaw": 1.9565682,
+      "photo": "a69d9ddf7dcd71c1a3091866ddf0653a2e35fc73c877d0ae4c0d3203295a714d",
+      "model": "e044941fc422bc6fc731ee29742639b7884f18cfce96360a8951834765249a6e",
+      "finding": "partial",
+      "note": "Tall clipped shrubs beside evergreen visible past cream colored garage. Camera faces down block."
+    },
+    {
+      "id": "0064750",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "58cd79f0a7d66d3c752d6c3ab26a7f2b1de0d802ed641b57dc3831d65c84912b",
+      "yaw": 1.3815138,
+      "photo": "ccef2294a9e00b3c967f350eb13fb36a8183836c8ccb2f57a9027055079503b6",
+      "model": "24591563018c5bd51dc5003ff9b0a1fc630673a3953ca08acf5c07abfbe44c59",
+      "finding": "partial",
+      "note": "Looking south confirms order of blue-gray, pink, gabled beige, yellow with blue band, then beige siding. Camera crosses the adjoining lot in first comparison.",
+      "recheck": {
+        "model": "717b159537b2f38122cfe446884fb2f2400ec8a8f287f012562441cc684c25ed",
+        "revision": "sylvan-1",
+        "note": "North approach shows the order of gray, pink, beige, yellow and tan houses. Target garage too distant for detailed review."
+      }
+    },
+    {
+      "id": "0069522",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "8325736a0a99eb14212833fcb2aaf37d410d520483aab46fdec1e92c48c88b25",
+      "yaw": 2.019719,
+      "photo": "da4cfce7e827e39c9dab81c4db402574bf7a13ed3e7cd673bb2e10cf7becb801",
+      "model": "42793ed5682b015e8a8a29b37c791c1fbe025bb9b10914d8fceade7b2148372a",
+      "finding": "partial",
+      "note": "White balcony is visible at right just north of the paired gray gables. Oblique angle hides garage nearest evergreen.",
+      "recheck": {
+        "model": "932dc28ebf6e45092b5ff95b666c37cb4dacf0eb7122e1de5675022dfef9e518",
+        "revision": "sylvan-1",
+        "note": "Balcony visible beyond row of tall shrubs, partial view from along the block."
+      }
+    },
+    {
+      "id": "0044691",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "c11996aedd1e7ca950e9d9e3fca7cade84b9d0f1bd455907785689c8eeb9f375",
+      "yaw": 1.9617498,
+      "photo": "0fb456d63d1954edf2a907a420d4d5439e21cf5c45e95ccc5dadd1fd8d3b293e",
+      "model": "ecd37b4f6ce3efa4e04a217ab2929db4a1db042d10fa22bcef8adc41dd83d248",
+      "finding": "mismatch",
+      "note": "The two dark garage doors and offset peaked roof just before the crosswalk sign are visible at right. Game has a flat roof and dark pedestrian door.",
+      "recheck": {
+        "model": "daeb80b7a370ed2eeaa5896308c831ef97d49b64d82bcc3728d48e70d910043d",
+        "revision": "sylvan-1",
+        "note": "Gables visible past the white garage doors. Neighboring shrub covers part of the revised front in this angle."
+      }
+    },
+    {
+      "id": "0090213",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "543ca159a4066b802d8bc3504ecbddb933d1e1fa225eb67375e952bb744c3511",
+      "yaw": 0.6201708,
+      "photo": "488ebe0dede4fba0f009e33edab1fd4ec848855c6d617a0a6cae572ad0975876",
+      "model": "883972b71e143c479b10903819ac513aeb3eb5faf076af2b6568a91f8bc6de48",
+      "finding": "obscured",
+      "note": "Frame centers on two double-garage neighbors to the north. The first single garage is beyond the edge.",
+      "recheck": {
+        "model": "186470cd02cdff459f96d4c163265d85fc96b9c4fe2c58061a1be7106571e161",
+        "revision": "sylvan-1",
+        "note": "Photo points at 0062298. Game shows the intended single garage and red base. Compare using alternate 1."
+      }
+    },
+    {
+      "id": "0084830",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "f11a1a497875f0c3ba4a5b79973fbe2d077516dfec4ff9d426ac222f0ee91d34",
+      "yaw": -1.3087344,
+      "photo": "31b59b198b5dec062b69137ef8c79660097aab7fe260d50e19ca14515a983fd5",
+      "model": "9b83e3dc264002e8085d5038a25667ab8129e486e4b22e079379956a4b6db1fb",
+      "finding": "obscured",
+      "note": "Corner bay fills foreground at ramp. Frontage faces away down the street beyond blue home."
+    },
+    {
+      "id": "0087862",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "1e55a3d22ce97fd907ff837bddcde932ea0f86d438506604d60525eefbd6b6c2",
+      "yaw": -1.6644682,
+      "photo": "4702e97a05cff9c97f9805f9891166c077f041fbd4e0051b75b30bb3d5b90604",
+      "model": "6f5011b8183c9054b299c63c326b54bbcd2da65424a0da8b656fecef5e7cd6a4",
+      "finding": "partial",
+      "note": "Looking north toward pale house with dark horizontal panel over two white garage doors at left. Camera close to edge of model."
+    },
+    {
+      "id": "0072248",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "15c93d8fe85ad9d4ab524cb242b7d693bc5dfa3d63c7430c42856b5bf1757c12",
+      "yaw": -1.6567343,
+      "photo": "1cb618c4dd2d16c5893ab72bffac52c270e43c48793bb509dd830106e5ba2a8b",
+      "model": "b80741a089792a70d96768cd22594c9134fc22a9705effd2d1dc1a3d282cf341",
+      "finding": "partial",
+      "note": "Planted bay and low green garage house to left of white car, individual boundary unclear."
+    },
+    {
+      "id": "0084569",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "a198da18efad8d13ebc6a7a5011801969cf69975f9721e4b8eaadba0414806ef",
+      "yaw": -1.6664289,
+      "photo": "32202d323857f8ea8f002ce739631fa479eddca582e15ff609af1ea234cc8415",
+      "model": "6dc4f998ebcd11f19c66fcf690625ff93cdffd56c64d213caacde983754e4ef9",
+      "finding": "obscured",
+      "note": "Looking toward tall hedge and fence at rear from behind parked blue vehicle."
+    },
+    {
+      "id": "0032244",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "ea7a634503974789928988104fc2194fca65bf12a1d3fa4af83f4e42006a360f",
+      "yaw": -1.8761649,
+      "photo": "de5b1280a46deaeccde71dd71a1d8011d528dcc3493409edb42c304c8509007e",
+      "model": "d6ad052dc0b61c23a6a6d2fec2c2b3bff9ac747b1bbbf8fdb4ec9a7fcb1f726d",
+      "finding": "partial",
+      "note": "Clipped shrubs near tan corner window at left. Foreshortening makes the driveway hard to distinguish."
+    },
+    {
+      "id": "0084239",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "7cc04d4277a21901f2fc7248394e8e810a709590f971a7c2fb53400eef3c21db",
+      "yaw": 0.5810725,
+      "photo": "1b846062018bf9cd0d129961350a5d6be8caed1e2600f923e3d2c99310aac1d0",
+      "model": "4c9f17e181aaa1477382b9d092c325fb9600a0ba374591a054f1b917d5a67e96",
+      "finding": "obscured",
+      "note": "Central green wing by garage is north of selected house. Target lost beyond right side."
+    },
+    {
+      "id": "0080561",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "ffc47767eab03690f8172e3e497b4d4c17402f9297140cb5c9586b74829bc1d9",
+      "yaw": -1.9391491,
+      "photo": "7744f2bdd5fd2059c3a48739d540357aea10ca40af49afa78c19db8e458d856e",
+      "model": "3847f13a9caceb40b9415482619f59f98e00c9ab04ab4b69c4fd51665c1d8e30",
+      "finding": "partial",
+      "note": "Olive front behind low cream projection near stop sign, wide shot only."
+    },
+    {
+      "id": "0096648",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "ff16fa76aad249c26c5d7a51ac8b2df77b5551156c9f80849cddf97d33fd3f0a",
+      "yaw": 0.0178939,
+      "photo": "aba537626243336aed6630635e45e569a1032fff6b2f02576fcb871b1cf613d4",
+      "model": "1e629a34284cc2030a3dcba6bbc0bdabf101cb7aea5f87a78bc00cb9abd4419e",
+      "finding": "partial",
+      "note": "Pink wing by blue peaked garage behind parked cars. Blue home is the last single garage before the corner."
+    },
+    {
+      "id": "0023808",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 2,
+      "date": "2016-11-11",
+      "source": "ff16fa76aad249c26c5d7a51ac8b2df77b5551156c9f80849cddf97d33fd3f0a",
+      "yaw": 0.6513048,
+      "photo": "6f15a81d3e2d1d668b5ec6eefb455d76f112476ea79f22527b44db95524cd03a",
+      "model": "27615fbeb827021c9b8dc802b7a0ba8bfca64b3647274f41256b56d29acecc68",
+      "finding": "obscured",
+      "note": "Camera covers pink and blue garage frontages. Pale house on corner nearly entirely outside frame."
+    },
+    {
+      "id": "0030944",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "74e04dd5aaa74b84b75f138d4acad02a6287edf8c5aa85c7023a82a03028e537",
+      "yaw": 2.751237,
+      "photo": "e81e73090c5c4c1ad03ecb72187b7e37c0ee0e79b481d930ac8d22b36c36caa2",
+      "model": "84c63c4df00a3df8cc75792e8bfdf23c9d798dac9b8aac343614d1042989a0fb",
+      "finding": "partial",
+      "note": "View down Ocean from beyond adjoining garage. Chimney and roof visible across hedge."
+    },
+    {
+      "id": "0068393",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "074df533d2b545ee73aa85703d15d1e4a765962dcbfe1c94926bbd112f28fdd7",
+      "yaw": 1.5119375,
+      "photo": "6c19eff0a182031039f51e64616cf7d35999e63a39a33d12a26189aa7d782a3f",
+      "model": "8a654960eba28f2d789c2871f1967edd812d77eaf702e1858d83be333b25c4a5",
+      "finding": "obscured",
+      "note": "Blue-gray front hidden beyond tan corner bay."
+    },
+    {
+      "id": "0068535",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "1744e2f23b41f47487240f3e65384378045960e4d019648bcb6314f19d563259",
+      "yaw": 2.2484844,
+      "photo": "52123dc4ba21f0e32d47922421c511b6044dc93895ef934d30552051c5636d5e",
+      "model": "79ef84303a48f9137e183dcbc23bfc5cf8200ac2e0be6b09d75a78ee0d99c082",
+      "finding": "partial",
+      "note": "Red wall just visible past lower corner by stop marking. Distant garage details unclear."
+    },
+    {
+      "id": "0063019",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "63528eda789007adb4ff5582e1592d2f5807a8e1b31b463b87ed88df1cefee57",
+      "yaw": 1.2769725,
+      "photo": "5e411df38c2897b0ac05376308f18f48f9a3e36666bf321e21a4c31c5c3cac68",
+      "model": "7419ebfbb072e26efb9b441b63a25585e03c47dfb7d0d1cf00fbe46ed6d6a169",
+      "finding": "obscured",
+      "note": "Looking through gap behind neighboring lots. Fencing and trees obscure selected home."
+    },
+    {
+      "id": "0070394",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "54eb8bdc6286562d88d431f86faadb377005aa4dd36cd0546d16bb3da1af34ee",
+      "yaw": 1.9733552,
+      "photo": "970e7a374ffd8ab57c818a2e70fa0e3461e9cc4c6210b6e4304d2ea59d497209",
+      "model": "b87167a9dad2fed7e1c94f98609f328b2e2d83d935daa9a589ef1ca1685154df",
+      "finding": "obscured",
+      "note": "View of corner house on Ocean and high hedge, garage on Sylvan hidden."
+    },
+    {
+      "id": "0063656",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "051efa24270bfa8d93365274a1cb0faa649a039d86deb3092d9991430bb91122",
+      "yaw": 1.4293283,
+      "photo": "1c0e93c37e85668dfb1782695d7f623c7328a5c00b2e2ea98558ba7cf66e204d",
+      "model": "8e3080c060ee7bc57ade0a8483f9dc3bf50f632c4b22099c6484af1c8885aad5",
+      "finding": "partial",
+      "note": "Looking south along block, peaked beige front beyond blue-gray and pink homes. Little garage detail."
+    },
+    {
+      "id": "0067700",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "6f427750dfb43b15373bf0703ee13dba652e9eb32200870a74929a0de64c8aa9",
+      "yaw": 1.4262062,
+      "photo": "1c4046564d57a36414d8e5a2aac906252bb308d51e6ec2b9e6d462bda74eeed7",
+      "model": "49369b582f659851b98aab97253eb64da38fc87a4ea1977dcd2c30ac3975a729",
+      "finding": "obscured",
+      "note": "View of side street garages with hedge blocking rear."
+    },
+    {
+      "id": "0062298",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "4938a8610343d3b9e3965183e4c11381d9bcda21905b2e2993f755f327beca8e",
+      "yaw": 1.3465602,
+      "photo": "be1700d319a7d7731c9c2056b6438bce2d7c08601aa93755b9da8620448ad707",
+      "model": "a12e6a1d123670dad88f4dfbdfacc86c40925138106be8f0eaba8f7791ed6389",
+      "finding": "partial",
+      "note": "Yellow and blue front is between gabled beige house and tan shingled house. The blue band at left edge is better seen in the primary image for 0064750.",
+      "recheck": {
+        "model": "679e4b2d7368a8df8a1ff805b7f992933028c16cebdf8849830dcdcaa8e54368",
+        "revision": "sylvan-1",
+        "note": "Looking south, the yellow house with blue band follows the beige gables in both views. Photo at 0064750 shows the patterned drive more clearly."
+      }
+    },
+    {
+      "id": "0069518",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "f4fdc2cf9f5d233f0880d4e771a26c3722640bd55f9915ed74c825b01caa6cea",
+      "yaw": 1.9091518,
+      "photo": "65d4b1e141c61c930dcdd21fbf03b203bf1f5e6177ec35eb9902d729e8d5a1bd",
+      "model": "01e91814b69647c7124973be96281d54ebc335a1e25ab2c4c4321f7f0105e4d5",
+      "finding": "partial",
+      "note": "Beige house and clipped tree in front of the next pair of garages, view from north along street."
+    },
+    {
+      "id": "0069522",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "22de6d48e632f4016e3a25b9bd743dcedb0ef92b0e9f598523ec5648462e6b57",
+      "yaw": 1.9209454,
+      "photo": "7a8d1fed13981ad087a5c6cbc2d48576eddf1ecb4e61712ce7d178e2df99231d",
+      "model": "bdc46836cc478438b3d1656306fe2321d0a0a6efc7496a4adee69ad3ac99f746",
+      "finding": "partial",
+      "note": "White house largely hidden by evergreen immediately before crossing sign."
+    },
+    {
+      "id": "0044691",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "8325736a0a99eb14212833fcb2aaf37d410d520483aab46fdec1e92c48c88b25",
+      "yaw": 1.8789865,
+      "photo": "cf0e4363cad710df3873e9102079140f5d4dd7c91ef15f1266159d2ada12619d",
+      "model": "d964ca2d482f6f7e22f25cb435dcf6a46dbb6fd01e5a1ca647357a9657da9910",
+      "finding": "partial",
+      "note": "Gray gables and two dark garage openings between white balcony and sign, partly behind dark SUV."
+    },
+    {
+      "id": "0084830",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "52f909a9e202e7275a3e132a8f982ba709fb2e48ac9e1c78e281eb23e1f086bf",
+      "yaw": -1.4412644,
+      "photo": "6fc11a0392b2b0478be36281756c0f70da7f764e7ddca7985c7f278ca5d1a5b0",
+      "model": "bac75042d6d965b06159ac0529198d268a6892889cfb9d3c8e726154e84a939d",
+      "finding": "obscured",
+      "note": "Looking at low corner with hydrant. Target farther up street out of frame."
+    },
+    {
+      "id": "0087862",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "c11996aedd1e7ca950e9d9e3fca7cade84b9d0f1bd455907785689c8eeb9f375",
+      "yaw": 1.8627852,
+      "photo": "42563edb048370e265dfce591832a3310bcd347e04d03117f7332e2f155687de",
+      "model": "12e56919bbd8bebde5feb7257e9570280b3eb91fb06e254e3ae35e818afa1e74",
+      "finding": "partial",
+      "note": "Pale garage pair near crossing sign and immediately beyond dark twin garages. Angle hides one door."
+    },
+    {
+      "id": "0072248",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "a3aa3b2b886dd4934403058a04bb188021672375c6ed66b7d9c62fb58a9b3bcd",
+      "yaw": -1.6662633,
+      "photo": "a63d49b755ef256502a654c294347ddba50c5436186e3b3a53261c36b060a525",
+      "model": "9f70fc87b2db7f24fca867a4582b7d6816bc4704798f020b063d8941d576ef59",
+      "finding": "obscured",
+      "note": "Looking along the street past green bay and shrubs. Cannot distinguish garage."
+    },
+    {
+      "id": "0084569",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "f11a1a497875f0c3ba4a5b79973fbe2d077516dfec4ff9d426ac222f0ee91d34",
+      "yaw": -1.2729085,
+      "photo": "8673b1e58a65f1f8cb0b9b1f3be086a3d467f9e80155555fe9956e556cf75e98",
+      "model": "64a53d43165592ccab9cffa0bdd921c7a97dcefbc89a337806439d400ccef296",
+      "finding": "obscured",
+      "note": "Blue house only partly visible behind corner bay. White house farther along hidden."
+    },
+    {
+      "id": "0032244",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "15c93d8fe85ad9d4ab524cb242b7d693bc5dfa3d63c7430c42856b5bf1757c12",
+      "yaw": -1.7561187,
+      "photo": "141c96828f85ad84eec5e9b59d7989de8d212620e1c204a99ea9f644ab13921e",
+      "model": "ef22996cb20b425a77ad3d8e80d45803a653f522cfe83e0841eba29d75661a1e",
+      "finding": "partial",
+      "note": "Olive wing near tan bay and shrubs, drive hidden from this direction."
+    },
+    {
+      "id": "0084239",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "f11a1a497875f0c3ba4a5b79973fbe2d077516dfec4ff9d426ac222f0ee91d34",
+      "yaw": -1.2034315,
+      "photo": "c83ced63c2c6260f14a363c56168b8ed2ef9c9be2bb4fd095fe5d1875862c76c",
+      "model": "e6f20752a8c2dbe05879210ba896dc2fd70eb35752cd57c42ffc16bffd7686fe",
+      "finding": "obscured",
+      "note": "Pole and wide corner projection block pink house beyond the blue garage."
+    },
+    {
+      "id": "0080561",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "45bf8d3f6d9d96a23115d22811e6ef009319f62b07bbd3dda84c21c4e1e02a0a",
+      "yaw": -1.5873563,
+      "photo": "648180893b2661f9bde03c7b5e30983d5023dea1f63da12fde2df9bb7b324d72",
+      "model": "849e3d0417576d168a914075976d67349b4d8072be4160aa94d6e4675888e0e8",
+      "finding": "partial",
+      "note": "Tall olive gable barely visible beyond low brown corner at yellow crossing."
+    },
+    {
+      "id": "0096648",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "52f909a9e202e7275a3e132a8f982ba709fb2e48ac9e1c78e281eb23e1f086bf",
+      "yaw": -1.4152701,
+      "photo": "d9aef33bee3f12a649551ab2ff8738f5af3b65676d0dc364e8e34b885075f110",
+      "model": "0a425823db1d62f6aa7660e6c82dc8316b5d0278cbeadc01f36ae1a050914a0d",
+      "finding": "obscured",
+      "note": "Frontage behind cream corner by hydrant. No blue peak visible."
+    },
+    {
+      "id": "0023808",
+      "segment": "12365000",
+      "baseline": "ce6dbf64b8af842e88e55f621895e3b23d0bbc05",
+      "angle": 3,
+      "date": "2016-11-11",
+      "source": "363bfe89636817685b710163e0a2b305affd6b09b7326008241ce3b7bec6dc0d",
+      "yaw": -1.6468288,
+      "photo": "0524413e60d1ef6a807a861b31142e49224c990f4f7a34bf5d89fd2a1a532d67",
+      "model": "cb83d2b28e86d633bbc2daad4e8b766f5103dc3845f2fc073f2b32f5ed8bf054",
+      "finding": "mismatch",
+      "note": "Wide double garage on side street beneath projecting beige upper floor beside red steps and low wing. Game has repeated windows instead of paired doors."
     }
   ]
 }

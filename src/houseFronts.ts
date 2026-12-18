@@ -31,6 +31,9 @@ type Front = {
   slats?: boolean
   shutter?: boolean
   inset?: boolean
+  band?: number
+  skirt?: number
+  wingBase?: number
 }
 const ivory = 0xf6f1e3,
   coal = 0x34343b,
@@ -628,6 +631,206 @@ const eucalyptusFronts = new Map<string, Front>([
   ],
 ])
 
+// Sylvan, south from Ocean. At the fifth house on the east side the
+// camera locations drift south by about one lot. Count from both corners
+// and use the switch from paired to single drives at the split footprints.
+const sylvan: Point[] = [
+  [-7674.89, 5490.39],
+  [-7690.08, 5637.49],
+]
+const sylvanFronts = new Map<string, Front>([
+  // West side. Leave the house between the cream and gray pairs open for review.
+  [
+    '0068535',
+    {
+      edge: 2,
+      width: 8.1,
+      drive: 29.6,
+      paint: 0xaa5847,
+      door: 0x924639,
+      grass: true,
+      panels: 'solid',
+      skirt: brick,
+    },
+  ],
+  [
+    '0063019',
+    {
+      edge: 4,
+      width: 8.3,
+      drive: 40.4,
+      paint: 0xe6d5bf,
+      door: 0xb49170,
+      grass: true,
+      band: 0xc1a280,
+      skirt: 0x927863,
+    },
+  ],
+  [
+    '0069518',
+    {
+      edge: 0,
+      width: 7.8,
+      drive: 61.4,
+      paint: 0xc3beb5,
+      door: 0xe4e0d7,
+      grass: true,
+      glass: true,
+      panels: 'frosted',
+    },
+  ],
+  [
+    '0069522',
+    {
+      edge: 4,
+      width: 3.8,
+      split: [0, 4.6],
+      drive: 72.4,
+      paint: 0xe9e6dc,
+      door: ivory,
+      grass: true,
+      balcony: 'left',
+      panels: 'solid',
+    },
+  ],
+  [
+    '0044691',
+    {
+      edge: 2,
+      width: 3.9,
+      split: [4, 4],
+      drive: 82.5,
+      paint: 0xbdbbb9,
+      door: 0x312e30,
+      panels: 'solid',
+      gables: true,
+      rise: 0.98,
+    },
+  ],
+  // East side. Single garage bays are recessed to the left of the living room.
+  [
+    '0068393',
+    { edge: 2, width: 8, drive: -28.3, paint: 0xa6afbc, door: 0xadb4bf, grass: true, panels: 'solid' },
+  ],
+  [
+    '0070394',
+    {
+      edge: 2,
+      width: 7.9,
+      drive: -39.1,
+      paint: 0xf1c2bf,
+      door: ivory,
+      glass: true,
+      panels: 'frosted',
+      band: 0xd77878,
+      skirt: brick,
+    },
+  ],
+  [
+    '0063656',
+    {
+      edge: 2,
+      width: 8.4,
+      drive: -49.6,
+      paint: 0xd6c9b2,
+      door: 0xb3a58e,
+      panels: 'solid',
+      gables: true,
+      rise: 0.98,
+    },
+  ],
+  [
+    '0062298',
+    {
+      edge: 2,
+      width: 8.3,
+      drive: -60.3,
+      paint: 0xe7cc89,
+      door: ivory,
+      glass: true,
+      band: 0x507696,
+      skirt: brick,
+    },
+  ],
+  [
+    '0064750',
+    { edge: 2, width: 8.2, drive: -70.7, paint: 0xd4c6af, door: 0xb2a392, grass: true, skirt: brick },
+  ],
+  [
+    '0090213',
+    {
+      edge: 1,
+      width: 4.1,
+      split: [3, 4],
+      drive: -77.9,
+      paint: 0xf1f0ed,
+      door: 0x424457,
+      single: true,
+      peak: 'left',
+      rise: 1,
+      glass: true,
+      panels: 'frosted',
+      wingBase: brick,
+    },
+  ],
+  [
+    '0084830',
+    {
+      edge: 1,
+      width: 3.6,
+      split: [3, 4.8],
+      drive: -87.8,
+      paint: 0xbac4ba,
+      door: ivory,
+      single: true,
+      glass: true,
+      wingBase: 0x4e5e59,
+    },
+  ],
+  [
+    '0084569',
+    {
+      edge: 1,
+      width: 3.6,
+      split: [3, 4.8],
+      drive: -97.9,
+      paint: 0xece6d8,
+      door: ivory,
+      single: true,
+      panels: 'solid',
+    },
+  ],
+  [
+    '0084239',
+    {
+      edge: 1,
+      width: 3.7,
+      split: [3, 4.7],
+      drive: -107.8,
+      paint: 0xe7b9bc,
+      door: 0xd1a7a2,
+      single: true,
+      balcony: 'left',
+      peak: 'right',
+      rise: 0.92,
+    },
+  ],
+  [
+    '0096648',
+    {
+      edge: 1,
+      width: 3.6,
+      split: [3, 4.4],
+      drive: -118.1,
+      paint: 0x647193,
+      door: 0x83879b,
+      single: true,
+      hip: true,
+      shutter: true,
+    },
+  ],
+])
+
 const clearfield: Point[] = [
   [-8205.23, 5435.5],
   [-8220.22, 5579.91],
@@ -658,7 +861,8 @@ function roadAt(path: Point[], distance: number) {
 export function houseCuts(x: number, z: number, cut: (a: Point, b: Point, r: number) => void) {
   const west = x === -8250 && (z === 5250 || z === 5500)
   const alongEucalyptus = x === -8000 && z === 5500
-  if (!west && !alongEucalyptus && !(x === -4500 && z === 3500)) return
+  const alongSylvan = x === -7750 && z === 5500
+  if (!west && !alongEucalyptus && !alongSylvan && !(x === -4500 && z === 3500)) return
   function open(path: Point[], drive: number, single = false) {
     const side = Math.sign(drive) * 4.5
     const line = roadAt(path, drive)
@@ -668,6 +872,10 @@ export function houseCuts(x: number, z: number, cut: (a: Point, b: Point, r: num
     ]
     const half = single ? 0.68 : 2.6
     cut(point(-half), point(half), 1.15)
+  }
+  if (alongSylvan) {
+    for (const f of sylvanFronts.values()) open(sylvan, f.drive, f.single)
+    return
   }
   if (alongEucalyptus) {
     for (const f of eucalyptusFronts.values()) open(eucalyptus, f.drive, f.single)
@@ -936,7 +1144,7 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
       eucalyptusCorner(w, id, edge, base, top) ||
       houseSide(w, id === '0016964' ? 0xf1ebdc : 0xe6d8c2, base, top, mapped)
     )
-  const f = fronts.get(id) ?? hill.get(id) ?? eucalyptusFronts.get(id)
+  const f = fronts.get(id) ?? hill.get(id) ?? eucalyptusFronts.get(id) ?? sylvanFronts.get(id)
   if ((id === '0025320' && (edge === 2 || edge === 4)) || (id === '0025572' && (edge === 0 || edge === 9))) {
     const east = id === '0025320'
     const finish = east ? 0x948981 : 0xe7dfd3
@@ -956,8 +1164,9 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     return true
   }
   if (!f) return false
+  const angledRoad = eucalyptusFronts.has(id) ? eucalyptus : sylvanFronts.has(id) ? sylvan : undefined
   if (f.edge !== edge && f.split?.[0] !== edge)
-    return eucalyptusFronts.has(id) && houseSide(w, f.paint, base, top, mapped)
+    return !!angledRoad && houseSide(w, f.paint, base, top, mapped)
   const split = f.split !== undefined
   const right = f.split?.[0] === edge
   const width = w.len
@@ -970,9 +1179,9 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
   const facingOcean = !f.drive && width > 18
   // A driveway ends at the back of the public walk, never in the road.
   if (f.drive) {
-    const line = roadAt(hill.has(id) ? panorama : eucalyptusFronts.has(id) ? eucalyptus : clearfield, f.drive)
+    const line = roadAt(angledRoad ?? (hill.has(id) ? panorama : clearfield), f.drive)
     const setback = Math.abs((x - line.x) * line.dz - (z - line.z) * line.dx)
-    const angled = eucalyptusFronts.has(id)
+    const angled = !!angledRoad
     const cosine = angled ? w.dx * line.dx + w.dz * line.dz : 1
     // A changed outline may put the old edge index on a side wall.
     // Never extend its driveway along the street or into the building.
@@ -989,6 +1198,13 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     }
     if (split && !singleRight && f.apron) strip(0, width, f.apron, 0.018)
     if (!f.single && !split && !f.grass) strip(width / 2 - 0.018, width / 2 + 0.018, 0x95897d, 0.025)
+    if (id === '0070394' || id === '0062298') {
+      // White gravel strips edged in red between concrete drives.
+      for (const mid of [0.35, width / 2, width - 0.35]) {
+        strip(mid - 0.33, mid + 0.33, brick, 0.018)
+        strip(mid - 0.27, mid + 0.27, ivory, 0.031)
+      }
+    }
     if (f.grass && !singleRight) {
       const positions = split ? [right ? width - 0.36 : 0.36] : [0.35, width / 2, width - 0.35]
       if (id === '0064473') {
@@ -1004,6 +1220,18 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
   if (id === '0093322' || id === '0090762' || id === '0092045' || id === '0095772') {
     for (const u of [0.32, width / 2, width - 0.32]) shrub(w, u, 0.86, 0.81, id === '0090762' ? 1.56 : 1.03)
   }
+  if (id === '0069518') for (const u of [0.14, width / 2, width - 0.14]) shrub(w, u, 1.05, 1.4, 2.85)
+  if (id === '0063656' || id === '0070394') shrub(w, width / 2, 1.04, 0.74, 0.88)
+  // On split walls the center of each wall is a garage opening.
+  if (id === '0044691' && right) shrub(w, 0.03, 1.04, 0.74, 0.88)
+  if (id === '0069522' && right) shrub(w, 0.06, 0.8, 0.66, 1.45)
+  if (right && sylvanFronts.has(id) && f.single)
+    for (const u of [0.68, width - 0.68]) shrub(w, u, 0.82, 0.97, 1.18)
+  if ((id === '0090213' && right) || (id === '0044691' && right) || id === '0068393') {
+    const u = right ? width - 0.48 : 0.44
+    w.ledge(f.paint, u, top + 0.46, 0.82, 1.38, 0.81, -1.48)
+    w.ledge(coal, u, top + 1.19, 0.93, 0.1, 0.92, -1.48)
+  }
   if (id === '0039992' && !right) for (const u of [0.65, 1.69, 2.73, 3.77]) shrub(w, u, 1.56, 1.53, 1.12)
   if (id === '0092001') {
     shrub(w, 0.83, 0.84, 1.34, 2.44)
@@ -1016,6 +1244,13 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
   }
   const keep = f.photo && mapped
   if (!keep) w.face('flat', f.paint, 0, base, width, top - base)
+  const skirt = f.skirt ?? (right ? f.wingBase : undefined)
+  if (skirt) {
+    const height = f.skirt ? 0.78 : 2.02
+    w.face('flat', skirt, 0, base, width, floor + height - base, 0.012)
+    if (skirt === brick)
+      for (let h = floor; h < floor + height; h += 0.13) w.face('flat', 0xc78d75, 0, h, width, 0.013, 0.019)
+  }
   if (facingOcean) {
     oceanCorner(w, f, floor, top, id === '0025320')
     w.ledge(trim, width / 2, top, width + 0.32, 0.17, 0.61)
@@ -1057,8 +1292,10 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
         : Math.max(half / 2, half - 2.1)
       : half * (i + 0.5)
     const ledge = second ? f.balcony === 'right' : f.balcony === 'left'
-    const projectingBay = f.drive < 0 ? second : !second
-    const outset = ledge ? 0.08 : projectingBay ? 0.33 : 0.14
+    const onSylvan = angledRoad === sylvan
+    const raisedRight = onSylvan ? f.drive > 0 : f.drive < 0
+    const projects = !(split && onSylvan) && second === raisedRight
+    const outset = ledge ? 0.08 : projects ? 0.33 : 0.14
     const bottom = singleBay && !f.basement ? floor + 1.98 : belt
     if (singleBay && f.basement) windows(w, center, floor + 1.24, 1.68, 0.84, 0.1)
     if (f.basement && !singleBay && f.paint !== coal)
@@ -1071,8 +1308,9 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
       paving(w, entry - 0.59, entry + 0.59, 2.65, 0xd2beaa, 0.021)
     }
     if (!singleBay) garage(w, f, center, Math.min(2.98, half - 0.68), belt)
+    const shingles = id === '0064750' && !second
     w.ledge(
-      f.inset && !second ? 0x654743 : id === '0088347' && second ? 0x858766 : f.paint,
+      shingles ? 0xac9984 : f.inset && !second ? 0x654743 : id === '0088347' && second ? 0x858766 : f.paint,
       half * (i + 0.5),
       (bottom + top) / 2,
       half,
@@ -1080,6 +1318,11 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
       outset,
       0.5 * outset,
     )
+    if (f.band) {
+      w.ledge(f.band, half * (i + 0.5), belt + 0.3, half, 0.68, 0.18, outset + 0.07)
+      for (let k = 0; k < 4; k++)
+        w.ledge(f.band, half * (i + 0.5), belt + k * 0.16, half, 0.03, 0.06, outset + 0.17)
+    }
     if (f.slats && second)
       for (let k = 0; k < 3; k++)
         w.ledge(ivory, center, belt + 0.16 * k, half + 0.07, 0.085, 0.18, outset + 0.05)
@@ -1089,7 +1332,7 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     if (f.siding && f.vertical) {
       for (let u = half * i + 0.09; u < half * (i + 1); u += 0.19)
         w.face('flat', 0xa9867e, u, bottom, 0.018, top - bottom, outset + 0.012)
-    } else if (f.siding)
+    } else if (f.siding || shingles)
       for (let y = bottom + 0.07; y < top - 0.1; y += 0.2)
         w.face('flat', 0x656463, half * i, y, half, 0.019, outset + 0.013)
     const windowHeight = singleBay ? 1.96 : Math.min(1.67, (top - bottom) * 0.61)
@@ -1103,7 +1346,12 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
       f.paint === 0x39363b || id === '0056829' || f.timber,
     )
     const eave =
-      top + (id === '0039992' && second ? 1.12 : second && !f.hip && !f.gables && f.drive < 0 ? 0.21 : 0)
+      top +
+      (id === '0039992' && second
+        ? 1.12
+        : !f.hip && !f.gables && (onSylvan ? projects : second && f.drive < 0)
+          ? 0.21
+          : 0)
     w.ledge(f.cap ?? trim, half * (i + 0.5), eave, half + 0.11, 0.16, 0.8 + outset, outset * 0.6)
     if (eave > top) {
       if (id === '0039992') w.ledge(f.paint, half / 2, (top + eave) / 2, half, eave - top, 4.8, outset - 2.4)

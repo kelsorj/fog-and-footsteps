@@ -198,29 +198,70 @@ test('Door continuations are specific to the photographed edge and extend to gra
 })
 
 test('Eucalyptus garages face real curb openings, including both side streets', () => {
-  const { b, r } = JSON.parse(readFileSync('public/world/-32_22.json'))
-  const cuts = []
-  houseCuts(-8000, 5500, ([x, z], [u, v]) => {
-    const length = Math.hypot(u - x, v - z)
-    cuts.push({ x: (x + u) / 2, z: (z + v) / 2, dx: (u - x) / length, dz: (v - z) / length, centers: [] })
-  })
-  const mesh = curbMesh(
-    -8000,
-    5500,
-    r,
-    undefined,
-    (cut) => houseCuts(-8000, 5500, cut),
-    () => 0,
-  )
-  const vertices = Array.from(new Set(mesh.indices), (i) => mesh.positions.slice(i * 3, i * 3 + 3))
   const row = new Map([
     ['0090762', 0xc7b299],
     ['0089034', 0xc3c5c6],
     ['0093322', 0xdce5c9],
   ])
-  for (const id of [...members('5283000'), ...members('5284000')]) {
+  checkGarages(
+    -8000,
+    5500,
+    [...members('5283000'), ...members('5284000')],
+    20,
+    (id) => {
+      return ['0016964', '0021397'].includes(id)
+        ? 0
+        : id === '0021146'
+          ? 3
+          : ['0026635', '0039992', '0077089', '0084042', '0090053', '0092001'].includes(id)
+            ? 1
+            : 2
+    },
+    row,
+  )
+})
+
+test('Sylvan has ten pairs and five single garages, each aligned with a lowered curb', () => {
+  const doubles = new Set([
+    '0068535',
+    '0063019',
+    '0069518',
+    '0069522',
+    '0044691',
+    '0068393',
+    '0070394',
+    '0063656',
+    '0062298',
+    '0064750',
+  ])
+  const singles = new Set(['0090213', '0084830', '0084569', '0084239', '0096648'])
+  checkGarages(-7750, 5500, members('12365000'), 15, (id) => (doubles.has(id) ? 2 : singles.has(id) ? 1 : 0))
+  const rechecked = entries.filter((e) => e.segment === '12365000' && e.recheck?.revision === 'sylvan-1')
+  assert.deepEqual(new Set(rechecked.map((e) => e.id)), new Set([...doubles, ...singles]))
+  for (const e of rechecked) assert.notEqual(e.recheck.model, e.model)
+})
+
+function checkGarages(tileX, tileZ, ids, count, expectedDoors, row = new Map()) {
+  const { b, r } = JSON.parse(readFileSync(`public/world/${tileX / 250}_${tileZ / 250}.json`))
+  const cuts = []
+  houseCuts(tileX, tileZ, ([x, z], [u, v]) => {
+    const length = Math.hypot(u - x, v - z)
+    cuts.push({ x: (x + u) / 2, z: (z + v) / 2, dx: (u - x) / length, dz: (v - z) / length, centers: [] })
+  })
+  const mesh = curbMesh(
+    tileX,
+    tileZ,
+    r,
+    undefined,
+    (cut) => houseCuts(tileX, tileZ, cut),
+    () => 0,
+  )
+  const vertices = Array.from(new Set(mesh.indices), (i) => mesh.positions.slice(i * 3, i * 3 + 3))
+  for (const id of ids) {
     const { p, base, top } = b.find((item) => item.id === id)
     let doors = 0
+    const shrubs = []
+    const drives = []
     for (let i = 0; i < p.length; i++) {
       const [x, z] = p[i],
         [u, v] = p[(i + 1) % p.length]
@@ -248,25 +289,29 @@ test('Eucalyptus garages face real curb openings, including both side streets', 
         const dist = (c) => Math.hypot(px - c.x, pz - c.z)
         const cut = cuts.reduce((best, c) => (dist(c) < dist(best) ? c : best))
         cut.centers.push((px - cut.x) * cut.dx + (pz - cut.z) * cut.dz)
+        drives.push({ px, pz, dx: w.dx, dz: w.dz })
+      }
+      for (const [kind, , x, , z, size] of w.faces) if (kind === 'crown') shrubs.push({ x, z, size })
+    }
+    for (const { px, pz, dx, dz } of drives) {
+      for (const { x, z, size } of shrubs) {
+        // Measure across the approach even when a shrub is on a neighboring bay.
+        const depth = (z - pz) * dx - (x - px) * dz
+        if (depth < 0) continue
+        const side = Math.abs((x - px) * dx + (z - pz) * dz)
+        assert.ok(side - size / 2 > 1, `Planting blocks the drive at ${id}`)
       }
     }
-    const expected = ['0016964', '0021397'].includes(id)
-      ? 0
-      : id === '0021146'
-        ? 3
-        : ['0026635', '0039992', '0077089', '0084042', '0090053', '0092001'].includes(id)
-          ? 1
-          : 2
-    assert.equal(doors, expected, id)
+    assert.equal(doors, expectedDoors(id), id)
   }
-  assert.equal(cuts.length, 20)
+  assert.equal(cuts.length, count)
   for (const { x, z, centers } of cuts) {
     assert.ok(centers.length > 0 && centers.length <= 2)
     assert.ok(Math.abs(centers.reduce((a, b) => a + b, 0) / centers.length) < 0.5)
     const landing = vertices.filter(([a, , b]) => Math.hypot(a - x, b - z) < 1.15)
     assert.ok(landing.length && landing.every(([, h]) => h === 0))
   }
-})
+}
 
 test('A changed Eucalyptus edge facing away from the street falls back to the ordinary wall', () => {
   const w = wall(8.2, 50)
