@@ -33,13 +33,13 @@ try {
     const result = await page.evaluate(async (row) => {
       const { world, renderer, city, camera, walker } = demo
       const { x, z, area, kind } = row
-      const ground = world.terrain.at(x, z)
+      const ground = walker.at(x, z)
       let shifted
       for (const offset of [0, 18, 38, 65, 95, 130, 180, 230]) {
         for (let i = 0; i < (offset ? 12 : 1); i++) {
           const a = x + offset * Math.cos((i * Math.PI) / 6),
             b = z + offset * Math.sin((i * Math.PI) / 6)
-          if (world.terrain.at(a, b) < 0.15 || world.land.submerged(a, b)) continue
+          if (walker.at(a, b) < 0.15 || world.land.submerged(a, b)) continue
           try {
             await world.arrive(a, b, true)
             shifted = Math.hypot(x - walker.position.x, z - walker.position.z)
@@ -73,7 +73,7 @@ try {
       } else if (kind === 'junction') {
         const a = Math.atan2(row.az - z, row.ax - x)
         const { x: px, z: pz } = walker.position
-        cam.position.set(px, world.terrain.at(px, pz) + 1.73, pz)
+        cam.position.set(px, walker.at(px, pz) + 1.73, pz)
         cam.lookAt(px + Math.cos(a) * 40, cam.position.y + 2.35, pz + Math.sin(a) * 40)
       } else {
         const u = x + h * 0.215,

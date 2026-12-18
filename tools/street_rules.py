@@ -4,6 +4,17 @@
 def replaced(name, path):
     if any(3100 < x < 5000 and -4200 < z < -900 for x, z in path):
         return True
+    if name == "Mission Creek":  # Survey line follows the channel, not a road.
+        return True
+    # Abandoned alignments under Chase Center and Bayfront Park.
+    if name in ("Bridgeview", "Unnamed 191") and all(
+        1325 < x < 1575 and 2825 < z < 3035 for x, z in path
+    ):
+        return True
+    if name == "Terry A Francois" and any(
+        x > 1620 and 2900 < z < 3010 for x, z in path
+    ):
+        return True
     # Preserve the US 101 approach to the Golden Gate in the north.
     if name.startswith(("I-80 ", "I-280 ")) or name in (
         "Alemany Blvd Off",

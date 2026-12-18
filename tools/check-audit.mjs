@@ -67,8 +67,8 @@ export async function checkAudit(page) {
     )
     await board.click('a[href="#west"]')
     await board.waitForFunction(() => document.querySelector('#filter').value === 'west')
-    assert.equal(await board.locator('article').count(), 47)
-    assert.equal(await board.locator('article .compare:visible').count(), 47)
+    assert.equal(await board.locator('article').count(), 57)
+    assert.equal(await board.locator('article .compare:visible').count(), 57)
     assert.match(await board.locator('article h2').first().innerText(), /Treasure Island and Yerba Buena/)
     assert.match(await board.locator('article h2').last().innerText(), /John Daly split/)
     assert.equal(
@@ -78,7 +78,17 @@ export async function checkAudit(page) {
     await board.locator('article .compare').first().click()
     assert.equal(await board.locator('.image').first().getAttribute('href'), 'previous/treasure-island.jpg')
     await board.reload()
-    await board.waitForFunction(() => document.querySelectorAll('article').length === 47)
+    await board.waitForFunction(() => document.querySelectorAll('article').length === 57)
+    await board.selectOption('#filter', 'waterfront')
+    assert.equal(await board.locator('article .compare:visible').count(), 10)
+    assert.equal(
+      await board.locator('article .play').first().getAttribute('href'),
+      '../index.html#ferry-building',
+    )
+    assert.equal(
+      await board.locator('article .play').last().getAttribute('href'),
+      '../index.html#chase-center',
+    )
     await board.selectOption('#filter', 'freeways')
     assert.equal(await board.locator('article').count(), 20)
     assert.equal(

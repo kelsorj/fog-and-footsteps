@@ -128,6 +128,19 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
       'double-deck',
       { name: 'Bay Bridge · Two Decks', x: 1597, z: 816, yaw: -2.308, pitch: 0.48, zoom: 0.49 },
     ],
+    ['ferry-building', { name: 'Ferry Building', x: 1388, z: -144, yaw: -0.09, pitch: 0.49, zoom: 0.56 }],
+    ['harry-bridges', { name: 'Harry Bridges Plaza', x: 1353, z: -126, yaw: -0.472, pitch: 0.465, zoom: 0 }],
+    ['embarcadero-plaza', { name: 'Embarcadero Plaza', x: 1286, z: -139, yaw: 2.45, pitch: 0.7, zoom: 0.6 }],
+    ['ferry-plaza', { name: 'Ferry Plaza', x: 1479, z: -142, yaw: 2.95, pitch: 0.59, zoom: 0.68 }],
+    ['oracle-park', { name: 'Oracle Park', x: 1470, z: 1768, yaw: -2.23, pitch: 0.71, zoom: 0.84 }],
+    ['home-plate', { name: 'Oracle Park · Home Plate', x: 1430, z: 1765, yaw: 0.035, pitch: 0.07, zoom: 0 }],
+    ['china-basin', { name: 'China Basin Park', x: 1460, z: 1990, yaw: 1.94, pitch: 0.61, zoom: 0.71 }],
+    [
+      'mission-creek',
+      { name: 'Third Street Bridge', x: 1379, z: 1939, yaw: -2.82, pitch: 0.54, zoom: 0.845 },
+    ],
+    ['mission-bay', { name: 'Mission Bay', x: 1332, z: 2674, yaw: 2.62, pitch: 0.63, zoom: 1.171 }],
+    ['chase-center', { name: 'Chase Center', x: 1557, z: 2949, yaw: -2.72, pitch: 0.71, zoom: 0.765 }],
     ['rincon', { name: 'Rincon Hill', x: 1517, z: 879, yaw: 2.62, pitch: 0.55, zoom: 0.92 }],
     [
       'harrison-loop',
@@ -472,7 +485,6 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
       place.z,
       () => visitLandmark(id),
     ]),
-    ['Ferry Building', 1295, 15],
     ['Mission · 16th Street', -1389, 2797],
     ['Castro', -2782, 2852],
     ['4th & King · Caltrain', 949, 1894],
@@ -707,7 +719,7 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
         (2 * e.clientX) / innerWidth - 1,
         1 - (2 * e.clientY) / innerHeight,
       )
-      if (hit && world.terrain.at(hit.x, hit.z) > 0.1) void travel(hit.x, hit.z)
+      if (hit && player.at(hit.x, hit.z) > 0.1) void travel(hit.x, hit.z)
     }
     if (drag && moved < 4 && !target && !locked()) canvas.requestPointerLock?.()?.catch(() => {})
     drag = false
@@ -930,8 +942,8 @@ function run(
       show('credits', 'Credits · © OpenStreetMap contributors')
       show('area', world.districtName(x, z))
       // An elevated review stop can sit directly above a different street.
-      const place = high && !follow ? landmarks.get(location.hash.slice(1)) : undefined
-      const atStop = place?.zoom && Math.hypot(place.x - x, place.z - z) < 5
+      const place = !follow ? landmarks.get(location.hash.slice(1)) : undefined
+      const atStop = place && (high || !place.zoom) && Math.hypot(place.x - x, place.z - z) < 5
       show(
         'where',
         (Math.hypot(x + 3930, z - 3570) < 80

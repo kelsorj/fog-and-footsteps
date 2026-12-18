@@ -23,6 +23,18 @@ const freeways = [
   'san-jose-ramps',
   'daly-border',
 ]
+const waterfront = [
+  'ferry-building',
+  'harry-bridges',
+  'embarcadero-plaza',
+  'ferry-plaza',
+  'oracle-park',
+  'home-plate',
+  'china-basin',
+  'mission-creek',
+  'mission-bay',
+  'chase-center',
+]
 const west = [
   'treasure-island',
   'east-span',
@@ -51,9 +63,11 @@ const west = [
   'third-decks',
   'fourth-fifth',
   'mission-first',
+  ...waterfront,
   ...freeways,
 ]
-const tour = (mode) => (mode === 'west' ? west : mode === 'freeways' ? freeways : null)
+const tour = (mode) =>
+  mode === 'west' ? west : mode === 'freeways' ? freeways : mode === 'waterfront' ? waterfront : null
 const observations = {
   'treasure-island': [
     'Updated',
@@ -256,7 +270,45 @@ const observations = {
     'Issue',
     'The cathedral has a flat roof in the model. Its distinctive curved roof is missing.',
   ],
-  '21-landmark': ['Issue', 'The ballpark appears as a solid roof. The open field and stands are missing.'],
+  '21-landmark': ['Updated', 'Check the playing field inside the seating bowl and the gap toward the bay.'],
+  'ferry-building': [
+    'Updated',
+    'Check the height of the clock tower, the two arcaded wings and the alignment with Market Street.',
+  ],
+  'harry-bridges': [
+    'Updated',
+    'Check the clock against San Francisco time in the game, then walk through the central passage to the bay.',
+  ],
+  'embarcadero-plaza': [
+    'Updated',
+    'Check the brick terraces and the crossing to Harry Bridges Plaza. The old fountain sculpture has been removed.',
+  ],
+  'ferry-plaza': [
+    'Updated',
+    'Check the rooftop lettering, market apron and covered landings. The boats and gangways are scenery.',
+  ],
+  'oracle-park': [
+    'Updated',
+    'Check the open grandstand, foul poles and the short right-field wall facing the cove.',
+  ],
+  'home-plate': [
+    'Updated',
+    'Walk out toward the scoreboard. Look left for the fan lot and right for the brick arcade.',
+  ],
+  'china-basin': [
+    'Updated',
+    'Compare the waterfront paths, central lawn and four Mission Rock blocks across the channel.',
+  ],
+  'mission-creek': [
+    'Updated',
+    'Check the bascule frame and the roadway between the ballpark and Mission Bay.',
+  ],
+  'mission-bay': ['Updated', 'Follow Third Street past the campus, Mission Bay Commons and the arena.'],
+  'chase-center': [
+    'Updated',
+    'Check the layered arena roof, neighboring offices and the park between Terry Francois Boulevard and the bay.',
+  ],
+
   '23-junction': [
     'Check',
     'The two sets of crossing stripes appear to overlap. Check both ends against the curb on this grade.',
@@ -280,7 +332,20 @@ const observations = {
     'The approach now connects to the new loop. Check its transition to the pedestrian side of Twin Peaks Boulevard.',
   ],
 }
+const restored = [
+  'way-1329130170',
+  'way-27656676',
+  'way-446183018',
+  'way-84821725',
+  'way-500283910',
+  'way-257344295',
+  'way-641734127',
+]
+for (const id of restored)
+  observations[id] = ['Updated', 'Check the mapped surface and its edges against nearby paths and buildings.']
 const previous = new Set([
+  ...restored,
+  '21-landmark',
   ...west,
   'twin-peaks',
   'embarcadero',

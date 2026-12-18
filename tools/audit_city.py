@@ -44,6 +44,10 @@ green.extend(polys("lawn", "forest", "headland", "garden", "course", "scrub"))
 green.extend(sh.Polygon(streets["summit"][k]).buffer(0) for k in ["east", "west"])
 water = [sh.Polygon(b["rings"][0], b["rings"][1:]).buffer(0) for b in site["basins"]]
 field = polys("field", "diamond", "soccer", "court", "stadium")
+waterfront = read("waterfront")
+green.extend(sh.Polygon(p).buffer(0) for p in waterfront["parks"] + waterfront["lawns"])
+field.append(sh.Polygon(waterfront["field"]))
+water.append(sh.Polygon(waterfront["creek"]))
 island = read("islands")["ground"]
 for layer, keys in (
     (field, ["soccer", "field", "court", "baseball"]),

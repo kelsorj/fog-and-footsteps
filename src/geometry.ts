@@ -96,6 +96,26 @@ export class Batch {
     if (!this.surfaces.has(key)) this.surfaces.set(key, new Surface())
     return this.surfaces.get(key)!
   }
+  triangle(
+    key: string,
+    c: number,
+    a: V,
+    b: V,
+    d: V,
+    uv: Point[] = [
+      [0, 0],
+      [1, 0],
+      [1, 1],
+    ],
+  ) {
+    const m = this.surface(key),
+      i = m.xyz.length / 3,
+      r = rgb(c)
+    m.xyz.push(...a, ...b, ...d)
+    m.uv.push(...uv[0], ...uv[1], ...uv[2])
+    m.rgb.push(...r, ...r, ...r)
+    m.index.push(i, i + 1, i + 2)
+  }
   quad(key: string, c: number, a: V, b: V, d: V, e: V, uv: Rect = full, shade = 1) {
     const m = this.surface(key),
       i = m.xyz.length / 3,

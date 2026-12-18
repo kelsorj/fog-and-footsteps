@@ -227,6 +227,7 @@ export class Inset {
     }
     const r = Math.hypot(w, h) / 2 / s
     this.world.land.islands.paint(g, x - r, z - r, 2 * r, 2 * r, true)
+    this.world.waterfront.inset(g, x, z, r)
     const roads = new Set<Segment>()
     for (let i = Math.floor((x - r - 170) / 250); i <= Math.floor((x + r + 170) / 250); i++)
       for (let j = Math.floor((z - r - 170) / 250); j <= Math.floor((z + r + 170) / 250); j++) {

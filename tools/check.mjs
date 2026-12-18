@@ -1,3 +1,4 @@
+import { checkWaterfront } from './check-waterfront.mjs'
 import { checkAudit } from './check-audit.mjs'
 import { checkWest } from './check-west.mjs'
 import { checkPark } from './check-park.mjs'
@@ -478,6 +479,7 @@ try {
   await checkSites(page)
   await checkPark(page)
   await checkWest(page)
+  await checkWaterfront(page)
   await checkAudit(page)
   assert.deepEqual(errors, [])
   assert.ok(report.route < -293 && report.samples.length === 4, 'complete route')

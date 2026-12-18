@@ -67,6 +67,13 @@ def bake(land_only=False):
             (sh.Polygon(p), 3)
             for p in [*detail["parking"], summit["north"], summit["inner"]]
         )
+    waterfront = json.loads((WORLD / "waterfront.json").read_text())
+    surfaces.extend(
+        (sh.Polygon(p), 2) for p in waterfront["parks"] + waterfront["lawns"]
+    )
+    surfaces.extend((sh.Polygon(p), 1) for p in waterfront["paving"])
+    surfaces.append((sh.Polygon(waterfront["field"]), 2))
+    surfaces.append((sh.Polygon(waterfront["creek"]), 0))
     for path, width in roads.items():
         surfaces.append(
             (
@@ -101,6 +108,7 @@ def bake(land_only=False):
 def bake_buildings(buildings, counts, district, grid, info):
     west, north, nx, nz, res = info
     omit = set(json.loads((WORLD / "islands.json").read_text())["omit"])
+    omit.update(json.loads((WORLD / "waterfront.json").read_text())["omit"])
     omit.add("0015294")  # overlapping 5th St ramp footprint, also omitted in world.ts
     blocks = []
     core = [

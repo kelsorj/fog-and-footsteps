@@ -49,7 +49,7 @@ The comparison uses the local OpenStreetMap extract. It flags less than 25% matc
 
 ### Treasure Island to the southern city line
 
-The December 17 pass has 47 stops at `/audit/index.html#west`. Each stop pairs two game renders. The earlier view of Tepper Field was taken after the surrounding road changes and before the diamond was added. **Updated** means a visible change was checked in the game. **Check** calls out a remaining question. Use **Add assessment** to record your own verdict. Existing notes on the island fields keep their original IDs.
+The December 17 pass has 57 stops at `/audit/index.html#west`. Each stop pairs two game renders. The earlier view of Tepper Field was taken after the surrounding road changes and before the diamond was added. **Updated** means a visible change was checked in the game. **Check** calls out a remaining question. Use **Add assessment** to record your own verdict. Existing notes on the island fields keep their original IDs.
 
 | Area | What changed | What to verify |
 | --- | --- | --- |
@@ -63,9 +63,22 @@ The December 17 pass has 47 stops at `/audit/index.html#west`. Each stop pairs t
 
 The [west approach generator](../tools/west_approach.py) uses OpenStreetMap ways for the alignments. Grades, widths, markings and pier locations are estimates. The ramps are visual scenery. Landing places the walker at ground level. The [route tests](../tools/street-detail.test.mjs) check the deck at each junction, and the [browser checks](../tools/check-audit.mjs) measure road heights in the rendered scene. To refresh just the six comparisons, run `npm run review:city -- double-deck harrison-loop first-essex fremont-exit third-decks fourth-fifth`.
 
+#### Ferry Building to Mission Bay
+
+Open `/audit/index.html#waterfront` for stops 28–37. Choose **Show before** for the previous game render or **Open in game** to walk the site. The clock in the live game follows San Francisco time to the minute, independent of the transit simulation. A saved image shows the time at capture.
+
+| Stops | What changed | What to verify |
+| --- | --- | --- |
+| 01–04 · [Ferry Building](../public/audit/views/ferry-building.jpg), [Harry Bridges Plaza](../public/audit/views/harry-bridges.jpg), [Embarcadero Plaza](../public/audit/views/embarcadero-plaza.jpg) and [Ferry Plaza](../public/audit/views/ferry-plaza.jpg) | Replaced the solid block with arcades, a central passage and a four-sided tower based on the [SEAONC dimensions](https://legacy.seaonc.org/structure/ferry-building/) and [National Register description](https://npgallery.nps.gov/GetAsset/c61103ba-92dd-401a-9fce-439251eda839/#page=2). Added the plaza paving, palms, market and ferry berths. | Walk from Market through the building to the water. Check the approach and plaza edges. The model reflects the [removal of the Vaillancourt Fountain](https://sfrecpark.org/1878/28602/Embarcadero-Fountain-Emergency-Project). Boats and gangways are scenery. |
+| 05–06 · [Oracle Park](../public/audit/views/oracle-park.jpg) and [home plate](../public/audit/views/home-plate.jpg) | Removed the [solid roof](../public/audit/previous/oracle-park.jpg). Added the open diamond, stepped decks, lights and the [Giants’ 25-foot right-field wall](https://www.mlb.com/giants/ballpark/history). | Check the view from the plate toward center field and the wall along McCovey Cove. Seating and fixtures are approximations. The scoreboard is decorative. |
+| 07–08 · [China Basin Park](../public/audit/views/china-basin.jpg) and [Mission Creek](../public/audit/views/mission-creek.jpg) | Added [China Basin Park](https://www.sfport.com/chinabasinpark), Mission Rock buildings and paths. Opened the channel and separated the Third and Fourth Street bridges from the water. | Walk both bridges, then look west up the channel for dry patches and roads running along the water. |
+| 09–10 · [Mission Bay](../public/audit/views/mission-bay.jpg) and [Chase Center](../public/audit/views/chase-center.jpg) | Added campus buildings, the arena and Bayfront Park. Removed obsolete streets through the arena and park. | Check building heights, plaza edges and the Third Street approach. Some heights and planting positions are estimates. |
+
+The [waterfront generator](../tools/waterfront.py) reads the same local OpenStreetMap extract as the islands. Run it before rebuilding the [overview](../tools/overview.py). The [browser checks](../tools/check-waterfront.mjs) cover the clock, terminal passage, field, stands, creek, both bridges and arena.
+
 #### Freeway review from 6th Street south
 
-Open `/audit/index.html#freeways` to start at 6th. These 20 comparisons also appear as stops 28–47 in the full review. Each **Reference** opens one mapped way near the camera. Use **Show before** to compare the same view in the earlier game. Use **Open in game** to orbit the crossing.
+Open `/audit/index.html#freeways` to start at 6th. These 20 comparisons also appear as stops 38–57 in the full review. Each **Reference** opens one mapped way near the camera. Use **Show before** to compare the same view in the earlier game. Use **Open in game** to orbit the crossing.
 
 | Stops | Main change | What to check |
 | --- | --- | --- |
@@ -81,14 +94,13 @@ The [planting pass](../tools/planting.py) keeps the raw survey in the tiles. Its
 
 Nob Hill uses its own curb polygons. The [district test](../tools/test_planting.py) checks all 310 trunks against the asphalt mesh, including neighboring blocks. Run `.venv/bin/python -m unittest discover -s tools -p 'test_planting.py'` after rebuilding the district. The groves at Coit Tower and the Palace of Fine Arts use separate, hand-placed trees.
 
-The screen now has **140 leads** across 2,179 tiles. Eight former island leads now have surface coverage. Adding outdoor baseball sports centers and recognizing explicit outdoor tags surfaced three other candidates in the Presidio and Bayview. There are 44 green-space and 96 playing-field leads. No eligible water feature fell under the threshold. Smaller or unmapped water features can still be missing. The 309 current captures represent 304 distinct locations after matching five duplicate samples.
+The screen now has **133 leads** across 2,179 tiles. Eight former island leads now have surface coverage. Adding outdoor baseball sports centers and recognizing explicit outdoor tags surfaced three other candidates in the Presidio and Bayview. The waterfront pass cleared six green-space leads and one playing-field lead. There are 38 green-space and 95 playing-field leads left. No eligible water feature fell under the threshold. Smaller or unmapped water features can still be missing. The 319 current captures represent 314 distinct locations after matching five duplicate samples.
 
 ### Next locations to compare
 
 Continue the street-level pass along Mission from 1st through the Transbay blocks and SoMa. Check for elevated roads drawn on the ground and outdated building footprints before moving on to Civic Center.
 
-
-Start with [Oracle Park](../public/audit/views/21-landmark.jpg) where a solid roof covers the field and [City Hall](../public/audit/views/26-landmark.jpg) where the dome is missing. Check the profiles of [St. Mary’s Cathedral](../public/audit/views/0-landmark.jpg), [Peace Plaza](../public/audit/views/28-open.jpg) and [the de Young](../public/audit/views/32-landmark.jpg). Inspect paths and vegetation at [Presidio Tunnel Tops](../public/audit/views/7-landmark.jpg). For crossings, inspect [Lombard and Hyde](../public/audit/views/23-junction.jpg) from both approaches before adjusting the stripes.
+Start with [City Hall](../public/audit/views/26-landmark.jpg) where the dome is missing. Check the profiles of [St. Mary’s Cathedral](../public/audit/views/0-landmark.jpg), [Peace Plaza](../public/audit/views/28-open.jpg) and [the de Young](../public/audit/views/32-landmark.jpg). Inspect paths and vegetation at [Presidio Tunnel Tops](../public/audit/views/7-landmark.jpg). For crossings, inspect [Lombard and Hyde](../public/audit/views/23-junction.jpg) from both approaches before adjusting the stripes.
 
 ### Repeating the pass
 

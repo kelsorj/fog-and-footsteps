@@ -71,7 +71,11 @@ Open `/audit/index.html` on the game server to filter [the review](docs/landmark
 
 | Shortcut | View |
 | --- | --- |
-| `/audit/index.html#west` | 47 numbered stops from Treasure Island to the southern city line |
+| `/audit/index.html#west` | 57 numbered stops from Treasure Island to the southern city line |
+| `/audit/index.html#waterfront` | [10 before-and-after views](docs/landmark-review.md#ferry-building-to-mission-bay) from the Ferry Building to Chase Center |
+| `/#ferry-building`, `/#harry-bridges`, `/#embarcadero-plaza`, `/#ferry-plaza` | [Clock tower](public/audit/views/harry-bridges.jpg) showing San Francisco time, plazas and ferry slips |
+| `/#oracle-park`, `/#home-plate` | [Ballpark from McCovey Cove](public/audit/views/oracle-park.jpg) and [from home plate](public/audit/views/home-plate.jpg) |
+| `/#china-basin`, `/#mission-creek`, `/#mission-bay`, `/#chase-center` | [Mission Rock and the creek](public/audit/views/mission-creek.jpg), campus, [arena and Bayfront Park](public/audit/views/chase-center.jpg) |
 | `/audit/index.html#freeways` | [20 freeway comparisons](docs/landmark-review.md#freeway-review-from-6th-street-south) from 6th Street through the US 101 and I-280 interchanges |
 | `/#eighth-ninth`, `/#central-split` | [8th and 9th Street exits](public/audit/views/eighth-ninth.jpg) and the [I-80 and US 101 junction](public/audit/views/central-split.jpg) |
 | `/#alemany-split`, `/#geneva-ramps` | [Alemany interchange](public/audit/views/alemany-split.jpg) and [Ocean and Geneva over I-280](public/audit/views/geneva-ramps.jpg) |
@@ -134,12 +138,13 @@ Press **G** to choose a view or append its shortcut to the game URL.
 
 The tower proportions follow the [SF Planning section drawing](https://sfplanning.s3.amazonaws.com/archives/documents/6728-Sutro%20Tower%20DEIR%2008-0517%281%29.pdf#page=42). The [mall](src/stonestown.ts) uses the outlines of three surveyed buildings. The [Hallidie model](src/hallidie.ts) uses the [Public Works plan](https://sfpublicworks.org/sites/default/files/2025-08/Hallidie%20Plaza_First%20Open%20House_2025_07_23_webpage.pdf#page=8) to approximate the sunken plaza separately from street level. Exterior details, tenants, trees, vehicles and dock dimensions are illustrative. Cars in the lots do not indicate live occupancy. Walk along the dock toward the [boathouse](https://www.pacificrowingclub.org/contact-us), turn right and take the gangway to shore. Open water blocks walking and landing.
 
-The [local landscape database](public/world/landscapes.json) uses [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). To rebuild, install `tools/requirements.txt`, generate the world tiles, save the [BBBike San Francisco extract](https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf) as `.cache/SanFrancisco.osm.pbf` and run `.venv/bin/python tools/landscapes.py`. The script uses local feature IDs and checks the island in Blue Heron Lake, the three Lake Merced basins, the 18 Lincoln Park holes and the 27 Harding and Fleming holes. Check the source IDs if the map changes. The game serves the included database locally. After rebuilding the landscape or island data, refresh the layers in this order. The [island data](public/world/islands.json) uses the same extract and license. Keep the full overview step when building replacements change so old buildings disappear from the distant view too.
+The [local landscape database](public/world/landscapes.json) uses [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). To rebuild, install `tools/requirements.txt`, generate the world tiles, save the [BBBike San Francisco extract](https://download.bbbike.org/osm/bbbike/SanFrancisco/SanFrancisco.osm.pbf) as `.cache/SanFrancisco.osm.pbf` and run `.venv/bin/python tools/landscapes.py`. The script uses local feature IDs and checks the island in Blue Heron Lake, the three Lake Merced basins, the 18 Lincoln Park holes and the 27 Harding and Fleming holes. Check the source IDs if the map changes. The game serves the included database locally. The [island](public/world/islands.json) and [waterfront](public/world/waterfront.json) data use the same extract and license. After rebuilding the landscape, refresh the layers in this order. Keep the full overview step when building replacements change so old buildings disappear from the distant view too.
 
 ```sh
 .venv/bin/python tools/islands.py
 .venv/bin/python tools/street_detail.py
 .venv/bin/python tools/audit_freeways.py
+.venv/bin/python tools/waterfront.py
 .venv/bin/python tools/overview.py
 npm run audit:city
 npm run review:city

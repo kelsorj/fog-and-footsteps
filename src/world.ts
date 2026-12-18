@@ -1,3 +1,4 @@
+import { creekDeck, Waterfront, type WaterfrontData } from './waterfront'
 import { westApproach } from './westApproach'
 import { Islands, type IslandData } from './islands'
 import {
@@ -154,6 +155,7 @@ function groundTexture(
   near: boolean,
   rails: Rail[],
   land: LandscapesMap,
+  waterfront: Waterfront,
 ) {
   const c = document.createElement('canvas')
   const n = near ? 1536 : 256
@@ -176,6 +178,7 @@ function groundTexture(
   g.lineCap = 'round'
   streetGround(g, block.details)
   land.paint(g, x, z)
+  waterfront.paint(g, x, z)
   palaceGround(g, x, z)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
     g.save()
@@ -509,12 +512,13 @@ export class CityWorld {
   readonly terrain: Relief
   readonly skyline: Skyline
   private palace: Palace
+  readonly waterfront: Waterfront
   private additions: Building[]
   private streets: StreetDetail
   overview?: Overview
   private wide = false
   static async load(city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[]) {
-    const [info, relief, photos, landscapes, streets, islands, planting] = await Promise.all([
+    const [info, relief, photos, landscapes, streets, islands, planting, waterfront] = await Promise.all([
       read<Info>('index'),
       fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
       loadWalls().catch(() => ({
@@ -525,6 +529,7 @@ export class CityWorld {
       read<StreetData>('street-detail'),
       read<IslandData>('islands'),
       read<Planting>('planting'),
+      read<WaterfrontData>('waterfront'),
     ])
     if (relief.byteLength !== info.grid[2] * info.grid[3] * 2) throw Error('Bad elevation grid')
     const world = new CityWorld(
@@ -540,6 +545,7 @@ export class CityWorld {
       streets,
       islands,
       planting,
+      waterfront,
       photos.revision,
     )
     // The nearby terrain, buildings and physics do not depend on the distant layer.
@@ -579,11 +585,13 @@ export class CityWorld {
     streetData: StreetData,
     islandData: IslandData,
     private planting: Planting,
+    waterfront: WaterfrontData,
     private revision?: string,
   ) {
     this.cores = cores
     this.known = new Set(info.tiles)
     this.terrain = new Relief(info.grid, relief, player.terrain)
+    this.waterfront = new Waterfront(scene, this.terrain, finish, waterfront, player)
     gradeCoast(this.terrain, landscapes.west.shore)
     gradePalace(this.terrain)
     gradeHallidie(this.terrain)
@@ -605,7 +613,7 @@ export class CityWorld {
     this.land = new LandscapesMap(landscapes, scene, this.terrain, finish, streetData.summit, islands)
     buildSummit(scene, this.terrain, finish, streetData.summit)
     this.additions = buildWest(scene, this.terrain, finish, landscapes.west, landscapes.basins)
-    this.additions.push(...islandData.lots)
+    this.additions.push(...islandData.lots, ...this.waterfront.lots)
     this.additions.push({ id: 'radio-yard', p: streetData.summit.yard.slice(0, -1), base: 252, top: 265.45 })
     for (const bridge of this.land.bridges) bridge.colliders(player)
     parkLandmarks(scene, this.terrain, finish, player, this.land.lakes, landscapes.features.creek)
@@ -614,12 +622,13 @@ export class CityWorld {
     player.at = (x, z) =>
       plazaHeight(x, z) ??
       terraceHeight(x, z) ??
+      creekDeck(x, z) ??
       this.land.bridgeHeight(x, z) ??
       (onDock(x, z) ? 6.24 : this.terrain.at(x, z))
     player.canEnter = (x, z) =>
       this.terrain.district(x, z) ||
       !!(
-        this.terrain.at(x, z) > 0.05 &&
+        (creekDeck(x, z) ?? this.terrain.at(x, z)) > 0.05 &&
         this.loaded.get(keyAt(x, z))?.near &&
         !inLagoon(x, z) &&
         !this.land.submerged(x, z)
@@ -686,7 +695,9 @@ export class CityWorld {
             const { roads, details } = this.streets.tile(key, data.r)
             data.r = roads
             data.details = details
-            data.t = streetTrees(this.planting, key, data.t)
+            data.t = streetTrees(this.planting, key, data.t).filter(([x, z]) =>
+              this.waterfront.keepTree(x, z),
+            )
             // Surface tracks depend on the current transit feed, outside the static road bake.
             const tracks = this.lines.get(key)
             if (tracks) {
@@ -698,6 +709,7 @@ export class CityWorld {
               if (retailLots.has(lot.id)) lot.top = lotRoof(lot.id)
               if (
                 this.land.islands.omit.has(lot.id) ||
+                this.waterfront.omit.has(lot.id) ||
                 radioLots.has(lot.id) ||
                 mastLots.has(lot.id) ||
                 boatLots.has(lot.id) ||
@@ -758,11 +770,11 @@ export class CityWorld {
       z = j * 250
     const root = new T.Group()
     root.name = 'SF ' + key
-    const mat = groundTexture(data, x, z, near, this.lines.get(key) ?? [], this.land)
+    const mat = groundTexture(data, x, z, near, this.lines.get(key) ?? [], this.land, this.waterfront)
     if (near) {
       // The street canvas carries road layout. Tile the local asphalt up close
       // to retain pavement texture when a single map texel spans many pixels.
-      const plaza = (x === 0 || x === -250) && z === 750
+      const plaza = ((x === 0 || x === -250) && z === 750) || (x >= 1000 && x <= 1500 && z >= -500 && z <= 0)
       mat.customProgramCacheKey = () => (plaza ? 'hallidie-ground' : 'city-ground')
       mat.onBeforeCompile = (shader) => {
         shader.uniforms.grainMap = { value: (this.finish.asphalt as T.MeshStandardMaterial).map }
@@ -790,7 +802,7 @@ export class CityWorld {
       )
     const b = new Batch(this.terrain, { ...this.finish })
     for (const item of data.b) {
-      if (this.land.islands.lots.has(item.id)) {
+      if (this.land.islands.lots.has(item.id) || this.waterfront.models.has(item.id)) {
         if (near) block.colliders.push(this.player.wall(item.p, item.base - 4, item.top))
       } else if (this.land.va.has(item.id)) {
         hospital(b, item)
@@ -894,6 +906,8 @@ export class CityWorld {
           top = lot.top
       }
     }
+    if (x > 450 && x < 1750 && z > -320 && z < 3400) check(this.waterfront.lots)
+    if (Math.hypot(x - 1409, z + 154) < 8) top = 75
     if (x > 3100) check(this.land.islands.data.lots)
     if (this.terrain.district(x, z)) check(this.cores)
     for (const [key, block] of this.loaded) {
@@ -907,7 +921,7 @@ export class CityWorld {
     if (
       !Number.isFinite(x + z) ||
       !this.known.has(keyAt(x, z)) ||
-      this.terrain.at(x, z) < 0.1 ||
+      (creekDeck(x, z) ?? this.terrain.at(x, z)) < 0.1 ||
       inLagoon(x, z) ||
       this.land.submerged(x, z)
     )
@@ -931,7 +945,7 @@ export class CityWorld {
       ...rows.flatMap((t) => t.b).filter((b) => !palaceLots.has(b.id) || b.id === hall),
     ]
     const valid = (a: number, b: number) =>
-      this.terrain.at(a, b) > 0.15 &&
+      (creekDeck(a, b) ?? this.terrain.at(a, b)) > 0.15 &&
       !inLagoon(a, b) &&
       !this.land.submerged(a, b) &&
       !onSupport(a, b) &&

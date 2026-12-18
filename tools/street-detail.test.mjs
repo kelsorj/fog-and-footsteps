@@ -281,3 +281,35 @@ test('Shared pavement has one elevation and an open edge at every freeway juncti
   }
   assert.ok(joins >= 100)
 })
+
+test('Mission Creek, the Chase Center site and Bayfront Park stay clear of retired routing lines', () => {
+  const check = (name, p) => {
+    assert.notEqual(name, 'Mission Creek')
+    if (name === 'Unnamed 191' || name === 'Bridgeview' || name === 'Bridgeview Way')
+      assert.ok(!p.every(([x, z]) => x > 1325 && x < 1575 && z > 2825 && z < 3035))
+    if (name.startsWith('Terry A Francois')) assert.ok(!p.some(([x, z]) => x > 1620 && z > 2900 && z < 3010))
+  }
+  for (const key of ['5_7', '4_8', '5_11', '6_11', '6_12']) {
+    for (const [name, , p] of tile(key).roads) check(name, p)
+  }
+  atlas.streets.forEach((p, i) => check(atlas.names[i], p))
+  assert.ok(atlas.names.includes('Bridgeview Way'))
+  assert.ok(atlas.names.includes('Bridgeview Dr'))
+  // Both names lose their suffix in the world tiles. Preserve the Bayview street.
+  assert.ok(tile('0_26').roads.some(([name]) => name === 'Bridgeview'))
+  assert.ok(atlas.names.includes('Terry A Francois Blvd'))
+})
+
+test('Waterfront additions have one footprint per part and retire both solid roofs', () => {
+  const data = json('world/waterfront')
+  assert.ok(['0000003', '0000058'].every((id) => data.omit.includes(id)))
+  assert.equal(new Set(data.lots.map((b) => b.id)).size, data.lots.length)
+  assert.equal(data.lots.filter((b) => b.style === 'arena').length, 1)
+  for (const b of data.lots) {
+    assert.ok(b.height > 0 && b.p.length >= 3)
+    assert.ok(b.p.every(([x, z]) => Number.isFinite(x + z)))
+  }
+  for (const id of ['1204801755', '1311373439', '1311373437', '1204801750']) {
+    assert.ok(data.lots.some((l) => l.id === 'osm-' + id))
+  }
+})

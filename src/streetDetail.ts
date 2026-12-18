@@ -25,6 +25,14 @@ function replaced(name: string, p: Point[]) {
     /^(Alemany Blvd Off|Bay Shore Blvd (On|Off))( Ramp)?$/.test(name)
   )
     return true
+  if (name === 'Mission Creek') return true
+  // Former through streets on the Chase Center site and in Bayfront Park.
+  if (
+    /^(Bridgeview( Way)?|Unnamed 191)$/.test(name) &&
+    p.every(([x, z]) => x > 1325 && x < 1575 && z > 2825 && z < 3035)
+  )
+    return true
+  if (name.startsWith('Terry A Francois') && p.some(([x, z]) => x > 1620 && z > 2900 && z < 3010)) return true
   if (name.startsWith('Hwy 101 ') && p.every(([, z]) => z > 1500)) return true
   if (name === 'Sterling' || name === 'Sterling St') return true
   if (name === 'Perry' || name === 'Perry St') return p.some(([x]) => x < 500)
