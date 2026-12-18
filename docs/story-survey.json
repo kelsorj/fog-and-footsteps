@@ -1,0 +1,13 @@
+{
+  "source": "https://data.sf.gov/d/wv5m-vpq2",
+  "license": "PDDL 1.0",
+  "year": 2025,
+  "footprints": 176347,
+  "matched": 67914,
+  "categories": {
+    "possible raised base": 37457,
+    "compatible": 16844,
+    "review": 13613
+  },
+  "candidates": 16844
+}

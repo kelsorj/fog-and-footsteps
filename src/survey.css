@@ -1,0 +1,305 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  font:
+    14px/1.5 system-ui,
+    sans-serif;
+  background: #0d1922;
+  color: #f6fbfb;
+  --mint: #adebda;
+  --muted: #b3c6cf;
+  --line: #344855;
+}
+body {
+  margin: 0 auto;
+  max-width: 1580px;
+  padding: clamp(12px, 2.4vw, 36px);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+header,
+nav,
+.row,
+#stats,
+#legend,
+#links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+h1,
+h2 {
+  font:
+    600 36px/1.15 Georgia,
+    serif;
+  letter-spacing: -0.6px;
+}
+small,
+a {
+  color: var(--mint);
+}
+a {
+  text-underline-offset: 3px;
+}
+header small {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+h2 {
+  font-size: 25px;
+}
+p,
+footer,
+#legend {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+#stats {
+  padding: 16px 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+#stats strong {
+  color: var(--mint);
+  font-size: 20px;
+  font-weight: 600;
+  display: block;
+}
+main {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr 0.9fr 1.15fr;
+  align-items: start;
+}
+[hidden] {
+  display: none !important;
+}
+section {
+  min-width: 0;
+  background: #152732;
+  padding: clamp(14px, 1.4vw, 25px);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+}
+input,
+select,
+button,
+textarea {
+  font: inherit;
+  border: 1px solid #45606f;
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: #1c3443;
+  color: inherit;
+  max-width: 100%;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 10px;
+}
+button,
+select,
+canvas {
+  cursor: pointer;
+}
+button:hover,
+button[aria-current='true'] {
+  border-color: var(--mint);
+  background: #295057;
+}
+button[aria-current='true'],
+#result {
+  color: var(--mint);
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+canvas {
+  width: 100%;
+  background: #101e28;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+#legend {
+  justify-content: center;
+  gap: 6px;
+}
+i {
+  display: inline-block;
+  border-radius: 50%;
+  width: 9px;
+  height: 9px;
+  background: var(--mint);
+}
+i:nth-child(2) {
+  background: #7197ab;
+}
+i:nth-child(3) {
+  background: #fb946c;
+}
+#segments {
+  max-height: 52vh;
+  overflow: auto;
+  margin-top: 10px;
+}
+#segments button {
+  display: block;
+  text-align: left;
+  width: 100%;
+  margin: 4px 0;
+}
+#segments small {
+  display: block;
+  color: var(--muted);
+}
+#faces {
+  max-height: 168px;
+  overflow: auto;
+  margin: 14px 0;
+}
+#faces button {
+  font-size: 12px;
+  padding: 5px 7px;
+  margin: 2px;
+  line-height: 1.25;
+}
+#faces button.side {
+  background: transparent;
+  border: 0;
+  font-weight: 700;
+  color: var(--mint);
+}
+#faces button[aria-current='true'] {
+  outline: 1px solid var(--mint);
+  outline-offset: -2px;
+}
+#images {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin: 12px 0;
+}
+#images figure {
+  width: 47%;
+  flex-shrink: 0;
+  margin: 0;
+}
+#images img,
+#images canvas {
+  display: block;
+  border-radius: 7px;
+  width: 100%;
+  height: 126px;
+  object-fit: contain;
+  margin: 0;
+  background: #0a151e;
+}
+#images canvas {
+  cursor: default;
+  object-fit: cover;
+}
+figcaption {
+  font-size: 11px;
+  overflow-wrap: anywhere;
+  margin-top: 4px;
+  color: var(--muted);
+}
+.row,
+form {
+  margin-top: 12px;
+}
+form {
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+#links {
+  font-size: 13px;
+}
+button[type='submit'] {
+  color: #103731;
+  background: var(--mint);
+  font-weight: bold;
+}
+footer {
+  margin: 20px 0;
+}
+@media (max-width: 980px) {
+  main {
+    grid-template-columns: 1fr 1.2fr;
+  }
+  section:first-child {
+    grid-column: 1/-1;
+  }
+  canvas#coverage {
+    float: left;
+    width: 40%;
+    margin: 8px 16px 0 0;
+  }
+  #stats {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 660px) {
+  main {
+    display: block;
+  }
+  section {
+    margin-bottom: 12px;
+  }
+  section:first-child {
+    display: flow-root;
+  }
+  #segments {
+    height: 160px;
+  }
+  nav {
+    font-size: 13px;
+  }
+  #stats span {
+    width: 46%;
+  }
+  #stats strong {
+    font-size: 17px;
+  }
+}
+#reference:not(:empty) {
+  margin-top: 12px;
+}
+#reference img,
+#reference canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: default;
+  border-radius: 8px;
+}
+#reference button,
+#reference figcaption + img {
+  margin-top: 8px;
+}
+#reference canvas {
+  background: #09141d;
+}
+#checks {
+  color: #ffc99b;
+}
+#checks:empty {
+  display: none;
+}
+#advance {
+  margin-bottom: 10px;
+  font-size: 13px;
+}

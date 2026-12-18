@@ -1,0 +1,33 @@
+{
+  "source": "https://data.sf.gov/resource/c5ge-t6pj.json",
+  "license": "CC0",
+  "date": "2026-12-09",
+  "parcels": 154304,
+  "footprints": 176347,
+  "matched": 171258,
+  "uses": {
+    "Residential": 151813,
+    "Institutional": 2023,
+    "Mixed retail": 4312,
+    "Unknown": 2692,
+    "Retail": 2907,
+    "Mixed use": 1911,
+    "Visitor": 243,
+    "Office": 1802,
+    "Parking": 71,
+    "Industrial": 2733,
+    "Open space": 249,
+    "Garage": 197,
+    "Medical": 305
+  },
+  "frontageCandidates": {
+    "Institutional": 483,
+    "Mixed retail": 969,
+    "Retail": 1165,
+    "Visitor": 93,
+    "Office": 1027,
+    "Industrial": 1197,
+    "Garage": 128,
+    "Medical": 30
+  }
+}

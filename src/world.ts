@@ -1,3 +1,8 @@
+import { parcelFront } from './parcelFront'
+import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
+import { oceanBuilding, brightonGround } from './ocean'
+import { terminalOpenings } from './unityLayout'
+import { unityDetails, unityGround } from './unityPlaza'
 import { gradeWharf, pierHeight } from './wharf'
 import { housingGround } from './housing'
 import { sunnydaleGround } from './sunnydale'
@@ -217,6 +222,37 @@ function groundTexture(
     g.fillRect(-4.4, -37, 8.8, 26)
     g.restore()
   }
+  if (z === 6750 && (x === -5250 || x === -5000)) {
+    g.save()
+    // Apparatus apron and adjoining planting strip at Station 15.
+    draw([
+      [-5016, 6914],
+      [-4990, 6917],
+      [-4994, 6934],
+      [-5018, 6924],
+    ])
+    g.fillStyle = '#b6afa4'
+    g.fill()
+    g.strokeStyle = '#999085'
+    g.lineWidth = 0.1
+    for (let i = 0; i < 5; i++) {
+      draw([
+        [-5012 + i * 5, 6915 + i * 0.77],
+        [-5014 + i * 4.81, 6926 + i * 2.13],
+      ])
+      g.stroke()
+    }
+    draw([
+      [-5012, 6894],
+      [-5015, 6916],
+      [-5019, 6916],
+      [-5016, 6894],
+    ])
+    g.fillStyle = '#676c42'
+    g.fill()
+    g.restore()
+  }
+  if (z === 6750 && (x === -5250 || x === -5500)) brightonGround(g)
   paintWalkways(g, block.details)
   for (const [color, pad] of [
     ['#c4bcac', 6.6],
@@ -235,6 +271,7 @@ function groundTexture(
   }
   g.lineCap = 'round'
   if (curbs) gutters(g, curbs)
+  if (z === 6750 && (x === -5250 || x === -5000)) unityGround(g)
   // Keep the narrow parking aisles inside the mapped Marine Drive loop.
   if (x === -5750 && z === -3000) {
     const lot = block.details?.parking.find((p) => p.some(([a, b]) => a < -5520 && b < -2940))
@@ -360,9 +397,13 @@ function architecture(
   faces: Record<string, Face>,
   world: Walker,
   entry: Loaded,
+  tones: Uint32Array,
+  frontage: number,
+  stories: number,
 ) {
   const { p, id } = item,
     r = random(+id)
+  if (oceanBuilding(batch, item, world, entry.owned, near ? entry.colliders : undefined)) return
   if (id.startsWith('west-') || id === 'radio-yard') {
     if (near) entry.colliders.push(world.wall(p, item.base, item.top))
     return
@@ -431,7 +472,7 @@ function architecture(
   const trim = choose([0xfff5df, 0xeae6d9, 0x485864, 0xeee5d4], r)
   if (near && !persistent) entry.colliders.push(world.wall(p, base, top))
   if (id === '0000139') return marketFront(batch, { ...item, base, top })
-  if (!persistent) roof(batch, p, top, choose([0xaba69d, 0xd5d0c7, 0x918c84], r), 'roof')
+  if (!persistent) roof(batch, p, top, roofTone(tones, id, choose([0xaba69d, 0xd5d0c7, 0x918c84], r)), 'roof')
   for (let i = 0; i < p.length; i++) {
     const a = p[i],
       end = p[(i + 1) % p.length],
@@ -535,10 +576,12 @@ function architecture(
       continue
     }
     const cols = Math.min(24, Math.max(1, Math.round(l / 2.85)))
-    const rows = Math.max(1, Math.round((top - floor) / 3.22))
+    const rows = storyRows(stories, top - floor)
     const pitch = l / cols,
       level = (top - floor) / rows
+    const hasFront = parcelFront(w, frontage, i, floor, level)
     for (let j = 0; j < rows; j++) {
+      if (hasFront && j === rows - 1) continue
       const y = top - level * (j + 1)
       for (let k = 0; k < cols; k++) {
         const u = pitch * (k + 0.5),
@@ -579,24 +622,43 @@ export class CityWorld {
   private central: Building[]
   private streets: StreetDetail
   overview?: Overview
+  private uses: Uint32Array = new Uint32Array()
+  private stories: Uint32Array = new Uint32Array()
+  private tones: Uint32Array = new Uint32Array()
   private wide = false
   static async load(city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[]) {
-    const [info, relief, photos, landscapes, streets, islands, planting, waterfront, spaces, tracks] =
-      await Promise.all([
-        read<Info>('index'),
-        fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
-        loadWalls().catch(() => ({
-          catalog: {} as Pack,
-          revision: undefined,
-        })),
-        read<Landscapes>('landscapes'),
-        read<StreetData>('street-detail'),
-        read<IslandData>('islands'),
-        read<Planting>('planting'),
-        read<WaterfrontData>('waterfront'),
-        read<SpaceData>('open-spaces'),
-        read<RailData>('railways'),
-      ])
+    const [
+      info,
+      relief,
+      photos,
+      landscapes,
+      streets,
+      islands,
+      planting,
+      waterfront,
+      spaces,
+      tracks,
+      tones,
+      uses,
+      stories,
+    ] = await Promise.all([
+      read<Info>('index'),
+      fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
+      loadWalls().catch(() => ({
+        catalog: {} as Pack,
+        revision: undefined,
+      })),
+      read<Landscapes>('landscapes'),
+      read<StreetData>('street-detail'),
+      read<IslandData>('islands'),
+      read<Planting>('planting'),
+      read<WaterfrontData>('waterfront'),
+      read<SpaceData>('open-spaces'),
+      read<RailData>('railways'),
+      loadPairs(url + 'roof-tones.bin'),
+      loadPairs(url + 'parcel-uses.bin'),
+      loadPairs(url + 'stories.bin'),
+    ])
     if (relief.byteLength !== info.grid[2] * info.grid[3] * 2) throw Error('Bad elevation grid')
     const world = new CityWorld(
       city,
@@ -616,6 +678,9 @@ export class CityWorld {
       tracks,
       photos.revision,
     )
+    world.tones = tones
+    world.uses = uses
+    world.stories = stories
     // The nearby terrain, buildings and physics do not depend on the distant layer.
     const binary = async (file: string) => {
       const r = await fetch(url + file)
@@ -837,6 +902,11 @@ export class CityWorld {
       data.r,
       data.details,
       (cut) => {
+        // Ocean Avenue, across both tiles at the apparatus driveway.
+        if (z === 6750 && (x === -5250 || x === -5000)) {
+          cut([-5015.4, 6922.9], [-4996.4, 6931.4], 2.35)
+          terminalOpenings(cut)
+        }
         for (const s of this.railways.at(x, z))
           if (s.role !== 'tunnel') cut(s.a, s.b, profiles[s.kind].width / 2 + 0.65)
         for (const { door } of access) {
@@ -917,7 +987,18 @@ export class CityWorld {
       } else if (this.land.va.has(item.id)) {
         hospital(b, item)
         if (near) block.colliders.push(this.player.wall(item.p, item.base - 6, item.top))
-      } else architecture(b, item, near, this.photos[key] ?? {}, this.player, block)
+      } else
+        architecture(
+          b,
+          item,
+          near,
+          this.photos[key] ?? {},
+          this.player,
+          block,
+          this.tones,
+          lookup(this.uses, item.id),
+          lookup(this.stories, item.id),
+        )
     }
     if (near) {
       this.land.details(b, x, z)
@@ -926,6 +1007,7 @@ export class CityWorld {
         stairGardens(b, data.details.stairGardens, x, z)
       }
       if (key === '-18_13') block.colliders.push(...towerFeet(this.player))
+      if (key === '-21_27') block.colliders.push(...unityDetails(b, this.player))
       if (key === '-37_24') block.colliders.push(...boatColliders(this.player))
     }
     if (x === -250 && z === 750) block.colliders.push(...buildPlaza(b, this.player, near))
@@ -1057,7 +1139,7 @@ export class CityWorld {
     }
     return top
   }
-  async arrive(x: number, z: number, exact = false) {
+  async arrive(x: number, z: number, exact = false, facing?: string) {
     const request = ++this.generation
     if (
       !Number.isFinite(x + z) ||
@@ -1130,6 +1212,16 @@ export class CityWorld {
     for (const [idx, k] of nearby.entries()) if (this.wanted.get(k)) this.install(k, rows[idx], true)
     this.queue = this.queue.filter((k) => this.loaded.get(k)?.near !== this.wanted.get(k))
     this.player.spawn(x, z)
+    // Aim at the selected building from the actual safe landing spot.
+    const target = facing && walls.find((w) => w.id === facing)
+    if (target) {
+      const xs = target.p.map((v) => v[0]),
+        zs = target.p.map((v) => v[1])
+      return Math.atan2(
+        (Math.min(...zs) + Math.max(...zs)) / 2 - z,
+        (Math.min(...xs) + Math.max(...xs)) / 2 - x,
+      )
+    }
     return road.yaw
   }
 }

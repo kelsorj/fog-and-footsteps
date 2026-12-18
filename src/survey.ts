@@ -1,0 +1,763 @@
+import { frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
+import { projectPhoto, type CameraPose } from './projection'
+import { sites } from './buildingReview'
+import { photoVersion, loadWalls, wallUrl, type Face } from './wallPhotos'
+import roofs from '../docs/roof-survey.json'
+
+// Public index has no remote camera identifiers. The dev server can look up one
+// source link and local aerial tile for a selected footprint.
+const leadNames: Record<number, string> = {
+  0: 'Needs street imagery',
+  1: 'Mapillary wall candidate',
+  2: 'Panoramax candidate',
+  3: 'Mapillary wall candidate · Panoramax also available',
+  4: 'Panorama sightline',
+  8: 'Directional sightline',
+  16: 'Oblique sightline',
+  32: 'Possible upper wall only · check roof obstructions',
+  64: 'KartaView · check date and direction',
+  128: 'Mapillary sightline from beyond the land boundary',
+  256: 'Possible partial wall · check the visible section',
+}
+type Building = [
+  id: string,
+  side: string,
+  x: number,
+  z: number,
+  setback: number,
+  lead: number,
+  clearStreet?: string,
+]
+type Segment = [
+  cnn: string,
+  street: string,
+  district: number,
+  layer: string,
+  x: number,
+  z: number,
+  length: number,
+  count: number,
+  any: number,
+  pano: number,
+  buildings: Building[],
+]
+type Index = {
+  segments: Segment[]
+  districts: string[]
+  summary: { km: number; cameraKm: number; footprints: number; leads: Record<string, number> }
+}
+type Entry = { status: string; note: string; time: string }
+const get = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T
+const text = (id: string, value: string) => (get(id).textContent = value)
+const select = (id: string) => get<HTMLSelectElement>(id)
+const num = (v: number) => v.toLocaleString('en-US')
+const label = (s: string) => s.toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase())
+const colors = ['#fb946c', '#7197ab', '#adebda']
+const ocean = new Map(sites.map((s) => [s.id, s]))
+const cache = 'sf.survey.notes.v1'
+const api = './api/street-survey/'
+const data = async (key: string) => {
+  const r = await fetch(api + key, { headers: { 'X-Street-Survey': '1' } })
+  if (!r.ok || !r.headers.get('Content-Type')?.includes('application/json')) return {}
+  return r.json()
+}
+function button(value: string, current: boolean, action: () => void) {
+  const el = document.createElement('button')
+  el.textContent = value
+  el.setAttribute('aria-current', String(current))
+  el.onclick = action
+  return el
+}
+function link(url: string, caption: string) {
+  const a = document.createElement('a')
+  a.textContent = caption
+  a.href = url
+  a.target = '_blank'
+  a.rel = 'noopener noreferrer'
+  return a
+}
+function figure(content: HTMLElement, caption: string | HTMLElement) {
+  const f = document.createElement('figure'),
+    c = document.createElement('figcaption')
+  c.append(caption)
+  f.append(content, c)
+  get('images').append(f)
+}
+// Leave any rays outside a flat camera’s field of view transparent.
+function towardBuilding(img: HTMLImageElement, pose: CameraPose, yaw: number) {
+  const source = document.createElement('canvas')
+  const w = (source.width = img.naturalWidth),
+    h = (source.height = img.naturalHeight)
+  const ctx = source.getContext('2d')!
+  ctx.drawImage(img, 0, 0)
+  const pixels = new Uint32Array(ctx.getImageData(0, 0, w, h).data.buffer)
+  const view = document.createElement('canvas')
+  view.width = frameWidth
+  view.height = frameHeight
+  const out = view.getContext('2d')!,
+    raw = out.createImageData(view.width, view.height)
+  const buffer = new Uint32Array(raw.data.buffer)
+  const cos = Math.cos(yaw),
+    sin = Math.sin(yaw)
+  const camera = { ...pose, y: 0 }
+  let covered = 0
+  for (let j = 0; j < view.height; j++)
+    for (let i = 0; i < view.width; i++) {
+      const up = (horizon - j) / focal,
+        side = (i - frameWidth / 2) / focal
+      const [u, v] = projectPhoto(camera, pose.x + cos - side * sin, up, pose.z + sin + side * cos)
+      if (!Number.isFinite(u + v) || v < 0 || v > 1) continue
+      if (pose.lens && (u < 0 || u >= 1)) continue
+      const col = pose.lens ? u : (u + 2) % 1
+      buffer[j * view.width + i] = pixels[Math.min(h - 1, Math.floor((1 - v) * h)) * w + Math.floor(col * w)]
+      covered++
+    }
+  if (covered < buffer.length * 0.28 || !buffer[Math.round(horizon) * view.width + view.width / 2]) return
+  out.putImageData(raw, 0, 0)
+  view.setAttribute('aria-label', 'Approximate view toward the building from a nearby panorama')
+  return view
+}
+
+// Load a single, idle, same-origin game frame only on request. It renders
+// one snapshot at a time, without a traffic feed or a continuous render loop.
+let game: HTMLIFrameElement | undefined
+async function renderer() {
+  if (!game) {
+    game = document.createElement('iframe')
+    game.width = String(frameWidth)
+    game.height = String(frameHeight)
+    game.title = '3D comparison renderer'
+    game.tabIndex = -1
+    game.setAttribute('aria-hidden', 'true')
+    game.style.cssText = 'position:fixed;inset:0;opacity:0;pointer-events:none;border:none'
+    game.src = './?survey-frame'
+    document.body.appendChild(game)
+  }
+  for (let i = 0; i < 600; i++) {
+    const render = (game?.contentWindow as (Window & { surveySnapshot?: SurveyRender }) | null)
+      ?.surveySnapshot
+    if (render) return render
+    await new Promise((done) => setTimeout(done, 100))
+  }
+  game?.remove()
+  game = undefined
+  throw Error('Unable to initialize game')
+}
+function compare(section: HTMLElement, photo: CameraPose, yaw: number) {
+  const load = button('Compare 3D from here', false, async () => {
+    load.disabled = true
+    load.textContent = 'Rendering this view…'
+    try {
+      const render = await renderer()
+      if (!load.isConnected) return
+      const img = new Image()
+      img.src = await render({ x: photo.x, z: photo.z, yaw })
+      img.alt = 'Current 3D model from the same camera coordinates'
+      await img.decode()
+      if (!load.isConnected) return
+      const caption = document.createElement('figcaption')
+      caption.textContent = 'Current model · approximate lens and mounting height'
+      load.replaceWith(img, caption)
+    } catch (error) {
+      if (String(error).includes('Choose a spot on land')) {
+        load.replaceWith(
+          'The camera is outside the playable terrain. Use Walk here to inspect the nearest mapped street.',
+        )
+        return
+      }
+      load.textContent = '3D view unavailable · retry'
+      load.disabled = false
+    }
+  })
+  section.append(load)
+}
+
+function previewLink(id: string, outside: boolean) {
+  const section = get('reference')
+  const load = button('View street photo', false, async () => {
+    load.disabled = true
+    load.textContent = 'Loading photo…'
+    try {
+      const { image, photo, yaw, panorama } = await data('photo/' + id)
+      if (!photo || photo.license !== 'CC-BY-SA-4.0') throw Error('No licensed image')
+      const img = new Image()
+      img.alt = 'Nearby photo for review'
+      img.src = image
+      await img.decode()
+      if (!load.isConnected) return
+      const projected = panorama || photo.lens ? towardBuilding(img, photo, yaw) : undefined
+      const by = document.createElement('figcaption')
+      by.append(
+        link(photo.source, photo.by + ' · ' + photo.date + ' on Mapillary'),
+        ' · ',
+        link('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0'),
+        projected ? ' · perspective crop' : ' · full frame',
+        projected && !panorama ? ' · dark borders are outside the camera view.' : '',
+        ' · Check the address.',
+      )
+      section.replaceChildren(projected ?? img, by)
+      if (outside)
+        by.append(' This footprint is outside the base terrain. Check map coverage before comparing in 3D.')
+      else if (projected) compare(section, photo, yaw)
+    } catch {
+      load.textContent = 'Photo unavailable · retry'
+      load.disabled = false
+    }
+  })
+  section.append(load)
+}
+
+async function loadIndex<T>(name: string): Promise<T> {
+  const response = await fetch('./audit/' + name + '.json.gz')
+  if (!response.ok) throw Error('Street index unavailable')
+  const blob = await response.blob()
+  const compressed = new Uint8Array(await blob.slice(0, 2).arrayBuffer())[0] === 31
+  return JSON.parse(
+    compressed
+      ? await new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))).text()
+      : await blob.text(),
+  )
+}
+
+// The existing Panoramax atlas sometimes covers a second face of a
+// building whose primary camera is on Mapillary.
+let secondary: Promise<Map<string, string[]>> | undefined
+function otherViews() {
+  return (secondary ??= fetch('./facades/preview.json')
+    .then((r) => r.json())
+    .then(({ buildings, photos }) => {
+      const views = new Map<string, string[]>()
+      for (const building of buildings) {
+        const ids = Object.values<string>(building.faces).filter(
+          (id) => photos[id]?.license === 'CC-BY-SA-4.0' && /^[a-f0-9-]{36}$/.test(id),
+        )
+        views.set(building.id, Array.from(new Set(ids)))
+      }
+      return views
+    })
+    .catch(() => new Map<string, string[]>()))
+}
+
+async function run() {
+  type Checks = { reasons: Record<string, string>; flags: Record<string, number> }
+  const [{ segments, districts, summary }, { reasons, flags }] = await Promise.all([
+    loadIndex<Index>('streets'),
+    loadIndex<Checks>('review'),
+  ])
+  const rules = Object.entries(reasons)
+  const photos = new Map<string, [string, Face][]>()
+  let held = new Set<string>(),
+    token = 0,
+    revision = ''
+  const notes: Record<string, Entry> = {}
+  // One transaction per selection. A citywide review log exceeds typical
+  // localStorage limits and separate tabs must not overwrite unrelated notes.
+  const database = await new Promise<IDBDatabase>((resolve, reject) => {
+    const open = indexedDB.open(cache, 1)
+    open.onupgradeneeded = () => open.result.createObjectStore('notes')
+    open.onsuccess = () => resolve(open.result)
+    open.onerror = () => reject(open.error)
+  }).catch(() => undefined)
+  async function readNotes() {
+    if (!database) return
+    const store = database.transaction('notes').objectStore('notes')
+    const all = store.getAll()
+    await new Promise<void>((resolve, reject) => {
+      all.onsuccess = () => {
+        for (const { key, value } of all.result) notes[key] = value
+        resolve()
+      }
+      all.onerror = () => reject(all.error)
+    })
+  }
+  await readNotes().catch(() => {})
+  const drafts = new Map<string, Entry>()
+  const selections = new Map<Segment, string>()
+  const area = select('area'),
+    filter = select('filter'),
+    search = get<HTMLInputElement>('search')
+  const issue = select('issue'),
+    note = get<HTMLTextAreaElement>('note')
+  const profiles = new Map<string, Segment>()
+  for (const s of segments) for (const b of s[10]) profiles.set(b[0], s)
+  const eligible = (b: Building) => (photos.has(b[0]) ? 2 : b[5] ? 1 : 0)
+  let filtered = segments,
+    current = segments[0],
+    subject = '',
+    active: Building | undefined
+  function stats() {
+    const count = summary.footprints,
+      leads = count - summary.leads['Needs photography']
+    const rows = [
+      [num(segments.length), 'DataSF segments'],
+      [num(count), 'footprints indexed'],
+      [num(leads) + ' · ' + ((100 * leads) / count).toFixed(1) + '%', 'street-level leads'],
+      [num(summary.leads['Needs photography']), 'need street imagery'],
+      [num(roofs.screened - roofs.results['no pixels']), 'with aerial samples'],
+      [revision ? num(photos.size) : '—', 'with eligible wall photos'],
+    ]
+    get('stats').replaceChildren(
+      ...rows.map(([n, title]) => {
+        const el = document.createElement('span'),
+          strong = document.createElement('strong')
+        strong.textContent = n
+        el.append(strong, title)
+        return el
+      }),
+    )
+  }
+  const conditions = document.createElement('optgroup')
+  conditions.label = 'Check model'
+  for (const [key, value] of rules) conditions.append(new Option(value, 'check-' + key))
+  filter.append(conditions)
+  function matches(s: Segment, b: Building) {
+    if (filter.value.startsWith('check-')) return !!(flags[b[0]] & Number(filter.value.slice(6)))
+    switch (filter.value) {
+      case 'gap':
+        return !b[5] && !photos.has(b[0])
+      case 'clear':
+        return !!b[6] && !photos.has(b[0])
+      case 'hidden':
+        return !b[5] && !b[6] && !photos.has(b[0])
+      case 'photo':
+        return photos.has(b[0])
+      case 'upper':
+        return !!(b[5] & 32)
+      case 'partial':
+        return !!(b[5] & 256)
+      case 'edge':
+        return !!(b[5] & 128)
+      case 'karta':
+        return !!(b[5] & 64)
+      case 'pending':
+        return !notes[s[0] + '/' + b[0]]?.status
+      case 'lead':
+        return b[5] && !photos.has(b[0])
+      case 'held':
+        return held.has(b[0])
+      case 'issue':
+        return flagged(s[0] + '/' + b[0])
+      default:
+        return true
+    }
+  }
+  function flagged(key: string) {
+    return ['Model incorrect', 'Needs photography'].includes(notes[key]?.status)
+  }
+  const map = get<HTMLCanvasElement>('coverage'),
+    ctx = map.getContext('2d')!
+  // World axes are rotated relative to true east and north.
+  const project = (x: number, z: number) => [
+    465 + (x * 0.98656 + z * 0.16339) * 0.042,
+    210 + (z * 0.98656 - x * 0.16339) * 0.042,
+  ]
+  function drawMap() {
+    ctx.clearRect(0, 0, map.width, map.height)
+    const relevant = new Set(filtered)
+    for (const s of segments) {
+      const isMatch = relevant.has(s)
+      for (const b of s[10]) {
+        const [x, y] = project(b[2], b[3])
+        ctx.globalAlpha = isMatch && matches(s, b) ? 0.95 : 0.12
+        ctx.fillStyle = colors[eligible(b)]
+        ctx.fillRect(x, y, 1.75, 1.75)
+      }
+    }
+    ctx.globalAlpha = 1
+    if (filtered.length) {
+      const [x, y] = project(current[4], current[5])
+      ctx.beginPath()
+      ctx.arc(x, y, 9, 0, 2 * Math.PI)
+      ctx.lineWidth = 3
+      ctx.strokeStyle = 'white'
+      ctx.stroke()
+    }
+  }
+  function list() {
+    const i = filtered.indexOf(current)
+    text('result', i === -1 ? 'No results' : num(i + 1) + ' of ' + num(filtered.length))
+    get<HTMLButtonElement>('prev').disabled = i <= 0
+    get<HTMLButtonElement>('next').disabled = i < 0 || i === filtered.length - 1
+    const start = Math.max(0, Math.min(i - 2, filtered.length - 30))
+    const rows = filtered.slice(start, start + 30).map((s) => {
+      const el = button(label(s[1]) + ' · ' + s[0], s === current, () => choose(s))
+      const sub = document.createElement('small')
+      sub.textContent = districts[s[2]] + ' · ' + s[6] + ' m · ' + s[10].length + ' footprints'
+      el.append(sub)
+      return el
+    })
+    get('segments').replaceChildren(...rows)
+    const saved = Object.entries(notes).filter(([, v]) => v.status)
+    const faces = saved.filter(([k]) => k.endsWith('/S/E') || k.endsWith('/N/W')).length
+    text(
+      'reviewed',
+      num(saved.length - faces) + ' building notes · ' + num(faces) + ' street side notes locally',
+    )
+    get('segments').scrollTop = 0
+    drawMap()
+  }
+  function refine(preferred?: Segment, id?: string) {
+    const q = search.value.toUpperCase().trim()
+    filtered = segments.filter(
+      (s) =>
+        (!q || s[1].includes(q) || s[0] === q || s === profiles.get(q)) &&
+        (!area.value || s[2] === Number(area.value)) &&
+        (!filter.value ||
+          (filter.value === 'none'
+            ? !s[10].length
+            : s[10].some((b) => matches(s, b)) ||
+              (filter.value === 'issue' && ['N/W', 'S/E'].some((side) => flagged(s[0] + '/' + side))))),
+    )
+    const total = filtered.reduce((sum, s) => sum + s[10].reduce((n, b) => n + Number(!!matches(s, b)), 0), 0)
+    text('result-total', num(total) + ' matching footprints')
+    get('details').hidden = !filtered.length
+    if (filtered.length) choose(preferred && filtered.includes(preferred) ? preferred : filtered[0], id || q)
+    else {
+      token++
+      list()
+    }
+  }
+  const orderedMembers = (s: Segment) =>
+    s[10].filter((b) => matches(s, b)).sort((a, b) => b[2] - a[2] || a[3] - b[3])
+  function choose(s: Segment, id = selections.get(s)) {
+    current = s
+    const [cnn, name, d, layer, x, z, length, n, near, pano, members] = s
+    active = members.find((b) => b[0] === id)
+    if (!active && id !== 'N/W' && id !== 'S/E') active = orderedMembers(s)[0]
+    const pickSouth = id === 'S/E' || (filter.value === 'issue' && id !== 'N/W' && flagged(cnn + '/S/E'))
+    const key = active?.[0] ?? (pickSouth ? 'S/E' : 'N/W')
+    selections.set(s, key)
+    subject = cnn + '/' + key
+    history.replaceState(null, '', '#' + subject)
+    text('street', label(name) + ' · ' + cnn)
+    text(
+      'cross',
+      districts[d] +
+        ' · ' +
+        layer +
+        ' · ' +
+        length +
+        ' m. ' +
+        near +
+        '/' +
+        n +
+        ' samples within 25 m of a camera, ' +
+        pano +
+        '/' +
+        n +
+        ' near a panorama.',
+    )
+    const target = active ? [active[2], active[3]] : [x, z]
+    get<HTMLAnchorElement>('walk').href =
+      './#walk-' + target.join('_') + (active ? '_' + key.split('.')[0] : '')
+    const comparison = get<HTMLAnchorElement>('matched')
+    comparison.hidden = !ocean.has(key)
+    comparison.href = './#building-' + key
+    const queue = orderedMembers(s)
+    get<HTMLButtonElement>('advance').disabled =
+      filtered.at(-1) === current && (queue.length === 0 || queue.at(-1) === active)
+    const faces = get('faces')
+    faces.replaceChildren()
+    for (const side of ['N/W', 'S/E']) {
+      const row = document.createElement('div')
+      const head = button(side + ' side', key === side, () => choose(s, side))
+      head.className = 'side'
+      row.append(head)
+      const sorted = members.filter((b) => side.includes(b[1])).sort((a, b) => b[2] - a[2] || a[3] - b[3])
+      for (const b of sorted) {
+        const el = button(b[1] + ' ' + b[0] + (notes[cnn + '/' + b[0]] ? ' •' : ''), key === b[0], () =>
+          choose(s, b[0]),
+        )
+        el.style.color = eligible(b) === 1 ? '#b8d5e4' : colors[eligible(b)]
+        row.append(el)
+      }
+      faces.append(row)
+    }
+    const selected = faces.querySelector<HTMLElement>('[aria-current=true]')
+    if (selected)
+      faces.scrollTop = selected.getBoundingClientRect().top - faces.getBoundingClientRect().top - 40
+    const saved = drafts.get(subject) ?? notes[subject]
+    issue.value = saved?.status ?? ''
+    note.value = saved?.note ?? ''
+    text(
+      'message',
+      drafts.has(subject) ? 'Unsaved note' : saved ? 'Saved on this browser' : 'Notes stay in this browser.',
+    )
+    text('subject', active ? 'Building ' + key : sideTitle(key))
+    get('focus').hidden = !active
+    get('reference').replaceChildren()
+    get('links').replaceChildren()
+    get('images').replaceChildren()
+    token++
+    if (active) void show(active, token)
+    list()
+  }
+  function sideTitle(side: string) {
+    return side + ' side · check crossings, paths and open spaces'
+  }
+  async function show(b: Building, request: number) {
+    const [id, , , , gap, code] = b
+    const label = leadNames[code]
+    text('title', ocean.get(id)?.name ?? 'Footprint ' + id)
+    const checks = rules.filter(([bit]) => flags[id] & Number(bit)).map(([, reason]) => reason)
+    text('checks', checks.length ? 'Review · ' + checks.join(' · ') : '')
+    text(
+      'source',
+      label + ' · ' + gap + ' m from centerline' + (held.has(id) ? ' · some views withheld' : ''),
+    )
+    if (!code)
+      get('source').append(
+        b[6]
+          ? ' · possible sightline from ' + b[6] + '. Check access.'
+          : ' · no clear line from sampled streets.',
+      )
+    for (const [key, face] of photos.get(id) ?? []) {
+      const img = new Image()
+      img.alt = 'Projected wall ' + key
+      img.src = wallUrl(key, face)
+      const caption = document.createElement('span')
+      caption.append(
+        link(face.source, face.by + ' · ' + face.date),
+        ' · ',
+        link('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0 · source crop'),
+      )
+      if (face.mask || face.cut) caption.append(' · masked or trimmed in game')
+      if (face.recovery) {
+        caption.append(' · recovered')
+        for (const donor of face.recovery.donors)
+          caption.append(' · ', link(donor.source, donor.by + ' · ' + donor.date))
+      }
+      figure(img, caption)
+    }
+    if (photos.has(id)) get('links').append(link('./facades.html#' + id, 'Inspect wall ↗'))
+    const { preview, roof, lead, use, story } = await data(id).catch(() => ({}))
+    if (request !== token) return
+    if (preview && roof && lead && /^\d+$/.test(lead)) previewLink(id, !!(flags[id] & 256))
+    if (lead && /^\d+$/.test(lead))
+      get('links').append(link('https://www.mapillary.com/app/?pKey=' + lead, 'Mapillary lead ↗'))
+    if (code & 2) {
+      const views = (await otherViews()).get(id) ?? []
+      if (request !== token) return
+      const refs = new Set(views)
+      if (lead && /^[a-f0-9-]{36}$/.test(lead)) refs.add(lead)
+      for (const [i, ref] of [...refs].entries())
+        get('links').append(link('https://panoramax.fr/#focus=pic&pic=' + ref, 'Panoramax ' + (i + 1) + ' ↗'))
+    }
+    const old = typeof lead === 'string' && /^karta\/(\d+)\/(\d+)\/(\d+)\/(\d{4}-\d{2}-\d{2})$/.exec(lead)
+    if (old) {
+      const [, sequence, frame, photo, date] = old
+      get('links').append(
+        link(
+          'https://kartaview.org/details/' + sequence + '/' + frame + '/track-info',
+          'KartaView · ' + date + ' ↗',
+        ),
+        link('https://api.kartaview.org/2.0/photo/' + photo, 'Camera record ↗'),
+        link(
+          'https://creativecommons.org/licenses/by-sa/4.0/',
+          '© Grab and KartaView Contributors · CC BY-SA 4.0',
+        ),
+      )
+    }
+    if (use)
+      get('links').append(
+        link('https://data.sf.gov/d/c5ge-t6pj', 'Parcel · ' + use[0] + ' · ' + use[1] + '% overlap ↗'),
+      )
+    if (story) {
+      const [levels, height, reason] = story
+      get('links').append(
+        link(
+          'https://data.sf.gov/d/wv5m-vpq2',
+          '2025 roll · ' +
+            levels +
+            (levels === 1 ? ' story' : ' stories') +
+            ' · ' +
+            height +
+            ' m in model · ' +
+            reason +
+            ' ↗',
+        ),
+      )
+    }
+    if (!roof) return
+    const [e, n, reason] = roof
+    const x = Math.floor(e / 3000) * 3000,
+      y = Math.floor(n / 3000) * 3000
+    const img = new Image()
+    img.src = api + x + '_' + y + '.jpg'
+    try {
+      await img.decode()
+    } catch {
+      return
+    }
+    if (request !== token) return
+    const tile = document.createElement('canvas')
+    tile.width = 200
+    tile.height = 140
+    const c = tile.getContext('2d')!
+    c.drawImage(img, e - x + 90, y + 3140 - n - 35, 100, 70, 0, 0, 200, 140)
+    c.strokeStyle = '#ff663c'
+    c.lineWidth = 2
+    c.beginPath()
+    c.arc(100, 70, 8, 0, Math.PI * 2)
+    c.stroke()
+    figure(tile, 'USDA NAIP 2022 · ' + reason)
+  }
+  function options() {
+    for (const d of [...districts].sort()) area.add(new Option(d, String(districts.indexOf(d))))
+    for (const control of [area, filter, search])
+      control.oninput = () => {
+        selections.clear()
+        refine()
+      }
+    get('prev').onclick = () => choose(filtered[filtered.indexOf(current) - 1])
+    get('next').onclick = () => choose(filtered[filtered.indexOf(current) + 1])
+    map.onclick = (e) => {
+      const x = (e.offsetX * map.width) / map.clientWidth,
+        y = (e.offsetY * map.height) / map.clientHeight
+      const distance = (s: Segment) => {
+        const [u, v] = project(s[4], s[5])
+        return (x - u) ** 2 + (y - v) ** 2
+      }
+      const nearest = segments.reduce((a, b) => (distance(a) < distance(b) ? a : b))
+      area.value = filter.value = ''
+      search.value = nearest[1]
+      refine(nearest)
+    }
+    const entry = () => ({ note: note.value, status: issue.value, time: new Date().toISOString() })
+    issue.oninput = note.oninput = () => {
+      drafts.set(subject, entry())
+      text('message', 'Unsaved note')
+    }
+    get('advance').onclick = () => {
+      const queue = orderedMembers(current)
+      const i = queue.findIndex((b) => b[0] === active?.[0])
+      if (i + 1 < queue.length) return choose(current, queue[i + 1][0])
+      const next = filtered[filtered.indexOf(current) + 1]
+      if (next) choose(next, '')
+    }
+    document.querySelector('form')!.onsubmit = async (e) => {
+      e.preventDefault()
+      const key = subject,
+        value = drafts.get(key) ?? entry()
+      try {
+        if (!database) throw Error('Storage unavailable')
+        await new Promise<void>((resolve, reject) => {
+          const tx = database.transaction('notes', 'readwrite')
+          tx.oncomplete = () => resolve()
+          tx.onabort = () => reject(tx.error)
+          tx.objectStore('notes').put({ key, value }, key)
+        })
+        const before = orderedMembers(current)
+        const following = active && before[before.indexOf(active) + 1]
+        notes[key] = value
+        if (drafts.get(key) === value) drafts.delete(key)
+        if (subject === key) {
+          if ((filter.value === 'pending' || filter.value === 'issue') && !drafts.has(key)) {
+            const target = active && matches(current, active) ? active : following
+            const next = filtered[filtered.indexOf(current) + 1]
+            refine(target || !next ? current : next, target?.[0])
+          } else {
+            text('message', drafts.has(key) ? 'Unsaved note' : 'Saved on this browser')
+            list()
+          }
+        }
+      } catch {
+        if (subject === key) text('message', 'Storage unavailable. Draft retained in this tab.')
+      }
+    }
+    get('export').onclick = async () => {
+      await readNotes().catch(() => {})
+      const el = document.createElement('a')
+      el.href = URL.createObjectURL(new Blob([JSON.stringify(notes, null, 2)], { type: 'application/json' }))
+      el.download = 'sf-street-notes.json'
+      el.click()
+      setTimeout(() => URL.revokeObjectURL(el.href), 1000)
+    }
+  }
+  async function progress() {
+    const { updated, processed, eligible, audit, recovery } = await data('progress').catch(() => ({}))
+    if (updated) {
+      const status = ['Camera processing · ' + num(processed) + ' of ' + num(eligible)]
+      if (audit)
+        status.push('Wall checks (' + audit.stage + ') · ' + num(audit.checked) + ' of ' + num(audit.total))
+      if (recovery)
+        status.push(
+          'Recovery · ' +
+            recovery.phase +
+            (recovery.total ? ' · ' + num(recovery.checked) + ' of ' + num(recovery.total) : ''),
+        )
+      const time = Math.max(
+        Date.parse(updated),
+        Date.parse(recovery?.updated) || 0,
+        Number(audit?.updated || 0) * 1000,
+      )
+      text(
+        'pipeline',
+        status.join('. ') +
+          '. Last report ' +
+          new Date(time).toLocaleString('en-US', { timeZone: 'America/Los_Angeles' }) +
+          ' SF time.',
+      )
+    }
+    // The receiver only updates the marker after checking the entire delivery.
+    try {
+      const r = await fetch('./world/revision.json', { cache: 'no-store' })
+      if (r.ok && photoVersion(await r.json()) !== revision) {
+        await refresh()
+        refine(current, subject.slice(subject.indexOf('/') + 1))
+      }
+    } catch {
+      /* Keep the last good catalog until the next poll. */
+    }
+  }
+  async function refresh() {
+    try {
+      const walls = await loadWalls()
+      if (revision && revision !== walls.revision) {
+        game?.remove()
+        game = undefined
+      }
+      revision = walls.revision
+      photos.clear()
+      held = new Set(walls.held.keys())
+      for (const pack of Object.values(walls.catalog))
+        for (const [key, face] of Object.entries(pack)) {
+          const id = key.split('-')[0]
+          if (!profiles.has(id) || ocean.has(id)) continue
+          const rows = photos.get(id) ?? []
+          rows.push([key, face])
+          photos.set(id, rows)
+        }
+      text(
+        'catalog',
+        num(walls.checked) +
+          ' catalog walls screened · ' +
+          num(walls.withheld) +
+          ' withheld before manual overrides. The photo count excludes custom Ocean models and the separate downtown atlas.',
+      )
+      stats()
+    } catch {
+      text(
+        'catalog',
+        revision
+          ? 'Waiting for the next complete delivery. Showing the last catalog.'
+          : 'Wall catalog unavailable. Camera leads still shown.',
+      )
+    }
+  }
+  await refresh()
+  options()
+  stats()
+  const [cnn, ...id] = location.hash.slice(1).split('/')
+  const direct = cnn.match(/^building-(\d{7})$/)?.[1]
+  const initial = direct ? profiles.get(direct) : segments.find((s) => s[0] === (cnn || '9820101'))
+  search.value = initial?.[1] ?? ''
+  document.querySelector('main')!.hidden = false
+  refine(initial, direct || id.join('/'))
+  void progress()
+  setInterval(progress, 60000)
+}
+run().catch((e) => {
+  text('stats', 'Survey unavailable. Refresh after the street index finishes loading.')
+  console.error(e)
+})

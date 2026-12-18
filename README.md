@@ -32,6 +32,8 @@ Open the local URL printed by Vite. The district, textures, schedules, sky light
 | Hover over transit or aircraft | Show details in the scene or on the City traffic map. When looking with mouse capture, aim the center dot at a vehicle. |
 | Drag in overhead view | Orbit and adjust the angle |
 | R or reset button | Return to California and Powell |
+| B or Building audit | Review [Station 15, Unity Plaza and Ocean Avenue](docs/ocean-avenue.md) from Frida Kahlo through Plymouth |
+| Shift + click | Open a pilot building from the loaded 3D block with mouse capture off |
 | I | Pin the current walking location or center of the aerial view on the local review board |
 | G | Explore SF, choose an underground station, jump to a street or choose a photographed wall |
 | E | Use the signed station entrance, call an elevator or transfer between Powell and Union Square |
@@ -248,6 +250,8 @@ When the tab is visible, it checks the relay every 14 seconds for Muni and Caltr
 The bundled service calendars run into January 2027. Run `npm run transit` with the Python environment below to refresh the three source archives and regenerate the local data. Recheck the example replay day against the new service calendars when replacing the bundled timetable. The packer keeps the original feeds in `.cache/mobility/`, reduces route geometry, retains station timing and deduplicates repeated patterns. [Traffic licences and attribution](public/credits.html#traffic) travel with the build.
 
 ## Street imagery coverage
+
+The [street survey](http://127.0.0.1:5175/survey.html) covers both sides of every indexed city street. Shift-click a building with the pointer released to review it. Use the [survey guide](docs/city-survey.md) for evidence, source permissions, coverage gaps and rebuild commands. [Unity Plaza](http://127.0.0.1:5175/#building-unity) is the first public space in the Ocean Avenue audit.
 
 **Photo map** opens `/facades.html`. The [December survey](docs/facades.md) found 46,455 possible Mapillary matches and 1,837 Panoramax preview footprints. Select an orange dot to inspect a building. Installed facades appear automatically, including the [reviewed example](public/facades/reviewed/reviewed.json) at `/facades.html#0027417`. With the local Mapillary relay enabled, choose a blue square to load that block's candidate buildings and project a photo onto the selected wall. Use the arrow keys to switch buildings and Escape to return to the city. The survey includes unverified camera positions. Some images may be missing or obscured.
 

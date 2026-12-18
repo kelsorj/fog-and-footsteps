@@ -1,0 +1,262 @@
+import { chromium } from 'playwright'
+import { createServer } from 'vite'
+import { strict as assert } from 'node:assert'
+import { mkdtemp, rm, readFile, appendFile } from 'node:fs/promises'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { buildingReview } from '../server/buildingReview.mjs'
+const dir = await mkdtemp(join(tmpdir(), 'sf-reviews-'))
+const server = await createServer({
+  cacheDir: join(dir, 'vite'),
+  server: { host: '127.0.0.1', port: 0, watch: null, hmr: false },
+  plugins: [
+    {
+      name: 'test-building-audit',
+      enforce: 'pre',
+      configureServer(s) {
+        s.middlewares.use(buildingReview(dir))
+      },
+    },
+  ],
+})
+await server.listen()
+const browser = await chromium.launch({ channel: 'chrome', args: ['--enable-gpu', '--ignore-gpu-blocklist'] })
+try {
+  const p = await browser.newPage({ viewport: { width: 1490, height: 900 } })
+  const errors = []
+  p.on('pageerror', (e) => {
+    console.error(e)
+    errors.push(e.message)
+  })
+  p.on('console', (m) => {
+    if (m.type() === 'error') console.log(m.text().slice(0, 150))
+  })
+  await p.route('**/api/traffic/*', (r) => r.fulfill({ json: { status: 'unavailable' } }))
+  const url = server.resolvedUrls.local[0]
+  const api = url + 'api/building-reviews'
+  assert.equal((await fetch(api)).status, 403)
+  assert.equal(
+    (
+      await fetch(api, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-Building-Review': '1' },
+        body: '{"view":"station","status":"verified"}',
+      })
+    ).status,
+    400,
+  )
+  await p.goto(url + '?inspect#building-0004399')
+  const ready = () =>
+    p.waitForFunction(
+      () =>
+        document.querySelector('#oa-game img')?.naturalWidth &&
+        document.querySelector('#oa-photo')?.naturalWidth,
+      null,
+      { timeout: 60000 },
+    )
+  await ready()
+  const snap = async (name) => {
+    if (process.env.OCEAN_SCREENSHOTS)
+      await p.screenshot({ path: process.env.OCEAN_SCREENSHOTS + '/' + name + '.jpg', quality: 94 })
+  }
+  await snap('desktop')
+  assert.equal(await p.locator('#oa-name').textContent(), 'Fire Station 15')
+  assert.equal(await p.locator('#oa-list button').count(), 11)
+  assert.equal(await p.locator('#oa-views button').count(), 3)
+  assert.equal(await p.locator('#oa-verdict option[value=verified]').isDisabled(), true)
+  await p.click('#oa-original')
+  assert.match(await p.locator('#oa-image').getAttribute('src'), /station-before/)
+  await p.click('#oa-rebuilt')
+  await p.click('#oa-ref')
+  await p.click('#oa-flip')
+  await p.keyboard.press('Escape')
+  assert.equal(await p.locator('#oa-lightbox').isVisible(), false)
+  await p.fill('#oa-notes', 'Bay details <check> & trim')
+  await p.click('#oa-views [data-view=west]')
+  assert.equal(await p.inputValue('#oa-notes'), '')
+  await p.click('#oa-views [data-view=station]')
+  assert.equal(await p.inputValue('#oa-notes'), 'Bay details <check> & trim')
+  for (const c of await p.locator('#ocean-audit input').all()) await c.check()
+  await p.selectOption('#oa-verdict', 'verified')
+  await p.click('#oa-save')
+  await p.waitForFunction(() => document.querySelector('#oa-summary')?.textContent.includes('(1)'))
+  assert.match(await readFile(join(dir, 'reviews.jsonl'), 'utf8'), /Bay details/)
+  assert.match(await p.textContent('#oa-coverage'), /^1 of 20 buildings reviewed · 1 of 31/)
+  assert.match(await p.textContent('#oa-verified'), /^0 of 20 buildings verified · 1 of 31/)
+  await p.reload()
+  await ready()
+  assert.equal(await p.inputValue('#oa-notes'), 'Bay details <check> & trim')
+  assert.equal(await p.inputValue('#oa-verdict'), 'verified')
+  assert.equal(await p.textContent('#oa-overall'), 'Reconstructed')
+  for (const angle of ['apron', 'west']) {
+    await p.click('#oa-views [data-view=' + angle + ']')
+    for (const c of await p.locator('#ocean-audit input').all()) await c.check()
+    await p.selectOption('#oa-verdict', 'verified')
+    await p.click('#oa-save')
+    await p.waitForFunction(() => document.querySelector('#oa-summary')?.textContent.includes('(1)'))
+  }
+  assert.equal(await p.textContent('#oa-overall'), 'Verified')
+  assert.match(await p.textContent('#oa-verified'), /^1 of 20 buildings verified · 3 of 31/)
+  await p.click('#oa-map [data-site="2"]')
+  assert.equal(await p.textContent('#oa-name'), 'Ocean Avenue Veterinary Hospital')
+  await p.click('#oa-views [data-view=harold]')
+  await p.selectOption('#oa-verdict', 'incorrect')
+  await p.click('#oa-save')
+  await p.waitForFunction(() => document.querySelector('#oa-summary')?.textContent.includes('(1)'))
+  assert.match(await p.getAttribute('#oa-list button[aria-current=true]', 'title'), /Incorrect/)
+  const download = p.waitForEvent('download')
+  await p.click('#oa-export')
+  const exported = JSON.parse(await readFile(await (await download).path()))
+  assert.equal(exported.log.length, 4)
+  const previous = {
+    ...exported.log[0],
+    site: '0116944',
+    view: 'burgers',
+    revision: 'ocean-1',
+    notes: 'Old sign <b>detail</b>',
+  }
+  await appendFile(join(dir, 'reviews.jsonl'), JSON.stringify(previous) + '\n')
+  assert.equal(
+    (
+      await fetch(api, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'X-Building-Review': '1' },
+        body: JSON.stringify(previous),
+      })
+    ).status,
+    400,
+  )
+  await p.reload()
+  await ready()
+  await p.click('#oa-pending')
+  assert.equal(await p.textContent('#oa-name'), 'Beep’s Burgers')
+  assert.match(await p.textContent('#oa-update'), /Old sign <b>detail<\/b>/)
+  assert.equal(await p.locator('#ocean-audit input:checked').count(), 0)
+  assert.equal(await p.inputValue('#oa-verdict'), 'reconstructed')
+  await p.click('#oa-save')
+  await p.waitForFunction(() => document.querySelector('#oa-summary')?.textContent.includes('(2)'))
+  assert.equal(await p.locator('#oa-update').isVisible(), false)
+  assert.match(await p.textContent('#oa-coverage'), /^3 of 20 buildings reviewed · 5 of 31/)
+  assert.match(await p.textContent('#oa-verified'), /^1 of 20 buildings verified · 3 of 31/)
+  await p.click('#oa-map [data-site="10"]')
+  assert.equal(await p.textContent('#oa-name'), 'Unity Plaza')
+  assert.match(await p.textContent('#oa-checklist'), /Seating & lighting/)
+  await p.click('#oa-views [data-view=loop]')
+  assert.match(p.url(), /#building-unity-loop$/)
+  await p.reload()
+  await ready()
+  assert.match(await p.getAttribute('#oa-image', 'src'), /loop-model/)
+  const survey = p.waitForEvent('download')
+  await p.click('#oa-more a[download]')
+  assert.ok(JSON.parse(await readFile(await (await survey).path())).ways['660088933'])
+  await p.check('#oa-checklist label:first-child input')
+  await p.click('#oa-save')
+  await p.waitForFunction(() => document.querySelector('#oa-spaces')?.textContent.includes('1 of 2'))
+  assert.match(await p.textContent('#oa-coverage'), /^3 of 20 buildings reviewed · 5 of 31/)
+  await p.selectOption('#oa-block', '1')
+  await ready()
+  assert.match(await p.textContent('#oa-name'), /Randy/)
+  assert.equal(await p.locator('#oa-map polygon').count(), 5)
+  assert.equal(await p.locator('#oa-list button').count(), 5)
+  await p.click('#oa-map [data-site="15"]')
+  assert.match(await p.textContent('#oa-name'), /Whole Foods/)
+  await p.click('[data-view=grocery]')
+  assert.match(p.url(), /#building-0000496-grocery$/)
+  await p.selectOption('#oa-block', '2')
+  assert.equal(await p.locator('#oa-map polygon').count(), 2)
+  await p.selectOption('#oa-block', '3')
+  await ready()
+  assert.match(await p.textContent('#oa-name'), /Library/)
+  assert.equal(await p.locator('#oa-map polygon').count(), 3)
+  assert.equal(await p.locator('a[href*="google.com"]').count(), 0)
+  await p.click('[data-view=entrance]')
+  await p.reload()
+  await ready()
+  assert.equal(await p.inputValue('#oa-block'), '3')
+  assert.match(await p.getAttribute('#oa-image', 'src'), /entrance-model/)
+  await snap('library')
+  await p.selectOption('#oa-block', '0')
+  await p.click('#oa-list [data-site="0"]')
+  assert.match(await p.textContent('#oa-checklist'), /Height & roof/)
+  await p.click('#oa-walk')
+  await p.waitForFunction(
+    () => location.hash.startsWith('#walk-') && Math.abs(demo.walker.position.x + 5016) < 1,
+    null,
+    { timeout: 45000 },
+  )
+  await p.waitForTimeout(950)
+  await snap('walk')
+  await p.keyboard.down('Shift')
+  await p.mouse.click(795, 435)
+  await p.keyboard.up('Shift')
+  await ready()
+  assert.equal(await p.textContent('#oa-name'), 'Fire Station 15')
+  await p.keyboard.press('Escape')
+  await p.keyboard.press('b')
+  await ready()
+  await p.setViewportSize({ width: 390, height: 844 })
+  await p.waitForTimeout(300)
+  await snap('mobile')
+  assert.equal(await p.locator('#ocean-audit').evaluate((d) => d.scrollWidth === d.clientWidth), true)
+  await p.click('#oa-next')
+  assert.equal(await p.textContent('#oa-name'), '76 fuel canopy')
+  await p.goto(url + 'survey.html#9820101/0017243')
+  await p.waitForSelector('main:not([hidden])')
+  assert.match(await p.textContent('#title'), /Randy/)
+  assert.equal(await p.getAttribute('#matched', 'href'), './#building-0017243')
+  assert.match(await p.getAttribute('#walk', 'href'), /_0017243$/)
+  await p.fill('#note', 'Corner needs a second view')
+  await p.click('#next')
+  await p.click('#prev')
+  assert.equal(await p.inputValue('#note'), 'Corner needs a second view')
+  await p.selectOption('#issue', 'Model incorrect')
+  await p.click('button[type=submit]')
+  await p.waitForFunction(() => document.getElementById('message')?.textContent === 'Saved on this browser')
+  await p.reload()
+  await p.waitForSelector('main:not([hidden])')
+  assert.equal(await p.inputValue('#issue'), 'Model incorrect')
+  assert.equal(await p.evaluate(() => document.body.scrollWidth <= innerWidth), true)
+  await p.fill('#search', '')
+  await p.selectOption('#filter', 'issue')
+  assert.equal(await p.textContent('#result'), '1 of 1')
+  await p.selectOption('#filter', 'pending')
+  const currentBuilding = await p.innerText('#subject')
+  await p.selectOption('#issue', 'Model incorrect')
+  await p.click('button[type=submit]')
+  await p.waitForFunction(
+    (building) => document.getElementById('subject')?.innerText !== building,
+    currentBuilding,
+  )
+  await p.selectOption('#filter', 'check-256')
+  assert.match(await p.textContent('#checks'), /Outside base terrain/)
+  await p.selectOption('#filter', 'partial')
+  assert.match(await p.textContent('#source'), /partial wall/)
+  await p.selectOption('#filter', 'clear')
+  assert.match(await p.textContent('#source'), /possible sightline/)
+  await p.selectOption('#filter', 'hidden')
+  assert.match(await p.textContent('#source'), /no clear line/)
+  await p.selectOption('#filter', '')
+  await p.fill('#search', '0005025')
+  assert.match(await p.textContent('#title'), /Library/)
+  await p.goto(url + 'survey.html#building-0017243')
+  await p.reload()
+  await p.waitForSelector('main:not([hidden])')
+  assert.match(await p.textContent('#title'), /Randy/)
+  const evidence = await fetch(url + 'api/street-survey/0017243', { headers: { 'X-Street-Survey': '1' } })
+  if (evidence.ok && (await evidence.json()).roof) await p.waitForSelector('#images canvas')
+  assert.equal((await fetch(url + 'api/street-survey/0017243')).status, 403)
+  assert.equal(
+    (
+      await fetch(url + 'api/street-survey/0017243', {
+        headers: { 'X-Street-Survey': '1', 'sec-fetch-site': 'cross-site' },
+      })
+    ).status,
+    403,
+  )
+  assert.deepEqual(errors, [])
+  console.log('Ocean Avenue review and street checks passed')
+} finally {
+  await browser.close()
+  await server.close()
+  await rm(dir, { recursive: true, force: true })
+}

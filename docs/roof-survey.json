@@ -1,0 +1,18 @@
+{
+  "source": "https://gis.wildlife.ca.gov/images/rest/services/Base_Remote_Sensing/NAIP_2022/ImageServer/exportImage",
+  "credit": "USDA NAIP 2022 via California Department of Fish and Wildlife",
+  "dataset": "https://publish.data.ca.gov/dataset/naip-2022-60cm-california",
+  "change": "Derived median colors from 1 m RGB overviews in EPSG:26910. Checked missed outlines at 60 cm.",
+  "screened": 176347,
+  "uniqueTonesById": 148020,
+  "results": {
+    "exposure": 17,
+    "mixed surface": 23278,
+    "narrow footprint": 1,
+    "parallax risk": 1514,
+    "possible vegetation": 103,
+    "small sample": 3413,
+    "tone estimate": 148021,
+    "no pixels": 0
+  }
+}

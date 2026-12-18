@@ -1,0 +1,29 @@
+{
+  "segments": 16378,
+  "sides": 32756,
+  "km": 2024.5,
+  "samples": 109397,
+  "inventory": 2929010,
+  "outsideMask": 148674,
+  "panoramas": 597013,
+  "cameraKm": 1877.2,
+  "panoKm": 1038.7,
+  "footprints": 176347,
+  "leads": {
+    "Mapillary wall candidate": 124396,
+    "Mapillary sightline only": 14827,
+    "Oblique sightline only": 4449,
+    "Needs photography": 13934,
+    "Directional sightline only": 15602,
+    "Partial wall sightline": 146,
+    "Upper wall only": 237,
+    "Mapillary edge sightline": 2655,
+    "Panoramax candidate": 80,
+    "KartaView directional lead": 21
+  },
+  "gapWithStreetSightline": 6206,
+  "gapWithoutStreetSightline": 7728,
+  "largeSetbacks": 7020,
+  "shallow": 0,
+  "invalidRings": 85
+}

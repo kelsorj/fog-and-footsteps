@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Street survey · San Francisco</title>
+    <link rel="stylesheet" href="./src/survey.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <small>San Francisco</small>
+        <h1>Street survey</h1>
+      </div>
+      <nav>
+        <a href="./#building-0017243">Ocean comparisons ↗</a><a href="./facades.html">Photo map</a
+        ><a href="./">Back to 3D</a>
+      </nav>
+    </header>
+    <div id="stats" aria-live="polite">Indexing street segments…</div>
+    <main hidden>
+      <section>
+        <h2>Coverage</h2>
+        <canvas
+          id="coverage"
+          width="720"
+          height="640"
+          aria-label="City footprint coverage. Select a location to see its street."
+        ></canvas>
+        <div id="legend"><i></i> Wall photo <i></i> Lead <i></i> Gap</div>
+        <p><a href="./audit/neighborhoods.csv" download>Neighborhood totals ↓</a></p>
+        <p id="reviewed"></p>
+        <p id="pipeline"></p>
+        <p id="catalog"></p>
+        <p>
+          Dots represent primary street assignments. A camera lead can be obstructed or out of date. An
+          eligible photo covers at least one wall. Both need review.
+        </p>
+      </section>
+      <section>
+        <h2>Find a block</h2>
+        <input
+          type="search"
+          id="search"
+          aria-label="Street, building ID or segment"
+          placeholder="Street, building ID or segment"
+        />
+        <select id="area" aria-label="Neighborhood">
+          <option value="">All neighborhoods</option>
+        </select>
+        <select id="filter" aria-label="Evidence">
+          <option value="">All segments</option>
+          <option value="gap">Needs photography</option>
+          <option value="clear">Gaps · possible street view</option>
+          <option value="hidden">Gaps · no clear sightline</option>
+          <option value="partial">Partial walls</option>
+          <option value="edge">Views across the map boundary</option>
+          <option value="karta">Dated KartaView leads</option>
+          <option value="upper">Possible upper wall only</option>
+          <option value="pending">Unreviewed buildings</option>
+          <option value="lead">Camera leads only</option>
+          <option value="held">Withheld photos</option>
+          <option value="photo">Eligible wall photos</option>
+          <option value="none">No primary footprints</option>
+          <option value="issue">Flagged locally</option>
+        </select>
+        <div class="row">
+          <button id="prev" aria-label="Previous segment">←</button><span id="result"></span
+          ><button id="next" aria-label="Next segment">→</button>
+        </div>
+        <p id="result-total"></p>
+        <div id="segments"></div>
+      </section>
+      <section id="details">
+        <h2 id="street"></h2>
+        <p id="cross"></p>
+        <div class="row">
+          <a id="walk" target="_blank" rel="noopener">Walk here ↗</a
+          ><a id="matched" hidden>Compare model ↗</a>
+        </div>
+        <div id="faces"></div>
+        <button id="advance">Next in queue →</button>
+        <div id="focus">
+          <h3 id="title"></h3>
+          <p id="source"></p>
+          <p id="checks"></p>
+          <div id="reference"></div>
+          <div id="images"></div>
+          <div id="links"></div>
+        </div>
+        <form>
+          <label id="subject" for="issue"></label>
+          <select id="issue">
+            <option value="">Unreviewed</option>
+            <option>Needs photography</option>
+            <option>Model incorrect</option>
+            <option>Checked in game</option>
+          </select>
+          <textarea
+            id="note"
+            rows="2"
+            maxlength="2000"
+            placeholder="What needs attention?"
+            aria-label="Notes"
+          ></textarea>
+          <div class="row">
+            <button type="submit">Save note</button><button type="button" id="export">Export notes ↓</button>
+          </div>
+          <p id="message" role="status">Notes stay in this browser.</p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <a href="./credits.html">Data and licenses</a> · DataSF · © OpenStreetMap contributors · Mapillary ·
+      Panoramax ·
+      <a href="https://publish.data.ca.gov/dataset/naip-2022-60cm-california">USDA NAIP 2022 via CDFW</a>.
+      Aerial crops show approximate locations. Review cross streets and public spaces separately.
+    </footer>
+    <script type="module" src="./src/survey.ts"></script>
+  </body>
+</html>

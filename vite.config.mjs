@@ -1,3 +1,5 @@
+import { streetSurvey } from './server/streetSurvey.mjs'
+import { buildingReview } from './server/buildingReview.mjs'
 import { readFile } from 'node:fs/promises'
 import { defineConfig, loadEnv } from 'vite'
 import { imagery } from './server/imagery.mjs'
@@ -30,6 +32,8 @@ export default defineConfig(({ mode }) => {
         next(err.code === 'ENOENT' ? undefined : err)
       }
     })
+    server.middlewares.use(buildingReview())
+    server.middlewares.use(streetSurvey(!!MAPILLARY_ACCESS_TOKEN))
     server.middlewares.use(middleware(SF_511_TOKEN))
     server.middlewares.use(imagery(!!MAPILLARY_ACCESS_TOKEN))
   }
@@ -59,7 +63,7 @@ export default defineConfig(({ mode }) => {
         ],
       },
     },
-    build: { rolldownOptions: { input: ['index.html', 'facades.html'] } },
+    build: { rolldownOptions: { input: ['index.html', 'facades.html', 'survey.html'] } },
     plugins: [{ name: 'sf-local-data', configureServer: install, configurePreviewServer: install }],
   }
 })

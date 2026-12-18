@@ -1,3 +1,6 @@
+import { frameWidth, frameHeight, focal, horizon, type SurveyRender } from './surveyCamera'
+import { sites as auditSites } from './buildingReview'
+import { oceanAudit, pickBuilding } from './oceanAudit'
 import { bridge } from './goldenGate'
 import { atKezar, kezar, stadiumPoint } from './kezarSite'
 import { Subway } from './subway'
@@ -776,7 +779,15 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     ['salesforce', { name: 'Salesforce Tower', x: 1094, z: 319, yaw: 2.175, pitch: 0.812, zoom: 0 }],
     ['transamerica', { name: 'Transamerica Pyramid', x: 569, z: -315, yaw: 0.967, pitch: 0.82, zoom: 0 }],
   ])
-  const travel = async (x: number, z: number, yaw?: number, id?: string, descend = false) => {
+  const travel = async (
+    x: number,
+    z: number,
+    yaw?: number,
+    id?: string,
+    descend = false,
+    viewPitch?: number,
+    facing?: string,
+  ) => {
     subway.reset()
     const request = ++seq
     pressed.clear()
@@ -786,17 +797,19 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     el('edge').hidden = false
     el('edge').textContent = 'Loading nearby blocks…'
     try {
-      const bearing = await world.arrive(x, z, !!id || descend)
+      const bearing = await world.arrive(x, z, !!id || descend || viewPitch !== undefined, facing)
       if (request !== seq || bearing === undefined) return
       map.dialog.close()
       stop()
       heading = yaw ?? bearing
       const place = landmarks.get(id ?? '')
-      pitch = id?.startsWith('station-')
-        ? 0.02
-        : place?.zoom
-          ? 0.08
-          : (place?.pitch ?? (id && id !== 'return' ? 0.25 : 0.056))
+      pitch =
+        viewPitch ??
+        (id?.startsWith('station-')
+          ? 0.02
+          : place?.zoom
+            ? 0.08
+            : (place?.pitch ?? (id && id !== 'return' ? 0.25 : 0.056)))
       flight = undefined
       landing = descend
       target = 0
@@ -820,7 +833,7 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
           ? '#' + id
           : id && id !== 'return'
             ? '#wall-' + id
-            : '#walk-' + Math.round(x) + '_' + Math.round(z),
+            : '#walk-' + Math.round(x) + '_' + Math.round(z) + (facing ? '_' + facing : ''),
       )
       el('walk-error').textContent = ''
     } catch (e) {
@@ -972,8 +985,21 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     player.spawn(x, z)
   }
   const home = () => visit('powell')
+  const audit = oceanAudit(({ x, z, yaw, pitch }) => void travel(x, z, yaw, undefined, false, pitch))
+  const review = (id?: string, view?: string) => {
+    drag = false
+    pressed.clear()
+    if (locked()) document.exitPointerLock()
+    if (map.dialog.open) map.dialog.close()
+    photos.close()
+    void audit.open(id, view)
+  }
+  el('buildings').onclick = () => review()
   const fromLink = () => {
     const hash = location.hash.slice(1)
+    const building = hash.match(/^building-(\d{7}|unity)(?:-([a-z]+))?$/)
+    if (building) return review(building[1], building[2])
+    if (audit.dialog.open) audit.close()
     if (visitStation(hash)) return
     if (landmarks.has(hash)) return visitLandmark(hash)
     if (hash === 'city') {
@@ -1013,8 +1039,8 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
       flight = new T.Vector3(x, Math.max(0, player.at(x, z)) + 0.88, z)
       return
     }
-    const match = hash.match(/^walk-(-?\d+)_(-?\d+)$/)
-    if (match) return void travel(+match[1], +match[2])
+    const match = hash.match(/^walk-(-?\d+)_(-?\d+)(?:_(\d{7}))?$/)
+    if (match) return void travel(+match[1], +match[2], undefined, undefined, false, undefined, match[3])
     visit(hash || 'powell')
   }
   window.addEventListener('hashchange', fromLink)
@@ -1033,7 +1059,11 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
   el('toggle').onclick = toggle
   el('home').onclick = home
   window.addEventListener('keydown', (e) => {
-    if (e.metaKey || e.ctrlKey || e.altKey) return
+    if (e.metaKey || e.ctrlKey || e.altKey || audit.dialog.open) return
+    if (e.code === 'KeyB' && !e.repeat && !traffic.map.dialog.open && !subway.frozen) {
+      review()
+      return
+    }
     if (!traffic.map.dialog.open && !loadingPlace && !transitView && !zoom && !target && !photos.open) {
       if (!e.repeat && subway.key(e.code)) {
         e.preventDefault()
@@ -1099,6 +1129,17 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
   )
   canvas.onpointerdown = (e) => {
     if (e.button !== 0 || transitView || subway.frozen) return
+    if (e.shiftKey && !locked()) {
+      const id = pickBuilding(camera, (2 * e.clientX) / innerWidth - 1, 1 - (2 * e.clientY) / innerHeight, [
+        ...world.cores,
+        ...Array.from(world.loaded.values()).flatMap((tile) => tile.data.b),
+      ])
+      if (id) {
+        if (auditSites.some((site) => site.id === id)) return review(id)
+        window.open('./survey.html#building-' + id, '_blank', 'noopener,noreferrer')
+        return
+      }
+    }
     canvas.focus()
     drag = true
     moved = 0
@@ -1469,6 +1510,36 @@ async function boot() {
   vehicles(street, walker, city, cars)
   park(street, walker)
   street.build(core)
+  if (window.parent !== window && location.search === '?survey-frame') {
+    renderer.setPixelRatio(1)
+    renderer.setSize(frameWidth, frameHeight, false)
+    const view = camera.clone()
+    view.aspect = frameWidth / frameHeight
+    view.fov = T.MathUtils.radToDeg(2 * Math.atan(frameHeight / (2 * focal)))
+    view.setViewOffset(frameWidth, frameHeight, 0, frameHeight / 2 - horizon, frameWidth, frameHeight)
+    let generation = 0
+    const surveySnapshot: SurveyRender = async ({ x, z, yaw }) => {
+      const request = ++generation
+      if (!Number.isFinite(x + z + yaw) || (await world.arrive(x, z, true)) === undefined)
+        throw Error('Camera unavailable')
+      // Let the normal streaming queue fetch surrounding streets and textures.
+      for (let i = 0; i < 40; i++) {
+        if (request !== generation) throw Error('Changed viewpoint')
+        world.tick(x, z, sun, 0)
+        await new Promise((done) => setTimeout(done, 25))
+      }
+      const y = walker.at(x, z) + 2.45
+      view.position.set(x, y, z)
+      view.lookAt(x + Math.cos(yaw), y, z + Math.sin(yaw))
+      sun.target.position.set(x, y, z)
+      sun.position.set(x - 114, y + 138, z + 68)
+      sun.shadow.needsUpdate = true
+      renderer.render(city, view)
+      return canvas.toDataURL('image/png')
+    }
+    Object.assign(window, { surveySnapshot })
+    return
+  }
   const traffic = new Traffic(transit, city, walker, finish, world.railways)
   walker.spawn()
   const subway = new Subway(world.terrain, finish, (h, p) => {

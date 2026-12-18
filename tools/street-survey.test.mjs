@@ -1,0 +1,142 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { gunzipSync } from 'node:zlib'
+import { lookup, roofTone, storyRows } from '../src/roofTones.ts'
+import { parcelFront } from '../src/parcelFront.ts'
+
+const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
+const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
+
+test('All streets and primary building assignments are accounted for once', () => {
+  const { summary: stats, segments, districts } = data
+  assert.deepEqual(stats, summary('street'))
+  assert.equal(segments.length, stats.segments)
+  assert.equal(new Set(segments.map((s) => s[0])).size, stats.segments)
+  assert.equal(stats.sides, 2 * segments.length)
+  assert.ok(stats.footprints > 170000)
+  const ids = new Set()
+  const sources = new Map([
+    [0, 'Needs photography'],
+    [1, 'Mapillary wall candidate'],
+    [2, 'Panoramax candidate'],
+    [3, 'Mapillary wall candidate'], // Panoramax also has a view. Count the primary once.
+    [4, 'Mapillary sightline only'],
+    [8, 'Directional sightline only'],
+    [16, 'Oblique sightline only'],
+    [32, 'Upper wall only'],
+    [64, 'KartaView directional lead'],
+    [128, 'Mapillary edge sightline'],
+    [256, 'Partial wall sightline'],
+  ])
+  const totals = {}
+  let missing = 0,
+    clear = 0,
+    samples = 0
+  for (const [cnn, street, d, , x, z, length, n, any, pano, members] of segments) {
+    assert.ok(cnn && street && districts[d] && Number.isFinite(x + z + length))
+    assert.ok(n >= 1 && any <= n && pano <= any && pano >= 0)
+    samples += n
+    for (const [id, side, xx, zz, distance, lead, sightline] of members) {
+      assert.match(id, /^\d{7}(?:\.\d+)?$/)
+      assert.ok(!ids.has(id))
+      ids.add(id)
+      assert.ok('NWSE'.includes(side) && Number.isFinite(xx + zz + distance) && distance >= 0)
+      const source = sources.get(lead)
+      assert.ok(source)
+      totals[source] = (totals[source] ?? 0) + 1
+      if (!lead) missing++
+      if (sightline) {
+        assert.equal(lead, 0)
+        clear++
+      }
+    }
+  }
+  assert.deepEqual(totals, stats.leads)
+  assert.equal(ids.size, stats.footprints)
+  assert.equal(samples, stats.samples)
+  assert.equal(missing, stats.leads['Needs photography'])
+  assert.equal(clear, stats.gapWithStreetSightline)
+  assert.equal(missing - clear, stats.gapWithoutStreetSightline)
+  assert.ok(segments.find((s) => s[0] === '9820101')[10].some((b) => b[0] === '0017243'))
+})
+test('Binary attributes are sorted, unique and agree with the coverage summaries', () => {
+  const roofs = summary('roof'),
+    uses = summary('parcel'),
+    stories = summary('story')
+  const sum = (o) => Object.values(o).reduce((a, b) => a + b, 0)
+  assert.equal(sum(roofs.results), data.summary.footprints)
+  assert.equal(sum(uses.uses), uses.matched)
+  assert.equal(sum(stories.categories), stories.matched)
+  for (const [name, count] of [
+    ['stories', stories.candidates],
+    ['parcel-uses', sum(uses.frontageCandidates)],
+    ['roof-tones', roofs.uniqueTonesById],
+  ]) {
+    const buf = readFileSync('public/world/' + name + '.bin')
+    const arr = new Uint32Array(buf.buffer, buf.byteOffset, buf.byteLength / 4)
+    assert.equal(arr.length, 2 * count)
+    for (let i = 0; i < arr.length; i += 2) {
+      if (i) assert.ok(arr[i] > arr[i - 2])
+      assert.ok(arr[i + 1] > 0)
+      assert.equal(lookup(arr, String(arr[i]).padStart(7, '0')), arr[i + 1])
+    }
+  }
+})
+test('Missing or ambiguous attributes preserve the procedural material and floor layout', () => {
+  const pairs = new Uint32Array([10, 0xc0c0c0, 42, 0x979797])
+  assert.equal(lookup(pairs, '10.1'), 0)
+  assert.equal(lookup(pairs, 'radio-yard'), 0)
+  assert.equal(lookup(pairs, '0000043'), 0)
+  assert.equal(roofTone(pairs, '0000011', 0xd1aa00), 0xd1aa00)
+  assert.notEqual(roofTone(pairs, '0000042', 0x111111), 0x111111)
+  assert.equal(storyRows(2, 8.1), 2)
+  assert.equal(storyRows(2, 3.5), 1)
+  assert.equal(storyRows(0, 9), 3)
+})
+test('Ground floor enhancements stay on the matched edge and below the next story', () => {
+  const parts = []
+  const wall = {
+    len: 14,
+    b: { at: () => 4 },
+    pt: (u) => [u, 0, 0],
+    face: (_, c, u, y, w, h) => parts.push(y + h),
+    ledge: (c, u, y, w, h) => parts.push(y + h / 2),
+  }
+  for (const kind of [2, 3, 4, 5, 6, 7, 8, 9]) {
+    parts.length = 0
+    assert.equal(parcelFront(wall, 256 + kind, 0, 4, 3.2), false)
+    assert.equal(parts.length, 0)
+    assert.ok(parcelFront(wall, 256 + kind, 1, 4, 3.2))
+    assert.ok(parts.length > 2 && Math.max(...parts) < 7.2)
+  }
+})
+
+test('Neighborhood totals reconcile to unique street leads, gaps and overlapping review flags', () => {
+  const { flags, reasons } = JSON.parse(gunzipSync(readFileSync('public/audit/review.json.gz')))
+  const [header, ...rows] = readFileSync('public/audit/neighborhoods.csv', 'utf8').trim().split('\n')
+  const masks = Object.keys(reasons).map(Number)
+  assert.deepEqual(header.split(',').slice(7), Object.values(reasons))
+  const counts = data.districts.map(() => new Array(6 + masks.length).fill(0))
+  const remaining = new Set(Object.keys(flags))
+  for (const [, , district, , , , , , , , members] of data.segments) {
+    const count = counts[district]
+    count[0]++
+    for (const [id, , , , , lead, visible] of members) {
+      const flag = flags[id] ?? 0
+      if (flag) assert.ok(remaining.delete(id))
+      assert.equal(!!(flag & 128), !lead)
+      count[1]++
+      if (lead) count[2]++
+      if (lead & 32) count[3]++
+      if (!lead) count[visible ? 4 : 5]++
+      masks.forEach((mask, i) => {
+        if (flag & mask) count[i + 6]++
+      })
+    }
+  }
+  assert.equal(remaining.size, 0)
+  const total = counts.reduce((a, b) => a.map((n, i) => n + b[i]))
+  assert.equal(rows.pop(), ['Total', ...total].join(','))
+  assert.deepEqual(rows.sort(), counts.map((c, i) => [data.districts[i], ...c].join(',')).sort())
+})
