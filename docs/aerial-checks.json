@@ -20512,6 +20512,150 @@
       "outline": "5f53af534274b7ecf75ae76c09c142f745d184284650f1977c2a01301a62d715",
       "model": "2df431824a04784410cb145c939241e7fbac19b93cd31c888a0fc9b05d4e25ec",
       "note": "Small angled rectangle on dark area between lighter bands. The separate raised piece in the game is indistinct from above."
+    },
+    {
+      "id": "0163643",
+      "segment": "5893000",
+      "width": 24,
+      "photo": "a6ff93578367e805b7c088e416514bc63b68d3470895c3970f1e4c0d257a8383",
+      "outline": "70f93afd04e7f25f468a42e52dcd91fbfc4095cc7923c469245506641c9c4e7f",
+      "model": "e686ff601145a607169ffbcb7b225c1b89789b485da0abdc9681e9dbbaf3daaa",
+      "note": "Narrow rectangle extending north from a larger group. Reference is mottled green and edge is indistinct."
+    },
+    {
+      "id": "0156741",
+      "segment": "5893000",
+      "width": 24,
+      "photo": "00cb3d8d9bf20992e640d2b2e54fbe3c121a305ed75209c84ba857b53b0cc483",
+      "outline": "97cda749a9180abe0e3b07eecc60c639cc6fc9c29dd10c38f5db45a4e095e906",
+      "model": "139c50e9ad67b251ae1df4d727fc6782c52bbffe6401194fa8f16445f544fb86",
+      "note": "Blue grey square visible over much of footprint, possibly covered by tree on west edge."
+    },
+    {
+      "id": "0160852",
+      "segment": "5893000",
+      "width": 24,
+      "photo": "e70190f519ac64bca11bcee4501e54f0a010f60465bd85cbf1fdc3a8238655c8",
+      "outline": "f39907252c8631e01aab58d4140c37c7547496fcf666e501ba336784466196af",
+      "model": "26005e28547fd0de8cff06302a9063d49487bcdf0210b611480c3e83652b4d55",
+      "note": "Dark green area below lighter stripe instead of clear freestanding tan roof. Canopy or changed structure possible."
+    },
+    {
+      "id": "0162629",
+      "segment": "5893000",
+      "width": 24,
+      "photo": "f55a8710f5b6acd7e430bdd0fc34b0c7dc7a132904c0e195179b2876d6eff39e",
+      "outline": "b6d3a6a7e2ed9123e4fbe6e8ab8c60d395410ddf2733f412c67057ea1bfd517c",
+      "model": "ba5bbe1b62065ed1a1f4fb0b6080f58c43b873b2add724e1884f6f3fef1004f3",
+      "note": "Pale small patch amid darker green and tan. Brown modeled rectangle differs in tone."
+    },
+    {
+      "id": "0156442",
+      "segment": "5894000",
+      "width": 24,
+      "photo": "872edf058d0b53300bd7653d9159a85f6c69d47305d788ec6fe9bc4644debb46",
+      "outline": "51fd808421c1883bb6e2aeeb2ef1e096e1b760b658108ef51dffc573b48892f5",
+      "model": "4af384bc04241a81a191731f723565fe306cac4797f737bc4a9071c2ff12d5f9",
+      "note": "Compact very light roof surrounded by trees. Outline runs slightly west of center of bright area."
+    },
+    {
+      "id": "0155703",
+      "segment": "5894000",
+      "width": 24,
+      "photo": "038564e0a5dbc4d77ca2b4349f9ae2d5e0f0f8a65b3d89d1e1a5a19901f8d3c8",
+      "outline": "cf39af2864cc5c452afa9be250ff4d22be84430e047d93a0d6a4d5b2a14f373b",
+      "model": "9b9da55ebe3e264ce0559993a5595bc94b79315cee3851961ebd41c14c43e001",
+      "note": "Cool slate rectangle beside larger roofs with a pale strip down west edge. Isolated south edge hard to locate."
+    },
+    {
+      "id": "0166008",
+      "segment": "5894000",
+      "width": 24,
+      "photo": "46f455efc32f13b747f6619997d8898c26801e38893e32f179c5053314d45721",
+      "outline": "0f6410dfee2eb78e3f94ec42c2da3d60721c2c547a16fb2a6dafb3bfc43c5b20",
+      "model": "6256ec64fd5fbd79fd3317262ef82378ae56a2536802ed1c3544f6d93de4f90a",
+      "note": "Very narrow dark section in a larger blue area. Lighter eastern seam could mark edge of model rectangle."
+    },
+    {
+      "id": "0152699",
+      "segment": "5894000",
+      "width": 24,
+      "photo": "e3c6708214925ac64f48a051675c6ed3fb157805fd21f4295e3318dd208864ba",
+      "outline": "5fa9c63bc9e80727201129b29d71517b0274618821ea4170d6f49e1b1a8e01fe",
+      "model": "60f7d12a6af42bface4d58d7e79186a82160ca4a889f047fef2b8960e0713acf",
+      "note": "Pale rectangular area immediately east of darker panel. Irregular patches on southern half not visible in model."
+    },
+    {
+      "id": "0145154",
+      "segment": "5894000",
+      "width": 29,
+      "photo": "96a9c6456da560d6542dc4633ea6a7c4f01edb020cefbbb18b3f8410d75bab44",
+      "outline": "f3bc25240f645df8cb6940ee38d731b2522b54da1650db6d69e08808a3abee68",
+      "model": "514569a8eb98e1bdb7673d31c888d9fb0241c0cf15b1a5a9a863fe453bf24a73",
+      "note": "Dark roof attached to light neighbor on east. The shallow extension to south is indistinct."
+    },
+    {
+      "id": "0174512",
+      "segment": "5895000",
+      "width": 24,
+      "photo": "c5a225b9e580ba44f8101a3a08e02c3e3bebf3b0efdf5e4faa4d3e5ee410cdf6",
+      "outline": "5788084faa38517dbbf1716721acd795635a919f8b51e2350b1dff9e046bd196",
+      "model": "851d8f22cddc0b65108068b452de7e486dd26ac3819f9ae085eeea768e320702",
+      "note": "Tiny square lies at transition between grey mass and tan clearing. No definite separate rooftop identifiable."
+    },
+    {
+      "id": "0135692",
+      "segment": "5899000",
+      "width": 44,
+      "photo": "c1db2f1e1501691811baf81e98f12d046eacb8cb989111a405d766ef8bd6f10b",
+      "outline": "9651794ca2cd76454482bcc4eb4968d4d84d353c5e13570012f42b9e34535fad",
+      "model": "8d3c9fece551a4b69ad1083228964efba8779f0a33974faa1399d0c7776170a3",
+      "note": "Pale diagonal through complex above angled roof visible. Game outlines show thin high walls around open triangular section."
+    },
+    {
+      "id": "0175059",
+      "segment": "5900000",
+      "width": 24,
+      "photo": "efb44b703b7b839f37bf518d37363445a70dfba965ec3152569b149f80ffa7c5",
+      "outline": "0da0413d3baa3a2e08e5d97d1fee3102839c46ccb68f58aa0ed16f2dc87eadc5",
+      "model": "c8542ee42d370de05112778df2e87440d10cc855dbc7d283effe849fb2844d86",
+      "note": "Thin stepped strip near darker green area north of grey row. Too narrow to verify height or continuity."
+    },
+    {
+      "id": "0172003",
+      "segment": "5934000",
+      "width": 24,
+      "photo": "6b1b389011a7ef62ab641711bb634ee1339ed1ecc397a2c5cc5e716bb15ed5eb",
+      "outline": "f4e06aef42e2d7afa85ad1ad3755b2ce787cc474f5367c33f58b506401cef200",
+      "model": "ae947e063d314daf6f8a43d2b7c37a234da567f7f62255bd261cdbfd82fbf616",
+      "note": "Narrow vertical patch in shadow beside lighter strip. Game shows isolated dark roof with distinct outline. Vegetation and shadow limit comparison."
+    },
+    {
+      "id": "0168347",
+      "segment": "5939000",
+      "width": 24,
+      "photo": "a01ee3d28e52f8779440ad5fb8a42f27d57a95c3d0ef2212e0351272ea044fa9",
+      "outline": "017342c22ad2d8cdceed7899d6c17321d477688833e01746ad21e1a21abcc289",
+      "model": "d602041b57f068607d4092d01483c92440471cfb36ea26f7462e0cd28115f028",
+      "note": "Long pale band in dense cluster of roofs. Game isolates a short blue-gray rectangle between larger buildings. Exact separation is uncertain."
+    },
+    {
+      "id": "0168014",
+      "segment": "5946000",
+      "width": 24,
+      "photo": "08be0ac30a139ba528c66dadfd5e192f8c6f62943cb43ba9c91e046d4add910c",
+      "outline": "ef835b7b3b25dcb57451ab6d3d9a71427148a6f9523f8c1feaf4f7038842d643",
+      "model": "6ffa799eb9a87a9d43a40b999452c3d3fd435b1ee0aefafc1bc01ab126af85c8",
+      "note": "Small gray patch amid trees behind pale roof corner. Game shows a regular isolated rectangle in open ground."
+    },
+    {
+      "id": "0173906",
+      "segment": "5947000",
+      "width": 24,
+      "photo": "dd4af4da7671041b10e81b9da0ac759ffd6c4f3bdbdd116184a108a5a1578b43",
+      "outline": "c2be8e23cc527c1beedd6ddf39d533bb7088146547af543117c5e5025c7b7a00",
+      "model": "734709bc783f309ea4b94935be0ea3da6484ba21b3f96a569ae44eb4e392a7ec",
+      "note": "Small light square at break between darker masses. Game roof is darker and more isolated. Edges indistinct at this scale."
     }
   ]
 }
