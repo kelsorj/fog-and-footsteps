@@ -20021,6 +20021,221 @@
         "model": "6ba677aedf98e44913b8cffaca47fe4304ef4ff5cc558da419abe4f012035fb6",
         "note": "Crosswise pitch and cut back corner at south. Very little green visible in the model."
       }
+    },
+    {
+      "id": "0060369",
+      "segment": "8361101",
+      "width": 40,
+      "photo": "c1daa3c8c9521f6af5a8d67ff5d2f5ce2fbdffdc461ff024654028aec57cc62c",
+      "outline": "aea9fffa3f39f490bd0ff6a34fe0b6ed9df3e210ccf705a40e4fdf5b2bc89bf3",
+      "model": "53f013b4cccaf00bbbffd3f0fadaf23df74abbd8a815688381dd6a22e88ae27f",
+      "note": "Long narrow gray strip with one side cut and two small notches in the game. Aerial softened with a lighter west neighbor."
+    },
+    {
+      "id": "0121298",
+      "segment": "8361101",
+      "width": 34,
+      "photo": "935a828a82ff72c09cc66cfd1c57f2666a439c8afa586d2a8673ebc7a26b1020",
+      "outline": "f59a7e8d8a085dcf37d408461e800b12a244f53aea1726236f9b9596a0640470",
+      "model": "bc5ee01e8675f6f391c2c6bb566ad1e0ce0ca85e732823c7a5f6653671b4300c",
+      "note": "White roof has rear extension and smaller offset midway down east wall. The rendered surface is more brown."
+    },
+    {
+      "id": "0175866",
+      "segment": "8362101",
+      "width": 24,
+      "photo": "d84fbc960ab30d11d51a4ef19888f5a19aba5c85b605aef5762e3ce506269a4d",
+      "outline": "70c75c10081a3127b53d23418e7244c8113411baf7d6c77962b9624ab5574690",
+      "model": "a7a03229173610cdec9e44b8f6e23845703f10e1fa4384b6c64c74c2215e5bdd",
+      "note": "Small pale rectangle in back lot by brighter irregular extension. The isolated top is clear in both."
+    },
+    {
+      "id": "0025815",
+      "segment": "909101",
+      "width": 26,
+      "photo": "927be187818577fddc25e2b92fcf6ded30f022551672612e79056ecb0116ccfa",
+      "outline": "5395df34d6127fc271236820422743ea3e10cf3309c14451430aca90fdaf2396",
+      "model": "5eba2c2aa9c207529778984f74ea7a666f46dae66c6a8ad03bd31baf6b2a0718",
+      "note": "Pale pump roof west of long dark stripe. Rectangular model has very similar plan.",
+      "recheck": {
+        "revision": "lincoln-nineteenth",
+        "model": "01ce50bab5a8ea70b81f306473d3d965448bfa9c4068811a385ce97c87d92cb2",
+        "note": "Rectangular pale canopy above open lanes retains the main plan and narrow rim."
+      }
+    },
+    {
+      "id": "0016949",
+      "segment": "8356101",
+      "width": 55,
+      "photo": "5ed7f10c6d23a037dc87c4a1954cd2fa9afcb3946d54680af92c6272f3caf920",
+      "outline": "b97bde47153fb1fc9fceef209b4cf16a920546b4f37bea296c89ec5858578487",
+      "model": "c4084089ab3a3122fcc7a59f7e51b4de421dbb7e4bc9e75ba6a4d5caad3212c3",
+      "note": "The long brown service roof extends south of white section, with several smaller dark marks visible in photo.",
+      "recheck": {
+        "revision": "lincoln-nineteenth",
+        "model": "49eb435f3c5c178e6a0b5d045b8bd837d31e03afb7923b53a9e581ed8e44142e",
+        "note": "Shorter white roof shifted toward the street, with a curved wash strip and long rear lane. Original outline extends past the low roof."
+      }
+    },
+    {
+      "id": "0072134",
+      "segment": "8356101",
+      "width": 40,
+      "photo": "3683cac2846bcb2b01b11b2d269467e7b80a138a0e35c69d68c0cebf3106b3f2",
+      "outline": "6b749b05f3ee38ba05b916cb9d374cf80172e06b735c02d99a2e58f386618b27",
+      "model": "1e339aa7190b44fc317eb6c9741b6a3da06a0ad4398121f93dcf9b3096fdbff1",
+      "note": "End of row shows distinct bay in model. Merged gray shades in aerial photo.",
+      "recheck": {
+        "revision": "lincoln-nineteenth",
+        "model": "d2b1b70a38253ba04199daa1714e8423e46b9040e9a0ab26fd0776ae1750d930",
+        "note": "Pale stepped end roof and bay projection beside the newly opened wash lane."
+      }
+    },
+    {
+      "id": "0171914",
+      "segment": "8356101",
+      "width": 24,
+      "photo": "ab64138c35b9614652a3de1d37124dc0a1b9ffbeb22141c35aba8969fe41d84b",
+      "outline": "dfdba6049225ba81c5e6ec4a75b79f3915a3de27139d21207c727e8d8c498261",
+      "model": "bd757f8c224f04ed9811f5d240ad22468fd78abbd2da33671302e89214793cc7",
+      "note": "Narrow gray patch by red neighbor and shop, tall thin block casts a long shadow in game.",
+      "recheck": {
+        "revision": "lincoln-nineteenth",
+        "model": "63a2fe25dc09657e27b8242e8e2ee66444c68a3e4baa5a99439ac1e5cef7d475",
+        "note": "Small pale utility slab behind the shop casts a shorter shadow than the old tall block."
+      }
+    },
+    {
+      "id": "0126202",
+      "segment": "8356101",
+      "width": 38,
+      "photo": "5d5471f258b04f3e78b3cc5961bfa82aacf80850205d08c09ea2f502b23461bb",
+      "outline": "827c89efd4172dc30a1ba95eebb32793a7e7183575d7e6f7ebfcf328ba1cad0f",
+      "model": "a73546b72d84eb9dfe53a749a58c7339602082b8dc96fe26e223f07137f85eb9",
+      "note": "Oblique south end with two small notches in game, dark patch to rear in imagery.",
+      "recheck": {
+        "revision": "lincoln-nineteenth",
+        "model": "4daec85a8e11a3b74fdf6335c556cd5116dc95c3796199d7769a7fe53a97a2c4",
+        "note": "Darker upper enclosure and earth toned roof over the oblique south end and bay pair."
+      }
+    },
+    {
+      "id": "0006205",
+      "segment": "8354101",
+      "width": 64,
+      "photo": "0c187fff3234857a4d1d092891887e45397f37d490ed82982d204833ee4c0b9c",
+      "outline": "3d9f0e329bbe1dbaacc206b03006f2a1608c73f611272817229f4ea5698ec92d",
+      "model": "c0d930ad22c5e36cc2f1daee9509b231e70ab3113552aaa42325a637d7381646",
+      "note": "Tall white roof with dark area midway down west wall. Game is continuous tan and fills the side indentation.",
+      "recheck": {
+        "revision": "lincoln-nineteenth",
+        "model": "11bc31af7609359ec0873b74574bdd86b6fc8c3b214efbd2d7d56e03f59529b7",
+        "note": "Lightwell cuts the west edge where the dark patch was. A grey cap surrounds the enclosure on the pale main roof."
+      }
+    },
+    {
+      "id": "0138549",
+      "segment": "8354101",
+      "width": 24,
+      "photo": "b218ae389c4b3bfe0197da6296e071ae10b7c93726df6e7030c13a6a9e944044",
+      "outline": "e0127fd3d086d3d77a5e25ae73368a33a0f03a2a190ecda58e8096684558702e",
+      "model": "3997b0fce8400149a96623a6feb528390529bf6769e22f184401716432554fc9",
+      "note": "Short pale rectangular top with slight step on street end, blurred overhead reference.",
+      "recheck": {
+        "revision": "lincoln-nineteenth",
+        "model": "5129c1d32a6eb2117f50306d04991750c1f709d8f56f07a11e171394c2482b0e",
+        "note": "Pair of dark hip slopes now visible against the adjacent pale flat section. Aerial is much brighter over this end."
+      }
+    },
+    {
+      "id": "0002116",
+      "segment": "12553201",
+      "width": 133,
+      "photo": "c07db8183f2f965d668453a9929e7514703aa19438aca4a3d3221fb901ac82ac",
+      "outline": "31916ab58b57a7112f3f54de4cd99cedc9d77a31ea20f7e2a00896cdf0ba47e5",
+      "model": "1906cf74d83dda9f0b813c5f54fe9600af13806d6fb3d466eb8f3c84e0feb7b2",
+      "note": "Long narrow pier edge with a broad pale rectangle on the landward side. Model shows open paving over most of the broad section."
+    },
+    {
+      "id": "0004522",
+      "segment": "7689000",
+      "width": 50,
+      "photo": "ab5a44416cab1dc40d4caf91dc9b889bb4ad969203802c9fa224501ac1cb546c",
+      "outline": "7438cade3d70fd70387f4cddd9331cfd41b238b443ea7727422669271776a6f3",
+      "model": "fadd63c0e66bc39cffaae314fa84361b59fb9d8ad4f88fe81c8c83a29db4399f",
+      "note": "Square dark roof with pale transverse split and parallel divisions. Game surface has a uniform seam pattern."
+    },
+    {
+      "id": "0001226",
+      "segment": "5331201",
+      "width": 115,
+      "photo": "4c484dc7d88e76ccdad93eee2bc63fefa27fea2e47a3bce2e2b76bb8a40db750",
+      "outline": "5bd0af25935e41e9fbd55829ff1ed002ad18046cf25795609c3bbcae8b5f8f46",
+      "model": "6783d479dc8e370c790aedfe5abbac84f1edc54f34dd301687d368a6b4367990",
+      "note": "Blue grey oblique rectangle in parking area follows the model outline. Parking detail missing to the south."
+    },
+    {
+      "id": "0036840",
+      "segment": "19181000",
+      "width": 26,
+      "photo": "2a6f6ff040c4836f16116a048b35a49a6426d9d9d60e9f2056c60e56e29ee267",
+      "outline": "c942fafde4a1bced8433ae9e7daedc68d672928dba528e0ef98398ffb41b1344",
+      "model": "02228e2d6fd82a41e9df84f5351c90e81f7ddfd2b93d193005df77cb47f9050d",
+      "note": "Short light blue grey rectangle by green strip. Dark end in photo, white perimeter in game."
+    },
+    {
+      "id": "0012724",
+      "segment": "19181000",
+      "width": 64,
+      "photo": "b0703b7811889578c35e3034615c139e297273e2d76869bd48a54503eac2bd89",
+      "outline": "f5b6b59d3b6ca8c452d5ea9736c168425085d4ba8f6630a5c5bde1bc088988d2",
+      "model": "13fbf94236d7ee92d2139f06a6505f7c6191e535aa6c40052037531bef3a0305",
+      "note": "Long greenish narrow roof casts pronounced shadow over parking. Footprint direction consistent, game lacks cars to east."
+    },
+    {
+      "id": "0041990",
+      "segment": "3358000",
+      "width": 37,
+      "photo": "4e785e236b10cdc2f41d7cbfa0de28ad43a8abe9217c98b9ccd8ac82558a64da",
+      "outline": "22c8d909794b565ba0b44d6453a7fc6b899e96cfa3d626143cc66d358817c562",
+      "model": "d1cf2ae0c80eb2abeb6a8263aea019547ceee4750613389d397c8f12b7fe5bfd",
+      "note": "Pale blue green horizontal strip with wide dark shadow below. Game uses a much darker brown surface."
+    },
+    {
+      "id": "0003252",
+      "segment": "13686101",
+      "width": 276,
+      "photo": "5d8a03c98713e707e5aea7090b1b2d614c132bf9e0022e93eae5ed74d54b0e6e",
+      "outline": "bc13a37a530112ca9bc32a83b7393741976140a05c7d8a85ddbc80b8bfb168ea",
+      "model": "3ee28853af2353db5dc286368779b45cc7455928efd8b0496f6ed8323d19074c",
+      "note": "Narrow stepped strip separates light low structures to west from larger roofs east, modeled as a high thin brown wall."
+    },
+    {
+      "id": "0158977",
+      "segment": "15346000",
+      "width": 24,
+      "photo": "c1148605f1b3da776d114ac9720eb5c093b0c0a128cfea28147b36ed06b02789",
+      "outline": "fe77b45599799804746d6a5141cf6356953aa3e977c9a880f9ee237632660332",
+      "model": "392e4da5acf0efebf18f10293716073b26a0e524afa166ea6800f679b5fdbaa6",
+      "note": "Short pale angled strip with shadow along northwest and dark west tip. Render shows two cuts and a tree overlaps end."
+    },
+    {
+      "id": "0167472",
+      "segment": "9454000",
+      "width": 24,
+      "photo": "c276fbdd45ef702fd930d65c12bdf9ec489277f14070e7d1ad1022269f801740",
+      "outline": "8fc1695ad9b861278abc3aa650b9689eb462e758869a65b4ea9e640902afb66e",
+      "model": "af5e38cd6f737f947c8c97f01a219129959ae9af9a10b355a50851b0c3ec34cf",
+      "note": "Small grey oblong in indistinct vegetation. Model gives it a separate shadow and little surrounding cover."
+    },
+    {
+      "id": "0139965",
+      "segment": "7710201",
+      "width": 27,
+      "photo": "77674d0ea7b303d9f5176c34c562d4b1440b50529124aef9b097d60ffd8cda45",
+      "outline": "a1f96b85b18344a3f507132dfb737f4da7aeda0bc0e57401937250347b588237",
+      "model": "fcd402579e4fbb1e11afd1577a1a4caaae3632c0520ee48daf2d495500827270",
+      "note": "Bright square at diagonal beside dark patch. Roof and northeast shadow comparable, surrounding paving differs."
     }
   ]
 }

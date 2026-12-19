@@ -1,3 +1,13 @@
+import {
+  windows,
+  nineteenthPumps,
+  washBuilding,
+  rearUtility,
+  whiteEnd,
+  redEnd,
+  cornerTower,
+  creamGable,
+} from './lincolnWest'
 import type { MeshLambertMaterial } from 'three'
 import { Wall, roof, type Point, type Batch, type Building } from './geometry'
 import {
@@ -107,44 +117,6 @@ function stationShop(s: Scene) {
   sign(s, 'Food Mart', w.len / 2 - 1.79, 83.84, 3.58, 0.66, 0.313, '#9c2e1b')
   const side = new Wall(b, ...p[1], ...p[2])
   windowPane(side, 1.53, 81.69, 1.48, 1.78, 1)
-}
-
-// A pair of chamfered bays leaves the garage and pedestrian entry on
-// one line at grade. The old full-height facets split both doorways.
-function windows(
-  s: Scene,
-  left: number,
-  width: number,
-  y: number,
-  top: number,
-  levels: number,
-  color: number,
-  trim: number,
-) {
-  const { w, parts, near } = s
-  const edge = width * 0.23
-  const walls = bay(
-    w,
-    [
-      [left, 0],
-      [left + edge, 0.66],
-      [left + width - edge, 0.66],
-      [left + width, 0],
-    ],
-    y,
-    top,
-    color,
-    parts,
-  )
-  for (const f of walls) {
-    const center = f.len / 2
-    for (let k = 0; k < levels; k++) {
-      windowPane(f, center, y + 0.49 + k * 2.96, f.len * 0.83, 1.94, f === walls[1] ? 2 : 1, 0, trim)
-    }
-    f.ledge(trim, center, top - 0.16, f.len + 0.08, 0.18, 0.19, 0.07)
-    f.ledge(trim, center, top - 0.32, f.len + 0.03, 0.07, 0.14, 0.035)
-    if (near) for (let i = 0.13; i < f.len; i += 0.32) f.ledge(trim, i, top - 0.44, 0.094, 0.17, 0.14, 0.045)
-  }
 }
 
 function paired(s: Scene, style: 'rose' | 'olive' | 'plum') {
@@ -327,6 +299,13 @@ function whiteHouse({ b, w, p, parts, base, near }: Scene) {
 }
 
 const sites = new Map<string, [number, number, number, number, (s: Scene) => void]>([
+  ['0025815', [4, -6363.88, 1, 2, nineteenthPumps]],
+  ['0016949', [6, -6343.91, 0, 1, washBuilding]],
+  ['0171914', [4, -6340.58, 0, 1, rearUtility]],
+  ['0072134', [15, -6332.51, 14, 3, whiteEnd]],
+  ['0126202', [11, -6323.12, 0, 1, redEnd]],
+  ['0006205', [6, -6135.1, 5, 0, cornerTower]],
+  ['0138549', [6, -6138.77, 5, 2, creamGable]],
   ['0025597', [4, -5264.22, 0, 1, pumpCourt]],
   ['0107865', [5, -5279.83, 0, 1, stationShop]],
   ['0050449', [19, -5288.07, 0, 5, (s) => paired(s, 'rose')]],

@@ -21,8 +21,15 @@ test('Lincoln Way keeps the pump lanes open between posts and preserves neighbor
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
-  const lots = read('-22_8').b
+  const lots = ['-22_8', '-26_7', '-26_8', '-25_8'].flatMap((key) => read(key).b)
   const roofs = {
+    '0025815': 73.35,
+    '0016949': 75,
+    '0072134': 78.04,
+    '0171914': 71.11,
+    '0126202': 82.11,
+    '0006205': 101.42,
+    '0138549': 83.85,
     '0025597': 88.9,
     '0107865': 85.57,
     '0050449': 89.67,
@@ -54,6 +61,29 @@ test('Lincoln Way keeps the pump lanes open between posts and preserves neighbor
       assert.ok(parts.every((v) => v.base < v.top && v.p.length >= 3))
       for (const group of b.surfaces.values()) assert.ok(group.xyz.every(Number.isFinite))
       for (const group of b.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
+      if (id === '0006205') {
+        const front = new Wall(b, ...p[5], ...p[0])
+        assert.equal(measuredRoof(lot, ...point(front, 8, -14)), 101.42)
+        assert.equal(measuredRoof(lot, ...point(front, 14, -14)), lot.base)
+        assert.equal(measuredRoof(lot, ...point(front, 14, -7)), 97.68)
+      }
+      if (id === '0016949' || id === '0025815') {
+        const ref = lots.find((l) => l.id === '0025815').p
+        const w = new Wall(b, ...ref[1], ...ref[2])
+        const blocked = ([x, z]) =>
+          parts.some((part) => part.base < terrain.at(x, z) + 1.88 && contains(part.p, x, z))
+        for (let d = -10; d <= 18; d += 0.25)
+          for (const u of [-18.8, 0, 8.1, 16]) assert.ok(!blocked(point(w, u, -d)))
+        if (id === '0016949') {
+          assert.ok(blocked(point(w, -8, 5)))
+          assert.ok(!blocked(point(w, -8, -20)))
+          assert.equal(measuredRoof(lot, ...point(w, -18.83, 2)), 74.85)
+        } else {
+          assert.equal(measuredRoof(lot, ...point(w, 8, -6)), 72.93)
+          for (const u of [4.07, 12.11])
+            for (const v of [3.43, 5.96, 8.49]) assert.ok(blocked(point(w, u, -v)))
+        }
+      }
       if (id === '0018869') {
         // Side windows must stay on the long wall, clear of Eighth Avenue.
         const limit = Math.max(...p.map(([x]) => x)) + 0.5
