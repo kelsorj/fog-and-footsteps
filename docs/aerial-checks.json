@@ -18813,6 +18813,118 @@
       "outline": "c9e25a6027f4c61b766ce13de7ad98ac2a249d230037ea50eb118e0e85ae5de1",
       "model": "dcbc01542d969f96df498e457448d8c83234f268098a075ee106375ca58ba0a9",
       "note": "The outlined narrow roof angles slightly west of north. The game has the same long axis and a light surface, but the blurry aerial cannot resolve the small rear offsets or any wall above the tunnel."
+    },
+    {
+      "id": "0137221",
+      "segment": "10934000",
+      "width": 26,
+      "photo": "a51d8706c005812c2e879192514aba3a2a5867054ecfb65a30e139f95d909ba6",
+      "outline": "644f6912769b22d4c21959291eb9c81667137b8f758f113e9083b6e6c3e7a1bb",
+      "model": "e072eef0dec705ee7465b0cbe575481b04dfa3d975566b2b31fa5b025ba58c18",
+      "note": "A pale roof sits next to a small blue-green patch to the west. The plain game extrusion misses the change in cover at the Rankin edge.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "10cf6e9f99dd072e8c8dbef41cc2963ad84bad1115ac7009945140d28863eeeb",
+        "note": "A short dark saddle and repeated gray cap occupy the street end. The notched rear remains light, next to a blue-green corner garage."
+      }
+    },
+    {
+      "id": "0139658",
+      "segment": "10934000",
+      "width": 26,
+      "photo": "16203db3744031d5092b3f189cf6fb4d91a0998671f4282cb63c44175b3de3f2",
+      "outline": "fe6759851f4f24504f2b7866e5b09bf1c3a53675bcc10f6519b8f2e94c574301",
+      "model": "56d72d113f0a449c835cca8aeaf8cc35e1f165862b8c9ee14b51aca3f8017766",
+      "note": "Pale center between attached roofs. The game rear step is quite distinct while the aerial blur makes this boundary hard to follow.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "e3b0d54d994e8f15d39429385c1a555d2b45cf2796021de696df9a614e16ca62",
+        "note": "The shallow lip over the street and narrow awnings appear against a light plane. Neither is clear in the aerial."
+      }
+    },
+    {
+      "id": "0141372",
+      "segment": "10934000",
+      "width": 24,
+      "photo": "264894446ffe88f3edce4e1afa3dd59429e06fe470c9d3c025480a06c2c75f44",
+      "outline": "0812ebf327414b7b2e8889c68d4ee334abeab8ddc73b1de122b028ef2801e654",
+      "model": "a17d2b26546e232c04207bb0df50cef2577561bd73141bc68fabd712c5ee3fdc",
+      "note": "The roof is lighter than the neighbor below it. The game uses a single surface up to Rankin and no cap over the projected room.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "7e250dc707e4197cff9837a6dafe2ed19affde6ec0d957c8fc8e52003967082c",
+        "note": "Two short hips mark the street end. The back roof stays pale. The hip color and edges are much stronger than the photo resolves."
+      }
+    },
+    {
+      "id": "0137406",
+      "segment": "10934000",
+      "width": 28,
+      "photo": "9547a39ffe75fb5eb2022c9d7ca06ab0c6c820542ea5c781447d5f3fbe519d54",
+      "outline": "a56179ffcff9cd7682534c3e8676a1397bfacba601e52e8ca08cc0179dd66ab7",
+      "model": "33a01d9d8807d011396fe5514741b57da7e1db9dd13a1f13d1b3c031ed1af63b",
+      "note": "The darker gray rectangular band over the middle is visible in both. Rear corners are indistinct next to foliage.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "c567413a411eac9ad87ec91d906ff01d53a6a070c7ee7321baa29e3c58ce89ef",
+        "note": "The light roof above the new side projection has a narrow return. It looks warmer and brighter than the aerial gray."
+      }
+    },
+    {
+      "id": "0142121",
+      "segment": "10934000",
+      "width": 24,
+      "photo": "54ea4cbde1b91cd1eb3134d8b61853f1cb541963dafb752aa9d04c73ca2bad1e",
+      "outline": "8cf12af2567cc797c5bb5dfeb41d68025c249812943b51444f90e36f74afe6bc",
+      "model": "f4e1de7b6293df19cca8ca247db02a7ffcb613f3d015d0fd774de9e4bf7f6807",
+      "note": "A cool gray band continues to the tip beside the road. The game has no separate pitched area over the front room.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "e0ca3cb3b421946aca1dfd8dd37ff9239084589a97dec5accf8e625d918fb754",
+        "note": "The short brown ridge and vent stand over the entrance with a separate slope next to it. The aerial is too soft for a precise pitch check."
+      }
+    },
+    {
+      "id": "0136192",
+      "segment": "10934000",
+      "width": 27,
+      "photo": "3684f4bd6fc64e57443e390911ead760e471617603452348518bd0835f1ef58a",
+      "outline": "eb614db7faacdb53f1a4de10c8a11d9b6b871598dafe9f9e2287fca54236415d",
+      "model": "d8016e8cd3132cbe8d02d077b72a4a0b686dd2825a2cbfce3b973a04fc855fc9",
+      "note": "A medium gray roof between a bright upper edge and a darker area by the back. The run of adjoining lots is clearer in the game.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "f8384d94c236ef76fa1be601955200e67a7d4b8f900b1ad4a3f2b162bd9b5b92",
+        "note": "A level light main roof remains with a higher front lip and shallow dark awnings. The real rear appears darker."
+      }
+    },
+    {
+      "id": "0140470",
+      "segment": "10228000",
+      "width": 25,
+      "photo": "6bd10ff30ddab5cd7b1f038137055bb2796343edfce5826e2db445e65c17c5d1",
+      "outline": "68065d9606234f18ff2b5bbf95496cd39066ed8b9373d05dbbc109a3dc9e89bc",
+      "model": "a3b8ad150f9c87b55b50e54c0d237ab6fc5b554231c4783f93562f9adf3c0234",
+      "note": "Bright roof beside a narrow dark band on the Palou side. The game holds this whole roof at one level.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "6ae497121b8939f0a872d99a4189d537cef202794fe6e3bcb923aa1c06af03d2",
+        "note": "There is now a short projection toward Rankin with a separate edge along Palou. The corner outline is distinct but the dark strip is less evident."
+      }
+    },
+    {
+      "id": "0068329",
+      "segment": "10823000",
+      "width": 32,
+      "photo": "73167c3a43e65ad409cdc1758776c432e1cdddc16bbc34acd5692af506720b86",
+      "outline": "897dbcc2ccd0f7919b3841e90ff75679682417da899aa109e5cea8cbb8f376c1",
+      "model": "4e3d43c20a903f77fbe2becd38fca313bac20384ef4d945a0645f4c70aee195f",
+      "note": "The blue-green rectangle at the back of the pale main roof is missing in the original single-level model.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "8146f143c591731df1e60c9a63c319707638ccda62b7d438d409619b382d2b2b",
+        "note": "The garage at the rear is now a lower blue-green plane, partly covered by a narrow projecting room. The exact boundary is indistinct in the aerial."
+      }
     }
   ]
 }

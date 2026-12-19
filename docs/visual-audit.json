@@ -171557,7 +171557,12 @@
       "photo": "4da7f8d4217f99c163927f1c71a288c84d41cc67a463fdb582a55a6687f57d0a",
       "model": "d82e973cf05cb6b5e438ff4f73de34905608059b86d4ec1ddfa988e1937be28b",
       "finding": "mismatch",
-      "note": "The street sequence puts the gray house left of center at this lot. It has a black garage on the right and a gridded arch under a projecting window. The model has a flat front. The cream corner house is farther right."
+      "note": "The street sequence puts the gray house left of center at this lot. It has a black garage on the right and a gridded arch under a projecting window. The model has a flat front. The cream corner house is farther right.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "034646925b0168d030d676e8058f04fd3bf6cd0bacfbec46e64ebed828e28acc",
+        "note": "The gray building on the left of the reference is this address. The left bay, dark awnings and black garage on the right are in place. The white house near the photo center is the adjacent Palou corner."
+      }
     },
     {
       "id": "0137221",
@@ -171571,7 +171576,12 @@
       "photo": "20331eff04eafa9d6a654bcb1412f2fba6fb259d319a54088732b13c33da5c3f",
       "model": "cd6527231699f61b2398f45a2cb994a1cfd9659ab408bfd6abc63c4d4369e4cb",
       "finding": "mismatch",
-      "note": "A green triangular pediment appears one house to the left of the center purple facade. The game has a flat roof and three similar upper openings instead of two distinct bays."
+      "note": "A green triangular pediment appears one house to the left of the center purple facade. The game has a flat roof and three similar upper openings instead of two distinct bays.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "e921611e4c9cd07c466958c8a495c09cb4e8fe735b6cb1648073c6806b6978e0",
+        "note": "The green gable, vent, right projection over the arch and left garage now follow the house to the left of the lavender one. The truck covers the lower doors."
+      }
     },
     {
       "id": "0137406",
@@ -171585,7 +171595,12 @@
       "photo": "ebb01f282ad74558f3e0b3721b957a365001c84fcd5583e18d98a897f5a32a62",
       "model": "16095387cb61f262f28e1eb0b68bdae910c036562c57a89734f2bc27607a769f",
       "finding": "mismatch",
-      "note": "The pale house left of the brown gable has a deep projecting bay over an entrance on the left and a red gridded garage on the right. The game drops the projection and grille."
+      "note": "The pale house left of the brown gable has a deep projecting bay over an entrance on the left and a red gridded garage on the right. The game drops the projection and grille.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "9bc46aa3c19d240ad6bf2a39a39c587a1778f225bc61a847c8ddcaecbdbc707f",
+        "note": "The pale upper left projection and brick-colored base with a garage on the right are now visible. This is the house left of the brown gable centered in the photo. The foreground car obscures the paving."
+      }
     },
     {
       "id": "0141372",
@@ -171599,7 +171614,12 @@
       "photo": "5103d007d74ddc3f6ef7973e3ff0cd087374c56c89089771bfeefd78e7f9115c",
       "model": "d2e9af669924942a9c8c4205176c48b863e737cffea0e6da4f538eef3f3a6011",
       "finding": "mismatch",
-      "note": "The shingled front just left of center has a patterned orange and white garage door under two white trimmed windows. The game has three upper bays, a dark garage and no textured trim."
+      "note": "The shingled front just left of center has a patterned orange and white garage door under two white trimmed windows. The game has three upper bays, a dark garage and no textured trim.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "2f10d16f95142b49bfff2f24c7a7f85f97329904ced6e9f756a05a12be460fa8",
+        "note": "The orange house left of the centered tan bay has a light grille, two raised roof sections and garage on the left. The shingle coursing is more regular and the upper window in the game is larger."
+      }
     },
     {
       "id": "0142121",
@@ -171613,7 +171633,12 @@
       "photo": "337c62a7507cb59dc51420305aaca951f06fb8839ccd075892e72c55729defac",
       "model": "0c31afd5af55ac197c66c04fa8fc1b286fa6843f791cfa5b7dc26eacf903bb11",
       "finding": "mismatch",
-      "note": "The brown gable left of center has a grille under the peak and an arched pedestrian entry. The game has an ordinary rectangular entry under a flat parapet."
+      "note": "The brown gable left of center has a grille under the peak and an arched pedestrian entry. The game has an ordinary rectangular entry under a flat parapet.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "3180cf630a061b59447abcc8691c6fb952ada2a77810f374c39423a7f364e547",
+        "note": "The brown shingle gable near the left edge now projects over the entry, with a tan garage alongside. The real shingles are more weathered and the car obscures the driveway."
+      }
     },
     {
       "id": "0139658",
@@ -171627,7 +171652,12 @@
       "photo": "9f4ecd84fd015feed9905b301c486520dfc99b94322870cc158d43c08c098ce4",
       "model": "4eb356aa60ac8c7a4ecaa092e35b861471cd5ff55200838633f6b0f06a70dd03",
       "finding": "mismatch",
-      "note": "A purple home and an orange shingle home share paired driveway openings. The left home has a flat parapet over two projecting sunshades. The model has an unbroken wall and an extra window."
+      "note": "A purple home and an orange shingle home share paired driveway openings. The left home has a flat parapet over two projecting sunshades. The model has an unbroken wall and an extra window.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "22521c008ba191139e8d7eb2dc82e2826e62b095471f79ebda7d9ad72e386eaa",
+        "note": "The lavender house here is between the green gable and orange shingles. The bay, awnings and garage on the right now follow that order. The car obstructs much of the gate."
+      }
     },
     {
       "id": "0139658",
@@ -171641,7 +171671,12 @@
       "photo": "f0394a0d6336ca9f4ecb56c47ca5b2c95865a9c93c6496c0ee8bdd8af36e4d5e",
       "model": "4153da36d3c47f2f2916b08b8520a6a0a6e4611dd1b489a31d85adc7236538d9",
       "finding": "partial",
-      "note": "A pickup blocks most of the two garages. The purple panel and its paired upper shades are visible between a green gable and brown shingles farther downhill."
+      "note": "A pickup blocks most of the two garages. The purple panel and its paired upper shades are visible between a green gable and brown shingles farther downhill.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "8918f77f3970e3944120daa7172b2c5325056a2bb8668b67db794e0f2d1179f7",
+        "note": "The left projection and differing roof levels along the row can be seen downhill. The grille is hard to judge beside the parked car."
+      }
     },
     {
       "id": "0139658",
@@ -171655,7 +171690,12 @@
       "photo": "99fdc976a47cae215e8829022715a729d8af7fbd7de462e36744e30dc15a7ef8",
       "model": "786aa21a3ecd4bba6fd23d235628eed348d7f567aa302732cd9403a5df447b91",
       "finding": "obscured",
-      "note": "The broad side of a tagged box truck covers the front of the row."
+      "note": "The broad side of a tagged box truck covers the front of the row.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "5ac2bd6030d36a2a36586e6d02ff7cf7e01ff594a871c86c79e1f64efec86e3a",
+        "note": "The rear of a truck still covers the entire reference. The rebuilt row is visible at a distance only in the game."
+      }
     },
     {
       "id": "0015522",
@@ -177945,6 +177985,158 @@
       "model": "3eaf6efb89e67dc4ce2ba26fa6f7ba2aeac9dad222116282dc932502c7422c59",
       "finding": "partial",
       "note": "A van covers the lower gateway. The red base of the corner facade wraps the right side where there are rectangular windows in the game."
+    },
+    {
+      "id": "0140470",
+      "segment": "10228000",
+      "baseline": "a91e5cfc26c3b101c09aabc156b07b4aeaa24a80",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-10",
+      "source": "c9421d9ca2d0c4849b3cade393efabeb58da59c9b58b01747cceb73abc9e1b26",
+      "yaw": 2.4439567,
+      "photo": "b06a8282ff7d799fe1f95a31a25e005290a8fb1a0c322f0e6570d026142c8ad9",
+      "model": "926ca281d279889c1eb0140118d41b3bfd1203d73bf43ef26dbc7cd55ec10521",
+      "finding": "obscured",
+      "note": "Cars and a tree along another row on Palou fill the panorama. The street-facing wall cannot be identified here.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "bffe03b78c29148c162e79528d8d7c7e6d9f649c61a631459661438dd7fcc4c8",
+        "note": "The two small windows on the Palou side are visible in the model. The street photo points along a different frontage and cannot verify this side."
+      }
+    },
+    {
+      "id": "0068329",
+      "segment": "10823000",
+      "baseline": "a91e5cfc26c3b101c09aabc156b07b4aeaa24a80",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-10",
+      "source": "9301ce972aa92c5cd2147406155efd46a6c6b4526f91bfe774282cc4bb9e38f9",
+      "yaw": -1.2250826,
+      "photo": "52178e6e4400974d4cbd9242e615a1e47dc73c22f1eefe47073d250deacfdc7b",
+      "model": "61c94e44750b03e75193dcd5d128130f351dc2c06c5ff36b03df045879fc1d19",
+      "finding": "mismatch",
+      "note": "The pale stepped block across the crosswalk has three small high windows and a low return. The game has a continuous line of much larger windows behind the tree.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "8393e3703e904ee6c456893ec1169be476bbf2790ce9ecf723fb9842e7d96217",
+        "note": "The pale corner appears across the intersection beyond a tree. The parked trucks and distance limit the comparison of the low wing."
+      }
+    },
+    {
+      "id": "0140470",
+      "segment": "10228000",
+      "baseline": "a91e5cfc26c3b101c09aabc156b07b4aeaa24a80",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-10-10",
+      "source": "3a5fd7d8e5f499e6c6db386151d78cb304fa9fb21418dd6b8b2e2cbf93737b25",
+      "yaw": -2.9749428,
+      "photo": "539928d4a105e166300aa0aa4a67c8a8adc21488e4e9fbe25b3134e253a1d498",
+      "model": "9445c3f1b2d1de50a8e58687f91f3a38876d72e79e9c5f28a82e981a6d963fbc",
+      "finding": "mismatch",
+      "note": "A pale cubic projection above a grille and a garage on its left occupy the corner. The game wraps two full rows of dark sash around it.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "8992fd9445ff9060c468e1c530a11b411244893aa41f9cc033e8058607c564ef",
+        "note": "The Rankin projection and plain cream return above the falling sidewalk are now visible across the junction. The street markings still differ."
+      }
+    },
+    {
+      "id": "0068329",
+      "segment": "10823000",
+      "baseline": "a91e5cfc26c3b101c09aabc156b07b4aeaa24a80",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-10-10",
+      "source": "e901e30a63e6629794396fd35bc0d5a192dcae0cd72e48a980e3809c739c6696",
+      "yaw": -0.8395141,
+      "photo": "2d8c1f6f047b87ef6f38969eb369d5340d79a42905eca1fdd204b4285f711578",
+      "model": "633162874713c05b74b0a582f8e1b8fe917ffff61fa8b617683f6a91aed58817",
+      "finding": "mismatch",
+      "note": "Three unevenly spaced upper openings and a pipe on a long pale wall above the van replace the repeated brown frontage in the game.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "fa4b47ec4ae08081cce209172762feadb9aba098061a7cd8e2468ab5a7dd4830",
+        "note": "The spaced upper windows, flue and rectangular lower grille now align along the side. The white van obscures the garage."
+      }
+    },
+    {
+      "id": "0140470",
+      "segment": "10228000",
+      "baseline": "a91e5cfc26c3b101c09aabc156b07b4aeaa24a80",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-10-10",
+      "source": "80dc100440cd4093d76443c55284861768b3d86d5ffd636a3d132463e701ae4d",
+      "yaw": -2.8520779,
+      "photo": "71d9b4ebfc94676cef19bd62e71a16d3ea606b81a429ec7f70225567d7d58009",
+      "model": "2116a4be18ae02eff9f6fb9b1414a3d012dfcc5a2240ee6efd18406b76ccf21b",
+      "finding": "mismatch",
+      "note": "The cream two-storey end has an almost blind side and a higher projecting front room across the junction. The game has no such step.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "6367220d8551488f93424ee746e405ff00333f653571c412f0b3d098f7dfe366",
+        "note": "The projection at the right end of the row and small windows along Palou are visible here. The stop marking is absent and tree placement differs."
+      }
+    },
+    {
+      "id": "0068329",
+      "segment": "10823000",
+      "baseline": "a91e5cfc26c3b101c09aabc156b07b4aeaa24a80",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-10-10",
+      "source": "591a48711ca02f97cb57341ce069159747f4d51b3575aa23b5ac68a6bd8451bd",
+      "yaw": -0.3115877,
+      "photo": "fe5b58ff67adfabd37431168a11905790df004fa9fcd3d1c1d733d2f7bc60a71",
+      "model": "39ca82d45ec573a60cf1c7da4621016af3c15a7def0094a25d6d64f2e2afedf5",
+      "finding": "mismatch",
+      "note": "The pale low shutter wall under a projecting sided room on posts is missing. The game carries both full storeys to the rear.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "35158b69ebb2b30cb5a0228c694e6419347c8420a09bb866dac46a94bcf93974",
+        "note": "The low wall and paneled door now sit beneath the raised rear extension on posts. The side window and spacing of the support are approximate."
+      }
+    },
+    {
+      "id": "0140470",
+      "segment": "10228000",
+      "baseline": "a91e5cfc26c3b101c09aabc156b07b4aeaa24a80",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-10-10",
+      "source": "088e4c2bcb72143579e8488b5858aac0a1056f7984f1dcf35ab32794383b36e9",
+      "yaw": -1.8191731,
+      "photo": "5e7e2361d2394fbc3c746f2b01d963daea9fc459cd7ba66e4792a21a6e4315ed",
+      "model": "cf445381f2a0ac2e7ec971fef7fd3885faa164f9090c5de0abe55046435bf20a",
+      "finding": "mismatch",
+      "note": "The upper right room juts above a wide rectangular barred doorway beside a white panel garage. The game side wall has regular windows.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "54342dfab0b29e946264d2a51a4144c496c424c65a749f387c77343ffe280ddb",
+        "note": "The white garage, dark rectangular gate, taller room and pale awning are now on the correct sides. The corner ramp and wires differ."
+      }
+    },
+    {
+      "id": "0068329",
+      "segment": "10823000",
+      "baseline": "a91e5cfc26c3b101c09aabc156b07b4aeaa24a80",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-10-10",
+      "source": "8baaa7e712132b79d23b472913e8d08403ccd0dd7d96d86bda4cc99bbe9f4d77",
+      "yaw": -2.3306294,
+      "photo": "b5c47da8e7e2e1cb44dc018d605b25d21ab6f8e9c3c625998bdb53c92483d813",
+      "model": "0c68ec7e6c7066313ac62f330cbbfd8ddbd50d2a7044536bb6860bbc4678ec3e",
+      "finding": "mismatch",
+      "note": "Rankin side shows a taller white left box, grille and cream garage to its right. The in-game facade is brown with a centered passage and no cantilever.",
+      "recheck": {
+        "revision": "rankin",
+        "model": "4159e705a7e051072d2b6b69fb9604a4d964f6d78a10ff18a2c2c1652b44666a",
+        "note": "The pale left bay and grille now flank a cream garage beside the green gable. The paving lacks the red color in the older reference."
+      }
     }
   ]
 }

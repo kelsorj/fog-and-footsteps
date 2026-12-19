@@ -1,5 +1,6 @@
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
+import { rankinDrives, rankinRow } from './rankin'
 import { judahBuilding, judahPalm } from './judah'
 import { lawtonCourt, lawtonCuts, westLawton } from './lawtonWest'
 import { lawtonBuilding, lawtonDrives } from './lawton'
@@ -277,6 +278,7 @@ function groundTexture(
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
   if (x === -8750 && z === 2500) lawtonCourt(g)
   const garageDrives = x === -6250 && z === 3000 ? noriegaDrives
+    : x === -250 && z === 6000 ? rankinDrives
     : x === -5750 && z === 3000 ? moragaDrives
     : (x === -6500 || x === -6750) && z === 2750 ? lawtonDrives
     : (x === -7250 || x === -7500) && z === 3250 ? driveways : undefined
@@ -515,6 +517,7 @@ function architecture(
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
         streetFronts(batch, item, near) ??
+        rankinRow(batch, item, near) ??
         judahBuilding(
           batch, item, near, entry.owned,
           near && id === '0000934' ? { walker: world, colliders: entry.colliders } : undefined,
@@ -1188,6 +1191,8 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -250 && z === 6000)
+          rankinDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -8750 && z === 2500) lawtonCuts(cut)
         if ((x === -7250 || x === -7000) && z === 3000) stationDrives(cut)
         if (x === -6250 && (z === 2750 || z === 3000)) noriega.clearDivider(cut)
