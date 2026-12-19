@@ -24394,6 +24394,96 @@
       "outline": "74663a667690836103caf74a9eef5dcad3db825ef69b5a0b623f86eb6a8e284f",
       "model": "1d815ee1fd1336f884bb4b04a55c37944750ec0d1f65aaccfa9baf411bdc918e",
       "note": "Thin shed against a much larger roof maps to a dark narrow strip partly under green canopy."
+    },
+    {
+      "id": "0158872",
+      "segment": "1083000",
+      "width": 42,
+      "photo": "601c6fa7ed9513a24e9cb26066694ba10a76e4e8fee2aab6e951466f884dcdd0",
+      "outline": "642c6afe07944b75fa9cdeed8e281ecf123fd668c99bbfeeb314ff5ac9a38002",
+      "model": "9934e750961ea73e7049f5391ed4022ac8c9707203989e523c3d34bcc7c53f01",
+      "note": "The thin lightning-shaped roof lies among dark foliage and is distinguished much more clearly by the game."
+    },
+    {
+      "id": "0168790",
+      "segment": "1083000",
+      "width": 24,
+      "photo": "973067fdae1f4f40c7cb893b6bbcb427ae88f025a2b3e0bcd3f93a3ff8e14eee",
+      "outline": "a92a4f8cf027ace981784986f0db0b32092b28ad94d07a5df7efdac25fbaa6ed",
+      "model": "89a501484eda561be1dc05d7f30ffc1bc231f26fbf0e72ae302cc8ee1f1679c1",
+      "note": "The gray square aligns with a gray patch along the edge of trees, its corners are unclear."
+    },
+    {
+      "id": "0049211",
+      "segment": "1083000",
+      "width": 31,
+      "photo": "660ea803fd1cb06edb087379388c70bde0c7b5ca3f31f5750eb4d07f55c782b5",
+      "outline": "dd0eab44008ee779f61913f8ac2fd9ad4bc0e91a8a439427ded08299a574ea32",
+      "model": "47c0d2914ea05da477cb014806a5bc599170e55160c9fc21d68c9cdba927ec82",
+      "note": "The projecting ends of a long gray roof line up with the neighboring roofs, central dark spot absent."
+    },
+    {
+      "id": "0134249",
+      "segment": "1084000",
+      "width": 24,
+      "photo": "c8ab6bbb17a72d30146a1a39ebe689024667af2b2c01ce4fb437bdb5fd87387a",
+      "outline": "ddad109f2081b224889cb74d0385b62179dee36ee500cf1600537a85bd26d451",
+      "model": "2ce3daaf0b9e5219e4c700325f4c8b23eec3687105544d2a286e16879e51fc00",
+      "note": "The indentation on the upper edge of the gray roof appears as a faint gray patch in the aerial."
+    },
+    {
+      "id": "0071423",
+      "segment": "1084000",
+      "width": 25,
+      "photo": "ccbe9d6f08d66e7fe472ea7249ebcd3f0aeb746f763ce4bedd7c0603192c37dc",
+      "outline": "c1a2152574e3cd6cd619f29124878f67691990aaeae8dfdc978da4604931ed6e",
+      "model": "f5c7711e648d524d2127606178d0d38d7ac6a595b5acc14807bfb9e4853985e7",
+      "note": "A dark center mark on a pale strip does not appear on the even gray roof."
+    },
+    {
+      "id": "0089976",
+      "segment": "1084000",
+      "width": 24,
+      "photo": "f8e0be9e0bcdad5d5d3f0ccec2b27ffc806f1fed038d5542da9a0908f822c995",
+      "outline": "4ab12009caab8d3b2b3e585520d0711f686bf9a038b9818b0abe4612d0d32617",
+      "model": "096a3d7986415113cc36f74bc5f294f964e168dd2fce3b3786e6dbbe6d6d8382",
+      "note": "The brown rectangle with a small corner notch covers a dark gray and pale divided area."
+    },
+    {
+      "id": "0173996",
+      "segment": "1084000",
+      "width": 24,
+      "photo": "9943c5aa27b7b49145400af936d48c5d110ecd44e4fb1300f98d8e948592c047",
+      "outline": "7ddf822ae6c8dfc8e6adc1ae9db4dc0134a220fd0d6ee373cf56f4be838e089f",
+      "model": "b848a63d47c6419c65076302b015f90443babe1fdd98f95f629bede902310d19",
+      "note": "The tiny brown square sits at a light patch beside dark foliage, sides too blurred to verify."
+    },
+    {
+      "id": "0111338",
+      "segment": "1085000",
+      "width": 24,
+      "photo": "1dda62ed07697c84c83123e60c1709cd39902e683afca7d3b90e8e8df21f7cf4",
+      "outline": "bcd9f05326943975d9c59039ecaeebef5667369ae9f70bb463d715600042cc98",
+      "model": "be7c5697ecafe5aff66178b429e4325451a5d2e868307ab1d50646124b823cd8",
+      "note": "The straight roof across the lot has a mottled brown aerial counterpart with a brighter northwestern area."
+    },
+    {
+      "id": "0094999",
+      "segment": "1085000",
+      "width": 24,
+      "photo": "61b714f94ba9f944af31c7e9eb414710af208caa753d8ad791bfff75e32fc7e1",
+      "outline": "04d279edf3794237f306961a0ddd4821e34223ee2c03f86d23d402ab528cbe7f",
+      "model": "0714e4879e1dacc8f717158bd5d498da810c3a6103928ab127d1d733b48052c8",
+      "note": "Gray strip with a shallow notch corresponds to gray aerial area with a distinct bright mark near the center left."
+    },
+    {
+      "id": "0171519",
+      "segment": "1085000",
+      "width": 24,
+      "photo": "f90b9da7e7d25f19b0ce39b99fc10710c61351c9727af0364ce959c4f8b51ed9",
+      "outline": "648fd730a01f7554b521946561cf2fc4b003b76841cdb9ad84ab84fe17cf9e0b",
+      "model": "8667deae727f27538fcf552ee4f3cd576e83a296620f5298429d48392a1cc39a",
+      "note": "The small square sits among trees, its west neighbor stands out much more clearly in the photo."
     }
   ]
 }

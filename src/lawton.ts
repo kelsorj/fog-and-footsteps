@@ -1,6 +1,7 @@
 import type { MeshLambertMaterial } from 'three'
 import { Wall, type Batch, type Building, type Point } from './geometry'
 import { ivory, slate, garage, point, ridge, shell, volume, windowPane, type Part } from './houseDetails'
+import { bowDrives } from './sunsetBows'
 import { measuredHeight, recordProfile } from './surveyLevels'
 import { artwork } from './waterfrontGeometry'
 
@@ -20,6 +21,7 @@ const drives = new Map([
 // The houses face the south lane of a divided block. The annex faces
 // south across a different block with just one centerline.
 export function lawtonDrives(lots: Building[], visit: (door: Point, curb: Point, width: number) => void) {
+  bowDrives(lots, visit)
   for (const lot of lots) {
     const apron = drives.get(lot.id)
     if (!apron || measuredHeight(lot, 'Lawton') === undefined) continue

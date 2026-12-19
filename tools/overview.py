@@ -88,6 +88,7 @@ def bake(land_only=False):
         trees, edits = planting(
             trees, planting_roads, ground, detail, landscape, islands,
             protected=[spaces["fort"]["walls"]],
+            ages=json.loads(Path("tools/tree_years.json").read_bytes())["trees"],
             driveways=driveway_paths(
                 buildings, np.fromfile(WORLD / "driveways.bin", dtype="<u4").reshape(-1, 2),
                 json.loads((WORLD / "bay-garages.json").read_bytes()),

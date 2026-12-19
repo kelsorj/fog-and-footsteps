@@ -934,6 +934,12 @@ async function checkIrvingSteps(page) {
     const { walker, world } = demo
     const routes = []
     for (const [x, z, vx, vz, u, v, ux, uz, travel] of [
+      [-6657.49, 2895.24, -0.77, 7.46, 0.75, 5, 0, -1, 5.51],
+      [-6658.3, 2902.92, -0.77, 7.46, 0.75, 5, 0, -1, 5.51],
+      [-6659.02, 2910.47, -0.77, 7.46, 0.75, 5, 0, -1, 5.51],
+      [-6659.9, 2918.09, -0.77, 7.46, 0.75, 5, 0, -1, 5.51],
+      [-6660.63, 2925.56, -0.77, 7.46, 0.75, 5, 0, -1, 5.51],
+      [-6662.4, 2933.22, -0.77, 7.46, 0.75, 5, 0, -1, 5.51],
       [-6600.88, 2088.95, 0.14, -5.06, -0.52, 1.2, 0, -1, 5.05],
       [-6602.16, 2075.18, 0.85, -7.46, 5.25, 5.6, 0, -1, 5.1],
       [-6604.24, 2120.87, 1.54, -14.9, 0.13, 0.62, 1, 0, 5.9],
@@ -963,5 +969,5 @@ async function checkIrvingSteps(page) {
     assert.ok(Math.abs(r.stop - r.travel) < 0.3 && r.climb > 2.25 && r.climb < 2.95, JSON.stringify(r))
     assert.ok(Math.abs(r.out) < 0.2 && Math.abs(r.drop) < 0.18, JSON.stringify(r))
   }
-  console.log('Both directions of five Irving and 21st stair flights passed.')
+  console.log('Both directions of eleven Irving and 21st stair flights passed.')
 }

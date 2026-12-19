@@ -6,6 +6,7 @@ import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
 import { fultonBuilding, fultonGround, fultonOpening } from './fulton'
 import { bridgeTheatre } from './bridgeTheatre'
+import { hasBowSteps, sunsetBows } from './sunsetBows'
 import { irvingCorner } from './irvingCorner'
 import { clementBuilding } from './clement'
 import { avenueHome } from './avenueHomes'
@@ -133,7 +134,7 @@ import {
 } from './palaceSite'
 import { cell } from './materials'
 import { urbanTrees } from './trees'
-import { parkTrees, streetTrees, type Planting } from './planting'
+import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
@@ -552,6 +553,7 @@ function architecture(
         fultonBuilding(batch, item, near, entry.owned) ??
         balboaBuilding(batch, item, near, entry.owned) ??
         bridgeTheatre(batch, item, near, entry.owned) ??
+        sunsetBows(batch, item, near, near && hasBowSteps(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         irvingCorner(batch, item, near, entry.owned, near && (id === '0013893' || id === '0073504' || id === '0129692' || id === '0128250') ? { walker: world, colliders: entry.colliders } : undefined) ??
         clementBuilding(batch, item, near, entry.owned) ??
         avenueHome(batch, item, near, near && (id === '0139216' || id === '0020277') ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1499,6 +1501,8 @@ export class CityWorld {
       urbanTrees(
         b,
         data.t.filter(([a, d]) => plazaHeight(a, d) === undefined),
+        1,
+        canopyLimits(this.planting.young?.[key]),
       )
     b.build(root, near)
     this.scene.add(root)

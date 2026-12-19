@@ -38,7 +38,15 @@ def driveway_paths(buildings, records, projections=None):
 
 
 def planting(
-    trees, roads, ground_plans, streets, landscape, islands, protected=(), driveways=()
+    trees,
+    roads,
+    ground_plans,
+    streets,
+    landscape,
+    islands,
+    protected=(),
+    driveways=(),
+    ages=(),
 ):
     # Match the round strokes in world.ts, landscapes.ts, islands.ts and twinPeaks.ts.
     # Use a citywide index so intersections, buildings and moves can cross tile edges.
@@ -125,6 +133,8 @@ def planting(
     obstacles.extend(sh.Polygon(p) for p in streets["parking"])
     obstacle_index = sh.STRtree(obstacles)
 
+    moved_from = {}
+
     def place(positions, source, travel, retained):
         """Reserve the closest valid alternative once for each trunk."""
         points = sh.points(positions)
@@ -141,6 +151,9 @@ def planting(
             assigned.add(source[k])
             accepted[k] = True
             bad[others.query(points[k], predicate="dwithin", distance=1.8)] = True
+        if ages:
+            for k in np.flatnonzero(accepted):
+                moved_from[tuple(xy[source[k]])] = positions[k].tolist()
         return positions[accepted]
 
     curb = place(
@@ -226,6 +239,20 @@ def planting(
             edits[layer].setdefault(f"{int(x // 250)}_{int(z // 250)}", []).append(
                 [x, z]
             )
+
+    if ages:
+        # Reattach ages by source, including sidewalk moves across tile
+        # boundaries. Never transfer age to a discarded or neighboring tree.
+        seen = set(map(tuple, fixed))
+        edits["young"] = {}
+        for _, x, z, months in ages:
+            pos = (x, z)
+            if pos in moved_from:
+                x, z = moved_from[pos]
+            elif pos not in seen:
+                continue
+            tile = f"{int(x // 250)}_{int(z // 250)}"
+            edits["young"].setdefault(tile, []).append([x, z, months])
 
     record("remove", xy[blocked])
     record("add", replacements)
