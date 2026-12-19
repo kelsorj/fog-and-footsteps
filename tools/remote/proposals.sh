@@ -19,4 +19,4 @@ docker run --rm --pull=never --network=none --gpus=all --init \
   -v "$root/audit/legacy:/legacy/photos:ro" \
   -v "$PWD/tools/remote:/tools:ro" -v "$PWD/../recovery/dino:/model:ro" \
   -v "$PWD/../recovery/python:/deps:ro" -v "$out:/output" \
-  --entrypoint python nvcr.io/nvidia/pytorch:26.01-py3 -u /tools/proposals.py
+  --entrypoint python nvcr.io/nvidia/pytorch:26.01-py3 -u /tools/proposals.py "$@"

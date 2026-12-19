@@ -1,5 +1,6 @@
-"""Predict candidate glazing for subsequent geometric and visibility checks."""
+"""Predict glazing or foreground objects for subsequent geometric and visibility checks."""
 
+import argparse
 import hashlib
 import json
 import sqlite3
@@ -13,13 +14,25 @@ from transformers import BertTokenizerFast, GroundingDinoForObjectDetection
 
 BATCH = 16
 VERSION = 1
-PROMPT = "window . door . garage door . balcony ."
+OPENINGS = "window . door . garage door . balcony ."
+FOREGROUND = (
+    "stop sign . speed limit sign . parking sign . traffic light . vehicle . person ."
+)
 SIZE = 448
 
 
 def run():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--foreground", action="store_true")
+    signals = parser.parse_args().foreground
+    if signals:
+        prompt, pool_name, database = FOREGROUND, "signs", "signs"
+        indices = [1, 2, 4, 5, 6, 8, 9, 11, 12, 14, 16]
+    else:
+        prompt, pool_name, database = OPENINGS, "pool", "candidates"
+        indices = [1, 3, 5, 8]
     revision, faces, files = manifest()
-    db = sqlite3.connect("/output/candidates.sqlite3")
+    db = sqlite3.connect(f"/output/{database}.sqlite3")
     db.execute(
         "CREATE TABLE IF NOT EXISTS candidates(snapshot TEXT,version INTEGER,wall TEXT,digest TEXT,boxes TEXT,PRIMARY KEY(snapshot,version,wall))"
     )
@@ -30,7 +43,7 @@ def run():
             (revision, VERSION),
         )
     }
-    with open("/output/pool.json") as f:
+    with open(f"/output/{pool_name}.json") as f:
         pool = json.load(f)
     if pool["manifest"] != revision or not set(pool["keys"]) <= faces.keys():
         raise ValueError("Unexpected delivery")
@@ -41,8 +54,8 @@ def run():
     if not todo:
         return
     tokenizer = BertTokenizerFast.from_pretrained("/model", local_files_only=True)
-    print(tokenizer.tokenize(PROMPT), flush=True)
-    if tokenizer.tokenize(PROMPT) != PROMPT.split():
+    print(tokenizer.tokenize(prompt), flush=True)
+    if tokenizer.tokenize(prompt) != prompt.split():
         raise ValueError("Unexpected tokenization")
     net = (
         GroundingDinoForObjectDetection.from_pretrained(
@@ -68,9 +81,9 @@ def run():
             x = torch.nn.functional.interpolate(
                 rgb, size=(SIZE, SIZE), mode="bilinear", align_corners=False
             )
-            tokens = tokenizer([PROMPT] * len(keys), return_tensors="pt").to("cuda")
+            tokens = tokenizer([prompt] * len(keys), return_tensors="pt").to("cuda")
             out = net(pixel_values=(x - mean) / std, **tokens)
-            scores = out.logits[:, :, [1, 3, 5, 8]].float().sigmoid()
+            scores = out.logits[:, :, indices].float().sigmoid()
             results = torch.cat((out.pred_boxes.float(), scores), dim=2).cpu().numpy()
             if not np.isfinite(results).all():
                 raise ValueError("Bad result")

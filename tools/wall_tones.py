@@ -132,7 +132,18 @@ def main():
         raise ValueError("Inconsistent catalog")
     reviewed = read(FACADES / "reviewed/reviewed.json")
     panes = [(k, v) for part in survey["catalog"].values() for k, v in part.items()]
-    selected = [(k, v) for k, v in panes if eligible(k, v, audit, reviewed["excluded"])]
+    # The first inspection predates the street furniture pass. Sampling those
+    # patches would put the discarded sign or vehicle back into the wall tint.
+    foreground = read(Path("src/foreground.json"))
+    skip = set()
+    if foreground["audit"] == marker["audit"]:
+        skip.update(foreground["hidden"])
+        skip.update(foreground["masks"])
+    selected = [
+        (k, v)
+        for k, v in panes
+        if k not in skip and eligible(k, v, audit, reviewed["excluded"])
+    ]
     print("Eligible wall panels", len(selected), flush=True)
     out, errors = {}, []
     counts = Counter()

@@ -1,3 +1,4 @@
+import repairs from './foreground.json'
 import { addWindows, loadWindows, type WallWindows } from './wallWindows'
 import { addMaskedSwatch, addSwatch, loadMasked, loadSwatches, type WallPaint } from './wallTones'
 import type { Mask } from './vehicleMasks'
@@ -94,6 +95,13 @@ async function readAudit(
   return report
 }
 
+// These polygons use UVs from one exact photo delivery. New photos and
+// separately modeled replacements must never inherit the old cutouts.
+type Foreground = {
+  masks: Record<string, [string, Mask]>
+  hidden: Record<string, string>
+}
+
 export type WallState = Awaited<ReturnType<typeof readWallState>>
 
 export async function loadWalls(state?: WallState, includePaint = false) {
@@ -118,12 +126,17 @@ export async function loadWalls(state?: WallState, includePaint = false) {
     for (const replacements of Object.values(reviewed.catalog ?? {}))
       for (const key of Object.keys(replacements)) reserved.add(key.split('-')[0])
   }
+  const foreground = report && marker.audit === repairs.audit ? (repairs as unknown as Foreground) : undefined
+  let maskCount = 0
+  let withheld = 0
   const catalog: Pack = survey.catalog
   const held = new Map<string, Held>()
   for (const [blockKey, faces] of Object.entries(catalog)) {
     for (const [key, face] of Object.entries(faces)) {
       const [id, edge] = key.split('-')
-      const rule = report?.hidden[key]
+      const foregroundHidden = foreground?.hidden[key] === face.photo
+      const rule = report?.hidden[key] ?? (foregroundHidden ? [face.photo, 'foreground'] : undefined)
+      const patch = foreground?.masks[key]
       const mask = report?.masks?.[key]
       if (mask) {
         if (mask[0] !== face.photo) throw Error('Mask refers to another photo')
@@ -134,6 +147,9 @@ export async function loadWalls(state?: WallState, includePaint = false) {
           face.cut = cut
         }
       }
+      if (patch?.[0] === face.photo) face.mask = [...(face.mask ?? []), ...patch[1]]
+      if (rule) withheld++
+      else if (face.mask) maskCount++
       if (rule && rule[0] !== face.photo) throw Error('Inspection refers to a different image')
       if (palaceLots.has(id) || replacesFacade(id)) {
         delete faces[key]
@@ -163,8 +179,8 @@ export async function loadWalls(state?: WallState, includePaint = false) {
     revision,
     audited: !!report,
     checked: report?.checked ?? 0,
-    masked: Object.keys(report?.masks ?? {}).length,
-    withheld: report ? Object.keys(report.hidden).length : 0,
+    masked: maskCount,
+    withheld,
   }
 }
 

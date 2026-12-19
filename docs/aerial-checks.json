@@ -23926,6 +23926,42 @@
       "outline": "4600b07f2bd3d6c01d78e7fac3b91c3fa77a6a407d8ddb23d9558c5b609d12a0",
       "model": "f80585debefa1db7f0aff8d922b050a0903cc6105c66f8196af58f31fa8ee23d",
       "note": "The pale rectangular roof sits between darker strips behind the fence. The lower right cut is indistinct."
+    },
+    {
+      "id": "0165468",
+      "segment": "1071000",
+      "width": 24,
+      "photo": "93919f0f0ffb45af3f4a6cb99f3d04ad7a864c00fe507cc9e0143b2ae6f1c9bb",
+      "outline": "0627d0b1dcffd4f09bbfd66c0c7587840810f613dc5ec3430830603852eedc0d",
+      "model": "241284c19eaff9dc529dee52f97c44c503c17e7c114a9647361fc30d577274ff",
+      "note": "Small gray rectangle off the larger pink building is near the dark aerial patch. Its edges merge into the canopy."
+    },
+    {
+      "id": "0153128",
+      "segment": "1072000",
+      "width": 24,
+      "photo": "768286a35366b3293a2a74d8c7300c029676c46b998356167d50ff220e9cac90",
+      "outline": "314145de0c021c7fcc4af441a840f58f14f437f8f1af62bc9df968efee086861",
+      "model": "3c4999788f9e4badee682eff691947ded6bbfa8e9f8f5d069c0f53bc2ad1015f",
+      "note": "Pale roof meets the gray south slab at the surveyed seam. The northeast chamfer is indistinct in the aerial."
+    },
+    {
+      "id": "0155677",
+      "segment": "1072000",
+      "width": 24,
+      "photo": "92aee58767507ea33776bbc2666fbf355e50c3ce0bc1bb1fd30e3760bef9cb6c",
+      "outline": "6dcaad406efaeb6b0b5c16d335591e62167f47cfabf7329f8856dccc9bf74628",
+      "model": "38775dde4f23e8cbfe1c60bf3c6dcd7399a019bd6e39c1e6c0d343805e68cdee",
+      "note": "Southern rectangle widens slightly relative to the lighter north roof. Foliage blurs the east edge."
+    },
+    {
+      "id": "0101899",
+      "segment": "1072000",
+      "width": 24,
+      "photo": "a87ec8c409337a2a725c1362207dbe785032d5c55a6d415d74605da0f234ec53",
+      "outline": "22e48174ed53c31d8d3082aba0752d9d0a0db6d5a3009f98540e9ab691aa73f4",
+      "model": "6bf03122d165a14deccfa7042bbc863bdee756db78dd9f9374737a6de8bf80b1",
+      "note": "The rose colored roof runs beneath the outlined step. The right tip disappears into trees in the photo."
     }
   ]
 }
