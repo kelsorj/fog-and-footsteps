@@ -900,3 +900,27 @@ I added 400 distinct overhead comparisons to the [aerial log](aerial-checks.json
 The [render comparison](roof-inset-comparison.json) covers all 2,197 game tiles. Of the 21,792 new assignments in the [roof survey](roof-insets.json), 21,697 measured closer to the aerial color, 95 stayed the same and none measured farther away. All 148,020 previous RGB assignments stayed intact. The average error over 168,435 sites with at least nine usable samples fell from 13.245 to 4.920 on a 0–255 scale. The other sites include 461 increases in error between the two versions of the map. The runs also span removals of outdated buildings and changes to individual models. The colors were estimated and measured against the same 2022 imagery. This comparison measures color fit only and does not certify current conditions, roof form or building use.
 
 The second run used the revised tile for 0173295 and the original captures for the other 2,196 tiles. Only that roof's RGB entry changed in the second pass. The measurements predate the new models on southern 21st Avenue.
+
+### Twelve houses on 21st and the Taraval storefront
+
+I compared 24 street views of the [revised models](../src/southernGables.ts) at the original camera positions. The [corner shop](http://127.0.0.1:5175/#walk--6844_4421_0022512) has a dark crest, canopy and three windows above the storefront. The view down 21st shows the return wall, including three pale panels and a shorter lower window row. The [yellow gable](http://127.0.0.1:5175/#walk--6874_4866_0060003) and the red-framed projecting bay farther south each have a driveway and a separate stair on the right.
+
+On the south block, all ten houses have new geometry. First returns in the 2023 USGS point cloud helped distinguish the recessed wings, projecting rooms and roof peaks. The model places the garage at the right end of the [pink house](http://127.0.0.1:5175/#walk--6941_5637_0036114) and the angled bay on the [green house](http://127.0.0.1:5175/#walk--6942_5650_0026234). The three timbered houses share elements with different setbacks and glazing. The new ramps under the treads support walking at close range. The ground paint and curb cuts share the positions of the three garage doors.
+
+View offsets and obstructions remain in some pairs. Finishes, masonry, door depths, glazing, stair arrangements, vegetation and lawn limits are estimates. Most side and rear walls still lack detail. These follow-ups add no new buildings to the inspection total.
+
+Mapillary references under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), interpreted as geometry with estimated colors
+
+- 0022512 · [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=825373936434807), [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=1754836245284433), [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=3326661217630221), [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=377290915436548)
+- 0060003 · [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=413218714775240), [bhousel · 2016-09-14](https://www.mapillary.com/app/?pKey=464184518144228), [bhousel · 2016-09-14](https://www.mapillary.com/app/?pKey=494996045029657), [marker_geo1 · 2024-09-11](https://www.mapillary.com/app/?pKey=963606115476012)
+- 0065657 · [bhousel · 2016-09-14](https://www.mapillary.com/app/?pKey=927968484440689)
+- 0027625 · [marker_geo1 · 2026-10-07](https://www.mapillary.com/app/?pKey=1750762609944440), [pixelpete · 2025-10-16](https://www.mapillary.com/app/?pKey=1564645694502759), [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=469529287617662), [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=211544523816386)
+- 0033365 · [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=292863055756997)
+- 0027597 · [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=4253961357970200)
+- 0036114 · [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=177238914299845)
+- 0026234 · [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=177238914299845)
+- 0032135 · [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=490026015529713)
+- 0024546 · [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=1965322436978929)
+- 0023857 · [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=214390796809601)
+- 0032981 · [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=1619709321532798), [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=743219689708060), [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=418907369199492)
+- 0023669 · [bhousel · 2016-11-11](https://www.mapillary.com/app/?pKey=170525694860905)

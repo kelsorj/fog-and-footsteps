@@ -258385,7 +258385,12 @@
       "photo": "38c5196d63704afa4de30b2d01cf5a6f2e33ce4d82f64e270ff9057eda42eb80",
       "model": "1a2704499f6779d64b7364c62965a6d30db8bd476e18779224c74e3d9b05e56c",
       "finding": "obscured",
-      "note": "Passing light rail car blocks the frontage except the roofline."
+      "note": "Passing light rail car blocks the frontage except the roofline.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "248f1950eb9c80e59a7caa3709dc8b0fc153decaac5c6f577552b916567f68e3",
+        "note": "The train hides the lower wall. Above it the dark crest now appears on the right corner. The tree and neighboring parapet differ."
+      }
     },
     {
       "id": "0010074",
@@ -258903,7 +258908,12 @@
       "photo": "f3a191cd7e4740a65e9c9721b1e8516c207577ce5054c6866004edc5f82a5b3d",
       "model": "225da1731615e31ba5f3ecd5fc8480882dd74c853e22119ff205e0f90fdccbf0",
       "finding": "partial",
-      "note": "Black and white trim across the tracks appears at the corner. Rail lines and angle hide lower detail."
+      "note": "Black and white trim across the tracks appears at the corner. Rail lines and angle hide lower detail.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "41b09a85e9ca9b3774d997352dc2abb39ce6c9bfa6554e444fa8873c7f451865",
+        "note": "The return onto 21st now has three white panels divided by dark piers, upper windows across all three and lower windows on the first two. Missing wires and vehicles."
+      }
     },
     {
       "id": "0048977",
@@ -259057,7 +259067,12 @@
       "photo": "76157b7c1d4285175370bab41df474419eea46276bd12196465eb1ba91057725",
       "model": "eadc98f133b7d7a5fba2ca6a2d5f43beee3cf380f5a4da35a757575eeb907d74",
       "finding": "mismatch",
-      "note": "Black top edge has a repeating sawtooth silhouette in the photo. In game the top is a straight white line."
+      "note": "Black top edge has a repeating sawtooth silhouette in the photo. In game the top is a straight white line.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "f3b8421e1a458bb1ca583e8e121cfa04f8028298269be94b12a235e00711d30a",
+        "note": "The dark raised crest, white band, three openings and canopy are visible. A tree hides the left edge in the game. A pole and parked vehicles hide the photo base."
+      }
     },
     {
       "id": "0048977",
@@ -259169,7 +259184,12 @@
       "photo": "d460833c2593cf82554fa65988ccbd8564579fae049ada3f54d4bbb8073d9d25",
       "model": "70f3b4a4441ca177a024b79b9eb64e77545ed558696a11d174e7fceab7011911",
       "finding": "mismatch",
-      "note": "Second view confirms the toothed dark parapet and pale sign strip. The adjoining pink corner has a flatter game bay."
+      "note": "Second view confirms the toothed dark parapet and pale sign strip. The adjoining pink corner has a flatter game bay.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "87a7e9cb57efacf98b21e4ff514c663b3a3d3310ab5cc1bf54aaf12797204f87",
+        "note": "Dark shop with three small windows on a light band and a higher end pier. A tree covers the join with the adjacent building."
+      }
     },
     {
       "id": "0048977",
@@ -260163,7 +260183,12 @@
       "photo": "77a2eb103990a21d0af4409918fc5e40e23caff5776f0e8d658962484b5d69df",
       "model": "a2ccf0249f1a964e686bb0360d8c43ace4953cdd2d4fc1135d292ebe43095311",
       "finding": "obscured",
-      "note": "Intersection view points across several buildings with no clear target."
+      "note": "Intersection view points across several buildings with no clear target.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "54c0cb7d48a66c6c578dd7c5006c54def08b6f824f074655eec9fba639112721",
+        "note": "The yellow gable is visible across the junction. The nearer corner is a different height and color and the street poles are absent."
+      }
     },
     {
       "id": "0059804",
@@ -260191,7 +260216,12 @@
       "photo": "b8bf8bed9e3d79710bf9e1bb0604e556c3f721c8c85833cfcb84d1c57be6237f",
       "model": "09ae99fe08d98e35c0917c8e8ba3b9a80653e9014f0d5f8684cd9ea0fdfd96e0",
       "finding": "partial",
-      "note": "Red timber and masonry base partly visible. Upper gable appears cut short."
+      "note": "Red timber and masonry base partly visible. Upper gable appears cut short.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "ef56a01ca984f66d9f3e23492003a00430474e2d8466a6c33f4b12d4ec92a589",
+        "note": "Red diagonal braces, a three-sided upper bay and right steps over a brick base. Roof texture and garage recess are approximate."
+      }
     },
     {
       "id": "0064290",
@@ -260933,7 +260963,12 @@
       "photo": "842653557086d0c5d856346eefe2d8a5912decb4e6f8c70334a66ec061f59f7b",
       "model": "b30f3be523e9ebd6515edf2a35c39a719c744993f2dcd4fd39703d1d43a3d0de",
       "finding": "mismatch",
-      "note": "Yellow peak and large gothic window just left of red home absent in game."
+      "note": "Yellow peak and large gothic window just left of red home absent in game.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "ca6e514260c80a69de13b75f3c79301c48b56439c9045c648d1b61bc31f8ff0b",
+        "note": "The pointed yellow room projects over the red garage, with stairs to its right. Neighboring elevations and the roof tile pattern differ."
+      }
     },
     {
       "id": "0047353",
@@ -261087,7 +261122,12 @@
       "photo": "4b929a9dc48de5eb66e39dde86bc2841a415889c9b8172f6c0ba67b5a6067994",
       "model": "2d3d32990527277fe3659787b2f652336567035625ebf6e448b4ee40ac4e993b",
       "finding": "mismatch",
-      "note": "Yellow pointed gable with tall divided window and red paneled garage rendered as ordinary tan two-story wall."
+      "note": "Yellow pointed gable with tall divided window and red paneled garage rendered as ordinary tan two-story wall.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "97ef554abba9ef6129e95ecfa669bf95bf582a860eb506ff26b9d13b1ddcd4de",
+        "note": "Pointed glazing over a red garage aligned on the yellow gable. Shadow, masonry corbels and grille spacing differ."
+      }
     },
     {
       "id": "0047353",
@@ -261227,7 +261267,12 @@
       "photo": "25a083d89736c9f38327c01942cecd6c083063e068ef91c8f031ddf3bc766a30",
       "model": "dbd3d0690ea683e6bdbe0a0d24c3ed07c3e2dcb1c36fac4129e003f3c39df415",
       "finding": "mismatch",
-      "note": "Sparse cream side wall at corner and a stepped roof edge behind. Game has a gray grid of windows."
+      "note": "Sparse cream side wall at corner and a stepped roof edge behind. Game has a gray grid of windows.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "80f573eeacaa154ae55801d376e2ffd701ec683853c75a1d48922c48ccbab364",
+        "note": "The camera faces the near corner. A tree and the adjoining homes hide much of the yellow facade."
+      }
     },
     {
       "id": "0047353",
@@ -261311,7 +261356,12 @@
       "photo": "4234e82b687efb0ad27f32dc6e615f697fc64f6dd2d3481d59b9f19ccbe7f5de",
       "model": "4414324a94df6be95696cfb5b38488a8d37a9cc2b012c239fe9992cc7768f515",
       "finding": "obscured",
-      "note": "Nearby tree and hedge cover most of pink frontage in this corner view."
+      "note": "Nearby tree and hedge cover most of pink frontage in this corner view.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "aef2d359ea7ba0b4f6b3d38cafdf7dff6fe960a4e2489ad7f6a99622664ec623",
+        "note": "The distant gable across the intersection is hard to identify. The nearby pink house and crossing still differ."
+      }
     },
     {
       "id": "0033365",
@@ -261325,7 +261375,12 @@
       "photo": "77cb092500c815225de52a85e6d27907082d12182c99c8d1afde12a8138cd7ff",
       "model": "e19fe79c32f0dcacd3dff546c5f2ebabd3cbcf0aa0e63f09ea13d474d942c3a9",
       "finding": "mismatch",
-      "note": "Pale gable and pointed entry opening with dark red angled bay missing from boxy white model."
+      "note": "Pale gable and pointed entry opening with dark red angled bay missing from boxy white model.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "c8708ddfe26c72834cd9f1e9cf2802c171d140f96f3e3752af92452730a73f75",
+        "note": "The two narrow arches, pointed window and wine-trimmed projecting room are distinct. The reference stair is more enclosed and the hedge is taller."
+      }
     },
     {
       "id": "0027597",
@@ -261339,7 +261394,12 @@
       "photo": "09eaa10f988357847c8999f8e54628fa7c94a83aeaf822b21718d6d784fdbf5b",
       "model": "e96e9cb64f6bbfde27b0cf9724ec2a7708cdd95d9acb09af6b533f4fa0b2bda5",
       "finding": "mismatch",
-      "note": "Timbered front gable, projecting tall window bank and diagonal stair replaced by flat brown windows."
+      "note": "Timbered front gable, projecting tall window bank and diagonal stair replaced by flat brown windows.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "92b88d9dc9d5a337e787ba5c49cd76162bf32232b7d9d91014a10d8c6e63c61e",
+        "note": "The projecting grid, high chimney and upper right gable now read separately. The camera angle differs. Missing decorative timberwork and lawn depth."
+      }
     },
     {
       "id": "0036114",
@@ -261353,7 +261413,12 @@
       "photo": "79cb3811784b51b61bf22c7e81bf16c340f9795b1cdc324066b62aaaa9ac55a3",
       "model": "692224a882dc7aef2da754ac0506b93bc9bdb76c781465496b92b2d2da536259",
       "finding": "mismatch",
-      "note": "Arched top window over pink garage and high red entry shown as square brown garage bay."
+      "note": "Arched top window over pink garage and high red entry shown as square brown garage bay.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "49091f7696b38c14ffcb1357a88baaecd4748b1b5d62442422928bc9226042d4",
+        "note": "Both arched windows, central porch and garage appear in the same order. The turret is more angular and the metalwork is dark."
+      }
     },
     {
       "id": "0026234",
@@ -261367,7 +261432,12 @@
       "photo": "555bde92ce983e827d0068b9c06783480c74e48f2d87e140b04ce45a81fc0a1b",
       "model": "0c1a5fb50186cf60ac7ae65e2e4bb2c1e347941b14bcdc56fda0fb0132bca8fd",
       "finding": "mismatch",
-      "note": "Low tiled ridge and paired arches along stepped pink front missing from flat brown window wall."
+      "note": "Low tiled ridge and paired arches along stepped pink front missing from flat brown window wall.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "a5f8fab6463bf11c1a3e3767211bf9267d39f75dae526e2f5ba768826b72842f",
+        "note": "The garage belongs to the pink house on the left. The green bay, clipped trees and right steps now belong to the adjacent house. The pole is missing."
+      }
     },
     {
       "id": "0032135",
@@ -261381,7 +261451,12 @@
       "photo": "63b307191572d5cba8674a4633db77f03acdf90145bc14e3091b758792167326",
       "model": "f777320d749129de01219cea0a2cecdc7947b8cd8ae297929f8905fdffe23014",
       "finding": "mismatch",
-      "note": "Sage gable with projecting bay, porch arch and sculpted shrubs replaced by ochre wall on sidewalk."
+      "note": "Sage gable with projecting bay, porch arch and sculpted shrubs replaced by ochre wall on sidewalk.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "f82d5db94bd170172c15306f14d237b14c5fdaaacbe00dad3243e99821ad0c5a",
+        "note": "The camera centers the green house in the photo. Its neighbor has the tall glazed bay and chimney at right. Stone and hedge detail on the gray house remain approximate."
+      }
     },
     {
       "id": "0024546",
@@ -261395,7 +261470,12 @@
       "photo": "790196568fe7e860ba00bba55070ee48e2f9d5e23e5578c6939bb61310aa98ec",
       "model": "66eef818632edbee9e364c88c20f10b8317a4ecad0b466f699baeb864b2af30e",
       "finding": "mismatch",
-      "note": "Tall leaded window bay, textured chimney and raised porch missing from mustard two-window box."
+      "note": "Tall leaded window bay, textured chimney and raised porch missing from mustard two-window box.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "67f41438a145f90f5604f6fd3b6786c9914995aeafb3c7a05d706f23b2e3d623",
+        "note": "Photo centers the gray house, with the buff gable to its right. The gray bay now sits to the left of the chimney. The step walls differ."
+      }
     },
     {
       "id": "0023857",
@@ -261409,7 +261489,12 @@
       "photo": "9283a7e7a14433e49d9e7cdc9ac4e1908cfc2af420a52c48d631d889ed969223",
       "model": "558981148404a7f17bbf23146a4168b71ad941363333d3b66a8bcd0b682b13ed",
       "finding": "mismatch",
-      "note": "Paired arch lights beside red stairs and narrow ornamental front missing from brown game units."
+      "note": "Paired arch lights beside red stairs and narrow ornamental front missing from brown game units.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "d1279ceae0075413f0c36b767877061861674f3be031f5a708162f8b4abf4dda",
+        "note": "The buff house is left of the gray-framed pointed bay. The game shows more of the next pink house. Shrub shapes and right gable detail differ."
+      }
     },
     {
       "id": "0032981",
@@ -261423,7 +261508,12 @@
       "photo": "471f6020ce5321451b670f3a4d351a3179310f4186bb970418df5449089f89c3",
       "model": "f3f24d67c7c252c4d3e04722832ad482ab402fe00b53d4b0c0fd2b3f3f56d3b4",
       "finding": "obscured",
-      "note": "Van and large hedge conceal the lower wall. Photo cuts off the upper gable."
+      "note": "Van and large hedge conceal the lower wall. Photo cuts off the upper gable.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "bad63a87bc6987b6b49ae9e7fb7ce5de0bf392ade6117c2f2b953148460032ec",
+        "note": "Camera offset. The photo shows the edge of the pink house on the right, across from the timbered gable. Two small plants now stand below its broad window."
+      }
     },
     {
       "id": "0023669",
@@ -261437,7 +261527,12 @@
       "photo": "cc22196a8878432db0643224b73f018b4ebd0adf19cddbd9fba6b1fb11d1d16a",
       "model": "bb71c9ca58eb1b5c6aa2ee25fa045eea2b3472137cc181668d2ae4cd69e4c463",
       "finding": "mismatch",
-      "note": "Ochre timber grids and tall ornamental projection below gable replaced by flat brown windows."
+      "note": "Ochre timber grids and tall ornamental projection below gable replaced by flat brown windows.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "4d84c0ff756adfb047593b52bfc1ec05c132c59277fd3d394f854c97ebaef423",
+        "note": "Ochre frame, projecting left room, chimney and smaller gable appear. Right window grouping, decorative panels and tall hedge differ."
+      }
     },
     {
       "id": "0026046",
@@ -261563,7 +261658,12 @@
       "photo": "66ce72fb06cf55ccf8bf6a28fbb344a7b6d0a92d17cfc046ca549dc64515f8d3",
       "model": "2546ea566093ec23a76b625189cbe9181bb51a7e2e0d39700fc16212fa4ffdda",
       "finding": "mismatch",
-      "note": "Pink upper wall with a single arched window, bars and tile edge has square openings on two floors."
+      "note": "Pink upper wall with a single arched window, bars and tile edge has square openings on two floors.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "cea9f78b81db7892bd91d09c5223ca45bf21a4938918278563bf5224294dbe01",
+        "note": "The gable across the junction appears very small. The nearest house on the right still differs in the garage and upper arch."
+      }
     },
     {
       "id": "0032981",
@@ -261577,7 +261677,12 @@
       "photo": "94c90952268ebf552d4c1386f05c02eaad71fbcfb19e4e8ed0ad291ed56b1e13",
       "model": "b208a9d768c5c28bbd9b7013e6a8975ca20211eef48d3bcd2f3cd57ae920965d",
       "finding": "obscured",
-      "note": "Narrow side angle across the block obscures the outlines of the target."
+      "note": "Narrow side angle across the block obscures the outlines of the target.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "efa21a7478197b34284a660fab086872cd5b47e3df350b9bac8dd65afd7bf72d",
+        "note": "Lengthwise view includes the buff gable and the gray-framed house. Little of the pink frontage is visible. Parking, poles and lawns still differ."
+      }
     },
     {
       "id": "0025718",
@@ -261619,7 +261724,12 @@
       "photo": "42ead5cc42366db09ba5dbddb4e7c8e3e77c01fca28f8f3e80630e03bcdb98d3",
       "model": "df04fee39f28f114ccb2329366b0d63a5227e8eaea3c147efc65e8fdab1653cb",
       "finding": "mismatch",
-      "note": "Clearer frontal view reveals a cream house with pointed arch over a small window where the model has red door and flat square windows."
+      "note": "Clearer frontal view reveals a cream house with pointed arch over a small window where the model has red door and flat square windows.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "4baf7ce9cbe3aab7839c2da3fc91a9f84b17139aa0dc8c3148c6d1d9c71a7764",
+        "note": "Pointed window and lower small opening match the order. The porch tower is more square and the side stair is exposed."
+      }
     },
     {
       "id": "0032981",
@@ -261633,7 +261743,12 @@
       "photo": "253d06fcdc23be97a0e03cb61c3a993f16acade5cc6d86f66b2ecee588d0675c",
       "model": "60546ae250aaa0b4bad3e9adca0ecde68560dd6e29e887c41f79f69ef06dc7e8",
       "finding": "obscured",
-      "note": "Perspective down the row leaves target uncertain."
+      "note": "Perspective down the row leaves target uncertain.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "1b6718d908b8e4326da3fa0334e32b56cb4a60711c0bc6acec9797c642075ab7",
+        "note": "Oblique view looking past the gray chimney and buff gable. The pink roof is distant. The truck in the road is missing."
+      }
     },
     {
       "id": "0025718",
@@ -261675,7 +261790,12 @@
       "photo": "93773dfc9b32ca046ef4cbc63e47508bfa1931e5330cfd5c95ec702a9589bc53",
       "model": "83e78ab76e9afe8d352fdce731292ddb974f5d2140864ce30a3c1aaca358a82e",
       "finding": "mismatch",
-      "note": "Alternate angle shows the side of a cream pointed gable with a small projecting sill. The brown game corner lacks the setback."
+      "note": "Alternate angle shows the side of a cream pointed gable with a small projecting sill. The brown game corner lacks the setback.",
+      "recheck": {
+        "revision": "southern-gables",
+        "model": "b87d7c4b4b8d6c3419f9ee809200beb538a6999c2c28764d1e72841e1d1a16cd",
+        "note": "The cream gable, pointed glazing, chimney and tower are separate. The flank wall is still plain and the lawn falls short."
+      }
     },
     {
       "id": "0025718",

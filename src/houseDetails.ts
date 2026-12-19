@@ -208,21 +208,21 @@ export function roundel(w: Wall, u: number, y: number, radius: number, sides: nu
   }
 }
 
-export function palm(w: Wall, u: number, d: number, h: number) {
+export function palm(w: Wall, u: number, d: number, h: number, scale = 1) {
   const [x, , z] = w.pt(u, 0, d),
     y = w.b.at(x, z)
-  w.b.post(0x70533b, x, y - 0.22, z, h, 0.43)
+  w.b.post(0x70533b, x, y - 0.22, z, h, 0.43 * scale)
   for (let i = 0; i < 39; i++) {
     const a = i * 2.4,
-      r = 1.8 + Math.cos(i) * 0.54
+      r = (1.8 + Math.cos(i) * 0.54) * scale
     const point = (s: number, offset: number): V => [
       x + Math.cos(a) * r * s - Math.sin(a) * offset,
-      y + h + 1.1 * Math.sin(s * 2.36) - s * s * ((i % 8) - 2) * 0.45,
+      y + h + scale * (1.1 * Math.sin(s * 2.36) - s * s * ((i % 8) - 2) * 0.45),
       z + Math.sin(a) * r * s + Math.cos(a) * offset,
     ]
     for (let k = 0; k < 5; k++) {
       const t = k / 5
-      const size = (s: number) => 0.23 * Math.sin(s * Math.PI) + 0.033
+      const size = (s: number) => scale * (0.23 * Math.sin(s * Math.PI) + 0.033)
       w.b.quad(
         'flat',
         i % 2 ? 0x606b2f : 0x4c672d,

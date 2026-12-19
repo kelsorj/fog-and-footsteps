@@ -9,6 +9,7 @@ import { fultonBuilding, fultonGround, fultonOpening } from './fulton'
 import { bridgeTheatre } from './bridgeTheatre'
 import { hasBowSteps, sunsetBows } from './sunsetBows'
 import { irvingCorner } from './irvingCorner'
+import { gableDrives, gableYards, hasSouthernGable, southernGables } from './southernGables'
 import { clementBuilding } from './clement'
 import { avenueHome } from './avenueHomes'
 import { gearyBuilding } from './geary'
@@ -300,7 +301,9 @@ function groundTexture(
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
   if (x === -8750 && z === 2500) lawtonCourt(g)
-  const garageDrives = x === -6250 && z === 3000 ? noriegaDrives
+  if (x === -7000 && z === 5500) gableYards(g, block.b)
+  const garageDrives = x === -7000 && (z === 4750 || z === 5500) ? gableDrives
+    : x === -6250 && z === 3000 ? noriegaDrives
     : z === 750 && x >= -8250 && x <= -7750 ? cabrilloDrives
     : x === -250 && z === 6000 ? rankinDrives
     : x === -5750 && z === 3000 ? moragaDrives
@@ -558,6 +561,7 @@ function architecture(
         balboaBuilding(batch, item, near, entry.owned) ??
         bridgeTheatre(batch, item, near, entry.owned) ??
         sunsetBows(batch, item, near, near && hasBowSteps(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        southernGables(batch, item, near, entry.owned, near && hasSouthernGable(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         irvingCorner(batch, item, near, entry.owned, near && (id === '0013893' || id === '0073504' || id === '0129692' || id === '0128250') ? { walker: world, colliders: entry.colliders } : undefined) ??
         clementBuilding(batch, item, near, entry.owned) ??
         avenueHome(batch, item, near, near && (id === '0139216' || id === '0020277') ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1338,6 +1342,8 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -7000 && (z === 4750 || z === 5500))
+          gableDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (z === 750 && x >= -8250 && x <= -7750)
           cabrilloDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -3000 && z === 1250) cut([-2879.85, 1266.79], [-2863.21, 1266.79], 1.3)
