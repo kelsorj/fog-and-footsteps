@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
+import { gunzipSync } from 'node:zlib'
 import { test } from 'node:test'
 import { createServer } from 'vite'
 
@@ -73,4 +74,15 @@ test('Moraga at 9th has three stepped terraces, open drives and a solid west end
       if (Math.hypot(u - a, v - c) < 1.2) assert.equal(curb.profile[3 * i + 1], 0)
     }
   }
+})
+
+test('All 367 Moraga buildings have usable street or aerial evidence', () => {
+  const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
+  const sites = segments.filter((s) => s[1] === 'MORAGA ST')
+  const views = ['aerial-checks', 'visual-audit'].flatMap((file) => JSON.parse(readFileSync('docs/' + file + '.json')).entries)
+  const observed = new Set(views.filter((e) => e.photo && e.model && e.note.trim() && e.finding !== 'obscured')
+    .map((e) => e.segment + '/' + e.id))
+  assert.equal(sites.length, 46)
+  assert.equal(sites.flatMap((s) => s[10]).length, 367)
+  for (const s of sites) for (const [id] of s[10]) assert.ok(observed.has(s[0] + '/' + id), id)
 })
