@@ -143763,7 +143763,12 @@
       "photo": "51399060fc119afa3da42c0cf9a70a0794b04ece1dfff461ea1871b40020267f",
       "model": "f0cf3b8b4f3ef6c8b3a43c472c95d064e9398091b4e0738d1963ae8e2e7c92a1",
       "finding": "mismatch",
-      "note": "The long shop and red sign sit under a tan band on a low building next to the larger corner. The model turns this into an upper level of windows."
+      "note": "The long shop and red sign sit under a tan band on a low building next to the larger corner. The model turns this into an upper level of windows.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "c5fc687e8700bc1d80dbdb0f37a31b7c0c09232bff09797177420eb1f31c358d",
+        "note": "The high windows above the shops are gone. Red, dark and green awnings step with the sidewalk. The adjacent gabled corner is still an apartment block."
+      }
     },
     {
       "id": "0020102",
@@ -143791,7 +143796,12 @@
       "photo": "13935be3fe58f8998222979f77486a1ebcc14c7aa269410d8321ac89cd8c3acd",
       "model": "656a7003db49144c9b09ec152109ce0468fd4dac66d39609ff86e61ce13f9c7c",
       "finding": "mismatch",
-      "note": "The multicolored awnings and open ground-level shop bays extend across a single low row. The brown game buildings have two rows of square panes."
+      "note": "The multicolored awnings and open ground-level shop bays extend across a single low row. The brown game buildings have two rows of square panes.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "74e34a78f9f9e16a10956ce770177f644aa14d157a5a6f40c663792df32da195",
+        "note": "The three storefront divisions and red stepped frontage read as a single retail floor. Lettering and parapet steps are simplified."
+      }
     },
     {
       "id": "0010965",
@@ -143805,7 +143815,12 @@
       "photo": "a5f9414277ec3cabacb130c95407a0e7052d010f7d465d8ab57182243733b044",
       "model": "f84dca8793aef69f68d1e9c6bfee237bf2a1be8e2748cced75e9d2f8089b3842",
       "finding": "mismatch",
-      "note": "A bright blue fascia above glazed doors and a red banner by the pole are absent on the brown apartment frontage."
+      "note": "A bright blue fascia above glazed doors and a red banner by the pole are absent on the brown apartment frontage.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "f8ae9ab88ab537d089ca3321a65199b7113e3b85ba57c8642569da0463d53cc4",
+        "note": "Blue upper band with red canopy and dark end canopy replaces the upper residential row. No projecting sign or merchandise."
+      }
     },
     {
       "id": "0020777",
@@ -143819,7 +143834,12 @@
       "photo": "883651a5c8820b469bb077a22b5d8d1c70a0df7f925b1a487983a4ac12d8bf71",
       "model": "9d048ee1aa29c6bfff2ec86a614120c0a792cce6c32bbeb7b3e6c57e7439b6d9",
       "finding": "mismatch",
-      "note": "The corner has a low front with a fenced outside area beneath a large tree. The game shows two levels of plain green windows."
+      "note": "The corner has a low front with a fenced outside area beneath a large tree. The game shows two levels of plain green windows.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "45699d03797edc98090ac37223086d22357f510c9ae6cdab36e92cb296b22d4a",
+        "note": "Single level end bays now have commercial glazing. The fenced corner seating and exact street trees are missing."
+      }
     },
     {
       "id": "0025518",
@@ -143861,7 +143881,12 @@
       "photo": "dc42fec23619b5c4cefcebbb669facd18c43d030f5b535a92ff2ce68b2eccd14",
       "model": "da7c2d275932fb9c1f6528843521c3741fc842119c9a51950f754706ca90c7d9",
       "finding": "mismatch",
-      "note": "A green awning extends above display racks beside the black hardware sign. The game has a narrow black door and two full levels of windows."
+      "note": "A green awning extends above display racks beside the black hardware sign. The game has a narrow black door and two full levels of windows.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "eb0dcfe9c2ab84dbb47497fc127715490e0d395afc44cb86584d5c9c8e5de971",
+        "note": "Green awning beside the black hardware canopy now has a long strip of glazing below it. Merchandise is simplified."
+      }
     },
     {
       "id": "0019303",
@@ -143875,7 +143900,12 @@
       "photo": "74c6811300033bd6f5751f7b135eb923288091a51598c0a342e1ef433e6c6b46",
       "model": "bd98e44edccf0ae246be6450cf49547ee48147f4b54e20941f55c49d8fe87a44",
       "finding": "mismatch",
-      "note": "The dark hardware awning and tall pale fascia sit above a broad open display bay with goods outside. The game puts an apartment entrance here."
+      "note": "The dark hardware awning and tall pale fascia sit above a broad open display bay with goods outside. The game puts an apartment entrance here.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "e672b7d7e31d81efb4ec02df5fe969c9ee15f971bd703e99481a819eb694cbdb",
+        "note": "Red sidewalk racks, black overhang and projecting red panel line up with the shop. No lettering, sidewalk boards or recessed loading opening."
+      }
     },
     {
       "id": "0032392",
@@ -143903,7 +143933,12 @@
       "photo": "788818d10ecd3551655c7d1ed29e73ac8727de6d9f9c360a10667033990e7561",
       "model": "54897040b1264552344ae701fd76ed3147a84b6cbb9bc83be0448bb61d025445",
       "finding": "mismatch",
-      "note": "A wide cream facade has arched upper panels, deep recesses and doors under almost the full frontage. The model has straight squared bays without the arches."
+      "note": "A wide cream facade has arched upper panels, deep recesses and doors under almost the full frontage. The model has straight squared bays without the arches.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "8cdc8396d4f8cab9f324561399fe3b411c2ff14f059e7a89dd6593da671cf0b0",
+        "note": "Arched upper windows, darker recessed returns and glazed base follow both projecting bays. The crest is high and partly outside the frame."
+      }
     },
     {
       "id": "0018815",
@@ -143917,7 +143952,12 @@
       "photo": "c3d0a046ed145efa8063b0b01d4c67c8c5bc2fa0b8e64d907d975dfe51b5dc80",
       "model": "7c8341ba6bf7411b6348007470916a1230538ec39ed423e2a4d72d829a29ea3d",
       "finding": "mismatch",
-      "note": "The green tile awning between the stepped projecting bays and shop windows is missing. The game has straight vertical teal trim."
+      "note": "The green tile awning between the stepped projecting bays and shop windows is missing. The game has straight vertical teal trim.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "784fdd48e94b9d6032abd08563d3be5395b5353fa5671ba5e8319531ebe518c2",
+        "note": "Pale upper wall and green band now turn around the bays. The taller adjoining corner is still too short."
+      }
     },
     {
       "id": "0010367",
@@ -143931,7 +143971,12 @@
       "photo": "3f68ca631c3702baf388a2832afae477988fe3b29fb0c2bdc3a1d6662f2d0ea1",
       "model": "b4bbfbc9328f24711a7453405edda81067ebf764500cfe9fbb721ae45dd960bf",
       "finding": "mismatch",
-      "note": "The compact row with several adjacent colored signs and a broad corner window becomes houses with narrow doors at the sidewalk."
+      "note": "The compact row with several adjacent colored signs and a broad corner window becomes houses with narrow doors at the sidewalk.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "f5cd60ba1b1cb3e6f0849bea75698ce64a443b487324a58fd67931639932a209",
+        "note": "Blue and red awnings and low storefronts replace the upper window row. Part of the corner wall remains brown."
+      }
     },
     {
       "id": "0006444",
@@ -143945,7 +143990,12 @@
       "photo": "eb0b8a3f1072d50e9b01002b176eee07d0c1f94c6e8c1f5b3e1fb0da9bb56540",
       "model": "375dc50e2d8a47dcf3b644ee95b94f942f4782470097947b77bed98c04f9d2a0",
       "finding": "mismatch",
-      "note": "A long blue sign runs across a low storefront behind a single small tree. The two-story game frontage has several separate doors and small windows."
+      "note": "A long blue sign runs across a low storefront behind a single small tree. The two-story game frontage has several separate doors and small windows.",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "f8e58ad5aaf0166b6e0f6abde6e6538ed0572c789b9b8ddd40385ceb055ac3d1",
+        "note": "Blue awning now runs across the long tallest section with large windows below it. The door count is approximate."
+      }
     },
     {
       "id": "0110055",
@@ -145681,7 +145731,12 @@
       "photo": "81a201520047cc514831fdcab8bad149371a4fbdd515c334d11fb278517d721e",
       "model": "4761c47f8f25a2db6daf0158aea91df433311b29a997085216ace5d88a436018",
       "finding": "partial",
-      "note": "Pink projection and adjacent blue storefront recognizable through heavy canopy"
+      "note": "Pink projection and adjacent blue storefront recognizable through heavy canopy",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "01b31d81164d14858d49ca12d81e4032d6c65714cd82cd74e9b6046d845a80f3",
+        "note": "The pink and blue wall images remain on the building with a new canopy visible to their left. Tree still obscures part of the frontage."
+      }
     },
     {
       "id": "0043226",
@@ -145695,7 +145750,12 @@
       "photo": "fc450938236c84e8f3fd45bfdc8ce0764bf157a0272c0862b1f59ea1511e8ba5",
       "model": "4866235b447476724d0ff0c2f830d83a43694440ed7912f95e55a6e3349f45b6",
       "finding": "mismatch",
-      "note": "Cream upper bays above yellow storefront replaced with uniform dark rows"
+      "note": "Cream upper bays above yellow storefront replaced with uniform dark rows",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "80bd9d06a8d71114f30a59eaf9209bb91c9d02da89cfcef3d661f8a62d7b88cc",
+        "note": "Glazing and an awning at street level are visible under the trees. The yellow color, upper bays and vertical trim still differ."
+      }
     },
     {
       "id": "0044384",
@@ -145709,7 +145769,12 @@
       "photo": "783577d0c9eee27fcabe3be841d53fd582e0ee6885218f73038e25de548c874e",
       "model": "f89d49b7e4eb324acefe2309c7a3291f30c991275b63411674e9fa8be617781b",
       "finding": "mismatch",
-      "note": "Multicolor continuous storefront strip represented as separate domestic entries"
+      "note": "Multicolor continuous storefront strip represented as separate domestic entries",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "d3c1744dfbc56388becf33811ead9ebb8d6c91041bbc662776667d2acc57580d",
+        "note": "Green, dark and red awnings are visible on adjoining single floor shops beyond the trees. East end bay still has small domestic windows."
+      }
     },
     {
       "id": "0064596",
@@ -145723,7 +145788,12 @@
       "photo": "4a20398155cbffdb11334949a01e796cd4e2d4550e8da5a60b0e5028c6596c83",
       "model": "5fd3dd6c5cac930c5dc04e606448359903c6fcf20034599bd699558f7d8bd7f3",
       "finding": "mismatch",
-      "note": "Red and white sign bands and broad windows absent from low block"
+      "note": "Red and white sign bands and broad windows absent from low block",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "e0ca836ac4b755d603472e43e55bfb9c92406de59f2cbfa3ca6c72e96be1671c",
+        "note": "The commercial row ends in a red and pale pair but the yard gate and sign widths are still wrong."
+      }
     },
     {
       "id": "0023697",
@@ -145751,7 +145821,12 @@
       "photo": "67bbd4a440e140786ce3e3701b7ac59a58a2a9f99035b4f8f56353af725252ed",
       "model": "dc8ddc1aed4001c9ca5b82c8eb8a78bdfd3d991122cf9c12ed7ddfe3159503bc",
       "finding": "mismatch",
-      "note": "Pink corner apartments with pitched roof and street level facade replaced by vertical dark panels"
+      "note": "Pink corner apartments with pitched roof and street level facade replaced by vertical dark panels",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "11dd8b3423780441fe1c005fdd6c838631ed78d6161d37f7d3c596e5aa875639",
+        "note": "Single-story shop beside the gap now has full glazing and an awning. The pink apartment belongs to the neighboring corner, which is still incorrect."
+      }
     },
     {
       "id": "0147408",
@@ -145821,7 +145896,12 @@
       "photo": "582575afe4d9d059f673229421a261c9a2992d95112d5282843c25c18a3eb4ee",
       "model": "f5df347dc5011b83d07564f9749d7970ebdd8dee804935a9332c809377827970",
       "finding": "partial",
-      "note": "Three floors with bands of small upper windows partly recognizable at end of block"
+      "note": "Three floors with bands of small upper windows partly recognizable at end of block",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "b9257e573d4d04e88f10faf55ef97d7e996a7a0bde64c2d703b38fe6d284a381",
+        "note": "Low shop immediately left of the taller block has a canopy. Camera centers on the neighboring apartments and the garage fronts remain unresolved."
+      }
     },
     {
       "id": "0071829",
@@ -146031,7 +146111,12 @@
       "photo": "f85a76a967ba39544e5d0aa231af6cbff5fe0e31c722442fc2b71e6b3cbd738d",
       "model": "b595724bec6046258cbcc2a5bf890c0ee3d67e01754cf26e293cfdd8dfed85ba",
       "finding": "mismatch",
-      "note": "Tiled cap and pale bay above parking missing beside low shop"
+      "note": "Tiled cap and pale bay above parking missing beside low shop",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "a9b3734f0a0c7f0e867902459afd6aaa989e736f5e54f7880f8e92404d0eb2a3",
+        "note": "Wide street-level glass remains below the upper windows with a dark red canopy. Garage neighbor and west parapet are not resolved."
+      }
     },
     {
       "id": "0087113",
@@ -146157,7 +146242,12 @@
       "photo": "9d052d2b5ae62d68652d8e4ee6990bcc04dc9dd5e134baf900f2f79a48232053",
       "model": "97f2bfce732f337c3b1960dbf9e1406d61a0cafd9e7066bddd2cce4012d11ec6",
       "finding": "mismatch",
-      "note": "Low connected red and green shop fascias sit below pitched end wall, extra top windows in model"
+      "note": "Low connected red and green shop fascias sit below pitched end wall, extra top windows in model",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "8944e2e54e85c3a6ac5b50183686de352992051a610f2a5a28869c8f6f3a6c87",
+        "note": "Cream parapet and the three colored awnings are now visible at this angle. The large roof behind the corner is different."
+      }
     },
     {
       "id": "0020102",
@@ -146199,7 +146289,12 @@
       "photo": "e93b58d8b6985ffa834aa8553ccd9bd74ecb007132627d569185e6df22fdc882",
       "model": "498f37619b9d99056c514edfd726a6c5d4289979b08888ab6f1fb472208ebe82",
       "finding": "mismatch",
-      "note": "Long blue strip across shop doors becomes stacked domestic windows"
+      "note": "Long blue strip across shop doors becomes stacked domestic windows",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "ac9e02587798b01ff15be4ddc82bbc252ffa268944b2a235cd81c4a67dbc3b50",
+        "note": "Low blue and red band and glass line now replace repeated house glazing. Store displays remain absent."
+      }
     },
     {
       "id": "0020777",
@@ -146213,7 +146308,12 @@
       "photo": "de655aa6891d8d087b870187493039e524f7855169ae6ff5e652ae4bc8b937c3",
       "model": "2305583dbb9b082f5d7be9c9adf73db0d651bef04c8dfc8c908d8347de0fff77",
       "finding": "mismatch",
-      "note": "Red and white sign over single level end shop beside tree missing"
+      "note": "Red and white sign over single level end shop beside tree missing",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "58fa67dff8309bc604919be2ad0083e1c552ad89e83203f14b9cf21dc35dc00d",
+        "note": "No upper windows above the shop row. Fence by the tree is missing and facade height at the end still differs."
+      }
     },
     {
       "id": "0025518",
@@ -146227,7 +146327,12 @@
       "photo": "9dc43c83b52c1d0e9f8449a14fd3a5b4d3b07c0acc33777c440b31cafe44ceea",
       "model": "f0adc631a67ee3fe54012c02dbf89192dbcf48d84d13497e58f425697103a91c",
       "finding": "mismatch",
-      "note": "Raised yellow canopy and open sidewalk windows replaced with house doors"
+      "note": "Raised yellow canopy and open sidewalk windows replaced with house doors",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "fd2ef66c9c4714acd82c21c4db6b403b386bd41b4c325d50f6c2b53deb1bd76b",
+        "note": "Broad yellow canopy now covers tall storefront glass. Ground floor is more regular than the open stalls in the reference."
+      }
     },
     {
       "id": "0025697",
@@ -146241,7 +146346,12 @@
       "photo": "29bbd344a5e7fa1eb483480c8bc7b274ec2e65884aafe4e51b67fe7e5188bc7f",
       "model": "65ba877e96dbb6b421f177192b71a6b6029553b88934c43e206e546aca307b64",
       "finding": "mismatch",
-      "note": "Two green storefront awnings and stepped white fascia missing"
+      "note": "Two green storefront awnings and stepped white fascia missing",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "50cddd4b721f9797537e1fdf05686f717dc13ca0007be0815b3b366d9135915e",
+        "note": "Adjacent pale and green canopies are visible with low frontage. Raised rooftop boxes differ."
+      }
     },
     {
       "id": "0038786",
@@ -146283,7 +146393,12 @@
       "photo": "00e2818eafc345b4b0d7cb5ffbbe7931ddd6e954206eebb26227638553fdfa03",
       "model": "d030b7c06a9361d7f78b3712e0fb045f4f937ab7cc40b974544440894de77c07",
       "finding": "mismatch",
-      "note": "Twin raised arches and curved projecting bays over shops replaced with squared bays"
+      "note": "Twin raised arches and curved projecting bays over shops replaced with squared bays",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "64fc148d2c8edf1b1342b7bc46743be0fc2786112f64482ddae9e02bedca2eb9",
+        "note": "Tall arches and angled glazing are present. A tan inset replaces the open arch over the roofline."
+      }
     },
     {
       "id": "0020782",
@@ -146297,7 +146412,12 @@
       "photo": "90e0c31589cfb0c103066e60710b6adf22c20281ac3c372886a6a68ba5c32976",
       "model": "4bb669c7a43cc3a538c4c434cb06cb02c66ed49238039bccd5c6f05ba46a8066",
       "finding": "mismatch",
-      "note": "Continuous glazing below pale arched bays replaced with small doors"
+      "note": "Continuous glazing below pale arched bays replaced with small doors",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "6839d42c6ff3307e9d1c0b17419f57852f643a242ce87c9db8fbf0c3e70af81b",
+        "note": "Two cream projected sections have arches and tall ground glazing. Red entry and the open top of the arch still differ."
+      }
     },
     {
       "id": "0018815",
@@ -146311,7 +146431,12 @@
       "photo": "bdd7ba6c348ac681981cd2a468fcdaad013e3f493a1c726f92b03a56faee4b6d",
       "model": "e7884feb6bb03f525c56d57cc78bf827228a25bfe3e9a6ec097086f951f5c762",
       "finding": "mismatch",
-      "note": "Cream corner tower above green fascia compressed to blue strip"
+      "note": "Cream corner tower above green fascia compressed to blue strip",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "02342d7ab78f6874f5ca41a9d49f150f311de9056dfcd25ad2da3f48991c77df",
+        "note": "Green canopy and upper decorative panel now appear. The small section at left is still brown instead of continuing into the cream tower."
+      }
     },
     {
       "id": "0010367",
@@ -146325,7 +146450,12 @@
       "photo": "50e62a3ee714d02771b9fe2224d20729faf6f2dd9f3ed5401b56a94418faa588",
       "model": "77003e7c3eae3a7f7e7d9ce185c2464bcbd2d4c58c2d9d5f30e5bbb9fe961acf",
       "finding": "mismatch",
-      "note": "Orange and blue sign bands above wide shop windows missing at curb"
+      "note": "Orange and blue sign bands above wide shop windows missing at curb",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "b944decc96fe8504fb0b610dec9f6afc89720b60b4510077c1c1a8f9026e7d96",
+        "note": "The row steps between small blue and red awnings but lacks the near corner glazing."
+      }
     },
     {
       "id": "0006444",
@@ -146619,7 +146749,12 @@
       "photo": "d7166e13487500d1f624e9968a7b0f5f5b4b2aeb5b53ae5884dbe671c8af5d1d",
       "model": "0845dc6a7682740e023b15751d6328dd5bd29980d86f3a4c81b0d5bf4014101b",
       "finding": "mismatch",
-      "note": "Continuous row of colored shop signs replaced with short residential units"
+      "note": "Continuous row of colored shop signs replaced with short residential units",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "7d84aaa95f9173c499bcc72b57a8dc517bb915de46795fb3472b81d4bc433da1",
+        "note": "Long row now has several shop openings behind trees. Canopy colors are closer, signs absent."
+      }
     },
     {
       "id": "0064596",
@@ -146633,7 +146768,12 @@
       "photo": "c6294a55a2bba2e795426227290bde9e74551b7cea78a2b6e7233985bb1a0cf5",
       "model": "31a3563470ab69ba0c2df5ba822cbb4f6495cc7351f0d33ac8d244d475a8086b",
       "finding": "mismatch",
-      "note": "End red fascia and white business front absent beside fence"
+      "note": "End red fascia and white business front absent beside fence",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "1b296e3d84a924d1c7a6d4129da7fc5bf43898ab6c2535b5ad522251ea49e6f0",
+        "note": "Pale and red awnings end the row, with generic street doors still visible near the yard."
+      }
     },
     {
       "id": "0023697",
@@ -146703,7 +146843,12 @@
       "photo": "f9ab57e672b919a29833cf73f88b47159d953f21bec79d55c7b7488e5757778c",
       "model": "7a34de8820f848b85c35be896c4e5bb59bd677f9bef48026544e577174c29082",
       "finding": "mismatch",
-      "note": "Shallow cream band with round attic vents and red canopy has apartment windows above glazing in game"
+      "note": "Shallow cream band with round attic vents and red canopy has apartment windows above glazing in game",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "3c5794b2f021f4760069424ea5432315f40644f2e0c82055756d575cdfb1891c",
+        "note": "Red, black and green canopies follow the older photo with a pale upper band. Sign panels and vents remain simplified."
+      }
     },
     {
       "id": "0020102",
@@ -146731,7 +146876,12 @@
       "photo": "3770a08225f69f2d53250b9253e9cf1f684b2bbe6a928d4e553ba2b558d11a5d",
       "model": "f43a6b06346d398f93ee7edf7fd836f7901e9b69960daefd032731f70bff45df",
       "finding": "mismatch",
-      "note": "Broad red parapet above striped shop awnings absent on the low row"
+      "note": "Broad red parapet above striped shop awnings absent on the low row",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "74b2d672dbd93cf5f9a040cd38b397d50059b6b9a3511571392660a46e4807b2",
+        "note": "Three colored storefronts now follow the row. The red parapet is still straight across the top."
+      }
     },
     {
       "id": "0010965",
@@ -146759,7 +146909,12 @@
       "photo": "c001c485d8a1345b29d5641f8220122764cd0141008696adb5eb4dbb1df45fa5",
       "model": "aec8c40f8d2eca1aacf1d4ae05e679767a1f3e4f79bb7e90eefaa0401606f4d6",
       "finding": "mismatch",
-      "note": "Low end shops have a white fenced terrace instead of the two level building"
+      "note": "Low end shops have a white fenced terrace instead of the two level building",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "322dd3c64d112c9c36264670d400c7dce4858da431126e48755f7a9ac886815b",
+        "note": "Low end shop has a tree and commercial glazing. The fence is missing."
+      }
     },
     {
       "id": "0025518",
@@ -146801,7 +146956,12 @@
       "photo": "ff1c214e0ec067dcc823ddcd17e30172a7e7a9039a1556d2efeaba54f126230c",
       "model": "a59a5cd5bf936e099bfa9a97d8179f70194862a48d17ea2f98b4d0913cf4b156",
       "finding": "mismatch",
-      "note": "Large green fabric canopy and tall projecting hardware sign missing"
+      "note": "Large green fabric canopy and tall projecting hardware sign missing",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "83bca8ac79b10fc28e8e9544d1b7b62ebb31e75ac609d7fde27ac18399603d76",
+        "note": "Green canopy next to the red projecting panel and black overhang is recognizable. There are no goods outside the green shop."
+      }
     },
     {
       "id": "0019303",
@@ -146829,7 +146989,12 @@
       "photo": "01ed322a839ca9b7b6e1891efc93f0c90b6f5d1e4c74a7acbfa8593366c81faa",
       "model": "969ecd021e01da7c62500c3ad3abe7436de56b68d445dccc18dd9ea2120758dd",
       "finding": "mismatch",
-      "note": "Cream round arches over paneled storefronts missing at end beside hardware store"
+      "note": "Cream round arches over paneled storefronts missing at end beside hardware store",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "d480ad45ff3fbd48bb1ca54a0c1803fc9ec923c4b0d072d072a08abf1bc39508",
+        "note": "Repeating arches with darker returns over ground level glass are visible beside the hardware racks. The peak is solid."
+      }
     },
     {
       "id": "0020782",
@@ -146843,7 +147008,12 @@
       "photo": "a59f0fc972580912e6828d1ce2bb97021bf0886ed6e46a83e579ac579e754e36",
       "model": "c35120528395c25df816261dc5ffc142ee70e8813191f4bda397fe0e4f0d8bb6",
       "finding": "mismatch",
-      "note": "Deep center window recess and several ground level displays missing"
+      "note": "Deep center window recess and several ground level displays missing",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "e9f5173bc1c57bc42f797f7161baad6bc3e8561c6ded4c5735cf80432584299c",
+        "note": "Cream projected upper walls above glass now form an irregular line. Lettering and the red display are absent."
+      }
     },
     {
       "id": "0018815",
@@ -146857,7 +147027,12 @@
       "photo": "3042a40f082a29e04c18ed021fffae3d3177f7a75297fd2ef148c77cce3895f2",
       "model": "5a9bab2bbfaf50679755c82de5d3799744f456f6cf0e26376d00608dc25757b4",
       "finding": "mismatch",
-      "note": "Green awning absent beneath the pale raised corner and shaped parapet"
+      "note": "Green awning absent beneath the pale raised corner and shaped parapet",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "5a0ad827573786433fa2673916d6bc98c3ca0076d4ad9b7ba3362b15a54a0136",
+        "note": "Western green awning and upper panel appear. The corner neighbor still has stock brown walls."
+      }
     },
     {
       "id": "0010367",
@@ -146871,7 +147046,12 @@
       "photo": "b402464a565c5951e4f758b9e365f4a7f37188720793be75e6209a06746471b1",
       "model": "538f5b5b3d7e662b1478feef5dc97a81cb254344839c55b3bba4a1c2cdf4bc42",
       "finding": "mismatch",
-      "note": "Black framed corner glazing replaced with two small doors"
+      "note": "Black framed corner glazing replaced with two small doors",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "115eac443e587a97b459f85872412c711634b182e8eaf13f529a56b9c2c9e09a",
+        "note": "Blue and red awnings now appear in sequence. The corner remains generic."
+      }
     },
     {
       "id": "0006444",
@@ -146885,7 +147065,12 @@
       "photo": "9817d3446ff5e0149287ae13e3ca0584c60886645b22fda51f2a75a13d026c53",
       "model": "a3bfac1923a682c92efea19def08402ed82a6a8aec7b249e84d40fb3483b293a",
       "finding": "mismatch",
-      "note": "Long low fascia replaced with individual square bays and one extra window row"
+      "note": "Long low fascia replaced with individual square bays and one extra window row",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "246700026d09431c53423bacfd64f41c155005ac29c20afc1d0132954e072c2c",
+        "note": "Long blue band with no upper windows and a central tree now follow the row. Doors are too evenly spaced."
+      }
     },
     {
       "id": "0110055",
@@ -147151,7 +147336,12 @@
       "photo": "38c47da489031e6ac1c87e90e966d0cead812ac2965f3e3263a82fec0a6ff696",
       "model": "5b06a2f5ed84d7f2c4102ef101904328661134dc3a2f8ce60e66f40eb9148109",
       "finding": "mismatch",
-      "note": "Single story storefront band in multiple colors rendered with door per wall"
+      "note": "Single story storefront band in multiple colors rendered with door per wall",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "070868bc90c2319fdad1a905aaf2eee1760e0d42a029a5e377400b480589c272",
+        "note": "Green and charcoal shop panels show behind trees next to red but the adjacent corner still looks residential."
+      }
     },
     {
       "id": "0064596",
@@ -147165,7 +147355,12 @@
       "photo": "77ee9aa7bbcadb7abd689b8181b39529c606b772ae0edb8cb2658611f218ccca",
       "model": "82609c55986099e94de01c59b47873a309c8a552eae6094fb8b5bc54ac013c20",
       "finding": "mismatch",
-      "note": "Tall steel gate and small red front beside business missing"
+      "note": "Tall steel gate and small red front beside business missing",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "dfd65f4e7c254c91d37163ea7354b9d1b7edebc8de0bec319c7d89151f810fa0",
+        "note": "The red and pale front is now divided before the yard. The gray gate is missing."
+      }
     },
     {
       "id": "0038090",
@@ -147221,7 +147416,12 @@
       "photo": "e65dc00483e7e9f7db13de00cfd1757dc417de60c544c73eb33180005999b1cb",
       "model": "95ccfa2417a778a3b0fd2bec7476ace9f76c1c0574deff5df13c041b587bf42a",
       "finding": "mismatch",
-      "note": "Green shop canopy and ochre brick piers sit below a short cream fascia in place of upper windows"
+      "note": "Green shop canopy and ochre brick piers sit below a short cream fascia in place of upper windows",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "35b8dff680cdcd931129b51e103209ad526bc1f83142718da08cc660e0669a7e",
+        "note": "Black and green awnings line up with the two doors under the pale band. Their windows lack the merchandise visible in the photo."
+      }
     },
     {
       "id": "0020102",
@@ -147235,7 +147435,12 @@
       "photo": "5fcafab267d66dab458b1aa1a46e15a397dc9f94a65113da6b2fa72b927554ae",
       "model": "82e01b6de4f9db24aa4560baa3b85d318a0b400b02b2ab40206709d48b7fc877",
       "finding": "partial",
-      "note": "Red fabric canopy at crossing and high dark shop band align, second sign is in deep shadow"
+      "note": "Red fabric canopy at crossing and high dark shop band align, second sign is in deep shadow",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "50de17c8b44fa28d632a561f0d5d901e427594e39fdf4880cb6f47b22f06b817",
+        "note": "The two low corner shops remain in shadow in the wall image. The next storefronts have colored awnings now, though the tall corner panel is missing."
+      }
     },
     {
       "id": "0011422",
@@ -147263,7 +147468,12 @@
       "photo": "c52386e23d91298df9b1a2223a217aaa9061bebc30f9e0f3020c6548c534e7c7",
       "model": "13b181bb4d0689cde4f7be158768aed060fbf323c8474bbdd2efeaf796709ed9",
       "finding": "mismatch",
-      "note": "Blue horizontal canopy and stepped red parapet have upper residential panes instead"
+      "note": "Blue horizontal canopy and stepped red parapet have upper residential panes instead",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "016d28d320fdc1febf99dd3d9e5681bd2cdd9ae660153fa811e659ae033c029a",
+        "note": "The wide red band steps down to blue over the single sales floor. Signs, trees and the end bays still differ."
+      }
     },
     {
       "id": "0020777",
@@ -147277,7 +147487,12 @@
       "photo": "f85ecf762d31b97c2b550c19e6000aa447825a217947945476431f962d3ca10a",
       "model": "b4633c825aa86750684056e1060f343e45fbf89ebc72db7266acc1ba5ffe33a9",
       "finding": "mismatch",
-      "note": "Small fenced terrace at corner crossing replaced with green window wall"
+      "note": "Small fenced terrace at corner crossing replaced with green window wall",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "a2bc30cf6b4e06bd1b524831f1fd9399432916d8fe20c72bdc531e9157b83f10",
+        "note": "The low frontage continues to the trees. The corner seating enclosure is absent and the end building has large domestic windows."
+      }
     },
     {
       "id": "0025518",
@@ -147305,7 +147520,12 @@
       "photo": "4fbbc5815cbee68618546482ca076add70d884b9672054ed84fcf155690ef764",
       "model": "c60473bfb3f8028cd1f3d1c69bcad63cc8a535d3a8283d70818484ec9bea2e75",
       "finding": "mismatch",
-      "note": "Raised parapet and green and white awnings over shop doors missing"
+      "note": "Raised parapet and green and white awnings over shop doors missing",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "e63f09527385f7a9ad44cc75e75d039c41ec641f5c15d15a907f9d4126a6cade",
+        "note": "Green and light canopies appear between the two broad shop fronts. The stepped upper boxes and open counters are missing."
+      }
     },
     {
       "id": "0038786",
@@ -147333,7 +147553,12 @@
       "photo": "af6afaefaf480730a45393111768a45a633f343fa787cac89e3eb73c0e3582f2",
       "model": "a6c35f4607ca37886d8f36abae3fbef18efe50ebc6d769d0dcf3715fa52e42a5",
       "finding": "mismatch",
-      "note": "Deep black hardware canopy and projecting sign replaced with high domestic glazing"
+      "note": "Deep black hardware canopy and projecting sign replaced with high domestic glazing",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "8e8e5fbdb86ac2a78d87fa2b64c2958a4539020a02907a8249eb7c6356f0f782",
+        "note": "The projecting red sign, black canopy and racks now form a separate shop between the arcade and the green awning. The doorway needs a deeper recess and the blade has no lettering."
+      }
     },
     {
       "id": "0032392",
@@ -147403,7 +147628,12 @@
       "photo": "06a47c833ccf1b5ff4cb03342cf2866f441d8d6b6f0c29c1be6b06f7fa92e5e7",
       "model": "3c2667047c4f3ff23cc6b974fb247b41c0081f6959777828033bb12413491db3",
       "finding": "mismatch",
-      "note": "Dark blue shop fascia above common window row missing"
+      "note": "Dark blue shop fascia above common window row missing",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "36d26b0daae6f2206e7492b5400c3f06b0a396829b8e096c3706918ad195f5f6",
+        "note": "The long blue band now runs at a consistent height behind a tree. The smaller canopy breaks, signs and shutter are missing."
+      }
     },
     {
       "id": "0110055",
@@ -147655,7 +147885,12 @@
       "photo": "1e27c3e003367255b1e7cddea9a1abb75003924681905daeeefa295da651bf67",
       "model": "046fc0e8f989d3f9a7eb8f52f46ed07d2848b6df1c2f715b14b5e1f7eff92e9f",
       "finding": "mismatch",
-      "note": "Bright shop band behind parked cars replaced with short generic windows"
+      "note": "Bright shop band behind parked cars replaced with short generic windows",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "42a3a230a9393f67cf6aab90928d057f73e596acf300f4d706e39c3e360a3f6d",
+        "note": "The low row with green and red awnings is visible between the trees. The high red parapet and gray yard enclosure differ."
+      }
     },
     {
       "id": "0064596",
@@ -147669,7 +147904,12 @@
       "photo": "7ea749eb15e33631aaad51986e31b41a73fda136834e837aa268ee9502126356",
       "model": "f00f940fbc9e4d0cbb8e554e94a634c3c5de1a5df4cfff1fe74afb593b0904c2",
       "finding": "mismatch",
-      "note": "Gray fence at end of shop strip rendered as additional low facade"
+      "note": "Gray fence at end of shop strip rendered as additional low facade",
+      "recheck": {
+        "revision": "noriega-shops",
+        "model": "4e176575b45348f38720294303d8b0eca1b1f601ea5212c77f6f203b116b39dd",
+        "note": "The red shop is now followed by a light frontage and a separate low building. The yard still has windows in place of the gate."
+      }
     },
     {
       "id": "0038090",

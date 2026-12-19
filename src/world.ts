@@ -8,6 +8,8 @@ import { blockingRoofs } from './wallClearance'
 import { streetEntry, residentialDoor, wallColumns } from './residentialEntry'
 import { fitsRoof, pitchedRoof, setFlatRoof, type RoofProfile } from './roofProfile'
 import { parcelFront } from './parcelFront'
+import { noriegaArcade } from './noriegaShops'
+import { shopWall, storefront } from './shopfront'
 import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
 import { terminalOpenings } from './unityLayout'
@@ -478,6 +480,7 @@ function architecture(
   entry: Loaded,
   tones: Uint32Array,
   frontage: number,
+  retail: number,
   stories: number,
   residence: number,
   profile: RoofProfile | undefined,
@@ -634,6 +637,7 @@ function architecture(
     if (near && houseFront(w, id, i, base, top, !!mapped)) continue
     if (stationFront(w, id, i, base, top, entry.owned, near)) continue
     if ((id === '0000005' || id === '0000010') && pierFront(w, id, i, base, top, entry.owned, p)) continue
+    if (near && !mapped && noriegaArcade(w, id, p, i, base, top)) continue
     if (!mapped && height > 32 && a[0] > 0 && a[0] < 1750 && a[1] > -565 && a[1] < 1240) {
       w.face(
         ['precast', 'ribbon', 'curtain'][+id % 3],
@@ -730,10 +734,13 @@ function architecture(
     }
     const cols = wallColumns(l)
     const blocked = clearance && blockingRoofs(clearance, id, i, cols)
+    const shop = retail && clearance && !layout ? shopWall(retail, p.length, i) : 0
+    const salesFloor = shop === 1 && top - floor <= 6.6
     const rows = storyRows(stories, top - floor)
     const pitch = l / cols,
       level = (top - floor) / rows
-    const hasFront = parcelFront(w, frontage, i, floor, level)
+    const glazed = shop && !blocked && storefront(w, id, floor, salesFloor ? top : floor + level)
+    const hasFront = !glazed && parcelFront(w, frontage, i, floor, level)
     for (let j = 0; j < rows; j++) {
       if (hasFront && j === rows - 1) continue
       const y = top - level * (j + 1)
@@ -743,6 +750,7 @@ function architecture(
         // Consume the same seed even when a pane is hidden, so changing
         // one neighbor never retextures the other sides of this house.
         const variant = cell(Math.floor(r() * 64))
+        if (glazed && (salesFloor || j === rows - 1)) continue
         // A single-unit home gets one estimated primary entry. A photo
         // or a custom frontage on that wall already took precedence above.
         const ground = j === rows - 1
@@ -793,6 +801,7 @@ export class CityWorld {
   private streets: StreetDetail
   overview?: Overview
   private uses: Uint32Array = new Uint32Array()
+  private shops: Uint32Array = new Uint32Array()
   private entries: Uint32Array = new Uint32Array()
   private roofProfiles: Record<string, RoofProfile> = {}
   private flatRoofs: Record<string, number[]> = {}
@@ -814,6 +823,7 @@ export class CityWorld {
       tracks,
       tones,
       uses,
+      shops,
       stories,
       entries,
       roofProfiles,
@@ -834,6 +844,7 @@ export class CityWorld {
       read<RailData>('railways'),
       loadPairs(url + 'roof-tones.bin'),
       loadPairs(url + 'parcel-uses.bin'),
+      loadPairs(url + 'shopfronts.bin'),
       loadPairs(url + 'stories.bin'),
       loadPairs(url + 'residential-entries.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
@@ -861,6 +872,7 @@ export class CityWorld {
     world.clearance = clearance
     world.tones = tones
     world.uses = uses
+    world.shops = shops
     world.stories = stories
     world.entries = entries
     world.roofProfiles = roofProfiles
@@ -1231,6 +1243,7 @@ export class CityWorld {
           block,
           this.tones,
           lookup(this.uses, item.id),
+          near ? lookup(this.shops, item.id) : 0,
           lookup(this.stories, item.id),
           near ? lookup(this.entries, item.id) : 0,
           this.roofProfiles[item.id],
