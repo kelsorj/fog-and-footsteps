@@ -162734,6 +162734,82 @@
       "model": "f1c192ea7f9b9cf11c3bf58a5e9859065487c8fe47072da59eeafaf5f87b48a2",
       "finding": "partial",
       "note": "Pale side with curved upper bay visible through tree. Cropped top and parked car hide lower details."
+    },
+    {
+      "id": "0163788",
+      "segment": "219101",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-10-16",
+      "source": "8072a6a7678e68acf45fcdf9b707c7f83ea1301f122aa378d876972886bfac89",
+      "yaw": 0.4797331,
+      "photo": "a3357b6c56d593195d53c01f0ac7bbc7c088a8c47976f762035af7cd1fb9f3ec",
+      "model": "ec31d9b4e490e5ae982d3543f2b4452b49a2c4ac1d6f60b61c8b02d21a480195",
+      "finding": "mismatch",
+      "note": "The four folded shelter roofs and open boarding edge are replaced by a wall with brown windows.",
+      "recheck": {
+        "revision": "third-platform",
+        "model": "09742f214e2c78f3e67b7474e541b43155855743051306625c1f1609743a5fa9",
+        "note": "Four sloping sections now shelter an open boarding side. The tall light is still absent."
+      }
+    },
+    {
+      "id": "0163788",
+      "segment": "219101",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-10-16",
+      "source": "a146622700de2459119d1d5d207d0bc5c03df7c99957d8e8fb72757d7a4ff52b",
+      "yaw": -0.2901678,
+      "photo": "fb7de772ef94536de6cf2dbbd2af2e63a8ba73a3dc4917ccd3f270986942942b",
+      "model": "eb336b11fe6ecfa962ff6b13a7f0eece65f60642c13a2011cba2d30d4718d7ae",
+      "finding": "mismatch",
+      "note": "The platform runs along the slope beyond the short solid building in game. Missing green cantilevers.",
+      "recheck": {
+        "revision": "third-platform",
+        "model": "05840c500ba5b7a5a04932e150fcb264baf7caccac9bb788d0515326272cf421",
+        "note": "The view along the tracks shows the platform following the grade and the green supports. The overhead wires are missing."
+      }
+    },
+    {
+      "id": "0163788",
+      "segment": "219101",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-10-16",
+      "source": "8e68e4ea71280bc2898b4eafd0fbe306e801357a55200e33008d665b8ed6e59d",
+      "yaw": 0.8991174,
+      "photo": "bc9c7ab5399d1d851523ec0f4a55e9f4e1933155ed34c70c08e367386a0e9271",
+      "model": "0ca6d7f18eb2dadbda7ed3248cc71d0d07faa1fea9234f46be65a5bced834df8",
+      "finding": "mismatch",
+      "note": "At the intersection end the real platform has a railing and no enclosed room. The game has a door and windows.",
+      "recheck": {
+        "revision": "third-platform",
+        "model": "0a5b72f95b07e9c9e514aa8d8edd38b37180cd97efe3e5c3cec05ecb22a16fa4",
+        "note": "The low deck and rail now extend beyond the last support with a tapered end. Its precise slope is estimated."
+      }
+    },
+    {
+      "id": "0163788",
+      "segment": "219101",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-10-16",
+      "source": "eed74dc8f5fc4c7f280052c83107aeda5c96140e1a12c8b3550b3f3e8b981cfe",
+      "yaw": 0.0523468,
+      "photo": "93e8995320541c521abc4a0eb3eb0df39ec99819221d449bb0113e4610962da9",
+      "model": "5a235cc13ae878c19b5288cfc9afecbeb276d044d1c5f8a84019320c956d472b",
+      "finding": "mismatch",
+      "note": "Poster cases and green posts along the rail side are missing from the rectangular block.",
+      "recheck": {
+        "revision": "third-platform",
+        "model": "ad6917788032647e1be36597cdfb5753860524477f8538abb653ef16d7c21a72",
+        "note": "The two dark cases sit between the posts with open gaps to the buildings behind. The poster artwork is omitted."
+      }
     }
   ]
 }

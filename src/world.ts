@@ -138,6 +138,7 @@ import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
 import { railHeight } from './railMesh'
 import { profiles, RailNetwork, type RailData } from './railNetwork'
+import { boardingHeight, thirdPlatform } from './thirdPlatform'
 import { RailSurface, railDetails, railShelter } from './railSurface'
 
 type Info = {
@@ -990,6 +991,7 @@ export class CityWorld {
     this.skyline = new Skyline(scene, this.terrain, finish)
     this.palace = new Palace(scene, this.terrain, finish, player)
     player.at = (x, z, height) =>
+      boardingHeight(this.terrain, x, z) ??
       lowerRoad(x, z, height) ??
       promenade(x, z, height) ??
       hydeDeck(x, z, height) ??
@@ -1248,6 +1250,11 @@ export class CityWorld {
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     for (const item of data.b) {
+      const platform = thirdPlatform(b, item, near ? this.player : undefined)
+      if (platform) {
+        block.colliders.push(...platform)
+        continue
+      }
       if (railShelter(b, item, this.railways)) continue
       if (
         item.id.startsWith('central-') ||
