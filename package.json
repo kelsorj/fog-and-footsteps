@@ -35,6 +35,7 @@
     "survey:profiles": ".venv/bin/python tools/roof_profiles.py",
     "survey:flat-roofs": ".venv/bin/python tools/flat_roofs.py",
     "survey:low": ".venv/bin/python tools/low_survey.py",
+    "survey:shallow": ".venv/bin/python tools/shallow_survey.py",
     "survey:sides": ".venv/bin/python tools/side_survey.py",
     "survey:windows": ".venv/bin/python tools/window_survey.py",
     "survey:paint": ".venv/bin/python tools/paint_survey.py",

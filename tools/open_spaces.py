@@ -439,7 +439,10 @@ data["sunnydale"] = sunnydale.plan()
 data["housing"] = neighborhoods.building_plans(housing)
 lidar = json.loads(gzip.decompress(Path("public/audit/lidar.json.gz").read_bytes()))
 low_survey = json.loads(Path("docs/low-survey.json").read_bytes())
-data["low"] = neighborhoods.low_structures(city_pages(), low_candidates, lidar, low_survey["sites"])
+shallow = json.loads(Path("docs/shallow-survey.json").read_bytes())
+data["low"] = neighborhoods.low_structures(
+    city_pages(), low_candidates, lidar, low_survey["sites"], shallow["sites"]
+)
 data["yardRoofs"] = neighborhoods.YARD_ROOFS
 data["omit"] = [
     *neighborhoods.OMIT,
@@ -448,6 +451,7 @@ data["omit"] = [
     *wharf.OMIT,
     "0042980",  # low survey box across both Broderick stairs and drive
     "0000856",  # Fort Point with an open courtyard
+    "0176306",  # Narrow sidewalk feature outside the wine shop on Clement
     *pier70.OMIT,
     # Embarcadero Center podiums, bridges, and the west bridge landing.
     "0000792",

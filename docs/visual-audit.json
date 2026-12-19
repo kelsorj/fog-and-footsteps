@@ -235658,7 +235658,12 @@
       "photo": "f5902bc34ef83123551fecc01466dd000a75f2eb14ecb18da201345b77909f9a",
       "model": "f9ebaac991db75b5a805259a40afa99eecc2deb6b2fe8ff3702fa145b8db8d66",
       "finding": "mismatch",
-      "note": "Brown restaurant awning under two cream bays is missing"
+      "note": "Brown restaurant awning under two cream bays is missing",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "9e34d763dcf3601f90440b9afd2253c6510ab58a01434cb5b6b9dae0aca6cc94",
+        "note": "Twin cream bays now stop over a maroon canopy. Display glazing and the doorway remain simplified."
+      }
     },
     {
       "id": "0054238",
@@ -235672,7 +235677,12 @@
       "photo": "6c9aae151d50fb3c07a8bf59bd18f8791a927a5b6f98bf8c2179030186999b73",
       "model": "208ccd436ed723d97db8927dde97d7c0907a416657b936741e5bd1ef0852519e",
       "finding": "mismatch",
-      "note": "Red round bays and wide roller shutter replaced by narrow angular bays continued to grade"
+      "note": "Red round bays and wide roller shutter replaced by narrow angular bays continued to grade",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "531bf794fea27177ba04985e7f6dee09c00f4a55fdbde7b791726e0ec8d5e956",
+        "note": "Rounded red bays project over a broad shutter with narrow entrances beside it. The frame crops their tops."
+      }
     },
     {
       "id": "0031528",
@@ -235686,7 +235696,12 @@
       "photo": "62c543e2de55a93039f18663b239283be5f839baf0212f3a9709a9c3ddbc8dfb",
       "model": "8fef293422560db80697f00a483aabef891a3c06e39e2e6392a9552796f2a0f4",
       "finding": "mismatch",
-      "note": "Gold awning and shutter disappear under projecting upper windows that extend to grade"
+      "note": "Gold awning and shutter disappear under projecting upper windows that extend to grade",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "6bda8bc0cba88fc0a3728c7e426c470607ac9229b4bcd8058bc3d3db7e6ea076",
+        "note": "Striped shade, high display band and slender side entry now sit below two projecting bays."
+      }
     },
     {
       "id": "0019377",
@@ -235700,7 +235715,12 @@
       "photo": "b441aa53f1db18c9f10f0a70adc096c01c89d2762027a9501201045f4c896f7c",
       "model": "e708296b0b58f50b5c497cb26bce140e99d050a72eb207717e1cefe8d2a25ce1",
       "finding": "mismatch",
-      "note": "Modern white upper band and large dark glazing become a full extra residential row"
+      "note": "Modern white upper band and large dark glazing become a full extra residential row",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "99e45975830262fa087242384cb5b3480cf8c48d29862018046c0f5564a3d95f",
+        "note": "The large upper ribbon and brick ground floor are present. The fascia follows the later Moore view."
+      }
     },
     {
       "id": "0017269",
@@ -235714,7 +235734,12 @@
       "photo": "768f9edde2703119382fbbec3cd2d67edbe9c803797e2475785b4fcfe652342e",
       "model": "e0ce5488fa4492222b1fecc20008c91867ed4c323068f1846a3688b7d52f8e0a",
       "finding": "mismatch",
-      "note": "Red restaurant opening below angled bay becomes a wide taller brick facade"
+      "note": "Red restaurant opening below angled bay becomes a wide taller brick facade",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "dc1022be537c72a9287ed874a4293b347f9af0bf610a3c34b15b0a6664856b52",
+        "note": "Two upper bays sit over the white sign, with red cladding around the broad dark takeout opening."
+      }
     },
     {
       "id": "0034563",
@@ -235728,7 +235753,12 @@
       "photo": "b2159788a75bfc91d8110144fbaf45f51f086309caa389f26b87165a5c9fb292",
       "model": "6a7cc23a4a97221f7d1b346ede92992c46df956eb6fea2887eab66c02d5dc74d",
       "finding": "mismatch",
-      "note": "A large stop sign is printed onto the double cream frontage"
+      "note": "A large stop sign is printed onto the double cream frontage",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "7b94fb5d29fddc7b94b4a7ae94bd428b549ea8998bb70d44a7d5c6b5dfc7b0ef",
+        "note": "Cream-trimmed projections flank the recess above the green storefront. The sign lettering is simplified."
+      }
     },
     {
       "id": "0011622",
@@ -236512,7 +236542,12 @@
       "photo": "b759b1ba7c31af497fd668ad6b48c2e1691e47758e481ab35ed891eee490ef96",
       "model": "59f1c202acef536111bb59a76648c5d5d740cd661747826066f88d4ca6d238bd",
       "finding": "mismatch",
-      "note": "Three tall stone arches and massive cornice replaced by three-storey shop block"
+      "note": "Three tall stone arches and massive cornice replaced by three-storey shop block",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "273e25097fc20d0f57750758f4f39d8191f5e59f37dfd1b2fe451f755ddf8bb9",
+        "note": "Three tall arches reach the stone cornice. The center tree masks the top of the entry."
+      }
     },
     {
       "id": "0026075",
@@ -236582,7 +236617,12 @@
       "photo": "d82c2fa7b6aefc6f955244d4ea4c2ace4a23e6aa35c2e59ac0dcb23d72a61942",
       "model": "7af45f4b5c996eae39ef00ea7b62f2e60d5adced35c82300499efc72d07c096f",
       "finding": "obscured",
-      "note": "Center aims at projecting sliver by corner tree with no comparable narrow frontage"
+      "note": "Center aims at projecting sliver by corner tree with no comparable narrow frontage",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "97ff7b21c856cce5f2b56886d5b318eb776a49270d70449e232ba17d64d744bf",
+        "note": "This frame still looks toward the tree and adjacent wall. The removed three-story strip is clearer in angles one and two."
+      }
     },
     {
       "id": "0175854",
@@ -236792,7 +236832,12 @@
       "photo": "de57f02812fc5e6420f298baa0367488e7786bf56687f7e845087df69b8cd893",
       "model": "53d530e838f896dae5fdcf5f17da6ca585aeecaf772e71277b01fb4e34cfa8d3",
       "finding": "mismatch",
-      "note": "Wine shop with continuous dark red cornice split by very thin extruded apartment wall"
+      "note": "Wine shop with continuous dark red cornice split by very thin extruded apartment wall",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "ec846b3e9b394482e950ca93f50d1537db1a155dfa8d5657c27073acca2d7302",
+        "note": "The sightline to the wine storefront and produce counter is clear of the false tower."
+      }
     },
     {
       "id": "0041500",
@@ -236890,7 +236935,12 @@
       "photo": "6463eaf67b656216064f5aa9509881ae0aed7feededb3f0a26a83919a9ae415f",
       "model": "851fdd148112b96d21bef8dfe7bbfad159dc13fb41266ed9cd2b2c3b53bf2781",
       "finding": "mismatch",
-      "note": "Low shop is divided by a tall door-width projection in front of a wall graphic"
+      "note": "Low shop is divided by a tall door-width projection in front of a wall graphic",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "d93b85c98b22f26378af51c543dae02ad910a186d0f593e52f89ed6d9f19b86e",
+        "note": "The displayed produce, low entry and side window are unobstructed where the sliver used to stand."
+      }
     },
     {
       "id": "0041500",
@@ -236988,7 +237038,430 @@
       "photo": "51fede2bcad7ec5788d3fa8d4062dccf6af4b4785ff801e3b07466dd51847fdd",
       "model": "a1f3e3c0f456e3727047679863012cce6ba8582cead20062f087e1334b62eacf",
       "finding": "obscured",
-      "note": "Box truck hides the entrance in front of the low red shop"
+      "note": "Box truck hides the entrance in front of the low red shop",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "d3c341552f6d79952cdafc9791d36f190cc24f2d0fe0d6a090bf2a8ccc653bcb",
+        "note": "The box truck blocks the corresponding frontage in this picture. The model has an uninterrupted low storefront."
+      }
+    },
+    {
+      "id": "0008091",
+      "segment": "464000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-19",
+      "source": "bfbfc2b8160cc1ecc4ec9d2dc17f45605b48271cbd0264bf97945ba61f1ec010",
+      "yaw": 2.1858288,
+      "photo": "7bb9b86502da3ab6c30ab998a4a7f20259ad43ab4864aff2525a11093ce5b4ca",
+      "model": "94ac0680a974d0b01c0b377fba42776e86d3a63f352c91f86d1527cf490d8bca",
+      "finding": "mismatch",
+      "note": "Long red shop and produce displays are obscured by a narrow three-storey tower, apartment windows and a truck graphic",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "97484fd9dd0c4074e38bd9ec586b250657de14e43b0ee5929eb64b5d61e85f5e",
+        "note": "The shop and produce market read as separate storefronts under a low brick parapet. The left window remains simpler."
+      }
+    },
+    {
+      "id": "0008091",
+      "segment": "464000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2022-12-08",
+      "source": "c332c0d3d71b1ae4c43c7432291c249b450461a21f3c69c9dbcebf6c1cf02aba",
+      "yaw": 2.332811,
+      "photo": "9ea7e4219479be02867d9d528adb18f5d97e7466337161019c95f9a4746d8ab1",
+      "model": "df5994504803f204bfcc50b881c4c72806bfb8345d6a91f17c84355caaf2ebe5",
+      "finding": "mismatch",
+      "note": "Narrow apartment tower in front of produce counter, intersecting avenue is missing its retail corner",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "e4c3467aa17fc3c7f80d7afdbe7de81ec27dedb1ce6652552cd76e91ab938f78",
+        "note": "The low shop row and corner display remain visible beyond the sidewalk. The old postal canopy is absent in the newer reference."
+      }
+    },
+    {
+      "id": "0034563",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-19",
+      "source": "7facb5fc269499ed34fb78da54f5462d5ca87eee9de9aabce118d9c59ad6b90d",
+      "yaw": -1.1033376,
+      "photo": "08dcfd7740f537f0a7c17bdb0f70e2a3bba3a56b9d084cfae86716f0f2c22a8f",
+      "model": "c41a7d7e26683b795ea44aaad647f875a45065d861647035a0df8a52f87cba3b",
+      "finding": "mismatch",
+      "note": "Large stop sign dominates the golden restaurant, no visible sign band or protruding upper windows",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "2fc4055615ac62dc665db454c0fc410cec983b6c0752da6751690e924e702fe6",
+        "note": "The printed stop sign is gone. A recessed center railing now separates the two upper boxes."
+      }
+    },
+    {
+      "id": "0017269",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-19",
+      "source": "34d986902ef3ae80e096107142e81e1bbe88364625c0cd03a9c2e035be106247",
+      "yaw": -2.0420847,
+      "photo": "58fe0a461224ee208ec3b502d5fc77b77dda69cd7ce0b69570bd8ebed1e3a405",
+      "model": "1ffee4d3065e8366f9caf09d5f88f35384cf8e3128313e3bee40790cd57ee9ad",
+      "finding": "mismatch",
+      "note": "Red shop and angled pink bays replaced by a full extra row of brick windows",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "e9a18bfc7f77b2357608c8cf77aedfca07063e53da055ff9e0104318e096ad4f",
+        "note": "Pink upper facets and dark trim sit above the white fascia and red shop. No projecting banner."
+      }
+    },
+    {
+      "id": "0019377",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2023-10-11",
+      "source": "db9bf9a97a41c3461a675110dc7927fadb92dcd35580d09d53aabea1038a4610",
+      "yaw": -2.1475027,
+      "photo": "a993e421e86353396474ce89871a4ef17993a05ef86abd2044d63e1b178d338a",
+      "model": "3487c980ad74fd6b202e20ffa3ef4d2501dc1ddc8f6442c07930d30022060c00",
+      "finding": "mismatch",
+      "note": "Silver cladding above black sign replaced by three floors with regular punched windows",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "d73e5d67067b4f35830f5654903edab0169db44e587195f6746e95fb69087766",
+        "note": "The long black canopy now runs beneath the darker window band. The fascia carries the newer name."
+      }
+    },
+    {
+      "id": "0031528",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2022-12-08",
+      "source": "7ac3d9e12f4ed84dbf08bbf2622e85d5a8db2c064c312aee2812ed4d0e208b35",
+      "yaw": -1.3238988,
+      "photo": "7141d6b98ea764f8f9f365d64e7efee6ae4c0fb1da2a04e0aadcb5b0ddd78118",
+      "model": "092af3bb324d5c71e7681075f6f7edca905e24b6c2ec5a5d089465aee1456197",
+      "finding": "mismatch",
+      "note": "Paired pale bays extend to grade and erase the striped shade and shopfront",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "493148ea4942422bd7c670aec4ebd267d99a370b4c6956dca8acbc09113ce8ac",
+        "note": "The alternating awning stripes and narrow side entrance are visible under the upper windows."
+      }
+    },
+    {
+      "id": "0054238",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-19",
+      "source": "33f6c084cbdc7f0ae473752be55bca42b0d0115314912044fadba77fe7c0a2b8",
+      "yaw": -1.0994341,
+      "photo": "e2013457d5337ff757878ce38401607fa9e88ddfc5abf0d4692687ff4a768f1f",
+      "model": "7259f5299adda9e808668be7abcc413421400098fdce9422f277db1ef383d18e",
+      "finding": "mismatch",
+      "note": "Red round split projection missing and upper windows extend over the shutter",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "d662cb6c13002abe11d56c318ad7dbd16465108f623e2757f1c20583edd9e381",
+        "note": "The green projecting board and red bays are present. The rendered shutter is down as in the earlier photo."
+      }
+    },
+    {
+      "id": "0093735",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-19",
+      "source": "541fb0b5721a5da5ea81bb674a0ab9ca2ab03b236262124fed891e1621478b92",
+      "yaw": -1.7956103,
+      "photo": "aaa9f9c77df5f3abd75dd6ea80a6ae8e5b60ae4c81f3f963e6de1808cdbf2805",
+      "model": "d35b192968da04a49cba398d919cb31e053164eb6bda745379cd807234e9a75c",
+      "finding": "mismatch",
+      "note": "Maroon restaurant sign and recessed entry missing below the pale bays",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "4e99319df689a31468ad1edfb02b378ef0c1524e55318cab05157b709fc1e1ea",
+        "note": "The maroon shade sits below the pale paired projections. The neighboring doughnut shop is still a plain volume."
+      }
+    },
+    {
+      "id": "0008761",
+      "segment": "4158000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2022-12-08",
+      "source": "53d04868c76424798942fc3e4bed75e9c796ff3b4cdd1bd15d26a23b2a89463a",
+      "yaw": 2.5788037,
+      "photo": "9d30b5c9c3b13a01431fc2a4544e0e2d6c00fdafe1ece61d708472fb73bf2709",
+      "model": "8ce8c03177bddd6e0786f6d306ea8f898a5de77cfed2ec983010d336205bdbe0",
+      "finding": "mismatch",
+      "note": "Pale stone corner with tall side arches replaced by a brick block across the intersection",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "590cbaea119515ab5a10e2c9fca76bd8061fbfb427bfcbe2d02d55916fbbd60a",
+        "note": "The low corner and arched openings are visible across the intersection. The trees and cars differ."
+      }
+    },
+    {
+      "id": "0008091",
+      "segment": "464000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2023-10-11",
+      "source": "dcbe062fbb4eecbfd7a4c26a3cf18a6d6d971b37397567565231f12f9634fa6c",
+      "yaw": 2.3587059,
+      "photo": "e80e40992db0bed45124262350d132e8148b3e8be69e2f507564af4ffaffc29c",
+      "model": "c0b3caf39dadf23b8ae6f0e8b6f9b912bddf67e4d4d895a925d6180404bf376c",
+      "finding": "obscured",
+      "note": "Box truck obscures wine and fruit shop entrances.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "ad9562c494790f38c3e78558762fec7e63cea9bf48acf8036befb8eb0b911f28",
+        "note": "Truck masks much of the reference. The model shows the low brick roof and stepped parapet behind the corner."
+      }
+    },
+    {
+      "id": "0034563",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2021-08-03",
+      "source": "d02e37b0281af4344ed02d68d5fcdab5b0149c0ebfb7064075e587f993c8355b",
+      "yaw": -0.812349,
+      "photo": "8f7f3a7b85202f44e8cdbe43bd99e32787dd0c774ae424ca150d18678abe471f",
+      "model": "4115388feedd52a56bda057c7dffc3c2aa09a6347b417f6d86043710e39319ae",
+      "finding": "mismatch",
+      "note": "Corner stop sign duplicated across tan upper facade in game.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "8f71b160ae5ef2dace4371c9f981401980b7535b6da98b11250b772149d99c1f",
+        "note": "The distant cream projections are visible above the shop. No road sign is printed on the wall."
+      }
+    },
+    {
+      "id": "0017269",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2021-08-03",
+      "source": "8db4edabe6cd0cd34ab2d90b745a274ae016df6c38843569fc5980928e7197c4",
+      "yaw": -2.588719,
+      "photo": "a6beb8312d827efefbe16323df9aab2067aa8ef1473febf22af24ea34b8708c4",
+      "model": "a0a0c9325e24ba5c3caf68ab3603594f10a6a9d805a7e34a4a7264b1fa449c91",
+      "finding": "mismatch",
+      "note": "Pink projection and red takeout window missing on dark elevation.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "8e673ff3ab1473bdda1c1c085f49d66bcfdd57005e7168539c4aab0595a9a44a",
+        "note": "Angled pink bay and red counter window visible behind the next sign. Sign uses the later shop name."
+      }
+    },
+    {
+      "id": "0019377",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-19",
+      "source": "3edb7c17900dd6b3b3b54ad70eda378d9167936203afb975cfe0f74274c40c65",
+      "yaw": -0.9342112,
+      "photo": "3796a8734f5de793461b1f829eb37a15ac71624299e8ecb510c4415dc2217fe3",
+      "model": "e1bae367f6805fa1ea13911b20ab0dca1644602d70fb1e527316e79f2b4a5cf6",
+      "finding": "mismatch",
+      "note": "Blue ribbon glazing and wide black fascia replaced with three stories of punched windows.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "65238c2ab9cda1ea729724ae4536de9493aec04b2aa434c78fb2e625c2299141",
+        "note": "The orange Moore sign, horizontal siding and blue-black glazing are visible. The secondary sign text is missing."
+      }
+    },
+    {
+      "id": "0031528",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2022-12-08",
+      "source": "8b8ed137403e71da853f5afc00e23117d5151756e9995a08fe7287a05647350f",
+      "yaw": -2.3186263,
+      "photo": "25ab8df5a88a59d1f293f7aa2c596f5f14d4e99ebf9d202f0b62b547e7a9503e",
+      "model": "99db1365874455b3881b69cad682f393f072208cc781e37d50b3ecb074b2b434",
+      "finding": "mismatch",
+      "note": "Cream twin bays above striped awning extend to pavement in game.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "721a851a6f4ae1d12bdd2a898214a2c9e9b53506b4f319ca482678a4b8d2b8e5",
+        "note": "The light projecting windows and striped canopy read independently of the two adjacent stores."
+      }
+    },
+    {
+      "id": "0054238",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2022-12-08",
+      "source": "c2c538a9c0336459d879d55e556545925eb550bc8f55f90d3c4b3de8e09100fe",
+      "yaw": -2.2348181,
+      "photo": "c883a392b569827f91a516324ce4c221e0728e2a2e37f4cd18415afd46853570",
+      "model": "5fdaf6d57b7384bb0c006e8ea6027bab25f17a843fcba03c4fb013209bc77ff9",
+      "finding": "mismatch",
+      "note": "Red rounded bays and wide shutter replaced with flat facets on continuous plinth.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "6a973ba33c9e31af9dd97d46abaa24e949e2ad9e5183520799fdf260b7179b5d",
+        "note": "The rounded bays stand forward of the shutter, with the blade sign visible on the angle."
+      }
+    },
+    {
+      "id": "0093735",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-19",
+      "source": "09774cba715acd610ea3ec45d08be121919bfcd435c57b7f339290c69d94d144",
+      "yaw": -0.6854965,
+      "photo": "0c9e9720e5534cdc2b936b4ed0aa14c9b583eacc8d35a4a56a3ac19d2eb707d3",
+      "model": "5d7afa2bba65e2978eda8829a8406cdff0b375d5bcd42a1b787f86bc3c1d5b93",
+      "finding": "mismatch",
+      "note": "Pale projecting upper windows lack restaurant canopy beneath.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "a80c079a4233eeadd98bce72555d95e6ef59fa80954b8ce90ab08aed97e3fdc2",
+        "note": "The canopy projects over a setback entrance, though the sign is partly hidden by the next bay."
+      }
+    },
+    {
+      "id": "0008761",
+      "segment": "4158000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2021-08-03",
+      "source": "9db39848c99e6c3536f898576e30392b0b8e740902ce6a24f1a1bfb27a91a857",
+      "yaw": -2.9292185,
+      "photo": "d17b635fffd58e56760c25a1489c274397033038bec2a85b569c10231df79658",
+      "model": "c5da233942c80a51d69d497918e3fc4b13b80b63d93f44d58aa963651435e43f",
+      "finding": "mismatch",
+      "note": "Tall stone arches behind trees replaced with brown grid.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "50e115f4b6f7e88c7b5af565a08f24893a834939c9ef9550c162add40214aae1",
+        "note": "Behind the trees are four tall dark arches with stone piers. Window bases are simplified."
+      }
+    },
+    {
+      "id": "0008091",
+      "segment": "464000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2021-08-03",
+      "source": "ce46b2355dd58eb791dd2b287dbc9c29274323f240a9bcb1ad9edd9695f430b7",
+      "yaw": 0.2014092,
+      "photo": "2cf9da6a233ff2956c50c078840070b88044ac88a7dad44d98edce97967b5420",
+      "model": "c44e292f1627b444068113eb658717ec578e84cf7404b9ffdeeeb1c6c0b19558",
+      "finding": "mismatch",
+      "note": "Low brick hall and produce display replaced by a row of two floor shopfronts.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "307f8a0b6bb0131ae12194bd693f942ca5431e1e3da212f72ca938cbdbeb8de7",
+        "note": "The produce awning returns along the red brick side elevation with a display at the corner. Its graphics are simplified."
+      }
+    },
+    {
+      "id": "0034563",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2021-08-03",
+      "source": "99800b6063a62216e212d1e16171233ea92a3cca2c91cdf2abffce7b2645fdec",
+      "yaw": -0.9058248,
+      "photo": "2fbf01f7e7b8694baab90b944f369c68bf97cf4e4a8f424d79e17e535b9a24b9",
+      "model": "a5e147b72d986f474b97dcacecf3d72bd446fbe709bb4e8a50d067e83ac86282",
+      "finding": "mismatch",
+      "note": "Stop sign and corner traffic baked into upper wall opposite.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "7d55c8802b223578fb80f1b56857c60ca769fc4d0fb550ab87f61ea99df484f2",
+        "note": "The sign is no longer part of the restaurant wall seen across the intersection."
+      }
+    },
+    {
+      "id": "0031528",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2022-12-08",
+      "source": "dea9abd6bb09a5d43f33dea5e72da9d96ea62cecfbf889e392aab526c6ee978c",
+      "yaw": -0.5668955,
+      "photo": "fbbca65626f9c26598ec406c14401f99f9288364502fc0a93dd6454449441d19",
+      "model": "fed07b27b0f2514245ab2857f647035f92ee3ba02badf5bbf8cc3acfbb8d9712",
+      "finding": "mismatch",
+      "note": "Cream cornice and shaded display missing under flat pink bays.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "a1e6a603305917692e4d453a982e506a08a0f805c034c295e91bcf0f7993f5d5",
+        "note": "The pale oriels and striped shade remain visible between the black sign and the red bays."
+      }
+    },
+    {
+      "id": "0093735",
+      "segment": "4153000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2022-12-08",
+      "source": "166a9cba9baf343a20b4fff902f237a5de73c5da81e3adb812027c1315836577",
+      "yaw": -2.3161132,
+      "photo": "8ab593aa85f715cb75979dd8abe9a76be03582e7d15fece0b8329bddcf1e78d8",
+      "model": "1bbfe77f730434c474ec994116d9370c4d0c84a61a21ca841d1a6bd922c3384e",
+      "finding": "mismatch",
+      "note": "Recess and dark restaurant canopy replaced by full height bays.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "332a34f99fa62761b531c3f2eb24c5d29092c5ea38f00b79fe5d6675fab61a8e",
+        "note": "The deep canopy now separates the pale upper projections from the store. The next shop still lacks its sign."
+      }
+    },
+    {
+      "id": "0008761",
+      "segment": "4158000",
+      "baseline": "55d014285e48154842525a00a13db54dc5e67c5b",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2021-08-03",
+      "source": "0dfaaa5d8d20d189419dab79acd4fdd914d0cb45c7658898921b76f1040296b4",
+      "yaw": 2.2802052,
+      "photo": "8a0c3d7956177f30d077b4c8180e80e621ff734843b1a6f990b69329cefaa1a9",
+      "model": "82912c721e340b38c9f3103fd196c37dc806f1af380a6ec40a7d67da80d5bbba",
+      "finding": "mismatch",
+      "note": "Tall arched windows wrapping both streets replaced by boxy office grid.",
+      "recheck": {
+        "revision": "clement-shops",
+        "model": "baf26ad0085ab8ced18e25fefb403d7266a63532e15c9fbe5bcd1d79e6cd0205",
+        "note": "The two rows of arches join at the corner under a projecting cornice. The camera angle differs slightly."
+      }
     }
   ]
 }

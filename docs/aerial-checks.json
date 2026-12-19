@@ -1,5 +1,5 @@
 {
-  "inspected": "2026-12-18",
+  "inspected": "2026-12-19",
   "credit": "USDA NAIP 2022 via California Department of Fish and Wildlife",
   "source": "https://gis.wildlife.ca.gov/images/rest/services/Base_Remote_Sensing/NAIP_2022/ImageServer/exportImage",
   "resolution": "1 m overview in EPSG:26910",
@@ -8450,7 +8450,12 @@
       "photo": "70357d2df47f4a3124f439ada825c1677d65444763c3c8923d01439eb6710d6c",
       "outline": "c737ae86b49abbaba9a52234f6e9b05b0b78a9d22b5292d11e827b56acf5e80c",
       "model": "564e9f5d5e5f6c3a00565da09d77141e77b661c9784effd07232c892a23ac7d6",
-      "note": "Dark square patch in the north part of a gap touches a lighter roof edge. Unclear whether separate as in game."
+      "note": "Dark square patch in the north part of a gap touches a lighter roof edge. Unclear whether separate as in game.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "07b574c40a6c7de72bf737b78f884e19bbe6c9ca82daddbf13cd1c5b3b3eb180",
+        "note": "The pale cap occupies the same dark gap beside the larger roof. The diagonal shadow is shorter."
+      }
     },
     {
       "id": "0171969",
@@ -14841,7 +14846,12 @@
       "photo": "dcf4b50f1ccf0936b3f2db43e8557d5df31a4f94b00fcc0e63ffcd18ac17387b",
       "outline": "25789fc36f352d7c1e8627ac8d45f8ad12b441211f1aeeac350108892e1119ca",
       "model": "f014d8a18e6ec42f307ef9f61ebe811911d62a1ae4ce026831b729202d15133d",
-      "note": "Small square marks a light spot in a dark gap, with no clear roof edges to establish the modeled box."
+      "note": "Small square marks a light spot in a dark gap, with no clear roof edges to establish the modeled box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "865d08f90a34eb0ff716b2df20cce35171baa068e94e984fb43d0f4d867c7927",
+        "note": "The box now sits low beside the light patch. The former long shadow no longer reaches the wall."
+      }
     },
     {
       "id": "0175441",
@@ -14850,7 +14860,12 @@
       "photo": "46442d90ae9ab4a078f0750d9b19f5ba6605958ad180cc7e7bd1aa8be58af0d9",
       "outline": "2dc98b8f35c0ce3d23a02803fdd8227df7b689080abf0b06449b75ce9cad2cc0",
       "model": "31ad4ae1cabf4cd9c8d59f8a1f4973bd5c0bd7730d451adb90f35facb8dd2e82",
-      "note": "The tiny isolated raised roof at the eastern edge of the main pale area cannot be confirmed in shadow."
+      "note": "The tiny isolated raised roof at the eastern edge of the main pale area cannot be confirmed in shadow.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "2d2defd8fb97126a65b97ce0d7205e875c30ebee5a11c22ac237981749f7e5c3",
+        "note": "A small pale cap remains beside the right edge of the larger light roof with less shadow."
+      }
     },
     {
       "id": "0175576",
@@ -16022,7 +16037,12 @@
       "photo": "ba8007234925ae35572a494773de35f57792c7d067825a130a2ed9acbdb1bfb1",
       "outline": "8ae284a52926527c1ef37bda2e9a6f175471ed0e05d5648d034ea16f68bacdf8",
       "model": "4fa405ebf13879d80915bd6a6fd02cff08cfa009effc5930022eb8bc72931ce0",
-      "note": "Pale green patch southwest of the long shed may be the small square model. Edges are blurred."
+      "note": "Pale green patch southwest of the long shed may be the small square model. Edges are blurred.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "49800b80b30f950918aa4b5287c69339053824b98a03a245d0104f7fb086ada7",
+        "note": "The pale square below the longer structure now casts a short shadow. The photo is more green."
+      }
     },
     {
       "id": "0149048",
@@ -19526,7 +19546,12 @@
       "photo": "dc350f56fe7160c3234c7944d71fce331e1287f568eeeec0d90de9219312b72d",
       "outline": "c4adaf53bfa99f29f31c3844840167e683e4e1f22cec742715cbaa592c7d42dc",
       "model": "dd9e0ecca654c891afe6634dd63cdd9a429ae072256838bb4b65e3983b90e177",
-      "note": "Low contrast green and gray patch corresponds to little gray box casting long shadow"
+      "note": "Low contrast green and gray patch corresponds to little gray box casting long shadow",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "f698ca6eb6e965898517c0cb5d0746e3d2e4162e9d9e45f46c59deb10de79dca",
+        "note": "The diagonal shadow across the open area is much shorter. The pale patch contrasts with the green photo."
+      }
     },
     {
       "id": "0165154",
@@ -21511,6 +21536,2288 @@
       "outline": "36426463462323752e9427f330c7b0db718bab7d652db6a01d3cd8bc7e9eff97",
       "model": "c5873988f99302ee2ed04f2c9481beff2f0e9ded6782cfc766926f28b5d897e3",
       "note": "Narrow greenish piece spans a break between shadows, surrounding canopy prevents judging elevation."
+    },
+    {
+      "id": "0167773",
+      "segment": "2926000",
+      "width": 24,
+      "photo": "117af14ca786ddf3020b6bf72436f40f2b5f49f9d30f7b43187d7df94d27e3c5",
+      "outline": "2ea5dee60457a74d4c5038ccf13b2226a562e31010677ac030e22b8c885a3350",
+      "model": "ce4034278c9c9345ad14e281b5aca174dec23ac2e520eb41be383a773d3ca9b9",
+      "note": "Isolated white rectangle matches the game outline in green surroundings.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "157f3a6b2fd64f5a1ecc7d2772a9b91c87dc18283a145265e604b2d4bf1e8160",
+        "note": "Pale cap retains the slight tilt with much shorter shadow."
+      }
+    },
+    {
+      "id": "0176069",
+      "segment": "9457000",
+      "width": 24,
+      "photo": "0d78293d46f17e9ab4336358ae18ca95c0b68e2f414b4deb10d168be33657f58",
+      "outline": "6e1fbb37d97924fd251e8ea560f195228d345683df6b1b4eadd89f6c57019337",
+      "model": "860c8f2e6c8a6defe1d54327abb7246bcd74f87105eab3bf07d573b478634fe7",
+      "note": "Small outlined patch in gray green blur lacks a definite roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "dd1419e3ce6e658a4319397abeb226daa3b20df04f5b01ba4e801ec308abb543",
+        "note": "The dark elevated square is now a low light patch."
+      }
+    },
+    {
+      "id": "0172568",
+      "segment": "10419000",
+      "width": 24,
+      "photo": "70a8b83cda8b79364abb2b3876b82bba9c987cb1c48016adf38671823c97060f",
+      "outline": "0b232288ef220d82ce8a281214d2a65e17c80a7df142fa7c4646b41c97caf168",
+      "model": "262b39439f9d466ad3b2b346a38ba9001f375a9e343452f3df286596f7d647c3",
+      "note": "Square near a corner of blue shadow east of a long roof is indistinct.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "0bf24cc26d4804d357135ea2198aa4c3572c3f5e9756ebd20e04652011f31ddd",
+        "note": "Short cap remains beside the roof and no longer casts a long shadow."
+      }
+    },
+    {
+      "id": "0169737",
+      "segment": "10380000",
+      "width": 24,
+      "photo": "8310c6aaaab1e42a77ef8f1fa0108b4f6d1c1829a2afa857f48fc983dedbac93",
+      "outline": "e645b807ca8c6e9b23bb51acf982655d03519b5ecc1970f4d3b436ddfaf6aef1",
+      "model": "7ddcdfb2daac122942ce66a00fb856419150390aea015b1fcf895ba5a5b1f720",
+      "note": "Pale oblique rectangle stands out between dark and pale bands.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "3396a7c313df4e852cc85009a44654df60774d8928b8d4f7aed82b471016a835",
+        "note": "The cap sits low between the neighboring roofs and road."
+      }
+    },
+    {
+      "id": "0172655",
+      "segment": "3234000",
+      "width": 24,
+      "photo": "c7c6a184edb67a434190c9e6b56ba8967e7d8e26809e30b072c20077716168e3",
+      "outline": "c5c50a666412841f8e20f2ec186c6a9a10d6ce6c0d1a94a5c67b1f44e4b348de",
+      "model": "f636f7e5331067661718c223c8ac4d0ac753aa7f9253fa42a4ed60cb2cb51b95",
+      "note": "Faint light spot south of a gray strip appears tight against another roof in game.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "8018cbbc5a1e953834aa916e8260d319c8bae801ffbe447a57cb7267031a5b0e",
+        "note": "The lowered cap touches the edge of the stepped neighbor."
+      }
+    },
+    {
+      "id": "0171487",
+      "segment": "9489000",
+      "width": 24,
+      "photo": "ed18338d9cde3b4663cd037cac981cf9e78aba111bac6683ea1b44f45ccef0a3",
+      "outline": "e0c6803da6d78dc61c4f43f4c3893b48f06156bb7b8a6339df93028034c59c58",
+      "model": "68fa87b8080b36ec070ba730b9c1a583f65681493ed219deabc940b02ea8c99c",
+      "note": "A green patch near a light streak gives little evidence of the separate blue roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "ab5606163d7738c646aab6eb476c3766601d22b917f5df8468f5ffd61dbb4459",
+        "note": "The pale square is now lower than the adjacent dark box."
+      }
+    },
+    {
+      "id": "0176018",
+      "segment": "6148101",
+      "width": 24,
+      "photo": "edc0d2136b94eba97ae54bccc80f878641c1621234b1fe831742a0fb2442dba3",
+      "outline": "de1b0c187fc9b0e83aaa7e760abb5769f0df1189e45640e2f830335062135c7e",
+      "model": "5d9666b0b60b4e7252a5ebf98cf236401ae71f1884706e93084dfb71a3e49064",
+      "note": "Tiny outlined rectangle on a diagonal dark edge lacks sharp boundaries.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "b35c3880d14bf8a74590d9dbad1b3729fb2f413850309bb8e16aa04462a67806",
+        "note": "The short rectangle is visible against shadow beyond the joined roofs."
+      }
+    },
+    {
+      "id": "0170356",
+      "segment": "12939000",
+      "width": 24,
+      "photo": "e1a03c897355441828f8322c87ad222a84a09819148bce3b4a76609af92e797c",
+      "outline": "ed0f7c75530821a2dc08d956c559d4ab0959d5108d184d683b044c19cf7f3b36",
+      "model": "6461b5f0e884117bb0faa8db3e7f7db4262118d2c5120bc42e7d0d50bfa50bbf",
+      "note": "Narrow gray strip beside dark vegetation may follow the long roof line.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "fd3774f34236762be7d6e34a643643feae6ab5b69339ab8ccc077a20eef144b2",
+        "note": "The cap preserves the diagonal above the road edge with less shadow."
+      }
+    },
+    {
+      "id": "0172034",
+      "segment": "4949000",
+      "width": 24,
+      "photo": "2e90034cd247238aead4a51ec72ee3698224eef6c7bfb13947372afa147a239e",
+      "outline": "fc792f6e33dcca29bdd6d384999cbd3a4262bb788505a5ac4b8c4c050edb3b48",
+      "model": "e7ede8f90c6aab42a0de1631bfaeacda80f023c59a0d01fd7528f8bbb6dbb48f",
+      "note": "Foliage obscures the separate brown oblong west of the larger roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "5a39c535f1ec4771d840e86b246d48b38aaf396a69f2101179de91031d187e73",
+        "note": "The low cream oblong remains separate from the eastern building."
+      }
+    },
+    {
+      "id": "0174143",
+      "segment": "2095000",
+      "width": 24,
+      "photo": "dce739561562cf650e9759657a010b9753593d6954935fc38e8c8d85b0b33008",
+      "outline": "cd8f537f618f9d34709ea4b9248eda13f4a721570893e4c74a47b75a1e49351a",
+      "model": "505c3b42f1b2ec1a495748a1fb62c13678d321f7b217e06f8a87c49c18970f0b",
+      "note": "Dark shadow between larger light areas hides the little square on the road side.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "d13b370a6deb8a5398c1d37be4a1bead4311b0abb352e746c641f0270914289f",
+        "note": "Short cap no longer projects a long shadow onto the road."
+      }
+    },
+    {
+      "id": "0176080",
+      "segment": "4462000",
+      "width": 24,
+      "photo": "9c1d78db0e411e83a81f599cf8d8492113af07079c6eeed57d7c55e3e70e4b3a",
+      "outline": "b928685a6c08b36093d9402ec339532874a39514953a1ae598971fd2f5d9a75e",
+      "model": "2e0a989cf2a6b82a3da0235d59e351671d42494473696715368a7dce4b277a23",
+      "note": "Gray spot beside a dark roof edge hardly resolves the tiny front projection.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "d35debb0b1bec2309a80ba1f7dab8384d99fd8f614c269ae09dba13f6be2e132",
+        "note": "A low pale strip remains by the walk between the trees."
+      }
+    },
+    {
+      "id": "0160837",
+      "segment": "2556000",
+      "width": 24,
+      "photo": "a602cc881b35cf1142747e4be56141c74c6a77cb7338fc1f5269a19c55c6bafb",
+      "outline": "fe89c90380b881d9ec0db7c39219688b8740b2915fdde21295ef67aeb5b19583",
+      "model": "1902d0ca5d2879016c65e616b51b240330d2261542c66b69280671c3ac6e56e1",
+      "note": "Broad mottled gray patch in greenery has indistinct corners compared to the raised rectangle.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "b8c184420e11094bf0e39e8678e504c199c6b294b353de7c73702e17e9e99202",
+        "note": "A broad light cap lies low in the open space."
+      }
+    },
+    {
+      "id": "0169259",
+      "segment": "2537000",
+      "width": 24,
+      "photo": "09999015af721fd13abe85f744f7d070bfac40a3c9095b055ba094df424113e7",
+      "outline": "f418754d44cec2fa56c1f419ff2cdddca0b752722a202790c124d70b9012609a",
+      "model": "6cf7b3339b2ccb6d662352f600c674019d9399514c0115ba40df0daa0662601b",
+      "note": "White rectangular patch with green on two sides matches the isolated box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a34120f365ac1a8f95c0373da72110518951cee4d34f1e6376db15be9eb5dee9",
+        "note": "The new cap keeps the outline with a short upper shadow."
+      }
+    },
+    {
+      "id": "0174634",
+      "segment": "2538000",
+      "width": 24,
+      "photo": "14629449a0a6c5e15ace0b30c9b776afdb17e8cfc4a0eb0e49ef4d5345f4764c",
+      "outline": "c9ef76bb52ec4e3bc0bda3e0f499ae8429eb4010fec033914da63dc9c59145ac",
+      "model": "6adaf7c175c5b5c8958a515efc2abadcdcf240c982f5fb9424c2fc4a842ceb20",
+      "note": "Small dark patch at junction of lighter bands gives no clear separate roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "c95ed5aa6b1a2f548e9851d762fe22827fbad2ee8ac8d15d50dcf9a0999d16e7",
+        "note": "The right cap of the pair sits close to its larger neighbor."
+      }
+    },
+    {
+      "id": "0175000",
+      "segment": "2538000",
+      "width": 24,
+      "photo": "bf341b506eaea2fd04471a84687ad4bfef3d6e069be5b8c344a9ee051f4f2033",
+      "outline": "a94d0dd0aa2d5de588e1539ef343022ce374bbc75f1b98a99b4d6df3c0b83bf3",
+      "model": "fb7949c233e393578bb0f2241b38fa9c20e070bb3392abbe6a4d117bf63c7faf",
+      "note": "Gray spot in mottled area northwest of a diagonal bright roof resembles the left box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "97896be60c5641747e2edd041d7f30db2eb0e8765e82e7ca7c0483fd082c558a",
+        "note": "The left cap of the pair stands low beside the larger roof."
+      }
+    },
+    {
+      "id": "0172405",
+      "segment": "11129000",
+      "width": 24,
+      "photo": "7e2ffdeac62f26e516e03212111ae99b48dd9e80e18a818d0e2b65a51d529528",
+      "outline": "d6af3d4a4508ce73a05e9182ac9207d80cc6941db60c8afc0677027f53044e42",
+      "model": "0b6b597206ad3937d45ecd9b433812b0ed8bc6ba3d9ad338b290033f1ff0a368",
+      "note": "Pale spot southeast of a light oblong matches position of small blue square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "0bc9471b53c75db559441a2ac42b310b72f6bb12b5257c36dc6e0207c8618cc4",
+        "note": "The shorter light box still has a gap to the longer roof."
+      }
+    },
+    {
+      "id": "0167741",
+      "segment": "4462000",
+      "width": 24,
+      "photo": "64d6edadc825d8d95d60363a3495a2280b7bed17db13bbef57879f84078cf3d9",
+      "outline": "1f3d1b2d50a1add63ec45ad24b3a0cc57d52e4dd4d31c003b9f0d751627701e8",
+      "model": "8656ef4d14955e1fc3ea6696bc544fb8e302473d2fb19d29400ace45231a5f9e",
+      "note": "Long dark patch in blue shadow has no clear boundary on its west side.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "3ba46b606a565aaa878578631b43ee97ee5a874f0ce94bf59871af4ce031d923",
+        "note": "The light narrow cap keeps its slant but stands out from the dark photo."
+      }
+    },
+    {
+      "id": "0172417",
+      "segment": "10253000",
+      "width": 24,
+      "photo": "660da3f316598e2ff59af4260ca78b73c437fbc119f990a2304a28b20fe74606",
+      "outline": "21be0b4bfab46494b10ffcba8e90d997bacd6a82699c66d7802283a2cb620511",
+      "model": "937575987b569f3c6faf4bf181af0980427686ca4c924e7e753eab458ade0046",
+      "note": "Light square in a dark gap near adjoining roof lines contrasts with dark game top.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "6e26605ab13dc091196ca861212aa3e2e233571c424985ca38a583c69e530cb2",
+        "note": "Short gray cap remains in the gap with the same orientation."
+      }
+    },
+    {
+      "id": "0173944",
+      "segment": "8608000",
+      "width": 24,
+      "photo": "0334bac34d8852ecf9809a697858d03dd69bde7142b69135ed0d65d182732ab7",
+      "outline": "fd2c50f4244851346a23223d19c5ca9166aff6d6c41ce80ad54507e42926b572",
+      "model": "61285bf0af245ef5896b5ed3faf2892e2fb6c9e389b42f1f9c80fcaeab30f64b",
+      "note": "Greenish band beside light roof hides narrow dark game projection.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "da6fe1f76b18c82bff1ff0eb98158988da215b9c11518176bc962cb3abd50e00",
+        "note": "Short light cap now sits within the shadow of adjoining roofs."
+      }
+    },
+    {
+      "id": "0175376",
+      "segment": "8608000",
+      "width": 24,
+      "photo": "2c61f10fe664c69b7eff9072543ca14bc3c5cef794b2b2f57a6e369f57f2b640",
+      "outline": "8789b5d422469c4d4de10c36efb78bf36fb278689d31115f47aa72c1bff92bf5",
+      "model": "013352e0002fc4d32bb537c362d648de64dc239294ed5571e3ba15b7bd7a655c",
+      "note": "Low contrast gray band gives no sure edge for rectangular projection toward sidewalk.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "da136ae07ffbbabe5099351a9bd004a1aa2ebdb226bea82bfccc4f384d892819",
+        "note": "The cap ends behind the tree with less shadow."
+      }
+    },
+    {
+      "id": "0170583",
+      "segment": "11128000",
+      "width": 24,
+      "photo": "c9d8a9729de631f2231458859d148aad85046d32889036040d12a869338d9c53",
+      "outline": "ab3e70f0941dd848bb0440af137de90cc769bafac4db534b7422639ac14726ba",
+      "model": "0fffd60219a792c9eb15e880233f1440fe292a3d4c0d9969ea176bc0f7563c04",
+      "note": "Two light smudges in gray background may follow the modeled L, corner unclear.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "ff445ffdbfca15efbd6c4fb214f440793b343e2142567d9049dc73bd348240fc",
+        "note": "The pale L still has both arms and a shorter shadow."
+      }
+    },
+    {
+      "id": "0172530",
+      "segment": "13020000",
+      "width": 24,
+      "photo": "d09d06ab3edb7f7714eabaf9e1c84f3a5a83410a680723e97afdce4a19d20b46",
+      "outline": "b6991771a8185480195a143cbd16d6b19ad8ea2bbf4a498b7ca58f8bb41086df",
+      "model": "862b785de34cac1dc6ca7bd08d7b6995dacc745fee447a13607acbb68657a8af",
+      "note": "Brown area at southeast of bright patch is less distinct than trapezoidal game roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "df07b54efba54115a18f18d063d8ac2c78a07c8f8ca7e3c7c2b4b0147300cfbd",
+        "note": "The pale trapezoid sits against the larger brown roof."
+      }
+    },
+    {
+      "id": "0161575",
+      "segment": "2598000",
+      "width": 24,
+      "photo": "1dbff026ece2d97ec35caa266943a735eef5640fdb4dc18bc56d8afd41e54c1b",
+      "outline": "5ed6991dbfedab3b1e4c7f3020860ae4e93028733365bbf0ffcdf6075d02c249",
+      "model": "047af1929dca5c0cbb590e20b749a39cd14e90297ecca97db3a8df93ae6d79c9",
+      "note": "L-shaped outline spans light gray and darker strips at an adjoining house.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "53e8c5b37ded808aac59abcae189e5671f6d9a2c231dd6ebca49578c7925dab9",
+        "note": "The lower two-tone shape no longer covers the neighboring roof with shadow."
+      }
+    },
+    {
+      "id": "0170107",
+      "segment": "19838000",
+      "width": 24,
+      "photo": "da12da7d9d215b14701782c76709e1543108e232a614d48a9a1a40e14e2ea507",
+      "outline": "62fab0f0ae7deb17a1d8ca5486e74615019c2bfccde2ea30a2b717e75684357a",
+      "model": "a08f932b2b58d98f22bf819152cba98ae25edebafba8e92dbb6577a87fcc2fa7",
+      "note": "Light spot near diagonal edge in greenery matches square at street side.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a17ccc2aa213832f17acaf52b77adbad99bc90226d2622678c9fd369757a757a",
+        "note": "Short pale square keeps its roadside alignment."
+      }
+    },
+    {
+      "id": "0169568",
+      "segment": "11476000",
+      "width": 24,
+      "photo": "8bb1f48508c6dc7246896e1ec6c77fcbdaef6032cd1a40340c009b41224bbef1",
+      "outline": "8676adb28b4fd616b4e00f22446f97a13e6a52a5adcce7678d53773f6137dc03",
+      "model": "e2b10c771abd7b2edeb4e5de7427ee0aa5d8e52cec518cd4e13523c7ab724f57",
+      "note": "Light angled area in a narrow gap appears connected to the adjoining roof at right.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "6b86f00de3dd76384389fccd05af1edb6c02dd50dec9ecc990be161173f5783b",
+        "note": "The lower cap still reaches the southeast wall."
+      }
+    },
+    {
+      "id": "0175092",
+      "segment": "2247000",
+      "width": 24,
+      "photo": "cc52a3a4ee6efb89553e221de4637db6f223d4aa2de7034a7bbfa3b57e5b0363",
+      "outline": "8865b4f664614996d91212fb4e2fdab97b8ec46c40865cdabf0feffed13735f5",
+      "model": "c0996ccc1ea37d64b65f5a6647ef367eeeb48133251c7057a783b44d551ad93b",
+      "note": "Green-gray canopy obscures small dark rectangle in the open courtyard.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "dc32290ae992e4e77c2250dc1963d7cd0d40c320c7d85ed47f59184559d2a4e9",
+        "note": "The cap now casts a short shadow like the other box to its right."
+      }
+    },
+    {
+      "id": "0172089",
+      "segment": "9453000",
+      "width": 24,
+      "photo": "c9ffecd36f0cd18133f974fb4058577d79c089992b882c783863f0ad0e86110b",
+      "outline": "964cd41bb158b8251ff04645c0589aed1185566bbffbefbf18c4aacd40a12d46",
+      "model": "c8a542ed3ceeb3b8982b37b40c064d8dec567c810b928c12f46fe48b28d31f68",
+      "note": "The pale rectangular patch between roofs has softer boundaries than the blue box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "bf3c11c03a1516a083c5831560cd33bafd9e95cb9960328a942a8054830b5c65",
+        "note": "The pale cap remains isolated with a much smaller shadow."
+      }
+    },
+    {
+      "id": "0173926",
+      "segment": "9453000",
+      "width": 24,
+      "photo": "3d717e5657acdcaffa0c47f8186d7a52afbce0157bd9e71228c5792e39c62416",
+      "outline": "8c41bc209222c6621ab9b95b15286819d5f011a4cffc295fb352c51ca04163ba",
+      "model": "76b6adb0130daf7c44a37a3404cbcce56108e27b556f8aa9b4ceedd7cbdf81fd",
+      "note": "Dark strip in a cluster of gray roofs partly obscures the angular blue roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "db47c970b03f660f74ac0436cb8bc5bcf0e9dbf6af62d175d004feb713adb640",
+        "note": "The short pale rectangle retains its rotation in the gap."
+      }
+    },
+    {
+      "id": "0176251",
+      "segment": "2704000",
+      "width": 24,
+      "photo": "717e69fbdfb2a0218f87d612adf585b1221a081f5b40e057c120a07b6bc6a2b0",
+      "outline": "7efb9a1b89ac0df7d91ba378b8f4a1768714d435f2d179fc99ef4bad09b8ad75",
+      "model": "28da4543b8eca47ddae0cf29c5253e465389b208293929426f130c4dbefc2171",
+      "note": "Brown mark by the edges of two white roofs does not resolve a separate box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "1b17e3b1e6d98c7e6a3d808dd74b6248ec28944e1baefcf2d2162f96f4cb1d6f",
+        "note": "Tiny cap remains within the larger building shadow."
+      }
+    },
+    {
+      "id": "0162410",
+      "segment": "8792000",
+      "width": 24,
+      "photo": "545be425217a1bde38f11455f5c6d6ff2ae326bf8c06fd0740a1a2174dc00c45",
+      "outline": "36fd273599265f3c7db6d3ca7d034eab4ea38f79ec4d830577106bf1456c55ad",
+      "model": "9f964360568e908e418df7e008f5058fac6cb0071de8e6c027890f9758654ea3",
+      "note": "Long light rectangle beside greenery matches orientation of brown roof by lawn.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "d4306771efc878c0ff4d7ce13ad429c01cfa5231156455c0e9207dfddd78815f",
+        "note": "Lighter cap fits the diagonal strip and casts less shade onto grass."
+      }
+    },
+    {
+      "id": "0167705",
+      "segment": "6663000",
+      "width": 24,
+      "photo": "22ae595477fdcd352e2ae40171ff53a68f46d73f51b85465fa39db82669c10c7",
+      "outline": "36ceda25c46619da0e94dddfff9e59f7c75e3038e88d559d85e3cb8aa7aeceaf",
+      "model": "7da10c6e9e518d7c611448f1492dba744e4016bc062bc9bd0858e678ade5f050",
+      "note": "Faint blue trapezoid beside trees resembles the separate angular model in the gap.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "0c792cd721b4719c89b2e06bfe835de35912c6a09225941add2ec90320d7ff77",
+        "note": "The short pale cap still has an irregular edge."
+      }
+    },
+    {
+      "id": "0173147",
+      "segment": "11133000",
+      "width": 24,
+      "photo": "6704157024f237331d40134d43806e56149a83b993d9b067ff1a7db2d2408707",
+      "outline": "85b89b637182c6e450f5a15cd80ee684a4473518c7c749d5f8280bdc031dfa2c",
+      "model": "b5569c46cc4ecabec16bad10a1887298ae8814e4d3334ea690a022d8fdacbcf4",
+      "note": "Small light mark beside diagonal roof margin has no clear separation from larger roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "dc6961cda2058fdabec4ea3170090d47307dd04a65935886bed2c61fe5d5eb03",
+        "note": "The low cap remains beside the shadow edge."
+      }
+    },
+    {
+      "id": "0170983",
+      "segment": "10773000",
+      "width": 24,
+      "photo": "2c196c9f9a81f4abb89e7f4032a05417eab347b78c417cac84e93150608dac44",
+      "outline": "e33f4bcdf2348a66c6ee40523d8e83acfd49adb3c87136e304c268560436d66c",
+      "model": "df953839dd141722752bbc39974756ed2a75a8aaf26d60c43666d7452b172d49",
+      "note": "Light gray square in brown surroundings appears less distinct than raised square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "8993c5e4aab5f956d943e0fffb5beb63b05a6c64ca7228bea6457e292349fc03",
+        "note": "The lighter cap sits opposite the longer dark shape, casting little shadow."
+      }
+    },
+    {
+      "id": "0166490",
+      "segment": "6596003",
+      "width": 24,
+      "photo": "a0957aedd7b744f961b6c2a198c83eb38e3d1b2fa89ad3c7162c85787c535563",
+      "outline": "1305a6918d4146e145c5be8b9acc69f2428158a873f9cadc8f27402cfc15c6ad",
+      "model": "780073d539ae8deba72ed35c543ca83e06a003954d667cc1391fa8a38f6c3e8d",
+      "note": "Dark L area between the light roof and gray strip is partly blurred.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "b053f284b57b3e8c4b04fcdb8da1e6ccc2b0483e8da24a4215322b2d57b417bd",
+        "note": "The L remains low beside the walk with a lighter tip."
+      }
+    },
+    {
+      "id": "0172488",
+      "segment": "121000",
+      "width": 24,
+      "photo": "5797030067e7c0afdacae13acd32fd6591e5ceb7baedfe4e6411af44d9e4557e",
+      "outline": "3e40c4d7def8eb9d35fc5b1360b852bd17ec2b18d6735704ab99160b9af52cdb",
+      "model": "cd7a67c152e9f7728beb69207d166b84228df6cf1bca3e466383e0aad989be31",
+      "note": "Bright square flush with a long gray band matches the small side extension.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "698e6b5a61b68791aa40bc9b85ed5d5b31e1e1a0200d0b415f8ecf61060562cf",
+        "note": "The cap stays against the larger roof and below its eaves."
+      }
+    },
+    {
+      "id": "0172527",
+      "segment": "2420000",
+      "width": 24,
+      "photo": "beb163e66a68e9e6b4d1be81258888819357599ce78615d3a479d88822438db3",
+      "outline": "fbf55784958c8306dc1b5f0169b37f56769855a7567bbe39b3b8ac72d6ee85b6",
+      "model": "1f1d3340628dbc115a9b9376da435785c3b248819cd6f040965c917f8bda2ef9",
+      "note": "Faint patch in low contrast area at west edge of broad roof lacks clear boundary.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "42515e5ee4717781d37faf676b6fee6a4a514b7c6f16acb0778a16a9732adb70",
+        "note": "Light cap stays at left edge and no longer stands above the darker roof."
+      }
+    },
+    {
+      "id": "0174694",
+      "segment": "124000",
+      "width": 24,
+      "photo": "c1625bf6bab346315cf95b54ef93accde362700259bc79fdc643d9eed5b13ccd",
+      "outline": "0bc528d7b4d3f101d2ae0d904b7f51e5a0238918e63d6363823e81295a70c368",
+      "model": "005f9c6d4bffd4cec922bbfa551029dffd4dd6d1b4db37646af863feee5296f6",
+      "note": "Short spot at boundary of gray and blue-gray roof fronts may match tiny rectangle.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "78a4ba21a079631f456ee28d45632523f28e952b55cb35f13a2a3799dc5645da",
+        "note": "The simpler low strip remains by the sidewalk."
+      }
+    },
+    {
+      "id": "0170005",
+      "segment": "12576000",
+      "width": 24,
+      "photo": "d9edb12a9f84a13221056c5da887cbd70c5129663617efbfa7db48b3767d1583",
+      "outline": "2842d49eff1b4d680b06e0db51127bf1fc00aae10bed75c207c00d28cf4ebf79",
+      "model": "d6403c5530f202e829deb43eaa83d2c14e6250fbb225cc028a27ee98708951b8",
+      "note": "A pale angled patch near green shade blends into a wider light roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "593e905da470bd7498f1750f2139d471b352c8fc4b441e1ffba5872cd4ee8164",
+        "note": "The lower cap still projects from the corner."
+      }
+    },
+    {
+      "id": "0160838",
+      "segment": "3134000",
+      "width": 24,
+      "photo": "d66aa490e13f8c2a107b4fc2ed2eb389e7b0c531a9024a09ca72c5063107a0d2",
+      "outline": "c4c1253231fee8ad6cf1fa4f286279a2157ed412fda6407050c8bf9c36f580c2",
+      "model": "70441672c3f912c4f13f4045a9afbc2988cd64b99e55d160893da209ad772d57",
+      "note": "Square outline with two notches spans dark and bright areas, unlike continuous brown roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "5f7cc6054c7bda5ac892716496e4b6c1ec0cc4cfc57ad0e329c4216e9b127459",
+        "note": "A pale notched cap sits by the eastern roof, internal variations absent."
+      }
+    },
+    {
+      "id": "0170059",
+      "segment": "3133000",
+      "width": 24,
+      "photo": "98f74ebaae4d1300d7e3132c52e22d72fd129ee90dfdd42490ef7ba97031b7c4",
+      "outline": "6f28fbd199a5406371ec66497340c754d43c8123945d08ca5278a130fad69448",
+      "model": "0d1ea416c989ccf674946ec6e1dfd860678a962fc9e087cc4c74cd90efa0237b",
+      "note": "Bright spot by greenery aligns with northernmost raised square in group.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "bd1ce9a61fb8685b9975bc50da43f13ebd2757742bc504ef33bf60393440e945",
+        "note": "The north cap casts less shadow than the middle square."
+      }
+    },
+    {
+      "id": "0175520",
+      "segment": "6694000",
+      "width": 24,
+      "photo": "b276ac3a342f0a3538e7acfab4147db615b7f8dd0d99cc4533ec434899377cf7",
+      "outline": "c498e48e07224ab57398771d3a8f3dcfa775f43b3665b075a8a2a0265baa421f",
+      "model": "a2a27815576ef7b052342e1fd16a9ef98a1c51ed666b2c113bbf4b23f658efe3",
+      "note": "Narrow strip at edge of large dark roof toward road barely shows on pale surface.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "f23f2c5df2d05958da2a19e7326c0700bb24885a65e1d60194c5cdab154676b9",
+        "note": "The long pale lip now sits under the larger roof line."
+      }
+    },
+    {
+      "id": "0175142",
+      "segment": "7620000",
+      "width": 24,
+      "photo": "07287de3bc48666ee14f464ce502a53e8d555ad5b6a8face6e747e2c912c22fb",
+      "outline": "95bceb6b84c04748e63671fdf981edb8555153a6158bb8b43a51db13071f5e7f",
+      "model": "df0ae4893e6f926e8771b681dc0e0de005321eefb1bc2ec235cb34d4a6ce262b",
+      "note": "Green canopy hides the modeled free-standing dark rectangle.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "28e039a1d5bd6536981e058a6f8cda362daf98ab29656d699fa62dbec90f0184",
+        "note": "Low pale cap remains alone on unplanted ground in game."
+      }
+    },
+    {
+      "id": "0171637",
+      "segment": "8979000",
+      "width": 24,
+      "photo": "088c3fb49e11446d7ac5cac8ec996581107d306271bb679788819039a150c29c",
+      "outline": "d351e069ef6795c16552e8fd875f0c983efa3a4d7438f814dbbcc2614eb318b5",
+      "model": "742f0ba7d64b899d5292d67447e8e119ca4539ab0e19ad228fc0bfaf188ea73c",
+      "note": "Small light patch surrounded by deep green differs from darker game square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "81ef4ead24a5fb6f3e762efa4e9c81785069fde777d100bff2ea4178a35de612",
+        "note": "New cap is light with a short shadow and similar orientation."
+      }
+    },
+    {
+      "id": "0170535",
+      "segment": "3111000",
+      "width": 24,
+      "photo": "7019e29c84a68d876341f4b8d4eb1f48df020dd27d9b72e801f36d997336fd04",
+      "outline": "e262224168287026759a546974f9834e56d17024220fb517c3b0571e6593a709",
+      "model": "745a42fd6e269a61d2f87cfdbe122ec9c8cbc7140dd7614247fc71654490f021",
+      "note": "Dark taper between street and neighboring buildings has no distinct roof edges.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "712b6bb40252ecddd51063815e4209002b28407dee637c4c9f8121bdb0e96111",
+        "note": "The low trapezoid remains beside the pavement and roof corner."
+      }
+    },
+    {
+      "id": "0173982",
+      "segment": "6369000",
+      "width": 24,
+      "photo": "cb36e774547b493b4bcb295fd8e3163f36aa9e7341db9681148ec1c2678fb5b5",
+      "outline": "2af76fdb55bbffd8a3976b72856ba1a82e9f610d65ce2b9e40c4142c0018f3c4",
+      "model": "815b949d046b41cdb487782b45988c91209d8ab7b554ea7b76397a4065199b39",
+      "note": "Bright patch near green at end of pale line resembles small square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "fa56153388cd4bd6d81789d7967a55fffe2e12ff52de1c3619d160c4340878b5",
+        "note": "The isolated cap sits lower and keeps its orientation."
+      }
+    },
+    {
+      "id": "0171169",
+      "segment": "10518000",
+      "width": 24,
+      "photo": "c6d66871e75bb86c5b46ee2acdf297a34ccf269c0121726fd8595df4ccf2d8ec",
+      "outline": "08a9f2e2bd87b2553b8e9f7029ebd80db15f150d844fd74fba75e735f0abdbda",
+      "model": "355bcbab5d4680e67937f505f5a6104a8099f907ffe984bdb9a14008bdc83dbf",
+      "note": "Small gray square east of light wall in mixed shadow has fuzzy boundaries.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "df6625d4442c53ce2c464978578e29dad9ea31524f9d539d284b56da0fdc2ba2",
+        "note": "Lower cap is now crossed by the neighboring shadow."
+      }
+    },
+    {
+      "id": "0171851",
+      "segment": "12607000",
+      "width": 24,
+      "photo": "0dad13c950c92c6e215695782fed1f5b306501041f1367de6d06804d3bcf3c66",
+      "outline": "c7d7f959da7882062fdf15a3401dec02944a3d505830efaa71a01814e5d61942",
+      "model": "f015dfc68b47c08958d155b898c50a4930dff9a7ae8853d50082928917a4b490",
+      "note": "Light square sits on the southwest of a pale roof much like the small game box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "ab5b97792701d5303b5d03b488be60fe4129b7eb1848a421d9b1a991ebddadaf",
+        "note": "Low square retains the gap beside the larger structure."
+      }
+    },
+    {
+      "id": "0174939",
+      "segment": "9253000",
+      "width": 24,
+      "photo": "b945e17d7d81c5b1030829e8784561731c729cf4f6170105f18fd457e91499c4",
+      "outline": "17fc3c04971ed87be214bd136b8a4074e1255c09f8d6d9f404a2fe1733478e73",
+      "model": "6aee917d553ddb8a8c15a53d6bf4761331a9271e5a03f53a5631989c1f44de5f",
+      "note": "A nearly uniform brown area reveals no obvious raised structure.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "c97e0bfc57661d23245b1b0472800f27fa779865bc933bcc798c6fd33f4e96e4",
+        "note": "The tiny pale square no longer throws a long shadow."
+      }
+    },
+    {
+      "id": "0169130",
+      "segment": "11732000",
+      "width": 24,
+      "photo": "0d4f8b58333bdb814a71c60e1832dab99f9d2b88e265c274a32d82cb4e46aa6c",
+      "outline": "1052591b9bd8dd4fcf6d0371685eaa607d9563cb3f77d78cd5e3ed8b5db19c94",
+      "model": "36828332d1103ec7cb018e6c9adb7051d5e8d68c41bd8e9fc78a954d0f70bf9b",
+      "note": "Lower of two adjoining tilted rectangles overlaps a diffuse light gray patch.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a0b10e1c9d483439bca6aea9e540a4cde7fd0a16e4c816ca0c5b8f6f17548a07",
+        "note": "Lower pale cap now sits below its blue neighbor."
+      }
+    },
+    {
+      "id": "0172485",
+      "segment": "9072000",
+      "width": 24,
+      "photo": "af2f41e9e60b479f229d2db625caa33bd11746ae55be4041a57e33870ebe6536",
+      "outline": "9c18f2b5efe1ba82e964a3afe77bac79ca8978471ca63e3f05ebaffae40aaf30",
+      "model": "0ff78151b8ffb9396c18af0d75c3028c4138ed22fb00eda97da1231a560613df",
+      "note": "Small dark teal patch surrounded by greenery resembles the modeled blue square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "886499467b4566e8cdfb77974300d01babccf5f9f5df1085bcdff3ab07bc711c",
+        "note": "A pale cap replaces the saturated top and long shadow."
+      }
+    },
+    {
+      "id": "0169649",
+      "segment": "9070000",
+      "width": 24,
+      "photo": "d5defb16ebdf85a7ffabfa7e0b6a121f33c360729518300ee4dca1db7e0a59a5",
+      "outline": "5a23cef029dfd52f4708f61a1378c8f0951d0c5cbf6922a94d04c3ff79e84c86",
+      "model": "5890f6a03c45517174077795bfc5a24d007e9d1e5baf0b4b92e81181ddea5522",
+      "note": "Dark band between bright roofs obscures the outlined box beside the street.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "148c40c1ffce7420b83bbfb5c5bc0ae54a6c5e4f40b9bd320387535a58dfc873",
+        "note": "Low pale rectangle remains south of the tree."
+      }
+    },
+    {
+      "id": "0169880",
+      "segment": "3668000",
+      "width": 24,
+      "photo": "2a3dad31cfbb397f6c1287a0c1fd85498d5ad41cf6141ae25e871edc37bde1a4",
+      "outline": "b85b8a4722aadc79e9c411c5c5559d99b3dcbf5cf9bda4acfdbab86ed91d4e96",
+      "model": "c81c4f1a2b4d17e4504edb2e8cced5d42e212952e14ae720200a51aa6942c9bb",
+      "note": "Dark rectangular patch near vegetation is indistinct beside smaller light area.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "57ac11517ec2dda8b389925075aa8c228ce65daedd4d84c8fc668f224ada557e",
+        "note": "Lower pale cap still abuts the western roof group."
+      }
+    },
+    {
+      "id": "0173841",
+      "segment": "7693000",
+      "width": 24,
+      "photo": "f37d90ad54a9dc365d96f7b2251e41590f23e6038c0b83da801da8e859c08637",
+      "outline": "955df6fb3eb07ac6c31f3299bee3bfef4237e8c96acd429a1e6280635f11bc7b",
+      "model": "183a2c55372f612fc1a165cff79506b4194f5e6b8f30f4d2c51877f48b4bf8b5",
+      "note": "Bright spot in dense green shade close to the stepped building differs from brown model.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "5aa9ada15c0df0d78228f9fd3d1963dd704e51fba169667c645de2297cf499d2",
+        "note": "The cap is lighter and throws less shadow to the northeast."
+      }
+    },
+    {
+      "id": "0087547",
+      "segment": "15181000",
+      "width": 34,
+      "photo": "4c5b0293af97cba5b10fabd4dad27221ea70fb3564cc143aab488d3db20bcac5",
+      "outline": "4531f31f3932b94d6be109eac22679ef72a1ff867c029dcf7aa484ddbb15f046",
+      "model": "ba3172fc3afb182f6e2668252f2d7a58baaa7a5bd886479c9ba46c2fb1cebaeb",
+      "note": "Broad light rectangle oriented nearly north south lacks the modeled long shadow.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "f63a5b923e8c4086b12b1deb8b38e7cf925a845a98b19a138d1c29f46467c6a3",
+        "note": "Low pale cap better follows the broad light patch next to grass."
+      }
+    },
+    {
+      "id": "0165871",
+      "segment": "5975000",
+      "width": 24,
+      "photo": "a312548326b7e9390545cab7c7694f810c8626754282a576e0555ae80399aaf8",
+      "outline": "0d1500bea89788d552a11c6efa249d356d0b60e7bbb2a66dd19e2b03d5d0379b",
+      "model": "102af2fa6d730317ab5d50ace93e1d35d540433a13bb3ebb1e23d00d38698fe9",
+      "note": "Gray patch between bright and shadowed surfaces is indistinct near road edge.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "2e4c995a52ada60a30799e61cd8f6b6da21747fe463917ca99b03ae53edca800",
+        "note": "Lower cap retains the road-side projection, close to pavement."
+      }
+    },
+    {
+      "id": "0175013",
+      "segment": "9037000",
+      "width": 24,
+      "photo": "f1a5560b89819c9e6d2f0bc645bfc9639ffd61c64610c8ba4dc1c93fb77e2a58",
+      "outline": "5fc7ceb94755478020f91e76338b626a2543ae5084262e3583a8d773834b13e9",
+      "model": "275f79872909d4423acbc3dfa3cc47e3f94379440585f9c24cce3596a4e604fb",
+      "note": "Small light vertical spot in mixed dark area is lighter than the left box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "0800df856254c6a9f3a977bc66d16794690dd6e227852108b154bc4f43a0a6e8",
+        "note": "Low narrow pale cap left of two roofs now has little shadow."
+      }
+    },
+    {
+      "id": "0170536",
+      "segment": "9986000",
+      "width": 24,
+      "photo": "251d3d6480dfc51b204160f3741d4fd618b9897ffbc0c256d227c281661be72c",
+      "outline": "8d4b84cdab24e651f3f67a8b66de12fa8ca9338a42039a634e50788d249db9b8",
+      "model": "beead4095cb7f7640a6b45a46a85f27177a1efad6b5f601b8aba917856bedc3c",
+      "note": "Dark recess beside stepped pale roof shows no distinct raised rectangle.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "41627538dbac1d3a236c4d823b388605bd41aeb4c1a433f4a1e0411bb84bdbe7",
+        "note": "New cap is partly shadowed between the roof sections."
+      }
+    },
+    {
+      "id": "0176177",
+      "segment": "6229000",
+      "width": 24,
+      "photo": "af9a9caf0de821201b23b1c58ba35c22d3818f5835fff1b270f3219731c6e20e",
+      "outline": "1fbf32b2d54f6484565a3a76045ac6c29a8487277c85ca4dfb7402967724a1a5",
+      "model": "606b239f013b4a46a2df9019136b5cdbd1b30f7ef4791b6c42827d20ed13b3ff",
+      "note": "Long light gray bar is faint against similar paving and roof tones.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a3500553a5b3bbe2cf26905f8a528f569344ab20464ae2a2222421270fc94eca",
+        "note": "The diagonal cap is simpler, still separated from the roof to northwest."
+      }
+    },
+    {
+      "id": "0168905",
+      "segment": "9835101",
+      "width": 24,
+      "photo": "3a3e19cc1c2d6d9cd6fd1349ce777b6ae4b79becf7ecbf2a7ec56fde37c58cf4",
+      "outline": "c0d0c095c598a78dab64076062bb69b310c468a7d3bb858c2c28ae28bbfc12a0",
+      "model": "024ed5ce0bf9cfa078404c66191cd7dfa69e173127a4e3939ddb9e2d9350c8c8",
+      "note": "Dark shape at end of sloping boundary obscures the projecting square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "54cfca6a273ad77efa9422d6261e60669c95099f98ed8283ad98addb6b910ea4",
+        "note": "Lower cap remains at the end of the larger dark roof."
+      }
+    },
+    {
+      "id": "0171906",
+      "segment": "13286000",
+      "width": 24,
+      "photo": "b4072dd6fc022395b0393d7c6fbb430140ebcb495e2abbfc0951fd7a389dffc9",
+      "outline": "95808d98631fe49e71f838ff8d2fb8ca53a3fdd4ea4ad49cb5f3ddac825cac38",
+      "model": "771b0e323798a36934f05179eb94b0a114e0ec0421b0635feaa764636cde0c80",
+      "note": "White strip in shaded gap touches the light roof at left in photo.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a65d1c8c42268798b146c5659b913cddf4f2e6059b585b36ba2e4cc3dc7b1747",
+        "note": "Pale cap now sits low between two larger buildings."
+      }
+    },
+    {
+      "id": "0170885",
+      "segment": "4646000",
+      "width": 24,
+      "photo": "9442c9dea044423c1b6382216f253f4436790f9ee3648f0440e42f669ce848b4",
+      "outline": "174b08b2ef5b494dba518bbbef6bfbf1fc5b9f8310b0f10ee493bd181f610b39",
+      "model": "8a6bf4966dd686ee6d88167653674a1e14e7b145e0a1f5dbde72204fbbae2559",
+      "note": "Small bright spot by diagonal shadow band is less defined than game rectangle.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "3d53ea3e2ba8cef330baabf7bcc6156c63ad0999d914f3659b59e9df8c359395",
+        "note": "The pale oblong stands alone with a short shadow."
+      }
+    },
+    {
+      "id": "0176258",
+      "segment": "5635000",
+      "width": 24,
+      "photo": "00e253e0b2980779cd69f23b214412172ff576fec396b8cff30fc367a9f84ab4",
+      "outline": "1ee5da5990786ef8492b0b8d69f3cbdaf4429854b0807cd1f6c0117050b29e92",
+      "model": "1954bdfcf6d4630c9d25cc936ad704b106d1c3a89925d0a495509c0f2c073279",
+      "note": "Slim diagonal sliver by large pale roof has indistinct edges.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "fcbe7e488b9644e121e982c10e86fa534d6995ee4cff50ce7d21b0ab3f6420e1",
+        "note": "The lower cap remains against the roof, now lighter than the old top."
+      }
+    },
+    {
+      "id": "0176104",
+      "segment": "998000",
+      "width": 24,
+      "photo": "bfb4efe35a648174a6c35569a515e32267d539904c5a3ff5eb3864bb6b5c4f71",
+      "outline": "c061c3d6606e9e19f29ed99320e9c5f35f6d9ea509bd2ce5c757bd3b4f73bf15",
+      "model": "2298ba1e2e81ded784098bf6454b6ea6946c0df432dad18aa11e932c907960af",
+      "note": "Dark area in angle of two roofs hides the tiny tilted box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "63759bd9c4d093e62997196fa8627de1ada8bce04e90808d89ce00a056bfe325",
+        "note": "The square cap sits low in the same inside corner."
+      }
+    },
+    {
+      "id": "0168920",
+      "segment": "13027000",
+      "width": 24,
+      "photo": "0f6daf27ab72d7ac046b9e35b67ea52b242e11260f7a45a15490cb59eaadeaf7",
+      "outline": "f3a5ed24ebec72aa2a07eed45c8add78f25fd4c9bef60d331e0cdc24cb3f0266",
+      "model": "d0c08d29b6f7a52c71c458b2856292037d797f7f5bbc0dcc7f3f4188a263fc76",
+      "note": "Blue gray horizontal strip above the dark roof resembles the wider of the two boxes.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "8b22295e0b491dffe8e8d0cdb20363d2a83a607a5f49179689db8e4e3b479e36",
+        "note": "The pale rectangle has a narrow edge shadow and no high sidewall."
+      }
+    },
+    {
+      "id": "0174883",
+      "segment": "13027000",
+      "width": 24,
+      "photo": "e388b55054724ab9cfd756538d522ed4a039eae2a7f5a1c0eae0eda6c6525abb",
+      "outline": "95a47ce3cdcb11324301f2a5ecf0966f6d2e5fc3c5d5d4347081006bd9dce524",
+      "model": "98b083d27e7d5636fa7cee7a5beb897733d0b5ae45a1cb1acc1bcbbaa34468ab",
+      "note": "Short faint oblong in tan area aligns with thin box above the wider roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "ba7c8d66d8d19d8050b9248cb0565cc842ca82617b78cb682eaac307c539d3ba",
+        "note": "Narrow cap now lies low next to another lowered rectangle."
+      }
+    },
+    {
+      "id": "0175104",
+      "segment": "4654000",
+      "width": 24,
+      "photo": "cb2fd3607dc896009b01beea28e2973f212b7eaacc96826a13997f5f3946f11d",
+      "outline": "cda3404f30cdd51c409543bddc275777a8c1f7501e24d8b2239bc46a5670e386",
+      "model": "421cf4207cfd05230bde04f6ededee55ad99eaac153052e0ca80a669b9251e0d",
+      "note": "Green beside a large gray roof hides the little square to its east.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "ead017937f0eb0963164ec013a7291227b6c7fd304b683212328bd8b72bf0421",
+        "note": "Pale square has a shorter shadow and remains separate."
+      }
+    },
+    {
+      "id": "0175327",
+      "segment": "11573000",
+      "width": 24,
+      "photo": "65ca2f523fd691c65acc185df26705dd1482808b7d95bf543e003184d2c56ec0",
+      "outline": "6665318031626da60b328dd9cb260b1e4e5dbf3d163a0a66e25745188041fab7",
+      "model": "15684c34e41cb46551bb3115d208665f6127d9ac1636ad9e85021ddaa979f874",
+      "note": "Light gray patch among several roofs contrasts with model's brown square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "ba5b1eb9c2e747322209c2ec36f36cbf62bbb811db134e54ff27336dd86dd8b0",
+        "note": "The cap sits in shadow in the same recessed corner."
+      }
+    },
+    {
+      "id": "0174091",
+      "segment": "910101",
+      "width": 24,
+      "photo": "b916f41e5012c73883c60655848d3489bd9283b71ea6371b21b68ab315661ee9",
+      "outline": "8d8394d087bd87447d4780829fc83b6cf581aee4507a37f59b4df2cfef71f2b7",
+      "model": "763a81580f811a655fb766a4cee76051ad775aa534f6b6bf194393cb23901ae4",
+      "note": "Dark mark at southeast corner of bright roof lacks a clear outline.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "7a5f6953aae51f928d80882c80d10dd079b24ebdec86bdf395216e953e5c0a7d",
+        "note": "Lower square cap remains below the projecting roof edge."
+      }
+    },
+    {
+      "id": "0174378",
+      "segment": "2184202",
+      "width": 24,
+      "photo": "9f4f9e76ce9be50b44b96b9b80ec8c6628ee5599a845a0c9909be3b1e3323756",
+      "outline": "fbceaf3aaa821c65b64d2a1f41c2fe62fac509f7b29d3c991153723dc6597267",
+      "model": "a67c519abc71bf2123e7283f75c1716e9b9280182e3012245c549a40e8ee27ae",
+      "note": "Indistinct gray-green rectangle immediately west of a bright building.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "5e3f853a8974b4355abf5c7ba96fe391da8bb8afa927d232261ef55762d351d7",
+        "note": "Short pale box keeps a narrow gap to the east."
+      }
+    },
+    {
+      "id": "0167377",
+      "segment": "2904000",
+      "width": 24,
+      "photo": "4d1d2677d17ef17b9e6878a9b29725229dc2c998b21fcc3a27cb6ba7c55c92af",
+      "outline": "d136b0620a46994329db1871ab61ce945c0035cece638e59061e13bfa7563331",
+      "model": "5cecd3a0199ff9880612f6f607f6690ec67a3bf396e5202ef90a57a9c6151e5c",
+      "note": "The horizontal rectangle crosses light and dark patches on a roof boundary.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "1c5ceb160935b531107ae070d5cf7af01f9c33657201deafc9a9f9b6e5c9b58a",
+        "note": "The long cap sits in the shadow of the adjoining roof."
+      }
+    },
+    {
+      "id": "0169881",
+      "segment": "1374000",
+      "width": 24,
+      "photo": "547b59c61e2598fb529982fc56f85176d914d0d43b6280943da3166f6beb9ed9",
+      "outline": "7317fc040965f5e0af0f6fe04c3eddf2d29845a76e4044e467a13b510579f6c6",
+      "model": "8101c05bab83ae55ff7ba53c89c511c4916e47fe2540bf4c465b3d3fe3ef3240",
+      "note": "Small white patch north of dark area differs from upper brown square in pair.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "2d5d561a2d825ef8e135a8c8f922717930bcf98a809621e0a82d6cabda90ef38",
+        "note": "Upper cap now matches light patch better with little shadow."
+      }
+    },
+    {
+      "id": "0168822",
+      "segment": "1301000",
+      "width": 24,
+      "photo": "750b1f9776b0f75ab4b5d1f754afcf51198157309fc1815543081e6c7f178544",
+      "outline": "568b9ff2c1668da99e84856049a90fcc8df9823064a5a78bf611202abeef46c7",
+      "model": "9245296799d5dfcd8c29d6df6612c1fc597fc7c3da36a1e048e6440031f3c886",
+      "note": "Gray vertical patch against greenery may correspond to single blue rectangle.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "8f41b6220c7655900cb093b55ac1e0acd6a5f681ac1cbf1d0f5a46fbce1fde9c",
+        "note": "The low cap remains isolated in an open yard."
+      }
+    },
+    {
+      "id": "0173380",
+      "segment": "1301000",
+      "width": 24,
+      "photo": "aababc35c97e19f2ea30591d56d93cf757e59609f935f5bddcd1b7aee2d5b2ac",
+      "outline": "6c0c2daddd9b3f5fb9c7bf2706297805373c5d4a22b2af66535a8acd7efa241c",
+      "model": "7e205d45067baba26d003cb623d171facbdc2a90a5ad633a79b51ae5c2b178e9",
+      "note": "Long faint bar crosses from shadow to tan yard beside western building.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "3d4b57d0fdeea5879fa11bca5f4a4115f07411074d8face6dc1a43219ea33247",
+        "note": "The bar is low with only its western end in shadow."
+      }
+    },
+    {
+      "id": "0175794",
+      "segment": "1384000",
+      "width": 24,
+      "photo": "c0fbdc615c58bf7ada324b8c509170a28f4ca74966ebd3070ad191f38dede691",
+      "outline": "b29f90ef8cf2adf7655414ccf504f550872ae3122fa6a81049b23054ec661e71",
+      "model": "048b5ba665ea51ecace76e40c0d45b416d5ae32cff43114a551703174216d14b",
+      "note": "Small dark patch at end of a row of gray shapes is hard to separate.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "82d65c1330e25c284de1087a5724d1d65370cee12327c0cdd06b71058919ee22",
+        "note": "Short cap sits just southwest of taller dark neighbor."
+      }
+    },
+    {
+      "id": "0174771",
+      "segment": "1092000",
+      "width": 24,
+      "photo": "74789e1bc525bcdec22d820e47a16826b1032d4c0c585bf259c691745ef318a0",
+      "outline": "c4724f1da3ad47ad088763827c10f6174dd8f03e4d86c4b3b4491fa2d12e45a1",
+      "model": "4fcb7d5ef37a873217c67f79b27d8dde06fe08750cb2a896948486f267abd91e",
+      "note": "Tiny patch in shadow east of large white roof lacks clear edges.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "31643b261a5355a76872a22d0384c04e4e3f7b75b708294c537e88d9ff20c361",
+        "note": "Lower cap is much lighter than photo and no longer casts a tall shadow."
+      }
+    },
+    {
+      "id": "0171556",
+      "segment": "1218000",
+      "width": 24,
+      "photo": "7ac951627699555aaf9daaf386b6712d4363b51d87cef9b27df7bc9f0aa03680",
+      "outline": "9a1ca15a2adaa531530cf1801315f2e2649514d6d47dabe4a34bb397746a4651",
+      "model": "4be805bffdb2d2f2eecd071451edc55d958e15149df8a447bba5ca4221ff14fa",
+      "note": "Gray-white spot between long gray roof and road approximates position of small blue square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "25747609cebfda1612f208033056fddf11827318ff746de528af34bf9a34f5f6",
+        "note": "The pale cap follows the same alignment just south of tree."
+      }
+    },
+    {
+      "id": "0172973",
+      "segment": "1218000",
+      "width": 24,
+      "photo": "a950eb6e7b70552157c72aa4545f351f3bf634c5c69e74e7ba4bd772390e6997",
+      "outline": "0eff6c29a40f7e509a5dc00ea91cb24a33c5b084d45777bfe308e454d2bc798a",
+      "model": "0aa0e7b6120b41743c21d207beae151878dda851d4c6612fd6e67c64b06926cd",
+      "note": "Faint gray rectangle joins a broad roof by the street.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a801a6e976e091038a26f5a0f369eb558dafdeaa29d72625091e9695568b3ebd",
+        "note": "The cap sits below the corner and stays off the road."
+      }
+    },
+    {
+      "id": "0172456",
+      "segment": "1306000",
+      "width": 24,
+      "photo": "71cdb71b355dc2ef8066aa0e942f08e5f574e33892c18e01498e6b300a0a18a5",
+      "outline": "e4ff4e9736c346e37ef06facb08312768ae707cee7aee3e84f78c2f6ffd0eb45",
+      "model": "919d769f519cd834cef4a7caf77ae0a39ab6c8499681fbd8bc8427d8fe164090",
+      "note": "Bright square against dark shadow near southeast corner of a pale building matches site.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "879cb0006b41f814f8da9412f4c68fbf74818681aac5bd4f7ffcf23f1482db90",
+        "note": "The cap's lower half sits in the shadow of adjacent roof."
+      }
+    },
+    {
+      "id": "0175938",
+      "segment": "5375000",
+      "width": 24,
+      "photo": "e3a46e203fa517e55476ab3dd2e45c5bced8fe5023dfd2a254f7b61d372c9882",
+      "outline": "6f723a91aaadba32bad55c5f8ac18b973b28cf620023e66ce495282baffd4f43",
+      "model": "f1e72b4e3dbbf3186d495c500eff7407046e82e36840b65d400e5b12beba1540",
+      "note": "Short faint rectangle crosses gray boundary beside long roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "f3d43bd8ee527ac1dd21fa3a49af8123be4be2381c32b006c467238049b489b6",
+        "note": "Low narrow cap still appears at the sidewalk edge."
+      }
+    },
+    {
+      "id": "0162383",
+      "segment": "1626000",
+      "width": 24,
+      "photo": "31c94cb4f340e29e1694ad0380bd7da4e8c331ae6a8d3ff13e39eaca0a891cec",
+      "outline": "0041d54ac12c1974c0a99f58e88a7e9074ece67fd5521efcc48653d4b04a5926",
+      "model": "98a7c1ee26f7dac98097f259c41e26cad72a33fe04ab9a883fd3205b50e26853",
+      "note": "Tall rectangle straddles dark stripe and light spot unlike even brown roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "b6d18d91cdfa60ed06a09c836e711ac09d80b7041c2a26c3b50a6aa1a0da1d88",
+        "note": "Low cap fills full footprint, lighter than west side of photo."
+      }
+    },
+    {
+      "id": "0165675",
+      "segment": "1724000",
+      "width": 24,
+      "photo": "d1d3cd98d46fd8291d7f57734f469b08df4b38b395b728c8fc61a2f02dac11b5",
+      "outline": "6760e9c217879a64225f4b1137dbde4401af309b332ddf9b069a3d3b59c19e6d",
+      "model": "adade80a553127fce96726b83be29f5158ddfc6eece2268957e6f6fb8c485ae2",
+      "note": "Distinct light vertical band east of shadow appears slimmer than brown model.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "1afb05306bfd39895a79ce2b9b9a66216505c44388b704c8567cab698f3197ea",
+        "note": "Pale short cap keeps north south alignment."
+      }
+    },
+    {
+      "id": "0174690",
+      "segment": "5736000",
+      "width": 24,
+      "photo": "fe9530cb4071903eb75ff7788bce186d02bf6dad8cee28d514075d87c831bb77",
+      "outline": "3e926b18d0ec915be55d74c326a410ad251ba298ce419c206fe5d9fbb2fd257d",
+      "model": "33ebc3b9814b7b499ea6def2913a51371fad0db70385d02a8508ad1029a10af9",
+      "note": "Tiny L with part in shadow lacks a clear return in the photo.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "bbb34a915067b8d646164e0bde55f0bbbd54e6b130f459d62bc68857062f7566",
+        "note": "Both legs of pale cap remain attached to large east roof."
+      }
+    },
+    {
+      "id": "0162647",
+      "segment": "1705000",
+      "width": 24,
+      "photo": "fb6cef8b5eb34a61341f8d499accc73bc30141281c7b8ea5875a37313c243a93",
+      "outline": "527412572782afb56af814cc2ae51c0db0134ca6a404bc3417f74b10e88a47e9",
+      "model": "a4dcddb513e0b45742b476926bbfcc92c370c6c830545c55dcfe09d9fc40c0d9",
+      "note": "Long horizontal light strip in gray resembles elongated game roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "f24f32d33b51162eb41fec07b2cd247f941eb1d5cf9e2a4017ca8393680c98a2",
+        "note": "The low bar loses the tall shadow behind it."
+      }
+    },
+    {
+      "id": "0173494",
+      "segment": "1720000",
+      "width": 24,
+      "photo": "43fb3e79b42f0008bca0e2c98a2602ab5cf0780929adc1875cf84ee66365271b",
+      "outline": "03b24c4dbf9f9f1dcb1d21deea2715b4d69a989ddfa14a105a6afb36563d39a5",
+      "model": "db968d74cedaf0417ca9e3ad44aa7ebee6efe642bf437521a6c797bac2bb4bb8",
+      "note": "Faint light mark between gray patches shows little evidence of isolated raised box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "f81635c069fa6af673aed115d7c169e2214735fa788e502033a4cff63bd79514",
+        "note": "Pale square sits low with a narrow shadow at upper edge."
+      }
+    },
+    {
+      "id": "0173266",
+      "segment": "19853000",
+      "width": 24,
+      "photo": "0354f3821ae4255218f2b9ee79a0b28b371fb387802ea4fb011f5a97c9f7ba0d",
+      "outline": "a09b33668040e3100f7194bdaecefe28e22c6a1e25e82c1ebfcdfac0b8a9bcce",
+      "model": "7cb86ff8c7b6737ef13b992e59667e6e0b95fd41a6966b0a1e71acb70c0ce106",
+      "note": "Small dark greenish patch at corner of two bright roofs is blurred.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "ac5d718d5025b2e24a679a7ab62faba207c17e254679e4ebf622f5268f7ad66f",
+        "note": "The short cap remains north of broad white roof."
+      }
+    },
+    {
+      "id": "0163909",
+      "segment": "1746000",
+      "width": 24,
+      "photo": "98f9adc7bd8a834231333d946cade5e8dd17e8faa4aeaf180e3151f508babb62",
+      "outline": "11ad9709939015a31b1c633077b84f06e9e6755a4b549b1f70e60bd36e83e65b",
+      "model": "d5763153b86d178bb02014833e9f1f5237bb9c3ca83fd2738183362849ee25fc",
+      "note": "Horizontal outline spans patches of pale gray and shadow, including a dark central strip.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "12adba7d0fc90d125d68ee55cb48862536799705c8411de70047539491777fc3",
+        "note": "Wide low cap still plain with a small shaded corner."
+      }
+    },
+    {
+      "id": "0167016",
+      "segment": "8215000",
+      "width": 24,
+      "photo": "589f06d444128ec858a9618f1663609fb36aa769673459c9ce8d7d3d6fa2d9ab",
+      "outline": "611384ea30a70199081a79b5b51a1e7dba3107e7a81ab6ed066e0c7fcc631836",
+      "model": "b503f5b7691de357f9236f9f0b041e75f7e40ec54e3cf6f3d3369257c0955521",
+      "note": "Thin oblong in pale gray area appears north of a brighter narrow patch.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "ef562b3810be9ab6de6dc99e647704e804ffc665d837a8a41c6524326026d328",
+        "note": "The longer cap now sits low by the adjoining smaller one."
+      }
+    },
+    {
+      "id": "0168379",
+      "segment": "8215000",
+      "width": 24,
+      "photo": "4e8af59c56596fc61c8b0070b0f7f86c104dfbf61ccbab488043cf73663cf946",
+      "outline": "d1d34437dab03790036764c949e2abb7a48a07aa4b01ce25ca03ea540b403943",
+      "model": "270471b58280859aec30df9e787039e1fe4e8779bc66c47479b5ef01a7b2d739",
+      "note": "Bright vertical spot east of dark line corresponds to the second smaller box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "dd3ad99fcb6be096c3fa0c3546a2fddbac6f50bcdfa2abe0df7d22bcd97c6332",
+        "note": "The shorter cap is now light like the longer adjoining one."
+      }
+    },
+    {
+      "id": "0176276",
+      "segment": "1776000",
+      "width": 24,
+      "photo": "e8590af40545ecc0fa89e3fdcd1b7519bdbb20ac177350acf495500507a9dbcf",
+      "outline": "c893fc3c5ca79ac4d9476b054b7db93df128013c9680f72d0f2940670699c3c4",
+      "model": "0512c3744cd6d828b29557a20922ebe4c7390b96c4c00f07666350bbc99324e9",
+      "note": "Tiny patch overlaps a gray-green strip in recess of large white roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "2212611e4eb5f1dcae7c158a87bb323fc9b9675cf00dcedc15f459e63cc0bcd1",
+        "note": "Low pale square remains within the recess, partly shaded."
+      }
+    },
+    {
+      "id": "0175206",
+      "segment": "1759000",
+      "width": 24,
+      "photo": "9b5bb79327ee6fd973475ff5f0c53b00205a4731663329192ce1c653d613f8fa",
+      "outline": "337c89052aaa2bdece00ecb45eb7c3c119d44cfcfb281780b4c6fd68b4b8a66d",
+      "model": "a8db8b0a05d7b26bc25f932c903285c94913c92a555804bb5d976ffc4fcbbb47",
+      "note": "Small light streak in mottled gray lies above a darker patch.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "2b572294106a807e74b28e119ccf94606bbef0b6d707bb6f562e6f721af54dcb",
+        "note": "The short cap remains just above the larger square with a slim gap."
+      }
+    },
+    {
+      "id": "0175114",
+      "segment": "1838000",
+      "width": 24,
+      "photo": "4cc4be7e57501eeea538725324b353a2e4394f2801288b3cac6a56f656bcf0c7",
+      "outline": "c4dfc1c6842d14e9497bd577ed6df9675410d2594e530af2d1e8f06c65cb4ac3",
+      "model": "45ec1bf5dc3d138cce1821bf31fa93c9c3e592b4e90b9f6ddea5af66ab68aeff",
+      "note": "Faint upright patch among green marks has no distinct boundary by the polygonal roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "2a3f3835577b029b253a4c8521d8a090a0582f52a157186fec6d4af0dc2e9496",
+        "note": "The rectangular cap stands low next to the higher hexagon."
+      }
+    },
+    {
+      "id": "0174794",
+      "segment": "1839000",
+      "width": 24,
+      "photo": "d41b5e667654dd5bc2302fef2d51f841c04e1991f264f76fd29b85f7db537352",
+      "outline": "015d9edfed63a6a636383b5fc487681ee10e66ee650c10ae24c02dc04d58f796",
+      "model": "809a4d0d078da360c4dbcad01d08f1e24d16e4ffa42e5310bf71e4295df4b853",
+      "note": "Bright patch at edge of green area is more luminous than brown game square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "492924e4fdb638b93658b8d203620e95b92cbad0bbbd457dedc5cac05a0dfafd",
+        "note": "Lower light square more closely resembles the light patch."
+      }
+    },
+    {
+      "id": "0175170",
+      "segment": "1936000",
+      "width": 24,
+      "photo": "e607beef157a859d869d23594efa3f6c3527f805ad80f08a739035a3c5f24425",
+      "outline": "3e32db9face2e44378c016eb9a5f7eda7a82cf47380b54acd4fdd7d68234ba7b",
+      "model": "1e7a38651c09ab75090bbe5686cd2cc98b4e527e5c16892a0dec651d5110e616",
+      "note": "Small mark in shadow alongside brighter roof is hard to separate.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "69f573923e01038f0019e81aafc439caa4f53576844407c0503ad23995c5dc1b",
+        "note": "Low narrow cap remains northeast of taller gray box."
+      }
+    },
+    {
+      "id": "0171025",
+      "segment": "1918000",
+      "width": 24,
+      "photo": "5954e4eae3f3631f7a05b09d6ee65950b23e946d31458718f1fc9dab8ad73725",
+      "outline": "c649ec8092bbf95d5c1a2d1d35ddcb46193bd62ccb52b66bc4ed1b53bf2b35f6",
+      "model": "3e4aaeb2701ef133924f9a33b811ae5f013190ebcaa8776e286753367c91cbf3",
+      "note": "Dark recess at corner of two white roofs is uniform and unclear.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "2c23d066818da4c056aac0684dd57cbddcd02fdb72fd9824b29406eebd7b9821",
+        "note": "The lowered cap now contrasts with the dark photographic gap."
+      }
+    },
+    {
+      "id": "0174665",
+      "segment": "1899000",
+      "width": 24,
+      "photo": "6e5092fbc9bf1df02bce52c410603321380affca5267940c5e2632afde1333a4",
+      "outline": "755c30ce2ca5e8dd7da1e78ac18dd1a550bb4ddc34850631416dfa6f41c8f9a6",
+      "model": "93046e464a87e3f92e182a4d62279773a5d02b22f9f82fd9d28b05fda8968e97",
+      "note": "Small horizontal light patch against gray background aligns with short bar in pair.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a0822a0e461be27e567b0331acd55016af93dca1c923d5fb083f3aa66b9b214d",
+        "note": "Reduced western bar casts less shadow than the eastern one."
+      }
+    },
+    {
+      "id": "0169148",
+      "segment": "1953000",
+      "width": 24,
+      "photo": "019cc6320b51c755c0d1484da9e45cb0a72021d8c92f300459944734565ce5e7",
+      "outline": "500d26f64c8f2439e33e10afe68d4f3ffd0fb0c4a575c84a74ce6c7673400776",
+      "model": "984bc0b89ed3b21b02145abe2d96da5b1cea22e2a79ba7f0efbaa2970a599f2e",
+      "note": "Horizontal blue shape beside pale area has a dark left half.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a496a7641246ff33b889a83ba95331c00171a1b9d22d6f8c0b074d0cd676a381",
+        "note": "The lighter cap remains a short distance east of taller square."
+      }
+    },
+    {
+      "id": "0174495",
+      "segment": "1976000",
+      "width": 24,
+      "photo": "c84041355236cbaf3de9ed73e2c9389f10d67f28238718221707396bce6a23c7",
+      "outline": "ff2dfd46ccddf8724d4c814d50a3730373988a4b6a5eba82a81ff6d621b56f4a",
+      "model": "388f612c1a104ce70f6999ba93749b21337c58c9003034b38ebca1af0ead3294",
+      "note": "Small white rectangle among greenery is brighter than dark square model.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "d8b3c5793adbb91af18ad4d6ada0ac6031b451f61bb86d15dd967e8256cf9adb",
+        "note": "Pale square now has a lighter top and a shorter shadow."
+      }
+    },
+    {
+      "id": "0176116",
+      "segment": "1956000",
+      "width": 24,
+      "photo": "77a0d282add444bd0b094a6553dcbd0538b0b8a706e0c76bd45b3af225ad3ddb",
+      "outline": "f4b1906df4db8f283c0186322161a1e2893d664001f37a25264d1d64b6223405",
+      "model": "9259988a65f99ed39aaff8cbd2ac0993afd8fd51bd090178a7267a2ee45bd9ba",
+      "note": "Pale strip below a roof edge does not resolve a distinct narrow building.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "b6ea0714425775d2ef57df8c4a0ef2169203b239e41cf873a15968142512b3c5",
+        "note": "Low lip sits against the bottom of the notched white roof."
+      }
+    },
+    {
+      "id": "0162284",
+      "segment": "2005000",
+      "width": 24,
+      "photo": "db3f334ef77e839630c4c36135d76169ffc2f8bf2c3771be6660ab94ed8d5303",
+      "outline": "ebc6ee1f2a82b7b722cbd818537ba470ee9bd4a35708aa020c66cda9940d102e",
+      "model": "61e81327a01d187b8390303f1a532f7da7b89e2eec557bb7b3a57de159e29d8b",
+      "note": "Large upright patch in muted gray area has a dark border to west.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "24ce6fb06383e5a14324b8d5408be713778f384ef7cbb670cecbd961ccd8ff99",
+        "note": "The cap remains an isolated rectangle with a short side shadow."
+      }
+    },
+    {
+      "id": "0169407",
+      "segment": "1962000",
+      "width": 24,
+      "photo": "abe6757d8a69eea7568a5a9465448ee58d9b3ef4e96d5d82b82224951ab88207",
+      "outline": "397d295ec10170531a687657a30dd7c7a7c60e5213f54bf3d78885b55fd2fc4f",
+      "model": "2dc6e551cd2e4a77178490fb1355f46c50fb3da3925696a3504144d9ffbc0365",
+      "note": "White rectangle beside green area is brighter than projected brown game box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "5a8fa58d5ea865f0435f2c9ffa45fa126e3628264743c1feae6a2bba1e185826",
+        "note": "Low cap still near its western neighbor and partly shaded."
+      }
+    },
+    {
+      "id": "0170259",
+      "segment": "2007000",
+      "width": 24,
+      "photo": "3c3181b41f006e32e54e1ba14710fe0fa8d1992d96ba969149a539974ccafe4c",
+      "outline": "c5b8765bcc7f9b261ffb7fd9c82758a6393ac3186dad4620c12ee0d197ed9a6e",
+      "model": "49bd1b9b48a95edf3ac022f5b01f92ab375a44737b48df2f9db931a796f75f39",
+      "note": "Bright upright patch in a dark band resembles middle roof of three.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "bc2ecc47ce360c9ab67e7fd28261b46e2e84b77463cab3bc0c137c3020ddcf27",
+        "note": "Middle cap now sits low like the smaller southern one."
+      }
+    },
+    {
+      "id": "0175602",
+      "segment": "1941000",
+      "width": 24,
+      "photo": "1defd11f8c5bc53c4d146ccf65ae0ef00d8b4e156e846b2803153399ebdf3924",
+      "outline": "609a3295440d03916c3d7b39f83eb52826b1f148d0bb48e1cdd81c5fca2532c5",
+      "model": "053804a1f8b405ac32b3f579796d24ed43d7b2924ea25473a361a02629df2a6b",
+      "note": "Dark strip along bright roof west side hides a small box at junction.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "0bed0bfc6a6aa76dc75adad26b7c6d3f33ab2003ae96b544a1b8baa532a3724b",
+        "note": "Short pale cap stays in shade next to smaller blue shape."
+      }
+    },
+    {
+      "id": "0175830",
+      "segment": "1944000",
+      "width": 24,
+      "photo": "b95eec3465937464c5ef6a74b8f531ff0405a6abb40f2a89179d74b97feac610",
+      "outline": "39b85e7694ff4c477ccf8c9ebbe56ad88db10f5aad1a37a78469aeda425ae182",
+      "model": "5b9938c962cfd20c56b37e935cf1e69a62c9f0fbe805d62d7c15d0aa98220774",
+      "note": "Pale-gray patch in roof recess lacks clear edges.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "f1805446e2febb24942a84bd71498cf14f5e695ea3a53261d3bc05b984a74c80",
+        "note": "The low rectangle remains tucked in the corner with a second cap to west."
+      }
+    },
+    {
+      "id": "0169817",
+      "segment": "2022000",
+      "width": 24,
+      "photo": "d69a18f2138361fefca9a09661f2f038d7aff9737e1df99fc11333c794e83b90",
+      "outline": "2bdbbba85f232f36a3e1b1fe581bc027c6966901534cb8bdb4009300ba2673c0",
+      "model": "dad1dd8ca37195cf9711d7e90882c23c28bebb4252a5bdf82e257b236fbf9070",
+      "note": "Square over mottled brown and gray looks less distinct than blue raised roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "41819cfe8d31bef166b9593925802d46d9750220ae2366b0316a5dfe31d99f2d",
+        "note": "The pale low square remains detached with little shadow."
+      }
+    },
+    {
+      "id": "0174888",
+      "segment": "2000000",
+      "width": 24,
+      "photo": "d84d82c20f8f5538da6f4441771f4df9b0fa9dfe2a02b914687c605e1ea5838f",
+      "outline": "99028c9153d436724597f420bfcb25401dabcddd6ae528015279c4ddd2a45482",
+      "model": "bdf995e308d8a3dc5861d5c478b30a5a5406bd22fdb750f71f5c99210c437ba9",
+      "note": "Thin white oblong on a pale ground to the east of a larger roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "0b13a18f64f86c3515b429d0db504a87c88e825924ae0935a53a789df8ad57a7",
+        "note": "Light short cap is partly in shadow beside the broad roof."
+      }
+    },
+    {
+      "id": "0175606",
+      "segment": "1979000",
+      "width": 24,
+      "photo": "728e2dc21a041ada9f069cfd90aa7bf7e01cacfbe53f6d5ccb290fead5621d9d",
+      "outline": "6e45945e45754e8c9ac87682821fd9f403e56f905780730ac156792915b9895c",
+      "model": "f6bfac1a87c864e6404fd2c59c555b42120dc2169bd36399b675aa4d03d5a5d3",
+      "note": "Gray-green patch overlapped by dark roof edge obscures small modeled box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "bb367e9779a557a414b39e2e4b515e6d17fb54e1b85a530593a7c214cac45f51",
+        "note": "A pale square still fits in the inside corner."
+      }
+    },
+    {
+      "id": "0175065",
+      "segment": "2047000",
+      "width": 24,
+      "photo": "3a216ed2dd2b9ffcbac3d7ba410ea605ddcc8f6724ead2a9adaed87e63945237",
+      "outline": "86e9c65633dd0ff9284740c3676d3216085d35cfb520aafc8f7c03f7db2512e7",
+      "model": "01f6620333b7d0c6d3c617ccdd728bf9d1da779c9cbca2dbce1a7f4b6cf19106",
+      "note": "Light gray square blends into wide gray surface along building edge.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "da746421e48313962a3e8d700454d62ddb2a914ccf004ac72fa5759c1ec67a7c",
+        "note": "Small cap sits below projecting eave, clear of tree and street."
+      }
+    },
+    {
+      "id": "0167980",
+      "segment": "2026000",
+      "width": 24,
+      "photo": "20085276b766bfad5a1e0e7d20303b9e788d17b476f32a47beed81c7828e49da",
+      "outline": "18225af5e90f09a3d41187e116cdf6f4582f63335e39f235cf29444630363401",
+      "model": "c5e84f536ae0e2eedb34f0043cac372f8f18d7cca7f2e6381b3dd91cb89841d6",
+      "note": "The taller gray patch among dark marks aligns with the west oblong of the pair.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "2757d13cea16547823191651198b58a1e4b72c299f84aa483f4c3d17994cbe84",
+        "note": "The west cap now lower than the shorter east neighbor."
+      }
+    },
+    {
+      "id": "0168652",
+      "segment": "2026000",
+      "width": 24,
+      "photo": "385d8663272351decc507e59bba465f08b23d1297b0901cccd7dcce445964056",
+      "outline": "5f73100f03547304d82bc10ca55af69bc4c7a37abaeff1b03207eb435a073112",
+      "model": "b65e952534a3fee05dfa801522ac0db70437c403d79e07f5160821d7a50b753a",
+      "note": "Dark mark in diffuse tan and green area approximates the square roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "6f3efe6c94a03f5ce370760b3ef14dd0fc3416872524a66f917872a9562a6f3f",
+        "note": "The pale cap now casts only a small shadow."
+      }
+    },
+    {
+      "id": "0173515",
+      "segment": "2028000",
+      "width": 24,
+      "photo": "776bea4e176ceb20d91df04635b74208ec4bd40315a62db0315d7cf0622c06f8",
+      "outline": "dffda088af9ffe687d2060ac7e5f58d67e8505814e8b09829633a17e567e9b03",
+      "model": "3bc4fbf38c3a481e37cec2fc9c55dc25cbda659e7f69e09a77db04442a7927bc",
+      "note": "Dark band at corner of two light roof areas conceals the short projection.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "255b649992a1d714d33ec38ff269e091b6124dbf93d238f8e2ea489ad9487ec2",
+        "note": "The low cap projects left of the corner and is partly lit."
+      }
+    },
+    {
+      "id": "0133089",
+      "segment": "2456000",
+      "width": 24,
+      "photo": "92b1050b1cdd818864bdd7532d903d610c5309a7cae4df65ab10530778df6652",
+      "outline": "18c5505fa73bf2a706cde0c30b4cf4177abb4d17f4fc3e2ad8fe4dc62c697234",
+      "model": "1967d9dbc3f7e7e36a85b8236ddf22a7ab8e00e645923d3194da1d3acb064c3f",
+      "note": "Bright patch with dark strips on both sides is narrower than square brown model.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "d54a991c532915f9e98f591d4483519b3391c8be0951da5542ecf99816a2cf5f",
+        "note": "Pale square on lawn picks up lighter tone but remains broad."
+      }
+    },
+    {
+      "id": "0176102",
+      "segment": "1100000",
+      "width": 24,
+      "photo": "0e4ecc1a2b47e55c714d75414596666057dddc7b47b4e391cfe40a1bccfc62ac",
+      "outline": "cc5c647dd2f8320ec0ab10aadcc7b89426ba1a7de059a884162d4eaa011fdc94",
+      "model": "97054c4df9ad10f92bd551c7c5042f6ab7102ece8c8ff087d971723ecaefae57",
+      "note": "The tiny outline on an indistinct dark patch near a bright edge is uncertain.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "4d22998a5fc15acd8bf6829284c67a084f0cbc9a96e3efc4edfddb8b47032db6",
+        "note": "The small cap remains shaded by the roof corners near the trees."
+      }
+    },
+    {
+      "id": "0164034",
+      "segment": "13773000",
+      "width": 24,
+      "photo": "b64f7705cbc26a645db240300bc567ce28170133554a105fac891c4cd94847a8",
+      "outline": "bf722b7274f3a9dca2847435c8e2a6ff08d3348ad261796d6b3f925bc32834ae",
+      "model": "a2288f00f0ea95fb8d141800ffd5b2638f9b98fb988f8e5fda080313b2beb5ba",
+      "note": "A pale L-like patch appears beside darker band with no distinct notch.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "6f1ca0f143271f7bd18bdd82c072d85a079d87114f67b61572d182a281d88cea",
+        "note": "Lower L cap preserves the inward step and now sits partly in shadow."
+      }
+    },
+    {
+      "id": "0175820",
+      "segment": "10341000",
+      "width": 24,
+      "photo": "e321589363cfa2ec66b98da2b31e2ec763208dd99e6fd9c57c7d18f08d76d2a5",
+      "outline": "76e6a4ffaefc71f89f738803c537f5e2a874ddfb07d4f90c8982e6aba2ab8555",
+      "model": "665c4254aaecc753ec3d07ff29e30a46c5af6572307290e225b96b0759c30540",
+      "note": "Tiny angled patch along gray strip near larger slanted roof is unclear.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "d4841fc61b041ead1c9d10e8178c41acf1b55cbef982c6994ac7295a562f3ec4",
+        "note": "The tiny square is still isolated with a short angular shadow."
+      }
+    },
+    {
+      "id": "0170178",
+      "segment": "9262000",
+      "width": 24,
+      "photo": "b8befd44ec339c7e49d06c378a34b2981ea60f34cd755277412c8efddcfc0b08",
+      "outline": "72657d6ffe69098195fcc49060d6cf4ca7281c6f546c6ccd0571503809001fba",
+      "model": "cda8d0e104e0eb730ec0119247e6e94bf8bd15b4c60d859e2e2b8cf72dfd33f7",
+      "note": "Blue dark bar beside small white spot matches left shape of pair.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "33f1e626a0fc7c37cb6d485b78827c6bcad30e4d3f0fefa132ee18c5097fd8d9",
+        "note": "Left bar is shorter and now gray in shadow. Right roof remains higher."
+      }
+    },
+    {
+      "id": "0175793",
+      "segment": "7621000",
+      "width": 24,
+      "photo": "cab76037299dbda3eda42e496b7ad71ba4629f7b034853c44176ece0b6c46849",
+      "outline": "17ced40244a1a163e70bb3b396724cf1d1e9c456f22ae0fc7b0ed640ed9f4da7",
+      "model": "4f5d09fff8e1e602c0f0e3d264a7e048a84331c1180545d12e3bcfd988ff06bf",
+      "note": "Faint dark mark among greenery sits between two brighter spots.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "126907382daea449f3d8150b25d3bfd6ade630754ce3f9a0740d0a6cec25a454",
+        "note": "Short cap remains in the shadow band above a line of roofs."
+      }
+    },
+    {
+      "id": "0175038",
+      "segment": "3036000",
+      "width": 24,
+      "photo": "00e6044c100d84b9e4ecb25eaa96ba3b04f85727e236993a571330b03fb984f6",
+      "outline": "37a8d69d46718a04d9498a83361ce4af5132c88b8bde0c14d14d32a710a0b2d5",
+      "model": "018bd945a0d6049f38539e61395e724c80cbba731700f94050353c0362ae16f9",
+      "note": "Thin light strip extends from gray roof toward road, darker in game.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "970ddb63a778e7943123abe6f02df7b44866ca43aa50571b3071926ea978d4f5",
+        "note": "Low pale strip remains at sidewalk edge."
+      }
+    },
+    {
+      "id": "0175476",
+      "segment": "13342000",
+      "width": 24,
+      "photo": "09e6d4413e6f969ea866fa2cdf297c769d1358ab0aeab9b4826ca7db0f327b7d",
+      "outline": "6fc750d4c6ebcac8e03ea186dc422e1298b44ad77d178c583f05d2d09493f79c",
+      "model": "bd77f2fe178260ea57c7962fdf4378d88855b033c726f8ae3bb0b3e7539dfd50",
+      "note": "Small light patch beside dark green area resembles projection off brown roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "4cbc4f754f63609c1d1b90c867a1ad641af4caa8a3a95ef14fdabfb09332c3d7",
+        "note": "The tiny pale cap remains just beyond the angled corner."
+      }
+    },
+    {
+      "id": "0158793",
+      "segment": "13598000",
+      "width": 24,
+      "photo": "58baecafa47feaa751365b88b410c76ab70a9740e56e39da819dc71b073a26ad",
+      "outline": "08a3d49fb6c518ef8904b974562938c83c84763987f8c7bf5bc7bab441bbea06",
+      "model": "9ff0d05a10cc8b1d8801cd0576bdd445ce9db44b6b87b707762ed1952ceabbff",
+      "note": "Broad faint patch in gray area does not have clear boundaries or evidence of height.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "3a6bb24406029ee5420df6f7c76ca27297627770f64979d21087f7e782fe1f54",
+        "note": "Lower cap now lies beside the narrow blue neighbor."
+      }
+    },
+    {
+      "id": "0171839",
+      "segment": "8237000",
+      "width": 24,
+      "photo": "05addc28da2fa1c036f424303cb314fd2218b869bc1b52d92aa5969bb95a157e",
+      "outline": "8d413faf75d005eecb6aa103c0b17f729a06d356054aa3bd726f3c7e14728616",
+      "model": "4ab3a853787963a0cfa4b826b723765b99c197ecabb3bbc4f0645dc6237cfad2",
+      "note": "Diffuse light oblique mark lacks the sharp angular shape of model in lawn.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a160e7b798006c5553108d2dbf47a46e8476cc89c35942c612d4bd53378ae20c",
+        "note": "The short four-sided cap remains among the other small roofs."
+      }
+    },
+    {
+      "id": "0172995",
+      "segment": "2120000",
+      "width": 24,
+      "photo": "7f9b386c712e2427c041c1ef9f70972223899d58d9a5491484db16094089660e",
+      "outline": "0302548449a39331b433a9d2d093b2f41f6a4b4adec539d4e5eb60d45f5a1cf0",
+      "model": "bc5910908c090a09bd1fcfc573029358af78ab02f478976391696cec69be10d6",
+      "note": "Thin north-south projection across dark stripe is lost among roofs in photo.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "baf25447b485c40e94885c442f5c1f882ffadd0e88b279428bf70be952f13d35",
+        "note": "Gray low cap now sits in shade between the larger roofs."
+      }
+    },
+    {
+      "id": "0164429",
+      "segment": "9263000",
+      "width": 24,
+      "photo": "16602092297044c9de26a092e7bbcf6b040136d33bb51820c4e454ddea5caaf3",
+      "outline": "d98c63436321d03a5ba77a5f100f96e520227f17c3d6cb8c82b46727f51799c6",
+      "model": "222a36ec2f4aaad05478f4b9faaedbb4d55f54a2fbbf74a52e0b16d1cb2def9c",
+      "note": "Light vertical mark between dark lines near street contrasts with brown modeled infill.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "118410aa03f065c3f04ef86f49a80342a2fb0fbbfb6a24f969ca3c8f700a9425",
+        "note": "Pale cap fills gap between larger roofs behind trees."
+      }
+    },
+    {
+      "id": "0166791",
+      "segment": "11921000",
+      "width": 24,
+      "photo": "7b95142f050125eb3ec962585e46ae1e092b4679aa6a27483329fce0f2484973",
+      "outline": "70340259c2141514e71a0f05e0a84418bb235ed830ac34128df9ae1b0d728ec6",
+      "model": "f8715ff34d9841602ed6d11b2f191284c270c7e5c9c8228faba3baa4f2d72bed",
+      "note": "Diffuse tapering gray band in greenery lacks the distinct step of the model.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "5d56227b18962090f11d083c1dfb762c292c04203659f7f37ffe43bd72e4d1e6",
+        "note": "The longer L shape retains its step next to a higher blue roof."
+      }
+    },
+    {
+      "id": "0168390",
+      "segment": "10757000",
+      "width": 24,
+      "photo": "25ed91ce3bd9033d7b4e727282da53bd2f2546053579f33dcefa8eb5d1945252",
+      "outline": "fc3a3f80f70ca88d5f706ab2e37f1a2ad2b4697a5a5f21e4b627015f1bee1744",
+      "model": "7921de58b2430a06bea6e241dd23b1a18ae339c7853282d4e86e07ef59e4c7d7",
+      "note": "Outline straddles shadow and large pale patch rather than a uniformly dark top.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "b62a026c096f9384e70721c8da4aff730304ba5a7f82e7bd3908c896be8b24be",
+        "note": "Low cap is shaded on part of its length near the opening."
+      }
+    },
+    {
+      "id": "0174261",
+      "segment": "3231002",
+      "width": 24,
+      "photo": "08d909f89b65791f0c7cd4e213917e52d84958810792292473ec6c2fcd497299",
+      "outline": "d822944f1758993f723ea5331b9d618a5c71a017b4b9f7c1a16de8079042fa6d",
+      "model": "439f6cfbad61807587d72e5be7f410e22db1d81e73e6c6ebbf7adcbb0f8062fb",
+      "note": "Short gray strip appears in mixed shade between large roof and foliage.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "57936856ac2aa9506af0ba5297ed48642a58578232aa445840ddf3312fc7757c",
+        "note": "The pale oblong has a short side shadow in the same gap."
+      }
+    },
+    {
+      "id": "0168666",
+      "segment": "11968000",
+      "width": 24,
+      "photo": "c4ee67af2cda30816f1426752989ead2dd7391a715f2f3bfcb793e65c8327716",
+      "outline": "c845b53eae6a78410ce70d484dd21705d702322162cef3e6eefb100cc061e4b0",
+      "model": "283bd1ba351eeb7db846d045597c923d87445af832e776d44a49f5d21ea95df0",
+      "note": "Angled patch among blur has a light lower edge and dark north side.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "d8fd71d180f2bea32167d9ddf4afe85f0e5eed2ef4da7dbf322962a4cf0eea52",
+        "note": "The square cap remains detached with a shorter shadow."
+      }
+    },
+    {
+      "id": "0172522",
+      "segment": "3043000",
+      "width": 24,
+      "photo": "4d9a962295198d6d61f7b60bba2b9797214f82a43a2687188076c57538c143d2",
+      "outline": "49be5811efd768e0f3fe29837fb7d72e56bcae7503d84ae61491c37314f08781",
+      "model": "755729183cb9bc7c654bb39ed35e7ed38816266fc4adecf644624f3f1dd052f3",
+      "note": "Uniform dark greenery at site of a small teal raised square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "e9c8c77dcdd91d62760973e2dd016ca3b0ffd73cd3ec48d32858e68fa9235858",
+        "note": "Pale cap no longer casts a tall shadow. Vegetation remains absent."
+      }
+    },
+    {
+      "id": "0171671",
+      "segment": "4706000",
+      "width": 24,
+      "photo": "b79257ea7ed8b2c7597dfc36c6dc505f673f5a6862c022301d45ad4e3a155799",
+      "outline": "0e3da43eaea04559908b78317dfee2a073d655962ce555859804195d30aff0e5",
+      "model": "88e6d57a51ec4453d671e5d3e26a82bc3b344221e9cfb7cdd82aee806974a711",
+      "note": "Small bright spot near complex gray area aligns with isolated raised square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "e995f6ebcd8a27d37fa79b3d5c5725834b69712b3b56b78323ee0361f2cd194b",
+        "note": "Short cap retains orientation in the open ground."
+      }
+    },
+    {
+      "id": "0176087",
+      "segment": "3646000",
+      "width": 24,
+      "photo": "aa1a539d01ca055d60ae45b148b9021648f266e4c5cb8095da0f96c97e92af76",
+      "outline": "457528416e77d3a6283620a647a5326f8265c83c5a0f3d1bd57cc897a8990c43",
+      "model": "e9cd89cb3848276a6d22d3910aee929c8c4c15a3958e3026b6781f7b3e86e9dd",
+      "note": "Tiny patch beside broad dark band lacks a distinct edge.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "2dd1c5f0aca7f52ceab37053fcf0cce971d8de4e4e9766edfb867807452f4a88",
+        "note": "Tiny pale extension is low and shaded beside the roof junction."
+      }
+    },
+    {
+      "id": "0167210",
+      "segment": "6913000",
+      "width": 24,
+      "photo": "d39c9961d5db77d97137d597c01cd000bcd62d7d8ac9e61b52e7aae236b6fc06",
+      "outline": "b3a4b2cf11ca39c3428f42973a3fb5f635bb17a9ae2e03a3aa0d39fe25ef41fa",
+      "model": "cd52c01e5275dc0f877858b2f15f068ae247056150d62f237e63e7ea8e3436e5",
+      "note": "Upright shape in green area on dark border has indistinct ends.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "f37168dea9292727314a8cf320864cecae356e116c4bdb2098321fe1ef8bac3c",
+        "note": "The elongated cap is now light with reduced northeast shadow."
+      }
+    },
+    {
+      "id": "0172450",
+      "segment": "12708000",
+      "width": 24,
+      "photo": "478427e036c56dafe8cb6a322ee8a0ba814e8e22c5fc97d46d0aef19c8743ea5",
+      "outline": "1ffe5c5dde2e1762f1a6cf6b41d0a92621318357f8be199a2f10dd1cf8bfe45b",
+      "model": "409c173a96d1e9ba3ea847990ab17c77a7461a81237b86c00c284750f6d3464a",
+      "note": "Ambiguous dark spot west of the roof row appears less defined than game square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "824d106ab012c015eb6251314ef4264203edfc026bd6289ee11c791cbc183004",
+        "note": "The low cap is separated from the east roofs and partly shaded."
+      }
+    },
+    {
+      "id": "0174732",
+      "segment": "4230000",
+      "width": 24,
+      "photo": "189da31eb1d4b6c8da2b39dcdbefde57a3d31e16fc38dc14b853c304c1c0ebbd",
+      "outline": "82e8d8400f684c61d031fbccc9f1db9e087113acdf8a250254fea5f51318e33f",
+      "model": "206366a59512d8658a20370ee27cd2dd5a1e509f56b8a1b50611f3bfd74dda87",
+      "note": "Small white patch among gray near larger pale roof resembles game projection in position.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "674bbb6caa08378afa409be414a199e49d6a9eca1227781070f76331f01242d8",
+        "note": "Light cap sits just outside the adjoining roof."
+      }
+    },
+    {
+      "id": "0170154",
+      "segment": "10946000",
+      "width": 24,
+      "photo": "17aaed185b3a9058be5aaf0faa1cdce88380d795be7dfe5d8ea1f137a670a32f",
+      "outline": "ff91c5d3f0d2691fb48c2bf473cba54da6e046452a3d1103b897857b8b9e0d20",
+      "model": "310fddcdd2387da090e31adfa795a24adaec424d4ae8ca90bff2ef286eff7c42",
+      "note": "Light streak extends west of the outline on the edge of vegetation.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "4cf402ffa16c2c04595362268c6118f4da4e194e304c93f2284d71580836531f",
+        "note": "Short pale rectangle now lies lower beside blue roof across gap."
+      }
+    },
+    {
+      "id": "0173362",
+      "segment": "8945000",
+      "width": 24,
+      "photo": "b8ef12672b05c7e204f5290d8697a8225178e34af1ed2f1c324c14971d188784",
+      "outline": "d80abea2f1daddbcd723ef747105db97209a6e52ab5405e15a04648f026c2c9d",
+      "model": "3a92bc364dc097a20e029bd6eea654a9a803bb883d1e497f1ea13158da0105df",
+      "note": "Faint gray rectangle adjacent to pale area is hard to separate from it.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "cedfca095bcd490565de7cc8c3dfbec417e7363d2ebbd2cb52ab72b59e756c2b",
+        "note": "Both little caps are low at the edge of the large roof."
+      }
+    },
+    {
+      "id": "0175813",
+      "segment": "12630000",
+      "width": 24,
+      "photo": "ed9a4e50492781c34ef978f12bc7251960e73581fb244a7688273ab7e6566a49",
+      "outline": "65b27a4bd477da70eb5c686012630db284ba57856e09cc642f10291ee57e51dc",
+      "model": "b92a6d6bdd5499873c7c0515f35f50a4b5207ee46dc0f872c65f0a3bca87ae80",
+      "note": "Little white spot at roof edge near gray strip is brighter than dark modeled addition.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "c952f6996c41dbb4381ebbf3b5478791852a5c75bfe309b6f83a138a900ead6b",
+        "note": "Light cap fits beside the continuous roof line."
+      }
+    },
+    {
+      "id": "0173292",
+      "segment": "12611000",
+      "width": 24,
+      "photo": "4f42f7b9e846a222f4c5cf99aea7e55b8585a3293b147e3a6adcc066a48455b9",
+      "outline": "cc1363c6daa793a350058bfa7e29a5c9dcef8368405c3202f47c5283520bea43",
+      "model": "388e77f14232ae3e22f7510c8ca9c67baa43f09a86596d1d4c4038053c8a170e",
+      "note": "Tiny tilted pale area among foliage contrasts with dark game box.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "5a2e09ce4dd6a8b3053d4d143306ecd95a1053ef2f5dd765a341b32c227147a0",
+        "note": "Low square is now light in an empty yard."
+      }
+    },
+    {
+      "id": "0176148",
+      "segment": "11014000",
+      "width": 24,
+      "photo": "917a647f15872d36b282c65d113893d24d2fdabfa3e3f56dbae474b3a5ce183a",
+      "outline": "c52e26ed621996cd2a43944610610d620c91773086524641266e01231c225aa9",
+      "model": "fb9f91b7e1bbc36fad97b524c5edb5784dc34a0a59654112386dd7de8e8dc8ae",
+      "note": "Shadow along pale boundary masks the short projection by a line of trees.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "0b2c619610cbf081f08a4886d0867f9dabee8afadfb2d04d58eea0957aedfacf",
+        "note": "The cap now has a slim shadow between trees and roof."
+      }
+    },
+    {
+      "id": "0165730",
+      "segment": "13581000",
+      "width": 24,
+      "photo": "c5ad66a4c64131bf652e57fccffbb76a7a9031e17760784e559f8fcc49c47c9b",
+      "outline": "b9183c30e899d94cab4c39b35dd2ca74dc3a0e0deba16af84240ecac2ac35dd3",
+      "model": "9b1d7bea556d7314ac9c43add91f4c395a1dcfbe58eb4746ddedc818d963a21c",
+      "note": "An elongated light patch on green ground broadly follows notched rectangle.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "bcfcecca29d794f67c62ac67d1be7596e1462745a55e021ccb9cc2dcfcfa5f36",
+        "note": "The lighter cap keeps the step at right, below the other roof."
+      }
+    },
+    {
+      "id": "0174670",
+      "segment": "2591000",
+      "width": 24,
+      "photo": "4db5292f7baa71169358ab5b25085b6a4e133ecec35988d2a8432b7e3ab2fabb",
+      "outline": "25f55c5f775808ec10f91951d73eea0fd44ddee31f54a14b1046571e9033dbdc",
+      "model": "ede9478d7b98b2b9c53d2f43646014f63dd484ecc93110d76e50ef9f2e3d3497",
+      "note": "Small gray patch among blurred lighter surfaces has no sharp edges.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "b406b3e761831ddb29727cc25674f1cd2c9ba63048c754f8d904f46f8782f2f0",
+        "note": "Reduced square now has a short right shadow."
+      }
+    },
+    {
+      "id": "0173312",
+      "segment": "7800000",
+      "width": 24,
+      "photo": "e5b616127c446ae55e7c7028ce5adf5688960ad174bb663a7c6899ec200dcb28",
+      "outline": "729d066c91ddb1a642a93f9efa4d5c4e2fbb54054bd8ea0a06f7a7fdadf5ffab",
+      "model": "6bb681af7e8c151e41aabf28745cfc107a64541e278accd79ba3d4ace74b3686",
+      "note": "Narrow diagonal dark line crosses pale surface, similar alignment to high slim wall.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a4ff519e7d43f216ef8ca59df3816f103daea911eed8238340610cc6690792c6",
+        "note": "The low strip no longer casts a large rectangular shadow."
+      }
+    },
+    {
+      "id": "0165806",
+      "segment": "11035000",
+      "width": 24,
+      "photo": "8cb2d29092e3b985e5797e3bbc15321936e63fb9a2abee8abc24917399e4718f",
+      "outline": "ad78e9719147cfd6f6f029035311f066283979affe1ec7c65eb4c53de6c214c8",
+      "model": "80a0621062b06cd7c4ba969dedb54846c7fd0f8ed9842e86c30e26a7dde58146",
+      "note": "Horizontal mottled area spans lighter and darker patches at the junction of two roofs.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "4b74f78cd54e1e3565973998a2eac847a9ff2df1a8d42149aee862f0347bb244",
+        "note": "The low rectangle now sits below smaller roof, which remains blue."
+      }
+    },
+    {
+      "id": "0170114",
+      "segment": "8083000",
+      "width": 24,
+      "photo": "7e329d45cb2ab43877b26142363649d05f37d6711b7377e7c153578c4eb2f035",
+      "outline": "1602552756763fd2adcf2a8837a59aabb14e9176c7abeba8ee466afc8f9dfd6a",
+      "model": "e9e80565fcae752022e6b80923042ac3b4f3c35f7c7f30eb96fb48a282c3df96",
+      "note": "Narrow vertical strip through light spot with green on either side is indistinct.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "7f077a88e363f4d4c9eb8f3c410d921389c148530516d1d3ddd90c1c7dd80b72",
+        "note": "The slender low cap is partly covered by the shadow at left."
+      }
+    },
+    {
+      "id": "0173281",
+      "segment": "12236000",
+      "width": 24,
+      "photo": "06e38a4f924367a51ee46873765c325660f97a33a4c8cfd3a03751ca0c250c4b",
+      "outline": "8a1926c9bb89ef6531abad3b850a0a44f96c8de0bb1645dac5637f84db48ad41",
+      "model": "adbcaafa897fb94305929e050bacaa3dbc85fa32a7566b6b23ba7e12e56b56fc",
+      "note": "Short light patch next to dark stripe at a large roof corner contrasts with brown game top.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "8938467885cb53da08e3890c95361ab3529951493d40fd6ab300fb3cf4eeb9e8",
+        "note": "Short cap remains just off corner and is now pale."
+      }
+    },
+    {
+      "id": "0176156",
+      "segment": "6214000",
+      "width": 24,
+      "photo": "8598054489ec1f2a76dfbea045ee546974105e8cda8df9c87df5310e6ee76019",
+      "outline": "085dda6828490226c0be2c836911927e7d60bd5900ddbb1db2e23052f0e59691",
+      "model": "4e3d33ff0ae6f7169a08688a30df5604e42f276f6ba43bcba5caa630555b3e6d",
+      "note": "Tiny blue-gray spot in shade is hard to distinguish from its surroundings.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "504fb650aedb534ab0fc6cec85603ace16a65d5f4a1453f30fd5cbb91e4b43eb",
+        "note": "The short cap stands low just west of the turned blue square."
+      }
+    },
+    {
+      "id": "0174146",
+      "segment": "11035000",
+      "width": 24,
+      "photo": "7009171efbfc1ab3b30bd0285a78c9f703e4d31ba5ddc958b1559bf2ba51094a",
+      "outline": "7e6af20283567e70780d8db47de19807e03c1af7d9d0e51162a790d0416c8c17",
+      "model": "47ed643b34a64eb1eeeea783b57797f9f7c4ab2f3e3242f9fe27a98023f0e030",
+      "note": "Wedge shape near diagonal band has indistinct edges between neighboring roofs.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "0e5903488754b8eab5f8aa9590ecc17994ee6c02d86797fe17d1be65fa4a6436",
+        "note": "Short wedge cap remains northeast of blue roof."
+      }
+    },
+    {
+      "id": "0164437",
+      "segment": "3712000",
+      "width": 24,
+      "photo": "3aa980badc77df2e5c39413bf4b7cac428d326eac755e7666974d4d7a008eee2",
+      "outline": "687b9d45dea900b03edd4aae0ee9b217b32ba8953f56e085952f884090464718",
+      "model": "b2112060cf36b23e670f94ae9c30e149301baa0382a975ddeb89d95e99c50cbb",
+      "note": "Large muted rectangle by greenery blends into adjoining pale stripes.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "e4c733cd46cb5f203929c3bd4cde79009179f6fd52398324739d13f33ebdd452",
+        "note": "Lower cap still separated from the smaller eastern roof."
+      }
+    },
+    {
+      "id": "0175145",
+      "segment": "14227000",
+      "width": 24,
+      "photo": "92bc0b7754bc33d614acdb133c3b31b9d489c0750d507f4e64534a5fd87e73eb",
+      "outline": "eeaed37e882e73773eb566d296cb9a7b7dc9b93edf6a86b76a9d3765fdd8bad3",
+      "model": "f4e792f14af248c48909bcf93b715c426e7f2bd1a61d75d0711b1af571463d31",
+      "note": "Deep shadow covers site of second tiny box along green strip.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "080f0b39026e67b1d622ff7aeaec7d9aa821b6868fd71597fe9bd942ef63820e",
+        "note": "The pale low square remains between a shaded blue box and brown one."
+      }
+    },
+    {
+      "id": "0164394",
+      "segment": "14226000",
+      "width": 24,
+      "photo": "82355f78c4b1d64df3484b50b26c457eb5be281297c0408fe226f5a09ee69b2e",
+      "outline": "7fc4f904fc82a02d4d38d39e8aea76559620e38da2bf1a116488380fb28b3336",
+      "model": "ce6a08971c8e0390c3a6292b2b105d055aadddc778cec723cdfde0777cb04502",
+      "note": "Pale oblong in gray strip by water shows little indication of a high roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "550111f4ee0def34fdf7cf3e6c9a6c6a0f61070a19c11aa64bdbf6b7525f2b0d",
+        "note": "Lower pale bar follows narrow strip along the water edge."
+      }
+    },
+    {
+      "id": "0167967",
+      "segment": "3705000",
+      "width": 24,
+      "photo": "024347a376a82c348a8477ae67b708e039ba65eba90acde31650446df36ccdc0",
+      "outline": "58e8bcfa69aa960c8917fa61b965a3c47965e972ba5ef006eb8b18dc34fd062f",
+      "model": "7f2a53cc48e5df83b188494c59fd82e74ab20022858ae2681c0b8faa7aafc69f",
+      "note": "Narrow vertical line between blue area and pale marks is much less defined than roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "1d242b9658069558e5029768d3d386727362d2cabb078e7e7980747440e16915",
+        "note": "Short narrow cap by street partly shaded by adjoining roof."
+      }
+    },
+    {
+      "id": "0163847",
+      "segment": "858000",
+      "width": 24,
+      "photo": "7413fa9079d3cd656bbe24083c1ce3ee179b96148ae3172019a00d41bd8db575",
+      "outline": "1246f60198237b0ada8790324e9cc9031992acf78f0b9c96a953c8cf549c46bc",
+      "model": "91b420b57e42696575aaf4d7fa50775595d9865daafcbe20577ae5a087688ade",
+      "note": "The blue patch extends beyond the square outline beside a court.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "fb8ea468f7aa1d9b05d90b4a788fb182d25ad76d2e24d8ef77bc0e1e34d4bd58",
+        "note": "The pale cap loses the old blue tone. Height is lower but surface remains uncertain."
+      }
+    },
+    {
+      "id": "0164568",
+      "segment": "19343000",
+      "width": 24,
+      "photo": "781044ba2c0b6b646dbf8d7eacf88323786c513d408ae3d07bf654921a42ed46",
+      "outline": "bfa80701b5989ad2eb9e6693011ef8b42db3fd92581ad99d36af97e2c1cdd778",
+      "model": "25ad1ccbab908b82a2bf1020676c910b4f142f6f8f152f8e298b6be7f0d9db2a",
+      "note": "Long gray strip parallel to another faint bar matches alignment of long narrow roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "4a4c320d1338a520b7b560fa51ef7680b8bf6d96403de8023f198bdd9feac994",
+        "note": "Long pale cap remains parallel to taller blue structure with less shadow."
+      }
+    },
+    {
+      "id": "0174754",
+      "segment": "6801000",
+      "width": 24,
+      "photo": "9867e7221cf8ca597a4de4568f0054cf41fbd27d2637ba438b5d9f2f81b0b5c3",
+      "outline": "a174a7d1bc1e6eba865c827832f40c103cdee39a715364c01510816cc2d5cd5a",
+      "model": "cc139dedf76b973d79f66c5f533daa9a80f8a42ea3408b6527de7543448a74f2",
+      "note": "Faint spot at roof junction does not resolve the narrow brown projection.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "d76df10c7f50816c8f6546f77ff4deaee6f053dea16ecb501a14491bcf60ff92",
+        "note": "The low strip remains joined to both neighboring roof corners."
+      }
+    },
+    {
+      "id": "0175398",
+      "segment": "7238000",
+      "width": 24,
+      "photo": "44c18d2a2c44781641cbf924f8f0c3f9ff8af9c5bec3022e5410d921a5de750b",
+      "outline": "f52f8b6cc4f5caf793a6d31a849bc60bdc4c99223ab937af83892a917d56d3a3",
+      "model": "71f17b1471011d0235eb60afa31ef8aca10262c3f4869c6945966511e1dea358",
+      "note": "Light spot beside corner of white roof is brighter than pair of small dark shapes.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "1c663dcb20706cbf23792efc2b4dee27fe45445c089bdb1afd0a4ab6d2dd97fe",
+        "note": "The right cap sits low beside the left box in shadow."
+      }
+    },
+    {
+      "id": "0172574",
+      "segment": "8091000",
+      "width": 24,
+      "photo": "a1522e3fc3153a3a45f969cb14562e3e35b2297c02e342a6a286c67c1f96417e",
+      "outline": "0953add80c0fd31d6abfec7563f77f4c52d5a282557fe2d37f156d6926b3331a",
+      "model": "1bfa8885e33d18e72d84cbfb1cae7923a69b9784691472b571b5d83488907823",
+      "note": "Light roof blends into the isolated square location with no clear gap.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "39614c224e493f7ec68ef53f4de659bee22511cdb946369c8301e82896bb3756",
+        "note": "A lower square remains across a slim gap from the notched corner."
+      }
+    },
+    {
+      "id": "0161988",
+      "segment": "13779000",
+      "width": 33,
+      "photo": "29d35570634b4b492135fa5b2d624860499ae49a4855852bcfb37442ed24e70a",
+      "outline": "eca268b6e4460b502fa9d9e4ab4ef6d6e9a5c41794236357e5a78b2502a72244",
+      "model": "a15a0e565c5fa86b215a03f132d7c08b4fe4fb3108bc777a174c19ac110db066",
+      "note": "Long thin band through mottled gray follows diagonal model, ends unclear.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "026465af8bb0a1a91e5402e24a272a3f988e1b02f955ed52beaf0a37dfb1af02",
+        "note": "The pale bar now sits below its short parallel neighbor."
+      }
+    },
+    {
+      "id": "0172617",
+      "segment": "7260000",
+      "width": 24,
+      "photo": "71d0c2684247096964745a56b67e3220ac58cbe1452769f53e182cd3631e0456",
+      "outline": "c17334c502db579ea26ed75464aa7e9856ec724a6c2600c7d97f5995e2f1e87f",
+      "model": "7bb1d71071720168f108c8481e8bfef76e59a3d86140dd1acd20f5e84ae2931b",
+      "note": "Pale patch between green and gray marks may correspond to the small detached square.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "b1fe3ef219d3bda28476a6c184461341bf84b9400d9922eb280a0b8e0de44453",
+        "note": "Low cap remains below the gap in the roof row."
+      }
+    },
+    {
+      "id": "0164867",
+      "segment": "8921000",
+      "width": 24,
+      "photo": "3ed80640fbc7e90dd11a833ab281e3fe100dab6a4e7d27227a771f66021f389c",
+      "outline": "d663b3333de9bb38afa87021e1920daea421f1f9c27dd0dfa46fa3c4f1dc490b",
+      "model": "a9f9a53fa833fbd93dfcc9aec438475366a99347ac50f55664ed56ade48951a1",
+      "note": "A gray strip crosses the oblique rectangle where the model projects from a bigger roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "6c16253bcfd04d0e3eab38bcaa84b5294824c554fff45ccddf233c2d53d8ba8d",
+        "note": "The cap sits lower next to the large roof, keeping the same orientation."
+      }
+    },
+    {
+      "id": "0174129",
+      "segment": "7228000",
+      "width": 24,
+      "photo": "250b384890db797ab8414c0010c290f1e78af62e6ac7b722ce290eff00250bea",
+      "outline": "7267ef1c7d3ffd9607e81e50d81c70a0111b2c956654d8c767c2069b25e10101",
+      "model": "d4050d4badea1a4d5fb6f8b2aa0523dd0e2eb516cc414c2a1218907631ae0573",
+      "note": "Slim diagonal line on indistinct greenish band lacks clear ends.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "191547ce58487154ec4667ada44baeec565c5e7f20f74789bc391e1b7d5b5b8e",
+        "note": "The narrow connector is now pale and lower between two larger roofs."
+      }
+    },
+    {
+      "id": "0158060",
+      "segment": "7078000",
+      "width": 24,
+      "photo": "bc9839959281a505a4a740061c1b5f1041b820b99eba262984e25c988b69b6ad",
+      "outline": "1ff3439426381fbcba7161d568772fa37d19a7279b0217ef39d52d5f17ab216c",
+      "model": "7597d26c628602579a4bf485297a50d8a094799cf00aa2acbbf05d4ab19f50ec",
+      "note": "Pale irregular patch and dark band differ from solid brown notched roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "434943e158675c684c17ec390b45369c10cfa0cb31201efbcc16942aa1628a8d",
+        "note": "The pale cap preserves the corner projection and notch between roofs."
+      }
+    },
+    {
+      "id": "0175029",
+      "segment": "10219000",
+      "width": 24,
+      "photo": "cb1606924fc36e82da7ed8ff9e6e1b0091dae0747afc536330c5e41ab36a06d5",
+      "outline": "1b80f739b79ecb52572aae6fed5b8becf2e13c996edae452bbc3f757eaf31120",
+      "model": "8bb1a953734cc22fdc9a9215525cbea0893967d73cce48866b3f82f6443938f6",
+      "note": "Tiny angled square at edge of smoky gray patch is indistinct.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "a397579195823ef1fb1aa9fc1f44a84c77bd322a36f66f980a97b5e93a254c64",
+        "note": "Short pale square remains separate by the corner of brown roof."
+      }
+    },
+    {
+      "id": "0172337",
+      "segment": "6542000",
+      "width": 24,
+      "photo": "0f2eccd265d3d590cf1244cea3a38dc43d46dd030a4ab21028bac1170b3570f7",
+      "outline": "3e6af95b9f1542bffe46b77b61bd72e704fd2c7ccf25240889ba2a6d8ea14648",
+      "model": "6c80fb17fdf8fb77dc090b84bc865caa54b55eba5b873ef1eff97e846682c604",
+      "note": "Light gray oblong aligns with the left rectangle in the descending pair.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "dfff432b1b4838ac7bec30ebdfb648523d80128c9c690df1b069425cdecae898",
+        "note": "Both parallel caps are pale and low with narrow shadows."
+      }
+    },
+    {
+      "id": "0172738",
+      "segment": "2403000",
+      "width": 24,
+      "photo": "c3c4a93536ea8dd9a75202293aec25679f60b0d9700958e0cc4b5d8615a15b55",
+      "outline": "a3d91cd90bbaf8ebdfb3f445c815720725f0ac6ad7f101ab764a6752da5e07ad",
+      "model": "e1e0811f807ca206c9c4ab4c2b58813d9c43be12734f9220f144813858ca0283",
+      "note": "Narrow pale diagonal next to the corner of a dark roof is blurred.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "234e267008862a3aa2d622a0538b1898ca296931b7b2a680ec0742b149e12df9",
+        "note": "The shortened cap remains by the street above the tree."
+      }
+    },
+    {
+      "id": "0175250",
+      "segment": "15358000",
+      "width": 24,
+      "photo": "1a474033abae21c4d60da20817ae1af332cc2432efcf9b77881f3bb583c7e576",
+      "outline": "fe56134bff0dddca61aa611922d5e877124c2a6fcf58851fc9323626d5eb4cab",
+      "model": "c2afc6999ac4a6ae118658f612362502403ae4845b1024fea1b78a084b9f80db",
+      "note": "Tiny outline at the end of a bright blue strip over red area lacks a distinct brown roof.",
+      "recheck": {
+        "revision": "shallow-survey",
+        "model": "8e5ff2e00f5972ae1d3c570f4bc10dcd4bb4900c03574a526d9a16652768b040",
+        "note": "Small pale cap by water has less shadow. Colored strips remain absent."
+      }
     }
   ]
 }

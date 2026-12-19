@@ -147,11 +147,12 @@ def building_plans(shells):
     return plans
 
 
-def low_structures(pages, lots, lidar=None, dense=None):
+def low_structures(pages, lots, lidar=None, dense=None, shallow=None):
     # Do not downgrade a tall building based solely on its median, which
     # can include a courtyard. Require an independent low first-return peak.
     confirmed = {}
     small = {}
+    candidates = {}
     for page in pages:
         for row in page:
             h = float(row.get("hgt_median_m") or 0)
@@ -168,6 +169,8 @@ def low_structures(pages, lots, lidar=None, dense=None):
                 confirmed[key] = round(h, 2)
             elif 2 < peak <= 3.5:
                 small[key] = round(h, 2), peak
+            if shallow and 2 < peak <= 8:
+                candidates[key] = round(h, 2), peak
 
     result = {}
     for b in lots:
@@ -198,15 +201,17 @@ def low_structures(pages, lots, lidar=None, dense=None):
             ):
                 continue
             result[b["id"]] = height
-    if dense:
+    for survey, measurements in ((dense, small), (shallow, candidates)):
+        if not survey:
+            continue
         # Keep the original rules first. A changed ring, recorded ground
         # or city measurement invalidates the extra lidar comparison.
         for b in lots:
             key = b["id"]
-            record = dense.get(key)
+            record = survey.get(key)
             if not record or key in result or key in YARD_ROOFS:
                 continue
-            if (small.get(b.get("sourceId", key)) == (record["median"], record["peak"])
+            if (measurements.get(b.get("sourceId", key)) == (record["median"], record["peak"])
                     and [b["base"], b["top"], b["p"]] == record["source"]
                     and math.isclose(b["top"] - b["base"], 9, abs_tol=0.01)
                     and 0 < record["height"] <= 2):
