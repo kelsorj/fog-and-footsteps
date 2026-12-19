@@ -1,7 +1,7 @@
 import { type Batch, type Building, type Point, Wall, roof } from './geometry'
-import { arch, garage, iron, ivory, railing, ridge, slate, windowPane } from './houseDetails'
-
-type Part = { p: Point[]; base: number; top: number }
+import {
+  type Part, arch, garage, iron, ivory, point, railing, ridge, shrub, slate, stair, volume, windowPane,
+} from './houseDetails'
 
 // The survey rings run clockwise. Orient each entrance to the actual street
 // edge, including the house around the corner that faces the avenue.
@@ -26,16 +26,6 @@ const fronts = new Map<string, Front>([
 const clearAprons = new Set(['-7471,4123.1', '-7471.9,4131.8', '-7472.6,4136.8', '-7471.5,4128.4', '-9309.3,3951.8'])
 export function santiagoTree(key: string, x: number, z: number) {
   return (key !== '-30_16' && key !== '-38_15') || !clearAprons.has(x + ',' + z)
-}
-
-function point(w: Wall, u: number, v: number): Point {
-  const [x, , z] = w.pt(u, 0, v)
-  return [x, z]
-}
-
-function volume(w: Wall, u: number, v: number, width: number, depth: number, base: number, top: number) {
-  const l = u - width / 2, r = u + width / 2, a = v - depth / 2, d = v + depth / 2
-  return { p: [point(w, l, a), point(w, l, d), point(w, r, d), point(w, r, a)], base, top }
 }
 
 function hip(w: Wall, width: number, depth: number, y: number, rise: number, tile: number) {
@@ -67,13 +57,6 @@ function gate(w: Wall, u: number, y: number, width: number, round: boolean, near
     w.ledge(0xb2afa8, u + x, y + h / 2 - 0.13, 0.033, h + 0.26, 0.035, 0.112)
   }
   for (const h of [0.1, 1.1, 2]) w.ledge(0xb2afa8, u, y + h, width, 0.04, 0.042, 0.12)
-}
-
-function shrub(w: Wall, u: number, v: number, height: number) {
-  const y = w.b.at(...point(w, u, v))
-  for (let i = 0; i < 3; i++)
-    w.b.solid('crown', [0x465033, 0x38492c, 0x56613c][i],
-      ...w.pt(u + (i - 1) * 0.29, y + height * 0.44, v + (i % 2) * 0.24), 1, height, 1.1)
 }
 
 function pergola(w: Wall, y: number, parts: Part[], near: boolean) {
@@ -153,22 +136,6 @@ function twoStory(w: Wall, id: string, y: number, top: number, color: number, pa
     w.ledge(ivory, bay / 2, top, bay, 0.065, 0.14, 0.38)
   } else hip(w, w.len, 3.75, top, 0.96, peach ? 0x8e7568 : 0x797470)
   if (peach || gray || taupe) shrub(w, 0.52, 0.88, peach ? 2.08 : 0.86)
-}
-
-function stair(w: Wall, u: number, y: number, width: number, rise: number, color: number, parts: Part[], near: boolean) {
-  const count = Math.round(rise / 0.18)
-  const run = count * 0.26
-  for (let k = 0; k < count; k++) {
-    const h = rise * (1 - k / count)
-    w.ledge(color, u, y + h / 2 - 0.23, width, h + 0.46, 0.26, 0.13 + k * 0.26)
-    if (near) w.ledge(0xd4c8b9, u, y + h, width, 0.026, 0.065, (k + 1) * 0.26)
-  }
-  for (const x of [u - width / 2 + 0.04, u + width / 2 - 0.04]) {
-    w.b.rod(iron, w.pt(x, y + rise + 0.88), w.pt(x, y + 1.03, run), 0.06)
-    for (let j = 0; j <= 4; j++)
-      w.b.post(iron, ...w.pt(x, y + (1 - j / 4) * rise, j * run / 4), 1.03, 0.048)
-  }
-  parts.push(volume(w, u, run / 2, width, run, y - 0.46, y + rise))
 }
 
 function stairHouse(w: Wall, id: string, y: number, top: number, color: number, parts: Part[], near: boolean) {

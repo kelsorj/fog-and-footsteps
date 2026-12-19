@@ -1,4 +1,4 @@
-import type { Wall } from './geometry'
+import type { Point, Wall } from './geometry'
 
 export const ivory = 0xeee9de,
   iron = 0x393634,
@@ -119,4 +119,39 @@ export function railing(w: Wall, u: number, floor: number, span: number, out: nu
   const divisions = Math.ceil(span / 0.2)
   for (let j = 0; j <= divisions; j++)
     w.ledge(iron, u + span * (j / divisions - 0.5), floor + 0.45, 0.026, 0.75, 0.026, out)
+}
+
+export type Part = { p: Point[]; base: number; top: number }
+
+export function point(w: Wall, u: number, v: number): Point {
+  const [x, , z] = w.pt(u, 0, v)
+  return [x, z]
+}
+
+export function volume(w: Wall, u: number, v: number, width: number, depth: number, base: number, top: number) {
+  const l = u - width / 2, r = u + width / 2, a = v - depth / 2, d = v + depth / 2
+  return { p: [point(w, l, a), point(w, l, d), point(w, r, d), point(w, r, a)], base, top }
+}
+
+export function shrub(w: Wall, u: number, v: number, height: number) {
+  const y = w.b.at(...point(w, u, v))
+  for (let i = 0; i < 3; i++)
+    w.b.solid('crown', [0x465033, 0x38492c, 0x56613c][i],
+      ...w.pt(u + (i - 1) * 0.29, y + height * 0.44, v + (i % 2) * 0.24), 1, height, 1.1)
+}
+
+export function stair(w: Wall, u: number, y: number, width: number, rise: number, color: number, parts: Part[], near: boolean) {
+  const count = Math.round(rise / 0.18)
+  const run = count * 0.26
+  for (let k = 0; k < count; k++) {
+    const h = rise * (1 - k / count)
+    w.ledge(color, u, y + h / 2 - 0.23, width, h + 0.46, 0.26, 0.13 + k * 0.26)
+    if (near) w.ledge(0xd4c8b9, u, y + h, width, 0.026, 0.065, (k + 1) * 0.26)
+  }
+  for (const x of [u - width / 2 + 0.04, u + width / 2 - 0.04]) {
+    w.b.rod(iron, w.pt(x, y + rise + 0.88), w.pt(x, y + 1.03, run), 0.06)
+    for (let j = 0; j <= 4; j++)
+      w.b.post(iron, ...w.pt(x, y + (1 - j / 4) * rise, j * run / 4), 1.03, 0.048)
+  }
+  parts.push(volume(w, u, run / 2, width, run, y - 0.46, y + rise))
 }

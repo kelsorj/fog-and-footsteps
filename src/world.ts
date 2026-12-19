@@ -101,6 +101,7 @@ import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { ulloaBuilding } from './ulloa'
 import { taravalBuilding } from './taraval'
+import { riveraBuilding, riveraPaving } from './rivera'
 import { santiagoPaving, santiagoTree } from './santiagoHouses'
 import { santiagoBuilding, santiagoGround, santiagoTrees } from './santiago'
 import { vicenteHouse } from './vicente'
@@ -230,6 +231,7 @@ function groundTexture(
   palaceGround(g, x, z)
   if (z === 4750 && (x === -9500 || x === -9250)) zooGround(g)
   if (x === -9250 && z === 4750) motorCourt(g)
+  if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
   if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
@@ -429,6 +431,7 @@ function architecture(
       ? sloatGarden(batch, near)
       : taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
+        riveraBuilding(batch, item, near) ??
         ulloaBuilding(batch, item, near) ??
         vicenteHouse(batch, item, near) ??
         wawonaCottage(batch, item, near) ??
