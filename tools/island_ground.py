@@ -39,7 +39,7 @@ def candidates(lots, boundary, buildings):
     return cleared
 
 
-def measure(lots):
+def measure(lots, *, court_sites=()):
     import laspy
     from lidar_survey import BASE, CACHE, collect, fetch, nodes
 
@@ -82,7 +82,8 @@ def measure(lots):
         lot = lots[i]
         x, y, z, c = np.vstack(records).T
         ground = c == 2
-        if len(z) < 250 or ground.mean() < 0.70:
+        court = lot["id"] in court_sites
+        if len(z) < 250 or ground.mean() < (0.5 if court else 0.70):
             continue
         # Avoid counting a strip of pavement along the outside of a roof.
         hull = sh.convex_hull(sh.multipoints(np.column_stack((x, y))[ground]))
@@ -92,7 +93,13 @@ def measure(lots):
         low, high, p99 = np.percentile(z - lot["base"], [5, 90, 99])
         # Allow low fill on construction sites. Reject appreciable relief
         # or a cluster near the old roof elevation even on a large site.
-        if (
+        # The individually compared outdoor courts can include fences,
+        # play equipment and poles. Require more complete ground coverage
+        # and a lower 90th percentile in lieu of a low 99th percentile.
+        if court:
+            if span < 0.96 or high > 1.3 or high + 0.9 > height:
+                continue
+        elif (
             span < 0.88
             or high > 1.7
             or high - low > 1.6

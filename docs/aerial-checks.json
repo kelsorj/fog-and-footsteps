@@ -2067,7 +2067,16 @@
       "photo": "37181ad2defabcac01c48b6bfd5bbe37bc6aee22019a271768163a79cb5fae65",
       "outline": "4bea65b3b283a0a33784874be99be16771ec7f6261cb2cd24afa379c6c1c1036",
       "model": "2bff230951e97e62a7953cb8aeb0f82e972063994878001a0b61db1146561861",
-      "note": "No distinct eastern shed visible on the flat gray area. Check whether both boxes are current."
+      "note": "No distinct eastern shed visible on the flat gray area. Check whether both boxes are current.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "90a38020350770607f3342f478f73da206453ca94a582b492ce89995bf0f40cc",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate.",
+        "width": 25,
+        "outline": "83bb5b5ef46ea09b10f85f7aed0b101af48bdb3a77b7f93f68dbf36629fe877d",
+        "photo": "8b098e2c68248d432a78b620d5d3ddad1e081f335ff7ef0767048074abaf67c9",
+        "previous": "414c8d9dc4c91cc3d33d2867c77782cbae0363a308957905dc418f5df06e8f87"
+      }
     },
     {
       "id": "0118267",
@@ -40657,7 +40666,12 @@
       "outline": "b8f5c45107d80389fdcc87852bc3b1b131d88026f54c48f4a78b51399045ac7c",
       "model": "d005008ff6ee5b486d737ae5af3295870233e4b811184bce96fd40eb6a57c9d6",
       "revision": "canopy-06b643768-96",
-      "note": "The large pale game roof covers the corner of a paved lot, with no corresponding walls or shadow."
+      "note": "The large pale game roof covers the corner of a paved lot, with no corresponding walls or shadow.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "73ea69f861005d429fa2b4e145ca9784e28c2c0dfe9b7a3992f845b723a06f7d",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0000988",
@@ -40667,7 +40681,12 @@
       "outline": "b8c25cdc73c0471f0606fca7f2945c3b2ab84d1e2c1a4873bcb8bf8b309e7e30",
       "model": "f72146454f5b912a1934f2624e2e304ea05aca1c2c1ee1d6b608bf68d77abaec",
       "revision": "canopy-06b643768-96",
-      "note": "A gray surface runs from one sidewalk to the other, crossing the full extent of the raised rectangle in the game."
+      "note": "A gray surface runs from one sidewalk to the other, crossing the full extent of the raised rectangle in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "c403356305764a4e056f59c29b240a8c66a5eabd4852a0af4039f8761b021e00",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0004483",
@@ -40677,7 +40696,12 @@
       "outline": "58691068b21a4fdccd67961d9b42063aa4475d25320ac4beca0f8b72287b968d",
       "model": "16a09bea85b7eaa9e60d4bdc119be21110bc4cab847af2426494234193f98057",
       "revision": "canopy-06b643768-96",
-      "note": "The game shows a raised structure over an open part of the construction site."
+      "note": "The game shows a raised structure over an open part of the construction site.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "0b2708b96e0d9ab1949d7a5026883632a33e745b96975d7017bde64ad4b5fee3",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0004548",
@@ -40687,7 +40711,12 @@
       "outline": "82502bfc1fb1c25d2917a927787fa78a329698fa802dc156abc751c0951721d0",
       "model": "09bc1dd1a064bfc951616a587c3a41288aba923b050f9c131229d29a319f5851",
       "revision": "canopy-06b643768-96",
-      "note": "The thin return beside the tracks has no distinct roof edge on the construction site."
+      "note": "The thin return beside the tracks has no distinct roof edge on the construction site.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "6d6de910152caaa121ce521d4b6f1bf9ae0e56dcdb3908bce0f51326fc173b00",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0006099",
@@ -40697,7 +40726,12 @@
       "outline": "ea84c5dcaa03e7475847f7e6da08d40063a1a343bc6b722a5789ad843900be6a",
       "model": "103da9108a917a3805cf5f39dddef71019d7a1dc64531a62b6962af61b6becb7",
       "revision": "canopy-06b643768-96",
-      "note": "The long survey rectangle cuts across an oval running track in the aerial."
+      "note": "The long survey rectangle cuts across an oval running track in the aerial.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "d4bc58be277c53b4a1f0da9af3c54e58febdf4f1acd132935afb2d92e26b8660",
+        "note": "The schoolyard is open and the lane outlines are visible."
+      }
     },
     {
       "id": "0007554",
@@ -40707,7 +40741,12 @@
       "outline": "c3ac7011a0619ea048f6b2d97d5986060069c3420f8664e41b63ddb85c7fe7c3",
       "model": "2990912027354940c55c076f3551a483c5690dcdfe37cc20fa8ccda53a7cb21c",
       "revision": "canopy-06b643768-96",
-      "note": "The rectangle crosses a blue-gray play area in the schoolyard."
+      "note": "The rectangle crosses a blue-gray play area in the schoolyard.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "abc07cda4b86af440307375f37b81f6a8aefeb517a0e9d9703ae0470ddf23642",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
     },
     {
       "id": "0007872",
@@ -40717,7 +40756,12 @@
       "outline": "e2f890d301fc40f315d124a8b7600a66142c9460c1761364e03d330ef6cb9bd3",
       "model": "f17492afe2c74b8e23df7ef904c760f061fa053b5436166667842921b603c9ac",
       "revision": "canopy-06b643768-96",
-      "note": "The long structure in the game obscures a green playing surface with faint painted markings in the aerial."
+      "note": "The long structure in the game obscures a green playing surface with faint painted markings in the aerial.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "4f0537b7005312d42f335dcdeeffd2c37ac0a05325cd73d4c5518730a1695bef",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
     },
     {
       "id": "0007971",
@@ -40727,7 +40771,12 @@
       "outline": "e526af0efa22b59a569996019be6b480aac0e6acb53a7f8aa05f15e0e664d93b",
       "model": "ab8f46b16ca2877ef8d8c24e949df754ae23ed702900b055adf556b4e61a7b74",
       "revision": "canopy-06b643768-96",
-      "note": "The white roof-like rectangle with a side projection appears similar in both images. Height is unresolved."
+      "note": "The white roof-like rectangle with a side projection appears similar in both images. Height is unresolved.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "520f4d5c125dedd752b12c78a745a9c4b4e1481575276709316a684fef5a3c28",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0009808",
@@ -40767,7 +40816,12 @@
       "outline": "40ecc824d9d8da0738efe4a925b5aae1aa63b9feb0fc372f61fdde9ff058b2dd",
       "model": "0764cd979424dad222d79efc1ebd9b8cee932c2df7de6bc4000ef83b14118379",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "299f5f099826e4df631d6961513d9e1de1443e970b684a1c916f1c43a30ff758",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0016897",
@@ -40797,7 +40851,12 @@
       "outline": "d16ef8a08e3ed14dfc39b977673a12295b1e785c340d4add7bbee92322686c46",
       "model": "bf50890c5a3508b5e8360f1a0832587826b6eb3f8697b4b5b397c2503478c131",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "c7fc11169472a98f20a04afd7cda467ca48faa23978add6364ec99f34dfde695",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
     },
     {
       "id": "0018335",
@@ -40817,7 +40876,12 @@
       "outline": "2dfaddfe1f9d22ac771dc71e6919a155c0bec6518fb2333d5c2656f6b2890adb",
       "model": "ef9691166aaa3764a3181bb68aa924777316562103bad66438d530db77eba016",
       "revision": "canopy-06b643768-96",
-      "note": "The playing surface extends across the raised roof shown in the game."
+      "note": "The playing surface extends across the raised roof shown in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "9c8f1dd8861986c37301a8b30c819c9fa81b505b97978541feb691173e7650f9",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
     },
     {
       "id": "0020955",
@@ -40882,7 +40946,12 @@
       "outline": "d523dd9e078a87319aaeb5c2e06ae708622ae74208f911529028ced772217d81",
       "model": "e681724a18ed0a32a4ab84ba1e7b83a679714b60d299f4d14e6efbae1c3e1b12",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "b95588da876b3ca860a8e5731f57b6af8b2d92a07fcdd8e9bbdf905c322736f2",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0032384",
@@ -41057,7 +41126,12 @@
       "outline": "4b3b1578b0f482fbd2c7bb9c9b013ff872234069ae2c09acb00834cf32f6e869",
       "model": "89022242ffdfd18160806b29c9d078bfd02d9fcca7c2575ac12ac18855c8b96a",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "5ba3e6598dbf7793b744a8e30c0a66d5257fcc433d3897841c05f112daaeebea",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0049928",
@@ -41447,7 +41521,12 @@
       "outline": "0725fe058e0afa9c92bce28b8a16f3824f12d5fcda84b232f221c239d7f7e82c",
       "model": "6dca286439f27f24d40407d2483185f8baf9ecc0478a49f91a420ccf554b66dc",
       "revision": "canopy-06b643768-96",
-      "note": "The model has a slab on the west side where the aerial shows red paving bordered by green."
+      "note": "The model has a slab on the west side where the aerial shows red paving bordered by green.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "438ac99cd43b4be092aa9a7f9df6a1a8dfb06ef213b3cacd7a50c6fb07952616",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
     },
     {
       "id": "0062213",
@@ -41457,7 +41536,12 @@
       "outline": "d9bd2a4b2a59bc4a91ebad672d4b92fe58a8e0a1d97ee9bbb0ffad0783f45eda",
       "model": "cea62c3b966ebe683b53aeef8f08a8ac8d9d0251869553fee194708fca5c0dc9",
       "revision": "canopy-06b643768-96",
-      "note": "A parallel red court occupies the position of the raised center rectangle in the game."
+      "note": "A parallel red court occupies the position of the raised center rectangle in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "becc13764406c1f134f5f8c664b3e75422a2bc1af159e4f99a624f57f9d2531c",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
     },
     {
       "id": "0062543",
@@ -41747,7 +41831,12 @@
       "outline": "d4b9d39d9913e3b1777cf3443588d3d82a44163bde6a6dfc921dd9b493db6b00",
       "model": "01ae9334fc238e00405ba1fdf6254ca4d020daebf4b28ad0fce9f69382167651",
       "revision": "canopy-06b643768-96",
-      "note": "The rectangle straddles a green playing surface and a gray strip in the photo."
+      "note": "The rectangle straddles a green playing surface and a gray strip in the photo.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "120f45371af623b33bab8a057e85ad6c0d1e257895343725766fd7f463b59831",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
     },
     {
       "id": "0109642",
@@ -41757,7 +41846,12 @@
       "outline": "a57cee71a52c2423bc6f5a1c21adea09e724da8aba3e6323925a5e69e073c9d7",
       "model": "6cf0f56b4e17687da180348b7db3f475f9524d0859e78cafc5f2083380513df3",
       "revision": "canopy-06b643768-96",
-      "note": "The gray-green extension of the game roof covers a green court in the aerial."
+      "note": "The gray-green extension of the game roof covers a green court in the aerial.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "daba4ea96542e54a71a7cfc66e1e14d691ef5cf995338f0b88e95b6b0c18bb24",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
     },
     {
       "id": "0107854",
@@ -41932,7 +42026,12 @@
       "outline": "0b806888733ec59852a0c4bb00fbd6a24b94609587cb60bd481c43e24fd34385",
       "model": "e055929478910b4d575b397c17a1708741d1ecae9e5e70fca586577b580b9d3e",
       "revision": "canopy-06b643768-96",
-      "note": "The circular white structure stands over a plain gray surface in the image."
+      "note": "The circular white structure stands over a plain gray surface in the image.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "e88a3a929abcab78542bfa1cdbf885bd059e2dd243c658496330c21304b3eef9",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0121525",
@@ -42192,7 +42291,12 @@
       "outline": "b7437d2aaaa1c30169d044a148245c1e410893081ceb6a291ea0535b67d794e9",
       "model": "9e4f89e961ae005535876f15ce0ee112f88b260026d8f7257912269e4de57fb5",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "5401f913232defa19415f639a90fc900c2870ed5b46eb20cfa64e3f93c037a4e",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0131663",
@@ -42602,7 +42706,12 @@
       "outline": "d9a5e3359cdbfaf9c4fc983608d1dc1e53d5cc4c7bdaf79a8fc1e4ce67606d5c",
       "model": "b9da83473d30fad87dad88dd2a0555a25ba882c180857ab7f0678ab6f99496f8",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "bf7f181b964c3904c1bfcb6158fb01e60d2c32cdf480c553f722ef53bcbd0cc0",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0141137",
@@ -42632,7 +42741,12 @@
       "outline": "f14537d48307172ded98a83878cdfb6e9122a52939b99a9e43caa2f39413bd99",
       "model": "ba3208e874a53c868bce243585b6d681bf52c5f4d31be0f6d7390d2ba2420464",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "15f3e07108d889c316e250c5fdb5fd926c7454737308e65ad62731fb7103bc53",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0141605",
@@ -42757,7 +42871,12 @@
       "outline": "e2a6d91a6420420f8d8d30d1ffec8b00c77340bf280673ac77aecbc308cb9b79",
       "model": "794029485b22ccfab0cf088be27894be1cea0198cb66562491c682ab37a5c2b0",
       "revision": "canopy-06b643768-96",
-      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface."
+      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "2318332ade957b6137414cd454aa066ab3f8e72aaa3cd01ab353932dcd7d81b4",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0154806",
@@ -42777,7 +42896,12 @@
       "outline": "5d17984617d5173076de61955ef308ff66e685779aec67e68c34a41d747e9323",
       "model": "907da3437df8c48ed9215277f5318353741fc4d99b2192f3e7bba741cf8d1905",
       "revision": "canopy-06b643768-96",
-      "note": "A narrow bright strip is visible along the same line as the model, with no clear indication of its height."
+      "note": "A narrow bright strip is visible along the same line as the model, with no clear indication of its height.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "9fb142f65a5fac38508d7a8d18001d14e4ebce2a1e616e606ac93c94cbaa0d3d",
+        "note": "The playing area and sidelines are open. Color and line details differ from the aerial."
+      }
     },
     {
       "id": "0157923",
@@ -42797,7 +42921,12 @@
       "outline": "a68d657c9a1b1cfc75db1c93747093587441de009850a9fa762bd5d8597b80d0",
       "model": "46386b2d2801a7e131978064d153e03b989b68f56641fe5a727cbc2b57b66a09",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "ea1aa73820a95328fe97a7fd2aed897b3735ce53ea13e4bea1425928240c5eb0",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0157822",
@@ -42807,7 +42936,12 @@
       "outline": "4292fea05da7d978bc12674e3715bc03091b16e5e5f9ce9602199c0dd7712727",
       "model": "0a6fa62bee4c8b9d03c2f7af279f8ca0ad840ee1b599d25110e3f1127babc396",
       "revision": "canopy-06b643768-96",
-      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface."
+      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "fbaa3858db38ad752eaf80d49dfe5524f084fd75aee0bac6c3b2fc6e03b31a3d",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0157872",
@@ -42847,7 +42981,12 @@
       "outline": "854d61e5f205db1c4d75b34765256551dc9a29c5e67f4adf781d309adcb9aabe",
       "model": "83ceb03f6b3a21fd022f581274f275940d68859fe02e04a6aecccd402ceb4e61",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "a8b15db17feba6108456fd7c39a592eb2bd9c6b90e466cd168475f26610b947b",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0158938",
@@ -42877,7 +43016,12 @@
       "outline": "890389b1b6d02e94bf0070cfacc00e839daed49f8519a8a4ea03a5d18ab25fb0",
       "model": "0bece3b802fb66fc555b1a2460dc9dde45cb19338391719c8f598ce6ef09ceaa",
       "revision": "canopy-06b643768-96",
-      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface."
+      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "e2e4b0fbe28d511e63ef4349bd913f01c818600c70ad5fa79a6c1ddbb714b9b3",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0159340",
@@ -42907,7 +43051,12 @@
       "outline": "e763954378722f2c83ccec6b2dabd25219f44ff847c558383b2ed362e8a75de9",
       "model": "5acabcbe8b5428df3e6182ce752604cea22f6e842887d4bdc3f93c079b663fb0",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "edc6f3dea8e4c2fb8723c169b06599917f1135ff8993bdc86d848002432dd3aa",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0160846",
@@ -42937,7 +43086,12 @@
       "outline": "efd47656cd49d37762c8239546810df8200e8d19a7f5a373c53fb849270d14a3",
       "model": "02b5348ea092094dfb431631e39db8612b0a933536897efe17c1495a2047f46d",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "80dd935c3d8572717461dde01c3c0df5398a0d4db21784cfa9e8bd7dff52819c",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0161741",
@@ -42997,7 +43151,12 @@
       "outline": "9feb2001e7a1653a8d8dfd84a39f417c1567a59abd881d4e29424f5ba0172f14",
       "model": "188138e8cbd83fc4d9056a7079aebc413359a1962ac68194ff55f25f34e7a7b1",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "eee441e416c5af87ebbcf268e973c911ace84ca7212230a9a125d6c6aaab598c",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0163550",
@@ -43017,7 +43176,12 @@
       "outline": "dd1fff40d20201ab1d486d6bf625afb4dce925c26d7b247e8aac411615ab3a49",
       "model": "6c35f9c6fd21090016b610f294938f0471fcc1e10e95e94531e2fb55a785b92e",
       "revision": "canopy-06b643768-96",
-      "note": "A pale strip continues into the next section in both views. The image alone cannot determine its elevation."
+      "note": "A pale strip continues into the next section in both views. The image alone cannot determine its elevation.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "1805422fe0b3a1dbaf9db3f8981048c8cfae95e4dee47af025defad58660db47",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0163983",
@@ -43057,7 +43221,12 @@
       "outline": "eddc1e08154283130357be7dfe604ff448dbbfdccdd73fc721e86a9a4bf4dedb",
       "model": "ec8a5f8b40e16e9e341a6db0eb3dae8cfe4956b34c11cc427eb32ec3eca4e08d",
       "revision": "canopy-06b643768-96",
-      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface."
+      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "6c6fd07562222d8916210cb84b1253ff9f5481c9a4796ac18c175e0c64cb9855",
+        "note": "The playing area and sidelines are open. Color and line details differ from the aerial."
+      }
     },
     {
       "id": "0164916",
@@ -43107,7 +43276,12 @@
       "outline": "548f4615fc7939074fb53ac08f3c703d395f8506955a3dd58829cd4600b0da35",
       "model": "fabcd22ca48c6918f58ea1dac38c41966327cb14e96ff54a9c48bed0e69b9c17",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "0eb7a2e827a1529fbdff4fcf358021a0b1794378dec04784b11c0a6fe96606a2",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0166067",
@@ -43197,7 +43371,12 @@
       "outline": "6878e8d48807083906799fd96ad31bd351a9ae5f4ba21255bce37fb48606ca5d",
       "model": "ccb4f1bbc67ee6ee1966c2ce9cf353277ce4c0fe5c8d3ab503c70821f35c04af",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "bd63ca46917adf5813bed87c17f2050bbe86d5dbaf14cc1ff6807d16d98c5a67",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0167024",
@@ -43207,7 +43386,12 @@
       "outline": "2b05adb7bf45a5a18df817737afff0e49993ba7a1b812f0c00febec3b68c18f7",
       "model": "26130807565f21c4d713be7fd2701ae5a9d3f9c2a8b56441087aad3174584eba",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "21ce4d3912181f8624993dce226b01bba9e392a0fad99c47b90cce5ce14d7551",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0167034",
@@ -43227,7 +43411,12 @@
       "outline": "a3f03613cb300c6c67449f765579c04c4857189293cbf16a5fed25fbc7b9577a",
       "model": "18b0fae241ce293570a0d9e0204847eea08f44aa1be965fb97b909c3b2937589",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "fbffb736753286e6e3587bfd3ebf1a0d1606e019bd698dadeab024b8edf0c0ea",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0167097",
@@ -43247,7 +43436,12 @@
       "outline": "db3b1a3c4e8ac0868e99450146dd6117ebd7e415a1aa69878ab7839bfa0f470b",
       "model": "0104267c514958147d3df7846cf13e2dbf082e8d710260941014408673767ec6",
       "revision": "canopy-06b643768-96",
-      "note": "The small dark square in the game is over a continuous strip of green turf in the aerial."
+      "note": "The small dark square in the game is over a continuous strip of green turf in the aerial.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "fb2da9afe2ae49c976c06c1b3d4aeee03bac6e28511e5c2f5983ca10b68a3775",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
     },
     {
       "id": "0167169",
@@ -43297,7 +43491,12 @@
       "outline": "1d3f6498f33eabf7a16888ec0f38b50d7715af59d868da0738873a60c5ae5f19",
       "model": "876732195e8cd1670556bac7c106549ff31706839afc1a4b677a0cde94ce8a79",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "772d943fdcb17d7d9f303e1149e9e3f4dfc76521c65e63433df2be8df03c4544",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0167440",
@@ -43397,7 +43596,12 @@
       "outline": "f8050fd30c22c6fc2c351be4b028eb90f5143605e17b0600b7465348680f6b9e",
       "model": "decdacfac207f4debb90a0f18c11f5b5371caac5027f73dce0bf2b94943bfef3",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "9459b7b13af47c0b2870c43718d0b3ac5d95eeb097861da8c40e4c2dbff776e3",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0168209",
@@ -43427,7 +43631,12 @@
       "outline": "4e7f43b55c5331704669460912316d49c3fdc4ff4071acf82c0c7f2399441d0d",
       "model": "c4837d611e86465ec173fb8d3ea56a7975f0a621ba8fcbb0238fe97f253debae",
       "revision": "canopy-06b643768-96",
-      "note": "A pale strip continues into the next section in both views. The image alone cannot determine its elevation."
+      "note": "A pale strip continues into the next section in both views. The image alone cannot determine its elevation.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "f7a58f649bc184491d39235779eb86b735b9641eecb08b6b3f52f5702cc2bdd0",
+        "note": "The playing area and sidelines are open. Color and line details differ from the aerial."
+      }
     },
     {
       "id": "0168336",
@@ -43437,7 +43646,12 @@
       "outline": "422167cf7b4a8a873aac4a12fbbd5cacd4d85a338bc64eb665bf6a885cdaf8da",
       "model": "fae871f73d727742fb5fcdba027a44062113a1c6727268f24815ff25b6bfac80",
       "revision": "canopy-06b643768-96",
-      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface."
+      "note": "A shadow or dark band crosses the outline. I cannot separate the roof from the neighboring surface.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "177fdf38247ff76dfb27f23ecd83839bfce4b82732b9e86283ace471585f56bb",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0168338",
@@ -43457,7 +43671,12 @@
       "outline": "604f1bd0b8a015968739b549cc0c0a59079c0333d9db9c2e1a2d60990359dc95",
       "model": "975c1fbe0908824e09cdf94139ce47e13704a6bf72a73f9696db599b8c32d934",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "72cc338ca02a769842af8d5e556af72be4bc9f91dd973370674d3ce95210c258",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0168469",
@@ -43507,7 +43726,12 @@
       "outline": "30dfd7701a777da00fe82ec1f7ce8227f460c9d16fee70e79901a9a80ceb6f67",
       "model": "5e8e6b42d4555c747cc77b83306b432d91e636a12cde258e38be2c991d3b20f2",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "089694001378246e47f1da7d9a0ab406f56c8b7fdd3bac582021a5a2c3486899",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0168663",
@@ -43517,7 +43741,12 @@
       "outline": "3ed094af5437ad1230faa6c9ed52be457c5038de68b41adeebe971aa5d91192f",
       "model": "de2223ee0401ae05054d7b578b4cc4c2863d1e21f36e870fa4e8e3d6bf7c0d58",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "ea314809305cbe1ab768c1cea36d8dd34952cdb26e75a2fa26f86c5e1d850b3b",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0168830",
@@ -43557,7 +43786,12 @@
       "outline": "eff0e33600289114239f7390258e85821c8ae9c944791fbb9aa787476f605769",
       "model": "9781d611ff6d2b363c3b3245fa3af56b45ddb33a8bd0df8a8ec9bf20f1293562",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "ccbd60dfeb978d22af88502d7dd70befc01aa03833e9803ea13a730ec8a280d8",
+        "note": "The former solid is gone. Paving extends through the outline, without individual parking markings."
+      }
     },
     {
       "id": "0168881",
@@ -43597,7 +43831,12 @@
       "outline": "b87f82b1edd589ecc9b96eb5bfd217a00a85eaf3444c15200aca4e5984c3d8c6",
       "model": "a27cca70b6735406aa53357830d2bbd62f6d2c852d861e84521a6c94e492b6e6",
       "revision": "canopy-06b643768-96",
-      "note": "The aerial patch has the color and alignment of the adjacent playing surface. The model shows a separate roof."
+      "note": "The aerial patch has the color and alignment of the adjacent playing surface. The model shows a separate roof.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "b7202520013b697bbd9950dee2b5e4a15031f4503fd2b360f010d2099f38ef78",
+        "note": "The playing area and sidelines are open. Color and line details differ from the aerial."
+      }
     },
     {
       "id": "0169033",
@@ -43817,7 +44056,12 @@
       "outline": "0442d5beff7a7ed5bfb904595ab8870d0be0edf8d1f3a18c02b821d0c894e61a",
       "model": "dfda0f4b5f0a0c954b8ce846cf355cbe1a59d1466fdc808fac5831afeef54866",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "696840fb42733697bc69c3adf80c3504715cd28f411096de216f39987fe3062b",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0170055",
@@ -43897,7 +44141,12 @@
       "outline": "0e59fc3efc352fa93bb8a9462881fdc62577072a07ee6fe71bbf3f1f4f0e5a28",
       "model": "6b68724c7f0af8f334c3499e6a9ffa5050914241811bf275e31023fda3a93c8a",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "035721d5a73936605da87b246f5ad56539d72a2b236423e7ec4aa7b5d3387e78",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0170333",
@@ -44037,7 +44286,12 @@
       "outline": "8a6d8ea7fedbc444ee190960324c0430c519009a8cd668501a7abc96cb8e5930",
       "model": "777296c88b10378f1950f7ec719dd98dc09359026154758ff1977e31a5ebf4e7",
       "revision": "canopy-06b643768-96",
-      "note": "Foliage, shadow or dark vegetation covers the marked location."
+      "note": "Foliage, shadow or dark vegetation covers the marked location.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "4f0c8a875f4d82a52256971ccb2e97018e1bca6161b5c2c68ab47402b4b99b86",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0171146",
@@ -44047,7 +44301,12 @@
       "outline": "bccf2baf245731e9b9909512533e7b23abe982fcc422dbd8a0ed3c41f1416171",
       "model": "c13e1db3611bf7e06a20d0edca0eadf6adc9064ae60f20d2bc1fbf183103b037",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "d318f98a6a168099f5028c637213187d4b51c0aff59ef45ce70f09e5748a7dd9",
+        "note": "The schoolyard is open and the lane outlines are visible."
+      }
     },
     {
       "id": "0171150",
@@ -44687,7 +44946,12 @@
       "outline": "a19cb788b132d248894165cd33c72485074b7d3b4dd6378a8f4a8537f6a6d81c",
       "model": "1fe87b4d7a2269f2fa35fa5a2713f68bb817b4afee15bfcca5030b78c16cf111",
       "revision": "canopy-06b643768-96",
-      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above."
+      "note": "The modeled structure falls on a nearly uninterrupted surface. No distinct roof edge is apparent from above.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "c318e3b6cbe9ba17131e34d3a5c56c5359ae7cd54ae0e480644934a18406d4e3",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
     },
     {
       "id": "0174750",
@@ -45062,6 +45326,871 @@
         "revision": "alice-griffith",
         "model": "98cf502c430629599dcba8d0c7a519372a7935f205d1504754f82effc8427b15",
         "note": "The pale foundation now lies flush with the site. The former diagonal roof is gone."
+      }
+    },
+    {
+      "id": "0163379",
+      "segment": "1981000",
+      "width": 20,
+      "photo": "561cfabb0570b8b228e0885a6f40997cb00ff091e3b8d5d211ca924fe8d2e876",
+      "outline": "f4280f6ca56eb3437ff9c694bf2c8122ac137f3dfd5c915b5b3f04b95256b275",
+      "model": "54328fe6c2ce4e825801a1d3a010337efe403673e5d11cc54e776661ea4f052f",
+      "revision": "canopy-06b643768-96",
+      "note": "A pale rectangle on the green court corresponds to a low tan patch.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "72d85c2d8b048304e5932824a757e83c5b6ee1e77beafda6b4f544b2d03096ae",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0006743",
+      "segment": "15327000",
+      "width": 61,
+      "photo": "fdff687c8407d374b6ae2f665fa2fec0de041357b0448f3b742f030e6f24a88d",
+      "outline": "0cb2e160ebdbb4164385869e4d588b1006abe2c3dea2627f31c23c60bf98def8",
+      "model": "31c54c4c0cc69a0beb1d775ba7d5b026633771df6cd364be6b7654ea5919080d",
+      "revision": "canopy-06b643768-96",
+      "note": "The aerial patch is broken up and darker than the surrounding dirt, with no clear roof edge. The game shows a single gray roof.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "a3e0ff91f3efac4961228581e832ba2f77aaaf678f5aeae644cadb0dc89175e1",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0009234",
+      "segment": "12936003",
+      "width": 51,
+      "photo": "122897df05d498ca377e8a5da719e3cff3ad89567fd5274648286b134749800f",
+      "outline": "9b4d73456d09ab706b508323707e84e6841a3edc368fb801b644078ca64ca846",
+      "model": "43265076bd8010748f073ea9360410709ac116cbac39c94e3174a95ee7abfc62",
+      "revision": "canopy-06b643768-96",
+      "note": "The game shows a gray roof. The aerial scene blends into light dirt at this spot, with a possible new structure on the map."
+    },
+    {
+      "id": "0010235",
+      "segment": "12936003",
+      "width": 47,
+      "photo": "2450b5054f2bfd276bddb2f684d799c3e9dbd6ea7282c7e95d6f0da4cc8fef11",
+      "outline": "bf7cee8669b369bbaed2db8f4c3b3f12023131d70fe1e06ef5631a5621fe14db",
+      "model": "99e88fd7ca4844b4f08a9158e81b0b89a39c4cc9751ea2f79472f831a1214eaf",
+      "revision": "canopy-06b643768-96",
+      "note": "The game roof appears too distinct against the pale site. The outline touches a newer mapped building."
+    },
+    {
+      "id": "0142984",
+      "segment": "15323000",
+      "width": 21,
+      "photo": "7409e038851e00c261a5e43d13e146ee9aeaf49f737ccd0ffeb45f17b968f205",
+      "outline": "b84677dcf7ad513518e152f0470074a90c3721ec93e82456b44292618ef99655",
+      "model": "b288feeca04ccc183a69b1164cd72885c57c9e45c8f30ba36b74e18ee8b5c343",
+      "revision": "canopy-06b643768-96",
+      "note": "A dark line runs along the top of the L in the aerial. The game treats both arms as one solid.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "0519f96306cec92576826a51768b80dcea0704e563fedc4bd087c685ff66bea7",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0146439",
+      "segment": "15323000",
+      "width": 28,
+      "photo": "7f4f9a2b84721f5cf70d010ab818229b263940789b2d0af9a58f1cce008e1435",
+      "outline": "6a6420457fdd5e1cc9b6b008fe1b69b0b9c2b59ec619ff401f360164c0dfc939",
+      "model": "3cd560516166135c5da701c84be373a00f235c3bfe5b08e5bab3e98887defdeb",
+      "revision": "canopy-06b643768-96",
+      "note": "A long narrow rectangle blends into the surrounding bands on the aerial. It has a light blue-gray roof in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "be4a261bbdbfad4c383411ca3413e2e7daa594fe8e1a26efa9989e2960c068da",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0158640",
+      "segment": "12936003",
+      "width": 25,
+      "photo": "bdd93f81711951a6999ec5b1d7c2ad59238947fa473766a23ba24f58b7378462",
+      "outline": "10a54148dd8bf1877274381a6c7bfe11d9d78ca5fb95d4ffa800908ecfb49797",
+      "model": "69f1ca794ac20b8c43d7bc34e7524f9bf268dd69aea02858dc37f88f178d6902",
+      "revision": "canopy-06b643768-96",
+      "note": "A bright vertical band next to granular patches appears as a separate narrow beige strip in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "ceb09648595a9d327e63d7aa312c5b27d9c50fa9db621e09841661b474ac8ffe",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0163690",
+      "segment": "15324000",
+      "width": 20,
+      "photo": "2edbbf6e4cda2849a8c484e2e59a6e5a60c42b50132ee0f0f6e4d20f7e122fa7",
+      "outline": "1eff639a200cf21ebeea0459104c6de35213dc2813a8640ef6013c4a05d21107",
+      "model": "11632ce1731d93c2d8ee68475fd2082e5aa86277b8402c94aace488523350e0c",
+      "revision": "canopy-06b643768-96",
+      "note": "A pale patch in the graded area appears as a thin light strip in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "8dffcc6d56d5b657841f357c73addd5bf5f887ce08681d6b782f085d119aa308",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0164343",
+      "segment": "15324000",
+      "width": 23,
+      "photo": "e6032177b2173a2e948574163bf1f1058f50bb7e56f769bb5e2942f988b20fd6",
+      "outline": "c89409f3052fac18ba9fccada4089dee0f5fae6f1919fb7aa3b43f527580e72a",
+      "model": "9927407d1caa0f110fdef8ee2abf123ece3848175d3475b7c55b6294a146ff3a",
+      "revision": "canopy-06b643768-96",
+      "note": "The thin band has an indistinct edge on the aerial. The game places a narrow roof here.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "e3fedecc6082f674c0d58fa0e979d6f527f501f6488b6deb5a6db3a75e7e9839",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0166813",
+      "segment": "1232001",
+      "width": 20,
+      "photo": "854a311b7d513ea28ad3ec72ebce4b816b118ad06807ead2b799b914ca1987c3",
+      "outline": "d6ae19e2f4a6ab2641b7310c2f2a0567a97ae5600fb1833fb8f3de164048a33a",
+      "model": "e8f43e652d99d3647e2ae88d7bc111ee5200aaf7d9aca3c400b9725100b5d5e3",
+      "revision": "canopy-06b643768-96",
+      "note": "A darker band cuts across the bottom of the small pale outline. The game shows two adjacent roof strips.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "38c41417b17f7bae2da5938498262a8875eab93dee55b33fa81e49bd76cbd158",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0168608",
+      "segment": "15324000",
+      "width": 20,
+      "photo": "996d1bf40ad594f750f7a1c5d293a930ff3fd23035c8e5c5beae031ae99ea279",
+      "outline": "adf53af6986e55891cefdeea4beb7ed8fe3da5c9189dc128c85eca1a2d092c87",
+      "model": "4914d25d207479c7884e70a46a0678262a0b4bd6f9d1703c363659c7be0021b2",
+      "revision": "canopy-06b643768-96",
+      "note": "The tiny outlined spot on the road margin is hard to resolve between the dark and pale bands.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "ef134f44ed60a02d42bb41765846071b4043d4b11e725c85a894fa3d3bc8de98",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0171677",
+      "segment": "15324000",
+      "width": 20,
+      "photo": "efd77631238ef86b2c0fb745738835c1391b969ac4f408fd01f0063951d72723",
+      "outline": "6e908112fab5edc0a7d20c815e0d5cade7839937aaf2657b59b452d1e8018d6a",
+      "model": "1f4d80abf4c6180c0bb716311bd9f1c88b4246e80bc27770d0d6984add924d04",
+      "revision": "canopy-06b643768-96",
+      "note": "The narrow dark area is indistinct. The game has a small light-edged brown shape.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "3cb7d1ee2167245e32ba122a730c47af99af90ba656c673ab259174634113e1e",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0172453",
+      "segment": "15324000",
+      "width": 20,
+      "photo": "0328615daa6f884deba89efbaa2ed5253bd395906d1111b75862709b73530a39",
+      "outline": "53e74df0ba1003cce136083e227f7b0fb4a031b729e66383b4e2ac08976121fa",
+      "model": "850f8bc173af83cac8ff44077eab6e134d54398cad6cf48d5919e7a4763d1da6",
+      "revision": "canopy-06b643768-96",
+      "note": "A few gray pixels in the aerial occupy the location of a separate pale L-shaped game pad.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "bda08f2cf500f1ec437f42208d09dd91433f45dad125055039cd734d17ec10d9",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0172437",
+      "segment": "15323000",
+      "width": 20,
+      "photo": "b34955ac584bd9c3df10718176b9b892112870e95011e4a014850972da0b7ca3",
+      "outline": "91c90c4b885008e221190c53d3cd6e1ebca1e647d6982bbb6d22a43eda728985",
+      "model": "541fe7587276175a35a5944fdf04ccb87517028cf9ecfe07bfc32b1bb7a1f56e",
+      "revision": "canopy-06b643768-96",
+      "note": "There is no clear separate aerial roof where the game shows a very small dark rectangle.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "27ebc8db7e92b0ede49cae3700200ece46ed7b2adeecef6595aab91e491e5e6e",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0062182",
+      "segment": "1148000",
+      "width": 34,
+      "photo": "a6df1f986843acee969bec635e442ec74503dc3f503574750b1c898ca3e763a6",
+      "outline": "5b415405ed9299429e3fd81ac24fb477020babea1d5359d20438c4e007823405",
+      "model": "cbfdb84fac4b0d4255af8fab562ff5e51904dbac4353d7a31b2c3f0b98d1a40d",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline crosses a red playing surface and its margin. The game surface is a plain pale rectangle with the court markings missing.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "1713f12c950cb93e04eb5d84d62d2749cbe4348e4aa931b4459d024b75b42960",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0062185",
+      "segment": "1307000",
+      "width": 34,
+      "photo": "96fdcc27adcb334e57479d448c56fccbeb226652113bc6964c18d76135356e14",
+      "outline": "75df3be41d199e71511c03f9ded9bbe98af8fcd8ef768528e6d711f90a3896c3",
+      "model": "8a1319d7a32e07f8b0f6935a7613ddcf75547b00d5832d4b50bdbeb04a188276",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline crosses a red playing surface and its margin. The game surface is a plain pale rectangle with the court markings missing.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "452901a01921be15945e09bdb0e852d27b604b88ee4143cb5dbfd77cfe3f1fd4",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0062218",
+      "segment": "1148000",
+      "width": 34,
+      "photo": "fe3041352af177f6148f1f88f26104081eadef0a8c8d35f52ae829243adf447c",
+      "outline": "bad198187437d94dbec24328d44d1cac79fefd5313246c5be4711badb99b482f",
+      "model": "595665bc33d5e0d5ff8de579fd521c088043adc91df1105ada7bec705edf979c",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline crosses a red playing surface and its margin. The game surface is a plain pale rectangle with the court markings missing.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "6e3c32c56b2f3125d56a36e0d677731083ae267e376c95b679fe0199a33a50c2",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0062204",
+      "segment": "1148000",
+      "width": 34,
+      "photo": "197128326cfa0647bb934e3cb9537d554f96111846105057ba8d5949a1a504ed",
+      "outline": "17cc97a257a6833bf09c52747298be82aaf8406bda9bc5631969b075413194f4",
+      "model": "2551990a78bb254a768540cb1a4d86a0b29defcffc16619d397f6a31e9c243ac",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline crosses a red playing surface and its margin. The game surface is a plain pale rectangle with the court markings missing.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "061b16b07091a3a06eb2ef3dca69fb0c79ad36bdc1646c4896722af931623ff8",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0062214",
+      "segment": "1148000",
+      "width": 34,
+      "photo": "d08385e08319733b57d242bc4d71360ed41cd7742ef8ec9a486f431dfbb4008c",
+      "outline": "6a39408730caee6b899ae2ab8122342c68ce357357216ce832b1d1e6d25e80c0",
+      "model": "af21bea993a6837cb220f92ff965bb407104fb9c38ea5e087c4cfdf78ff3c8a1",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline crosses a red playing surface and its margin. The game surface is a plain pale rectangle with the court markings missing.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "af4ca04545e11b28205e120f43c5ccbe351fb41ecadc1ae27ada3ff3e73dba2f",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0062187",
+      "segment": "1307000",
+      "width": 34,
+      "photo": "58bcec5ff4dce5c68ae4f11b0ae292c93961dc6e6f1e1dc917b88c2432e41dc9",
+      "outline": "c717977d9d9498869dea170bdc5fb8ec86251c5fc7828a13fd18f6cee5384c0b",
+      "model": "ed05f2430819fd1b434e96e9d7f3c44359e06639bfcc61e2700b886957adf824",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline crosses a red playing surface and its margin. The game surface is a plain pale rectangle with the court markings missing.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "f79d5d36c68c8e83b88870af344f9246bc3b96b70e7890aa8f23e924c2cd5171",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0062184",
+      "segment": "1307000",
+      "width": 34,
+      "photo": "834c7c9c8df23d2a24016f181a116fe1e8df9f0f33819698e1962a6042ba31ab",
+      "outline": "b3e16ae139c37c4519032b43900377110837e4841cba4deabafc7742e16c41b9",
+      "model": "75d42acf6c47bf6b544df15877a68c9ea6d848b33fc21a221485ea07fcf3273b",
+      "revision": "canopy-06b643768-96",
+      "note": "A strip on the edge of the red courts appears as a pale rectangular pad in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "edd0bcc64e68c1bdc7f6a29d31f18227b1b8470c656be6b750736067d7e52c12",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0062221",
+      "segment": "1148000",
+      "width": 34,
+      "photo": "67dbd11c484de0dfeeaac3f7bd8acc12f910d95449fbf6dd46da867ab4a340a9",
+      "outline": "aebb14e8837c1fea6525bf398734ec3d14e2d4a96f8679aaee38f4cded01f899",
+      "model": "babc76cd4d8f411ab2b74e736a8487b4df22880e190f2d74976afce1516867f7",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline crosses a red playing surface and its margin. The game surface is a plain pale rectangle with the court markings missing.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "3ea2a4fff2796aeccb7527e11d0342149cdd74c22639e9e7369ab0f797501740",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0120585",
+      "segment": "1307000",
+      "width": 26,
+      "photo": "33a009b079a7f4cac9f868fca822c8938545a6fcd99df99d5d0473484f61358e",
+      "outline": "92a6e57c6b4a0e13a7319f4cee73d6fa4ceb780a24da2a595a8a1084167b6f28",
+      "model": "0158f7153a20d16033057e9442932424ca6b54aaac465be7a0b7b42f6a4472db",
+      "revision": "canopy-06b643768-96",
+      "note": "The pale strip just beyond the red playing surface is a separate beige pad in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "068a456615336011dcd6cec4797d48a4116386ef062836247c94db1fcda89c96",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0160185",
+      "segment": "1307000",
+      "width": 24,
+      "photo": "0f14b8cabda3be1d8a404efac58bfcb5fb5b31df33dcbc307efc919ad0959734",
+      "outline": "51a1691fb5f469cfcbf439eb2f405db17a7ee8bb7f7232bb7d0f770602ae3679",
+      "model": "415e5da139dc901ce66e7ebf0d4b9c34a07f8b66ee74bca85499d305962cd4be",
+      "revision": "canopy-06b643768-96",
+      "note": "The narrow strip above the court crosses a dark edge of the paving and is separate from the nearby game pad.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "00d95bdcd95cad29e7000cf4f991a20c0bc5de516c67294fe238c3629c632ddf",
+        "note": "The old pad no longer cuts across the red tennis court bank. The court surrounds remain simplified."
+      }
+    },
+    {
+      "id": "0097404",
+      "segment": "5712000",
+      "width": 27,
+      "photo": "d32596bb72c9b3de2cbac6538ab23ca3676fbc019b361053b1bc9e58e682e197",
+      "outline": "f7beafa906fe71bff5ae4e025cb4a625900cdd202269e366c519d3533e051477",
+      "model": "145f7f69347d8d63db804ace9bf893a02b62f63b17641ce530257b8eaab175be",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline cuts across the green court. The game shows a beige strip in its place.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "8779425708d0bf9d0d323b30f421a4f2a494cb39c44da5678a2d929a7caf19f0",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
+    },
+    {
+      "id": "0104671",
+      "segment": "2718000",
+      "width": 27,
+      "photo": "08f254d176f3234784172cb30abd3f696e1965aabf9588cddff72726228b27be",
+      "outline": "6f361b91e1201bc99ed1bcc3207de5f78521ca0cc75e66ec95e03858c62fce27",
+      "model": "19a57c57743a32d3f3720c976a89eefd6fe3304cc9a27781bfde9abc1216e53b",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline cuts across the green court. The game shows a beige strip in its place.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "527820af79935c7a802f53e54a89ece5d419c776b3e481834beb123b4f6d1def",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
+    },
+    {
+      "id": "0111950",
+      "segment": "5712000",
+      "width": 27,
+      "photo": "abdf4948e527b7f3a1f0a0397973a86e2965bb13c9ad0f9cb9205c8b0cd9f499",
+      "outline": "10bf43877a8b863ebfba86773324d25eb6ca0ae039fcee737e4c917019b703d2",
+      "model": "2f051ed2ee7ae1c9e8d646c71223d4c8d55e7106844fb1347f79afd77fc2a2a9",
+      "revision": "canopy-06b643768-96",
+      "note": "The outline cuts across the green court. The game shows a beige strip in its place.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "6c663422b49dd93acd2dc83d439d8f3a03f5abbfffa360706a7ab2c831b24c9c",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
+    },
+    {
+      "id": "0116164",
+      "segment": "2718000",
+      "width": 26,
+      "photo": "13dc6a8d21ef45795dfa392e3283fc37b0180b35c1e091d272ffb64bc60e89ae",
+      "outline": "f72d4de2664a246560a6c259186299525f38a8be7dc06c1b6a1f189c0409c4ad",
+      "model": "3d7c992ee660daad4841e9575e5c900142fe79a67867e87e04b4b52079a13b41",
+      "revision": "canopy-06b643768-96",
+      "note": "The gray court edge is much less distinct in the aerial than the game pad.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "03041b0738f54fa0544f225a9eaef030047f41bbc313900b1c6d74a8d773fb30",
+        "note": "The playing area and sidelines are open. Color and line details differ from the aerial."
+      }
+    },
+    {
+      "id": "0158613",
+      "segment": "15023102",
+      "width": 27,
+      "photo": "155ff8935e8acc8f5f7d6b7e8c6fe24ed169a43ee1edb2309d17166c1f21e07a",
+      "outline": "cff15b911ec0a168387894fa37a2b4c5bc1e6460336b5ca4a5b72d12ae88f6bf",
+      "model": "b0c909eb3b44d031e80744e5f259c265b73897e6739c2af2e8ad7f3d24f12022",
+      "revision": "canopy-06b643768-96",
+      "note": "The thin angled strip blends in with the earthworks, unlike the raised strip visible in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "89223a8b718e8ff9878400820b59ca693b0cecb4b348fa9700a7e402fbc68fc2",
+        "note": "The roof is gone. Flat ground remains, with equipment and surface detail unresolved."
+      }
+    },
+    {
+      "id": "0165120",
+      "segment": "3664000",
+      "width": 20,
+      "photo": "67d5b87ce5aa24aa80de30e1b9592db0e75ab335e546c8cb0e4b93dba5acef6b",
+      "outline": "5fb9f5a11a4047852bbb424f8a5d8549696e5b35a0685165ddcab09ce249f05e",
+      "model": "7f221ef8591fddb3a5607367b011893f020f8453e7db70ead670ebe0fb0181bf",
+      "revision": "canopy-06b643768-96",
+      "note": "The long pale strip sits against the edge of the green sports area in both views.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "d962c781f7c8eb4cc18699c276792425397193421a9e350313fe73060d25544f",
+        "note": "The playing area and sidelines are open. Color and line details differ from the aerial."
+      }
+    },
+    {
+      "id": "0119183",
+      "segment": "2856000",
+      "width": 24,
+      "photo": "d90120f6d3670aa30f111f790c1f88c96634f534b1bb42b194a627b5840f3e3c",
+      "outline": "001769a494b5f04622aabdabbf17049e9d894ef7e3a1a77ef8c3b690f49c1d40",
+      "model": "b23527cc4efcfd8b7c90e357e4fc430852ed85f32f80ef6a0950d6b817f0d41c",
+      "revision": "canopy-06b643768-96",
+      "note": "The game roof covers part of a dark blue rectangle edged in gray.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "71b0e4949bf1449f22ffb1ba1bbd632c9219533b2e854add0bd90f29e091f2e8",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0120356",
+      "segment": "2856000",
+      "width": 24,
+      "photo": "be815e9db7d89e0e8784caa6e7c4557b940502e703cd136d2739115e526a1572",
+      "outline": "9dd4036cac3095a1032e02e36fb917af855329606601c596bb6b10d18d257ea1",
+      "model": "26f937c364b1dedd18f3de2eba491d97bd872b809852daa286acd16bd840e4fd",
+      "revision": "canopy-06b643768-96",
+      "note": "The game shows a roof where the dark corner of a playing surface is visible.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "054ea22f8974652cd356f7f73e94bccf2873f4c21fb2d342f36d07d9fb8acccd",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0120881",
+      "segment": "2856000",
+      "width": 25,
+      "photo": "ff837b5c41010c8d538dd9f60d091264a227a0e43313ee29de4baaa547bba49c",
+      "outline": "3569d7aecca581d53afe33bbef2a63f3a0881f053c3b0ce49770c5eaaf1f6a6d",
+      "model": "40b792bf50379038cb5915b0e9fc324e7c266278b4387cda179936877d5134b2",
+      "revision": "canopy-06b643768-96",
+      "note": "A pale marking runs across the top of the outlined dark band. The game shows a narrow roof.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "178e1583e5fdc3e4b3f0d48ce4194c3635953967531c77e9fcece34029b6168b",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0120913",
+      "segment": "2856000",
+      "width": 25,
+      "photo": "bbb48a620733df94e1791312ed301fcbd2f638bdb6eda038fc7c8785c54c0df3",
+      "outline": "2b3e6f1cbb44250d0629208552b7724413781176bea8d8d2008ae868fdebfcb9",
+      "model": "7caa3709ac566d54ddfe2a0c29c1bd08ae86068cbc5c0998b2f368d57192dbcc",
+      "revision": "canopy-06b643768-96",
+      "note": "Dark blue-gray paving at the edge of the court appears as a gray game strip.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "e6114373c840bf5716c17bbbb54f61b3e1b75ad1b69a8aadc8812464032d5c88",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0121359",
+      "segment": "4739000",
+      "width": 25,
+      "photo": "317c9b8168c2e1c701b1000c0007c5683434048d03b94fbb75793a7bead9acf7",
+      "outline": "2eea8271f57551179828248ac4b67776500a3b437a45a05a0b4ba6c9b6cd775c",
+      "model": "fb25c08c024b2ba2069e9180d4528f5fff05deaac9d8b97ea1e12cb7881dd929",
+      "revision": "canopy-06b643768-96",
+      "note": "The irregular brown and green area has a more uniform roof in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "2b338612013dd9166d09deb26b9a2daaf3dcf4029ae4a10aad1348b5fe0049a1",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0055252",
+      "segment": "1674000",
+      "width": 24,
+      "photo": "1b42541997c7526012551b6e7a299904e16a0a3be7811f32f0450dbf28393a65",
+      "outline": "481be3a1fda29ceb07b6f91f94ce2a2b6478aeea55dda39bbc5fc8cd7d00016e",
+      "model": "20a71d7c36fa992379a40d221719bd404be96d50729b3ca31f3cadc5dacd5867",
+      "revision": "canopy-06b643768-96",
+      "note": "The boundary between a dark green surface and the light edge is further west than the game roof edge."
+    },
+    {
+      "id": "0151710",
+      "segment": "19639000",
+      "width": 21,
+      "photo": "d5b76c5317e58a7585110177292bd8b46bcd514353606986b72baa6f857915a7",
+      "outline": "87cfaae73c934ecbc3b96271591e59c4a34c1b38cfadf8157bbb5b3031aee2e3",
+      "model": "746de4029d36bd0d4b530d34f2276785e31df4e3c1dc116ef1c2480dd2cad813",
+      "revision": "canopy-06b643768-96",
+      "note": "A dark fence or shadow borders the green surface where the game has a brown projection onto the field.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "ed73ac7e7df8712fe1ff45e7fd57d53cb2ddc3af45c70c47e80a2f88a353d92c",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
+    },
+    {
+      "id": "0075568",
+      "segment": "11765000",
+      "width": 39,
+      "photo": "c5fc04cea5c27174dff401cea8608430797221ef2073f3c4f62a7c88d449e179",
+      "outline": "b73222fd042858a31545ec9b6039f06dd254ced3dff1d3a3d92bf2051e5f1862",
+      "model": "dce7f268c5e96c3379b7d673aa80e5d708d266110c7a566ecf2bcc2f60ce5f80",
+      "revision": "canopy-06b643768-96",
+      "note": "The long narrow roof coincides with a green strip beside the track. There is no clear roof edge in the aerial."
+    },
+    {
+      "id": "0076712",
+      "segment": "11765000",
+      "width": 39,
+      "photo": "fad38853f674277a08fbf9a86537e92c3a5975b7866b1ea42cad5c95ec8829da",
+      "outline": "bc9d60117b319d0a87f461696478dfc4ea3be9f2f82b396766047c3b38f1d065",
+      "model": "7b7ff6f0e3d35041a5bac1d751cb0167d849b5d2dadb91ea76c8ff349ebd53de",
+      "revision": "canopy-06b643768-96",
+      "note": "The gray game strip overlaps the boundary between the track and street in the aerial."
+    },
+    {
+      "id": "0060537",
+      "segment": "11454000",
+      "width": 39,
+      "photo": "dcd2fd8f500b01b6cefe2c4c8b97949524de29694d72a1d1a8d9f34f5ce11899",
+      "outline": "2e3bb62bf19d7fb03a401ace813c4ff1b5ac9e2baef24be182264008fb7d69c6",
+      "model": "7ccb50527bf41e5441fd5522f83055325e0aac3f454d0d76c77eacc659da2afe",
+      "revision": "canopy-06b643768-96",
+      "note": "Green space beside the reddish track is shown with a blue-gray strip."
+    },
+    {
+      "id": "0007989",
+      "segment": "9397001",
+      "width": 56,
+      "photo": "4de83d516024b6d8cff199fa606d4336c04498edb97a85067f9db7793f4d1bff",
+      "outline": "82094a93552df8f52651b40a205e48ef34e20a5ee179a26209e4eb4a9efb3a72",
+      "model": "078b546b4702b305f919d3dd7d126d8dfe55c340df22e4e0282afc2bd96cd867",
+      "revision": "canopy-06b643768-96",
+      "note": "The pale game pad covers dark paving between school buildings.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "6daa52f92516440bb6516aa1da4cd6b5c6c7aff25379893f3a0a8e0b7a0d8b8e",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0011980",
+      "segment": "9397001",
+      "width": 52,
+      "photo": "6add9ea2a160933e5ae8ef6aa5ef0e41da08783a10aca4b81e5ca43498e24e9d",
+      "outline": "f4ea7365a336f168e00078d58727a2f6eb8c8a4db9a66ba13d57131c30cf2550",
+      "model": "4bb2fe6d901c74d211bd800209ce773be1200bcb14253a440748a162d68a67f8",
+      "revision": "canopy-06b643768-96",
+      "note": "A light L-shaped strip covers dark paving next to painted circles.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "af3f11e383a93ba4a24b408cd0ddd40a04539ee14efe1249728de9f571c7cbd3",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0119568",
+      "segment": "355000",
+      "width": 25,
+      "photo": "186f639aac8445de397bd448c4688f701c9328183c29d4277555dd9ed69f7ed9",
+      "outline": "fcf8bc9aae0fe24b75f4c4c9a628b30dbd3706fabaa1aaf6e581c70482db3f30",
+      "model": "bd13844bf63b35b6b12f39996da68cd02323332782000b9da30a4b525328d40e",
+      "revision": "canopy-06b643768-96",
+      "note": "The gray game rectangle covers an area showing blue and pale bands.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "b15bf9e1fecf4834b3a188ac308203ffbdaabd352854674fb956df611cc861c0",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0168532",
+      "segment": "1587000",
+      "width": 20,
+      "photo": "54a4e2ff7d512a7028cebdd6fe7ed2f2599f1d5d8b155e36b580da9119c28b20",
+      "outline": "1b73067074eceb42877bc5886194c6af17189005802e958790b48cffb295199f",
+      "model": "b49b9bdd7fd4db4d1582ea22f04e01cb70896e921b72d4f7c53aa45624016381",
+      "revision": "canopy-06b643768-96",
+      "note": "The turn on the pale path coincides with part of a beige rectangle in the game."
+    },
+    {
+      "id": "0003668",
+      "segment": "2381201",
+      "width": 89,
+      "photo": "5dce8dd2f3e220eefd8d68402f29fd72071f1896c838727f82efc85e9eede46a",
+      "outline": "b95055f26d7c3652943ec83bc37256dea7d9ba910a37f3befa8ef7c62d17c7b1",
+      "model": "a16b457be87cfbaa36cdb6d6a564ad7e8c5578c638752fb9c0899f2237b683da",
+      "revision": "canopy-06b643768-96",
+      "note": "A long structure overlaps the field edge in the game. The aerial has a strip of pale paving and a dark row.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "4f5a097142994a47ed24ccac1039901bad50383918fad0d6fcc2079b353daac0",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
+    },
+    {
+      "id": "0168702",
+      "segment": "5723101",
+      "width": 20,
+      "photo": "c2c4b0614cd9c6158342b15445039e473df2831874a080dbd00473af1147b550",
+      "outline": "7559b3f4da1053b7d2e4e6f55bbcb0be2a34aa52368ac49cfa23f9003e56407a",
+      "model": "d3ee1b57741b44c3cf30d142e3c83da22a6e27b93867ccc0de6fc12da0a9c7d4",
+      "revision": "canopy-06b643768-96",
+      "note": "The green surface continues through the marked rectangle where the game has a short pale bar.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "02a96d4fe67b567273eb9aa7c0133842f7a7a951170e188e1dc48eb6029c7956",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
+    },
+    {
+      "id": "0176060",
+      "segment": "1981000",
+      "width": 20,
+      "photo": "14e4479d2014eca4b5db248433f816adb4b9486fa8e3d8cbefa5d7829cafae27",
+      "outline": "dfe3e273f653c95e7d49babd88c7d4813300bc6d9c54b345a22c19b58b0d920d",
+      "model": "9f894687b9d908c29ddf5da16735c66b902b4f0de35ce2e49d5a0d4a9dba8a2f",
+      "revision": "canopy-06b643768-96",
+      "note": "A small dark spot sits inside the marked area on the light surface in both views."
+    },
+    {
+      "id": "0176062",
+      "segment": "1981000",
+      "width": 20,
+      "photo": "23899f8dd090258bd6a00b87294c5c7a65f45d5a7e8f83e6357629c88f21745a",
+      "outline": "4a1c428bc4ba6ac0d39d1324ecd98ea72b5b7ac627cee1e6708faaec8b047807",
+      "model": "d38a82debfea0f0f2ad3cbe493d2d21f4916da04cea634a52e60ee51fbc86290",
+      "revision": "canopy-06b643768-96",
+      "note": "A pale spot next to a dark band shows a darker dot in the game."
+    },
+    {
+      "id": "0170314",
+      "segment": "1960000",
+      "width": 20,
+      "photo": "92d9b47dc41a84d56714b57eebada68f14a0d5c681b77133a258e344c7f555c6",
+      "outline": "c4bd85fdf439279c821fa05737a0ea40f4490ab6201ba61a5c62c017e633ce15",
+      "model": "58866ad5ad2836cbc8d497b7fa405a71cf967b87f7fc4c1da9d713f6a91472fb",
+      "revision": "canopy-06b643768-96",
+      "note": "The small strip is difficult to separate from a large white patch beside a brown game court.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "8876035148f57cabc6705b32facc6ad70b6df1e690868ecfd6a75708a4d87aec",
+        "note": "The schoolyard is clear of the spurious roof. Small game markings are only approximate."
+      }
+    },
+    {
+      "id": "0012931",
+      "segment": "12691000",
+      "width": 40,
+      "photo": "4f5a3bab7ac818d23964a72d2ae959a758ce91f543b84102440301f4d8e88594",
+      "outline": "a33474a239074d25172d64b76c2f1affdfc0f101eab8de00c55fc06e4692395c",
+      "model": "a4a7cb8cd586e416b376785abcf5f4a10b3dbd70de392680000675541b48fd46",
+      "revision": "canopy-06b643768-96",
+      "note": "Only the right part of the outline shows a clear white surface. The game shows a single gray roof."
+    },
+    {
+      "id": "0108045",
+      "segment": "5712000",
+      "width": 27,
+      "photo": "33f2c7e28604e9eacc4a2d4605d57b8d5dacbe32e41a5b2b56e54e4d7b199839",
+      "outline": "855e82c2e90028aebcd75c12c4b066163a34a44d55a0e72b89adfe47761a5adb",
+      "model": "299b53afe22a3a51170c4152d53b2946a1cebc33627376ac9d1a6a5a219c8179",
+      "revision": "canopy-06b643768-96",
+      "note": "The gray court surface continues inside the mark. A tan pad covers part of the court in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "b54029d1855827857e699d33eccb76a39312e019bb6359c1baef23fa6537a5a4",
+        "note": "The playing area and sidelines are open. Color and line details differ from the aerial."
+      }
+    },
+    {
+      "id": "0108695",
+      "segment": "2718000",
+      "width": 26,
+      "photo": "84663bde51f64ef4164dfbbf897c6152369bb0858ab7cb982877c1c62de0a182",
+      "outline": "4a5f81da773982de049405823eec70e4a887e0dd979f43902f9c4fbc8842395a",
+      "model": "d901121e0633db3fe4a6cb8623e5c40bf7ff6971a1acb55fb30c73d33c775052",
+      "revision": "canopy-06b643768-96",
+      "note": "The marked area is gray with faint lines in the aerial and solid beige in the game.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "15b277af96eea271b2866bbb8ad04eddbfbd4d76b1e5cde8889fe2d2276c2120",
+        "note": "The turf is visible through the former roof, with simplified field markings."
+      }
+    },
+    {
+      "id": "0005407",
+      "segment": "8334000",
+      "width": 61,
+      "photo": "cc6c64bf4876d5b3baae0e809c488faaac72334e96b9908bbb88fcd6a86550da",
+      "outline": "c7329ee99572cc5544fbc80f6038c8a95c803254e912311162e0c71bb9b5ad5c",
+      "model": "1f975c6164c333a7207bf20ac8a696ccb6524ca937cbf9d582beb020d0f973bb",
+      "revision": "canopy-06b643768-96",
+      "note": "The footprint crosses a dark strip and a light wall. The game has a single green-gray roof."
+    },
+    {
+      "id": "0010384",
+      "segment": "12726000",
+      "width": 44,
+      "photo": "68b9354772fb82535927144b59f9cc0b0ee38f54270db55776fe48ee4e1f5a74",
+      "outline": "e5828803403757553729952d75354e02b9d439b64d07540d834f71856d79bceb",
+      "model": "6d6532baa3ff271ab7b80c400a2d8593fd289f620879042e1d07869485031b80",
+      "revision": "canopy-06b643768-96",
+      "note": "The bent outline follows pale paving beside the red infield, with a brown roof in the game."
+    },
+    {
+      "id": "0010948",
+      "segment": "12726000",
+      "width": 55,
+      "photo": "91e402c7b7099b76d821ea003a72ca0d100e8ca5d376f87a23d1eafd217f2019",
+      "outline": "e4eb32a4ca78bad0bb638a7980902542a8f5165f74a5e785da7a92d69fe11bbe",
+      "model": "ae0f4bd4d0ca212e4933858fd3bd253408c721d556150effb1aaced4baa29fb9",
+      "revision": "canopy-06b643768-96",
+      "note": "The bent blue-gray roof in the game covers what appears to be a mixed paved and green area."
+    },
+    {
+      "id": "0068945",
+      "segment": "7957000",
+      "width": 25,
+      "photo": "1acab03268c6e675ac0b2abe46d3f2fe0ed695c6644b96eb3503f4b3b516df6a",
+      "outline": "a02a08fde943ad679cf97cdf128b19e686c3c370812c673dcc7b9c9817dacae2",
+      "model": "44f8083c78a3f7308aefc43444ac30adad6c0ff96e04ec9dbc00401e6bbbea93",
+      "revision": "canopy-06b643768-96",
+      "note": "A light and dark angular patch borders a blue surface. The game shows a uniform blue roof.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "20958734193ac66dc9f00618b20da1edb4efe136de0545a481bbac7292b88802",
+        "note": "The playing area and sidelines are open. Color and line details differ from the aerial."
+      }
+    },
+    {
+      "id": "0168569",
+      "segment": "12726000",
+      "width": 20,
+      "photo": "a30c2c3d01d1447d561ccd42b2ffb8f7d969a40495080fa7cabc3e5a68a07a7c",
+      "outline": "ab19848922465d91648962f0173b375fd637559619e8191d34e86e7e9c573d11",
+      "model": "1a9bbabfa0e29648cc943dda60fe57dbe3605087fa8eb5f552074a743c63dccb",
+      "revision": "canopy-06b643768-96",
+      "note": "A very small brown tab appears at the left edge of the playing field. The aerial shows a pale and green margin."
+    },
+    {
+      "id": "0042425",
+      "segment": "13189000",
+      "width": 30,
+      "photo": "5865db572cfb106912e2e190940fbe45cc2544eb49897917517589c14787bbc8",
+      "outline": "28f19911b51bf41aa759d5f5ae02e272c88794df2baab4bec62544b3093aff18",
+      "model": "0e329fdb039c83238f1c5d14ab573592a68d97b381370eb02019b62a412a2638",
+      "revision": "canopy-06b643768-96",
+      "note": "The game rectangle looks more regular than the light and dark blue areas in the aerial view."
+    },
+    {
+      "id": "0122402",
+      "segment": "13189000",
+      "width": 27,
+      "photo": "09244c3acd697264862d7a55edde8f87a014b993fb10789650d52ab6faa3e1b5",
+      "outline": "26122984a6aa800e41ab103b9f7b6c1ca6c7b657f65b2fcfec88e037783fbfe9",
+      "model": "817ca3aa71257ecec0ec8150baa571e72cea81a3a57678d6be6334f00319ab53",
+      "revision": "canopy-06b643768-96",
+      "note": "The narrow light game rectangle crosses several lighter and darker bands in the aerial image."
+    },
+    {
+      "id": "0001313",
+      "segment": "4973000",
+      "width": 86,
+      "photo": "b5d48983061f3fbaf6b97c97e26ae1664792b8c331253cbb86b8dcd1c8e66c3f",
+      "outline": "ceb31cc24f98fc3d0a6dd75efdc51f8bad2d9aea4bb2b4d80dc20ab1a335dd46",
+      "model": "0560048af2a970da04d72197931e1d30ca8179f458b92cb6cf620c99fe9a1a76",
+      "revision": "canopy-06b643768-96",
+      "note": "Three blue courts in one row are visible on the aerial. The game shows a large roof with no court markings.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "aca7a9146205af23732d58d166e304d85be854b1ce6cdeace3d3121e932be82e",
+        "note": "Blue courts and white lines are visible through the old solid."
+      }
+    },
+    {
+      "id": "0001382",
+      "segment": "12554101",
+      "width": 122,
+      "photo": "b6352867e78f9a983d11c36683afbd05d36113316ba8322c2ba1017adffc74c4",
+      "outline": "afd4eee240be4565bec7fd11d91a3c02ddb7858997f79ead33f805af71568a37",
+      "model": "f0c646984d4df949f1a5e32bffda03fe877c29332bfbfe1a7856a1f4378b6fd8",
+      "revision": "canopy-06b643768-96",
+      "note": "The L shape spans blue courts and a pale inset. The game has a uniform covering and additional bars.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "89879d634fb2d95d9e15ae1a038f70f56d4df8074bf5a1f951de8df18fabbc54",
+        "note": "The pools and short pickleball courts are visible in place of the solid roof. The aerial predates the current court subdivision."
+      }
+    },
+    {
+      "id": "0002299",
+      "segment": "4973000",
+      "width": 62,
+      "photo": "d4cd080653d1c2df3baad242a2f03a64202f3b1d2accf5a89c0aab889b8013df",
+      "outline": "8018d032616ef416c8d060bb683f12f9d1d5fe3a6f4d21b79e1130f64ce00527",
+      "model": "013e901f60f0fda63a4a609da082091b7e630a3d32639aa26e90b22a9b609489",
+      "revision": "canopy-06b643768-96",
+      "note": "A pair of blue rectangles fills the interior in the aerial. There are no markings on the game roof.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "b7e191c5a587def9f1ce555aa001e8d25ffbbc05f1ebe4f9ef8a352aabaac770",
+        "note": "Blue courts and white lines are visible through the old solid."
+      }
+    },
+    {
+      "id": "0004564",
+      "segment": "12554101",
+      "width": 69,
+      "photo": "a6961ab0c21ff7f62e258e177052ea7fee05342532d80ebe3eaad191164ee699",
+      "outline": "05d461ca108b67a044b90286d7ff6604574272fc06073fa12b9eb1469e98783f",
+      "model": "030799101821ec12cdf8791ba699375ea1f6ea070c12d477390c987947e608dc",
+      "revision": "canopy-06b643768-96",
+      "note": "One blue court is visible. The game has a plain blue-gray rectangle.",
+      "recheck": {
+        "revision": "outdoor-surfaces",
+        "model": "01c163fd6d44b552777a19f0871eb3c2a85edc9facf19b43af8fdd67348c0b14",
+        "note": "Blue courts and white lines are visible through the old solid."
       }
     }
   ]

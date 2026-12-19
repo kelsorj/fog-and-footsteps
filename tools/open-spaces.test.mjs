@@ -74,7 +74,18 @@ test('Shoreline parks retain mapped hardscape alongside estimated vegetation', (
     assert.ok(row?.coverage >= 45 && row.coverage < 90, id)
   }
   assert.ok(data.omit.includes('0002752'), 'clear path at Tunnel Tops')
-  assert.equal(data.parking.length, 5)
+  for (const [x, z] of [
+    [1020, 9265],
+    [1291, 8663],
+    [1239, 8715],
+    [1332, 8622],
+    [1172, 7805],
+  ]) {
+    assert.ok(
+      data.parking.some(([ring]) => covers(ring, x, z)),
+      'Missing shoreline lot at ' + [x, z],
+    )
+  }
   const candlestick = data.trees.filter(([x, z]) => x > 100 && x < 1600 && z > 7600 && z < 9600)
   assert.ok(candlestick.length > 20)
   for (const [ring] of data.parking) {

@@ -11,8 +11,11 @@ import { bounds, trace } from './parkWater'
 
 type Frame = [number, number, number, number, number]
 type Field = { rings: Point[][]; sport: string; frame: Frame; id: number }
+type Track = { rings: Point[][]; lines: Point[][]; id: number }
 const fills = {
   park: '#849864',
+  yardPaving: '#828d94',
+  playMat: '#708e83',
   paving: '#c2b6a7',
   grass: '#97b565',
   garden: '#58844d',
@@ -24,11 +27,13 @@ const fills = {
   play: '#bc865b',
   pool: '#469397',
   parking: '#68696a',
+  swimming: '#36a9bb',
 }
 type Ground = Partial<Record<keyof typeof fills, Point[][][]>> & { walk: Point[][]; steps: Point[][] }
 export type RoofPark = Ground & { deck: Point[][][]; frame: Frame }
 export type SpaceData = Ground & {
   fields: Field[]
+  tracks: Track[]
   trees: Point[]
   roof: RoofPark
   omit: string[]
@@ -64,12 +69,30 @@ export function outline(rings: Point[][]) {
   return result
 }
 
-type Paint = { path: Path2D; color: string; width?: number; field?: Field }
+type Paint = { path: Path2D; color: string; width?: number; field?: Field; lanes?: Path2D }
 
 export function plan(data: Ground) {
   const items: [Point[], Paint][] = []
   for (const key of Object.keys(fills) as (keyof typeof fills)[]) {
-    for (const rings of data[key] ?? []) items.push([rings[0], { path: outline(rings), color: fills[key] }])
+    for (const rings of data[key] ?? []) {
+      const item: Paint = { path: outline(rings), color: fills[key] }
+      if (key === 'swimming') {
+        const { west, north, east, south } = bounds(rings[0])
+        const rim = trace(rings[0])
+        rim.closePath()
+        // Illustrative lane ropes in the two east–west lap pools on Drumm.
+        if (rings[0].length === 4 && east - west > 15) {
+          const count = Math.round((south - north) / 2.3)
+          for (let i = 1; i < count; i++) {
+            const z = north + ((south - north) * i) / count
+            rim.moveTo(west, z)
+            rim.lineTo(east, z)
+          }
+        }
+        item.lanes = rim
+      }
+      items.push([rings[0], item])
+    }
   }
   for (const line of data.walk) items.push([line, { path: trace(line), color: '#d2c5ac', width: 2.25 }])
   for (const line of data.steps) items.push([line, { path: trace(line), color: '#a29888', width: 2.4 }])
@@ -136,10 +159,20 @@ function mark(g: CanvasRenderingContext2D, p: Path2D, field: Field) {
       }
     } else if (sport === 'lacrosse') for (const s of [-1, 1]) circle(x * s * 0.7, z * 0.23)
     else for (const s of [-1, 1]) line(s * x * 0.56, -z, s * x * 0.56, z)
+  } else if (sport === 'four_square') {
+    const shades = ['#5385a0', '#bf6652', '#cc9c54', '#559271']
+    for (let i = 0; i < 4; i++) {
+      g.fillStyle = shades[i]
+      g.fillRect(i & 1 ? 0 : -x, i & 2 ? 0 : -z, x, z)
+    }
+    g.strokeRect(-x, -z, x * 2, z * 2)
+    line(0, -z, 0, z)
+    line(-x, 0, x, 0)
   } else if (sport === 'tennis' || sport === 'pickleball') {
     const l = Math.min(x, sport === 'tennis' ? 11.89 : 6.71),
       h = Math.min(z, sport === 'tennis' ? 5.49 : 3.05)
-    g.fillStyle = '#416c88'
+    // The six Lincoln High courts have brick red playing surfaces.
+    g.fillStyle = field.id >= 865527407 && field.id <= 865527412 ? '#ad5d57' : '#416c88'
     g.fillRect(-l, -h, 2 * l, 2 * h)
     g.strokeRect(-l, -h, 2 * l, 2 * h)
     line(0, -h, 0, h)
@@ -225,6 +258,14 @@ export function paint(g: CanvasRenderingContext2D, item: Paint) {
     g.stroke(item.path)
   } else {
     g.fill(item.path, 'evenodd')
+    if (item.lanes) {
+      g.save()
+      g.clip(item.path, 'evenodd')
+      g.strokeStyle = '#f2ecd7'
+      g.lineWidth = 0.13
+      g.stroke(item.lanes)
+      g.restore()
+    }
     if (item.field) mark(g, item.path, item.field)
   }
 }
@@ -236,6 +277,18 @@ export class OpenSpaces {
   constructor(readonly data: SpaceData) {
     this.omit = new Set(data.omit)
     const items = plan(data)
+    for (const track of data.tracks) {
+      const lanes = new Path2D()
+      for (const ring of [...track.rings, ...track.lines]) {
+        const path = trace(ring)
+        path.closePath()
+        lanes.addPath(path)
+      }
+      items.push([
+        track.rings[0],
+        { path: outline(track.rings), lanes, color: track.lines.length >= 3 ? '#ad5647' : '#568094' },
+      ])
+    }
     for (const field of data.fields)
       items.push([field.rings[0], { field, path: outline(field.rings), color: pitchColor(field.sport) }])
     for (const [p, item] of items) {

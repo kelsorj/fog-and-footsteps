@@ -127,8 +127,13 @@ def bake(land_only=False):
         ("sand", 1),
         ("beach", 1),
         ("parking", 1),
+        ("yardPaving", 1),
+        ("swimming", 1),
     ):
         surfaces.extend((sh.Polygon(p[0], p[1:]), tone) for p in spaces[key])
+    surfaces.extend(
+        (sh.Polygon(f["rings"][0], f["rings"][1:]), 1) for f in spaces["tracks"]
+    )
     surfaces.extend(
         (sh.Polygon(f["rings"][0], f["rings"][1:]), 2) for f in spaces["fields"]
     )

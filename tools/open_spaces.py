@@ -14,7 +14,9 @@ import osmium
 import parkway
 import pier70
 import shapely as sh
+from shapely.affinity import rotate
 import sunnydale
+import surface_survey
 import wharf
 from fort_point import fort_plan, headlands
 from geo import geometry, local
@@ -62,10 +64,22 @@ layers = defaultdict(list)
 trails = []
 points = []
 sports = []
+tracks = []
+surfaces = {}
+removed = {}
+decks = []
+gateway_pools = {436478200, 436478201, 1090805630}
+# Bound the hardscape around mapped school courts to the school parcel.
+yards = {
+    "w162470882", "w162470884", "w162591430", "w226324839",
+    "w573287803", "w602681551", "w690982861", "w69707492",
+}
 fac = osmium.geom.GeoJSONFactory()
 
 
 def part(t):
+    if t.get("leisure") == "track" and t.get("sport") == "running":
+        return "track"
     if t.get("leisure") == "park":
         return "park"
     if t.get("leisure") == "pitch" or (
@@ -197,6 +211,18 @@ for f in (
             trails.append((line, t.get("level"), t.get("highway")))
     elif f.is_area() and f.num_rings()[0]:
         t = f.tags
+        ref = ("w" if f.from_way() else "r") + str(f.orig_id())
+        if ref in surface_survey.AREAS:
+            site = geometry(json.loads(fac.create_multipolygon(f))).buffer(0)
+            surfaces[ref] = site
+            if t.get("amenity") == "parking" or ref == "w807874996":
+                decks.append(("parking", site))
+            elif ref in {"w1292631339", "w24460896"}:
+                decks.append(("yardPaving", site))
+        if f.from_way() and f.orig_id() in {1108588303, 1202311110, 1202312170}:
+            decks.append(("playMat", geometry(json.loads(fac.create_multipolygon(f))).buffer(0)))
+        if f.from_way() and f.orig_id() in gateway_pools and t.get("leisure") == "swimming_pool":
+            decks.append(("swimming", geometry(json.loads(fac.create_multipolygon(f))).buffer(0)))
         if not f.from_way() and f.orig_id() == 5504536:
             shell = geometry(json.loads(fac.create_multipolygon(f)))
             fort = fort_plan(max(parts(shell), key=lambda p: p.area))
@@ -271,9 +297,17 @@ for f in (
             ):
                 continue
             parks[i] = p
+        elif k == "track":
+            # Require a mapped infield. Kezar and Rivera already have detailed tracks.
+            if t.get("level") not in (None, "0") or ref in {"r7001625", "r7767876"}:
+                continue
+            lanes = t.get("lanes", "")
+            for a in parts(p):
+                if len(a.interiors) == 1 and not special.intersects(a):
+                    tracks.append((a, int(lanes) if lanes.isdigit() else 0, i))
         elif k == "field":
             if (
-                p.area < 64
+                p.area < (12 if t.get("sport") == "four_square" else 64)
                 or t.get("level")
                 or special.contains(p.representative_point())
             ):
@@ -290,6 +324,8 @@ mask = sh.union_all(list(parks.values()))
 sh.prepare(mask)
 data = defaultdict(list)
 top = defaultdict(list)
+for key, site in decks:
+    data[key].extend(rings(a) for a in parts(site))
 for i, p in parks.items():
     if p.area > 160000:
         continue
@@ -338,6 +374,8 @@ for key in info["tiles"]:
         area = sh.Polygon(b["p"])
         if parcel.covers(area):
             cleared.append(b)
+        elif b["id"] in surface_survey.SITES:
+            removed[b["id"]] = b
         else:
             lots.append(area)
     for name, w, line in t["r"]:
@@ -361,6 +399,38 @@ def outdoor(p):
 
 
 sports = [row for row in sports if row[2] != 500283910 and outdoor(row[0])]
+tracks = [row for row in tracks if outdoor(row[0])]
+# A paved apron extends between adjacent courts in the aerial views.
+# Group nearby markings, excluding the grass fields and the stadium.
+schools = [surfaces[ref] for ref in sorted(yards)]
+for school in schools:
+    hardscape = [
+        p for p, sport, _ in sports
+        if sport in {"tennis", "basketball", "four_square", "pickleball"}
+        and school.covers(p.centroid)
+    ]
+    hardscape.extend(
+        sh.Polygon(p.exterior) for p, _, i in tracks
+        if i != 7767098 and school.covers(p.centroid)
+    )
+    # Parallel to the school block, even with a diagonal gap between courts.
+    angle = frame(school)[4]
+    for cluster in parts(sh.union_all([p.buffer(6.5) for p in hardscape])):
+        box = rotate(cluster, -angle, origin=(0, 0), use_radians=True).envelope
+        apron = rotate(box, angle, origin=(0, 0), use_radians=True).intersection(school.buffer(-2))
+        data["yardPaving"].extend(rings(p) for p in parts(apron))
+track_rows = []
+for track, lanes, i in tracks:
+    shell = sh.Polygon(track.exterior)
+    width = 2 * track.area / track.length
+    lines = []
+    # Offset boundaries only where the mapped lane count fits the strip.
+    if 1 < lanes <= 12 and 0.55 < width / lanes < 2:
+        for j in range(1, lanes):
+            for shape in parts(shell.buffer(-j * width / lanes)):
+                lines.append(coords(shape.simplify(0.12).exterior)[:-1])
+    track_rows.append({"rings": rings(track), "lines": lines, "id": i})
+playing = [p for p, _, _ in sports + tracks] + [p for _, p in decks]
 pts = sh.points(np.column_stack(local(*zip(*points))))
 # The detailed Golden Gate Park bake already has the concourse paths and
 # basins, but no survey trees inside its boundary.
@@ -368,7 +438,7 @@ pts = pts[sh.contains(mask, pts) | sh.contains(concourse, pts)]
 elev = np.fromfile(world / "relief.bin", dtype="<i2").reshape(info["grid"][3], -1)
 coastal_trees = coast_cover(
     parks,
-    reserved + [p for p, _, _ in sports],
+    reserved + playing,
     walls,
     [(sh.LineString(path), w) for path, w in roads.items()],
     data,
@@ -411,7 +481,7 @@ valid = np.ones(len(pts), dtype=bool)
 for items, d in [
     (lots, 1.5),
     (sh.points(trees), 2.8),
-    ([a for a, _, _ in sports], 1.2),
+    (playing, 1.2),
     ([sh.LineString(p) for p in data["walk"] + data["steps"]], 1.35),
     (
         [
@@ -433,6 +503,7 @@ for a, b in np.round(sh.get_coordinates(pts), 1):
         continue
     seen.add(cell)
     data["trees"].append([a, b])
+data["tracks"] = track_rows
 data["fields"] = [
     {"rings": rings(p), "sport": s, "frame": frame(p), "id": i}
     for p, s, i in sorted(sports, key=lambda r: -r[0].area)
@@ -459,6 +530,7 @@ data["low"] = neighborhoods.low_structures(
 )
 data["yardRoofs"] = neighborhoods.YARD_ROOFS
 data["omit"] = [
+    *surface_survey.verify(removed, surfaces),
     *neighborhoods.OMIT,
     *parkway.OMIT,
     *sunnydale.OMIT,
