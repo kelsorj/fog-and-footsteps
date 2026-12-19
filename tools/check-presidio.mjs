@@ -10,6 +10,26 @@ export async function checkPresidio(page) {
       const { walker, world, city } = demo
       const { elevations } = await import('/tools/park-ray.ts')
       const decks = city.getObjectByName('Golden Gate approaches')
+      // Follow the concrete cap along the outside of each fork. The two
+      // individual road masks used to leave a 7–20 m opening between rails.
+      const cap = (road, i) => {
+        const [x, z, h, w] = road.points[i]
+        const [u, v] = road.points[i - 1]
+        const [a, b] = road.points[i + 1]
+        const scale = (w - 0.14) / Math.hypot(a - u, b - v)
+        return [x - scale * (b - v), z + scale * (a - u), h + 0.86]
+      }
+      const railChecks = []
+      for (const road of routes) {
+        for (const [i, parent, j] of road.barrierLinks ?? []) {
+          const a = cap(road, i), b = cap(routes[parent], j)
+          for (const t of [0.1, 0.5, 0.9]) {
+            const [x, z, h] = a.map((v, k) => v + t * (b[k] - v))
+            const hits = elevations(decks, x, z)
+            railChecks.push({ x, z, h, hits })
+          }
+        }
+      }
       const checks = []
       for (const road of routes.filter((r) => r.covered)) {
         const {
@@ -80,10 +100,13 @@ export async function checkPresidio(page) {
       }
       const [x, z, h] = routes[0].points.find(([x]) => x > -4910)
       const levels = elevations(decks, x, z)
-      return { checks, crossings, levels, h, rise: h - world.terrain.at(x, z) }
+      return { checks, crossings, railChecks, levels, h, rise: h - world.terrain.at(x, z) }
     },
     { routes, tubes },
   )
+  assert.equal(result.railChecks.length, 18)
+  for (const r of result.railChecks)
+    assert.ok(r.hits.some((y) => Math.abs(y - r.h) < 0.03), JSON.stringify(r))
   assert.equal(result.crossings.length, 15)
   for (const c of result.crossings) {
     assert.ok(c.hill > 6 && c.error < 0.25 && !c.failed, JSON.stringify(c))

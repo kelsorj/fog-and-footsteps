@@ -183,14 +183,67 @@ def profile(name, legs, ways):
                     3,
                 ]
             )
-    road = dict(name=name, points=points, supports=[])
+    road = {"name": name, "points": points, "supports": []}
     if covered:
         road["covered"] = covered
     return road
 
 
+def join_grade(parent, ramp):
+    """Keep the pavement flush for the entire width of a fork."""
+    main = np.array(parent)
+    line = sh.LineString(main[:, :2])
+    stations = np.r_[0, np.cumsum(np.linalg.norm(np.diff(main[:, :2], axis=0), axis=1))]
+    offset = shared_lanes = 0
+    for i, point in enumerate(ramp):
+        p = sh.Point(point[:2])
+        s = line.project(p)
+        gap = line.distance(p) - np.interp(s, stations, main[:, 3])
+        if gap > point[3]:
+            break
+        if gap < 0:
+            shared_lanes = i + 1
+        y = float(np.interp(s, stations, main[:, 2]))
+        offset = y - point[2]
+        point[2] = round(y, 2)
+    else:
+        return shared_lanes
+    # Fade the last correction over a short stretch of independent roadway.
+    distance = 0
+    for j in range(i, len(ramp)):
+        a, b = ramp[j - 1], ramp[j]
+        distance += hypot(b[0] - a[0], b[1] - a[1])
+        t = distance / 45
+        if t >= 1:
+            break
+        b[2] = round(float(b[2] + offset * (1 - t) ** 2 * (1 + 2 * t)), 2)
+    return shared_lanes
+
+
 def build(ways, ground, obstacles):
     routes = [profile(name, legs, ways) for name, legs in ROUTES.items()]
+    # Only a shared end node is a junction. Nearby crossings stay separated.
+    # Process the main decks before the branches and then the two loop ramps.
+    through = {}
+    forks = []
+    for i, road in enumerate(routes):
+        points = road["points"]
+        for direction in (1, -1):
+            leg = points[::direction]
+            joint = through.get(tuple(leg[0][:2]))
+            if joint is None:
+                continue
+            parent, station = joint
+            shared = join_grade(routes[parent]["points"], leg)
+            if leg[0][4] > 1:
+                # The through lanes already carry dashes in the overlap.
+                start, end = 0, len(points) - 1
+                road["stripeRange"] = (
+                    [shared, end] if direction > 0 else [start, end - shared]
+                )
+            forks.append((i, direction, parent, station))
+        for j, point in enumerate(points[1:-1], 1):
+            through[tuple(point[:2])] = i, j
     # Remove parapets on shared pavement at merges, not on overpasses.
     # Keep support columns out of local streets and other carriageways.
     centers = []
@@ -244,4 +297,17 @@ def build(ways, ground, obstacles):
             ):
                 r["supports"].append([j, 0, 0])
                 last = j
+    # The six right-hand exits and merges share an outside parapet. Join
+    # the exposed ends across the gap left where both edge masks are off.
+    for i, direction, parent, station in forks:
+        ramp, main = routes[i]["points"], routes[parent]["points"]
+        a = next(j for j in range(len(ramp))[::direction] if ramp[j][5] & 2)
+        b = station
+        while 0 <= b + direction < len(main) and main[b + direction][5] & 2:
+            b += direction
+        assert (
+            main[b][5] & 2
+            and hypot(ramp[a][0] - main[b][0], ramp[a][1] - main[b][1]) < 25
+        )
+        routes[i].setdefault("barrierLinks", []).append([a, parent, b])
     return routes

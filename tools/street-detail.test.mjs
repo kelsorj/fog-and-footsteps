@@ -764,6 +764,35 @@ test('Golden Gate approaches replace the flat highway, with connected forks and 
     const joint = parent.points.find((v) => distance(v, fork) < 0.05)
     assert.ok(joint && Math.abs(fork[2] - joint[2]) < 0.15, child.name)
     assert.equal(fork[5], 0, 'open merge on ' + child.name)
+    // A single common node can hide a step along the rest of the merge.
+    const ramp = index === 0 ? child.points : [...child.points].reverse()
+    let shared = 0, inside = 0
+    for (const [x, z, y, w] of ramp) {
+      let gap = Infinity, height, width
+      for (let j = 1; j < parent.points.length; j++) {
+        const [u, v, h, r] = parent.points[j - 1]
+        const [a, b, k, s] = parent.points[j]
+        const dx = a - u, dz = b - v
+        const along = ((x - u) * dx + (z - v) * dz) / (dx * dx + dz * dz)
+        const t = Math.max(0, Math.min(1, along))
+        const d = Math.hypot(x - u - dx * t, z - v - dz * t)
+        if (d >= gap) continue
+        gap = d
+        height = h + t * (k - h)
+        width = r + t * (s - r)
+      }
+      if (gap > w + width) break
+      assert.ok(Math.abs(y - height) < 0.01, child.name + ' raised merge at ' + [x, z])
+      if (gap < width) inside++
+      shared++
+    }
+    assert.ok(shared > 1, 'no shared pavement at ' + child.name)
+    if (fork[4] > 1) {
+      const end = child.points.length - 1
+      assert.deepEqual(child.stripeRange, index === 0 ? [inside, end] : [0, end - inside])
+    }
+    const link = child.barrierLinks.find(([, i]) => data.golden[i] === parent)
+    assert.ok(link && child.points[link[0]][5] & 2 && parent.points[link[2]][5] & 2, child.name)
   }
   const [west, northEdge, width, , step] = json('world/index').grid
   const land = readFileSync('public/world/land.bin')

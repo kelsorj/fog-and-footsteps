@@ -5,11 +5,14 @@ import { Batch, type Point, type V } from './geometry'
 // Local x,z, pavement elevation, half-width, lanes and exposed parapets
 // (left=1, right=2). Stations follow traffic, including on the lower deck.
 type Section = [number, number, number, number, number, number]
+type Frame = (offset: number, height?: number) => V
 export type ApproachRoad = {
   name: string
   points: Section[]
   fork?: boolean
   covered?: [first: number, last: number]
+  stripeRange?: [first: number, last: number]
+  barrierLinks?: [station: number, parent: number, parentStation: number][]
   supports: [index: number, left: number, right: number][]
 }
 
@@ -31,7 +34,8 @@ export function westApproach(
   // Use a second surface for physics. Striping, light fixtures and other
   // decorative geometry must never lift a walker off the travel lane.
   const walk = surveyed && new Batch(b.terrain, b.materials)
-  for (const { name, points, supports, covered } of roads) {
+  const sections: Frame[][] | undefined = roads.some((road) => road.barrierLinks) ? [] : undefined
+  for (const { name, points, supports, covered, stripeRange, barrierLinks } of roads) {
     const main = /^(I-80|I-280|US 101|Central Freeway|Presidio Parkway|Presidio Viaduct) (North|South|East|West)bound$/.test(
       name,
     )
@@ -58,6 +62,34 @@ export function westApproach(
         right = height(w)
       return (s: number, h = 0): V => [x + s * dx, left + (right - left) * (s / w + 1) * 0.5 + h, z + s * dz]
     })
+    const barrier = (a: Frame, w: number, c: Frame, r: number, side: number, bank: boolean) => {
+      const edge = w * side,
+        far = r * side
+      const face = (x0: number, y0: number, x1: number, y1: number, col: number) =>
+        b.quad(
+          'flat',
+          col,
+          a(edge - side * x0, y0),
+          c(far - side * x0, y0),
+          c(far - side * x1, y1),
+          a(edge - side * x1, y1),
+        )
+      if (bank) face(0.16, -6, 0.16, -depth, 0x96958c)
+      walk?.quad('flat', concrete, a(edge, 0), c(far, 0), c(far, 0.86), a(edge, 0.86))
+      face(0, -depth, 0, 0.86, concrete)
+      face(0, 0.86, 0.28, 0.86, curb)
+      face(0.28, 0.86, 0.56, 0, concrete)
+      face(0.83, 0.035, 1.02, 0.035, side < 0 && !bus ? 0xe5b348 : stripe)
+    }
+    if (sections) {
+      sections.push(frames)
+      for (const [i, parent, j] of barrierLinks ?? []) {
+        const mainFrame = sections[parent][j]
+        const w = points[i][3], r = roads[parent].points[j][3]
+        if (i < points.length / 2) barrier(mainFrame, r, frames[i], w, 1, false)
+        else barrier(frames[i], w, mainFrame, r, 1, false)
+      }
+    }
     let distance = 0
     for (let i = 0; i < points.length - 1; i++) {
       const [x, z, , w, , mask] = points[i]
@@ -84,22 +116,7 @@ export function westApproach(
           continue
         }
         const open = !(mask & nextMask & (side < 0 ? 1 : 2))
-        if (open) continue
-        const face = (x0: number, y0: number, x1: number, y1: number, col: number) =>
-          b.quad(
-            'flat',
-            col,
-            a(edge - side * x0, y0),
-            c(far - side * x0, y0),
-            c(far - side * x1, y1),
-            a(edge - side * x1, y1),
-          )
-        if (bank) face(0.16, -6, 0.16, -depth, 0x96958c)
-        walk?.quad('flat', concrete, a(edge, 0), c(far, 0), c(far, .86), a(edge, .86))
-        face(0, -depth, 0, 0.86, concrete)
-        face(0, 0.86, 0.28, 0.86, curb)
-        face(0.28, 0.86, 0.56, 0, concrete)
-        face(0.83, 0.035, 1.02, 0.035, side < 0 && !bus ? 0xe5b348 : stripe)
+        if (!open) barrier(a, w, c, r, side, bank)
       }
       // Space stripes by arc length so a tight loop has the same rhythm
       // as a long straight section, independent of the OSM node density.
@@ -108,7 +125,8 @@ export function westApproach(
           q = c((r - 0.87) * s, 0.043)
         return [p[0] + t * (q[0] - p[0]), p[1] + t * (q[1] - p[1]), p[2] + t * (q[2] - p[2])]
       }
-      for (let k = 1; k < lanes; k++) {
+      const shared = stripeRange && (i < stripeRange[0] || i >= stripeRange[1])
+      for (let k = 1; !shared && k < lanes; k++) {
         const s = (2 * k) / lanes - 1,
           pad = 0.085 / w
         for (let d = -(distance % 10); d < len; d += 10) {
