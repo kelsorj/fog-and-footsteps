@@ -274837,7 +274837,12 @@
       "photo": "a3f446fcadc21ec8e877c774f8838c721b0cef01bbe3307bd49d9470b650e71a",
       "model": "565cf6d779e90062f066cbe27fe86948a97d4990b1c0afba64acc9fc6ef85485",
       "finding": "mismatch",
-      "note": "The game puts a thin three story residential facade across open playing fields. Trees line the path in the photograph."
+      "note": "The game puts a thin three story residential facade across open playing fields. Trees line the path in the photograph.",
+      "recheck": {
+        "revision": "rossi-bleachers-v1",
+        "model": "86afe41983658e72e7a5db97c9bc784a6e2e684b6cdf40f39e987fa3fbcabe41",
+        "note": "The lawn is open again above a low strip of seating. Trees along the street are sparse compared with the photograph."
+      }
     },
     {
       "id": "0006274",
@@ -274935,7 +274940,12 @@
       "photo": "fc430febf80b02f77b5dd1a2736128d6fbb454546488a932535bee74d97d6f3b",
       "model": "e80eac831e022c9623244a5d1de1b36d77d57211f3370a000f602f65c765bfba",
       "finding": "mismatch",
-      "note": "Through the gap beside the stairs, turf rises to a low fence and open field. A three story wall fills the same gap in the game."
+      "note": "Through the gap beside the stairs, turf rises to a low fence and open field. A three story wall fills the same gap in the game.",
+      "recheck": {
+        "revision": "rossi-bleachers-v1",
+        "model": "22a0216457915343a3fab0fd4424a50f0582bff61039306949646dc9f974493b",
+        "note": "The low edge has an open view beyond it. The bank lacks the stairs, bike docks and some of the tree cover."
+      }
     },
     {
       "id": "0154382",
@@ -274949,7 +274959,12 @@
       "photo": "bea718ede180067ce268b7beb73806ca37f5b65a90379713f4aab4afe2505a57",
       "model": "7c62ae0712a41c572c522e499a73537214875b97e9ad18784099956c63f3dc8e",
       "finding": "obscured",
-      "note": "The grassy bank is visible but trees overlap the narrow site. Part of the game facade shows beside a smaller tree."
+      "note": "The grassy bank is visible but trees overlap the narrow site. Part of the game facade shows beside a smaller tree.",
+      "recheck": {
+        "revision": "rossi-bleachers-v1",
+        "model": "2fc722304dabecb57b6ba503d6959b1b8b1a84402ef517b0489347e6fa717813",
+        "note": "The small strip is partly behind a game tree. The darker foreground canopy in the photograph still obstructs the view."
+      }
     },
     {
       "id": "0154382",
@@ -274963,7 +274978,12 @@
       "photo": "9037270c589b090a15dc35e82b3ad3812c974927037098eb986293c5e8ba9fc3",
       "model": "511ae720c71515f4c7451339efa5d75626654223e96413415809e6cce3f1f85f",
       "finding": "obscured",
-      "note": "A heavy canopy over a parked car hides the target. The game has clear space around an isolated apartment block."
+      "note": "A heavy canopy over a parked car hides the target. The game has clear space around an isolated apartment block.",
+      "recheck": {
+        "revision": "rossi-bleachers-v1",
+        "model": "daef7f03d5c63d969ccea340058dd4918503c18dcf3a3dd48869902c9f6fcd93",
+        "note": "The large apartment facade has disappeared from the game. The reference remains blocked by the tree and parked car."
+      }
     }
   ]
 }

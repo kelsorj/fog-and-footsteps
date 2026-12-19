@@ -157,7 +157,8 @@ import { garageCuts } from './pachecoRow'
 import { pachecoBuilding } from './pacheco'
 import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
-import { measuredHeight, measuredRoof } from './surveyLevels'
+import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
+import { rossiBleachers } from './rossi'
 import { riveraField, riveraTrack } from './riveraField'
 import { riveraCrossPaving, riveraCrossStreet, riveraTree } from './riveraCrossings'
 import { riveraBuilding, riveraPaving } from './rivera'
@@ -576,6 +577,7 @@ function architecture(
         westLawton(batch, item, near, entry.owned) ??
         fortScott(batch, item, near) ??
         townsendEquipment(batch, item, near) ??
+        rossiBleachers(batch, item, near, near && id === '0154382' ? { walker: world, colliders: entry.colliders } : undefined) ??
         grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
@@ -1275,6 +1277,8 @@ export class CityWorld {
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
+              const measured = measuredPlan(lot)
+              if (measured) return [measured]
               if (key === '3_7') {
                 const plan = townsendPlan(lot)
                 if (plan) return [plan]

@@ -71,5 +71,9 @@
   "0158762": { "street": "Presidio", "x": -5238.65, "vertices": 4, "height": 3.92 },
   "0160274": { "street": "Presidio", "x": -5581.35, "vertices": 4, "height": 3.65 },
   "0160549": { "street": "Presidio", "x": -5006.71, "vertices": 4, "height": 5.49 },
-  "0161392": { "street": "Presidio", "x": -5294.73, "vertices": 4, "height": 4.1 }
+  "0161392": { "street": "Presidio", "x": -5294.73, "vertices": 4, "height": 4.1 },
+  "0154382": {
+    "street": "Arguello", "x": -4482.8, "vertices": 4, "height": 1.37,
+    "p": [[-4481.584, 797.636], [-4482.102, 776.886], [-4485.403, 776.969], [-4484.884, 797.719]]
+  }
 }

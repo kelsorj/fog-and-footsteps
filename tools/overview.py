@@ -207,6 +207,10 @@ def bake_buildings(buildings, counts, district, grid, info):
     moraga = json.loads(Path("src/moragaPlans.json").read_bytes())
     townsend = json.loads(Path("src/townsendPlans.json").read_bytes())
     for lot in buildings:
+        site = measurements.get(lot["id"])
+        if site and "p" in site and lot["p"][0][0] == site["x"] and len(lot["p"]) == site["vertices"]:
+            lot["p"] = site["p"]
+            lot["survey_top"] = lot["base"] + site["height"]
         equipment = townsend.get(lot["id"])
         if equipment and lot["p"] == equipment["source"]:
             lot["p"] = equipment["p"]
