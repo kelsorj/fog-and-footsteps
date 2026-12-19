@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**38,683 of 176,347 buildings (21.94%)** have a recorded comparison. 137,664 still need a first look. Street photos show usable detail for 11,553 buildings (6.55%).
+**45,580 of 176,347 buildings (25.85%)** have a recorded comparison. 130,767 still need a first look. Street photos show usable detail for 11,553 buildings (6.55%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 38,683 | 21.94% | 137,664 | 11,553 | 7,223 | 4,330 | 1,271 | 25,859 |
+| Citywide | 176,347 | 45,580 | 25.85% | 130,767 | 11,553 | 7,223 | 4,330 | 1,271 | 32,756 |
 | Bayview Hunters Point | 11,181 | 1,326 | 11.86% | 9,855 | 34 | 29 | 5 | 5 | 1,287 |
 | Bernal Heights | 7,050 | 271 | 3.84% | 6,779 | 19 | 12 | 7 | 1 | 251 |
 | Castro/Upper Market | 4,937 | 278 | 5.63% | 4,659 | 16 | 12 | 4 | 1 | 261 |
@@ -31,9 +31,9 @@ A comparison records what could be seen. It does not certify that a model is acc
 | McLaren Park | 233 | 233 | 100.00% | 0 | 7 | 7 | 0 | 2 | 224 |
 | Mission | 8,139 | 1,252 | 15.38% | 6,887 | 24 | 16 | 8 | 10 | 1,218 |
 | Mission Bay | 420 | 420 | 100.00% | 0 | 7 | 6 | 1 | 0 | 413 |
-| Nob Hill | 1,792 | 185 | 10.32% | 1,607 | 13 | 9 | 4 | 3 | 169 |
+| Nob Hill | 1,792 | 1,792 | 100.00% | 0 | 13 | 9 | 4 | 3 | 1,776 |
 | Noe Valley | 6,356 | 414 | 6.51% | 5,942 | 18 | 8 | 10 | 4 | 392 |
-| North Beach | 1,664 | 317 | 19.05% | 1,347 | 12 | 9 | 3 | 0 | 305 |
+| North Beach | 1,664 | 1,664 | 100.00% | 0 | 12 | 9 | 3 | 0 | 1,652 |
 | Oceanview/Merced/Ingleside | 7,337 | 731 | 9.96% | 6,606 | 79 | 53 | 26 | 4 | 648 |
 | Outer Mission | 6,269 | 480 | 7.66% | 5,789 | 84 | 52 | 32 | 4 | 392 |
 | Outer Richmond | 9,997 | 2,146 | 21.47% | 7,851 | 1,644 | 1,149 | 495 | 65 | 437 |
@@ -43,9 +43,9 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Potrero Hill | 3,433 | 456 | 13.28% | 2,977 | 14 | 10 | 4 | 0 | 442 |
 | Presidio | 807 | 807 | 100.00% | 0 | 262 | 191 | 71 | 100 | 445 |
 | Presidio Heights | 2,219 | 2,219 | 100.00% | 0 | 42 | 32 | 10 | 1 | 2,176 |
-| Russian Hill | 2,433 | 204 | 8.38% | 2,229 | 13 | 10 | 3 | 1 | 190 |
+| Russian Hill | 2,433 | 2,433 | 100.00% | 0 | 13 | 10 | 3 | 1 | 2,419 |
 | Seacliff | 1,013 | 1,013 | 100.00% | 0 | 28 | 20 | 8 | 3 | 982 |
-| South of Market | 1,907 | 193 | 10.12% | 1,714 | 16 | 11 | 5 | 3 | 174 |
+| South of Market | 1,907 | 1,907 | 100.00% | 0 | 16 | 11 | 5 | 3 | 1,888 |
 | Sunset/Parkside | 24,602 | 8,649 | 35.16% | 15,953 | 5,961 | 3,497 | 2,464 | 630 | 2,058 |
 | Tenderloin | 796 | 796 | 100.00% | 0 | 7 | 5 | 2 | 0 | 789 |
 | Treasure Island | 641 | 641 | 100.00% | 0 | 3 | 1 | 2 | 1 | 637 |
@@ -54,6 +54,6 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 1,759 | 12.79% | 11,998 | 744 | 411 | 333 | 195 | 820 |
 | Western Addition | 1,161 | 133 | 11.46% | 1,028 | 89 | 68 | 21 | 1 | 43 |
 
-Across the city, 27,808 buildings have [aerial comparisons](aerial-checks.json), including 1,949 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,887 distinct buildings. They do not increase the coverage count.
+Across the city, 34,705 buildings have [aerial comparisons](aerial-checks.json), including 1,949 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,887 distinct buildings. They do not increase the coverage count.
 
 Regenerate from both logs and the street index with `npm run survey:coverage`.
