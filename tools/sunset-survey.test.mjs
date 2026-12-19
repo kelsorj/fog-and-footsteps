@@ -60,3 +60,7 @@ test('Each Geary Boulevard footprint has street or aerial evidence on its assign
 test('Each Clement Street footprint has street or aerial evidence on its assigned segment', () => {
   checkStreet('CLEMENT ST', 414)
 })
+
+test('Each 21st Avenue footprint has street or aerial evidence on its assigned segment', () => {
+  checkStreet('21ST AVE', 1035)
+})
