@@ -510,6 +510,7 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     ['park-presidio', { name: 'Park Presidio Boulevard', x: -5658, z: 0, yaw: 1.673, pitch: 0.03, zoom: 0 }],
     ['old-st-marys', { name: 'Old St. Mary’s Cathedral', x: 306.8, z: 9.4, yaw: -1.535, pitch: 0.44, zoom: 0 }],
     ['grant-avenue', { name: 'Grant Avenue · Chinatown', x: 288.4, z: -4.6, yaw: -1.59, pitch: 0.35, zoom: 0 }],
+    ['townsend-yard', { name: 'Caltrain yard · Townsend Street', x: 844, z: 1928, yaw: 0.75, pitch: 0.03, zoom: 0 }],
     ['sun-sing', { name: 'Sun Sing · Grant Avenue', x: 291.1, z: -439.1, yaw: 3.06, pitch: 0.22, zoom: 0 }],
     ['internet-archive', { name: 'Internet Archive · 300 Funston', x: -5633, z: 196.64, yaw: 0.103, pitch: 0.31, zoom: 0 }],
     ['macarthur-north', { name: 'MacArthur Tunnel · toward 19th Avenue', x: -5173, z: -1336, yaw: 1.744, pitch: .035, zoom: 0 }],

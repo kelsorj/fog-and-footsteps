@@ -273834,6 +273834,576 @@
       "model": "f28d2b03cf880fd410484fa46db63084971783eb2fa793ef9bff7ae405e905c0",
       "finding": "partial",
       "note": "A turquoise shop header and upper iron stair are visible. The tree in the game makes the center hard to compare."
+    },
+    {
+      "id": "0106918",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "a98755d22875efd54003bd0a70db583d8bc1ca2d8f59b2648261fe1d0b490592",
+      "yaw": -0.168971,
+      "photo": "8b7317b27b8efae859bcc98b12118c4844fc306c0ab084c95dd2614b88b93b90",
+      "model": "8a5e140391c93ea1091bf34921c64ff64668f8947b9d3f4685860f58e642efd0",
+      "finding": "mismatch",
+      "note": "A long green shed faces Townsend. The game has a dark photo strip and a windowed end beside an empty apron.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "f1ac8273aafc20aad83f27d1c7b8493e30367405bc35a5100ae42a9e0187138e",
+        "note": "The green shed, pale eave, double tanks and gray ventilated unit are recognizable. The utility line runs a little high."
+      }
+    },
+    {
+      "id": "0157942",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2019-03-02",
+      "source": "4a81b2576cc3db72be6dd05bf4ec6cdb2592112dbeb3c946dfa25e74892c499d",
+      "yaw": -2.0025954,
+      "photo": "018b5d5cf94bb2184f56ec708779280537458b6faf16f7734054e8ebc59262cf",
+      "model": "6976e50d2ecb46648fa8f0b1ccb809b9dac023b9c394a526a2195b13d4e885bb",
+      "finding": "obscured",
+      "note": "A close passing rail car blocks the entire comparison with the rear structure.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "2229811a9a9920b1c14b9298ce89b496d66dc04d35f6de1324404e631027f7ea",
+        "note": "A close train window still blocks the view of the modeled gray shed."
+      }
+    },
+    {
+      "id": "0170853",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-23",
+      "source": "524ce5dac28257d7df494f6a2c63eb2ffaa8f281d9494cfafb8f6ea25cedc313",
+      "yaw": -0.0935518,
+      "photo": "58e109a8ad002265465f5142b096cab22104001fd25444d35c09ae7a3b9028cc",
+      "model": "bbd845b2fc634c2c5dd3b3b994163082efdc9d12d95f9a7a901676518ecde34b",
+      "finding": "mismatch",
+      "note": "Looking along the fence there is a clear view of the train. The game puts a three-storey structure at the west end of the equipment row.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "cba9362e534449631d15d34d34086886c78d1f4efbd97d2e12bebfbbe3de7103",
+        "note": "There is now an open sightline along the tracks past the low cabinets. The fence in the photo continues farther west."
+      }
+    },
+    {
+      "id": "0171514",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "a98755d22875efd54003bd0a70db583d8bc1ca2d8f59b2648261fe1d0b490592",
+      "yaw": 0.770933,
+      "photo": "0ffd7cbaf2d0e32fa352794843087894c0e1c85d905ec7d3aa6906814ab73fa7",
+      "model": "374e9a40729aa84c4f9dee7edc5b7eb38551d79fc12e79754e03449dc0ffa0a6",
+      "finding": "mismatch",
+      "note": "The last tan cabinet behind the fence is much lower than the row of small houses rendered along the track.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "b69f5e60c8eb04d63a552137a88b567ccc8c54bcddb3f08406dd1c8c01ea294e",
+        "note": "The last unit is tan, low and behind a green strip again. The crossing and pedestrian signal are missing."
+      }
+    },
+    {
+      "id": "0171516",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "cd3e0ef0817012812950186e3700d7d8dcaaf121c5e47d905d732fe5eb63c569",
+      "yaw": 0.5905763,
+      "photo": "b0830cb863d547a540e962f6a9ee18415d8f4a1e981cd57749c4821eac9bc243",
+      "model": "713cef0d62771a206e760cbd26b1c9c0ff3882d90e6e8fce2e5c052ddf6d44d8",
+      "finding": "mismatch",
+      "note": "The cabinet beside the paired utility poles is low and solid. The game gives it a dark window and deep sides.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "d9928c2fb8fecbd999bb0a4e87a300a7f2850471e645471f01744a9825d66e46",
+        "note": "The pale lid and low tan body are visible through the mesh. The pair of poles is farther right in the game."
+      }
+    },
+    {
+      "id": "0171517",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "cd3e0ef0817012812950186e3700d7d8dcaaf121c5e47d905d732fe5eb63c569",
+      "yaw": 0.7519182,
+      "photo": "f124404cf367d2d1b2ee976db3d2f1f913500294808fa744e0369ae98432fee8",
+      "model": "accf869863fd02d5d2c053ef80308429a65c78ecb10283f230e42322cd922070",
+      "finding": "mismatch",
+      "note": "A waist-high box stands behind the bike lane. A narrow three-storey building appears in its place.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "65ec896d827afd6be0bf97030277d846e1ec764266cae84a63f80d52ff830e00",
+        "note": "A low cabinet now replaces the tower. A pole visible in the reference is outside the model crop."
+      }
+    },
+    {
+      "id": "0171518",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "a98755d22875efd54003bd0a70db583d8bc1ca2d8f59b2648261fe1d0b490592",
+      "yaw": 1.0242232,
+      "photo": "0b359f25effe962cefa00907ec7f32b83b97f9c6640419dc30fe9a3ecffb0fd8",
+      "model": "b13babc7c7f772f342b69357e110b8c6c9c4077c08b780a1e4526545c6e1273a",
+      "finding": "mismatch",
+      "note": "The third tan unit from the right sits on a short plinth. The model has a roof rim and window.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "fbac9b2a0d78aa084ba618db3d9e1318e6f9ae0e51cb0a67eaa91237e5dea5d1",
+        "note": "The lid is well below the top rail. The gray enclosure and the end of the fence are offset in this comparison."
+      }
+    },
+    {
+      "id": "0171533",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "9b829079f32924adeee44f1d7bdd6d805bf8f3a62d6b5db5e3815009ae431401",
+      "yaw": 0.8949533,
+      "photo": "2e827dce0c573dbc60d1ad80ba7d6340f3dd0bfada5539481d0057bf2430e0fa",
+      "model": "9a9794668329c924730e593035000f45044018a883cf01bb64b83fd16108eaf8",
+      "finding": "mismatch",
+      "note": "Two tanks and a white hooded unit sit between the green shed and gray enclosure. The game shows a windowed kiosk.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "2599ada38b413d3a7ac5f17ba12034bb08ce50804355e0f151d722b82259fe77",
+        "note": "The gray vent, white hood and paired tanks are present. The utility fittings are simplified."
+      }
+    },
+    {
+      "id": "0172080",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "cd3e0ef0817012812950186e3700d7d8dcaaf121c5e47d905d732fe5eb63c569",
+      "yaw": 1.0116996,
+      "photo": "6afd617c03837533f1f4ffd52a29aaed346d6f0a2b523a6787fbfe6eab35eb55",
+      "model": "01ff23076be150bdd9d22aa3bca88352e1cb48fd22fbff5cb6df765af62783a4",
+      "finding": "mismatch",
+      "note": "A tan cabinet stands beside the pole. The untrimmed gray box in the game reaches higher and runs back toward the tracks.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "e50f4a014677e4e25bdbfc7ff40f4e0289446636e0ff5eb5520675f9942b2638",
+        "note": "The gray slab is gone. A shorter cabinet now sits behind mesh beside the poles, which are offset right."
+      }
+    },
+    {
+      "id": "0172081",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "be3d19a446235c7f3b7aa2fd1e4defa5c6b1aceeba043813e29ec98cf80b4b1b",
+      "yaw": 0.7831385,
+      "photo": "f26b68b520544bc7f2f91e0b5602ecfe784ed555de956df37258b7fca4e2d91b",
+      "model": "5fb511bb856859f6a98b3a73623263a0bbc24853866b5480c1855934fb014ebf",
+      "finding": "mismatch",
+      "note": "The cabinet behind the dark pole has a dark base and pale lid. The gray game extrusion has neither.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "284f4103de70895e64ace4ae4fac036c29acc25ab38dd8168c71c29638e66455",
+        "note": "There is now a dark plinth under the tan unit. The position of the poles differs slightly between views."
+      }
+    },
+    {
+      "id": "0172082",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "ee3629c4fdc66312ccdc14a6d1c77929ba579d150ba5eb14309c293054c03862",
+      "yaw": 0.976979,
+      "photo": "8281c6fe23b13deca66a11ac2686d84bf60029e8a92e0ff3ddf1ebfe321c5b07",
+      "model": "1e34ca7e35329935e8514330358035e1e002b4817c3cb14c29a87748e838d6e6",
+      "finding": "mismatch",
+      "note": "A low tan cabinet and the fence leave a clear view of the train. The simulated slab fills the depth of the pad.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "815ad67fac1dd76f3e9dec24a0ea0d32bf5c18e2aeb8ca951a0fc5bbd1687182",
+        "note": "The tan cabinet on the right is visibly shorter front to back. The fence ends early in the game."
+      }
+    },
+    {
+      "id": "0173612",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-18",
+      "source": "be3d19a446235c7f3b7aa2fd1e4defa5c6b1aceeba043813e29ec98cf80b4b1b",
+      "yaw": 1.0011361,
+      "photo": "f0c662b7e812193f315c1651c5e5471966ebe846460360c83445c7040f1a14a6",
+      "model": "a699ebaeb83b68cd7633c0630af2668c85316de234641a8db7f7431657b12d48",
+      "finding": "mismatch",
+      "note": "The two units by the poles are low and tan. The game fills the gaps with deep gray blocks.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "94a1a9dfa1065c36cd03e23fee87c96d8c683c00d147fe896ed3d0d4b8336d93",
+        "note": "The dark base is visible behind the posts. The two poles are closer together in the model."
+      }
+    },
+    {
+      "id": "0157942",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2019-03-02",
+      "source": "207850e07fc87ad0e8c9d30556e0733d07b2bcfafd069f73d060b717a0aa471b",
+      "yaw": -1.6943373,
+      "photo": "c74f44faaa86fc90c9f75f58675209a1d1ba7c4bb7451471ecd1d6d04829a017",
+      "model": "b06c99c6e2ecba2b2d410d15822b2681e162817a43999710c68abd6fb2f650ba",
+      "finding": "obscured",
+      "note": "A metal wall with rivets fills this second view of the trackside building.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "2991d479ad122cf997e2fbe364729b5ba4c1214420f70278485ba9d5defe3dad",
+        "note": "The rear elevation stays behind a riveted panel in this photo."
+      }
+    },
+    {
+      "id": "0106918",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-18",
+      "source": "daaa9e96b7dde60c5320b6e263e37c0b33047bda775dbde4279421243d352686",
+      "yaw": 2.0464199,
+      "photo": "7232d0fd9fe3aa93774e8b109d37087c6d621cce48e8c37957a464fd0d5d1ebb",
+      "model": "10a4ecfdfe9a5ee54fbd15f902aa0a58a8f5ffe276369568f3a674df7192199c",
+      "finding": "mismatch",
+      "note": "Looking back down the street, a long dark green sheet wall borders the green strip. The game shows disconnected openings and a bare sidewalk.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "e5ac64a571b102bc02d4f9590f75bee741e81e36ab7f8569b577b1394730c766",
+        "note": "The long green wall follows the path again. The cross street and turning markings are outside the correction."
+      }
+    },
+    {
+      "id": "0171533",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-18",
+      "source": "02f85d03547dfa02af5f8ac52847c2e709b8cc809f2f2eb4f77f92fa62dddf68",
+      "yaw": 1.4347791,
+      "photo": "05b744abb4dd049b6e8098031e0718fd6bf7706cd9d83e26cf5b8f5eee229bf4",
+      "model": "fdba8c013edfe1517d647e6df70ae170fd5cca148ed92e75748261ee48eb1a6a",
+      "finding": "mismatch",
+      "note": "The sloping white enclosure stands behind a gate. The model has a small windowed building in the open.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "113d46c7119c943ee1cd2bb41d748393fbb2dc66378318a8ddf0860767921887",
+        "note": "The hood stands behind the fence. The adjoining pair of tanks and the gray enclosure have fewer pipes and markings."
+      }
+    },
+    {
+      "id": "0170853",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-20",
+      "source": "2fec3673cb6ca0e9c54cde0292479fb28da013aa2611b04332d4b17b1c00dab2",
+      "yaw": -0.2556349,
+      "photo": "bcc014936a831531751d64f2894683e2455b56dfbb5d1c1d51a86ad5b0b4642c",
+      "model": "b21e199cab8f7e9bbd6d0b52c822248eb85dd7a83562dcf9d811244911806673",
+      "finding": "mismatch",
+      "note": "No tall building interrupts the rail fence in this view past the wooden pole. The model has three stacked window rows.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "7fba4e9c615c5368a805f9c665a99159de5b3a4f6bc351da0bdbc5def45f54de",
+        "note": "The tower is gone. The low fenced row ends short of the nearest pole in the photo."
+      }
+    },
+    {
+      "id": "0171517",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-18",
+      "source": "a98755d22875efd54003bd0a70db583d8bc1ca2d8f59b2648261fe1d0b490592",
+      "yaw": 1.4664735,
+      "photo": "bab6c0b5a954ce51a578a17c88753afd6f36da4ace676ddd94d9512cef57b79d",
+      "model": "6f935a7feca285488ba4c0ff90be2103d5a50b1ad5ed28448f9d91b9c081ff8e",
+      "finding": "mismatch",
+      "note": "The top of the tan box falls below the fence. The game puts a narrow brown tower across the view of the train.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "9e247bf32097cd7eed35a6f88c8ed7ac34f4a501c47b79c0ac59d7763bce34e1",
+        "note": "The train would be visible above the low units and fence. The track area is empty in the game capture."
+      }
+    },
+    {
+      "id": "0172081",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-18",
+      "source": "cd3e0ef0817012812950186e3700d7d8dcaaf121c5e47d905d732fe5eb63c569",
+      "yaw": 1.2366925,
+      "photo": "e4c1ea8c503ec3163921691ac5aacb2031187731cf36787c986ffaba5f6f24fe",
+      "model": "4141efbf843ae7c0938244bf30018b0106798957715f7d0d0a1c9f847ab2fdcd",
+      "finding": "mismatch",
+      "note": "A tan unit sits above the green path. Its game counterpart is gray, tall and close to the tracks.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "9acbc98ed43d754fdd284e7dd0fd81b46dd779ce01b95b9b3b8521c84d94bdad",
+        "note": "Low cabinets remain behind the green strip and below the rail. The small green utility post is missing."
+      }
+    },
+    {
+      "id": "0157942",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-18",
+      "source": "6635cdae951ad9b2525bbef29ddef1b2d18a52abd294884335f05d5d6bd0008e",
+      "yaw": 1.7624887,
+      "photo": "bc4f50366239e80673043b6ee8ca2ad08c8b88e28330ff14aea90c72ff8a61db",
+      "model": "8cab24a421888382d31158e949aa775f1cf360e2a48fc101addad1305f119cd9",
+      "finding": "obscured",
+      "note": "The long green shed obscures the second building from this side.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "c005569b6373aaed2eb03d974dba9a31fa132ed411f03130bd943ee5c5c37ec0",
+        "note": "Only the end of the gray unit shows at the left in the game. The green unit blocks the reference."
+      }
+    },
+    {
+      "id": "0106918",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-18",
+      "source": "5a74b68236919c471555683d13504b3138a10d6ed7608768bf91418a624dd79b",
+      "yaw": 1.0996164,
+      "photo": "9265bb2effdd7ecb35cdc066eeb02393ece154f620b219eee26b60bc6c66a6ac",
+      "model": "c098f6138b92fcc88ea35d159f2e57419ca0ce9e1b46ad9a3de38e40262916ff",
+      "finding": "mismatch",
+      "note": "The teal wall has light vertical seams, a ladder and a narrow pale roof. A very dark projection covers most of the game frontage.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "2b7844a3566ae81d6146810663dab92f4d3dcb1d30787d0a977ddd400989c52e",
+        "note": "Vertical seams and a ladder now break up the green frontage. The banner and small sign are absent."
+      }
+    },
+    {
+      "id": "0171533",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-18",
+      "source": "a98755d22875efd54003bd0a70db583d8bc1ca2d8f59b2648261fe1d0b490592",
+      "yaw": 0.3038336,
+      "photo": "6c4c665162e2bf532f60e46953e297ae1b60bfd7259fa57ff583ce2261c229dd",
+      "model": "a70d141f810495e04c3ae53d0cc0ac0b5113cf763cbcb657ffe5bf2cc9c3612f",
+      "finding": "mismatch",
+      "note": "The gray unit has a large front vent and a white housing behind it. The game substitutes black glazing under a flat roof.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "7ad83815c60b4a2d8a374d156bec53714d5831986923e4512b74f0aed0d11ef1",
+        "note": "The separate gray unit is now in front of the low cabinets. The white unit is visible to its left."
+      }
+    },
+    {
+      "id": "0170853",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-18",
+      "source": "8a25d010cb9e4309259cc09dee75b6e2540df3f0e7806e4ebeae4dcea2428ac0",
+      "yaw": -0.0175242,
+      "photo": "cdadf6ea34ef532a4de193a96082bcf9abe9debfad9b9c47a277e425f7f8f909",
+      "model": "d241609463943c964ecfb65f4d97b920bdf6c49baaa9b5435fb268ebdac9d030",
+      "finding": "mismatch",
+      "note": "Fence and low equipment are below the train windows. A tall block near the right edge rises well above them in the model.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "222e0944c4834170f6feccc12bedc566921b56cc2694b8b4f7aeb313921c4b46",
+        "note": "At a distance the low tan boxes sit below the rail fence. The model has a shorter fence run."
+      }
+    },
+    {
+      "id": "0171517",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-18",
+      "source": "be3d19a446235c7f3b7aa2fd1e4defa5c6b1aceeba043813e29ec98cf80b4b1b",
+      "yaw": 0.3130707,
+      "photo": "aa1d8e975e5155ef22193f71b7c43643e74e3dea319c44db13857d6f302b84bb",
+      "model": "69c18adfdc0c5e18695aac21412924b39794970b300d783d285c57972a3a7c2a",
+      "finding": "mismatch",
+      "note": "Utility poles rise above the cabinet row in the photo. The only tall object in the immediate game foreground is a three-storey building.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "5e58b5b7d9f5051cd4f25b5ea61392966fcda195ae2415f475194b30fbe6b941",
+        "note": "The low tan row has returned. Foreground poles in the model look smoother and have less hardware."
+      }
+    },
+    {
+      "id": "0172081",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-18",
+      "source": "65e3e1bec775a64ee9df40ec6edbee70eb115cac4ad411250e83cc273168395a",
+      "yaw": 0.9605085,
+      "photo": "d55351d13695d11b1a65f2da3b11bed7064083526948155fe4a697c832b531dc",
+      "model": "7d08165c74fe11f0a6581967fda14f0867f9399085d1d3976e3984d56e54d5ac",
+      "finding": "mismatch",
+      "note": "The tan equipment behind the green path occupies just the front edge. Gray walls extend far back on the game pad.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "0f5ebe8942bfdc4418ee52ea70eec6184549f7dfeb5891dd2caac3523ecf0672",
+        "note": "Tan cabinets project from the leading edge of the pad with space behind them. The camera color cast obscures finer details."
+      }
+    },
+    {
+      "id": "0157942",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2019-03-02",
+      "source": "70a20b5e6090aca1af99cb5f6c736049727326af66cb6c83f79b26848614630b",
+      "yaw": -1.6442463,
+      "photo": "c1128c983006c98ca27364c81f4a25f4e08972231904d48df908bdb899b909ef",
+      "model": "fb65b1be2d7382db80e092bb500c15c562a64ea7adfdf00b1eb6b4912eafd83b",
+      "finding": "obscured",
+      "note": "The fourth angle still faces a rail car wall. The roof cannot be checked here.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "f8ca0f97e082a20d322ab004bd59085e9547439265278bf86a311d09323ef877",
+        "note": "The gray wall and tanks show in the game. The train in the photo still obscures the view."
+      }
+    },
+    {
+      "id": "0106918",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-18",
+      "source": "02f85d03547dfa02af5f8ac52847c2e709b8cc809f2f2eb4f77f92fa62dddf68",
+      "yaw": 0.3463552,
+      "photo": "7094408ec9fceb136c6dfc6fa8aea4236d4899ba31e7e985f9fc6eb44efbeb31",
+      "model": "7e9d56d4800a276075788a2d36cdcba7daee65f194a4ebe7f14640741e2cb50c",
+      "finding": "mismatch",
+      "note": "The shed has a pale rim and paired raised tanks at the end. The deep blue game wall ends with a glazed doorway.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "f5927509c7eda49d24da0c05a7c7b28942760ca962b06278de84b2cfdef230ab",
+        "note": "The cabinet end is behind the ladder at this angle. The camera sees more of the long side and less of the paired tanks."
+      }
+    },
+    {
+      "id": "0171533",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-18",
+      "source": "4247ea639330540146a88f7bb94b4e29e990eaa05c9e62ba715c6046f5c5951a",
+      "yaw": 1.0096052,
+      "photo": "d9bf9b5dcf5534adc0f80dce4e0fb76ec572e2f43d979f3e320bc50a72b26156",
+      "model": "bc04177400fa220d79f39edd91c16f674e94247dd05d91ebc0e9d61465829488",
+      "finding": "mismatch",
+      "note": "Pedestrians partially cover the white housing but its taller flat end is visible. The model has a short doorway.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "a42ca50171a576aa0e0fc0bbb7c8ca928e99f4c3b4109ac0d7e4f26920b355da",
+        "note": "The sloped panel and grille are visible between tanks and gate. The gate lacks the small posted notices."
+      }
+    },
+    {
+      "id": "0170853",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-18",
+      "source": "ac912caf4a7c34c9c03739448f02b69356ece9b0966178ff9a7671afd95122fc",
+      "yaw": 0.0253418,
+      "photo": "5dc4e138b6a5a4f8267174974312f9a33a04a28eb18e90a6a2f8640f0c431be1",
+      "model": "718fa067a7e25765cf9e4e4727c6457ce66558761ea1bd4dedd63add61a8d33a",
+      "finding": "mismatch",
+      "note": "The tracks and pole line stay visible above the fence. The tan tower breaks the view in the game.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "5fae14702162a07948226584014e84409306090725be61c0d4f78e5e4b7b61a7",
+        "note": "The sightline past the rail fence is open. The individual enclosure is too small to check from here."
+      }
+    },
+    {
+      "id": "0171517",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-23",
+      "source": "931b4241a016d00e2df82fe6e6aa98968e1e6b23ee242203789fc59da1d02e63",
+      "yaw": 1.0614769,
+      "photo": "20034366a36121ccaa795c0b84db9407c944c1e5462580e5b3e39a1c83bfcbe6",
+      "model": "7add9ede6cf6b3f6707eabb4faed6bb5aca5d88d3cdee463c7252184ff0e2708",
+      "finding": "mismatch",
+      "note": "Even with cars in front, the open view across the yard conflicts with the three-storey tower in the model.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "7a67d741607294c4f7038b444f4f713b16e51bf3837ec6c48488a0664a29e857",
+        "note": "The open space above the tan boxes is visible again. No pole-mounted transformer at this angle."
+      }
+    },
+    {
+      "id": "0172081",
+      "segment": "12663000",
+      "baseline": "c6b0e7392f653dad4602ef8b0bef9047420a8bdd",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-23",
+      "source": "ec5a9406aeea94ae331e130c9378253d2898959f46574e6e0339323aaaebc2c3",
+      "yaw": 0.646288,
+      "photo": "bc28a08b50d2e137488609df6e72ff9fd8907ec691d9e72aaacea65026ac9ebc",
+      "model": "f8cde25a6b515c6cb5e17325ddccabb5509c1deb9cd425b492c661247c8f9d85",
+      "finding": "mismatch",
+      "note": "Between two poles the cabinets have a narrow dark plinth. The game shows a row of pale full-depth slabs.",
+      "recheck": {
+        "revision": "townsend-yard-v1",
+        "model": "dcad062bf8a37f8ec6af7a3c407d7504e1c5e6fb21d6744a214720afc1db0ce3",
+        "note": "The cabinet is clear of the tracks again. The service wires and mounting hardware are simplified."
+      }
     }
   ]
 }

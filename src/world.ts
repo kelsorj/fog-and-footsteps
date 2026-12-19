@@ -1,4 +1,5 @@
 import { grantBuilding } from './grantAvenue'
+import { townsendEquipment, townsendPlan } from './townsend'
 import { fortScott } from './fortScott'
 import { archiveGround, internetArchive } from './internetArchive'
 import { alignPresidioBuses } from './traffic/presidio'
@@ -574,6 +575,7 @@ function architecture(
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
         fortScott(batch, item, near) ??
+        townsendEquipment(batch, item, near) ??
         grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
@@ -1273,6 +1275,10 @@ export class CityWorld {
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
+              if (key === '3_7') {
+                const plan = townsendPlan(lot)
+                if (plan) return [plan]
+              }
               if (key === '-26_8') {
                 const fence = gardenPlan(lot)
                 if (fence) return [fence]

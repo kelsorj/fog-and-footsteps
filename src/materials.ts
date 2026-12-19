@@ -16,6 +16,24 @@ function texture(ctx: CanvasRenderingContext2D) {
 }
 export { cell } from './geometry'
 
+// A repeating diamond fades into a thin veil in the mipmaps. The tracks
+// must remain visible through the yard fence even from across the street.
+function chainLink() {
+  const c = canvas(64)
+  c.strokeStyle = '#fff'
+  c.lineWidth = 2.5
+  c.moveTo(0, 0)
+  c.lineTo(64, 64)
+  c.moveTo(0, 64)
+  c.lineTo(64, 0)
+  c.stroke()
+  const map = texture(c)
+  map.wrapS = map.wrapT = T.RepeatWrapping
+  return new T.MeshBasicMaterial({
+    map, color: 0x525c59, transparent: true, depthWrite: false, side: T.DoubleSide,
+  })
+}
+
 // A single atlas contains variable reveals, reflected silhouettes, glazing bars,
 // blinds, and curtains. The tint varies deterministically from room to room.
 function windows() {
@@ -274,6 +292,7 @@ export async function materials(scene: T.Scene) {
     paint: new T.MeshStandardMaterial({ metalness: 0.3, roughness: 0.22 }),
     unlit: new T.MeshBasicMaterial(),
     flat: new T.MeshLambertMaterial({ vertexColors: true, side: T.DoubleSide }),
+    chainLink: chainLink(),
     roof: new T.MeshLambertMaterial({ vertexColors: true, map: stucco.map, side: T.DoubleSide }),
     curtain: curtainWall('glass'),
     precast: curtainWall('precast'),

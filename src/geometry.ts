@@ -172,7 +172,7 @@ export class Batch {
   }
   build(parent: T.Object3D, shadows = true) {
     const add = (m: T.Mesh, k: string) => {
-      m.castShadow = shadows && !['label', 'glass', 'shadow', 'mark', 'unlit'].includes(k)
+      m.castShadow = shadows && !['label', 'glass', 'shadow', 'mark', 'unlit', 'chainLink'].includes(k)
       m.receiveShadow = shadows
       m.name = k
       parent.add(m)

@@ -63,6 +63,14 @@ test('The survey and game agree on measured roof heights on 44th, 45th and 47th 
   const heights = { ...low, ...Object.fromEntries(Object.entries(yardRoofs).map(([id, r]) => [id, r.height])) }
   const measurements = JSON.parse(readFileSync('src/surveyLevels.json'))
   for (const [id, site] of Object.entries(measurements)) heights[id] = site.height
+  const yard = JSON.parse(readFileSync('src/townsendPlans.json'))
+  for (const { id, base, p } of JSON.parse(readFileSync('public/world/3_7.json')).b) {
+    if (!yard[id]) continue
+    assert.deepEqual(p, yard[id].source, id)
+    heights[id] = yard[id].top - base
+    const [, sample, , delta] = elevation[id]
+    assert.ok(Math.abs(yard[id].top - sample - delta) < 0.011, id)
+  }
   assert.equal(Object.values(heights).filter((h) => h <= 2).length, data.summary.shallow)
   for (const [id, tile, height] of [
     ['0174227', '-36_17', 1.85],
