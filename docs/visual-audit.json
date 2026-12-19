@@ -132809,7 +132809,12 @@
       "photo": "3041ee8d869a99c73ecc54f7642f85299da1cf7bf4e4659939a01f4a9c5bdc1c",
       "model": "4ca984fd03c8b23bfcf35f496e9d052f9f3522360402380e4c7bdd76fa16927a",
       "finding": "mismatch",
-      "note": "Deep metal roof overhang, large areas of glazing and a painted wall behind street trees are all missing. Model shows a two-level residential block beyond lawn."
+      "note": "Deep metal roof overhang, large areas of glazing and a painted wall behind street trees are all missing. Model shows a two-level residential block beyond lawn.",
+      "recheck": {
+        "revision": "ortega-3",
+        "model": "8eed64be3a0322665e2ccbedba9529063facc247b6d65296b413679897cac921",
+        "note": "The large continuous glazing now ends at a ribbed panel and a second recessed pane group beneath the downslope. The illustration is original and simplified."
+      }
     },
     {
       "id": "0012499",
@@ -134167,7 +134172,12 @@
       "photo": "8b3b3fa5b52b06ce7c7192334b8957a88971d467403b88550fb475758a7ec892",
       "model": "ecba7a1c9a8ed036af6c531c036c374de397ec0321e9fc0a8480c72cb4cd129c",
       "finding": "mismatch",
-      "note": "The continuous glass frontage, broad angled metal eave, raised base and colorful wall occupy this whole block face. The model substitutes a much lower flat brown row on lawn."
+      "note": "The continuous glass frontage, broad angled metal eave, raised base and colorful wall occupy this whole block face. The model substitutes a much lower flat brown row on lawn.",
+      "recheck": {
+        "revision": "ortega-3",
+        "model": "04ca9fcb996827789fa7dd97990ff8c7b73dcaaa3414f7ecb62bacad6af88729",
+        "note": "The upper awning windows, rail and level terrace now stand above the slope. Reflections, parked vehicles and a few of the tree positions differ."
+      }
     },
     {
       "id": "0140046",
@@ -134405,7 +134415,12 @@
       "photo": "7456514d40ed95ab8892f754744c4f0e2ba154ce5f77a041ea71c84607bd92ba",
       "model": "ed9ceb8b9bcf9af8eef51117e280ce1dcd3af809d07cd9abdd090de25cbc12f9",
       "finding": "mismatch",
-      "note": "Low western end of the metal roof projects past recessed glazing and a narrow terrace. The model roof ends flush above two rows of small windows."
+      "note": "Low western end of the metal roof projects past recessed glazing and a narrow terrace. The model roof ends flush above two rows of small windows.",
+      "recheck": {
+        "revision": "ortega-3",
+        "model": "bf6c569d34c740b686fbaa9bd41ace521fd432acd58586e674791cb21934bb70",
+        "note": "The cantilever now projects beyond the west end wall above the wide glass corner. The terrace continues downhill but the far end of its railing is approximate."
+      }
     },
     {
       "id": "0128617",
@@ -134839,7 +134854,12 @@
       "photo": "74cecefad4c7d04df9dad164721cfdffc94706ad024b419b36da1c854ff03498",
       "model": "a35804b5103a6b9ac14710eb5e1b5ce309ffd268df9911f09edd399f0602e98b",
       "finding": "mismatch",
-      "note": "Library's glass curtain wall, sloping metal canopy and elevated mural terrace are all missing."
+      "note": "Library's glass curtain wall, sloping metal canopy and elevated mural terrace are all missing.",
+      "recheck": {
+        "revision": "ortega-3",
+        "model": "6cb2cc879dfcd6c2e6e847a598f26119e6bddcec5db6e7c07d077e0a80442dc1",
+        "note": "The glass band and metal roof are visible behind the trees. The east end of the drawing is less exposed than in the photo. The parking sign and red curb are absent."
+      }
     },
     {
       "id": "0128617",

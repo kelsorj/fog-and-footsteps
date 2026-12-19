@@ -180,3 +180,45 @@ test('Eight Ortega houses keep measured roofs, driveway clearances and the same 
     await server.close()
   }
 })
+
+test('The library keeps its level terrace above the sloping sidewalk and two distinct roof slopes', async () => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  try {
+    const { Batch, Wall } = await server.ssrLoadModule('/src/geometry.ts')
+    const { ortegaCorner } = await server.ssrLoadModule('/src/ortegaCorner.ts')
+    const { libraryGrade } = await server.ssrLoadModule('/src/ortegaLibrary.ts')
+    const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+    const lot = JSON.parse(readFileSync('public/world/-34_12.json')).b.find((l) => l.id === '0003008')
+    const batch = new Batch({ at: () => 36 }, {})
+    const w = new Wall(batch, ...lot.p[2], ...lot.p[3])
+    const at = (u, v, f) => {
+      const [x, , z] = w.pt(u, 0, v)
+      return f(x, z)
+    }
+    const grade = (x, z) => libraryGrade(x, z, 36)
+    const roof = (x, z) => measuredRoof(lot, x, z)
+    const near = ortegaCorner(batch, lot, true, [])
+    assert.deepEqual(near, ortegaCorner(batch, lot, false, []))
+    assert.equal(ortegaCorner(batch, { ...lot, p: lot.p.slice(1) }, true, []), undefined)
+    assert.ok(near.every((p) => p.top > p.base && p.p.flat().every(Number.isFinite)))
+    for (let u = 0; u < 35; u++) {
+      assert.ok(Math.abs(at(u, 3, grade) - (37.21 - u * 0.0585)) < 0.001)
+      assert.equal(at(u, 13, grade), 36)
+      assert.equal(at(u, 1, roof), 38.02)
+      assert.ok(Math.abs(at(u, -4, roof) - (44 - u * 0.069)) < 0.22)
+    }
+    assert.equal(at(20, -14, roof), 44.2)
+    assert.ok(Math.abs(at(20, -27, roof) - 42.47) < 0.23)
+    assert.equal(at(6, -14, roof), 42.08)
+    for (const [file, count] of [['visual-audit', 4], ['aerial-checks', 1]]) {
+      const { entries } = JSON.parse(readFileSync('docs/' + file + '.json'))
+      assert.equal(entries.filter((e) => e.id === lot.id && e.recheck?.revision === 'ortega-3').length, count)
+    }
+  } finally {
+    await server.close()
+  }
+})

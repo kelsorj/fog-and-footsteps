@@ -117,6 +117,7 @@ const ortegaViews = new Map<string, View>([
   ['0099917', ['Stepped parapet', -7158, 3348]],
   ['0150726', ['Raised entrance', -7332, 3330]],
   ['0043321', ['Wide garage', -7340, 3330]],
+  ['0003008', ['Ortega Branch Library', -8445, 3204]],
 ])
 const tours = new Map([
   ['ortega', ortegaViews],

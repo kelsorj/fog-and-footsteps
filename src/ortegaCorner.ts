@@ -3,6 +3,7 @@
 import type { MeshLambertMaterial } from 'three'
 import { Wall, type Batch, type Building, type Point } from './geometry'
 import { type Part, point, shell, slate, volume, windowPane } from './houseDetails'
+import { ortegaLibrary } from './ortegaLibrary'
 import { ortegaHome } from './ortegaRow'
 import { fuelPump, priceSign } from './fuelStation'
 import { measuredHeight, recordProfile } from './surveyLevels'
@@ -128,6 +129,7 @@ export function ortegaCorner(b: Batch, lot: Building, near: boolean, owned: Owne
   if (!h) return
   const top = lot.base + h
   switch (lot.id) {
+    case '0003008': return recordProfile(lot, ortegaLibrary(b, lot, top, near, owned))
     case '0097180': return recordProfile(lot, pumps(b, top, near, owned))
     case '0067970': return recordProfile(lot, shop(b, lot, top, near, owned))
     case '0001668': return recordProfile(lot, pharmacy(b, lot, top, near, owned))

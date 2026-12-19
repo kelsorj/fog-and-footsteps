@@ -11638,7 +11638,12 @@
       "photo": "17c9264ff2dff3c0304f281d0a6205164cce2c5bf3efeef15c6ede9f4344a06f",
       "outline": "6420128373e931698d4d2c28ead8cff43eab601d88259b9b0172b29af6ac6668",
       "model": "32994ab2ba7dde052c6578e6eea91c6fa5fc8b123723e7f139b554e69cdc8067",
-      "note": "The long light street wing has a break in tone across the middle. The darker area behind it is a distinct roof section. The game uses one uniformly colored cap."
+      "note": "The long light street wing has a break in tone across the middle. The darker area behind it is a distinct roof section. The game uses one uniformly colored cap.",
+      "recheck": {
+        "revision": "ortega-3",
+        "model": "c28e5c1b321889abfc37c91fe07346ba12521d3a8c466608cd928e0fdbada9cb",
+        "note": "Light north eave and a deeper olive roof are separated from two lower wings. The west notch remains open. Minor equipment and the surface pattern on the east roof are absent."
+      }
     },
     {
       "id": "0012499",

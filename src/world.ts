@@ -1,3 +1,4 @@
+import { libraryGrade, libraryPaving } from './ortegaLibrary'
 import { driveways } from './ortegaRow'
 import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
 import { onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
@@ -198,6 +199,7 @@ export class Relief extends Elevation {
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
+    if (x > -8490 && x < -8410 && z > 3210 && z < 3245) return libraryGrade(x, z, h)
     if (onOrtega(x, z)) return ortegaHeight(x, z, h)
     return x < -5410 && z < -2480 ? tollHeight(x, z, h) : h
   }
@@ -266,6 +268,7 @@ function groundTexture(
   }
   if (x === -6750 && z === 3500) forecourt(g)
   if ((x === -6750 || x === -6500) && z === 3250) ortegaPaving(g)
+  if (x === -8500 && z === 3000) libraryPaving(g)
   if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
     g.save()
