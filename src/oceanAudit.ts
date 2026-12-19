@@ -1,4 +1,3 @@
-import { showComparison } from './visualAudit'
 import './oceanAudit.css'
 import { plazaOutline, platformLanes, terminalDrive, origin, a, b } from './unityLayout'
 import * as T from 'three'
@@ -142,6 +141,7 @@ export function oceanAudit(walk: (pose: Pose) => void) {
     busy = false,
     token = 0
   let poses: Record<string, Pose>, blocks: Building[]
+  let comparison: typeof import('./visualAudit') | undefined
   const drafts = new Map<string, Review>()
   const form = (): Review => ({
     site: sites[index].id,
@@ -265,7 +265,7 @@ export function oceanAudit(walk: (pose: Pose) => void) {
     const items = s.checks ?? checks
     get('checklist').innerHTML = items.map((c) => `<label><input type="checkbox"> ${c}</label>`).join('')
     get('focus').textContent = s.focus
-    showComparison(get('comparison'), s.id, view)
+    comparison?.showComparison(get('comparison'), s.id, view)
     get('views').innerHTML = Object.entries(s.views)
       .map(([v, n]) => {
         const current = lastReview(log, s.id, v)
@@ -505,9 +505,16 @@ export function oceanAudit(walk: (pose: Pose) => void) {
     }
     d.innerHTML = '<p class="oa-loading">Loading Ocean Avenue…</p>'
     try {
-      const records = await fetch(endpoint, { headers })
-        .then((r) => (r.ok ? r.json() : null))
-        .catch(() => null)
+      // Only this dialog needs the citywide comparison notes. A missing
+      // report must not prevent opening the buildings or playing the game.
+      const [records, notes] = await Promise.all([
+        fetch(endpoint, { headers })
+          .then((r) => (r.ok ? r.json() : null))
+          .catch(() => null),
+        import('./visualAudit').catch(() => undefined),
+      ])
+      if (n !== token) return
+      comparison = notes
       local = !Array.isArray(records)
       log = (local ? JSON.parse(localStorage.getItem(store) || '[]') : records).filter(validReview)
       if (!blocks) {

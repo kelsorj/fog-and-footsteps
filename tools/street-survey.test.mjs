@@ -229,16 +229,20 @@ test('All streets and primary building assignments are accounted for once', () =
 })
 test('Binary attributes are sorted, unique and agree with the coverage summaries', () => {
   const roofs = summary('roof'),
+    insets = JSON.parse(readFileSync('docs/roof-insets.json')),
     uses = summary('parcel'),
     stories = summary('story')
   const sum = (o) => Object.values(o).reduce((a, b) => a + b, 0)
   assert.equal(sum(roofs.results), data.summary.footprints)
+  assert.equal(insets.original, roofs.uniqueTonesById)
+  assert.equal(sum(insets.results), insets.screened)
+  assert.equal(insets.combined, insets.original + insets.results['additional tint'])
   assert.equal(sum(uses.uses), uses.matched)
   assert.equal(sum(stories.categories), stories.matched)
   for (const [name, count] of [
     ['stories', stories.candidates],
     ['parcel-uses', sum(uses.frontageCandidates)],
-    ['roof-tones', roofs.uniqueTonesById],
+    ['roof-tones', insets.combined],
   ]) {
     const buf = readFileSync('public/world/' + name + '.bin')
     const arr = new Uint32Array(buf.buffer, buf.byteOffset, buf.byteLength / 4)

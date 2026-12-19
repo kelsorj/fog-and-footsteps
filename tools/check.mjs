@@ -100,10 +100,36 @@ try {
   // Reproducible route checks use published service, even if live feeds
   // are temporarily down or a 511 token is configured on this machine.
   await page.route('**/api/traffic/*', (route) => route.fulfill({ json: { status: 'unavailable' } }))
-  await page.goto(server.resolvedUrls.local[0] + '?inspect')
-  await page.waitForFunction(() => window.demo && document.querySelector('#loading').hidden, null, {
-    timeout: 60000,
+  // A slow optional photo catalog used to keep the entire city on the
+  // loading screen. Hold the real request until a playable frame is drawn.
+  const catalogGate = Promise.withResolvers()
+  const holdCatalog = async (route) => {
+    await catalogGate.promise
+    await route.continue()
+  }
+  const reports = []
+  page.on('request', (r) => {
+    if (new URL(r.url()).pathname.endsWith('/visual-audit.json')) reports.push(r.url())
   })
+  await page.route('**/world/photos.json', holdCatalog)
+  try {
+    const catalogRequest = page.waitForRequest('**/world/photos.json', { timeout: 60000 })
+    await page.goto(server.resolvedUrls.local[0] + '?inspect', { waitUntil: 'domcontentloaded' })
+    await Promise.all([
+      catalogRequest,
+      page.waitForFunction(() => window.demo && document.querySelector('#loading').hidden, null, {
+        timeout: 60000,
+      }),
+    ])
+    assert.deepEqual(reports, [], 'survey notes should stay out of startup')
+    assert.equal(await page.evaluate(() => Object.keys(demo.world.photos).length), 0)
+    const first = await page.evaluate(() => demo.renderer.info.render.frame)
+    await page.waitForFunction((n) => demo.renderer.info.render.frame > n + 1, first)
+  } finally {
+    catalogGate.resolve()
+    await page.unroute('**/world/photos.json', holdCatalog)
+  }
+  await page.waitForFunction(() => demo.traffic.map.shots.length > 0, null, { timeout: 60000 })
   const state = () =>
     page.evaluate(() => ({
       x: demo.walker.position.x,

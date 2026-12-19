@@ -45,6 +45,8 @@ export default defineConfig(({ mode }) => {
   return {
     // Keep Vite's default exclusions and protect the private imagery cache, too.
     server: {
+      // Keep ongoing walks intact during city updates. A refresh picks up new models.
+      hmr: mode === 'play' ? false : undefined,
       // The importer updates textures in place. The game polls the revision marker.
       watch: {
         ignored: [
@@ -69,6 +71,19 @@ export default defineConfig(({ mode }) => {
       },
     },
     build: { rolldownOptions: { input: ['index.html', 'facades.html', 'survey.html'] } },
-    plugins: [{ name: 'sf-local-data', configureServer: install, configurePreviewServer: install }],
+    plugins: [
+      { name: 'sf-local-data', configureServer: install, configurePreviewServer: install },
+      {
+        name: 'sf-survey-updates',
+        // A changed report should be available on the next visit without
+        // resetting every running instance of the 3D game.
+        hotUpdate({ file, modules, timestamp }) {
+          if (!/\/docs\/(visual-audit|aerial-checks)\.json$/.test(file)) return
+          const invalidated = new Set()
+          for (const mod of modules) this.environment.moduleGraph.invalidateModule(mod, invalidated, timestamp, true)
+          return []
+        },
+      },
+    ],
   }
 })

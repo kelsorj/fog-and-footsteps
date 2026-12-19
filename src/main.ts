@@ -112,16 +112,22 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
       photosList.length + ' photographed walls shown in mint. Click a dot to face the building.'
   }
   refreshShots()
-  async function watchPhotos() {
+  async function watchPhotos(initial = false) {
     try {
-      if (!document.hidden && (await world.refreshPhotos())) refreshShots()
+      if ((initial || !document.hidden) && (await world.refreshPhotos())) {
+        const pendingLink = !photosList.length && location.hash.startsWith('#wall-')
+        refreshShots()
+        if (pendingLink && photosList.length) fromLink()
+      }
     } catch {
       // Retain the last working catalog while the local server is offline.
     } finally {
       window.setTimeout(watchPhotos, 30000)
     }
   }
-  window.setTimeout(watchPhotos, 30000)
+  // Start with local materials. The large city photo catalog is optional
+  // and the existing refresh loop can retry it after a failed first load.
+  window.setTimeout(() => void watchPhotos(true), 0)
   let seq = 0
   const [fieldX, , fieldZ] = stadiumPoint(-15, 0, 40.2)
   const landmarks = new Map([
@@ -1482,6 +1488,7 @@ async function boot() {
   sun.shadow.bias = -0.00011
   sun.shadow.radius = 2
   city.add(sun, sun.target, new T.HemisphereLight(0xd5e7ff, 0xb69f8d, 1.09))
+  el('status').textContent = 'Loading terrain and transit…'
   const [district, finish, cars, transit] = await Promise.all([
     data<District>('district'),
     materials(city),
@@ -1514,6 +1521,7 @@ async function boot() {
   for (const child of [...city.children])
     if (child !== sun && child !== sun.target && !(child instanceof T.Light)) core.add(child)
   city.add(core)
+  el('status').textContent = 'Preparing city blocks…'
   const world = await CityWorld.load(
     city,
     walker,
@@ -1530,6 +1538,8 @@ async function boot() {
   park(street, walker)
   street.build(core)
   if (window.parent !== window && location.search === '?survey-frame') {
+    // Photo comparisons must capture the completed delivery.
+    await world.refreshPhotos()
     renderer.setPixelRatio(1)
     // Isolate the automated overhead captures from play and the street camera.
     if (import.meta.env.DEV && location.hash === '#tiles') {
@@ -1641,6 +1651,7 @@ async function boot() {
       },
     })
   }
+  el('status').textContent = 'Drawing the first street…'
   run(renderer, walker, sun, district, traffic, world, subway)
 }
 boot().catch((e) => {

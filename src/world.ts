@@ -929,6 +929,9 @@ export class CityWorld {
   private center = ''
   private wanted = new Map<string, boolean>()
   private queue: string[] = []
+  photos: Pack = {}
+  private revision?: string
+  private photoUpdates = new Set<string>()
   private generation = 0
   private failed = new Set<string>()
   readonly cores: Building[]
@@ -965,7 +968,6 @@ export class CityWorld {
     const [
       info,
       relief,
-      photos,
       landscapes,
       streets,
       islands,
@@ -990,12 +992,6 @@ export class CityWorld {
     ] = await Promise.all([
       read<Info>('index'),
       fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
-      loadWalls(undefined, true).catch(() => ({
-        paint: {} as WallPaint,
-        windows: {} as WallWindows,
-        catalog: {} as Pack,
-        revision: undefined,
-      })),
       read<Landscapes>('landscapes'),
       read<StreetData>('street-detail'),
       read<IslandData>('islands'),
@@ -1026,7 +1022,6 @@ export class CityWorld {
       net,
       info,
       Float32Array.from(new Int16Array(relief), (x) => x / 100),
-      photos.catalog,
       cores,
       landscapes,
       streets,
@@ -1035,12 +1030,9 @@ export class CityWorld {
       waterfront,
       spaces,
       tracks,
-      photos.revision,
     )
     world.clearance = clearance
     world.tones = tones
-    world.paint = photos.paint
-    world.windows = photos.windows
     world.uses = uses
     world.shops = shops
     world.stories = stories
@@ -1091,7 +1083,6 @@ export class CityWorld {
     net: Network,
     private info: Info,
     relief: Float32Array,
-    public photos: Pack,
     cores: Building[],
     landscapes: Landscapes,
     streetData: StreetData,
@@ -1100,7 +1091,6 @@ export class CityWorld {
     waterfront: WaterfrontData,
     spaces: SpaceData,
     tracks: RailData,
-    private revision?: string,
   ) {
     this.cores = cores
     this.known = new Set(info.tiles)
@@ -1301,6 +1291,7 @@ export class CityWorld {
     const state = await readWallState()
     if (state.revision === this.revision) return false
     const next = await loadWalls(state, true)
+    const initial = this.revision === undefined
     const oldWindows = this.windows
     this.windows = next.windows
     const oldPaint = this.paint
@@ -1312,12 +1303,18 @@ export class CityWorld {
       const samePaint = JSON.stringify(oldPaint[key]) === JSON.stringify(next.paint[key])
       const sameWindows = !entry.near || JSON.stringify(oldWindows[key]) === JSON.stringify(next.windows[key])
       if (samePaint && sameWindows && (!entry.near || JSON.stringify(old[key]) === JSON.stringify(next.catalog[key]))) continue
-      this.remove(key)
-      this.install(key, entry.data, entry.near)
+      // On first delivery, spread the extra work over several frames. Keep
+      // withdrawals synchronous so a rejected wall disappears immediately.
+      if (initial) this.photoUpdates.add(key)
+      else {
+        this.remove(key)
+        this.install(key, entry.data, entry.near)
+      }
     }
     return true
   }
   private remove(key: string) {
+    this.photoUpdates.delete(key)
     const entry = this.loaded.get(key)
     if (!entry) return
     this.scene.remove(entry.root)
@@ -1579,6 +1576,13 @@ export class CityWorld {
     this.overview?.tick(x, z, range)
     if (wide) return
     this.plan(x, z)
+    for (const key of this.photoUpdates) {
+      const entry = this.loaded.get(key)!
+      this.remove(key)
+      this.install(key, entry.data, this.wanted.get(key) ?? entry.near)
+      sun.shadow.needsUpdate = true
+      break
+    }
     if (!this.queue.length || this.pending.size >= 3) return
     const key = this.queue.shift()!
     void this.fetch(key)

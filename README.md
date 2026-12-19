@@ -15,6 +15,8 @@ npm ci
 npm run dev
 ```
 
+To keep a walk running during edits, use `npm run play` in place of `npm run dev`. It serves [City Walk](http://127.0.0.1:5175/) on port 5175. Refresh when you want to load updated models. The photo catalog loads in the background after startup.
+
 Open the local URL printed by Vite. The district, textures, schedules, sky lighting and physics are served locally. The optional live feeds use the local relay. No API keys or Python installation are needed to play. For a static deployment, run `npm run build` and serve `dist/` at the site root over HTTP. Use `npm run preview` for local testing of that build.
 
 | Control | Action |
