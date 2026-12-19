@@ -12,6 +12,7 @@ from geo import geometry, local, utm
 from rasterio.features import rasterize
 from scipy.ndimage import distance_transform_edt, gaussian_filter, map_coordinates
 from sources import CACHE, DEM, download
+from south_edge import extent
 from transit import DATA, LAND, ROADS
 
 OUT = Path("public/world")
@@ -101,7 +102,8 @@ def generate():
         for p in sh.get_parts(sh.union_all([p for _, p in areas]).buffer(3).buffer(-3))
         if p.area > 20000
     ]
-    _grid, mask = terrain(land)
+    southern_edge = extent()
+    _grid, mask = terrain([*land, southern_edge])
     tiles = defaultdict(lambda: {"b": [], "r": [], "t": [], "p": []})
     for i in range(-40, 20):
         for j in range(-17, 39):
@@ -187,6 +189,7 @@ def generate():
             "size": GRID,
             "tiles": sorted(blocks),
             "areas": names,
+            "southEdge": np.rint(southern_edge.exterior.coords).astype(int).tolist(),
             "counts": counts,
         },
     )

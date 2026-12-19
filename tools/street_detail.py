@@ -16,8 +16,9 @@ import parkway as presidio
 import shapely as sh
 from crossings import crossing_trims
 from freeway_routes import OVERPASSES
-from geo import local
+from geo import geometry, local
 from hillside_routes import garden_extent, stair_gardens
+from south_edge import surface_streets
 from street_layers import RightsOfWay, city_layers
 from street_revisions import (
     RECESSES,
@@ -30,6 +31,7 @@ from street_revisions import (
     ground_plans,
 )
 from street_rules import parkway, parkway_surface, replaced
+from transit import DATA
 from west_approach import WAY_IDS, approach
 
 pier_access = None
@@ -41,6 +43,7 @@ retire = RETIRED | rights.blocks.keys()
 walkways = []
 freeway = {}
 surface = []
+southern_ways = []
 banks = defaultdict(lambda: defaultdict(list))
 bridge_names = {}
 bridge_ids = {i for group in OVERPASSES.values() for i in group}
@@ -196,6 +199,10 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
         if t.get("name"):
             banks[t["name"]][p[0]].append(p)
             banks[t["name"]][p[-1]].append(p[::-1])
+        if n.lat < 37.714 and t.get("name") and not t.get("bridge"):
+            lanes = t.get("lanes", "")
+            count = int(lanes) if lanes.isdigit() else (1 if t.get("oneway") == "yes" else 2)
+            southern_ways.append((t["name"], t["highway"], max(1, min(5, count)), surface[-1]))
     cross = t.get("footway") == "crossing"
     lot = (
         t.get("amenity") == "parking"
@@ -340,6 +347,7 @@ asphalt = {}
 portals = set()
 obstacles = []
 garden_walls = []
+southern_walls, southern_roads = [], []
 gardens = garden_extent(walkways)
 sh.prepare(gardens)
 corridor = sh.STRtree([p for p, _, _ in freeway.values()])
@@ -350,6 +358,9 @@ for key in sorted(keys):
             recesses[lot["id"]] = lot["p"]
     i, j = map(int, key.split("_"))
     bounds = sh.box(i * 250, j * 250, i * 250 + 250, j * 250 + 250)
+    if j >= 31:
+        southern_walls.extend(sh.Polygon(lot["p"]) for lot in tile["b"])
+        southern_roads.extend((name, sh.LineString(p)) for name, _, p in tile["r"])
     if sh.dwithin(gardens, bounds, 120):
         garden_walls.extend(lot["p"] for lot in tile["b"])
     if len(
@@ -396,6 +407,11 @@ for code in sorted(retire - inset):
     inset_aliases[key] = ",".join(map(str, code))
 islands = json.loads((world / "islands.json").read_text())
 roads.extend(islands["roads"])
+areas = json.loads((DATA / "neighborhoods.json").read_text())["features"]
+roads.extend(surface_streets(
+    southern_ways, southern_roads, southern_walls,
+    [geometry(f["geometry"]).buffer(0) for f in areas],
+))
 for name, w, p, _ in roads:
     asphalt[tuple(map(tuple, p))] = w
 west, north, nx, nz, res = json.loads((world / "index.json").read_text())["grid"]

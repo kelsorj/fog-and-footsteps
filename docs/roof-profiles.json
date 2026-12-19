@@ -7,14 +7,14 @@
   "validationReturns": 208915,
   "validated": 562,
   "protected": 252,
-  "terrainExcluded": 16,
-  "installed": 294,
+  "terrainExcluded": 7,
+  "installed": 303,
   "shapes": {
-    "gable": 261,
-    "hip": 33
+    "gable": 269,
+    "hip": 34
   },
   "medianClippedErrorMeters": {
     "flat": 0.406,
-    "pitched": 0.136
+    "pitched": 0.135
   }
 }

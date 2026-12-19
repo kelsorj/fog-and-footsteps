@@ -12719,7 +12719,12 @@
       "photo": "307f6cd18c283649a4f34bf7f1721c0f4eb93a2881f71131c42e3c4b33591681",
       "outline": "1acee9f32dac2cdd35905109462a7d530453438bd507b94ffbcff531d7fcd96b",
       "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
-      "note": "Broad white split roof with a long pale ridge. The game comparison shows water across the entire footprint."
+      "note": "Broad white split roof with a long pale ridge. The game comparison shows water across the entire footprint.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "0035b1ee1bdf845a7d487cc5da59d98bdbd8b9aea9bb38ae7deb6d182e712802",
+        "note": "The full oblong roof now stands on dry ground with a ridge parallel to its longer walls. Its material is browner than the light roof in the image."
+      }
     },
     {
       "id": "0155694",
@@ -12817,6 +12822,496 @@
         "revision": "profiles-1",
         "model": "cafb9300749646ddb87fe269ea850b9a75ecabe0cea48bbb0413678e734c7427",
         "note": "The center roof sits below the two surrounding caps and has a narrow line of shade on the right."
+      }
+    },
+    {
+      "id": "0042067",
+      "segment": "2906000",
+      "width": 34,
+      "photo": "b19ea4938bea451025cc76786d8b61e49f12af5a7f081a71a6194991c1d3f20e",
+      "outline": "0142a042307be2c87b5adc46416846436b63183101e408241629237997d4b29d",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "The gray roof sits between two others on a diagonal in the photo. The entire lot shows water in the game.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "d59e9c997028a09275dcae42ee937951deeac6de1753e7dcf3352fab6b828f5d",
+        "note": "The three attached roofs are visible again. The middle roof is darker than its gray reference."
+      }
+    },
+    {
+      "id": "0117982",
+      "segment": "3260099",
+      "width": 33,
+      "photo": "ee9ae82c2161fd193fb981463771f1728c7f55602049e59a429d18ee06f3761f",
+      "outline": "616da7761fd5595674f6d3fa67e2f2400c4846babe3ebbd1b56cd5ee657f93fd",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A dark roof has narrow light sections along its sides. The game shows only water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "19215a83b693b08d75f13e6f4d0a69cc5135503e80097a7c5a77b3c48851bd83",
+        "note": "The darker middle section and the stepped rear corners are back beside the road. The trees at the rear are missing."
+      }
+    },
+    {
+      "id": "0021414",
+      "segment": "19848000",
+      "width": 55,
+      "photo": "fdeb801e83e510e8bb553c66caebc2927d40f60e1202ad3fc30b55b9670b5ce8",
+      "outline": "5174d3e059b6a3e63856f2de628c3c9d87f80aec28a7a683adb2d896ef2ef426",
+      "model": "15ce5cdae3f85e757270aae5765fbe0b5d2eb91496caf966def585e0ff0c2636",
+      "note": "The photo shows a row of long dark roofs below trees. Only a small fragment of the far row rises above the game water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "ff49ef5c8f0b9b761d238161565b0ce12f04425d688e73b9e0420079770bf607",
+        "note": "The row is back with an alley between the ends. The tree canopy above the row is missing."
+      }
+    },
+    {
+      "id": "0023777",
+      "segment": "15093000",
+      "width": 37,
+      "photo": "df0d3e5a583299d964fc54aa09b3e0a990f3422b6faf5fcd5ab9841c940c4849",
+      "outline": "168f4a46a865c9879fd830ed0e668c6d3d46246b3d24d7e4bb9f9c6a54c9dead",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "There is a light square roof beside a gray strip in the photo. Water covers the whole structure in the game.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "68da5cb1b3515fa34adf49a1c51818f3c5f68a37fe73451dee4ea7b9952e20d3",
+        "note": "The isolated square roof now casts a shadow. The pale area next to it and the clutter along the opposite edge are missing."
+      }
+    },
+    {
+      "id": "0063929",
+      "segment": "7801000",
+      "width": 28,
+      "photo": "1eaec0f25fd0836a4f17cf3450e1247b1b3ab90758bb51354b3eb45ecea4f1d4",
+      "outline": "3c605126b43e3ac67887a45c9056835db05f0b835838307cb5d31de473cc218a",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "The image shows a long gray roof between two other structures. The game shows a blank area of water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "9e2358c733ca3303e8526d7e2bb93e97b58c5cbe3b97ad52c1304c82ddb939b5",
+        "note": "A roof with two opposing offsets now stands in the middle of the row. The gray of the neighboring roof is still too brown."
+      }
+    },
+    {
+      "id": "0086747",
+      "segment": "13189000",
+      "width": 30,
+      "photo": "b1087ef52655b97afcaa87b8aa4d2d7742a08dcd59eed19f23b9ecebba0ab56e",
+      "outline": "8d37500f409b135ceadc481ece221962cb5bc45da2d5f1bfd284351dc7a00b6a",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A blue-gray roof has a dark shadow beside the pale roof to the south. No land or roof is visible in the game.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "7e8f83f7c4c6ee66cdf52e04b73d72522f044f06989529c423c9158111981a46",
+        "note": "The shaded building between two roofs has a stepped end at each side. The photo does not resolve all of the smaller projections."
+      }
+    },
+    {
+      "id": "0013319",
+      "segment": "3522000",
+      "width": 37,
+      "photo": "731df49e72a92eb13d9949b6ea80d66e66311bb636a9bd65280a5026f2c27d60",
+      "outline": "843ea5051dddd854748b111034c8934d745459b72ef51a234e81fe2edf5c522f",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A brown rectangle with a lighter lower edge is completely replaced by water in the game.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "e072593f39a3293c6d53d4f6c260ee64d752c4cca4c79136f1c497c6fc9da001",
+        "note": "The rectangle is back along the sidewalk. The narrow gap on the far side is visible."
+      }
+    },
+    {
+      "id": "0137903",
+      "segment": "11035000",
+      "width": 24,
+      "photo": "12fee93ad46477fdfc006578063df797b31e7eda700c893f6ec57a8e30e04b97",
+      "outline": "a8bc74456cda57ed426a35e032e653b7a2af396e0643fee1a6a569942fcdbfba",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "Only the corner of a small roof below a long gray strip is clear in the photo. The game shows nothing but water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "756f5f1631724025cf614836fe1be0a02efedb3b89ba3b9523ef9dd2959c9b02",
+        "note": "A small recessed volume now sits beside the larger roof. Its end treatment remains uncertain."
+      }
+    },
+    {
+      "id": "0021859",
+      "segment": "8054101",
+      "width": 29,
+      "photo": "c6886fe216020f936646b036a4ab124acd50ac101d8c01e1eb157537cd6a1944",
+      "outline": "2ef79bfc566858d235f34c3900a1c447e1c3ccaad92a4fa5c15d77184a19fd15",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A rectangular dark patch below a red roof is visible in the aerial photo. The game shows only water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "2bed29bf60493bb8cd9cd781e5f93923639e75dccf2d84ba65b7798636aab144",
+        "note": "The rectangular roof is back, with a small step in its left edge. The adjoining red roof is still brown."
+      }
+    },
+    {
+      "id": "0079924",
+      "segment": "19853000",
+      "width": 39,
+      "photo": "bef0000d1925298dc02724d0137a02ae8cd57223a49debe614d9b39b68004d89",
+      "outline": "0437e2ff6688d16f035232b81aaea573f3e600bd54c44d953d8643696251b077",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "The narrow central roof has a light section at one end, flanked by darker roofs. The game shows water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "b2766bc573597a627028a886bee900363bdacc66021127ca30673fc8aed016d0",
+        "note": "Offset ends are visible again. The small paved walks and greenery on the lower side are indistinct or absent."
+      }
+    },
+    {
+      "id": "0167043",
+      "segment": "11410000",
+      "width": 24,
+      "photo": "2c919dc499ec8cebe87448b58b3ad1e1f4d6eb96e65261153eca017a6c890dd0",
+      "outline": "8e8e23bfcfea1b68055e7fc7fcfb4d71f4a9acfe586fb2c22e8383bbe8475aff",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A small dark roof beside the straight road is partly lost in vegetation. Water covers the site in the game.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "b8f75da9d6a9e9351c08ed95947e7af3217f1a5d2f304589a28f8111407229d2",
+        "note": "The small outbuilding now sits in the gap behind the larger building. The gap is much more open than in the image."
+      }
+    },
+    {
+      "id": "0043352",
+      "segment": "11573000",
+      "width": 35,
+      "photo": "6000b3adb89d19dacd93d07a6c22e674af83c6fb9814d29e3ffef2205f12bd6c",
+      "outline": "3f6a5c363d1b307b9779ad65117da9802394252e86a20437eb7c9d052cc456b5",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A broad, very pale roof has dark shapes along its rear edge. The game shows water across it.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "885675dbc8bfc623f29d20fc4b318615cd232a7d65cd9011f1916fa7c5edb067",
+        "note": "The center roof has stepped projections at the rear and touches its neighbors. The bright surface is missing."
+      }
+    },
+    {
+      "id": "0102084",
+      "segment": "11791201",
+      "width": 31,
+      "photo": "08df44b3e0cd879a3551f52f7517f315ca7f975928f55ea75d4fa8828db289ca",
+      "outline": "ba8ecad5fc2cccafab36aea0f86fba04a57747caf83e1892b383ab5ac97f08ef",
+      "model": "787169f56a3547b59539d3f9b45d66049d9c57424c458ba8b42d285eb0844310",
+      "note": "The center of the photo is partly blocked by dark vegetation and a reddish strip. A corner of a different roof is all that shows in the game.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "24e710a48e73754fe075681d648b1cca53d058ff31f6f57f45039cb2ebbef340",
+        "note": "The diagonal block is back with a road at the upper right. The red and green yard surfaces are missing."
+      }
+    },
+    {
+      "id": "0030989",
+      "segment": "5634000",
+      "width": 47,
+      "photo": "c656cafd48885744c2b19327760508ec33cb05283427a4da9f295bf39d62481f",
+      "outline": "46af04c5206dab1c11ab3536e26ac63d93abfd4a66d51e723e5c431ea0037a6c",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "The photo has a dark narrow break next to a much lighter long roof. The game shows open water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "f1cc5e65f64138219f3adfee929490bb67afefdc692e3890064b27b6b58fcc66",
+        "note": "Three parallel roofs are visible with a stepped end on the right. The pale roof still appears brown."
+      }
+    },
+    {
+      "id": "0065691",
+      "segment": "6229000",
+      "width": 41,
+      "photo": "265bedba8eb5d6d2337f60a9dfe8b4651082ba24a3670ee41efb4f53d99cce23",
+      "outline": "cd9d7df5eb93310e34880fa2bf556089a5cc55d5a9e01bcd388c42782df634f9",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A line of roofs by the road has a dark end and a narrow pale strip at right. The game is entirely water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "7efe12a14d61915ae85ca382211802e8f369f7cbfc5bf3eb23bad59488d8ded5",
+        "note": "The long central projection and smaller detached square at right are visible. The back yards are bare."
+      }
+    },
+    {
+      "id": "0128918",
+      "segment": "8329000",
+      "width": 37,
+      "photo": "04bdf3feabee814e576ac3e97a2b428d574f21be1745e325bf4c791e3c10530a",
+      "outline": "889ea7fe2076c2511f53d89d84577b07569f89574e42630e01e8d3d96d0ffdf9",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A narrow light roof ends in an irregular shape next to a brown roof. No land is visible in the game.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "50968c347956880ec6cd8a53380f886397550b751c0b995706a08212c244e5ae",
+        "note": "The stepped footprint is visible immediately to the left of a warmer brown roof. The street and rear recesses are clear."
+      }
+    },
+    {
+      "id": "0029595",
+      "segment": "3246000",
+      "width": 36,
+      "photo": "1977272baa454da7fd99fe72999cb69fae6b697ba68b05b392c191a4f00680ae",
+      "outline": "47a875cb025ab5756d10c51d77134bb7c4334acbd504f41b749d3da4ae612565",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A long white roof sits diagonally between a darker strip and trees in the image. The game shows water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "e1afe4642f2b1d6d7e46510af2d2ca44bfa2071694d3bf43093d9091c85ce8a0",
+        "note": "The building now follows the diagonal street to its corner. Both the white surface and the tree cover are missing."
+      }
+    },
+    {
+      "id": "0087870",
+      "segment": "3260099",
+      "width": 49,
+      "photo": "e588b705a4e2e797a1b583a360649b4fa56151602c1d6259d6d194b84ab6701f",
+      "outline": "92293c46afbed7e438022299c287296ada84836e547ad1ef198c422b1a266512",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "The close row of pale roofs has repeated narrow gaps and a tree on the street side. Water fills the game image.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "782059b6b2f1ec8a2b683ecf748f5e4506cded8f9464542b3440ac094ab8a57e",
+        "note": "The staggered line of roofs and the street now show. Roofs are considerably darker and the tree is absent."
+      }
+    },
+    {
+      "id": "0033823",
+      "segment": "13623000",
+      "width": 58,
+      "photo": "90409ee3a62e6905d4c747016e7d1322fce31a5764e9654dcd2bfc34affb79ea",
+      "outline": "b65e5cc4289463045e3ba3937b587c98fb07320028d6de0f899d203e2000cd07",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A light U-shaped roof and a smaller wing are separated by a dark strip. The game shows only water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "e7dcf5beac6dc9d2c52e252fe43f28e2a10c2ef09c9025edf8a699e103fccad9",
+        "note": "A long dark roof, detached smaller mass and wider neighboring structure now show. The narrow inner slot in the pale roof remains unclear."
+      }
+    },
+    {
+      "id": "0142445",
+      "segment": "19961000",
+      "width": 27,
+      "photo": "42139eed392dca37596777deac95b068d37cd3ee8b1c586128be6ecd40b69045",
+      "outline": "f172442dacaeb464649e22b5c7f02b9a157c4c353b166e65c7150514d9ba8eaf",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "The central pale roof is brighter than its left neighbor. The game shows no land.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "2e11dddc3c5be625459b287f4d9d269fb177463e03c7a512eee46bcea0d5f615",
+        "note": "The center roof is visible between the taller edges with a small separate square below it. There is less contrast between the roofs."
+      }
+    },
+    {
+      "id": "0090605",
+      "segment": "10600000",
+      "width": 32,
+      "photo": "d8d861947c54cd469cfbf5e47cebc52198b4b644398452b1cb3d5b3ee6a8ed58",
+      "outline": "5554d0bd59d16fd75b1aec245cb9f5ec6fa4f358d4f509684af27fe503b7863f",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "Three diagonal rectangles fill the photo. The game shows only water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "b9af7f0c5d4a467b8f503930a8a8fcd28ee78b7e2cc7ba2e15d5b3a41c23f91f",
+        "note": "Three offset roofs have paired notches. The center roof still lacks the pale strip near its lower end."
+      }
+    },
+    {
+      "id": "0093504",
+      "segment": "4403000",
+      "width": 32,
+      "photo": "e275831aa96dce43494d8de940943db2c4a0f687d827193dd82eb72b52814718",
+      "outline": "db9d226c6801e1d3bd4fd4f03b01c4cfb8d86b5c4af4f4eeda226a42ab3d2f9e",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "The light narrow roof between the gray and red roofs is blank water in the game.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "b773cecd384858a4fa0fc4d6109d1e6690dcae7dcaf4e27e1cc4ee38d5f4d4d6",
+        "note": "The pale roof is back between a dark and a rust-colored neighbor. The foreground yard is bare."
+      }
+    },
+    {
+      "id": "0174410",
+      "segment": "11099000",
+      "width": 24,
+      "photo": "07190221afae9b81e25be88518348c6bbbb57a7fac89c7e4d292f88ffd8e7310",
+      "outline": "f39d5d8c4b798ab79a2b67717d9e33dbebbbe28465de8465622e2329b79edfb7",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A tiny bright structure is visible through vegetation near the lower edge of the aerial image. The game shows water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "772032ecbbf3a9b27bffcd50e626cc6eed9065accf60288221fa87bae33001fe",
+        "note": "The small square has pale trim and a dark center. Trees and shadows around the square are missing."
+      }
+    },
+    {
+      "id": "0168642",
+      "segment": "11035000",
+      "width": 24,
+      "photo": "0596ed5995dc95fe9c5d790ab40362ab416ec4a235f8ddbb8020c4e8d0d710d9",
+      "outline": "c80cfb7df92b913e6c251175d85c902ee584312d75f8f6e8157ee3050621b27a",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A dark narrow mass is hard to distinguish beneath vegetation beside a white building. Only water is visible in the game.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "bc1e532650afd1adefa93cac0dacbb67dd62d64c61aa72c6ac98493608654906",
+        "note": "A small oblong roof in shadow now shows between the larger buildings. Its exact outline is uncertain beneath the vegetation."
+      }
+    },
+    {
+      "id": "0162328",
+      "segment": "13189000",
+      "width": 24,
+      "photo": "9e2a973e6dbd6e6129a22070a1a250332d6232c6527ddf64d0aa002eba7eecaf",
+      "outline": "80443813c3239743dfd41bc322ae0080aaaee1c6e8c07763710b726616cf2035",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "The photo shows an isolated pale rectangle beside a darker edge. The game shows only water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "a69622ebd9b663f61c3c25df125568ec126c1229d5a0f0e5202ebec15206f025",
+        "note": "The isolated roof and its shadow now occupy the center of the site. The surrounding paving is missing."
+      }
+    },
+    {
+      "id": "0170643",
+      "segment": "2141000",
+      "width": 24,
+      "photo": "daa0e46a40a0e2d9ff960ea9204650db63e3657bb6179074c65d956dcd039cb6",
+      "outline": "4f6d335c43154bc8e91cb3ab52bf7f672fd9af956c1aa64401f90c456136723d",
+      "model": "154bbc22e039278793869117a1441f2f841670d26a5a60f62c126e794d46654c",
+      "note": "A tiny, poorly resolved patch lies between larger structures. The game is open water.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "c4d94f629dc83b73a902a2d80ea1f89a6eccbef6672bb69f05479357e91d82b8",
+        "note": "The small detached structure casts a shadow to the right. Color and edge detail remain unresolved."
+      }
+    },
+    {
+      "id": "0006986",
+      "segment": "8054101",
+      "width": 70,
+      "photo": "99517a12f37eeda2c69c2cb397f3c4c83ca00040f3f66e8ccee413eb10923cb6",
+      "outline": "fba891add02e996321104eaa7d673b657a9ccc3c66aff42e48644f85dbed1431",
+      "model": "b905bc6748065ccbc095d391f8e64d2a490c5ae55ea2335e2c78b27171ded37d",
+      "note": "The game shows the southern wing projecting over water beside a blue court. The image shows dense trees and a red court.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "388c4b8c163494a8c043f3837fc67ebb1fb92f39c2e9d92dfe6374a12bf2a328",
+        "note": "Terrain now runs under the full wing and the adjacent buildings are visible. The court is still blue and the tree cover is missing."
+      }
+    },
+    {
+      "id": "0135438",
+      "segment": "10991000",
+      "width": 27,
+      "photo": "a43553565d7ac64c0abd3dec90c69e5a1c3f2a8cf9bbb1d6965d8def1803e620",
+      "outline": "35025c22f73ba1e8e01e0aa23deb256e00936179e6f4d436847f833a20dcb5b3",
+      "model": "b8381d48313c5a2c5da262913648e77123e7bce9b5565d4d13d83b0741362dfb",
+      "note": "The two diagonal roofs meet water at the lower edge of the game view. The photo shows a pale yard there.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "0d72b44591094a938a0a6bb305b9c95568a0cc733fd8bef243fe42c89b8ecbf9",
+        "note": "The water is gone, the sidewalk continues past the tree and the roofs cast shadows on the ground. Roof colors are still too warm."
+      }
+    },
+    {
+      "id": "0082969",
+      "segment": "11006000",
+      "width": 40,
+      "photo": "ef04b750f68ca13bb9c3fc77acb187f18de1ce37909409181d52b4e859b178a5",
+      "outline": "b94c4ab95856875d8996e14c842d8514a26b414f2a65c2d1b5de01f2a470e393",
+      "model": "cec606192a7fb8eefff554ae8464965fb3316183882b5fb30e29a129260c14fc",
+      "note": "Notched roofs meet an abrupt water edge. The image shows another band of roofs and paving.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "259dc7ac952e3f93b5577957a911428e5b92348e47b46e933ff593376eb8b521",
+        "note": "The adjoining roof and street continue along the lower edge of the image. The blue-gray patch across the middle is missing."
+      }
+    },
+    {
+      "id": "0091108",
+      "segment": "3246000",
+      "width": 41,
+      "photo": "9a8c5619f99fee59f3c51eb0d59a7d4d341a24229262ffa8c12ed8f29731abb1",
+      "outline": "1416455db5a4e3b3b2de813d7858fc4877531e84fef6712e06ed4c029a57d5fa",
+      "model": "759d90bc76d781b368c1d92e02beb3e1dea5a31b4bb8fb6ed65a5d0fac63da43",
+      "note": "The ends of several pale narrow roofs jut out over water in the game. The street is visible above them.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "38ae397bb47739a791150efb8941bb3d3d483dc6f39de978829437b4d81b4d24",
+        "note": "Both sides of the roofs are supported and cast shadows. A more uniform brown surface replaces the bright reference roofs."
+      }
+    },
+    {
+      "id": "0064237",
+      "segment": "6670000",
+      "width": 42,
+      "photo": "76932d7131746210756f7a0c5ebf8034105d962fe7d62028d5ae9fdf095e233c",
+      "outline": "93db2fa7498848352ced826393e54d578a3cc48a067b1f888e577ba611484384",
+      "model": "206797f2c4001d7a93c2ade5261b1d5a6a2f50cec022ca90e6cd3ed1feaff470",
+      "note": "A waterline cuts through the row at the lower right. The image shows a road there.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "9bceb8bded6158ce123957d14fe5734b3394c3c675c9b51bc9d1817ea0d3ed90",
+        "note": "The diagonal sidewalk and road now run the full length of the lower side. The pale center roof is still too dark."
+      }
+    },
+    {
+      "id": "0058368",
+      "segment": "2704000",
+      "width": 42,
+      "photo": "2376998a30b0273ef8abc531f109a9455b3685855088cd87b702f3e9b883db14",
+      "outline": "31732a5321a8d1bd45fa86631b61afaf5db7892628152145176f20c63ca9c75e",
+      "model": "a0420015c64a3da19a457ce699e5fc3c5933d3707895ade4e253183ba88f8cae",
+      "note": "The longer of two gray roofs extends over a sharp water boundary at the back. The game also shows a gap at its right.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "ee025d9a064d3a48d9efd88e58543e1613b82d8252871b6d97864c25649cf222",
+        "note": "There is land behind the roofs now and the shadow falls into that gap. The space between the houses remains very plain."
+      }
+    },
+    {
+      "id": "0109848",
+      "segment": "11099000",
+      "width": 29,
+      "photo": "a7bb49e6014b04b417d38bffd1d19fa238f6ff73aa721971fb31f026caaea617",
+      "outline": "ba6bfabfdb51408a07ed6072e39e011951bf66455c87bbed87da60864e168fb8",
+      "model": "a153db28bade8c01e3b8e7cce7f97a06f88736ae036d0864f03802ffbae50cc6",
+      "note": "A pale detached roof with a dark band behind it is half surrounded by water in the model.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "2b2072b02217423ae69192702531439ee30b620ba0123f63c93990dbdd389a5e",
+        "note": "A sidewalk and two adjoining roofs are visible beside the stepped roof. The small projection is still difficult to compare."
+      }
+    },
+    {
+      "id": "0128636",
+      "segment": "3522000",
+      "width": 24,
+      "photo": "879b4d7482dd57ffd72e458b7083815a66baa7ea9dafcb780f75fd47e933b7dc",
+      "outline": "20bfdc4f676c52a734899ecdb22281160710d9a2e59b2eac1d94e2ecf5f6c661",
+      "model": "54e7d0c3a356de7b831755e12d9791f29b2fb78a99f1713340c0070955f46522",
+      "note": "Water meets the lower right corner of the central rectangle, where the image shows paving.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "88100db25504ff35740fbe711cab05efd307069a8626380e1364c9d46ae565b0",
+        "note": "The right-hand sidewalk now runs continuously past the central roof. The reference roof is much lighter."
+      }
+    },
+    {
+      "id": "0000069",
+      "segment": "2141000",
+      "width": 276,
+      "photo": "2f14b025349b970c7d201c21f04dbb6ab24791a418aeb5ce11a3f37779e79bf9",
+      "outline": "f1f3c45639ad03dddc98ecf725399f3d07dcdb7fda689251f9dde36e789941b4",
+      "model": "f84f2529c2327af53586639fbfa3d7d5cfda32dc43af4accfb1fb4fa4542bc33",
+      "note": "A large industrial footprint has a long wing projecting over water. The aerial image shows a yard and several rows of dark panels.",
+      "recheck": {
+        "revision": "south-edge-1",
+        "model": "046ef2e649be7bcc91e650943ab29966ac792a5adfbcb348e892e3c1bd490dae",
+        "note": "Land and a curving roadway now continue around the full wing. The roof remains a single plain surface without the dark panels."
       }
     }
   ]

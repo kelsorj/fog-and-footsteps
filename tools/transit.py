@@ -18,6 +18,7 @@ from geo import geometry, local
 from shapely.geometry import LineString, Point
 from shapely.ops import unary_union
 from sources import CACHE, download
+from south_edge import extent
 
 DATA = CACHE / "mobility"
 OUT = Path("public/transit")
@@ -45,6 +46,7 @@ def base_map():
     polygons = [geometry(f["geometry"]) for f in features]
     land = unary_union(polygons).buffer(3).buffer(-3).simplify(12)
     rings = [np.rint(p.exterior.coords).astype(int).tolist() for p in land.geoms if p.area > 20000]
+    rings.append(np.rint(extent().exterior.coords).astype(int).tolist())
     download(DATA / "names.json", ROADS.replace("cnn,street,line,classcode", "cnn,streetname,st_type"))
     names = {
         r["cnn"]: r["streetname"]

@@ -132,7 +132,13 @@ import { railHeight } from './railMesh'
 import { profiles, RailNetwork, type RailData } from './railNetwork'
 import { RailSurface, railDetails, railShelter } from './railSurface'
 
-type Info = { grid: number[]; size: number; tiles: string[]; areas: [string, Point[]][] }
+type Info = {
+  grid: number[]
+  size: number
+  tiles: string[]
+  areas: [string, Point[]][]
+  southEdge?: Point[]
+}
 type Block = {
   details?: ReturnType<StreetDetail['tile']>['details']
   b: Building[]
@@ -969,9 +975,10 @@ export class CityWorld {
     this.railways = new RailNetwork(tracks)
   }
   districtName(x: number, z: number) {
-    return this.terrain.district(x, z)
-      ? 'Nob Hill'
-      : (this.info.areas.find(([, ring]) => contains(ring, x, z))?.[0] ?? 'San Francisco')
+    if (this.terrain.district(x, z)) return 'Nob Hill'
+    const area = this.info.areas.find(([, ring]) => contains(ring, x, z))
+    if (area) return area[0]
+    return this.info.southEdge && contains(this.info.southEdge, x, z) ? 'South of San Francisco' : 'San Francisco'
   }
   name(x: number, z: number) {
     const t = this.loaded.get(keyAt(x, z))
