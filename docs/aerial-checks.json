@@ -8354,7 +8354,12 @@
       "photo": "6319d3c12d6cbec361d8abae50c3e0697536efba6518750c4c298f3c879e3111",
       "outline": "621bdad54f97d2f7ffba75a0baddabf0b546cbaa0f74402f665d94a2bd18f3c8",
       "model": "972d8afddf17a01a7df5d74778a346a05cd6afbb8c58b8e881c618cb768ee6ae",
-      "note": "Long narrow pale strip beside the track, broken by a dark band halfway down. Game makes one tall brown bar. Check whether this is a stand."
+      "note": "Long narrow pale strip beside the track, broken by a dark band halfway down. Game makes one tall brown bar. Check whether this is a stand.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "89b7b9a4000a6ba3aa437e34e54412afdccb158f724c7ae35788d46569aff355",
+        "note": "Stepped east seating and a small dark booth now line up with the pale strip and its central break. The large school buildings behind them are still generic."
+      }
     },
     {
       "id": "0169630",
@@ -8363,7 +8368,12 @@
       "photo": "3cc3cdd423caf2fdc730db8cb40acb6e97194b54c1b0925c73b92dd94c8834a6",
       "outline": "69365c5c8e509713352b09ad6bfc6cd8ac40b66ceb09ec275969387d28201439",
       "model": "c3e039673d8944a4435c7635350f6b4a83d492d0ad3194e5054d24c31ee7c73b",
-      "note": "Small bright horizontal patch on the field boundary broadly agrees with a low isolated rectangle."
+      "note": "Small bright horizontal patch on the field boundary broadly agrees with a low isolated rectangle.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "c8357398226b337d70160264c704ee5d1d787bdd9db888f7e1edd21bd452aa97",
+        "note": "The roof lines up with the pale strip behind the screen. Open sides are a guess, as the photo does not resolve the supports."
+      }
     },
     {
       "id": "0163747",
@@ -8372,7 +8382,12 @@
       "photo": "751e4a399e31b3a40940396af229afc50030820141f58dec6add30fc2d3dae27",
       "outline": "40162ac772aa3608e29ae847dc3529ad671ce0d1bff3858239e329ee132bba12",
       "model": "9f2b38163d7e6dee6616d12370587fec3c06781db14daa501eb5af670c5430b6",
-      "note": "Dense color change at edge of field with no clear long return corresponding to the dark modeled L."
+      "note": "Dense color change at edge of field with no clear long return corresponding to the dark modeled L.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "b688d7d57cc0cf841796e3184b7106fdb8f2699c7326df671a07a408fd11226f",
+        "note": "The tall L has gone. Only the low retaining edge shows. The surface and vegetation still differ and the use is uncertain."
+      }
     },
     {
       "id": "0173995",
@@ -8615,7 +8630,12 @@
       "photo": "4a1e7c4208fa36c49f1afbd2b3fa56337b69694e554953eb4f1232faf25258d6",
       "outline": "525a367ca2c1bc7c09ae7f81b0d1cf83c032bbce1a48048ac7559aa3a7cd1fd3",
       "model": "89073c4169dcac25dccd76a958698f35a64ff15e67e4028734c8b2827b1624c5",
-      "note": "Mottled pale rectangle with dark band at its eastern edge. The unusually tall isolated mass in game needs a height check."
+      "note": "Mottled pale rectangle with dark band at its eastern edge. The unusually tall isolated mass in game needs a height check.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "f1c2b4ed010e22d59bf88a260479f8f32c58233c9f58022e2cd68f91c25c4855",
+        "note": "The small roof now occupies the western portion of the former block. The image is too soft to confirm its use or the fence line."
+      }
     },
     {
       "id": "0109513",
@@ -8715,6 +8735,20 @@
       "outline": "9f096e514997a0235ef755fce2048f895cd7889f8baceb081dc5d6b346dda855",
       "model": "42c0c93195d666d3ec5476f5eb289a5c0965b5b9654a170d356a1b185e2cc242",
       "note": "Light strip between dark western and equally bright eastern neighbors. Model separates both and steps slightly at rear."
+    },
+    {
+      "id": "0011788",
+      "segment": "1876000",
+      "width": 147,
+      "photo": "d5fe8ca9ff9acb44b3797fc4985211e8a6214e580451004a0bdf022a94b4c7e1",
+      "outline": "11669a2132df20f706af9f55042c2c991570bd2f753995b2b9231f0c06e1aa61",
+      "model": "4e43836b5cf1ada5fc95f9262e16cac0612014524682643ee9a33715b3944752",
+      "note": "Long pale strip just west of the running track. The modeled brown block casts a much deeper shadow and the track is missing.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "82bfb5e3933115c9283f44fd67aff1c60a9d9fb6dfc30dd75174c3844bef6bdc",
+        "note": "Four pale rows lie between 39th and the new track. Ends and width are approximate. Cars and the fence hide the seats from the street."
+      }
     }
   ]
 }

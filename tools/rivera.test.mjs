@@ -153,3 +153,89 @@ test('The six houses at 27th and 31st have a follow-up render for each original 
     assert.ok(views.every((e) => e.recheck.note.trim() && e.recheck.model !== e.model))
   }
 })
+
+test('Rivera track, low structures and four neighboring fronts retain their measured profiles', async () => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  try {
+    const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
+    const { riveraField, riveraHeight, riveraRoof } = await server.ssrLoadModule('/src/riveraField.ts')
+    const { riveraRow } = await server.ssrLoadModule('/src/riveraWest.ts')
+    const { grid, tiles } = JSON.parse(readFileSync('public/world/index.json'))
+    const data = new Uint8Array(readFileSync('public/world/relief.bin'))
+    const b = new Batch(new Elevation(grid, Float32Array.from(new Int16Array(data.buffer), (x) => x / 100)), {})
+    const skyline = new Uint16Array(new Uint8Array(readFileSync('public/world/skyline.bin')).buffer)
+    const elevation = JSON.parse(gunzipSync(readFileSync('public/audit/lidar.json.gz')))
+    const { entries: aerial } = JSON.parse(readFileSync('docs/aerial-checks.json'))
+    const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+    const lots = (tile) => JSON.parse(readFileSync('public/world/' + tile + '.json')).b
+    for (const [tile, id, height] of [
+      ['-34_14', '0004970', 9.16],
+      ['-34_14', '0011788', 2.06],
+      ['-34_15', '0163747', 2.3],
+      ['-34_15', '0169630', 2.46],
+      ['-36_15', '0162489', 1.98],
+    ]) {
+      const block = lots(tile)
+      const lot = block.find((l) => l.id === id)
+      const before = structuredClone(lot)
+      const parts = riveraField(b, lot, true)
+      assert.deepEqual(parts, riveraField(b, lot, false))
+      assert.deepEqual(lot, before)
+      assert.equal(riveraField(b, { ...lot, p: lot.p.slice(1) }, true), undefined)
+      assert.equal(riveraHeight(lot), height)
+      assert.ok(parts.every((v) => v.top > v.base && v.p.flat().every(Number.isFinite)))
+      const offset = skyline.slice(2, tiles.indexOf(tile) + 2).reduce((a, c) => a + c, 0)
+      const start = 2 + skyline[1] + 7 * (block.indexOf(lot) + offset)
+      const roof = skyline[start + 2] / 10 - 10 + skyline[start + 4] / 20
+      assert.ok(Math.abs(roof - lot.base - (id === '0004970' ? 3.83 : height)) < 0.08, id)
+      const [, median, , delta] = elevation[id]
+      assert.ok(Math.abs(delta - (lot.base + height - median)) < 0.011, id)
+      const check = aerial.find((e) => e.id === id)
+      assert.equal(check.recheck.revision, 'rivera-3')
+      assert.notEqual(check.recheck.model, check.model)
+      if (id === '0004970') {
+        const w = new Wall(b, ...lot.p[1], ...lot.p[2])
+        const level = (u, d) => {
+          const [x, , z] = w.pt(u, 0, -d)
+          return +(riveraRoof(lot, x, z) - lot.base).toFixed(2)
+        }
+        assert.equal(level(8, 0.4), 0.53)
+        for (let i = 0; i < 10; i++) assert.equal(level(8, 1.8 + i * 0.665), +(0.86 + i * 0.33).toFixed(2))
+        assert.equal(level(33, 8), 9.16)
+        assert.equal(level(46, 8), 3.83)
+      }
+      if (id === '0169630') {
+        const [x, , z] = new Wall(b, ...lot.p[0], ...lot.p[1]).pt(1.3, 0, -2.55)
+        assert.ok(!parts.some((v) => contains(v.p, x, z) && v.base < lot.base + 1.6))
+      }
+    }
+    for (const [id, edge, drive, views] of [
+      ['0161000', 2, 2.4, 2], ['0131876', 2, 1.94, 3],
+      ['0073698', 8, 2.03, 2], ['0142369', 3, 5.42, 3],
+    ]) {
+      const lot = lots('-35_15').find((l) => l.id === id)
+      const before = structuredClone(lot)
+      const parts = riveraRow(b, lot, true)
+      assert.deepEqual(parts, riveraRow(b, lot, false))
+      assert.deepEqual(lot, before)
+      assert.equal(riveraRow(b, { ...lot, p: lot.p.slice(1) }, true), undefined)
+      const w = new Wall(b, ...lot.p[edge], ...lot.p[(edge + 1) % lot.p.length])
+      for (const d of [-0.1, 1, 2, 3.32, 4]) {
+        const [x, , z] = w.pt(drive, 0, d)
+        const solid = parts.some((v) => contains(v.p, x, z) && v.base < lot.base + 1)
+        assert.equal(solid, d < 0 || (id === '0131876' && d === 3.32), id)
+      }
+      const seen = entries.filter((e) => e.id === id && e.recheck?.revision === 'rivera-3')
+      assert.equal(seen.length, views)
+      assert.ok(seen.every((e) => e.recheck.note.trim() && e.recheck.model !== e.model))
+    }
+    for (const { xyz } of b.surfaces.values()) assert.ok(xyz.every(Number.isFinite))
+    for (const { matrices } of b.instances.values()) assert.ok(matrices.every(Number.isFinite))
+  } finally {
+    await server.close()
+  }
+})

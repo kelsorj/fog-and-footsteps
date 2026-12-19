@@ -72,13 +72,23 @@ const riveraWestViews = new Map<string, View>([
   ['0100596', ['31st Avenue · white siding and brown garage', -7729, 3931]],
   ['0099364', ['31st Avenue · blue bow window', -7730, 3939]],
 ])
+const riveraFieldViews = new Map<string, View>([
+  ['0004970', ['East stand · booth above the seats', -8414, 3738]],
+  ['0011788', ['West stand · four low tiers', -8411, 3749]],
+  ['0163747', ['Rivera fence · field edge behind screen', -8390, 3848]],
+  ['0142369', ['White siding and inset door', -8525, 3834]],
+  ['0073698', ['Red garage panels and shutters', -8532, 3833]],
+  ['0131876', ['White gable and orange garage', -8540, 3832]],
+  ['0161000', ['Low garage and sloping roof', -8547, 3831]],
+])
 const tours = new Map([
+  ['rivera-field', riveraFieldViews],
   ['rivera-west', riveraWestViews],
   ['rivera', riveraViews],
   ['ulloa', ulloaViews], ['taraval', taravalViews],
   ['santiago', santiagoViews], ['santiago-west', sunsetViews],
 ])
-const walkViews = new Map([...ulloaViews, ...taravalViews, ...santiagoViews, ...sunsetViews, ...riveraViews, ...riveraWestViews])
+const walkViews = new Map([...tours.values()].flatMap((group) => [...group]))
 const isTour = (key: string) => tours.has(key) || key === 'revisited'
 
 // An overhead comparison can help where the street view is blocked. It

@@ -149,6 +149,7 @@ def bake_buildings(buildings, counts, district, grid, info):
     omit.update(spaces["omit"])
     yard_roofs = spaces.get("yardRoofs", {})
     omit.add("0015294")  # overlapping 5th St ramp footprint, also omitted in world.ts
+    rivera = json.loads(Path("src/riveraLevels.json").read_bytes())
     blocks = []
     core = [
         b
@@ -203,7 +204,12 @@ def bake_buildings(buildings, counts, district, grid, info):
             high + 2, levels + np.asarray([b["top"] - b["base"] for b in batch])
         )
         for i, lot in enumerate(batch):
-            if lot["id"] in yard_roofs:
+            site = rivera.get(lot["id"])
+            if site and lot["p"][0][0] == site["x"] and len(lot["p"]) == site["vertices"]:
+                # One skyline box per lot. The booth sits above the east
+                # stand and would exaggerate the height of all ten rows.
+                top[i] = lot["base"] + site.get("overview", site["height"])
+            elif lot["id"] in yard_roofs:
                 top[i] = high[i] + yard_roofs[lot["id"]]["height"]
             elif lot["id"] in spaces["low"]:
                 top[i] = high[i] + spaces["low"][lot["id"]]

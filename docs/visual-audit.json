@@ -107528,7 +107528,12 @@
       "photo": "09b367095d9ae3022c229db73871ba30d04643585f0986c69ca724106c359188",
       "model": "e1f32ec8cda866884137417f8222033111971b68b2c366a75220423a27fa104f",
       "finding": "mismatch",
-      "note": "Cream and red trim meets a white textured front over a white garage. The join is lost on the plain modeled row."
+      "note": "Cream and red trim meets a white textured front over a white garage. The join is lost on the plain modeled row.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "4364125e4569b77cc4b098bd2a880de80eff3f0ff4676250fecbe404b531f260",
+        "note": "Stepped siding now frames a small pair of panes and a wider bank over the garage. A vehicle cuts across the lower right in the reference."
+      }
     },
     {
       "id": "0073698",
@@ -107542,7 +107547,12 @@
       "photo": "c7e631858340e245e8a128c82db08a9962ff8d742648ef8b9cdc7fb657f50f38",
       "model": "d549b48449cfc002a21e817b30ae342e04a4ad562991ba0384437d853283ad50",
       "finding": "mismatch",
-      "note": "A red paneled garage below a barred window beside an orange door and white gable. Neither garage nor tile roof appears in the model."
+      "note": "A red paneled garage below a barred window beside an orange door and white gable. Neither garage nor tile roof appears in the model.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "eec93e5ff230c9abba31664ef751174a948a819f91076376afd44802fb4c2379",
+        "note": "The red grid garage and barred upper window now sit next to the white gable. The shrub beside the door looks smaller than in the photo."
+      }
     },
     {
       "id": "0131876",
@@ -107556,7 +107566,12 @@
       "photo": "84d70bfe83cb6d20e53b64685c3b9119ac7e23e8526170687ead2b5c9df17c24",
       "model": "1bcfbc70447f49d0b35654011d60311385d0affbd77923d96284c8e36a076bec",
       "finding": "mismatch",
-      "note": "White end has orange door and a dark fence beside a low garage. The game has ordinary windows over a flat tan frontage."
+      "note": "White end has orange door and a dark fence beside a low garage. The game has ordinary windows over a flat tan frontage.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "3d077a8262969eb4c5e656947d63514afeb9075db551851a59ed2dd52f565e89",
+        "note": "Orange door, pickets and a projecting gable now stand beside the low garage. The modeled panes look much darker and the chimney is simpler."
+      }
     },
     {
       "id": "0161000",
@@ -107570,7 +107585,12 @@
       "photo": "a6cd428752e28cd73379d7ae3f519e77c0a0a17fd754e06ec9f65337d2b4fce2",
       "model": "7678800451087cb3f17ef12eb408b3745bb053ddc66bf98bc0d129110a865cd9",
       "finding": "mismatch",
-      "note": "Low structure has a wide cream garage behind a paved apron. Model gives it a front door and large dark window."
+      "note": "Low structure has a wide cream garage behind a paved apron. Model gives it a front door and large dark window.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "d2fdde099720569b26cc874083cf389a74730123cbe37687a51559e80382615d",
+        "note": "The wide pale door and sloping roof fit between the two higher houses. The game lacks the tall evergreens at left and the bins on the apron."
+      }
     },
     {
       "id": "0089125",
@@ -108662,7 +108682,12 @@
       "photo": "ea1c064a57c24f03ccd1602ecba9be155acee51c38653c75b9debd5f84a03465",
       "model": "7396ec38c88bffbb6df638f490623382bed027b2fa01b47f632a370fb5438434",
       "finding": "partial",
-      "note": "White horizontal texture beside cream house with red trim is clearer upstairs. Dark van still screens the lot line below."
+      "note": "White horizontal texture beside cream house with red trim is clearer upstairs. Dark van still screens the lot line below.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "54d468df32377c24e120f3622fe9abcbee2aa05095a513095a33c0b45984a949",
+        "note": "Siding and the left bay step above the red shutters next door. A van blocks most of the garage and entry in the reference."
+      }
     },
     {
       "id": "0073698",
@@ -108676,7 +108701,12 @@
       "photo": "a01266a60ac7fb57b7f7d3bb150372e5968a71101cc86100ce710ed346388516",
       "model": "2caf81fa00ad23a3a96036cfd5df3e9542a43a3151e921921817c6f910d801f2",
       "finding": "mismatch",
-      "note": "White gable and red garage are distinct next to each other. Neither pitched roof nor garage appears in the model row."
+      "note": "White gable and red garage are distinct next to each other. Neither pitched roof nor garage appears in the model row.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "36d83e940c33823f391e228337013742eb176fd5b04273224c9aae5595a714ec",
+        "note": "The grille, red garage and lawn are distinct from the white gable next door. Roof texture, sill height and chimney proportions remain approximate."
+      }
     },
     {
       "id": "0131876",
@@ -108690,7 +108720,12 @@
       "photo": "5084a225b9d0822f7a62d5cc42433723ff22e2d5f528c9e43890f13c3e38abd9",
       "model": "6fed7d8087706d3ee3ff5b2849793162aa13a775f82621feba817186ec992b17",
       "finding": "mismatch",
-      "note": "End shows orange garage behind pickets and dark upper grille absent from the tan box. Roof peak partly cropped."
+      "note": "End shows orange garage behind pickets and dark upper grille absent from the tan box. Roof peak partly cropped.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "a66d767b85a425b276267e27c45422ec1a9e0847aa8b61a51373c03fc1c83369",
+        "note": "The orange door, tall grille and picket return are visible. The angle cuts off the far side of the gable. The entrance should look deeper."
+      }
     },
     {
       "id": "0161000",
@@ -108704,7 +108739,12 @@
       "photo": "daa6cacc6212a16cbe553d098b61bd861ee2d112d0e2cf0418c52a34ead2553e",
       "model": "6246046b1b6cf566578d42adc2e432e83d38f144bbb231ff1e5a978dfa0d86ef",
       "finding": "mismatch",
-      "note": "Unobstructed cream garage in the gap where the low ocher model still shows a conventional door beside glass."
+      "note": "Unobstructed cream garage in the gap where the low ocher model still shows a conventional door beside glass.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "b82582012af4cbd4f4c50df74dfd5ac5c5deaffdc98efa07918004fb48b65df3",
+        "note": "The low garage has the light roll-up door and reddish base with a shrub on the right. Wall joints and edge planting are simplified."
+      }
     },
     {
       "id": "0125058",
@@ -109040,7 +109080,12 @@
       "photo": "620117449749611e224541978b7dddaeb4cff1c19ca061565be4410c57ba1364",
       "model": "8851dac077a3b2f3aca76c0c8c6e138394cb0636580ce117ef7d693b85a96972",
       "finding": "obscured",
-      "note": "Alignment warning. White and red garage row across stop marking with no reliable individual match."
+      "note": "Alignment warning. White and red garage row across stop marking with no reliable individual match.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "67e7531f3d4891d432cf8c86282a75b48113f9ca23405fb3afb40bfabb9932bf",
+        "note": "Alignment warning. The oblique street view barely catches the row beyond the white gable. The garage cannot be compared."
+      }
     },
     {
       "id": "0131876",
@@ -109054,7 +109099,12 @@
       "photo": "3c1e772271fcdc1caf8941b2b18ea9ce3956980f216395509603bb1182463a7e",
       "model": "1c5b20a398483c987461a1d91b24a74f4179153cc8cc8bc85e98582783862549",
       "finding": "mismatch",
-      "note": "White house at the edge next to the low garage has a bright orange door, pickets and chimney. Model shows dark lower windows instead."
+      "note": "White house at the edge next to the low garage has a bright orange door, pickets and chimney. Model shows dark lower windows instead.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "063a057505f70fb30b50f2914dd77a1a1b8c93e5c3abd3c4f237eb000fe35c50",
+        "note": "The orange garage end and grille can be seen past the low outbuilding. No good view of the shuttered window from this end."
+      }
     },
     {
       "id": "0081506",
@@ -109629,6 +109679,25 @@
       "model": "9be199216101bbca409f080eed200c494d63abd6c34a4ea4f97bf23babe9593c",
       "finding": "partial",
       "note": "Cream side beyond the shelter has few openings and a canopy turning the corner. Right edge cuts the next gable."
+    },
+    {
+      "id": "0011788",
+      "segment": "1876000",
+      "baseline": "481f79d6ae9e13c08891ac3808b1f3b3565b22de",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-05-28",
+      "source": "0f31387e002c42a1a8a0e62cee13266d045afefa33f23e0443b04bdf30c29465",
+      "yaw": -0.7942239,
+      "photo": "0f27dbba988aa1e1ca5c7c3dfdfbfe8b95e56ef1c4868bcbae3c5b8a3c051214",
+      "model": "26f42c30033ac6725ab3b0e293075da9e1816108dd0aaf3e6ab9d407f4c78c89",
+      "finding": "mismatch",
+      "note": "Cars screen the lower fence on 39th, but the photo has sky over it. A long three-story building fills that space in the game.",
+      "recheck": {
+        "revision": "rivera-3",
+        "model": "78acdd7e3e57e14fb896c70396caf125b7cd5fa631f83c3f8784cb6720d40429",
+        "note": "The three-story mass is gone along 39th. Fence and hedge now frame the field. Parked cars hide the lower edge and the hedge is thinner in the game."
+      }
     }
   ]
 }

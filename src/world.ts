@@ -101,6 +101,8 @@ import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { ulloaBuilding } from './ulloa'
 import { taravalBuilding } from './taraval'
+import { riveraRow, riveraRowPaving } from './riveraWest'
+import { riveraField, riveraHeight, riveraRoof, riveraTrack } from './riveraField'
 import { riveraCrossPaving, riveraCrossStreet, riveraTree } from './riveraCrossings'
 import { riveraBuilding, riveraPaving } from './rivera'
 import { santiagoPaving, santiagoTree } from './santiagoHouses'
@@ -232,6 +234,8 @@ function groundTexture(
   palaceGround(g, x, z)
   if (z === 4750 && (x === -9500 || x === -9250)) zooGround(g)
   if (x === -9250 && z === 4750) motorCourt(g)
+  if (x === -8750 && z === 3750) riveraRowPaving(g, block.b)
+  if (x === -8500 && (z === 3500 || z === 3750)) riveraTrack(g)
   if (z === 3750 && (x === -7500 || x === -7750 || x === -8000)) riveraCrossPaving(g)
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
@@ -435,6 +439,8 @@ function architecture(
         santiagoBuilding(batch, item, near) ??
         riveraBuilding(batch, item, near) ??
         riveraCrossStreet(batch, item, near) ??
+        riveraField(batch, item, near) ??
+        riveraRow(batch, item, near) ??
         ulloaBuilding(batch, item, near) ??
         vicenteHouse(batch, item, near) ??
         wawonaCottage(batch, item, near) ??
@@ -924,7 +930,7 @@ export class CityWorld {
               if (retailLots.has(lot.id)) lot.top = lotRoof(lot.id)
               const yardRoof = this.land.spaces.data.yardRoofs?.[lot.id]
               if (yardRoof) lot.p = yardRoof.p
-              const low = yardRoof?.height ?? this.land.spaces.data.low[lot.id]
+              const low = riveraHeight(lot) ?? yardRoof?.height ?? this.land.spaces.data.low[lot.id]
               if (low !== undefined) lot.top = lot.base + low
               const ground = this.railways.data.clearance[lot.id] ?? this.streets.groundPlans[lot.id]
               if (ground) return ground.map((p) => ({ ...lot, p }))
@@ -1202,7 +1208,7 @@ export class CityWorld {
     if (Math.hypot(x - sutroX, z - sutroZ) < 24) top = 552.1
     if (Math.hypot(x - cx, z - cz) < 27) top = palaceFloor + 49.38
     const check = (buildings: Building[]) => {
-      for (const b of buildings) if (b.top > top && contains(b.p, x, z)) top = b.top
+      for (const b of buildings) if (b.top > top && contains(b.p, x, z)) top = Math.max(top, riveraRoof(b, x, z))
     }
     if (x > -50 && x < 1850 && z > -1150 && z < 1350) {
       for (const lot of this.skyline.lots.values()) {
@@ -1296,6 +1302,8 @@ export class CityWorld {
       !walls.some((w) => contains(w.p, a, b))
     if (
       !exact &&
+      // Preserve field-side review positions. Snapping to 39th hides both stands.
+      facing !== '0004970' && facing !== '0011788' &&
       !atKezar(x, z) &&
       promenade(x, z) === undefined &&
       this.land.bridgeHeight(x, z) === undefined &&
