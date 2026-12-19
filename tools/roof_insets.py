@@ -44,10 +44,14 @@ def estimate(rgb, inset):
     return "additional tint", (r << 16) | (g << 8) | b
 
 
-def sample(shape, cache):
+def sample(shape, cache, nested=()):
     west, north, east, south = (round(v) for v in shape.bounds)
     x, z = np.meshgrid(np.arange(west, east) + 0.5, np.arange(north, south) + 0.5)
     inside = sh.contains_xy(shape.buffer(-0.5, quad_segs=1), x, z)
+    # A separate roof inside the ring has its own survey ID and tint.
+    # Mask its pixels without shrinking the surrounding eave a second time.
+    for inner in nested:
+        inside &= ~sh.intersects_xy(inner, x, z)
     x, z = x[inside], z[inside]
     if len(x) < 12:
         return "small interior", 0
@@ -69,7 +73,8 @@ def main():
     results = Counter()
     extra = {}
     cache = OrderedDict()
-    for key, shape, height in zip(ids, rings, heights, strict=True):
+    index = sh.STRtree(rings)
+    for i, (key, shape, height) in enumerate(zip(ids, rings, heights, strict=True)):
         if rows[key][2] not in {"mixed surface", "small sample"}:
             continue
         if not key.isdigit() or key in omit or int(key) in original:
@@ -78,7 +83,8 @@ def main():
         if height < 2.2 or height > 20 or shape.area < 23:
             results["size or height"] += 1
             continue
-        reason, tint = sample(shape, cache)
+        nested = (rings[j] for j in index.query(shape, predicate="contains") if i != j)
+        reason, tint = sample(shape, cache, nested)
         results[reason] += 1
         if tint:
             extra[int(key)] = tint
@@ -88,7 +94,7 @@ def main():
     report = {
         "source": URL,
         "credit": "USDA NAIP 2022 via California Department of Fish and Wildlife",
-        "method": "1 m samples inside offsets of 0.5 m and 1.2 m. One estimated RGB per roof.",
+        "method": "1 m samples inside offsets of 0.5 m and 1.2 m. Excludes nested footprints. One estimated RGB per roof.",
         "original": len(original),
         "screened": sum(results.values()),
         "results": dict(sorted(results.items())),

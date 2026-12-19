@@ -46507,6 +46507,4011 @@
       "outline": "ac1bbabdea9b911e3f1ea19fba00b8279a9c36b052749eda4f33332b2de0d4de",
       "model": "6b81ea998a7ac7f4d90bf6ffe8e799671f694a25ad1f74643ddb45a6aa209a8a",
       "note": "White rectangle next to dark east edge. Small V notch on west side in game is indistinct in aerial."
+    },
+    {
+      "id": "0172188",
+      "segment": "1928000",
+      "width": 12,
+      "photo": "90e85574ff0c659ea422d4475aa7d277f1ec27500642653ee8822d5a15bc8db2",
+      "outline": "24d5f818fee5bccc793dcff67896c653c9147e8503775912f97a103d8e7f742b",
+      "model": "b9dfde611809043769dd7e72394a8848ba205a1deee843a7a9303b428f1d4fb9",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169479",
+      "segment": "1928000",
+      "width": 12,
+      "photo": "9a75e19a799a7e343ef4dc36077e4dadedb21e83182c21a035ce8d3781eee244",
+      "outline": "0dd09acfe7cde055425b77757c544e0a867c9d50834a598c3cff9e42dbb87ee1",
+      "model": "3b82ea1f4217f647a9543c5c38f07fd6670e8e91592bb6545e2b1f58fe602f66",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0173211",
+      "segment": "1928000",
+      "width": 12,
+      "photo": "bbb7ba0c0b4e93d59e7aab81e527613884bda95b4e80ac8e7d22bb279912b6f5",
+      "outline": "207904db550b4f82d13e28e4e5266ddaed1e358f88cc5e606d30cffd99c18e6a",
+      "model": "231494d78439d4aa61e814ebfb97c4934391861e7b9e91fffdad1e1334373250",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0174908",
+      "segment": "1905000",
+      "width": 12,
+      "photo": "6b164a0589387602acd957c98205f4dde84d8e377d8b04af87fddd225de27650",
+      "outline": "0517a6d238a894be25d8d44c67308f5aab1ce1250e17698679f8600e7ac55c6e",
+      "model": "1e2cb0d1978f34f8cc7239bfb3d85baeaba855d69bc53191b1812975dba595ec",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0171394",
+      "segment": "12894000",
+      "width": 12,
+      "photo": "40c402d5aa534b91a98702b29a645141dc9a3d44d8b1e0442b726bef1441468a",
+      "outline": "47668b4c4088b2d47e7dcafe6b713b198a4971f9a729a6b423316337abbcd6e1",
+      "model": "0ef13d070fe5ec1bd0fb6f315a61b41089010e4b37991cebc4ee159125d8f9dd",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0149424",
+      "segment": "1680000",
+      "width": 17,
+      "photo": "0b3c5db0f23b52bce0bb752dff527ded9b8a8b74b360a94ccacce4b7faa6ee12",
+      "outline": "26a421e7a24113b9585568feb16b3be60da064443d79fca4dc2932c24f859585",
+      "model": "a79cc7878080244633a7b57249fd03bd7e5454e8e511b86bf40e9293cdebec1d",
+      "revision": "canopy-06b643768",
+      "note": "The roof color differs between views."
+    },
+    {
+      "id": "0167706",
+      "segment": "1680000",
+      "width": 12,
+      "photo": "59344c1bbba2e9bc80173e591ab27a37289125898a936596b1faf709f0962d93",
+      "outline": "d640d34e8fa0d0735d3e1c42b5ec6376c387254398fb4c6dc27189cc1e94fbdf",
+      "model": "56482633906347e54a914a44bd561e38a07f20be5de960ae6a1f449be0017d36",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0159504",
+      "segment": "1680000",
+      "width": 13,
+      "photo": "41a286a798662202e300e68caff1d0fa776dad3b9b9c9631c013668812b166bc",
+      "outline": "49c1f2cc63cc7354435228043cbf7ad2c542ce2652dcdecd03e23516429f2bae",
+      "model": "1fa37789a6f4849882a331a9f349861a53ce59beb99cbdfb0dbe3bca0d7aa7d8",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0165591",
+      "segment": "1609000",
+      "width": 12,
+      "photo": "4c52129118530c0401a130177d2d013c57a884f6b0f0b95a2083f8535dd18159",
+      "outline": "28589bdfc2c68359ac2f7ae01544dcd7e6abf512c2dd27a8b920f31b0dc7cb19",
+      "model": "bb9a9c49c608548c530460379f40cfd042acb01f78cc55944abd35fbd7ef2234",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0066222",
+      "segment": "1578000",
+      "width": 26,
+      "photo": "57e165eec6ab3bb24aa8b7c43b5aee7165a11baf802d24e4365b3d595bc074bb",
+      "outline": "446de6a4c3ed16753cfd0e8ecdfde2c8b3fc71b8ca6f71aa375857b74f84e897",
+      "model": "5030f91e1d642d092d2cfab6ff31d06aed20e0e78b0eb1cfb86424e4d94ad892",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0167731",
+      "segment": "1472000",
+      "width": 12,
+      "photo": "2589456296f25be9f63f4114a8fb6e861e289e2501e2fd1187f9c5baa651fbf1",
+      "outline": "464770b77a9e38f8bf13c646e4cfb76d5923b703f52158a425463be822733a34",
+      "model": "d7305afdda5be83d8735b42d2017af4ce368a3023ff1c46f0a2d1f7da9bab2bb",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0175364",
+      "segment": "1472000",
+      "width": 12,
+      "photo": "14fe94d2a744966d93ddf8d001ca7efc1309aecf270fb11818cc13b88d1b7b8a",
+      "outline": "a736eb53509a9f4fa5a1b914c9155e631aabf88efa5ab2f268b167397d4bec98",
+      "model": "405f1a49fe96d3fd520696ff6e011634b46c2b460c90694f172c73ced390a862",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0152443",
+      "segment": "1375000",
+      "width": 16,
+      "photo": "a41ad107e7bdcea334dbcdcf2d5d2a31f877bf91df933e961c30e54ac7b7dd5c",
+      "outline": "b39eb02db559a9479cf7bce29cee0c51a7cdcff3ca8b84960116a214d93d56f4",
+      "model": "08d90578ecd6641ede871c1c41a0f959cc97e4d539b5df6d1f4607378b2b27b1",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0171705",
+      "segment": "1375000",
+      "width": 12,
+      "photo": "9b67e9d9d52932c80337ee3a03882db690c29932e318473ea2bb0921c66ad2f6",
+      "outline": "6a7c6f29401aa921802f62a5b4453d614db31cf1cdd494a328e8f5431114be66",
+      "model": "c7afc2f08b7bbc1ab2cf3933ca18a582167e3d67f7affaed7e66a87b2dda4ac4",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0152911",
+      "segment": "1293000",
+      "width": 14,
+      "photo": "b211c34c973a70b797aa25ec9e6e7905241e54884099b75391f89587979f840f",
+      "outline": "d91ce3ac687e9eca5b3b8aa00511ccdbedd7d17fa0c8f0ad39e86fddafbc03eb",
+      "model": "a54c49e33aa8d42fbcf950ee20646811c9cd3fd0f59b4612f1aba423c923219b",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0158153",
+      "segment": "1213000",
+      "width": 12,
+      "photo": "4205995d2afcf53091601d80c6e684a0a19bf07ebd8dfc1fb6e8842a24cd361e",
+      "outline": "808c26b9352830c02d69655d00983b73bc7e596a9e93c45aef9e0836253371a3",
+      "model": "253fa98026d5242c69c72ef84ca2065ea8a85479a0e00d135f9ab7fa50c1dc92",
+      "revision": "canopy-06b643768",
+      "note": "The rounded outline is discernible in both views."
+    },
+    {
+      "id": "0170209",
+      "segment": "1213000",
+      "width": 12,
+      "photo": "d6c6ec0206eeb7cd8e92539e01047511b0ef811f1e4af2b0745f8d63a88e9d56",
+      "outline": "d6e7fc668d33260cf10f72bad8603e317bbd17943aecfadfc2ffdfc5b8bee963",
+      "model": "44c3488231d7e5d6f86433b982011f9295e29fc6a2827fb0eb97e4fb26c1f4df",
+      "revision": "canopy-06b643768",
+      "note": "The roof shape or alignment appears different at this scale."
+    },
+    {
+      "id": "0170746",
+      "segment": "1213000",
+      "width": 12,
+      "photo": "0f6b2fbcf7540b8fccbc60a79f2a9a197c5244cf844258fe043e6cb1a5d6dc27",
+      "outline": "7aa608241c1255e8914c72e78a527ef1a4b69d073e4f84207141b54ed0d981b9",
+      "model": "227294669c400b9bf6d1ea1cb05d0060ac6234c92d9c033381f0c2d05b619464",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0170581",
+      "segment": "1134000",
+      "width": 12,
+      "photo": "ed941ebfee53f79fe3b96d9fa9d48d9d4b04e0263473d066989573db0cbe78fc",
+      "outline": "771662e4e4237b2c3cba7f6442ef0a46ad750c14c22fb53912b1a94e8c458a00",
+      "model": "359b6375860b9abfb364672ca8ec04c422019e2bc6115c64494170c37565f978",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0168426",
+      "segment": "1134000",
+      "width": 12,
+      "photo": "054e2ddab504f59f9cfa070151f6c3336a13263b6ffa8c3793de8cd79057d9bb",
+      "outline": "2405ff1baec4d10947b63b63fa0ccb736ddbd15999a3108dc5a1908f8f7d1e4f",
+      "model": "5b6aa324bce04b7e1d116ea0f9e7d4b949b950139a689c1a89a40a685e914426",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0165928",
+      "segment": "1134000",
+      "width": 12,
+      "photo": "2193286286e583e2ab32bdbc22b8101b3c56d27569d3b547ee3868a096cbfde0",
+      "outline": "f11ebb903c21fbeb56f4fd3ce1406bd65456a6ce18613a12161641b5def37ace",
+      "model": "e5085bde77d3bc34109faebae29acf746cc7811b774f2ce8c6b4b9337eec0600",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0170069",
+      "segment": "752000",
+      "width": 12,
+      "photo": "670df1acc35d6629f0642c5ea4dd64430c5f8367d48a5b07bf500771bd133688",
+      "outline": "385112b10d370eb9cddafa58f0d7a4a8966082698c966f324b97e2c86eb507fc",
+      "model": "54e826c424adf093b9540c5879239b400898ca58f860d695c2a007386ee9aac3",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0163271",
+      "segment": "752000",
+      "width": 12,
+      "photo": "620d7f2f1cf7f9b192a67b08f68b5c7d5f311ef6acf0b3dbc826d82652685c5a",
+      "outline": "a4271b77d6556c9122906d9c2011ec4e5914b028aeda36558062b6e7657e5c22",
+      "model": "56c6337ece154a79abb45d4e56b3efdeba0b376745c74ca3ecbf2cbf3cdadc2b",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0170302",
+      "segment": "671000",
+      "width": 12,
+      "photo": "1cfdf17d0c754eb50daa17ce1d85b83b12bf5ba968099f7e3872392be08d8e2d",
+      "outline": "15cedd70f97c7c5723d317f9ecdf38573ef3371c34c26f0f965268028ee6c078",
+      "model": "57a7b4849c8f0e84d5e2a7f67649e10ce33dbed79bda77442567cbf61655deb2",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0144284",
+      "segment": "672000",
+      "width": 16,
+      "photo": "efb9f267b14fc484cbff10ba5dd77854dce9243ae8876ce7cc2f91bb1b057734",
+      "outline": "b39a35e3f64de4cf6003df7085066e986aa9bb6885d701d440e33053b2a35d14",
+      "model": "ea40d9171058c43f1291ff244b99e1f12556a560bb5f9b9dda8f1b82ad8b0c61",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0149950",
+      "segment": "12368000",
+      "width": 17,
+      "photo": "fd0ea8e1fc3809feeefc83e995f5a9273ce52e4d113ec2e11c32f591d7575bda",
+      "outline": "e030cabdad6cede3faf3f67a7b8ac33c42d8105aa6fa5866b768149bfda6a4b9",
+      "model": "177bac5c4b10fc6ef1ba49957e30f1a15d43a1b20a20d2d03271cce50f4a19a8",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0156523",
+      "segment": "12368000",
+      "width": 16,
+      "photo": "a067c09d22da039930d4cd5867d26c9d32274151e6514c357e25bf554132791e",
+      "outline": "6fe754c202eb005d61221a96319c86de31831683834b53efb2cd294da3723c41",
+      "model": "f7dd4b7f64ffb298af853588947a69b4fa37b919cc1f746d60c91456fd4a2974",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0011537",
+      "segment": "12368000",
+      "width": 33,
+      "photo": "d783bc6f0a4393a561bfa5f3fa28c60b06b1f4df440d688c35870bcecf4fc117",
+      "outline": "98e1b39bd108947c3425a4b14cae4e66a8e1b97cbacf1e9762021a4a4b8f6765",
+      "model": "95ca23d6db0cf5d4eb909d2da8524e7a25c82fe17d68d4c40e0555dd0a0629c0",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0171066",
+      "segment": "672000",
+      "width": 12,
+      "photo": "efafbf40f1ea4b7be3425405da92035d5dfed5621972956561d6c98a025274c4",
+      "outline": "044b8752d590e45a5f0e48c368de0b08e634d44c52de8afc5f95573dd8070420",
+      "model": "ad6080af00b68ae9e1a279b19dd325144aa95238304594ab6d11047dc69b90e4",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0057367",
+      "segment": "12368000",
+      "width": 32,
+      "photo": "6e3f601a3bd64f3ad410606afd3a963feab8eb3b6c92a59b7bb733463e016573",
+      "outline": "f7dd8fba2150ffd0acf4333442205756e94cdb60998f9882027eb25edfcead38",
+      "model": "234b2eff59f15cfd137a02aca35c20caf4e32fcfea7cc78ea7f21fd8dda39d1a",
+      "revision": "canopy-06b643768",
+      "note": "The roof shape or alignment appears different at this scale."
+    },
+    {
+      "id": "0169807",
+      "segment": "12368000",
+      "width": 12,
+      "photo": "f8ccd8e938c6638996366828e7384739acd4c56ef797372ae4866d4ebdf4f687",
+      "outline": "4eaa815ed86d57ee0a2c9c36c41616de74d81a0464d55aed0df5d42463f9aeaf",
+      "model": "517d9ff5795c05397eaeb340fce859b93967904fc301446014d8ec38357efe23",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172640",
+      "segment": "12368000",
+      "width": 12,
+      "photo": "514dac5302713190bcfea91675ed12d002decfa12a976286da4aa5078e04cf89",
+      "outline": "c61cec451c996d141827f8e0a02d480f6d60c4fd83fc1d5f71923bbf87343cef",
+      "model": "56a9a8761e2b7b012676c4f72c0f68ba5dbb6d9c9ca4e747aad34c23a27b2c15",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0159904",
+      "segment": "521000",
+      "width": 12,
+      "photo": "65091ebc863efe8cf8625cb876b32daec8c2a4496ce05b41cfea731f157bd0fd",
+      "outline": "e255a731bf8c9978ee3f8cfd27b73bc47bbec5f19fc9877d268b29d1112cc7c6",
+      "model": "4e101e9fd747ae5752196d9bfc7d14fb1623e9bf9e69e57e29a3abfd7a3e44c5",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0153356",
+      "segment": "521000",
+      "width": 21,
+      "photo": "7ab7048cb876cd8e4760b83d45125e3a76c8440b4cf823e4ed14f243a1adfccb",
+      "outline": "7920a11b95276c9648f4bb3f2c4844241846d0fc6a02675757a5dec1a8d6aca4",
+      "model": "843df4d402aa2dcd4ce075ad49251232cf5037bd74c2aa76b942f08e24199cb7",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0171438",
+      "segment": "494000",
+      "width": 12,
+      "photo": "839fa09db407f090b71d92eafe86072b5ebbdf3c7515346c8bd72884e12b36c1",
+      "outline": "f09301303fa2f3d6c3fb0ff3c89c75899d28f7cac66dd7b8071f261dff7071c8",
+      "model": "1279268f08abca17fc5a0af6534eff9d3cf9f2da7af396a07269a8caafc3e24e",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0165452",
+      "segment": "463000",
+      "width": 12,
+      "photo": "8ce958e4bd714d186b0482b11ff5c083a02fa8a8e65600d24264a485af514559",
+      "outline": "9deeb9ba6f6f89bd153070ad8404901d817fd6dee50f329c1313c0d6fc9115dd",
+      "model": "d1e8c84e95ecdb8a1388f5d21f098c11929e0a02311c1e8feb65bb62d80cf9e5",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0171065",
+      "segment": "424000",
+      "width": 12,
+      "photo": "2c5e4b8df6cf39577274dd2fcd8e8e9188cea78fffd8f35478ad27d6263104c4",
+      "outline": "9f1e1edb1fc35e6862987a56148351b536930da603facf53defc26d2b7cbb929",
+      "model": "c7296dcbfb4dd3100cd3af7997b5e450f00c9c8431a2fcecab461b0ecd612443",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0125690",
+      "segment": "424000",
+      "width": 21,
+      "photo": "c44255dcecac83ddbc4eb7e9c20e64df6e49c83db645f4857ab7d3850481ba76",
+      "outline": "dd86e9d82bf8aff3ee8d33f2e4a68d61066e13bbd949087552f45211b0ab8097",
+      "model": "f18cabcbc544db47fc10c7b889eaaadadf7a100e396aa0c03c7372e2397b4a83",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0166484",
+      "segment": "351000",
+      "width": 12,
+      "photo": "df5b40cac769dd98a6f656f3b0ae0b8a9573fa7feff3e5874c31abdc975bf875",
+      "outline": "83b4ca0f8b3838d65efafa0815c94129a14cacdc2574e36d47b7485b423ae92f",
+      "model": "44734e8e55a4850fe7d1bfcce9a9fc71668d454360d0182ad7eb8a3fde3120fc",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0170439",
+      "segment": "315000",
+      "width": 12,
+      "photo": "a25a5c47a42a6b85552382b9148c12baac87ea0a61f30f6f450230afe6ede111",
+      "outline": "3ef7f6adef1410abd139a34a8ba9af235e6b31dbabc5cedf2a49dea2c8cbbb25",
+      "model": "17f4800484cd1db92748862862ef1990914971f13950fd16cc2cd6f20fb73de8",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0113779",
+      "segment": "315000",
+      "width": 23,
+      "photo": "f8e3afe693b08ba4d228a7cd475e4942bd5f4c7ae96ebb3acd65faf9266c687b",
+      "outline": "48a51521be4db287b60fef519a5f6d57319be86f65d4c3aa65b385fcda864b15",
+      "model": "3d6eb922a60b902f5d79f6c6e8afe49398982e5d7930040776599c5de70e737b",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0173688",
+      "segment": "278000",
+      "width": 12,
+      "photo": "a6547a764811bb2e502e77680e241b85a743d882ec68960543b7e043876bb992",
+      "outline": "ff69dae25896bea51cfc190fba57b5276d1dd7976ba26821c75eef729ee3bd63",
+      "model": "4c67bfb78ab337aed835d5936a2e8a2e0ecc6b805d6457c1f3943e47f1777cc9",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0159081",
+      "segment": "278000",
+      "width": 19,
+      "photo": "41d29617acc8daeb6f285d0933f5353b7b8e82ce6e91f4b7c9c3ad6c69c1ae7e",
+      "outline": "ec5db3268e938800464cbfa062c7a650251fd4365f12b419ef19451c638806ca",
+      "model": "498548fd72e6570a7cdf3a5dc5cf7851ec1171a58b0e33cd320d701b93cae67f",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0170014",
+      "segment": "278000",
+      "width": 12,
+      "photo": "1dac5e05dcbeb3ae079640ab22a0fd76ec89e837a6e557c05c7f28b849d8d795",
+      "outline": "85afb41a5edfdbce78e2e424e618ec73a8bf70a9a7a6264b8069a5c2f7d553ad",
+      "model": "a1a3da37f969118aaf314d7eaf515fa997e7fd233168c644b29fb1d9c3bf00c6",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0147022",
+      "segment": "278000",
+      "width": 16,
+      "photo": "3758efb21a14c2629c545653851a76d25049cd77862d134bfa7710c7a7e2d5c6",
+      "outline": "1c7e919133ecaf6491e16a8ea1a8c4a1e27464a100db9eac82c8bc6310446b99",
+      "model": "41e80f187f61bc10733a6a0b7ab8451dbb0aed28a93cff789b1c31b720c4ed6a",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0159752",
+      "segment": "278000",
+      "width": 13,
+      "photo": "51499819407c8168960675a9e613e2e6115f1c5866f2ba2021d0ae5bd6ff1c6c",
+      "outline": "28fdd5b1fb018b8301ac2487099b5885ec01abd24d60dc6fe63ca9d88fcc2c8f",
+      "model": "7f081fa8c44995286e5338ebfa14ed5aeb00a7d6ce330fb778cfa7afff9bc363",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0163871",
+      "segment": "278000",
+      "width": 12,
+      "photo": "a7499841615ec048000908ed7f889a93cfb57fb7e26b80a4f1c32e92e4e5e913",
+      "outline": "51eaa4562cd7401a2e5437f3224969a1ae9102d0b432be933604aa7d70c5652a",
+      "model": "b6aa162f826e15426b2f9b5194eb6bda875d2873faebedeb0c61c0dd34f54861",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0160033",
+      "segment": "240000",
+      "width": 12,
+      "photo": "e8cbecb41504742a3230e0eb318bb2a2688673d3237360b2bae6cc2ee0e0aa17",
+      "outline": "c25b44ee66e5c24f9f64d0c7c1e0df387a2a59f941d32ba4499b3410eaf3810e",
+      "model": "5de747a17477930c8d6fdac1db6c0eb51e38d195b230f39f6a27fe4ea0ed1090",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0152304",
+      "segment": "240000",
+      "width": 22,
+      "photo": "d80728952cc34dc68027a0589c7e799d3fbabbe9b0d0ca39ba753415665defdc",
+      "outline": "52319a67d47b3d1f6fae172b5b3d1a9d1f01cf5a749945bb6ca2a6607cfd5af7",
+      "model": "982540ea6ab5439186556e5dc63f62a82beae6cd87a0f9909a9e53440e520afa",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0162159",
+      "segment": "240000",
+      "width": 12,
+      "photo": "f433e5b63051e85f3c741e9c8990d1dd1bd3ca2f48553f05ea1c1701972584a7",
+      "outline": "ff6bf3732abab54aa39c3addb0cef8a4066e892b4ddd7c456830e10a4c62959f",
+      "model": "03e36961a6a2aeb19180330e4d26b003a758721fab99f11e1e4c1d8bdf86783f",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0170865",
+      "segment": "240000",
+      "width": 12,
+      "photo": "d340569c94670047eda4ebf4b38d1f986687309cb6616513dfec3e56e4065a98",
+      "outline": "54ac3cd90feb5a760b5f637cefb71dbc6478b9b1203bf1bc7a086535273bfdd8",
+      "model": "40d1c13c6462a911c63ca984bbee38c2b871018d5c65671945f143ef6b6741ed",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0161016",
+      "segment": "240000",
+      "width": 13,
+      "photo": "a2b7ea8849e61d7ce0c077dd2360e16650c373af91f3d459f792deb50874a273",
+      "outline": "8be822548bf4ace3f12693666099cd45f064765f0d873ffb1fabeaa5d2d05b59",
+      "model": "05bcdecdaaeb90cf8bb678d21912f8ba3c32bbe98405515d9318354bfb944e8d",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0160736",
+      "segment": "240000",
+      "width": 12,
+      "photo": "22a26b2a5830122f0229851fde0fe7beecabbd2678e4ce3baebe28c35b3ec8d0",
+      "outline": "538074a5805091a61cc2dc55ec384a63e4ebac6b4e9a93bd2916ed753d5fe2a5",
+      "model": "efd06752e8ec9d242e240fbd926c31c65c63e6035c00e5a5ab01702fcc37539b",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0157680",
+      "segment": "153000",
+      "width": 19,
+      "photo": "0d0f15885112f18349eb566b19902b2063c1bf5adb25dc4e47b724eded4be8e5",
+      "outline": "fd4f2acc6de166a7cee3356bdd4aa39569f562ed47e5a0377533d3fdddaacef8",
+      "model": "78fd6d974613b74ea4a560eee98b1141c144e92bf59bcc29360852813c700bd7",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0175019",
+      "segment": "153000",
+      "width": 12,
+      "photo": "6cd0ad3997917738ebeb1923da7c5db56c26e200fb70d43743b6dc15ba7428d8",
+      "outline": "d8c0c9912c9f7922b6557b9e1cbdf1160e505865d80b5d7526233ce3271a2df5",
+      "model": "2e81a3c835678f7b1d86e9b65d4a247004056b2dc1ae8ee39bfc2dbf5160669d",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0148494",
+      "segment": "121000",
+      "width": 17,
+      "photo": "48f8cfe22606c3b3af202dab9d6c23251d5bec6f22012576b858c0a63115fef5",
+      "outline": "9e3f1cb6becf4d57d60b1c3bde7d17180f44ed69ba3e48ee71f3f079b84a668b",
+      "model": "63cf66e1e61968c4b8af28a26a9ddc2112138fbc328ca07276acc8301095d607",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks lighter than the aerial patch."
+    },
+    {
+      "id": "0163166",
+      "segment": "10190000",
+      "width": 12,
+      "photo": "de000d7b005b5d541175487233010be1cbcbe422d1bfb747a4843728329709d0",
+      "outline": "aa461cb02bf3404ee6825d0422898755c8b9129955331cc10730e0cffa2602a7",
+      "model": "170388fa8c2f7dc8125a25b85b954a4c3953ff978803a9558e5f7a285e60c5ee",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0166912",
+      "segment": "10190000",
+      "width": 12,
+      "photo": "e391e5ec9cee396f63f3cd82eddc1047095b292d16e6a846356070952e95a291",
+      "outline": "b2cf533ca23ea4094ba0303f368f1f4d00ef49cd5db3ff72260fa6519c21421d",
+      "model": "de0e7c73bbf4e7cabdb34adc19f779575ca77ce88a3d2c926c7b7ab4d30d0886",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0162789",
+      "segment": "10273000",
+      "width": 12,
+      "photo": "d3dcefc4e6ae9ece6aa28260e6925d97333d19643da505bac5a9f5a38f0b5e0c",
+      "outline": "5847d8a5a66a6c46648877ac75ea7091a47440536c234a4c491fc8cc1988a6ae",
+      "model": "6bb8035d28f992accb30e0617550fb85bfe579e53ccf8c18d1cfb5a975444265",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0159117",
+      "segment": "10273000",
+      "width": 12,
+      "photo": "2754f0cb44c2b04fd7d0dd4a7863068e9210c04a6df2cd85d0770542275bd2dd",
+      "outline": "ca3fd100a7771d861258c6278168fc9b1ab0902cbb58d4a38b2d1a1b12e13927",
+      "model": "ae321875299fe444743920cb56d215753dde3693e0c922d9c14e3f1eda511ed8",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0162536",
+      "segment": "10273000",
+      "width": 12,
+      "photo": "273693fee9831a6c7f26e1eee9f661c4409739ff22359b2ad53a15b0aa861fd3",
+      "outline": "a2e9c638b268d49f317c61c618624407e16d4e66c756b5a159e1cefc7cbf0ddc",
+      "model": "4e2f897aeab5d8442455634fa0c61cdd6d9844d7c299c38f4a0e5f0734d94144",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0163663",
+      "segment": "10273000",
+      "width": 12,
+      "photo": "168e505d2a66b4f08cdb335cee43ebd9df72d71b79dec40d3e4b71eab4828c26",
+      "outline": "0b1d43bbfc8aca295d402fd0235c0a5992096e8d16a2aa82f76940bf53403a23",
+      "model": "df90e2af20ef55d8a9666a96e89f9c85fcdad2f8cd75d28d3dafef014e5508be",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0167841",
+      "segment": "10492000",
+      "width": 12,
+      "photo": "7e689ce8acd760c1e1e9467e7abcc2c93b208a8770d3ebb24ef1eb54d6396e51",
+      "outline": "0db0fc59839b45617e255bf83211673d59d64b9fc0fa32aa11a6d9eaf36f6556",
+      "model": "c01191a796c4e3b5551a61473d08649595463f1463cbe57e02b5eebe62befed1",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0168028",
+      "segment": "2619000",
+      "width": 12,
+      "photo": "d726401a1b92a24cd9ecb1f754011db5c50795da970bc99960738b30dd3b40a4",
+      "outline": "f14927173e9612552694a896710a4fa99f2c8b51176b6011147e478218fabce0",
+      "model": "198cfe05b43ab0b0c123d61d20aefbea606662079a3e086dd54fd1c65472115d",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0154108",
+      "segment": "3458000",
+      "width": 15,
+      "photo": "1b7d0f46c7f4ef1df0ae2805df392dc793f7f66d865978af3f09f4f9f7ed7711",
+      "outline": "341c5238a4ecfb6fde3b693693f650a2b813622a0e47c14bf71cc6b7e3abf3d8",
+      "model": "0063e97397de0cc354af91977ca11f8d12c27f0cedb2a6234feffdbc808409da",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0167939",
+      "segment": "10489000",
+      "width": 12,
+      "photo": "fe92704abe9798c580c2c723a6f38c42514cd16268e434117ce6b4e96996d7f1",
+      "outline": "9df0c0d780d8271b1ddf9f55986d469b2d717d43c331a2b309a1cef076eff55a",
+      "model": "d3ebcd90de064ff57c46b1155b600b5ced9d54274c39a48dba3598b09d8f6835",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0152442",
+      "segment": "13669000",
+      "width": 21,
+      "photo": "32480e3a3be6863f29235ff90cc5393568d01fd83e3d6d573353303cdd2c8316",
+      "outline": "99ded5321f47754e6e6a47e7e4e54c7a3a1d56f1933514a20a8a4fbe8da70f58",
+      "model": "59e745905e921b40081f15ab94182a63e0472c72180572317db4c73986cc6739",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0144955",
+      "segment": "13669000",
+      "width": 17,
+      "photo": "b0917fa312e8d9b81aafab94af854bc798963b1a207f8b43c33d42521589fd11",
+      "outline": "fe3f93d99f88747fad5a2381f0ab560378014c8e6bdd90c619ee0194c1bdb0da",
+      "model": "17e8fb949be95ebd912ed41d75d8913e14a4b26fc53a0b3b9120c2431ac545fa",
+      "revision": "canopy-06b643768",
+      "note": "The roof color differs between views."
+    },
+    {
+      "id": "0151303",
+      "segment": "13668000",
+      "width": 14,
+      "photo": "477a8405f3003255a8c7893775441e0cff9460d00161180d1b740650f71f80d7",
+      "outline": "2b5af43e27056f20c80a8c46f05255c3d64bf9ccd53442e5c311fad1b4285993",
+      "model": "d06df72bd29a337eaa8cf5797b795f48fac0e5084a31d11f67aac2bc86672349",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0160165",
+      "segment": "13668000",
+      "width": 12,
+      "photo": "4833bbb829809c9b4d53b1ec2553c232481b05606348ab0526bb5b150389ba66",
+      "outline": "3c24e7da51136bbdc5218edcbe78de9ca9b4856662de5fc98d38d1eb59422759",
+      "model": "542e271b99c25031f3619a0855b0f366108ea36bc8f1b06a6551553ade7c0612",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0156133",
+      "segment": "13668000",
+      "width": 16,
+      "photo": "a3df6c943c19f6cfc6ab90484197e114b94c3552b2ff7800c3d49599e3ec3f4e",
+      "outline": "be83938d3983f87bb772e9100a4b931aa39db27dbadd223c1ecdb96cf6ff0c0d",
+      "model": "e918f66a202bc644d9d395c12912f63e34a7186b44478edf3a0f1622f40e3066",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0142329",
+      "segment": "13668000",
+      "width": 18,
+      "photo": "7b0ff59a5b75d234ffbd5bfa85aee2e22dc2830f458f04007259a1eeac3152ea",
+      "outline": "00a7eddc730e4e2cfd98a7f763f580dce329fd6b7b05d324b4896d4567ab7d86",
+      "model": "327279e959c0f6fb295a27c675ebd2efd46ee017194ba63cb3a9e97fb94ad037",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0147675",
+      "segment": "13668000",
+      "width": 18,
+      "photo": "5feb30d3ac0db6c42003ddcd40a780e5ccf9e369a806cf53b22b02a462f7d92b",
+      "outline": "06091dc711b2f523164ad9a26a0a7424e9b46b3a90f32e8758d16dd9060ce995",
+      "model": "43df0be844a16bdc26b536145b7ec39b89c94f2e0c54e628119eea6f1d8581af",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0132128",
+      "segment": "10483000",
+      "width": 14,
+      "photo": "02832f7c753847da942eea1169f68ec307ec6492874e9815a5ad1cd6794a8677",
+      "outline": "62c9c529d6f13f207de7e5cc03dc9dc408edd560c89aa057f053ff910bdfbb08",
+      "model": "625b08e08fddfa0c76eb6a57fae30f58356365aee4c20bfd667c706098febd7e",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0160654",
+      "segment": "3450000",
+      "width": 12,
+      "photo": "fa0af45f8463b3369b52939b2b358e2afe0066e481645f7e464431c0d74e9676",
+      "outline": "fef68706a2c42bac64945717cfc3d16e7062b24aba96228e99f5bd584369d752",
+      "model": "91ff3b90368b975af91ef1dee97bec98329524fea06df4969e0084f44d12b42b",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0122628",
+      "segment": "5793000",
+      "width": 23,
+      "photo": "ded99be5e047e19f82c01590a6ced4e0978d93bc902d25f507dc4648e7114355",
+      "outline": "4083898397c4c6735ac61939ec87742c343f2a1689c43cb6e1736bcca85ab011",
+      "model": "a1ea9c8b7ed8f95588c15999d66a6742b7f6d378ca77f9dccfc08aefb7ec1d55",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0074543",
+      "segment": "5791000",
+      "width": 23,
+      "photo": "ecd07ab2ca78ee935440131d951f2269173929ececb7690ad1ca940fcf8a6b9d",
+      "outline": "6d349e52f8a278a49837d38d94fe8e330c93139e4d5bcdeedd14564ee15b3701",
+      "model": "c17271eccd2d7e72f390f15cceba33162764b97edeff24867ef6dedb47e7ef1f",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0091085",
+      "segment": "5461000",
+      "width": 24,
+      "photo": "ccb741eba9a2af1d81ef2ef301fcc7602b88c530b24016524c433da04cd81c95",
+      "outline": "2e2fa753ac8d0cb93a02a0e32bce563df09bb9875e9b2937cf7e63ee52ca8c21",
+      "model": "17e6d6bbe0d7aaca4dcdf617579e4bad182fa4a737248b000a2f651d365c73f9",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0012974",
+      "segment": "3420000",
+      "width": 39,
+      "photo": "62eaa2c2e1a9506c8c396a3de21602e3250017ed29195d5bba37a4a2cf7ef9b2",
+      "outline": "ef8ccd2ce2dc6af3820112d33306c21b670023f971ab97eac4c98818d913c383",
+      "model": "68dee03992bea7d511d0b421b870c40470aea7eebf4493de22c8d96542c378cf",
+      "revision": "canopy-06b643768",
+      "note": "No separate game roof discernible at the marked location."
+    },
+    {
+      "id": "0071589",
+      "segment": "2362000",
+      "width": 25,
+      "photo": "2d8fb4e7b890c52df85a94b4b844a3868974b9db1619d5297c42583cb48b7f61",
+      "outline": "334eb2a7249dcdfbad527cf1793e8f474d92e6100d008902692fc3cc70e141e6",
+      "model": "cf13e6f3e1c947633fd0d430343fe3d067f686f89dc154c33f88927ad8211000",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0164441",
+      "segment": "2362000",
+      "width": 12,
+      "photo": "8532f164daa0d52687c470ccf7372757c0b950b3057613d925105e38b255af48",
+      "outline": "634bd805227baa55ade71b65fa4d89effe6d735480688b4ccf0a7edb2b85b622",
+      "model": "183fe4db583ed7b92355c29cb735349bf4e721d79dc41c9a8e51f572e30d5ea4",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0072982",
+      "segment": "1995000",
+      "width": 29,
+      "photo": "35f5e4b768df3334598bb5146de4b8f1588fab9f9d3b0ffe6c92cfacdcea8bd1",
+      "outline": "f8b6881bc6af006a4e6b4f6d6b5b26cc4f1f4b2e30a56b76602e8f1af8382b6f",
+      "model": "fca205890bb9b3d3264c66b714f80f58021adc65fb81faf75bd63dcfb6aee797",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0055965",
+      "segment": "1995000",
+      "width": 28,
+      "photo": "c65003ee2bc524475f94393d36388254c26e6544ef4a43797bbd2fc7f47d7d82",
+      "outline": "e1a284602926d8a8f70bd32747857ffd842d126098cb6b17102985940b2df753",
+      "model": "ad460d2bc840b76beaf58e97a7cae3d9b63c153fcacea21ea0265696efc25f6a",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0086152",
+      "segment": "1995000",
+      "width": 27,
+      "photo": "32c6a6d767837f0a360c3dcf07fac4b34b2623574d23934cf5dae0c3e9208224",
+      "outline": "5e721d2766a51ae947fc2a366cbed972c1cd8b79fbfff90c73e4b131d3ae5bc3",
+      "model": "53783aaeae3176215feec452a1196419359160ee1ac641f22fe17df111dc7954",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0169748",
+      "segment": "1995000",
+      "width": 12,
+      "photo": "3ff91d1038b11361d9e2b98e1882ad2699353ba0a8d02d67611347dfabb52f86",
+      "outline": "dbeec2e3a205109b195ed48353c8e80a6aafcdae7ac42aeaba6a33afa72fb0ad",
+      "model": "abeb1ddd03e2cf7bae0659947e92388633c465d0e45e8ca505bb99d6b4ea52be",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0173090",
+      "segment": "2359000",
+      "width": 12,
+      "photo": "053e0df62c887c8ea9dcb6f6d487a29b8185d1a736da7302faefc4a72b6a3ff2",
+      "outline": "af93ea2a4f0482fbaa8b01d3ee7db093c36d782b382a625f6a0b06eff8dc3fc7",
+      "model": "f24dbe9a3a487ab754aa73768b6a331831960828171eb2cdd84ffbe02cdf027a",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0171190",
+      "segment": "1950000",
+      "width": 12,
+      "photo": "abe91cd773aaa4a40544472b415ccefcb586fe1e9b80b78020c573de404d19f2",
+      "outline": "7a615791efda13123d78b55dddbf715359a83b64f3b74b2f49145e1576acad06",
+      "model": "ce9c527db003a17ade4871856719e9b8fef69439112fecd0b4b70d8659774036",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0172222",
+      "segment": "2358000",
+      "width": 12,
+      "photo": "d3f238c12a07f2248cce001a33d7a6fe198544d40172a9f76dc1722272070a8a",
+      "outline": "25674087de4f660ca80f5cef0b39780f1aaa5859e3453447fe962cd7bb2acb0c",
+      "model": "cbbb329c589fd6e0e884d97facc156a5585bcbd9d67c48d84d6f4e39d8beed45",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0143992",
+      "segment": "1928000",
+      "width": 20,
+      "photo": "331e96e37fa35fcfe680742ba49520da93f66b7d27ded3722b3bd0d022407115",
+      "outline": "a6d6254ca2ebc1cb7c6c9eb8d2d224ab0c1b4a86fc5a529c3f108a521aa8c563",
+      "model": "c0488ab2e384ff098690bd86296c9f3e9cde503df9ce241c574aac5d2a357141",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0163991",
+      "segment": "1928000",
+      "width": 12,
+      "photo": "83d2299cf824dd95ee3b280c7686584dbbf866b93b3329be7f8dbc864e4d4b14",
+      "outline": "5db65c1e82c0028132300c9265bbd70b1858f01c7eb2dd63b304602706e9365d",
+      "model": "9d190c9a2897cc84deccb5564502ee2a560c0fbb09acfa4620dacb188800954a",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0162755",
+      "segment": "1905000",
+      "width": 12,
+      "photo": "6e43ff1c816ad437081d8e87c79275f736832976f226a26eb3be68efdc19f143",
+      "outline": "bda5de46ba1690e949e5d99a9186f0cc5a9eb78acb0f82da9bb9524339655130",
+      "model": "89753a283398fb27c427ad1710a1d7d46b8f3efa23622054b0a6ebbe5dba44d4",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0172334",
+      "segment": "2357000",
+      "width": 12,
+      "photo": "977b0f62b0ac85037bf225b4c52f07f17c6112a96a586c5c5243a915a294c251",
+      "outline": "6271d849a51ad8f910189154840a3f841d15f0763bff1ce21da818ffc3149301",
+      "model": "76e2e091772daca232f72b8f672db5462eb8829203fb32e29c8a7362cd9e22ed",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0152746",
+      "segment": "1905000",
+      "width": 15,
+      "photo": "432cb739592f37e76f5b9b4d02ad395ab161b3b7bf51172fc5209d0511af8802",
+      "outline": "0320ed78ea35e0afa250fe1a077fab75c5d1497ce458ca49e2e94a219c9052fd",
+      "model": "ec7c7b5ce29cc16a048044eada1ace8368646f8aac2c80f42323e60b7d4a5a83",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0173989",
+      "segment": "1885000",
+      "width": 12,
+      "photo": "f10ca7814abfbf3b736d729b5c51d0b685aa9606d0ab78941792301b65314d16",
+      "outline": "04fcda5517774fd429174910e9d54b15aab6d7211a1ef36124a505bcc45562ae",
+      "model": "d41c06d1d90ffb3cdf237b6c5a8395fcc112087300c638f9e89641bc23ef3152",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0172045",
+      "segment": "1885000",
+      "width": 12,
+      "photo": "5835ad37ab322304c863b59bd3e0a65968f3631bf67a5d29149be79c06b4668f",
+      "outline": "b62e8d8244e41ded716decf434261012ae82af1f77d4a0aa59ba08e56356cdaf",
+      "model": "876a88ffbafa426afcbe19864ff2ad3362d3fe78cb86491261a4533b0f06efdd",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0170324",
+      "segment": "1885000",
+      "width": 12,
+      "photo": "c793d1adf770f981135cacec44cdd5fc41a4b5d4ec4491d4dab2d123bb1e520a",
+      "outline": "a35f340898faab3c45edd366a163ce7d6f6d592e7cf5b1b801495856d9f092ac",
+      "model": "7e4961cf2652cd52ccb3ad6bfbd1d37ccb7088f15a414a57e924da27eae563ff",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0170221",
+      "segment": "2355000",
+      "width": 12,
+      "photo": "3706c98c083005f129795a624cca5ff0ba9546839e86ef2844845ca582291617",
+      "outline": "0ff3f461967ff472b281022c214b72b98d6a9bf979a2578611b36e8394607be1",
+      "model": "1f0d66840e4fe00fb71e27dc457bdf4f70c1d5e4c5f08c252ec3cd2cae5d1343",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169444",
+      "segment": "2355000",
+      "width": 12,
+      "photo": "163438eece8db1d9129bcd679b46de8b302d607c92feb0ff53565b18a244d4b7",
+      "outline": "319f2e01158e634ec10063e2a8c90b3aedf9f63f7337dec4dfff175e24f4fd8a",
+      "model": "7452dff995ef42bbf63d7da1db97c577f6013cd5ca3157d2480e19651f6d2afe",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0166174",
+      "segment": "2355000",
+      "width": 12,
+      "photo": "eff5eefc6c166f919d8724692d058e3a0293f4a9aa092c4a3da8accb4b688f8a",
+      "outline": "6520178a49fff2091180a857a517824e50fac0624095809f394b46993dce6003",
+      "model": "440fbf4caf75220d05225187993de41bd847121368d36faa333affe51c0bbde4",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0150832",
+      "segment": "1865000",
+      "width": 16,
+      "photo": "1e3986383cc6ddf11786643d3b5b10519ff58e706652367f57a4d8643cb6e33e",
+      "outline": "7bc60035db5f3b4fb14e653637858bfbfa548d3b4a0989b02d64396abf5ee0ff",
+      "model": "c5077a23e3f7a82428741a4501ee088423e7c83394fca92ab3462b0ae26cc85c",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0160758",
+      "segment": "1847000",
+      "width": 12,
+      "photo": "5af9c5b6b62019adff4353f50e0a03ef78f98abfc33bdfcb8d54d7bb8a9cd3ca",
+      "outline": "e64a99d3171e3649cbbe77f871b6563130680606075334835c6ce42f68390598",
+      "model": "ff447318c7713e20bab99b17a89e946a8cdf456d1510518f34ce93aa803a1de6",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0173372",
+      "segment": "1791000",
+      "width": 12,
+      "photo": "ed633b5732699c73980774759cf3db2112367cfc1abe9172590bee815b71fb1f",
+      "outline": "58e0bb7f3ed570b9089f62f48832f6592650cc90cfc0f13618418098dc05ce5a",
+      "model": "5f9304fbb8b63ad362a5dca0edc35c44643d42ee46127c9d2fdc027927c827bc",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0174535",
+      "segment": "1765000",
+      "width": 12,
+      "photo": "315645e2c69ced35c4b1cacb1d767705f1a5f0cdb2026a2e87ad79d7514e8813",
+      "outline": "1a4a75b309dac1c577de8e986e3605f9248d8b94f49b56368fb9609963c1374f",
+      "model": "6bbcee4971d62195557b0893c4ecb44ef61679cb03baf2086a01eaa92d810694",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0170395",
+      "segment": "1765000",
+      "width": 12,
+      "photo": "a7f3278117bbc76a5541683df67a5f150d06ffd384481800b0dc1e71aac783cc",
+      "outline": "8fa5709895701e89d78320650d9f98aa9a36fa91c7c6918915ba1b57a5e5c3fc",
+      "model": "48d5564398fde70fd135899e5b9112e6b34ba27ab570d3c7aeb4d776295ae8cd",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0171779",
+      "segment": "2350000",
+      "width": 12,
+      "photo": "2473a59c68450c857f08e04c707c910e3933fedb2cffe676d920125420940f2e",
+      "outline": "433ce62ef22f4276fefad288edb76153e611584ee9fdebd97da0503d0dc969ad",
+      "model": "1df201d02ce2b5ebee407344fb5e2e17b015c6e8220d223fc1e29d4ad904356a",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0170821",
+      "segment": "1765000",
+      "width": 12,
+      "photo": "c142aa6c32546fd1d6e08920a2378a7e3b6ef9631e29444a33b21a5e3f9c7d03",
+      "outline": "aebdce8396bfb6baa3b69a7312d238d72c0652d8bbc0af8f65a6024fd29072d8",
+      "model": "d11bcc08a9841a3842e2d364fe4614510fd2edbf5dde7e85549f71317037bbba",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0173212",
+      "segment": "1765000",
+      "width": 12,
+      "photo": "22e6ad0036eab6c90b72110005d03aa98bc96cfe1556266996d06c4260ea20c3",
+      "outline": "de6d7bb03b2fd7711e78fd37d31a090be544f40455a3b550a65d8d7fffc3e123",
+      "model": "fd6c77bf0ec46dc0dd6c79d771078cfc1a97a1b8e7b4e45924d5de3ce57f7fc5",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0174337",
+      "segment": "1765000",
+      "width": 12,
+      "photo": "7ed06a16b0425bd8964661c5a6ecac6010c60e0568aba5c800b18ce562e99fa6",
+      "outline": "a8ea09c8e013e74c9c5797a91b68ea4f923fcf8043b8793620b5e620a33a2397",
+      "model": "0d4c1f31cd04b3e35105eaf9500956d2c7f3a5f3ea1cdd83642ba7de7e2bd6c9",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0171694",
+      "segment": "1765000",
+      "width": 12,
+      "photo": "4f8887531aba819be664e2f53b2bbc751298888dc86dd7697526393444a2ea46",
+      "outline": "0f268d89d036b47f0b5c970e9c863ebe50526ded5a26bafc52884638d1c7dce8",
+      "model": "07d34af84c868eb3fa9df119ac6e105b0e15bf013467e94aec1ce834dee01134",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0169585",
+      "segment": "1742000",
+      "width": 12,
+      "photo": "1b81efcd9647d690aad0488d899d5920e6a02adeba10fff5f08fc1810d1d6029",
+      "outline": "93639f3aa751b2c4d25d3534f297b4a51185c77e952f59ba70ddd5f2d271853e",
+      "model": "74ae98299e9372238160915486dd4514304630775de7a1f26937e661643b3f94",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0159424",
+      "segment": "1722000",
+      "width": 12,
+      "photo": "a679da7c57c381ec6e6a0429a8365db30f45f8691286c8bc1f1ba0f308df8c01",
+      "outline": "721850803a03cf5fc1a1c65b2ac30ebfc6b03d9a2aec57aeb4e89ebc1bb1b1c1",
+      "model": "1d350d337251c3318e52b7609d22f15c3975b7548e469b5e41b3061e10371538",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0171114",
+      "segment": "1610000",
+      "width": 12,
+      "photo": "b23d4a8980abe75b032222829b9c8691441c9edf58330cc8aa1a1ed8794566e4",
+      "outline": "a2625151340fa1a5eeab991c835e99041beb3947b5748d602f71eeab795d15bd",
+      "model": "4c07d024f01018c6c5b846d90db9e14aab8b522bdbc91a20ba787b3d4a33573b",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0168302",
+      "segment": "1579000",
+      "width": 12,
+      "photo": "465a71b235755a6fa6ff049252131efd660a79943b066b0bf6dc070ab37030d4",
+      "outline": "964bb3c2601bd8dd4a25c3b75ad7e8463b62121f540b3bd53a44467e2a28565d",
+      "model": "1244caac96db494ecfa3b6abba50088d590d05a74a2d6b26c48f11a26a1867d5",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172008",
+      "segment": "1579000",
+      "width": 12,
+      "photo": "fc07802ca4b431961856a5508790a398d6ea9a733c4c36fd57d90580d3f642fa",
+      "outline": "fdd33d586cdb56122b2ed4ce28d201247acf3226ebca21e6cce6384cecfe04a7",
+      "model": "b2cc964ff260ba74c9f1f4ed71d3077bb24d7fc2347798833a499304070956e1",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0164310",
+      "segment": "1579000",
+      "width": 12,
+      "photo": "789e35fef13a17e7b2f7c55764ef2fdbdc597088c67a97cd9e78225e2fd7bdd1",
+      "outline": "6541601faf5b03b3b314610e2b6a8e227b5015ac21aba82f238b4e99a4d69d24",
+      "model": "401ce3fdeca4c038bd16bf6dc89d7b00c833be3e3919a3c5f3499b23a8a60cc6",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0164784",
+      "segment": "1579000",
+      "width": 12,
+      "photo": "81016b6bd715b012c7dfc781ca70c0d6ea12c53c874b6673e277b4bbb610f974",
+      "outline": "a7cbe593f227c9f41b48612b5e0b025138134570b9da0053a701dd32590c3cfa",
+      "model": "8ab1dfe7e0c715fa0433997caaad3ee9ac8fe4664b17d70bce9fd9b8ec31b26a",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0145109",
+      "segment": "1579000",
+      "width": 18,
+      "photo": "74cb79541c08955eae47719496c819450221fbce2a7e73f3edd8155a908dfd39",
+      "outline": "f77f03ad6bc972a85b757f184ce4fc54719d3f7223dc31235cc0d7f06b831b23",
+      "model": "bfb380a988c036ed844143567f13e4909f2fc3dc268dfa80c1acc6b9009c304e",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0173934",
+      "segment": "1579000",
+      "width": 12,
+      "photo": "05a9c3e93d756342a00a1e9e9625124502f33d5ccb733e4d66fbc906e3f4fb7d",
+      "outline": "1030e4134463fe7157be281c779a7e47df04d4aae69a1cdcb0ee718847810daf",
+      "model": "e2c515149588bd45f32f6eb995737a7df85bcb9a1ed65b6796d17ce76a7da07f",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0173932",
+      "segment": "1579000",
+      "width": 12,
+      "photo": "fff043bbbdeb05d69a07ddecbdd7b2c6c85aa8f102193bdc5efa2e29d3bbe555",
+      "outline": "a930c047c05e1f3de02c5bb6d1ad17df44b42547bbcb3044c41f8f8d69d380ea",
+      "model": "c6aec50b2df26071c7271c8db659ebd6aa8248a4a90a59ffb956f948bf93ec9d",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0155138",
+      "segment": "1473000",
+      "width": 14,
+      "photo": "0b65e1ce5ef2dacadc426e2ea79b742adde54385179c1472920de2df0a890521",
+      "outline": "0ac3033f12523a7ea140f1d10805a117a65266245a2ec4fe59c887698c85fcfa",
+      "model": "9b3b4788dea2f98ac9e9550e971aded33b566eef4533c3df8f613b8b19cc7b69",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0172690",
+      "segment": "1473000",
+      "width": 12,
+      "photo": "ed5f28364883e527444a5be7ba4ee35f1bec82ea031aca726dbf267b30474334",
+      "outline": "73276ca0f1f637c762b21077727d6cdb7fe70c1bc8fae444f75e054f26c1fd5d",
+      "model": "3969d10b52f109498e496211bb0638f5b9b23c3e91d5620e8be4f8330374b9f6",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169185",
+      "segment": "1376000",
+      "width": 12,
+      "photo": "f4a1d03af1f06dd55866be95d082c3dc6eb04a37088f79c8c3647bce1a26707b",
+      "outline": "e9edd796f99660491733aeae0781418283553118703db304763cb65d99caebda",
+      "model": "1becc325da4e682d23ce934610faa60f163fc4f88a4969059688f8ffe3101fb4",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0167569",
+      "segment": "1376000",
+      "width": 12,
+      "photo": "d89ca0013d414fb668f1d11c6526c2b9719081646cb62da319c8f325830c24ee",
+      "outline": "a78f9fd2b783e565e8d4411fdec63a373ede43f2d2be99a8291301039a649846",
+      "model": "a8f793021e5fbd4db047d58c58c45051fe4298a2bd24ce063ed2217422a832d9",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0172721",
+      "segment": "1294000",
+      "width": 12,
+      "photo": "f68fb0f4174cce599711c5c87ddb6a17437b04d950deb6c07a2b7e5991ed1890",
+      "outline": "298ebb52a319da28c71d8f0f1ce378b5ecb037bb2cb1d90cb057394a0030ff8d",
+      "model": "b5495626c503987f75a0826201df76c4217f24d52183ee6c45482d4534521f02",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0171550",
+      "segment": "1214000",
+      "width": 12,
+      "photo": "dada579c04ef672701f05995f44349b937fc17419946e7ff0558a1348d3664cb",
+      "outline": "e1d69ebbef6aba44767bf89c68f203676ad6152db6fa481fff8900c042a5d68d",
+      "model": "82fb5b57064a1d3ad95aff9e0726b95c2065c21c044ddd6254d66ce6c3b0ccd1",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0163359",
+      "segment": "1000000",
+      "width": 12,
+      "photo": "3f78b9a324601efcbea2813ca91005e63d2f26521d6cb40b687eb96669ce51a8",
+      "outline": "dc0a988f19ee9eca15df317208ccd81dc7b7a97cbe8baf2040ef2c628a0d8de6",
+      "model": "02f5472f5b2bcc847207a06b720c40152c5979d9b07ff6a553d920b4cd2d01e9",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0080262",
+      "segment": "1000000",
+      "width": 24,
+      "photo": "7aa26c90c6307c6abb70a463d39911884d136f6946a11b1c9edbbe6c1608cba5",
+      "outline": "d370b95e65f6cb3148232a94a189bd47926e49fd5767613a66cdfc20cdc4418c",
+      "model": "8bc7d6ba62f7924ee7bf9171591ead87bbe3bb9b509e2a6f7f84ea3b56fa7758",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0172140",
+      "segment": "829000",
+      "width": 12,
+      "photo": "051785618bb2785e4f400561ec395eeb182eefbd6c9938438f58c486b75d3f97",
+      "outline": "db11efef2634da4dc9435172f592675d88a2bd1b0fb4e91154ee2163bcd1ceed",
+      "model": "6227168610a3b1df14e98fe25060c121128a89ff6cb3bca0522c9074dfaa17d8",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0146587",
+      "segment": "752000",
+      "width": 18,
+      "photo": "bfeb1e291f288aed667844b9a016a276af5dc040688f2d539d95c371b1a49670",
+      "outline": "b77559d177742d769a24678257eabdb998932d0a0b59440910829d16279490a2",
+      "model": "8cc369b1f69fbd42e2b38b3da33f52a38aaef3a709c10c4abf18e3223424a70b",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0170163",
+      "segment": "672000",
+      "width": 12,
+      "photo": "0edb69a46bc3ea8b88b0386407a9e81ce76f57df01a6b3f406b240cc85a9d4d5",
+      "outline": "3b3a62f9d151a96494662b6776ad77a604fd10d88e64fb9cfea3d40d65676a50",
+      "model": "3401dd6c8f3fe95bc5ea6fa8f27b200cf4c30dd20431a2180669627b652fedee",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0176094",
+      "segment": "12368000",
+      "width": 12,
+      "photo": "35c2b0d7d088befe40a82824f4630938a8bae43774772c21dce652cfffe02983",
+      "outline": "f570f64a10927d94db00ef1f047a88df9f00bedade06615fc658838eabbef934",
+      "model": "2be585f1fb525c2fe3d917be19950802c8f21c71f4833197b8836f539af93300",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks lighter than the aerial patch."
+    },
+    {
+      "id": "0156728",
+      "segment": "672000",
+      "width": 14,
+      "photo": "6cd58c117ef7a8fdb887ac7f7747483b3c324a08f3b781b3d416825fb0f96537",
+      "outline": "887be4a08c6a8058ddec0e6488a059cedf1281f4a192255db671f0b88c43b9bf",
+      "model": "8667717888f6e33dd3584d8dd28bddf0dd342702b20197d703aa38768edd5ff7",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0154533",
+      "segment": "672000",
+      "width": 14,
+      "photo": "6a4ff6f4fc728e3e109c4263c1b094b1c5dac6f04dc65a08d768e707c63d04e3",
+      "outline": "6693bd3d2c76508a7a59603a0905aef853c1fccc0f0697fdbb551aed20be88dd",
+      "model": "f6be04aaf3b98be22ea31191e8825a235014e71bed80f8bbdafc0c4c3ba3cdaf",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0176014",
+      "segment": "12368000",
+      "width": 12,
+      "photo": "2ee05dfab9720a890e535cb9330bbbcee5f51ece7a33022cc713a9b0098ebedb",
+      "outline": "2d62df99d5193bd81a79d67fe62b3304046b4f35c2db07c26c424e9b3a1864a3",
+      "model": "98603ae6fa1728f2e19f96edb1530ae4799bf6885ace62a9fdb552897a254c73",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0151418",
+      "segment": "522000",
+      "width": 18,
+      "photo": "3d8c371881f7d7dc4d006e2ff81696211d4d97866e99d9a7d9ae524c52bd7f99",
+      "outline": "f9e9e4f5e136c10d394c460bd1b1d4cfaf0c540b18cab00d5291d4ac14033bda",
+      "model": "ed636908f2ac10e173b88c08b83f754302e6a14adff36a0b2cc7da313e1eadf7",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0166175",
+      "segment": "495000",
+      "width": 12,
+      "photo": "57ac914fdab7b4a2ed45ca7537a62bb53e41c2807547548e4df7d1607fbfc2ea",
+      "outline": "5745a424539052bab141e60985181162ea1ebc1ac86454e25969c9ef3f7322f3",
+      "model": "d33ffb529243961d525d0a498f6de0b59d0a3d50eb9729474046ef343fd886c4",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0172416",
+      "segment": "495000",
+      "width": 12,
+      "photo": "b5451e28dd29842b7da83183dbf2c745f5343d7e0ea33a2797cb72778c7466a5",
+      "outline": "5330cd49cdf7b293c780911482b55b454e37976ab3d21bcabc8bcd470d25ff30",
+      "model": "11b5a37745ae187de7494489a8b6712166193202b0f9620b5197a1942d1db122",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0161289",
+      "segment": "495000",
+      "width": 12,
+      "photo": "08ead48239e2582b7d98fc55e23dc5994fdfb82371b57b183168f519e3b973af",
+      "outline": "6a1458d998f80e8f977e324ceeb9f470861d5fe0b284d2c6b6900c0a9431cad4",
+      "model": "5674860cec04e3168a7bb0aa58892850797d75e6105f127b90d3257532dd4b61",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0167859",
+      "segment": "495000",
+      "width": 12,
+      "photo": "fe6b9a930f555e1c8fcbc4d31655b900210126521b505ed53e1f288fdde0c78f",
+      "outline": "294e401a5f195cbd298db292f0a939701dcbaf81ef8adb7bae2ee5d94e82a410",
+      "model": "051583d3f28165d7a8de020ae7d7b7c1a4e58ad60209c8e7ef428bddad0105d0",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks lighter than the aerial patch."
+    },
+    {
+      "id": "0168866",
+      "segment": "495000",
+      "width": 12,
+      "photo": "1752a193358d6be48ce9792171ab325efa137b5ed392c5862cce5161c9de4281",
+      "outline": "b9720fb16f49dcc085a5139268ece25c739d240466978e7995e57fbfd8535394",
+      "model": "9b91f264bbf0e52b9f1a7a324a4f40a3a6c90f75dc3bf2d656a4de7b8d95d800",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0160447",
+      "segment": "464000",
+      "width": 12,
+      "photo": "5d8d53869f2fffa7e61b453956829bf6e38a2ef967d3779c1cb9498000ce96ea",
+      "outline": "9b12552ff9a348b7ed1600c8617ce69667e39baa0364e434f5b30606d4826413",
+      "model": "f495ab2407e3830674d2c7dab41dfbb135b0cdd25f198bb1504ebc7cb18154ae",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0072184",
+      "segment": "389000",
+      "width": 20,
+      "photo": "6e14a4aad3f33576ce65920e095bbe74cc5650e2ca9fe888d7d85366a5998eb7",
+      "outline": "0f57ebc5bfe6785adb22096abb3c50e4ed84e309b8f1752cf5934b527c8a6c90",
+      "model": "8a36a400a4ef5a7032dd6613ba0658951e6a0bda97bd4bc5c0ba21f852bfe421",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0157263",
+      "segment": "279000",
+      "width": 13,
+      "photo": "025c74b8a95d600ffff0f9c8993b57f6f0cbbdcf68dae5700f8474d60701c90e",
+      "outline": "fde81e87fcd087b36e79543b6edc0c8d943676f030f1f07e0f81369c247817d2",
+      "model": "e14b48cf47e9a4421ec362775b539a2f7c48649cb5c681483feb66e452879ff3",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0158356",
+      "segment": "279000",
+      "width": 15,
+      "photo": "0e0d51e2e73e1da55e6f47acbe2c1ca404961663918fcf48b38197c761a319d3",
+      "outline": "b4a48155dc7cb6ecc04b2315510b6630d220e35abc138b7ef9222830aa9c2c46",
+      "model": "51358713d0b3587c5e3c95fe916453df445efc019181f4ea769f830f7f90c61e",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0166943",
+      "segment": "279000",
+      "width": 12,
+      "photo": "aace94202bda9c60749c9546e909d3306284bbac2369391003dfb4ee471cd62a",
+      "outline": "e0852308043493d071588c91086f056058a6b92b9d6dcdca3005949510051373",
+      "model": "b105d68e029dc711566ec7a60b7e80ed141cf139758e82b5c9045a21c076cb8c",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0171288",
+      "segment": "241000",
+      "width": 12,
+      "photo": "925bde92bf5ad5d072b3e8e25c46b0b1469eb1aad2a413b12c76f341f5f12047",
+      "outline": "2b9f2dc624dfff9b7959a34996274bf167802a1687c6c646a25f07c0fe3f32a4",
+      "model": "baa82328804a89fc4b981fdd847d7aaad762f40621c07e3fd3ffdb3359746fed",
+      "revision": "canopy-06b643768",
+      "note": "No separate game roof discernible at the marked location."
+    },
+    {
+      "id": "0167691",
+      "segment": "241000",
+      "width": 12,
+      "photo": "f33df01ba085e70f2c2602dfdd692120b9ee8efc0a734ee523e0833a22630494",
+      "outline": "7a7d2784060dd4e11ceda457a01f610292ea560230fa00d6491f8e9945a23dc4",
+      "model": "3ce136cd67fe172cc6e8a50d80fe33d2dd9b5e7632f9ac76f44aef227fadb002",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0159248",
+      "segment": "122000",
+      "width": 12,
+      "photo": "60928139af6563aedb35311d94f702e6736dbe68a862ea23b1e5db7df2ed53ab",
+      "outline": "6563a9ad5b28a0ce29e0055a2466d7149497c509134ce6d666cd0e99714e0a55",
+      "model": "8530a7d11112191bec31a920cc01c99d3c8759e215b29c9273fe87a56abc616e",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0159477",
+      "segment": "4317000",
+      "width": 12,
+      "photo": "d71aeb438d65707718ab1bca73f6f8de9f7ec8dd01fc8628cbabcbac4c38ff66",
+      "outline": "93b2e33c036eff5d73bd37c9da3f6b5556d66a5882e3577a2d24efd0b673de3b",
+      "model": "084bd217a7077516622ba5f9eac3e6dceba2d75959033e01db15484bdbea5d33",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0165927",
+      "segment": "4317000",
+      "width": 12,
+      "photo": "2328e0f70372367fa5718eda501dcc79cb95840320ae4064f4e9b88401cdc5a2",
+      "outline": "1cabb2bb99a84b571b04494d9a502707d9cb71094ce03aa919e0cd2100721dff",
+      "model": "25047f98705376caf22114e28ac205101d60f68e51e27bac6b0fc267ebc19fe9",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0153127",
+      "segment": "4317000",
+      "width": 16,
+      "photo": "c3ee75116af526a721aaca88156a8d19a09b39efc5b05d1f0a1b79008c5b1059",
+      "outline": "a37cc5c4a4f08b612f263640a942be3e116120c27ae477d6f8f80fbe4e6e499b",
+      "model": "bbd889d749f0055a389a22c315ea545d1e0f84c2aeef23f2d5e54647f2601b25",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0163661",
+      "segment": "10274000",
+      "width": 12,
+      "photo": "16c4985082c311b3f4eeb20c42a42b52f0c2176fc126a1986ac1ff5b6552d951",
+      "outline": "7df7f67cd8b1d835bf4b54ddd6fc5e2bc947f74de1094adb830c5b828ab8a9b8",
+      "model": "418eb0107514cee0f7a1f0291197bc688f0b6521d1297968a2228e1f921b7b5b",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0164027",
+      "segment": "10274000",
+      "width": 12,
+      "photo": "00d14f00b3e8727a75d01798bb26cd340c66abd7ec44e3fd7304d6eecab66d22",
+      "outline": "eaf892242be954f38bbe4f1345a0fd0456bc66fe2420212bcc69de69f2140ccd",
+      "model": "6a30203bb0a52dfc7cbf8fd7c4e184d17e995ff65f17dd820c0bf4f0d69be1cc",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0136059",
+      "segment": "4275000",
+      "width": 18,
+      "photo": "25057ddc36ed8c1aa5b9cebb34198a1bfe886c8757b5d31f7ab8f7d4f7014886",
+      "outline": "e931ed73dbd390d23607b16a7a6b218274811010cf957ba4fcd8e15e79e329a9",
+      "model": "4dd203cd3514333421f15e9c4cabea4200ebbbc9319f25d8e84eb874894bb101",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0156344",
+      "segment": "12346000",
+      "width": 14,
+      "photo": "7a002509efbed569a2999c511ede9e8848d21ef16733df58da12dc4d001336de",
+      "outline": "e2b9bfa018178fe5b93e98e8a77786dad784240c4855be976aafff73f77b7f3d",
+      "model": "93e47294c9316ec040e8018d37a8a539d9c97e9ea7a58f16daba32727d5b8007",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0161547",
+      "segment": "8565000",
+      "width": 12,
+      "photo": "91be5ab983914b6e8a69ab8a258a8d15c70ddd6745226f9859be38169d4939bc",
+      "outline": "9ffbd4907d9a5f14bac6bb63d199eec4de78c9038469ca0ff4347f493225d28b",
+      "model": "8d6a378eb7cb51c5262285909f16e891a9f0341d0a66b88e52abfa7f4e2a9670",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0155832",
+      "segment": "12345000",
+      "width": 14,
+      "photo": "7027f28341319a9d4c4c9bbacc5a4619f0e6d26e4d7e4ccd52f1a1059f8eb1ca",
+      "outline": "09fb246b4347b609aea10d042cdddb482462929d04704c03e2d81cd14734ea9c",
+      "model": "6f5dd3365101e53714f191bdb5465a4125ce6d7c78c2543b063d28542bdf9cf7",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0123252",
+      "segment": "3459000",
+      "width": 17,
+      "photo": "58a42a4366d8d49a653a24025b16ac54340a7cf2feb8d736b93cad89d1f5e640",
+      "outline": "dabc2a44763041ad512a94ade7070f9eaceb2bedf2133e0f6c62b2e7b1532b44",
+      "model": "07b51c06aff0c07746e335a2d0c3b581ddd1a5f9fc85cdbf3b54fff9532b39e3",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0138898",
+      "segment": "3453000",
+      "width": 16,
+      "photo": "e7997d3b33ca2a83bc17dd9127e4e2a1dbd743dd591b1f59b2e1374d9b9e9389",
+      "outline": "03112e1e2869113e72bad1d6029b9dc26029c9a480a2f23550b5ed52fab35e68",
+      "model": "5df0439c4fb3d2b6d8256e47b0a104cc378b685a0c78f9770447257f2bfd11fc",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0016007",
+      "segment": "5549000",
+      "width": 38,
+      "photo": "43c06526dd94a01fc131ef3286ff783d53eaab3c202e44cb262cb3cd89dace50",
+      "outline": "efea50995c18f7b250dbd62376c47c4c1ce25f745bcc653c7ea85d33c73fcfc2",
+      "model": "249138f5f0da89b5836b4f3bcc1d1cb0c0e7888eb9ffca86f9b957cc9db185c5",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0176083",
+      "segment": "5549000",
+      "width": 12,
+      "photo": "1958f752017dddc121c9e9c34b460578bc91ac4b4ba9033b7fbb97115a1e4f19",
+      "outline": "52213392c7dd7666fb91de0513e1b92e00fbbce70c3199d6f4735a052f7e5ca7",
+      "model": "6ca582d16659476241507a154ca67463b8d566c4ccdf711bde035dc356237ede",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0043064",
+      "segment": "3452000",
+      "width": 27,
+      "photo": "73d0a98d6c2f0ec49fa0c0c0c0d8ca53feb3bb52c166df5d6de62904775b714e",
+      "outline": "86684eeef12dfb3372edc318737e17c139c84acfabcb06d72b47cf9ae0b46f95",
+      "model": "8aad949f6ef4ef8f56d18018e606af868c6182f67805fd6a12ced9c6b9882f14",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0160408",
+      "segment": "4461000",
+      "width": 12,
+      "photo": "00d0f4e59328acf94a12332ac715059d86f29ef6dea5c8a0de6bde7017dc48d9",
+      "outline": "037f4f0802fce55a4f9d9980501facd8a1cd454a84ebb27efcf63cac31c80797",
+      "model": "6a8b50dcfacf00a6b142da214532292e9f3c2968839d2efced382febe7187118",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0012627",
+      "segment": "3449000",
+      "width": 33,
+      "photo": "1cb14a63cc0ae7806372d3291049319beb8c63e1765595f628dc4dcedb7d4a83",
+      "outline": "11905175ef7a372cfd787df1839e97f2ccad9a4f1d83b7100588a26b63b8ef51",
+      "model": "3491246c36fa19279f31a81374c5169777d037ebc596244aa5019fbb5326ab30",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0170001",
+      "segment": "3449000",
+      "width": 12,
+      "photo": "f1d724460869f42d992c97374b386c078279d00a1f44dfe4744c8df2b7bc0a55",
+      "outline": "365b62b8072844363b4b8c4e26291731c91eb7b14985d406858180f7e7463333",
+      "model": "85107864b7f1a7d9d417ff5509f33d4730d646b17c4bb80807fefba08a97c9ce",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0052814",
+      "segment": "6878000",
+      "width": 20,
+      "photo": "507db0b9e7e5e806374e76de3afe07b172306ee92ff81a645d325ac15217123b",
+      "outline": "01d6581a3404206450ecae0189756c5ab5922b7a75a4388219c2d09a615d4488",
+      "model": "b6920f4c0d19e2482ef31304243adc386c5f45fabd50cd3712427820b2ab56af",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0132698",
+      "segment": "7966000",
+      "width": 22,
+      "photo": "fd822aa8e8d7bd119f761a59089c2f388270f2590ab795c61f3d99aaad9a0295",
+      "outline": "6da7126fe00c631e5205f2520cecdb5b09fff24ef1d7a26af972dd7197e4b73c",
+      "model": "9b87526f622823471c34a948cdc144f9d8e64f6be76b6ce969d8eb63357d8f43",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0016959",
+      "segment": "10636000",
+      "width": 24,
+      "photo": "8b7994bcf3a9dededb85f458655e5bdd724d8dc7de5b2d14cdc39548631a5940",
+      "outline": "493af468799da164464f60a80328bcc37f2b423f64030ba9b7c7d735c4baa004",
+      "model": "bd5a2e79578e325db89e6a344f6e40affb3cf6be4c9afb0d555db0dbb7a8690a",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0173962",
+      "segment": "12323000",
+      "width": 12,
+      "photo": "a39f0b1728498c6dc119eb4430923577f6f591d53440a0a33e845a6be5155e1d",
+      "outline": "f57c275fd2ed164bde6b1ec134bfe7690f9da3042b6ef3140cdfb35118005b33",
+      "model": "d96620e297bfc950364bd176db28c58b195b5b7e90fe080a8648ec5fdae21e9f",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0166565",
+      "segment": "10628000",
+      "width": 12,
+      "photo": "6b84866d645f7b1c69efba8c8437d089b3d6c5d5706cb4359857af73a23338a9",
+      "outline": "99d89a05c1d2fd1c207dbce59adbf0817577450e40948226418c0461e6797efc",
+      "model": "8270b25828f89aaad87353fe5e155b3e624308b2860c156c627032af7570a2d8",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0083397",
+      "segment": "3649000",
+      "width": 23,
+      "photo": "112bb1a62a0c2549435b3845df53555b4ae284aa39f612f1e0d4dcc6c09504d6",
+      "outline": "6a5082a77157974f79a85dbe40038569e2078c43cf7b5c753257c5b83e6157a4",
+      "model": "5dd403e123dd4d8c4c977b3197b3a44c18a55763ad86b092b9bbdf3011c3139a",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0172736",
+      "segment": "2063000",
+      "width": 12,
+      "photo": "5338c60e7771aca9bc48f6ef1a57edabd511a11b58c1056009c5dd049c07b07a",
+      "outline": "74e8b17216b08915ef4fff680e3e63f961e7f0c28ca6953a2e007f7e2100eeb2",
+      "model": "f74b2ea8d8b33321174afab7d83e51b486d66c4f9791b6c15d47af02d227a973",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0174433",
+      "segment": "12314000",
+      "width": 12,
+      "photo": "e67834c0acdcfa9f53f5f4f1f8c9432194b6eeff98777535daf48859a0fd4167",
+      "outline": "cac262db3a6dfa3dcf95aa073d9696682c81fafce46bd479a19d559759f35aba",
+      "model": "5e3c8fef18fd615c3c3f696bae9e5618bc2e8c8d8f7f58afeff70460653abd00",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0048124",
+      "segment": "1995000",
+      "width": 27,
+      "photo": "21d2c3bb95c7eaefc01b06a6e2c2ab107565d8911d47c23fd93832c03c76f771",
+      "outline": "fe91c5a9f9700516f8c863c8513111700f8d1bf95e407e74dcec434015d2d75a",
+      "model": "d6e4f56c559bcce2d861d16a68174fed56003dbfd8181a739eb2f5739da71642",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0161096",
+      "segment": "1995000",
+      "width": 12,
+      "photo": "ccd444247109f01d60cf41021633b465825335dc384ad82aaee700f74cb7b298",
+      "outline": "e500a2017ab78911c602c7ee5708ae6c884000f055aeeb49fcff888eb596e9d9",
+      "model": "c0696e46f0f63a1f78045d5838a1149a586cd39921c6fc22043d2a005ca92c28",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0165746",
+      "segment": "1973000",
+      "width": 12,
+      "photo": "97c447f599fc85c50c426de815508468e2c158d7d59c17415bdd57170c544d6c",
+      "outline": "6726ec72206ca6da2b691196d63d23e87e749c1b9c315fadf189d7aa603f2e8c",
+      "model": "55f32702c8d99f58d2ed236fe66a6cfdcfb23490834bcc143b0c93489af285e5",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0165745",
+      "segment": "1973000",
+      "width": 12,
+      "photo": "82966493d2c19b2426f54475fed3b116f1a91deb758a879aebdbd19790745d1f",
+      "outline": "207730285ee0c3c481ce6afd8a340b75fd9130ffb8daf353c964b364260346de",
+      "model": "4dee50e5b26c483a245efbadee1d821a5697a558a25ea62c4482db06fc0504ae",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0164208",
+      "segment": "1973000",
+      "width": 12,
+      "photo": "cfe376dd6b0b36d0047fce24819268feab45cc061b8fd0a0258442b91b0f401d",
+      "outline": "2faf104fe50f73bb22802e658f2641162c6c57c2cdb1f7a859e25a1ba25045ce",
+      "model": "2db35ed3aeec99ddb8f9111ded90da08810d09ecf01d6af228707c88930f3c77",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172941",
+      "segment": "1973000",
+      "width": 12,
+      "photo": "08bd563e7ed4e7468114df4095b470a1d3b63fd0b302c4fa6172eae59b789e86",
+      "outline": "c468745dfceb370fe7eecd134d78ef874285613acce67ae2a7762cde5be2245f",
+      "model": "6351a1e1ebfb195ede5e58530a500b529ae4aeb638c07fa4c448ecc1ca5e2802",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0145311",
+      "segment": "1973000",
+      "width": 17,
+      "photo": "f5b4288b14c612dd74e12ad1813be8c9f31ee0ba5fe57f20f84d37991e60204d",
+      "outline": "a328501130fc4c18c5ea859db7e4a28645d9941c82d1ae24a15bd708c4ac1d19",
+      "model": "f6c3baa5758a26feb73f37d1715bbe88968dce8ea87dc957997a72653898491f",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0161485",
+      "segment": "1951000",
+      "width": 14,
+      "photo": "54c3c160191bf86d2cf49032de12526c949d9fc6bae8bdd514a1542f91713607",
+      "outline": "c013745e7887567e8777bc35e27bf40bcd766a0a233f9f3939f3a6a74819a233",
+      "model": "5cfd8fe0e8a2e63ec34ecaba14ecbc58d0a6d2432ef69bcd081237d430d9641a",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0169507",
+      "segment": "1929000",
+      "width": 12,
+      "photo": "6f7547327d4f0ffe608fcd99b72995c3e9f45114e5093a47b68c09a9acb54589",
+      "outline": "b95f284faa68d89fec35386941e08069740b5a5466d7c5c3efb0b9d88cbb8df6",
+      "model": "43dbb80b6b9e206066bc07071c3b80e348f4682d0886e991dd1665c1441254d5",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0160576",
+      "segment": "1929000",
+      "width": 12,
+      "photo": "8e4516188ecab5e3d8aad28a702f1cc254fa62c1642829220b526e8325c8f53e",
+      "outline": "e5090adbc8f83b5e0f62cbbea098551fcd09e04b6f75b599d9ac7bcde6503de5",
+      "model": "c8c43d6f0d40faabc9fc9cafae8f869313bbeced5d7161dad1091b140144cf29",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0173000",
+      "segment": "1906000",
+      "width": 12,
+      "photo": "a9670303b2b9ff54d58648b89e69c9dbfe794292f19b6af3a1604cff71a25681",
+      "outline": "8a915cb8cb62089e68f3e8ea87183996e7646e1dcb03be2937ed36fff493e0df",
+      "model": "4c9e06c42379394d76ebf50d2822564ac66ec0d953e391a8e1c0c79096a19cc9",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172552",
+      "segment": "1886000",
+      "width": 12,
+      "photo": "e39036e393762a494deef278bd454b04d088609fe7e8465b8ef3c4212cbf77b8",
+      "outline": "2736f5d7056961a519361d29bd57379bb6ddcbec36ab0f719d139c412fa791a8",
+      "model": "c51ef2cb7acc7a4fc36133631ca0b484702b9bdcb9685b1666ff529f71018f83",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0160895",
+      "segment": "1886000",
+      "width": 12,
+      "photo": "9584f544dcd97ff8db6b10a3e5e7281f70f3012723e98836a3774e3075d32fe3",
+      "outline": "48aa94fc8dabdc2c1ff1065a0d077560a3a8b21b99dd9534ccab674f5fb6216d",
+      "model": "47ed33cbd73f9b26bb86c02283397c1ace228369ee6ca70e84c07cd28161acf6",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0175369",
+      "segment": "1866000",
+      "width": 12,
+      "photo": "a06f3cdc9e8c6fe35289d275dc3283c8a93e2336c83b6d6801db55f2ca44c6b0",
+      "outline": "ca6167514e64a29ead30cb57f16c7fae9c6a7f962a0cee9ff61af6eb798be4e7",
+      "model": "f07b9c80f6c7760db784e1ffc10f01761b798779e9d40080198ae9bd3706ed5b",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172588",
+      "segment": "1886000",
+      "width": 12,
+      "photo": "5267f919fbcda00a72c7fb47451123ee84fc9d38408c0b24a29faa06e319c390",
+      "outline": "8f37cb3adc0673a0ba9cf6de980c0c3f4062d3b235a03f0c254079504d929718",
+      "model": "e1c7cc4973a1e570336d3a5083307b03c4eb40ea61a838262b2fae9d13d64cb0",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0171751",
+      "segment": "2354000",
+      "width": 12,
+      "photo": "c1124541c2d92d1a86d18f86da416384d83a1be884f689bc8fb9148ec4dd977e",
+      "outline": "50784fcbe3e555b4f8706913da00d3562413bcc142c4ae098b823e1f3374b184",
+      "model": "9cab8af8512f914ec8e3a5a136586186839ea0ccfea048f10f8853028d20c76e",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0175664",
+      "segment": "1611000",
+      "width": 12,
+      "photo": "fa268ce55f622eb7e7dde1fdba16de1ae763327ab15aa20e0fef70ac94ee4827",
+      "outline": "1f51d91da8ac41f7677f1f764e42d51e4aa2ba9ffe121d1f5465b5e70be2d249",
+      "model": "bab6274f2c99a85826c78531655af9d3f1714fd57e344411889c7c9303c5b7dc",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169898",
+      "segment": "1611000",
+      "width": 12,
+      "photo": "cbbc81a7962cfd4e4244e3542abc8b334b7a435d95fcc46fde766c8d9737726a",
+      "outline": "0d523d2d736587424eb74cc61003ba89c2dd163aab4c747bffc8da89d2d73f71",
+      "model": "ae97b05f5bdb246a60a8f973bb45cc2121e5294d2b6ec9dfa0a1a6561d384c94",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0162166",
+      "segment": "1580000",
+      "width": 15,
+      "photo": "fae659516bc5b393945750da370492362077b397e6afe3667297672fd00e1754",
+      "outline": "a0b41426791f3035f732205729f30d9581ec2a79a50b35893c81b42a4e3972b0",
+      "model": "2df945b53ea039c55b391c74d27515ba8e211605e457c6caab37017faa55f3cb",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0166036",
+      "segment": "1548000",
+      "width": 12,
+      "photo": "4abd8d9d3586822c64c9bdecf32603298e35b8b8be53ac0702674160fe2a11ee",
+      "outline": "1daebe74e79d8674ae71d20650549c03133d9a04c6bd06eb57acbfafe0c0c7e2",
+      "model": "abe0fb62fe5258a8bb3dcb5aa98b72645ece800d28a3005de8c034eaec868225",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0170771",
+      "segment": "1548000",
+      "width": 12,
+      "photo": "946adb79d5032a6ce53b7fb25972effb7dc18cf587dc7241121cc1467ec51e14",
+      "outline": "640919ac3c1cb22cfc6b3abed1262cab6add758901b19e91f4472ff8f5266cbc",
+      "model": "945a5b11bde646031c4cd9fcbc91a455206986a27e59244d96224aaab2b4623a",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172844",
+      "segment": "1547000",
+      "width": 12,
+      "photo": "f48b95df34e7fe5f41e7105dd6c6d37aa74f6e67e10c540733af28b4fdcc1704",
+      "outline": "60a37d4b4000390d4d84758d91f27b0d0bc8de2d3191b4b6a9cc37e116e761b4",
+      "model": "d0a12c9c97549ae89ac8c81a4b42d7900c20ca52111ded806f522ab038cfd26d",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0172282",
+      "segment": "1473000",
+      "width": 12,
+      "photo": "cef3da131eb99609e54d8b9ff0da3bc81436e953d409b15e5dc032eb9442919a",
+      "outline": "95c93788cdfc05bc12cffe7e04a58907b3df5b98ab6b4ec32c12f3bfe7ca7378",
+      "model": "0553c6c34022aae9cb466d1675a7f64c33df20a0f04ec2227d8697b8fe8f1f62",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0158001",
+      "segment": "1214000",
+      "width": 12,
+      "photo": "a4726917415c1df0ebf4143499bc0e6bf4c4738cd3054c7cbab35fa6a69e1a1c",
+      "outline": "c54566593cefd21e277843d39ccab0d178f14c269604f4dd79c4e8fcc0efa993",
+      "model": "b1d548b91ce9e264b150b25aba2e082576d9415c636ccdac0c639d9a6de3e483",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0164712",
+      "segment": "2341000",
+      "width": 12,
+      "photo": "96099c32b012eec7af9c754ddbe3dba70bb62899ef09a1a7095a24ec8b55b370",
+      "outline": "1329e4ba25b4edbd417601dab9d208289909841158e0da518b8c2e53395283a7",
+      "model": "04e322633998fd46bbe441b834f67611026a354f90d461aa45127efec167ea61",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0146431",
+      "segment": "1214000",
+      "width": 18,
+      "photo": "6c71474fc74ca447de90275bbe123cc6e7d187d27fe6e2743739dacaa72516cc",
+      "outline": "fd8b895505e6fc5769b18ced98e432a3de78cbb1641c6ec0f7421edc8ae6c950",
+      "model": "92d60fcb5e124405988f70257ec5a45dfbe13d9595b7934dd7751a8387aaa338",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0169410",
+      "segment": "1135000",
+      "width": 12,
+      "photo": "ce94470703a3e623a816a469dad27c6e2dc3cd201200dd8388049b6a1cda40ff",
+      "outline": "c0927271d5694253408657ba6929976943de3b3620f832e11e49cb4643d7eaf4",
+      "model": "7d5964e53994a1e44ad16eee49262fb44814d08f0ae8a7433a132014f5278c59",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0167954",
+      "segment": "1135000",
+      "width": 12,
+      "photo": "27da8568ba6d6c913c37966e77ac262990cc0b028568c9f285d7ed65b3b5ebda",
+      "outline": "c3985d20b75553f5eeab1407e2900b23aa010a9fc899a054b0fe5b112a60c5e3",
+      "model": "f0e0dfb199f36422375b645cfbcd1602e292318ba687e898fecefc56a8a09dff",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0159572",
+      "segment": "1135000",
+      "width": 14,
+      "photo": "d0a5b61b1b5e86e72ea452512bcccc08b667d5bf697e08fdd066bb7e1510c568",
+      "outline": "5d2c52e0560e9e702e28800c6274f2d09289a25f38f1ee09e380393535d7e16d",
+      "model": "72b99e3746ed6242470669a15742a130c923bda9d47d9a8e7fe95cc11332aa84",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0171395",
+      "segment": "1001000",
+      "width": 12,
+      "photo": "12bd5e7dc6becb1acae062d910bcb97d4bccf94a91c5876ef79fae61b5222708",
+      "outline": "261f7e236224b95569b6dc886a6d21c6d524b563883c45031dc37b2ddf7c7659",
+      "model": "fde88735f8779bdfa36cbd4d474d608b3b7fbeef1b621268493396884fcd7734",
+      "revision": "canopy-06b643768",
+      "note": "The overall angled roof line is visible on both sides."
+    },
+    {
+      "id": "0174493",
+      "segment": "1001000",
+      "width": 12,
+      "photo": "4e5435539dbc057c448d3d8988a517d6daf7f05be12ad36202ba9d420aa29458",
+      "outline": "69422c8fb165ba23cb6fc15a8e8b47c07e5e843cb3f42b8ed4f889396eeb4465",
+      "model": "4ed997df660d26982b89804a426cdf4da81d8afa1114853d5021d5fe94c42fa4",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0163903",
+      "segment": "753000",
+      "width": 12,
+      "photo": "2eb82db87234cec583e5c58e64b51807ef179eab1f423d2815aa7bcbfd7ca222",
+      "outline": "ae2541707a10db1b9576b1d368af5ad18812643068f60df59bd42f5e6775ae1d",
+      "model": "217548ef2758f31d8e6b3a0f6c6207be62175f7c629c2e734a79f787889ee3dd",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0168063",
+      "segment": "830000",
+      "width": 12,
+      "photo": "3522488234a4fa5a3d8b494db58f068716c90c01588da10e3e60b3497e79699a",
+      "outline": "68333ac23a80b1b75434d561d95ce067ee389d510b6e190172cfba3313bb109d",
+      "model": "3e44904882a534a27f035516ed551207aa5cfed26364b7930cd8b0dc898c5241",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0171423",
+      "segment": "830000",
+      "width": 12,
+      "photo": "6e9fb9ab69a79644f7cef84f83c0004b7e8c72d939a729b1e85a9964ff9246f3",
+      "outline": "a342dd990b54ec3d30b34f310455102ddb42f114d931ee3f8e420544682473e1",
+      "model": "e6f261b8ab27fca57a4f297b1091b36de5dd838abbbb38a49ed942899e3497d6",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0176031",
+      "segment": "830000",
+      "width": 12,
+      "photo": "70dbf1561017cf72d46529bcfa5dd5800508a40c2b22e3dc8d269bc983371566",
+      "outline": "b7c62a93fd7fea68f8445d4c69f610dd8e98824a650627650ee920d28e46d092",
+      "model": "ccc0fb036caa5eb21b437b8089136e1314eeb6206041b62ec910efcb1537098a",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0172481",
+      "segment": "830000",
+      "width": 12,
+      "photo": "a9c6f6fec627dd80aff86e9a79e2704139369f414b7c26876477089438b450ae",
+      "outline": "efe1ccb1900d9ea9c8f41b366fc5c4a7c6e6508ee58093e3b55f9cd2c0486243",
+      "model": "ae091e55e3fb87022aed3064a4fe46b173f42b4bb8050dc298f8df9fc6c7fca7",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0174083",
+      "segment": "753000",
+      "width": 12,
+      "photo": "18b26ebd7241589b5b815a8078224f8c5c1b84f9e298511b3871e9f6ade3767b",
+      "outline": "70c166a868f6c966bf09b0efad5e60ab89fdaccb2f340c7377ebe40e0cd198d6",
+      "model": "699fa0bde03ec9787ec40c829c52394464dc31bd96d8b0ca3ccee488f4fdb522",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0171472",
+      "segment": "673000",
+      "width": 12,
+      "photo": "330df17ed69046fd354462eadde6cf7b78b00bf9a5d6caacaff6669c97b4ff19",
+      "outline": "6f0371ed895603bc411c9dbcf1ab9143d91e55666a86d8535c09184602220779",
+      "model": "0ed6832f353ec6ef416310a0edec78c10c27b747e25ec9f59f424c0500133e19",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0153478",
+      "segment": "673000",
+      "width": 15,
+      "photo": "123d3a10cb1a4c14ece022ca889ed3a94f6f59fc0881bbbeb94917636ab2e4c2",
+      "outline": "437904519c161aee376636b53ae4fcdd340e0beb95bb631cf9b283815ced70d2",
+      "model": "d100438e427432b6481c518f57d97f2216308e37ab8f448810d9821206515ec1",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0172180",
+      "segment": "609000",
+      "width": 12,
+      "photo": "d6fc25759ba6f2e4c0ff48be32ffef3e3beffb603e8ad076ad0cf2a52c7dd15e",
+      "outline": "896e66dc5c40732c572c2799f2a65f7f46ffaa7a33f1dfb5fbf19cd789b2ad9d",
+      "model": "9c229312faaad8c0b21c88f7cd116dc7ef1754043292533cdb380b78b025f2c6",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0166911",
+      "segment": "609000",
+      "width": 12,
+      "photo": "3e30eb53981fba114704169911f98c3fdf13ca9bcb188b4e843b3db7b3eff78c",
+      "outline": "b19804bfd529be4be86755b3a6c5726c1316090c35ed2f426e8d8f9569c92b36",
+      "model": "8542ef2753180814e4b173024899f8bfe8bf7b0263e4ae22ac892fec20f2b1e1",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0167900",
+      "segment": "496000",
+      "width": 12,
+      "photo": "2804b131c8e72a66319b8de1e09a3db5388c0b6edc769d7b3bb4b3ef25f9c608",
+      "outline": "57bb8ff8563ceeb6746a0252f2ca7d1847aea8fbd626be8891c088778e505836",
+      "model": "266b7662264ea649e5e25faac62ce9549502fae1031e7ba503c629487429fbae",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0160946",
+      "segment": "496000",
+      "width": 12,
+      "photo": "1c34dc299fde5ecfe3c43b6f03b03e823765ce0a0d7dc214e5fd358d97e87396",
+      "outline": "79821b7ce9be4d65b8ec134f36bc44bb82eb2e2c18be491805f347d6abbc1b61",
+      "model": "b05ffcf80e48763835e45ac1b1463f71b049c9aec8da0691e1cbc70a742f6987",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0166818",
+      "segment": "496000",
+      "width": 12,
+      "photo": "11d1f397efe187d1de8307f13c5170e4825859b6a2951e5319f460e616fb1c21",
+      "outline": "4761505b3cd8cac8f736e2990082fcfd36b6b404f2c4362558db54680f6bc5b1",
+      "model": "6fcc757d3ed5bd4a7e2e474a2afde83ffb583b1c83af97b9fdfa75acdb3f7625",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0157456",
+      "segment": "465000",
+      "width": 14,
+      "photo": "bf66894d791e7b70ac430cc4ccbcb54e53b22f5d6755fe6de5ca3322dcdf261f",
+      "outline": "0f35e4346e4dda9d7beb394f399d35c121a22bc5f54ffbb4fb9278a2a25d077b",
+      "model": "3a44cd72f838067d7d6bf3ea995eb3f6ef7eadb08a0e9c72819a3f8bdca11e62",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0169110",
+      "segment": "465000",
+      "width": 12,
+      "photo": "05b368d241bc9f4c75da77d3b4adc5da23d39685f361f89f384719f56cc7cbcf",
+      "outline": "d7dcd97d222669e9f419375ed67a1c896c8e0dcdb0c1576f1a50cf9e7da58bf8",
+      "model": "f631b018af2de435a45a99d838c8e34786704f631068b8400149d77a267f35b9",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0164371",
+      "segment": "465000",
+      "width": 12,
+      "photo": "bb768f9cbb5ec06a2c8216f3b588849d6592d0ba7f15dea4799830557e47483e",
+      "outline": "39e859858762c2a0709b3ff680b18b27537e9ded12fef31e3746b13dc939b313",
+      "model": "3d01cb2390df4fda28a5dba185adfe372473f80d93d4b40591b8cd5c0c6cab94",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0168297",
+      "segment": "465000",
+      "width": 12,
+      "photo": "620ac2bc30d46a87ba83f610c674d62d1212148a0a4ce1e0bc2b539852118698",
+      "outline": "edd600ac257b5ca6037d1f4a147d0612d09ace5fe65841c3503bce599cdfd04b",
+      "model": "c1db24165bc5467bc324716277ae0c492d5965e4fe40823b838851fb72315d33",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0029702",
+      "segment": "426000",
+      "width": 22,
+      "photo": "31cfe95ed513bb213b7cb6393b729e321afec8be967adbc562ff3bf00c60ba53",
+      "outline": "1de78ec77022607d0309560fd4ae1705ac8bc91a9130a45ad22c8fb503a8be4b",
+      "model": "0bdcd0c14ef254fb1d7235c63704362968108139dcb620075c2e6259feedf119",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0064518",
+      "segment": "390000",
+      "width": 28,
+      "photo": "95a3d3d4ba9e48d490f129ab3a85738169a0bf120c84ddc27e670f722313e8ff",
+      "outline": "85802f3a829107b1be9c818906d12532d21d2e6130d01082a354faa623864384",
+      "model": "7a1ad737dbb8938930b0270b9985dc2f54332f10e808d0abe8d30f39f85858f4",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0159013",
+      "segment": "390000",
+      "width": 12,
+      "photo": "dec395a6d828b06adf643e6712e0071d9bd3c1843ec53aa5a33703e3014f0dd3",
+      "outline": "1873b4b48bd335a320c1673b76b1904dea3d67e611fcaa1f00d2f3d9872891fd",
+      "model": "52cd150d9f302cab5d54555f4c3c09c16c4212109ff6d491cfae9e2239da3e70",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0160058",
+      "segment": "317000",
+      "width": 12,
+      "photo": "f7807cf33fc0de22763bf98eaee4176289787924b15e81ea46c05d295fc45161",
+      "outline": "721fd00f2e5859c1e9fe098b8502681ea391ff70a4bf57afb1364e5760018815",
+      "model": "1320a4ee7dadcb83d2868fd0c6c76becc9eb321845688d814456eea300123e7c",
+      "revision": "canopy-06b643768",
+      "note": "Separate roof sections or extensions are difficult to distinguish on the game roof."
+    },
+    {
+      "id": "0175401",
+      "segment": "279000",
+      "width": 12,
+      "photo": "ae08e707af0938a1f2afa7d9d6452ca33c8d516ca32752202da7ef5c8ca5da30",
+      "outline": "3f18ef88e3ad35ed6d52944023d7de4b0f93dd772a90359ee804d5c047b0b481",
+      "model": "a354cdbedd4282de401485786501a227bc6a18701b9164e5b19dd745736b9a12",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0166277",
+      "segment": "7617000",
+      "width": 12,
+      "photo": "1c5d4d5cc7b1df553b63b426316af39dd58aa3fa61bbb0a6e82f75963632e53e",
+      "outline": "a4e98fa8b44524fc8c43dae6b91eadba2ea5a6f9f5c72794eee7624635a2acf5",
+      "model": "aa4f2f5b96329fb84af31e64a1dc80897d2e5607f4c09c10ce41ca33bfeafc22",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0165338",
+      "segment": "7617000",
+      "width": 12,
+      "photo": "b5911b33d518c304aa727c2f70acf4c5c0abf1e222dafc8358d6165a56323044",
+      "outline": "aaeb2361d8efae63d37bf3f1ec7f03a016588a71efe51f2796a1d0ce7ea31e51",
+      "model": "f549c7d793f7d662ae4303a20229482219feff25c6f9284dba27647c8d366c9f",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0162095",
+      "segment": "4317000",
+      "width": 12,
+      "photo": "01876b86d8fe0f61ec3355e03dd6ca74746ec43d0db7b22e8acfaf86669be677",
+      "outline": "c6786c9cb96acf348eb661101c2996ef2e2438d30bf16ac9ed2be21dad21aa73",
+      "model": "609f168f364b83f7cd506615a12b89bc680b523afab45340d95f2b730f96d1fc",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0163725",
+      "segment": "4317000",
+      "width": 12,
+      "photo": "321072fdb2cce0ceffb7ec82f0ffba71489326711ca2d6e82ca18dc8b9fe0007",
+      "outline": "b20e03c16696f694151860a9e8308741bf5eb444be554ac5f9912d5c2e0929fa",
+      "model": "103888269f8257e6e3f3a8371e256d74f396ccf202d968d07136114c7c4d6d91",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0163086",
+      "segment": "4317000",
+      "width": 12,
+      "photo": "edb63b799e390ee36a9c730ac8ae9c9926206456805c1a55f38314fd16cab596",
+      "outline": "ef4f388bd46c8c8e287a8901b6c70bfe744404b557d0534e12b088fd4f45c115",
+      "model": "77adf296d2f2c9abc525515adc988190497f14ddd266fc1f2dab3464308dbea3",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0167444",
+      "segment": "4317000",
+      "width": 12,
+      "photo": "d0fd3f02a2897bbfb326144f4ec17776e8bdf543fc97908463c990e26c0eecdb",
+      "outline": "dd284f9869396020d6effdb48dadbeed4efbb7634d5b5f29ad3a136f654ef362",
+      "model": "357ead042d4c9fcfa97d1e74f5c28a6c4acb28970505d81da241575b8a35d03e",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0165336",
+      "segment": "10274000",
+      "width": 12,
+      "photo": "9df4cba3a1267e4e5eccabd446716ff67884c77f7fb1ed4af824696446a68982",
+      "outline": "27f4ea880bd13b661bff79be8953a5569658328c05e0441e094559a00fe5ae24",
+      "model": "1f14f0f8fa9256ea91070700ed653bed9ac704ea4265c7ebc0fc38125f5a7c74",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0164976",
+      "segment": "10274000",
+      "width": 12,
+      "photo": "41cbad5c4112937dba089fd388eed68372cb03727459d808e018170fbc54ad81",
+      "outline": "71da7e2f12731da5d5618fb716f402be569fbaa1186593305f1b38268bbbac49",
+      "model": "7a9929ea94d7620a903d114822b53e64b8d442e720fcb55528035335e92bfd4e",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0163163",
+      "segment": "10274000",
+      "width": 12,
+      "photo": "bc72ca8791bbd57e92b45dab511d8224b6d06f89cc1cc8c9185319d020997277",
+      "outline": "aa76851edbccc8ed741152fbc79c4c4acf72440003cc7bd7a3e227a557d4bb65",
+      "model": "76dc5c7bbbfcbeff273d94a6b8dac7639c6e3b9f74f43a666b53c31736c88d48",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0110564",
+      "segment": "10274000",
+      "width": 21,
+      "photo": "9186bbf36c65940745ac44dda990f7145761f860078eabbb2dbe26e80d5732b0",
+      "outline": "43177142c0e729ca533239edf7002f21feec004d4429846b5068514051df8f4a",
+      "model": "6b3264a47ea4ba6285c8237db16318d9c711fbfab9ad0d46c242e8f13469415d",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0171227",
+      "segment": "4363000",
+      "width": 12,
+      "photo": "5f857f5748025e2683ebb50d4f654c6bd560203940204c3c92251968a4274bdd",
+      "outline": "fa083d7094b3d60bde93d3d9cede5d5eb58aed2b2731d4ecc1934cb2f9c9ab24",
+      "model": "7c20faa27f06ce76dcae90f9d374999cad01b8e43fbadbe140b26ac3d8a24255",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0160740",
+      "segment": "2982000",
+      "width": 12,
+      "photo": "7c37d259655a8842a3fd397c3c20dea0641228ba40fe9978a1eaa378e3ecf48e",
+      "outline": "bbdd4a8506bc85c019d2e9e3af6a75dff6c26540ed86993a353f50445d290531",
+      "model": "bab61e8dfb27213bb0e622ce5a2dae14d3a3ebe506e8f4e619a5ddc67cf751a2",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0118493",
+      "segment": "2982000",
+      "width": 20,
+      "photo": "1ccf51c43369a75f10acdba5ca7ec79f41ea9867d0f90ccd6d5f3b02ebebbb7c",
+      "outline": "1a539f20a384472945844c8d31cf77aac66153cfea36c71286e3725dc5198550",
+      "model": "f91f6662d34761104ba7237d7c49e4295421c8e807090f35c7d6dc6d747b9da7",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0168195",
+      "segment": "2982000",
+      "width": 12,
+      "photo": "61125ef899b649d798b03c22ff4511f120d949ae9ab8f859c7690927ee1c4967",
+      "outline": "701bf97d5f45a7047d59ef920fc086c88b921a0948cdb125ac25571bd9ffc7f8",
+      "model": "40b7c9408843c941ac3314f8848cba3d16a5b2c532915be0f21721e7764c9240",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0169275",
+      "segment": "2982000",
+      "width": 12,
+      "photo": "a39c77ccd346f8e446f804e4bd3da50bbf1ff62937e401f22c5cf1d4a0b84929",
+      "outline": "e37d66246bfbdafb88772f4c12cd8059a434a45525a8bf074baeb6a636a54cc5",
+      "model": "4820b72a75a6f19d1f3dfbf6934d986db0ecb1da5f4cb293d8a4bd29f958fafe",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0156278",
+      "segment": "13705000",
+      "width": 15,
+      "photo": "0d28e495b252cb6c2e5612273294b4861decaadd3764a32ab62c374a9ba08daf",
+      "outline": "e79bb626abcbb7b28551ee65b29408ee339486153f44861daed5ef6865915feb",
+      "model": "46ea9090cbb0724b8d77bd1c02a2a5a898d3f6fdf436ff35b5ae9462fcb1ad1e",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0053962",
+      "segment": "13705000",
+      "width": 28,
+      "photo": "ed80474fede2855f5cd94b3f71f6ebc92fa576550f463062fa3933b23efd53e2",
+      "outline": "84ff6d5340531344d1cf740139b40cc194dc1def445ddc693d44b56c51d4843e",
+      "model": "b4e77596d8edea13375c3fbf815d907ae037cbff28a87c4753ddbaf0c893fdf6",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0171975",
+      "segment": "10648000",
+      "width": 12,
+      "photo": "afea395b5ded19d995e0cc064c9af98b648e226fc8c631d7101a910c4b717c58",
+      "outline": "e0e789b6b8f612f6cb905b2a4655f34891a7d6c749e9c227e41aeebecc1c288a",
+      "model": "65da6670005313ca85f701027d04c0ae5d4a6fdd36134ae8cdb7ed1d67d3ce50",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0144928",
+      "segment": "10629000",
+      "width": 13,
+      "photo": "ab6ed82091e887d38d9e4309a9698b2540e23e22267ba565d29dbba7b6f55f01",
+      "outline": "3aa580742fc36d797b07c28ef6af18329acbe64a2dca2fcd49754fb3d3dbf89b",
+      "model": "80ffa165b27e336042a735d6e4e674f6fe3be141553ec6146bde63287a3287ad",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0167565",
+      "segment": "10624002",
+      "width": 12,
+      "photo": "d755393b172cfe2b346e54e986fe0ba63521425d5b623b3f2c3ce5b759588afd",
+      "outline": "63a2967233e6cc55783d71cd738eac0351458e117b4fcdbf50f30f48286fa38a",
+      "model": "e003d456ef003a58648a7d52ad7689e67bc2c62711baf04256dfea7ffd7d27ea",
+      "revision": "canopy-06b643768",
+      "note": "No separate game roof discernible at the marked location."
+    },
+    {
+      "id": "0166563",
+      "segment": "2064000",
+      "width": 12,
+      "photo": "ed49e581649c61f25a45748d06072d1536f6a7fc6db9364f27b80961502e9270",
+      "outline": "23f96a69db6aab8c799bff59ff90fb5db1c2acee36c8b491ea66353285bc1452",
+      "model": "83c99ffbfac3b8260743802371ead41f9fdfc1b82b0558f34580b6aba17ff6e0",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0175788",
+      "segment": "2064000",
+      "width": 12,
+      "photo": "06f93b0bc5bcb9a5c9aa368f6b54a4be114cd2162e44a89e96cde0ba39748d4d",
+      "outline": "241815a5f746a44c902660eb071d7c252ad7bd140d7b65f2420c90fdb71bd355",
+      "model": "426ea2d4dc52cea2571b7b9379d97f18eafc82739d3b56c402845e77bad32af1",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172689",
+      "segment": "2040000",
+      "width": 12,
+      "photo": "c505cd3097d0aa79ce4c19cfd6ecd573b680bacf0bef7be6e55797d06de4973a",
+      "outline": "2e3a41a99923b6a7b048e35da954b8363fa46b6b5729efe45ffbecbe044ecb0b",
+      "model": "c0c4e028e723e7f5d50afae7552c8fe73f797b18b5a8196be58703b47cd8c77f",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0164183",
+      "segment": "2064000",
+      "width": 13,
+      "photo": "6d6011cfcd7e1d4df173a60d0763e73937b2a5f7869e24b9e3752735d8e9bdc7",
+      "outline": "22c411fcf00bb74706f20ff60edb8967a44f46ac4ed4cb4427947a670e8828ec",
+      "model": "cc30e09c69ce91eae0c050e893207923f5cbb6c596eab99b9b12b80a7f41ccb3",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0176082",
+      "segment": "2040000",
+      "width": 12,
+      "photo": "784f54bafd4c93a371cb73f6540bfcfe17800a2cdfc214c7bfb601e9ada5e1dc",
+      "outline": "811e1fc7299c1f8f2125c14fea21ba49a2662be3a7c537fc91ae8594f8b726c2",
+      "model": "8e3b4342e32468b5eb41dac8d233f906f94cf7e446eecd07ca93f522d609b96e",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0158157",
+      "segment": "2018000",
+      "width": 12,
+      "photo": "ad66e956cdc99e34852cb2efc952922ad03e66414f3a6269263f8acecb5ea7b1",
+      "outline": "e877d4e78a5cf0a68b79c1c18d05b51bee3b417b7ed0c9bad31817f72c536da3",
+      "model": "77815ed71611d4f673c9afe50fb85d0143ed492c9b6b24b255f259b2ec893195",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0167163",
+      "segment": "2018000",
+      "width": 12,
+      "photo": "c633cfe58e5ea751a5a92f6a1c70d93c5234d81e14def742e8c668643acaac8d",
+      "outline": "2977cea1a2ade940cbf0077163ed5786f8bd707ec0764d0be990936a54abc5cc",
+      "model": "37746c14949495de00a56bdea3dd119e69b244ba5ab314a19aa2da3064dab5a3",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0169997",
+      "segment": "1996000",
+      "width": 12,
+      "photo": "023859dfb421cd368285ea9761f25731a13123976b97edc28dd3c75c03786771",
+      "outline": "f1503a57ac0b4740f7b430c5e126e2339f6054820046f4df03cb1933c175f787",
+      "model": "dfb16ea62cca4680449bd8275a3d89d6e05488903cc238d270ce2cb3414c3403",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0158121",
+      "segment": "1974000",
+      "width": 13,
+      "photo": "13df6770027c1d5b634f01d8bf86f23c72fcf815adcc373eba57ddb3b508278a",
+      "outline": "fdfbf8e797f85af43a0b38b45c22ea84f6dfbd4db74c9c59effa6759e8f69180",
+      "model": "8f5f4b8a582252a08da5463c234b67723adc11befeef69fd13ece634020af369",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0171210",
+      "segment": "1996000",
+      "width": 12,
+      "photo": "268278b5d5a92d961028434a069fd38a122f96979755c41dd07c071f261c3d18",
+      "outline": "37f5024daac0375d95efc5f104c1d68980d788a2433c25b9db532d3c55abfaf7",
+      "model": "eccabd0f09a31a0a0151a8464c1e11e988994d35fe486de1f39df2f26c6c7fa6",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0160700",
+      "segment": "1974000",
+      "width": 14,
+      "photo": "d5784d1394a64ef7fc5409ac6c3128395ffbbb54c032a5416d45326956fe77a5",
+      "outline": "488de213170559c5b0a189b4206545076323d2a1ff8ccddb95bf66e99810217e",
+      "model": "c4645f4fa72e3f9844c1fcf5aec213c764bd185fc38f3077d65db6133c3b8cda",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0164968",
+      "segment": "1974000",
+      "width": 12,
+      "photo": "80af6b8c3a58d56ea064faeaa72d4dde6d4ed8d197da430ce5a73e5abef9b3b8",
+      "outline": "6ce8b52bce4166c19d60d4265151f6527d3082e416764b666788813d96755064",
+      "model": "8597bfdbc473723e234047cc1864b455d2ef3e095cbb75d914f0cbdeb229b7ad",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0161467",
+      "segment": "1974000",
+      "width": 12,
+      "photo": "07d1383277feb630d42c9ffcdf67a4ce8d6a10f636a2dc39d42d98f6809d9788",
+      "outline": "9193ff2192d0f25f84eebb4f33e3096fa9068a4b679a79a3103741f31231774d",
+      "model": "8877f0002728ef4a766ad3ca57bafc44c9855536e1921985a80b26f72457edd6",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0161717",
+      "segment": "1974000",
+      "width": 12,
+      "photo": "793d6157d0ebdb594bf05ac2d948d33a24b79ba56f9e37901b47386bb4474c9d",
+      "outline": "48ae261aacf94a12566874c0ee9ec0d010f56ce12c2fc22dd6af1e86a739004d",
+      "model": "6f7ab86b6e5fa7af234f69eea38440fffdfc0e2c1c4ed248d2c12f23a4a1a891",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0169462",
+      "segment": "1974000",
+      "width": 12,
+      "photo": "e47f387d03c90b14801a204cd0c315b26a279efe1bc3364f382d06ef7bb1e382",
+      "outline": "a0ad6485482d962aca8cbd6094b8196f478890eedf6216db5002affab5474fc9",
+      "model": "ba9ac4c404bef0ad9e72e4943dc8c932ad5b0e68dc46c9a887afc8ad5bb7ada2",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169566",
+      "segment": "1996000",
+      "width": 12,
+      "photo": "a702ed0753c9ec26071e32f7d55d39421fed196af14d33be1c14fd6e0a5b70c6",
+      "outline": "a5a1567abde4b1a5b246401fb2aee1e9694f8eb1e0ab53dec6b74b3718913702",
+      "model": "586f316770b03e1ec78f6582aaa5885df5eb416dfef5093f2092e9eb52b18179",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0163367",
+      "segment": "1974000",
+      "width": 12,
+      "photo": "ac8d48816dbac534a5d2b02389559f4a3a6f23fe5d43b03eab66bc3800d0ce6b",
+      "outline": "f81eba0dcab55c52896956959ee47c050ee9631e4f0c53f19726ec4dfcbe3d76",
+      "model": "eb9cf7c40bc4520408559c52acaceb2bf0453b283d7294ad3b8c8481e9b49580",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0174321",
+      "segment": "1930000",
+      "width": 12,
+      "photo": "4f3d17fe61bf584595aacb3544e98d99c36dafed6e245fd1e94d289a8a92eb33",
+      "outline": "615e907974391debe80e29d17c53c481cfa80cfd34c5f6268d1e3b992847fa12",
+      "model": "7f8ff113d2f93c2e29f579b96023a18787f910b0fcb44482fd87ba6a41c1f7a9",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0170522",
+      "segment": "1930000",
+      "width": 12,
+      "photo": "908555d8e6f04cb6f563948791793a35c4eb6f672fcc7ba2dd6b1c435543848b",
+      "outline": "141b4c1e0c27b05f6ac91a3a22b1c2343da25913486a4482ed9068614afd2b0f",
+      "model": "7422c9298ac0c5b684e22afd451360f66f6eb49d16813793cd5e1f7beb1c8184",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0164485",
+      "segment": "1930000",
+      "width": 12,
+      "photo": "c0526a6d175bc112d04fffb987bf7f84b27b7206875a93722f094fc9a998241a",
+      "outline": "18d303b58a8031bc3de12713194ec627736b75fb40c2327e3f30f34c284de27e",
+      "model": "21c7ed6020fe12f6b5f58c88eadf3a3c0d94c21a76fad8359fd96f5ead28be47",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0164603",
+      "segment": "1907000",
+      "width": 12,
+      "photo": "9ebe39f19cf297913203e345381851a18304a2bd102c200375a19787242e7f83",
+      "outline": "d51410500f60aed7f65ea62c01fce45941e412e133cb549be0f4ab97c73c42b3",
+      "model": "c0e012494e163674a1e4ae5a87788f776f231248048cb50e251d4b780cdc9410",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0174607",
+      "segment": "1907000",
+      "width": 12,
+      "photo": "50169a17d7bc72714eb62173e68786638df856a494ae4aa0072fd4ecbe4d01cb",
+      "outline": "b1fcc22e157488bf54e7e5eec5ab4e1c83fcdc4a5d8d91bee8541b43c80de5bb",
+      "model": "c9e111465d858bd4e770706a48fa308d9924b5184e9ab9fc8b0763a9a5645460",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0168490",
+      "segment": "1907000",
+      "width": 12,
+      "photo": "5cb1436ee76118e82f09802bec5434c372d8174a2b0fddfb61e093b8ac914413",
+      "outline": "80df22f7f5d5c53f80348c9b5012e72ea6209459e79a6a5ab1a37cddc176cf49",
+      "model": "286c31ea51587b2cbe1a4d863b0f0342ab220978cb26ea2576b52486e0690309",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0165525",
+      "segment": "1823000",
+      "width": 12,
+      "photo": "20f175676730dd20fab73a951b6085c0a857cfca4c8a2513731677ca32ac8534",
+      "outline": "c92a6de93827bd5314f64bf87601b87aaea4e7a56e6c2cf30e4192ee6ebeaa77",
+      "model": "f9f6f32dd3aecd29b1a5fc9bba8ff9521eca4b1c2eac862367f70c8a227a5e7f",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0168616",
+      "segment": "1767000",
+      "width": 12,
+      "photo": "ef55bfbeb4ff35cf5284c4c997248778b655b4060ad0987e47a1f0cc9e3ee4b7",
+      "outline": "cb0caed7cd3415ba1161fc9000a1cb07766011c76e958552b099e38a14f29564",
+      "model": "f9a01a4144585bb1609bace3ec098723201aa0689b6883740c1462bafe1bd76f",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0174891",
+      "segment": "1723000",
+      "width": 12,
+      "photo": "826198e3435240aa443c6bd6c63799cc3f42b1f8d25792148bcd78b7572b4208",
+      "outline": "97279ce2fbdeee7cad4a7245beea1e5f6df98e68556d1fbc75d682986bf7a8e9",
+      "model": "6b5d614c7c4fbf4f928de1a07c1de1d53eb6265ddec54768fb40f17efb4f3df5",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0166862",
+      "segment": "1611000",
+      "width": 12,
+      "photo": "1b1b683f381656d80c1e79fb69325fb54cdb464b5e9aa44c19808970e4309ef8",
+      "outline": "3b2b914abe3f2e67bd92c4b8cf81e1227a542fd71e282b912f94474066d8692e",
+      "model": "cbad1d3ada20e1c04aaec83c77ef824c0f8734837a6c65c52577fe784f9fe708",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0171565",
+      "segment": "1611000",
+      "width": 12,
+      "photo": "0e8db47928eb0a3a50462329572544b7652b3df89b944d9dd25d55170fc5e698",
+      "outline": "99f57759b40a91065f00a98614ddf5d87cdcf6ab185f5042679278b9ba96a468",
+      "model": "5d1743974122426896e5cf018d0fc394c461bf81595dd27b6c66c5027f09c0c5",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0171223",
+      "segment": "1580000",
+      "width": 12,
+      "photo": "dfdc936dfeb91dcda4168038cf581bfd04621af6ce8718a95a367dc4963452fd",
+      "outline": "2625521c5f6ed2c6ac144518aa2e961ccd50a8d5549af809232f8fe797ebdef3",
+      "model": "84bbc211261221ca2928cfa6efef9f34294d4bcd0a2d630676298e362e8dc98a",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0176298",
+      "segment": "1580000",
+      "width": 12,
+      "photo": "39df61c7f7e26bc0348964425c34e5ab276bb6ca3a1388502e3db1ab5a874342",
+      "outline": "0146b30f8f926375be1371a5cddc2582bfb614a85f1bf741b93f3addb49b3fc4",
+      "model": "2561a73d1c7ef3e987346d352aff8b58d77463651db95ad2ca34ad660524222c",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0165885",
+      "segment": "1548000",
+      "width": 12,
+      "photo": "9fd4920d43debd4a0bbb84f273d8bce1d5218e1dd209f409822ce4209845632f",
+      "outline": "61190d5e88defd45f9c1006c7461d5fb8572fca5766852ebc48ddc3d345a2906",
+      "model": "70ee6ee6217dca414ec1c6199c6b664e363d0d67ad93f50d61f98fa38eaf68a7",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0171717",
+      "segment": "1548000",
+      "width": 12,
+      "photo": "5246fd384931080f58f8c2afe746aef5401093bdddfb7c799a809ffa676b8fd7",
+      "outline": "7a2574eaa2aedd7c29a36a6931a28e0290881b7d79dac9a1f8a8f5b5307c1b97",
+      "model": "6fadb0fe5d3b6a26bb207ae1b75e2e53580b22a8e43b0a89da07fb40ab3c91f8",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0169834",
+      "segment": "1548000",
+      "width": 12,
+      "photo": "516d2de7d979531c23f2cdd3a59f0fecb3351f454d1891fe4f2a124a91a0cb62",
+      "outline": "eb53edea94fb0c188c872e59e78cbbf88864ba24438ced056cb73f1f413041d9",
+      "model": "52fbd01edb9e151cb591620db0643ebe5885586b8c32d85dfaf46a1c91ab791b",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0166186",
+      "segment": "1548000",
+      "width": 12,
+      "photo": "defcfdb46645a81e83d366145375ef6f76709aa4b35dbb28d92bbe3f91943450",
+      "outline": "7298f6f265a180fdf4ae3defe81812c5bcb20ea60a07a8cb30b308dcdc4f6879",
+      "model": "2353e51eb53fdfb4ec163f4edcdbaeaa6b7c537c445d12e707f66068a970b127",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0171126",
+      "segment": "1548000",
+      "width": 12,
+      "photo": "480f3fa21e1db846ade2f55f68dce7cfb2266c7c4970f05e3b295f7f3f64da61",
+      "outline": "d9b28c2c117436b04ef86f43fd0a42426f5c208bc0a00fedd4d43c2c46f556bf",
+      "model": "9bf071d5e510af0ca6c6faf265c59f3771c24dca9371236185d0662806abd101",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0170103",
+      "segment": "1474000",
+      "width": 12,
+      "photo": "2266b8d1e32de129e74a5803d2920c083b3fbeebd1679b7bfe780bce4bd65c68",
+      "outline": "1794cfcf4867049f8635541ae3402f69f3ae28eee5c12b3226337501cdbf09a6",
+      "model": "ad2aeaccf13af35d4c2052d2a9505978537e5cf503620fb2b56ab5dfacde73a0",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0160177",
+      "segment": "1474000",
+      "width": 13,
+      "photo": "b716dee8200f92607d7638960550fa7d9ff805943a3a9ed4ac86bb68d3861a9e",
+      "outline": "e4eaa84823e8c2da5f988bd4c067c614280a014d52c1d6a98f7e55b0d966873c",
+      "model": "cb3da6159215f72bd83d7653a6ef3e86a1e5c22ab022fbf74967566b2a189f66",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0172742",
+      "segment": "1474000",
+      "width": 12,
+      "photo": "3034b8737097fff59d8606eee77f4954f81626c7a08ae75b2dd4dc454d14da5e",
+      "outline": "8d7cbe2f7b114e97dfd477916e4b9c25f775869b660d1fff43d9808efd8458b5",
+      "model": "2296e472c85cc949f87625e980f2d5b15039920b176a9531f9f6beccfa440c9c",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0174117",
+      "segment": "1474000",
+      "width": 12,
+      "photo": "9eded19f13ee44c6d93d66f93b95a0801ca9400a2ad6ad70e8f62a006472de70",
+      "outline": "bab3053775812d03195fcc7e18a43094eced68a92c01e947f072e1e26efd2852",
+      "model": "9f85f7e4334425ed14ac69593ca33c7ccff37d48ee78065f0cd547bc91c45815",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0171838",
+      "segment": "1474000",
+      "width": 12,
+      "photo": "46b9d20e4869ba53f73fbe35dc3d88f71e2b32931bf228f4c2b747622dfedaef",
+      "outline": "4a1c350b7b79c88c86e42e8c28d4098e39e4b69d0019bc9be24a53f86f163c3a",
+      "model": "302f63f737fc2d37221add0b075b43cb7a5f32c01f98f9bb179ffd11d422c87e",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0175457",
+      "segment": "1474000",
+      "width": 12,
+      "photo": "40b426549c004f034a1cf228ea057db208966a676a77eb3da636ba8f2c884ff5",
+      "outline": "e56f93b32284f54113e18dcee828ac22f8b9242a9dd8d37da5dbea0927bbbef2",
+      "model": "038feac4d87dac1cdff8a4ad5e97e9cec4a2b27e5b9e7f99de3f40faa71b6906",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0170677",
+      "segment": "1377000",
+      "width": 12,
+      "photo": "a2a9fb1fcfe1653c9ca06e47818dc7027a2928c593a983b15a49c6f4a990421a",
+      "outline": "900beae9473f614046d72eab31b04f2d84f3cc83ce29bc261d1081e209841194",
+      "model": "23f9e49f63b0cda3579d20de62440c687c912d928921f253a68ae759d5b43b17",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0166746",
+      "segment": "1295000",
+      "width": 12,
+      "photo": "c66df4ee2903f1fb92c4e39de754a17bf86fc5b318cc94af3f1634a25ee790fa",
+      "outline": "e2218a881decd744fd2e5b1f8bfc6598e990b3acd3db344e3cfb1f24c7048286",
+      "model": "959ca4abad1fa13f6999d883afef12ad251cd1a66d0a943d8e03bd7a3e8637c8",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0173509",
+      "segment": "1295000",
+      "width": 12,
+      "photo": "15ff04a2222760284e5342964726726bc9bbb6c0c24817d0ff207ffde1facf07",
+      "outline": "fd8908a1d9765ecff03a29292dfcde2da1bbf452cdbbf33a43642cf8ac144353",
+      "model": "9fcb6abb5bd61fe54630c22682986140d6f0284dcc6922a8b2fe8b40a4770aff",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0173508",
+      "segment": "1295000",
+      "width": 12,
+      "photo": "9a38fdab317da7946164370d8b1bf543add32aabf48c80b1f956ffc7de946c88",
+      "outline": "e1a1223fff47ed24358db0772c20b4899be7d362d023ea8b1ff52823c7aaa0c9",
+      "model": "5846ee3ea5c4139baa7dc27b19a85012fae4f1fdd30d0a848508beb8ffe90548",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0165439",
+      "segment": "1295000",
+      "width": 12,
+      "photo": "10e9ccbfbf5fb4321cbe943fd534349c35956fd6aef877b3777065d7555cd5df",
+      "outline": "8547a87106e7c3910492c74098273ed83737731ed9022d33ad8bf83f129539f7",
+      "model": "fe686cbff29105fa15ef1acf4cd6963426b3f63e2c57614834905d519e66aa50",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0140077",
+      "segment": "1215000",
+      "width": 21,
+      "photo": "dec1fdd7acee60418954577603b7b729ebbab71670ade33779d71cd213f69c28",
+      "outline": "6c4c1c735da3f3f620f05c4e56ff6c98739446f7054d24563a01dab819614445",
+      "model": "2cb6775bbd0371fc808480284090d83e40b196695358f6097b882c60c7851722",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0164182",
+      "segment": "1215000",
+      "width": 12,
+      "photo": "566de382bf2e744cefe9e23179eda8b16738c726aff8ca9a6447fe9d7c10b8b9",
+      "outline": "f64775f9780d9311d82bf2eb9634299d8dd33819f183fb8ce52797b9863127b2",
+      "model": "f0f486b68d847ac3af5650839c93311f3938528b097a62329e0f2019c77f8577",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0175149",
+      "segment": "1215000",
+      "width": 12,
+      "photo": "28b25650b79b66ed7a648ddde132c3e976ff380740e156eab73f233fe0a3857d",
+      "outline": "dbdf4ff600b3e8ca6d4abe413bf762ce201de8cc3e56ac5718299292c3e5c214",
+      "model": "83bbf629e38ed7e5348dcfb2e3236e0a13b5572462a6ba2df684b5092b3385db",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0161640",
+      "segment": "1136000",
+      "width": 12,
+      "photo": "3f979de4805d7fd5f4f053f70f29c8f53b9d6f347e115c306545de8ebaa60cb2",
+      "outline": "cdf39b399587995553fbacd8a356057e707b28721a9a9ab30c540c6a06e5248f",
+      "model": "b6715bf34a4bdf290dc71298d7f7a9909d56f916f6985a6cf85cf47134ade5b4",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0159289",
+      "segment": "1136000",
+      "width": 13,
+      "photo": "3514bef1a28fa0200a145508977a9f3ce8bc425fbbe2620da7101bacf9d4a672",
+      "outline": "bbdbaf1ec00f412659af37af45028f54236ae185189d69526acd9ecd85094e32",
+      "model": "b35442c35b85e206a3da6c63ef125118fa2af1d6a1884aade4704361b9eba0eb",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0169541",
+      "segment": "1136000",
+      "width": 12,
+      "photo": "319055ca7b049ea71f28d5cbb3f05c94863383b9b53e9471c1d9a742950fdb4f",
+      "outline": "51fb871b197bd3f8de74c4cd1e8a60bafb8e55e84b40149200f957a5f3628690",
+      "model": "4a7819f5be2ab02f2bfdf0500ceffbdb3c3aff686f185496e5b6838a3fcff976",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0171230",
+      "segment": "1136000",
+      "width": 12,
+      "photo": "fc51ca7a6bf01679fabf838bffca2466555e0a7dccc8bf7972548f9d3fa9bedd",
+      "outline": "7cb4cfe0dec72778ce0eb7cb96c6124c6214d4cdb859cf6dad4b1ec6ac92485c",
+      "model": "add46880d5ce8519e8d592512cfa986c6c546d1a3806d2180b2abf79604e1e16",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169631",
+      "segment": "906000",
+      "width": 12,
+      "photo": "267777de9794d38b16dac71611f53aa5e68d0a36dc3c706c784098fd0d751e29",
+      "outline": "3c58a64b461dc1a87ed625df75a5045e21e72067c799c3db8acec5cbdc0cfb53",
+      "model": "7b906891feccfd89dd3f0bf8b81742debeda36862b47307cbe38ab9a7e83141f",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0175437",
+      "segment": "906000",
+      "width": 12,
+      "photo": "dfe1ad7af4aee29cec52206a555729ff4b8ee3b1ee5d72af6e2b8a82f04c7b69",
+      "outline": "05e7c46f7f2747e7240a40b59fdc92ca1589ec492d19a7fbcc095568526a8ff2",
+      "model": "3c67303965aa75312bed3dd852eb32e3c8d885f65690a6321ac79860d331303e",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169205",
+      "segment": "906000",
+      "width": 12,
+      "photo": "07a5beda249f96be3787fc3eef3054d7f658f16c81bf70bfbbd64baffc84a489",
+      "outline": "504b1f6711353171fb4c20e5887f810f74d49acfd6a51bc96ed8a5edcc80ecd3",
+      "model": "7fd832be6748ccbcda68b73525904e2c7176d51afa02981e5411d25511b7210e",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0167602",
+      "segment": "831000",
+      "width": 12,
+      "photo": "8835cbc757d6224637872dbd94289dff32d1430fed3795bfb65399c308f357a5",
+      "outline": "124bb8295f8c269e6dd392c2d3f01dd2ef21f1d1a4bee7dde00434c33ad49a9e",
+      "model": "6c0b7225336e3a4bf56fb709f965dbca9d1956df574ec3d0044358371c6a3b69",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0172451",
+      "segment": "2335000",
+      "width": 12,
+      "photo": "13eb97af68e83fbbab329517f69e74790c76fdbb60f4a2dbb867685143923d1f",
+      "outline": "c3884de723e59731cd0e4dae63f04897de4290339ab3b8816739b701d9912f23",
+      "model": "5fcbe123b386df52ffa49088b394bd309bc55bd884a0bffb2b11e2baf67ae708",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169597",
+      "segment": "674000",
+      "width": 12,
+      "photo": "78880c4ab38c4179f5fe608d0e41eb13b15df8d92f20aafcbaa79ced9f65b79b",
+      "outline": "7e90e1fd4ef44e055a38416f2d215b8130bd369ab0759b07bf78d9e8dd96cae6",
+      "model": "5b8527116415436f7f490c3d78b98918f4631e2bea5c852b312698ae181772a4",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0172937",
+      "segment": "674000",
+      "width": 12,
+      "photo": "e0fa727fa9c98da77ac855d56f27753cfcf59b3738ba3ebb779ecd8b679ae30c",
+      "outline": "63c23d42fa2861bd9c446a4f42004c64a01f826a9e23444af1b5310a3f5c7b01",
+      "model": "98e2fda3b7e6d994b6339390a1d4058043ff3425d829683170dbaf1f24872871",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172182",
+      "segment": "523000",
+      "width": 12,
+      "photo": "4235b4e6e4fda04103fd09cff367e4500bb0f9a855486cb27796eb0656c238ed",
+      "outline": "b107e8a94d4804772b31f3804ad219fba1378d8fa4241efe51a827d0c4632fbc",
+      "model": "c207a61938e9f8d4ee5e2f14edaa64f6f01bdee545c8cb41091faa2deebe7a68",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0169304",
+      "segment": "523000",
+      "width": 12,
+      "photo": "f82866ecff6cfff7ba03d02705660072b9178c24e422045cd5f00a61caef33a6",
+      "outline": "3b42cdf853694567c632e6b15b7b3e72522f0a7cdeb1c22b7d2fb5d70b9d43c3",
+      "model": "4140fbaa242095ac128d454fdfebf82dbbe933859a1a2c5673e9522bb17abddd",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0175547",
+      "segment": "2328000",
+      "width": 12,
+      "photo": "6143284bd69920c3e0856390c4382f90576f70649e9664a83496c1b0f670b9c8",
+      "outline": "55f8455402fa3db8b849eb64884b18160ef181bd4ca1b653ff4d9cf6d45f46d9",
+      "model": "cddb742c95ba81b7cc6577396c93c702d6d093955613b17569f354462c6dd0ea",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0172246",
+      "segment": "496000",
+      "width": 12,
+      "photo": "342a051766121c6668663959ca2476ab4595ad63c813ee45e91655f6e1b23d02",
+      "outline": "09cef86bf673151ae5a0fd5008c6bfca3d5eb1531613754807ec6b98d4d4a536",
+      "model": "6d5465b3d3d3e87e4618e397cd98ea2b97f0e9de9fe4188c06424696b0b0382d",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0166919",
+      "segment": "466000",
+      "width": 12,
+      "photo": "303ec35660d98c608c5afe76287185da2234ba7d3faa3f4d296507304dc9b69f",
+      "outline": "c1b2c53cea1f1088966aad3e4cc2bad5bb35bbe9a144d886d2239d3c7dc34ade",
+      "model": "d34d237b4f20eb43fea054e00d2c1a38bde47f3288fbe388e876cacb07907d1e",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0176192",
+      "segment": "2326000",
+      "width": 12,
+      "photo": "53c87695f9fe187080a2566c488798c7d4f7cdfda45b3a40626b14c26419eceb",
+      "outline": "e309a663878a98dfa08797c22c13730756d659919c89a43c5ce4f2bdbc21d79e",
+      "model": "4fa79bc1fa7caa9ff87981bb6993c83df55c1d6fa47d2621ba344ec61e183941",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0163081",
+      "segment": "427000",
+      "width": 12,
+      "photo": "7af6290216e557aa124aab716fdb99c6a0de00031b569b537265fdd835c8f014",
+      "outline": "2196fbcf4d86297fb6b865846e7032935037a732dee496a513fbaf58a8db8dd4",
+      "model": "244e4204b5f8e8f8475ba995907ecf23ca0814552a37ad932ee52692d090db7a",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0175515",
+      "segment": "2324000",
+      "width": 12,
+      "photo": "2c724dbb62b5fc124184c0ea38525ea9362823edd7dbcd853d9eb73e90b82518",
+      "outline": "ec63786a560cb0e24ef8facd022309dec2f0ec4d54fa78afde9e7c1253274e95",
+      "model": "8c16020d0aea5505cbb22b96d96481ceb65a12dea7af2c7720fa2c5e1f666485",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0163628",
+      "segment": "2323000",
+      "width": 12,
+      "photo": "a0a63bf82d97756d773524451d0867f4f85e36a5831f75dd77c6deabbfc8590f",
+      "outline": "d76324ef5f1052badd21a2b76d30916a5c89764b3f5c06e467da5289068d9498",
+      "model": "5c6707b14e20fb60f1b38cea116c75cb6af55ed08b79cc3ba314f9a09b35fc4d",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0168687",
+      "segment": "2322000",
+      "width": 12,
+      "photo": "582a82875c639189de20e91d9abcadba9a96614e6047c8b77656723dc7f8a1ab",
+      "outline": "9ee5bb2d6e61f0fd10ce5dfae302a07f2beec7b1f3dacf2bf39ba852a7422f54",
+      "model": "178e41bbe7a963ccee5791ba3ece4d197ea45adc2f76a0bad5b47c51604b3af2",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0162179",
+      "segment": "280000",
+      "width": 12,
+      "photo": "54a9d49c256a94ae3bf9806317d198b7a4ee3e777ac3c0a3b01c58a392d04c5e",
+      "outline": "927463923ecbb90b662a630247efc9d2711a33cd23e1e6d2ca1e7ca4593702c3",
+      "model": "92e983b864acb7b41dfce8ebcd90bccb7e9d060ea0e8a1e57cf5206ded39137a",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0156239",
+      "segment": "242000",
+      "width": 16,
+      "photo": "aa124c7765baf41a5d4afe3d562829d8debee2137f66ee65ccc32afa79e7fd2e",
+      "outline": "6cece103f1ca68211bdefd1388706cc1f2a69ec211fe9821c54e2035e8a8ceb0",
+      "model": "8f5ac7b8d97be8f30535b86a8f5b65d342dde4966836645d7e7685a7091b3770",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0172259",
+      "segment": "242000",
+      "width": 12,
+      "photo": "e571ab2332b2d6d0b774a38b7efaf66addf77ec3c5a5f1910e6cdfb9ddcc1b05",
+      "outline": "d34be18fb5db5917d64bb422747bc3180b4d37db1c30a07f77f452987ce480ed",
+      "model": "54d5a9bfaf90c4b19653147b1b4fc6d223d2106bb345e98e209f7240d68e48a0",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0165528",
+      "segment": "123000",
+      "width": 12,
+      "photo": "2dc8343156471ec68bf865b48ed7d3df7b368b21ce9f69f25e5951cb6a42c161",
+      "outline": "63536fe1524bf2170829486fff354a79040be0fc64676da5934741b90b132303",
+      "model": "afb7e3fcfe8f7f7868f95cd6896a6bde39c6c0f8056c77415f621e1b192e6970",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0164926",
+      "segment": "123000",
+      "width": 12,
+      "photo": "0b4e9b092179337da43c0c5bc612301407fea9ad390363fe13b3ee80d2a73017",
+      "outline": "353cba921d5b96c3bc4128de8b1a5fbd8dff2a009727402bd09fcb63dd5ea22d",
+      "model": "31a68bac4917ac719c200ecb9afd1e86a0c145660e20b4258ed80c64517c2fee",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0166258",
+      "segment": "123000",
+      "width": 12,
+      "photo": "e1c69fa580dca45b51d10410fc0a7d0c426313101eb8093a7c6f07828aa4bc79",
+      "outline": "2dc58bd00d48bb3c58c6f3ef5737d61521d816aa7f51d286dbd8f7704035ff81",
+      "model": "da3016292ff7570b61c0fb98f4914c6c92c4e4dbc256cf3eefda8a9698084544",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0165684",
+      "segment": "123000",
+      "width": 12,
+      "photo": "87b7ba7dd27bdc1be514a1b8f0ada79135d7db78be5307e2ff107a9ac387fbe9",
+      "outline": "09bfa531dff8c54e03d3589dce880a29d98a515df07755933192aec9acf70ff4",
+      "model": "dfd63223c3cc52d2516915ef6968f2789393daa5fa9843cf65dfd553c1a633dc",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0169636",
+      "segment": "2872000",
+      "width": 12,
+      "photo": "89865916738884d17e6850df29283cf2c920d0bb5db4700cc5ba4465edd72f29",
+      "outline": "d97801e3b7b08eb4ab11a45b5273d255a8e2097f51483634fcd6d3e7c68bdb14",
+      "model": "e68daf2cdbfd6d424f4cf057d2f021ae16e26c38fd2d4e4e02669aece8aef174",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0162312",
+      "segment": "2872000",
+      "width": 12,
+      "photo": "7306b93273475fd62d0586b09c56a7125ef0b3f91d02e0ebafcb71a40821b1bd",
+      "outline": "630b3c1a0d9884cbeb32f5133be09b0643be9e5e0da394b515c18d6b09b8f3cc",
+      "model": "01f55acff43e2952f9e587bb6493444acf4a3e691701b2a2e42657758e3ab667",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0166499",
+      "segment": "2872000",
+      "width": 12,
+      "photo": "297f1a48e67eb8b9e9bbb869fd3a95a6297d76ea003b1633f5a9e77db309b7ac",
+      "outline": "410113ee73b0b2e4e94f4b98061735ad7f4ef871ed2eebb920ce94e6319ff1e2",
+      "model": "aa5bee06e329748c0adbf375792251e6ce4a5c618263ceddf2ba3cec2fc7631a",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0161540",
+      "segment": "12065000",
+      "width": 12,
+      "photo": "ff4cd49611a85943962eeba1f0db77eb16a10bc4e79186e2a9cf5b1a5d4df017",
+      "outline": "9c3bf9f38ccf54a06afc5584dc9e59a5ef72cfea7e79f3cee9ff73963503f33d",
+      "model": "1535782d364fc6f8c03df224f3f860398dec60565639aeb4d7a5141bde88ddc1",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0157316",
+      "segment": "2983000",
+      "width": 12,
+      "photo": "77df1faec7f4301625d9e2527bba3b83e3b0038614d08ac6d8b912a3f9651a21",
+      "outline": "9cc68e08c220dd712758670e6a79da1dcdd62a6cb218649d19ccea62b096f181",
+      "model": "604835a27de5235bfa6560b180d2b048381a2f88b606ea76d3f0f54a8697eba9",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0126985",
+      "segment": "4276000",
+      "width": 21,
+      "photo": "1b2f14ee8963eae032a8c08e485ec9b6d3f13f3cd28790605d58c6cc2386d33f",
+      "outline": "78687dc481fecad11e1d1e0862d58d3271d30c831555c9a8978475b0fc195cf5",
+      "model": "01f3b20c46d0bb5b8b6f9fc3d58cd315a07d61b5b6f0e2a358b2bbfa421d5693",
+      "revision": "canopy-06b643768",
+      "note": "Similar roof position and overall tone at this scale."
+    },
+    {
+      "id": "0167698",
+      "segment": "4276000",
+      "width": 12,
+      "photo": "7ad72d032cac7544588245e9ba3a7774fc77899ed82171c547bc5816a3bec194",
+      "outline": "943e895bfd61a63c562eb8187dbf6afef51f1ff23aaa3624792cb1d7469fce78",
+      "model": "d6c4dc4fefe6957a780f72a054b170fdb12cd008e64855d34cf52d11e4867b8e",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0170918",
+      "segment": "4276000",
+      "width": 12,
+      "photo": "831e88521791ad408bc72f4c2f8396db21836947d633bb7019abe6bb8c68436a",
+      "outline": "357cca3d744fbe393988465080ca1e072c4fd79757bcbb3d3775b1949002ff33",
+      "model": "1893c8c73e7963729e22030a1591f5d08e1056bfc7bb0c2298d654f041f32a44",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0147101",
+      "segment": "13706000",
+      "width": 15,
+      "photo": "6232882f3b1b6d1a52657a405fc4af5da146278e1d19afca6f2410a3150c59a9",
+      "outline": "7508b6335ffcbaa2585d99d7e23bbd50bdb0f56e3327b51c7c73ddf3dc36d00f",
+      "model": "7dbdb5c1fdc2b8e8defcfe6ff4509243d66103e0a160fe8ae6da08ff705ffc78",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0168140",
+      "segment": "13706000",
+      "width": 12,
+      "photo": "e9ebd198d1552fbe24943ca014b8981d16dd779b750bbda2873a8ba20961bcb6",
+      "outline": "38fe2b6df8a8c45417ba3414c8eb2d75b650bd0f371cff2216e8ff0511d2060d",
+      "model": "4ae2394c95152d2affc92b25fbdbdc8a8648ea98c1e2bd1242bc7abc0438cae9",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0168491",
+      "segment": "13706000",
+      "width": 12,
+      "photo": "b46e5e967a3f435e2c9fbabe5f7365138d01d07966def8b9bddb97adf14d1c68",
+      "outline": "9bc0dbd12cd2566cda4bd54d258212a6f379a68bad0be3994e5e03868d85b63c",
+      "model": "8bb9c8ad596e6151403cc264ec9b5d7fb045bae5b0f572a505fff129a3bb683d",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0165583",
+      "segment": "13706000",
+      "width": 12,
+      "photo": "0f8129a436164edd931b698bc33c66d5bc6d7bb4a32b2640e3e685f286d084e7",
+      "outline": "53508939c8d25436ff23e10cc3e4d74a491ac2f2ca9bca40a7d240ff38e42c9e",
+      "model": "ff9208e2bca503450f110c40bc48c72ab2f661b3c0d0bc344530c3e6920ac1f1",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0171191",
+      "segment": "8562000",
+      "width": 12,
+      "photo": "c5568912378baaa22f686ef9542a76a9fd98e6a185836e6d247aba67237d5c3e",
+      "outline": "3d04dfc9971a7a1175eccdd179f912174310f738f8e3993744fd735773793384",
+      "model": "0536a48469b7895b96cf9b56c4ce9763ffbfea5ece8892c22cf645ce57cceade",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0170606",
+      "segment": "8562000",
+      "width": 12,
+      "photo": "186ceaea0467b95637ee614150599ebbe2fc535fe74552004f2d982c57e605d7",
+      "outline": "bc0c371fa19b1df7b4d2a3421c4420e75fec1c83deeda9b4359a45dfaf2723e5",
+      "model": "6489233bb5e2e2fcf4f4a826626437b47d084899c24d8d72557e26eeb414fb7b",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0175648",
+      "segment": "8562000",
+      "width": 12,
+      "photo": "d2e8f638ca7712333f9b2819842b5698ef68f78d7cc811c7552756ed3e7810fd",
+      "outline": "8078fb9adbce301e62a7ce0efa27694358a1d7d77d953a0520854d7236641f3f",
+      "model": "4eabbd9c6d9cc1201d794a8f11a65fb9e954898ae33bda84a01bad239fce7081",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0171741",
+      "segment": "19944000",
+      "width": 12,
+      "photo": "de86ef52d69ea8a25bc92b9c86b2511ff89984df8a383cc313cc2ae813511dd5",
+      "outline": "d70fb1ab9b99d6f95264010690becaac99367742ca4cd8934699dfd1a3911843",
+      "model": "2a5352923d7fafd24d4b7e52714e1dbabbf2452c128acc9f99f473749383006b",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0166032",
+      "segment": "19945000",
+      "width": 12,
+      "photo": "d823693fe672e58ed8a5f3dad0d933c1340b74b2745d192c46d4d7ef8e68c27b",
+      "outline": "589c948b7a98530a6fa489d632a0e4d8ce9847a847b58bf28005bf395e23efb9",
+      "model": "653b5c0e3662d159a54a66482bf69c5f808f0c4fe2b70810de0b6fb97c008079",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0172892",
+      "segment": "9471000",
+      "width": 12,
+      "photo": "23174a0ba5c744700996069a73a5bef973db4c7bbe17ee1c267e3eab9df96832",
+      "outline": "7553c2302613123b407d4a87ed7459f237bc03aee995e511e8835f184c966513",
+      "model": "7f016bee0c63db11e169d5129a9578a1edcb59f99a0a3cebcc2aae86f5c7afa8",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0148564",
+      "segment": "2266000",
+      "width": 18,
+      "photo": "9908f29becd89e94d634cd788482cc800b66a44d0fcf25bbf82be21c5469b84b",
+      "outline": "f6036141c081e6cb79b6a7fdd5a6ead99126efcc47bf8d5a863157de3e608ea5",
+      "model": "80af53ec96453ea34c47a41d2f1cf488b060ff27e5fc91cbd518b9c126155be2",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0014199",
+      "segment": "11793000",
+      "width": 25,
+      "photo": "7538242342f359ca157710cd94d3ad0ea6b728fdb15109bdb8c3023ce96646a7",
+      "outline": "565db53af725f50350c8826f88406593291a21803a3d4fac60688def8294a0af",
+      "model": "db3bb926b0e8e76e83dcd3f8b2b0995fed0db946758b7a8c44ea3c93651034c9",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0164539",
+      "segment": "12195000",
+      "width": 12,
+      "photo": "84eb94dedc4fdacab575a90aa7eba90861ebfa0e83dda3050d5c99f506597e51",
+      "outline": "6418799be80b3649ff76b4161c4b0d9530b6afc20deb8728446e091b85c67e29",
+      "model": "4b3c27836ebfe8798cb9bdb442546d3f251a9270cb4f876b68953e038f4d53b1",
+      "revision": "canopy-06b643768",
+      "note": "The marked area blends into the surrounding paving in the aerial view."
+    },
+    {
+      "id": "0172939",
+      "segment": "2065000",
+      "width": 12,
+      "photo": "2a1fbd437591a97527bde984b51715a5f5e8d744e9f82a83bafad781cd560d71",
+      "outline": "c2d54a15c5e87cc2500cd0a6115b8fb25802339a22cccf950189446c1e423616",
+      "model": "85249326655d45235ae965b804f52beee75f2461291582d83cd3ef1d907e5cc3",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0170239",
+      "segment": "2065000",
+      "width": 12,
+      "photo": "dd5477783568d393bf51c5c1dceba84c286326cfbacbdb1e752ef6110f406682",
+      "outline": "9b953d0cb8e9cfe4ba24244273db79e5bbfd3bf336637111f88024a36d22bcea",
+      "model": "a8b3af5554d304526138fd269cdf8df78791e9b4eb539d728e00657c5dd92b8b",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0174059",
+      "segment": "2041000",
+      "width": 12,
+      "photo": "d25840853174fc09c427f94ff64faed16370988df6908441a9ad75e9d1da0182",
+      "outline": "9da74c5d6bbb8b6fa27e2fa52dbb66162ea917a8b88c6dd5607aedd78c086e34",
+      "model": "5518364ee186f19e8949e69881ebb552f2e64e711058b020c0656ab33ae18fb3",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0128565",
+      "segment": "2041000",
+      "width": 22,
+      "photo": "7bf0bc44df39e9d997b78f3f7fdabf081b77337f634dc9c5c9a6f6406cbe7a6d",
+      "outline": "900a5ce9ede209c41a77e3ab1cc12c2c73bc09698f0ed304f0e1c0539d0e9e00",
+      "model": "d3a7dd9a2b74a604cd64a9d13f31abf656c31004dc4755de67e225d357a83014",
+      "revision": "canopy-06b643768",
+      "note": "Both views show a narrow strip, with finer breaks unresolved."
+    },
+    {
+      "id": "0175003",
+      "segment": "2019000",
+      "width": 12,
+      "photo": "3a8b28ae6e137d326df13aa42e893ff4b7febe5b5129e562b4976166f9ff92b2",
+      "outline": "c3c7bbf3124b4077fb535e8adb0223f30a7fa7ebd7aeec23173645770295fb0d",
+      "model": "baadcc9f6a989e98fb87b2f296cbe229e7f3a593bf506e7059108ea15b4661a6",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0166574",
+      "segment": "1997000",
+      "width": 12,
+      "photo": "0f5d1f42c839bafec0eba5a1c7f6c69214245a5d2b11d15f5f29dd27ae31b811",
+      "outline": "e6ec4d71613bfcdf792acb06d250dc6ee0d954c5eab8935b95d87b3475fc6d21",
+      "model": "1a352b7cd5f35a0c7ee8da37e1a8d378edf134e5621d3686021f4f1ae71e2d4d",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0161765",
+      "segment": "1997000",
+      "width": 12,
+      "photo": "fc4f41623367bbc0d659eb7f4ba5d4418988d3a159cf2a0f78132df48c2de913",
+      "outline": "00dd4f982f40331cc71735c3542fab9dc61f70d1c58283c5e257c0b9eff855f8",
+      "model": "a7c57178d461837d0a35a1e1b5a44bbbd3b51838ba688e12ba5884e3928a8739",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0176208",
+      "segment": "1997000",
+      "width": 12,
+      "photo": "ad5e8fa014436fe898af51d364ad3cf82a978bb0719e1b4aa4b48cfa884dec71",
+      "outline": "c36cdf63550da422f20363291206ea1b3b571b10af3d0eee79f961ec9cd86382",
+      "model": "70fd9fff726669cfca73ea5f9f76bd154c0cc65322219ecc1092d1312bad1082",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0170680",
+      "segment": "1997000",
+      "width": 12,
+      "photo": "bcdfdda3d8fbb7a27f67866c24110da4c2a549f46464a08f35c4edc391c64b5d",
+      "outline": "1bd238eadabae83edc592507a371aa6d4e50eb3599c75a6890e9b885dd3a8eb1",
+      "model": "ab751f70a4c546908c05c528788b69a53ce091b926799b4dd0637c97f3847916",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0171999",
+      "segment": "1975000",
+      "width": 12,
+      "photo": "8cdb183608f9a90714b205cdf06bde79f0aed89d75940af3c514192da3787412",
+      "outline": "d8708179c41a19e567497af747c52d6ff0b07fbcafdb7a597a882a00c5818948",
+      "model": "c6068344ab159ef53e3e305142961f125ffda0ce2f278485c0bc548bcefee640",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0164468",
+      "segment": "1953000",
+      "width": 12,
+      "photo": "822c6b3e2b606de5b07b397b91468a2d00331067b200297db88d818ebe4cb07c",
+      "outline": "032eb23a47c9dc3d2c2dcf5897e318e999a81e20fc33eb145a518764f75486a1",
+      "model": "413d85738f2cb176e885436442d209b7c9f371ce01f9322c910ab3b09891a527",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0165819",
+      "segment": "1953000",
+      "width": 12,
+      "photo": "8e206d1e10c212642e13377ed7b215a707955d033cb779acfceb6c96553c4f80",
+      "outline": "32b03bf13eb9f0d9fb96d8a1a829fe057dae06463930d47cfd46a118eff476bb",
+      "model": "4737084bb3c6e49501819b946a705250afacc9873aaed734de5eb6fa49d3b222",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0171801",
+      "segment": "1930000",
+      "width": 12,
+      "photo": "af78c99b01aedb45f2dc9e28839d065eb19fe1d83996248e22995d7c10846bd3",
+      "outline": "a8c5fb2d818938326a307c00a976d52421ae0f5ac72909fc25feb44d4a3df797",
+      "model": "d7616871b087f5967d0a0044fdb08220e8258679ca55328ace407b8c3a41edb6",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0170492",
+      "segment": "1908000",
+      "width": 12,
+      "photo": "a0753e9def2686d89690a4edaa640551caaa168388329f47c5e5f1d81170e47f",
+      "outline": "712d2ceeaeb85944613f610403cff3518168f504a74b4262cafff561c12f9a21",
+      "model": "6ad5e7a852ea5967baf6c29b638b5e6ada49eab891674c79a229e7d414d70058",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0030251",
+      "segment": "1907000",
+      "width": 23,
+      "photo": "8a743dadb807bd58813d951e92731f25a79f1b9d59a26058f5e89fe1e443cc93",
+      "outline": "b58d57171ee85900c3b82005fe8d7a2bf8a218093d5f6d3a3c165d894fa7a1a6",
+      "model": "58cd638bef8dbf5fd4b487adc0e1c82f96b6f8e3efcd13cc514b45e251f35981",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0175256",
+      "segment": "1868000",
+      "width": 12,
+      "photo": "7d126b8cd144d77ef1e29a9cf2a463c7ec2d20f0f70b6e832b0cf1600f771290",
+      "outline": "ab1a49101e6e7cc903c95b5c13ee523f175af049bc18aa7b8e7cb824dc731823",
+      "model": "7fd0c845e9389fb6065268165f9520705d55c4b8c678629800338c6ffc93b155",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0173041",
+      "segment": "1887000",
+      "width": 12,
+      "photo": "c2ad99bd53b53e61bec4602dcbacafc22af8ca0ab0d76fb602db0bfadc3db473",
+      "outline": "c8f6ff7c1dc71ad6ace4c59a3f156a2258cd299235ef24d67253db504f352dd6",
+      "model": "3bd7ffb98c63d9e573e235c38cb3124be86f4d1a79c950d38e848dea082af0b7",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0170958",
+      "segment": "1824000",
+      "width": 12,
+      "photo": "c990c65314437de54bc9f5406322fb51a5bdf2e41009f2f4bf08095814712e88",
+      "outline": "e78c45b3d0bd8cd1ef819b93cfd32bb4b86e94c6f714ef2b9cd12a4005d9851d",
+      "model": "56c80e940250de58e82264690b7da842851adbf338ed71fca2f14634145168e3",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0166730",
+      "segment": "1823000",
+      "width": 12,
+      "photo": "84e73d728d1f7e431e317232ee1d299ce353eaead3729fbc4b945ad8601a3548",
+      "outline": "b5c7982d44bc74b99c609940b2e6cae0fc8baa8d90514b13a6d85b9da66b7abd",
+      "model": "7f14c93eea6ef743eb7d51a927370b966dfa479d5a19a20cf1755c0847445453",
+      "revision": "canopy-06b643768",
+      "note": "The overall angled roof line is visible on both sides."
+    },
+    {
+      "id": "0166737",
+      "segment": "1823000",
+      "width": 12,
+      "photo": "fe3ef8bfb5dd3dbfc27b9891da672984345aa90f5da1656c217cd8caa8e91e23",
+      "outline": "7be4986b45c6dd774c8597c516c5dd48870e3ea33df6abb2e4e6d7dcef39b512",
+      "model": "cb14dc11414a915181ea140f161629fae19c92ca29a79319c6aa64a95c1b5d14",
+      "revision": "canopy-06b643768",
+      "note": "The overall angled roof line is visible on both sides."
+    },
+    {
+      "id": "0166578",
+      "segment": "1823000",
+      "width": 12,
+      "photo": "99a7108f9687611556b1b3f849bfc5ffb8c548a3e97c02a7797501c3a8aef75e",
+      "outline": "c0ed8962b1b6661baec084428075c6e680756189978e587412c23eaad26a7fc0",
+      "model": "b276b5b02eb540776d6e7a98d52cc48b22e89d35f919b3c7a62562611bac41e8",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0150138",
+      "segment": "1793000",
+      "width": 17,
+      "photo": "171095d6aa570d1d0c6630604b4ec2ed3e12003b124ed63c0fb9f8e81841927f",
+      "outline": "b1a70d6a8af203b4192b5481a1bb38cfe42e51c37ea2034f6e39adcc0f63ae6d",
+      "model": "b6038af88ffce2d15501a34380614a89241b5acf121f2488f9ab053599ca274c",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0152601",
+      "segment": "1793000",
+      "width": 19,
+      "photo": "221e7a7bb6d09a44ecdb43f7d57a5e649938ebd8732868ff57ccc4858ba4bef5",
+      "outline": "98c184c2f445322f383deee6f94e700bf06e254acca19363f89b74222e163319",
+      "model": "02c4dbd2d881164a04237ba332c65a5c4f993de26009b8f02eaa926541497f97",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0159684",
+      "segment": "1793000",
+      "width": 12,
+      "photo": "ac1b68140099c91628f0650d9110b63a1bdaabce238f750904dd617d1de398ea",
+      "outline": "56d1c1c49840c6490e0612dc8f1c03d8a51b9a30f03c1a7086b1dd74399c1810",
+      "model": "78a93d002c6a02823db1854a8e3c8a2705ad63c70aaaeb12761a168de135b53c",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0159208",
+      "segment": "1793000",
+      "width": 12,
+      "photo": "dd2a9df50a4d2d0e9dd567be7b1bcb00ff7446031043dcc4ab6ee66bf8881498",
+      "outline": "91b758187a5a01d41698a58b5387144430a70d1f43d21b45d23c8033dcb9246d",
+      "model": "84ce67d270e38d699c466a25de27fc4fb91e02dae881e48286eb8f8b04bd2df8",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0172266",
+      "segment": "1794000",
+      "width": 12,
+      "photo": "dfbae506d0cad4d32976fe085918040cd708f80e52414dcab7f7ddb1913b1e12",
+      "outline": "23cd1322e27665e5553795676f5c55eb82c7b9cac82f9ebfcebc992d3eed1dca",
+      "model": "548434583d09b1265e6da5f5d6479f083906286be6c65ad9172f428984345449",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169751",
+      "segment": "1705000",
+      "width": 12,
+      "photo": "f42ae5944e804a6ece3ee0b2f020619da70accd4d876f10228d92b46ef81b3f3",
+      "outline": "7a453c56f86280ecab5002f6c8ae9c3f85292e00a6a39cd58d12743ad930dae9",
+      "model": "95ada3581cc94beb9fa25ae6396f621be29f0c0b4ac289823a6f230e65950669",
+      "revision": "canopy-06b643768",
+      "note": "The rounded outline is discernible in both views."
+    },
+    {
+      "id": "0169752",
+      "segment": "1581000",
+      "width": 12,
+      "photo": "77e0dc343c43c9441ed5c1275e0a7fe7754fb01bac833c6e4dbe42ecc8c97882",
+      "outline": "55a3044b06f535b2091b70c47ba7971389303156192b95786437c0c2fa5501b7",
+      "model": "fa7b3801e1c0b7f50792685fc9948eddf198479a27bd0f5e509f95a937e86196",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0167265",
+      "segment": "1549000",
+      "width": 12,
+      "photo": "4e4d89210f715857a136a472e4bb34fca55d10407af05a3b922d0d2ec5032d76",
+      "outline": "e2bae494e6d0d42b3168f0df9074d91944c80a57608bc2efd1b0437d49323732",
+      "model": "6211e722d607a0ce6f167bb22bc76e9a9732fb47bb77e4da19ce433c0bb30b75",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0172050",
+      "segment": "1581000",
+      "width": 12,
+      "photo": "52cedac9b7c064cc2db9672c1e9a1b17c8358fb351311a885979bfde5808f41c",
+      "outline": "0ef6726832807e8b22d21173e2fe8d1990e890f03292798fa811ec278a1b718a",
+      "model": "26287f1147663f36952bc541d90e4ebc6385d5ab8a8ee8d6bc4e5273add603ac",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0170292",
+      "segment": "1549000",
+      "width": 12,
+      "photo": "5db3d7604151d39ebe0e18ff21d5ba5f89e8ca30f586462ae63d80edc779fb3c",
+      "outline": "e80925fd5fcc1011a319b6f9b7628cabce66de330cb3e4b37d320d6f9f6f4cf1",
+      "model": "c0d886c72b33bea1d848001632d8ffa8a353e2d4ef6d15d74961fadb5a2d2ee6",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0171836",
+      "segment": "1475000",
+      "width": 12,
+      "photo": "aecb68b326d8021d58cb90ae02d09412250bbbde75c4dfbf8f40eac6045ffa6d",
+      "outline": "44f5e5abb465349b4652fe2c4d1b3c3cceede0f7312c6117028b039dd486bf02",
+      "model": "2aa6e9bbcc4bfb4b409e6105a7a49faa5569c8e76222ba6e819f02bc0c221dad",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172319",
+      "segment": "1216000",
+      "width": 12,
+      "photo": "29f9b678fa7f235b7d6a303726e13eff6d5d64ff370f99573665461480bd5969",
+      "outline": "edd1dadc9ed213f91bb65146132fa65b767cc2f37e1d6464cfeb46fbeb301d70",
+      "model": "e88417614cb368a47eb66294589532d96f5df53df04030bc0ba2968f12caab9d",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0168556",
+      "segment": "1137000",
+      "width": 12,
+      "photo": "f90e56b983d42e25a86ae181f0a3aa5a2147b78a7ff2c19783011d124e8feb34",
+      "outline": "c76fcb109c79f95e44032b826787ab81c0b235410f0d71967d52111617f134e2",
+      "model": "74da28eca0c21516c0c9fc289cfbe375a72931b5c034958465e3da837c39c3db",
+      "revision": "canopy-06b643768",
+      "note": "A pale roof is visible at the marked location in both views."
+    },
+    {
+      "id": "0174498",
+      "segment": "1137000",
+      "width": 12,
+      "photo": "1ca9c560215c4f0432c34cd24e77094edc3621caf6d29709b064ab7189d93cc2",
+      "outline": "4faf34083dd00d37bfa95088b06bd36b87d027e1ff58ad4c79ea4425e8d9fe2a",
+      "model": "5136e2d4582d92b78c4907c82d8604795d972eb3c6fddb4f444dfe46b1b6635e",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0173367",
+      "segment": "1137000",
+      "width": 12,
+      "photo": "211f159449755ac64111d38e07c81faa64eaeb9fc4aa176520e2a209c529f7d7",
+      "outline": "f2bd6bcae87020f69ba7011a9e244620a8871a354af4c06c6eb445a199090c89",
+      "model": "326790e8d23cc86cd87aa4e393022350d3c65806a59522288b9d8c29a826e786",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0169191",
+      "segment": "1003000",
+      "width": 12,
+      "photo": "4bcf0e54025d2fefed36fe683f96c00d8542fa6e649ef5619d535e095f71ccd4",
+      "outline": "2d6ef00b5d4e1e239d9597d7e8d888b30b07b10ea8eb728337f6c2cd9574a768",
+      "model": "234a296f54abbfb891b72b4b70d62ef2ca712727623f7de197023e043a92bdc2",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0173499",
+      "segment": "906000",
+      "width": 12,
+      "photo": "3d22ad6c1153d59dd4f8921c2c0dd11151e4cbb5f3cf3b34cc5360c4a54f9cc2",
+      "outline": "c7259cef5542924212c5d79a7cc0e53ba88e21e3500280b4e0b5e1b6654713dc",
+      "model": "2804fff47769dd3b3ca2770e41998bed8646c6535ec8bc23a7ef61f24f8086d9",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0175673",
+      "segment": "906000",
+      "width": 12,
+      "photo": "3cf9143bac26018026377ce14c8e556213f980297481fe36bf1090cdd9cd7f1f",
+      "outline": "04c31c7dfaeb085ede0f4debd585313abb6f2323345c73797f29e2f56794b304",
+      "model": "60da44c37a79645cbd6708b0a7bbd92b8999638be255c59d68b880a62d589f3d",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0119093",
+      "segment": "754000",
+      "width": 22,
+      "photo": "a6ebedc6cc80842d968c1b421cf9d2cb5647c6ad365209771bb1a78d3a2681cf",
+      "outline": "e0a0b1f782de3f1efab01b649993c13ac29d253093892a30105f5c9e28e06850",
+      "model": "fba47cedae4c94ddd5d91fa7ea8fcbc341480d32cc3b417f5ed0eba2fa797b8e",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0159676",
+      "segment": "5962000",
+      "width": 12,
+      "photo": "56c1710f922564ed35d5d57ab71af325acd549ba15f82e2f2086a327bec5fda8",
+      "outline": "6f32dcbca022ae3e15e54a00e0e14e33aa1fb7a4532ac83b311e5452e8197f08",
+      "model": "924cefe206f3cf286720820acf3edf02efc077f9112ff79e8f70f11d6781e9d2",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0168187",
+      "segment": "466000",
+      "width": 12,
+      "photo": "3f4f1c38cd1641dfee4fa2877db26e064c4bb8ec7b2b197cf5a8e00fe953f2aa",
+      "outline": "988a7f12c449c0dea620a0cfe3fbd91e971e526a5841d72fb7315dd6efb0b51e",
+      "model": "a28e1b12ab60194638e39a4e6ca5ab5b03ae6cd724daabbed8461d25c9782cd5",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0163169",
+      "segment": "466000",
+      "width": 12,
+      "photo": "d61c2799e498a86eb2e33a506aa527a32b3d4f13517950e6e06425b88cb867e0",
+      "outline": "9964b89fd6d65a4b09ecafaab4db1116e407e70dc77da271c1cbc6e77a1bcbbc",
+      "model": "6fe4beca435b2bfa0b6df3a61c505eb755a77aca52ae3a7b67dd48e7139a1406",
+      "revision": "canopy-06b643768",
+      "note": "The game roof looks darker than the aerial patch."
+    },
+    {
+      "id": "0159584",
+      "segment": "466000",
+      "width": 15,
+      "photo": "070f4524703620fc41eac819626dbd2702316243b77fe54c752b45af94427f2a",
+      "outline": "d1e121c2ae7abbb8f107986c564742594b5700895c50a62c8b2b193ba2119a56",
+      "model": "74b816b86d7743781dac79454106ad7f0b9db225c3c90b22ae8143ff19842dd7",
+      "revision": "canopy-06b643768",
+      "note": "Separate roof sections or extensions are difficult to distinguish on the game roof."
+    },
+    {
+      "id": "0167038",
+      "segment": "466000",
+      "width": 12,
+      "photo": "f3456e2b3100caae01ef1c9a036754090bb30a91a682df5e14aa8d7cbbd15bcf",
+      "outline": "6db4ae71cd9caf1d7c1ea97f0441e78e2174c67ad806b782068537f43bab3f66",
+      "model": "df44d9e2f9ff50bdf79748d6afd57533e48c48769800c23cca8bcb1876c336e1",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0169455",
+      "segment": "466000",
+      "width": 12,
+      "photo": "809a45d78211153f1af3372392ec119ee071e6c2a8252467b7d9867c657a7b60",
+      "outline": "7c1c86c7d62385c262a757c1bc1c0f6b9d18e987b5ce3bf5ec0e89ba8f50b709",
+      "model": "aee94f039af55add0cd39d05bbcbf916517bab3fffe20ae0ad7bc8c377318e9d",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0175260",
+      "segment": "466000",
+      "width": 12,
+      "photo": "adaf82864e910a723819c1146b37f2f85e69974c885507eaf76b7c4a3e12353c",
+      "outline": "437f8f3e8787ad84d6329c96d1eed9acac1abe9c8341cc791e94eba4acc84373",
+      "model": "54f2fafcc8ab9450d6f8d35ee1b2ec0011c5282d118362c4d080151b93b1023e",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0162149",
+      "segment": "466000",
+      "width": 12,
+      "photo": "a487009a08912cdbb23d894434cb9d7b6cb9c8523248ff0108035321a8b2ea2b",
+      "outline": "a3422c6ace85c4751fcd19c40aa1a1ff1eaddf9c653aa3fc5b64e5ab5ec269fd",
+      "model": "99803637311cb2f9ba726db68878652cf7716b052267b79e54a090c295e4041c",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0167622",
+      "segment": "427000",
+      "width": 12,
+      "photo": "d73bf42d48cc9e3fc0f1f0bf388504dbb597d47d0b4475d5b542cfda1a9dfdc0",
+      "outline": "2ac2d63a00b4718c0f4e77024c8ea0ab77897f91510a4aae0645c468e368a2f0",
+      "model": "9a91c102894bda4e6424fa7e0ad2950ea6705028c6752c2a0aa238940f3cf435",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0166714",
+      "segment": "427000",
+      "width": 12,
+      "photo": "65f4a1e7c0f2d431981109f803a6646ddc653e19239c21dd003c731a38421893",
+      "outline": "8c4dce2279aecace4c19e89e1abbfd961fc2efaae1b719550568714099b523c7",
+      "model": "121d9310c5428c702067ebbcd8d15932500ba345049588376c8c551c3ef58ec1",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0171810",
+      "segment": "427000",
+      "width": 12,
+      "photo": "6976e03bc6f45a8f3f990b5316002712d0adfc3d69ab402e34ccbe6612dfff4a",
+      "outline": "6232d77e0f7c6b0b08e331ff5c31546e11f2b436b74b167464ffc7a8402455d6",
+      "model": "4bd30336249d2613ba37ce79f73f8b103abea47d39d7bef56e61b42df92af652",
+      "revision": "canopy-06b643768",
+      "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0172641",
+      "segment": "391000",
+      "width": 12,
+      "photo": "7379107c0887822d448fa1d907c899c83a0398d4eeff14359739cf7f8d11e805",
+      "outline": "ff1434d06309f0dd28f2d9d16e5cae1ed8f75fb7e310dbd2d1bc84f808f6eaf8",
+      "model": "28cacdfc05f4051b8bcec55dbb5c2bba33a0fac09494ce63c634789ad690d2e8",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0173854",
+      "segment": "391000",
+      "width": 12,
+      "photo": "5514d0785ccec5afe6acdd4976afa06abb33be275d0f80c8959fdcbc83390fcd",
+      "outline": "33180530780afa0006877d041ed32bb33fbd8e79d02d9e9a94390bcb36796595",
+      "model": "6890b3234f82e2ac8d77ffd36bd65dd46b480334de015651e217ee7cf83b997f",
+      "revision": "canopy-06b643768",
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+    },
+    {
+      "id": "0166647",
+      "segment": "391000",
+      "width": 12,
+      "photo": "3b4b650ee126e7e918e0c15724dff6a6c5c18fa78ddc0b5e4c892ef55500606b",
+      "outline": "c5610e3419c0c218115dce52391ea12419ce1a3fe2ddcaf8dad298641398dad1",
+      "model": "a2df2fb40b95bc42971f0bb3ae919755691e32b7aa63df364e5aca599ae2be29",
+      "revision": "canopy-06b643768",
+      "note": "The game roof appears more uniform than the aerial patch."
+    },
+    {
+      "id": "0164799",
+      "segment": "354000",
+      "width": 12,
+      "photo": "fb6863a2c3b588ecf9e045dbf59965d82e507f85082810dbb1f5152c0e0c5469",
+      "outline": "f7117590aab6302a0c0c622922c0c5ea078ca463f43fecc5cb6e18c777beac7b",
+      "model": "5bc79dd3913d503059aa22ed5c72acbabba94fdb21cb680bf08f452180409f36",
+      "revision": "canopy-06b643768",
+      "note": "Vegetation or its shadow obscures the aerial footprint."
+    },
+    {
+      "id": "0173295",
+      "segment": "7539000",
+      "width": 14,
+      "photo": "7fbfbbd831f8556e832a8bb021c951774a3590a3afd3c12582919ba5d59a81cf",
+      "outline": "22df78becf89b2ebe7c10bae29e6e74d2efb309f705ccde1af8b37b7e338d272",
+      "model": "f99c2bb10c0e4cbb3720cd255a58e842944f9bebead9cb3b16ec6f32c332eec9",
+      "revision": "canopy-06b643768",
+      "recheck": {
+        "revision": "separate-nested-roofs",
+        "model": "71bfc7f25e6be2aa64d75ef9d0393a87799d1789e318f14dee7d07cf33280962",
+        "note": "Darker gray ring around a pale center. The small inner roof is still too pale."
+      },
+      "note": "A pale center with a dark spot in the aerial image. The game has a brown outer ring and a flat pale center."
     }
   ]
 }

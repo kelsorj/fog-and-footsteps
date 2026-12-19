@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-19",
+  "source": "USDA NAIP 2022 via California Department of Fish and Wildlife",
+  "baseline": "06b643768",
+  "comparison": "ea627730b roof colors and one corrected tile (-23_5) for nested roofs",
+  "tiles": 2197,
+  "pixels": 27905830,
+  "minimumSamples": 9,
+  "method": "Absolute error of mean RGB channels per site on a 0–255 scale. Arrays give baseline and revised values. Percentiles of change are 0, 10, 50, 90 and 100. Other map changes, including retired footprints, affect the city comparison.",
+  "city": {
+    "samples": 168435,
+    "lower": 21930,
+    "higher": 461,
+    "same": 146044,
+    "mae": [
+      13.245,
+      4.92
+    ],
+    "median": [
+      3.781,
+      2.949
+    ],
+    "deltaPercentiles": [
+      -139.67,
+      -38.83,
+      0.0,
+      0.0,
+      72.25
+    ]
+  },
+  "added": {
+    "samples": 21792,
+    "lower": 21697,
+    "higher": 0,
+    "same": 95,
+    "mae": [
+      67.249,
+      2.822
+    ],
+    "median": [
+      66.942,
+      2.17
+    ],
+    "deltaPercentiles": [
+      -139.67,
+      -102.79,
+      -64.26,
+      -24.84,
+      0.0
+    ]
+  },
+  "other": {
+    "samples": 146643,
+    "lower": 233,
+    "higher": 461,
+    "same": 145949,
+    "mae": [
+      5.219,
+      5.232
+    ],
+    "median": [
+      3.098,
+      3.105
+    ],
+    "deltaPercentiles": [
+      -98.8,
+      0.0,
+      0.0,
+      0.0,
+      72.25
+    ]
+  }
+}

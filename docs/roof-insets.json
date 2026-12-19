@@ -1,7 +1,7 @@
 {
   "source": "https://gis.wildlife.ca.gov/images/rest/services/Base_Remote_Sensing/NAIP_2022/ImageServer/exportImage",
   "credit": "USDA NAIP 2022 via California Department of Fish and Wildlife",
-  "method": "1 m samples inside offsets of 0.5 m and 1.2 m. One estimated RGB per roof.",
+  "method": "1 m samples inside offsets of 0.5 m and 1.2 m. Excludes nested footprints. One estimated RGB per roof.",
   "original": 148020,
   "screened": 26691,
   "results": {

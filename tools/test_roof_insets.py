@@ -24,6 +24,18 @@ class RoofInsets(unittest.TestCase):
             self.assertEqual(sample(shape, {}), ("additional tint", 0x787C82))
             self.assertEqual(sample(sh.box(0, 0, 8, 2), {})[1], 0)
 
+    def test_taller_nested_roof_cannot_tint_the_outer_ring(self):
+        outer = sh.box(0, 0, 12, 12)
+        inner = sh.box(2.5, 2.5, 9.5, 9.5)
+
+        def read(x, z, cache):
+            self.assertFalse(sh.intersects_xy(inner, x, z).any())
+            return np.tile([106, 111, 110], (len(x), 1))
+
+        with patch("roof_insets.sample_image", read):
+            self.assertEqual(sample(outer, {}, [inner]), ("additional tint", 0x6A6F6E))
+            self.assertEqual(sample(outer, {}, [outer])[1], 0)
+
     def test_unsafe_interior_and_unstable_edges_are_rejected(self):
         for color in [[35, 38, 32], [72, 101, 68], [251, 250, 251], [90, 173, 195]]:
             self.assertEqual(estimate(np.tile(color, (33, 1)), slice(None))[1], 0)
