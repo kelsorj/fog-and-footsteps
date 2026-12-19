@@ -15,7 +15,7 @@ export function fitsRoof(shape: RoofProfile, p: Point[], grade: number[]) {
   return p.every(([x, z]) => shape.points.some(([a, , b]) => a === x && b === z))
 }
 
-export function pitchedRoof(b: Batch, shape: RoofProfile, color: number, wall: number, trim: number) {
+export function pitchedRoof(b: Batch, shape: RoofProfile, color: number | V, wall: number, trim: number) {
   const base = shape.eave
   const points: V[] = shape.points.map(([x, rise, z]) => [x, base + rise, z])
   const uv: Point[] = points.map(([x, , z]) => [x / 6, z / 6])

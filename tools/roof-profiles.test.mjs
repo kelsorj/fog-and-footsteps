@@ -111,3 +111,37 @@ test('Flat roof measurements respect the original lot, terrain, pitched roofs an
   assert.equal(seen.size, Object.keys(flat).length)
   assert.ok(report.medianAbsoluteErrorMeters.after < report.medianAbsoluteErrorMeters.before)
 })
+
+test('Surveyed roof tints survive batching on pitched and flat surfaces without clipping', async () => {
+  const server = await createServer({
+    configFile: false, server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  try {
+    const { Batch, roof } = await server.ssrLoadModule('/src/geometry.ts')
+    const { pitchedRoof } = await server.ssrLoadModule('/src/roofProfile.ts')
+    const { roofTone } = await server.ssrLoadModule('/src/roofTones.ts')
+    const table = new Uint32Array([1, 0x464646, 2, 0xeeeeee, 3, 0xffffffff, 4, 0])
+    const fallback = 0xabcd01
+    for (const id of ['3', '4', '5', '1.1']) assert.equal(roofTone(table, id, fallback), fallback)
+    const dark = roofTone(table, '1', fallback)
+    const light = roofTone(table, '0000002', fallback)
+    assert.ok(light[2] > light[1] && light[1] > light[0] && light[0] > 1)
+    assert.ok(dark.every((v, i) => v > 0 && v < light[i]))
+    const batch = new Batch(null, {})
+    roof(batch, [[1, 1], [4, 1], [4, 4]], 3, light, 'roof')
+    const shape = Object.values(profiles)[0]
+    pitchedRoof(batch, shape, light, fallback, fallback)
+    const surface = batch.surface('roof')
+    assert.equal(surface.rgb.length, (shape.faces.length + 1) * 9)
+    for (const [i, value] of surface.rgb.entries()) assert.equal(value, light[i % 3])
+    const data = readFileSync('public/world/roof-tones.bin')
+    const pairs = new Uint32Array(data.buffer, data.byteOffset, data.length / 4)
+    for (let i = 0; i < pairs.length; i += 2) {
+      const tone = roofTone(pairs, String(pairs[i]), fallback)
+      assert.ok(tone.every((c) => Number.isFinite(c) && c > 0 && c < 7))
+    }
+  } finally {
+    await server.close()
+  }
+})

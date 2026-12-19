@@ -1,4 +1,4 @@
-import { loadPairs } from './roofTones'
+import { loadPairs, roofTone } from './roofTones'
 import {
   aerialHeight, aerialWidth, frameWidth, frameHeight, focal, gridCos, gridSin, horizon,
   surveyBuilding, type SurveyRender,
@@ -1489,17 +1489,23 @@ async function boot() {
     network(),
     R.init(),
   ])
-  const [heights, facades, clearance] = await Promise.all([
+  const [heights, facades, clearance, tones] = await Promise.all([
     elevation(district.grid, 'heights'), loadFacades(finish), loadPairs('./world/wall-clearance.bin'),
+    loadPairs('./world/roof-tones.bin'),
   ])
   const walker = new Walker(heights)
   const parts = await Promise.all(district.tiles.map((t) => tile(t.id, finish, walker, city)))
   el('status').textContent = 'Building the streets…'
   await new Promise((resolve) => requestAnimationFrame(resolve))
   ambientShade(parts, finish, heights)
+  // The survey assigns numeric IDs to the final ring for two repeated IDs.
+  const cores = parts.flatMap((t) => t.buildings)
+  const surveyed = new Map(cores.map((b) => [b.id, b]))
   for (const part of parts) {
     const b = new Batch(heights, finish)
-    architecture(b, part.buildings, walker, facades, clearance)
+    architecture(b, part.buildings, walker, facades, clearance, (item, fallback) =>
+      surveyed.get(item.id) === item ? roofTone(tones, item.id, fallback) : fallback,
+    )
     groves(b, walker, part.trees)
     b.build(city)
   }
@@ -1513,8 +1519,9 @@ async function boot() {
     walker,
     finish,
     transit,
-    parts.flatMap((t) => t.buildings),
+    cores,
     clearance,
+    tones,
   )
   bridge(new Batch(world.terrain, finish), city)
   const street = new Batch(heights, finish)
@@ -1524,6 +1531,32 @@ async function boot() {
   street.build(core)
   if (window.parent !== window && location.search === '?survey-frame') {
     renderer.setPixelRatio(1)
+    // Isolate the automated overhead captures from play and the street camera.
+    if (import.meta.env.DEV && location.hash === '#tiles') {
+      const top = new T.OrthographicCamera(-125, 125, 125, -125, 1, 910)
+      top.up.set(0, 0, -1)
+      renderer.shadowMap.enabled = false
+      renderer.setSize(500, 500, false)
+      const surveyTile = async (key: string) => {
+        if (!/^-?\d+_-?\d+$/.test(key)) throw Error('Invalid tile')
+        const [x, z] = key.split('_').map((n) => Number(n) * 250 + 125)
+        await world.loadOverhead(x, z)
+        world.tick(x, z, sun, 0)
+        if (!world.loaded.get(key)?.near) throw Error('Missing detailed tile ' + key)
+        const fog = city.fog as T.Fog
+        fog.near = 1050
+        fog.far = 1500
+        const y = world.terrain.at(x, z)
+        top.position.set(x, y + 450, z)
+        top.lookAt(x, y, z)
+        sun.position.set(x - 114, y + 138, z + 68)
+        sun.target.position.set(x, y, z)
+        renderer.render(city, top)
+        return canvas.toDataURL('image/png')
+      }
+      Object.assign(window, { surveyTile })
+      return
+    }
     const view = camera.clone()
     view.aspect = frameWidth / frameHeight
     view.fov = T.MathUtils.radToDeg(2 * Math.atan(frameHeight / (2 * focal)))

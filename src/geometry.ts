@@ -99,7 +99,7 @@ export class Batch {
   }
   triangle(
     key: string,
-    c: number,
+    c: number | V,
     a: V,
     b: V,
     d: V,
@@ -111,7 +111,7 @@ export class Batch {
   ) {
     const m = this.surface(key),
       i = m.xyz.length / 3,
-      r = rgb(c)
+      r = typeof c === 'number' ? rgb(c) : c
     m.xyz.push(...a, ...b, ...d)
     m.uv.push(...uv[0], ...uv[1], ...uv[2])
     m.rgb.push(...r, ...r, ...r)
@@ -230,14 +230,15 @@ export class Wall {
   }
 }
 
-export function roof(b: Batch, p: Point[], y: number, c: number, key = 'flat') {
+export function roof(b: Batch, p: Point[], y: number, c: number | V, key = 'flat') {
   const coords = p.map(([x, z]) => new T.Vector2(x, z))
   const m = b.surface(key),
-    n = m.xyz.length / 3
+    n = m.xyz.length / 3,
+    tint = typeof c === 'number' ? rgb(c) : c
   for (const [x, z] of p) {
     m.xyz.push(x, y, z)
     m.uv.push(x / 6, z / 6)
-    m.rgb.push(...rgb(c))
+    m.rgb.push(...tint)
   }
   for (const [i, j, k] of T.ShapeUtils.triangulateShape(coords, [])) m.index.push(n + k, n + j, n + i)
 }

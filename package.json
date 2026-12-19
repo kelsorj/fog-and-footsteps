@@ -35,6 +35,7 @@
     "survey:low": ".venv/bin/python tools/low_survey.py",
     "survey:sides": ".venv/bin/python tools/side_survey.py",
     "survey:roofs": ".venv/bin/python tools/roof_survey.py",
+    "survey:render": "node tools/render-tiles.mjs",
     "survey:parcels": ".venv/bin/python tools/parcel_survey.py",
     "survey:entries": ".venv/bin/python tools/entry_survey.py",
     "survey:stories": ".venv/bin/python tools/story_survey.py",

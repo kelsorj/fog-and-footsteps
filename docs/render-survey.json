@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-19",
+  "reference": "USDA NAIP 2022 via CDFW, projected 1 m overview",
+  "source": "https://gis.wildlife.ca.gov/images/rest/services/Base_Remote_Sensing/NAIP_2022/ImageServer/exportImage",
+  "before": "ccdcd3a9b",
+  "after": "First citywide roof color calibration, including Nob Hill, before the 28th Avenue shops and any subsequent replacements",
+  "method": "Detailed game tiles, half-metre game pixels, no fog or projected shadows. Sample the 1 m grid at least 0.5 m from footprint edges. Compare mean visible RGB within each footprint to the aerial mean. Each site has equal weight. The error is the mean absolute channel difference on a 0–255 scale. This is a calibration check against the same imagery that supplied the roof colors.",
+  "limits": "Overlapping lots, changes since 2022, trees, shadows and parallax affect these scores. Pixel changes can extend across an adjoining footprint. Do not use as a count of verified buildings.",
+  "tiles": 2197,
+  "footprints": 176347,
+  "interiorSamples": 27905830,
+  "oneToEightSamples": 7667,
+  "pointOnly": 245,
+  "missing": 0,
+  "allScored": {
+    "scored": 168435,
+    "before": {
+      "mean": 53.32,
+      "median": 51.86,
+      "p90": 65.83
+    },
+    "after": {
+      "mean": 13.22,
+      "median": 3.77,
+      "p90": 49.21
+    },
+    "closer": 143961,
+    "unchanged": 24462,
+    "farther": 12,
+    "fartherByAtLeastOne": [
+      "0016004"
+    ]
+  },
+  "usingCalibratedTint": 147012,
+  "calibratedScored": {
+    "scored": 143554,
+    "before": {
+      "mean": 51.16,
+      "median": 51.32,
+      "p90": 61.46
+    },
+    "after": {
+      "mean": 4.11,
+      "median": 3.01,
+      "p90": 9.04
+    },
+    "closer": 143553,
+    "unchanged": 1,
+    "farther": 0,
+    "fartherByAtLeastOne": []
+  }
+}

@@ -836,9 +836,12 @@ export class CityWorld {
   private flatRoofs: Record<string, number[]> = {}
   private stories: Uint32Array = new Uint32Array()
   private tones: Uint32Array = new Uint32Array()
-  private clearance = new Uint32Array()
+  private clearance: Uint32Array = new Uint32Array()
   private wide = false
-  static async load(city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[], clearance = new Uint32Array()) {
+  static async load(
+    city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[],
+    clearance: Uint32Array, tones: Uint32Array,
+  ) {
     const [
       info,
       relief,
@@ -850,7 +853,6 @@ export class CityWorld {
       waterfront,
       spaces,
       tracks,
-      tones,
       uses,
       shops,
       stories,
@@ -872,7 +874,6 @@ export class CityWorld {
       read<WaterfrontData>('waterfront'),
       read<SpaceData>('open-spaces'),
       read<RailData>('railways'),
-      loadPairs(url + 'roof-tones.bin'),
       loadPairs(url + 'parcel-uses.bin'),
       loadPairs(url + 'shopfronts.bin'),
       loadPairs(url + 'stories.bin'),

@@ -1,7 +1,7 @@
 import { blockingRoofs } from './wallClearance'
 import { projected, type Facades } from './facades'
 import { panel, photoKey } from './photos'
-import { Batch, Wall, choose, random, roof, white, type Building, type Point } from './geometry'
+import { Batch, Wall, choose, random, roof, white, type Building, type Point, type V } from './geometry'
 import { cell, sign } from './materials'
 import type { Walker } from './physics'
 
@@ -146,6 +146,7 @@ function front(
 
 export function architecture(
   b: Batch, list: Building[], physics?: Walker, facades: Facades = {}, clearance = new Uint32Array(),
+  roofColor: (item: Building, fallback: number) => number | V = (_, fallback) => fallback,
 ) {
   for (const item of list) {
     const { p, id, base } = item
@@ -167,7 +168,7 @@ export function architecture(
     const highrise = !physics && top - base > 35
     const style = id === '0000769' ? 0 : id === '0001729' ? 1 : Math.floor(r() * 3)
     if (physics) physics.wall(p, base - 6, top)
-    roof(b, p, top, choose([0xaaa8a6, 0xd3ccbf, 0xe2deda, 0x888c8f], r), 'roof')
+    roof(b, p, top, roofColor(item, choose([0xaaa8a6, 0xd3ccbf, 0xe2deda, 0x888c8f], r)), 'roof')
     for (let a = 0; a < p.length; a++) {
       const w = new Wall(b, ...p[a], ...p[(a + 1) % p.length])
       if (w.len < 0.015) continue

@@ -1,5 +1,6 @@
-// Sorted unsigned pairs of survey ID and median RGB. Apply a light correction
-// for the stucco texture's base tint and retain part of the procedural shading.
+import type { V } from './geometry'
+
+// Sorted unsigned pairs of survey ID and median RGB.
 export function lookup(tones: Uint32Array, id: string) {
   const key = Number(id)
   if (!Number.isInteger(key)) return 0
@@ -13,12 +14,19 @@ export function lookup(tones: Uint32Array, id: string) {
   if (tones[lo * 2] !== key) return 0
   return tones[lo * 2 + 1]
 }
-export function roofTone(tones: Uint32Array, id: string, fallback: number) {
+// The roof material multiplies vertex colors by a warm plaster texture.
+// A packed sRGB color clips at white before it can compensate for that
+// multiplication. Keep surveyed tints in linear light through batching.
+// This response curve was measured on horizontal roofs under the game sun.
+const response = Float32Array.from({ length: 256 }, (_, value) => {
+  const input = 34 + value * 0.79 + Math.max(0, value - 140) ** 2 * 0.0075
+  return (input / 255) ** 2.2
+})
+
+export function roofTone(tones: Uint32Array, id: string, fallback: number): number | V {
   const rgb = lookup(tones, id)
-  if (!rgb) return fallback
-  const component = (shift: number, gain: number) =>
-    Math.min(255, Math.round(((rgb >> shift) & 255) * gain * 0.77 + ((fallback >> shift) & 255) * 0.23))
-  return (component(16, 1.16) << 16) | (component(8, 1.2) << 8) | component(0, 1.25)
+  if (!rgb || rgb > 0xffffff) return fallback
+  return [response[rgb >>> 16] * 2.12, response[(rgb >> 8) & 255] * 2.59, response[rgb & 255] * 3.78]
 }
 
 export async function loadPairs(url: string) {
