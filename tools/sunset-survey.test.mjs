@@ -52,3 +52,7 @@ test('Each Cabrillo footprint has street or aerial evidence on its assigned segm
 test('Each Balboa footprint has street or aerial evidence on its assigned segment', () => {
   checkStreet('BALBOA ST', 438)
 })
+
+test('Each Geary Boulevard footprint has street or aerial evidence on its assigned segment', () => {
+  checkStreet('GEARY BLVD', 469)
+})

@@ -21376,6 +21376,78 @@
       "outline": "aa81e230559b3887200eb069e2c4cbfa6d1c04b1dac95501aa4d6fd1e5ba5480",
       "model": "4066512fc5695ebc53e3abf15cb398d34ad0d4bbb38726d2b6d904df7c2e5569",
       "note": "Small blue-gray square between two buildings appears against green shadow in the aerial image. Surrounding ground is bare in the model."
+    },
+    {
+      "id": "0169016",
+      "segment": "6094101",
+      "width": 24,
+      "photo": "ff660b15bc682b73c7973bb327b2140804e1452ef62cf6f3587fc0c209a5f131",
+      "outline": "41ea32de35c566bf1f702da891af0b7c8d180fd5528faaceef03ce558d9e5389",
+      "model": "74bcd20d24219c2cae333d915c705ccb6ce3deead540ce935e3e23131f753010",
+      "note": "Small gray rectangle just south of a long roof. A narrow shadow separates them in the game."
+    },
+    {
+      "id": "0071002",
+      "segment": "6100101",
+      "width": 38,
+      "photo": "69853188ebd7a4185a7df7de34d3b6757c9b6acfdd703488e5293da0158f003c",
+      "outline": "72fdea10c491a3e7609d4380b11d5c0ad2ada862b68dac972c6b8b25afbe06a3",
+      "model": "f56599515c5affedec0a6f5bc37088f80694810daa0432f2d44d3b88dd8ef3f9",
+      "note": "The long light roof between white and darker neighbors has a slight southern projection. Its edges blur together in the aerial."
+    },
+    {
+      "id": "0109702",
+      "segment": "6100101",
+      "width": 42,
+      "photo": "64bc4a9eb6fb430e5d755d16ed63b0254862346b7c79f2aaf8ca03c6dcd6f785",
+      "outline": "acf3c0b8231881cd799b642371fe77826e1bc54d1935199ef5d1adb1c6c42c64",
+      "model": "1b7aa069faa6d95ceb223db84252995a65c93f1266e3c09baa2843b79500481d",
+      "note": "Light stepped roof widens to the south. The notch borders a shadowed area and a darker roof."
+    },
+    {
+      "id": "0114054",
+      "segment": "6101000",
+      "width": 25,
+      "photo": "7f9d1bcaa28759db7c35f6ac7b00ff6c30395d29f0bb2da17a35473471e009e1",
+      "outline": "910fffd9e4c9a3d60a7b767907a4af21c74a9c0d30bf1ee7dc7b3da1100b8e23",
+      "model": "a76263a4cd9da9a4e6c37841677cc6d3c5b891a6ff5a3c98c6759ada7b17355b",
+      "note": "Broad white rectangle with a small eastward step toward the neighboring roof. The aerial is too coarse to show the width of that connector."
+    },
+    {
+      "id": "0115998",
+      "segment": "6101000",
+      "width": 32,
+      "photo": "5acb7013b375ee3c74534e6263e19855a3727cef511b9f85f9b17e50e4c297b5",
+      "outline": "2850088ed7df0cc6e15868814c83d13177a0a6f01dc6f402204357e24b8c58e1",
+      "model": "9f1ba3700d24c554907dec646f99fa58e68b93e402e845013d83d43b4bf497b7",
+      "note": "Pale brown strip with a darker western neighbor and small projections on both ends. The game roof is cooler in color."
+    },
+    {
+      "id": "0162952",
+      "segment": "6101000",
+      "width": 24,
+      "photo": "9a088ac519474bb18d20b01d5741d0fb55cacb12e643d5fd3167e5f42baddc49",
+      "outline": "32ee9268a2f17d82dda7601188e4ad395bf04d8a7c9208baa15ea89698e80725",
+      "model": "c3171d3690bd990abbd3327af83b789eab51f20561fd33be0620b5a641e46bd0",
+      "note": "A small detached square is visible between dark patches but the aerial does not resolve its separation on the west."
+    },
+    {
+      "id": "0052557",
+      "segment": "6102000",
+      "width": 43,
+      "photo": "08d86cecf2351760f46580d476d4d874b7961337a6ccd33e18473c9ea1f82a40",
+      "outline": "a1c5960c4c3c5427f9de0359004e1fd8f070b1fa3e930309f56c11ab962c6078",
+      "model": "a969638acf7031ad2e95fa4baafc2fa09fa6356664dacba200f3467151b81302",
+      "note": "Long gray-blue roof has a narrow space beside another similar roof and a cut at the south end."
+    },
+    {
+      "id": "0114207",
+      "segment": "6103000",
+      "width": 33,
+      "photo": "0fe7b45a8842bd3124863854c996b464372f4e737a36c058415b835535a3af62",
+      "outline": "df950d8c960c2be2ea9c0f6f896f26949e4eef2fe8c847d88f7771b4e0667991",
+      "model": "4dbed449f77accbec4741f99df8c1a8d5220dff4368f670ea5ce49a2477138ac",
+      "note": "Blue roofs form a tight group. Dark patch at the western notch and a light projection at the south end of the middle roof."
     }
   ]
 }
