@@ -109,6 +109,14 @@ const ortegaViews = new Map<string, View>([
   ['0067970', ['Ortega · service shop', -6505, 3399]],
   ['0161468', ['19th Avenue · rear shed', -6509, 3373]],
   ['0001668', ['19th Avenue · pharmacy', -6533, 3440]],
+  ['0092275', ['Blue house with side stairs', -7062, 3359]],
+  ['0080794', ['Three arched windows', -7055, 3360]],
+  ['0078419', ['White porch', -7136, 3351]],
+  ['0082465', ['Gable and tile', -7144, 3350]],
+  ['0097107', ['Twin hips', -7150, 3349]],
+  ['0099917', ['Stepped parapet', -7158, 3348]],
+  ['0150726', ['Raised entrance', -7332, 3330]],
+  ['0043321', ['Wide garage', -7340, 3330]],
 ])
 const tours = new Map([
   ['ortega', ortegaViews],

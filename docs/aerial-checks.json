@@ -11220,7 +11220,12 @@
       "photo": "82f1f6da3576b8ddf357a10018a2fbd7ddabd87a3476fbcb31881d1541dcf5af",
       "outline": "3247ce9a4038bdc13790481d342640e3e799cb28999e5e5f2f77b184c77def44",
       "model": "bbd461ca787808cf8889808cc128923a682097627c8f07d282d9c7b4a8f8ce90",
-      "note": "Bright southern projection and a wider white section to the north share a blurred edge with the neighbor. Plain flat roof in game."
+      "note": "Bright southern projection and a wider white section to the north share a blurred edge with the neighbor. Plain flat roof in game.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "ecb77c8c85d188685072d5960f81353132eb7f8c0e6a77b552706ce29dc4e069",
+        "note": "The small dark slope is visible next to the orange hip of the adjoining house. The rear still looks darker than the aerial."
+      }
     },
     {
       "id": "0092275",
@@ -11229,7 +11234,12 @@
       "photo": "53f63576957f4af5e3e48c7ff9642479ecc6debc33ff09e0159815e8036f107e",
       "outline": "03094f4534696088a16f7d4c2b5d20c64a1c3b747200a8c66379b979717921ef",
       "model": "1869136ab1f0a35b4081072cdcd40804c2c256f636077a61df03597e995d464b",
-      "note": "Transition from dark open strip to a much lighter band is inside the outline. Cannot resolve the western recess or pitch."
+      "note": "Transition from dark open strip to a much lighter band is inside the outline. Cannot resolve the western recess or pitch.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "419b2363745b6de881251535a1711e71019e5256f381926996b7417d023610b4",
+        "note": "The projection and red hip sit east of the open stair strip. The exact color is from the street view."
+      }
     },
     {
       "id": "0078419",
@@ -11238,7 +11248,12 @@
       "photo": "f1c19411b0ef76a6e93e9b94969d794ab8553b11068f4db31f28faedf7095094",
       "outline": "cbfded8565bc1132de824ce4e4ec89b873ee16b2b6c46fde54bb13b9570e6f0e",
       "model": "b6ea6778982054ce7429360a22a06b2c07cd9bb10627af79f34b98f82ace08d1",
-      "note": "Light eastern end close to a dark gap with a narrower rear extension in the north. Game follows this offset but has a flat top."
+      "note": "Light eastern end close to a dark gap with a narrower rear extension in the north. Game follows this offset but has a flat top.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "68cc64dd0c7c7d65651f6567fa0f8f0856cf18326fa613de4e7e8027288093f9",
+        "note": "The dark front slope ends short of the flat rear roof. The narrow northern extension remains alongside the shadowed gap."
+      }
     },
     {
       "id": "0082465",
@@ -11247,7 +11262,12 @@
       "photo": "1671385c8ba9c9e824483db8ee1241f61e095f1207734ccb8a15de40ecdfe394",
       "outline": "1c25aea7e93b937a5fb516acd9a7ecaae03384e987ee6ae924f3c4c9ca60c893",
       "model": "2dc50ffd6d4b10cb830ee75644c81970291f360f0c53733e05760b26de8e587a",
-      "note": "Dark strip through the middle beside a white neighbor, with a little section further north on the west. No individual ridges resolved."
+      "note": "Dark strip through the middle beside a white neighbor, with a little section further north on the west. No individual ridges resolved.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "23428454f649b69c7e49da9a50e16b76ae257df08fe40ac1828666107ca6ede4",
+        "note": "A transverse orange slope now meets a gable beside the dark porch roof. Their fine junction is below the image resolution."
+      }
     },
     {
       "id": "0097107",
@@ -11256,7 +11276,12 @@
       "photo": "9c0d1c9924e87fc178a1b600b44032e4770330384733a58891525b277292f93b",
       "outline": "3f449dd8dd395d06a25f9cf51367f0a3b3b5d1d8bd3e505a9f4962dd870cef76",
       "model": "4642638110eaf52c51f47484330073262985fe10be8a9c8706046c834a13f052",
-      "note": "A small light spot stands out at the center of the long grey roof. Front and rear changes in depth are below the image detail."
+      "note": "A small light spot stands out at the center of the long grey roof. Front and rear changes in depth are below the image detail.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "b755ed065cc3f46d39da6e253f88cb06c32be64817fcacb019b8cbafdf2a627f",
+        "note": "Two hipped surfaces are now distinct on the south side of a grey slab. The small rear step remains visible in plan."
+      }
     },
     {
       "id": "0169385",
@@ -11292,7 +11317,12 @@
       "photo": "a2127c2694e626b72756d8a75021b64e304c953fb8154a367d65ae3c2d9e338d",
       "outline": "b4ff515334a501df4ee50bd57d153c8ff6c7a9f51c4faaec1d11dea7d181802c",
       "model": "66e09d614a27aa93ab185f5d08220c1e8bbe5ffe019fbac6da07e5297abff0b7",
-      "note": "Grey west end immediately beside a dark strip. The longer southern lip is indistinct in the aerial."
+      "note": "Grey west end immediately beside a dark strip. The longer southern lip is indistinct in the aerial.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "b7b174697f55111e7388fd4e479f3a185407baa561316ae7d3d57094a6b6a904",
+        "note": "The front lip projects a little south of the prior outline. The west edge runs along the open strip."
+      }
     },
     {
       "id": "0149935",
@@ -11328,7 +11358,12 @@
       "photo": "cb84b83b440c5426f68d70a300d550d2acfd9e77c67389f9161da26d878b6a6d",
       "outline": "e1e42430a3ac943537ba40fd07aaaa8e895af90e8e32420b4f9df1a91a3d4eb5",
       "model": "5d35a2c71de15099a13771abc4a7b2c87f5e5740be1d40f64b9aabf9a5bb1cfc",
-      "note": "Light short extension at the east end of the pair has a small darker return near the back. The model has a single flat surface."
+      "note": "Light short extension at the east end of the pair has a small darker return near the back. The model has a single flat surface.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "ddea59d392197730b83b6a6dcb2b2a09fe7df0c565bf0140021049556c8b4a15",
+        "note": "The shorter unit keeps its rear separation beside the longer neighboring roof. The red stair now occupies the front notch."
+      }
     },
     {
       "id": "0043321",
@@ -11337,7 +11372,12 @@
       "photo": "a0a3dfe1c51655a84d8fa773b6f3fcb38aecd557ee828856902ced756e953497",
       "outline": "0124a5e75cfcd43fb01c80031945633f4f3758cf48d36fb47d388e569a1a934d",
       "model": "2331ae99d21d5107b0f3eba9744dd6ce53ae071f2822ab162388e9f363a836c0",
-      "note": "Distinct dark gap west of the white pair. The model west edge overlaps part of that dark strip in projection."
+      "note": "Distinct dark gap west of the white pair. The model west edge overlaps part of that dark strip in projection.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "cb4ae8fc3849441f135e27561b75fed0dac28abd6a7e98155ee9afddb99a06cc",
+        "note": "A long roof slope rises from the street facade then meets the taller rear plane along the dark western gap."
+      }
     },
     {
       "id": "0168221",

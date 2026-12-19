@@ -122,3 +122,61 @@ test('19th and Ortega has four passable pump lanes and separate shop and pharmac
     await server.close()
   }
 })
+
+test('Eight Ortega houses keep measured roofs, driveway clearances and the same walls at both distances', async () => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  try {
+    const { Batch } = await server.ssrLoadModule('/src/geometry.ts')
+    const { ortegaCorner } = await server.ssrLoadModule('/src/ortegaCorner.ts')
+    const { driveways } = await server.ssrLoadModule('/src/ortegaRow.ts')
+    const { curbMesh } = await server.ssrLoadModule('/src/curbs.ts')
+    const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+    const { entries: roofs } = JSON.parse(readFileSync('docs/aerial-checks.json'))
+    const expected = new Map([
+      ['0078419', 7.17], ['0082465', 7.44], ['0097107', 7.86], ['0099917', 6.92],
+      ['0080794', 8.55], ['0092275', 7.94], ['0043321', 9.6], ['0150726', 6.8],
+    ])
+    for (const tile of [-29, -30]) {
+      const data = JSON.parse(readFileSync('public/world/' + tile + '_13.json'))
+      const aprons = []
+      const curbs = curbMesh(250 * tile, 3250, data.r, undefined, (cut) => {
+        driveways(data.b, (start, end, width) => {
+          aprons.push(end)
+          cut(start, end, width / 2)
+        })
+      }, () => 0)
+      assert.equal(aprons.length, tile === -29 ? 6 : 2)
+      for (const [x, z] of aprons) {
+        const heights = []
+        for (let i = 0; i < curbs.positions.length; i += 3) {
+          const [u, y, v] = curbs.positions.slice(i, i + 3)
+          if (Math.hypot(x - u, z - v) < 0.87) heights.push(y)
+        }
+        assert.ok(heights.every((y) => y < 0.01), 'driveway crosses a raised curb at ' + [x, z])
+        assert.ok(Math.abs(z - (3355.94 + (x + 7099.22) * 0.10347 - 4.524)) < 0.05)
+      }
+      for (const lot of data.b.filter((b) => expected.has(b.id))) {
+        const b = new Batch({ at: () => lot.base + 0.5 }, {})
+        const parts = ortegaCorner(b, lot, true, [])
+        assert.ok(parts.length > 1)
+        assert.deepEqual(parts, ortegaCorner(b, lot, false, []))
+        assert.ok(parts.every((s) => s.top > s.base && s.p.flat().every(Number.isFinite)))
+        assert.ok(Math.abs(Math.max(...parts.map((s) => s.top)) - lot.base - expected.get(lot.id)) < 0.001)
+        const changed = { ...lot, p: lot.p.slice(1) }
+        assert.equal(ortegaCorner(b, changed, true, []), undefined)
+        driveways([changed], () => assert.fail('driveway on changed footprint'))
+        const views = entries.filter((e) => e.id === lot.id)
+        assert.ok(views.length >= 2 && views.every((e) => e.recheck?.revision === 'ortega-2'))
+        assert.equal(roofs.find((e) => e.id === lot.id).recheck.revision, 'ortega-2')
+        expected.delete(lot.id)
+      }
+    }
+    assert.equal(expected.size, 0)
+  } finally {
+    await server.close()
+  }
+})

@@ -1,3 +1,4 @@
+import { driveways } from './ortegaRow'
 import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
 import { onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
@@ -248,6 +249,21 @@ function groundTexture(
   if (z === 3750 && (x === -7500 || x === -7750 || x === -8000)) riveraCrossPaving(g)
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
+  if ((x === -7250 || x === -7500) && z === 3250) {
+    driveways(block.b, ([a, b], [u, v], width) => {
+      const depth = Math.hypot(u - a, v - b)
+      g.save()
+      g.translate(a, b)
+      g.rotate(Math.atan2(a - u, v - b))
+      g.fillStyle = '#92897d'
+      g.fillRect(-width / 2, -0.5, width, depth + 0.5)
+      g.fillStyle = '#c3b9a9'
+      const slabs = Math.ceil(depth / 2)
+      for (let j = 0; j < slabs; j++)
+        g.fillRect(-width / 2, j * depth / slabs - 0.5, width, depth / slabs - 0.05)
+      g.restore()
+    })
+  }
   if (x === -6750 && z === 3500) forecourt(g)
   if ((x === -6750 || x === -6500) && z === 3250) ortegaPaving(g)
   if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
@@ -1031,6 +1047,8 @@ export class CityWorld {
         houseCuts(x, z, cut)
         if (x === -6750 && z === 3500) pachecoCuts(cut)
         if ((x === -6750 || x === -6500) && z === 3250) ortegaCuts(cut)
+        if ((x === -7250 || x === -7500) && z === 3250)
+          driveways(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -6250 && z === 3500) garageCuts(cut)
         // Forecourt entrances on both sides of Ulloa and Claremont.
         if (z === 4750 && (x === -6000 || x === -5750)) {

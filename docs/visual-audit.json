@@ -130294,7 +130294,12 @@
       "photo": "cb1ed71424424e9b8e58e207a7c6af08425e27bfa979a10f60e504c911c966d2",
       "model": "53438e7bff121b869ea0b988eb8e447db1ad9a8c72fbe4c0d0d6ed75d1dfc13e",
       "finding": "mismatch",
-      "note": "The tan house has three arched upper windows, shingle roof and dark garage. The model has flat upper glazing and a narrow brown door."
+      "note": "The tan house has three arched upper windows, shingle roof and dark garage. The model has flat upper glazing and a narrow brown door.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "069ce65b829673de30440693065d929715c404b4e34cd7743fae04152ff7f7ce",
+        "note": "The three round heads, projecting bay, dark garage, chimney and small shrub are present. The roof slope is harder to see here."
+      }
     },
     {
       "id": "0092275",
@@ -130308,7 +130313,12 @@
       "photo": "6e621ccd3a1ce65e2b2d515a186eaeefcf316cb1ecdb8a5f3549ea20315ed318",
       "model": "31c7590f87ae6984da5d24f1e76b08ac809b3dd4ee59dd8a7a8f5c7b73920221",
       "finding": "mismatch",
-      "note": "The pale blue house has a broad white framed bay below a hipped roof with an open garage beneath. The model puts a rectangular brown wall in its place."
+      "note": "The pale blue house has a broad white framed bay below a hipped roof with an open garage beneath. The model puts a rectangular brown wall in its place.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "9e050453a132799be8400bff9c04f32a651943e7964cc4628bf89cf85fce477f",
+        "note": "A blue bay and broad grouped window sit above a dark vehicle door. The tree covers more of the stair here than in the reference."
+      }
     },
     {
       "id": "0078419",
@@ -130322,7 +130332,12 @@
       "photo": "d3b764c1d59450789524d0f75abd74f6af046e82a0d088a3ba7e2e2bf7f9f56a",
       "model": "331c2157d104c3bc4aeddc523469835a281e0790728cead66ec024e89f946033",
       "finding": "mismatch",
-      "note": "A long upper porch with railings spans two openings under a dark sloping roof. The model has two square upper windows and no porch."
+      "note": "A long upper porch with railings spans two openings under a dark sloping roof. The model has two square upper windows and no porch.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "6e44225f836c9f6642c780af330d5ffda24a98897353a4098fdc2452c2c2dc99",
+        "note": "The porch now spans the garage and dark gate under a charcoal pitch with five posts. The rail is coarser than the white woodwork."
+      }
     },
     {
       "id": "0082465",
@@ -130336,7 +130351,12 @@
       "photo": "08d4af633f7f6b9f9267d1945a189fb988a01a0c515f732f035882b705ff0d38",
       "model": "c61c4affba5771f080d562e06d0f78a8763f1b7d8f9accc45fa70fb5a2c78311",
       "finding": "mismatch",
-      "note": "A triangular front and arched upper opening sit over a garage and a dark passage. The game uses a flat stucco box."
+      "note": "A triangular front and arched upper opening sit over a garage and a dark passage. The game uses a flat stucco box.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "a6f8e4598a8163497bd6c2db4ad805d0bdc7af4840a6e1272e2c7ed400a4641e",
+        "note": "The garage sits under the taller left gable and the gate under the tiled cross slope. Both balconies now project. The iron ornament is simplified."
+      }
     },
     {
       "id": "0097107",
@@ -130350,7 +130370,12 @@
       "photo": "c4d3138244a06d872fe0be1a031fc9c688136a3996daeb8c051f503f28c7c12c",
       "model": "fd3d4ba168060f9d27d29cf909f2773e37009e0c41c100015a811169529615b0",
       "finding": "mismatch",
-      "note": "The gray home has a hipped roof, a small metal balcony and a blue garage. The model has a flat roof and narrow conventional entrance."
+      "note": "The gray home has a hipped roof, a small metal balcony and a blue garage. The model has a flat roof and narrow conventional entrance.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "7f0216996f8a068fa921f399f10c9b34ed3227d23261f111b10ca2fe86a21e6d",
+        "note": "Two hipped sections and a pale curved panel now frame the balcony. The taller blue garage is in place below the projecting wing."
+      }
     },
     {
       "id": "0099917",
@@ -130364,7 +130389,12 @@
       "photo": "9718fc87c1baa0f1ad025017ff959bf3d9f46972532e6dfd5816fd8355448aab",
       "model": "0fdd7807bbe0010baeaaeb863068a4ea012a3b68ed13e83020f8b3f4338c2165",
       "finding": "mismatch",
-      "note": "A pale yellow house with a crenellated parapet meets the gray peaked house across a narrow gap. The game misses the garage and stepped trim."
+      "note": "A pale yellow house with a crenellated parapet meets the gray peaked house across a narrow gap. The game misses the garage and stepped trim.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "362cc970622e453869faa7a1e7bc2775e5eca579f10ebb45b45ee4d46e7bf685",
+        "note": "A higher cream wing now projects over the garage beside a dark entrance. The upper windows and stepped moldings remain approximate."
+      }
     },
     {
       "id": "0149935",
@@ -130406,7 +130436,12 @@
       "photo": "7b1243974a486f0c5dd4ebb0312c627bec212b16000c591a74a2c8f9ecfaf33e",
       "model": "e68d36f656958d8624f8bd813c474c5f7221d4172ce14c1408a9814aa1f59632",
       "finding": "mismatch",
-      "note": "The taupe house has a single white garage under a divided picture window and an exterior stair at the right. The game shows a small doorway without the stair."
+      "note": "The taupe house has a single white garage under a divided picture window and an exterior stair at the right. The game shows a small doorway without the stair.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "106d794782c6b38eab8cf587fb157894fa583754867d2f85e446461664abc9e9",
+        "note": "Single white overhead door, large white frame and side stair now appear below a low hip. The brown stair wall is represented by a rail."
+      }
     },
     {
       "id": "0043321",
@@ -130420,7 +130455,12 @@
       "photo": "3ba7094256b556ba79ba9f8d335564a03d0f7727e8984e15d659c02c4f552a00",
       "model": "99e117ecdf9e76c7d60da0d0ec0ed4404a61ac872f35864a649bb0258d08140d",
       "finding": "mismatch",
-      "note": "A broad white garage and large screened upper window face the camera. The model splits the front into several little punched windows."
+      "note": "A broad white garage and large screened upper window face the camera. The model splits the front into several little punched windows.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "392c5962be5e557d9143c58444a7b9cbc44707b497c9375dc8e75af3b59c0294",
+        "note": "The new ivory bay covers the broad white garage at left and a screened gate at right. Brick planters border the apron. The top lights have fewer divisions."
+      }
     },
     {
       "id": "0125769",
@@ -131358,7 +131398,12 @@
       "photo": "88d1b4ec08843a15cbe3a3dce35b01dd2e63b9da384d76bf6e38cf5d543bb8ac",
       "model": "58e4f01f0ff8091a862d4df225c13d1612e92bb1ea9fc4b2e4ee59edb4ab86b4",
       "finding": "mismatch",
-      "note": "Taupe projection with three tall round-headed panes, inset garage and sloping grey cap is a flat brown two-window module in game."
+      "note": "Taupe projection with three tall round-headed panes, inset garage and sloping grey cap is a flat brown two-window module in game.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "72ee9214098fbf428e3594bb09359505a56ce177005058408cc925a6d368fcff",
+        "note": "Upper arches now sit in a light taupe projection beside the blue bay. The right entrance has simplified screening."
+      }
     },
     {
       "id": "0092275",
@@ -131372,7 +131417,12 @@
       "photo": "99fe6f83dfb7e7b5dc592a2ed15263c6a4c23d15d52deaba5c41fe94e4362eaf",
       "model": "cfa82de3c8246f2b59d214df11f2603cc45f177d207cd8afb2b5647c247f6b72",
       "finding": "mismatch",
-      "note": "The light blue wide bay, tiled hip and stairs at far left leading to a red door are absent from the pink block behind the game tree."
+      "note": "The light blue wide bay, tiled hip and stairs at far left leading to a red door are absent from the pink block behind the game tree.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "9f82b7fa2d54d1cf1231d43950a8a0e9f5d76d47f32521f67397d62ec180f746",
+        "note": "Stair on the left now ends at a red door. The tree is close to the correct position, although its crown hides much of the window."
+      }
     },
     {
       "id": "0078419",
@@ -131386,7 +131436,12 @@
       "photo": "cee0d8f239b275910d2fd047a287a7da0efb7c72615d665d4c6bf250bef24755",
       "model": "b3990496461bae2b24078020ce6acf6b89ded8d34f4829c7fcc3875392f3dc05",
       "finding": "mismatch",
-      "note": "Long white balcony on posts and the paneled white vehicle door beneath it are missing across the right-hand end."
+      "note": "Long white balcony on posts and the paneled white vehicle door beneath it are missing across the right-hand end.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "d41d201941fe8e3307884df04b970753f06c1769b95ff381d200f1a166451a97",
+        "note": "White posts support the dark overhang beside the orange tiles. The arch and gate are now present, with fewer vertical divisions."
+      }
     },
     {
       "id": "0082465",
@@ -131400,7 +131455,12 @@
       "photo": "bddef63586d1fa6ccbfa2846d2e3d1fd5e3e4e6eb048b7034dec519c4524ab22",
       "model": "dce360dbb2061ab84bb13e964708bfeb0f0eac1aa4d679508a1511449e0d9a6d",
       "finding": "mismatch",
-      "note": "Tall gabled left bay and the lower orange roof on the right above a recessed arched entrance are both flat in the model."
+      "note": "Tall gabled left bay and the lower orange roof on the right above a recessed arched entrance are both flat in the model.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "902adf9a4f937904fc32d8cb7de7cf4eaa6f0c438d4102f53b6aee8d02d01ebf",
+        "note": "The shallower arch and narrow upper opening sit above separate aprons, beside the white porch. Shutters are more open than in the image."
+      }
     },
     {
       "id": "0097107",
@@ -131414,7 +131474,12 @@
       "photo": "f3b58aac0982b90c12530fcfdf1a5f6309c0a27ac397ebe4d8437260a8d27a57",
       "model": "2ce2a909948f028d8d5bd7a9d89a97b144cb2e8097843d92b49ca68f7788a7a3",
       "finding": "mismatch",
-      "note": "Grey twin hips with a curved pediment, balcony and wide gridded vehicle door contrast with the square brown front and single entry."
+      "note": "Grey twin hips with a curved pediment, balcony and wide gridded vehicle door contrast with the square brown front and single entry.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "7a8d2c9e1a83e777915c7f15f9393fe864bd3fa90beb067a7a59d01a8ab1d57e",
+        "note": "The grey side is recessed behind the balcony. The white grille on the garage is present, but the railing lacks the crossed upper wires."
+      }
     },
     {
       "id": "0099917",
@@ -131428,7 +131493,12 @@
       "photo": "b7355aa7f624ce0b734145db570d03ec5d378f938f9cc94f6cc82a74ab62cdfa",
       "model": "c592933836649c7582aa3bb93b695fc51dec337dee52ea75b1162d959dc426fd",
       "finding": "mismatch",
-      "note": "The cream end has two unequal projecting sections beneath stepped trim and a shuttered garage to the right of the deep doorway. The game end is pink and flush."
+      "note": "The cream end has two unequal projecting sections beneath stepped trim and a shuttered garage to the right of the deep doorway. The game end is pink and flush.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "0a7eb80d6f3f456069cd1778b83f5b3944094e442173041ba049a09098ae6213",
+        "note": "The left entrance now steps back beside the garage. The yard at left is still open instead of screened by planting and a fence."
+      }
     },
     {
       "id": "0149935",
@@ -131456,7 +131526,12 @@
       "photo": "29b1ba585cfdc8dd8dd67937749c4c39457dda0c873457e8dae38fb86222d627",
       "model": "a7ccbd04ba236745dbf10085a1443ea773bb3f48440b00dc940930df5de98f02",
       "finding": "mismatch",
-      "note": "Corner has a white overhead garage door on the left with tall grouped windows above and a flight of stairs at the right edge. Game uses a narrow door."
+      "note": "Corner has a white overhead garage door on the left with tall grouped windows above and a flight of stairs at the right edge. Game uses a narrow door.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "c1d01ae410057837a933692a63ebfca096cee9f435aec368ec24c5d9e11aa850",
+        "note": "The brown upper face is now a single projecting mass aligned with the white garage beside it. The glazing has fewer bars."
+      }
     },
     {
       "id": "0043321",
@@ -131470,7 +131545,12 @@
       "photo": "593679c53c1116f09009fd89e19c4385b86f7e5aa0ff6ba0732370de0b2a5779",
       "model": "1c2434eb36e43a8c5297a7c519294e332110a4f08a6a6145d511dedf1b095b94",
       "finding": "mismatch",
-      "note": "The wide upper window band and garage dominate the ivory frontage beside the low fence. The brown house splits both levels into little windows."
+      "note": "The wide upper window band and garage dominate the ivory frontage beside the low fence. The brown house splits both levels into little windows.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "d85efc4f07c28179b399cac29b096b929c1e772114dc4b01da512ac853b2e421",
+        "note": "The light projection and dark screen are visible across the gap. The neighboring fence is still absent."
+      }
     },
     {
       "id": "0140736",
@@ -131652,7 +131732,12 @@
       "photo": "38405d872a5f9e243afd759eb9e51ca525dd691cee5c38243cc99e00feadda3f",
       "model": "ad6690467afd76e6e118b699c5473c362e7276ff2b9815394a1ac762354edad5",
       "finding": "obscured",
-      "note": "The near street tree and SUV block the house beyond the blue one. The parking lane dominates the image."
+      "note": "The near street tree and SUV block the house beyond the blue one. The parking lane dominates the image.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "ae018a3ff8fc044e29defc2b8bd885d42ddd608f3ba785720927ccb93518e357",
+        "note": "A street tree overlaps the entrance on this approach. The red door on the neighboring blue house is visible behind the foliage."
+      }
     },
     {
       "id": "0078419",
@@ -131666,7 +131751,12 @@
       "photo": "7bdb4d6480615c4308c5a30de7d001e6507c80edf4d90fee2ce6cb9c94c2af68",
       "model": "c8d049ca66fe23fd7e2bd8af5a88846dac6ccaf4cd1a4429b7cc15d7f71968b9",
       "finding": "mismatch",
-      "note": "The gable end with horizontal siding and a covered upper porch are clear behind the utility pole. The red-brown end is flat to the eaves."
+      "note": "The gable end with horizontal siding and a covered upper porch are clear behind the utility pole. The red-brown end is flat to the eaves.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "f32a2a8f7f63a911ca358ad53476dacf471b783154e05142180c8d7aa4b4cd2a",
+        "note": "The end now rises to the correct gable shape, but the intervening block obscures the porch at this angle."
+      }
     },
     {
       "id": "0082465",
@@ -131680,7 +131770,12 @@
       "photo": "3ee8da89be2c11b28455f93546a6162f0be8dc7da2edb0263260793e313f9e1b",
       "model": "b5c2f28e266eb48534dc92f5cd10a3c5147449481033ffecdda0605ee282e06d",
       "finding": "mismatch",
-      "note": "Looking up the row a prominent pale triangular peak rises above the garage and balcony. The brown units in the model lack this peak."
+      "note": "Looking up the row a prominent pale triangular peak rises above the garage and balcony. The brown units in the model lack this peak.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "3ed102c951407568ac454720a85e3089f6bf6f812a1c32517b695128771f0b98",
+        "note": "The left gable breaks the eave line over a projecting bay as seen down the row. Street furniture and utility poles remain absent."
+      }
     },
     {
       "id": "0099917",
@@ -131694,7 +131789,12 @@
       "photo": "885ce49c083a464343cf91a68715e4f377bbc1564591c78737b2f68b2d5d58d7",
       "model": "dbc0caa6ace4393ac1bf0433332261a37d4e772ab463328a1ba38a5b7c0ff52c",
       "finding": "partial",
-      "note": "The upper corner of the cream stepped parapet is visible at the right border, with the entrance cropped out."
+      "note": "The upper corner of the cream stepped parapet is visible at the right border, with the entrance cropped out.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "4c678c78afeb4730dada6b4b451cd61b5e9717b9c99dc697c2318bc0d39c68dd",
+        "note": "The cream end is visible beyond the grey bay, but the camera position is much closer to the gable than the photograph."
+      }
     },
     {
       "id": "0149935",
@@ -131722,7 +131822,12 @@
       "photo": "a8bb4a2676424172a4db201acc75bf85d86c739111d6cb4e6e979f66c32d3330",
       "model": "6534462b0382d86d2fa36ab8d44745cea88c358a705322ab76f94809437ba257",
       "finding": "mismatch",
-      "note": "The exposed end has a white side stair, raised peaked cap and a white vehicle door beside the red boundary wall. The game shows a square window there."
+      "note": "The exposed end has a white side stair, raised peaked cap and a white vehicle door beside the red boundary wall. The game shows a square window there.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "443a469023c5c51577226e69399963fc1157ba4bfa1bc18117a9dcaf318589c5",
+        "note": "The red stair now rises beside the exposed wall and ends at a gate. The long boundary fence and roof equipment remain absent."
+      }
     },
     {
       "id": "0043321",
@@ -131736,7 +131841,12 @@
       "photo": "0bd5d99e4a32c67689b5610de8681c30a6903bc470cd268450f03a956fac194c",
       "model": "7c461b99b4b4a8e741702f449d6140a92d5d56d45a1d1e47486869d1aaf44c20",
       "finding": "obscured",
-      "note": "This shows the pink house next to the grassy hillside, with matching openings in view, but its corner position does not align with the ivory garage house in the other frames."
+      "note": "This shows the pink house next to the grassy hillside, with matching openings in view, but its corner position does not align with the ivory garage house in the other frames.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "e82c4d7026f303033c80a8178f1dffd292be5e10d83eb617ee79e6614d400103",
+        "note": "The pink corner dominates the comparison again. The ivory facade lies beyond this crop and the image cannot substantiate further changes."
+      }
     },
     {
       "id": "0151234",
@@ -132016,7 +132126,12 @@
       "photo": "086b7d59251eea11b158e45518958b4d4dc16cf1f8aef08fec1ad7f443624dde",
       "model": "66dc5fc784bd41f0330a4ea6783c49747a0b8f4ce4a38df419f4598c387ac495",
       "finding": "obscured",
-      "note": "Dark leafy trees cover the whole line of sight on the left and the first car hides the lower level."
+      "note": "Dark leafy trees cover the whole line of sight on the left and the first car hides the lower level.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "97883fb219a59f8e1c10c8f35dd74c3886201c1ae39b77ad01b148b2fa24e076",
+        "note": "Looking down the avenue, street trees still screen the target and only the neighboring stair is in sight."
+      }
     },
     {
       "id": "0078419",
@@ -132030,7 +132145,12 @@
       "photo": "37499abb61b05bbab5d30e6c3415f629a79781149e86b213a2f410fbd96c4613",
       "model": "13194fcbc47f51607bb71cb26948792406738dfb7903cd5dcd28687d31a5ae8b",
       "finding": "mismatch",
-      "note": "The covered balcony and sloping dark cap end at a low white wall ahead of a separate grey building. In the game a flat roof runs past the porch edge."
+      "note": "The covered balcony and sloping dark cap end at a low white wall ahead of a separate grey building. In the game a flat roof runs past the porch edge.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "7b2ffe586dfc6239f73c5b63d31678ddc426842d34589a9d28f3e822cb3a802b",
+        "note": "The gap on the right remains open where the image shows a low white fence. The covered porch and two different lower openings are visible."
+      }
     },
     {
       "id": "0082465",
@@ -132044,7 +132164,12 @@
       "photo": "a5e085a392e4060e83d3552eed050a7736a35e31f63168ad4c9d21c801193db2",
       "model": "ebc2571ae32c4900b018299ac1090ef2ec9bb4f3d08b6caaaf0f4afd4d72f234",
       "finding": "mismatch",
-      "note": "The peak with the small iron railing underneath breaks the eave line between the grey and white homes. The model repeats the same height across the units."
+      "note": "The peak with the small iron railing underneath breaks the eave line between the grey and white homes. The model repeats the same height across the units.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "4708a77fe141cde12a3b19bf069fa1d5945eb5f40db63ad4467af2bf3ea548b2",
+        "note": "The stepped row now includes the red cap between the grey and white houses. Distance limits the detail of the railings."
+      }
     },
     {
       "id": "0099917",
@@ -132058,7 +132183,12 @@
       "photo": "45667a9f171c8d79e9524dfc89b2ea2139b4cb9e00251fa1421b7a2dcad4935e",
       "model": "3a010cd547f66ef7cd842ea4d00409ef794af2c0bf3947aa78967aa7f6059ace",
       "finding": "partial",
-      "note": "A stepped pale block projects at the far end of this run past the closer gable. Its lower right edge is hidden by the parked car."
+      "note": "A stepped pale block projects at the far end of this run past the closer gable. Its lower right edge is hidden by the parked car.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "aeb31525c91012ce87602027035021d5d7e6bfe1539dd594aaf2661ae30a93dc",
+        "note": "The garage wing now breaks forward at the end of the run. This angle mainly shows the balconies of the adjacent houses."
+      }
     },
     {
       "id": "0043321",
@@ -132072,7 +132202,12 @@
       "photo": "28094a22ff14813836b07133ae8c949e0e1db105997c5369009ae765d91ffd83",
       "model": "1a43a8a03cde96105c72c8946c57971be03f1dac4a16253a52493cdfa3f6423c",
       "finding": "obscured",
-      "note": "Another angle has the pink corner house beside a van. Its side faces the uphill street and it cannot be matched to the white house beside the fence."
+      "note": "Another angle has the pink corner house beside a van. Its side faces the uphill street and it cannot be matched to the white house beside the fence.",
+      "recheck": {
+        "revision": "ortega-2",
+        "model": "ac176a4d16cfa363875c99fb1de83e79a709c3e39f5ed97d2eab4d2a9204cdbb",
+        "note": "The pink house is a different property. Only the distant line of roof levels can be checked from here."
+      }
     },
     {
       "id": "0151234",

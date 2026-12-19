@@ -3,6 +3,7 @@
 import type { MeshLambertMaterial } from 'three'
 import { Wall, type Batch, type Building, type Point } from './geometry'
 import { type Part, point, shell, slate, volume, windowPane } from './houseDetails'
+import { ortegaHome } from './ortegaRow'
 import { fuelPump, priceSign } from './fuelStation'
 import { measuredHeight, recordProfile } from './surveyLevels'
 import { lettering } from './waterfrontGeometry'
@@ -137,6 +138,10 @@ export function ortegaCorner(b: Batch, lot: Building, near: boolean, owned: Owne
       w.face('flat', slate, 0.46, lot.base - 0.13, w.len - 0.92, 2.44, 0.03)
       w.ledge(white, w.len / 2, top - 0.16, w.len + 0.26, 0.31, 0.36)
       return recordProfile(lot, parts)
+    }
+    default: {
+      const parts = ortegaHome(b, lot, top, near)
+      if (parts) return recordProfile(lot, parts)
     }
   }
 }
