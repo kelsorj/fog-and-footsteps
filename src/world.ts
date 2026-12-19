@@ -1,6 +1,7 @@
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
 import { rankinDrives, rankinRow } from './rankin'
+import { irvingSteps } from './irvingSteps'
 import { gardenPlan, irvingMarket, irvingAprons, irvingCourt, marketTrees, pharmacyLot } from './irvingMarket'
 import { emptyIrvingLot, irvingBuilding, irvingTree } from './irving'
 import { hillwayPlan, parnassus } from './parnassus'
@@ -524,6 +525,7 @@ function architecture(
         westLawton(batch, item, near, entry.owned) ??
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
+        irvingSteps(batch, item, near, entry.owned) ??
         irvingMarket(batch, item, near, entry.owned) ??
         irvingBuilding(batch, item, near, entry.owned) ??
         parnassus(batch, item, near, entry.owned) ??

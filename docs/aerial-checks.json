@@ -19482,6 +19482,282 @@
         "model": "6460f2a553f6d580e972c9fdbeeed0a06e52925a2947d91fb29063d2a14a8e2e",
         "note": "Front strip of tiles against a light roof with matching south notches. Tile extent estimated"
       }
+    },
+    {
+      "id": "0169475",
+      "segment": "7309000",
+      "width": 24,
+      "photo": "5e2f9f884c21ee88da9af5fb1776da5894ec73cf46b884b6dcf79aa4b80cf6ff",
+      "outline": "63699e34e66c1c7da1972b8d60067b5800d7125842fe7fd44eb98b888004037f",
+      "model": "b94cea4bd56990484bb33f92e123c0f77749a8b765854a967cbc7d8bc0ad6752",
+      "note": "Small pale rectangle just clear of stepped roof, gray top in game"
+    },
+    {
+      "id": "0164962",
+      "segment": "7312000",
+      "width": 24,
+      "photo": "9ef0806be8e61bcb26c50a26e027e10317329da186230677133cf4630e09bf28",
+      "outline": "a8fc550eb20c2178df452ffc36c2289b48e84ac91b67907c064ee1ba9ebef1ff",
+      "model": "f8eb4db68df0b900219392d84a31fcdce618c88c9c2ec372ef05ec35620b97b9",
+      "note": "Narrow light strip amid green replaced by much wider brown rectangle"
+    },
+    {
+      "id": "0169867",
+      "segment": "7312000",
+      "width": 24,
+      "photo": "d3af5e4953d72946d162247665be0b3df41198c776bdd80d21048cfd3ee51694",
+      "outline": "c7e821abb77099c8bc75f3b15a0231bec872839c05bb8b15981d395e646cbede",
+      "model": "0752e9195579dbb1b11c950ebed217b27f8a9cc58c12056b8a18306ced9efcff",
+      "note": "Light patch near edge of foliage much paler than square brown top"
+    },
+    {
+      "id": "0172499",
+      "segment": "7315000",
+      "width": 24,
+      "photo": "edf7761dc30a26e876613655b6447de0c602da6e93f9de082a147270f2ae3755",
+      "outline": "ed8d99091dac06898bfa3b071b0925cc77ac8d14e7fbbbb890fe776056cabf9c",
+      "model": "7500fd786f29c2e2daae74237e913aa81b2864d139bf8e94f3a966241365e4b6",
+      "note": "Pale slanted end beside dark band, isolated beside larger white roof in game"
+    },
+    {
+      "id": "0173193",
+      "segment": "7315000",
+      "width": 24,
+      "photo": "dc350f56fe7160c3234c7944d71fce331e1287f568eeeec0d90de9219312b72d",
+      "outline": "c4adaf53bfa99f29f31c3844840167e683e4e1f22cec742715cbaa592c7d42dc",
+      "model": "dd9e0ecca654c891afe6634dd63cdd9a429ae072256838bb4b65e3983b90e177",
+      "note": "Low contrast green and gray patch corresponds to little gray box casting long shadow"
+    },
+    {
+      "id": "0165154",
+      "segment": "7318000",
+      "width": 24,
+      "photo": "d9c18e9f659ef1325292638e15fb5abdec14c4fe84344a21619ddfa7343f704d",
+      "outline": "5f96cf5793261026644685786cf899c3c2a9374f3f5d264fe314d2be4aacc7e1",
+      "model": "f2f0d316e62282f7b0d9d450432598467af496512ef164092a1223f2fb76b446",
+      "note": "Long light strip aligns with isolated narrow silver roof"
+    },
+    {
+      "id": "0174335",
+      "segment": "7319000",
+      "width": 24,
+      "photo": "9ce7f9b2dcf8ddda2dc1c97dd6646ce1f33757b0498d4066dd33120e75e91675",
+      "outline": "484925f0c1e3ae54d4e0b0e5b15c7107a551c382465f9b7a3ab24452071965f1",
+      "model": "05e916fa8f9afea7c7caaf28daec76fca80bfedd625d38ff474f13146f9925ed",
+      "note": "Short dark ribbon at step in white roof extends south beyond edge in game"
+    },
+    {
+      "id": "0167334",
+      "segment": "7321000",
+      "width": 24,
+      "photo": "369e29a014f972935474cc8a45d751338a3a3b69b29b5f02425be3d1854e3ee4",
+      "outline": "7ff2888f25a3f088048ca899958a6cee8a25ea6a0f7717b646d9065a8172fa82",
+      "model": "3a09409e75c8cc5a1b95b2e8034cc235870a86d89797c32d8938e98f4a98f3a9",
+      "note": "Pale block near long dark shadow against bright roofs is much darker in game"
+    },
+    {
+      "id": "0172129",
+      "segment": "7322000",
+      "width": 24,
+      "photo": "babe56371e3c2bd20be8739efc8e2bd23225f5104e3df584bc12e8949918c1f7",
+      "outline": "889f16e5c5ca09e2263f9b77ad2f6ef6a7d6cecf4999928f16d2e914cd4625be",
+      "model": "c562dea1811cef6f8784abc5fe0a20523703393c5ed26cfa6a56225d0102757d",
+      "note": "Small silver top near corner of dark roof against light strip at right of gray area"
+    },
+    {
+      "id": "0168458",
+      "segment": "7323000",
+      "width": 24,
+      "photo": "51b26187528a3871f8051dfab9d67a81ab6c36323a48e3781fa62f4909a94283",
+      "outline": "b4de2e414b35fa5d8f6844b0fcfe934d3c85c0538a14156e069377beada3c336",
+      "model": "21906f69971a7bc41cf3d3d9ab4e4c2a0c2c85f9ea1ab52f3a16b825c1c6e3be",
+      "note": "Short rectangle over darker band near bottom edge is cooler gray than aerial"
+    },
+    {
+      "id": "0173642",
+      "segment": "7325000",
+      "width": 24,
+      "photo": "d6601482fd7937d0854f4425219c562f342b5fded4fcfa1872cf4c51e05c3c56",
+      "outline": "6ae7f86a7f60b49c3ef6a49d9796032726f39a42ed00074249e6adb37d3a907e",
+      "model": "530502cfed9da558b57c96493b0cde24a3eba150ec5ca71a528ddbdc7f3edbde",
+      "note": "Narrow line next to much lighter roof modeled as very dark side projection"
+    },
+    {
+      "id": "0171253",
+      "segment": "7326000",
+      "width": 24,
+      "photo": "3910e2154eea9e0614967e1bbbb5f5feea83a4ca927ddca53e310c6ccaabc61d",
+      "outline": "29f309395ffd3e719eed956e6f83df98bf3d4433eecd2a4b2f10ddf77c88a982",
+      "model": "3d47f02baa6e91b6d533cfae09d08898550875c00174ee373cb8a4aa83e94cde",
+      "note": "Outline straddles pale roof and dark slot between white roofs, game shows dark top"
+    },
+    {
+      "id": "0172931",
+      "segment": "7307000",
+      "width": 24,
+      "photo": "93be3a70cf04e548524fb1a683cd3b5a5622f87d14d9adaebcc0ff5c52c8bd57",
+      "outline": "c6cbda3900ca530b05234a6e02ba8915d1830ad8e856e825e1084d323e3fb56e",
+      "model": "55a2974d318650389645bf7047abffafd828f7c0080c564db4d342fae8453769",
+      "note": "Short square on right of projecting stair in narrow gap. Pale patch around dark mark in photo",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "fc7ff1060330997d3b33b2ce7eaff6a80f804c8acebafe1bdab1b04711c56ea4",
+        "note": "Short pale shed visible just inside thin fence with passage to staircase"
+      }
+    },
+    {
+      "id": "0075060",
+      "segment": "7307000",
+      "width": 42,
+      "photo": "da6fdfbe077a32eb8a2e8af93e5bf4a167aa1861a39042a556c407e2fba6d7fa",
+      "outline": "63193ba199f814c418f47408752465d6142007b4e9169a10f6ddf39bfc9fa92d",
+      "model": "67b1ce82cd4caf675a410af1bb0c96bda845d6044bbf1e14d6b5ee90a53782e6",
+      "note": "Narrow gray roof with front stair extension and broad eastern gap beside it",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "c685f5b4147cbe1767c07732a0108b69e5fa9f5b01dd104564a6ca45284aac98",
+        "note": "Brown peaked roof with stair visible now, aerial cooler and grayer"
+      }
+    },
+    {
+      "id": "0101649",
+      "segment": "7308000",
+      "width": 33,
+      "photo": "515e2df4cd7e11fb58e63bfeeb190a3e33ba50093625803783b431dab91a97d2",
+      "outline": "d57e0993478b23974b0edbb619cc1d5122f44e6612005c66bcd79ca57eafb876",
+      "model": "eb9a748ade3fcde0a610cc341ace9369798776e89b09bf5606ec805be10b4be7",
+      "note": "Pale stepped roof with two projections at street end, smaller one reaches out farther",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "ce795a57704937cdc0551522366af5c8358064d76b15e7a593bf2cdfe0c14af8",
+        "note": "Narrower red gable and sand stair at left edge. Much warmer than aerial"
+      }
+    },
+    {
+      "id": "0078911",
+      "segment": "7308000",
+      "width": 36,
+      "photo": "36040c20bea19d7b7d61e6640e8441466c63531cbf4fafc530ff342f8a3f6de0",
+      "outline": "5ca05ce07db9b91ea8e766d20a7718d40f8e8c1f75243c639552da4e65365bb1",
+      "model": "e3f7a567b70e21d260cfeba7bbffdce4f7cadfe0c41a69ff11a88d220b2c5436",
+      "note": "Gray roof block has two setbacks on north side and dark adjacent front projection",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "31c9ac0a0e3f41b03e59674a863872715a78c313b6368a3902a25bbbd8205c85",
+        "note": "Light peaked roof with stepped back and red stair at front"
+      }
+    },
+    {
+      "id": "0012750",
+      "segment": "7307000",
+      "width": 59,
+      "photo": "8327f92ca16dd539928c00e3fb52c3ac78a5e02090ba45dc100f0ca51b4bb9f3",
+      "outline": "e5be0712d32df4026f5baddd01aee707d3ed6bcb38c22a229f8be70cf0707d49",
+      "model": "0c33c79df08f435f98af3c3dd3bfe1223090de1fd36bc5056beeb60f68233ef2",
+      "note": "Long light face on corner, alternating darker and lighter marks down west edge",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "ad1a8b4d0a8dc592c02da60683f16f4d3e25152c50212dd1c6aafbaaaa7fa5e8",
+        "note": "Long bright roof and small tower toward corner. Little texture on roof"
+      }
+    },
+    {
+      "id": "0165207",
+      "segment": "7309000",
+      "width": 24,
+      "photo": "42831e1fa497fb329b4275f58ce48c9b9c752be97508c5de8f8cae046cfb7a77",
+      "outline": "21deaa95c8ee9b69aaf5bdd44967e798bb87a1328d435b0e9522feef69738145",
+      "model": "0ab59846ba92b47ac25f3585fd03b051e8125c78fc738cbe9d52651197f07d8b",
+      "note": "Narrow rectangular roof between houses with similar bright end in aerial",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "d29bec78ddc6cb61791382b55cd5f3e8dc52b907c21f8ba0a6691f147d675775",
+        "note": "Low tan rectangle behind hedge. Pale spot in aerial may include vegetation"
+      }
+    },
+    {
+      "id": "0013114",
+      "segment": "7309000",
+      "width": 45,
+      "photo": "8da21abcfc14813d23ce1913d8b16685159a78af5883f93249b7041667b0775c",
+      "outline": "1ee81500909dfa6cbda87c6c9b0c5f711a0b3fd1a5148daecc724e8703397dd8",
+      "model": "c1485767f279e8713860fde2c95d7c5027a6257a38a903497db42548de765b63",
+      "note": "Broad roof and paired small projections either side of recessed center with a narrow back wing",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "ebdfb3c338ff36b1fc7b6886fb250b3461407c6943279d6c3ce3c737897efaae",
+        "note": "Twin red caps and separated stair in front of light main roof with rear extensions"
+      }
+    },
+    {
+      "id": "0128908",
+      "segment": "7310000",
+      "width": 26,
+      "photo": "e82da9c3fa278d267f4ddaf4bd20238fcfe1462df629b325975b06c3fe3aee0a",
+      "outline": "e9e92fdcca792fa210e0cfbdb7c3d7331870134c5994fa177f0e054a54bfe647",
+      "model": "0e7080db5df00b2604f82be24170fade82e0a304a6148e099c367f7424b26b76",
+      "note": "Pale narrow roof near dark strip and a tree. Render darker on west side",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "7daf08502a84199a8fbd8f60076407a2d06131c5e94f79d689dfa7b60d895246",
+        "note": "Roof follows side indentations with narrow stair slot facing street, tree outside frame"
+      }
+    },
+    {
+      "id": "0166988",
+      "segment": "7312000",
+      "width": 24,
+      "photo": "e081a19e1fb3b17ebcfb74c8a32e76ea3ce43862d86c25f70516c78facaa5147",
+      "outline": "0e196fcb5ee8a82b631f257fb45d1203fb2352969264379370c576fbbb2872d9",
+      "model": "d8d691f6a8769c458a9d9231f0e09a0c2a6c466b45971023e3e9cc94f23c87b6",
+      "note": "Small pale rectangle sits well behind street row with some adjacent vegetation",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "a4d2461c1cc236afc61b6a8e63c2d3031089b1610a36e1710ddd87c132b6c4b2",
+        "note": "Pale separate roof between larger forms, surroundings sparse in game"
+      }
+    },
+    {
+      "id": "0073049",
+      "segment": "7312000",
+      "width": 40,
+      "photo": "d1eae0de5e198703bcc95b221ec0f4dc9290c70495e88d82d416d9bbf90ba774",
+      "outline": "d9cd812cea10b572d9c9c1dc927b661a86478d54dc403eca756bf5e0edf730f7",
+      "model": "2e5ae7ec0e206fe1c8b4dc3108b994288c2e32ebe21b64ba78faf9d302092c45",
+      "note": "Long narrow roof with shallow angle to front. Much lighter aerial rectangle",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "9f1777ac26a970761b937b851e00b2d0caa531e62e5dd3ddd27640d05b408c37",
+        "note": "Red cap at end of long pale strip and recessed balcony to east"
+      }
+    },
+    {
+      "id": "0074595",
+      "segment": "7312000",
+      "width": 29,
+      "photo": "8245b865e9fb8c922a8c576240a5ffa9b3bc6ebc5a6a24a64e21b77994391174",
+      "outline": "c2990235e6a56487b1ae9d0bb2ff6999311be254874de6c04188955ace4e6bc8",
+      "model": "1cf17601552dc4e1be5041d9f1392cb2065c36091ec733f53691aaba7a273611",
+      "note": "Light broad rectangle in aerial with darker mark on west by shadow, game top brown",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "e1d862229c55c7f2e87afbd023e236f5ba7e5cbf370ce0b199d3e64759642b5b",
+        "note": "Broad hip colored orange on short edge of gray rectangle. Aerial much paler"
+      }
+    },
+    {
+      "id": "0017848",
+      "segment": "7312000",
+      "width": 48,
+      "photo": "8c8d308e00e999f074db16c56ca4da1e59c7a2236a5dd0c392adef07451cf53f",
+      "outline": "94d97d64f6d87db51d5842d484e54a28816c46153c9c8703386e2ad0a4051ef5",
+      "model": "a310342b216cf565f4b36d87b11ad2b40bc03ad73d73bcfc08671581e0a20484",
+      "note": "Deep pale corner roof has cutback at rear, notches on eastern edge",
+      "recheck": {
+        "revision": "irving-steps",
+        "model": "fb1031ee61d285414a37441eccd679ff418af15a6d2a6ff3f5eabc7e03304f4d",
+        "note": "Pale elongated top with recessed front band and raised central projection over sign"
+      }
     }
   ]
 }

@@ -188,3 +188,74 @@ test('Irving from 19th to 22nd has a walkable fuel court, narrow fence and reces
     assert.deepEqual(profiles[0], profiles[1])
   }
 })
+
+test('Western Irving separates exposed stairs, the foundation tower, and the upper shop floor', async (t) => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { Batch, Elevation, Wall } = await server.ssrLoadModule('/src/geometry.ts')
+  const { irvingSteps } = await server.ssrLoadModule('/src/irvingSteps.ts')
+  const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+  const { point } = await server.ssrLoadModule('/src/houseDetails.ts')
+  const bytes = new Uint8Array(readFileSync('public/world/relief.bin'))
+  const terrain = new Elevation(
+    read('index').grid,
+    Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
+  )
+  const lots = ['-30_8', '-31_8', '-32_7', '-32_8'].flatMap((k) => read(k).b)
+  const roofs = {
+    '0172931': 60,
+    '0075060': 64.16,
+    '0101649': 62.5,
+    '0078911': 62.4,
+    '0012750': 65.99,
+    '0165207': 57.34,
+    '0013114': 61.19,
+    '0128908': 59.2,
+    '0166988': 50.37,
+    '0073049': 55.1,
+    '0074595': 55.8,
+    '0017848': 58.86,
+  }
+  for (const [id, top] of Object.entries(roofs)) {
+    const raw = lots.find((l) => l.id === id)
+    assert.ok(raw, id)
+    const profiles = []
+    for (const near of [true, false]) {
+      const lot = { ...raw }
+      const { p } = lot
+      const b = new Batch(terrain, {})
+      for (const stale of [p.slice(1), [[0, 0], ...p.slice(1)]])
+        assert.equal(irvingSteps(b, { ...lot, p: stale }, near), undefined)
+      const parts = irvingSteps(b, lot, near)
+      profiles.push(parts)
+      assert.ok(parts?.length, id)
+      assert.ok(Math.abs(lot.top - top) < 1e-6, id)
+      assert.ok(parts.every((v) => v.base < v.top && v.p.length >= 3))
+      for (const group of b.surfaces.values()) assert.ok(group.xyz.every(Number.isFinite))
+      for (const group of b.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
+      const height = (start, end, u, out) =>
+        Number(measuredRoof(lot, ...point(new Wall(b, ...p[start], ...p[end]), u, out)).toFixed(4))
+      if (id === '0012750') {
+        assert.equal(height(2, 3, 2.1, -0.8), 65.99)
+        assert.equal(height(2, 3, 5.4, -0.8), 62.92)
+      }
+      if (id === '0017848') {
+        assert.equal(height(0, 1, 6, -1), 56.28)
+        assert.equal(height(0, 1, 6, -4), 58.66)
+      }
+      if (id === '0013114') {
+        for (const u of [8.6, 9.8]) {
+          assert.equal(height(10, 19, u, -2), 57.74)
+          assert.equal(height(10, 19, u, -5.1), 60.72)
+        }
+      }
+      if (id === '0078911') assert.equal(height(2, 10, 6, 3), 58.33)
+      if (id === '0101649') assert.equal(height(4, 13, 3, 3), 58.36)
+    }
+    assert.deepEqual(profiles[0], profiles[1])
+  }
+})
