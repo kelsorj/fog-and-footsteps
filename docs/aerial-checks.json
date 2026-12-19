@@ -19009,6 +19009,280 @@
         "model": "897cfeda9e1dc4fe73c33a0baddcd4c8857da8f71a776892299c2309dc9d7582",
         "note": "The short block is gone. The tapered edge of the tall canopy covers the retaining wall beside an open driveway."
       }
+    },
+    {
+      "id": "0170634",
+      "segment": "7279000",
+      "width": 24,
+      "photo": "5e1df38b45a0e16ed1328bd6a471cc1742508088143c8e2aced2df57726f24c9",
+      "outline": "3ca1992830d6c02a189e4a7b616054ae750a466e16a5eb7c88b2f6f2f3f36661",
+      "model": "7fb88b358ee3e561588068d7e0e3c26bcae868f083bfd0ca8ae3cdbfd58f8520",
+      "note": "Dark patch touches northeast corner of larger pale roof under trees, small square form uncertain."
+    },
+    {
+      "id": "0175251",
+      "segment": "7280000",
+      "width": 24,
+      "photo": "17a4f2d7ddc70e832b2d4f092460fecc920204206a75ca5735371ac040a5e68d",
+      "outline": "56bdbbf732f7a6c1637010f501dc3c703fdb14601bd717d0dbdef32948f017f9",
+      "model": "214be9dad18dd88ce4d83eec0e20c439e7b77b57ca4d6557733cf01870619051",
+      "note": "Thin sliver in dark yard west of long gray roof, game shows only two narrow strips."
+    },
+    {
+      "id": "0167567",
+      "segment": "7283000",
+      "width": 24,
+      "photo": "e3ee01b8b4a9376b5b835e4b348e31abc82a45482162f6f5767a6ca64aaf664b",
+      "outline": "0fa661b1eadf2b12919b3ee8c40c84b50dc88c2e74a69c9ba92d24cc577a4fa3",
+      "model": "6479fa321e8528df7f19e2ac1d56910d520fc2964572aed39f939af5fba4d9b5",
+      "note": "Long dark green yard shape, foliage prevents confirmation of freestanding rectangle."
+    },
+    {
+      "id": "0026545",
+      "segment": "7284000",
+      "width": 48,
+      "photo": "87893f550cda1bee1bb1a25c185f9c77d035333c0b46d16b29a282f0b17eb8cf",
+      "outline": "c4ef975faf6cbb717c5b3ec814b6ff2f86e5ec544dd43007b51c03a9911a5a2e",
+      "model": "2968d5e10a93e8d85c8f942668327b5ce9967693958b58099bd7c09f09212e16",
+      "note": "Long blue gray roof has lighter western wing, small notches unclear."
+    },
+    {
+      "id": "0021188",
+      "segment": "7284000",
+      "width": 79,
+      "photo": "68ff0808490f7bda4f9ac29e357dfbe8b01e1bd645b3451a723abe869d5f0f7b",
+      "outline": "a616b011d0fab0166aabaf16435ded493c9fc0f6e4a097970d3ae11b917aa898",
+      "model": "54658ebb1a540e72e2f7ba6b2de372db9642beff2f8e3172c86872a8efff45ec",
+      "note": "Deep narrow gray strip next to light roof with midblock rear setback.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "e8e4847bf93bf9d4cfce016416afb5b2147cea83f34ca8e02bccc938e6c5f8e6",
+        "note": "The sign runs fore and aft above the taller portion of the slim gray roof. Left edge shaded differently."
+      }
+    },
+    {
+      "id": "0014674",
+      "segment": "7284000",
+      "width": 73,
+      "photo": "097316e3f97d3955dd3a78103c4122dd13a79af41786a9366f017fb34c1d37ff",
+      "outline": "530a0b67f5c5385f6d96045eda30082fe0d702b0b8fec778eb759aa14588f3a6",
+      "model": "f724da5add0ad54166fd379445262bf4be996452c00b0d1ebfa5707e4d3580f7",
+      "note": "Deep slate roof between pale neighbor and gray retail hall, small west rear jog indistinct.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "4ffdb139b31bd60b16dad1cf067d0c47f7fa346429b51cb0be6b340ac16a555e",
+        "note": "The street half stands taller now with a visible drop behind. The alley end still has the side step."
+      }
+    },
+    {
+      "id": "0014229",
+      "segment": "7285000",
+      "width": 61,
+      "photo": "6d5fc215b38a5ce7346a4bcf59069771520c3897a9dcb8734cb351fde38af2ad",
+      "outline": "2d47649e06a5df1e017704476d656e25ae727bda4b5c92db4e6347364f862e9c",
+      "model": "ec7cd5644b47f92e4aea72fd419cac447e37b159d3006d09ea506a2c2e1f0d47",
+      "note": "Long pale roof slightly wider at street than alley.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "88cf30219ca8ea57a0ed875a86ad0ca241d082dccf5938ad1a538bb73d2d3525",
+        "note": "The pale bar remains largely continuous beside the hardware store, red trim on the street edge."
+      }
+    },
+    {
+      "id": "0008519",
+      "segment": "7285000",
+      "width": 59,
+      "photo": "5fa020f7fe03de8e97b1a7d5c802539de6edb3ff63e0d4c4a66287669fc7b10c",
+      "outline": "37206930dc9c88456e21ba3444ad5f21512c7395be9514ef4c92e4275fd1fc1f",
+      "model": "63715be6b0b427ef27d20a8d3567e459f7ac40533fe8081b0321a0f67fab22fd",
+      "note": "Broad neutral gray rectangle next to narrow pale strip, lighter patch toward rear.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "674cee2f3a0369609483893f112d5f84e0581cb504d42de1c8dfb46132815351",
+        "note": "Distinct lower rear plane across the broad shop roof, brighter than the reference at the street."
+      }
+    },
+    {
+      "id": "0018413",
+      "segment": "7285000",
+      "width": 60,
+      "photo": "6925f3b0e0eadfba6ec6d9d12dad61a0967d6dd5e571c976db84e01bfd708aa1",
+      "outline": "1e14b6447cc42deb1ea316be2e0f2de150ec07a55b0ff94118296f773cb37376",
+      "model": "643eff646297beea9b5be9dcde265b8a63acaba83bdb3b72844b10c2539befa1",
+      "note": "Bright white narrow bar immediately west of gray shop hall.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "f706306459ef2034f1d1389c99adc9f14c680006056df5c6864520f22e4995fb",
+        "note": "Light roof reaches the new beam over the open entrance, narrow gray line near street."
+      }
+    },
+    {
+      "id": "0026973",
+      "segment": "7292000",
+      "width": 54,
+      "photo": "e769587e9c288b8b023854ceb0fdb7751e986621753cfe902b0c85da654b3677",
+      "outline": "72e376dafbfebbac20bcb002bffd6ae7f3f627977cfb60ecbc0c775043a4136d",
+      "model": "08c6ddc2818f41404fb11f0c904dfd87fca1b680dad180ea6e0dbd6e4ff2192a",
+      "note": "Darker roof at corner with setbacks to west and light trim.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "fb46a4c8b591733c551fa58299e3617fdac3cb7c464ae01431e8ba8cc948fb1f",
+        "note": "The front gray mass now drops to a lower wing behind the store, west notches remain."
+      }
+    },
+    {
+      "id": "0098893",
+      "segment": "7292000",
+      "width": 36,
+      "photo": "709b788d93e47269ef4f02ea26c7c34c666fcbaffe7e91406ab0ee341174b44d",
+      "outline": "984bb8e21f6d41a6f431d1b9f3ee6fabb669d450b7aff0e4c2276fe6afe8be9c",
+      "model": "eedee894c6191317e0052bdb94328db7016a99835769541ac93ae9b7fa220c80",
+      "note": "Blue gray roof against open dirt parcel, small rear tail.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "92f6befcec1f02cfd571bc892e9875f6aa31207205a093325c1b7f2e2c2f6b46",
+        "note": "Blue gray top now has a continuous street wall beside level earth, rear extension still visible."
+      }
+    },
+    {
+      "id": "0161745",
+      "segment": "678000",
+      "width": 24,
+      "photo": "c6d3d5d0430cb86714359c252f98d87c2edd948a5c331e3febd07140194a4eca",
+      "outline": "1bf62378fa90f8b32fc88809455b52fea7fc8d6db3b61d35d319b4be6f656429",
+      "model": "9f2d1f3cb1487afabd7669e5390360fbc0f765d8ccb27b0532923792e4d508bf",
+      "note": "Tan surface continuous with dirt, no distinct roof edge or shadow to match game box.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "81de0bb708f38b1d7410143d7b972381e0c1f1702dc87044ec3705f7f9b1f466",
+        "note": "Bare soil occupies the former roof rectangle and continues across the lot with no building shadow."
+      }
+    },
+    {
+      "id": "0004052",
+      "segment": "7284000",
+      "width": 63,
+      "photo": "4935494b173b49939f9101088abff4705cd541bc2994080484cb15cf2a6b52d7",
+      "outline": "2a5280540fce0e2551d5db56be5bddcc78d8287205066c17fb2cff7c5ca4a266",
+      "model": "e4e82ffc31fbecaf2c99cdae0a095c0450b22340ee7faf8396b9b1e8b6b49e99",
+      "note": "Broad flat gray corner roof behind curb, narrow cut towards western side.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "0d8259c1c8949b43fd441cb0bbdae893fa7864eef45709afda939a45e3698827",
+        "note": "The side cut is retained in the broad roof, warmer and more uniform than aerial."
+      }
+    },
+    {
+      "id": "0010147",
+      "segment": "7284000",
+      "width": 49,
+      "photo": "8e0450b5c95d76c0543f6f5a770ae2b03053a292caf3b0506b3f0119e9b1607e",
+      "outline": "b67067c9526eb965768abb3548445bcff511d5abddf9c230639feb8df945dec0",
+      "model": "56528ad23301073fb1bef6d828f81868c781078d90adf0cabbc0d5638b71b0d1",
+      "note": "Pale rectangular roof with central dark equipment streak.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "5f3130b2ec0b689861ffd0eede6626bba1a9cf1e948153aa15fe8b67b531175d",
+        "note": "Pale roof between darker neighbors, still missing the dark mark and vents."
+      }
+    },
+    {
+      "id": "0020014",
+      "segment": "7284000",
+      "width": 68,
+      "photo": "100ad14e592ffdb3ba8e64671292d37355a574c3346f05e3bbbf0b864d618c07",
+      "outline": "8e4a587b224b95b125e781b531253c7a3e0776ff8f5b57a29b058e51e75b8392",
+      "model": "6e53d3458719ce3a9d19d1c6cfac0ad146212af8cf2796500cd562fbc2e4e42d",
+      "note": "Shorter gray strip between white roofs with a step at back.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "83ebb18b8fbf5c57aaa3388f4de6a5d1a6d6d6b761a4986888d4651ebb5c82e9",
+        "note": "Gray strip between lighter roofs remains straight at the front. Back narrowing still visible."
+      }
+    },
+    {
+      "id": "0089059",
+      "segment": "7292000",
+      "width": 38,
+      "photo": "fc30de92119cf6bb8bf2cc10d01203dc3a24dd24c667dcb452c35879dacebdb8",
+      "outline": "f2dd0382da0410f77596c4c0f8070ee9bbf2dff3e60736e17cbb078ba60cb5c2",
+      "model": "d13a94c2d86d5a8a6f22a5ed9a542ddf69ba65b3213b220b3e6b186fd3708260",
+      "note": "Narrow medium gray bar with small rear extension beside rusty brown roof.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "a4ff3944ad2832d8ce980b3b19c9608b6a5525b24a1f18ef44395a1bed09c50c",
+        "note": "The block behind the setback now has a raised central dormer over a small ground floor extension."
+      }
+    },
+    {
+      "id": "0116378",
+      "segment": "7292000",
+      "width": 39,
+      "photo": "5f7ba4dd37c7f9b59f3647837d9b8e731ddf4dfb0369744e9a9279ef821277a2",
+      "outline": "5824f30b550257436a45a85f1577c6ed881fd654d01286c959a80226c92eb4eb",
+      "model": "6e289e4675a7925248ac29b93d1dae5954fd1dc40ce2720f9e2e4afa0ff5c20f",
+      "note": "Gray roof slightly behind neighbor at street, small stepped rear.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "feb3df996966c613a998e2c2808a9fc09dd53f5e80ce8ff35bb588cf908a1bf5",
+        "note": "Contiguous gray tops behind different front projections, rear tail still visible."
+      }
+    },
+    {
+      "id": "0035006",
+      "segment": "7292000",
+      "width": 43,
+      "photo": "934697e5c0015b5cb6caff08dfd28973e34b6c6f7ebac847dbc5a24fbe1453fb",
+      "outline": "215d8b1537a21d0996384664f4c1c8e69260983eda04543c46a1bc6912c75e91",
+      "model": "09efde8e38ea7334378078c2487cd66ab429344db8bd63f5c58cf5a60bb4325a",
+      "note": "Long pale strip with a small forward projection nearer the west edge and a darker back.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "62693001ca87e3069a41d0e4c3322fd7a6706534ceb19d8dfa348b78351077b6",
+        "note": "Pale long roof has a low contrasting rear section. The balcony edges are visible at the street."
+      }
+    },
+    {
+      "id": "0139593",
+      "segment": "7292000",
+      "width": 28,
+      "photo": "1a5117681db4908eeb868ea124499764b7c3019da545fd4dbf62b9cfc20b904a",
+      "outline": "4fe90e525c247ef550db46e748583e1cefcbe2545c34ca1125d18ad718379da4",
+      "model": "998203d55eceeb32bb9640d53a2b5e74aa715885b16369c329ca98216c379544",
+      "note": "Stubby mid-gray rectangle with a small rear step beside the pale bar.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "5a82668a0a8e227ed2dd11b6e08a42c0391986079bbd592df325902b0c1f14f7",
+        "note": "Darker sloping front roof with dormer and distinct back step. The reference does not show the ridge clearly."
+      }
+    },
+    {
+      "id": "0113149",
+      "segment": "7292000",
+      "width": 34,
+      "photo": "713c14315806948026c9e28d9f219cb2185557367b7560a2e4bfdf8748460b37",
+      "outline": "64c87afadb94a33020e77863ec81a8b61858e4357531a3ec6e352ffae7fe5bcf",
+      "model": "341aa2b8a53a3d1354eb7a8fcc6bccccd7182e203ddfb774506137eed1f5c8a3",
+      "note": "Light gray compact roof with a small step at street, darker extension at rear.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "3dfb96196ddcfcc2c4cec341aa2949f09207be1d2f29c8fbed3976cc1d3beac1",
+        "note": "Setback leaves a distinct low strip at street, upper roof more uniform than the photo."
+      }
+    },
+    {
+      "id": "0084226",
+      "segment": "7292000",
+      "width": 51,
+      "photo": "0ed4b39f68985025bafb75647cbb14033c6c79cea3199e7475c7396958bf34ee",
+      "outline": "a86855ff96fceb57d370bd454efce75da55ad2073891f6213b41eabd258e2936",
+      "model": "48fffa01bf2eb0d37d7d96e29544136df3c71c577aa2e08f18ea97e7584545ef",
+      "note": "Visibly lighter narrow roof between two gray houses. Indistinct skinny tail at rear.",
+      "recheck": {
+        "revision": "irving-stores",
+        "model": "75c557a0f4f6d834cfada804fd75849c1afd1da500caa2c59fc847ba8db0ac17",
+        "note": "Light body now behind the shallow storefront with its narrow rear extension still present."
+      }
     }
   ]
 }

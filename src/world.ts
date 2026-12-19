@@ -1,6 +1,7 @@
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
 import { rankinDrives, rankinRow } from './rankin'
+import { emptyIrvingLot, irvingBuilding, irvingTree } from './irving'
 import { hillwayPlan, parnassus } from './parnassus'
 import { judahBuilding, judahPalm } from './judah'
 import { lawtonCourt, lawtonCuts, westLawton } from './lawtonWest'
@@ -520,6 +521,7 @@ function architecture(
         westLawton(batch, item, near, entry.owned) ??
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
+        irvingBuilding(batch, item, near, entry.owned) ??
         parnassus(batch, item, near, entry.owned) ??
         judahBuilding(
           batch, item, near, entry.owned,
@@ -1083,7 +1085,8 @@ export class CityWorld {
             const { roads, details } = this.streets.tile(key, data.r)
             data.r = roads
             data.details = details
-            data.t = streetTrees(this.planting, key, data.t).filter(
+            const trees = streetTrees(this.planting, key, data.t)
+            data.t = (key === '-25_8' ? trees.map(irvingTree) : trees).filter(
               ([x, z]) =>
                 this.waterfront.keepTree(x, z) &&
                 santiagoTree(key, x, z) &&
@@ -1109,6 +1112,7 @@ export class CityWorld {
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
+              if (key === '-25_8' && emptyIrvingLot(lot)) return []
               if (key === '-19_9') {
                 const plan = hillwayPlan(lot)
                 if (plan) return [plan]
