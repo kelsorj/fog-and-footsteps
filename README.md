@@ -44,7 +44,6 @@ Open the local URL printed by Vite. The district, textures, schedules, sky light
 | T | Open the traffic map and select a service or vehicle, then choose **Follow in 3D** |
 | Escape during follow | Return to your last walking location |
 | P | Compare the nearest 360° photo |
-| Photo map | Inspect citywide coverage and individual 3D buildings |
 | 5 | Visit the projected facades on California Street |
 | 6 | See the Mapillary photographs at Sacramento and Powell |
 | 1 / 2 / 3 / 4 | Jump to Powell, the cars, the Fairmont or Grace Cathedral |
@@ -260,7 +259,7 @@ The bundled service calendars run into January 2027. Run `npm run transit` with 
 
 The [street survey](http://127.0.0.1:5175/survey.html) covers both sides of every indexed city street. Shift-click a building with the pointer released to review it. Use the [survey guide](docs/city-survey.md) for evidence, source permissions, coverage gaps and rebuild commands. [Unity Plaza](http://127.0.0.1:5175/#building-unity) is the first public space in the Ocean Avenue audit.
 
-**Photo map** opens `/facades.html`. The [December survey](docs/facades.md) found 46,455 possible Mapillary matches and 1,837 Panoramax preview footprints. Select an orange dot to inspect a building. Installed facades appear automatically, including the [reviewed example](public/facades/reviewed/reviewed.json) at `/facades.html#0027417`. With the local Mapillary relay enabled, choose a blue square to load that block's candidate buildings and project a photo onto the selected wall. Use the arrow keys to switch buildings and Escape to return to the city. The survey includes unverified camera positions. Some images may be missing or obscured.
+The separate [photo map](http://127.0.0.1:5175/facades.html) shows citywide coverage and individual 3D buildings. The [December survey](docs/facades.md) found 46,455 possible Mapillary matches and 1,837 Panoramax preview footprints. Select an orange dot to inspect a building. Installed facades appear automatically, including the [reviewed example](public/facades/reviewed/reviewed.json) at `/facades.html#0027417`. With the local Mapillary relay enabled, choose a blue square to load that block's candidate buildings and project a photo onto the selected wall. Use the arrow keys to switch buildings and Escape to return to the city. The survey includes unverified camera positions. Some images may be missing or obscured.
 
 In Nob Hill, press **P** for the closest of five [Panoramax photographs](public/credits.html#panoramas) along California and Mason. Look around with the mouse or arrow keys. **P** or walking returns to 3D. Each photo is loaded locally on demand. The image comes from a nearby camera position, with its distance shown. The photographic view is independent of the live simulation.
 

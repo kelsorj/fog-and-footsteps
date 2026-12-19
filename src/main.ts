@@ -971,10 +971,6 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     traffic.map.toggle()
   }
   el('open-traffic').onclick = trafficMap
-  el('atlas').onclick = () => {
-    location.href = './facades.html'
-  }
-  el('panorama').onclick = compare
   const visit = (place: string) => {
     const view = views.get(place)
     if (!view) return
@@ -1004,7 +1000,6 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     photos.close()
     void audit.open(id, view)
   }
-  el('buildings').onclick = () => review()
   const fromLink = () => {
     const hash = location.hash.slice(1)
     const building = hash.match(/^building-(\d{7}|unity)(?:-([a-z]+))?$/)
@@ -1386,7 +1381,6 @@ function run(
     el('city-view').setAttribute('aria-pressed', String(target > 1.23))
     el('city-view').title = target > 1.23 ? 'Return to street (V)' : 'View the entire city in 3D (V)'
     el('tracking').hidden = !transitView
-    el('panorama').hidden = high || transitView || !world.terrain.district(x, z)
     el('controls').hidden = transitView
     el('compass').hidden = transitView
     if (frame % 5 === 0) {

@@ -1124,7 +1124,7 @@ button svg {
   display: none;
 }
 #hud.underground
-  :is(#compass, #inset, #toggle, #panorama, #city-view, #keys, #mly-credit, #locator, #photo-note) {
+  :is(#compass, #inset, #toggle, #city-view, #keys, #mly-credit, #locator, #photo-note) {
   display: none !important;
 }
 #hud.underground .location {

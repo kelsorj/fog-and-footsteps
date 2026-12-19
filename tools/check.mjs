@@ -130,6 +130,10 @@ try {
     await page.unroute('**/world/photos.json', holdCatalog)
   }
   await page.waitForFunction(() => demo.traffic.map.shots.length > 0, null, { timeout: 60000 })
+  assert.deepEqual(
+    await page.locator('#tools button').evaluateAll((buttons) => buttons.map((b) => b.id)),
+    ['explore', 'open-traffic'],
+  )
   const state = () =>
     page.evaluate(() => ({
       x: demo.walker.position.x,
@@ -445,7 +449,7 @@ try {
     return [w.position.x, w.position.y - w.at(w.position.x, w.position.z)]
   })
   assert.ok(west[0] < -430 && Math.abs(west[1] - 0.882) < 0.15, 'walk beyond the original west border')
-  await page.keyboard.press('g')
+  await page.click('#explore')
   await page.click('#discover')
   await page.waitForFunction(
     () => !document.querySelector('#tracker').open && location.hash.startsWith('#wall-'),

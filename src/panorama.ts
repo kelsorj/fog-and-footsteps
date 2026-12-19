@@ -8,7 +8,6 @@ export class Panorama {
   private scene = new T.Scene()
   private sphere = new T.Mesh(new T.SphereGeometry(10, 80, 40), new T.MeshBasicMaterial({ toneMapped: false }))
   private note = document.getElementById('photo-note')!
-  private button = document.getElementById('panorama')!
   private request = 0
   private current = ''
   private catalogue?: Photo[]
@@ -22,7 +21,6 @@ export class Panorama {
     this.request++
     this.note.hidden = true
     this.open = false
-    this.button.innerHTML = '360° photo <kbd>P</kbd>'
   }
   async toggle(x: number, z: number) {
     if (!this.note.hidden) {
@@ -32,7 +30,6 @@ export class Panorama {
     const token = ++this.request
     this.note.hidden = false
     this.note.textContent = 'Loading the nearest 360° photo…'
-    this.button.innerHTML = 'Back to game <kbd>P</kbd>'
     try {
       this.catalogue ??= (await (await fetch('./photos/panoramas.json')).json()) as Photo[]
       const distance = (p: Photo) => Math.hypot(p.x - x, p.z - z)
@@ -60,7 +57,7 @@ export class Panorama {
       credit.target = '_blank'
       credit.rel = 'noopener'
       credit.textContent = photo.by + ' · CC BY-SA 4.0'
-      this.note.append(credit)
+      this.note.append(credit, 'Press P to return')
       this.open = true
     } catch {
       if (token === this.request) this.note.textContent = 'Photo unavailable. Press P to return.'
