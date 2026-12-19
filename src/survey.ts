@@ -509,7 +509,11 @@ async function run() {
   const roofOnly = [...roofChecks.keys()].filter((id) => !inspected.has(id)).length
   text(
     'comparison-count',
-    `Of ${num(inspected.size)} buildings compared at street level, ${num(differences.size)} showed differences, ${num(partial)} had only partial views and ${num(obstructed.size)} had no usable view. Codex rechecked ${num(revisited.size)} in 3D. Of ${num(roofChecks.size)} roof comparisons, ${num(roofOnly)} were on buildings without a street comparison. Comparisons do not grant approval.`,
+    `Of ${num(inspected.size)} buildings compared at street level, ${num(differences.size)} showed differences, ` +
+      `${num(partial)} had only partial views and ${num(obstructed.size)} had no usable view. ` +
+      `Codex rechecked ${num(revisited.size)} in 3D. ${num(roofChecks.size)} roof comparisons included ` +
+      `${num(roofOnly)} additional buildings, bringing the total to ${num(inspected.size + roofOnly)}. ` +
+      'Corrections go straight into the game. Notes are optional.',
   )
   const rules = Object.entries(reasons)
   const photos = new Map<string, [string, Face][]>()
@@ -929,7 +933,7 @@ async function run() {
     }
     text('title', ocean.get(id)?.name ?? walkViews.get(id)?.[0] ?? 'Footprint ' + id)
     const checks = rules.filter(([bit]) => flags[id] & Number(bit)).map(([, reason]) => reason)
-    text('checks', checks.length ? 'Review · ' + checks.join(' · ') : '')
+    text('checks', checks.length ? 'Flags · ' + checks.join(' · ') : '')
     text(
       'source',
       label + ' · ' + gap + ' m from centerline' + (held.has(id) ? ' · some views withheld' : ''),
@@ -1214,7 +1218,7 @@ async function run() {
         num(walls.checked) +
           ' catalog walls screened · ' +
           num(walls.withheld) +
-          ' withheld before manual overrides. The photo count excludes custom Ocean models and the separate downtown atlas.',
+          ' withheld before site-specific adjustments. The photo count excludes custom Ocean models and the separate downtown atlas.',
       )
       stats()
     } catch {

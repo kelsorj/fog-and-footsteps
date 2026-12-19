@@ -131,7 +131,7 @@ def main():
                 ).read_bytes()
             )
             print(
-                f"Installed visual audit • {report['kept']:,} kept • {len(report['hidden']):,} withheld before manual overrides"
+                f"Installed visual audit • {report['kept']:,} kept • {len(report['hidden']):,} withheld before site-specific adjustments"
                 f" • {len(report.get('masks', {})):,} masked • {len(report.get('cuts', {})):,} trimmed"
             )
         job = s.get("recovery")
@@ -153,7 +153,7 @@ def main():
         )
         receipt = json.loads((PROJECT / "public/world/revision.json").read_text())
         print(
-            f"{receipt['accepted']:,} survey walls on this Mac before manual review",
+            f"{receipt['accepted']:,} survey walls on this Mac before visibility checks",
             "• delivered" if delivery.DONE.exists() else "• waiting for next delivery",
         )
         if s.get("first_total"):
