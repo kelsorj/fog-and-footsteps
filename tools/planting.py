@@ -4,7 +4,35 @@ import numpy as np
 import shapely as sh
 
 
-def planting(trees, roads, ground_plans, streets, landscape, islands, protected=()):
+def driveway_paths(buildings, records):
+    """Reserve measured curb approaches even when a custom wall takes priority."""
+    plans = {int(key): int(code) for key, code in records}
+    paths = []
+    for b in buildings:
+        key = b["id"]
+        if not key.isdigit() or int(key) not in plans:
+            continue
+        code = plans[int(key)]
+        p = b["p"]
+        edge = (code & 63) - 1
+        if (code >> 24) & 63 != len(p) or not 0 <= edge < len(p):
+            raise ValueError(f"Rebuild driveway survey for {key}")
+        depth = (((code >> 6) & 3) * 8 + ((code >> 21) & 7)) / 2
+        size = (code >> 16) & 31
+        width = 4.75 if size == 25 else (100 + size) / 40
+        base = np.array(p[edge])
+        delta = np.array(p[(edge + 1) % len(p)]) - base
+        axis = delta / np.linalg.norm(delta)
+        center = base + axis * (((code >> 8) & 255) / 20)
+        half = axis * (width / 2)
+        curb = center + axis[::-1] * [-depth, depth]
+        paths.append([center - half, center + half, curb + half, curb - half])
+    return paths
+
+
+def planting(
+    trees, roads, ground_plans, streets, landscape, islands, protected=(), driveways=()
+):
     # Match the round strokes in world.ts, landscapes.ts, islands.ts and twinPeaks.ts.
     # Use a citywide index so intersections, buildings and moves can cross tile edges.
     paths = list(roads)
@@ -50,6 +78,10 @@ def planting(trees, roads, ground_plans, streets, landscape, islands, protected=
     park_hits = conflicts(sh.points(parks), 0.85)[0]
     obstacles = [sh.Polygon(p) for p in ground_plans]
     walls = sh.STRtree(obstacles)
+    aprons = sh.STRtree([sh.Polygon(p) for p in driveways])
+    park_hits[aprons.query(sh.points(parks), predicate="dwithin", distance=0.6)[0]] = (
+        True
+    )
     park_hits[walls.query(sh.points(parks), predicate="dwithin", distance=0.4)[0]] = (
         True
     )
@@ -80,6 +112,7 @@ def planting(trees, roads, ground_plans, streets, landscape, islands, protected=
     ok = (distance > 1) & (move < 3.92)
     proposed = np.round(xy[i[ok]] + delta[ok] * (move[ok] / distance[ok])[:, None], 1)
     obstacles.extend(sh.Polygon(p) for p in protected)
+    obstacles.extend(aprons.geometries)
     obstacles.append(canopy)
     obstacles.extend(sh.Polygon(b["rings"][0]) for b in landscape["basins"])
     obstacles.extend(sh.Polygon(p) for p in streets["parking"])
@@ -115,7 +148,37 @@ def planting(trees, roads, ground_plans, streets, landscape, islands, protected=
     eligible = ~blocked[hits]
     hits, which = hits[eligible], which[eligible]
     blocked[hits] = True
+    # Slide a conflicting sidewalk tree along the facade to either side
+    # of the opening. Test the destination against every nearby approach.
+    trunk, path = aprons.query(points, predicate="dwithin", distance=0.42)
+    selected = ~blocked[trunk]
+    trunk, path = trunk[selected], path[selected]
+    blocked[trunk] = True
     fixed = xy[~blocked]
+    shifted = np.empty((0, 2))
+    if len(trunk):
+        left, right = np.asarray(driveways)[path, :2].transpose(1, 0, 2)
+        axis = right - left
+        axis /= np.linalg.norm(axis, axis=1)[:, None]
+        options = np.vstack([left - 0.8 * axis, right + 0.8 * axis])
+        base = np.tile(xy[trunk], (2, 1))
+        axes = np.tile(axis, (2, 1))
+        offset = ((options - base) * axes).sum(axis=1)
+        dest = np.round(base + axes * offset[:, None], 1)
+        short = np.abs(offset) < 3.92
+        shifted = place(
+            dest[short],
+            np.tile(trunk, 2)[short],
+            np.abs(offset[short]),
+            np.vstack([fixed, parks[~park_hits], curb]),
+        )
+    print(
+        "Driveway conflicts:",
+        len(np.unique(trunk)),
+        "trunks,",
+        len(shifted),
+        "relocated",
+    )
 
     # Try a short move through the nearest wall to the open side. Discard
     # ambiguous points directly on an edge. A proposed location must clear
@@ -135,7 +198,10 @@ def planting(trees, roads, ground_plans, streets, landscape, islands, protected=
     )
     source = hits[legal]
     freed = place(
-        moved, source, distance[legal], np.vstack([fixed, parks[~park_hits], curb])
+        moved,
+        source,
+        distance[legal],
+        np.vstack([fixed, parks[~park_hits], curb, shifted]),
     )
     print(
         "Wall conflicts:",
@@ -146,7 +212,7 @@ def planting(trees, roads, ground_plans, streets, landscape, islands, protected=
         len(freed),
         "relocated",
     )
-    replacements = np.vstack([curb, freed])
+    replacements = np.vstack([curb, shifted, freed])
 
     def record(layer, rows):
         for x, z in rows.tolist():

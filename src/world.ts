@@ -9,6 +9,7 @@ import { driveways } from './ortegaRow'
 import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
 import { clearOrtegaDivider, onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
+import { clearsGarage, fitGarage, garagePlan, residentialGarage } from './residentialGarage'
 import { streetEntry, residentialDoor, wallColumns } from './residentialEntry'
 import { fitsRoof, pitchedRoof, setFlatRoof, type RoofProfile } from './roofProfile'
 import { parcelFront } from './parcelFront'
@@ -491,6 +492,7 @@ function architecture(
   retail: number,
   stories: number,
   residence: number,
+  driveway: number,
   profile: RoofProfile | undefined,
   clearance?: Uint32Array,
 ) {
@@ -760,6 +762,12 @@ function architecture(
       level = (top - floor) / rows
     const glazed = shop && !blocked && storefront(w, id, floor, salesFloor ? top : floor + level)
     const hasFront = !glazed && parcelFront(w, frontage, i, floor, level)
+    // Keep the generated residential frontage below mapped and custom walls.
+    // An obstructed approach or a door already assigned elsewhere wins.
+    const plan = driveway && clearance && !blocked && !retail && !frontage && (!layout || layout.edge === i)
+      ? garagePlan(driveway, p.length, i, l) : undefined
+    const garage = plan && fitGarage(w, plan, floor + level, pitch * ((layout?.bay ?? 0) + 0.5))
+    if (garage) residentialGarage(w, garage, floor + level, trim, id)
     for (let j = 0; j < rows; j++) {
       if (hasFront && j === rows - 1) continue
       const y = top - level * (j + 1)
@@ -773,8 +781,9 @@ function architecture(
         // A single-unit home gets one estimated primary entry. A photo
         // or a custom frontage on that wall already took precedence above.
         const ground = j === rows - 1
-        const door = ground && (layout ? i === layout.edge && k === layout.bay : k === 0)
-        if (layout && ground) {
+        if (ground && garage && !clearsGarage(garage, u, ww)) continue
+        const door = ground && !garage && (layout ? i === layout.edge && k === layout.bay : k === 0)
+        if ((layout || garage) && ground) {
           const [x, , z] = w.pt(u, 0, 0.15)
           const threshold = batch.at(x, z)
           if (door && (!blocked || threshold >= blocked[k]) &&
@@ -822,6 +831,7 @@ export class CityWorld {
   private uses: Uint32Array = new Uint32Array()
   private shops: Uint32Array = new Uint32Array()
   private entries: Uint32Array = new Uint32Array()
+  private garages: Uint32Array = new Uint32Array()
   private roofProfiles: Record<string, RoofProfile> = {}
   private flatRoofs: Record<string, number[]> = {}
   private stories: Uint32Array = new Uint32Array()
@@ -845,6 +855,7 @@ export class CityWorld {
       shops,
       stories,
       entries,
+      garages,
       roofProfiles,
       flatRoofs,
     ] = await Promise.all([
@@ -866,6 +877,7 @@ export class CityWorld {
       loadPairs(url + 'shopfronts.bin'),
       loadPairs(url + 'stories.bin'),
       loadPairs(url + 'residential-entries.bin'),
+      loadPairs(url + 'driveways.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
       read<Record<string, number[]>>('flat-roofs').catch(() => ({})),
     ])
@@ -894,6 +906,7 @@ export class CityWorld {
     world.shops = shops
     world.stories = stories
     world.entries = entries
+    world.garages = garages
     world.roofProfiles = roofProfiles
     world.flatRoofs = flatRoofs
     // The nearby terrain, buildings and physics do not depend on the distant layer.
@@ -1284,6 +1297,7 @@ export class CityWorld {
           near ? lookup(this.shops, item.id) : 0,
           lookup(this.stories, item.id),
           near ? lookup(this.entries, item.id) : 0,
+          near ? lookup(this.garages, item.id) : 0,
           this.roofProfiles[item.id],
           this.streets.groundPlans[item.id] || this.railways.data.clearance[item.id] ||
             this.land.spaces.data.yardRoofs?.[item.id] || sloatWings.has(item.id)

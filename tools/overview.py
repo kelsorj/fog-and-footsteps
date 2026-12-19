@@ -9,7 +9,7 @@ import numpy as np
 import pier70
 import rasterio as rio
 import shapely as sh
-from planting import planting
+from planting import driveway_paths, planting
 from rasterio.features import rasterize
 from street_rules import replaced, retired_segments
 
@@ -88,6 +88,9 @@ def bake(land_only=False):
         trees, edits = planting(
             trees, planting_roads, ground, detail, landscape, islands,
             protected=[spaces["fort"]["walls"]],
+            driveways=driveway_paths(
+                buildings, np.fromfile(WORLD / "driveways.bin", dtype="<u4").reshape(-1, 2)
+            ),
         )
         assert edits["add"].keys() <= set(keys)
         (WORLD / "planting.json").write_text(json.dumps(edits, separators=(",", ":")))
