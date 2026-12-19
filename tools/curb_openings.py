@@ -115,8 +115,7 @@ def encode(centers, normals, widths, tiles):
     return buf, len(cells)
 
 
-def main():
-    records = driveways()
+def projected_openings(records):
     # Discard tiny fragments, sweeping corners and loading yards too long
     # to represent by a single ramp. Intermediate points may curve slightly.
     segments = {r["cnn"]: r for r in read(DATA / "roads.json")}
@@ -152,16 +151,22 @@ def main():
         )
     )
     i, centers, normals, widths = project(roads, names, points, actual)
+    return [rows[k]["curb_zone_id"] for k in i], centers, normals, widths, roads, len(rows)
+
+
+def main():
+    records = driveways()
+    keys, centers, normals, widths, _, straight = projected_openings(records)
     data, n = encode(centers, normals, widths, set(read(WORLD / "index.json")["tiles"]))
     (WORLD / "curb-openings.bin").write_bytes(data)
-    selected = {rows[k]["curb_zone_id"] for k in i}
+    selected = set(keys)
     (DRIVES / "openings.json").write_text(json.dumps(sorted(selected)))
     stats = {
         "source": URL,
         "date": records[0]["data_as_of"][:10],
         "records": len(records),
-        "straight": len(rows),
-        "matched": len(i),
+        "straight": straight,
+        "matched": len(keys),
         "tiles": n,
     }
     Path("docs/curb-openings.json").write_text(json.dumps(stats, indent=2) + "\n")

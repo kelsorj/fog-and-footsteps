@@ -148,7 +148,7 @@ import { groveBuilding, groveTrees } from './sloatGrove'
 import { motorCourt, oceanPark } from './oceanPark'
 import { sloatWings } from './sloatPlan'
 import { zooFront, zooGround } from './zooFront'
-import { drivewaySlope, openingTiles } from './curbOpenings'
+import { drivewaySlope, openingTiles, paintDriveways, pavingTiles } from './curbOpenings'
 import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
 import { railHeight } from './railMesh'
@@ -245,6 +245,7 @@ function groundTexture(
   land: LandscapesMap,
   waterfront: Waterfront,
   curbs: ReturnType<typeof curbMesh>,
+  approaches?: Uint32Array,
 ) {
   const c = document.createElement('canvas')
   const n = near ? 1536 : 256
@@ -373,6 +374,7 @@ function groundTexture(
     }
   }
   g.lineCap = 'round'
+  paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
   if (z === 6750 && (x === -5250 || x === -5000)) unityGround(g)
   // Keep the narrow parking aisles inside the mapped Marine Drive loop.
@@ -863,6 +865,7 @@ export class CityWorld {
   private uses: Uint32Array = new Uint32Array()
   private shops: Uint32Array = new Uint32Array()
   private entries: Uint32Array = new Uint32Array()
+  private approaches = new Map<string, Uint32Array>()
   private openings = new Map<string, Uint32Array>()
   private garages: Uint32Array = new Uint32Array()
   private roofProfiles: Record<string, RoofProfile> = {}
@@ -893,6 +896,7 @@ export class CityWorld {
       entries,
       garages,
       openings,
+      paving,
       roofProfiles,
       flatRoofs,
     ] = await Promise.all([
@@ -916,6 +920,7 @@ export class CityWorld {
       loadPairs(url + 'residential-entries.bin'),
       loadPairs(url + 'driveways.bin'),
       loadPairs(url + 'curb-openings.bin'),
+      loadPairs(url + 'driveway-paving.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
       read<Record<string, number[]>>('flat-roofs').catch(() => ({})),
     ])
@@ -946,6 +951,7 @@ export class CityWorld {
     world.stories = stories
     world.entries = entries
     world.garages = garages
+    world.approaches = pavingTiles(paving)
     world.openings = openingTiles(openings)
     world.roofProfiles = roofProfiles
     world.flatRoofs = flatRoofs
@@ -1290,7 +1296,7 @@ export class CityWorld {
     const root = new T.Group()
     root.name = 'SF ' + key
     const curbs = near ? this.curbs(data, x, z) : undefined
-    const mat = groundTexture(data, x, z, near, this.land, this.waterfront, curbs)
+    const mat = groundTexture(data, x, z, near, this.land, this.waterfront, curbs, this.approaches.get(key))
     if (near) {
       // The street canvas carries road layout. Tile the local asphalt up close
       // to retain pavement texture when a single map texel spans many pixels.

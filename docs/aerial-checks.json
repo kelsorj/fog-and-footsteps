@@ -20449,6 +20449,42 @@
         "model": "5bf423f0a2bdf684deb19b28037366edadce6e67cd9c3e9b6e15db036154502d",
         "note": "Broad hipped roof over a lower east wing. Bay caps visible to the north. Roof still too dark."
       }
+    },
+    {
+      "id": "0148457",
+      "segment": "3130000",
+      "width": 24,
+      "photo": "30e7c85813643628639f2fbe762e8468ae5754a308d6d668218bc9591b867a6a",
+      "outline": "e8a5846f3a4c1a7f2814b755a3f79e0b6ef662ca5402fbd1799f72db8fe846b7",
+      "model": "3e2c3fae9be707cf03acde7708cfea8aa2b11c281e117a9f8446b09f16a9d7cf",
+      "note": "Muted blue four-sided roof abuts the lighter roof to the north. Two small objects in front are unclear in the aerial."
+    },
+    {
+      "id": "0063086",
+      "segment": "1282000",
+      "width": 44,
+      "photo": "c568564a34574896c32ba971f293254b298a0449fe58424605b0b24549a268f6",
+      "outline": "8b82c24ead0a0a36b7085add64bbb68c1abf28cd22afba99196ae071a495ae1d",
+      "model": "a9d1c8b80b8f29edc19070d6d0266b5aaf010676f2299130244a9a0fc7017061",
+      "note": "Narrow grey strip in a row of attached houses. Two small returns on the west and near the street are hard to resolve."
+    },
+    {
+      "id": "0134342",
+      "segment": "4975001",
+      "width": 24,
+      "photo": "bb61139b82cdad3cfeb8df97385effffdee4d6286636b1c611e3eebe0091865e",
+      "outline": "f91e505b51790ee9c3b171d0398543905a4757b47d230e03af107ffc9176311c",
+      "model": "9107000882ee489fc33d9f6fea82b8c0adfcffefb4c8d034215902c5c72cc3dc",
+      "note": "Pale rotated rectangular mass in both views, with a darker recess beside the extension. Boundary between roofs indistinct in photo."
+    },
+    {
+      "id": "0118772",
+      "segment": "10253000",
+      "width": 28,
+      "photo": "24a7aa6d282c5eaf08a44e26ab38f76136f6aff7ed32dd194414007eec342e4a",
+      "outline": "8c4b2ab19fcab90d00c56030ff6a5692cbca88a986d3a228f24467558fb149e3",
+      "model": "7260343f31bcf986c173910308afad230e8146a1761cbc924093e0eeca3e1e02",
+      "note": "Dark angled bar among narrow roofs. West end has a warmer cast than the model and the side notch is unclear."
     }
   ]
 }

@@ -197023,6 +197023,628 @@
       "model": "124ad48eb8bdb9c6e943465db34cadde1fbf5c8d4a3a9d39ce0ab45c17ae635e",
       "finding": "mismatch",
       "note": "Arched garage under light window bays and tree at right appears as two unbroken projections."
+    },
+    {
+      "id": "0057856",
+      "segment": "4809101",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-21",
+      "source": "17000d85126cf5ba3c37c8e89686b0b30632b87b50ab3bd481a44b73cda60c49",
+      "yaw": -3.0638495,
+      "photo": "0d38a6972a560853d9f0e6c4c942959261f10517e2af794d972770435a73f848",
+      "model": "d853168460fb1812dd1130d0f52397c5b426530e16cc1ae84a2e27cfde27fbaf",
+      "finding": "partial",
+      "note": "Garage visible between trees and cars. Upper projections and shadowed forecourt partly hidden.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "7865cfad0bc09dba041867586d6c158dc96652521f6b5b123d2e340915ae5f74",
+        "note": "A wide grey drive with a center seam runs from the double garage to the sidewalk. Vehicles hide the original surface."
+      }
+    },
+    {
+      "id": "0082013",
+      "segment": "7637000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-15",
+      "source": "e9790841f58c0b2b532f0b88dca948cd180dc3e10fc0dbf9e99546f0c2a23c6d",
+      "yaw": -2.3092044,
+      "photo": "df9589a1a891c0a70f7e0b60f844aec89809e7edbb5b7ea02a3a1909723ff333",
+      "model": "4883b311df76e222cb7175412185233b55de89daba492f3c0e6e7d5210e0b42f",
+      "finding": "mismatch",
+      "note": "Three arched upper windows, exterior stairs and descending drive replaced by two square windows and a plain apron.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "0544755f660643e31b14ad52292f6835f1ea5284b9f2f3e023afc250750ebd10",
+        "note": "Panel strip below the pale garage. The raised stair and arched upper windows remain absent."
+      }
+    },
+    {
+      "id": "0140638",
+      "segment": "10945000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-10",
+      "source": "9176414c1352db5593e2b3122af46727a4d2c3b9ee2e704d2cb4d5e4756c0259",
+      "yaw": -1.085232,
+      "photo": "64314c3d6a294cedb51167d0d9c46026c7a71989d127b72e93b2a2329b8f5018",
+      "model": "67157b0e98f4f973cce6a5892f0b3c90f5bbc3bcb71619c4885b7fb87cc80cb7",
+      "finding": "mismatch",
+      "note": "Raised entry via side steps above bins and arched garage rendered as door beside square garage.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "0d69416fb424ff51c3cf2da8863fb6c98c7a3a37b9dde758ada3ffc17f757c02",
+        "note": "Light panels in front of the brown garage leave the dark green door on bare ground beside it. Arch still missing."
+      }
+    },
+    {
+      "id": "0011782",
+      "segment": "11304000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-27",
+      "source": "d04cec77ed10eeb61e690f1e686b1b374cd4c0b5a3996f964f60aee54cafaa41",
+      "yaw": -1.6567749,
+      "photo": "9dffc46a390a6eca25a375d72f13991bc0acceec397cb8fa02b0db93d0481317",
+      "model": "485aaf53146fdc535a36deaf6665967dc405be3a4afa19a657c6e0cee5da94e0",
+      "finding": "partial",
+      "note": "Autumn tree and car screen low dark structure. Uniform paving in front of pale garage.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "12d677184affea18cd6d282c471f28b6d9a70aeb33aed04ecc45f9518af63f9c",
+        "note": "Grey forecourt visible from green garage down to walk. Photo partly blocked by the vehicle."
+      }
+    },
+    {
+      "id": "0147149",
+      "segment": "11271000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-07-23",
+      "source": "0ba9f52be95ed15a2893b7a5b739442eb36f97ee231d83ae1a6c906757fa1611",
+      "yaw": 0.4168848,
+      "photo": "c94889861270cd23da22b7ff953544e7a67ddca3d0885c8dbea1ba232628911a",
+      "model": "e395dafec12e4bd4e4b3d56f005ac9a66b560be2be3f1a3fca56aac67d3a06e4",
+      "finding": "partial",
+      "note": "Oblique street view with rounded bays above garage row. Trees obscure driveway sides.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "9300a501c859d14345b5efa6245ac77c03d67e63456c905a1e0f68e4b2192a8e",
+        "note": "Narrow strip behind the tree line leads to white garage. Strong foreshortening at this angle."
+      }
+    },
+    {
+      "id": "0068466",
+      "segment": "8581000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2021-08-05",
+      "source": "39df574ce277818f0c3715b57c86463a99b936a96a5b6703b10919d46003e090",
+      "yaw": 0.2466181,
+      "photo": "a935914b8bc70d60c37c261fdd010230b0308aaffab8b34d663628c11b912611",
+      "model": "8e691860d7e8cbd3bedef47fbf4e3d2192c15802c3ecb870ddd006c57c748d02",
+      "finding": "partial",
+      "note": "Two trees block most detail but narrow drive visible at base of pale facade.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "2298e00beb9e5bc26e31bf5644cc5c5bb3c19283f0df8ff921191ddf2a6dee6c",
+        "note": "White garage has a small grey patch behind the walk. Shade covers the corresponding wall in the image."
+      }
+    },
+    {
+      "id": "0076874",
+      "segment": "9210000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-24",
+      "source": "7948c1aa28c8ba0f188aae223fd5cb41f77d017829ef9299838af6ea0e6ca798",
+      "yaw": 0.0714839,
+      "photo": "41fad8f0eac965b8e8e3f8f05db28b7cc8dcbb6324038e99a5ab9df807c0139f",
+      "model": "8ffb62547827ab420533da449132fb0df5bda55580a4111fee1648153c01b99b",
+      "finding": "mismatch",
+      "note": "Elevated dark entrance and steps beside black garage absent behind game tree.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "56c53d47276c7f4820d45eca7715a2d35a363f478b25ac4a20900fc7124e3203",
+        "note": "Paving reaches dark garage to left of the tree and entry. Missing stairs remain apparent."
+      }
+    },
+    {
+      "id": "0099846",
+      "segment": "13725000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "f3a2bb37b752d2ff26e1f7dd2ef9105f15b7d70146b97dce0ff31a8b16fce8fc",
+      "yaw": -1.6847127,
+      "photo": "8bec8d1298d105f98d3850fc8346cd2429c5c009cf9ce79d37fd4ddfff3250d2",
+      "model": "441a80952e6002afb1567291aef9d28f0bcec469bb126b5f042fef04c85ff88e",
+      "finding": "mismatch",
+      "note": "Pair of vehicles on grey court below single elevated floor and side stairs replaced by brick cube.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "f4e378e9f82d82f6c11ab05900efff440cdfa68d1334a4cbc9acce078c7b7f7d",
+        "note": "Defined driveway in front of brown garage, narrow compared with the pair of parked vehicles."
+      }
+    },
+    {
+      "id": "0068202",
+      "segment": "7407000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-06-12",
+      "source": "8ec32becb9356ba75fb075e8203c3b64115efde8d7436d0faca21a6f58237fcd",
+      "yaw": 1.6444149,
+      "photo": "0bb0531b657aab441878adbbc021b133d3d4258f978061af9c2e4f8af5bf2416",
+      "model": "6e7fab52607181b87aa540a7903710cdf1ca8baa94f37ad9d8598f6fd90b779b",
+      "finding": "mismatch",
+      "note": "Narrow red-trimmed bay with hedge on each side of garage rendered as a dark square block.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "9b32a1528c8fb66d9c136f4e58c7322851bdfe038073bd391c9335f73d365fc7",
+        "note": "Light strip meets garage just left of tree. No side hedges or tall stair."
+      }
+    },
+    {
+      "id": "0079516",
+      "segment": "675000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2021-08-03",
+      "source": "2451fd2a2c1397d7812f07983a0c76e56461ee6093267239e62a103fff6720e3",
+      "yaw": -2.810789,
+      "photo": "dc57d3384604060f50bc2e235c2f4cab8bb3281449b5c63e26f58af01a05d1d6",
+      "model": "4f1810dd4c42f69fd2af8a7050a242b2c22953c6fee3df9c1508da36771f791f",
+      "finding": "mismatch",
+      "note": "Upper recess over cream garage beside high arch shown as ground-level white door and grey sill.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "2c8fbb80f92cbbccfefe31ee4efe7515459c17a606b5bee75fdb66ea9016e857",
+        "note": "Grey driveway runs to white door and slopes with the street. Recess above garage still missing."
+      }
+    },
+    {
+      "id": "0080957",
+      "segment": "10960000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-20",
+      "source": "90c64981b82e291f569d9634bb983364eb34dd490b22c66981e670e0688ddcef",
+      "yaw": -3.1355896,
+      "photo": "5f49fe7ce511aa4d1b6fe72f77bfcb256dc435e759401bdcfb26987dc675db19",
+      "model": "3fbd64de3c394d1d19da91eef9c8ddc817de7aa192706cc06056a6880a35aea0",
+      "finding": "mismatch",
+      "note": "Yellow and pale green peaked fronts with steep stairs missing on flat two-story models.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "908910cd009c884d0fd0874ae03626907ffec573c7506c785d347107c83f4ad1",
+        "note": "Grey panels extend from white door toward the walk. Fronts above still have flat roofs."
+      }
+    },
+    {
+      "id": "0134023",
+      "segment": "2012000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-07-10",
+      "source": "1ff03c68d300a4f0183cf940e5639a00d46a5648a02e970d605629cc1b747c5d",
+      "yaw": 1.2778128,
+      "photo": "c06401d55a57f14e6a1de97e5b3786f09a0555d97ff61a04f49e779f07f7883a",
+      "model": "8004e0c83be075206d3365b23b9d0e6fac4307abcbc2852e4e89837fdff96189",
+      "finding": "partial",
+      "note": "Long row across street with vehicles covering many openings and edge of angled crop.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "6f0d3850308bb15a21c9fb46a1f814819227df7386e22541a43677d6ceff46f0",
+        "note": "Multiple paving strips visible on left side receding down street. Individual target difficult to distinguish."
+      }
+    },
+    {
+      "id": "0148457",
+      "segment": "3130000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-19",
+      "source": "43b2323c0d1f89b743b3470115c659466ed2e0dfffb60f4b78f0216dc60f89fb",
+      "yaw": -1.4943149,
+      "photo": "fb479b05c6737ca3d42f308987562a01024905aa31d37c2fcb0f325f5b79eab7",
+      "model": "0b2d24c3d713fdd20707dd9097491268eae9da34b82912c5865ce808ebedbfce",
+      "finding": "obscured",
+      "note": "View points down steep street between fences. Game faces a nearby upper floor."
+    },
+    {
+      "id": "0081430",
+      "segment": "3955000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-06-08",
+      "source": "f98ac9ae206c756c56651ec9e2e987d8ce5cc70f9fc81c50f17070ee7f8fa2f6",
+      "yaw": -1.6046927,
+      "photo": "6bcdd884538c640d056186e097d24d04381d2072e245fbc044c131fb3c471f41",
+      "model": "cd45145aff58509b12d71f67bdcd1e814994b5a6c74ae41c1fa1eda3c81e1627",
+      "finding": "mismatch",
+      "note": "Brick base with arch and garage beneath ornate white bays missing on plain brown front.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "d0f1ef86000879baa31d44c0f132529f53fb8f3d9674c6b7804fc4b4b1610cb4",
+        "note": "Grey slabs now meet dark garage and follow sloped sidewalk. Brick arch still absent."
+      }
+    },
+    {
+      "id": "0063086",
+      "segment": "1282000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2019-12-17",
+      "source": "08792788bbe4e85a24e7c11c0d6c95e3d16f1b06dbd506bd3e175d3d279c27af",
+      "yaw": -2.6865911,
+      "photo": "e6b331f0fc7c82a382079cb7796dc2f61aa025ca5a30631f0054bbb6c0745dfc",
+      "model": "752d19530156c6bd8979ecc1ecbceecc193fbe0f2dc6cc4bb6876d8983c30793",
+      "finding": "obscured",
+      "note": "Narrow roadway view between trees does not reveal the target wall.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "8067f93b195431958deb5a05e83c85770aef668eaace7a5fb6ebfd63cf1d2b1e",
+        "note": "Tree and lengthwise view mask the approach in both views."
+      }
+    },
+    {
+      "id": "0123532",
+      "segment": "8556000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-08-29",
+      "source": "3e54929ddb7ffa6c05b0837aac34a803fd6606d581fd973b99b865af09621ab4",
+      "yaw": -3.0448002,
+      "photo": "8bb20497033a4e7feec44f7d620921dbebd899cffbf0eed12ea926695d85570c",
+      "model": "715d6e3968a740d1d984ab0d3254c5428c41f832691a87cfbcfb4895c036baa6",
+      "finding": "mismatch",
+      "note": "Tall peaked houses with long stairs and white trim rendered as plain boxes with garages.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "e54b1ce2efdcd396567c2820a2188d43be85fa0062f5fac7014d768658c454bb",
+        "note": "Two long paved strips reach white garage fronts with bare ground between them. Stepped houses remain simplified."
+      }
+    },
+    {
+      "id": "0039453",
+      "segment": "8027000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-10-11",
+      "source": "5d3d04f2aa23712afe7207bb7ae4f777b9c18baaea532849bcdd21d8af77c055",
+      "yaw": -1.2496484,
+      "photo": "ea280022eb153b21ee0df8d2d4e72e761dba261adf0ab6a206e2a9f1830bacd8",
+      "model": "911355979f689e84dfafec3d00886805b403351adc15a7ab13d5ef79a188d663",
+      "finding": "partial",
+      "note": "Garage and part of light bay visible through large trees. Shade masks most of wall.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "74ff47582382aa55ce45c3e229ded9aa21a85f2969f553f76850ca2c9c1a71d9",
+        "note": "Concrete angles out from cream door toward camera. Position of entry hard to check behind trees."
+      }
+    },
+    {
+      "id": "0045576",
+      "segment": "8251000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2021-08-11",
+      "source": "a8e8beac7ef47274a6cd6ba9bc91fe9ad7e919d050775bb0c1c4a7121598770d",
+      "yaw": 0.2665535,
+      "photo": "6e4d5e4899858431cab9f4911f500d109aa1e682477f8a3edb75b6658c08204b",
+      "model": "320b250783604c279d13b1e7bd78cfbf64133a89ae324386564bc25db7065816",
+      "finding": "mismatch",
+      "note": "Garage with tall angled stair wall below decorated yellow front represented as brick rectangle.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "227ef7de43ee41777accbf20120b368c635dd28856179ced06a611f9e40b7403",
+        "note": "Slabs below white garage alongside pale door. High slanted stair wall remains absent."
+      }
+    },
+    {
+      "id": "0085038",
+      "segment": "11361000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "8f8c639395763458539ae9feee3dd9e7806036a7162c629335dce1e2d49e4e16",
+      "yaw": -2.7388608,
+      "photo": "3c924020e207681d8161adb618fec8c818e136d64ed8f65d1f36258c7fc44e65",
+      "model": "0e23f2365b3c55cb40e11d13ef9178890d5f82cd32bdef457ca4df94073b5112",
+      "finding": "partial",
+      "note": "Garage row under yellow pedestrian sign near intersection partly seen through parked vehicles.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "3978aba04726de94d0630a04424a96e7b10b13cb7e4afc83560bc4463be53da2",
+        "note": "Grey strips visible beneath garage row at right. Photo across intersection with cars in front."
+      }
+    },
+    {
+      "id": "0033668",
+      "segment": "7595000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-08-10",
+      "source": "95b7544b0c7a4428d35faee528fa17e8e40948d4b71c3592d21a39a64908d2dd",
+      "yaw": -2.770194,
+      "photo": "2e0aaf82bbbdfd1f2b69b6ac2d24fd149c2e0321131edcfba60594896fd926a4",
+      "model": "73cdc081cfa20ef2de835c4a9ab54f31803a7fd1ee6615f7339b24ed60445fa4",
+      "finding": "mismatch",
+      "note": "Pink peaked house beside arch-topped garage replaced by a brown box.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "b8826591aa9cbfcc3aba82df9209cfe8708a01295820f783caea66ef8d7562bb",
+        "note": "Seamed paving below brown garage between two trees. No pitched pink wall yet."
+      }
+    },
+    {
+      "id": "0017158",
+      "segment": "9702000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-06-09",
+      "source": "a42dfb1be524c6470b158f434f8c804a1dc0a17624d6ede502a17e760083f300",
+      "yaw": 1.705057,
+      "photo": "8e8d19fd0dc2777bb1d00d61a43331470ae8a4c49d9cc37f9ac2301f0c1a307d",
+      "model": "6387eff717647453fb769e7561a0087bdb7be8c88863b782e3ffe42747be924a",
+      "finding": "partial",
+      "note": "Small arched openings beneath shadow and branches above dark garage.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "f7d913f9080e047815916d9b3896e4ec2ff289ed8edb6bb61ee365e6e9ce7c4c",
+        "note": "Small patch of lighter paving below brown garage through trees. Arched surrounds missing."
+      }
+    },
+    {
+      "id": "0134342",
+      "segment": "4975001",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2019-11-02",
+      "source": "f15e01c9160ea164f1f29924a7cc6cd42dbb2f753dacf3b95af21306f3ed6b6a",
+      "yaw": -0.825108,
+      "photo": "bebd6c87c6dd58adb8181b27415dc3192ffaf824685b56a3e352d10110ab0607",
+      "model": "7495e34812a8312f4b603bc75ab62fdaeb877093c67ff539193f085a0edce0f8",
+      "finding": "obscured",
+      "note": "Overexposed white wall hides approach.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "3f3331770b0fcf49caa0c169caf1518c96ba2d513be414653aa91deb2e2a0211",
+        "note": "Thin grey strip across broad bare lot, aligned with left dark door. No useful detail in blown out reference."
+      }
+    },
+    {
+      "id": "0054685",
+      "segment": "2617000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-12-08",
+      "source": "9255a5319abaaaf2d5f09b5524669182e1e640ae069a036d8fb5cd2e8dddb601",
+      "yaw": 2.5887828,
+      "photo": "f56c989880d35b5f13e90745310eb79ba2daf60484db2d95e99b9fc4050ba081",
+      "model": "1926680055c8e5a9740061b6568075b5c282c641876fd8f6349950d81ddaacf9",
+      "finding": "partial",
+      "note": "Pink edge and part of flat end near intersection. Trees cover game side.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "17a9e7d5cb9ca102784478f59c7fa901287eecd4ffb61f92538e9cae1127c163",
+        "note": "Little of drive visible on left edge of intersection view. Camera centers on neighboring building."
+      }
+    },
+    {
+      "id": "0106812",
+      "segment": "5967000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-14",
+      "source": "1fc00574a6a9e4a6769961400d815a15dc61a24d39092a66601b831a20cc6307",
+      "yaw": -2.9837491,
+      "photo": "91606b2fac9c967d0035f631ecbec173db5176787f2f569db5bf91c750032967",
+      "model": "af2885502c351ea9c3a4e58cf97ed7c0c126e2da41380e54e74ba1d9e98615d6",
+      "finding": "mismatch",
+      "note": "Red and white stairs over recessed door and upper bays missing behind flat block.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "12900f86d13cc6348f3855605cd09e52ddb90c70d74d6bc44a7cfce1f2ca9c35",
+        "note": "Concrete below the white door meets light sidewalk. Exterior stair and red raised bay remain missing."
+      }
+    },
+    {
+      "id": "0120458",
+      "segment": "6888000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-21",
+      "source": "7dcdefda4c60a8f5a1c2e88bd690b314dd107f2d4e9e8c1f5b29578f5daf96c7",
+      "yaw": -1.587942,
+      "photo": "8a62a61dafecc3e18596fef02efd3c214cee1c7ca41aa0b4d33dc2bb1c6b9a67",
+      "model": "220ac9e2222163286400d214d600aac63149cdd5646a7d39c0cca9aff3f21261",
+      "finding": "partial",
+      "note": "Green raised stair over double garage and adjacent wide white steps in tree shade.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "da79c613ca26c272235516f2d7ce0337d92f0429cebd0255008d207e4b843383",
+        "note": "One long strip on right half of broad court beside red door. Staircase missing."
+      }
+    },
+    {
+      "id": "0027089",
+      "segment": "10286000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-10",
+      "source": "ed44833417ca9f4b48eb57ce3f20f366f45ae44ed9591af412710e2cea6f698e",
+      "yaw": -1.2106497,
+      "photo": "afa7c6b9459649a0077354f4fcf5c2c6bf45873a693bac957f643699e0925fc7",
+      "model": "68a7afd95ef8968d8579869504000f67ff9e1a38890574127bdbad4dfc1a0971",
+      "finding": "partial",
+      "note": "Tree trunk and car hide entrance to white front with freestanding garage.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "d6c01be3ec05d0de215ed74a630dcdffa396923cfd331fdae0ef1e7275f31bf8",
+        "note": "Garage now has a thin line of grey beside the long bare wall, partly hidden by trunk."
+      }
+    },
+    {
+      "id": "0127355",
+      "segment": "427000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2021-08-03",
+      "source": "4bbae8a00eb8235207c8c807afae7b83e6a9ca2f41a74fcb42348d13acb2830f",
+      "yaw": 2.9568031,
+      "photo": "b6c04f6e502fdb6d1f71620a096126a0553326cbb7e5b989b062655ed22c229b",
+      "model": "5e76fa49734422d74bed8320a5849c45ee5626e0e46db16668fd55c3da1905f4",
+      "finding": "mismatch",
+      "note": "Three peaked fronts with cream stairs missing on grey substitutes.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "9335823787870ba8c0be053ec0cc03c8c0710e2e057f6ace70644186cb724b09",
+        "note": "Two distinct panel strips on either side of tree. Roofs and upper bays still missing."
+      }
+    },
+    {
+      "id": "0127183",
+      "segment": "3921000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-10",
+      "source": "782de982a82f223e8ffc87548d67394358368fc63ed8d6cf01324d2a5da5bc60",
+      "yaw": -1.7859942,
+      "photo": "d9429ef3a4646409ae208da29bcb4e7ecaf1eef0b108538c6ae7d9043acba6b9",
+      "model": "68ca2f257760b5c9beff25d308346431d7cc1c7ae980f1c93552e630e91a7770",
+      "finding": "mismatch",
+      "note": "Blue projecting bays above double garage and wide ramp replaced by generic small central door.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "fadbf602581299ca558d6fa5cb13b54c62bd897ebdbbe02750d54c4261b8c122",
+        "note": "Split grey panel below white double garage. Blue cantilevered bays remain absent."
+      }
+    },
+    {
+      "id": "0118772",
+      "segment": "10253000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-20",
+      "source": "bd5da62036ba78a22244f03ea8c34fa4cb0a67f40c8041a724f5143cfe163f2f",
+      "yaw": -1.102152,
+      "photo": "1b221292b109a0ba41134cb02daf17003aa0b5be9ffce0f23db066b0792136b8",
+      "model": "c21dc8c72bea05738a90c9db5111c9e23b02be0ebe32d9f35294b3a580ed214a",
+      "finding": "obscured",
+      "note": "Aimed along street in game where red gable faces camera in photo.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "2ba4117c65fdbf5e97c191853d8b29922deefa263d1ed6c78f02ad74d67696ad",
+        "note": "View along wall shows several strips. Cannot match to the red gable in the reference."
+      }
+    },
+    {
+      "id": "0135230",
+      "segment": "6766000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-11-10",
+      "source": "f0d2567a2e3067e3ae4faeac49eb987722746983bb74e9dc4687fd6ab88a80c1",
+      "yaw": 0.1149729,
+      "photo": "3cbc4437d2c9bc0dc814f3f2238231871aa3f03022f28f5dc3d41bdd9446af0a",
+      "model": "80057afb9e1a6dd9fdc83cd2c40746b3101adf99ee9f6630e33213fe87e66de6",
+      "finding": "mismatch",
+      "note": "Building under construction with boarded lower level and cones shown finished with white garage.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "7934179a1748cd93307cfa2ff647368b5c1ca05c2a1b16d67cc169e164eeef5a",
+        "note": "Pale drive reaches grey door. Model still shows completed structure and no barriers."
+      }
+    },
+    {
+      "id": "0138264",
+      "segment": "11577000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "81ed426cd7e61afdeb110994f34b2f89ac58a9cea99aeab4d59ad9ff9941a1e2",
+      "yaw": 2.3964089,
+      "photo": "3311cda5f206c7ad9585c60ceccc44c8b48d9c5e64ebf981a1789f507fc094df",
+      "model": "3ae49195c33fb212be06ee79855e241c3560c40459e9f2f53328dc3e5ce7274a",
+      "finding": "mismatch",
+      "note": "Narrow pale gable over steps and retaining wall replaced by wide garage on bare ground.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "e2a95df922bc89f682e5f8edb6334e7cb9d6e4b0ae873b5d4cb613949baaf409",
+        "note": "Panel strip leads up to large garage with tree to left. No raised garden or gable."
+      }
+    },
+    {
+      "id": "0138507",
+      "segment": "10823000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-10",
+      "source": "591a48711ca02f97cb57341ce069159747f4d51b3575aa23b5ac68a6bd8451bd",
+      "yaw": -1.0544529,
+      "photo": "f43ceaa1a89554b0757cf22f13da041d01d4a647fefa741e0a5851da6ded1518",
+      "model": "e319f00aeb102f44f33008ceff6260b1d04984bf07873a83cbff04d973024b5c",
+      "finding": "partial",
+      "note": "Row of light facades and detached garage beside blue car. Cropped view.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "f0dd907579879115dbec1192355f0b704ff6beeea00ac7d07edec99e72068f47",
+        "note": "Adjacent strips reach three garage fronts. Reference cropped through windscreen."
+      }
+    },
+    {
+      "id": "0064101",
+      "segment": "11099000",
+      "baseline": "fb29940d5ea1f144b2a8475a8cb4bd5b8485384d",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-12",
+      "source": "c61c6c9eefb28a7e939f095b4f181fd57617d5c676b185580198418b108e715d",
+      "yaw": -3.1046792,
+      "photo": "7a8f27b37482d7699290563bd7fda7e8c2a991faf8b7bc5ea31566b28e2818c9",
+      "model": "cb30c780f7a936200dcdd9db142fb3d98562e28ef9950408b12f89d8ae7f23c6",
+      "finding": "partial",
+      "note": "Narrow angled crop of light front and higher neighbor behind pole. Game sees garage near corner.",
+      "recheck": {
+        "revision": "driveway-paving",
+        "model": "04e746bc0ef475f404c2fe85a0c385267897e703e8ebe26334cb01f18e71c75d",
+        "note": "Grey paving runs along side of green building and across front below garage. View of original very narrow."
+      }
     }
   ]
 }

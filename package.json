@@ -27,7 +27,7 @@
     "review:city": "node tools/review-city.mjs",
     "audit:city": ".venv/bin/python tools/audit_city.py",
     "survey:streets": ".venv/bin/python tools/street_survey.py",
-    "survey:openings": ".venv/bin/python tools/curb_openings.py",
+    "survey:openings": ".venv/bin/python tools/curb_openings.py && .venv/bin/python tools/driveway_paving.py",
     "survey:curbs": ".venv/bin/python tools/curb_survey.py && .venv/bin/python tools/overview.py --land-only",
     "survey:angles": ".venv/bin/python tools/street_angles.py",
     "survey:lidar": ".venv/bin/python tools/lidar_survey.py",
