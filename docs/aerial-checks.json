@@ -21448,6 +21448,69 @@
       "outline": "df950d8c960c2be2ea9c0f6f896f26949e4eef2fe8c847d88f7771b4e0667991",
       "model": "4dbed449f77accbec4741f99df8c1a8d5220dff4368f670ea5ce49a2477138ac",
       "note": "Blue roofs form a tight group. Dark patch at the western notch and a light projection at the south end of the middle roof."
+    },
+    {
+      "id": "0144532",
+      "segment": "4151000",
+      "width": 33,
+      "photo": "1243372b8ed395ceba8302e064a8dfc930390bb36c41c8a76b1dd38588d9e7ba",
+      "outline": "6f085b8f78bc390c24c3fee2610038a2d98b72fca7848fd690a0d7312714a872",
+      "model": "5e1ce2bbfa57e0ca5e5c5f138fdf8fe883d68a6b1399312a415530deb8dd1646",
+      "note": "Long brown inner strip with narrow rear step between dark traces, small end cap is indistinct in the aerial."
+    },
+    {
+      "id": "0157444",
+      "segment": "4151000",
+      "width": 24,
+      "photo": "cc99a2e212a72bb9ef52ca93d60c4aa4cd0490bf6cf56a673a182be20fa6eb18",
+      "outline": "0de7e17051be264f84892e0b5ed22f08f0f1042110207c675855f716191e6130",
+      "model": "eb482e7b63ac41fddfe991dab2a5ce0c5ca2d9c16f4b8f3cf9991d385f36a846",
+      "note": "Pale gray step at the upper right backed by open space, dark lower patch crosses the line of the next roof."
+    },
+    {
+      "id": "0164576",
+      "segment": "4151000",
+      "width": 24,
+      "photo": "dd68089c4e3bd0b612526287bf080128e8af4079db5bbd03c40c40f185caf4e0",
+      "outline": "b0abc8b858570fe2b47c19b575af3472b36313c0ea4bd97388bc94aa55156ef4",
+      "model": "ba11c5c6942c3ce42e9dbc6198768a63e08ce5957900b650fdec52bf20f93f5f",
+      "note": "Very small crosswise piece over a dark transition between the longer roofs, height unclear."
+    },
+    {
+      "id": "0160756",
+      "segment": "4154000",
+      "width": 24,
+      "photo": "7c1e6e61a1c6577a2601209fa2919238de60b8f4dc47d6ac2d362977397f13e9",
+      "outline": "de94105eb0ab02639a19fabf994c6cd5dcb0f82e108ddec24428578e672ce19c",
+      "model": "3bb6028d3cffcf81a6eb40158823132bfa58805283d3cdb435ea0598b54c4529",
+      "note": "Light square with a dark left edge appears almost entirely shaded between the adjoining roofs in the model."
+    },
+    {
+      "id": "0134553",
+      "segment": "4156000",
+      "width": 26,
+      "photo": "381195658d0d9fc8c446e7bb69287f62234c3729d7bd23d63a8f48c7809297a7",
+      "outline": "2e2127eb4dfce6f37c0804fd22b71fa26a20410c79f13f74bccf49901491b657",
+      "model": "578768f85a7a5f172b610c9b6d8926039345228e1c2ae4216b8b3edbd97d5150",
+      "note": "Light north-south rectangle has a small top notch beside trees that cover the adjacent open surface in the aerial."
+    },
+    {
+      "id": "0142732",
+      "segment": "4157000",
+      "width": 24,
+      "photo": "552d8a3d4d1391ca2ffd2eb8ac8a69107650c9058cafac982aea24520f380355",
+      "outline": "0ee88606023a629f9f1039542fc39fa35284428ff76e694f32736bbcbd825dea",
+      "model": "adb3121ed0c87e63b8883be931050a41a22742afe0d042e0684495319df6dc0a",
+      "note": "Wide pale short roof beside the longer lower slab, little contrast at its upper boundary in the aerial."
+    },
+    {
+      "id": "0166868",
+      "segment": "4158000",
+      "width": 24,
+      "photo": "bf85fcb97afe7faf04d4a5df9de0babb0b2d61ba197dff64edc5d7fdc14f095b",
+      "outline": "36426463462323752e9427f330c7b0db718bab7d652db6a01d3cd8bc7e9eff97",
+      "model": "c5873988f99302ee2ed04f2c9481beff2f0e9ded6782cfc766926f28b5d897e3",
+      "note": "Narrow greenish piece spans a break between shadows, surrounding canopy prevents judging elevation."
     }
   ]
 }
