@@ -86,6 +86,8 @@ OMIT = [
     # including the raised grade along the slope at 0173236.
     "0173236",
     "0165438",
+    # Low ground through the interior, with a narrow ridge on the north edge.
+    "0167863",
 ]
 
 # The old 9 m box covers open ground and the west edge of a small roof.
@@ -98,6 +100,16 @@ YARD_ROOFS = {
             [-8818.45, 3976.45],
             [-8816.29, 3976.73],
             [-8815.91, 3973.90],
+        ],
+    },
+    # The eastern end of the roof extends beyond the old 45 cm outline.
+    "0173389": {
+        "height": 2.44,
+        "p": [
+            [-9187.97, 3987.75],
+            [-9188.27, 3990.54],
+            [-9185.68, 3990.81],
+            [-9185.39, 3988.02],
         ],
     },
 }
@@ -159,6 +171,8 @@ def low_structures(pages, lots, lidar=None):
 
     result = {}
     for b in lots:
+        if b["id"] in YARD_ROOFS:
+            continue
         if not math.isclose(b["top"] - b["base"], 9, abs_tol=0.01):
             continue
         key = b.get("sourceId", b["id"])

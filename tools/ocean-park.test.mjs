@@ -51,16 +51,17 @@ test('Reviewed backyard gaps remain open in the playable tiles and distant skyli
     ['-38_16', '0174006'],
     ['-28_17', '0173236'],
     ['-37_15', '0165438'],
+    ['-30_16', '0167863'],
   ]) {
     assert.ok(roofs.some((e) => e.id === id && e.recheck?.model !== e.model && e.recheck?.note))
     assert.ok(omit.includes(id), id)
     assert.equal(height(tile, id), 0, id)
   }
   // The skyline starts 3 m below the lowest corner. Check the roof above
-  // the highest corner, using the corrected ring for the Santiago shed.
+  // the highest corner, using the corrected ring for both Santiago sheds.
   const [west, north, width, , step] = world('index').grid
   const grid = readFileSync('public/world/relief.bin')
-  for (const [tile, id, meters] of [['-36_18', '0176132', 1.7], ['-36_15', '0176169', 2]]) {
+  for (const [tile, id, meters] of [['-36_18', '0176132', 1.7], ['-36_15', '0176169', 2], ['-37_15', '0173389', 2.44]]) {
     const original = world(tile).b.find((b) => b.id === id)
     const ring = yardRoofs[id]?.p ?? original.p
     const terrain = ring.map(([x, z]) => {
@@ -70,9 +71,10 @@ test('Reviewed backyard gaps remain open in the playable tiles and distant skyli
     const rise = Math.max(...terrain) - Math.min(...terrain)
     assert.equal(yardRoofs[id]?.height ?? low[id], meters)
     assert.equal(height(tile, id), Math.round(10 * (3 + rise + meters)))
-    if (id === '0176169') {
+    if (yardRoofs[id]) {
+      const version = id === '0176169' ? 'santiago-yards-1' : 'santiago-yards-2'
       assert.equal(low[id], undefined)
-      assert.ok(roofs.some((e) => e.id === id && e.recheck?.revision === 'santiago-yards-1'))
+      assert.ok(roofs.some((e) => e.id === id && e.recheck?.revision === version))
       assert.ok(ring[0][0] > original.p[0][0] + 0.9)
       const [x, z] = slot(tile, id)
       assert.equal(x, Math.round(ring.reduce((sum, p) => sum + p[0] - west, 0)))

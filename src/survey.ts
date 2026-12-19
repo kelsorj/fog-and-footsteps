@@ -835,6 +835,10 @@ async function run() {
     const wing = sloatWings.get(id)?.[0]
     if (id === '0176169') {
       height.append(' · The revised roof is about 2 m high and sits east of the original outline.')
+    } else if (id === '0173389') {
+      height.append(' · The revised roof is about 2.4 m high and sits southeast of the original outline.')
+    } else if (id === '0167863') {
+      height.append(' · The yard is open in the revised model. The scan shows a ridge along its north edge.')
     } else if (wing) {
       height.append(' · Revised Sloat wing, about ' + (wing.top - wing.base).toFixed(1) +
         ' m tall. The old footprint crosses a courtyard. Check the entrances from Sloat.')

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
+import { gunzipSync } from 'node:zlib'
 import { createServer } from 'vite'
 
 const canopies = new Map([
@@ -76,4 +77,18 @@ test('The five Santiago tour stops have separate comparisons and post-change ren
     assert.deepEqual(views.map((e) => e.angle).sort(), id === '0160387' ? [0, 2, 3] : [0, 1, 2, 3])
     assert.ok(views.every((e) => e.recheck.note.trim() && e.recheck.model !== e.model))
   }
+})
+
+test('Every Santiago assignment has street evidence or a roof comparison for the same site', () => {
+  const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
+  const blocks = segments.filter((s) => s[1] === 'SANTIAGO ST' && s[10].length)
+  const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+  const { entries: roofs } = JSON.parse(readFileSync('docs/aerial-checks.json'))
+  const compared = new Set([...entries, ...roofs]
+    .filter((e) => e.finding !== 'obscured' && e.note?.trim() && e.photo && e.model)
+    .map((e) => e.segment + '/' + e.id))
+  const sites = blocks.flatMap((s) => s[10].map(([id]) => s[0] + '/' + id))
+  assert.equal(blocks.length, 33)
+  assert.equal(sites.length, 297)
+  assert.deepEqual(sites.filter((site) => !compared.has(site)), [])
 })
