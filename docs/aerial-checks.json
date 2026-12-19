@@ -20485,6 +20485,33 @@
       "outline": "8c4b2ab19fcab90d00c56030ff6a5692cbca88a986d3a228f24467558fb149e3",
       "model": "7260343f31bcf986c173910308afad230e8146a1761cbc924093e0eeca3e1e02",
       "note": "Dark angled bar among narrow roofs. West end has a warmer cast than the model and the side notch is unclear."
+    },
+    {
+      "id": "0174594",
+      "segment": "5881000",
+      "width": 24,
+      "photo": "f664fe2b2cd6e177951037510f826f788a94a94da4f65f1719003fecafd643ac",
+      "outline": "3cfd6a4322489890e6daad25e6171bf657dc58203824b2d463c89d65a5438612",
+      "model": "ca5f7c33c815198df1200024dbdfe5c9ec1ffef28caaea7958eacfdcb6addb10",
+      "note": "Very narrow strip along a darker east-west band. No separable lighter rectangle like the game piece at this resolution."
+    },
+    {
+      "id": "0154968",
+      "segment": "5886001",
+      "width": 24,
+      "photo": "9e6f82c058830c0d4cc7b3956cd8a1c559a915117b6dae5a712bef2c02c2505c",
+      "outline": "6f47fb496801da488472864cdeb8c424463b16408cc702392fd99e86041d28ce",
+      "model": "6b9a4bfa0a777a12bc5ee97aa36114b19cb95b51436ec26cfb23ce285e926ab7",
+      "note": "Single squat square in grey with dark south edge. Roof is similar in shape but hard to distinguish from surroundings."
+    },
+    {
+      "id": "0175282",
+      "segment": "5888000",
+      "width": 24,
+      "photo": "32ace696a891615669343e656c1c9960d005ad2b06dd9786fd4ac8c1fc71cfbb",
+      "outline": "5f53af534274b7ecf75ae76c09c142f745d184284650f1977c2a01301a62d715",
+      "model": "2df431824a04784410cb145c939241e7fbac19b93cd31c888a0fc9b05d4e25ec",
+      "note": "Small angled rectangle on dark area between lighter bands. The separate raised piece in the game is indistinct from above."
     }
   ]
 }

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 
 export async function checkDowntown(page) {
+  await checkFulton(page)
   await checkStreetRoutes(page)
   await checkCrosstown(page)
   const results = await page.evaluate(async () => {
@@ -753,4 +754,29 @@ async function checkStreetRoutes(page) {
   assert.ok(tunnel > 48 && deck > 61 && Math.abs(deck - paths.hyde[0][2]) < 0.1)
   assert.ok(paths.broadway[0][2] < deck - 6 && paths.broadway[0][2] > 54)
   console.log('Howard, the garden bridge, Broadway under Hyde and three downtown alleys passed.')
+}
+
+async function checkFulton(page) {
+  const routes = await page.evaluate(async () => {
+    const { walker, world } = demo
+    const samples = []
+    for (const x of [-1533, -2876, -2867]) {
+      await world.arrive(x, 1273, true)
+      const landing = walker.position.z
+      walker.spawn(x, 1267)
+      for (let j = 0; j < 380; j++) walker.tick(0, 1, 6)
+      const inside = walker.position.z
+      for (let j = 0; j < 380; j++) walker.tick(0, -1, 6)
+      const outside = walker.position.z
+      walker.spawn(x === -1533 ? -1541 : -2871.52, 1269)
+      for (let j = 0; j < 85; j++) walker.tick(0, 1, 6)
+      samples.push({ x, landing, inside, outside, blocked: walker.position.z })
+    }
+    return samples
+  })
+  for (const r of routes) {
+    assert.ok(Math.abs(r.landing - 1273) < 0.2 && r.inside > 1302 && r.outside < 1269, JSON.stringify(r))
+    assert.ok(r.blocked > 1269.5 && r.blocked < 1271, JSON.stringify(r))
+  }
+  console.log('Fulton courtyard, both parking entrances, side wall and center support passed.')
 }

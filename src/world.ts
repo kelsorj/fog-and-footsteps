@@ -3,6 +3,7 @@ import { streetFronts } from './streetFronts'
 import { rankinDrives, rankinRow } from './rankin'
 import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
+import { fultonBuilding, fultonGround, fultonOpening } from './fulton'
 import { lincolnBuilding, lincolnPaving, lincolnAprons } from './lincoln'
 import { irvingSteps } from './irvingSteps'
 import { gardenPlan, irvingMarket, irvingAprons, irvingCourt, marketTrees, pharmacyLot } from './irvingMarket'
@@ -308,6 +309,7 @@ function groundTexture(
   }
   if (x === -6750 && z === 2000) pharmacyLot(g)
   if (x === -6500 && (z === 1750 || z === 2000)) nineteenthPaving(g)
+  if (z === 1250 && (x === -1750 || x === -3000)) fultonGround(g, x === -1750)
   if (x === -5500 && z === 2000) lincolnPaving(g)
   if (x === -6500 && z === 2000) irvingCourt(g)
   if (x === -6750 && z === 3500) forecourt(g)
@@ -533,6 +535,7 @@ function architecture(
         westLawton(batch, item, near, entry.owned) ??
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
+        fultonBuilding(batch, item, near, entry.owned) ??
         lincolnBuilding(batch, item, near, entry.owned) ??
         openRoof(batch, item, near) ??
         irvingSteps(batch, item, near, entry.owned) ??
@@ -1230,6 +1233,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -3000 && z === 1250) cut([-2879.85, 1266.79], [-2863.21, 1266.79], 1.3)
         if (x === -250 && z === 6000)
           rankinDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -8750 && z === 2500) lawtonCuts(cut)
@@ -1573,7 +1577,7 @@ export class CityWorld {
       !inLagoon(a, b) &&
       !this.land.submerged(a, b) &&
       !onSupport(a, b) &&
-      !walls.some((w) => !coveredPassage(w.id) && contains(w.p, a, b))
+      !walls.some((w) => !coveredPassage(w.id) && contains(w.p, a, b) && !fultonOpening(w, a, b))
     if (
       !exact &&
       // Preserve field-side review positions. Snapping to 39th hides both stands.
