@@ -176727,6 +176727,462 @@
         "model": "ae8832ac0109d9752aa393c76d13aa48e37a85204a8fbe5c954ea5f794162567",
         "note": "The projecting rooms are small in the distance. This angle still looks past the row."
       }
+    },
+    {
+      "id": "0086427",
+      "segment": "9917000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-15",
+      "source": "c0c8e800790a4d64c53167497fc50f559525a9c428846d651ccf2b1071ecf9dd",
+      "yaw": -0.9276881,
+      "photo": "4f7e9747a0a51c7a1cf483f34b5e9d48dbf4da61ec1f6a98fa0b9c475dfd45e6",
+      "model": "a7d013eb75c4834d686e8b8d70f7838d5d1f32cd7c40c5d3701f51c202d1d1bc",
+      "finding": "mismatch",
+      "note": "The little garage and exterior stair beside the steep drive become a tree and brown three-level facade.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "702646cc4c45951fb31ee82142712f4a3319633596e581e348d7d568515d9263",
+        "note": "The door behind the trees now has a framed landing running down to the walk. The driveway stair and roll-up door are still absent."
+      }
+    },
+    {
+      "id": "0014965",
+      "segment": "4827000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-06-08",
+      "source": "551820bff1361c20ed9b7215937ef4449405c19821732131e92c8e7f06f7241e",
+      "yaw": -1.308507,
+      "photo": "fc161d39366bac89dc0dcc59a3fb940420c95bef672b27c555047309f84c0a80",
+      "model": "c7db84db64155f2629ab72c1eed2c3eda1315703e36cb08571e5a8ebca68c2de",
+      "finding": "mismatch",
+      "note": "The cropped light corner on the right has large divided windows over a hedge. The game draws a dark door well above the slope instead.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "d4d88e23ba6b1e3b34d9731d19f5097790837a35818d6a20866edc971b18614b",
+        "note": "The door at the right corner drops to the sloping walk. The pale wall and hedge in the photo still differ."
+      }
+    },
+    {
+      "id": "0010154",
+      "segment": "5513000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-08-12",
+      "source": "5d1a38d02f167f580e38e15b8e333e56f0dd750e2711249f9ced19465abbd7cd",
+      "yaw": -0.872104,
+      "photo": "bc240bdf719d7baff06c76e0b9e22324c120b0ed779b0bfae31cf28c514b2b2c",
+      "model": "35230abb46a5ddd4d89d17e45aa78ef4a068bbb6b843464a7ff1cb8fd0c163c2",
+      "finding": "mismatch",
+      "note": "Narrow projecting bays beyond the cars give way to a broad brown wall with its doors high on the hill.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "ca17c1e7ca0f6323a42866a7662728910f2205517e25f341a14d6cc525c48345",
+        "note": "Trimmed thresholds meet the steep sidewalk at both the tree and the middle of the block. The tower bay is still square in the model."
+      }
+    },
+    {
+      "id": "0008238",
+      "segment": "3348000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-05",
+      "source": "6454b8b49cce3f3d3a7baa55e7d027a25d69fdfc696aee295d899e156cdefcc7",
+      "yaw": 1.4148592,
+      "photo": "68dfdf6caba25061ee7047d619863f8869aa60f020d8d673d0a82a653aca661c",
+      "model": "653e931429880f57cd567d21acfbbf4452d52911baa2f26f1ce25a203aa551fe",
+      "finding": "mismatch",
+      "note": "The dark low building on the corner has a glazed shop entry. Rows of closely spaced doors replace it.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "70fb03913d28bb7530a5620b3b0239a5c11034308dde051f750d292a7dd85980",
+        "note": "The three corner doors have new frames but still read as apartments in place of the dark shop."
+      }
+    },
+    {
+      "id": "0002622",
+      "segment": "9150000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-10-16",
+      "source": "503e3037f774f5dd878c3342242a2936a4e592b7ccee80b34f8c871909445a35",
+      "yaw": 1.784538,
+      "photo": "b868591abc93deac6bb2f02c87c011152b37975ae540a815e63873ccb8009ecc",
+      "model": "bd5a187a4328f98f7c5102218f0a69ae6d2424603a476f236f389d5423f589d9",
+      "finding": "mismatch",
+      "note": "Gray-green siding over a solid base becomes three rows of brown windows. The right entrance sits high above the sloping wall.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "8ca40121807821bac5367daf473f6eb85091cd0f87e89eaad6a6a5035965ee1c",
+        "note": "The opening on the right sits lower but the near wall hides the bottom. The green siding and base remain missing."
+      }
+    },
+    {
+      "id": "0145016",
+      "segment": "4948000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-30",
+      "source": "97997650e53ae49f217981549e1684be1ae6baab8c1a33444b0649fcc9a51d58",
+      "yaw": 1.2486224,
+      "photo": "447b137968e9cf9a001596931d37d8091760d6b6b9bd156489d35ff986a32070",
+      "model": "ea29d8ed06307397a25e12f60f3d0035517f76f53b3a7dae26d039166bf3e8b6",
+      "finding": "mismatch",
+      "note": "The blue gable is partly reproduced but the uphill retaining walls and paired garage are missing.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "5c251c907654ea76ed439c5e20b2296e152d8e000f92b91d36d665ac5eec7725",
+        "note": "The blue section remains unchanged. New door trim is visible to its left but the grade transition still lacks the retaining walls."
+      }
+    },
+    {
+      "id": "0019305",
+      "segment": "12696000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2021-08-11",
+      "source": "6bb1636a42da129d7e36ac7a9dd8a06b56a8cee6c5d39243153fab4a96523357",
+      "yaw": -3.0541043,
+      "photo": "1db5cd6b877ad35b0d2d694d7f7378777e365fbc90fee32bf901e9e843d1403f",
+      "model": "da0b14f9280f606fb1894a5403b7a8c1c9107f14d97ab02a7c9a42d4112171f8",
+      "finding": "partial",
+      "note": "The small round window and the adjacent projections are recognizable. Parked cars conceal most of the sloping sill.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "4e1ceafe6f22f51b7d95945352af641870fdffbe70447130155ce2b825ab21f7",
+        "note": "The flanking walls show new framed doors. The oval window is unchanged and there is still a dark patch at the ramp."
+      }
+    },
+    {
+      "id": "0017419",
+      "segment": "6921000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-08",
+      "source": "bca1609147893d34e20b9fa9250b17bd1371782ad31d01ed473bf23240510997",
+      "yaw": -3.0662251,
+      "photo": "70f0a2ba0d6abe463f212ad603fc7e3fbdd295f2b22201312334f2e3fa4c017a",
+      "model": "44e572941134eda4cd9f454f1b617166fe6ebd63b8cf881b1a74795231f22585",
+      "finding": "partial",
+      "note": "Both garage outlines and square upper projections appear. The angle clips the doorway beyond the right garage.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "1c4e8ebced7e8ed5b9ef9768ec3eb9c381e295554f2155e8261f5190c438f98a",
+        "note": "The narrow opening beyond the paired garage now has a lighter lintel. The steep street still clips the photographed garage base."
+      }
+    },
+    {
+      "id": "0020565",
+      "segment": "1568000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-30",
+      "source": "b8fea292159882b552a392a95c12bd4f6fbdd2b82ec4c2d7d36b20efa96bdd0e",
+      "yaw": -2.6943897,
+      "photo": "5757d605d71c046a5de88575ea79b56a8127e9ecb575d65356f56c8224e7727b",
+      "model": "2cdb870d8cb37ac7a4adf0e45ca5aaba9b940c2c3b3ed4b66cf591b9e6a3a021",
+      "finding": "mismatch",
+      "note": "The coral frontage is visible beyond the rise. Brown rectangular apartments occupy the left side where the photograph shows a short white block.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "95ac770fab1a396885e961a95e5271f22f95e4cc3e69831688f73718c05c92b2",
+        "note": "A full-height entrance is visible at right and on the left corner. The lower section of the coral building still lacks detail."
+      }
+    },
+    {
+      "id": "0047499",
+      "segment": "10959000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-08-21",
+      "source": "cfb196d2f2676458bdb803ab532b0ce8a3413e6be952614bc4a7e6da2913af56",
+      "yaw": 1.5161638,
+      "photo": "7a50010c68ac8371e83357ce43ae666bc885eddae2fc0e39ce72fc8351a98184",
+      "model": "89d870bdeb58dd437da9e0578efbe57d1f89427841196ab02d9d7e213139a002",
+      "finding": "mismatch",
+      "note": "Scaffolding partly masks the round bays but the replacement has square windows in a flat brown wall and a partly buried door.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "6fa61f184c4cdd0c2cde0eb16a39279300963b39ee042462f72f639266d62873",
+        "note": "The center door stands above a shallow step and the glass clears the incline. The projecting bays are still missing."
+      }
+    },
+    {
+      "id": "0047752",
+      "segment": "9439000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-27",
+      "source": "7153d75554d32cf881906f22585d211cd1fee9b25e05a521619b77b0a6295f17",
+      "yaw": -1.2491099,
+      "photo": "364e358b171e0762db6e7e1c54903b252dd767437dc013d47010e400bc64d372",
+      "model": "af2c5e93a135a5975a5fda987e0021d5d8ab405493ada11c0b6f3b48f7daba23",
+      "finding": "mismatch",
+      "note": "A pair of wide masonry arches and a red brick chimney are missing from the low brown model.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "0baba5a7c605f8a79ed91728649f9e14311edddc0c358f379e22133565e8e465",
+        "note": "The uphill door clears the pavement now. The broad arched openings and chimney still need geometry."
+      }
+    },
+    {
+      "id": "0025330",
+      "segment": "8451000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-06-13",
+      "source": "ab8505244af9267a09417291637746a5a32067824a864c9aaafc6baa071e689c",
+      "yaw": 2.733077,
+      "photo": "dcc2c776c73de2031597205958711d20fd4a6ab73eaba4bbe62a29332a001bf5",
+      "model": "25a75a2252f24f8042cc7c04878dd813665e52b67496b74a376c70bc554dcc2a",
+      "finding": "mismatch",
+      "note": "A pale tower and low corner building rise left of the crossing. The render steps up in a broad brown bar instead.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "fd8cf0eee13594703626f5c3e6a990eac5ceb4faffd16b58666a0897135a3409",
+        "note": "The nearer corner has new openings at the walk but there is little detail on the target tower at this distance."
+      }
+    },
+    {
+      "id": "0053911",
+      "segment": "10352000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "35f19326b782e05644faf9c3acaa38d9787ed04866f92bc2b41d8dfb77d9971e",
+      "yaw": 2.7093917,
+      "photo": "e55a71a910a4b7a080e2234d6fc5ef949a748cdd47f5678af2cd096134e65188",
+      "model": "5cdf5d6941f70c3a3cd4fd54030d66c397ea3bfb1ffd8ccd0d1250592db1356b",
+      "finding": "mismatch",
+      "note": "Broad garage doors below the low corner and exterior landing become a tall narrow doorway between brown window bays.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "f4c0a3a34ace9186c30d3b7caccda2751324f115a897a5ef10ae0ab07d417daa",
+        "note": "A threshold is visible on each side of the corner. The narrow entrance still takes the place of a wide garage."
+      }
+    },
+    {
+      "id": "0025900",
+      "segment": "6458000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-06-08",
+      "source": "0baf3a8181628207d9e454d0c0f4b7b671aa756502c1cdf03c17eed121bbc832",
+      "yaw": -1.191347,
+      "photo": "871704b9681376b2364eb8d543512630590579e5d361c9e60c29f59fa0758ee8",
+      "model": "0e67249a7072772fe2701ca68a404a1279711e4ebcb41d90abc40fc54f5aad19",
+      "finding": "mismatch",
+      "note": "The arched garage, pediments and recessed decks are missing. A trunk covers the narrow substitute entrance.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "ab803db568016da531bfb0caeb198bf149ca04fa6ec2b9dfd3dbd62d03f9cb58",
+        "note": "Two new tree-side thresholds follow the slope and the low pane at left has a ledge. The curved garage opening remains missing."
+      }
+    },
+    {
+      "id": "0046040",
+      "segment": "10806000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2019-12-16",
+      "source": "978e516a06e439eb62cef5297cfd9d3c7ca2b52931e2beb57b368f2b8f16b031",
+      "yaw": 0.6252931,
+      "photo": "bb43b7de8f5cde01ec17453c0c60bc4e508458fff1b3dfec3936a2be140a2351",
+      "model": "f511fc3c806ef329376f5fc20e72b6449971a8928e60ff921c8eecad66d49281",
+      "finding": "partial",
+      "note": "Oblique view along a tree-lined bend. A garage can be seen at the left but the photo does not clearly resolve the corner wall.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "e7bb088704d30947259ec195a0c2f0b6bd3d5ee15a8f66c4e0db7320bcb0701b",
+        "note": "Two framed doors stand clear of the curb on the left. The bend and foliage make it difficult to identify the photographed entrance."
+      }
+    },
+    {
+      "id": "0121985",
+      "segment": "13203000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-10-16",
+      "source": "327c799e300b4bbcb59545c1577ff8c34f8399328972e7f45e9ff39bf67e0537",
+      "yaw": -1.7241015,
+      "photo": "a8c1478e14a2347ba55570cdc77387f0144ecbb03a8cfc229a6296bd6e989394",
+      "model": "a73dd5bdb3fb63978973c6cd36d72cfad98df775393fa4cdf5542947363611fd",
+      "finding": "mismatch",
+      "note": "Gabled white house with broad garage and a red fence is rendered as a narrow two-story brown wall beside an open slot.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "a82486b9134b67fb91e8a701c320426373eb02bdbf3a1771b700ae60655bb096",
+        "note": "The new doorway to the right of the drive reaches the ground. The gable, garage and fence remain missing."
+      }
+    },
+    {
+      "id": "0125182",
+      "segment": "1677000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-30",
+      "source": "7a4dc56716e94c830b4d0af8ccef09e31330ab327257ad1cc901ac13cee7d13d",
+      "yaw": -1.5808879,
+      "photo": "e78c52b9e6595f3b856e44c9c2dac928ec25afa597acab665cd522c4169b2470",
+      "model": "68f68b4c57b13c65450a5e32ecf565563162d25df0a04d3b26f6fa8aba03b4f2",
+      "finding": "mismatch",
+      "note": "The light garage and planted setback are missing. The low block has a door that disappears below the slope.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "60d7bf0ab9dd14ac7be242015e72efcba2d54d1326e6461ed9bf998abac896d0",
+        "note": "The two fronts step down and both doors now have full glass above the slope. A garage and shrubs are still missing."
+      }
+    },
+    {
+      "id": "0015135",
+      "segment": "13434000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-06-09",
+      "source": "06d0992b9da5a1a9b52a366e400eb16c995e472ec3c3a44ed426bd59680bc110",
+      "yaw": -1.6135333,
+      "photo": "7b0bdaebe47022d9fd34d12a35546fa2e5abaabc0bce589c61f8b0cae176d50c",
+      "model": "0f53e211d50c5c999e80a5fdf913687232f2af7d100b03159e92b7b5d2283bb5",
+      "finding": "mismatch",
+      "note": "Red brick arches and the projecting upper ledges next door become flat stucco. The side door is cut short by the steep ground.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "07d7efcf32a3b1b6d86048cd90de48f85f032ee650d3f8fe75eed74bfbe9f351",
+        "note": "The entrance now reaches the sidewalk with a visible frame and panel. The centered arch and brickwork still differ."
+      }
+    },
+    {
+      "id": "0059531",
+      "segment": "3044000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "b563fb66491e2c10e7aac1e9f25b0f6eb1a60239d6354b4074cfe478638c7339",
+      "yaw": 0.007694,
+      "photo": "e5e2705d4b35d7129351a358263e12aebb621278c2e46be4cf16e01328d4e31d",
+      "model": "e603a4ff0bfcc9acef187bc4e5cbfb675328922b7bb4761ee281d6ff6032f6ff",
+      "finding": "mismatch",
+      "note": "Hedges and a fence between two short buildings are replaced by a run of windows and a low door.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "429e947fed7a44cfac3390319a9dfbaa1f10951cfd13764e6f008377eb687a52",
+        "note": "The low entrance at left has a taller opening and ledge. The wall continues where the photo shows a fence."
+      }
+    },
+    {
+      "id": "0107177",
+      "segment": "9986000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-19",
+      "source": "11e793f846b58a7cae1dfbc95a7feb2d9b1429fb2587511e81edbf9885b5f6c3",
+      "yaw": 1.5169713,
+      "photo": "a1dcec91f167c11d1e9c5f7040d2031a3deecb9a2430d8d790e1c4a7191c14ef",
+      "model": "4f316aca536e0f25cff2538153f2da7189741c28d4f0b2e0e4946b6328cbf82e",
+      "finding": "partial",
+      "note": "The approach descends past a small garage and a tall yellow corner. The offset game view makes it difficult to see which door faces the camera.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "7829d9250d92134248b968cfa691fca15f1015184f5abe0c4f0037de9a3e35f0",
+        "note": "The white corner and the building to its left have clearer threshold lines. The offset angle does not resolve the garage at the far left."
+      }
+    },
+    {
+      "id": "0016680",
+      "segment": "7390000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-07-16",
+      "source": "430f23a08382445844d4c28b12346fbb7f06f5170c46219ceb4e8d3f13552c60",
+      "yaw": -1.6369051,
+      "photo": "f859eebc3e7f13aa0c5776f6750e07dc33970bb86f4d20ed99fbf8ce6b9de7f5",
+      "model": "b068bdecd5386dd7a70a049452e5342c462c57c58dc521017df3156c2fa39303",
+      "finding": "mismatch",
+      "note": "A pale double bay with a recessed stair has a flat brown replacement and square window grid.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "863f5a87e01eab79e7637980c4ae4f1d6dcb5c1452190e9501c964515fdd368d",
+        "note": "The threshold and glass now meet the uphill edge and the entrance has headroom. The double bay and front stairs are missing."
+      }
+    },
+    {
+      "id": "0080489",
+      "segment": "7783000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-08",
+      "source": "5c944fffe2d8f23e1fa498e6751ddedb18be657fe6dc3721ef89c81572ab438a",
+      "yaw": 0.9700018,
+      "photo": "2db687addb462611e2ccafe0b9c0fefdf820aedd2da1565517e1d0de477acd03",
+      "model": "87222aa17797d0d81365a322ea3c3f06d53bb7bc073e72c22a317590d1c79fc4",
+      "finding": "mismatch",
+      "note": "A tall fence and metal gate conceal most of the setback where the game fills the front with a continuous two-story block.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "b91fa4e2970fd46e3b5dc34aad576769ab8e10b2ccd21fbaeed966383bdb28c8",
+        "note": "The left opening now has a full-height panel above the sidewalk. The gated setback remains unmodeled."
+      }
+    },
+    {
+      "id": "0054408",
+      "segment": "5100000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-16",
+      "source": "b3cfc318cdc3705ff5e481a9c39acb8b954a2cd7c0bd99d1926ace2b33dca040",
+      "yaw": 0.2524108,
+      "photo": "992aaa6363773d2b4b53d7ddeaa610521ab877612cd97602b361e05c65b9f575",
+      "model": "44ec15a1eb5e3269875ee797d46c99e23d7eae160861a11f97da890db7845164",
+      "finding": "mismatch",
+      "note": "Low pale walls sit behind a wire fence and bare tree. The game shows two ranks of large dark windows at the pavement.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "515fc9982c3e5b59d1a81b7c5d60f74ad28072b2fe94b9d7e4b6cee4532180f9",
+        "note": "A full door now reaches the slope between two windows under the trees. The building height and fence still differ."
+      }
+    },
+    {
+      "id": "0124322",
+      "segment": "13131000",
+      "baseline": "093147682ccb07a8f6d38f28fb75cb6cf341165a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-30",
+      "source": "4c0976a14f2426b88c90a03f0a45e1d89b9abf62d5596ad551a9633241d9738e",
+      "yaw": -2.6198716,
+      "photo": "56d86fb8024a97c9cd4f39b1af3267f6f07c9cc98192de3a23007d740c96b8e0",
+      "model": "eed796169818a93b6da62ff449c13e5c83906b58f354369fd60a47f440931263",
+      "finding": "mismatch",
+      "note": "Cars, retaining wall and planted terraces are missing from the dead end. A stepped line of generic apartments occupies the slope.",
+      "recheck": {
+        "revision": "thresholds",
+        "model": "7105ea6ac058857c2c003bf37f7798ed06ce62ce9181ae14c241926a59e67654",
+        "note": "The small door at the top of the hill is visible. The cars and retaining walls are still missing and other wall textures differ between renders."
+      }
     }
   ]
 }

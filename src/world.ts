@@ -12,6 +12,7 @@ import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
 import { clearOrtegaDivider, onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
 import { clearsGarage, fitGarage, garagePlan, residentialGarage } from './residentialGarage'
+import { fitThreshold, framedEntry, windowSill } from './openingGrade'
 import { streetEntry, residentialDoor, wallColumns } from './residentialEntry'
 import { fitsRoof, pitchedRoof, setFlatRoof, type RoofProfile } from './roofProfile'
 import { parcelFront } from './parcelFront'
@@ -777,6 +778,9 @@ function architecture(
       ? garagePlan(driveway, p.length, i, l) : undefined
     const garage = plan && fitGarage(w, plan, floor + level, pitch * ((layout?.bay ?? 0) + 0.5))
     if (garage) residentialGarage(w, garage, floor + level, trim, id)
+    const entrance = !layout && !garage && !hasFront && !glazed
+      ? fitThreshold(w, cols, floor, floor + level, blocked, rows === 1)
+      : undefined
     for (let j = 0; j < rows; j++) {
       if (hasFront && j === rows - 1) continue
       const y = top - level * (j + 1)
@@ -791,25 +795,25 @@ function architecture(
         // or a custom frontage on that wall already took precedence above.
         const ground = j === rows - 1
         if (ground && garage && !clearsGarage(garage, u, ww)) continue
-        const door = ground && !garage && (layout ? i === layout.edge && k === layout.bay : k === 0)
-        if ((layout || garage) && ground) {
+        if (ground && entrance && k === entrance.bay) {
+          framedEntry(w, u, entrance, trim, variant)
+          continue
+        }
+        if (ground && !garage && layout && i === layout.edge && k === layout.bay) {
           const [x, , z] = w.pt(u, 0, 0.15)
           const threshold = batch.at(x, z)
-          if (door && (!blocked || threshold >= blocked[k]) &&
+          if ((!blocked || threshold >= blocked[k]) &&
               residentialDoor(w, u, threshold, y + level, trim, id)) continue
-          // Avoid planting a replacement sill below the uphill pavement.
-          if (threshold > y + level * 0.22 - 0.12) continue
         }
-        const bottom = y + (door && !layout ? 0 : level * 0.22)
+        const bottom = y + level * 0.22
         if (blocked && bottom < blocked[k]) continue
-        if (door && !layout) {
-          w.ledge(0x414846, u, y + 0.98, 1.52, 2.96, 0.14)
-          w.face('glass', 0xcbbba5, u - 0.52, y + 0.94, 1.04, 1.24, 0.11, variant)
-          w.ledge(trim, u, y + 2.53, 1.94, 0.17, 0.46)
-        } else {
-          w.face('glass', white, u - ww / 2, bottom, ww, level * 0.62, 0.055, variant)
-          w.ledge(trim, u, bottom - 0.06, ww + 0.21, 0.15, 0.22)
-        }
+        // Keep each window head aligned with the row. Raise the sill
+        // where it would hit the hillside, including exposed basements.
+        const sill = windowSill(w, u, ww, bottom)
+        const pane = y + level * 0.84 - sill
+        if (pane < 0.55) continue
+        w.face('glass', white, u - ww / 2, sill, ww, pane, 0.055, variant)
+        w.ledge(trim, u, sill - 0.06, ww + 0.21, 0.15, 0.22)
       }
     }
   }
