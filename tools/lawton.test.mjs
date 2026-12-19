@@ -6,7 +6,7 @@ import { createServer } from 'vite'
 
 const read = (file) => JSON.parse(readFileSync('public/world/' + file + '.json'))
 
-async function scene(t, tile) {
+async function scene(t, tile, row = 11) {
   const server = await createServer({
     configFile: false,
     server: { middlewareMode: true, hmr: false, watch: null },
@@ -14,7 +14,8 @@ async function scene(t, tile) {
   })
   t.after(() => server.close())
   const { lawtonBuilding, lawtonDrives } = await server.ssrLoadModule('/src/lawton.ts')
-  const { Batch, Elevation, contains } = await server.ssrLoadModule('/src/geometry.ts')
+  const { westLawton, lawtonCuts } = await server.ssrLoadModule('/src/lawtonWest.ts')
+  const { Batch, Elevation, contains, Wall } = await server.ssrLoadModule('/src/geometry.ts')
   const { measuredRoof, measuredHeight } = await server.ssrLoadModule('/src/surveyLevels.ts')
   const { curbMesh } = await server.ssrLoadModule('/src/curbs.ts')
   const { grid } = read('index')
@@ -23,13 +24,13 @@ async function scene(t, tile) {
     grid,
     Float32Array.from(new Int16Array(data.buffer), (x) => x / 100),
   )
-  const { b, r } = read(tile + '_11')
+  const { b, r } = read(tile + '_' + row)
   const batch = new Batch(terrain, {})
-  const roads = r.filter(([name]) => name === 'Lawton')
+  const roads = r.filter(([name]) => name === 'Lawton' || (row === 10 && name === '42Nd'))
   const curbs = (drives) =>
     curbMesh(
       tile * 250,
-      2750,
+      row * 250,
       roads,
       undefined,
       (cut) => {
@@ -37,7 +38,20 @@ async function scene(t, tile) {
       },
       (x, z) => terrain.at(x, z),
     )
-  return { b, roads, batch, lawtonBuilding, lawtonDrives, measuredRoof, measuredHeight, contains, curbs }
+  return {
+    westLawton,
+    lawtonCuts,
+    Wall,
+    b,
+    roads,
+    batch,
+    lawtonBuilding,
+    lawtonDrives,
+    measuredRoof,
+    measuredHeight,
+    contains,
+    curbs,
+  }
 }
 
 test('All 356 Lawton buildings have usable street or aerial evidence', () => {
@@ -115,5 +129,63 @@ for (const [tile, buildings] of [
       assert.ok(Math.hypot(x - u, z - v) > 2)
       assert.ok(lifts(before, u, v) > 0.1)
       assert.equal(lifts(after, u, v), 0)
+    }
+  })
+
+for (const [tile, buildings] of [
+  [
+    -35,
+    [
+      ['0128146', 34.44],
+      ['0052412', 33.56],
+      ['0010599', 32.43],
+      ['0012996', 41.99],
+      ['0019856', 39.3],
+      ['0017887', 32.62],
+    ],
+  ],
+  [-36, [['0012142', 22.49]]],
+])
+  test('West Lawton ' + tile + ' keeps the measured roof levels, pump aisles and repair bay', async (t) => {
+    const { b, batch, Wall, westLawton, lawtonCuts, measuredHeight, contains, curbs } = await scene(
+      t,
+      tile,
+      10,
+    )
+    for (const [id, top] of buildings) {
+      const src = b.find((s) => s.id === id)
+      const lot = { ...src, top: src.base + measuredHeight(src, 'Lawton') }
+      const near = westLawton(batch, lot, true, [])
+      assert.deepEqual(near, westLawton(batch, lot, false, []))
+      assert.ok(Math.abs(Math.max(...near.map((s) => s.top)) - top) < 1e-4, id)
+      assert.equal(westLawton(batch, { ...lot, p: lot.p.slice(1) }, true, []), undefined)
+      if (id !== '0128146' && id !== '0052412') continue
+      const pump = id === '0128146'
+      const edge = pump ? 1 : 2
+      const w = new Wall(batch, ...lot.p[edge], ...lot.p[edge + 1])
+      const blocked = (u, v) => {
+        const [x, , z] = w.pt(u, 0, -v)
+        const y = batch.at(x, z) + 1.69
+        return near.some((s) => s.base <= y && s.top >= y && contains(s.p, x, z))
+      }
+      for (const u of pump ? [-0.15, 4.65] : [6.5, 9.1, 11.8]) {
+        for (let v = 0; v < (pump ? 14.8 : 6.2); v += 0.25)
+          assert.equal(blocked(u, v), false, id + ' at ' + [u, v])
+      }
+      if (pump) {
+        for (const v of [3.68, 11.04]) assert.ok(blocked(2.25, v))
+      } else assert.ok(blocked(9.1, 7))
+    }
+    if (tile !== -35) return
+    const drives = []
+    lawtonCuts((a, b, r) => drives.push([a, b, 2 * r]))
+    assert.equal(drives.length, 5)
+    const before = curbs([]),
+      after = curbs(drives)
+    for (const [[x, z], [u, v]] of drives) {
+      const cx = (x + u) / 2,
+        cz = (z + v) / 2
+      assert.ok(lifts(before, cx, cz) > 0.1, [cx, cz].join(','))
+      assert.equal(lifts(after, cx, cz), 0)
     }
   })

@@ -1,3 +1,4 @@
+import { lawtonCourt, lawtonCuts, westLawton } from './lawtonWest'
 import { lawtonBuilding, lawtonDrives } from './lawton'
 import { moragaCorner, moragaDrives, moragaPlan } from './moraga'
 import { noriegaCorner, noriegaPaving, stationDrives } from './noriegaCorner'
@@ -267,6 +268,7 @@ function groundTexture(
   if (z === 3750 && (x === -7500 || x === -7750 || x === -8000)) riveraCrossPaving(g)
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
+  if (x === -8750 && z === 2500) lawtonCourt(g)
   const garageDrives = x === -6250 && z === 3000 ? noriegaDrives
     : x === -5750 && z === 3000 ? moragaDrives
     : (x === -6500 || x === -6750) && z === 2750 ? lawtonDrives
@@ -501,6 +503,7 @@ function architecture(
         santiagoBuilding(batch, item, near) ??
         moragaCorner(batch, item, near) ??
         lawtonBuilding(batch, item, near, entry.owned) ??
+        westLawton(batch, item, near, entry.owned) ??
         noriegaHome(batch, item, near) ??
         noriegaCorner(batch, item, near, entry.owned) ??
         ortegaCorner(batch, item, near, entry.owned) ??
@@ -1142,6 +1145,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -8750 && z === 2500) lawtonCuts(cut)
         if ((x === -7250 || x === -7000) && z === 3000) stationDrives(cut)
         if (x === -6250 && (z === 2750 || z === 3000)) noriega.clearDivider(cut)
         if (x >= -6250 && x <= -6000 && (z === 3000 || z === 3250)) clearOrtegaDivider(cut)

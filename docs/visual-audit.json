@@ -158995,7 +158995,12 @@
       "photo": "fc15df00f47762c0296a316b753958722e4ea798c1e7ead4363e61f36833fa67",
       "model": "e7fbdd7f9657210102bf06cc719f97c0811899c0d490137950c336898e5325ca",
       "finding": "mismatch",
-      "note": "The gold peaked building has large blue panes and a recessed entry missing from the game."
+      "note": "The gold peaked building has large blue panes and a recessed entry missing from the game.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "9b584175b52d23c8d48bd2611d16c20bd16b5531ef504793f4c1c7664cea4fdc",
+        "note": "Gold wall and projecting glass behind trees. Right-hand passage is still a flat dark panel."
+      }
     },
     {
       "id": "0019856",
@@ -159009,7 +159014,12 @@
       "photo": "c7d0a7482ad34a8f003ca856e715d75e7e65148d7e0d270527f25378052671f4",
       "model": "47512994bc308a527131cfc3eada8c0cb6d7493af1f545dfe8117fe37933f267",
       "finding": "mismatch",
-      "note": "Tall blue window walls and a deep gold portal appear as a brown apartment facade."
+      "note": "Tall blue window walls and a deep gold portal appear as a brown apartment facade.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "4927608181f324a95e63363b703106b4b82b92722510c0826830eb3e7e5c29d7",
+        "note": "The shorter gold bay and upper glass now sit above the grille beside Chu Supply."
+      }
     },
     {
       "id": "0017887",
@@ -159023,7 +159033,12 @@
       "photo": "1990a8f45f40b978054fa97bd65d15f8008fb818d4f76863daf63601b1e9afa8",
       "model": "e1bfe147bf7d8af9c10780cf1a53f2be82f6041defc1844bf4d5aa54fd3d817b",
       "finding": "mismatch",
-      "note": "The single-story Chu Supply shop appears as two floors with a plain door."
+      "note": "The single-story Chu Supply shop appears as two floors with a plain door.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "a4763da749f9cd53db08442971a45187db81cffed6312261694c6c2e040bd30b",
+        "note": "A low gated shop with a pale sign band. The small lettering is omitted."
+      }
     },
     {
       "id": "0128146",
@@ -159037,7 +159052,12 @@
       "photo": "b90af85dc1e26e65c465e0bd90dc580f0e9088b9804f65cba598bd5ddd522a44",
       "model": "c05ab8d691f061c99b3e3103ac2c36f5aae6a0847de8ad9c2c5e593ddae39a3d",
       "finding": "mismatch",
-      "note": "The orange fuel canopy and broad forecourt are replaced by a two-story brown box."
+      "note": "The orange fuel canopy and broad forecourt are replaced by a two-story brown box.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "98e7f3b020d596de66306ee043c1005387ca9737422548716a5bbfd92d22a357",
+        "note": "Orange inset and pale fascia above open pump rows. The column alignment hides the far pair."
+      }
     },
     {
       "id": "0010599",
@@ -159051,7 +159071,12 @@
       "photo": "dc08bbe3961124fd9e42cf7e9fd61abdd1ffd4bde2a1526fd45287e0208145cc",
       "model": "07e07fe45689b5c35d8f17f34851ba633a94ae9c93f95368105133b1054110b6",
       "finding": "partial",
-      "note": "Dark commercial bays are visible in shadow behind parked cars and trees."
+      "note": "Dark commercial bays are visible in shadow behind parked cars and trees.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "25ff01e993cfb2b6ea9f1d81e7fa6338e65e100f5f371f90e5f61388a2ea4159",
+        "note": "A low tan frontage sits to the right of the station. Camera tends toward its two-story neighbor."
+      }
     },
     {
       "id": "0055718",
@@ -159541,7 +159566,12 @@
       "photo": "536cf236691a3bd4df91c3a74db88d6e0b3cc4c7bdbb3f8aad54d8e11100084d",
       "model": "9da6cab93984936127886f0e9c0043756d0fa04ce5c29a9e563128bee7ca082f",
       "finding": "mismatch",
-      "note": "A tall cross and pointed window crown the chapel above a lower level, absent on the low brick box."
+      "note": "A tall cross and pointed window crown the chapel above a lower level, absent on the low brick box.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "ed02d6c2170eb656c82bf85f8b9f935cd126bb756a88b0dff486cb9025b48a29",
+        "note": "The cross, stepped three-part window and stair are visible. Ground level signage is simplified."
+      }
     },
     {
       "id": "0141659",
@@ -160452,6 +160482,424 @@
       "model": "30c5b31f524286e0b2fdeaa66cf4990187f8f8dd8a576d9673bf80eeb6aed732",
       "finding": "partial",
       "note": "The stepped pink upper wall can be seen along the block, with trees obscuring the render."
+    },
+    {
+      "id": "0128146",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "7d8805cd22f125c82c605376022aa38c81ce72b9230b8fc3fc0ccebdb8de00f9",
+      "yaw": 2.6403903,
+      "photo": "c7b28c2dc1945123818392cd318d08aca27d9dafa2d7e38eabb2d35ee72186d5",
+      "model": "f3b15fc66dbd5f9f2d126bc33072a29bf5a94936ad78548a9663e5bc72e09621",
+      "finding": "mismatch",
+      "note": "The cross-street view shows a long floating canopy and tall price board where the game closes the pump area with walls.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "87fe7c2042889ff1c12a89a0267d33f8e373915ef7354770ab3750c5c49444f7",
+        "note": "Separate canopy, bay and pole sign at the crossing. Crosswalk paint still differs."
+      }
+    },
+    {
+      "id": "0010599",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "0e87db3ed7eae7d553227553e948c418d1d59eb8e9df6aace6137cc849e0fe5e",
+      "yaw": 1.8009019,
+      "photo": "e88ebd1e47279483b96b144c6c829ec39b7750853a6f2eec2e1b730e842b5c5e",
+      "model": "f4288a774940a04d4f7cde17349c3615b4736a79d0b1451a5d5d7b9601e3cab1",
+      "finding": "mismatch",
+      "note": "The short flat building has a dark roll-up bay behind the trees. The model gives it double retail doors.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "a7d891ccc803f9a5b2a261a72c68d8ea305b7f51ee07efcba51cbdecef27ba5c",
+        "note": "One-story shutter openings and a separate side door. Trees shade the reference."
+      }
+    },
+    {
+      "id": "0012996",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "0f4aa02cffdb71b1ce0e38b5a1de3738eac3612baf25e2cd25ec39bbc027c297",
+      "yaw": -1.5043378,
+      "photo": "352696fc4c6aa7e3d55ad9e72253c53d60fa256bac4f62ad6972a9a7af7288ee",
+      "model": "b8474dd8b8aa44b9cce1e2d37900876a2446355878b9d42b2fc3021eb5320fc7",
+      "finding": "mismatch",
+      "note": "Sunset Church lettering and a recessed entrance sit below large blue panes missing from the game.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "88b382d13bc7eaeae00e0ba560feeb4026820b5875bfbe1566a4f35aacb6d54f",
+        "note": "Church name and two lower windows can be read beside the wide entrance. The real entrance is set deeper."
+      }
+    },
+    {
+      "id": "0019856",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "87e3623485174de976707e2f363cf2af4f8f2d410bb45691bbd0437f33fc8822",
+      "yaw": -1.7409641,
+      "photo": "9260a1153b9afa4d511f24bde1bcc0c20cd0b090f3de8ba16871fb8573a17f92",
+      "model": "0ce414902096489489e4076af1d843b4741ca0043c15f0d87adf00836aec9c8d",
+      "finding": "mismatch",
+      "note": "A gold shutter and two large glass fields are missing on the apartment-like return.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "ede62f9d44b5947f5a43e4c8ae93d71648cce4272a48e0837381e321f1662451",
+        "note": "The tall blue glazing rises above a pale base. Tree hides the edge of the bay in the game."
+      }
+    },
+    {
+      "id": "0017887",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "9d2841d33f54b9e3fa30ffbd51cbfe0e6ea89f4110f4a5749ec09480543efb46",
+      "yaw": -2.1011731,
+      "photo": "def7b3fe8573bbaff682a22cec34d189608fb20f5303919a093726e7477447db",
+      "model": "5edd8f48345ca4b5803b4ed31d570931ea20ff13e6ee9918c84a0c4a87764b12",
+      "finding": "mismatch",
+      "note": "The Chu Supply header, single low roof and grille are missing from the rendered storefront.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "7572803c30502e1d32db4a5f56ce8b523228241bd0422605d0d423ed4df6c63f",
+        "note": "Lower sign, grille and center door are visible beside a taller neighbor. Neighbor is missing a floor."
+      }
+    },
+    {
+      "id": "0012142",
+      "segment": "8226000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "f9a4d48513d483e7e2ad1a30ac7aad335841537b9da0e4bf697b9c2682084a5f",
+      "yaw": 1.2027512,
+      "photo": "9c9a5817cedcfb9416fa7ed2cc740a9ef06758c1ec4f9167f2596102784293b0",
+      "model": "0b9a5e71d62e23085e6907f1e324e88efbb05fea96f3b5ee842bb15119a14bf2",
+      "finding": "mismatch",
+      "note": "A cross rises above the chapel's end and a long flank extends back past the tree. The game shows a short brick box.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "168806b36a3bb8881a4818095585e794f77a0bcea3dfd8a1d266dc736adc825e",
+        "note": "Gabled front and lower rear addition face the slope. Side detail is sparse."
+      }
+    },
+    {
+      "id": "0128146",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "8efa21a9ca0a54222479cef033fe05839feccc46680b8154ff99ad8bf1fb9b42",
+      "yaw": 1.2356563,
+      "photo": "b054c59b08ea1299e97249f9e1e486c99323524f2ad88b7080da72a8fe5cd05b",
+      "model": "03c30a8280352708eb286a622049634e22ef654e841d5d8b11f8195269703834",
+      "finding": "mismatch",
+      "note": "The broad white soffit has a red-orange stripe on the side, with the ground open beneath it in contrast to the game.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "10d775759524da5c9bf15fa4eadc3b8af403f01bb28cbc3f06e67eac9b624bd9",
+        "note": "Corner fascia and two pairs of pumps align with the rear garage. Sign is simplified."
+      }
+    },
+    {
+      "id": "0010599",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "107625df7edf14c188ed32423c9e140b7719d8c5ee47c861e49934a62d2a0882",
+      "yaw": 2.1680717,
+      "photo": "bec76ea2cf04319a36cc00bd9c925a993a6ac0cba7a11d65cc1b119f2f346812",
+      "model": "1762aba78510d8ddb8890e1b66d7be4ba07accc54f585f671b7517df37c45b75",
+      "finding": "partial",
+      "note": "Trees hide the long shaded opening but the short flat roof shows beside the fuel court.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "0a6d817e2cd8b177878b907a24f9fe4e80c12f49bbf70ba610ab623cb3f44104",
+        "note": "Low front beside the forecourt. Trees obscure the reference shutters."
+      }
+    },
+    {
+      "id": "0012996",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "107625df7edf14c188ed32423c9e140b7719d8c5ee47c861e49934a62d2a0882",
+      "yaw": -1.8899777,
+      "photo": "3d81d5025e7e0dd5dc87c525d7b47bfd6ed65884f868ccbb3df945a34caf0ffa",
+      "model": "fa842c41537f0074a3306319dd10e99548a7a5f8bf0a5529400cf918189a0119",
+      "finding": "mismatch",
+      "note": "The tall blue gabled window and entry recess are absent from the plain wall below the game tree.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "5d9908d760e9ed86a240abaa197c0bedb2d3e4f44623b29fe0cc012f3fc0480e",
+        "note": "Aimed too far right. Part of the upper glass appears beyond a tree. No clear view of the main door."
+      }
+    },
+    {
+      "id": "0019856",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "01cd0586622c8551a3966cc1750f924b8a40d72b4e079a065299d1f28140acb0",
+      "yaw": -1.2109782,
+      "photo": "919ed11c692417c599aef37c34531aff7adb878fd8c3f5cb2cf8703126ea95ba",
+      "model": "632fcf2d9936900df4d2f5f9495513fc92dd7811f8063f604d13c75257a0e44b",
+      "finding": "mismatch",
+      "note": "The paired glazed panels and amber roll-up door are missing at the junction with the store.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "2fd0f14597befb5585b19bbe8b01ddaa817d948fab081fb3e0f66c6f2f4a066d",
+        "note": "Gold grille and adjacent shop now meet at a step in the roofline. Grille is flatter than the reference."
+      }
+    },
+    {
+      "id": "0017887",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "4866c8d46d7fb2831ce33e2bf44e2f51bb1ee3095b4c6b171346898efb02e940",
+      "yaw": -0.7192912,
+      "photo": "8a5894d7c4f6ee0caac3c0b7a83312f0de2bce50f998512ffabe21d307cb23f1",
+      "model": "ccf09c2a888989966c72bc6b4d518bd391dd6255a4dfcd0272fa40e843231692",
+      "finding": "mismatch",
+      "note": "A low shop separates the apartments and the taller church where the model continues a full upper floor.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "f15e2e3906b0a879a87a60524194941dca0b175ad3c46b2ad6584120d3789bdd",
+        "note": "Gate and white sign are visible below the gold church. Brick and reflections are simplified."
+      }
+    },
+    {
+      "id": "0012142",
+      "segment": "8226000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "456fc36df17f65c00e4bee1ee6bdedb9dd243ed1dec5919e727b0936fa68bb9d",
+      "yaw": 2.1968706,
+      "photo": "52da39afabad5e2ff69d733b30710add8e827596cf9ea66233c71e7d900c9b30",
+      "model": "d562b20dafa73afe9e9766668eb6402dd371fffbfeadbce5f58f4fefe408e13b",
+      "finding": "mismatch",
+      "note": "The church roof rises above the blue neighbor with stairs alongside it. The game roof sits too low.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "6fd6417109c7639e0a814218c4b2c901296d8393dbcb32a5305ab21261f17bf8",
+        "note": "Steps occupy the gap to the left of the three tall panes. Railings are visible."
+      }
+    },
+    {
+      "id": "0128146",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "107625df7edf14c188ed32423c9e140b7719d8c5ee47c861e49934a62d2a0882",
+      "yaw": 0.9531293,
+      "photo": "6e337434c0b8b7b38130047d68bb315ebdcbbfa7db4597935b38c733375c81d8",
+      "model": "0deed2c2df820bd922659283f92c34f53646092e8d18e370ab098479510e33a6",
+      "finding": "mismatch",
+      "note": "This angle shows the long white canopy above orange supports with a service building behind it, absent from the game.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "4ef6b63daab758d3e5ee95526b3842ce0a680131134fb6db87aa3f151baf58d2",
+        "note": "Pale ends, deep orange band and freestanding sign beside the low shop. No vehicles modeled here."
+      }
+    },
+    {
+      "id": "0010599",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "0f4aa02cffdb71b1ce0e38b5a1de3738eac3612baf25e2cd25ec39bbc027c297",
+      "yaw": 1.4384299,
+      "photo": "476b98f9dcabc4f93758565da4b99b5bb1b35368e80218f315cd75ca5800e9b7",
+      "model": "128fd5fa80ec221be08431dcf44d42f312cf5d5146c0a78d28b824983fe579aa",
+      "finding": "mismatch",
+      "note": "An ochre pillar and inset grilles appear in place of a broad blue shop window and doors.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "1fe4d6d5a1709e7cc1b35a1d0222975057e129d9c71bc8e00926fb5f9adbc61d",
+        "note": "The low tan roofline and dark doors are visible. Reflections and trim differ."
+      }
+    },
+    {
+      "id": "0012996",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "8efa21a9ca0a54222479cef033fe05839feccc46680b8154ff99ad8bf1fb9b42",
+      "yaw": -2.3271522,
+      "photo": "7db9aaa0daf37369f6e514c4a2a7297afc464ab65a731c8241f954c30d196694",
+      "model": "a15dac2c16f65ba0a454f0603b5e3b10e5077d85eae7b919587ec43720cbfb67",
+      "finding": "mismatch",
+      "note": "The raised gold front and blue glass sit well above the adjacent low black shop where the model has a brown apartment face.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "05bfa8b712313c83623402b96cdfbb8ef8c5dd8be4a2d362042f1cc83ccded8a",
+        "note": "Oblique view favors the dark neighbor. Gold gable visible through branches."
+      }
+    },
+    {
+      "id": "0019856",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "1d6d4b88e46c738d970baf0dc10593bf622eb5a466a228093dded19b8c84c783",
+      "yaw": -2.2561339,
+      "photo": "2b9157e4628fd1a3d20d20a4181ece49d58783b76a070e2e70f348d604ed0024",
+      "model": "e7373f4f27f5baeaf4b2f015d2014ccc567e9e246399e5f07f50b25f5ac87fed",
+      "finding": "mismatch",
+      "note": "The small gold peak and the broad glazing beside it are absent behind the modeled tree.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "93fec4ef34e71b50b2e620e5aa50a570aababfefc765fdf9da486a705770fc5f",
+        "note": "The gold wing stands above the supply shop. Its upper windows are mostly behind foliage."
+      }
+    },
+    {
+      "id": "0017887",
+      "segment": "8223000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "f24d98ddcb41109d5b7c549fa9aeafb89c0ac03cd2df9136a8fd038b43061af0",
+      "yaw": -0.3872957,
+      "photo": "16990a3bc7a597845f59ef09053c2d9aa4205bc6e4a97ea97d0733e5b006c60e",
+      "model": "3d6a8a245a1dea26db6d6d09a7764bee86981fde664dd2e19695f91194e974cd",
+      "finding": "partial",
+      "note": "The shop sits between a tall corner building and the church. The sign is too small here for lettering.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "2c2bffab14f259be915b0207c30ddaa9e4012a7bbddfafc0e9b295b99433f79d",
+        "note": "Short storefront between taller buildings on both sides. Small sign lettering uncertain at this distance."
+      }
+    },
+    {
+      "id": "0012142",
+      "segment": "8226000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "dc29fde86c46cd01c74a92ad15a8efb3d67943f9df2bf61596ff8bdee083f278",
+      "yaw": 0.8143119,
+      "photo": "05d83d433017e1122eea24abce82aab45b8709a7231490da56ea1a901466c98a",
+      "model": "068b2b9d588bf6fb6f1096b4c1f6920d86377cba07b97b289300dd5acdc587ce",
+      "finding": "partial",
+      "note": "The gable can be seen above the low corner from the far crossing, with the base hidden.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "1fb1e4ff5cb7e98d39388de7abfc340f85ab2a2684e117388dead000ab040259",
+        "note": "Distant gable and cross visible. The nearer corner house and neighboring enclosure still differ."
+      }
+    },
+    {
+      "id": "0052412",
+      "segment": "1936000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-13",
+      "source": "ba6da74bb4b190434a0934cb88e9c4a02a058df9ef1479bc1e07a0ac3e38ecc2",
+      "yaw": -2.645174,
+      "photo": "ab54fe2cb703664c5d66832bee26bcfd8629916ec604ed269cfc93d95c77143c",
+      "model": "e326864506ea81b0128ac6a1c9f3795b98422f08385238c53dd404b8ccb1399a",
+      "finding": "obscured",
+      "note": "The corner house and shrubs hide the service bay behind the pumps.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "7d98a3e60a2d7c0820adfa535c49daef2b6621d6732c72f95c683bc4ec12f6a6",
+        "note": "The neighboring house still fills much of this older frame. Only the edge of the station is in view."
+      }
+    },
+    {
+      "id": "0052412",
+      "segment": "1936000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-13",
+      "source": "a4420ba9ff61cb06048d7ededf29a7232d47d95349a2bbe9f430715b39365c34",
+      "yaw": 3.1119051,
+      "photo": "3666b4b9fb4cbd3fa307dbf8b77d03d07dff9a2b78b9d773b1b7e7fb33d298c3",
+      "model": "04cae088fa1805af0c55b13b74c0d9a2619828f1bd551929fbac900c30c8a2b6",
+      "finding": "partial",
+      "note": "The side of a low red roof can be seen past the fence at the end of the driveway.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "74ecaf932bcbc9311885a8cba745cbd9ad049afb870942db70cb4ba3b0fe320a",
+        "note": "Shallow pitched roof is visible across the open drive. The real side wall carries additional lettering."
+      }
+    },
+    {
+      "id": "0052412",
+      "segment": "1936000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "8efa21a9ca0a54222479cef033fe05839feccc46680b8154ff99ad8bf1fb9b42",
+      "yaw": 1.6860887,
+      "photo": "961409da809462f9f01d1df5de98c0362b73cd4a1740d045249a6725f9f9bf96",
+      "model": "5e74d499403dc7c1c5e6cff45709934ea31c5bd6a612397728fb07e165b515eb",
+      "finding": "mismatch",
+      "note": "The auto shop has a deep dark opening under the eaves where the game shows small windows and a front door.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "b7c9cf5c389b6b3c845fa60352a8c3a17efdaa20de8b44dfd55c7dda9e51859a",
+        "note": "Open dark bay and small glazed front behind the pumps. Little interior detail."
+      }
+    },
+    {
+      "id": "0052412",
+      "segment": "1936000",
+      "baseline": "507d8758243b00cf1d2a0a04312ed83ec4851c64",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "107625df7edf14c188ed32423c9e140b7719d8c5ee47c861e49934a62d2a0882",
+      "yaw": 1.6197152,
+      "photo": "c117f35b9630cae2dee938310e8d57396338e2699350f4e48d31f4271bd27ab7",
+      "model": "08208caec1ed40f2314cbf2e3a0170254632c5c54325ad5c3630c35b6b0f0242",
+      "finding": "mismatch",
+      "note": "Two light bars show inside the broad service opening that the low green game building lacks.",
+      "recheck": {
+        "revision": "lawton-west",
+        "model": "dfc68b63e0c288a9c2eaa48be76a018e3178d4cd69ed254b6e696d573dfabba8",
+        "note": "The garage opening remains visible past the pumps. The roof edge reads more clearly in game than in shadow."
+      }
     }
   ]
 }
