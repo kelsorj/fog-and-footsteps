@@ -1,3 +1,4 @@
+import { judahBuilding, judahPalm } from './judah'
 import { lawtonCourt, lawtonCuts, westLawton } from './lawtonWest'
 import { lawtonBuilding, lawtonDrives } from './lawton'
 import { moragaCorner, moragaDrives, moragaPlan } from './moraga'
@@ -505,6 +506,10 @@ function architecture(
         moragaCorner(batch, item, near) ??
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
+        judahBuilding(
+          batch, item, near, entry.owned,
+          near && id === '0000934' ? { walker: world, colliders: entry.colliders } : undefined,
+        ) ??
         noriegaHome(batch, item, near) ??
         noriegaCorner(batch, item, near, entry.owned) ??
         ortegaCorner(batch, item, near, entry.owned) ??
@@ -1046,6 +1051,7 @@ export class CityWorld {
                 this.waterfront.keepTree(x, z) &&
                 santiagoTree(key, x, z) &&
                 riveraTree(x, z) &&
+                (key !== '-24_9' || !judahPalm(x, z)) &&
                 // The western bay and center garage occupy these two Moraga sites.
                 !(x === -5580.6 && z === 3107.8) &&
                 !(x === -5571.7 && z === 3107.8) &&

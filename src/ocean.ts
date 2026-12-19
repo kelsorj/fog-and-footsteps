@@ -1,8 +1,9 @@
 // Ocean Avenue pilot. Model in metres along the survey edges so roofs, doors
 // and collision shapes stay with the footprint as the terrain loads.
 import * as T from 'three'
-import { Batch, Wall, roof, type Point, type Building, type V } from './geometry'
+import { Batch, Wall, roof, type Point, type Building } from './geometry'
 import { a, b, origin, oceanPoint } from './unityLayout'
+import { palm } from './houseDetails'
 import { urbanTrees } from './trees'
 import type { Walker } from './physics'
 
@@ -338,33 +339,6 @@ function hospital(b: Batch, p: Point[], y: number) {
   side.ledge(cream, 12.95, y + 5.15, 2.53, 1.46, 0.41, 0.75)
   sign(side, 'vet', 12.95, y + 4.85, 2.48, 0.55, 0.98)
   for (const u of [4.6, 10.6]) palm(front, u, 1.64, 8 + u * 0.069)
-}
-
-function palm(w: Wall, u: number, d: number, h: number) {
-  const [x, , z] = w.pt(u, 0, d),
-    y = w.b.at(x, z)
-  w.b.post(0x70533b, x, y - 0.22, z, h, 0.43)
-  for (let i = 0; i < 39; i++) {
-    const a = i * 2.4,
-      r = 1.8 + Math.cos(i) * 0.54
-    const point = (s: number, offset: number): V => [
-      x + Math.cos(a) * r * s - Math.sin(a) * offset,
-      y + h + 1.1 * Math.sin(s * 2.36) - s * s * ((i % 8) - 2) * 0.45,
-      z + Math.sin(a) * r * s + Math.cos(a) * offset,
-    ]
-    for (let k = 0; k < 5; k++) {
-      const t = k / 5
-      const size = (s: number) => 0.23 * Math.sin(s * Math.PI) + 0.033
-      w.b.quad(
-        'flat',
-        i % 2 ? 0x606b2f : 0x4c672d,
-        point(t, -size(t)),
-        point(t + 0.2, -size(t + 0.2)),
-        point(t + 0.2, size(t + 0.2)),
-        point(t, size(t)),
-      )
-    }
-  }
 }
 
 function beeps(b: Batch, p: Point[], y: number) {

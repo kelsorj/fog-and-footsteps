@@ -18285,6 +18285,42 @@
         "model": "1f3189ac2d85e38e833b22e137f3f73705b890c455e69263e5541e234fae8269",
         "note": "The upper rectangle is now low and pale. The lower rectangle retains its brown top."
       }
+    },
+    {
+      "id": "0148036",
+      "segment": "7642000",
+      "width": 24,
+      "photo": "4bc336bbda78743f1dbc69421d53a6c92d6ad9ca026f55a16975cabf24c09d41",
+      "outline": "7c5f8569a49d57890fe245ea0286a68205adda1a6d973367534ff6a3552a6a2d",
+      "model": "29cf3187febd9ed8364fd31481a8e14af0176d8ff0cdc99e69319c8368b75442",
+      "note": "An upright tan patch is between large pale and warm roofs. The game rectangle is tightly enclosed along the two longer edges."
+    },
+    {
+      "id": "0159308",
+      "segment": "7644201",
+      "width": 24,
+      "photo": "a1ab9261b70bf79c52e2f1b99b0494d8cf901ad247a0813eaccdaab2314f8922",
+      "outline": "1ab4dd7b9a424c68fef39617818ee87a377cf3101dd9ac9167d1f644fb81e6d7",
+      "model": "aea22b8c299c76e874a6a786d3d5114756677fbfa4c16f4cf52fd3bd2549e561",
+      "note": "The light patch steps around a dark spot on its southeast. The detached game L has a deeper shaded gap beside it."
+    },
+    {
+      "id": "0161645",
+      "segment": "7645201",
+      "width": 24,
+      "photo": "f39d17e2da413cd33eec02b58a6bdd5a2f9d6bd4d12ca99dbe5ef0cdc5ab5f2e",
+      "outline": "2c4281afa27e3229a8c78195c3c955dd87e60491d517da2c6ed09c9f2e8e2a52",
+      "model": "d750b2e53b794e784a3a4b0b595d5f4da1e3189a6301d9cc8195951ef77e12f1",
+      "note": "A bright oblong spans the roofs at an angle. The middle game rectangle is about the same width but a darker tan."
+    },
+    {
+      "id": "0155638",
+      "segment": "7645201",
+      "width": 31,
+      "photo": "37fd4e8763997a76fba01493a7bff6df4136e274476c7be52e522fbfd0f9a323",
+      "outline": "4f6fb8633f827c293a1049e240b5148f6c7500ff21993ad3bf950da7476973c5",
+      "model": "56dfd3b25869a10202e57964723ae987e2ef57c810e8c02724ebd70f4f81ca19",
+      "note": "The little projection west of the long white strip extends into green shadow. The game has a darker irregular wing with a lower step."
     }
   ]
 }

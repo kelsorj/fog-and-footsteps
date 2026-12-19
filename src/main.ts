@@ -1045,8 +1045,9 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     }
     const match = hash.match(/^walk-(-?\d+)_(-?\d+)(?:_(\d{7}))?$/)
     if (match) {
-      // The Pacheco houses sit uphill. Keep their ridges in view from the street.
-      const tilt = match[3] === '0081859' || match[3] === '0105934' ? 0.25 : undefined
+      // Keep the rose window on Judah and the uphill Pacheco roofs in view from the street.
+      const tilt = match[3] === '0000934' ? 0.45 :
+        match[3] === '0081859' || match[3] === '0105934' ? 0.25 : undefined
       return void travel(+match[1], +match[2], undefined, undefined, false, tilt, match[3])
     }
     visit(hash || 'powell')
