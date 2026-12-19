@@ -248924,7 +248924,12 @@
       "photo": "40225697a7598e6b821aecd6f568a200da4d28a56052145d97411fd81f26908b",
       "model": "b877240f32c6d1bda084c9a8c8d239cfc84a5b143aa436d0bd6ee9b80b0b8b24",
       "finding": "mismatch",
-      "note": "Dark entrance arch and projecting window clipped one level low. Steps and door end above paving."
+      "note": "Dark entrance arch and projecting window clipped one level low. Steps and door end above paving.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "80fd0e37889e572f7f43f7092d30de279294184e50643ac79766068381e04cc9",
+        "note": "The low cream house now has two groups of windows and a right gate. Next door, tall angled bays and an arch are still missing."
+      }
     },
     {
       "id": "0128250",
@@ -248938,7 +248943,12 @@
       "photo": "5895a7aacae1c09762fe930ba3c6abd9464fd138f92653c5052f75008e6669d1",
       "model": "c1700278397ce8c748ba01d344e91b39fc6155fdaea6b5155432ec813f54d4e2",
       "finding": "mismatch",
-      "note": "Low cream wall with two broad garage doors replaced with taller brown projection."
+      "note": "Low cream wall with two broad garage doors replaced with taller brown projection.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "e5537e894bc3864e41ce64fbbc7e56de43a4a4e482d7655387ddb9947b35096f",
+        "note": "The white upper rooms step back from a narrow flight. The fence obscures its lower half in the photo."
+      }
     },
     {
       "id": "0022717",
@@ -248952,7 +248962,12 @@
       "photo": "ea02945b48385d810ee517debbcf6252a31dae6c230582e007f4c1a78883755d",
       "model": "6bfc1d5cf251a2d1304eb805b3733af6e5ee4e2800451316c77b52c0fb57f0db",
       "finding": "mismatch",
-      "note": "Porch and tall wooden fence absent from white game front with full set of ground windows."
+      "note": "Porch and tall wooden fence absent from white game front with full set of ground windows.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "bd10088779e1afaab4eab9278d49a7c0a399131536a1a16892e0b59c9789dd84",
+        "note": "The ladder and diamond are back beside the white porch. The upper window framing and ladder position differ slightly."
+      }
     },
     {
       "id": "0129692",
@@ -248966,7 +248981,12 @@
       "photo": "cdd4c61cc771148950e0834e382ac9ff8f3fd60f3dff0e10943453671353a3c3",
       "model": "7aaf359677c059e57326fa7beee55f1c3656a7bcbdcb7540bf6f5ab1222cd779",
       "finding": "mismatch",
-      "note": "Brown diamond-panel garage door nearly buried. Two full upper stories missing."
+      "note": "Brown diamond-panel garage door nearly buried. Two full upper stories missing.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "c3cf5664565e87cdfe3e9eaaf692af03a8cd081bb404f57a4af9c363a42f50c9",
+        "note": "The blue garage and stair are on opposite sides of the same front in both. The photograph centers the diamond on the next house."
+      }
     },
     {
       "id": "0050071",
@@ -248980,7 +249000,12 @@
       "photo": "88b2af63d96a617f5f8efd4a16d9d0a93b89d50e5322a4a703f217bd4b6a8bf9",
       "model": "88d4ea409cebacae4a69aab4dce31c9da54b8e8fdd842442d73dc0394981f10b",
       "finding": "mismatch",
-      "note": "Small blue gable and single garage replaced by tall gold projection extending to street."
+      "note": "Small blue gable and single garage replaced by tall gold projection extending to street.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "3d013a6b7c29bd60bdc834b2884d7ba0252bd9194804bd28b648f4c5073727ce",
+        "note": "Paired narrow bays and the brick arch precede the shorter blue house. The photo centers the gable farther along."
+      }
     },
     {
       "id": "0073504",
@@ -248994,7 +249019,12 @@
       "photo": "fc02d5f9bc4418e4a305d428156b34964a0c9ac9e890d94b8431960782c0a40a",
       "model": "0731b60bf6d025725ab2bea58e9a853b03d6de58e0ac607c485abc3693fa46f3",
       "finding": "partial",
-      "note": "Brick base, broad garage and two pale bays visible behind tree. Upper edge flattened."
+      "note": "Brick base, broad garage and two pale bays visible behind tree. Upper edge flattened.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "0126d517468e48d654e5181e2f8e45726fc51d13254901ef973ed8c616000e92",
+        "note": "The tan flight now rises to the right beside the white garage. A tree hides the upper windows in the render."
+      }
     },
     {
       "id": "0013893",
@@ -249008,7 +249038,12 @@
       "photo": "26305ca007b2c0db192dfa7e9a89520b57ddc2b38248d97474e17220af23896a",
       "model": "dac4939f4da7538ad3176e94215e588ae094a509944dbd78ef8638f7cd55776e",
       "finding": "mismatch",
-      "note": "Sloped stair wall to left of white garage and strip of white glazing replaced with continuous three-story window grid."
+      "note": "Sloped stair wall to left of white garage and strip of white glazing replaced with continuous three-story window grid.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "27172d8161bb7b8fb94caecf0934b8ead591caa56be92c2b69910aa0936b251f",
+        "note": "The raised end of the red parapet and right flight are visible. The photo includes more of the tan entrance and less of the red wall."
+      }
     },
     {
       "id": "0004417",
@@ -249022,7 +249057,12 @@
       "photo": "d5a3a222dbdece4d76fd5f5380b7699daf62feb731d2097f7803ee9bc40e1969",
       "model": "cb69bd289b7a0064ab822dde85877fde0da7753d2c232a8c1b0a51692e1b66c9",
       "finding": "mismatch",
-      "note": "Light corner with blue canopy and broad storefront replaced by short wall with purple Salon de Anne sign."
+      "note": "Light corner with blue canopy and broad storefront replaced by short wall with purple Salon de Anne sign.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "0de167041dabd52c6512f0af76df4a1265e191ae362a3cba49170a8882ecf306",
+        "note": "The bank now steps down behind the blue band. The shorter storefront beyond has a purple canopy from the older image. Its newer one looks blue."
+      }
     },
     {
       "id": "0037047",
@@ -249162,7 +249202,12 @@
       "photo": "2c40b046126a530e47f2049a1fb1fb8812f3ce0f376c48a3a54fcafa5cadc619",
       "model": "1be76d189570d3913abcd5a161f7922e93c3b9e71c7c9d3f62e4b041036a9c48",
       "finding": "mismatch",
-      "note": "Sloping stair wall and garage of tan house beside red building absent in game. Long window strip missing."
+      "note": "Sloping stair wall and garage of tan house beside red building absent in game. Long window strip missing.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "f17a209bb7ef4deba5be04cc435113f1345cb1267aa4f1618caf8391de4393f5",
+        "note": "Only the edge of the red corner is in frame. I can see the two red flights in the render and the neighboring one in both."
+      }
     },
     {
       "id": "0020277",
@@ -249195,7 +249240,12 @@
       "photo": "b2475d3cc8bbd71b8797c4cb66d5abc779256971d42edea19636c60c88f6dd80",
       "model": "00bdbd6ef0aed620bed638459d81826bd1d341daa05b6152e670fd6443abab72",
       "finding": "partial",
-      "note": "Purple Salon de Anne sign visible on this side of the building beside the red neighbor. Recessed portion and top edge differ."
+      "note": "Purple Salon de Anne sign visible on this side of the building beside the red neighbor. Recessed portion and top edge differ.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "a234b5d93642cd0b3154987ebb7438aa7c611443a0c15c55a073400dc670bc9b",
+        "note": "The salon now sits next to the first stair. The raised purple sign matches the older image, with simpler lettering and different shop glazing."
+      }
     },
     {
       "id": "0013893",
@@ -249209,7 +249259,12 @@
       "photo": "35e21b3086f8d10662f5ef876750b6fe313dac11259897366a10133e36c597e6",
       "model": "d4e1ebc5e8d6167b45538e4a84f4ea6fe750f4d48c2ed784b54ac815845f2bab",
       "finding": "partial",
-      "note": "Red stairway wings, two openings and lower garage ornament present in the texture. Stepped parapet is missing. Tan house at right still has plain window rows."
+      "note": "Red stairway wings, two openings and lower garage ornament present in the texture. Stepped parapet is missing. Tan house at right still has plain window rows.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "d84e4e26acd45720f7281fd6b41409d3cd5fbae230d882a5523cfcbbb8ea8792",
+        "note": "The red double stair and center garage pair now align. The ornamental parapet and narrow window frames are simplified."
+      }
     },
     {
       "id": "0020277",
@@ -249242,7 +249297,12 @@
       "photo": "df979e75c74c7fa6409abd842fc46f266e8f4a7fbe140bc6c42e1878d9337356",
       "model": "2e4763a4be035a9d4d6546a43b05b0734d401e1555c26eae640b0d8671ccd04e",
       "finding": "mismatch",
-      "note": "Blue bank sign wraps corner. Upper strip of offices replaced by residential grid on long wall."
+      "note": "Blue bank sign wraps corner. Upper strip of offices replaced by residential grid on long wall.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "3651de1a99acc776cbddc078c7e6d612297ec6c6b7ca65508cfa768f293f1138",
+        "note": "The tall bank now turns at the corner and the doors sit behind the fascia. Trees hide portions of the sign along Irving."
+      }
     },
     {
       "id": "0013893",
@@ -249256,7 +249316,12 @@
       "photo": "ac1a88d8f9ad13d658547f4269000fdc4f4581f2d214a6b6db73a7d2b6b55ddc",
       "model": "7f2f33fe89ae81167240ec445c74c4d23e568bcfa3e43c04d44cfa1ae1588622",
       "finding": "obscured",
-      "note": "Far corner and projecting bays down side street. Red front and tan garage mostly outside view."
+      "note": "Far corner and projecting bays down side street. Red front and tan garage mostly outside view.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "7a2f1aab3f53fff1ca84fef2b1f658a71dd879093f2a97ec9357129e80f0425a",
+        "note": "The red parapet shows farther down the street on the right. The cameras aim past several nearer facades."
+      }
     },
     {
       "id": "0020277",
@@ -249276,6 +249341,360 @@
         "model": "fa2c677f9de2334ce6c96e1fdd102d63228e929c985100e1d2a54c2d4bf3e6c5",
         "note": "Four gray projecting rooms now separated by the plain center over stairs. Brick block beside them has a different roofline."
       }
+    },
+    {
+      "id": "0073504",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "648c44c2d9dd63667e20c5c9f6c94a49db06b40c324b44c899a4386ef773b7a3",
+      "yaw": 2.7318941,
+      "photo": "3c0124e7aa3c8ce418f0e2e9cd9137b9325d00e09f922c5b8e34e2ab5906eaf1",
+      "model": "174d85b91f46de4afb83f61c24c191e985eebc8940d27ea533343a9e1c10ee46",
+      "finding": "mismatch",
+      "note": "Brick-faced garage centered in photo lines up with the next house in game. Dark window grid immediately left should have tan stair wall.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "2c41bab1896d460495328073a4cac5efa811636f086cacd61e2caef3ca956d04",
+        "note": "The beige stair and garage show in the game. The oblique photo mostly shows the next pair of bays."
+      }
+    },
+    {
+      "id": "0050071",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "45c8d10bcfc79c8ac39b8facf76ec8de35151d453a806a7f333e53563e003956",
+      "yaw": 2.8169164,
+      "photo": "fd35a41ddad3120b203a959cae519a4bb4f3c2ed9ac87489a5bc7aa63c80d92a",
+      "model": "ab55208edad11c88b7dd6fbc9eb59f82a117023eec6c6ee6ed04350f3a964862",
+      "finding": "mismatch",
+      "note": "Pink house with diamond garage stripe on right. Small blue gable at left lost to yellow projection.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "ec7008847cddeda07f8f355a399887f93e231e6c5692c12559b60e31f3526697",
+        "note": "The game separates the bays from the lower arch and the dark entry. Part of this building is off the left edge of the photo."
+      }
+    },
+    {
+      "id": "0129692",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "948744cad0c1549515e858fd24d14ad9edf2cb5f05b3d6513b951b74892cab6f",
+      "yaw": 2.6027212,
+      "photo": "fc61caca018af3bad567ea530f88b5f88108c5e6d3ee65662961c145e72d225a",
+      "model": "9cb924441e803a5820a013ce6b3a4492c4b8fe5c081ed417b04f8a997a6eacf1",
+      "finding": "mismatch",
+      "note": "Plywood covers white porch left of pole. Game faces two-story brown wall and square grid.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "284b8edf3b8e8cb6220c2cc933134cdbe8991c9566931b380a9aeec7bdeedb84",
+        "note": "The blue roof is visible between the tall buildings. The photograph centers on the next fire escape."
+      }
+    },
+    {
+      "id": "0022717",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "45c8d10bcfc79c8ac39b8facf76ec8de35151d453a806a7f333e53563e003956",
+      "yaw": -2.6511175,
+      "photo": "b1513f66fb04e1a7bca2be97fd07956cad82cbdd98ccb943ed23da611e398012",
+      "model": "233d8b5d73949f5d94bc50f0da85b32cca77557fcbd173ad79839add093aaa9e",
+      "finding": "mismatch",
+      "note": "Diamond panel and white columned porch in photo both differ in height from the clipped brown facade.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "e40692a6fc270da4d524c01013ef35f676b1350ddceefe3605f6714296510da8",
+        "note": "The brown diamond and ladder are visible to the left of the white upper floor. The wooden fence blocks the adjacent steps in the photograph."
+      }
+    },
+    {
+      "id": "0128250",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "8a45216b580ebb8683a7f10702ed8a7d550a084755a2dbe5a119efd5e655d0ae",
+      "yaw": 2.9702699,
+      "photo": "f61d9c8f8d1903ca78ec8f6152b7382ca82c2eb6e726888d055a9f718472600a",
+      "model": "c5f64ebe96a16b5f8a646a2fec28dd35fa76622445ed452634a785426936c874",
+      "finding": "mismatch",
+      "note": "White garage and dark door beside arch missing behind tree and squared brown wall.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "f0b179e8aac23ca45a85f134c5d226eb9be53dceda07e59e38bb2ad630f11084",
+        "note": "The gray porch is partially behind a tree in the game. Both views show the cream wall and paired window groups beyond."
+      }
+    },
+    {
+      "id": "0037020",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "2fd42ebb5bc50dacb19f34cf7f1d78a8af851a2e84b9dc4f9baeec4934a32b4b",
+      "yaw": 2.7324488,
+      "photo": "d778b8b2b90c6761e20bf43a74b9e598cad98491a8c2eb83de80625f9d913c21",
+      "model": "98c882be44a50c30906091c3cdd054e75ce67a59283aece7bb91edec7369f9a8",
+      "finding": "mismatch",
+      "note": "Large arch descends to sidewalk without correct top story or steps. Camera centers next house.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "0f44088e83504d36cd5ebf7f697383c2339df04380ce681c347795f92cc04fad",
+        "note": "The light two-part front now sits below its dark neighbor. The camera aims across the following arch."
+      }
+    },
+    {
+      "id": "0060063",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "9fbee4c9381ce4d32d8207a9d198e1c395910a2cb73a32ec3bfa18da6ccc1ec1",
+      "yaw": 2.6487831,
+      "photo": "9f7f5c34fba11a64ace12580437b4a1c7a639e932dcbb8b9ede5c8a50904b771",
+      "model": "cab3fe11fc6d900b6be220ab8701f03be0b099e4a24e80a533f902ad8c263634",
+      "finding": "mismatch",
+      "note": "Wide tan band of upper panes replaced with part of gabled neighbor. Image is displaced."
+    },
+    {
+      "id": "0023655",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "2fd42ebb5bc50dacb19f34cf7f1d78a8af851a2e84b9dc4f9baeec4934a32b4b",
+      "yaw": -2.651381,
+      "photo": "db1e6151670feda679f1271a4b549f023c85cf3b4ce3ff2816a868c6131cacd7",
+      "model": "e43f92c3ccf337ca260e7fb6c1a909e167394fb3ad46d4c156f01c747e65ac8c",
+      "finding": "mismatch",
+      "note": "Beige vertical panels over arched garage absent in game beside a tall angled bay."
+    },
+    {
+      "id": "0125632",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "e5a156e04499442e491f89b6f2bc68b10ebc54fd33782033c3fc0fff25a4355a",
+      "yaw": 2.6996404,
+      "photo": "5565916bd51cad627e9b5aafebc053a7f80a17349be6f8cc4024d8eea903c900",
+      "model": "00d46a0c1effa0640ceff7f7efb89dfa39d2d8f1104b059e4d9feea65e804e59",
+      "finding": "mismatch",
+      "note": "White columns joined by decorative bands at right of small red-tile building. Projected photo ends on wrong wall."
+    },
+    {
+      "id": "0082039",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-14",
+      "source": "041b59baea049ac51ef36ac4d3cfee61e32ed8d163181b84c1a09b64e28e9d9c",
+      "yaw": 2.8142656,
+      "photo": "6cb02f0f843bf91341788c1ccab910b170e13049da70e48ab9229f10c490bf5d",
+      "model": "4d1e17bec2a2a0a0a02037e1b859e080ad1409b0560eec939702fc128ef75e9b",
+      "finding": "partial",
+      "note": "Arched brown opening and white hanging bays preserved. Window pattern at upper left differs."
+    },
+    {
+      "id": "0073504",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "d1d8dea424c415483c9c898c3fc23f4ae50b71d1e1eb00db0b18178586dcfbb0",
+      "yaw": -1.5699566,
+      "photo": "2f1d70c0f626a40dd585ab820950a8628c52a1ab49ce51da744ff08a2eeb1df8",
+      "model": "c602b197e6723d6aba60b05bdc453c6311fcf3ae6023856621706b19da38317d",
+      "finding": "obscured",
+      "note": "Camera shows the bank entrance at corner instead of the tan dwelling opposite end of red building.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "a7364ecde6f060d58aec725e54bb20c1576c1f406ac2a07f144f0cd26c2958f3",
+        "note": "This pose catches the bank on the corner and misses the tan staircase in the photograph."
+      }
+    },
+    {
+      "id": "0129692",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-14",
+      "source": "6f35bdf6923b4afbcd5613300af7d244f3134a90e836b5ae2831476fa7046039",
+      "yaw": 2.0249542,
+      "photo": "9c1d39c3b1fed1c54af6cdd542b9d9eba0ab1ffb674b96c0b68073d79fa2a914",
+      "model": "007e93b8040c97ce2ca480afbe9ee95b78149af59c4d9a396a05f5e2e9d91525",
+      "finding": "obscured",
+      "note": "View down street, light gable indistinct in distance.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "3849964e87a489270e8c1eb3f9cbc7464946eed9f77e5e77869f01dbcc6ee897",
+        "note": "A long view down the street just resolves the lower blue roof in the game. The image gives little evidence about the windows."
+      }
+    },
+    {
+      "id": "0022717",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-14",
+      "source": "9253b609ae3d85a72007c2eec872c8873221883d18c184c9518ef61a1f3027e3",
+      "yaw": 2.0277885,
+      "photo": "fc14f39086b46ae8c4b02052108e077b3fa48a43219191531aa22fa263d810f2",
+      "model": "0dfea4d01d354b508577b3cee9a149e49b0ac000b6d168ee897ca8c2173afeec",
+      "finding": "obscured",
+      "note": "Camera points along length of street. Brown garage not resolved.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "a414bb67b9208c077501d414ead9cac25ff4be9fafc9df4188c86b2b75693226",
+        "note": "The projected brown front is visible in the distance but too small for checking the ladder or garage detail."
+      }
+    },
+    {
+      "id": "0060063",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-14",
+      "source": "171552659581646724279d21701ecda4eb9611c6619759272dfcd3675e853045",
+      "yaw": 1.9920882,
+      "photo": "71af54b414eab53886754e2cc0c3a1f1bdf3c3dc8c9b5d129b6c2b0eaf9c762c",
+      "model": "dd211202255fe6c355906eca567da2346342d8933a25ff774b9096421d135b5f",
+      "finding": "obscured",
+      "note": "White and red buildings at right. Arch too far away to assess from this angle."
+    },
+    {
+      "id": "0023655",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-14",
+      "source": "171552659581646724279d21701ecda4eb9611c6619759272dfcd3675e853045",
+      "yaw": 2.0384325,
+      "photo": "0c7115e369eaa236136117cffdfc4a690153d61e48f3696f11379ef823dc5726",
+      "model": "4ad009e0459c60e4d13e1a3f1560b47854c5277cde812a25ed55dd66308ed3df",
+      "finding": "obscured",
+      "note": "View along avenue, garage in distance hidden by other cars."
+    },
+    {
+      "id": "0082039",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-14",
+      "source": "0a0243cbaad40265386f0e6672e728ada8c5b4cf8cacb73d1b6629e6dabf2953",
+      "yaw": 2.0405817,
+      "photo": "979b853a8023ff493963bfea57472740b8f6e1a263ec242a250e06d8ae3b03f3",
+      "model": "ac5576452cb5211dab3f8a272ac72e3ecd55adf02cb5bcd01a4dc134cd2402f1",
+      "finding": "obscured",
+      "note": "Distant view from lavender building misses the upper wall behind traffic."
+    },
+    {
+      "id": "0073504",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "02b663c863aec3a5baade682ac523a9b177e502d28f171059a90751b7d3f8ab0",
+      "yaw": -1.7073015,
+      "photo": "e4841dbaa0d09797dfe62d27db0a24a5f9d348d0a01f2b47f9bc506b551eef0a",
+      "model": "174e571e5dc2853ee5b80a96520b04728cfba1f17d5e1f9dd0b09a4b6f837ccb",
+      "finding": "obscured",
+      "note": "Blue sign over corner door fills shot. Intended tan garage outside usable angle.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "4c233744fbbb219115c04d211049faf50e394399d5aad6268fcc479b189c2cd8",
+        "note": "The blue fascia and side return lead toward the salon. The camera points down the street past the tan house."
+      }
+    },
+    {
+      "id": "0129692",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-09-14",
+      "source": "9253b609ae3d85a72007c2eec872c8873221883d18c184c9518ef61a1f3027e3",
+      "yaw": 1.9658106,
+      "photo": "0269491f9dc345fefe62b626c9ed330cf3bd8006bf432332b6c71940d9eceb57",
+      "model": "893075b556a414b45ec23238534194017f675d5e0b44d0cd513af8d80a3c34b1",
+      "finding": "obscured",
+      "note": "Long avenue view past high gate. Low blue garage outside field.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "3367252d26a83dae1fd868827e87c571dcceb95205587283643d8404632951f3",
+        "note": "The two taller roofs flank the shorter house at a distance. The approaching view cannot resolve the stair."
+      }
+    },
+    {
+      "id": "0022717",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-09-14",
+      "source": "22e0731b35d2ce54a605241cb0792bbed65d2dcdf13b6bc0b10f9af4e3747a55",
+      "yaw": 1.9693353,
+      "photo": "4353218fe18383eaf9c423ee35c2b63a79298520fb88282115b2770fbbf8b052",
+      "model": "9a7419b760c0cfcf462f3535049d96920f99e480d7a9f163229c0a7d904d83a6",
+      "finding": "obscured",
+      "note": "A distant glimpse of short row. Dark peaked gable missing from closer wall.",
+      "recheck": {
+        "revision": "irving-corner",
+        "model": "67e0bf02397d48af2b3335b05277fdef2b90f045e3c63c6cf425de54105dca2d",
+        "note": "The new diamond is barely visible down the block. The street view centers on later buildings."
+      }
+    },
+    {
+      "id": "0023655",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-09-14",
+      "source": "651c1386b53ba6332190fea6ec8521c8d53e7082e65160cb464ab3db8b864960",
+      "yaw": 1.9788559,
+      "photo": "67710d7642fdde393f7892db57fc771522bae65890e0e601fb301f526404e499",
+      "model": "6badff6e15ee7fb92c3772b2404547f48eac374c924777593acf79080ffbde8b",
+      "finding": "obscured",
+      "note": "Very oblique view along street. Brown garage to the right of the tall gate not resolved."
+    },
+    {
+      "id": "0082039",
+      "segment": "1079000",
+      "baseline": "223f4ed66bf04197ed0338a36456329239d3bec7",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-09-14",
+      "source": "2a64116d8b609fadc4245e06bb221592110ad8d25b1ee30e0965befae34701db",
+      "yaw": 1.9953958,
+      "photo": "67ac9e0713fa338b87b7df3ca888d924bb0455bacc41bff1607ddaf8e8f940d2",
+      "model": "1064fad25a590bad5c1a06b247ce784e6bc392bf67e6aba7cfa7676988f73c62",
+      "finding": "obscured",
+      "note": "Long view past lavender corner. Low story and red roof too distant."
     }
   ]
 }

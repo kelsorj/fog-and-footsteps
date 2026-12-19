@@ -5,6 +5,7 @@ export async function checkDowntown(page) {
   await checkBridgeTheatre(page)
   await checkGeary(page)
   await checkAvenueSteps(page)
+  await checkIrvingSteps(page)
   await checkFulton(page)
   await checkRaisedEntrances(page)
   await checkStreetRoutes(page)
@@ -926,4 +927,41 @@ async function checkAvenueSteps(page) {
     assert.ok(r.out > 1.5 && Math.abs(r.drop) < 0.4, JSON.stringify(r))
   }
   console.log('21st Avenue entrance stairs reached both landings and returned to the sidewalk.')
+}
+
+async function checkIrvingSteps(page) {
+  const routes = await page.evaluate(async () => {
+    const { walker, world } = demo
+    const routes = []
+    for (const [x, z, vx, vz, u, v, ux, uz, travel] of [
+      [-6600.88, 2088.95, 0.14, -5.06, -0.52, 1.2, 0, -1, 5.05],
+      [-6602.16, 2075.18, 0.85, -7.46, 5.25, 5.6, 0, -1, 5.1],
+      [-6604.24, 2120.87, 1.54, -14.9, 0.13, 0.62, 1, 0, 5.9],
+      [-6604.24, 2120.87, 1.54, -14.9, 14.89, 0.62, -1, 0, 5.9],
+      [-6602.7, 2105.97, 0.66, -7.82, 0.13, 0.62, 1, 0, 5.9],
+    ]) {
+      await world.arrive(x, z, true)
+      const dx = vx / Math.hypot(vx, vz),
+        dz = vz / Math.hypot(vx, vz)
+      const x0 = x + dx * u - dz * v,
+        z0 = z + dz * u + dx * v
+      walker.spawn(x0, z0)
+      const start = walker.position.y
+      const a = dx * ux - dz * uz,
+        b = dz * ux + dx * uz
+      const depth = () => (walker.position.x - x0) * a + (walker.position.z - z0) * b
+      for (let j = 0; j < 135 && depth() < travel; j++) walker.tick(a, b, 4)
+      for (let j = 0; j < 24; j++) walker.tick(0, 0, 0)
+      const stop = depth(),
+        climb = walker.position.y - start
+      for (let j = 0; j < 145 && depth() > 0.08; j++) walker.tick(-a, -b, 4)
+      routes.push({ x, z, travel, stop, climb, out: depth(), drop: walker.position.y - start })
+    }
+    return routes
+  })
+  for (const r of routes) {
+    assert.ok(Math.abs(r.stop - r.travel) < 0.3 && r.climb > 2.25 && r.climb < 2.95, JSON.stringify(r))
+    assert.ok(Math.abs(r.out) < 0.2 && Math.abs(r.drop) < 0.18, JSON.stringify(r))
+  }
+  console.log('Both directions of five Irving and 21st stair flights passed.')
 }
