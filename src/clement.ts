@@ -1,6 +1,6 @@
 import type { MeshLambertMaterial } from 'three'
 import { type Batch, type Building, type Point, Wall } from './geometry'
-import { arch, bay, ivory, point, railing, shell, windowPane } from './houseDetails'
+import { arch, bay, hip, ivory, volume, point, railing, shell, stair, windowPane } from './houseDetails'
 import { block, sign, type Site } from './marquee'
 import { recordProfile } from './surveyLevels'
 
@@ -15,6 +15,15 @@ const lots = new Map<string, [number, number, number, number]>([
   ['0093735', [-4806.41, 15, 2, 8]],
   ['0008091', [-5309.83, 8, 2, 3]],
   ['0008761', [-5277.8, 4, 2, 3]],
+  ['0020392', [-5589.01, 6, 0, 1]],
+  ['0142406', [-5581.47, 6, 0, 1]],
+  ['0038638', [-5452.76, 7, 3, 0]],
+  ['0020146', [-5471.65, 6, 0, 1]],
+  ['0023667', [-5441.68, 8, 4, 5]],
+  ['0060720', [-5469.81, 12, 10, 11]],
+  ['0017719', [-5595.13, 10, 8, 9]],
+  ['0077450', [-5596.58, 4, 0, 1]],
+  ['0006095', [-5478.74, 9, 7, 8]],
 ])
 
 const bronze = 0x403731,
@@ -89,7 +98,9 @@ function oriels(s: Site, y: number, top: number, tint: number, trim: number) {
         f.face('flat', shadow, (f.len - span) / 2, bottom, span, top - bottom - 0.58, 0.04)
         continue
       }
-      if (square && center) {
+      if (lot.id === '0038638') {
+        windowPane(f, f.len / 2, bottom + 0.08, span, 1.59, center ? 3 : 1, 0.02, trim)
+      } else if (square && center) {
         for (const sign of [-1, 1])
           windowPane(f, f.len / 2 + sign * 0.565, bottom, 0.98, 2.32, 1, 0.02, cream)
       } else
@@ -382,6 +393,317 @@ function bank(s: Site) {
   }
 }
 
+// At 1000 Clement the name of the west laundry was projected onto
+// several unrelated fronts. Separate each lease and its upper floors.
+function washBlock(s: Site) {
+  const { w, lot, near, parts } = s
+  const width = w.len
+  if (lot.id === '0038638') {
+    shell(w.b, parts, lot.p.slice(0, 4), lot.base - 2, 63.78, 0xe2cbb6)
+    oriels(s, 59.82, 63.81, 0xe6cfbb, 0xeedecf)
+    w.face('flat', shadow, 0.47, 55.15, width - 0.94, 4.35, 0.02)
+    windowPane(w, width / 2, 56.3, width - 3.96, 2.68, 4, 0.048, 0x4f575b)
+    for (const x of [1.25, width - 1.25]) door(w, x, 1.26, shadow)
+    const blue = 0x146b9b
+    shade(w, 0.6, width - 0.6, 59.28, 1.38, [blue])
+    w.face('flat', blue, 0.6, 58.39, width - 1.2, 0.9, 1.387)
+    sign(
+      s,
+      w,
+      'wash',
+      width / 2,
+      58.41,
+      width - 1.39,
+      0.86,
+      1.41,
+      ['1010 Wash & Dry', 'Laundromat'],
+      '#fffdf0',
+      '#146b9b',
+    )
+    return
+  }
+  const clay = lot.id === '0023667'
+  const orange = lot.id === '0020146'
+  const top = clay ? 67.11 : orange ? 66.38 : 66.46
+  const coat = clay ? 0xefdca9 : orange ? 0xe9d9b9 : 0xeee9e4
+  shell(w.b, parts, lot.p, lot.base - 2, top, coat)
+  const middle = top - 6.62
+  const paint = clay ? 0x146458 : orange ? 0xd57c32 : 0x25262b
+  w.ledge(ivory, width / 2, top - 0.08, width + 0.11, 0.18, 0.26)
+  for (const floor of [0, 1]) {
+    const y = middle + floor * 3.04
+    if (clay) {
+      windowPane(w, 3.18, y, 2.31, 1.98, 2)
+      windowPane(w, 8.21, y, floor ? 2.27 : 3.05, 1.86, floor ? 2 : 3)
+      w.ledge(0x727674, 3.17, y - 0.09, 3.12, 0.14, 1.17, 0.52)
+      if (near) {
+        railing(w, 3.17, y, 3.07, 1.04)
+        for (const x of [2.34, 2.91]) {
+          w.b.rod(0x626764, w.pt(x, y, 1.06), w.pt(x + 1.16, y + 3.24, 1.06), 0.041)
+        }
+        for (let i = 1; i <= 10; i++)
+          w.ledge(0x828581, 2.62 + i * 0.106, y + i * 0.294, 0.64, 0.05, 0.06, 1.06)
+      }
+    } else if (orange) {
+      for (const x of [2.21, 7.34]) windowPane(w, x, y, 2.09, 1.89, 2)
+    } else if (floor) {
+      for (const x of [3.11, 5.25]) windowPane(w, x, y, 1.08, 1.92, 1)
+    } else {
+      arch(w, 1.6, y - 0.19, 1.25, 1.72, 0.58, 0.055, ivory, 0x4a3d3b)
+      windowPane(w, 1.6, y - 0.14, 1.15, 1.34, 2, 0.062, bronze)
+      w.ledge(ivory, 1.6, y + 0.07, 2.48, 0.54, 0.21, 0.13)
+      windowPane(w, 5.27, y, 1.39, 2.08, 2)
+      if (near) railing(w, 1.6, y - 0.23, 2.52, 0.16)
+    }
+  }
+  if (clay) {
+    const side = new Wall(w.b, ...lot.p[5], ...lot.p[6])
+    for (const y of [middle, middle + 3.04])
+      for (const x of [2.2, 6.77]) windowPane(side, x, y, 2.08, 1.88, 2)
+    windowPane(side, 2.4, 56.47, 4.29, 2.38, 2, 0.04, bronze)
+    shade(side, 0, side.len, 59.26, 1.1, [paint])
+    const rear = new Wall(w.b, ...lot.p[7], ...lot.p[0])
+    for (const y of [middle, middle + 3.04])
+      for (const x of [1.59, 4.12, 6.88, 9.68]) windowPane(rear, x, y, x === 4.12 ? 1.04 : 1.78, 1.8, 2)
+    door(rear, 4.09, 1.44)
+    rear.ledge(bronze, 4.09, 59.06, 2.85, 0.16, 0.93, 0.42)
+    const chimney = volume(w, 8.71, -6.88, 2.06, 2.09, top - 0.04, 69.39)
+    shell(w.b, parts, chimney.p, chimney.base, chimney.top, coat)
+    door(w, 1.84, 1.47, bronze)
+    windowPane(w, 4.18, 56.44, 2.44, 2.42, 1, 0.043, bronze)
+    windowPane(w, 8.18, 56.44, 4.89, 2.42, 3, 0.043, bronze)
+    shade(w, 0.16, width, 59.26, 1.15, [paint])
+    w.ledge(paint, width / 2, 59.08, width - 0.23, 0.73, 0.1, 1.15)
+    sign(
+      s,
+      w,
+      'clay',
+      width / 2,
+      58.76,
+      width - 0.47,
+      0.65,
+      1.22,
+      ['The Clay Pot House'],
+      '#ff8e85',
+      '#126154',
+    )
+    return
+  }
+  if (orange) {
+    w.face('flat', paint, 0, 54.2, width, 4.85, 0.02)
+    for (const x of [1.05, width - 1.05]) door(w, x, 1.19, bronze)
+    windowPane(w, width / 2, 55.78, width - 3.92, 2.62, 4, 0.04, bronze)
+    w.ledge(paint, width / 2, 58.86, width, 0.97, 0.5, 0.24)
+  } else {
+    door(w, 1.09)
+    windowPane(w, 4.27, 55.24, 5.02, 2.49, 3, 0.048, 0x7c8387)
+    shade(w, 0.04, width - 0.04, 58.39, 1.12, [paint])
+    w.ledge(paint, width / 2, 58.17, width - 0.075, 1.03, 0.12, 1.095)
+  }
+}
+
+// A recessed entrance beside the old shop, with a single projecting
+// room above the three short ground-floor windows.
+function cedarCorner(s: Site) {
+  const { lot, w, parts, near } = s
+  const green = 0x375348
+  if (lot.id === '0077450') {
+    shell(w.b, parts, lot.p, lot.base - 2, 57.12, 0xb75d49)
+    const u = w.len / 2
+    w.ledge(0x963d31, u, 56.48, w.len, 0.18, 0.46, 0.2)
+    w.b.quad(
+      'flat',
+      0x986548,
+      w.pt(0, 56.52, 0.47),
+      w.pt(w.len, 56.52, 0.47),
+      w.pt(w.len, 57.17, 0),
+      w.pt(0, 57.17, 0),
+    )
+    if (near)
+      for (let x = 0.09; x < w.len; x += 0.19)
+        w.b.rod(0xb27c5a, w.pt(x, 56.52, 0.47), w.pt(x, 57.17, 0), 0.063)
+    w.face('flat', 0xdebf9b, 0.59, 51.46, w.len - 1.22, 1.55, 0.015)
+    windowPane(w, 2.74, 52.88, 4.37, 2.1, 2, 0.034, bronze)
+    windowPane(w, 6.19, 52.88, 1.89, 2.11, 2, 0.034, bronze)
+    w.ledge(0x863c30, 2.7, 55.07, 4.6, 0.19, 0.36, 0.14)
+    return
+  }
+  const side = new Wall(w.b, ...lot.p[7], ...lot.p[8])
+  const wall = 0xe4bc94
+  shell(w.b, parts, lot.p, lot.base - 2, 61.12, wall)
+  for (const f of [w, side]) {
+    cornice(f, 60.57, green, near)
+    f.ledge(green, f.len / 2, 55.95, f.len, 0.18, 0.34, 0.13)
+    if (near)
+      for (let y = 56.13; y < 60; y += 0.17) f.ledge(0xcda47f, f.len / 2, y, f.len, 0.023, 0.019, 0.011)
+    const panes = f === w ? [1.47, 3.12, 4.77, 12.93] : [1.33, 4.01, 6.78, 10.07, 13.44, 15.18, 16.92]
+    for (const u of panes) {
+      windowPane(f, u, 56.79, 1.13, 2.51, 1, 0.03, green)
+      f.ledge(green, u, 59.33, 1.27, 0.12, 0.23, 0.084)
+    }
+  }
+  const crown = bay(
+    w,
+    [
+      [7.76, -0.04],
+      [8.66, 0.78],
+      [9.95, 0.78],
+      [10.77, -0.04],
+    ],
+    56.06,
+    59.91,
+    wall,
+    parts,
+  )
+  for (const f of crown) {
+    windowPane(f, f.len / 2, 56.91, f.len - 0.08, 2.45, 1, 0.017, green)
+    for (const y of [56.12, 59.83]) f.ledge(green, f.len / 2, y, f.len + 0.09, 0.14, 0.28, 0.08)
+  }
+  w.face('flat', green, 0, 50.66, 6.55, 5.29, 0.025)
+  for (const x of [1.07, 3.44, 4.56]) windowPane(w, x, 51.93, 1, 3.63, 1, 0.043, bronze)
+  for (const x of [2.29, 5.95]) door(w, x, 1.06, bronze)
+  windowPane(w, 9.28, 53.47, 2.71, 1.87, 3, 0.02, green)
+  w.face('flat', bronze, 8.77, 51.96, 1.07, 0.51, 0.034)
+  const y = w.b.at(...point(w, 12.91, 0.1))
+  w.face('flat', green, 11.86, y - 0.29, 2.11, 55.51 - y, 0.03)
+  w.face('flat', bronze, 12.03, y + 0.44, 1.77, 54.56 - y, 0.06)
+  w.ledge(green, 12.91, 55.21, 2.32, 0.15, 0.34, 0.16)
+  stair(w, 12.91, y, 1.86, 0.57, 0xac9b87, parts, near)
+  for (const x of [2.43, 6.29, 10.14, 13.5, 15.26, 17.02])
+    windowPane(side, x, 52.31, 1.2, 2.77, 1, 0.02, green)
+}
+
+// Upper corner turret and paired, shallow V-shaped windows. The long
+// blank plinth faces the avenue. The row of stores faces Clement.
+function laundryCorner(s: Site) {
+  const { w, lot, parts, near } = s
+  const p = lot.p,
+    rose = 0xe2b5a2,
+    trim = 0x4d6359,
+    cap = 62.87
+  const side = new Wall(w.b, ...p[3], ...p[4])
+  const bend = new Wall(w.b, ...p[4], ...p[7])
+  const body = [...p.slice(0, 5), p[7], p[8]]
+  shell(w.b, parts, body, lot.base - 2, cap, rose)
+  const arc: Point[] = Array.from({ length: 9 }, (_, j) => {
+    const angle = (Math.PI * j) / 8
+    return [(bend.len * (1 - Math.cos(angle))) / 2 - 0.03 * Math.cos(angle), 1.77 * Math.sin(angle) - 0.043]
+  })
+  const turret = bay(bend, arc, 57.83, cap, rose, parts)
+  for (const [j, f] of turret.entries()) {
+    if (j % 2 === 0) windowPane(f, f.len / 2, 58.67, f.len - 0.06, 2.27, 1, 0.03, trim)
+    cornice(f, 62.53, trim, near)
+  }
+  windowPane(bend, bend.len / 2, 54.16, bend.len - 0.18, 2.65, 2, 0.04, bronze)
+  shade(bend, 0, bend.len, 57.19, 0.89, [0x711c28])
+  for (const f of [w, side]) cornice(f, 62.53, trim, near)
+  function pair(f: Wall, x: number) {
+    const wings = bay(
+      f,
+      [
+        [x - 1.21, -0.03],
+        [x, 0.58],
+        [x + 1.21, -0.03],
+      ],
+      57.84,
+      61.92,
+      rose,
+      parts,
+    )
+    for (const u of wings) {
+      windowPane(u, u.len / 2, 58.66, u.len - 0.14, 2.23, 1, 0.028, trim)
+      u.ledge(0xc5957e, u.len / 2, 61.83, u.len + 0.04, 0.1, 0.13, 0.063)
+    }
+  }
+  pair(side, 5.05)
+  door(side, 0.98, 1.09, trim)
+  windowPane(side, 1.39, 58.66, 1.17, 2.22, 1, 0.036, trim)
+  windowPane(side, 8.74, 58.66, 2.31, 2.22, 2, 0.036, trim)
+  windowPane(side, 11.3, 59.8, 1.01, 0.9, 1, 0.036, trim)
+  for (const u of [1.66, 8.93, 13.02, 22.91, 27.01]) pair(w, u)
+  for (const u of [5.29, 16.27, 19.65, 31.23]) windowPane(w, u, 58.66, 2.6, 2.22, 2, 0.027, trim)
+  const shop = (l: number, r: number, paint: number, text: string) => {
+    const width = r - l,
+      u = (r + l) / 2
+    const ground = w.b.at(...point(w, u, 0.2))
+    w.face('flat', paint, l, ground - 0.55, width, 57.78 - ground, 0.019)
+    const end = l + width * 0.63
+    windowPane(w, (l + end) / 2, ground + 0.57, end - l - 0.37, 2.36, 3, 0.037, bronze)
+    door(w, end + 0.69, 1.23, bronze)
+    windowPane(w, (end + 1.31 + r) / 2, ground + 0.57, r - end - 1.63, 2.36, 1, 0.037, bronze)
+    const ink = '#fff4dc'
+    const bg = '#' + paint.toString(16).padStart(6, '0')
+    shade(w, l, r, 57.29, 0.88, [paint])
+    w.ledge(paint, u, 57.04, width - 0.01, 1.21, 0.12, 0.89)
+    if (text) sign(s, w, 'store' + l, u, 56.53, width - 0.26, 0.95, 0.98, [text], ink, bg)
+  }
+  shop(0, 4.78, 0x711c28, '')
+  shop(4.89, 10.88, 0x2a3335, '')
+  shop(11.05, 18.91, 0x791625, 'Cafe la Flore')
+  shop(19.06, 25.93, 0x1c1f22, 'WONG')
+  const end = w.len,
+    entrance = 29.97
+  w.face('flat', brick, 26.04, 53.17, end - 26.04, 1.68, 0.025)
+  windowPane(w, 27.72, 54.84, 3.19, 2.21, 2, 0.042, ivory)
+  windowPane(w, 32.47, 54.84, 3.13, 2.21, 2, 0.042, ivory)
+  door(w, entrance + 0.16, 1.42, 0xa14534)
+  w.ledge(cream, (26 + end) / 2, 57.47, end - 26, 0.98, 0.21, 0.098)
+  sign(
+    s,
+    w,
+    'laundry',
+    (26 + end) / 2,
+    57.1,
+    end - 26.31,
+    0.75,
+    0.22,
+    ['CLEMENT LAUNDRY'],
+    '#972b2b',
+    '#f9ecd3',
+  )
+}
+
+// The shop is one story deep to the sidewalk, then steps down behind
+// the front hall. Next door the stair sits within the parcel, below a
+// narrow side roof beside the hipped portion of the house.
+function sideStreet(s: Site) {
+  const { lot, w, parts, near } = s
+  const p = lot.p
+  if (lot.id === '0020392') {
+    const left = point(w, -0.05, -16.84),
+      right = point(w, w.len + 0.04, -16.84)
+    shell(w.b, parts, [p[0], p[1], right, left], lot.base - 2, 57.46, 0x282524)
+    shell(w.b, parts, [left, right, ...p.slice(2)], lot.base - 2, 55.36, 0xc9bfae)
+    w.ledge(shadow, w.len / 2, 57.43, w.len + 0.07, 0.19, 0.24, 0.12)
+    w.face('flat', 0x38492e, 0.14, 51.41, 4.91, 1.47, 0.04)
+    windowPane(w, 2.61, 52.77, 4.84, 2.42, 3, 0.035, 0x90928b)
+    door(w, 6.23, 1.74, shadow)
+    shade(w, 0.04, w.len - 0.04, 55.59, 1.1, [0x222029])
+    return
+  }
+  const left = point(w, 2.06, 0),
+    depth = 10.36,
+    plaster = 0xd0c3ae
+  const main = new Wall(w.b, ...left, ...p[1])
+  const back = point(w, 2.06, -depth)
+  shell(w.b, parts, [left, p[1], p[2], back], lot.base - 2, 61.39, plaster)
+  hip(main, main.len, depth, 61.39, 1.94, 0x716454)
+  parts.push(volume(w, (w.len + 2.06) / 2, -depth / 2, 1.32, 4.5, 61.39, 63.33))
+  const recess = point(w, 0, -3.34),
+    inside = point(w, 2.06, -3.34)
+  shell(w.b, parts, [recess, inside, back, p[3], p[4], p[5]], lot.base - 2, 58.16, plaster)
+  const porch = new Wall(w.b, ...recess, ...inside)
+  const ground = w.b.at(...point(w, 1, 0.12))
+  stair(porch, 1.02, ground, 1.83, 2.19, 0x865d47, parts, near)
+  porch.face('flat', bronze, 0.34, ground + 2.18, 1.39, 2.65, 0.035)
+  if (near)
+    for (let y = ground; y < 61.25; y += 0.235)
+      main.ledge(0xb0a893, main.len / 2, y, main.len, 0.02, 0.026, 0.015)
+  windowPane(main, 2.65, ground + 0.42, 2.21, 1.19, 3, 0.039, bronze)
+  for (const level of [ground + 2.58, ground + 5.65])
+    windowPane(main, 2.68, level, 3.42, 1.89, 3, 0.042, ivory)
+}
+
 export function clementBuilding(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
   const face = lots.get(lot.id)
   if (!face || lot.p[0]?.[0] !== face[0] || lot.p.length !== face[1]) return
@@ -390,6 +712,10 @@ export function clementBuilding(b: Batch, lot: Building, near: boolean, owned: M
   const s: Site = { w, lot, near, owned, parts: [] }
   if (lot.id === '0008091') market(s)
   else if (lot.id === '0008761') bank(s)
+  else if (lot.id === '0020392' || lot.id === '0142406') sideStreet(s)
+  else if (lot.id === '0006095') laundryCorner(s)
+  else if (lot.id === '0017719' || lot.id === '0077450') cedarCorner(s)
+  else if (['0038638', '0020146', '0023667', '0060720'].includes(lot.id)) washBlock(s)
   else shops(s, right > left + 1 ? [...lot.p.slice(0, left + 1), ...lot.p.slice(right)] : lot.p)
   lot.top = Math.max(...s.parts.map((p) => p.top))
   return recordProfile(lot, s.parts)

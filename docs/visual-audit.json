@@ -237475,7 +237475,12 @@
       "photo": "21f913bae0a113911a721e93054a5523c4f684e7678a040c121302393e0ac88c",
       "model": "71c71bb2f5b0f8d1bafc36c2c50d9ab4207774c500fd48adf766829709479806",
       "finding": "mismatch",
-      "note": "Two low cream sections and blue wash and dry awning replaced by repeated pink Clement Laundry frontage"
+      "note": "Two low cream sections and blue wash and dry awning replaced by repeated pink Clement Laundry frontage",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "60b721c4ad6768c2528951ae09e3e9ac92f030a687d410a2c4b5008e9bf3f985",
+        "note": "Two shallow upstairs bays above the blue 1010 sign, without the neighboring laundry name"
+      }
     },
     {
       "id": "0020146",
@@ -237489,7 +237494,12 @@
       "photo": "06213a9153803666487bc8537b384cb2b1da1a97be958723005a9770450addd3",
       "model": "0cba5586dd615bcf2d16f1ba83dcfd03cf8fe56d093e636c7e7776506f83fd87",
       "finding": "mismatch",
-      "note": "Narrow orange shop under paired windows replaced by pink corner with neighboring laundry text"
+      "note": "Narrow orange shop under paired windows replaced by pink corner with neighboring laundry text",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "8ec9abd8999a151ccd5291daba79a7b2dc4e7724c490bc7e4324cf556d2b451a",
+        "note": "Orange ground-floor surround extends from the tree to the blue awning beneath two paired levels"
+      }
     },
     {
       "id": "0060720",
@@ -237503,7 +237513,12 @@
       "photo": "2760b138bf7bee193e30cce5582cf54a315b0590cd2d480c557d4e77682bba6d",
       "model": "4ed18e97bfbd86bd7d3e5c103319778cf769d5ac29622c68a1fecd08832f8932",
       "finding": "mismatch",
-      "note": "Three-story white block over shaded store reduced to two floors with pink walls"
+      "note": "Three-story white block over shaded store reduced to two floors with pink walls",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "a1a72f240a95c615ec8b4c7b48749c4ee450ad4e09374714876c64dd11319972",
+        "note": "Dark valance under the shallow arch and the two top sashes, with the tree shifted right"
+      }
     },
     {
       "id": "0008278",
@@ -237559,7 +237574,12 @@
       "photo": "809ccfaa3045f38bd2bd3e301f5260ba2634aeafef225932e7c980382a99fe41",
       "model": "7888e00683b53cded936966eabebda3c43fa34dd18b8bff66f138a3ecc3e47d2",
       "finding": "obscured",
-      "note": "Street tree masks most of the low neighboring building near arch"
+      "note": "Street tree masks most of the low neighboring building near arch",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "300ca444c33945210ed5ecf6737125cda768b2bfb54bea35db620d9388111bc2",
+        "note": "The modeled stair is visible at left of the cream wall. Trees hide most of it in the photo"
+      }
     },
     {
       "id": "0020392",
@@ -237573,7 +237593,12 @@
       "photo": "a1c71853ad6a61d88d544a86951e3a4024f61232bf71409e476af61970aaa64b",
       "model": "83fdb2ca7a86073ff56e89d2ef985ae08aed65cd1b2673f9be1747d5abf5bc79",
       "finding": "mismatch",
-      "note": "Low red fascia and shop window replaced by two-story brown frontage"
+      "note": "Low red fascia and shop window replaced by two-story brown frontage",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "fab044718de555201ef5e9360390ae008adf56e2382a215cdd1a59302e385435",
+        "note": "Low red shop and separate dark show window visible past the van's location"
+      }
     },
     {
       "id": "0077450",
@@ -237587,7 +237612,12 @@
       "photo": "896ac61d7a3ef7caa102f394fb7baa9366a292d93532738f23e2d7794d036af9",
       "model": "9a8ffe2acca86d808a07df3c3dc58fad1fd410674161b169c8b83653de8da774",
       "finding": "mismatch",
-      "note": "Green trim, low angled bay and cornice visible but large stop sign embedded in game wall"
+      "note": "Green trim, low angled bay and cornice visible but large stop sign embedded in game wall",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "2a360f7eea1f5155ae4b3b262ebeb17882a6444e7857f3621eb1a41f18cc518b",
+        "note": "View centers on the oriel next door, with a low red fascia beneath the tree on the right"
+      }
     },
     {
       "id": "0013665",
@@ -238847,7 +238877,12 @@
       "photo": "5ec57668eb14c381c4fe6c7fdeea07623240500c7a26ffa41683660422b8e3ad",
       "model": "f24902349b089ab954928a9ad308f1003d382304c279724a4c9b2c94d374c25c",
       "finding": "obscured",
-      "note": "Trees and deep shade conceal building to left of large brick hall"
+      "note": "Trees and deep shade conceal building to left of large brick hall",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "8cd5b917a23be303e5da9751134ff5e67f1ea443ab7222ed4a848a6a3e5b98fc",
+        "note": "Left stair and low basement sash visible in the render but largely hidden in the source"
+      }
     },
     {
       "id": "0041124",
@@ -238987,7 +239022,12 @@
       "photo": "16e9569257799b7198d76aa6bfe210810357f55a2408c57effbc50ba98b488ae",
       "model": "a7ead1da2a723df800d17f566bd14c8cbc4b85f072e139d176eae663371d730a",
       "finding": "obscured",
-      "note": "Even in sun the closed canopy hides the wall beside the arched electrical building"
+      "note": "Even in sun the closed canopy hides the wall beside the arched electrical building",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "71c26ddf3b78f777e17be453c2f0217a4b0badb667c8a4c5963d717057967344",
+        "note": "Inset stair visible by dark shop. Trees block the upper profile in the original"
+      }
     },
     {
       "id": "0041124",
@@ -239127,7 +239167,12 @@
       "photo": "d1094c3dd2431e7605ff94763d9e4be104170d20ca65f6a7fd72ba5c464e93a7",
       "model": "b93c670e8858f1f8a3f48f067716489eb7aa3e46f948ad6867f315e3a4429e34",
       "finding": "obscured",
-      "note": "Open-looking recess by the brick hall still mostly hidden behind trees and truck"
+      "note": "Open-looking recess by the brick hall still mostly hidden behind trees and truck",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "b500e03a85a7490f07a641cdb3eba4cf4fe45371397dfdf5373ac50bec190f14",
+        "note": "Cream stair wall and basement pane visible. Pink neighbor still missing its teal awning"
+      }
     },
     {
       "id": "0041124",
@@ -244452,7 +244497,12 @@
       "photo": "ba18ab1c2de7ef693945f4127f24d5bb4ecac5df31ccefaeb1ed6f2f726702ce",
       "model": "3975b6e4c14de14e5b4f76e1cc5c7967cc05479319a475a626235c4de4be3d4c",
       "finding": "mismatch",
-      "note": "Pale corner with green ground windows replaced by brown shop wall"
+      "note": "Pale corner with green ground windows replaced by brown shop wall",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "9539f47ffe449e2e6f7d7ba5361ea6baf3e49fdc4eda81f434ce060b13fd3888",
+        "note": "Roof structure, long green side awning and separate rear doorway now visible from across the junction"
+      }
     },
     {
       "id": "0017719",
@@ -244466,7 +244516,12 @@
       "photo": "1765b4e55623811f8d49c44800daf5675c647090e1081d2db93cddf0544b2b16",
       "model": "cfea91b7793a2c94636475f8514e8ead89a738c837da7a7ce783895d679d2668",
       "finding": "mismatch",
-      "note": "Bay pattern visible but a large stop sign covers the lower wall"
+      "note": "Bay pattern visible but a large stop sign covers the lower wall",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "778dcff9149d68ebeb9bab8f3b0134a7ca62925e2fe613be6dc785965078ba18",
+        "note": "Separate green oriel above a short three-pane opening, with no road signs painted onto the wall"
+      }
     },
     {
       "id": "0038638",
@@ -244480,7 +244535,12 @@
       "photo": "33e995e6ac197e5f719ac554393addebb65a7916344c2a8d07e50f63f75c4d91",
       "model": "3fee15064957da3206a380a7109e96eb8645c24364c673b183f4329f1214cd68",
       "finding": "mismatch",
-      "note": "Laundry and white corner both carry repeated red lettering"
+      "note": "Laundry and white corner both carry repeated red lettering",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "8eedf7c4e7e9f04b16d9158ac2858833b4c5c101fa389cc55e40c423bec899e3",
+        "note": "Blue sign below two paired bays, with a simplified empty shop display"
+      }
     },
     {
       "id": "0020146",
@@ -244494,7 +244554,12 @@
       "photo": "ed042bdd61bd2780db0e2c9fa6cc9a40ee8a8ebd61613299375d806e89442673",
       "model": "cea064a79f91551bb31add7a0bad2030d31930671bc3cbc068c2c598ba0e1398",
       "finding": "mismatch",
-      "note": "Orange shop under tree replaced by neighboring laundry"
+      "note": "Orange shop under tree replaced by neighboring laundry",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "79be55bd3334eb62c8d92d5aab3ad29b46444bee4ac671bdc2f9aab01f436f39",
+        "note": "Orange lintel and dark glazing partly behind a narrower tree"
+      }
     },
     {
       "id": "0023667",
@@ -244508,7 +244573,12 @@
       "photo": "1271ce3088a6c1f365e6fbd391bdbc6cf8c28e062fe6abd0fab93f0a28b3be22",
       "model": "fc9a681dd17fe1a38c85bd5af04e5897a4739d0b767ca1e76512b31c9f4593c3",
       "finding": "mismatch",
-      "note": "West wall of white corner lacks pale bands and green glass"
+      "note": "West wall of white corner lacks pale bands and green glass",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "232b7a3955841fb800f12c7c365387b889577370cd6b102c0186be99c0ec7a73",
+        "note": "Photo points at the opposite wall, so the green corner awning cannot be checked here"
+      }
     },
     {
       "id": "0060720",
@@ -244522,7 +244592,12 @@
       "photo": "d78cde5d05fb9b49473b08eda8b9a75b006ec26579f91d05bd286e1e9caa0e2e",
       "model": "7c0deef766fd057b2b25863b7e0c3f749f326ed591110de18497281cc3a77db5",
       "finding": "mismatch",
-      "note": "Tall white shop over black awning replaced by shorter pink front"
+      "note": "Tall white shop over black awning replaced by shorter pink front",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "3efd2a191b721108881d88b1bb3b3ed5dd4575126bdc86308934dba6c976f93d",
+        "note": "Three levels with a street awning and left arch. Source canopy hides some of the upper windows"
+      }
     },
     {
       "id": "0077450",
@@ -244536,7 +244611,12 @@
       "photo": "ec881092a843fda96f4cca14fed83dec37266401673937b2f62cd54833a79780",
       "model": "8682042058563903ed57372378ddfb4ed45bac0195f93840c80e527472c229de",
       "finding": "mismatch",
-      "note": "One story red storefront modeled with two levels of windows"
+      "note": "One story red storefront modeled with two levels of windows",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "3d3ff24f47ca0b06857bae022f76a72fe4bbc1cab15d27792c9978a464c6ba93",
+        "note": "Single tall display with a narrower right pane below the tiled red roof edge"
+      }
     },
     {
       "id": "0017719",
@@ -244550,7 +244630,12 @@
       "photo": "7c170be15bf4cd903ad4a15662afea13983bc970c1e8e7d4ffe8b8f1725e2ef0",
       "model": "818e692a5f4cb25e914ae9f0affb965e4c1f2ecd5cb30e3050c5e50a540bd09a",
       "finding": "mismatch",
-      "note": "Stop sign attached to ground facade at distance"
+      "note": "Stop sign attached to ground facade at distance",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "f627e2eb4c95ba7cb1bb6d55e8483e846c4eece9cb459546ca194eca63e7207d",
+        "note": "Distant corner profile and lower red shop preserved, no painted yellow crossing sign"
+      }
     },
     {
       "id": "0059560",
@@ -244625,7 +244710,12 @@
       "photo": "c2944920ca401bc5b0cdaf67616a8c86b1ab9160c97d210d5a620e689fed0e46",
       "model": "160e9fc44793853974ac2c95d86f2d6982be34a30588a43b9dec15459c7e554b",
       "finding": "mismatch",
-      "note": "Painted pink models replace pale band of bays and taller corner"
+      "note": "Painted pink models replace pale band of bays and taller corner",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "0a7c36b812ae09e86aaa592a5f6d2631d10dd7f832ebfd80b5679ad6bce18b4d",
+        "note": "Distant two-story blue sign to left of restaurant. Near brick building still lacks a commercial base"
+      }
     },
     {
       "id": "0020146",
@@ -244639,7 +244729,12 @@
       "photo": "8f9054117b785b97d69756278fdf9ba1cb8cd76ccdb4513b9e6e62f390995484",
       "model": "205b7d420b0ad67b06042f65a169f1b0c98f26c8b3e06117c235da198355fd3f",
       "finding": "mismatch",
-      "note": "Orange store under tree has incorrect laundry sign"
+      "note": "Orange store under tree has incorrect laundry sign",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "73e15db0cca14eb8df3d402f7e2d72bd65aaaccc1ebf0a92c1b8da345a275c1f",
+        "note": "Door at the edge of the orange shop, main storefront under the tree"
+      }
     },
     {
       "id": "0023667",
@@ -244653,7 +244748,12 @@
       "photo": "98bf045c52b3bd72fa67a7ec9147e14542f3c397a897b126094831a78b4f758a",
       "model": "9e7af9bc0da6a5a9c16b98663d7cce57eb678410e5a36afb4ecef88cf34fa84a",
       "finding": "mismatch",
-      "note": "Corner needs a full extra story and fire escape above green Clay Pot awning"
+      "note": "Corner needs a full extra story and fire escape above green Clay Pot awning",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "07cc2b604b73c8910b9c3d82a647a655f9b216c92c21045db800feefa46662f8",
+        "note": "Green awning carries the restaurant name and two fire escape platforms above. Secondary lettering absent"
+      }
     },
     {
       "id": "0060720",
@@ -244667,7 +244767,12 @@
       "photo": "957ad40a280c3d55687acd6b70bdb4b327d8b080cfb76c6dbab2e37d05214aa4",
       "model": "dba7d9b83580c54b30e95314b0a7a891a7b77b258342661814ca16cc1be200e8",
       "finding": "mismatch",
-      "note": "Gray recessed window above black awning absent and Clement Laundry belongs farther west"
+      "note": "Gray recessed window above black awning absent and Clement Laundry belongs farther west",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "647ad733727691cb2bd006ea5a06ab2c83d722e9e157396ecee1c6993e623bc6",
+        "note": "The arch and pale balcony are now separate from the dark awning below"
+      }
     },
     {
       "id": "0077450",
@@ -244681,7 +244786,12 @@
       "photo": "8095ea8697446303cc882bfab116e7d6ee9925510043fbfa92328c4dae172d59",
       "model": "5c82265087e823f54cfc965132ded0d40089b82d20b0212660a78edbd30ca200",
       "finding": "mismatch",
-      "note": "Red span with recessed entrance reads as a second floor of apartments"
+      "note": "Red span with recessed entrance reads as a second floor of apartments",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "4a790323b1bb0bfcd67526ae54ef6a7bea71f35f721de58951b5e5c187f5a711",
+        "note": "Broad shop pane and narrow pane below a red fascia with an uninterrupted tile lip"
+      }
     },
     {
       "id": "0017719",
@@ -244695,7 +244805,12 @@
       "photo": "8088146acf18b0bf7aca0e364bfb39ff6d684fcb6de35809d9629345f4445625",
       "model": "a78c1431310efc8d376e7286e828ce0073f7a2881fc632cfa0ae445b86aa665f",
       "finding": "obscured",
-      "note": "Looking along street away from corner"
+      "note": "Looking along street away from corner",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "a47ff9f43f3b5491055f4ee26f4e063a6306ffa44ccabba8d2616cdc09a6f252",
+        "note": "Camera looks down the avenue, not at the shingled wall. Background uncertain"
+      }
     },
     {
       "id": "0059560",
@@ -244770,7 +244885,12 @@
       "photo": "1778d0702acda1204d2cd5fb0a96c08c163265b32e8ca0cec0dd39cdcb99e4d6",
       "model": "4301154b459d9ce04c29e6cefb219d59765f6202f0bb4692d241ddd5e44e53f1",
       "finding": "mismatch",
-      "note": "Blue fascia confirmed between orange shop and taller corner with fire escape"
+      "note": "Blue fascia confirmed between orange shop and taller corner with fire escape",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "210d831b0091b49b0faf7285735ac5888a212d13adc42c2dd9b5475eb008f407",
+        "note": "Blue laundry sign and two upstairs projections now distinct between orange and green neighbors"
+      }
     },
     {
       "id": "0020146",
@@ -244784,7 +244904,12 @@
       "photo": "b85e11ffdfb8d40f0864952bf0444d0f2e0d56c40b21f58b28c36c47d24602b6",
       "model": "fcccfcfd40f156c74037813280d3c3b655fe3faa8a161271b2af86ce7e27f8d5",
       "finding": "obscured",
-      "note": "Camera faces across street toward rounded end"
+      "note": "Camera faces across street toward rounded end",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "e8c8841992fc11c9e77174f17fa62facb9ea4680a17886f3e0588a52a7388ff1",
+        "note": "Opposite corner in source instead of the orange front, no direct comparison"
+      }
     },
     {
       "id": "0023667",
@@ -244798,7 +244923,12 @@
       "photo": "056860ce701b4a9f610926938eb184bdf2aeef9eaf0dd3b185c6fbd192c5bd45",
       "model": "ad41512e6a2c9cb509b8209f78b3a831b227286bed2e24e7696948c9870cc736",
       "finding": "mismatch",
-      "note": "Pale extra story missing over green wraparound sign at corner"
+      "note": "Pale extra story missing over green wraparound sign at corner",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "39bf0bd74618739f9496336bc9f82bf88cae0af152e2812097af84a403d87073",
+        "note": "Upper side windows continue past the green canopy and the chimney is visible above"
+      }
     },
     {
       "id": "0060720",
@@ -244812,7 +244942,12 @@
       "photo": "8fc9773666ffda7ffbdcfaa1a34809fe94a75091f1eb38d9508e928326bca292",
       "model": "3150b0931b60c90a499bc29c392a63338b569fbec09324fa5260d524a6f05857",
       "finding": "obscured",
-      "note": "Looking down intersecting road"
+      "note": "Looking down intersecting road",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "4949c7dc5448ec9d6927a4797542415d9ee0e9b611d99bb86d88ee702f7ef9f1",
+        "note": "Source looks down the avenue beside the peach building instead of at the gray wall"
+      }
     },
     {
       "id": "0077450",
@@ -244826,7 +244961,12 @@
       "photo": "57232a4e1f87bc671746d7204187c178849e8fefc01e5e25608a8b8526d0f32c",
       "model": "4b50dfec3d7f729f251904e8e6e49b88b8221fbaee8b3d24aa13ef8fec1602f7",
       "finding": "partial",
-      "note": "Visible stop sign on separate pole in street and close to low red bay"
+      "note": "Visible stop sign on separate pole in street and close to low red bay",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "940758bc2d4d1bc5505d2eed6872a75bc72d99bc5881c1a57180d4f56c15668d",
+        "note": "Distant low red front beside the two-story corner. Foreground buildings differ"
+      }
     },
     {
       "id": "0017719",
@@ -244840,7 +244980,12 @@
       "photo": "c342f8519ee94faa0e7369b9437d6faf18522a3576f3b323234556f441cf1ba2",
       "model": "0fe6c9621976d7bb573590aa94c7fec115d3be18d8d87fc8e41682a756156b5f",
       "finding": "obscured",
-      "note": "Tree obscures brick wall away from main entrance"
+      "note": "Tree obscures brick wall away from main entrance",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "533f276de9de1adb72eb12d7f20e29a5af81dca7820200eed7a752ae803eb028",
+        "note": "Side sash windows and projecting cornice visible beyond three trees. Photo deeply shaded"
+      }
     },
     {
       "id": "0059560",
@@ -244915,7 +245060,12 @@
       "photo": "fe817087d63f810b1e9f8f7fefb4144839ea91937036c72d906804daf8e50f02",
       "model": "0bc38cd4c8e20e72466793f24e5759d0ef544427afcf4da341d43e7400cc25c0",
       "finding": "mismatch",
-      "note": "Across the yellow crosswalk the pink low corner with red awnings becomes a tall gray grid."
+      "note": "Across the yellow crosswalk the pink low corner with red awnings becomes a tall gray grid.",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "23e3deab5cb615a65761f3302ef474bbde6e11db74c6a201463fba24e9be5690",
+        "note": "Low peach return and rounded corner across the crossing, less shadowed than the source"
+      }
     },
     {
       "id": "0006095",
@@ -244929,7 +245079,12 @@
       "photo": "16aeab1dc32b7201f4e8752b7e75f3ecdfac00f536fdf12ccd6aa4beb6cb79dd",
       "model": "fdb63a0baf752a37d389ff6c2a7345a2d58513b7c539d6843e809c9298a557a3",
       "finding": "mismatch",
-      "note": "Paired sash bays and continuous shop signs are missing from the three-story elevation."
+      "note": "Paired sash bays and continuous shop signs are missing from the three-story elevation.",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "579c5eebb6a3fac2fe3d7f9c80200ad858984f6ab505a324a25a519ecc61181f",
+        "note": "Separate dark, red, black and cream shop fascia with shallow peaked windows above"
+      }
     },
     {
       "id": "0020392",
@@ -244943,7 +245098,12 @@
       "photo": "d15799dcac514fa7691181eedb9727f00dac694d0f7075c0c92bb46b0789b718",
       "model": "c53fb22f7d9e81647da6a7f6b64da6067198479859cabf8951948b1e8185ebfc",
       "finding": "partial",
-      "note": "A parked van and trees obscure the low dark entry between the salmon fascia and pale wall."
+      "note": "A parked van and trees obscure the low dark entry between the salmon fascia and pale wall.",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "e3fcc254ab70058ca2236b382a9d1b09acff12df85b9711182c6d28b72015f32",
+        "note": "Dark front beside the red shop with the loading van removed from the comparison in game"
+      }
     },
     {
       "id": "0006095",
@@ -244957,7 +245117,12 @@
       "photo": "85eda929e2fc1c00d61dedba66b6c49f626821005ae5da248556491cdef2f2d4",
       "model": "e4c79c853d76013770bb1fcf459f8fdccffed1a78bf165b0201bb1809b2eba93",
       "finding": "mismatch",
-      "note": "The corner facing the pole gains an extra floor of windows and dark glass at grade."
+      "note": "The corner facing the pole gains an extra floor of windows and dark glass at grade.",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "210fd4a3f679f6bc7c7be45a6234ae0d957ab63d098bc7f8a0091d1d3627191d",
+        "note": "Peach corner and long street wall now two stories, with different color on the nearer building"
+      }
     },
     {
       "id": "0020392",
@@ -244971,7 +245136,12 @@
       "photo": "1bdd2bf3814aaba27b7036afbfe1fa36361f73c81b2c60c2c571fc97c3fae91a",
       "model": "f9fdc03fe21bbd5826b9eda7c68b5f3133669ca16a1466d0d11cdf71343acbb9",
       "finding": "mismatch",
-      "note": "The dark low shop beside the red front becomes a light apartment wall."
+      "note": "The dark low shop beside the red front becomes a light apartment wall.",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "410f0fb78234ce95d0cd15d09509cfbc1e4cfffb4802a154ad1eaca697ab479d",
+        "note": "Dark awning and vertical display panes between the two tree crowns"
+      }
     },
     {
       "id": "0006095",
@@ -244985,7 +245155,12 @@
       "photo": "9db8b0751fe2ecc69dcb031f8c7628eda20d30ea52742579b438ae8b8e6139ba",
       "model": "ecea7d1eba2ab6cd7334f90d984a9e8611c70378293a49b3d6278de7059ddbbd",
       "finding": "mismatch",
-      "note": "A shallow upper bay and rounded corner over a blank peach side become a full glass base with three rows of openings."
+      "note": "A shallow upper bay and rounded corner over a blank peach side become a full glass base with three rows of openings.",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "5fdb198ec73528ef1aaea83a9b2b1faf4e6865a1fc788f6dc56755461a890098",
+        "note": "Blank lower side under a peaked projection and a separate rounded turret. Secondary hanging sign absent"
+      }
     },
     {
       "id": "0020392",
@@ -244999,7 +245174,12 @@
       "photo": "1b8d6a0e24a66385b8d2982a71b601d84e5d6e846934bb0e15baab01d20b849f",
       "model": "b8cffa3ad742b111634e2e4b5ad508cad907ebbf3bf7c806d7738987ba36f56a",
       "finding": "mismatch",
-      "note": "Low black shopfront beside the red eave replaced by taller residential bays."
+      "note": "Low black shopfront beside the red eave replaced by taller residential bays.",
+      "recheck": {
+        "revision": "wash-block",
+        "model": "6a1a8c622d6fdf5e991fd24290c61d35c1d14df7ec511313e0e075c66de92bce",
+        "note": "Single dark display with three panes and narrow entrance between red fascia and stair"
+      }
     }
   ]
 }

@@ -20,7 +20,7 @@ test('Clement storefronts, produce stands and bank parapets retain distinct heig
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
-  const lots = ['-20_0', '-22_0'].flatMap((tile) => read(tile).b)
+  const lots = ['-20_0', '-22_0', '-23_0'].flatMap((tile) => read(tile).b)
   const heights = {
     '0034563': 64.2,
     '0017269': 63.43,
@@ -30,6 +30,15 @@ test('Clement storefronts, produce stands and bank parapets retain distinct heig
     '0093735': 64.18,
     '0008091': 65.56,
     '0008761': 68.68,
+    '0038638': 63.81,
+    '0020146': 66.38,
+    '0023667': 69.39,
+    '0020392': 57.46,
+    '0142406': 63.33,
+    '0060720': 66.46,
+    '0017719': 61.12,
+    '0077450': 57.12,
+    '0006095': 62.87,
   }
   const all = []
   for (const lot of lots) {
@@ -69,10 +78,36 @@ test('Clement storefronts, produce stands and bank parapets retain distinct heig
       } else if (lot.id === '0008761') {
         assert.equal(measuredRoof(item, ...probe(2, 3, 6, -6)), 67.33)
         assert.equal(measuredRoof(item, ...probe(2, 3, 0.81, -0.24)), 68.68)
+      } else if (lot.id === '0006095') {
+        assert.equal(parts.length, 8)
+        for (const x of [1.66, 8.93, 13.02, 22.91, 27.01]) {
+          const q = probe(7, 8, x, 0.28)
+          assert.equal(contains(parts[0].p, ...q), false)
+          assert.ok(parts.some((panel) => panel.base > 57 && contains(panel.p, ...q)))
+        }
+        assert.equal(measuredRoof(item, ...probe(7, 8, 18, -2)), 62.87)
+      } else if (lot.id === '0017719') {
+        assert.equal(parts.length, 3)
+        assert.equal(measuredRoof(item, ...probe(8, 9, 9.3, 0.4)), 59.91)
+        const step = measuredRoof(item, ...probe(8, 9, 12.91, 0.38))
+        assert.ok(step > lot.base && step < 54)
+      } else if (lot.id === '0023667') {
+        assert.equal(measuredRoof(item, ...probe(4, 5, 8.71, -6.88)), 69.39)
+        assert.equal(measuredRoof(item, ...probe(4, 5, 8.71, -2)), 67.11)
+      } else if (lot.id === '0020392') {
+        assert.equal(measuredRoof(item, ...probe(0, 1, 3, -20)), 55.36)
+        assert.equal(measuredRoof(item, ...probe(0, 1, 3, -6)), 57.46)
+      } else if (lot.id === '0142406') {
+        assert.equal(measuredRoof(item, ...probe(0, 1, 1, 0.11)), lot.base)
+        assert.equal(measuredRoof(item, ...probe(0, 1, 4.7, -5)), 63.33)
+      } else if (['0020146', '0060720', '0077450'].includes(lot.id)) {
+        assert.equal(parts.length, 1)
+        assert.equal(parts[0].p, lot.p)
       } else if (lot.id !== '0019377') {
         assert.equal(parts.length, 3)
         const first = {
           '0034563': [6, 7],
+          '0038638': [3, 0],
           '0017269': [0, 1],
           '0031528': [0, 6],
           '0054238': [9, 14],
@@ -97,4 +132,25 @@ test('The narrow sidewalk in front of the market stays clear of the old apartmen
   assert.equal(views.length, 33)
   assert.equal(new Set(views.map((e) => e.id)).size, 9)
   for (const e of views) assert.notEqual(e.model, e.recheck.model)
+})
+
+test('The two laundries and neighboring fronts have four camera rechecks each', () => {
+  const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+  const views = entries.filter((e) => e.recheck?.revision === 'wash-block')
+  assert.equal(views.length, 36)
+  for (const id of [
+    '0038638',
+    '0020146',
+    '0023667',
+    '0060720',
+    '0017719',
+    '0077450',
+    '0006095',
+    '0020392',
+    '0142406',
+  ]) {
+    const row = views.filter((v) => v.id === id)
+    assert.deepEqual(new Set(row.map((v) => v.angle)), new Set([0, 1, 2, 3]))
+    for (const v of row) assert.notEqual(v.model, v.recheck.model)
+  }
 })
