@@ -215073,6 +215073,571 @@
       "model": "6d52066996e239ab90099bb9daf1a512db53de5db271aca5394610a3e1137723",
       "finding": "mismatch",
       "note": "Pink building has dark timber divisions and tall pitched roofs missing from flat roofed pink model."
+    },
+    {
+      "id": "0119681",
+      "segment": "2443000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-10",
+      "source": "f26d0dcf43aa87dbcbbddbdc8df5d12f88de2f1e94ff024e8696700392f96d78",
+      "yaw": -0.5744522,
+      "photo": "0bfee5946c88f0e599401f58dc407d155fb7abe15e6202348e9fa7f893cc91b5",
+      "model": "facb0578d84cca39d0929fd6b0ae63b897483e4311e38ab7cb1e5a8d30b1d5e1",
+      "finding": "mismatch",
+      "note": "Green bay above white segmented garage and staircase wall replaced by dark box with regular windows.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "0d7d5e9ae4931d9a9f756899cd93f4f7b074c0265c214c1100a59c635f3dc5f7",
+        "note": "Upper wall looks green now. Tile cap, garage and exterior steps missing."
+      }
+    },
+    {
+      "id": "0153875",
+      "segment": "1938000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-13",
+      "source": "9282552c55250808f0dc26a66883206447388ec68db71f456f680136b904c2b9",
+      "yaw": 2.8997036,
+      "photo": "5c9a8e09e27984164763357a5120d301a4a7ec7c9fedba85ad1349dca26dfc5e",
+      "model": "2a8c0217e2ae05bfd7deb579539345a0fe17fa48374d4bb62f6de09bbe72f9c2",
+      "finding": "mismatch",
+      "note": "Pale yellow upper windows under tile roof and deep arched entry replaced by dark flat facade.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "eb2662b26b42da8ba51e426a3dbf0a807c549d0d536264e1f074d56a0f93b137",
+        "note": "Paler front and light garage remain behind tree. Entry needs arch recess."
+      }
+    },
+    {
+      "id": "0086139",
+      "segment": "923101",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-10-04",
+      "source": "a21c91babad88ed1a1f894f8821c683be8dcdf7a7d77164ba60a4b78373e7440",
+      "yaw": 0.0875283,
+      "photo": "46d649ae486beee4c702ddfe00bf0749bc04af32eb92ae47d5591bd0864ed4c5",
+      "model": "8c751f3d37d77997e59f9a09608668c38ef3e5d1b7f0dc7dc24fd21521a70da4",
+      "finding": "mismatch",
+      "note": "Cream front with red garage and stepped opening amid peaked roofs absent from dark box.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "3c0d290cfd63f41a8863003bbf7fa29b074d0640c8bbf70b1a208d4eee783b55",
+        "note": "New cream surface. Red garage and tile roof still absent."
+      }
+    },
+    {
+      "id": "0142170",
+      "segment": "6598000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-12",
+      "source": "fd688b98b3f31bf17162688ec9c6b9609523c7eeaa9dea2d4ac56884aadd886f",
+      "yaw": -2.524451,
+      "photo": "4d84e9b4f54d05d758089c35f71952dbe78986fd1439650ca7ca51f8902d5c47",
+      "model": "ec7826ad71db8483e4f5508d20bf533f94f1ce567883656549c55bac48318227",
+      "finding": "mismatch",
+      "note": "Turquoise cladding over wide garage with red framing appears as muted brown wall.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "7e8d7bbda0b9a63913de475c9cae1ec9389dc1d203fc7c21eb96b1f59baf6477",
+        "note": "Blue-green close to photo. Broad garage and shadow line missing."
+      }
+    },
+    {
+      "id": "0083484",
+      "segment": "1842000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-13",
+      "source": "343c5c5b0add76c23b30622098213344ab45d69ee8c566ca837013fe7c22afb4",
+      "yaw": -2.8056113,
+      "photo": "127722869e7db6dc28c84b0a491af8eb47b46ce8b3062e16162586df5181052d",
+      "model": "81a4a0c4dad34baf88960a89d9ea0cc251b41ce39151d6584d5c6e337743ee16",
+      "finding": "mismatch",
+      "note": "Pale yellow projecting bay over beige garage lost beside photograph of adjoining entry.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "25529b442c18f922dd28f8626d15c1d86e14c9c119e673c5390676c42b7ebe80",
+        "note": "Yellow tint on right half looks too light. Bay remains flat."
+      }
+    },
+    {
+      "id": "0091713",
+      "segment": "7390000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-07-16",
+      "source": "a368e51d133b40894aea89d37773bcfb05e135512af9036aa9b8f9f34ec0275d",
+      "yaw": 1.6697357,
+      "photo": "d7cfa203d4b90acf17eba967d8425eeb4fb1521f8e2293ab5221778f87bd16f4",
+      "model": "efc711e33231deb92cda10739a8a0d155e89e6e4eab6792975c16596c663663a",
+      "finding": "mismatch",
+      "note": "Blue gray upper rectangle above two garages appears tan with pedestrian doorway.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "97bba311cbf2389bdea1d1926b4f4e6d90ba36c2f33e5df7938f005e215bc4f4",
+        "note": "Blue gray on upper floors. Two garages still shown as door and windows."
+      }
+    },
+    {
+      "id": "0047112",
+      "segment": "11394000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "60487434665221cc436384e4bff592cd560c0af974b419708adc14045adee7bb",
+      "yaw": 1.5532116,
+      "photo": "b1c0ad5ddc72fe160ab7fbad4895b2a89ba842000a5dc10ef6e4dfa6310fa11e",
+      "model": "54475d6a1036885bf80d09ee14f9ea46197cff2959868efeb93be939e49fa177",
+      "finding": "partial",
+      "note": "Low brown apartment block beyond van at curve seen in direct sunlight at distance.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "51d763add9d2f48ab009d29536ccecfc978f89a8843a7d68a77bbd0a79691b4c",
+        "note": "Lighter block behind street, details hard to identify at distance."
+      }
+    },
+    {
+      "id": "0117402",
+      "segment": "1216000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2021-08-03",
+      "source": "9168c9a295fec7a56c8b2349539b605aaa6e4d7a16193a66382155df05f9c5c9",
+      "yaw": 0.1005727,
+      "photo": "2bcdcb26cdc1155d3384313062351020b87fabb37e2fca80074d33095afd4652",
+      "model": "c92bc33e446f47ce3ec87e7b8e9ca72308823a5a37953eca2ad5ab3a58d2ac68",
+      "finding": "mismatch",
+      "note": "Olive front with split projections and stepped parapet replaced by brown flat wall.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "3f4f85ec6d54924395987b64f92eccc22131a4252aaf45109e3b79fb5b622322",
+        "note": "Front is now khaki. Parapet and paired projections remain flat."
+      }
+    },
+    {
+      "id": "0047613",
+      "segment": "8788000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-07-14",
+      "source": "9ff5c4e16b4c875693bc87bafdaabaa8302d30122e4caa98233f67ca56d09104",
+      "yaw": 2.0294801,
+      "photo": "a67762526268381d83879ee75c10dbb4f61c8f103c277a117d9b684810e1e61a",
+      "model": "77f66292f8c2d8ee13620243ffc450dc415389602a5acbda32321240cdbfacf3",
+      "finding": "partial",
+      "note": "Blue garage frontage and muted row along hill edge, contrast low on right.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "e4daf4387df931cdaa5072b89fbbd4c234750bbfa8fc71fbe22f665145d9de18",
+        "note": "Blue front is clearer. The ground floor needs twin garage doors."
+      }
+    },
+    {
+      "id": "0145911",
+      "segment": "10301000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-12",
+      "source": "a17d706fe12c4cb729302f5b94ebf30f894134b5fbd704f7fa6a81b8b990f907",
+      "yaw": 0.9104543,
+      "photo": "14c621ce7b35c22e949f04b38b0cb612386e5457956aa33bfe5a3c15202c6a47",
+      "model": "d2c3061ab96542dd67cc8a00f2f3c71c774db6f40c0c6a91ccae82c05c5ec885",
+      "finding": "mismatch",
+      "note": "Light off white gable over garage on sloping street missing from tan model.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "b4c23f9331b696e85d0278439340b92a2e2eb708d0648f1ebd6975b15004b1f6",
+        "note": "Much paler wall. No gable or garage at this address."
+      }
+    },
+    {
+      "id": "0131071",
+      "segment": "1478000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-14",
+      "source": "bf735d85aef113025eab7a7e4cb49b40d4347db86e1a484271d68b18920dff28",
+      "yaw": 0.007806,
+      "photo": "557c44bcc5d82ac558f586d07c5b1281fc6c6c1e138e399b45f0c1f1fd784ac9",
+      "model": "a779902142697dffcff5bc2f5613e86f98d1b4a7619314947da4a237e7d75a82",
+      "finding": "mismatch",
+      "note": "White projecting front with two clusters of narrow windows and inner stair replaced by dark flat wall.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "ef78f832a075c6d5dadc151d65a9549ca505e73bb46e6615f00f0373756930bc",
+        "note": "New tint is too blue in shade. Missing stair beside projecting front."
+      }
+    },
+    {
+      "id": "0131705",
+      "segment": "3721000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-10",
+      "source": "d7aef627d931013774fb4ef832f7c0726cd258e5564fc54146326298d729838e",
+      "yaw": -2.662612,
+      "photo": "b6b109fc4ee64a156d72f03d3d71d78295383b505aa9e0e2b36ac18ede0834f3",
+      "model": "e5ed97468cb5df9e959dd1d30a128097900dd7f9622d53818080deb245a96cd3",
+      "finding": "mismatch",
+      "note": "Turquoise upper block with small garage and metal gate rendered as brown box with red door.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "2ac5558b39759708d0756efb5d93a6bee5e797ff3e019f5a363a31e57c7a2cfd",
+        "note": "Turquoise evident around windows. Red door and missing garage still wrong."
+      }
+    },
+    {
+      "id": "0093679",
+      "segment": "756000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-12",
+      "source": "9f739e86a3bcbd4bce54c594352c7f7997d94cddd1c1c9aa9224ca5b46e14e79",
+      "yaw": -0.0496039,
+      "photo": "4ebdd60ac1db36a326542daf8f6f0f498480987a428453fe68cc1e49d04037a8",
+      "model": "eb563372ff61377cdb860d008931bc25662a486c80ca6e74ea075e5bf1cc5eff",
+      "finding": "mismatch",
+      "note": "Blue upper house with narrow staircase next to garage appears green-gray with windows to grade.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "bddc73d39dd460bf7b64a252e9d385b19532a1e4062e3ee9403a097f0d47a399",
+        "note": "Blue paint visible on both sides of tree. Stair and garage are absent."
+      }
+    },
+    {
+      "id": "0087123",
+      "segment": "844000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-14",
+      "source": "bc511d6f4d5f9f813d24d1406035ba4bd202218b5d0d371f5b6831138f3ad49f",
+      "yaw": 0.1755376,
+      "photo": "029dcef2e3728b9328a0be6ad5937080f3ad185308c91da0f5993797d7e5076d",
+      "model": "bc46bf7d5945f19eaf12127670fd9ecc0f24654cd261212ead1f63cb31c16227",
+      "finding": "mismatch",
+      "note": "Light blue stepped house with projecting bay behind garden replaced by dark plain box.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "b5735ed0231e7e66d6e4bb5d15228481b66fbcef660abaf88b1b3c3b2b719f7f",
+        "note": "Blue now on left. Lower garden wall and setback missing."
+      }
+    },
+    {
+      "id": "0098799",
+      "segment": "3006000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "87f736d9f29f9eb7634ded0535dd17e1fb44ea7b14e7e0eb4f4ebfde098474dd",
+      "yaw": 0.0828719,
+      "photo": "117352062e91180ade20fe3fef8a3e7e5ad3c4f1d0e07654a1d4d274c5015aa0",
+      "model": "d137f26948a3da7979aed028448c515750b17d9bebb8c3872c8b1dd6990b782b",
+      "finding": "mismatch",
+      "note": "White and gray projecting window rooms above garages with straight stair between are absent.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "d5737bb7fe9fb8de11741126609e1e8f478887bd63699e49be430be2f4dc9a06",
+        "note": "Gray blue sampled in shade. Stairs and garage openings still missing."
+      }
+    },
+    {
+      "id": "0170516",
+      "segment": "5981000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2021-08-12",
+      "source": "f3ef81019e8af150a4f3558fc8cd6c1aab3182ef50592b5d75a57f59c26c92e4",
+      "yaw": -1.9156671,
+      "photo": "baab2c03c31b3a842ac5292b6523c15f4b5a2a4880e2b162c96ac0dc189dabfa",
+      "model": "a952a2597b28555984cc5ee7ffacc9647e5a539191cab725c2f98577a63e647a",
+      "finding": "partial",
+      "note": "Pale wall and exposed parking at right opposite dark wall. Camera down road behind cars.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "65125a02772c392fac68f34f8e2a08165ae830515597d487ee4e9b5e358901bc",
+        "note": "Parking side mostly blocked by other buildings. Pale wall visible along lane."
+      }
+    },
+    {
+      "id": "0033666",
+      "segment": "1582000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-12",
+      "source": "a76e6b4b7ebcb9bfbc19e85d7fce15f83f4ba11773d4b80601573207a0c21951",
+      "yaw": -0.2916526,
+      "photo": "456ac9283614536d41f11d8deaba3bcf1d81531f17b6f65f5cbd58360c6db482",
+      "model": "0df172d4c824be1bca50b1f0a1e2ddccb1b043a55b95fec10a4828560e69f0eb",
+      "finding": "mismatch",
+      "note": "White gabled school front with paired entry, tall windows and pilasters missing beside vacant green area.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "b2b4367adebe70327538951f02e4b7e09635b599a663e3c09f47038b70ace9a5",
+        "note": "Light front now behind trees. Gable, pilasters and entries still absent."
+      }
+    },
+    {
+      "id": "0064254",
+      "segment": "3933000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-06",
+      "source": "7f3c1d30e28193f874f5dd52ad87d308926693045106345ecf0c6c6ec89b114c",
+      "yaw": -1.1399818,
+      "photo": "f1e4245648ce900e3deb75cc3c0d0d9a144692c0be9a6f458c62a70306e7e06a",
+      "model": "0a63f86da29309b33a5b6100d1abd98732047cf1a4eebb1e3d15d1a72df45ef7",
+      "finding": "mismatch",
+      "note": "Cream curved tiled bay with deep garage and long stair rendered brown with red door.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "303ee69cf713d2170eaa93e5988907a24f4ef7b7db6b51dee4144f2ecfad93f3",
+        "note": "Pale plaster closer. Circular bay and garage remain missing."
+      }
+    },
+    {
+      "id": "0146576",
+      "segment": "1455000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-06",
+      "source": "4d513191f80352e759dbdccdd492964ab233f34a87f10ed9e3e86e834b7c1057",
+      "yaw": -1.8746311,
+      "photo": "7e6f99e751dc43cbcf57249465cd0f99b937af1da28cc5226912e08fe1a2de48",
+      "model": "94e82b70aee3192ec85c97038a301a6dc3f6f117d9dc7911bee2d21184e97cfb",
+      "finding": "partial",
+      "note": "White gable and neighboring rounded projection with pedimented entrance partly hidden in game.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "cab5c65947251214acee565557105825256d13ab8f69e4988776c73a4a154bf2",
+        "note": "White wall front partly obscured by tree. Gable missing."
+      }
+    },
+    {
+      "id": "0071136",
+      "segment": "7013000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "70789fb3038723f4245b82db671d5604b6babbf536f368e4674574e77c0e6679",
+      "yaw": -3.0475283,
+      "photo": "dd9137aeb8453346f5b4d7b522256f45d304dc3ae285def0e844216ec6cb7cdd",
+      "model": "a1281a5818fb55fff37d3f6b575a4a6bbd007dc2444270bb43061e7842ad0085",
+      "finding": "mismatch",
+      "note": "Pale peach face over paired arch openings on narrow lot replaced with dark windows behind tree.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "ae5e191b6706236d6705dfab0b7c0e0453c7600489d9678df49535d7fb34aae1",
+        "note": "Upper floor behind tree looks too green. Side gap remains and double arch missing."
+      }
+    },
+    {
+      "id": "0158766",
+      "segment": "1032000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-24",
+      "source": "8f28367f4680f1cb74d32957cf3d89bb4089335a3d9b25db15ea38195ac6f2e3",
+      "yaw": 1.767527,
+      "photo": "b5b195b7e290b23fb1602ea77f538ac9713183b71e80471668d3ab18d410a4bc",
+      "model": "1a0189ab6df6caeb648de800597a23764801b73b342fa30df4a977611c9a3881",
+      "finding": "mismatch",
+      "note": "Three vehicle doors below gray white wing with inset stair and landing missing.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "fb8e03558e33f196e667f89dfb06ae63330e7474fbd26cef9af18e8c3522d51b",
+        "note": "Light front at lane slightly blue. Missing garages and offsets."
+      }
+    },
+    {
+      "id": "0021817",
+      "segment": "495000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2021-08-03",
+      "source": "4f58da0860d15c459176f231f5863f5043a874e140dbbb3c029c6a811cc7c89b",
+      "yaw": -0.0620679,
+      "photo": "6e1349f720751ac2a645b1bbc94a2f0441c5859b27299e390e04c8010965cb29",
+      "model": "22eac37a401e1ad4b2bbb7064025df8d70ac81a23614f99a3cda201cc505ba7c",
+      "finding": "mismatch",
+      "note": "Stacked cream projecting windows over brick base appear as dark flat brown front.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "a028ee590e6cff93f3a162220c7026f21e7244e3b3f987e718cb846b8032485f",
+        "note": "Cream walls visible around flat windows. Brick base and angled bay absent."
+      }
+    },
+    {
+      "id": "0117484",
+      "segment": "1892000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-13",
+      "source": "82963aa782c9e69e826e54cdf7a2c6704f75219b6579970a4dfb984cf1fefd7c",
+      "yaw": -0.3132759,
+      "photo": "59dcd1ecdb9e994653448733f06353ba07c1881e57934a69d81e64d58726e358",
+      "model": "c6a72d4349b942cee8dc953a79098efe8c833a2f198e30ea407b3868308e9d89",
+      "finding": "mismatch",
+      "note": "Gabled individual garage houses and wood trim above paved slopes replaced by darker block.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "2a1edc19b6fca3cde791f58c7c35c2284191f2945614dc5b9fdec4f8d811d3d9",
+        "note": "Pale front matches neighbors better. Garage and gable missing."
+      }
+    },
+    {
+      "id": "0108294",
+      "segment": "13020000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-27",
+      "source": "8f6e2efee35d366e3b0a5e27b5c89fdff56c495b254d62b98afd8395dc94d313",
+      "yaw": -0.0215967,
+      "photo": "ad742a692c60c662ef5bf231d7067f799395ff4938fa1afda0307a64471bad59",
+      "model": "4499477234559251052df3d5f67b2bec541b892c0daa196e81a48bae760e8d84",
+      "finding": "mismatch",
+      "note": "White stepped parapet over two white doors with red tile band missing from dark modeled facade.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "52829f55fa98c2416f625a27f447efb22e5fdb734573326766f9629c7c11f5bd",
+        "note": "More neutral front. Still flat without tiled lip, stepped parapet or paired garage."
+      }
+    },
+    {
+      "id": "0018129",
+      "segment": "8016000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2021-08-03",
+      "source": "f406ddbe2e479499e662cd4b4c46eabe72d2dcd276ab9ed2ffbe65d46593dd4f",
+      "yaw": 2.7193618,
+      "photo": "d73f9438d9d2bb17a2c8c9211883d2345f97527571ac430c19a619d9481a7b65",
+      "model": "c61c4a4fce6963630e86b24fa73fc1ea0f04b58172df84a236bffec1e3dad47f",
+      "finding": "partial",
+      "note": "Light corner apartment seen across crossing near utility poles, darker corner rendered on near side.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "a51ebee446c09138f895944bb34ae8d058a9a4427c9ce1daa8268ef9108bd13b",
+        "note": "White corner block across intersection is now clearer. Corner shape still angular."
+      }
+    },
+    {
+      "id": "0038779",
+      "segment": "6845000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-07",
+      "source": "96faa7214d3b5f9782a6d55724ccd418b8ff0fa0351f4a18a00f7b140973d85d",
+      "yaw": -0.6839606,
+      "photo": "c81ea82ce09308b206efb3742d9a87c19cfcec62059f423f620f71e6f5e0ace7",
+      "model": "7492e0a7ab119f3bfcf17ce6ae2a0938b3a05ddc4a0e68334efb1dbfe393f655",
+      "finding": "mismatch",
+      "note": "Salmon peaked home among shrubs with elevated main floor represented by dark flat building.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "6a6cb43f211f250eeaab42a13012f2bb7499f0ba24665b01e37c277775fb55fd",
+        "note": "Pale pink visible. Bare sidewalk and flat roof differ from shrubs and tall gable."
+      }
+    },
+    {
+      "id": "0130068",
+      "segment": "2000000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-13",
+      "source": "8d7d77d7a9c08222204c7c760a8516fd838426e1a0e0b0db2b9603f0c6598c7f",
+      "yaw": -0.1869988,
+      "photo": "2ae6fbc917c5f282cf20f5cf585537fa652b21011c5a8c008d4c453919588abd",
+      "model": "8f6e8f7b3973973b1ffcbda6ebf8f001f60ca7806db47a2917f9603ff5417093",
+      "finding": "mismatch",
+      "note": "Yellow curved bay and tile lip over deep garage appear as flat brown wall.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "84070abbc3ca1ff292d4eb5191455605133554711af696cc4a1c1ef503511ef5",
+        "note": "Yellow better. Paneled garage visible below flat wall where upper bay should project."
+      }
+    },
+    {
+      "id": "0073032",
+      "segment": "5967000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-14",
+      "source": "2f18c2342ec0f404968c39244908b803bade4b4969234894cf5ea471c9133a0c",
+      "yaw": -0.3935142,
+      "photo": "59194a183fec3fda2fb055b59912987d405534c32d0e96abbdec5cd3a72cbff5",
+      "model": "080d7b660871ed3cf7b7f00bb67b5f5927ac2236614fbf136ea4ac3c97d32973",
+      "finding": "mismatch",
+      "note": "Paired near white upper projections over twin entrances and garage missing from dark box.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "854863628a9151e556a17142b9f271a50dc0911b13e095bc4f6f9cb66a4a45b7",
+        "note": "Lighter block and pale garage. Missing tiered bays and adjacent stairs."
+      }
+    },
+    {
+      "id": "0152995",
+      "segment": "6969000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-07",
+      "source": "ea0f2e1c5271521e5a3f9e540e4e96cf5b8daba4307cb534c7ac45286ee29b98",
+      "yaw": -1.6082079,
+      "photo": "28fd5679dd94dca26867318117d6faac9133c279037bd162e44d946b745a2e02",
+      "model": "a6b3be13d7ead40349675680892b9d57eeb62462bd01ed401b316653479280d1",
+      "finding": "mismatch",
+      "note": "Small pale cottage with low gable at back of driveway appears dark and at curb. Tan bay in front belongs to a different structure."
+    },
+    {
+      "id": "0050626",
+      "segment": "12371000",
+      "baseline": "a48045c9c0f98c1d17798a34b2d2720c81e46ca5",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-10-12",
+      "source": "fba03b8ac74f12160478b83e2b5a8d519744731c900f69e776ae6f3df6fc731f",
+      "yaw": -2.8316715,
+      "photo": "9507e8a5f8743eb2806852b6cad239f2515cc3e5c006c5f931eaeca56ba03df2",
+      "model": "bfc03e7118a1be1c0641eac6e3a0e68f5eff96e31f5e169e6628866c5a52a72a",
+      "finding": "mismatch",
+      "note": "Pink window projection over matching paneled garage replaced by dark box with inset white strip.",
+      "recheck": {
+        "revision": "masked-paint",
+        "model": "ed092d7e629d10bbfde9adde21684b55e0750303013ac6163f8882e5fbb9b4a0",
+        "note": "Pink tone close on two walls. Flat face lacks raised window and garage."
+      }
     }
   ]
 }

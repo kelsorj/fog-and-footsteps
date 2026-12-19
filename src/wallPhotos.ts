@@ -1,4 +1,4 @@
-import { addSwatch, loadSwatches, type WallPaint } from './wallTones'
+import { addMaskedSwatch, addSwatch, loadMasked, loadSwatches, type WallPaint } from './wallTones'
 import type { Mask } from './vehicleMasks'
 import { palaceLots } from './palaceSite'
 import { replacesFacade } from './skylineSite'
@@ -12,6 +12,7 @@ export type Attribution = {
   date: string
 }
 export type Face = Attribution & {
+  license?: string
   w: number
   h: number
   a: Point
@@ -32,6 +33,7 @@ type Review = { catalog?: Pack; excluded: Record<string, string[]> }
 
 export type PhotoMarker = { revision: string; audit?: string }
 export type Audit = {
+  manifest?: string
   version: number
   revision: string
   checked: number
@@ -101,11 +103,18 @@ export async function loadWalls(state?: WallState, includePaint = false) {
     }),
     state ?? readWallState(),
   ])
-  const [report, samples] = await Promise.all([
+  const [report, samples, masked] = await Promise.all([
     readAudit(marker, survey),
     includePaint ? loadSwatches(marker) : undefined,
+    includePaint ? loadMasked(marker) : undefined,
   ])
   const paint: WallPaint = {}
+  const reserved = new Set<string>()
+  if (masked && samples) {
+    for (const key of Object.keys(samples)) reserved.add(key.split('-')[0])
+    for (const replacements of Object.values(reviewed.catalog ?? {}))
+      for (const key of Object.keys(replacements)) reserved.add(key.split('-')[0])
+  }
   const catalog: Pack = survey.catalog
   const held = new Map<string, Held>()
   for (const [blockKey, faces] of Object.entries(catalog)) {
@@ -128,6 +137,8 @@ export async function loadWalls(state?: WallState, includePaint = false) {
         continue
       }
       if (samples && report) addSwatch(paint, blockKey, id, edge, face, samples, report, reviewed.excluded)
+      if (masked && report && !reserved.has(id))
+        addMaskedSwatch(paint, blockKey, id, edge, face, masked, report, reviewed.excluded)
       if (!rule && !reviewed.excluded[key]?.includes(face.photo)) continue
       const entry: Held = held.get(id) ?? { blockKey, p: [face.a, face.b], edges: [], reasons: [] }
       entry.edges.push(Number(edge))

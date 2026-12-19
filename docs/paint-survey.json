@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "manifest": "d5924ab1330487be56c8940748bb002421e03d7232dd965c1985514f22a13089",
+  "revision": "1797628783228181608",
+  "audit": "0ff23713b280526613b54d3d5d58de52c6b2d4df2a531dae9eda6a961fe82473",
+  "panels": 103893,
+  "checked": 86697,
+  "overlap": 11128,
+  "medianOverlapDifference": 0.33,
+  "newWalls": 19258,
+  "newBuildings": 17450,
+  "medianStripDifference": 1.33,
+  "withheldTextures": 17162
+}

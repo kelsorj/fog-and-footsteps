@@ -116,3 +116,123 @@ test('Released colors stay traceable to the screened source catalog', () => {
   assert.equal(fragments, report.kind.fragment)
   assert.equal(ids.size, report.buildings)
 })
+
+test('Masked paint requires matching licensed evidence and ignores invalid or unavailable inputs', async (t) => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { loadMasked, addMaskedSwatch } = await server.ssrLoadModule('/src/wallTones.ts')
+  const marker = { revision: '2', audit: 'abc' }
+  const face = { photo: '1', license: 'CC-BY-SA-4.0', a: [0, 0], b: [6, 0] }
+  const entry = ['1', 0xffeedd, 28]
+  const data = { ...marker, version: 1, manifest: 'ef', colors: { 'a-2': entry } }
+  const request = t.mock.method(globalThis, 'fetch', async () => Response.json(data))
+  assert.deepEqual(await loadMasked(marker), data)
+  assert.equal(await loadMasked({ ...marker, revision: '1' }), undefined)
+  assert.equal(await loadMasked({ ...marker, audit: 'xyz' }), undefined)
+  request.mock.mockImplementation(async () => new Response('', { status: 404 }))
+  assert.equal(await loadMasked(marker), undefined)
+  request.mock.mockImplementation(async () => {
+    throw Error('Offline')
+  })
+  assert.equal(await loadMasked(marker), undefined)
+
+  const get = ({ rule, source = face, manifest = 'ef', sample = entry, excluded = {} } = {}) => {
+    const paint = {}
+    addMaskedSwatch(
+      paint,
+      'tile',
+      'a',
+      '2',
+      source,
+      { ...data, colors: { 'a-2': sample } },
+      { manifest, hidden: { 'a-2': rule } },
+      excluded,
+    )
+    return paint.tile?.a
+  }
+  assert.deepEqual(get({ rule: ['1', 'traffic', 'fragment'] }), [
+    { edge: 2, a: face.a, b: face.b, rgb: entry[1] },
+  ])
+  for (const rule of [
+    ['1', 'geometry'],
+    ['2', 'traffic'],
+    ['1', 'unknown'],
+  ])
+    assert.equal(get({ rule }), undefined)
+  for (const sample of [
+    ['2', 1, 14],
+    ['1', 0, 30],
+    ['1', -1, 40],
+    ['1', 0x1000000, 30],
+    ['1', 42],
+    ['1', 42, 13],
+    ['1', 42, 101],
+  ])
+    assert.equal(get({ sample }), undefined)
+  assert.equal(get({ manifest: 'old' }), undefined)
+  assert.equal(get({ excluded: { 'a-2': ['1'] } }), undefined)
+  assert.equal(get({ source: { ...face, license: undefined } }), undefined)
+})
+
+test('The delivered paint adds new buildings without bringing withdrawn textures back', async (t) => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { loadWalls } = await server.ssrLoadModule('/src/wallPhotos.ts')
+  t.mock.method(globalThis, 'fetch', async (path) => new Response(readFileSync('public/' + path)))
+  const { paint, catalog, audited } = await loadWalls(undefined, true)
+  assert.ok(audited)
+  const report = read('docs/paint-survey.json')
+  const data = read('public/world/wall-paint.json')
+  const audit = read('public/facades/audit/' + data.audit + '.json')
+  const original = read('public/world/wall-tones.json')
+  const prior = new Set(Object.keys(original.colors).map((k) => k.split('-')[0]))
+  const { excluded } = read('public/facades/reviewed/reviewed.json')
+  assert.equal(data.manifest, audit.manifest)
+  for (const key of ['audit', 'revision', 'manifest', 'version']) assert.equal(data[key], report[key])
+  let walls = 0,
+    hidden = 0,
+    retained = 0,
+    active = 0
+  const unique = new Set()
+  for (const [tile, faces] of Object.entries(read('public/world/photos.json').catalog)) {
+    for (const [key, face] of Object.entries(faces)) {
+      const [id, edge] = key.split('-')
+      const applied = paint[tile]?.[id]?.find((x) => x.edge === Number(edge))
+      if (applied && original.colors[key]) {
+        assert.equal(applied.rgb, original.colors[key][1])
+        retained++
+      }
+      if (!data.colors[key]) continue
+      const [photo, rgb, support] = data.colors[key]
+      assert.equal(photo, face.photo)
+      assert.equal(face.license, 'CC-BY-SA-4.0')
+      assert.ok(!prior.has(id) && !excluded[key]?.includes(photo))
+      assert.ok(Number.isInteger(support) && support >= 14 && support <= 100)
+      assert.ok(Number.isInteger(rgb) && rgb > 0 && rgb <= 0xffffff)
+      unique.add(id)
+      walls++
+      if (applied) {
+        assert.equal(applied.rgb, rgb)
+        active++
+      }
+      if (audit.hidden[key]) {
+        assert.ok(!audit.hidden[key].includes('geometry'))
+        assert.notEqual(catalog[tile]?.[key]?.photo, photo)
+        hidden++
+      }
+    }
+  }
+  assert.equal(walls, Object.keys(data.colors).length)
+  assert.equal(walls, report.newWalls)
+  assert.equal(unique.size, report.newBuildings)
+  assert.equal(hidden, report.withheldTextures)
+  assert.ok(active > 19000 && retained > 13000)
+})

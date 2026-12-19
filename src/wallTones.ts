@@ -43,6 +43,65 @@ export function addSwatch(
   sources.push({ edge: Number(edge), a: face.a, b: face.b, rgb })
 }
 
+// Segmented samples are an independent supplement. They never make a
+// rejected image eligible for display or change an existing color.
+type Masked = {
+  manifest: string
+  colors: Record<string, [photo: string, rgb: number, support: number]>
+}
+
+export async function loadMasked(marker: PhotoMarker): Promise<Masked | undefined> {
+  if (!marker.audit) return
+  try {
+    const response = await fetch('./world/wall-paint.json', { cache: 'no-cache' })
+    if (!response.ok) return
+    const data = await response.json()
+    if (
+      data?.version === 1 &&
+      data.audit === marker.audit &&
+      data.revision === marker.revision &&
+      typeof data.manifest === 'string' &&
+      data.colors &&
+      typeof data.colors === 'object'
+    )
+      return data
+  } catch {
+    // Paint is optional. Leave the original wall collection available.
+  }
+}
+
+const allowed = new Set(['traffic', 'obstruction', 'structure', 'fragment', 'sky', 'street'])
+export function addMaskedSwatch(
+  paint: WallPaint,
+  tile: string,
+  id: string,
+  edge: string,
+  face: Face,
+  samples: Masked,
+  audit: Audit,
+  excluded: Record<string, string[]>,
+) {
+  if (samples.manifest !== audit.manifest || face.license !== 'CC-BY-SA-4.0') return
+  const key = id + '-' + edge
+  const pair = samples.colors[key]
+  if (!Array.isArray(pair) || pair[0] !== face.photo || excluded[key]?.includes(face.photo)) return
+  const [, rgb, support] = pair
+  if (
+    !Number.isInteger(support) ||
+    support < 14 ||
+    support > 100 ||
+    !Number.isInteger(rgb) ||
+    rgb <= 0 ||
+    rgb > 0xffffff
+  )
+    return
+  const rule = audit.hidden[key]
+  if (rule && (rule[0] !== face.photo || rule.slice(1).some((reason) => !allowed.has(reason)))) return
+  const lot = (paint[tile] ??= {})
+  const sources = (lot[id] ??= [])
+  sources.push({ edge: Number(edge), a: face.a, b: face.b, rgb })
+}
+
 const matches = (a: Point, b?: Point) => b && a[0] === b[0] && a[1] === b[1]
 
 export function paintSample(lot: Building, sources?: Source[]) {

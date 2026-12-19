@@ -44,6 +44,9 @@ test('Misplaced vehicle, dumpster, storefront and street sign photos stay exclud
     ['0101942-2', '502213089231087'],
     ['0139273-1', '1160639456438313'],
     ['0149992-2', '1143507914991715'],
+    ['0152995-2', '2047580859263073'],
+    ['0130659-0', '718498259946427'],
+    ['0032832-2', '5898440466880951'],
   ])
     assert.ok(excluded[wall]?.includes(photo), wall)
 })
