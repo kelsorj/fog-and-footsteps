@@ -18678,6 +18678,132 @@
         "model": "b51a8a665ac0eabb1282663dde5c2a7a852db13c4cfa6d7955c36349fe1fcc9a",
         "note": "Rear and east roofs now meet at right angles behind a projecting lighter tower cap. Brown roof is warmer than image. Distinct beds and a low cover fit within the courtyard."
       }
+    },
+    {
+      "id": "0002322",
+      "segment": "3736000",
+      "width": 91,
+      "photo": "b8ec2c3be997b0d975205acb49248569c5247c5d27342975d4223670d352ffa1",
+      "outline": "c5c7142306cb8210a11cc8a2d7a48f0c64644c1c4d08e11c5c77d4465fde2e97",
+      "model": "4b37cc73be1bec1cba819395e98119c4b5c9880ea0037c3086e2de316ddb0ad9",
+      "note": "The pale warehouse has a narrow offset strip along its southeast side. The game follows the outline with one unbroken level roof.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "1f48a93e1cc21ea95861cb94ecaf2390f97d0830c00c8e633b51a3dc7072b61d",
+        "note": "Shallow ridge now runs across the long hall with the right pitch continuing into the notched strip. The relocated palm on the apron is gone."
+      }
+    },
+    {
+      "id": "0130235",
+      "segment": "11465000",
+      "width": 26,
+      "photo": "40d6eeaa3ddaa4d49f78c4e02d5bf44b4e618b4c3cac6790170409215bb769be",
+      "outline": "9328b24dd2167134cba46be230807eb36f60fc97359505dc8bbbe710f79e0fde",
+      "model": "0f9e5d14423ab7c0101930d6242d2aae3bce998267f403b7a1137416bfc104be",
+      "note": "The white-gray rectangle and the small front recess both register. The narrow projecting edge and corner shadows are unclear.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "3e404839e3ee53234feaedbc23e1246e5940aac25820cd546fe9449669490646",
+        "note": "The short pale fascia projects toward the sidewalk beside a separate right stair. The roof still appears more beige than the aerial."
+      }
+    },
+    {
+      "id": "0113108",
+      "segment": "1953000",
+      "width": 27,
+      "photo": "b2dbfada3b866c1d245e4fe51e8762531e8d09a3d23bab246d00411544f9e50b",
+      "outline": "c77041d81e822fee1ece2e6d0f3b543520b24b19ef60fdb74f10b8f44d51542a",
+      "model": "12e44ecc552f921a74c6cf7e03ac82a59f8db86f9d2f2a381b3129ea8df617b6",
+      "note": "The long northern arm and two steps down the east side roughly follow the aerial. The projecting garage rises to the full height of the house.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "3895b74658067aea1d8e33bafe4404215786267d22f6f13fe9bb1c0054abb124",
+        "note": "The garage roof stops below the long parapet. The rear steps remain separate and the projection starts back from the old outline."
+      }
+    },
+    {
+      "id": "0112977",
+      "segment": "1953000",
+      "width": 25,
+      "photo": "5eb0efe656950f5b742eaa6ff8acb7227846ef0d2e1dc26d58e2aa289bef3636",
+      "outline": "8da74bf652bfd6d6a6213a3049783e66035bcc8e0133c28facbf2c04d8615a8e",
+      "model": "7eb438b5d1ac99c5a432b39bff37610f11689e1e60d6b524c2795f9b48f73606",
+      "note": "The dark tan covering in the game differs from the pale patch with several raised sections. The return at the front is a single high wall.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "fc4432f178b53551b7b2622f09e4fa477198878a9749fe947f6b71bb4d217b0a",
+        "note": "A small dark saddle and cross stair replace the full height at the leading edge. The roof now reads pale gray, still missing the raised structures behind."
+      }
+    },
+    {
+      "id": "0140408",
+      "segment": "1953000",
+      "width": 24,
+      "photo": "a49236be1a26143ab98184d0b981b451a675a239140b3384fc691377bb50469b",
+      "outline": "e812a8d11420f1256ffba2f07ba5c36a5c01168409ecd8e46b9b9dc4cec191c2",
+      "model": "5c48a2aec4e0d3be6ece6019317d8da2451d0b782df26f335d4d835df0c6ebae",
+      "note": "A darker band crosses the front third in the aerial while the game is uniformly flat and has a very narrow front ledge.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "f173fd14fde5c76f20de0da2b9c1617509accddf1ba4d0b25b8b9d8ca93e1be2",
+        "note": "The two pitches stop before the rear wing and the red exterior stair is distinct at the south edge. The extent of the main pitch is approximate."
+      }
+    },
+    {
+      "id": "0124772",
+      "segment": "11465000",
+      "width": 28,
+      "photo": "3c2a38c7d5f85f0da4fe5aeb2972465a05e78dcb754e3e88becc3191eea8e921",
+      "outline": "ff35771d7e569369a2026a9019bb77bccf6bd7fa63d416da1082737b22330639",
+      "model": "d245a38d4a4999b58b1b57901c740cd8eda2c53ebc548e6bb9d7e5dbf4daee3a",
+      "note": "The narrow rectangle sits between lighter roofs. The mottled gray in the game is fairly close but the projecting upper room has no profile.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "75cc7b57b4b300589da328c99996dfdc39ac3acd1ff8e0153de77d2a4ef65352",
+        "note": "A short red fascia and a stair now interrupt the rectangular outline. The broad gray field remains fairly uniform."
+      }
+    },
+    {
+      "id": "0127900",
+      "segment": "11465000",
+      "width": 26,
+      "photo": "feb8d1e6f134d8249040fa51223f6ed3e74f5cde382597bee448a8559ae97acb",
+      "outline": "1a4f53db7533623a229386abf3c11ab004703292712eb3e014e520079bf2ebd6",
+      "model": "e9b90647aa7e83d73e5ea5d260d056d5c10a970ddc8235cfa6ad0e84e124cb31",
+      "note": "The roof reads darker than both adjacent lots in each image. A game tree overlaps the front notch and the small gable is absent.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "088ad5962c1facdde8b6af63883e4e21248a2b3206ff7a4568e84aadf5f9d599",
+        "note": "Tree is clear of the tan projection and the short pitched section shows between flat roofs. The rear is lighter than in the aerial."
+      }
+    },
+    {
+      "id": "0126181",
+      "segment": "11465000",
+      "width": 29,
+      "photo": "eba794014d366a38b506127c4c4d3680a58ecbf34d072d561a06f3610da5f85e",
+      "outline": "68b23502b2d421f0ec4bc936d51a908439686c6aa9ce3822d0e48b7a0c993ded",
+      "model": "53d8f353ec97883f50bd90a4f4720d4ab828621910b074a92af7c5491b4e9561",
+      "note": "The back corner adjoins the low square outbuilding. A rectangular top covers the site in the game, missing the short peak along the street.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "ba65b0ca5eb166bfa2f509a50ce2dff3bc5c33561035fa8f99f91dd0f1e05312",
+        "note": "A short saddle covers only the overhanging room behind the stair. The rear corner remains clear of the detached square."
+      }
+    },
+    {
+      "id": "0129679",
+      "segment": "11465000",
+      "width": 27,
+      "photo": "aaafa954932bcf107fcf8b30262eaec7c2d81acec7fce14a36b71eba11645bb8",
+      "outline": "0be163926c3b08d7ca977d022cdbc6a303821fb160bc1227ea4497efe9234273",
+      "model": "b9b0493007e7ea838d663f59058c0a9565ce15f5803db06b63848854624b4f65",
+      "note": "The light roof and jog at the southeast corner register. The whole ledge by the stair is the same height in the game.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "4c7f5eafb1a45e0a94466de1c7bc183428377e76c436850db8d374b13b06d419",
+        "note": "The small front projection now sits apart from the right stair and stops below the roofline beyond. The back corners remain close to their original locations."
+      }
     }
   ]
 }

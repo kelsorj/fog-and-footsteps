@@ -176018,7 +176018,12 @@
       "photo": "6b42d40608fe36f85766242fa81a8411450008766d7e8fd9b5dc7ea41484401f",
       "model": "2de846bd08fc62417fe2228449be8c07449262653963a64ce207502d540e6007",
       "finding": "mismatch",
-      "note": "Green projection beside purple gabled entry has dark narrow apartment windows instead of wide slider and garage."
+      "note": "Green projection beside purple gabled entry has dark narrow apartment windows instead of wide slider and garage.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "bf02c0f875304ca46aa0eec193f401ef3ca86960e2dc580d0c4b3050ff444685",
+        "note": "The pale green garage is now lower than the main house. The white lights and the stair descending across the front are separate from the lavender gable."
+      }
     },
     {
       "id": "0037519",
@@ -176265,6 +176270,462 @@
         "revision": "wall-tones",
         "model": "8c4e6047ccb31c41d85ff2a7794b748eb3c78b529cb1e490431903a04e648bca",
         "note": "Greenish pale wall visible right of the tree, still a flat cap instead of paired hips."
+      }
+    },
+    {
+      "id": "0112977",
+      "segment": "1953000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-12",
+      "source": "e84b62f6f598b1dd92b84c5e4bd4c96f9f5649a4cf37ccc2c1fd4ea9c9491781",
+      "yaw": -0.1864242,
+      "photo": "7ab533e1e10507700deed89fb14af28beea1e50097900ca19047c4d5c26f5f64",
+      "model": "309c9cad841120133cd16a766b7ccd54f9e834e95665af38f2c21dcfed151640",
+      "finding": "mismatch",
+      "note": "The lavender projection has a diamond pair above the black garage. The game stretches the stair wall onto the projection and puts the next gable on the return.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "8516db57a1100d0374c9eb1184e06b3e8d06abd3920c673ff3eed62ecb6d8e4c",
+        "note": "The diamond panes sit beneath a single gabled room with the tiered parapet behind. The former second gable now belongs to the adjacent tan wall."
+      }
+    },
+    {
+      "id": "0140408",
+      "segment": "1953000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-13",
+      "source": "c2b19b38aaf2977b851be8b31c4b5569225dfac4a6ce4d9eb67f3eb9a21f4210",
+      "yaw": 0.201283,
+      "photo": "da05ebb1f2ef7573c6739c7ae177d3aa0d4a7b63ba82f472f1e1e5aa93babc25",
+      "model": "59647154d29221b9115d3a87f72b705889c3a1b8965a318ac30dba7ff41b21c4",
+      "finding": "mismatch",
+      "note": "The buff house with a small front gable, divided window and red stair comes out as a brown apartment with dark rectangular windows.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "4947d80de0f20d9fc7b9144cc64329fe0354781fb1c469997040912c0f985ca0",
+        "note": "The red flight and buff cheek walls stand to the right of the pink garage and the house has both a porch peak and an upper peak."
+      }
+    },
+    {
+      "id": "0002322",
+      "segment": "3736000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-10-08",
+      "source": "66457d3386662f2c53649b3c6077e638113aada506d0c2bb315abf6058e5aed0",
+      "yaw": -1.1567662,
+      "photo": "a21594d48eb723e899f9ae57c2dce414ae7e1f23398c06a3ee9b9d886c5cbca4",
+      "model": "d3fcb3823176c5a9d2c4701c111e1e97e9bd72cf17850425b47429e24acb724f",
+      "finding": "mismatch",
+      "note": "Despite parked trucks the hood above the short shutter and corrugated green end wall are visible. Windows and a door fill the game end wall.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "442877484e5d70c4bfe1b577fcfe79da4e89278b61fc5e8706b07980ff39a1cd",
+        "note": "The short hood now projects above a shutter and the wall has vertical ribs. The gap beyond the extension and the neighboring block differ."
+      }
+    },
+    {
+      "id": "0130235",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-19",
+      "source": "cc86da9065237093d3da16368a9c3e9d4ad3f4fea807648a390add432680c0f3",
+      "yaw": 2.51915,
+      "photo": "c77d3f3f90cb55ce31a08b5ec1f11312a3f5f8705c53cd947630ae77544ad699",
+      "model": "58b2fa8c7c80ad8d999573a350b385dc960f5fee7c684eeb92f209556a7b945d",
+      "finding": "obscured",
+      "note": "The comparison camera is against the wall. The upper front and outside stair in the photo cannot be checked in this render.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "424e344c04119f7f713a7b589bbab634ce88561c4b40f745356cb2df5879c2a3",
+        "note": "The camera is under the adjacent overhang and cannot show the row from this position."
+      }
+    },
+    {
+      "id": "0113108",
+      "segment": "1953000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-13",
+      "source": "7f93fa9eb3231c75a5ecdae16974ccecd5202ee38a03d39ba79c017167e7bff2",
+      "yaw": 0.4141451,
+      "photo": "e87b90317c483f42041533515fe769f8fa7e2d7ce54f0f40a7502f81ca942841",
+      "model": "a016060f43a9620543c0523684afa17afe285fd72557c596e6420c3b62ee9ee7",
+      "finding": "mismatch",
+      "note": "The solid green stair cheek slants down towards a white door. Two stacked rows of brown-framed windows replace it.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "10fca5fee4cea1e3894d688bf283af9a42b8d2c42b5ad4c49cc7c842068e0d13",
+        "note": "The cross stair and divided windows now meet the lower room. The garage is white and the lavender windows stay to the right."
+      }
+    },
+    {
+      "id": "0112977",
+      "segment": "1953000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-13",
+      "source": "33a847bd5fd06da8f85e5d7e518ec0a59f53177c75cbe3066193be08c7653ede",
+      "yaw": 0.0641184,
+      "photo": "15828008a0bb6364cf018bf9d4dab18ef79c1ebc646b0496424aa6ecefba9f87",
+      "model": "f8f4ce36b43eb1ef255c56658a482e9d33a2b599fe8d3a288ace18827e63d7e1",
+      "finding": "mismatch",
+      "note": "The two black-framed upper windows span a continuous lavender wall. A pink garage from next door appears below the second window instead.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "d62668e8d4a84498b181872d061e356ca90de0f3992686aeb7760f45b8fc3381",
+        "note": "The pink stepped cornice now spans the dark garage and side door. Planting in front is simplified."
+      }
+    },
+    {
+      "id": "0140408",
+      "segment": "1953000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-12",
+      "source": "b9a8a16cce9a183e7097ee09a7597e4251ad0b867eaaea8e564a80be76d2647d",
+      "yaw": -0.1105921,
+      "photo": "74c5c112c16d2a8fa4d8e15507057d1e969a3eed50e93aed993b1e4097d00ecd",
+      "model": "c7f6e5f23a12142d65f0452a17d3d4a6188c123cab99e3f1906e76824687334b",
+      "finding": "partial",
+      "note": "The tree cuts across the gable and red steps. Just the edge of the game wall is visible at left.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "2d7e39e44f0f47eba1136c2fae2f167e333b893230811dac9f7c245032ade82f",
+        "note": "The south side of the tan house is visible with a stair and cream side panels. Only an edge was visible through the foliage in the photograph."
+      }
+    },
+    {
+      "id": "0002322",
+      "segment": "3736000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-10-08",
+      "source": "32bac68d7ea8dd52824c83298ea554caba2e45250566f2c50394268c472ff450",
+      "yaw": -0.8249325,
+      "photo": "6680894dcadb10299fbfbe32622d9f40627caef66c9b1f087af877565f920c1b",
+      "model": "e8fbbb2abf81ea77cfc02e6a2eb8311a6e181c8368f4f978f53afd867fa34b8a",
+      "finding": "mismatch",
+      "note": "A narrow red service door stands left of two tall corrugated shutters. Residential windows and a tree cover the opening in the game.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "90e5a0b35c5754a2e6402861d4003afc0acdb280bad43614e53d601f5398b480",
+        "note": "Both tall shutters now share the lamp and small red band above. This game angle looks several meters farther right than the left service door in the photo."
+      }
+    },
+    {
+      "id": "0130235",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-19",
+      "source": "ba73105d800798fbcf09ac536a01dad870aee22263db5b2e56b688cf1a42b528",
+      "yaw": -1.0705639,
+      "photo": "c13d923787432ee0ada0afd6dce19c612fa1f0e9f2057350b3ea71e4a29a2bbf",
+      "model": "13d0e479fefbb26df801dcae16711732a8488c07c0dcfb2f6c6b23839235c7cf",
+      "finding": "partial",
+      "note": "The small green peak and next blue projection are visible in the distance. There is little detail at that angle.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "a90ebef042cb96621794e2b556eba2dbb53bc35da7fd666f573e8a540512b9e0",
+        "note": "The green gable and blue rooms are now on the correct side of the tracks. The view looks along the row and is too oblique for door details."
+      }
+    },
+    {
+      "id": "0113108",
+      "segment": "1953000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-13",
+      "source": "4da2a6cff62b3a2e67359a43184c4f7c6d0c35e04e2b5b89ddfbb5d22403a0cd",
+      "yaw": 0.50358,
+      "photo": "5b890a30ec9b7a271c76fa472850cbf346521d57525c8dd117eea304accf09ab",
+      "model": "366c7f1fe88fadd5a5b9a5f82a8397c14a0680e904592e961a25194a92e0c996",
+      "finding": "mismatch",
+      "note": "A white garage has a ribbon of patterned glass at the head. The game shows a pedestrian door and two full levels of windows.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "9b8c41da35e8103d2482911f77a12fca212529aefa6124773a8b84d8c125ffe4",
+        "note": "The small white garage lights and wider sliding windows are now visible. The tiled path and the house on the left are still generic."
+      }
+    },
+    {
+      "id": "0140408",
+      "segment": "1953000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-13",
+      "source": "5a2e6f87cec7aa5e199a3d590866d3fac93e2648104369055cc92b2435d2b7ed",
+      "yaw": -1.0576396,
+      "photo": "45adde711eaddb71f48a2e947ae364f67fae8564bcba018ce79c557accf4bbfa",
+      "model": "6812413cd56cfce8ab19a1b9ca4ff67e3294b122198b1e88390cf8e1ed012baf",
+      "finding": "obscured",
+      "note": "Foliage, parked cars and the oblique angle hide the garage front in this view.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "c88361ca0a752aad7fe25a7295fb128de52b29bc3da939850456e90e49369519",
+        "note": "Only the upper edge of the tan gable can be seen beyond the corner. The tree and adjacent walls hide most of the lower front."
+      }
+    },
+    {
+      "id": "0002322",
+      "segment": "3736000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-10-08",
+      "source": "99d7d559412677958c108968046aa7e03b0017681acee575569829efeb8b7f17",
+      "yaw": -0.8687216,
+      "photo": "16ec2873d273ced35622c621ea0620314cfacc32a1751658e803f36f7e259aeb",
+      "model": "e5addd8f78d7d3d91a97d8e960cb39597f75ca6fb3f1aa8c9b4bcf37e7a8409b",
+      "finding": "obscured",
+      "note": "Truck body fills the comparison and hides the loading wall.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "18561d2c50cf06df67ceaa980197dffd58462932d9bb485ea678dc5bbb4c1e2a",
+        "note": "The left fire door now stands between the lamp and shutter. Comparison with the truck side cannot validate the wall beyond."
+      }
+    },
+    {
+      "id": "0130235",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-09-19",
+      "source": "bd6bafa748bcf5c2d16eb3fc692317addaa7770b4005035405a8427fced7957b",
+      "yaw": -0.9842476,
+      "photo": "080b739257e8792d6f40ce9d9a7412c22b1c2312cc25b7dd780ea536e6fe6cf9",
+      "model": "df65bdaf49de8a78be0762825f11e9c1ec88f2944b2157a3e97b88d38becdc1f",
+      "finding": "partial",
+      "note": "A small peak and white trim are just discernible above the green wall in the distance. Doors are too far away.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "94d0480cd4a97184eca0301e2599b4177c0d7b038ba4c4ac928c8548a15c3eb3",
+        "note": "The green and blue projections are present and the gable is short. Road, poles and neighboring walls still differ."
+      }
+    },
+    {
+      "id": "0140408",
+      "segment": "1953000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-09-13",
+      "source": "6b2b94bb1d3a2325eb6e548ae66af8044cc5f2fb6f5201f9290254bb183209b9",
+      "yaw": -1.1569375,
+      "photo": "533ccdd13a957be884ae93a31e7dd2c3ebc97583190954c76390c0480a326d73",
+      "model": "edf148dba53e7b57bedff54cd0c931a37fe4cf532bed6a22f1ea1777ba988584",
+      "finding": "obscured",
+      "note": "The tree over the red steps hides almost the entire house.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "9621cdfe322c0a33db74a55c11dc2b8682d940e8caafc9a56d44f9eed6750123",
+        "note": "The gable just peeks above the foliage. This distant approach cannot establish a garage match."
+      }
+    },
+    {
+      "id": "0124772",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-19",
+      "source": "4eecb5dc2ffd04b951cf6149c521e43fdec914a7eeca1ff4471a31a21f772cf9",
+      "yaw": -2.2602195,
+      "photo": "f02d47bace1ea828fccc7f36ce8532d127a146003be0e55fedac868a9b9fe230",
+      "model": "9331a42306867a40084f53dd2d5dcf9f79d00e4eb36f5edb9248eda6bf358c73",
+      "finding": "partial",
+      "note": "The two blue fronts with red garages sit to the left of the gable in the photograph. The camera centers farther along the row than the model.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "6ab6503fa0e6c67b1f50e8951623f2760e1614aa2bdd21819a1210667d8cc8c7",
+        "note": "The two red garages are now distinct. The camera position puts the darker blue house in the center instead of the small tan gable."
+      }
+    },
+    {
+      "id": "0127900",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-19",
+      "source": "a83f75fea3bb3f595ee550036f74b32bac6fc3c0d30da19e4b09866addbca46e",
+      "yaw": -1.9058222,
+      "photo": "a97081c396a790ae301c42f6a7f8ee5603a84433d09d3b5034af5be0b7aac245",
+      "model": "c9884a5d503a63ce9649c42adc1744a0b3457b228fcc60b144df90cc85cc966f",
+      "finding": "mismatch",
+      "note": "The view shows two projecting blue rooms and red garage doors. A tree and a blank inset panel interrupt the row in the game.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "1f1c1db38f3467c9bb78b83bd9a09e4e3de669a055d8a5969e324b17fe2e56b8",
+        "note": "The unobstructed tan garage and its shrubs appear beyond the blue stair. The photograph points toward the blue houses farther along the street."
+      }
+    },
+    {
+      "id": "0126181",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-19",
+      "source": "770fcaf4b64b5ed2485ea2d0cd9465b5591213dc7ee234379f9887ce1b0d92a7",
+      "yaw": -2.8062394,
+      "photo": "095d8d96a7dd38ec45ddd7c478fbf6c70664a874dac8c035af175a95d2e73f11",
+      "model": "3d1a1baacc4ae4911cebeccd4be4259fe947e4634c7fa7f8dca85411299ca93d",
+      "finding": "obscured",
+      "note": "Camera points too far left at the blue siding and stone base of the corner building.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "ed7034c5ca53de931261424d09ed2e3a1529410d9d80ce121d9fe40d881c6cce",
+        "note": "The single green garage sits below the vented gable. The old corner next door remains generic and this particular photograph points toward it."
+      }
+    },
+    {
+      "id": "0129679",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2016-09-19",
+      "source": "a859ca19c5fe51d770bfca5be98a6f5a83bd2c8b086711b55c7771d11a3d589d",
+      "yaw": -2.2940173,
+      "photo": "3534dad30eb9d013dd3dcae8d686ed8a2d235b8ffa572dbe3572b64bc5f6797e",
+      "model": "674e3edacbb3797cdb648b48196aed1be0dc89d1edf57318e01ee3d4307523b5",
+      "finding": "mismatch",
+      "note": "A full height rectangle fills the stair gap between the light blue wall and the tan peak. Later in the row the narrow balcony is clipped.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "cad4c52d87b5e6bce62de23970c6f11a953f6f49278f4cd27034f5a5997c9142",
+        "note": "The pale projecting room has its own rail. The reference camera falls closer to the preceding gable than this render."
+      }
+    },
+    {
+      "id": "0124772",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-19",
+      "source": "b9335b450b136ff71d305815bccd197f4eb466615631b9729e9468e7c355c1af",
+      "yaw": -3.0540987,
+      "photo": "acc5be407ea09f83cdf39967ad3ca5613e5bc34f2e4fa45758fc121b2254a3ef",
+      "model": "1bf674a5c3e844212bda4ea954df8b062e03492196d1ed7010d7bc962444997e",
+      "finding": "mismatch",
+      "note": "There is a red pedestrian door below a bright blue projecting room next to the green gable. The model shows a white garage under three separate windows.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "a2404a926dd42801246d786613e74e79d5cf85cc0c1d71bd7ce1b59b220e6cb1",
+        "note": "Green gable now precedes the red entry and garage in blue. The stair and garage are no longer in the same plane."
+      }
+    },
+    {
+      "id": "0127900",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-19",
+      "source": "7d82c1e71e2ea97db1fcc5c1a227e121268cc70e8255ad005dc40a0387c53ec7",
+      "yaw": -2.8481731,
+      "photo": "76e0067fdc7703c44d0f9f3ce221c7f8d5d0f5e850843ccf385f8cbbb24f23ed",
+      "model": "bb2b89c4584855258b1020bafad965801baba0ac9532ee6b89ee4791f91025fb",
+      "finding": "partial",
+      "note": "Only a slice of the gable beyond the pale blue room is visible behind the steps. The game places the photographed section farther left.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "5425171d55da67ede39c56304586d2aa3c6b64f677555cc091c9f889778b5e5d",
+        "note": "Both blue projections are visible beyond the stair and tan garage. The camera offset still places the tan peak closer than in the reference."
+      }
+    },
+    {
+      "id": "0126181",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-19",
+      "source": "9bd13c9e31e080d899b69e5281333eaae15087bb3f6d523a7818bcdda62f3064",
+      "yaw": -1.9117244,
+      "photo": "1277118db45e04f4a55b0b16d5dc0b163e16bff7d23a22d0ca28bbfa0a2eaf93",
+      "model": "8c933cf6eb586473ca67fb5b9c47448e7f9d277705e96476c088d919d0e87aff",
+      "finding": "mismatch",
+      "note": "The green gable and garage left of the bright blue stair are missing from the corresponding part of the row.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "373cd0d4bbce9f4f8cea5fbf04580934e7c6595869dbef965ec8761dbd35c3bf",
+        "note": "The approach shows a single vented peak before the paired blue projections. Corner, planting and paint saturation differ."
+      }
+    },
+    {
+      "id": "0129679",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-09-19",
+      "source": "f5234efc329b651f935672f5297193599d6169cabfe192bc41de4e2f52dce198",
+      "yaw": -2.7116105,
+      "photo": "30aebf2a4ecf9115beb51f4c51543a5c904aa441c96b53f66d860754ddf3a195",
+      "model": "67a8d41e66d4c8d521a302a26de5b5ca508a6cc08e38ce6a3b7a353528215171",
+      "finding": "mismatch",
+      "note": "The cream projecting room with a narrow railing stops short of an outside stair. The game shows a cropped stair on a solid wall.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "a1e606d5307ecf7b53bf9aa4f24f3449114acdb6d6209cfd85be2740bbd1ea63",
+        "note": "The rail and door are now on the projecting cream room and the right stair is separate. The next lot still repeats part of the frontage."
+      }
+    },
+    {
+      "id": "0124772",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-19",
+      "source": "3499cb6e0cea7c9ae1b0ab894b50daf10b85d7d4b50f01af8211716213f65dd3",
+      "yaw": -2.0128962,
+      "photo": "2d19613c6ac0c1aeadb82bc3175d9d7f3e8d658343000e1339b2781d7df9dbd4",
+      "model": "26eace3f5c8241efc63e40e58b3625573c3c318473238dfa037e34afbb4bd9f2",
+      "finding": "obscured",
+      "note": "View shifted left to the corner and green gable with just a trace of blue at the right edge.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "72733f6f9c979cd64cdf2e9c6514398d2f30f9c4343c581a3e8e3974f98b5add",
+        "note": "The blue stair is at right beside the green garage. The original comparison looks farther towards the blue corner building."
+      }
+    },
+    {
+      "id": "0127900",
+      "segment": "11465000",
+      "baseline": "25f9e09b230d69a4a293c271652a1751faa5864a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-09-19",
+      "source": "7f40ef75abd54e4c11981f62f5f6e5d220e0ebe22fc5038dc4a7ea6de3f62000",
+      "yaw": 2.8526923,
+      "photo": "974d5c2a2dae96fd77eeeff478214f258dffcf9ba2b07307a419a6e9868ce101",
+      "model": "d7016c6343cbffe6eeda59278ae555eaa8180af11d1b3f39fa146d79013534fe",
+      "finding": "obscured",
+      "note": "The camera looks the length of the street beyond the house and trees break up the outline.",
+      "recheck": {
+        "revision": "street-fronts",
+        "model": "ae8832ac0109d9752aa393c76d13aa48e37a85204a8fbe5c954ea5f794162567",
+        "note": "The projecting rooms are small in the distance. This angle still looks past the row."
       }
     }
   ]

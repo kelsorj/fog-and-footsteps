@@ -1,4 +1,5 @@
 import { zephyr } from './zephyr'
+import { streetFronts } from './streetFronts'
 import { judahBuilding, judahPalm } from './judah'
 import { lawtonCourt, lawtonCuts, westLawton } from './lawtonWest'
 import { lawtonBuilding, lawtonDrives } from './lawton'
@@ -512,6 +513,7 @@ function architecture(
         moragaCorner(batch, item, near) ??
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
+        streetFronts(batch, item, near) ??
         judahBuilding(
           batch, item, near, entry.owned,
           near && id === '0000934' ? { walker: world, colliders: entry.colliders } : undefined,
@@ -1076,6 +1078,11 @@ export class CityWorld {
                 santiagoTree(key, x, z) &&
                 riveraTree(x, z) &&
                 (key !== '-24_9' || !judahPalm(x, z)) &&
+                // Check both the raw Carroll planting and its sidewalk relocation.
+                !(x === 413.2 && z === 7751.9) &&
+                !(x === 411.2 && z === 7753.9) &&
+                // The shrubs flank the San Jose garage. The original trunk cut into the overhang.
+                !(x === -5081.2 && z === 7904.4) &&
                 // The western bay and center garage occupy these two Moraga sites.
                 !(x === -5580.6 && z === 3107.8) &&
                 !(x === -5571.7 && z === 3107.8) &&

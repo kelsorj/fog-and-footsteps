@@ -1,0 +1,66 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { test } from 'node:test'
+import { createServer } from 'vite'
+
+const read = (file) => JSON.parse(readFileSync('public/world/' + file + '.json'))
+
+test('Carroll, 43rd and San Jose keep the measured projections when approaching on foot', async (t) => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { Batch, Elevation, Wall } = await server.ssrLoadModule('/src/geometry.ts')
+  const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+  const bytes = new Uint8Array(readFileSync('public/world/relief.bin'))
+  const terrain = new Elevation(
+    read('index').grid,
+    Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
+  )
+  for (const [tile, id, top] of [
+    ['1_30', '0002322', 12.52],
+    ['-35_2', '0113108', 33.83],
+    ['-35_2', '0112977', 33.65],
+    ['-35_3', '0140408', 34.49],
+    ['-21_31', '0126181', 107.68],
+    ['-21_31', '0124772', 106.95],
+    ['-21_31', '0130235', 106.34],
+    ['-21_31', '0127900', 106.91],
+    ['-21_31', '0129679', 105.86],
+  ]) {
+    const lot = read(tile).b.find((b) => b.id === id)
+    const parts = []
+    for (const near of [false, true]) {
+      const b = new Batch(terrain, {})
+      const build = (item) => streetFronts(b, item, near)
+      assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
+      assert.equal(build({ ...lot, p: [[0, 0], ...lot.p.slice(1)] }), undefined)
+      const sections = build(lot)
+      assert.ok(sections.length > 1, id)
+      assert.ok(Math.abs(Math.max(...sections.map((part) => part.top)) - top) < 0.001, id)
+      for (const group of b.surfaces.values()) assert.ok(group.xyz.every(Number.isFinite))
+      for (const group of b.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
+      for (const part of sections) assert.ok(part.top > part.base)
+      parts.push(sections)
+      const check = (edge, u, d, y) => {
+        const w = new Wall(b, ...lot.p[edge], ...lot.p[edge + 1])
+        const [x, , z] = w.pt(u, 0, -d)
+        assert.ok(Math.abs(measuredRoof(lot, x, z) - y) < 0.001, id + ' at ' + u + ',' + d)
+      }
+      if (id === '0002322') {
+        check(2, 17.7, 14, 12.52)
+        check(2, 37, 10, 10.25)
+        check(2, 37, 28, lot.base)
+      }
+      if (id === '0113108') {
+        check(6, 1.5, 1.8, 29.26)
+        check(6, 1.5, 5, 33.01)
+        check(6, 1.5, 0, lot.base)
+      }
+    }
+    assert.deepEqual(parts[0], parts[1], id)
+  }
+})
