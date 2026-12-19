@@ -1,3 +1,4 @@
+import { moragaCorner, moragaDrives, moragaPlan } from './moraga'
 import { noriegaCorner, noriegaPaving, stationDrives } from './noriegaCorner'
 import { noriega, onNoriega, noriegaHome, noriegaDrives } from './noriega'
 import { libraryGrade, libraryPaving } from './ortegaLibrary'
@@ -266,6 +267,7 @@ function groundTexture(
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
   const garageDrives = x === -6250 && z === 3000 ? noriegaDrives
+    : x === -5750 && z === 3000 ? moragaDrives
     : (x === -7250 || x === -7500) && z === 3250 ? driveways : undefined
   if (garageDrives) {
     garageDrives(block.b, ([a, b], [u, v], width) => {
@@ -495,6 +497,7 @@ function architecture(
       : pierBuilding(batch, item) ??
         taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
+        moragaCorner(batch, item, near) ??
         noriegaHome(batch, item, near) ??
         noriegaCorner(batch, item, near, entry.owned) ??
         ortegaCorner(batch, item, near, entry.owned) ??
@@ -1031,6 +1034,9 @@ export class CityWorld {
                 this.waterfront.keepTree(x, z) &&
                 santiagoTree(key, x, z) &&
                 riveraTree(x, z) &&
+                // The western bay and center garage occupy these two Moraga sites.
+                !(x === -5580.6 && z === 3107.8) &&
+                !(x === -5571.7 && z === 3107.8) &&
                 // The 2016 and 2019 Pacheco views show the trees uphill in the garden.
                 !(x === -5375.6 && z === 4185.8) &&
                 !(x === -5377.3 && z === 4190.3) &&
@@ -1043,6 +1049,10 @@ export class CityWorld {
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
+              if (key === '-23_12') {
+                const plan = moragaPlan(lot)
+                if (plan) return [plan]
+              }
               if (key === '7_14' || key === '2_-7') {
                 const pier = pierPlan(lot)
                 if (pier) return pier
@@ -1134,6 +1144,8 @@ export class CityWorld {
           driveways(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -6250 && z === 3000)
           noriegaDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
+        if (x === -5750 && z === 3000)
+          moragaDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -6250 && z === 3500) garageCuts(cut)
         // Forecourt entrances on both sides of Ulloa and Claremont.
         if (z === 4750 && (x === -6000 || x === -5750)) {

@@ -183,6 +183,13 @@ def bake_buildings(buildings, counts, district, grid, info):
         b["id"]: {**b, "p": np.asarray(b["p"]) @ [[c, s], [-s, c]] + sloat["origin"]}
         for b in sloat["wings"]
     }
+    # The western section on Moraga spans a gap in the source outlines.
+    moraga = json.loads(Path("src/moragaPlans.json").read_bytes())
+    for lot in buildings:
+        site = moraga.get(lot["id"])
+        if site and lot["p"] == site["source"]:
+            lot["p"] = site["p"]
+            lot["moraga_top"] = max(section[2] for section in site["sections"])
     # Fit a rotated box to each actual exterior ring. Shrink very concave lots
     # to limit overlaps. Store one transform per building, grouped by tile.
     for start in range(0, len(buildings), 4096):
@@ -226,6 +233,8 @@ def bake_buildings(buildings, counts, district, grid, info):
                 # One skyline box per lot. The booth sits above the east
                 # stand and would exaggerate the height of all ten rows.
                 top[i] = lot["base"] + site.get("overview", site["height"])
+            elif "moraga_top" in lot:
+                top[i] = lot["moraga_top"]
             elif lot["id"] in flat:
                 px, pz, sides, original, level = flat[lot["id"]]
                 if lot["p"][0] == [px, pz] and len(lot["p"]) == sides and lot["top"] == original:
