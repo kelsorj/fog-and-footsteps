@@ -119757,7 +119757,16 @@
       "photo": "6c502d9ab0dff237bbf77b759506f17ebd59541957e42d6c7e7147296e6f507c",
       "model": "f4805028296bc856b55f343fc574420f9f55811782558e54a1ed2402a115c518",
       "finding": "mismatch",
-      "note": "The photo shows a gray low roof, railing above a white garage and steps through a garden. A large crop of another house including a yellow road sign covers this frontage in game."
+      "note": "The photo shows a gray low roof, railing above a white garage and steps through a garden. A large crop of another house including a yellow road sign covers this frontage in game.",
+      "recheck": {
+        "revision": "pacheco-3",
+        "model": "1206b67a640edb78baf515cbf7f1402200128f48a17053220416cf02e68fb8da",
+        "note": "The September 2016 view from across 15th also covers the red-trimmed house on the left. Both garage doors and the terrace rail replace the misplaced warning sign. The roof edge and gate are simplified.",
+        "photo": "3257552833a4056adedebe2d029e70e1e8c87c41bfa7eb6110c96b383bf15313",
+        "date": "2016-09-14",
+        "source": "acf84358581487c615d0ebe93bc632e12a55df6e1ee5de364d7c78807384f101",
+        "yaw": -0.2151701
+      }
     },
     {
       "id": "0108698",
@@ -121148,7 +121157,12 @@
       "photo": "3257552833a4056adedebe2d029e70e1e8c87c41bfa7eb6110c96b383bf15313",
       "model": "a199ca0a4f926ea40d0ff0c5257b6a851189328089e4664797721167c177b810",
       "finding": "mismatch",
-      "note": "Yellow warning sign in photo is stretched onto game wall. Two garage doors are truncated beside missing long staircase."
+      "note": "Yellow warning sign in photo is stretched onto game wall. Two garage doors are truncated beside missing long staircase.",
+      "recheck": {
+        "revision": "pacheco-3",
+        "model": "1206b67a640edb78baf515cbf7f1402200128f48a17053220416cf02e68fb8da",
+        "note": "The gold house now has paired doors under a shingled bay. Separate stair treads rise beyond the hedge. Buildings at the top of the hill are still generic."
+      }
     },
     {
       "id": "0111712",
@@ -121839,7 +121853,12 @@
       "photo": "489b51278ccd365cf2deb74680b05a6e22b4b17740d617908c74675ef18c81bd",
       "model": "4dfaef65e58a7d59112000a9ab21b781c650315d0a814c9acf3504338605bab6",
       "finding": "mismatch",
-      "note": "Shuttered projection above open garage replaced by a crop spanning only adjoining walls."
+      "note": "Shuttered projection above open garage replaced by a crop spanning only adjoining walls.",
+      "recheck": {
+        "revision": "pacheco-3",
+        "model": "2df59bfe8d50324aba7e52f9bf163ca1c0730e6de21c26002224d5917460daa0",
+        "note": "The pale middle house has a garage pair and a narrower bay between the red and gold houses. Both doors are modeled closed."
+      }
     },
     {
       "id": "0106704",
@@ -121853,7 +121872,12 @@
       "photo": "3bc7fd3b6306e920572008975ad44c5aba4f34939cc6e3009197583be32998d0",
       "model": "39954388c9adad5e7dfc8117a91906c9a7ea568bdc3f8503eb99ffc7081e564d",
       "finding": "mismatch",
-      "note": "Garage pair and whole upper bay in photo reduced to a giant crop of lintel and door tops."
+      "note": "Garage pair and whole upper bay in photo reduced to a giant crop of lintel and door tops.",
+      "recheck": {
+        "revision": "pacheco-3",
+        "model": "bbdf74e8e69f2487c4ef0365b8b80eae7ec6a905bc737e090e97e2bb083e46da",
+        "note": "Both paneled doors and the lower bay are visible. The door pattern is simplified and the small street number is omitted."
+      }
     },
     {
       "id": "0111712",
@@ -122404,7 +122428,12 @@
       "photo": "9c1b7957dd69e5c9d679b7c3908c5a81152cbe49da2ed3c0026248febfb27e8a",
       "model": "f4d1ab4a509c487bf6155c70659e2a9a64d7f90e6375f8f17a86f629effc6a8b",
       "finding": "mismatch",
-      "note": "Red-trimmed corner, iron gate and adjacent garage appear as a blank lower wall and misplaced fence crop."
+      "note": "Red-trimmed corner, iron gate and adjacent garage appear as a blank lower wall and misplaced fence crop.",
+      "recheck": {
+        "revision": "pacheco-3",
+        "model": "22df53109643d40e36bcdfcb88438005cc4c6c795cfecdf78bbc6463875af4bb",
+        "note": "The red and pale houses now stand separately. This camera frames the center garage more than the red one. A red gate and a recessed doorway are visible at different entries."
+      }
     },
     {
       "id": "0106704",

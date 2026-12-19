@@ -93,6 +93,9 @@ const quintaraViews = new Map<string, View>([
   ['0089866', ['46th Avenue · dormer and chimney', -9119, 3585]],
 ])
 const pachecoViews = new Map<string, View>([
+  ['0110316', ['Pacheco · red terrace', -6173, 3631]],
+  ['0108698', ['Pacheco · paired garages', -6184, 3646]],
+  ['0106704', ['Pacheco · Mandalay steps', -6187, 3657]],
   ['0081859', ['Sage house under the trees', -5366, 4186]],
   ['0105934', ['Clipped gable and timber bay', -5369, 4195]],
   ['0020275', ['Terrace above the garage', -5370, 4207]],

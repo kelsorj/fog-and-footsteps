@@ -441,6 +441,13 @@ for line, parallel in crossings:
         if np.linalg.norm(a - b) < 0.94 * part.length:
             continue
         marks.append([*a, *b, int(parallel)])
+
+# The last ten metres of the survey line cross the level intersection.
+# End the steps and their rails at the first riser above the sidewalk.
+for name, _, line, kind in walkways:
+    if name == "Mandalay Ln" and kind == "steps" and len(line) == 2 and line[-1][0] == -6176.1:
+        line[-1] = [-6165.95, 3660.1]
+
 data = {
     "source": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",
     "roads": roads,

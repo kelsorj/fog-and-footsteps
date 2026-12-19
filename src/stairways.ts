@@ -44,8 +44,9 @@ export function stairways(b: Batch, paths: StreetData['paths'], west: number, no
     if (kind !== 'steps') continue
     const [x, z] = path[0]
     const mosaic = name === 'Moraga St' && x >= -6225 && x < -6157 && z > 3028 && z < 3037
+    const mandalay = name === 'Mandalay Ln'
     const wood = (name === 'Filbert Steps' && x >= 570 && x <= 653) || name === 'Harry St'
-    const tread = wood ? 0x967354 : name === 'Greenwich Steps' ? 0xaa7358 : 0xb9ae9e
+    const tread = wood ? 0x967354 : name === 'Greenwich Steps' ? 0xaa7358 : mandalay ? 0x857e73 : 0xb9ae9e
     const rail = wood ? 0x624b38 : 0x384c49
     const within = (u: number, v: number) => u >= west && u < west + 250 && v >= north && v < north + 250
     const points: Point[] = mosaic ? [path[0], path[path.length - 1]] : path
@@ -70,15 +71,15 @@ export function stairways(b: Batch, paths: StreetData['paths'], west: number, no
         const rise = Math.abs(top - bottom)
         const h = Math.max(bottom, top) + 0.065
         b.box(tread, u, h - (rise + 0.38) / 2, v, run + 0.004, rise + 0.38, width, yaw)
-        if (wood || name === 'Greenwich Steps') {
+        if (wood || name === 'Greenwich Steps' || mandalay) {
           const lip = Math.sign(top - bottom) * (run / 2 - 0.017)
           b.box(
-            wood ? 0xb9946d : 0xd8a57a,
+            wood ? 0xb9946d : mandalay ? 0xddd7c3 : 0xd8a57a,
             u - ux * lip,
             h - 0.011,
             v - uz * lip,
             0.039,
-            0.031,
+            mandalay ? 0.055 : 0.031,
             width + 0.01,
             yaw,
           )
@@ -113,7 +114,13 @@ export function stairways(b: Batch, paths: StreetData['paths'], west: number, no
           const cap: V = [u, h + 1.02, v]
           if (within(u, v)) {
             b.post(rail, u, h - 0.46, v, 1.48, wood ? 0.094 : 0.049)
-            if (prev) b.rod(rail, prev, cap, wood ? 0.095 : 0.059)
+            if (prev) {
+              b.rod(rail, prev, cap, wood ? 0.095 : 0.059)
+              if (mandalay) {
+                const edge = ([x, y, z]: V): V => [x - uz * side * 0.17, y - 0.89, z + ux * side * 0.17]
+                b.rod(0xb5afa2, edge(prev), edge(cap), 0.23, 'matte', 'box')
+              }
+            }
           }
           prev = cap
         }

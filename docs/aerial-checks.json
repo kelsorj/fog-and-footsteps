@@ -10799,6 +10799,48 @@
       "outline": "d5e26cc8370fbbf01f3c8f5aaaa5afdb91a8ae043aa546258bfef2694ee73737",
       "model": "3bfbe4798d8fa7f894fed2e63a6a853300118818d94f9508742c50e0f4c26c26",
       "note": "Small tan patch west of dark seam by larger roof. No clear independent roof edges."
+    },
+    {
+      "id": "0110316",
+      "segment": "10089000",
+      "width": 24,
+      "photo": "27efdf37043ae2c00b2ac3431017948a36ffc36dbe9cba9a54b0086503a4b01f",
+      "outline": "4ac7969c8f72c353ac443a21643e5ceb0180dce2e55f7ec2c50788a7264b0e7d",
+      "model": "ba6302f04addfec92f70d75fdd31d86ab5b02f4d4c7316a53601bc25ce506ad2",
+      "note": "The northern roof is dark gray, with a pale strip on the west. The original model has a single high deck over the garage.",
+      "recheck": {
+        "revision": "pacheco-3",
+        "model": "37d2e26f258567ce6f772f50e430c27c4a65e63e6278b110f7509f50e4636a34",
+        "note": "Dark upper roof and lower pale garage now step around the entry. The small light roof feature is unresolved."
+      }
+    },
+    {
+      "id": "0108698",
+      "segment": "10089000",
+      "width": 24,
+      "photo": "c720c950a137600edcb67a5520e40c0e78bd035862f19ece0cc55455fc946c7e",
+      "outline": "e35b0603c41fbb84586bf0f69958eef9dd81d484b12ccca22d037a2fbefa9847",
+      "model": "36a5fa50e9767c64632758a236befa9a29496e07e892d38a4419f88fa5874460",
+      "note": "The light middle roof has two dark bands. The original game roof covers the garage and the rest of the house at one height.",
+      "recheck": {
+        "revision": "pacheco-3",
+        "model": "479dc7f9255e3d3a4c5f3436374f50121e63c512a54efbcfe2455671d6537af2",
+        "note": "The light roof sits behind a lower garage. The dark stripes in the aerial view are not identified."
+      }
+    },
+    {
+      "id": "0106704",
+      "segment": "10089000",
+      "width": 24,
+      "photo": "553a7120e6638deb899e7062a67d26f281d1be160a85e2154877fd8dde3a8a8c",
+      "outline": "8ffc16f5b31b29ecbafaf37becbcb5108e92cf6a2f462346f66eaf67af75546a",
+      "model": "5155b864a457dc80607251fada517ddaed1642b6a2277102926178db8c42b93b",
+      "note": "A warm tan roof at the south end faces the steps. The model has no height break at the garage.",
+      "recheck": {
+        "revision": "pacheco-3",
+        "model": "4bcc02694e26f1052e2e66c2c63830ba830abe5f206e9c61f9f5267f52031ca3",
+        "note": "A separate lower garage deck and the upper tan roof are visible. The slope of the adjoining garden is approximate."
+      }
     }
   ]
 }

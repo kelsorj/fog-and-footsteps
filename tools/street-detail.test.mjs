@@ -695,3 +695,20 @@ test('Street review includes updated ground plans and excludes superseded survey
   assert.ok(access[2].some(([x, z]) => Math.hypot(x - 2355, z - 6155.4) < 0.2))
   assert.ok(atlas.streets.includes(access[2]))
 })
+
+test('Pacheco leaves a sidewalk outside the garages and the Mandalay steps end above the intersection', () => {
+  const { roads, details } = tile('-25_14')
+  const [, width, leg] = roads.find(([n, , p]) => n === 'Pacheco' && p[0][0] === -6160.87)
+  const path = details.paths.find(([n]) => n === 'Mandalay Ln')[2]
+  const dist = ([x, z]) => Math.min(...leg.slice(1).map(([u, v], i) => {
+    const [a, b] = leg[i], dx = u - a, dz = v - b
+    const t = Math.max(0, Math.min(1, ((x - a) * dx + (z - b) * dz) / (dx * dx + dz * dz)))
+    return Math.hypot(x - a - dx * t, z - b - dz * t)
+  })) - width / 2
+  assert.ok(dist(path.at(-1)) > 1.5)
+  const houses = json('world/-25_14').b.filter(({id}) => ['0110316', '0108698', '0106704'].includes(id))
+  assert.equal(houses.length, 3)
+  for (const house of houses) assert.ok(house.p.every((p) => dist(p) > 1.6))
+  assert.deepEqual(atlas.streets[atlas.names.indexOf('Mandalay Ln')], path)
+  assert.ok(atlas.streets.some((p) => p.some(([x, z]) => x === leg[1][0] && z === leg[1][1])))
+})

@@ -19,5 +19,8 @@
   "0048819": { "street": "Pacheco", "x": -6526, "vertices": 6, "height": 6.14 },
   "0164759": { "street": "Pacheco", "x": -6526.39, "vertices": 4, "height": 3.72 },
   "0074650": { "street": "Pacheco", "x": -6520.86, "vertices": 6, "height": 9.13 },
-  "0066933": { "street": "Pacheco", "x": -6516.28, "vertices": 4, "height": 7.75 }
+  "0066933": { "street": "Pacheco", "x": -6516.28, "vertices": 4, "height": 7.75 },
+  "0110316": { "street": "Pacheco", "x": -6149.47, "vertices": 8, "height": 10.28 },
+  "0108698": { "street": "Pacheco", "x": -6150.55, "vertices": 6, "height": 10.58 },
+  "0106704": { "street": "Pacheco", "x": -6151.74, "vertices": 8, "height": 10.38 }
 }

@@ -11,6 +11,12 @@ const homes = [
   ['0020275', 6.84, [0, 1, 2, 3]],
 ]
 
+const mandalay = [
+  ['0110316', 10.28, 1, 3.36],
+  ['0108698', 10.58, 1, 3.56],
+  ['0106704', 10.38, 2, 3.47],
+]
+
 const corner = [
   ['0048819', 6.14, [0, 1, 2, 3]],
   ['0164759', 3.72, [0, 1]],
@@ -65,8 +71,9 @@ test('The walk, skyline and roof profiles distinguish the Pacheco tree, ridges a
     const data = new Uint8Array(readFileSync('public/world/relief.bin'))
     const b = new Batch(new Elevation(grid, Float32Array.from(new Int16Array(data.buffer), (x) => x / 100)), {})
     const skyline = new Uint16Array(new Uint8Array(readFileSync('public/world/skyline.bin')).buffer)
-    for (const [id, height] of [...homes, ...corner]) {
-      const tile = homes.some(([key]) => key === id) ? '-22_16' : '-27_14'
+    for (const [id, height] of [...homes, ...corner, ...mandalay]) {
+      const row = mandalay.find(([key]) => id === key)
+      const tile = row ? '-25_14' : homes.some(([key]) => key === id) ? '-22_16' : '-27_14'
       const block = JSON.parse(readFileSync('public/world/' + tile + '.json')).b
       const offset = skyline.slice(2, tiles.indexOf(tile) + 2).reduce((a, c) => a + c, 0)
       const lot = block.find((s) => s.id === id)
@@ -87,7 +94,12 @@ test('The walk, skyline and roof profiles distinguish the Pacheco tree, ridges a
         const [x, , z] = new Wall(b, ...p[a], ...p[c]).pt(u, 0, v)
         return +(measuredRoof(lot, x, z) - base).toFixed(2)
       }
-      if (id === '0048819') {
+      if (row) {
+        const [, , edge, deck] = row
+        assert.equal(level(edge, edge + 1, 3, -1), deck)
+        assert.equal(level(edge, edge + 1, 3, -7), height)
+        assert.ok(entries.some((e) => e.id === id && e.recheck?.revision === 'pacheco-3'))
+      } else if (id === '0048819') {
         const axes = new Wall(b, -6539.64, 3642.8, -6529.64, 3643.8)
         const blocked = (u, v) => {
           const [x, , z] = axes.pt(u, 0, v)

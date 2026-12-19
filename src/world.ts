@@ -102,6 +102,7 @@ import { sloatCourt } from './sloatCourt'
 import { ulloaBuilding } from './ulloa'
 import { taravalBuilding } from './taraval'
 import { forecourt, pachecoCuts, stationWall } from './pachecoStation'
+import { garageCuts } from './pachecoRow'
 import { pachecoBuilding } from './pacheco'
 import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
@@ -1011,6 +1012,7 @@ export class CityWorld {
       (cut) => {
         houseCuts(x, z, cut)
         if (x === -6750 && z === 3500) pachecoCuts(cut)
+        if (x === -6250 && z === 3500) garageCuts(cut)
         // Forecourt entrances on both sides of Ulloa and Claremont.
         if (z === 4750 && (x === -6000 || x === -5750)) {
           cut([-5731, 4860], [-5732, 4868], 3.55)

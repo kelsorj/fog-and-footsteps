@@ -82,6 +82,19 @@ function replaced(name: string, p: Point[]) {
   return /^(Chestnut|Lombard|Sansome)( St)?$/.test(name) && p.some(([x, z]) => x > 725 && z < -1200)
 }
 
+// The upper Pacheco carriageway narrows between the retaining wall on
+// 15th and the garages. The last 10 m of the Mandalay centerline are
+// the level connection across the intersection, below the first riser.
+function upperPacheco(name: string, path: Point[]) {
+  const end = path.at(-1)
+  if (!end || (name !== 'Pacheco' && name !== 'Pacheco St') ||
+      Math.round(path[0][0]) !== -6058 || Math.round(end[0]) !== -6176 || Math.round(end[1]) !== 3660) return
+  const bend = path.findIndex(([x, z]) => Math.round(x) === -6161 && Math.round(z) === 3608)
+  if (bend === -1) return
+  const lower: Point[] = [path[bend], [-6166.57, 3621], [-6169.71, 3651.8], end]
+  return { upper: path.slice(0, bend + 1), lower }
+}
+
 export class StreetDetail {
   private cells = new Map<string, Detail>()
   readonly groundPlans: StreetData['groundPlans']
@@ -180,6 +193,10 @@ export class StreetDetail {
       const keep = atlas.streets.map((p, i) => !this.replaced(names[i], p, data.insetAliases))
       atlas.streets = atlas.streets.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[2]))
       atlas.names = names.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[0]))
+      atlas.streets = atlas.streets.map((path, i) => {
+        const turn = upperPacheco(atlas.names![i], path)
+        return turn ? turn.upper.concat(turn.lower.slice(1)) : path
+      })
       for (const [name, , p] of data.paths) {
         atlas.names.push(name)
         atlas.streets.push(p)
@@ -196,6 +213,12 @@ export class StreetDetail {
   tile(key: string, original: Street[]) {
     const details = this.cells.get(key)
     const roads = original.filter(([name, , path]) => !this.replaced(name, path))
+    for (const [i, [name, width, path]] of roads.entries()) {
+      const turn = upperPacheco(name, path)
+      if (!turn) continue
+      roads[i] = [name, width, turn.upper]
+      roads.push([name, 5.4, turn.lower])
+    }
     if (details) roads.push(...details.roads)
     return { roads, details }
   }

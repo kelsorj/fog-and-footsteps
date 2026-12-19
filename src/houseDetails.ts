@@ -175,9 +175,9 @@ export function hip(w: Wall, width: number, depth: number, y: number, rise: numb
   w.ledge(iron, width / 2, y, width + 0.14, 0.1, 0.24, 0.12)
 }
 
-export function shell(b: Batch, parts: Part[], p: Point[], base: number, top: number, color: number) {
+export function shell(b: Batch, parts: Part[], p: Point[], base: number, top: number, color: number, cap = 0x90867a) {
   parts.push({ p, base, top })
-  roof(b, p, top, 0x90867a)
+  roof(b, p, top, cap)
   for (let i = 0; i < p.length; i++) {
     const wall = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
     wall.face('flat', color, 0, base, wall.len, top - base)
