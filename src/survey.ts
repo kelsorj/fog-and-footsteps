@@ -38,8 +38,15 @@ const taravalViews = new Map<string, View>([
   ['0121069', ['Gray gable', -6284, 4484]],
   ['0047137', ['Dark house by Great Highway', -9205, 4179]],
 ])
-const tours = new Map([['ulloa', ulloaViews], ['taraval', taravalViews]])
-const walkViews = new Map([...ulloaViews, ...taravalViews])
+const santiagoViews = new Map<string, View>([
+  ['0160387', ['Santiago and 19th · filling station', -6620, 4233]],
+  ['0159212', ['West pump island', -6654, 4236]],
+  ['0159453', ['19th Avenue pump island', -6627, 4260]],
+  ['0037965', ['Blue tiled bay', -6626, 4284]],
+  ['0046588', ['Ivory bay and recessed garage', -6626, 4293]],
+])
+const tours = new Map([['ulloa', ulloaViews], ['taraval', taravalViews], ['santiago', santiagoViews]])
+const walkViews = new Map([...ulloaViews, ...taravalViews, ...santiagoViews])
 const isTour = (key: string) => tours.has(key) || key === 'revisited'
 
 // An overhead comparison can help where the street view is blocked. It

@@ -7175,6 +7175,186 @@
       "outline": "fbfdc468a4a9f067cf0836f1d05ad9cec829f7117144ab41c7bfa6b24f3a9f80",
       "model": "6a6545e096e13efdb21c33d54aa03ddc2e11d973575fff4c3801a4f7a7aa9402",
       "note": "Pale patch between a dark vertical line and another light strip to the right. The distinct game outline is uncertain."
+    },
+    {
+      "id": "0049602",
+      "segment": "11606000",
+      "width": 28,
+      "photo": "536cdf53c7ff62aaf8af955b8f80512d6516ea2839efbc66b1815574f63c44e2",
+      "outline": "4a66a59654872f58697e5672c163bb8eb80a3bf08915d4d4e783104dcfc43fbe",
+      "model": "30174f1c59a80205f291bea780e000562483aca87e058c9a78292ea83a8f266d",
+      "note": "Broad pale roof with an inset at the bottom edge. The dark patch near the top is inside the flat game cap, and the stepped right end is indistinct."
+    },
+    {
+      "id": "0073188",
+      "segment": "11607000",
+      "width": 24,
+      "photo": "0118658c0903c2f7e039f9eae45568428031e55a5c844e606e131cb419bba319",
+      "outline": "54ca8f4b434d26f7d58419e4dbfc4e53f86d66d30bc952c07d78962a455d3a58",
+      "model": "47c4853e4a653af6881dbada5769bbbad2fcc4b27f49b53eb93d2cdde4c558fb",
+      "note": "Long gray roof with darker upper half. Outline spans most of the band but the clipped ends are hard to separate from shadow."
+    },
+    {
+      "id": "0059442",
+      "segment": "11609000",
+      "width": 40,
+      "photo": "693292d138e75a15b6c62d4d685acad5df8d6b07ae4b42bb8662618870bddfae",
+      "outline": "076503c93bc9afef7464832644f3696dd01000d0440e4ad07284f0862608dab5",
+      "model": "c2fb62d85c83c2e1f755d8268ded3fb81e39a64aa5e4656b974c47b086dcdfb0",
+      "note": "Narrow gray strip between two lighter roofs. The centered side notch is less distinct than the notch in the game."
+    },
+    {
+      "id": "0051015",
+      "segment": "11609000",
+      "width": 40,
+      "photo": "a2079f2251fc24324ab5a8b83007170dcfc256371ff145c25c15edd4a0794f90",
+      "outline": "d60a70e8fca6b06f7f76242019488b6767557519675225a27964b0a14a0120fa",
+      "model": "bcae3482bca61b9ff4bff2123b20d2b2c3c9173f0699ecac073aa8589bb8d356",
+      "note": "Pale long rectangle with a small central dark patch. Game shows a featureless cap tightly adjoining the next strip."
+    },
+    {
+      "id": "0098630",
+      "segment": "11609000",
+      "width": 31,
+      "photo": "39ec334c4d5b0a33b241f13e0a1187c49f396d37834172facd60c15146bd636c",
+      "outline": "a1540c08e38c1db56a271933908cc6c4238ffaf46483dec614f3437148b2e162",
+      "model": "3da52e43c550174f9eba3712f7e55f3cbf204d53989ed71b90142ae1d8065a0e",
+      "note": "Dark marks line the right side of a narrow gray roof beside a deep gap. Model is flat with the gap clear."
+    },
+    {
+      "id": "0084783",
+      "segment": "11609000",
+      "width": 39,
+      "photo": "90f235c5dca7a7741e6bc09b98e5e7a8b1b5e69b5d05284c07c97342b5bd8228",
+      "outline": "7cb0c2711fb27a66b653714385a344c4a71997ec4682b4666dc9e4ffdce38f59",
+      "model": "b0187102c2498482cfd1640a2d815b660a9bc9a14e1f67fe3c49f6dbe3632e2f",
+      "note": "Gray strip left of a lighter roof. Lower projection follows a small darker patch but the paired recesses are difficult to resolve."
+    },
+    {
+      "id": "0050439",
+      "segment": "11611000",
+      "width": 44,
+      "photo": "7db67e04cc98a98f20f086048b81f55eff702188230853344efdbe0aa930da99",
+      "outline": "872ddc9347d0d782adb13fadb3380c66b5beb720348d25ccf136b3c8d82d8eb7",
+      "model": "875717103bf3aad581e0b4aa4b227766e4e6a1bc257c9b6cf05091bcbf94a838",
+      "note": "Pale mottled strip with a darker top left, between two gray roofs. Model has a squared step near the lower end with little visible aerial detail."
+    },
+    {
+      "id": "0114128",
+      "segment": "11612000",
+      "width": 33,
+      "photo": "b072240e4684f01063036a1538e66a71f256848a99b4cf8d857fdfa6414659ff",
+      "outline": "63e6319fcc4f92d0311e8c4a735d99ebe2e72c47847c62318dec7d833a5921bf",
+      "model": "bdd6541a6c5b12ece37cefd6f67c38a85cf3b73c31b7e234e08b7e1512757e77",
+      "note": "Gray roof between a dark gap and pale neighbor. Upper and lower corner cuts blend into shade."
+    },
+    {
+      "id": "0095724",
+      "segment": "11612000",
+      "width": 24,
+      "photo": "907c63fb1ad662421da278dace0e0daa57122c540ffa1b0b394b31fb52ce2933",
+      "outline": "761828f795ce34527f282863d0125c9850040c06e4cb3854b6da375dda9fd8d8",
+      "model": "efbcb962449e04eb2d75a7acd70ac2a594eaa6a7d096b6f18be2b57072fcbbef",
+      "note": "Bright horizontal roof with a central dark streak. Right edge of the model extends into a darker band."
+    },
+    {
+      "id": "0169025",
+      "segment": "11612000",
+      "width": 24,
+      "photo": "e1eebc548a1378f339e53553d280deae809217133b1e0e97ad638ec645e251c1",
+      "outline": "f1e8a61074856a288bd1329a40b029792e4c5d47ef157f8d977da3f212140e3c",
+      "model": "7d0655f1280a431da18598b3908b5169f2a9e1647fa014c5a766b5f9a7f88bd0",
+      "note": "Small light patch at the end of a larger roof. The outline covers its right portion and some adjacent dark ground. Connection unclear."
+    },
+    {
+      "id": "0074417",
+      "segment": "11613000",
+      "width": 39,
+      "photo": "f6ead0ee797661490119344723f94c122b1f7e0f732506356d46370513875b3e",
+      "outline": "01fb4a69f1236aec61c8c015d40f093803bdf93441582899354a882ef50e7ea8",
+      "model": "aa8c952f385feb15fbb0be55566100231d04758cfad7ea2599b69ecd10396e06",
+      "note": "Dark central strip with much brighter neighbor on the left. Aerial does not resolve the angled lower end."
+    },
+    {
+      "id": "0083035",
+      "segment": "11613000",
+      "width": 39,
+      "photo": "91d1a4e61f7c61cc6f41a42c994b0759166ec52594d28be9975ae58ab1684294",
+      "outline": "cdf5acc9be4af16050817f5c2690aff16d3d598955c03a03ab497455c0fd7441",
+      "model": "06ac464fd07641995bf347851c490ad7687aa001e06baef07786ad1f224f8568",
+      "note": "Light central strip with smaller upper extension. Game separates it from the dark right neighbor with a stepped joint."
+    },
+    {
+      "id": "0136097",
+      "segment": "11613000",
+      "width": 25,
+      "photo": "4a6865e700ee119e007c94db9824418b6fe334120f64ed8e6c023361eb6ccbe5",
+      "outline": "807cf79d5036164f2fa43a847a5d0f249d92eeb4713ac8092b8d20380dab4a1f",
+      "model": "614437c27cda2fd294f82791f2fc3b316d588b1456b07c2f5db946ddfefa66df",
+      "note": "Pale group of roofs with dark cuts from the upper edge. Selected cap spans one deep cut without a modeled recess."
+    },
+    {
+      "id": "0123670",
+      "segment": "11613000",
+      "width": 28,
+      "photo": "5ee4e32bd08e3693f564585285030c9b6b7e47fbe08a4f07a66192fcc57dfb5d",
+      "outline": "a38983c75f13d2e8a7b7320329cb04a870e9db2203e17afb57a1ca4ff797cc09",
+      "model": "225a8b214539f6939d13ef7d3c3e3e4e238cc741abfdf7f9188585f25881e9f8",
+      "note": "Dark pocket runs in from upper edge of the central pale roof. Game cap has a small lower projection and an uninterrupted center."
+    },
+    {
+      "id": "0121161",
+      "segment": "11613000",
+      "width": 29,
+      "photo": "bcfef817a84ccc9cc0ff091fb71accb5a35b91560bb7dd584a229c2477012476",
+      "outline": "6991adf0ae3e39f4f75feba8f3ae192f3438901b024bb68afce585e0ba8943f0",
+      "model": "b041d6f8d173e14b75e85e2b9e7deeca3a3e0439414ec1ae42d8356529f142b8",
+      "note": "Pale roof with a dark area near the upper center. Slight upper corner step in game, no corresponding interior relief."
+    },
+    {
+      "id": "0157616",
+      "segment": "11614000",
+      "width": 24,
+      "photo": "bd9ca0811a6641835d6a32def3f59ed6e208ed5bdabd80bdc9d1c55b299f813f",
+      "outline": "330f78d67a57cc165d7631974ac5e6ea1191b287ce33696af14f60f8c12485e4",
+      "model": "e28d9be9493946f2711a1d1c79c4c691d671c4ec323682f02754b8890b9d3289",
+      "note": "Isolated light bar parallel to the border of the dark planted area. Its position follows the narrow model cap, height unclear."
+    },
+    {
+      "id": "0094341",
+      "segment": "11615000",
+      "width": 32,
+      "photo": "50e43821948e7fa334e9931fc85c0145c05541846faf3cc446198944f6a0a89d",
+      "outline": "1fa2e60d2040c71768dc51f03a4815c58ede8077a8dbb7c6795e3a4006d0f85b",
+      "model": "f7b744bca37e4e45c8375deab27d1417c8f463d82d57e0c60d229316daa2edf3",
+      "note": "Dark mottled patch amid vegetation. Two attached game roofs are distinct but I cannot separate their edges in the photo."
+    },
+    {
+      "id": "0058755",
+      "segment": "11611000",
+      "width": 43,
+      "photo": "87933a89b3286cf197e8c79e63452a87bbecddcbb7628b5a481f30eff7e25e04",
+      "outline": "2059945972cddd92b0878c456ce8722d20c8fc8f5625d0b7e5ed7d9ece4da243",
+      "model": "13017fdf62f0c59555af5a2b750230c82285f6929b760d5488d964d1d0b2bc42",
+      "note": "Narrow bright roof directly west of the canopy group. Dark upper indentation is hard to distinguish from the adjacent roof. Game shows two dark touching rectangles."
+    },
+    {
+      "id": "0057155",
+      "segment": "11611000",
+      "width": 46,
+      "photo": "2cf1a9abb4a7016ebee476b6abf7dbea4c25f9605fd7825ea90bb6e2c52c376f",
+      "outline": "0332f1a7ed4d25dd6c21b416b4362e1aa3399cd783cc5517dca0be466377ae4e",
+      "model": "02fd63ac51ee9878629373b92ffd966fc986f3df2f184b6c0b98d2c4c740d530",
+      "note": "Gray strip along the brighter roof with a dark area beneath the upper notch. Street reference instead looks at a different pair of houses on 19th."
+    },
+    {
+      "id": "0042845",
+      "segment": "11611000",
+      "width": 40,
+      "photo": "927d22f132f1931ba6513b76e38f42bd7e0074c43ffaaf5f184066d428973de0",
+      "outline": "056d89568c1ccc0a6736ef9f155fa34a74706872c2136aa3756be266f44ee55b",
+      "model": "2b20196e0e3eb34d74507601918bec725b2a85c28e563f6e85014b1d344cc122",
+      "note": "Short light patch midway along the long outline and gray areas at both ends. Hard to separate from the larger T-shaped roof to the east."
     }
   ]
 }

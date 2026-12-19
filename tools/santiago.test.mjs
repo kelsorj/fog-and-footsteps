@@ -1,0 +1,79 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { test } from 'node:test'
+import { createServer } from 'vite'
+
+const canopies = new Map([
+  ['0159212', 118.96],
+  ['0160387', 119.66],
+  ['0159453', 118.51],
+])
+const houses = ['0037965', '0046588']
+
+test('Santiago and 19th use the surveyed roofs, separate pump islands and recessed garage', async () => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  try {
+    const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
+    const { santiagoBuilding } = await server.ssrLoadModule('/src/santiago.ts')
+    const { grid } = JSON.parse(readFileSync('public/world/index.json'))
+    const data = new Uint8Array(readFileSync('public/world/relief.bin'))
+    const terrain = new Elevation(grid, Float32Array.from(new Int16Array(data.buffer), (x) => x / 100))
+    const lots = JSON.parse(readFileSync('public/world/-27_17.json')).b
+    for (const near of [true, false]) {
+      const batch = new Batch(terrain, {})
+      const colliders = []
+      for (const id of [...canopies.keys(), ...houses]) {
+        const lot = lots.find((b) => b.id === id)
+        const original = structuredClone(lot)
+        const parts = santiagoBuilding(batch, lot, near)
+        assert.ok(parts && parts.length >= 3, id)
+        assert.deepEqual(lot, original)
+        assert.equal(santiagoBuilding(batch, { ...lot, p: lot.p.slice(1) }, near), undefined)
+        assert.equal(santiagoBuilding(batch, { ...lot, id: '0000000' }, near), undefined)
+        if (canopies.has(id)) {
+          assert.equal(parts[0].top, canopies.get(id))
+          assert.ok(parts[0].base > lot.base + 3)
+        } else {
+          assert.equal(parts[0].top, lot.base + (id === '0037965' ? 6.74 : 6.63))
+          assert.ok(parts[0].base > lot.base + 2)
+        }
+        for (const part of parts) {
+          assert.ok(part.p.flat().every(Number.isFinite) && part.top > part.base)
+          colliders.push(part)
+        }
+      }
+      for (const { xyz } of batch.surfaces.values()) assert.ok(xyz.every(Number.isFinite))
+      for (const { matrices } of batch.instances.values()) assert.ok(matrices.every(Number.isFinite))
+      const blocked = ([x, , z]) => {
+        const y = terrain.at(x, z) + 1.4
+        return colliders.some((a) => a.base <= y && y <= a.top && contains(a.p, x, z))
+      }
+      const w = new Wall(batch, -6660, 4245, -6650, 4246.05)
+      for (const u of [4.5, 10.5, 17.7, 24]) {
+        for (let v = 4; v < 24; v += 0.1) assert.ok(!blocked(w.pt(u, 0, v)), 'lane at ' + u)
+      }
+      for (const [u, v] of [[7, 15.52], [14, 13.32], [21.5, 17.38], [25.46, 2.1]]) {
+        assert.ok(blocked(w.pt(u, 0, v)), 'missing island or sign support')
+      }
+      const { p } = lots.find((b) => b.id === '0046588')
+      const garage = new Wall(batch, ...p[0], ...p[3])
+      assert.equal(blocked(garage.pt(garage.len / 2, 0, -1)), false)
+      assert.equal(blocked(garage.pt(garage.len / 2, 0, -2)), true)
+    }
+  } finally {
+    await server.close()
+  }
+})
+
+test('The five Santiago tour stops have separate comparisons and post-change renders', () => {
+  const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+  for (const id of [...canopies.keys(), ...houses]) {
+    const views = entries.filter((e) => e.id === id && e.recheck?.revision === 'santiago-1')
+    assert.deepEqual(views.map((e) => e.angle).sort(), id === '0160387' ? [0, 2, 3] : [0, 1, 2, 3])
+    assert.ok(views.every((e) => e.recheck.note.trim() && e.recheck.model !== e.model))
+  }
+})

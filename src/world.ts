@@ -101,6 +101,7 @@ import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { ulloaBuilding } from './ulloa'
 import { taravalBuilding } from './taraval'
+import { santiagoBuilding, santiagoGround, santiagoTrees } from './santiago'
 import { vicenteHouse } from './vicente'
 import { wawonaCottage } from './wawona'
 import { sloatGarden } from './sloatGarden'
@@ -228,6 +229,7 @@ function groundTexture(
   palaceGround(g, x, z)
   if (z === 4750 && (x === -9500 || x === -9250)) zooGround(g)
   if (x === -9250 && z === 4750) motorCourt(g)
+  if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
     g.save()
     g.translate(sites.coit.x, sites.coit.z)
@@ -424,6 +426,7 @@ function architecture(
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
       : taravalBuilding(batch, item, near, entry.owned) ??
+        santiagoBuilding(batch, item, near) ??
         ulloaBuilding(batch, item, near) ??
         vicenteHouse(batch, item, near) ??
         wawonaCottage(batch, item, near) ??
@@ -1103,6 +1106,10 @@ export class CityWorld {
       if (key === '-37_24') block.colliders.push(...boatColliders(this.player))
     }
     if (x === -250 && z === 750) block.colliders.push(...buildPlaza(b, this.player, near))
+    if (near && key === '-27_17') {
+      urbanTrees(b, santiagoTrees.slice(0, 1), 1.5)
+      urbanTrees(b, santiagoTrees.slice(1), 2.35)
+    }
     if (near)
       urbanTrees(
         b,
