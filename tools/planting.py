@@ -4,7 +4,7 @@ import numpy as np
 import shapely as sh
 
 
-def planting(trees, roads, lots, streets, landscape, islands):
+def planting(trees, roads, ground_plans, streets, landscape, islands, protected=()):
     # Match the round strokes in world.ts, landscapes.ts, islands.ts and twinPeaks.ts.
     # Use a citywide index so intersections, buildings and moves can cross tile edges.
     paths = list(roads)
@@ -48,6 +48,11 @@ def planting(trees, roads, lots, streets, landscape, islands):
     # the same exclusions, including the larger trunks on the islands.
     parks = np.array(landscape["planting"] + islands["trees"])
     park_hits = conflicts(sh.points(parks), 0.85)[0]
+    obstacles = [sh.Polygon(p) for p in ground_plans]
+    walls = sh.STRtree(obstacles)
+    park_hits[walls.query(sh.points(parks), predicate="dwithin", distance=0.4)[0]] = (
+        True
+    )
     edits = {"park": parks[park_hits].tolist(), "remove": {}, "add": {}}
 
     # A coordinate may represent several tree IDs geocoded to one intersection.
@@ -74,26 +79,74 @@ def planting(trees, roads, lots, streets, landscape, islands):
     # the destination to a 10 cm grid within the four-meter limit.
     ok = (distance > 1) & (move < 3.92)
     proposed = np.round(xy[i[ok]] + delta[ok] * (move[ok] / distance[ok])[:, None], 1)
-    candidates = sh.points(proposed)
-    reject = conflicts(candidates, 0.65)[0]
-    obstacles = [sh.Polygon(b["p"]) for b in lots + islands["lots"]]
+    obstacles.extend(sh.Polygon(p) for p in protected)
     obstacles.append(canopy)
     obstacles.extend(sh.Polygon(b["rings"][0]) for b in landscape["basins"])
     obstacles.extend(sh.Polygon(p) for p in streets["parking"])
-    reject[
-        sh.STRtree(obstacles).query(candidates, predicate="dwithin", distance=0.6)[0]
-    ] = True
+    obstacle_index = sh.STRtree(obstacles)
+
+    def place(positions, source, travel, retained):
+        """Reserve the closest valid alternative once for each trunk."""
+        points = sh.points(positions)
+        bad = conflicts(points, 0.65)[0]
+        bad[obstacle_index.query(points, predicate="dwithin", distance=0.6)[0]] = True
+        nearby = sh.STRtree(sh.points(retained))
+        bad[nearby.query(points, predicate="dwithin", distance=1.8)[0]] = True
+        others = sh.STRtree(points)
+        accepted = np.zeros(len(points), dtype=bool)
+        assigned = set()
+        for k in np.argsort(travel, kind="stable"):
+            if bad[k] or source[k] in assigned:
+                continue
+            assigned.add(source[k])
+            accepted[k] = True
+            bad[others.query(points[k], predicate="dwithin", distance=1.8)] = True
+        return positions[accepted]
+
+    curb = place(
+        proposed, i[ok], move[ok], np.vstack([xy[~blocked], parks[~park_hits]])
+    )
+
+    # Trees already clear of the road can still be inside a building,
+    # including a facade owned by the neighboring tile. Use the actual
+    # ground plans so that open passages stay open. Keep street positions
+    # separate from park stands, which should never snap to a sidewalk.
+    hits, which = walls.query(points, predicate="dwithin", distance=0.2)
+    eligible = ~blocked[hits]
+    hits, which = hits[eligible], which[eligible]
+    blocked[hits] = True
     fixed = xy[~blocked]
-    nearby = sh.STRtree(sh.points(np.vstack([fixed, parks[~park_hits]])))
-    reject[nearby.query(candidates, predicate="dwithin", distance=1.8)[0]] = True
-    # Keep the shorter correction if two rows converge on the same curb.
-    index = sh.STRtree(candidates)
-    taken = np.zeros(len(proposed), dtype=bool)
-    for k in np.argsort(move[ok], kind="stable"):
-        if reject[k]:
-            continue
-        taken[k] = True
-        reject[index.query(candidates[k], predicate="dwithin", distance=1.8)] = True
+
+    # Try a short move through the nearest wall to the open side. Discard
+    # ambiguous points directly on an edge. A proposed location must clear
+    # the road, all neighboring buildings and every retained or moved trunk.
+    wall = walls.geometries[which]
+    edge = sh.boundary(wall)
+    boundary = sh.get_coordinates(
+        sh.line_interpolate_point(edge, sh.line_locate_point(edge, points[hits]))
+    )
+    direction = boundary - xy[hits]
+    distance = np.linalg.norm(direction, axis=1)
+    outward = sh.contains(wall, points[hits])
+    direction[~outward] *= -1
+    legal = (distance > 0.001) & (distance < 3.12)
+    moved = np.round(
+        boundary[legal] + direction[legal] * (0.8 / distance[legal, None]), 1
+    )
+    source = hits[legal]
+    freed = place(
+        moved, source, distance[legal], np.vstack([fixed, parks[~park_hits], curb])
+    )
+    print(
+        "Wall conflicts:",
+        len(np.unique(hits)),
+        "trees at",
+        len(np.unique(which)),
+        "footprints,",
+        len(freed),
+        "relocated",
+    )
+    replacements = np.vstack([curb, freed])
 
     def record(layer, rows):
         for x, z in rows.tolist():
@@ -102,7 +155,7 @@ def planting(trees, roads, lots, streets, landscape, islands):
             )
 
     record("remove", xy[blocked])
-    record("add", proposed[taken])
+    record("add", replacements)
     print(
         "Street trees:",
         len(trees),
@@ -111,11 +164,11 @@ def planting(trees, roads, lots, streets, landscape, islands):
         "unique,",
         len(fixed),
         "unchanged,",
-        int(taken.sum()),
+        len(replacements),
         "moved,",
-        int(blocked.sum() - taken.sum()),
+        int(blocked.sum()) - len(replacements),
         "omitted,",
         int(park_hits.sum()),
         "park exclusions",
     )
-    return np.vstack([fixed, proposed[taken]]), edits
+    return np.vstack([fixed, replacements]), edits

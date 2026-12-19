@@ -43,6 +43,7 @@ def bake(land_only=False):
             roads[path] = max(width, roads.get(path, 0))
         trees.extend(b["t"])
     spaces = json.loads((WORLD / "open-spaces.json").read_text())
+    waterfront = json.loads((WORLD / "waterfront.json").read_text())
     if detail:
         for _, width, line, _ in detail["roads"]:
             path = tuple(map(tuple, line))
@@ -52,19 +53,32 @@ def bake(land_only=False):
             planting_roads[tuple(map(tuple, p))] = 8
         landscape = json.loads((WORLD / "landscapes.json").read_text())
         landscape["planting"].extend(spaces["trees"])
+        islands = json.loads((WORLD / "islands.json").read_text())
+        tracks = json.loads((WORLD / "railways.json").read_text())
+        plans = {**detail["groundPlans"], **tracks["clearance"]}
+        omit = set(spaces["omit"] + waterfront["omit"] + islands["omit"])
+        omit.update(("0015294", "0168809"))
+        ground = []
+        yard_roofs = spaces.get("yardRoofs", {})
+        for lot in buildings:
+            key = lot["id"]
+            if key in plans:
+                ground.extend(plans[key])
+            elif key not in omit:
+                ground.append(yard_roofs.get(key, lot)["p"])
+        ground.extend(b["p"] for b in waterfront["lots"] + islands["lots"])
+        ground.extend(
+            b["p"] for tile in district["tiles"]
+            for b in json.loads((CORE / (tile["id"] + ".json")).read_bytes())["buildings"]
+        )
+        ground.extend(spaces["yard"][name] for name in pier70.SHELLS.values())
+        ground.extend(spaces["sunnydale"].values())
+        ground.extend(spaces["harbor"]["sheds"].values())
+        ground.extend(spaces["housing"].values())
+        ground.append(detail["toll"]["patrol"])
         trees, edits = planting(
-            trees,
-            planting_roads,
-            buildings
-            + [{"p": spaces["yard"][name]} for name in pier70.SHELLS.values()]
-            + [{"p": p} for p in spaces["sunnydale"].values()]
-            + [{"p": p} for p in spaces["harbor"]["sheds"].values()]
-            + [{"p": p} for p in spaces["housing"].values()]
-            + [{"p": detail["toll"]["patrol"]}]
-            + [{"p": spaces["fort"]["walls"]}],
-            detail,
-            landscape,
-            json.loads((WORLD / "islands.json").read_text()),
+            trees, planting_roads, ground, detail, landscape, islands,
+            protected=[spaces["fort"]["walls"]],
         )
         assert edits["add"].keys() <= set(keys)
         (WORLD / "planting.json").write_text(json.dumps(edits, separators=(",", ":")))
@@ -81,7 +95,6 @@ def bake(land_only=False):
             (sh.Polygon(p), 3)
             for p in [*detail["parking"], summit["north"], summit["inner"]]
         )
-    waterfront = json.loads((WORLD / "waterfront.json").read_text())
     surfaces.extend(
         (sh.Polygon(p), 2) for p in waterfront["parks"] + waterfront["lawns"]
     )

@@ -102,3 +102,48 @@ test('streamed trees and park stands clear roads, service drives and crossing st
   assert.ok(seen.size > 0.85 * info.counts.t, 'preserve curb planting')
   assert.equal(parkCount, land.planting.length + islands.trees.length - plan.park.length)
 })
+
+test('Street and park trunks clear building footprints across streaming tile boundaries', () => {
+  // Bucket by tree coordinates, independently of which tile owns a building.
+  const cell = (x, z) => Math.floor(x / 25) * 10000 + Math.floor(z / 25)
+  const buckets = new Map()
+  const add = (points, radius) => {
+    for (const [x, z] of points) {
+      const key = cell(x, z)
+      if (!buckets.has(key)) buckets.set(key, [])
+      buckets.get(key).push([x, z, radius])
+    }
+  }
+  const spaces = read('open-spaces'), islands = read('islands'), waterfront = read('waterfront')
+  const omit = new Set([...spaces.omit, ...islands.omit, ...waterfront.omit, '0015294', '0168809'])
+  const ground = { ...streets.groundPlans, ...read('railways').clearance }
+  const buildings = [...islands.lots, ...waterfront.lots]
+  add(parkTrees(plan, [...read('landscapes').planting, ...spaces.trees, ...islands.trees]), 0.399)
+  for (const key of info.tiles) {
+    const { b, t } = read(key)
+    add(streetTrees(plan, key, t), 0.199)
+    buildings.push(...b)
+  }
+  assert.ok(plan.remove['-27_13'].some(([x, z]) => x === -6515.5 && z === 3446))
+  for (const b of buildings) {
+    if (omit.has(b.id) && !ground[b.id]) continue
+    for (const ring of ground[b.id] ?? [spaces.yardRoofs[b.id]?.p ?? b.p]) {
+      const xs = ring.map((p) => p[0]), zs = ring.map((p) => p[1])
+      const left = Math.min(...xs) - 0.4, right = Math.max(...xs) + 0.4
+      const top = Math.min(...zs) - 0.4, bottom = Math.max(...zs) + 0.4
+      for (let i = Math.floor(left / 25); i <= right / 25; i++)
+        for (let j = Math.floor(top / 25); j <= bottom / 25; j++)
+          for (const [x, z, r] of buckets.get(i * 10000 + j) ?? []) {
+            if (x < left || x > right || z < top || z > bottom) continue
+            let inside = false
+            const loop = [...ring, ring[0]]
+            for (let k = 1; k < loop.length; k++) {
+              const [a, y] = loop[k - 1], [c, w] = loop[k]
+              if ((y > z) !== (w > z) && x < a + (c - a) * (z - y) / (w - y)) inside = !inside
+            }
+            assert.ok(!inside, 'Tree at ' + [x, z] + ' inside ' + b.id)
+            checkStroke([x, z], loop, r, b.id)
+          }
+    }
+  }
+})
