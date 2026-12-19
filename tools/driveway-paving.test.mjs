@@ -48,10 +48,10 @@ test('damaged or absent paving leaves the regular ground surface alone', () => {
   assert.deepEqual(render(new Uint32Array([0xffffffff, ...entry.slice(3)])), [['save'], ['restore']])
 })
 
-test('published paving repeats exactly across every intersected tile', () => {
-  const buf = readFileSync('public/world/driveway-paving.bin')
+function verifyPaving(layer, report, minimum) {
+  const buf = readFileSync('public/world/' + layer + '.bin')
   const tiles = pavingTiles(new Uint32Array(buf.buffer, buf.byteOffset, buf.byteLength / 4))
-  const stats = JSON.parse(readFileSync('docs/driveway-paving.json'))
+  const stats = JSON.parse(readFileSync('docs/' + report + '.json'))
   const known = new Set(JSON.parse(readFileSync('public/world/index.json')).tiles)
   const paths = new Map()
   assert.equal(tiles.size, stats.tiles)
@@ -70,7 +70,7 @@ test('published paving repeats exactly across every intersected tile', () => {
     }
   }
   assert.equal(paths.size, stats.paved)
-  assert.ok(stats.paved > 17000 && stats.paved <= stats.projected && stats.projected <= stats.plans)
+  assert.ok(stats.paved > minimum && stats.paved <= stats.projected && stats.projected <= (stats.plans ?? stats.matches))
   for (const [id, cells] of paths) {
     const vs = id.split(',').map(Number)
     const xs = vs.filter((_, j) => j % 2 === 0),
@@ -83,4 +83,12 @@ test('published paving repeats exactly across every intersected tile', () => {
       }
     assert.deepEqual(cells, expected)
   }
+}
+
+test('published paving repeats exactly across every intersected tile', () => {
+  verifyPaving('driveway-paving', 'driveway-paving', 17000)
+})
+
+test('setback garage paving repeats exactly across every intersected tile', () => {
+  verifyPaving('bay-paving', 'bay-survey', 1000)
 })

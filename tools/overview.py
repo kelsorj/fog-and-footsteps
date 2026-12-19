@@ -89,7 +89,8 @@ def bake(land_only=False):
             trees, planting_roads, ground, detail, landscape, islands,
             protected=[spaces["fort"]["walls"]],
             driveways=driveway_paths(
-                buildings, np.fromfile(WORLD / "driveways.bin", dtype="<u4").reshape(-1, 2)
+                buildings, np.fromfile(WORLD / "driveways.bin", dtype="<u4").reshape(-1, 2),
+                json.loads((WORLD / "bay-garages.json").read_bytes()),
             ),
         )
         assert edits["add"].keys() <= set(keys)

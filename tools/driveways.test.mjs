@@ -29,6 +29,8 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
   const read = (name) => JSON.parse(readFileSync('public/world/' + name + '.json'))
   const { tiles } = read('index')
   const planting = read('planting')
+  const bays = read('bay-garages')
+  let bayCount = 0
   const trees = parkTrees(planting, [
     ...read('landscapes').planting,
     ...read('open-spaces').trees,
@@ -40,12 +42,15 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
     const { b, t } = read(tile)
     trees.push(...streetTrees(planting, tile, t))
     for (const { id, p } of b) {
-      const code = lookup(records, id)
+      const bay = bays[id]
+      const code = bay?.[1] ?? lookup(records, id)
       if (!code) continue
-      found++
+      if (bay) bayCount++
+      else found++
       const edge = (code & 63) - 1
       const [x, z] = p[edge],
-        [a, c] = p[(edge + 1) % p.length]
+        [a, c] = p[bay?.[0] ?? (edge + 1) % p.length]
+      if (bay) assert.deepEqual([x, z, a, c], bay.slice(2))
       const length = Math.hypot(a - x, c - z)
       const result = garagePlan(code, p.length, edge, length)
       assert.ok(result, id)
@@ -63,12 +68,13 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
       const key = cell(cx, cz)
       if (!paths.has(key)) paths.set(key, [])
       paths.get(key).push({ id, cx, cz, tx, tz, depth, half: result.width / 2 })
-      if (result.width > 4) wide++
+      if (!bay && result.width > 4) wide++
       assert.equal(garagePlan(code, p.length + 1, edge, length), undefined)
       assert.equal(garagePlan(code, p.length, (edge + 1) % p.length, length), undefined)
       assert.equal(garagePlan(code, p.length, edge, result.right), undefined)
     }
   }
+  assert.equal(bayCount, Object.keys(bays).length)
   assert.equal(found, stats.matches)
   assert.equal(wide, stats.wide)
   assert.ok(separate > 0)

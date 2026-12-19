@@ -23962,6 +23962,69 @@
       "outline": "22e48174ed53c31d8d3082aba0752d9d0a0db6d5a3009f98540e9ab691aa73f4",
       "model": "6bf03122d165a14deccfa7042bbc863bdee756db78dd9f9374737a6de8bf80b1",
       "note": "The rose colored roof runs beneath the outlined step. The right tip disappears into trees in the photo."
+    },
+    {
+      "id": "0173475",
+      "segment": "1074000",
+      "width": 24,
+      "photo": "97a10faf1541f7524226c2a8a1341d897d6625a8391b2709b39a250e6a2a2e68",
+      "outline": "e71489b3405ddf08b1c6fa4d7375960c7535fb9bba5de05845abb65ea92948b2",
+      "model": "a9237c84b0c8b01afcf94227ddada86a8bd38ed374ac088ed6d39d73e046c37f",
+      "note": "Small bright square beside a larger white roof coincides with the tan square in game. Aerial edge is fuzzy."
+    },
+    {
+      "id": "0167989",
+      "segment": "1074000",
+      "width": 24,
+      "photo": "be8d6d60f655da02edc8f8c81fcd991c83641e280789fb83543f350974dc19b5",
+      "outline": "c958dc37b8892371be9aa3640966d309f246f30703be527cb4a772c2229c8c8b",
+      "model": "78d2af9aaac93e4ccced90045503b45cf148130e9744db285099b13d2573149e",
+      "note": "Short dark return sits along the west edge of the slate roof and merges into it in the aerial."
+    },
+    {
+      "id": "0171815",
+      "segment": "1075000",
+      "width": 24,
+      "photo": "a94e398d6ad337a9b983afbc8fd9ee29eb8d78766fe70136010b300de1edfbba",
+      "outline": "7153e07e81f81c37d147f0cd0bfc4540b2b050e69b60cfda4c8f3b0ac47ac95d",
+      "model": "91c617335d18a98c16f980e88a085407e34cbd9792d655e3ebb373aaf77b83ae",
+      "note": "Isolated dark rectangle in game is much lighter in the overhead image. The position looks close."
+    },
+    {
+      "id": "0173462",
+      "segment": "1075000",
+      "width": 24,
+      "photo": "c29a44d1fe302f144169387cb2a7f5b16a68337af4a4b46997c8b7fe9036ff45",
+      "outline": "7b0a06d2cbe5839364597367b1a21f03fc7649d154982fd3b85c4cb66ea4c512",
+      "model": "728a0f2275793fc71d027422e4d08347da06f437cb7762872baefa2d480a8fb1",
+      "note": "Pale patch between two larger structures at the dark game square. Tree cover obscures the west edge."
+    },
+    {
+      "id": "0174992",
+      "segment": "1075000",
+      "width": 24,
+      "photo": "d2cc742a0689c88e8517331f253700db5c6f64f4faea58f8b9d759950dbd522f",
+      "outline": "42d510d4bc8bfe24addcc30744474e559e4fa271b5a5ccd447ca9d237e521df0",
+      "model": "035f98925e66e4591b0a908aa2800fccb756cd5d39fe1859a98f5a97ed74d663",
+      "note": "The narrow game roof falls in deep shadow or foliage beside the lighter return. No clear boundary."
+    },
+    {
+      "id": "0156695",
+      "segment": "1075000",
+      "width": 24,
+      "photo": "18c0140b34c11cda35c37062e24ce89036648e7fe78b098e64ac7ad25a2afb91",
+      "outline": "cf65d38481274b1af057658015703543f1f0670a13272bbcdf5c6fb7ce56b233",
+      "model": "a864da0b78a122e099b0a0d3e377adfb03440a355595e3bf40dee4d9b1c94d16",
+      "note": "Broad mottled roof has a southeast extension. The small notch beside that extension is indistinct."
+    },
+    {
+      "id": "0166187",
+      "segment": "1075000",
+      "width": 24,
+      "photo": "496f9765480f51b628e70e765f12438132eaaacc626c71fccaa7b0ed3f0279c2",
+      "outline": "347b402b3586f266ee9542fc5ca0ff2ffd45ae78253f6ae1cf1633e2579faa8a",
+      "model": "0657af47541e37fecac30af860d4d8c44d379e735bb1f1d4fbf8360a29c90843",
+      "note": "Long white bar spans most of the visible light roof. The right step is hard to distinguish."
     }
   ]
 }

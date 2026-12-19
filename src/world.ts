@@ -1,3 +1,4 @@
+import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
 import { rankinDrives, rankinRow } from './rankin'
@@ -528,6 +529,7 @@ function architecture(
   driveway: number,
   foundation: number,
   profile: RoofProfile | undefined,
+  projection: BayRecord | undefined,
   clearance?: Uint32Array,
 ) {
   const { p, id } = item,
@@ -683,9 +685,21 @@ function architecture(
   const plaster = sample ? wallTone(sample, true) : color
   const farColor = sample ? wallTone(sample, false) : color
   const trim = choose([0xfff5df, 0xeae6d9, 0x485864, 0xeee5d4], r)
+  // A supported upper-floor outline gets a separate lower collider. Keep
+  // photographed walls and previously surveyed entries in preference.
+  const projected = near && projection && !persistent && clearance &&
+    !driveway && !foundation && !frontage && !retail
+    ? bayEntrance(batch, p, projection, top, stories, i => {
+        const key = id + '-' + i
+        return !!faces[key] || !!windows?.[key] || !!blockingRoofs(clearance, id, i, 1)
+      }, layout)
+    : undefined
   if (near && !persistent) {
     const peak = shape ? top + Math.max(...shape.points.map((v) => v[1])) : top
-    entry.colliders.push(world.wall(p, base, peak))
+    if (projected) {
+      entry.colliders.push(world.wall(projected.lower, base, projected.ceiling), world.wall(p, projected.ceiling, peak))
+      bayFacade(id, p, projected, base, top, plaster, trim)
+    } else entry.colliders.push(world.wall(p, base, peak))
   }
   if (id === '0000139') return marketFront(batch, { ...item, base, top })
   if (!persistent) {
@@ -694,6 +708,7 @@ function architecture(
     else roof(batch, p, top, tone, 'roof')
   }
   for (let i = 0; i < p.length; i++) {
+    if (projected?.edges.has(i)) continue
     const a = p[i],
       end = p[(i + 1) % p.length],
       w = new Wall(batch, ...a, ...end),
@@ -836,7 +851,7 @@ function architecture(
       if (raised) foundationTrim(w, raised, trim)
       if (flight) exteriorSteps(w, flight, trim, world, entry.colliders)
     }
-    const entrance = !layout && !garage && !hasFront && !glazed
+    const entrance = !projected && !layout && !garage && !hasFront && !glazed
       ? fitThreshold(w, cols, floor, floor + level, blocked, rows === 1)
       : undefined
     const spacing = raised?.level ?? level
@@ -913,6 +928,7 @@ export class CityWorld {
   private entries: Uint32Array = new Uint32Array()
   private approaches = new Map<string, Uint32Array>()
   private openings = new Map<string, Uint32Array>()
+  private projections: BayCatalog = {}
   private garages: Uint32Array = new Uint32Array()
   private foundations: Uint32Array = new Uint32Array()
   private roofProfiles: Record<string, RoofProfile> = {}
@@ -943,9 +959,11 @@ export class CityWorld {
       stories,
       entries,
       garages,
+      projections,
       foundations,
       openings,
       paving,
+      bayPaving,
       roofProfiles,
       flatRoofs,
     ] = await Promise.all([
@@ -969,9 +987,11 @@ export class CityWorld {
       loadPairs(url + 'stories.bin'),
       loadPairs(url + 'residential-entries.bin'),
       loadPairs(url + 'driveways.bin'),
+      read<BayCatalog>('bay-garages').catch(() => ({})),
       loadPairs(url + 'raised-entries.bin'),
       loadPairs(url + 'curb-openings.bin'),
       loadPairs(url + 'driveway-paving.bin'),
+      loadPairs(url + 'bay-paving.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
       read<Record<string, number[]>>('flat-roofs').catch(() => ({})),
     ])
@@ -1003,8 +1023,13 @@ export class CityWorld {
     world.stories = stories
     world.entries = entries
     world.garages = garages
+    world.projections = projections
     world.foundations = foundations
     world.approaches = pavingTiles(paving)
+    for (const [key, additions] of pavingTiles(bayPaving)) {
+      const existing = world.approaches.get(key)
+      world.approaches.set(key, existing ? new Uint32Array([...existing, ...additions]) : additions)
+    }
     world.openings = openingTiles(openings)
     world.roofProfiles = roofProfiles
     world.flatRoofs = flatRoofs
@@ -1439,6 +1464,7 @@ export class CityWorld {
           near ? lookup(this.garages, item.id) : 0,
           near ? lookup(this.foundations, item.id) : 0,
           this.roofProfiles[item.id],
+          near ? this.projections[item.id] : undefined,
           this.streets.groundPlans[item.id] || this.railways.data.clearance[item.id] ||
             this.land.spaces.data.yardRoofs?.[item.id] || sloatWings.has(item.id)
             ? undefined : this.clearance,

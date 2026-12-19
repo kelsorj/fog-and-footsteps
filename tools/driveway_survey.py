@@ -257,7 +257,7 @@ def plans(polys, roads, curbs, street, obstacles, centerlines, parcels):
             yield p
 
 
-def main():
+def residential_sites():
     records = driveways()
     rows = [
         r
@@ -301,7 +301,6 @@ def main():
         & np.array([i.isdigit() and i in homes and i not in excluded for i in ids])
     )
     rings[~valid] = sh.buffer(rings[~valid], 0)
-    index = sh.STRtree(rings)
     segments = np.array([roads[ids[i]] for i in sites])
     by_cnn = {str(r["cnn"]): geometry(r["line"]) for r in read(DATA / "roads.json")}
     lines = np.array([by_cnn[s] for s in segments])
@@ -312,6 +311,26 @@ def main():
     )
     parcels[~sh.is_valid(parcels)] = sh.Polygon()
 
+    return (
+        records,
+        rows,
+        curbs,
+        street,
+        ids,
+        rings,
+        heights,
+        sites,
+        segments,
+        lines,
+        parcels,
+    )
+
+
+def main():
+    records, rows, curbs, street, ids, rings, _, sites, segments, lines, parcels = (
+        residential_sites()
+    )
+    index = sh.STRtree(rings)
     pairs, matches = [], {}
     for site, edge, middle, width, cut, access, distance in plans(
         rings[sites], segments, curbs, street, index, lines, parcels

@@ -4,16 +4,23 @@ import numpy as np
 import shapely as sh
 
 
-def driveway_paths(buildings, records):
+def driveway_paths(buildings, records, projections=None):
     """Reserve measured curb approaches even when a custom wall takes priority."""
     plans = {int(key): int(code) for key, code in records}
+    projections = projections or {}
     paths = []
     for b in buildings:
         key = b["id"]
-        if not key.isdigit() or int(key) not in plans:
-            continue
-        code = plans[int(key)]
         p = b["p"]
+        if key in projections:
+            end, code, x, z, a, c = projections[key]
+            if int(key) in plans or p[(code & 63) - 1] != [x, z] or p[end] != [a, c]:
+                raise ValueError(f"Rebuild bay survey for {key}")
+        elif key.isdigit() and int(key) in plans:
+            code = plans[int(key)]
+            end = (code & 63) % len(p)
+        else:
+            continue
         edge = (code & 63) - 1
         if (code >> 24) & 63 != len(p) or not 0 <= edge < len(p):
             raise ValueError(f"Rebuild driveway survey for {key}")
@@ -21,7 +28,7 @@ def driveway_paths(buildings, records):
         size = (code >> 16) & 31
         width = 4.75 if size == 25 else (100 + size) / 40
         base = np.array(p[edge])
-        delta = np.array(p[(edge + 1) % len(p)]) - base
+        delta = np.array(p[end]) - base
         axis = delta / np.linalg.norm(delta)
         center = base + axis * (((code >> 8) & 255) / 20)
         half = axis * (width / 2)

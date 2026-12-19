@@ -1,0 +1,10 @@
+{
+  "source": "https://data.sfgov.org/resource/wntw-x37e.json",
+  "date": "2026-12-11",
+  "residential": 100229,
+  "projections": 4793,
+  "matches": 1710,
+  "projected": 1665,
+  "paved": 1622,
+  "tiles": 658
+}
