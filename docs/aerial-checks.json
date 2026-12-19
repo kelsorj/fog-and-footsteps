@@ -21358,6 +21358,24 @@
       "outline": "d9b872be24a00fb503719f7c3d4b2dfbf2b23f694e27aa78790ec3c55f24203b",
       "model": "76a0aa6c4b0997d4a78d64d55db50fcb3c7af044fcbfac1ba22f230d0837bdbc",
       "note": "Narrow north to south strip west of a second pale roof. The game shows it much darker and slightly longer."
+    },
+    {
+      "id": "0154669",
+      "segment": "6076201",
+      "width": 24,
+      "photo": "8021658bc3e62e140263022cea6e3fa9996393ce6ed61fc8b4c208b635a2c291",
+      "outline": "211e57e82c1e4220938e9d2263be7d1798be12b477db98db9542d20c9f0ccb78",
+      "model": "9bf4d41f7b825c53447c00641834f4089b6d9dded16943ed8b4d86377bc0f7a7",
+      "note": "Medium gray rectangular patch bridges the adjacent roofs. Its north edge is less clear than in the model."
+    },
+    {
+      "id": "0169073",
+      "segment": "6078101",
+      "width": 24,
+      "photo": "b72bf75b6f875c01a83c5d27257468cc1aaa5354cbb35ce502f3d359a12d8482",
+      "outline": "aa81e230559b3887200eb069e2c4cbfa6d1c04b1dac95501aa4d6fd1e5ba5480",
+      "model": "4066512fc5695ebc53e3abf15cb398d34ad0d4bbb38726d2b6d904df7c2e5569",
+      "note": "Small blue-gray square between two buildings appears against green shadow in the aerial image. Surrounding ground is bare in the model."
     }
   ]
 }

@@ -549,7 +549,7 @@ function architecture(
         bridgeTheatre(batch, item, near, entry.owned) ??
         gearyBuilding(
           batch, item, near, entry.owned,
-          near && (id === '0001933' || id === '0008312' || id === '0130651') ? { walker: world, colliders: entry.colliders } : undefined,
+          near && (id === '0001514' || id === '0006543' || id === '0001933' || id === '0008312' || id === '0130651') ? { walker: world, colliders: entry.colliders } : undefined,
         ) ??
         cabrilloBuilding(batch, item, near) ??
         lincolnBuilding(batch, item, near, entry.owned) ??

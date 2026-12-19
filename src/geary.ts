@@ -1,3 +1,4 @@
+import { outerGeary } from './outerGeary'
 import type { MeshLambertMaterial } from 'three'
 import { type Batch, type Building, type Point, Wall } from './geometry'
 import { arch, ivory, panel, point, ridge, roundel, shell, volume, windowPane } from './houseDetails'
@@ -12,6 +13,11 @@ const white = 0xf6f4ed,
   glass = 0x26333e,
   foil = 0xb89859
 const churchLots = new Map<string, [number, number, number, number]>([
+  ['0006543', [-6914.62, 10, 3, 6]],
+  ['0009347', [-6893.33, 4, 1, 2]],
+  ['0001514', [-6623.26, 24, 0, 6]],
+  ['0009752', [-6621.5, 17, 7, 8]],
+  ['0000911', [-6622.19, 14, 8, 10]],
   ['0001933', [-5192.1, 47, 19, 24]],
   ['0006690', [-5098.72, 17, 16, 6]],
   ['0008312', [-5208.93, 13, 9, 10]],
@@ -301,7 +307,7 @@ export function gearyBuilding(
   const s: Site = { w, lot, near, owned, parts: [] }
   if (lot.id === '0001933') star(s, access)
   else if (lot.id === '0006690') methodist(s)
-  else neighbors(s, access)
+  else if (!outerGeary(s, access)) neighbors(s, access)
   lot.top = Math.max(...s.parts.map((part) => part.top))
   return recordProfile(lot, s.parts)
 }

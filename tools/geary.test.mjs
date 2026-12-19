@@ -5,7 +5,7 @@ import { createServer } from 'vite'
 
 const read = (file) => JSON.parse(readFileSync('public/world/' + file + '.json'))
 
-test('Both Geary churches and their neighbors retain distinct heights and stable collision profiles', async (t) => {
+test('Geary churches and their neighbors retain distinct heights and stable collision profiles', async (t) => {
   const server = await createServer({
     configFile: false,
     server: { middlewareMode: true, hmr: false, watch: null },
@@ -20,8 +20,13 @@ test('Both Geary churches and their neighbors retain distinct heights and stable
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
-  const lots = read('-21_1').b
+  const lots = ['-21_1', '-27_0', '-28_0'].flatMap((tile) => read(tile).b)
   const heights = {
+    '0006543': 85.1,
+    '0009347': 58.06,
+    '0001514': 67.36,
+    '0009752': 59.87,
+    '0000911': 59.71,
     '0001933': 79.48,
     '0006690': 71.28,
     '0008312': 62.61,
@@ -42,11 +47,34 @@ test('Both Geary churches and their neighbors retain distinct heights and stable
       assert.equal(gearyBuilding(b, { ...lot, p: lot.p.slice(1) }, near, []), undefined)
       assert.equal(gearyBuilding(b, { ...lot, p: [...lot.p.slice(1), lot.p[0]] }, near, []), undefined)
       assert.ok(parts.length)
-      assert.ok(Math.abs(heights[lot.id] - item.top) < 0.001)
+      assert.ok(Math.abs(heights[lot.id] - item.top) < 0.001, lot.id+" "+item.top)
       profiles.push(parts)
       if (near) all.push(parts)
       for (const group of b.surfaces.values()) assert.ok(group.xyz.every(Number.isFinite))
       for (const group of b.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
+      const probe = (i, j, u, v) => {
+        const [x, z] = lot.p[i],
+          dx = lot.p[j][0] - x,
+          dz = lot.p[j][1] - z
+        const len = Math.hypot(dx, dz)
+        return [x + (u * dx - v * dz) / len, z + (u * dz + v * dx) / len]
+      }
+      if (lot.id === '0006543') {
+        assert.equal(measuredRoof(item, ...probe(3, 6, 10.47, -13.27)), 85.1)
+        for (const u of [4.87, 16.04])
+          for (const v of [-7.71, -18.84]) assert.equal(measuredRoof(item, ...probe(3, 6, u, v)), 74.91)
+      }
+      if (lot.id === '0001514') {
+        assert.equal(measuredRoof(item, ...probe(0, 6, 5.54, -1.9)), 64.05)
+        assert.equal(measuredRoof(item, ...probe(0, 6, 20.29, -2.34)), 67.36)
+      }
+      if (lot.id === '0000911') {
+        assert.equal(measuredRoof(item, ...probe(8, 10, 8, -7)), 57.82)
+        for (const u of [21, 29, 34])
+          for (const v of [-2, -16, -48]) {
+            assert.ok(!parts.some((part) => contains(part.p, ...probe(8, 10, u, v))))
+          }
+      }
       if (lot.id === '0001933') {
         const [x, z] = lot.p[19]
         const len = Math.hypot(13.62, 1.34)
@@ -60,5 +88,5 @@ test('Both Geary churches and their neighbors retain distinct heights and stable
     }
     assert.deepEqual(profiles[0], profiles[1])
   }
-  assert.equal(all.length, 5)
+  assert.equal(all.length, Object.keys(heights).length)
 })

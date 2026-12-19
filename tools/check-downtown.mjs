@@ -866,24 +866,36 @@ async function checkGeary(page) {
   const samples = await page.evaluate(async () => {
     const { walker, world } = demo
     await world.arrive(-5194, 407, true)
-    return [
+    const east = [
       [-5201.76,399.13,13.62,1.34,2.45,55.39],
       [-5201.76,399.13,13.62,1.34,8.04,55.39],
       [-5201.76,399.13,13.62,1.34,13.63,55.39],
       [-5230.23,398.5,14.62,1.44,11.94,55.59],
       [-5116.6,449.41,-8.01,-0.86,6.33,55.97],
-    ].map(([x,z,ax,az,u,floor]) => {
+    ]
+    const west = [
+      [-6918.03,224.83,18.26,1.75,9.16,51.64],
+      [-6623.26,252.12,21.91,3.74,12.39,46],
+      // Across the landing at the top of the longer flight on 23rd.
+      [-6601.44406,235.33891,.994595,.103831,.89,47.16,true],
+    ]
+    const walk=([x,z,ax,az,u,floor,landing=false]) => {
       const dx=ax/Math.hypot(ax,az), dz=az/Math.hypot(ax,az)
       const depth=()=>-(walker.position.x-x)*dz+(walker.position.z-z)*dx
-      walker.spawn(x+dx*u-dz*5.5,z+dz*u+dx*5.5)
-      for(let j=0;j<90;j++) walker.tick(dz,-dx,4.6)
+      const start = landing ? 7.12 : 5.5
+      walker.spawn(x+dx*u-dz*start,z+dz*u+dx*start)
+      for(let j=0;j<(landing?195:90);j++) walker.tick(dz,-dx,4.6)
       const stop=depth(), y=walker.position.y-.87
-      for(let j=0;j<90;j++) walker.tick(-dz,dx,4.6)
-      return {u,floor,stop,y,out:depth(),down:walker.position.y-.87}
-    })
+      for(let j=0;j<(landing?126:90);j++) walker.tick(-dz,dx,4.6)
+      return {u,floor,landing,stop,y,out:depth(),down:walker.position.y-.87}
+    }
+    const climbed=east.map(walk)
+    await world.arrive(-6760,247,true)
+    return [...climbed,...west.map(walk)]
   })
   for (const r of samples) {
-    assert.ok(r.stop > -1 && r.stop < 1 && Math.abs(r.y - r.floor) < .25 && r.out > 5 && r.down < r.y - .75, JSON.stringify(r))
+    const reached = r.landing ? r.stop > -2.3 && r.stop < -1.4 : Math.abs(r.stop) < 1
+    assert.ok(reached && Math.abs(r.y - r.floor) < .25 && r.out > 5 && r.down < r.y - .75, JSON.stringify(r))
   }
-  console.log('Star of the Sea and both adjoining Geary blocks passed the stair walks.')
+  console.log('Geary front steps and 23rd Avenue landing passed both directions.')
 }
