@@ -447,6 +447,12 @@ for line, parallel in crossings:
 for name, _, line, kind in walkways:
     if name == "Mandalay Ln" and kind == "steps" and len(line) == 2 and line[-1][0] == -6176.1:
         line[-1] = [-6165.95, 3660.1]
+    # Ortega's upper lane continues past both flights. Stop the rails
+    # on the uphill side of its sidewalk, clear of the traveled way.
+    if kind == "steps" and name == "Aerial Way" and line[-1][0] == -5825.2:
+        line[-1] = [-5829.2, 3430.5]
+    if kind == "steps" and name == "Cascade Walk" and line[-1][0] == -5945.3:
+        line[-1] = [-5946.4, 3252.8]
 
 data = {
     "source": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",

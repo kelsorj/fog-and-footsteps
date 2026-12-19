@@ -240,6 +240,10 @@ Choose **Difference found in a comparison** to inspect visible discrepancies, in
 
 The ledger records the baseline commit (an entry can override the original baseline), wall catalog, capture date and SHA-256 hashes of the source photo ID, reference image and game render. These match a comparison to the local survey even when a new reference replaces the original. A recheck records the changed revision and render, with new reference details if the camera changed. Keep initial observations when adding follow-ups.
 
+## The two levels of Ortega Street
+
+[Walk along the upper lane](http://127.0.0.1:5175/#walk--5974_3238) or [start near Aerial Way](http://127.0.0.1:5175/#walk--5820_3444). Street photos showed two stretches of concrete retaining wall with a level crossing between them. I sampled both lanes at 78 positions in the 2023 USGS lidar using `tools/ortega_profile.py`. The largest drops were 3.59 m and 4.17 m. The wall caps and joint spacing are approximate. I walked both sides of each wall in the game and checked the opening between them. The stairs at Aerial Way and Cascade Walk now end behind the upper curb.
+
 ## Automatic wall corrections
 
 The [wall scan](wall-clearance.json) found 290,757 obstructed spans along 271,321 walls on 136,626 of the 176,347 buildings. Two runs of the street-level geometry generator across all 2,179 tiles and the Nob Hill core changed the same **133,949 building IDs**. Many of these openings were already hidden by adjoining buildings. The count measures changes to generated geometry and adds nothing to the visual inspection total.

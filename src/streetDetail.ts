@@ -214,6 +214,13 @@ export class StreetDetail {
     const details = this.cells.get(key)
     const roads = original.filter(([name, , path]) => !this.replaced(name, path))
     for (const [i, [name, width, path]] of roads.entries()) {
+      // The two Ortega lanes are 6–7 m apart. The default 9 m road
+      // swallowed the upper sidewalk and ran through the garage fronts.
+      if (name === 'Ortega' && path.length > 2 && path.every(([x, z]) =>
+        x >= -6030 && x <= -5771 && z >= 3220 && z < 3496)) {
+        roads[i] = [name, 6.8, path]
+        continue
+      }
       const turn = upperPacheco(name, path)
       if (!turn) continue
       roads[i] = [name, width, turn.upper]

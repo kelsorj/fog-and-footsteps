@@ -1,3 +1,4 @@
+import { onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
 import { parcelFront } from './parcelFront'
 import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
@@ -195,6 +196,7 @@ export class Relief extends Elevation {
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
+    if (onOrtega(x, z)) return ortegaHeight(x, z, h)
     return x < -5410 && z < -2480 ? tollHeight(x, z, h) : h
   }
 }
@@ -397,6 +399,8 @@ function surface(terrain: Relief, x: number, z: number, material: T.Material) {
   const positions: number[] = [],
     uv: number[] = [],
     indices: number[] = []
+  const grade = x >= -6250 && x <= -6000 && (z === 3000 || z === 3250)
+    ? ortegaSurface(terrain, x, z, positions, uv, indices) : undefined
   const toll = (x === -5750 || x === -5500) && z === -2750
   for (let j = 0; j <= 50; j++)
     for (let i = 0; i <= 50; i++) {
@@ -410,6 +414,7 @@ function surface(terrain: Relief, x: number, z: number, material: T.Material) {
       const u = x + i * 5,
         v = z + j * 5,
         k = i + j * 51
+      if (grade && onOrtega(u, v) && grade(u, v)) continue
       if (toll && portalCell(u, v, x, z, terrain, positions, uv, indices)) continue
       if (!plazaCell(u, v) && !terrain.district(u + 2.5, v + 2.5))
         indices.push(k, k + 51, k + 1, k + 1, k + 51, k + 52)
@@ -1046,7 +1051,7 @@ export class CityWorld {
           cut([door.x - dx, door.z - dz], [door.x + dx, door.z + dz], 1.95)
         }
       },
-      (a, b) => railHeight(ground, a, b),
+      (a, b) => onOrtega(a, b) ? ground(a, b) : railHeight(ground, a, b),
       (u, v) =>
         this.terrain.district(u, v) ||
         plazaCell(u, v) ||
@@ -1105,6 +1110,8 @@ export class CityWorld {
       )
     }
     const b = new Batch(this.terrain, { ...this.finish })
+    if (x >= -6250 && x <= -6000 && (z === 3000 || z === 3250))
+      block.colliders.push(...ortegaWalls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     for (const item of data.b) {
       if (railShelter(b, item, this.railways)) continue
