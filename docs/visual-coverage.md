@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**64,976 of 176,347 buildings (36.85%)** have a recorded comparison. 111,371 still need a first look. Street photos show usable detail for 11,717 buildings (6.64%).
+**73,074 of 176,347 buildings (41.44%)** have a recorded comparison. 103,273 still need a first look. Street photos show usable detail for 11,862 buildings (6.73%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 64,976 | 36.85% | 111,371 | 11,717 | 7,356 | 4,361 | 1,301 | 51,958 |
+| Citywide | 176,347 | 73,074 | 41.44% | 103,273 | 11,862 | 7,482 | 4,380 | 1,323 | 59,889 |
 | Bayview Hunters Point | 11,181 | 1,326 | 11.86% | 9,855 | 34 | 29 | 5 | 5 | 1,287 |
 | Bernal Heights | 7,050 | 271 | 3.84% | 6,779 | 19 | 12 | 7 | 1 | 251 |
 | Castro/Upper Market | 4,937 | 278 | 5.63% | 4,659 | 16 | 12 | 4 | 1 | 261 |
@@ -19,10 +19,10 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Financial District/South Beach | 1,225 | 1,225 | 100.00% | 0 | 22 | 19 | 3 | 2 | 1,201 |
 | Glen Park | 3,188 | 181 | 5.68% | 3,007 | 12 | 9 | 3 | 1 | 168 |
 | Golden Gate Park | 369 | 369 | 100.00% | 0 | 119 | 82 | 37 | 7 | 243 |
-| Haight Ashbury | 2,991 | 245 | 8.19% | 2,746 | 12 | 8 | 4 | 0 | 233 |
+| Haight Ashbury | 2,991 | 2,991 | 100.00% | 0 | 12 | 8 | 4 | 0 | 2,979 |
 | Hayes Valley | 2,028 | 2,028 | 100.00% | 0 | 61 | 44 | 17 | 6 | 1,961 |
 | Inner Richmond | 4,161 | 4,161 | 100.00% | 0 | 616 | 443 | 173 | 40 | 3,505 |
-| Inner Sunset | 7,062 | 1,710 | 24.21% | 5,352 | 1,017 | 615 | 402 | 113 | 580 |
+| Inner Sunset | 7,062 | 7,062 | 100.00% | 0 | 1,162 | 741 | 421 | 135 | 5,765 |
 | Japantown | 280 | 280 | 100.00% | 0 | 15 | 14 | 1 | 1 | 264 |
 | Lakeshore | 2,616 | 369 | 14.11% | 2,247 | 43 | 28 | 15 | 35 | 291 |
 | Lincoln Park | 127 | 127 | 100.00% | 0 | 83 | 65 | 18 | 25 | 19 |
@@ -54,6 +54,6 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 1,759 | 12.79% | 11,998 | 744 | 411 | 333 | 195 | 820 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 54,101 buildings have [aerial comparisons](aerial-checks.json), including 2,143 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,910 distinct buildings. They do not increase the coverage count.
+Across the city, 62,199 buildings have [aerial comparisons](aerial-checks.json), including 2,310 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,910 distinct buildings. They do not increase the coverage count.
 
 Regenerate from both logs and the street index with `npm run survey:coverage`.
