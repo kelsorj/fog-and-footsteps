@@ -21,6 +21,7 @@ import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
 import { clearOrtegaDivider, onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
 import { clearsGarage, fitGarage, garagePlan, residentialGarage } from './residentialGarage'
+import { exteriorSteps, foundationTrim, raisedEntry } from './entrySteps'
 import { fitThreshold, framedEntry, windowSill } from './openingGrade'
 import { streetEntry, residentialDoor, wallColumns } from './residentialEntry'
 import { fitsRoof, pitchedRoof, setFlatRoof, type RoofProfile } from './roofProfile'
@@ -517,6 +518,7 @@ function architecture(
   stories: number,
   residence: number,
   driveway: number,
+  foundation: number,
   profile: RoofProfile | undefined,
   clearance?: Uint32Array,
 ) {
@@ -804,13 +806,24 @@ function architecture(
     const plan = driveway && clearance && !blocked && !retail && !frontage && (!layout || layout.edge === i)
       ? garagePlan(driveway, p.length, i, l) : undefined
     const garage = plan && fitGarage(w, plan, floor + level, pitch * ((layout?.bay ?? 0) + 0.5))
-    if (garage) residentialGarage(w, garage, floor + level, trim, id)
+    const raised = garage && foundation ? raisedEntry(w, foundation, i, garage, floor, top, rows) : undefined
+    const flight = raised?.flight
+    if (garage) {
+      const door = flight ? { ...garage, entry: flight.entry, step: flight.step } : garage
+      residentialGarage(w, door, flight ? top - 0.25 : raised?.band ?? floor + level, trim, id)
+      if (raised) foundationTrim(w, raised, trim)
+      if (flight) exteriorSteps(w, flight, trim, world, entry.colliders)
+    }
     const entrance = !layout && !garage && !hasFront && !glazed
       ? fitThreshold(w, cols, floor, floor + level, blocked, rows === 1)
       : undefined
+    const spacing = raised?.level ?? level
     for (let j = 0; j < rows; j++) {
-      if (hasFront && j === rows - 1) continue
-      const y = top - level * (j + 1)
+      const ground = j === rows - 1
+      // The garage level has its own trim and entrance. Keep residential
+      // windows out of it, just as for a dedicated street frontage.
+      if (ground && (hasFront || raised)) continue
+      const y = top - spacing * (j + 1)
       for (let k = 0; k < cols; k++) {
         const u = pitch * (k + 0.5),
           ww = Math.min(pitch * 0.64, 1.98)
@@ -818,10 +831,9 @@ function architecture(
         // one neighbor never retextures the other sides of this house.
         const variant = cell(Math.floor(r() * 64))
         if (glazed && (salesFloor || j === rows - 1)) continue
-        // A single-unit home gets one estimated primary entry. A photo
-        // or a custom frontage on that wall already took precedence above.
-        const ground = j === rows - 1
         if (ground && garage && !clearsGarage(garage, u, ww)) continue
+        if (flight && y + spacing * 0.22 < flight.step + 2.61 &&
+          Math.abs(u - flight.entry) < ww / 2 + 0.89) continue
         if (ground && entrance && k === entrance.bay) {
           framedEntry(w, u, entrance, trim, variant)
           continue
@@ -829,12 +841,12 @@ function architecture(
         if (ground && !garage && layout && i === layout.edge && k === layout.bay) {
           if (residentialDoor(w, u, layout.sill, y + level, trim, id, layout.low)) continue
         }
-        const bottom = y + level * 0.22
+        const bottom = y + spacing * 0.22
         if (blocked && bottom < blocked[k]) continue
         // Keep each window head aligned with the row. Raise the sill
         // where it would hit the hillside, including exposed basements.
         const sill = windowSill(w, u, ww, bottom)
-        const pane = y + level * 0.84 - sill
+        const pane = y + spacing * 0.84 - sill
         if (pane < 0.55) continue
         w.face('glass', white, u - ww / 2, sill, ww, pane, 0.055, variant)
         w.ledge(trim, u, sill - 0.06, ww + 0.21, 0.15, 0.22)
@@ -871,6 +883,7 @@ export class CityWorld {
   private approaches = new Map<string, Uint32Array>()
   private openings = new Map<string, Uint32Array>()
   private garages: Uint32Array = new Uint32Array()
+  private foundations: Uint32Array = new Uint32Array()
   private roofProfiles: Record<string, RoofProfile> = {}
   private flatRoofs: Record<string, number[]> = {}
   private stories: Uint32Array = new Uint32Array()
@@ -898,6 +911,7 @@ export class CityWorld {
       stories,
       entries,
       garages,
+      foundations,
       openings,
       paving,
       roofProfiles,
@@ -922,6 +936,7 @@ export class CityWorld {
       loadPairs(url + 'stories.bin'),
       loadPairs(url + 'residential-entries.bin'),
       loadPairs(url + 'driveways.bin'),
+      loadPairs(url + 'raised-entries.bin'),
       loadPairs(url + 'curb-openings.bin'),
       loadPairs(url + 'driveway-paving.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
@@ -954,6 +969,7 @@ export class CityWorld {
     world.stories = stories
     world.entries = entries
     world.garages = garages
+    world.foundations = foundations
     world.approaches = pavingTiles(paving)
     world.openings = openingTiles(openings)
     world.roofProfiles = roofProfiles
@@ -1377,6 +1393,7 @@ export class CityWorld {
           lookup(this.stories, item.id),
           near ? lookup(this.entries, item.id) : 0,
           near ? lookup(this.garages, item.id) : 0,
+          near ? lookup(this.foundations, item.id) : 0,
           this.roofProfiles[item.id],
           this.streets.groundPlans[item.id] || this.railways.data.clearance[item.id] ||
             this.land.spaces.data.yardRoofs?.[item.id] || sloatWings.has(item.id)

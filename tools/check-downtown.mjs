@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 
 export async function checkDowntown(page) {
   await checkFulton(page)
+  await checkRaisedEntrances(page)
   await checkStreetRoutes(page)
   await checkCrosstown(page)
   const results = await page.evaluate(async () => {
@@ -754,6 +755,36 @@ async function checkStreetRoutes(page) {
   assert.ok(tunnel > 48 && deck > 61 && Math.abs(deck - paths.hyde[0][2]) < 0.1)
   assert.ok(paths.broadway[0][2] < deck - 6 && paths.broadway[0][2] > 54)
   console.log('Howard, the garden bridge, Broadway under Hyde and three downtown alleys passed.')
+}
+
+async function checkRaisedEntrances(page) {
+  const climbs = await page.evaluate(async () => {
+    const { walker, world } = demo
+    const samples = []
+    // Door center, outward direction, projection and landing elevation.
+    // 0020328 has a sloping approach. 0087852 faces across the other axis.
+    for (const [x, z, dx, dz, run, landing] of [
+      [-2363.428, 1220.58, 0.99998, 0.00676, 4.15, 51.232],
+      [-4647.177, 6230.039, -0.17778, 0.98407, 2.85, 102.05],
+    ]) {
+      const px = x + dx * (run + 0.89)
+      const pz = z + dz * (run + 0.89)
+      await world.arrive(px, pz, true)
+      walker.spawn(px, pz)
+      const distance = () => (walker.position.x - x) * dx + (walker.position.z - z) * dz
+      for (let j = 0; j < 215; j++) walker.tick(-dx, -dz, 3.4)
+      const door = distance()
+      const height = walker.position.y - 0.88 - landing
+      for (let j = 0; j < 160; j++) walker.tick(dx, dz, 3.4)
+      samples.push({ x, door, height, exit: distance() - run, drop: landing + 0.88 - walker.position.y })
+    }
+    return samples
+  })
+  for (const r of climbs) {
+    assert.ok(r.door > 0.27 && r.door < 0.63 && Math.abs(r.height) < 0.12, JSON.stringify(r))
+    assert.ok(r.exit > 0.4 && r.drop > 0.65, JSON.stringify(r))
+  }
+  console.log('Raised garage entrances reached from the street and descended successfully.')
 }
 
 async function checkFulton(page) {

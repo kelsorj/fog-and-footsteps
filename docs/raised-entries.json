@@ -1,0 +1,11 @@
+{
+  "source": "USGS CA_SanFrancisco_1_B23",
+  "levels": [
+    0,
+    8
+  ],
+  "raised": 8603,
+  "sampled": 7941,
+  "profiles": 124,
+  "stairs": 123
+}
