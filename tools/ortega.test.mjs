@@ -76,3 +76,49 @@ test('Eastern Ortega has a usable street view or aerial comparison for each buil
   assert.equal(sites.length, 123)
   assert.deepEqual(sites.filter((s) => !seen.has(s)), [])
 })
+
+test('19th and Ortega has four passable pump lanes and separate shop and pharmacy roofs', async () => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  try {
+    const { Batch, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
+    const { ortegaCorner } = await server.ssrLoadModule('/src/ortegaCorner.ts')
+    const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+    const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+    const { entries: roofs } = JSON.parse(readFileSync('docs/aerial-checks.json'))
+    const b = new Batch({ at: () => 118 }, {})
+    const lots = ['-26_13', '-27_13'].flatMap((k) => JSON.parse(readFileSync('public/world/' + k + '.json')).b)
+    for (const [id, views] of [['0097180', 4], ['0067970', 4], ['0161468', 2], ['0001668', 4]]) {
+      const lot = lots.find((l) => l.id === id)
+      const parts = ortegaCorner(b, lot, true, [])
+      assert.ok(parts?.length)
+      assert.deepEqual(parts, ortegaCorner(b, lot, false, []))
+      assert.equal(ortegaCorner(b, { ...lot, p: lot.p.slice(1) }, true, []), undefined)
+      assert.ok(parts.every((part) => part.top > part.base && part.p.flat().every(Number.isFinite)))
+      assert.equal(entries.filter((e) => e.id === id && e.recheck?.revision === 'ortega-1').length, views)
+      assert.equal(roofs.find((e) => e.id === id).recheck.revision, 'ortega-1')
+      if (id === '0097180') {
+        const w = new Wall(b, -6512.48, 3377.46, -6502.48, 3378.46)
+        const blocked = (u, v) => {
+          const [x, , z] = w.pt(u, 0, v)
+          return parts.some((s) => s.base < 120 && s.top > 118 && contains(s.p, x, z))
+        }
+        for (let i = -4; i <= 16; i += 0.25) {
+          assert.ok(!blocked(i, 5.1))
+          assert.ok(!blocked(7.6, i))
+        }
+        for (const u of [4.42, 10.82]) for (const v of [1.92, 8.28]) assert.ok(blocked(u, v))
+      }
+      if (id === '0001668') {
+        assert.ok(Math.abs(measuredRoof(lot, -6515.5, 3446) - 126.22) < 0.01)
+        assert.ok(Math.abs(measuredRoof(lot, -6489, 3444) - 130.88) < 0.01)
+        assert.equal(measuredRoof(lot, -6491, 3466), lot.base)
+      }
+    }
+  } finally {
+    await server.close()
+  }
+})

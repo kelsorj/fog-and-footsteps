@@ -11065,7 +11065,12 @@
       "photo": "3fbbbf23f10e73d2326962aea6eacb330ed3c08b7cf351d6066f5913c9276764",
       "outline": "79fe147d0c1ee78e7fff6a14a41be167ccf49ca98fc971346b037b24de19b76c",
       "model": "f9798e2a5abc3db78ab23444157cbc868223c37d77499d16cc791e850a21cbea",
-      "note": "Long white roof separate from the wider gray roof to the west. The game has this eastern rectangle. Street photos show an open structure nearby, outside the center of this crop."
+      "note": "Long white roof separate from the wider gray roof to the west. The game has this eastern rectangle. Street photos show an open structure nearby, outside the center of this crop.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "9a15392e03b6b61fc27873e8799591a908859502e4d1062392e262c8fdd4daf9",
+        "note": "The service shop remains separate east of the canopy with a light front fascia. The roof is darker than in the aerial."
+      }
     },
     {
       "id": "0056126",
@@ -11075,6 +11080,48 @@
       "outline": "fa2c791fcd855b551ab808173c597589b4419b2bd147f96a0403c8cac500f9bb",
       "model": "86fb1fbfd867b042d026900818ab3e3cc444dd7b64fee320f0aa8bc9f9ae6af1",
       "note": "Dark horizontal roof with a lighter middle and a pale neighbor to the south. The flat game roof has the small jog, but the ridge and the end facing the cross street need checking."
+    },
+    {
+      "id": "0097180",
+      "segment": "915101",
+      "width": 24,
+      "photo": "f4007e98a2345f9a8fec104265535a1af5d805224cf760146734d7c8bf48ecbb",
+      "outline": "6a044f1de6eced5866d41b7b03f5b5edc62f3620821ed4eeffe30eeec69e1fb9",
+      "model": "c3f0205ec376063ed0c14b15cf577425fd58416d0e651b77f940c591ac243d47",
+      "note": "A small bright rectangle runs across the lot west of a separate, longer white roof. The street view identifies this western volume as the pump canopy. The model fills it to the ground.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "bbe10802712bc3517e201318397264db090d872e4bb688860dd4fa308248759a",
+        "note": "The lighter rim now surrounds a shallow rectangular roof. Its edges extend beyond the original ground outline, as in the laser returns."
+      }
+    },
+    {
+      "id": "0161468",
+      "segment": "915101",
+      "width": 24,
+      "photo": "177780d798f38246200a06d1a14f1237f94ab23a966e70d164df469bd6b07e7b",
+      "outline": "c465cbb6e37cbdc126dc2fc9a22b2a5efb65566ae7431711fdc42ef52a096feb",
+      "model": "f6185b58f0524de0c9bff77635c7beff2df97bfc833d6407af571c763ca1752c",
+      "note": "A pale nearly square roof abuts a larger light patch on the west. The game separates it onto a much clearer pad, with an added raised white rim.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "dfbfaa63b99ff2ea66e007d17f4a9d4ee7ed5d1394c3569625158a2735c4e088",
+        "note": "A small pale square remains at the end of the shop. The white edge of the old box has been replaced with a modest lip toward the driveway."
+      }
+    },
+    {
+      "id": "0001668",
+      "segment": "916101",
+      "width": 90,
+      "photo": "cdb3a1d36b73121c5b76675073b7c69148ee954f91a238e881c2315b0dd74b2d",
+      "outline": "27cddcd6d45fdbd75b75298de5fadce1add924fcfc0ca1d478050f3f4eb2e05a",
+      "model": "b65d192e236a5e1aa4697b8daf4d4d6c10b05f6455c17adc7bdb245a74d20005",
+      "note": "A dark western roof and lighter eastern roof share one broad lot with a notch to the south. The game covers both with a single brown plane.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "5f41522d024a87ad5cacc7118ad6cc8436a6d6f72403aa7ea5e288d59c1ad2c0",
+        "note": "Two separate tones and levels now reproduce the split and the south notch. The trunk formerly sticking out of the darker western plane is gone."
+      }
     }
   ]
 }

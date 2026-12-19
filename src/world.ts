@@ -1,3 +1,4 @@
+import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
 import { onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
 import { parcelFront } from './parcelFront'
@@ -248,6 +249,7 @@ function groundTexture(
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
   if (x === -6750 && z === 3500) forecourt(g)
+  if ((x === -6750 || x === -6500) && z === 3250) ortegaPaving(g)
   if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
     g.save()
@@ -450,6 +452,7 @@ function architecture(
       ? sloatGarden(batch, near)
       : taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
+        ortegaCorner(batch, item, near, entry.owned) ??
         pachecoBuilding(batch, item, near) ??
         quintaraBuilding(batch, item, near) ??
         riveraBuilding(batch, item, near) ??
@@ -1027,6 +1030,7 @@ export class CityWorld {
       (cut) => {
         houseCuts(x, z, cut)
         if (x === -6750 && z === 3500) pachecoCuts(cut)
+        if ((x === -6750 || x === -6500) && z === 3250) ortegaCuts(cut)
         if (x === -6250 && z === 3500) garageCuts(cut)
         // Forecourt entrances on both sides of Ulloa and Claremont.
         if (z === 4750 && (x === -6000 || x === -5750)) {

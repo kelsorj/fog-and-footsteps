@@ -128052,7 +128052,12 @@
       "photo": "810ac83b7d5b092ab9672183440d3ab9376bca7da981ed480fbe84a879f2a7be",
       "model": "eb4800b343ff9265221dfebb4d8f96855983dc2febe5e090b4e91b24358231e8",
       "finding": "obscured",
-      "note": "A wall cuts off all but the top strip of the lower row. The game leaves the fronts exposed at the upper road."
+      "note": "A wall cuts off all but the top strip of the lower row. The game leaves the fronts exposed at the upper road.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "80b9ab151b0fd05556bffb8719b5a1068a6c9eeac0b83fc954a52850951f0759",
+        "note": "The low parapet now separates the upper pavement from the lower row. The angle obscures most of the target and the tree at right is missing."
+      }
     },
     {
       "id": "0123520",
@@ -128066,7 +128071,12 @@
       "photo": "295603dcafbd7135be78493f1bac4b5d99e1bb6593df1407740059df1115e612",
       "model": "e2e9583e48231ea7dbeb2a5881fd0d959c29af4e84b25f6f8d45ae7033eea3ae",
       "finding": "obscured",
-      "note": "Roof edges peek over the long shadowed concrete parapet. There is too little of the target to compare."
+      "note": "Roof edges peek over the long shadowed concrete parapet. There is too little of the target to compare.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "e26c811f6bbdb3740524df248857667cd919d24c082dba8e59fb5c00049f7be9",
+        "note": "The formerly continuous slope is now a retaining face beside the upper road. Roof edges on the lower side remain more exposed in the game."
+      }
     },
     {
       "id": "0058396",
@@ -128542,7 +128552,12 @@
       "photo": "14cfbd660c30bcea651d9c16401fd6a36d178633e2b09f845b208bdeaafb7772",
       "model": "2ac01c67dce8a48a7b524583fbfaee13e897d360c950cdf62a8158ef0dd34653",
       "finding": "partial",
-      "note": "A blue fuel sign and white canopy are visible across the intersection. The model shows a low rectangular block and the angle warning limits alignment."
+      "note": "A blue fuel sign and white canopy are visible across the intersection. The model shows a low rectangular block and the angle warning limits alignment.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "2aa7cc0638871108d4770e9bac2f0ae1875add1a8fc7539f75d4decf6fa6aec2",
+        "note": "Beyond the street corner the taller pylon and blue edge are now distinct. Little of the service front is legible from here."
+      }
     },
     {
       "id": "0114752",
@@ -128892,7 +128907,12 @@
       "photo": "bb158a641e998c9e0ead22513636ca93c336ba949b68419effb112b98e1c3cd6",
       "model": "e0b8bc078a589a77d91925edec026b1eaf5bb96a1a4ba2bd4b9186cb1d36b890",
       "finding": "mismatch",
-      "note": "An open fuel canopy, several pumps and a shop at the back occupy the intersection. The game has a solid low volume over an otherwise empty forecourt."
+      "note": "An open fuel canopy, several pumps and a shop at the back occupy the intersection. The game has a solid low volume over an otherwise empty forecourt.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "fb607777753dc4026fa7a2380bc2c0d700583f0d97e78f0112c6e044ca80b1ec",
+        "note": "The service shop has two dark bays under red headers with a glass office to their left. The neighboring upper wall is still different."
+      }
     },
     {
       "id": "0032591",
@@ -129130,7 +129150,12 @@
       "photo": "af9e7b926258f16c33e4c94bbbd4b940597bf5f8f89de393836db0a7d861a272",
       "model": "b72d3345c9fa01635a867a6a01eb85b63dc73aff743b398ee9a46734426fc6de",
       "finding": "partial",
-      "note": "Part of a pale upper row is visible over the dark median wall. The earlier game render also has stairs protruding onto the upper road."
+      "note": "Part of a pale upper row is visible over the dark median wall. The earlier game render also has stairs protruding onto the upper road.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "e7cffe21fb5519be938e549207e7ce1f8b9f5a0dc8c21820a1aefbb911f97774",
+        "note": "The retaining wall now follows the grade and the former stairs in the traveled lane are gone. The small upper walls beyond the parapet remain generic."
+      }
     },
     {
       "id": "0123520",
@@ -129144,7 +129169,12 @@
       "photo": "5f5625b59b0a1a98ea8c68be7b5bd9bcb7d45866d239781cf440828172903d1d",
       "model": "09b0ad515937b44f41af701834bda2e69e99032b00045e9b7a494076e95b810e",
       "finding": "partial",
-      "note": "The alternate angle reveals several light upper walls behind the low concrete parapet. The exact building boundary is hidden by the frame edge."
+      "note": "The alternate angle reveals several light upper walls behind the low concrete parapet. The exact building boundary is hidden by the frame edge.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "a431c1128f30f95413972c280db5d45545888e2feccc59a2b2dcd264aed9938b",
+        "note": "The continuous parapet now screens part of the lower street. The thin strip of upper walls across it needs clearer reference angles."
+      }
     },
     {
       "id": "0161650",
@@ -129256,7 +129286,12 @@
       "photo": "d03cea416b55cc4d1e8cd18bc366d85a3862f60d4a47990841d84351a0defb83",
       "model": "b277ead60288a5970e3c553cd6af758e7c9fa5880004b427025454b3bbb0ca10",
       "finding": "mismatch",
-      "note": "The angle from the signals confirms an open blue-edged fuel canopy on slender posts, with a separate small store. The game shows a low brown building."
+      "note": "The angle from the signals confirms an open blue-edged fuel canopy on slender posts, with a separate small store. The game shows a low brown building.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "2819e9ab0ba4ffa6fa504e05abbc72e1b2c1d45ef58667972e3a686e991f36c2",
+        "note": "The auto service band is visible behind the canopy. The pylon is nearly edge-on and the forecourt is missing the traffic signal."
+      }
     },
     {
       "id": "0032591",
@@ -129438,7 +129473,12 @@
       "photo": "fc3e3f08586b62ad823e73519f8a2610371e7633062840b3b203a703ce83da98",
       "model": "49675f05d6989a0195139bc79724304378c74d271a059eebef655d7c7f3a4ace",
       "finding": "partial",
-      "note": "The upper part of a dark bay and the adjacent pale row rise above the wall. The game exposes a taller wall on the left and has rails protruding onto the right side."
+      "note": "The upper part of a dark bay and the adjacent pale row rise above the wall. The game exposes a taller wall on the left and has rails protruding onto the right side.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "116a0707170d6815f424b64b795f59598260c83f6e9e1b02d03e313e4cbe9529",
+        "note": "The wall runs toward the crest and the rails end on the right sidewalk. The buildings and tree above that sidewalk still differ."
+      }
     },
     {
       "id": "0123520",
@@ -129452,7 +129492,12 @@
       "photo": "541aceea29908d5ee521e2dcbd691b76a7695d9a6651f8c3cc93e01a411e7e2c",
       "model": "21b3f32097bcddc98d117460573082185f9441b1d49fe84c92c928376bb24396",
       "finding": "partial",
-      "note": "A white peak and a dark balcony show beyond the parapet. The camera looks along the road and the lower facade stays hidden."
+      "note": "A white peak and a dark balcony show beyond the parapet. The camera looks along the road and the lower facade stays hidden.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "7b1a2af024c862807d4775deb2ba06c6ba0db13b8bc029befbeb00d03ffb904d",
+        "note": "The new cap follows the grade while the roadway stays clear. The lower row still has boxy roofs and the trees across the road are missing."
+      }
     },
     {
       "id": "0161650",
@@ -129564,7 +129609,202 @@
       "photo": "c5cfd10863ff6759d39e28166d2e24c955cc606a8433cabf9e69075183cc9534",
       "model": "2c6d4eed671200298cf6be80fb10432c273c5d6c9d35748caf35084a0f66c140",
       "finding": "mismatch",
-      "note": "The view along the station shows open pavement beneath a deep blue-trimmed canopy. A two-story box fills the same position in the model."
+      "note": "The view along the station shows open pavement beneath a deep blue-trimmed canopy. A two-story box fills the same position in the model.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "ce023082ee049b6d11b50833765b9e9fb347ebb47a3b8f1b9d9c56774035d86d",
+        "note": "The model has an open paved drive with a separate canopy on posts. The houses across the driveway still lack their stairs and bays."
+      }
+    },
+    {
+      "id": "0097180",
+      "segment": "915101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-10-04",
+      "source": "188ad27f88051e6fe8970bf7dfb1447a45f53a5376c474b6da657dc645ffceaf",
+      "yaw": 0.1030761,
+      "photo": "b3870a1022db7ede10c696fa9d6b02e638d50e981504f9e933d7ed6893be5f29",
+      "model": "3f3a447cb725bd7f210f97fd442bd843ffee6f1d63d5b01aaa78caa26a93b02c",
+      "finding": "mismatch",
+      "note": "The narrow side of an open white canopy has blue trim, two visible pumps and two columns. A two-story brown house closes the whole drive in the game.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "0c6329094f576ff6c37107491d3849913ba8aa1d2731441ca8132819e104d6b5",
+        "note": "The drive now passes under the narrow white canopy with a blue edge and four supports. The sign on the short end is missing."
+      }
+    },
+    {
+      "id": "0161468",
+      "segment": "915101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-10-04",
+      "source": "e60f5e1bf8a62218d9ec56cf38c3b60bc882bd91c43533513cba1646a0df5768",
+      "yaw": -0.0729278,
+      "photo": "af0fda7b2b41a194ac019ccc226a1b9a8800f47baa86ddb659cfeb43b1158c54",
+      "model": "708de6a7952895af6c674513d09f2274c9fda5f693b0833d54fbe44fba4dbd83",
+      "finding": "partial",
+      "note": "The low rear shed is visible through an open lane beside the pumps. The canopy blocks part of its roof and the model center falls on another building.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "7c0a09ccf6592e9ec4bf0b27d186a858ee16d2a8a16f77f12825644e48447a34",
+        "note": "The low rear structure now has a shallow light roof and dark front, at the end of an open drive. The camera is biased toward the fuel canopy."
+      }
+    },
+    {
+      "id": "0001668",
+      "segment": "916101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2023-10-04",
+      "source": "220f33b79ef5b7bd75d465ce0663570edce9b088d8148ce9305bc9561c9330ee",
+      "yaw": 0.0265767,
+      "photo": "530f23d8f5c6e787c8e6dbc67415ab67edd790990aaba59997e01f4addf37177",
+      "model": "374681089b251563d455378c5e0873499f6e2df577a4ff0bfb7a93ccf6af5ac3",
+      "finding": "mismatch",
+      "note": "White pharmacy frontage has glass at sidewalk level under green awnings. Three rows of brick and dark windows fill the model.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "3a1f934d5480c64cc5c3cd0ea7a4b5cb0e23be176fbfd9cac148e0da1d9db843",
+        "note": "Broad green shades and dark glass now sit below a pale band. The real supports are thicker and the pavement is warmer."
+      }
+    },
+    {
+      "id": "0097180",
+      "segment": "915101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2023-10-04",
+      "source": "513248950f447abd032b23dbc498cc5ed8b26427cb722ef61a55e38b07567911",
+      "yaw": -0.6123489,
+      "photo": "96bcbea8a557f4df6c5fe4801e9a03cb6ef65c6080325cbd5e4e722918f861bb",
+      "model": "84dc461fa982b841173d8c8fc9181d403d3811f3610f9c31196334ffbdfb44b4",
+      "finding": "mismatch",
+      "note": "The long blue fascia runs back toward a service shop with a pair of bays. The model has a row of windows and a solid wall facing 19th.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "75e1eb72f4ff62e25dd6e26195a151569c2ea3639d10dda6e8f354d42b32d708",
+        "note": "The blue fascia, pumps and two dark shop bays are visible together from the south. Pump colors and signs are simplified."
+      }
+    },
+    {
+      "id": "0161468",
+      "segment": "915101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2023-10-04",
+      "source": "dc20bf4dfe08c81fc0e6a56c56cc2ffb5cdd675bf72590fe0748cdccaa8feb8f",
+      "yaw": 0.1779396,
+      "photo": "b5e499abab2778ad84d104be6cb888e3b754049078cd9c1a48ff0e1d6534ad6c",
+      "model": "c88eb9a8fc3efa823d3d196f1b6dd64d31723b55f46b0d41fbfc0c6b1be00bae",
+      "finding": "partial",
+      "note": "A short white edge sits above a shadowed back corner at the end of the driveway. The neighboring house dominates the left of the frame.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "97c6dbdab215b8230f5f604ddadcf819bb2a406000ed75bdb750ea63a31a78ec",
+        "note": "The small dark opening remains visible beside the taller shop. Its width and trim are estimates because the vehicles obscure the lower wall."
+      }
+    },
+    {
+      "id": "0001668",
+      "segment": "916101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2023-10-04",
+      "source": "bd05c80cf07b46cd5229671a6537590ee8bb6b8e7876817ea39d387855e2af43",
+      "yaw": 0.0802054,
+      "photo": "0df441858878f2463d3f6991fd750617cabc0a56bec94623476f9224f9eb4146",
+      "model": "4c57a442908b07998d9cfec3e3812ee587e53142df01fc74065c784eea54d52f",
+      "finding": "mismatch",
+      "note": "Red pharmacy letters sit on a broad pale band over tall glazed bays with individual green shades. The game has upper residential windows instead.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "353676bbc0de0ea8964de5d62d312d1b6c1081d371638bc6e7107b1ca318135a",
+        "note": "The red pharmacy name faces the street above the glazing. The shade brackets are visible but the windows lack the posters and reflections."
+      }
+    },
+    {
+      "id": "0097180",
+      "segment": "915101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2023-10-04",
+      "source": "4eb2a0a1467cb5c9d0c4ceb0d1cd0e1966b596fe3b9fe06f066fa7bb3b47f22f",
+      "yaw": -0.8050706,
+      "photo": "0082b5affe13ca5a2f3555c80cfb6265cfd70baf40fd2a5ae8b36631eafadaf7",
+      "model": "de332400f2a634c42491dc490a5ab24a8d15c37058c180c8c781b53895791974",
+      "finding": "mismatch",
+      "note": "A tall blue price pylon marks the corner and the canopy opens to traffic behind it. Both are missing at the intersection in the game.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "97aa7233b64857f1e407364b4933a805408cfbb4ab0e7033576dbe7136f41628",
+        "note": "The canopy and separate tall sign now stand clear of the intersection. The traffic lights and utility poles are absent."
+      }
+    },
+    {
+      "id": "0001668",
+      "segment": "916101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2023-10-04",
+      "source": "b4c986750c75416c31946728092f4b43ec56e062ca52987fd296ccf524fc8944",
+      "yaw": 0.082188,
+      "photo": "74b09574450fae98e0219afd5f345e9364cd411aa3a6f08c89f217d4edf558ce",
+      "model": "02a68c3cc35b46810f3ef09e9f7703c44d89016fef6105b2f845ca35d57db712",
+      "finding": "mismatch",
+      "note": "Pale stucco gives way to tan masonry at a deep red entrance. The long brick wall in the model has neither the corner column nor entrance.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "60fa64129a774bda9076b1a58804e011ca4e0c98c1ed2548fc04f4ee411ed38d",
+        "note": "The one-story facade now changes from cream to tan with narrower panes near the red projection. The entrance recess needs more depth."
+      }
+    },
+    {
+      "id": "0097180",
+      "segment": "915101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2023-10-04",
+      "source": "210431f98e4119d2574e23ff2b0d3342cf4d9a9d7d9ba70594b8ce74721c93ed",
+      "yaw": -0.918423,
+      "photo": "093a46ee87039621e3a8c27cd6b25ec66da30b45a8f06a1314e555613b123274",
+      "model": "8ee23b8e71a84153e9490fdd6e8071230a4b851a8b6bce184d36b2ec815a6808",
+      "finding": "mismatch",
+      "note": "Looking past the traffic lights confirms daylight through the fueling area and a tall narrow sign near the corner in place of the continuous building.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "3758a776b499fe05de5becdf4480c84c1581c159198a98570c5a9421cf8287a3",
+        "note": "The station stays open from the far side of Ortega. Prices are symbolic and the adjacent houses are still generic."
+      }
+    },
+    {
+      "id": "0001668",
+      "segment": "916101",
+      "baseline": "4a8b524ae762c7a81ae52eedf31ce581ea78220a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2023-10-04",
+      "source": "22f308968ce51291a3ca0232b2160b5769968135de6a9f49c776aec851baaa36",
+      "yaw": 0.0848864,
+      "photo": "e5ba8fdb0e580ce10ac55a994169b7a80d6cbf08a399c45bc51cbf826f2c7269",
+      "model": "40777f7dfbd7c8bed96feed1d2c8d0f25b0ccc39825733221c2c7f7d4c246a2c",
+      "finding": "mismatch",
+      "note": "At the Ortega corner a white fascia wraps over recessed glass and the store name. The game has a projecting residential corner with dark punched windows.",
+      "recheck": {
+        "revision": "ortega-1",
+        "model": "59d052f22375635173fdd991cbcb8ae9ef797da449160b554ed6f325592572bb",
+        "note": "The corner has a pale fascia with red type above green shades. The sign treatment and window spacing are approximate."
+      }
     }
   ]
 }

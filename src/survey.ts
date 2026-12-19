@@ -104,7 +104,14 @@ const pachecoViews = new Map<string, View>([
   ['0066933', ['Pacheco · gable beside the station', -6522, 3625]],
   ['0074650', ['19th Avenue · mint corner', -6557, 3604]],
 ])
+const ortegaViews = new Map<string, View>([
+  ['0097180', ['19th Avenue · pump canopy', -6526, 3381]],
+  ['0067970', ['Ortega · service shop', -6505, 3399]],
+  ['0161468', ['19th Avenue · rear shed', -6509, 3373]],
+  ['0001668', ['19th Avenue · pharmacy', -6533, 3440]],
+])
 const tours = new Map([
+  ['ortega', ortegaViews],
   ['pacheco', pachecoViews],
   ['quintara', quintaraViews],
   ['rivera-field', riveraFieldViews],

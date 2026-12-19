@@ -5,10 +5,10 @@ const red = 0xa82044
 const trim = 0xf3f1e9
 const dark = 0x2b2b32
 
-export function priceSign(w: Wall, parts: Part[], x: number, z: number, top: number) {
+export function priceSign(w: Wall, parts: Part[], x: number, z: number, top: number, color = red) {
   const y = w.b.at(...point(w, x, z))
-  w.ledge(red, x - 0.84, (top + y) / 2 - 0.25, 0.46, top - y + 0.5, 0.46, z)
-  w.ledge(red, x, top - 2, 2.14, 4, 0.46, z)
+  w.ledge(color, x - 0.84, (top + y) / 2 - 0.25, 0.46, top - y + 0.5, 0.46, z)
+  w.ledge(color, x, top - 2, 2.14, 4, 0.46, z)
   parts.push(volume(w, x - 0.84, z, 0.46, 0.46, y - 0.5, top))
   parts.push(volume(w, x, z, 2.14, 0.46, top - 4, top))
   // Keep price rows abstract. The photographed prices are historical.
@@ -24,10 +24,10 @@ export function priceSign(w: Wall, parts: Part[], x: number, z: number, top: num
   }
 }
 
-export function fuelPump(w: Wall, x: number, y: number, v: number, near: boolean) {
-  w.ledge(red, x, y + 0.64, 0.66, 0.94, 1.03, v)
+export function fuelPump(w: Wall, x: number, y: number, v: number, near: boolean, color = red) {
+  w.ledge(color, x, y + 0.64, 0.66, 0.94, 1.03, v)
   w.ledge(dark, x, y + 1.51, 0.62, 0.81, 1.03, v)
-  w.ledge(red, x, y + 2, 0.76, 0.2, 1.22, v)
+  w.ledge(color, x, y + 2, 0.76, 0.2, 1.22, v)
   if (!near) return
   for (const side of [-1, 1]) {
     w.ledge(trim, x + side * 0.32, y + 1.52, 0.04, 0.68, 0.84, v)

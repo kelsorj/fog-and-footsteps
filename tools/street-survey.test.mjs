@@ -9,7 +9,7 @@ import { alignmentWarning, frameHeight, gridCos, gridSin, horizon, roofCamera, s
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
 
-test('The survey and game agree on measured roof heights on 44th, 45th and 47th avenues, Vicente, Santiago, Rivera, Quintara and Pacheco', () => {
+test('The survey and game agree on measured roof heights on 44th, 45th and 47th avenues, Vicente, Santiago, Rivera, Quintara, Pacheco and Ortega', () => {
   const { low, yardRoofs } = JSON.parse(readFileSync('public/world/open-spaces.json'))
   const elevation = JSON.parse(gunzipSync(readFileSync('public/audit/lidar.json.gz')))
   const heights = { ...low, ...Object.fromEntries(Object.entries(yardRoofs).map(([id, r]) => [id, r.height])) }
@@ -40,6 +40,10 @@ test('The survey and game agree on measured roof heights on 44th, 45th and 47th 
     ['0081859', '-22_16', 11.7],
     ['0105934', '-22_16', 12.08],
     ['0020275', '-22_16', 6.84],
+    ['0097180', '-27_13', 6.45],
+    ['0067970', '-26_13', 4.12],
+    ['0161468', '-26_13', 2.87],
+    ['0001668', '-26_13', 10.78],
   ]) {
     const { base } = JSON.parse(readFileSync('public/world/' + tile + '.json')).b.find((b) => b.id === id)
     const [, median, , delta] = elevation[id]
