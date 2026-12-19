@@ -99,6 +99,7 @@ import type { Network } from './traffic/service'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
+import { ulloaBuilding } from './ulloa'
 import { vicenteHouse } from './vicente'
 import { wawonaCottage } from './wawona'
 import { sloatGarden } from './sloatGarden'
@@ -421,7 +422,8 @@ function architecture(
   const parts =
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
-      : vicenteHouse(batch, item, near) ??
+      : ulloaBuilding(batch, item, near) ??
+        vicenteHouse(batch, item, near) ??
         wawonaCottage(batch, item, near) ??
         oceanPark(batch, item, entry.owned, near)
   if (parts) {
@@ -973,6 +975,13 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        // Forecourt entrances on both sides of Ulloa and Claremont.
+        if (z === 4750 && (x === -6000 || x === -5750)) {
+          cut([-5731, 4860], [-5732, 4868], 3.55)
+          cut([-5762, 4875], [-5754, 4879], 3.55)
+          cut([-5771, 4853], [-5770, 4846], 3.25)
+          cut([-5749, 4839], [-5756, 4835], 3.25)
+        }
         // 46th Avenue entrance between the two motel wings.
         if (x === -9250 && z === 4750) cut([-9235.15, 4757.6], [-9235.84, 4764.45], 1.08)
         // Ocean Avenue, across both tiles at the apparatus driveway.
