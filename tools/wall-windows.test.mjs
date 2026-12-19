@@ -104,13 +104,68 @@ test('Published opening measurements do not bring withdrawn wall textures back',
   const data = JSON.parse(readFileSync('public/world/wall-windows.json'))
   assert.ok(data.eligible >= data.checked && data.checked >= 16000)
   let count = 0
+  const garages = new Set()
   for (const [tile, entries] of Object.entries(windows)) {
     for (const [key, value] of Object.entries(entries)) {
       count++
+      if (value.garage) {
+        assert.deepEqual(value.garage, data.garages[key])
+        garages.add(key.split('-')[0])
+      }
       assert.equal(catalog[tile]?.[key], undefined)
       assert.deepEqual(value.rows, data.rows[key].slice(1))
     }
   }
   assert.equal(count, Object.keys(data.rows).length)
-  assert.ok(count >= 2000)
+  assert.ok(count >= 3697)
+  assert.equal(garages.size, Object.keys(data.garages).length)
+  assert.ok(garages.size >= 280)
+})
+
+test('Curb-matched door measurements respect wall direction, thresholds and the pedestrian entrance', async (t) => {
+  const server = await load(t)
+  const { addWindows, measuredGarage } = await server.ssrLoadModule('/src/wallWindows.ts')
+  const { fitGarage } = await server.ssrLoadModule('/src/residentialGarage.ts')
+  const { Wall, Batch } = await server.ssrLoadModule('/src/geometry.ts')
+  const a = [0, 0],
+    b = [8, 0]
+  const w = new Wall(new Batch({ at: () => 10 }, {}), ...a, ...b)
+  const face = { photo: '34', a, b, license: 'CC-BY-SA-4.0', roof: 18, bottom: 9 }
+  const report = { manifest: 'A', hidden: { k: ['34', 'structure'] } }
+  const door = [260, 350, 800]
+  function sample(garage, photo = '34', excluded = {}) {
+    const table = { rows: { k: [photo] }, manifest: 'A', garages: { k: garage } }
+    const groups = {}
+    addWindows(groups, 'cell', 'k', face, table, report, excluded)
+    return groups.cell?.k
+  }
+  const found = sample(door)
+  assert.deepEqual(found.rows, [])
+  assert.equal(sample(door, '35'), undefined)
+  assert.equal(sample(door, '34', { k: ['34'] }), undefined)
+  for (const invalid of [
+    null,
+    [],
+    [0, 350, 800],
+    [260, 580, 800],
+    [260, 350, 350],
+    [260, 350, 800.5],
+    [260, 350, 999],
+    [260, 350, 800, 0],
+  ]) {
+    assert.equal(sample(invalid), undefined)
+  }
+  assert.equal(measuredGarage(found, b, a, 18, 10, false), undefined)
+  assert.equal(measuredGarage(found, a, b, 20, 10, false), undefined)
+  assert.equal(measuredGarage(found, a, b, 18, 8, false), undefined)
+  const same = measuredGarage(found, a, b, 18, 10, false)
+  const fit = fitGarage(w, same, 13, 2)
+  assert.equal(fit.width, 3.5)
+  assert.equal(fit.center, 2.6)
+  assert.ok(fit.entry > fit.right + 1)
+  assert.equal(fitGarage(w, same, 12, 7), undefined)
+  const other = measuredGarage(found, a, b, 18, 10, true)
+  assert.equal(fitGarage(w, other, 13, 7).entry, undefined)
+  const wide = sample([400, 555, 800])
+  assert.equal(fitGarage(w, measuredGarage(wide, a, b, 18, 10, false), 13, 1.2), undefined)
 })

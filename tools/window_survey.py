@@ -1,4 +1,4 @@
-"""Measure consistent upper window rows from registered photographs."""
+"""Measure consistent window rows and curb-aligned garage doors from registered photographs."""
 
 import argparse
 import hashlib
@@ -12,6 +12,7 @@ from pathlib import Path
 from statistics import median
 
 import numpy as np
+from garage_openings import matched_garages, opening
 from paint_survey import WORLD, catalog, eligible
 from PIL import Image
 
@@ -209,6 +210,7 @@ def run():
      WHERE c.snapshot=? AND c.version=? AND o.version=?"""
     seen = set()
     hits = {}
+    doors = {}
     for key, raw, mask, digest, digest2 in db.execute(
         sql, (manifest, VERSION, VERSION)
     ):
@@ -218,7 +220,11 @@ def run():
             raise ValueError("Unmatched photo " + key)
         seen.add(key)
         face = faces[key]
-        windows = measurements(face, json.loads(raw), mask)
+        boxes = json.loads(raw)
+        windows = measurements(face, boxes, mask)
+        garage = opening(face, boxes, mask)
+        if garage and clear_pixels(face, key, digest, [[garage[2] - 70, 140]]):
+            doors[key] = garage
         if windows:
             windows = clear_pixels(face, key, digest, windows)
             if windows:
@@ -238,6 +244,10 @@ def run():
         sum((len(row) - 2) // 2 for v in hits.values() for row in v[1:]),
         "openings",
     )
+    garages = matched_garages(faces, doors)
+    for key in garages:
+        hits.setdefault(key, [faces[key]["photo"]])
+    print(len(doors), "possible garage doors", len(garages), "clear approaches")
     out = WORLD / "wall-windows.json"
     out.write_text(
         json.dumps(
@@ -249,6 +259,7 @@ def run():
                 "eligible": total,
                 "checked": len(seen),
                 "rows": hits,
+                "garages": garages,
             },
             sort_keys=True,
             separators=(",", ":"),

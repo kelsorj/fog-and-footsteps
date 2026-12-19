@@ -64,3 +64,55 @@ class WindowSurveyTests(unittest.TestCase):
             self.assertEqual(survey.clear_pixels(self.face, "k", raw, rows), rows[1:])
             with self.assertRaises(ValueError):
                 survey.clear_pixels(self.face, "k", "stale", rows)
+
+    def test_garage_competing_openings_and_obstructions(self):
+        prediction = [3500, 7500, 3750, 2500, 130, 155, 6100, 30]
+
+        def door(p):
+            return survey.opening(self.face, [p], zlib.compress(self.layers.tobytes()))
+
+        self.assertEqual(door(prediction), [280, 300, 700])
+        self.assertIsNone(door([800, *prediction[1:]]))
+        self.assertIsNone(door([*prediction[:5], 5100, 6100, 30]))
+        self.assertIsNone(door([*prediction[:6], 3900, 30]))
+        self.layers[1, 115:, 40:70] = 255
+        self.assertIsNone(door(prediction))
+
+    def test_garage_requires_unused_curb_and_clear_approach(self):
+        import garage_openings as g
+
+        centers = np.array([[3.0, 7.0], [3.0, -3.0], [7.0, 7.0]])
+
+        def match(used):
+            return list(
+                g.align(
+                    self.face,
+                    [300, 280, 700],
+                    g.cKDTree(centers),
+                    centers,
+                    np.tile([0.0, -1.0], (3, 1)),
+                    [3.0, 3.0, 3.0],
+                    ["here", "rear", "side"],
+                    used,
+                )
+            )
+
+        [(zone, path)] = match(set())
+        self.assertEqual(zone, "here")
+        self.assertFalse(match({"here"}))
+
+        def free(obstacles=(), trees=(), reserved=()):
+            return g.free_paths(
+                np.array([path]),
+                np.array([0]),
+                np.array([g.sh.box(0, -5, 8, 0), *obstacles]),
+                [],
+                reserved,
+                trees,
+            )[0]
+
+        self.assertTrue(free())
+        self.assertFalse(free([g.sh.box(3, 3, 4, 4)]))
+        self.assertFalse(free(trees=[[4.6, 3.0]]))
+        self.assertTrue(free(trees=[[6.0, 3.0]]))
+        self.assertFalse(free(reserved=[path + [1, 0]]))

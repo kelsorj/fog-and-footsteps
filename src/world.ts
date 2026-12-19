@@ -32,7 +32,7 @@ import { fitsRoof, pitchedRoof, setFlatRoof, type RoofProfile } from './roofProf
 import { parcelFront } from './parcelFront'
 import { noriegaArcade } from './noriegaShops'
 import { shopWall, storefront } from './shopfront'
-import { fitWindows, glazedBand, type WallWindows } from './wallWindows'
+import { fitWindows, glazedBand, measuredGarage, type WallWindows } from './wallWindows'
 import { paintSample, wallTone, type WallPaint } from './wallTones'
 import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
@@ -818,8 +818,13 @@ function architecture(
     // Keep the generated residential frontage below mapped and custom walls.
     // A garage-only projection needs an actual separate street entrance.
     const doorFits = driveway >>> 30 ? !layout || layout.edge === i : layout && layout.edge !== i
-    const plan = driveway && clearance && !blocked && !retail && !frontage && doorFits
-      ? garagePlan(driveway, p.length, i, l) : undefined
+    const measured = windows?.[name]
+    const clearFront = clearance && !blocked && !retail && !frontage
+    const plan = clearFront && driveway && doorFits
+      ? garagePlan(driveway, p.length, i, l)
+      : clearFront && !driveway && !foundation && measured?.garage
+        ? measuredGarage(measured, a, end, top, floor, !!layout && layout.edge !== i)
+        : undefined
     const garage = plan && fitGarage(w, plan, floor + level, pitch * ((layout?.bay ?? 0) + 0.5))
     const raised = garage && foundation ? raisedEntry(w, foundation, i, garage, floor, top, rows) : undefined
     const flight = raised?.flight
@@ -833,7 +838,6 @@ function architecture(
       ? fitThreshold(w, cols, floor, floor + level, blocked, rows === 1)
       : undefined
     const spacing = raised?.level ?? level
-    const measured = windows?.[name]
     const bands = measured && clearance && !blocked && !flight && !salesFloor
       ? fitWindows(w, measured, a, end, top, spacing, rows) : undefined
     for (let j = 0; j < rows; j++) {

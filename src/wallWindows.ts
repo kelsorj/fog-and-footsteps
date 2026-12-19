@@ -5,8 +5,9 @@ import { windowSill } from './openingGrade'
 type Table = {
   manifest: string
   rows: Record<string, [photo: string, ...rows: number[][]]>
+  garages?: Record<string, [center: number, width: number, bottom: number]>
 }
-type Measured = { a: Point; b: Point; roof: number; rows: number[][] }
+type Measured = { a: Point; b: Point; roof: number; rows: number[][]; garage?: number[] }
 export type WallWindows = Record<string, Record<string, Measured>>
 
 export async function loadWindows(marker: PhotoMarker): Promise<Table | undefined> {
@@ -67,7 +68,7 @@ export function addWindows(
   const group = table.rows[key]
   if (
     !Array.isArray(group) ||
-    group.length < 2 ||
+    group.length < 1 ||
     group.length > 24 ||
     group[0] !== face.photo ||
     table.manifest !== audit.manifest ||
@@ -85,8 +86,48 @@ export function addWindows(
   const span = 100 * (roof - face.bottom)
   const [, ...rows] = group
   if (!(width >= 250 && span >= 400 && span <= 3200) || !rows.every((row) => valid(row, width, span))) return
+  const item: Measured = { a, b, roof, rows }
+  const garage = table.garages?.[key]
+  if (Array.isArray(garage) && garage.length === 3 && garage.every(Number.isSafeInteger)) {
+    const [center, size, depth] = garage
+    if (
+      width <= 1351 &&
+      size >= 205 &&
+      size <= 555 &&
+      center - size / 2 >= 19 &&
+      center + size / 2 <= width - 19 &&
+      depth >= 190 &&
+      depth <= span + 1 &&
+      span - depth < 356
+    )
+      item.garage = garage
+  }
+  if (!rows.length && !item.garage) return
   const lot = (windows[tile] ??= {})
-  lot[key] = { a, b, roof, rows }
+  lot[key] = item
+}
+
+function sameEdge(source: Measured, a: Point, b: Point) {
+  return source.a[0] === a[0] && source.a[1] === a[1] && source.b[0] === b[0] && source.b[1] === b[1]
+}
+
+// These doors have an independently surveyed curb cut and a clear path.
+// Keep any separate entrance on its own edge. Otherwise there must be
+// space beside the garage for a pedestrian entrance on this same wall.
+export function measuredGarage(
+  source: Measured,
+  a: Point,
+  b: Point,
+  top: number,
+  floor: number,
+  separate: boolean,
+) {
+  if (!source.garage || !sameEdge(source, a, b) || Math.abs(source.roof - top) > 1.55) return
+  const [center, width, bottom] = source.garage.map((v) => v / 100)
+  if (Math.abs(source.roof - bottom - floor) > 1.25) return
+  const left = center - width / 2,
+    right = center + width / 2
+  return { center, width, left, right, access: separate ? 0 : 3 }
 }
 
 export type WindowBand = { sill: number; height: number; jambs: number[] }
@@ -102,16 +143,7 @@ export function fitWindows(
   spacing: number,
   rows: number,
 ) {
-  if (
-    rows < 2 ||
-    !(spacing > 0) ||
-    Math.abs(source.roof - top) > 1.8 ||
-    source.a[0] !== a[0] ||
-    source.a[1] !== a[1] ||
-    source.b[0] !== b[0] ||
-    source.b[1] !== b[1]
-  )
-    return
+  if (rows < 2 || !(spacing > 0) || Math.abs(source.roof - top) > 1.8 || !sameEdge(source, a, b)) return
   const bands: WindowBand[] = []
   for (const [depth, height, ...jambs] of source.rows) {
     const center = source.roof - depth / 100
