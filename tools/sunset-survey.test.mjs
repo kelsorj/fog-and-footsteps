@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { test } from 'node:test'
+import { gunzipSync } from 'node:zlib'
+
+const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
+const compared = new Set()
+for (const file of ['visual-audit', 'aerial-checks']) {
+  for (const entry of JSON.parse(readFileSync('docs/' + file + '.json')).entries) {
+    if (entry.note && entry.photo && entry.model && entry.finding !== 'obscured') {
+      compared.add(entry.segment + '/' + entry.id)
+    }
+  }
+}
+
+function checkStreet(street, total) {
+  const seen = new Set()
+  for (const segment of segments.filter((s) => s[1] === street)) {
+    for (const [id] of segment[10]) {
+      assert.ok(!seen.has(id), id)
+      assert.ok(compared.has(segment[0] + '/' + id), id)
+      seen.add(id)
+    }
+  }
+  assert.equal(seen.size, total)
+}
+
+test('Each Kirkham footprint has street or aerial evidence on its assigned segment', () => {
+  checkStreet('KIRKHAM ST', 423)
+})
