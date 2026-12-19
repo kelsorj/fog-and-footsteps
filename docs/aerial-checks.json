@@ -213307,7 +213307,12 @@
       "model": "74a3aa3bc4106b2abb9dfcb4e579c98dfc09ba04254735baef078032046c4d34",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "06ad28967afa8d40e412ba47e6e7b714804f6a685a74d58e492d7f81ff44af3a",
+        "note": "A second long pale roof is distinguishable beside the first. Shadows at its far end are uncertain."
+      }
     },
     {
       "id": "0159297",
@@ -213318,7 +213323,12 @@
       "model": "152241032fe76f995c0180cca37fe9a70fc082f3fdcf4aed5a0975f5941caff3",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "0fdb6377b3233bf2b8434cd54d82d0b40d78ba2460209b8461d46aca23127e5a",
+        "note": "The first crosswise roof shows separately from the dock and aligns with the light strip in the aerial."
+      }
     },
     {
       "id": "0162772",
@@ -213329,7 +213339,12 @@
       "model": "7b28027c3d488ec199b94494c3e3165f14a1ee8901b5ba56af7adfb06f4c8ed8",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "7df7458b2424aaeb1012f1a00a61d7ee65e4030cd71516b67010a35f76d6afa6",
+        "note": "The narrow cream roof is visible. Some of the small gray area next to it is unresolved."
+      }
     },
     {
       "id": "0121829",
@@ -213340,7 +213355,12 @@
       "model": "8ca29c4dd4e1cc5100dc7d3f39119b8d92ebe1bad943fbdae4f67ec6a7cc7792",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "e2c2929a854b889d5bfd0528814bbe21362a6d75f55dee1a49aab56700bb56c3",
+        "note": "The muted red pitched roof stands out on the first of the three longer platforms."
+      }
     },
     {
       "id": "0135659",
@@ -213351,7 +213371,12 @@
       "model": "b6a074f9f0b5f6aaca563e40e99dbb88684895fe04c6036c0759fb0b720059fc",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "d1906221bb5a72490ea8651c504600622213a48f6a5e936fda51c96d4ef78f53",
+        "note": "Blue gray upper roof and deck at its near end are visible. The image does not resolve the rail."
+      }
     },
     {
       "id": "0143863",
@@ -213362,7 +213387,12 @@
       "model": "ee52636ead432841aad852371bdc34e60dc751980a0ff7eb666b76667f6c2503",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "f3c0540071d4adef20eade0e454affbbe5ff4bbc551ac88107bead8070b68600",
+        "note": "The longer roof extends beyond those to the west. The small corner cutout is missing."
+      }
     },
     {
       "id": "0152363",
@@ -213373,7 +213403,12 @@
       "model": "2ae16d8301f00ee41a769a5803a96cadb3880b2f8e11ae850639812e48db2d51",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "49fbd8d5cca973813e931da0bcb295f87586379874a1c7bc0bec937df688658c",
+        "note": "The long float and pale lower roof reach toward the dock beside a gray upper roof."
+      }
     },
     {
       "id": "0156429",
@@ -213384,7 +213419,12 @@
       "model": "293a04046546238f1a4a0dd254be55fe415a84f9292b540131c5718d2dcad705",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "82d698eabb5e5bacd67ba5f20ea75a6581ff28e2dd4c482168eb26496f5dd1dc",
+        "note": "Blue tint and crosswise position are visible again. Side decks are indistinct in the aerial image."
+      }
     },
     {
       "id": "0158874",
@@ -213395,7 +213435,12 @@
       "model": "50cec77681eab9d2b5da967755cd09e22a820d51bbd6034badfcb1afe59f0b0b",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "5c37c494a1a27b64189446e9e997f283a4b039ce33cdddf4ee0b5778c9de5ec8",
+        "note": "The gray roof has a darker slope and a light edge next to the dock."
+      }
     },
     {
       "id": "0159046",
@@ -213406,7 +213451,12 @@
       "model": "e532de92803d350d6baeda19fbabefc0560ee247cdb7f10d9811bbdae3d9193c",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "af4e535419185b91392fd1512cad4a746da7a649c80cf07dc15ca01bfb872ed0",
+        "note": "The short light roof is visible beside the longer dark water gap. Its tiny corner recess is simplified."
+      }
     },
     {
       "id": "0159168",
@@ -213417,7 +213467,12 @@
       "model": "ead1eca0f9138f6ddfb9ee76caf7f77f9dccfcc65407737911367c6c7e449cae",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "d565821e58de3742ea340c2e84b52d40566ba61ee780ef93b867238701aa3d0b",
+        "note": "The pale roof now stands out beside the darker neighbor. End details remain indistinct."
+      }
     },
     {
       "id": "0160344",
@@ -213428,7 +213483,12 @@
       "model": "cf8609d91b49f03e67c7618997cfb4877dca6b6f39c9b5f9a71e1ab89eefd470",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "3f248765c0f700efe8b8c694e480e9c4cfbb9f7a85a45b096c76c1c3c0a0ab25",
+        "note": "The pale upper roof is shorter than the full float and sits above a lighter lower section by the dock."
+      }
     },
     {
       "id": "0160348",
@@ -213439,7 +213499,12 @@
       "model": "efa5a920592951d33b92ae23571105b0c79f6a7ec2277e9723d72d419debd262",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "5a84bab91d77fe2c259eb22f01b609d9f1dcfd69d1165ea608f03b004ca614ac",
+        "note": "The light hull roof sits between two wider gaps. The pitch is difficult to see from overhead."
+      }
     },
     {
       "id": "0160385",
@@ -213450,7 +213515,12 @@
       "model": "b4be55ca2de8d58e83fb0bc284523e1fd3a379fce5d59c5e82227f14a040ac30",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "485f04ed938cd9dc847ebf77477953237951d246c7aab1f7c46c72bedb1ae44c",
+        "note": "The short roof has a dark gray side and wider deck at the dock."
+      }
     },
     {
       "id": "0161770",
@@ -213461,7 +213531,12 @@
       "model": "0190467372ec083eaddacf359e3841e49760bf07ca860d938e4ddc5abbc6d31f",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "3f4766fe8e2dcccb2d330aab68f45416064deb981a2ff32ab1be510b67957d79",
+        "note": "Low cabin occupies part of the pale strip. The laser scan shows no high return here, so the current occupancy is uncertain."
+      }
     },
     {
       "id": "0163449",
@@ -213472,7 +213547,12 @@
       "model": "767501230b363d9464f7ef35a1085d079a05cfbc275f9d69c258285378fc0c05",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "b247b8c2567f9f225db1ac9a1cc7ae2b65e6054d11f102704bcd9cc4ca5f0e41",
+        "note": "The narrow roof lines up with a pale patch. The deck reads more clearly than the aerial boundary."
+      }
     },
     {
       "id": "0000137",
@@ -213527,7 +213607,12 @@
       "model": "2fbad964c31455c60b07dcb663d3360d04c7907fcd48c5dd15d87247dbf27590",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "919809c5de0fd92d192effe875c0407938c3f76c26970fc0471d81d090c9ae22",
+        "note": "The darker long roof is back alongside the dock. The steep central high point is distinguishable."
+      }
     },
     {
       "id": "0155199",
@@ -213538,7 +213623,12 @@
       "model": "730e874bbd3804ffa860341ac6440103d59aa4aeaf4b00edb6cd59fe89812014",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "de12bebdb1593750c41a02bbbdb14bdd2d2b68ad6eb0c7c9fa00b91be8fb196a",
+        "note": "Light upper roof and exposed deck now replace the empty water. The notch at the side is simplified."
+      }
     },
     {
       "id": "0159550",
@@ -213934,7 +214024,12 @@
       "model": "d54f44f84d281da3586647125c4098c1b0bbfeb1326418ac7f1ae25c9b6b9af5",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "815e22a09666cd48a5badef09511f610e7b7524039a5610c08d158a189d11e47",
+        "note": "A pale long roof runs along the dock. The projection at the end is squared off."
+      }
     },
     {
       "id": "0146477",
@@ -213945,7 +214040,12 @@
       "model": "c4e512152b5a34cd728f4493a6783b11b25073ac1767e36ea6d3524598f8b12a",
       "revision": "masked-catalog-1797628783228181608",
       "note": "No separate game roof discernible at the marked location.",
-      "sizePx": 64
+      "sizePx": 64,
+      "recheck": {
+        "revision": "mission-harbor",
+        "model": "f54f47dc2b72aa3a796c79bd258f09c356df57d89c3b9ec5c956e511d0a2a796",
+        "note": "The roof sits farther from the dock than its neighbors with a broad connecting deck."
+      }
     },
     {
       "id": "0175804",

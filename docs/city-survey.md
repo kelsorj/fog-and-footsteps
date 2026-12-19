@@ -954,3 +954,13 @@ All 807 Presidio and 4,415 Marina buildings assigned by street segment have at l
 I compared 801 more footprints from above at 64 pixels per side. These include 70 assignments in Lincoln Park, 219 in Golden Gate Park, 153 on Treasure Island and 359 in Mission Bay. With earlier work, each neighborhood has an initial comparison for every assigned footprint.
 
 In Lincoln Park I also compared 62 new street views. I found 32 differences, eight partial views and 22 blocked or misaligned views. Eight other cameras did not cover enough of the frame to make a comparison. Several images of the medical center show mostly the windshield. The curved drive, parking structures and service openings need stronger references. On segment 11730000, projecting bays, garage openings and gabled fronts often give way to flat walls in the model.
+
+### Mission Creek Harbor
+
+All 20 marked footprints on the water at [Mission Creek Harbor](http://127.0.0.1:5175/#mission-harbor) were missing in the first overhead comparison. The land building pass had skipped them. I compared each footprint again with the 2022 USDA NAIP overview after rendering the [floating homes](../src/missionHarbor.ts). The new roofs are visible. These are rechecks of existing sites, so the coverage count stays the same.
+
+The [harbor operator](https://www.missioncreekharbor.org/berths) lists 20 floating home berths. I used [48,838 USGS returns from 2023](mission-harbor.json) sampled at least 45 cm inside those footprints to estimate roof elevations. Nineteen showed elevated structures. Site 0161770 showed only near-water returns. I modeled a small cabin there based on older imagery. Its height and current occupancy are uncertain. Other estimates include the roof pitches, setbacks, siding, windows, railing positions and dock dimensions.
+
+Street references include [marker_geo1 in 2025](https://www.mapillary.com/app/?pKey=2572650463111471) and [two](https://www.mapillary.com/app/?pKey=311448303872273) [views](https://www.mapillary.com/app/?pKey=795414374418905) by richlv in 2015 on Mapillary, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The modeled forms are adaptations. The source photos remain on Mapillary. These references do not count as additional paired street comparisons.
+
+The 349 m float connects to the bank by three sloping gangways. [Geometry tests](../tools/mission-harbor.test.mjs) check both detail levels, footprint identities, elevations and deck limits. The [browser test](../tools/check-waterfront.mjs) walks all three gangways in both directions.

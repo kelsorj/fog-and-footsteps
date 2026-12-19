@@ -73,6 +73,15 @@ export async function checkWaterfront(page) {
         dz = Math.sin(a)
       bridges.push(await walk([x - 40 * dx, z - 40 * dz], dx, dz, 865))
     }
+    const gangways = []
+    for (const [u, end] of [[-84, 14], [25, 19], [119, 25]]) {
+      const dx = 0.81730041, dz = -0.5762118
+      const point = (v) => [800 + u * dx - v * dz, 2379 + u * dz + v * dx]
+      const dock = point(1.2), bank = point(end + 1.2)
+      for (const [start, finish] of [[dock, bank], [bank, dock]]) {
+        gangways.push({ length: end, ...(await along(start, finish, end * 10 + 4)) })
+      }
+    }
     const wet = [
       [1280, 2020],
       [1030, 2200],
@@ -83,6 +92,7 @@ export async function checkWaterfront(page) {
       passage,
       diamond,
       bridges,
+      gangways,
       wet,
       roof: world.roofAt(1470, 2948),
       tower: hit('Ferry Building', ...terminal(0, 24)),
@@ -101,6 +111,9 @@ export async function checkWaterfront(page) {
     JSON.stringify(results),
   )
   assert.ok(results.wet.every((y) => y < 0) && results.lake < 0, JSON.stringify(results))
+  for (const { shift, distance, maxError, length } of results.gangways) {
+    assert.ok(shift < 0.1 && distance > length - 1 && maxError < 0.2, JSON.stringify(results.gangways))
+  }
   assert.ok(results.tower[1] > 74 && results.tower[1] < 76, JSON.stringify(results))
   assert.equal(results.field[0], 'diamond')
   assert.ok(results.field[1] < 4 && results.stands[1] > 20)

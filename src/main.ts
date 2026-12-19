@@ -153,6 +153,7 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
       'mission-creek',
       { name: 'Third Street Bridge', x: 1379, z: 1939, yaw: -2.82, pitch: 0.54, zoom: 0.845 },
     ],
+    ['mission-harbor', { name: 'Mission Creek Harbor', x: 800.69, z: 2379.98, yaw: 0.96, pitch: 0.65, zoom: 0.62 }],
     ['mission-bay', { name: 'Mission Bay', x: 1332, z: 2674, yaw: 2.62, pitch: 0.63, zoom: 1.171 }],
     ['chase-center', { name: 'Chase Center', x: 1557, z: 2949, yaw: -2.72, pitch: 0.71, zoom: 0.765 }],
     ['rincon', { name: 'Rincon Hill', x: 1517, z: 879, yaw: 2.62, pitch: 0.55, zoom: 0.92 }],

@@ -2,6 +2,7 @@ import * as T from 'three'
 import { Batch, Wall, type Building, type Point, type Elevation, type Finish, white } from './geometry'
 import { ferryBuilding, ferryLocal, terminal } from './ferryBuilding'
 import { oraclePark } from './oraclePark'
+import { harborPier } from './missionHarbor'
 import { lettering, path, top, rim } from './waterfrontGeometry'
 import type { Walker } from './physics'
 
@@ -104,6 +105,8 @@ function bridgeDecks(b: Batch, walker: Walker) {
 }
 function missionBay(b: Batch, data: WaterfrontData, lots: Building[]) {
   for (const [i, p] of data.piers.entries()) {
+    // Mission Creek has its own floating deck and sloping gangways.
+    if (p[0][0] === 668.82 && p[0][1] === 2471.92) continue
     for (let j = 1; j < p.length; j++) {
       const w = new Wall(b, ...p[j - 1], ...p[j])
       w.ledge(0xb3ab96, w.len / 2, 1, w.len + 0.7, 1.24, 3)
@@ -356,6 +359,7 @@ export class Waterfront {
     build('Oracle Park', (b) => oraclePark(b, data.field, this.lots))
     build('Mission Bay waterfront', (b) => {
       missionBay(b, data, this.lots)
+      harborPier(b, walker)
       bridgeDecks(b, walker)
     })
     for (const l of this.lots) this.models.add(l.id)

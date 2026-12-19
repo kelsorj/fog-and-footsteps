@@ -63,6 +63,7 @@ import { cityHall, hallStepHeight, hallColliders } from './civic'
 import { deckHeight } from './transbay'
 import { OpenSpaces, type SpaceData } from './openSpaces'
 import { creekDeck, Waterfront, type WaterfrontData } from './waterfront'
+import { floatingHome, harborDeck } from './missionHarbor'
 import { westApproach } from './westApproach'
 import { buildTollPlaza, tollHeight, lowerRoad, portalCell, tollPaving } from './tollPlaza'
 import { ParkwayTunnels } from './presidio'
@@ -568,6 +569,7 @@ function architecture(
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
         fortScott(batch, item, near) ??
+        floatingHome(batch, item, near) ??
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
         fultonBuilding(batch, item, near, entry.owned) ??
@@ -1640,7 +1642,12 @@ export class CityWorld {
     this.generation++
   }
   private deckAt(x: number, z: number) {
-    return creekDeck(x, z) ?? pierHeight(this.land.spaces.data.harbor.piers, x, z) ?? workingHeight(x, z)
+    return (
+      harborDeck(x, z, this.terrain) ??
+      creekDeck(x, z) ??
+      pierHeight(this.land.spaces.data.harbor.piers, x, z) ??
+      workingHeight(x, z)
+    )
   }
   roofAt(x: number, z: number) {
     let top = this.highway.road(x, z)?.h ?? promenade(x, z) ?? hydeDeck(x, z) ?? this.deckAt(x, z) ?? this.terrain.at(x, z)
@@ -1746,6 +1753,7 @@ export class CityWorld {
       // Preserve field-side review positions. Snapping to 39th hides both stands.
       facing !== '0004970' && facing !== '0011788' &&
       !atKezar(x, z) &&
+      harborDeck(x, z, this.terrain) === undefined &&
       workingHeight(x, z) === undefined &&
       promenade(x, z) === undefined &&
       this.land.bridgeHeight(x, z) === undefined &&
