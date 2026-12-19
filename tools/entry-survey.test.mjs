@@ -17,7 +17,12 @@ test('Residential entrances agree with streamed rings, ground level and wall cle
     const records = new Uint32Array(file.buffer, file.byteOffset, file.length / 4)
     const stats = JSON.parse(readFileSync('docs/entry-survey.json'))
     assert.equal(records.length, 2 * stats.streetEntries)
-    assert.ok(stats.streetEntries > 40000 && stats.streetEntries <= stats.singleUnitMatches)
+    const { original, accessoryLot, single, shared } = stats.bySource
+    assert.ok(original > 40000 && original <= stats.singleUnitMatches)
+    assert.ok(single > 0 && shared > 0 && accessoryLot > 0)
+    assert.ok(single + shared + accessoryLot <= stats.additionalMatches)
+    assert.equal(original + single + shared + accessoryLot, stats.streetEntries)
+    assert.ok(stats.streetEntries <= stats.candidates)
     for (let i = 2; i < records.length; i += 2) assert.ok(records[i] > records[i - 2])
     let hits = 0, alternate = 0
     const { tiles } = JSON.parse(readFileSync('public/world/index.json'))
@@ -44,7 +49,14 @@ test('Residential entrances agree with streamed rings, ground level and wall cle
     const at = (x) => 25 + x * 0.09
     const batch = new Batch({ at }, {})
     const plan = streetEntry(batch, code, ring, 31.5, 2, new Uint32Array(), '0000123')
-    assert.deepEqual(plan, { edge: 3, bay: 0 })
+    assert.equal(plan.edge, 3)
+    assert.equal(plan.bay, 0)
+    assert.ok(Math.abs(plan.low - at(7.5 - 0.675)) < 1e-6)
+    assert.ok(plan.sill > at(7.5 + 0.675))
+    const ridge = { at: x => Math.abs(x - 7.1625) < 1e-6 ? 25.6 : 25 }
+    assert.equal(streetEntry(ridge, code, ring, 32, 2, new Uint32Array(), '0000123'), undefined)
+    const invalid = { at: () => Number.NaN }
+    assert.equal(streetEntry(invalid, code, ring, 32, 2, new Uint32Array(), '0000123'), undefined)
     const blocked = new Uint32Array([123 * 256 + 3, (300 << 20) | (340 << 10)])
     assert.equal(streetEntry(batch, code, ring, 31.5, 2, blocked, '0000123'), undefined)
     assert.equal(streetEntry({ at: (x) => 21 + x * 0.51 }, code, ring, 29.5, 2, new Uint32Array(), '0000123'), undefined)

@@ -18804,6 +18804,15 @@
         "model": "4c7f5eafb1a45e0a94466de1c7bc183428377e76c436850db8d374b13b06d419",
         "note": "The small front projection now sits apart from the right stair and stops below the roofline beyond. The back corners remain close to their original locations."
       }
+    },
+    {
+      "id": "0156012",
+      "segment": "3163000",
+      "width": 24,
+      "photo": "b6400bf8dea70507ae9692065021ef66e57dadcbb135576d3abaa822c93be492",
+      "outline": "c9e25a6027f4c61b766ce13de7ad98ac2a249d230037ea50eb118e0e85ae5de1",
+      "model": "dcbc01542d969f96df498e457448d8c83234f268098a075ee106375ca58ba0a9",
+      "note": "The outlined narrow roof angles slightly west of north. The game has the same long axis and a light surface, but the blurry aerial cannot resolve the small rear offsets or any wall above the tunnel."
     }
   ]
 }

@@ -1,5 +1,5 @@
-// A parcel can tell us that a lot has one dwelling. Its outline and the
-// adjacent street give us a plausible approach, not an exact door location.
+// For a small residential parcel, assume a common entrance. Parcel
+// boundaries and the adjacent street constrain its likely location.
 import { storyRows } from './roofTones'
 import { blockingRoofs } from './wallClearance'
 import type { Batch, Point, Wall } from './geometry'
@@ -33,11 +33,23 @@ export function streetEntry(b: Batch, code: number, p: Point[], top: number, sto
   const len = Math.hypot(dx, dz)
   const cols = wallColumns(len)
   const t = (bay + 0.5) / cols
-  const sill = b.at(x + t * dx - 0.15 * dz / len, z + t * dz + 0.15 * dx / len)
+  // The door is level. Span the whole landing so its lower corner
+  // reaches the ground and its upper corner clears the sidewalk.
+  let low = Infinity, high = -Infinity
+  const cx = x + t * dx - 0.15 * dz / len
+  const cz = z + t * dz + 0.15 * dx / len
+  for (let j = -4; j <= 4; j++) {
+    const offset = 0.675 * j / (4 * len)
+    const y = b.at(cx + offset * dx, cz + offset * dz)
+    low = Math.min(low, y)
+    high = Math.max(high, y)
+  }
+  const sill = high + 0.035
   const mid = b.at((a + x) / 2, (c + z) / 2)
   const ceiling = mid + (top - mid) / storyRows(stories, top - mid)
-  if (ceiling - sill < 2.13 || sill < (blockingRoofs(clearance, id, edge, cols)?.[bay] ?? -Infinity)) return
-  return layout
+  if (!Number.isFinite(ceiling - sill) || high - low > 0.42 || ceiling - sill < 2.13) return
+  if (low < (blockingRoofs(clearance, id, edge, cols)?.[bay] ?? -Infinity)) return
+  return { ...layout, low, sill }
 }
 
 // Estimated paint and inset panel colors. Use the building ID independently
@@ -47,7 +59,7 @@ const doors = [
   [0xccc4ae, 0xafa793], [0x4a6363, 0x324b4d], [0x59433a, 0x3f2c27], [0x424448, 0x2f3034],
 ]
 
-export function residentialDoor(w: Wall, u: number, y: number, ceiling: number, trim: number, id: string) {
+export function residentialDoor(w: Wall, u: number, y: number, ceiling: number, trim: number, id: string, low = y) {
   // On a hill the grade at the first bay can differ appreciably from
   // the wall midpoint. Fit a threshold and a lintel below the next floor.
   const h = Math.min(2.31, ceiling - y - 0.17)
@@ -57,7 +69,8 @@ export function residentialDoor(w: Wall, u: number, y: number, ceiling: number, 
   w.ledge(trim, u, y + h / 2 - 0.09, 1.32, h + 0.23, 0.14, 0.074)
   w.face('flat', paint, u - 0.54, y - 0.16, 1.08, h + 0.11, 0.155)
   w.ledge(trim, u, y + h + 0.04, 1.53, 0.13, 0.31, 0.14)
-  w.ledge(0x988c7c, u, y - 0.065, 1.35, 0.22, 0.3, 0.15)
+  const depth = y - low + 0.22
+  w.ledge(0x988c7c, u, y + 0.045 - depth / 2, 1.35, depth, 0.3, 0.15)
   for (const sign of [-1, 1]) {
     const center = u + sign * 0.224
     w.face('flat', panel, center - 0.18, y + 0.19, 0.36, 0.68, 0.17)

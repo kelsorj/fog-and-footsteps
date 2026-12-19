@@ -800,10 +800,7 @@ function architecture(
           continue
         }
         if (ground && !garage && layout && i === layout.edge && k === layout.bay) {
-          const [x, , z] = w.pt(u, 0, 0.15)
-          const threshold = batch.at(x, z)
-          if ((!blocked || threshold >= blocked[k]) &&
-              residentialDoor(w, u, threshold, y + level, trim, id)) continue
+          if (residentialDoor(w, u, layout.sill, y + level, trim, id, layout.low)) continue
         }
         const bottom = y + level * 0.22
         if (blocked && bottom < blocked[k]) continue

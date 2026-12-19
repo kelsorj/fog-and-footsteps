@@ -1,7 +1,14 @@
 {
   "footprints": 176347,
   "singleUnitMatches": 47724,
-  "candidates": 46920,
-  "streetEntries": 42054,
-  "alternateBay": 230
+  "additionalMatches": 60175,
+  "bySource": {
+    "accessoryLot": 4490,
+    "original": 42051,
+    "shared": 15153,
+    "single": 19105
+  },
+  "candidates": 105149,
+  "streetEntries": 80799,
+  "alternateBay": 11942
 }
