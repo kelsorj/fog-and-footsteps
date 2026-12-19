@@ -171651,6 +171651,215 @@
       "model": "786aa21a3ecd4bba6fd23d235628eed348d7f567aa302732cd9403a5df447b91",
       "finding": "obscured",
       "note": "The broad side of a tagged box truck covers the front of the row."
+    },
+    {
+      "id": "0015522",
+      "segment": "1585000",
+      "baseline": "748bf8b34d9746389f0a4c59f2f5d0650f773bc1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "78cb2e643d280800cc154ca4da11ecce1d7de5d359e5b9b6d954543ffc4dbd29",
+      "yaw": 1.6925966,
+      "photo": "d0b2e5a655992b016e5ee6a4dc194430b3fd23dcf1c819a65451a5a8a14625e0",
+      "model": "3ffee3078e9b45643e3947f5cd2050b1147380ea7272fe79f1ec2064960584f4",
+      "finding": "mismatch",
+      "note": "The single-story white corner store has a central door and a wide red window base between tall end piers. Two levels of apartment windows cover the model.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "f901b62f9990347742f1d52889cfbedc48697a060cf95f6a92f4a0d1c32209d8",
+        "note": "The high red and white returns and low window group replace two tiers of apartment windows. The parapet line and red base are visible but the window lettering differs."
+      }
+    },
+    {
+      "id": "0052636",
+      "segment": "7662000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "9703ad43a74c1ed00e9480687453c2d12c1da231d03465bd66074ec505f78d2f",
+      "yaw": 1.7718034,
+      "photo": "526d6f96c6b5735e275663611548024886d26c403d68ebfc540bc240d84c239c",
+      "model": "cc062944867ad20a66800d5f48f237aed35d278c300333a15bed41cb284a1858",
+      "finding": "mismatch",
+      "note": "The wide blue awning shelters a barred ground-floor shop. The model has two regular doorways, full-height upper windows and no awning.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "fe77bc1f27fe53874b9a968688f73dbfdeca2228724e2179c6560687c286f6b1",
+        "note": "The four short upper window groups, projecting blue awning and barred panes now occupy the main wall. The small white bay on the right has a paneled door. The real canopy slopes more and the sign spacing differs."
+      }
+    },
+    {
+      "id": "0017647",
+      "segment": "7662000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "92513a3df8b6d78b4382da8a037c7b627d008350880486ee62db6b74704c48c3",
+      "yaw": 1.7035008,
+      "photo": "58e0fd56306c30fd9407a46030b466d314fddd6b18006ebe07d8821acb5fccec",
+      "model": "6b0a073eacee2c0f8a6ac4c4ce08a0c74ab2668f6547fd97d1eebfaa6d0fb2e2",
+      "finding": "mismatch",
+      "note": "The low Kumon shop has a single entrance and blue fascia. Most of its frontage is a two-story green house.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "1fec128d9b200535de2bdab33b030e5d57ccdee30ea46939a9fb14e1957e8414",
+        "note": "The cut-off awning no longer occupies the house next door. The single entry, left sidelight, blue fascia and recessed upper glass follow the photo. The upper partition spacing is approximate."
+      }
+    },
+    {
+      "id": "0045762",
+      "segment": "7662000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "92513a3df8b6d78b4382da8a037c7b627d008350880486ee62db6b74704c48c3",
+      "yaw": 2.0021581,
+      "photo": "63802a3f96f12e44ae44aa055c16147cc05ec764a26eb4f7e7f3ed338d3422a9",
+      "model": "55c472ecf66d7f4945b503645ac93dde7429da24a014dcc1e70e23368f954474",
+      "finding": "partial",
+      "note": "Part of the white house and one garage appear behind the displaced blue awning. The right-hand projection and garage are incomplete.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "3e22cf8fd24e6e88b392fcf1e1ec1b5591eb6564a4f947f8e924b168b96f2718",
+        "note": "Two garage doors appear below the pale house and the right window stack steps out from the wall. The top has a raised dark cap. The camera still favors the tutoring center."
+      }
+    },
+    {
+      "id": "0020482",
+      "segment": "7662000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "1c13a837550ffae3a128684aa8b1098bed0f0fc6d541f77b48949fdf767a188c",
+      "yaw": 2.0634629,
+      "photo": "4b4d9ecc3eb1cb3e82096ec286e780dfc48d8925c73436dd9f6e76e97e3d6fec",
+      "model": "a77cfbfabf8f29591f161bae0a6999241d986787a382ec40aab5fbe391318df9",
+      "finding": "mismatch",
+      "note": "A low white frontage with a broad garage door and two high window groups is modeled as a dark glass shop.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "a944feb22ae077d07844d56da169b4d2fddd7a34e350831b0662fa020b9b5458",
+        "note": "A single wide drive and the slim left gate are visible under the white projection. The parked truck and pole are absent."
+      }
+    },
+    {
+      "id": "0067520",
+      "segment": "7662000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "ca5cdeb455fa776604718b0408fe148ab335a2b4a33794802e5b458de95ad046",
+      "yaw": 1.6802204,
+      "photo": "12370869df2f566abe8a7350317bad613b115b8974138d60189c6d86c03db1db",
+      "model": "f776633dff6fb6fa615102f0609d72d7d4c442d170f7b77648b35d5351ea7b8e",
+      "finding": "mismatch",
+      "note": "The red storefront has twin white bays upstairs. The model has a shallow central notch but no glazing at street level.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "5198185375b0f70998e24f73538551e997bbb7b349e8d5dfc11b45eb9237f880",
+        "note": "The two angled white window bays sit above a glass shop and two entries. The wire, truck and small storefront markings are missing."
+      }
+    },
+    {
+      "id": "0034446",
+      "segment": "7662000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "3fc2127059be84711d572eb1533b1f3038b1be868bae24ccf0fa31c1982a38bb",
+      "yaw": 1.3789016,
+      "photo": "305f190524eb6b462fdf6bd816be6f6856c1ee38c24f0eb15368a01c0356e56f",
+      "model": "2280e77600c1954cb836decb34602cb1afb6c09aa8cf8e3715741f8a64b10bf7",
+      "finding": "partial",
+      "note": "The dark blue front and its sign are visible in a dim panel. The roof profile and end of the shop are cropped.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "8cb2dce7910e3395e67e884147136193fa68e0c6245bfacf3a93fd558f34dcb3",
+        "note": "The dark peaked parapet, projecting blade and Five Rivers board follow the photo. The sign uses new lettering. The return wall is simplified."
+      }
+    },
+    {
+      "id": "0112646",
+      "segment": "7662000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "78cb2e643d280800cc154ca4da11ecce1d7de5d359e5b9b6d954543ffc4dbd29",
+      "yaw": 1.3028779,
+      "photo": "93b1a5019fe24cedcef936697a979bdf69864dce2245de7ffe6f8f264665c662",
+      "model": "8dd23c1f4de8350ada302aca30ef8123f316791023d335693447edaa5ff5b983",
+      "finding": "mismatch",
+      "note": "The low dark gray storefront with red lettering has a single white window surround beside the red corner fin. The game has two tiers of residential windows.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "729714942e4c6ab190b424b5289d35094a3688f8614eaa667fb2bceb6b9bba41",
+        "note": "The single-story gray storefront has a red sign and one right-hand entrance. The cone and vehicle are missing. The red corner fin belongs to the next building."
+      }
+    },
+    {
+      "id": "0019673",
+      "segment": "7663000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "0761215e59694d22b18a6fe4a9096202c362e440d95229908cfc6ea7ab74afcb",
+      "yaw": -1.2136112,
+      "photo": "c0033dcf79a465c2f0914d1e67e92068ee023599c161f691274a572c2e1403af",
+      "model": "8fd80ca5fa72c638bbabbd42bc01c55ac2a5d60ffe8695ad2ab670dad5db713c",
+      "finding": "mismatch",
+      "note": "The high horizontal windows and blank plaster underneath them differ from two complete rows of square windows.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "fd445b7524d1bee662f7929afeb40dcf8c6be03663a420532eca89b50826c81d",
+        "note": "The high four-pane strip, small right door and paneled upper band appear beneath the roofline. The side returns are simplified."
+      }
+    },
+    {
+      "id": "0017357",
+      "segment": "7663000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "0761215e59694d22b18a6fe4a9096202c362e440d95229908cfc6ea7ab74afcb",
+      "yaw": -1.7057052,
+      "photo": "7f7c83e33d90da569a580f718b05b7bea361cd4b3d62ba1e25763a7f6d72b940",
+      "model": "d3ed902a6a38519d54752ae8f475046206a3eab7b9956411d8b6f32ff4cc34f0",
+      "finding": "mismatch",
+      "note": "Red tiled coping and broad blind panels flanking the recessed opening are absent on the two-story red model.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "4e46371b72ad20412de7c2758b50c5e0d6aad907869c70afa9ad0e063ad15226",
+        "note": "Low red tile coping now spans the frontage between piers above the entry and the two blank panels. The vertical markings and pole are missing."
+      }
+    },
+    {
+      "id": "0023106",
+      "segment": "7663000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "de419c70c85b414e828f1b1d66cc734272d529f6e5d80100ac1c99610ee6f897",
+      "yaw": -1.6265273,
+      "photo": "f9f8de94990e4cf7547cd635e780f370e3b0d8d71ef36ce77193a0970d5e6ce8",
+      "model": "b6539aac78cbf40389b6c23eb3d3b91f5de87252d8e9d174d0893893338a1df8",
+      "finding": "mismatch",
+      "note": "The low storefront has a continuous glazed band and broad central panel. The game has a little door and three separated windows.",
+      "recheck": {
+        "revision": "judah-28th",
+        "model": "656fd354777369d04cd28f3e4d9e7b8aae60b2d5d02492c8ba398cee547e4fba",
+        "note": "A continuous band of framed glazing and the wood-toned panel sit below a shallow projecting roof. The photo has lighter blinds, street bins and a parked car."
+      }
     }
   ]
 }

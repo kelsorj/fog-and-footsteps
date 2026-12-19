@@ -78,3 +78,65 @@ test('Judah landmarks retain surveyed heights and all three portals are reachabl
     assert.ok(Math.abs(player.position.y - 0.88 - ground) < 0.06, 'sidewalk ' + u)
   }
 })
+
+test('Judah at 28th keeps low shop windows, projecting bays and the actual roof profile', async (t) => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { Batch, Elevation, Wall } = await server.ssrLoadModule('/src/geometry.ts')
+  const { judahBuilding } = await server.ssrLoadModule('/src/judah.ts')
+  const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+  const bytes = new Uint8Array(readFileSync('public/world/relief.bin'))
+  const terrain = new Elevation(
+    read('index').grid,
+    Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
+  )
+  const lots = ['-29_9', '-30_9'].flatMap((tile) => read(tile).b)
+  // Check a point inside each frontage, including both levels of the tile-capped building.
+  for (const [id, start, end, height] of [
+    ['0052636', 1, 2, 78.65],
+    ['0017647', 1, 2, 75.55],
+    ['0045762', 0, 1, 79.48],
+    ['0020482', 0, 1, 77.4],
+    ['0067520', 2, 6, 77.25],
+    ['0034446', 0, 1, 76.35],
+    ['0112646', 1, 2, 74.02],
+    ['0015522', 1, 2, 75.1],
+    ['0019673', 0, 1, 73.02],
+    ['0017357', 0, 1, 72.18],
+    ['0023106', 2, 3, 71.82],
+  ]) {
+    const lot = lots.find((b) => b.id === id)
+    for (const near of [true, false]) {
+      const b = new Batch(terrain, {})
+      const build = (item) => judahBuilding(b, item, near, [])
+      assert.equal(build({ ...lot, p: lot.p.slice(1) }), undefined)
+      assert.equal(build({ ...lot, p: [[0, 0], ...lot.p.slice(1)] }), undefined)
+      const parts = build(lot)
+      const w = new Wall(b, ...lot.p[start], ...lot.p[end])
+      function at(depth) {
+        const [x, , z] = w.pt(w.len / 2, 0, -depth)
+        return measuredRoof(lot, x, z)
+      }
+      assert.equal(at(3), height, id)
+      if (id === '0017357') assert.equal(at(12), 74.22)
+      if (id === '0017647') assert.equal(at(1), 73.65)
+      for (const part of parts) {
+        assert.ok(part.top > part.base)
+        const a = part.p.reduce((sum, [x, z], i, p) => {
+          const [u, v] = p[(i + 1) % p.length]
+          return sum + x * v - z * u
+        }, 0)
+        assert.ok(Math.abs(a) > 0.01, id)
+        const [x, , z] = w.pt(w.len / 2, 0, 0)
+        if (part.base > terrain.at(x, z) && part.top > height)
+          assert.ok(part.base - terrain.at(x, z) > 2.2, id)
+      }
+      for (const surface of b.surfaces.values()) assert.ok(surface.xyz.every(Number.isFinite))
+      for (const group of b.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
+    }
+  }
+})
