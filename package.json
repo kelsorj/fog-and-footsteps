@@ -32,6 +32,7 @@
     "survey:sides": ".venv/bin/python tools/side_survey.py",
     "survey:roofs": ".venv/bin/python tools/roof_survey.py",
     "survey:parcels": ".venv/bin/python tools/parcel_survey.py",
+    "survey:entries": ".venv/bin/python tools/entry_survey.py",
     "survey:stories": ".venv/bin/python tools/story_survey.py",
     "survey:karta": ".venv/bin/python tools/karta_survey.py",
     "survey:checks": ".venv/bin/python tools/audit_frontages.py"

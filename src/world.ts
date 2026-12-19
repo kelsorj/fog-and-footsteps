@@ -3,6 +3,7 @@ import { driveways } from './ortegaRow'
 import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
 import { onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
+import { streetEntry, residentialDoor, wallColumns } from './residentialEntry'
 import { parcelFront } from './parcelFront'
 import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
@@ -461,6 +462,7 @@ function architecture(
   tones: Uint32Array,
   frontage: number,
   stories: number,
+  residence: number,
   clearance?: Uint32Array,
 ) {
   const { p, id } = item,
@@ -580,6 +582,8 @@ function architecture(
   const top = persistent
     ? item.top
     : Math.max(Math.max(...elevations) + 2, elevations.reduce((a, b) => a + b, 0) / p.length + height)
+  const layout = near && !persistent && clearance && residence
+    ? streetEntry(batch, residence, p, top, stories, clearance, id) : undefined
   const color = choose([0xced9d4, 0xe9d6b9, 0xf4ead9, 0xecd7c6, 0xacc2c2, 0xdec38d, 0xe7e0d4, 0xd8b7b3], r)
   const trim = choose([0xfff5df, 0xeae6d9, 0x485864, 0xeee5d4], r)
   if (near && !persistent) entry.colliders.push(world.wall(p, base, top))
@@ -695,7 +699,7 @@ function architecture(
       }
       continue
     }
-    const cols = Math.min(24, Math.max(1, Math.round(l / 2.85)))
+    const cols = wallColumns(l)
     const blocked = clearance && blockingRoofs(clearance, id, i, cols)
     const rows = storyRows(stories, top - floor)
     const pitch = l / cols,
@@ -710,10 +714,21 @@ function architecture(
         // Consume the same seed even when a pane is hidden, so changing
         // one neighbor never retextures the other sides of this house.
         const variant = cell(Math.floor(r() * 64))
-        const door = j === rows - 1 && k === 0
-        const bottom = y + (door ? 0 : level * 0.22)
+        // A single-unit home gets one estimated primary entry. A photo
+        // or a custom frontage on that wall already took precedence above.
+        const ground = j === rows - 1
+        const door = ground && (layout ? i === layout.edge && k === layout.bay : k === 0)
+        if (layout && ground) {
+          const [x, , z] = w.pt(u, 0, 0.15)
+          const threshold = batch.at(x, z)
+          if (door && (!blocked || threshold >= blocked[k]) &&
+              residentialDoor(w, u, threshold, y + level, trim, id)) continue
+          // Avoid planting a replacement sill below the uphill pavement.
+          if (threshold > y + level * 0.22 - 0.12) continue
+        }
+        const bottom = y + (door && !layout ? 0 : level * 0.22)
         if (blocked && bottom < blocked[k]) continue
-        if (door) {
+        if (door && !layout) {
           w.ledge(0x414846, u, y + 0.98, 1.52, 2.96, 0.14)
           w.face('glass', 0xcbbba5, u - 0.52, y + 0.94, 1.04, 1.24, 0.11, variant)
           w.ledge(trim, u, y + 2.53, 1.94, 0.17, 0.46)
@@ -749,6 +764,7 @@ export class CityWorld {
   private streets: StreetDetail
   overview?: Overview
   private uses: Uint32Array = new Uint32Array()
+  private entries: Uint32Array = new Uint32Array()
   private stories: Uint32Array = new Uint32Array()
   private tones: Uint32Array = new Uint32Array()
   private clearance = new Uint32Array()
@@ -768,6 +784,7 @@ export class CityWorld {
       tones,
       uses,
       stories,
+      entries,
     ] = await Promise.all([
       read<Info>('index'),
       fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
@@ -785,6 +802,7 @@ export class CityWorld {
       loadPairs(url + 'roof-tones.bin'),
       loadPairs(url + 'parcel-uses.bin'),
       loadPairs(url + 'stories.bin'),
+      loadPairs(url + 'residential-entries.bin'),
     ])
     if (relief.byteLength !== info.grid[2] * info.grid[3] * 2) throw Error('Bad elevation grid')
     const world = new CityWorld(
@@ -809,6 +827,7 @@ export class CityWorld {
     world.tones = tones
     world.uses = uses
     world.stories = stories
+    world.entries = entries
     // The nearby terrain, buildings and physics do not depend on the distant layer.
     const binary = async (file: string) => {
       const r = await fetch(url + file)
@@ -1160,6 +1179,7 @@ export class CityWorld {
           this.tones,
           lookup(this.uses, item.id),
           lookup(this.stories, item.id),
+          near ? lookup(this.entries, item.id) : 0,
           this.streets.groundPlans[item.id] || this.railways.data.clearance[item.id] ||
             this.land.spaces.data.yardRoofs?.[item.id] || sloatWings.has(item.id)
             ? undefined : this.clearance,
