@@ -4,6 +4,7 @@ export async function checkDowntown(page) {
   await checkBalboa(page)
   await checkBridgeTheatre(page)
   await checkGeary(page)
+  await checkAvenueSteps(page)
   await checkFulton(page)
   await checkRaisedEntrances(page)
   await checkStreetRoutes(page)
@@ -898,4 +899,31 @@ async function checkGeary(page) {
     assert.ok(reached && Math.abs(r.y - r.floor) < .25 && r.out > 5 && r.down < r.y - .75, JSON.stringify(r))
   }
   console.log('Geary front steps and 23rd Avenue landing passed both directions.')
+}
+
+async function checkAvenueSteps(page) {
+  const routes = await page.evaluate(async () => {
+    const { walker, world } = demo
+    const routes = []
+    for (const [x, z, vx, vz, u, run, rise] of [
+      [-6425.76, 615.43, -0.84, 7.50, 1.615, 3.68, 2.74],
+      [-6478.25, 1118.63, 21.63, 1.76, 11.055, 3.38, 2.55],
+    ]) {
+      await world.arrive(x, z, true)
+      const dx = vx / Math.hypot(vx, vz), dz = vz / Math.hypot(vx, vz)
+      const depth = () => (walker.position.z - z) * dx - (walker.position.x - x) * dz
+      walker.spawn(x + dx * u - dz * 2, z + dz * u + dx * 2)
+      const start = walker.position.y
+      for (let i = 0; i < 160; i++) walker.tick(dz, -dx, 4)
+      const stop = depth(), climb = walker.position.y - start
+      for (let i = 0; i < 130; i++) walker.tick(-dz, dx, 4)
+      routes.push({ x, run, rise, stop, climb, out: depth(), drop: walker.position.y - start })
+    }
+    return routes
+  })
+  for (const r of routes) {
+    assert.ok(Math.abs(r.stop + r.run + 0.69) < 0.15 && Math.abs(r.climb - r.rise) < 0.35, JSON.stringify(r))
+    assert.ok(r.out > 1.5 && Math.abs(r.drop) < 0.4, JSON.stringify(r))
+  }
+  console.log('21st Avenue entrance stairs reached both landings and returned to the sidewalk.')
 }
