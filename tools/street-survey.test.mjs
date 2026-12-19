@@ -236,6 +236,9 @@ test('Binary attributes are sorted, unique and agree with the coverage summaries
   assert.equal(sum(roofs.results), data.summary.footprints)
   assert.equal(insets.original, roofs.uniqueTonesById)
   assert.equal(sum(insets.results), insets.screened)
+  assert.equal(sum(insets.tallSubset), roofs.results['parallax risk'])
+  assert.ok(insets.tallSubset['additional tint'] > 0)
+  for (const [reason, n] of Object.entries(insets.tallSubset)) assert.ok(n <= insets.results[reason])
   assert.equal(insets.combined, insets.original + insets.results['additional tint'])
   assert.equal(sum(uses.uses), uses.matched)
   assert.equal(sum(stories.categories), stories.matched)
@@ -247,6 +250,12 @@ test('Binary attributes are sorted, unique and agree with the coverage summaries
     const buf = readFileSync('public/world/' + name + '.bin')
     const arr = new Uint32Array(buf.buffer, buf.byteOffset, buf.byteLength / 4)
     assert.equal(arr.length, 2 * count)
+    if (name === 'roof-tones') {
+      const { entries } = JSON.parse(readFileSync('docs/aerial-checks.json'))
+      const tall = entries.filter((e) => e.recheck?.revision === 'tall-roofs')
+      assert.equal(tall.length, insets.tallSubset['additional tint'])
+      for (const entry of tall) assert.ok(lookup(arr, entry.id), entry.id)
+    }
     for (let i = 0; i < arr.length; i += 2) {
       if (i) assert.ok(arr[i] > arr[i - 2])
       assert.ok(arr[i + 1] > 0)

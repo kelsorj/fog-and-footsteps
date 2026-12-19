@@ -7,6 +7,46 @@ from roof_insets import estimate, sample
 
 
 class RoofInsets(unittest.TestCase):
+    def test_tall_roof_must_have_a_stable_deep_sample(self):
+        def uniform(x, z, cache):
+            return np.tile([151, 163, 174], (len(x), 1))
+
+        with patch("roof_insets.sample_image", uniform):
+            roof = sh.box(0, 0, 18, 24)
+            self.assertEqual(sample(roof, {}, height=25), ("additional tint", 0x97A3AE))
+            self.assertEqual(sample(roof, {}, height=52), ("small interior", 0))
+            self.assertEqual(
+                sample(roof, {}, [sh.box(4, 4, 14, 20)], height=25),
+                ("small interior", 0),
+            )
+
+    def test_tall_roof_checks_the_surrounding_strip_separately(self):
+        def displaced(x, z, cache):
+            center = (abs(x - 12) < 6) & (abs(z - 12) < 6)
+            return np.repeat(np.where(center, 180, 150)[:, None], 3, axis=1)
+
+        with patch("roof_insets.sample_image", displaced):
+            self.assertEqual(
+                sample(sh.box(0, 0, 24, 24), {}, height=28),
+                ("inconsistent bands", 0),
+            )
+
+    def test_tall_roof_rejects_shadow_and_obstructions(self):
+        def shade(x, z, cache):
+            return np.repeat(np.where(x > 12, 200, 65)[:, None], 3, axis=1)
+
+        def tree(x, z, cache):
+            return np.tile([82, 127, 85], (len(x), 1))
+
+        for source, reason in [
+            (shade, "high variation"),
+            (tree, "obstruction or exposure"),
+        ]:
+            with patch("roof_insets.sample_image", source):
+                self.assertEqual(
+                    sample(sh.box(0, 0, 24, 24), {}, height=25), (reason, 0)
+                )
+
     def test_asphalt_and_white_wings_share_one_supported_color(self):
         pixels = np.array([[100, 106, 118], [187, 188, 190]] * 40, dtype=np.uint8)
         status, color = estimate(pixels, np.ones(len(pixels), bool))

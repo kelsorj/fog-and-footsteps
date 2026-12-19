@@ -1,17 +1,29 @@
 {
   "source": "https://gis.wildlife.ca.gov/images/rest/services/Base_Remote_Sensing/NAIP_2022/ImageServer/exportImage",
   "credit": "USDA NAIP 2022 via California Department of Fish and Wildlife",
-  "method": "1 m samples inside offsets of 0.5 m and 1.2 m. Excludes nested footprints. One estimated RGB per roof.",
-  "original": 148020,
-  "screened": 26691,
-  "results": {
-    "additional tint": 21792,
-    "high variation": 39,
-    "inconsistent edges": 7,
-    "obstruction or exposure": 78,
-    "reserved or removed": 88,
-    "size or height": 4293,
-    "small interior": 394
+  "method": "1 m samples inside offsets of 0.5 m and 1.2 m. Above 20 m through 55 m require matching bands at half and full depth of 1 m plus 18% of height. Excludes nested footprints. One estimated RGB per roof.",
+  "tallSubset": {
+    "additional tint": 646,
+    "high variation": 114,
+    "inconsistent bands": 105,
+    "obstruction or exposure": 1,
+    "reserved or removed": 11,
+    "retained after comparison": 24,
+    "size or height": 191,
+    "small interior": 422
   },
-  "combined": 169812
+  "original": 148020,
+  "screened": 28205,
+  "results": {
+    "additional tint": 22438,
+    "high variation": 153,
+    "inconsistent bands": 105,
+    "inconsistent edges": 7,
+    "obstruction or exposure": 79,
+    "reserved or removed": 99,
+    "retained after comparison": 24,
+    "size or height": 4484,
+    "small interior": 816
+  },
+  "combined": 170458
 }
