@@ -1,3 +1,4 @@
+import type { Griffith } from './griffith'
 import type { Housing } from './housing'
 import type { Harbor } from './wharf'
 import type { Sunnydale } from './sunnydale'
@@ -36,6 +37,7 @@ export type SpaceData = Ground & {
   harbor: Harbor
   sunnydale: Sunnydale
   housing: Housing
+  griffith: Griffith
   low: Record<string, number>
   yardRoofs?: Record<string, { p: Point[]; height: number }>
   yard: Yard

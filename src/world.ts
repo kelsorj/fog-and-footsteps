@@ -1,3 +1,4 @@
+import { griffithGround } from './griffith'
 import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
@@ -286,6 +287,7 @@ function groundTexture(
   streetGround(g, block.details)
   land.paint(g, x, z)
   housingGround(g, x, z)
+  if (x >= 250 && x <= 750 && z >= 8000 && z <= 8250) griffithGround(g, land.spaces.data.griffith)
   if (x >= -5750 && x <= -5250 && z >= 1250 && z <= 1500) concoursePaving(g)
   if (x >= 250 && x <= 500 && z === 1000) gardenPaving(g, land.spaces.data.soma.square)
   waterfront.paint(g, x, z)
@@ -1640,6 +1642,7 @@ export class CityWorld {
     if (x > -665 && x < -250 && z > -2290 && z < -1950) check(this.central)
     if ((x > 300 && x < 420 && z > 4510 && z < 4660) || (x > 1640 && x < 1750 && z > 6590 && z < 6750))
       check(this.central)
+    if (x > 640 && x < 910 && z > 8210 && z < 8470) check(this.central)
     if (x > -2300 && x < -1970 && z > 8470 && z < 8860) check(this.central)
     if (x > 1320 && x < 1785 && z > 3350 && z < 4360) check(this.central)
     if (x > 450 && x < 1750 && z > -320 && z < 3400) check(this.waterfront.lots)

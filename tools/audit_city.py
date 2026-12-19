@@ -58,6 +58,8 @@ audit = RoadAudit(
 )
 for key, p in spaces["harbor"]["sheds"].items():
     audit.lots["wharf-" + key] = p
+for b in spaces["griffith"]["lots"]:
+    audit.lots["griffith-" + b["id"]] = b["p"]
 for key, p in spaces["housing"].items():
     audit.lots["housing-" + key] = p
 for key, p in spaces["sunnydale"].items():

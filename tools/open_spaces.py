@@ -7,6 +7,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
+import alice_griffith
 import neighborhoods
 import numpy as np
 import osmium
@@ -141,6 +142,8 @@ soma_ways = {
 fort = None
 soma = {}
 housing = {}
+griffith = {}
+cleared = []
 yard = {}
 harbor = wharf.Harbor()
 works = {}
@@ -197,6 +200,9 @@ for f in (
         if not f.from_way() and f.orig_id() == 5504536:
             shell = geometry(json.loads(fac.create_multipolygon(f)))
             fort = fort_plan(max(parts(shell), key=lambda p: p.area))
+        if f.from_way() and (f.orig_id() == alice_griffith.SITE or f.orig_id() in alice_griffith.CAPS):
+            shell = geometry(json.loads(fac.create_multipolygon(f)))
+            griffith[f.orig_id()] = max(parts(shell), key=lambda p: p.area).buffer(0)
         if f.from_way() and f.orig_id() in neighborhoods.BLOCKS:
             shell = geometry(json.loads(fac.create_multipolygon(f)))
             housing[f.orig_id()] = max(parts(shell), key=lambda p: p.area)
@@ -322,11 +328,18 @@ low_candidates = []
 roads = {}
 detail = read("street-detail")
 retired = retired_segments(detail)
+parcel = griffith[alice_griffith.SITE]
+sh.prepare(parcel)
 for key in info["tiles"]:
     t = read(key)
     trees.extend(t["t"])
     low_candidates.extend(b for b in t["b"] if abs(b["top"]-b["base"]-9) < .01)
-    lots.extend(sh.Polygon(b["p"]) for b in t["b"])
+    for b in t["b"]:
+        area = sh.Polygon(b["p"])
+        if parcel.covers(area):
+            cleared.append(b)
+        else:
+            lots.append(area)
     for name, w, line in t["r"]:
         if replaced(name, line, retired):
             continue
@@ -435,6 +448,7 @@ assert fort
 data["fort"] = fort
 data["headlands"] = headlands()
 data["harbor"] = harbor.record()
+data["griffith"], previous = alice_griffith.plan(griffith, cleared)
 data["sunnydale"] = sunnydale.plan()
 data["housing"] = neighborhoods.building_plans(housing)
 lidar = json.loads(gzip.decompress(Path("public/audit/lidar.json.gz").read_bytes()))
@@ -448,6 +462,7 @@ data["omit"] = [
     *neighborhoods.OMIT,
     *parkway.OMIT,
     *sunnydale.OMIT,
+    *previous,
     *wharf.OMIT,
     "0042980",  # low survey box across both Broderick stairs and drive
     "0000856",  # Fort Point with an open courtyard

@@ -652,6 +652,11 @@ async function checkStreetRoutes(page) {
         [-620, -2013],
       ].map((p) => hit('Pier 47', p)),
       hyde: hit('Hyde Street Pier', [-802, -2091]),
+      griffith: [
+        [886, 8273], [831, 8331], [762, 8403], [826, 8240], [810, 8256],
+        [776, 8298], [705, 8369], [693, 8430], [654, 8410],
+      ].map((p) => [hit('Alice Griffith', p), world.roofAt(...p)]),
+      yard: hit('Alice Griffith', [797, 8311]),
       hub: hit('Sunnydale Village', [-2030, 8625]),
       santos: hit('Sunnydale Village', [-2210, 8687]),
       sea: walker.canEnter(-520, -1951),
@@ -711,6 +716,9 @@ async function checkStreetRoutes(page) {
   assert.equal(lanes.length, 2)
   assert.deepEqual(lanes[0][1], [-5580, -2688.9])
   assert.deepEqual(lanes[1][0], [-5569.8, -2695.2])
+  assert.equal(probes.yard, null)
+  for (const [mesh, roof] of probes.griffith) assert.ok(Math.abs(roof - mesh) < 0.4, JSON.stringify(probes.griffith))
+  assert.ok(probes.griffith[3][0] - probes.griffith[4][0] > 3)
   const [loft, stack, sand, water] = probes.heights
   assert.ok(probes.roof.every((h) => Math.abs(h - loft) < 0.1 && h - probes.base > 3))
   assert.ok(probes.frame - paths.through22[2][2] > 15)

@@ -84,6 +84,7 @@ def bake(land_only=False):
         ground.extend(spaces["sunnydale"].values())
         ground.extend(spaces["harbor"]["sheds"].values())
         ground.extend(spaces["housing"].values())
+        ground.extend(b["p"] for b in spaces["griffith"]["lots"])
         ground.append(detail["toll"]["patrol"])
         trees, edits = planting(
             trees, planting_roads, ground, detail, landscape, islands,

@@ -1,3 +1,4 @@
+import { griffith } from './griffith'
 import { workingDecks, pierFittings } from './workingPiers'
 import { pierGate, wharfDeck, locustPassage, fishingHarbor, pierSheds } from './wharf'
 import { housing } from './housing'
@@ -224,6 +225,7 @@ export function buildDowntown(scene: T.Scene, t: Elevation, finish: Finish, data
   build('Music Concourse', (b) => musicConcourse(b, lots))
   build('Potrero and Hunters View', (b) => housing(b, lots, data.housing))
   build('Sunnydale Village', (b) => sunnydale(b, lots, data.sunnydale))
+  build('Alice Griffith', (b) => griffith(b, lots, data.griffith))
   build('Locust Street passage', (b) => locustPassage(b, player))
   build('Hyde Street entrance', (b) => pierGate(b, player))
   build('Pier 45 sheds', (b) => pierSheds(b, lots, data.harbor.sheds))
