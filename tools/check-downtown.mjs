@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 export async function checkDowntown(page) {
   await checkBalboa(page)
   await checkBridgeTheatre(page)
+  await checkGeary(page)
   await checkFulton(page)
   await checkRaisedEntrances(page)
   await checkStreetRoutes(page)
@@ -859,4 +860,30 @@ async function checkBridgeTheatre(page) {
     assert.ok(Math.abs(r.inside - stop) < 0.16 && r.outside > 506, JSON.stringify(r))
   }
   console.log('Bridge Theatre recessed entrance and both side walls passed.')
+}
+
+async function checkGeary(page) {
+  const samples = await page.evaluate(async () => {
+    const { walker, world } = demo
+    await world.arrive(-5194, 407, true)
+    return [
+      [-5201.76,399.13,13.62,1.34,2.45,55.39],
+      [-5201.76,399.13,13.62,1.34,8.04,55.39],
+      [-5201.76,399.13,13.62,1.34,13.63,55.39],
+      [-5230.23,398.5,14.62,1.44,11.94,55.59],
+      [-5116.6,449.41,-8.01,-0.86,6.33,55.97],
+    ].map(([x,z,ax,az,u,floor]) => {
+      const dx=ax/Math.hypot(ax,az), dz=az/Math.hypot(ax,az)
+      const depth=()=>-(walker.position.x-x)*dz+(walker.position.z-z)*dx
+      walker.spawn(x+dx*u-dz*5.5,z+dz*u+dx*5.5)
+      for(let j=0;j<90;j++) walker.tick(dz,-dx,4.6)
+      const stop=depth(), y=walker.position.y-.87
+      for(let j=0;j<90;j++) walker.tick(-dz,dx,4.6)
+      return {u,floor,stop,y,out:depth(),down:walker.position.y-.87}
+    })
+  })
+  for (const r of samples) {
+    assert.ok(r.stop > -1 && r.stop < 1 && Math.abs(r.y - r.floor) < .25 && r.out > 5 && r.down < r.y - .75, JSON.stringify(r))
+  }
+  console.log('Star of the Sea and both adjoining Geary blocks passed the stair walks.')
 }

@@ -5,6 +5,7 @@ import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
 import { fultonBuilding, fultonGround, fultonOpening } from './fulton'
 import { bridgeTheatre } from './bridgeTheatre'
+import { gearyBuilding } from './geary'
 import { balboaBuilding, balboaPlanter } from './balboa'
 import { cabrilloBuilding, cabrilloDrives, cabrilloTree } from './cabrillo'
 import { lincolnBuilding, lincolnPaving, lincolnAprons } from './lincoln'
@@ -544,6 +545,10 @@ function architecture(
         fultonBuilding(batch, item, near, entry.owned) ??
         balboaBuilding(batch, item, near, entry.owned) ??
         bridgeTheatre(batch, item, near, entry.owned) ??
+        gearyBuilding(
+          batch, item, near, entry.owned,
+          near && (id === '0001933' || id === '0008312' || id === '0130651') ? { walker: world, colliders: entry.colliders } : undefined,
+        ) ??
         cabrilloBuilding(batch, item, near) ??
         lincolnBuilding(batch, item, near, entry.owned) ??
         openRoof(batch, item, near) ??

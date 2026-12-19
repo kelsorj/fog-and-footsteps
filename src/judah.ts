@@ -1,8 +1,8 @@
 import { judahBell } from './judahBell'
 import { judahClub } from './judahClub'
 import { judahShops } from './judahShops'
-import { Quaternion, Vector3, type MeshLambertMaterial } from 'three'
-import type { Walker } from './physics'
+import type { MeshLambertMaterial } from 'three'
+import { portalSteps, type Access } from './portalSteps'
 import { Wall, type Batch, type Building, type Point } from './geometry'
 import { arch, palm, windowPane, panel, point, ridge, shell, shrub, volume, type Part } from './houseDetails'
 import { artwork, lettering } from './waterfrontGeometry'
@@ -151,7 +151,6 @@ function belfry(w: Wall, parts: Part[], side: number, near: boolean) {
   parts.push(volume(w, x, z, 0.48, 0.48, y + 3.55, y + 6.62))
 }
 
-type Access = { walker: Walker; colliders: ReturnType<Walker['box']>[] }
 function portal(w: Wall, u: number, near: boolean, access?: Access) {
   const center = u === 0,
     half = center ? 3.66 : 2.5,
@@ -194,34 +193,7 @@ function portal(w: Wall, u: number, near: boolean, access?: Access) {
       at.ledge(cream, x, h + 0.71, 0.17, 1.4, 0.07, 0.17)
       w.b.solid('ball', cream, ...at.pt(x, h + 1.51, 0.17), 0.23, 0.25, 0.16)
     }
-  // Use a continuous walking surface under the treads. A wall collider
-  // lacks a top face and would leave the player between successive risers.
-  const run = 3.93
-  const foot = Math.min(...[-half, half].map((dx) => w.b.at(...point(w, u + dx, run - 3.52)))) - 0.08
-  const count = Math.ceil((floor - foot) / 0.178)
-  for (let j = 0; j < count; j++) {
-    const depth = run / count,
-      z = (j + 0.5) * depth
-    const top = floor - ((floor - foot) * j) / count
-    at.ledge(0xb5a692, half, (top + foot - 0.25) / 2, half * 2, top - foot + 0.25, depth, z)
-    if (near) at.ledge(0xe8d9c5, half, top, half * 2, 0.024, 0.065, z + depth / 2)
-  }
-  if (access) {
-    const rise = floor - foot
-    const rot = new Quaternion()
-      .setFromAxisAngle(new Vector3(0, 1, 0), at.yaw)
-      .multiply(new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), Math.atan2(rise, run)))
-    const offset = new Vector3(0, -0.1, 0).applyQuaternion(rot)
-    const [x, y, z] = at.pt(half, (floor + foot) / 2 + rise / count / 2, run / 2)
-    access.colliders.push(
-      access.walker.box(x + offset.x, y + offset.y, z + offset.z, 2 * half, 0.2, Math.hypot(rise, run), rot),
-    )
-  }
-  for (const x of [0, 2 * half]) {
-    at.b.rod(0x463f38, at.pt(x, floor + 0.93, 0), at.pt(x, foot + 1.08, run), 0.055)
-    for (let j = 0; j <= 4; j++)
-      at.b.post(0x463f38, ...at.pt(x, floor - ((floor - foot) * j) / 4, (run * j) / 4), 1.01, 0.047)
-  }
+  portalSteps(at, floor, 3.93, near, access)
 }
 
 function church(b: Batch, lot: Building, near: boolean, access?: Access) {

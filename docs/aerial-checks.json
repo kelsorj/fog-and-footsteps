@@ -21295,6 +21295,69 @@
       "outline": "aee684ce6c462e6d8d51d79d00da891805c5c6614deb7a307f89ee2e52101248",
       "model": "d0d98528b1f9d90bbd166f910d5f72c91c1aa779585ee6826e067a415ebe3e49",
       "note": "Long pale roof between similar tops. Northern projection visible but southern notch uncertain."
+    },
+    {
+      "id": "0169825",
+      "segment": "6058101",
+      "width": 24,
+      "photo": "dd57dd61d6c92820375e4a8d22c917344e9bf707d5c5ab8ff69a13de5196d7ce",
+      "outline": "1f61e714ced8627077179bc7d53a87898fe844dc09313ca27cac5c9f28548539",
+      "model": "8a88de160450ad958a766b81361696f67af0cfeb19b525d2dc2a70cd09c8f752",
+      "note": "Tiny pale rectangle in shadow east of long roof. Outline of separation unclear."
+    },
+    {
+      "id": "0167478",
+      "segment": "6067101",
+      "width": 24,
+      "photo": "9de2133e75e8bf55b0f8a3c3ac45d41019f7c2b6fa95cb4394c2b9c6ce5d59e7",
+      "outline": "b9cf26b84aacc6176fb0565254bb821562e28c7c584c9bcc58f8e7f97072c4b8",
+      "model": "05d8db5e73f16eb8e56945c6eb24fbd51ff71b9a3ffd961fa94a7ca2ef3b4d5d",
+      "note": "Horizontal light strip across rear yard aligned with short extension in model."
+    },
+    {
+      "id": "0175542",
+      "segment": "6068201",
+      "width": 24,
+      "photo": "2c2b93969e7590f244b9e22c3b80ad07647f4aedb7361c3d66a4469ecea39668",
+      "outline": "4657bf58ffe08eba539cd35508105188be0664d40d5d2905b9bccd7fbcd0d190",
+      "model": "3fa952a23c2c3dd7386cbc18b3e00d83b66385c88477599df60db6cab54ed235",
+      "note": "Small patch between walls in alternating shadow, appears darker in game."
+    },
+    {
+      "id": "0168372",
+      "segment": "6071201",
+      "width": 24,
+      "photo": "886d3a7998d8b378000aa73edc6ff77833f148b88c6fc25aa91e440cf997f6a7",
+      "outline": "6d2599aed27cdecf139b7e8f8897af7fe7b70275fa9138940b2dc88392088391",
+      "model": "32ef51a512e8d02dfff9a804e68e20ed182f3b60fc92b2b80fe3ca5c7bd6ea63",
+      "note": "Small square next to pale long roof. The canopy covers its northeast edge."
+    },
+    {
+      "id": "0170134",
+      "segment": "6073101",
+      "width": 24,
+      "photo": "f5cd8067aa9374c1f177adc975725467778071cd475a9a398e658d161dca97df",
+      "outline": "861bddf27d5ec05677e4d1a2fc30dfbe48ed3d1878477ec9459d9c8b2ba7c1ff",
+      "model": "e9db88f6533639f542eae4a46dc1563a7dcc285cd7d870ea9f43cf4ee2844228",
+      "note": "Tiny tan mark amid dark foliage. Free space around modeled shed is uncertain."
+    },
+    {
+      "id": "0167253",
+      "segment": "6074201",
+      "width": 24,
+      "photo": "edd07c127e774f2b56242fea3df63dca62965fc6980d16670bf11c93e43777e3",
+      "outline": "d0c2b7c1e811ee6a0d8bbc29df33966ad42b09520e51342f16da8a8aeb65eac9",
+      "model": "d2681783f9240d787b7342cfd781f60ec23b438318dfe91fd100b738c219fc7c",
+      "note": "Narrow pale vertical strip between buildings appears much darker in game."
+    },
+    {
+      "id": "0166963",
+      "segment": "6074201",
+      "width": 24,
+      "photo": "6aea21f46c514b406c6ad32805175bd6edc6a042fe35037027b7aac8498a6350",
+      "outline": "d9b872be24a00fb503719f7c3d4b2dfbf2b23f694e27aa78790ec3c55f24203b",
+      "model": "76a0aa6c4b0997d4a78d64d55db50fcb3c7af044fcbfac1ba22f230d0837bdbc",
+      "note": "Narrow north to south strip west of a second pale roof. The game shows it much darker and slightly longer."
     }
   ]
 }
