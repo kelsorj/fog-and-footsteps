@@ -1,7 +1,5 @@
 """Which original lines are replaced by the detailed street layer. See streetDetail.ts."""
 
-import numpy as np
-import shapely as sh
 from street_revisions import RETIRED, endpoints
 
 
@@ -9,31 +7,6 @@ def parkway(name, path):
     return name.startswith("Hwy 101 ") and any(
         -4670 < x < -3720 and -1900 < z < -1720 for x, z in path
     )
-
-
-def parkway_surface(name, width, path):
-    """Cut the Battery and Main Post tunnels out of the survey surface lines."""
-    # Both carriageways are monotone in local x. Portal stations come from
-    # OSM 167952618, 167952611 (north), 251506305, 167952609/621/616 (south).
-    north = name == "Hwy 101 Northbound"
-    ramp = not north and -3600 < path[-1][0] < -3500
-    tunnels = (
-        [(-4605, -4385), (-3997, -3718)]
-        if north
-        else [(-4658, -4386), (-4033, -3729 if ramp else -3727)]
-    )
-    line = sh.LineString(path)
-    for west, east in tunnels:
-        line = line.difference(sh.box(west, -2100, east, -1500))
-    for p in sh.get_parts(line):
-        # East of Main Post the Girard interchange has its own surveyed decks.
-        if p.length > 1 and p.bounds[0] < -3730:
-            yield [
-                name + (" Ramp" if ramp else ""),
-                9 if ramp else width,
-                np.round(p.coords, 2).tolist(),
-                2 if ramp else 3 if north else 4,
-            ]
 
 
 def retired_segments(detail):
@@ -85,7 +58,15 @@ def replaced(name, path, retired=RETIRED):
         x > 1620 and 2900 < z < 3010 for x, z in path
     ):
         return True
-    # Preserve the US 101 approach to the Golden Gate in the north.
+    # The Golden Gate approaches have independent carriageways and cover.
+    if name.startswith(("Hwy 1 ", "Hwy 101 To Hwy 1")) and any(
+        -5700 < x < -4800 and -2410 < z < -200 for x,z in path
+    ):
+        return True
+    if name in ("Hwy 101 Northbound", "Hwy 101 Southbound") and any(
+        -5450 < x < -4700 and -2500 < z < -1750 for x,z in path
+    ):
+        return True
     if name.startswith(("I-80 ", "I-280 ")) or name in (
         "Alemany Blvd Off",
         "Bay Shore Blvd On",

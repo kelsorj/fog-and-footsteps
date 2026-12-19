@@ -57,8 +57,11 @@ def planting(
         widths.append(width)
     # Reserve the right of way under the viaduct, including the low ends
     # where a street tree can grow through the deck.
-    for road in streets.get("approach", []) + streets.get("parkway", []):
-        for a, b in zip(road["points"], road["points"][1:]):
+    for road in streets.get("approach", []) + streets.get("parkway", []) + streets.get("golden", []):
+        start, end = road.get("covered", (-1, -1))
+        for i, (a, b) in enumerate(zip(road["points"], road["points"][1:])):
+            if start <= i < end:
+                continue
             paths.append((a[:2], b[:2]))
             widths.append(2 * max(a[3], b[3]))
     for lines, width in (

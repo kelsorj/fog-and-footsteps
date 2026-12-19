@@ -1,4 +1,5 @@
 import * as T from 'three'
+import type { Walker } from './physics'
 import { Batch, type Point, type V } from './geometry'
 
 // Local x,z, pavement elevation, half-width, lanes and exposed parapets
@@ -7,6 +8,8 @@ type Section = [number, number, number, number, number, number]
 export type ApproachRoad = {
   name: string
   points: Section[]
+  fork?: boolean
+  covered?: [first: number, last: number]
   supports: [index: number, left: number, right: number][]
 }
 
@@ -21,11 +24,15 @@ export function westApproach(
   roads: ApproachRoad[],
   west: Point[],
   title = 'Bay Bridge West Approach',
+  surveyed?: Walker,
 ) {
   const group = new T.Group()
   group.name = title
-  for (const { name, points, supports } of roads) {
-    const main = /^(I-80|I-280|US 101|Central Freeway|Presidio Parkway) (North|South|East|West)bound$/.test(
+  // Use a second surface for physics. Striping, light fixtures and other
+  // decorative geometry must never lift a walker off the travel lane.
+  const walk = surveyed && new Batch(b.terrain, b.materials)
+  for (const { name, points, supports, covered } of roads) {
+    const main = /^(I-80|I-280|US 101|Central Freeway|Presidio Parkway|Presidio Viaduct) (North|South|East|West)bound$/.test(
       name,
     )
     const bus = name.startsWith('Transbay')
@@ -41,9 +48,12 @@ export function westApproach(
       else if (i === points.length - 1)
         theta = name === 'I-80 Eastbound' ? Math.atan2(west[1][1] - z, west[1][0] - x) : a
       else theta = Math.atan2(Math.sin(a) + Math.sin(c), Math.cos(a) + Math.cos(c))
+      // The adjacent cut-and-cover tunnels have vertical faces at constant x.
+      if (surveyed && x > -4680 && (i === 0 || i === points.length - 1))
+        theta = Math.cos(theta) < 0 ? Math.PI : 0
       const dx = -Math.sin(theta),
         dz = Math.cos(theta)
-      const height = (s: number) => Math.max(y, b.at(x + s * dx, z + s * dz) + 0.105)
+      const height = (s: number) => surveyed ? y : Math.max(y, b.at(x + s * dx, z + s * dz) + 0.105)
       const left = height(-w),
         right = height(w)
       return (s: number, h = 0): V => [x + s * dx, left + (right - left) * (s / w + 1) * 0.5 + h, z + s * dz]
@@ -56,7 +66,9 @@ export function westApproach(
         c = frames[i + 1]
       const len = Math.hypot(x - u, z - v)
       // The carriageway and underside follow the same changing section.
-      b.quad('flat', bus ? 0x656668 : asphalt, a(-w), a(w), c(r), c(-r))
+      const tunnel = covered && i >= covered[0] && i < covered[1]
+      b.quad('flat', tunnel ? 0x373b40 : bus ? 0x656668 : asphalt, a(-w), a(w), c(r), c(-r))
+      walk?.quad('flat', asphalt, a(-w), a(w), c(r), c(-r))
       b.quad('flat', 0x827f76, a(w, -depth), a(-w, -depth), c(-r, -depth), c(r, -depth))
       // Fill the short embankments between the street and first pier.
       // Leave the higher sections open for cross streets and other ramps.
@@ -64,6 +76,13 @@ export function westApproach(
       for (const side of [-1, 1]) {
         const edge = w * side,
           far = r * side
+        if (tunnel) {
+          const s = side < 0 ? 0.1 : 0.35
+          b.quad('flat', side < 0 ? 0xe5b348 : stripe,
+            a(edge - side * s, .035), c(far - side * s, .035),
+            c(far - side * (s + .13), .035), a(edge - side * (s + .13), .035))
+          continue
+        }
         const open = !(mask & nextMask & (side < 0 ? 1 : 2))
         if (open) continue
         const face = (x0: number, y0: number, x1: number, y1: number, col: number) =>
@@ -76,6 +95,7 @@ export function westApproach(
             a(edge - side * x1, y1),
           )
         if (bank) face(0.16, -6, 0.16, -depth, 0x96958c)
+        walk?.quad('flat', concrete, a(edge, 0), c(far, 0), c(far, .86), a(edge, .86))
         face(0, -depth, 0, 0.86, concrete)
         face(0, 0.86, 0.28, 0.86, curb)
         face(0.28, 0.86, 0.56, 0, concrete)
@@ -120,11 +140,20 @@ export function westApproach(
       for (const s of left === right ? [0] : [left, right]) {
         const [x, y, z] = at(s, -depth)
         const foot = b.at(x, z) - 1.5
-        if (y > foot) b.post(0xa5a49c, x, foot, z, y - foot, main ? 2.25 : 1.55)
+        if (y > foot) {
+          const width = main ? 2.25 : 1.55
+          b.post(0xa5a49c, x, foot, z, y - foot, width)
+          surveyed?.box(x, (foot + y) / 2, z, width * .83, y - foot, width * .83)
+        }
       }
     }
     if (points.length > 800 || name === 'Transbay return') b.build(group)
   }
   b.build(group)
+  if (surveyed && walk?.surfaces.size) {
+    const geometry = walk.surface('flat').geometry()
+    surveyed.ground(new T.Mesh(geometry, b.materials.flat))
+    geometry.dispose()
+  }
   scene.add(group)
 }

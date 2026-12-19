@@ -13,6 +13,7 @@ import neighborhoods
 import numpy as np
 import osmium
 import parkway as presidio
+import presidio_roads
 import shapely as sh
 from crossings import crossing_trims
 from freeway_routes import OVERPASSES
@@ -30,13 +31,14 @@ from street_revisions import (
     endpoints,
     ground_plans,
 )
-from street_rules import parkway, parkway_surface, replaced
+from street_rules import replaced
 from transit import DATA
 from west_approach import WAY_IDS, approach
 
 pier_access = None
 amador = None
 parkway_lines = {}
+golden_lines = {}
 revisions = {i: (name, width) for name, width, ways in ROUTES for i in ways}
 rights = RightsOfWay(city_layers())
 retire = RETIRED | rights.blocks.keys()
@@ -227,6 +229,7 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
         or walk
         or i == 1351426232
         or i in presidio.WAYS
+        or i in presidio_roads.WAYS
         or i in revisions
         or i in frontage
         or i in WAY_IDS
@@ -243,6 +246,8 @@ for f in osmium.FileProcessor(".cache/SanFrancisco.osm.pbf").with_locations():
         continue
     if i == 1351426232:
         pier_access = line
+    elif i in presidio_roads.WAYS:
+        golden_lines[i] = line
     elif i in presidio.WAYS:
         parkway_lines[i] = line
     elif i in WAY_IDS:
@@ -344,7 +349,6 @@ retired_points = {
     code: (*p.coords[0], *p.coords[-1]) for code, (p, _) in rights.blocks.items()
 }
 asphalt = {}
-portals = set()
 obstacles = []
 garden_walls = []
 southern_walls, southern_roads = [], []
@@ -372,9 +376,6 @@ for key in sorted(keys):
     ):
         obstacles.extend(sh.Polygon(lot["p"]) for lot in tile["b"])
     for name, w, p in tile["r"]:
-        if parkway(name, p) and tuple(map(tuple, p)) not in portals:
-            portals.add(tuple(map(tuple, p)))
-            roads.extend(parkway_surface(name, w, p))
         code = endpoints(p)
         if code == (2599, 6127, 1204, 5391):
             amador = p
@@ -482,6 +483,12 @@ data = {
     ),
     "approach": decks,
     "parkway": presidio.decks(spans, roads, ground),
+    "golden": presidio_roads.build(golden_lines, ground, [
+        sh.LineString(p).buffer(w / 2)
+        for p, w in asphalt.items()
+        if any(-5700 < x < -4400 and -2600 < z < -200 for x,z in p)
+    ]),
+    "parkwayTunnels": presidio_roads.tunnels(golden_lines),
     "toll": plaza,
     "marks": marks,
     "trims": crossing_trims(marks),

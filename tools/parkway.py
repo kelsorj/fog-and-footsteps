@@ -5,6 +5,9 @@ import shapely as sh
 from shapely.ops import substring
 
 RETIRED = {
+    # Superseded Lincoln alignment cuts across the parkway bank. The
+    # surviving route follows the curve via (-4043,-1762) to the south.
+    (-4002, -1744, -4105, -1790),
     (-5552, -2554, -5466, -2598),  # covered Toll Plaza Tunnel
     (-5552, -2554, -5507, -2484),
     (-3462, -1833, -3710, -1860),  # former Doyle Drive and Marina junction

@@ -25,6 +25,8 @@ export type StreetData = {
   stairGardens: Point[][][]
   approach: ApproachRoad[]
   parkway: ApproachRoad[]
+  golden: ApproachRoad[]
+  parkwayTunnels: ApproachRoad[]
   toll: TollPlaza
   roads: Street[]
   marks: Mark[]
@@ -74,7 +76,13 @@ function replaced(name: string, p: Point[]) {
     return true
   if (name.startsWith('Terry A Francois') && p.some(([x, z]) => x > 1620 && z > 2900 && z < 3010)) return true
   if (name.startsWith('Hwy 101 ') && p.every(([, z]) => z > 1500)) return true
-  // The surface pieces outside the Presidio tunnels arrive in data.roads.
+  // The north approach ramps cross each other and the CA 1 tunnel runs
+  // below the park. Never paint the old routing graph on the surface.
+  if (/^Hwy (1 |101 To Hwy 1)/.test(name) &&
+      p.some(([x, z]) => x > -5700 && x < -4800 && z > -2410 && z < -200)) return true
+  if (/^Hwy 101 (North|South)bound/.test(name) &&
+      p.some(([x, z]) => x > -5450 && x < -4700 && z > -2500 && z < -1750)) return true
+  // The Presidio Parkway now has separate graded and covered segments.
   if (name.startsWith('Hwy 101 ') && p.some(([x, z]) => x > -4670 && x < -3720 && z > -1900 && z < -1720))
     return true
   if (
@@ -177,11 +185,15 @@ export class StreetDetail {
     for (const p of data.parking) put(p, (cell) => cell.parking.push(p))
     // Keep a faint shadow under the elevated sections even outside the
     // moving sun shadow map. Use one fill so stacked spans do not double it.
-    const decks = data.approach.concat(data.parkway)
-    for (const { points } of decks) {
+    const decks = data.approach.concat(data.parkway, data.golden ?? [])
+    for (const { points, covered } of decks) {
       const left: Point[] = [],
         right: Point[] = []
       for (const [i, [x, z, , w]] of points.entries()) {
+        if (covered && i > covered[0] && i < covered[1]) {
+          left.length = right.length = 0
+          continue
+        }
         const a = points[i - 1] ?? points[i],
           b = points[i + 1] ?? points[i]
         const dx = b[0] - a[0],
@@ -190,7 +202,7 @@ export class StreetDetail {
         left.push([x + dz * scale, z - dx * scale])
         right.push([x - dz * scale, z + dx * scale])
         // Split long, curving corridors so a tile sees only nearby sections.
-        if (left.length === 51 || i === points.length - 1) {
+        if (left.length === 51 || i === covered?.[0] || i === points.length - 1) {
           const contour = left.concat(right.slice().reverse())
           put(contour, (cell) => cell.underpasses.push(contour))
           left.splice(0, left.length - 1)
@@ -214,7 +226,7 @@ export class StreetDetail {
       // The inset can show elevated connections without painting them onto sidewalks.
       atlas.names.push('Toll Plaza Tunnel')
       atlas.streets.push(data.toll.tunnel)
-      for (const { name, points } of decks) {
+      for (const { name, points } of decks.concat(data.parkwayTunnels ?? [])) {
         atlas.names.push(name)
         atlas.streets.push(points.map(([x, z]) => [x, z]))
       }

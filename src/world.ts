@@ -63,7 +63,8 @@ import { OpenSpaces, type SpaceData } from './openSpaces'
 import { creekDeck, Waterfront, type WaterfrontData } from './waterfront'
 import { westApproach } from './westApproach'
 import { buildTollPlaza, tollHeight, lowerRoad, portalCell, tollPaving } from './tollPlaza'
-import { parkwayPortals } from './presidio'
+import { ParkwayTunnels } from './presidio'
+import { PresidioHighway, exitSigns, macArthur, macArthurCell, portalGrade } from './presidioHighway'
 import { Islands, type IslandData } from './islands'
 import {
   StreetDetail,
@@ -235,6 +236,7 @@ export class Relief extends Elevation {
     info: number[],
     values: Float32Array,
     private core: Elevation,
+    readonly parkway?: ParkwayTunnels,
   ) {
     super(info, values)
   }
@@ -246,6 +248,9 @@ export class Relief extends Elevation {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
     if (x > -8490 && x < -8410 && z > 3210 && z < 3245) return libraryGrade(x, z, h)
+    if (this.parkway && x > -4690 && x < -3680 && z > -1910 && z < -1710)
+      return this.parkway.grade(x, z, h)
+    if (x > -5280 && x < -5140 && z > -1320 && z < -860) return portalGrade(x, z, h)
     if (onNoriega(x, z)) return noriega.height(x, z, h)
     if (onOrtega(x, z)) return ortegaHeight(x, z, h)
     return x < -5410 && z < -2480 ? tollHeight(x, z, h) : h
@@ -490,6 +495,8 @@ function surface(terrain: Relief, x: number, z: number, material: T.Material) {
     ? ortegaSurface(terrain, x, z, positions, uv, indices) : undefined
   const split = x === -6250 && (z === 2750 || z === 3000)
     ? noriega.surface(terrain, x, z, positions, uv, indices) : undefined
+  const parkway = x >= -4750 && x <= -3750 && z >= -2000 && z <= -1750 ? terrain.parkway : undefined
+  const veterans = x >= -5500 && x <= -5250 && z >= -1500 && z <= -1000
   const toll = (x === -5750 || x === -5500) && z === -2750
   for (let j = 0; j <= 50; j++)
     for (let i = 0; i <= 50; i++) {
@@ -505,6 +512,8 @@ function surface(terrain: Relief, x: number, z: number, material: T.Material) {
         k = i + j * 51
       if (split && onNoriega(u, v) && split(u, v)) continue
       if (grade && onOrtega(u, v) && grade(u, v)) continue
+      if (parkway?.cut(u, v, x, z, terrain, positions, uv, indices)) continue
+      if (veterans && macArthurCell(u, v, x, z, terrain, positions, uv, indices)) continue
       if (toll && portalCell(u, v, x, z, terrain, positions, uv, indices)) continue
       if (!plazaCell(u, v) && !terrain.district(u + 2.5, v + 2.5))
         indices.push(k, k + 51, k + 1, k + 1, k + 51, k + 52)
@@ -964,6 +973,7 @@ export class CityWorld {
   private windows: WallWindows = {}
   private tones: Uint32Array = new Uint32Array()
   private clearance: Uint32Array = new Uint32Array()
+  private highway: PresidioHighway
   private wide = false
   static async load(
     city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[],
@@ -1098,11 +1108,13 @@ export class CityWorld {
   ) {
     this.cores = cores
     this.known = new Set(info.tiles)
-    this.terrain = new Relief(info.grid, relief, player.terrain)
+    const tunnels = new ParkwayTunnels(streetData.parkwayTunnels)
+    this.terrain = new Relief(info.grid, relief, player.terrain, tunnels)
     this.waterfront = new Waterfront(scene, this.terrain, finish, waterfront, player)
     gradeTelegraphHill(this.terrain)
     gradeCoast(this.terrain, landscapes.west.shore)
     gradeFort(this.terrain)
+    this.highway = new PresidioHighway(streetData.golden.concat(tunnels.tubes), this.terrain)
     gradeWharf(this.terrain, spaces.harbor)
     gradeLanding(this.terrain)
     headlands(scene, spaces.headlands)
@@ -1118,6 +1130,9 @@ export class CityWorld {
     const islands = new Islands(new Batch(this.terrain, finish), scene, islandData)
     const { west, north, south } = islandData.span
     westApproach(new Batch(this.terrain, finish), scene, streetData.approach, west)
+    westApproach(new Batch(this.terrain, finish), scene, streetData.golden, west, 'Golden Gate approaches', player)
+    macArthur(scene, this.terrain, finish, player)
+    exitSigns(scene, this.terrain, finish, streetData.golden)
     westApproach(new Batch(this.terrain, finish), scene, streetData.parkway, west, 'Girard interchange')
     if (net.atlas.names) {
       for (const path of gateLanes()) {
@@ -1145,7 +1160,7 @@ export class CityWorld {
     cathedralColliders(player)
     this.central = buildDowntown(scene, this.terrain, finish, spaces, player)
     this.central.push(...buildTollPlaza(scene, this.terrain, finish, player, streetData.toll))
-    this.central.push(...parkwayPortals(scene, this.terrain, finish, streetData.roads))
+    tunnels.build(scene, this.terrain, finish, player)
     this.additions.push(...this.central, ...islandData.lots, ...this.waterfront.lots)
     this.additions.push({ id: 'radio-yard', p: streetData.summit.yard.slice(0, -1), base: 252, top: 265.45 })
     for (const bridge of this.land.bridges) bridge.colliders(player)
@@ -1155,6 +1170,7 @@ export class CityWorld {
     player.at = (x, z, height) =>
       boardingHeight(this.terrain, x, z) ??
       lowerRoad(x, z, height) ??
+      this.highway.road(x, z, height)?.h ??
       promenade(x, z, height) ??
       hydeDeck(x, z, height) ??
       hallStepHeight(x, z) ??
@@ -1187,6 +1203,8 @@ export class CityWorld {
     return this.info.southEdge && contains(this.info.southEdge, x, z) ? 'South of San Francisco' : 'San Francisco'
   }
   name(x: number, z: number) {
+    const deck = this.highway.road(x, z, this.player.position.y)
+    if (deck) return deck.name
     const t = this.loaded.get(keyAt(x, z))
     const road = nearest(t ? routes(t.data) : [], x, z)
     return road.distance > 45
@@ -1612,7 +1630,7 @@ export class CityWorld {
     return creekDeck(x, z) ?? pierHeight(this.land.spaces.data.harbor.piers, x, z) ?? workingHeight(x, z)
   }
   roofAt(x: number, z: number) {
-    let top = promenade(x, z) ?? hydeDeck(x, z) ?? this.deckAt(x, z) ?? this.terrain.at(x, z)
+    let top = this.highway.road(x, z)?.h ?? promenade(x, z) ?? hydeDeck(x, z) ?? this.deckAt(x, z) ?? this.terrain.at(x, z)
     if (x > -3801 && x < -3797.3 && z >= 20 && z <= 46.6) top = 89.09
     for (const [a, b] of masts) if (Math.hypot(x - a, z - b) < 5) top = 319
     if (Math.hypot(x - sutroX, z - sutroZ) < 24) top = 552.1
@@ -1634,7 +1652,6 @@ export class CityWorld {
     if (x > 320 && x < 1320 && z > -310 && z < 430) check(this.central)
     if (x > -700 && x < -70 && z > -620 && z < -570) check(this.central)
     if (x > -5600 && x < -5450 && z > -2640 && z < -2520) check(this.central)
-    if (x > -4690 && x < -3680 && z > -1890 && z < -1720) check(this.central)
     if (x > -5650 && x < -5200 && z > 1320 && z < 1760) {
       check(this.central)
       top = Math.max(top, concourseRoof(x, z))
@@ -1712,7 +1729,7 @@ export class CityWorld {
       !onSupport(a, b) &&
       !walls.some((w) => !coveredPassage(w.id) && contains(w.p, a, b) && !fultonOpening(w, a, b))
     if (
-      !exact &&
+      !exact && !this.highway.road(x, z) &&
       // Preserve field-side review positions. Snapping to 39th hides both stands.
       facing !== '0004970' && facing !== '0011788' &&
       !atKezar(x, z) &&
@@ -1763,6 +1780,6 @@ export class CityWorld {
         (Math.min(...xs) + Math.max(...xs)) / 2 - x,
       )
     }
-    return road.yaw
+    return this.highway.road(x, z)?.yaw ?? road.yaw
   }
 }

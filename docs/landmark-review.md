@@ -232,7 +232,20 @@ The [vegetation importer](../tools/park_cover.py) uses [ESA WorldCover 2021](htt
 
 The earlier percentages include the first import of paths and park surfaces. The review board compares today's surfaces to the original game captures, before either import.
 
-At [Tunnel Tops](../public/audit/views/7-landmark.jpg), the game clips the US 101 surface carriageways at the mapped entrances to the Main Post and Battery tunnels. The rendered mouths are approximate and there are no playable tunnel interiors. Halleck Street now reaches Mason Street. The model retires a building footprint that blocked several paths near the visitor center. Compare with the [Presidio visitor guide](https://wp.presidio.gov/wp-content/uploads/2023/08/presidio-tunnel-tops-discovery-guide.pdf#page=2). The [browser check](../tools/check-audit.mjs) walks across both carriageways above the Main Post tunnels. The [street tests](../tools/street-detail.test.mjs) also check the inset and distant views.
+At [Tunnel Tops](../public/audit/views/7-landmark.jpg), the visitor paths cross the park above the two Main Post bores. Halleck Street reaches Mason Street. The model retires a building footprint that blocked several paths near the visitor center. Compare with the [Presidio visitor guide](https://wp.presidio.gov/wp-content/uploads/2023/08/presidio-tunnel-tops-discovery-guide.pdf#page=2). The [browser check](../tools/check-audit.mjs) walks across both carriageways on the upper level.
+
+### Golden Gate Bridge to Park Presidio and the Marina
+
+Open the stops below with the local game running on port 5175. The [road generator](../tools/presidio_roads.py) follows the two directions of US 101 and Highway 1 separately. The centerlines and lane counts come from the local [OpenStreetMap](https://www.openstreetmap.org/copyright) extract. Elevation controls use ground and bridge deck returns from the [2023 San Francisco lidar survey](https://www.fisheries.noaa.gov/inport/item/73386/full-list). The game interpolates roadway heights between controls and through the hills. The supports, parapets, signs, lighting and portal dimensions are approximations.
+
+| Stop | What to look for |
+| --- | --- |
+| [19th Avenue exit](http://127.0.0.1:5175/#nineteenth-exit) | Follow the right fork from the toll plaza onto southbound Highway 1. Stay left for the Marina on US 101. |
+| [Interchange](http://127.0.0.1:5175/#presidio-interchange) and [viaduct](http://127.0.0.1:5175/#presidio-viaduct) | Both directions of the [Presidio Viaduct](https://www.fhwa.dot.gov/ipd/project_profiles/ca_presidio.aspx) have separate decks. The 19th Avenue loop passes underneath. Northbound Highway 1 has a separate exit toward the Marina. |
+| [MacArthur north entrance](http://127.0.0.1:5175/#macarthur-north) and [south entrance](http://127.0.0.1:5175/#macarthur-south) | Four lanes share a single arched passage about 396 m long. The park continues overhead. See the [California Transportation Commission project report](https://catc.ca.gov/-/media/ctc-media/documents/programs/baseline-agreements/2025-10/04-2y780-baseline-agreement-new.pdf#page=56). |
+| [Battery Tunnel](http://127.0.0.1:5175/#battery-tunnel) and [Main Post Tunnel](http://127.0.0.1:5175/#main-post-tunnel) | US 101 emerges between the two tunnel pairs. The exit toward Girard splits inside the southbound Main Post bore. |
+
+The [street tests](../tools/street-detail.test.mjs) check route joins, grades, crossings and surface paint. The [browser tests](../tools/check-presidio.mjs) walk through MacArthur in both directions and check the center and both outer lanes of the US 101 bores and exit. They also compare the viaduct mesh with the valley floor.
 
 ### Golden Gate toll plaza and Girard Road
 

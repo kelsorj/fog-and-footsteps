@@ -533,7 +533,7 @@ test('Superseded streets disappear from the inset and ground tiles together', ()
       id,
     )
   })
-  assert.equal(old.size, 1007)
+  assert.equal(old.size, 1008)
   assert.deepEqual(found, old)
 })
 
@@ -732,4 +732,96 @@ test('Pacheco leaves a sidewalk outside the garages and the Mandalay steps end a
   for (const house of houses) assert.ok(house.p.every((p) => dist(p) > 1.6))
   assert.deepEqual(atlas.streets[atlas.names.indexOf('Mandalay Ln')], path)
   assert.ok(atlas.streets.some((p) => p.some(([x, z]) => x === leg[1][0] && z === leg[1][1])))
+})
+
+test('Golden Gate approaches replace the flat highway, with connected forks and clear tunnel tops', () => {
+  const [south, north, exit, bridge, marina, loop] = data.golden
+  const distance = (a, b) => Math.hypot(a[0] - b[0], a[1] - b[1])
+  for (const { name, points, supports } of data.golden) {
+    const inset = atlas.streets[atlas.names.lastIndexOf(name)]
+    assert.deepEqual(
+      inset,
+      points.map(([x, z]) => [x, z]),
+      name,
+    )
+    if (!name.startsWith('Hwy 101 ')) assert.ok(supports.length, name)
+    for (let i = 1; i < points.length; i++) {
+      const a = points[i - 1],
+        b = points[i]
+      assert.ok(distance(a, b) > 0 && distance(a, b) < 6, name + ' gap at ' + i)
+      assert.ok(Math.abs(b[2] - a[2]) < 0.09 * distance(a, b), name + ' grade at ' + i)
+    }
+  }
+  for (const [parent, child, index] of [
+    [south, exit, 0],
+    [north, bridge, -1],
+    [north, loop, 0],
+    [exit, loop, -1],
+    [bridge, marina, 0],
+    [south, marina, -1],
+  ]) {
+    const fork = child.points.at(index)
+    const joint = parent.points.find((v) => distance(v, fork) < 0.05)
+    assert.ok(joint && Math.abs(fork[2] - joint[2]) < 0.15, child.name)
+    assert.equal(fork[5], 0, 'open merge on ' + child.name)
+  }
+  const [west, northEdge, width, , step] = json('world/index').grid
+  const land = readFileSync('public/world/land.bin')
+  for (const {
+    points,
+    covered: [a, b],
+  } of [exit, bridge]) {
+    assert.ok(Math.abs(distance(points[a], points[b]) - 396.2) < 1)
+    const [x, z] = points[(a + b) / 2]
+    const ground = land[Math.round((x - west) / step) + width * Math.round((z - northEdge) / step)]
+    assert.ok(ground !== 3 && ground !== 4, 'road painted over MacArthur Tunnel')
+    assert.equal(points[a][4], 2)
+    assert.ok(
+      !tile(Math.floor(x / 250) + '_' + Math.floor(z / 250)).roads.some(([name]) =>
+        name.startsWith('Hwy 1 '),
+      ),
+    )
+  }
+  // The northbound Veterans loop passes under US 101, including the exit.
+  for (const deck of [north, south, loop]) {
+    let closest = Infinity,
+      gap = 0
+    for (const a of deck.points)
+      for (const b of bridge.points) {
+        if (b[0] < -5070 || distance(a, b) >= closest) continue
+        closest = distance(a, b)
+        gap = a[2] - b[2]
+      }
+    assert.ok(closest < 3 && gap > 6, deck.name + ' ' + [closest, gap])
+  }
+})
+
+test('Presidio Parkway carries both directions through Battery and Main Post without steps', () => {
+  const [south, north, , , , , east, west] = data.golden
+  const [batteryS, batteryN, postS, postN, exit] = data.parkwayTunnels
+  for (const sequence of [
+    [south, batteryS, east, postS],
+    [postN, west, batteryN, north],
+  ]) {
+    for (let i = 1; i < sequence.length; i++) {
+      const a = sequence[i - 1].points.at(-1),
+        b = sequence[i].points[0]
+      assert.deepEqual(a.slice(0, 5), b.slice(0, 5), sequence[i].name)
+    }
+  }
+  assert.ok(exit.fork && postS.points.some((p) => p.slice(0, 3).every((x, i) => x === exit.points[0][i])))
+  for (const { name, points, covered } of data.parkwayTunnels) {
+    assert.deepEqual(covered, [0, points.length - 1])
+    assert.deepEqual(
+      atlas.streets[atlas.names.lastIndexOf(name)],
+      points.map(([x, z]) => [x, z]),
+      name,
+    )
+    for (const [i, p] of points.entries()) {
+      if (!i) continue
+      const prev = points[i - 1]
+      assert.ok((p[0] - prev[0]) * (points.at(-1)[0] - points[0][0]) > 0)
+      assert.ok(Math.abs(p[2] - prev[2]) < 0.06 * Math.hypot(p[0] - prev[0], p[1] - prev[1]))
+    }
+  }
 })

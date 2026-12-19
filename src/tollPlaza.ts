@@ -53,7 +53,19 @@ export function portalCell(
   const [u, v] = uv(x + 2.5, z + 2.5)
   const edge = u < 0 ? west : east
   if (Math.abs(u - edge) > 3.55 || Math.abs(v - center(edge)) > 20) return false
-  const signed = ([a, b]: Point) => uv(a, b)[0] - edge
+  return splitPortalCell(x, z, tx, tz, t, xyz, tex, faces,
+    ([a, b]) => uv(a, b)[0] - edge,
+    (p, side) => at(edge + side * 0.001, uv(...p)[1]),
+  )
+}
+
+// Sample each side independently so neither the terrain mesh nor its
+// collision mesh interpolates a sloping plug across the tunnel opening.
+export function splitPortalCell(
+  x: number, z: number, tx: number, tz: number, t: Elevation,
+  xyz: number[], tex: number[], faces: number[],
+  signed: (p: Point) => number, offset: (p: Point, side: number) => Point,
+) {
   const nw: Point = [x, z],
     ne: Point = [x + 5, z],
     sw: Point = [x, z + 5],
@@ -78,8 +90,7 @@ export function portalCell(
         if (inside === (r >= 0)) continue
         const f = s / (s - r)
         const p: Point = [a[0] + f * (b[0] - a[0]), a[1] + f * (b[1] - a[1])]
-        const cross = uv(...p)[1]
-        const sample = at(edge + side * 0.001, cross)
+        const sample = offset(p, side)
         add(p, t.at(...sample))
       }
       for (let i = first + 2; i < xyz.length / 3; i++) faces.push(first, i - 1, i)

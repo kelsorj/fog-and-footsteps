@@ -1,6 +1,8 @@
+import { checkPresidio } from './check-presidio.mjs'
 import assert from 'node:assert/strict'
 
 export async function checkAudit(page) {
+  await checkPresidio(page)
   const tunnelTops = await page.evaluate(async () => {
     const { world, walker, city } = demo
     await world.arrive(-3890, -1809, true)
