@@ -2,6 +2,7 @@ import { type Batch, type Building, Wall } from './geometry'
 import {
   type Part, arch, bay, garage, hip, iron, ivory, panel, point, railing, ridge, shell, shrub, stair, volume, windowPane,
 } from './houseDetails'
+import { canopy, kiosk, mintCorner, stationNeighbor } from './pachecoStation'
 import { measuredHeight, recordProfile } from './surveyLevels'
 
 // Pacheco near Marcela. The two adjoining bays are carried above the
@@ -134,6 +135,10 @@ export function pachecoBuilding(b: Batch, lot: Building, near: boolean) {
   const h = measuredHeight(lot, 'Pacheco')
   if (!h) return
   switch (lot.id) {
+    case '0048819': return recordProfile(lot, canopy(b, lot.base + h, near))
+    case '0164759': return recordProfile(lot, kiosk(b, lot, h))
+    case '0066933': return recordProfile(lot, stationNeighbor(b, lot, h))
+    case '0074650': return recordProfile(lot, mintCorner(b, lot, h))
     case '0081859': return recordProfile(lot, hipHouse(b, lot, h, near))
     case '0105934': return recordProfile(lot, clippedGable(b, lot, h, near))
     case '0020275': return recordProfile(lot, terrace(b, lot, h))

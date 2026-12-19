@@ -96,6 +96,10 @@ const pachecoViews = new Map<string, View>([
   ['0081859', ['Sage house under the trees', -5366, 4186]],
   ['0105934', ['Clipped gable and timber bay', -5369, 4195]],
   ['0020275', ['Terrace above the garage', -5370, 4207]],
+  ['0048819', ['19th Avenue · fuel canopy', -6553, 3648]],
+  ['0164759', ['19th Avenue · station kiosk', -6545, 3657]],
+  ['0066933', ['Pacheco · gable beside the station', -6522, 3625]],
+  ['0074650', ['19th Avenue · mint corner', -6557, 3604]],
 ])
 const tours = new Map([
   ['pacheco', pachecoViews],

@@ -1,3 +1,4 @@
+import { fuelPump, priceSign } from './fuelStation'
 import { santiagoHouses } from './santiagoHouses'
 import { type Batch, type Building, type Point, Wall, roof } from './geometry'
 import { arch, ivory, slate, windowPane } from './houseDetails'
@@ -37,27 +38,6 @@ function rect(w: Wall, u: number, v: number, width: number, depth: number) {
   return [point(w, l, a), point(w, l, b), point(w, r, b), point(w, r, a)]
 }
 
-function pylon(w: Wall, parts: Part[]) {
-  const x = 26.3, z = 2.1
-  const y = w.b.at(...point(w, x, z))
-  const top = 123.4
-  w.ledge(red, x - 0.84, (top + y) / 2 - 0.25, 0.46, top - y + 0.5, 0.46, z)
-  w.ledge(red, x, top - 2, 2.14, 4, 0.46, z)
-  parts.push({ p: rect(w, x - 0.84, z, 0.46, 0.46), base: y - 0.5, top })
-  parts.push({ p: rect(w, x, z, 2.14, 0.46), base: top - 4, top })
-  // Keep price rows abstract. The photographed prices are historical.
-  for (const s of [-1, 1]) {
-    for (let j = 0; j < 3; j++)
-      w.ledge(trim, x + (j - 1) * s * 0.15, top - 0.27 - j * 0.19, 0.85, 0.12, 0.04, z + s * 0.24)
-    for (let j = 0; j < 4; j++) {
-      const mid = top - 1.32 - j * 0.72
-      w.ledge(dark, x + 0.15, mid, 1.57, 0.58, 0.04, z + s * 0.24)
-      for (let i = 0; i < 3; i++)
-        w.ledge(j === 3 ? 0x65c786 : 0xf45658, x - 0.2 + 0.4 * i, mid, 0.25, 0.27, 0.03, z + s * 0.27)
-    }
-  }
-}
-
 function island(b: Batch, near: boolean, x: number, z: number, top: number) {
   const w = new Wall(b, ...origin, -6650, 4246.05)
   const y = b.at(...point(w, x, z))
@@ -75,22 +55,15 @@ function island(b: Batch, near: boolean, x: number, z: number, top: number) {
     w.ledge(red, x, top - 0.38, 2.35, 0.32, 0.04, z + s * 3.92)
     w.ledge(red, x + s * 3.67, top - 0.38, 0.04, 0.32, 2.35, z)
     const v = z + s * 1.63
-    w.ledge(red, x, y + 0.64, 0.66, 0.94, 1.03, v)
-    w.ledge(dark, x, y + 1.51, 0.62, 0.81, 1.03, v)
-    w.ledge(red, x, y + 2, 0.76, 0.2, 1.22, v)
+    fuelPump(w, x, y, v, near)
     if (!near) continue
     b.post(red, ...w.pt(x, y, z + s * 2.55), 1, 0.14)
     for (const side of [-1, 1]) {
-      w.ledge(trim, x + side * 0.32, y + 1.52, 0.04, 0.68, 0.84, v)
-      w.ledge(slate, x + side * 0.35, y + 1.62, 0.03, 0.28, 0.53, v)
-      const loop = w.pt(x + side * 0.34, y + 0.42, v + side * 0.77)
-      b.rod(dark, w.pt(x, y + 1.98, v + side * 0.54), loop, 0.046)
-      b.rod(dark, loop, w.pt(x + side * 0.35, y + 1.23, v + side * 0.38), 0.046)
       w.ledge(0xfff4db, x + side * 2, top - 0.735, 0.62, 0.06, 0.44, v)
     }
   }
   if (x === 14) {
-    pylon(w, parts)
+    priceSign(w, parts, 26.3, 2.1, 123.4)
     // Small low return at the back of the center island, between the lanes.
     const back = 17.43
     const grade = b.at(...point(w, x, back))

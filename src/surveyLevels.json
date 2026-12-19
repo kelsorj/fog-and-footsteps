@@ -15,5 +15,9 @@
   "0089866": { "street": "Quintara", "x": -9104.16, "vertices": 9, "height": 8.87 },
   "0081859": { "street": "Pacheco", "x": -5389.81, "vertices": 11, "height": 11.7 },
   "0105934": { "street": "Pacheco", "x": -5402.5, "vertices": 9, "height": 12.08 },
-  "0020275": { "street": "Pacheco", "x": -5389.88, "vertices": 8, "height": 6.84 }
+  "0020275": { "street": "Pacheco", "x": -5389.88, "vertices": 8, "height": 6.84 },
+  "0048819": { "street": "Pacheco", "x": -6526, "vertices": 6, "height": 6.14 },
+  "0164759": { "street": "Pacheco", "x": -6526.39, "vertices": 4, "height": 3.72 },
+  "0074650": { "street": "Pacheco", "x": -6520.86, "vertices": 6, "height": 9.13 },
+  "0066933": { "street": "Pacheco", "x": -6516.28, "vertices": 4, "height": 7.75 }
 }

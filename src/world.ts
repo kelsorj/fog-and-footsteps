@@ -101,6 +101,7 @@ import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { ulloaBuilding } from './ulloa'
 import { taravalBuilding } from './taraval'
+import { forecourt, pachecoCuts, stationWall } from './pachecoStation'
 import { pachecoBuilding } from './pacheco'
 import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
@@ -242,6 +243,7 @@ function groundTexture(
   if (z === 3750 && (x === -7500 || x === -7750 || x === -8000)) riveraCrossPaving(g)
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
+  if (x === -6750 && z === 3500) forecourt(g)
   if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
     g.save()
@@ -560,6 +562,7 @@ function architecture(
       l = w.len
     if (l < 0.04) continue
     if (duneWall(w, id, i, base, top)) continue
+    if (stationWall(w, id, i, base, top)) continue
     const name = id + '-' + i,
       photo = faces[name]
     const h = top - base
@@ -1007,6 +1010,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -6750 && z === 3500) pachecoCuts(cut)
         // Forecourt entrances on both sides of Ulloa and Claremont.
         if (z === 4750 && (x === -6000 || x === -5750)) {
           cut([-5731, 4860], [-5732, 4868], 3.55)
