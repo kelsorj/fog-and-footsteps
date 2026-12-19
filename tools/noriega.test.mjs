@@ -100,14 +100,14 @@ test('All 113 eastern Noriega footprints have a roof or usable street comparison
   }
 })
 
-test('The next 14 Noriega segments have usable street or aerial evidence for every building', () => {
+test('All 403 Noriega buildings have usable street or aerial evidence', () => {
   const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
-  const sites = segments.filter((s) => s[1] === 'NORIEGA ST' && +s[0] >= 9651000 && +s[0] <= 9664000)
+  const sites = segments.filter((s) => s[1] === 'NORIEGA ST')
   const views = ['aerial-checks', 'visual-audit'].flatMap((file) => read('docs/' + file + '.json').entries)
   const observed = new Set(views.filter((e) => e.photo && e.model && e.note.trim() && e.finding !== 'obscured')
     .map((e) => e.segment + '/' + e.id))
-  assert.equal(sites.length, 14)
-  assert.equal(sites.flatMap((s) => s[10]).length, 109)
+  assert.equal(sites.length, 47)
+  assert.equal(sites.flatMap((s) => s[10]).length, 403)
   for (const s of sites) for (const [id] of s[10]) assert.ok(observed.has(s[0] + '/' + id), id)
 })
 
