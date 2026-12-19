@@ -1,3 +1,4 @@
+import surveyed from './carriageways.json' with { type: 'json' }
 import type { Point } from './geometry'
 import type { Atlas } from './traffic/service'
 import type { ApproachRoad } from './westApproach'
@@ -5,6 +6,15 @@ import type { TollPlaza } from './tollPlaza'
 import type { Summit } from './twinPeaks'
 
 export type Street = [string, number, Point[], number?]
+// Only replace an exact match from the original survey. Moving the middle
+// of a stroke preserves its junctions and leaves transit routes untouched.
+type Run = [number, Point[], number, [Point, Point]]
+const measured = new Map<string, Street>()
+for (const [name, , a, b] of surveyed as [string, string, Run, Run][]) {
+  for (const [width, path, span, middle] of [a, b]) {
+    measured.set([name, width, ...path].join(), [name, span, [path[0], ...middle, path[3]]])
+  }
+}
 type Walkway = [string, number, Point[], 'steps' | 'footway' | 'pedestrian' | 'cycleway' | 'path']
 type Mark = [number, number, number, number, number]
 export type StreetData = {
@@ -214,6 +224,13 @@ export class StreetDetail {
     const details = this.cells.get(key)
     const roads = original.filter(([name, , path]) => !this.replaced(name, path))
     for (const [i, [name, width, path]] of roads.entries()) {
+      if (path.length === 4) {
+        const fitted = measured.get([name, width, ...path].join())
+        if (fitted) {
+          roads[i] = fitted
+          continue
+        }
+      }
       // Separate carriageways along the Noriega and 15th retaining wall.
       // Keep the full width of the single branch below the switchback.
       if ((name === 'Noriega' && path[0][0] === -6037.33 && path[0][1] === 3187.95) ||

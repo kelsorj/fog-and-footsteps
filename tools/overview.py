@@ -31,6 +31,14 @@ def bake(land_only=False):
     detail_path = WORLD / "street-detail.json"
     detail = json.loads(detail_path.read_text()) if detail_path.exists() else None
     retired = retired_segments(detail) if detail else set()
+    # Use the same exact-match survey as StreetDetail.tile for ground
+    # paint and for the collision check on every tree, including medians.
+    measured = {}
+    for name, _, a, b in json.loads(Path("src/carriageways.json").read_bytes()):
+        for width, path, span, middle in (a, b):
+            measured[name, width, tuple(map(tuple, path))] = (
+                span, tuple(map(tuple, [path[0], *middle, path[-1]]))
+            )
     for key in keys:
         b = json.loads((WORLD / (key + ".json")).read_text())
         counts.append(len(b["b"]))
@@ -40,6 +48,7 @@ def bake(land_only=False):
             if detail and replaced(name, line, retired):
                 continue
             path = tuple(map(tuple, line))
+            width, path = measured.get((name, width, path), (width, path))
             roads[path] = max(width, roads.get(path, 0))
         trees.extend(b["t"])
     spaces = json.loads((WORLD / "open-spaces.json").read_text())
