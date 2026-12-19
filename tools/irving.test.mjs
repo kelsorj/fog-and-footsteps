@@ -101,3 +101,90 @@ test('Irving roof steps, setback entrances, and the empty 16th Avenue parcel sur
     assert.deepEqual(profiles[0], profiles[1])
   }
 })
+
+test('Irving from 19th to 22nd has a walkable fuel court, narrow fence and recessed market doors', async (t) => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { Batch, Elevation, contains, Wall } = await server.ssrLoadModule('/src/geometry.ts')
+  const { irvingMarket, gardenPlan, irvingAprons, marketTrees } =
+    await server.ssrLoadModule('/src/irvingMarket.ts')
+  const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+  const { point } = await server.ssrLoadModule('/src/houseDetails.ts')
+  const bytes = new Uint8Array(readFileSync('public/world/relief.bin'))
+  const terrain = new Elevation(
+    read('index').grid,
+    Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
+  )
+  const lots = ['-26_8', '-27_8'].flatMap((k) => read(k).b)
+  const trees = read('-27_8').t
+  const moved = marketTrees('-27_8', trees)
+  assert.equal(moved.length, trees.length)
+  assert.ok(moved.some(([x, z]) => x === -6676.23 && z === 2122.6))
+  assert.equal(moved.filter(([x, z], i) => x !== trees[i][0] || z !== trees[i][1]).length, 1)
+  for (const pt of marketTrees('-26_8', []).concat([[-6676.23, 2122.6]])) {
+    assert.ok(!lots.some((l) => contains(l.p, ...pt)))
+  }
+  const fence = lots.find((l) => l.id === '0125671')
+  assert.ok(contains(fence.p, -6361, 2197))
+  assert.equal(gardenPlan({ ...fence, p: fence.p.slice(1) }), undefined)
+  assert.ok(!contains(gardenPlan(fence).p, -6361, 2197))
+  const cuts = []
+  irvingAprons((a, b, r) => cuts.push([a, b, r]))
+  assert.equal(cuts.length, 4)
+  assert.ok(cuts.every(([a, b, r]) => Math.hypot(a[0] - b[0], a[1] - b[1]) + 2 * r > 7))
+  const roofs = {
+    '0025525': 75.05,
+    '0025224': 74.58,
+    '0125671': 71.89,
+    '0007694': 81.89,
+    '0039061': 78.46,
+    '0005082': 75.91,
+    '0007474': 78.3,
+    '0017510': 75.67,
+    '0017201': 74.31,
+    '0007695': 77.9,
+  }
+  for (const [id, top] of Object.entries(roofs)) {
+    const raw = lots.find((l) => l.id === id)
+    assert.ok(raw, id)
+    const profiles = []
+    for (const near of [true, false]) {
+      const lot = gardenPlan(raw) ?? { ...raw }
+      const { p } = lot
+      const b = new Batch(terrain, {})
+      for (const stale of [p.slice(1), [[0, 0], ...p.slice(1)]])
+        assert.equal(irvingMarket(b, { ...lot, p: stale }, near), undefined)
+      const parts = irvingMarket(b, lot, near)
+      profiles.push(parts)
+      assert.ok(Math.abs(lot.top - top) < 1e-6, id)
+      assert.ok(parts.every((v) => v.base < v.top && v.p.length >= 3))
+      for (const group of b.surfaces.values()) assert.ok(group.xyz.every(Number.isFinite))
+      for (const group of b.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
+      const blocked = ([x, z]) =>
+        parts.some((part) => part.base < terrain.at(x, z) + 1.88 && contains(part.p, x, z))
+      if (id === '0025525') {
+        const w = new Wall(b, ...p[3], ...p[0])
+        assert.equal(measuredRoof(lot, ...point(w, 9.3, -4.85)), 74)
+        for (let lane of [2.8, 9.3, 15.8])
+          for (let d = -13; d < 12; d += 0.25) assert.ok(!blocked(point(w, lane, d)))
+        for (const x of [5.28, 13.32])
+          for (const z of [-8.41, -1.29, -6.8, -2.9]) assert.ok(blocked(point(w, x, z)))
+      }
+      if (id === '0125671') {
+        assert.ok(!blocked([-6361, 2197]))
+        assert.ok(blocked(point(new Wall(b, ...p[1], ...p[2]), 4, -0.1)))
+      }
+      if (id === '0005082') {
+        const front = new Wall(b, ...p[1], ...p[2])
+        for (let d = 0; d >= -2.3; d -= 0.1) assert.ok(!blocked(point(front, front.len * 0.42, d)))
+        assert.ok(blocked(point(front, front.len * 0.42, -2.5)))
+        assert.ok(blocked(point(front, 1, -1.45)))
+      }
+    }
+    assert.deepEqual(profiles[0], profiles[1])
+  }
+})

@@ -21,7 +21,7 @@ import { recordProfile } from './surveyLevels'
 
 // Eastern Irving. Fronts face opposite directions on the two sides of the tracks.
 // Absolute roof steps follow the 2023 laser returns, with separate low back rooms.
-type Scene = {
+export type Scene = {
   b: Batch
   p: Point[]
   w: Wall
@@ -33,7 +33,7 @@ type Scene = {
 const soot = 0x302e30,
   red = 0x8d3435
 
-function shop(w: Wall, left: number, floor: number, span: number, frame: number, door = 0.5, height = 3.2) {
+export function shop(w: Wall, left: number, floor: number, span: number, frame: number, door = 0.5, height = 3.2) {
   const n = Math.max(3, Math.round(span / 1.32))
   const step = span / n
   w.face('flat', frame, left, floor - 0.25, span, height + 0.25, 0.025)
@@ -47,7 +47,7 @@ function shop(w: Wall, left: number, floor: number, span: number, frame: number,
   }
 }
 
-function sign(
+export function sign(
   s: Scene,
   text: string,
   x: number,
@@ -63,7 +63,7 @@ function sign(
   s.w.face(key, 0xffffff, x, bottom, width, h, depth)
 }
 
-function canopy(w: Wall, left: number, y: number, width: number, c: number) {
+export function canopy(w: Wall, left: number, y: number, width: number, c: number) {
   w.b.quad(
     'flat',
     c,

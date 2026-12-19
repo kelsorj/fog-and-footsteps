@@ -19283,6 +19283,205 @@
         "model": "75c557a0f4f6d834cfada804fd75849c1afd1da500caa2c59fc847ba8db0ac17",
         "note": "Light body now behind the shallow storefront with its narrow rear extension still present."
       }
+    },
+    {
+      "id": "0153957",
+      "segment": "7297000",
+      "width": 24,
+      "photo": "a0b5930ab6e364eb984c1e2abe142e8e208ae86bfc7f880c7bef96f3694ccc8e",
+      "outline": "7d60e97c1f2b6eb26e0c07a42d238d8d6be4b7093c0af793c6c4a1274609e1ef",
+      "model": "0d3428e15d69af1e72e4d5a3c6227c59978895dcd928458d5a1f819669b1f5e2",
+      "note": "Pale flat roof shows short step at upper right and low contrast edge to west"
+    },
+    {
+      "id": "0164259",
+      "segment": "7298000",
+      "width": 24,
+      "photo": "bb80de533a7c1559bfdf0605fc5624cd4eb5cb4ffb7bb48efb65a082707747b6",
+      "outline": "2596c8462eed8451084d5a8d9df2ea9bfad8754da52cfbb8c084d9d2339dfb43",
+      "model": "57704e0058a83cce5f5f43d8607f27990ed25192c1711971e559efc0d4f1ff0b",
+      "note": "Small gray center section bridges broader pieces in shadow"
+    },
+    {
+      "id": "0170088",
+      "segment": "7298000",
+      "width": 24,
+      "photo": "292c3d982a4969163a8f277a1b5ad55409786ae5e0dc0867dde2c6ad7e4b1de2",
+      "outline": "5132a5b08db8d565e500003e88131f727b2a4f35e5defaabc3013c36de9623f5",
+      "model": "277da30d86701e2f0efac312705381160e5d3e19dae78e8ae9c406ad5b3c4886",
+      "note": "Tiny darker square beside pale L block; not clear if separate"
+    },
+    {
+      "id": "0160842",
+      "segment": "7300000",
+      "width": 27,
+      "photo": "b82c8fe7fcd66fd37a76a2ebd1c5c6d8fe807099b9ebc12d9af6b8014edd5319",
+      "outline": "381254b11666002b096e826f530cacc93dbe87bc216beee1bbc82b5edbe3f529",
+      "model": "820a4958ee08b16d7888c62f0b007ba4f74bbd2cec641d7cbb21d9e3577d8861",
+      "note": "L in rear courtyard includes darker narrow arm below vegetation"
+    },
+    {
+      "id": "0158945",
+      "segment": "7300000",
+      "width": 24,
+      "photo": "607f2b29da3b7764d5a707d5f51c2f516c5f9812d8f693d4cd277fa0f10d2d28",
+      "outline": "188639cf93a1efcbb58a8141639609be3a073e8ed46a375cf05be6bd52e7d1c9",
+      "model": "1e499258d6ca949e08b0b73668700bca588e6499dda3fd09e37cb7e17c890066",
+      "note": "Stepped rear gray projection abuts white field with indistinct eastern edge"
+    },
+    {
+      "id": "0025224",
+      "segment": "7295000",
+      "width": 44,
+      "photo": "d5b972b81a9ca731c738813991277330d6be17dfb0ddffc81e216d9f60053011",
+      "outline": "8a0457fc003edfa111bbdf4e23e8f63358161fdcce508f0fbd3efbb9318c228d",
+      "model": "c62755a98e2a8dc2178d796a836522887f49c03732aafaf1fde53d8cc40c0bf6",
+      "note": "Narrow pale flat roof at the back of the forecourt with small equipment marks at north end. Gray gap to west.",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "60ef769cff514d633225c0d09d05d221ded48aadc28d5867de4dc03e934e919d",
+        "note": "Narrow pale service roof and rear equipment separate from canopy with a driveway to the west"
+      }
+    },
+    {
+      "id": "0125671",
+      "segment": "7295000",
+      "width": 24,
+      "photo": "483b21e859cc02b205667b93ecc2b3ee7a4b67d0dfe5b75080aecceb3f03a2dd",
+      "outline": "09caafb234feacf95e2bacca28971fada5b19625bda5b435f29c0d624ea9634e",
+      "model": "29e95191c4d477806edb8c6375091f7b272542f506f2db7f6f3975dda2b11d70",
+      "note": "No clear roof boundary on this dark green patch in the trees. Game shows a long bar across it.",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "ba494a6ea4a54c401f3516423680389a6941b84a625844507687595c3eca3b0d",
+        "note": "Lattice edge and small shrubs now replace the rectangular roof. Coverage of actual trees is denser."
+      }
+    },
+    {
+      "id": "0005082",
+      "segment": "7299000",
+      "width": 63,
+      "photo": "e1df69793de66dce2e350dcd46675fc1d5a2ae7aad9c1958115d03d43c9047a1",
+      "outline": "bb5b0a169e4b78ff28b310a5e374b0c32bc99b827a5c611262e4bab85fc18f01",
+      "model": "e2350c41ac11befe362ab6d2d097bfd272f1acdec7cf1693282f4f71dec5ed5f",
+      "note": "Broad pale market roof with a dark line along the road at the east edge and long adjoining wing.",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "042d44dcd4f30c47804c0499a1b5bb2977722d9d0194d22ec1d895aef4af299b",
+        "note": "Market roof has a green return on two street edges and keeps the east side open"
+      }
+    },
+    {
+      "id": "0017510",
+      "segment": "7298000",
+      "width": 62,
+      "photo": "deb8f34c91d7ba371ad1cd7db62dfe39a0997150ed3ebfb93d10f30b57535528",
+      "outline": "4c37291fd57ae2255e53167a1461406388bb8110bac1155d2efffdbfc7a9c6d6",
+      "model": "6704a5fbf0dc2a93bf7ebc30f064a92ac6d935e0d4f9eed29700886444cd193e",
+      "note": "Narrow strip east of pharmacy, pale to street and mottled darker rear. Slight projections at southern edge.",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "8457a3a137bb4a22350a9819c2f4651b6f1c415825f8079c69fb6d2747aafae0",
+        "note": "Narrow split roof and paired steps between pharmacy and adjoining building. Rear shade approximated"
+      }
+    },
+    {
+      "id": "0017201",
+      "segment": "7298000",
+      "width": 40,
+      "photo": "afd234852dddeb1c586bb8f8c42994b748b136019a38bbe0a478cd0739dd8237",
+      "outline": "4b8dbf359eb37c93c76f95f4cca32ea5103df51b6b8f14317a9770cd5c32ed64",
+      "model": "b6746609920b5d52666f74739a841cea046881b137872d39edaddffb95e73a8d",
+      "note": "Long narrow gray roof with minor step by street and lower volume to south.",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "84f3a7c88e4179138d775de4c75cdea958585663462a173516c950669928adfd",
+        "note": "Two white frontage bands across a stepped one story plan. Rooftop unit is approximate"
+      }
+    },
+    {
+      "id": "0007474",
+      "segment": "7298000",
+      "width": 81,
+      "photo": "76ba0a17fc3f59559c2fce46cc39f758de28f0db166a534b2ec1d652c03cba64",
+      "outline": "5dc0d9ad8bf6977a2a3a0f12da075e957fed64c1b5e28cf119155ccb5d459347",
+      "model": "e231c76ded21156ec8bce8d1ce9202a8292bf6c0fa854a6d07b1136fafafc606",
+      "note": "White block one parcel east of side road with a west notch and deep setback beside it.",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "944584a88c65e914e2708346e9975e8234f99aedd0654e99020c4d8e6328498d",
+        "note": "Parking area and west sign restored by the notched white roof. Bay count approximate"
+      }
+    },
+    {
+      "id": "0007695",
+      "segment": "7299000",
+      "width": 51,
+      "photo": "1e14881985444008359b88a4514de86b12853318df1a0de7c4d9db1c8e09de87",
+      "outline": "2227a31331b7e676fce38db4ad1bb53ce5dd69ac03b9077340be0bf4f5133515",
+      "model": "798b2713a28c31ab517a8396c10517e04cbbdc66f191f0fca5c975b85b4eac0e",
+      "note": "Low continuous gray roof opposite corner with small front protrusion and lighter strip on sidewalk.",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "bcc403ccf7f8412e4621aa5ffceb945a59f1afa677f6de6ef99bc67297b08951",
+        "note": "Shallow roof and steel frame over east end. Finish lighter than aerial"
+      }
+    },
+    {
+      "id": "0013545",
+      "segment": "7295000",
+      "width": 40,
+      "photo": "741425c824f35743666ffbaba4f2fa2d3cd96c9153c07bbb776b4f5d06293e65",
+      "outline": "4226a3b9e0b0ea9ba396bbeff989e9f49d1be32c32833957655a1d837bad92f0",
+      "model": "d0540c4ed7291e879ef49181652915903c615cb92972f25bb33041b6dc654d4f",
+      "note": "Tan gray block by narrow rear garage. Side insets and projecting room evident as short steps.",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "e8e4814477cfbe4b13abb4d07ed018edff7d1a6a4d9f0b0904c487355387dc3a",
+        "note": "Neighbour outline unchanged with garage, canopy and extra tree visible to west"
+      }
+    },
+    {
+      "id": "0025525",
+      "segment": "909101",
+      "width": 26,
+      "photo": "a18f5e4956e8dd8a26b25c52a18bd1fc2315726991a9a15487068149ee3cda62",
+      "outline": "3da63f583d1828adc2c2a69b09728b0bcd55ebef0f741629412829b97fea5afd",
+      "model": "2038e46f347b5846445c1119266c06411029afdd26bdafbd4d452d606b66db12",
+      "note": "Bright rectangle fits canopy outline but car clearance cannot be read from above",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "71dc337c22d26265146d94703bc36347e689f8ec0beeb66acc4f4d3be2d4aab2",
+        "note": "Separate raised white rectangle and perimeter strip leave side drive open"
+      }
+    },
+    {
+      "id": "0007694",
+      "segment": "910101",
+      "width": 61,
+      "photo": "9ac79126f4a113302fa37a5141eeda53d6b089930a24389f05218f8edf7589ea",
+      "outline": "55aad2a04e624847b9e36b667323a0f8fec23e9c65d31550530511abffaeb146",
+      "model": "00b284fa15450816b998eb96ed2adc683eb3234ed966c19cfe2d89fd69698588",
+      "note": "Red roof and eastern projection fit plan; western gable needs side comparison",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "e44c3c2570fb23591409dcb8073e87efd9ceb4aa999de7e65622f4913d830a27",
+        "note": "Red pitched core has a lower chamfered wing to east. Ridge more distinct than reference"
+      }
+    },
+    {
+      "id": "0039061",
+      "segment": "909101",
+      "width": 31,
+      "photo": "697b1f1c36c82bb13123d6b8bce5d35afd22a213ae0bfc1aa5b311ed0c1b052d",
+      "outline": "3ea903450fd15ea86cff6765b469d18987a5ccb26e82a90e417ceb79ae0a82eb",
+      "model": "fec4c2a9942eb08e2571c7edd7d31d9b918c503ebb5393dacdaff3a3887172b7",
+      "note": "Pale narrow rectangle with paired notches along southern side. No clear front tile color at this scale.",
+      "recheck": {
+        "revision": "irving-market",
+        "model": "6460f2a553f6d580e972c9fdbeeed0a06e52925a2947d91fb29063d2a14a8e2e",
+        "note": "Front strip of tiles against a light roof with matching south notches. Tile extent estimated"
+      }
     }
   ]
 }
