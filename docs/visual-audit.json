@@ -222056,7 +222056,12 @@
       "photo": "3c1bbbc4f45099c467633e6aa872548db0c6de7c58fb086a395934d5f319d4de",
       "model": "9d45a733ad866c76ad0c05e978c3c39cdcd700e142d6871f6fa609a664da44e8",
       "finding": "mismatch",
-      "note": "Red upper wall with red shade replaced by plain grey awning behind trees."
+      "note": "Red upper wall with red shade replaced by plain grey awning behind trees.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "2a965708d103b573cf28dc06aaddba6e05856189e44cc727da8cb86cab40b282",
+        "note": "Red upper step, awning and lanterns now distinguish the restaurant. The two neighboring storefronts beyond it are still missing."
+      }
     },
     {
       "id": "0035039",
@@ -222070,7 +222075,12 @@
       "photo": "a2d99399dc6e0f4f0fa24df96b28a3d2423de058fbeb45fdca9d631d91e57e3a",
       "model": "30c3e86965170a87cc230eb6f1fd13269b721068be429da021a13f79a31cb135",
       "finding": "mismatch",
-      "note": "Small staggered blue sign and pink wall missing between uniform shade bands."
+      "note": "Small staggered blue sign and pink wall missing between uniform shade bands.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "1653091345c18eee297e616244e8ec532bc2f55dd59922712df1f1b21a8d8e7c",
+        "note": "The blue awning sits below the cream outlined panel. The restaurant to the right uses a more recent red frontage."
+      }
     },
     {
       "id": "0015213",
@@ -222084,7 +222094,12 @@
       "photo": "5415d14dd4f6cd82916da389705f33333e1a33618450500d6c7e7df6455a4e84",
       "model": "84beb016ed1785d0e154a767f2a16d8763c4d17f0107811cea402406f10a3d67",
       "finding": "mismatch",
-      "note": "Deep tiled red roof and decorative dark frieze missing above store."
+      "note": "Deep tiled red roof and decorative dark frieze missing above store.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "acb7ddba9690633e31e290685ba6e6261e84989803282e4c866fd37d32cbbc5b",
+        "note": "The terracotta roof, dark restaurant fascia and two separate entrances now flank a shared row of panes. Utility pole absent."
+      }
     },
     {
       "id": "0008879",
@@ -222098,7 +222113,12 @@
       "photo": "343f21591786d42b54f72b5ba4c7c60cc29b5c1a8171daac99b900edd3637874",
       "model": "d45dc70a24a11dc31f2bb538511ad378e90c6108795a192fc6ad0500dd5df993",
       "finding": "mismatch",
-      "note": "Theater marquee and tall fluted central tower replaced by plain two-level windows."
+      "note": "Theater marquee and tall fluted central tower replaced by plain two-level windows.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "9c70765df74a01fd6676aab57d72eccd4468c3c23071deb63d6575d70f4b9c12",
+        "note": "The V board now projects over three dark recesses. Screen titles are fixed lettering and side glazing remains simplified."
+      }
     },
     {
       "id": "0029931",
@@ -222112,7 +222132,12 @@
       "photo": "fb407351c6c272b3c56100b4fd85de2dcee24e2f2bac1707a409333e968b37d2",
       "model": "379071f387b3a8a62867dcbe45ddaae762e5d1c1414e54494497dec8d40c1ca9",
       "finding": "mismatch",
-      "note": "Raised pale projecting bay and strip windows replaced by dark commercial doors."
+      "note": "Raised pale projecting bay and strip windows replaced by dark commercial doors.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "ce90f727b1f209649d3eb190aed64576183e1c86c53b1fac48eefe1d74c808c2",
+        "note": "The projecting bay and two window groups now show against peach walls. Lower openings have plain shades."
+      }
     },
     {
       "id": "0008359",
@@ -224534,7 +224559,12 @@
       "photo": "439906cdf72913e6b1e7110c8ec7f4f61ae9da70487cc3b84aaacf82cabcdc47",
       "model": "fcffd91ed017fb06f906f3797c333c02ba48f34b7931e5d89423da672fc05958",
       "finding": "obscured",
-      "note": "View centered on blue and red shops east of theater, theater at far edge."
+      "note": "View centered on blue and red shops east of theater, theater at far edge.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "2f4744a1ffdb417d1d0c696c15c688c08af20eca23122eaf2cec8e9fc835763d",
+        "note": "The blade, split canopy and stepped wings are visible obliquely. Camera centers the theater more tightly here."
+      }
     },
     {
       "id": "0015213",
@@ -224548,7 +224578,12 @@
       "photo": "13abe0ac4ecd1306893a8512c7005026ddfe1f601fcfd7992363e96ce93365d7",
       "model": "ff80383f942e9b57d50e7636b6971d1b892d1bf3d6398da0a04d80d3ed403211",
       "finding": "mismatch",
-      "note": "Long dark red tiled roof and brown open lattice frieze missing by theater."
+      "note": "Long dark red tiled roof and brown open lattice frieze missing by theater.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "f60375e5c7ea51e6f9ea9b9c6aadfa9865acd8cfb5262d4861d628a5bd13c5f0",
+        "note": "Ridges run down the roof towards both shop signs. The three planting beds are visible without parked vehicles."
+      }
     },
     {
       "id": "0035039",
@@ -224562,7 +224597,12 @@
       "photo": "c9f7bada39fa69c8eb86cbe071f99d5e4d15e0e69df00d1db10414db1d8740ac",
       "model": "54eaac5411bcdbec272088fe9d8e750af8dcf109b525fd13dec5d08df738bc0c",
       "finding": "mismatch",
-      "note": "Blue awning and red paneled parapet missing under trees."
+      "note": "Blue awning and red paneled parapet missing under trees.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "51815a8eb2f00c0ceb9b3318d3d50db59f238d81c82773f69dddec07a495ba6f",
+        "note": "Blue awning, lower dark glass and cream details sit between the two adjacent shops. Sign graphics simplified."
+      }
     },
     {
       "id": "0037996",
@@ -224576,7 +224616,12 @@
       "photo": "2ddfdfd78af0e18d6990d36640859757e31100c6c618dc51826063342d27b645",
       "model": "436d5ae1efb1bc7b1fe3a8942e454e77eb31628e89a443b5cdf3fc71bb5254bc",
       "finding": "mismatch",
-      "note": "Red restaurant shade, projecting blade sign and dark glazing missing."
+      "note": "Red restaurant shade, projecting blade sign and dark glazing missing.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "787715e2abc07f56216f0cf46839bfbc81e6357d53b9e9db99307f7df2010abe",
+        "note": "The raised red wall, window band and suspended lights now appear together. Generic building remains beyond."
+      }
     },
     {
       "id": "0029931",
@@ -224590,7 +224635,12 @@
       "photo": "bb8d88c4b81d89bee4e51edfc99d70e300a04db96533e34882fc16793b8f8a6d",
       "model": "bb3e21d65f7e414e1b1cea4d5c6098339a6a6b1713b412794a9432764df98a6e",
       "finding": "mismatch",
-      "note": "Pale peach bay and low multipane windows omitted on wall beside theater."
+      "note": "Pale peach bay and low multipane windows omitted on wall beside theater.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "f8424b589f8051eb552da5cabbfab201dc3f4cbbed40f2f1640443ab2e8500ae",
+        "note": "The pale ground panels and entries show to the right. The next building and its tree occupy much of this frame."
+      }
     },
     {
       "id": "0008879",
@@ -224604,7 +224654,12 @@
       "photo": "96a9472527f86062b128a8d0c9096ab5fcc9015e2d8191a2cb9e89bf73ffdbe6",
       "model": "a98d269c386dbda3a5a00f8acb4a3b66994b1cac4e1ee5efdd34dedec7b6f637",
       "finding": "mismatch",
-      "note": "Tall blade and canopy with deeply inset entrance and upper arches missing."
+      "note": "Tall blade and canopy with deeply inset entrance and upper arches missing.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "74745147a03b6f05e72ef314380a9068718b5cf106978a398ea5579f4dd2cb18",
+        "note": "The western wing, upright signs and framed posters show alongside the apartment bay. Pavement details remain sparse."
+      }
     },
     {
       "id": "0015213",
@@ -224618,7 +224673,12 @@
       "photo": "49c8d9fb6c35532dbce87eb8ba528567850bd66b4a3bb09809bb9386b89841db",
       "model": "d1ed637fc3ed473c062efb1cbc02126a01a8b2e487ee160886dbf8c148015188",
       "finding": "obscured",
-      "note": "Camera faces cross street and shops beyond the red restaurant."
+      "note": "Camera faces cross street and shops beyond the red restaurant.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "3821dad70fb6d2aa7aa2da00ea4549e86e1a6e279cdf176dd96052db865fbdcf",
+        "note": "The tiled roof, brown frame and narrow fascia are now visible. Reference looks farther toward the intersection."
+      }
     },
     {
       "id": "0035039",
@@ -224632,7 +224692,12 @@
       "photo": "59b942ca101840293883940f6f2b203ff76a9a5ce0c672e78c0728d05ab7b9a6",
       "model": "465d17e8ccf37e35931fe53ebb697cd2b9632628010ec7cb9a88f89abd47d55a",
       "finding": "mismatch",
-      "note": "Bright blue sign band with red outer walls absent behind tree row."
+      "note": "Bright blue sign band with red outer walls absent behind tree row.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "85d761e2380fba6e1201ef102cc447c50fae07b14aa492dd0a1c474e9f6c6d9a",
+        "note": "The blue sign projects in front of dark glazing. The curb strip still lacks parked cars and meters."
+      }
     },
     {
       "id": "0037996",
@@ -224646,7 +224711,12 @@
       "photo": "c3d6b4d220e1f7bdeafe5982e58a5701d87b6474485cef992068624daf36d2f2",
       "model": "b76cf22d0c1f6978911dadf780f0a0518b634b8fd2f5230750f53c04962e55f8",
       "finding": "mismatch",
-      "note": "Older dark red shade with green and white strip missing on narrow cafe face."
+      "note": "Older dark red shade with green and white strip missing on narrow cafe face.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "c01ff82810bbb1dd9ccbe55bdbc2fc12f4ecd74d4abba0781b9e9a28633acf2d",
+        "note": "This older view has a different cafe and awning. The model uses the red restaurant seen in 2025."
+      }
     },
     {
       "id": "0029931",
@@ -224660,7 +224730,12 @@
       "photo": "a43ca525903f0e312fbb495c38834d0fbf3722cb37403ed6459438bd9a23c3aa",
       "model": "19d07e62e105827f8ef5e73dda74c11dffb90c404fd54d210689ede99ae7bd75",
       "finding": "mismatch",
-      "note": "Single tall projecting upper bay over white sash groups replaced by shop."
+      "note": "Single tall projecting upper bay over white sash groups replaced by shop.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "0fd1d9df137c83d871b314519fca28f4696838ba59482735cbec1123b33ccfdc",
+        "note": "Angled bay cheeks and the smaller western windows show above two shaded ground panels. Trim simplified."
+      }
     },
     {
       "id": "0008879",
@@ -224674,7 +224749,12 @@
       "photo": "e0115a09a63034f83d09b23db1263e380d5f8f38f75807b64f8e45073906291e",
       "model": "2d8bd5eef5740193cc13eb7f959e3b4d4804ff29df5bde2b5568e1a55279f405",
       "finding": "mismatch",
-      "note": "Long narrow blade sign above cream raised arch and metal marquee missing."
+      "note": "Long narrow blade sign above cream raised arch and metal marquee missing.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "e88b2ba4def90724a2d918057b9097dc20690ad810ce04b563798f34176cf188",
+        "note": "Both theatre wings now have arched openings above the poster piers. The blade extends beyond the crop."
+      }
     },
     {
       "id": "0015213",
@@ -224688,7 +224768,12 @@
       "photo": "236efa9a7eda7132cc7f2709104ce827515803e1d281db018e2bcfb160b03450",
       "model": "c2c6d7f6e9ce3da4e418d8772b14ab7a5cda4abea6a7dcfccebc4e828094aec6",
       "finding": "mismatch",
-      "note": "Long terra cotta fascia and tile mix absent to right of theater."
+      "note": "Long terra cotta fascia and tile mix absent to right of theater.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "63b4c8e278210e3eca109fa4057194ecfd1e4fabb0d04378db3b08d16280293f",
+        "note": "The dark ribbed band and tile slope show above areas hidden behind a van in the reference."
+      }
     },
     {
       "id": "0035039",
@@ -224702,7 +224787,12 @@
       "photo": "19d80b44e9d2265d39d5e0bc4a7bd69126825b91bca573236401692ca40c8aee",
       "model": "aba15924b9aaff5ede39734325bcbe91e2137412ea785030e0a3874ca71c1888",
       "finding": "mismatch",
-      "note": "Narrow red face with blue canopy and wide dark entrance absent."
+      "note": "Narrow red face with blue canopy and wide dark entrance absent.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "b57cf0b86278c05b63e5a2a1bed89cdb8e719c432158a9ba52cc757cb7018794",
+        "note": "The outlined red parapet, blue fabric and dark base appear in the right order. Window graphics absent."
+      }
     },
     {
       "id": "0037996",
@@ -224716,7 +224806,12 @@
       "photo": "4ac9630fb1e6b49eb8248347f17124b2f0f8126eb492e0fd3ea9f0254d34cc83",
       "model": "cf8aaff943a3aeb9197db0b625bceb56b4a8797ecbb848ce22b6614eb37e9e10",
       "finding": "obscured",
-      "note": "Camera faces other side of crossing, right location hard to identify."
+      "note": "Camera faces other side of crossing, right location hard to identify.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "e8a2befb20504ab00e3ff22d067e0e3c149707ba640ef6ae346b50b3dae7ed7c",
+        "note": "Both views look past the near wall to the corner. Only a sliver of the updated red storefront is visible."
+      }
     },
     {
       "id": "0029931",
@@ -224730,7 +224825,12 @@
       "photo": "b93109967af5ac6eca1727cc32ba719e1614045de3e8b88e7712d8ba1a3ee4b9",
       "model": "d370c7d449b1d448f7ee5cf36ad85df40855bd371740cfcf1d6b26962ad22d5a",
       "finding": "mismatch",
-      "note": "Upper bay on peach house projects toward theater. No upper projection on flat game wall."
+      "note": "Upper bay on peach house projects toward theater. No upper projection on flat game wall.",
+      "recheck": {
+        "revision": "balboa-theatre",
+        "model": "ae1eb02d2a874218634754661bf3c9947acc679015f242d2e8b9d2f2ff09d772",
+        "note": "The projecting upper bay is partly screened by the next tree. Peach wall and base panels visible at right."
+      }
     }
   ]
 }

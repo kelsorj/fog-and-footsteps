@@ -4,6 +4,7 @@ import { rankinDrives, rankinRow } from './rankin'
 import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
 import { fultonBuilding, fultonGround, fultonOpening } from './fulton'
+import { balboaBuilding, balboaPlanter } from './balboa'
 import { cabrilloBuilding, cabrilloDrives, cabrilloTree } from './cabrillo'
 import { lincolnBuilding, lincolnPaving, lincolnAprons } from './lincoln'
 import { irvingSteps } from './irvingSteps'
@@ -540,6 +541,7 @@ function architecture(
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
         fultonBuilding(batch, item, near, entry.owned) ??
+        balboaBuilding(batch, item, near, entry.owned) ??
         cabrilloBuilding(batch, item, near) ??
         lincolnBuilding(batch, item, near, entry.owned) ??
         openRoof(batch, item, near) ??
@@ -1136,6 +1138,7 @@ export class CityWorld {
               ([x, z]) =>
                 this.waterfront.keepTree(x, z) &&
                 santiagoTree(key, x, z) &&
+                !balboaPlanter(x, z) &&
                 riveraTree(x, z) &&
                 (key !== '-24_9' || !judahPalm(x, z)) &&
                 // Check both the raw Carroll planting and its sidewalk relocation.
