@@ -68,6 +68,12 @@ OMIT = [
     "0173877",
     "0172511",
     "0164903",
+    # Vicente yards. The 2023 scan shows low, open centers and elevated
+    # returns only around the edges, with no raised roof spanning the lot.
+    "0174979",
+    "0175352",
+    "0171802",
+    "0172615",
 ]
 BLOCKS = {1569608993: "eve", 1503472415: "north", 1503472416: "south"}
 
@@ -115,7 +121,12 @@ def low_structures(pages, lots, lidar=None):
                 continue
             peak = round(float(row["peak_1st_m"]) - float(row["gnd_min_m"]), 2)
             key = row["sf16_bldgid"].split(".")[-1]
-            if h <= peak <= 2:
+            # A separate full-density check of the Vicente outbuilding
+            # found a median of 1.67 m in 225 inset last returns. The
+            # citywide first-return sample only has 15 points here.
+            if key == "0176132" and round(h, 2) == 1.70 and peak == 2.98:
+                confirmed[key] = 1.70
+            elif h <= peak <= 2:
                 confirmed[key] = round(h, 2)
             elif 2 < peak <= 3.5:
                 small[key] = round(h, 2), peak

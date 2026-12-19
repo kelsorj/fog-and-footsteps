@@ -39,11 +39,26 @@ test('Reviewed backyard gaps remain open in the playable tiles and distant skyli
     ['-38_15', '0173877'],
     ['-37_18', '0172511'],
     ['-38_18', '0164903'],
+    ['-35_18', '0174979'],
+    ['-35_18', '0175352'],
+    ['-36_18', '0171802'],
+    ['-35_18', '0172615'],
   ]) {
     assert.ok(roofs.some((e) => e.id === id && e.recheck?.model !== e.model && e.recheck?.note))
     assert.ok(omit.includes(id), id)
     assert.equal(height(tile, id), 0, id)
   }
+  // The skyline starts 3 m below the lowest corner. Its roof should stand
+  // 1.70 m above the highest corner, including on this sloping lot.
+  const [west, north, width, , step] = world('index').grid
+  const grid = readFileSync('public/world/relief.bin')
+  const lot = world('-36_18').b.find((b) => b.id === '0176132')
+  const terrain = lot.p.map(([x, z]) => {
+    const offset = Math.round((z - north) / step) * width + Math.round((x - west) / step)
+    return grid.readInt16LE(offset * 2) / 100
+  })
+  const rise = Math.max(...terrain) - Math.min(...terrain)
+  assert.equal(height('-36_18', lot.id), Math.round(10 * (3 + rise + 1.7)))
   for (const [tile, neighbor] of [['-38_15', '0168757'], ['-37_18', '0171350'], ['-38_18', '0165981']]) {
     assert.ok(!omit.includes(neighbor))
     assert.ok(height(tile, neighbor) > 0, neighbor)

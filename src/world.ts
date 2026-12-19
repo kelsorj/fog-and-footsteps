@@ -99,6 +99,7 @@ import type { Network } from './traffic/service'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
+import { vicenteHouse } from './vicente'
 import { wawonaCottage } from './wawona'
 import { sloatGarden } from './sloatGarden'
 import { groveBuilding, groveTrees } from './sloatGrove'
@@ -420,7 +421,9 @@ function architecture(
   const parts =
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
-      : wawonaCottage(batch, item, near) ?? oceanPark(batch, item, entry.owned, near)
+      : vicenteHouse(batch, item, near) ??
+        wawonaCottage(batch, item, near) ??
+        oceanPark(batch, item, entry.owned, near)
   if (parts) {
     if (near) for (const part of parts) entry.colliders.push(world.wall(part.p, part.base, part.top))
     return
@@ -891,6 +894,8 @@ export class CityWorld {
               ([x, z]) =>
                 this.waterfront.keepTree(x, z) &&
                 !this.railways.near(x, z) &&
+                // Both the 2016 and 2026 views show the Vicente driveway open here.
+                !(x === -6440 && z === 4874.2) &&
                 // The surveyed trunk behind the Brighton storefront projects through the upper floors.
                 !(x === -5181.8 && z === 6870.6),
             )

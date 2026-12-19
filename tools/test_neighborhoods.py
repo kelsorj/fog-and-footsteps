@@ -33,6 +33,17 @@ class NeighborhoodPlans(unittest.TestCase):
         )
         self.assertEqual(low_structures(pages, lots), {"a": 0.3, "part": 0.3, "f": 2})
 
+    def test_vicente_full_scan_only_replaces_the_original_fallback(self):
+        row = {
+            "sf16_bldgid": "201006.0176132", "gnd_min_m": "18.65",
+            "hgt_median_m": "1.70", "peak_1st_m": "21.63",
+        }
+        lot = {"id": "0176132", "base": 18.65, "top": 27.65}
+        self.assertEqual(low_structures([[row]], [lot]), {"0176132": 1.70})
+        self.assertEqual(low_structures([[row]], [dict(lot, top=22)]), {})
+        self.assertEqual(low_structures([[dict(row, peak_1st_m="23")]], [lot]), {})
+        self.assertEqual(low_structures([[dict(row, hgt_median_m="1.9")]], [lot]), {})
+
     def test_small_roof_needs_a_low_peak_and_independent_lidar_support(self):
         def resolve(peak=12.4, area=8, n=10, median=11.7, spread=1.4, top=19):
             pages = [[{
