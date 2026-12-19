@@ -6,8 +6,8 @@
   "firstReturns": 4503604,
   "results": {
     "mixed heights": 136985,
-    "within tolerance": 37610,
-    "check elevation": 1541,
+    "within tolerance": 37611,
+    "check elevation": 1540,
     "no sample": 198,
     "sparse": 13
   },

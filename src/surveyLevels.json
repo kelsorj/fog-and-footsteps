@@ -63,5 +63,13 @@
   "0022621": { "street": "Moraga", "x": -5626.65, "vertices": 15, "height": 13.86, "overview": 11.26 },
   "0109764": { "street": "Moraga", "x": -5594.72, "vertices": 8, "height": 8.75 },
   "0111427": { "street": "Moraga", "x": -5606.46, "vertices": 10, "height": 8.61 },
-  "0076781": { "street": "Moraga", "x": -5612.22, "vertices": 8, "height": 6.32 }
+  "0076781": { "street": "Moraga", "x": -5612.22, "vertices": 8, "height": 6.32 },
+  "0010058": { "street": "Presidio", "x": -5645.12, "vertices": 4, "height": 4.29 },
+  "0024315": { "street": "Presidio", "x": -5012.57, "vertices": 6, "height": 5.06 },
+  "0141644": { "street": "Presidio", "x": -5406.24, "vertices": 4, "height": 3.29 },
+  "0154317": { "street": "Presidio", "x": -5213.65, "vertices": 4, "height": 3.2 },
+  "0158762": { "street": "Presidio", "x": -5238.65, "vertices": 4, "height": 3.92 },
+  "0160274": { "street": "Presidio", "x": -5581.35, "vertices": 4, "height": 3.65 },
+  "0160549": { "street": "Presidio", "x": -5006.71, "vertices": 4, "height": 5.49 },
+  "0161392": { "street": "Presidio", "x": -5294.73, "vertices": 4, "height": 4.1 }
 }

@@ -1,3 +1,4 @@
+import { fortScott } from './fortScott'
 import { alignPresidioBuses } from './traffic/presidio'
 import { griffithGround } from './griffith'
 import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
@@ -566,6 +567,7 @@ function architecture(
         moragaCorner(batch, item, near) ??
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
+        fortScott(batch, item, near) ??
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
         fultonBuilding(batch, item, near, entry.owned) ??

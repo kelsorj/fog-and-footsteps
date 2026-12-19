@@ -1,0 +1,135 @@
+{
+  "source": "USGS 2023 single returns inside the game footprints. Coordinates and elevations are in game meters.",
+  "barracksMethod": "EPT levels 7 and 8, 0.05 m inset. Absolute ridge elevations estimated from the upper roof surface. The higher local cluster near one end informed stack placement. Wall openings and hardware are approximate.",
+  "lowMethod": "EPT levels 0 through 8, 0.45 m inset. Heights above the lot base. The median estimates a representative height for the skyline, with a shallow pitch added at street level. Foliage and sloping terrain can affect single returns. Roof estimates do not verify hidden walls.",
+  "barracks": {
+    "0003293": {
+      "samples": 5831,
+      "originalTop": 83.25,
+      "p97": 85.47,
+      "ridge": 85.6,
+      "highest": 86.1
+    },
+    "0003309": {
+      "samples": 12623,
+      "originalTop": 84.49,
+      "p97": 86.96,
+      "ridge": 86.9,
+      "highest": 87.46
+    },
+    "0003313": {
+      "samples": 34952,
+      "originalTop": 85.95,
+      "p97": 88.52,
+      "ridge": 88.5,
+      "highest": 90.99
+    },
+    "0003328": {
+      "samples": 12893,
+      "originalTop": 88.14,
+      "p97": 90.83,
+      "ridge": 90.9,
+      "highest": 91.64
+    },
+    "0003358": {
+      "samples": 6661,
+      "originalTop": 90.56,
+      "p97": 93.24,
+      "ridge": 93.3,
+      "highest": 93.99
+    },
+    "0003300": {
+      "samples": 7046,
+      "originalTop": 89.54,
+      "p97": 93.37,
+      "ridge": 93.4,
+      "highest": 94.21
+    },
+    "0003321": {
+      "samples": 10121,
+      "originalTop": 90.09,
+      "p97": 93.55,
+      "ridge": 93.6,
+      "highest": 94.73
+    },
+    "0003285": {
+      "samples": 11068,
+      "originalTop": 83.73,
+      "p97": 87.02,
+      "ridge": 87.0,
+      "highest": 87.63
+    },
+    "0003383": {
+      "samples": 6636,
+      "originalTop": 80.97,
+      "p97": 83.82,
+      "ridge": 83.9,
+      "highest": 84.47
+    },
+    "0003373": {
+      "samples": 6597,
+      "originalTop": 81.17,
+      "p97": 83.41,
+      "ridge": 83.5,
+      "highest": 84.22
+    }
+  },
+  "low": {
+    "0010058": {
+      "samples": 1856,
+      "originalHeight": 11.81,
+      "p20": 3.8,
+      "median": 4.29,
+      "p80": 4.65
+    },
+    "0024315": {
+      "samples": 9167,
+      "originalHeight": 18.44,
+      "p20": 4.69,
+      "median": 5.06,
+      "p80": 5.41
+    },
+    "0141644": {
+      "samples": 199,
+      "originalHeight": 22.59,
+      "p20": 3.15,
+      "median": 3.29,
+      "p80": 3.41
+    },
+    "0154317": {
+      "samples": 265,
+      "originalHeight": 32.29,
+      "p20": 2.84,
+      "median": 3.2,
+      "p80": 3.5
+    },
+    "0158762": {
+      "samples": 214,
+      "originalHeight": 16.17,
+      "p20": 3.47,
+      "median": 3.92,
+      "p80": 4.46
+    },
+    "0160274": {
+      "samples": 203,
+      "originalHeight": 24.31,
+      "p20": 3.26,
+      "median": 3.65,
+      "p80": 3.88
+    },
+    "0160549": {
+      "samples": 2248,
+      "originalHeight": 19.8,
+      "p20": 5.16,
+      "median": 5.49,
+      "p80": 5.79
+    },
+    "0161392": {
+      "samples": 1470,
+      "originalHeight": 13.53,
+      "p20": 3.26,
+      "median": 4.1,
+      "p80": 4.26
+    }
+  }
+}

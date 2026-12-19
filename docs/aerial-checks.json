@@ -154662,6 +154662,1166 @@
         "model": "10752baf9efe93f390581e6590e64ecba6ea261badcd6b0dfa66214ef76332fb",
         "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
       }
+    },
+    {
+      "id": "0000856",
+      "segment": "19205000",
+      "width": 117,
+      "photo": "f42a3cb44d5660854ba5f835810c9027fad9cd6184befa44e2ae2c3de79cc489",
+      "outline": "a3406ef2efe50cdd6651bf2e2488f6c97c30e3ecb72e423553b1395b116b0817",
+      "model": "997f5d9058f0875253d4cc34d5c25128d371112cea35d8d40b75dc5a46b68d69",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Road deck traverses the irregular outline. The narrow game strip and outlined paved apron do not resolve the underpass from above."
+    },
+    {
+      "id": "0157121",
+      "segment": "19507000",
+      "width": 15,
+      "photo": "09ee6ab52ed054b2aafccfb159ce99a9949b9b96e4ba48e2d9e61c28fc0ce96b",
+      "outline": "9acbe710f8604e78b36843499f9ac10446c551c7d8ba36ad3fa94004153fc243",
+      "model": "09ae51b056ef3fbe3695d84b5f3f6de70937ff73e8b4a9566072f0f0f1a5a21c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Canopy covers most of the rectangle. Dark brown game surface has no clear roof to compare."
+    },
+    {
+      "id": "0161195",
+      "segment": "19939000",
+      "width": 12,
+      "photo": "dbd397fb8561d520c9d95f05f6f71f44078a081e21919554739cb0b98051f8b9",
+      "outline": "25d111fff92847817cc953b9b921ce02054b5700cf705eef451e1253e6e0ede9",
+      "model": "a1131f1f894ace0e729b30cf2e2a3b08cd597802ff819d8470129ce833e99c7a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Light patch at right with green along left edge, modeled as an even gray rectangle."
+    },
+    {
+      "id": "0163154",
+      "segment": "19939000",
+      "width": 12,
+      "photo": "c9f4fbc44e14b06b4395169593490e399de385f9e1e332908ae77ca7fcd4688b",
+      "outline": "841b50e7845391e9108e15ed9af5098cc1797909a299a8d276be8300aff1b377",
+      "model": "f4e2ebd9c4624a18d09487a3243e0e6f03c8bbc3098ced6eca4b6fb9ff1d244f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark center crosses the small slanted footprint, much darker than the orange cover."
+    },
+    {
+      "id": "0161716",
+      "segment": "19939000",
+      "width": 14,
+      "photo": "8ea5b9115e1391a0edf437c84f4e556add0f5554b2e727cdcbea52dc96cf95c0",
+      "outline": "2ed83732bbba7bc8139a165b829847c4e2435a0f222e1bc8cb931a2bd4c9ebb5",
+      "model": "3348bcf4b95337d85041e6c91e6ee886fb31c02ca79113690d572f0ae1c35148",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Small dark notched strip has an intact orange counterpart but little clear color evidence."
+    },
+    {
+      "id": "0163281",
+      "segment": "19789000",
+      "width": 14,
+      "photo": "a21bc889a2dedf4d3b498aaab6c6a3f2de53423c29da66a82d3f384ee1090191",
+      "outline": "861927a49d8ccdfe2c0a45f4d57c24bd55bfd79348b78ebf3a419c250b85caa9",
+      "model": "210ec0dd3982638fbcba65710f88538954040f865d73318c2cf30bf143bae54c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Pale gray diagonal through the narrow outline contrasts with dark brown game top."
+    },
+    {
+      "id": "0150890",
+      "segment": "19789000",
+      "width": 21,
+      "photo": "0ebf9c8b2362915c12d6e92dce1a250988cd07e5c555aaa4e2893fd969eb78eb",
+      "outline": "4eab1242ec77bd4ca5f4749b589e1ab247b159a2975d9fcb49f78839c11b9497",
+      "model": "7dec1ff498581215428576d44cd696b285cce51e7540388257001da7da0c2a52",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long pale blue strip near green cover broadly follows the blue-gray game roof."
+    },
+    {
+      "id": "0164457",
+      "segment": "19789000",
+      "width": 12,
+      "photo": "43b06f66f07cb8bfed8c3159b968eebf3a9b0fb6fb288cad5fa7112fb32a4a8b",
+      "outline": "30caeeaa01a08fd750fa2e0709fd93548c2d82ee05bca57c01bdf8ff7419e029",
+      "model": "e37e0379a3edef9fd4f13e15ed1c144af688ecbe5a0a03238f1b8cfe7573affc",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Light square against darker adjacent roofs aligns with the pale rendered cap."
+    },
+    {
+      "id": "0164806",
+      "segment": "19790000",
+      "width": 15,
+      "photo": "00183f6e5faee2494c8f979c477b7d5d921168c57724d60ec754eca3382f20d6",
+      "outline": "6a9e332266e801c387d0da64d604c19518ebebcbc076ba9b3c7baf0990b67b51",
+      "model": "df88cd33a4b9188b07e01a3d78d13e6e7c52fbb457757ab1db15ad1d66c62dba",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Narrow pale strip beside larger pale rectangle has the same angle as the game pair."
+    },
+    {
+      "id": "0160037",
+      "segment": "19790000",
+      "width": 14,
+      "photo": "5691a827676b6ea3d6bc992ca71755b652ed02a02c38a39c04fb99448b90cb7a",
+      "outline": "8afc4d7688537cad563e450674c6f7f50efd8be98bb0bb73e95c01b2f792b9b4",
+      "model": "aa7ccd63c3033dc1e4fda405cbd7444d33e5e4d14271bdb570076b4bc8836398",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Large pale square lines up with game corner, edges indistinct beside narrow adjoining strip."
+    },
+    {
+      "id": "0059826",
+      "segment": "19447000",
+      "width": 27,
+      "photo": "58b650415bc3e8275d5b1b951b6231489dca982ac1164889821a5a246dd10f5a",
+      "outline": "e8b0759d808b2d937f5a104b720ee26b1198cbd7c0b02a8d2c983c263da04b31",
+      "model": "cf123ebe504f1ebbda38ff61b86d67633daf52e7b3d6a4c74c1096069553741f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Two differently sized strips visible through shadow, with similar gray-blue and pale division in game."
+    },
+    {
+      "id": "0163291",
+      "segment": "19790000",
+      "width": 12,
+      "photo": "c33078f0737548343aea032a974432608239a92ee670f92d7490d8fd5acbc538",
+      "outline": "02a8758dd0b490375e7318d0bf0c960ceadc122074dbc161e4755c4c45eb5179",
+      "model": "8f611e5ed71fa64c5becfeabc01a1c20ee878a88623939499646fbc4ddd4b9cb",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Pale blue central patch at the edge of a darker band, rendered almost beige."
+    },
+    {
+      "id": "0157588",
+      "segment": "19447000",
+      "width": 18,
+      "photo": "140a80ff8f4b231c278e562f31f518f11350be11a332107daaf71820ed35f048",
+      "outline": "d1aaa803bff7b1215c4a81d72353ab3695909de8709e07ea4c6478e31d2d8158",
+      "model": "42636a45c92255b9167c22f7ef1808098c247bd3e3318193ff88c4f9fdf4e33a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Pale sloping rectangle runs up to green shade, similar narrow light model."
+    },
+    {
+      "id": "0163292",
+      "segment": "19790000",
+      "width": 12,
+      "photo": "9e76470b7e86801de27e3e2a331df9ea529aa583d890e26f3f0f7297c5ddd1e6",
+      "outline": "920e356c185ee9336f28a5eed027327eb1a13a81007faca9f78dd08b3db499b3",
+      "model": "0f9b3a5bcdd9bc2f77084ee42a79616cc3bb8d3465f62c7ef3977f4f25e3415e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Short blue-gray diagonal next to a paler roof is evident in both."
+    },
+    {
+      "id": "0164531",
+      "segment": "19790000",
+      "width": 15,
+      "photo": "2201e87f65b7779a6712c246c7c9201f53e27d16cb5bc340db6ab5de77543bac",
+      "outline": "5dac4a52e3aeaa7534a7ff00b219d91f139adf080029b93aa68fd6340fcbb168",
+      "model": "e99efb1ae3b13e237be15709bb2eeefc4b4ab6f5c90652efe1e4b5331e0f3876",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Narrow light strip with a dark end appears brown throughout in the game."
+    },
+    {
+      "id": "0161392",
+      "segment": "19447000",
+      "width": 13,
+      "photo": "57264b656306e7353df4014c9622060f9b633fa542b58bd81d2146445bcfe744",
+      "outline": "b8812e027b0056aaa5853c5471b40102548dee5fa23ceac66ae6ea591ca0b3ec",
+      "model": "e9e526b80331713bdd04db5cd3341b87423285189f7785180cd8868beec7fafc",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Canopy overlaps the diamond footprint, preventing a reliable assessment of the slate top.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "a59f30f162f6f042724a6cda14b5c73e5d24012b0cd9b4820e15f1b8808697be",
+        "note": "Narrow raised seam on a muted square top, the photo remains too dark to verify the outline."
+      }
+    },
+    {
+      "id": "0034225",
+      "segment": "19447000",
+      "width": 29,
+      "photo": "ce8bddb8e5d99131699d5e5a91acabe4d5607bd02a10bfe30d3bedda3ec9dd3a",
+      "outline": "888a2839ed0f662df8d588c49a1daf31ac7ef5e24d45cf044b1472f95a62ef95",
+      "model": "fedb12a6bac8fc245dbe97c73bda1264de27152e79db374723d1908e5dd98083",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Bright wide end and dark narrow stem appear as one even gray stepped cover."
+    },
+    {
+      "id": "0158319",
+      "segment": "19490000",
+      "width": 16,
+      "photo": "36149c973f84568f6889d806a59681f30b3d5f9d477e8e2c0947e7458f101e68",
+      "outline": "2b5ce07011968b89c8c7f4f6623e9ecd4268b89d58fe5a5f9e845651924b258e",
+      "model": "3967c5401c54edb558cf36a901c8506d720ed0796b4af38a4bbab28af48bcc44",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Small mauve rectangle in deep shade, muted tan purple in the game."
+    },
+    {
+      "id": "0002770",
+      "segment": "15060000",
+      "width": 88,
+      "photo": "1a9d31e872a90415c262fc1d80bc044f44a0947fd5960a8135f90ce842f18b00",
+      "outline": "8d081180f9f7a2d809f96c37ac39c2df3f2274e0c71213520680cb6d58e15038",
+      "model": "eda4785f146d702d9d8333c08868ccbb289334fefa78ce144e2a45c936c8f820",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long scalloped outline follows the hillside. Only part of the thin gray strip is visible."
+    },
+    {
+      "id": "0166121",
+      "segment": "15060000",
+      "width": 12,
+      "photo": "97bae53bc89daf50076daab1108cfb36c1996b485774b9c46db396f09a249c92",
+      "outline": "2606ffab53843bc9bc9f451925669210d98876222c6827d40196a313364c9a85",
+      "model": "881b9d60d966638e6406667ef9c31e616d2b8b6377b54d7bb4522b958d96dce8",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Small pale rectangle blends into paving, indistinct beside the path."
+    },
+    {
+      "id": "0171186",
+      "segment": "15060000",
+      "width": 12,
+      "photo": "e050715a12021e4bacbdc052de58ebe415cd887339537d13293ad6f7066fc0d4",
+      "outline": "b82568a0e2d2380e3fe6097d2bea6b252cce4f198513db4354381b3f48216f24",
+      "model": "d6ebebe13aab3ca8781bbf5942eb5e3957340e258efc1c9575696ce2a8247697",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Gray square is only slightly distinct from the surrounding pale ground."
+    },
+    {
+      "id": "0003167",
+      "segment": "19544001",
+      "width": 64,
+      "photo": "d1fbdb2020eff5ff3ed7112081bc551bfdaa54f15621e6dd1032b68be44444a1",
+      "outline": "3109cbec052248c1dace13233aa7dabf24d79360cc76a838d203fffbc0d6ced9",
+      "model": "e4d6b9da10927bc29bd3bd07e6e4b1847a5d65cad9b79a47f38d22bc21f4464e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Curved outer arcs broadly follow the rendered battery, central opening unclear in the photo."
+    },
+    {
+      "id": "0112094",
+      "segment": "19445000",
+      "width": 25,
+      "photo": "78b063029fb1894fe38f4f948a409e8eb22c171cc7c3f90f8e97ba42b5b7e65d",
+      "outline": "bbdf3001098356d5f358a7a10530a196dfdbca0951c8fbf08ef99c26795bd872",
+      "model": "6240102096cbf5551b3fd2e76b25f5a37fd53d24c46da7a497cfbe947d3d7893",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long shaded roof with a reddish end shows less variation in the model."
+    },
+    {
+      "id": "0170126",
+      "segment": "19734000",
+      "width": 12,
+      "photo": "888ceb8ee16bccfb2472a0f97a82011084c7f0e8ea33d1199b7892f2e277de86",
+      "outline": "4f2cd29b49e5d9237c69b335be8229c9a7298eb532ad09ee2f7a4488a1ca4555",
+      "model": "a3c355ff5f2842afe1a121972fccdd3b945e9d9e13fdca5e4d5cd65c63af9c72",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Narrow diagonal blends with pale ground in both views, no strong roof boundary."
+    },
+    {
+      "id": "0168461",
+      "segment": "15069000",
+      "width": 12,
+      "photo": "c39b4ff0d1bf6d4b00b0ee67e0efcc333f0a30c8bc62acf2db4dada8460adfde",
+      "outline": "8cf09efa3613108a4c955bfb8d7c9a69e44c7228f6679f8f1757fa7b91445795",
+      "model": "bcf77ec87cbe7d0f282704f71b637c8a98b59adc34e1f1a601b86ef0027d5223",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Light patch with a darker neighbor, similar two-part arrangement overhead."
+    },
+    {
+      "id": "0138005",
+      "segment": "15069000",
+      "width": 21,
+      "photo": "a686264c882210ae5e92f18298682ca3122a2bf44649241ef8ae5ac03918db35",
+      "outline": "1ea8e415007ea263e42242caebf2ced0239ceb89b4758319029162383f40461d",
+      "model": "db087d1e9e92b75bedf64ab89bbdeb044aa2dfc7bcda23f0232789934eddfccb",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Only the lighter tip of the dark strip stands out under trees."
+    },
+    {
+      "id": "0155615",
+      "segment": "19734000",
+      "width": 23,
+      "photo": "c4228aeaacda2f75bd209fb9f192055e47400253ba529e3ed4d48fa131a6555a",
+      "outline": "580f0a67329b48042a3f874a71c63fbcc77931df3128d48814e35f0951b57abb",
+      "model": "5435dc0c99be4cf5eec21259ca98e808e30ab07e23d918535aa0314adf99e295",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Elongated pale rectangle along broad paving with no distinct ridge visible."
+    },
+    {
+      "id": "0017836",
+      "segment": "19018000",
+      "width": 30,
+      "photo": "d62e4d623f32d085c50778af5a94eb65747df1928106583e13a1f968b51887bc",
+      "outline": "8d235cad88090dec7ec81147b53bd8d6d6c4dca6ab000a6f21f86d829c3d66bc",
+      "model": "dc70e0813c603a94bc9a0713c862139b0881d71f703d88de810c3956fca1df61",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Tree crowns cross the broad rectangle. The game has a uniform slate top."
+    },
+    {
+      "id": "0009168",
+      "segment": "19661000",
+      "width": 44,
+      "photo": "c5ededd3a9f0630d84e79b79e409c260d17272c66d12c0e22f96caaf9210ec50",
+      "outline": "b00a5b1254c237f373c9771976d53dad13cb88cc60efd3f3fe72e838da8e69c1",
+      "model": "47ddbb4922920296d259d591475452808b2b0a89f7ac0daedb9bfa3be42d6181",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Northwest end visible, southeast half of the long roof under tree cover."
+    },
+    {
+      "id": "0073056",
+      "segment": "19017000",
+      "width": 23,
+      "photo": "9a794b0c256d1db73ea28057069c4bb35681bc3422033d9754468634b4488845",
+      "outline": "23a4a64b58d4e8cdc7237a27f7e7b2a2f3f66b367c76bbb47090cc2c9329ecb5",
+      "model": "79df09a1a4f6f59d8f7950557a27ff7ac85e5b39f0366f33932775a70587cd1c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark foliage crosses most of the square, leaving a pale corner at the lower edge."
+    },
+    {
+      "id": "0015859",
+      "segment": "19017000",
+      "width": 35,
+      "photo": "76e47597834800f0214d3551fe095e92b9798387f5fe6ac8233990f8597ad1ad",
+      "outline": "dae34cc6ffff6b766fc6c828c554b6b7fd064777ac28220d90319bd94305e9d6",
+      "model": "589f10e5b26074af070295d109d412648642dd104eed68c89255ec99fd187aeb",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Clear light oblong with shade at the upper edge, similar long game plan."
+    },
+    {
+      "id": "0014659",
+      "segment": "19017000",
+      "width": 41,
+      "photo": "06ee85eac25aec81efd697ce137d9c7ca63338536564b17182648c57fa8d5515",
+      "outline": "afac32acd0bdd4f4672e27831d0b29bbb4a86fc5f6def166d7ec1969c7c779e3",
+      "model": "5ef78cfe599bdb92e7f1cd758d089d1fce02be9816209380ba9fba7d09971392",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Pale center of long notched roof visible with trees covering both ends."
+    },
+    {
+      "id": "0121517",
+      "segment": "19447000",
+      "width": 18,
+      "photo": "856f8c60e9abc4889f2222e0449ca06f31badcc05f54f24696a6f02010d8a46d",
+      "outline": "dba55fbbd9e556348b4c16bd280c574dfe08b4da6979a98b624b1d4004fbb82e",
+      "model": "785502ae71f510bdd5a14dfee14bc2b024b7bc86c2bd09fb55720e6b308d3446",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Uneven rose roof on a stepped footprint has a more uniform brown model."
+    },
+    {
+      "id": "0021484",
+      "segment": "19662000",
+      "width": 28,
+      "photo": "fa4db9d84462d7979bfde961ada04f0c3ff33860314746fe2a6fbdfbdf85acfa",
+      "outline": "3c64ca59ece1f5ffb33be805aae0dc2f0a4ee5abcdccca3e2f94b41d86a2918d",
+      "model": "d92d4280ae0f5feef5196e453f65c3ecd764a817dc8e5f501a1ed662b0d0f337",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Pale lower edge under heavy shadow, dark gray game cover."
+    },
+    {
+      "id": "0071975",
+      "segment": "19017000",
+      "width": 23,
+      "photo": "b484044c7ab2cf4c5d52060091a457dfc3c89cde3411b8a4a64573539d77454d",
+      "outline": "67af27687b692adcd4614b6cd03e7f674cc90ff5808a10597ab96482849e0dc6",
+      "model": "a246ba69ab3392be11d24273d5a576c290d36907bb8e6adc464386239bad92b2",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Light square visible with foliage to one side, corresponding gray game roof."
+    },
+    {
+      "id": "0015928",
+      "segment": "19426000",
+      "width": 35,
+      "photo": "37b01fc4f15aad6a9569d82a555af99b94a88132cc6431ee2cf7b92b858afdef",
+      "outline": "a4f220727c8940edfac166d96c2016956452f030248d46f3c0b14ca847114303",
+      "model": "ab51c84e68ccb509647438a68b4500a8e9fc1691f2fcf0fbdce31dd503795312",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long pale rectangle with brighter lower strip, regular gray across model."
+    },
+    {
+      "id": "0021063",
+      "segment": "19426000",
+      "width": 28,
+      "photo": "24e2e684d6888fde782de726cda0fe007331fab11c522e65a81036a76bf3461c",
+      "outline": "11375f6946f7f30f5b93fd5573e3140f2c4bc9dec9074b6692557c61e6ea89e6",
+      "model": "4bf12f03127ba9669f27ebf7e44a9ac523c42542cfaefca92db54c02107a9d9f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark cover over the outlined square obscures the match to the slate game roof."
+    },
+    {
+      "id": "0015931",
+      "segment": "19017000",
+      "width": 36,
+      "photo": "77fef7b6e9f49a1f373a14736928cc5bfacad52fb06762cbce978e248acce55e",
+      "outline": "5d233cc80e73da5e806a84eb28d1c08f49f02213605ac16aa5c19074c8adf7b3",
+      "model": "0bac16623a47673e74fac98add023fb068d30e1a0f0e066a1a783eba5cf13290",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Slender light rectangle with deep shade on one side aligns with model."
+    },
+    {
+      "id": "0009047",
+      "segment": "19175000",
+      "width": 44,
+      "photo": "242acaf2e539f5eade070424173ccbb73a819b31d247bf726ca407dee194c41d",
+      "outline": "79dfa09270791c54e24b807f74a5980262f8064ee13b4b17ae16bacc14bf727d",
+      "model": "1750e1b155d326fb2e331bcc7f57499122320a4473dab574e38eab78890c01bf",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long pale roof visible through shade near the northeast flank."
+    },
+    {
+      "id": "0122552",
+      "segment": "19448000",
+      "width": 21,
+      "photo": "0cf375374e90e5fd6da64c063e0baf2b77583b0f392168d2d155ec7c47e2e2f2",
+      "outline": "6907bb3b7a18acfe0ff71e8c2bcf05fe81a91647ce223241dae96db588b957ec",
+      "model": "00d07e69387273c7cf79775a4cf3ca51f50ec295913bf6c571f9309b65c34bf0",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Stepped rose-gray top has a dark notch and more color variation than the model."
+    },
+    {
+      "id": "0009048",
+      "segment": "19426000",
+      "width": 44,
+      "photo": "c6eaa30632a1410cb62d3f719ca263208f2ce4b08816264ed2909ad97c50adaa",
+      "outline": "1a7fc4d3c33ca9208634d7214c315a37661745a233876bb7f6fd69f46e6e2565",
+      "model": "ef1b827fbb1acc2d85a332a8be46928586ba63a8b5ed543120415aec63e042a8",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long pale strip under trees matches general length, separate narrow strip less clear in photo."
+    },
+    {
+      "id": "0164981",
+      "segment": "19426000",
+      "width": 16,
+      "photo": "88e36c5aa2c80a6b93a6ec543ea8a27f903182cf8be9f2e4a954c687560ad803",
+      "outline": "3ee69d27fba4e79072f423a4a38a9949f36b5c34094f1eeca9367fcbaa5c17d7",
+      "model": "0515282f93a8c09ac848457336ae111d195919e72c2c7abdd33a2ee725f567ad",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Very narrow diagonal appears against multicolored paving, similar dark strip rendered."
+    },
+    {
+      "id": "0021672",
+      "segment": "19016000",
+      "width": 25,
+      "photo": "159e7684f4bce1640143335bd25f0a9e393307f76b6533aaa1c230fe37714668",
+      "outline": "9bdc73f7317079119b667eacf8960f8ce29c969fcee35e7ce8fd345673227627",
+      "model": "7afefb83c2617ae5ae2a18bb613d1638c32045800715d009aba642ef6472c347",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Simple pale slab with a shaded edge appears light gray in game."
+    },
+    {
+      "id": "0008699",
+      "segment": "19426000",
+      "width": 46,
+      "photo": "33ad13830ae2e78ecfff345779d5183580629560f62b41d5be815667755876b7",
+      "outline": "ebd21b3294563f6bb7745f009fa22134708b5bb72533466f4b29bde422ed80be",
+      "model": "4947ce534b45328473c5a93c0f6dec45f18de7b91cdb30c97b2452f9ec8a812e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long narrow light top aligned roughly north to south with shade on the right side."
+    },
+    {
+      "id": "0004938",
+      "segment": "15060000",
+      "width": 60,
+      "photo": "7e2254bc68de307270ad67d01ebb649cde6ffb34aede645a1dec834c8be36f13",
+      "outline": "7d9d85e91d1601c35d050e93ee281b66fa164242d794900ed93a6a479eceb342",
+      "model": "2ebe21d8cd365e95dedf423db12848f0a2edeb43299763ce36768f469c2fb9dc",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Rounded and notched earthwork reads more like a striped roof in game."
+    },
+    {
+      "id": "0161460",
+      "segment": "15060000",
+      "width": 12,
+      "photo": "9a1e4d0ceba6b3fa14879257470d73dedaa999c989e15b3adce89e0cbc68674c",
+      "outline": "b3406269d2ae263f2248be059b01aa2af8fadee762a4a1632e6f8f16daa03c84",
+      "model": "87e2f9b4d1a0cdf54033cd265a05814b34839cf7e0d0a9f85d22981de07faa4e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "A darker line divides the tiny pale square. Model looks mostly even."
+    },
+    {
+      "id": "0003734",
+      "segment": "19656000",
+      "width": 63,
+      "photo": "bbc40b0cb6a6e8c983c29ec9f0494e0626d26493eb198c5c22b5365c6a8b54eb",
+      "outline": "9143ee0df69b5229145c0cb991f5b4250e0b9ece7fe6d2703004cbb2ecbeab8a",
+      "model": "411fbe9442ba54b1031627d99a2cb65c04d3e497b0baf2c2db4f4a7adea2232d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long red strip partly under a tree, game lacks the light ridge accents."
+    },
+    {
+      "id": "0003328",
+      "segment": "19656000",
+      "width": 70,
+      "photo": "3b751a687bac16f4fc7b0a237307249e65803b1947d6f2bfeb2c26ed19e82970",
+      "outline": "bba05c76ebe2a0dea3354b95d3a9ef439137406feb672b6ba897fe5643b452c0",
+      "model": "82cc850b0ba3f7a9c3ddc9adb9e4960fde36bdb5270f6d5cc459b27204ed6fd9",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Light red top with several projecting side shapes has a flat mottled counterpart.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "7dbe497c6867abe2bb53053041e4b4b61285dbf8078383fef155ee238ac5a0c2",
+        "note": "The new warm roof covers the small side steps as well as the central ridge."
+      }
+    },
+    {
+      "id": "0003313",
+      "segment": "19656000",
+      "width": 70,
+      "photo": "a76a8af38af98f55b17e6ae95e06739b3f0bfae0bac2ddcfb4dc49dafb3dad17",
+      "outline": "002fbb6056144816d7bb8a8e008df3c56ab885c1df7f24b48570ddd11058775b",
+      "model": "fc92f1bb5d8ac146ccbee80d001ab01ebb689016a3d1f45e43d521721460713b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long roof, pale central line and dark east side. Flat model has no distinct ridge.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "3a5d32d6c65480af9831228824445b8c069f50caca238ea906fc4257c3179d35",
+        "note": "The hip and the projecting eaves replace a single flat shaded slab. Aerial shadow differs on the eastern edge."
+      }
+    },
+    {
+      "id": "0003309",
+      "segment": "19656000",
+      "width": 70,
+      "photo": "807943a9520cbe35b2a17f3834411f14b1231849cd5e299e6a1284aa94bbf25f",
+      "outline": "86ee9edf7ab4c13cb4389ed3c2d9be0cd2f9b2c1a148c39214ad664cd98b59a7",
+      "model": "cdff012dbbf8ca986d0dd8e5aaaed6c0e906f52a142651a9fce2b9e4dc3b431b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Stronger red roof color than on the rendered long rectangle, small details at the ends absent.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "803c0e1fb7fc929667241a7799ccc26f600e69a4e818d1c0238e14a10858cb83",
+        "note": "The light flue sits near the upper end of the red roof. The eastern slope is brighter than in the aerial image."
+      }
+    },
+    {
+      "id": "0003293",
+      "segment": "19727000",
+      "width": 70,
+      "photo": "04aba874699c30dfbbaf58e7fcc013578dc62efce6b0c60ae3d7e5a180591dfb",
+      "outline": "ee99d8a3af7a6b0fecbe27abb7440e535f6fb9547a835247d8586562cedeecbc",
+      "model": "08f30542bd296d499cb2facfef7a4c66fc6df4f3b1bc9412c8f791a45f604ea0",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Light narrow ridge on long pink top missing from flat game version.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "695ab7964a60991b1ae6617d9ecbb78c5dc695b97f11f1ea3a49a33f76a56f8f",
+        "note": "The long warm hip and small light stack are visible, with a coarser outline than the source."
+      }
+    },
+    {
+      "id": "0167910",
+      "segment": "19660000",
+      "width": 12,
+      "photo": "c94c30787fbfda2dad4294c8417ebc6a22e2830bbef3a3e5d876dae69a91095f",
+      "outline": "41994dfcbb07acc5ec1e7b47bdafa70c9c1a1d19a7525dc47a0b1505f3087c12",
+      "model": "4c56742e6b1db4012dbd947d6adbb8f9eb0f9cc53048bf083eceddc5234a21fd",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Small dark square sits against pale paving in both views."
+    },
+    {
+      "id": "0026895",
+      "segment": "19733000",
+      "width": 28,
+      "photo": "d3f96562c6b304bd1caab3279066315343eeaf78efb7844fbdfa7bb3c22ecf95",
+      "outline": "0289bd7786b11d480067227084b8bf73e1e197d08598025f683ff5fd3688778f",
+      "model": "e4a8e0a92cc8aae97eb62fee356608212af6b2b16ac4b4fffb37a2ca76e35348",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Cross-shaped rose roof and pale right wing replaced by one gray top."
+    },
+    {
+      "id": "0026893",
+      "segment": "19733000",
+      "width": 28,
+      "photo": "cfcf701d1bb69bc48cf0da447a43a5070c3d7e0bc48dfafa1b4cb4160767731d",
+      "outline": "b38988ca9e3a663b81fc7683a5f1a2e1aef7a57014f0534deb887ec328fcea40",
+      "model": "f92fd59346bfef414e603be75809d93ae4c153bc3a1c632667751e9ede013f26",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Warm central area with a light extension on the east, uniform gray model."
+    },
+    {
+      "id": "0028405",
+      "segment": "19733000",
+      "width": 25,
+      "photo": "4822392d93268cbd287700536df2c04e1d8d8b3cc581f70399cc5f47dd1605f9",
+      "outline": "cc296e885814a6ceebd4a7a89b1215cc678a60bf838c7e25220f7df180814e5b",
+      "model": "65541b3e17458a1cb5e7f60b5fd57b40ff5c3ebe5fbfcb4760a57f0089da58b5",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Complex warm roof with darker edge and a light patch to the right, edges indistinct."
+    },
+    {
+      "id": "0026684",
+      "segment": "19733000",
+      "width": 28,
+      "photo": "991f5c70f8fa14a5860f47937e9d8a7fb9fa56e57b263f97cccc1b93064ddc54",
+      "outline": "7835646a809c5b09ca2ca1e2a4224edb19992344fd4e2578ba2e4078e671c36d",
+      "model": "da709b769000af27061cd439bd8f74f52206e2c14284efcb76667033ed5e38c5",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Pink roof with bright strip at bottom appears more uniform in game."
+    },
+    {
+      "id": "0090848",
+      "segment": "19074000",
+      "width": 21,
+      "photo": "cfefae310bf205f19addf2ccad09c4de7aaef2b75eb282b921695facaad9f52e",
+      "outline": "fdee017365771ee6b70916570491c3c2f7f8cf48130390227fd09594e7a4a8a3",
+      "model": "0239dceba31c02afe0308f87c6a82cc68e65b7949223fb02c37cdbe7b61f967b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Trees hide most of the dark rectangle except a brown corner toward the right."
+    },
+    {
+      "id": "0031779",
+      "segment": "15072000",
+      "width": 27,
+      "photo": "c1b6cd81dce79c7b9cf475be5f67ed64340ed86d538e56421d468ae9325d0115",
+      "outline": "46ae6f6ee4829f238e0efcc2c5ad5a389d05643358979ae8449e72f8e47a17ca",
+      "model": "c1f0a0245e655a245460d0f5c0e42f6202140ba1bfe455a86431c1cbf73761f6",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Broad step on the lower side, light and dark halves more distinct than in the model."
+    },
+    {
+      "id": "0155488",
+      "segment": "15072000",
+      "width": 26,
+      "photo": "00adeaf9292f302a28da03211c823efdcb20a36d65ef283363069790dff9781f",
+      "outline": "e536595044237bfeb1099f4cc498cdabb60c4b9bd0c24a6996e8c7f86017383f",
+      "model": "d4a3229de7fcf22b957476304c20911e8518e1458b5ac6f9796e2d2bb65c46b7",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Thin strip separating green and gray areas barely visible. Modeled as a long gray slab."
+    },
+    {
+      "id": "0007572",
+      "segment": "15072000",
+      "width": 53,
+      "photo": "35ed49c034d33db403481ab7aafb9a133863c7cc27c36a3722ca2ab99f8202b9",
+      "outline": "441415f1ce8d6735c7d40f0b245673b064a06b1e8769c5ba91faec8a83b07ed4",
+      "model": "57e1ee1d4de90d7c929a93281cc27d69acb5c484871d7baf304f43c4a52cb908",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Narrow horizontal roof with deep tree shadow on the left, even gray game finish."
+    },
+    {
+      "id": "0010058",
+      "segment": "19657000",
+      "width": 68,
+      "photo": "3c4fc3f2385cf254d65884f10463aaee19f9e1caec37c3b426e8a00c1f395572",
+      "outline": "d5e902e3856dad5e57787e41c14fddc123f98786e63cb1c85891e3a4533e9bc2",
+      "model": "caeb2dab36363ee417eea6ebc01e53104801fe7b7102c29dd5c27629229af006",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long narrow gray strip under branches near the edge of an open yard.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "30ecb1793418953e583bd0a6fb85fde5021c18c0073925f812bf5325413f7f3c",
+        "note": "The long sloped top now appears brown with a narrow ridge. Trees obscure its western end in the photo."
+      }
+    },
+    {
+      "id": "0009269",
+      "segment": "19030000",
+      "width": 44,
+      "photo": "d700cfedd60b0dae43364e52fa07dbd00f74811c506deacfb3f13ffbc4ff64b8",
+      "outline": "cb46a75ac51124ce9d210edbf1e1f4fed2cbd2d83648422be22976581684b0f9",
+      "model": "dbd6bbe84de361974fd879b1a1ee975f1b902104498b1dfdcd4fc2e673cbf0d7",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Red tilted rectangle in deep green surround, modeled in duller purple."
+    },
+    {
+      "id": "0164098",
+      "segment": "19657000",
+      "width": 12,
+      "photo": "9d6863d045474b48816c5f56b193685c6c064b04b4fd145acf00d7a12116269f",
+      "outline": "bbe2285b116eceb50e7838d3ca86a81502dec1c6856ca6a47f91eaa4ee4de79c",
+      "model": "3eff91716df96e93c279f04fccd59bccedc6e04adab08ac74f700d7d4978da46",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Small gray square crossed by a darker edge, adjacent pale roof also visible."
+    },
+    {
+      "id": "0022241",
+      "segment": "19657000",
+      "width": 31,
+      "photo": "bbdbae216354c9abce13017f1124b8687bce9e14db38b7bcf0cec86e686722ff",
+      "outline": "e8370c4ee6ae3cf29300846535f8f38a5d40094c5ff8f3c070112f82bbe05347",
+      "model": "10da4dc65f956d7a699c607960e9d7fdf6160b9f012616e23f2eb1c52e25af3d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Deeply recessed west edge and red strip correspond to a C-shaped rendered top."
+    },
+    {
+      "id": "0003300",
+      "segment": "19657000",
+      "width": 70,
+      "photo": "040ee05a356b775c90efae16b7d384ca051b63ce333c5b06385d9f497405a26a",
+      "outline": "6e484834132c6faef5a8f9c9570ce7a0d81e393f85eade1240487cb8587c6d9f",
+      "model": "0f1dbbfa7cb57faada92e44d6d7d09c7ca791c582f0d828411d9ded4b60f666f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Red roof narrows beside the road. Central ridge not visible on rendered slab.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "e962d977d21a10dff33b788fb3e4ed7a4c04f57cef259b02d18851d170f28799",
+        "note": "The tilted ridge and darker side are visible beside the turn. Roof is redder than the source patch."
+      }
+    },
+    {
+      "id": "0003321",
+      "segment": "19657000",
+      "width": 66,
+      "photo": "ec18efbdf51ca388af18e13f11e30816ede83b38a29dc52b432608531d647412",
+      "outline": "3720b7e0c01d46a60f28c883ca604faa1f8b179bc9e13b82a55a65bf0741daea",
+      "model": "2d2138929b96bd756a01ab40fcb16095f6f6ac7083a04f721cd0b79143438fb9",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Angled long roof with transverse features and shade at one end seen as an even brown slab.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "01a3426445f8ef805352c86841ad12ba5e83ad77266007ffae59fd53b46132ea",
+        "note": "The hip follows the bend on the road side. Lower side features under the eaves are unresolved."
+      }
+    },
+    {
+      "id": "0003358",
+      "segment": "19656000",
+      "width": 71,
+      "photo": "e67a3fbd2d46577e22f4ab7998b3805dcaace90fe485d70fa9f2aef5e705190e",
+      "outline": "8e7ce83dbc57d74caf36290ce33c900aef36460d002d9c6670ee8e48c483a080",
+      "model": "b1d889c800a89e1e36ddf266653abd0c71fedd558e6e0118838cdcc864072a2e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long red top with a distinct dark edge and several bright points, simpler flat model.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "0962136ac44fb94b0fc735b0397a98253f0b5ee30fd01a30228879ca6d7b1db7",
+        "note": "The pale flue appears at the north end above the side facing the road. Fine pale spots remain unresolved."
+      }
+    },
+    {
+      "id": "0008282",
+      "segment": "19658000",
+      "width": 42,
+      "photo": "dd43876ad607ba87caf7a0b5f24c47f9d629c247d10a506172c27ea898995a3f",
+      "outline": "c7b317bf9252700760962abbad41636129040e7f16c432b2d24d5dc12d38ed8a",
+      "model": "c2f091f6486a7b742e165ec3201eecbffc14e120d81d6ce7986fe546514e199a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Broad red roof flanked by roads has central light features missing from game."
+    },
+    {
+      "id": "0003285",
+      "segment": "19659000",
+      "width": 68,
+      "photo": "191bc14c8f494d35db478991b7b80af471456dacdec5b6569c5f8a239840d0b7",
+      "outline": "d09c166a2d584351c9ae5495c1f66ce5505ea4602528b9b5dbf06d21e446f9e4",
+      "model": "b1b5f39e3fe051e773b175e92be2375d9ecad41ee6d73b4ad55dc24973a4b349",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long warm roof aligned diagonally between paths, less distinct center in game.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "88d612b3b2dde7b91c76203dca14d4a270cab4977f763de4dca49908e3763dff",
+        "note": "The stack appears by the southwest end of the longer ridge. The uphill side is hard to see from above."
+      }
+    },
+    {
+      "id": "0003383",
+      "segment": "19659000",
+      "width": 71,
+      "photo": "2355e07fb712f7a83c58cbf77fbad2d4c0d8f0b464b0f478cd15f2d058696c90",
+      "outline": "9143195853f67ec39bb4676f9b571db14b16346eb619470c47b57d98f7c36e3c",
+      "model": "acc9753f485dc41ab4597bed1bf40b982ba0513ab52817fdca53b0d5bd71a796",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark right edge contrasts strongly with warm central strip, flatter in game.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "2ccb221e030451774836b7c3a3962035fb131c2c99824bf59edae163e47aff4a",
+        "note": "The small light spot near the south end corresponds to the stack. The cap extends to both long edges."
+      }
+    },
+    {
+      "id": "0003373",
+      "segment": "19659000",
+      "width": 69,
+      "photo": "7d75e159b2a4c9e915987eb95879d5d70d954604f156ac426167486ae6488fa5",
+      "outline": "553bef12c23c7ac416f323ff8f5d27a234381e083a98b9b653bf7a06bffa987a",
+      "model": "0f55b4a9fd6cc3ca3367cc58f69d3dcc1cd0d169f4be4a7a6c863e6104e73948",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Red elongated rectangle with small pale patches under shadow, even brown game roof.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "f5155ab915ec17271256c0cd638458a3f5f5b9fe8a2316b55ef7514dfb17a78b",
+        "note": "Long hipped top and light stack at the lower end are visible from above. The street view stays blocked."
+      }
+    },
+    {
+      "id": "0012894",
+      "segment": "19891000",
+      "width": 29,
+      "photo": "e442477d41ada0c51adbb97ce096fb4837dfdfc18a72f43d75237fb74368f01c",
+      "outline": "0487b738879d2d0e87d61fe1bd32c337e721e65bc96530dceff6289e87d27013",
+      "model": "99bdbca2a47830a726615d4276b306c49d59bc9aa18992a28dd0ba472dbe0f76",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Shaded patch crosses the north half of the reddish roof, model more uniform."
+    },
+    {
+      "id": "0001303",
+      "segment": "19891000",
+      "width": 128,
+      "photo": "a054690789f997488a35652fa44ec8ade235f5200597ad7d1b19b8f8b1404206",
+      "outline": "117951c15fb7adffffcb2467e24d5dee3b94bb0d124ef2232c6024a2f40e6c22",
+      "model": "f98fe1ed8d64ce8d6f2bb56b0e850990823e601d4f51268cb5f350def2e6d1f4",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long narrow outline through dense canopy, little usable view of the roof."
+    },
+    {
+      "id": "0002945",
+      "segment": "19868001",
+      "width": 66,
+      "photo": "5e4359d2c59a6942aec5334e6a92383e2dbfd699b83a5c2918db529181db57f5",
+      "outline": "282f4ac9240f19c58e67211f45bf555b7fd7fc1723eb9c9e8942aff04419096a",
+      "model": "a10ac3123e87acbee5c0bb8148eb4fd6b98f53e8ed2406370739abf23e4ae899",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Red elongated roof with shadow over the west side, game evenly colored."
+    },
+    {
+      "id": "0174672",
+      "segment": "19868001",
+      "width": 12,
+      "photo": "00e22a0a775c31795466ad5054cf169f2e5ea044abaf647aa1d915d36b263401",
+      "outline": "c318d0d01f021e03299401f7bd8294e4174183bc9d10560d56dfaebf9386ea31",
+      "model": "794db7388ed5fe680f56308aa710c892de9600d34273617e86d76552e14c4ee5",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Tiny square appears in a dark strip, too few pixels to compare material."
+    },
+    {
+      "id": "0123915",
+      "segment": "19677000",
+      "width": 21,
+      "photo": "6912cb2b08ec8f7fc9c56e0cf2a8c859c6a3aa05b3717a9a76b962f425eacce2",
+      "outline": "6fed862b0225d209b2517b710b01ded1cbf5269f4dd98cba656b412c4a205fd4",
+      "model": "027b3279e79191d01a63a3acddae8d841b69cd4b0ce010863017d726bd6bbdd6",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Narrow dark red roof brighter near the center than in the game."
+    },
+    {
+      "id": "0030597",
+      "segment": "19868002",
+      "width": 23,
+      "photo": "8e1e22b15be08754680f1595e28a0c28be17b7af9a1b2ad41dad40ca68e08542",
+      "outline": "dab64eda2c8b5fd86e9ea4e2d5f413ccf09a6481550c3052fd240133615718fc",
+      "model": "ac5116a9fbc80c1c913c2e266610d535e153765472a299ba57c71b52e8f18d92",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Broad reddish roof with pale western end has similar orientation and less tonal range in game."
+    },
+    {
+      "id": "0002260",
+      "segment": "19070000",
+      "width": 82,
+      "photo": "75d48d884b318c2e43b15c173b19e0b872590913a1a0459f5ba38c25f558354f",
+      "outline": "4ee76a696415ca4a456c30ae5fe22a6678e9bc4e8e097a7baa5616b342acc595",
+      "model": "1427daecebaa018b7074c461d47703cf1969d3ba90f0ce108f67b3167cb41847",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long gray strip with a dark red seam on one edge, modeled as uniform gray."
+    },
+    {
+      "id": "0152732",
+      "segment": "15187000",
+      "width": 17,
+      "photo": "f9ab71021591381769183f2aaa63feb0f385e1bfc0113255cb04664d4acafb81",
+      "outline": "0025895f052e2c32483f724ad54a8cecddffc197117136eb2b97334d8bc487ff",
+      "model": "e4ae2cfdf57888cf7eb3ee0589dc73d3cb9662feaf1e15e2fd40e875d100f758",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Two overlapping warm tones at the edge of vegetation, similar small rotated cover."
+    },
+    {
+      "id": "0161128",
+      "segment": "15113000",
+      "width": 12,
+      "photo": "42bb757d7041004a0723bbb9f1f10fc9adf4a1545832f12a18a3736e3bca3ae0",
+      "outline": "610f41f7ca4d46c976362085e8f703e83bfff13c063d573312e9e19eb49f2799",
+      "model": "5f246408616d3b9e42164d1448ea7bd750a1c4564371b909bdfbe9375769075e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Small pale rectangle blends with the surface around it. Raised edges clearer in game."
+    },
+    {
+      "id": "0160993",
+      "segment": "15223000",
+      "width": 12,
+      "photo": "4075693ffc192dfe007a80ce10b868b1d223ed904f8ae6540df8e6b884f12aea",
+      "outline": "383615ef0cd93e1e10ab17c77035b70d8049c92c34b1437e2eb9c292ef2e6f6b",
+      "model": "3b69fd4401bfae72c796797631bd06122495ed5aef9a09dd86d8605d6d7bc858",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Small gray patch in paving, outline and material uncertain near the slope."
+    },
+    {
+      "id": "0002752",
+      "segment": "19117002",
+      "width": 60,
+      "photo": "46ca7774f407f999da8769c856b19e608ccfc873bf9339598c7d2bf40695bdfd",
+      "outline": "9785fb70650473a65cb7c923bfc54fd57e8612ed813586b1be665ee85c00144f",
+      "model": "98432905e201f3627ee61fe04a995098fc2b9e1c7e801840608f32b0cd66a3ac",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Pale intersecting paths cross the footprint. The open area appears in game as well."
+    },
+    {
+      "id": "0160274",
+      "segment": "19150000",
+      "width": 12,
+      "photo": "e951b220a6726e97d5b2c357ad472aaf96ddd8e1172dfeb957dff8929abfc605",
+      "outline": "05005643dc385a6921ac41418256ae207be25c626ddcf33ed91d335dbfe267d2",
+      "model": "5c68a0179bae796039bceffb7bf24750109abb0c11d0184376cc7c1abafe3c74",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dull red shape visible behind shade, modeled as a brown rectangle over the path.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "865f2eaf2481859ecf94b1b27fe08b5b171aa00c83696ef15ec245428ce3efce",
+        "note": "Warm roof now visible by the pale strip. Red patch in the aerial image is indistinct along the boundary."
+      }
+    },
+    {
+      "id": "0141644",
+      "segment": "19923000",
+      "width": 22,
+      "photo": "3a3f955dc93a72ba9d0d5d15ecc1a40e5c88e6686c7c95c5ad0d801b46d7c85d",
+      "outline": "8a0119c2416dde9041a60fa675d80e86046f60d3cdcffc14bb718c44ba992d02",
+      "model": "5cdbebe285cd0ac42675147f0f83fd53a8d02d0aa5e194ccba3175aa8c06d481",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Tree crowns cover almost the entire narrow strip, game height unresolved from above.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "e8a2b720c12f6dbbf3ba86fb4c0863295fa84e7ce531f9ac2be45b0e4863fbde",
+        "note": "A narrow gray roof now runs up to the walk. Branches still prevent checking its finish."
+      }
+    },
+    {
+      "id": "0158457",
+      "segment": "19173000",
+      "width": 15,
+      "photo": "2b4c5cb2397b80f60e320622843c080420c69075a0d90a2666fea5c9cecc06ab",
+      "outline": "5752ba96f12880fff9dcd61e96eb81b3a126a77eeeb7e110cd0fb3648908c4ee",
+      "model": "15cdd457f55c75cc9c0f923c3a5f5347933da81ac15a0a89cc356fefb53002f2",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Patch of green cover beneath the diagonal outline, no separate roof edge clear."
+    },
+    {
+      "id": "0159982",
+      "segment": "19173000",
+      "width": 12,
+      "photo": "a9fb59258653d845bece52ac4e6c17e555e84f11e5bd3202a6585005db68849f",
+      "outline": "8e1e5c83fdd118f06dfa29805a3dc4be06c3a94b491ee7bed1bd9bc9f4335f1f",
+      "model": "b89ceab606bd00e436cc307bfacdccf62aa5d274e80315cffb2da72189799db3",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark canopy over the square, game shows a brown top by the road."
+    },
+    {
+      "id": "0158762",
+      "segment": "19173000",
+      "width": 14,
+      "photo": "ce0f99d1ae1c14daa45123a2c0ec063020349dc15d6124f9f85136dc7a0da35a",
+      "outline": "cb889fb0750b5b70a337bdeb9761993c99d640f851369eef62a063e0b59e0912",
+      "model": "d01c414c4d8726d98b359f73b4499cc9dabdc3924fea677120a59d0981c99273",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Scattered foliage fills the dark rectangle. No bright roof line available.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "e63952c3eca7de07cc23022e6ec7f7e649960458271bbe5986af7177f070ea35",
+        "note": "A low gray roof is partly covered by the game tree. The photo shows mostly foliage."
+      }
+    },
+    {
+      "id": "0168069",
+      "segment": "19677000",
+      "width": 12,
+      "photo": "48a2c5dfa52354c00b649797dbaf116d5b39e0bb721849c235fa9ae98ccb64ba",
+      "outline": "ad7bc5c327c61313b1fe8e6c3c74e4df293228f95db2b6a85bf1a6da6f8ccf53",
+      "model": "9e6e4ef2b4b641309cfefaf1757e118fbd6d4efde5a1905ecd372628accbe608",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Shadow near a pale edge occupies the small footprint beside the roadway."
+    },
+    {
+      "id": "0024315",
+      "segment": "19677000",
+      "width": 27,
+      "photo": "1161478c0ae69bda443f8a998746380c261b5c200172f25f926cb285a3f7dcae",
+      "outline": "cf2536187cec7596c1624928837c6570f63609745ef3003b16a0b5a062f786d6",
+      "model": "156b8dfc26d8d1c18a47f3ba15cf81c9da93e6fcd4f963b833a63e0549d16b88",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Red end of an L-shaped roof visible at lower right. Model is more muted with the same notch.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "82255e3cc4f3eb52908865309e1d78859215a2ad58906be3f27ea2870f45e800",
+        "note": "The new clay roof has a clear narrow extension and a brighter end than the aerial patch."
+      }
+    },
+    {
+      "id": "0160549",
+      "segment": "19677000",
+      "width": 14,
+      "photo": "886aebb983e318b84abb6f88d5030be33760527fc7bf29f2b7a908118dad43fc",
+      "outline": "b88ac7bd5b5e3c33b7b19414d215d83e555ab58a4ce7cd83c12139069b06610b",
+      "model": "822a090d2afe5b916ebb41b40f51b992d0dcd74f343d4a15d1dba5bcf16d9e04",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Tiny, nearly hidden rectangle at edge of the trees, game has a slate top.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "960b43714e7f170e25e3cb3c6295998bec31cd12ceab74a79d66111ecf7ef9bd",
+        "note": "New small neutral gable visible beside the first shed. Deep tree shadow in the source."
+      }
+    },
+    {
+      "id": "0159819",
+      "segment": "19752000",
+      "width": 13,
+      "photo": "e0ea1d6611e4553867c14bf644d6df356e8786fce1538504eb7081149803453e",
+      "outline": "a724b4c7a8aa88b6663103592aaa7f64b9d32b6feba19e4c94035b1b7240ea18",
+      "model": "d35827047649cf69908265c7f9016a96109204737054820dd029b0fd1fe08e8e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Pink square with a lighter corner, paler in the model."
+    },
+    {
+      "id": "0018330",
+      "segment": "19688000",
+      "width": 30,
+      "photo": "3041a8160090ec3b867976c0c0ff8846fb97c76deb96e18ed3966d8746c01a8a",
+      "outline": "af46ac6450410bebc5b73af104477c04d03818682e6a5a039e8b00c7d5f851ff",
+      "model": "4e6cef39e5ffa5b6c8452d70a957939980894574519be8c0b515f4f7912ee1f9",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Bright, multiply stepped roof agrees in plan with the pale complex model."
+    },
+    {
+      "id": "0012442",
+      "segment": "19062000",
+      "width": 44,
+      "photo": "3a5e3178dfdaf4beda02f225b717782ab05099f499b72c176bcbfc7f7165bc42",
+      "outline": "2567d5dd7a3d3ac7fb22ad1fff9fe2381728a9bb9675f96696ab8dd4e358034d",
+      "model": "66f8003974287b5389bd9da787ba3c0bd22f3b97332ba1e7a47619238c555926",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long dark narrow strip along broad pale roof. Game shows a separate darker strip."
+    },
+    {
+      "id": "0014015",
+      "segment": "19466000",
+      "width": 35,
+      "photo": "e51785c1897915a657223c0bc74e9849966dcf3ad13ef6d6e1fa9ccefced3fad",
+      "outline": "086065660c0a06a3039123aec84e7348a1457aed7708ec84d2b15442c9e1a618",
+      "model": "491b57e7f9018d0622ec83bd59910f46fe7dd2c5c291d9ecbf2b43b29768de82",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Elongated red roof with lighter area at north end, muted in game."
+    },
+    {
+      "id": "0166660",
+      "segment": "19550000",
+      "width": 12,
+      "photo": "97568455df414e601f61ff42596fbbefe3b910f2532cd311f697b71abeadc323",
+      "outline": "b52be303421fb8a70fddd33e57bf2abc25fb7c3a655e3deae2a44ba13b3fc2c9",
+      "model": "0c3385e75202e32f2650f9e48168221160f5818291c34ce3ed7b19c5f8e4876b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Tiny gray patch adjoining red and dark surfaces, difficult to separate from the neighbor."
+    },
+    {
+      "id": "0166656",
+      "segment": "19550000",
+      "width": 12,
+      "photo": "bc0fc85ee0a54469f955ca2ee88105aab48a1fe8a7c926750431aa052699dfac",
+      "outline": "07a678f3f5e4df13c547ce85101d9846d08e98a5aa090bde5ef9513d7f3f441b",
+      "model": "2bd3d34e2f90306f2cf74e13585a1d44cafe38d6d664c04c936532bc1ce863b2",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark gray patch against pale ground along one side only, boundaries unclear."
+    },
+    {
+      "id": "0020968",
+      "segment": "15065000",
+      "width": 29,
+      "photo": "fb50d43de8267c0b80ed7e07532969024cc18b9579154dd909f41134ae9ab1b1",
+      "outline": "965fe7c89cd7ee99d7b959786f7a17d4fa1f6fef8b6e31c554ccd9d6ef591b99",
+      "model": "118279784ead58319ac04381e0901b93885249a0ef9d57acc717cac2165e7a37",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Bright rectangular roof with light spots, simple pale top in game."
+    },
+    {
+      "id": "0007206",
+      "segment": "19927000",
+      "width": 53,
+      "photo": "09c98d99551d24c016d91284ddad98f8da5f64825efcb5e6c6b98cc4eb70b6c2",
+      "outline": "b01d8d0d28c0fc91e42c6d55f993f8176f8967cc76fb3b9271f991cc71b27e97",
+      "model": "77b4fab9895c9d86d41a798d7d42e1c60fe41f0b4f1cd45c2a6a1a1e773f7354",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long compound of gray and brown sections partly obscured by trees, uniform game roof."
+    },
+    {
+      "id": "0154317",
+      "segment": "19173000",
+      "width": 18,
+      "photo": "3a393e1c3e8f7bcc912b6a6c1d348e0aa549d4dc41c20a873c475c5ad2cdc4ad",
+      "outline": "b21a5e020d57678f88e59e6bf9a79cad5305cf665a6aa0d1c28fc366cf18bfca",
+      "model": "8ecadad46a9b3a6ac03628808f7b87e1fbacad17f3000dd316d27502ffb42edd",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark tree cover over a small rectangle beside paving, shape clearer on game roof.",
+      "recheck": {
+        "revision": "fort-scott",
+        "model": "6c4ac3e8a3e05cc61d963c66ba4814c47dc904c5cc86e4573db00e226c09ca2b",
+        "note": "The small garage has a distinct warm roof with a central ridge. Trees in the photo hide the exact color."
+      }
+    },
+    {
+      "id": "0016099",
+      "segment": "19173000",
+      "width": 31,
+      "photo": "899563b81ebd169b1e2fce309a35956122dbe935102d04c6ae904763865ed211",
+      "outline": "caaa953ca730ad24ab05ed16e2a3f747ed32758ee232f9236cb86078da5702a1",
+      "model": "65549ab2cff841bc9c0ebefc41cb3daf869f153c85d1d3b68eb83a8ad04af097",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Stepped red top crossed by shadow near the upper right, muted game version."
+    },
+    {
+      "id": "0021370",
+      "segment": "19574000",
+      "width": 36,
+      "photo": "445413f676da5e71734b876b750388ebdb3be12b411ebf9ec1e0db61502bf0c9",
+      "outline": "502a4864c2f83a4fe61a02be01e7060e4cd49a3a49e25ed257cc132677eb2132",
+      "model": "0b1712422271d303a16ae7934708cda9a9d094a49f7d002a4f300de22f01f3af",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Broad red roof with a central recess along its northern side as in the game."
+    },
+    {
+      "id": "0021049",
+      "segment": "19574000",
+      "width": 36,
+      "photo": "ab7b7c8ee53536870e5600184af7cf047e0de4aafce2a0f60dfa71b40bc7357c",
+      "outline": "0644d0d04d0b07893c22e6cdc428f5566e0e4ecf5680a32d3bf0184ae8359db9",
+      "model": "876d801e0e0e65b25388ab2e33942e36fd5939725ac6ca623ab9d9d4a139f46e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Angled red roof with offsets on both long sides broadly follows game corners."
+    },
+    {
+      "id": "0020908",
+      "segment": "19574000",
+      "width": 33,
+      "photo": "d4a7b62e75141e80887047b4e2d31904242167334eca1e3e17c689a4b846cb2e",
+      "outline": "47f4699868e430d5051778236a2c64746b0a200aa0cb9532274111ec61d7e3bd",
+      "model": "144f795b796d68490a2060de8a614a094af6c623a30ee4abb8b696dc9b50e886",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Two warm ends with a strong central shadow, game has much less contrast."
+    },
+    {
+      "id": "0001312",
+      "segment": "19859000",
+      "width": 94,
+      "photo": "36d357fd3ab074f0a51f81cd04cce72ed86c5903616311fa5e83222c94517ba0",
+      "outline": "91cc2146824aae73f28df22f0a64f1cc2d24d433b9122b6352a24a7095efedf3",
+      "model": "f202b4a34bd9252cd7d0ff91360530209ad95affa487603b8232c3a8ddce2300",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Broad pale red L with a brighter inner turn, similar plan in game."
+    },
+    {
+      "id": "0002589",
+      "segment": "19859000",
+      "width": 67,
+      "photo": "bb3a949da800e9ed1fb2874f76eeb1e375ceda3c48e39015c14ab0e7120d266d",
+      "outline": "983970dc52970c1d8954b4ddca0ca1279d717572bd278649d654082197de1be7",
+      "model": "bb05df0e39d4b58fda370d40e852c5be7a79e6f2b1ec6ded1e96b2f70db628b8",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long light gray roof with marks near center. Game roof is plainer."
+    },
+    {
+      "id": "0030262",
+      "segment": "19653000",
+      "width": 26,
+      "photo": "9652f6bbb3db2838db0a58bcb6976369aa627701f9dd747be7e7a342e9437aab",
+      "outline": "d0499d75403987d16293d7ab66262d6a075b2dabec413a724be8ff64bfe4cf25",
+      "model": "0a9f75a102bd7b0de3eedabee42cb16a466623b169a1bbbdcd6571cc244934cb",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Reddish roof with projecting lower corners, dark at the right edge under vegetation."
+    },
+    {
+      "id": "0016259",
+      "segment": "19736000",
+      "width": 30,
+      "photo": "2bc3ea308f31502cf6eabd32f4e7323c30022b4fc26b86b2aba1c9c62c5bd4e2",
+      "outline": "cf163e954aace765926f7d5a2e7ade70985d4f97fe0385575ccc347ed1173b22",
+      "model": "b9ae3b1675b355129143baff1ee34e22467c2c2fdbd462384cee33e2be98459b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Long brown rectangle shaded at the near edge has similar stepped perimeter in game."
     }
   ]
 }
