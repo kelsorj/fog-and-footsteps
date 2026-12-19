@@ -78,6 +78,10 @@ OMIT = [
     # Returns along the narrow boundary of 0174851 do not span a roof.
     "0174894",
     "0174851",
+    # Taraval yards. Inset first and last returns are within 0.3 m of
+    # grade across both centers. No returns support these roofs.
+    "0170485",
+    "0174006",
 ]
 BLOCKS = {1569608993: "eve", 1503472415: "north", 1503472416: "south"}
 

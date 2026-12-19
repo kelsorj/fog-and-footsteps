@@ -100,6 +100,7 @@ import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFront
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { ulloaBuilding } from './ulloa'
+import { taravalBuilding } from './taraval'
 import { vicenteHouse } from './vicente'
 import { wawonaCottage } from './wawona'
 import { sloatGarden } from './sloatGarden'
@@ -422,7 +423,8 @@ function architecture(
   const parts =
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
-      : ulloaBuilding(batch, item, near) ??
+      : taravalBuilding(batch, item, near, entry.owned) ??
+        ulloaBuilding(batch, item, near) ??
         vicenteHouse(batch, item, near) ??
         wawonaCottage(batch, item, near) ??
         oceanPark(batch, item, entry.owned, near)

@@ -12,7 +12,8 @@ import { sloatWings } from './sloatPlan'
 
 // Several landmarks are assigned to cross streets. Use the same walkable
 // camera positions for the tour and for direct visits from their records.
-const ulloaViews = new Map<string, [string, number, number]>([
+type View = [title: string, x: number, z: number]
+const ulloaViews = new Map<string, View>([
   ['0026713', ['Church at 24th and Ulloa', -7145, 4601]],
   ['0005543', ['Portola hall', -4899, 4793]],
   ['0123127', ['Portola house', -4914, 4808]],
@@ -22,6 +23,24 @@ const ulloaViews = new Map<string, [string, number, number]>([
   ['0020176', ['Station back wall', -5751, 4847]],
   ['0102040', ['Claremont repair shop', -5745, 4838]],
 ])
+
+const taravalViews = new Map<string, View>([
+  ['0008903', ['West Portal School', -5634, 4527]],
+  ['0118579', ['School rear wing', -5602, 4575]],
+  ['0036175', ['Karate studio at 16th', -6353, 4478]],
+  ['0111627', ['Gabled storefront', -6333, 4479]],
+  ['0114427', ['Twin balconies', -6333, 4479]],
+  ['0124192', ['Green gable', -6323, 4480]],
+  ['0117014', ['Peach bays', -6313, 4481]],
+  ['0136933', ['White corner bay', -6304, 4482]],
+  ['0134847', ['Charcoal house', -6296, 4482]],
+  ['0135481', ['Cream house', -6290, 4486]],
+  ['0121069', ['Gray gable', -6284, 4484]],
+  ['0047137', ['Dark house by Great Highway', -9205, 4179]],
+])
+const tours = new Map([['ulloa', ulloaViews], ['taraval', taravalViews]])
+const walkViews = new Map([...ulloaViews, ...taravalViews])
+const isTour = (key: string) => tours.has(key) || key === 'revisited'
 
 // An overhead comparison can help where the street view is blocked. It
 // cannot establish a facade match or change a reviewer's saved decision.
@@ -490,6 +509,8 @@ async function run() {
   filter.append(conditions)
   function matches(s: Segment, b: Building) {
     if (filter.value.startsWith('check-')) return !!(flags[b[0]] & Number(filter.value.slice(6)))
+    const tour = tours.get(filter.value)
+    if (tour) return tour.has(b[0])
     switch (filter.value) {
       case 'compared':
         return inspected.has(b[0])
@@ -505,8 +526,6 @@ async function run() {
         return obstructed.has(b[0])
       case 'uncompared':
         return !inspected.has(b[0]) && eligible(b) > 0
-      case 'ulloa':
-        return ulloaViews.has(b[0])
       case 'revisited':
         return revisited.has(b[0])
       case 'angle':
@@ -650,7 +669,7 @@ async function run() {
     selections.set(s, key)
     subject = cnn + '/' + key
     const address = new URL(location.href)
-    if (filter.value === 'ulloa' || filter.value === 'revisited') address.searchParams.set('tour', filter.value)
+    if (isTour(filter.value)) address.searchParams.set('tour', filter.value)
     else address.searchParams.delete('tour')
     address.hash = subject
     history.replaceState(null, '', address)
@@ -679,7 +698,7 @@ async function run() {
           ? ` Codex compared ${compared} of ${members.length} buildings and rechecked ${rechecked}. Usable street views · ${streetCount}. Roof comparisons · ${roofCount}.`
           : ''),
     )
-    const target = ulloaViews.get(key)?.slice(1) ?? (active ? [active[2], active[3]] : [x, z])
+    const target = walkViews.get(key)?.slice(1) ?? (active ? [active[2], active[3]] : [x, z])
     get<HTMLAnchorElement>('walk').href =
       './#walk-' + target.join('_') + (active ? '_' + key.split('.')[0] : '')
     const comparison = get<HTMLAnchorElement>('matched')
@@ -821,7 +840,7 @@ async function run() {
           ' Model roof is ' + Math.abs(delta).toFixed(1) + ' m ' + (delta > 0 ? 'higher.' : 'lower.'),
         )
     }
-    text('title', ocean.get(id)?.name ?? ulloaViews.get(id)?.[0] ?? 'Footprint ' + id)
+    text('title', ocean.get(id)?.name ?? walkViews.get(id)?.[0] ?? 'Footprint ' + id)
     const checks = rules.filter(([bit]) => flags[id] & Number(bit)).map(([, reason]) => reason)
     text('checks', checks.length ? 'Review · ' + checks.join(' · ') : '')
     text(
@@ -1134,7 +1153,7 @@ async function run() {
     const direct = cnn.match(/^building-(\d{7})$/)?.[1]
     const initial = direct ? profiles.get(direct) : segments.find((s) => s[0] === (cnn || '9820101'))
     const tour = new URLSearchParams(location.search).get('tour')
-    filter.value = tour === 'ulloa' || tour === 'revisited' ? tour : ''
+    filter.value = tour && isTour(tour) ? tour : ''
     search.value = filter.value ? '' : initial?.[1] ?? ''
     refine(filter.value && !cnn ? undefined : initial, direct || id.join('/'))
   }
