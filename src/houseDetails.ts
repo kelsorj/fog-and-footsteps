@@ -1,4 +1,4 @@
-import type { Point, Wall } from './geometry'
+import { type Batch, type Point, Wall, roof } from './geometry'
 
 export const ivory = 0xeee9de,
   iron = 0x393634,
@@ -154,4 +154,56 @@ export function stair(w: Wall, u: number, y: number, width: number, rise: number
       w.b.post(iron, ...w.pt(x, y + (1 - j / 4) * rise, j * run / 4), 1.03, 0.048)
   }
   parts.push(volume(w, u, run / 2, width, run, y - 0.46, y + rise))
+}
+
+export function hip(w: Wall, width: number, depth: number, y: number, rise: number, tile: number) {
+  const corners = [
+    w.pt(-0.06, y, 0.22), w.pt(width + 0.06, y, 0.22),
+    w.pt(width + 0.06, y, -depth), w.pt(-0.06, y, -depth),
+  ]
+  const inset = Math.min(width * 0.46, depth * 0.6)
+  const peak = -depth * 0.36
+  const left = w.pt(inset, y + rise, peak)
+  const right = w.pt(width - inset, y + rise, peak)
+  const [a, b, c, d] = corners
+  w.b.quad('flat', tile, a, b, right, left)
+  w.b.triangle('flat', tile, b, c, right)
+  w.b.quad('flat', tile, c, d, left, right)
+  w.b.triangle('flat', tile, d, a, left)
+  w.b.rod(tile, left, right, 0.09)
+  for (const corner of corners) w.b.rod(tile, corner, corner === a || corner === d ? left : right, 0.09)
+  w.ledge(iron, width / 2, y, width + 0.14, 0.1, 0.24, 0.12)
+}
+
+export function shell(b: Batch, parts: Part[], p: Point[], base: number, top: number, color: number) {
+  parts.push({ p, base, top })
+  roof(b, p, top, 0x90867a)
+  for (let i = 0; i < p.length; i++) {
+    const wall = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
+    wall.face('flat', color, 0, base, wall.len, top - base)
+  }
+}
+
+export function panel(w: Wall, start: number, end: number, out: number) {
+  return new Wall(w.b, ...point(w, start, out), ...point(w, end, out))
+}
+
+// Build a real projection with glazing on the returns. Each span of the
+// bow window has its own normal, including the outermost panes.
+export function bay(w: Wall, profile: Point[], base: number, top: number, color: number, parts: Part[]) {
+  const p = profile.map(([u, v]) => point(w, u, v))
+  shell(w.b, parts, p, base, top, color)
+  roof(w.b, p, base, color)
+  return p.slice(1).map((end, i) => new Wall(w.b, ...p[i], ...end))
+}
+
+export function roundel(w: Wall, u: number, y: number, radius: number, sides: number, out: number) {
+  const edge = (i: number) => {
+    const t = 2 * Math.PI * i / sides
+    return w.pt(u + radius * Math.cos(t), y + radius * Math.sin(t), out)
+  }
+  for (let i = 0; i < sides; i++) {
+    w.b.triangle('flat', slate, w.pt(u, y, out), edge(i), edge(i + 1))
+    w.b.rod(ivory, edge(i), edge(i + 1), 0.09)
+  }
 }

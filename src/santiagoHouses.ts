@@ -1,6 +1,6 @@
 import { type Batch, type Building, type Point, Wall, roof } from './geometry'
 import {
-  type Part, arch, garage, iron, ivory, point, railing, ridge, shrub, slate, stair, volume, windowPane,
+  type Part, arch, garage, hip, iron, ivory, point, railing, ridge, shrub, slate, stair, volume, windowPane,
 } from './houseDetails'
 
 // The survey rings run clockwise. Orient each entrance to the actual street
@@ -26,25 +26,6 @@ const fronts = new Map<string, Front>([
 const clearAprons = new Set(['-7471,4123.1', '-7471.9,4131.8', '-7472.6,4136.8', '-7471.5,4128.4', '-9309.3,3951.8'])
 export function santiagoTree(key: string, x: number, z: number) {
   return (key !== '-30_16' && key !== '-38_15') || !clearAprons.has(x + ',' + z)
-}
-
-function hip(w: Wall, width: number, depth: number, y: number, rise: number, tile: number) {
-  const corners = [
-    w.pt(-0.06, y, 0.22), w.pt(width + 0.06, y, 0.22),
-    w.pt(width + 0.06, y, -depth), w.pt(-0.06, y, -depth),
-  ]
-  const inset = Math.min(width * 0.46, depth * 0.6)
-  const peak = -depth * 0.36
-  const left = w.pt(inset, y + rise, peak)
-  const right = w.pt(width - inset, y + rise, peak)
-  const [a, b, c, d] = corners
-  w.b.quad('flat', tile, a, b, right, left)
-  w.b.triangle('flat', tile, b, c, right)
-  w.b.quad('flat', tile, c, d, left, right)
-  w.b.triangle('flat', tile, d, a, left)
-  w.b.rod(tile, left, right, 0.09)
-  for (const corner of corners) w.b.rod(tile, corner, corner === a || corner === d ? left : right, 0.09)
-  w.ledge(iron, width / 2, y, width + 0.14, 0.1, 0.24, 0.12)
 }
 
 function gate(w: Wall, u: number, y: number, width: number, round: boolean, near: boolean) {

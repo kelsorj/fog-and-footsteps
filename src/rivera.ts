@@ -1,5 +1,5 @@
-import { type Batch, type Building, type Point, Wall, roof } from './geometry'
-import { type Part, arch, garage, iron, ivory, point, ridge, shrub, slate, stair, volume, windowPane } from './houseDetails'
+import { type Batch, type Building, Wall } from './geometry'
+import { type Part, arch, bay, garage, iron, ivory, panel, point, ridge, roundel, shell, shrub, slate, stair, volume, windowPane } from './houseDetails'
 
 // Street fronts from bhousel's September 2016 Mapillary sequence. Heights
 // use the 2023 USGS returns relative to the base of each survey footprint.
@@ -10,39 +10,6 @@ const guards = new Map([
   ['0049324', [-6526.24, 12]],
   ['0051099', [-6527, 14]],
 ])
-
-function shell(b: Batch, parts: Part[], p: Point[], base: number, top: number, color: number) {
-  parts.push({ p, base, top })
-  roof(b, p, top, 0x90867a)
-  for (let i = 0; i < p.length; i++) {
-    const wall = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
-    wall.face('flat', color, 0, base, wall.len, top - base)
-  }
-}
-
-function panel(w: Wall, start: number, end: number, out: number) {
-  return new Wall(w.b, ...point(w, start, out), ...point(w, end, out))
-}
-
-// Build a real projection with glazing on the returns. Each span of the
-// bow window has its own normal, including the outermost panes.
-function bay(w: Wall, profile: Point[], base: number, top: number, color: number, parts: Part[]) {
-  const p = profile.map(([u, v]) => point(w, u, v))
-  shell(w.b, parts, p, base, top, color)
-  roof(w.b, p, base, color)
-  return p.slice(1).map((end, i) => new Wall(w.b, ...p[i], ...end))
-}
-
-function roundel(w: Wall, u: number, y: number, radius: number, sides: number, out: number) {
-  const edge = (i: number) => {
-    const t = 2 * Math.PI * i / sides
-    return w.pt(u + radius * Math.cos(t), y + radius * Math.sin(t), out)
-  }
-  for (let i = 0; i < sides; i++) {
-    w.b.triangle('flat', slate, w.pt(u, y, out), edge(i), edge(i + 1))
-    w.b.rod(ivory, edge(i), edge(i + 1), 0.09)
-  }
-}
 
 function yellow(b: Batch, { p, base }: Building, parts: Part[], near: boolean) {
   const w = new Wall(b, ...p[3], ...p[4])

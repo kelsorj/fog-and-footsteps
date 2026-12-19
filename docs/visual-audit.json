@@ -104370,7 +104370,12 @@
       "photo": "666bd1a0324823a4ed2e2a9fb783a6420c7c625ba1621847f7df955fdfe73f44",
       "model": "ff45dc73eab8d1e153eab42f11f736be2e751330f62921ba90f5068fb53ffc6d",
       "finding": "mismatch",
-      "note": "Three-story pink house on the right has a tiled cap, a tall arched window and an iron gate below its balcony. The game uses a flat olive block with a small door."
+      "note": "Three-story pink house on the right has a tiled cap, a tall arched window and an iron gate below its balcony. The game uses a flat olive block with a small door.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "f3cc0e40c6ef1d8b041e998cba392c3ddef382e488243c7174b18b1cb1145ed6",
+        "note": "Rose three-story bay has its own garage and arched top window. The photographed tile brow and balcony are more prominent."
+      }
     },
     {
       "id": "0099364",
@@ -104384,7 +104389,12 @@
       "photo": "a3eb1cad5f05793db70da4c069aad32a9cab062384d76444191b6972755c0084",
       "model": "992d158cf1e77fbcad640b8715905d2acf6aba5849e80159d9fb56c2eaa5c68a",
       "finding": "mismatch",
-      "note": "Shallow blue bow with arched lights and a garage under two tile caps. Game shows a flat brown house with a sliver of the blue facade next door."
+      "note": "Shallow blue bow with arched lights and a garage under two tile caps. Game shows a flat brown house with a sliver of the blue facade next door.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "2cc87190e92a9831e1d70fb017e4eb2d264d7ebcfef1aaea3d060ab1a95d8ddd",
+        "note": "Five arches and a white garage are now on one blue wall. The white arched neighbor on the left still has an ordinary flat facade."
+      }
     },
     {
       "id": "0082971",
@@ -104398,7 +104408,12 @@
       "photo": "eb0448f7fe8161f03a6ef8fd5afa1718313516aa83c354d90aba04d52f5240c3",
       "model": "385a72a639d99172f2cb033f32bf52559398c4c4a4073d89c4052bdda0d60dbf",
       "finding": "mismatch",
-      "note": "Peach house with a large dark upper window and side stair next to the green bay. The model places that window and stair on part of the neighbor's frontage."
+      "note": "Peach house with a large dark upper window and side stair next to the green bay. The model places that window and stair on part of the neighbor's frontage.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "6cebb705840864bb25ded38f989ad566e376dc8c7200f27ae425abd773cb2f2c",
+        "note": "Single dark window and diamond panels are on the peach facade with its own red drive. The stair rail is lighter in the photograph."
+      }
     },
     {
       "id": "0091906",
@@ -104412,7 +104427,12 @@
       "photo": "c7417e5772075a882109c5cced693c6c4b95251c1ca754bd451563691fd80c79",
       "model": "9c36159b68312cd488b920dff1b669ad18593d8dba1bb24b8cb0b23c82d78da0",
       "finding": "mismatch",
-      "note": "Pink upper room projects over a dark garage beside a tiny vertical window and arched iron gate. The game replaces the gate with an ordinary door behind a tree."
+      "note": "Pink upper room projects over a dark garage beside a tiny vertical window and arched iron gate. The game replaces the gate with an ordinary door behind a tree.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "47abce8c5d526896252e431e34f3fd60c9ac388ed99c3e72de61709f2c331989",
+        "note": "The balcony over the iron gate and the slit window now flank the garage. The game rail is thinner and the planting lower."
+      }
     },
     {
       "id": "0099364",
@@ -104426,7 +104446,12 @@
       "photo": "52216ce071118b4205ded9c85cb3596f1258399f5de1c9010857324d1a34d268",
       "model": "3f2dfa0d094627d54d181f061891537687bdbd5805666b70ecfecb60381ab2db",
       "finding": "mismatch",
-      "note": "The blue house has a curved upper front, four arched lights and a side stair. The game puts part of that bay on the wall with the red ladder."
+      "note": "The blue house has a curved upper front, four arched lights and a side stair. The game puts part of that bay on the wall with the red ladder.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "6185fff22b785c27d62a4c21863b6223b87d85d573306bebe346436a153d2f93",
+        "note": "The updated rounded front sits beside the white garage. The near tree covers the top of the arch row from here."
+      }
     },
     {
       "id": "0082971",
@@ -104440,7 +104465,12 @@
       "photo": "fba8e425760d8a41b582ce3cc269f7db12d9ed9f4301d99826323fefb75fc492",
       "model": "d8466570a4d4c9d7a4c9f8c070541fe13ec946bad4fc7450b7bbe05610321c85",
       "finding": "mismatch",
-      "note": "Single dark window set in a stepped peach frame above a red driveway. The game cuts through the window and places a brown door beside the stair."
+      "note": "Single dark window set in a stepped peach frame above a red driveway. The game cuts through the window and places a brown door beside the stair.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "5cadabf6bb50d3398a17c3e4c2bc93991e6b37920d59a7a231fcb1c59f3a96cb",
+        "note": "Red approach runs to the paneled door below the wide window. The blue gable next door is still split across an incorrect photo patch."
+      }
     },
     {
       "id": "0091906",
@@ -104454,7 +104484,12 @@
       "photo": "8c2d1ea5c0522813bdd58b692a49c9e2f10858d016933ddafb6497260e5e44d4",
       "model": "44ff16d9550bd42c5c97464110aab014019a03dc8b5ec5055c7d9aefe5d78225",
       "finding": "obscured",
-      "note": "The camera looks down the cross street. The left corner hides most of the assigned tall front."
+      "note": "The camera looks down the cross street. The left corner hides most of the assigned tall front.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "9e6fd679a0b4dd1871b17f132b1a7d44b251916a7701d666fd51a5bf45d1a187",
+        "note": "The upper pink wall rises behind the white corner. Foreground house hides the gate and garage again."
+      }
     },
     {
       "id": "0099364",
@@ -104468,7 +104503,12 @@
       "photo": "cdd7db4a80fec3f732986c955608465170a7a6fceec83679e5be5580fd5db6bf",
       "model": "9eb421afc74e374fc4658ab0f79977706d6a84fef67c4b920385f4973eb6a765",
       "finding": "partial",
-      "note": "A small blue bay and several tile caps on the left uphill row. Parked cars obscure the base."
+      "note": "A small blue bay and several tile caps on the left uphill row. Parked cars obscure the base.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "3bedf96726cbc15879cce282fb2bac11e775a8f5b251c04df462be75d36737f8",
+        "note": "A sliver of blue is visible through street trees. Cars and this low angle still prevent a direct comparison of the garage."
+      }
     },
     {
       "id": "0082971",
@@ -104482,7 +104522,12 @@
       "photo": "51d5237298f37d1d3ca25bf7f5ae0f09d365ff42a00722b45879e65d8dcc255f",
       "model": "f7ba3e140413f891f6e3bc2c98a608f686cbabba17bf622b2ea0b51a83a8cc23",
       "finding": "mismatch",
-      "note": "The broad peach window and diamond garage panels below it sit between a green and a blue projection. The modeled upper window is split and the drive is missing."
+      "note": "The broad peach window and diamond garage panels below it sit between a green and a blue projection. The modeled upper window is split and the drive is missing.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "1d301bcd4aaf9e587ee1f2e0e6466b349ff6c3379d00b2c78d36d92588b247f2",
+        "note": "Peach window now has both jambs and a distinct drive. A vehicle hides the lower door in this photograph."
+      }
     },
     {
       "id": "0091906",
@@ -104496,7 +104541,12 @@
       "photo": "7a2615ba8e401ef5372fae0f83fcbfc87739b32a3e6132ac1a7fee15ae85cc02",
       "model": "16fe61ad926205e8df9dcd2bf623aa153595729bd06a5be4177b82497bc8f7b9",
       "finding": "obscured",
-      "note": "The near white corner and opposite low side wall frame the crossing. The tall pink house beyond the corner is still hidden."
+      "note": "The near white corner and opposite low side wall frame the crossing. The tall pink house beyond the corner is still hidden.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "07ab603968fa783b71882eed0de9144d23557ab693d2e72cebb664c4e22a38f1",
+        "note": "The white house and side garage again screen the taller rose facade. Only its upper outline is visible."
+      }
     },
     {
       "id": "0099364",
@@ -104510,7 +104560,12 @@
       "photo": "856b51e7e3919626560ad972146edd3dab000a3be235ce79a286c15fc8428835",
       "model": "13032d8883d7d248d8c322f8547f3a249d5aa3de6d5b7a95b58255cff866e8a6",
       "finding": "obscured",
-      "note": "Warning from the opposite approach. A car blocks much of the nearest wall and the target bay is outside this view."
+      "note": "Warning from the opposite approach. A car blocks much of the nearest wall and the target bay is outside this view.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "0c6793e450cfe3102ea097cc1969428d0c247ef501193b6c34c70c06d527c368",
+        "note": "Alignment warning. The white corner screens the bow in this view, so the blue facade cannot be compared."
+      }
     },
     {
       "id": "0082971",
@@ -104524,7 +104579,12 @@
       "photo": "ec830c479a3804563f4dc744cc1771c27a4adcf0bf48bd827c879f033f572949",
       "model": "84cffd5b410c155ab7317bf73ad76d2080527b8a2fdb96e538f260b4a31d1f9d",
       "finding": "partial",
-      "note": "Pale projecting windows along the right row beyond a pink stair. The nearest parked vehicles hide the garage level."
+      "note": "Pale projecting windows along the right row beyond a pink stair. The nearest parked vehicles hide the garage level.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "0f53d926601d8b1c6158907c3ee3e1d9d26327cde79fe947d96f32b424d8b245",
+        "note": "End of the peach projection visible beyond the blue neighbor on right. Parked cars and the acute angle leave the garage hard to compare."
+      }
     },
     {
       "id": "0170732",
@@ -104944,7 +105004,12 @@
       "photo": "7327feb55d7a2961783391f647907b6b6d61ddc5d92a4eab5ecf8c5687a19d8b",
       "model": "95f91b641d495aae79da2ad625db3c482775d359d4cf64dbc67b6ebcc9792045",
       "finding": "mismatch",
-      "note": "A peaked white bay holds a tall dark arch above an entrance behind red posts. The game row has a straight cornice and square panes by a tree."
+      "note": "A peaked white bay holds a tall dark arch above an entrance behind red posts. The game row has a straight cornice and square panes by a tree.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "e4a9abdc216a614fe06e3c74710ee96118c27f12441c3ee4cf028b122e0f9abe",
+        "note": "The gabled arch, garage and brick piers now sit together on the right. Stair run and ornate gate differ from the photograph."
+      }
     },
     {
       "id": "0058461",
@@ -105420,7 +105485,12 @@
       "photo": "506a40f0b3c0dae98b8b988c2d3710ab15c6de991d960b4ca473f5f328ef9fca",
       "model": "3dc4d76aeae36455e1ec480846f76bf898eec11667d1dd59fafa8b6dedecded5",
       "finding": "mismatch",
-      "note": "Green corner house has a small hipped roof and separate bays. The game image stretches across the adjoining pale stair and window."
+      "note": "Green corner house has a small hipped roof and separate bays. The game image stretches across the adjoining pale stair and window.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "0f9465999a00a6aee8f86a0d99509acff523905432f25b26b112f7804f81b27b",
+        "note": "Green siding and a projecting left bay meet the peach staircase instead of a shared image. Loft and hedge silhouettes are approximate."
+      }
     },
     {
       "id": "0082622",
@@ -105462,7 +105532,12 @@
       "photo": "c53a2c80d6435141faa6947be3e1f9772210241af88d7aa4815864838f10f0d2",
       "model": "426030718710a081f12475f4b95062bc54a05c0e0dfe056ea87260370461234b",
       "finding": "mismatch",
-      "note": "The white corner beyond the blue arched bay has a wide ladder and separate door by the hedge. The wall image merges both houses and has an irregular patch behind game trees."
+      "note": "The white corner beyond the blue arched bay has a wide ladder and separate door by the hedge. The wall image merges both houses and has an irregular patch behind game trees.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "f795e42a7baa145da7d1fb83e080f238932dac1655a2de087756b54fc5865f6c",
+        "note": "White siding, second entrance and brown garage separate from the blue bow. The tree projects farther left in this render."
+      }
     },
     {
       "id": "0079323",
@@ -106008,7 +106083,12 @@
       "photo": "2334c476dc3b1daf2278a1a9aae429acca24a514698d32cba3ad6c26e044c146",
       "model": "e546e9b7397340ceed8ad9b77c98061c9cb43142ea479d947e7db1fbdc3b088e",
       "finding": "partial",
-      "note": "Cropped profile of a pale wall and upper window beyond a parked car. The nearest side is cut off and the lower entry is in shadow."
+      "note": "Cropped profile of a pale wall and upper window beyond a parked car. The nearest side is cut off and the lower entry is in shadow.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "d1c3e80d0bb383abb168ffb399e1b65a7235404f7a0ff8dd55eb7934f34f6d80",
+        "note": "The white side and chimney are visible beyond trees. This angle is too oblique to verify the gate or stair."
+      }
     },
     {
       "id": "0099278",
@@ -106092,7 +106172,12 @@
       "photo": "51452fe96b7a1deb28938e00cda639403359db217a477df0d0179e1f9849a27e",
       "model": "80dc75f09ba7c20052bff1d793d4f69edc61e71f2793c9d8435064335ecf7bbe",
       "finding": "partial",
-      "note": "A pale green projecting corner across the intersection. The side garage and narrow bay are difficult to separate at this distance."
+      "note": "A pale green projecting corner across the intersection. The side garage and narrow bay are difficult to separate at this distance.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "85b3818e6f30679e2d000225ee911f97cfdc02a9ae560bf0b2b91b24e52bfade",
+        "note": "The side garage and green projections follow the corner. The upper setback is a plainer block and the side openings are estimates."
+      }
     },
     {
       "id": "0092633",
@@ -106120,7 +106205,12 @@
       "photo": "2daa9fc9f31a6a84b60464f8a8e78e3a1f2f39e2ac0146e8e77404cd851d995b",
       "model": "4982759448e1d07f0ace7f3d7a52b413c8ef8496455077c55bdbbf0a23b55e88",
       "finding": "mismatch",
-      "note": "The white corner has a separate ground door, a ladder and a garage beside the blue bay. Game clips off the white side and inserts a large tan patch over the blue facade."
+      "note": "The white corner has a separate ground door, a ladder and a garage beside the blue bay. Game clips off the white side and inserts a large tan patch over the blue facade.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "2bfe12d9f8f5a2bf3a64b5c2bdfdcef73b0105766180445f2e14d9a00a64b324",
+        "note": "The brown door, horizontal boards and red path are visible together. The projecting rail differs from the construction-era photograph."
+      }
     },
     {
       "id": "0079323",
@@ -106358,7 +106448,12 @@
       "photo": "acb9829882c7707afba3da8cbe752d0640232e39b138e98df00792945fdbcaa7",
       "model": "eae1a7db858292f924fbcf01c54a3dd661a05c893566a5aba4bc3f3198f687da",
       "finding": "partial",
-      "note": "Pale upper projection with dark shutters near the right crop, followed by a gray side and more projecting bays. Bushes screen the lower wall."
+      "note": "Pale upper projection with dark shutters near the right crop, followed by a gray side and more projecting bays. Bushes screen the lower wall.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "2fa2bafb9a8e5ff6c3fb932873c642c737b11c5b582ddbfb9c5177bf49c06b6a",
+        "note": "The pale side is still partly hidden behind rendered trees and the near neighbor. Front arch falls outside the usable field."
+      }
     },
     {
       "id": "0091983",
@@ -106498,7 +106593,12 @@
       "photo": "e3ec0ea1363a160c4fec3cc866ee6ffa252b1522e3a4fe092af8a4f375b7d851",
       "model": "7bbefb81e7e046d65ee3c06139e22c5ccce92717de2956a427d65b93a01eedd9",
       "finding": "partial",
-      "note": "Light green corner and sharply angled upstairs bay at the far crossing beyond a red car. The garage-level openings are distant."
+      "note": "Light green corner and sharply angled upstairs bay at the far crossing beyond a red car. The garage-level openings are distant.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "940aa73b8c6cd85046828da8d06924455fd0ce99a2cb926e41fcc14ff4bd927c",
+        "note": "The stepped green roof and side garage are visible beyond the crosswalk, but the red car screens much of the photographed base."
+      }
     },
     {
       "id": "0092633",
@@ -106526,7 +106626,12 @@
       "photo": "2525443b9dd36fdf634cf1446024937fe9c2c641f8a5389fe0f76ca7b0b6299c",
       "model": "6562c7bd238058db0692a94937603fa43254c7a9d465829c5c0433da00de1e5b",
       "finding": "obscured",
-      "note": "Alignment warning from across a wide intersection. The nearest right corner falls against the edge of the photograph."
+      "note": "Alignment warning from across a wide intersection. The nearest right corner falls against the edge of the photograph.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "fd9184c4044e20e4eaf1eba9ace95b8a75d5b38a61498ea040c3929a28c32df0",
+        "note": "Alignment warning persists across the intersection. White siding and hedge show in game but the photo mostly shows the opposite row."
+      }
     },
     {
       "id": "0079323",
@@ -106778,7 +106883,12 @@
       "photo": "cdb52975a67a691175365d86b7aeffbc6e6488ef516657d53bc6824e4d675831",
       "model": "897e83c84c059d560fa219b45e5ee77bb13df3142a0b05b7429c05368a027854",
       "finding": "partial",
-      "note": "Low light end across the junction on the left, its side openings just visible. The garage lies around the corner outside this view."
+      "note": "Low light end across the junction on the left, its side openings just visible. The garage lies around the corner outside this view.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "0a4ad83a094a9e912a515ac2650d387d547ba7fdf8105392532e6cea324ea684",
+        "note": "Across the crossing, chimney, side garage and tiled bay are visible. The window spacing and side landing remain approximate."
+      }
     },
     {
       "id": "0091983",
@@ -106904,7 +107014,12 @@
       "photo": "c47d8f45982c0e9e411245e0dbc3782216ff2f92b3ce3c6d4644d3c2e961e122",
       "model": "8ab72970d303c7aefb51224d3f51cda50489710797fd27986f94882e80d921cf",
       "finding": "mismatch",
-      "note": "The green projecting corner and the peach garage with a broad dark window are separate houses. The model puts halves of both on a single narrow wall."
+      "note": "The green projecting corner and the peach garage with a broad dark window are separate houses. The model puts halves of both on a single narrow wall.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "4a03a3a759835eecf5f01999ca38b3cbbef4f670f036185551b2579a634860c2",
+        "note": "The green corner and the peach garage now have separate frontage and the stair sits between them. The roof slopes are simplified."
+      }
     },
     {
       "id": "0092633",
@@ -106932,7 +107047,12 @@
       "photo": "b525d64f6534a2097956fb2a37145094a63436723266ea802c03ca1143d44a67",
       "model": "e4a2fc58b6ecf08c96144d09c1ebd4733a143a8de3fbb5831392c1c675345906",
       "finding": "partial",
-      "note": "Pale and blue upper bays repeat beyond two tile caps along the left row. Cars and the oblique view conceal the lower wall."
+      "note": "Pale and blue upper bays repeat beyond two tile caps along the left row. Cars and the oblique view conceal the lower wall.",
+      "recheck": {
+        "revision": "rivera-2",
+        "model": "c1ea7f0f4f4260bd48fee1f75e90f1fec2319b6383d05185ef438b938fada83d",
+        "note": "White end visible past trees along the left. Bay edge and garage partly hidden from this uphill view."
+      }
     },
     {
       "id": "0079323",

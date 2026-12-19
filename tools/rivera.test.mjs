@@ -84,3 +84,72 @@ test('Each Rivera tour house has a new render for every inspected street angle',
     assert.ok(views.every((e) => e.recheck.note.trim() && e.recheck.model !== e.model))
   }
 })
+
+const crossings = [
+  // footprint, facade endpoints, garage center, clear approach length
+  ['0100798', 0, 1, 5.56, 6.3],
+  ['0091906', 0, 1, 5.33, 7.2],
+  ['0071640', 1, 2, 3.61, 6.3],
+  ['0082971', 8, 11, 3.65, 5.9],
+  ['0100596', 0, 1, 2.12, 8.3],
+  ['0099364', 0, 2, 3.19, 8.8],
+]
+
+test('Paired houses at 27th and 31st have separate upper rooms and clear driveways', async () => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  try {
+    const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
+    const { riveraCrossStreet, riveraTree } = await server.ssrLoadModule('/src/riveraCrossings.ts')
+    const lots = ['-30_15', '-31_15', '-32_15'].flatMap((key) => JSON.parse(readFileSync('public/world/' + key + '.json')).b)
+    const { grid } = JSON.parse(readFileSync('public/world/index.json'))
+    const samples = readFileSync('public/world/relief.bin')
+    const terrain = new Elevation(grid, Float32Array.from(new Int16Array(samples.buffer, samples.byteOffset, samples.length / 2), (x) => x / 100))
+    const b = new Batch(terrain, {})
+    const parts = []
+    for (const [id] of crossings) {
+      const lot = lots.find((v) => v.id === id)
+      const before = structuredClone(lot)
+      const near = riveraCrossStreet(b, lot, true)
+      assert.deepEqual(near, riveraCrossStreet(b, lot, false))
+      assert.deepEqual(lot, before)
+      assert.equal(riveraCrossStreet(b, { ...lot, p: lot.p.slice(1) }, true), undefined)
+      before.p[0][0] += 1
+      assert.equal(riveraCrossStreet(b, before, true), undefined)
+      assert.ok(near.some((v) => v.base > lot.base + 2 && v.top > lot.base + 5), id)
+      for (const v of near) assert.ok(v.p.flat().every(Number.isFinite) && v.top > v.base, id)
+      parts.push(...near)
+    }
+    assert.equal(riveraTree(-7359.5, 3972.5), false)
+    assert.equal(riveraTree(-7736.2, 3931.9), false)
+    assert.equal(riveraTree(-7736, 3936), true)
+    for (const [id, i, j, center, depth] of [...crossings, ['0100798', 1, 2, 8.56, 6.24]]) {
+      const { p } = lots.find((v) => v.id === id)
+      const w = new Wall(b, ...p[i], ...p[j])
+      for (const u of [center - 1, center, center + 1]) {
+        for (let d = -0.1; d < depth; d += 0.2) {
+          const [x, , z] = w.pt(u, 0, d)
+          const h = terrain.at(x, z) + 1.45
+          const solid = parts.some((v) => v.base < h && h < v.top && contains(v.p, x, z))
+          assert.equal(solid, d < 0, id + ' at ' + u + ', ' + d)
+        }
+      }
+    }
+    for (const { xyz } of b.surfaces.values()) assert.ok(xyz.every(Number.isFinite))
+    for (const { matrices } of b.instances.values()) assert.ok(matrices.every(Number.isFinite))
+  } finally {
+    await server.close()
+  }
+})
+
+test('The six houses at 27th and 31st have a follow-up render for each original angle', () => {
+  const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+  for (const [id] of crossings) {
+    const views = entries.filter((e) => e.id === id && e.recheck?.revision === 'rivera-2')
+    assert.deepEqual(views.map((e) => e.angle).sort(), [0, 1, 2, 3], id)
+    assert.ok(views.every((e) => e.recheck.note.trim() && e.recheck.model !== e.model))
+  }
+})
