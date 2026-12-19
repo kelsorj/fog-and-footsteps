@@ -16,6 +16,7 @@ import { fitsRoof, pitchedRoof, setFlatRoof, type RoofProfile } from './roofProf
 import { parcelFront } from './parcelFront'
 import { noriegaArcade } from './noriegaShops'
 import { shopWall, storefront } from './shopfront'
+import { paintSample, wallTone, type WallPaint } from './wallTones'
 import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
 import { terminalOpenings } from './unityLayout'
@@ -489,6 +490,7 @@ function architecture(
   world: Walker,
   entry: Loaded,
   tones: Uint32Array,
+  paint: WallPaint[string] | undefined,
   frontage: number,
   retail: number,
   stories: number,
@@ -629,6 +631,9 @@ function architecture(
   const layout = near && !persistent && clearance && residence
     ? streetEntry(batch, residence, p, top, stories, clearance, id) : undefined
   const color = choose([0xced9d4, 0xe9d6b9, 0xf4ead9, 0xecd7c6, 0xacc2c2, 0xdec38d, 0xe7e0d4, 0xd8b7b3], r)
+  const sample = !persistent && paintSample(item, paint?.[id])
+  const plaster = sample ? wallTone(sample, true) : color
+  const farColor = sample ? wallTone(sample, false) : color
   const trim = choose([0xfff5df, 0xeae6d9, 0x485864, 0xeee5d4], r)
   if (near && !persistent) {
     const peak = shape ? top + Math.max(...shape.points.map((v) => v[1])) : top
@@ -637,7 +642,7 @@ function architecture(
   if (id === '0000139') return marketFront(batch, { ...item, base, top })
   if (!persistent) {
     const tone = roofTone(tones, id, choose([0xaba69d, 0xd5d0c7, 0x918c84], r))
-    if (shape) pitchedRoof(batch, shape, tone, color, trim)
+    if (shape) pitchedRoof(batch, shape, tone, plaster, trim)
     else roof(batch, p, top, tone, 'roof')
   }
   for (let i = 0; i < p.length; i++) {
@@ -674,7 +679,7 @@ function architecture(
     if (!mapped && (!near || height > 32 || l < 2)) {
       w.face(
         height > 32 ? 'office1' : 'distant',
-        color,
+        farColor,
         0,
         base,
         l,
@@ -686,7 +691,7 @@ function architecture(
       continue
     }
     const floor = batch.at((a[0] + end[0]) / 2, (a[1] + end[1]) / 2)
-    if (!persistent) w.face('stucco', color, 0, base, l, h, 0, [0, 0, l / 5, h / 5], 0.6)
+    if (!persistent) w.face('stucco', plaster, 0, base, l, h, 0, [0, 0, l / 5, h / 5], 0.6)
     if (!persistent) w.ledge(trim, l / 2, top - 0.16, l + 0.08, 0.32, 0.25)
     if (mapped) {
       // Preserve the photographed extent without stretching it over a rooftop.
@@ -699,7 +704,7 @@ function architecture(
       if (photo.cut && !entryBelowCrop(w, name, photo.photo, base, start)) {
         w.face(
           'stucco',
-          color,
+          plaster,
           0,
           photo.bottom,
           l,
@@ -837,6 +842,7 @@ export class CityWorld {
   private roofProfiles: Record<string, RoofProfile> = {}
   private flatRoofs: Record<string, number[]> = {}
   private stories: Uint32Array = new Uint32Array()
+  private paint: WallPaint = {}
   private tones: Uint32Array = new Uint32Array()
   private clearance: Uint32Array = new Uint32Array()
   private wide = false
@@ -865,7 +871,8 @@ export class CityWorld {
     ] = await Promise.all([
       read<Info>('index'),
       fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
-      loadWalls().catch(() => ({
+      loadWalls(undefined, true).catch(() => ({
+        paint: {} as WallPaint,
         catalog: {} as Pack,
         revision: undefined,
       })),
@@ -905,6 +912,7 @@ export class CityWorld {
     )
     world.clearance = clearance
     world.tones = tones
+    world.paint = photos.paint
     world.uses = uses
     world.shops = shops
     world.stories = stories
@@ -1134,14 +1142,17 @@ export class CityWorld {
   async refreshPhotos() {
     const state = await readWallState()
     if (state.revision === this.revision) return false
-    const next = await loadWalls(state)
+    const next = await loadWalls(state, true)
+    const oldPaint = this.paint
+    this.paint = next.paint
     const old = this.photos
     this.photos = next.catalog
     this.revision = next.revision
     for (const [key, entry] of [...this.loaded]) {
-      if (!entry.near || JSON.stringify(old[key]) === JSON.stringify(next.catalog[key])) continue
+      const samePaint = JSON.stringify(oldPaint[key]) === JSON.stringify(next.paint[key])
+      if (samePaint && (!entry.near || JSON.stringify(old[key]) === JSON.stringify(next.catalog[key]))) continue
       this.remove(key)
-      this.install(key, entry.data, true)
+      this.install(key, entry.data, entry.near)
     }
     return true
   }
@@ -1296,6 +1307,7 @@ export class CityWorld {
           this.player,
           block,
           this.tones,
+          this.paint[key],
           lookup(this.uses, item.id),
           near ? lookup(this.shops, item.id) : 0,
           lookup(this.stories, item.id),

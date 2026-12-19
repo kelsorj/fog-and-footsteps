@@ -1,3 +1,4 @@
+import { addSwatch, loadSwatches, type WallPaint } from './wallTones'
 import type { Mask } from './vehicleMasks'
 import { palaceLots } from './palaceSite'
 import { replacesFacade } from './skylineSite'
@@ -92,7 +93,7 @@ async function readAudit(
 
 export type WallState = Awaited<ReturnType<typeof readWallState>>
 
-export async function loadWalls(state?: WallState) {
+export async function loadWalls(state?: WallState, includePaint = false) {
   const [survey, { reviewed, marker, revision }] = await Promise.all([
     fetch('./world/photos.json', { cache: 'no-cache' }).then((r) => {
       if (!r.ok) throw Error('Missing photo catalog')
@@ -100,7 +101,11 @@ export async function loadWalls(state?: WallState) {
     }),
     state ?? readWallState(),
   ])
-  const report = await readAudit(marker, survey)
+  const [report, samples] = await Promise.all([
+    readAudit(marker, survey),
+    includePaint ? loadSwatches(marker) : undefined,
+  ])
+  const paint: WallPaint = {}
   const catalog: Pack = survey.catalog
   const held = new Map<string, Held>()
   for (const [blockKey, faces] of Object.entries(catalog)) {
@@ -122,6 +127,7 @@ export async function loadWalls(state?: WallState) {
         delete faces[key]
         continue
       }
+      if (samples && report) addSwatch(paint, blockKey, id, edge, face, samples, report, reviewed.excluded)
       if (!rule && !reviewed.excluded[key]?.includes(face.photo)) continue
       const entry: Held = held.get(id) ?? { blockKey, p: [face.a, face.b], edges: [], reasons: [] }
       entry.edges.push(Number(edge))
@@ -135,6 +141,7 @@ export async function loadWalls(state?: WallState) {
     Object.assign((catalog[tile] ??= {}), faces)
   return {
     catalog,
+    paint,
     held,
     revision,
     audited: !!report,

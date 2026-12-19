@@ -117,10 +117,10 @@ export class Batch {
     m.rgb.push(...r, ...r, ...r)
     m.index.push(i, i + 1, i + 2)
   }
-  quad(key: string, c: number, a: V, b: V, d: V, e: V, uv: Rect = full, shade = 1) {
+  quad(key: string, c: number | V, a: V, b: V, d: V, e: V, uv: Rect = full, shade = 1) {
     const m = this.surface(key),
       i = m.xyz.length / 3,
-      r = rgb(c)
+      r = typeof c === 'number' ? rgb(c) : c
     m.xyz.push(...a, ...b, ...d, ...e)
     const [u, v, s, t] = uv
     m.uv.push(u, v, s, v, s, t, u, t)
@@ -213,7 +213,7 @@ export class Wall {
   pt(u: number, y: number, out = 0): V {
     return [this.x + this.dx * u - this.dz * out, y, this.z + this.dz * u + this.dx * out]
   }
-  face(k: string, c: number, u: number, y: number, w: number, h: number, out = 0, uv?: Rect, shade = 1) {
+  face(k: string, c: number | V, u: number, y: number, w: number, h: number, out = 0, uv?: Rect, shade = 1) {
     this.b.quad(
       k,
       c,

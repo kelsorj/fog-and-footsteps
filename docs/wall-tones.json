@@ -1,0 +1,13 @@
+{
+  "revision": "1797628783228181608",
+  "audit": "0ff23713b280526613b54d3d5d58de52c6b2d4df2a531dae9eda6a961fe82473",
+  "panels": 103893,
+  "checked": 23341,
+  "measured": 13896,
+  "kind": {
+    "full": 9920,
+    "fragment": 3976
+  },
+  "buildings": 12801,
+  "medianStripDifference": 1.33
+}

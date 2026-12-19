@@ -8,6 +8,8 @@ const digest = (data) => createHash('sha256').update(data).digest('hex')
 test('Misplaced vehicle, dumpster, storefront and street sign photos stay excluded on their reviewed walls', () => {
   const { excluded } = JSON.parse(readFileSync('public/facades/reviewed/reviewed.json'))
   for (const [wall, photo] of [
+    ['0113108-8', '497121308142148'],
+    ['0082351-7', '1089714184883807'],
     ['0019263-0', '889345762220679'],
     ['0012745-2', '655191439595778'],
     ['0011162-14', '457357349814344'],
