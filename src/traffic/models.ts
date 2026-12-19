@@ -190,7 +190,7 @@ export class StreetTraffic {
           z = track.z
           dx = track.dx
           dz = track.dz
-        } else if (!air) {
+        } else if (!air && !s.road) {
           const lane = cable || s.kind === 'tram' ? 1.75 : rail ? 2.25 : 1.46
           x -= dz * lane
           z += dx * lane
@@ -228,11 +228,16 @@ export class StreetTraffic {
         }
         actor.sample = s
         actor.mesh.userData.underground = below
+        actor.mesh.userData.road = s.road
         actor.mesh.userData.source = s.source
         const span = rail ? size * 0.4 : 3
-        const front = this.walker.at(x + dx * span, z + dz * span),
-          back = this.walker.at(x - dx * span, z - dz * span)
-        const slope = air ? (s.climb ?? 0) / Math.max(s.speed, 1) : below ? 0 : (front - back) / (span * 2)
+        const front = s.road?.height ?? this.walker.at(x + dx * span, z + dz * span),
+          back = s.road?.height ?? this.walker.at(x - dx * span, z - dz * span)
+        const slope = air
+          ? (s.climb ?? 0) / Math.max(s.speed, 1)
+          : below
+            ? 0
+            : (s.road?.slope ?? (front - back) / (span * 2))
         const elevation = below ? this.walker.at(s.x, s.z) - depth : (front + back) / 2 + 0.012
         actor.target.set(x, air ? s.altitude! : elevation, z)
         actor.rotation

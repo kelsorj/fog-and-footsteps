@@ -1,3 +1,4 @@
+import { alignPresidioBuses } from './traffic/presidio'
 import { griffithGround } from './griffith'
 import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
 import { zephyr } from './zephyr'
@@ -248,7 +249,7 @@ export class Relief extends Elevation {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
     if (x > -8490 && x < -8410 && z > 3210 && z < 3245) return libraryGrade(x, z, h)
-    if (this.parkway && x > -4690 && x < -3680 && z > -1910 && z < -1710)
+    if (this.parkway && x > -4690 && x < -3645 && z > -1910 && z < -1710)
       return this.parkway.grade(x, z, h)
     if (x > -5280 && x < -5140 && z > -1320 && z < -860) return portalGrade(x, z, h)
     if (onNoriega(x, z)) return noriega.height(x, z, h)
@@ -1108,7 +1109,7 @@ export class CityWorld {
   ) {
     this.cores = cores
     this.known = new Set(info.tiles)
-    const tunnels = new ParkwayTunnels(streetData.parkwayTunnels)
+    const tunnels = new ParkwayTunnels(streetData.parkwayTunnels,streetData.parkway)
     this.terrain = new Relief(info.grid, relief, player.terrain, tunnels)
     this.waterfront = new Waterfront(scene, this.terrain, finish, waterfront, player)
     gradeTelegraphHill(this.terrain)
@@ -1123,6 +1124,7 @@ export class CityWorld {
     gradeHallidie(this.terrain)
     gradeKezar(this.terrain)
     buildKezar(scene, this.terrain, finish, player)
+    alignPresidioBuses(net.tables.muni, streetData, (x, z) => this.terrain.at(x, z))
     this.streets = new StreetDetail(streetData, net.atlas)
     gradeSummit(this.terrain, streetData.summit)
     landscapes.planting = parkTrees(planting, landscapes.planting.concat(spaces.trees))

@@ -247,6 +247,8 @@ Open the stops below with the local game running on port 5175. The [road generat
 
 The [street tests](../tools/street-detail.test.mjs) check route joins, grades, crossings and surface paint. The [browser tests](../tools/check-presidio.mjs) walk through MacArthur in both directions and check the center and both outer lanes of the US 101 bores and exit. They also compare the viaduct mesh with the valley floor.
 
+The [28 and 91 alignments](../src/traffic/presidio.ts) use the same roadway elevations for scheduled trips and matched 511 reports. The 28 serves the bridge lot and returns through the toll plaza underpass. The 91 takes the loop or the Marina exit. The [transit tests](../tools/traffic.test.mjs) check both bearings where the 28 crosses itself and verify that the bus still reaches each stop within two metres of its previous timetable position. A report without a matching trip can still lack a reliable road level.
+
 ### Golden Gate toll plaza and Girard Road
 
 Open `/audit/index.html#parkway` for seven pairs of game views. Start in the [toll lanes](../public/audit/views/toll-lanes.jpg), then check the [lower crossing](../public/audit/views/toll-tunnel.jpg). The [Bridge District’s gantry project](https://www.goldengate.org/district/district-projects/toll-gantry/) and its [historic resources report](https://www.goldengate.org/assets/1/6/suicide-deterrent-historic-resources-evaluation-report.pdf#page=101) informed the canopy and booth design. The [patrol building](https://www.openstreetmap.org/way/112072211) and eight booths have their own footprints. The [walkway](https://www.openstreetmap.org/way/1525327158) passes beneath the building and toll lanes. The movement check follows the lower passage from both ends and tests the roadway above it.

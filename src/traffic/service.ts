@@ -22,11 +22,16 @@ export type Sample = AircraftIdentity & {
   distance?: number
   reportedSpeed?: number
   source: 'Schedule' | 'Prediction' | 'Position' | 'ADS-B'
+  road?: { height: number; slope: number; tunnel: boolean }
   altitude?: number
   climb?: number
   at?: number
 }
-export type Path = [number, number, number][]
+// Bus paths on stacked highways carry the road elevation and cover flag.
+export type Path = (
+  | [x: number, z: number, metres: number]
+  | [x: number, z: number, metres: number, height: number, tunnel: number]
+)[]
 type Pattern = [shape: string, route: string, destination: string, stops: string[], meters: number[]]
 type Trip = [id: string, service: number, pattern: number, start: number, times: number]
 type Calendar = [start: string, end: string, week: string, exceptions: Record<string, number>]
@@ -113,7 +118,12 @@ export function along(path: Path, d: number) {
     [u, v, b] = path[hi]
   const f = Math.min(1, Math.max(0, (d - a) / Math.max(0.001, b - a)))
   const len = Math.hypot(u - x, v - z) || 1
-  return { x: x + (u - x) * f, z: z + (v - z) * f, dx: (u - x) / len, dz: (v - z) / len }
+  const position = { x: x + (u - x) * f, z: z + (v - z) * f, dx: (u - x) / len, dz: (v - z) / len }
+  const y = path[lo][3],
+    h = path[hi][3]
+  if (y === undefined || h === undefined) return position
+  const road = { height: y + f * (h - y), slope: (h - y) / len, tunnel: !!(path[lo][4] && path[hi][4]) }
+  return { ...position, road }
 }
 // Orient the coach over its wheelbase. The short lateral jog to a station
 // coordinate (notably at Bayshore) is not a change of running direction.
@@ -149,7 +159,7 @@ export function carAlong(
   return mid
 }
 
-function onShape(path: Path, x: number, z: number) {
+function onShape(path: Path, x: number, z: number, dir?: { dx: number; dz: number }) {
   let best = Infinity,
     d = 0
   for (let i = 1; i < path.length; i++) {
@@ -158,7 +168,13 @@ function onShape(path: Path, x: number, z: number) {
       vx = qx - px,
       vz = qz - pz
     const f = Math.max(0, Math.min(1, ((x - px) * vx + (z - pz) * vz) / (vx * vx + vz * vz || 1)))
-    const error = (px + vx * f - x) ** 2 + (pz + vz * f - z) ** 2
+    let error = (px + vx * f - x) ** 2 + (pz + vz * f - z) ** 2
+    // The 28 traverses the same point on two decks. A northbound GPS
+    // fix must favor the underpass over the return leg from the plaza.
+    if (dir && path[i][3] !== undefined && error < 25 ** 2) {
+      const cosine = (vx * dir.dx + vz * dir.dz) / (Math.hypot(vx, vz) || 1)
+      error += 100 * (1 - Math.min(1, cosine))
+    }
     if (error < best) {
       best = error
       d = pd + (qd - pd) * f
@@ -350,7 +366,7 @@ export class Network {
     let velocity = age > 35 ? 0 : speed
     if (pattern && trip) {
       const path = s.shapes[pattern[0]],
-        offset = onShape(path, x, z)
+        offset = onShape(path, x, z, Number.isFinite(v.heading) ? dir : match)
       if (offset.best < 100 ** 2) {
         // Do not turn an explicit stop into motion as the report ages.
         const staged =

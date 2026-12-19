@@ -3,14 +3,25 @@ import { Batch, clamp, type Elevation, type Finish, type V } from './geometry'
 import type { Walker } from './physics'
 import type { ApproachRoad } from './westApproach'
 
-type Mouth = { x: number; z: number; floor: number; width: number; inward: number; slope: number }
+type Mouth = {
+  x: number
+  z: number
+  floor: number
+  width: number
+  inward: number
+  slope: number
+  girard?: number[]
+}
 const unit = (v: number) => clamp(v, 0, 1)
 
 // Both tunnel pairs run east-west in game coordinates. A common vertical
 // face across each mouth lets adjacent cells share the same terrain cut.
 export class ParkwayTunnels {
   readonly mouths: Mouth[] = []
-  constructor(readonly tubes: ApproachRoad[]) {
+  constructor(
+    readonly tubes: ApproachRoad[],
+    bridges: ApproachRoad[],
+  ) {
     for (const { points: p, fork } of tubes) {
       for (const [a, b] of [
         [p[0], p[1]],
@@ -18,7 +29,18 @@ export class ParkwayTunnels {
       ]) {
         if (fork && a === p[0]) continue
         const [x, z, floor, width] = a
-        this.mouths.push({ x, z, floor, width, inward: Math.sign(b[0] - x), slope: (b[1] - z) / (b[0] - x) })
+        const girard = bridges
+          .flatMap((r) => [r.points[0], r.points[r.points.length - 1]])
+          .find(([u, v]) => u > x && u - x < 80 && Math.abs(v - z) < 10)
+        this.mouths.push({
+          x,
+          z,
+          floor,
+          width,
+          girard,
+          inward: Math.sign(b[0] - x),
+          slope: (b[1] - z) / (b[0] - x),
+        })
       }
     }
   }
@@ -27,15 +49,28 @@ export class ParkwayTunnels {
       target = h
     for (const m of this.mouths) {
       const d = (x - m.x) * m.inward
+      // The three short eastern approaches rise from the portals to
+      // the Girard bridges. Interpolate directly between their abutments.
+      if (m.girard && d < 0) {
+        const [endX, endZ, endY] = m.girard
+        if (x > endX + 7) continue
+        const t = unit((x - m.x) / (endX - m.x))
+        const offset = Math.abs(z - m.z - (endZ - m.z) * t)
+        const blend = unit((m.width + 5 - offset) / 4.3) * unit((endX + 7 - x) / 7)
+        if (blend > weight) {
+          weight = blend
+          target = m.floor - 0.06 + (endY - m.floor - 0.045) * t
+        }
+        continue
+      }
       if (d < -24 || d > 68) continue
       const width = Math.abs(z - m.z - (x - m.x) * m.slope)
       const blend = unit((m.width + 5 - width) / 4.3) * unit((d + 24) / 8) * unit((68 - d) / 11)
       if (blend > weight) {
         weight = blend
-        // Only the eastern mouths meet painted surface streets.
-        // Elsewhere leave the graded approach below the separate deck.
+        // Western approaches have separate decks.
         const top = m.floor + 7.05
-        if (d < 0) target = m.x > -3800 ? m.floor - 0.06 : Math.min(h, m.floor - 0.25)
+        if (d < 0) target = Math.min(h, m.floor - 0.25)
         else target = top + Math.max(0, h - top) * unit(d / 12)
       }
     }

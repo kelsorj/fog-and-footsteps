@@ -96,7 +96,108 @@ export async function checkPresidio(page) {
     result.rise > 17 && result.levels.some((y) => Math.abs(y - result.h) < 0.1),
     JSON.stringify(result),
   )
+  await checkBuses(page)
   console.log(
     'Presidio Viaduct, park surface, MacArthur Tunnel, Battery, Main Post and Girard exit walks passed.',
   )
+}
+
+async function checkBuses(page) {
+  const { runs, traces } = await page.evaluate(async () => {
+    const { along } = await import('/src/traffic/service.ts')
+    const { traffic, city } = demo
+    const street = traffic.street
+    const { shapes } = traffic.net.tables.muni
+    const { elevations } = await import('/tools/park-ray.ts')
+    const runs = []
+    for (const shape of [2802, 2808, 2856, 9101, 9150]) {
+      const path = shapes[shape]
+      let maxGrade = 0,
+        entries = 0,
+        covered = false
+      for (let j = 1; j < path.length; j++) {
+        const loc = along(path, (path[j - 1][2] + path[j][2]) / 2)
+        if (loc.road?.tunnel && !covered) entries++
+        covered = !!loc.road?.tunnel
+        if (loc.road) maxGrade = Math.max(maxGrade, Math.abs(loc.road.slope))
+      }
+      runs.push({ shape, maxGrade, entries })
+    }
+    const traces = []
+    const previous = street.focus
+    try {
+      // Exercise the rendered actor, including its physical collider.
+      for (const [shape, x, z, under, tube] of [
+        [2808, -5217, -1093, false, true],
+        [2856, -5208, -1093, false, true],
+        [2856, -5045, -2028, true, false],
+        [2856, -5045, -2028, false, false],
+        [9150, -5163, -2107, true, false],
+        [9101, -4501, -1792, false, true],
+        [9150, -3870, -1859, false, true],
+      ]) {
+        const path = shapes[shape]
+        // The 28 crosses this location twice, on different levels
+        // before and after its stop at the bridge parking lot.
+        const lot = path.findIndex(([x, z]) => z < -2550 && x < -5300)
+        const leg = x === -5045 ? (under ? path.slice(0, lot) : path.slice(lot)) : path
+        const nearest = leg.reduce((a, b) =>
+          Math.hypot(b[0] - x, b[1] - z) < Math.hypot(a[0] - x, a[1] - z) ? b : a,
+        )
+        const loc = along(path, nearest[2] + 0.25)
+        const id = 'presidio-test'
+        street.focus = id
+        street.set(
+          [
+            {
+              id,
+              kind: 'bus',
+              route: String(shape).slice(0, 2),
+              source: 'Schedule',
+              speed: 0,
+              destination: '',
+              next: '',
+              ...loc,
+            },
+          ],
+          true,
+        )
+        street.tick(0)
+        const actor = street.active.get(id)
+        const pos = actor.mesh.position
+        const group = city.getObjectByName(x > -4650 ? 'Presidio Parkway portals' : 'Golden Gate approaches')
+        const heights = elevations(group, pos.x, pos.z)
+        traces.push({
+          shape,
+          under,
+          tube,
+          tunnel: !!actor.mesh.userData.road?.tunnel,
+          shell: street.tunnelMesh.visible,
+          height: pos.y,
+          heights,
+          distance: Math.hypot(x - pos.x, z - pos.z),
+          body: actor.collider.translation().y,
+        })
+      }
+    } finally {
+      street.focus = previous
+      street.set(traffic.samples, true)
+    }
+    return { runs, traces }
+  })
+  for (const run of runs) {
+    assert.equal(run.entries, run.shape < 3000 ? 4 : 3, JSON.stringify(run))
+    assert.ok(run.maxGrade < 0.115, JSON.stringify(run))
+  }
+  for (const p of traces) {
+    assert.ok(p.distance < 9 && p.tube === p.tunnel && !p.shell, JSON.stringify(p))
+    assert.ok(Math.abs(p.body - p.height - 1.57) < 0.01, JSON.stringify(p))
+    assert.ok(
+      p.heights.some((h) => Math.abs(h - p.height) < 0.15),
+      JSON.stringify(p),
+    )
+    if (p.under) assert.ok(Math.max(...p.heights) - p.height > 5, JSON.stringify(p))
+    if (!p.under && !p.tube) assert.ok(p.height - Math.min(...p.heights) > 5, JSON.stringify(p))
+  }
+  console.log('28 and 91 buses follow the lower ramps, viaducts and physical tunnel floors.')
 }

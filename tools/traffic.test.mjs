@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs'
 import gtfs from 'gtfs-realtime-bindings'
 import { flights, positions, predictions, sources } from '../server/feeds.mjs'
 import { Network, advanceOnRoute, along, serviceDay, runs, project } from '../src/traffic/service.ts'
+import { alignPresidioBuses } from '../src/traffic/presidio.ts'
 import { details, headsign } from '../src/traffic/details.ts'
 
 const { FeedMessage } = gtfs.transit_realtime
@@ -350,4 +351,48 @@ test('terminals, short turns, and train numbers are formatted without losing sta
     headsign({ kind: 'bus', route: '38R', routeName: 'GEARY RAPID', destination: 'GEARY RAPID' }).detail,
     '',
   )
+})
+
+test('Presidio buses use the tunnels without moving stops or rerouting short turns', () => {
+  const muni = structuredClone(archive.muni)
+  const roads = JSON.parse(readFileSync('public/world/street-detail.json'))
+  alignPresidioBuses(muni, roads, () => 2.6)
+  for (const [id, route, , stops, meters] of muni.patterns) {
+    if (!['28', '91'].includes(route)) continue
+    const path = muni.shapes[id],
+      original = archive.muni.shapes[id]
+    if (!['2808', '2802', '2856', '9101', '9150'].includes(id)) {
+      assert.deepEqual(path, original)
+      continue
+    }
+    for (let i = 1; i < path.length; i++) {
+      if (path[i][3] === undefined) continue
+      assert.ok(path[i][2] > path[i - 1][2])
+      assert.ok(Number.isFinite(path[i][3]))
+    }
+    for (let j = 0; j < stops.length; j++) {
+      const a = along(original, meters[j]),
+        b = along(path, meters[j])
+      assert.ok(Math.hypot(a.x - b.x, a.z - b.z) < 2, JSON.stringify([id, muni.stops[stops[j]], a, b]))
+    }
+    const mid = path.find(([, z, , h, t]) => t && h > 60 && Math.abs(z + 1093) < 4)
+    assert.ok(mid && mid[3] > 69 && mid[3] < 71, id)
+  }
+})
+
+test('the 28 uses the correct deck for both 511 bearings at the same coordinates', () => {
+  const muni = structuredClone(archive.muni)
+  alignPresidioBuses(muni, JSON.parse(readFileSync('public/world/street-detail.json')), () => 2.6)
+  const n = new Network({ ...archive, muni }, atlas)
+  const [trip] = muni.trips.find((t) => muni.patterns[t[2]][0] === '2856')
+  const fix = { trip, id: 'test28', route: '28', lat: 37.80294823, lon: -122.46937758, speed: 11, at: when }
+  const atHeading = (heading) => {
+    n.feeds.muni = { timestamp: when, vehicles: [{ ...fix, heading }] }
+    return n.sample(when).find((s) => s.vehicleId === 'test28')
+  }
+  const lower = atHeading(0),
+    upper = atHeading(110)
+  assert.ok(lower.dz < -0.9 && Math.abs(lower.road.height - 36.3) < 0.25)
+  assert.ok(upper.dx > 0.78 && Math.abs(upper.road.height - 44.4) < 0.25)
+  assert.ok(upper.distance - lower.distance > 1000)
 })

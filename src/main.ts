@@ -1305,12 +1305,17 @@ function run(
     const high = zoom > 0.001 && !transitView
     if (follow) {
       const sample = traffic.samples.find((s) => s.id === traffic.street.focus)
-      const below = !!follow.userData.underground
+      const road = follow.userData.road
+      const below = !!follow.userData.underground || road?.tunnel
       const rail = sample?.kind === 'caltrain' || sample?.kind === 'bart'
       const offset = below ? 7.5 : rail ? 12 : 7
-      lead.set(rail ? 19 : 11, below ? 3.35 : 5.05, offset).applyQuaternion(follow.quaternion)
+      // Stay beside the bus inside the physical bore and under the
+      // viaduct. A ground-height clamp here would send the camera uphill.
+      if (road) lead.set(10, 3.65, -1.8)
+      else lead.set(rail ? 19 : 11, below ? 3.35 : 5.05, offset)
+      lead.applyQuaternion(follow.quaternion)
       camera.position.copy(follow.position).add(lead)
-      if (!below)
+      if (!below && !road)
         camera.position.y = Math.max(camera.position.y, player.at(camera.position.x, camera.position.z) + 2.4)
       aim.copy(follow.position)
       aim.y += rail ? 2 : 1.6

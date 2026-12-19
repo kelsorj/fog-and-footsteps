@@ -34,7 +34,13 @@ export function tollHeight(x: number, z: number, h: number) {
   const edge = u < west ? west : east
   const approach =
     clamp((24 - Math.abs(u - edge)) / 16, 0, 1) * clamp((16 - Math.abs(v - center(edge))) / 8, 0, 1)
-  return grade + (floor - grade) * approach
+  const height = grade + (floor - grade) * approach
+  // Merchant Road turns south just outside the west portal and climbs
+  // back to the freeway over 65 m. A radial blend creates a steep bump.
+  if (u >= west || v < 13) return height
+  const weight = clamp((13 - Math.abs(u + 41.5)) / 7, 0, 1) * clamp((86 - v) / 7, 0, 1)
+  const ramp = floor + clamp((v - 16) / 65, 0, 1) * 6.2
+  return height + (ramp - height) * weight
 }
 
 // Split only the triangles straddling a tunnel mouth. The two sides share
