@@ -191187,7 +191187,12 @@
       "photo": "1b39ab65e07e7822e48df2deb6a88a581976b263366b65fdb4f77379cc94f8d4",
       "model": "642f4ec697110ee4cd6e422a2e1d678c466fff6f3d0c67527836e06b919ed533",
       "finding": "mismatch",
-      "note": "White freestanding canopy directly behind tree is shown with walls across vehicle lanes"
+      "note": "White freestanding canopy directly behind tree is shown with walls across vehicle lanes",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "69600850d7ebedb145d65e4457a54f3b4f36da2b2fc0210191388bd054561a6e",
+        "note": "Bright narrow rim and two pump rows behind street tree. Buildings behind station still too tall."
+      }
     },
     {
       "id": "0050940",
@@ -191201,7 +191206,12 @@
       "photo": "1ab8767e85ddd3516564958b3ab0a9d4baebe09c442c7df086a15a5c45441d50",
       "model": "a1afeebd943e150cb97516009fb7616151611c2928369ca9e712a8465f5d14d7",
       "finding": "mismatch",
-      "note": "Distant orange canopy with tall gray wall behind it, rendered as a row of brick windows"
+      "note": "Distant orange canopy with tall gray wall behind it, rendered as a row of brick windows",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "ffb7684a502a42f3e2517ddc01e54bf4a7a57b592e65e5237b9df95cd5522fa2",
+        "note": "Yellow canopy on posts visible beyond the corner. Long neighbor has many more windows."
+      }
     },
     {
       "id": "0054356",
@@ -191215,7 +191225,12 @@
       "photo": "9fe5506dfd8a2e8d37ba6c9c18df6e6c35f0e3c0287cafdd51b25b99527a6787",
       "model": "19fdfe0f5c73867f82fb3ead6fc4d9e436d52ff7ba3a47e56e727254caa55b5a",
       "finding": "mismatch",
-      "note": "Orange horizontal roof at left of curved garage is occupied by enclosed walls"
+      "note": "Orange horizontal roof at left of curved garage is occupied by enclosed walls",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "11af025a53f60b8ac4f3633e5c676e479d74bd6052e1c699e2a6009b29f6ce20",
+        "note": "Striped canopy now visible behind garage edge, though neighboring roof remains flat."
+      }
     },
     {
       "id": "0011216",
@@ -191229,7 +191244,12 @@
       "photo": "aa00c42a62c45c87e10fb9547106f5fb27c68207df5d503b8d8421f7ce3ba92c",
       "model": "1b3dee9675e3624c9b9dab6f842cb768800f75778d47fd854bcf25f239155315",
       "finding": "mismatch",
-      "note": "White roof supported by a pair of thin columns in front of a tall building, three roll up doors in game"
+      "note": "White roof supported by a pair of thin columns in front of a tall building, three roll up doors in game",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "e18157ef2bda3a5c9491bb2ed9d9c9486571acca77d02353c3363044bcf1a16f",
+        "note": "White open canopy sits beyond street tree. Surrounding block and tree positions differ."
+      }
     },
     {
       "id": "0072921",
@@ -191243,7 +191263,12 @@
       "photo": "28a8a78dd1ac67d406c5c6653dd339cb4f58b90cdc3cf40bb6b9f1e4f0ffc282",
       "model": "8d7e9c46f2431dacff27a1838cc6ea8e04826d9b413a18445adfde9b14dbf5ed",
       "finding": "mismatch",
-      "note": "Yellow and red canopy over fenced pump area replaced by front door and two window panels"
+      "note": "Yellow and red canopy over fenced pump area replaced by front door and two window panels",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "df9af31a78f7fc68fc7a8f3aba7b359cf236c10a1e4b33194ee6b5f696017cfa",
+        "note": "Early shot shows pumps below striped roof. Current model retains empty canopy based on 2025 views."
+      }
     },
     {
       "id": "0010603",
@@ -191257,7 +191282,12 @@
       "photo": "ce492124a27d145b78f40b0f6127e32d91dc3bd622e446d5a9baf7be90f4f28a",
       "model": "753414db3c7a119798b59bd45a275131bdbb1924f631d1c221b54bc0929c792c",
       "finding": "mismatch",
-      "note": "Shell roof with middle open for vehicles rendered as two floors across the lane"
+      "note": "Shell roof with middle open for vehicles rendered as two floors across the lane",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "9a9d0da0add2c1c501a6029ff978ea6ce0f29577e8b22668d71e11226cfbcd50",
+        "note": "Yellow band and red dispensers under wide roof. Rear building uses generic windows."
+      }
     },
     {
       "id": "0017041",
@@ -191271,7 +191301,12 @@
       "photo": "60a1ab1c88e27652d620e80f1df09a897c91f8df7f8b42eb0505accc0d2e5fe0",
       "model": "c77bc7f50c611fa750bdee3cb989a0e92b0a430e2a4014e39fbc6fd9f9e039ee",
       "finding": "mismatch",
-      "note": "Blue Chevron fascia with posts and pump islands appears as long low masonry row"
+      "note": "Blue Chevron fascia with posts and pump islands appears as long low masonry row",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "a4fafe16915a73c5b40d816cab269686c735296e3d97bd8425f0768bd6e208e8",
+        "note": "Blue fascia and open pump groups. Foreground and sign detail simplified."
+      }
     },
     {
       "id": "0052988",
@@ -191285,7 +191320,12 @@
       "photo": "d6fde147602785447dab984deb052dc26a4dcbb423b23db0a0170e18a3640d16",
       "model": "d6b63ac38453dcd79012c87de38c203257806eca513f5407479ea208a68b26a6",
       "finding": "mismatch",
-      "note": "White 76 roof on slender supports has two full levels of dark windows"
+      "note": "White 76 roof on slender supports has two full levels of dark windows",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "15d7b0cec843418885516320859f499e3b888ba7d38b1c05c7984bf8801072c4",
+        "note": "White long canopy with narrow orange trim over open driveway. Tall roadside sign missing."
+      }
     },
     {
       "id": "0136454",
@@ -191299,7 +191339,12 @@
       "photo": "032500b7e1be8a74b4ca4a86c9714842205e6173169693a4904afc88346ab694",
       "model": "bd8eaff7e77f208b1fa23c051cb092402cbaf3938635bca82f930ab24d6490c9",
       "finding": "partial",
-      "note": "Contractors and vehicles screen fuel site with bare roof frame above. Game shows a closed room"
+      "note": "Contractors and vehicles screen fuel site with bare roof frame above. Game shows a closed room",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b580a07f0c6ab293b2f62d3708e25edc3156a6bd14cc0954502494323c502803",
+        "note": "Roof on posts behind the construction site. Blue and gold panels follow later views."
+      }
     },
     {
       "id": "0012583",
@@ -191313,7 +191358,12 @@
       "photo": "5060613f959af7d193af6e76200294cdb12892fa443d8469d077907a48b0c395",
       "model": "4340481d2a9028d4c4102fda765cb7fce1aaf99413a4676b08ad46413626b036",
       "finding": "mismatch",
-      "note": "Blue line around white fascia and open bays missed by two levels of repeated windows"
+      "note": "Blue line around white fascia and open bays missed by two levels of repeated windows",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "011a7530580c4ee15acf3a88412e58b80694e07ec9132e63414409b5ef973134",
+        "note": "Blue roof with white center support over open pump court. Hedge and signs missing."
+      }
     },
     {
       "id": "0037209",
@@ -191327,7 +191377,12 @@
       "photo": "74a5958b49c57307527b3433f3b529b977270d84558966a3423630161b80154b",
       "model": "88fd9f6fe78f0242d75aaf02f57cf50d4c61cf326ac13892d66f495d0463e41a",
       "finding": "obscured",
-      "note": "Photo points at large mural on dark wall and cars, just a glimpse of pumps past corner"
+      "note": "Photo points at large mural on dark wall and cars, just a glimpse of pumps past corner",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "ca4012d7ef6017b2c3f8a3e552ae5fea3279f009f4b7ee73d3ae1cb705e8fe27",
+        "note": "Glimpse of new red dispensers through trees. Camera still centers side wall."
+      }
     },
     {
       "id": "0158521",
@@ -191341,7 +191396,12 @@
       "photo": "5257c2980c7aac14f773e55ab360712e4c06ca1971e6196c1753c1749951cc41",
       "model": "3b6910192f2be0e789113687a1913cde33acf4582419d1ca168be7bb32726de3",
       "finding": "mismatch",
-      "note": "Two separate Shell canopy edges divided by open apron shown as red brick and brown outbuilding"
+      "note": "Two separate Shell canopy edges divided by open apron shown as red brick and brown outbuilding",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "d4534946ba40c31ba44a80573e435d8589090e58d17cbb372804cc2391fdece8",
+        "note": "Small yellow striped roof now separated by open driveway from neighboring roof. Price sign absent."
+      }
     },
     {
       "id": "0079502",
@@ -191355,7 +191415,12 @@
       "photo": "20a613ce648b564e3f5d70c86ecf6eef4e8b77023137d5733e4b77eced76599f",
       "model": "e393c82f6a9cd846006d56580163f89a06c0aad29971dfb7a20844124a2d4477",
       "finding": "mismatch",
-      "note": "Distant white and blue pump roof replaced by two level windows on corner"
+      "note": "Distant white and blue pump roof replaced by two level windows on corner",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "2e61da878766c1bd7b7e48b8223247305ed8e2890efef6cd4c7f81c9897c47fd",
+        "note": "Blue edge visible beyond narrow brown house and tree over open corner."
+      }
     },
     {
       "id": "0026591",
@@ -191369,7 +191434,12 @@
       "photo": "152f308efdcf8120548cc0b7cc61924a1d38fd33d2352a964ce462d4602f7691",
       "model": "6bbbd34cca6b7b2ce9efef79571f1b2bdd3b4d1c8673f41613d28efe995c2306",
       "finding": "mismatch",
-      "note": "Thin supports and open space below the red stripe behind trees replaced by green front"
+      "note": "Thin supports and open space below the red stripe behind trees replaced by green front",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "826992e92676b5c9ed227589b9373f2f2ff43cf46de46be6ad0072b8710470c2",
+        "note": "White columns under pale rim between trees. Open lane between orange pumps."
+      }
     },
     {
       "id": "0158617",
@@ -191383,7 +191453,12 @@
       "photo": "d01bbe1505f8e8d2745303b3e5e01690fd8ce45c3464a8f5e9f14a5555f52790",
       "model": "5aab43c2f069f014e69424f43a583d1fcc6c374d28a13521bfad52d396bfdd81",
       "finding": "partial",
-      "note": "White canopy at left behind trees near crossing and garage lounge. Center obstructed by branches"
+      "note": "White canopy at left behind trees near crossing and garage lounge. Center obstructed by branches",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "030a928debf5e762a7ea7a4b733a118123fab924cfdaa6b2b335503b73b8f19c",
+        "note": "White pump roof partly behind subway entrance and tree. Small shop has generic windows."
+      }
     },
     {
       "id": "0158847",
@@ -191397,7 +191472,12 @@
       "photo": "507a118218eff3d36f50d3b37107b0e95512f80ce8a4a7888b4ac412c0e4cb5c",
       "model": "c0d90239eb870ee1aec95476cf8152286ef3a5bf6d26281139aab2da89507cc6",
       "finding": "mismatch",
-      "note": "White roof and pumps near Castro intersection replaced by low room behind subway entrance"
+      "note": "White roof and pumps near Castro intersection replaced by low room behind subway entrance",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "3366a410ad3c41f27753f9f19093cb5731e2b0f297fed154b4067c256d19cdeb",
+        "note": "Open lane and grey pump row visible between trees, separated from subway stairs."
+      }
     },
     {
       "id": "0025815",
@@ -191430,7 +191510,12 @@
       "photo": "f2edec3e417e5cfd1f16148dd7dec3e9e62aa59b6ec83a57157f26ed9365d35b",
       "model": "a3e4cf81b314cf937d3a225bdca29c2a1939cb41c9b1ef9ce98a44384b421f5b",
       "finding": "obscured",
-      "note": "Heavy tree crown and trunk obscure middle of gas station court across broad road"
+      "note": "Heavy tree crown and trunk obscure middle of gas station court across broad road",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "ae32123f80b3cd87210611f69192c3016d1e9743787b6b4554b5c9e0c0382e90",
+        "note": "Only pumps and sliver of trim seen through tree, site remains partly screened."
+      }
     },
     {
       "id": "0014364",
@@ -191444,7 +191529,12 @@
       "photo": "696fc2586ea0a9f332c6735f6d8fcb1065d5b69e0a3d7c3ae3544ec9db09d36c",
       "model": "3a10acf78c86f6db35b07814ac3f9a951beac6534be472915366d1cf7d4f06c6",
       "finding": "mismatch",
-      "note": "Thin white panel on posts with red edge over islands, garage and upper row across court"
+      "note": "Thin white panel on posts with red edge over islands, garage and upper row across court",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "5f5ef343648ef572357cc89d809abfe32045271f0294e031f7593afc137db69c",
+        "note": "White central pier and red trimmed roof visible through open court. Rear shop simplified."
+      }
     },
     {
       "id": "0026482",
@@ -191458,7 +191548,12 @@
       "photo": "a88d5677eba933d03d95976b55d0519ee8b308f9d57f2ec5a90174d59c1acf90",
       "model": "5ca4407fe7859b18ce2a4f94c779b05edad36a1056284193b356da11ce68479b",
       "finding": "mismatch",
-      "note": "Yellow scalloped roof over pumps at gap beside corner. Continuous rooms on game lot"
+      "note": "Yellow scalloped roof over pumps at gap beside corner. Continuous rooms on game lot",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "7192b5f967e941ccb22d483a15c993a2c1d1428b6b4792c67e2644d9e8e65ca3",
+        "note": "Yellow pumps and rim visible across broad road. Missing tall sign and scalloped edge."
+      }
     },
     {
       "id": "0141792",
@@ -191472,7 +191567,12 @@
       "photo": "86992f9721f1030f7f1c0ed459ae6aa2b19502e00bd1c729dab82ba1d7bb72fe",
       "model": "3d87aa6153c3ba1cde276e2a4208acca6834f91322f4d4e0bff0905993fa9e63",
       "finding": "partial",
-      "note": "Long blue white station roof partly behind foliage and cars, paved gap appears too narrow below"
+      "note": "Long blue white station roof partly behind foliage and cars, paved gap appears too narrow below",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "47f1ff94a5149191e5038d56ba78cf04497674ccb743ed7871ee888bda4a7770",
+        "note": "Can now see the pump rows through street trees, though spacing obscured in photo."
+      }
     },
     {
       "id": "0144950",
@@ -191486,7 +191586,12 @@
       "photo": "c9ca5e0e7f2120a8f3fdec05140ef6b56cc173538e9f6941f020694038cb254c",
       "model": "99d21f308061053a7e28e68e749bbe2a64435b66b4b1a7a6a8e8eb9b24233857",
       "finding": "partial",
-      "note": "Same view shows broad open yard and dark band in distance, branches obscure post spacing"
+      "note": "Same view shows broad open yard and dark band in distance, branches obscure post spacing",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b50cff24af7a94c13044dbcfd03f3c62069939e1207db791963bbbc93574e62f",
+        "note": "Open lane under the second blue roof through trees. Neighboring facade and paving differ."
+      }
     },
     {
       "id": "0095195",
@@ -191500,7 +191605,12 @@
       "photo": "6db9f385401db6ee3c70e58e7dabfd8af98631337f648ebfad95ad4a4246726f",
       "model": "4692f281b50118922e6c595372a8b99cb8d6cf8b1779f621055eec39a2abaa86",
       "finding": "mismatch",
-      "note": "Dark blue edged canopy with central support in a gap between taller buildings is a small cubic apartment"
+      "note": "Dark blue edged canopy with central support in a gap between taller buildings is a small cubic apartment",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "5840e69a4e60d0bfe621c21d9e74e2fdd8bd70760e3ccbda5873f02a944a8588",
+        "note": "Navy edge and central post between blue pumps. Sign, fence and equipment missing."
+      }
     },
     {
       "id": "0016512",
@@ -191514,7 +191624,12 @@
       "photo": "9841bd69230c10ccbf78f93914a7d9caddc14c35e377ab26dd2cab11efa23e22",
       "model": "e6959854632e16f541e4a02dad405d6abb5c8b04e0295999d997835227ee4d1c",
       "finding": "mismatch",
-      "note": "Low canopy with bright yellow fascia, single broad center support and pump row painted as brown front"
+      "note": "Low canopy with bright yellow fascia, single broad center support and pump row painted as brown front",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b10e69f26a18ef0eb186bf0a6f7471b674497f2be69d15865907f1e747f83fea",
+        "note": "Broad yellow roof and center white post observed above two pumps. Shade and shop details simplified."
+      }
     },
     {
       "id": "0157833",
@@ -191528,7 +191643,12 @@
       "photo": "62d97d6979187b06b7c5b308c1ed25db9ce4e6816de82d1d7a46cf086e51e81f",
       "model": "ae2d0520010911ed7430ad87d0ff7ba06ce09d305aaafd491c2df0999a4cef83",
       "finding": "partial",
-      "note": "Distant blue stripe over vehicle bays visible past intersection, truck blocks part of site"
+      "note": "Distant blue stripe over vehicle bays visible past intersection, truck blocks part of site",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "66c443e364ce85c6d587126d44cf2cbdaf3c47db65b3ac128aaebe380d01af67",
+        "note": "Small blue band above open area across road now visible, without roadside sign."
+      }
     },
     {
       "id": "0157816",
@@ -191542,7 +191662,12 @@
       "photo": "711ab843d49f6d7243cbb4773e68648aebdcbf65d735572946b025c7e665239a",
       "model": "a214f7dcf289373274cf8afdfa4b2306b999a275eedbb857786ac36c6bece4f6",
       "finding": "mismatch",
-      "note": "ARCO sign and white blue canopy with space beneath, dark store frontage shown instead"
+      "note": "ARCO sign and white blue canopy with space beneath, dark store frontage shown instead",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "c3ae2cf2412d603e7cc344cfdb41597d5ea5daf12c55afd2d6cd38b59a7ed99b",
+        "note": "Separate blue roofs on white piers flank driveway. Pole sign omitted."
+      }
     },
     {
       "id": "0052410",
@@ -191556,7 +191681,12 @@
       "photo": "7763066d84cd69de2ddae0832cd9d7e4ddce9c9b633cdbf52510d5af92251d2f",
       "model": "05b80a37823e19164bc972ac5032ac86c40592e81bf99c3c0ba3f614ec93dd3a",
       "finding": "obscured",
-      "note": "Passing truck hides far side near signal, no complete view of canopy"
+      "note": "Passing truck hides far side near signal, no complete view of canopy",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "c4e5ccc0392195abcb621a66c61cdf26906c1c2df311c1bc3e344bd4e477c142",
+        "note": "Distant red stripe and dispensers now visible. Truck still hides most of the reference."
+      }
     },
     {
       "id": "0029662",
@@ -191570,7 +191700,12 @@
       "photo": "36ecb19a24ff23ba9ea3b20a442f95adb0c68c2cfd520b7e7c8fb898b9689b3d",
       "model": "03634dc925e6b2dd541d27488153220e472f8bb1217f765a1ee83784075c9775",
       "finding": "obscured",
-      "note": "View is toward brown apartments and shop, no clear look at pump lane"
+      "note": "View is toward brown apartments and shop, no clear look at pump lane",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "a75e5f06e8477c956dbd2b80e700515ef037ab8d8d8dce89c5fa5f65d1f9b926",
+        "note": "Open frontage below blue band beyond dark apartments. Buildings still differ at corner."
+      }
     },
     {
       "id": "0059932",
@@ -191584,7 +191719,12 @@
       "photo": "ecff628d886f5f0f4fa89417cf6a7584715a3cacd676cda1a53d664956ca5e17",
       "model": "9d288083468a519028a606f0570fdea699265c1417d83f9307254be6fa5289ad",
       "finding": "mismatch",
-      "note": "Low blue metal fascia over open area behind toilet and tree. Continuous low doors and wall"
+      "note": "Low blue metal fascia over open area behind toilet and tree. Continuous low doors and wall",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "3d0dab65bd995b4dbd8621025d70c9239c9c8d53117eac7e636cac917e57ebf5",
+        "note": "Blue roof changes direction behind tree. Row of pump cabinets visible but foreground toilet missing."
+      }
     },
     {
       "id": "0085877",
@@ -191598,7 +191738,12 @@
       "photo": "7f56bf87bbd6540015d7fd3f0ed0e96a4c09a1b41b7175aa520922c5c759e50b",
       "model": "29b183c33ffb2b782a1505d5cc10f4aa213f15e265e150e79067ce52e17e96b9",
       "finding": "mismatch",
-      "note": "White and blue Chevron canopy with pumps and slender posts has dark green solid wall"
+      "note": "White and blue Chevron canopy with pumps and slender posts has dark green solid wall",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "402f8b49bfbb0f6c69bee4a8fbbcac4650a97c3bfea322cede7a3466b6058779",
+        "note": "Narrow end of blue band and white post above pump lane. Rear windows sparse in photo."
+      }
     },
     {
       "id": "0094548",
@@ -191612,7 +191757,12 @@
       "photo": "bad4f9026e6e8b03084d10b9c13bb0b46808477fbe8ceba76d42b0262bf8f7b5",
       "model": "a143e7d7ac34851e7a0b309c86539d7427a300eeee4aeb2f7c7c63473a1a6cae",
       "finding": "mismatch",
-      "note": "Yellow red striped roof over single pump lane by adjacent second canopy, rendered as solid red block"
+      "note": "Yellow red striped roof over single pump lane by adjacent second canopy, rendered as solid red block",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "f5788321969a69cbdea22b6a98c2fc216ecf4014483237991cfdfe9940d0d2d8",
+        "note": "Yellow red fascia and two pump rows alongside separate second canopy. Price sign omitted."
+      }
     },
     {
       "id": "0002116",
@@ -191668,7 +191818,12 @@
       "photo": "60cc04be986cf9062e38152b126bf5a053fd14043ebd822c8984f4aee070da1c",
       "model": "60b22defad1f7748cc16f8f7b6c590ea783158b35e18af6b4511903fdaf2bef1",
       "finding": "mismatch",
-      "note": "Open yellow and red station canopy with slender central column in place of brick room"
+      "note": "Open yellow and red station canopy with slender central column in place of brick room",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "7990cb48bd57970d47d9e179f06ab7781f4c34a461e7a3a48b4d7fa57a79a075",
+        "note": "Single yellow roof on central white support next to longer canopy. No service vehicles."
+      }
     },
     {
       "id": "0077965",
@@ -191682,7 +191837,12 @@
       "photo": "39859b0d8e98e53dc2d10c17ae504210fe25fd3041abc9a85e8d8a553c066ae0",
       "model": "8818d0de5a5be49a15e5a0096bb50a36bfb6f00af0fbeb01b525ea3ec6e248bf",
       "finding": "mismatch",
-      "note": "Second low fuel canopy off to left of pole missing from solid window row"
+      "note": "Second low fuel canopy off to left of pole missing from solid window row",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "0d3621ea7cfa762525f1ea6c2f0dab4c76d1056d4fc7b35a64c311644114b2e7",
+        "note": "Long canopy above two pump groups alongside smaller roof and open lane. Rear building differs."
+      }
     },
     {
       "id": "0157429",
@@ -191696,7 +191856,12 @@
       "photo": "d6723d2543f8615a85ecdfeb5478ef9d279b444f4b939e271d573745030c4e55",
       "model": "217a37ba6de01eac61833b17abf77b2969483b6b6fddded7b871b8aef90d9e31",
       "finding": "mismatch",
-      "note": "Blue and gold trimmed gas station on corner with pump supports obstructed by two storey block"
+      "note": "Blue and gold trimmed gas station on corner with pump supports obstructed by two storey block",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "6681ffc50d2ff705db3fc35d8b49aa73f5de8403906aaecb612240bfdcd2fb96",
+        "note": "Blue and gold rim on center support leaves street corner open. Background lacks service garage."
+      }
     },
     {
       "id": "0157439",
@@ -191710,7 +191875,12 @@
       "photo": "99c841c7d8fe87c7e3ee6b894456992dd5523473f5464556e04ff3e5a1b3e03a",
       "model": "f926401e2a02aebecd1b9a23248113b9c5bb9590f7028354500712267a5f20e6",
       "finding": "mismatch",
-      "note": "Separate white pump canopy near billboard rendered as small brown building"
+      "note": "Separate white pump canopy near billboard rendered as small brown building",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "c213ce27afc2ca79c22b2c09a4a5843c3861c927480a609b38415b835b3795fe",
+        "note": "Far side of the intersection shows two separate pump roofs. Billboard and trees absent."
+      }
     },
     {
       "id": "0012326",
@@ -191724,7 +191894,12 @@
       "photo": "e172c8ff28207266ab00f05d8003d5e16bb3b49d6812286f3263e9e7ac1bea53",
       "model": "d849713114d93c82e512974ba2ad898dc894ef3f5bc4b23fc79947f56cb68487",
       "finding": "partial",
-      "note": "Old photo shows low white roof over island at distant gap, mostly hidden by tree"
+      "note": "Old photo shows low white roof over island at distant gap, mostly hidden by tree",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "c6ed5ba6582d204a67c4253e7cb789843516d25987670d8f27167cd416b478a5",
+        "note": "Open fuel court now visible between trees with longer white fascia. View remains distant."
+      }
     },
     {
       "id": "0035035",
@@ -191738,7 +191913,12 @@
       "photo": "949cdba6c4450cd7664beb5b8dd9249d235c650033c47b162b2bd73acb861d2d",
       "model": "0a9ab8d2d7f642b3142a2b022880d1d8060822b6b7090fe0c8870688eb32965a",
       "finding": "mismatch",
-      "note": "Orange rimmed pump court behind two palms shows brick frontage in game"
+      "note": "Orange rimmed pump court behind two palms shows brick frontage in game",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "43021a89e30414dfcf3e8913277c6ea565488129623157bbfd35e6d622c30cc1",
+        "note": "Two pump rows below pale fascia with orange edge partly screened by tree. Photo shows taller palms at curb."
+      }
     },
     {
       "id": "0012041",
@@ -191766,7 +191946,12 @@
       "photo": "71043c34c04cf034db31b4dfd4c646dcdaa8e7cb32b1a0c98219124fa0a8c2ec",
       "model": "fca129123b2ffe34274ebb62d77dc6ed4a6c71f55d905bf81608b0232074e2ad",
       "finding": "mismatch",
-      "note": "Yellow and red roof extends from right over pumps, rendered as low doors and window block"
+      "note": "Yellow and red roof extends from right over pumps, rendered as low doors and window block",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b10c68d829b585da51c7c7141c1d1c3ef8c601303b66b38f8f37b240e4a52efd",
+        "note": "Yellow fascia and open central post in place of the enclosed room. Number of neighboring pumps unclear."
+      }
     },
     {
       "id": "0063114",
@@ -191780,7 +191965,12 @@
       "photo": "28bbb98e015f0f64052139625ad214426155cf9a6f667edd0ec2e19a5ec3b99f",
       "model": "e59bfe03563f1ff4a3e473335b189df21b7286538314804a81ce3ab64d694eff",
       "finding": "mismatch",
-      "note": "Light blue car wash wall with open yard and low covered edge, tall brown building in game"
+      "note": "Light blue car wash wall with open yard and low covered edge, tall brown building in game",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "fc866d4b73b5526bce776065e880080f90945c5b7e509321eb64613256f122f3",
+        "note": "New teal back wall behind open stalls. Separate projecting wash sign still missing."
+      }
     },
     {
       "id": "0045341",
@@ -191794,7 +191984,12 @@
       "photo": "e3d81455cd1cd8567f0f18ce5cbec02a1695b652ef881c0cdad9dc7eab261ef9",
       "model": "fd238081aa552866a4cd528f33f1c86d96493d419143d9c0fd2cb025a3e32633",
       "finding": "partial",
-      "note": "Commercial strip with Chevron pumps at distant left, narrow image only partially covers roof"
+      "note": "Commercial strip with Chevron pumps at distant left, narrow image only partially covers roof",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "8e4a8410bf1e187960ed1913abafcd9b710ee93df6942b51f46c8be72b23e909",
+        "note": "Blue roof and forecourt now visible. Shot is offset to the right of the real station."
+      }
     },
     {
       "id": "0145093",
@@ -191808,7 +192003,12 @@
       "photo": "144be263e3f3e77c272eebe22aefdff429ef90d96d7a38e1f597504c2591e38c",
       "model": "5b90f93e2f0966a02e05991481d40aa97fecef4f4fbdb0b5b373c9a145be952a",
       "finding": "mismatch",
-      "note": "Open gas station on corner by large tree instead of enclosed block"
+      "note": "Open gas station on corner by large tree instead of enclosed block",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "c92bd9ea76516747954743068730de77954d35eadb16f61394beeab28767e294",
+        "note": "White edge with an open drive at the corner. High billboard omitted."
+      }
     },
     {
       "id": "0009509",
@@ -191822,7 +192022,12 @@
       "photo": "25a2ce622c0a03d3d3f328436970ba1c055c8071acb4707e411a64582a534c6d",
       "model": "d3d3864a8ea8c27214f3d292a926a2abcf13636a4a58d6233d5daff2d55712c5",
       "finding": "obscured",
-      "note": "Far side of intersection very small, camera favors paint store next to tree"
+      "note": "Far side of intersection very small, camera favors paint store next to tree",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "ec506280ae8408a2694f691f615fd77392a563e706607f9e3303bc2294af7c64",
+        "note": "Long empty white roof is visible behind corner. Primary view still favors paint store."
+      }
     },
     {
       "id": "0003806",
@@ -191836,7 +192041,12 @@
       "photo": "b9f6c8c90d22726f024cead69195d62607d986394e9d59c862e767e71617b374",
       "model": "28b4e5d7e52609fa59c598a2240e2e03424b14cc4518b7bc88aa91e2584d25f3",
       "finding": "mismatch",
-      "note": "Series of deep circular arches and glazed vaults over sidewalk, solid brown building blocks passage"
+      "note": "Series of deep circular arches and glazed vaults over sidewalk, solid brown building blocks passage",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b3a8cba8df48de9692f1ad667b1b8f2c994e5f56176c53ac0bd5a4968d1b5fbd",
+        "note": "Deep passage open through nine bays with repeated columns and ring shapes. Red paving visible beside the grey sidewalk. Lettering and neighboring buildings differ."
+      }
     },
     {
       "id": "0022360",
@@ -191850,7 +192060,12 @@
       "photo": "e3e754a00afefd853343f7d83eb8792fe48b86135a0c8828a910dd679fc05283",
       "model": "24cf0023f3ebff35055e3883ed2ca62389e29c323c2b77ca8531affba38a002b",
       "finding": "mismatch",
-      "note": "Long blue Chevron roof shelters separate banks and open drives where tan wall spans whole length"
+      "note": "Long blue Chevron roof shelters separate banks and open drives where tan wall spans whole length",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "7c5b128292de15cc47a588656ee7172c2f62ba1f96c2a2029bd1c793bd87b372",
+        "note": "Long blue roof and three pump groups in an open forecourt. Small roadside sign missing."
+      }
     },
     {
       "id": "0013714",
@@ -191864,7 +192079,12 @@
       "photo": "aaa4e4f5191130877397d1597fd88a3936381ba9052cc7c00090b9ee2a669ffc",
       "model": "a60133a04a080d77be5dc53b9e8445b396371d77c19e1d2d2e43cbe5fc632014",
       "finding": "partial",
-      "note": "Light blue canopy and service bay visible beyond trees. Game fills front with garage door"
+      "note": "Light blue canopy and service bay visible beyond trees. Game fills front with garage door",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "15c9a644e8432ca350daa0f03caa70ab866cf105be97d4a5d401e26098c8dcca",
+        "note": "Blue rim and white columns now visible through trees behind the corner. Fewer details in auto shop."
+      }
     },
     {
       "id": "0013754",
@@ -191878,7 +192098,12 @@
       "photo": "22e9b83a1a32dc0deca2f8b4e3eb5d6845aeae4ab43af028f58dc2a271a8ced8",
       "model": "633fa498201c61634829b56e37dec481f72f61f705bf22b939141a770d77b198",
       "finding": "mismatch",
-      "note": "Tree in front of open pumps and yellow red band. Two storey apartment fills lane"
+      "note": "Tree in front of open pumps and yellow red band. Two storey apartment fills lane",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "a1b821c191bc1dd865ad8a80f00e71c069bc9ae887b1490725f3188df4c38b96",
+        "note": "Pale central pier, red pump cabinets and striped overhead panel. Nearby tree is farther right."
+      }
     },
     {
       "id": "0029782",
@@ -191892,7 +192117,12 @@
       "photo": "366777e7ca6b67d8fb8662de926cd3e21117244d4ddfbe96c46d19d45a530909",
       "model": "33c30b079cd703cfe96e207300dd0558b5473527e044620eed47233e62f3037d",
       "finding": "mismatch",
-      "note": "Open Shell canopy beside heavily trimmed branch rendered as two levels of dark windows"
+      "note": "Open Shell canopy beside heavily trimmed branch rendered as two levels of dark windows",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "f25b1edf269c12a248d8b4377db89bb09b75b2e2a99559bffc5b3c2b7f81f661",
+        "note": "Yellow red roof open above dispensers between two trees. Garage and hill differ."
+      }
     },
     {
       "id": "0103642",
@@ -191906,7 +192136,12 @@
       "photo": "f5dd157c356b8e28324b17c6e791e7d99a94ad57fd21c24bd7cb89568b0b6cf9",
       "model": "b48e742020a103d1ca46d28efd5cb03a7f1e32d836b2ce28c899031c117d5458",
       "finding": "mismatch",
-      "note": "Gas station with tall M sign and glazed rear service shop, continuous tan row at curb"
+      "note": "Gas station with tall M sign and glazed rear service shop, continuous tan row at curb",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b4e9c715b3871bd4960b0d5a09f741e55599b6d3988fe32cd85c6f3842258acb",
+        "note": "Red trimmed low cover over pumps in the gap. Tall price sign missing."
+      }
     },
     {
       "id": "0129387",
@@ -191962,7 +192197,12 @@
       "photo": "efd67c9420b593dc903861df0ef4a8c6c166e47f181edf70e37481b59a1821c7",
       "model": "f865cd2e79fc587cb9e392fea40dfe78765a31ddea7557af65df3b22138aa2a5",
       "finding": "obscured",
-      "note": "Construction fencing and exposed forms block small target in front of glass high rises"
+      "note": "Construction fencing and exposed forms block small target in front of glass high rises",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "f6d74ca52d4786f81c7790193c35c861ddef4c7976f89ee31bd4046b30c8d8be",
+        "note": "New white roof ends in front of the trees. Construction screen blocks this area in photo."
+      }
     },
     {
       "id": "0157345",
@@ -191976,7 +192216,12 @@
       "photo": "e56d692fe0b32bcb9c901a2dba399ec926d53fd96645a2fe53785f1ddb9ca59a",
       "model": "59d5c346d528c4a8ae52ff0a0d012dce59dc657abb28eba0db49621b107949f7",
       "finding": "partial",
-      "note": "Red and white striped entry by traffic signal. Exact low roof at far curb difficult to locate"
+      "note": "Red and white striped entry by traffic signal. Exact low roof at far curb difficult to locate",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "a3ce64910d75f7d83b2f265558616ead1e235ae52e087fad939fd16521936555",
+        "note": "Sheltered lanes visible in center distance but temporary striped hut and fence missing."
+      }
     },
     {
       "id": "0158081",
@@ -191990,7 +192235,12 @@
       "photo": "ac1950b08343c665e7a0e47ad660d3afebd339d7d05f14ffae6a51b35cce8dd7",
       "model": "44be682e1ac72794b817eb6eafdce4142b1a0a641c89ea945d2b5905376f2f7b",
       "finding": "obscured",
-      "note": "Photo alongside work fencing on Main looks away from center of plaza"
+      "note": "Photo alongside work fencing on Main looks away from center of plaza",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "0df9a349a9defce5a076defca84142cd21447c23da7b653171fd3b56e7838e2c",
+        "note": "Open white canopy row at side. Reference aimed along street behind fence."
+      }
     },
     {
       "id": "0139446",
@@ -192004,7 +192254,12 @@
       "photo": "ac24dfe71d28c91fd3f938699a885c5050cb567ec1bd977f3b889b36ee0ac6be",
       "model": "d37cb5719e5a48b85f6f1d8a9f01e6af47609f60935dbd33729c5f56497bf287",
       "finding": "mismatch",
-      "note": "White covered walkway along edge of plaza missing beside blue tower"
+      "note": "White covered walkway along edge of plaza missing beside blue tower",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "c5e9c2c06bd7c8ad35d2f03f6a9833cd939b38b6f9de3b3df373027ae723842e",
+        "note": "Long slim supports now form covered walkway at edge of green space. Side glazing missing."
+      }
     },
     {
       "id": "0008210",
@@ -192018,7 +192273,12 @@
       "photo": "7cc47f26d4d5b69afb1b98f1ed91d062c71d539e75c3007c91e8bab69920d595",
       "model": "2ac46dfa7b62944633c5c3017e435ca9e88b149109259b0ec2649635b91926c8",
       "finding": "obscured",
-      "note": "Front lost behind tall hedge and white wall, flat roofline barely visible"
+      "note": "Front lost behind tall hedge and white wall, flat roofline barely visible",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "72d9e374c88fe7c69f02bd1a22d28cdde40d00c3d1e9409b0a66889ad7495442",
+        "note": "White solid back now faces street, though missing hedge and stepped edges."
+      }
     },
     {
       "id": "0028108",
@@ -192032,7 +192292,12 @@
       "photo": "979a985d65cc9db3f904b3ed5ec7f553176ac8765f5a9c945af87684a779f261",
       "model": "aebdb8209ff27aa37360d81ecff3fc50f2f1da1221b9d0e3e335ce571e8077d4",
       "finding": "mismatch",
-      "note": "White roof with blue orange diagonals on island of bright pumps. Two floors of masonry instead"
+      "note": "White roof with blue orange diagonals on island of bright pumps. Two floors of masonry instead",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "9be544ffd67bd2219928d94caaef5dccfd42d79bd1365aafc759d598832bd86b",
+        "note": "Tall white roof and orange band over two rows of pumps, diagonal markings simplified."
+      }
     },
     {
       "id": "0003252",
@@ -192060,7 +192325,12 @@
       "photo": "35752ba969e1ccf734828f8de107dffff8adc9d96f24d8a19c65a6578878190b",
       "model": "91d45fff3b34b9a71e5f6a27c2f29bf58c7179b929b2413c2efc2171dacba337",
       "finding": "mismatch",
-      "note": "ARCO canopy on center posts between brick blocks replaced by small green building"
+      "note": "ARCO canopy on center posts between brick blocks replaced by small green building",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "04aec7f1a198ba6760f8a6945bd7c56b13a34b15f6eb1fec22130a3d8d74d3bf",
+        "note": "Separate navy edged roofs with open centers. Shop signage and tall pole absent."
+      }
     },
     {
       "id": "0158977",
@@ -192074,7 +192344,12 @@
       "photo": "26bd6f98468536c5f85744465eb2d277e8150d260b6b3079e314963cc6d8f5ae",
       "model": "d80f9670df913c672364015865e30610c2dc0a51b4dfe386f768134a3525da28",
       "finding": "obscured",
-      "note": "Shot centered on signals, balcony and Main. Low structure out of shot"
+      "note": "Shot centered on signals, balcony and Main. Low structure out of shot",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "dde30a9e873ce27e47c90fe3664cc142936bacffbf49823c8f7bf91c455b7031",
+        "note": "Line of white posts visible at far side of intersection. Photo still favors traffic lights and high rise."
+      }
     },
     {
       "id": "0145157",
@@ -192088,7 +192363,12 @@
       "photo": "2afbdc64327d703807f215a0cb1ac93a4cad3a087f1f8ba576c632ecd153d930",
       "model": "201bf204a7350bd67ce5b71e89937ab3aa270244a6110cc95576ab1985c55d86",
       "finding": "mismatch",
-      "note": "Several parallel shelter roofs and low central tower in plaza, brown rooms instead"
+      "note": "Several parallel shelter roofs and low central tower in plaza, brown rooms instead",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "cfa00e1f80f5cb3de3a2e1633d4f9d452b4eb55bb516dffe07ec085c3f1112e9",
+        "note": "Pale roof and support branches against tower. Central display and booth not modeled."
+      }
     },
     {
       "id": "0158197",
@@ -192102,7 +192382,12 @@
       "photo": "b34d2f4a6a33b96d617a75dd49e16b050da557b91a1dd8f5535e340351e30403",
       "model": "58fecb55dde03497d921706008badee0c5036a93eb0133924173b7ce3d9ee786",
       "finding": "partial",
-      "note": "Trees, bins and stack of dark panels screen most of striped stand on lawn. Open paving replaces it"
+      "note": "Trees, bins and stack of dark panels screen most of striped stand on lawn. Open paving replaces it",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "82fe77db32964557d4e45fb3742b2b56159d1210a183556b0582906a068caeb1",
+        "note": "White posts in gap between trees. Current temporary stands and fencing absent."
+      }
     },
     {
       "id": "0144499",
@@ -192116,7 +192401,12 @@
       "photo": "5cce25e009e2e96da6a41f862af8ca63a47bd3c4a07c5a5f5164559eb2e9b2bf",
       "model": "a551cb565e4545ca04160c32772ea8b68307498b25403c8b70c20a9890b0b11e",
       "finding": "mismatch",
-      "note": "Metal canopy above path by tree has been made a single room with door"
+      "note": "Metal canopy above path by tree has been made a single room with door",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "9c855447f61b3b7ae6867a2d61ffff64b2e8aea9e039a70f9fe8cd84721fb99e",
+        "note": "Shallow roof projects over sidewalk edge on white supports. Missing railing and lights."
+      }
     },
     {
       "id": "0158103",
@@ -192130,7 +192420,12 @@
       "photo": "8e30c1e9e9a90ed09af7089276c2551c73dcbe3d4b170bb9832312b5e6080fff",
       "model": "53b19bd0320941b4172bccc6beceeb9659fd8b19dff81d1a426833a55f1968df",
       "finding": "mismatch",
-      "note": "White bus shelter seen edge on beside raised rectangular sign now enclosed green two floor row"
+      "note": "White bus shelter seen edge on beside raised rectangular sign now enclosed green two floor row",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "2c4ac410905625e1dfd193793e4af0e376362ff34bab623df41f43651421e4b4",
+        "note": "White open bays in front of towers. Large dark display and fence not modeled."
+      }
     },
     {
       "id": "0147272",
@@ -192144,7 +192439,12 @@
       "photo": "92b7ba617dcc14c59fc709258f48b057a1eeb959135df03e7fe9a512e0e09050",
       "model": "c79841420a6342abb3e358acc7cbf4350fec305898feec9a8cf760c1a065e570",
       "finding": "obscured",
-      "note": "Camera looks into construction at girder level across fenced lot"
+      "note": "Camera looks into construction at girder level across fenced lot",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "885d53897d6e230a1c360a1e108aed841e1953c4241a4510f204951de06c81bb",
+        "note": "Supports visible below narrow roof. Photographed construction extends into this area."
+      }
     },
     {
       "id": "0144315",
@@ -192158,7 +192458,12 @@
       "photo": "c8bdd76013911753bd7b0dbe1e411fc5ad9a67d99acaa5513076cddc81eac254",
       "model": "35e6723881ca4c1807135ef09ea290ceccb2c56f06d5ed0c5031102fedd30afb",
       "finding": "mismatch",
-      "note": "Long passenger roof with arched supports and glass screens on open apron replaced by two storey box"
+      "note": "Long passenger roof with arched supports and glass screens on open apron replaced by two storey box",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b672b99baab11168a992003544f842a8bc2882ccdc9d7fb9a3b11b14e4ca9ed2",
+        "note": "Repeated branching white pillars with narrow overhanging roof. Clear panels omitted."
+      }
     },
     {
       "id": "0106004",
@@ -192172,7 +192477,12 @@
       "photo": "7f38f20ea49364fad171e84d3de0ff0a5d9845eb2d5d8c3e4a37c0010547d455",
       "model": "192090942d2f45e2705cace25bd43f0d779552ca156386ec7ca046c4a35b0bf9",
       "finding": "obscured",
-      "note": "Camera blocked by tree and dark vertical sign near walkway"
+      "note": "Camera blocked by tree and dark vertical sign near walkway",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "6f1f345483f0a6dcd1f84f99b7a81cafae1ea6e15f922b3ee1ed0b6057b8af88",
+        "note": "Uprights under roof between trees but reference favors container and temporary stalls."
+      }
     },
     {
       "id": "0164201",
@@ -192214,7 +192524,12 @@
       "photo": "6f13f7a27a160dd713738bbedebc1918afb19ac22bfb3861267a1facea327883",
       "model": "82f8d0c1a978f2a5a2f3d28260892599ecd5a518c74276c336faf2ea89f6d7cc",
       "finding": "mismatch",
-      "note": "Long open aisle under shelter with painted end panel shown as building with door"
+      "note": "Long open aisle under shelter with painted end panel shown as building with door",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "94f54eb799eb86413bcca8aae5d76a78b9e368e413441201625e40397a079b53",
+        "note": "Blank colored end panel with stalls receding beyond it. Painted mural omitted."
+      }
     },
     {
       "id": "0002891",
@@ -192228,7 +192543,12 @@
       "photo": "03769f714a8bfe910a03b908ae1542a85820a831840d9d2d6a068cb1cc23632f",
       "model": "f1e9c1bd2845732cf01d3960c891e69f3d081a0fe2976e454337481cbccdec2a",
       "finding": "obscured",
-      "note": "Tall pines and fence screen open area behind"
+      "note": "Tall pines and fence screen open area behind",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "df5f97a2f3c6210526b7b0aadfe6e897711d95f73def95e47af8e73c0bd255fe",
+        "note": "Long shelter with red posts visible through trees but tree spacing differs."
+      }
     },
     {
       "id": "0139965",
@@ -192256,7 +192576,12 @@
       "photo": "88d0846226b33b6c5b8b689fefb0ec2c31c3c044d5d4bc6503212aea473fe1a8",
       "model": "18b2f33b10573a5bdeb4891a6db4e738342b312793ea70f4b80c787ac1f793ca",
       "finding": "mismatch",
-      "note": "Broad blue white Chevron canopy missing. Brown window row crosses most of drive"
+      "note": "Broad blue white Chevron canopy missing. Brown window row crosses most of drive",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "41a8dfaa6ffd02fa17136ec98f9e454b820c7827e8da9c88847b550a603f2b92",
+        "note": "Broad blue panel above dispensers next to tree. Separate sign and planting island missing."
+      }
     },
     {
       "id": "0062079",
@@ -192284,7 +192609,12 @@
       "photo": "3770e0ee8cdfd3f9ef3e637b65ebd266c443ce2a0dda1881e312b54b5bca787b",
       "model": "5ef5cc4eb5754f5bbab3a10e50eea8ef343230b04c88975bf9392b38e758ec2d",
       "finding": "partial",
-      "note": "Wide unbroken white wall above hedge. Cover at left partly in view where game has brown facades"
+      "note": "Wide unbroken white wall above hedge. Cover at left partly in view where game has brown facades",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "e89c450c12c711344076b4827edce41ece356bd1a0dc2ac14be57aa825e0d131",
+        "note": "Open view into small rear carport with adjacent cream wall. Hedge and upper building differ."
+      }
     },
     {
       "id": "0008669",
@@ -192298,7 +192628,12 @@
       "photo": "64e427437f562ccf588c346b891f97c59adfa4da11ef9948578c9e1db9690186",
       "model": "0d64a861f47d135597c840ba1fd7a557909fbdd4712d968d9cf9ff4997f36ec1",
       "finding": "mismatch",
-      "note": "Covered parking next to orange building shown as long enclosed masonry row"
+      "note": "Covered parking next to orange building shown as long enclosed masonry row",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "68d200ace757bf7131d6754cddb39b5398626f37d8540d6192f3bb1a166cd3b6",
+        "note": "Long outer white wall with open parking behind. Game street and photo direction diverge."
+      }
     },
     {
       "id": "0025815",
@@ -192692,7 +193027,12 @@
       "photo": "07a7a8c12bfcb2a15766e4e98f3dfc169823a74a247f719b727ce4866136e7ba",
       "model": "18b980e3d2a3fd094b123e77c601e841b7a96192500ff435911eaf637e5efdbf",
       "finding": "partial",
-      "note": "Partial old shot shows roof with open side and painted supports, difficult to distinguish which aisle"
+      "note": "Partial old shot shows roof with open side and painted supports, difficult to distinguish which aisle",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "0da1cdfdac5912da5bba9d0cb228521dbd6edc0a7a06574aff88a2952803a880",
+        "note": "Open red posts visible along one side of wider roof. Camera match poor at end."
+      }
     },
     {
       "id": "0037209",
@@ -192706,7 +193046,12 @@
       "photo": "c80bd3a85271eea582aa22e6bc5fc5168aa78efeb01426939a1d5283bb66a221",
       "model": "c5db50244b547c28da65a0fa2b1975c8cd62e1b6d3418e0a981c943822589a7f",
       "finding": "mismatch",
-      "note": "Red and yellow pump roof visible through gap at excavator. Garage doors and solid wall in model"
+      "note": "Red and yellow pump roof visible through gap at excavator. Garage doors and solid wall in model",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "e55a2cef8007e6956d5857e290a37518e01ee0165195bf167b4925e00e595df2",
+        "note": "Yellow twin roof edge and red pumps visible under the tree, with no roadworks."
+      }
     },
     {
       "id": "0120839",
@@ -192720,7 +193065,12 @@
       "photo": "2611bfb7246d8d0ec9d65b97776c730d4ef7383d6e966b4b48adc7eda22b4449",
       "model": "0a3e54a65dd16322ddec58e5e30d854dc014eee4580b8fa3b41ae8802a228c11",
       "finding": "obscured",
-      "note": "Tree blocks station again and view is too distant across intersection"
+      "note": "Tree blocks station again and view is too distant across intersection",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b493a1f68321ae1f1007b7fa6a113fa3bb1ef19a6f3e49fbbf5e48d18aa1b7b3",
+        "note": "Long open court and white roof are clear in the render but real roof hidden by street tree."
+      }
     },
     {
       "id": "0052410",
@@ -192734,7 +193084,12 @@
       "photo": "dfae1583485d3c92b36cd827f3f339d15b120effd147cd45cae7ca6404709180",
       "model": "9809be692bb00d3971b48bf8dcfef6a9e1b070a4e42347b8de82305e87dd69cb",
       "finding": "mismatch",
-      "note": "Long thin red edged roof with central service office, grocery sign and red pump bases is closed up in game"
+      "note": "Long thin red edged roof with central service office, grocery sign and red pump bases is closed up in game",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "73917fe1e795069c0ba79b9ed5b62b6c8ecd40d0f83490d0e2df4ce12b90ecb2",
+        "note": "Red trimmed canopy across three pump groups spans open court. Central grocery booth missing."
+      }
     },
     {
       "id": "0029662",
@@ -192748,7 +193103,12 @@
       "photo": "2c8af0862d6abdd56d5e7caca5bed25f634c75422873d0610ee4035caff20b76",
       "model": "f82a07027a198e5b9ba6089af217eeecf4774f8e44dce19ad81422b1d7762d64",
       "finding": "mismatch",
-      "note": "Blue roof visible above cars on rear side of apron, brick front near camera continues around corner"
+      "note": "Blue roof visible above cars on rear side of apron, brick front near camera continues around corner",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b1012dc373d41cb66be459fccad840db7eee6f184cb5f0caf5b99cdd896521b8",
+        "note": "Blue roof over drive between neighboring buildings. Foreground tree blocks center of model."
+      }
     },
     {
       "id": "0011123",
@@ -192790,7 +193150,12 @@
       "photo": "3e97b680765a9f03a3d3f75dba8338903cdcb38e28f44da1680c1304b000984c",
       "model": "0b04e14404e08e26d94425ecb1f56a118cb3f5c1861989e855ae68c1b80ef8f6",
       "finding": "mismatch",
-      "note": "White panel overhead supported by posts and open area within chain link. Brown housing row instead"
+      "note": "White panel overhead supported by posts and open area within chain link. Brown housing row instead",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "ce79f12f5f71b8f53d6ee530cacb952ab8eb2757c00f2ab68551a79852626564",
+        "note": "White sawtooth rim on open posts with no pumps visible. Graffiti and fence omitted."
+      }
     },
     {
       "id": "0157274",
@@ -192804,7 +193169,12 @@
       "photo": "abefc54d4c5fedc5b90ab667187b0836c325099fa55ff3e567f0edf324ea7f9d",
       "model": "caece585ab45fab664a219397dc6b0ed442acefc7c86fc7dea9b23956455ff21",
       "finding": "mismatch",
-      "note": "White columns support glass shelter despite construction fencing. Game encloses the entire block"
+      "note": "White columns support glass shelter despite construction fencing. Game encloses the entire block",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "0de012131d403655ed0ab950ae12e4e335554d33217bb65b2f614ed24ad3bfed",
+        "note": "White shelter visible between modeled rooms in distance. Camera is offset from bus area."
+      }
     },
     {
       "id": "0158081",
@@ -192818,7 +193188,12 @@
       "photo": "257403dfd49561237f160b736bba8fbb232bf2ee97addbfc2769d8e8d22f8b91",
       "model": "cce9655928c76d056f356ad2cb395d42334cb1bf705de096920dcb8b542d34b9",
       "finding": "mismatch",
-      "note": "Open transit roof above maintenance trucks behind orange barriers now built up"
+      "note": "Open transit roof above maintenance trucks behind orange barriers now built up",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "f91d02cabd27fb071f687ebb7a72381078131601c201ae6379356dae6f7a654e",
+        "note": "Slim white row partly behind trees. Reference dominated by maintenance trucks."
+      }
     },
     {
       "id": "0003252",
@@ -192846,7 +193221,12 @@
       "photo": "34c1edb02f802a31776ef87b2bb9f86105c32b322eb96b366d9d8a2f9654d01a",
       "model": "c8a8ee0377927b4d942ccd69826f89455d0f8aa8012adfd75aeb7e63f0584052",
       "finding": "obscured",
-      "note": "Fence and stacks of material hide the interior"
+      "note": "Fence and stacks of material hide the interior",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "0e8075396ef3458233a6d0189ed124d57957ae7545f40597b7a6d469a5f04b5b",
+        "note": "Line of white shelters beyond trees. Reference blocked by green construction fence."
+      }
     },
     {
       "id": "0147272",
@@ -192860,7 +193240,12 @@
       "photo": "8e1f3f66137dce536791308d5176c24fe24b608ca8e2f636f4aa4c2b5d779af6",
       "model": "415baaaa15bee4af0315488b06aac63119bf657ff9185c702485297c710afeb0",
       "finding": "obscured",
-      "note": "Scaffold and barriers cover ground area. No clear view below planned shelter"
+      "note": "Scaffold and barriers cover ground area. No clear view below planned shelter",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "9e2f8f77fdd78c1cdfd5c4515af856a952680b2604ef4963921aac01f7e652ce",
+        "note": "Thin roof on angled white braces. Construction occupies photographed side of street."
+      }
     },
     {
       "id": "0106004",
@@ -192874,7 +193259,12 @@
       "photo": "8272357569a1e0fb835bf9bd622ab68f66ff9d4da5f207b5bda166f77bd4dfc5",
       "model": "fbb6bbc0fa265d37f5489c28b839f6060a9fd580d273d1a172473f6ce61fe718",
       "finding": "mismatch",
-      "note": "White metal roofs extend over stop with glass panels. Low box with windows in game"
+      "note": "White metal roofs extend over stop with glass panels. Low box with windows in game",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b5d69a38a070928387907cce863fbc3bbb3f40934b710017eb6bc80457d051ec",
+        "note": "White canopies along curb now have open bays. Glass panels absent."
+      }
     },
     {
       "id": "0164201",
@@ -192916,7 +193306,12 @@
       "photo": "892db93c7b90c28a80b50f8104224fe3a5e9666925262c4886b2dfdd8a9d83c7",
       "model": "0d40812fcd78fb11fd722ab78d579671ccb2e1e91b5885fd094698378c973734",
       "finding": "mismatch",
-      "note": "Orange and white station canopy with thin supports visible above equipment. Enclosed roll up doors instead"
+      "note": "Orange and white station canopy with thin supports visible above equipment. Enclosed roll up doors instead",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "7c1fba08dbcbd80568a6ba836b97d4d8a692cc869c9b91152bef0654f2bed371",
+        "note": "White central pier and bright fascia appear beyond street tree. Temporary barriers absent."
+      }
     },
     {
       "id": "0120839",
@@ -192930,7 +193325,12 @@
       "photo": "0b121e27c3d98f6c83ca38bf9e2de9d673722b3179013a6dbf3c09bc5dfb824e",
       "model": "2064ba89ffbeb065d6f772b7964a437c581ecd2b09f37328db687920940ad41b",
       "finding": "mismatch",
-      "note": "White roof with orange curve marking 76 and drive through the gap replaced by two floor building"
+      "note": "White roof with orange curve marking 76 and drive through the gap replaced by two floor building",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "1aee006e3ac9f71cba4302bc8be5b8d9209f92dd3676f5411aa4d9239507d0a9",
+        "note": "Two visible pump groups under white edge, orange line simplified and missing pole sign."
+      }
     },
     {
       "id": "0052410",
@@ -192944,7 +193344,12 @@
       "photo": "3a3292b5644faea554b6b1578212c29568aa09a91de3857a773246f59d40214f",
       "model": "3a1334c6277fc4f8cf2581f40abd9fdcc892bd6474689f1c7e499602af78ed50",
       "finding": "mismatch",
-      "note": "Long narrow red canopy supported on slim posts. Solid green wall across the pumps"
+      "note": "Long narrow red canopy supported on slim posts. Solid green wall across the pumps",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "047edc21e6d9e200aa1cfc7b17820357eb791138a39540c00c371470693d6802",
+        "note": "Long red edge and pump rows visible from corner. Billboard and grocery counter absent."
+      }
     },
     {
       "id": "0029662",
@@ -192958,7 +193363,12 @@
       "photo": "47a54fe4324cb5cede8238b2077981237a2b57a25244482e8d9ce8926b59250f",
       "model": "bacd183b7ce815c471af0b9f73f5f3eacaf349bcb012725f83c7eff39b12365f",
       "finding": "partial",
-      "note": "Blue band visible at end of lane across parking area. Model has open gap but roof shape unclear"
+      "note": "Blue band visible at end of lane across parking area. Model has open gap but roof shape unclear",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "bb89df24c40c9bd80c753e7875f75a3580d69eed516db1ab23b43d990d23c004",
+        "note": "Glimpse of blue roof between trees. Adjacent walls still dark and tree positions differ."
+      }
     },
     {
       "id": "0011123",
@@ -193000,7 +193410,12 @@
       "photo": "5c730868f5f1ebe6c4172c3033575c2431ee2bd2d10ffe307fdafb7a9d12bad4",
       "model": "c9bc07da1fd16466165006df971b9b92cfad35c196c2889c3a36e0b7ba347422",
       "finding": "partial",
-      "note": "Long white service strip in distance partially visible across intersection, sign at right dominates"
+      "note": "Long white service strip in distance partially visible across intersection, sign at right dominates",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "642f4fa8a89215ebb27d84223793153b2cdc41d9202a1f2724e491e0eacc7e6d",
+        "note": "White vacant roof beyond crossing, with no graffiti or fence."
+      }
     },
     {
       "id": "0157274",
@@ -193014,7 +193429,12 @@
       "photo": "634567fb7100b7e9da18620ea1beae31fb0d957a740403a1a43d2ba8834ed46e",
       "model": "0dca2822704b25edf4e593b78abb98d19b4285c89ed5952cf1d1109b84fe7d91",
       "finding": "obscured",
-      "note": "Visible construction behind fence rather than earlier shelters"
+      "note": "Visible construction behind fence rather than earlier shelters",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "1958f3af88161ad7ba09bf0ef76cb6d32c9a503a8134043df1388c27f1fad088",
+        "note": "Open white roofs on either side of plaza. Construction fence absent."
+      }
     },
     {
       "id": "0158081",
@@ -193028,7 +193448,12 @@
       "photo": "5e3019db752301fc0ec3914c3e6c9d533f5598d49984726a5f4adda1151d7a51",
       "model": "542c483be460334c4c9582fbd5f5c09320ba2ad3e586b4d5871fc0a2f2f82625",
       "finding": "mismatch",
-      "note": "Glass wind break under curved white canopy has become green walled doorway"
+      "note": "Glass wind break under curved white canopy has become green walled doorway",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "099206c9525a5cca36b7a97226dec61d0b0b0f8d88309926b771f8664bc0efb1",
+        "note": "Thin cover visible through rear gap. Two other brown buildings dominate this oblique view."
+      }
     },
     {
       "id": "0008210",
@@ -193042,7 +193467,12 @@
       "photo": "0a3c7b8b91e48e29f3baab88267633a81207d509fdec21309c8660cf33cb0987",
       "model": "54bfaa4721f9332e0d4914805229f7e6cc4fb0db960fd1c5ec1f8fe2af61aa44",
       "finding": "mismatch",
-      "note": "White unbroken facade and heavy hedge in front of roof now occupied by long window grid"
+      "note": "White unbroken facade and heavy hedge in front of roof now occupied by long window grid",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "2881eb890140c69a83e40541d55c793aca2ed11f3fa3f9e39dc335be0109ebee",
+        "note": "Long blank cream wall has replaced lower windows. Hedge and raised parapet still missing."
+      }
     },
     {
       "id": "0003252",
@@ -193070,7 +193500,12 @@
       "photo": "40f5699bb13f45c9611634de1a895096b7dc6e6faa8c4ccd4063a1b0b1b8f013",
       "model": "b304688302ebcf598bd6f7f2c3ee73c1bfefcbb7810db73eff69402f49ec1f3c",
       "finding": "obscured",
-      "note": "Far corner covered by fencing and steel building skeleton"
+      "note": "Far corner covered by fencing and steel building skeleton",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "47bcfb11365d212a44da00ff1f44a17825eff49d9b310351adf7c5cd3b6c414e",
+        "note": "Pale canopies by trees at road edge. Construction fills near block in photo."
+      }
     },
     {
       "id": "0147272",
@@ -193084,7 +193519,12 @@
       "photo": "9317fb0be4584397bc20588fee7f70efd741080c4bbc6d608885286e80a7cf1e",
       "model": "2412adc6a7aa2760a29f7502adf6965436595497c6c9fa9129a7260db7becbe0",
       "finding": "mismatch",
-      "note": "White curved roof over lane in front of works replaced by masonry room"
+      "note": "White curved roof over lane in front of works replaced by masonry room",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "d9b1483b68be189fa2a41b6ec91ad7975d319b41dc2f75c154bf7c307fdc4812",
+        "note": "Branching posts now support thin white roof. Sign and glass screens absent."
+      }
     },
     {
       "id": "0106004",
@@ -193098,7 +193538,12 @@
       "photo": "7142e0a680e3ca19f4227fb675c707af0a78bf6d72c8528e73ce299a41b6996e",
       "model": "26217e61c2e90e4ce2c10fcdb9f8294324a9e587411e64fa2ae2b2d478212623",
       "finding": "mismatch",
-      "note": "Entire shelter with white truss and glazed railing shown as long two level block"
+      "note": "Entire shelter with white truss and glazed railing shown as long two level block",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "22375fea4d0bc96fe3d422736c50a10942894751aded48e3a387cd4faad270c7",
+        "note": "Three supports now visible under white edge. No fence or railings."
+      }
     },
     {
       "id": "0164201",
@@ -193126,7 +193571,12 @@
       "photo": "721e1f7287ec24b5e92a23404db89b64661fabb2ef00b9fe76ee37551106a160",
       "model": "a2e96b4b54574403febcca48d8d7e283e7bb87ee01557947d28f5da538be4b73",
       "finding": "obscured",
-      "note": "Looking at distant trees above embankment. Not enough of the site visible"
+      "note": "Looking at distant trees above embankment. Not enough of the site visible",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "cbe0703591a79444a4a8d531fb73e8a71b9520ee8944c5fb87c7134366a7a693",
+        "note": "Long low shelter on posts beyond roadway partly behind trees. Surrounding landscape simplified."
+      }
     },
     {
       "id": "0062079",
@@ -193154,7 +193604,12 @@
       "photo": "0980f4fe0d26deae0c06ff68429e86cc2c604d7b1d5d873b81d931c6a237cce2",
       "model": "14deaa1c612e0943b8fbc836cc65467ad3ec29264c763b80b684ab4dc4d603b6",
       "finding": "mismatch",
-      "note": "Shell sign above fence, roof on open columns beyond. Game fills forecourt with windowed boxes."
+      "note": "Shell sign above fence, roof on open columns beyond. Game fills forecourt with windowed boxes.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "aee373f253a8722b9703467a279289e89b93535c1b2c23e80b349ef0549ee4fa",
+        "note": "Distant yellow edge of roof now visible above red dispensers but concrete corner has no mural."
+      }
     },
     {
       "id": "0120839",
@@ -193168,7 +193623,12 @@
       "photo": "00b0c74dec3898412807af855f4a52bbbd40540dc357ad37370c2f2532af97e6",
       "model": "fc1dcbc35fe394fbb38fc4437c18c584e14d318f3ff3742b95cdba46d61d7c96",
       "finding": "mismatch",
-      "note": "Orange striped edge over pump lanes partly screened by tree. Enclosed game block and garage."
+      "note": "Orange striped edge over pump lanes partly screened by tree. Enclosed game block and garage.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "29354a6e3e92a63ebe45a85788f2c47f3bfab7d803e874b7c25b5a2cceab5d05",
+        "note": "White roof edge with orange band and open rows behind tree. Narrow side building absent."
+      }
     },
     {
       "id": "0052410",
@@ -193182,7 +193642,12 @@
       "photo": "d8da7d14acebb491aa7478f6909aa91d724fc579dcdbbe995fce135688968d73",
       "model": "d0d32c8e5f610d5c3fc01b9f4b3bd4d749a804984bdb938aeec70e32b701f19d",
       "finding": "mismatch",
-      "note": "Across intersection a red trimmed fuel roof behind the shop row, low solid block in the game."
+      "note": "Across intersection a red trimmed fuel roof behind the shop row, low solid block in the game.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "beebc723c5f3dd91009ffe162339de4c5190bf302689f946438dd7b8d116fb75",
+        "note": "Long red edge and pump cabinets visible beyond intersection, with storefront detail absent."
+      }
     },
     {
       "id": "0029662",
@@ -193196,7 +193661,12 @@
       "photo": "9f38ae156789dcbe9b04f32a0a6d6ec007596e89bebc5fa63e657090ca6eb3f7",
       "model": "942711b6e8e10598769e262610e2e21fa07fd93d18a97184828b29e0478942fc",
       "finding": "mismatch",
-      "note": "Blue edge and open pump lanes behind garage drive, model closes rear of the drive with a dark block."
+      "note": "Blue edge and open pump lanes behind garage drive, model closes rear of the drive with a dark block.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "46b612f125495bfbbd8c505147603d14c2bc5bde017ee98e6b024bff56c54daa",
+        "note": "Open drive to blue roof behind shops. Tower has different window spacing."
+      }
     },
     {
       "id": "0011123",
@@ -193238,7 +193708,12 @@
       "photo": "f77bc54559599205551a65ebd633ef04098641baad9aec49de7f80f542b625e3",
       "model": "0a344e39eb255590160e547aa7473b9986b5465835336a69841580573cbc2178",
       "finding": "mismatch",
-      "note": "White canopy on slender columns behind chain link. Game has upper rooms and two garages instead."
+      "note": "White canopy on slender columns behind chain link. Game has upper rooms and two garages instead.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "ebd51142b0792f294b20b0cded30f0fb76b5fbdbf6b52ca650958629933cf886",
+        "note": "Open sawtooth roof on three posts, with adjacent tree. Chain link and freestanding panel omitted."
+      }
     },
     {
       "id": "0157274",
@@ -193252,7 +193727,12 @@
       "photo": "18823e00db84475a77573676eca6fa18f295e923ea93f6b74d0458571d5cce65",
       "model": "ff8a1943d60dc15db98567b95c7099ed2262c1b306d403fcd32a108e53cb1e60",
       "finding": "obscured",
-      "note": "Tower facade and intersection in view, small roof in question screened by trees or out of frame."
+      "note": "Tower facade and intersection in view, small roof in question screened by trees or out of frame.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "a4e520fcbd80377b5d39b6f63de94a38f9f27bb43c42908febae0873d3fb70a9",
+        "note": "Small roof glimpsed between trees and two remaining rooms. Camera offset from photo."
+      }
     },
     {
       "id": "0158081",
@@ -193266,7 +193746,12 @@
       "photo": "26a7df2e401b3d3836b0d8baac1d8c5c37f1044db8392531cb4c063dadafea72",
       "model": "9c352ce047898ab3427d64bdd305e2e0a0bddcc89402aa007daca33d3ea06bce",
       "finding": "mismatch",
-      "note": "Continuous white shelter on diagonal supports beside construction vehicles. Individual model blocks enclose the space."
+      "note": "Continuous white shelter on diagonal supports beside construction vehicles. Individual model blocks enclose the space.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "03044da3671af97f6e545c1f8a6714b2f477f21f6c15871814603ac1396ec916",
+        "note": "Long white edge visible over open forecourt next to brown booth. Missing temporary road works."
+      }
     },
     {
       "id": "0008210",
@@ -193280,7 +193765,12 @@
       "photo": "f2d2c871a2ee6156acfd009f6523cb55320a5a0e0d6ab4db682d02a6f00b3bdd",
       "model": "23f8478e320db1dc23e28d863907fb68dcbce2cc228aafc3efb5c5f66290c560",
       "finding": "mismatch",
-      "note": "Long blank white wall over hedge instead of repeated ground level glazing. Far side hidden."
+      "note": "Long blank white wall over hedge instead of repeated ground level glazing. Far side hidden.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "506a4402f6ebe04cfcc5fd9f171ca02480f2ba5de4b0253eb5a9e35870d2d454",
+        "note": "Continuous pale wall across carport rear without the hedge. Top line simplified."
+      }
     },
     {
       "id": "0003252",
@@ -193308,7 +193798,12 @@
       "photo": "728b5221aa657b3801da824a93fb189ee0c7830d0348d522f98e559c25099b2e",
       "model": "9be8b207bcdc07265c9cb8e4fe1f4f0f556ca288c9b6b2454785cf83b30af1ef",
       "finding": "obscured",
-      "note": "Fencing and temporary play space across street. Cannot align an individual roof with this view."
+      "note": "Fencing and temporary play space across street. Cannot align an individual roof with this view.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "e171ea31dad35a28bdea3afb7f35ff4677eeae9c3c2812932ed687ffd6fb2146",
+        "note": "Pale canopy roofs visible near center but temporary play area missing."
+      }
     },
     {
       "id": "0147272",
@@ -193322,7 +193817,12 @@
       "photo": "cbeb16df0e0b354105fc9c11706e8d7179c8f25bf3ead2870959f4f01bab40e4",
       "model": "5defb7bdbf9db0287fdad3ce610f1c90aaec2cab29501676d7687684eed1bc30",
       "finding": "obscured",
-      "note": "Concrete column fills the view in front of the small building."
+      "note": "Concrete column fills the view in front of the small building.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "abcb3164dbbe45a86badc9358910e081ea61eec81734c081be4f417196d67a12",
+        "note": "Wide white support forks behind blue court. Reference remains blocked by pier."
+      }
     },
     {
       "id": "0106004",
@@ -193336,7 +193836,12 @@
       "photo": "a757d53cd62593bc8fcf7717df4e0e6986a3b970677aba59456a15e790ffaa1d",
       "model": "f7f695b76cdc8cfbbcce1f51bbc2eae9d47eb2a9c77266b1d8c7655694a7f32c",
       "finding": "obscured",
-      "note": "Wall and street trees hide the roof behind the tower. Camera is looking down the street."
+      "note": "Wall and street trees hide the roof behind the tower. Camera is looking down the street.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "0f7df7b697e43db53d7c5cbcb196ca93c7f39813355a6d12f50db0d1601f2a3e",
+        "note": "Uprights visible between trees at curb. Source image looks farther down street."
+      }
     },
     {
       "id": "0164201",
@@ -193364,7 +193869,12 @@
       "photo": "4def07f1027f16d70c993137b2e61f763c5ef0b79808ac795de559dec68eabdc",
       "model": "a221eb38ba866dda28fde525916b17b7dc49fa5880850a9f0b96221638893686",
       "finding": "partial",
-      "note": "Narrow pale roof through trees in the distance and a low modeled row. Openings are too small to resolve."
+      "note": "Narrow pale roof through trees in the distance and a low modeled row. Openings are too small to resolve.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "00cb70d790afdea4a85f28a64a57a43da3daa5fb848d4e42ddf397d910c7929e",
+        "note": "Narrow roof through trees beyond front lane. Model has additional posts and sparse foliage."
+      }
     },
     {
       "id": "0062079",
@@ -193379,6 +193889,618 @@
       "model": "ba88b0f4a34cb64656fc61d288b9ad1e2bbf1fe31fac1683a967515189b7fcc3",
       "finding": "mismatch",
       "note": "Projecting deck over open vehicle access in the alley, small brown wall and continuous blue cladding in game."
+    },
+    {
+      "id": "0072921",
+      "segment": "299000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-22",
+      "source": "6efbc5d73454b1c6a5390a5a0ae457388de243e07fab8179c6a8fefb6f0c5f03",
+      "yaw": 0.4296016,
+      "photo": "eca7dd5d802bb37bd842b8850918dd82a869f25ac6aa11e418c6a9f9a8fe7ea0",
+      "model": "175be658810c77e93ef1fad1b66947f6e35cb7d82017810b20cdccb79dc97e2e",
+      "finding": "mismatch",
+      "note": "Graded fenced area below an orange and white canopy on posts. Enclosed bay and dark residence in model.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "bb8e0f0df36953f54ae4aa4773f88bb5dd64f3dfe0d98af14475a3322ae21bf2",
+        "note": "White posts and striped fascia on bare apron. Construction fencing and dirt mounds absent."
+      }
+    },
+    {
+      "id": "0136454",
+      "segment": "911101",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2023-10-04",
+      "source": "78b65ee6aceb03ef771de77a357b5f85271194fb16936c55ba045f4d3cc08a64",
+      "yaw": -0.8900863,
+      "photo": "f09e3d16acfeed1e312fadb7209f769ee305fe75e46a623619ff24ae0a73fd28",
+      "model": "0803db857e79ac442fed88bbce5b653971d5f0ed6b7c87a89f37cf52105562b7",
+      "finding": "obscured",
+      "note": "Utility trucks, cones and tree by construction at the corner, cover behind it poorly resolved.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b63aa68b1dd888d735bb17bce48ebcc95533f162bd7903aab8ced39ce5d88571",
+        "note": "Open blue roof over rows of pumps in the distance, screened by a work truck in reference."
+      }
+    },
+    {
+      "id": "0012326",
+      "segment": "11866000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-10-12",
+      "source": "eee8c9fe76bbf1144e7552e1b411d31defffe0a04291ca747856b856694601f9",
+      "yaw": -1.9969484,
+      "photo": "6d1bc04996faeb81431fc4f0934613dbc4ce026ae233d8764a371d343186c4e8",
+      "model": "4eb1d1b096dbc2e741d1ca1c7c062db0b94991bf1e42a982e9b31450c73611b0",
+      "finding": "mismatch",
+      "note": "Long white roof with blue band on posts behind two street trees in place of low dark rooms.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "40e5b60d7a537adb257a32d65cc633c1b5517fc7dfc11c045ed25fbb178683fd",
+        "note": "Low pale roof between two trees with open space to either side. Walls differ behind."
+      }
+    },
+    {
+      "id": "0063114",
+      "segment": "489000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-22",
+      "source": "9d3d31ccab8bf4fc66b9fe7bb0967ed51afd3854fed59f29011405fad14eb97b",
+      "yaw": -0.4668202,
+      "photo": "10c3d8315ad308cc34fe39ade6613b584b5c86f45859ef37fe8e461fafd708e6",
+      "model": "be13ef186fdaf2f85a7d4c98177b74618ffabe0db9fb5ae6d53c830e761ec96c",
+      "finding": "mismatch",
+      "note": "Wash passage beside turquoise wall, sign on freestanding pier to right. Apartment door in the game.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b63f875b156033c44e6ca51a3469f57803040c7df2db1509790d444a4d1c2c15",
+        "note": "Side view through the teal pillars. Short enclosure near end not in model."
+      }
+    },
+    {
+      "id": "0145093",
+      "segment": "10601000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2022-12-08",
+      "source": "8e60e45d3d2e537d9895845a48ba6e2e7d3fbb2ee4859e0d63e39a84601e9136",
+      "yaw": -1.4483693,
+      "photo": "199e8cf49455bb916e9e5ca25c3aa60a89fadec0da920002c841c8c113d12019",
+      "model": "a035ca1673290fcabc3f5e2ab8bd532062f8867cb466ac1b9a93d4644d68b0c6",
+      "finding": "mismatch",
+      "note": "Broad pale fascia under sign, two open rows of pumps in front of a brown wall. Infill closes lanes.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "05331173cd543da0f4b07986787774f6cca93e0a4dbfc958e0a1cfe767122631",
+        "note": "White edged cover on two rows of pumps with open forecourt. Blank rear wall differs."
+      }
+    },
+    {
+      "id": "0003806",
+      "segment": "8737102",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2021-08-12",
+      "source": "5f34f289b0f182b271679b14b6d42f13b2216dc7982fc2f10ac9339b145c3587",
+      "yaw": 2.4410385,
+      "photo": "271efbe77ee1ba4d233d3717e826366dccabee17effd45337462b36b1dbdd878",
+      "model": "7ac9bf0ac7f3c008f999aa37cf69eb7771e90362d4d382880e9034bd656a50c5",
+      "finding": "mismatch",
+      "note": "Pale columns and repeating overhead rounds over deep open passage. Three solid floors block it.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "ad2d868da66f7442783101a4bf6d7c3441a221e534ffebdefef6686c72281519",
+        "note": "Nine open spans with repeated rings above red paving. Two center bollards visible, background different."
+      }
+    },
+    {
+      "id": "0013714",
+      "segment": "2423000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2023-10-11",
+      "source": "39fe5485bf720c188d7114355f08d18e50e340c805208afdb2ff9993533f726d",
+      "yaw": 2.2774432,
+      "photo": "ae6614a28e3b8bdbc5258713de152af001cc9d5a18cddb241f4179419bf3dcbe",
+      "model": "06d179fd523c7ad649f9df8b8ef073e2b6bfb3f9dc2918f8fb482e955a77096e",
+      "finding": "mismatch",
+      "note": "Blue and white roof over tall posts beside station, open drives reduced to dark wall row.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "b045db6fde8eff1e7b5577828b8a68f0fc43c3b5f815973591ad90a5d47f7a04",
+        "note": "Blue strip over three open pump banks. Toward right missing price sign."
+      }
+    },
+    {
+      "id": "0129387",
+      "segment": "1847000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2023-10-11",
+      "source": "98c7309181e51de461ac468f40df97c9369cf9599c4abf2eba0893cf23123307",
+      "yaw": 0.573982,
+      "photo": "741c85bd1886890a2d4c8e447d2131dc205b20f46e10b0b07d67a6559380799f",
+      "model": "80045ab1e4ab4c218e1ca0318af82ed795405cd26df7584f3424b0d5be5a4794",
+      "finding": "obscured",
+      "note": "Glare wipes out roof detail across the intersection."
+    },
+    {
+      "id": "0028108",
+      "segment": "11924000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-10-16",
+      "source": "4c04a1c2c7005e341dbec95526b4f3e180b4f798365fc63450379e0edd676642",
+      "yaw": 2.1362694,
+      "photo": "a39bcb4ec303cb0986f4c347d93d3acb14f46bd293ed9ef28bbd74ee45fdc3ef",
+      "model": "b36f0268330b4c3b35bbd250cce1bab3ca4f8756835df24a219990a5959afaf9",
+      "finding": "mismatch",
+      "note": "Blue white roof over pump bank across from Shell. Two storeys cover it and adjacent station.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "3f142ba3d8262ce5cc4acab2cc387a660e32e5f6ce0d6414dec84e6f3514316a",
+        "note": "Open station across intersection with orange trimmed canopy. Missing tall Shell sign."
+      }
+    },
+    {
+      "id": "0003202",
+      "segment": "10801000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "4a2848b0f5bfcb0e936532751b18a406241c40c5d5a5326b4e6fcfeca747fd15",
+      "yaw": 2.266264,
+      "photo": "438af93d44dfdc264c8aa871236e0a29f5134dc9b93b344a5946f04b1d953941",
+      "model": "eb7143a40ebc76c3aabaa34a42f2d1e6f9e0daf009c5b78c53ef2aad79cb3dfa",
+      "finding": "mismatch",
+      "note": "Mural end on long open stall row with paved lot on either side. Model end has a door and window.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "cfcfb7effccc6256df4d64622b8df3261ad0c96a010d6c7d92efaa97ffdbdc37",
+        "note": "Simple green end with projecting roof and red supports. Painted mural omitted."
+      }
+    },
+    {
+      "id": "0011440",
+      "segment": "930102",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2026-10-06",
+      "source": "9d0e46a2a0ce535d24edb86c6df92a3981c80382657e3680a4a1eecf610db30e",
+      "yaw": 2.9488173,
+      "photo": "e7f18219db134c7e2190569a9856190a7efa85cd90d4a24b332ae42bbf03472f",
+      "model": "9a369b87ce3808c042fbf73b33f0a25f12a2a4ddee74a7fe5042ad76303462e4",
+      "finding": "mismatch",
+      "note": "Chevron rim extends beyond two islands to right, game shows continuous room and large tree in front.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "314b8692fcf97e404c733b7acdf048f293bb59b7824b12a76862b5e207e6efa4",
+        "note": "Blue band above open row behind one tree. Hedge missing."
+      }
+    },
+    {
+      "id": "0072921",
+      "segment": "299000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2021-08-12",
+      "source": "b42a6d5fb34e78e46981c6be8d3df87764d9a95426200a3ab8e1d8019ab1c9d7",
+      "yaw": 0.3203881,
+      "photo": "0f43ce95445fed11de400d092297266ef786ec6841342fb5a232d500239bbc50",
+      "model": "468c16e51cac76207ef2529f2b91efe6f559b20030b3446b17069492e93dcd14",
+      "finding": "partial",
+      "note": "Wall behind bare forecourt and tree with strip of orange over the top. Model has two tall dark walls.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "532f3cdd46890e0fcb4b6058b827e4d8965a0eadc49cd1e8f53b1210cdc361f0",
+        "note": "Striped canopy remains above open ground beyond street. The adjoining white wall is missing."
+      }
+    },
+    {
+      "id": "0136454",
+      "segment": "911101",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2026-10-07",
+      "source": "d4dab4a2dfe93a1591899cb020f548ef46c0e50ce5691f8079caccfba3e71a91",
+      "yaw": 2.1018646,
+      "photo": "ffc045e0413af73f4a972215475a313ecb503175fba717495874df94e61108a3",
+      "model": "074dbfcbe43f2835eaa758bd8c380db2cdefa244ad365a072dfd1c7cb57ca484",
+      "finding": "mismatch",
+      "note": "Newer image shows blue and gold canopy over open pumps. Model has flat dark facade over lot.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "c408607d69f48ee806ce34913a3fc1ccbc3d5a2c66bd6a7562e620c27fd56367",
+        "note": "Gold and blue frame visible beyond end house. No longer a dark room at this location."
+      }
+    },
+    {
+      "id": "0012326",
+      "segment": "11866000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-10-12",
+      "source": "b2334df0f10286976a57f9a82c5997b6ad25aa0e1ee7c712224cfce484f9190c",
+      "yaw": -2.8815718,
+      "photo": "85dba2acd3b4cc0a19a2e2624d0daa31176f80976426cc91a0624f4e7898d194",
+      "model": "2bcf346d9b9cc6db9e90ca3ce84510fa7f62a977a8a2320fe7172e98dec6a229",
+      "finding": "partial",
+      "note": "Tree and parked cars block most of white roof. Tall game wall along the lot edge.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "690a00f5a36d61560f18d79e848bbc5bf2652042d81169c0f2fbb7ae309e36c7",
+        "note": "Can now see from street under cover between tree and curb. Reference still cropped on right."
+      }
+    },
+    {
+      "id": "0063114",
+      "segment": "489000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-23",
+      "source": "b454e6c6e54e4cb6ebc95bf44d228f2bc28ebe78226dd27136f9f091b8a49d80",
+      "yaw": -2.0221096,
+      "photo": "41b3597b1ef83b0f87dc0b226cac09c371a533c715a22850814832b0a01949d7",
+      "model": "e7a303228edf4102c7aed30e6b0b3782ee8a34f79d87e886898b9e292aad9c83",
+      "finding": "mismatch",
+      "note": "Four clear openings under flat beams between green posts, turquoise rear wall. Dark olive apartment block in game.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "086efdbc3ce4ff8c26df8e63aedeb8ec0c56da464b1ba392cf335688c2f84e33",
+        "note": "Four stalls under beams with teal supports and rear panel. Model omits upper billboard."
+      }
+    },
+    {
+      "id": "0145093",
+      "segment": "10601000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2026-10-06",
+      "source": "7cd8f5f33bdbfbe66ca543219892390d5df48a1fd66afb8f379e1367f54bc070",
+      "yaw": 2.3173701,
+      "photo": "8ec4ea7c17396407083e0df43dfa73c8b8e4699288193a07c78b17607fdf7440",
+      "model": "746e013e0ab4667997c3d6cbee30c1ae1a8a7ef7d524d74bcf526a345ce0be88",
+      "finding": "partial",
+      "note": "At the left of red shop, the pale canopy is visible beyond a tree, foreground residential wall in game.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "bd026209d08e0441ba1b3d7ee4bb5889afd4a32392777036c4109edbac6b9b08",
+        "note": "New white canopy visible beyond red storefront through open area. Neighboring shop smaller in game."
+      }
+    },
+    {
+      "id": "0003806",
+      "segment": "8737102",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2022-06-10",
+      "source": "0712e6ef9957123b4546ba0cdb32f7266c0eace61e057ab5632706862b37e621",
+      "yaw": -3.1072354,
+      "photo": "b2e6544cdb5dc775c95072159d5aafd3b946f612135553625722f5713ea82006",
+      "model": "7d4e2198015a5e00277782c9f02c81c264d4a189f44046a0ac322131487a2882",
+      "finding": "mismatch",
+      "note": "Round openings overhead in deep passage with side columns and a lit wall. Modeled brown front stands in the aisle.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "d3e64729cd63f3c9d1f13022a0a97412418e99c2d5fd40fdbf6866dd8116e25a",
+        "note": "Red brick walk, overhead rings and columns present. Angular roof edge and dark glass remain different."
+      }
+    },
+    {
+      "id": "0013714",
+      "segment": "2423000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-17",
+      "source": "5a6feee7ca646d22095224d7fbfca6b760a22c176d2c799b6ff3ff271837b752",
+      "yaw": -0.04558,
+      "photo": "ea3a5b12489dbcc32add8d823e9fbea5ea906cc401627cadbeea9d9f31ce8351",
+      "model": "44e721c499e3e783c148ab7da198b7c7482a00961c34f0e3d9bda1797df4a7c6",
+      "finding": "obscured",
+      "note": "Two trees and parked vehicles obscure all but small parts of blue trim.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "f178f7023c3204dfda2ebc44466156a21ba0685ca7a4b37c60ac3dfb5f67e113",
+        "note": "Blue fascia over pumps now visible behind tree crowns. Forecourt and parking still simplified."
+      }
+    },
+    {
+      "id": "0129387",
+      "segment": "1847000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2023-10-11",
+      "source": "a40f8692fa7ad561eacbd5d77bf094d9bf21ea5fd939a1c7f5579dd6d5cedf62",
+      "yaw": 0.718673,
+      "photo": "0bf507dd53bb1886b1f2a4f5bf771bfe4fb24c0e6766b16034a35337d9d20f3d",
+      "model": "4f28ad5db6e545e0a3fb9feac215eacf77c9e97d73b52107cf8621d617868c30",
+      "finding": "partial",
+      "note": "White and red gas price board and low roof behind tree at intersection. Pump layout hidden."
+    },
+    {
+      "id": "0028108",
+      "segment": "11924000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "898377f24d2341e9865dc07155ac4b4b45ba4a49494a65d86330ca8e4250d078",
+      "yaw": 2.012863,
+      "photo": "7ec7f9926f319115d75d2d1c52eb6777d0ba24b2757113b18c08356c5c26577d",
+      "model": "020ad0d84c1f6db7931141a788987d6a914a02ba0cef5f3ac808bc711e076230",
+      "finding": "mismatch",
+      "note": "Blue and orange stripe on white fascia above pump island on posts. Solid brown window row replaces forecourt.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "ea310677595908ee574e492ac8eeeffa28d06d47004bf38f4b01019640bae22d",
+        "note": "Pumps now visible under white roof. Orange band runs straight and sign is missing."
+      }
+    },
+    {
+      "id": "0003202",
+      "segment": "10801000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "56829545a0f0b8d317b4b88c23271155c7e4079c8e97193b3ab2a40c90842b01",
+      "yaw": 2.0688343,
+      "photo": "1b1ec05052de376bec9a8e19ebac08b01c0c3c366932ab0f551065a35087f221",
+      "model": "65d9a593b3b49d86858d1f54c4ccf783dc54391c67c6727d5aefdb0ea5d430e5",
+      "finding": "mismatch",
+      "note": "Long market roof at divided road curves with painted end. Model has windows and door.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "6e1fc1120e0ff68b07ba4d88214867b105bb4f295049109f07d801d34d5ecec6",
+        "note": "Market aisle on repeated red posts with simple end panel toward camera. Lane markings missing."
+      }
+    },
+    {
+      "id": "0011440",
+      "segment": "930102",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2026-10-06",
+      "source": "b9cd36493c67a98041e5cd42d4bd97b06ee8c020dbd72fdd4ab1e9ca3de4f5c9",
+      "yaw": -2.4561431,
+      "photo": "43403123b3bb5ab562663559eab90b149474d22cad13c42e3569870aaafd6b4c",
+      "model": "874e4a6263c5a89fdeddf37223d21d4f76e8d540909099bb414369f98fc823b7",
+      "finding": "mismatch",
+      "note": "Wide white rim with blue panel, visible through to building at rear. Tan rooms extend into drive.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "6db57521659f01e1a7181ce27b043b1f46362cd7c7c008fd01821c3f1cfae0c1",
+        "note": "Blue rim spans three open lanes with no masonry at front. Tree positions and signs differ."
+      }
+    },
+    {
+      "id": "0072921",
+      "segment": "299000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-20",
+      "source": "d95a32ab27b5440f9952cac57e6d6d2382d3bb9dc57c39f9c94ab4d126a3baa2",
+      "yaw": -3.0771829,
+      "photo": "fab99a5f6b47ce2edd9d9aab71d5c74884cc936ef763c6918ce657da39ac123c",
+      "model": "2c33c7bb7733cf20aa821bf37c40fe9b286d4380df65b2c5fd3ba5cc37377e46",
+      "finding": "mismatch",
+      "note": "Yellow and orange fascia supported above bare ground behind chain link, game room has two full floors.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "4b1a243c400f1b7c2a805841b5a3f26df7f7f2201bf7a34ac8034081e10d331d",
+        "note": "Empty forecourt below striped roof on white columns. Fencing and rubble missing."
+      }
+    },
+    {
+      "id": "0136454",
+      "segment": "911101",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2026-10-07",
+      "source": "5249246d80f4520167454f728831f052fbc69c453202b79171dee846e63932ee",
+      "yaw": 2.2692859,
+      "photo": "cd9795ac4296daa7ae93435dca4aaaebd0734ed7713fa3d8da200a83120c3b6b",
+      "model": "9c6f16824cf826fdd97699a88da92e646d422b66827dc40bcea1b2d4708b561a",
+      "finding": "mismatch",
+      "note": "Blue and gold roof over white columns and pump bays next to low service building. Dark cube fills it.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "31775e6d86021b9375668549cbdea103d41ab63a9f2b4d35db730e44396dc541",
+        "note": "White piers below blue and gold fascia beyond corner. The tall price sign is missing."
+      }
+    },
+    {
+      "id": "0012326",
+      "segment": "11866000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-09-20",
+      "source": "9abaee86b6095562e830e2af0e159808063414523dfa41f2cc6213a6debcc1d9",
+      "yaw": -0.2294336,
+      "photo": "2c7550a357d1cae486cc03059411b1802dde58d82d6a8e129517bcbabbefcf40",
+      "model": "dd4e146bc666343e395ad6360571646799e9f9ca19d1b572f731e05cc6a592cb",
+      "finding": "partial",
+      "note": "Edge of blue band barely visible at right behind tree, most of frontage is off frame.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "56f236b18ef365900714b304ffc877acfb3422cbf8ed94fe08bf0aa587e3f337",
+        "note": "White canopy now supported on freestanding posts. Real station near right edge of frame."
+      }
+    },
+    {
+      "id": "0063114",
+      "segment": "489000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-23",
+      "source": "3ad8555a114ac3b7d04260a2d4dbb0d63d0b13863733ccf81bb690c8e2f5e90f",
+      "yaw": -2.3753787,
+      "photo": "bea735e67812a768b11d4c202c837f7ffdc461190ced9b3515c4acff42fe71f4",
+      "model": "bee3b4211c8f1f7e8293b8cef4f40c33ff8e5713b485508cd22ae4dbfc510e6b",
+      "finding": "mismatch",
+      "note": "Thin cover on posts and turquoise rear wall behind four wash stalls. Two rows of windows replace open area.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "6e7f2db77e31ebd148a71ba024f72ef22cf61cf18d1914d5a8f9be8ae5b6f758",
+        "note": "Four open stalls above columns in front of teal back wall. Missing graphics and shop signs."
+      }
+    },
+    {
+      "id": "0145093",
+      "segment": "10601000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-10",
+      "source": "92bdce22d33f63038aad87a5214d8209f21beebb1b59263e73d06a3d72cfd638",
+      "yaw": -1.018549,
+      "photo": "0fc68e9ac27ce33b6c3c7b19b8b745e082fe4c2021eda4209e4827c99e4320b3",
+      "model": "b5560d20f00b14ddd2487099d544ae2a7695119e82e4bbd2d1b5d18fe1f749f7",
+      "finding": "mismatch",
+      "note": "Flat white canopy with open drives beneath and pump cabinets beside tree where there are apartments in game.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "51498d9359da1395502b6a8b95de2b349bc46a2a0f538a557d367303e5713778",
+        "note": "Pale canopy on paired supports and white pumps visible through trees. Road is wider in photo."
+      }
+    },
+    {
+      "id": "0003806",
+      "segment": "8737102",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2022-12-07",
+      "source": "8fdbd7997d4b202965a89f258476003ee2121700f66051875c576f5050d0b5ad",
+      "yaw": 2.8060674,
+      "photo": "0591481ca856356a6afb15c2d50aa118dd0cc9ea6a32cda68b34bc8095d2f871",
+      "model": "8b971a17ccae303cbfb5961f0497e063cd9e506c0a44698b2dd7e198a8b3ecef",
+      "finding": "mismatch",
+      "note": "Paired columns and rings on diagonals, bollards and red paving instead of a brown box against tall glass.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "43b031bc1b5d9fb402a80d68dd7800f93824c493ed7a706c3d85c2786ea47453",
+        "note": "Column bases, red floor and rings visible along avenue. Fewer bollards, rose paving ends early."
+      }
+    },
+    {
+      "id": "0013714",
+      "segment": "2423000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2023-10-11",
+      "source": "a7f587d2b5ae45c5b59117ef194f038d7605100d6f35e4c43109f432f87ca0ef",
+      "yaw": -0.5598071,
+      "photo": "bcae912b1c3ecf91423542b52aa5f8e1ae65dc646e504a76237219cc171c77ee",
+      "model": "2437d45a6c5b59cd872a1e3f1f2b936c337963e8703e86b7a4c2044488045d4f",
+      "finding": "mismatch",
+      "note": "Chevron blue band over open drives repeated as low dark facade in game.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "a1cfe862ee219c7b08082952391414588409645a2fead020f038493c46274216",
+        "note": "Three pump aisles below blue fascia beside street trees. Neighbor has dark repetitive windows."
+      }
+    },
+    {
+      "id": "0129387",
+      "segment": "1847000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-17",
+      "source": "28f5920d1c15c4acb84c19cf5f5a04b30ba3cd1bb96e34468d2f3fc4f69d2150",
+      "yaw": 1.6565585,
+      "photo": "076fee8d7f835f7d52a0abaf78ce50f4716b12720257a24a4109e368ff5d95b8",
+      "model": "7cff39272cac585afc278dbbbdef093fc62561fd5506ca8d23408f7c339f0a0c",
+      "finding": "partial",
+      "note": "Vacant fenced ground and trees where low enclosed model stands. No clear canopy now visible from this angle."
+    },
+    {
+      "id": "0028108",
+      "segment": "11924000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-10-16",
+      "source": "337abbed386236c0317fbe6dc08e9b02911812976037714d78952e6cf4a2b983",
+      "yaw": 2.0204366,
+      "photo": "7eef8a437c93f53210009d1cef1c0076ecad31ee03f5cb700b506d994e19913c",
+      "model": "37ba76c70c04543adf7f1dfc49762a0919ec8d74843ea165505a16544a263495",
+      "finding": "partial",
+      "note": "Delivery van obscures corner near station sign. Blue trim visible across intersection above open drives.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "7a875995d5ac3360f9b8cb99cf77a12fa8be08b662feb52fa65f66e8a068cd75",
+        "note": "White cover across road with no tall price sign, closer Shell roof now at right."
+      }
+    },
+    {
+      "id": "0003202",
+      "segment": "10801000",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2016-10-04",
+      "source": "95ab4075908310fcbe8053e331a0c9c89406bc2cb8df9a7d29b38501f8df5c9e",
+      "yaw": -3.0404547,
+      "photo": "65aa1c42b28da3f0d0d8f4ab13cfab7c467f7fe99c54b4c92badf90237d73dac",
+      "model": "b34c9214fac595b2dc4c986190d230b405a1a4b00c11f2938045b2ae6a4a333b",
+      "finding": "mismatch",
+      "note": "Red edged posts, dark open row under light roof and painted end panels. Closed wall of apartment windows.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "99d2747876ef6b14cc604485e42b0f6c3106c9a6b088a0b7468848ed71cfb514",
+        "note": "Long open stall row with repeating red uprights and plain end panel. Sliding screens absent."
+      }
+    },
+    {
+      "id": "0011440",
+      "segment": "930102",
+      "baseline": "e3097c1d8718b105017515b1003d1f1933690d43",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2026-10-06",
+      "source": "c72e769dafe808765499c6a40f917a54abfb6e0f7df9e4adb7680f0924f71d22",
+      "yaw": -2.4377459,
+      "photo": "9cfb60b690b18db8c3249a1d5d14a295dfe25dcda9784e674820608d0fc6656f",
+      "model": "ee0f811310ceb900c35c12f400432ae9bd1095e5df2c4144acd48ee33bef8791",
+      "finding": "mismatch",
+      "note": "White roof with thin blue band behind freestanding price sign and tree. Enclosed rooms in game.",
+      "recheck": {
+        "revision": "open-roofs",
+        "model": "73271b7169b08edeb77e8e5a508aae7655edace7a4f535ea00323f1e485e8663",
+        "note": "Blue fascia and columns visible past roadway. Tall sign and roadside structures omitted."
+      }
     }
   ]
 }

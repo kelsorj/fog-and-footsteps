@@ -1,6 +1,7 @@
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
 import { rankinDrives, rankinRow } from './rankin'
+import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
 import { lincolnBuilding, lincolnPaving, lincolnAprons } from './lincoln'
 import { irvingSteps } from './irvingSteps'
@@ -354,6 +355,7 @@ function groundTexture(
   }
   if (z === 6750 && (x === -5250 || x === -5500)) brightonGround(g)
   paintWalkways(g, block.details)
+  if (x === 1000 && z === 0) arcadePaving(g)
   for (const [color, pad] of [
     ['#c4bcac', 6.6],
     ['#807766', 0.58],
@@ -530,6 +532,7 @@ function architecture(
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
         lincolnBuilding(batch, item, near, entry.owned) ??
+        openRoof(batch, item, near) ??
         irvingSteps(batch, item, near, entry.owned) ??
         irvingMarket(batch, item, near, entry.owned) ??
         irvingBuilding(batch, item, near, entry.owned) ??
