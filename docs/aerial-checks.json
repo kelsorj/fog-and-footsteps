@@ -18925,6 +18925,90 @@
         "model": "8146f143c591731df1e60c9a63c319707638ccda62b7d438d409619b382d2b2b",
         "note": "The garage at the rear is now a lower blue-green plane, partly covered by a narrow projecting room. The exact boundary is indistinct in the aerial."
       }
+    },
+    {
+      "id": "0000167",
+      "segment": "3699000",
+      "width": 276,
+      "photo": "94c6a0892cd05e9815add496cb5f5998a4e356de6295da514d8aef85a69d593d",
+      "outline": "96bbf6e8a35080948ad665751a541eb66e9bbc73bc2941cb8c614f3f894e73d2",
+      "model": "7a12fe9634ea3d63180dca275fa2f404d20200bbfbfb609a8bd28661a85b8bad",
+      "note": "The stepped parking slab with circular ends reads as a solid roof. Bright dots on broad grey surfaces suggest exposed top decks. Individual bay markings are indistinct at this scale.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "431c06a22c62367819391ea891e282ff001d00d82198cb6fcfa6b03621b151ef",
+        "note": "The long parking slab now steps between grey decks with a distinct circular end at Carl. The rooftop parking layout remains an estimate."
+      }
+    },
+    {
+      "id": "0003770",
+      "segment": "7278000",
+      "width": 76,
+      "photo": "162f750bd601edece0a20fbaa3939960ae0fab7444e726bfa9af86035d94c4bc",
+      "outline": "5fee83c4274a15ae8678d7b236647583efa246c1df3e3778ea2a001d8219791c",
+      "model": "fb635286bd63ea3b6497726cf0460d77f66b76874c67046e13e714a0a1dc243e",
+      "note": "The darker roof with light rectangular features is nestled in the inside corner of the deck. The model shows a much browner undivided top.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "e4e1f135026f1db1e13e48f6d6c8184a4e8d2d52b115212258618f8a61d5e7b2",
+        "note": "Three small raised light forms sit over a darker inset roof between lighter neighbors. Exact equipment shapes are unclear."
+      }
+    },
+    {
+      "id": "0000939",
+      "segment": "10293000",
+      "width": 131,
+      "photo": "46a9281de8008bcdae2df71b8a81044b4868668739edc7604e4c270d7de2d358",
+      "outline": "27a5e1296a9d1247f3d089a206af66c746b27c134bb26ac905cd61c073d67573",
+      "model": "d2e9f7f2d367de3efd6ab24d5a9b59e95e8febaf8b8d37f328e38a30deac6e42",
+      "note": "A wide light roof with a smaller central raised area appears as a dark flat block with a narrow projection.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "24a68944b947f6ec4a06d319610301ce0359f8aba83ac234190a2834d0f6f295",
+        "note": "A stepped central core rises above a light main roof. There is less mechanical detail than in the aerial image."
+      }
+    },
+    {
+      "id": "0007342",
+      "segment": "10293000",
+      "width": 51,
+      "photo": "093d369fd42cc350a482fe5db39d7589ca0917c72dd374360a0aec0e9c5cda59",
+      "outline": "fb09c0f43eaf442a1ccd32148d33213b02cefb57857d740bc7773f1718baca42",
+      "model": "692be0b968db85ebf459920c49f48a7b1f8f564b2e2c052ba0127f52ba3d916b",
+      "note": "A few light and shadowed roof rectangles are visible across this short connecting wing. A single brown field covers it in the game.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "2e641b637f994d4944ed62d3e66423eb0bf2dd679de7f9a0b2986cc94f35be16",
+        "note": "A narrow and a broad rectangular mass break up the lighter top above the court. Soft edges limit placement accuracy."
+      }
+    },
+    {
+      "id": "0000465",
+      "segment": "10293000",
+      "width": 137,
+      "photo": "d0a0825fa7556b8fd897bc519b67e7ae0304c74dbe1df497237c0153971e0e8b",
+      "outline": "ce91e433db09db6838067b326b56f42dda705e9fbe5e303886b9cebf2e5ffbfe",
+      "model": "3a5ec9be9d58c844c4addeb40721698c7b627f2dc775680618549ebf7efc789f",
+      "note": "Two long pale strips and several distinct levels run across this broad building. The model reads as one roof surface along the entire street.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "ee03d9b6a381ff0393ad964fd50eface24218a380aab3c03c76481918cdd762f",
+        "note": "Two taller strips and the setback rear wing are legible above the lower roof. Some smaller roof fixtures remain absent."
+      }
+    },
+    {
+      "id": "0026205",
+      "segment": "6929000",
+      "width": 55,
+      "photo": "1b4281576ca96da2de40e043bbb1daba1a5c3aac9c358f4199c2902c20247fe4",
+      "outline": "6d6900021a4d0cf91413a8ce143bf388e4a44ef65236f7c467d1baddc4593a05",
+      "model": "1e08ae3b6aafa48498dbaa90eb648e406793400784276f5ed5caa84653a7cd63",
+      "note": "Deep tree shade covers a narrow break next to the tall tower. The game puts a separate rectangular building on the slope. The street views and scan clarify the gap.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "897cfeda9e1dc4fe73c33a0baddcd4c8857da8f71a776892299c2309dc9d7582",
+        "note": "The short block is gone. The tapered edge of the tall canopy covers the retaining wall beside an open driveway."
+      }
     }
   ]
 }

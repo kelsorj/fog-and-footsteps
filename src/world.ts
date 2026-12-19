@@ -1,6 +1,7 @@
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
 import { rankinDrives, rankinRow } from './rankin'
+import { hillwayPlan, parnassus } from './parnassus'
 import { judahBuilding, judahPalm } from './judah'
 import { lawtonCourt, lawtonCuts, westLawton } from './lawtonWest'
 import { lawtonBuilding, lawtonDrives } from './lawton'
@@ -519,6 +520,7 @@ function architecture(
         westLawton(batch, item, near, entry.owned) ??
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
+        parnassus(batch, item, near, entry.owned) ??
         judahBuilding(
           batch, item, near, entry.owned,
           near && id === '0000934' ? { walker: world, colliders: entry.colliders } : undefined,
@@ -1107,6 +1109,10 @@ export class CityWorld {
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
+              if (key === '-19_9') {
+                const plan = hillwayPlan(lot)
+                if (plan) return [plan]
+              }
               if (key === '-23_12') {
                 const plan = moragaPlan(lot)
                 if (plan) return [plan]

@@ -178137,6 +178137,386 @@
         "model": "4159e705a7e051072d2b6b69fb9604a4d964f6d78a10ff18a2c2c1652b44666a",
         "note": "The pale left bay and grille now flank a cream garage beside the green gable. The paving lacks the red color in the older reference."
       }
+    },
+    {
+      "id": "0000167",
+      "segment": "3699000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-06",
+      "source": "94e30d24fc9e49265c963f0a43767508a53198893c7c27ae34beb397a7f3f50e",
+      "yaw": 0.556617,
+      "photo": "cfcaa47cdb5b7da9a54b72c62297b058304704c5237f16771424bab742fa6106",
+      "model": "98c9fd1507042f81f8486b7b87326bdcc773aba91bee42567e402f8c7d309657",
+      "finding": "mismatch",
+      "note": "The round end on Carl has uninterrupted light sloping concrete bands over dark gaps. Repeated square windows cover the rounded wall in the game.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "fc635d06e46efccdbe7015bb708cdaaa2cbc306430a48fcb1441a5c500b14189",
+        "note": "Continuous sloping bands now wrap around the Carl end above the hedge. The gaps are dark recesses with no interior visible."
+      }
+    },
+    {
+      "id": "0000939",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-07",
+      "source": "8d28fde2bb72814d8798aeec2dec10b91386a200e07cfbf77b2dba1cf7b0f691",
+      "yaw": -2.138741,
+      "photo": "581cb2f38f1e786743afadaa8c34159b4971e105ef16b2ceba6e3500f19c5d73",
+      "model": "5c54d035c48221ab5a51d9c4b987157c5309b3226fb3d4306f6ad10faa3bd7fb",
+      "finding": "mismatch",
+      "note": "Broad projecting edges run in front of dark windows behind tall trees. The base has a planted strip and a brick walk absent at the game tower.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "21e62393e8ecb966630ddb249102866b437d44d47a69990e30d33337fc416818",
+        "note": "The street face has projecting pale edges and continuous glazing behind a planted strip. The game trees still leave more of the façade visible."
+      }
+    },
+    {
+      "id": "0007342",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-07",
+      "source": "df867e438a2bd4f0cdd53d0278f877afd67d7ec4cce4533eaf595eef2979f414",
+      "yaw": -1.986222,
+      "photo": "633a8511f1cf03f77e4530d5ecc84df5efc6ce3d38b89af8028054d7fcc2b5f0",
+      "model": "a2ecfdc9e664a82b645c7c675dca8081cf6e8d7033f232e02906f8698ccc830a",
+      "finding": "partial",
+      "note": "The truck and tree obscure much of the low glass wing. Glazing is visible at the end of the walk where the game has repeated small windows.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "4d209a7c96371ad7e946cc30eae6faa17c6e9e0d065ee9de1e3aa448ae354e48",
+        "note": "The low glazed wing and the brick path through planting now sit between the two large blocks. The van prevents checking the left end."
+      }
+    },
+    {
+      "id": "0000465",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-07",
+      "source": "c5cdee7f6324644cac6116e56dac5ee4748572f97020b6c043eb7d7d4a8b0815",
+      "yaw": -1.8659104,
+      "photo": "31d739e20b9bd8e223a2aef8291f217d98e8aaedf4bb595a1fd84b614f7799e3",
+      "model": "b017c977132c4cca803b5f4e22615a091b46d81e159a4f47fee6551beaffafdd",
+      "finding": "mismatch",
+      "note": "A low blank pale wall, guardrail and planted strip appear as a taller office block with regular windows and a door.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "925400a1faa5bd77710c91de5be90102e910e789bf99abe6ae1dcbbc70c4ffa3",
+        "note": "A lower blank return replaces the repeated windows here. Shrubs and a rail now run along the wall. The tall panels are farther from center."
+      }
+    },
+    {
+      "id": "0026205",
+      "segment": "6929000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-07",
+      "source": "8d28fde2bb72814d8798aeec2dec10b91386a200e07cfbf77b2dba1cf7b0f691",
+      "yaw": -1.1632865,
+      "photo": "83c5248a46808bdd19333bd3cca1204795271e53cda92fcd557dd0aeae130469",
+      "model": "0c64d8e78281bdddea82b41ed2d28e7c190d35e8bb4d307c273311038dd1d818",
+      "finding": "partial",
+      "note": "The red pickup hides much of the drive. Tree canopy fills the opening between the buildings where the game has a low block.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "f36e936c50658a974cf7279382392b6cf1029df04a0cffa0ab117c79a5364d58",
+        "note": "The gap between the tower and the next building is now open with trees and a low wall. The pickup interrupts the reference sight line."
+      }
+    },
+    {
+      "id": "0000167",
+      "segment": "3699000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2026-10-06",
+      "source": "b582299233f410b6a40fe56e22c052bfa9106e2331b11dfcf8f83b694af4133c",
+      "yaw": 1.1989201,
+      "photo": "5d39e794a15e68e2be95cfd3716a4976b0c26bbc9aadeb9263ce8f6f2e04fccf",
+      "model": "315ab1dba1498c1b5379390af2b41bb2a4caf8ad8b8036b45d0fc8e0fc03a869",
+      "finding": "mismatch",
+      "note": "Broad sloping parapets at left meet an arcade with round columns at right. The game wraps the same windows around the corner.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "77ad0cfbaacb807826b8437f501f0246f814d1159c1c7c4e17f4c7a504023b26",
+        "note": "The sloping parapets meet the round piers and arched openings at the inside corner. The entry slab and deep shade are simplified."
+      }
+    },
+    {
+      "id": "0000939",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2026-10-07",
+      "source": "df867e438a2bd4f0cdd53d0278f877afd67d7ec4cce4533eaf595eef2979f414",
+      "yaw": -1.3760462,
+      "photo": "dc775fb026971282edc90cea31421b7b247caa73a5084de9e9363767b32598bf",
+      "model": "e9a6e293fb274552f6e39f9dc32da95a7417e423150e203f863b7066c2727aec",
+      "finding": "partial",
+      "note": "The court and pale narrow vertical return are visible between the trees. The upper glass walls are mostly outside the frame.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "dc9e59ce29b023029817f8425e111ed92cad321072ba75eeb99610f67e0185c6",
+        "note": "The court opens beside a narrow pale shaft with a taller glass wall behind. There are still fewer trees and less furniture in front."
+      }
+    },
+    {
+      "id": "0007342",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2026-10-07",
+      "source": "8fc0fef5e646b3bf6bb1f9c8c2c19887783785bbe59c6bcbd137f7e2aa59cf83",
+      "yaw": -2.3316896,
+      "photo": "1e3c946dad5a439f61bc024e3c14af969f52858ca127246932e9d38241b96833",
+      "model": "b0b36875810b48f4e555dc8f5fa35a3a072b2942316c5ac49436d6bbb9f05723",
+      "finding": "mismatch",
+      "note": "A low horizontal window band lines the far end of a brick court with planting. The game shows individual framed openings and bare ground.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "4759a582e895b70a312f18258e76993e7043ca1b80b5ab6d7f70bd7b78376d88",
+        "note": "The distant wing now has dark horizontal glazing beyond plants and a brick approach. The upper trim remains difficult to see through leaves."
+      }
+    },
+    {
+      "id": "0000465",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2026-10-07",
+      "source": "df867e438a2bd4f0cdd53d0278f877afd67d7ec4cce4533eaf595eef2979f414",
+      "yaw": -2.819759,
+      "photo": "2a16de937b4f2da88a0c534cf7974bb47c862647eb71adf8cfd1b62ef548016e",
+      "model": "7fb4846b13be17a9b9a64aecdd90d3087fbdbc9566f67d50954a2fec89cb0c50",
+      "finding": "obscured",
+      "note": "The delivery van blocks the near wing almost completely. A crossing and the far window band are visible beyond it.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "5974fd4668fefc8f40fbeba88c2c0641480cd4aa9cb1b70f6962b78ed994286e",
+        "note": "The roof steps down above the path. A truck masks the corresponding part of the real street, so this is a context check."
+      }
+    },
+    {
+      "id": "0026205",
+      "segment": "6929000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2026-10-07",
+      "source": "08d226662cffd230678aa82abfc068cc3bb1603ca1b39ed3d2cb7c179a3d9f9d",
+      "yaw": -2.5147811,
+      "photo": "024ca6b15294666e8cc6a9da0ce97184bc6f9747a83cf8f073f8d021a5b1747e",
+      "model": "27e04bc8b943ccc63fbb0ceeebbf3b4874e06838a0e43894955f36002ef5a5d4",
+      "finding": "mismatch",
+      "note": "A downhill break between two high walls opens to the street. The model fills that space with a shorter three-storey building.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "d7353bc54c3128ba3799867e7c29c94572d35953abdce7889742aeaa12692580",
+        "note": "The downward view past the tower is open. The tower has prominent projecting edges and there are new trees by the drive. The wall in front is lower."
+      }
+    },
+    {
+      "id": "0000167",
+      "segment": "3699000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-10",
+      "source": "7ddcb87f1306dff59f5e52ef899b18af72d009bb86aae6ee666ea3371bae4a20",
+      "yaw": 2.697879,
+      "photo": "1a3181897308448004a0c2c9ec494de4eff95001986dd5c0cf70ec1c2f792b6d",
+      "model": "746d27606569ce1bda35a33810a8d0a288eb01410f5899f6bf30a56eef1d2a34",
+      "finding": "mismatch",
+      "note": "Across the intersection the curve of the garage sits below a glass tower with projecting bands. The rounded game building has ordinary windows and hides much of the tower.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "a8b26e1bc88fe3b0ad0e6e2b25158ad0a54423f0bee5f2ef8e0bf6eb7d691b7f",
+        "note": "Across the tracks the curved end now sits below a tower with projecting floor edges. The height of the nearby tree and the foreground house still differ."
+      }
+    },
+    {
+      "id": "0000939",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2026-10-07",
+      "source": "8fc0fef5e646b3bf6bb1f9c8c2c19887783785bbe59c6bcbd137f7e2aa59cf83",
+      "yaw": -1.7717637,
+      "photo": "5f802f6dcb4f20efe8a6f109889cbff75f7328e15b83b3cecb02e93cd0989f55",
+      "model": "c173563629d09fa9fa5a5424c5db0186943c7f8f64eb6df92e2f27da49a5f4d9",
+      "finding": "partial",
+      "note": "A vertical shaft stands between the court and dark glass frontage. Trees and a car hide the entry and most of the glazing.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "b0e55fa85e01a73c90641368b5f521e9bb56a1ce0acf3c553e8337daee7c19d0",
+        "note": "Glazing and a pale shaft frame the right side of the court. The visible glass area remains larger than in the shaded photo."
+      }
+    },
+    {
+      "id": "0007342",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2026-10-07",
+      "source": "4b68faff078dbf5830b2fa85aa504631c0fb602876f2df18952e6de677a2c7a9",
+      "yaw": -1.8245219,
+      "photo": "3a1d9015dae466cb131fb87ce8a04884dec0024400ea6d7e5d48d78137ef6332",
+      "model": "9d55eb8fec60d4ca91a0091b73b5d2be538ab3dde7eb59fbdfe912b59c1d5e48",
+      "finding": "mismatch",
+      "note": "The projecting brown trim and wide glazing across the court differ from the isolated windows in the game. The vehicle obscures the right side.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "3bf4eba1c1e4bcabb7df303e63507e024259a281fd4348103216b65702aefb90",
+        "note": "The brown window divisions and walk into the court are visible past the trees. The ground falls away more sharply near the glass in the model."
+      }
+    },
+    {
+      "id": "0000465",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2026-10-07",
+      "source": "a423bd602205c8e550b94540b6ec8d0b340dbf75a93264fc97c29aec08a88d98",
+      "yaw": -1.6022785,
+      "photo": "08c93fabb3a3dfc10593c9cfb639d1d9393113e135f87c1a3331253431599d99",
+      "model": "d1388c33caff6f2a7b8a63bec9b70b17deddd084273e265d4e4c30685dd3d9c2",
+      "finding": "mismatch",
+      "note": "A tall greenish vertical wall and much lower solid return stand behind the trees. Both read as one height of dark framed windows in the game.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "3707aba12c51f1a209975990fe8f09b2edb07c207020b6a24b9a4f26ae2c4cdd",
+        "note": "The tall part now rises separately and the solid low wall steps down toward the court. The viewpoint still favors the low wing."
+      }
+    },
+    {
+      "id": "0026205",
+      "segment": "6929000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2026-10-07",
+      "source": "5e99908e8fabeefbd84bbe489d64e670705177d41b5ffda624254adcdcd78166",
+      "yaw": -1.5317887,
+      "photo": "10b75b0dff71547e75dc0dc46399b34dbab24138380127985ea7cc7a20879480",
+      "model": "6cb7f6ecd4c9c4cbe1c7f2c35fb1b4ba244e8debf551c707b9af92e2d1ebea97",
+      "finding": "mismatch",
+      "note": "A curb and access drive descend between trees at the crosswalk. The game shows the face of an enclosed building here.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "2956d3984bfc4393e5cc950dd62a307b102a88354680ec97073e54a53d8644ea",
+        "note": "The false building at the crosswalk has been replaced by a drive beside a low wall. The access is more exposed than in the reference."
+      }
+    },
+    {
+      "id": "0000167",
+      "segment": "3699000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2026-10-06",
+      "source": "6d4a332ee0cb89feb5c47b87227bbc9d0a2f56b461baf44432cdb78bb7eaaa73",
+      "yaw": 2.3350754,
+      "photo": "0e2e65e2ed60d6d40293a9cd482e412654536d37c22181a1252940adaf8e27b1",
+      "model": "6d8b0669a292935e0a9030ddee83ed68b4bae21fd9fa61b54a182f760c8b234c",
+      "finding": "mismatch",
+      "note": "A blue panel over an opening sits beside round piers and a tall slotted wall. The model front has apartment windows and small doors.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "84710c9be98aa40cf310177305f918a34f39d626cc14788485f1715b70c5a77a",
+        "note": "The new narrow staggered slots wrap the corner next to round piers. The edge of the entrance is visible on the left. The sign is beyond the edge at this yaw."
+      }
+    },
+    {
+      "id": "0000939",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2026-10-07",
+      "source": "955bead247ac02cd30de2646efe08e3c582997e16b02037b527ab59d7aeb161d",
+      "yaw": -1.8240135,
+      "photo": "3427824d2dd302ddcff1e87420e924d7af2cf2d64c6cd3405c6565e8b7c4bdcd",
+      "model": "e84f845379fa2b954b64ca9ddc1feaf70bff2f49e37be089a2883679d325fc1f",
+      "finding": "partial",
+      "note": "The sunlit openings and planted strip are visible through large trees. Most of the street level is hidden behind a pickup.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "5f1efde7221597d8f511928bebd1d675a14009af7dc7167eac5637979c213807",
+        "note": "A higher canopy, low plants and a brick strip now break up the base of the long windows. Light still shows through more gaps than in the reference."
+      }
+    },
+    {
+      "id": "0007342",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2026-10-07",
+      "source": "e2b0edb7aa794f289a401357b9f0cc4113b9bb8dc3731fb54054057291382a4e",
+      "yaw": -1.1993071,
+      "photo": "61c3ff972c46fab6f2ba5dd0b93195d6681f2a3676e7feb8958ab49dd8f95dfd",
+      "model": "f13b702e0add6d1d9c6203b2b14825dff5ea7ad8c19b8fa19feaca686738f14f",
+      "finding": "partial",
+      "note": "An oblique view into the court shows the glazed entrance, steps and brick paving. The trees and left wing partly cover the target.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "6988f8d447a2f69190007b0e9a848c2a93240c24f8e33188656262db98c5e147",
+        "note": "The approach beside the lower wing now leads to a glazed wall. More of the tower is visible than in the street photo."
+      }
+    },
+    {
+      "id": "0000465",
+      "segment": "10293000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2026-10-07",
+      "source": "4b68faff078dbf5830b2fa85aa504631c0fb602876f2df18952e6de677a2c7a9",
+      "yaw": -2.7053407,
+      "photo": "65bfaa45915925fd96651b6e28bcdfe430f82de03b75bc61646d5f02e108f6bd",
+      "model": "17fa9a8990881b50e3f01c03694551e46e8f7e491d20208c699d45e8b5567d7e",
+      "finding": "mismatch",
+      "note": "A low projecting row of windows over a shaded opening faces the crossing. The model has a taller regular block with no deep recess.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "b63f827fb9eb6f99bacf749729453ccede2c516ab0254d5240428cee6c2b25ac",
+        "note": "The window band projects over a recessed dark opening near the crossing. The distance between the entrance and the walk looks greater in the game."
+      }
+    },
+    {
+      "id": "0026205",
+      "segment": "6929000",
+      "baseline": "30dd9a7b17cc8886d7d8fed224fe133375a6c3e6",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-10",
+      "source": "ff93b4e0a6ebe6ee5986c02dab91674ee928454eef0d1527c533703a39a9e29f",
+      "yaw": -2.3469277,
+      "photo": "e41090b2d8dccc9ae670d6a2b5ddcd3a14349c7cf793517444615cc64b9a2124",
+      "model": "bc1840d74a01b0d81f7e5ef599d4094bc67f300491e17214b4b10babd9f80ab2",
+      "finding": "mismatch",
+      "note": "The drive beside the striped tower is open, with a wall and a sign on one side. The model puts an enclosed block across the opening.",
+      "recheck": {
+        "revision": "parnassus",
+        "model": "aa4aed6a3768dfe86ec41855bebb90513907c1f2f00d15c0ef6ee1207a0797d3",
+        "note": "The open drive sits beside the projecting floor edges. The uphill view still shows more of the lower garage and less foliage than the street photo."
+      }
     }
   ]
 }
