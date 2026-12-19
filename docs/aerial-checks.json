@@ -8983,6 +8983,420 @@
       "outline": "d8e17d8d345a3f0978101a4e24a6bd1e84896e1582ae3577a394bf11210fa727",
       "model": "aabe2986a8176068fcad080470ad2b7597c65f5277cb0b9a90580723f517bae1",
       "note": "Narrow darker roof adjacent to a light one at right. Two small steps on their shared edge are visible only in the model at this scale."
+    },
+    {
+      "id": "0063988",
+      "segment": "10857000",
+      "width": 39,
+      "photo": "d4fd7573c11e0978673b136de4fd8cdecb7c80178e8bb4f2c09933867a98cab1",
+      "outline": "0aa324a9acaefd14e33c840cb297568e46cd96a42502aa8b3be62509b49018eb",
+      "model": "72c571345fb4d4e91cfe95de6bb9ea98f060f8246bfb5057ee33d3bb82be3b50",
+      "note": "The narrow darker roof runs almost the full length of the model beside a pale western roof. Small paired cuts in the middle are unresolved."
+    },
+    {
+      "id": "0157302",
+      "segment": "10860000",
+      "width": 24,
+      "photo": "6ae481c910ff4119fe9910213846a6d4447f6412d1039c17f0c0d669b2ea6a43",
+      "outline": "a191a7883bfc0766489b4ff8adca74e2d61a9e8ea42d9c6f543c82b549595461",
+      "model": "6f113ef657d4a3e9a230b5eab55d3f314314dd2e7aadf50494dedcd6600a34c0",
+      "note": "The game puts a long roof between curb and traffic lane. The strip below the broad gray road in the image has scattered dark patches and no clear continuous roof. Check this object on the ground."
+    },
+    {
+      "id": "0123588",
+      "segment": "10860000",
+      "width": 24,
+      "photo": "7fb9d3210c63188228afff661ad3f6199b77df1547c61c30fac5c32bac7db08e",
+      "outline": "3d04d730d319c6eaaf36a435a4a095b77c9c0ec3f7146a1cfd63be7803bc8bc9",
+      "model": "30a0c0d34fe52e0c21caccb4f203bc21d73b38c438f053eef1a7a50c0d7faf25",
+      "note": "A bright isolated slab with a dark eastern shadow has roughly the modeled length and orientation."
+    },
+    {
+      "id": "0016370",
+      "segment": "10862000",
+      "width": 46,
+      "photo": "fa45009e86db9d20a4aeaca40c1cd548a7cfdfb18bd9cb0ba21e71e1c03006d9",
+      "outline": "8aa212b63e7d129697a3a29815beaaf1878fb09ecb01397932808521dc74f5b8",
+      "model": "fc8c76452a2ebd040775640da678514dfba6464ea84d5164dc2abbda0e6c6e3d",
+      "note": "The outline straddles two narrow roof tones. The south projection and recess of the eastern leg are hard to separate from shadow."
+    },
+    {
+      "id": "0128418",
+      "segment": "10864000",
+      "width": 28,
+      "photo": "8fefa43c30d221f99341ee01c409597f929d1d81d447a10785000fa01d4f4df8",
+      "outline": "b73802cfdd4d0da91f1f8ebed11fffddb73489ef0fce299c3f79bc6da84a94cb",
+      "model": "fb76da09ebe3d43e738c27677ae02dcd1da2de828059695546f6bbb1268325fc",
+      "note": "The pale rectangle by the lane appears displaced east of the short dark model roof, with the dividing stripe running inside the outline."
+    },
+    {
+      "id": "0133465",
+      "segment": "10864000",
+      "width": 26,
+      "photo": "9cdd9809f399f62d0ad9c87f3a51c39400ff6310d40228aacebf08f88ed20158",
+      "outline": "f9d9c22d452b478d0e142f9eebfa52e9869d7322ecb9bcf4a0585ebc5f4403de",
+      "model": "1b77781715b9e22246b47c9c60eea6d86da4294dac42f88af03c7e83f61fa47d",
+      "note": "The model middle roof fits the depth of the row but a dark division crosses its western third in the photo."
+    },
+    {
+      "id": "0135148",
+      "segment": "10864000",
+      "width": 26,
+      "photo": "23eab5ed3a538b6425f0fac014c870522817389b93553807cbe93ad4ab2f7e69",
+      "outline": "18b2f8285de916b60168e7e8d36b5f887df6377fb0a3d29ac468acfd314a8ab9",
+      "model": "c19c3a8a7cc504e0a0061702a502c3d8d6e3ab63542415b05420ae20197369f6",
+      "note": "A light spot marks the middle roof. The photo ends at a dark cross strip just before the southern end of the model."
+    },
+    {
+      "id": "0171341",
+      "segment": "10865000",
+      "width": 24,
+      "photo": "a2a40a52d9e2396ec006cca3c6b48abff372957bd2c06393ebda5de037751ac7",
+      "outline": "ecfd5bb959fa1aec56f4846533de869c3c9e841c307971c7bbf3d29b614ef578",
+      "model": "b4aeb91b97e1915b1db578393422c777db9b659fbc3e5117356dc74f5cb02195",
+      "note": "The small square clips a bright projection at the side of a much larger roof. The attachment to the west is indistinct."
+    },
+    {
+      "id": "0124650",
+      "segment": "10865000",
+      "width": 27,
+      "photo": "7f5ac4c76551c9b851bc5092accb5ee676bbbb466f2a0f7d2f4e656df03f65d9",
+      "outline": "de02811777c8247b711f5e3693e753c70c94d4602dcb76b004bf67a4d679d755",
+      "model": "83167a860e33dd641fc2f6b58cb6fddfbad1efdfcc2309ecdc48c9787eef0145",
+      "note": "The eastern end roof extends farther north than the adjoining roof in both views. Its west edge overlaps the dark strip and its east edge cuts across a lighter patch."
+    },
+    {
+      "id": "0133160",
+      "segment": "10865000",
+      "width": 37,
+      "photo": "809d5e5a13159472f12811b473e066d0d6bd0d2c00b911dce1a5b1b1aa04b267",
+      "outline": "21849eccc1d89f69f9b99653c4371cd40e9b6bd9126d05c2b2326e6168de5a12",
+      "model": "c018c267a04438b08b766d184f25b61d2d1166ac7c9b79d843011abe55cc7ba3",
+      "note": "The bright eastern roof has a long southeast leg in both views. The modeled north edge reaches into a darker band."
+    },
+    {
+      "id": "0145973",
+      "segment": "10865000",
+      "width": 26,
+      "photo": "db27d82a7a301f3b990ca50b3c529babbd95d9a28955b2d72c3f2ccc09c521c3",
+      "outline": "716839782ca6efae0ee511b337db94b16f3c0cc170f7ca0e669eb57e15f0f433",
+      "model": "d77c74b374545c2266cc8408fb3862bc5c0bdf2987892929b5847e1b0fa0736c",
+      "note": "Western patch is much darker than its neighbor and has a short southern extension. The brighter roof begins inside the outline."
+    },
+    {
+      "id": "0081937",
+      "segment": "10865000",
+      "width": 24,
+      "photo": "c49def7ec9a00aa539c29ce9ba6edca4b9a0fcf4ec074887d0b0f830a37e5c0b",
+      "outline": "fe0ae478c83886dde30fecd1634e8e455ebc567b6e05310f6a38f70240058c28",
+      "model": "1c95057dbafbe3d787eb3a8a1b3170a736f5c2f7fe8f9a0c99f6931dd6b4d1f1",
+      "note": "A broad gray strip adjoins a pale roof to the south. The two notches on the model cannot be resolved at this scale."
+    },
+    {
+      "id": "0128022",
+      "segment": "10866000",
+      "width": 24,
+      "photo": "b2a42ce3c85859036b160abede4495bde46e642c3665d123bdbbd3f21881696c",
+      "outline": "2d273725134bf56933b53fbeeb36592114e01202c1804b52c80853871479658b",
+      "model": "dbf4a149dbc7ddd60f948040114d577409efa3aa99d32b6da0961ec39afd8e80",
+      "note": "The northern projection of a bright roof is visible but the outlined west edge covers a dark strip beside it."
+    },
+    {
+      "id": "0115417",
+      "segment": "10868000",
+      "width": 28,
+      "photo": "38aa46f143266ff10fc193c0308b1779a1d105879e11e6bd4ae7e069731ec3ba",
+      "outline": "2d67ee1ff654391db2beb1ffac938812b70820e2a7ec290b0ea7c8b6157778aa",
+      "model": "c4f832cc6fc340d679ff26eb86f501b9c8437bb5bae7421c5edb50dcabd35af9",
+      "note": "The western half of the pair is pale beside a dark stripe. The west boundary overlaps that stripe and the east edge falls short of the brighter neighbor."
+    },
+    {
+      "id": "0130370",
+      "segment": "10869000",
+      "width": 28,
+      "photo": "970b08661e648ab14ffb9e18d4a85416f1ce46588f76bb334029ee832d0fd3cb",
+      "outline": "285ab13b7c9cc13316d02f1fa0939ebb09ddc0b6c4f258c9cd10978cb7c39605",
+      "model": "adb10714a756f5637ecb963928112f75f50975d10b2db922d4c3efecc7fedbc1",
+      "note": "A light roof reaches the end of the row with a small extension to the south. Its west edge falls inside the outline."
+    },
+    {
+      "id": "0133137",
+      "segment": "10869000",
+      "width": 26,
+      "photo": "f9f53568bf85277cb2c353f0fe677a38418fe626bc4647513c352f07da68509c",
+      "outline": "869ecf9a6323d47579eae4c3acdf7e8e71f1a8d420f0cbf44dc92ffc4b9fc7de",
+      "model": "cf6b5355961a0a83489a37005bf5de176d9b88dfeee1ea19113b252136eba87a",
+      "note": "The roof between two others looks shorter at the southern end than the model and a dark seam runs inside the left boundary."
+    },
+    {
+      "id": "0129641",
+      "segment": "10869000",
+      "width": 27,
+      "photo": "6d6aa962e43280c24595f3ee3963462f75ba506849f52b0220baa13cc8d271ad",
+      "outline": "6e3b32c4a92ff134964d13ff85c8507966be72116a09dab503655774630049e5",
+      "model": "a33f9825f9f303257a15f8a4113484ff55ee6d5df4eeb7822a4fdaebbbf0167b",
+      "note": "The outline of the middle roof crosses a dark join between long pale strips. The photograph also shows the rise in depth at the eastern end."
+    },
+    {
+      "id": "0130673",
+      "segment": "10869000",
+      "width": 27,
+      "photo": "5a154ceb4e38c54f3110816605b1cca08a313fae004a655a3a93857c2fdd4640",
+      "outline": "bba75eda32b6a967e49ea270b24f61246041acb14ecbb7639198b794e6801fae",
+      "model": "bc5b9bd178c5f436693717b576b8b7cb06dc92bc32ba1b6b823ced780a1f67b7",
+      "note": "The bright region between the dark western and pale eastern roofs starts inside the outline and ends beyond its east edge."
+    },
+    {
+      "id": "0109666",
+      "segment": "10871000",
+      "width": 31,
+      "photo": "13a1d50d91060485bd6552d7b77c04bc742bc3db32d9b999e835e4e6f0ce4d5b",
+      "outline": "6a69239054228b5f937106d538957c19e41315f9af68182bd215f786663e7636",
+      "model": "50f2fe0b0576d0295bf286f0625b89c7ea2d6ee3fd9ccc1b27bc588afeb114a7",
+      "note": "A dark cross mark lies on the central strip. The straight north edge matches the next roof to the west and steps back from the east building."
+    },
+    {
+      "id": "0136122",
+      "segment": "10874000",
+      "width": 24,
+      "photo": "0ce17a306be70303e15957b9f3c6433dd3715452d3f180d27edc0f0b4f1bd102",
+      "outline": "323549a5a8d83979c11e1ba68d4b27d96123a75b980a548f855d1950418cf742",
+      "model": "513f757841638c65239e0b5e51e33f64ec0dacd607f30c43c19f67c18bb54c2b",
+      "note": "The upper slab is darker than the one below it. A vertical shadow overlaps the western end and the slight inset is unclear."
+    },
+    {
+      "id": "0147320",
+      "segment": "10874000",
+      "width": 24,
+      "photo": "d98f31502d54ae935c930a34a6b540ce248623c85fa58572d5dfd40285499ef1",
+      "outline": "f50c37b521be3616f935e2ebd2094928a325fa4a14368e9557d34f7ae1e73697",
+      "model": "e96c3b7f8086b3cf2b1d96551beaf9dfc8652cb4081b181276b25e700b9fef77",
+      "note": "A light eastern rectangle drops short of its neighbor on the south in both views. It appears slightly farther east in the photo."
+    },
+    {
+      "id": "0084971",
+      "segment": "10876000",
+      "width": 44,
+      "photo": "23821c8ff40b7a480071e335c4c2b4d7d474034a9863691b5260b7a2c1f1332d",
+      "outline": "b4402af69a8de3fe367bcdc3c6d6b1fae7e8a7d170d999d958cca5b2173fb046",
+      "model": "06e0b1917ec4377d0c2f143f0f2525ab29e653463f482866f6363ea5ee6388a7",
+      "note": "The tall central section of the bright cluster protrudes to the north. The narrow notch on its west side is unresolved."
+    },
+    {
+      "id": "0100795",
+      "segment": "10876000",
+      "width": 31,
+      "photo": "3b4d9e8c90140c98fd7a63231abb4dcea6fed94854c36af9d590ce6affc4b874",
+      "outline": "c08e2fa9a7e1e1eb0f48698709a29c3114c04efeb0f157f368f250c59e103697",
+      "model": "6843b3110ae089da3060389ffc03f4e153c0d6e13e757451557542855be6b727",
+      "note": "The pale shared roof shows a dark spot across this strip. There is little contrast along the two modeled party lines."
+    },
+    {
+      "id": "0118552",
+      "segment": "10876000",
+      "width": 28,
+      "photo": "f15e76d2488b1693167789565c244c93d3743821936368892c7f864790d994e2",
+      "outline": "7f7e337bfc54b17c3b94bb13d210e1d0e9d2f38cda372cf1394e6f0d948d8991",
+      "model": "1a0019a3393ce7d5694aa4ab407e75837e31c8f964f5592e49d4e6af8d6238a4",
+      "note": "The middle of the continuous pale row has a faint vertical boundary west of the outline. Its south edge follows the next roof."
+    },
+    {
+      "id": "0126029",
+      "segment": "10877000",
+      "width": 36,
+      "photo": "317d540ed5d07a4af9c6f7a39b34c9d6d7d1b0605d81bb14f75a42df0dbfbd31",
+      "outline": "45c7111d7a80eba8da591d8083f730d3bc1c0248ab06032002bab23567b6b0fa",
+      "model": "2b092ef5981f44fed746c6ccd34bad12d4cca12c5e5780bdf1066a7ee8c41539",
+      "note": "A bright end roof adjoins the dark gap on the east. Its small southeast step is faint in the image."
+    },
+    {
+      "id": "0108894",
+      "segment": "10877000",
+      "width": 29,
+      "photo": "4ee97d1ec0f38f6d82fc087aa6b873165d073af6dc0218eae4bb4f8ffaab6302",
+      "outline": "b99f6b065dd272b197b48921eb763f49ec7078be700ef844914eabbdd90f1d7b",
+      "model": "86456f76aad26491c33a12c5af45980132e897c65b9dfe023808a8d294feb666",
+      "note": "North step of the shared roof is visible and two small dark spots fall in the outline near its western boundary."
+    },
+    {
+      "id": "0142512",
+      "segment": "10877000",
+      "width": 25,
+      "photo": "59c80c842785f1f4a700874b95b2e3cd0f8c82474e9699a870b0368137369feb",
+      "outline": "6cf1ab6e9af149a8e57f01b03a74dd0c6579a76339584f7aa56988ccb9e66410",
+      "model": "4da849ebb5ef7b030a10464ff0b6d31562af65bee5375bd31b4aadf254d08d79",
+      "note": "The middle pale section follows the south edge of the west neighbor but no sharp seam appears at the east edge."
+    },
+    {
+      "id": "0138944",
+      "segment": "10877000",
+      "width": 24,
+      "photo": "aec12268c2f8b66ec160724c7cc030dc856c012129066793416b40df9b6ea976",
+      "outline": "ea79937543cc055c61eca832065b40f17619466d5e52e8f7b49935c22998cb5f",
+      "model": "9d9c1dfa7d78a64ff0baeb4f95f2d3da51c95d8c23f922f443dec42347b475ee",
+      "note": "The west end of the gray row sits beside a dark gap. The outline takes in part of that shadow to the west."
+    },
+    {
+      "id": "0171450",
+      "segment": "10877000",
+      "width": 24,
+      "photo": "479a01ab73c090daddf62af79f8e36267c53fcdcc0bd83bbbf06499e360cac78",
+      "outline": "cc12dbb165a5b0702dea6d2aefd12a442b89454add8c4e4e16323441a94b200a",
+      "model": "d06956328b8dc08f230af312115b593ce027c5068a82ab56f54785d76bf0e185",
+      "note": "The modeled small square beside a larger detached roof falls over a dark blurred area by the main row. No clear separate roof edge."
+    },
+    {
+      "id": "0162795",
+      "segment": "10877000",
+      "width": 24,
+      "photo": "9a8652a7872399a83e7ccaa4f15889658a93ae6f33e590335fb2aa72739e4c0b",
+      "outline": "1ef0b88846c253fc79a000674bbfe9b65cfc8e2508d1db3c9c20517194516724",
+      "model": "eb1fee462e1306f521ef96d0b258508e28e78d96b4b6099bdb8198a483fae337",
+      "note": "A dull square mark beside the narrow dark gap is about the width of this detached box. Separation from the smaller roof is unclear."
+    },
+    {
+      "id": "0157323",
+      "segment": "10877000",
+      "width": 26,
+      "photo": "b1bc197d6d2778a2824460cb65b359c1516e8b598c6922ff820ffd980391d002",
+      "outline": "787d57b40ec9656b2378deedd1fbc274367907734d1d56f19cadce25e8689bc1",
+      "model": "1d0710f0702e478e19ea07c70ab2131b950cf47eb843295c9b6a844db134f1e1",
+      "note": "A thin light strip between two dark areas runs the length of the isolated north-south slab. Its side return remains indistinct."
+    },
+    {
+      "id": "0097557",
+      "segment": "10877000",
+      "width": 34,
+      "photo": "6983ff88f9ce96ee41acac49dc0a14e1499f9aa5d5763448c267710a668cfdf4",
+      "outline": "471ed8a490f69d179f3f97d15a490e9fda720ce31be5747f3503fe824492f4d2",
+      "model": "128e3315bc22a08dc08ae58b8665c10d52eba58c8fdbb559c065854eb96d32dc",
+      "note": "The long central dark rectangle beside a pale roof is present. The narrow connection to the west is difficult to trace."
+    },
+    {
+      "id": "0144143",
+      "segment": "10878000",
+      "width": 24,
+      "photo": "c7302b2a2073044d5acfa204dd44254867e9f57e10398fa94e3afcd928b43af0",
+      "outline": "f31c4dbcea6be1e2134a868a14dd6e7019f3bc20ad67e740cc09b198ef45e1bf",
+      "model": "bdbf94b8f7adb125e4b7eecaf75e8584765eb5cabf9e2d238473a206b9a4fd43",
+      "note": "The gray rectangle on the east is about as deep as its western neighbor. The dark seam crosses just inside its western side."
+    },
+    {
+      "id": "0141453",
+      "segment": "10878000",
+      "width": 25,
+      "photo": "ec89aa272a4a9ddb967dde81ea3617418964a031d773c98e93a8938394fb290f",
+      "outline": "4eaa785686255503818a6132dc8657da734975003801b03fd3ff22993353471f",
+      "model": "a9eca4aee46cbd9db909c9070fe5259ce017cd1971137781d22a191163a7b022",
+      "note": "Pale roof to the west and darker strip to the east frame the middle rectangle. Its south end runs into a shadow in the image."
+    },
+    {
+      "id": "0144018",
+      "segment": "10878000",
+      "width": 24,
+      "photo": "1d241a9f7df2d308082108c25ef5ce145bc9c64386f602a4aa98ba33ee6bc37d",
+      "outline": "fdbe18ce234626c2618281069178b747147aac8344895c65c1941bc2301ee1a3",
+      "model": "404726c87bc82128236cd29337fd70af1e0b5d5eb35691005a9a92d7466ec478",
+      "note": "A bright square occupies most of the end lot. A dark line passes inside the west boundary and the outer gap is visible."
+    },
+    {
+      "id": "0141192",
+      "segment": "10878000",
+      "width": 25,
+      "photo": "ee32b550842c23cd377b2b7ebd408ff9ff57c88d9fd52c334f691c2a90b16ada",
+      "outline": "407320bcf6ddc49a7483d19590ee79887c6494826ff0ad919aafe4bcd2360f14",
+      "model": "da1dd97ede569f35d86bc05e606014e750e5796eb44737e7b213765c710a0bdf",
+      "note": "Uneven gray tones cut diagonally across the center roof. It is difficult to separate the eastern edge from the adjoining pale roof."
+    },
+    {
+      "id": "0136961",
+      "segment": "10878000",
+      "width": 24,
+      "photo": "bd56a943d21eeff616e4af091364aa9a13b767e3cb8237921f426cedc60669a9",
+      "outline": "bfdd51dde1bdf99dfcb2d348af4d4cfe93c5a0ada7e9d5e4a5a7b387e3ee436d",
+      "model": "f188c3c37155ca76c2d87379240483d53c9dfbdcfb934a963dbe3e1504a7a9cd",
+      "note": "The light rectangle at the western end is offset to the east of the outline with the west side in shadow."
+    },
+    {
+      "id": "0122146",
+      "segment": "10879000",
+      "width": 44,
+      "photo": "fa827696310161da04b0f131d927651143c468c46162111bdc2d17fad1ea6bb3",
+      "outline": "d85c9cb5b9e079ffd8687a3c8fa2d2b20162cd4bf03b5f31ef3f83b3fd1920f4",
+      "model": "36f461f41bb4cf3e4a81e642fa916aeb520fbd999121d4d9cc3485f7dd886bd9",
+      "note": "The dark roof east of a bright one is present beside a strip of open ground. Its jogs to the west and south are unresolved."
+    },
+    {
+      "id": "0074373",
+      "segment": "10879000",
+      "width": 50,
+      "photo": "1a9cedb2cb15d752b2b77428d0a1f35dccb47fb1cc7503812e38a55bbd5a5105",
+      "outline": "6c6bf68249c4ba5088105ea9472433b68e12c480642a5bb17f4b2db81ca4a335",
+      "model": "2aa171ab534ebe6b7ab4f4ef5d0673225fe95d9fbb861b456ce8edea84655e8f",
+      "note": "The west side of the bright roof is under the outline but the northern extension appears farther east. The photograph does not resolve the narrow inset."
+    },
+    {
+      "id": "0148851",
+      "segment": "10880000",
+      "width": 24,
+      "photo": "120274c0020cea19d875f3d2af4a2852b341e195cd72d3163cca5ed006511ed7",
+      "outline": "22628a89f10b0810babc668a3e7c146c666fd534442a21257aa3123586b2c098",
+      "model": "e3fc46e4086f0055368bf8d7c0bc31276279c05b1646bc5f96819d42957924c3",
+      "note": "The bright end roof has a dark seam along its western side. The small projections toward the street are below image detail."
+    },
+    {
+      "id": "0115745",
+      "segment": "10880000",
+      "width": 41,
+      "photo": "7c8d0a3e1e54c211ab32893cac301943fb584adf8fa5bd411b05c97a5f087adc",
+      "outline": "a0bb34134b34ccdd503e18bffcdb7cae859ac9ed6d4d783510d92b39c2710b88",
+      "model": "4484c6be2580673b110d5f8cb9c2861fad5f5d2fc6184f7986ee77353590b3d4",
+      "note": "The central gray strip sits between two lighter sections. The long narrow projection at the south end is not clear."
+    },
+    {
+      "id": "0120163",
+      "segment": "10881000",
+      "width": 24,
+      "photo": "79a05939f2d5f6f9c943e5a612fe243f1fab690057e5152fa9f475c5d53d3816",
+      "outline": "9cf26818def06c478227efb6c39d7bc8c9908ce643f3a54e31920ee1f1f9d128",
+      "model": "11cf6b91cdb6c2e829c2451006d896088b58ff9fef94a6ae924592763b15f869",
+      "note": "A light horizontal rectangle lies north of a darker area. A dark strip intrudes at the west end of the game outline."
+    },
+    {
+      "id": "0147960",
+      "segment": "10882000",
+      "width": 24,
+      "photo": "e4d683f5db1bc6a7c1d0d25c9b9d717a2c6c68337671c45277f4046ef7cb8270",
+      "outline": "b5768a14c1cf8dcb80db03e6a7a49ecf47f0e2759e1312c912ef86df120b00db",
+      "model": "96d6af200df44bc5f00c7c5b022da97d3ccde61c88d9e3db7c14ac560895463d",
+      "note": "The image shows light gray above a darker rectangle. A change in tone near the southeast corner may correspond to the step."
+    },
+    {
+      "id": "0149190",
+      "segment": "10882000",
+      "width": 24,
+      "photo": "6a525ae879c1e02c9c8de673258db30be3f7c24314e2fdaa743d4939bb465e1d",
+      "outline": "4edc5bc7b3e6fc9e28910d05a767cab63776193c797417e8c93fccd693c494d8",
+      "model": "7ecfedcdb06ac7799cbdb7f55f3cd1ecb2485e6c532a449d154946d3cdc58d55",
+      "note": "The short east roof reaches farther north than the adjoining slab. The image does not clearly show the small notch at the north edge."
+    },
+    {
+      "id": "0094917",
+      "segment": "10882000",
+      "width": 59,
+      "photo": "7c0f42bdaa481db222ce189dbe50ab34508caf69fa61af3a5a9509400454e707",
+      "outline": "6e8838adb7cbc4ff21103204a44d31d9db40c2d668a77b6aab1f5b64213012f5",
+      "model": "9ad09240b437f7b8cfab911c1d5dc275a44bbe4f6ebc65008156893687ff35ab",
+      "note": "The north wing and narrow south leg adjoin a long roof to the west. The leg is difficult to separate from the narrow shadow."
+    },
+    {
+      "id": "0061296",
+      "segment": "10882000",
+      "width": 24,
+      "photo": "0d590de11742efb8009f12b8a7c0e8c7e6ea47e2668dd4971173174ff60ff13a",
+      "outline": "6c5ffaabad78882e2da6f9ec087fc3e5e1785d1c19a0f6c0df5742575dfb042c",
+      "model": "5982f380c606e92119c48b830bece0e5594f6a8e9be5f13cd5af4b78ba041510",
+      "note": "A darker rectangular area extends beside a paler roof to the east. The game has a straighter west edge than can be distinguished in the image."
     }
   ]
 }

@@ -6,16 +6,16 @@ import { createServer } from 'vite'
 
 const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
 
-test('Eastern Quintara has usable street or aerial evidence on all twelve segments', () => {
+test('All Quintara assignments have street or aerial evidence', () => {
   const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
-  const blocks = segments.filter((s) => s[1] === 'QUINTARA ST' && s[10].length && +s[0] <= 10856000)
+  const blocks = segments.filter((s) => s[1] === 'QUINTARA ST' && s[10].length)
   const { entries: roofs } = JSON.parse(readFileSync('docs/aerial-checks.json'))
   const compared = new Set([...entries, ...roofs]
     .filter((e) => e.finding !== 'obscured' && e.photo && e.model && e.note?.trim())
     .map((e) => e.segment + '/' + e.id))
   const sites = blocks.flatMap((s) => s[10].map(([id]) => s[0] + '/' + id))
-  assert.equal(blocks.length, 12)
-  assert.equal(sites.length, 104)
+  assert.equal(blocks.length, 36)
+  assert.equal(sites.length, 291)
   assert.deepEqual(sites.filter((site) => !compared.has(site)), [])
 })
 
