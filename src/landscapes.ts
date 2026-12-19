@@ -5,7 +5,8 @@ import type { WesternSites } from './landsEnd'
 import { paintCourt } from './legion'
 import { paintKezar } from './kezarSite'
 import { shore, onLanding } from './parkShore'
-import { urbanTrees } from './trees'
+import { urbanTrees, type TreeLocation } from './trees'
+import parkPresidioTrees from './parkPresidioTrees.json'
 import * as T from 'three'
 import { Batch, random, type Point, type Elevation, type Finish } from './geometry'
 import { boatGrade, onDock, boathouse } from './rowing'
@@ -76,7 +77,7 @@ function layer(data: Landscapes) {
 }
 // One set of projected rings for streaming tiles, the citywide relief and landing tests.
 export class LandscapesMap {
-  private stands = new Map<string, { points: Point[]; group: T.Group }>()
+  private stands = new Map<string, { points: TreeLocation[]; group: T.Group }>()
   readonly va: Set<string>
   readonly shapes
   readonly lakes
@@ -148,12 +149,14 @@ export class LandscapesMap {
     // Cluster the low-cost, distant canopy by sector for frustum culling.
     const stands = new Map<string, Batch>(),
       rng = random(931)
-    for (const [x, z] of [...data.planting, ...islands.data.trees]) {
+    // Append the measured canopy last to keep the seeded trees elsewhere unchanged.
+    for (const tree of [...data.planting, ...islands.data.trees, ...(parkPresidioTrees as TreeLocation[])]) {
+      const [x, z, height] = tree
       const size = z < 2200 ? 250 : 500
       const k = (size === 250 ? '' : 'wide-') + Math.floor(x / size) + '_' + Math.floor(z / size)
       if (size === 250) {
         if (!this.stands.has(k)) this.stands.set(k, { points: [], group: new T.Group() })
-        this.stands.get(k)!.points.push([x, z])
+        this.stands.get(k)!.points.push(tree)
       }
       let b = stands.get(k)
       if (!b) {
@@ -161,8 +164,8 @@ export class LandscapesMap {
         stands.set(k, b)
       }
       const y = t.at(x, z),
-        h = (z < 2200 ? 8 : 6) + 10 * rng(),
-        d = h * (0.64 + 0.41 * rng())
+        h = height ?? (z < 2200 ? 8 : 6) + 10 * rng(),
+        d = h * (height ? 0.57 + 0.18 * rng() : 0.64 + 0.41 * rng())
       b.solid('trunk', 0x574c3a, x, y + h * 0.35, z, 0.62, h * 0.8, 0.62)
       for (const side of [-1, 1]) {
         b.solid(

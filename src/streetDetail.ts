@@ -364,6 +364,46 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
   g.restore()
 }
 
+// Lake to Fulton. Each pair of routing lines fans into a shared node inside
+// the junction. Striping follows the parallel portions only.
+export function parkPresidioLines(g: CanvasRenderingContext2D, roads: Street[]) {
+  const halves = roads.filter(
+    ([name, width, path]) =>
+      name === 'Park Presidio' && width === 15 && path.length >= 4 &&
+      path[0][1] >= -253 && path.at(-1)![1] <= 1204,
+  )
+  if (!halves.length) return
+  const trim = (p: Point, q: Point) => {
+    const d = 5 / Math.max(10, Math.hypot(q[0] - p[0], q[1] - p[1]))
+    p[0] += (q[0] - p[0]) * d
+    p[1] += (q[1] - p[1]) * d
+  }
+  g.save()
+  g.lineCap = 'butt'
+  for (const [, , path] of halves) {
+    const inner = path.slice(1, -1).map(([x, z]): Point => [x, z])
+    trim(inner[0], inner[1])
+    trim(inner.at(-1)!, inner.at(-2)!)
+    laneLines(g, 12.3, inner, 3)
+    const west = halves.find(
+      ([, , p]) => p.length === path.length && p[0][1] === path[0][1] && p[1][0] < path[1][0],
+    )
+    if (!west) continue
+    // Center the double yellow between the two carriageways, including the bend near Lake.
+    g.strokeStyle = '#eab443'
+    g.lineWidth = 0.17
+    for (const offset of [-0.18, 0.18]) {
+      g.beginPath()
+      inner.forEach(([x, z], i) => {
+        const other = west[2][i + 1]
+        g.lineTo(x + (other[0] - path[i + 1][0]) / 2 + offset, z + (other[1] - path[i + 1][1]) / 2)
+      })
+      g.stroke()
+    }
+  }
+  g.restore()
+}
+
 export function laneLines(g: CanvasRenderingContext2D, width: number, path: Point[], lanes: number) {
   g.save()
   g.lineWidth = 0.16

@@ -1,4 +1,5 @@
 import { fortScott } from './fortScott'
+import { archiveGround, internetArchive } from './internetArchive'
 import { alignPresidioBuses } from './traffic/presidio'
 import { griffithGround } from './griffith'
 import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
@@ -73,6 +74,7 @@ import {
   StreetDetail,
   streetGround,
   laneLines,
+  parkPresidioLines,
   paintCrossings,
   shadeUnderpasses,
   paintWalkways,
@@ -308,6 +310,7 @@ function groundTexture(
   if (z === 3750 && (x === -7500 || x === -7750 || x === -8000)) riveraCrossPaving(g)
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
+  if (x === -5750 && z === 0) archiveGround(g, block.b)
   if (x === -8750 && z === 2500) lawtonCourt(g)
   if (x === -7000 && z === 5500) gableYards(g, block.b)
   const garageDrives = x === -7000 && (z === 4750 || z === 5500) ? gableDrives
@@ -449,6 +452,7 @@ function groundTexture(
       draw([inset(a, p[1]), ...p.slice(1, -1), inset(b, p[p.length - 2])])
       g.stroke()
     }
+    if (x >= -6000 && x <= -5750 && z >= -250 && z <= 1000) parkPresidioLines(g, block.r)
     paintCrossings(g, block.details)
     g.lineCap = 'round'
     for (const { p, id } of block.b) {
@@ -569,6 +573,7 @@ function architecture(
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
         fortScott(batch, item, near) ??
+        internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??

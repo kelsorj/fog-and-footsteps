@@ -21,6 +21,31 @@ const concrete = 0xb6b5ac,
   stripe = 0xf6f4e3,
   asphalt = 0x54575b
 
+// Highway 1 uses one pavement through MacArthur and on both approaches.
+// The two surveys run in opposite directions with matching portal samples.
+// Walk out to the median barriers, keeping the outer shoulders and lane
+// centers fixed. Independent half-widths left cracks on the bends.
+export function macArthurMedian(roads: ApproachRoad[]) {
+  const edge = new Map<Section, V>()
+  const south = roads.find((r) => r.covered && r.name.startsWith('CA 1 Southbound'))
+  const north = roads.find((r) => r.covered && r.name.startsWith('CA 1 Northbound'))
+  if (!south?.covered || !north?.covered) return edge
+  const [start, end] = south.covered
+  const sum = start + north.covered[1]
+  if (sum !== end + north.covered[0]) return edge
+  for (const step of [-1, 1]) {
+    for (let i = step < 0 ? start - 1 : start; ; i += step) {
+      const a = south.points[i], b = north.points[sum - i]
+      if (!a || !b || Math.hypot(a[0] - b[0], a[1] - b[1]) > 11) break
+      const center: V = [(a[0] + b[0]) / 2, (a[2] + b[2]) / 2, (a[1] + b[1]) / 2]
+      edge.set(a, center)
+      edge.set(b, center)
+      if ((i < start || i > end) && ((a[5] | b[5]) & 1)) break
+    }
+  }
+  return edge
+}
+
 export function westApproach(
   b: Batch,
   scene: T.Scene,
@@ -34,6 +59,7 @@ export function westApproach(
   // Use a second surface for physics. Striping, light fixtures and other
   // decorative geometry must never lift a walker off the travel lane.
   const walk = surveyed && new Batch(b.terrain, b.materials)
+  const median = macArthurMedian(roads)
   const sections: Frame[][] | undefined = roads.some((road) => road.barrierLinks) ? [] : undefined
   for (const { name, points, supports, covered, stripeRange, barrierLinks } of roads) {
     const main = /^(I-80|I-280|US 101|Central Freeway|Presidio Parkway|Presidio Viaduct) (North|South|East|West)bound$/.test(
@@ -60,6 +86,12 @@ export function westApproach(
       const height = (s: number) => surveyed ? y : Math.max(y, b.at(x + s * dx, z + s * dz) + 0.105)
       const left = height(-w),
         right = height(w)
+      const center = median.get(points[i])
+      if (center) return (s: number, h = 0): V => {
+        if (s >= 0) return [x + s * dx, y + h, z + s * dz]
+        const f = -s / w
+        return [x + (center[0] - x) * f, y + (center[1] - y) * f + h, z + (center[2] - z) * f]
+      }
       return (s: number, h = 0): V => [x + s * dx, left + (right - left) * (s / w + 1) * 0.5 + h, z + s * dz]
     })
     const barrier = (a: Frame, w: number, c: Frame, r: number, side: number, bank: boolean) => {
@@ -99,8 +131,17 @@ export function westApproach(
       const len = Math.hypot(x - u, z - v)
       // The carriageway and underside follow the same changing section.
       const tunnel = covered && i >= covered[0] && i < covered[1]
-      b.quad('flat', tunnel ? 0x373b40 : bus ? 0x656668 : asphalt, a(-w), a(w), c(r), c(-r))
-      walk?.quad('flat', asphalt, a(-w), a(w), c(r), c(-r))
+      const joined = median.has(points[i]) && median.has(points[i + 1])
+      const pavement = tunnel ? 0x373b40 : bus ? 0x656668 : asphalt
+      if (median.has(points[i]) || median.has(points[i + 1])) {
+        for (const [l, h] of [[-1, 0], [0, 1]]) {
+          b.quad('flat', pavement, a(l * w), a(h * w), c(h * r), c(l * r))
+          walk?.quad('flat', asphalt, a(l * w), a(h * w), c(h * r), c(l * r))
+        }
+      } else {
+        b.quad('flat', pavement, a(-w), a(w), c(r), c(-r))
+        walk?.quad('flat', asphalt, a(-w), a(w), c(r), c(-r))
+      }
       b.quad('flat', 0x827f76, a(w, -depth), a(-w, -depth), c(-r, -depth), c(r, -depth))
       // Fill the short embankments between the street and first pier.
       // Leave the higher sections open for cross streets and other ramps.
@@ -108,7 +149,7 @@ export function westApproach(
       for (const side of [-1, 1]) {
         const edge = w * side,
           far = r * side
-        if (tunnel) {
+        if (tunnel || (joined && side < 0)) {
           const s = side < 0 ? 0.1 : 0.35
           b.quad('flat', side < 0 ? 0xe5b348 : stripe,
             a(edge - side * s, .035), c(far - side * s, .035),

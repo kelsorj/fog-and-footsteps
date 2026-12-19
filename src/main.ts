@@ -507,6 +507,8 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     ['presidio-interchange', { name: 'Golden Gate · US 101 and Highway 1', x: -5075, z: -2050, yaw: 1.805, pitch: 0.68, zoom: 0.81 }],
     ['presidio-viaduct', { name: 'Presidio Viaduct', x: -4870, z: -1947, yaw: -2.58, pitch: 0.33, zoom: 0.54 }],
     ['nineteenth-exit', { name: '19th Avenue exit', x: -5350, z: -2307, yaw: .992, pitch: .025, zoom: 0 }],
+    ['park-presidio', { name: 'Park Presidio Boulevard', x: -5658, z: 0, yaw: 1.673, pitch: 0.03, zoom: 0 }],
+    ['internet-archive', { name: 'Internet Archive · 300 Funston', x: -5633, z: 196.64, yaw: 0.103, pitch: 0.31, zoom: 0 }],
     ['macarthur-north', { name: 'MacArthur Tunnel · toward 19th Avenue', x: -5173, z: -1336, yaw: 1.744, pitch: .035, zoom: 0 }],
     ['macarthur-south', { name: 'MacArthur Tunnel · toward Golden Gate Bridge', x: -5251, z: -848, yaw: -1.398, pitch: -.025, zoom: 0 }],
     ['battery-tunnel', { name: 'Battery Tunnel · Presidio Parkway', x: -4702, z: -1875, yaw: .4, pitch: .04, zoom: 0 }],

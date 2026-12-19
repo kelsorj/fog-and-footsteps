@@ -1,5 +1,5 @@
 import * as T from 'three'
-import { Batch, choose, random, type V } from './geometry'
+import { Batch, choose, random, type Point, type V } from './geometry'
 import type { Walker } from './physics'
 import { shadow } from './streets'
 
@@ -101,10 +101,12 @@ export function park(b: Batch, world: Walker) {
 
 // Lower-cost canopy for streamed streets. The shared alpha-cutout leaf
 // material gives trees a broken silhouette without a mesh per leaf.
-export function urbanTrees(b: Batch, trees: [number, number][], size = 1, limits?: Map<string, number>) {
+export type TreeLocation = Point | [x: number, z: number, height: number]
+
+export function urbanTrees(b: Batch, trees: TreeLocation[], size = 1, limits?: Map<string, number>) {
   if (!b.materials.leaves) b.materials.leaves = branch()
   const r = random(622)
-  for (const [x, z] of trees) {
+  for (const [x, z, height] of trees) {
     const y = b.at(x, z),
       // Keep the surveyed positions and random sequence for the rest of
       // the tile. The smaller canopies on Quintara leave the upper windows visible.
@@ -113,7 +115,8 @@ export function urbanTrees(b: Batch, trees: [number, number][], size = 1, limits
         (x === -4917.2 && z === 4772.9) || (x === -4913.5 && z === 4768.7) ||
         (x === -5742.6 && z === 3904.5) || (x === -5748.3 && z === 3903.9) ||
         (x === -5737 && z === 3905.4),
-      full = size * (clipped ? 0.57 + 0.09 * r() : 0.72 + 0.66 * r()),
+      // The highest leaf card reaches roughly 6.4 times the model scale.
+      full = height === undefined ? size * (clipped ? 0.57 + 0.09 * r() : 0.72 + 0.66 * r()) : height / 6.4,
       scale = Math.min(full, limits?.get(x + ',' + z) ?? full),
       h = 3.5 * scale
     const c = choose([0x88a553, 0x96a75b, 0x607c40, 0x748642], r)
