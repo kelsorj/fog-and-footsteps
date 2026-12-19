@@ -4,6 +4,7 @@ import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
 import { onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
 import { streetEntry, residentialDoor, wallColumns } from './residentialEntry'
+import { fitsRoof, pitchedRoof, type RoofProfile } from './roofProfile'
 import { parcelFront } from './parcelFront'
 import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
@@ -463,6 +464,7 @@ function architecture(
   frontage: number,
   stories: number,
   residence: number,
+  profile: RoofProfile | undefined,
   clearance?: Uint32Array,
 ) {
   const { p, id } = item,
@@ -579,16 +581,24 @@ function architecture(
     return
   }
   const height = item.top - item.base
+  const shape = profile && !persistent && fitsRoof(profile, p, elevations) ? profile : undefined
   const top = persistent
     ? item.top
-    : Math.max(Math.max(...elevations) + 2, elevations.reduce((a, b) => a + b, 0) / p.length + height)
+    : shape?.eave ?? Math.max(Math.max(...elevations) + 2, elevations.reduce((a, b) => a + b, 0) / p.length + height)
   const layout = near && !persistent && clearance && residence
     ? streetEntry(batch, residence, p, top, stories, clearance, id) : undefined
   const color = choose([0xced9d4, 0xe9d6b9, 0xf4ead9, 0xecd7c6, 0xacc2c2, 0xdec38d, 0xe7e0d4, 0xd8b7b3], r)
   const trim = choose([0xfff5df, 0xeae6d9, 0x485864, 0xeee5d4], r)
-  if (near && !persistent) entry.colliders.push(world.wall(p, base, top))
+  if (near && !persistent) {
+    const peak = shape ? top + Math.max(...shape.points.map((v) => v[1])) : top
+    entry.colliders.push(world.wall(p, base, peak))
+  }
   if (id === '0000139') return marketFront(batch, { ...item, base, top })
-  if (!persistent) roof(batch, p, top, roofTone(tones, id, choose([0xaba69d, 0xd5d0c7, 0x918c84], r)), 'roof')
+  if (!persistent) {
+    const tone = roofTone(tones, id, choose([0xaba69d, 0xd5d0c7, 0x918c84], r))
+    if (shape) pitchedRoof(batch, shape, tone, color, trim)
+    else roof(batch, p, top, tone, 'roof')
+  }
   for (let i = 0; i < p.length; i++) {
     const a = p[i],
       end = p[(i + 1) % p.length],
@@ -765,6 +775,7 @@ export class CityWorld {
   overview?: Overview
   private uses: Uint32Array = new Uint32Array()
   private entries: Uint32Array = new Uint32Array()
+  private roofProfiles: Record<string, RoofProfile> = {}
   private stories: Uint32Array = new Uint32Array()
   private tones: Uint32Array = new Uint32Array()
   private clearance = new Uint32Array()
@@ -785,6 +796,7 @@ export class CityWorld {
       uses,
       stories,
       entries,
+      roofProfiles,
     ] = await Promise.all([
       read<Info>('index'),
       fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
@@ -803,6 +815,7 @@ export class CityWorld {
       loadPairs(url + 'parcel-uses.bin'),
       loadPairs(url + 'stories.bin'),
       loadPairs(url + 'residential-entries.bin'),
+      read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
     ])
     if (relief.byteLength !== info.grid[2] * info.grid[3] * 2) throw Error('Bad elevation grid')
     const world = new CityWorld(
@@ -828,6 +841,7 @@ export class CityWorld {
     world.uses = uses
     world.stories = stories
     world.entries = entries
+    world.roofProfiles = roofProfiles
     // The nearby terrain, buildings and physics do not depend on the distant layer.
     const binary = async (file: string) => {
       const r = await fetch(url + file)
@@ -1180,6 +1194,7 @@ export class CityWorld {
           lookup(this.uses, item.id),
           lookup(this.stories, item.id),
           near ? lookup(this.entries, item.id) : 0,
+          this.roofProfiles[item.id],
           this.streets.groundPlans[item.id] || this.railways.data.clearance[item.id] ||
             this.land.spaces.data.yardRoofs?.[item.id] || sloatWings.has(item.id)
             ? undefined : this.clearance,

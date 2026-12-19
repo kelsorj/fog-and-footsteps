@@ -29,6 +29,7 @@
     "survey:streets": ".venv/bin/python tools/street_survey.py",
     "survey:angles": ".venv/bin/python tools/street_angles.py",
     "survey:lidar": ".venv/bin/python tools/lidar_survey.py",
+    "survey:profiles": ".venv/bin/python tools/roof_profiles.py",
     "survey:sides": ".venv/bin/python tools/side_survey.py",
     "survey:roofs": ".venv/bin/python tools/roof_survey.py",
     "survey:parcels": ".venv/bin/python tools/parcel_survey.py",

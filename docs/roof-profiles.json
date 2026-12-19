@@ -1,0 +1,20 @@
+{
+  "source": "USGS CA_SanFrancisco_1_B23",
+  "footprints": 176347,
+  "trainingReturns": 11831952,
+  "sampled": 172424,
+  "candidates": 872,
+  "validationReturns": 208915,
+  "validated": 562,
+  "protected": 252,
+  "terrainExcluded": 16,
+  "installed": 294,
+  "shapes": {
+    "gable": 261,
+    "hip": 33
+  },
+  "medianClippedErrorMeters": {
+    "flat": 0.406,
+    "pitched": 0.136
+  }
+}
