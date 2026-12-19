@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
+import { gunzipSync } from 'node:zlib'
 import { createServer } from 'vite'
 
 const profiles = JSON.parse(readFileSync('src/ortegaGrade.json'))
@@ -61,4 +62,17 @@ test('Ortega has two independent retaining walls, a level crossing and clear sta
   } finally {
     await server.close()
   }
+})
+
+test('Eastern Ortega has a usable street view or aerial comparison for each building', () => {
+  const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
+  const blocks = segments.filter((s) => s[1] === 'ORTEGA ST' && s[10].length)
+    .sort((a, b) => b[4] - a[4]).slice(0, 14)
+  const sites = blocks.flatMap((s) => s[10].map(([id]) => s[0] + '/' + id))
+  const seen = new Set(['visual-audit', 'aerial-checks']
+    .flatMap((file) => JSON.parse(readFileSync('docs/' + file + '.json')).entries)
+    .filter((e) => e.finding !== 'obscured' && e.photo && e.model && e.note?.trim())
+    .map((e) => e.segment + '/' + e.id))
+  assert.equal(sites.length, 123)
+  assert.deepEqual(sites.filter((s) => !seen.has(s)), [])
 })
