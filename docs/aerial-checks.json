@@ -20236,6 +20236,219 @@
       "outline": "a1f96b85b18344a3f507132dfb737f4da7aeda0bc0e57401937250347b588237",
       "model": "fcd402579e4fbb1e11afd1577a1a4caaae3632c0520ee48daf2d495500827270",
       "note": "Bright square at diagonal beside dark patch. Roof and northeast shadow comparable, surrounding paving differs."
+    },
+    {
+      "id": "0172869",
+      "segment": "8370101",
+      "width": 24,
+      "photo": "ff981c0ef38399568f75fcc7bfda5c8d66f7b7f779b912e4f353b7de2135d1c2",
+      "outline": "548ab35b5a0e417539af452fda8d83e4c9e288bb39a8f4c9558ffaea437310d9",
+      "model": "dccffbaacb6aa7c5ea9b0f05be8d2499fd2cf8876987aa56ec7d36696e7df413",
+      "note": "Very small pale rectangle in vegetation near second darker roof. Model has open tan ground between the two."
+    },
+    {
+      "id": "0170426",
+      "segment": "8373101",
+      "width": 24,
+      "photo": "018da54977c9c69269644f3ee55eb43ce5d5d48c0917446ed1972408cd3f44e3",
+      "outline": "7fd06a1494d5ce13426b5a9601af3204cca2e79c824ebbf6fc3340e10c1ecbc5",
+      "model": "4714d8d3658187b5305f665a532088b204513a38d1a11c9b24b13e9c5a232705",
+      "note": "White strip just right of tree shadow over the outlined shed. Model has solitary dark roof instead."
+    },
+    {
+      "id": "0168093",
+      "segment": "8373101",
+      "width": 24,
+      "photo": "10c5f5d9ea0a0cc66013a33c41ae79e2c6f70e11576615c98196105ba49b8cea",
+      "outline": "9472fa553647201bc03d00bf88ef67e82a2ff096da89875c2e3b57021ee6addd",
+      "model": "4609d833fdf8b838fd45ad6a90619987cdde049c69f1f96fd6dec7c7308ed58f",
+      "note": "Bright square beside dark vertical strip, similar size and color in game. Missing vegetation and fence."
+    },
+    {
+      "id": "0167252",
+      "segment": "8381101",
+      "width": 24,
+      "photo": "931e1deb27e3a1362f99301bc5024bf6cd3ada8a5cf90a005f4b5a1c3806e61d",
+      "outline": "abf7bfd5798ca36d71431c20ad5cc19d075fc5db587cf672dca62660228e3653",
+      "model": "9d4f2185cd067c3a02b878aae7271674d3885997f7699358a52b3c511931ac09",
+      "note": "Two bright panels in one narrow rectangle. Model gives both a uniform brown finish."
+    },
+    {
+      "id": "0165159",
+      "segment": "8386101",
+      "width": 24,
+      "photo": "ab8959eb9bd4eb3ff5dc0493708153767c37af91dc440605ed21d6fee551a0ec",
+      "outline": "3513308902e569c072a6ad5a4b0b0a3107e60097a6416143a11fd5e07a1122bc",
+      "model": "5f8ed5eb4176c5b2ecc245769fa3fba4795613aa0d2d75bb54572335be43a540",
+      "note": "Pale rectangular wing by a larger building, close in shade. Aerial split not distinct enough to confirm separate outlines."
+    },
+    {
+      "id": "0039234",
+      "segment": "8365101",
+      "width": 40,
+      "photo": "97e3d4da4cdaeda4081001b9e951d99110b7b557b5edb793ba932203211166f0",
+      "outline": "aa5e66e66bfd5a904ca0d04c41b9afce3e3b76c08ca47c366c9fac06ef3a65f7",
+      "model": "56311e659eda9222693a6622a133145f14c9a322836a9586e80aca96453ab5e3",
+      "note": "Grey rectangle facing two streets with northwest bright patch. Flat game roof has steps along northeast.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "c8f8bd7cd1501a6fef99571130bafe5a358e73d0ee92523c9e5e8f133fcdd522",
+        "note": "A dark rectangular gable rises at the front of the grey-brown roof. Aerial is lighter and cooler."
+      }
+    },
+    {
+      "id": "0150780",
+      "segment": "8365101",
+      "width": 24,
+      "photo": "c8a240f40e484134d8e23be61f986587679c2cb981530e4cab2f21c856128b7e",
+      "outline": "dc778aa6c351c1408476487b465874c42bce3fd8848181f4c9962f9b622a9449",
+      "model": "07e6fe4eac81827d3e089c550f3d702b66a0f8d68110dfb66bdb9128feb4d556",
+      "note": "Light compact north projection and wide southern mass. Single flat plane over both sections in game.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "5f018d615a8c697b2595ce1d17742bc11f0029de74dd33e03c76873ed5cbea28",
+        "note": "Irregular tan plane with a capped parapet and stair projecting at the north corner. Roof fixtures unresolved."
+      }
+    },
+    {
+      "id": "0146129",
+      "segment": "8365101",
+      "width": 26,
+      "photo": "8295dca6455ff63f306cab3cb52fec071de9face40333cf846ea34a6c40e6e40",
+      "outline": "7f3f49ac6f6317275dd49b3f914d9a9fb4821f51dbbb9fc08641a3e95cda7987",
+      "model": "3f0e830039888176e6572cdc202fefa072e1c9eaa8e3285b54bbbf45d209993a",
+      "note": "Narrow street projection and stepped shoulders visible through trees. Roof ridge absent on model.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "ec9b4579b11bc6c3858220840ed0e92fa4f6719efec24f7e412c02ea471b39db",
+        "note": "Dark gable over the eastern projection beside flat shoulders. Trees hide the ridge in the aerial."
+      }
+    },
+    {
+      "id": "0076740",
+      "segment": "8365101",
+      "width": 38,
+      "photo": "b7deb5ef7b26e813b1353084cbf00b4c9ccc30f7617b28781938e64aa4a8846a",
+      "outline": "78144a275f772d1dcb1b675417b1abbf8671558cbe9d35a1f51f96e25872dd7a",
+      "model": "19fa071b42c6ccf8efb738a1acdce52727a51ef3687d04df033d5969fa165e9f",
+      "note": "Large rectangular slab beside side street, alternating light strips down east side in aerial. Model shows no equipment.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "3301bdca430b176674dd584d6eb0fe951a674781bcacc89e4c79e760233165b7",
+        "note": "Flat plane with a thin lintel above the new projecting face. Aerial strips still indistinct."
+      }
+    },
+    {
+      "id": "0028652",
+      "segment": "8366101",
+      "width": 29,
+      "photo": "2df2907662bd24c4185de3700e21f86053f61464a02929ad67de971a53cc9a06",
+      "outline": "8b2ffb094a6095a304433caf7e99d660f3d1201953997e5ee024e8a4779e0532",
+      "model": "310dfc81727bd17d156326089244a682407f8b689ff08e6b46748b97e0d7a82c",
+      "note": "Bright strip divides western section from irregular pink house. Roof modeled as flat contiguous slab all the way to west end.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "6a64df4fed82da2869e50f72cb8dc1143176660e9d4a8929f1bc1a9d83e576ba",
+        "note": "Low north projection and stepped raised center with a canopy to the east. Western strip has less contrast than in the aerial."
+      }
+    },
+    {
+      "id": "0165271",
+      "segment": "8366101",
+      "width": 24,
+      "photo": "305b6ab4800f324ba0f4e608d38d64dea0848f6ce6f46d4d96c60a464ad60c0d",
+      "outline": "aebdc136a70916d9467660be7e0daad95fe743462cb2c39458b0179141dcd149",
+      "model": "23020ebb3d37e0a716c2dffd615af3f05585a7b39846560e9bb3d873b75c7181",
+      "note": "Narrow brown rectangle between light walls, dark shadow along left. Model white border lies slightly west of brown area in photo.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "d13f4ee40d0feb3a261e52c9b6004a7bf08180fd579808a9d504c3064679de32",
+        "note": "Separate short ochre roof. Alignment with the slightly offset brown rectangle remains uncertain."
+      }
+    },
+    {
+      "id": "0082959",
+      "segment": "8366101",
+      "width": 28,
+      "photo": "877a6b4b82fd717209227121600c86f19fc7cbeccab08aca04e9565c9d00d262",
+      "outline": "aa4b78338412aefbad8ae5ddb819068f20262051f5ef43a3c3337194803991d3",
+      "model": "c8498d059fa6b10df757484538fb54491bb7b5c816127cf87fe0487ae5761291",
+      "note": "Pale roundish northern edge and grey roof cut by shadow. Flat game plane lacks red edge visible to east.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "0bd34a5d63a69e036cb941050c3bc3dd6233958f42bf0af1a13adc1c83be2f43",
+        "note": "Hipped red roof above the porch. Color and pitch are much less clear in the overhead image than at street level."
+      }
+    },
+    {
+      "id": "0022841",
+      "segment": "8367101",
+      "width": 36,
+      "photo": "02189a40c682a670cc73f3567c731c67bca5aa58a6a94f538a7c1124fc313709",
+      "outline": "2504c072c749792438285c7428d87d5ffbfff8e2c7b405884cd97a4df7e3d467",
+      "model": "4f3404aec1356c23692d18263b9a14b96675f4ef2ecddbab9f64268596f049cf",
+      "note": "Broad light brown house with perpendicular pink strip near middle. Dark flat model extends across both slopes.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "865d113b01d8747f6eb96d9fd7429e38d2f23dfa169c91794a940e1af7c424a3",
+        "note": "Crosswise pitch meets a long ridge on the east side. Roof is darker than the reference."
+      }
+    },
+    {
+      "id": "0132401",
+      "segment": "8367101",
+      "width": 32,
+      "photo": "84aa08375c46a6174bf5af08a4675978d11423fb39985bd81e543ef67aefd867",
+      "outline": "d52405ff9e1d48cdfa7187b8939ba2bd43d473c70f65d3228512f472f735b3a6",
+      "model": "911e3d25c01885a9455dbd4bf42bc41b721c8cbf3be8bb8390e6859dfc832f2e",
+      "note": "Grey oblique gable outline with narrow northeast projection to street. Single pale flat block in game.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "545821d4006847a792fec7825b08372175bc7dde69c14b2267c6815819b0b271",
+        "note": "North to south ridge beside the narrow terrace and return stairs. Contrast in the aerial is lower."
+      }
+    },
+    {
+      "id": "0120778",
+      "segment": "8367101",
+      "width": 38,
+      "photo": "10b713ea93b95c2a6c94f35ac00cdba1817215388acf332916db3ac1304b40d6",
+      "outline": "624913012fc101ea4a3d7a20736b84a634699b1ce2bb2c709042e7ec8cc967f0",
+      "model": "7fc34d10ecaf6a97c30f55df694020eb4c2e58d4e875ffa1c67b2b26b8f80c73",
+      "note": "Mid grey roof with light marks in center and broad dark rectangle near front. Game follows step but loses pitch.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "470cfdf191a6f6a8f91cfaf0cef284392d2d59b979948477697d6177e1c60e68",
+        "note": "Two small projections appear above the front pitch. Flat rear block remains less varied than in the image."
+      }
+    },
+    {
+      "id": "0143416",
+      "segment": "8367101",
+      "width": 29,
+      "photo": "d383ca1b7cd297401a1723d58956325d983f5564f1bb9a49da07548bec980746",
+      "outline": "1551bdcf6f64de74ab6e7a00e71a9e78b6798035570a6d41f48fd7b1aeb68938",
+      "model": "38f32a84e7c951edc084fdd612f26f1530ee67c62ca11aea6e862504d0ecf665",
+      "note": "Narrow roof with pale central spine and low east block rendered flat brown.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "f02ae2d28d904c0f6ac9195abee660cc3e1053ddc3f5578e75796ba50b2df92a",
+        "note": "Upper roof stands out against a darker pitched plane over the entry. Rear rectangle has no fixtures."
+      }
+    },
+    {
+      "id": "0033383",
+      "segment": "8367101",
+      "width": 24,
+      "photo": "cbb2b619f903077a848da15f6af68dfae9855b7d17a1f6b0d82af06c8837804a",
+      "outline": "401e63aa3e88782640fed808134c369d5fab279046b5367366dd0f768fc70b99",
+      "model": "ee57aa71b2cfc79dbaeb52b1740aaa966057177cb7ba02d74d4aad28e71001e9",
+      "note": "Broad light grey roof with brighter edge at east and shade on west. Lower bays absent from north outline.",
+      "recheck": {
+        "revision": "lincoln-pink",
+        "model": "5bf423f0a2bdf684deb19b28037366edadce6e67cd9c3e9b6e15db036154502d",
+        "note": "Broad hipped roof over a lower east wing. Bay caps visible to the north. Roof still too dark."
+      }
     }
   ]
 }

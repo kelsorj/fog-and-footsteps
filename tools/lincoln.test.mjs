@@ -21,8 +21,34 @@ test('Lincoln Way keeps the pump lanes open between posts and preserves neighbor
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
-  const lots = ['-22_8', '-26_7', '-26_8', '-25_8'].flatMap((key) => read(key).b)
+  const lots = ['-22_8', '-26_7', '-26_8', '-25_8', '-29_7', '-30_7'].flatMap((key) => read(key).b)
+  const lincoln = ['-29_7', '-30_7'].flatMap((key) => read(key).r).filter(([name]) => name === 'Lincoln')
+  function clearance([x, z]) {
+    let closest = Infinity
+    for (const [, width, line] of lincoln) {
+      for (let i = 1; i < line.length; i++) {
+        const [a, b] = line[i - 1]
+        const dx = line[i][0] - a, dz = line[i][1] - b
+        const t = Math.max(0, Math.min(1, ((x - a) * dx + (z - b) * dz) / (dx * dx + dz * dz || 1)))
+        closest = Math.min(closest, Math.hypot(x - a - t * dx, z - b - t * dz) - width / 2)
+      }
+    }
+    return closest
+  }
+  assert.ok(lincoln.length)
   const roofs = {
+    '0039234': 66.77,
+    '0150780': 68.56,
+    '0146129': 69.54,
+    '0076740': 68.53,
+    '0028652': 69.88,
+    '0165271': 62.46,
+    '0082959': 67.39,
+    '0022841': 67.36,
+    '0132401': 67.68,
+    '0120778': 67.43,
+    '0143416': 67.82,
+    '0033383': 67.95,
     '0025815': 73.35,
     '0016949': 75,
     '0072134': 78.04,
@@ -61,6 +87,21 @@ test('Lincoln Way keeps the pump lanes open between posts and preserves neighbor
       assert.ok(parts.every((v) => v.base < v.top && v.p.length >= 3))
       for (const group of b.surfaces.values()) assert.ok(group.xyz.every(Number.isFinite))
       for (const group of b.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
+      if (p[0][0] < -7100) {
+        for (const part of parts) {
+          const limit = part.base > raw.base + 2 ? 0.3 : 1.05
+          for (const v of part.p) assert.ok(clearance(v) > limit, id + ' at ' + v + ' has gap ' + clearance(v))
+        }
+      }
+      if (id === '0028652') {
+        const entry = new Wall(b, ...p[15], ...p[16])
+        assert.equal(measuredRoof(lot, ...point(entry, 2.14, 1.6)), 61.43)
+        const front = new Wall(b, ...p[0], ...p[1])
+        assert.equal(measuredRoof(lot, ...point(front, 2.5, -1)), 64.2)
+        assert.equal(measuredRoof(lot, ...point(front, 2.5, -4)), 67.45)
+        assert.equal(measuredRoof(lot, ...point(front, 2.5, -9)), 69.88)
+        assert.equal(measuredRoof(lot, ...point(front, 13.8, -9)), raw.base)
+      }
       if (id === '0006205') {
         const front = new Wall(b, ...p[5], ...p[0])
         assert.equal(measuredRoof(lot, ...point(front, 8, -14)), 101.42)

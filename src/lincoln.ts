@@ -1,4 +1,18 @@
 import {
+  bungalow,
+  scalloped,
+  whitePeak,
+  blue,
+  villa,
+  outbuilding,
+  tileRoof,
+  terraGable,
+  grey,
+  dormers,
+  timber,
+  cypress,
+} from './lincolnGardens'
+import {
   windows,
   nineteenthPumps,
   washBuilding,
@@ -299,6 +313,18 @@ function whiteHouse({ b, w, p, parts, base, near }: Scene) {
 }
 
 const sites = new Map<string, [number, number, number, number, (s: Scene) => void]>([
+  ['0039234', [9, -7155.68, 3, 4, bungalow]],
+  ['0150780', [13, -7172.36, 12, 0, scalloped]],
+  ['0146129', [12, -7179.06, 0, 1, whitePeak]],
+  ['0076740', [9, -7190.11, 5, 6, blue]],
+  ['0028652', [20, -7256.09, 0, 1, villa]],
+  ['0165271', [4, -7282.08, 1, 2, outbuilding]],
+  ['0082959', [7, -7287.79, 2, 3, tileRoof]],
+  ['0022841', [9, -7355.33, 7, 8, terraGable]],
+  ['0132401', [7, -7360.26, 2, 3, grey]],
+  ['0120778', [10, -7369.76, 2, 3, dormers]],
+  ['0143416', [8, -7378.85, 0, 1, timber]],
+  ['0033383', [13, -7394.64, 0, 1, cypress]],
   ['0025815', [4, -6363.88, 1, 2, nineteenthPumps]],
   ['0016949', [6, -6343.91, 0, 1, washBuilding]],
   ['0171914', [4, -6340.58, 0, 1, rearUtility]],
