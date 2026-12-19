@@ -43,6 +43,8 @@ test('Reviewed backyard gaps remain open in the playable tiles and distant skyli
     ['-35_18', '0175352'],
     ['-36_18', '0171802'],
     ['-35_18', '0172615'],
+    ['-31_18', '0174894'],
+    ['-36_17', '0174851'],
   ]) {
     assert.ok(roofs.some((e) => e.id === id && e.recheck?.model !== e.model && e.recheck?.note))
     assert.ok(omit.includes(id), id)

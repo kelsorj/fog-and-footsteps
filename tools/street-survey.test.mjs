@@ -29,6 +29,18 @@ test('The survey measures the same low roofs as the game on 44th, 45th and 47th 
   }
 })
 
+test('Every Ocean Avenue assignment has a usable street comparison or a separate aerial note', () => {
+  const street = JSON.parse(readFileSync('docs/visual-audit.json')).entries
+  const roofs = JSON.parse(readFileSync('docs/aerial-checks.json')).entries
+  const usable = new Set(
+    street.filter((e) => e.note && (e.finding !== 'obscured' || e.recheck?.photo)).map((e) => e.id),
+  )
+  const overhead = new Set(roofs.filter((e) => e.note).map((e) => e.id))
+  const ids = data.segments.filter((s) => s[1] === 'OCEAN AVE').flatMap((s) => s[10].map(([id]) => id))
+  assert.equal(new Set(ids).size, 284)
+  for (const id of ids) assert.ok(usable.has(id) || overhead.has(id), id)
+})
+
 test('Overhead notes identify individual footprints and remain separate from approval', () => {
   const { entries } = JSON.parse(readFileSync('docs/aerial-checks.json'))
   const blocks = new Map(data.segments.map((s) => [String(s[0]), s[10]]))

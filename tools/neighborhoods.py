@@ -74,6 +74,10 @@ OMIT = [
     "0175352",
     "0171802",
     "0172615",
+    # Ulloa yards. The 2023 scan reaches grade across both centers.
+    # Returns along the narrow boundary of 0174851 do not span a roof.
+    "0174894",
+    "0174851",
 ]
 BLOCKS = {1569608993: "eve", 1503472415: "north", 1503472416: "south"}
 

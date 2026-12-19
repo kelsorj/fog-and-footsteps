@@ -304,8 +304,32 @@ try {
   assert.equal(await p.locator('#ocean-audit').evaluate((d) => d.scrollWidth === d.clientWidth), true)
   await p.click('#oa-next')
   assert.equal(await p.textContent('#oa-name'), '76 fuel canopy')
-  await p.goto(url + 'survey.html#9820101/0017243')
+  await p.goto(url + 'survey.html?tour=ulloa')
   await p.waitForSelector('main:not([hidden])')
+  assert.equal(await p.textContent('#result-total'), '8 matching footprints')
+  const visits = new Set()
+  for (let i = 0; i < 8; i++) {
+    const id = new URL(p.url()).hash.split('/')[1]
+    visits.add(id)
+    assert.match(await p.textContent('#comparison'), /Rechecked · ulloa-1/)
+    const walk = await p.getAttribute('#walk', 'href')
+    assert.ok(walk.endsWith('_' + id))
+    if (id === '0026713') assert.equal(walk, './#walk--7145_4601_0026713')
+    if (i === 3) {
+      await p.reload()
+      await p.waitForSelector('main:not([hidden])')
+      assert.equal(await p.inputValue('#filter'), 'ulloa')
+      assert.equal(await p.getAttribute('#walk', 'href'), walk)
+    }
+    if (i < 7) await p.click('#advance')
+  }
+  assert.equal(visits.size, 8)
+  assert.ok(await p.isDisabled('#advance'))
+  await p.selectOption('#filter', '')
+  assert.equal(new URL(p.url()).searchParams.has('tour'), false)
+  // Same-tab links can change just the hash, without a page reload.
+  await p.goto(url + 'survey.html#9820101/0017243')
+  await p.waitForFunction(() => document.querySelector('#walk')?.getAttribute('href')?.endsWith('_0017243'))
   assert.match(await p.textContent('#title'), /Randy/)
   assert.equal(await p.getAttribute('#matched', 'href'), './#building-0017243')
   assert.match(await p.getAttribute('#walk', 'href'), /_0017243$/)

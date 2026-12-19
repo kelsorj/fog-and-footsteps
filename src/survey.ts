@@ -10,6 +10,19 @@ import roofs from '../docs/roof-survey.json'
 import aerialChecks from '../docs/aerial-checks.json'
 import { sloatWings } from './sloatPlan'
 
+// Several landmarks are assigned to cross streets. Use the same walkable
+// camera positions for the tour and for direct visits from their records.
+const ulloaViews = new Map<string, [string, number, number]>([
+  ['0026713', ['Church at 24th and Ulloa', -7145, 4601]],
+  ['0005543', ['Portola hall', -4899, 4793]],
+  ['0123127', ['Portola house', -4914, 4808]],
+  ['0109653', ['Teal fuel canopy', -5740, 4858]],
+  ['0019323', ['Office and service bays', -5756, 4870]],
+  ['0124804', ['Blue fuel canopy', -5780, 4851]],
+  ['0020176', ['Station back wall', -5751, 4847]],
+  ['0102040', ['Claremont repair shop', -5745, 4838]],
+])
+
 // An overhead comparison can help where the street view is blocked. It
 // cannot establish a facade match or change a reviewer's saved decision.
 const roofChecks = new Map(aerialChecks.entries.map((entry) => [entry.id, entry]))
@@ -492,6 +505,8 @@ async function run() {
         return obstructed.has(b[0])
       case 'uncompared':
         return !inspected.has(b[0]) && eligible(b) > 0
+      case 'ulloa':
+        return ulloaViews.has(b[0])
       case 'revisited':
         return revisited.has(b[0])
       case 'angle':
@@ -634,7 +649,11 @@ async function run() {
     const key = active?.[0] ?? (pickSouth ? 'S/E' : 'N/W')
     selections.set(s, key)
     subject = cnn + '/' + key
-    history.replaceState(null, '', '#' + subject)
+    const address = new URL(location.href)
+    if (filter.value === 'ulloa' || filter.value === 'revisited') address.searchParams.set('tour', filter.value)
+    else address.searchParams.delete('tour')
+    address.hash = subject
+    history.replaceState(null, '', address)
     text('street', label(name) + ' · ' + cnn)
     const compared = members.filter(([id]) => inspected.has(id)).length
     const rechecked = members.filter(([id]) => revisited.has(id)).length
@@ -660,7 +679,7 @@ async function run() {
           ? ` Codex compared ${compared} of ${members.length} buildings and rechecked ${rechecked}. Usable street views · ${streetCount}. Roof comparisons · ${roofCount}.`
           : ''),
     )
-    const target = active ? [active[2], active[3]] : [x, z]
+    const target = ulloaViews.get(key)?.slice(1) ?? (active ? [active[2], active[3]] : [x, z])
     get<HTMLAnchorElement>('walk').href =
       './#walk-' + target.join('_') + (active ? '_' + key.split('.')[0] : '')
     const comparison = get<HTMLAnchorElement>('matched')
@@ -802,7 +821,7 @@ async function run() {
           ' Model roof is ' + Math.abs(delta).toFixed(1) + ' m ' + (delta > 0 ? 'higher.' : 'lower.'),
         )
     }
-    text('title', ocean.get(id)?.name ?? 'Footprint ' + id)
+    text('title', ocean.get(id)?.name ?? ulloaViews.get(id)?.[0] ?? 'Footprint ' + id)
     const checks = rules.filter(([bit]) => flags[id] & Number(bit)).map(([, reason]) => reason)
     text('checks', checks.length ? 'Review · ' + checks.join(' · ') : '')
     text(
@@ -1104,16 +1123,24 @@ async function run() {
   await refresh()
   options()
   stats()
-  const [cnn, ...id] = location.hash.slice(1).split('/')
-  if (id.length === 3 && sideNames.includes(id.slice(0, 2).join('/')) && /^\d+$/.test(id[2])) {
-    const position = Number(id.pop()) - 1
-    samplePositions.set(cnn + '/' + id.join('/'), position)
+  function openLocation() {
+    selections.clear()
+    area.value = ''
+    const [cnn, ...id] = location.hash.slice(1).split('/')
+    if (id.length === 3 && sideNames.includes(id.slice(0, 2).join('/')) && /^\d+$/.test(id[2])) {
+      const position = Number(id.pop()) - 1
+      samplePositions.set(cnn + '/' + id.join('/'), position)
+    }
+    const direct = cnn.match(/^building-(\d{7})$/)?.[1]
+    const initial = direct ? profiles.get(direct) : segments.find((s) => s[0] === (cnn || '9820101'))
+    const tour = new URLSearchParams(location.search).get('tour')
+    filter.value = tour === 'ulloa' || tour === 'revisited' ? tour : ''
+    search.value = filter.value ? '' : initial?.[1] ?? ''
+    refine(filter.value && !cnn ? undefined : initial, direct || id.join('/'))
   }
-  const direct = cnn.match(/^building-(\d{7})$/)?.[1]
-  const initial = direct ? profiles.get(direct) : segments.find((s) => s[0] === (cnn || '9820101'))
-  search.value = initial?.[1] ?? ''
   document.querySelector('main')!.hidden = false
-  refine(initial, direct || id.join('/'))
+  openLocation()
+  window.addEventListener('hashchange', openLocation)
   void progress()
   setInterval(progress, 60000)
 }

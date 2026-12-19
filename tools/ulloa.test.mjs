@@ -1,7 +1,36 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
+import { gunzipSync } from 'node:zlib'
 import { createServer } from 'vite'
+
+test('Every Ulloa assignment has a usable street or roof record and each revised model has follow-up views', () => {
+  const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
+  const street = JSON.parse(readFileSync('docs/visual-audit.json')).entries
+  const aerial = JSON.parse(readFileSync('docs/aerial-checks.json')).entries
+  const observed = new Set(
+    [...street.filter((e) => e.finding !== 'obscured'), ...aerial]
+      .filter((e) => e.note)
+      .map((e) => e.segment + '/' + e.id),
+  )
+  const assigned = new Set()
+  for (const segment of segments.filter((s) => s[1] === 'ULLOA ST')) {
+    for (const [id] of segment[10]) {
+      assert.ok(observed.has(segment[0] + '/' + id), id)
+      assert.ok(!assigned.has(id), id)
+      assigned.add(id)
+    }
+  }
+  assert.equal(assigned.size, 516)
+  for (const id of ['0109653', '0124804', '0019323', '0020176', '0102040', '0005543', '0123127', '0026713']) {
+    const views = street.filter((e) => e.id === id && e.recheck?.revision === 'ulloa-1')
+    assert.ok(views.every((e) => e.recheck.note && e.recheck.model !== e.model))
+    assert.deepEqual(
+      views.map((e) => e.angle).sort(),
+      ['0020176', '0102040'].includes(id) ? [1, 2, 3] : [0, 1, 2, 3],
+    )
+  }
+})
 
 test('Ulloa landmarks use the measured roof levels and leave both forecourts walkable', async () => {
   const server = await createServer({
