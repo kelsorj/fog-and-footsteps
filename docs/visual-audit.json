@@ -274997,7 +274997,12 @@
       "photo": "893061bb0cb833fb6af7d9a9d53c5e0bb4fbbdfcabb7fab09eb6bb67fb5941f1",
       "model": "c03ba4181546d44bbd9de3686ca4358a023c6c36cc3af79be25f3b80c1371f46",
       "finding": "mismatch",
-      "note": "A long pale commercial fascia and a red trim strip over service bays appear as a regular two-story window grid."
+      "note": "A long pale commercial fascia and a red trim strip over service bays appear as a regular two-story window grid.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "19a5dca31570f66b2e36afb57fbb3d9122ffb0536a3550859938261c9e07415b",
+        "note": "The white fascia with red trim and service entrances faces Geary. The row of street trees is missing."
+      }
     },
     {
       "id": "0000875",
@@ -275109,7 +275114,12 @@
       "photo": "6060aa82f43d506ab6fed8935460bae2156a79c274b860a9bc6aa702f8ec2766",
       "model": "d4b6c2d73bd74e1fe6a42c9d55e3f16c17ba0f5586ed2e6a09615f4af6bf6bf2",
       "finding": "mismatch",
-      "note": "A broad white header and red stripe sit above a row of glass service doors. The game repeats small windows at two levels."
+      "note": "A broad white header and red stripe sit above a row of glass service doors. The game repeats small windows at two levels.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "fcf8a1592895a33f55d79db06d24ee4755e217d07d0981095f5bf02c861fd4c1",
+        "note": "The roll-up doors show the grid across the glass now. The raised panel has simplified lettering in place of the emblem."
+      }
     },
     {
       "id": "0000875",
@@ -275221,7 +275231,12 @@
       "photo": "ad70768dbc55127a12024b7b934e368b9ddfac14b159735b77c53e880c849781",
       "model": "af3ae352f2c17fae1e7ab3377d09c771677891eb10181f1e2414c566455698b4",
       "finding": "mismatch",
-      "note": "Beside the Toyota sign a wide glazed opening is visible behind trees. The game repeats black window rectangles."
+      "note": "Beside the Toyota sign a wide glazed opening is visible behind trees. The game repeats black window rectangles.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "3c0513c32b4115df84f6cd45fa70946f3d39c6a94c63503da436b3299fecf33e",
+        "note": "The covered space is open in front of the service doors. The game leaves the forecourt empty and a tree obscures the sign."
+      }
     },
     {
       "id": "0000875",
@@ -275333,7 +275348,12 @@
       "photo": "844875993576069f7ca998b83a87add068a6da4ce9b339e60285454df89d1cda",
       "model": "38ad1de83a5b73a173c02f5dcaef831a5501f2ff9ca032b59b8edd30689f9d2c",
       "finding": "mismatch",
-      "note": "A setback showroom and tall pole sign are visible at the corner. The game wraps repeated windows around both faces."
+      "note": "A setback showroom and tall pole sign are visible at the corner. The game wraps repeated windows around both faces.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "6e6f8154d1a1c0d5e3051662267e7b5922ee2f8116a27f779d79cf95cd33ab87",
+        "note": "The canopy is open around the corner from the high fascia. The pole sign and lot railing in the photo are missing."
+      }
     },
     {
       "id": "0000875",
@@ -275445,7 +275465,12 @@
       "photo": "13b8382de9ac64530358cbd71552ba8bdcea2fe1e176b17b3b3981657887cf96",
       "model": "fcbf7e5e00cb36e713eb48c71296b902f74da429e479bec24b6f0ae5d2e613b3",
       "finding": "mismatch",
-      "note": "Arguello Market has a salmon sign wall, pale curved awning, low display glass and outdoor seating. The game has two full rows of apartment windows."
+      "note": "Arguello Market has a salmon sign wall, pale curved awning, low display glass and outdoor seating. The game has two full rows of apartment windows.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "2ce9021df591e2ebd915198f34c0fcf3d42cd1733b54523103ddc2f3e5404213",
+        "note": "The market now has the tall salmon wall, white stepped awning and outdoor tables. The narrow sign lacks the small side panels in the photo."
+      }
     },
     {
       "id": "0000497",
@@ -275459,7 +275484,12 @@
       "photo": "fce1408463403f9f0d3af010340a9e3560523ee846472aa9ddec56c9c893e986",
       "model": "81e0b56744a393540ccf902f4cfc031e758136cb68ca4b1eb95dc79bb9a54043",
       "finding": "mismatch",
-      "note": "The rear of the store has an unbroken light block wall below a sloping ribbed roof surround. The game shows upper and lower windows."
+      "note": "The rear of the store has an unbroken light block wall below a sloping ribbed roof surround. The game shows upper and lower windows.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "e5b0d7e34d34c23af2076f405fa34578b9a4381233f2c6b8a2000403e790e7df",
+        "note": "The mostly blank rear wall steps down at the end of the sloping cap. The open area beyond is too wide in the game."
+      }
     },
     {
       "id": "0006550",
@@ -275473,7 +275503,12 @@
       "photo": "f6442edb7faea35c50876b12fec356928242124d9d95d48bd0c99b2888803777",
       "model": "0bc64ad96f4f560fdd8ba38f6317aa579bc9887288f8f52454d13ab27ca132c7",
       "finding": "mismatch",
-      "note": "The pale canopy and horizontal sign panel by the corner are missing along the two-story modeled wall."
+      "note": "The pale canopy and horizontal sign panel by the corner are missing along the two-story modeled wall.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "5c88676956aa4daa7194ea8ee10d56f6bd1740d1dd60950674d3a19c59c1ccb4",
+        "note": "The awning is visible above the truck and aligns with the game. The tree canopy is thinner in the game."
+      }
     },
     {
       "id": "0000497",
@@ -275487,7 +275522,12 @@
       "photo": "486045ef457197746131cf6d82bc8030f375e3cde3c7d223e4d97292cdffcda4",
       "model": "fc5d35d6825601d3f67dd6dc5f68cb9e4415c75935fc088438e1c9cbeda4a1ea",
       "finding": "mismatch",
-      "note": "The long side shows blockwork and a sloping metal cap. Both rows of game windows are absent from the photograph."
+      "note": "The long side shows blockwork and a sloping metal cap. Both rows of game windows are absent from the photograph.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "7437c3e6beaf42fffacc0d2b4eedb19f4e541d62395f11978b4137ab34bc23c3",
+        "note": "The roof slope and block courses show above the sidewalk. The street sign is missing."
+      }
     },
     {
       "id": "0006550",
@@ -275501,7 +275541,12 @@
       "photo": "6c5cb3cbc9c2da1887c6dae2d8046073f6f024fe8ea045b27aa3a7bb78983539",
       "model": "cc3c8e10c68a135770cb6f6b47063c631815deb49c0ede181459a4b31f49993e",
       "finding": "mismatch",
-      "note": "The awning rises to a higher section at the left entrance. The game wall has small residential windows above and below."
+      "note": "The awning rises to a higher section at the left entrance. The game wall has small residential windows above and below.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "0ae24233fcabe70656b988e050be609850ba13b7e4f5614899545ad02c046161",
+        "note": "The tables line up below the curved awning, although there is less sidewalk furniture and the wall looks brighter."
+      }
     },
     {
       "id": "0000497",
@@ -275515,7 +275560,12 @@
       "photo": "53c73d71b55271c66d7eb5faae84ea58818be6e6f8ea0a4466cbabd26f78ab64",
       "model": "d054b20691e51554448c684d13eefc7d036e0218a247c95b1a36c7dcf6a78fac",
       "finding": "mismatch",
-      "note": "Even beside the tree and bus the wall looks solid and has a sloped cap. The model has regularly spaced black windows."
+      "note": "Even beside the tree and bus the wall looks solid and has a sloped cap. The model has regularly spaced black windows.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "278175b3f96543e073420af5510234e572a2ff9ad8cb3bd090f2b17fafba1e2c",
+        "note": "The plain cream rear wall has shallow horizontal joints under the ridged roof. The game tree stands farther to the right."
+      }
     },
     {
       "id": "0006550",
@@ -275529,7 +275579,12 @@
       "photo": "92529ec8d9657f93d914a206906020d0b9c8aab23ba983311d2c9ff1c57db7d4",
       "model": "ac8eb934700d890ca9823a18bd76cbe705ab06908091aeccf656c0ab549fef8d",
       "finding": "mismatch",
-      "note": "Beyond the crosswalk a tall blank sign wall sits over the shop, while the game repeats windows across both levels."
+      "note": "Beyond the crosswalk a tall blank sign wall sits over the shop, while the game repeats windows across both levels.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "7bdf424594c563966253474f213b8f2585f825dd292c7d9438395632abf38dcc",
+        "note": "The tall sign and awning read across the intersection. The van hides the storefront and the tree spacing differs."
+      }
     },
     {
       "id": "0000497",
@@ -275543,7 +275598,12 @@
       "photo": "edc6e24ab95dd6b6995649cf64c5aa5c4bd839df0ecbd7c021a53ceef4820f7c",
       "model": "22128a36efd15df424b0d23b461a1693b09fde77c321f22b54253a8afc5785d2",
       "finding": "mismatch",
-      "note": "The long Safeway canopy has a slanted ribbed face above shaded glass and columns. The white game block has two rows of small windows."
+      "note": "The long Safeway canopy has a slanted ribbed face above shaded glass and columns. The white game block has two rows of small windows.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "9d593ab4931783122db518863002495baa41583b73839d894afec193665c7457",
+        "note": "The long dark storefront sits below the sign on the sloped roof. Stripes in the parking area are absent and the trees differ."
+      }
     },
     {
       "id": "0000179",
@@ -275557,7 +275617,12 @@
       "photo": "0a58221a8b24b8922111348782fa5d4bcf4a1c3cba3d3f6ea36cd227c7fc716b",
       "model": "b2e4f43118a86cca558052775bfd02d0ec74c3995bcff5ed6478a07ec2fec114",
       "finding": "obscured",
-      "note": "Trees and fencing hide much of the distant roof across the green. The street view cannot establish its shape."
+      "note": "Trees and fencing hide much of the distant roof across the green. The street view cannot establish its shape.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "c8ee83c80d2d814f756166a3a5374b10bddc04be208dd16ac448f393f7759239",
+        "note": "Red roof sections now rise above the low wall. Trees screen the reference building. The lawn, fence and landscaping in front are missing."
+      }
     },
     {
       "id": "0003713",
@@ -275683,7 +275748,12 @@
       "photo": "614dd8c5e0da343f4c8c2600bcec86f975c994c7c6b2e6917d7a00c2f9776e21",
       "model": "680c6b9060caa9cdbbe98759b3502f31fce1815634dae505af72d0e000243b8d",
       "finding": "mismatch",
-      "note": "The northern wall has tall blank brick sections between projecting ribs. The game has five full levels of white window bays."
+      "note": "The northern wall has tall blank brick sections between projecting ribs. The game has five full levels of white window bays.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "90c75e8b28af075d8417fdb25da140b8754a74a3f851aec9169fc0f510220db8",
+        "note": "The tall blind wall has vertical ribs in both views. The street trees in the photo conceal more of the wall."
+      }
     },
     {
       "id": "0003713",
@@ -275753,7 +275823,12 @@
       "photo": "39dc08849d17106ce03f6bcf5ae7b0e1a9638e2116ac9b595db70ff43302d2ee",
       "model": "c4cda6c87f44c369ab5d4f98ac059f2684617b2564ba6a6931a70a71395ad35c",
       "finding": "mismatch",
-      "note": "A tall square brick tower projects above the tree line at the north end. The game has a level pale roof."
+      "note": "A tall square brick tower projects above the tree line at the north end. The game has a level pale roof.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "db8185f78cd8c1311f5fc56f2846079eec9558a786a9181850f0de25164788f8",
+        "note": "The tower rises on the north end in both views. The parked vehicles and large trees block most of the base in the photo."
+      }
     },
     {
       "id": "0003713",
@@ -275823,7 +275898,12 @@
       "photo": "cc4ad57a6056f4e77ea48234456c3a17b2aaa3cc52bd96fcf5876bc44e94753b",
       "model": "eb58a43f05d906959adbb790ee105eb5cf5599d843e68915eecf66259eaa9ba6",
       "finding": "mismatch",
-      "note": "The broad brick wall at the join with the neighboring garage has raised ribs and small openings at the base. The game has white walls with regular windows."
+      "note": "The broad brick wall at the join with the neighboring garage has raised ribs and small openings at the base. The game has white walls with regular windows.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "272a87a37bfaa68ddb43c8bc354da22a5f9d897dae0c51adb72123316feaa629",
+        "note": "The dark doors and brick panels appear behind the trees. The decorative brickwork and utility pole are missing."
+      }
     },
     {
       "id": "0045217",
@@ -275837,7 +275917,12 @@
       "photo": "9e2d8f75d27fee5e89084040096a4084ad722f98f05e458cef1f51afbd4f778d",
       "model": "ef98c91828b9d7ff10126735363d251f31c58a8ecad12a25e24a676792d231c8",
       "finding": "obscured",
-      "note": "A truck covers the shopfront between the market and cafe. Only the pale upper bays can be seen."
+      "note": "A truck covers the shopfront between the market and cafe. Only the pale upper bays can be seen.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "9dadc42b21e12217debb075e30f75f1bcd6cf7a31050ba80e12fe6e0837f61db",
+        "note": "The truck hides the entrance. Only the upper part of the bays is visible in both views."
+      }
     },
     {
       "id": "0165961",
@@ -275851,7 +275936,12 @@
       "photo": "72c9290f76d8bdd8e7ddd861040f744e92bc9f6da35031010acafbb62c4cba25",
       "model": "30c6ae0595aa81a37db380fc1871547693f94e822193650ea1bfd223c7ee4ade",
       "finding": "mismatch",
-      "note": "The shaded canopy line is interrupted by a dark two-row window block at the entrance in the game."
+      "note": "The shaded canopy line is interrupted by a dark two-row window block at the entrance in the game.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "bae518b3b066c43d0b199d148a3fc9c00c599a71003378ba23e15c6b15aaf30d",
+        "note": "The former solid building is gone beneath the canopy. The bare tree in the foreground differs from the trees in the game."
+      }
     },
     {
       "id": "0173627",
@@ -275879,7 +275969,12 @@
       "photo": "dd3daab441491659732e20535525445cd2bd6d357f34a4f2c15e9601457181f1",
       "model": "1c0d8e825c11af8f215dc93c4eb650ebc89a972ae1bab476d0f66e499ebbc167",
       "finding": "mismatch",
-      "note": "The photo shows a blue awning, display glass and a pale angled upper bay. The game has square dark panes and a small door."
+      "note": "The photo shows a blue awning, display glass and a pale angled upper bay. The game has square dark panes and a small door.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "a4e6d76449657f4f11dff7dbccb8a0f98db93a516e147736a8baf63aea3a9153",
+        "note": "The projecting bays sit above two shaded storefronts. The left awning looks bluer in this photo than in the game."
+      }
     },
     {
       "id": "0173627",
@@ -275907,7 +276002,12 @@
       "photo": "597a9b97fc03c9aaacd60bf1c0103f1b6036f1612376b143ba8cc14c42f17134",
       "model": "463473cd5639a36637c42f5d811410cdd73270204c6acfb0a98d95cbf05239a6",
       "finding": "mismatch",
-      "note": "The upper bays above the dark red awning project beyond the door line. The model has a plain three-row window grid."
+      "note": "The upper bays above the dark red awning project beyond the door line. The model has a plain three-row window grid.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "623c6408b47f6d3caee91d5c5805c22393a3765936aadd4395fdade139494f96",
+        "note": "The narrower dark awning and bay above it are visible beside the truck. The tree crowns are more widely spaced in the game."
+      }
     },
     {
       "id": "0173627",
@@ -276145,7 +276245,12 @@
       "photo": "455dc7f09e1e71f6bd41bd6365301f3e0a364781a6b0364ca3c46731dbf03af9",
       "model": "4d1e7c0c968e9419708ea8121721325c26922aa6be07ef5300c67256a745bb4f",
       "finding": "obscured",
-      "note": "Deep tree shade covers the narrow frontage just beside the clearly visible market awning."
+      "note": "Deep tree shade covers the narrow frontage just beside the clearly visible market awning.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "0d5f75f4a1937f520c6f033c99740549f80fb1d1a7a20c4c5aa512bff6edc13c",
+        "note": "The pair of cream projecting bays is visible next door. Deep shade and tree cover obscure much of the shop."
+      }
     },
     {
       "id": "0050370",
@@ -276187,7 +276292,12 @@
       "photo": "5b639b2f77b676c05e29ac6ca397213736f875c4eb0ec4805487e92df0e2bece",
       "model": "d976d1c209df17a55bbb85c84b854e2116d2e6ffefe138f1e5af0363a62b7409",
       "finding": "mismatch",
-      "note": "A recessed arch and vertical brick ribs separate tall gridded windows on the red facade. The game has a pale five-row apartment wall."
+      "note": "A recessed arch and vertical brick ribs separate tall gridded windows on the red facade. The game has a pale five-row apartment wall.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "f645ac9f1a8818afb932044acaab18ddcd333c403bc7afb29df816463cc63620",
+        "note": "The recessed arched entry lines up with the brick ribs and grid windows. The brick looks brighter and the curbside poles are absent."
+      }
     },
     {
       "id": "0010081",
@@ -276789,7 +276899,12 @@
       "photo": "c982e8efe3443acff13c11324191ff521a299555129429d8f5732e3953c99b60",
       "model": "16f0462b32b8833a2dc3e1754ab05d759374289c809e471345a06f3d8a360203",
       "finding": "mismatch",
-      "note": "The narrow strip at the Safeway entrance should be part of the covered shopfront. The game shows a small box with windows."
+      "note": "The narrow strip at the Safeway entrance should be part of the covered shopfront. The game shows a small box with windows.",
+      "recheck": {
+        "revision": "richmond-blocks-v1",
+        "model": "7b183b8a6625e455653bf3b3e75128200259811ace1d2b401142cda148fe1da0",
+        "note": "The sign is on the sloping roof over an open walk beside the parking area. The game lacks the parking markings and curb paint."
+      }
     },
     {
       "id": "0005570",

@@ -75,5 +75,12 @@
   "0154382": {
     "street": "Arguello", "x": -4482.8, "vertices": 4, "height": 1.37,
     "p": [[-4481.584, 797.636], [-4482.102, 776.886], [-4485.403, 776.969], [-4484.884, 797.719]]
-  }
+  },
+  "0000514": { "street": "Arguello", "x": -4446.62, "vertices": 22, "height": 35.72, "overview": 14.95 },
+  "0000497": { "street": "La Playa", "x": -9085.12, "vertices": 12, "height": 8.48, "overview": 7.43 },
+  "0165961": { "street": "La Playa", "x": -9083.96, "vertices": 4, "height": 4.53 },
+  "0006550": { "street": "Arguello", "x": -4559.6, "vertices": 8, "height": 9.33, "overview": 6.1 },
+  "0045217": { "street": "Arguello", "x": -4562.22, "vertices": 6, "height": 10.71 },
+  "0000179": { "street": "Presidio Terrace", "x": -4666.89, "vertices": 67, "height": 16.93, "overview": 9.37 },
+  "0001152": { "street": "5th Avenue", "x": -4834.99, "vertices": 13, "height": 9.9, "overview": 8.1 }
 }

@@ -159,6 +159,7 @@ import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
 import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
 import { rossiBleachers } from './rossi'
+import { richmondBuilding } from './richmond'
 import { riveraField, riveraTrack } from './riveraField'
 import { riveraCrossPaving, riveraCrossStreet, riveraTree } from './riveraCrossings'
 import { riveraBuilding, riveraPaving } from './rivera'
@@ -577,6 +578,7 @@ function architecture(
         westLawton(batch, item, near, entry.owned) ??
         fortScott(batch, item, near) ??
         townsendEquipment(batch, item, near) ??
+        richmondBuilding(batch, item, near, entry.owned) ??
         rossiBleachers(batch, item, near, near && id === '0154382' ? { walker: world, colliders: entry.colliders } : undefined) ??
         grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
