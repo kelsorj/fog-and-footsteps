@@ -9,6 +9,35 @@ import { alignmentWarning, frameHeight, gridCos, gridSin, horizon, roofCamera, s
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
 
+test('Dense low returns support the exact footprints, installed heights and aerial rechecks', () => {
+  const { sites, installed, medianAbsoluteErrorMeters } = summary('low')
+  const { low } = JSON.parse(readFileSync('public/world/open-spaces.json'))
+  const elevation = JSON.parse(gunzipSync(readFileSync('public/audit/lidar.json.gz')))
+  const { entries } = JSON.parse(readFileSync('docs/aerial-checks.json'))
+  const checks = new Map(entries.map((e) => [e.id, e.recheck]))
+  const lots = new Map()
+  for (const tile of JSON.parse(readFileSync('public/world/index.json')).tiles) {
+    for (const lot of JSON.parse(readFileSync('public/world/' + tile + '.json')).b) {
+      if (lot.id in sites) lots.set(lot.id, lot)
+    }
+  }
+  assert.equal(installed, 89)
+  assert.equal(lots.size, installed)
+  assert.ok(medianAbsoluteErrorMeters.after < 0.15 && medianAbsoluteErrorMeters.before > 7)
+  for (const [id, { source, height, median, peak, fit, check }] of Object.entries(sites)) {
+    const { base, top, p } = lots.get(id)
+    assert.deepEqual(source, [base, top, p], id)
+    assert.ok(Math.abs(top - base - 9) < 0.01 && median <= 2 && peak > 2 && peak <= 3.5, id)
+    assert.ok(fit[0] >= 8 && check[0] >= 25 && Math.max(fit[2], check[2]) <= 3.2, id)
+    assert.ok(Math.abs(fit[1] - check[1]) <= 0.401, id)
+    assert.ok(height >= 0.2 && height <= 2, id)
+    assert.equal(low[id], height, id)
+    const [, sample, , delta] = elevation[id]
+    assert.ok(Math.abs(base + height - sample - delta) < 0.011, id)
+    assert.equal(checks.get(id)?.revision, 'low-survey', id)
+  }
+})
+
 test('The survey and game agree on measured roof heights on 44th, 45th and 47th avenues, Vicente, Santiago, Rivera, Quintara, Pacheco and Ortega', () => {
   const { low, yardRoofs } = JSON.parse(readFileSync('public/world/open-spaces.json'))
   const elevation = JSON.parse(gunzipSync(readFileSync('public/audit/lidar.json.gz')))

@@ -438,7 +438,8 @@ data["harbor"] = harbor.record()
 data["sunnydale"] = sunnydale.plan()
 data["housing"] = neighborhoods.building_plans(housing)
 lidar = json.loads(gzip.decompress(Path("public/audit/lidar.json.gz").read_bytes()))
-data["low"] = neighborhoods.low_structures(city_pages(), low_candidates, lidar)
+low_survey = json.loads(Path("docs/low-survey.json").read_bytes())
+data["low"] = neighborhoods.low_structures(city_pages(), low_candidates, lidar, low_survey["sites"])
 data["yardRoofs"] = neighborhoods.YARD_ROOFS
 data["omit"] = [
     *neighborhoods.OMIT,

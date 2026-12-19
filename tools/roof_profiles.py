@@ -195,14 +195,21 @@ def mesh(ring, half, center, axes, profile):
                 faces=faces, edges=sorted(edges))
 
 
-def protected():
+def protected(*, include_low=True):
     # Keep custom buildings, reshaped lots and mapped facades intact.
     excluded = {key.split("-")[0] for walls in read(WORLD / "photos.json")["catalog"].values()
                 for key in walls}
     for p in [*Path("src").glob("*.ts"), *Path("src").glob("*.json"),
               *(WORLD / (key + ".json") for key in
                 ["waterfront", "street-detail", "open-spaces", "railways", "islands"])]:
-        excluded.update(re.findall(r"""["'](\d{7})["']""", p.read_text()))
+        text = p.read_text()
+        if not include_low and p == WORLD / "open-spaces.json":
+            # When rebuilding the low layer, never let its old output
+            # disqualify the very same candidates on the next run.
+            spaces = json.loads(text)
+            spaces.pop("low", None)
+            text = json.dumps(spaces)
+        excluded.update(re.findall(r"""["'](\d{7})["']""", text))
     core = Path("public/city")
     for t in read(core / "district.json")["tiles"]:
         excluded.update(b["id"] for b in read(core / (t["id"] + ".json"))["buildings"])

@@ -32,6 +32,7 @@
     "survey:lidar": ".venv/bin/python tools/lidar_survey.py",
     "survey:profiles": ".venv/bin/python tools/roof_profiles.py",
     "survey:flat-roofs": ".venv/bin/python tools/flat_roofs.py",
+    "survey:low": ".venv/bin/python tools/low_survey.py",
     "survey:sides": ".venv/bin/python tools/side_survey.py",
     "survey:roofs": ".venv/bin/python tools/roof_survey.py",
     "survey:parcels": ".venv/bin/python tools/parcel_survey.py",

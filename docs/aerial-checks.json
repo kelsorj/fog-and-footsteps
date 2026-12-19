@@ -11290,7 +11290,13 @@
       "photo": "6410eed9cbbc00228305d28e5031967b5c0264a9da55a028031385e62e01645e",
       "outline": "bc221aaa5aa030247a95df43803b62cfdda3368c7b850493e01688901f52e3fd",
       "model": "77ca782267371b81c54239923ccaa4e1b86b88d710d152dfc25eaf12b81c4f3e",
-      "note": "Dark green patch covers the horizontal rectangle north of two smaller objects. Cannot confirm the outbuilding."
+      "note": "Dark green patch covers the horizontal rectangle north of two smaller objects. Cannot confirm the outbuilding.",
+      "beforeLowSurvey": "9ffd2c12dd6c87aad269cce7d345529adbc34fce922e2dec7a89120f999c2eeb",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "eef51ec5a25d504191760b90f09fe80d62935c34517f6af383908f3d57c4314b",
+        "note": "The long shadow toward the upper right is gone. The pale cap is lighter than the green grey patch."
+      }
     },
     {
       "id": "0175103",
@@ -11886,7 +11892,12 @@
       "photo": "e03cee8828ba2312086df6f5cb057e7b54fe6da9611add0884a4af48957df2da",
       "outline": "6534e48a83d26336c8c1b540c2f2a6892946c8e75b4ccec6a98ce4c5cc5ce0d3",
       "model": "1b0dd2468cea450a7c009e2490b35820b77dff8a901458db7e0f58c2c99d1dba",
-      "note": "A tiny light patch near the edge of a large crown is offset from this outlined square. Long shadow on the model lacks a clear counterpart."
+      "note": "A tiny light patch near the edge of a large crown is offset from this outlined square. Long shadow on the model lacks a clear counterpart.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "9e360644c2a3ff8cff4b084af623121d0a02d994f5b92c477d56466c3d41ec5c",
+        "note": "The long shadow from the small square is gone. The pale cap contrasts with the dark ground in the photo."
+      }
     },
     {
       "id": "0137260",
@@ -16866,7 +16877,12 @@
       "photo": "831a58a3bcf5fdb17231da4cdbaaf80d263e7bf8e56b7c423f79984eb55f40a5",
       "outline": "84939a8235b5f7a7c817effdb24c9af64db6d257f7c90e74f6879d364a382edc",
       "model": "242e9cdd1fca05fec2a4c30860ad2b4f28906b0d632ba91c649db5a3c85bc443",
-      "note": "A long game shadow leaves a very small yard structure. Green cover makes its roof and height uncertain."
+      "note": "A long game shadow leaves a very small yard structure. Green cover makes its roof and height uncertain.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "e7801a7a84a15638b3cfdad00641a728009929ccb3a736cbf5e79ef8831c2b9c",
+        "note": "The little cap no longer throws its long shadow. Its shape is still indistinct under vegetation."
+      }
     },
     {
       "id": "0167814",
@@ -16929,7 +16945,12 @@
       "photo": "7b4b115481b4b2ee1985686d8bfb95a1f1646bcd8b95004f78d334360854eab1",
       "outline": "203273f990d293dd7f9b9ae40f548bbd1e1fb991a06f4a7fe3c5271b955bde3a",
       "model": "8017d54e28990038a81d1f0d3f10d34262457e318dd0da32eb4f8687c9c02d4d",
-      "note": "The trapezoid overlaps a gray patch near the rear of the parcel. The model casts a very long shadow across the yard."
+      "note": "The trapezoid overlaps a gray patch near the rear of the parcel. The model casts a very long shadow across the yard.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "d7f57160bbd40ab0df9449bb10213b2ef8174523a53d80d3f0c6e80ce06882de",
+        "note": "The tapered cap beside the larger roofs is much lower. The former long shadow has cleared."
+      }
     },
     {
       "id": "0172743",
@@ -17074,6 +17095,1196 @@
       "outline": "035fc22b8bd4f1aeeeaffee131a6b6239ae5c76f4e520073f482a483538448be",
       "model": "5fdbe06ce9a0a57010c1933a0a173f33202c2ee1b75dc575438e5d48e82690a0",
       "note": "A second short light rectangle is separated by a dark patch from the next rear structure."
+    },
+    {
+      "id": "0143404",
+      "segment": "9009000",
+      "width": 53,
+      "photo": "b4df86b1e6d892a1fa72d7583adc181121d66d1de688ffa0bcd2e2d09c7dc51c",
+      "outline": "e07f1db0e1bb6d44a090f858c365033d1ecc707dd12f8beeedf5bed43326b6c4",
+      "model": "53edd4849c97f30d02c967ef8ebad6b379b7445a01d7469f6a69a904030dbab0",
+      "note": "A long dark seam follows the bright roof edge. The game shows a detached narrow bar.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "d8d6983dbfb9ebe8fbc42326705ce69717b7550b2c34b9e0d8d94d885eae9021",
+        "note": "The bar is low and considerably paler than the seam."
+      }
+    },
+    {
+      "id": "0153648",
+      "segment": "11150000",
+      "width": 26,
+      "photo": "4ac0496f2a7817ebff9a47a091cc3f1cc97ffda68f21c600f7ca1fb317f05e8d",
+      "outline": "dab86ce3c0515b787d188903842bd19147401fc511d789651d35c6fefbbb769a",
+      "model": "3ae94e612dc7cc16a57c017c472465b6d9c7ffbff7e9e78b556283535f472316",
+      "note": "A pale blue rectangle lies across the grass boundary. The game has a deep shadow.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "1f507e10a5b58d0a207bd284cd6242e6c1adb3ba07e8ffbf4be205dfedc1be86",
+        "note": "The shorter block loses most of that shadow and has a warmer top."
+      }
+    },
+    {
+      "id": "0159873",
+      "segment": "6190000",
+      "width": 24,
+      "photo": "dbb45636d12dd4e10797d0ba54d735e48f867a074fddcbd6733469d03ba1332c",
+      "outline": "ac151fed0e0af77e0df560d70272dfb6a24d0c76d7c69914f7b9c529f4a2e8aa",
+      "model": "e4808c2ba6eefa13c664de0b4e4d1c2fbb56b2c852edc6af9af87d74fc9ec14b",
+      "note": "The square between the pale patches is indistinct. A dark square touches the next game roof.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "b6a5476342a621d86a79e86e6372c6b5341661a09228eec8eb1181e2d1a3edb4",
+        "note": "The pale cap keeps that contact. The photo cannot resolve the join."
+      }
+    },
+    {
+      "id": "0162454",
+      "segment": "11837000",
+      "width": 30,
+      "photo": "fa334884b5b18a1db4464fee973778f68259a5125fd9ad33f6ba1941e4f3da74",
+      "outline": "75fe32046bf140e89a1af234f9581fde1334f56a120a64e483e5fcf58d230c59",
+      "model": "05d43ce315efc1c364d5f419fc8d97f0fb4b7475e17648cf8b5a3a3f4c65bdd3",
+      "note": "A slender dark strip runs alongside a white one. The game gives the strip a dark roof.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "6262851fbadca50c9084f4606d9b965dc024a83759c75f2c10309afc16550275",
+        "note": "The strip is now lighter than the larger roof beside it."
+      }
+    },
+    {
+      "id": "0163151",
+      "segment": "7010000",
+      "width": 24,
+      "photo": "e3d2482dd99bd9fd836d14efc46d2288278368d980b35057259dfcc432f9e91d",
+      "outline": "454bb2932758b939534190ad60b347cd4da7ffcd98181d298e6f81c93fd1e55d",
+      "model": "b8937416af6395447588535ba403eecbb3ea860d6415fca95ea30f2540b3ff0e",
+      "note": "A blue grey patch extends left of the white roof under the game projection.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "e1a5c0c7c704e094e072d9db7cdf3fcd7da37d17993bcfd152ffac1b63932578",
+        "note": "The left extension is light tan and sits below the next roof."
+      }
+    },
+    {
+      "id": "0163425",
+      "segment": "13140000",
+      "width": 24,
+      "photo": "718a09e74ebddf4859158624276db02fc8f19ae9d1a78aacabe1820455c2872a",
+      "outline": "df0d3864ea413c309d5954054e4500d9633e75aa39dd1019c47fce9bb0ef0b2c",
+      "model": "f08225ffc40eadf9040b0063041e8486bdb10e6349eef30f277d1da08787df32",
+      "note": "A light oblong crosses a mottled green background. The game has a long cast shadow.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "3aa005ea94122041f6d4309cda22c24dce0a28f075baae7a498e7132dd55d1b8",
+        "note": "The lighter cap follows that oblique orientation with a short shadow."
+      }
+    },
+    {
+      "id": "0163687",
+      "segment": "6935000",
+      "width": 24,
+      "photo": "db7b0576217057e9e26e5f76238a3ff302f1b7a77878047bebdc90be4127c7c6",
+      "outline": "b09c33186b3014d5008031671103725509574b2df021e714dc3c0f7be88161fb",
+      "model": "6f0183d0cb6d75d9ffe4c8fa66fb43f7ec2b1afbbe7d43f0f68f7b93c85740b7",
+      "note": "The octagonal outline encloses a blue area. There is a dark raised polygon on orange ground in game.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "018b62c50c171f894c94de407e6b7c8f8999050515d1bc61499760c04bf19720",
+        "note": "The polygon remains distinct and much paler than the blue area."
+      }
+    },
+    {
+      "id": "0163744",
+      "segment": "2026000",
+      "width": 24,
+      "photo": "bfe2f0c157bde5788f53ef9e8902d7b96b74d7092edbb6750c91c93d0375158f",
+      "outline": "266602f49a2efb4ace1c7f51c2c26fca7e0aad369f8b7e783c99f1289f079705",
+      "model": "7b9d6ea4c0a18bd82f4d12348e01eae0fb887d26c6c57dc1fa38260c11f2e72f",
+      "note": "Only the end of the L looks bright. The game casts an L shaped shadow.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "bc34ca3606c717c1421ee083c6028a291dab6cab0efa11959110f6bcc5a8903f",
+        "note": "The large shadow has cleared. The inner corner remains square."
+      }
+    },
+    {
+      "id": "0163787",
+      "segment": "10370000",
+      "width": 24,
+      "photo": "08d48e54b486a286b13bef29cec2a59f89e501ffe5a6eebbf7584f19c0232b7f",
+      "outline": "0d6210d708cfb78075fc287110772447f13855c68b5e8920320f4785a967045f",
+      "model": "a69c54f1c3a6eb8b0b450e0df3856c00760c387df39348e3f80628ec0cdba172",
+      "note": "The adjoining pale patch has indistinct edges. The game roof steps into a smaller one.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "573376767a1b3c957677484c3ca324c291d49607e688f790b2af17d359c41779",
+        "note": "The cap is lower beside the smaller block. The step is still visible."
+      }
+    },
+    {
+      "id": "0164109",
+      "segment": "123000",
+      "width": 24,
+      "photo": "13cbf18dc7a04ec879ecf9efe99de9e9bef2c6ac63942e7ff27cf521f3009717",
+      "outline": "c7619abdd0435297fde9186d436972027c6377b0bee178472fccc46819ce9ab4",
+      "model": "4ea3eb843da4c748c623b2e9896004bc418f92a72d21b2a1e5bafb4e94fd5fb7",
+      "note": "The pale patch sits at the right end of a longer grey band. A tall rectangle stands over a thin extension.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "83c90af3fc89cb07021925af628dba13c57fd2c5b3f2cf7805eaf2cbcab4db2f",
+        "note": "The extension now reaches the edge of a flat pale cap."
+      }
+    },
+    {
+      "id": "0164112",
+      "segment": "6963000",
+      "width": 24,
+      "photo": "d35229a5f303ee576e2122d2116666e9093d7167795d10b36b4346062cf990c7",
+      "outline": "cc8df1cfdcd0d23df9921d9fbd835a2d324092e3240c7e7b81fc00a6f925f957",
+      "model": "12681918805cd16f229eddd6ddebc4ced9288850cff51c5fddc22a887183472c",
+      "note": "A pale square joins a light diagonal strip. The rendered roof sits between two higher strips.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "e0a8efe66d720b910894df12465a45339459e78e8cca2e41964248ef4896d24c",
+        "note": "The inset square now lies partly in shadow between them."
+      }
+    },
+    {
+      "id": "0164224",
+      "segment": "14011000",
+      "width": 24,
+      "photo": "d9bb07cd684b44cb96b0468d71ecc1902b11367111b8f11c3669fd5f9b204805",
+      "outline": "2a6dfb2f182202ee476427c444436bf723fb1c29647e7957fd95bae3cdbe8b8b",
+      "model": "068eb93054e1ef01654964c73e8d30c987b7b291cc74140d4fda50d6d5601003",
+      "note": "A white sliver borders a dark spot. The game shows one square on green ground.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "16963e4aefe1ae558e51a7716844a9d98250d2faa82b897734e6957589c99dab",
+        "note": "The new cap is light with a narrow band of shade. The sliver is unresolved."
+      }
+    },
+    {
+      "id": "0164314",
+      "segment": "2456000",
+      "width": 24,
+      "photo": "bb4c142554a54a752af5ae531eb4e9887ef45f3b411f0fd2850b7609cb083fdf",
+      "outline": "a11edfa5230dfeba6586ae6ef43988d6d87fa761c9bedd33bbf80431590473c1",
+      "model": "4fef0f14dfeea0c093b848b13139562cfc76f5b0dead66f4f30358e374edc035",
+      "note": "The two dark marks fall on opposite sides of the tee. The game has a thick tee next to a second block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "b9a6920072ffac7c831e6dd239df0e91a787075304d6c72482fd83cebcebbf18",
+        "note": "The tee no longer throws shade across its neighbour."
+      }
+    },
+    {
+      "id": "0164417",
+      "segment": "14039000",
+      "width": 24,
+      "photo": "cac8fd59b85db3d34d923098c66aa2a260cccc378331ec0db08f8c4de779ff62",
+      "outline": "b71bd5f7b364a680eebe68427412a534c6b3bf15a79140f766bdd9887d1b094b",
+      "model": "33736d0b2bafac217776a2d1227633890d820da3f57520ba7170634288977ceb",
+      "note": "A pale diagonal mark runs alongside a darker patch. The game shows a dark slab by a court.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "9d87308d7fbc65793d4f3b8165fe8ecb9540a9207be7d444ef2a9425d1f37fa6",
+        "note": "The brighter top follows the pale mark along the court."
+      }
+    },
+    {
+      "id": "0164821",
+      "segment": "1318000",
+      "width": 24,
+      "photo": "f8132cf7f01105e290f5a47759f89c4daeb4d124736990215c59393441014efb",
+      "outline": "cff3b36cb594a21030e8dd955010fdc8e82964eb7c2c8cf6bef92662405a6fdb",
+      "model": "bc42a0cdbbcb2f12fa18ab741b354e36e1660472daf6efc4fd5846fa32165bc3",
+      "note": "The outlined strip crosses a dark line between two light areas. The game shows one tall narrow block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "fa8993ddd412e5f5599456670ae569ddbd99aee48ef8629321b7402c46a30643",
+        "note": "The short cap remains continuous across that dividing line."
+      }
+    },
+    {
+      "id": "0166147",
+      "segment": "13773000",
+      "width": 24,
+      "photo": "b94292ed8c3a543b8dadd0c384fe6eb1857800fc24203683e6f5861ea34c9348",
+      "outline": "6cf735d28dbc206ed7e47082aefb81cc448b363195cdb96ef7f43ae18810168a",
+      "model": "8c9e29f27db0ae33ada6c7c15adf4d2be63276214047fdc99d437e65650f4bc5",
+      "note": "A small light patch sits among green and blue grey areas. A dark block abuts the game cluster.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "e688458b17837af0b398ceb687f3c230e9d388ad40bf613c47f7b8b7f3935af9",
+        "note": "The bright cap is now below the larger cluster and still touching it."
+      }
+    },
+    {
+      "id": "0166372",
+      "segment": "7916001",
+      "width": 24,
+      "photo": "01f60fd2afa6992d1334eb367e553e5a280f7660328cce102711a1b6719e3491",
+      "outline": "f32199692f458d6765b111721699114ec0f67b11ad6ccdb1eb80df7075069124",
+      "model": "2dd3b8fc5741c56f05fb4721e557a0ce7e831e30fe8fcd82c454c4df966f1389",
+      "note": "Green shade covers much of the narrow strip beside the separate small square in game.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "e1fc2207a003ebf3dc362a248fc1d82db8d9f169b8c48c04bdb471664cdc606f",
+        "note": "The slim pale cap ends in shade. The separate square remains visible."
+      }
+    },
+    {
+      "id": "0167065",
+      "segment": "10843000",
+      "width": 24,
+      "photo": "049c4858254a32e5e7935350269056d4a15d85c27ba0c67c0fdcae928215bbc3",
+      "outline": "f018c49e5c83e6f3ea945d781dbdd141b34938698cb0bb35161fdaadfdacbc46",
+      "model": "daf03631193cc40478ee94a292fa5a2aeb26a055b680be898d75cfe69a936af2",
+      "note": "The hooked edges of the dark game roof are hard to resolve under foliage.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "50c37be0165a9e20d33f8ee1368f3b3bfc93c95457a4a961ebf672236841097e",
+        "note": "Both legs of the new pale cap sit below neighbouring blocks."
+      }
+    },
+    {
+      "id": "0167375",
+      "segment": "3832000",
+      "width": 24,
+      "photo": "ea5eab38bb81622b354d603e25c27ce284eb91266ea3e04ba8daf22538ef5023",
+      "outline": "fcbc397a78c7a3b6917be2ee250a6c7000f3a0359359b31c24ad6d116a6a44c8",
+      "model": "fb1d3bdbf273d0b5d68160098eafb93c28368441b78d33125b8bb4ec85751150",
+      "note": "A pale tilted patch lies between vegetation and mottled grey roofs. The model has a long shadow.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "f54f31eb3a9f09fa4ccbe6e77bdbb5c055e04d63ea48ca303d20c1433b3c51b0",
+        "note": "The lighter top has a much shorter shadow and the same tilt."
+      }
+    },
+    {
+      "id": "0167838",
+      "segment": "1944000",
+      "width": 24,
+      "photo": "63221b8306f7071e46e0da97e2b0205891f6b4767c13f94df17ed29e84e76f38",
+      "outline": "73879570d743e74e5d495a9db9d94d734c3b89a9744527b166710c965f88d548",
+      "model": "f90fbb26ce17ea3577b84ba9309d2d2e6c316c6990e0e2612ac1a0f0ef3aa840",
+      "note": "A grey end patch sits at the right of a bright bar. The game has a dark square beside a larger roof.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "669b0636270d2bc251a34fd395af70c1bd0731ed2d5065de8b813c548091c9a0",
+        "note": "The square now takes shade from the larger roof on two edges."
+      }
+    },
+    {
+      "id": "0167901",
+      "segment": "3852000",
+      "width": 24,
+      "photo": "2a0c05e6fad21dd47d2848403e5e736d1a89927979fc1ae3840e107514c2d310",
+      "outline": "1c2402b0bcdd47fd41a16008e23a2d982aa5c5d231e9057079d7dd08c2cab07b",
+      "model": "76ce06689199768d1bb4fc07b5e510156344918cf8cbcc39dfe66bd40ae4b229",
+      "note": "An oblique pale patch points toward a short crosspiece. The rendered strip is dark.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "0360b461dfa487edfe25a1fd6c2654bf37059b2a03d47875dd52d70b139c5501",
+        "note": "The strip is now pale and casts little shadow at the crosspiece."
+      }
+    },
+    {
+      "id": "0168171",
+      "segment": "1863000",
+      "width": 24,
+      "photo": "40ecac172dc29d37572a51cd00ed5217a6ccf7eeada5b5828d151baf533fcd71",
+      "outline": "e2eed2f71812a9b440bb6164d52b8c8b74cfc0a2f11e7885625f8f3b4ba9dbe7",
+      "model": "ba3f231fbb67b2cfb2e873a15ec596a9d493c6198adab096b70dba2363790810",
+      "note": "The east end of a broad light patch is darker. The game puts a dark raised rectangle there.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "e07acb56fe48a55ea17b14ff1d7aef7975046342493aa98022a55257fa602a1d",
+        "note": "The rectangle is pale with a small rim of shadow and a gap to the next square."
+      }
+    },
+    {
+      "id": "0168182",
+      "segment": "1968000",
+      "width": 24,
+      "photo": "1a8d4f11fe8bb2350c7ad46bfbc89658bef5fd8ed7d09f3bcfb074f215925bc0",
+      "outline": "fc33668e27b84f83e3e52e544555c65f5eb08ae2e47fa91883a46be76ca70e20",
+      "model": "c3a4fb9533d69d5640eaadd86ac8655652877f89978f5afc3d47fe9bdb2ef9ea",
+      "note": "A dark narrow line separates two long roof areas. The game has a bar against two smaller squares.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "73985ab1c3bb69e614acb7bfd97083d1964b99e019f84e1d3bd35313161c90d9",
+        "note": "The lowered bar is lighter than the squares, whose outlines are retained."
+      }
+    },
+    {
+      "id": "0168465",
+      "segment": "7331000",
+      "width": 24,
+      "photo": "fb16126cac46090a60efa6b4c82303025c77cd75f56cdf46686904a95f66f786",
+      "outline": "914267ebb1a3abace8e66162146a76635b1961e03608d9cc06a7cda4ce577ad5",
+      "model": "18aabd5652c5205e181478c4c34b4621caf8f512bbfde402d7b5d6208c960fe1",
+      "note": "The narrow upright footprint crosses nearly featureless grey in the photo. The game has a tall dark block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "7d9e610727c0a806a7e51ffe1d6ee16a293732eb19d3a8bfef81cf84c0810aba",
+        "note": "The isolated light cap loses the tall shadow. The edges remain uncertain."
+      }
+    },
+    {
+      "id": "0168517",
+      "segment": "907000",
+      "width": 24,
+      "photo": "e04b558965e3790361ebc2dcf5585e8d0fec777b220c8f9511f8642aef3715a9",
+      "outline": "0874b8d0e1cd9bc3db973956aa18c36bac9e418ca9079ec4ca334068f812b01a",
+      "model": "2594abb0f33e9cd2331fb93c9e942e81cfbc0208a645cdd2f7df2c81bb90e5d9",
+      "note": "A slim dark band crosses lighter stripes. The isolated game bar throws a long shadow.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "115a57f592d3e144cd7b25975de17f0e712da9cedde0b33936394433476aa544",
+        "note": "The lighter bar casts only a narrow rim of shade."
+      }
+    },
+    {
+      "id": "0168692",
+      "segment": "12947000",
+      "width": 24,
+      "photo": "45b5c2e05bf9677fe16f97229f0881664ea788c7e3361b4e988291851f4aea61",
+      "outline": "0baba31e9539481762f39b2eded4a70a026b526b791aa852986357d495d62acb",
+      "model": "cc10e2386f8057a1290377522c8f06c22810c145badb3b3edc59c27d57e9b39c",
+      "note": "A pale patch has indistinct ends between larger roofs. The game includes a small right step.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "ff7c6dd2c9a58e3568e184f66ae9a05e19a2d66d853739ea5690987699969747",
+        "note": "The step remains on the lower top between the two clusters."
+      }
+    },
+    {
+      "id": "0168769",
+      "segment": "11035000",
+      "width": 24,
+      "photo": "657acaa46080f80ab2c5e987ea7ed517c90a2c6808cd569a04b242470a40eb15",
+      "outline": "c7f4a1147980511336769ed3ca9a803f11fc2288731d3f411260b601005b64a4",
+      "model": "cd38b0d6523feeffbd9e110da54f2b2a03ebd14b610bb0fb02ee3d7bdb2e159a",
+      "note": "One bright tilted rectangle is visible in a row of narrow patches. Its game counterpart is darker.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "c4e5a0b1f43a8c969d033741a6a5cabc8546a3701b84ee600aa50d8b47f07b76",
+        "note": "The bright cap shortens the shadow toward the parallel building."
+      }
+    },
+    {
+      "id": "0168845",
+      "segment": "4707000",
+      "width": 24,
+      "photo": "1b70d10d6ef37e87d0630dc30ba5da147b6d0967668e9ea470f612cdde5aaca1",
+      "outline": "8e7634c33ba93512d8790f085250ff041e08016058a54ce84348af70a91d5b41",
+      "model": "b5c3bae4857cf25daf2a8270fc8f5370190950249ebe2dac0dff4af79e1457e6",
+      "note": "A grey strip turns up into a lighter area. The model has a dark hooked projection.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "17aad369e56e8e6d6ceb249d566931ba4c3458c5a810c86c8050b89662a1dbe4",
+        "note": "The pale hook is lower beside the continuous long roof."
+      }
+    },
+    {
+      "id": "0168908",
+      "segment": "10521000",
+      "width": 24,
+      "photo": "3adb7eede7816d39cdc17e698362dc3fad051110b1b06d213b32f0dfc3bfd01d",
+      "outline": "e6943e1f945a5f27b81e7cd7488b7146f8f978a7c6fee58a444c3c931e2586d7",
+      "model": "55e83a520bff04bd006f02e8c2eb603c542393402b748f96878006bf6957981f",
+      "note": "The small rectangle straddles a dark to white transition. The original shadow nearly reaches the edge of the view.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "f47a2333f14e9bc3c361edb6916c421c8f3361c6f0c3f19f60cad0aef3eeeb18",
+        "note": "The compact shadow stops close to the cap and leaves the western square separate."
+      }
+    },
+    {
+      "id": "0168988",
+      "segment": "8329000",
+      "width": 24,
+      "photo": "3c8c6ef66b1c95cfab3e8d2879d685b44cbd6ed1f81d5f91875dc62e8d46d46c",
+      "outline": "25e27cf3bfe2440b3b9f732ab5539f0753f9cf2f85c3f39d6608d0e2a8b2ec89",
+      "model": "6d3b4da3f90cf566613c14cd3ab64aacfa51c20bfaad56e5c9ffd7772533df37",
+      "note": "A pale strip runs just above a dark diagonal band. The game shows a narrow dark slab.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "2eb74e1482205952c426a77b6cf4d930a23fc63a673249da7a1d0097031293c7",
+        "note": "The cap is pale with one edge in shade from the adjacent roof."
+      }
+    },
+    {
+      "id": "0169052",
+      "segment": "1393000",
+      "width": 24,
+      "photo": "35d8f57e6e8e285c3e20c3156d90db9663d7f1e45a0657eae00ad411be6d2af3",
+      "outline": "293d1e669ca420de98de9a53c7e4da4177ce24d0391afdcae7c41fcb2857c4ac",
+      "model": "8338424616f99ef0f4325c2ce6015d183432ab2c8990f74c6d3478d052517be3",
+      "note": "A narrow white bar is surrounded by blue green. The dark game bar casts a shadow toward the next roof.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "12079359158e8bb18bd48e36e5c537b783f82f009920abc98e439e30b5823717",
+        "note": "The new light bar leaves a clear strip beside the next roof."
+      }
+    },
+    {
+      "id": "0169192",
+      "segment": "1802000",
+      "width": 24,
+      "photo": "90352eede7210d0cacfa6e487b692533ac6d969f42b3a4207a2b7b402e73f508",
+      "outline": "3d33fba3f3e9281ad47e3b43c6eaec0f882eb6381190dd547ecc1e27f9c84469",
+      "model": "ab5792a43f25a83f20ccdfcaa74f6484cbf6acb7f4122636e443e825c567a022",
+      "note": "The small grey end patch adjoins a much brighter area. The game shows a dark extension.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "ed2548a6d3a062a6aeca33d6f0c75ad06264f057f31173b55348c78a6ed60002",
+        "note": "The lower projection sits partly in the large roof shadow."
+      }
+    },
+    {
+      "id": "0169482",
+      "segment": "1876000",
+      "width": 24,
+      "photo": "668507ba2142b214f77c0016e3d3ae8801098cf05b27afa853a930c3e4f0399c",
+      "outline": "48ba1c01779409a0a3be5c05aeb7060c605851210942d209d7e86831764a92e2",
+      "model": "c88e098bb35df273cda32d80332e65ca3b735316be1ef53ef0440963450b6b74",
+      "note": "A brown square is barely distinguishable from the surrounding yard. The game has a detached block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "cc01dbb3c9bf0561f7373b52765e0f1a6a6ba400892a5229da4f9ced175d2f0b",
+        "note": "The lower block has a pale cap and a clear gap to the larger outline."
+      }
+    },
+    {
+      "id": "0169648",
+      "segment": "2293000",
+      "width": 24,
+      "photo": "e1b0d645903d1f90f4637b84a9bc0c762ce7bf9629c1230c66a93c08d94aaaa0",
+      "outline": "49eb3f96cd2f59212b0f177376475db62d8af4f91c0d594ecde9e4406cdfde77",
+      "model": "e68576f458be059bfe1286c1fef45d06d70e73fd8ffa0d6c55301cc6d51185f0",
+      "note": "A dim patch beside the white roof has a dark edge. The tall game rectangle sits just beyond the roof.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "dc9eef9ae208284e4f42d371c4772bdaa52b24a3188f000ae102025c1dd5b397",
+        "note": "The light cap is now shaded on the side closest to that roof."
+      }
+    },
+    {
+      "id": "0169653",
+      "segment": "8505000",
+      "width": 24,
+      "photo": "9df7e0127a102752c077f0c95fd826455dc29d88c031b5d0591e59834defd9cd",
+      "outline": "e7c446e69b3d16f046501146c097efa685af51946e747b48c5f0a297022f79d3",
+      "model": "11faf626c9784efc494f03224d7987910326313142eb1372b18b33bff2821fd0",
+      "note": "A grey strip lies against a dark square. The model shows two high adjacent tops.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "cbc831e6fb636a9113f7102db42b401e252300afb08197b594362d77af377fd2",
+        "note": "The light projection drops below the darker square with a slim seam."
+      }
+    },
+    {
+      "id": "0169687",
+      "segment": "7692000",
+      "width": 24,
+      "photo": "67758814d129f2f6a0086a4daf175664add5b5160d1c63de01f9e51b76e75c14",
+      "outline": "6c143a1dbc0adb066701ac2b3af0c3deab4b86833b9d14f81836f0ad11834aa7",
+      "model": "c16d6f5e3cd078fdf0c8c17afc86e1ef8d58acc2038142b1c89d1b9b0c6acbff",
+      "note": "The pale projection from the broad roof has a hard to resolve notch. The game shape has a small step facing the street tree.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "9f711e8e97000758c81f08e9437499966f52cc051118e63bbc9247420ea155a1",
+        "note": "The lower stepped projection is partly shaded by the broad roof."
+      }
+    },
+    {
+      "id": "0169697",
+      "segment": "6235000",
+      "width": 24,
+      "photo": "4a6c3543fe0bca3f50a3074c64d1e1c7a8a02a92d58c2aaa20a47919aa018d4c",
+      "outline": "c4c8189a2d5efbf44e837fed56983856cae9213a2713989945712347788e9d5c",
+      "model": "e97451aef3fca841b9e9e6c3e8054d64d6a8400967a820639129e04512385156",
+      "note": "The small tilted plot crosses a dull pink area. The game has a dark freestanding block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "639a7dd683f19c2bbc0398a17fdc02ba3ceaac6e9b00b114468798ec16153eb6",
+        "note": "The short cap is much brighter than the patch and loses the long shadow."
+      }
+    },
+    {
+      "id": "0169732",
+      "segment": "477000",
+      "width": 24,
+      "photo": "bef71f2ce0e493820674e05e594ed994ec6fddd8839dda6336205215131a3dc8",
+      "outline": "6c33b3b54248ed9bf67731715eafeba71a180256ea3f303a94502386dbeb5961",
+      "model": "a9b1d36b64070440183833d61c02cfb326f68dc498d9e7ea364614a5ac9e2938",
+      "note": "A dark green strip includes a pale spot at one end. The original dark bar sits near a larger roof.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "da1ede4a47f9ca5939a05c4be768d09154f049dc134e806fd2965b328fcf2bce",
+        "note": "The new bar is pale throughout and leaves the space between roofs open."
+      }
+    },
+    {
+      "id": "0170045",
+      "segment": "909101",
+      "width": 24,
+      "photo": "ceae1a436057519c61e6a9d83ead5a96819819da6544fed2e1c640d9c1b782c4",
+      "outline": "c3122a7cbd2db3623496147a9a589a8a0fc743a5108e846298cdd578ff23e676",
+      "model": "35538804b8d9858bd04eea15f027f24073750c6bdb599f26cc2d0b619072418e",
+      "note": "A dark patch beside a white group is hard to isolate. The game has a small square between roofs.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "68770ab51aa3b0690cdd7947623c55ab4359dd0ed8fe1391c769bcd29b0e2178",
+        "note": "The square drops below its neighbours with a narrow shadow."
+      }
+    },
+    {
+      "id": "0170182",
+      "segment": "6127201",
+      "width": 24,
+      "photo": "a3aa2c2f4d0445740f62036eb77f4e36e0bb112f6cce4bb5cd38b166710b3118",
+      "outline": "2c3b6b117cf82294e0d808ce3497970ae883144d2f673fa697aecc0e2c77f57d",
+      "model": "fd00e730450c823f9e415340c74ee1f33e700f1d5c699f83084bc696fa354755",
+      "note": "A pale tilted area continues from a larger white roof. The projecting game block is dark.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "61122f11c39988960c9ed4dd872eb68f0b80ae7ec6dc52f849092c8c284d0d8e",
+        "note": "The cream projection now sits below the larger roof and casts a short shadow."
+      }
+    },
+    {
+      "id": "0170381",
+      "segment": "2144000",
+      "width": 24,
+      "photo": "098db30b4614dc5552b7e787fc64f62c492f6815b28155c59ecaf5fa295929d0",
+      "outline": "a6412d92ec31c9df63c7b131a1b14bdab90951088e40249a94db6192d22f9048",
+      "model": "79da859632a31290b89d250b761de9d0e041dadbd4c6f264f80ee9d03b84893e",
+      "note": "A pale narrow strip lies at the green edge of a light roof group. The game bar stands proud on the left.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "3bf51e574f533f7d8c4786baa48266fae81ed6c81c51742764709ec045b4225c",
+        "note": "The bar now drops below the stepped edge of that group."
+      }
+    },
+    {
+      "id": "0170476",
+      "segment": "6856000",
+      "width": 24,
+      "photo": "6457a76f3cc05c400204258a2abc7145f1ce148e6c0e1aabe0b466a48e6e22dd",
+      "outline": "3dacd64174580df6af4f5a74b3ededce9db0288e79d19212073daa8d4beb1329",
+      "model": "d8d123c7589454d8a9948cec1b64c8bbba148169b7758ef21ddfa4474324d3e0",
+      "note": "A dark patch falls just right of a near vertical band. The game has a long shadow from the small rectangle.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "5be5b3f0e9763008c435126226b2c1203c9daddaacc5b6e20a1f935212677872",
+        "note": "The low top is pale and still offset from the long roof."
+      }
+    },
+    {
+      "id": "0170593",
+      "segment": "6911000",
+      "width": 24,
+      "photo": "19ea2129b3b93581be485008f7c9a7aa7222240ef3742a775bf7cb65b2295299",
+      "outline": "ea11906980f73fa32ff6b363a188b8628fcf360740e4f4e5ed8a1668e76590a0",
+      "model": "18604e4f7cc2b12297bd4effbbbc1b631a5b3376304458486a745016f705a489",
+      "note": "Green shade breaks around a grey patch above the long roof. The game shadow stretches toward a second block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "066ca3718d440aae55cafd775a70e9ec82a8b261f138ed7ee89de0d08a64c80d",
+        "note": "The shorter shadow leaves both neighbouring blocks clear."
+      }
+    },
+    {
+      "id": "0170636",
+      "segment": "13264000",
+      "width": 24,
+      "photo": "54e53b3d0ef451f62ebd07a808d2310a869e6834985736a043366f5f24786199",
+      "outline": "5365dd8196232b8cb08974e34eb76fbc7b7d94e9176fd6752718d2b7aa9a83d3",
+      "model": "35a832ec1b2a6251c1eff41005e4bc20bd440866f384bbae00f970e322bb855f",
+      "note": "A bright short extension ends beside greenery. The game square overshadows the smaller shape.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "f5739a7162f796a2744a2dff43fbe7140f9fdc03022ba9e2bd29876af3981d1b",
+        "note": "The lighter cap sits beside the smaller top and no longer casts the large shadow."
+      }
+    },
+    {
+      "id": "0170725",
+      "segment": "6233000",
+      "width": 24,
+      "photo": "878856e6c1df3baf4ab15d2674d379e68d32d55678b41c14855f0d1a86288f32",
+      "outline": "37031420246b81bd3e4d6272e1bbef090edf11c6af0e83d635c5892a01624c07",
+      "model": "32fc45636e8f45a7d983b626bc4e40677a28eff1407591fb942e4db39f9361a2",
+      "note": "The upper part of a narrow pale strip is indistinct among trees. The game shows two aligned roofs.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "047e03a4c3811e4449cdce582d87014ba5338f867a5121212f0d3f3371a5ec28",
+        "note": "The new cap leaves the second darker roof distinct and higher."
+      }
+    },
+    {
+      "id": "0170785",
+      "segment": "2435000",
+      "width": 24,
+      "photo": "413e1fb3fb36e0f95d20eb72cbefbea1a5a0fb27f80ca624aa64417f6c6241be",
+      "outline": "1931a74d7e2e77f3592ff50dba7d65a8154e9a9dc9c0882ba0ec69bac25c7450",
+      "model": "20801f1a6128fad612463ea21e269c27a16b51ea28526aca3e817200492126d1",
+      "note": "The footprint crosses a dark horizontal band. The original block throws a shadow toward the street edge.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "9d2514d34eea35b4bce55fba576deb7d25effbf0a09c637bbcf05b9711f369fe",
+        "note": "The low pale cap leaves the street edge clear and is brighter than the dark band."
+      }
+    },
+    {
+      "id": "0170861",
+      "segment": "10948000",
+      "width": 24,
+      "photo": "96ed400f7d3dfcb826bc19f57b5093bcd1fb0db91383436f2e6377dce0c80465",
+      "outline": "10aea7bcef30fab1c66aa3fe6e2e7320fd3011f762fb6d6205c40906fdf71aee",
+      "model": "b15f159503259256b2e988eb54daa2af0ac17f50bea58c7a292e0ab07a6b3e1b",
+      "note": "The patch is lost in grey beside the slanted road. The game square casts a shadow across the kerb.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "1b9be39ac368bbb492f573d6f5b8212ccee1b113059cb9a3e717745fb4312406",
+        "note": "The shadow no longer extends over the road. The cap remains close to the edge."
+      }
+    },
+    {
+      "id": "0171136",
+      "segment": "15323000",
+      "width": 24,
+      "photo": "159bdd06ee6a746a3c5b3dd937ab42ce1868470408bcbb729872a5fac01ca1e6",
+      "outline": "77575968f1cbfc4c967d5a66db3d3b2bc507b1f7275a7a35f92750ae7c8bea16",
+      "model": "159f5d26f174a44e15894d2e19529e6c4ca690247e09f1033353c9f851498840",
+      "note": "A pale square sits in a washed out strip near the water. The game has paired blocks.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "97c7814850bb9cd442ba8ba7bc0c9ce5e2d402cd5eb1444b5d06cc0bc79bc5f9",
+        "note": "Only the lower square in the image has a light cap. Its shadow is shorter."
+      }
+    },
+    {
+      "id": "0171144",
+      "segment": "10366000",
+      "width": 24,
+      "photo": "ed7fead384fa983b8bc9ee18a81880ca0f0a678d72fa14516d5d9b4e98dd4681",
+      "outline": "e32caf383cbee07a8d6d7400c62a7c429523fba08da25496a732d71722595970",
+      "model": "1ba54df90893aed168100d9598b41aee75237af240e7e0da44cb46a9d637fc4e",
+      "note": "A pink patch breaks a dark diagonal stripe. The model has an inset rectangle between roofs.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "507026f98210a5d995ba507f8bc8e028adb6abead4f39f86a87f2d7ee3745b05",
+        "note": "The pale top remains inset and no longer joins the neighbouring roof shadow."
+      }
+    },
+    {
+      "id": "0171377",
+      "segment": "7543000",
+      "width": 24,
+      "photo": "790984c1a03e39ba867d0a71a812352f65c0d553eada968cb65f3704116b1580",
+      "outline": "6d1245b35e57bb8dbefd51b9d4e13c9ef766c23b5a19c8d8357132c4dcea3da6",
+      "model": "256ecda64f452bdbf0a3e5a534179ccfc2771d03d130aaa52744f4c54f4abf7e",
+      "note": "A green space fades into tan at the small dark game square.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "77031b93a249adacba4e0ea135f3635df34374ba4775567ea73e15417ef6526b",
+        "note": "The square now matches the light larger roof beside it in tone."
+      }
+    },
+    {
+      "id": "0171509",
+      "segment": "1894000",
+      "width": 24,
+      "photo": "087ae619fbb4cbc818acb33038d9e0514560f26ad56807c2cc314fa7771ce503",
+      "outline": "54dbdd84ad560797f2d978a306fcbb8adb651d76c4cc0229eea9ec6fb10cdbd6",
+      "model": "d3d0f22136a9cc678ac51462bffbe19fb840e7f8cad616866ef2a69e75f3d32b",
+      "note": "The bright patch below the darker band aligns with the central game block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "a3fce14da361b89cf05c1bd65020eb0e13adbb8f0c2f7acab8b5c0faebde3522",
+        "note": "The pale cap no longer shades the gap to the upper right."
+      }
+    },
+    {
+      "id": "0171630",
+      "segment": "13213000",
+      "width": 24,
+      "photo": "49fcf628fbf25461e8fbfd8cdd48323d24ff540ab7550de111158f48221e5436",
+      "outline": "de1e165a3cdfc206c1fc41350f6d87d4c6349f98982c7f7b5131c3d4601bd8a3",
+      "model": "7344c3c7cc8581522ba7eb2028ac512d944139c3d18591f773b4e6fd0b1f994e",
+      "note": "The grey patch above a small bright spot has no clear long shadow. The game has one.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "7a0034f2debd2b807cbec979af0c41005ee11aab282e77ff70de179c580ba792",
+        "note": "The shadow shrinks to a narrow strip behind the pale rectangle."
+      }
+    },
+    {
+      "id": "0171655",
+      "segment": "7342000",
+      "width": 24,
+      "photo": "4cf9515289eb30bc6579fd56f9d767cc0c5fd2f25d121368fe1d4f3f25da152d",
+      "outline": "911cf968942ab8afc9333834e3851793694ddd5c23a4a79fca20146eebbc8383",
+      "model": "d14c3323ed2e73581fe814ff13e51d5a368f95c98f35e8efd59af6d5fa98e05b",
+      "note": "A tilted brown patch is beside a lighter area. The original has two small dark squares.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "f02b3370d1d6dbf4a80e612394a4b1a7c3bdf28bda4307b46567b0423ecb8147",
+        "note": "The left square has become light and shorter beside the unchanged square."
+      }
+    },
+    {
+      "id": "0172064",
+      "segment": "3101000",
+      "width": 24,
+      "photo": "a8e77c6f3e9e82a841d700c2eff1ec3f7d9071bcfbf0ca6df4ed8438a0270459",
+      "outline": "192e7e4ab8a3bc427fb89a6db683dc5e992a9d39cde3f40d4996046e255bc218",
+      "model": "f12987744a079dc12202f522370283b933a4dedb9939ba14bf2ca601497d06ae",
+      "note": "A blue grey patch is hard to separate from trees. The game has a small tandem pair.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "0904f880028d0ab874a5d1e625de33f08c1e7631c150cc6f2d3e0d3d7d272768",
+        "note": "The lower of the two in the image is now light beside the big roof."
+      }
+    },
+    {
+      "id": "0172189",
+      "segment": "2027000",
+      "width": 24,
+      "photo": "cc20359e751fd297269400c128581f7735e70a90e2525705b79437722e3dfc04",
+      "outline": "861e0c46face1d70e3358181c7ddb039eb820daaf786918c4245006e85d32a44",
+      "model": "06e6241352ddc5d87939b428b019ccf5494f6433398e701841c8206218f66c64",
+      "note": "A thin bright mark runs along a dark dividing line. The game bar is dark.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "39cff5022e8058f0c8fb206973143f14cee5247b07b364e8ffe774c0a9cdc6dc",
+        "note": "The pale cap is closer in tone to the mark and casts less shade."
+      }
+    },
+    {
+      "id": "0172283",
+      "segment": "1015000",
+      "width": 24,
+      "photo": "22a2cdc2639cdfbefd148d299da24e8a202b857f7377bb547bdb09d34ed95ca3",
+      "outline": "d7c3ca2bb10d2857015e327636d3de1c6d057d7cb10bb88df8712f90d57e569a",
+      "model": "5490115fd1bd315471a78fec84e4a2472382d8412185ad07f85cacd5c9110e42",
+      "note": "A grey square is below and right of a bright spot. The tall game block shades the larger roof edge.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "7b6fc4e1a97c36a0fbd55b32e2bf1e81f48ce5d55073297c43edd49ed5222e06",
+        "note": "The gap to the roof is clear beside the low cap."
+      }
+    },
+    {
+      "id": "0172341",
+      "segment": "10252000",
+      "width": 24,
+      "photo": "4791723c436c838fb3e1d9361e757545ea547a3ce57bab427e1453557a9ed331",
+      "outline": "9093edb3fd53f52caf9ce031f923063d54c7efbf2a6e837a7fe08414f58f8742",
+      "model": "4896375a608033fa2937a52aa542b7b7ecee8d519f63af62e657a5f2a81fbc59",
+      "note": "The muted patch lies in a tight group. The game square projects at the junction of two buildings.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "8224e984342e0979f79e16e13302e36229402b70688e48619beea6eca97818fe",
+        "note": "The low square is partly shaded at the junction."
+      }
+    },
+    {
+      "id": "0172345",
+      "segment": "6368000",
+      "width": 24,
+      "photo": "06a249452fb27d50434cd56e4fa44266d9ef2ff821d132b847954dcd6ef87d34",
+      "outline": "1ea242194c4d69b75cb7b196f09a385c347c9ff91dee7a5843cab882e0111d5b",
+      "model": "ff5bdf9018f8ae1c7c5cbfe728a0281b697ba7755d17849da77798a819e36ae5",
+      "note": "The small grey patch follows the end of a light band. The game has an isolated square.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "61ffd9437eebabc1cadabd5b17f12550fbcbcf346acbdaac030c35d39c18221f",
+        "note": "The short top sits in open space between the larger roofs."
+      }
+    },
+    {
+      "id": "0172484",
+      "segment": "9037000",
+      "width": 24,
+      "photo": "436cce4cca9c7e8dd529df5c51429bbbf7c147a6a2575a77a9f173a4fc72035d",
+      "outline": "211e898a8150c6bad8662440e71aac089d053e27ec11769ec0d243db065d00cb",
+      "model": "c9d2f4b008452972a346317a1101b1426800ca186ee877a75707b7b14eba45f6",
+      "note": "The outlined grey spot merges into green. A dark rectangle in game has a tall shadow.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "b682df23022d16e8ad08addae637d1cd681f5c569639b76c2331f971e155e93c",
+        "note": "The pale rectangle stays separate from the two smaller blocks."
+      }
+    },
+    {
+      "id": "0172711",
+      "segment": "8225000",
+      "width": 24,
+      "photo": "c3dbcc96b85e1c8a1e47e16abea49a2f4acecb00b1c2f4705583d326190e0532",
+      "outline": "dc7be58c3ad7d76fa7d0423e3dff6d24e42b302b257ee1c0c8af83265341b966",
+      "model": "0e988acc9bc340c388fadc80ec4cdf994941b3a4a3e57a24002e726b88d6100b",
+      "note": "A dark seam between broad light areas passes through the game square.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "7b636ed7b2731bbaaa420110c2ad7751c3a6954c434db5881bb7b7d9a56159de",
+        "note": "The square remains in the gap with a light roof below the adjacent edge."
+      }
+    },
+    {
+      "id": "0172806",
+      "segment": "4675000",
+      "width": 24,
+      "photo": "d2cbd0556e44d4e0eaaaf68db8f83b9fa74a10429e8c9c71ee43edf9b2ff9051",
+      "outline": "bf7dee118115ff92035ba69d9c31a0e6036445698d6da39f538f9268a17ec3fd",
+      "model": "09068d4a135ee3735b0ef63f5c2aeade5bf837b37cb3b14f8241b7c0f50424b9",
+      "note": "A light oblique band between trees crosses the small rendered block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "fcc06588236944e1a9766c7708ffd0bec50d3a131d20fba35f3c60f1388e25d7",
+        "note": "The pale top has the same tilt as the band with little shadow."
+      }
+    },
+    {
+      "id": "0172858",
+      "segment": "1802000",
+      "width": 24,
+      "photo": "a3be1209d4c4aa46577cfc3c937bf18d6646676ca77086daecac8d5e2094c6f3",
+      "outline": "cc549b86d0c31907ddc49f587490208d9987d6fa0b4dad3912c4963f9ede47b1",
+      "model": "02a168b98fdde5c82dccee55159da6288702d925919cf7e7081fb4112a22098e",
+      "note": "A dark mark ends at a broad roof. The game has a narrow raised tab.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "f683104700261de39857f75279c073ce2598c6e2f5d2f6675241351324e029a7",
+        "note": "The tab remains in the same position and sits below the broad roof."
+      }
+    },
+    {
+      "id": "0172891",
+      "segment": "1872000",
+      "width": 24,
+      "photo": "2c592b34750ecaf43894c5c76eb06e58007d41e80719fd8512c8ded4f5db5802",
+      "outline": "5ab92a5d5054b29877375ae5948f1d1310fc42049785c81a858077e2bef895ca",
+      "model": "3fb8c253f78d03fc7f6cbe28c85b89ce817948acc4309ce834730cfa4d578f34",
+      "note": "A tan patch ends at a dark band. The game has a small block right of a long boundary.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "89a1a80f9a399238471b112a5697e460d388cff8e7c36a0a5d9dc088294701b3",
+        "note": "The light rectangle no longer throws shade to the top of the view."
+      }
+    },
+    {
+      "id": "0172899",
+      "segment": "10410000",
+      "width": 24,
+      "photo": "50c21107bcc13a9c163ce6e39e0efd46eb5b9f1f1879363569b593492e291f2a",
+      "outline": "4590b659d56df99c704c7988db4deec6e038c7e96eee76e798a58f40a1f7ce46",
+      "model": "bb8ff7892b9d9b8d5287c3a2704494df6e0a0f77acbe2fbe29f65e365d8a176e",
+      "note": "A light rectangle lies at the edge of green. The game has a dark smaller roof beside a long one.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "1cc3c6d5e9377cbb3138a3b3788f549e611cb2aaf27f6c79164f4d90d16d2a77",
+        "note": "The new bright cap sits below the long one."
+      }
+    },
+    {
+      "id": "0173024",
+      "segment": "1959000",
+      "width": 24,
+      "photo": "27acf0ac890c2f061dda2f86000937bcc4d325b929b0c054533ab295019785bc",
+      "outline": "0ab6d66a83d4ef092589a82052e97640927f337a77be166f8be74a2af0cd12c5",
+      "model": "206ade0f239f687d428bdb793522db132f785ce4fe9f0265f9cd5a41a5307e7a",
+      "note": "The small dim patch lies along a seam. The game has two separate blocks.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "3f5403fc0445c8b5a799c95f2b7127fb202edf582db64a0ff2fd8c594fc57395",
+        "note": "The left cap drops below the dark roof on the right."
+      }
+    },
+    {
+      "id": "0173072",
+      "segment": "13134000",
+      "width": 24,
+      "photo": "e955c662af2212cb2c200eeab27ffc1772f212b5721f79f4bfd0851b48feabde",
+      "outline": "5d543a0c47acd9cb35763047ec2fbb288ddb63d89f0d83c5800d787c70d0df73",
+      "model": "b006dcc137914a49fae6bac6f01d6924aa65a5eda149c38154f55d14466c812a",
+      "note": "A grey angled patch is beside a brighter streak. The game shadow reaches the top edge.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "1f589eef63a179c17c5a357a3865c856dc1bf6d68c730d0bb80645c1f944b57d",
+        "note": "The lower cap leaves the space beyond it free of that shadow."
+      }
+    },
+    {
+      "id": "0173178",
+      "segment": "9490000",
+      "width": 24,
+      "photo": "820dacbba90653905f355fbe0cd4fdb29f231f7ad78cb9a78cac922464b3da3b",
+      "outline": "c7160a751548d4e5054ec2fa74715466230e5ed7e8ef9d8ee28ac52d979aa2db",
+      "model": "bbc5713a227e4b44cfffca9d686fe73dfafc889fa6fb348e7a59bc53ad079f48",
+      "note": "The small pale projection between large roofs is brown in game.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "ebf7d6958ce6671a1a0d3d73288d83301ef3585b9eb3bb1f1f69a54a7e8cb3aa",
+        "note": "The lower projection is pale with a shaded edge against the large roof."
+      }
+    },
+    {
+      "id": "0173192",
+      "segment": "5524000",
+      "width": 24,
+      "photo": "94a16b216c56c70421bf388718bdea23e16d05c6da4bf8919da3cc52b995e55f",
+      "outline": "9bd8a1887abf4bafc2bd6324ca26e86ad5b589aaf377c14d9af4a3825c3fed9c",
+      "model": "0a3faa96dd7c575187981a2c1451353d20fb7524f19040fb5e6a2aeaedd65fcb",
+      "note": "The pale narrow patch runs toward greenery. The game has a dark tab against a larger block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "7749eefa71d414006a49daffa11161215c3162bec53e712966bb3f0c849898f6",
+        "note": "The light tab is lower and still attached at one end."
+      }
+    },
+    {
+      "id": "0173446",
+      "segment": "9590000",
+      "width": 24,
+      "photo": "eb7c6429b6fa5983c3973b188ef2a47ec3fae65d74e67e510a20c8d4fac008cc",
+      "outline": "a6bdfed04ab4d5afbc984c240c49aefa7206a0a38041b6deaec36532801c3899",
+      "model": "ea912af4945ce2abe742653414fc1c18a88e5ca5d1871077dacbd193d1655e5e",
+      "note": "A dark green gap near the diagonal street contains a raised diamond in game.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "8a57cac1bc264dcd918fe5f3790edd94c081e1499112a11397e43e24165e874f",
+        "note": "The diamond is low and pale in shade between the larger forms."
+      }
+    },
+    {
+      "id": "0173452",
+      "segment": "2185102",
+      "width": 24,
+      "photo": "56b5b15b32acec490e11ba89989a152312d8fc91d3626cf328fca61e2d828db2",
+      "outline": "e17ef31ca0784d696933b21d296f693150fc50b1d764c76ff285dbc77e37330e",
+      "model": "702dd3d2ec27e2edaa6fbca334ac100bc2c76cfc578682f1d490d1303c016e62",
+      "note": "The patch straddles foliage and the bright roof end. The dark game block stands apart.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "53917cf21bd63a693008e08b731565bc3585eb45a2bf2314e417e25beadbf042",
+        "note": "The lowered cap stays separated from the larger roof to its right."
+      }
+    },
+    {
+      "id": "0173455",
+      "segment": "522000",
+      "width": 24,
+      "photo": "fc0fc858835e7e03bf395cdca3176769c58ceeb9574c63a902f391d7790bbf0c",
+      "outline": "1b64fe21fc263387b3178a8eddd72f219b2d81d08c14b28f464af0c118ba27e0",
+      "model": "1dcb0db5c1137673fa754eae1145e79b6aad91fcdd39bd47e9cd2af49d50cf45",
+      "note": "A small pale patch sits just left of a dark area. The game has a detached dark rectangle.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "490d4366b783b84dde5fead3c12e1380ba1ac663d9ee5b371911ffab81fab57c",
+        "note": "The pale cap sits lower in the gap between the surrounding roofs."
+      }
+    },
+    {
+      "id": "0173648",
+      "segment": "12410000",
+      "width": 24,
+      "photo": "29c7ef8422b89f957e5531dfad5347f67ee2bb7439c1f20e90e6e4e85b8da9c9",
+      "outline": "40bd92510abe40e682f9bcaedcff773729416045cc4ce307a2453b50c2d3f689",
+      "model": "d3a8b2b2ee96b9e8f21cef95f2e5ffcfb8815a551817c96e25ae68bdb17d72e8",
+      "note": "The dark patch merges with a narrow line. The raised game block has a long shadow.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "0879c8d6404e35cb81ba71ded3fe1fa6207766c4c2cf0d8df674463aacf0904c",
+        "note": "The pale top loses the long shadow. The photo cannot confirm this colour."
+      }
+    },
+    {
+      "id": "0173907",
+      "segment": "11733000",
+      "width": 24,
+      "photo": "558ba14dacad3392ffce77ee621c0c3756c6183143b575ee80f84460368cd462",
+      "outline": "7879086081f45ff296fab86469f691c45ae8cbef57e5e3834a4712ca5c054eb0",
+      "model": "101057933a741d5b7e1cbfba55ab2e0a71af29db3a189a7b762734d4e3f29a1e",
+      "note": "A dark angle borders the patch. The original game diamond stands by a diagonal building edge.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "b251086fe16e2f39b02bb120731465241109b0871214a7f341388f58d864b200",
+        "note": "The diamond is pale and lower and still clear of the edge."
+      }
+    },
+    {
+      "id": "0173916",
+      "segment": "5407000",
+      "width": 24,
+      "photo": "690303e3b653d5457736e98b5889b77d377cf458dce08f5e2630ad531fb28cc2",
+      "outline": "0e6109b27c6fcfa96e362294b21f677f75c94105f00d782e8b7601509fc1fc7a",
+      "model": "9b824e48a6359436f2894799f34b19016a7336eab30aa53c1442057865437f7c",
+      "note": "The tiny white rectangle between roofs is a taller tan top in game.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "f7ef228122e4cdf9ee4156644e1184b677cc4645c9989c70a2b98eaca41d6e4f",
+        "note": "The pale cap drops into shade at the end of the adjoining roof."
+      }
+    },
+    {
+      "id": "0173920",
+      "segment": "3721000",
+      "width": 24,
+      "photo": "e4ab80a9f0f5205288fad5b699865580687954c7a22296127506e4f310488fe1",
+      "outline": "5cca70de4d10c75b05fa40086f7adf69e0f0b5e17010d97101bffcf34e97b222",
+      "model": "edba4509e05e6e30b16fd92c09c0545024cb1e89bb4caaf64c059bd7b717a021",
+      "note": "An indistinct patch crosses the edge of a tan area. The game block casts a long shadow toward a neighbour.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "8a2660d5b3cb1d2e9aa3264b2a816d1a24020bc4c15397a2fd6e1368ed6acf1e",
+        "note": "The low cap has a small shadow with a clear gap."
+      }
+    },
+    {
+      "id": "0173948",
+      "segment": "12469000",
+      "width": 24,
+      "photo": "10e0e2bf438c554c17e26c53bfa55c77b5983c35dea0d8c1a51dc549fb5d035e",
+      "outline": "9d26e1ef13ac251f07e53af41eec7831b768b208da175e39446d9c2f5a620751",
+      "model": "390433c82734880609f574d3a830c53bf319bf57befdaed5c224e6212cb33077",
+      "note": "A narrow strip runs diagonally through pale grey. The dark game strip casts shade toward a white roof.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "6e02943b99343c6b788c99dc3dbe3ad9070f936f85a49de098cc362ffc19206d",
+        "note": "The strip has become light and no longer shades the next roof."
+      }
+    },
+    {
+      "id": "0174112",
+      "segment": "9947000",
+      "width": 24,
+      "photo": "42ee23c73f483d001070a2c887d17a03f42e4dd35e8e28ff56034f00145e4cfe",
+      "outline": "1f0b4973bc327ca8d3feca788e08dfdd3dfe57c34d6ecfeffcac0152916c923a",
+      "model": "4ec36d9a2e3188cd83d47e8a8a8bb3383c0c19009a4e92746af0b6dfd2e1f157",
+      "note": "A grey patch lies under the outline of the little square by the street. The square casts a tall shadow.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "9b86efa617a99b1de5f808eaf1725532b56ed8bf2290ded5fe56996be24c014d",
+        "note": "The tilted cap sits below the big building beside it."
+      }
+    },
+    {
+      "id": "0174203",
+      "segment": "10877000",
+      "width": 24,
+      "photo": "d6b763230e22054282e01343e3a66e3310bf72431b4f51bc5f143ce89ab4cd68",
+      "outline": "d23153f50a098ff8d6a9e20b460a5354c30ee4200840d44d6807102c8786a5af",
+      "model": "8ff2ce6d0942227d78a2926adf7d36865790f952a98fb2744aa04734132bacc6",
+      "note": "A dark grey strip separates white areas. The game has a small dark rectangle almost touching the east roof.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "7493c1753923a4a6dc9d064ba32c85595e1be8d992f8c3daadae7b6467d76c74",
+        "note": "The lighter cap remains just clear of the large roof."
+      }
+    },
+    {
+      "id": "0174249",
+      "segment": "8281000",
+      "width": 24,
+      "photo": "1fd59dd872912f30a8224d6620e6d9237315fa93f4ffc74d685ff19a1d6a1518",
+      "outline": "9959d45f78a4f980a1979e3b6bb0f3b74bd56d1e093f81f0a60b28ef83f657db",
+      "model": "ab569d0a580a727ce4f5c3c28b3a21400650b00f97e1712ad55274b56852e99f",
+      "note": "A small bright spot is beside the green area. The game square touches a deep roof step.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "e3108e1725dcbf23368dc5b11fd08a094949f6f343d05ddf061178fedba126ae",
+        "note": "The new top sits lower in the step with one edge in shadow."
+      }
+    },
+    {
+      "id": "0174341",
+      "segment": "4040000",
+      "width": 24,
+      "photo": "7b26eb2c010288861f1f8254778d62c0bb5aed8bb2491dc7b145674c7d2cc252",
+      "outline": "2c96049270bcc495dd143edbc4889ae64f9688ffb1a1da53a0aa5d96a9cb42f5",
+      "model": "a72f1264a5b63db6abae5936851616100ba1fcc78666e1b995a732d4312424be",
+      "note": "A pale square is visible at the end of a short grey row. The game block stands in open space.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "cc8f5b4a53637cae8102b50a254f2e7a5261873339512a26c5ce4130b2c77847",
+        "note": "The pale cap keeps the tilt of the square and shortens the shadow."
+      }
+    },
+    {
+      "id": "0174366",
+      "segment": "1770000",
+      "width": 24,
+      "photo": "88c9d63bd71a81914b06901cb8779fee6c1708d9537cc7bc271cd108ac5d8dc5",
+      "outline": "fdf1eef826a235e01139fc4d03e767fea6161825c6b1396879eb5e9ae44c2e74",
+      "model": "6f2f3623753197e079525e9451e2b7f2a0b5da173221d7a2b8b9c94c23e16157",
+      "note": "A blue grey patch separates a white strip and a thin grey band. The game has a projecting square.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "fc2152032d77304b2819dea01b77b26e462add37b724eb1acf5be0c1e659349f",
+        "note": "The projection now sits fully in shadow next to the long dark roof."
+      }
+    },
+    {
+      "id": "0174440",
+      "segment": "13496000",
+      "width": 24,
+      "photo": "9028c149be73c71be1417d3cac66e8a1954c0745c65ec46be66d2cabe5842340",
+      "outline": "2314c4892ecfc1bc3ab76b8024b1618f684356310fcd375cdc7e0f0100c14e7d",
+      "model": "d26b758dd8bf0a5625b48fa5323e1192668b865e9dea081ba27d18977371f533",
+      "note": "A pale mark at the roof edge aligns with the dark game bar toward the street.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "c35e2e7654b0e93883333d7f84355771e7443d1f88941de2d01aab7528999414",
+        "note": "The cap projects slightly from the larger roofs and is now pale."
+      }
+    },
+    {
+      "id": "0174591",
+      "segment": "1809000",
+      "width": 24,
+      "photo": "848f53212af19c3ce771c8ed892e008a17d53944a331145a40e7e30eda1dc9f6",
+      "outline": "74545994d8cbd3edfb528e19b4a885ccec6ea6f3bfd686a0d8661d049d4d43f1",
+      "model": "7e77df6155874ad7cf8048baa4e6df03b7d811912a4732549afe5c03e98e90d3",
+      "note": "A bright spot lies in a narrow green gap. The game shows a pair of tall offset squares.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "a6dddf871fd0fb4731a7d7dc8f96c221ed5c9c3fd4aa82c5c92dcba696cac61f",
+        "note": "The southwest cap is lighter and no longer casts shade on the second."
+      }
+    },
+    {
+      "id": "0174768",
+      "segment": "13204000",
+      "width": 24,
+      "photo": "1374eb32e7f9307b8d69a576c77f0fcc6ec61590630ff1d1f307c65fea455fbd",
+      "outline": "8762167af2347023d11e7197e57d8dfb14ec8e5ee645bf29efaf2fe095e333a1",
+      "model": "a2f6885a5d5b83694b90ddc280a3c16d74ec90bfe79f530ef14776b0327cfb97",
+      "note": "The small patch joins a much brighter group. The game square touches the corner of a long block.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "b4ae173bc830bf08cb30584398899fe14e864a845fcb149a38dd695fae672084",
+        "note": "The short cap retains the corner contact and no longer shades the upper square."
+      }
+    },
+    {
+      "id": "0175371",
+      "segment": "1661000",
+      "width": 24,
+      "photo": "6723095ce7791a8fe13c5ac10366479b917bcc3f5cc0e346a72bef5db7f78df1",
+      "outline": "3afc15a4109beed72677493f7c96f0b7cacb71d2be6f30d2916f27f7da5afe6e",
+      "model": "a8a978d6aab13c80a01d8e521f0542c1d4ff53a99681c64d9414b0eaa431d363",
+      "note": "A white bar runs into green shadow. The game shows a stack of two brown rectangles.",
+      "recheck": {
+        "revision": "low-survey",
+        "model": "1f3189ac2d85e38e833b22e137f3f73705b890c455e69263e5541e234fae8269",
+        "note": "The upper rectangle is now low and pale. The lower rectangle retains its brown top."
+      }
     }
   ]
 }

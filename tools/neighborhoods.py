@@ -147,7 +147,7 @@ def building_plans(shells):
     return plans
 
 
-def low_structures(pages, lots, lidar=None):
+def low_structures(pages, lots, lidar=None, dense=None):
     # Do not downgrade a tall building based solely on its median, which
     # can include a courtyard. Require an independent low first-return peak.
     confirmed = {}
@@ -198,6 +198,19 @@ def low_structures(pages, lots, lidar=None):
             ):
                 continue
             result[b["id"]] = height
+    if dense:
+        # Keep the original rules first. A changed ring, recorded ground
+        # or city measurement invalidates the extra lidar comparison.
+        for b in lots:
+            key = b["id"]
+            record = dense.get(key)
+            if not record or key in result or key in YARD_ROOFS:
+                continue
+            if (small.get(b.get("sourceId", key)) == (record["median"], record["peak"])
+                    and [b["base"], b["top"], b["p"]] == record["source"]
+                    and math.isclose(b["top"] - b["base"], 9, abs_tol=0.01)
+                    and 0 < record["height"] <= 2):
+                result[key] = record["height"]
     return result
 
 
