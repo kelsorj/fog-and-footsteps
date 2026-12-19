@@ -1,3 +1,4 @@
+import { judahBell } from './judahBell'
 import { judahClub } from './judahClub'
 import { judahShops } from './judahShops'
 import { Quaternion, Vector3, type MeshLambertMaterial } from 'three'
@@ -362,6 +363,7 @@ function corner(b: Batch, lot: Building, near: boolean) {
 }
 
 export function judahBuilding(b: Batch, lot: Building, near: boolean, owned: Owned, access?: Access) {
+  if (lot.id === '0005372' && lot.p.length === 18 && lot.p[0][0] === -8707.71) return judahBell(b, lot, near)
   if (lot.id === '0000934' && lot.p.length === 45 && lot.p[0][0] === -5860.92)
     return church(b, lot, near, access)
   if (lot.id === '0007718' && lot.p.length === 4 && lot.p[0][0] === -8330.07)

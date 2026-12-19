@@ -28,7 +28,8 @@ test('Judah landmarks retain surveyed heights and all three portals are reachabl
   const colliders = []
   const building = (tile, id) => read(tile).b.find((b) => b.id === id)
   const church = building('-24_9', '0000934')
-  const lots = [church, building('-34_8', '0007718'), building('-23_9', '0014899')]
+  const bell = building('-35_8', '0005372')
+  const lots = [church, bell, building('-34_8', '0007718'), building('-23_9', '0014899')]
   const dx = 0.9948,
     dz = 0.102
   function pt(u, v) {
@@ -49,7 +50,19 @@ test('Judah landmarks retain surveyed heights and all three portals are reachabl
         assert.ok(part.top > part.base)
         if (near && lot === church) player.wall(part.p, part.base, part.top)
       }
-      if (lot !== church)
+      if (lot === bell) {
+        // Tower, gable, west wing and open court, in local street coordinates.
+        for (const [u, d, level] of [
+          [2.43, 2, 40.29],
+          [7.8, 2, 34.69],
+          [-3, 4, 33.08],
+          [-11, 4, bell.base],
+        ]) {
+          const x = -8710.66 + dx * u + dz * d
+          const z = 2134.06 + dz * u - dx * d
+          assert.equal(measuredRoof(bell, x, z), level)
+        }
+      } else if (lot !== church)
         assert.equal(Math.max(...parts.map((p) => p.top)), lot.id === '0007718' ? 47.2 : 96.7)
     }
     for (const [u, v, top] of [

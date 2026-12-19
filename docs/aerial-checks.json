@@ -18664,6 +18664,20 @@
       "outline": "34e29573d89be5383a4d59be658a9a3f649d6db2094319d83a59a1cf4a165fc4",
       "model": "978c43c384c2ba07531c1c6a6dd085e1212db5e67e8714ec9ea095fb72c537fa",
       "note": "Warm rectangular cap beside alley appears paler in image. Soft edge toward adjoining shadow."
+    },
+    {
+      "id": "0005372",
+      "segment": "7680000",
+      "width": 70,
+      "photo": "f9103a3b7e1ddae6972d8c30971f3b73c3b423088dda027fcbbd33bd93e16580",
+      "outline": "349ed987fd72bea70634047f626946d2271c29aa581f31552c13b55c3dcb8e9f",
+      "model": "2b974dcf5e431d5d22bf51a3e009dc92bdf9b57dc03a0d3cce8aa99db5b4a995",
+      "note": "Outline includes an open west court and a small forward projection. Image suggests more than one roof tone and darker patch by projection where game has a single pale plane.",
+      "recheck": {
+        "revision": "judah-bell",
+        "model": "b51a8a665ac0eabb1282663dde5c2a7a852db13c4cfa6d7955c36349fe1fcc9a",
+        "note": "Rear and east roofs now meet at right angles behind a projecting lighter tower cap. Brown roof is warmer than image. Distinct beds and a low cover fit within the courtyard."
+      }
     }
   ]
 }

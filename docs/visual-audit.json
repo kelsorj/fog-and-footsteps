@@ -174646,7 +174646,12 @@
       "photo": "c637380ed83b460b11f80cb6e2493624fbe0bd65c2b134ad2416c9e0d711e957",
       "model": "a30327ea2f91bc04d65d27e2f86af5d26c0c69fdf05041ce2bdc8ec9e6e248ac",
       "finding": "mismatch",
-      "note": "A pale church with a tall open belfry and pointed glass is modeled as a square two-story house."
+      "note": "A pale church with a tall open belfry and pointed glass is modeled as a square two-story house.",
+      "recheck": {
+        "revision": "judah-bell",
+        "model": "e969b0763438a1ea5e8f1b20445281495ffabda3364aff1ee516cca8bf7a3716",
+        "note": "Pink recessed-color arch, tower piers down to grade, tall divided window and garden wing replace residential row. Door is shallower than source."
+      }
     },
     {
       "id": "0133000",
@@ -175758,6 +175763,63 @@
       "model": "d19a5fc3e595a3877203ab956ed8b8a8bdc018e4244189a85a2e9c2a7a8180d7",
       "finding": "obscured",
       "note": "Train obscures tall red capped corner except for roof and upper panes."
+    },
+    {
+      "id": "0005372",
+      "segment": "7680000",
+      "baseline": "88693dabaf94a2ecc4f5e57ffa9aa863291b3d29",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "589b8cc19b2b0e7dbebe0f09d90fbc014e14bb8177a5943acd100e9b6da8dbfd",
+      "yaw": -0.4860444,
+      "photo": "99fb53b93992b5dee485499ec90bac490cb13e44c210c7651fe52ce93338e0f8",
+      "model": "a2431daf5f7c73cce326a220726d4bd8260043dafa3e7b706460dd4c2d7cae29",
+      "finding": "mismatch",
+      "note": "Open stepped tower rises far above the side wing, absent in the game silhouette.",
+      "recheck": {
+        "revision": "judah-bell",
+        "model": "de1d6040d4bf3b1d5145e4ae13031d64646066a07222c98236c978703ee000ef",
+        "note": "Stepped tower clears the sloping roof of the garden wing. Sky visible through paired openings. Sparse planting remains."
+      }
+    },
+    {
+      "id": "0005372",
+      "segment": "7680000",
+      "baseline": "88693dabaf94a2ecc4f5e57ffa9aa863291b3d29",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "0d328fc8b1c0190d244133677358889876ea2c99a11f6faab551dd88c75fae93",
+      "yaw": -1.9523018,
+      "photo": "4d26a915926f5c066a1a2790afa2a363b725a295ff9b9069cde29a16e172b598",
+      "model": "6e300ed1dc0d8177cde7fc8d4f6b641810a30d930516d592def7f25147f25823",
+      "finding": "mismatch",
+      "note": "Projecting buttresses frame a tall pointed window beside the recessed pink entry, all replaced by two tiers of residential windows.",
+      "recheck": {
+        "revision": "judah-bell",
+        "model": "77bdc444fe0d9d0c7dfdfa35f03b31dfa61b8a23bc0f294b61c1c47605526694",
+        "note": "East view shows the high cap over the three lights, paired handles and base of the tower piers. Detail of plaque is missing."
+      }
+    },
+    {
+      "id": "0005372",
+      "segment": "7680000",
+      "baseline": "88693dabaf94a2ecc4f5e57ffa9aa863291b3d29",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "d7a49936ab4fd6682a4698660d96eef4eeee2048b260c9a3ffcaf0f25dfa4035",
+      "yaw": -1.4573485,
+      "photo": "0ce38e3e47ca718f1271b02e92f077ceb57a08f5989d38eb7ebbce09b998e2dc",
+      "model": "018c2deec94cb97a9c97158c785a680ea6c3eed2eb11c6a17ed2008dcec2f61e",
+      "finding": "mismatch",
+      "note": "Low wing behind planted court has a pitched cap and widely spaced upper panes. Game fills it with flat brown housing.",
+      "recheck": {
+        "revision": "judah-bell",
+        "model": "bd157076cc6286e5473b349c13c1de0db06634c84259b2b47de2dc54705dc5d9",
+        "note": "Rear row of nine window openings stays on the wall above the low outbuilding. Garden beds fill some of the former bare court, planting and paving simplified."
+      }
     }
   ]
 }
