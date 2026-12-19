@@ -25,7 +25,7 @@ const trim = 0xf6f2ed,
   frame = 0x31373a,
   navy = 0x183e84
 
-function entry(w: Wall, u: number, width: number, height: number, color: number, out = 0) {
+export function entry(w: Wall, u: number, width: number, height: number, color: number, out = 0) {
   const base = w.b.at(...point(w, u, 0))
   w.face('flat', frame, u - width / 2, base - 0.25, width, height + 0.25, out + 0.035)
   w.face('flat', color, u - width / 2 + 0.06, base - 0.21, width - 0.12, height + 0.15, out + 0.05)
@@ -34,7 +34,7 @@ function entry(w: Wall, u: number, width: number, height: number, color: number,
   w.ledge(0xe5dace, u + width * 0.32, base + 1.18, 0.036, 0.38, 0.048, out + 0.114)
 }
 
-function shopWindow(
+export function shopWindow(
   w: Wall,
   u: number,
   width: number,
@@ -63,7 +63,7 @@ function shopWindow(
 
 // Make the overhang part of the camera's elevation lookup, with its
 // underside above walking height. This also keeps the roofline in far tiles.
-function hood(
+export function hood(
   w: Wall,
   parts: Part[],
   width: number,

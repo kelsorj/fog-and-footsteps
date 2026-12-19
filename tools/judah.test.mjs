@@ -79,7 +79,7 @@ test('Judah landmarks retain surveyed heights and all three portals are reachabl
   }
 })
 
-test('Judah at 28th keeps low shop windows, projecting bays and the actual roof profile', async (t) => {
+test('Judah from 28th to 31st keeps low shop windows, projecting bays and the actual roof profile', async (t) => {
   const server = await createServer({
     configFile: false,
     server: { middlewareMode: true, hmr: false, watch: null },
@@ -94,7 +94,7 @@ test('Judah at 28th keeps low shop windows, projecting bays and the actual roof 
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
-  const lots = ['-29_9', '-30_9'].flatMap((tile) => read(tile).b)
+  const lots = ['-29_9', '-30_9', '-30_8', '-31_8', '-31_9'].flatMap((tile) => read(tile).b)
   // Check a point inside each frontage, including both levels of the tile-capped building.
   for (const [id, start, end, height] of [
     ['0052636', 1, 2, 78.65],
@@ -108,6 +108,11 @@ test('Judah at 28th keeps low shop windows, projecting bays and the actual roof 
     ['0019673', 0, 1, 73.02],
     ['0017357', 0, 1, 72.18],
     ['0023106', 2, 3, 71.82],
+    ['0007664', 0, 1, 77.59],
+    ['0007804', 2, 3, 72.71],
+    ['0008032', 0, 1, 73.28],
+    ['0051087', 4, 10, 76.86],
+    ['0018015', 2, 3, 73.37],
   ]) {
     const lot = lots.find((b) => b.id === id)
     for (const near of [true, false]) {
@@ -124,6 +129,15 @@ test('Judah at 28th keeps low shop windows, projecting bays and the actual roof 
       assert.equal(at(3), height, id)
       if (id === '0017357') assert.equal(at(12), 74.22)
       if (id === '0017647') assert.equal(at(1), 73.65)
+      if (id === '0018015') {
+        const [x, , z] = w.pt(2.05, 0, -1.46)
+        assert.equal(measuredRoof(lot, x, z), 76.18)
+        assert.equal(at(0.5), 72.43)
+      }
+      if (id === '0051087') {
+        const [x, , z] = w.pt(1.3, 0, -2)
+        assert.equal(measuredRoof(lot, x, z), 71.12)
+      }
       for (const part of parts) {
         assert.ok(part.top > part.base)
         const a = part.p.reduce((sum, [x, z], i, p) => {

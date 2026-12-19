@@ -1,3 +1,4 @@
+import { judahClub } from './judahClub'
 import { judahShops } from './judahShops'
 import { Quaternion, Vector3, type MeshLambertMaterial } from 'three'
 import type { Walker } from './physics'
@@ -366,5 +367,5 @@ export function judahBuilding(b: Batch, lot: Building, near: boolean, owned: Own
   if (lot.id === '0007718' && lot.p.length === 4 && lot.p[0][0] === -8330.07)
     return shops(b, lot, near, owned)
   if (lot.id === '0014899' && lot.p.length === 6 && lot.p[0][0] === -5507.56) return corner(b, lot, near)
-  return judahShops(b, lot, near, owned)
+  return judahShops(b, lot, near, owned) ?? judahClub(b, lot, near, owned)
 }

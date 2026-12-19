@@ -171936,6 +171936,196 @@
         "model": "65fa7c42d02c752164aaf795a5999503036a82684ee42ae7840afebf6c449052",
         "note": "The corner now has the two blue awnings, pale return wall and short window stack. The vertical sign is partly cropped, the sill heights differ and the corner hardware is missing."
       }
+    },
+    {
+      "id": "0007664",
+      "segment": "1649000",
+      "baseline": "879d695b218646bdb094a38c87c420e33a786764",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "bbc1569e2b7499c5e77cf51d6a7ac4fd4a68236e43ac702c995d574b746c2dad",
+      "yaw": -1.513493,
+      "photo": "e86e7bdf1f05183767801fc9433bcb6eb878c4224f66ed2e5ccd633dc384a7e1",
+      "model": "89ed4433e4c73b1f7d7a7210bac7a87e92da968d43b2ef2d8397e95c9a27bd5b",
+      "finding": "partial",
+      "note": "The salmon apartment windows and two garages are recognizable. Part of the adjacent club sign appears across the left edge and the opening depths are flat.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "530f08cf988b52e24711eca1f5272bce91d62b3974895ddaacc1491109efcf2d",
+        "note": "The two upper projections, cream center strip and twin garage doors stand clear of the low gym. The stonework is a flat color."
+      }
+    },
+    {
+      "id": "0018015",
+      "segment": "1684000",
+      "baseline": "879d695b218646bdb094a38c87c420e33a786764",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "224152801edb998154a75b484becb06008e28f00587f516abe238ebe6c9d8bb9",
+      "yaw": -0.3632158,
+      "photo": "4cea565836205effbd20f517b332dab6f8ddc32d3673a263ff7c1ed382175cd1",
+      "model": "d99a6a2be31c4ba135f6e4354a95b5ac5040f8956ac38cf2e9176d99bd013c46",
+      "finding": "mismatch",
+      "note": "Across the tracks the low white corner has a slim tower and stepped parapet. The game shows a flat roof and three black awnings. The aim favors the side wall.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "553a842b04311aa891069e856117ab59f17f0feb03cc9b9b5ad4ba627ed591c2",
+        "note": "The distant tower is now visible above the low side wall. The windows face Judah. The mural and truck are absent."
+      }
+    },
+    {
+      "id": "0007664",
+      "segment": "1649000",
+      "baseline": "879d695b218646bdb094a38c87c420e33a786764",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "361737d848ac9573ad4a10c64c2296d54d3e612f1a9ffd3b37cf687d4d81f14d",
+      "yaw": -2.3250404,
+      "photo": "873279821a00a7b86bf6e0a5dff05e479f254f6153cf0bd52063112c1860fa6f",
+      "model": "3ff17716679e531b9777d9285bd414a4b972af0f2e6aa177e13e209bc3b51561",
+      "finding": "mismatch",
+      "note": "The long side has pink and cream panels, projecting windows, exterior stairs and garages. The game shows a uniform brown apartment wall.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "782ef6996b55ce65060ae93e12dfd1a4cd1fa49d9bf251dee4e551443d24c6e9",
+        "note": "The 30th Avenue return now has garages, an outside stair and cream vertical panels. The projections, trees and garage depths differ."
+      }
+    },
+    {
+      "id": "0018015",
+      "segment": "1684000",
+      "baseline": "879d695b218646bdb094a38c87c420e33a786764",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "d33e5ec89dc0256c0459c374c8c4dee2b9725a45f046af7ffa22adaae58796cc",
+      "yaw": -0.3713057,
+      "photo": "e428ba4a92f7bc69c317716ea2ff1ec9321aabcfac9bb1a99f4ecab4d66e4690",
+      "model": "89ce6ff56869a6a093fab32423f520b55b84937f01737c5a21c43d25ad0ddbf2",
+      "finding": "mismatch",
+      "note": "The corner across the intersection has a tall striped fin and curved front canopy. A straight roof and dark awnings appear instead.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "7f53b5254e449e020a90c6a481bc3ac3d56593a157fb5463727d4dff0a63ec29",
+        "note": "The corner fin rises above the red band, with a stepped top along the track side. The solid return still lacks a mural."
+      }
+    },
+    {
+      "id": "0007664",
+      "segment": "1649000",
+      "baseline": "879d695b218646bdb094a38c87c420e33a786764",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "a755f46cb27f8b14882bc6551730d0dd6feec9eda354d1c279dc61045929571e",
+      "yaw": -0.9385098,
+      "photo": "a53a54d3fc29d537746b2da37e21e51c090d5441e7fd8932e80eb5471a2f3a07",
+      "model": "1b5d8a447fe8bf2135ab6ed60332d78c9893325a4147b30958945d6be617c229",
+      "finding": "partial",
+      "note": "The corner photo wall carries recognizable window and garage patterns. They have no real bay depth and a strip of the gym appears at left.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "cdbaeb8e75c0758920abb62a30ba2b730e1e3220827f31d6101d1ab730b7c47e",
+        "note": "The two upper bays now have visible depth and paneled garage doors below. The parapet, masonry and window proportions differ."
+      }
+    },
+    {
+      "id": "0018015",
+      "segment": "1684000",
+      "baseline": "879d695b218646bdb094a38c87c420e33a786764",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-09-11",
+      "source": "16f1785a500af15d3e401a2f252f6ccf90d55c8cb34f6903bfcd64506478431e",
+      "yaw": -0.6155287,
+      "photo": "aa9bd3a3747cc1fa44870b22cb6fef40073879ae71d5325866e7ff3e5218e165",
+      "model": "82a91d98e8b0687059cc98ea34a164086ad9cbdbea1cffcc612b204f4dced618",
+      "finding": "mismatch",
+      "note": "The low return has a mural, red trim and tall corner pier. Three glass storefronts with black awnings replace it.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "7d51fc16f16eddbc41ef649d2ef253e8f6cd7ea30db952260bd704ba3e7e6740",
+        "note": "The low side wall carries a red stripe and the tower extends to the canopy. The mural and bus are absent."
+      }
+    },
+    {
+      "id": "0018015",
+      "segment": "1684000",
+      "baseline": "879d695b218646bdb094a38c87c420e33a786764",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-09-11",
+      "source": "4dac969d0459db1a190f68d0704cf119fecb4f1d95087c7e54680fa9158d635b",
+      "yaw": -1.2482846,
+      "photo": "fc763908e6cf76fe835d11833335ccb1826ce85c5c79c69cf3ffb608279b2893",
+      "model": "5b9c8a7fd2ca2b13aed3ecbdc1ba1028d760af085c49f8055f39280f27dc5600",
+      "finding": "mismatch",
+      "note": "Red tile wainscot, broad shop windows, curved marquee and stepped parapet are missing from the two-floor brown window grid.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "48726b064d6d275f07d15dc8283495feef0aed36737e83f26b899db3f6f5642d",
+        "note": "The double-height glass and red tile base are under the arcing canopy and raised parapet. The window grid, entry depth and supports remain approximate."
+      }
+    },
+    {
+      "id": "0007804",
+      "segment": "7665000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "90317ae077dea390f3d1545a8d620e0dccc44cc22fceffc24a0bff94a37174b2",
+      "yaw": -1.4494172,
+      "photo": "8968b1e9e656f37787286a391ae82636a2742628de513ce9155cc8163611cdc1",
+      "model": "2ec2dd59ec6d03f8e08236130a6a0bd7f3239ec0c0150c92e1645afe9c72f30a",
+      "finding": "mismatch",
+      "note": "The star band, American Gymnastics Club lettering and long low facade are missing. The game shows upper windows above a green shop canopy.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "1930347c9b2b95d2aef83800a5f3abda12370c1013903492bc926ce344ce7982",
+        "note": "The gym has one tall glazed floor, a recessed dark pair of doors, star frieze and red fascia with new lettering. The parked bus and other vehicles are absent."
+      }
+    },
+    {
+      "id": "0008032",
+      "segment": "7665000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "dc27ba54cf44af173be2532a6effc357801b9f9d41e5cd3764e04351177574c3",
+      "yaw": -1.4798246,
+      "photo": "d5bf495c2e236c64a4b318166ebb61d325cba26c413c641e29da37c2bd7ead56",
+      "model": "ac026ae219baa047137393c0158bd8bf343f092dadc70bfbebbaa973aabd1c93",
+      "finding": "mismatch",
+      "note": "A pink upper storey has four groups of slim windows and brackets over a recessed ground floor. The game has dark wide glazing and a simple flat top.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "19274ecef99deffe8cfcae5b8b71e0c3119650a9913ab230c18c583d1b0ef068",
+        "note": "Four groups of narrow panes and canopy slats rise over the central glazing and planter boxes. The shop recess and plantings are approximate."
+      }
+    },
+    {
+      "id": "0051087",
+      "segment": "7665000",
+      "baseline": "73f615eee67d8a0197a0c79c7cb1a7813404621a",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "2865be2bfaae13adbcbd97b6a1aa8ca02324ab8fce6a4a96edd8eb2c8ea283ce",
+      "yaw": -1.5980711,
+      "photo": "8f0731c47a5cc995e32ced5a6d5d1dd922c6e1582960831d231f089c2fe5c97e",
+      "model": "73b0835ff27ebc758ce94d877e85a4bfad504127ea86d349d2be6451a1e80414",
+      "finding": "mismatch",
+      "note": "The peach bays project above a shop and tall arched entrance. The protrusions in the game run to the ground with solid blue panels and plain doors.",
+      "recheck": {
+        "revision": "judah-club",
+        "model": "cf35c44eef2a189adbdf851ee4d861231a81d9cc7fc076980b3f87f17166144e",
+        "note": "Two angled bays of different heights are visible over the red shop base and arched stair entrance. The stair and grille treatment is simpler than in the reference."
+      }
     }
   ]
 }
