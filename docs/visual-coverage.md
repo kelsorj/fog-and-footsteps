@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**36,683 of 176,347 buildings (20.80%)** have a recorded comparison. 139,664 still need a first look. Street photos show usable detail for 11,450 buildings (6.49%).
+**38,683 of 176,347 buildings (21.94%)** have a recorded comparison. 137,664 still need a first look. Street photos show usable detail for 11,543 buildings (6.55%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,13 +10,13 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 36,683 | 20.80% | 139,664 | 11,450 | 7,168 | 4,282 | 1,269 | 23,964 |
+| Citywide | 176,347 | 38,683 | 21.94% | 137,664 | 11,543 | 7,218 | 4,325 | 1,277 | 25,863 |
 | Bayview Hunters Point | 11,181 | 1,326 | 11.86% | 9,855 | 34 | 29 | 5 | 5 | 1,287 |
 | Bernal Heights | 7,050 | 271 | 3.84% | 6,779 | 19 | 12 | 7 | 1 | 251 |
 | Castro/Upper Market | 4,937 | 278 | 5.63% | 4,659 | 16 | 12 | 4 | 1 | 261 |
-| Chinatown | 1,046 | 95 | 9.08% | 951 | 7 | 4 | 3 | 0 | 88 |
+| Chinatown | 1,046 | 1,046 | 100.00% | 0 | 100 | 54 | 46 | 8 | 938 |
 | Excelsior | 10,690 | 900 | 8.42% | 9,790 | 33 | 20 | 13 | 2 | 865 |
-| Financial District/South Beach | 1,225 | 244 | 19.92% | 981 | 22 | 19 | 3 | 2 | 220 |
+| Financial District/South Beach | 1,225 | 1,225 | 100.00% | 0 | 22 | 19 | 3 | 2 | 1,201 |
 | Glen Park | 3,188 | 181 | 5.68% | 3,007 | 12 | 9 | 3 | 1 | 168 |
 | Golden Gate Park | 369 | 369 | 100.00% | 0 | 119 | 82 | 37 | 7 | 243 |
 | Haight Ashbury | 2,991 | 245 | 8.19% | 2,746 | 12 | 8 | 4 | 0 | 233 |
@@ -33,7 +33,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Mission Bay | 420 | 420 | 100.00% | 0 | 7 | 6 | 1 | 0 | 413 |
 | Nob Hill | 1,792 | 185 | 10.32% | 1,607 | 13 | 9 | 4 | 3 | 169 |
 | Noe Valley | 6,356 | 414 | 6.51% | 5,942 | 18 | 8 | 10 | 4 | 392 |
-| North Beach | 1,664 | 249 | 14.96% | 1,415 | 12 | 9 | 3 | 0 | 237 |
+| North Beach | 1,664 | 317 | 19.05% | 1,347 | 12 | 9 | 3 | 0 | 305 |
 | Oceanview/Merced/Ingleside | 7,337 | 731 | 9.96% | 6,606 | 79 | 53 | 26 | 4 | 648 |
 | Outer Mission | 6,269 | 480 | 7.66% | 5,789 | 84 | 52 | 32 | 4 | 392 |
 | Outer Richmond | 9,997 | 2,146 | 21.47% | 7,851 | 1,644 | 1,149 | 495 | 65 | 437 |
@@ -54,6 +54,6 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 1,759 | 12.79% | 11,998 | 744 | 411 | 333 | 195 | 820 |
 | Western Addition | 1,161 | 133 | 11.46% | 1,028 | 89 | 68 | 21 | 1 | 43 |
 
-Across the city, 25,808 buildings have [aerial comparisons](aerial-checks.json), including 1,844 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,880 distinct buildings. They do not increase the coverage count.
+Across the city, 27,808 buildings have [aerial comparisons](aerial-checks.json), including 1,945 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,880 distinct buildings. They do not increase the coverage count.
 
 Regenerate from both logs and the street index with `npm run survey:coverage`.
