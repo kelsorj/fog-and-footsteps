@@ -277800,7 +277800,12 @@
       "photo": "31f09c7e069de9369458c91fcf0b9aade193581a84bbdaa11abea9e446b49d7b",
       "model": "ba936f325aefd6ba0d2fa85becf6c9d863b030cdc504bb94723cbfaf083ead96",
       "finding": "mismatch",
-      "note": "A broad pale wall, red entrance roof and fence replace the dark apartments and open sidewalk in the game."
+      "note": "A broad pale wall, red entrance roof and fence replace the dark apartments and open sidewalk in the game.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "6a765e76101dd8c850aaf836f8b7f21e35fcc52941c64c1a9730e86bf69b2618",
+        "note": "The pale block and red entry roof now stand behind the yard wall. The trees are sparser and the street markings differ."
+      }
     },
     {
       "id": "0001496",
@@ -277814,7 +277819,12 @@
       "photo": "c5f96c60af2e87491d9b907ba49e2c4132f8468fdfe914e7ee971a512414723a",
       "model": "587c1c8d1396a00c8d6a73fdeb012a622dd6b7ec08413f23f922b11a03df4ad2",
       "finding": "mismatch",
-      "note": "The high hall has a curved roof rising over a lower block with sparse openings. The game shows several three-story houses."
+      "note": "The high hall has a curved roof rising over a lower block with sparse openings. The game shows several three-story houses.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "e9447fdef47c30f19623189baf0ffd77225c234131259a04e55a871705f70e85",
+        "note": "The stepped masonry wall, dark door, inset window and shallow arch are visible. There is less planting in front."
+      }
     },
     {
       "id": "0000945",
@@ -277898,7 +277908,12 @@
       "photo": "a1562b62bfb92d80c733fc3b0d917941f3249f2bea1138e6e46b3e91b607c809",
       "model": "8470f959979d8ed46de1530efd6afd3ec2684777606a3d1b4a5e29a0f9c54be7",
       "finding": "mismatch",
-      "note": "A rounded theater corner, projecting marquee and almost blank cream wall appear as a five-story apartment block."
+      "note": "A rounded theater corner, projecting marquee and almost blank cream wall appear as a five-story apartment block.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "2b152c222f94ecfcfd4b883c2589cbc621ae43b4fde53a4d35d2263a4805db68",
+        "note": "The Geary frontage is mostly blind above the row of vents and shops, with a projecting sign at the east end. The tree and street furniture differ."
+      }
     },
     {
       "id": "0001019",
@@ -277926,7 +277941,12 @@
       "photo": "36394d69c2e325273be64d62d32889f5a8eb9a31feebf23b4dd2bb9098b07cd8",
       "model": "139c4a2fd161f2bf4f5c461f4ff8eb6082f45a40cedb85b5d1bf4571dd437c82",
       "finding": "mismatch",
-      "note": "The long wall in front of a low red roof is missing. The game instead shows a tall dark residential entry."
+      "note": "The long wall in front of a low red roof is missing. The game instead shows a tall dark residential entry.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "1a179367a92780c0dd5894f62add0a006425f5101956643576fe86751bd8d91f",
+        "note": "There is now a wall and a curved gate in front of the red canopy. The wall lacks the colored artwork."
+      }
     },
     {
       "id": "0001496",
@@ -277940,7 +277960,12 @@
       "photo": "5b8d3c8a93e1d5d58066b09f632ce7623f01f9fb5f2292e2b54cdbfc08c93927",
       "model": "bf4964c8f480b5278296759bf7a65442272ea77000080224dbdc41d914931878",
       "finding": "mismatch",
-      "note": "The high arch of the roof above a recessed glazed entrance is flat in the game."
+      "note": "The high arch of the roof above a recessed glazed entrance is flat in the game.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "1a7203fdc0fb6589ef066e01f31f71576819de13c2b31334941bb2336f5126eb",
+        "note": "The curved roof, glazed entrance, fence and opening for the driveway now face 18th. The reference has a larger tree near the fence."
+      }
     },
     {
       "id": "0000945",
@@ -278024,7 +278049,12 @@
       "photo": "051896a7a335a8140764e9c17dfdbd36dfb9ed50fe79fd06b1dcd4b549b9b426",
       "model": "1356c80d533a7dc5cfc8398941caf33b7bf4e2c2af98a50fdc7eff506c560457",
       "finding": "mismatch",
-      "note": "The Alexandria marquee wraps around a fluted cream corner. The game shows dark apartment windows and several doors instead."
+      "note": "The Alexandria marquee wraps around a fluted cream corner. The game shows dark apartment windows and several doors instead.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "2de1031dc080fbcb9d29957d46af6c9e1df66fcfb9425266dcfddd65582fa9d1",
+        "note": "The cream fluted corner, cornice, fire escape, wraparound sign and square boarded corner are present. The lettering and finish are cleaner than the reference."
+      }
     },
     {
       "id": "0001019",
@@ -278052,7 +278082,12 @@
       "photo": "6b8f959db22a85949d581f1441d5281628bf79f98ba1fd62568ea620cdfe203b",
       "model": "2e7ce61233026357d8e06295a00a6809c8e27027dcdf34114f103244f1e78f22",
       "finding": "mismatch",
-      "note": "The blank cream wing with a blue band beside a curved fence is rendered as three rows of windows."
+      "note": "The blank cream wing with a blue band beside a curved fence is rendered as three rows of windows.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "e8d9ed44034ebd2d75b437306df3c5deed3578d2fe03d224edcdc0d8c6a2f4db",
+        "note": "The lowered wall and blue rail leave the upper building in view behind the gate. The game shows fewer plants and no street pole."
+      }
     },
     {
       "id": "0001496",
@@ -278066,7 +278101,12 @@
       "photo": "56e0b4c3258bd29c69d1009e58764cd3b536cebd22a4a3766fd1365c18fd6d4e",
       "model": "35ca5a23c7e025b97be1937c9f3fcb02bfadd7bb675af53d50becb8ded188d18",
       "finding": "mismatch",
-      "note": "The pale curved roof over a stepped base behind the tree is missing entirely."
+      "note": "The pale curved roof over a stepped base behind the tree is missing entirely.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "85e3d757c630f2aa28644dd05f7983cc66c2b7b7ea4eb4bd3bd204712317242f",
+        "note": "The curved roof remains visible behind street trees. The new inset windows sit above a red base but the wall lacks the photographed block pattern."
+      }
     },
     {
       "id": "0000945",
@@ -278150,7 +278190,12 @@
       "photo": "9ce75a98635901bc4454df1f83f474c601778a967e467e362b58bebab1715f6e",
       "model": "e2c90195eefdbc550ebb76b56ac9d6037bdd5d2f54dc3ab353af00225f66af39",
       "finding": "mismatch",
-      "note": "The marquee is visible from across the intersection below blind arches and a sculpted cornice. All are missing."
+      "note": "The marquee is visible from across the intersection below blind arches and a sculpted cornice. All are missing.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "b8956050f7fe00ad2c57100b676d2671efe11747d493f34b6df3993f3dcac740",
+        "note": "Across the junction the side ribs and marquee are visible. The adjoining low commercial frontage still differs."
+      }
     },
     {
       "id": "0001019",
@@ -278178,7 +278223,12 @@
       "photo": "7a156ce0305c03818a27adeea14bd2a09e322cd637487c29e9eed624980e1de6",
       "model": "f4530338fe7fc2bfce077635e352f7a0e6b30acfd43395b2a02c89003052bb61",
       "finding": "mismatch",
-      "note": "The stepped cream parapet over a broad wall with small round openings is absent on the dark corner block."
+      "note": "The stepped cream parapet over a broad wall with small round openings is absent on the dark corner block.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "7559de26e3be666c57a9439e5946856f919514abcd1828347c0cd7bec360441a",
+        "note": "The stepped parapet, round openings and rail above the wall are visible. The planted strip and set of gates are simplified."
+      }
     },
     {
       "id": "0001496",
@@ -278192,7 +278242,12 @@
       "photo": "058fbe8ab2e0b0208a8b893973012e26b766d49aeca989049f8abb9fdf15eceb",
       "model": "6c82aaadbb60356fa6b9bcd2559b46595a62c636d4664eaf634b72b0533b4c03",
       "finding": "mismatch",
-      "note": "A few narrow windows in the pale wall can be seen behind trees. The game adds multiple front doors and large upper windows."
+      "note": "A few narrow windows in the pale wall can be seen behind trees. The game adds multiple front doors and large upper windows.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "7b23bf189e7e217e722da8082850b31061f287c81710e077f91d6abdb2dddac3",
+        "note": "Small openings between the projections have replaced the apartment doors. The trees cover less wall than in the photograph."
+      }
     },
     {
       "id": "0000945",
@@ -278276,7 +278331,12 @@
       "photo": "2685c8656c75718abdf8dbfda0549b9a2b66c1f57cf4e7129fc0aa7a548dad3e",
       "model": "cdc21d15e19ee16976545a55e872818d9dd700f31688ec93bf895f880ff5a986",
       "finding": "mismatch",
-      "note": "The theater has a deep cornice over a blind wall with low shops at street level. The model repeats dark windows to the roof."
+      "note": "The theater has a deep cornice over a blind wall with low shops at street level. The model repeats dark windows to the roof.",
+      "recheck": {
+        "revision": "richmond-18th-v1",
+        "model": "b1eaa2ddb515139a52e34060502e4090b31cadfd34cf0ea6fe5be489eac49041",
+        "note": "The roofline now rises above the adjacent shop. The street lacks the planted median and the shop next door lacks its blue awning."
+      }
     }
   ]
 }

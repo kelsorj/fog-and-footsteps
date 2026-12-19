@@ -3,6 +3,8 @@ import { type Batch, type Building, Wall } from './geometry'
 import { arch, panel, point, shell, volume } from './houseDetails'
 import { block, type Site } from './marquee'
 import { arguelloMarket, laPlaya, laPlayaCanopy, marketNeighbor, serviceBays } from './richmondShops'
+import { alexandria } from './richmondTheatre'
+import { gymnasium, school } from './richmondSchools'
 import { measuredHeight, recordProfile } from './surveyLevels'
 
 const brick = 0x974b39, rib = 0xa95b42, dark = 0x66362e, steel = 0x372e2a
@@ -133,6 +135,9 @@ function terrace(s: Site) {
 }
 
 const sites = new Map<string, [number, number, (s: Site) => void]>([
+  ['0001938', [9, 10, alexandria]],
+  ['0001496', [15, 16, gymnasium]],
+  ['0000771', [19, 20, school]],
   ['0000514', [1, 14, brickHall]],
   ['0000179', [0, 1, terrace]],
   ['0000497', [11, 0, laPlaya]],
