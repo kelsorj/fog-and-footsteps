@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**57,477 of 176,347 buildings (32.59%)** have a recorded comparison. 118,870 still need a first look. Street photos show usable detail for 11,708 buildings (6.64%).
+**64,976 of 176,347 buildings (36.85%)** have a recorded comparison. 111,371 still need a first look. Street photos show usable detail for 11,717 buildings (6.64%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 57,477 | 32.59% | 118,870 | 11,708 | 7,347 | 4,361 | 1,301 | 44,468 |
+| Citywide | 176,347 | 64,976 | 36.85% | 111,371 | 11,717 | 7,356 | 4,361 | 1,301 | 51,958 |
 | Bayview Hunters Point | 11,181 | 1,326 | 11.86% | 9,855 | 34 | 29 | 5 | 5 | 1,287 |
 | Bernal Heights | 7,050 | 271 | 3.84% | 6,779 | 19 | 12 | 7 | 1 | 251 |
 | Castro/Upper Market | 4,937 | 278 | 5.63% | 4,659 | 16 | 12 | 4 | 1 | 261 |
@@ -36,7 +36,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 | North Beach | 1,664 | 1,664 | 100.00% | 0 | 39 | 27 | 12 | 0 | 1,625 |
 | Oceanview/Merced/Ingleside | 7,337 | 731 | 9.96% | 6,606 | 79 | 53 | 26 | 4 | 648 |
 | Outer Mission | 6,269 | 480 | 7.66% | 5,789 | 84 | 52 | 32 | 4 | 392 |
-| Outer Richmond | 9,997 | 2,498 | 24.99% | 7,499 | 1,708 | 1,204 | 504 | 85 | 705 |
+| Outer Richmond | 9,997 | 9,997 | 100.00% | 0 | 1,717 | 1,213 | 504 | 85 | 8,195 |
 | Outside neighborhood polygons | 1,459 | 184 | 12.61% | 1,275 | 7 | 4 | 3 | 4 | 173 |
 | Pacific Heights | 3,276 | 3,276 | 100.00% | 0 | 25 | 16 | 9 | 2 | 3,249 |
 | Portola | 4,364 | 318 | 7.29% | 4,046 | 23 | 21 | 2 | 0 | 295 |
@@ -54,6 +54,6 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 1,759 | 12.79% | 11,998 | 744 | 411 | 333 | 195 | 820 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 46,601 buildings have [aerial comparisons](aerial-checks.json), including 2,133 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,907 distinct buildings. They do not increase the coverage count.
+Across the city, 54,101 buildings have [aerial comparisons](aerial-checks.json), including 2,143 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,907 distinct buildings. They do not increase the coverage count.
 
 Regenerate from both logs and the street index with `npm run survey:coverage`.
