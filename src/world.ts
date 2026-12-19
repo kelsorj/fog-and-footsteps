@@ -5,7 +5,7 @@ import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
 import { clearOrtegaDivider, onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
 import { streetEntry, residentialDoor, wallColumns } from './residentialEntry'
-import { fitsRoof, pitchedRoof, type RoofProfile } from './roofProfile'
+import { fitsRoof, pitchedRoof, setFlatRoof, type RoofProfile } from './roofProfile'
 import { parcelFront } from './parcelFront'
 import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
@@ -598,7 +598,7 @@ function architecture(
   }
   const height = item.top - item.base
   const shape = profile && !persistent && fitsRoof(profile, p, elevations) ? profile : undefined
-  const top = persistent
+  const top = persistent || item.absoluteRoof
     ? item.top
     : shape?.eave ?? Math.max(Math.max(...elevations) + 2, elevations.reduce((a, b) => a + b, 0) / p.length + height)
   const layout = near && !persistent && clearance && residence
@@ -792,6 +792,7 @@ export class CityWorld {
   private uses: Uint32Array = new Uint32Array()
   private entries: Uint32Array = new Uint32Array()
   private roofProfiles: Record<string, RoofProfile> = {}
+  private flatRoofs: Record<string, number[]> = {}
   private stories: Uint32Array = new Uint32Array()
   private tones: Uint32Array = new Uint32Array()
   private clearance = new Uint32Array()
@@ -813,6 +814,7 @@ export class CityWorld {
       stories,
       entries,
       roofProfiles,
+      flatRoofs,
     ] = await Promise.all([
       read<Info>('index'),
       fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
@@ -832,6 +834,7 @@ export class CityWorld {
       loadPairs(url + 'stories.bin'),
       loadPairs(url + 'residential-entries.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
+      read<Record<string, number[]>>('flat-roofs').catch(() => ({})),
     ])
     if (relief.byteLength !== info.grid[2] * info.grid[3] * 2) throw Error('Bad elevation grid')
     const world = new CityWorld(
@@ -858,6 +861,7 @@ export class CityWorld {
     world.stories = stories
     world.entries = entries
     world.roofProfiles = roofProfiles
+    world.flatRoofs = flatRoofs
     // The nearby terrain, buildings and physics do not depend on the distant layer.
     const binary = async (file: string) => {
       const r = await fetch(url + file)
@@ -1050,7 +1054,11 @@ export class CityWorld {
                 return []
               if (lot.id === '0015294') return [] // 5th St ramp footprint
               if (lot.id === '0168809') return [] // Plaza infrastructure, not a residential lot
-              if (!skylineLots.has(lot.id)) return [lot]
+              if (!skylineLots.has(lot.id)) {
+                const level = this.flatRoofs[lot.id]
+                if (level && low === undefined && !this.roofProfiles[lot.id]) setFlatRoof(lot, level, this.terrain)
+                return [lot]
+              }
               const tower = this.skyline.lots.get(lot.id)
               return tower ? [tower] : []
             })

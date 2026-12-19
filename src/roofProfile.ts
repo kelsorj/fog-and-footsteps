@@ -1,4 +1,4 @@
-import type { Batch, Point, V } from './geometry'
+import type { Batch, Building, Elevation, Point, V } from './geometry'
 
 // Coordinates use game x/z and height above the common eave. The survey
 // splits each outline at the measured ridge, preserving concave setbacks.
@@ -41,4 +41,17 @@ export function pitchedRoof(b: Batch, shape: RoofProfile, color: number, wall: n
     b.quad('flat', trim, offset(a, 0.14), offset(c, 0.14), right, left)
     b.quad('flat', trim, left, right, c, a)
   }
+}
+
+// Check the source ring and original top before applying an absolute
+// elevation. The terrain varies around a building, especially on hills.
+export function setFlatRoof(lot: Building, level: number[], ground: Elevation) {
+  const [x, z, sides, original, top] = level
+  if (lot.p.length !== sides || lot.p[0][0] !== x || lot.p[0][1] !== z || lot.top !== original) return
+  const heights = lot.p.map(([a, b]) => ground.at(a, b))
+  const high = Math.max(...heights)
+  const old = Math.max(high + 2, heights.reduce((a, b) => a + b, 0) / sides + lot.top - lot.base)
+  if (Math.min(...heights) <= 0 || !(top > high + 2.6 && Math.abs(top - old) <= 6)) return
+  lot.top = top
+  lot.absoluteRoof = true
 }

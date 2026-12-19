@@ -166,6 +166,7 @@ def bake_buildings(buildings, counts, district, grid, info):
     omit.update(("0130700", "0138827", "0165299", "0163987", "0164141"))
     omit.add("0015294")  # overlapping 5th St ramp footprint, also omitted in world.ts
     measurements = json.loads(Path("src/surveyLevels.json").read_bytes())
+    flat = json.loads((WORLD / "flat-roofs.json").read_bytes())
     blocks = []
     core = [
         b
@@ -225,6 +226,10 @@ def bake_buildings(buildings, counts, district, grid, info):
                 # One skyline box per lot. The booth sits above the east
                 # stand and would exaggerate the height of all ten rows.
                 top[i] = lot["base"] + site.get("overview", site["height"])
+            elif lot["id"] in flat:
+                px, pz, sides, original, level = flat[lot["id"]]
+                if lot["p"][0] == [px, pz] and len(lot["p"]) == sides and lot["top"] == original:
+                    top[i] = level
             elif lot["id"] in yard_roofs:
                 top[i] = high[i] + yard_roofs[lot["id"]]["height"]
             elif lot["id"] in spaces["low"]:

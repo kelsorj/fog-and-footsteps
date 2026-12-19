@@ -69,3 +69,45 @@ test('All measured pitches cover the correct footprint with upward faces and clo
     await server.close()
   }
 })
+
+test('Flat roof measurements respect the original lot, terrain, pitched roofs and distant skyline', async (t) => {
+  const report = read('docs/flat-roofs.json')
+  const flat = read('public/world/flat-roofs.json')
+  const { tiles, grid } = read('public/world/index.json')
+  const server = await createServer({
+    configFile: false, server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { Elevation } = await server.ssrLoadModule('/src/geometry.ts')
+  const { setFlatRoof } = await server.ssrLoadModule('/src/roofProfile.ts')
+  const raw = readFileSync('public/world/relief.bin')
+  const relief = new Elevation(grid, Float32Array.from(new Int16Array(raw.buffer, raw.byteOffset, raw.length/2), h => h / 100))
+  const skyline = new Uint16Array(new Uint8Array(readFileSync('public/world/skyline.bin')).buffer)
+  const seen = new Set()
+  let offset = 2 + skyline[1]
+  for (const key of tiles) {
+    for (const lot of read('public/world/' + key + '.json').b) {
+      const proxy = skyline[offset + 2] / 10 + skyline[offset + 4] / 20 - 10
+      offset += 7
+      const level = flat[lot.id]
+      if (!level) continue
+      assert.ok(!profiles[lot.id] && !seen.has(lot.id), lot.id)
+      seen.add(lot.id)
+      for (const altered of [{ ...lot, p: lot.p.slice(1) }, { ...lot, top: lot.top + 1 }]) {
+        setFlatRoof(altered, level, relief)
+        assert.ok(!altered.absoluteRoof)
+      }
+      setFlatRoof(lot, level, { at: () => level[4] - 1 })
+      assert.ok(!lot.absoluteRoof)
+      setFlatRoof(lot, level, relief)
+      assert.ok(lot.absoluteRoof, lot.id)
+      assert.equal(lot.top, level[4])
+      assert.ok(Math.abs(proxy - lot.top) <= 0.101, String([lot.id, proxy, lot.top]))
+    }
+  }
+  assert.ok(report.installed > 0 && report.adjacentExcluded > 0)
+  assert.equal(seen.size, report.installed)
+  assert.equal(seen.size, Object.keys(flat).length)
+  assert.ok(report.medianAbsoluteErrorMeters.after < report.medianAbsoluteErrorMeters.before)
+})

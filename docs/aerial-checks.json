@@ -14001,6 +14001,190 @@
         "model": "949bcce3eb55aff0eb0457269fc4e77919ecf0a742d0ce1d3d78bcdf671fa457",
         "note": "The brown ridge now ends behind a front lip. The outline keeps the short step at the back while the color remains approximate."
       }
+    },
+    {
+      "id": "0120355",
+      "segment": "9701000",
+      "width": 29,
+      "photo": "1d0c2bc38d504b6935a650beb930e50944aee1f1ed8e2057d474020b055237d3",
+      "outline": "ec0a7dbca671f43e461605a9cde1cdbb61cdae901f0a53deedc24b8b5ec2b5ce",
+      "model": "4e801599a32737d35308d37f670183d76c98ef93a9749e4de002a1ae5157feb4",
+      "note": "A broad pale surface with a few dark marks extends beyond this narrow mapped portion. The tan roof is isolated in the game.",
+      "recheck": {
+        "revision": "flat-roofs-1",
+        "model": "0764e50f7146559f160cced0a3247cadc04e6e8a97823203d4a6f7be57fc89cd",
+        "note": "The rectangular cap retains its width and now casts a longer shadow. The extent of the wider white area is unresolved."
+      }
+    },
+    {
+      "id": "0010883",
+      "segment": "5116000",
+      "width": 57,
+      "photo": "401e76b0102a12f2685c58e848fd700b96e045e62df9958024cb9dab5c9f0264",
+      "outline": "49b735921a285f6d16d8c322e2896365354d6d625d22e15d79bd5149b74a403f",
+      "model": "b3b4cd2a6889029eb8272b2b4ed9c88550e695a352489ed1e37ebe44d086714f",
+      "note": "A very light field of roof spans this diagonal rectangle and the narrow strip alongside it. The model shows separate caps.",
+      "recheck": {
+        "revision": "flat-roofs-1",
+        "model": "7d088f072f83c7643f01464b342db38b036baef7b98fa909798b46873d5c2ceb",
+        "note": "The two long sections now meet at nearly the same elevation. A fine white line still divides their roofs."
+      }
+    },
+    {
+      "id": "0027710",
+      "segment": "9513000",
+      "width": 43,
+      "photo": "8e1b16bb518241a7d325f45856a6e905af68895861f1d694232ec212cf753ac8",
+      "outline": "60707499571f492e84a4b6b7d7fe2e27aaaf035fd7b937a45c16a022c8772c66",
+      "model": "a544525bb209eab6fd683e5033d3f7fca7ec652972223ba8e273acccdc61bb10",
+      "note": "A diagonal white strip is part of a larger light roof with two dark features. The mapped segment cannot be separated by color. Retained the existing elevation to avoid a step in that surface."
+    },
+    {
+      "id": "0016476",
+      "segment": "9170000",
+      "width": 42,
+      "photo": "c82f7c153c2cdbb3099ead743b06c1bb6087259a55c0b77c78d44ec44a3a4e7f",
+      "outline": "82cdbe8675d38a4c36db87b0470348acdc9021998a725e20f0e841b62fa0f22f",
+      "model": "2f7282166c0ff078fe6e716ac7ef581dbd5fef94b5bd043b86f7f701b5e01c19",
+      "note": "The slim bar and its neighbor appear to share a spotted pale roof. An isolated height change would separate the two, so the level is unchanged."
+    },
+    {
+      "id": "0025931",
+      "segment": "19181000",
+      "width": 42,
+      "photo": "c2ca7f998e32f61ccad73614387ffa0c4fe6e60f87d533ee7e7436c8b40f11e5",
+      "outline": "fee64e453ca6f646ff0031ae7e33d1b2c877b7cecb930b80565979e2845c606e",
+      "model": "df2511d02c137a46a85011c78a5287bc8baf86ea8e2f1fa4d256045bc1ccf6c3",
+      "note": "The light rectangular section lies directly against a darker area above vegetation. The game has one narrow gray plane next to grass.",
+      "recheck": {
+        "revision": "flat-roofs-1",
+        "model": "85d2128993731f986505c5cd28ee82f952cdec06f0ce00a19ed29d1d23727c5b",
+        "note": "The reduced height shortens the shadow at the right and keeps the roof back from the green strip. It remains darker than the image."
+      }
+    },
+    {
+      "id": "0057110",
+      "segment": "5116000",
+      "width": 53,
+      "photo": "012e4bc9b4f3ad1a91547975f6a70f1e2aba2b5ddd8c9939f096d3829c2f385b",
+      "outline": "5ed8d854952b8e193a950410d30d9a9e4f117cc9a9fa7dd339d7d9ffc076101a",
+      "model": "227c3a59b4671371bde4cace9298f333f14314c2b8596e675dbfc32316fcd747",
+      "note": "This very narrow strip sits inside the large pale roof. Its boundary is much more prominent in the model.",
+      "recheck": {
+        "revision": "flat-roofs-1",
+        "model": "ebe5ab22217b1353a0e862c48aa8941f5882540278c64e644f05d7abc08553b7",
+        "note": "The narrow strip now meets its eastern neighbor with a small elevation difference. It remains distinct at the western edge."
+      }
+    },
+    {
+      "id": "0004816",
+      "segment": "12979000",
+      "width": 74,
+      "photo": "8fcfd09e5fbe6c89b10ced2866f175ee17b9b90ba8704749bbddf5a75b5bed43",
+      "outline": "472cf31ef7575ffccfa93f30c5ea9269d5ebfb57eb4e85be095f23d4fde4c224",
+      "model": "ead37c7c29df7779e757687a7207f90676c34d2597a4f497eba8185079a013ab",
+      "note": "The broad light roof to the right of the diagonal road extends beyond the little notch on the mapped line. The game shows an isolated tan volume.",
+      "recheck": {
+        "revision": "flat-roofs-1",
+        "model": "3d2e918b068a574b8d80cf8b8764b62028e3a2419ceeea87a52003228cfd295f",
+        "note": "The higher block keeps the small corner recess and casts a wider shadow. The aerial still appears to show a larger contiguous surface."
+      }
+    },
+    {
+      "id": "0114290",
+      "segment": "12838000",
+      "width": 36,
+      "photo": "10c779a37f50f2f2eeb5e035f6167b35cbdc607bff77224945c9a76f77152b90",
+      "outline": "78d5628be0f7310c81c79e1d64960cfab1011a6f1366c99bb846932a27bb6403",
+      "model": "e3f2523b6bb0f4d9bf539167a41d301b8be8ef7fde8113ba7e7b29898929017a",
+      "note": "The long central gray shape has a small recess beside a slightly redder neighbor. The narrow end projections are more visible in the model.",
+      "recheck": {
+        "revision": "flat-roofs-1",
+        "model": "c8408e7018158c9a7287908ec6c5427f9736eecfe297015b8e645c16848ea1b2",
+        "note": "The dark cut at the side is shorter and the front projections remain separate from the street trees. The roof finish is approximate."
+      }
+    },
+    {
+      "id": "0078040",
+      "segment": "10382000",
+      "width": 27,
+      "photo": "c2ab6b21fb848e8635b1080aed1da7e7f62ea32694352cfecddfeb5c30180671",
+      "outline": "d49c160d628dd613576253736b4dfb3eea4f8b16b0469de418bed0a098f42dbe",
+      "model": "7d3aac8f091595baf5f4cd4a99a3f5d50c3ad8b1a5c9a70f3f5b948d810c9e98",
+      "note": "The thin pale strip runs across the image above several dark marks. The modeled roof is inset along one long side.",
+      "recheck": {
+        "revision": "flat-roofs-1",
+        "model": "8944c87fa89a63c27c255efe9306ff1d674ab6bc5898a688a0fa9698e0e414db",
+        "note": "The shadow between the long roof and the adjacent building has receded. The notch along the lower edge is still present."
+      }
+    },
+    {
+      "id": "0044437",
+      "segment": "12050000",
+      "width": 28,
+      "photo": "137179c1c36035a1ee544715dcb25026b37d22d00fa69319532d9783f11352da",
+      "outline": "16b7a0a0c65d94340f51b4be216410055083f26f0320eb577eca5bd92e1e22af",
+      "model": "bb65485036a83f6dbabeca32404cb37602268dbdb3be8dc17f3214502f4a1bff",
+      "note": "A pale rectangular surface between two roofs faces the road on the left. The junction with the top neighbor looks continuous. No separate level adjustment."
+    },
+    {
+      "id": "0071758",
+      "segment": "5022000",
+      "width": 35,
+      "photo": "5feeb9534bd9b5f60f6dfaef1cdd610e6d310cc9672b44e0269b0bddcd3aaa27",
+      "outline": "50f31203fb7158c5d7e62ab33c442ca04d3d436019f4310de1d6f5ec0205d438",
+      "model": "d274cb76dc83bd5b53862d4cecc9d753ef3e831a8702f3c8f96b74ba15b5936a",
+      "note": "The dark gray run appears continuous over much of this row, with several pale dots. Dividing the row at this rectangle alone would create a height step."
+    },
+    {
+      "id": "0063212",
+      "segment": "9513000",
+      "width": 41,
+      "photo": "c7856a52c4ec262fae7df5d3117e218200216f1e759bb12d4f405d57d22f620f",
+      "outline": "bbb9e638631a03bfb4213db0b5adba33d95afc85935e35c7cf18625650adf218",
+      "model": "564dd8fbdefff07109cae1b7ef3eb48ed7b686859ae7f085cefcadcc61d9340f",
+      "note": "The two right-angle cuts abut a dark square in a larger white field. The modeled division crosses the main plane, so an isolated correction was withheld."
+    },
+    {
+      "id": "0151651",
+      "segment": "1126000",
+      "width": 30,
+      "photo": "197f4d77d64782aa56636ee1a523ed89b491c82735ef4b5c521ae78343ffc63e",
+      "outline": "1432d4e6b82fec5abe202ffc9c5dec38e025681ba5861de5b6a081396ed6cdc5",
+      "model": "4c4e40b22752440c9ecba495acc217e51496f26cbcf3f629eedc6047ac2eff4f",
+      "note": "This irregular gray strip adjoins a pink-toned area. The image is too soft to tell whether the front projection is separate. Retained the current join."
+    },
+    {
+      "id": "0013287",
+      "segment": "2884000",
+      "width": 52,
+      "photo": "36e11d02152b2f684f9de4a301436a5ebe30593c4ec25d1c31a87b83f08404d6",
+      "outline": "4d388fe7282d1e06891b5ee47fd6fac4cb433a3f8353d5fedcd61ae5ff0882b5",
+      "model": "1b559203d49a4bca44a85d7da44920c76f34d9f50245bb8bee2cc6794261342e",
+      "note": "The wide pale block is bordered by a dark narrow road and connects to the shallow rectangle above it. Retained its level in the continuous group."
+    },
+    {
+      "id": "0097825",
+      "segment": "10663101",
+      "width": 25,
+      "photo": "511b3086d6a43fcfa6a75ea0de38dbc2cad63bc4c7ddc286875e0aac53c8a2e4",
+      "outline": "afa2e18575dca563ea5155a270c0282f13211be164746ce454a734425b50b0fe",
+      "model": "01bb5739cbbe427399a08d812501a4eda25af7665169dd7e66ce40e84483ca6a",
+      "note": "A pale roof spans the narrow row with dark marks along its center. The deep slots in the model are less distinct in the image. Left the shared elevation unchanged."
+    },
+    {
+      "id": "0122550",
+      "segment": "10220000",
+      "width": 29,
+      "photo": "e215c5739604548f93030235b9667f50c8832c3be4d4a41294645b13bd8b39dc",
+      "outline": "41bb0a5c454419b4dc383a6be3db5e33fc5902908e17586bea1e5dea590fb1fc",
+      "model": "739b28f906cdfb9804d826bfe1a8bcd72dc81ef1d22b7e3d0bd0d8194c6ef8ea",
+      "note": "Two diagonal blue-gray rectangles are separated by a narrow line. Both roofs have a similar orientation in the game.",
+      "recheck": {
+        "revision": "flat-roofs-1",
+        "model": "3d281d394c2468860cbfd0c834c43ac708205c8235dc5f41762203f1e5cfc52e",
+        "note": "The lower rectangle has the same alignment and a broader side shadow. The two blocks remain separated by a narrow slit."
+      }
     }
   ]
 }
