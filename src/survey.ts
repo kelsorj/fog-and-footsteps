@@ -925,7 +925,10 @@ async function run() {
       link('https://www.fisheries.noaa.gov/inport/item/73386/full-list', '2023 USGS lidar ↗'),
     )
     const wing = sloatWings.get(id)?.[0]
-    if (id === '0157302') {
+    const cleared = roofChecks.get(id)?.recheck?.revision === 'island-ground'
+    if (cleared) {
+      height.append(' · The former building was removed from the game. The dense scan found mostly ground here.')
+    } else if (id === '0157302') {
       height.append(' · The former 17 m box across the curb was removed. The scan shows mostly ground here.')
     } else if (id === '0176169') {
       height.append(' · The revised roof is about 2 m high and sits east of the original outline.')
@@ -947,7 +950,7 @@ async function run() {
           ' Model roof is ' + Math.abs(delta).toFixed(1) + ' m ' + (delta > 0 ? 'higher.' : 'lower.'),
         )
     }
-    text('title', ocean.get(id)?.name ?? walkViews.get(id)?.[0] ?? 'Footprint ' + id)
+    text('title', cleared ? 'Former footprint ' + id : ocean.get(id)?.name ?? walkViews.get(id)?.[0] ?? 'Footprint ' + id)
     const checks = rules.filter(([bit]) => flags[id] & Number(bit)).map(([, reason]) => reason)
     text('checks', checks.length ? 'Flags · ' + checks.join(' · ') : '')
     text(
@@ -1011,7 +1014,7 @@ async function run() {
       get('links').append(
         link('https://data.sf.gov/d/c5ge-t6pj', 'Parcel · ' + use[0] + ' · ' + use[1] + '% overlap ↗'),
       )
-    if (story) {
+    if (story && !cleared) {
       const [levels, height, reason] = story
       get('links').append(
         link(
@@ -1037,7 +1040,7 @@ async function run() {
       await aerial(roof[0], roof[1], 'revised main wing', request, outline)
       return
     }
-    await aerial(roof[0], roof[1], roof[2], request, roof[4])
+    await aerial(roof[0], roof[1], cleared ? 'former footprint' : roof[2], request, roof[4])
   }
   async function aerial(e: number, n: number, reason: string, request: number, outline?: [number, number][]) {
     const x = Math.floor(e / 3000) * 3000,

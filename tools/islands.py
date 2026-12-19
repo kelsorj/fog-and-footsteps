@@ -10,6 +10,7 @@ import numpy as np
 import osmium
 import shapely as sh
 from geo import geometry, local
+from island_ground import candidates
 
 root = Path("public/world")
 factory = osmium.geom.GeoJSONFactory()
@@ -248,6 +249,17 @@ conflicts = sh.union_all(
     [sh.Polygon(b["p"]).buffer(0) for b in new]
     + [poly(i) for i in (1561749820, 1428380753, 1232534975, 1232534974)]
 )
+# Keep the source rows for stable audit IDs. Suppress their meshes only
+# where the dense survey sees ground and no mapped building touches it.
+cleared = candidates(
+    lots,
+    island,
+    [
+        poly(i)
+        for i, (tags, g) in ways.items()
+        if tags.get("building") not in (None, "no") and len(g.coords) >= 4
+    ],
+)
 exclude = set()
 existing = []
 for b in lots:
@@ -260,6 +272,7 @@ for b in lots:
         exclude.add(b["id"])
     else:
         existing.append(shape)
+exclude.update(cleared)
 assert {"0000394", "0000095", "0000022", "0001404", "0001645", "0002896"} <= exclude
 # Planting is indicative. Leave the beach, summit, trails and buildings clear.
 trees = []
@@ -298,15 +311,22 @@ for i in (1428380753, 1428380754, 1428380762, 1098437870):
         ):
             trees.append([round(a, 1), round(b, 1)])
 
+
 # Illustrative yard finishes around the retained north-end housing. Never
 # use these as evidence that a park or a playing field exists.
-yards = sh.union_all(
-    [
-        g.buffer(10, join_style="mitre", mitre_limit=1.25)
-        for g in existing
-        if g.centroid.x < 3770 and g.centroid.y < -3170
-    ]
-).intersection(island.buffer(-12))
+def housing_yards(houses):
+    return sh.union_all(
+        [
+            g.buffer(10, join_style="mitre", mitre_limit=1.25)
+            for g in houses
+            if g.centroid.x < 3770 and g.centroid.y < -3170
+        ]
+    ).intersection(island.buffer(-12))
+
+
+yards = housing_yards(
+    [sh.Polygon(b["p"]).buffer(0) for b in lots if b["id"] not in exclude]
+)
 for patch in sh.get_parts(yards):
     if patch.area > 200:
         ground["yard"].append(coords(patch.exterior, 1))
@@ -319,12 +339,20 @@ avoid = sh.union_all(
         for p in ground[k]
     ]
 )
-groves = yards.union(poly(1252737750)).difference(avoid)
+# Preserve the seeded tree positions around retained houses. Filtering
+# before the random draw would reshuffle every subsequent tree.
+groves = housing_yards(existing).union(poly(1252737750)).difference(avoid)
+retained = yards.union(poly(1252737750))
+sh.prepare(retained)
 sh.prepare(groves)
 for x in range(3200, 4100, 16):
     for z in range(-3900, -2350, 16):
         a, b = np.round(rng.uniform(-5, 5, 2) + [x, z], 1)
-        if sh.contains_xy(groves, a, b) and rng.random() < 0.53:
+        if (
+            sh.contains_xy(groves, a, b)
+            and rng.random() < 0.53
+            and sh.contains_xy(retained, a, b)
+        ):
             trees.append([a, b])
 result = {
     "source": "© OpenStreetMap contributors, ODbL 1.0 https://www.openstreetmap.org/copyright",

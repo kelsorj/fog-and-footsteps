@@ -174,6 +174,27 @@ test('Elevated freeway routes appear on the inset and leave the actual surface s
   }
 })
 
+test('Treasure Island ground returns remove stale blocks while preserving mapped buildings', () => {
+  const { candidates, sampled } = JSON.parse(readFileSync('docs/island-ground.json'))
+  const { entries } = JSON.parse(readFileSync('docs/aerial-checks.json'))
+  const removed = entries.filter((e) => e.recheck?.revision === 'island-ground')
+  const islands = json('world/islands')
+  const omitted = new Set(islands.omit)
+  assert.equal(sampled, 529)
+  assert.equal(removed.length, 85)
+  assert.equal(omitted.size, 109)
+  assert.equal(islands.lots.length, 9)
+  assert.deepEqual(Object.keys(candidates).filter((id) => !omitted.has(id)), ['0168730'])
+  const clearance = json('world/railways').clearance
+  for (const { id, recheck } of removed) {
+    const { returns, ground, span, p05, p90, p99 } = candidates[id]
+    assert.ok(returns >= 250 && ground >= 0.7 && span >= 0.88, id)
+    assert.ok(p90 - p05 <= 1.601 && p90 <= 1.7 && p99 < 1.75, id)
+    assert.notEqual(recheck.previous, recheck.model, id)
+    assert.ok(omitted.has(id) && !data.groundPlans[id] && !clearance[id], id)
+  }
+})
+
 test('Island features have stable footprints, retained review images and no duplicate distant proxies', () => {
   const islands = json('world/islands')
   assert.equal(islands.ground.baseball.length, 3)
