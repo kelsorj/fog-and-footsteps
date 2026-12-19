@@ -47,5 +47,8 @@
   "0158763": { "street": "Noriega", "x": -6994.66, "vertices": 4, "height": 5.48 },
   "0019629": { "street": "Noriega", "x": -7003.26, "vertices": 6, "height": 4.91 },
   "0013559": { "street": "Noriega", "x": -7042.61, "vertices": 8, "height": 6.45 },
-  "0173805": { "street": "Noriega", "x": -7026.37, "vertices": 4, "height": 2.51 }
+  "0173805": { "street": "Noriega", "x": -7026.37, "vertices": 4, "height": 2.51 },
+  "0109764": { "street": "Moraga", "x": -5594.72, "vertices": 8, "height": 8.75 },
+  "0111427": { "street": "Moraga", "x": -5606.46, "vertices": 10, "height": 8.61 },
+  "0076781": { "street": "Moraga", "x": -5612.22, "vertices": 8, "height": 6.32 }
 }

@@ -1,6 +1,7 @@
 import { Wall, type Batch, type Building, type Point } from './geometry'
 import { bay, point, panel, railing, shell, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
+import { moragaFronts, moragaRow } from './moragaRow'
 import plans from './moragaPlans.json'
 
 const sites = new Map(Object.entries(plans))
@@ -28,7 +29,25 @@ function garageAt(i: number, width: number) {
 }
 
 export function moragaDrives(lots: Building[], visit: (at: Point, curb: Point, width: number) => void) {
+  // The south curb follows the segment from 9th to 10th. Both rows
+  // must meet it even where the face of a garage is slightly skewed.
+  const dxRoad = -94.13 / Math.hypot(94.13, 9.65)
+  const dzRoad = -9.65 / Math.hypot(94.13, 9.65)
+  const drive = (u: number, v: number, width: number) => {
+    const distance = (u + 5543.58) * dzRoad - (v - 3100.22) * dxRoad - 4.35
+    visit([u, v], [u - dzRoad * distance, v + dxRoad * distance], width)
+  }
   for (const lot of lots) {
+    const spans = moragaFronts(lot)
+    if (spans) {
+      for (const { edge, doors } of spans) {
+        const [x, z] = lot.p[edge],
+          [a, c] = lot.p[(edge + 1) % lot.p.length]
+        const length = Math.hypot(a - x, c - z)
+        for (const u of doors) drive(x + ((a - x) * u) / length, z + ((c - z) * u) / length, 2.83)
+      }
+      continue
+    }
     const site = sites.get(lot.id)
     if (!site || site.p !== lot.p) continue
     const [, [x, z], [a, c]] = lot.p
@@ -40,9 +59,7 @@ export function moragaDrives(lots: Building[], visit: (at: Point, curb: Point, w
       const t = from + garageAt(site.sections.length === 1 ? 0 : k + 1, width)
       const u = x + dx * t,
         v = z + dz * t
-      // Moraga is nine metres wide. Stop on the near edge of the asphalt.
-      const distance = (v - 3100.22 - (u + 5543.58) * 0.10254) / 1.00524 - 4.35
-      visit([u, v], [u - dz * distance, v + dx * distance], 3.83)
+      drive(u, v, 3.83)
     }
   }
 }
@@ -135,7 +152,7 @@ function front(w: Wall, index: number, top: number, parts: Part[], near: boolean
 // Bay arrangement follows the February 2024 and October 2026 street images.
 export function moragaCorner(b: Batch, lot: Building, near: boolean) {
   const site = sites.get(lot.id)
-  if (!site || site.p !== lot.p) return
+  if (!site || site.p !== lot.p) return moragaRow(b, lot, near)
   const { p } = lot,
     parts: Part[] = []
   const w = new Wall(b, ...p[1], ...p[2])

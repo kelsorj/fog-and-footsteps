@@ -6,7 +6,7 @@ import { createServer } from 'vite'
 
 const read = (file) => JSON.parse(readFileSync('public/world/' + file + '.json'))
 
-test('Moraga at 9th has three stepped terraces, open drives and a solid west end', async (t) => {
+async function scene(t) {
   const server = await createServer({
     configFile: false,
     server: { middlewareMode: true, hmr: false, watch: null },
@@ -15,7 +15,7 @@ test('Moraga at 9th has three stepped terraces, open drives and a solid west end
   t.after(() => server.close())
   const { moragaCorner, moragaDrives, moragaPlan } = await server.ssrLoadModule('/src/moraga.ts')
   const { Batch, Elevation, contains } = await server.ssrLoadModule('/src/geometry.ts')
-  const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+  const { measuredRoof, measuredHeight } = await server.ssrLoadModule('/src/surveyLevels.ts')
   const { curbMesh } = await server.ssrLoadModule('/src/curbs.ts')
   const { grid } = read('index')
   const data = new Uint8Array(readFileSync('public/world/relief.bin'))
@@ -24,9 +24,26 @@ test('Moraga at 9th has three stepped terraces, open drives and a solid west end
     Float32Array.from(new Int16Array(data.buffer), (x) => x / 100),
   )
   const { b, r } = read('-23_12')
+  const batch = new Batch(terrain, {})
+  const roads = r.filter(([name]) => name === 'Moraga')
+  const curbs = (drives) =>
+    curbMesh(
+      -5750,
+      3000,
+      roads,
+      undefined,
+      (cut) => {
+        for (const [a, b, width] of drives) cut(a, b, width / 2)
+      },
+      (x, z) => terrain.at(x, z),
+    )
+  return { b, batch, moragaPlan, moragaCorner, moragaDrives, measuredRoof, measuredHeight, contains, curbs }
+}
+
+test('Moraga at 9th has three stepped terraces, open drives and a solid west end', async (t) => {
+  const { b, batch, moragaPlan, moragaCorner, moragaDrives, measuredRoof, contains, curbs } = await scene(t)
   const sites = b.map(moragaPlan).filter(Boolean)
   assert.equal(sites.length, 2)
-  const batch = new Batch(terrain, {})
   const parts = sites.flatMap((lot) => {
     const near = moragaCorner(batch, lot, true)
     assert.deepEqual(near, moragaCorner(batch, lot, false))
@@ -54,17 +71,7 @@ test('Moraga at 9th has three stepped terraces, open drives and a solid west end
   const drives = []
   moragaDrives(sites, (...args) => drives.push(args))
   assert.equal(drives.length, 3)
-  const roads = r.filter(([name]) => name === 'Moraga')
-  const curb = curbMesh(
-    -5750,
-    3000,
-    roads,
-    undefined,
-    (cut) => {
-      for (const [a, b, width] of drives) cut(a, b, width / 2)
-    },
-    (x, z) => terrain.at(x, z),
-  )
+  const curb = curbs(drives)
   assert.ok(curb?.indices.length)
   for (const [[x, z], [a, c], width] of drives) {
     assert.ok(Math.hypot(x - a, z - c) > 5)
@@ -79,10 +86,56 @@ test('Moraga at 9th has three stepped terraces, open drives and a solid west end
 test('All 367 Moraga buildings have usable street or aerial evidence', () => {
   const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
   const sites = segments.filter((s) => s[1] === 'MORAGA ST')
-  const views = ['aerial-checks', 'visual-audit'].flatMap((file) => JSON.parse(readFileSync('docs/' + file + '.json')).entries)
-  const observed = new Set(views.filter((e) => e.photo && e.model && e.note.trim() && e.finding !== 'obscured')
-    .map((e) => e.segment + '/' + e.id))
+  const views = ['aerial-checks', 'visual-audit'].flatMap(
+    (file) => JSON.parse(readFileSync('docs/' + file + '.json')).entries,
+  )
+  const observed = new Set(
+    views
+      .filter((e) => e.photo && e.model && e.note.trim() && e.finding !== 'obscured')
+      .map((e) => e.segment + '/' + e.id),
+  )
   assert.equal(sites.length, 46)
   assert.equal(sites.flatMap((s) => s[10]).length, 367)
   for (const s of sites) for (const [id] of s[10]) assert.ok(observed.has(s[0] + '/' + id), id)
+})
+
+test('Moraga uphill row keeps six driveway cuts and three measured roofs across detail levels', async (t) => {
+  const { b, batch, moragaCorner, moragaDrives, measuredHeight, contains, curbs } = await scene(t)
+  const sites = []
+  for (const [id, top] of [
+    ['0109764', 145.6],
+    ['0111427', 146],
+    ['0076781', 144.1],
+  ]) {
+    const source = b.find((s) => s.id === id)
+    const lot = { ...source, top: source.base + measuredHeight(source, 'Moraga') }
+    assert.ok(Math.abs(lot.top - top) < 0.001)
+    const near = moragaCorner(batch, lot, true)
+    assert.equal(near[0].top, lot.top)
+    assert.deepEqual(near, moragaCorner(batch, lot, false))
+    const changed = { ...lot, p: lot.p.slice(1) }
+    assert.equal(moragaCorner(batch, changed, true), undefined)
+    moragaDrives([changed], () => assert.fail('stale cut'))
+    sites.push(lot)
+  }
+  const drives = []
+  moragaDrives(sites, (...args) => drives.push(args))
+  assert.equal(drives.length, 6)
+  const curb = curbs(drives)
+  const original = curbs([])
+  // The mesh omits triangles when all three vertices are at grade.
+  function lifts(mesh, u, v) {
+    const heights = []
+    for (let i = 0; i < mesh.positions.length; i += 3) {
+      if (Math.hypot(mesh.positions[i] - u, mesh.positions[i + 2] - v) < 1) heights.push(mesh.profile[i + 1])
+    }
+    return Math.max(0, ...heights)
+  }
+  for (const [j, [[x, z], [u, v], width]] of drives.entries()) {
+    assert.ok(width >= 2.6)
+    assert.ok(contains(sites[Math.floor(j / 2)].p, x, z + 0.25))
+    for (const lot of sites) assert.ok(!contains(lot.p, x, z - 0.25))
+    assert.ok(lifts(original, u, v) > 0.1)
+    assert.equal(lifts(curb, u, v), 0)
+  }
 })

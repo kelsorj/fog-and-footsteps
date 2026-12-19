@@ -148232,7 +148232,12 @@
       "photo": "c8b636134b720690a02fd4c73871d779fbd3c4ba33e9241d002475ab923b9667",
       "model": "4515c659ddae8a877dde7d69b8842672027c3de24488c53067955f45422860d4",
       "finding": "partial",
-      "note": "The white paired garage and dark entry at the stepped front are visible under bright glare."
+      "note": "The white paired garage and dark entry at the stepped front are visible under bright glare.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "cff3e4b6a72c8c89282b1e2b597ef403e80cace04a9f7de40ffb92051f8f8d76",
+        "note": "Both ivory garage doors now meet the hill below four dark-framed windows. Rendered panels look brighter than in the shadowed photo."
+      }
     },
     {
       "id": "0111427",
@@ -148246,7 +148251,12 @@
       "photo": "6a56fc46b882f8f6c325215a46b9cdb97760e3f43ce46a6b740073c4d96ba4bd",
       "model": "15539473f51ebbfbf58d9168a7863009b837bd8b7bfbbb1383587b17c1b9eec4",
       "finding": "mismatch",
-      "note": "The right half of the row has red trim around two garage doors and stepped upper walls. The model has a flat brown front."
+      "note": "The right half of the row has red trim around two garage doors and stepped upper walls. The model has a flat brown front.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "bdf68c058807a0133c4e4daa95552e50d4f444a8078b303966f270453f901418",
+        "note": "Red base and white doors span two depths with an entry on the left. Fine details near the gate are hard to see."
+      }
     },
     {
       "id": "0076781",
@@ -148260,7 +148270,12 @@
       "photo": "351c5c0595b3911a5420f1db4900a116aadc3deb6f3f9b3b02ba5c54e3d922b7",
       "model": "f2a10e752a24bb18b5d82eb5e7f132f8ab909f04ab4e65052a51cde355116cc1",
       "finding": "partial",
-      "note": "Blue gray low front with a long window band and two doors is recognizable. A brown strip crosses the lower door panels."
+      "note": "Blue gray low front with a long window band and two doors is recognizable. A brown strip crosses the lower door panels.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "8b171bf2e6fd41926b9d67e6b8098ae7bdb41cf53e00662ac8f2d1d45ebb2fab",
+        "note": "The car obscures much of the real driveway. The new blue front has a pale window strip above the two framed doors."
+      }
     },
     {
       "id": "0044918",
@@ -149207,7 +149222,12 @@
       "photo": "fd34c2d7226c6ca43098427b304faa4378d002b6400905e334c20d82fa10eb06",
       "model": "2f13572a064bc4fdc6db7a61e97e419fb0941d1395436e89fbdec6b1700f3b20",
       "finding": "partial",
-      "note": "Paired white doors and dark inset entry recognizable despite bright flare over the upper windows."
+      "note": "Paired white doors and dark inset entry recognizable despite bright flare over the upper windows.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "fce9db89d69d527ec075f77235b02d8788bac123a73271216c2d7bde63bc9bcf",
+        "note": "The narrow dark gate is now between the second garage and the red wall next door. Glare obscures the upper trim."
+      }
     },
     {
       "id": "0111427",
@@ -149221,7 +149241,12 @@
       "photo": "7f4260dd92a82356995b6dc825ddd2c061740aa1f45aa82a55aa556172196b5a",
       "model": "1215ca99bcad1b770ecbe627f12e3ebf99b311160e14f2f41ecf75e0052ebc10",
       "finding": "mismatch",
-      "note": "Red surround framing both white garage doors and the right side of the white upper row is missing."
+      "note": "Red surround framing both white garage doors and the right side of the white upper row is missing.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "f8d9b95bab1d27f399b556667277a9c06f8245e66ba99ef462ec42633fd3323c",
+        "note": "The raised right side now has its own window stack. The view covers more of the house downhill than the render."
+      }
     },
     {
       "id": "0076781",
@@ -149235,7 +149260,12 @@
       "photo": "b38488237a5d46171c1da685ba136cc5054fa0d3fb9eafc52c97da87f6c48e20",
       "model": "f891e67313b7e5b7b72f14d566db0787c19c51b6726417e8632bce8cb56148ae",
       "finding": "partial",
-      "note": "Gray double doors and horizontal band of white trim agree above the brown cutout at the base."
+      "note": "Gray double doors and horizontal band of white trim agree above the brown cutout at the base.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "92343e4c2dfa377684e54efe75fd6adc40a8e2d7565ca9abd2d3077e26ac3192",
+        "note": "Two brick piers now flank the doorway. The pale window bank is continuous across the upper story, and the visible door paint is darker in game."
+      }
     },
     {
       "id": "0071849",
@@ -149643,7 +149673,12 @@
       "photo": "e4d30a606c312ad3ba1f3029b64f1f1b91ee772216baef1c79fbf8902284610d",
       "model": "856cd1831084257b84b739809efb53d269ebb03b9c7fad4f1e3c293da5e437ad",
       "finding": "partial",
-      "note": "White paired garage and upper wall agree in part but the garage base is very dark in the model."
+      "note": "White paired garage and upper wall agree in part but the garage base is very dark in the model.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "98be3022814fa59721b2f90f547948d766b36f9ee43a2aaf118c206e51f1c7ac",
+        "note": "Dark frames and shutter panels align with the pale house uphill from the gabled neighbor. The neighbor is still a brown block."
+      }
     },
     {
       "id": "0111427",
@@ -149657,7 +149692,12 @@
       "photo": "8fc8e098b38b209e61114d1d5f178817a5f49b4a4d524d72e46d201e6d1ba0b4",
       "model": "aea6dda98e000fafcaa8209b3a7695a34b58f7b0b10068435b9dd3de46f39474",
       "finding": "mismatch",
-      "note": "Red trim around the pair of garage doors and the white stepped roofline still missing in this wider view."
+      "note": "Red trim around the pair of garage doors and the white stepped roofline still missing in this wider view.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "102c293176823f198560d23aea6542aca15c31fad60a122c6263148fcc8e5e21",
+        "note": "Four squared windows above a red base now follow the offset of the two sections. The upper trim is simplified."
+      }
     },
     {
       "id": "0076781",
@@ -149671,7 +149711,12 @@
       "photo": "261f7cc8ec22096fcbe1a25775b722d18765d5463972a08418bbf76234eba003",
       "model": "8daa69a69bbfffe8f079be4d28a6fb160e49b4a9c3c1a7c71ee802212148612c",
       "finding": "partial",
-      "note": "The lower doors and broad glazing are recognizable beside the red garage but the driveway has a brown barrier."
+      "note": "The lower doors and broad glazing are recognizable beside the red garage but the driveway has a brown barrier.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "5363ad478b57da8db5ba060e11f181a7c2569904b2da589401a282de1586e001",
+        "note": "Both garage panels are blue with fine white jambs. The side opening by the red house still lacks a gate."
+      }
     },
     {
       "id": "0071849",
@@ -150042,7 +150087,12 @@
       "photo": "89e0d96243727e535aa6e98a2433c0c68b922e482a1299fb5991f4196dd0aeb3",
       "model": "ab483a5ccc540d4beb725084182bd0523158b71c34054de35d9422efb4781a34",
       "finding": "partial",
-      "note": "White stepped upper front partly visible above parked vehicles. Game image has glare on the projected wall."
+      "note": "White stepped upper front partly visible above parked vehicles. Game image has glare on the projected wall.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "28b2c1b081bea06947a16c5ea81b106bcc006b3d4c605eb1921a9a87d7818b6a",
+        "note": "The vehicle hides the garage bases but the paired windows and change in roof height are now visible in both views."
+      }
     },
     {
       "id": "0111427",
@@ -150056,7 +150106,12 @@
       "photo": "6ff13286504e0ba8431e1a2cc3566168e8a52dbe0b64068a1236be628fa30484",
       "model": "5aab7abd4d4a7b69af41068b69771a53ae7d1107415d68f79797d013aa10442b",
       "finding": "mismatch",
-      "note": "The broad red base under the white projecting sections is missing before the blue garage."
+      "note": "The broad red base under the white projecting sections is missing before the blue garage.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "2ad26cc929bcfba83ad112e41016bd6b3a939cc8da6c97778c2309e69fe9ca26",
+        "note": "The garage band steps up beside the two pale doors on the lower house. Fine marks on the garage doors are uncertain."
+      }
     },
     {
       "id": "0076781",
@@ -150070,7 +150125,12 @@
       "photo": "69f39f9670681638ed2bfadcdc2668c1707ccfc3aa5f979020680f34eb005d0a",
       "model": "9b31565205f6195b802a4c631cc6d5f40c6c9c1ccc65f2028151fad111d97a44",
       "finding": "partial",
-      "note": "Gray bank of upper windows and two garage doors recognizable though the base looks cut off."
+      "note": "Gray bank of upper windows and two garage doors recognizable though the base looks cut off.",
+      "recheck": {
+        "revision": "moraga-10th",
+        "model": "0ba654a57e13ea863874d571b089527a481e6a48865e9728954a5c759f104865",
+        "note": "The slate front is lower than both its neighbors and the window band reads at this distance. The tall corner house still needs its light upper stories."
+      }
     },
     {
       "id": "0071849",

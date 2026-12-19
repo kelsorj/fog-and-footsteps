@@ -6,7 +6,7 @@ const sites = new Map(Object.entries(levels))
 
 // Use the same 2023 USGS measurements in flight, the skyline and the survey.
 // Guard each replacement against split footprints and future tile changes.
-export function measuredHeight(lot: Building, street?: 'Noriega' | 'Ortega' | 'Pacheco' | 'Quintara' | 'Rivera') {
+export function measuredHeight(lot: Building, street?: 'Moraga' | 'Noriega' | 'Ortega' | 'Pacheco' | 'Quintara' | 'Rivera') {
   const s = sites.get(lot.id)
   if (s && (!street || s.street === street) && lot.p[0]?.[0] === s.x && lot.p.length === s.vertices) return s.height
 }
