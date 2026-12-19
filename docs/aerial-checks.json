@@ -19758,6 +19758,269 @@
         "model": "fb1031ee61d285414a37441eccd679ff418af15a6d2a6ff3f5eabc7e03304f4d",
         "note": "Pale elongated top with recessed front band and raised central projection over sign"
       }
+    },
+    {
+      "id": "0060584",
+      "segment": "8345101",
+      "width": 35,
+      "photo": "7ab87d5a04fb546e10834c26714904ce1dbe7686e9fedf64529a1b69e1126887",
+      "outline": "9a2cbcb9f6fcc2fae214d74376969dc0ade3f7cd157d00fb587800342969c755",
+      "model": "24a9be00ba63b34c934193c289495c5c99c9cb2d578c4392ea88c3243198a14c",
+      "note": "Cool gray corner roof with shallow bows and notch. Photo indistinct under construction wrap at street level"
+    },
+    {
+      "id": "0157548",
+      "segment": "8346101",
+      "width": 25,
+      "photo": "5b28d2e44ffab3afc209e0b03bc9c48807beb7d69e316b550bcdb75072f5aa1f",
+      "outline": "bd2137a3ffd402b37c6693b3db0e43a9c45c74ab1d3fc194d540926a34c9ea28",
+      "model": "4a31daedd4b4cd90c10a78f6f22ea4b2ba625f59a745dbab6d20f90ff8c4d26b",
+      "note": "Short light roof behind longer pair has slightly narrower southern tip"
+    },
+    {
+      "id": "0155749",
+      "segment": "8351201",
+      "width": 24,
+      "photo": "35dcbc2f17389d8879e0314c6e298d7366bb2b6a4b1642124c3783aa68d21741",
+      "outline": "51de59989c61d0be479e4cf29728490d9d6850a605fea3d6f3458c0cc8de7299",
+      "model": "022904b66b8ff76c98777fc1b39b1a63369e8085a6172d54eaed659e314ad181",
+      "note": "Dark square in tree canopy beside path. Game has broad grass clearance"
+    },
+    {
+      "id": "0166430",
+      "segment": "8351201",
+      "width": 24,
+      "photo": "d43138afe137442c979fb258f6adddfe07a81acb90d89afb9eadbfbaf41e416b",
+      "outline": "614992f1858c3a5829223b3235934dde7944de7bf789d602cf8c850ec58abaa1",
+      "model": "2a959a55250fe471798be63536aab59b70b0860bfe491e3bb38640c8842a81ad",
+      "note": "Larger of two small boxes in game sits over pale strip in aerial without obvious roof edges"
+    },
+    {
+      "id": "0171263",
+      "segment": "8351201",
+      "width": 24,
+      "photo": "9ffc770f57e2a4c2744c09e0a8a09b5aae2bc8525edc25c16f61f90b517c67d5",
+      "outline": "73f23a14384a04659f253513ab7a6aba14832735c17d2846de85e99a7b374281",
+      "model": "475143013a90acc83a75bf33ca071e08319a214451c3315032bf721b595f1f84",
+      "note": "Tiny square by rectangular companion also indistinct over tan surface"
+    },
+    {
+      "id": "0023964",
+      "segment": "8351201",
+      "width": 35,
+      "photo": "f3d96b557f3fa0bf5be485887f9faaf7ee04d88c7d8d31f5a04b04956d41b539",
+      "outline": "28db31e56bec51d6a7e82deb1b195b6168c2adb66848bf33bf668420c7360f14",
+      "model": "404c296ef3ce059a045df0827f425b7b0cb2a9b5c35160d5d3fa241ce385d08d",
+      "note": "Pale elongated roof follows light band with brighter patch at end"
+    },
+    {
+      "id": "0166184",
+      "segment": "8351201",
+      "width": 24,
+      "photo": "350775c132cf9340bef6b7279f1f41c930f52daa519185eb6b06917c5687452a",
+      "outline": "dfdfed7b114892dd4ade178e2addba1b65daea95233f77f216ff87c26162a8e4",
+      "model": "5d3b6d3dfe81928d061d47a8067da80ffeec1a0394a7d1de5de1b4ca842fb2fd",
+      "note": "Small pale top surrounded by green in model spans two tones of teal and gray in aerial"
+    },
+    {
+      "id": "0168999",
+      "segment": "8351201",
+      "width": 24,
+      "photo": "c96f713c254afd76a909717ab922270bf431e0aacfa220674e25dcfc2b7fcb5d",
+      "outline": "b197892452450cdb9bd62318feea8bbb9b7fdddf2f12caf0661bb35fc19a9683",
+      "model": "1ef7a794f4cce4da99cfbf76c1d858d90c8469077d6cfce92d28c51b6fbab302",
+      "note": "Small blue roof in model over much broader uninterrupted blue area"
+    },
+    {
+      "id": "0018102",
+      "segment": "8351201",
+      "width": 39,
+      "photo": "d14c312f147a3304e903207b9e9a6540cc78cc4c80de99d23cc3b2ac7fef60f7",
+      "outline": "f4aaa1637224e5c69cdd7f7766b5fb7e09fedb4f4d248cc856359ee5f7ab9c2d",
+      "model": "1f1d4eca42a18a095ebff7f8765f008f452310028eec373331e4bfa0bf05c6a8",
+      "note": "Brown roof modeled across sharp straight edge between blue green and tan in imagery"
+    },
+    {
+      "id": "0025597",
+      "segment": "358000",
+      "width": 42,
+      "photo": "871dadf7acafcdf5e4201867ecaf39f9e980abfc115d0dfe1666a040489871eb",
+      "outline": "8f4846fa1e8de7f674e0370b1298faeaac2827364b8fbc855d2103ca3a44c274",
+      "model": "138b573157ed5d1cda5f1d0cd92a86b0099ce06565e3eff3e4edd262df465162",
+      "note": "Pale diagonal roof in aerial with slim shadow along two edges. Game outline matches skew",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "b8a0ede845d2376302cfa8773acb7bc59affce0373b7c5d0736e8044ca572d18",
+        "note": "Pale skew slab, narrower darker lip and space to diagonal shop. Paving much cleaner than photo."
+      }
+    },
+    {
+      "id": "0107865",
+      "segment": "8345102",
+      "width": 33,
+      "photo": "8d431f192878eca862ea0197440005345d847f4850cf498935c426780ce2f921",
+      "outline": "063b15cd4c81f4196f67d4fc26a32eb861308b2b4591f24dfb4d31de0972558e",
+      "model": "19e7dc7d0e3d149fea0dde79bd7453277b4b04a846a2e4bbfa14154964ced364",
+      "note": "Angled corner clipped on service building, pale top meets gray longer dwelling in game",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "e68340810c5e497abc36c5840f91690494067fed89e873f721452d182efd4f11",
+        "note": "Shop with clipped corner on diagonal and dark shadows next to a lane. Photo has a less distinct roof edge."
+      }
+    },
+    {
+      "id": "0050449",
+      "segment": "8345102",
+      "width": 45,
+      "photo": "70788336909326b47073565b8c03f02f613a55434a76c9a61ddfbe230739fcb3",
+      "outline": "0fae816fe2e57195e5a017f55423c9601db5756f2217942285d204b20a722972",
+      "model": "a2d827712ee3d968bd257586697705087a229b205aa8ea90b25905b1cfc49aa7",
+      "note": "Two deep side cuts, game shows broad gray roof near bright outline and dark tree mark",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "d87ed00757e7f840284ebeef22eec8802cd211b47173b7946f290b3e8f27acbb",
+        "note": "The two mid-wall cuts and paired bays bound a pale top. Clutter in source missing."
+      }
+    },
+    {
+      "id": "0093909",
+      "segment": "8345102",
+      "width": 38,
+      "photo": "63679a04e1a8811ef180d3505f4f702538d9a3afe96ff1850949a98971e33820",
+      "outline": "3b427827dc0f498593b95e628f4230efc34e35d88a0ca1da4276dde6961bdc85",
+      "model": "007ab2df090892826130d5f221b7960f0e3ab87a9f5abf1efb870990a0020044",
+      "note": "Brown roof surrounded by pale dwellings, much brighter in aerial",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "5a972294fdde4f07eea41c33a8bab43d3df7874ee6b52f12f890edb8530595d7",
+        "note": "The low cream house roof has a short dark edge along Lincoln and a narrower rear extension."
+      }
+    },
+    {
+      "id": "0036710",
+      "segment": "8345102",
+      "width": 55,
+      "photo": "717e0e10302bf992b563e78b38709159c8e02a6e4fa11466c184a121fe6f18e9",
+      "outline": "73469d9faf5b5bc60ab7a4db9400e4969b0d8b1b846dd6322510841dc7fc329e",
+      "model": "b649900df0c45a84a3833991cd16a79e24ca69cc0437ce24a3dc7994e2d5a708",
+      "note": "Bright long roof thin at center between opposing notches with rear extension",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "282022272a8fdddb7855f52686cdccd37f492ebfe776807f415b4f43324c7b13",
+        "note": "Bright notched roof in both. Model lacks the dark patch at center."
+      }
+    },
+    {
+      "id": "0058031",
+      "segment": "8345102",
+      "width": 43,
+      "photo": "b78b39abc82f1dc2743cd5764d9a28eb9d3d3a6dc8c7405b3fcb5dda6c975b4b",
+      "outline": "692b2c1fc4385c8b947668531c0a62f85694fd4f04f88730bb7d366cae14d4a4",
+      "model": "f2aa362b41571affc99505339d29645c53e57fe20e2ee9e25b136a05fb43660e",
+      "note": "Second light top to west with wide side indentation and nearly flat front",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "f5b2475a45e2ae20a6b7db7f690b14fdf421a87db52624d2aa9a03f3b7dab996",
+        "note": "Light flat roof with a gap on west. Front bays change north silhouette slightly."
+      }
+    },
+    {
+      "id": "0079955",
+      "segment": "8345102",
+      "width": 40,
+      "photo": "639acb8116d1453c2e82f11ba65a15d7d06d8ff7e33248eb8c03a47fbf9f93f0",
+      "outline": "7a205b8146249a90e676280a4795e7327d6238bf79922a65ea0543a707dd2029",
+      "model": "69fb55ef88f44cf259319d3d72e6b79fabe9dd987249ba1654b6ce8981017152",
+      "note": "Bright rectangle between dark roof at corner and narrow side cut in neighbor",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "aa55c1d7a327f899dd0d38204e28cd6147d0dee4ec5004583bec6f1f9c7b6619",
+        "note": "Tan house keeps its two east cuts and clipped back edge. Roof appears a little darker than the reference."
+      }
+    },
+    {
+      "id": "0021620",
+      "segment": "8345102",
+      "width": 44,
+      "photo": "6ae1ed4cc2033fc604e37c2e4b051aa6754cc79a7904f2b32c99fd3a310132eb",
+      "outline": "46393a1ff47054c3acab905857779639fba4d04c6818dca8ab20d2c4ab733630",
+      "model": "a2d7011c29a534d183520c14761b22ad500f08f6c2049bce4fa1bed148c0b0a4",
+      "note": "Broad gray corner roof with notched lightwell aligns with long dark strip",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "41b8e123bd636a21e5994b942c27435991e062bcaef3c4618f9835e71d8f17c0",
+        "note": "Wide gray roof at Eighth with inset on east. South end has a narrower step under the trees."
+      }
+    },
+    {
+      "id": "0018869",
+      "segment": "8346101",
+      "width": 45,
+      "photo": "e4f79bfc86e507ced1b26948f74b65e8ecd91b90d8fc88f43e990ff60e7d34fc",
+      "outline": "e75da9a01f7af9da813e3e16c7270a3ce8115a95366129802a46f21c998d388e",
+      "model": "9e8a5851cccd519c238b8caecb8c3a6ecccf8ec9b2167131beaffe3bcdc62831",
+      "note": "Long dark roof on corner with thin setback on east side, game lighter with trees alongside",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "873b457eb20a09139dc58b81af42784b20214278e98c21bcc9bb22b052a06fe7",
+        "note": "Gray roof on red corner is closer to the darker tone. Side of roof clear of the street and tree line."
+      }
+    },
+    {
+      "id": "0033513",
+      "segment": "8346101",
+      "width": 58,
+      "photo": "c9bcbb4f362eb3c7c2d746fe43f3f8ed8d51dc0ba058db74a18b61ba9ee1f695",
+      "outline": "fd75c26b58ac6a7dd5e2908029e633f7c2d8f6b8e5cc85f77ab80a36f86978d0",
+      "model": "2c33403d8cfd6857c170392432916240c0d70981d603b49d8f916af514aa348d",
+      "note": "Pale rectangular strip with narrow tab at rear. Photo less sharply defined",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "3be542bc73253502e673ca41bc03318b43a0b6d29e0abc3add4d5aba0a823056",
+        "note": "Two slopes face the adjacent houses with a short tab to the south. Plane edges are indistinct in photo."
+      }
+    },
+    {
+      "id": "0040104",
+      "segment": "8346101",
+      "width": 49,
+      "photo": "172825650d1758db64c842aaf3928198996de876bc73f9a26f2de737067885af",
+      "outline": "f6b034fc540033dc76461a1b16fb771340e39e40fb35c2e6103669df18275b8e",
+      "model": "fd3c8b918f56ff5fefaba4144d5d8a31bcdeec564da7c7cf005fe12f552e1f84",
+      "note": "Pale rectangle with west notch and back step modeled in gray",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "7a013c59957c0ccf0f1054d4f896041e4c6e681cdbdd39785720a514620cae36",
+        "note": "Light roof with a deep west notch and narrow back wing under the black facade line."
+      }
+    },
+    {
+      "id": "0137033",
+      "segment": "8346101",
+      "width": 29,
+      "photo": "9c222eb70b89178b9e59734c11ce73f20b86d541ced9051809f7d137ea735d7c",
+      "outline": "019fd171504dc6bc9059e00187926382ace0a81061334b2adfae35a1d3e688e8",
+      "model": "fafcc4d7d76a857b3262b92e067936710bff162cbdb279b89d1fb22adc4b9d33",
+      "note": "Short narrow strip of light roof over dark swath in photo, modeled as brown",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "7e04ab5e16739417757f9441539956d590f70c36197f840e28fc4eb3dffd4048",
+        "note": "Short roof with the irregular corner and dark west shadow now distinct from the longer residences."
+      }
+    },
+    {
+      "id": "0035357",
+      "segment": "8346101",
+      "width": 50,
+      "photo": "db7fcbcde49744ea962a0b722bc4cf155318b97612cb7995eb386ca0b5b4de7a",
+      "outline": "43842b78f7ac21b73329495e7d5920a5d98237fd2bf6cf9f47dd4b35da31660a",
+      "model": "190179eaefb24cd42b859c129885dae090cdde06db198bcb720f9813ea25d9ad",
+      "note": "Long muted pale top with corner missing near rear wall. Green tint dark in aerial",
+      "recheck": {
+        "revision": "lincoln-station",
+        "model": "6ba677aedf98e44913b8cffaca47fe4304ef4ff5cc558da419abe4f012035fb6",
+        "note": "Crosswise pitch and cut back corner at south. Very little green visible in the model."
+      }
     }
   ]
 }

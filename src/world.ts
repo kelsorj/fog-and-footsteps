@@ -1,6 +1,7 @@
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
 import { rankinDrives, rankinRow } from './rankin'
+import { lincolnBuilding, lincolnPaving, lincolnAprons } from './lincoln'
 import { irvingSteps } from './irvingSteps'
 import { gardenPlan, irvingMarket, irvingAprons, irvingCourt, marketTrees, pharmacyLot } from './irvingMarket'
 import { emptyIrvingLot, irvingBuilding, irvingTree } from './irving'
@@ -303,6 +304,7 @@ function groundTexture(
     })
   }
   if (x === -6750 && z === 2000) pharmacyLot(g)
+  if (x === -5500 && z === 2000) lincolnPaving(g)
   if (x === -6500 && z === 2000) irvingCourt(g)
   if (x === -6750 && z === 3500) forecourt(g)
   if ((x === -6750 || x === -6500) && z === 3250) ortegaPaving(g)
@@ -525,6 +527,7 @@ function architecture(
         westLawton(batch, item, near, entry.owned) ??
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
+        lincolnBuilding(batch, item, near, entry.owned) ??
         irvingSteps(batch, item, near, entry.owned) ??
         irvingMarket(batch, item, near, entry.owned) ??
         irvingBuilding(batch, item, near, entry.owned) ??
@@ -1222,6 +1225,7 @@ export class CityWorld {
         if ((x === -7250 || x === -7000) && z === 3000) stationDrives(cut)
         if (x === -6250 && (z === 2750 || z === 3000)) noriega.clearDivider(cut)
         if (x >= -6250 && x <= -6000 && (z === 3000 || z === 3250)) clearOrtegaDivider(cut)
+        if (x === -5500 && z === 2000) lincolnAprons(cut)
         if (x === -6500 && z === 2000) irvingAprons(cut)
         if (x === -6750 && z === 2000) {
           cut([-6681.5, 2119.2], [-6681.9, 2123.7], 1.35)
