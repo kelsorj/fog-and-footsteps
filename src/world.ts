@@ -1,3 +1,4 @@
+import { noriegaCorner, noriegaPaving, stationDrives } from './noriegaCorner'
 import { noriega, onNoriega, noriegaHome, noriegaDrives } from './noriega'
 import { libraryGrade, libraryPaving } from './ortegaLibrary'
 import { driveways } from './ortegaRow'
@@ -281,6 +282,7 @@ function groundTexture(
   }
   if (x === -6750 && z === 3500) forecourt(g)
   if ((x === -6750 || x === -6500) && z === 3250) ortegaPaving(g)
+  if ((x === -7250 || x === -7000) && z === 3000) noriegaPaving(g)
   if (x === -8500 && z === 3000) libraryPaving(g)
   if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
@@ -491,6 +493,7 @@ function architecture(
         taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
         noriegaHome(batch, item, near) ??
+        noriegaCorner(batch, item, near, entry.owned) ??
         ortegaCorner(batch, item, near, entry.owned) ??
         pachecoBuilding(batch, item, near) ??
         quintaraBuilding(batch, item, near) ??
@@ -1110,6 +1113,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if ((x === -7250 || x === -7000) && z === 3000) stationDrives(cut)
         if (x === -6250 && (z === 2750 || z === 3000)) noriega.clearDivider(cut)
         if (x >= -6250 && x <= -6000 && (z === 3000 || z === 3250)) clearOrtegaDivider(cut)
         if (x === -6750 && z === 3500) pachecoCuts(cut)

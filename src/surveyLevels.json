@@ -42,5 +42,10 @@
   "0050300": { "street": "Noriega", "x": -6060.84, "vertices": 6, "height": 11.72 },
   "0051898": { "street": "Noriega", "x": -6068.87, "vertices": 8, "height": 13.28 },
   "0055697": { "street": "Noriega", "x": -6076.83, "vertices": 8, "height": 13.85 },
-  "0046643": { "street": "Noriega", "x": -6084.63, "vertices": 8, "height": 15.3 }
+  "0046643": { "street": "Noriega", "x": -6084.63, "vertices": 8, "height": 15.3 },
+  "0123525": { "street": "Noriega", "x": -7007.32, "vertices": 4, "height": 5.47 },
+  "0158763": { "street": "Noriega", "x": -6994.66, "vertices": 4, "height": 5.48 },
+  "0019629": { "street": "Noriega", "x": -7003.26, "vertices": 6, "height": 4.91 },
+  "0013559": { "street": "Noriega", "x": -7042.61, "vertices": 8, "height": 6.45 },
+  "0173805": { "street": "Noriega", "x": -7026.37, "vertices": 4, "height": 2.51 }
 }

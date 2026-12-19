@@ -99,3 +99,59 @@ test('All 113 eastern Noriega footprints have a roof or usable street comparison
       e.recheck?.revision === 'noriega-1' && e.recheck.model !== e.model).length, 5)
   }
 })
+
+test('The next 14 Noriega segments have usable street or aerial evidence for every building', () => {
+  const { segments } = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
+  const sites = segments.filter((s) => s[1] === 'NORIEGA ST' && +s[0] >= 9651000 && +s[0] <= 9664000)
+  const views = ['aerial-checks', 'visual-audit'].flatMap((file) => read('docs/' + file + '.json').entries)
+  const observed = new Set(views.filter((e) => e.photo && e.model && e.note.trim() && e.finding !== 'obscured')
+    .map((e) => e.segment + '/' + e.id))
+  assert.equal(sites.length, 14)
+  assert.equal(sites.flatMap((s) => s[10]).length, 109)
+  for (const s of sites) for (const [id] of s[10]) assert.ok(observed.has(s[0] + '/' + id), id)
+})
+
+test('24th and Noriega keep pump lanes open across the tile seam and separate the low service roofs', async (t) => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { Batch, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
+  const { noriegaCorner, stationDrives } = await server.ssrLoadModule('/src/noriegaCorner.ts')
+  const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+  const b = new Batch({ at: () => 97.4 }, {})
+  const w = new Wall(b, -7000, 3125, -6990, 3126)
+  const lots = ['-29_12', '-28_12'].flatMap((key) => read('public/world/' + key + '.json').b)
+  const parts = []
+  for (const [id, u, v, height] of [
+    ['0123525', -9, 8, 103.08],
+    ['0158763', 1, -2, 102.79],
+    ['0019629', -11, -5, 102.27],
+    ['0173805', -28, -6, 99.38],
+    ['0013559', -35, 17.9, 103.63],
+  ]) {
+    const lot = lots.find((l) => l.id === id)
+    const near = noriegaCorner(b, lot, true, [])
+    assert.deepEqual(near, noriegaCorner(b, lot, false, []))
+    assert.equal(noriegaCorner(b, { ...lot, p: lot.p.slice(1) }, true, []), undefined)
+    const [x, , z] = w.pt(u, 0, v)
+    assert.ok(Math.abs(measuredRoof(lot, x, z) - height) < 0.01, id)
+    parts.push(...near)
+  }
+  const blocked = (u, v) => {
+    const [x, , z] = w.pt(u, 0, v)
+    return parts.some((part) => part.base < 99.2 && part.top > 97.4 && contains(part.p, x, z))
+  }
+  for (let x = -18; x < 19; x += 0.2) assert.ok(!blocked(x, 8))
+  for (let x = -2; x < 19; x += 0.2) assert.ok(!blocked(x, -5.45))
+  for (let z = 2; z < 28; z += 0.2) {
+    for (const x of [-18, -11.7, -6.4, -1]) assert.ok(!blocked(x, z))
+  }
+  for (const [x, z] of [[-9, 4.35], [-9, 12.55], [1.45, -2.65], [-12, -5], [-35, 7]]) assert.ok(blocked(x, z))
+  const cuts = []
+  stationDrives((a, b, r) => cuts.push([a, b, r]))
+  assert.equal(cuts.length, 4)
+  for (const [[u, v], [x, z], r] of cuts) assert.ok(Math.hypot(x - u, z - v) + 2 * r >= 8)
+})
