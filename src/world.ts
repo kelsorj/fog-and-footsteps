@@ -101,6 +101,7 @@ import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { ulloaBuilding } from './ulloa'
 import { taravalBuilding } from './taraval'
+import { pachecoBuilding } from './pacheco'
 import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
 import { measuredHeight, measuredRoof } from './surveyLevels'
@@ -439,6 +440,7 @@ function architecture(
       ? sloatGarden(batch, near)
       : taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
+        pachecoBuilding(batch, item, near) ??
         quintaraBuilding(batch, item, near) ??
         riveraBuilding(batch, item, near) ??
         riveraCrossStreet(batch, item, near) ??
@@ -919,6 +921,10 @@ export class CityWorld {
                 this.waterfront.keepTree(x, z) &&
                 santiagoTree(key, x, z) &&
                 riveraTree(x, z) &&
+                // The 2016 and 2019 Pacheco views show the trees uphill in the garden.
+                !(x === -5375.6 && z === 4185.8) &&
+                !(x === -5377.3 && z === 4190.3) &&
+                !(x === -5379.7 && z === 4203.4) &&
                 !this.railways.near(x, z) &&
                 // Both the 2016 and 2026 views show the Vicente driveway open here.
                 !(x === -6440 && z === 4874.2) &&
