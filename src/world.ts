@@ -1,3 +1,4 @@
+import { grantBuilding } from './grantAvenue'
 import { fortScott } from './fortScott'
 import { archiveGround, internetArchive } from './internetArchive'
 import { alignPresidioBuses } from './traffic/presidio'
@@ -573,6 +574,7 @@ function architecture(
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
         fortScott(batch, item, near) ??
+        grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
         streetFronts(batch, item, near) ??

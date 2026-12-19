@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**38,683 of 176,347 buildings (21.94%)** have a recorded comparison. 137,664 still need a first look. Street photos show usable detail for 11,543 buildings (6.55%).
+**38,683 of 176,347 buildings (21.94%)** have a recorded comparison. 137,664 still need a first look. Street photos show usable detail for 11,553 buildings (6.55%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,11 +10,11 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 38,683 | 21.94% | 137,664 | 11,543 | 7,218 | 4,325 | 1,277 | 25,863 |
+| Citywide | 176,347 | 38,683 | 21.94% | 137,664 | 11,553 | 7,223 | 4,330 | 1,271 | 25,859 |
 | Bayview Hunters Point | 11,181 | 1,326 | 11.86% | 9,855 | 34 | 29 | 5 | 5 | 1,287 |
 | Bernal Heights | 7,050 | 271 | 3.84% | 6,779 | 19 | 12 | 7 | 1 | 251 |
 | Castro/Upper Market | 4,937 | 278 | 5.63% | 4,659 | 16 | 12 | 4 | 1 | 261 |
-| Chinatown | 1,046 | 1,046 | 100.00% | 0 | 100 | 54 | 46 | 8 | 938 |
+| Chinatown | 1,046 | 1,046 | 100.00% | 0 | 110 | 59 | 51 | 2 | 934 |
 | Excelsior | 10,690 | 900 | 8.42% | 9,790 | 33 | 20 | 13 | 2 | 865 |
 | Financial District/South Beach | 1,225 | 1,225 | 100.00% | 0 | 22 | 19 | 3 | 2 | 1,201 |
 | Glen Park | 3,188 | 181 | 5.68% | 3,007 | 12 | 9 | 3 | 1 | 168 |
@@ -54,6 +54,6 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 1,759 | 12.79% | 11,998 | 744 | 411 | 333 | 195 | 820 |
 | Western Addition | 1,161 | 133 | 11.46% | 1,028 | 89 | 68 | 21 | 1 | 43 |
 
-Across the city, 27,808 buildings have [aerial comparisons](aerial-checks.json), including 1,945 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,880 distinct buildings. They do not increase the coverage count.
+Across the city, 27,808 buildings have [aerial comparisons](aerial-checks.json), including 1,949 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,887 distinct buildings. They do not increase the coverage count.
 
 Regenerate from both logs and the street index with `npm run survey:coverage`.

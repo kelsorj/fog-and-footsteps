@@ -271495,7 +271495,12 @@
       "photo": "ba2cf25d4135a5f4a0bdc544e3c94807991442f67aeb4444003dd6bc7a922e7b",
       "model": "a347a1a752715760960747ea3fdbdde1f3988c314d13d1a714ebad399703f7d5",
       "finding": "mismatch",
-      "note": "A row of apartment windows occupies the brick church front. The steps and pointed stone entrance are missing."
+      "note": "A row of apartment windows occupies the brick church front. The steps and pointed stone entrance are missing.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "e5fc2dfebd19ea884d14f49b108249eedfcd16b01b92b60d205ff6369e236640",
+        "note": "The broad stair, light pointed arch and darker aisle doorways now read separately. The hedge return is simplified."
+      }
     },
     {
       "id": "0003386",
@@ -271523,7 +271528,12 @@
       "photo": "d1c87dab8cd8615895c32226e56d8c762b4be08353c62c6b2335b61e47e456cc",
       "model": "3f6efcf8025e54d6c096bdfc47c9e1d8cdb81fb4f6e9525fcd1f1af2e923ed5a",
       "finding": "mismatch",
-      "note": "The multicolored corner with projecting eaves facing the tracks has flat tan walls in the game."
+      "note": "The multicolored corner with projecting eaves facing the tracks has flat tan walls in the game.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "de361217eb476d5df3817de92ee6b269fc69f8e27835efb4be1d2417d55d8425",
+        "note": "The tower rises at the corner again. A projecting cornice now wraps the street above the shop windows. The game slope looks steeper."
+      }
     },
     {
       "id": "0008179",
@@ -271551,7 +271561,12 @@
       "photo": "6eabcc800dd6b4e73fbf494896b8c8fb3bb45c79e31b9d9beea4b6cf3ff49878",
       "model": "efefa85f43b3156804966c7c63ec8871f761899c961bb5d3e148610db8f2c600",
       "finding": "mismatch",
-      "note": "The Canton Bazaar canopy above two display bays is replaced by a close shot of different sale lettering."
+      "note": "The Canton Bazaar canopy above two display bays is replaced by a close shot of different sale lettering.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "c48d822a4f19a6d063e361d93d639775ce1bc99633b411d549a28d9a6bfe92f5",
+        "note": "The lettered fascia, three upper groups and two displays frame a center door. The model lacks the subheading and has a more regular display."
+      }
     },
     {
       "id": "0016910",
@@ -271621,7 +271636,12 @@
       "photo": "40325fbdff34467f06a8775056a54dca1da8c439eba6bff9d5d13cd85fd2d85d",
       "model": "f4c953b620f169840a13f9ea21c9ff941c67f91668f9b9cefaefd8eeb110c24e",
       "finding": "mismatch",
-      "note": "The game surface shows the opposite buildings and road bent across a dark recess."
+      "note": "The game surface shows the opposite buildings and road bent across a dark recess.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "e5e441b645c5648a9bc16393dc2b09a8680bfd2f67eda10dcb46cecff1fdc4fe",
+        "note": "The recessed shop and green hood face Sacramento, with black escape stairs above. The plain section beneath the stairs lacks the service door."
+      }
     },
     {
       "id": "0106215",
@@ -271761,7 +271781,12 @@
       "photo": "ef7a7cfaeac81087d0acb333084d3e77534e079618517eea6be2509a3602cfd6",
       "model": "d6713cf17b7c3393f6582bc8d507e4352ad107eee040e55ea9785705835243bc",
       "finding": "mismatch",
-      "note": "The tiled roof with raised ends above the recessed columned entrance is flat and white in the model."
+      "note": "The tiled roof with raised ends above the recessed columned entrance is flat and white in the model.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "7c2667778a45150ebc0c2b98ab3065a8c2b22f8c82fd02e656fd374adb417f10",
+        "note": "The tile canopy on four columns spans the recessed entrance. The sides are simplified as slats and the adjacent shop has a different awning."
+      }
     },
     {
       "id": "0139213",
@@ -271929,7 +271954,12 @@
       "photo": "892212176eb7834d724481ee02b24b0ca7933a865a343f88e8890477addd86d3",
       "model": "4aeaf9f63a41ef8b7291088bb5c657655a26a8bf3d8e9d73386d6cb166c99d40",
       "finding": "mismatch",
-      "note": "A green curled tile canopy over the Sun Sing entrance is missing from the brown windowed frontage."
+      "note": "A green curled tile canopy over the Sun Sing entrance is missing from the brown windowed frontage.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "5c812514075b6dcfc68a0f86d2c9a67c5e0db4c100fb9c695c17950a7f164918",
+        "note": "The curved marquee and name panel appear at the bakery boundary. The crop is offset and the game still has glazing instead of the graphic below."
+      }
     },
     {
       "id": "0020606",
@@ -271943,7 +271973,12 @@
       "photo": "198180d747b3ae2f6f10a6b9ab1742198bb61702596280f01ff65d42e2bab547",
       "model": "1f49a5f622aa138fcbc4c8ccd327e3180af7dd1f4d839abe83f95d0edb9fe5c8",
       "finding": "mismatch",
-      "note": "The projecting white canopy with lights and inset doors at 1040 has been replaced with a narrow passage between two buildings."
+      "note": "The projecting white canopy with lights and inset doors at 1040 has been replaced with a narrow passage between two buildings.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "e365a4ba0123207b0c6523338175d9a2dfe98e1bc95d03280b0c1e6d14a758ae",
+        "note": "The model now has 1040 above dark doors under a broad projecting cover. The ATM and the tile on the piers are missing."
+      }
     },
     {
       "id": "0031351",
@@ -272909,7 +272944,12 @@
       "photo": "2e9f37a06808b4ab4d08b3f6be99662329b742854c0af6cb450806b538fed748",
       "model": "871e139aff33a33f2b8b5df5e7355fe05808a63b1ee8156b78ce50b9914b944e",
       "finding": "mismatch",
-      "note": "A short flight with railings and lanterns flanks an inset church door. The model places ordinary windows across it."
+      "note": "A short flight with railings and lanterns flanks an inset church door. The model places ordinary windows across it.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "52ce033afc073eba0c7b71c334e1ffa6e9a1c5900187f16cf2aea85a052908d8",
+        "note": "The two lamps and thin rails flank the center flight. The game camera is set farther back, so the decorative surround is difficult to compare."
+      }
     },
     {
       "id": "0007662",
@@ -272923,7 +272963,12 @@
       "photo": "ffc3aed1b1d202e5dd041e3bddc93f6db63f3f94d478adcb05ec195224d1ddc6",
       "model": "02b58711bfd1a774161959742deec08721276570c9089f1cef7af8f1b6c97c3f",
       "finding": "mismatch",
-      "note": "The corner shows external stairs and an overhanging red ledge. Neither projects on the tan modeled wall."
+      "note": "The corner shows external stairs and an overhanging red ledge. Neither projects on the tan modeled wall.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "cde6ae2a5cc855b8b163dd950a2c46f983e6641e764190a25b99b3cc89d82fd1",
+        "note": "The restaurant sign, outside steps and red awning now sit on the California side. The vertical panel has only partial lettering."
+      }
     },
     {
       "id": "0009764",
@@ -272937,7 +272982,12 @@
       "photo": "ed6d48c9bddf748e63a3fc23e537bf33adc3864e737651a20cd0711ec9802af6",
       "model": "72653ff8b68a928516cb917a9e9207b0218ebe737312e8e28a4e9fdddfc6c29d",
       "finding": "obscured",
-      "note": "The render is black while the street view shows multiple businesses across parked cars."
+      "note": "The render is black while the street view shows multiple businesses across parked cars.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "72653ff8b68a928516cb917a9e9207b0218ebe737312e8e28a4e9fdddfc6c29d",
+        "note": "The game camera is still blocked. No street comparison possible at this angle."
+      }
     },
     {
       "id": "0015951",
@@ -272951,7 +273001,12 @@
       "photo": "9fcc449161637f378757de7bb34dbbf89c149c29fc220f8003b342c001e49069",
       "model": "ccb2ef2737d6d9d28fb0d248ccbef067c178470a96d4c8241dcb18e76f9c3ad7",
       "finding": "mismatch",
-      "note": "The wide eave has a ridge with raised tile ends. The game shows a flat narrow ledge."
+      "note": "The wide eave has a ridge with raised tile ends. The game shows a flat narrow ledge.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "dab0097df00222f458351f154ceb81cda6fe6f49f9e7c6c0f8fb86e9d1e5c404",
+        "note": "The lantern strings pass above the low central roof. The street view has deeper shadows behind the posts and a denser roof profile."
+      }
     },
     {
       "id": "0017424",
@@ -272965,7 +273020,12 @@
       "photo": "e7caca399db2ffa66d4f27224a3975a53d487f182c4ed123b9dd23c2dc8d906c",
       "model": "8eb7b9b8eed7b964ca0308a550a66003af40ee091200111bb7c5e94861dceab0",
       "finding": "partial",
-      "note": "A neighboring bakery dominates this view with just the end of the green eave at the left."
+      "note": "A neighboring bakery dominates this view with just the end of the green eave at the left.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "07dd6e941cc9eecb9bff81a8f51d38a0419bafd9c51f6d85c1c16b8ffb18af03",
+        "note": "The bakery grille and shop name are in place. The gold fascia lacks the left characters and neighboring green sign."
+      }
     },
     {
       "id": "0009711",
@@ -272979,7 +273039,12 @@
       "photo": "84bd8c5812396adee373b3a26f3f34f492e04ce3eef31bd08dc2c94b879d4abc",
       "model": "c6f3e86da2d4341b2a21a0c1957c761da3fca93e5c2fe0a369bef2bdbbbba30a",
       "finding": "partial",
-      "note": "An outdoor structure blocks most of the shop. The canopy can only be seen between its posts."
+      "note": "An outdoor structure blocks most of the shop. The canopy can only be seen between its posts.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "6434953e3fad88ab7b8b9f4c9d046e62b6704d62a994dc37cac0550946cf7a23",
+        "note": "The projecting sign and upper rail are now visible. The sidewalk dining structure in the foreground of the photo is absent."
+      }
     },
     {
       "id": "0020606",
@@ -272993,7 +273058,12 @@
       "photo": "c3656e6934c94febcfeea40f60ca4789369266660feb5c7cda6fb9366784a036",
       "model": "66c8787e6ea5d64252f7f3bee5230daa97477e2e5858325761a25b83de52603d",
       "finding": "partial",
-      "note": "The camera centers the tea shop beside the beige tile wall. Only a corner of that wall is in view."
+      "note": "The camera centers the tea shop beside the beige tile wall. Only a corner of that wall is in view.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "5c83da2aa458f3d1bcd049afa8b417db4e7c04e7417068f8f6b9335fbcc1ed33",
+        "note": "The blue bank panel and the neighboring doorway meet at the lot line. The game lacks the tea shop sign."
+      }
     },
     {
       "id": "0002205",
@@ -273007,7 +273077,12 @@
       "photo": "4017bd0c842637d191dcd0a61d8788aaa900163520162410503b80295e7ba406",
       "model": "917c85f65c50a4a874dd2154378c98513f468b180b570ba5a8e089be922fcd6b",
       "finding": "partial",
-      "note": "Two large trees screen the brick side of the church on Grant. A decorative lantern post is visible against the foliage."
+      "note": "Two large trees screen the brick side of the church on Grant. A decorative lantern post is visible against the foliage.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "2ef6256b523a9d0f23e873396579fd0fa8e10cbc209cb8f04aa6c6c395bdcc3f",
+        "note": "Tree crowns still hide much of the west aisle. The low windows, brick buttresses and lantern string are visible in the model."
+      }
     },
     {
       "id": "0007662",
@@ -273021,7 +273096,12 @@
       "photo": "70b350b14e5502fc08a6ff699c08e6f775ed9b42cc6764c09fbef4fdf8121c9d",
       "model": "70589a3464805c67bcd07daea7f907e351ce5bd10f25a3b00f7e1600c4fad020",
       "finding": "mismatch",
-      "note": "Projecting stair flights and the red roof over the south elevation are absent on the plain brown block."
+      "note": "Projecting stair flights and the red roof over the south elevation are absent on the plain brown block.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "21ce4d9c8794caa0ac04d561c6890972cb3b5ceb55388ac54c817234a83ec886",
+        "note": "The long balcony and red hood line up along the hill. The ground floor still looks darker and more continuous than the street view."
+      }
     },
     {
       "id": "0009764",
@@ -273035,7 +273115,12 @@
       "photo": "06dc9f224e5d898cecb38a66281488c95e6496b0e952a2db2f340b5d54113c44",
       "model": "f513a285f97c86bf916fb6e1bbf359a831ce54a8161291f962fb9bfb87f57ae0",
       "finding": "mismatch",
-      "note": "The turquoise storefront and awnings with rounded upper windows become continuous apartment windows."
+      "note": "The turquoise storefront and awnings with rounded upper windows become continuous apartment windows.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "e8dda3b661144cb8f6960dbd0d96aba4dea4cfdf772e0687d396c0d9aefec51d",
+        "note": "Four pale curved hoods and a railing now sit above the teal restaurant sign. The game has less street furniture and simpler shop glazing."
+      }
     },
     {
       "id": "0015951",
@@ -273049,7 +273134,12 @@
       "photo": "2834312c744bc88344d0114636a33312734bb5eca91e5697d6bc0a45a67e2c6e",
       "model": "c38ae2aef4fd2b0f74fe5ac3cbe19ff94579a5af5a7f828ac7d73987e6eae803",
       "finding": "mismatch",
-      "note": "The paired support columns are visible but the raised ends and warm rows of roof tile are missing."
+      "note": "The paired support columns are visible but the raised ends and warm rows of roof tile are missing.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "df8332468ca713abeef0c688025c7b67e8752042d2789535415c7fee81427b02",
+        "note": "The exposed posts and stair-step brackets are now present. The rear glass is too uniform and the low planters are absent."
+      }
     },
     {
       "id": "0017424",
@@ -273063,7 +273153,12 @@
       "photo": "06f7e4ac0336597b6089ce274734fbfb2bdbc405fea9d04f0b962420141935d8",
       "model": "911e6359578be6d8efd00a7ba32b34e76b45acaa9b8de13ff1a8da74c41e5e4b",
       "finding": "partial",
-      "note": "A parked car hides the lower level and the curled canopy starts near the edge of this frame."
+      "note": "A parked car hides the lower level and the curled canopy starts near the edge of this frame.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "f7254c38c1056d5a7ed8c781ce4e7a5305ea94054831f316e6eee125439df29e",
+        "note": "The angular end of the canopy projects onto the left shopfront. The broad shutter underneath the high windows remains separate panes."
+      }
     },
     {
       "id": "0009711",
@@ -273077,7 +273172,12 @@
       "photo": "7b36f69ca75a3def5e18f65e833045a44638ae7d0c4932528029ca507adf2770",
       "model": "dc2861ccdfa245bb6b5a639791b56bfcbf85f24efa28e6a06d7377b731e11eac",
       "finding": "partial",
-      "note": "The camera is close to a display full of merchandise and the wall has a shop photo. The fascia is out of frame."
+      "note": "The camera is close to a display full of merchandise and the wall has a shop photo. The fascia is out of frame.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "7d9b5603ea8e4d1b63675b8afbe5cd54b2e32ae5b535ec2e9a07e51ec736e964",
+        "note": "There are two merchandise displays flanking the entrance. The closed doors do not show the depth of the open shop."
+      }
     },
     {
       "id": "0020606",
@@ -273091,7 +273191,12 @@
       "photo": "642c8023a721c17e1f0a04eabb665704f564355c3e8fa5dc3994004b3177efe1",
       "model": "74af9b8b2807200f789a28409a7342c060164f0e27a289c81baa0d595e888370",
       "finding": "mismatch",
-      "note": "The long canopy above the recessed strip of doors is replaced by a gap between identical residential walls."
+      "note": "The long canopy above the recessed strip of doors is replaced by a gap between identical residential walls.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "7e676689d0af327ce857924b0abb65cf1062c282878fedca17170c2597bed6cd",
+        "note": "The tile canopy and matching blue panels are recognizable. The opening beside the bank should have a deeper awning."
+      }
     },
     {
       "id": "0002205",
@@ -273105,7 +273210,12 @@
       "photo": "d48d50d94c6b02a95a2ffade08d701306a58d88b4a3fb1ef7c1565396d8e7172",
       "model": "4a5c85388baed9243362bcd0e4d820bb18718a7d6bd4b244b179bdd7f2f79b95",
       "finding": "mismatch",
-      "note": "The stepped entrance, metal lamps and hedge at the foot of the brick wall are absent."
+      "note": "The stepped entrance, metal lamps and hedge at the foot of the brick wall are absent.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "88b12831334a2e4b5453d1e605d12790f89e77fef424625cd6fe13dcafd21d1e",
+        "note": "The west hedge and left entrance frame the central steps. The model omits the deeper leaf pattern and planter on the jamb."
+      }
     },
     {
       "id": "0007662",
@@ -273119,7 +273229,12 @@
       "photo": "f17b8d5e09a1b415508f4780b96bff408b1685b168ef5366736cf13ffd34aa4b",
       "model": "5da7e9208340e46fb373ed94e6297a27a6ee298790ee83e14c6b75d846a5f606",
       "finding": "mismatch",
-      "note": "A tall turquoise and gold tower with overhanging eaves turns into a flat tan corner above the intersection."
+      "note": "A tall turquoise and gold tower with overhanging eaves turns into a flat tan corner above the intersection.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "4f786ad772f465a03fb1e905a00d60209632e17080ed14261e3d64493fb9dccf",
+        "note": "The upper turquoise surrounds and discs are visible from the church side. No sidewalk display stands or pole banners in this model."
+      }
     },
     {
       "id": "0009764",
@@ -273133,7 +273248,12 @@
       "photo": "708766891e116d52b0c38cdc2f287da1d32926cde826b1cb188afdf4122bb40c",
       "model": "6974bc05d5fd337eb7b6ad76f70dd922deec4c1aa10fb01b32f5a3ffe31c477f",
       "finding": "mismatch",
-      "note": "A picture of the opposite buildings is stretched across a dark surface in place of the awnings and shallow bays."
+      "note": "A picture of the opposite buildings is stretched across a dark surface in place of the awnings and shallow bays.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "4f0ac2b76cf6807d32bb806dc3f0e19a977e05c591faeba2d99fd35e1dad7473",
+        "note": "The side balcony continues over the entrance. The steelwork near the rear opening and the grade change are simplified."
+      }
     },
     {
       "id": "0015951",
@@ -273147,7 +273267,12 @@
       "photo": "eac119f4fde7177a0f63cc17d13a29fc5b3cbb24556261c129579a78fbf779e7",
       "model": "ea967fbf59b23123696819316b319917b6d9623746ffa0f42b7b61c02da0b468",
       "finding": "partial",
-      "note": "The side of the roof and columns are visible. The oblique angle hides most of the entrance."
+      "note": "The side of the roof and columns are visible. The oblique angle hides most of the entrance.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "6bd130efbfc212005cd843b5b10710fad1e89d09472a7267824d13f6ba49a6a5",
+        "note": "Oblique view catches the projecting tile edge and end posts. Neighboring overhangs and banners remain unresolved."
+      }
     },
     {
       "id": "0017424",
@@ -273161,7 +273286,12 @@
       "photo": "1a2ae21fedb45249200e77479eeb809dd5ae7d3ef1df665a0223465506d1af27",
       "model": "379714619442407f902641ec94e416914fa82d231b98aef7b3cfd8da488e853c",
       "finding": "partial",
-      "note": "The camera favors the green storefront alongside the two shops. The upper row is seen obliquely."
+      "note": "The camera favors the green storefront alongside the two shops. The upper row is seen obliquely.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "b48ada3c4428177f6c3634dd691dcc19d45e264a72d0c94bd4022ad88ec691cd",
+        "note": "The bakery appears left of its plain neighbor in the game. The model omits the blade sign and the green storefront farther along."
+      }
     },
     {
       "id": "0009711",
@@ -273175,7 +273305,12 @@
       "photo": "a3fc05cc85fe621ccd08d1c7f1c75903af0927cdd3c2fc8980beae03c419cc52",
       "model": "28869307232c7a327ec6aa113852d10be8c81f6f3c3c829a6e475dd4d771fda8",
       "finding": "obscured",
-      "note": "A pole and the model wall fill the near view. The photo looks down a covered sidewalk."
+      "note": "A pole and the model wall fill the near view. The photo looks down a covered sidewalk.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "072e26654fb9232a78732a804553e4c051ff8ee817c0c5314942b2f3a3df5191",
+        "note": "The game camera clips the end wall and cannot confirm the display along the sidewalk."
+      }
     },
     {
       "id": "0020606",
@@ -273189,7 +273324,516 @@
       "photo": "2ab482d4026d0d89334cf3bb930011d62c7de4bdf89290e3956e9178414ea3a7",
       "model": "2b017829dc2668a220c9d9a79e6347a1fc5bfa2bbfa9d21af75b31013a9229c1",
       "finding": "mismatch",
-      "note": "The low canopy is missing beyond the tea store. The game shows small flat windows on both sides of a gap."
+      "note": "The low canopy is missing beyond the tea store. The game shows small flat windows on both sides of a gap.",
+      "recheck": {
+        "revision": "grant-avenue-v1",
+        "model": "fbd0b4caf506ee42e4931707b1b5a9e30e891493b89c7c2896bb99f183075d11",
+        "note": "The blue panel appears beyond the neighboring wall at the same end of the bank. The corner lamp and orange fascia next door are missing."
+      }
+    },
+    {
+      "id": "0144507",
+      "segment": "6397000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2022-06-09",
+      "source": "386fc0563100c7fb0e4ec1ae1bc78dd72d7e3e44b6297b91e3ff8ee18a5e85fa",
+      "yaw": -3.0876212,
+      "photo": "b2717cb195ce8396d43b68d5fdc535497f45e3e3d0a757fba92acb00c57fdc9b",
+      "model": "13c912abcae7f5a8232c6eb46a2be563823a8fa9ede89f8ade4ad6549d466e43",
+      "finding": "mismatch",
+      "note": "A large green crest stands over a wide divided grille in the photo. The brown model shows a single door."
+    },
+    {
+      "id": "0017122",
+      "segment": "6398000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2022-06-09",
+      "source": "fb9a4df3d1c8b9e61f43c765692507457a5b1fe7065b9b5c2846fa9687a1bde9",
+      "yaw": 2.103628,
+      "photo": "f5bbeec5eef8ed577e7168ba197db3502b59ea00eb36f79e1d15c918777dc51f",
+      "model": "636fe3a81f8b6059de426657979239076f1165c82f20f0bc1c1d118d0940386e",
+      "finding": "partial",
+      "note": "The view looks past parked cars to a vertical red shop sign and a row of awnings with no clear separation."
+    },
+    {
+      "id": "0112587",
+      "segment": "6399000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2022-06-09",
+      "source": "1279c7c7c52dcd6efaac555c105deafff00b1a311b365b0fdd2cf108ad47b36c",
+      "yaw": 0.2967286,
+      "photo": "4f81e069537a2a6953e21c780998e2cab8b8c74dd93b8dfd6d9da476fdf542ec",
+      "model": "e11e39e379ba1281407ce55b1c732df63c61d88bf0718c2c183702c21ca3d40d",
+      "finding": "mismatch",
+      "note": "The little red sloped hood next to an overhead door is missing. The game shows matching upper and lower window groups."
+    },
+    {
+      "id": "0003537",
+      "segment": "12210000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-23",
+      "source": "74cdfbc3d19b534c8f85351d3bae441c57a93c23438f07aae39416e866fcaf5e",
+      "yaw": -3.1200925,
+      "photo": "04f4625cb9beecd03d5991d1c8363fb51b5e3f272c893b48a3258bd7d8d5d959",
+      "model": "9b27f7e9a6d067b37817c54e36e1f3ea00abf1218be26a33c730e911b1943c7c",
+      "finding": "mismatch",
+      "note": "White entrance overhang below a red wall becomes a flush line of four dark panels."
+    },
+    {
+      "id": "0007607",
+      "segment": "6393000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-12-10",
+      "source": "c62b952d087eb2bde2e3517f615e18e809b255d102510c8ee87c9c23819d1736",
+      "yaw": 1.0138929,
+      "photo": "313f583e7fbb204b7f38557f7ebf1d673c7c224afcac1b07e940f71d23cfe21f",
+      "model": "379f21364c5f87cf10f56788d3a6d916fdbe19b6783765c3ef22b33b53bce8ef",
+      "finding": "partial",
+      "note": "The corner has a recessed shop under a curved sign. The game camera looks past a large black surface."
+    },
+    {
+      "id": "0011452",
+      "segment": "6395000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-10-22",
+      "source": "f5587497a17dd3ba34bda0a92382e00f921e7b4e747d03bb23f7e0d8f9f3e3d7",
+      "yaw": -0.1478884,
+      "photo": "6310fa22c1def0fabeb869b4fb231baec4a8d6b71945a82a25dd0dfdfac9e2d3",
+      "model": "c4b01866bb5cb7a7e911b09400f2f7702c44fbaf6a4a9650a839fb5b7107ae2c",
+      "finding": "partial",
+      "note": "There is an exterior stair and yellow sign between shop openings but the rendered view centers a different store."
+    },
+    {
+      "id": "0004042",
+      "segment": "6395000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2021-08-11",
+      "source": "a1e269e91f2808e52cdd77554fd7fd89a242a09d82b2295848b5f32ebac0915b",
+      "yaw": -0.1355187,
+      "photo": "899868011a0b6f90f950ffc06cbd49cbdf3b21580f8e84a42ccfaab54644c871",
+      "model": "b1da092d2caf0b6677477cff285b3f0fc8e20a410420ec867db158a1b1d3cf41",
+      "finding": "partial",
+      "note": "The two side bays frame a dark entrance in both views. The upper wall is outside the photo."
+    },
+    {
+      "id": "0012067",
+      "segment": "6397000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2021-08-11",
+      "source": "cece1166b84b87b2967ce32da38f5ee4f1f111cd1ac0d80213bdcd9bb9b7542c",
+      "yaw": -0.6964784,
+      "photo": "e684ffbda206463cd670cc2f32519f23bb5e4c9dcd421e3041a06d161ee39884",
+      "model": "5db2c090cdaf743053f577f20f5819009caf21b8b6d420fe1541892ef85dfb26",
+      "finding": "mismatch",
+      "note": "A broad blue awning below a long green cornice is absent on the reddish brick elevation."
+    },
+    {
+      "id": "0019061",
+      "segment": "12203000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-23",
+      "source": "0efa5a22b91d574ea44b811fcbaf7925a1314c0034ab87e7cb79d3023f17ab11",
+      "yaw": 0.0288509,
+      "photo": "d779a9cddafc431eaea89278f47904b5d69457981bb02a79e9203c2b32ce93a2",
+      "model": "e0120e26f144c59ef9d0b78e6e33cc692092ed18f8b333df3bbb8cd67e62661d",
+      "finding": "obscured",
+      "note": "A red tunnel wall fills the view. The corresponding surface building is invisible."
+    },
+    {
+      "id": "0019749",
+      "segment": "12203000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2024-10-28",
+      "source": "85bd6fb71657cfb2307166f2a50fb3b3b40c52d10a651cc60782a1e7cdd6580d",
+      "yaw": 0.6873821,
+      "photo": "3bba7e678eab6b684e0eb3d6c2164d36ba7b67cfee2490a3e2d9bbf72e0e65cd",
+      "model": "e8b9eaa56672348520e5b9454d6f65bb8b6724f9cd0c3f599e2385cf39a1df92",
+      "finding": "obscured",
+      "note": "The camera looks up the stairs from the tunnel while the model shows a steep street and roofs."
+    },
+    {
+      "id": "0012855",
+      "segment": "12207000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2025-08-23",
+      "source": "b0cb259bdf533737d3205f2d3c44f96d13666c5d6cc0c6d1e58cae8e824d7813",
+      "yaw": -2.5274308,
+      "photo": "c7531014491055ef369d96afc23eb4f1661f7f8b96b83dca8bb03642a1146a6f",
+      "model": "462462bf1a18582b024c4bcdb6e9630ac93601b5a1f3c6d2930c8cfcc4229c41",
+      "finding": "partial",
+      "note": "A truck hides the entrance. Light brick window surrounds above a dark horizontal sign are visible."
+    },
+    {
+      "id": "0155307",
+      "segment": "13464000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2022-05-09",
+      "source": "fdfe52e1114dba2229cf8a8001ffbbc61d05caf38ff11d6a94fae9bf5a6f4fab",
+      "yaw": -0.5038689,
+      "photo": "1a6705cd4b38eab5ef0567301eb75a3e8d5c7ad26b566837f3c1a881f6ba4ec8",
+      "model": "e543d82a35cb61a4dcaec655929e07f6a8bec92018b977124deb3eea79605c74",
+      "finding": "obscured",
+      "note": "The camera looks diagonally up the street and barely captures the wall on its side of the road."
+    },
+    {
+      "id": "0144507",
+      "segment": "6397000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2021-08-11",
+      "source": "d49cfb45a01091a1856c98ec27cced235519dce93115227fb6773913a8a712b4",
+      "yaw": -2.1683516,
+      "photo": "6e6f7e46661be1c9d9fa7747601443b635c80514a2a38c72f20c27309bd9c3f8",
+      "model": "7cb2c4558b82ff3e998dc4006b214cdd399d5658850516796ccbff61476245b4",
+      "finding": "mismatch",
+      "note": "The green sign and long white canopy project over a row of shops. The model has plain stucco and a short narrow door."
+    },
+    {
+      "id": "0017122",
+      "segment": "6398000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2022-06-09",
+      "source": "bd8c713dfe8b7e84b1605bf7f10416bacfba4b572d9c5949c31877d91f1c9cd0",
+      "yaw": 1.8756148,
+      "photo": "787d28e7038197d71de5a822c069782e1647d8afa58bc1fd3e442ff9cfe75c65",
+      "model": "5410cf392b62e1a52f58a4feff33ffaeb0e0cf3f3a09977f8174efa3d7d8265e",
+      "finding": "partial",
+      "note": "Cars limit the view to a small red vertical sign and a yellow canopy beyond the near shop."
+    },
+    {
+      "id": "0112587",
+      "segment": "6399000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2022-06-09",
+      "source": "704584e99e96aba98f9f15640167df8f9ed02a59ec62c91065d2ac2ecb52a5b2",
+      "yaw": 1.0631643,
+      "photo": "f6ccf6750db282f45276cc8bce695c069783eb955fd3de256b30e6919eca9dda",
+      "model": "72cd16203bb0c41970b324269c5050b8357718a98fb7bdc896028f90758256e0",
+      "finding": "mismatch",
+      "note": "The band with gold characters and red canopy has been replaced by two windows without a shop below."
+    },
+    {
+      "id": "0003537",
+      "segment": "12210000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-23",
+      "source": "088cae8f8e9cab2379b320f14ec85b17ab40fd47209a5d22e5f0d51a95b7d834",
+      "yaw": -3.1223002,
+      "photo": "b27038ded4c0acc93c60e21b5d023bcadb2c9a7934181485a5d395c85ddd0743",
+      "model": "c142cfe6aa6cd8baf949531a0cde47604f13742a21aa8036f303ec1579b0aca1",
+      "finding": "mismatch",
+      "note": "The marquee over the market and red and white store signs have become a regular dark blue strip."
+    },
+    {
+      "id": "0007607",
+      "segment": "6393000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-12-10",
+      "source": "3d827f793f2d5d7a9bc7631ab819ef1032a985144277ecce6f7b1e1dce8ddaa5",
+      "yaw": -1.9772737,
+      "photo": "2113006ceb164b6b830f7570c6909870512c47eae098f9ab7dd127f08a8702ab",
+      "model": "1dc6fdf666b1a651bc673cb7eec3cdded0913765eec780dd6b60c82cd3e042bd",
+      "finding": "partial",
+      "note": "The projecting bookshop sign is legible in the photo but only a thin slice of the wall is visible in the game."
+    },
+    {
+      "id": "0011452",
+      "segment": "6395000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-10-22",
+      "source": "3feb87f734b21a155847dd1b51b41f91a36861376bb4c845cac24811c1dc5160",
+      "yaw": -0.7662552,
+      "photo": "cb4886834527bc5da4e14e696d9a30932074957ebdc72fe89a743fc179cd9add",
+      "model": "ad141537deca1a1bb53f4bf49c00187e49f20c20c13fa429a40746ee75a1b276",
+      "finding": "partial",
+      "note": "The metal folding gate corresponds at a steep angle. Only a small part of the storefront is in frame."
+    },
+    {
+      "id": "0004042",
+      "segment": "6395000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2024-12-10",
+      "source": "487b1152c8ab9789fffe4e5312aa0afb7deddcdac87886ecd25e1c183f68ed8f",
+      "yaw": 0.4380947,
+      "photo": "a8876e68cd50bf90a3599c885e9914d42514516c889bbf6a73b1ec88f16d8f8e",
+      "model": "a3ea8ef0c4fe53b0e61b29c7496e07f4207c3e28daf1d4652e21e40a006276a6",
+      "finding": "partial",
+      "note": "The street image centers a double glass door and a junction box. Their position relative to the adjacent window is uncertain."
+    },
+    {
+      "id": "0012067",
+      "segment": "6397000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2021-08-11",
+      "source": "fd03d183ae065b346a8acbd40d119e7672973dbbca19c7d95452daceac089287",
+      "yaw": -0.030453,
+      "photo": "8a195c2156c5241327f3cbf6f8fb92372977aed2a4c4375fe1ba3b7298bff2cc",
+      "model": "a3698a1f6864b2b53547c68a021877f54b66843f1ce853c9d2d048f2d8c140a6",
+      "finding": "mismatch",
+      "note": "A blue and red canopy with wide inset bank doors is replaced by brickwork and a narrow apartment entrance."
+    },
+    {
+      "id": "0019061",
+      "segment": "12203000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-23",
+      "source": "757ae4d9fb1c214d405dc386167561262e205488df8a4a66b10133d11d2f14e5",
+      "yaw": 0.1793241,
+      "photo": "abaee346cc32d0862f1e733d86df6248e472b123004d6a81a0bb906e4e584db1",
+      "model": "8a954f56510252a0b9e05e8c77756707b58dd0ba164c00f3c01bc9c07f9c2047",
+      "finding": "obscured",
+      "note": "The camera is aimed at the illuminated Chinatown lettering inside the tunnel."
+    },
+    {
+      "id": "0019749",
+      "segment": "12203000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-07-15",
+      "source": "80e8690a21e8b3895b349d78efa926bfabea1a52a9aa2a0594263011cc004a17",
+      "yaw": 0.4568331,
+      "photo": "883d8b0b9f12b654ba0fc1457460de3541b70b08e89500ad970bd25311e1f185",
+      "model": "446410ffc63a1848a0dc29640ca1e53269484aa80d6d65cbdbd29df9ee0ef5ae",
+      "finding": "obscured",
+      "note": "A bus and tunnel arch appear. The surface model is above the photo position."
+    },
+    {
+      "id": "0012855",
+      "segment": "12207000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2025-08-23",
+      "source": "e73fb273d8e4494cefdd6493c0ed6839dc1f4fb16612bc6234674102c498c7c0",
+      "yaw": 2.6103544,
+      "photo": "ef0aa93b7f4a25a6c42e45a6edcc7010d4d67bce173de3c955bc1cca76f0f091",
+      "model": "ecc49c025f00042bb5073babdfddf9d420f5bf0b9446e7ef3460af09c0c815c7",
+      "finding": "partial",
+      "note": "A delivery vehicle obscures the ground floor. A cornice and vertical pairs of dark windows show above the van."
+    },
+    {
+      "id": "0155307",
+      "segment": "13464000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2022-05-09",
+      "source": "7f0f2262e591d7d7a324950ed0831d7ec19c3ad2b401174acc92e95d4c9696dd",
+      "yaw": 1.5914885,
+      "photo": "53a28c28b31d612d098b1a03f59337f5fb174088be40f0aec2cb5665fa6112b1",
+      "model": "a80efdfb312b7c4fe1be0cb5abbe3106827b7f378e6f3a888e6002212dc4dd7c",
+      "finding": "obscured",
+      "note": "The in-game camera sits against a wall while the reference looks toward the tiered roof across California."
+    },
+    {
+      "id": "0144507",
+      "segment": "6397000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2021-08-11",
+      "source": "14373c7f1c373951a329aab3c9f8f30b6bfab69802d4f1b7c6c0de60962006b4",
+      "yaw": 2.1496204,
+      "photo": "cddad20918e5c41076d84f170058a7c1f62dbf78bd3092ffa66d24d1f34b311d",
+      "model": "822fbb05d2f7f8d3c585c910f0f23beb2332a0d315aa5a0647888f48d3cf4b28",
+      "finding": "partial",
+      "note": "The adjoining bakery sign is visible at right. The angled view clips the crest over the gates."
+    },
+    {
+      "id": "0017122",
+      "segment": "6398000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2022-06-09",
+      "source": "429d254dd8f21bddc513f1ddfcb814a156957d859ac3fd412b954ddda82c0a8e",
+      "yaw": 1.7908653,
+      "photo": "4f9a9a55160126c61eb8dd6531bd9390ea7ee0cc0f513cf8247b003deb52b855",
+      "model": "6861bff9069f4319ddc10944c44fe36aad241465a990456adf683b6d972e28f7",
+      "finding": "partial",
+      "note": "The sign lies beyond the large white neighboring canopy and the cars. The target doorway cannot be seen."
+    },
+    {
+      "id": "0112587",
+      "segment": "6399000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2021-08-11",
+      "source": "05774d30aeb06e7a625c5e7952f96e78141648082862f151d041c57698f937bf",
+      "yaw": -0.9820077,
+      "photo": "aa7bd67749f5c6357a65af8b02acc4bd30d832a78e690ddd85ebf01a40eeb94c",
+      "model": "5a9ceae0f942a5ea8874fbc16cbdb858475ba4ebb989fa348c77bf8c42aabea5",
+      "finding": "partial",
+      "note": "The cross street view shows the edge of an overhead door beside a yellow shop. The wall axis is uncertain."
+    },
+    {
+      "id": "0003537",
+      "segment": "12210000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-23",
+      "source": "77fab7d1b66aed313ea96ab054d59da7f171c950b8ae37cca140e57b42eef3bd",
+      "yaw": -2.8159836,
+      "photo": "ddb45417f0c3386e39cc6f49d27c2e548afdf62591333f3ae4c24981b2741fd9",
+      "model": "d6303c5ebd068f684449675e3eb849f4eae98fa49807c9de6bf73793b9e96b74",
+      "finding": "partial",
+      "note": "The portion of the overhang at right sits by the teal storefront. Most of this angle shows the neighbor."
+    },
+    {
+      "id": "0007607",
+      "segment": "6393000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2024-12-10",
+      "source": "60c23e3790052d7ac5c5b85d2d499e8a1d3238310e77d4602f95938466dc9461",
+      "yaw": 1.4578855,
+      "photo": "a42002d970554034f8267ef38a289683aefadd47539e13f5b8a785070fa5423d",
+      "model": "b8142c7d49a5f71c38048fafc74f360dbd805030a0bd6df84bc04724820b9ef6",
+      "finding": "partial",
+      "note": "The bookshop sign sits behind the next post while the rendered view shows a thin dark edge along the walk."
+    },
+    {
+      "id": "0011452",
+      "segment": "6395000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2022-06-09",
+      "source": "f14bc18fde1e5f226aae43efd8b7af6b41db1e7e6c726748d9808108c40bf75b",
+      "yaw": -2.6071967,
+      "photo": "fcce9fdf97e9a9609387bb437cbbcb6b3d8dc35fd7447b56b18855f5e4a7626e",
+      "model": "9e92b15713b430d28efd1bbd67bedea0104528c1f6506537f683024e5192d721",
+      "finding": "obscured",
+      "note": "The view faces along the street with vans and foliage in front of the possible wall beyond the fence."
+    },
+    {
+      "id": "0004042",
+      "segment": "6395000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2022-06-09",
+      "source": "57711cfdaeab528f5abf960b71de51bba46b71cf4b9ad54ed6a8bf59de75a3fe",
+      "yaw": 0.625123,
+      "photo": "08ce8895476c43127b0aba13d0fc5170098b3402dfc8c3ba671f677d44af4950",
+      "model": "ec36b8b31675fa33293585ffe000f3cd6e3122e24710184c5633918cb4ea96c1",
+      "finding": "partial",
+      "note": "The cafe sign sits beside a tall strip of glass. The camera favors the next entrance and the return."
+    },
+    {
+      "id": "0012067",
+      "segment": "6397000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2021-08-10",
+      "source": "65ac6ebfd6b4f196c08da0b513edf46e3488a845e07bab2f923f28f1eee8281c",
+      "yaw": 0.5802687,
+      "photo": "586a37a2b7b818acda0ab610daf771a42ae7c8ffbe377c6a91b359b7a528109d",
+      "model": "09bde524b8785bd407857acb59dee161d5a5ad3c40c08deb79224c9272d1b150",
+      "finding": "partial",
+      "note": "This angle shows an alley beside a brick end wall. The number of window bays on the return is uncertain."
+    },
+    {
+      "id": "0019061",
+      "segment": "12203000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-23",
+      "source": "b9d6220f0b0af9d8e968a6b6d9e1d5500b78703423216138dfcc33d670b3530d",
+      "yaw": -0.496241,
+      "photo": "0f75560a74892a409e62ec7a64a7c134586689a2d51f09ab9410bacf6b26f28b",
+      "model": "df75a1e8b71c6b91e883bafab93e423c7a3345858fd3c29c35272a5addc6c797",
+      "finding": "obscured",
+      "note": "The tunnel lights and red wall are visible. Street level entrances cannot be seen."
+    },
+    {
+      "id": "0019749",
+      "segment": "12203000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-07-15",
+      "source": "33b092d790328a2009b0371c71615273444445785f190050d0c3f9d7f3ae5209",
+      "yaw": -0.3994111,
+      "photo": "461695304b19f0a4b9be42f45d198e159bd2f259233e0f726666633cfd453fc9",
+      "model": "bf8ce55bc43cd8910bbbcaf403e8c3d0dfe53724d5fe8c05a886079abd8ffad2",
+      "finding": "obscured",
+      "note": "The arched exit and red lettering are underground and do not show the assigned wall."
+    },
+    {
+      "id": "0012855",
+      "segment": "12207000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2025-08-23",
+      "source": "193391bfdd79e1aeb5da3566e95d1a42d70b1a45aec4f4bbaf57999fed2b4d63",
+      "yaw": -2.3992898,
+      "photo": "9c0ad6200afbb1f7250113bf1256535efd769e7bd555a2119bf7fc7d1400be14",
+      "model": "62b60576c893bc95c29f6c5d8844f9bb1052b2a520ef2a4b78878de4c40d33f5",
+      "finding": "mismatch",
+      "note": "The black shop opening below a dark red sign and tall light corner pilasters has become regular ground-floor windows."
+    },
+    {
+      "id": "0155307",
+      "segment": "13464000",
+      "baseline": "3325b56122997d308b28a0eeef9bde86fc3fe2b1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2022-06-08",
+      "source": "b262c58858128c773a9e4b47f8ce7411a87689b0cce12df03f23f488726073ea",
+      "yaw": 0.5965041,
+      "photo": "e3e1e541bf3801dba15842f1fb93259f9a740334d2fb71d32a55b1026441042a",
+      "model": "f28d2b03cf880fd410484fa46db63084971783eb2fa793ef9bff7ae405e905c0",
+      "finding": "partial",
+      "note": "A turquoise shop header and upper iron stair are visible. The tree in the game makes the center hard to compare."
     }
   ]
 }
