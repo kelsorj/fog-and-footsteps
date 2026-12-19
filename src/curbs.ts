@@ -9,7 +9,7 @@ const height = 0.15
 const width = 3.3
 const unit = (x: number) => Math.max(0, Math.min(1, x))
 
-function sidewalkStreet(name: string, w: number) {
+export function sidewalkStreet(name: string, w: number) {
   return w >= 4 && !/^(Hwy |I-\d+ |Christmas Tree Point Rd$|Twin Peaks Blvd$)| (Ramp|On|Off)$/.test(name)
 }
 
@@ -73,6 +73,7 @@ export function curbMesh(
   clear: (cut: Cut) => void,
   ground: (x: number, z: number) => number,
   customSurface?: (x: number, z: number) => boolean,
+  driveway?: (i: number, j: number, depth: number) => number,
 ) {
   if (!roads.some(([name, w]) => sidewalkStreet(name, w))) return
   const distance = new Float32Array(stride * stride).fill(6)
@@ -121,7 +122,7 @@ export function curbMesh(
   function vertex(i: number, j: number, d: number, gap: number, crossing: number) {
     const id = positions.length / 3
     const apron = unit(Math.max(0, crossing - 1.25) / 1.5 + Math.max(0, d) / 1.8)
-    const lift = height * unit((width - d) / 1.25) * unit(gap / 1.5) * apron
+    const lift = height * unit((width - d) / 1.25) * unit(gap / 1.5) * Math.min(apron, driveway?.(i, j, d) ?? 1)
     const y = ground(x + i, z + j)
     positions.push(x + i, y + lift, z + j)
     profile.push(d, lift, crossing)

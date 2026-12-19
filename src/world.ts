@@ -141,6 +141,7 @@ import { groveBuilding, groveTrees } from './sloatGrove'
 import { motorCourt, oceanPark } from './oceanPark'
 import { sloatWings } from './sloatPlan'
 import { zooFront, zooGround } from './zooFront'
+import { drivewaySlope, openingTiles } from './curbOpenings'
 import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
 import { railHeight } from './railMesh'
@@ -844,6 +845,7 @@ export class CityWorld {
   private uses: Uint32Array = new Uint32Array()
   private shops: Uint32Array = new Uint32Array()
   private entries: Uint32Array = new Uint32Array()
+  private openings = new Map<string, Uint32Array>()
   private garages: Uint32Array = new Uint32Array()
   private roofProfiles: Record<string, RoofProfile> = {}
   private flatRoofs: Record<string, number[]> = {}
@@ -872,6 +874,7 @@ export class CityWorld {
       stories,
       entries,
       garages,
+      openings,
       roofProfiles,
       flatRoofs,
     ] = await Promise.all([
@@ -894,6 +897,7 @@ export class CityWorld {
       loadPairs(url + 'stories.bin'),
       loadPairs(url + 'residential-entries.bin'),
       loadPairs(url + 'driveways.bin'),
+      loadPairs(url + 'curb-openings.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
       read<Record<string, number[]>>('flat-roofs').catch(() => ({})),
     ])
@@ -924,6 +928,7 @@ export class CityWorld {
     world.stories = stories
     world.entries = entries
     world.garages = garages
+    world.openings = openingTiles(openings)
     world.roofProfiles = roofProfiles
     world.flatRoofs = flatRoofs
     // The nearby terrain, buildings and physics do not depend on the distant layer.
@@ -1238,6 +1243,7 @@ export class CityWorld {
         hydeDeck(u, v) !== undefined ||
         creekDeck(u, v) !== undefined ||
         (u > -5590 && u < -5440 && v > -2650 && v < -2500),
+      drivewaySlope(this.openings.get(keyAt(x, z))),
     )
   }
   private install(key: string, data: Block, near: boolean) {
