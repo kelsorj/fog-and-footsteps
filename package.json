@@ -41,7 +41,7 @@
     "survey:windows": ".venv/bin/python tools/window_survey.py",
     "survey:paint": ".venv/bin/python tools/paint_survey.py",
     "survey:wall-tones": ".venv/bin/python tools/wall_tones.py",
-    "survey:roofs": ".venv/bin/python tools/roof_survey.py && .venv/bin/python tools/roof_insets.py",
+    "survey:roofs": ".venv/bin/python tools/roof_survey.py && .venv/bin/python tools/roof_insets.py && .venv/bin/python tools/roof_sections.py",
     "survey:render": "node tools/render-tiles.mjs",
     "survey:parcels": ".venv/bin/python tools/parcel_survey.py",
     "survey:bays": ".venv/bin/python tools/bay_survey.py && .venv/bin/python tools/overview.py --land-only && .venv/bin/python tools/bay_paving.py",

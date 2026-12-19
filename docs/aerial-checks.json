@@ -152112,6 +152112,2556 @@
       "model": "8f4733bcc26dc9dd33eba171160fcddffee7f179b42895f54382f2623456e2ce",
       "revision": "canopy-06b643768",
       "note": "Too few distinct aerial pixels to resolve the roof edge."
+    },
+    {
+      "id": "0011138",
+      "segment": "10448000",
+      "width": 34,
+      "photo": "d16e4fa7b47dce973ff7ad7142962d74e54025f6d75a9082ddce845bad79b9c6",
+      "outline": "febbacd4b6715f16d7a76d2e080b7bc9f0e7a42d39f173124152be6a9de3123f",
+      "model": "3b97933bb0c0962d61498bf694e3ef33f15221882fb20823395849f53ecba987",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "56323a4e05d4265f61ad9a208bcac6165060c609987a143299f2c6e94cd95cf6",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0007227",
+      "segment": "13563000",
+      "width": 43,
+      "photo": "3b70c4457cb9d1dd3369dafb90b37f5a57fbb02030180e7f739e3b7fad54de74",
+      "outline": "11cf2e6fc2ae2244624f636f6e6b4569f5c95cc4cc3e98e0bff14176f3cc2a84",
+      "model": "d7abc935f919933f7e895519743be28be0fa21099f101b56ee41b7d215fd61d8",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "47228bcda0e76895234da9fc528777c6e98ec0d103089327d2c63de4998424a2",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0032508",
+      "segment": "9696000",
+      "width": 32,
+      "photo": "f0f9e435fd2f327e0b9d658570d3b2088b806c0d7977158e51ac544243e67574",
+      "outline": "07e46d58a6280cecefcd113b697ffa09238caa0906f698540e985b3d1586849b",
+      "model": "fc3d10d376aa4ace83ad5d63e2c87e76c0feed98777daf52b93c28037d591d8d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a1fe00b169cb695721ce6b0422ebc7012eac7dbd2c14cc4e4860febb5bd95c7b",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0016806",
+      "segment": "2780000",
+      "width": 42,
+      "photo": "9361f38f5b4f3a2edab1d4642619a828f2c52a39b68cd0a92d28651505695687",
+      "outline": "e935851d20a638e82ef2e826f4aa3f9254e58a785711bcf2cd860c74ebede627",
+      "model": "d9af3ba21d560efc02fea2ff3f3fa2848af0384c980ab0db8a04558674e3bfe1",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "b730061678c4a71a18f88e25b2eac9ac45239e8f5461641f6e4eb8b98f6a5d9c",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0017567",
+      "segment": "8272000",
+      "width": 35,
+      "photo": "f96f5426ef0be0696e962fc3c61a7f5bc7697d374fbd6ea9467b3abfa15a6014",
+      "outline": "be3b3ecd3bb8359493f4747eb84f52d560e6ccd7e80c9dcf87257aaa8b89e8d3",
+      "model": "47abd078a50f98911c17b235fba4c1c3f7dbc3921a8c0affc98b3f5178bc6ed3",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0027117",
+      "segment": "3113000",
+      "width": 33,
+      "photo": "5f69808028a77e4df0f4fcd0848a4e51243c930e198c051c352773cd40cd473f",
+      "outline": "4558aae098e728ac5edaf629f7fe21bfac5fa88baffbd331e13cb62d0d0d3850",
+      "model": "83e981be54f60ece917daadd1e1fd232b7e4ce2b107d9023af2bc4180cc11a9c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "f0104d0f6b5a59c3d5654e5abbbd0b7f57e240bfa74c07f7c3d049b40a8b26d5",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0001869",
+      "segment": "7775000",
+      "width": 73,
+      "photo": "58c6c2954d2f3cfa977ef0f7d4fff4e633f12319c326758a8eff537d2195ec95",
+      "outline": "9f4eaad2239c4f01538b48065b77d7bfb259dc17c9afc2963f9cd51cd224d30a",
+      "model": "7279cf5f4fa25e31c29770fe830a62facfb57fc146eb62e5b5bf9203175e61cd",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "ff5e5603ff80f9d610e1859d4aa9703d489a4c93a1cff72963cf95f624a9d886",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0027565",
+      "segment": "5772000",
+      "width": 34,
+      "photo": "56b424f1e22aa04e18bda65a84fd5c9f3c46f71f881e7263982f1245caecf4da",
+      "outline": "c3e47f656d2e0a90c3619c640722bd21914270cdb9f09f4f48aebc3de3d39df4",
+      "model": "0fe0159502c1020d1398194435f41c9a5c8a5edeb4d935aa5f554dc3fa050b60",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "8d94bad0d05b86ea6ece5d78f9e6b0bbf6210c95ab43abad6f317025bc829e36",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0008094",
+      "segment": "3956000",
+      "width": 58,
+      "photo": "c3766ae3cc6f0325b880866a71654f18ddb7bb26d6aea7ccb7c140536011407b",
+      "outline": "61ff95c32b0f2c467f7f9d8b87130fb79a903d731d257ab5632345b82202173d",
+      "model": "dc042493bb9840fcd784154c32d6592e2b4e3256e870da8171108429d0d3b21f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "d398ff84299b87365127935ff0e1685bfbb06a1e3b06a521febef85c5863a496",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0009663",
+      "segment": "19906000",
+      "width": 44,
+      "photo": "8f41c841c1e1aaa063b64c7fcffd5c5b5427963c399e5432a94dbe64149fc8e6",
+      "outline": "9962b36d883edc88365c0e9d758ffef18084cd3027e075aff8fa0d1ce3e407df",
+      "model": "72f34d77b9f7b5f1540891939406d73fd3b8a8aa2395e7e0aa3d6ac5ce629823",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. Foliage nearby makes the edge unclear."
+    },
+    {
+      "id": "0025364",
+      "segment": "3992000",
+      "width": 43,
+      "photo": "61083d024c01e4cc17307cbbc789084d89c1e516bd6bbe798ec7e8c7b1d32969",
+      "outline": "d30916e43386ae00d83154d0013fd3a03e864c223b2a7da86b3d1e241d5a7316",
+      "model": "3d69e596748c6a04e4e646deab39a6726e033cd0362e5eb3da21bae2e7ccd341",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "21d2815638b8d928b591bb287548b7571226cc92069596cc5d9abc384547049e",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0017927",
+      "segment": "4825000",
+      "width": 36,
+      "photo": "f20ea0dd60b5df6bb01264950ed87b56ff90a9b7a7595a7b1c6464db9f4f6fd2",
+      "outline": "ef80f046676dcf98c853da8ee092f072684ec1e902778559618e5eada26cca92",
+      "model": "c8a2b14712ed248c796df341aeb43ba3f9ed7d59abf185949359003b7596c50d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "930d467ae4bf675c075074266a32c802674efd7b7e83525da50e6efd6dc2e5bb",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0037923",
+      "segment": "10442000",
+      "width": 33,
+      "photo": "41a50d9aa7b859d05e5d7409a6a61df97641333f095af62a7bafa24ec9a8ebfb",
+      "outline": "22b561da1704a69b3c666c05658b1368cd7dc9c2b24d19354f06a1165b5b932e",
+      "model": "2fb6981b923ae85a720db9bdfd3f34438e390c6ac911156204e213c33b1c65ae",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "ce04da687cfbeedce2cde6d62f1f41719b9dc8668e464221eba52c8fb4b89465",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0031331",
+      "segment": "6466000",
+      "width": 36,
+      "photo": "038033aedba4990a8e006fc3587bdfc24ea3db0fa35a88670b35dca1a47a0fd8",
+      "outline": "037f8bcf207f8501a74ffcc38b0833904c000cfed5acda1b94ca4f0fa6d74fee",
+      "model": "26c66cd1b22addc5fedf7e3c19f44378ad278a3fba6d8dbf7c313c7252726308",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "b1efe7f21ab2d495fb0d1baabfa7d698e5af8892d2d2a9ec919eb6a38fc5abd3",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0008009",
+      "segment": "11796000",
+      "width": 57,
+      "photo": "aab55215c881e6d055315eb9ce9e8fa2a6d143dbca7e8ff250a57e8a5df38efc",
+      "outline": "3e3acbcdb3bd20940fda9169bf0c77ccd94492121a6e5e32db834e18d44f2cb2",
+      "model": "ec073eafdca161e62da57b89f8573341983afa9c83a335ff6794eddaa81adbe6",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "654c5eeb328054ab848832a8f51b85aef24c0f371b92997c5e337726120ceeb1",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0007574",
+      "segment": "6459000",
+      "width": 46,
+      "photo": "11ae18be46bd3115d5414ebc4c3319162b78966edf1d96fe3f81b785c7a3ef23",
+      "outline": "78518d5d3d52057085156489296aad646ab7de97e037ca8e1363e2c20df5efb6",
+      "model": "9423124affa3849b188c40f88df10c5c6c7ffb24fe87d520489485427a681463",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the north side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0009076",
+      "segment": "6452000",
+      "width": 59,
+      "photo": "4dec1f97d32548a456df27072e00f66351b781f4d706947b50b90c5aff0f6cff",
+      "outline": "a3ac9c57bc1a44b683c3971b246505e056bc4b546308ce0f866911c9e42fe53a",
+      "model": "488c9ff095e0ac109bf7a08466c4922a36efede730804cdaf37732935195ed6d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "ae92c66d7e5581df0f4608a1eb7748452459bf8d89d30118f69c6bfd01ff77da",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0010130",
+      "segment": "12838000",
+      "width": 57,
+      "photo": "8c8641c2fee528f889644b7e812c28126440a05df6c3edf3e5591cf47ab671ac",
+      "outline": "c5ed75ea2a7ec4d72c91b349519e840b44685681065802d462a8a11634b1f703",
+      "model": "e41c74dc7e07c6538421dfc8af443ef92be57e1be87e476b4d5569f808f9e240",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "c83f0152c431ef8f832afa05dbab60f7943ef9fc7fb4a5d29fd2d11c704dfd2e",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0019808",
+      "segment": "13112000",
+      "width": 36,
+      "photo": "874e980e75ca350db047f4954eb081a35622248871c863276b80e9b939678865",
+      "outline": "bb00165f1f658829c4739821a304e1d98a573e47d006b6004c05b0f7cbe561b3",
+      "model": "525dfb4e2962560fef239e7c3d2f739260c341aae3c7be49a8556acf38cad9cb",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the north side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0025873",
+      "segment": "10147000",
+      "width": 40,
+      "photo": "8bb4df3c965ed1c77c42e8b055f17bd5969dd161d40409918717d2dd62bcf59e",
+      "outline": "908bed239c6586a8b0ab91a740a59b37e496f9f8b8f5c4c9dccdd15d0629db1f",
+      "model": "cf544ab8d9e701a98fc9ce9aae3033393d99fff1936da64af45d5550e64fc9a7",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "29082716df9dd115e1d9e755965f1b71e5bee55b384e6351fbf969fda0101d44",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0023353",
+      "segment": "13098000",
+      "width": 30,
+      "photo": "1ac385ab9fb6ea9b77b401b412e5902466dfa10d0ffc030c65237e4e33ba0479",
+      "outline": "10a7761776ad9704afd94d3b3ba32435e9ebed3162e790b36cd8f9aab5e5e0e9",
+      "model": "b688958b28e852aefe6544a4c17c1a60022ddf3b4182cc86f1edc06d6a75c432",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0026673",
+      "segment": "1470000",
+      "width": 36,
+      "photo": "6acc5bc2c97f338caf64de8e5da325f9a805b78219028487106845b2c848cd82",
+      "outline": "24fe40942dbe4a2964343c5a9c049bcdf9c9f4cea542726f7835be1c29459ead",
+      "model": "18e133168a5e88bd151bfd5b9983648afeef11320f88adf0eb7315bd4a9fce63",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0010707",
+      "segment": "1372000",
+      "width": 38,
+      "photo": "4d7a908c2142758147f991f1fd471d013edb92cb5010d9e126dcbf7d3c47db70",
+      "outline": "92ef21657b68bb945eb8e88d83dfa34cb34931431811c77b9f39df07ffdd3bd1",
+      "model": "e8d02df6f728fd8e24f55d94c86915f0e0881204e6ddab8c4467f08b9082b241",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "ab2efae7b709dbdfefd639fb41ec9a8d11a89394283f3012f0502f3418794c83",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0018309",
+      "segment": "604000",
+      "width": 41,
+      "photo": "c52808bc955a98ef3f28cd4847fe3cdca269a9309337bbf5f5bd9539c12b091d",
+      "outline": "78eb3256cdc12eb36f992694b4e1ae88299958471463ae63b926d35e049a951e",
+      "model": "e92786f25593000c105db897288dfaf11da6f2495d5548efee0e3da746fac60d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a958e5e49f30615bc0bcac90c8b783cd94893917571fbec97d90574e990ba940",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0021863",
+      "segment": "10155000",
+      "width": 44,
+      "photo": "e4c50dfb7de43c1431b422d1c1788c6c08d803e2be20dd6baf764e74acd6e9ba",
+      "outline": "23a2c33a4988085146d0b2507f10f28e9c860d21de1294b75e3ab9f478eeba26",
+      "model": "01256c6df2be6d27a138f0f868d30f3a32ebc3a2fd6995e1b83ceeba08bee287",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "ece997f4cc2df9b7690c409a3450df3e017c4eeea482c1361cb535d24c4a110f",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0009903",
+      "segment": "7392000",
+      "width": 35,
+      "photo": "477db5503e8dca4e3016dc8795cc7497a92b2fee5d652cf0a21d0b04b1305ee2",
+      "outline": "159ab04c793161e7a0eb7d4a31990d85aa7ca5bc10a82f935ca12f6599997503",
+      "model": "1f5e2569c9f244b53a42050de2ef65f11f49204a9d85543cef3e7e33b170b466",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "06b33526264920934d327210d24cbda42d972680af6d50d0c98d7b5d642226f7",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0009649",
+      "segment": "12444000",
+      "width": 65,
+      "photo": "d73673ed8b2063648461f29110feab080e19dc34cb86bb0f5e2bea9ac6b09597",
+      "outline": "c8fba15e11b96b79ef50d30d83d24aafd9ee82cdd84866de48b45b38707c0393",
+      "model": "4d4e729f1f65ca12f21c68c8a9d720bd4a71336ade95da20f8125ce0ba36876c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "ba66dfada6659c41a14a74fb6f1b3a4d9478bdf52be869df87088d4686e0705a",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0026930",
+      "segment": "1471000",
+      "width": 33,
+      "photo": "51a4385885b5d56c23d6b5eeef525b85a0796049d5a925ae43c4c14a85d96878",
+      "outline": "a6d3db131e2daee4c85696ba55dde6dc54571be5d0971eaca9ba838c92f2b988",
+      "model": "71255306203923feee98e78d74c2c2e6ef58ae25f6dcaebdf518c3c05cf9abc9",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0012160",
+      "segment": "1470000",
+      "width": 42,
+      "photo": "9a135348b353941ab37fb24cfe573b5e2e757fbe1bb560c1cb8e45f1367e43de",
+      "outline": "f4fb2e6220ebf13fc81e77f512eabee969d2b7f0b13eb04007616cdec61ac3de",
+      "model": "0b3451941419ec5c19fdc9a63c611167b48d5fcdc585d6c25565d2161e73572d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0012089",
+      "segment": "313000",
+      "width": 44,
+      "photo": "c4799567a71f493f6164638f2bd4af7579ad808193b6610899b59b047c813a10",
+      "outline": "49cc32ad8ac7cfd40247bb793fcb8bb946b32c55a7f59eafe422c73c5de4731b",
+      "model": "997b9e984751e14991a480696346bbbed1eddf4f9c30df91562c77dd672aae77",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "22a935e8a6807fdbea3ddba14dfd835d085b5f8fdc77670b10b4aad2547da101",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0023856",
+      "segment": "276000",
+      "width": 38,
+      "photo": "0dc4c85d9460bc482874e04440ba5c4d4ae57df19e9eabfa57b2cf163c1a8c66",
+      "outline": "7de22f5c95d7b0ab354e39e0a68d70f1ec0126be870d4d3868a6c51057fa91fd",
+      "model": "0f1406c8546244c3865ca8131e94d81133f02e9e7273da53fccff21d84800675",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "e2f13ee7dd3872978bdccbd04f5994ebb7e2916ebf3220528f868c851af92949",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0011608",
+      "segment": "11271000",
+      "width": 48,
+      "photo": "ee9d35bd22fd59c04f55cc8ac3570b9c1f492a663593f1ec97208c7c2d3644de",
+      "outline": "82c1f0d8223b6c0f63be36ed70cb3759e9a32a73ba345590d9124d7de0eb802f",
+      "model": "5718e8a5c88bea7594a67e7d9aca333aa577d5748e131523d019577f52d4e010",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "b64b4b99c5a7aeea8fd336aff26b1c60be70c8db8337ce54d4135b8c879f8181",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0015893",
+      "segment": "4117000",
+      "width": 41,
+      "photo": "0d74fb76676f23761d6db222af306ea699f2ab6df9f552b3877e1f6f9c472cdd",
+      "outline": "821a352afd8c0aeca1f09f00fa174f15633523065624ab32f7fa997c278b4627",
+      "model": "8a93c204f2381868e1228916e01b3aa04538516afd276fbcb2a4187af71fffd9",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "5eafdc6d0181c6fdda63b476f3672a5a0c035d66b0e4f4b41770541eea583dcc",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0019211",
+      "segment": "7829000",
+      "width": 44,
+      "photo": "fe1dbe065ef356fe085557fb6647bd2298f845144cabe0f5301af18a1647a84c",
+      "outline": "964b4ce525850d5c81c1278baa9b7016818d3499f6aed2d77c5e5f59c3a9ea7a",
+      "model": "1130aa9efb6f485b3642bc7e86591f98359099e93c7f7bd87417de3607b7ed5e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "1c0e7ba4312a04db3d718943143134a7232a06a5e9359b30a9a065f30acd80e5",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0015889",
+      "segment": "4101000",
+      "width": 46,
+      "photo": "dc5ca4eac1790d858e8153e74baed4ef9c0d65dbbf3a117978336c4377c60a61",
+      "outline": "3cddf87fcfc11e7537205c9adca5eab1c566cc702f180b906791fbf41411476d",
+      "model": "9618f4be929fd4f781abc11c96600570e7792fddd18aa7fffcac3b2bcddb1496",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "11e77883a809ddfdd73306304de926416f21cd394586a9034a219345e8a775fc",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0012232",
+      "segment": "4085000",
+      "width": 50,
+      "photo": "6fcd8969560410183f266f33b6fb2867748bad45d7054b508fcd0bbb212c8b12",
+      "outline": "16faca41da1341a31337e70559e7e3f71c377fb70d5105a1eb74480a19ec3b15",
+      "model": "48381c073098649831cead9ca4737694a9e59ff94818927e4117eb1b89c3d940",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the south side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0010468",
+      "segment": "11220000",
+      "width": 37,
+      "photo": "f6fe24dd842aea7dfcedac6ad85ef13e56cd5914555a8d5f043accc7212d6c71",
+      "outline": "28d906d11c914c2792cf01bd71307d04daef8ef58e682feaf6856f9b99f8a0fe",
+      "model": "e0827c8852d32d88eb96f88fcfc0af59ff5c32b5bd40195737f80e18eede1b70",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the north side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0029108",
+      "segment": "1472000",
+      "width": 34,
+      "photo": "1d848f1b94066d262eb217cce005289328cc2f18d4fb2246480f71e1f590bf45",
+      "outline": "47507576b1cf9ab5de8c36687ce34e876b196d6602dfeb432daee44b786ff8e0",
+      "model": "ae0cc58fb97fd5649799dcbb6416773bfb5c1e4c3200f4a7a5d8a707f3364aa8",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0011795",
+      "segment": "1293000",
+      "width": 45,
+      "photo": "843f9248f1f07bbe000283e65bae1788989b193326a15f97459834f98cd32980",
+      "outline": "1c029b87b6786dc4e87de1d2535f46f5053008d38aa6bb9d78706d91f68b874b",
+      "model": "c73e79884b7c831895cfc762dd255c74c9001539ec47b824422a98da4ef2485b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0029194",
+      "segment": "1293000",
+      "width": 34,
+      "photo": "b0181d1bdca2a9503f8387253450021617b37402ca5e8858f914d3e626c0e727",
+      "outline": "42214ed9cb8d0d5b780da77af28a14eed93600eaa56722cafe0d334084e58343",
+      "model": "acd31c6c734d677d32951bbb3990ed34fb48cd88847ad483fca41e4b7e0ffc4a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "37ab081601a7563d4555d3a8e4a8ca6df817ff6f081c7c1dbf9b5ae80c812596",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0021204",
+      "segment": "4158000",
+      "width": 42,
+      "photo": "71be26c9df7141785bc4f1c61a2147e7f61ac2b98a0400be5c30be7b7b60468a",
+      "outline": "8363effb93ea42cf200d08c8d406e2a05c43dfa4331668797488f99a152a3a6e",
+      "model": "7457478c191014885f08e70e17c8d8565c322de0cc0dc5d7fb35a00588b15bb4",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "f6a953ec3fbf1d5038941e364066a427d9a1e8373cbff87d2ae129883ded7a3e",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0015487",
+      "segment": "4157000",
+      "width": 47,
+      "photo": "e823c8c6377295f172accf934dbf84c05282088092faa91cbb6db4246adaacd7",
+      "outline": "35361ff61dd028582d8160c1407daaca8ac294dcbdd8951f26b47fdf4d6a879e",
+      "model": "64591a3ae08d84c5cf13d598cc1861cf7c8193255d4c3a848d447d9aac2b9bc5",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "56e5476b36137fe11073489d13f5aad297ba36577dfa5a869b7993c059437469",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0007022",
+      "segment": "4157000",
+      "width": 44,
+      "photo": "bfcdda34f6dbc9e93555445792a72b974236d6d4df83fea12bf4d8592fafdeb8",
+      "outline": "2378e9cf194bc03d9d97720c2fb33c954798a667e505d1d60b2f1a9c10d1c986",
+      "model": "8a81aeae2cb3a2fcf088f3131cb15dd3ade7ce52037cf22455c964a5677eaafe",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "4ad3720f78ac607b8a25a57d5d5d6c73d49b434338df22aba8be18ad164035a9",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0029544",
+      "segment": "240000",
+      "width": 34,
+      "photo": "f813d410ad50b7f6b865efd610b4cbde9e970074ca2d93a46464443eb4a1b6f9",
+      "outline": "6a09792855901b541e883d0ae04010d416f4556e926a66147d420d2b23c6b374",
+      "model": "0e9d06d146d0c82887659a04cfb50d6c01c59a67215b2c9e0d74af899d60da68",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "516285e20e14df631671f589640ac0319348e923c57aa105445ce4d6615f200b",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0032691",
+      "segment": "121000",
+      "width": 34,
+      "photo": "02f6404b9959fa439c76796b7a50a53a79f67aefce40d4c7ceb816ca16cfa0d2",
+      "outline": "6025ad8a91ad2164df48dd8899b528db52a5050da0d314b53063bf690b3a5ca9",
+      "model": "095954c3f41a19fd3556e115c8e3afde0b723b45fe18ad28664f014eb46709fc",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "1e29b89e6bdb638debcc04e77e8023438e568aa1cda9f3e782cc38ab36fc1465",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0023156",
+      "segment": "10190000",
+      "width": 33,
+      "photo": "e1acd0007857d2d2be3319ff3bba543dc11565fc1880a41e7f57dd8476c48b0d",
+      "outline": "1480acbc67c7d72f01cfb90a765650c5ef2281554db9fd27b802a0b0f933ade3",
+      "model": "83a50d14fa5ba0cf84cec3867db08668ad420f6ae864edae6930ec7c8201ccaf",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "50e725d0f50d97f4a245757990a5bd1b618562aac65e6d37c28cf92fe1bdd693",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0015517",
+      "segment": "5483000",
+      "width": 48,
+      "photo": "d25e7903143a9061fabb2b48c3c149f5a0a3c02b86dcb5353ce47076b15fd0b1",
+      "outline": "1e85b503609dfb6336381c8e1860fa311f9716f33c2fac3252629f264f6f6fd8",
+      "model": "33ba2d865f07f19fd383553a941ff94abcec8f1359d9e993ee52cf60fb9fd608",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "e8866931ff2aa9838a76288daa2f6d0953d5c92359adb3587050d0d6d58ba316",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0013998",
+      "segment": "8140000",
+      "width": 33,
+      "photo": "fb7961257871da27015da05beb31f96773361ad75f08f55edb85cfe071ee7599",
+      "outline": "99ceec863b65b63216fe3fd8db3c772fdf3a57fa8679a70d4fc8e1cffad69e0c",
+      "model": "9ddb6be71c7aa3ec943753534ecaa3730b9fb842508e111b2bc4d9f9fd08da89",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a42839a004437b74cc21388e01562e950a20255ad745957d3449cb0a985383f1",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0032557",
+      "segment": "3440000",
+      "width": 36,
+      "photo": "a8f8854a817f6bc63d9c7485ed58b6a910b8f51e87dc4c973c2b152d4efa2449",
+      "outline": "186a5b8ae570f56934c2c667ee03aa11e6c1d0fe8384100d54ed602167a35b1a",
+      "model": "70f9320f0e06c42eaa6078423df9628f085875c33e852c280a9159348dc997e0",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "273946ee319ec99cabf8b0746a95582f33d253194ad2840be9066297cbb92bbf",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0009202",
+      "segment": "2752000",
+      "width": 40,
+      "photo": "2d6697eeca3ac51bab8d7afa03ef863627936370bee45ed0cc7676a5a15979d8",
+      "outline": "97d8789f77bd583558a9f5850d3f7c671f87045c3f5b26619425d2a4e833b40d",
+      "model": "168013d866c1cedd9e0bdfef44f02523ff199de998e966c3eef49e3768baee95",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0016535",
+      "segment": "1765000",
+      "width": 44,
+      "photo": "524419351cd96b521811543cc733ab94abb81a469442f72c17c1f6029babced8",
+      "outline": "b38339645ebaf7a6138640b2213ea635ac855e9bfb29447913ef37a8d4d44681",
+      "model": "704a25e6c4e8bdc138236c1c4e25d4b15c98766c968592a944281a709cdf1874",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "2a95120a1cf4835b03fc17c90e6bf228df15f11c2d5a65f2a1c3728a44214e3d",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0034891",
+      "segment": "1642000",
+      "width": 34,
+      "photo": "2a0e70ad9df69ed1cbfaf0b0cdb281cefcc213dbbfe1878d2d0075d1b32b46a2",
+      "outline": "82c3e023a1664e81140b69f966811e57fa110d8ae32bee2fcbe0f3e91f251bed",
+      "model": "c72451968547d306c75b64071348d1a7db976fb30d44311a6c1b1548f07c6e58",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0033168",
+      "segment": "1579000",
+      "width": 35,
+      "photo": "5864487295442904d4962470eab9cd637ba5a00a9674495e1378e0b0cf7a8df7",
+      "outline": "0f75acf6b03affc98f49e0f07dee0ef900dd2b85caf912b8d69a22bc27886fd1",
+      "model": "df18cc39e781c85c326c0aa941d10db8a2a575080c181e54f8345b7f2b9e9624",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "2e4b7b8b6bf398a16b636d96de85b1da0c0dfbde1e91b2953c5d81b807d8b94f",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0027628",
+      "segment": "1473000",
+      "width": 37,
+      "photo": "34b6f4ebf9257085e14d637c2d570c7ec5d2983da3b72cf307a391df2a23e95d",
+      "outline": "c9233fcad7ad52bcad0edbd57eb57eb26465ec04d4cfdf052e4b0bcb2655529a",
+      "model": "7a7c300eaaee229a33a631f4d9aa4606e3e59650c9b094efb98a18a8845970ed",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0032441",
+      "segment": "1294000",
+      "width": 34,
+      "photo": "127b107dcf56204d6097330a1c9616b74e833da6d9f9926483a077a1378cb71d",
+      "outline": "015dee82019f0c79581a5f137d50f3869a0d9265f6bb01cd719106ce2309547b",
+      "model": "8c9c20f946e3801752aac3acc00094c411de1e22506403eb9f102a52b72e9267",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0020252",
+      "segment": "6078101",
+      "width": 42,
+      "photo": "1afea28ee407aee67f27c1ee346b0c8d5e17c6cd350f50d7e6ab10228ca28e47",
+      "outline": "9c76d875cf88e0d88f8443fc475b939c297d37ba3737f0e206da1bbcde06857f",
+      "model": "0dd6093237e86f24a74b3bdf90a449e5dd653783a8f1a8c54d0a1caaff55d334",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "f40e26fde8cfae8a4bc1ea3c15d78ad8a13063cbfab709f35d6a0492d57cf24d",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0008440",
+      "segment": "6077101",
+      "width": 37,
+      "photo": "17c797b69b885c0ce2b90d10c749f97600009182ecb23beafbc3519adde14eaf",
+      "outline": "27716773bedd1d24ad6002b7516bf1573be78036e865cc92e2a4103a95c2b03f",
+      "model": "a99ac5cd4c5d21f10d4ee1e3b5f1db2e3e9747f2b9c9514dbaaf42446b93335e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "7df627eb15814c5876fd95992ad327af3d9f3033944e8e3a3708df5866989a35",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0026236",
+      "segment": "4152000",
+      "width": 40,
+      "photo": "170e0c6f46461af8af06f7d16b8ad4f43ca5f95c6dda0fc3b26462763d0a9a49",
+      "outline": "21c1b94945c07fc03c5e8f117ad00d8463d4e82db8a9a02c37831d18094145db",
+      "model": "42581cc64eaa931b56a7889f12d3e2bbfb41a8ba8c40d414599f721b1b54ccb1",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "4ceae50a17f066de4e77389c084f6f5b27912d634188651282162e1371db1bd8",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0006021",
+      "segment": "6059201",
+      "width": 44,
+      "photo": "a07210c4a249da06bafcdf89c143e86eaa68fbcaa61d9f0e14fd03c6f736c808",
+      "outline": "60086e741b9566e257870c1c3c3e3ddbd1d26fa0389e688d795b3c895ee159fc",
+      "model": "78aa5b90cbe1fa8ff678504bdc92fe60e440266d9b94414eb646e4a2ce6e9a37",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "05e53e4cc1901ec8163498e0b66f6848a3aa3ed04c7fc456cc90dcf0cba7307c",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0026329",
+      "segment": "122000",
+      "width": 36,
+      "photo": "1d0fd68f7df52da4546d68338f42562509eec9dcee61d8140230f5d28d405f3a",
+      "outline": "5751f44d3f0f8ee40c8eaf871447c7579abb70e523ec908da24956f5222afcd7",
+      "model": "61c705e094019475ff17ada19387b1c26226cec3dcb2f172f4d03bf8b22a7e3e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "5168d4e08e86def4406a3cb8035369dce59b94731e956fd60dad483b2a8d59de",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0017774",
+      "segment": "4150000",
+      "width": 44,
+      "photo": "0dba57f38cd5627b44efaed8ee0a819ff5955943a3d960fa81a8ac60692a33c4",
+      "outline": "df70e8677315fb74bcf0c0b94d7435993963cb5447d313f2fccd6ee82e1b4440",
+      "model": "69ca76e8c1a28c47d1313edf88d90374d17f337c22d338a2d523f8834cfa6102",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "833a8390f7acf042b71d018c5652948c78f33b71a3e52f99c6997cd6f8fb6560",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0019246",
+      "segment": "8132000",
+      "width": 32,
+      "photo": "ef02652441397ae74dd2623736636d699cf6ab9af927afae4a21a44a65cf8efd",
+      "outline": "085d171168cf3aa95eefd6195d0e35cc8bc49901ec61e210020dec7b4c39a405",
+      "model": "38abed30d6fc5d87827240c424f8c1d9fbb5ed129048a1ce75a17b99999f44a6",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0027415",
+      "segment": "1581000",
+      "width": 32,
+      "photo": "5abbb1f3d7c727c7f79260f231dd0a53d166e637f05191e3a8129f89f75bdd74",
+      "outline": "180921dd9a3cf503fc62ddbbd03c83bba7450bf00df75c7021e88e2cb2e3ec68",
+      "model": "025727cb970c17645563412034d012db19dc55dd907b310a38e2774b5acaaf38",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0032316",
+      "segment": "1215000",
+      "width": 32,
+      "photo": "e71b478cf94e4847e8339928170752a7a9128c3343e2bd75c668c88f351458fc",
+      "outline": "4f2067b8517aaceb8f2141c57a28b6d22199d7f3ca3bb3661c17d2b7658c0913",
+      "model": "721f40b303fd1cec77ddfa2a92475148a42b3e4d7cfcb6150ce90720137b1645",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0043615",
+      "segment": "354000",
+      "width": 31,
+      "photo": "6710f64d35b004f0e13d0c7c6fe74885a7690a3de5ac4f88e977d15c909284fc",
+      "outline": "e7cca49bd1939851f2c54ae2fbd58588385ebacdbe3b414b0fe70be80e3ae972",
+      "model": "3d6a23fb8db0020fd588fe4a59b596d5326f33fb8912487ef30cb63f95b2eeee",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "ade4261eb9fc1ae014ebd7bd28e4631fec96bb328a6e9e153e79919cb7a04d95",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0042414",
+      "segment": "7118000",
+      "width": 34,
+      "photo": "9910530f22aba34f5464e73ef93216028b5dd6eb3135a706b4bdd67609a71110",
+      "outline": "10a6b1576d84e711784fba501ad2a2e7acc9dfe699ef800b42c34e592573348a",
+      "model": "15812cbed0f4e0ea9fbc8cc1ad2acb574bac73df8fbcfa6a4503b315adf8ff21",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0024960",
+      "segment": "6381000",
+      "width": 30,
+      "photo": "e64df1d6700269b5968d8c49389b23c3da55b1e1321138a680af049cca835064",
+      "outline": "7ade49c665a5405bc77fea3ab3c0ffacf7b32c3296ecc0341219682badae5a28",
+      "model": "1e6ffc63cda669f71eb9027981081b623fd4998aa4c69875e454a7fd47391ffe",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0040010",
+      "segment": "3498000",
+      "width": 30,
+      "photo": "a30b2332eb60c8c4b7cad2e0cc561cf873fabf581b17cc4f6736ed10df9da33b",
+      "outline": "53d09494cc62238cf86e1e44f8cae5ecad2b0ad79f42a4f1122fa41e133d9c25",
+      "model": "be6701e8e3ec323634ec0c5a7c54b648788aa9f1804dbc9f5b84cc197e49c8c0",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "010036610ea8588372f9fd5dc96f484e335aca5e1cd4887b6be77125185f9632",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0029179",
+      "segment": "1582000",
+      "width": 35,
+      "photo": "93f9fe48bf7e6f921c8108b31c982163a0361593a9f2789d0cbf78fecee4259d",
+      "outline": "98594b6ef278d7fecc2ba7e4706f62dd2bd0f1360f07330a8271f146a6553083",
+      "model": "75fab36453b7ae080af5fc96f6900933dea62ee2342b5ae10c34613bf6112686",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0029710",
+      "segment": "1216000",
+      "width": 37,
+      "photo": "b2728ac216fd7ca4bb5b7a633e8eca4e6a9521203d5810eb3504f041c5c4b736",
+      "outline": "e3bbd80a2304141707b5fa3e8fb9665b46580f228cf246af61a6d5b961abba8a",
+      "model": "cb268726d779ae42047bd65777dc1c321146ef732d878741c2750a97d482b90c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0034723",
+      "segment": "1003000",
+      "width": 33,
+      "photo": "e7a7644812251ea8ae14566507dd8a88a6b9bde4f30c7ab54dea6c4062cb9518",
+      "outline": "b840ff64efe3b2b4dac9b985d2829adb8ebd47fc66b6e77d5ba85210fcc676b5",
+      "model": "b41bec6f05aeb40181e50d772f11976fe65e21259abf8b6cb560d94457c55644",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0013611",
+      "segment": "498000",
+      "width": 32,
+      "photo": "83667248e4fde111d6948e407233a295bc762c24af9a0c3f7c1c1a747d2ec304",
+      "outline": "ecd06ebce2bb40a50e7add0d838e215898ee9065206701010fcc7b4884fd3d29",
+      "model": "acf0f0d7caec84caa7c8c7f7076e4a1fe2eb66bfd4cc4216ec9f38a7f825440e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "6e02830a6796edfc82816c1506c5b77e8282f45f1999736db7a867cb56f9a0c9",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0038825",
+      "segment": "497000",
+      "width": 32,
+      "photo": "56cf8163e53bab3a9c68a6f5cc484cfcbf257f3ff17661cac837fc0457bc3954",
+      "outline": "d2cb864dfe415ae30803bdc7e53c0042c586f897f6b1944754442ee77a9ed900",
+      "model": "a9c0669d37faf33d154e963bf5c0754581d9c360d6789b5dff4d9036ed7ba7b4",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "8485d8719bc65e6d2c97741912307897432094808271211d8d1df70541250a47",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0025283",
+      "segment": "5068000",
+      "width": 40,
+      "photo": "787738e6ea00a451c2c39cee903337afe14be057a786103af2d0203234f6520c",
+      "outline": "edacc3f6c32a30a52f14ddc3f214b7c3191b955942606df3e1b12c408b4d3832",
+      "model": "6b831e56ca63411cd0030ca64a593dc5fbe8e7e8fed2776bde39004c425cac4a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "4b524423f9e8f061b605b96d6abbb6f37f63d65cf9af30768531beb2c26c1d2c",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0025263",
+      "segment": "5068000",
+      "width": 40,
+      "photo": "87d8c893c51286a23f875f9fb05d02fe87965637962a07c6e5b6f40857693e84",
+      "outline": "e150a989f31c5e498fe101ef01ccfcda55211e0cd3a7d295a9517b12e22b87a1",
+      "model": "301e4cdf861df80a25fc0b463101c5988bb2e76e7ab218eb98b353ce8174936f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "d68ff9b8058df9ececaab7604307a4dcaf22ec03a62d13170ff5af54a346bb24",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0025201",
+      "segment": "5068000",
+      "width": 40,
+      "photo": "0c212bbb640393338d24c59d1f71ea6533bdc01221ea7d62a34fa9d70bb914cc",
+      "outline": "b1682cfe30be7dbf7ef0632dc11c08b6bb4e79f1691f90f8ba827053f0a88345",
+      "model": "542248b277a52814d7c106ce29433f4c258c7d33df8f233b8edcdb083f74cd03",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "f01546257172012fdcd48ea0010ec9d5806a8cb9d592a62f2e06af1b81211e74",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0023927",
+      "segment": "5061002",
+      "width": 41,
+      "photo": "f8259bf9f69d21b76e619af88c0d25cc38a6a620a0d0f8d9b26988bc2fdf6e1e",
+      "outline": "d70517304a6ff78f99fa0a81d234961fd4f6dff1d448745efae304d372a707dd",
+      "model": "8da52ecc320ffb25b72a5db54ff1856b6a7baaf7931384b66b6af07c4af11867",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "b30d03ce438e6f45edbef6aa3d251385920ebdc45b991c64d788000dc6428672",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0020775",
+      "segment": "12718000",
+      "width": 47,
+      "photo": "86778cfd873dbcc496c4f736d679ec897bdeba381a5534e66571746e4b3916fa",
+      "outline": "192d32207d9910c1fa4399104c38ebb0d9ccf2edd6afe421fbcd80f2fc34ec67",
+      "model": "37d8f3723cd6d799579fbb3fddffb35708c09011f062076412847b32125a1ba9",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "97ec6ab107f92a6e9550ffac332058f3105e99cb12a3cab80a7d2048a3b4ec89",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0012807",
+      "segment": "12428000",
+      "width": 31,
+      "photo": "cafc908f917617dcd1adcbe57132b279b3e0ec797257d735584116ff1109dfa1",
+      "outline": "47a616befa7bc85785e05efa4158c17f706fd3d105947860f2c4007d9906f008",
+      "model": "571a433bde123ceac172e696b4a697e63d58110e66c43e6f161eebf04f30d66c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0010685",
+      "segment": "1476000",
+      "width": 35,
+      "photo": "d4227af53923e18c460abc70b4382c831f2fddef6e7ad22b5f4cae72c03f32b3",
+      "outline": "3f693a840aff95314125362646d95c845359ea429d9fd9993bc3b3f66421525a",
+      "model": "25149e42fe80c024ec9a3fac2275c7453436a8fa0de06b9cea458e7cd1c3c4a9",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0007692",
+      "segment": "1379000",
+      "width": 47,
+      "photo": "45adce710a8d0394a866237d3725005ac83f31869567e9475385e9b40567a478",
+      "outline": "37e6cb74344dcc0625ea0a459a39654a8e6168f767f900cf9232e7f9d0b33670",
+      "model": "858a2f415946a48b10c3454b74bceeb23673264c29dbc58b30862af1d56892c6",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0036964",
+      "segment": "499000",
+      "width": 34,
+      "photo": "13b445ead4defad120ce0d12f2fb6747e4e3591f9443c7d64537fd5e7e84902f",
+      "outline": "ec0193be95285223982ce3d4a7c80b21df157be87ee040950646d17d17412bfc",
+      "model": "aecc0b2b8ae794cb8ae38d138645b61008c9727240fb11429f5699223c6ad476",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "bdd699e75c0224038c13fae2de8e9fc4866535c359b086d651cd9bb33a1fc5da",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0008011",
+      "segment": "3474000",
+      "width": 44,
+      "photo": "f3760e7d2ddc63802574d1956f336b2b7b1dc55bea689e4a027937d90d3eed40",
+      "outline": "5f8035ade753a5e6a77457a253bd8003dde004d0f7dda00940eb23af14300f1c",
+      "model": "3ce856f60526dfde47e19312c985faff67c3c5ceb4e69a2c10592d6e85c8ed59",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "b089f92370a6be9f5c66a0e6db926a67fd4458800fa480a18bb64331a89d414a",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0030918",
+      "segment": "356000",
+      "width": 35,
+      "photo": "f1c6da43846a24b5656c040e2e0f2234fd43e090577362ebfae80f1ea41fe33e",
+      "outline": "e05aa700a3d7edb8db79702745d8d5c9e770bfe32cff706e9504e02e1dea486e",
+      "model": "e74e878f10c46ae561478426d378c1ae3479a54bd093065afe42311a4623bd71",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "4a3365aa34cf62c0d7c1e52cc580eba7c70902806e27eaa74f16f1db4e005208",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0029617",
+      "segment": "8901000",
+      "width": 34,
+      "photo": "22183bb7dee2add501b870ac4bfc7237af5fa1ffa5cca07ef3575a7129cc8f24",
+      "outline": "04a685dc8c82feaea547b933ada769c5f3b12b31c17b37854fa1938b356a3e24",
+      "model": "f122e6fc9a85ffd14842b699e551f2f989097fbe9b51eee7fbbd9735a5cff47f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "8f2c01207f77de7fe9547ac1f07fcf08d43e610ee9f2f9aa8a88624fa758dfcb",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0010671",
+      "segment": "6268000",
+      "width": 50,
+      "photo": "1ece515db60ff147827ed71483d4292c1b354be677a6c07f5615656c48270d09",
+      "outline": "8293082029986b9d8b8fc377e4dfadefc221ce506a3d3b55210256c31f8ac09e",
+      "model": "d75e2e77de53684cfee680bc1b41124f2489fedf8413d5241aa153c6b4656eb3",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "576ee73c3b230344641c26c4d90a329b6db57c36a935a235aeecc1d96a60465b",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0009647",
+      "segment": "12171000",
+      "width": 61,
+      "photo": "c764d438bf79cabd0adae1fa8ba7b6bff26a3e2a7d5928068755eb9431eb9a82",
+      "outline": "3deb4c18065180e8dd5b8db7bf177db1a9ba507f919a447145a0bff977d0ab09",
+      "model": "d6acf8147b54ccc941d4ec62e273c6f1466a48dc063fe50c73c5b1eeef2048da",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "94b3a56e4898737bb5369de82e85ee99e6f073f27dcfdc59d9dd4e9e36f593a9",
+        "note": "The darker northwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0009877",
+      "segment": "11688000",
+      "width": 36,
+      "photo": "e80e77984f6e9cc9143da30384b2bd1215049ddb511c9a3c7a7a9a0aa1a75fed",
+      "outline": "13eb4704fc3416a053a6e58a9cc20662caaa68552cd48f1c162ac3637ef21731",
+      "model": "df403ab03e627a6c36e052cda53a8434e2fc2b0b51b2f066b50fd0682a25f394",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "2c9a686e5607ff66d0726bb6509e378809836794df657899fa4489c762ba32fb",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0028117",
+      "segment": "9047000",
+      "width": 33,
+      "photo": "79d30cab2280f303309e3852b14b74a3918016ba376b7da7f94682c2f0abe02a",
+      "outline": "1c918abe545679791649a6f9a32a81348ef85a06b2daa38f31e293f178b57982",
+      "model": "40a74caa5275d24e8f4d0c55e2a287f7af031a6a9763f55204e26de12361b048",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "1cb0d8ad36f02ed1cb5100025395f2c2d6b526babf57b2590dd51d45d85cbdb2",
+        "note": "The darker northwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0029327",
+      "segment": "12711000",
+      "width": 32,
+      "photo": "aaea90f5d8c8a2aaefafc356b8c0cff19f7d9889095e5031eefeaa6e8c0b54ad",
+      "outline": "446f1c7be273cfbd1095474ba652233094ce212be691873644471e0bddef9b20",
+      "model": "7797940de8db78a0899bd940cacf9238da0a4a453156da8c42a4565d721b1bdb",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "bd0e573edc82f500aa2de489c03d9a5f1e9ca062fd094fea0106431b31487c23",
+        "note": "The darker southeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0040462",
+      "segment": "11685000",
+      "width": 33,
+      "photo": "2d9a0e91f76f0b3f8e3c459cd032e76ff9c0f89dbe2528fafe10eb3f1fc89c15",
+      "outline": "5e6ee3eb7826b09510041f4d2ce4545f5babc9712bd5cc4e7a2f941815e13478",
+      "model": "91149f2a987e59b22ee0748067bec454db0887252e179a8be2640f65b293080a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "4d293d848eac2b040f6574155287ff4de183f783b9349272b4100fa553c7b481",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0016712",
+      "segment": "12123000",
+      "width": 40,
+      "photo": "dc5e046148ad916903615497eb8a9337c7e5084b0d275147e981f03142538cf9",
+      "outline": "91d58fb067e7802d6356f82db64fe557f3e072bac6cfdb1fb45172047e929048",
+      "model": "68dea20cbe38b3598c086dc438697579c69f2edd434a394c52514d46e758d147",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. Foliage nearby makes the edge unclear."
+    },
+    {
+      "id": "0039744",
+      "segment": "5535000",
+      "width": 33,
+      "photo": "dce71c7d4e5157523a88cf2e4b77cc0827eb42ca60c09a590d7ba853a3ae6758",
+      "outline": "2e902705a4faa4133813ae80c0e94d91319feea53b993f2f5656cc45e2dffc84",
+      "model": "45076421d8c9f3daf2f609039a328d1ba84e7c0ac5181a7a672a9656547a9a66",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0008520",
+      "segment": "7051000",
+      "width": 42,
+      "photo": "aac3d23a618fbd401c057e5ab3119bae8601eb2a93b8ed0f2eabad13b1d665ed",
+      "outline": "f328092780b7b15ef44b9be4af20445248d5de6a046babab311be30df24eb637",
+      "model": "369eed17e181d278d35645ae980fcb7b337bcca60344e91555ab6b27d221ac57",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a3e53ee5006ad5bcfbe81d061b31fc2866ed3ac479d87a7a1ecbf317a6a34b7a",
+        "note": "The darker northwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0002869",
+      "segment": "3080000",
+      "width": 86,
+      "photo": "c60350d5cc5e360776a0fe7d879fd4c3e980d0211dc903c6bf5677f26abf4d8e",
+      "outline": "7b065d1986c9129294cf75364793f4b5fcd86f120de1d29a5ef4fa0215f296c6",
+      "model": "4d752329a58f058ce291bd193d09f138efebbc86997d26ca935d12ac4f353dbd",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "45fb6bfb588f935680b7dbaca068db2479604e31eb4d01dcc1dd18a942fd7185",
+        "note": "The darker southeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0024432",
+      "segment": "2000000",
+      "width": 36,
+      "photo": "c9fd6a80a1be4316f511e0f2b75696b9eabfe4b28dca8261ff040aac9f7eee97",
+      "outline": "c4c1a84244ac0b4f5b3f8cbaa56c116fe1c708c9270525740577b50c92084edb",
+      "model": "72708a38e6fd864ddfb71bffc2600ed0d1119593ea811318e10c39ac434327d1",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0046069",
+      "segment": "1478000",
+      "width": 30,
+      "photo": "cc4a6176f6d5ea973ac512d83e9692c5eb5a02d64398277601e4af2c7894f70b",
+      "outline": "57be41a12c7b0f7ec21cf5ea9c842012d40f67df58a10490d5c37d38828f3893",
+      "model": "9d2973d56595e69f4e88e5973e955ae83d515e0fab1f095a1115fb303a506e04",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0036643",
+      "segment": "1218000",
+      "width": 35,
+      "photo": "b21d896d75011bac019c45fde050033532427cc113e13927e06469c61197ad76",
+      "outline": "009fca26b9963c6d37dd74d0daa56110efead215a8cfe66214b7a2ce524b6ddd",
+      "model": "6da99cbd6b6c366834bdffd159e213b925319d02ee3baa64e68ca133778a51e5",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0015335",
+      "segment": "431000",
+      "width": 50,
+      "photo": "c42d3bc326d43559c6d6733747dd5acfb0abdef0142b18dbeb2df84d46db6195",
+      "outline": "3b4d127db9f0e559db4b2b3a426cd595f43cd57a5f8ac60d43ee741fbeb15cda",
+      "model": "7f3e81cbc82f94dcec7076abf4d6494e28d57d6371809416b62d52ae3f56f037",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "746b2d5e87f44e4b62e648118e652a9f41d7373232906ffe0b696132f80c9e78",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0015125",
+      "segment": "431000",
+      "width": 51,
+      "photo": "9a3a4aa444592d3849b3345463c77ae2f2bf8908be5d71605036f5954ecea5d2",
+      "outline": "616f0137e7cb334b87fd0100f08f3b981a34848b37cdb53b907b61e833d49a86",
+      "model": "2c0c85319fb51a4872354cdfe3d0f9f3d2908045870432216924b76b8a8f574d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "8b268c911adc60f86cc2b674c383131b7b8f23d2ef98a32d238f7e4630312a33",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0014591",
+      "segment": "4930000",
+      "width": 40,
+      "photo": "71f34144fbc895bd4ce1ba427465d9bd4c3157fc350dcbf4c40a22ba007b003a",
+      "outline": "d0d2d2a7fd1bdf276793081031b8960e9ebc2b1dbbe3d503a7df02bab93bc48c",
+      "model": "d7390ddc000f27aa3cbf8f0a347da7916ab28ab70315a5bb51b631faf0c84305",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a3fce394d822b3bf1e8dcd5485e10d5d264e4dbb3be8449a53366eaeb610345e",
+        "note": "The darker southeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0015153",
+      "segment": "7656000",
+      "width": 35,
+      "photo": "99915cb100ce8fdcaa07680f7def16c75c26ee93286349fdd0a6d13df2d7518e",
+      "outline": "e0855de2808108ddc03bf9169ce3c1f2c03ea520b9ca38914135a8d01f61812b",
+      "model": "f5ba6605869dbce04f48c830a4f158a7a09ac309d20f82312fe94b0685228868",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "7e923725808a7ca777e5254f528ef9fbd3ed7a2a441589da9f50d3ba2c0632b2",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0030289",
+      "segment": "432000",
+      "width": 35,
+      "photo": "01f4781915a91509891d04f684d055703b9fb9f0e6f0381b4250cecbaa565536",
+      "outline": "1617bcfeae1a3184b3f671f4fb615d5451571761dfe53c1d8e450a28425941a9",
+      "model": "caa9671a8f6526dc740c9dfc164de3b141fa8eca4d7c124c61e4bbc3675ea22e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "91dab24a9ac538a42eaef338566b451bd7acd43ad60193a8ee6213221a48ce73",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0018587",
+      "segment": "8081000",
+      "width": 48,
+      "photo": "faf4c29f7a6c9985c47efd8d38f016c1bdf32dec6efa61738fd1bc1b72ad7168",
+      "outline": "622f0a14264f74dd0d910c2a14be18bd7caca68afa4e721ccd0f4bf8f6ce8421",
+      "model": "c4c2813c2c254bd2e667ac31f4136ac2007f25c3173dd1736b1c33640101d461",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "35319c5b1d95144922b7a4f529d626c6007255ad61e2b6e3c98a294c70a88134",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0013208",
+      "segment": "6905000",
+      "width": 55,
+      "photo": "568a23fe7a19b402f6e4b210b2677f570efaa13c8912703c1c08db19333fef9e",
+      "outline": "1746f79c7077b6baf8a9751dbf5383a8f0f6b196d75db8bce03e720e208842cf",
+      "model": "6db0db7dd07e1082e2fea0c35fec2fea3d06ab89d1c088f2e10b8c8ecae358da",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "65f8a65d6ffb17d7b7ab755c7f13cd15bbbed172056b76fd51c97804ee539d08",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0021396",
+      "segment": "6576201",
+      "width": 42,
+      "photo": "32651f0931c5f97cff88006a96aae1ec7d090ab1582f12b9d44406c2f11c0db1",
+      "outline": "d0dfddd348c9484a83a6686a7a454a1bc06f5d306bea59207c27537810ee803e",
+      "model": "383e0114da80ecda8ca29eec4444005427eb7f6aaaa3364a852b66cda22e086c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "8709fca03185bdb280c875bd4030982570ee3f7e7991900bcac5442e85e384da",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0013005",
+      "segment": "1957000",
+      "width": 42,
+      "photo": "b88a363f4ac109208ef4937a676dfb0c150c4500252e692d877e6ca5574cfdfd",
+      "outline": "111b58148ea3a52d40eaaffa9a0c78c74d0f98d7999f7b079a1daba9854e18f0",
+      "model": "7987bfc25754b30eb0817c95260d3ba884ddd79814826409504fe808e28dd03e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "9157771665ea7ff1689aae02a4caaed71e799da35d450a1643ec1b6012a156f1",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0044487",
+      "segment": "837000",
+      "width": 31,
+      "photo": "f4a4ba32f8f1244983e895bb2c0a965afad9b19f86975a6b4b6902af8918767d",
+      "outline": "2fd7fa69176a2367e5846987a2d2be4c8d7bd2f020826a23a36687c67321a879",
+      "model": "599e570bfbc24777426d86f67f8c2b2e0f1757cf637ce747222d925eddb185fc",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "b6030d2e293d0de880f65c2c3b7badc781d1987f006970f24c8a01edda213bb7",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0016382",
+      "segment": "7854000",
+      "width": 39,
+      "photo": "1b274a5f495e03c916e0586e21aeceef21ff62d9c001547b345c3a623d461d79",
+      "outline": "fbc00ca9aeb3ce1c4d039faecfbc4b4a56f2abec9d6c1ebd55152407341118f9",
+      "model": "0f1286ccec38886a379b5dd6ffab240ce62b17bbe6f3603a35ce989d1d6d690d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "761a08bd4bd0c8f81bd9b51dfd2dc150d190cf257a3103c4e927c012b479478a",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0011550",
+      "segment": "12021000",
+      "width": 53,
+      "photo": "5143555900f6332d82e1a28d3fd18244b7c78d82fc9db941295d17a1faad98b1",
+      "outline": "543f1d20fa48c08d2ddce4b07489cc6cb2733ebc7cabef9487e2f640258725fb",
+      "model": "ed992daeb6f17c888db057e1db19ff72bbfdc3e54cac022154152729c7557bc0",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "097074aa0aadf51fa7e68ee06a3e84b8bf75351f9ca2d269f0a229da874ab38c",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0014797",
+      "segment": "11832000",
+      "width": 50,
+      "photo": "d3a9427e44a779fa1fa134af7b49045fd178ced45fab2f2a1828286899c80b20",
+      "outline": "97b893b93ced815ee1f3a18abb6854f16ca10c9f3c03d0dce307934ca2c9def0",
+      "model": "6bb763416f5f3b309521eda2dec7bb9e50c86dad9dba4c98afb1e67cafcffdec",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "5bdb79ecac7b444ecb32c55791acd24bb812427f8293b4041e6fd5e140bb5416",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0021812",
+      "segment": "11832000",
+      "width": 40,
+      "photo": "89d6a038efcaefd9e2b350b5ff4ecee9e7e7e591eb05d105ae95dc49956598ed",
+      "outline": "237e8d235937002f7a1a769f0f8468d29a3d75b275172ed8c5725c172de1e21e",
+      "model": "546ae00605a96aae1103a6b0e96eb6137dcd39ec0301423472a0bd96ae9e4a89",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a27a7a14422a3c5873e662fc4f64cf2b695abba29f3d26c86913b9bd3caff530",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0015624",
+      "segment": "1915000",
+      "width": 39,
+      "photo": "d437dc1663b4d2fa5247f1e138f3500e7f9b6340fb9f2ed89ef75d3c7323d864",
+      "outline": "4396581a7b9e59c4fc61e3524e9a1e937d508bb15d1d4eec2968a38af3d37411",
+      "model": "3894ca5dde654a0c48ee5099ae64c151bc5d43d2887a56064e38ffce3aeed4aa",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a954e2c16468a3d47471da77b365bc9e25495d3b8397c3ea9f55114333240eb3",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0026719",
+      "segment": "11657000",
+      "width": 33,
+      "photo": "bda4606fc0c6ff70e9cd23859f7437f09d11e2951195993b5fe073e4f3a4095d",
+      "outline": "cbb5e05d2040e56c497312501245151a8d94ae4b6f2563ee6b4fcf8d9881901e",
+      "model": "f4f11ac057586bfbfc34916e30ed113cbe8a8502d876c4629fdbb8923d950934",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "8bb5a094e9ede7a8365a84f8b3141e7c901f6eb7708682cb6de132480973dde8",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0042481",
+      "segment": "4269000",
+      "width": 36,
+      "photo": "f7440d8dcd582b5cc6915709e9f1f09ef099357eb80ce50188ea4048150c166d",
+      "outline": "ea54f4fe5b186e860ea2268c9b79ff2a274621aacd876132ab779d2deb9aad5b",
+      "model": "5b8978dd7efe0f5aca4e5c6412edee4c6397cc3441a64c92b01f9cd5f10cfb9b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "b08e7164256e2744e263b9ea9f507883b73a60ef2cea318ec9cc91945f6e1084",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0014870",
+      "segment": "3790000",
+      "width": 41,
+      "photo": "35d9d58daad3febc29e650bdb0744c375812b0089c7a2c674778367a1f534bf5",
+      "outline": "0caf8b126f4b9a01503b59a074312ec2a0ad4a16e566278b969f9ebb7416626b",
+      "model": "74ec5a1d43e360d7751aad62be034ac221216b3fb810fb0319732ca27069bf89",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "57c3bc1e0d1bdb683fe6bc0f808bc845b4ed788d7cde36201f9f84af8707f311",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0010362",
+      "segment": "6580201",
+      "width": 42,
+      "photo": "3c31eb1efa42a8ff39dd52bb8b39667bed47e82cc4c7a08203a59410e7065dd0",
+      "outline": "8185fff8ca1410768193a1507025bd9ae351293d5772939138709c443a19f8aa",
+      "model": "24018756bcf0fb79f5cd15b741dcd940caabca0c269fdade393b1eb74f428047",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "53d06d662bd6c47a76037ac1a549894487d816a0a65f1bb9cfa65cbd63924fff",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0011968",
+      "segment": "12025000",
+      "width": 46,
+      "photo": "39f4bd735c387e9c19d95460ae5b4b8bbe725c9d3e355289658303b518aeb16e",
+      "outline": "9e2e1ba7088ceca11dfbf5e54e1a5e7dbdde86e12515e945e75ce3ae9fce6fa9",
+      "model": "9ea96b08e1c71b95668aaf74715f0e4ba2fbb110036e523b4dd0443e7325253e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "e5a49efd32249df81237d7a7984ea92b9d674fd4f6d1a5149b48aeb6c1194809",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0009632",
+      "segment": "785000",
+      "width": 43,
+      "photo": "fd061ce0b77da8273e47ebddb76194d83be4e8fdfecb6c963a3a231a1cf5560f",
+      "outline": "3959fd6d25bb2f2552115123cc8b5ecea92084e8a581b911ee8e4b66c57904d1",
+      "model": "e88c6fbaca1a6d8adc40ae5efe361393684aabbf9168f9d24633b5309bdc6eda",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "51628a1734822170c744f9e6c701b22c27948d94432eb16bd2a59e4d7ede3696",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0026987",
+      "segment": "4443000",
+      "width": 31,
+      "photo": "4f53bc057ed66e38f2289800f939cc2e6d2f3c088abdda6376da127b910b2029",
+      "outline": "d9ae48151ae13efeb2bd5d58e080e853de69a32b9ef4f3ee9a3b238b1c973bf9",
+      "model": "3f78a5f48b1129cd2c8ccf828059640dd99d71524b2319426fa3516dcda65057",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "6773f895d45df6c3c5942c413d98678c546c4780331753a940f5f314c628aa8b",
+        "note": "The darker northeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0007732",
+      "segment": "10664201",
+      "width": 42,
+      "photo": "30d08920cb56b5bbf3d7769b0441ad3c0c02e5fb21b511594c6ac82053e5bfe7",
+      "outline": "d239cb0fe877eb566eeb24a5127fd877a24e7fe12420ec30dfc05d8ed9d02781",
+      "model": "3af9610dcbb6241c5addf4ca966a2c493b4b4e0f9f3b189316a4cc82071644ef",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "94b4bb32cd121dd2b5a4ed975fbd1dcff7c04d814fd1d5227cf84075e8f31d08",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0011131",
+      "segment": "4390000",
+      "width": 46,
+      "photo": "136c6595620f0f28d15bf871950d7bf2a3a7f4ca552c0e0f806214d9d341146a",
+      "outline": "2b6c06e4ac207cd4c41d2d4b884bb0c549d929fca8b8d5642bae9e90cfc866e4",
+      "model": "61f99b867b0c5c4bb85b3796a98b0fa53f3dcbec4f396bbd7797a9b2712cbd16",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "238f9356758d201737264b1f7304e42ecbd7666ba5a0d9fcbb7bdd08723ff820",
+        "note": "The darker northwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0008254",
+      "segment": "3796000",
+      "width": 41,
+      "photo": "923ef01189b737d1219b78f800b6232e398244c2360ceaccb52002804c72d2cb",
+      "outline": "8c3c85622a7a9229df4b164877cbc1039d5c1883781e4cf3d1807ddd8845a277",
+      "model": "c6cd2a1db168398bf8903589195ac33f242224b653487c4371e6b8e52cb740ad",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. Foliage nearby makes the edge unclear."
+    },
+    {
+      "id": "0024530",
+      "segment": "3796000",
+      "width": 39,
+      "photo": "2e6aec176893d2fff37f9c9ae29d34938ea59d370a54eea024ee7cdb672b87e7",
+      "outline": "0d0bd941c6f7dfc6172ca26cc36fd05c82eab0e0d455b9f3653c8646ed618517",
+      "model": "f2f5012639a0dd918c8e4f1486f40d3bbca40e087b3dbe4a81cba0938945ea2b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. Foliage nearby makes the edge unclear."
+    },
+    {
+      "id": "0019571",
+      "segment": "6921000",
+      "width": 42,
+      "photo": "552efc59767f61990866f844af3f9fb0275766299a75cd0ea1f42c79ef8c2913",
+      "outline": "45b4c49384e6455729215557cad37a4bb04ad8f64cd5d2a46d917fb8a336b318",
+      "model": "0ecdda74dda456a1685a9e4777446d10743aaf6db31272c8144bd580962a9ab3",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0036853",
+      "segment": "1113000",
+      "width": 36,
+      "photo": "ed84fc418bcb70377a51ac88670d4b2d97f04c0edad5a161762e77db36c668a5",
+      "outline": "84b989b07bc4139db768efc3993a5f011df6d69f71955da7806f0620069e8af5",
+      "model": "87efd9a8875a89faec4d349f55912a6327fda60d68839199c5be77a744214949",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "48fdcb92d4e8340be13d22b249211e240d7602eab58c58decbf6df57cf646d70",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0015532",
+      "segment": "5695000",
+      "width": 50,
+      "photo": "63480ab8e87caaade1388466abed013d6bd49aaa7020cb9a0945f10acd17b36e",
+      "outline": "80ecccffcc89736ce50de1ee694397eaf2fc258a1e271ebb1a67ff0fc3d222b0",
+      "model": "1384e6eb8902abbe6f56c688f9d52cf3a6a0f9bbfbf7d540e606775603433353",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "e05198a3bd8ef96ea47332ef4bc6418f016c7ad13953b20c11fe27053a14a292",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0017814",
+      "segment": "3310001",
+      "width": 39,
+      "photo": "264ead9863dc411872c8ba1a9bd0f3e4a6636b2899a1dcc15da8e2cd75b96edd",
+      "outline": "9c9adfd894511edf320c1af0906e283fbc7907f2ba13baf778732a176449da80",
+      "model": "3587480ae12f57e55686e6b96316b640180b372632097aa33a7fd7f05160166a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "f2cacdf95ef22a201809af36557814cac1a76ec227494b20e88d683ac6543a70",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0026543",
+      "segment": "766000",
+      "width": 33,
+      "photo": "0f13f2eed9a54d8c9a3d184bfcdaa5f4f463c4401b0e601bbb1f6b06b4c69a1e",
+      "outline": "2993e3ed2ed85243d7f33e719ac2075fe5f1b2feab53df683583952e0db9e71d",
+      "model": "817888bf83b6800d183872a6e3fa0c4ea0653eab3f255a694320acad86bf875c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "5d927a3a16f96f8025dcaf1c16fd47829f51c5a23023e0224c9eab7d3b061fe9",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0011820",
+      "segment": "10804000",
+      "width": 50,
+      "photo": "bd8347447c02e54b4ec1dd0e26ba88db5e56e7f6af0a19a5f1424f40c424c93b",
+      "outline": "e353049fbf678b91d6ad936f454c4238aa8594df26b331b71a15e32443983d6e",
+      "model": "22c89c235f135f14e932aea0d13aed65b8c82187cefbbc71a7a1e8af6cc38662",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a2967443b4aa4f147f7cd94758c0a03b9bdc3241bb1f92db10fe926978f3fb68",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0039071",
+      "segment": "11426000",
+      "width": 37,
+      "photo": "4bf46f8dd361a4fc354bc786351af1884e0c3f0113a5846516a3f13f397055d4",
+      "outline": "04e9e70693e00a19371a1ef8e775cb7c97e1ded9e74296fc17c720d25f3d6013",
+      "model": "f35df6301d78cd4ccafe2e8dca21c7774779de01783e6bb6ed37f583130487b8",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the north side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0030120",
+      "segment": "1172000",
+      "width": 37,
+      "photo": "bfc948715963832337b240873e0ab79466818f8c95229c6f22e216a9a7019a26",
+      "outline": "d1f0aa327447c4de46021e63dc4d839926121b0a459d6c32f49d1c2ec340cd29",
+      "model": "e8f4c6ca99cacc238a9946e7ce99267fd0afd99c59daca8fe9407328145a813b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "2ff052e08c0eb14d46d5a0bc93847417b5f4316c4c0a0e763bda1bcf99d75ef9",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0036914",
+      "segment": "11001000",
+      "width": 36,
+      "photo": "0b296ea3ed27329e6fc551fc36cd8a8d7de832008bc8f47143045b18d669057f",
+      "outline": "623230227623c2e245eb9cb39176f8368ec7f7153d0b1ea52d848f3dc930b577",
+      "model": "72095e89932570dc932c63173da72f9471f00245d59e7b0f8ad7e709c4a103f8",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "c3610baf0da9a28f4325b470c9797cb7003b20f88b90135eb75fec00df3a8a52",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0037887",
+      "segment": "3714201",
+      "width": 36,
+      "photo": "eb36a3f92449b7eb9f978e098f3efc6defce2c58d461aba7d672d040bb13f23b",
+      "outline": "29082741d16fa07f95c2efe297c8a06cc5948b74024ff31be33ffddbb9f18f13",
+      "model": "f5bd879ea007e002b1156014804af2e706d99228208ab245460de76091f4e91c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "93667f537c329dc25fd4eaf9c832f5286af79c81ce856420f2b7d898e7e80257",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0039662",
+      "segment": "12035000",
+      "width": 36,
+      "photo": "bb7e564d198d434ef50e381ac171a36e54a6707c337c3cb144a08709cd9f8a83",
+      "outline": "6cfb3d5be4053375512a8ea528a9161f6da072ccb9f8eda93a77dbe6b387c43d",
+      "model": "e3d715a441db3a860a1956b46f766b16feebb5d93f936ae0173778c0a25f1801",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "8b3be503b1cfd7029df540e811da058b1b2340b5469a968569408e67df630bcf",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0013474",
+      "segment": "11612000",
+      "width": 33,
+      "photo": "bb6e8ecbea3625c00df172391fb587e800a2ae3d9848cbf6d08e3da58f578b14",
+      "outline": "f56d6fb831e1b88cc997689100047017c59ac630fe661d93aa27143a92c32785",
+      "model": "ae51968bfa296c9b08565b7652fec98b246c5dcf116a0dd0ab795f19a19ecd54",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "10744501fb1e43b024a7af77e563032d575fdea96cff991681a67bb13d798540",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0044425",
+      "segment": "11527000",
+      "width": 34,
+      "photo": "cfc17380e52c625040793c97048d2d3eb1a2da2ca6a0d20a8f7c1b3f7b384d53",
+      "outline": "5b99aa05a0c36ef9eeed246a148073d004fded917afd31c931048ed84857affd",
+      "model": "921705256046463f08565bbbd5ddc1c7880f7bd39d440dcedb856930552ac04a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. Foliage nearby makes the edge unclear."
+    },
+    {
+      "id": "0009581",
+      "segment": "4026000",
+      "width": 39,
+      "photo": "71c3fc34de22f2050d57d49ab0e56f5fbaca2046745b0abd2f5ea4a039e57f06",
+      "outline": "fad67d978f620e85f492ee4a615a9a9727337d42a6952a9d950525a65cab1cf8",
+      "model": "ddb6af4da6717aa4b31411ce06afb7f57b6c58ac3487cc8f782a6d3ab8e84914",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "8f754184b1803103f4fbccdb5e0dbdfbdb78b1d690119b1b598c02e14a9f0b48",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0050663",
+      "segment": "5141000",
+      "width": 31,
+      "photo": "77768ccefc6fd247af3a16d9c7dd1f297059b6a1d01ae17a6a9451c1d0488c7d",
+      "outline": "7bd3b2bf52d5ae2220ab800bbc45a52e2b9f20112f01c3635d1b372eba102725",
+      "model": "a8fc8e1fea7b59b245c67082d08622b7e4eeac98176ce1f45befc9b4c93e6f7a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "c482b61415edb7e41401ddb859b010c392c2fb8595fbaf734b57882cf3766586",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0003776",
+      "segment": "10038000",
+      "width": 50,
+      "photo": "db4cfc157698045b0c2b3991ed911b6aae97a4baf7f19d394a7624f7ee8d80fd",
+      "outline": "6d6ec370dc72a3550ae9dc76fc7da1f50bd950a32f1f235edb7c8a6ba4e1ec18",
+      "model": "78373231bc225a40615e344236a50f69d57ded1fbc3fc9ffb2321a121a473aa8",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. Its rounded outline would not fit a straight division."
+    },
+    {
+      "id": "0013788",
+      "segment": "1342000",
+      "width": 43,
+      "photo": "c5f1d489132ebb70be2d90b70d287915435043a67691d3ebf47096c147e742e0",
+      "outline": "d1014e23f61010ef6da256cb2a0b0dff77934bd7ddf26c6d8fc3a885383d9d0f",
+      "model": "54fc085cafe8626c4225587b9bf9f0910f26861dbddb21b2341659c7cd0dc066",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "d9120b51926b7de91963ae8315341ff17d355cab4b00d64c1ad2241da676b5b2",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0016770",
+      "segment": "12406000",
+      "width": 40,
+      "photo": "03064f9ba2468dcec698f61171bf93d39fe91ebc95cfaf52006c883fe9a6c03b",
+      "outline": "1941d5ed4d052f3077fee0232609145c676b184d0e1cda4dc268cf16bf7fd724",
+      "model": "d5a063d0697c3e25b20cdf70fa2ae02a27bd1760af8796878ff024383d645bd0",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "348ad609219e75ee8d07d22a52a342a462911f2cd1f51da60f83008f7ab4e1b7",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0032001",
+      "segment": "1017000",
+      "width": 33,
+      "photo": "86bf1f26d60a9a0bdcd20f44b5dc73387beca432b2ce2146c8ac3a8ad316a5a1",
+      "outline": "cfc283f4b0c1545df6d6096454a77e5b04c69e8a0652789f262653f0ce6a6492",
+      "model": "cb1e483fb32b5a11fa991945f6bff2eff795f5e2dbd2c7460165c12450f1c1e5",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "f46a9a28a363b3af2771790bf75cad481783b3cc1f2fad54d08ff0cbe6312139",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0007217",
+      "segment": "10611201",
+      "width": 38,
+      "photo": "1f54262b86b1cb4636da3a4d6885b2374dcace2acfb775366b313f5eb70df581",
+      "outline": "0850fc149808fe192639ad9c0d8f6d1f8208466f2647529ae8d3fc76d2bc8519",
+      "model": "2fc57d9232065a0c7e7977dc5f2ea9c154c6f3c0b71fa8a19995e1f2fedb364f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a2467b107b3e3da04678a2013aba48627028257b7229ff04bcb0cf63c8994d5e",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0031611",
+      "segment": "1341000",
+      "width": 33,
+      "photo": "ed181e76afc41039066dbe9fce355654d9154383e741116498afa0bdbe7333c9",
+      "outline": "4b9438387e20ab766d0ae9918a9e49ca258a785cccbdd850a28e8801b2b69d73",
+      "model": "0c6f03f8188790188f79e7c01949bc6b4f8b19d6ed4cf018bf9ab3ef7736bfb6",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "7a603bff5529a464c38709edc08d5ab386d94ee182dd55cf1a2355ff76939097",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0022276",
+      "segment": "1426000",
+      "width": 38,
+      "photo": "7f770cb89c1515299d8feae32eb8199a452e0e98c61ed6319090c44a272fc36c",
+      "outline": "046b0751a004cd9ce3368a9643bae1804864e6da85cc8a0f9998ba69a63669dc",
+      "model": "1f64868306715d7b0d941482a807afbc8c001b1d0b8b45908bc06c6cf3b3fd7e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "0f23ba3671e4fcdb98953779b3b8cb5ace1ad4642be800d9e5c8cabc82bc8643",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0018381",
+      "segment": "1325000",
+      "width": 43,
+      "photo": "dbafe1ab5085ae873bd713f119e86f98d4c2abfa7bef668a92efef5d68ad4a94",
+      "outline": "23d678d2232f49d65548060f3b7193bc1a561d1467390c7494e1947acba1b77a",
+      "model": "6f3a213eb316fd1672600f568aa68fb797cc16d4eaca4d5eef8750e2efd9474d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The south end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "ad5735c4f62dbc1ed962ac1f4c26203bd15cbbfce346e4eb704add1c82e562e1",
+        "note": "The darker south area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0032927",
+      "segment": "573000",
+      "width": 31,
+      "photo": "ff5a6070529b89fc4913a48339e7e3a1da8736ce75548c441d834bb12fc12ac3",
+      "outline": "5c325745d0ef8b9b091630e88c4c63b8cca88040e96c9bc0cea04a979a608fa9",
+      "model": "adc6e1979596162e78a8d68cd6a9036fe1685d379f15b71c1f39487aed7ca4ff",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0002302",
+      "segment": "2497000",
+      "width": 64,
+      "photo": "0f672380e3c48f1eb900c7682d02c5d6dff502dc7f6b5d4c3cf46bb79e3eca46",
+      "outline": "9adad05b2b46463beea94388601552f33e7d7b6892f0e9cc3b4c31e2acbec18a",
+      "model": "41483ffc1df7efbf75e280a4cb79d99c09656bedcf2b60038341df2a1f6597b5",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. Foliage nearby makes the edge unclear."
+    },
+    {
+      "id": "0017828",
+      "segment": "1526000",
+      "width": 35,
+      "photo": "bcf9c45033d3dc7ae72930bdc47905c19763ceeb2349670b0bf3807445af9bce",
+      "outline": "c3200f6ded6d9c42acf590d7b7aa28f8990208b330c9c201bfe5d56587a4befe",
+      "model": "750fe3d4c7ca213167eaec593815e5e7694fe44ae9d0ef3f59b8915c79b6c4ec",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "187f8f7d088b5caec7f34d92f36a6d51ef5dc50a9b5d3c3b148749ab8401d98b",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0010637",
+      "segment": "7024000",
+      "width": 45,
+      "photo": "e12bcf75ada58de59a40580a578f614735d82ac6b1f0133602c64aa79eb01e08",
+      "outline": "64fd2d543f2707cf5fcac39d4078bab2a49761475cf840b215f148e807fabdce",
+      "model": "f5ad324a5f2db06489df260904b9850676f4463260f5bf281843055664ce60d6",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "4d3af3518187269a159b3542d00cf66e184a7bfdd2e605237dbb084be392c090",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0013183",
+      "segment": "10385000",
+      "width": 52,
+      "photo": "f6576993877d842e83a51a25b13d76d88c40529bb2533924fbffd8b312ef297c",
+      "outline": "836acbbf9281d4ed1ca58d16a14c59273d63dc66920bf15551f366e5b9d4662e",
+      "model": "dd269ec4b4ca4df8a2a1c3a68439b7ff3edb27532830ee4b7c8eabf0315a6934",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "e1d8e23d1f986112eef54ee6459179aa5ab9d744627ccd416362df3701a1e864",
+        "note": "The darker southeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0022789",
+      "segment": "9131000",
+      "width": 35,
+      "photo": "34988bf7a8655e73a9c47f828ab4d435507e7a48b3557785281081f8cc10a893",
+      "outline": "10e587968bc7edb12d4598b2acb60afddd019163bf8c599e1d6a17bdb3ccf07d",
+      "model": "6cf1b4bc7ef09fa5d02faae39e4e366f24546c09f35720e4fb7f23df9e88477c",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "60eddabeddf653f6057558960f61c09394c28adca30eacf0a23868b02c4755b6",
+        "note": "The darker northwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0003542",
+      "segment": "2477000",
+      "width": 126,
+      "photo": "1880a09534901d555fc2fa07c9d62ceaf938f2e55de2e8c8b567ed9e3b7cb750",
+      "outline": "eb7f15844d9a33b5b3d96f7bf9acd573d0d2a3a00449adf4b35585138bf03ef0",
+      "model": "11a6e820719ad59ff8be6bae9cb76b411833d9b145fc7cb430f09f8c29714a96",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "9b47d94933288a9dbd73b9ddd76ad28615fec8cc1d7822d90a0c1e36ccfbfbca",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0016855",
+      "segment": "13755000",
+      "width": 36,
+      "photo": "f946937eae005bf21ab68ddbb62c6755236ee04ee5ab7ec7d5aa76087c4b4b11",
+      "outline": "4a8fe62dacb8ffcbfe049540f137597d2fb50b3d24618829410fbc903511c391",
+      "model": "c1f6e18c1617efe2ce7111b5944f6b610c67bc3ee6a154904b63c9461db5630f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "8bf2a2d69b7c2e08e436d8caf6b23bce55c3a3c3acc5a4b1610fe52c388eaf25",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0003365",
+      "segment": "2734000",
+      "width": 68,
+      "photo": "9ba12302edf7cd1ed023f6c5aeaa85ceda479e00d53070a8e963598416199231",
+      "outline": "74aba109ef58f2f1b05e5ec8dc32f6574d464c7d2406a5d5cdae05ec1e78d680",
+      "model": "f6b5530455262f22bba2dd7258ac9151d7ce1f05ee505f10439d36a30a4a05e5",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "d4acece75013ee7add2fcbb609cf942e81a1fddbcf1c747df7895ac188a4c655",
+        "note": "The darker northwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0004917",
+      "segment": "7503000",
+      "width": 87,
+      "photo": "db05bb7db9bfa16ca5360427f37b46e5422921a0788ba490565179647e451456",
+      "outline": "3838c78682fb68293544c329afae6ea70edd3263d718b2ca9544444a274f0246",
+      "model": "8d9666f4a97ed619a619b2ab13fdd0543eb1972db4db80e294cb73144b824dd4",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "7f34c16a23eeb8f9b1ce24d8f3a86543f4e8e1f52d35341c8aaedd022a9e561f",
+        "note": "The darker southwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0046391",
+      "segment": "8003000",
+      "width": 28,
+      "photo": "974db78a0263bb1bf8e6d9c2cc40abc82d75e71d44efaa43f23051c7406b2307",
+      "outline": "83ae4b4ee8437c808adfdf0fac44508133565e0f5ba1f50ab175491fe48734be",
+      "model": "97804d0e5e9582f29d37dffb5fad4e64f2ac3125a1396e0f66335d992d0c0ecb",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the northeast side of the outline, absent from the uniform game roof. Foliage nearby makes the edge unclear."
+    },
+    {
+      "id": "0002406",
+      "segment": "2734000",
+      "width": 75,
+      "photo": "8f746292e3fa210ea7bbefddd261e4a4ef90951bb2cd5300b63fd4f2abfb8f6e",
+      "outline": "5201e4d896caff0127cd36a2b30a994654ff430750b60ad85475938aff916283",
+      "model": "8b1dae27195bb74da9c379ccef2d976c4661cc1c48fd47a5afa0fe1153058eec",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "2112eb7daaf315ad49f842ee21a2ea38bd90dd1d7365c07114228e58c2feb097",
+        "note": "The darker northeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0015516",
+      "segment": "6120000",
+      "width": 30,
+      "photo": "26195483b22c5a881bebf7779813509765023b961a47aa0216fb5e5e6186db64",
+      "outline": "7831b67d1dad5a86c66185603fa7aa5b4f389d9c0a1626b28276bbee5fae55fd",
+      "model": "bc3b7de43e7c4759f6db3f9e83d72eaeda25d92fa52d7a64393c91ad63882914",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the west side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0031195",
+      "segment": "1396000",
+      "width": 32,
+      "photo": "354fa6c0ea2229b1d582f59bd16a9d6bf40ca64a0b0a099f55ae4ceeb85c62d8",
+      "outline": "691ef4d5f53b7e834cd4f5804efc244058d9157e15c4e9a8888729650574483b",
+      "model": "1957df32a0c45ceff798d670b577d11a528f71350d1a03ab5a1791792107f267",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "bfd4138902a5e9506275b89affc60672478a2d9ea43ef1cbf73f578df95d7f6c",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0007394",
+      "segment": "9795000",
+      "width": 43,
+      "photo": "3feefbdd8f7df84bb657546d01529c3f22d5409f8f56b834cacce4abdc7e9e97",
+      "outline": "5c8d7684416b87025faaa33beec9a918b34adbb14a3a043a75342c98f23c06e6",
+      "model": "01e7e98b65ecca87c05bf9242a540b108f1b4bcc8c7fbb31b4ec8ddcbd8ec41a",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "194d7d27bb6081f346f0b3cadb735ec69387d17bd0f93fd0b90365bf0e76b4d6",
+        "note": "The darker southwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0001620",
+      "segment": "9558000",
+      "width": 86,
+      "photo": "c281d413dea85f347bb66ee11e6737dd92b8bcf1a4b6367bc72548322cf0cb36",
+      "outline": "59778472bc41125c6a1123a96813f356001ee80c1749a8565efa4768bc32355d",
+      "model": "65262f362189d15b2a848f74c6dd10329c4e66923a4f064cf55e39ad3068d6c2",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "acb1bb375f95c8e7c1b1c2f2f9c685bd4be5005ba835a4190b4cdf73003cdb85",
+        "note": "The darker northeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0016244",
+      "segment": "4429000",
+      "width": 31,
+      "photo": "5cfd7086a800dd29290b6cf48ac559208b76250dc2bcc24c85cbb19ac260549d",
+      "outline": "329b93587353c41a2bc8fc2ee7287367b022782fb5811e68847364a533661d5c",
+      "model": "126771d12255f11ba7b40dadbfd437224d62e72db7b688d634df5d4b35606484",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "13a57fcf4fbe5f483b1a3b8c8a6087a59c9dbb1cbb95889670daf471e28f27ca",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0007625",
+      "segment": "5208000",
+      "width": 46,
+      "photo": "a18011c43e721cfd375f837a11f5077b4b5b5cb63c75302ea57c4591d914502b",
+      "outline": "1c0c96336a8da6c6919578ab6e3ef9764f6c78affaaf0169934cf2a427631312",
+      "model": "57d659b72edfc75a7f1fd59fe1f5d064a3ad295b713bdd48b4b3a45668b9df83",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "f95a235ae75ce979d7037f128efa7b926f6c73e11c2644bd427643c480a8a106",
+        "note": "The darker northwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0001775",
+      "segment": "9555000",
+      "width": 85,
+      "photo": "76b7e8574301423a5f7d54e819a04124f33f75862efd3ac46ea0252b159107d9",
+      "outline": "2350f3be47b5a71c704c411e9d14d1a3c8c160fa3814bd45c716c88c0755f413",
+      "model": "bf0bf4cf3861b725f45a79a180173643d5cdf3192a51f9b9718d87a141f11fd8",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "9741c9b0f0328bff8701f4d0678a498f19795f9dbfe8bbd9c00fa0ee5854c980",
+        "note": "The darker southeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0001873",
+      "segment": "5331101",
+      "width": 74,
+      "photo": "794c0be62a8f4e387e90b69aa09abe9456f92eb9cb1524f0f61bbe66d5a78ed4",
+      "outline": "1532bf08305326856e8d04d7d6617add070c5f58ed24fba8a06b5b55990f0820",
+      "model": "058f58946485bb1739923730126db4e675696b2cb462ff43e79b2f2ff513c224",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "ca4cc07d177c8648d97f07b4a02b90e681da292fe327a5f8de3fcc5540156ac8",
+        "note": "The darker northeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0022074",
+      "segment": "7724000",
+      "width": 40,
+      "photo": "0001b9a5906292174e71bfcc9bef577160fa1bddea1a524ba0601c53dd7d7baa",
+      "outline": "aee7a9e9c1e498555699a927a6f1d8241ecb6069aed8a95c22241f877232a2bc",
+      "model": "7f4be2d43b7a8c759bfea9533accae45401518c07d06a4e7424088175272789d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "c5f3bd1a4de272e3d263d4eb2b9153163abbc6d8ff0a76b2174e6674b01b3826",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0035957",
+      "segment": "8595000",
+      "width": 31,
+      "photo": "2eee588e042c325846867855cbb70f3a141b1930d7585970a22532593aa33e23",
+      "outline": "1e9fb68018bd30bfd4415dcdbdcbf5e27ab62c3f709bbd8c65ca83af0e1fae61",
+      "model": "255e0f1980231104689134912b80cd9e79345adaabfcc40c60b9b58bcb03828b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "cead43341a2305ab4deea6cbb20b0068764c5629a22704a23bf8f750076c3a69",
+        "note": "The darker northwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0009233",
+      "segment": "214201",
+      "width": 45,
+      "photo": "24747e686a79bdad42505ffa123225ad78aeb29535b697210820a23f108015cc",
+      "outline": "c427f05c23a0c7073bfe03219d959f620412187bc34a79ea66b417d3aab6ae41",
+      "model": "05c5db3302bc32233b416826325478d9e51ac21cc1bb0e20cdcce506a21f5bbf",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "3fe6b742912ee021ad65a6d1aa0a9871bc239bb439698f99778ac1a8603358b7",
+        "note": "The darker northwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0019396",
+      "segment": "13005000",
+      "width": 48,
+      "photo": "d34713b815021abf4e49ab89462769b5a23490d3ac56dac4f523d6bf7cb7b7a9",
+      "outline": "3c9ad19ad6d72c58a15fab7988fbedccf59c6e5233d4e4175eb4060987c6617f",
+      "model": "ff41ae69730e51247fbfb2c9ca30328f2826a700f0bd140356faa4f96c8f0010",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. Foliage nearby makes the edge unclear."
+    },
+    {
+      "id": "0019906",
+      "segment": "9825101",
+      "width": 48,
+      "photo": "640e41f905900cf197d77f09dedb9098a6d6c8f056a9481c9d4997452ee4cfb4",
+      "outline": "b4e63c200fa102a298ec705edc84b3cd2878ea05188fc426238461fb0bb7c931",
+      "model": "e109e77847e35a39977928e5ee6058e76d4ca3b8250443f2673f1efdf4686fd2",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "9ab6d568325058b7a08d067d0dec3b9025ef680a9e8ba75f4c82f1df3c5ef77e",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0019911",
+      "segment": "9161000",
+      "width": 39,
+      "photo": "4e0d8ca2b8aec4929ec0d5815aab575278a20c38eb02652b36aee34ca42e203d",
+      "outline": "0df503884e43dce4315e33c7a7e87244d306871c3f0263c1cb917a9cada663e2",
+      "model": "2c7318cb9071427af474ee18246aadfd950295c7d77650a667d7f6ea938aa71b",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the northwest side of the outline, absent from the uniform game roof. This may be shadow or an adjacent surface. I left the roof unchanged."
+    },
+    {
+      "id": "0020080",
+      "segment": "11377000",
+      "width": 42,
+      "photo": "9533358f917d503285dc879bfc750f11f60d17896a2a0e0f9a011f26c5cfa65d",
+      "outline": "efe8d990e070706e7df67883af9b7f69fdfdca834facd5bf61cb00b33c248bfb",
+      "model": "affbdb7c6bb6fc62d5ca13a0a1f6fcfbfce17635c6fc029d01e4da280748eac3",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The west end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "2e4b1822ce7c2f4f930fb367e725288d450618f7cf16cb1bd9a2625d1b34275c",
+        "note": "The darker west area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0022713",
+      "segment": "11463000",
+      "width": 37,
+      "photo": "0794d679bd1055b57452bad82383105989c123a6e9bc8b8899dde71fde49a780",
+      "outline": "2bbeca6557ef4e7238826728776b0bd0033c352453b9fc7921a4752a6e6df695",
+      "model": "dc7c68f771340b8b4f7b86afe27ec20b3745ab5af0f38307c0b55ad7d6f1ba5d",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "29aa7a3d0676de59a613f8ebf886ba2646c529c21e1f19c4f845bc6fa153a63d",
+        "note": "The darker southeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0011745",
+      "segment": "12886000",
+      "width": 54,
+      "photo": "d9b6fc0bbeb785a7b624aa53dfe4fcf80d619d73e4909b0f77b2bb29e34991fe",
+      "outline": "c236444e0f37f00db81810e385084d93bd1ba33bf71cd188ecf16fe80ab9f67d",
+      "model": "10ff09e094fd4236284d7485e3dcee9778e489918c6e25777d4655796b0a1df4",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "Dark patch on the east side of the outline, absent from the uniform game roof. Foliage nearby makes the edge unclear."
+    },
+    {
+      "id": "0005312",
+      "segment": "13779000",
+      "width": 53,
+      "photo": "098e0ce204b9900573e0f8f8e1b04129598ef83d54caf8fec912f33af1ed5148",
+      "outline": "698e46e57146bfb0259bf762b45c8661316d160ed8ae0094b8521b914bf64901",
+      "model": "66d213ea90d1543a751f2b71ae6bb837cdc1f136b16d426b00a7a161405cc135",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The northeast end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "e9d5ff4b4d4014fd5fbb77665562cf41be5b72eb096ccfd9ae48c11392ade4aa",
+        "note": "The darker northeast area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0024496",
+      "segment": "3660000",
+      "width": 36,
+      "photo": "a70d37c646164c5cb9b3288387a0df2a09b4747ce206697399868426dfd144a3",
+      "outline": "b7a6dff2961892281dfd75c9ea42966c0e07f5e2dfba0fb411a5ce5218f4e4fe",
+      "model": "54495bfa0fc492cb9a2eaebb32c26510235d05c12b81c9f43e773da354aac7c1",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "2ec31d89a60cd3f914f580e7708dc1741b105cbecf5e5c93a2f69db43c2b318c",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0033818",
+      "segment": "3661000",
+      "width": 34,
+      "photo": "317851adaf9bbf5546b9e552c715f9b88a702967fd9884f9d77fc1f6a084816a",
+      "outline": "ba0d0d1ddf6c33264c7ecdf3b5349e87110a18d257c0d5233f47d0f9771db2db",
+      "model": "1e759120c64a5caeb55423038e4f9bd07da04c9f7d1e0f5a672c486ae4bbeeb3",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "0771e4166edbeb2286274fd796f626bb0e6ddcd4525b07d19be0cac4eaa1744f",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0033944",
+      "segment": "5407000",
+      "width": 36,
+      "photo": "527fed4ef482b329ba26df217bd74eb98d4e13b78babb9b15fc238a4bdd2b411",
+      "outline": "baee993591a9035b5c14d3f0138c395857152090f11d99372a103feca2728f5a",
+      "model": "4c23dd1e8e9b571c521dbf9e6690b904807397c2d4526e4e24771ef519f2438e",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "c63aea8f3a572644a636836d7a0ae259304d09a2863f941d0bf8d750d652d4a1",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0018547",
+      "segment": "3138000",
+      "width": 40,
+      "photo": "f373534fe0c7388912650c26cce2cb98aaa916157f1c2ec3272003ceac905bf8",
+      "outline": "e391fc5d1b4c3790d809e490ce45b77b9ffb2044fd23ab3af8ee113b710ff046",
+      "model": "c1eb19d3824ae91c1beddea3fa8d4154686178286caf4c8c394338429df7953f",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "a2f642f0663bd657732ca31e64da25cb62ae0ac10ddae32c557c70c032a72e60",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0016329",
+      "segment": "13629000",
+      "width": 34,
+      "photo": "34ccda4bc4811e3913fd5ec694afd01edff558d1a2769215b10c4225624d6fe4",
+      "outline": "9572d705ecb859907f20c296cd8141b13b6560638912fa084255a90a59169869",
+      "model": "b54eb8e7d61c82d139c5f5c95f1b4cef62ab7744d2e8c24316640ce45dfd43fc",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "7880e6c25c03bb26815159b73e4b4977b48bb5468213efae9dd0b5f944513d35",
+        "note": "The darker southwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0029752",
+      "segment": "8329000",
+      "width": 34,
+      "photo": "d6a29739f62b66fde79a3d5ce47ce5c8c8f09e3541aabe9ee4ab95e360d608b3",
+      "outline": "05b30a81ecd6701826339df6c361bc0369148b9b258a275318cb5cc215aa3f34",
+      "model": "dc4840888df0f4a64f7de7eae6cf943cdb8dd0a8f131ddb425260724c7f48834",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The north end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "dd7e5c156505e4895389662c07bfb5531d00fa8dcc49212d3afcc4a294be9a9b",
+        "note": "The darker north area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0009979",
+      "segment": "2218000",
+      "width": 39,
+      "photo": "b4316e214c1115080b25c1630e7e1d5e263db063638b0d01ab8e0f5fbc7d3e31",
+      "outline": "8712357c8bbc217c9c4ece4f5561da002dfdf038501dddf2eb6f8a07eb5d5c0d",
+      "model": "34c10e5383b13f3233e81f7aa57fc75c22ea7047529fc8f5029f7be6908d9213",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The southwest end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "37a04a6a4028ab71b4caa703bc5d1fdd179c63c6c49f8e701dbe3f14ea795cb0",
+        "note": "The darker southwest area is visible in the new render. The straight seam approximates the transition."
+      }
+    },
+    {
+      "id": "0001046",
+      "segment": "15093000",
+      "width": 133,
+      "photo": "55bfc1a9ec27c565f0201cf9b28fba4ee72cc1261441d422050f0962571de009",
+      "outline": "6973871c2b071c228471c9481b0f1ea997dee5e085c69dca69878d7cc17df144",
+      "model": "b79ef7eff197db08e1d22b33bfee8dda6aa659813977b71ca5afd6d43bd77428",
+      "revision": "masked-catalog-1797628783228181608",
+      "note": "The east end looks darker in the aerial view. The game uses a single finish across the change.",
+      "recheck": {
+        "revision": "sections",
+        "model": "10752baf9efe93f390581e6590e64ecba6ea261badcd6b0dfa66214ef76332fb",
+        "note": "The darker east area is visible in the new render. The straight seam approximates the transition."
+      }
     }
   ]
 }

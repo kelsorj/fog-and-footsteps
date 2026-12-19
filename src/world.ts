@@ -42,7 +42,7 @@ import { noriegaArcade } from './noriegaShops'
 import { shopWall, storefront } from './shopfront'
 import { fitWindows, glazedBand, measuredGarage, type WallWindows } from './wallWindows'
 import { paintSample, wallTone, type WallPaint } from './wallTones'
-import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
+import { storyRows, roofSections, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
 import { terminalOpenings } from './unityLayout'
 import { unityDetails, unityGround } from './unityPlaza'
@@ -548,6 +548,7 @@ function architecture(
   angledDrive: number,
   foundation: number,
   profile: RoofProfile | undefined,
+  section: number[] | undefined,
   projection: BayRecord | undefined,
   clearance?: Uint32Array,
   renderedDrives?: Set<string>,
@@ -735,8 +736,11 @@ function architecture(
   if (id === '0000139') return marketFront(batch, { ...item, base, top })
   if (!persistent) {
     const tone = roofTone(tones, id, choose([0xaba69d, 0xd5d0c7, 0x918c84], r))
+    const pieces = !shape && section && roofSections(p, section)
     if (shape) pitchedRoof(batch, shape, tone, plaster, trim)
-    else roof(batch, p, top, tone, 'roof')
+    else if (pieces) {
+      for (const piece of pieces) roof(batch, piece.ring, top, piece.tone, 'roof')
+    } else roof(batch, p, top, tone, 'roof')
   }
   for (let i = 0; i < p.length; i++) {
     if (projected?.edges.has(i)) continue
@@ -969,6 +973,7 @@ export class CityWorld {
   private foundations: Uint32Array = new Uint32Array()
   private roofProfiles: Record<string, RoofProfile> = {}
   private flatRoofs: Record<string, number[]> = {}
+  private roofSections: Record<string, number[]> = {}
   private stories: Uint32Array = new Uint32Array()
   private paint: WallPaint = {}
   private windows: WallWindows = {}
@@ -1004,6 +1009,7 @@ export class CityWorld {
       angledPaving,
       roofProfiles,
       flatRoofs,
+      roofSections,
     ] = await Promise.all([
       read<Info>('index'),
       fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
@@ -1028,6 +1034,7 @@ export class CityWorld {
       loadPairs(url + 'angled-paving.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
       read<Record<string, number[]>>('flat-roofs').catch(() => ({})),
+      read<Record<string, number[]>>('roof-sections').catch(() => ({})),
     ])
     if (relief.byteLength !== info.grid[2] * info.grid[3] * 2) throw Error('Bad elevation grid')
     const world = new CityWorld(
@@ -1066,6 +1073,7 @@ export class CityWorld {
     world.openings = openingTiles(openings)
     world.roofProfiles = roofProfiles
     world.flatRoofs = flatRoofs
+    world.roofSections = roofSections
     // The nearby terrain, buildings and physics do not depend on the distant layer.
     const binary = async (file: string) => {
       const r = await fetch(url + file)
@@ -1462,6 +1470,7 @@ export class CityWorld {
           near ? lookup(this.angledDrives, item.id) : 0,
           near ? lookup(this.foundations, item.id) : 0,
           this.roofProfiles[item.id],
+          this.roofSections[item.id],
           near ? this.projections[item.id] : undefined,
           this.streets.groundPlans[item.id] || this.railways.data.clearance[item.id] ||
             this.land.spaces.data.yardRoofs?.[item.id] || sloatWings.has(item.id)

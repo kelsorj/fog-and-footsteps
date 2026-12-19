@@ -1,0 +1,261 @@
+"""Find broad changes in roof finish along low, elongated building footprints.
+
+Run after roof_insets.py. Keep one continuous roof and split its color only
+where two consistent interior samples meet across the full width.
+"""
+
+import json
+from collections import Counter, OrderedDict
+from pathlib import Path
+
+import numpy as np
+import shapely as sh
+from geo import utm
+from render_survey import sample_image
+from roof_survey import URL
+from street_survey import DISTRICT, WORLD, footprints, read
+
+# The wider 2022 image shows shadows, foliage or other shapes that the
+# transverse model would mistake for a second finish. See aerial-checks.json.
+UNCERTAIN = {
+    "0002302",
+    "0003776",
+    "0007574",
+    "0007692",
+    "0008254",
+    "0009202",
+    "0009663",
+    "0010468",
+    "0010685",
+    "0011745",
+    "0011795",
+    "0012160",
+    "0012232",
+    "0012807",
+    "0015516",
+    "0016712",
+    "0017567",
+    "0019246",
+    "0019396",
+    "0019571",
+    "0019808",
+    "0019911",
+    "0023353",
+    "0024432",
+    "0024530",
+    "0024960",
+    "0026673",
+    "0026930",
+    "0027415",
+    "0027628",
+    "0029108",
+    "0029179",
+    "0029710",
+    "0032316",
+    "0032441",
+    "0032927",
+    "0034723",
+    "0034891",
+    "0036643",
+    "0039071",
+    "0039744",
+    "0042414",
+    "0044425",
+    "0046069",
+    "0046391",
+}
+
+
+def boundary(points, axis, cut):
+    """Require exactly two crossings away from vertices, including the wrap edge."""
+    offsets = points @ axis - cut
+    if np.min(np.abs(offsets)) < 0.08:
+        return None
+    ends = np.roll(offsets, -1)
+    edges = np.flatnonzero(offsets * ends < 0)
+    if len(edges) != 2:
+        return None
+    fractions = offsets[edges] / (offsets[edges] - ends[edges])
+    # The run between edges starts on the side after the first crossing.
+    i, j = edges.tolist()
+    return [i, round(float(fractions[0]), 6), j, round(float(fractions[1]), 6)], ends[
+        i
+    ] < 0
+
+
+def fit(u, v, rgb, train):
+    """Fit one transverse seam using independent source pixels for validation."""
+    r, g, b = rgb.T
+    clear = (
+        (rgb.min(axis=1) > 40)
+        & (rgb.max(axis=1) < 249)
+        & ((g <= r * 1.09) | (g <= b * 1.09))
+        & (np.ptp(rgb, axis=1) < 85)
+    )
+    if clear.mean() < 0.91:
+        return "obstructed", None
+    use = np.flatnonzero(train & clear)
+    if len(use) < 48 or np.std(rgb[use].mean(axis=1)) < 17:
+        return "small or uniform", None
+
+    # Test metre intervals. The drop in squared error from splitting one
+    # average is proportional to the two group sizes and squared contrast.
+    u0 = u.min()
+    section = np.floor(u[use] - u0).astype(int)
+    count = np.bincount(section).cumsum()[:-1]
+    other = len(use) - count
+    cuts = np.arange(len(count)) + 1
+    possible = (
+        (count >= max(23, len(use) * 0.21))
+        & (other >= max(23, len(use) * 0.21))
+        & (cuts >= 6)
+        & (u.max() - u0 - cuts >= 6)
+    )
+    if not possible.any():
+        return "insufficient length", None
+    total = np.array(
+        [np.bincount(section, channel[use]).cumsum() for channel in rgb.T]
+    ).T
+    contrast = total[:-1] / np.maximum(1, count[:, None]) - (
+        total[-1] - total[:-1]
+    ) / np.maximum(1, other[:, None])
+    gain = count * other * np.square(contrast).sum(axis=1)
+    cut = u0 + cuts[np.argmax(np.where(possible, gain, -1))]
+    before = u < cut
+    left, right = [np.median(rgb[use[mask[use]]], axis=0) for mask in (before, ~before)]
+    if np.abs(left - right).mean() < 47:
+        return "weak contrast", None
+    for side, tint in ((before, left), (~before, right)):
+        if not 78 <= tint.mean() <= 228 or np.ptp(tint) > 52:
+            return "unreliable exposure", None
+        # Confirm each finish on both sides of the long axis. Shadows along
+        # one eave, skylights and small patches must not determine the split.
+        for stripe in (v < 0, v >= 0):
+            sel = side & stripe
+            sample = rgb[sel & clear & ~train]
+            if (
+                len(sample) < 6
+                or clear[sel].mean() < 0.85
+                or np.abs(sample - tint).mean() > 19
+            ):
+                return "inconsistent width", None
+    single = np.median(rgb[use], axis=0)
+    paired = np.where(before[:, None], left, right)
+    old = np.abs(rgb[~train] - single).mean()
+    new = np.abs(rgb[~train] - paired[~train]).mean()
+    if old - new < 9 or new > 0.64 * old:
+        return "weak validation", None
+    return "accepted", (cut, left, right)
+
+
+def packed(values):
+    r, g, b = np.rint(values).astype(int).tolist()
+    return (r << 16) | (g << 8) | b
+
+
+def measure(shape, axis, cache):
+    west, north, east, south = (round(v) for v in shape.bounds)
+    x, z = np.meshgrid(np.arange(west, east) + 0.5, np.arange(north, south) + 0.5)
+    ok = sh.contains_xy(shape.buffer(-1.1, quad_segs=1), x, z)
+    x, z = x[ok], z[ok]
+    if len(x) < 78:
+        return "small interior", None
+    rgb = sample_image(x, z, cache).astype(float)
+    if np.any(rgb.max(axis=1) <= 15):
+        raise ValueError("Missing aerial data. Rebuild the roof survey.")
+    u = x * axis[0] + z * axis[1]
+    v = x * axis[1] - z * axis[0]
+    # Assign by source pixel, not projected game pixel, to avoid leakage
+    # if adjacent game samples happen to read the same aerial pixel.
+    e, n = utm(x, z)
+    train = (np.floor(e) + np.floor(n)) % 3 != 0
+    reason, result = fit(u, v - np.median(v), rgb, train)
+    if result is None:
+        return reason, None
+    cut, left, right = result
+    p = np.array(shape.exterior.coords)[:-1]
+    match = boundary(p, axis, cut)
+    if match is None:
+        return "complex boundary", None
+    edges, first_left = match
+    colors = [packed(left), packed(right)]
+    if not first_left:
+        colors.reverse()
+    return reason, [*p[0].tolist(), len(p), *edges, *colors]
+
+
+def main():
+    ids, rings, heights = footprints()
+    tones = set(np.fromfile(WORLD / "roof-tones.bin", dtype="<u4")[::2].tolist())
+    omit = {"0015294", "0168809", "0000139"}
+    for tile in read(DISTRICT / "district.json")["tiles"]:
+        omit.update(
+            b["id"] for b in read(DISTRICT / (tile["id"] + ".json"))["buildings"]
+        )
+    for layer in ("open-spaces", "waterfront", "islands"):
+        omit.update(read(WORLD / (layer + ".json"))["omit"])
+    omit.update(read(WORLD / "open-spaces.json").get("yardRoofs", {}))
+    omit.update(read(WORLD / "roof-profiles.json"))
+    area = sh.area(rings)
+    possible = np.flatnonzero(
+        (heights >= 2.2)
+        & (heights <= 20)
+        & (area >= 155)
+        & (area <= 12000)
+        & sh.is_valid(rings)
+    )
+    # GEOS can raise a floating-point flag on collinear segments. Reject
+    # degenerate outputs before treating them as four-corner rectangles.
+    with np.errstate(invalid="ignore", divide="ignore"):
+        boxes = sh.oriented_envelope(rings[possible])
+    assert (sh.get_num_coordinates(boxes) == 5).all()
+    vertices = sh.get_coordinates(boxes).reshape(-1, 5, 2)
+    sides = np.diff(vertices[:, :3], axis=1)
+    lengths = np.linalg.norm(sides, axis=2)
+    eligible = np.flatnonzero(
+        (lengths.max(axis=1) >= 22)
+        & (lengths.min(axis=1) >= 6)
+        & (lengths.max(axis=1) >= 1.45 * lengths.min(axis=1))
+        & (area[possible] >= 0.81 * sh.area(boxes))
+    )
+    index = sh.STRtree(rings)
+    cache = OrderedDict()
+    counts = Counter()
+    records = {}
+    for j in sorted(eligible, key=lambda j: rings[possible[j]].bounds[1]):
+        i = possible[j]
+        k = ids[i]
+        shape = rings[i]
+        if k in omit or not k.isdigit() or int(k) not in tones:
+            counts["reserved or no base tint"] += 1
+            continue
+        if (
+            len(index.query(shape.buffer(-0.6, quad_segs=1), predicate="intersects"))
+            != 1
+        ):
+            counts["overlapping outline"] += 1
+            continue
+        axis = sides[j, lengths[j].argmax()] / lengths[j].max()
+        reason, record = measure(shape, axis, cache)
+        if record and k in UNCERTAIN:
+            reason, record = "uncertain in wider view", None
+        counts[reason] += 1
+        if record:
+            records[k] = record
+    report = {
+        "source": URL,
+        "credit": "USDA NAIP 2022 via California Department of Fish and Wildlife",
+        "method": "Single change in finish across the long axis, 1.1 m inset. Check both halves of the width on held-out source pixels. No change to roof height or outline.",
+        "footprints": len(ids),
+        "candidates": len(eligible),
+        "results": dict(sorted(counts.items())),
+    }
+    print(report, flush=True)
+    (WORLD / "roof-sections.json").write_text(
+        json.dumps(records, sort_keys=True, separators=(",", ":")) + "\n"
+    )
+    Path("docs/roof-sections.json").write_text(json.dumps(report, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    main()
