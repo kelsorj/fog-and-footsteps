@@ -107,10 +107,12 @@ export function urbanTrees(b: Batch, trees: [number, number][], size = 1) {
   for (const [x, z] of trees) {
     const y = b.at(x, z),
       // Keep the surveyed positions and random sequence for the rest of
-      // the tile. These six pruned trees sit below the high windows.
+      // the tile. The smaller canopies on Quintara leave the upper windows visible.
       clipped = (x === -7124.6 && z === 4586.9) || (x === -7124.5 && z === 4581.4) ||
         (x === -4923.5 && z === 4782.9) || (x === -4920 && z === 4777.6) ||
-        (x === -4917.2 && z === 4772.9) || (x === -4913.5 && z === 4768.7),
+        (x === -4917.2 && z === 4772.9) || (x === -4913.5 && z === 4768.7) ||
+        (x === -5742.6 && z === 3904.5) || (x === -5748.3 && z === 3903.9) ||
+        (x === -5737 && z === 3905.4),
       scale = size * (clipped ? 0.57 + 0.09 * r() : 0.72 + 0.66 * r()),
       h = 3.5 * scale
     const c = choose([0x88a553, 0x96a75b, 0x607c40, 0x748642], r)

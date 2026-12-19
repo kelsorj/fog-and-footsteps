@@ -34,7 +34,7 @@ def read(file):
 def footprints(*, include_tops=False):
     records = []
     spaces = read(WORLD / "open-spaces.json")
-    rivera = read(Path("src/riveraLevels.json"))
+    measurements = read(Path("src/surveyLevels.json"))
     # Keep the source ring for the original aerial overlay and lidar sample.
     # For height comparisons use the same priority as the playable tiles.
     low = {**spaces["low"], **{
@@ -42,8 +42,8 @@ def footprints(*, include_tops=False):
     }}
     for key in read(WORLD / "index.json")["tiles"]:
         for lot in read(WORLD / (key + ".json"))["b"]:
-            # Match the same shallow structures used by the game and skyline.
-            site = rivera.get(lot["id"])
+            # Match the same measured heights used by the game and skyline.
+            site = measurements.get(lot["id"])
             if site and lot["p"][0][0] == site["x"] and len(lot["p"]) == site["vertices"]:
                 lot["top"] = round(lot["base"] + site["height"], 2)
             elif lot["id"] in low:

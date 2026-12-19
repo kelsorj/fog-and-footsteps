@@ -101,8 +101,10 @@ import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { ulloaBuilding } from './ulloa'
 import { taravalBuilding } from './taraval'
+import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
-import { riveraField, riveraHeight, riveraRoof, riveraTrack } from './riveraField'
+import { measuredHeight, measuredRoof } from './surveyLevels'
+import { riveraField, riveraTrack } from './riveraField'
 import { riveraCrossPaving, riveraCrossStreet, riveraTree } from './riveraCrossings'
 import { riveraBuilding, riveraPaving } from './rivera'
 import { santiagoPaving, santiagoTree } from './santiagoHouses'
@@ -437,6 +439,7 @@ function architecture(
       ? sloatGarden(batch, near)
       : taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
+        quintaraBuilding(batch, item, near) ??
         riveraBuilding(batch, item, near) ??
         riveraCrossStreet(batch, item, near) ??
         riveraField(batch, item, near) ??
@@ -930,7 +933,7 @@ export class CityWorld {
               if (retailLots.has(lot.id)) lot.top = lotRoof(lot.id)
               const yardRoof = this.land.spaces.data.yardRoofs?.[lot.id]
               if (yardRoof) lot.p = yardRoof.p
-              const low = riveraHeight(lot) ?? yardRoof?.height ?? this.land.spaces.data.low[lot.id]
+              const low = measuredHeight(lot) ?? yardRoof?.height ?? this.land.spaces.data.low[lot.id]
               if (low !== undefined) lot.top = lot.base + low
               const ground = this.railways.data.clearance[lot.id] ?? this.streets.groundPlans[lot.id]
               if (ground) return ground.map((p) => ({ ...lot, p }))
@@ -1208,7 +1211,7 @@ export class CityWorld {
     if (Math.hypot(x - sutroX, z - sutroZ) < 24) top = 552.1
     if (Math.hypot(x - cx, z - cz) < 27) top = palaceFloor + 49.38
     const check = (buildings: Building[]) => {
-      for (const b of buildings) if (b.top > top && contains(b.p, x, z)) top = Math.max(top, riveraRoof(b, x, z))
+      for (const b of buildings) if (b.top > top && contains(b.p, x, z)) top = Math.max(top, measuredRoof(b, x, z))
     }
     if (x > -50 && x < 1850 && z > -1150 && z < 1350) {
       for (const lot of this.skyline.lots.values()) {

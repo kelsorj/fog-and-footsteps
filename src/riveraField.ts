@@ -1,28 +1,10 @@
-import measurements from './riveraLevels.json'
-import { type Batch, type Building, Wall, contains } from './geometry'
+import { measuredHeight, recordProfile } from './surveyLevels'
+import { type Batch, type Building, Wall } from './geometry'
 import { type Part, iron, ivory, point, shrub, volume, windowPane } from './houseDetails'
 
 // Original rings, 2023 USGS first-return heights and 2022 NAIP imagery.
 // East and west seating rise in opposite directions toward the two streets.
 // The upper booth glazing and aisle positions are estimates.
-const levels = new Map(Object.entries(measurements))
-
-export function riveraHeight(lot: Building) {
-  const s = levels.get(lot.id)
-  if (s && lot.p[0]?.[0] === s.x && lot.p.length === s.vertices) return s.height
-}
-
-// Reuse the collider outlines for the overhead camera. The small high
-// point above the back rows should never lift the whole trackside view.
-const profiles = new WeakMap<Building, Part[]>()
-export function riveraRoof(lot: Building, x: number, z: number) {
-  const parts = profiles.get(lot)
-  if (!parts) return lot.top
-  let roof = lot.base
-  for (const part of parts) if (part.top > roof && contains(part.p, x, z)) roof = part.top
-  return roof
-}
-
 function seating(w: Wall, y: number, east: boolean, parts: Part[], near: boolean) {
   const count = east ? 10 : 4
   const front = east ? 1.5 : 0
@@ -99,7 +81,7 @@ function perimeter(w: Wall, parts: Part[], near: boolean, screened = false) {
 }
 
 export function riveraField(b: Batch, lot: Building, near: boolean) {
-  const h = riveraHeight(lot)
+  const h = measuredHeight(lot, 'Rivera')
   if (!h) return
   const { p, base: y, id } = lot
   const parts: Part[] = []
@@ -138,8 +120,7 @@ export function riveraField(b: Batch, lot: Building, near: boolean) {
     w.ledge(0x908882, 2.5, y + 1.92, 3.12, 0.12, 4.52, -2.2)
     parts.push(volume(w, 2.5, -2.2, 3, 4.4, y - 1, y + h))
   }
-  profiles.set(lot, parts)
-  return parts
+  return recordProfile(lot, parts)
 }
 
 // Follow the same field frame as the existing yard lines. Draw across

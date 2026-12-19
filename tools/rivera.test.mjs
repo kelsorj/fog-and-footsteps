@@ -162,7 +162,8 @@ test('Rivera track, low structures and four neighboring fronts retain their meas
   })
   try {
     const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
-    const { riveraField, riveraHeight, riveraRoof } = await server.ssrLoadModule('/src/riveraField.ts')
+    const { measuredHeight, measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+    const { riveraField } = await server.ssrLoadModule('/src/riveraField.ts')
     const { riveraRow } = await server.ssrLoadModule('/src/riveraWest.ts')
     const { grid, tiles } = JSON.parse(readFileSync('public/world/index.json'))
     const data = new Uint8Array(readFileSync('public/world/relief.bin'))
@@ -186,7 +187,7 @@ test('Rivera track, low structures and four neighboring fronts retain their meas
       assert.deepEqual(parts, riveraField(b, lot, false))
       assert.deepEqual(lot, before)
       assert.equal(riveraField(b, { ...lot, p: lot.p.slice(1) }, true), undefined)
-      assert.equal(riveraHeight(lot), height)
+      assert.equal(measuredHeight(lot), height)
       assert.ok(parts.every((v) => v.top > v.base && v.p.flat().every(Number.isFinite)))
       const offset = skyline.slice(2, tiles.indexOf(tile) + 2).reduce((a, c) => a + c, 0)
       const start = 2 + skyline[1] + 7 * (block.indexOf(lot) + offset)
@@ -201,7 +202,7 @@ test('Rivera track, low structures and four neighboring fronts retain their meas
         const w = new Wall(b, ...lot.p[1], ...lot.p[2])
         const level = (u, d) => {
           const [x, , z] = w.pt(u, 0, -d)
-          return +(riveraRoof(lot, x, z) - lot.base).toFixed(2)
+          return +(measuredRoof(lot, x, z) - lot.base).toFixed(2)
         }
         assert.equal(level(8, 0.4), 0.53)
         for (let i = 0; i < 10; i++) assert.equal(level(8, 1.8 + i * 0.665), +(0.86 + i * 0.33).toFixed(2))
