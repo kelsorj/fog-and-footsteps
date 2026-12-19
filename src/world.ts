@@ -99,6 +99,8 @@ import type { Network } from './traffic/service'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
+import { wawonaCottage } from './wawona'
+import { sloatGarden } from './sloatGarden'
 import { groveBuilding, groveTrees } from './sloatGrove'
 import { motorCourt, oceanPark } from './oceanPark'
 import { sloatWings } from './sloatPlan'
@@ -415,9 +417,12 @@ function architecture(
   const { p, id } = item,
     r = random(+id)
   if (oceanBuilding(batch, item, world, entry.owned, near ? entry.colliders : undefined)) return
-  const motel = oceanPark(batch, item, entry.owned, near)
-  if (motel) {
-    if (near) for (const part of motel) entry.colliders.push(world.wall(part.p, part.base, part.top))
+  const parts =
+    id === '0002297' && p[0][0] === -9165.52
+      ? sloatGarden(batch, near)
+      : wawonaCottage(batch, item, near) ?? oceanPark(batch, item, entry.owned, near)
+  if (parts) {
+    if (near) for (const part of parts) entry.colliders.push(world.wall(part.p, part.base, part.top))
     return
   }
   if (id === '0075945' && p.length === 5 && p[0][0] === -7072.35) {
