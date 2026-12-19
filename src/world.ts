@@ -32,6 +32,7 @@ import { fitsRoof, pitchedRoof, setFlatRoof, type RoofProfile } from './roofProf
 import { parcelFront } from './parcelFront'
 import { noriegaArcade } from './noriegaShops'
 import { shopWall, storefront } from './shopfront'
+import { fitWindows, glazedBand, type WallWindows } from './wallWindows'
 import { paintSample, wallTone, type WallPaint } from './wallTones'
 import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
@@ -518,6 +519,7 @@ function architecture(
   entry: Loaded,
   tones: Uint32Array,
   paint: WallPaint[string] | undefined,
+  windows: WallWindows[string] | undefined,
   frontage: number,
   retail: number,
   stories: number,
@@ -831,11 +833,21 @@ function architecture(
       ? fitThreshold(w, cols, floor, floor + level, blocked, rows === 1)
       : undefined
     const spacing = raised?.level ?? level
+    const measured = windows?.[name]
+    const bands = measured && clearance && !blocked && !flight && !salesFloor
+      ? fitWindows(w, measured, a, end, top, spacing, rows) : undefined
     for (let j = 0; j < rows; j++) {
       const ground = j === rows - 1
       // The garage level has its own trim and entrance. Keep residential
       // windows out of it, just as for a dedicated street frontage.
       if (ground && (hasFront || raised)) continue
+      const band = bands?.[j]
+      if (band) {
+        // One random draw per original column keeps all other walls unchanged.
+        glazedBand(w, band, trim, Math.floor(r() * 64))
+        for (let k = 1; k < cols; k++) r()
+        continue
+      }
       const y = top - spacing * (j + 1)
       for (let k = 0; k < cols; k++) {
         const u = pitch * (k + 0.5),
@@ -901,6 +913,7 @@ export class CityWorld {
   private flatRoofs: Record<string, number[]> = {}
   private stories: Uint32Array = new Uint32Array()
   private paint: WallPaint = {}
+  private windows: WallWindows = {}
   private tones: Uint32Array = new Uint32Array()
   private clearance: Uint32Array = new Uint32Array()
   private wide = false
@@ -934,6 +947,7 @@ export class CityWorld {
       fetch(url + 'relief.bin').then((r) => r.arrayBuffer()),
       loadWalls(undefined, true).catch(() => ({
         paint: {} as WallPaint,
+        windows: {} as WallWindows,
         catalog: {} as Pack,
         revision: undefined,
       })),
@@ -977,6 +991,7 @@ export class CityWorld {
     world.clearance = clearance
     world.tones = tones
     world.paint = photos.paint
+    world.windows = photos.windows
     world.uses = uses
     world.shops = shops
     world.stories = stories
@@ -1229,6 +1244,8 @@ export class CityWorld {
     const state = await readWallState()
     if (state.revision === this.revision) return false
     const next = await loadWalls(state, true)
+    const oldWindows = this.windows
+    this.windows = next.windows
     const oldPaint = this.paint
     this.paint = next.paint
     const old = this.photos
@@ -1236,7 +1253,8 @@ export class CityWorld {
     this.revision = next.revision
     for (const [key, entry] of [...this.loaded]) {
       const samePaint = JSON.stringify(oldPaint[key]) === JSON.stringify(next.paint[key])
-      if (samePaint && (!entry.near || JSON.stringify(old[key]) === JSON.stringify(next.catalog[key]))) continue
+      const sameWindows = !entry.near || JSON.stringify(oldWindows[key]) === JSON.stringify(next.windows[key])
+      if (samePaint && sameWindows && (!entry.near || JSON.stringify(old[key]) === JSON.stringify(next.catalog[key]))) continue
       this.remove(key)
       this.install(key, entry.data, entry.near)
     }
@@ -1407,6 +1425,7 @@ export class CityWorld {
           block,
           this.tones,
           this.paint[key],
+          this.windows[key],
           lookup(this.uses, item.id),
           near ? lookup(this.shops, item.id) : 0,
           lookup(this.stories, item.id),

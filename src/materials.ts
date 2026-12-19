@@ -14,17 +14,7 @@ function texture(ctx: CanvasRenderingContext2D) {
   tex.anisotropy = 4
   return tex
 }
-export function cell(n: number, columns = 8): Rect {
-  const left = n % columns,
-    top = Math.floor(n / columns),
-    pad = 0.008
-  return [
-    (left + pad) / columns,
-    1 - (top + 1 - pad) / columns,
-    (left + 1 - pad) / columns,
-    1 - (top + pad) / columns,
-  ]
-}
+export { cell } from './geometry'
 
 // A single atlas contains variable reveals, reflected silhouettes, glazing bars,
 // blinds, and curtains. The tint varies deterministically from room to room.

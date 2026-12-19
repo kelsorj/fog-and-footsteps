@@ -1,3 +1,4 @@
+import { addWindows, loadWindows, type WallWindows } from './wallWindows'
 import { addMaskedSwatch, addSwatch, loadMasked, loadSwatches, type WallPaint } from './wallTones'
 import type { Mask } from './vehicleMasks'
 import { palaceLots } from './palaceSite'
@@ -103,11 +104,13 @@ export async function loadWalls(state?: WallState, includePaint = false) {
     }),
     state ?? readWallState(),
   ])
-  const [report, samples, masked] = await Promise.all([
+  const [report, samples, masked, measured] = await Promise.all([
     readAudit(marker, survey),
     includePaint ? loadSwatches(marker) : undefined,
     includePaint ? loadMasked(marker) : undefined,
+    includePaint ? loadWindows(marker) : undefined,
   ])
+  const windows: WallWindows = {}
   const paint: WallPaint = {}
   const reserved = new Set<string>()
   if (masked && samples) {
@@ -136,6 +139,8 @@ export async function loadWalls(state?: WallState, includePaint = false) {
         delete faces[key]
         continue
       }
+      if (measured && report && !reviewed.catalog?.[blockKey]?.[key])
+        addWindows(windows, blockKey, key, face, measured, report, reviewed.excluded)
       if (samples && report) addSwatch(paint, blockKey, id, edge, face, samples, report, reviewed.excluded)
       if (masked && report && !reserved.has(id))
         addMaskedSwatch(paint, blockKey, id, edge, face, masked, report, reviewed.excluded)
@@ -153,6 +158,7 @@ export async function loadWalls(state?: WallState, includePaint = false) {
   return {
     catalog,
     paint,
+    windows,
     held,
     revision,
     audited: !!report,
