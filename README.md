@@ -183,6 +183,7 @@ curl -fL --retry 2 "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/20
 echo "cd255268fb81c7073bf10e5325e1d11c601dde5dc5ccd9c1f0b40a8bcb8a9b29  .cache/cover/$tile" | shasum -a 256 -c -
 .venv/bin/python tools/open_spaces.py
 .venv/bin/python tools/overview.py
+.venv/bin/python tools/wall_clearance.py
 npm run audit:city
 npm run review:city
 ```

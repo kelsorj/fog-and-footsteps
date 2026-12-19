@@ -1,3 +1,4 @@
+import { loadPairs } from './roofTones'
 import {
   aerialHeight, aerialWidth, frameWidth, frameHeight, focal, gridCos, gridSin, horizon,
   surveyBuilding, type SurveyRender,
@@ -1487,7 +1488,9 @@ async function boot() {
     network(),
     R.init(),
   ])
-  const [heights, facades] = await Promise.all([elevation(district.grid, 'heights'), loadFacades(finish)])
+  const [heights, facades, clearance] = await Promise.all([
+    elevation(district.grid, 'heights'), loadFacades(finish), loadPairs('./world/wall-clearance.bin'),
+  ])
   const walker = new Walker(heights)
   const parts = await Promise.all(district.tiles.map((t) => tile(t.id, finish, walker, city)))
   el('status').textContent = 'Building the streets…'
@@ -1495,7 +1498,7 @@ async function boot() {
   ambientShade(parts, finish, heights)
   for (const part of parts) {
     const b = new Batch(heights, finish)
-    architecture(b, part.buildings, walker, facades)
+    architecture(b, part.buildings, walker, facades, clearance)
     groves(b, walker, part.trees)
     b.build(city)
   }
@@ -1510,6 +1513,7 @@ async function boot() {
     finish,
     transit,
     parts.flatMap((t) => t.buildings),
+    clearance,
   )
   bridge(new Batch(world.terrain, finish), city)
   const street = new Batch(heights, finish)

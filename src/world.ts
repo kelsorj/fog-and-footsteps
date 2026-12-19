@@ -1,3 +1,4 @@
+import { blockingRoofs } from './wallClearance'
 import { parcelFront } from './parcelFront'
 import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
@@ -434,6 +435,7 @@ function architecture(
   tones: Uint32Array,
   frontage: number,
   stories: number,
+  clearance?: Uint32Array,
 ) {
   const { p, id } = item,
     r = random(+id)
@@ -667,6 +669,7 @@ function architecture(
       continue
     }
     const cols = Math.min(24, Math.max(1, Math.round(l / 2.85)))
+    const blocked = clearance && blockingRoofs(clearance, id, i, cols)
     const rows = storyRows(stories, top - floor)
     const pitch = l / cols,
       level = (top - floor) / rows
@@ -677,13 +680,18 @@ function architecture(
       for (let k = 0; k < cols; k++) {
         const u = pitch * (k + 0.5),
           ww = Math.min(pitch * 0.64, 1.98)
-        if (j === rows - 1 && k === 0) {
+        // Consume the same seed even when a pane is hidden, so changing
+        // one neighbor never retextures the other sides of this house.
+        const variant = cell(Math.floor(r() * 64))
+        const door = j === rows - 1 && k === 0
+        const bottom = y + (door ? 0 : level * 0.22)
+        if (blocked && bottom < blocked[k]) continue
+        if (door) {
           w.ledge(0x414846, u, y + 0.98, 1.52, 2.96, 0.14)
-          w.face('glass', 0xcbbba5, u - 0.52, y + 0.94, 1.04, 1.24, 0.11, cell(Math.floor(r() * 64)))
+          w.face('glass', 0xcbbba5, u - 0.52, y + 0.94, 1.04, 1.24, 0.11, variant)
           w.ledge(trim, u, y + 2.53, 1.94, 0.17, 0.46)
         } else {
-          const bottom = y + level * 0.22
-          w.face('glass', white, u - ww / 2, bottom, ww, level * 0.62, 0.055, cell(Math.floor(r() * 64)))
+          w.face('glass', white, u - ww / 2, bottom, ww, level * 0.62, 0.055, variant)
           w.ledge(trim, u, bottom - 0.06, ww + 0.21, 0.15, 0.22)
         }
       }
@@ -716,8 +724,9 @@ export class CityWorld {
   private uses: Uint32Array = new Uint32Array()
   private stories: Uint32Array = new Uint32Array()
   private tones: Uint32Array = new Uint32Array()
+  private clearance = new Uint32Array()
   private wide = false
-  static async load(city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[]) {
+  static async load(city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[], clearance = new Uint32Array()) {
     const [
       info,
       relief,
@@ -769,6 +778,7 @@ export class CityWorld {
       tracks,
       photos.revision,
     )
+    world.clearance = clearance
     world.tones = tones
     world.uses = uses
     world.stories = stories
@@ -1118,6 +1128,9 @@ export class CityWorld {
           this.tones,
           lookup(this.uses, item.id),
           lookup(this.stories, item.id),
+          this.streets.groundPlans[item.id] || this.railways.data.clearance[item.id] ||
+            this.land.spaces.data.yardRoofs?.[item.id] || sloatWings.has(item.id)
+            ? undefined : this.clearance,
         )
     }
     if (near) {

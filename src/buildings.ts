@@ -1,3 +1,4 @@
+import { blockingRoofs } from './wallClearance'
 import { projected, type Facades } from './facades'
 import { panel, photoKey } from './photos'
 import { Batch, Wall, choose, random, roof, white, type Building, type Point } from './geometry'
@@ -11,12 +12,16 @@ const limestone = 0xe5dac0,
 const plaster = [0xffefda, 0xffe4bf, 0xf0edea, 0xfcecd0, 0xdde3de, 0xd4b6a1, 0xfff7e5, 0xe1dacd]
 const awnings = [0x1e4b40, 0x263848, 0x812d23, 0x3c3731, 0x9b6c42]
 const stores = ['CAFÉ', 'FLOWERS', 'NOB HILL', 'BOOKS', 'MARKET', 'RESTAURANT', 'LOBBY', 'BAKERY']
-function front(w: Wall, r: () => number, period: number, top: number, fairmont: boolean, brick: boolean) {
+function front(
+  w: Wall, r: () => number, period: number, top: number, fairmont: boolean, brick: boolean,
+  id: string, edge: number, clearance: Uint32Array,
+) {
   const n = Math.max(1, Math.round(w.len / period)),
     pitch = w.len / n
   if (w.len < 1.45) return
   const bx = w.x + (w.dx * w.len) / 2,
     bz = w.z + (w.dz * w.len) / 2
+  const blocked = blockingRoofs(clearance, id, edge, n)
   const prime = bx > -330 && bx < 60 && Math.abs(bz) < 105
   const h = fairmont ? 4.25 : 3.22
   const floors = Math.ceil((top - w.b.at(bx, bz) + w.len * 0.15) / h)
@@ -33,16 +38,21 @@ function front(w: Wall, r: () => number, period: number, top: number, fairmont: 
   for (let i = 0; i < n; i++) {
     const u = (i + 0.5) * pitch
     const ground = w.b.at(w.x + u * w.dx, w.z + u * w.dz) + 0.15
-    const bay = bays && i % 3 !== 0
+    const limit = blocked?.[i] ?? -Infinity
+    const bay = bays && i % 3 !== 0 && limit <= ground + 4
     const glassOut = bay ? 0.49 : 0.046
     if (bay && top > ground + 6)
       w.ledge(trim, u, (ground + 4 + top - 0.75) / 2, pitch * 0.91, top - ground - 4.75, 0.48, 0.22)
     const entry = (i === Math.floor(n / 2) || i % 7 === 2) && pitch > 1.8
     const baseColor = brick ? 0xb8a998 : 0xcac3b4
-    if (prime) {
+    const painted = !hasShops && !brick && !fairmont && (offset === 0 || (entry && i === Math.floor(n / 2)))
+    // Preserve the seeded storefront and window sequence on unblocked sides.
+    const pane = prime && !painted ? r() : 0
+    const shopName = prime && !painted && entry && !fairmont ? choose(stores, r) : ''
+    if (prime && limit <= ground) {
       w.ledge(baseColor, u, ground + 1.52, pitch + 0.01, 4, 0.15)
       w.ledge(trim, u, ground + 3.48, pitch, 0.23, 0.34)
-      if (!hasShops && !brick && !fairmont && (offset === 0 || (entry && i === Math.floor(n / 2)))) {
+      if (painted) {
         const left = entry && i === Math.floor(n / 2) ? 118 : i % 2 === 0 ? 60 : 220
         panel(
           w,
@@ -65,7 +75,7 @@ function front(w: Wall, r: () => number, period: number, top: number, fairmont: 
           pitch * 0.84,
           2.95,
           0.094,
-          cell(48 + Math.floor(r() * 16)),
+          cell(48 + Math.floor(pane * 16)),
         )
         w.ledge(bronze, u, ground + 1.5, 0.075, 2.95, 0.12, 0.13)
         if (entry) {
@@ -84,11 +94,11 @@ function front(w: Wall, r: () => number, period: number, top: number, fairmont: 
               1.82,
               0.35,
               1.18,
-              sign(choose(stores, r), '#272d2b', '#fff5dc', 'bold 76px Georgia'),
+              sign(shopName, '#272d2b', '#fff5dc', 'bold 76px Georgia'),
             )
         }
       } else {
-        w.face('glass', white, u - width * 0.5, ground + 0.82, width, 2.03, 0.096, cell(Math.floor(r() * 24)))
+        w.face('glass', white, u - width * 0.5, ground + 0.82, width, 2.03, 0.096, cell(Math.floor(pane * 24)))
         w.ledge(trim, u, ground + 0.78, width + 0.2, 0.11, 0.24, 0.095)
       }
     }
@@ -96,6 +106,7 @@ function front(w: Wall, r: () => number, period: number, top: number, fairmont: 
       const bottom = top - (j + 1) * h + 0.5
       if (bottom < ground + (prime ? 3.48 : 0.4)) break
       const variant = offset + Math.floor(r() * (offset === 48 ? 16 : 24))
+      if (bottom < limit) continue
       if (prime && !bay && !brick && (fairmont || offset === 0)) {
         const crop = fairmont ? ([1, 18, 33, 52] as const) : ([66, 41, 109, 103] as const)
         panel(
@@ -133,7 +144,9 @@ function front(w: Wall, r: () => number, period: number, top: number, fairmont: 
   }
 }
 
-export function architecture(b: Batch, list: Building[], physics?: Walker, facades: Facades = {}) {
+export function architecture(
+  b: Batch, list: Building[], physics?: Walker, facades: Facades = {}, clearance = new Uint32Array(),
+) {
   for (const item of list) {
     const { p, id, base } = item
     const r = random(Number(id))
@@ -176,7 +189,7 @@ export function architecture(b: Batch, list: Building[], physics?: Walker, facad
         if (club) universityClub(w, top)
         else if (fair && w.x < -128 && w.dz > 0.99) portico(w, top)
         else if (id === '0004653' && w.dx < -0.99 && w.z < 12 && w.len > 20) apartments(w, top)
-        else front(w, r, period, top, fair, brick)
+        else front(w, r, period, top, fair, brick, id, a, clearance)
       } else if (highrise) {
         const h = top - base + 4,
           cols = Math.max(1, Math.round(w.len / 2.2))

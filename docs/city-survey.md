@@ -240,6 +240,14 @@ Choose **Difference found in a comparison** to inspect visible discrepancies, in
 
 The ledger records the baseline commit (an entry can override the original baseline), wall catalog, capture date and SHA-256 hashes of the source photo ID, reference image and game render. These match a comparison to the local survey even when a new reference replaces the original. A recheck records the changed revision and render, with new reference details if the camera changed. Keep initial observations when adding follow-ups.
 
+## Automatic wall corrections
+
+The [wall scan](wall-clearance.json) found 290,757 obstructed spans along 271,321 walls on 136,626 of the 176,347 buildings. Two runs of the street-level geometry generator across all 2,179 tiles and the Nob Hill core changed the same **133,949 building IDs**. Many of these openings were already hidden by adjoining buildings. The count measures changes to generated geometry and adds nothing to the visual inspection total.
+
+The [clearance tool](../tools/wall_clearance.py) checks a line 42 cm outside each eligible wall, including across tile boundaries. It keeps intersections at least 60 cm long and records the adjoining roof elevation to a tenth of a meter. The game suppresses a generated opening when a neighbor reaches the middle half of its bay and extends above its sill or threshold. Higher windows stay visible. Custom models and photo fronts have separate placement rules. Narrow gaps and imprecise footprint or roof measurements can still give a false match.
+
+Run `.venv/bin/python tools/wall_clearance.py` after changes to building footprints or heights to regenerate `public/world/wall-clearance.bin` and the scan totals.
+
 ## Coverage and limitations
 
 The [street inventory](street-survey.json) contains 16,378 DataSF centerlines and 32,756 side entries. All 176,347 game footprint rings have a primary assignment. This includes two additional rings on shared IDs, 85 geometrically invalid rings and 7,020 setbacks over 40 m. The inventory includes nonwalkable roads. It can miss buildings and public spaces absent from the original map. A segment in the queue has no implied inspection or approval.
