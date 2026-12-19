@@ -462,7 +462,7 @@ try {
   const resources = await atlas.evaluate(() => performance.getEntriesByType('resource').map((r) => r.name))
   for (const key of repaired) assert.ok(resources.some((name) => name.includes('/reviewed/' + key + '.webp')))
   const patch = await atlas.evaluate(async () => {
-    const { eraseCars } = await import('/src/vehicleMasks.ts')
+    const { finishWallTexture } = await import('/src/vehicleMasks.ts')
     const image = document.createElement('canvas')
     image.width = 80
     image.height = 64
@@ -472,17 +472,31 @@ try {
     context.fillStyle = '#ff0000'
     context.fillRect(26, 42, 28, 22)
     const texture = { image }
-    eraseCars(texture, [])
+    finishWallTexture(texture, [])
     const unchanged = texture.image === image
     // A vehicle cut off at the bottom of a wall must also disappear at the last pixel.
-    eraseCars(texture, [[300, 600, 700, 600, 700, 1000, 300, 1000]])
+    finishWallTexture(texture, [[300, 600, 700, 600, 700, 1000, 300, 1000]])
     const result = texture.image.getContext('2d')
     const pixel = (x, y) => Array.from(result.getImageData(x, y, 1, 1).data)
-    return { unchanged, facade: pixel(40, 10), vehicle: pixel(40, 51), edge: pixel(40, 63) }
+    // A recovered panel can contain both missing pixels and additional vehicle masks.
+    context.clearRect(0, 52, 80, 12)
+    const recovered = { image }
+    finishWallTexture(recovered, [[300, 600, 700, 600, 700, 1000, 300, 1000]], 7)
+    const bottom = recovered.image.getContext('2d')
+    return {
+      unchanged,
+      facade: pixel(40, 10),
+      vehicle: pixel(40, 51),
+      edge: pixel(40, 63),
+      base: Array.from(bottom.getImageData(40, 62, 1, 1).data),
+      clear: Array.from(bottom.getImageData(10, 63, 1, 1).data),
+      sourceAlpha: context.getImageData(40, 62, 1, 1).data[3],
+    }
   })
   assert.ok(patch.unchanged)
   assert.deepEqual(patch.facade, [64, 96, 128, 255])
-  for (const pixel of [patch.vehicle, patch.edge]) {
+  assert.equal(patch.sourceAlpha, 0)
+  for (const pixel of [patch.vehicle, patch.edge, patch.base, patch.clear]) {
     assert.equal(pixel[3], 255)
     assert.ok(
       pixel.every((channel, i) => Math.abs(channel - patch.facade[i]) < 10),

@@ -1,4 +1,4 @@
-import { cleanPage, eraseCars } from './vehicleMasks'
+import { cleanPage, finishWallTexture } from './vehicleMasks'
 import * as T from 'three'
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js'
 import { Batch, Elevation, Wall, roof, type Building, type Point } from './geometry'
@@ -191,7 +191,7 @@ function preview(
           return
         }
         if (!tile && id.startsWith('atlas-')) cleanPage(map, baked.walls, Number(id.slice(6)))
-        else eraseCars(map, finished[id]?.mask)
+        else finishWallTexture(map, finished[id]?.mask)
         map.colorSpace = T.SRGBColorSpace
         if (!panels.size && !id.startsWith('atlas-')) map.wrapS = T.RepeatWrapping
         map.anisotropy = 4

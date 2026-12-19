@@ -62,7 +62,7 @@ import { retailLots, lotRoof } from './stonestown'
 import { mastLots, towerFeet, sutroX, sutroZ } from './sutro'
 import { buildPlaza } from './hallidie'
 import { gradeHallidie, paving, plazaCell, plazaHeight, plazaSurface } from './hallidieSite'
-import { eraseCars } from './vehicleMasks'
+import { finishWallTexture } from './vehicleMasks'
 import { access, entrances, stairOpenings } from './stationAccess'
 import * as T from 'three'
 import type * as R from '@dimforge/rapier3d-compat'
@@ -718,7 +718,11 @@ function architecture(
             map.dispose()
             return
           }
-          if (key === name) eraseCars(map, photo.mask)
+          if (key === name) {
+            // Leave transparent pixels open above purpose-built infill geometry.
+            const blend = photo.recovery && !photo.cut && !persistent && aligned === undefined
+            finishWallTexture(map, photo.mask, blend ? span : undefined)
+          }
           map.colorSpace = T.SRGBColorSpace
           map.anisotropy = 4
           mat.map = map

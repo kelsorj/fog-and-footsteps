@@ -1,3 +1,4 @@
+import { blendWallFinish } from './wallFinish'
 import type * as T from 'three'
 import type { Facades } from './facades'
 import districtMasks from './districtMasks.json'
@@ -9,11 +10,72 @@ const local = districtMasks as unknown as Record<string, [[string, number, numbe
 // unmasked neighbors at successively wider scales and interpolate it back into
 // the hole. The resulting fill is an approximation, never photographic evidence.
 // Operate only inside this wall's UV rectangle so adjacent atlas entries cannot bleed.
-function repair(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, polygons: Mask) {
+function repair(
+  ctx: CanvasRenderingContext2D,
+  x: number,
+  y: number,
+  w: number,
+  h: number,
+  polygons: Mask,
+  metres?: number,
+) {
+  const holes = polygons.length ? contours(w, h, polygons) : undefined
+  const pixels = ctx.getImageData(x, y, w, h)
+  const original = pixels.data
+  if (!holes && !hasGaps(original)) return
+  // Start with known colors only. Rebuilding at half resolution keeps
+  // the interpolation bounded for megapixel walls on the original atlas.
+  const source = document.createElement('canvas')
+  source.width = w
+  source.height = h
+  const s = source.getContext('2d', { willReadFrequently: true })!
+  s.putImageData(pixels, 0, 0)
+  if (holes) {
+    s.globalCompositeOperation = 'destination-out'
+    s.drawImage(holes, 0, 0)
+  }
+  const levels = [source]
+  while (levels.at(-1)!.width > 1 || levels.at(-1)!.height > 1) {
+    const prev = levels.at(-1)!
+    const next = document.createElement('canvas')
+    next.width = Math.ceil(prev.width / 2)
+    next.height = Math.ceil(prev.height / 2)
+    next.getContext('2d', { willReadFrequently: true })!.drawImage(prev, 0, 0, next.width, next.height)
+    levels.push(next)
+  }
+  for (let i = levels.length - 1; i >= 0; i--) {
+    const c = levels[i],
+      g = c.getContext('2d', { willReadFrequently: true })!
+    g.globalCompositeOperation = 'destination-over'
+    if (i === levels.length - 1) {
+      g.fillStyle = '#a29684'
+      g.fillRect(0, 0, 1, 1)
+    } else g.drawImage(levels[i + 1], 0, 0, c.width, c.height)
+  }
+  const filled = s.getImageData(0, 0, w, h).data
+  const excluded = holes?.getContext('2d')!.getImageData(0, 0, w, h).data
+  if (excluded)
+    for (let k = 0; k < original.length; k += 4) {
+      if (!excluded[k + 3]) continue
+      // A little fine grain keeps the fill from looking like a glossy decal.
+      const noise = ((Math.imul(k, 2654435761) >>> 28) - 7) * 0.47
+      for (let j = 0; j < 3; j++) original[k + j] = filled[k + j] + noise
+    }
+  // Recovered panels have additional transparent cutouts. Keep the surveyed
+  // image intact and blend only on the copy that goes to the GPU.
+  if (metres) blendWallFinish(original, filled, w, h, metres, excluded)
+  ctx.putImageData(pixels, x, y)
+}
+function hasGaps(data: Uint8ClampedArray) {
+  for (let i = 3; i < data.length; i += 4) if (data[i] < 128) return true
+  return false
+}
+
+function contours(w: number, h: number, polygons: Mask) {
   const mask = document.createElement('canvas')
   mask.width = w
   mask.height = h
-  const g = mask.getContext('2d')!
+  const g = mask.getContext('2d', { willReadFrequently: true })!
   g.lineWidth = Math.max(2, Math.max(w, h) * 0.008)
   for (const points of polygons) {
     g.beginPath()
@@ -22,44 +84,7 @@ function repair(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, 
     g.fill()
     g.stroke()
   }
-  const pixels = ctx.getImageData(x, y, w, h)
-  const original = pixels.data
-  const holes = g.getImageData(0, 0, w, h).data
-  // Start with known colors only. Rebuilding at half resolution keeps
-  // the interpolation bounded for megapixel walls on the original atlas.
-  const source = document.createElement('canvas')
-  source.width = w
-  source.height = h
-  const s = source.getContext('2d')!
-  s.putImageData(pixels, 0, 0)
-  s.globalCompositeOperation = 'destination-out'
-  s.drawImage(mask, 0, 0)
-  const levels = [source]
-  while (levels.at(-1)!.width > 1 || levels.at(-1)!.height > 1) {
-    const prev = levels.at(-1)!
-    const next = document.createElement('canvas')
-    next.width = Math.ceil(prev.width / 2)
-    next.height = Math.ceil(prev.height / 2)
-    next.getContext('2d')!.drawImage(prev, 0, 0, next.width, next.height)
-    levels.push(next)
-  }
-  for (let i = levels.length - 1; i >= 0; i--) {
-    const c = levels[i],
-      g = c.getContext('2d')!
-    g.globalCompositeOperation = 'destination-over'
-    if (i === levels.length - 1) {
-      g.fillStyle = '#a29684'
-      g.fillRect(0, 0, 1, 1)
-    } else g.drawImage(levels[i + 1], 0, 0, c.width, c.height)
-  }
-  const filled = s.getImageData(0, 0, w, h).data
-  for (let k = 0; k < original.length; k += 4) {
-    if (!holes[k + 3]) continue
-    // A little fine grain keeps the fill from looking like a glossy decal.
-    const noise = ((Math.imul(k, 2654435761) >>> 28) - 7) * 0.47
-    for (let j = 0; j < 3; j++) original[k + j] = filled[k + j] + noise
-  }
-  ctx.putImageData(pixels, x, y)
+  return mask
 }
 function surface(texture: T.Texture) {
   const c = document.createElement('canvas')
@@ -72,10 +97,10 @@ function surface(texture: T.Texture) {
   texture.needsUpdate = true
   return g
 }
-export function eraseCars(texture: T.Texture, mask?: Mask) {
-  if (!mask?.length) return
+export function finishWallTexture(texture: T.Texture, mask?: Mask, metres?: number) {
+  if (!mask?.length && !metres) return
   const g = surface(texture)
-  repair(g, 0, 0, g.canvas.width, g.canvas.height, mask)
+  repair(g, 0, 0, g.canvas.width, g.canvas.height, mask ?? [], metres)
 }
 export function cleanPage(texture: T.Texture, walls: Facades, page: number) {
   let g: CanvasRenderingContext2D | undefined
@@ -102,7 +127,11 @@ export function cleanPage(texture: T.Texture, walls: Facades, page: number) {
 // invented windows over it. Small patches retain the interpolated finish.
 export function foundation(w: import('./geometry').Wall, key: string, entry: Facades[string]) {
   const result = local[key]
-  if (!result || JSON.stringify(result[0]) !== JSON.stringify([entry.photo, entry.page, entry.uv]) || w.len < 8)
+  if (
+    !result ||
+    JSON.stringify(result[0]) !== JSON.stringify([entry.photo, entry.page, entry.uv]) ||
+    w.len < 8
+  )
     return
   const span = entry.top - entry.base
   const region = result[1].find((poly) => {
