@@ -530,10 +530,12 @@ function architecture(
   stories: number,
   residence: number,
   driveway: number,
+  angledDrive: number,
   foundation: number,
   profile: RoofProfile | undefined,
   projection: BayRecord | undefined,
   clearance?: Uint32Array,
+  renderedDrives?: Set<string>,
 ) {
   const { p, id } = item,
     r = random(+id)
@@ -686,6 +688,13 @@ function architecture(
     : shape?.eave ?? Math.max(Math.max(...elevations) + 2, elevations.reduce((a, b) => a + b, 0) / p.length + height)
   const layout = near && !persistent && clearance && residence
     ? streetEntry(batch, residence, p, top, stories, clearance, id) : undefined
+  // Supplemental plans yield to every previously measured opening and
+  // must leave the pedestrian entrance on its original wall.
+  if (angledDrive && !driveway && !projection && !persistent && !foundation && !frontage && !retail) {
+    const edge = (angledDrive & 63) - 1
+    if ((!layout || layout.edge === edge) && !windows?.[id + '-' + edge] &&
+        !p.some((_, i) => windows?.[id + '-' + i]?.garage)) driveway = angledDrive
+  }
   const color = choose([0xced9d4, 0xe9d6b9, 0xf4ead9, 0xecd7c6, 0xacc2c2, 0xdec38d, 0xe7e0d4, 0xd8b7b3], r)
   const sample = !persistent && paintSample(item, paint?.[id])
   const plaster = sample ? wallTone(sample, true) : color
@@ -854,6 +863,7 @@ function architecture(
     if (garage) {
       const door = flight ? { ...garage, entry: flight.entry, step: flight.step } : garage
       residentialGarage(w, door, flight ? top - 0.25 : raised?.band ?? floor + level, trim, id)
+      if (angledDrive && driveway === angledDrive && door.entry !== undefined) renderedDrives?.add(id)
       if (raised) foundationTrim(w, raised, trim)
       if (flight) exteriorSteps(w, flight, trim, world, entry.colliders)
     }
@@ -935,6 +945,7 @@ export class CityWorld {
   private approaches = new Map<string, Uint32Array>()
   private openings = new Map<string, Uint32Array>()
   private projections: BayCatalog = {}
+  private angledDrives: Uint32Array = new Uint32Array()
   private garages: Uint32Array = new Uint32Array()
   private foundations: Uint32Array = new Uint32Array()
   private roofProfiles: Record<string, RoofProfile> = {}
@@ -970,6 +981,8 @@ export class CityWorld {
       openings,
       paving,
       bayPaving,
+      angledDrives,
+      angledPaving,
       roofProfiles,
       flatRoofs,
     ] = await Promise.all([
@@ -998,6 +1011,8 @@ export class CityWorld {
       loadPairs(url + 'curb-openings.bin'),
       loadPairs(url + 'driveway-paving.bin'),
       loadPairs(url + 'bay-paving.bin'),
+      loadPairs(url + 'angled-drives.bin'),
+      loadPairs(url + 'angled-paving.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
       read<Record<string, number[]>>('flat-roofs').catch(() => ({})),
     ])
@@ -1029,12 +1044,15 @@ export class CityWorld {
     world.stories = stories
     world.entries = entries
     world.garages = garages
+    world.angledDrives = angledDrives
     world.projections = projections
     world.foundations = foundations
     world.approaches = pavingTiles(paving)
-    for (const [key, additions] of pavingTiles(bayPaving)) {
-      const existing = world.approaches.get(key)
-      world.approaches.set(key, existing ? new Uint32Array([...existing, ...additions]) : additions)
+    for (const layer of [bayPaving, angledPaving]) {
+      for (const [key, additions] of pavingTiles(layer)) {
+        const existing = world.approaches.get(key)
+        world.approaches.set(key, existing ? new Uint32Array([...existing, ...additions]) : additions)
+      }
     }
     world.openings = openingTiles(openings)
     world.roofProfiles = roofProfiles
@@ -1381,6 +1399,52 @@ export class CityWorld {
       drivewaySlope(this.openings.get(keyAt(x, z))),
     )
   }
+  // The driveway survey replays this stage on candidate lots before it
+  // publishes any paving. Only doors that survived all overrides count.
+  private buildings(key: string, data: Block, near: boolean, b: Batch, block: Loaded, renderedDrives?: Set<string>) {
+    for (const item of data.b) {
+      const platform = thirdPlatform(b, item, near ? this.player : undefined)
+      if (platform) {
+        block.colliders.push(...platform)
+        continue
+      }
+      if (railShelter(b, item, this.railways)) continue
+      if (
+        item.id.startsWith('central-') ||
+        this.land.islands.lots.has(item.id) ||
+        this.waterfront.models.has(item.id)
+      ) {
+        if (near) block.colliders.push(this.player.wall(item.p, item.base - 4, item.top))
+      } else if (this.land.va.has(item.id)) {
+        hospital(b, item)
+        if (near) block.colliders.push(this.player.wall(item.p, item.base - 6, item.top))
+      } else
+        architecture(
+          b,
+          item,
+          near,
+          this.photos[key] ?? {},
+          this.player,
+          block,
+          this.tones,
+          this.paint[key],
+          this.windows[key],
+          lookup(this.uses, item.id),
+          near ? lookup(this.shops, item.id) : 0,
+          lookup(this.stories, item.id),
+          near ? lookup(this.entries, item.id) : 0,
+          near ? lookup(this.garages, item.id) : 0,
+          near ? lookup(this.angledDrives, item.id) : 0,
+          near ? lookup(this.foundations, item.id) : 0,
+          this.roofProfiles[item.id],
+          near ? this.projections[item.id] : undefined,
+          this.streets.groundPlans[item.id] || this.railways.data.clearance[item.id] ||
+            this.land.spaces.data.yardRoofs?.[item.id] || sloatWings.has(item.id)
+            ? undefined : this.clearance,
+          renderedDrives,
+        )
+    }
+  }
   private install(key: string, data: Block, near: boolean) {
     if (this.loaded.get(key)?.near === near) return
     this.remove(key)
@@ -1436,46 +1500,7 @@ export class CityWorld {
     if (x === -6250 && (z === 2750 || z === 3000))
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
-    for (const item of data.b) {
-      const platform = thirdPlatform(b, item, near ? this.player : undefined)
-      if (platform) {
-        block.colliders.push(...platform)
-        continue
-      }
-      if (railShelter(b, item, this.railways)) continue
-      if (
-        item.id.startsWith('central-') ||
-        this.land.islands.lots.has(item.id) ||
-        this.waterfront.models.has(item.id)
-      ) {
-        if (near) block.colliders.push(this.player.wall(item.p, item.base - 4, item.top))
-      } else if (this.land.va.has(item.id)) {
-        hospital(b, item)
-        if (near) block.colliders.push(this.player.wall(item.p, item.base - 6, item.top))
-      } else
-        architecture(
-          b,
-          item,
-          near,
-          this.photos[key] ?? {},
-          this.player,
-          block,
-          this.tones,
-          this.paint[key],
-          this.windows[key],
-          lookup(this.uses, item.id),
-          near ? lookup(this.shops, item.id) : 0,
-          lookup(this.stories, item.id),
-          near ? lookup(this.entries, item.id) : 0,
-          near ? lookup(this.garages, item.id) : 0,
-          near ? lookup(this.foundations, item.id) : 0,
-          this.roofProfiles[item.id],
-          near ? this.projections[item.id] : undefined,
-          this.streets.groundPlans[item.id] || this.railways.data.clearance[item.id] ||
-            this.land.spaces.data.yardRoofs?.[item.id] || sloatWings.has(item.id)
-            ? undefined : this.clearance,
-        )
-    }
+    this.buildings(key, data, near, b, block)
     if (near) {
       this.land.details(b, x, z)
       if (key === '-38_19' || key === '-37_19')

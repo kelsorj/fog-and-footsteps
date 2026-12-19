@@ -1,4 +1,5 @@
 import unittest
+from functools import partial
 
 import numpy as np
 import shapely as sh
@@ -62,6 +63,23 @@ class DrivewayTest(unittest.TestCase):
         centered = [[[3, -4], [6, -4]]]
         self.assertEqual(self.hits(centered)[0][-2], 3)
         self.assertEqual(self.hits(centered, obstacles=[wing])[0][-2], 2)
+
+    def test_angled_drive_must_clear_the_sidewalk_and_entrance(self):
+        angled = partial(candidates, compact=True, angled=True)
+        home = sh.box(0, 0, 5, 10, ccw=False)
+        cut = [[[1, -4], [4, -4]]]
+        regular = self.hits(cut, homes=[home], match=partial(candidates, compact=True))
+        self.assertEqual(regular[0][-2], 0)
+        result = self.hits(cut, homes=[home], match=angled)
+        self.assertEqual(result[0][2:6], (3.2, 2.5, 0, 1))
+        close = [[[1, -2.5], [4, -2.5]]]
+        self.assertEqual(self.hits(close, homes=[home], match=angled)[0][-2], 0)
+        self.assertEqual(
+            self.hits(
+                cut, homes=[home], match=angled, obstacles=[sh.box(2, -3, 2.4, -1)]
+            ),
+            [],
+        )
 
     def test_compact_and_recessed_fronts(self):
         self.assertEqual(self.hits(), self.hits(match=plans))

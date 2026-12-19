@@ -17,7 +17,7 @@ export function garagePlan(code: number, vertices: number, edge: number, length:
   const width = size === 25 ? 4.75 : (100 + size) / 40
   const left = center - width / 2,
     right = center + width / 2
-  if (left < 0.19 || right > length - 0.19 || (access && Math.max(left, length - right) < 2.07)) return
+  if (left < 0.19 || right > length - 0.19 || (access && Math.max(left, length - right) < 1.94)) return
   return { center, width, left, right, access }
 }
 
@@ -39,7 +39,9 @@ export function fitGarage(w: Wall, plan: Plan, ceiling: number, preferred: numbe
   if (!Number.isFinite(ceiling - high + low) || high - low > 0.42 || ceiling - high < 2.34) return
   const head = Math.min(ceiling - 0.22, high + 2.28)
   if (!plan.access) return { ...plan, low, high, head, entry: undefined, step: high }
-  const sides = [left / 2, (w.len + right) / 2]
+  // On a narrow front the midpoint can put the lintel against the
+  // garage. Leave at least 1.02 m between its jamb and the entry center.
+  const sides = [Math.min(left / 2, left - 1.03), Math.max((w.len + right) / 2, right + 1.03)]
   if (left < w.len - right) sides.reverse()
   for (const entry of [preferred, ...sides]) {
     if (!(plan.access & (entry < center ? 1 : 2))) continue

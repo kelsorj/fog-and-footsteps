@@ -19,6 +19,11 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
   const entries = new Uint32Array(new Uint8Array(readFileSync('public/world/residential-entries.bin')).buffer)
   const file = readFileSync('public/world/driveways.bin')
   const records = new Uint32Array(file.buffer, file.byteOffset, file.length / 4)
+  const added = readFileSync('public/world/angled-drives.bin')
+  const angled = new Uint32Array(added.buffer, added.byteOffset, added.byteLength / 4)
+  const extra = JSON.parse(readFileSync('docs/angled-drives.json'))
+  assert.equal(angled.length, 2 * extra.paved)
+  let angledCount = 0
   const stats = JSON.parse(readFileSync('docs/driveway-survey.json'))
   assert.equal(records.length, 2 * stats.matches)
   assert.ok(stats.matches > 0 && stats.matches <= stats.residential && stats.matches <= stats.straight)
@@ -43,10 +48,18 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
     trees.push(...streetTrees(planting, tile, t))
     for (const { id, p } of b) {
       const bay = bays[id]
-      const code = bay?.[1] ?? lookup(records, id)
+      const original = lookup(records, id)
+      const addition = lookup(angled, id)
+      if (addition) {
+        assert.ok(!original && !bay && addition >>> 30, id)
+        const entry = entryBay(lookup(entries, id), p)
+        assert.ok(!entry || entry.edge === (addition & 63) - 1, id)
+        angledCount++
+      }
+      const code = bay?.[1] ?? (original || addition)
       if (!code) continue
       if (bay) bayCount++
-      else found++
+      else if (!addition) found++
       const edge = (code & 63) - 1
       const [x, z] = p[edge],
         [a, c] = p[bay?.[0] ?? (edge + 1) % p.length]
@@ -68,13 +81,14 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
       const key = cell(cx, cz)
       if (!paths.has(key)) paths.set(key, [])
       paths.get(key).push({ id, cx, cz, tx, tz, depth, half: result.width / 2 })
-      if (!bay && result.width > 4) wide++
+      if (original && result.width > 4) wide++
       assert.equal(garagePlan(code, p.length + 1, edge, length), undefined)
       assert.equal(garagePlan(code, p.length, (edge + 1) % p.length, length), undefined)
       assert.equal(garagePlan(code, p.length, edge, result.right), undefined)
     }
   }
   assert.equal(bayCount, Object.keys(bays).length)
+  assert.equal(angledCount, extra.paved)
   assert.equal(found, stats.matches)
   assert.equal(wide, stats.wide)
   assert.ok(separate > 0)
@@ -89,6 +103,16 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
           const gap = Math.hypot(Math.max(0, side - half), Math.max(0, -out, out - depth))
           if (gap < 0.419) assert.fail('Trunk at ' + [x, z] + ' blocks driveway of ' + id)
         }
+  }
+  // Centering the door in a 1.95 m strip would clip the garage trim.
+  const narrow = new Wall(new Batch({ at: () => 20 }, {}), 0, 0, 5, 0)
+  for (const [side, center] of [[1, 3.2], [2, 1.8]]) {
+    const code = (side << 30) | (4 << 24) | ((center * 20) << 8) | 1
+    const plan = garagePlan(code, 4, 0, narrow.len)
+    const fit = fitGarage(narrow, plan, 23, 2.5)
+    assert.ok(Math.abs(fit.entry - center) >= 1.25 + 1.02)
+    assert.ok(fit.entry >= 0.87 && fit.entry <= 5 - 0.87)
+    assert.equal(garagePlan((code & ~0xff00) | (50 << 8), 4, 0, narrow.len), undefined)
   }
   const code = (2 << 30) | (4 << 24) | (20 << 16) | (45 << 8) | 1
   const plan = garagePlan(code, 4, 0, 9)

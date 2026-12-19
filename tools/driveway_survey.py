@@ -79,7 +79,16 @@ def houses():
 
 
 def candidates(
-    polys, roads, curbs, street, obstacles, centerlines, parcels, *, compact=False
+    polys,
+    roads,
+    curbs,
+    street,
+    obstacles,
+    centerlines,
+    parcels,
+    *,
+    compact=False,
+    angled=False,
 ):
     """Only one driveway per house and one house per driveway.
 
@@ -114,6 +123,15 @@ def candidates(
     width = (
         np.round(np.where(span >= 4.85, 4.75, np.clip(span - 0.32, 2.5, 3.1)) * 40) / 40
     )
+    # A slight diagonal is only allowed in the supplemental survey.
+    # There we can test the actual lip and both edges of the paved path.
+    if angled and not compact:
+        raise ValueError("Angled approaches require the compact plan")
+    shift_limit = (
+        np.minimum(1.04, 0.20 * distance)
+        if angled
+        else np.minimum(0.61, 0.15 * distance)
+    )
     if compact:
         width = np.where(span >= 4.85, 4.75, 2.5)
     half = width / 2 + 0.23
@@ -122,14 +140,15 @@ def candidates(
         # Fit a walk beside the door on a compact facade. Keep the driveway
         # centered on the cut when there is already enough room.
         outer = length[rows] - mid
+        shoulder = 1.73 if angled else 1.9
         shift = np.where(
             mid < outer,
-            np.minimum(mid, length[rows] - half - 1.9),
-            np.maximum(mid, half + 1.9),
+            np.minimum(mid, length[rows] - half - shoulder),
+            np.maximum(mid, half + shoulder),
         )
         aligned = np.round(shift * 20) / 20
-        can = (length[rows] >= 2 * half + 1.92) & (
-            np.abs(aligned - u) <= np.minimum(0.61, 0.15 * distance)
+        can = (length[rows] >= 2 * half + shoulder + 0.02) & (
+            np.abs(aligned - u) <= shift_limit
         )
         mid = np.where(can, aligned, mid)
     ok = (
@@ -138,7 +157,7 @@ def candidates(
         & (np.abs(slope) <= 0.17)
         & (np.abs(slope * distance) <= 0.83)
         & (distance >= 1.8)
-        & (np.abs(mid - u) <= (np.minimum(0.61, 0.15 * distance) if compact else 0.35))
+        & (np.abs(mid - u) <= (shift_limit if compact else 0.35))
         & (
             (length[rows] >= 2 * half)
             if compact
@@ -183,7 +202,7 @@ def candidates(
         (1, np.full_like(mid, 0.13), mid - width / 2 - 0.2),
         (2, mid + width / 2 + 0.2, length[rows] - 0.13),
     ]:
-        selected = np.flatnonzero(unique & (hi - lo >= 1.74))
+        selected = np.flatnonzero(unique & (hi - lo >= (1.58 if angled else 1.74)))
         base = start[rows[selected]] + 0.06 * n[selected]
         a = base + lo[selected, None] * t[selected]
         b = base + hi[selected, None] * t[selected]
@@ -194,9 +213,10 @@ def candidates(
         clear[blocked] = False
         access[selected[clear]] |= bit
     if compact:
-        # The renderer needs 2.07 m on the entry side, including trim.
-        access[mid - width / 2 < 2.08] &= 2
-        access[length[rows] - mid - width / 2 < 2.08] &= 1
+        # Reserve the full entry width, including jamb and lintel trim.
+        minimum = 1.94 if angled else 2.08
+        access[mid - width / 2 < minimum] &= 2
+        access[length[rows] - mid - width / 2 < minimum] &= 1
     for k in np.flatnonzero(unique if compact else access):
         yield (
             sites[k],

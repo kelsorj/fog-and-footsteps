@@ -92,3 +92,7 @@ test('published paving repeats exactly across every intersected tile', () => {
 test('setback garage paving repeats exactly across every intersected tile', () => {
   verifyPaving('bay-paving', 'bay-survey', 1000)
 })
+
+test('angled garage paving repeats exactly across every intersected tile', () => {
+  verifyPaving('angled-paving', 'angled-drives', 500)
+})
