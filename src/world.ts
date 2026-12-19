@@ -4,6 +4,7 @@ import { rankinDrives, rankinRow } from './rankin'
 import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
 import { fultonBuilding, fultonGround, fultonOpening } from './fulton'
+import { cabrilloBuilding, cabrilloDrives, cabrilloTree } from './cabrillo'
 import { lincolnBuilding, lincolnPaving, lincolnAprons } from './lincoln'
 import { irvingSteps } from './irvingSteps'
 import { gardenPlan, irvingMarket, irvingAprons, irvingCourt, marketTrees, pharmacyLot } from './irvingMarket'
@@ -289,6 +290,7 @@ function groundTexture(
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
   if (x === -8750 && z === 2500) lawtonCourt(g)
   const garageDrives = x === -6250 && z === 3000 ? noriegaDrives
+    : z === 750 && x >= -8250 && x <= -7750 ? cabrilloDrives
     : x === -250 && z === 6000 ? rankinDrives
     : x === -5750 && z === 3000 ? moragaDrives
     : (x === -6500 || x === -6750) && z === 2750 ? lawtonDrives
@@ -538,6 +540,7 @@ function architecture(
         streetFronts(batch, item, near) ??
         rankinRow(batch, item, near) ??
         fultonBuilding(batch, item, near, entry.owned) ??
+        cabrilloBuilding(batch, item, near) ??
         lincolnBuilding(batch, item, near, entry.owned) ??
         openRoof(batch, item, near) ??
         irvingSteps(batch, item, near, entry.owned) ??
@@ -1125,7 +1128,10 @@ export class CityWorld {
             data.r = roads
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
-            data.t = (key === '-25_8' ? trees.map(irvingTree) : marketTrees(key, trees)).filter(
+            const planted = key === '-25_8' ? trees.map(irvingTree)
+              : key === '-31_3' || key === '-32_3' || key === '-33_3' ? trees.map(cabrilloTree)
+              : marketTrees(key, trees)
+            data.t = planted.filter(
               ([x, z]) =>
                 this.waterfront.keepTree(x, z) &&
                 santiagoTree(key, x, z) &&
@@ -1249,6 +1255,8 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (z === 750 && x >= -8250 && x <= -7750)
+          cabrilloDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -3000 && z === 1250) cut([-2879.85, 1266.79], [-2863.21, 1266.79], 1.3)
         if (x === -250 && z === 6000)
           rankinDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))

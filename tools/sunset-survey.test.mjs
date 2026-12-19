@@ -44,3 +44,7 @@ test('Each Lincoln Way footprint has street or aerial evidence on its assigned s
 test('Each Fulton footprint has street or aerial evidence on its assigned segment', () => {
   checkStreet('FULTON ST', 471)
 })
+
+test('Each Cabrillo footprint has street or aerial evidence on its assigned segment', () => {
+  checkStreet('CABRILLO ST', 408)
+})
