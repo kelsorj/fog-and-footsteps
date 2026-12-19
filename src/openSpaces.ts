@@ -37,6 +37,7 @@ export type SpaceData = Ground & {
   sunnydale: Sunnydale
   housing: Housing
   low: Record<string, number>
+  yardRoofs?: Record<string, { p: Point[]; height: number }>
   yard: Yard
   works: Point[][]
   soma: Record<

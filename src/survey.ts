@@ -826,7 +826,9 @@ async function run() {
       link('https://www.fisheries.noaa.gov/inport/item/73386/full-list', '2023 USGS lidar ↗'),
     )
     const wing = sloatWings.get(id)?.[0]
-    if (wing) {
+    if (id === '0176169') {
+      height.append(' · The revised roof is about 2 m high and sits east of the original outline.')
+    } else if (wing) {
       height.append(' · Revised Sloat wing, about ' + (wing.top - wing.base).toFixed(1) +
         ' m tall. The old footprint crosses a courtyard. Check the entrances from Sloat.')
     } else if (!n || median === null || spread === null || delta === null) height.append(' · No interior returns.')

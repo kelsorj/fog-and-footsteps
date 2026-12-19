@@ -147,6 +147,7 @@ def bake_buildings(buildings, counts, district, grid, info):
     omit.update(json.loads((WORLD / "waterfront.json").read_text())["omit"])
     spaces = json.loads((WORLD / "open-spaces.json").read_text())
     omit.update(spaces["omit"])
+    yard_roofs = spaces.get("yardRoofs", {})
     omit.add("0015294")  # overlapping 5th St ramp footprint, also omitted in world.ts
     blocks = []
     core = [
@@ -168,7 +169,7 @@ def bake_buildings(buildings, counts, district, grid, info):
     # to limit overlaps. Store one transform per building, grouped by tile.
     for start in range(0, len(buildings), 4096):
         batch = [wings.get(b["id"], b) for b in buildings[start : start + 4096]]
-        rings = [b["p"] for b in batch]
+        rings = [yard_roofs.get(b["id"], b)["p"] for b in batch]
         pts = np.concatenate(rings)
         owners = np.repeat(np.arange(len(batch)), list(map(len, rings)))
         polys = sh.polygons(sh.linearrings(pts, indices=owners))
@@ -202,7 +203,9 @@ def bake_buildings(buildings, counts, district, grid, info):
             high + 2, levels + np.asarray([b["top"] - b["base"] for b in batch])
         )
         for i, lot in enumerate(batch):
-            if lot["id"] in spaces["low"]:
+            if lot["id"] in yard_roofs:
+                top[i] = high[i] + yard_roofs[lot["id"]]["height"]
+            elif lot["id"] in spaces["low"]:
                 top[i] = high[i] + spaces["low"][lot["id"]]
         # 25 cm horizontal offsets, 10 cm elevations and dimensions, angle in radians.
         rows = np.column_stack(

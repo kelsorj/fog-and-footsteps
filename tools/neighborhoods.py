@@ -82,7 +82,25 @@ OMIT = [
     # grade across both centers. No returns support these roofs.
     "0170485",
     "0174006",
+    # Santiago yards. The 2023 ground points cover both interiors,
+    # including the raised grade along the slope at 0173236.
+    "0173236",
+    "0165438",
 ]
+
+# The old 9 m box covers open ground and the west edge of a small roof.
+# The scan shows a 1.8–2.1 m roof centered farther east in the same yard.
+YARD_ROOFS = {
+    "0176169": {
+        "height": 2.0,
+        "p": [
+            [-8818.08, 3973.61],
+            [-8818.45, 3976.45],
+            [-8816.29, 3976.73],
+            [-8815.91, 3973.90],
+        ],
+    },
+}
 BLOCKS = {1569608993: "eve", 1503472415: "north", 1503472416: "south"}
 
 

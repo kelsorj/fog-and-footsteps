@@ -909,7 +909,9 @@ export class CityWorld {
               const wings = sloatWings.get(lot.id)
               if (wings) return wings
               if (retailLots.has(lot.id)) lot.top = lotRoof(lot.id)
-              const low = this.land.spaces.data.low[lot.id]
+              const yardRoof = this.land.spaces.data.yardRoofs?.[lot.id]
+              if (yardRoof) lot.p = yardRoof.p
+              const low = yardRoof?.height ?? this.land.spaces.data.low[lot.id]
               if (low !== undefined) lot.top = lot.base + low
               const ground = this.railways.data.clearance[lot.id] ?? this.streets.groundPlans[lot.id]
               if (ground) return ground.map((p) => ({ ...lot, p }))

@@ -23,16 +23,18 @@ test('All 141 assignments on the three avenue blocks have a usable view or a roo
 })
 
 test('Reviewed backyard gaps remain open in the playable tiles and distant skyline', () => {
-  const { omit } = world('open-spaces')
+  const { omit, low, yardRoofs } = world('open-spaces')
   const { tiles } = world('index')
   const skyline = new Uint16Array(new Uint8Array(readFileSync('public/world/skyline.bin')).buffer)
   // The final count in the header belongs to the downtown core.
-  const height = (tile, id) => {
+  const slot = (tile, id) => {
     const lot = world(tile).b.findIndex((b) => b.id === id)
     assert.ok(lot >= 0 && tiles.includes(tile), id)
     const prior = skyline.slice(2, tiles.indexOf(tile) + 2).reduce((sum, count) => sum + count, 0)
-    return skyline[2 + skyline[1] + 7 * (prior + lot) + 4]
+    const start = 2 + skyline[1] + 7 * (prior + lot)
+    return skyline.subarray(start, start + 7)
   }
+  const height = (tile, id) => slot(tile, id)[4]
   for (const [tile, id] of [
     ['-37_15', '0175658'],
     ['-38_15', '0162756'],
@@ -47,22 +49,36 @@ test('Reviewed backyard gaps remain open in the playable tiles and distant skyli
     ['-36_17', '0174851'],
     ['-32_17', '0170485'],
     ['-38_16', '0174006'],
+    ['-28_17', '0173236'],
+    ['-37_15', '0165438'],
   ]) {
     assert.ok(roofs.some((e) => e.id === id && e.recheck?.model !== e.model && e.recheck?.note))
     assert.ok(omit.includes(id), id)
     assert.equal(height(tile, id), 0, id)
   }
-  // The skyline starts 3 m below the lowest corner. Its roof should stand
-  // 1.70 m above the highest corner, including on this sloping lot.
+  // The skyline starts 3 m below the lowest corner. Check the roof above
+  // the highest corner, using the corrected ring for the Santiago shed.
   const [west, north, width, , step] = world('index').grid
   const grid = readFileSync('public/world/relief.bin')
-  const lot = world('-36_18').b.find((b) => b.id === '0176132')
-  const terrain = lot.p.map(([x, z]) => {
-    const offset = Math.round((z - north) / step) * width + Math.round((x - west) / step)
-    return grid.readInt16LE(offset * 2) / 100
-  })
-  const rise = Math.max(...terrain) - Math.min(...terrain)
-  assert.equal(height('-36_18', lot.id), Math.round(10 * (3 + rise + 1.7)))
+  for (const [tile, id, meters] of [['-36_18', '0176132', 1.7], ['-36_15', '0176169', 2]]) {
+    const original = world(tile).b.find((b) => b.id === id)
+    const ring = yardRoofs[id]?.p ?? original.p
+    const terrain = ring.map(([x, z]) => {
+      const offset = Math.round((z - north) / step) * width + Math.round((x - west) / step)
+      return grid.readInt16LE(offset * 2) / 100
+    })
+    const rise = Math.max(...terrain) - Math.min(...terrain)
+    assert.equal(yardRoofs[id]?.height ?? low[id], meters)
+    assert.equal(height(tile, id), Math.round(10 * (3 + rise + meters)))
+    if (id === '0176169') {
+      assert.equal(low[id], undefined)
+      assert.ok(roofs.some((e) => e.id === id && e.recheck?.revision === 'santiago-yards-1'))
+      assert.ok(ring[0][0] > original.p[0][0] + 0.9)
+      const [x, z] = slot(tile, id)
+      assert.equal(x, Math.round(ring.reduce((sum, p) => sum + p[0] - west, 0)))
+      assert.equal(z, Math.round(ring.reduce((sum, p) => sum + p[1] - north, 0)))
+    }
+  }
   for (const [tile, neighbor] of [['-38_15', '0168757'], ['-37_18', '0171350'], ['-38_18', '0165981']]) {
     assert.ok(!omit.includes(neighbor))
     assert.ok(height(tile, neighbor) > 0, neighbor)
