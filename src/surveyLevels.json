@@ -35,5 +35,12 @@
   "0097107": { "street": "Ortega", "x": -7145.02, "vertices": 8, "height": 7.86, "overview": 6.16 },
   "0099917": { "street": "Ortega", "x": -7152.82, "vertices": 8, "height": 6.92, "overview": 6.84 },
   "0150726": { "street": "Ortega", "x": -7334.68, "vertices": 6, "height": 6.8, "overview": 6.14 },
-  "0043321": { "street": "Ortega", "x": -7332.57, "vertices": 4, "height": 9.6, "overview": 8.39 }
+  "0043321": { "street": "Ortega", "x": -7332.57, "vertices": 4, "height": 9.6, "overview": 8.39 },
+  "0072597": { "street": "Noriega", "x": -6045.66, "vertices": 8, "height": 11.77 },
+  "0050235": { "street": "Noriega", "x": -6049.28, "vertices": 4, "height": 11.71 },
+  "0048049": { "street": "Noriega", "x": -6053.77, "vertices": 8, "height": 11.88 },
+  "0050300": { "street": "Noriega", "x": -6060.84, "vertices": 6, "height": 11.72 },
+  "0051898": { "street": "Noriega", "x": -6068.87, "vertices": 8, "height": 13.28 },
+  "0055697": { "street": "Noriega", "x": -6076.83, "vertices": 8, "height": 13.85 },
+  "0046643": { "street": "Noriega", "x": -6084.63, "vertices": 8, "height": 15.3 }
 }

@@ -1,7 +1,8 @@
+import { noriega, onNoriega, noriegaHome, noriegaDrives } from './noriega'
 import { libraryGrade, libraryPaving } from './ortegaLibrary'
 import { driveways } from './ortegaRow'
 import { ortegaCorner, ortegaCuts, ortegaPaving } from './ortegaCorner'
-import { onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
+import { clearOrtegaDivider, onOrtega, ortegaHeight, ortegaSurface, ortegaWalls } from './ortega'
 import { blockingRoofs } from './wallClearance'
 import { streetEntry, residentialDoor, wallColumns } from './residentialEntry'
 import { fitsRoof, pitchedRoof, type RoofProfile } from './roofProfile'
@@ -209,6 +210,7 @@ export class Relief extends Elevation {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
     if (x > -8490 && x < -8410 && z > 3210 && z < 3245) return libraryGrade(x, z, h)
+    if (onNoriega(x, z)) return noriega.height(x, z, h)
     if (onOrtega(x, z)) return ortegaHeight(x, z, h)
     return x < -5410 && z < -2480 ? tollHeight(x, z, h) : h
   }
@@ -260,8 +262,10 @@ function groundTexture(
   if (z === 3750 && (x === -7500 || x === -7750 || x === -8000)) riveraCrossPaving(g)
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
-  if ((x === -7250 || x === -7500) && z === 3250) {
-    driveways(block.b, ([a, b], [u, v], width) => {
+  const garageDrives = x === -6250 && z === 3000 ? noriegaDrives
+    : (x === -7250 || x === -7500) && z === 3250 ? driveways : undefined
+  if (garageDrives) {
+    garageDrives(block.b, ([a, b], [u, v], width) => {
       const depth = Math.hypot(u - a, v - b)
       g.save()
       g.translate(a, b)
@@ -431,6 +435,8 @@ function surface(terrain: Relief, x: number, z: number, material: T.Material) {
     indices: number[] = []
   const grade = x >= -6250 && x <= -6000 && (z === 3000 || z === 3250)
     ? ortegaSurface(terrain, x, z, positions, uv, indices) : undefined
+  const split = x === -6250 && (z === 2750 || z === 3000)
+    ? noriega.surface(terrain, x, z, positions, uv, indices) : undefined
   const toll = (x === -5750 || x === -5500) && z === -2750
   for (let j = 0; j <= 50; j++)
     for (let i = 0; i <= 50; i++) {
@@ -444,6 +450,7 @@ function surface(terrain: Relief, x: number, z: number, material: T.Material) {
       const u = x + i * 5,
         v = z + j * 5,
         k = i + j * 51
+      if (split && onNoriega(u, v) && split(u, v)) continue
       if (grade && onOrtega(u, v) && grade(u, v)) continue
       if (toll && portalCell(u, v, x, z, terrain, positions, uv, indices)) continue
       if (!plazaCell(u, v) && !terrain.district(u + 2.5, v + 2.5))
@@ -483,6 +490,7 @@ function architecture(
       : pierBuilding(batch, item) ??
         taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
+        noriegaHome(batch, item, near) ??
         ortegaCorner(batch, item, near, entry.owned) ??
         pachecoBuilding(batch, item, near) ??
         quintaraBuilding(batch, item, near) ??
@@ -1094,10 +1102,14 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -6250 && (z === 2750 || z === 3000)) noriega.clearDivider(cut)
+        if (x >= -6250 && x <= -6000 && (z === 3000 || z === 3250)) clearOrtegaDivider(cut)
         if (x === -6750 && z === 3500) pachecoCuts(cut)
         if ((x === -6750 || x === -6500) && z === 3250) ortegaCuts(cut)
         if ((x === -7250 || x === -7500) && z === 3250)
           driveways(data.b, (at, curb, width) => cut(at, curb, width / 2))
+        if (x === -6250 && z === 3000)
+          noriegaDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -6250 && z === 3500) garageCuts(cut)
         // Forecourt entrances on both sides of Ulloa and Claremont.
         if (z === 4750 && (x === -6000 || x === -5750)) {
@@ -1122,7 +1134,7 @@ export class CityWorld {
           cut([door.x - dx, door.z - dz], [door.x + dx, door.z + dz], 1.95)
         }
       },
-      (a, b) => onOrtega(a, b) ? ground(a, b) : railHeight(ground, a, b),
+      (a, b) => onOrtega(a, b) || onNoriega(a, b) ? ground(a, b) : railHeight(ground, a, b),
       (u, v) =>
         this.terrain.district(u, v) ||
         plazaCell(u, v) ||
@@ -1183,6 +1195,8 @@ export class CityWorld {
     const b = new Batch(this.terrain, { ...this.finish })
     if (x >= -6250 && x <= -6000 && (z === 3000 || z === 3250))
       block.colliders.push(...ortegaWalls(b, x, z, near ? this.player : undefined))
+    if (x === -6250 && (z === 2750 || z === 3000))
+      block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     for (const item of data.b) {
       if (railShelter(b, item, this.railways)) continue

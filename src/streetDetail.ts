@@ -214,6 +214,14 @@ export class StreetDetail {
     const details = this.cells.get(key)
     const roads = original.filter(([name, , path]) => !this.replaced(name, path))
     for (const [i, [name, width, path]] of roads.entries()) {
+      // Separate carriageways along the Noriega and 15th retaining wall.
+      // Keep the full width of the single branch below the switchback.
+      if ((name === 'Noriega' && path[0][0] === -6037.33 && path[0][1] === 3187.95) ||
+        (name === '15Th' && [-6070.66, -6108.84, -6151.38].includes(path[0][0]) &&
+          path.every(([x, z]) => x > -6152 && x < -6070 && z >= 2916 && z < 3125))) {
+        roads[i] = [name, 5, path]
+        continue
+      }
       // The two Ortega lanes are 6–7 m apart. The default 9 m road
       // swallowed the upper sidewalk and ran through the garage fronts.
       if (name === 'Ortega' && path.length > 2 && path.every(([x, z]) =>
