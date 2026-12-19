@@ -1,3 +1,4 @@
+import { zephyr } from './zephyr'
 import { judahBuilding, judahPalm } from './judah'
 import { lawtonCourt, lawtonCuts, westLawton } from './lawtonWest'
 import { lawtonBuilding, lawtonDrives } from './lawton'
@@ -503,6 +504,7 @@ function architecture(
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
       : pierBuilding(batch, item) ??
+        zephyr(batch, item, near, entry.owned) ??
         taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
         moragaCorner(batch, item, near) ??

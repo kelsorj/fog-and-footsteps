@@ -18465,6 +18465,34 @@
       "outline": "84a331d4664a38b26c41b34e6650c13f8f521728b793628be192b0d327c6f308",
       "model": "a27340100d0b1acb9db5deb8e1f3827c8406c3af39856c1e5e8b54b905b34cb2",
       "note": "Several dark parallel bands cross the light roof just west of the southeast cutout. The model keeps the cutout but misses the bands."
+    },
+    {
+      "id": "0000090",
+      "segment": "7455000",
+      "width": 191,
+      "photo": "ffc0a853f80c6891b62741ccdd9d32fac465b9ad3143d46adc61c0df43d56d0d",
+      "outline": "024c9a688842835d04ee741f1bc47e684e2c771d55a02752a264063a009c4a3c",
+      "model": "90eb6a1dc1faa9d704a40e0ff208603fdd9435799f8df63ae30fafd167470b06",
+      "note": "One unbroken roof covers the hotel's two projecting wings, courtyard, narrow drive and lower parking areas.",
+      "recheck": {
+        "revision": "zephyr-1",
+        "model": "16e21ab44d31f77a947a63d0bc5c217300a365fba802f2c303fa1ec70b215dbf",
+        "note": "The high wings now flank the courtyard, beside a lower parking deck and a narrow drive on the east. The shadows, garden furnishings and parked vehicles differ."
+      }
+    },
+    {
+      "id": "0016004",
+      "segment": "2840000",
+      "width": 39,
+      "photo": "e0ddcbbc03f42841969f2ef31b6d12bebf493cd48f52e1015cff63a5bf504e1d",
+      "outline": "b0234d87198d946e96b5def0983149ee2ad854112c4a97d6cbe9415cef7b99ea",
+      "model": "85afeb227fd5446892ea78bd9d0d740e2e10b36dd88591fefc52ba09b126b37b",
+      "note": "The smaller inset roof is missing. A single uninterrupted pale surface continues over the outline.",
+      "recheck": {
+        "revision": "zephyr-1",
+        "model": "81faa3c853c0967dff7b56ed60cbd32c08c3b30d80d9f6d17e481e995bc5e8ab",
+        "note": "A darker low roof with the short projection at the left is visible beside the taller white wing. The shadow and adjoining low roof junctions are approximate."
+      }
     }
   ]
 }

@@ -171860,6 +171860,82 @@
         "model": "656fd354777369d04cd28f3e4d9e7b8aae60b2d5d02492c8ba398cee547e4fba",
         "note": "A continuous band of framed glazing and the wood-toned panel sit below a shallow projecting roof. The photo has lighter blinds, street bins and a parked car."
       }
+    },
+    {
+      "id": "0000090",
+      "segment": "7455000",
+      "baseline": "748bf8b34d9746389f0a4c59f2f5d0650f773bc1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2022-06-08",
+      "source": "f906cf1165f4a6e66afac36cfb10aa673a5261f59aee43fe36c096f38d37f199",
+      "yaw": -0.0018984,
+      "photo": "e95d384a1ed9378c685c9513c0b2bc90d6a703f015781c773e398475b0012dce",
+      "model": "8c6a6b0810f8edfe81ca222baf4b57d82a9a51eefd301ff27353997ffdc36646",
+      "finding": "mismatch",
+      "note": "The plain end wall has a tall glazed panel beside the hotel sign. Two generic window grids and a narrow slot take its place.",
+      "recheck": {
+        "revision": "zephyr-1",
+        "model": "fa78b33578f02ca4f8f145de312492aa385bfa394b08fa983bdfa22b6192ee70",
+        "note": "The Mason end wall has a glazed vertical panel, hotel sign and adjoining dark shop fascia. The tree spacing differs and the ground-floor details are simpler."
+      }
+    },
+    {
+      "id": "0000090",
+      "segment": "7455000",
+      "baseline": "748bf8b34d9746389f0a4c59f2f5d0650f773bc1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2022-06-08",
+      "source": "cd87ec6deebe1a69838df687c4445d232c028f1f3011af3a3a31ad3cf2830305",
+      "yaw": -1.5702846,
+      "photo": "58d0e66173f406646a50a9bad23f4df927c3453f37aa32a20ae5c5e5f7fe9a7b",
+      "model": "2c2341db5dad55107348adb025358fbdf73070090364b89d32f38ac7bdb679bf",
+      "finding": "mismatch",
+      "note": "A projecting glass entrance, round portholes, blue canopy and open drive are missing from the solid apartment wall.",
+      "recheck": {
+        "revision": "zephyr-1",
+        "model": "312a0a921f27a39fff1b93a84e85c18553feca0a19c45bb8f9708a0cab090cfb",
+        "note": "The entry now projects under a blue glass band with paired portholes. The canopy, lettering and overhang depth differ, and the photograph shows more of the covered drive."
+      }
+    },
+    {
+      "id": "0000090",
+      "segment": "7455000",
+      "baseline": "748bf8b34d9746389f0a4c59f2f5d0650f773bc1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2022-06-13",
+      "source": "c91073ac95c5cd815d4b46338c16d5f20baa84af1b43e072176b4dd43ac8eb1a",
+      "yaw": 2.329889,
+      "photo": "51b3b7ac3732f4f4047c45c1d2c577f1d9f23268a6ec9a65791adec4c28441db",
+      "model": "6d64c7aca6563f5aa87cb0d57742de1a249281f6bb993768570ed74fb1ea2d33",
+      "finding": "mismatch",
+      "note": "The cedar fascia and continuous dark storefront glazing under the upper bays are missing. The game shows apartment windows and a small door.",
+      "recheck": {
+        "revision": "zephyr-1",
+        "model": "fb9c5367104bce3442bc784ac1dfd9bd83bd7b665fc00dcb846fef6c47914f6b",
+        "note": "The storefronts now have continuous dark glazing under a wood-toned fascia and projecting room windows. Trees obscure parts of both views and the shop partitions are estimates."
+      }
+    },
+    {
+      "id": "0000090",
+      "segment": "7455000",
+      "baseline": "748bf8b34d9746389f0a4c59f2f5d0650f773bc1",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2021-08-10",
+      "source": "8aec0f40c9a811c13bb9735c0ec47fd61d62b9b2bbecdd42b94fd30cefc3fd2c",
+      "yaw": -2.7086268,
+      "photo": "c173da7ce4cab8e5593e061eb67e5a817b0169ba0b3482239ea2bb245682c39e",
+      "model": "bdea13ed81372f884829496a764cc36e98c7bdea7f94492947148a15543f17e0",
+      "finding": "mismatch",
+      "note": "A pale wall with two blue awnings, vertical IHOP sign and a short window stack is rendered as four floors of residential windows.",
+      "recheck": {
+        "revision": "zephyr-1",
+        "model": "65fa7c42d02c752164aaf795a5999503036a82684ee42ae7840afebf6c449052",
+        "note": "The corner now has the two blue awnings, pale return wall and short window stack. The vertical sign is partly cropped, the sill heights differ and the corner hardware is missing."
+      }
     }
   ]
 }
