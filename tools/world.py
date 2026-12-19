@@ -136,6 +136,17 @@ def generate():
             in ("Market", "California", "Van Ness", "Mission", "Geary", "Lombard", "19th", "Broadway")
             else {"1": 16, "2": 15, "3": 14, "4": 11, "6": 6, "0": 6}.get(typ, 9)
         )
+        if name == "Lawton":
+            # DataSF curb lines (emxt-b6yg), mid-block across the two
+            # divided blocks and the single road continuing past 19th.
+            w = {
+                "8196101": 7.86,
+                "8196201": 7.23,
+                "8197101": 6.08,
+                "8197201": 6.1,
+                "8198000": 15.24,
+                "8199000": 15.24,
+            }.get(str(row.get("cnn")), w)
         points = np.round(line.coords, 2).tolist()
         for key in bounds(line, 16):
             if key in tiles:

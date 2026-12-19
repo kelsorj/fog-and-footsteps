@@ -40,6 +40,15 @@ async function scene(t) {
   return { b, batch, moragaPlan, moragaCorner, moragaDrives, measuredRoof, measuredHeight, contains, curbs }
 }
 
+// The mesh omits triangles when all three vertices are at grade.
+function lifts(mesh, u, v) {
+  const heights = []
+  for (let i = 0; i < mesh.positions.length; i += 3) {
+    if (Math.hypot(mesh.positions[i] - u, mesh.positions[i + 2] - v) < 1) heights.push(mesh.profile[i + 1])
+  }
+  return Math.max(0, ...heights)
+}
+
 test('Moraga at 9th has three stepped terraces, open drives and a solid west end', async (t) => {
   const { b, batch, moragaPlan, moragaCorner, moragaDrives, measuredRoof, contains, curbs } = await scene(t)
   const sites = b.map(moragaPlan).filter(Boolean)
@@ -123,14 +132,6 @@ test('Moraga uphill row keeps six driveway cuts and three measured roofs across 
   assert.equal(drives.length, 6)
   const curb = curbs(drives)
   const original = curbs([])
-  // The mesh omits triangles when all three vertices are at grade.
-  function lifts(mesh, u, v) {
-    const heights = []
-    for (let i = 0; i < mesh.positions.length; i += 3) {
-      if (Math.hypot(mesh.positions[i] - u, mesh.positions[i + 2] - v) < 1) heights.push(mesh.profile[i + 1])
-    }
-    return Math.max(0, ...heights)
-  }
   for (const [j, [[x, z], [u, v], width]] of drives.entries()) {
     assert.ok(width >= 2.6)
     assert.ok(contains(sites[Math.floor(j / 2)].p, x, z + 0.25))
@@ -138,4 +139,27 @@ test('Moraga uphill row keeps six driveway cuts and three measured roofs across 
     assert.ok(lifts(original, u, v) > 0.1)
     assert.equal(lifts(curb, u, v), 0)
   }
+})
+
+test('10th at Moraga keeps the terrace below both rooftop rooms and opens a single driveway', async (t) => {
+  const { b, batch, measuredHeight, measuredRoof, moragaCorner, moragaDrives, curbs } = await scene(t)
+  const src = b.find((s) => s.id === '0022621')
+  const lot = { ...src, top: src.base + measuredHeight(src, 'Moraga') }
+  const parts = moragaCorner(batch, lot, true)
+  assert.deepEqual(parts, moragaCorner(batch, lot, false))
+  assert.equal(parts[0].top, 149.6)
+  for (const [i, h] of [
+    [1, 152.2],
+    [2, 151.76],
+  ]) {
+    const p = parts[i].p
+    const center = [0, 1].map((k) => p.reduce((n, q) => n + q[k], 0) / p.length)
+    assert.equal(measuredRoof(lot, ...center), h)
+  }
+  const drives = []
+  moragaDrives([lot], (...args) => drives.push(args))
+  assert.equal(drives.length, 1)
+  const [, at] = drives[0]
+  assert.ok(lifts(curbs([]), ...at) > 0.1)
+  assert.equal(lifts(curbs(drives), ...at), 0)
 })

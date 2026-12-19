@@ -1,11 +1,13 @@
 import { Wall, type Batch, type Building } from './geometry'
 import { point, shell, windowPane, type Part } from './houseDetails'
+import { moragaTenth, tenthGarage } from './moragaTenth'
 import { measuredHeight, recordProfile } from './surveyLevels'
 
 // Front edges in order looking uphill. Keep the step in the middle house.
 // Each door center is measured along its own wall, including the curb cuts.
 type Span = { edge: number; doors: number[]; entry?: number; windows: number[] }
 const fronts = new Map<string, Span[]>([
+  ['0022621', [{ edge: 14, doors: [tenthGarage], windows: [] }]],
   ['0109764', [{ edge: 0, doors: [1.72, 4.68], entry: 6.91, windows: [2.12, 5.92] }]],
   [
     '0111427',
@@ -82,6 +84,7 @@ function entrance(w: Wall, u: number, lintel: number, blue: boolean, near: boole
 export function moragaRow(b: Batch, lot: Building, near: boolean) {
   const spans = moragaFronts(lot)
   if (!spans) return
+  if (lot.id === '0022621') return moragaTenth(b, lot, near)
   const { p, top, id } = lot
   const blue = id === '0076781',
     stepped = id === '0111427'

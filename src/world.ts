@@ -1,3 +1,4 @@
+import { lawtonBuilding, lawtonDrives } from './lawton'
 import { moragaCorner, moragaDrives, moragaPlan } from './moraga'
 import { noriegaCorner, noriegaPaving, stationDrives } from './noriegaCorner'
 import { noriega, onNoriega, noriegaHome, noriegaDrives } from './noriega'
@@ -268,6 +269,7 @@ function groundTexture(
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
   const garageDrives = x === -6250 && z === 3000 ? noriegaDrives
     : x === -5750 && z === 3000 ? moragaDrives
+    : (x === -6500 || x === -6750) && z === 2750 ? lawtonDrives
     : (x === -7250 || x === -7500) && z === 3250 ? driveways : undefined
   if (garageDrives) {
     garageDrives(block.b, ([a, b], [u, v], width) => {
@@ -498,6 +500,7 @@ function architecture(
         taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
         moragaCorner(batch, item, near) ??
+        lawtonBuilding(batch, item, near, entry.owned) ??
         noriegaHome(batch, item, near) ??
         noriegaCorner(batch, item, near, entry.owned) ??
         ortegaCorner(batch, item, near, entry.owned) ??
@@ -1150,6 +1153,8 @@ export class CityWorld {
           noriegaDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -5750 && z === 3000)
           moragaDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
+        if ((x === -6500 || x === -6750) && z === 2750)
+          lawtonDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -6250 && z === 3500) garageCuts(cut)
         // Forecourt entrances on both sides of Ulloa and Claremont.
         if (z === 4750 && (x === -6000 || x === -5750)) {
