@@ -1,9 +1,9 @@
 import type { MeshLambertMaterial } from 'three'
 import { type Batch, type Building, type Point, Wall, roof } from './geometry'
-import { arch, bay, ivory, point, shell, volume, windowPane, type Part } from './houseDetails'
+import { arch, bay, ivory, point, panel, shell, volume, windowPane } from './houseDetails'
 import { entry, shopWindow } from './judahShops'
 import { recordProfile } from './surveyLevels'
-import { artwork } from './waterfrontGeometry'
+import { block, sign, type Site } from './marquee'
 
 // The laser scan puts the tower axis 10.85 m east of the footprint's
 // southwest corner. The party walls in the city inventory miss the actual
@@ -20,62 +20,6 @@ const stucco = 0xf4e2bc,
   gold = 0xe7b162,
   oxblood = 0x8d342c,
   bronze = 0x5d3027
-type Site = {
-  w: Wall
-  lot: Building
-  parts: Part[]
-  near: boolean
-  owned: MeshLambertMaterial[]
-}
-
-function offset(w: Wall, l: number, r: number, v: number) {
-  return new Wall(w.b, ...point(w, l, v), ...point(w, r, v))
-}
-function block(
-  { w, parts }: Site,
-  l: number,
-  r: number,
-  back: number,
-  front: number,
-  base: number,
-  top: number,
-  tint: number,
-) {
-  const q = volume(w, (l + r) / 2, (back + front) / 2, r - l, front - back, base, top)
-  shell(w.b, parts, q.p, base, top, tint)
-}
-
-// Fixed lettering only. Keep the show board independent of today's program.
-function sign(
-  s: Site,
-  w: Wall,
-  key: string,
-  u: number,
-  y: number,
-  width: number,
-  h: number,
-  out: number,
-  lines: string[],
-  ink: string,
-  bg: string,
-) {
-  if (!s.near || typeof document === 'undefined') return
-  const vertical = lines.length > 4
-  const W = vertical ? 192 : 1024,
-    H = vertical ? 1536 : Math.round((1024 * h) / width)
-  const id = artwork(w.b, 'balboa-' + key, W, H, (g) => {
-    g.fillStyle = bg
-    g.fillRect(0, 0, W, H)
-    const step = H / lines.length
-    g.fillStyle = ink
-    g.textAlign = 'center'
-    g.textBaseline = 'middle'
-    g.font = 'bold ' + Math.round(step * 0.88) + 'px Arial'
-    for (const [i, line] of lines.entries()) g.fillText(line, W / 2, (i + 0.54) * step, W * 0.9)
-  })
-  s.owned.push(w.b.materials[id] as MeshLambertMaterial)
-  w.face(id, 0xffffff, u - width / 2, y, width, h, out)
-}
 
 function marquee(s: Site) {
   const { w, parts, near } = s,
@@ -182,7 +126,7 @@ function theater(s: Site) {
     [18.15, 19.91],
   ])
     block(s, l, r, -2.87, 0.36, floor, 58.37, stucco)
-  const inset = offset(w, 0, 19.91, -2.87)
+  const inset = panel(w, 0, 19.91, -2.87)
   for (const [l, r] of [
     [3.41, 7.11],
     [8.18, 13.52],
@@ -327,7 +271,7 @@ function tileShop(s: Site) {
   w.b.quad('flat', 0x8f4438, a, b, c, d)
   w.b.triangle('flat', rose, a, d, w.pt(19.91, 59.62, -4.22))
   w.b.triangle('flat', rose, b, c, w.pt(30.1, 59.62, -4.22))
-  const f = offset(w, 0, 30.1, 0.84)
+  const f = panel(w, 0, 30.1, 0.84)
   f.ledge(brown, 25.005, 58.69, 10.14, 1.78, 0.26, 0.09)
   f.ledge(0xd1a889, 25, 59.58, 10.24, 0.13, 0.43, 0.23)
   if (!near) return
@@ -370,7 +314,7 @@ function cafe(s: Site, red: boolean) {
     tint,
   )
   block(s, left, right, red ? -0.62 : 0.68, 1.14, red ? 61.03 : 60.35, top, tint)
-  const f = offset(w, 0, 46, 1.14)
+  const f = panel(w, 0, 46, 1.14)
   f.ledge(red ? 0xaf674a : ivory, mid, top - 0.06, span, 0.14, 0.34, 0.12)
   shopWindow(f, mid, span - 0.66, red ? 56.24 : 55.86, 58.49, 5)
   f.ledge(0x333132, mid, 55.49, span - 0.61, red ? 1.47 : 0.71, 0.21, 0.024)

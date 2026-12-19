@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 
 export async function checkDowntown(page) {
   await checkBalboa(page)
+  await checkBridgeTheatre(page)
   await checkFulton(page)
   await checkRaisedEntrances(page)
   await checkStreetRoutes(page)
@@ -839,4 +840,23 @@ async function checkBalboa(page) {
   }
   assert.ok(routes.end > -7971, JSON.stringify(routes))
   console.log('Balboa Theatre sidewalk, three recessed entrances and both marquee piers passed.')
+}
+
+async function checkBridgeTheatre(page) {
+  const samples = await page.evaluate(async () => {
+    const { walker, world } = demo
+    await world.arrive(-3848.5, 507, true)
+    return [-3854, -3848.5, -3843].map(x => {
+      walker.spawn(x, 506.5)
+      for (let j = 0; j < 117; j++) walker.tick(0, -1, 6)
+      const inside = walker.position.z
+      for (let j = 0; j < 117; j++) walker.tick(0, 1, 6)
+      return { x, inside, outside: walker.position.z }
+    })
+  })
+  for (const r of samples) {
+    const stop = r.x === -3848.5 ? 499.61 : 501.2
+    assert.ok(Math.abs(r.inside - stop) < 0.16 && r.outside > 506, JSON.stringify(r))
+  }
+  console.log('Bridge Theatre recessed entrance and both side walls passed.')
 }

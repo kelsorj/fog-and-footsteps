@@ -4,6 +4,7 @@ import { rankinDrives, rankinRow } from './rankin'
 import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
 import { fultonBuilding, fultonGround, fultonOpening } from './fulton'
+import { bridgeTheatre } from './bridgeTheatre'
 import { balboaBuilding, balboaPlanter } from './balboa'
 import { cabrilloBuilding, cabrilloDrives, cabrilloTree } from './cabrillo'
 import { lincolnBuilding, lincolnPaving, lincolnAprons } from './lincoln'
@@ -542,6 +543,7 @@ function architecture(
         rankinRow(batch, item, near) ??
         fultonBuilding(batch, item, near, entry.owned) ??
         balboaBuilding(batch, item, near, entry.owned) ??
+        bridgeTheatre(batch, item, near, entry.owned) ??
         cabrilloBuilding(batch, item, near) ??
         lincolnBuilding(batch, item, near, entry.owned) ??
         openRoof(batch, item, near) ??
