@@ -28,3 +28,7 @@ function checkStreet(street, total) {
 test('Each Kirkham footprint has street or aerial evidence on its assigned segment', () => {
   checkStreet('KIRKHAM ST', 423)
 })
+
+test('Each Judah footprint has street or aerial evidence on its assigned segment', () => {
+  checkStreet('JUDAH ST', 440)
+})

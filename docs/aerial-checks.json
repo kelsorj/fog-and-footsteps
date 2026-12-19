@@ -18493,6 +18493,177 @@
         "model": "81faa3c853c0967dff7b56ed60cbd32c08c3b30d80d9f6d17e481e995bc5e8ab",
         "note": "A darker low roof with the short projection at the left is visible beside the taller white wing. The shadow and adjoining low roof junctions are approximate."
       }
+    },
+    {
+      "id": "0174150",
+      "segment": "7659000",
+      "width": 24,
+      "photo": "8fe33a6cf95c1d3675a400a7b92e306d73f0a338bc93d91b4e9100c223e7fb79",
+      "outline": "d6409e5406f2f833058baf56a9c2889e266776edf0fd59d9610084708c11a60b",
+      "model": "8dba3a1c8aa2d570a81a83c1a24f49824664b4eedd8b43042abeb30357efeaba",
+      "note": "Very thin stem runs over a continuous gray roof to an irregular end. Separate cap edges barely distinguishable."
+    },
+    {
+      "id": "0171301",
+      "segment": "7659000",
+      "width": 24,
+      "photo": "e577839982ba6706d51285f4f3cc7bbf0208b98a437aad46c7f97cc631981070",
+      "outline": "18840338ef04f05e8f7e28763746d71edd97e401687071f3c16d345e54f985d7",
+      "model": "9351dd647e5e0bb7e806c03112b901f023a23311ec19b3e52657cd978bd1979a",
+      "note": "Pale small rectangle appears in the same dark patch between structures. Undetailed ground in game."
+    },
+    {
+      "id": "0174449",
+      "segment": "7661000",
+      "width": 24,
+      "photo": "10d927909c83739686a0b5ab4bc13c137595cabbeb2f6a7a861fe88966916f20",
+      "outline": "24caf9db8245ed6c17bee06381114f299f6408f1a0deed436b833eaafc8698a3",
+      "model": "eb8c826ab69331d29ffb7ae051f0e326886e60fb40346e761077173058e02273",
+      "note": "North south rectangle between shadow and light roof not resolved as a distinct brown cap."
+    },
+    {
+      "id": "0174499",
+      "segment": "7662000",
+      "width": 24,
+      "photo": "c7c0131ceb1c2b5eb6af0c236fc1b425ead54327f2e7e87696102142bbb05906",
+      "outline": "f86394b503a195d5dcbccece2ad3f710d33a348476db13bd76bb211eb3a0a982",
+      "model": "b8c91c9d0bc9b9953cb1b11d718672f1e7ecb6503623edfb8733a87e991c38f8",
+      "note": "Small dark modeled top straddles edge of a bright patch and a dark seam in the image."
+    },
+    {
+      "id": "0173418",
+      "segment": "7666000",
+      "width": 24,
+      "photo": "970a5d5f1befd822664a5f98fa666e3ee7e00cc34badf298930eead3e34cdf48",
+      "outline": "0a666ad0cfdc6505b592b3b5ad4d40f6df077996d58bfaa0b9d4cef3c6836b60",
+      "model": "0b5b93f9eceef98b54b081d6a8a0af13510d4f29ebf44247bc18a43fb698f748",
+      "note": "Green gray patch behind row has no clear edge to substantiate the pale freestanding cap."
+    },
+    {
+      "id": "0167023",
+      "segment": "7668000",
+      "width": 24,
+      "photo": "bcd16803de5d25e6387431bb884d547f39ae359a4a1b4bcb2bc4e6594cfc1064",
+      "outline": "1287a336104144e45f149591a6d3de1b74770f285e40021e513eaf071c42d02f",
+      "model": "04a0d255b7332cc795bc69733e60e182fa866e4b4a44c440b6754e181108d841",
+      "note": "Cool gray level at back of longer roofs against dark area with softer east boundary in source."
+    },
+    {
+      "id": "0170027",
+      "segment": "7669000",
+      "width": 24,
+      "photo": "8420f99ae6c7ca4a752c7d2481cc7f4a8350c609b58567921e5d7437cfb1b676",
+      "outline": "b139f6940092f7129f7b88e487120c4fd48a802cf9bac0b1479be424b1f5f42d",
+      "model": "8ad654817618a4e8f632c9c25494f9522a1e14a3006cc3dc3c4d0659f95e3d53",
+      "note": "Model shows dark center with pale raised edges in location of much lighter patch."
+    },
+    {
+      "id": "0103675",
+      "segment": "7676000",
+      "width": 32,
+      "photo": "f68e2f9908b4bc55cb67b42fa343cc23f6254e5beca5a331374f66abfac62c75",
+      "outline": "635f25883113b4a36eabf16255a176495e83e7b61a9e51e387dc2c4cc9929ea6",
+      "model": "5787d5fe3ca6146fb41a872a86c1092c96260b4a7372a1f3ebd8dcb11dcb1aa9",
+      "note": "Rectangular side by side units with dark alley to west. Western roof should be lighter than current brown."
+    },
+    {
+      "id": "0174797",
+      "segment": "7676000",
+      "width": 24,
+      "photo": "e52b706483c02a729152be57578094afe66f5fb13009f9b7cf8f96317bdf22bc",
+      "outline": "ad20cad1e9ad7b293ff0b2e7573706f0389b8c449fc6a90956396088b74c4b9a",
+      "model": "00b9fb96a406dc8801e90a3aea33858152e60261f15a103f308fe436f868707f",
+      "note": "Slender slab along edge of tan roof has no distinguishable rim in greenery."
+    },
+    {
+      "id": "0172992",
+      "segment": "7677000",
+      "width": 24,
+      "photo": "b37594e4f75f6a0707886b743f45844b7c423485a86636e672c7854d427b0c8f",
+      "outline": "96ae562259d7ba5b6cbb8a6564c0a6b9f9676baef5fe7bce53eb533e9e7a977a",
+      "model": "a16ddf48fadde17c75efad537ce230bd6be8537912adf82ce65dfb34b8a97033",
+      "note": "Cool gray little cap beside a larger wing. West edge uncertain under shadow."
+    },
+    {
+      "id": "0171569",
+      "segment": "7678000",
+      "width": 24,
+      "photo": "794cc99f61c283d05324e488f04b457d2c58b4fe62d88272c0277264021842ce",
+      "outline": "6560b1264acb3ff86808dad9ca2cbf434c8b25107dc995ed96fd04c930500abd",
+      "model": "6c669d87b9a33370cb480ed6f29f6a9d7b35edaf68ce95610457e9e20d68fa42",
+      "note": "Brown square tucked behind row on an indistinct transition to a broader pale area."
+    },
+    {
+      "id": "0168944",
+      "segment": "7679000",
+      "width": 24,
+      "photo": "eeba1177ef14e03d199e36ed04367c5e7dd4239d5aff5c7249bd76def9a652ad",
+      "outline": "ecc650c354983bdeb5ead52d2096214ccf0d4325ef9e479c14d9a2e4e32258b4",
+      "model": "91edf051392de70a81987783c8d3ec7d2e28533456bbf7fa61e02ac038ac5b55",
+      "note": "Stand-alone rectangle in game lies over a light patch merging with roof to south in source."
+    },
+    {
+      "id": "0172909",
+      "segment": "7679000",
+      "width": 24,
+      "photo": "2e925fffbc19ed85663dbcc915d6eb091a5e95fd72e1908d98a8ce90c4a0b967",
+      "outline": "0a5fde1b284d0001dcd0f529dd4e4afefe22acc460bb5bdde9aba60481163685",
+      "model": "700d87974df4c378946c3e24ea28b4751eeae313172ae108643367de47d9a975",
+      "note": "Plain pale cap north of stepped frontage. Source has darker small patch and unclear boundaries."
+    },
+    {
+      "id": "0174828",
+      "segment": "7682000",
+      "width": 24,
+      "photo": "2ce14e6e0fe3dd437b4ac3d82119f5f73ef386df8fed05a07bc65e71e0f96eb8",
+      "outline": "b2e3b3cf716f10a75de2b62174744b99f9258a5212f0e8707584419fe5777529",
+      "model": "db8efbb78c3e6e4b97f32fe02116d5caccdd69f927e324d0780231a001087329",
+      "note": "Small pale rectangle in front of other shed is barely distinct from green surroundings."
+    },
+    {
+      "id": "0167347",
+      "segment": "7682000",
+      "width": 24,
+      "photo": "829431db7b490cffb63f6b257339c2d3964866b5ab70d30a477e32604f33c7e5",
+      "outline": "d8d64cbb405aed1036faf2ef3155c6af2269df15714aa5e9bf3c8cc9b935cd01",
+      "model": "ecd74843bd608990bfbd6b24f74a1017a0a05c0e5d15b8de4462489448e90d84",
+      "note": "Gray larger rectangle beside another pale cap against row. Source suggests warmer roof tone."
+    },
+    {
+      "id": "0010080",
+      "segment": "7684000",
+      "width": 55,
+      "photo": "e47bdf8c538b78e77fc2d803d2d7f561eca901005d9971094676395b8771fbc4",
+      "outline": "8d0617fdf28e357ffcca2871bdc9eb3a79783f445ca70ce96a486db0c4ba3789",
+      "model": "adf3777c3a049e636541d27a99585eaad826324a46974ae08c3009b917378769",
+      "note": "Pale almost square double block with narrow waist and projecting end bays agrees in outline. Gray central line is softer in image."
+    },
+    {
+      "id": "0011252",
+      "segment": "7684000",
+      "width": 48,
+      "photo": "747bd9d28f3beba0faed476c435d18fbc421cbd3a39bd50be9307032ae283566",
+      "outline": "8afe2d4daa01c64e2357815bd6f677d0c28815236021005b72753f28968265a1",
+      "model": "0815107740fc030454c229e8d2f0d95dd2f7ab4ebd4f6bc5b8f73e8e43267935",
+      "note": "Broad paired gray units with small central connector. Dark left notch in model appears slimmer in reference."
+    },
+    {
+      "id": "0034413",
+      "segment": "7684000",
+      "width": 67,
+      "photo": "882ca80d34708046d56a5680e735600a9f5a9652083fd923380e28769c042a67",
+      "outline": "c84700d7a924a12d3a52b57b65113f9b1b03d8ec2d487afbc64f824cc285c117",
+      "model": "8c99b2d00ddca87668710760efca01bb9470f69f5ff966821cf2004be1f81fc6",
+      "note": "Slim end block beside corner with side notch, light cap and south projections. Dark strip beside roof much wider in photo."
+    },
+    {
+      "id": "0162841",
+      "segment": "7685000",
+      "width": 24,
+      "photo": "2b4513c6018350950edfdcf1d6750837b912d77b1580df24dc9a44c135351148",
+      "outline": "34e29573d89be5383a4d59be658a9a3f649d6db2094319d83a59a1cf4a165fc4",
+      "model": "978c43c384c2ba07531c1c6a6dd085e1212db5e67e8714ec9ea095fb72c537fa",
+      "note": "Warm rectangular cap beside alley appears paler in image. Soft edge toward adjoining shadow."
     }
   ]
 }
