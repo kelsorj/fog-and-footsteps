@@ -9000,7 +9000,12 @@
       "photo": "6ae481c910ff4119fe9910213846a6d4447f6412d1039c17f0c0d669b2ea6a43",
       "outline": "a191a7883bfc0766489b4ff8adca74e2d61a9e8ea42d9c6f543c82b549595461",
       "model": "6f113ef657d4a3e9a230b5eab55d3f314314dd2e7aadf50494dedcd6600a34c0",
-      "note": "The game puts a long roof between curb and traffic lane. The strip below the broad gray road in the image has scattered dark patches and no clear continuous roof. Check this object on the ground."
+      "note": "The game puts a long roof between curb and traffic lane. The strip below the broad gray road in the image has scattered dark patches and no clear continuous roof. Check this object on the ground.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "b240567a87509b9679c18954c74b31334d096e0c2186524cd891d3578384ff4a",
+        "note": "The full curb and sidewalk are now open through the original outline. The school behind the trees still needs its own model."
+      }
     },
     {
       "id": "0123588",

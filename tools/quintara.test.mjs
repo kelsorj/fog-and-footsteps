@@ -19,7 +19,17 @@ test('All Quintara assignments have street or aerial evidence', () => {
   assert.deepEqual(sites.filter((site) => !compared.has(site)), [])
 })
 
-test('The Quintara stall has a clear entrance, solid benches and a rear wall. The house steps back above the arches.', async () => {
+const houses = [
+  ['-29_15', '0085745', 6.49],
+  ['-29_15', '0072564', 7.02],
+  ['-31_14', '0033671', 9.04],
+  ['-31_15', '0062568', 9.14],
+  ['-32_14', '0104351', 7.63],
+  ['-37_14', '0089223', 6.14],
+  ['-37_14', '0089866', 8.87],
+]
+
+test('Quintara geometry agrees across the walk, survey, distant skyline and roof profiles', async () => {
   const server = await createServer({
     configFile: false,
     server: { middlewareMode: true, hmr: false, watch: null },
@@ -33,11 +43,12 @@ test('The Quintara stall has a clear entrance, solid benches and a rear wall. Th
     const data = new Uint8Array(readFileSync('public/world/relief.bin'))
     const b = new Batch(new Elevation(grid, Float32Array.from(new Int16Array(data.buffer), (x) => x / 100)), {})
     const skyline = new Uint16Array(new Uint8Array(readFileSync('public/world/skyline.bin')).buffer)
-    for (const [tile, id, height] of [['-27_15', '0160548', 2.98], ['-23_15', '0082557', 10.53]]) {
+    for (const [tile, id, height] of [['-27_15', '0160548', 2.98], ['-23_15', '0082557', 10.53], ...houses]) {
       const block = JSON.parse(readFileSync('public/world/' + tile + '.json')).b
       const lot = block.find((s) => s.id === id)
       const original = structuredClone(lot)
       const parts = quintaraBuilding(b, lot, true)
+      assert.ok(parts?.length, id)
       assert.deepEqual(parts, quintaraBuilding(b, lot, false))
       assert.deepEqual(lot, original)
       assert.equal(measuredHeight(lot, 'Quintara'), height)
@@ -61,7 +72,13 @@ test('The Quintara stall has a clear entrance, solid benches and a rear wall. Th
           assert.equal(blocked(u, -6.69), true)
         }
         for (const u of [1.75, 6.5]) assert.equal(blocked(u, 1), true)
-      } else {
+      } else if (id === '0033671') {
+        const w = new Wall(b, ...p[0], ...p[1])
+        for (const [u, level] of [[2, 9.04], [6, 7]]) {
+          const [x, , z] = w.pt(u, 0, -2)
+          assert.equal(+(measuredRoof(lot, x, z) - lot.base).toFixed(2), level)
+        }
+      } else if (id === '0082557') {
         const w = new Wall(b, ...p[2], ...p[3])
         const level = (v) => {
           const [x, , z] = w.pt(6, 0, v)
@@ -78,11 +95,35 @@ test('The Quintara stall has a clear entrance, solid benches and a rear wall. Th
   }
 })
 
-test('Quintara tour stops have matching before and after views from four camera positions', () => {
+test('The arches and flower stand have before and after views from four camera positions', () => {
   for (const id of ['0082557', '0160548']) {
     const views = entries.filter((e) => e.id === id && e.recheck?.revision === 'quintara-1')
     assert.deepEqual(views.map((e) => e.angle).sort(), [0, 1, 2, 3])
     assert.equal(new Set(views.map((e) => e.source)).size, 4)
     assert.ok(views.every((e) => e.recheck.note.trim() && e.recheck.model !== e.model))
+  }
+})
+
+test('The school sidewalk stays clear in the world and the distant skyline', () => {
+  const id = '0157302'
+  const tile = '-29_15'
+  const { tiles } = JSON.parse(readFileSync('public/world/index.json'))
+  const { omit } = JSON.parse(readFileSync('public/world/open-spaces.json'))
+  assert.ok(omit.includes(id))
+  const lot = JSON.parse(readFileSync('public/world/' + tile + '.json')).b.findIndex((s) => s.id === id)
+  assert.ok(lot >= 0)
+  const skyline = new Uint16Array(new Uint8Array(readFileSync('public/world/skyline.bin')).buffer)
+  const offset = skyline.slice(2, tiles.indexOf(tile) + 2).reduce((a, c) => a + c, 0)
+  assert.equal(skyline[2 + skyline[1] + 7 * (lot + offset) + 4], 0)
+  const view = JSON.parse(readFileSync('docs/aerial-checks.json')).entries.find((e) => e.id === id)
+  assert.equal(view.recheck.revision, 'quintara-2')
+  assert.notEqual(view.model, view.recheck.model)
+})
+
+test('Seven more Quintara houses and the cleared curb have individual follow-up renders', () => {
+  for (const id of [...houses.map(([, id]) => id), '0157302']) {
+    const views = entries.filter((e) => e.id === id && e.recheck?.revision === 'quintara-2')
+    assert.ok(views.length, id)
+    assert.ok(views.every((e) => e.recheck.note.trim() && e.model !== e.recheck.model), id)
   }
 })

@@ -498,6 +498,8 @@ data["omit"] = [
     "0006337",
     # Former footprint across the east-west walk at Presidio Tunnel Tops.
     "0002752",
+    # Parked cars and sidewalk on Quintara outside the school.
+    "0157302",
 ]
 data["museum"] = rings(museum)
 assert len(soma) == len(soma_ways)

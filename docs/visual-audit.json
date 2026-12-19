@@ -112033,7 +112033,12 @@
       "photo": "d685ba5feebab11de4a264f6d415e272cb27f62b78255b509a5a929d72d00c51",
       "model": "c68084c6547e4672835170f707ac1e8c62347b63ee6a4acc0f3f9adf506ba0bb",
       "finding": "obscured",
-      "note": "Check aim. A long low ribbon window behind the hedge appears above a minivan. The render looks over a lower roof at a second structure."
+      "note": "Check aim. A long low ribbon window behind the hedge appears above a minivan. The render looks over a lower roof at a second structure.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "dea12af292cf0c88294e16ef8384af4fac3b2e6f3a24a3a5c224257749ba9dd9",
+        "note": "The sidewalk in front of the school trees is clear. The view is off center and the pale school with long horizontal windows still has a generic dark facade."
+      }
     },
     {
       "id": "0123588",
@@ -112075,7 +112080,12 @@
       "photo": "475c51af24e75d6aed252fde2c3d598b910c4be949d8a5d6adedc72361b9873b",
       "model": "3e913f1045bdb5dc8408664496d6fc9cf7cda3f41a20e3757661a1e746370fff",
       "finding": "partial",
-      "note": "A tall wood fence and tree separate a low deck from a bright red side wall. Cars cover the base and the frame crops the house on the right."
+      "note": "A tall wood fence and tree separate a low deck from a bright red side wall. Cars cover the base and the frame crops the house on the right.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "55d365f20958d39a9c294a2186ff83f164403c246f8c8b47eadf660fece445a0",
+        "note": "The timber fence now ends at the red house. Its white balcony sits over the red garage. The tree in front is missing and the photo points more toward the fence."
+      }
     },
     {
       "id": "0072564",
@@ -112089,7 +112099,12 @@
       "photo": "c2bf04527ae10dc0972c75a19eff5cb989dd2ce15e14f6422a348bfa9501b317",
       "model": "fcaffa9a6a66ebfce9e692ce2ad3bed32a5a58296391783edf2f140e914af62e",
       "finding": "mismatch",
-      "note": "The red frontage has horizontal white accents and a shallow white railing over a red garage. The model has a brown wall with two low windows."
+      "note": "The red frontage has horizontal white accents and a shallow white railing over a red garage. The model has a brown wall with two low windows.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "a08ac06b4f68f5f3bce2dddda95e98739556d88861151200bd6086cd01b915ec",
+        "note": "The cream house now stands west of the red house with a dark railing, pale arched entry and timber garage. The first comparison described its red neighbor. The roof pitch looks shallow."
+      }
     },
     {
       "id": "0174720",
@@ -112411,7 +112426,12 @@
       "photo": "94633eae6c313a021ab136b2cbfdc502db625aa12fca320d307bdc8bce2305f7",
       "model": "41aebbee603d7255f06cb0e21f1b6b0ddfa1a7a6c83e2cf30671ce020fc0f088",
       "finding": "mismatch",
-      "note": "The photographed gray gable and pink stepped wing with a porthole are flattened into one low box. A broken dark tree silhouette covers the center of the model."
+      "note": "The photographed gray gable and pink stepped wing with a porthole are flattened into one low box. A broken dark tree silhouette covers the center of the model.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "813b880d79cbd05b8a175bad09bb54ced7b3c0189c7bf671ceea0530e7d34b9e",
+        "note": "The pink wall now steps down by the round window and the low white fence is visible. The camera frames more of the right wing than the photo does."
+      }
     },
     {
       "id": "0133160",
@@ -112705,7 +112725,12 @@
       "photo": "568d467492d85880c116320be168755c87bef067feda7c09c971f5fc6e479bc0",
       "model": "36bfe8e743dd32419cd0b2e295e75ec918fa4ac8545b616ed2d9ae41b90578f4",
       "finding": "mismatch",
-      "note": "A broad gray cantilever shelters a small low window above a rock-edged bed. The smaller bay sits over a white garage. Both projections are missing."
+      "note": "A broad gray cantilever shelters a small low window above a rock-edged bed. The smaller bay sits over a white garage. Both projections are missing.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "7c0e03686821160c5540aae41bc5d85d3b961ce24c5f5ee7ed8fce23a038d194",
+        "note": "The projecting gray room, low window and white garage are in place. The left wall is too evenly lit under the overhang and the flower bed is smaller."
+      }
     },
     {
       "id": "0091081",
@@ -112873,7 +112898,12 @@
       "photo": "ba47ff4a896b94ed9e6597ad2aa9cfc580757ece78dbc25fc51b68efc9051a27",
       "model": "af87e6415cced4e2d9f0c8713f7f689cb4a9e0359bdc6b1aeda93f28183c4182",
       "finding": "obscured",
-      "note": "School frontage visible above the cars but camera warning and near game roof prevent matching the wing."
+      "note": "School frontage visible above the cars but camera warning and near game roof prevent matching the wing.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "7bd7eac77f4fb1b94a482d6760f794cfd0d8504a8b21cc4399ed6fcb08fd419f",
+        "note": "The curb is free in the revised image. This camera faces the school wall behind parked vehicles. The long school window band remains unresolved."
+      }
     },
     {
       "id": "0072564",
@@ -112887,7 +112917,12 @@
       "photo": "1085d3aba415ebba279e6858546a1db8942f991a030990f2bb9c790c25b39f41",
       "model": "b49e29609ab3c4f26b06b469427bb82bac2733fc87ceaaa65210b9c17f117b1f",
       "finding": "mismatch",
-      "note": "Red projecting room with white rails above a red garage missing beside the cream double front."
+      "note": "Red projecting room with white rails above a red garage missing beside the cream double front.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "851885ecb8c0b3fb905fcb4520b83de57bba571753dc8da62447ed11d0903f8a",
+        "note": "This second view puts the brown garage under the cream balcony and the red house on the left. The cream railing looks paler in the photo. A car hides the thresholds."
+      }
     },
     {
       "id": "0130607",
@@ -113027,7 +113062,12 @@
       "photo": "81f004a2c93bd436ebb5fe2f7005c9d295379d6eb1b4e7775bcb7a5c49312855",
       "model": "bea54b801a9e5d2f3d3f2f16f94f6a57f457263af98f28f5c22ba030c223d749",
       "finding": "mismatch",
-      "note": "White gable lost and shrubs projected as a dark hole with tan smears between the blue garage and pink wall."
+      "note": "White gable lost and shrubs projected as a dark hole with tan smears between the blue garage and pink wall.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "2cf0cd98858b75022e0c391c9644619d9f9a68b99e63173cfa59ba58c0e41aed",
+        "note": "Seen past the gabled neighbor, the higher pink end and small round window line up in sequence. The gate area is partly outside the photo."
+      }
     },
     {
       "id": "0085041",
@@ -113069,7 +113109,12 @@
       "photo": "69c58ed20f355bfd0d7d90daee841c8d62de154aca4d8cb6e56e7dcb013bda45",
       "model": "c6e9e0163e6571dd6c3d694e579c692b820ae5b7f98abab9d06ff0a1d8fd9d2e",
       "finding": "partial",
-      "note": "Tilted view shows white garage and metal rail on left behind a pickup with the entry cut off."
+      "note": "Tilted view shows white garage and metal rail on left behind a pickup with the entry cut off.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "c53ddf2cc01733e7d5f7a30735665ce87db6d2d4f0f7f9cc11bd64d3e1fb475b",
+        "note": "The pale side wall and corner roof now appear across the intersection. A pickup and a tilted view make it difficult to judge front details."
+      }
     },
     {
       "id": "0091912",
@@ -113209,7 +113254,12 @@
       "photo": "1d43e6ada5f64d21877342713dce8b83f2a19691dfe340a7df942e22cf4f9039",
       "model": "c15b9724394516ba0d24405e8547f3bcc08b07740162a782e6cc4bedc8d1183f",
       "finding": "obscured",
-      "note": "Aim warning at school frontage and a small game box projecting far into the carriageway."
+      "note": "Aim warning at school frontage and a small game box projecting far into the carriageway.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "9cbe6038ff455825529a5dae2ae33a09201dba862ffebc4728c063cae2560734",
+        "note": "The road now runs past the school trees without a box at the right curb. The view is oblique and parked cars cover the area of interest."
+      }
     },
     {
       "id": "0016370",
@@ -113517,7 +113567,12 @@
       "photo": "6bde970d6fbc3c11f1c32b76d2526e44662b140b2e63ef355f320547896a3f0b",
       "model": "3ad2fec4274613fd30ae1ff6bdf42c79a13e232ae91745836518f698cdbe3ac9",
       "finding": "mismatch",
-      "note": "Grey hip and projecting upper room over recessed front with white garage and apron missing beside yellow garage."
+      "note": "Grey hip and projecting upper room over recessed front with white garage and apron missing beside yellow garage.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "a3f24c657f341cb9a1143194175a2857b0b83ebd32745d30600728139ce3851d",
+        "note": "The overhang ends next to a recessed white garage and garden. The garden edge appears narrower in the game and the side neighbor should have a peach wall."
+      }
     },
     {
       "id": "0091912",
@@ -113671,7 +113726,12 @@
       "photo": "e22a4af544c3722f77bf889fcbd14de3674a7675ec9814240e90b66cc2560830",
       "model": "7339d6cda15e7d716b40da1c56d8c21f1f533027f6b331ba4db0f318cb65ca4f",
       "finding": "obscured",
-      "note": "Camera skew alongside school and role of long rendered box in street unresolved."
+      "note": "Camera skew alongside school and role of long rendered box in street unresolved.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "f46374b8bd49dfd1bbbf463a54ba607b902d3a3bea3f819581f587cf76d531b3",
+        "note": "Looking the other way the left curb stays open along the trees. The camera points down the street and the parked vehicles hide the pavement edge."
+      }
     },
     {
       "id": "0016370",
@@ -113909,7 +113969,12 @@
       "photo": "b592f059092f545803a575f88feb906732ca35c5f5f88ec4cb3f619f5ac803c3",
       "model": "0ab1f5a379bdb40c0fe3d719ea373739871e6443828066259755bbc0cbe503f0",
       "finding": "partial",
-      "note": "Grey hip and chimney across intersection visible with parked black car blocking lower front."
+      "note": "Grey hip and chimney across intersection visible with parked black car blocking lower front.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "b1a9340adb86e115cec0717ac7c3d23f7ea89d5c1d5e173ad3e1fa65ef17c860",
+        "note": "From across the intersection the new hipped roof and lower planting read as a small corner house. Its chimney is still missing. The road fills much of the photo."
+      }
     },
     {
       "id": "0091912",
@@ -113979,7 +114044,12 @@
       "photo": "45e79c2c7e7a2087945bd84cb9df8f5bf25fdaa539c59e55506fac61ff33dcef",
       "model": "948ceaf20a9523cf3aa3c685a0a71af5167cabc3d85cbf4afea57bd251b4f5c0",
       "finding": "mismatch",
-      "note": "White peaked bay and dark roof above garage and arched entry crushed into low horizontal strip with broken shrub silhouette."
+      "note": "White peaked bay and dark roof above garage and arched entry crushed into low horizontal strip with broken shrub silhouette.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "703d94d94646dd6873c48c9f777ec0b42f1735ea833100cea1c9e2cff69d7c1b",
+        "note": "A white gable and dark vent rise over the recessed arched entrance. The trees and siding are simplified and the cream house next door still differs."
+      }
     },
     {
       "id": "0062568",
@@ -113993,7 +114063,12 @@
       "photo": "9f00300d2b6f3bf3e646efb833762efa48ea560ec71d3d9e96a97561faa759b7",
       "model": "cda46fce5a15f0ada75da98c9ec5b7a5941b1b784f99866e677c619eb4687153",
       "finding": "partial",
-      "note": "Right edge shows narrow rail and garage behind trees but the tiled neighboring house occupies most of the view."
+      "note": "Right edge shows narrow rail and garage behind trees but the tiled neighboring house occupies most of the view.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "25774dee91606794545f33956411b8e7f3b3852b7e16aae015e2bf964a2f69e9",
+        "note": "The model now shows the peaked house beside the stepped pink one. The source is aimed mainly at a neighboring yellow house with two balconies, which still needs attention."
+      }
     },
     {
       "id": "0119379",
@@ -114833,7 +114908,12 @@
       "photo": "c32d418cfb9bb41fcc119b9dce118cc98ec15efaf1bdf5f48c25f33809daabbc",
       "model": "995f3ed1723c9b4280f3f26237aaed4f6252d4497fcc17009dc1c7af1db34ba2",
       "finding": "obscured",
-      "note": "Crown obscures the central entry and most of the upper windows between the two garages."
+      "note": "Crown obscures the central entry and most of the upper windows between the two garages.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "b2d8bce26529198292dda24e11b4ff7240f0a88722fc72d3eed279e9d139f743",
+        "note": "The new blue garage sits to the left of the stairs. A tree blocks most of the photo and the model tree is farther to the right."
+      }
     },
     {
       "id": "0145993",
@@ -115253,7 +115333,12 @@
       "photo": "6f83f37e90c919626a8347d9c3899bead5153d3ac730c914a5cfe02051540bb9",
       "model": "e47f99784e48a99ab3866c11c77c0e31b88cf4bd3c34ba67d507a750bad576b7",
       "finding": "mismatch",
-      "note": "Stepped white front with blue garage and brown dormer next door become flat bands without stairs."
+      "note": "Stepped white front with blue garage and brown dormer next door become flat bands without stairs.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "b973d4ab54fdab7c7dc1890b59eff7994850effb654ca0c89b00d913a2ae1f6b",
+        "note": "The horizontal blue garage stripes, projecting windows, blue V and narrow entrance appear in order. A shrub at the street corner is missing."
+      }
     },
     {
       "id": "0145993",
@@ -115617,7 +115702,12 @@
       "photo": "29ca1d89ab10b9435a27fdab39b57189e1121809e2b823deb79a1ddde1cfde5b",
       "model": "4c2a8ea34af29ea066e8a268fbd4d2392d1880b5fb7fd31deea0ee6be96f84fc",
       "finding": "mismatch",
-      "note": "Brown dormer beside striped white corner and exposed stair rise missing from straight stacked blocks."
+      "note": "Brown dormer beside striped white corner and exposed stair rise missing from straight stacked blocks.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "d141c4665211ddf20926f3b518dcf32530e72c24c914a4cf4677de599bd5432c",
+        "note": "From the corner the narrow window and blue trim step down toward the stair. The stop sign and planting are missing and the stair rail is simplified."
+      }
     },
     {
       "id": "0145993",
@@ -115967,7 +116057,12 @@
       "photo": "d927fde4d259663d5c8b2df8d27579541268ff58c250de0c0f75d3fa620da433",
       "model": "64eac77f86d90af109b4c64fbb32612798f848d853427c72d71ef5f87013db1c",
       "finding": "obscured",
-      "note": "Warning looking across to the white garage past wires with dark bay filling left side."
+      "note": "Warning looking across to the white garage past wires with dark bay filling left side.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "7301edc5edb1a4b99f74d2518811776c67db82f6e303103eff31e2e8acc0f87c",
+        "note": "The white flank with small windows now turns the corner toward the blue garage. The camera is off axis and the side yard needs more detail."
+      }
     },
     {
       "id": "0145993",
@@ -116051,7 +116146,12 @@
       "photo": "a88e71cc22a4ca7ae6db18a9f1225e0cf9b5fc410f05161ddba32906fc2dca12",
       "model": "2ca301d16b3f8ee6b703a99ba906fc9437cf0c49bc32061a5760073929791e12",
       "finding": "obscured",
-      "note": "Large tree completely hides upper floor, leaving only a few steps and portions of two garages."
+      "note": "Large tree completely hides upper floor, leaving only a few steps and portions of two garages.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "fe9da1198c524128bec5e69e52b0ae567c0512aa02549a9fa78de69a8906bf0f",
+        "note": "The render now has a broad dark garage next to a set of stairs. Branches and a parked car still prevent a full comparison."
+      }
     },
     {
       "id": "0089866",
@@ -116065,7 +116165,12 @@
       "photo": "15cc9524d2734d0242ad16b6b75de6cb2380526474a367951c1aabc3fbb31447",
       "model": "401d29088cc7d3b06e795ec5ec2908874d1b9999248ad6f045b7b5d45015ab52",
       "finding": "mismatch",
-      "note": "Broad dormer on dark sloping roof, external stair and upper balcony are missing from straight three-story block."
+      "note": "Broad dormer on dark sloping roof, external stair and upper balcony are missing from straight three-story block.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "2428b7f298b698e0b1c797b33f0261872bfd41168a61c94b9610176899d07374",
+        "note": "The brown slope, dormer and chimney now rise above the tan bay. The small window in the roof return is still missing and the tree canopy looks sparse."
+      }
     },
     {
       "id": "0089866",
@@ -116079,7 +116184,12 @@
       "photo": "5a7ab1fe5b72687cac4302b96b2560ef01022225810e7dec3562e057d3467950",
       "model": "b39adee3a989c95f8d90fcf1496627b90b2a5eb91436270a0a9d2f63288d9c73",
       "finding": "partial",
-      "note": "Tall cream side and chimney visible above tree but crown hides most of the stair and front."
+      "note": "Tall cream side and chimney visible above tree but crown hides most of the stair and front.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "fcc70850bf938afaa40fae7fc6892b2879225bba8967d4134e50e57eba45a7df",
+        "note": "The chimney is visible above the tree in both images. The photo centers on the next house and the tree masks much of the brown roof."
+      }
     },
     {
       "id": "0089866",
@@ -116093,7 +116203,12 @@
       "photo": "5e95f6694528f7d0e2a902402e01d8ccd007be454527cb0fae113662b0de28b4",
       "model": "5360fac6d8bba61dd7259e17f31081671fb754d07fee791e653e351eb43d77e5",
       "finding": "partial",
-      "note": "Roof step behind the low white corner can be seen above parked cars but stop sign and mask cover the upper window."
+      "note": "Roof step behind the low white corner can be seen above parked cars but stop sign and mask cover the upper window.",
+      "recheck": {
+        "revision": "quintara-2",
+        "model": "280ad9dc2ad975a769fc2869fa23cf3fb73cfda1cb34849872c299add8697c66",
+        "note": "The stepped roof is now visible past the white corner house. The distant view and foreground trees limit comparison of the upper windows."
+      }
     }
   ]
 }

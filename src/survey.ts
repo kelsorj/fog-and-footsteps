@@ -84,6 +84,13 @@ const riveraFieldViews = new Map<string, View>([
 const quintaraViews = new Map<string, View>([
   ['0082557', ['10th Avenue · five arches on the hill', -5736, 3914]],
   ['0160548', ['19th Avenue · flower stand', -6580, 3842]],
+  ['0085745', ['Red house with a white balcony', -7188, 3763]],
+  ['0072564', ['Cream house with a timber garage', -7195, 3763]],
+  ['0033671', ['29th Avenue · pink wing with a round window', -7521, 3745]],
+  ['0062568', ['29th Avenue · white gable above the entry', -7522, 3754]],
+  ['0104351', ['32nd Avenue · gray bay over the garden', -7797, 3684]],
+  ['0089223', ['46th Avenue · blue garage and stepped trim', -9118, 3579]],
+  ['0089866', ['46th Avenue · dormer and chimney', -9119, 3585]],
 ])
 const tours = new Map([
   ['quintara', quintaraViews],
@@ -696,6 +703,11 @@ async function run() {
               : s[10].some((b) => matches(s, b)) ||
                 (filter.value === 'issue' && ['N/W', 'S/E'].some((side) => flagged(s[0] + '/' + side))))),
     )
+    // Avenue corners share this walk with the Quintara houses beside them.
+    if (filter.value === 'quintara') {
+      const order = [...quintaraViews.keys()].map((id) => profiles.get(id))
+      filtered.sort((a, b) => order.indexOf(a) - order.indexOf(b))
+    }
     const total = filtered.reduce((sum, s) => sum + s[10].reduce((n, b) => n + Number(!!matches(s, b)), 0), 0)
     text(
       'result-total',
@@ -880,7 +892,9 @@ async function run() {
       link('https://www.fisheries.noaa.gov/inport/item/73386/full-list', '2023 USGS lidar ↗'),
     )
     const wing = sloatWings.get(id)?.[0]
-    if (id === '0176169') {
+    if (id === '0157302') {
+      height.append(' · The former 17 m box across the curb was removed. The scan shows mostly ground here.')
+    } else if (id === '0176169') {
       height.append(' · The revised roof is about 2 m high and sits east of the original outline.')
     } else if (id === '0173389') {
       height.append(' · The revised roof is about 2.4 m high and sits southeast of the original outline.')

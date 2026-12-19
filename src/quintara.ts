@@ -1,5 +1,6 @@
 import { type Batch, type Building, Wall } from './geometry'
 import { measuredHeight, recordProfile } from './surveyLevels'
+import { quintaraHouse } from './quintaraHouses'
 import { type Part, arch, iron, ivory, panel, point, ridge, shell, shrub, stair, volume, windowPane } from './houseDetails'
 
 const pine = 0x204c3c
@@ -167,4 +168,6 @@ export function quintaraBuilding(b: Batch, lot: Building, near: boolean) {
   if (!h) return
   if (lot.id === '0160548') return recordProfile(lot, flowerStand(b, lot, near, h))
   if (lot.id === '0082557') return recordProfile(lot, cornerHouse(b, lot, near, h))
+  const house = quintaraHouse(b, lot, h, near)
+  if (house) return recordProfile(lot, house)
 }

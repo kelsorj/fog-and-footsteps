@@ -30,6 +30,13 @@ test('The survey and game agree on measured roof heights on 44th, 45th and 47th 
     ['0169630', '-34_15', 2.46],
     ['0160548', '-27_15', 2.98],
     ['0082557', '-23_15', 10.53],
+    ['0085745', '-29_15', 6.49],
+    ['0072564', '-29_15', 7.02],
+    ['0033671', '-31_14', 9.04],
+    ['0062568', '-31_15', 9.14],
+    ['0104351', '-32_14', 7.63],
+    ['0089223', '-37_14', 6.14],
+    ['0089866', '-37_14', 8.87],
   ]) {
     const { base } = JSON.parse(readFileSync('public/world/' + tile + '.json')).b.find((b) => b.id === id)
     const [, median, , delta] = elevation[id]
