@@ -70,7 +70,7 @@ def households(sizes, heights):
     return original, extra, kinds
 
 
-def approaches(polys, street, obstacles, parcels=None, garage_edges=None):
+def approaches(polys, street, obstacles, parcels=None, garage_edges=None, *, avoid=None):
     """Return at most one edge and bay index per ring in this batch.
 
     Use the same bay spacing as world.ts. Test each approach all the way to
@@ -124,6 +124,10 @@ def approaches(polys, street, obstacles, parcels=None, garage_edges=None):
         # A different primary wall would suppress a measured driveway.
         required = garage_edges[owner[w]]
         clear &= (required < 0) | (required == edge[w])
+    if avoid is not None:
+        # A compact driveway can occupy an entire projection. Keep the
+        # pedestrian door on a different wall facing the same street.
+        clear &= avoid[owner[w]] != edge[w]
     eligible = np.flatnonzero(clear)
     hit, _ = obstacles.query(paths[eligible], predicate="intersects")
     clear[eligible[hit]] = False
@@ -146,8 +150,10 @@ def main():
     area = sh.area(rings)
     original, extra, kinds = households(dict(zip(ids, area)), dict(zip(ids, heights)))
     homes = original | extra.keys()
-    drives = {int(key): int(code & 63) - 1 for key, code in
-              np.fromfile(WORLD / "driveways.bin", dtype="<u4").reshape(-1, 2)}
+    drives, separate = {}, {}
+    for key, code in np.fromfile(WORLD / "driveways.bin", dtype="<u4").reshape(-1, 2):
+        target = drives if int(code) >> 30 else separate
+        target[int(key)] = int(code & 63) - 1
     # Only the streamed renderer uses this layout. Core, reshaped, omitted
     # and handcrafted sites use their own architecture.
     core = read(Path("public/city/district.json"))
@@ -178,8 +184,9 @@ def main():
             shapes[~sh.is_valid(shapes)] = sh.Polygon()
             parcels[new] = shapes
         garage = np.array([drives.get(int(ids[i]), -1) if ids[i] in extra else -1 for i in rows])
+        avoid = np.array([separate.get(int(ids[i]), -1) for i in rows])
         for idx, edge, bay, n in approaches(rings[rows], lines[roads[j:j + 4000]],
-                                            obstacles, parcels, garage):
+                                            obstacles, parcels, garage, avoid=avoid):
             code = int(edge + 1) | int(bay) << 8 | int(n) << 16 | (int(sh.get_num_coordinates(rings[rows[idx]])) - 1) << 24
             pairs.append((int(ids[rows[idx]]), code))
     if not pairs or len(pairs) != len(dict(pairs)):

@@ -2,7 +2,7 @@ import unittest
 
 import numpy as np
 import shapely as sh
-from driveway_survey import candidates, encode
+from driveway_survey import candidates, encode, plans
 from planting import driveway_paths, planting
 
 
@@ -13,13 +13,20 @@ class DrivewayTest(unittest.TestCase):
     curb = ((1, -4), (4, -4))
 
     def hits(
-        self, cuts=None, obstacles=(), homes=None, parcel=None, segment="300", center=-8
+        self,
+        cuts=None,
+        obstacles=(),
+        homes=None,
+        parcel=None,
+        segment="300",
+        center=-8,
+        match=candidates,
     ):
         homes = [self.home] if homes is None else homes
         cuts = [self.curb] if cuts is None else cuts
         lines = [sh.LineString([(-10, center), (25, center)])] * len(homes)
         return list(
-            candidates(
+            match(
                 np.array(homes),
                 np.array(["300"] * len(homes)),
                 np.array(cuts, dtype=float),
@@ -55,6 +62,32 @@ class DrivewayTest(unittest.TestCase):
         centered = [[[3, -4], [6, -4]]]
         self.assertEqual(self.hits(centered)[0][-2], 3)
         self.assertEqual(self.hits(centered, obstacles=[wing])[0][-2], 2)
+
+    def test_compact_and_recessed_fronts(self):
+        self.assertEqual(self.hits(), self.hits(match=plans))
+        cut = [[[0.2, -4], [3.2, -4]]]
+        narrow = sh.box(0, 0, 5, 9, ccw=False)
+        self.assertEqual(self.hits(cut, homes=[narrow]), [])
+        row = self.hits(cut, homes=[narrow], match=plans)
+        self.assertEqual(len(row), 1)
+        self.assertEqual(row[0][3:6], (2.5, 0, 1))
+        # Only a vehicle can fit against the short front wall. The other
+        # entrance is tucked back beside the projection.
+        home = sh.Polygon([(0, 0), (0, 9), (8, 9), (8, 2), (3.6, 2), (3.6, 0)])
+        row = self.hits(cut, homes=[home], match=plans)
+        self.assertEqual(len(row), 1)
+        self.assertEqual(row[0][1], 5)
+        self.assertEqual(row[0][5], 0)
+        self.assertFalse(
+            self.hits(cut, homes=[home], match=plans, obstacles=[sh.box(3.6, -2, 8, 0)])
+        )
+        self.assertFalse(
+            self.hits(cut, homes=[home], match=plans, obstacles=[sh.box(1, -2, 2, 0)])
+        )
+        self.assertFalse(
+            self.hits(cut, homes=[home], match=plans, parcel=sh.box(0, 0, 4, 10))
+        )
+        self.assertFalse(self.hits(cut, homes=[home], match=plans, segment="400"))
 
     def test_no_trunk_in_driveway(self):
         ring = list(self.home.exterior.coords)[:-1]

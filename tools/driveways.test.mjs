@@ -15,6 +15,8 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
     await server.ssrLoadModule('/src/residentialGarage.ts')
   const { Batch, Wall } = await server.ssrLoadModule('/src/geometry.ts')
   const { lookup } = await server.ssrLoadModule('/src/roofTones.ts')
+  const { entryBay } = await server.ssrLoadModule('/src/residentialEntry.ts')
+  const entries = new Uint32Array(new Uint8Array(readFileSync('public/world/residential-entries.bin')).buffer)
   const file = readFileSync('public/world/driveways.bin')
   const records = new Uint32Array(file.buffer, file.byteOffset, file.length / 4)
   const stats = JSON.parse(readFileSync('docs/driveway-survey.json'))
@@ -22,7 +24,8 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
   assert.ok(stats.matches > 0 && stats.matches <= stats.residential && stats.matches <= stats.straight)
   for (let i = 2; i < records.length; i += 2) assert.ok(records[i] > records[i - 2])
   let found = 0,
-    wide = 0
+    wide = 0,
+    separate = 0
   const read = (name) => JSON.parse(readFileSync('public/world/' + name + '.json'))
   const { tiles } = read('index')
   const planting = read('planting')
@@ -46,6 +49,11 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
       const length = Math.hypot(a - x, c - z)
       const result = garagePlan(code, p.length, edge, length)
       assert.ok(result, id)
+      if (!result.access) {
+        const entrance = entryBay(lookup(entries, id), p)
+        assert.ok(entrance && entrance.edge !== edge, id)
+        separate++
+      }
       const depth = ((code >>> 6) & 3) * 4 + ((code >>> 21) & 7) / 2
       assert.ok(depth >= 2 && depth <= 14)
       const tx = (a - x) / length,
@@ -63,6 +71,8 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
   }
   assert.equal(found, stats.matches)
   assert.equal(wide, stats.wide)
+  assert.ok(separate > 0)
+  assert.equal(separate, stats.separateEntries)
   for (const [x, z] of trees) {
     const key = cell(x, z)
     for (let i = -1; i <= 1; i++)
@@ -82,6 +92,21 @@ test('Surveyed driveways stay on their assigned walls and leave space for the en
   assert.equal(fitGarage(makeWall(0), plan, 22.2, 1.5), undefined)
   assert.equal(fitGarage(makeWall(0.18), plan, 24, 1.5), undefined)
   const wall = makeWall(-0.1)
+  // A narrow projection has no pedestrian door beside the garage.
+  const split = (6 << 24) | (1 << 6) | (36 << 8) | 6
+  const projection = garagePlan(split, 6, 5, 3.6)
+  assert.ok(projection && projection.access === 0)
+  assert.equal(garagePlan(split & ~64, 6, 5, 3.6), undefined)
+  assert.equal(garagePlan(split, 6, 5, 3.1), undefined)
+  const short = new Wall(new Batch({ at: () => 20 }, {}), 0, 0, 3.6, 0)
+  const compact = fitGarage(short, projection, 23, 0.9)
+  assert.equal(compact.entry, undefined)
+  assert.equal(fitGarage(short, projection, 21, 0.9), undefined)
+  assert.equal(clearsGarage(compact, 1.8, 1), false)
+  residentialGarage(short, compact, 23, 0xffffff, '27')
+  const panel = short.b.surface('flat').xyz
+  assert.ok(panel.length && panel.every(Number.isFinite))
+  assert.ok(panel.every((v, i) => i % 3 !== 0 || (v >= 0 && v <= 3.6)))
   assert.equal(fitGarage(wall, { ...plan, access: 1 }, 23, 7.5), undefined)
   const fit = fitGarage(wall, plan, 23, 1.5)
   assert.ok(fit.entry > fit.right + 1)

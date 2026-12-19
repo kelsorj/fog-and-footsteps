@@ -13,6 +13,7 @@ from pathlib import Path
 import numpy as np
 import requests
 import shapely as sh
+from entry_survey import approaches
 from geo import local
 from parcel_survey import CACHE, pages
 from street_survey import DATA, OUT, WORLD, footprints, geometry, read
@@ -77,7 +78,9 @@ def houses():
     }
 
 
-def candidates(polys, roads, curbs, street, obstacles, centerlines, parcels):
+def candidates(
+    polys, roads, curbs, street, obstacles, centerlines, parcels, *, compact=False
+):
     """Only one driveway per house and one house per driveway.
 
     Match against the same street segment, on its own side. Test a swept
@@ -89,7 +92,7 @@ def candidates(polys, roads, curbs, street, obstacles, centerlines, parcels):
     vec = xy[j + 1] - start
     length = np.linalg.norm(vec, axis=1)
     edges = j - np.searchsorted(owner, owner[j])
-    idx = np.flatnonzero((length >= 5.2) & (length <= 12.75))
+    idx = np.flatnonzero((length >= (2.98 if compact else 5.2)) & (length <= 12.75))
     axis = vec[idx] / length[idx, None]
     normal = axis[:, ::-1] * [-1, 1]
     # A 5 cm longitudinal quantization leaves room for 12.75 m frontages.
@@ -111,16 +114,36 @@ def candidates(polys, roads, curbs, street, obstacles, centerlines, parcels):
     width = (
         np.round(np.where(span >= 4.85, 4.75, np.clip(span - 0.32, 2.5, 3.1)) * 40) / 40
     )
+    if compact:
+        width = np.where(span >= 4.85, 4.75, 2.5)
     half = width / 2 + 0.23
     mid = np.round(np.clip(u, half, length[rows] - half) * 20) / 20
+    if compact:
+        # Fit a walk beside the door on a compact facade. Keep the driveway
+        # centered on the cut when there is already enough room.
+        outer = length[rows] - mid
+        shift = np.where(
+            mid < outer,
+            np.minimum(mid, length[rows] - half - 1.9),
+            np.maximum(mid, half + 1.9),
+        )
+        aligned = np.round(shift * 20) / 20
+        can = (length[rows] >= 2 * half + 1.92) & (
+            np.abs(aligned - u) <= np.minimum(0.61, 0.15 * distance)
+        )
+        mid = np.where(can, aligned, mid)
     ok = (
         (span >= 2.4)
         & (span <= 6.5)
         & (np.abs(slope) <= 0.17)
         & (np.abs(slope * distance) <= 0.83)
         & (distance >= 1.8)
-        & (np.abs(mid - u) <= 0.35)
-        & (np.maximum(mid, length[rows] - mid) - half >= 1.85)
+        & (np.abs(mid - u) <= (np.minimum(0.61, 0.15 * distance) if compact else 0.35))
+        & (
+            (length[rows] >= 2 * half)
+            if compact
+            else (np.maximum(mid, length[rows] - mid) - half >= 1.85)
+        )
     )
     # Include the jambs in the clearance test. End just short of the wall.
     target = start[rows] + mid[:, None] * t + 0.06 * n
@@ -170,7 +193,11 @@ def candidates(polys, roads, curbs, street, obstacles, centerlines, parcels):
         clear = np.ones(len(selected), dtype=bool)
         clear[blocked] = False
         access[selected[clear]] |= bit
-    for k in np.flatnonzero(access):
+    if compact:
+        # The renderer needs 2.07 m on the entry side, including trim.
+        access[mid - width / 2 < 2.08] &= 2
+        access[length[rows] - mid - width / 2 < 2.08] &= 1
+    for k in np.flatnonzero(unique if compact else access):
         yield (
             sites[k],
             edges[rows[k]],
@@ -197,6 +224,37 @@ def encode(edge, middle, width, vertices, access, distance):
         | vertices << 24
         | access << 30
     )
+
+
+def plans(polys, roads, curbs, street, obstacles, centerlines, parcels):
+    """Reserve the original matches. Give each remaining cut a second try.
+
+    A narrow garage can leave its pedestrian entrance on an adjacent wall.
+    Verify that a separate street-facing bay is accessible before reserving
+    that driveway. The two-bit access value is zero for this case only.
+    """
+    args = polys, roads, curbs, street, obstacles, centerlines, parcels
+    houses_used, cuts_used = set(), set()
+    for plan in candidates(*args):
+        houses_used.add(plan[0])
+        cuts_used.add(plan[4])
+        yield plan
+    extra = [
+        p
+        for p in candidates(*args, compact=True)
+        if p[0] not in houses_used and p[4] not in cuts_used
+    ]
+    separate = [p for p in extra if not p[5]]
+    if separate:
+        idx = np.array([p[0] for p in separate])
+        edges = np.array([p[1] for p in separate])
+        for j, *_ in approaches(
+            polys[idx], centerlines[idx], obstacles, parcels[idx], avoid=edges
+        ):
+            yield separate[j]
+    for p in extra:
+        if p[5]:
+            yield p
 
 
 def main():
@@ -253,8 +311,9 @@ def main():
         interleaved=False,
     )
     parcels[~sh.is_valid(parcels)] = sh.Polygon()
+
     pairs, matches = [], {}
-    for site, edge, middle, width, cut, access, distance in candidates(
+    for site, edge, middle, width, cut, access, distance in plans(
         rings[sites], segments, curbs, street, index, lines, parcels
     ):
         key = ids[sites[site]]
@@ -279,6 +338,7 @@ def main():
         "straight": len(rows),
         "residential": len(sites),
         "matches": len(pairs),
+        "separateEntries": sum(m[4] == 0 for m in matches.values()),
         "wide": sum(m[3] > 4 for m in matches.values()),
     }
     Path("docs/driveway-survey.json").write_text(json.dumps(stats, indent=2) + "\n")

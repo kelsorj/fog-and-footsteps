@@ -6,14 +6,18 @@ import { residentialDoor } from './residentialEntry'
 // the opening. Its location is estimated from the cut at the curb.
 export function garagePlan(code: number, vertices: number, edge: number, length: number) {
   const access = code >>> 30
-  if (!access || (code & 63) !== edge + 1 || ((code >>> 24) & 63) !== vertices) return
+  if ((code & 63) !== edge + 1 || ((code >>> 24) & 63) !== vertices) return
   const center = ((code >>> 8) & 255) / 20
   const size = (code >>> 16) & 31
-  if (length < 5.2 || length > 12.75 || size > 25) return
+  if (length > 12.75 || size > 25) return
+  // Zero access marks a compact wall with a separate pedestrian entry.
+  // Only the two compact widths are valid, with a measured approach.
+  const depth = ((code >>> 6) & 3) * 8 + ((code >>> 21) & 7)
+  if (!access && ((size !== 0 && size !== 25) || depth < 4 || depth > 28)) return
   const width = size === 25 ? 4.75 : (100 + size) / 40
   const left = center - width / 2,
     right = center + width / 2
-  if (left < 0.19 || right > length - 0.19 || Math.max(left, length - right) < 2.07) return
+  if (left < 0.19 || right > length - 0.19 || (access && Math.max(left, length - right) < 2.07)) return
   return { center, width, left, right, access }
 }
 
@@ -32,8 +36,9 @@ export function fitGarage(w: Wall, plan: Plan, ceiling: number, preferred: numbe
   const samples = [left, center - width / 4, center, center + width / 4, right].map((x) => grade(w, x))
   const low = Math.min(...samples)
   const high = Math.max(...samples)
-  if (high - low > 0.42 || ceiling - high < 2.34) return
+  if (!Number.isFinite(ceiling - high + low) || high - low > 0.42 || ceiling - high < 2.34) return
   const head = Math.min(ceiling - 0.22, high + 2.28)
+  if (!plan.access) return { ...plan, low, high, head, entry: undefined, step: high }
   const sides = [left / 2, (w.len + right) / 2]
   if (left < w.len - right) sides.reverse()
   for (const entry of [preferred, ...sides]) {
@@ -61,7 +66,7 @@ export function residentialGarage(w: Wall, fit: Fit, ceiling: number, trim: numb
   const { center, width, left, right, low, high, head, entry, step } = fit
   const style = Math.imul(Number(id), 0x45d9f3b) >>> 0
   const [paint, shade] = finishes[style % finishes.length]
-  residentialDoor(w, entry, step, ceiling, trim, id)
+  if (entry !== undefined) residentialDoor(w, entry, step, ceiling, trim, id)
   w.face('flat', 0x343537, left - 0.06, low - 0.21, width + 0.12, head - low + 0.24, 0.042)
   w.face('flat', shade, left, low - 0.18, width, head - low + 0.12, 0.051)
   for (const u of [left - 0.09, right + 0.09])
@@ -93,5 +98,8 @@ export function residentialGarage(w: Wall, fit: Fit, ceiling: number, trim: numb
 
 export function clearsGarage(fit: Fit, u: number, windowWidth: number) {
   const space = windowWidth / 2 + 0.15
-  return Math.abs(u - fit.entry) > 0.78 + space && Math.abs(u - fit.center) > fit.width / 2 + 0.2 + space
+  return (
+    (fit.entry === undefined || Math.abs(u - fit.entry) > 0.78 + space) &&
+    Math.abs(u - fit.center) > fit.width / 2 + 0.2 + space
+  )
 }

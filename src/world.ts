@@ -805,8 +805,9 @@ function architecture(
     const glazed = shop && !blocked && storefront(w, id, floor, salesFloor ? top : floor + level)
     const hasFront = !glazed && parcelFront(w, frontage, i, floor, level)
     // Keep the generated residential frontage below mapped and custom walls.
-    // An obstructed approach or a door already assigned elsewhere wins.
-    const plan = driveway && clearance && !blocked && !retail && !frontage && (!layout || layout.edge === i)
+    // A garage-only projection needs an actual separate street entrance.
+    const doorFits = driveway >>> 30 ? !layout || layout.edge === i : layout && layout.edge !== i
+    const plan = driveway && clearance && !blocked && !retail && !frontage && doorFits
       ? garagePlan(driveway, p.length, i, l) : undefined
     const garage = plan && fitGarage(w, plan, floor + level, pitch * ((layout?.bay ?? 0) + 0.5))
     const raised = garage && foundation ? raisedEntry(w, foundation, i, garage, floor, top, rows) : undefined
