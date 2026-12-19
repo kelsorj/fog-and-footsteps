@@ -23,6 +23,19 @@ class FrontageTest(unittest.TestCase):
             self.assertTrue(ground.equals(sh.box(0, -12, 7, 0)))
             np.testing.assert_array_equal(p, before)
 
+    def test_short_party_wall_and_shallow_bow(self):
+        p = self.p.copy()
+        p[-2:, 1] = -3.5
+        p[1:3, 1] = 0.49
+        self.assertIsNone(bay_plan(p, self.road))
+        a, b, lower = bay_plan(p, self.road, shallow=True)
+        self.assertEqual((a, b), (0, 4))
+        self.assertTrue(lower.equals(sh.box(0, -3.5, 7, 0)))
+        p[1:3] = [[1, 0.65], [1.88, 0.15]]
+        self.assertIsNone(bay_plan(p, self.road, shallow=True))
+        p[1:3] = [[1, 1.76], [3, 1.76]]
+        self.assertIsNone(bay_plan(p, self.road, shallow=True))
+
     def test_rear_and_oblique_relief(self):
         self.assertIsNone(bay_plan(self.p, sh.LineString([(-20, -15), (20, -15)])))
         self.assertIsNone(bay_plan(self.p, sh.LineString([(20, -15), (20, 15)])))

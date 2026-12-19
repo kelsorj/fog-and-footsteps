@@ -45,20 +45,25 @@ export function bayEntrance(
   const edges = new Set<number>()
   let last = 0,
     reach = 0,
-    outer = 0
+    outer = 0,
+    previous = 0,
+    area = 0
   for (let k = 0; k < count; k++) {
     const i = (start + k) % n
     if (occupied(i)) return
     const [a, b] = p[(i + 1) % n]
     const along = (a - x) * w.dx + (b - z) * w.dz
     const out = (b - z) * w.dx - (a - x) * w.dz
-    if (along < last - 0.06 || out < -0.035 || out > 1.58) return
+    if (along < last - 0.06 || out < -0.035 || out > 1.72) return
+    area += ((previous + out) / 2) * (along - last)
+    previous = out
     if (out > 0.55) outer++
     reach = Math.max(reach, out)
     last = along
     edges.add(i)
   }
-  if (outer < 2 || reach < 0.57) return
+  // Match the two projection checks in tools/bay_survey.py.
+  if (!(outer >= 2 && reach >= 0.57 && reach <= 1.58) && (reach < 0.46 || area < 0.18 * w.len)) return
   const ground = batch.at((x + ex) / 2, (z + ez) / 2)
   const rows = storyRows(stories, top - ground)
   const level = (top - ground) / rows

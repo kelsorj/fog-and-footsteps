@@ -62,6 +62,15 @@ test('Ground-floor setbacks follow the driveway, with a separate entrance and a 
     assert.equal(bayEntrance(batch, building, bad, 11, 3, clear), undefined)
   for (const p of [building.slice(1), [...building, [0, -7]], building.map(([x, z]) => [x, -z])])
     assert.equal(bayEntrance(batch, p, record, 11, 3, clear), undefined)
+  const sunken = building.map(([x, z]) => [x, z > 0 ? 0.49 : z])
+  const smaller = bayEntrance(batch, sunken, record, 7.4, 2, clear)
+  assert.equal(smaller.rows, 2)
+  assert.equal(smaller.ceiling, 4.7)
+  assert.deepEqual(smaller.lower, model.lower)
+  assert.equal(bayEntrance(batch, sunken, record, 6.9, 2, clear), undefined)
+  sunken[1] = [1, 0.65]
+  sunken[2] = [1.88, 0.15]
+  assert.equal(bayEntrance(batch, sunken, record, 8, 2, clear), undefined)
   const wrapped = building.slice(2).concat(building.slice(0, 2))
   const second = bayEntrance(batch, wrapped, [2, code + 5, 0, 0, 7, 0], 11, 3, clear)
   assert.deepEqual(second.lower, model.lower)

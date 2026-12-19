@@ -15,9 +15,10 @@ from driveway_survey import DRIVES, URL, candidates, encode, residential_sites
 from street_survey import WORLD, read
 
 
-def bay_plan(p, road):
+def bay_plan(p, road, *, shallow=False):
     n = len(p)
-    longs = [j for j in range(n) if dist(p[j - 1], p[j]) >= 4.5]
+    party = 2.8 if shallow else 4.5
+    longs = [j for j in range(n) if dist(p[j - 1], p[j]) >= party]
     for a in longs:
         for idx in longs:
             b = (idx - 1) % n
@@ -36,12 +37,14 @@ def bay_plan(p, road):
             front = np.roll(p, -a, axis=0)
             sub = front[: (b - a) % n + 1] - p[a]
             x, y = (sub @ np.stack([u, normal]).T).T
-            if (
-                min(np.diff(x)) < -0.06
-                or y.min() < -0.035
-                or not 0.57 <= y.max() <= 1.58
-                or (y > 0.55).sum() < 2
-            ):
+            if min(np.diff(x)) < -0.06 or y.min() < -0.035:
+                continue
+            if shallow:
+                # A tapered or shallow bow still needs substantial floor
+                # area. A single spike in the outline is insufficient.
+                if not 0.46 <= y.max() <= 1.72 or np.trapezoid(y, x) < width * 0.18:
+                    continue
+            elif not 0.57 <= y.max() <= 1.58 or (y > 0.55).sum() < 2:
                 continue
             if max((front[(b - a) % n + 1 :] - p[a]) @ normal) > 0.1:
                 continue
@@ -75,46 +78,58 @@ def main():
     ) = residential_sites()
     matches = read(DRIVES / "matches.json")
     used = {v[0] for v in matches.values()}
-    chosen = []
     lower = rings.copy()
     offsets = {}
-    for j, i in enumerate(sites):
-        if ids[i] in matches or heights[i] < 6.2:
-            continue
-        plan = bay_plan(sh.get_coordinates(rings[i])[:-1], lines[j])
-        if not plan:
-            continue
-        chosen.append(j)
-        a, b, lower[i] = plan
-        offsets[ids[i]] = (a, b)
-    if not chosen:
-        raise ValueError("No residential projections")
-    subset = sites[chosen]
-    args = (
-        lower[subset],
-        segments[chosen],
-        curbs,
-        street,
-        sh.STRtree(lower),
-        lines[chosen],
-        parcels[chosen],
-    )
     valid = {}
     evidence = {}
-    for compact in (False, True):
-        for j, edge, mid, width, cut, access, distance in candidates(
-            *args, compact=compact
-        ):
-            k = ids[subset[j]]
-            zone = rows[cut]["curb_zone_id"]
-            if k in valid or zone in used or edge or not access:
+    # Reserve the original matches first. Many two-storey homes in the
+    # Sunset are shorter than 6.2 m. Two 2.55 m floors can fit if the
+    # local slope also leaves enough room for both doors at runtime.
+    reserved = 0
+    for shallow in (False, True):
+        chosen = []
+        for j, i in enumerate(sites):
+            if (
+                ids[i] in matches
+                or ids[i] in offsets
+                or heights[i] < (5.1 if shallow else 6.2)
+            ):
                 continue
-            a, b = offsets[k]
-            points = sh.get_coordinates(rings[subset[j]])[:-1]
-            code = encode(a, mid, width, len(points), access, distance)
-            valid[k] = [b, code, *points[a], *points[b]]
-            evidence[k] = zone
-            used.add(zone)
+            plan = bay_plan(
+                sh.get_coordinates(rings[i])[:-1], lines[j], shallow=shallow
+            )
+            if plan:
+                chosen.append(j)
+                a, b, lower[i] = plan
+                offsets[ids[i]] = a, b
+        if not chosen:
+            continue
+        subset = sites[chosen]
+        args = (
+            lower[subset],
+            segments[chosen],
+            curbs,
+            street,
+            sh.STRtree(lower),
+            lines[chosen],
+            parcels[chosen],
+        )
+        for compact in (False, True):
+            for j, edge, mid, width, cut, access, distance in candidates(
+                *args, compact=compact
+            ):
+                k = ids[subset[j]]
+                zone = rows[cut]["curb_zone_id"]
+                if k in valid or zone in used or edge or not access:
+                    continue
+                a, b = offsets[k]
+                points = sh.get_coordinates(rings[subset[j]])[:-1]
+                code = encode(a, mid, width, len(points), access, distance)
+                valid[k] = [b, code, *points[a], *points[b]]
+                evidence[k] = zone
+                used.add(zone)
+        if not shallow:
+            reserved = len(valid)
     if not valid:
         raise ValueError("No confirmed approaches")
     (DRIVES / "bay-matches.json").write_text(json.dumps(evidence, sort_keys=True))
@@ -125,7 +140,8 @@ def main():
         "source": URL,
         "date": records[0]["data_as_of"][:10],
         "residential": len(sites),
-        "projections": len(chosen),
+        "projections": len(offsets),
+        "additional": len(valid) - reserved,
         "matches": len(valid),
     }
     Path("docs/bay-survey.json").write_text(json.dumps(stats, indent=2) + "\n")
