@@ -10,6 +10,7 @@ import { storyRows, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
 import { terminalOpenings } from './unityLayout'
 import { unityDetails, unityGround } from './unityPlaza'
+import { workingHeight, coveredPassage, pierPlan, pierBuilding } from './workingPiers'
 import { gradeWharf, pierHeight } from './wharf'
 import { housingGround } from './housing'
 import { sunnydaleGround } from './sunnydale'
@@ -479,7 +480,8 @@ function architecture(
   const parts =
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
-      : taravalBuilding(batch, item, near, entry.owned) ??
+      : pierBuilding(batch, item) ??
+        taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
         ortegaCorner(batch, item, near, entry.owned) ??
         pachecoBuilding(batch, item, near) ??
@@ -1014,6 +1016,10 @@ export class CityWorld {
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
+              if (key === '7_14' || key === '2_-7') {
+                const pier = pierPlan(lot)
+                if (pier) return pier
+              }
               if (lot.id === fireboatHouse.id) return [fireboatHouse]
               const wings = sloatWings.get(lot.id)
               if (wings) return wings
@@ -1301,7 +1307,7 @@ export class CityWorld {
     this.generation++
   }
   private deckAt(x: number, z: number) {
-    return creekDeck(x, z) ?? pierHeight(this.land.spaces.data.harbor.piers, x, z)
+    return creekDeck(x, z) ?? pierHeight(this.land.spaces.data.harbor.piers, x, z) ?? workingHeight(x, z)
   }
   roofAt(x: number, z: number) {
     let top = promenade(x, z) ?? hydeDeck(x, z) ?? this.deckAt(x, z) ?? this.terrain.at(x, z)
@@ -1401,12 +1407,13 @@ export class CityWorld {
       !inLagoon(a, b) &&
       !this.land.submerged(a, b) &&
       !onSupport(a, b) &&
-      !walls.some((w) => contains(w.p, a, b))
+      !walls.some((w) => !coveredPassage(w.id) && contains(w.p, a, b))
     if (
       !exact &&
       // Preserve field-side review positions. Snapping to 39th hides both stands.
       facing !== '0004970' && facing !== '0011788' &&
       !atKezar(x, z) &&
+      workingHeight(x, z) === undefined &&
       promenade(x, z) === undefined &&
       this.land.bridgeHeight(x, z) === undefined &&
       road.distance < 65 &&

@@ -161,6 +161,9 @@ def bake_buildings(buildings, counts, district, grid, info):
     spaces = json.loads((WORLD / "open-spaces.json").read_text())
     omit.update(spaces["omit"])
     yard_roofs = spaces.get("yardRoofs", {})
+    # Pier 33 has a persistent open canopy and covered ramp. The Pier 70
+    # apron and split equipment pad have no corresponding solid box.
+    omit.update(("0130700", "0138827", "0165299", "0163987", "0164141"))
     omit.add("0015294")  # overlapping 5th St ramp footprint, also omitted in world.ts
     measurements = json.loads(Path("src/surveyLevels.json").read_bytes())
     blocks = []

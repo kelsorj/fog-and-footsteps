@@ -13313,6 +13313,164 @@
         "model": "046ef2e649be7bcc91e650943ab29966ac792a5adfbcb348e892e3c1bd490dae",
         "note": "Land and a curving roadway now continue around the full wing. The roof remains a single plain surface without the dark panels."
       }
+    },
+    {
+      "id": "0165299",
+      "segment": "12559201",
+      "width": 27,
+      "photo": "06ad3e9593fdc8257476291fe37f4b88cbac60810da98a9e3f2160a148059e06",
+      "outline": "c226f431c1003452625c30318ff0a940d82e600ef03b98c503d07c8efe283ebc",
+      "model": "a244fc045833c01b48623e2284a5d8d80e7dc937f74eb285f2d068a3b49e90a7",
+      "note": "A light narrow diagonal runs from the bank northeast over the water. The game shows a jagged shore and only water along the crossing.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "50309a1dccd5c1481b7019d6a095264650c2baf572aab88349777a2e4dfa8724",
+        "note": "A pale roof now follows the diagonal, reaching a dock at the northeast end and the wider shore canopy at the other."
+      }
+    },
+    {
+      "id": "0009288",
+      "segment": "12553201",
+      "width": 89,
+      "photo": "81a0167ec2ec77012f8067e2d116d0858be9745f09a61dbd26d3306059d4b22f",
+      "outline": "06309a33e27847f10d0cf15547c24c0c395e945cb8823ecc80386043692b8047",
+      "model": "4cb08001892131289cda15778a7eb84fbe89f0080d9563cdc2d434b0f1364db9",
+      "note": "The light strip broadens at the offshore end. The existing dock has a parallel blue section and a broader pale return than the indistinct roof in the photo."
+    },
+    {
+      "id": "0008789",
+      "segment": "12553201",
+      "width": 90,
+      "photo": "df6f89b4a82ebf9bd6f0c28d92d4b260812fda1d09fb13452e1baae305a71575",
+      "outline": "5746639fdd302e6214d67e440740479d9dd54636e707e228dc226aaec403a030",
+      "model": "098ccbbdd875e7f7034c6961633f458ed2c4ac708a3211cfe76d7049eca812a1",
+      "note": "A narrow pale connection reaches a long offshore structure with a second strip to its northwest. The game already shows a covered approach with a blue section beside the outer end."
+    },
+    {
+      "id": "0014605",
+      "segment": "12929000",
+      "width": 44,
+      "photo": "3d066b68e206e30fec82fe2f3e9f7a22e7f007fa1968e782d43a75544fac943c",
+      "outline": "eebc11db93a328e37533fc331f42009c337174a3861377ba00c022e1e00da47b",
+      "model": "05daa5d73878879ca334b13fb6748ea21cbfce4b08658a2d436d0fc2bf92aaa2",
+      "note": "A muted oblong with its long sides running northeast is isolated in the water. The rendered bay has no structure at this position.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "5925ca03930be9eb4821424b07dfeed081d63b94e91bad3d2dc132e9d65a6fbc",
+        "note": "The pitched cover is now separate from shore with its ridge along the longer axis. Roof ribs cannot be distinguished in the aerial photo."
+      }
+    },
+    {
+      "id": "0163987",
+      "segment": "12929000",
+      "width": 24,
+      "photo": "b96d153bf437f8fc47942d998390cdd976ec8d7d0c60de01e64eab918fe5d863",
+      "outline": "e021a95bcbba5881f6d1c40ebd67d7527333b8545d4471ef63a2bce784d4412a",
+      "model": "b3077a74720dab6810122c3f6ecd406ae1d58018bb654541e1733717fa1d29b4",
+      "note": "The wharf surface reaches along the water east of the pale roof. In the game water covers this strip.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "46a1524fd23915a7883a4841d922dd0cb87c79963ce2fee3c6c6a2e65d811286",
+        "note": "The outer deck now runs north past the shed, leaving the strip open. The small details at the edge are unresolved."
+      }
+    },
+    {
+      "id": "0164141",
+      "segment": "12929000",
+      "width": 24,
+      "photo": "8f2ed1b0df35ee4fa474fa21c04fe14c50f14bd641531bf791ce2e26d2941794",
+      "outline": "5aa03acd5bac148e3548d2158d161e7dfd57be01f116eaa59b7ef6e20623a831",
+      "model": "1fe413d92082283041941b56c4901b0a3be33029df4d564458dde6fba0453858",
+      "note": "A long narrow area behind the main roof contains several light and dark patches. The game shows water immediately beyond that roof.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "16e49d8b4c3045650dd2581aafdf6435036addd27619dec52a1f77bb43137c3e",
+        "note": "There are now two separate raised forms with a clear passage between them on a continuous apron."
+      }
+    },
+    {
+      "id": "0168720",
+      "segment": "12929000",
+      "width": 24,
+      "photo": "a9e118b699ea7917ab5f43f4ddd87734d07fddc9d7a1e6e71df56cc33871679b",
+      "outline": "40c800000265780366a27333797ce8d3c3b085ba8af7921f50559e2fce78e2e2",
+      "model": "1c3e5a2eebed87ca731df7d82c442c695079ee40d33a5eeee62bf9be4b43d6cb",
+      "note": "A short light transverse patch lies just west of the large shed. There is a water gap at the same spot in the game.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "76092894446009d57d6ffbc1ec996ac264bc067840c100e478add1befc643853",
+        "note": "A low pale rectangular roof now sits on the deck between the five smaller forms and the edge of the larger shed."
+      }
+    },
+    {
+      "id": "0174029",
+      "segment": "12929000",
+      "width": 24,
+      "photo": "6ae4adfa9fddac7df9319ddbfd4359d810ca7bbc24ddd43310472225c5e427fd",
+      "outline": "8acca5cc20ec3d1e932a218e05136ef62fbf0902084e4952503570156795cc33",
+      "model": "ae6cdc3bfc54017a284ce380f4ef22260d8c1b0a38c4210de96b3419619b404d",
+      "note": "A small light patch in the middle of the western group is over water in the game. The outline is too soft to establish shape.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "1c36fdf3cb1ac9031348f9a87f91e30c608f701d29e3ddfaeaa4bf1f626137d9",
+        "note": "The central cap of the western group now sits on the wharf, with its two neighbors on the same axis."
+      }
+    },
+    {
+      "id": "0174201",
+      "segment": "12929000",
+      "width": 24,
+      "photo": "08817ad6ea7d6d0e008c18504e01798b731baf7eb99d64763202b6e88e7a1726",
+      "outline": "502d063129c289bb6eb8ece71755c961344b1e5e72b2cd53d07e534f9485341d",
+      "model": "0e26c4b1e754c3e10f9f3ae5524e1714f985c78685f8805e609e3766f058845f",
+      "note": "The southern patch of the west line sits just north of a longer pale strip. The model has a water gap north of the land edge.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "471ca5c74b3d1a29283ccfc41a0c833bc14984783858ae2b90a7e0869261117f",
+        "note": "The southern cap now sits immediately above the short shed. Aerial blur limits confidence in its diameter."
+      }
+    },
+    {
+      "id": "0174265",
+      "segment": "12929000",
+      "width": 24,
+      "photo": "f8bd01e5c7ae05bb6373342ad414dd060f4330f08687d855daf04937bee26513",
+      "outline": "d7ebc11c0523e2a24970d11d8b3a71a20c8f29ad06291712801237c1718158c9",
+      "model": "616cc7449b3812bae98ea5d464542ae385b4c75e258cdf2157fc749e9d1dc7a2",
+      "note": "The northeastern patch of the group is distinctly brighter than its immediate surroundings, where the model has only water.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "1be9755fa4b3c0d29480e36d48cd0e9898acc92ecf9ebb3187c2082580ae2315",
+        "note": "A light round cap now sits at the north end of the shorter eastern line on the deck."
+      }
+    },
+    {
+      "id": "0174343",
+      "segment": "12929000",
+      "width": 24,
+      "photo": "38b7f93b73281fd39837b84057a0674582cf8e07c9e99094d0d3e2e02215594a",
+      "outline": "b6fe8c5b663c9130548ee21c5e1fd8cc8d9682c0149c662cbd24c56d9d1df86c",
+      "model": "ba6ec411b413486c0a1e01b2f11d99f2b684a2e24ca89ab458ae40dc982439b0",
+      "note": "The southeast patch sits between the two southern patches of the west line in latitude. This part of the model is water.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "f721902abca81f92fd37c5d8ad54d2ff8a70b7b906e4b07479fa4279b35c69b7",
+        "note": "The lower east cap is now staggered between the two western neighbors with open deck to its east."
+      }
+    },
+    {
+      "id": "0174419",
+      "segment": "12929000",
+      "width": 24,
+      "photo": "94d265cbd711937208c3db3950c50ad3384ced5f74437e26eb665942e08de3f1",
+      "outline": "f052f03a283f61f325c390f7c493247663bc910b25aa50e2dc70149a35aa4156",
+      "model": "a68f99222db3b0381a3413cefcabe85c09b740936c087cd6f2fac35e362492a5",
+      "note": "A small light top lies at the north end of a group of five near the wharf edge. Its position is offshore in the original model.",
+      "recheck": {
+        "revision": "piers-1",
+        "model": "bb8837a25c8cc52a221a5b8c53a9c4c473660e8c620c4b70c45b56885b524916",
+        "note": "The northwestern cap is now inside the stepped quay edge. Its center fitting remains an estimate."
+      }
     }
   ]
 }

@@ -1,3 +1,4 @@
+import { workingOutlines } from './workingPiers'
 import { coveWater } from './pier70'
 import { paintKezar } from './kezarSite'
 import type { CityWorld } from './world'
@@ -233,6 +234,12 @@ export class Inset {
         draw(p)
         g.fill()
       }
+    }
+    for (const p of workingOutlines) {
+      if (Math.hypot(x - p[0][0], z - p[0][1]) > r + 65) continue
+      g.beginPath()
+      draw(p)
+      g.fill()
     }
     this.world.land.islands.paint(g, x - r, z - r, 2 * r, 2 * r, true)
     this.world.waterfront.inset(g, x, z, r)

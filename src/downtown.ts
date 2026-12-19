@@ -1,3 +1,4 @@
+import { workingDecks, pierFittings } from './workingPiers'
 import { pierGate, wharfDeck, locustPassage, fishingHarbor, pierSheds } from './wharf'
 import { housing } from './housing'
 import { sunnydale } from './sunnydale'
@@ -238,6 +239,9 @@ export function buildDowntown(scene: T.Scene, t: Elevation, finish: Finish, data
     const deck = pier.getObjectByName('flat')
     if (deck instanceof T.Mesh) player.ground(deck)
   }
+  const decks = build('Pier 33 and shipyard decks', workingDecks).getObjectByName('flat')
+  if (decks instanceof T.Mesh) player.ground(decks)
+  build('Pier 33 shelter and pier fittings', (b) => pierFittings(b, player))
   build('Fort Point', (b) => fortPoint(b, lots, data.fort))
   build('Golden Gate pylons', (b) => foundations(b, lots))
   build('Pier 70 Building 12', (b) => moldLoft(b, lots, data.yard))
