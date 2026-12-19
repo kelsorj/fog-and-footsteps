@@ -102,7 +102,8 @@ test('Published opening measurements do not bring withdrawn wall textures back',
   t.mock.method(globalThis, 'fetch', async (path) => new Response(readFileSync('public/' + path)))
   const { windows, catalog } = await loadWalls(undefined, true)
   const data = JSON.parse(readFileSync('public/world/wall-windows.json'))
-  assert.ok(data.eligible >= data.checked && data.checked >= 45000)
+  assert.equal(data.checked, data.eligible)
+  assert.ok(data.checked >= 65266)
   let count = 0
   const garages = new Set()
   for (const [tile, entries] of Object.entries(windows)) {
@@ -117,9 +118,9 @@ test('Published opening measurements do not bring withdrawn wall textures back',
     }
   }
   assert.equal(count, Object.keys(data.rows).length)
-  assert.ok(count >= 5700)
+  assert.ok(count >= 8400)
   assert.equal(garages.size, Object.keys(data.garages).length)
-  assert.ok(garages.size >= 420)
+  assert.ok(garages.size >= 640)
 })
 
 test('Curb-matched door measurements respect wall direction, thresholds and the pedestrian entrance', async (t) => {
