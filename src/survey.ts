@@ -45,8 +45,24 @@ const santiagoViews = new Map<string, View>([
   ['0037965', ['Blue tiled bay', -6626, 4284]],
   ['0046588', ['Ivory bay and recessed garage', -6626, 4293]],
 ])
-const tours = new Map([['ulloa', ulloaViews], ['taraval', taravalViews], ['santiago', santiagoViews]])
-const walkViews = new Map([...ulloaViews, ...taravalViews, ...santiagoViews])
+const sunsetViews = new Map<string, View>([
+  ['0013892', ['Yellow corner house on 28th', -7467, 4133]],
+  ['0146055', ['Sand-colored house · red steps', -9278, 3963]],
+  ['0149325', ['Mint house · divided garage', -9285, 3963]],
+  ['0148991', ['Rose house · white cornice', -9293, 3962]],
+  ['0148012', ['Blue house · balcony', -9300, 3961]],
+  ['0150419', ['Cream house · setback upper floor', -9308, 3960]],
+  ['0150314', ['Taupe house · vented gable', -9316, 3959]],
+  ['0138069', ['Cream siding · red garage', -9292, 3962]],
+  ['0135886', ['Gray gable · arched gate', -9300, 3961]],
+  ['0139852', ['Peach house · sage garage', -9308, 3960]],
+  ['0127509', ['White house · lattice fence', -9316, 3959]],
+])
+const tours = new Map([
+  ['ulloa', ulloaViews], ['taraval', taravalViews],
+  ['santiago', santiagoViews], ['santiago-west', sunsetViews],
+])
+const walkViews = new Map([...ulloaViews, ...taravalViews, ...santiagoViews, ...sunsetViews])
 const isTour = (key: string) => tours.has(key) || key === 'revisited'
 
 // An overhead comparison can help where the street view is blocked. It

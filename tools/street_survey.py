@@ -33,7 +33,12 @@ def read(file):
 
 def footprints(*, include_tops=False):
     records = []
-    low = read(WORLD / "open-spaces.json")["low"]
+    spaces = read(WORLD / "open-spaces.json")
+    # Keep the source ring for the original aerial overlay and lidar sample.
+    # For height comparisons use the same priority as the playable tiles.
+    low = {**spaces["low"], **{
+        key: roof["height"] for key, roof in spaces.get("yardRoofs", {}).items()
+    }}
     for key in read(WORLD / "index.json")["tiles"]:
         for lot in read(WORLD / (key + ".json"))["b"]:
             # Match the same shallow structures used by the game and skyline.

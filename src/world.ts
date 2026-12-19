@@ -101,6 +101,7 @@ import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { ulloaBuilding } from './ulloa'
 import { taravalBuilding } from './taraval'
+import { santiagoPaving, santiagoTree } from './santiagoHouses'
 import { santiagoBuilding, santiagoGround, santiagoTrees } from './santiago'
 import { vicenteHouse } from './vicente'
 import { wawonaCottage } from './wawona'
@@ -230,6 +231,7 @@ function groundTexture(
   if (z === 4750 && (x === -9500 || x === -9250)) zooGround(g)
   if (x === -9250 && z === 4750) motorCourt(g)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
+  if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
     g.save()
     g.translate(sites.coit.x, sites.coit.z)
@@ -900,6 +902,7 @@ export class CityWorld {
             data.t = streetTrees(this.planting, key, data.t).filter(
               ([x, z]) =>
                 this.waterfront.keepTree(x, z) &&
+                santiagoTree(key, x, z) &&
                 !this.railways.near(x, z) &&
                 // Both the 2016 and 2026 views show the Vicente driveway open here.
                 !(x === -6440 && z === 4874.2) &&

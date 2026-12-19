@@ -95806,7 +95806,12 @@
       "photo": "e51a92bc15fce50071d382e8c9a160e58824ae746a942266aaa5a72eb7bf7fde",
       "model": "2236a77a9042b71d81b050d18f1eb8a84227f887ceedd56980ef5b4c4a57eb69",
       "finding": "mismatch",
-      "note": "Pale projecting corner has tile strip and shrubs on both sides of the entrance. Render shows a blunt brown end with a tall yellow recess."
+      "note": "Pale projecting corner has tile strip and shrubs on both sides of the entrance. Render shows a blunt brown end with a tall yellow recess.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "cfcbe28b13e3f572d30cd91baa8dacc8c27c142c5ce38c66e32285c53e2e2e2c",
+        "note": "The orange chimney and raised yellow room appear above the long wall across the junction. The neighboring corner and overhead lines differ."
+      }
     },
     {
       "id": "0058983",
@@ -96758,7 +96763,12 @@
       "photo": "0328e09d44161961d162ef80bdc813e02fdf9b2a008694f8e79829f597a00192",
       "model": "cd6e04b93be5e70fbd7e22e66bd36fe91445872159436ad229640c74d1de0bb0",
       "finding": "mismatch",
-      "note": "Yellow corner has a tall arch over a small garage and outside stairs to an awning. Trees screen part of a square green front in game."
+      "note": "Yellow corner has a tall arch over a small garage and outside stairs to an awning. Trees screen part of a square green front in game.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "ddbb3fe6f735a0d0dc1712246d24002a2710587d745ecb6d17ba0b57cf9c07ae",
+        "note": "The high arch and garage line up on the left of the stairs now. The canopy needs deeper shade and the roof strip should continue over the porch."
+      }
     },
     {
       "id": "0063130",
@@ -97220,7 +97230,12 @@
       "photo": "40c6be5fdac0f244408ad73c876f98b9c601d8bde073b96e53633dadf5bc5dac",
       "model": "1b6925a0697dabb6d51726b58c8bd56c87f1f20f67abac529b1b2db9c7798955",
       "finding": "mismatch",
-      "note": "Front view confirms a yellow arch above a small white garage and a right stair under an awning. Two dark doors and flat windows replace this arrangement."
+      "note": "Front view confirms a yellow arch above a small white garage and a right stair under an awning. Two dark doors and flat windows replace this arrangement.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "3fc5077adb74f6ad167f7f7251b3068a097692886b40772039cb218148df6b3c",
+        "note": "The arch, paired small ornaments and garage align with the broad yellow wall. The right stair is longer than pictured and the shrub on the left is narrower."
+      }
     },
     {
       "id": "0058983",
@@ -98018,7 +98033,12 @@
       "photo": "bc2c3abdaec6e3a129d79474cf59fe846a5eca7b15481ad56baebc3f7e002835",
       "model": "d1a8f29833b5e3e3fa399920eb57fddab56eaa2303ff12b69cdf6b1b6bf30775",
       "finding": "mismatch",
-      "note": "Across the junction the orange chimney rises above a stepped yellow wall with small scattered windows. The game fills the side with two continuous rows."
+      "note": "Across the junction the orange chimney rises above a stepped yellow wall with small scattered windows. The game fills the side with two continuous rows.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "d0a022d8d944145270b1b72375345ff5bc06f93908597fd7913ae9c0198e025a",
+        "note": "Across the junction the orange chimney, low side roof and raised room with three openings are visible together. Window spacing and the western neighbors still need review."
+      }
     },
     {
       "id": "0058983",
@@ -99796,7 +99816,12 @@
       "photo": "83251363cbbefcb06c04c3d7796dd2eda82c0fefb377e771d1a08f101042ca62",
       "model": "9d9571fb33f798ab2125f41a32ef41bcc5bc19b6a3dfd9b073f20483107c002a",
       "finding": "mismatch",
-      "note": "The tan house has a recessed stair with red steps beside a broad garage and a projecting upper face. The model replaces the garage with a window."
+      "note": "The tan house has a recessed stair with red steps beside a broad garage and a projecting upper face. The model replaces the garage with a window.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "2724c13bf41559a425daa81f9e05a24aeae85a846547dfa450e071ab0def918b",
+        "note": "Tan facade has a higher right bay above a light garage and a red stair on the left. The approach should be more recessed. The house beyond remains generic."
+      }
     },
     {
       "id": "0149325",
@@ -99810,7 +99835,12 @@
       "photo": "e648fe8431d271ecb289fbd01023dd93fd73f4e7ddbaa08f0c85fe0de7fff3bc",
       "model": "88071d3d0874bcb12b73273c40ffa0e54c63ff0bafb23c49ee3d7eedde3c60ce",
       "finding": "mismatch",
-      "note": "The mint house has an open diagonal stair and an inset paneled garage. The game uses a plain door and window with narrow vertical projections on either side."
+      "note": "The mint house has an open diagonal stair and an inset paneled garage. The game uses a plain door and window with narrow vertical projections on either side.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "0a847ea46e34d40fa8b42dc916b928873a8a0d11df56d3f7e1066b3ec03ff441",
+        "note": "Two dark window groups, left garage and right stairs are in the correct order. The right window in the photo is smaller with a diagonal stair wall."
+      }
     },
     {
       "id": "0148991",
@@ -99824,7 +99854,12 @@
       "photo": "fed8bae56ea05c37ebcd24c3779592083c7767d5ea8250c9f3558c38c29b56ea",
       "model": "9365f4461b8e352d7ece4b34a472b922fbf7aa5aceb17af8bb76393779faf7b1",
       "finding": "mismatch",
-      "note": "The pink house has a shallow white cornice, projecting window and a raised entrance with red stairs to the right. The dark red game front has no stair or garage."
+      "note": "The pink house has a shallow white cornice, projecting window and a raised entrance with red stairs to the right. The dark red game front has no stair or garage.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "ff61a838ae6283718c9f079d002b636426dd5743658d24e3351266f8b3b9e138",
+        "note": "Pink front and projecting white cornice are visible over the garage. The model stair extends farther forward and the red entrance lacks the grille."
+      }
     },
     {
       "id": "0148012",
@@ -99838,7 +99873,12 @@
       "photo": "3e20586373b12a1fda01831f20c41d2c880ea490ce80905480dc63e31853f3d9",
       "model": "58c52e0bd47b23b80d2a125ca9922374bf6a552762f3896a1492d97d66820835",
       "finding": "mismatch",
-      "note": "The blue house has a balcony rail on the projecting bay, a pale blue sectional garage and outside stairs. The dark flat model lacks those features."
+      "note": "The blue house has a balcony rail on the projecting bay, a pale blue sectional garage and outside stairs. The dark flat model lacks those features.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "8d211ea727585e97fead08e0b200151161b33b1c1d31229bf8211aa590c10ce4",
+        "note": "Blue bay, narrow balcony and pale garage appear beside the right stair. The photograph has a lighter balustrade and a wall in front of the steps."
+      }
     },
     {
       "id": "0167212",
@@ -99866,7 +99906,12 @@
       "photo": "9bb444bd02b984544e4211a02ba99654b504033ac8d22b6a84609fa99a46b3b3",
       "model": "0fac021224f3b4cb6582b852b359c62e6e9e18ca42e96d75697ece289a68bb3e",
       "finding": "mismatch",
-      "note": "The taller cream house steps back over a projecting middle story and garage with a shallow roof cap. The model instead has three flush stories with equal openings."
+      "note": "The taller cream house steps back over a projecting middle story and garage with a shallow roof cap. The model instead has three flush stories with equal openings.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "998fef5749431fb0985c95e3aafb480f68bb6d5f9df20dd4d532d335e1069d6e",
+        "note": "The third level sits behind a lower pair of windows, with the gate left of the cream garage. This camera sees less of the pitched roofs."
+      }
     },
     {
       "id": "0150314",
@@ -99880,7 +99925,12 @@
       "photo": "5f854c52774ca4957eff20423c027222c7ccc3c6bcc667e8f8129618a26b6baa",
       "model": "5f478225a2a5d8286c43a6bf9fd87b5810e2aedba435080a62bf0f3f74e20d4c",
       "finding": "mismatch",
-      "note": "The brown house has a triangular gable over a shallow bay and a dark red garage under a tiled roof. The model has a flat parapet and two lower windows."
+      "note": "The brown house has a triangular gable over a shallow bay and a dark red garage under a tiled roof. The model has a flat parapet and two lower windows.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "dd8b4cc55d8c7d57cadcc90fa767df08daf78877059ce36df35ce6b1b255da68",
+        "note": "The raised left gable and the red garage are on the right house. The low fence to the left and the adjacent corner are unresolved."
+      }
     },
     {
       "id": "0170307",
@@ -99936,7 +99986,12 @@
       "photo": "f09a14dfdb81b4bcf23084cfb10cba12a2bbed7fd9542637304d7f453bf727bc",
       "model": "50f9cc3e9b1a0033fafd2037dd3b8a84437b542cce33be30edbcfac245a24c96",
       "finding": "mismatch",
-      "note": "Pale siding over the red garage is visible beside a dark gray gable and white garage. The game has no red garage or adjacent gable."
+      "note": "Pale siding over the red garage is visible beside a dark gray gable and white garage. The game has no red garage or adjacent gable.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "e0a70da2f61a800408cb5547a3e8e4e997537062c9266ef6a509c607d2c02bb3",
+        "note": "Pale siding and red garage now sit immediately east of the gray gable. Only the right half is visible in this view. Left window and entry are estimates."
+      }
     },
     {
       "id": "0135886",
@@ -99950,7 +100005,12 @@
       "photo": "835601cb5c4aed9567a26bc44d874472695188ea47e4f3047edaeba91fbce73e",
       "model": "d516b15baa1ecb44b3cab226b5e926d674cb08b4ee15dca0f0ffd10b84ebe6cf",
       "finding": "mismatch",
-      "note": "Gray gable over a gated entrance and a white framed garage beside the peach bay. The game lacks the gable and merges part of the peach wall with its neighbor."
+      "note": "Gray gable over a gated entrance and a white framed garage beside the peach bay. The game lacks the gable and merges part of the peach wall with its neighbor.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "8d3a766c91907f57ea2c9ad0d4d998d67f64842eda443977d37d3900ad1accc0",
+        "note": "The small vented gable, upper pair and arch over the gate now sit left of the segmented white garage. The roof over the garage reads flatter here."
+      }
     },
     {
       "id": "0139852",
@@ -99964,7 +100024,12 @@
       "photo": "4eaa80299f9201f503be729de646e79f8f9fe61001f8c70806e84d71ccd20fe8",
       "model": "1cec1126ad7b5d051d1030ed5127811cb8f2948a5f4f2f9a8b070e2944cf54cf",
       "finding": "mismatch",
-      "note": "The peach house has an upper window over its green garage next to the white shingled house. The game stretches a single crop across that boundary."
+      "note": "The peach house has an upper window over its green garage next to the white shingled house. The game stretches a single crop across that boundary.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "615a2c003d43f402921a9d7102f75ccf12fa99b9b695d02f15f62bc8af97ece9",
+        "note": "Two upstairs openings are visible above the peach gate and sage garage. The upper windows are darker than in the picture."
+      }
     },
     {
       "id": "0127509",
@@ -99978,7 +100043,12 @@
       "photo": "785bc4625f9ee557abce23ed280d234777cdd37bb2d659003b91ab70d22d5e3d",
       "model": "08d878c94cbe64b0bc5c9f8cfd164ffbf7614a5121c49c470761280d9c9b5daf",
       "finding": "mismatch",
-      "note": "The white cladding, brown porch frame and low fenced front yard sit below a stepped parapet. The game cuts the porch image off at an adjoining two-story block."
+      "note": "The white cladding, brown porch frame and low fenced front yard sit below a stepped parapet. The game cuts the porch image off at an adjoining two-story block.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "0c2d7c0aa340391599e8a1079987cc5565a036be68c4321c476a94a7198fbedc",
+        "note": "The white siding, stepped top, porch timbers, low lattice and red side fence read together now. The planting and neighboring corner still differ."
+      }
     },
     {
       "id": "0104758",
@@ -100272,7 +100342,12 @@
       "photo": "5607aa1c739a386e93779cde403a020f05eb6045bd0a38efadcfea5f78947cd2",
       "model": "b52b1044903684deb628e9b744cbfc0809b29c2b079f4e98526e12c57b914268",
       "finding": "mismatch",
-      "note": "Beige projecting bay over a garage and red steps. Game gives it a door and lower window."
+      "note": "Beige projecting bay over a garage and red steps. Game gives it a door and lower window.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "8f7b59bb1eeec814d854eb2259a528933a2e4e0725a0dc1bf226c83d15b349d8",
+        "note": "Upper opening and tall tan bay read above the white garage. The neighboring wall and the depth of the landing are still wrong."
+      }
     },
     {
       "id": "0149325",
@@ -100286,7 +100361,12 @@
       "photo": "3af30626bc728d4adec896fa872dd74a43caa0b336195af16704dcb8cd0d14f7",
       "model": "393b0b0b307064052ecc98c5ad0a476321df676bf9c87c729ab3027716a3ebe4",
       "finding": "obscured",
-      "note": "Camera looks down the row toward the ocean. The intended green house is beyond the right edge."
+      "note": "Camera looks down the row toward the ocean. The intended green house is beyond the right edge.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "eb00156af7e9da0c4cb0189669696aebf9be3507e535443ca79b8101069ed071",
+        "note": "The near stair belongs to the tan neighbor in game. The photo ends at the pink wall, missing this entry."
+      }
     },
     {
       "id": "0148991",
@@ -100300,7 +100380,12 @@
       "photo": "41d6fd935fde260d0054686acaebb217b06c70f405b728e32065224f1a3166a1",
       "model": "2d9dc0350e82779e2bc26e8e18c1828968c7ff14328c19b6ceebebb98b55b71a",
       "finding": "mismatch",
-      "note": "Pink bay above garage beside red stair between blue and mint houses. Model has dark red flush windows and a thin projecting strip."
+      "note": "Pink bay above garage beside red stair between blue and mint houses. Model has dark red flush windows and a thin projecting strip.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "4bfd7b0c5587a68f46849f3e4ecd5639fd43a42fef93ab9953d7b1adca16a9a9",
+        "note": "The white trim, pink projection and step color read together beside blue. The stair starts nearer the sidewalk than in the photo."
+      }
     },
     {
       "id": "0148012",
@@ -100314,7 +100399,12 @@
       "photo": "5d66b1c738fa6f92badab9127612ac3f9f044f9326bf7bb036b2528688ef33ce",
       "model": "a04b2651d2fc09732233e3995a6234eef1f8eb9903d63eea05516b0f214f81ea",
       "finding": "obscured",
-      "note": "Aim flagged at the cream upper floor. Most of the near right facade is out of frame."
+      "note": "Aim flagged at the cream upper floor. Most of the near right facade is out of frame.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "9faf99775cf93abb1c6a44979c905f4c06e0c5d99bb6569423da631107042c13",
+        "note": "The camera is beside the pink stair in the model and in the road looking toward the beach in the photograph. Unusable for the blue front."
+      }
     },
     {
       "id": "0150419",
@@ -100328,7 +100418,12 @@
       "photo": "41b96492ba125f62622839dc4a6922a3476c634f4c7d9962c7cbf96d52ac4112",
       "model": "4c45135968af59c68844bc9857d611f4e522cc502eebd5ca330c06955d7d96a9",
       "finding": "obscured",
-      "note": "Camera faces across the intersection toward a distant gabled corner. The requested midblock house cannot be identified."
+      "note": "Camera faces across the intersection toward a distant gabled corner. The requested midblock house cannot be identified.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "5eaded969ed9ca25c54716e2e5778ea18795a63fb860b97d1e727d2874ffc6b3",
+        "note": "The same intersection fills the photo, with a scooter in front. The upper windows beyond the corner cannot be assessed."
+      }
     },
     {
       "id": "0150314",
@@ -100342,7 +100437,12 @@
       "photo": "ce8b777ffe12f68784b975ba404630ec14fc07387f569d3d3be495550dc96c58",
       "model": "ea710a740a8017c5a61de897c9489c79956b32d5d0c4bf6783154090008a79b1",
       "finding": "obscured",
-      "note": "Aim flagged across the junction beyond the bicycle. Insufficient evidence for this frontage."
+      "note": "Aim flagged across the junction beyond the bicycle. Insufficient evidence for this frontage.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "0925186d601396b88259efdd95dcf487aa6f63efea74fcea0e1e1f710fd391d5",
+        "note": "The view still points across the intersection. The game shows the new gable in the distance but this photo cannot confirm its details."
+      }
     },
     {
       "id": "0170307",
@@ -100398,7 +100498,12 @@
       "photo": "7ffd2302fd4c354601e94384beee6d0c2a5c082bf15410bedd0b885c563cf4ca",
       "model": "5b74000f62f7b40d7060aa521253f7f359281e5fad11ffe0746e37f016e91cd0",
       "finding": "partial",
-      "note": "Upper gables are visible above the pickup. The closest front is cropped and the cars obscure garages."
+      "note": "Upper gables are visible above the pickup. The closest front is cropped and the cars obscure garages.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "0fb7d046ad97511b8890b08da32e85221d6a952636153f05521a2a94c4f720f0",
+        "note": "Looking along the curb, the red garage now sits beyond the gray front. Cars conceal most of the wall in the photograph."
+      }
     },
     {
       "id": "0135886",
@@ -100412,7 +100517,12 @@
       "photo": "cb1934d221d95893de2c509e9418ff2e076695933957d54c0299b9b21eae0444",
       "model": "bd01ab62730835c291c6b26698a921dc4e2350d26fc9ee7cb63a185a5cbf2f96",
       "finding": "mismatch",
-      "note": "The gray segmented garage next to the peach house is missing from the flat gridded row."
+      "note": "The gray segmented garage next to the peach house is missing from the flat gridded row.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "59ee22bbd4a536810c82276ec44869f6d6c17c5fcc73922c351aed1caabbf47a",
+        "note": "The gray garage appears at the left edge of the photo beside the peach entry. The full gable is only visible in the game from this angle."
+      }
     },
     {
       "id": "0139852",
@@ -100426,7 +100536,12 @@
       "photo": "c97e4f8b8d808ad6d1234822446f7d1f821a5f8d3efc80829104300d0c9b9861",
       "model": "4efe3048898662e99c317f789d82bb76b9cb376a9410bcbd17559f56732ce606",
       "finding": "mismatch",
-      "note": "A close crop stretches the green garage and neighboring white entry across a full-height wall. The two upper floors are mostly missing from the texture."
+      "note": "A close crop stretches the green garage and neighboring white entry across a full-height wall. The two upper floors are mostly missing from the texture.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "27c1a5a0a1a963156839413f6245160fbd655502b106e39296763010341d0fbe",
+        "note": "This view confirms the height of both upper windows over separate openings. Paving and the shrub across the shared boundary still differ."
+      }
     },
     {
       "id": "0127509",
@@ -100440,7 +100555,12 @@
       "photo": "27d3fe816fc29c2cf5297a79480a57cfac186d5a3d2d01f7005faa7fbe59f4ec",
       "model": "d8faeb1aa078dea2265bd965e17f0a9e98de140f25f711756f520a98de8a32b0",
       "finding": "mismatch",
-      "note": "Long red fence against the end wall of the white house. The model ends the row with an unbroken brown facade and leaves the fence out."
+      "note": "Long red fence against the end wall of the white house. The model ends the row with an unbroken brown facade and leaves the fence out.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "f4d3fb36d236a7f62ce204d6be3ab27b9a7d680c946e84f4057ddedf29907df8",
+        "note": "Red fence and porch framing are present at the west end. The photo shows a longer side fence and a window in the side wall."
+      }
     },
     {
       "id": "0104758",
@@ -101000,7 +101120,12 @@
       "photo": "aee3235bcfa2e3c9e9b08f28fa0654568969a07f864d929c1261c24ca012ce60",
       "model": "835e60238c704c5ed774f48b865d61a6351d1a8419d3a0efa7e642c03c97e992",
       "finding": "partial",
-      "note": "The tan front and neighboring green recessed stair show at the image edge. A white car covers the garage."
+      "note": "The tan front and neighboring green recessed stair show at the image edge. A white car covers the garage.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "4d0820f93b4666b54a75bd57e63ef409bf101b8fd6879c50931b325736726bf7",
+        "note": "The game shows the red stair beyond a tall brown wall. In the photograph a white vehicle blocks the lower front."
+      }
     },
     {
       "id": "0149325",
@@ -101014,7 +101139,12 @@
       "photo": "14cf381a58030b998bf56a77c1c3b2d70ea140cd9da13cb8d05614803d26d3b0",
       "model": "de66c58c199f1f521bcf794269c66824d9101c11f103aca9576116ed59de7b22",
       "finding": "mismatch",
-      "note": "Mint house has a stair climbing beside its garage to a setback door and a raised bay on the left. The rendered vertical strips and dark panes miss this form."
+      "note": "Mint house has a stair climbing beside its garage to a setback door and a raised bay on the left. The rendered vertical strips and dark panes miss this form.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "ca5a188096aa783f57859d4864d42fbefef30c13d9c08f8abe80aba6a46f150f",
+        "note": "The step colors and order of the three neighboring houses are clearer here. The actual green stair appears to turn back into the house."
+      }
     },
     {
       "id": "0148991",
@@ -101028,7 +101158,12 @@
       "photo": "5de7f750f48cad006de401e01ac4822959103578a578c7a9c8da3481e844f2d9",
       "model": "4231db5058c1d19ec494c01655583101bc90a433002689955386370979cd7f65",
       "finding": "mismatch",
-      "note": "The pink cornice and white garage show to the right of the blue stair. The model replaces the wide garage with a door and drops the light trim."
+      "note": "The pink cornice and white garage show to the right of the blue stair. The model replaces the wide garage with a door and drops the light trim.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "1d50a621fdb999e057e07e644a51f822638c0a68316b0d171d698d25513a0796",
+        "note": "Upper pink window and garage are at the right in the photograph. The game camera is behind the neighboring stair rails."
+      }
     },
     {
       "id": "0148012",
@@ -101042,7 +101177,12 @@
       "photo": "3c31ea4e8c864edf05ad25c78f366f54b63e06705f4cdce1f4318969055fded9",
       "model": "e432f8777d1d79c8247a3c0d28e1ee3feb9ed2012410c50d731fbde9b70ed21f",
       "finding": "obscured",
-      "note": "Camera warning between the blue and pink houses. The game shows most of the row from an offset position."
+      "note": "Camera warning between the blue and pink houses. The game shows most of the row from an offset position.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "b6ac44aa6c154d6b22066b578dbfe7ee61340db9d6df233b6dc9cfd172c14abf",
+        "note": "The blue balcony now sits over the light garage between the taller cream house and pink stair. The rail in game is darker and the camera is closer."
+      }
     },
     {
       "id": "0150419",
@@ -101056,7 +101196,12 @@
       "photo": "09461e318142b5456a6728fb0c5bd1893908ed731c3580d40645cd90dd25fd69",
       "model": "33043f816acf3d992d46c8609313bf6f43e74885fec719809f0baa6cfb92c666",
       "finding": "obscured",
-      "note": "Nearest tall wall is beyond the right border of the view toward the beach."
+      "note": "Nearest tall wall is beyond the right border of the view toward the beach.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "9ab09d51dcdc2a9098e77ca4a6225a0081db50730c5bbf5843484f247ecb44a9",
+        "note": "The game looks along the cream front beside the blue balcony, while the photograph shows the farther corner and a van. Cannot verify the garage."
+      }
     },
     {
       "id": "0150314",
@@ -101070,7 +101215,12 @@
       "photo": "628bc3900357a358ba7e8943e8bf11c9a4e6a50fced3fbf1803132bee5cde554",
       "model": "276bf1e5fb560d9cba59ff74767acf3d0092d67f51537c058a654be94f8c13bd",
       "finding": "obscured",
-      "note": "The game flags the sightline across the stop line at a distant corner. Midblock front unconfirmed."
+      "note": "The game flags the sightline across the stop line at a distant corner. Midblock front unconfirmed.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "a651b72c45a8abc62103752d6376162b2cb90f735b19a787578bc18d59d721e7",
+        "note": "View across the stop line does not establish the front of this house. The game still lacks the shaped corner house in front."
+      }
     },
     {
       "id": "0170307",
@@ -101126,7 +101276,12 @@
       "photo": "ec12d7004bd810aa02bf9e499d3d69b95cc94d68e5105fcea262d6b451a790d6",
       "model": "f5638d188a99b86788bd8021b84fd3c768877ea709e9143ff6db81dcca61cf09",
       "finding": "partial",
-      "note": "A pitched cap interrupts the right skyline past the parked cars. Distance and windshield crop hide the lower wall."
+      "note": "A pitched cap interrupts the right skyline past the parked cars. Distance and windshield crop hide the lower wall.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "34da3ea3bbc9971c719ae37cae300daf3d5b0bdfd97ff7d3a68862e6518989a9",
+        "note": "The red garage is distant beyond the gray gable. This angle confirms the order of the roof shapes but gives little detail on this house."
+      }
     },
     {
       "id": "0135886",
@@ -101140,7 +101295,12 @@
       "photo": "08a6fc09572c7f55240175de9398a114e097d69ed87ef0ce4bb1367ee70c50a7",
       "model": "c9a5e9c27c070ba619738656311fcbacf008e63a81a6dc588e07deaa2ccff1f1",
       "finding": "partial",
-      "note": "Light siding near the right end of the row stands above the vehicles. Frame clips the end and the house next to it."
+      "note": "Light siding near the right end of the row stands above the vehicles. Frame clips the end and the house next to it.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "76b8d63247be77bced7ac90fdf7903d3dbcfa085a48fb9063341b8c9e8304dae",
+        "note": "The small gable now breaks the row in the distance. The white garage is lost behind parked vehicles in the photo."
+      }
     },
     {
       "id": "0139852",
@@ -101154,7 +101314,12 @@
       "photo": "d3e4b4dc77b19dd0b7b398964f8d5da56206d0e267b089be0a72b83bfc6c40eb",
       "model": "a425d1502a92b9bf36e0348e5d21e982cc0720857c1107c7f75834795c2e823d",
       "finding": "mismatch",
-      "note": "The green garage sits below a peach upper window. The game puts it on the same wall as the neighboring white door and cuts off most of both upper floors."
+      "note": "The green garage sits below a peach upper window. The game puts it on the same wall as the neighboring white door and cuts off most of both upper floors.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "2ab8232e433772f8df020bc518a8dee75aaf90fe835ced7f234c8bde527cc1ac",
+        "note": "The sage garage appears beside the white porch on the left of the photo. The model shows more of the peach frontage from this heading."
+      }
     },
     {
       "id": "0127509",
@@ -101168,7 +101333,12 @@
       "photo": "13d259a375b201b6f40374e754ff94edd5cc980710154458c62a1988fa8c230f",
       "model": "5d4a5850539606df1bae729d2ddd946bce549882cabda9143f0d1737875283fe",
       "finding": "mismatch",
-      "note": "White two-level house, low lattice and red side fence are clear above the white car. The model puts a brown window grid at the fence and clips the garage."
+      "note": "White two-level house, low lattice and red side fence are clear above the white car. The model puts a brown window grid at the fence and clips the garage.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "daa188abd70891357dc4f336ca086b770c5b04be79877870cafea17ef3b5a27b",
+        "note": "The lattice spans the yard and both levels are visible above it. The gap to the right lacks the full length of the side fence."
+      }
     },
     {
       "id": "0104758",
@@ -101644,7 +101814,12 @@
       "photo": "0e7e3acafcfe441496afa510b20856c30b1a65143b7f0776a5bb468f1315da59",
       "model": "f0693596fa927a9d8e477653cf0d11a535e5c00b81cab849a70e7717e9560119",
       "finding": "partial",
-      "note": "Pale tan wall and mint stair just beyond a gray car. The street angle hides some of the entrance."
+      "note": "Pale tan wall and mint stair just beyond a gray car. The street angle hides some of the entrance.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "2e5e7b9015e32acedc352f3d3e0e585b7f90338ab16b0bf9d0d4cde5d02213fb",
+        "note": "The cream and green fronts across the row are visible in the photo. A different brown corner dominates the game view and hides much of the tan facade."
+      }
     },
     {
       "id": "0149325",
@@ -101658,7 +101833,12 @@
       "photo": "9b4b355563ff8e456372623a3d9dbf0446dd6a0e97b43fb175a264dbe4ed9547",
       "model": "9296627d56b674d3bbcf974fa31421d65037b86d048b4a330a68b739e2581068",
       "finding": "partial",
-      "note": "Mint stair wall and projecting bay visible between pink and pale beige houses. A white car screens the lower end."
+      "note": "Mint stair wall and projecting bay visible between pink and pale beige houses. A white car screens the lower end.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "1022009eb5147102437eea8969170fa5f316bf66a3a97d38851618f6eecbf721",
+        "note": "The green stair wall appears at right in the photo. The tan neighbor and brown corner hide it from the corresponding game view."
+      }
     },
     {
       "id": "0148991",
@@ -101672,7 +101852,12 @@
       "photo": "5e64e995c345c3ed2a5067b87088e997b9a8ed319a162ae2a6e40405f07eb35e",
       "model": "10597e6208fc781e3ef85d4552697568412bc5b538b1bfd0c82d035cb447d5c4",
       "finding": "mismatch",
-      "note": "A pink bay and red stair meet a low driveway beside the blue house. The model gives the pink house a dark front and a tall narrow projection."
+      "note": "A pink bay and red stair meet a low driveway beside the blue house. The model gives the pink house a dark front and a tall narrow projection.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "e74f66ee46db2c8a05d2aa89f52dc394132d6e27f6f2ea3a87cd4ae806a93e9d",
+        "note": "The pink step color is visible in both. The long stair and further neighbors project toward the camera much more in the game."
+      }
     },
     {
       "id": "0148012",
@@ -101686,7 +101871,12 @@
       "photo": "d78c04bc52675d7badd08cc652925dd5f8b6b7c8737041d2bac0d5dfd32a5266",
       "model": "79f21d9f9fa1cc1489eb44242d689a0313dab8505bf5452ca4d7145c349d5324",
       "finding": "obscured",
-      "note": "A diagonal stair is visible along the blue facade beyond parked cars. The game flags the aim against a closer projecting wall."
+      "note": "A diagonal stair is visible along the blue facade beyond parked cars. The game flags the aim against a closer projecting wall.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "655478a73c5dd5fb49571817e104850c04c99f5eb7be12ea889fa7a98c31553f",
+        "note": "The blue upper projection appears beyond pink. The nearer gray and red stairs occupy much more of the game view than the photo."
+      }
     },
     {
       "id": "0150419",
@@ -101700,7 +101890,12 @@
       "photo": "28146ecfd6407f335ebb34a23fc83b55b1d84c04ef71af8ebacecf76f182730b",
       "model": "6a6dbe1ae04cac08edb12d975698b8a93f7a5570df4b5b2fa3776a058d90267e",
       "finding": "obscured",
-      "note": "Game flags the view against a tree and the upper cream wall. The photograph is centered on the brown gable next door."
+      "note": "Game flags the view against a tree and the upper cream wall. The photograph is centered on the brown gable next door.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "7e48b9f26f92366d51a7bf4405b0509079c7e6f5b156c8bd6d9a94cd36ac1942",
+        "note": "The cream front now rises above the adjacent brown gable, with the right garage below a narrow window. The pitched roof reads lower and less textured."
+      }
     },
     {
       "id": "0150314",
@@ -101714,7 +101909,12 @@
       "photo": "989a3d927d4579aeb759164c8e50095e3837de1f03626ff04210b8563e9e87f8",
       "model": "d70a4d5332726a291c6ea9b3cf0dab92c781095c00cd53c087aa0da63341f792",
       "finding": "obscured",
-      "note": "Camera warning across a large intersection. The requested midblock frontage is not in view."
+      "note": "Camera warning across a large intersection. The requested midblock frontage is not in view.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "08be2e987c5eae96b1b2a4fa0fcc59ce08b49affb5d04cc4213d79e00448d379",
+        "note": "The stop markings and opposite corner fill the frame. The new gable is too far away in this angle."
+      }
     },
     {
       "id": "0170307",
@@ -101770,7 +101970,12 @@
       "photo": "b91c0f01e0dca1df4f4a9dbb24f51c1c0d8ae2d3b5dcf27bc86ce5fd8fb2b1aa",
       "model": "8a77ffc3878a6b201675f97b1d573b65be31f135c73ea48dc461f22f2938053d",
       "finding": "obscured",
-      "note": "Camera warning, pole and tightly parked cars along the distant right row. Garage cannot be identified."
+      "note": "Camera warning, pole and tightly parked cars along the distant right row. Garage cannot be identified.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "7639de5e97241d104b7e4d8f31145a81a763d3a50a22cd79e436039cb21cd7a2",
+        "note": "A pole and parked vehicles block the distant front along the right curb. The game view includes more of the nearer corner."
+      }
     },
     {
       "id": "0135886",
@@ -101784,7 +101989,12 @@
       "photo": "100d940464c30c76093eb4ecf422e31c900a5aaffb70f5e7a5661a660ed50a37",
       "model": "87c2ea58689b71c55daffaa45aef99f224bffb8a5387a09333e031670eba833b",
       "finding": "partial",
-      "note": "The pale upper fronts and a few roof edges are visible beyond the parked cars. Lower openings are hidden."
+      "note": "The pale upper fronts and a few roof edges are visible beyond the parked cars. Lower openings are hidden.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "2cfd3e8ab80a4c9ffb2c296df898ec05e6309060c1aeff34820d13c187c71557",
+        "note": "A gable appears between the pale walls in game. Too distant and shadowed to check the entry or garage in this view."
+      }
     },
     {
       "id": "0139852",
@@ -101798,7 +102008,12 @@
       "photo": "972183823bb2e7a18abb1db6a2f6b3bac262d6ef1c273e4e7342017f5cb2e7dd",
       "model": "a0ee3d16fabeca7e7f22e3d09fe542eeaf5306dd4d4881fa7590dd7193fff62e",
       "finding": "partial",
-      "note": "A white upper end with a flat top shows beside the pole. Vehicles obscure the base and the porch."
+      "note": "A white upper end with a flat top shows beside the pole. Vehicles obscure the base and the porch.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "3f44128d5b22e726d4dd21dcf4672edab899581b778264616ce36f62fa446d33",
+        "note": "The new peach front appears next to white in the distance. The photograph shows little beyond the upper windows and overhead wires."
+      }
     },
     {
       "id": "0127509",
@@ -101812,7 +102027,12 @@
       "photo": "6c072be543362f5e3ae88177fae464bd4bc46b71ac16dc2129b4688c41ac5433",
       "model": "bcdbe6d9294b5a16603813255c8d2337da3aaf95b974b4cc1605a281194475d6",
       "finding": "obscured",
-      "note": "Photo is nearly inside a blank beige wall beside glass blocks. No usable view of the house."
+      "note": "Photo is nearly inside a blank beige wall beside glass blocks. No usable view of the house.",
+      "recheck": {
+        "revision": "santiago-2",
+        "model": "f8d13f30738987d8f7a810eb990fbd745fbf8734975538698146d8607c51bbfc",
+        "note": "Near wall and glass block dominate the photograph. The model looks across the intersection. This pair cannot confirm the fence."
+      }
     }
   ]
 }

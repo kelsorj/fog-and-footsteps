@@ -92,3 +92,65 @@ test('Every Santiago assignment has street evidence or a roof comparison for the
   assert.equal(sites.length, 297)
   assert.deepEqual(sites.filter((site) => !compared.has(site)), [])
 })
+
+const sunset = [
+  '0138069', '0135886', '0139852', '0127509', '0150314', '0150419',
+  '0148012', '0148991', '0149325', '0146055', '0013892',
+]
+
+test('Western Santiago houses retain the original lots and keep steps and fences in the yards', async () => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  try {
+    const { Batch } = await server.ssrLoadModule('/src/geometry.ts')
+    const { santiagoBuilding } = await server.ssrLoadModule('/src/santiago.ts')
+    const { santiagoTree } = await server.ssrLoadModule('/src/santiagoHouses.ts')
+    const lots = ['-38_15', '-30_16'].flatMap((key) => JSON.parse(readFileSync('public/world/' + key + '.json')).b)
+    for (const id of sunset) {
+      const lot = lots.find((b) => b.id === id)
+      const orig = structuredClone(lot)
+      const batch = new Batch({ at: () => lot.base }, {})
+      const far = santiagoBuilding(batch, lot, false)
+      const parts = santiagoBuilding(batch, lot, true)
+      assert.deepEqual(parts, far, id)
+      assert.deepEqual(lot, orig)
+      assert.ok(parts?.length, id)
+      assert.equal(santiagoBuilding(batch, { ...lot, p: lot.p.slice(1) }, true), undefined)
+      const moved = structuredClone(lot)
+      moved.p[0][0] += 1
+      assert.equal(santiagoBuilding(batch, moved, true), undefined)
+      for (const { p, top, base } of parts) {
+        assert.ok(p.flat().every(Number.isFinite) && top > base, id)
+        for (const [x, z] of p) {
+          const road = 3965.84 + (x + 9253.76) * 9.76 / 94.17
+          const avenue = -7466.99 - (z - 4151.07) * 21.22 / 205.75
+          if (id === '0013892') assert.ok(x < avenue - 5.5, id)
+          else assert.ok(Math.abs(z - road) > 4.5, id)
+        }
+      }
+      for (const { xyz } of batch.surfaces.values()) assert.ok(xyz.every(Number.isFinite))
+      for (const { matrices } of batch.instances.values()) assert.ok(matrices.every(Number.isFinite))
+      if (id === '0013892') assert.equal(Math.max(...parts.map((a) => a.top)), 93.4)
+      if (id === '0150419') assert.equal(parts[1].top, lot.base + 5.91 + 2.93)
+      if (id === '0127509') assert.ok(parts.some((a) => a.top < lot.base + 1))
+    }
+    assert.equal(santiagoTree('-30_16', -7471.9, 4131.8), false)
+    assert.equal(santiagoTree('-38_15', -9309.3, 3951.8), false)
+    assert.equal(santiagoTree('-38_15', -9309.3, 3951.7), true)
+  } finally {
+    await server.close()
+  }
+})
+
+test('All eleven houses have four recorded follow-up comparisons including obstructed angles', () => {
+  const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+  for (const id of sunset) {
+    const views = entries.filter((e) => e.id === id && e.recheck?.revision === 'santiago-2')
+    assert.deepEqual(views.map((e) => e.angle).sort(), [0, 1, 2, 3], id)
+    assert.ok(views.every((e) => e.recheck.note.trim() && e.recheck.model !== e.model))
+    assert.ok(views.some((e) => e.finding !== 'obscured'))
+  }
+})

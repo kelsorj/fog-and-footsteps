@@ -9,10 +9,11 @@ import { alignmentWarning, frameHeight, gridCos, gridSin, horizon, roofCamera, s
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
 
-test('The survey measures the same low roofs as the game on 44th, 45th and 47th avenues and Vicente Street', () => {
-  const { low } = JSON.parse(readFileSync('public/world/open-spaces.json'))
+test('The survey measures the same low roofs as the game on 44th, 45th and 47th avenues, Vicente and Santiago', () => {
+  const { low, yardRoofs } = JSON.parse(readFileSync('public/world/open-spaces.json'))
   const elevation = JSON.parse(gunzipSync(readFileSync('public/audit/lidar.json.gz')))
-  assert.equal(Object.keys(low).length, data.summary.shallow)
+  const heights = { ...low, ...Object.fromEntries(Object.entries(yardRoofs).map(([id, r]) => [id, r.height])) }
+  assert.equal(Object.values(heights).filter((h) => h <= 2).length, data.summary.shallow)
   for (const [id, tile, height] of [
     ['0174227', '-36_17', 1.85],
     ['0172628', '-37_18', 1.95],
@@ -21,10 +22,12 @@ test('The survey measures the same low roofs as the game on 44th, 45th and 47th 
     ['0176155', '-37_18', 1.53],
     ['0173896', '-38_18', 1.84],
     ['0176132', '-36_18', 1.70],
+    ['0176169', '-36_15', 2.00],
+    ['0173389', '-37_15', 2.44],
   ]) {
     const { base } = JSON.parse(readFileSync('public/world/' + tile + '.json')).b.find((b) => b.id === id)
     const [, median, , delta] = elevation[id]
-    assert.equal(low[id], height)
+    assert.equal(heights[id], height)
     assert.ok(Math.abs(delta - (base + height - median)) < 0.011, id)
   }
 })

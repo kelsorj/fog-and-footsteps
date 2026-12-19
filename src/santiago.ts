@@ -1,3 +1,4 @@
+import { santiagoHouses } from './santiagoHouses'
 import { type Batch, type Building, type Point, Wall, roof } from './geometry'
 import { arch, ivory, slate, windowPane } from './houseDetails'
 
@@ -211,4 +212,5 @@ export function santiagoBuilding(b: Batch, lot: Building, near: boolean) {
     case '0046588':
       if (x === -6640.24 && lot.p.length === 12) return pair(b, lot, near, false)
   }
+  return santiagoHouses(b, lot, near)
 }
