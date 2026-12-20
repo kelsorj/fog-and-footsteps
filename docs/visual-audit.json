@@ -290535,7 +290535,12 @@
       "photo": "4a69bb69837ca44649672979ca710bbf3552a8eea55a7819511ac46a6a76757e",
       "model": "5b46615a3f444ec80277e3d7bdc854317c4fc49f78810515d729f0ec6517024b",
       "finding": "mismatch",
-      "note": "Open purple parking decks with yellow stair runs and a projecting tower are closed brown apartment walls in game."
+      "note": "Open purple parking decks with yellow stair runs and a projecting tower are closed brown apartment walls in game.",
+      "recheck": {
+        "revision": "state-drive-v1",
+        "model": "dc7c47c018d4cd0d318120bf7fe773c197ae6bd0e59419f2816e2607debfe0da",
+        "note": "The purple tower, exposed yellow stairs, rails and open decks now show. The matching photo is tilted and cropped. Sparse planting and the unpainted curb still differ."
+      }
     },
     {
       "id": "0001855",
@@ -290941,7 +290946,12 @@
       "photo": "df8dac3661122b71a5ad0bae1211f50dbb14970245d102a6f4cafb1f56b6b9bc",
       "model": "d7aec08c3c4fea3624f76693ac45712326a27d8ec6e1c93601a891891d2076fb",
       "finding": "mismatch",
-      "note": "The exit beneath two visible deck edges and the open parking beside it are blocked by a wall and unmarked ground."
+      "note": "The exit beneath two visible deck edges and the open parking beside it are blocked by a wall and unmarked ground.",
+      "recheck": {
+        "revision": "state-drive-v1",
+        "model": "beab6b804508e18a7eaf21ff2468e667e34954491327989d655f8b2ec87362a4",
+        "note": "The model now has an open driveway under a pale beam, an exit sign and a lamp beside parking. The striped buffer, red curb, trees and grade still differ."
+      }
     },
     {
       "id": "0001390",

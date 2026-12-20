@@ -99,5 +99,6 @@
   "0000557": { "street": "Noriega", "x": -7554.07, "vertices": 6, "height": 11.44, "overview": 7.27 },
   "0000965": { "street": "Rivera", "x": -8331.13, "vertices": 8, "height": 3.34, "overview": 3.19 },
   "0001106": { "street": "Lawton", "x": -8383.46, "vertices": 21, "height": 38.21, "overview": 20.1 },
-  "0004908": { "street": "Lawton", "x": -8431.11, "vertices": 24, "height": 13.59, "overview": 12.69 }
+  "0004908": { "street": "Lawton", "x": -8431.11, "vertices": 24, "height": 13.59, "overview": 12.69 },
+  "0000034": { "street": "State", "x": -7341.29, "vertices": 32, "height": 20.11, "overview": 13.67 }
 }

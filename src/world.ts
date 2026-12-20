@@ -161,6 +161,7 @@ import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
 import { clearStreetLot, roadsideCover } from './roadsideSites'
 import { holyName, holyNameCanopies } from './holyName'
+import { stateDriveCuts, garageDrive, garageGrade, garageLanding, stateGarage } from './stateDrive'
 import { courtDrives, courtGround, ignatius, tennisLanding } from './ignatius'
 import { marketDrives, marketPaving, noriegaMarket } from './noriegaMarket'
 import { sunsetHall } from './sunsetHall'
@@ -265,6 +266,7 @@ export class Relief extends Elevation {
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
+    if (x > -7495 && x < -7341 && z > 6308 && z < 6465) return garageGrade(x, z, h)
     if (x > -8490 && x < -8410 && z > 3210 && z < 3245) return libraryGrade(x, z, h)
     if (this.parkway && x > -4690 && x < -3645 && z > -1910 && z < -1710)
       return this.parkway.grade(x, z, h)
@@ -362,6 +364,7 @@ function groundTexture(
   if ((x === -6750 || x === -6500) && z === 3250) ortegaPaving(g)
   if ((x === -7250 || x === -7000) && z === 3000) noriegaPaving(g)
   if (x === -7750 && z === 3000) marketPaving(g)
+  if ((x === -7500 || x === -7750) && z === 6250) garageDrive(g)
   if (x === -8500 && z === 3000) libraryPaving(g)
   if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
@@ -592,6 +595,7 @@ function architecture(
         roadsideCover(batch, item, near) ??
         holyName(batch, item, near,
           near && (id === '0001106' || id === '0004908') ? { walker: world, colliders: entry.colliders } : undefined) ??
+        stateGarage(batch, item, near, entry.owned, near && id === '0000034' ? { walker: world, colliders: entry.colliders, trees: urbanTrees } : undefined) ??
         ignatius(batch, item, near, entry.owned, near && id === '0000965' ? { walker: world, colliders: entry.colliders } : undefined) ??
         noriegaMarket(batch, item, near, entry.owned, near && id === '0000557' ? { walker: world, colliders: entry.colliders } : undefined) ??
         sunsetHall(batch, item, near, entry.owned) ??
@@ -1228,6 +1232,7 @@ export class CityWorld {
       promenade(x, z, height) ??
       hydeDeck(x, z, height) ??
       hallStepHeight(x, z) ??
+      garageLanding(x, z, height) ??
       cathedralFloor(x, z) ??
       plazaHeight(x, z) ??
       terraceHeight(x, z) ??
@@ -1432,6 +1437,7 @@ export class CityWorld {
         if (x === -3000 && z === 1250) cut([-2879.85, 1266.79], [-2863.21, 1266.79], 1.3)
         if (x === -250 && z === 6000)
           rankinDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
+        if ((x === -7500 || x === -7750) && z === 6250) stateDriveCuts(cut)
         if (x === -8500 && z === 3750) courtDrives(cut)
         if (x === -7750 && z === 3000) marketDrives(cut)
         if (x === -8750 && z === 2500) lawtonCuts(cut)
@@ -1804,12 +1810,14 @@ export class CityWorld {
       !this.land.submerged(a, b) &&
       !onSupport(a, b) &&
       !walls.some((w) => !coveredPassage(w.id) && contains(w.p, a, b) &&
-        !fultonOpening(w, a, b) && !(w.id === '0000965' && tennisLanding(a, b) !== undefined))
+        !fultonOpening(w, a, b) && !(w.id === '0000034' && garageLanding(a, b) !== undefined) &&
+        !(w.id === '0000965' && tennisLanding(a, b) !== undefined))
     if (
       !exact && !this.highway.road(x, z) &&
       // Preserve field-side review positions. Snapping to 39th hides both stands.
       facing !== '0004970' && facing !== '0011788' &&
       !atKezar(x, z) &&
+      garageLanding(x, z) === undefined &&
       tennisLanding(x, z) === undefined &&
       harborDeck(x, z, this.terrain) === undefined &&
       workingHeight(x, z) === undefined &&
