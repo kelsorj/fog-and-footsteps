@@ -113,7 +113,7 @@ function baconReturn(w: Wall, lot: Building, h: Home, floor: number, top: number
 
 // Tile caps cover the angled bay windows, while the neighboring shingle
 // canopy spans both railings. Keep the metalwork below the upper sill.
-function cap(w: Wall, u: number, span: number, top: number, tile: number, near: boolean) {
+export function tileCap(w: Wall, u: number, span: number, top: number, tile: number, near: boolean) {
   const lo = u - span / 2, hi = u + span / 2
   const left = w.pt(lo, top - 0.71, 0.21), right = w.pt(hi, top - 0.71, 0.21)
   const a = w.pt(lo + 0.25, top, -0.33), c = w.pt(hi - 0.25, top, -0.33)
@@ -136,14 +136,14 @@ function upper(w: Wall, id: string, h: Home, floor: number, top: number, parts: 
       const f = faces[k]
       windowPane(f, f.len / 2, top - 2.47, f.len - 0.15, 1.51, k === 2 ? 3 : 1, 0, brown)
     }
-    cap(faces[2], faces[2].len / 2, 3.53, top, h.trim, near)
+    tileCap(faces[2], faces[2].len / 2, 3.53, top, h.trim, near)
     if (!pink) windowPane(w, 1.91, top - 2.47, 1.42, 1.51, 2, 0, brown)
     if (near) for (let i = 1; i < 15; i++) w.ledge(0xb9afa4, span / 2, floor + i * 0.19, span, 0.015, 0.02, 0.012)
     return
   }
   const rails = id === '0055268', olive = id === '0110084'
   const f = projection(w, parts, span / 2, span - 0.04, floor, top - (rails ? 0.57 : 0.02), h.paint)
-  if (rails) cap(f, f.len / 2, f.len, top, h.trim, near)
+  if (rails) tileCap(f, f.len / 2, f.len, top, h.trim, near)
   else {
     const color = id === '0061243' || id === '0069243' || id === '0074261' ? h.trim
       : id === '0074005' ? 0xf1d388 : olive ? 0x686354 : ivory

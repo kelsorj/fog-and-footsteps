@@ -12,6 +12,7 @@ import { bayviewFronts } from './bayviewFronts'
 import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
+import { balconyHome, balconyDrives } from './universityBalconies'
 import { baconCornerHome, baconCornerDrives, vacantUniversityLot, universityFence } from './universityNorth'
 import { southHome } from './universitySouth'
 import { terraceHome, universityBarrier } from './universityTerrace'
@@ -348,6 +349,7 @@ function groundTexture(
   if (x === -8750 && z === 2500) lawtonCourt(g)
   if (x === -7000 && z === 5500) gableYards(g, block.b)
   const garageDrives = x === -7000 && (z === 4750 || z === 5500) ? gableDrives
+    : x === -1750 && z === 7000 ? balconyDrives
     : x === -1750 && z === 7250 ? baconCornerDrives
     : x === -1500 && (z === 7500 || z === 7750) ? universityDrives
     : x === -2250 && (z === 7000 || z === 7250) ? harvardDrives
@@ -647,6 +649,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        balconyHome(batch, item, near) ??
         baconCornerHome(batch, item, near) ??
         southHome(batch, item, near) ??
         terraceHome(batch, item, near,

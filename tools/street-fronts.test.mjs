@@ -14,6 +14,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   t.after(() => server.close())
   const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { balconyHome, balconyDrives } = await server.ssrLoadModule('/src/universityBalconies.ts')
   const { baconCornerHome, baconCornerDrives, vacantUniversityLot, universityFence } =
     await server.ssrLoadModule('/src/universityNorth.ts')
   const { southHome } = await server.ssrLoadModule('/src/universitySouth.ts')
@@ -40,6 +41,13 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   const fence = universityFence(new Batch(terrain, {}), true)
   assert.ok(contains(fence.p, -1540.415, 7357.685))
   assert.deepEqual(fence, universityFence(new Batch(terrain, {}), false))
+  const balconyAprons = []
+  balconyDrives(read('-7_28').b, (at, curb, width, cut) => {
+    assert.ok(width >= 5 && !cut)
+    assert.ok(Math.hypot(at[0] - curb[0], at[1] - curb[1]) < 8)
+    balconyAprons.push(curb)
+  })
+  assert.equal(balconyAprons.length, 6)
   const nearBacon = []
   baconCornerDrives(north, (at, curb, width, cut) => {
     assert.ok(width > 3 && !cut)
@@ -93,6 +101,13 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   assert.deepEqual(aprons.filter((a) => a.cut).map((a) => a.curb), [[-2074.03, 7363]])
   for (const [tile, id, top] of [
     ...harvard,
+    ['-7_28', '0038713', 63.1],
+    ['-7_28', '0032298', 61.13],
+    ['-7_28', '0026551', 61.2],
+    ['-7_28', '0040026', 61.36],
+    ['-7_28', '0055544', 61.41],
+    ['-7_28', '0056020', 61.65],
+    ['-7_28', '0059514', 63.21],
     ['-7_29', '0067541', 63.79],
     ['-7_29', '0110293', 63.35],
     ['-7_29', '0110084', 63.29],
@@ -224,7 +239,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
-        baconCornerHome(b, item, near) ?? southHome(b, item, near) ?? terraceHome(b, item, near) ?? universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
+        balconyHome(b, item, near) ?? baconCornerHome(b, item, near) ?? southHome(b, item, near) ?? terraceHome(b, item, near) ?? universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
         miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
         missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, []) ?? westernFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
