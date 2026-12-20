@@ -2,17 +2,9 @@ import type { MeshLambertMaterial } from 'three'
 import { Wall, type Batch, type Building } from './geometry'
 import { arch, iron, ivory, panel, ridge, roundel, shell, volume, windowPane, type Part } from './houseDetails'
 import { entry, shopWindow } from './judahShops'
-import { portalSteps, type Access } from './portalSteps'
+import type { Access } from './portalSteps'
 import { recordProfile } from './surveyLevels'
-import { block, sign } from './surveyDetails'
-
-// The landing needs a solid top but no wall collider across the last riser.
-function stoop(w: Wall, u: number, width: number, floor: number, run: number, near: boolean,
-  access: Access | undefined, color: number) {
-  w.ledge(color, u, floor - 1, width, 2, 1.1, 0.55)
-  if (access) access.colliders.push(access.walker.box(...w.pt(u, floor - 0.1, 0.55), width, 0.2, 1.1, w.yaw))
-  portalSteps(panel(w, u - width / 2, u + width / 2, 1.1), floor, run, near, access, [], color)
-}
+import { block, sign, stoop } from './surveyDetails'
 
 function church(b: Batch, lot: Building, near: boolean, access?: Access) {
   const w = new Wall(b, ...lot.p[4], ...lot.p[5])

@@ -7,6 +7,7 @@ import { griffithGround } from './griffith'
 import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
+import { westernFronts } from './westernFronts'
 import { bayviewFronts } from './bayviewFronts'
 import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
@@ -627,6 +628,9 @@ function architecture(
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
         streetFronts(batch, item, near) ??
+        westernFronts(batch, item, near, entry.owned,
+          near && (id === '0001578' || id === '0006969' || id === '0009941' || id === '0028114' || id === '0036192')
+            ? { walker: world, colliders: entry.colliders } : undefined) ??
         bayviewFronts(batch, item, near, entry.owned,
           near && id === '0007576' ? { walker: world, colliders: entry.colliders } : undefined) ??
         missionFronts(batch, item, near, entry.owned,
@@ -1307,6 +1311,9 @@ export class CityWorld {
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' ? trees.map(irvingTree)
               : key === '-31_3' || key === '-32_3' || key === '-33_3' ? trees.map(cabrilloTree)
+              // Move the trunk opposite the rose window to the right of the steps.
+              : key === '-27_19' ? trees.map(([x, z]): Point =>
+                x === -6519.8 && z === 4865.5 ? [-6517.4, 4860.9] : [x, z])
               // The two Milton trunks sit along the curb between driveways, clear of both stairs.
               : key === '-12_24' ? trees.map(([x, z]): Point =>
                 x === -2776.4 && z === 6093.3 ? [-2779.3, 6090.9]
@@ -1321,6 +1328,10 @@ export class CityWorld {
                 santiagoTree(key, x, z) &&
                 !balboaPlanter(x, z) &&
                 riveraTree(x, z) &&
+                // The 2024 church and rectory views show parking along the curb.
+                // Their garden hedges and clipped trees are in westernFronts.
+                !(key === '-26_19' && x >= -6499.9 && x <= -6490.3 && z >= 4750.6 && z <= 4833.3) &&
+                !(key === '-27_19' && x >= -6501 && x <= -6500.2 && z >= 4839 && z <= 4851.8) &&
                 // Clear the driveway and the pair of tiled bays at 0038305.
                 !(x === 329.9 && z === 6359.1) &&
                 // The sidewalk opens in front of the Clipper steps above the tree row.

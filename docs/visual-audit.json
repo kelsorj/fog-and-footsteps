@@ -296912,7 +296912,12 @@
       "photo": "b543df4e57bb5d7bcd280b6f5cb8d97049a6ac5c8759e50dbdf11139d2e87563",
       "model": "b2aecbd6aa9967bc94d4ae791cd5e00ffc2adcfb1112d5ec595f0d9ce48b0ff2",
       "finding": "mismatch",
-      "note": "The tall pink tower, sloping blue church facade and covered approach are missing from the brown apartment row."
+      "note": "The tall pink tower, sloping blue church facade and covered approach are missing from the brown apartment row.",
+      "recheck": {
+        "model": "e9e4012578dc04f66cf71aeeebbb74819ec813eb6787c9252c74af9d96f6fc4e",
+        "revision": "western-fronts",
+        "note": "Blue sanctuary, rose tower, shallow canopy and yellow wing now appear. Artwork, ramp rails and banner are missing."
+      }
     },
     {
       "id": "0174928",
@@ -297159,7 +297164,12 @@
       "photo": "3113556001d3cbe7325326dbb89354a39d628560c7afbe910a871f237386f3bf",
       "model": "c3df9ee847199bbd194e0a1314cd1f055c94eecc7513f7f607d0e889b60f781b",
       "finding": "mismatch",
-      "note": "The white facade with a left garage, row of five narrow windows and tall right approach steps is modeled with several ground level doors."
+      "note": "The white facade with a left garage, row of five narrow windows and tall right approach steps is modeled with several ground level doors.",
+      "recheck": {
+        "model": "8ae1852545e95e9a3fa6ac7b40348fac6ed4174e07d08348a5b7259efa5e9f72",
+        "revision": "western-fronts",
+        "note": "The stair reaches the porch beside five vertical windows above a garage. The door projects forward and the driveway and trim differ."
+      }
     },
     {
       "id": "0155421",
@@ -297211,7 +297221,12 @@
       "photo": "a280948a6b10800aa827e549d8a4e19c9574b27e859811ff43df9eb5e7b51d98",
       "model": "36a52a0de0bbd0d01a099d01fc904de5ef638c837a855478234196cf66ca0f5b",
       "finding": "mismatch",
-      "note": "Arched lower windows, tall recessed entry, stone surround and raised steps are replaced by straight storefront glazing."
+      "note": "Arched lower windows, tall recessed entry, stone surround and raised steps are replaced by straight storefront glazing.",
+      "recheck": {
+        "model": "22ef0163206b18aaebfc02910edb7262035718a3c7c2e03b58f4e4bc6a8703ce",
+        "revision": "western-fronts",
+        "note": "Three levels and an arched entry above the steps, flanked by divided arched windows. The carving is simplified and the side connection is absent."
+      }
     },
     {
       "id": "0107011",
@@ -297250,7 +297265,12 @@
       "photo": "a2effca30f484bc1ad2e67e0153c348d680020287f6b9910202700ed1f4e4a48",
       "model": "3d4ae980caddb1d529b89fd7a7e924e5585bceb50534632b0bba82b2d17f021a",
       "finding": "mismatch",
-      "note": "A prominent church bell tower and repeating cream arches with tall windows are replaced with a flat row of office windows and shop glazing."
+      "note": "A prominent church bell tower and repeating cream arches with tall windows are replaced with a flat row of office windows and shop glazing.",
+      "recheck": {
+        "model": "9afc4ebfa1ff143314c3b3db44d95db9a9755369f980e4af77520efd8a71505e",
+        "revision": "western-fronts",
+        "note": "Bell stage, arched bays, tall windows and side entrance now appear. The stone surround, planting, parking apron and upper window proportions differ."
+      }
     },
     {
       "id": "0006969",
@@ -297263,7 +297283,12 @@
       "photo": "ded5e21723876c3f37d8949460e244cd7d8fa1f8e74618bcaf9d6510946fe3f6",
       "model": "6bf3e573724ca59feb27ccbb5c73b09050f76ab6ddee873d4f40edefac6dffcf",
       "finding": "mismatch",
-      "note": "The red hipped roof over a two-story wing and lower arcade beside the church is replaced by a three-story commercial block."
+      "note": "The red hipped roof over a two-story wing and lower arcade beside the church is replaced by a three-story commercial block.",
+      "recheck": {
+        "model": "d971f0dc84392df09cb57fdd73fca9f24d2f32e9e6d54f607d91805076b1f6bd",
+        "revision": "western-fronts",
+        "note": "Two roof levels, chimney, upper window pair and lower arches are visible. The trim and entry depth differ and some planting is too high."
+      }
     },
     {
       "id": "0004230",
@@ -297354,7 +297379,12 @@
       "photo": "858116bada5ef0e1e1cf0a31597402419c50dc961eee9820ef69b66a1afe332b",
       "model": "55224c0f191af31d08c21d01dd487d74e0984e3dbda257f57c42e8fdff613cf5",
       "finding": "mismatch",
-      "note": "The cream gable, central arch, attached left garage and picket fence are missing from the plain brown one-story box."
+      "note": "The cream gable, central arch, attached left garage and picket fence are missing from the plain brown one-story box.",
+      "recheck": {
+        "model": "1ca62a2cc01921f96b7d869877f61eaa263b8753d26cf2b7e4419e24f22196d2",
+        "revision": "western-fronts",
+        "note": "The gable, porch arch, garage and part of the white picket fence are visible. The house fills more of the frame and the driveway differs."
+      }
     },
     {
       "id": "0058045",
@@ -297420,6 +297450,114 @@
       "model": "eafe9761a50dc6abe7397f04acf9181d41ad5dde018a5ef69eab82075d9d18ed",
       "finding": "obscured",
       "note": "The fence and mature tree canopy leave no clear elevation behind the parked car."
+    },
+    {
+      "id": "0001578",
+      "segment": "770000",
+      "baseline": "be7bdc513dbc9bc85c5f6e3e359a17a1053e0079",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "70dfdf62ac7dbf3e433aead7849e07c606c51b4d102e3962430d95fe9db3cc92",
+      "yaw": -1.7626694,
+      "photo": "b9da6bb619345600b45d3a5b548ea53b9072c63d12ef4c142921fb71ffba80d2",
+      "model": "1a28ca5a9b4a5a2b39a71555d9909fa330c14621035a0c09cee20e715f8ff0e5",
+      "finding": "mismatch",
+      "note": "Broad front steps, an arched surround and a large rose window are replaced by a featureless grid of apartment windows.",
+      "recheck": {
+        "model": "3c472fc461ea4ee15e5c7fe80b7785909ad65c36f96db2ed636833c24ec36fef",
+        "revision": "western-fronts",
+        "note": "The circular window, arched entrance, raised planting and steps appear. The ornamental carving and stair landings differ. Left garden and side entry remain incomplete."
+      }
+    },
+    {
+      "id": "0006969",
+      "segment": "770000",
+      "baseline": "be7bdc513dbc9bc85c5f6e3e359a17a1053e0079",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "979f912970b49ca3413177d9c01d24275315d680be859f4563882ba8a58ed7e7",
+      "yaw": 2.3673559,
+      "photo": "e0762499cdab95fc673d86b2b68306ae9cee1a54d640776223aadab71c1976d6",
+      "model": "b319785aac5fc5a8213a7b7e448dde177d1f342ef6c9436b976ce1e8ce484c5f",
+      "finding": "mismatch",
+      "note": "The distant bell tower and tile roofline are missing. Trees obscure much of the nearer facade.",
+      "recheck": {
+        "model": "91149cdf423cb92302f23f6fc5ebca25727784f1d6651031e7038ac6f8593be8",
+        "revision": "western-fronts",
+        "note": "Stepped red roofs, tall bell stage and lower arched windows are visible. The boundary wall and metal gate are missing."
+      }
+    },
+    {
+      "id": "0009941",
+      "segment": "847000",
+      "baseline": "be7bdc513dbc9bc85c5f6e3e359a17a1053e0079",
+      "angle": 1,
+      "date": "2024-09-11",
+      "source": "d81b321a595180c7d27ac7bc33168705f8148ee111d4774243ebff370f4d478b",
+      "yaw": 0.6952218,
+      "photo": "5e4c2ccf535d5b86c0d286dccd0007d9d65888ad69dd9f685cae03533f04fb1a",
+      "model": "6eb922f3859ab5fb198c3e3da9128be44d52384d66c7ccc60dc7a3e13bb43e47",
+      "finding": "mismatch",
+      "note": "The side angle shows a carved pediment and stair under an arch in place of the continuous storefront.",
+      "recheck": {
+        "model": "16d040f57b520f3bbe45479e9284e9c1ed851c49878092081321aa03d808a51f",
+        "revision": "western-fronts",
+        "note": "The pediment, divided windows and approach now appear in the oblique view. The adjacent passage and handrails are missing."
+      }
+    },
+    {
+      "id": "0028114",
+      "segment": "6975000",
+      "baseline": "be7bdc513dbc9bc85c5f6e3e359a17a1053e0079",
+      "angle": 1,
+      "date": "2016-09-19",
+      "source": "d66edf2f067838a8e9f2892ce140fac0f3f5d7c0af4bac2653ab097d3c9f0520",
+      "yaw": -1.4105114,
+      "photo": "3efe93ca26e3e43febbb6c9ce6d748038deea9186d694801fe347b168e7f8267",
+      "model": "9fbdbde978ea793dbf8288ef83a602a88b2dc6d8bb6a621ca210f8dbc84292a4",
+      "finding": "mismatch",
+      "note": "The older view shows an end gable, garage, planted setback and arched entry where the game shows a flat roof and straight windows.",
+      "recheck": {
+        "model": "02a409fa38f4dd0ba0a9cc19170e7832e076bd18dffbfda9d52f4dda8fa38e8b",
+        "revision": "western-fronts",
+        "note": "The fence, gate opening and different roof heights are clear. This 2016 view predates the fence in the newer photo. The garage and garden placement differ."
+      }
+    },
+    {
+      "id": "0036192",
+      "segment": "4064000",
+      "baseline": "be7bdc513dbc9bc85c5f6e3e359a17a1053e0079",
+      "angle": 1,
+      "date": "2026-10-07",
+      "source": "ab99186c0d3c33685b84d47b49262d758e49846ad739f95634dd9f4465fdc9ee",
+      "yaw": -1.8192382,
+      "photo": "043eab96a153df067454089ae01b570fed8311ebe427a72b91b199c353b66bb3",
+      "model": "b284b11bd295a35ed788cac126f70084fbcab1922841a6a6fac40134e7938747",
+      "finding": "mismatch",
+      "note": "An oblique view shows a white upper floor over a garage, an exterior staircase and a dark porch at the top. No raised entrance in the game.",
+      "recheck": {
+        "model": "2d9dafc2c17107f152ed1f709f26d8b754bbbebf1d9bc598de3bcd662c5018bc",
+        "revision": "western-fronts",
+        "note": "The upper window row, garage and elevated porch are visible from the side. The driveway slope and entry projection differ."
+      }
+    },
+    {
+      "id": "0003170",
+      "segment": "10615201",
+      "baseline": "be7bdc513dbc9bc85c5f6e3e359a17a1053e0079",
+      "angle": 1,
+      "date": "2024-09-10",
+      "source": "354b4b952cf00c888f01a66a0ad81eb7b91edd9e1bdbd8ffb7355ff910106916",
+      "yaw": -1.0412435,
+      "photo": "a5d5a52b3c70a74c1023a41f335c4bacba10886d269d0729f373fce52c913a37",
+      "model": "5fdb4d90a9d57e2d717665d1cfa210420b4a249747de739732c9857362f21eec",
+      "finding": "mismatch",
+      "note": "The street end has a purple gable and tall belfry beside it. The game shows a low brown residential building.",
+      "recheck": {
+        "model": "0f05ed1df8ab152dd7dc531212f7082ad287e4694e0106c596e5cd30d053cff8",
+        "revision": "western-fronts",
+        "note": "The sign, pink columns, purple walls and tower appear. Glazing next to the tower, louvers and landscaping differ."
+      }
     }
   ]
 }

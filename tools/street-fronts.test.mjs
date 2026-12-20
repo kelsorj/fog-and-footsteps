@@ -14,6 +14,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   t.after(() => server.close())
   const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { westernFronts } = await server.ssrLoadModule('/src/westernFronts.ts')
   const { bayviewFronts } = await server.ssrLoadModule('/src/bayviewFronts.ts')
   const { missionFronts } = await server.ssrLoadModule('/src/missionFronts.ts')
   const { noeFronts } = await server.ssrLoadModule('/src/noeFronts.ts')
@@ -56,6 +57,12 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     ['-12_24', '0148473', 64.92],
     ['-12_24', '0144689', 64.22],
     ['-12_24', '0143485', 64.77],
+    ['-27_19', '0001578', 139.79],
+    ['-27_19', '0006969', 115.47],
+    ['-27_18', '0009941', 112.44],
+    ['-24_27', '0028114', 91.94],
+    ['-23_19', '0036192', 118.54],
+    ['-19_18', '0003170', 201.96],
     ['1_24', '0000745', 31.92],
     ['1_25', '0007576', 29.32],
     ['1_25', '0038305', 35.06],
@@ -83,7 +90,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
         mansellHome(b, item, near) ?? miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
-        missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, [])
+        missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, []) ?? westernFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
       assert.equal(build({ ...lot, p: [[0, 0], ...lot.p.slice(1)] }), undefined)
       const sections = build(lot)
@@ -109,6 +116,20 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
       if (id === '0114823') {
         check(3, 2, 0.4, 108.27)
         check(3, 3, 3, 112.61)
+      }
+      if (id === '0001578') {
+        check(14, -2.82, -1.67, 139.79)
+        check(14, 6, 10, 123.05)
+        check(14, 38, -3, 107.77)
+      }
+      if (id === '0003170') {
+        check(18, -7.09, 0.115, 201.96)
+        check(18, 6, 6.32, 192.58)
+        check(18, 6, -1.1, 184.92)
+      }
+      if (id === '0028114') {
+        check(6, 11.52, 4, 91.94)
+        check(6, 9.29, -4.83, lot.base)
       }
       if (id === '0000745') {
         check(25, 1, 1.49, 31.92)

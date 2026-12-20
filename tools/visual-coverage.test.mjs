@@ -38,6 +38,8 @@ test('Alternate views, paired rechecks and aerial overlap count once per buildin
   })
   assert.equal(result.groups[0].usable, 2)
   assert.equal(result.groups[1].remaining, 1)
+  assert.match(report(result), /1 still awaiting comparison/)
+  assert.match(report(result), /Citywide [|] 5 [|] 4 [|] 80.00% [|] 1 [|] 2 [|] 1 [|] 1 [|] 1 [|] 1 [|] 3 [|]/)
 })
 
 test('Reject unknown sites, duplicate assignments or comparisons, and missing evidence', () => {

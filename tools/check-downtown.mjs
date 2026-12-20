@@ -956,6 +956,12 @@ async function checkHouseSteps(page) {
     const routes = []
     for (const [x, z, vx, vz, u, v, ux, uz, travel, floor] of [
       [-3253.4, 4344.96, 6.09, 0.48, 4.3, 3.9, 0, -1, 3.2, 109.2],
+      // The church, both adjoining wings and two raised porches west of Twin Peaks.
+      [-6533.25, 4852.8, 19.81, 2.05, 9.96, 6.42, 0, -1, 5.71, 103.29],
+      [-6501.92, 4782.85, 3.03, -30.15, 7.22, 2.98, 0, -1, 2.32, 103.4],
+      [-6564.22, 4723.89, -3.18, 29.44, 14.81, 3.33, 0, -1, 2.69, 98.38],
+      [-5998.13, 6933.49, 15.04, 3.21, 9.29, 5.51, 0, -1, 4.87, 87.11],
+      [-5739.31, 4804.4, 1.32, -1.57, 1.02, 4.84, 0, -1, 4.18, 115.43],
       // The Bayview church steps run along the recessed right side of the facade.
       [355.01, 6299.17, -4.73, -4.52, 6.25, 1.43, -1, 0, 5.25, 21.68],
       // Cesar Chavez church and three separate workshop entrances on Potrero.
@@ -1005,5 +1011,5 @@ async function checkHouseSteps(page) {
     else assert.ok(r.climb > 2.25 && r.climb < 2.95, JSON.stringify(r))
     assert.ok(Math.abs(r.out) < 0.2 && Math.abs(r.drop) < 0.18, JSON.stringify(r))
   }
-  console.log(`Both directions of ${routes.length} Bayview, Mission, Clipper, Jersey, Milton, Bosworth, Irving and 21st stair flights passed.`)
+  console.log(`Both directions of ${routes.length} surveyed stair flights passed.`)
 }

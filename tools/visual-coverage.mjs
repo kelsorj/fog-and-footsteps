@@ -116,7 +116,7 @@ export function report({ total, groups, screen }) {
       fmt(g.total),
       fmt(g.compared),
       percent(g.compared, g.total),
-      ...[g.remaining, g.usable, g.mismatch, g.partial, g.obscured, g.overheadOnly].map(fmt),
+      ...[g.remaining, g.usable, g.mismatch, g.partial, g.obscured, g.overheadOnly, g.revisited].map(fmt),
     ].join(' | ') +
     ' |'
   return [
@@ -128,22 +128,22 @@ export function report({ total, groups, screen }) {
       fmt(total.total) +
       ' buildings (' +
       percent(total.compared, total.total) +
-      ')** have a recorded comparison. ' +
-      fmt(total.remaining) +
-      ' still lack an individual visual check. Street photos show usable detail for ' +
-      fmt(total.usable) +
-      ' buildings (' +
-      percent(total.usable, total.total) +
-      ').',
+      ')** have a first visual comparison.' +
+      (total.remaining ? ' The inventory includes ' + fmt(total.remaining) + ' still awaiting comparison.' : ''),
     '',
-    'A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).',
+    'Street photos show usable detail for **' + fmt(total.usable) + ' buildings (' +
+      percent(total.usable, total.total) + ')**. The remaining comparisons cover ' +
+      fmt(total.overheadOnly) + ' buildings seen only from above and ' + fmt(total.obscured) +
+      ' with blocked or misaligned street views.',
+    '',
+    'These logs record observations and rechecks. No entry certifies all five checks for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. See the [survey methods and corrections](city-survey.md).',
     '',
     '- **Usable street** counts buildings with a visible difference or a partial assessment. A difference takes priority across all angles. A later correction keeps the original finding.',
     '- **Blocked** means the street views were obscured or misaligned. These sites can also have aerial evidence. **Overhead only** counts buildings without a street comparison. Roof views cannot confirm the facade.',
-    '- **Compared** adds usable street, blocked and overhead only. Each footprint belongs to one neighborhood by its assigned street segment. Unity Plaza is excluded.',
+    '- **Compared** adds usable street, blocked and overhead only. Each footprint belongs to one neighborhood by its assigned street segment. Unity Plaza is excluded. **Rechecked** counts distinct buildings with a follow-up comparison.',
     '',
-    '| Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |',
-    '|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|',
+    '| Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only | Rechecked |',
+    '|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|',
     row(total),
     ...groups.map(row),
     '',
