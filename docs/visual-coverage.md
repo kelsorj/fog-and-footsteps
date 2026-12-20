@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**165,033 of 176,347 buildings (93.58%)** have a recorded comparison. 11,314 still lack an individual visual check. Street photos show usable detail for 12,445 buildings (7.06%).
+**176,347 of 176,347 buildings (100.00%)** have a recorded comparison. 0 still lack an individual visual check. Street photos show usable detail for 12,467 buildings (7.07%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 165,033 | 93.58% | 11,314 | 12,445 | 7,985 | 4,460 | 1,588 | 151,000 |
+| Citywide | 176,347 | 176,347 | 100.00% | 0 | 12,467 | 8,005 | 4,462 | 1,614 | 162,266 |
 | Bayview Hunters Point | 11,181 | 11,181 | 100.00% | 0 | 54 | 45 | 9 | 35 | 11,092 |
 | Bernal Heights | 7,050 | 7,050 | 100.00% | 0 | 32 | 22 | 10 | 3 | 7,015 |
 | Castro/Upper Market | 4,937 | 4,937 | 100.00% | 0 | 16 | 12 | 4 | 1 | 4,920 |
@@ -51,10 +51,10 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Treasure Island | 641 | 641 | 100.00% | 0 | 3 | 1 | 2 | 1 | 637 |
 | Twin Peaks | 1,827 | 1,827 | 100.00% | 0 | 33 | 30 | 3 | 1 | 1,793 |
 | Visitacion Valley | 4,584 | 4,584 | 100.00% | 0 | 20 | 13 | 7 | 4 | 4,560 |
-| West of Twin Peaks | 13,757 | 2,443 | 17.76% | 11,314 | 744 | 411 | 333 | 195 | 1,504 |
+| West of Twin Peaks | 13,757 | 13,757 | 100.00% | 0 | 766 | 431 | 335 | 221 | 12,770 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 154,195 buildings have [aerial comparisons](aerial-checks.json), including 3,195 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,197 distinct buildings. They do not increase the coverage count.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 3,243 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,197 distinct buildings. They do not increase the coverage count.
 
 ## Automated roof screening
 
