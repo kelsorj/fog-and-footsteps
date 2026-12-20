@@ -1,6 +1,6 @@
 # Street verification by neighborhood
 
-**63 of 176,347 buildings (0.0357%)** have passed all five street checks. **176,284** still need verification.
+**68 of 176,347 buildings (0.0386%)** have passed all five street checks. **176,279** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
@@ -10,17 +10,17 @@ Verification requires an identifiable, dated street photograph and a matching in
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 63 | 0.0357% | 176,284 | 12,625 | 1,650 | 162,009 | 0 |
+| Citywide | 176,347 | 68 | 0.0386% | 176,279 | 12,620 | 1,650 | 162,009 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 0 | 0.00% | 7,050 | 32 | 3 | 7,015 | 0 |
-| Castro/Upper Market | 4,937 | 0 | 0.00% | 4,937 | 16 | 1 | 4,920 | 0 |
+| Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
 | Chinatown | 1,046 | 0 | 0.00% | 1,046 | 110 | 2 | 934 | 0 |
 | Excelsior | 10,690 | 12 | 0.11% | 10,678 | 72 | 47 | 10,559 | 0 |
 | Financial District/South Beach | 1,225 | 0 | 0.00% | 1,225 | 22 | 2 | 1,201 | 0 |
 | Glen Park | 3,188 | 0 | 0.00% | 3,188 | 15 | 2 | 3,171 | 0 |
 | Golden Gate Park | 369 | 0 | 0.00% | 369 | 119 | 7 | 243 | 0 |
 | Haight Ashbury | 2,991 | 0 | 0.00% | 2,991 | 12 | 0 | 2,979 | 0 |
-| Hayes Valley | 2,028 | 0 | 0.00% | 2,028 | 61 | 6 | 1,961 | 0 |
+| Hayes Valley | 2,028 | 1 | 0.0493% | 2,027 | 60 | 6 | 1,961 | 0 |
 | Inner Richmond | 4,161 | 0 | 0.00% | 4,161 | 616 | 40 | 3,505 | 0 |
 | Inner Sunset | 7,062 | 0 | 0.00% | 7,062 | 1,162 | 135 | 5,765 | 0 |
 | Japantown | 280 | 0 | 0.00% | 280 | 15 | 1 | 264 | 0 |
@@ -29,7 +29,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Lone Mountain/USF | 2,495 | 0 | 0.00% | 2,495 | 201 | 1 | 2,293 | 0 |
 | Marina | 4,415 | 0 | 0.00% | 4,415 | 19 | 2 | 4,394 | 0 |
 | McLaren Park | 233 | 20 | 8.58% | 213 | 156 | 40 | 17 | 0 |
-| Mission | 8,139 | 0 | 0.00% | 8,139 | 68 | 15 | 8,056 | 0 |
+| Mission | 8,139 | 1 | 0.0123% | 8,138 | 67 | 15 | 8,056 | 0 |
 | Mission Bay | 420 | 0 | 0.00% | 420 | 7 | 0 | 413 | 0 |
 | Nob Hill | 1,792 | 0 | 0.00% | 1,792 | 13 | 3 | 1,776 | 0 |
 | Noe Valley | 6,356 | 0 | 0.00% | 6,356 | 56 | 14 | 6,286 | 0 |
@@ -40,7 +40,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Outside neighborhood polygons | 1,459 | 0 | 0.00% | 1,459 | 7 | 4 | 1,448 | 0 |
 | Pacific Heights | 3,276 | 0 | 0.00% | 3,276 | 25 | 2 | 3,249 | 0 |
 | Portola | 4,364 | 31 | 0.71% | 4,333 | 42 | 5 | 4,286 | 0 |
-| Potrero Hill | 3,433 | 0 | 0.00% | 3,433 | 17 | 1 | 3,415 | 0 |
+| Potrero Hill | 3,433 | 1 | 0.0291% | 3,432 | 16 | 1 | 3,415 | 0 |
 | Presidio | 807 | 0 | 0.00% | 807 | 262 | 100 | 445 | 0 |
 | Presidio Heights | 2,219 | 0 | 0.00% | 2,219 | 42 | 1 | 2,176 | 0 |
 | Russian Hill | 2,433 | 0 | 0.00% | 2,433 | 14 | 1 | 2,418 | 0 |
@@ -51,7 +51,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Treasure Island | 641 | 0 | 0.00% | 641 | 3 | 1 | 637 | 0 |
 | Twin Peaks | 1,827 | 0 | 0.00% | 1,827 | 33 | 1 | 1,793 | 0 |
 | Visitacion Valley | 4,584 | 0 | 0.00% | 4,584 | 20 | 4 | 4,560 | 0 |
-| West of Twin Peaks | 13,757 | 0 | 0.00% | 13,757 | 766 | 221 | 12,770 | 0 |
+| West of Twin Peaks | 13,757 | 1 | 0.0073% | 13,756 | 765 | 221 | 12,770 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
 Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 3,500 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,326 distinct buildings across both logs. Repeat visits alone never qualify a site.

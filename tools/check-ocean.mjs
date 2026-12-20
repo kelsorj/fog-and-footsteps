@@ -85,7 +85,8 @@ try {
     assert.ok(batch.surfaces.get('flat').xyz.length > 0)
     for (const surface of batch.surfaces.values()) assert.ok(surface.xyz.every(Number.isFinite), id)
     assert.ok(
-      entries.some((e) => e.id === id && e.recheck?.revision === 'stations-1'),
+      entries.some((e) => e.id === id && e.recheck?.revision === 'stations-2' &&
+        e.recheck.previous?.revision === 'stations-1' && e.recheck.previous.model !== e.recheck.model),
       id,
     )
   }

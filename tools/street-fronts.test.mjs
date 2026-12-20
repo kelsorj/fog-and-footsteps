@@ -36,6 +36,57 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
+  const { engine24, stationReturn, engineDrives } = await server.ssrLoadModule('/src/fireStations.ts')
+  // Stations 11 and 39 front the next tile. The pier drive crosses a tile seam.
+  const engineAprons = new Map()
+  const collect = (a, b, width) => {
+    assert.ok(width > 4 && width < 21)
+    assert.ok(Math.hypot(a[0] - b[0], a[1] - b[1]) < 26)
+    engineAprons.set(a.join(), [a, b, width])
+  }
+  const sources = JSON.parse(readFileSync('public/audit/fire-stations.json'))
+  for (const { tile } of sources.stations) {
+    const [x, z] = tile.split('_').map(Number)
+    for (let dx = -1; dx <= 1; dx++)
+      for (let dz = -1; dz <= 1; dz++) engineDrives(250 * (x + dx), 250 * (z + dz), collect)
+  }
+  assert.equal(engineAprons.size, 26)
+  for (const [a, b, width] of engineAprons.values()) {
+    for (const [x, z] of [a, b]) {
+      let found = false
+      engineDrives(Math.floor(x / 250) * 250, Math.floor(z / 250) * 250, (p, q, span) => {
+        if (p === a && q === b && span === width) found = true
+      })
+      assert.ok(found, a.join())
+    }
+  }
+  const station = read('-14_15').b.find(lot => lot.id === '0008156')
+  const block = new Batch(terrain, {})
+  assert.equal(engine24(block, { ...station, p: station.p.slice(1) }, [], false), undefined)
+  const [hall, annex] = engine24(block, station, [], false)
+  const area = p => Math.abs(p.reduce((sum, [x, z], j) => {
+    const [x2, z2] = p[(j + 1) % p.length]
+    return sum + x * z2 - x2 * z
+  }, 0)) / 2
+  assert.ok(Math.abs(area(hall.p) + area(annex.p) - area(station.p)) < 0.01)
+  assert.ok(hall.top > annex.top + 1.5)
+  assert.equal(measuredRoof(station, -3450, 3818), hall.top)
+  assert.equal(measuredRoof(station, -3450, 3825), annex.top)
+  for (const [tile, id, side] of [
+    ['-29_24', '0005268', 3],
+    ['-20_15', '0005468', 1],
+    ['-12_5', '0007777', 3],
+    ['-9_23', '0010648', 7],
+    ['-21_20', '0008101', 2],
+    ['-27_15', '0010508', 11],
+  ]) {
+    const lot = read(tile).b.find(b => b.id === id)
+    const wall = new Wall(block, ...lot.p[side], ...lot.p[side + 1])
+    assert.equal(stationReturn(wall, lot, side, lot.base - 2, lot.top), true, id)
+    assert.equal(stationReturn(wall, { ...lot, p: lot.p.slice(1) }, side, lot.base - 2, lot.top), false, id)
+  }
+  for (const surface of block.surfaces.values()) assert.ok(surface.xyz.every(Number.isFinite))
+  for (const group of block.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
   const north = read('-7_29').b
   assert.deepEqual(north.filter(vacantUniversityLot).map(l => l.id).sort(), ['0142068', '0150774'])
   for (const lot of north.filter(vacantUniversityLot)) assert.equal(vacantUniversityLot({ ...lot, p: lot.p.slice(1) }), false)

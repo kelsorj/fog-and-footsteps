@@ -3889,9 +3889,14 @@
       "finding": "mismatch",
       "note": "Station 51 has two glazed white doors, a red hipped roof with a central dormer, a right-side tower and paved apron. The model shows a flat two-story residential block.",
       "recheck": {
-        "model": "4120aeeb13baace5bc8e588ee6db3fda7279fa9c105e54a4941649c8fb59e936",
-        "revision": "stations-1",
-        "note": "The two white glazed doors are visible. The roof still needs a dormer and hipped sides and the neighboring tower is absent."
+        "previous": {
+          "model": "4120aeeb13baace5bc8e588ee6db3fda7279fa9c105e54a4941649c8fb59e936",
+          "revision": "stations-1",
+          "note": "The two white glazed doors are visible. The roof still needs a dormer and hipped sides and the neighboring tower is absent."
+        },
+        "revision": "stations-2",
+        "model": "f86923e91faac227cec1c8484b4d00af6b7cf673e413d9e342d8535d3804c835",
+        "note": "A central glazed dormer and sloping terracotta roof now rise above the gridded doors. The tower and connecting return on the right are missing."
       }
     },
     {
@@ -3907,9 +3912,14 @@
       "finding": "mismatch",
       "note": "Station 13 has two broad red doors in a black base, a long unbroken pale concrete band and a circular SFFD emblem at the left. The game shows three window rows.",
       "recheck": {
-        "model": "c94f843614509feedeef1523d73963931b31289d86ab0a7e63f544dc7a2e263e",
-        "revision": "stations-1",
-        "note": "Two red bays, right glazing and a round red emblem now occupy the low front. The center number and vertical fixtures are missing."
+        "previous": {
+          "model": "c94f843614509feedeef1523d73963931b31289d86ab0a7e63f544dc7a2e263e",
+          "revision": "stations-1",
+          "note": "Two red bays, right glazing and a round red emblem now occupy the low front. The center number and vertical fixtures are missing."
+        },
+        "revision": "stations-2",
+        "model": "cd61278731fad3123a0562864c4d8d219e0659f30a7d2f736c01266de93d9f00",
+        "note": "The red roundel, small central number and dark glazed right end are visible. Cars obscure both bay approaches."
       }
     },
     {
@@ -3925,9 +3935,14 @@
       "finding": "mismatch",
       "note": "At Station 10 two red bays between brick piers and a lower museum entrance face the street. The shop glazing and continuous third floor are wrong. Check the left wing from another angle.",
       "recheck": {
-        "model": "ae0792d3af91d4e964acea09de67706e205d3ef6cc35c331d16745de5386c728",
-        "revision": "stations-1",
-        "note": "Two red doors and museum signage replace the apartment frontage. The upper level should step down over the museum."
+        "previous": {
+          "model": "ae0792d3af91d4e964acea09de67706e205d3ef6cc35c331d16745de5386c728",
+          "revision": "stations-1",
+          "note": "Two red doors and museum signage replace the apartment frontage. The upper level should step down over the museum."
+        },
+        "revision": "stations-2",
+        "model": "8842a2141b36e71ab4588f99a522b146052740aedb3c292ad5129cfc1b974cd1",
+        "note": "The museum entrance is marked separately from the two doors. The lower roof over the museum needs a footprint split."
       }
     },
     {
@@ -3943,9 +3958,14 @@
       "finding": "mismatch",
       "note": "At Station 35 a compact white two-story building with a central apparatus door and dark overhanging tile roof faces the Embarcadero. The game has an extended low strip over water. Verify the wharf footprint.",
       "recheck": {
-        "model": "89e1f7eb0397c3fa62cc8a78533093a7babd11881a85d63254c4d5ab0579e27d",
-        "revision": "stations-1",
-        "note": "A compact white facade with four tall windows flanks the dark opening below projecting eaves. A strip of grass still interrupts the approach and the pier lacks railings."
+        "previous": {
+          "model": "89e1f7eb0397c3fa62cc8a78533093a7babd11881a85d63254c4d5ab0579e27d",
+          "revision": "stations-1",
+          "note": "A compact white facade with four tall windows flanks the dark opening below projecting eaves. A strip of grass still interrupts the approach and the pier lacks railings."
+        },
+        "revision": "stations-2",
+        "model": "4355da91e6dc0cf01a3c6f4dd141cb42b6ecac39f64d07c075b42b537389ee4d",
+        "note": "The hipped eave and central opening now face the shore beside the Bay Bridge. Grass still cuts into the apron and the outline is a simplified pier building."
       }
     },
     {
@@ -3961,9 +3981,23 @@
       "finding": "mismatch",
       "note": "Station 6 has three recessed solid red bays, a wide upper glass strip and a brick end panel with raised letters. The game shows three floors of regular windows.",
       "recheck": {
-        "model": "d68d2fffdbe78bc08cf2f23cfca73b32a648205d5366a2567d6c2d5e5bf6d5cd",
-        "revision": "stations-1",
-        "note": "Three correctly grouped red bays now flank a solid end with lettering. The upper windows need a continuous recessed gallery."
+        "previous": {
+          "model": "d68d2fffdbe78bc08cf2f23cfca73b32a648205d5366a2567d6c2d5e5bf6d5cd",
+          "revision": "stations-1",
+          "note": "Three correctly grouped red bays now flank a solid end with lettering. The upper windows need a continuous recessed gallery."
+        },
+        "revision": "stations-2",
+        "model": "81b4728ae1a5990d2d7f8efb50ee9301ab2964b0dc978dde0b73d44af46bc8a8",
+        "note": "A continuous divided gallery now spans all three bays with a separate service door in the solid end wall.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "81b4728ae1a5990d2d7f8efb50ee9301ab2964b0dc978dde0b73d44af46bc8a8",
+          "use": "OpenStreetMap Station 6. SFFD letters on the orange right panel and three vehicle openings identify the firehouse.",
+          "roof": "Two stories with a flat top and light projecting rim over the gallery at 45.53 m, close to the 46.11 m lidar return.",
+          "doors": "Three red garage doors between pale piers. The smaller light entrance is immediately to their right.",
+          "windows": "The red-orange wall has a long glazed upper band in three divisions above an opaque railing. The right panel is blank above the entrance except for lettering.",
+          "access": "A broad paved apron slopes toward the road across the three openings, clear of the solid right wing. All three outward and return walks cleared it."
+        }
       }
     },
     {
@@ -3979,9 +4013,23 @@
       "finding": "mismatch",
       "note": "Station 37 has a single tall red door in a pale stone surround, paired windows and a bracketed brick parapet. The game splits the opening into a door and window over three levels.",
       "recheck": {
-        "model": "a0a7222592cf1494aadedfd00fd907861f4e511dd881ec79513ec675a1f7cd44",
-        "revision": "stations-1",
-        "note": "A single central opening and projecting cornice now read from the corner. The upper pane divisions and pale brickwork differ."
+        "previous": {
+          "model": "a0a7222592cf1494aadedfd00fd907861f4e511dd881ec79513ec675a1f7cd44",
+          "revision": "stations-1",
+          "note": "A single central opening and projecting cornice now read from the corner. The upper pane divisions and pale brickwork differ."
+        },
+        "revision": "stations-2",
+        "model": "3f6ae725f6caa1e4aaf9a4a710d31bc80faf0e2dade45d997e2d7334b56b9e4b",
+        "note": "The central light, two sconces and the row of dentils now sit directly above a single red door.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "3f6ae725f6caa1e4aaf9a4a710d31bc80faf0e2dade45d997e2d7334b56b9e4b",
+          "use": "OpenStreetMap Station 37. The narrow masonry engine house has one full-height bay facing the corner.",
+          "roof": "Two levels and a flat raised parapet with a toothed cornice at 99.63 m against a 100.33 m roof sample.",
+          "doors": "One centered truck door inset in a pale rectangular surround, with dark lamps on both sides.",
+          "windows": "A paired rectangular upper window below projecting cornice blocks in the tan masonry face.",
+          "access": "The opening faces the short clear concrete apron just beyond the stop line. The round trip reached the door and returned to the road between the side plantings."
+        }
       }
     },
     {
@@ -4023,9 +4071,14 @@
       "finding": "mismatch",
       "note": "Station 12 has three red doors with a top row of glazing, orange brick piers, seven upper windows and a cream band. The game shows ordinary shops.",
       "recheck": {
-        "model": "a359aed1d09be48db7463e018860ceda8d202d77263d17e2943819967a5b9822",
-        "revision": "stations-1",
-        "note": "The three red doors with narrow glazing and the small upper windows are present. The piers need brick texture and the upper lights are too tall."
+        "previous": {
+          "model": "a359aed1d09be48db7463e018860ceda8d202d77263d17e2943819967a5b9822",
+          "revision": "stations-1",
+          "note": "The three red doors with narrow glazing and the small upper windows are present. The piers need brick texture and the upper lights are too tall."
+        },
+        "revision": "stations-2",
+        "model": "511f637628c08f790eaa6f9ba1353d11ca2c5a6207de94a6600d8c504ea7b092",
+        "note": "The seven windows and three glazed red doors now have striped masonry piers and red lamps. The recheck clips the left door and top of the eave."
       }
     },
     {
@@ -4041,9 +4094,14 @@
       "finding": "mismatch",
       "note": "Station 16 has a dark surround, two red folding doors with narrow glazed panels, a louvered right entrance marked 16 and continuous upper glazing. All are missing.",
       "recheck": {
-        "model": "b80d4678f49d68fc4ef5f60e90960062c9ed252c709ec780bf0e57920936f747",
-        "revision": "stations-1",
-        "note": "Two folding doors and a continuous upper glass band now fill the frontage. The right screen is too dark and the sign over the doors is absent."
+        "previous": {
+          "model": "b80d4678f49d68fc4ef5f60e90960062c9ed252c709ec780bf0e57920936f747",
+          "revision": "stations-1",
+          "note": "Two folding doors and a continuous upper glass band now fill the frontage. The right screen is too dark and the sign over the doors is absent."
+        },
+        "revision": "stations-2",
+        "model": "c51dc61d37b5a637a1206061e93c63ee03e2bda121496a054fa9661efb1e3de1",
+        "note": "Added the right service door and a dark sign strip below the long window. The upper crop and the difference between the modeled height and lidar leave the roof uncertain."
       }
     },
     {
@@ -4085,9 +4143,14 @@
       "finding": "mismatch",
       "note": "Station 31 has two widely spaced arched red bays, paired upper window groups in articulated trim and a narrow arched side entrance. The model fills the tall openings with glass.",
       "recheck": {
-        "model": "dd5cb6b6656ee770f0bcb30ad49c72a5ad3fa6955777950897667c906c5b734f",
-        "revision": "stations-1",
-        "note": "Two arched openings now align below the groups of windows. The right service door and fluted upper detailing remain absent."
+        "previous": {
+          "model": "dd5cb6b6656ee770f0bcb30ad49c72a5ad3fa6955777950897667c906c5b734f",
+          "revision": "stations-1",
+          "note": "Two arched openings now align below the groups of windows. The right service door and fluted upper detailing remain absent."
+        },
+        "revision": "stations-2",
+        "model": "c8dc2a0e51b3efb5f91c7aa692a59e1a475abb8e605afab1bb97696b024d9e59",
+        "note": "The right service entrance and red lamps are present beside the two arches. The top and left edge still fall outside the matched frame."
       }
     },
     {
@@ -4116,9 +4179,14 @@
       "finding": "mismatch",
       "note": "Station 1 has a wide bank of red doors below screened glazing beside a dark stair tower with a tall glass inset and white 1. The game repeats apartment windows.",
       "recheck": {
-        "model": "9ffc3492f6756ee3d052fde32449879650c7bea36d49b7d46fc216d103b6e9ac",
-        "revision": "stations-1",
-        "note": "Three red bays and a tall glazed entry strip are visible. The overlapping upper windows and faint station number still need work."
+        "previous": {
+          "model": "9ffc3492f6756ee3d052fde32449879650c7bea36d49b7d46fc216d103b6e9ac",
+          "revision": "stations-1",
+          "note": "Three red bays and a tall glazed entry strip are visible. The overlapping upper windows and faint station number still need work."
+        },
+        "revision": "stations-2",
+        "model": "0c18355ca176faf6455ae3d4178ab86e5eb1a4d29b4f7be698a9f40aeb3d11d1",
+        "note": "The dark stair strip and station number sit to the right of the bays. The source omits most of the left opening and traffic covers the entrance walk."
       }
     },
     {
@@ -4147,9 +4215,14 @@
       "finding": "mismatch",
       "note": "Station 38 has four red bays divided by pale piers, a light aqua upper panel with five groups of windows, a cream frame and a deep top ledge. The modeled street level is retail.",
       "recheck": {
-        "model": "e06cc657b2874d2d823e279cf450abdc5636688a5608c7e69f662dc2d3a379b1",
-        "revision": "stations-1",
-        "note": "Four bays and an aqua band now match the main arrangement. The central slit window should be narrower and the upper floor should project."
+        "previous": {
+          "model": "e06cc657b2874d2d823e279cf450abdc5636688a5608c7e69f662dc2d3a379b1",
+          "revision": "stations-1",
+          "note": "Four bays and an aqua band now match the main arrangement. The central slit window should be narrower and the upper floor should project."
+        },
+        "revision": "stations-2",
+        "model": "3ffa23f6824d1e6472e159c4073efd01cd802992dffe25d42e79a2d40e08cf25",
+        "note": "The green upper band now has a narrow center light between two pairs of larger windows. A car masks the curb in front of the fourth bay."
       }
     },
     {
@@ -4178,9 +4251,14 @@
       "finding": "mismatch",
       "note": "At Station 3 the neighboring hotel image is visible in the game. The dark station face to its left has a single broad red bay and an inset vertical opening in place of three floors of regular windows.",
       "recheck": {
-        "model": "164092e8a2b06ba35ee6a1ec2df62262b1d048dd11d7a4ab36310e10a697fbdb",
-        "revision": "stations-1",
-        "note": "A single red bay fills the dark wall next to the hotel. Its narrow vertical upper recess is still missing."
+        "previous": {
+          "model": "164092e8a2b06ba35ee6a1ec2df62262b1d048dd11d7a4ab36310e10a697fbdb",
+          "revision": "stations-1",
+          "note": "A single red bay fills the dark wall next to the hotel. Its narrow vertical upper recess is still missing."
+        },
+        "revision": "stations-2",
+        "model": "71b7669133b2cb26964771183159d18c2091a5ce16fc22e91780f4f57e9e540b",
+        "note": "The new vertical strip above the single bay is visible to the left of the hotel. The view is centered on 0017400 and the van obscures the sidewalk."
       }
     },
     {
@@ -4196,9 +4274,23 @@
       "finding": "mismatch",
       "note": "Station 21 has two red bays, narrow service entrance, two horizontal upper window groups, a flat white facade and projecting lip. Three regular levels appear in the game.",
       "recheck": {
-        "model": "cbccac0d1a897406493cf31b0e9fb5b121683cb81f20501e74c2d8bd6d2e1f7b",
-        "revision": "stations-1",
-        "note": "The two red doors and paired high window groups now occupy the light facade. The roof projection and entry recess remain too shallow."
+        "previous": {
+          "model": "cbccac0d1a897406493cf31b0e9fb5b121683cb81f20501e74c2d8bd6d2e1f7b",
+          "revision": "stations-1",
+          "note": "The two red doors and paired high window groups now occupy the light facade. The roof projection and entry recess remain too shallow."
+        },
+        "revision": "stations-2",
+        "model": "86f3cbd672006b653358d1af8d199c5e247fe50d3291b10e9a64dbf230e75f2d",
+        "note": "The cream cap, shallow canopy and two groups of high horizontal windows line up above the two vehicle doors.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "86f3cbd672006b653358d1af8d199c5e247fe50d3291b10e9a64dbf230e75f2d",
+          "use": "OpenStreetMap Station 21. The paired apparatus bays with a central call panel distinguish the engine house beside the residential bay windows.",
+          "roof": "Two stories with a straight projecting flat eave at 74.29 m, consistent with the 74.06 m return.",
+          "doors": "Two equal red engine doors with a narrow white central pier and an opaque light wall over the lintel.",
+          "windows": "Two horizontal groups of three high windows in a white face below the cream overhang.",
+          "access": "The full paved apron between the house and side wall is open to the street. Both bay approaches and returns cleared the curb and pier."
+        }
       }
     },
     {
@@ -4214,9 +4306,14 @@
       "finding": "mismatch",
       "note": "Station 24 has a tall round-headed engine door with a pale inscribed arch, three rectangular windows above, tan brick and a short second bay on the left. The model has residential windows only.",
       "recheck": {
-        "model": "26cf067ad24f4de9605f29c1d73329e58ce6e1dc15875cbad3132446c764fc70",
-        "revision": "stations-1",
-        "note": "The opening now has a high cream arch and visible engine number. The low adjoining bay is absent and the surround extends too far down."
+        "previous": {
+          "model": "26cf067ad24f4de9605f29c1d73329e58ce6e1dc15875cbad3132446c764fc70",
+          "revision": "stations-1",
+          "note": "The opening now has a high cream arch and visible engine number. The low adjoining bay is absent and the surround extends too far down."
+        },
+        "revision": "stations-2",
+        "model": "e98c9d2bc660c9980760d1085a6dae1be2f23af82783cded841233aac6baec3b",
+        "note": "The tall arched hall now has a separate low left annex, a second vehicle entrance and its own driveway. Both walks passed but the shot omits the top of the main hall."
       }
     },
     {
@@ -4271,9 +4368,14 @@
       "finding": "mismatch",
       "note": "The 2016 view of Station 32 shows a dark gray two-story facade with two red bays in a light surround and one continuous multi-light window over the bays.",
       "recheck": {
-        "model": "1da65118b6049fefbe48e3e14a27424d52994082914d8c745ef61f8c19e2ee2a",
-        "revision": "stations-1",
-        "note": "Two red doors and a grouped upper window are in place. The upper wall is short and lacks the projecting light fixtures."
+        "previous": {
+          "model": "1da65118b6049fefbe48e3e14a27424d52994082914d8c745ef61f8c19e2ee2a",
+          "revision": "stations-1",
+          "note": "Two red doors and a grouped upper window are in place. The upper wall is short and lacks the projecting light fixtures."
+        },
+        "revision": "stations-2",
+        "model": "15b338dedca3bb8ab4b30885efbed6970513c5c59aaceb5d9fdbf3ed07881bee",
+        "note": "Pale trim and a wide grouped window define the two-bay front. The taller left return and roof elevation remain unresolved."
       }
     },
     {
@@ -4289,9 +4391,14 @@
       "finding": "mismatch",
       "note": "Station 39 has an off-white gabled front with a single broad engine opening, a low attached side wing and lawn under a tall palm. The game has three levels and a shopfront.",
       "recheck": {
-        "model": "fef31eb5a69774f7acadb38987df1dfd32b81472acf7cca7a986d2c3d32be92e",
-        "revision": "stations-1",
-        "note": "A gabled front with a round vent and two red doors now faces the junction. The side still has apartment detailing and lacks the lawn and palm."
+        "previous": {
+          "model": "fef31eb5a69774f7acadb38987df1dfd32b81472acf7cca7a986d2c3d32be92e",
+          "revision": "stations-1",
+          "note": "A gabled front with a round vent and two red doors now faces the junction. The side still has apartment detailing and lacks the lawn and palm."
+        },
+        "revision": "stations-2",
+        "model": "4e41c3f9cfed5a1b11eb954616ee06533d862f3ffc3a518b3a4306bd0b218a33",
+        "note": "The gable now has a small circular vent and the side entrance is set back on the right. The large palm and landscaped side court remain unresolved."
       }
     },
     {
@@ -4307,9 +4414,14 @@
       "finding": "mismatch",
       "note": "The 2019 view of Station 25 shows a high brick parapet, four arched windows and two red doors within a single stone lintel. The lower left wing should be distinct.",
       "recheck": {
-        "model": "585b30f0dba637825b5a9580667262b8e30da8fee2ab096e7f962d666e62760a",
-        "revision": "stations-1",
-        "note": "Two right-hand doors and four narrow windows are visible. The left wing is blank and the brick parapet is too low."
+        "previous": {
+          "model": "585b30f0dba637825b5a9580667262b8e30da8fee2ab096e7f962d666e62760a",
+          "revision": "stations-1",
+          "note": "Two right-hand doors and four narrow windows are visible. The left wing is blank and the brick parapet is too low."
+        },
+        "revision": "stations-2",
+        "model": "1c1456c181c19cea7bc4a37af18554a35d90d92e04047b274fb5dbe06d53e5af",
+        "note": "The dark red left wing steps below the four arched lights. Both doors are reachable from seven meters away but the road edge overlaps the face."
       }
     },
     {
@@ -4338,9 +4450,14 @@
       "finding": "mismatch",
       "note": "Station 19 has a tan sloping roofline, long upper window strip, three red bays, a smaller red entrance and a ramp rail. The generic model has three rows of dark windows.",
       "recheck": {
-        "model": "09388c04136860edeb6d37eb692aa86cff64e926d7dcec2302d468850db4e72a",
-        "revision": "stations-1",
-        "note": "Three doors sit below a continuous window band. The roof should slope and the recessed side entrance is missing."
+        "previous": {
+          "model": "09388c04136860edeb6d37eb692aa86cff64e926d7dcec2302d468850db4e72a",
+          "revision": "stations-1",
+          "note": "Three doors sit below a continuous window band. The roof should slope and the recessed side entrance is missing."
+        },
+        "revision": "stations-2",
+        "model": "c595cd0d23f4026c7a911c2c56dfb2429b8166ba3659aca02db5ea51da5eb99e",
+        "note": "The high side of the sloping roof now sits above the right entrance and handrail. A white car cuts across the middle approach and bins hide part of the ramp."
       }
     },
     {
@@ -4486,9 +4603,14 @@
       "finding": "mismatch",
       "note": "The 2016 reference shows a pale yellow rounded upper corner, grouped ribbon windows, brick piers and three apparent openings below including a narrower one to the left. Check the return.",
       "recheck": {
-        "model": "3ed2099bf1c62beda79906501e3980d08b4de0c3ad14dc0f596acf498b539c96",
-        "revision": "stations-1",
-        "note": "Door piers and pale upper band are visible. The right corner is square where the photo shows the windows curving around it."
+        "previous": {
+          "model": "3ed2099bf1c62beda79906501e3980d08b4de0c3ad14dc0f596acf498b539c96",
+          "revision": "stations-1",
+          "note": "Door piers and pale upper band are visible. The right corner is square where the photo shows the windows curving around it."
+        },
+        "revision": "stations-2",
+        "model": "0ca1882066c269f75d72dff92774453f612c7eb1b74a4a7e9a21afe95867a279",
+        "note": "The right end now has a curved window return over the truck bay. The photo cuts through the left opening and the lower step in the left roof still needs measurement."
       }
     },
     {
@@ -4517,9 +4639,14 @@
       "finding": "mismatch",
       "note": "The front view shows a brick facade with five narrow vertical windows and a pale rectangular frame around two lower openings. A fire truck conceals the bottom of the doors.",
       "recheck": {
-        "model": "45caeff91f749b2ab7f7e8d2bbf4ffe1c51e5ad750158c918dcc65ca863db292",
-        "revision": "stations-1",
-        "note": "Five vertical windows above a pair of bays now line up with the visible openings. The truck hides the lower door panels in the reference."
+        "previous": {
+          "model": "45caeff91f749b2ab7f7e8d2bbf4ffe1c51e5ad750158c918dcc65ca863db292",
+          "revision": "stations-1",
+          "note": "Five vertical windows above a pair of bays now line up with the visible openings. The truck hides the lower door panels in the reference."
+        },
+        "revision": "stations-2",
+        "model": "254b38763b04cf9cf47b60b90f60177ad1e119edd562e42eba3076adee43a80f",
+        "note": "Five narrow vertical openings and the engine legend now span two doors. The parked engine conceals both thresholds."
       }
     },
     {
@@ -4548,9 +4675,23 @@
       "finding": "mismatch",
       "note": "The 2016 angle shows two tall rounded vehicle arches, four paired arched upper windows with little rails and a white gable with projecting red eaves. The three-story retail model is incorrect.",
       "recheck": {
-        "model": "e7a6661bc9bd272f1a140dd63f1215086f2b9f50b1752bbaf536f9f7fc091392",
-        "revision": "stations-1",
-        "note": "Paired arches, a white gable and four small upper windows read clearly. The balconies still need railings and the roof needs projecting brackets."
+        "previous": {
+          "model": "e7a6661bc9bd272f1a140dd63f1215086f2b9f50b1752bbaf536f9f7fc091392",
+          "revision": "stations-1",
+          "note": "Paired arches, a white gable and four small upper windows read clearly. The balconies still need railings and the roof needs projecting brackets."
+        },
+        "revision": "stations-2",
+        "model": "f71a2fa17a2d666dee4512b3511de80fbcc7019406d7a05f0a64efa6624abec3",
+        "note": "Both curved openings now sit below individual iron balcony rails and a bracketed gable. The open left bay is modeled closed.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "f71a2fa17a2d666dee4512b3511de80fbcc7019406d7a05f0a64efa6624abec3",
+          "use": "OpenStreetMap station 40, with the SFFD lettering and a fire engine visible in the left arch.",
+          "roof": "Two levels under a dark-edged white gable. The 144.71 m roof sample lies between the modeled eave at 143.16 and ridge at 145.61 m.",
+          "doors": "Two equal round-headed engine doors separated by a single narrow pier, with the right shutter down in the photo.",
+          "windows": "Four small arched lights in two pairs on white stucco with projecting dark rails.",
+          "access": "The light apron continues from both arches to the street. Both return walks cleared the shared approach between the trees shown at the outer edges."
+        }
       }
     },
     {
@@ -4657,9 +4798,14 @@
       "finding": "mismatch",
       "note": "Station 5 has four door positions under a long brick fascia and continuous dark blue glass floor with horizontal shading fins. The apparatus bays are missing.",
       "recheck": {
-        "model": "57cfb8cf8ce493d83663fb6abe5001b5d98f69a6aaae9396945ecf81cddde08e",
-        "revision": "stations-1",
-        "note": "Four red doors with glass lights and a band of glazing above now align. The window band is shallow and the left pedestrian entry is missing."
+        "previous": {
+          "model": "57cfb8cf8ce493d83663fb6abe5001b5d98f69a6aaae9396945ecf81cddde08e",
+          "revision": "stations-1",
+          "note": "Four red doors with glass lights and a band of glazing above now align. The window band is shallow and the left pedestrian entry is missing."
+        },
+        "revision": "stations-2",
+        "model": "400686c831774cf03be027bb132180eafc0a268de144c1417fc07b9e9709c8f5",
+        "note": "The name and number now sit below the blue screen over the four doors. The roof measurement exceeds the current cap by over four meters."
       }
     },
     {
@@ -4688,9 +4834,23 @@
       "finding": "mismatch",
       "note": "The end facing the engine apron has two red doors with small dark upper lights, a beige sign wall marked 29 and three isolated high windows. The game shows a glass storefront.",
       "recheck": {
-        "model": "80f4b6488aa6d3bed2248279f214fdf584806649fb7ba85dbe25cb61d850f952",
-        "revision": "stations-1",
-        "note": "Two glazed doors and three staggered upper windows are present. The fascia should be thicker and the number plaque is too faint."
+        "previous": {
+          "model": "80f4b6488aa6d3bed2248279f214fdf584806649fb7ba85dbe25cb61d850f952",
+          "revision": "stations-1",
+          "note": "Two glazed doors and three staggered upper windows are present. The fascia should be thicker and the number plaque is too faint."
+        },
+        "revision": "stations-2",
+        "model": "4b705ea185b7b7c2614c8e4e2312556c046a4db9f77cc9f6fced4ec8e580fe13",
+        "note": "The deep horizontal visor and black station plaque are visible on the cream frontage.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "4b705ea185b7b7c2614c8e4e2312556c046a4db9f77cc9f6fced4ec8e580fe13",
+          "use": "OpenStreetMap Station 29, confirmed by the number panel and SFFD letters to the right of the bays.",
+          "roof": "Two stories with a shallow projecting flat cap at 16.50 m, near the 17.18 m roof return.",
+          "doors": "Two red sectional doors to the left with glazed top panels and lights flanking the openings. Solid plaque wall at right.",
+          "windows": "Three separated square lights with a wider gap on the left, cream stucco above a tan visor.",
+          "access": "A broad concrete driveway crosses the full pair of bays. Both walks reached the doors from the road and cleared the lip on the way back."
+        }
       }
     },
     {
@@ -4706,9 +4866,14 @@
       "finding": "mismatch",
       "note": "This angle confirms an orange wall with a single broad ribbon and one centered engine opening below a dark lintel. A truck obscures the door itself.",
       "recheck": {
-        "model": "fccb422c68b20fc2606a0779984154d741e9f4d122699afc39d91df2a5332ae3",
-        "revision": "stations-1",
-        "note": "The single bay sits below a projecting dark band and grouped windows. The personnel door is missing and the window surround is too thin."
+        "previous": {
+          "model": "fccb422c68b20fc2606a0779984154d741e9f4d122699afc39d91df2a5332ae3",
+          "revision": "stations-1",
+          "note": "The single bay sits below a projecting dark band and grouped windows. The personnel door is missing and the window surround is too thin."
+        },
+        "revision": "stations-2",
+        "model": "e571b8b06e1d5060c4351ad760f5d618a09738e56344e55dec261bdac5bd5754",
+        "note": "There is now a small left service entrance below the salmon band. A truck in the bay and another in front hide the approach."
       }
     },
     {
@@ -4932,9 +5097,14 @@
       "finding": "mismatch",
       "note": "This angle reveals a pair of red doors within the broad frame under two upper windows and a small round attic vent on the gable.",
       "recheck": {
-        "model": "dda4073c980746aea3569da1940a9d47aa17bd2c9b70df18d90db6654e3c92ae",
-        "revision": "stations-1",
-        "note": "The second view confirms the new pair of doors faces the intersection. The side wing is too high and the greenery is missing."
+        "previous": {
+          "model": "dda4073c980746aea3569da1940a9d47aa17bd2c9b70df18d90db6654e3c92ae",
+          "revision": "stations-1",
+          "note": "The second view confirms the new pair of doors faces the intersection. The side wing is too high and the greenery is missing."
+        },
+        "revision": "stations-2",
+        "model": "a5382d88ad51a06b860eca9d3e0abdfd9228235a478636b43086ddb481b4a31f",
+        "note": "From across the intersection the two red doors and round gable vent are clear. The side court is largely hidden at this angle."
       }
     },
     {
@@ -4976,9 +5146,14 @@
       "finding": "mismatch",
       "note": "Three overhead doors under three grouped windows, with a narrower light door at right. The game has a shop and two upper rows.",
       "recheck": {
-        "model": "6d0467b8ba0d64347d15703cdb27d7b7d76a517e5952db9046102b61d1a92d34",
-        "revision": "stations-1",
-        "note": "Three openings with a lighter, narrower right door and three sets of upper windows replace the shop. The panes are too tall and the lettering is missing."
+        "previous": {
+          "model": "6d0467b8ba0d64347d15703cdb27d7b7d76a517e5952db9046102b61d1a92d34",
+          "revision": "stations-1",
+          "note": "Three openings with a lighter, narrower right door and three sets of upper windows replace the shop. The panes are too tall and the lettering is missing."
+        },
+        "revision": "stations-2",
+        "model": "dbe55d4db8116741f73499692e50a08aeeae2dee2372211d6c6db5f1ea395fb5",
+        "note": "The three upper lights, gray cap and white right door are visible. There is still a repeated door image to the left of the engine house."
       }
     },
     {
@@ -5033,9 +5208,14 @@
       "finding": "mismatch",
       "note": "Three full-height openings below three bands of glass and panels replace the rendered storefront and two regular window rows.",
       "recheck": {
-        "model": "87fe29e974a00c14b7a64fe1561f58e682d0895786205562cae0e4ffe066ba74",
-        "revision": "stations-1",
-        "note": "Three tall openings now sit under three window groups. The upper spandrels and flanking trees are missing and apartment windows remain around the side."
+        "previous": {
+          "model": "87fe29e974a00c14b7a64fe1561f58e682d0895786205562cae0e4ffe066ba74",
+          "revision": "stations-1",
+          "note": "Three tall openings now sit under three window groups. The upper spandrels and flanking trees are missing and apartment windows remain around the side."
+        },
+        "revision": "stations-2",
+        "model": "13b6cdd1755fb91841b32664f774e117f451b28d13238e91a17b7cc05bf630b4",
+        "note": "The three red panels below the upstairs windows now have light vertical fins. Cars and a truck hide most of the driveway and the right opening."
       }
     },
     {

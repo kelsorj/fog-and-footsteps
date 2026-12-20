@@ -106,7 +106,7 @@ import { buildWest, hospital, gradeCoast } from './landsEnd'
 import { gradeKezar, stadiumLots, atKezar, terraceHeight } from './kezarSite'
 import { buildKezar } from './kezar'
 import { marketFront } from './marketBuildings'
-import { fireboatHouse, stationFront } from './fireStations'
+import { engine24, engineDrives, fireboatHouse, stationFront, stationReturn } from './fireStations'
 import { pierFront } from './pierFront'
 import { boatLots, parkLandmarks } from './parkShore'
 import { hillStands, LandscapesMap, type Landscapes } from './landscapes'
@@ -363,21 +363,21 @@ function groundTexture(
     : x === -5750 && z === 3000 ? moragaDrives
     : (x === -6500 || x === -6750) && z === 2750 ? lawtonDrives
     : (x === -7250 || x === -7500) && z === 3250 ? driveways : undefined
-  if (garageDrives) {
-    garageDrives(block.b, ([a, b], [u, v], width) => {
-      const depth = Math.hypot(u - a, v - b)
-      g.save()
-      g.translate(a, b)
-      g.rotate(Math.atan2(a - u, v - b))
-      g.fillStyle = '#92897d'
-      g.fillRect(-width / 2, -0.5, width, depth + 0.5)
-      g.fillStyle = '#c3b9a9'
-      const slabs = Math.ceil(depth / 2)
-      for (let j = 0; j < slabs; j++)
-        g.fillRect(-width / 2, j * depth / slabs - 0.5, width, depth / slabs - 0.05)
-      g.restore()
-    })
+  const paintDrive = ([a, b]: Point, [u, v]: Point, width: number) => {
+    const depth = Math.hypot(u - a, v - b)
+    g.save()
+    g.translate(a, b)
+    g.rotate(Math.atan2(a - u, v - b))
+    g.fillStyle = '#92897d'
+    g.fillRect(-width / 2, -0.5, width, depth + 0.5)
+    g.fillStyle = '#c3b9a9'
+    const slabs = Math.ceil(depth / 2)
+    for (let j = 0; j < slabs; j++)
+      g.fillRect(-width / 2, j * depth / slabs - 0.5, width, depth / slabs - 0.05)
+    g.restore()
   }
+  if (garageDrives) garageDrives(block.b, paintDrive)
+  engineDrives(x, z, paintDrive)
   if (x === -6750 && z === 2000) pharmacyLot(g)
   if (x === -6500 && (z === 1750 || z === 2000)) nineteenthPaving(g)
   if (z === 1250 && (x === -1750 || x === -3000)) fultonGround(g, x === -1750)
@@ -611,7 +611,8 @@ function architecture(
   const parts =
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
-      : pierBuilding(batch, item) ??
+      : engine24(batch, item, entry.owned, near) ??
+        pierBuilding(batch, item) ??
         zephyr(batch, item, near, entry.owned) ??
         taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
@@ -854,6 +855,7 @@ function architecture(
     if (persistent && !mapped) continue
     if (near && houseFront(w, id, i, base, top, !!mapped)) continue
     if (stationFront(w, id, i, base, top, entry.owned, near)) continue
+    if (!mapped && stationReturn(w, item, i, base, top)) continue
     if ((id === '0000005' || id === '0000010') && pierFront(w, id, i, base, top, entry.owned, p)) continue
     if (near && !mapped && noriegaArcade(w, id, p, i, base, top)) continue
     if (!mapped && height > 32 && a[0] > 0 && a[0] < 1750 && a[1] > -565 && a[1] < 1240) {
@@ -1510,6 +1512,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        engineDrives(x, z, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -2250 && z === 7250 || x === -1500 && (z === 7500 || z === 7750)) {
           const drives = x === -1500 ? universityDrives : harvardDrives
           drives(data.b, (at, curb, width, newCut) => {
