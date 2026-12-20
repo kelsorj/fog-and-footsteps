@@ -286731,7 +286731,12 @@
       "photo": "5bd5b73b795610944a7c46ae54f32f694c5126b3826aa489af3c752f08e08cde",
       "model": "d01c07917a3f148df53bf190fe7c6fb5e290ad5f60c138e8ddea75a0dc76645c",
       "finding": "mismatch",
-      "note": "A large canopy, upper setback and support at the corner have been replaced by a light rectangular storefront."
+      "note": "A large canopy, upper setback and support at the corner have been replaced by a light rectangular storefront.",
+      "recheck": {
+        "revision": "sunset-hall-v1",
+        "model": "556e8b1ebf734bce59f0129a02ac059fefafd714af255a61d130d6c5a30d2474",
+        "note": "The columns and bands wrap onto the side street. The corner sign is there, but tree placement, shadows and street markings differ."
+      }
     },
     {
       "id": "0002372",
@@ -286745,7 +286750,12 @@
       "photo": "9bfc85c6d59d43a64d7695629a94fbc7a1122d745b29bc697f9ebbbbfc1cdf72",
       "model": "40e29b4bd78a72dda18b39bf4edb0f4aea20f6d0a2deaa52967af98a828330de",
       "finding": "mismatch",
-      "note": "The high green roof and windowless lower wall behind the fence have become three rows of windows."
+      "note": "The high green roof and windowless lower wall behind the fence have become three rows of windows.",
+      "recheck": {
+        "revision": "sunset-hall-v1",
+        "model": "e8ad471d6ca124321b1fe5152c4ee1c8698a22d0c559fa0f2d1e65ee255a9f52",
+        "note": "The long curved metal roof, two side doors and grille are visible behind the fence. The street tree is farther left and the wall has less variation."
+      }
     },
     {
       "id": "0002708",
@@ -286801,7 +286811,12 @@
       "photo": "d6d246c0cb0cc7b19b9777baed984e94f4633fa6c80182906b970d230adfde3f",
       "model": "bcd69021415e98d428a2dc07d7a76ed2498df5c58b31d264a8a20b74252c6fba",
       "finding": "mismatch",
-      "note": "The orange tiled roof and deep shaded openings below the wide overhang are missing."
+      "note": "The orange tiled roof and deep shaded openings below the wide overhang are missing.",
+      "recheck": {
+        "revision": "sunset-hall-v1",
+        "model": "4446a1315be0c8461d59aa46d08827cd1970cade1a2176c47f3e65aae5d9fb13",
+        "note": "The overhang extends to the column on the right with a dark recess behind it. The game shows more of the frontage than the cropped photo."
+      }
     },
     {
       "id": "0002372",
@@ -286815,7 +286830,12 @@
       "photo": "9abb536296f003cb6cfb790a14fcc1d27488b3de721688f4552b54addc4b630f",
       "model": "ba7579d1da65be15d21639c94b7fa85321f41c8482d7db37bd49799275b9e049",
       "finding": "partial",
-      "note": "The roof appears between the trees beyond the fenced court. The tree covers most of the end."
+      "note": "The roof appears between the trees beyond the fenced court. The tree covers most of the end.",
+      "recheck": {
+        "revision": "sunset-hall-v1",
+        "model": "6f1dc03319378ebeb90e7dbe45d29e36d2656e403ba7a71ee49b31b69f49dce1",
+        "note": "The blue court and fence continue toward the low wing. The tree still blocks the gym front in both views."
+      }
     },
     {
       "id": "0002708",
@@ -286885,7 +286905,12 @@
       "photo": "3f785f3993cd799eee42d29675ebf4c7178f055820fe68ef864ee7959df1ede7",
       "model": "034b0634daf37e7ad2caddc22b8fe079460660a11830875fcf85b644fd725579",
       "finding": "mismatch",
-      "note": "The dark column openings, exterior stair at the left and orange upper roof are missing."
+      "note": "The dark column openings, exterior stair at the left and orange upper roof are missing.",
+      "recheck": {
+        "revision": "sunset-hall-v1",
+        "model": "e29ee030758907645e1ef0e3aef112a19a719d3fa10fe457e67af5838637a069",
+        "note": "The tilted orange roof edge, sign, pale columns and dark windows now line up across the walk. The smaller sign at the left and angled parking are missing."
+      }
     },
     {
       "id": "0002372",
@@ -286899,7 +286924,12 @@
       "photo": "9a7782bc0c0a86f9c4c74597d02ffdaa47e274e0168f9f17f3252fb0a259de12",
       "model": "7ed05573e354c430e5985bebfb03c708ee5b79609f87ce6630b898d757015ff9",
       "finding": "mismatch",
-      "note": "The arched end above the fenced court is rendered as a square block with three floors."
+      "note": "The arched end above the fenced court is rendered as a square block with three floors.",
+      "recheck": {
+        "revision": "sunset-hall-v1",
+        "model": "e6710ff4d2cee5cdfde1b624bc761a2c77c7334d1e45cca430fe43f1cd86b0a9",
+        "note": "The arched roof sits above a lower wing, with the court to the left. The tree covers more of the arch and the ground around the court is greener."
+      }
     },
     {
       "id": "0002708",
@@ -286969,7 +286999,12 @@
       "photo": "e9da26da5801296b8aed5c6aaa26bba915c3b3ec5fdc9c30631d02b4a78d314b",
       "model": "db9a77a4e7e6869f464ae38e4260c6180968f9980b45d0ada02632af28e0167e",
       "finding": "mismatch",
-      "note": "The blue bank sign, deep overhang and recessed glass between cream piers are absent."
+      "note": "The blue bank sign, deep overhang and recessed glass between cream piers are absent.",
+      "recheck": {
+        "revision": "sunset-hall-v1",
+        "model": "fd0d9c1ff2caf7ef3660a6d742f618522d2b6bea9a8174b71cbf8b082bb997b6",
+        "note": "The upper windows give way to a solid band beside the sign. Window posters and low hedges are visible. The hedge is continuous, the pavement brighter and the trees differ."
+      }
     },
     {
       "id": "0002372",
@@ -286983,7 +287018,12 @@
       "photo": "4489f14feff22d0c22e3ce5f8dbafc153f8b9376477dcc1d5da5f62d4a3fb72a",
       "model": "5d17026452844a373e1585c24c5619378f21bc47125c7fb0bfb62ccbc2c04599",
       "finding": "mismatch",
-      "note": "The curved roof is partly visible as an image in a notch between residential walls. The real end has a tall curved grid and a low entrance."
+      "note": "The curved roof is partly visible as an image in a notch between residential walls. The real end has a tall curved grid and a low entrance.",
+      "recheck": {
+        "revision": "sunset-hall-v1",
+        "model": "1d8ed91e1b60396596eccef2b34a0a684ccd52e72a9b247fabe1904c2bce3d77",
+        "note": "The window grid, overhang, low wing, entrance and gate are visible. The grid steps more sharply at the top and the game has grass instead of some of the paving."
+      }
     },
     {
       "id": "0002708",

@@ -93,5 +93,7 @@
   "0014105": { "street": "24th Avenue", "x": -7004.27, "vertices": 8, "height": 4.2, "overview": 2.72 },
   "0000228": { "street": "Quintara", "x": -6876.75, "vertices": 36, "height": 13.08, "overview": 8.58 },
   "0000469": { "street": "24th Avenue", "x": -7016.13, "vertices": 24, "height": 18.66, "overview": 13.9 },
-  "0000231": { "street": "24th Avenue", "x": -7012.5, "vertices": 48, "height": 27.38, "overview": 20.96 }
+  "0000231": { "street": "24th Avenue", "x": -7012.5, "vertices": 48, "height": 27.38, "overview": 20.96 },
+  "0002372": { "street": "Lawton", "x": -7335.08, "vertices": 8, "height": 12.06, "overview": 9.67 },
+  "0002796": { "street": "Noriega", "x": -7230.17, "vertices": 14, "height": 11.51, "overview": 8.42 }
 }

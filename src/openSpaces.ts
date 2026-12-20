@@ -186,6 +186,10 @@ function mark(g: CanvasRenderingContext2D, p: Path2D, field: Field) {
         line(l * s * 0.32, 0, l * s, 0)
       }
   } else if (sport.includes('basketball')) {
+    if (field.id === 74143793) {
+      g.fillStyle = '#3c6681'
+      g.fillRect(-x, -z, 2 * x, 2 * z)
+    }
     g.strokeRect(-x, -z, 2 * x, 2 * z)
     line(0, -z, 0, z)
     circle(0, z * 0.22)
@@ -294,7 +298,7 @@ export class OpenSpaces {
       ])
     }
     for (const field of data.fields)
-      items.push([field.rings[0], { field, path: outline(field.rings), color: pitchColor(field.sport) }])
+      items.push([field.rings[0], { field, path: outline(field.rings), color: field.id === 74143793 ? '#46715e' : pitchColor(field.sport) }])
     for (const [p, item] of items) {
       const { west, north, east, south } = bounds(p)
       for (let i = Math.floor(west / 250); i <= Math.floor(east / 250); i++)

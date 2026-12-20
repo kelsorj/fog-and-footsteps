@@ -159,6 +159,7 @@ import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
 import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
+import { sunsetHall } from './sunsetHall'
 import { rossiBleachers } from './rossi'
 import { richmondBuilding } from './richmond'
 import { nineteenthBuilding, nineteenthDrives } from './nineteenth'
@@ -579,6 +580,7 @@ function architecture(
         taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
         moragaCorner(batch, item, near) ??
+        sunsetHall(batch, item, near, entry.owned) ??
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
         fortScott(batch, item, near) ??

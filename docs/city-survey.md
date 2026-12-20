@@ -1116,3 +1116,13 @@ I compared another 2,400 Sunset and Parkside roofs. In enlarged views at 0007268
 I checked 23 street views at the six larger buildings with camera leads in the group. The cameras at 0003748 were aimed down the road. All five other buildings had visible differences. The [city's photo and description of Sunset Playground](https://sfrecpark.org/DocumentCenter/View/8444/2008-Clean-and-Safe-Neighborhood-Parks-Bond-Planning-Reportpdf#page=33) agree with the arch seen from 28th Avenue. At the bank on Noriega the recessed ground floor is missing.
 
 Mapillary references under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) include marker_geo1’s [gym end](https://www.mapillary.com/app/?pKey=1291919762190184), [bank](https://www.mapillary.com/app/?pKey=562137102924470), [school](https://www.mapillary.com/app/?pKey=920079593286884) and [construction](https://www.mapillary.com/app/?pKey=1087420272947241), bhousel’s [low wing](https://www.mapillary.com/app/?pKey=362809908503300) and andrewsnow’s [columns](https://www.mapillary.com/app/?pKey=3897127020364398).
+
+### Sunset Playground gym and Noriega bank
+
+At 0002372 the 2023 USGS points fit a barrel roof with a 14.63 m radius and a crown at 95.45 m above the height datum. The low court wing reaches 87.36 m. I modeled the arch and its gridded end, added high windows to the wing and opened the fence beside the entrance. The basketball court now has blue paint.
+
+At 0002796 the covered walk continues around the corner. I recessed both walls and placed the roof above separate columns. The long fascia is at 102.65 m, the sloping section reaches 105.06 m and the rooftop unit reaches 105.72 m. The shape and color of the flat section follow the lidar and aerial view. The exact door placement, depth of the recess and smaller fixtures are estimates.
+
+I repeated eight street comparisons after rebuilding. The gym still needs more paving, and the window divisions differ. At the bank the hedge, smaller signs, street trees and curbside parking differ. I tested the gate and fence on 28th Avenue, walked 11 m along the covered walk and approached a column and the door from the sidewalk. The [tests](../tools/sunset-hall.test.mjs) check both heights and movement. These follow-ups count toward rechecks only.
+
+Additional Mapillary views under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) include marker_geo1’s [east wall](https://www.mapillary.com/app/?pKey=535446099236187), [court](https://www.mapillary.com/app/?pKey=8171797579606741), [gym from the south](https://www.mapillary.com/app/?pKey=9172217546142911) and [bank corner](https://www.mapillary.com/app/?pKey=775520127954208), and andrewsnow’s [overhang](https://www.mapillary.com/app/?pKey=1623760981166956).

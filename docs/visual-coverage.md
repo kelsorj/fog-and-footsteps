@@ -54,6 +54,6 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 1,759 | 12.79% | 11,998 | 744 | 411 | 333 | 195 | 820 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 66,699 buildings have [aerial comparisons](aerial-checks.json), including 2,696 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,918 distinct buildings. They do not increase the coverage count.
+Across the city, 66,699 buildings have [aerial comparisons](aerial-checks.json), including 2,696 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,920 distinct buildings. They do not increase the coverage count.
 
 Regenerate from both logs and the street index with `npm run survey:coverage`.
