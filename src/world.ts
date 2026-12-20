@@ -160,6 +160,7 @@ import { riveraRow, riveraRowPaving } from './riveraWest'
 import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
 import { rossiBleachers } from './rossi'
 import { richmondBuilding } from './richmond'
+import { nineteenthBuilding, nineteenthDrives } from './nineteenth'
 import { gymDrive } from './richmondSchools'
 import { riveraField, riveraTrack } from './riveraField'
 import { riveraCrossPaving, riveraCrossStreet, riveraTree } from './riveraCrossings'
@@ -319,6 +320,7 @@ function groundTexture(
   if (x === -8750 && z === 2500) lawtonCourt(g)
   if (x === -7000 && z === 5500) gableYards(g, block.b)
   const garageDrives = x === -7000 && (z === 4750 || z === 5500) ? gableDrives
+    : x === -6750 && z === 3500 ? nineteenthDrives
     : x === -6250 && z === -250 ? gymDrive
     : x === -6250 && z === 3000 ? noriegaDrives
     : z === 750 && x >= -8250 && x <= -7750 ? cabrilloDrives
@@ -581,6 +583,8 @@ function architecture(
         fortScott(batch, item, near) ??
         townsendEquipment(batch, item, near) ??
         richmondBuilding(batch, item, near, entry.owned) ??
+        nineteenthBuilding(batch, item, near, entry.owned,
+          near && (id === '0026448' || id === '0121440') ? { walker: world, colliders: entry.colliders } : undefined) ??
         rossiBleachers(batch, item, near, near && id === '0154382' ? { walker: world, colliders: entry.colliders } : undefined) ??
         grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1401,6 +1405,8 @@ export class CityWorld {
           cabrilloDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -6250 && z === -250)
           gymDrive(data.b, (at, curb, width) => cut(at, curb, width / 2))
+        if (x === -6750 && z === 3500)
+          nineteenthDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -3000 && z === 1250) cut([-2879.85, 1266.79], [-2863.21, 1266.79], 1.3)
         if (x === -250 && z === 6000)
           rankinDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))

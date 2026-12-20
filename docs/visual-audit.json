@@ -278350,7 +278350,12 @@
       "photo": "872fe6f51bfe7bdef45fa20e5ffb878bb6872c16a61d9348e0b2b85d92c024f6",
       "model": "b9d40df4628d44cac253f0245f0c62805a6650239b453d58fe8c5caf83ac7c54",
       "finding": "obscured",
-      "note": "The camera points to 0116056. Nearby details need another angle. The low church loses its cross, pediment and red tiled roof. The entrance moves to the end of the brick wall."
+      "note": "The camera points to 0116056. Nearby details need another angle. The low church loses its cross, pediment and red tiled roof. The entrance moves to the end of the brick wall.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "4dd47bb7ec2115137532723d9fdfb3e326fd5985099661de615c4209314346d5",
+        "note": "The tiled roof, cross and doorway are visible to the left of the cream bay. The camera points south of the church. The hedge is lower and the curb paint differs."
+      }
     },
     {
       "id": "0026448",
@@ -278364,7 +278369,12 @@
       "photo": "8def4e0e6053707b4d107807201391fe82a9092eef6eb2ebe8ed2298a4bce992",
       "model": "98ab287eebe9ab9712dd7ca61b76904b201ffaecde52e97003e2277bd220bd2a",
       "finding": "obscured",
-      "note": "The camera points to 0009454. Nearby details need another angle. The model retains the diagonal stair but drops the peaked parapet and projecting lattice balcony."
+      "note": "The camera points to 0009454. Nearby details need another angle. The model retains the diagonal stair but drops the peaked parapet and projecting lattice balcony.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "b4ad32d34f1eebed6fa005e7465abb81dd8a18fd65c993819c41a8f47089e167",
+        "note": "The flight and balcony are visible at the left beside the church. The camera favors the church, leaving the north wall hard to assess."
+      }
     },
     {
       "id": "0042839",
@@ -278476,7 +278486,12 @@
       "photo": "c42dbbe3545ddc8beddbe54e3806edc24ba14dcbebfd267c8808eb269e1d0665",
       "model": "35fb7bd99e97a7885a5a642645c9389d18a6436305e08577e6f9cda849723a98",
       "finding": "mismatch",
-      "note": "The cream house has a raised central parapet, bay and garage where the game shows two doors."
+      "note": "The cream house has a raised central parapet, bay and garage where the game shows two doors.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "718efda2439251b4993196fb3f249c30658334e4d453bd9f72b52f965c9957a6",
+        "note": "The red tile cap sits above three window faces and the garage recedes below them. The cap is thinner and the wall brighter than in the photo."
+      }
     },
     {
       "id": "0010595",
@@ -280688,7 +280703,12 @@
       "photo": "c3881aabff7e6ce76bd75e612441088495ae634d1cc6c281387a2663a143ffcf",
       "model": "d46e69120403ebdd763ef48f8b917546982ee62b7a6a6762711fa0908b2571dc",
       "finding": "mismatch",
-      "note": "From the curb opposite the center door the cream wall has four red panels to either side. The game shows four tall windows across the whole wall."
+      "note": "From the curb opposite the center door the cream wall has four red panels to either side. The game shows four tall windows across the whole wall.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "d0f30bc8b0a283ccf6f5249afc8c15516a26fb190259912d5ad7a73dc7541127",
+        "note": "The red panels and tall door on the left flank the center portico. The English sign is visible above the arch. The smaller inscription, door hardware and paving differ."
+      }
     },
     {
       "id": "0026448",
@@ -280702,7 +280722,12 @@
       "photo": "cd3fda0b07f80451ad8c32f3deba8e6363fad2db2949f83b9f1bb07387ad9d34",
       "model": "88ac764c83ffaf345393e5e2f0bc9d0cdbf76e565984a6a4b41a4bfea8fd1073",
       "finding": "mismatch",
-      "note": "The exterior stair is present but the high gable and lattice balcony over the upper landing are missing."
+      "note": "The exterior stair is present but the high gable and lattice balcony over the upper landing are missing.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "3b41f2aa846970a99021ae24f0767a950843614433778c710b615aa9702fa9aa",
+        "note": "The brown garage and raised entry sit below the three-pane window and gable. The balcony projects over the entrance. Stucco color, metalwork and the neighboring building differ."
+      }
     },
     {
       "id": "0121440",
@@ -280716,7 +280741,12 @@
       "photo": "3ba78436f1303e338f81ec66c0acbf72db070043295276e669acd96930ffa9e3",
       "model": "9c267f911e78cf319517ffff159877ae4dfd5dd3ff195c1df267782bfd47be01",
       "finding": "mismatch",
-      "note": "The small cream house has a tile window bay and garage missing in the model."
+      "note": "The small cream house has a tile window bay and garage missing in the model.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "9c41757a83a81e5bc36765dbd9c6a775f0f36bfe37efa28955fd2a0f17213bf2",
+        "note": "The stairs are in the gap beyond the church. The camera mainly shows the church and only the north half of the bay. The canopy edge is shallower."
+      }
     },
     {
       "id": "0009454",
@@ -280730,7 +280760,12 @@
       "photo": "b4ab724c4c9d6ef3e0846f257e9c0c6de9a31945bd3f7da5bec3a070e1c89a08",
       "model": "b45d61686be1eaa579d45b8dbfc7d536a5f00c22d0558803c4e7e5ec1a0e65c7",
       "finding": "mismatch",
-      "note": "From the left the pitched red roof, pediment and tall cross are missing over the brown box."
+      "note": "From the left the pitched red roof, pediment and tall cross are missing over the brown box.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "13ac0090a0a4c5f44ac76b80b95f1838ac393b01c3ae87dd8c89ed5e88a93015",
+        "note": "From the north the two roof pitches meet at the cross. The entry and red panels are set back behind the planters. The street sign is missing."
+      }
     },
     {
       "id": "0026448",
@@ -280744,7 +280779,12 @@
       "photo": "33a41cb482c3a7c8e6ebd9fa34e0ca32d16dccf404bbd18f68d8687d50121033",
       "model": "13b455772a65a8e28427026211edde347aad0e95de535460e07e854c1e0a5ce9",
       "finding": "mismatch",
-      "note": "The house has a high peaked roof and a balcony over the stair landing missing in the game."
+      "note": "The house has a high peaked roof and a balcony over the stair landing missing in the game.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "cc45100771c380620a952b3df942da351387406f4967ccb8734a9bd966062436",
+        "note": "The roof now rises above the next house. The vent and pair of windows are visible from the north. The adjacent round gable is missing."
+      }
     },
     {
       "id": "0121440",
@@ -280758,7 +280798,12 @@
       "photo": "6942b263927237e9f005db1bd1390469df384a1a1948913c07e3fe467fcb7ae2",
       "model": "d4cd2f4d423ebf4d01f3ecff45b62498cb21f8150b9b4058c58571f2eda407f4",
       "finding": "mismatch",
-      "note": "The cream garage bay is replaced with a rigid flat two-door frontage."
+      "note": "The cream garage bay is replaced with a rigid flat two-door frontage.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "2ca622d01664fe94140d680cda566fe451d910762dddfe7df32b40cc32ccb8fb",
+        "note": "This view along the street shows the higher yellow wall beyond the church. The turn of the bay is visible. Farther south several buildings still differ."
+      }
     },
     {
       "id": "0009454",
@@ -280772,7 +280817,12 @@
       "photo": "2ac31950f1d5f03a8e99be58789f0625b3e06f4333c1ba24e4aabe8d42ed4cbc",
       "model": "d0f35952f43886207f05cfa8a89f8068d6cb4a99cd3b821a05aca85ac6736682",
       "finding": "mismatch",
-      "note": "The photo shows a central arched entry, planted beds and tiled roof. The model has glazing and a single door near the left end."
+      "note": "The photo shows a central arched entry, planted beds and tiled roof. The model has glazing and a single door near the left end.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "94659b5e42dbdb02fc955280e72754b1703e2ebb666080df10ebffffe3dad990",
+        "note": "The arched doors are recessed and the lintel sits below the triangular pediment. The plaques and planting are simplified."
+      }
     },
     {
       "id": "0026448",
@@ -280786,7 +280836,12 @@
       "photo": "7bc51064707b60e365a8bcd62424b3761581f3c682e9cdeed6f939b01270bd02",
       "model": "6a207f80180e6b71000b3dcd12537165ccd1fe151a9d132f3b4d8dacc904c1ac",
       "finding": "mismatch",
-      "note": "A low garage opening and three top windows under a peak are replaced with misplaced wall details and a level cornice."
+      "note": "A low garage opening and three top windows under a peak are replaced with misplaced wall details and a level cornice.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "5912b023d91d5b4bd5f73a103d475787afc328494d452559eafd9507e90e236f",
+        "note": "The green blocks and stair rail are visible below the balcony. The siding lacks the horizontal joints of the upper level."
+      }
     },
     {
       "id": "0121440",
@@ -280800,7 +280855,12 @@
       "photo": "2252372f6ab6ca84f1911c8d7fe7a3330f838549de5d9dcea88a454973d2b2f2",
       "model": "76350cb9fe4723588f2c4732edce23e514eb4c46f0dea0ce79cb74431ec8025a",
       "finding": "mismatch",
-      "note": "Front on, the stucco rises above the projecting bay over the garage. The model ends at a flat parapet and omits the bay."
+      "note": "Front on, the stucco rises above the projecting bay over the garage. The model ends at a flat parapet and omits the bay.",
+      "recheck": {
+        "revision": "nineteenth-v1",
+        "model": "bf4b8237e75bd2f2cbc7afce70c117268b47c05a58b01d627d9c3dfdc6227d69",
+        "note": "The yellow wall has a center step and a projecting bay over the inset garage. The drainpipe is absent and the stair to the next house is missing."
+      }
     }
   ]
 }

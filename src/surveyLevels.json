@@ -85,5 +85,8 @@
   "0001152": { "street": "5th Avenue", "x": -4834.99, "vertices": 13, "height": 9.9, "overview": 8.1 },
   "0001938": { "street": "Geary Boulevard", "x": -6131.98, "vertices": 20, "height": 17.8, "overview": 14.96 },
   "0001496": { "street": "18th Avenue", "x": -6168.74, "vertices": 27, "height": 13.24, "overview": 9.7 },
-  "0000771": { "street": "18th Avenue", "x": -6106.08, "vertices": 35, "height": 15.47, "overview": 9.02 }
+  "0000771": { "street": "18th Avenue", "x": -6106.08, "vertices": 35, "height": 15.47, "overview": 9.02 },
+  "0009454": { "street": "19th Avenue", "x": -6517.18, "vertices": 8, "height": 8.86, "overview": 4.57 },
+  "0026448": { "street": "19th Avenue", "x": -6517.03, "vertices": 8, "height": 10.43, "overview": 7.3 },
+  "0121440": { "street": "19th Avenue", "x": -6532.58, "vertices": 11, "height": 6.9, "overview": 6.1 }
 }
