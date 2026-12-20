@@ -9,6 +9,7 @@ export async function checkPresidio(page) {
     async ({ routes, tubes }) => {
       const { walker, world, city } = demo
       const { elevations } = await import('/tools/park-ray.ts')
+      const { staticRoad } = await import('/tools/static-road.ts')
       const decks = city.getObjectByName('Golden Gate approaches')
       // Follow the concrete cap along the outside of each fork. The two
       // individual road masks used to leave a 7–20 m opening between rails.
@@ -41,23 +42,25 @@ export async function checkPresidio(page) {
         const hill = walker.position.y
         const start = points[a - 10],
           end = points[b + 10]
-        walker.spawn(start[0], start[1])
-        const yaw = Math.atan2(end[1] - start[1], end[0] - start[0])
-        const span = Math.hypot(end[0] - start[0], end[1] - start[1])
-        let worst = 0
-        for (let j = 0; j < Math.ceil(span * 10); j++) {
-          walker.tick(Math.cos(yaw), Math.sin(yaw), 6)
+        staticRoad(demo.traffic, () => {
+          walker.spawn(start[0], start[1])
+          const yaw = Math.atan2(end[1] - start[1], end[0] - start[0])
+          const span = Math.hypot(end[0] - start[0], end[1] - start[1])
+          let worst = 0
+          for (let j = 0; j < Math.ceil(span * 10); j++) {
+            walker.tick(Math.cos(yaw), Math.sin(yaw), 6)
+            const { x, y, z } = walker.position
+            const d = Math.hypot(x - start[0], z - start[1])
+            if (d > 38 && d < span - 38)
+              worst = Math.max(worst, Math.abs(y - 0.88 - world.highway.road(x, z, y)?.h))
+          }
           const { x, y, z } = walker.position
-          const d = Math.hypot(x - start[0], z - start[1])
-          if (d > 38 && d < span - 38)
-            worst = Math.max(worst, Math.abs(y - 0.88 - world.highway.road(x, z, y)?.h))
-        }
-        const { x, y, z } = walker.position
-        checks.push({
-          hill: hill - mid[2],
-          worst,
-          miss: Math.hypot(x - end[0], z - end[1]),
-          level: y - end[2],
+          checks.push({
+            hill: hill - mid[2],
+            worst,
+            miss: Math.hypot(x - end[0], z - end[1]),
+            level: y - end[2],
+          })
         })
       }
       const crossings = []
@@ -76,27 +79,29 @@ export async function checkPresidio(page) {
           routes.find((r) => r.points.at(-1)[0] === path[0][0])?.points.at(-6) ?? extend(path[0], path[1])
         const end =
           routes.find((r) => r.points[0][0] === path.at(-1)[0])?.points[5] ?? extend(path.at(-1), path.at(-2))
-        for (const fraction of [0, -0.74, 0.74]) {
-          walker.spawn(start[0], start[1] + fraction * path[0][3])
-          let error = 0,
-            failed
-          const pos = walker.position
-          for (const [x, z, h, w] of [...path, [end[0], end[1], null, path.at(-1)[3]]]) {
-            const v = z + fraction * w
-            let count = 0
-            while (Math.hypot(pos.x - x, pos.z - v) > 0.22) {
-              if (++count > 140) {
-                failed = { x, v, pos: pos.toArray() }
-                break
+        staticRoad(demo.traffic, () => {
+          for (const fraction of [0, -0.74, 0.74]) {
+            walker.spawn(start[0], start[1] + fraction * path[0][3])
+            let error = 0,
+              failed
+            const pos = walker.position
+            for (const [x, z, h, w] of [...path, [end[0], end[1], null, path.at(-1)[3]]]) {
+              const v = z + fraction * w
+              let count = 0
+              while (Math.hypot(pos.x - x, pos.z - v) > 0.22) {
+                if (++count > 140) {
+                  failed = { x, v, pos: pos.toArray() }
+                  break
+                }
+                const d = Math.hypot(pos.x - x, pos.z - v)
+                walker.tick((x - pos.x) / d, (v - pos.z) / d, 10)
               }
-              const d = Math.hypot(pos.x - x, pos.z - v)
-              walker.tick((x - pos.x) / d, (v - pos.z) / d, 10)
+              if (failed) break
+              if (h !== null) error = Math.max(error, Math.abs(pos.y - h - 0.88))
             }
-            if (failed) break
-            if (h !== null) error = Math.max(error, Math.abs(pos.y - h - 0.88))
+            crossings.push({ name: road.name, fraction, hill, error, failed })
           }
-          crossings.push({ name: road.name, fraction, hill, error, failed })
-        }
+        })
       }
       const [x, z, h] = routes[0].points.find(([x]) => x > -4910)
       const levels = elevations(decks, x, z)

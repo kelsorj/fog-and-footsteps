@@ -44,8 +44,8 @@ export async function checkWaterfront(page) {
     const { surfaceAt } = await import('/tools/park-ray.ts')
     const { terminal } = await import('/src/ferryBuilding.ts')
     const hit = (name, x, z) => surfaceAt(city.getObjectByName(name), x, z)
-    const walk = async (p, dx, dz, steps) => {
-      await world.arrive(...p, true)
+    const { staticRoad } = await import('/tools/static-road.ts')
+    const measure = (p, dx, dz, steps) => {
       const { x, z } = walker.position
       const shift = Math.hypot(x - p[0], z - p[1])
       let maxError = 0
@@ -55,6 +55,10 @@ export async function checkWaterfront(page) {
         maxError = Math.max(maxError, Math.abs(a.y - walker.at(a.x, a.z) - 0.88))
       }
       return { shift, distance: Math.hypot(walker.position.x - x, walker.position.z - z), maxError }
+    }
+    const walk = async (p, dx, dz, steps) => {
+      await world.arrive(...p, true)
+      return measure(p, dx, dz, steps)
     }
     const along = (p, q, n) => {
       const dx = q[0] - p[0],
@@ -71,7 +75,9 @@ export async function checkWaterfront(page) {
     ]) {
       const dx = Math.cos(a),
         dz = Math.sin(a)
-      bridges.push(await walk([x - 40 * dx, z - 40 * dz], dx, dz, 865))
+      const start = [x - 40 * dx, z - 40 * dz]
+      await world.arrive(...start, true)
+      bridges.push(staticRoad(demo.traffic, () => measure(start, dx, dz, 865)))
     }
     const gangways = []
     for (const [u, end] of [[-84, 14], [25, 19], [119, 25]]) {
