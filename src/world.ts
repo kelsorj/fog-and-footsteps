@@ -94,7 +94,7 @@ import { marketFront } from './marketBuildings'
 import { fireboatHouse, stationFront } from './fireStations'
 import { pierFront } from './pierFront'
 import { boatLots, parkLandmarks } from './parkShore'
-import { LandscapesMap, type Landscapes } from './landscapes'
+import { hillStands, LandscapesMap, type Landscapes } from './landscapes'
 import { boatColliders, onDock } from './rowing'
 import { retailLots, lotRoof } from './stonestown'
 import { mastLots, towerFeet, sutroX, sutroZ } from './sutro'
@@ -178,7 +178,8 @@ import { santiagoBuilding, santiagoGround, santiagoTrees } from './santiago'
 import { vicenteHouse } from './vicente'
 import { wawonaCottage } from './wawona'
 import { sloatGarden } from './sloatGarden'
-import { sutroStands } from './mountSutro'
+import { buildMcLaren, tankPlans } from './mclaren'
+import { bernalFence, bernalWalk, buildBernal } from './bernal'
 import { groveBuilding, groveTrees } from './sloatGrove'
 import { motorCourt, oceanPark } from './oceanPark'
 import { sloatWings } from './sloatPlan'
@@ -481,7 +482,7 @@ function groundTexture(
     paintCrossings(g, block.details)
     g.lineCap = 'round'
     for (const { p, id } of block.b) {
-      if (palaceLots.has(id)) continue
+      if (palaceLots.has(id) || id === '0003030') continue
       draw(p)
       g.closePath()
       g.strokeStyle = '#1a16132d'
@@ -1218,6 +1219,8 @@ export class CityWorld {
       new OpenSpaces(spaces),
       streetData.groundPlans['0000004'],
     )
+    buildBernal(scene, this.terrain, finish, player)
+    buildMcLaren(scene, this.terrain, finish, player)
     buildSummit(scene, this.terrain, finish, streetData.summit)
     this.additions = buildWest(scene, this.terrain, finish, landscapes.west, landscapes.basins)
     hallColliders(player)
@@ -1284,7 +1287,7 @@ export class CityWorld {
         read<Block>(key)
           .then((data) => {
             const { roads, details } = this.streets.tile(key, data.r)
-            data.r = roads
+            data.r = roads.filter(([name, , path]) => !bernalWalk(name, path))
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' ? trees.map(irvingTree)
@@ -1341,6 +1344,10 @@ export class CityWorld {
                 const pier = pierPlan(lot)
                 if (pier) return pier
               }
+              if (lot.id === '9000072') return [] // Duplicate La Grande outline
+              const tank = tankPlans.get(lot.id)
+              if (tank) return [{ ...lot, p: tank.p, base: tank.base, top: tank.top }]
+              if (lot.id === '0003030') return [{ ...lot, p: bernalFence, base: 120, top: 159.74 }]
               if (lot.id === fireboatHouse.id) return [fireboatHouse]
               const wings = sloatWings.get(lot.id)
               if (wings) return wings
@@ -1506,6 +1513,7 @@ export class CityWorld {
   // publishes any paving. Only doors that survived all overrides count.
   private buildings(key: string, data: Block, near: boolean, b: Batch, block: Loaded, renderedDrives?: Set<string>) {
     for (const item of data.b) {
+      if (item.id === '0003030' || tankPlans.has(item.id)) continue // Permanent hilltop models
       const platform = thirdPlatform(b, item, near ? this.player : undefined)
       if (platform) {
         block.colliders.push(...platform)
@@ -1813,9 +1821,9 @@ export class CityWorld {
       ...this.cores,
       ...rows.flatMap((t) => t.b).filter((b) => !palaceLots.has(b.id) || b.id === hall),
     ]
-    // Keep forest landings on the hillside, even beside a switchback.
-    const forest = this.land.onSutro(x, z)
-    const trunks = nearby.flatMap((key) => sutroStands.get(key) ?? [])
+    // Keep trail landings on the hillside, even beside a switchback.
+    const forest = this.land.onHillside(x, z)
+    const trunks = nearby.flatMap((key) => hillStands.get(key) ?? [])
     const valid = (a: number, b: number) =>
       (this.deckAt(a, b) ?? this.terrain.at(a, b)) > 0.15 &&
       !inLagoon(a, b) &&

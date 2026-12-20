@@ -1,3 +1,5 @@
+import { paintMcLaren } from './mclaren'
+import { bernalWalk, paintBernal } from './bernal'
 import { paintSutro } from './mountSutro'
 import { workingOutlines } from './workingPiers'
 import { coveWater } from './pier70'
@@ -74,6 +76,7 @@ export class Inset {
     }
     atlas.streets.forEach((path, k) => {
       const name = atlas.names?.[k] ?? ''
+      if (bernalWalk(name, path)) return
       const major = / (St|Ave|Blvd|Dr|Way|Rd|Hwy)$/.test(name) || /Broadway|Embarcadero/.test(name)
       for (let j = 1; j < path.length; j++) {
         const a = path[j - 1],
@@ -278,6 +281,8 @@ export class Inset {
       g.fillStyle = '#1b4d64'
       g.fill(coveWater(yard.shore))
     }
+    paintMcLaren(g, x - r, z - r, 2 * r, 2 * r, true)
+    paintBernal(g, x - r, z - r, 2 * r, 2 * r, true)
     paintSutro(g, x - r, z - r, 2 * r, 2 * r, true)
     this.world.land.waterMap(g, x - r, z - r, r * 2, r * 2, true)
     paintKezar(g, x - r, z - r, r * 2, r * 2, true)

@@ -53,10 +53,10 @@ COVER = {
 WATER = 30969894
 
 
-def survey():
-    area = sh.transform(sh.box(*BOUNDS), utm, interleaved=False)
+def survey(bounds=BOUNDS, levels=range(8)):
+    area = sh.transform(sh.box(*bounds), utm, interleaved=False)
     inverse = Transformer.from_crs(3857, 26910, always_xy=True).transform
-    for key in nodes(read(fetch("ept.json")), range(8), [area]):
+    for key in nodes(read(fetch("ept.json")), levels, [area]):
         las = laspy.read(
             fetch(f"ept-data/{key}.laz"), laz_backend=laspy.LazBackend.Lazrs
         )
@@ -164,8 +164,8 @@ def coords(line):
     return np.round(sh.get_coordinates(line.simplify(0.45)), 1).tolist()
 
 
-def crowns(samples, mask):
-    left, top, right, bottom = BOUNDS
+def crowns(samples, mask, bounds=BOUNDS):
+    left, top, right, bottom = bounds
     west, north, w, d, step = read(WORLD / "index.json")["grid"]
     terrain = np.fromfile(WORLD / "relief.bin", "<i2").reshape(d, w).astype("f4") / 100
     high = np.zeros(((bottom - top) // 2, (right - left) // 2), dtype="f4")

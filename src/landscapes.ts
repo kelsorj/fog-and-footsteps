@@ -22,7 +22,16 @@ import {
   crossings,
 } from './parkWater'
 import { sutro } from './sutro'
-import { paintSutro, sutroFloor, sutroStands, sutroTrees, type Trunk } from './mountSutro'
+import { paintSutro, sutroFloor, sutroCanopy, sutroTrees, type Trunk } from './mountSutro'
+import { mclarenFloor, mclarenTrees, paintMcLaren } from './mclaren'
+import { bernalFloor, bernalTrees, paintBernal, bernalGrass } from './bernal'
+
+export const hillStands = new Map<string, typeof sutroCanopy>()
+for (const tree of [...sutroCanopy, ...bernalTrees, ...mclarenTrees]) {
+  const key = Math.floor(tree[0] / 250) + '_' + Math.floor(tree[1] / 250)
+  if (!hillStands.has(key)) hillStands.set(key, [])
+  hillStands.get(key)!.push(tree)
+}
 
 export type Landscapes = {
   west: WesternSites
@@ -182,7 +191,7 @@ export class LandscapesMap {
         )
       }
     }
-    for (const [k, trees] of sutroStands) {
+    for (const [k, trees] of hillStands) {
       const b = new Batch(t, finish)
       sutroTrees(b, trees)
       this.stands.set(k, { points: [], group: new T.Group() })
@@ -205,8 +214,12 @@ export class LandscapesMap {
       if (y !== undefined) return y
     }
   }
-  onSutro(x: number, z: number) {
-    return this.ctx.isPointInPath(sutroFloor, x, z, 'evenodd')
+  onHillside(x: number, z: number) {
+    return (
+      this.ctx.isPointInPath(sutroFloor, x, z, 'evenodd') ||
+      this.ctx.isPointInPath(bernalFloor, x, z, 'evenodd') ||
+      this.ctx.isPointInPath(mclarenFloor, x, z, 'evenodd')
+    )
   }
   submerged(x: number, z: number) {
     return (
@@ -247,6 +260,8 @@ export class LandscapesMap {
   }
   paint(g: CanvasRenderingContext2D, x: number, z: number, w = 250, d = 250) {
     if (x + w > 3100) return this.islands.paint(g, x, z, w, d)
+    paintBernal(g, x, z, w, d)
+    paintMcLaren(g, x, z, w, d)
     if (x > -1500 || z + d < -975 || x + w < -10000 || z > 8750) return
     summitGround(g, this.summit, x, z, w, d)
     if (x > -4200) {
@@ -300,11 +315,12 @@ export class LandscapesMap {
     for (const [x, z, w, h] of [
       [3100, -4200, 1850, 3250],
       [-10000, 5350, 3450, 3400],
+      [-1625, 5040, 785, 440],
       [-5650, 2350, 2050, 2000],
       [-5650, -600, 415, 350],
       [-8250, 4750, 550, 550],
       [-9450, 4825, 750, 500],
-      [-2800, 7050, 1350, 850],
+      [-3550, 7050, 2450, 1700],
       [-9300, 850, 5100, 1375],
       [-9750, -975, 2400, 1500],
     ]) {
@@ -328,7 +344,8 @@ export class LandscapesMap {
   }
   details(b: Batch, x: number, z: number, trunk: Trunk) {
     const key = x / 250 + '_' + z / 250
-    const forest = sutroStands.get(key)
+    bernalGrass(b, x, z)
+    const forest = hillStands.get(key)
     if (forest) sutroTrees(b, forest, trunk)
     const canopy = this.stands.get(key)
     if (canopy?.points.length) urbanTrees(b, canopy.points, 2.28)

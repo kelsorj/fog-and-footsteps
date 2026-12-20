@@ -123,6 +123,42 @@ export async function checkSites(page) {
   assert.ok(forest.closest > 0.45 && forest.closest < 1.4, info)
   assert.ok(Math.hypot(forest.start[0] + 4945, forest.start[2] - 3236) < 0.2 && forest.walk > 33, info)
   console.log('Mount Sutro forest landing, trunk collision and Historic Trail walk passed.')
+  const hill = await page.evaluate(async () => {
+    const { walker, world } = demo
+    await world.arrive(-1376, 5306)
+    const landing = Math.hypot(walker.position.x + 1376, walker.position.z - 5306)
+    for (let i = 0; i < 250; i++) walker.tick(0, -1, 4)
+    const fence = walker.position.z
+    await world.arrive(-1357, 5303, true)
+    const start = walker.position.clone()
+    for (let i = 0; i < 570; i++) walker.tick(-0.999, -0.038, 4)
+    const trail = start.distanceTo(walker.position)
+    const roads = world.loaded.get('-6_21').data.r.filter(([name]) => name.startsWith('Bernal Heights'))
+    return { landing, fence, trail, streets: roads.length, loop: roads.some(([, , p]) => p.length === 19) }
+  })
+  assert.ok(hill.landing < 0.2 && hill.fence > 5299 && hill.fence < 5301, JSON.stringify(hill))
+  assert.ok(hill.trail > 35 && hill.streets > 0 && !hill.loop, JSON.stringify(hill))
+  console.log('Bernal Heights trail landing, summit fence and gated walk passed.')
+  const mclaren = await page.evaluate(async () => {
+    const { walker, world } = demo
+    async function walk(x, z, dx, dz, count) {
+      await world.arrive(x, z)
+      const start = walker.position.clone()
+      for (let i = 0; i < count; i++) walker.tick(dx, dz, 4)
+      return [Math.hypot(start.x - x, start.z - z), start.distanceTo(walker.position)]
+    }
+    const tower = await walk(-2539, 7338, 0.985, 0.174, 500)
+    const lots = world.loaded.get('-11_29').data.b.filter(b => ['9000072', '0123879'].includes(b.id))
+    const aisle = await walk(-1976, 7713, 0.925, 0.381, 320)
+    const trail = await walk(-1588.6, 7806.4, -0.974, -0.226, 700)
+    return { tower, aisle, trail, ids: lots.map(b => b.id) }
+  })
+  assert.deepEqual(mclaren.ids, ['0123879'])
+  for (const [start] of [mclaren.tower, mclaren.aisle, mclaren.trail])
+    assert.ok(start < 0.2, JSON.stringify(mclaren))
+  assert.ok(mclaren.tower[1] > 24 && mclaren.tower[1] < 26, JSON.stringify(mclaren))
+  assert.ok(mclaren.aisle[1] > 20 && mclaren.trail[1] > 44, JSON.stringify(mclaren))
+  console.log('McLaren trail, amphitheater aisle and La Grande tank collision passed.')
   // Test the actual link. A camera target in the water fails arrival even in flight mode.
   await page.evaluate(() => {
     location.hash = 'merced'

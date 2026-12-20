@@ -160,12 +160,22 @@ Press **G** to choose a view or append its shortcut to the game URL.
 | --- | --- |
 | `/#mount-sutro` | [Mount Sutro](docs/mount-sutro.jpg) from above Crestmont Drive, looking toward UCSF Parnassus |
 | `/#sutro-trail` | [Historic Trail](docs/sutro-trail.jpg) on foot below the summit |
+| `/#bernal-heights` | [Bernal Heights Park](docs/bernal-heights.jpg) above the gated ridge walk and hillside paths |
+| `/#bernal-summit` | [Bernal summit](docs/bernal-summit.jpg) by the fenced radio building |
+| `/#mclaren` | [John McLaren Park](docs/mclaren.jpg) above Mansell, looking south toward Gleneagles and Crocker Amazon |
+| `/#la-grande` | [La Grande Tank](docs/la-grande.jpg) on foot above the Upper Reservoir |
 | `/#sutro` | [Sutro Tower](docs/sutro.jpg) with three open truss legs, equipment decks and separate antenna masts |
 | `/#stonestown` | [Stonestown Galleria](docs/stonestown.jpg) with stepped rooflines, skylights, shop entrances and parking aisles |
 | `/#merced` | [Lake Merced and Harding Park](docs/merced.jpg) with water in all three mapped basins, fairways, bunkers and cart paths |
 | `/#boathouse` | [Pacific Rowing Club](docs/boathouse.jpg) from a floating dock at the Lake Merced Boathouse |
 | `/#hallidie` | [Hallidie Plaza](docs/hallidie.jpg) looking down the steps toward the Powell Street concourse |
 | `/#turnaround` | [Powell and Market](docs/turnaround.jpg) facing the cable car turntable and ticket kiosk |
+
+[Bernal Heights Park](https://sfrecpark.org/facilities/facility/details/Bernal-Heights-Park-151) has open grassland, a gated paved walk, smaller paths and a [summit communications tower](https://www.sfmta.com/blog/view-bernal-heights). The game shows a dry-season hillside. The summit compound, gate design and plantings are approximations.
+
+In [McLaren Park](https://sfrecpark.org/DocumentCenter/View/138/McLaren-Park-Trail-Info-PDF) the woods continue around the Upper Reservoir, McNab Lake and [Jerry Garcia Amphitheater](docs/garcia.jpg). The [blue La Grande Tank](https://www.sfheritage.org/heritage-in-the-neighborhoods/la-grande-water-tank-pride-of-the-excelsior/) and both tanks near Mansell use circular walls fitted to the 2023 USGS scan. The seating, field markings and tank details are approximate. The paths depict mapped alignments. Stair markings follow the terrain.
+
+Regenerate with `.venv/bin/python tools/bernal.py` and `.venv/bin/python tools/mclaren.py` after the landscape and open space steps. Both scripts use the same [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) extract under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/) and [USGS lidar](https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json) as Mount Sutro. Tree positions represent local peaks in the canopy. Paths, buildings and athletic fields have clearance buffers.
 
 The [Mount Sutro layer](src/mountSutro.json) covers the forest above Parnassus and adjoining woods toward Sutro Tower and Laguna Honda. The trail lines and woodland boundaries come from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). [UCSF’s reserve guide](https://www.ucsf.edu/about/locations/mount-sutro-open-space-reserve) describes the forest and Rotary Meadow. The game keeps a clearing there based on the 2022 USDA NAIP image and a break in the canopy.
 

@@ -13,12 +13,7 @@ export const sutroFloor = paths(sutro.floor)
 const meadow = trace(sutro.meadow as Point[])
 const trails = paths(sutro.trail)
 const access = paths(sutro.road)
-export const sutroStands = new Map<string, V[]>()
-for (const tree of sutro.trees as V[]) {
-  const key = Math.floor(tree[0] / 250) + '_' + Math.floor(tree[1] / 250)
-  if (!sutroStands.has(key)) sutroStands.set(key, [])
-  sutroStands.get(key)!.push(tree)
-}
+export const sutroCanopy = sutro.trees as V[]
 
 export function paintSutro(
   g: CanvasRenderingContext2D,
