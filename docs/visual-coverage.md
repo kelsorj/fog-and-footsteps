@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**135,162 of 176,347 buildings (76.65%)** have a recorded comparison. 41,185 still lack an individual visual check. Street photos show usable detail for 12,322 buildings (6.99%).
+**148,346 of 176,347 buildings (84.12%)** have a recorded comparison. 28,001 still lack an individual visual check. Street photos show usable detail for 12,360 buildings (7.01%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,12 +10,12 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 135,162 | 76.65% | 41,185 | 12,322 | 7,877 | 4,445 | 1,519 | 121,321 |
+| Citywide | 176,347 | 148,346 | 84.12% | 28,001 | 12,360 | 7,909 | 4,451 | 1,529 | 134,457 |
 | Bayview Hunters Point | 11,181 | 2,204 | 19.71% | 8,977 | 36 | 30 | 6 | 5 | 2,163 |
 | Bernal Heights | 7,050 | 7,050 | 100.00% | 0 | 32 | 22 | 10 | 3 | 7,015 |
 | Castro/Upper Market | 4,937 | 4,937 | 100.00% | 0 | 16 | 12 | 4 | 1 | 4,920 |
 | Chinatown | 1,046 | 1,046 | 100.00% | 0 | 110 | 59 | 51 | 2 | 934 |
-| Excelsior | 10,690 | 2,285 | 21.38% | 8,405 | 35 | 21 | 14 | 4 | 2,246 |
+| Excelsior | 10,690 | 3,070 | 28.72% | 7,620 | 35 | 21 | 14 | 4 | 3,031 |
 | Financial District/South Beach | 1,225 | 1,225 | 100.00% | 0 | 22 | 19 | 3 | 2 | 1,201 |
 | Glen Park | 3,188 | 3,188 | 100.00% | 0 | 15 | 12 | 3 | 2 | 3,171 |
 | Golden Gate Park | 369 | 369 | 100.00% | 0 | 119 | 82 | 37 | 7 | 243 |
@@ -29,10 +29,10 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Lone Mountain/USF | 2,495 | 2,495 | 100.00% | 0 | 201 | 143 | 58 | 1 | 2,293 |
 | Marina | 4,415 | 4,415 | 100.00% | 0 | 19 | 13 | 6 | 2 | 4,394 |
 | McLaren Park | 233 | 233 | 100.00% | 0 | 27 | 23 | 4 | 27 | 179 |
-| Mission | 8,139 | 1,452 | 17.84% | 6,687 | 25 | 17 | 8 | 10 | 1,417 |
+| Mission | 8,139 | 8,139 | 100.00% | 0 | 25 | 17 | 8 | 10 | 8,104 |
 | Mission Bay | 420 | 420 | 100.00% | 0 | 7 | 6 | 1 | 0 | 413 |
 | Nob Hill | 1,792 | 1,792 | 100.00% | 0 | 13 | 9 | 4 | 3 | 1,776 |
-| Noe Valley | 6,356 | 644 | 10.13% | 5,712 | 18 | 8 | 10 | 4 | 622 |
+| Noe Valley | 6,356 | 6,356 | 100.00% | 0 | 56 | 40 | 16 | 14 | 6,286 |
 | North Beach | 1,664 | 1,664 | 100.00% | 0 | 39 | 27 | 12 | 0 | 1,625 |
 | Oceanview/Merced/Ingleside | 7,337 | 7,337 | 100.00% | 0 | 90 | 63 | 27 | 4 | 7,243 |
 | Outer Mission | 6,269 | 6,269 | 100.00% | 0 | 107 | 69 | 38 | 20 | 6,142 |
@@ -54,7 +54,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 2,353 | 17.10% | 11,404 | 744 | 411 | 333 | 195 | 1,414 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 124,324 buildings have [aerial comparisons](aerial-checks.json), including 3,003 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,182 distinct buildings. They do not increase the coverage count.
+Across the city, 137,508 buildings have [aerial comparisons](aerial-checks.json), including 3,051 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,191 distinct buildings. They do not increase the coverage count.
 
 ## Automated roof screening
 

@@ -7,6 +7,7 @@ import { griffithGround } from './griffith'
 import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
+import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
 import { mansellHome } from './mansellHomes'
 import { hasMiltonHome, miltonHome } from './miltonHomes'
@@ -624,6 +625,8 @@ function architecture(
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
         streetFronts(batch, item, near) ??
+        noeFronts(batch, item, near, entry.owned,
+          near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
         mansellHome(batch, item, near) ??
         miltonHome(batch, item, near, near && hasMiltonHome(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1312,6 +1315,8 @@ export class CityWorld {
                 santiagoTree(key, x, z) &&
                 !balboaPlanter(x, z) &&
                 riveraTree(x, z) &&
+                // The sidewalk opens in front of the Clipper steps above the tree row.
+                !(x === -3250.9 && z === 4350.1) &&
                 // University Street has a clipped hedge along the end wall of 0129138.
                 !(key === '-6_30' && x >= -1483.3 && x <= -1472.5 && z >= 7561 && z <= 7562.1) &&
                 // Open driveway to the San Bruno roll-up. Keep the tree at the office.

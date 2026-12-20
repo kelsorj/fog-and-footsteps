@@ -942,6 +942,9 @@ async function checkHouseSteps(page) {
     const { walker, world } = demo
     const routes = []
     for (const [x, z, vx, vz, u, v, ux, uz, travel, floor] of [
+      [-3253.4, 4344.96, 6.09, 0.48, 4.3, 3.9, 0, -1, 3.2, 109.2],
+      // Enter between the two raised garden beds on Jersey Street.
+      [-2975.26, 4213.5, -19.84, -1.61, 9.95, 4.32, 0, -1, 3.56, 69.94],
       // Milton runs straight out to the sidewalk. Bosworth rises across the facade.
       [-2773.15, 6090.61, -0.24, 7.57, 3.15, 5.55, 0, -1, 4.82, 57.14],
       [-2774.11, 6098.16, -0.24, 7.54, 2.56, 5.55, 0, -1, 4.82, 57.46],
@@ -984,5 +987,5 @@ async function checkHouseSteps(page) {
     else assert.ok(r.climb > 2.25 && r.climb < 2.95, JSON.stringify(r))
     assert.ok(Math.abs(r.out) < 0.2 && Math.abs(r.drop) < 0.18, JSON.stringify(r))
   }
-  console.log('Both directions of fifteen Milton, Bosworth, Irving and 21st stair flights passed.')
+  console.log('Both directions of seventeen Clipper, Jersey, Milton, Bosworth, Irving and 21st stair flights passed.')
 }
