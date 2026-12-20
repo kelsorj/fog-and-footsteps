@@ -158,6 +158,7 @@ import { pachecoBuilding } from './pacheco'
 import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
 import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
+import { lincolnHigh } from './lincolnHigh'
 import { rossiBleachers } from './rossi'
 import { richmondBuilding } from './richmond'
 import { nineteenthBuilding, nineteenthDrives } from './nineteenth'
@@ -585,6 +586,9 @@ function architecture(
         richmondBuilding(batch, item, near, entry.owned) ??
         nineteenthBuilding(batch, item, near, entry.owned,
           near && (id === '0026448' || id === '0121440') ? { walker: world, colliders: entry.colliders } : undefined) ??
+        lincolnHigh(batch, item, near, entry.owned,
+          near && (id === '0002404' || id === '0014105' || id === '0000228' || id === '0000231')
+            ? { walker: world, colliders: entry.colliders, trees: urbanTrees } : undefined) ??
         rossiBleachers(batch, item, near, near && id === '0154382' ? { walker: world, colliders: entry.colliders } : undefined) ??
         grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??

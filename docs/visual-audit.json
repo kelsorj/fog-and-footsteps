@@ -280874,7 +280874,12 @@
       "photo": "e9b0b8764a6c504e32a32b1eca6ba8981e8cd3c81169ebd07da379072f977708",
       "model": "348d713e387ec0258fb5c0c58c98aa43f4ef57aa323ec03f230ab07fba1e7b28",
       "finding": "mismatch",
-      "note": "The low red wall with school lettering and a single band of windows becomes a three story residential block beside the field."
+      "note": "The low red wall with school lettering and a single band of windows becomes a three story residential block beside the field.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "62b32d80e966c2bdbe36396313181022b179c5639f4eabf0f32a808566b2017c",
+        "note": "The stair and lettering are visible at the left. The rail along the raised walk is less prominent and the smaller writing is absent."
+      }
     },
     {
       "id": "0000228",
@@ -280888,7 +280893,12 @@
       "photo": "3a9936d81972fb4b63027864b3ca18f359f75660370a2e9b2e04aa1234bac38d",
       "model": "f97fa9b8d9c906f65545ce2acbcca19930c91945a5f07e05df2ca63d1e48495b",
       "finding": "mismatch",
-      "note": "The red doorway with white surround beside the taller cream volume becomes paired residential entries in a two story wall."
+      "note": "The red doorway with white surround beside the taller cream volume becomes paired residential entries in a two story wall.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "2028d82f573940a821222ef81741e3f894392d4632e8d78f9f920965e04f5a34",
+        "note": "The single door beside the small window is visible under the low roof. The return at the cream wall and door glass differ."
+      }
     },
     {
       "id": "0000469",
@@ -280902,7 +280912,12 @@
       "photo": "b239ec04b5e41c22c7de08d38ccbdce3b34a6f37469cc86d5e8c72b34e78fbc2",
       "model": "5dd442a53754517dbb8359b8fefa175a1dbf283da52485ced736f23b40d7b2cb",
       "finding": "mismatch",
-      "note": "Wide rows of white classroom windows and the recessed lower doors are replaced by dark separated windows and narrow entries."
+      "note": "Wide rows of white classroom windows and the recessed lower doors are replaced by dark separated windows and narrow entries.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "a0174ac799f0ae61d898bf093ec6f256d329e738aa659d56511c2711af4d861a",
+        "note": "The low connector and the taller red section are visible through the trees. The frames have less white trim."
+      }
     },
     {
       "id": "0000231",
@@ -280916,7 +280931,12 @@
       "photo": "81cc56a3c6d00ac34c2e104c7508983b3bcdd3d704249908db9674cb406cc7d8",
       "model": "c11dea40f23f329e9dbde6a42cac1a6e2bc10f879555d2365adee00d025c1430",
       "finding": "partial",
-      "note": "The building stands by the crossing, but the tree and the foreground corner obscure the entrance and much of the side."
+      "note": "The building stands by the crossing, but the tree and the foreground corner obscure the entrance and much of the side.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "12d6d32ae58a1972af20cd848d2c433c74688fff087f3b4491012bf4cdb4a711",
+        "note": "The camera looks straight into the walls beside the gym. The corresponding photo looks down the street, so this angle is inconclusive."
+      }
     },
     {
       "id": "0014105",
@@ -280930,7 +280950,12 @@
       "photo": "3a5427e960b146dd682d767ce2d5f6abe88db751a8049628cfbebd3f6372a663",
       "model": "43381d7478c147794cf210e66474e4964b83272c7534889c3ac6af5683b6d6cb",
       "finding": "obscured",
-      "note": "No building could be identified reliably along the model centerline. The opposite stand is distant beyond the trees across the playing field."
+      "note": "No building could be identified reliably along the model centerline. The opposite stand is distant beyond the trees across the playing field.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "82c1ce49518d9843862d35320423de6752b6d7e90119c8a2db4aa44ae0422115",
+        "note": "The low stand is visible beyond the field. Distance, the trees and fence prevent checking its steps or materials against this street photo."
+      }
     },
     {
       "id": "0062182",
@@ -280972,7 +280997,12 @@
       "photo": "c6e98eb8ea431d68a343a4e01e182c76931bb3e715f0ebc8cca176fd420c369f",
       "model": "6db34af1980565dab9fe69f7f00a8637a0d857e589e844df330bf54b10bd9e25",
       "finding": "mismatch",
-      "note": "The long window band near the base of the high red wall uphill becomes three equal tiers of residential windows."
+      "note": "The long window band near the base of the high red wall uphill becomes three equal tiers of residential windows.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "b2b819601cad09964340866ddf26e8801ffb0041dc22a378d79c9055f427f999",
+        "note": "One row of divided windows now follows the rising sidewalk. The pipes are shorter and the wall brighter."
+      }
     },
     {
       "id": "0000228",
@@ -280986,7 +281016,12 @@
       "photo": "49aa27c365a0a3ddfe679c229ca0c7593538d7574c546421703916728d6ebe35",
       "model": "8d8d8f2eab16d9a4f546fef0db20611b89e858fe9433633e7be06292f3e62dc1",
       "finding": "mismatch",
-      "note": "The low red wing with white horizontal windows appears as two floors of dark punched openings."
+      "note": "The low red wing with white horizontal windows appears as two floors of dark punched openings.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "99faaf76232b2f41080b8bd4c9dedc3b16c075b84e7b8704cd0a149865238643",
+        "note": "The low wing has horizontal windows and shrubs underneath. The hedge is lower and the tree crowns are narrower."
+      }
     },
     {
       "id": "0000469",
@@ -281000,7 +281035,12 @@
       "photo": "89ebca76859285ec17491723cb58f9264ab85bd60aca7d1d5caa8502d09b90a0",
       "model": "a6e67f3a70ca7fcc1e9a79a61e58e2788364dd21c4511e72d1341794c040b0cd",
       "finding": "mismatch",
-      "note": "The recessed red wing with continuous groups of white window panes appears as four levels of individual dark bays."
+      "note": "The recessed red wing with continuous groups of white window panes appears as four levels of individual dark bays.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "e5f01ea22bd7d1a519b5bbae4c1764b8fa6053b07339e05ce118c1c3fcbe2e6e",
+        "note": "Both entrances are visible where the two wings meet. The smaller windows line up with the right door. The pavement, trees and hardware differ."
+      }
     },
     {
       "id": "0000231",
@@ -281014,7 +281054,12 @@
       "photo": "71bcda7dd9834ca0c5b3a39dc7b267412eba3638225d27156c02c343cbce93f3",
       "model": "71bb8f04c21d69a4b6a469216b92d54701a800b094810b8c68f91c8cf05641d1",
       "finding": "mismatch",
-      "note": "The long school wall in red and white becomes a stepped series of brown residential facades."
+      "note": "The long school wall in red and white becomes a stepped series of brown residential facades.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "6bf835f224da48c82ff97d96d74b06ff95cb4dda0e495b1f7f5de1e445f199cc",
+        "note": "The upper windows run along the red wall. The canopy of the trees is thinner and the opening proportions differ."
+      }
     },
     {
       "id": "0001910",
@@ -281126,7 +281171,12 @@
       "photo": "0c00bc1da1da84f68a21c9676b2fa346c3f2cc7d659670fe1b612b616ba6b162",
       "model": "1e54aad5011cd9d7f2d04ce3a30da6ec94efd5e911699c555d884df37478c634",
       "finding": "partial",
-      "note": "The run uphill is visible from across the road but the left edge cuts through the red wall and the foreground cars hide its base."
+      "note": "The run uphill is visible from across the road but the left edge cuts through the red wall and the foreground cars hide its base.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "a5acc930df89b133e0bd3b478aa2b477d22bcf097e0b62d36f7a2cd4079c93cd",
+        "note": "The sloping end and stair are visible. The foreground takes up more of the photo, making the sign hard to check."
+      }
     },
     {
       "id": "0000228",
@@ -281140,7 +281190,12 @@
       "photo": "64ea6a30495a2bbc2b2acb00c6af954b2328ff6f9dc0ffe5bef27faf3509a796",
       "model": "32d0ef90d64cea2f34c0474d7adb280a3d1bc43a09675263c2df1694bc4531bb",
       "finding": "mismatch",
-      "note": "The projecting red entrance wing with broad stairs and divided white classroom windows has a level approach and a flat tan front."
+      "note": "The projecting red entrance wing with broad stairs and divided white classroom windows has a level approach and a flat tan front.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "2c4bfafe5ef9ec17f9c55fd3216d217f8498ab009deae92ccfe330044c92eec2",
+        "note": "The stairs with a center handrail lead up to the recessed red doors. The window grid is less dense and the planting differs."
+      }
     },
     {
       "id": "0000231",
@@ -281154,7 +281209,12 @@
       "photo": "82c30a19e7409bc6c8b1e575d169555dae1a92f7d29c742daba08507fe8081f8",
       "model": "3518c41d944b451bfd61c1e58fc8aad91985553139dd1f8af0d35c0945dc7093",
       "finding": "mismatch",
-      "note": "Wide white glazing behind the trees becomes narrow separated dark windows with residential doors below."
+      "note": "Wide white glazing behind the trees becomes narrow separated dark windows with residential doors below.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "8dac5f2b08aebf12cba088225980ba98f60c95d7837ee321e13bb21080a47b39",
+        "note": "The narrow upright section and the three levels of windows to the right are visible. A smaller tree obscures less of the wall."
+      }
     },
     {
       "id": "0001910",
@@ -281266,7 +281326,12 @@
       "photo": "eecd703d756c500eb30b3939e3d62f45c1f3f00b86711ca1beb518b6a77eb180",
       "model": "bc9e3e56069c264cf60b6bfb399c3962d1a89c085ccaaa0a121f5015a3c35660",
       "finding": "mismatch",
-      "note": "The red stand slopes down toward the field from the corner. The rendered end is a three floor rectangle."
+      "note": "The red stand slopes down toward the field from the corner. The rendered end is a three floor rectangle.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "cba98c5ae56361884db8327e3154d8dfa188143f1a5a2a74e45a9a51b1be4430",
+        "note": "The slope ends at the street corner under the school name. The far wall, fencing and road markings differ."
+      }
     },
     {
       "id": "0000228",
@@ -281280,7 +281345,12 @@
       "photo": "a9cda1596dfcc4ca488494c4f3e2ab3af9a15de573e6c23696ec162a0aee34ac",
       "model": "52fcd503a40a485b7381a25dcbdf9fc8dce87b96e1fbfa1d06d59f00e0f8bec2",
       "finding": "mismatch",
-      "note": "The projecting upper window bank and lower offset red wing become brown double hung windows along a level sidewalk."
+      "note": "The projecting upper window bank and lower offset red wing become brown double hung windows along a level sidewalk.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "0b7238cac39044e094f3a3c9f30fe4c2de965fd51e69f0160b4dd140ca91905d",
+        "note": "The lower wing steps back from the entrance. The end wall and rail at the side steps are partly behind the trees."
+      }
     },
     {
       "id": "0000231",
@@ -281294,7 +281364,12 @@
       "photo": "37c52fe50c87eaeff01bd46134fda70587559991990e5a3f3b281e2cfebf02cb",
       "model": "ea4ffb33809ae0ade10ec7f52ba48240973e0f39bdedf400b607f213239e2cf8",
       "finding": "mismatch",
-      "note": "Behind trees the white classroom windows span broad bays on a red front. The game has isolated windows on a brown wall."
+      "note": "Behind trees the white classroom windows span broad bays on a red front. The game has isolated windows on a brown wall.",
+      "recheck": {
+        "revision": "lincoln-high-v1",
+        "model": "7e964f200fadcf0281054de969a538da3738db013b1b1d8f724ee9b01b274ab0",
+        "note": "Three rows of classroom windows are visible through the trees. The white strips between panes and the shading over the ground floor are different."
+      }
     },
     {
       "id": "0001910",

@@ -88,5 +88,10 @@
   "0000771": { "street": "18th Avenue", "x": -6106.08, "vertices": 35, "height": 15.47, "overview": 9.02 },
   "0009454": { "street": "19th Avenue", "x": -6517.18, "vertices": 8, "height": 8.86, "overview": 4.57 },
   "0026448": { "street": "19th Avenue", "x": -6517.03, "vertices": 8, "height": 10.43, "overview": 7.3 },
-  "0121440": { "street": "19th Avenue", "x": -6532.58, "vertices": 11, "height": 6.9, "overview": 6.1 }
+  "0121440": { "street": "19th Avenue", "x": -6532.58, "vertices": 11, "height": 6.9, "overview": 6.1 },
+  "0002404": { "street": "22nd Avenue", "x": -6913.34, "vertices": 12, "height": 6.93, "overview": 4.32 },
+  "0014105": { "street": "24th Avenue", "x": -7004.27, "vertices": 8, "height": 4.2, "overview": 2.72 },
+  "0000228": { "street": "Quintara", "x": -6876.75, "vertices": 36, "height": 13.08, "overview": 8.58 },
+  "0000469": { "street": "24th Avenue", "x": -7016.13, "vertices": 24, "height": 18.66, "overview": 13.9 },
+  "0000231": { "street": "24th Avenue", "x": -7012.5, "vertices": 48, "height": 27.38, "overview": 20.96 }
 }

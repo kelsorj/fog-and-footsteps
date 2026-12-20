@@ -278,6 +278,10 @@ export class OpenSpaces {
     this.omit = new Set(data.omit)
     const items = plan(data)
     for (const track of data.tracks) {
+      // The red surface at Lincoln High continues inside both bends.
+      // The marked football pitch is painted over the center below.
+      if (track.id === 7767098 && track.rings.length === 2)
+        items.push([track.rings[1], { path: trace(track.rings[1]), color: '#a95c52' }])
       const lanes = new Path2D()
       for (const ring of [...track.rings, ...track.lines]) {
         const path = trace(ring)
