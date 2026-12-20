@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**91,360 of 176,347 buildings (51.81%)** have a recorded comparison. 84,987 still need a first look. Street photos show usable detail for 12,167 buildings (6.90%).
+**91,360 of 176,347 buildings (51.81%)** have a recorded comparison. 84,987 still need a first look. Street photos show usable detail for 12,245 buildings (6.94%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 91,360 | 51.81% | 84,987 | 12,167 | 7,748 | 4,419 | 1,454 | 77,739 |
+| Citywide | 176,347 | 91,360 | 51.81% | 84,987 | 12,245 | 7,816 | 4,429 | 1,469 | 77,646 |
 | Bayview Hunters Point | 11,181 | 1,330 | 11.90% | 9,851 | 36 | 30 | 6 | 5 | 1,289 |
 | Bernal Heights | 7,050 | 274 | 3.89% | 6,776 | 20 | 13 | 7 | 1 | 253 |
 | Castro/Upper Market | 4,937 | 279 | 5.65% | 4,658 | 16 | 12 | 4 | 1 | 262 |
@@ -24,7 +24,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Inner Richmond | 4,161 | 4,161 | 100.00% | 0 | 616 | 443 | 173 | 40 | 3,505 |
 | Inner Sunset | 7,062 | 7,062 | 100.00% | 0 | 1,162 | 741 | 421 | 135 | 5,765 |
 | Japantown | 280 | 280 | 100.00% | 0 | 15 | 14 | 1 | 1 | 264 |
-| Lakeshore | 2,616 | 2,616 | 100.00% | 0 | 43 | 28 | 15 | 35 | 2,538 |
+| Lakeshore | 2,616 | 2,616 | 100.00% | 0 | 121 | 96 | 25 | 50 | 2,445 |
 | Lincoln Park | 127 | 127 | 100.00% | 0 | 83 | 65 | 18 | 25 | 19 |
 | Lone Mountain/USF | 2,495 | 2,495 | 100.00% | 0 | 201 | 143 | 58 | 1 | 2,293 |
 | Marina | 4,415 | 4,415 | 100.00% | 0 | 19 | 13 | 6 | 2 | 4,394 |
@@ -54,6 +54,6 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 1,761 | 12.80% | 11,996 | 744 | 411 | 333 | 195 | 822 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 80,485 buildings have [aerial comparisons](aerial-checks.json), including 2,746 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,930 distinct buildings. They do not increase the coverage count.
+Across the city, 80,485 buildings have [aerial comparisons](aerial-checks.json), including 2,839 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,930 distinct buildings. They do not increase the coverage count.
 
 Regenerate from both logs and the street index with `npm run survey:coverage`.
