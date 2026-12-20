@@ -181,6 +181,7 @@ import { zooFront, zooGround } from './zooFront'
 import { drivewaySlope, openingTiles, paintDriveways, pavingTiles } from './curbOpenings'
 import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
+import { mLineBridge } from './mLine'
 import { railHeight } from './railMesh'
 import { profiles, RailNetwork, type RailData } from './railNetwork'
 import { boardingHeight, thirdPlatform } from './thirdPlatform'
@@ -1157,6 +1158,7 @@ export class CityWorld {
     gradeTelegraphHill(this.terrain)
     gradeCoast(this.terrain, landscapes.west.shore)
     gradeFort(this.terrain)
+    mLineBridge(new Batch(this.terrain, finish), scene, tracks, player)
     this.highway = new PresidioHighway(streetData.golden.concat(tunnels.tubes), this.terrain)
     gradeWharf(this.terrain, spaces.harbor)
     gradeLanding(this.terrain)

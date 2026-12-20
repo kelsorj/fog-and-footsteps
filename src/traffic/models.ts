@@ -7,6 +7,7 @@ import { Displays, signChanged } from './displays'
 import { trolleybus } from './details'
 import type { Walker } from '../physics'
 import { carAlong, type Sample } from './service'
+import { mLineHeight } from '../mLine'
 import { tunnel, bore } from './rail'
 
 const flat = new Elevation([0, 0, 2, 2, 1], new Float32Array(4))
@@ -231,8 +232,12 @@ export class StreetTraffic {
         actor.mesh.userData.road = s.road
         actor.mesh.userData.source = s.source
         const span = rail ? size * 0.4 : 3
-        const front = s.road?.height ?? this.walker.at(x + dx * span, z + dz * span),
-          back = s.road?.height ?? this.walker.at(x - dx * span, z - dz * span)
+        const level = (distance: number) => {
+          const u = x + dx * distance, v = z + dz * distance
+          const deck = s.kind === 'bart' && !below ? mLineHeight(u, v) : undefined
+          return s.road?.height ?? deck ?? this.walker.at(u, v)
+        }
+        const front = level(span), back = level(-span)
         const slope = air
           ? (s.climb ?? 0) / Math.max(s.speed, 1)
           : below

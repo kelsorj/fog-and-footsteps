@@ -1,6 +1,7 @@
 import * as T from 'three'
 import { random, Wall, roof, type Batch, type Building, type Point } from './geometry'
 import { profiles, type RailNetwork, type Kind, type Segment } from './railNetwork'
+import { mLineHeight } from './mLine'
 import { railHeight, ribbon } from './railMesh'
 
 const kinds = Object.keys(profiles) as Kind[]
@@ -88,7 +89,8 @@ export class RailSurface {
       ribbon(s, profiles[s.kind].width, x, z, (poly) => {
         const base = positions.length / 3
         for (const [px, pz, u, v] of poly) {
-          positions.push(px, railHeight(at, px, pz) + 0.034, pz)
+          const deck = s.kind === 'bart' ? mLineHeight(px, pz) : undefined
+          positions.push(px, (deck ?? railHeight(at, px, pz)) + 0.034, pz)
           uv.push((i + 0.004 + u * 0.992) / kinds.length, v)
         }
         for (let j = 1; j < poly.length - 1; j++) {

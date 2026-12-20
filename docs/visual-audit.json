@@ -287591,9 +287591,9 @@
       "finding": "mismatch",
       "note": "The photo has pavement, a vendor and a high roadway. The game has a small solid room in the driving lane.",
       "recheck": {
-        "revision": "noriega-market-v1",
-        "model": "145847e693d66f2b66441608051ebbc7e120f0cba7a450c938f41db133bce7cb",
-        "note": "The box has gone from the pavement. The elevated roadway and fencing in the picture are absent from this comparison render."
+        "revision": "m-line-v1",
+        "model": "1a13b1561d93cf6e73358c6ab4cf1aaa5c2cb37a5ab431e2d09c935e5862f3c9",
+        "note": "The vendor box is gone from the pavement. The elevated tracks, wall, pole and brush are visible at the end of Lawrence. The pier spacing, street edge and planting differ."
       }
     },
     {
