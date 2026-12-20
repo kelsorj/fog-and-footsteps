@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**93,467 of 176,347 buildings (53.00%)** have a recorded comparison. 82,880 still need a first look. Street photos show usable detail for 12,256 buildings (6.95%).
+**97,960 of 176,347 buildings (55.55%)** have a recorded comparison. 78,387 still need a first look. Street photos show usable detail for 12,256 buildings (6.95%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 93,467 | 53.00% | 82,880 | 12,256 | 7,826 | 4,430 | 1,469 | 79,742 |
+| Citywide | 176,347 | 97,960 | 55.55% | 78,387 | 12,256 | 7,826 | 4,430 | 1,469 | 84,235 |
 | Bayview Hunters Point | 11,181 | 1,330 | 11.90% | 9,851 | 36 | 30 | 6 | 5 | 1,289 |
 | Bernal Heights | 7,050 | 274 | 3.89% | 6,776 | 20 | 13 | 7 | 1 | 253 |
 | Castro/Upper Market | 4,937 | 279 | 5.65% | 4,658 | 16 | 12 | 4 | 1 | 262 |
@@ -34,7 +34,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Nob Hill | 1,792 | 1,792 | 100.00% | 0 | 13 | 9 | 4 | 3 | 1,776 |
 | Noe Valley | 6,356 | 415 | 6.53% | 5,941 | 18 | 8 | 10 | 4 | 393 |
 | North Beach | 1,664 | 1,664 | 100.00% | 0 | 39 | 27 | 12 | 0 | 1,625 |
-| Oceanview/Merced/Ingleside | 7,337 | 2,891 | 39.40% | 4,446 | 90 | 63 | 27 | 4 | 2,797 |
+| Oceanview/Merced/Ingleside | 7,337 | 7,337 | 100.00% | 0 | 90 | 63 | 27 | 4 | 7,243 |
 | Outer Mission | 6,269 | 482 | 7.69% | 5,787 | 85 | 53 | 32 | 5 | 392 |
 | Outer Richmond | 9,997 | 9,997 | 100.00% | 0 | 1,717 | 1,213 | 504 | 85 | 8,195 |
 | Outside neighborhood polygons | 1,459 | 184 | 12.61% | 1,275 | 7 | 4 | 3 | 4 | 173 |
@@ -51,9 +51,9 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Treasure Island | 641 | 641 | 100.00% | 0 | 3 | 1 | 2 | 1 | 637 |
 | Twin Peaks | 1,827 | 466 | 25.51% | 1,361 | 33 | 30 | 3 | 1 | 432 |
 | Visitacion Valley | 4,584 | 482 | 10.51% | 4,102 | 19 | 12 | 7 | 1 | 462 |
-| West of Twin Peaks | 13,757 | 1,761 | 12.80% | 11,996 | 744 | 411 | 333 | 195 | 822 |
+| West of Twin Peaks | 13,757 | 1,808 | 13.14% | 11,949 | 744 | 411 | 333 | 195 | 869 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 82,585 buildings have [aerial comparisons](aerial-checks.json), including 2,843 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,934 distinct buildings. They do not increase the coverage count.
+Across the city, 87,085 buildings have [aerial comparisons](aerial-checks.json), including 2,850 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,934 distinct buildings. They do not increase the coverage count.
 
 Regenerate from both logs and the street index with `npm run survey:coverage`.
