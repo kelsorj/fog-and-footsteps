@@ -96,7 +96,14 @@ def planting(
     park_hits = conflicts(sh.points(parks), 0.85)[0]
     obstacles = [sh.Polygon(p) for p in ground_plans]
     walls = sh.STRtree(obstacles)
-    aprons = sh.STRtree([sh.Polygon(p) for p in driveways])
+    # Apply the same short sideways move beside the Cesar Chavez shelter
+    # and the pedestrian crossing from Noriega into the store's front lot.
+    openings = [
+        *driveways,
+        [(-747.1, 4802.4), (-742.2, 4803.1), (-741.99, 4804.8), (-746.89, 4804.1)],
+        [(-7603.68, 3082.04), (-7600.29, 3082.39), (-7600.76, 3086.97), (-7604.15, 3086.63)],
+    ]
+    aprons = sh.STRtree([sh.Polygon(p) for p in openings])
     park_hits[aprons.query(sh.points(parks), predicate="dwithin", distance=0.6)[0]] = (
         True
     )
@@ -180,7 +187,7 @@ def planting(
     fixed = xy[~blocked]
     shifted = np.empty((0, 2))
     if len(trunk):
-        left, right = np.asarray(driveways)[path, :2].transpose(1, 0, 2)
+        left, right = np.asarray(openings)[path, :2].transpose(1, 0, 2)
         axis = right - left
         axis /= np.linalg.norm(axis, axis=1)[:, None]
         options = np.vstack([left - 0.8 * axis, right + 0.8 * axis])

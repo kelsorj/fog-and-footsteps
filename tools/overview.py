@@ -185,6 +185,8 @@ def bake_buildings(buildings, counts, district, grid, info):
     # apron and split equipment pad have no corresponding solid box.
     omit.update(("0130700", "0138827", "0165299", "0163987", "0164141"))
     omit.add("0015294")  # overlapping 5th St ramp footprint, also omitted in world.ts
+    # Three open street sites and three roofs on posts. Keep their source slots.
+    omit.update(("0167994", "0169087", "0168938", "0173184", "0152521", "0175110"))
     measurements = json.loads(Path("src/surveyLevels.json").read_bytes())
     flat = json.loads((WORLD / "flat-roofs.json").read_bytes())
     blocks = []

@@ -123,6 +123,26 @@ def fit(curbs, pair):
     return ["island" if divided else "joined", *results]
 
 
+def transit_island(name, runs):
+    # The median narrows partway along Van Ness. Third's northbound
+    # curb ends at Mendell. Fit the surveyed straight portions separately
+    # and retain the original taper endpoints on these two blocks.
+    if name == "Van Ness" and runs == [
+        (((-1173.65, -399.47), (-1182.8, -409.94), (-1182.89, -488.13), (-1173.76, -498.62)), 18),
+        (((-1173.65, -399.47), (-1164.52, -409.96), (-1164.61, -488.16), (-1173.76, -498.62)), 18),
+    ]:
+        return ["island",
+                [18, runs[0][0], 11.65, [[-1181.98, -409.94], [-1182.12, -488.13]]],
+                [18, runs[1][0], 11.95, [[-1165.48, -409.96], [-1165.57, -488.16]]]]
+    if name == "03Rd" and runs == [
+        (((609.81, 6528.22), (600.09, 6535.0), (573.05, 6594.17), (572.31, 6610.28)), 14),
+        (((609.81, 6528.22), (608.99, 6543.63), (581.83, 6603.06), (572.31, 6610.28)), 14),
+    ]:
+        return ["island",
+                [14, runs[0][0], 10.12, [[599.85, 6534.89], [572.81, 6594.06]]],
+                [14, runs[1][0], 11.91, [[609.92, 6544.05], [582.76, 6603.48]]]]
+
+
 def main():
     from geo import geometry
     from sources import CACHE, download
@@ -167,7 +187,8 @@ def main():
     records = []
     for (name, _, _), runs in sorted(roads.items()):
         if len(runs) == 2:
-            result = fit(curbs, sorted(runs.items()))
+            pair = sorted(runs.items())
+            result = transit_island(name, pair) or fit(curbs, pair)
             if result:
                 records.append([name, *result])
     print(

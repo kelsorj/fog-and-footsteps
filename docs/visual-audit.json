@@ -287065,7 +287065,12 @@
       "photo": "1af0961bb08f496b20a88dbe9fb743785f003e39b639c77d2d11a470bf32a5aa",
       "model": "6dd3316f2670b9f57713d4e0c07e413db585c5816044d22900b3fdd4792e76fb",
       "finding": "mismatch",
-      "note": "The gray side wall behind trees has no rows of windows like the game."
+      "note": "The gray side wall behind trees has no rows of windows like the game.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "e7799b8317e3500b705f7bd130f47dcdbc258ebfb9cc6d877c25b4186802eccd",
+        "note": "Behind the trees the apartment windows are gone. The long side wall is lighter and the large evergreens, cars and meter still differ."
+      }
     },
     {
       "id": "0000750",
@@ -287191,7 +287196,12 @@
       "photo": "f7fec80e8295a24d81df0a642621d82e87369e841d8a00bcaa7a3a557f992487",
       "model": "ad2d3d49e82731058cb35eeee05e2aaa242874e51be76bdc4e23139d7c1a4c88",
       "finding": "mismatch",
-      "note": "Safeway has two open bays under a sign and a long trellis above it. Three rows of residential windows fill the game wall."
+      "note": "Safeway has two open bays under a sign and a long trellis above it. Three rows of residential windows fill the game wall.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "3e48c8d16a03b8d03d61c0ac0773c633ca27340619b45820ff5036d8b88f9975",
+        "note": "The sign, trellis, striped walk, recessed doors and red umbrellas are visible in their bays. Paving and wall colors are brighter and the cars differ."
+      }
     },
     {
       "id": "0000750",
@@ -287317,7 +287327,12 @@
       "photo": "b033731148210065f7d45997ddd465f0b6eadb293b7d6e040701ba627943d8be",
       "model": "5583770b8a3dee7203a411f45a7b801b260ec8ecaa2436036e97b8f3a9d7b80d",
       "finding": "mismatch",
-      "note": "Covered entrance, columns, red umbrellas and a striped parking lot face the street. The game has a blank lot and three rows of windows."
+      "note": "Covered entrance, columns, red umbrellas and a striped parking lot face the street. The game has a blank lot and three rows of windows.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "2bb6b45bea63f651a13266af1fdb66e6ad2c7a882d2e0875cff4a2270d4f0651",
+        "note": "Posts support a trellis over the recessed store with red umbrellas. The game shows far less foreground shade and no recycling bins."
+      }
     },
     {
       "id": "0000750",
@@ -287443,7 +287458,12 @@
       "photo": "1dc57c48d44f7764b5d8f3aaf1dd6531cfde90b25c288fb820dd908100d0097b",
       "model": "986da472510e310b66ae8d153a970fb0ca022789e866d1f4199f30e72f59dd90",
       "finding": "mismatch",
-      "note": "Parking stripes and a path through hedges cross the store forecourt. A flat bare area replaces the walk, planting and lot."
+      "note": "Parking stripes and a path through hedges cross the store forecourt. A flat bare area replaces the walk, planting and lot.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "95d5427ef76baf5cd356c7b6a447623997a55fd53843e9f418db2854ac5f030b",
+        "note": "The striped crossing and parking spaces lead to the covered storefront. The game view is less obscured by trees and the stripes are angled differently."
+      }
     },
     {
       "id": "0000750",
@@ -287569,7 +287589,12 @@
       "photo": "184581f8ca8e16d1afa8558309a7eafa51358139a20928a2fe4321a08a3b2624",
       "model": "ef9983279b73de12154a8cc53e3313a04fcf21a39c8cd461ed39bf3cfe699c0e",
       "finding": "mismatch",
-      "note": "The photo has pavement, a vendor and a high roadway. The game has a small solid room in the driving lane."
+      "note": "The photo has pavement, a vendor and a high roadway. The game has a small solid room in the driving lane.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "145847e693d66f2b66441608051ebbc7e120f0cba7a450c938f41db133bce7cb",
+        "note": "The box has gone from the pavement. The elevated roadway and fencing in the picture are absent from this comparison render."
+      }
     },
     {
       "id": "0175429",
@@ -287597,7 +287622,12 @@
       "photo": "0618b23aa97d88da41c0c354c99714571bd325dd5c161f56bcf6d216e1dc6d1a",
       "model": "1e99d941629d0d904872a946f28d568294ec78cb2d176b6b557c31ca70e04351",
       "finding": "mismatch",
-      "note": "A planted slope with no visible tower is represented as a three-story building on open grass."
+      "note": "A planted slope with no visible tower is represented as a three-story building on open grass.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "4d266ed63914e3dcd16f1129e50651b2517cfc08ae5517db3d2486bf26e7af4b",
+        "note": "The grassy slope rises unobstructed behind the curb. The dense shrubs and utility pole are missing."
+      }
     },
     {
       "id": "0167994",
@@ -287611,7 +287641,12 @@
       "photo": "cc9dfffc683041f4066b67bd0a0c7ead5c42db70139cdcd43a2eb77be2df6160",
       "model": "b67dd777027f03bde05cf71d515f241626d1b11a6fc7dae755339db15bac4aec",
       "finding": "mismatch",
-      "note": "An open lane beside parked cars and a planted median has a three-story residential block on the road in the game."
+      "note": "An open lane beside parked cars and a planted median has a three-story residential block on the road in the game.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "a9ab968e560d3e9aa97311112021fcd9a6055e39adfaf7bf55b38cbbcbb2c7d5",
+        "note": "The crosswalk now leads to a clear lane. The short planted median, parked cars and adjacent house fronts differ."
+      }
     },
     {
       "id": "0173184",
@@ -287625,7 +287660,12 @@
       "photo": "55f05ebd647ecc27db25ddb13dcec510681e4ce64e552560435f18d206f7f302",
       "model": "98b19147c33f33ab2757cbb2b8325f83742c99b4a642ed64f1efd35ffea555c0",
       "finding": "mismatch",
-      "note": "The curbside panel in front of the peaked houses becomes a three-story building in the bus lane."
+      "note": "The curbside panel in front of the peaked houses becomes a three-story building in the bus lane.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "a9d8e89e0261ee6465f6bd839e501e885fa38786e5f2ad01f80140b9d178831d",
+        "note": "The dark advertising case sits under a narrow roof with open space beside it. The tree stands clear. Gabled houses behind it still have flat roofs."
+      }
     },
     {
       "id": "0166487",
@@ -287653,7 +287693,12 @@
       "photo": "3db61272fbd230a59f53ad4abfb5779f585e7be3ce8a031c50a5a1311c0c780f",
       "model": "79d5aae0ed50f8549f73fd0382494e2124f67f0ea2879b0044d907cd02450f82",
       "finding": "mismatch",
-      "note": "A projecting entrance canopy over the sidewalk becomes an enclosed room with a door."
+      "note": "A projecting entrance canopy over the sidewalk becomes an enclosed room with a door.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "010a3b4b5f1ce8406e8449a9ec7745dc6248bfe7a4e5aa0cf119bde070613459",
+        "note": "A curved brown canopy projects over the walk to a pair of posts, with dark doors at the back. Lettering, the emblem, columns and upper facade differ."
+      }
     },
     {
       "id": "0170127",
@@ -287681,7 +287726,12 @@
       "photo": "283d064666569ffe6562716e5176b2eb62e380185ae12d16d1c6e43fae6fa325",
       "model": "62628a58b686bf41cc458dcba452648132c2a41a92153fd60b545ec2c1ef9cfb",
       "finding": "mismatch",
-      "note": "A narrow shelter on a boarding platform becomes a low enclosed building with a door in the game."
+      "note": "A narrow shelter on a boarding platform becomes a low enclosed building with a door in the game.",
+      "recheck": {
+        "revision": "noriega-market-v1",
+        "model": "8b2ed1e25b7216671af9a1d4f251d18b77630d5f6cef055ae8d5badffa01a12b",
+        "note": "The low box is gone and the raised island is visible across the road. The photo cuts off the near end of the shelter and the shops behind it differ."
+      }
     }
   ]
 }

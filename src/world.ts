@@ -159,6 +159,8 @@ import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
 import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
+import { clearStreetLot, roadsideCover } from './roadsideSites'
+import { marketDrives, marketPaving, noriegaMarket } from './noriegaMarket'
 import { sunsetHall } from './sunsetHall'
 import { rossiBleachers } from './rossi'
 import { richmondBuilding } from './richmond'
@@ -353,6 +355,7 @@ function groundTexture(
   if (x === -6750 && z === 3500) forecourt(g)
   if ((x === -6750 || x === -6500) && z === 3250) ortegaPaving(g)
   if ((x === -7250 || x === -7000) && z === 3000) noriegaPaving(g)
+  if (x === -7750 && z === 3000) marketPaving(g)
   if (x === -8500 && z === 3000) libraryPaving(g)
   if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
@@ -580,6 +583,8 @@ function architecture(
         taravalBuilding(batch, item, near, entry.owned) ??
         santiagoBuilding(batch, item, near) ??
         moragaCorner(batch, item, near) ??
+        roadsideCover(batch, item, near) ??
+        noriegaMarket(batch, item, near, entry.owned, near && id === '0000557' ? { walker: world, colliders: entry.colliders } : undefined) ??
         sunsetHall(batch, item, near, entry.owned) ??
         lawtonBuilding(batch, item, near, entry.owned) ??
         westLawton(batch, item, near, entry.owned) ??
@@ -1291,6 +1296,7 @@ export class CityWorld {
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
+              if (clearStreetLot(lot)) return []
               const measured = measuredPlan(lot)
               if (measured) return [measured]
               if (key === '3_7') {
@@ -1416,6 +1422,7 @@ export class CityWorld {
         if (x === -3000 && z === 1250) cut([-2879.85, 1266.79], [-2863.21, 1266.79], 1.3)
         if (x === -250 && z === 6000)
           rankinDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
+        if (x === -7750 && z === 3000) marketDrives(cut)
         if (x === -8750 && z === 2500) lawtonCuts(cut)
         if ((x === -7250 || x === -7000) && z === 3000) stationDrives(cut)
         if (x === -6250 && (z === 2750 || z === 3000)) noriega.clearDivider(cut)

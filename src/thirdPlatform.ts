@@ -1,5 +1,6 @@
 import { Quaternion, Vector3 } from 'three'
 import { Wall, type Building, type Batch, type Elevation, type Point } from './geometry'
+import { inclinedSlab } from './inclinedSlab'
 import type { Walker } from './physics'
 
 // Third Street near Underwood. Front edge of OSM platform way 485458392
@@ -29,6 +30,11 @@ function level(terrain: Elevation, u: number) {
 }
 
 export function boardingHeight(terrain: Elevation, x: number, z: number) {
+  if (x >= 574 && x <= 605 && z >= 6540 && z <= 6597) {
+    const u = (x - oak[0]) * southX + (z - oak[1]) * southZ
+    const v = (z - oak[1]) * southX - (x - oak[0]) * southZ
+    if (oakDeck.some(([a, c, l, r]) => u >= a && u <= c && v >= l && v <= r)) return oakLevel(terrain, u)
+  }
   if (x < 352 || x > 376 || z < 7048 || z > 7096) return
   x -= start[0]
   z -= start[1]
@@ -38,6 +44,7 @@ export function boardingHeight(terrain: Elevation, x: number, z: number) {
 }
 
 export function thirdPlatform(b: Batch, lot: Building, player?: Walker) {
+  if (lot.id === '0152521' && lot.p.length === 4 && lot.p[0][0] === 593.23) return oakdale(b, player)
   if (lot.id !== '0163788' || lot.p.length !== 4 || lot.p[0][0] !== 363.68) return
   const colliders: ReturnType<Walker['box']>[] = []
   const w = new Wall(b, ...start, ...end)
@@ -54,14 +61,7 @@ export function thirdPlatform(b: Batch, lot: Building, player?: Walker) {
     thickness: number,
     solid = false,
   ) {
-    const slope = Math.atan2(h1 - h0, c - a)
-    const turn = new Quaternion()
-      .setFromAxisAngle(up, w.yaw)
-      .multiply(new Quaternion().setFromAxisAngle(localZ, slope))
-    const center = w.pt((a + c) / 2, (h0 + h1) / 2 - thickness / (2 * Math.cos(slope)), v)
-    const span = Math.hypot(c - a, h1 - h0) + 0.015
-    b.solid('box', color, ...center, span, thickness, depth, 0, 'matte', turn)
-    if (solid && player) colliders.push(player.box(...center, span, thickness, depth, turn))
+    inclinedSlab(w, color, a, c, h0, h1, v, depth, thickness, solid && player ? { walker: player, colliders } : undefined)
   }
 
   for (const [a, c] of [
@@ -117,6 +117,63 @@ export function thirdPlatform(b: Batch, lot: Building, player?: Walker) {
       w.ledge(0x304665, u, y(u) + 1.24, 1.29, 1.79, 0.16, -1.96)
       if (player) colliders.push(player.box(...w.pt(u, y(u) + 1.24, -1.96), 1.43, 1.94, 0.16, w.yaw))
     }
+  }
+  return colliders
+}
+
+// Oakdale/Palou. OSM platform 485458393 has staggered ramps at opposite
+// corners. Set the western edge in slightly to clear the curved southbound track.
+const oak: Point = [595.29, 6548.73], oakEnd: Point = [574.45, 6594.82]
+const oakLength = Math.hypot(oakEnd[0] - oak[0], oakEnd[1] - oak[1])
+const southX = (oakEnd[0] - oak[0]) / oakLength, southZ = (oakEnd[1] - oak[1]) / oakLength
+const oakDeck = [
+  [-10.39, 0, -4.87, -3.34],
+  [0, 8.18, -4.87, -3.34],
+  [0, 8.18, -1.52, -0.33],
+  [8.18, 42.31, -4.87, -0.33],
+  [42.31, oakLength, -2.15, -0.33],
+]
+
+function oakLevel(terrain: Elevation, u: number) {
+  const a = u < 0 ? -10.39 : u < 8.18 ? 0 : u < 42.31 ? 8.18 : 42.31
+  const c = a < 0 ? 0 : a === 0 ? 8.18 : a === 8.18 ? 42.31 : oakLength
+  const height = (d: number) => {
+    const v = d < 0 ? -4.1 : d === oakLength ? -1.24 : -2.6
+    return terrain.at(oak[0] + southX * d - southZ * v, oak[1] + southZ * d + southX * v)
+      + (d < 0 || d === oakLength ? 0.035 : 0.86)
+  }
+  return height(a) + (height(c) - height(a)) * (u - a) / (c - a)
+}
+
+function oakdale(b: Batch, player?: Walker) {
+  const w = new Wall(b, ...oak, ...oakEnd)
+  const colliders: ReturnType<Walker['box']>[] = []
+  const access = player ? { walker: player, colliders } : undefined
+  const y = (u: number) => oakLevel(b.terrain, u)
+  for (const [a, c, l, r] of oakDeck) {
+    inclinedSlab(w, 0x868177, a, c, y(a), y(c), (l + r) / 2, r - l, 1.28, access)
+    inclinedSlab(w, 0xd5c9b4, a, c, y(a) + 0.009, y(c) + 0.009, (l + r) / 2, r - l, 0.14)
+    for (const v of [l + 0.17, r - 0.17]) {
+      if (v < -4 || v > -1) inclinedSlab(w, 0xf4c451, a, c, y(a) + 0.02, y(c) + 0.02, v, 0.31, 0.024)
+      else {
+        for (let u = a; u < c; u += 1.84) b.post(green, ...w.pt(u, y(u), v), 1.07, 0.066)
+        for (const h of [0.53, 1.05]) inclinedSlab(w, green, a, c, y(a) + h, y(c) + h, v, 0.066, 0.072)
+        if (player) colliders.push(player.wall([w.pt(a, 0, v), w.pt(c, 0, v)].map(([x, , z]) => [x, z]),
+          Math.min(y(a), y(c)), Math.max(y(a), y(c)) + 1.05))
+      }
+    }
+  }
+  // The survey polygon follows the shelter roof, spanning both boarding aisles.
+  for (let i = 0; i <= 4; i++) {
+    const a = 15.28 + i * 3.75, c = a + 3.75
+    w.ledge(green, a, y(a) + 1.6, 0.2, 3.2, 0.24, -2.6)
+    w.ledge(green, a, y(a) + 2.97, 0.15, 0.16, 4.37, -2.6)
+    if (player) colliders.push(player.box(...w.pt(a, y(a) + 1.6, -2.6), 0.2, 3.2, 0.24, w.yaw))
+    for (const side of [-1, 1])
+      b.rod(green, w.pt(a, y(a) + 2.3, -2.6), w.pt(a, y(a) + 2.96, -2.6 + side * 1.92), 0.11)
+    if (i === 4) break
+    inclinedSlab(w, 0xabb3a8, a, c, y(a) + 3.09, y(c) + 3.36, -2.6, 4.53, 0.15)
+    for (const v of [-4.77, -0.43]) inclinedSlab(w, green, a, c, y(a) + 3.14, y(c) + 3.41, v, 0.14, 0.22)
   }
   return colliders
 }
