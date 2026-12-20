@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { coverage, currentCoverage, report } from './visual-coverage.mjs'
+import { coverage, currentCoverage, report, screenCoverage } from './visual-coverage.mjs'
 
 const segment = (district, ...ids) => ({ 2: district, 10: ids.map((id) => [id]) })
 const survey = {
@@ -52,8 +52,26 @@ test('Reject unknown sites, duplicate assignments or comparisons, and missing ev
   assert.throws(() => coverage(survey, [{ ...view, model: '' }], []), /Incomplete/)
 })
 
+test('The screen covers the full index and keeps inconclusive samples separate', () => {
+  const findings = ['small', 'pattern difference', 'exposure/green', 'tone difference', 'below thresholds']
+  const rows = findings.map((f, i) => [
+    String(i + 1), 24, i ? 22 : 3, 0, 0, 0, 0, 0, f, 'a'.repeat(64), 10, 7, 8, 6, 'b'.repeat(64),
+  ])
+  const counts = Object.fromEntries(findings.map(f => [f, 1]))
+  const check = rows => screenCoverage(survey, { rows, counts }, new Set(['1', '2']))
+  assert.deepEqual(check(rows), { flagged: 2, below: 1, uncertain: 2, unseenUncertain: 1 })
+  assert.throws(() => check(rows.slice(1)), /Missing roof/)
+  assert.throws(() => check([...rows, rows[0]]), /duplicate roof/)
+  assert.throws(() => check([['bad']]), /Unknown/)
+  assert.throws(() => check([rows[0].with(2, 21)]), /sample size/)
+  assert.throws(() => check([rows[0].with(13, 9)]), /Invalid edge/)
+  assert.throws(() => check([rows[0].with(10, 7)]), /Invalid edge/)
+})
+
 test('Neighborhood report agrees with the current logs and street index', () => {
   const result = currentCoverage()
+  const { flagged, below, uncertain } = result.screen
+  assert.equal(flagged + below + uncertain, result.total.total)
   for (const row of [result.total, ...result.groups]) {
     assert.equal(row.compared + row.remaining, row.total)
     assert.equal(row.mismatch + row.partial, row.usable)

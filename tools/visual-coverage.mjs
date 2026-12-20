@@ -71,9 +71,44 @@ export function coverage(survey, street, aerial) {
   return { total, groups: groups.sort((a, b) => a.name.localeCompare(b.name, 'en')) }
 }
 
+// A numerical screen is useful for prioritizing visits. It must never add a
+// building to the visual inspection count, even when the error is very low.
+export function screenCoverage(survey, ledger, inspected) {
+  const pending = new Set()
+  for (const segment of survey.segments)
+    for (const [id] of segment[10]) pending.add(id)
+  const counts = {}
+  const screen = { flagged: 0, below: 0, uncertain: 0, unseenUncertain: 0 }
+  for (const row of ledger.rows) {
+    const [id, , pixels, , , , , , finding, digest] = row
+    assert.ok(pending.delete(id), 'Unknown or duplicate roof ' + id)
+    assert.match(digest, /^[a-f0-9]{64}$/)
+    const [samples, photo, game, aligned, edgeDigest] = row.slice(10)
+    assert.match(edgeDigest, /^[a-f0-9]{64}$/)
+    assert.ok(
+      [samples, photo, game, aligned].every(n => Number.isInteger(n) && n >= 0) &&
+        Math.max(photo, game) <= samples && aligned <= Math.min(photo, game),
+      'Invalid edge measurement ' + id,
+    )
+    assert.equal(pixels < 16, finding === 'small', 'Inconsistent sample size ' + id)
+    if (finding === 'small' || finding === 'exposure/green') {
+      screen.uncertain++
+      if (!inspected.has(id)) screen.unseenUncertain++
+    } else if (finding === 'below thresholds') screen.below++
+    else {
+      assert.ok(['less variation in game', 'more variation in game', 'tone difference', 'pattern difference'].includes(finding))
+      screen.flagged++
+    }
+    counts[finding] = (counts[finding] ?? 0) + 1
+  }
+  assert.equal(pending.size, 0, 'Missing roof comparisons')
+  assert.deepEqual(counts, ledger.counts)
+  return screen
+}
+
 const fmt = (n) => n.toLocaleString('en-US')
 const percent = (n, d) => (d ? ((100 * n) / d).toFixed(2) + '%' : '–')
-export function report({ total, groups }) {
+export function report({ total, groups, screen }) {
   const row = (g) =>
     '| ' +
     [
@@ -95,7 +130,7 @@ export function report({ total, groups }) {
       percent(total.compared, total.total) +
       ')** have a recorded comparison. ' +
       fmt(total.remaining) +
-      ' still need a first look. Street photos show usable detail for ' +
+      ' still lack an individual visual check. Street photos show usable detail for ' +
       fmt(total.usable) +
       ' buildings (' +
       percent(total.usable, total.total) +
@@ -120,7 +155,21 @@ export function report({ total, groups }) {
       fmt(total.revisited) +
       ' distinct buildings. They do not increase the coverage count.',
     '',
-    'Regenerate from both logs and the street index with `npm run survey:coverage`.',
+    ...(screen ? [
+      '## Automated roof screening',
+      '',
+      'The [roof screen](roof-structure.json) sampled all ' + fmt(total.total) +
+        ' footprints against the 2022 aerial image. It flagged ' + fmt(screen.flagged) +
+        ' for differences in color or detail. Another ' + fmt(screen.below) +
+        ' fell below the thresholds. For ' + fmt(screen.uncertain) +
+        ', too few clear pixels were available to classify the roof. ' +
+        (screen.unseenUncertain ? fmt(screen.unseenUncertain) + ' of these still lack a visual comparison.'
+          : 'All of these have a separate visual comparison.'),
+      '',
+      'These baseline measurements are separate from the table above. They cannot confirm building geometry, facade accuracy or current conditions.',
+      '',
+    ] : []),
+    'Regenerate from the comparison logs, roof screen and street index with `npm run survey:coverage`.',
     '',
   ].join('\n')
 }
@@ -128,7 +177,11 @@ export function report({ total, groups }) {
 export function currentCoverage() {
   const survey = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
   const entries = (name) => JSON.parse(readFileSync('docs/' + name + '.json')).entries
-  return coverage(survey, entries('visual-audit'), entries('aerial-checks'))
+  const street = entries('visual-audit')
+  const aerial = entries('aerial-checks')
+  const inspected = new Set([...street, ...aerial].map(e => e.id))
+  const ledger = JSON.parse(readFileSync('docs/roof-structure.json'))
+  return { ...coverage(survey, street, aerial), screen: screenCoverage(survey, ledger, inspected) }
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

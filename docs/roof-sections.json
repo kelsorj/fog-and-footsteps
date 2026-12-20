@@ -3,19 +3,20 @@
   "credit": "USDA NAIP 2022 via California Department of Fish and Wildlife",
   "method": "Single change in finish across the long axis, 1.1 m inset. Check both halves of the width on held-out source pixels. No change to roof height or outline.",
   "footprints": 176347,
-  "candidates": 23312,
+  "candidates": 70467,
   "results": {
-    "accepted": 143,
-    "complex boundary": 4,
-    "inconsistent width": 1169,
-    "obstructed": 69,
-    "overlapping outline": 3,
-    "reserved or no base tint": 248,
-    "small interior": 6,
-    "small or uniform": 10989,
-    "uncertain in wider view": 45,
-    "unreliable exposure": 9,
-    "weak contrast": 10614,
-    "weak validation": 13
+    "accepted": 236,
+    "complex boundary": 10,
+    "inconsistent width": 2661,
+    "insufficient length": 51,
+    "obstructed": 142,
+    "overlapping outline": 6,
+    "reserved or no base tint": 441,
+    "small interior": 6281,
+    "small or uniform": 33320,
+    "uncertain in wider view": 84,
+    "unreliable exposure": 18,
+    "weak contrast": 27201,
+    "weak validation": 16
   }
 }

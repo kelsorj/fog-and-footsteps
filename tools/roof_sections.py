@@ -63,6 +63,46 @@ UNCERTAIN = {
     "0044425",
     "0046069",
     "0046391",
+    # Compact roofs with ambiguous edges or possible shadow in the wider view.
+    "0002272",
+    "0002751",
+    "0004003",
+    "0007774",
+    "0008179",
+    "0012324",
+    "0018741",
+    "0020901",
+    "0023055",
+    "0032474",
+    "0033297",
+    "0033694",
+    "0035340",
+    "0035427",
+    "0036568",
+    "0039289",
+    "0041369",
+    "0042443",
+    "0045504",
+    "0053033",
+    "0053442",
+    "0054612",
+    "0054920",
+    "0055105",
+    "0058315",
+    "0059537",
+    "0059778",
+    "0060322",
+    "0062148",
+    "0062485",
+    "0062695",
+    "0062859",
+    "0064566",
+    "0065328",
+    "0072155",
+    "0076584",
+    "0081744",
+    "0084292",
+    "0086876",
 }
 
 
@@ -200,7 +240,7 @@ def main():
     possible = np.flatnonzero(
         (heights >= 2.2)
         & (heights <= 20)
-        & (area >= 155)
+        & (area >= 125)
         & (area <= 12000)
         & sh.is_valid(rings)
     )
@@ -213,9 +253,9 @@ def main():
     sides = np.diff(vertices[:, :3], axis=1)
     lengths = np.linalg.norm(sides, axis=2)
     eligible = np.flatnonzero(
-        (lengths.max(axis=1) >= 22)
+        (lengths.max(axis=1) >= 15)
         & (lengths.min(axis=1) >= 6)
-        & (lengths.max(axis=1) >= 1.45 * lengths.min(axis=1))
+        & (lengths.max(axis=1) >= 1.15 * lengths.min(axis=1))
         & (area[possible] >= 0.81 * sh.area(boxes))
     )
     index = sh.STRtree(rings)
