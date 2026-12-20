@@ -169,7 +169,7 @@ import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFront
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
 import { portolaDrive, ulloaBuilding, ulloaPaving } from './ulloa'
-import { taravalBuilding } from './taraval'
+import { taravalBuilding, taravalDrives } from './taraval'
 import { forecourt, pachecoCuts, stationWall } from './pachecoStation'
 import { garageCuts } from './pachecoRow'
 import { pachecoBuilding } from './pacheco'
@@ -380,6 +380,7 @@ function groundTexture(
     g.restore()
   }
   if (garageDrives) garageDrives(block.b, paintDrive)
+  if (x === -9250 && z === 4000) taravalDrives(block.b, paintDrive)
   if (x === -5000 && z === 4750) portolaDrive(block.b, paintDrive)
   if (z === 4750 && (x === -6000 || x === -5750)) ulloaPaving(g)
   engineDrives(x, z, paintDrive)
@@ -620,7 +621,8 @@ function architecture(
       : engine24(batch, item, entry.owned, near) ??
         pierBuilding(batch, item) ??
         zephyr(batch, item, near, entry.owned) ??
-        taravalBuilding(batch, item, near, entry.owned) ??
+        taravalBuilding(batch, item, near, entry.owned,
+          near && (id === '0118349' || id === '0136933') ? { walker: world, colliders: entry.colliders } : undefined) ??
         santiagoBuilding(batch, item, near,
           near && santiagoStairs(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         moragaCorner(batch, item, near) ??
@@ -1539,6 +1541,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -9250 && z === 4000) taravalDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoDrives(data.b, undefined, cut)
         sylvanDrives(x, z, (at, curb, width) => cut(at, curb, width / 2))
         engineDrives(x, z, (at, curb, width) => cut(at, curb, width / 2))

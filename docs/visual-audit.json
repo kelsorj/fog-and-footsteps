@@ -85409,9 +85409,31 @@
       "finding": "mismatch",
       "note": "Full grid, blue storefront canopy, round opening and tall stone fin at right are all absent at this corner.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "99188b85e7263525a0b12251d299d56c4189df2392cf1302d0c33f921d860fc6",
-        "note": "Tall fin, white mullions, round window and blue sign now sit at the crossing. The brick surface and pavement lack detail."
+        "revision": "taraval-2",
+        "model": "ab2215f1d791d87e37c2ee4c5b5cdeed0d941d8ccbedf42bd46089c13b6df6fc",
+        "note": "The white triangles, window base, glazed center door and inset brick panel match the corner view. The entrance walk reached the door. The residential use record conflicts with the photographed studio.",
+        "registration": {
+          "x": -6355.25,
+          "z": 4478.79,
+          "yaw": -1.0327729,
+          "recordedX": -6352.55,
+          "recordedZ": 4477.95,
+          "source": "f11c227cdca6175649ab4313ab5ff3e142cf5dfbd76faddfc3b52a82d4832975"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "f11c227cdca6175649ab4313ab5ff3e142cf5dfbd76faddfc3b52a82d4832975",
+          "date": "2026-10-07",
+          "photo": "4a9b7790e2b304448eea53336462049a62273a706bab2c42939d337497be7805",
+          "model": "74c81a19712528b9a64874f7d77b6ebf73b542d2a188e62942f5a89b2f055384",
+          "yaw": -1.0327729,
+          "note": "The bottom of the studio window is plain dark glass. There is a black door in the brick below the circular window."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "99188b85e7263525a0b12251d299d56c4189df2392cf1302d0c33f921d860fc6",
+          "note": "Tall fin, white mullions, round window and blue sign now sit at the crossing. The brick surface and pavement lack detail."
+        }
       }
     },
     {
@@ -85428,9 +85450,31 @@
       "finding": "partial",
       "note": "From the side a dark low canopy meets the taller gabled hall. The narrow strip behind it is partly visible. The model has a tall cropped panel on the end wall.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "71e67df74203118eebafc79ded2c0d423673f918f08915d5e27889d66b17cf9c",
-        "note": "The dark strip meets the side gable with a centered arched door. The outer canopy, courtyard fences and classroom block remain unresolved."
+        "revision": "taraval-2",
+        "model": "14aa7bba3ebc8c4e272000d50566048d97bf5f26cd3f6d9167bbbc89ea1194a2",
+        "note": "The return has end piers and a trim course. The walk reached the wall. The photograph also shows a wider covered yard and new fencing whose layout is unclear.",
+        "registration": {
+          "x": -5602.1,
+          "z": 4575.31,
+          "yaw": -3.0586583,
+          "recordedX": -5602.1,
+          "recordedZ": 4575.31,
+          "source": "a6ab98fe9bc4e9d7f6a970abda86bb4b13324a2af58eae7ee08e33f316a5954c"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "a6ab98fe9bc4e9d7f6a970abda86bb4b13324a2af58eae7ee08e33f316a5954c",
+          "date": "2026-10-07",
+          "photo": "c9aa746bb449ca94428a5c527085db1754c5b6138391aecbe13975c0a9bc0ced",
+          "model": "9ca19a6daaae4ba390c5487e285fc96e4b032329f535073d302c49bd3e45bd5e",
+          "yaw": -3.0586583,
+          "note": "The short return at the back of the auditorium is a blank strip with no piers or lower trim."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "71e67df74203118eebafc79ded2c0d423673f918f08915d5e27889d66b17cf9c",
+          "note": "The dark strip meets the side gable with a centered arched door. The outer canopy, courtyard fences and classroom block remain unresolved."
+        }
       }
     },
     {
@@ -86349,9 +86393,31 @@
       "finding": "mismatch",
       "note": "Cream three-story house has a low red roof and double-width garage. Both are missing from the game front.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "a404f88c52d540c1340fc43e54448262879434c10a06a8d3c94f58c5753674e9",
-        "note": "The pale split front has a low tile cap and glazed garage. The small tree and side hedge are missing."
+        "revision": "taraval-2",
+        "model": "cca9938461521ac64e8548bce9fdc68dd11239c5f6db8a5ef36946f87cfe2c5f",
+        "note": "The new paired lights, hedge and sapling flank the top-lit garage. The direct approach stops at the trunk. Walking to the right of it reaches the gate. Foliage hides the entrance finish.",
+        "registration": {
+          "x": -6287.32,
+          "z": 4484.21,
+          "yaw": -1.7835394,
+          "recordedX": -6284.13,
+          "recordedZ": 4483.86,
+          "source": "301664ac4b5b1777d8435cd26222e1e1cfc89557e576d548b78ed126fc7bc8a4"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "301664ac4b5b1777d8435cd26222e1e1cfc89557e576d548b78ed126fc7bc8a4",
+          "date": "2026-10-07",
+          "photo": "2ae4ed2c7738a6a2fee46b8bd5a903419dc9a87b36e6d2573a43163e3796fd4e",
+          "model": "56cf2d293bc14900c4c998fd405b21d0d49c683598fd6c2c4b0be6da2589a24e",
+          "yaw": -1.7835394,
+          "note": "The small hedge, the tree and the sloping trim above the garage are absent. The upper sashes are dark horizontal grids."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "a404f88c52d540c1340fc43e54448262879434c10a06a8d3c94f58c5753674e9",
+          "note": "The pale split front has a low tile cap and glazed garage. The small tree and side hedge are missing."
+        }
       }
     },
     {
@@ -86368,9 +86434,40 @@
       "finding": "mismatch",
       "note": "The charcoal house has two upper bays over a gray paneled garage at right. Game shows three uniform window columns and a narrow door.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "5bbed61223fb1da4069d6905e7e27dff0168b7cecce5039a9944ebfc10805f31",
-        "note": "Dark projecting bays now sit over a pale paneled door with a dark upper strip. Its panel borders are too faint."
+        "revision": "taraval-2",
+        "model": "69167297379afde9c79435412a9f3d76cfb9c78eecb474c56cc8cc89cd76c274",
+        "note": "The new door has dark horizontal rails and four columns of panels. The right balcony and staked tree match the street view.",
+        "registration": {
+          "x": -6299.31,
+          "z": 4482.61,
+          "yaw": -1.5325354,
+          "recordedX": -6295.89,
+          "recordedZ": 4482.47,
+          "source": "347c0d6504b08925b5410e81497ea591cee38f873ae3ce85f3cecd15bc4c8233"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "347c0d6504b08925b5410e81497ea591cee38f873ae3ce85f3cecd15bc4c8233",
+          "date": "2026-10-07",
+          "photo": "6abe6bc1a0cb5a6cc0287fae3403a2bd964847a618aa6726f679facd4ca3a716",
+          "model": "5a517c7e547d7c0aa7254f51be5014da06def17125926eb33bbd0fee640bceed",
+          "yaw": -1.5325354,
+          "note": "The sectional door has an incorrect dark top light. The projecting ledge under the right rail and small tree to the left are missing."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "5bbed61223fb1da4069d6905e7e27dff0168b7cecce5039a9944ebfc10805f31",
+          "note": "Dark projecting bays now sit over a pale paneled door with a dark upper strip. Its panel borders are too faint."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "69167297379afde9c79435412a9f3d76cfb9c78eecb474c56cc8cc89cd76c274",
+          "use": "One gate and garage below two upper floors on residential lot DAGid_130912_20261208.",
+          "roof": "A low charcoal cap covers both halves, without a separate peak. Its 9.62 m high point sits over an 8.95 m median roof.",
+          "doors": "Dark narrow left entrance and one wide right opening with slate gray inset panels in a dark grid.",
+          "windows": "Two pairs of upper windows on each floor. Only the lower right window has a projecting dark guard. The dark cornice follows both bays.",
+          "access": "The curb opening is centered 4.67 m from the left edge. Both road approaches and the walk behind the sapling cleared the trunk. A direct walk to the trunk stopped."
+        }
       }
     },
     {
@@ -86387,9 +86484,31 @@
       "finding": "mismatch",
       "note": "The white house has dark sloping roof sections and a recessed dark base. The game front is brown with a horizontal cap.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "598dd7dc1324425c33bced9dd3908ccc66df5d951f3de9f06cddaa56335edd23",
-        "note": "The white hip and dark lower opening with projecting hood are present. The lower recess and side hedge need work."
+        "revision": "taraval-2",
+        "model": "dc1f7361fa56e62069b0b4b11762b988641eb771e5e7c0853274bc17c3bd49e3",
+        "note": "The display, canopy lip, maroon curtains, hedge and separate short steps are now present. Both entries are reachable. The vehicle and dark glass leave the details of the shop entrance uncertain.",
+        "registration": {
+          "x": -6299.31,
+          "z": 4482.61,
+          "yaw": -1.9676781,
+          "recordedX": -6295.89,
+          "recordedZ": 4482.47,
+          "source": "347c0d6504b08925b5410e81497ea591cee38f873ae3ce85f3cecd15bc4c8233"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "347c0d6504b08925b5410e81497ea591cee38f873ae3ce85f3cecd15bc4c8233",
+          "date": "2026-10-07",
+          "photo": "e3bc9e83c9b7827db052b9c010649df28a4d513f546d2714f5b508f59d39b78b",
+          "model": "d5174658cea801ff08504ce6662ff96bb87d4510a15891efcd2684c6814ed28d",
+          "yaw": -1.9676781,
+          "note": "A garage fills the space beneath the gray canopy. The image shows display glass, an entrance, low planting and an adjacent red threshold."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "598dd7dc1324425c33bced9dd3908ccc66df5d951f3de9f06cddaa56335edd23",
+          "note": "The white hip and dark lower opening with projecting hood are present. The lower recess and side hedge need work."
+        }
       }
     },
     {
@@ -86406,9 +86525,40 @@
       "finding": "mismatch",
       "note": "Pale paired window groups above a tan garage and recessed arched door are absent from the brown block.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "77d0a706a5dd519b186f2d11f0a387cb15be3338bacd01aa85fc3f995009207c",
-        "note": "A lower left rail and pale paired bays now stand between the green and white homes. Planting is missing."
+        "revision": "taraval-2",
+        "model": "eb8f739ccee1111a3c9d13d73712646be5bbbe8d7d815896d013e10add9c5a1f",
+        "note": "Rechecked the darker left wall, left balcony and slim tree between the gate and garage approaches.",
+        "registration": {
+          "x": -6325.58,
+          "z": 4480.3,
+          "yaw": -0.9357705,
+          "recordedX": -6322.53,
+          "recordedZ": 4480.31,
+          "source": "d120a6d6fdd0a4526bc008e3d1af61082885098f39e2a6223ad8eaa87a04d007"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "d120a6d6fdd0a4526bc008e3d1af61082885098f39e2a6223ad8eaa87a04d007",
+          "date": "2026-10-07",
+          "photo": "20c1417167c63e378e549ab74991fbfe39f186c57d355c5a62fb6f28c78801e5",
+          "model": "8b71fbb516e60d2e51a22c56a7dfb368c281cc4983bf5a0ae2e91e76f7726f10",
+          "yaw": -0.9357705,
+          "note": "Uniform paint merges the peach left bay and the pale right. The shallow iron balcony has no visible floor and the sapling is missing."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "77d0a706a5dd519b186f2d11f0a387cb15be3338bacd01aa85fc3f995009207c",
+          "note": "A lower left rail and pale paired bays now stand between the green and white homes. Planting is missing."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "eb8f739ccee1111a3c9d13d73712646be5bbbe8d7d815896d013e10add9c5a1f",
+          "use": "Residential parcel DAGid_130938_20261208 carries one front gate and wide matching garage beneath the two upper floors.",
+          "roof": "The two bays share a shallow tile cap with no separate gable. The 9.57 m cap sits just above the 8.88 m main roof return.",
+          "doors": "A divided gate inside the left arch and cream garage under the right projection. The slope rises toward the shop.",
+          "windows": "Peach on the left, buff on the right and four paired groups. Only the lower left has an iron rail.",
+          "access": "The staked sapling stops a direct approach to the trunk. The gate and the driveway to its right both remained reachable from twelve metres and the lateral walk cleared the tree."
+        }
       }
     },
     {
@@ -86425,9 +86575,40 @@
       "finding": "mismatch",
       "note": "Green stucco, a small triangular peak over the right bay and green garage distinguish this house from its gray game version.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "57e1a90b258252900579455ee8a6cafdf9a222ccf7d4ccca9ec3d0779aecf2e8",
-        "note": "Green paint, small attic opening and matching garage are visible. The upper sill trim and pedestrian door are simplified."
+        "revision": "taraval-2",
+        "model": "6a9d7b0a0e12539f9da6eada9fbc44dac5a9f31af8c2d2adeb0fe85bd527bb22",
+        "note": "The arched grille, two levels of trim and low shrub now match the green house.",
+        "registration": {
+          "x": -6325.58,
+          "z": 4480.3,
+          "yaw": -1.32323,
+          "recordedX": -6322.53,
+          "recordedZ": 4480.31,
+          "source": "d120a6d6fdd0a4526bc008e3d1af61082885098f39e2a6223ad8eaa87a04d007"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "d120a6d6fdd0a4526bc008e3d1af61082885098f39e2a6223ad8eaa87a04d007",
+          "date": "2026-10-07",
+          "photo": "47b2fdaba5b45e47f004759f6b602d5a8f508bfa9a70b7b3eeac79b1027d0e37",
+          "model": "3030bdfa8bf6fbaa0a58560cb572bf723101b469ff95d4ba4254343e91500ec7",
+          "yaw": -1.32323,
+          "note": "The broad garage header misses the second shorter step under the gable. The gate is plain and the corner planting is absent."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "57e1a90b258252900579455ee8a6cafdf9a222ccf7d4ccca9ec3d0779aecf2e8",
+          "note": "Green paint, small attic opening and matching garage are visible. The upper sill trim and pedestrian door are simplified."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "6a9d7b0a0e12539f9da6eada9fbc44dac5a9f31af8c2d2adeb0fe85bd527bb22",
+          "use": "Private garage and arched gate under two upper floors on residential parcel DAGid_130914_20261208.",
+          "roof": "The little vented gable is on the right of the low cap. Its crest reaches 10.09 m over the datum with 8.97 m median returns.",
+          "doors": "Dark gate in a low arch at left and a solid olive sectional door under the stepped right header.",
+          "windows": "Four paired groups with light trim on olive stucco and a small bright opening in the peak. The October color supersedes the older pink photograph.",
+          "access": "Both twelve metre walks reached the intended walls. The driveway crosses at the existing opening to the right of the gate and avoids the shrub."
+        }
       }
     },
     {
@@ -87565,9 +87746,31 @@
       "finding": "mismatch",
       "note": "The top gable sits over the pale half at left. Pale garage slats span the darker right side. Both sides are brown and flat in game.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "ac7940fca98a5673332bd861ecd7bf2bfca7df6399e9845fc9d9fba27ff1f1b1",
-        "note": "The peaked gray wall stands over a pale garage. The photographed garage has a denser window grid and a hedge by the entry."
+        "revision": "taraval-2",
+        "model": "6f209460f13b60ba4f764b616b514aee7dd2b0199e21eec291f0cf555c77ad7d",
+        "note": "The garage now has a white grid and peach second row. Both entrance walks cleared the new planting. Deep shade and the tree still limit the evidence for the recess.",
+        "registration": {
+          "x": -6278.38,
+          "z": 4485.0,
+          "yaw": -1.8559995,
+          "recordedX": -6275.39,
+          "recordedZ": 4484.98,
+          "source": "3a15500d1afdf080578628d21ea2630c3ed63310eeadd383f32ec1570c431333"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "3a15500d1afdf080578628d21ea2630c3ed63310eeadd383f32ec1570c431333",
+          "date": "2026-10-07",
+          "photo": "3653761c9677905f42c23cd5cd34c8a07b4a99653163f788389d16ca5ff45029",
+          "model": "0d027da1344144eed8d634db7aecc895a8e7964435853a637d96bfcc3fb62aae",
+          "yaw": -1.8559995,
+          "note": "The garage has only three panels and a dark top strip. Its peach stripe, pink upstairs glazing and entrance planting are missing."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "ac7940fca98a5673332bd861ecd7bf2bfca7df6399e9845fc9d9fba27ff1f1b1",
+          "note": "The peaked gray wall stands over a pale garage. The photographed garage has a denser window grid and a hedge by the entry."
+        }
       }
     },
     {
@@ -87698,9 +87901,40 @@
       "finding": "mismatch",
       "note": "The pale front immediately right of the fin has a gabled right half and a low white canopy. The model continues the brown apartment grid.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "e937adcba0d0f380f08fe49913e1e0f87ba4762f7ba6b716370ac179fcf82a50",
-        "note": "Stepped windows and a white canopy are visible between the blade and the balcony house. The door and entry recess remain dark."
+        "revision": "taraval-2",
+        "model": "9ba5a638d089bc7fbf729f866576aa49b2a837e867ffd6713e1937acb8bd0490",
+        "note": "The left pane now has divisions and a red sill. The light canopy is jointed above the door and display.",
+        "registration": {
+          "x": -6335.56,
+          "z": 4480.12,
+          "yaw": -1.5660677,
+          "recordedX": -6332.55,
+          "recordedZ": 4479.46,
+          "source": "1ed630af4dcd32606acd5041fdde0b3ae205c2ca3bad40a385fa00ac8ce84bb6"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "1ed630af4dcd32606acd5041fdde0b3ae205c2ca3bad40a385fa00ac8ce84bb6",
+          "date": "2026-10-07",
+          "photo": "22508a81a57fca0255d1bf2c0c1b752984ddbddc1ff582f948d2be956c416a3d",
+          "model": "7b06149d20df5ff2cdc21aca49e00d757d1d23052de191d0e46f092f15c8c0a7",
+          "yaw": -1.5660677,
+          "note": "A garage door sits where there is framed glass at the left of the projecting shop. The canopy is unbroken and there is heavy dark trim over the gable."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "e937adcba0d0f380f08fe49913e1e0f87ba4762f7ba6b716370ac179fcf82a50",
+          "note": "Stepped windows and a white canopy are visible between the blade and the balcony house. The door and entry recess remain dark."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "9ba5a638d089bc7fbf729f866576aa49b2a837e867ffd6713e1937acb8bd0490",
+          "use": "The display and canopy below two levels of flats agree with mixed retail on DAGid_130916_20261208. The 2016 red awning is gone in the October 2026 views.",
+          "roof": "The shop projects alone under the right gable. The 8.90 m median roof return and the higher 10.12 m crest fit the three levels.",
+          "doors": "A narrow strip of glass below the left stack is separate from a door on the left edge of the display. No vehicle opening appears in the photo or curb record.",
+          "windows": "Pale plaster, one bank of upper windows on the left and a wider group flanked by narrow lights under the gable. White fascia over the display.",
+          "access": "Two ten metre walks reached the small left panel and the shop door. The young tree stands clear of the entrance at the far end of the display."
+        }
       }
     },
     {
@@ -88354,9 +88588,40 @@
       "finding": "mismatch",
       "note": "Twin railed bays below a dark hipped cap are absent near the tall white fin.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "56999226faea283b39de2ecca99ea4f5723566a28d86be29d39b8b9bf6676e49",
-        "note": "The pale house has four railed windows and a hipped cap. No red-brown trim above the garage."
+        "revision": "taraval-2",
+        "model": "c1523f5d59820690b7ec67e334e0f1d3a4a45f5904c01cb5f91caca4242a7626",
+        "note": "The lighter divided openings and four projecting rails are visible. The tree base clears both entry routes.",
+        "registration": {
+          "x": -6335.56,
+          "z": 4480.12,
+          "yaw": -1.1999655,
+          "recordedX": -6332.55,
+          "recordedZ": 4479.46,
+          "source": "1ed630af4dcd32606acd5041fdde0b3ae205c2ca3bad40a385fa00ac8ce84bb6"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "1ed630af4dcd32606acd5041fdde0b3ae205c2ca3bad40a385fa00ac8ce84bb6",
+          "date": "2026-10-07",
+          "photo": "d758404a1b355e4f594f473cdbee57e09b02892ec682d012f289277f27801936",
+          "model": "ca3085582c3c02cbb30d0aa4afa161b5a0f2afd05d69d2f8fae3668dc6dbf5b7",
+          "yaw": -1.1999655,
+          "note": "The upper windows read as black sheets. The railings lack their projecting bases and the tree at the shop boundary is absent."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "56999226faea283b39de2ecca99ea4f5723566a28d86be29d39b8b9bf6676e49",
+          "note": "The pale house has four railed windows and a hipped cap. No red-brown trim above the garage."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "c1523f5d59820690b7ec67e334e0f1d3a4a45f5904c01cb5f91caca4242a7626",
+          "use": "The door, wide garage and two pairs of balconies match a residential building on DAGid_130915_20261208.",
+          "roof": "Three storeys, with the higher hip at right reaching 10.68 m above the base. The main scan surface is 9.02 m above the base.",
+          "doors": "Left arched gate and right solid, pale garage. A short horizontal trim projects over the right half of the garage.",
+          "windows": "Blush walls under a dark roof. Each upper group has paired lights and a small iron railing with a projecting base.",
+          "access": "Walked from the road to both openings and across the sidewalk. The garage aligns with the curb opening 5.11 m along the wall. The tree stands to the left of the gate."
+        }
       }
     },
     {
@@ -88532,9 +88797,31 @@
       "finding": "mismatch",
       "note": "This angle confirms the tall middle arches and lower wing stepped down on the right. The game has a level roof.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "97b5a0023b02c52e2c8736c75171fc66f3ed5f2a8e2cd69ad3417d0db848d38a",
-        "note": "The trim above three arches continues down to the lower wing. The large roof beyond, curbside sign and hedge are still absent."
+        "revision": "taraval-2",
+        "model": "b4f61bff141c5a37bddfc2d8ab75a2df3ad85bd0c4f339639eec514fa68ea15a",
+        "note": "All three approaches reached the new paired doors on the grade. The hedge sits under the right lights and the Lenox approach remains open. Construction and the temporary sign obscure the full entrance layout.",
+        "registration": {
+          "x": -5650.11,
+          "z": 4525.85,
+          "yaw": 1.2902929,
+          "recordedX": -5650.11,
+          "recordedZ": 4525.85,
+          "source": "9d6068aee733a8c06096b4303a17e737f921cf75f80278a7e985aca86b3b1d82"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "9d6068aee733a8c06096b4303a17e737f921cf75f80278a7e985aca86b3b1d82",
+          "date": "2026-10-07",
+          "photo": "92088bbbd060300ef4389fa6c4990fa4939c2e97e3f4dad06467f7fdc748cc97",
+          "model": "a8eb25bba12fce38bdb3ba2a18f6f57d338caf3e56868d55b60d3ddc19a3d6b0",
+          "yaw": 1.2902929,
+          "note": "The hall has three tall windows down to a common sill instead of separate glazed door pairs. The right planting is missing."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "97b5a0023b02c52e2c8736c75171fc66f3ed5f2a8e2cd69ad3417d0db848d38a",
+          "note": "The trim above three arches continues down to the lower wing. The large roof beyond, curbside sign and hedge are still absent."
+        }
       }
     },
     {
@@ -94426,9 +94713,31 @@
       "finding": "partial",
       "note": "Similar dark openings on tan corner but palm landscaping missing and ad on adjoining wall.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "4ab67ae8846c60877c1a5a800ee986f9bfbb6374ff9f19aa45739c1c2bea50f1",
-        "note": "The corner is still missing its palms, but the dark next house now shows windows instead of lettering."
+        "revision": "taraval-2",
+        "model": "c5e67681311cca53f15463a43030fa9c00fbe1915c0220b6e5d44ac58dd39017",
+        "note": "The ochre walls, short clay slope, divided lights, corner door, palms and planting bed now show. The door and sidewalk are accessible but the mixed use frontage around the corner is unresolved.",
+        "registration": {
+          "x": -9198.34,
+          "z": 4181.18,
+          "yaw": 1.6448395,
+          "recordedX": -9198.09,
+          "recordedZ": 4179.33,
+          "source": "25ea2a9707cc3ecfad7828855b60d8b355159f0f857119d18655c02a48ee55ab"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "25ea2a9707cc3ecfad7828855b60d8b355159f0f857119d18655c02a48ee55ab",
+          "date": "2024-09-11",
+          "photo": "3d1d022acfc4f2af1342eb87186a114f3e74601990a15a77ca9395970c9b6a67",
+          "model": "0cd0d0c17b3bf6880d2db14ac7da3b6a0a2ea58f902366a79756b7f12eb21428",
+          "yaw": 1.6448395,
+          "note": "The corner building is brown brick with a flat top and no planting. There is a pointed shadow on its wall instead of a low warm-colored base."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "4ab67ae8846c60877c1a5a800ee986f9bfbb6374ff9f19aa45739c1c2bea50f1",
+          "note": "The corner is still missing its palms, but the dark next house now shows windows instead of lettering."
+        }
       }
     },
     {
@@ -94445,9 +94754,31 @@
       "finding": "mismatch",
       "note": "Giant SAML vehicle crop replaces black two story house and paired triple windows.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "50c386f916dfbd0c3827f4ed57da3fe44d52683d03c6ebedaa278aaea544787d",
-        "note": "Front view shows the shallow cap, paired triple glazing and two small lights in shade. Recess detail is hard to read in the photo."
+        "revision": "taraval-2",
+        "model": "ef5e142c86121e4914420f498e1d954225ad62a06ac27c672f9b7aaa3a046d18",
+        "note": "The mark is in place and the approach passes the corner planting. The lower opening remains in deep shadow and its divisions cannot be confirmed.",
+        "registration": {
+          "x": -9205.11,
+          "z": 4179.36,
+          "yaw": 1.797998,
+          "recordedX": -9204.91,
+          "recordedZ": 4178.54,
+          "source": "8055ee483e5f5ced902dfadc403ecec3f073439b298d8fb8e2c4af5ac6dda973"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "8055ee483e5f5ced902dfadc403ecec3f073439b298d8fb8e2c4af5ac6dda973",
+          "date": "2024-09-11",
+          "photo": "ce764a0c1248685911797f9849c45e6cf5cf3f7e282009dc92579b170e1d61cc",
+          "model": "82b331e03e30958a4ac9b957d9c35ac027c8b403a4ea829a7a0f48715080a4d0",
+          "yaw": 1.797998,
+          "note": "The small light marking below the paired upper windows is missing, as are the palms and garage fronts on either side."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "50c386f916dfbd0c3827f4ed57da3fe44d52683d03c6ebedaa278aaea544787d",
+          "note": "Front view shows the shallow cap, paired triple glazing and two small lights in shade. Recess detail is hard to read in the photo."
+        }
       }
     },
     {
@@ -94483,9 +94814,40 @@
       "finding": "mismatch",
       "note": "Two deep blue garages and recessed door replaced by ground floor windows.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "713f696275ddc43af65f6f152716c3a00b457442db27e7b20b9d71f509cf7b95",
-        "note": "A dark eave now appears at far left past the gray garages. The center house still has a green face with no garages."
+        "revision": "taraval-2",
+        "model": "6adcd98a17cd53d8f0c204b04f3fa54a9c876ce8bda0898285e52ff6a3cc7745",
+        "note": "The two large dark doors and the right grille sit below two wide windows on a blue facade. The palm stands just beyond the left edge.",
+        "registration": {
+          "x": -9222.98,
+          "z": 4177.04,
+          "yaw": 1.5816349,
+          "recordedX": -9222.71,
+          "recordedZ": 4176.6,
+          "source": "e1c28929fb920caf35027b6efffa4fbe5aa95e5ce7ffd044ae2c7c47b8912f32"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "e1c28929fb920caf35027b6efffa4fbe5aa95e5ce7ffd044ae2c7c47b8912f32",
+          "date": "2024-09-11",
+          "photo": "ae5c334a832994779d4d4d464b82bfbb3431f7f7340b1fa19c6da15843a36a35",
+          "model": "c91dddf9404c2878facc90b35b1296fb78cd01c6ffcc2a31e2ef7638a5534f44",
+          "yaw": 1.5816349,
+          "note": "The generic green frontage has three upper openings, two ordinary windows at street level and an entrance on the wrong side."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "713f696275ddc43af65f6f152716c3a00b457442db27e7b20b9d71f509cf7b95",
+          "note": "A dark eave now appears at far left past the gray garages. The center house still has a green face with no garages."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "6adcd98a17cd53d8f0c204b04f3fa54a9c876ce8bda0898285e52ff6a3cc7745",
+          "use": "Residential lot DAGid_132443_20261208 has a pair of private garages under the flats immediately beside the low shop.",
+          "roof": "Two floors under a nearly flat projecting cornice at 5.96 m. The median roof return is 5.86 m above the local base.",
+          "doors": "Two adjacent dark solid garage doors with small centered placards and a separate gated pedestrian opening at far right.",
+          "windows": "Slate blue wall, two broad three-part upper lights and dark frames. A deeper blue lip extends across the top.",
+          "access": "The view between parked vehicles shows the shared apron. Walked from seven metres to each garage and the gate and back. The 5.72 m cut clears the palm."
+        }
       }
     },
     {
@@ -94694,9 +95056,31 @@
       "finding": "partial",
       "note": "Segmented pair of garages and light upper panels present. SAML ad to left.",
       "recheck": {
-        "revision": "taraval-1",
-        "model": "961beac0c9e257b980f7956c8716c108586cf84617b6bc47a1fe0c1f3139ffd3",
-        "note": "Two garage openings and paired upper windows remain dark. Neighbor at left now has the two pane groups."
+        "revision": "taraval-2",
+        "model": "663f89337e21b5c7b69a048a9b454ea3f68fc682be44fe7cb1f4b70f88c74434",
+        "note": "Both garages and the gate were reachable from the road. The palm trunk stopped a direct approach and the sidewalk stayed clear. Two parked cars mask the sills.",
+        "registration": {
+          "x": -9216.27,
+          "z": 4178.81,
+          "yaw": 1.5156955,
+          "recordedX": -9215.84,
+          "recordedZ": 4177.37,
+          "source": "844a9a5a1fbcc013a75f9c8287606f3c7188818ffbdc409b9510f315101655eb"
+        },
+        "alignedBaseline": {
+          "baseline": "da65631162311b0c1707939af54ec33097081c40",
+          "source": "844a9a5a1fbcc013a75f9c8287606f3c7188818ffbdc409b9510f315101655eb",
+          "date": "2024-09-11",
+          "photo": "44bc3480c01b6e13fac4f3e9b9e21c18e40a6fa908f90921b11a27e401c8176d",
+          "model": "189fcc916743631f36635ac11788bd00f17d9f0755d90ecd718e837c2b551328",
+          "yaw": 1.5156955,
+          "note": "The flat gray box lacks a projecting dark cornice, the striped garage panels, right gate grille, palm and continuous drive."
+        },
+        "previous": {
+          "revision": "taraval-1",
+          "model": "961beac0c9e257b980f7956c8716c108586cf84617b6bc47a1fe0c1f3139ffd3",
+          "note": "Two garage openings and paired upper windows remain dark. Neighbor at left now has the two pane groups."
+        }
       }
     },
     {
@@ -310056,6 +310440,58 @@
           "recordedX": -2667.85,
           "recordedZ": 8752.95,
           "source": "7af9650a59671a1664a52317047fb378066b2493907048e756f22e561f2fc062"
+        }
+      }
+    },
+    {
+      "id": "0118349",
+      "segment": "627000",
+      "angle": 4,
+      "baseline": "da65631162311b0c1707939af54ec33097081c40",
+      "source": "3a15500d1afdf080578628d21ea2630c3ed63310eeadd383f32ec1570c431333",
+      "date": "2026-10-07",
+      "photo": "a4cb87df2b6c4601d1bf4f655a257dd31c5e16cb65638b0939d269f8ea5bd3b0",
+      "model": "b37b1d51a1742eb3eb9e6d369e24ae15dc8b2a480802ef6a69dc5408ba6b66ef",
+      "yaw": -1.4231291,
+      "note": "A brown three-storey block ends the row at 15th. The photograph shows white flats over a charcoal base with a white garage, a short stair and a raised left hip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-2",
+        "model": "f67e02b5d8993c8c169fc910c08339aa23fd5e61e99fbf1fc9d91f3ffa5e8c88",
+        "note": "The two white bays, gridded lower window and stepped threshold now sit at the end of the row. The two walks ended at distinct elevations. The depth of the recess and side along 15th remain unclear.",
+        "registration": {
+          "x": -6278.38,
+          "z": 4485.0,
+          "yaw": -1.4231291,
+          "recordedX": -6275.39,
+          "recordedZ": 4484.98,
+          "source": "3a15500d1afdf080578628d21ea2630c3ed63310eeadd383f32ec1570c431333"
+        }
+      }
+    },
+    {
+      "id": "0002570",
+      "segment": "8306000",
+      "angle": 4,
+      "baseline": "da65631162311b0c1707939af54ec33097081c40",
+      "source": "94bfc6cf3de19f3b4a6f964afd0deb01647565d3a64345d056d15d9029b6e70a",
+      "date": "2026-10-07",
+      "photo": "bcb31b1d6766e25135a61deaef810bf060dcfaa3e2c2fe26eaf6594b0502db31",
+      "model": "ab8d0eab7303a4f9f1068d94827a9e88fa646fcce752a015e81f012183f37090",
+      "yaw": 1.4915789,
+      "note": "A brown apartment block with a low, level roof stands in for the long classroom wing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-2",
+        "model": "605cea000eb64fed90227340d0bd39d8a86211288c5ef7a00394bff8391f4b9f",
+        "note": "The roof follows the 148 m ridge and the run of tall windows visible in the Lenox view. The gable vent and arched light now face Taraval. Construction screening hides the base.",
+        "registration": {
+          "x": -5668.73,
+          "z": 4525.61,
+          "yaw": 1.4915789,
+          "recordedX": -5668.73,
+          "recordedZ": 4525.61,
+          "source": "94bfc6cf3de19f3b4a6f964afd0deb01647565d3a64345d056d15d9029b6e70a"
         }
       }
     }

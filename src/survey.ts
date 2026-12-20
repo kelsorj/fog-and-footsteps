@@ -28,16 +28,21 @@ const ulloaViews = new Map<string, View>([
 const taravalViews = new Map<string, View>([
   ['0008903', ['West Portal School', -5634, 4527]],
   ['0118579', ['School rear wing', -5602, 4575]],
+  ['0002570', ['Classroom gable', -5669, 4526]],
   ['0036175', ['Karate studio at 16th', -6353, 4478]],
   ['0111627', ['Gabled storefront', -6333, 4479]],
   ['0114427', ['Twin balconies', -6333, 4479]],
   ['0124192', ['Green gable', -6323, 4480]],
   ['0117014', ['Peach bays', -6313, 4481]],
-  ['0136933', ['White corner bay', -6304, 4482]],
+  ['0136933', ['Pale blue shopfront', -6304, 4482]],
   ['0134847', ['Charcoal house', -6296, 4482]],
   ['0135481', ['Cream house', -6290, 4486]],
   ['0121069', ['Gray gable', -6284, 4484]],
+  ['0118349', ['White corner at 15th', -6278, 4485]],
+  ['0090482', ['Palm garden at the corner', -9198, 4181]],
   ['0047137', ['Dark house by Great Highway', -9205, 4179]],
+  ['0034715', ['Pair of paneled garages', -9216, 4179]],
+  ['0026537', ['Blue flats', -9223, 4177]],
 ])
 const santiagoViews = new Map<string, View>([
   ['0160387', ['Santiago and 19th · filling station', -6620, 4233]],
