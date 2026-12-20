@@ -5,7 +5,7 @@ export async function checkDowntown(page) {
   await checkBridgeTheatre(page)
   await checkGeary(page)
   await checkAvenueSteps(page)
-  await checkIrvingSteps(page)
+  await checkHouseSteps(page)
   await checkFulton(page)
   await checkRaisedEntrances(page)
   await checkStreetRoutes(page)
@@ -937,11 +937,16 @@ async function checkAvenueSteps(page) {
   console.log('21st Avenue entrance stairs reached both landings and returned to the sidewalk.')
 }
 
-async function checkIrvingSteps(page) {
+async function checkHouseSteps(page) {
   const routes = await page.evaluate(async () => {
     const { walker, world } = demo
     const routes = []
-    for (const [x, z, vx, vz, u, v, ux, uz, travel] of [
+    for (const [x, z, vx, vz, u, v, ux, uz, travel, floor] of [
+      // Milton runs straight out to the sidewalk. Bosworth rises across the facade.
+      [-2773.15, 6090.61, -0.24, 7.57, 3.15, 5.55, 0, -1, 4.82, 57.14],
+      [-2774.11, 6098.16, -0.24, 7.54, 2.56, 5.55, 0, -1, 4.82, 57.46],
+      [-2774.35, 6105.7, -0.32, 7.23, 4.65, 5.55, 0, -1, 4.82, 57.03],
+      [-2929.91, 6130.64, 7.12, -1.58, -0.88, 0.77, 1, 0, 4.39, 57.07],
       [-6657.49, 2895.24, -0.77, 7.46, 0.75, 5, 0, -1, 5.51],
       [-6658.3, 2902.92, -0.77, 7.46, 0.75, 5, 0, -1, 5.51],
       [-6659.02, 2910.47, -0.77, 7.46, 0.75, 5, 0, -1, 5.51],
@@ -969,13 +974,15 @@ async function checkIrvingSteps(page) {
       const stop = depth(),
         climb = walker.position.y - start
       for (let j = 0; j < 145 && depth() > 0.08; j++) walker.tick(-a, -b, 4)
-      routes.push({ x, z, travel, stop, climb, out: depth(), drop: walker.position.y - start })
+      routes.push({ x, z, travel, stop, climb, floor, reached: start + climb - 0.87, out: depth(), drop: walker.position.y - start })
     }
     return routes
   })
   for (const r of routes) {
-    assert.ok(Math.abs(r.stop - r.travel) < 0.3 && r.climb > 2.25 && r.climb < 2.95, JSON.stringify(r))
+    assert.ok(Math.abs(r.stop - r.travel) < 0.3, JSON.stringify(r))
+    if (r.floor) assert.ok(Math.abs(r.reached - r.floor) < 0.12, JSON.stringify(r))
+    else assert.ok(r.climb > 2.25 && r.climb < 2.95, JSON.stringify(r))
     assert.ok(Math.abs(r.out) < 0.2 && Math.abs(r.drop) < 0.18, JSON.stringify(r))
   }
-  console.log('Both directions of eleven Irving and 21st stair flights passed.')
+  console.log('Both directions of fifteen Milton, Bosworth, Irving and 21st stair flights passed.')
 }

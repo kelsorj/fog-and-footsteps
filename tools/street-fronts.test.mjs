@@ -16,6 +16,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
   const { southernFronts } = await server.ssrLoadModule('/src/southernFronts.ts')
   const { mansellHome } = await server.ssrLoadModule('/src/mansellHomes.ts')
+  const { miltonHome } = await server.ssrLoadModule('/src/miltonHomes.ts')
   const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
   const bytes = new Uint8Array(readFileSync('public/world/relief.bin'))
   const terrain = new Elevation(
@@ -48,17 +49,30 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     ['-5_31', '0013702', 112.46],
     ['-6_31', '0145569', 124.84],
     ['-6_30', '0129138', 58.25],
+    ['-12_24', '0128790', 63.02],
+    ['-12_24', '0148473', 64.92],
+    ['-12_24', '0144689', 64.22],
+    ['-12_24', '0143485', 64.77],
   ]) {
     const lot = read(tile).b.find((b) => b.id === id)
     const parts = []
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
-      const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ?? mansellHome(b, item, near)
+      const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
+        mansellHome(b, item, near) ?? miltonHome(b, item, near)
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
       assert.equal(build({ ...lot, p: [[0, 0], ...lot.p.slice(1)] }), undefined)
       const sections = build(lot)
       assert.ok(sections.length > 1, id)
-      assert.ok(Math.abs(Math.max(...sections.map((part) => part.top)) - top) < 0.001, id)
+      if (tile === '-12_24') {
+        // Roof caps change the camera height without closing the stairway.
+        assert.equal(lot.top, top)
+        assert.ok(sections.every((part) => part.top < top))
+        const [a, b] = id === '0143485' ? [6, 7] : [0, 5]
+        const x = (lot.p[a][0] + lot.p[b][0]) / 2, z = (lot.p[a][1] + lot.p[b][1]) / 2
+        const dx = lot.p[b][0] - lot.p[a][0], dz = lot.p[b][1] - lot.p[a][1]
+        assert.equal(measuredRoof(lot, x + dz / 2, z - dx / 2), top)
+      } else assert.ok(Math.abs(Math.max(...sections.map((part) => part.top)) - top) < 0.001, id)
       for (const group of b.surfaces.values()) assert.ok(group.xyz.every(Number.isFinite))
       for (const group of b.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
       for (const part of sections) assert.ok(part.top > part.base)

@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**129,767 of 176,347 buildings (73.59%)** have a recorded comparison. 46,580 still lack an individual visual check. Street photos show usable detail for 12,300 buildings (6.97%).
+**135,162 of 176,347 buildings (76.65%)** have a recorded comparison. 41,185 still lack an individual visual check. Street photos show usable detail for 12,322 buildings (6.99%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 129,767 | 73.59% | 46,580 | 12,300 | 7,861 | 4,439 | 1,504 | 115,963 |
+| Citywide | 176,347 | 135,162 | 76.65% | 41,185 | 12,322 | 7,877 | 4,445 | 1,519 | 121,321 |
 | Bayview Hunters Point | 11,181 | 2,204 | 19.71% | 8,977 | 36 | 30 | 6 | 5 | 2,163 |
 | Bernal Heights | 7,050 | 7,050 | 100.00% | 0 | 32 | 22 | 10 | 3 | 7,015 |
 | Castro/Upper Market | 4,937 | 4,937 | 100.00% | 0 | 16 | 12 | 4 | 1 | 4,920 |
@@ -32,10 +32,10 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Mission | 8,139 | 1,452 | 17.84% | 6,687 | 25 | 17 | 8 | 10 | 1,417 |
 | Mission Bay | 420 | 420 | 100.00% | 0 | 7 | 6 | 1 | 0 | 413 |
 | Nob Hill | 1,792 | 1,792 | 100.00% | 0 | 13 | 9 | 4 | 3 | 1,776 |
-| Noe Valley | 6,356 | 619 | 9.74% | 5,737 | 18 | 8 | 10 | 4 | 597 |
+| Noe Valley | 6,356 | 644 | 10.13% | 5,712 | 18 | 8 | 10 | 4 | 622 |
 | North Beach | 1,664 | 1,664 | 100.00% | 0 | 39 | 27 | 12 | 0 | 1,625 |
 | Oceanview/Merced/Ingleside | 7,337 | 7,337 | 100.00% | 0 | 90 | 63 | 27 | 4 | 7,243 |
-| Outer Mission | 6,269 | 899 | 14.34% | 5,370 | 85 | 53 | 32 | 5 | 809 |
+| Outer Mission | 6,269 | 6,269 | 100.00% | 0 | 107 | 69 | 38 | 20 | 6,142 |
 | Outer Richmond | 9,997 | 9,997 | 100.00% | 0 | 1,717 | 1,213 | 504 | 85 | 8,195 |
 | Outside neighborhood polygons | 1,459 | 1,459 | 100.00% | 0 | 7 | 4 | 3 | 4 | 1,448 |
 | Pacific Heights | 3,276 | 3,276 | 100.00% | 0 | 25 | 16 | 9 | 2 | 3,249 |
@@ -54,7 +54,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 2,353 | 17.10% | 11,404 | 744 | 411 | 333 | 195 | 1,414 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 118,929 buildings have [aerial comparisons](aerial-checks.json), including 2,966 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,178 distinct buildings. They do not increase the coverage count.
+Across the city, 124,324 buildings have [aerial comparisons](aerial-checks.json), including 3,003 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,182 distinct buildings. They do not increase the coverage count.
 
 ## Automated roof screening
 

@@ -9,6 +9,7 @@ import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
 import { southernFronts } from './southernFronts'
 import { mansellHome } from './mansellHomes'
+import { hasMiltonHome, miltonHome } from './miltonHomes'
 import { rankinDrives, rankinRow } from './rankin'
 import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
@@ -625,6 +626,7 @@ function architecture(
         streetFronts(batch, item, near) ??
         southernFronts(batch, item, near, entry.owned) ??
         mansellHome(batch, item, near) ??
+        miltonHome(batch, item, near, near && hasMiltonHome(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         rankinRow(batch, item, near) ??
         fultonBuilding(batch, item, near, entry.owned) ??
         balboaBuilding(batch, item, near, entry.owned) ??
@@ -1296,6 +1298,10 @@ export class CityWorld {
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' ? trees.map(irvingTree)
               : key === '-31_3' || key === '-32_3' || key === '-33_3' ? trees.map(cabrilloTree)
+              // The two Milton trunks sit along the curb between driveways, clear of both stairs.
+              : key === '-12_24' ? trees.map(([x, z]): Point =>
+                x === -2776.4 && z === 6093.3 ? [-2779.3, 6090.9]
+                  : x === -2776 && z === 6102.1 ? [-2779.8, 6098.5] : [x, z])
               // On Folsom the trunk stands left of the arched window, clear of the entry.
               : key === '-5_20' ? trees.map(([x, z]): Point =>
                 x === -1168.5 && z === 5003.9 ? [-1168.2, 5000.6] : [x, z])
