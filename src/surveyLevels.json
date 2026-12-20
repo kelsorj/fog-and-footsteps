@@ -96,5 +96,6 @@
   "0000231": { "street": "24th Avenue", "x": -7012.5, "vertices": 48, "height": 27.38, "overview": 20.96 },
   "0002372": { "street": "Lawton", "x": -7335.08, "vertices": 8, "height": 12.06, "overview": 9.67 },
   "0002796": { "street": "Noriega", "x": -7230.17, "vertices": 14, "height": 11.51, "overview": 8.42 },
-  "0000557": { "street": "Noriega", "x": -7554.07, "vertices": 6, "height": 11.44, "overview": 7.27 }
+  "0000557": { "street": "Noriega", "x": -7554.07, "vertices": 6, "height": 11.44, "overview": 7.27 },
+  "0000965": { "street": "Rivera", "x": -8331.13, "vertices": 8, "height": 3.34, "overview": 3.19 }
 }

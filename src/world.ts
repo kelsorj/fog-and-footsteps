@@ -160,6 +160,7 @@ import { riveraRow, riveraRowPaving } from './riveraWest'
 import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
 import { clearStreetLot, roadsideCover } from './roadsideSites'
+import { courtDrives, courtGround, ignatius, tennisLanding } from './ignatius'
 import { marketDrives, marketPaving, noriegaMarket } from './noriegaMarket'
 import { sunsetHall } from './sunsetHall'
 import { rossiBleachers } from './rossi'
@@ -317,7 +318,10 @@ function groundTexture(
   if (z === 4750 && (x === -9500 || x === -9250)) zooGround(g)
   if (x === -9250 && z === 4750) motorCourt(g)
   if (x === -8750 && z === 3750) riveraRowPaving(g, block.b)
-  if (x === -8500 && (z === 3500 || z === 3750)) riveraTrack(g)
+  if (x === -8500 && (z === 3500 || z === 3750)) {
+    riveraTrack(g)
+    courtGround(g)
+  }
   if (z === 3750 && (x === -7500 || x === -7750 || x === -8000)) riveraCrossPaving(g)
   if (z === 4000 && (x === -6500 || x === -6750)) riveraPaving(g, block.b)
   if (x === -6750 && (z === 4000 || z === 4250)) santiagoGround(g)
@@ -585,6 +589,7 @@ function architecture(
         santiagoBuilding(batch, item, near) ??
         moragaCorner(batch, item, near) ??
         roadsideCover(batch, item, near) ??
+        ignatius(batch, item, near, entry.owned, near && id === '0000965' ? { walker: world, colliders: entry.colliders } : undefined) ??
         noriegaMarket(batch, item, near, entry.owned, near && id === '0000557' ? { walker: world, colliders: entry.colliders } : undefined) ??
         sunsetHall(batch, item, near, entry.owned) ??
         lawtonBuilding(batch, item, near, entry.owned) ??
@@ -1424,6 +1429,7 @@ export class CityWorld {
         if (x === -3000 && z === 1250) cut([-2879.85, 1266.79], [-2863.21, 1266.79], 1.3)
         if (x === -250 && z === 6000)
           rankinDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
+        if (x === -8500 && z === 3750) courtDrives(cut)
         if (x === -7750 && z === 3000) marketDrives(cut)
         if (x === -8750 && z === 2500) lawtonCuts(cut)
         if ((x === -7250 || x === -7000) && z === 3000) stationDrives(cut)
@@ -1687,6 +1693,7 @@ export class CityWorld {
   }
   private deckAt(x: number, z: number) {
     return (
+      tennisLanding(x, z) ??
       harborDeck(x, z, this.terrain) ??
       creekDeck(x, z) ??
       pierHeight(this.land.spaces.data.harbor.piers, x, z) ??
@@ -1791,12 +1798,14 @@ export class CityWorld {
       !inLagoon(a, b) &&
       !this.land.submerged(a, b) &&
       !onSupport(a, b) &&
-      !walls.some((w) => !coveredPassage(w.id) && contains(w.p, a, b) && !fultonOpening(w, a, b))
+      !walls.some((w) => !coveredPassage(w.id) && contains(w.p, a, b) &&
+        !fultonOpening(w, a, b) && !(w.id === '0000965' && tennisLanding(a, b) !== undefined))
     if (
       !exact && !this.highway.road(x, z) &&
       // Preserve field-side review positions. Snapping to 39th hides both stands.
       facing !== '0004970' && facing !== '0011788' &&
       !atKezar(x, z) &&
+      tennisLanding(x, z) === undefined &&
       harborDeck(x, z, this.terrain) === undefined &&
       workingHeight(x, z) === undefined &&
       promenade(x, z) === undefined &&
