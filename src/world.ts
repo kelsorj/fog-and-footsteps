@@ -12,6 +12,7 @@ import { bayviewFronts } from './bayviewFronts'
 import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
+import { southHome } from './universitySouth'
 import { terraceHome, universityBarrier } from './universityTerrace'
 import { universityDrives, universityHome } from './universityHomes'
 import { harvardDrives, harvardHome } from './harvardHomes'
@@ -644,6 +645,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        southHome(batch, item, near) ??
         terraceHome(batch, item, near,
           near && id === '0133056' ? { walker: world, colliders: entry.colliders } : undefined) ??
         universityHome(batch, item, near, entry.owned,

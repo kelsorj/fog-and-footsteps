@@ -73,6 +73,9 @@ test('All measured pitches cover the correct footprint with upward faces and clo
 test('Flat roof measurements respect the original lot, terrain, pitched roofs and distant skyline', async (t) => {
   const report = read('docs/flat-roofs.json')
   const flat = read('public/world/flat-roofs.json')
+  const surveyed = read('src/surveyLevels.json')
+  for (const id of Object.keys(flat))
+    assert.ok(!(id in surveyed), id + ' has a street survey height. Rebuild survey:flat-roofs.')
   const { tiles, grid } = read('public/world/index.json')
   const server = await createServer({
     configFile: false, server: { middlewareMode: true, hmr: false, watch: null },

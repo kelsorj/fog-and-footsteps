@@ -158,5 +158,20 @@
   "0133056": { "street": "University", "x": -1450.83, "vertices": 6, "height": 9.39 },
   "0149295": { "street": "University", "x": -1449.83, "vertices": 4, "height": 7.31 },
   "0150300": { "street": "University", "x": -1448.4, "vertices": 4, "height": 7.23 },
-  "0118977": { "street": "University", "x": -1447.41, "vertices": 8, "height": 7.22 }
+  "0118977": { "street": "University", "x": -1447.41, "vertices": 8, "height": 7.22 },
+  "0144328": { "street": "University", "x": -1431.12, "vertices": 4, "height": 9.14 },
+  "0145998": { "street": "University", "x": -1429.91, "vertices": 4, "height": 9.24 },
+  "0147384": { "street": "University", "x": -1428.76, "vertices": 4, "height": 9.57 },
+  "0146014": { "street": "University", "x": -1427.42, "vertices": 4, "height": 9.15 },
+  "0080756": { "street": "University", "x": -1421.43, "vertices": 8, "height": 7.62 },
+  "0076211": { "street": "University", "x": -1419.12, "vertices": 8, "height": 6.99 },
+  "0105264": { "street": "University", "x": -1419.1, "vertices": 6, "height": 7.19 },
+  "0125354": { "street": "University", "x": -1422.42, "vertices": 8, "height": 7.0 },
+  "0146568": { "street": "University", "x": -1421.25, "vertices": 4, "height": 9.25 },
+  "0143967": { "street": "University", "x": -1419.99, "vertices": 4, "height": 9.03 },
+  "0146329": { "street": "University", "x": -1418.77, "vertices": 4, "height": 9.18 },
+  "0145280": { "street": "University", "x": -1417.58, "vertices": 4, "height": 9.33 },
+  "0115103": { "street": "University", "x": -1412.77, "vertices": 10, "height": 9.1 },
+  "0121364": { "street": "University", "x": -1427.41, "vertices": 6, "height": 9.18 },
+  "0147756": { "street": "University", "x": -1414.08, "vertices": 4, "height": 9.02 }
 }

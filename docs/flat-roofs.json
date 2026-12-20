@@ -2,10 +2,10 @@
   "source": "USGS CA_SanFrancisco_1_B23",
   "footprints": 176347,
   "firstReturns": 11831952,
-  "candidates": 1159,
-  "validationReturns": 155979,
+  "candidates": 1156,
+  "validationReturns": 153965,
   "adjacentExcluded": 56,
-  "installed": 396,
+  "installed": 394,
   "medianAbsoluteErrorMeters": {
     "before": 0.693,
     "after": 0.01

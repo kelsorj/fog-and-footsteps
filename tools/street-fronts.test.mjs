@@ -14,6 +14,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   t.after(() => server.close())
   const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { southHome } = await server.ssrLoadModule('/src/universitySouth.ts')
   const { terraceHome, universityBarrier } = await server.ssrLoadModule('/src/universityTerrace.ts')
   const { universityHome, universityDrives } = await server.ssrLoadModule('/src/universityHomes.ts')
   const { harvardHome, harvardDrives } = await server.ssrLoadModule('/src/harvardHomes.ts')
@@ -64,7 +65,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     assert.equal(cut, curb[1] === 7569.18 || curb[1] === 7750.72)
     drives.add(curb[1])
   })
-  assert.equal(drives.size, 26)
+  assert.equal(drives.size, 42)
   const aprons = []
   for (const tile of ['-9_28', '-9_29'])
     harvardDrives(read(tile).b, (at, curb, width, cut) => {
@@ -76,6 +77,21 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   assert.deepEqual(aprons.filter((a) => a.cut).map((a) => a.curb), [[-2074.03, 7363]])
   for (const [tile, id, top] of [
     ...harvard,
+    ['-6_31', '0144328', 111.61],
+    ['-6_31', '0145998', 112.62],
+    ['-6_31', '0147384', 113.67],
+    ['-6_31', '0146014', 114.71],
+    ['-6_31', '0080756', 114.09],
+    ['-6_31', '0076211', 114.76],
+    ['-6_31', '0105264', 116.0],
+    ['-6_31', '0125354', 117.02],
+    ['-6_31', '0146568', 120.2],
+    ['-6_31', '0143967', 120.68],
+    ['-6_31', '0146329', 121.62],
+    ['-6_31', '0145280', 122.49],
+    ['-6_31', '0115103', 123.04],
+    ['-6_31', '0121364', 123.66],
+    ['-6_31', '0147756', 124.26],
     ['-6_30', '0029294', 97.08],
     ['-6_31', '0042870', 97.98],
     ['-6_31', '0043325', 99.26],
@@ -180,7 +196,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
-        terraceHome(b, item, near) ?? universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
+        southHome(b, item, near) ?? terraceHome(b, item, near) ?? universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
         miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
         missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, []) ?? westernFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
@@ -294,6 +310,13 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
       if (id === '0127825') {
         check(6, 3.2, 1.45, 119.92)
         check(6, 3.2, 6, 118.96)
+      }
+      if (id === '0145569') check(1, 3.8, -0.29, 124.7)
+      if (id === '0145280') check(2, 4, -0.3, 122.35)
+      if (id === '0076211') {
+        const [x, , z] = new Wall(b, ...lot.p[6], ...lot.p[7]).pt(1.43, 0, 2.31)
+        assert.ok(sections.some(part => contains(part.p, x, z)))
+        check(6, 3.52, -2.31, lot.base)
       }
       if (id === '0133056') {
         check(0, 1.91, 2, 107.14)

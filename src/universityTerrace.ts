@@ -61,7 +61,7 @@ function gridDoor(w: Wall, u: number, y: number, span: number, h: Front, rails: 
   }
 }
 
-function screen(w: Wall, x: number, head: number, near: boolean, curved = false) {
+export function universityGrille(w: Wall, x: number, head: number, near: boolean, curved = false) {
   const y = w.b.at(...point(w, x, 0))
   if (curved) arch(w, x, y - 0.26, 0.79, head - y - 0.17, 0.43, 0.06, 0xe1c391, 0x3c3732)
   else w.face('flat', 0x332c28, x - 0.79, y - 0.26, 1.58, head - y + 0.26, 0.043)
@@ -108,14 +108,14 @@ function downhill(w: Wall, lot: Building, h: Front, parts: Part[], top: number, 
   const y = w.b.at(...point(w, x, 0))
   if (end) {
     for (const u of [1.83, 5.15]) gridDoor(w, u, w.b.at(...point(w, u, 0)), 3.06, h, 3, false)
-    screen(w, 7.63, floor - 0.05, near)
+    universityGrille(w, 7.63, floor - 0.05, near)
   } else {
     if (bayHouse) {
       w.face('flat', h.door, x - 2.37, y - 0.41, 4.74, 2.88, 0.048)
       if (near) for (let k = 0; k < 28; k++) w.ledge(iron, x, y - 0.32 + k * 0.098, 4.72, 0.015, 0.022, 0.064)
     } else if (id === '0043325') garage(w, x, y, h.width, h.door, true)
     else gridDoor(w, x, y, h.width, h, 4, glass)
-    screen(w, w.len - 1.09, floor - 0.12, near, bayHouse)
+    universityGrille(w, w.len - 1.09, floor - 0.12, near, bayHouse)
     if (id !== '0043325') {
       shrub(w, 5.41, 0.77, bayHouse ? 1.11 : 0.89)
       if (id === '0042870' || bayHouse) shrub(w, w.len - 0.07, 0.97, 1.07)
@@ -144,7 +144,7 @@ function uphill(w: Wall, lot: Building, h: Front, parts: Part[], top: number, ne
   const x = garageCenter(lot, h), eave = h.eave!, floor = eave - 2.94
   const y = w.b.at(...point(w, x, 0))
   garage(w, x, y, h.width, h.door, mint || blue)
-  screen(w, 1.87, floor - 0.12, near)
+  universityGrille(w, 1.87, floor - 0.12, near)
   if (mint) stoop(w, 1.87, 1.38, w.b.at(...point(w, 1.87, 0)) + 0.32, 0.81, near, access, 0xc9c4b8)
   for (const u of [0.6, 3.26]) {
     const soil = w.b.at(...point(w, u, 0.83))

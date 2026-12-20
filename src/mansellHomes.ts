@@ -4,6 +4,7 @@ import {
 } from './houseDetails'
 import { entry, hood } from './judahShops'
 import { gate, projection } from './surveyDetails'
+import { mansellFront } from './universitySouth'
 import { recordProfile } from './surveyLevels'
 
 // Mansell Street and the University Street corner. Absolute roof elevations
@@ -161,6 +162,9 @@ function endWall(b: Batch, lot: Building, near: boolean) {
     for (const x of [5.35, 11.69]) windowPane(w, x, 55.37, 1.37, 1.64, 2)
     if (near) for (let j = 0; j < 11; j++) shrub(w, 0.76 + j * 1.1, 0.84, 1.15)
   } else {
+    mansellFront(wall(b, lot, 1), parts, top, near)
+    for (const y of [119.83, 122.42]) windowPane(w, 0.61, y, 0.94, 1.37, 2)
+    shrub(w, 5.81, 0.78, 1.78)
     w.face('flat', 0xbcab94, 0, lot.base - 0.4, w.len, 3.54, 0.02)
     windowPane(w, 6.38, 123.19, 0.98, 0.7, 2)
     windowPane(w, 10.49, 122.42, 1.29, 1.37, 2)
