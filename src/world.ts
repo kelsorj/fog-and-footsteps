@@ -160,6 +160,7 @@ import { riveraRow, riveraRowPaving } from './riveraWest'
 import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
 import { clearStreetLot, roadsideCover } from './roadsideSites'
+import { holyName, holyNameCanopies } from './holyName'
 import { courtDrives, courtGround, ignatius, tennisLanding } from './ignatius'
 import { marketDrives, marketPaving, noriegaMarket } from './noriegaMarket'
 import { sunsetHall } from './sunsetHall'
@@ -589,6 +590,8 @@ function architecture(
         santiagoBuilding(batch, item, near) ??
         moragaCorner(batch, item, near) ??
         roadsideCover(batch, item, near) ??
+        holyName(batch, item, near,
+          near && (id === '0001106' || id === '0004908') ? { walker: world, colliders: entry.colliders } : undefined) ??
         ignatius(batch, item, near, entry.owned, near && id === '0000965' ? { walker: world, colliders: entry.colliders } : undefined) ??
         noriegaMarket(batch, item, near, entry.owned, near && id === '0000557' ? { walker: world, colliders: entry.colliders } : undefined) ??
         sunsetHall(batch, item, near, entry.owned) ??
@@ -1610,13 +1613,15 @@ export class CityWorld {
       urbanTrees(b, santiagoTrees.slice(0, 1), 1.5)
       urbanTrees(b, santiagoTrees.slice(1), 2.35)
     }
-    if (near)
+    if (near) {
+      const limits = canopyLimits(this.planting.young?.[key])
       urbanTrees(
         b,
         data.t.filter(([a, d]) => plazaHeight(a, d) === undefined),
         1,
-        canopyLimits(this.planting.young?.[key]),
+        key === '-34_10' ? holyNameCanopies(limits) : limits,
       )
+    }
     b.build(root, near)
     this.scene.add(root)
     this.loaded.set(key, block)

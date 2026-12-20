@@ -287848,7 +287848,12 @@
       "photo": "f9e54fd6fecf71f3493a217517cc1d12b81c23644d29da43f540d9392fb223c9",
       "model": "55aae648f2e2fd3b185c77432f94e738aceb022c506330cbc1a6d17ba645e5aa",
       "finding": "mismatch",
-      "note": "There are tall gridded windows in deep concrete reveals and steps up to a side door. The game has a dark brick corner with a door at grade."
+      "note": "There are tall gridded windows in deep concrete reveals and steps up to a side door. The game has a dark brick corner with a door at grade.",
+      "recheck": {
+        "revision": "holy-name-v1",
+        "model": "8db1957b044825a80dc29cda36fbeb1158eb38b9844dea5c9e2e8c8e0b132d7c",
+        "note": "The tall grid and recessed door with steps now face Lawton. The door is broader and the tree sits further left."
+      }
     },
     {
       "id": "0008435",
@@ -287890,7 +287895,12 @@
       "photo": "97d6482ace4aa5ee1c256ef9572e5a35700640e322c95d6dbb929ee0fb657776",
       "model": "444e70970df5424d65a3ff2fd0135970c53a9bff589ebea1908e805e54fc7084",
       "finding": "mismatch",
-      "note": "The front has a red stair, recessed arched door and a decorated upper opening under a shallow gable. The model has three window rows."
+      "note": "The front has a red stair, recessed arched door and a decorated upper opening under a shallow gable. The model has three window rows.",
+      "recheck": {
+        "revision": "holy-name-v1",
+        "model": "5cafb59e1cd76f19ba39234c4063d63fcb29c9c4b0a2b8250590f2dee02c60d2",
+        "note": "The red steps, tall arched entrance and gable now show. The relief above the door is simplified and the upper opening is darker."
+      }
     },
     {
       "id": "0003879",
@@ -288245,7 +288255,12 @@
       "photo": "11ff50eea78437fe28fa47e04ee5c23082b4b2240e1f62c753f376e8934a4a29",
       "model": "841d862df7959a196bdd18215c0aba4e05170bbb170a2ac520c039f54e8417dd",
       "finding": "mismatch",
-      "note": "A polygonal sanctuary with a cross, broad eaves and tall entrance columns stands at the intersection. The game has a square apartment block."
+      "note": "A polygonal sanctuary with a cross, broad eaves and tall entrance columns stands at the intersection. The game has a square apartment block.",
+      "recheck": {
+        "revision": "holy-name-v1",
+        "model": "594b8c003c4aa4fd06e696f8426180e8dd8f0c8cb678556fc0e119de50671e0f",
+        "note": "The stepped roof, open metal sculpture and cross now stand above the crossing. The east overhang is still too shallow."
+      }
     },
     {
       "id": "0008435",
@@ -288287,7 +288302,12 @@
       "photo": "8508b7db26333367f85b1b0c4bdb298517b80a9e08be342fd650868140ef5bba",
       "model": "327d53a4069b6ba494a4e3fe553c51c96bb82ca1d404af77d7ad80c6c148ca7b",
       "finding": "mismatch",
-      "note": "A stepped arch with white trim and red steps marks a tall gable end. An apartment wall faces the camera instead."
+      "note": "A stepped arch with white trim and red steps marks a tall gable end. An apartment wall faces the camera instead.",
+      "recheck": {
+        "revision": "holy-name-v1",
+        "model": "fff0d52b464c8ad5e30bd2b7bd51520d0023bb616428a11e07bd775d8b66beff",
+        "note": "The steps and light columns project from the center. The camera is closer to the entrance and the end wall lacks small windows."
+      }
     },
     {
       "id": "0003561",
@@ -288684,7 +288704,12 @@
       "photo": "bdb9b82368a41ecec5f66b436612fa8f82ff1fdf1e3cf0c174a92d02d33fc2b5",
       "model": "e440ba87eff76b61181f238676c01b4d3fe25b87e63ca8c0df1e02582d889e36",
       "finding": "mismatch",
-      "note": "A sloped eave overhangs a blank wall and very tall windows above a side gate. The model shows an uninterrupted grid of repeated windows."
+      "note": "A sloped eave overhangs a blank wall and very tall windows above a side gate. The model shows an uninterrupted grid of repeated windows.",
+      "recheck": {
+        "revision": "holy-name-v1",
+        "model": "1bc09b1ee0320db2563ba7b9a5ab25f7f7bc129c386a590db37624edae56b8b6",
+        "note": "Two cross panels, railing and flags now close the schoolyard. The camera sees less of the front glazing and the fence lacks signs."
+      }
     },
     {
       "id": "0008435",
@@ -288726,7 +288751,12 @@
       "photo": "5ea6661f60a9789268ccdf0a6c03aafd2015509199aaa71c95a44d6e74ef1f9d",
       "model": "f353a5fe981a2c3e7c2214f5143a43a92a34ad11080de8bc8fc3c934f315b41c",
       "finding": "mismatch",
-      "note": "The long pale wall terminates in a decorated gable reached by red steps. The game has a flat corner and strip of dark glass."
+      "note": "The long pale wall terminates in a decorated gable reached by red steps. The game has a flat corner and strip of dark glass.",
+      "recheck": {
+        "revision": "holy-name-v1",
+        "model": "5109f8811241143abd3a6470c8672e5e6ced49a6bc0aee6185aecf00bcc9686a",
+        "note": "The low gabled facade now appears in front of the church roof. West windows differ and the building behind still reads as flats."
+      }
     },
     {
       "id": "0003561",
@@ -289123,7 +289153,12 @@
       "photo": "1b99c890ac0fdafc0b41cadf6bc3d5389aa2b14323253d6d2fc8ef316237f151",
       "model": "a91de6d6826c5a87915f031625b0400ccf5e78827152b52cdea05a7c622f7f7f",
       "finding": "mismatch",
-      "note": "The raised sanctuary and shallow stepped roof are absent. The game shows a tall square brick wing beyond the trees."
+      "note": "The raised sanctuary and shallow stepped roof are absent. The game shows a tall square brick wing beyond the trees.",
+      "recheck": {
+        "revision": "holy-name-v1",
+        "model": "6e76362a2f9d7257ad3612af73bdefa426b6d5a17738dd370d04ee9c77e47ef6",
+        "note": "The high central roof and spire are visible behind the entrance columns. Corner vegetation, paving and crossing color differ."
+      }
     },
     {
       "id": "0008435",
@@ -289165,7 +289200,12 @@
       "photo": "1d779d23b601fc1ae280035947d1930fb6ea253d75f08e072a878fa4b3b88dbb",
       "model": "83eeb2b030ba2bb39272c70a7bdcf8d3cd963025f4a4e8996d7e394581ee64fa",
       "finding": "mismatch",
-      "note": "Recessed arches with small covered windows line a pale side wall. The model has three rows of windows above shops."
+      "note": "Recessed arches with small covered windows line a pale side wall. The model has three rows of windows above shops.",
+      "recheck": {
+        "revision": "holy-name-v1",
+        "model": "39eba1bc25c5d0e4eea525ce1b116c762a7a30a9bae60e5b7eebdb3d79f8543c",
+        "note": "The two tiers of blind arches now run along 40th. The end vent, drains and cooler masonry color are missing."
+      }
     },
     {
       "id": "0003561",
