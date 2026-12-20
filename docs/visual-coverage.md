@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**83,680 of 176,347 buildings (47.45%)** have a recorded comparison. 92,667 still need a first look. Street photos show usable detail for 12,167 buildings (6.90%).
+**89,060 of 176,347 buildings (50.50%)** have a recorded comparison. 87,287 still need a first look. Street photos show usable detail for 12,167 buildings (6.90%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 83,680 | 47.45% | 92,667 | 12,167 | 7,748 | 4,419 | 1,454 | 70,059 |
+| Citywide | 176,347 | 89,060 | 50.50% | 87,287 | 12,167 | 7,748 | 4,419 | 1,454 | 75,439 |
 | Bayview Hunters Point | 11,181 | 1,330 | 11.90% | 9,851 | 36 | 30 | 6 | 5 | 1,289 |
 | Bernal Heights | 7,050 | 274 | 3.89% | 6,776 | 20 | 13 | 7 | 1 | 253 |
 | Castro/Upper Market | 4,937 | 279 | 5.65% | 4,658 | 16 | 12 | 4 | 1 | 262 |
@@ -46,7 +46,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Russian Hill | 2,433 | 2,433 | 100.00% | 0 | 14 | 11 | 3 | 1 | 2,418 |
 | Seacliff | 1,013 | 1,013 | 100.00% | 0 | 28 | 20 | 8 | 3 | 982 |
 | South of Market | 1,907 | 1,907 | 100.00% | 0 | 27 | 22 | 5 | 4 | 1,876 |
-| Sunset/Parkside | 24,602 | 19,222 | 78.13% | 5,380 | 6,259 | 3,757 | 2,502 | 760 | 12,203 |
+| Sunset/Parkside | 24,602 | 24,602 | 100.00% | 0 | 6,259 | 3,757 | 2,502 | 760 | 17,583 |
 | Tenderloin | 796 | 796 | 100.00% | 0 | 8 | 6 | 2 | 0 | 788 |
 | Treasure Island | 641 | 641 | 100.00% | 0 | 3 | 1 | 2 | 1 | 637 |
 | Twin Peaks | 1,827 | 466 | 25.51% | 1,361 | 33 | 30 | 3 | 1 | 432 |
@@ -54,6 +54,6 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 1,761 | 12.80% | 11,996 | 744 | 411 | 333 | 195 | 822 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 72,785 buildings have [aerial comparisons](aerial-checks.json), including 2,726 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,928 distinct buildings. They do not increase the coverage count.
+Across the city, 78,185 buildings have [aerial comparisons](aerial-checks.json), including 2,746 that also have [street comparisons](visual-audit.json). Follow-up checks cover 2,928 distinct buildings. They do not increase the coverage count.
 
 Regenerate from both logs and the street index with `npm run survey:coverage`.
