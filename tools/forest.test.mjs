@@ -5,7 +5,7 @@ import { createServer } from 'vite'
 
 const read = file => JSON.parse(readFileSync('public/world/' + file + '.json'))
 
-test('Forest View houses keep garages, flights and corner entrances outside the solid footprint', async t => {
+async function setup(t) {
   const server = await createServer({
     configFile: false,
     server: { middlewareMode: true, hmr: false, watch: null },
@@ -13,11 +13,16 @@ test('Forest View houses keep garages, flights and corner entrances outside the 
   })
   t.after(() => server.close())
   const { Batch, Elevation, contains, Wall } = await server.ssrLoadModule('/src/geometry.ts')
-  const { forestHome, forestSite } = await server.ssrLoadModule('/src/forestView.ts')
   const { point } = await server.ssrLoadModule('/src/houseDetails.ts')
   const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
   const bytes = new Uint8Array(readFileSync('public/world/relief.bin'))
   const terrain = new Elevation(read('index').grid, Float32Array.from(new Int16Array(bytes.buffer), x => x / 100))
+  return { server, Batch, contains, Wall, terrain, measuredRoof, point }
+}
+
+test('Forest View houses keep garages, flights and corner entrances outside the solid footprint', async t => {
+  const { server, Batch, contains, Wall, terrain, measuredRoof, point } = await setup(t)
+  const { forestHome, forestSite } = await server.ssrLoadModule('/src/forestView.ts')
   const east = read('-30_21').b.filter(l => forestSite(l.id))
   assert.equal(east.length, 24)
   const stairs = new Set(['0069784', '0064363', '0062321', '0070262', '0058052', '0073783',
@@ -68,5 +73,75 @@ test('Forest View houses keep garages, flights and corner entrances outside the 
       profiles.push(parts)
     }
     if (id !== '0024274') assert.deepEqual(...profiles)
+  }
+})
+
+// Expected west-side approaches from the photo alignment, in metres from the south corner.
+const approaches = new Map([
+  ['0103702', [-7514.26, 5322.15, 2.12, 5.71]],
+  ['0055827', [-7514.84, 5329.51, 2.19, 5.40]],
+  ['0062485', [-7515.79, 5336.64, 1.78, 5.27]],
+  ['0102842', [-7516.70, 5344.61, 2.04, 5.47]],
+  ['0100504', [-7517.30, 5352.18, 2.05, 5.66]],
+  ['0096350', [-7518.21, 5359.94, 2.16, 5.69]],
+  ['0107801', [-7518.88, 5367.34, 2.16, 5.52]],
+  ['0099389', [-7519.73, 5374.95, 2.02, 5.62]],
+  ['0068022', [-7520.56, 5382.89, 2.09, 6.07]],
+  ['0103833', [-7521.38, 5390.22, 2.16, 5.46]],
+  ['0100728', [-7522.09, 5397.44, 1.81, 4.93]],
+  ['0101068', [-7522.95, 5405.38, 2.17, 5.66]],
+  ['0103210', [-7523.65, 5412.92, 2.11, 5.62]],
+  ['0051591', [-7524.48, 5420.44, 1.98, 5.63]],
+  ['0062512', [-7525.29, 5428.11, 2.02, 5.76]],
+  ['0073203', [-7526.04, 5435.80, 2.06, 5.82]],
+  ['0101883', [-7526.95, 5443.33, 2.11, 5.65]],
+  ['0101854', [-7527.59, 5450.81, 2.07, 5.56]],
+  ['0100515', [-7528.35, 5458.55, 2.02, 5.86]],
+  ['0102621', [-7529.13, 5465.98, 2.03, 5.53]],
+  ['0104220', [-7530.04, 5473.55, 1.94, 5.70]],
+  ['0051883', [-7530.81, 5481.35, 2.01, 5.90]],
+])
+
+test('Forest View west has two clear approaches per row house and consistent roof and fence profiles', async t => {
+  const { server, Batch, contains, Wall, terrain, measuredRoof, point } = await setup(t)
+  const { forestWest } = await server.ssrLoadModule('/src/forestWest.ts')
+  const west = read('-31_21').b.filter(l => approaches.has(l.id) || ['0031214', '0057922'].includes(l.id))
+  assert.equal(west.length, 24)
+  for (const raw of west) {
+    const { p, id } = raw
+    const profiles = []
+    for (const near of [false, true]) {
+      const b = new Batch(terrain, {})
+      const access = { walker: { box: (...args) => args }, colliders: [] }
+      const lot = { ...raw }
+      assert.equal(forestWest(b, { ...lot, p: p.slice(1) }, near), undefined, id)
+      const parts = forestWest(b, lot, near, near ? access : undefined)
+      assert.ok(parts?.length, id)
+      profiles.push(parts)
+      assert.equal(access.colliders.length, near && id === '0057922' ? 2 : 0, id)
+      assert.ok(parts.every(part => part.top > part.base && part.p.flat().every(Number.isFinite)), id)
+      const solid = pt => {
+        const h = terrain.at(...pt) + 0.92
+        return parts.some(part => part.base <= h && part.top > h && contains(part.p, ...pt))
+      }
+      if (id === '0031214') {
+        const wall = new Wall(b, ...p[7], ...p[0])
+        assert.ok(solid(point(wall, 5.2, 6.63)), id)
+        assert.ok(measuredRoof(lot, ...point(wall, 4.2, -3.83)) > 52)
+      } else if (id === '0057922') {
+        const wall = new Wall(b, ...p[7], ...p[8])
+        assert.ok(measuredRoof(lot, ...point(wall, 0, -2.67)) > 49.7)
+      } else {
+        const [x, z, garage, entry] = approaches.get(id)
+        const wall = new Wall(b, x, z, x + 0.107, z - Math.sqrt(1 - 0.107 ** 2))
+        assert.ok(measuredRoof(lot, ...point(wall, 3, -2)) > terrain.at(x, z) + 5.3, id)
+        for (const u of [garage, entry]) {
+          for (let j = -3; j <= 28; j++) assert.ok(!solid(point(wall, u, j / 4)), id)
+          assert.ok(solid(point(wall, u, -1.55)), id)
+        }
+        if (id === '0101854') assert.ok(solid(point(wall, 4.5, 6.78)), id)
+      }
+    }
+    assert.deepEqual(...profiles)
   }
 })
