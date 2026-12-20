@@ -53,6 +53,9 @@ def bake(land_only=False):
         trees.extend(b["t"])
     spaces = json.loads((WORLD / "open-spaces.json").read_text())
     waterfront = json.loads((WORLD / "waterfront.json").read_text())
+    # Both obsolete footprints share a fenced parcel on University.
+    vacant_university = {"0142068": -1559.61, "0150774": -1563.73}
+    vacant = {b["id"] for b in buildings if len(b["p"]) == 4 and vacant_university.get(b["id"]) == b["p"][0][0]}
     if detail:
         for _, width, line, _ in detail["roads"]:
             path = tuple(map(tuple, line))
@@ -67,6 +70,7 @@ def bake(land_only=False):
         plans = {**detail["groundPlans"], **tracks["clearance"]}
         omit = set(spaces["omit"] + waterfront["omit"] + islands["omit"])
         omit.update(("0015294", "0168809"))
+        omit.update(vacant)
         ground = []
         yard_roofs = spaces.get("yardRoofs", {})
         for lot in buildings:
@@ -98,7 +102,7 @@ def bake(land_only=False):
         assert edits["add"].keys() <= set(keys)
         (WORLD / "planting.json").write_text(json.dumps(edits, separators=(",", ":")))
     if not land_only:
-        bake_buildings(buildings, counts, district, grid, index["grid"])
+        bake_buildings(buildings, counts, district, grid, index["grid"], vacant)
     # One byte per terrain sample. The game shades this land-use layer and
     # draws streets and public parks even where there are no buildings.
     transform = rio.Affine(res, 0, west - res / 2, 0, res, north - res / 2)
@@ -174,7 +178,7 @@ def bake(land_only=False):
     )
 
 
-def bake_buildings(buildings, counts, district, grid, info):
+def bake_buildings(buildings, counts, district, grid, info, vacant):
     west, north, nx, nz, res = info
     omit = set(json.loads((WORLD / "islands.json").read_text())["omit"])
     omit.update(json.loads((WORLD / "waterfront.json").read_text())["omit"])
@@ -185,6 +189,7 @@ def bake_buildings(buildings, counts, district, grid, info):
     # apron and split equipment pad have no corresponding solid box.
     omit.update(("0130700", "0138827", "0165299", "0163987", "0164141"))
     omit.add("0015294")  # overlapping 5th St ramp footprint, also omitted in world.ts
+    omit.update(vacant)
     # Four open sites and three roofs on posts. Keep their source slots.
     omit.update(("0167994", "0169087", "0168938", "0162981", "0173184", "0152521", "0175110"))
     measurements = json.loads(Path("src/surveyLevels.json").read_bytes())

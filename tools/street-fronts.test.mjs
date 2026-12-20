@@ -14,6 +14,8 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   t.after(() => server.close())
   const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { baconCornerHome, baconCornerDrives, vacantUniversityLot, universityFence } =
+    await server.ssrLoadModule('/src/universityNorth.ts')
   const { southHome } = await server.ssrLoadModule('/src/universitySouth.ts')
   const { terraceHome, universityBarrier } = await server.ssrLoadModule('/src/universityTerrace.ts')
   const { universityHome, universityDrives } = await server.ssrLoadModule('/src/universityHomes.ts')
@@ -32,6 +34,20 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
+  const north = read('-7_29').b
+  assert.deepEqual(north.filter(vacantUniversityLot).map(l => l.id).sort(), ['0142068', '0150774'])
+  for (const lot of north.filter(vacantUniversityLot)) assert.equal(vacantUniversityLot({ ...lot, p: lot.p.slice(1) }), false)
+  const fence = universityFence(new Batch(terrain, {}), true)
+  assert.ok(contains(fence.p, -1540.415, 7357.685))
+  assert.deepEqual(fence, universityFence(new Batch(terrain, {}), false))
+  const nearBacon = []
+  baconCornerDrives(north, (at, curb, width, cut) => {
+    assert.ok(width > 3 && !cut)
+    assert.ok(Math.hypot(at[0] - curb[0], at[1] - curb[1]) < 8)
+    nearBacon.push(curb)
+  })
+  assert.equal(nearBacon.length, 12)
+  assert.equal(nearBacon.filter(([x]) => x < -1550).length, 1)
   const rail = universityBarrier(new Batch(terrain, {}))
   assert.ok(contains(rail.p, -1466.255, 7747.38))
   assert.ok(!contains(rail.p, -1461.17, 7750.72))
@@ -77,6 +93,18 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   assert.deepEqual(aprons.filter((a) => a.cut).map((a) => a.curb), [[-2074.03, 7363]])
   for (const [tile, id, top] of [
     ...harvard,
+    ['-7_29', '0067541', 63.79],
+    ['-7_29', '0110293', 63.35],
+    ['-7_29', '0110084', 63.29],
+    ['-7_29', '0108666', 63.13],
+    ['-7_29', '0074005', 62.93],
+    ['-7_29', '0069243', 62.79],
+    ['-7_29', '0068587', 62.75],
+    ['-7_29', '0074261', 62.68],
+    ['-7_29', '0061243', 61.86],
+    ['-7_29', '0058317', 62.42],
+    ['-7_29', '0040535', 62.06],
+    ['-7_29', '0055268', 62.21],
     ['-6_31', '0144328', 111.61],
     ['-6_31', '0145998', 112.62],
     ['-6_31', '0147384', 113.67],
@@ -196,7 +224,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
-        southHome(b, item, near) ?? terraceHome(b, item, near) ?? universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
+        baconCornerHome(b, item, near) ?? southHome(b, item, near) ?? terraceHome(b, item, near) ?? universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
         miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
         missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, []) ?? westernFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
@@ -313,6 +341,13 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
       }
       if (id === '0145569') check(1, 3.8, -0.29, 124.7)
       if (id === '0145280') check(2, 4, -0.3, 122.35)
+      if (id === '0069243') {
+        const w = new Wall(b, ...lot.p[0], ...lot.p[1])
+        for (const [d, closed] of [[2, false], [5.5, true]]) {
+          const [x, , z] = w.pt(3, 0, -d)
+          assert.equal(sections.some(part => part.base < 58.7 && contains(part.p, x, z)), closed)
+        }
+      }
       if (id === '0076211') {
         const [x, , z] = new Wall(b, ...lot.p[6], ...lot.p[7]).pt(1.43, 0, 2.31)
         assert.ok(sections.some(part => contains(part.p, x, z)))

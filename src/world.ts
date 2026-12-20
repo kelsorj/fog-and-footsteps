@@ -12,6 +12,7 @@ import { bayviewFronts } from './bayviewFronts'
 import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
+import { baconCornerHome, baconCornerDrives, vacantUniversityLot, universityFence } from './universityNorth'
 import { southHome } from './universitySouth'
 import { terraceHome, universityBarrier } from './universityTerrace'
 import { universityDrives, universityHome } from './universityHomes'
@@ -347,6 +348,7 @@ function groundTexture(
   if (x === -8750 && z === 2500) lawtonCourt(g)
   if (x === -7000 && z === 5500) gableYards(g, block.b)
   const garageDrives = x === -7000 && (z === 4750 || z === 5500) ? gableDrives
+    : x === -1750 && z === 7250 ? baconCornerDrives
     : x === -1500 && (z === 7500 || z === 7750) ? universityDrives
     : x === -2250 && (z === 7000 || z === 7250) ? harvardDrives
     : x === -6750 && z === 3500 ? nineteenthDrives
@@ -645,6 +647,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        baconCornerHome(batch, item, near) ??
         southHome(batch, item, near) ??
         terraceHome(batch, item, near,
           near && id === '0133056' ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1393,6 +1396,7 @@ export class CityWorld {
                 const fence = gardenPlan(lot)
                 if (fence) return [fence]
               }
+              if (key === '-7_29' && vacantUniversityLot(lot)) return []
               if (key === '-25_8' && emptyIrvingLot(lot)) return []
               if (key === '-19_9') {
                 const plan = hillwayPlan(lot)
@@ -1580,8 +1584,8 @@ export class CityWorld {
   // The driveway survey replays this stage on candidate lots before it
   // publishes any paving. Only doors that survived all overrides count.
   private buildings(key: string, data: Block, near: boolean, b: Batch, block: Loaded, renderedDrives?: Set<string>) {
-    if (key === '-6_30') {
-      const rail = universityBarrier(b)
+    if (key === '-7_29' || key === '-6_30') {
+      const rail = key === '-7_29' ? universityFence(b, near) : universityBarrier(b)
       if (near) block.colliders.push(this.player.wall(rail.p, rail.base, rail.top))
     }
     for (const item of data.b) {

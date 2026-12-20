@@ -92,6 +92,8 @@ test('Flat roof measurements respect the original lot, terrain, pitched roofs an
   for (const key of tiles) {
     for (const lot of read('public/world/' + key + '.json').b) {
       const proxy = skyline[offset + 2] / 10 + skyline[offset + 4] / 20 - 10
+      if (lot.id === '0142068' || lot.id === '0150774')
+        assert.equal(skyline[offset + 4], 0, 'Fenced University site has a building proxy')
       offset += 7
       const level = flat[lot.id]
       if (!level) continue

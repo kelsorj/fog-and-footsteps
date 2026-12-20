@@ -8,8 +8,9 @@ const tally = (name) => ({
   name,
   total: 0,
   verified: 0,
+  streetOutstanding: 0,
   compared: 0,
-  remaining: 0,
+  unseen: 0,
   usable: 0,
   mismatch: 0,
   partial: 0,
@@ -67,11 +68,12 @@ export function coverage(survey, street, aerial) {
     for (const row of [site.group, total]) {
       row.total++
       if (site.verified) row.verified++
+      else row.streetOutstanding++
       if (site.aerial) row.overhead++
       if (site.revisited) row.revisited++
       if (site.street) row[site.street]++
       else if (site.aerial) row.overheadOnly++
-      else row.remaining++
+      else row.unseen++
       if (site.street === 'partial' || site.street === 'mismatch') row.usable++
       if (site.street || site.aerial) row.compared++
     }
@@ -124,7 +126,7 @@ export function report({ total, groups, screen }) {
       fmt(g.total),
       fmt(g.verified),
       percent(g.verified, g.total),
-      ...[g.total - g.verified, g.usable - g.verified, g.obscured, g.overheadOnly, g.remaining].map(fmt),
+      ...[g.streetOutstanding, g.usable - g.verified, g.obscured, g.overheadOnly, g.unseen].map(fmt),
     ].join(' | ') +
     ' |'
   return [
@@ -132,7 +134,7 @@ export function report({ total, groups, screen }) {
     '',
     '**' + fmt(total.verified) + ' of ' + fmt(total.total) + ' buildings (' +
       percent(total.verified, total.total) + ')** have passed all five street checks. **' +
-      fmt(total.total - total.verified) + '** still need verification.',
+      fmt(total.streetOutstanding) + '** still need verification.',
     '',
     'Verification requires an identifiable, dated street photograph and a matching in-game recheck. ' +
       'The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, ' +

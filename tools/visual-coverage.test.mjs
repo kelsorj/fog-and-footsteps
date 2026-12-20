@@ -27,8 +27,9 @@ test('Alternate views, paired rechecks and aerial overlap count once per buildin
     name: 'Citywide',
     total: 5,
     verified: 0,
+    streetOutstanding: 5,
     compared: 4,
-    remaining: 1,
+    unseen: 1,
     usable: 2,
     mismatch: 1,
     partial: 1,
@@ -38,7 +39,7 @@ test('Alternate views, paired rechecks and aerial overlap count once per buildin
     revisited: 3,
   })
   assert.equal(result.groups[0].usable, 2)
-  assert.equal(result.groups[1].remaining, 1)
+  assert.equal(result.groups[1].unseen, 1)
   assert.match(report(result), /Citywide [|] 5 [|] 0 [|] 0.00% [|] 5 [|] 2 [|] 1 [|] 1 [|] 1 [|]/)
 })
 
@@ -53,6 +54,7 @@ test('Only five documented exterior checks tied to a distinct street render coun
   }
   const testCoverage = (v) => coverage(survey, [v, entry('1', 'obscured')], [entry('1')])
   assert.equal(testCoverage(view).total.verified, 1)
+  assert.equal(testCoverage(view).total.streetOutstanding, 4)
   assert.equal(testCoverage(view).groups[0].verified, 1)
   const registration = { source: view.source, x: 1, z: 2, yaw: 0.1 }
   const alignedBaseline = { source: view.source, date: view.date, photo: 'f'.repeat(64), model: '1'.repeat(64), yaw: 0.1 }
@@ -104,7 +106,8 @@ test('Neighborhood report agrees with the current logs and street index', () => 
   assert.equal(flagged + below + uncertain, result.total.total)
   for (const row of [result.total, ...result.groups]) {
     assert.ok(row.verified <= row.usable)
-    assert.equal(row.compared + row.remaining, row.total)
+    assert.equal(row.compared + row.unseen, row.total)
+    assert.equal(row.verified + row.streetOutstanding, row.total)
     assert.equal(row.mismatch + row.partial, row.usable)
     assert.equal(row.usable + row.obscured + row.overheadOnly, row.compared)
   }
