@@ -164,6 +164,7 @@ import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
+import { forestHome, forestSite } from './forestView'
 import { eucalyptusPorch, springfieldHouse } from './eucalyptus'
 import { hasSideSteps, sideSteps } from './sideSteps'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
@@ -662,6 +663,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        forestHome(batch, item, near, near && forestSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         springfieldHouse(batch, item, near) ??
         sylvanEnd(batch, item, near,
           near && (id === '0030944' || id === '0023808') ? { walker: world, colliders: entry.colliders } : undefined) ??
