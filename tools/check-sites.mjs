@@ -99,6 +99,30 @@ export async function checkSites(page) {
     debug,
   )
   assert.ok(wet.every(Boolean) && mall && Math.abs(antenna - 552.1) < 1, debug)
+  const forest = await page.evaluate(async () => {
+    const { walker, world } = demo
+    // A click on the trunk should move a few metres into the trees, never
+    // drop the walker inside it or snap all the way to Crestmont Drive.
+    await world.arrive(-4937, 3237)
+    const offset = () => Math.hypot(walker.position.x + 4937, walker.position.z - 3237)
+    const landing = offset()
+    let closest = landing
+    for (let i = 0; i < 65; i++) {
+      const d = offset()
+      walker.tick((-4937 - walker.position.x) / d, (3237 - walker.position.z) / d, 3)
+      closest = Math.min(closest, offset())
+    }
+    await world.arrive(-4945, 3236)
+    const start = walker.position.clone()
+    for (let i = 0; i < 360; i++) walker.tick(-0.105, -0.994, 6)
+    const walk = start.distanceTo(walker.position)
+    return { landing, closest, walk, start: start.toArray() }
+  })
+  const info = JSON.stringify(forest)
+  assert.ok(forest.landing > 1.5 && forest.landing < 4, info)
+  assert.ok(forest.closest > 0.45 && forest.closest < 1.4, info)
+  assert.ok(Math.hypot(forest.start[0] + 4945, forest.start[2] - 3236) < 0.2 && forest.walk > 33, info)
+  console.log('Mount Sutro forest landing, trunk collision and Historic Trail walk passed.')
   // Test the actual link. A camera target in the water fails arrival even in flight mode.
   await page.evaluate(() => {
     location.hash = 'merced'

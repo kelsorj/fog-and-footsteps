@@ -373,6 +373,8 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
         zoom: 0,
       },
     ],
+    ['mount-sutro', { name: 'Mount Sutro', x: -5011, z: 3124, yaw: 0.02, pitch: 0.8, zoom: 1.24 }],
+    ['sutro-trail', { name: 'Mount Sutro · Historic Trail', x: -4945, z: 3236, yaw: -1.68, pitch: 0.08, zoom: 0 }],
     ['sutro', { name: 'Sutro Tower', x: -4441, z: 3399, yaw: 1.53, pitch: 0.68, zoom: 1.1 }],
     ['stonestown', { name: 'Stonestown Galleria', x: -6948, z: 6105, yaw: -2.94, pitch: 0.67, zoom: 0.688 }],
     ['hallidie', { name: 'Hallidie Plaza', x: -7, z: 836.39, yaw: 2.51659, pitch: -0.18, zoom: 0 }],
@@ -846,7 +848,7 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
         aerial(place.zoom)
         zoom = target
         angle = place.pitch
-        if (id === 'golden-gate-park' || id === 'treasure-island' || id === 'west-span')
+        if (id === 'mount-sutro' || id === 'golden-gate-park' || id === 'treasure-island' || id === 'west-span')
           flight = player.position.clone()
       }
       hints()

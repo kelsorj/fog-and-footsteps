@@ -7,6 +7,7 @@ import { StreetDetail } from '../src/streetDetail.ts'
 const read = (name) => JSON.parse(readFileSync('public/world/' + name + '.json'))
 const info = read('index')
 const plan = read('planting')
+const sutro = JSON.parse(readFileSync('src/mountSutro.json'))
 const streets = read('street-detail')
 const map = new StreetDetail(streets, {})
 
@@ -39,6 +40,7 @@ test('streamed trees and park stands clear roads, service drives and crossing st
   land.planting.push(...read('open-spaces').trees)
   const islands = read('islands')
   const keyAt = ([x, z]) => Math.floor(x / 250) + '_' + Math.floor(z / 250)
+  const forest = Object.groupBy(sutro.trees, keyAt)
   const parks = Object.groupBy(parkTrees(plan, land.planting.concat(islands.trees)), keyAt)
   const paths = [
     ...read('open-spaces').works.map((p) => [[p], 8, 'worksite']),
@@ -94,6 +96,7 @@ test('streamed trees and park stands clear roads, service drives and crossing st
       seen.add(String(p))
       check(p, 0.64)
     }
+    for (const p of forest[key] ?? []) check(p, 1)
     for (const p of parks[key] ?? []) {
       check(p, 0.84)
       parkCount++
@@ -118,6 +121,7 @@ test('Street and park trunks clear building footprints across streaming tile bou
   const omit = new Set([...spaces.omit, ...islands.omit, ...waterfront.omit, '0015294', '0168809'])
   const ground = { ...streets.groundPlans, ...read('railways').clearance }
   const buildings = [...islands.lots, ...waterfront.lots]
+  add(sutro.trees, 1)
   add(parkTrees(plan, [...read('landscapes').planting, ...spaces.trees, ...islands.trees]), 0.399)
   for (const key of info.tiles) {
     const { b, t } = read(key)
@@ -129,8 +133,8 @@ test('Street and park trunks clear building footprints across streaming tile bou
     if (omit.has(b.id) && !ground[b.id]) continue
     for (const ring of ground[b.id] ?? [spaces.yardRoofs[b.id]?.p ?? b.p]) {
       const xs = ring.map((p) => p[0]), zs = ring.map((p) => p[1])
-      const left = Math.min(...xs) - 0.4, right = Math.max(...xs) + 0.4
-      const top = Math.min(...zs) - 0.4, bottom = Math.max(...zs) + 0.4
+      const left = Math.min(...xs) - 1, right = Math.max(...xs) + 1
+      const top = Math.min(...zs) - 1, bottom = Math.max(...zs) + 1
       for (let i = Math.floor(left / 25); i <= right / 25; i++)
         for (let j = Math.floor(top / 25); j <= bottom / 25; j++)
           for (const [x, z, r] of buckets.get(i * 10000 + j) ?? []) {
@@ -145,5 +149,27 @@ test('Street and park trunks clear building footprints across streaming tile bou
             checkStroke([x, z], loop, r, b.id)
           }
     }
+  }
+})
+
+test('Mount Sutro has tall canopy above Parnassus with open trails and summit meadow', () => {
+  const { trees, trail, road, meadow } = sutro
+  assert.ok(trail.length > 30 && road.length > 0)
+  const count = (west, north, east, south) =>
+    trees.filter(([x, z, h]) => x > west && x < east && z > north && z < south && h >= 20).length
+  assert.ok(count(-5000, 2650, -4600, 2950) > 400, 'behind the hospital')
+  assert.ok(count(-5000, 2950, -4800, 3325) > 250, 'above Crestmont')
+  assert.ok(count(-4600, 2750, -4300, 3050) > 250, 'east ridge')
+  for (const p of trees) {
+    const [x, z, h] = p
+    assert.ok(Number.isFinite(x + z + h) && h >= 7 && h <= 58)
+    let inside = false
+    for (let i = 1; i < meadow.length; i++) {
+      const [a, b] = meadow[i - 1], [c, d] = meadow[i]
+      if ((b > z) !== (d > z) && x < a + (c - a) * (z - b) / (d - b)) inside = !inside
+    }
+    assert.ok(!inside, 'tree inside Rotary Meadow')
+    for (const path of trail) checkStroke(p, path, 2.2, 'trail')
+    for (const path of road) checkStroke(p, path, 4.8, 'forest road')
   }
 })

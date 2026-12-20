@@ -22,6 +22,7 @@ import {
   crossings,
 } from './parkWater'
 import { sutro } from './sutro'
+import { paintSutro, sutroFloor, sutroStands, sutroTrees, type Trunk } from './mountSutro'
 
 export type Landscapes = {
   west: WesternSites
@@ -181,6 +182,12 @@ export class LandscapesMap {
         )
       }
     }
+    for (const [k, trees] of sutroStands) {
+      const b = new Batch(t, finish)
+      sutroTrees(b, trees)
+      this.stands.set(k, { points: [], group: new T.Group() })
+      stands.set(k, b)
+    }
     for (const [k, b] of stands) {
       const group = this.stands.get(k)?.group
       if (group) scene.add(group)
@@ -197,6 +204,9 @@ export class LandscapesMap {
       const y = bridge.height(x, z)
       if (y !== undefined) return y
     }
+  }
+  onSutro(x: number, z: number) {
+    return this.ctx.isPointInPath(sutroFloor, x, z, 'evenodd')
   }
   submerged(x: number, z: number) {
     return (
@@ -268,6 +278,7 @@ export class LandscapesMap {
         }
       }
     }
+    paintSutro(g, x, z, w, d)
     this.waterMap(g, x, z, w, d)
     paintKezar(g, x, z, w, d)
     paintCourt(g, x, z, w, d)
@@ -289,9 +300,8 @@ export class LandscapesMap {
     for (const [x, z, w, h] of [
       [3100, -4200, 1850, 3250],
       [-10000, 5350, 3450, 3400],
-      [-4750, 3150, 1150, 1200],
+      [-5650, 2350, 2050, 2000],
       [-5650, -600, 415, 350],
-      [-5650, 3250, 550, 700],
       [-8250, 4750, 550, 550],
       [-9450, 4825, 750, 500],
       [-2800, 7050, 1350, 850],
@@ -316,9 +326,12 @@ export class LandscapesMap {
         }
     }
   }
-  details(b: Batch, x: number, z: number) {
-    const canopy = this.stands.get(x / 250 + '_' + z / 250)
-    if (canopy) urbanTrees(b, canopy.points, 2.28)
+  details(b: Batch, x: number, z: number, trunk: Trunk) {
+    const key = x / 250 + '_' + z / 250
+    const forest = sutroStands.get(key)
+    if (forest) sutroTrees(b, forest, trunk)
+    const canopy = this.stands.get(key)
+    if (canopy?.points.length) urbanTrees(b, canopy.points, 2.28)
     for (const lake of this.lakes) shore(b, lake, x, z)
     for (const [u, v] of [...this.data.flags, ...this.data.west.flags]) {
       if (u < x || u >= x + 250 || v < z || v >= z + 250) continue

@@ -1,3 +1,4 @@
+import { paintSutro } from './mountSutro'
 import { workingOutlines } from './workingPiers'
 import { coveWater } from './pier70'
 import { paintKezar } from './kezarSite'
@@ -277,6 +278,7 @@ export class Inset {
       g.fillStyle = '#1b4d64'
       g.fill(coveWater(yard.shore))
     }
+    paintSutro(g, x - r, z - r, 2 * r, 2 * r, true)
     this.world.land.waterMap(g, x - r, z - r, r * 2, r * 2, true)
     paintKezar(g, x - r, z - r, r * 2, r * 2, true)
     if (Math.hypot(x - cx, z - cz) < r + 170) {

@@ -178,6 +178,7 @@ import { santiagoBuilding, santiagoGround, santiagoTrees } from './santiago'
 import { vicenteHouse } from './vicente'
 import { wawonaCottage } from './wawona'
 import { sloatGarden } from './sloatGarden'
+import { sutroStands } from './mountSutro'
 import { groveBuilding, groveTrees } from './sloatGrove'
 import { motorCourt, oceanPark } from './oceanPark'
 import { sloatWings } from './sloatPlan'
@@ -1605,7 +1606,9 @@ export class CityWorld {
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
     if (near) {
-      this.land.details(b, x, z)
+      this.land.details(b, x, z, (u, y, v, width) =>
+        block.colliders.push(this.player.box(u, y + 1.6, v, width, 4.6, width)),
+      )
       if (key === '-38_19' || key === '-37_19')
         block.colliders.push(...zooFront(b, key === '-38_19', this.player, block.owned))
       if (data.details) {
@@ -1810,16 +1813,20 @@ export class CityWorld {
       ...this.cores,
       ...rows.flatMap((t) => t.b).filter((b) => !palaceLots.has(b.id) || b.id === hall),
     ]
+    // Keep forest landings on the hillside, even beside a switchback.
+    const forest = this.land.onSutro(x, z)
+    const trunks = nearby.flatMap((key) => sutroStands.get(key) ?? [])
     const valid = (a: number, b: number) =>
       (this.deckAt(a, b) ?? this.terrain.at(a, b)) > 0.15 &&
       !inLagoon(a, b) &&
       !this.land.submerged(a, b) &&
       !onSupport(a, b) &&
+      !trunks.some(([u, v]) => (u - a) ** 2 + (v - b) ** 2 < 1.6 ** 2) &&
       !walls.some((w) => !coveredPassage(w.id) && contains(w.p, a, b) &&
         !fultonOpening(w, a, b) && !(w.id === '0000034' && garageLanding(a, b) !== undefined) &&
         !(w.id === '0000965' && tennisLanding(a, b) !== undefined))
     if (
-      !exact && !this.highway.road(x, z) &&
+      !exact && !forest && !this.highway.road(x, z) &&
       // Preserve field-side review positions. Snapping to 39th hides both stands.
       facing !== '0004970' && facing !== '0011788' &&
       !atKezar(x, z) &&
@@ -1836,7 +1843,7 @@ export class CityWorld {
       z = road.z
     }
     if (!valid(x, z)) {
-      if (road.distance < 100 && valid(road.x, road.z)) {
+      if (!forest && road.distance < 100 && valid(road.x, road.z)) {
         x = road.x
         z = road.z
       } else {

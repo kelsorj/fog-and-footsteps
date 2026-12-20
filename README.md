@@ -158,12 +158,18 @@ Press **G** to choose a view or append its shortcut to the game URL.
 
 | Shortcut | View |
 | --- | --- |
+| `/#mount-sutro` | [Mount Sutro](docs/mount-sutro.jpg) from above Crestmont Drive, looking toward UCSF Parnassus |
+| `/#sutro-trail` | [Historic Trail](docs/sutro-trail.jpg) on foot below the summit |
 | `/#sutro` | [Sutro Tower](docs/sutro.jpg) with three open truss legs, equipment decks and separate antenna masts |
 | `/#stonestown` | [Stonestown Galleria](docs/stonestown.jpg) with stepped rooflines, skylights, shop entrances and parking aisles |
 | `/#merced` | [Lake Merced and Harding Park](docs/merced.jpg) with water in all three mapped basins, fairways, bunkers and cart paths |
 | `/#boathouse` | [Pacific Rowing Club](docs/boathouse.jpg) from a floating dock at the Lake Merced Boathouse |
 | `/#hallidie` | [Hallidie Plaza](docs/hallidie.jpg) looking down the steps toward the Powell Street concourse |
 | `/#turnaround` | [Powell and Market](docs/turnaround.jpg) facing the cable car turntable and ticket kiosk |
+
+The [Mount Sutro layer](src/mountSutro.json) covers the forest above Parnassus and adjoining woods toward Sutro Tower and Laguna Honda. The trail lines and woodland boundaries come from [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [ODbL](https://opendatacommons.org/licenses/odbl/1-0/). [UCSF’s reserve guide](https://www.ucsf.edu/about/locations/mount-sutro-open-space-reserve) describes the forest and Rotary Meadow. The game keeps a clearing there based on the 2022 USDA NAIP image and a break in the canopy.
+
+To regenerate after the landscape and open space steps, run `.venv/bin/python tools/mount_sutro.py`. It uses the same local map extract and [2023 USGS lidar](https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json) above the terrain grid. The 3,734 new trees represent estimated canopy peaks. Trunk locations, species, understory and meadow edges are approximate. At walking height, the game streams detailed branches and trunk collisions with the nearby terrain tiles.
 
 The tower proportions follow the [SF Planning section drawing](https://sfplanning.s3.amazonaws.com/archives/documents/6728-Sutro%20Tower%20DEIR%2008-0517%281%29.pdf#page=42). The [mall](src/stonestown.ts) uses the outlines of three surveyed buildings. The [Hallidie model](src/hallidie.ts) uses the [Public Works plan](https://sfpublicworks.org/sites/default/files/2025-08/Hallidie%20Plaza_First%20Open%20House_2025_07_23_webpage.pdf#page=8) to approximate the sunken plaza separately from street level. Exterior details, tenants, trees, vehicles and dock dimensions are illustrative. Cars in the lots do not indicate live occupancy. Walk along the dock toward the [boathouse](https://www.pacificrowingclub.org/contact-us), turn right and take the gangway to shore. Open water blocks walking and landing.
 
