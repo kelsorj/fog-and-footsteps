@@ -1,0 +1,1520 @@
+{
+  "10th Ave & Clement Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 17,
+    "clearanceMeters": 8
+  },
+  "15th Avenue Steps": {
+    "existing": 16,
+    "added": 4,
+    "canopyPeaks": 15,
+    "clearanceMeters": 8
+  },
+  "24th & York Mini Park": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "29th & Diamond Open Space": {
+    "existing": 0,
+    "added": 9,
+    "canopyPeaks": 17,
+    "clearanceMeters": 8
+  },
+  "49 S Van Ness Avenue": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 76,
+    "clearanceMeters": 8
+  },
+  "900 Innes": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 8,
+    "clearanceMeters": 8
+  },
+  "Adam Rodgers Park": {
+    "existing": 0,
+    "added": 3,
+    "canopyPeaks": 88,
+    "clearanceMeters": 8
+  },
+  "Alamo Square": {
+    "existing": 117,
+    "added": 41,
+    "canopyPeaks": 213,
+    "clearanceMeters": 8
+  },
+  "Alice Chalmers Playground": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Alice Marble Courts": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Alioto Mini Park": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 6,
+    "clearanceMeters": 8
+  },
+  "Allyne Park": {
+    "existing": 0,
+    "added": 8,
+    "canopyPeaks": 35,
+    "clearanceMeters": 8
+  },
+  "Alta Plaza Park": {
+    "existing": 34,
+    "added": 67,
+    "canopyPeaks": 148,
+    "clearanceMeters": 8
+  },
+  "Angelo J. Rossi Playground": {
+    "existing": 32,
+    "added": 9,
+    "canopyPeaks": 75,
+    "clearanceMeters": 8
+  },
+  "Anza Branch Library": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Aptos Playground": {
+    "existing": 11,
+    "added": 9,
+    "canopyPeaks": 34,
+    "clearanceMeters": 8
+  },
+  "Argonne Playground": {
+    "existing": 9,
+    "added": 0,
+    "canopyPeaks": 10,
+    "clearanceMeters": 8
+  },
+  "Arkansas Friendship Garden": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 3,
+    "clearanceMeters": 8
+  },
+  "Arlington Community Garden": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 2,
+    "clearanceMeters": 8
+  },
+  "Balboa Natural Area": {
+    "existing": 45,
+    "added": 0,
+    "canopyPeaks": 6,
+    "clearanceMeters": 8
+  },
+  "Balboa Park": {
+    "existing": 1,
+    "added": 63,
+    "canopyPeaks": 125,
+    "clearanceMeters": 8
+  },
+  "Bay View Park": {
+    "existing": 33,
+    "added": 238,
+    "canopyPeaks": 911,
+    "clearanceMeters": 8
+  },
+  "Bayview K.C. Jones Playground": {
+    "existing": 11,
+    "added": 0,
+    "canopyPeaks": 47,
+    "clearanceMeters": 8
+  },
+  "Beideman & O'Farrell Mini Park": {
+    "existing": 3,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "Berkeley Way Open Space": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 2,
+    "clearanceMeters": 8
+  },
+  "Bernal Heights Branch Library": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "Bernal Heights Park": {
+    "existing": 134,
+    "added": 0,
+    "canopyPeaks": 181,
+    "clearanceMeters": null
+  },
+  "Bernal Heights Rec Center": {
+    "existing": 7,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "Betty Ann Ong Rec Center": {
+    "existing": 9,
+    "added": 0,
+    "canopyPeaks": 8,
+    "clearanceMeters": 8
+  },
+  "Billy Goat Hill": {
+    "existing": 6,
+    "added": 20,
+    "canopyPeaks": 45,
+    "clearanceMeters": 8
+  },
+  "Broadway Tunnel W. Mini Park": {
+    "existing": 13,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Brooks Park": {
+    "existing": 0,
+    "added": 37,
+    "canopyPeaks": 90,
+    "clearanceMeters": 8
+  },
+  "Buchanan St Mall": {
+    "existing": 4,
+    "added": 0,
+    "canopyPeaks": 37,
+    "clearanceMeters": 8
+  },
+  "Buckeye Grove": {
+    "existing": 41,
+    "added": 0,
+    "canopyPeaks": 8,
+    "clearanceMeters": 8
+  },
+  "Buena Vista Park": {
+    "existing": 2,
+    "added": 817,
+    "canopyPeaks": 1382,
+    "clearanceMeters": 8
+  },
+  "Bush & Broderick Mini Park": {
+    "existing": 1,
+    "added": 2,
+    "canopyPeaks": 12,
+    "clearanceMeters": 8
+  },
+  "Cabrillo Playground": {
+    "existing": 7,
+    "added": 0,
+    "canopyPeaks": 3,
+    "clearanceMeters": 8
+  },
+  "Carl Larsen Park": {
+    "existing": 27,
+    "added": 39,
+    "canopyPeaks": 85,
+    "clearanceMeters": 8
+  },
+  "Cayuga & Lamartine Mini Park": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "Cayuga Playground": {
+    "existing": 3,
+    "added": 12,
+    "canopyPeaks": 74,
+    "clearanceMeters": 8
+  },
+  "Chapel Grove": {
+    "existing": 22,
+    "added": 0,
+    "canopyPeaks": 9,
+    "clearanceMeters": 8
+  },
+  "Chestnut & Kearny Open Space": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 4,
+    "clearanceMeters": 8
+  },
+  "City Hall": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 6,
+    "clearanceMeters": 8
+  },
+  "Cityside Parks": {
+    "existing": 21,
+    "added": 0,
+    "canopyPeaks": 52,
+    "clearanceMeters": 8
+  },
+  "Clipper Cove Park": {
+    "existing": 26,
+    "added": 0,
+    "canopyPeaks": 13,
+    "clearanceMeters": 8
+  },
+  "Clipper Terrace Community Garden": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 4,
+    "clearanceMeters": 8
+  },
+  "Coleridge Mini Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 4,
+    "clearanceMeters": 8
+  },
+  "Collis P Huntington Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 13,
+    "clearanceMeters": 8
+  },
+  "Connecticut Friendship Garden": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 3,
+    "clearanceMeters": 8
+  },
+  "Corona Heights Park": {
+    "existing": 1,
+    "added": 127,
+    "canopyPeaks": 240,
+    "clearanceMeters": 8
+  },
+  "Coso & Precita Mini Park": {
+    "existing": 3,
+    "added": 0,
+    "canopyPeaks": 6,
+    "clearanceMeters": 8
+  },
+  "Cottage Row Mini Park": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Cow Hollow Playground": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Crags Court Garden": {
+    "existing": 0,
+    "added": 10,
+    "canopyPeaks": 15,
+    "clearanceMeters": 8
+  },
+  "Crocker Amazon Playground": {
+    "existing": 493,
+    "added": 0,
+    "canopyPeaks": 707,
+    "clearanceMeters": null
+  },
+  "Diamond & Farnum Open Space": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Dogpatch - Miller Memorial Garden": {
+    "existing": 1,
+    "added": 2,
+    "canopyPeaks": 9,
+    "clearanceMeters": 8
+  },
+  "Dorothy Erskine Park": {
+    "existing": 27,
+    "added": 25,
+    "canopyPeaks": 51,
+    "clearanceMeters": 8
+  },
+  "Douglass Playground": {
+    "existing": 5,
+    "added": 156,
+    "canopyPeaks": 212,
+    "clearanceMeters": 8
+  },
+  "DuPont Tennis Courts": {
+    "existing": 3,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Duboce Park": {
+    "existing": 38,
+    "added": 4,
+    "canopyPeaks": 77,
+    "clearanceMeters": 8
+  },
+  "Duncan & Castro Open Space": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 3,
+    "clearanceMeters": 8
+  },
+  "Edgehill Mountain": {
+    "existing": 8,
+    "added": 47,
+    "canopyPeaks": 87,
+    "clearanceMeters": 8
+  },
+  "Embarcadero Plaza": {
+    "existing": 19,
+    "added": 2,
+    "canopyPeaks": 87,
+    "clearanceMeters": 8
+  },
+  "Esprit Park": {
+    "existing": 20,
+    "added": 2,
+    "canopyPeaks": 48,
+    "clearanceMeters": 8
+  },
+  "Eugene Friend Rec Center": {
+    "existing": 15,
+    "added": 0,
+    "canopyPeaks": 28,
+    "clearanceMeters": 8
+  },
+  "Eureka Valley Branch Library": {
+    "existing": 6,
+    "added": 0,
+    "canopyPeaks": 26,
+    "clearanceMeters": 8
+  },
+  "Eureka Valley Rec Center": {
+    "existing": 7,
+    "added": 0,
+    "canopyPeaks": 41,
+    "clearanceMeters": 8
+  },
+  "Everson & Digby Lots": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "Excelsior Playground": {
+    "existing": 31,
+    "added": 0,
+    "canopyPeaks": 14,
+    "clearanceMeters": 8
+  },
+  "Fairmont Plaza": {
+    "existing": 0,
+    "added": 20,
+    "canopyPeaks": 34,
+    "clearanceMeters": 8
+  },
+  "Fallen Bridge Mini Park": {
+    "existing": 9,
+    "added": 0,
+    "canopyPeaks": 0,
+    "clearanceMeters": 8
+  },
+  "Father Alfred Boeddeker Park": {
+    "existing": 8,
+    "added": 0,
+    "canopyPeaks": 18,
+    "clearanceMeters": 8
+  },
+  "Fay Park": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 14,
+    "clearanceMeters": 8
+  },
+  "Fillmore & Turk Mini Park": {
+    "existing": 3,
+    "added": 0,
+    "canopyPeaks": 2,
+    "clearanceMeters": 8
+  },
+  "Francisco Park": {
+    "existing": 10,
+    "added": 0,
+    "canopyPeaks": 23,
+    "clearanceMeters": 8
+  },
+  "Franklin Square": {
+    "existing": 44,
+    "added": 0,
+    "canopyPeaks": 59,
+    "clearanceMeters": 8
+  },
+  "Fulton Playground": {
+    "existing": 7,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "Garfield Square": {
+    "existing": 32,
+    "added": 4,
+    "canopyPeaks": 51,
+    "clearanceMeters": 8
+  },
+  "Geneva Carbarn": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 12,
+    "clearanceMeters": 8
+  },
+  "Geneva Community Garden": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 0,
+    "clearanceMeters": 8
+  },
+  "George Christopher Playground": {
+    "existing": 0,
+    "added": 70,
+    "canopyPeaks": 155,
+    "clearanceMeters": 8
+  },
+  "Gilman Playground": {
+    "existing": 0,
+    "added": 8,
+    "canopyPeaks": 97,
+    "clearanceMeters": 8
+  },
+  "Glen Canyon Park": {
+    "existing": 13,
+    "added": 1039,
+    "canopyPeaks": 1428,
+    "clearanceMeters": 8
+  },
+  "Golden Gate & Steiner Mini Park": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Golden Gate Heights Park": {
+    "existing": 0,
+    "added": 160,
+    "canopyPeaks": 210,
+    "clearanceMeters": 8
+  },
+  "Golden Gate Park - Section 1": {
+    "existing": 787,
+    "added": 507,
+    "canopyPeaks": 2855,
+    "clearanceMeters": 16
+  },
+  "Golden Gate Park - Section 2": {
+    "existing": 806,
+    "added": 33,
+    "canopyPeaks": 1808,
+    "clearanceMeters": 16
+  },
+  "Golden Gate Park - Section 3": {
+    "existing": 426,
+    "added": 4,
+    "canopyPeaks": 1505,
+    "clearanceMeters": 16
+  },
+  "Golden Gate Park - Section 4": {
+    "existing": 2483,
+    "added": 184,
+    "canopyPeaks": 6020,
+    "clearanceMeters": 16
+  },
+  "Golden Gate Park - Section 5": {
+    "existing": 2087,
+    "added": 218,
+    "canopyPeaks": 4510,
+    "clearanceMeters": 16
+  },
+  "Golden Gate Park - Section 6": {
+    "existing": 2048,
+    "added": 294,
+    "canopyPeaks": 5582,
+    "clearanceMeters": 16
+  },
+  "Golden Gate Park - Section 7": {
+    "existing": 861,
+    "added": 66,
+    "canopyPeaks": 1964,
+    "clearanceMeters": 16
+  },
+  "Good Prospect Community Garden": {
+    "existing": 8,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Grand View Open Space": {
+    "existing": 0,
+    "added": 16,
+    "canopyPeaks": 31,
+    "clearanceMeters": 8
+  },
+  "Grand View Park": {
+    "existing": 0,
+    "added": 31,
+    "canopyPeaks": 53,
+    "clearanceMeters": 8
+  },
+  "Grattan Playground": {
+    "existing": 32,
+    "added": 0,
+    "canopyPeaks": 15,
+    "clearanceMeters": 8
+  },
+  "Guy Place Mini Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 6,
+    "clearanceMeters": 8
+  },
+  "Hamilton Rec Center": {
+    "existing": 29,
+    "added": 3,
+    "canopyPeaks": 53,
+    "clearanceMeters": 8
+  },
+  "Hawk Hill": {
+    "existing": 0,
+    "added": 9,
+    "canopyPeaks": 30,
+    "clearanceMeters": 8
+  },
+  "Hayes Valley Playground": {
+    "existing": 18,
+    "added": 0,
+    "canopyPeaks": 18,
+    "clearanceMeters": 8
+  },
+  "Head & Brotherood Mini Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Helen Wills Playground": {
+    "existing": 14,
+    "added": 0,
+    "canopyPeaks": 4,
+    "clearanceMeters": 8
+  },
+  "Heron's Head Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 0,
+    "clearanceMeters": 8
+  },
+  "Herz Playground": {
+    "existing": 96,
+    "added": 0,
+    "canopyPeaks": 116,
+    "clearanceMeters": 8
+  },
+  "Hilltop Park": {
+    "existing": 48,
+    "added": 7,
+    "canopyPeaks": 75,
+    "clearanceMeters": 8
+  },
+  "Holly Park": {
+    "existing": 45,
+    "added": 65,
+    "canopyPeaks": 167,
+    "clearanceMeters": 8
+  },
+  "Hooker Alley Community Garden": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 3,
+    "clearanceMeters": 8
+  },
+  "Howard & Langton Mini Park": {
+    "existing": 7,
+    "added": 0,
+    "canopyPeaks": 8,
+    "clearanceMeters": 8
+  },
+  "Hyde & Vallejo Mini Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "In Chan Kaajal Park": {
+    "existing": 11,
+    "added": 0,
+    "canopyPeaks": 0,
+    "clearanceMeters": 8
+  },
+  "Ina Coolbrith Park": {
+    "existing": 30,
+    "added": 0,
+    "canopyPeaks": 17,
+    "clearanceMeters": 8
+  },
+  "India Basin - Shoreline Park": {
+    "existing": 0,
+    "added": 17,
+    "canopyPeaks": 41,
+    "clearanceMeters": 8
+  },
+  "Ingleside Branch Library": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Interior Greenbelt": {
+    "existing": 420,
+    "added": 14,
+    "canopyPeaks": 530,
+    "clearanceMeters": 8
+  },
+  "J.P. Murphy Playground": {
+    "existing": 6,
+    "added": 6,
+    "canopyPeaks": 29,
+    "clearanceMeters": 8
+  },
+  "Jackson Playground": {
+    "existing": 43,
+    "added": 0,
+    "canopyPeaks": 31,
+    "clearanceMeters": 8
+  },
+  "James Rolph Jr Playground": {
+    "existing": 4,
+    "added": 0,
+    "canopyPeaks": 27,
+    "clearanceMeters": 8
+  },
+  "Japantown Peace Plaza": {
+    "existing": 22,
+    "added": 0,
+    "canopyPeaks": 4,
+    "clearanceMeters": 8
+  },
+  "Jefferson Square": {
+    "existing": 53,
+    "added": 28,
+    "canopyPeaks": 135,
+    "clearanceMeters": 8
+  },
+  "Joe DiMaggio Playground": {
+    "existing": 34,
+    "added": 0,
+    "canopyPeaks": 29,
+    "clearanceMeters": 8
+  },
+  "John McLaren Park": {
+    "existing": 6442,
+    "added": 0,
+    "canopyPeaks": 7421,
+    "clearanceMeters": null
+  },
+  "Joost & Baden Mini Park": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Jose Coronado Playground": {
+    "existing": 15,
+    "added": 0,
+    "canopyPeaks": 13,
+    "clearanceMeters": 8
+  },
+  "Joseph Conrad Square": {
+    "existing": 8,
+    "added": 0,
+    "canopyPeaks": 8,
+    "clearanceMeters": 8
+  },
+  "Joseph L Alioto Performing Arts Piazza": {
+    "existing": 144,
+    "added": 0,
+    "canopyPeaks": 5,
+    "clearanceMeters": 8
+  },
+  "Joseph Lee Rec Center": {
+    "existing": 12,
+    "added": 0,
+    "canopyPeaks": 17,
+    "clearanceMeters": 8
+  },
+  "Junipero Serra Playground": {
+    "existing": 1,
+    "added": 2,
+    "canopyPeaks": 11,
+    "clearanceMeters": 8
+  },
+  "Juri Commons": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 11,
+    "clearanceMeters": 8
+  },
+  "Kelloch & Velasco Park": {
+    "existing": 21,
+    "added": 0,
+    "canopyPeaks": 17,
+    "clearanceMeters": 8
+  },
+  "Kid Power Park": {
+    "existing": 4,
+    "added": 0,
+    "canopyPeaks": 3,
+    "clearanceMeters": 8
+  },
+  "Kite Hill": {
+    "existing": 2,
+    "added": 10,
+    "canopyPeaks": 48,
+    "clearanceMeters": 8
+  },
+  "Koshland Park": {
+    "existing": 12,
+    "added": 0,
+    "canopyPeaks": 29,
+    "clearanceMeters": 8
+  },
+  "Lafayette Park": {
+    "existing": 98,
+    "added": 65,
+    "canopyPeaks": 198,
+    "clearanceMeters": 8
+  },
+  "Lake Merced Park": {
+    "existing": 3434,
+    "added": 1245,
+    "canopyPeaks": 4828,
+    "clearanceMeters": 16
+  },
+  "Lakeview & Ashton Mini Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Laurel Hill Playground": {
+    "existing": 2,
+    "added": 5,
+    "canopyPeaks": 14,
+    "clearanceMeters": 8
+  },
+  "Lessing & Sears Mini Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 0,
+    "clearanceMeters": 8
+  },
+  "Lincoln Park": {
+    "existing": 1385,
+    "added": 20,
+    "canopyPeaks": 1977,
+    "clearanceMeters": 16
+  },
+  "Little Hollywood Park": {
+    "existing": 3,
+    "added": 5,
+    "canopyPeaks": 47,
+    "clearanceMeters": 8
+  },
+  "Louis Sutter Playground": {
+    "existing": 218,
+    "added": 0,
+    "canopyPeaks": 267,
+    "clearanceMeters": 8
+  },
+  "Margaret S Hayward Playground": {
+    "existing": 53,
+    "added": 0,
+    "canopyPeaks": 31,
+    "clearanceMeters": 8
+  },
+  "Mariposa Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 20,
+    "clearanceMeters": 8
+  },
+  "Maritime Plaza": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 111,
+    "clearanceMeters": 8
+  },
+  "McCoppin Square": {
+    "existing": 45,
+    "added": 38,
+    "canopyPeaks": 139,
+    "clearanceMeters": 8
+  },
+  "McKinley Square": {
+    "existing": 13,
+    "added": 11,
+    "canopyPeaks": 95,
+    "clearanceMeters": 8
+  },
+  "Merced Branch Library": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 4,
+    "clearanceMeters": 8
+  },
+  "Merced Heights Playground": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 3,
+    "clearanceMeters": 8
+  },
+  "Michelangelo Playground": {
+    "existing": 7,
+    "added": 0,
+    "canopyPeaks": 14,
+    "clearanceMeters": 8
+  },
+  "Midtown Terrace Playground": {
+    "existing": 0,
+    "added": 12,
+    "canopyPeaks": 36,
+    "clearanceMeters": 8
+  },
+  "Minnie and Lovie Ward Rec Center": {
+    "existing": 13,
+    "added": 24,
+    "canopyPeaks": 106,
+    "clearanceMeters": 8
+  },
+  "Miraloma Playground": {
+    "existing": 3,
+    "added": 2,
+    "canopyPeaks": 17,
+    "clearanceMeters": 8
+  },
+  "Mission Bay Park": {
+    "existing": 76,
+    "added": 7,
+    "canopyPeaks": 66,
+    "clearanceMeters": 8
+  },
+  "Mission Creek Park": {
+    "existing": 28,
+    "added": 16,
+    "canopyPeaks": 211,
+    "clearanceMeters": 8
+  },
+  "Mission Dolores Park": {
+    "existing": 185,
+    "added": 6,
+    "canopyPeaks": 169,
+    "clearanceMeters": 8
+  },
+  "Mission Playground": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 27,
+    "clearanceMeters": 8
+  },
+  "Mission Rec Center": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 25,
+    "clearanceMeters": 8
+  },
+  "Moscone Rec Center": {
+    "existing": 3,
+    "added": 28,
+    "canopyPeaks": 97,
+    "clearanceMeters": 8
+  },
+  "Mountain Lake Park": {
+    "existing": 0,
+    "added": 173,
+    "canopyPeaks": 319,
+    "clearanceMeters": 8
+  },
+  "Mt. Davidson Park": {
+    "existing": 0,
+    "added": 653,
+    "canopyPeaks": 830,
+    "clearanceMeters": 8
+  },
+  "Mt. Olympus": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 14,
+    "clearanceMeters": 8
+  },
+  "Mullen & Peralta Mini Park": {
+    "existing": 4,
+    "added": 0,
+    "canopyPeaks": 2,
+    "clearanceMeters": 8
+  },
+  "Muriel Leff Mini Park": {
+    "existing": 6,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "Noe & Beaver Mini Park": {
+    "existing": 4,
+    "added": 0,
+    "canopyPeaks": 4,
+    "clearanceMeters": 8
+  },
+  "Noe Valley Courts": {
+    "existing": 6,
+    "added": 4,
+    "canopyPeaks": 22,
+    "clearanceMeters": 8
+  },
+  "Noe Valley Town Square": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 4,
+    "clearanceMeters": 8
+  },
+  "O'Shaughnessy Hollow": {
+    "existing": 0,
+    "added": 19,
+    "canopyPeaks": 31,
+    "clearanceMeters": 8
+  },
+  "Ogden Terrace Community Garden": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Page & Laguna Mini Park": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 11,
+    "clearanceMeters": 8
+  },
+  "Page Street Community Garden": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Palace of Fine Arts": {
+    "existing": 34,
+    "added": 25,
+    "canopyPeaks": 263,
+    "clearanceMeters": 8
+  },
+  "Palega Playground": {
+    "existing": 24,
+    "added": 0,
+    "canopyPeaks": 16,
+    "clearanceMeters": 8
+  },
+  "Palou & Phelps Park": {
+    "existing": 7,
+    "added": 24,
+    "canopyPeaks": 53,
+    "clearanceMeters": 8
+  },
+  "Panorama Park": {
+    "existing": 1,
+    "added": 4,
+    "canopyPeaks": 6,
+    "clearanceMeters": 8
+  },
+  "Park Presidio Blvd": {
+    "existing": 422,
+    "added": 0,
+    "canopyPeaks": 881,
+    "clearanceMeters": null
+  },
+  "Park Street Garden": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Parkside Square": {
+    "existing": 0,
+    "added": 76,
+    "canopyPeaks": 120,
+    "clearanceMeters": 8
+  },
+  "Parque Ninos Unidos": {
+    "existing": 12,
+    "added": 0,
+    "canopyPeaks": 8,
+    "clearanceMeters": 8
+  },
+  "Patricia's Green in Hayes Valley": {
+    "existing": 7,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Peixotto Playground": {
+    "existing": 3,
+    "added": 0,
+    "canopyPeaks": 19,
+    "clearanceMeters": 8
+  },
+  "Pine Lake Park": {
+    "existing": 0,
+    "added": 467,
+    "canopyPeaks": 639,
+    "clearanceMeters": 8
+  },
+  "Portola Open Space": {
+    "existing": 0,
+    "added": 11,
+    "canopyPeaks": 26,
+    "clearanceMeters": 8
+  },
+  "Portsmouth Square": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 26,
+    "clearanceMeters": 8
+  },
+  "Potrero Hill Mini Park": {
+    "existing": 15,
+    "added": 0,
+    "canopyPeaks": 4,
+    "clearanceMeters": 8
+  },
+  "Potrero Hill Rec Center": {
+    "existing": 3,
+    "added": 36,
+    "canopyPeaks": 161,
+    "clearanceMeters": 8
+  },
+  "Potrero del Sol": {
+    "existing": 2,
+    "added": 30,
+    "canopyPeaks": 81,
+    "clearanceMeters": 8
+  },
+  "Precita Park": {
+    "existing": 3,
+    "added": 9,
+    "canopyPeaks": 44,
+    "clearanceMeters": 8
+  },
+  "Prentiss Mini Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 2,
+    "clearanceMeters": 8
+  },
+  "Presidio Heights Playground": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 9,
+    "clearanceMeters": 8
+  },
+  "Presidio Library Mini Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 20,
+    "clearanceMeters": 8
+  },
+  "Presidio Wall Playground": {
+    "existing": 4,
+    "added": 92,
+    "canopyPeaks": 188,
+    "clearanceMeters": 8
+  },
+  "Ralph D. House Community Park": {
+    "existing": 3,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Randolph & Bright Mini Park": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 0,
+    "clearanceMeters": 8
+  },
+  "Raymond Kimbell Playground": {
+    "existing": 38,
+    "added": 10,
+    "canopyPeaks": 108,
+    "clearanceMeters": 8
+  },
+  "Richmond Playground": {
+    "existing": 12,
+    "added": 0,
+    "canopyPeaks": 13,
+    "clearanceMeters": 8
+  },
+  "Richmond Rec Center": {
+    "existing": 7,
+    "added": 0,
+    "canopyPeaks": 8,
+    "clearanceMeters": 8
+  },
+  "Ridgetop Plaza": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 17,
+    "clearanceMeters": 8
+  },
+  "Rochambeau Playground": {
+    "existing": 6,
+    "added": 0,
+    "canopyPeaks": 15,
+    "clearanceMeters": 8
+  },
+  "Rocky Outcrop": {
+    "existing": 0,
+    "added": 2,
+    "canopyPeaks": 12,
+    "clearanceMeters": 8
+  },
+  "Rolph Nicol Playground": {
+    "existing": 0,
+    "added": 47,
+    "canopyPeaks": 96,
+    "clearanceMeters": 8
+  },
+  "Roosevelt & Henry Stairs": {
+    "existing": 9,
+    "added": 2,
+    "canopyPeaks": 23,
+    "clearanceMeters": 8
+  },
+  "Rowing Club - Dolphin Club": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 16,
+    "clearanceMeters": 8
+  },
+  "SOMA West Dog Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 22,
+    "clearanceMeters": 8
+  },
+  "SOMA West Skate Park": {
+    "existing": 3,
+    "added": 0,
+    "canopyPeaks": 18,
+    "clearanceMeters": 8
+  },
+  "San Francisco Main Library": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 3,
+    "clearanceMeters": 8
+  },
+  "San Francisco Zoo": {
+    "existing": 56,
+    "added": 1285,
+    "canopyPeaks": 2497,
+    "clearanceMeters": 16
+  },
+  "Saturn Street Steps": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 6,
+    "clearanceMeters": 8
+  },
+  "Selby & Palou Mini Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 15,
+    "clearanceMeters": 8
+  },
+  "Seward Mini Park": {
+    "existing": 6,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "Sgt. John Macaulay Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 7,
+    "clearanceMeters": 8
+  },
+  "Shipyard Parks": {
+    "existing": 5,
+    "added": 0,
+    "canopyPeaks": 23,
+    "clearanceMeters": 8
+  },
+  "Shoreview Park": {
+    "existing": 0,
+    "added": 5,
+    "canopyPeaks": 24,
+    "clearanceMeters": 8
+  },
+  "Sigmund Stern Recreation Grove": {
+    "existing": 0,
+    "added": 483,
+    "canopyPeaks": 737,
+    "clearanceMeters": 8
+  },
+  "Signal Point": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 8,
+    "clearanceMeters": 8
+  },
+  "Silver Terrace Playground": {
+    "existing": 12,
+    "added": 2,
+    "canopyPeaks": 33,
+    "clearanceMeters": 8
+  },
+  "South Park": {
+    "existing": 17,
+    "added": 0,
+    "canopyPeaks": 43,
+    "clearanceMeters": 8
+  },
+  "South Sunset Playground": {
+    "existing": 19,
+    "added": 0,
+    "canopyPeaks": 14,
+    "clearanceMeters": 8
+  },
+  "St. Mary's Rec Center": {
+    "existing": 1,
+    "added": 57,
+    "canopyPeaks": 150,
+    "clearanceMeters": 8
+  },
+  "St. Mary's Square": {
+    "existing": 8,
+    "added": 0,
+    "canopyPeaks": 28,
+    "clearanceMeters": 8
+  },
+  "States Street Playground": {
+    "existing": 1,
+    "added": 5,
+    "canopyPeaks": 28,
+    "clearanceMeters": 8
+  },
+  "Sue Bierman Park": {
+    "existing": 70,
+    "added": 11,
+    "canopyPeaks": 64,
+    "clearanceMeters": 8
+  },
+  "Sunnyside Conservatory": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 13,
+    "clearanceMeters": 8
+  },
+  "Sunnyside Playground": {
+    "existing": 18,
+    "added": 7,
+    "canopyPeaks": 50,
+    "clearanceMeters": 8
+  },
+  "Sunset Dunes": {
+    "existing": 2,
+    "added": 6,
+    "canopyPeaks": 42,
+    "clearanceMeters": 8
+  },
+  "Sunset Rec Center": {
+    "existing": 18,
+    "added": 0,
+    "canopyPeaks": 9,
+    "clearanceMeters": 8
+  },
+  "Tank Hill": {
+    "existing": 0,
+    "added": 27,
+    "canopyPeaks": 65,
+    "clearanceMeters": 8
+  },
+  "Telegraph Hill - Pioneer Park": {
+    "existing": 25,
+    "added": 7,
+    "canopyPeaks": 179,
+    "clearanceMeters": 8
+  },
+  "Tenderloin Rec Center": {
+    "existing": 4,
+    "added": 0,
+    "canopyPeaks": 17,
+    "clearanceMeters": 8
+  },
+  "The Rocks Dog Park": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 0,
+    "clearanceMeters": 8
+  },
+  "Topaz Open Space": {
+    "existing": 0,
+    "added": 10,
+    "canopyPeaks": 14,
+    "clearanceMeters": 8
+  },
+  "Treasure Island Landing": {
+    "existing": 12,
+    "added": 0,
+    "canopyPeaks": 65,
+    "clearanceMeters": 8
+  },
+  "Turk & Hyde Mini Park": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 1,
+    "clearanceMeters": 8
+  },
+  "Twin Peaks": {
+    "existing": 0,
+    "added": 108,
+    "canopyPeaks": 199,
+    "clearanceMeters": 8
+  },
+  "UN Plaza": {
+    "existing": 70,
+    "added": 0,
+    "canopyPeaks": 90,
+    "clearanceMeters": 8
+  },
+  "Union Square": {
+    "existing": 22,
+    "added": 0,
+    "canopyPeaks": 33,
+    "clearanceMeters": 8
+  },
+  "Upper Noe Rec Center": {
+    "existing": 14,
+    "added": 0,
+    "canopyPeaks": 41,
+    "clearanceMeters": 8
+  },
+  "Victoria Manalo Draves Park": {
+    "existing": 33,
+    "added": 6,
+    "canopyPeaks": 44,
+    "clearanceMeters": 8
+  },
+  "Visitacion Valley Greenway": {
+    "existing": 18,
+    "added": 0,
+    "canopyPeaks": 38,
+    "clearanceMeters": 8
+  },
+  "Walter Haas Playground": {
+    "existing": 6,
+    "added": 65,
+    "canopyPeaks": 110,
+    "clearanceMeters": 8
+  },
+  "War Memorial & Opera House": {
+    "existing": 44,
+    "added": 0,
+    "canopyPeaks": 11,
+    "clearanceMeters": 8
+  },
+  "Washington & Hyde Mini Park": {
+    "existing": 2,
+    "added": 0,
+    "canopyPeaks": 6,
+    "clearanceMeters": 8
+  },
+  "Washington Square": {
+    "existing": 16,
+    "added": 5,
+    "canopyPeaks": 66,
+    "clearanceMeters": 8
+  },
+  "West Portal Playground": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 18,
+    "clearanceMeters": 8
+  },
+  "West Sunset Playground": {
+    "existing": 26,
+    "added": 49,
+    "canopyPeaks": 123,
+    "clearanceMeters": 8
+  },
+  "Western Addition Branch Library": {
+    "existing": 12,
+    "added": 2,
+    "canopyPeaks": 31,
+    "clearanceMeters": 8
+  },
+  "White Crane Springs Community Garden": {
+    "existing": 0,
+    "added": 9,
+    "canopyPeaks": 23,
+    "clearanceMeters": 8
+  },
+  "Willie Woo Woo Wong Playground": {
+    "existing": 0,
+    "added": 0,
+    "canopyPeaks": 11,
+    "clearanceMeters": 8
+  },
+  "Willow Bridge Gardens": {
+    "existing": 26,
+    "added": 0,
+    "canopyPeaks": 18,
+    "clearanceMeters": 8
+  },
+  "Woh Hei Yuen Playground": {
+    "existing": 1,
+    "added": 0,
+    "canopyPeaks": 13,
+    "clearanceMeters": 8
+  },
+  "Yacht Harbor and Marina Green": {
+    "existing": 5,
+    "added": 10,
+    "canopyPeaks": 142,
+    "clearanceMeters": 16
+  },
+  "Yerba Buena Natural Areas": {
+    "existing": 673,
+    "added": 0,
+    "canopyPeaks": 837,
+    "clearanceMeters": null
+  },
+  "Yik Oi Huang Peace & Friendship Park": {
+    "existing": 11,
+    "added": 0,
+    "canopyPeaks": 6,
+    "clearanceMeters": 8
+  },
+  "Youngblood-Coleman Playground": {
+    "existing": 16,
+    "added": 18,
+    "canopyPeaks": 167,
+    "clearanceMeters": 8
+  }
+}

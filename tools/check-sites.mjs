@@ -159,6 +159,19 @@ export async function checkSites(page) {
   assert.ok(mclaren.tower[1] > 24 && mclaren.tower[1] < 26, JSON.stringify(mclaren))
   assert.ok(mclaren.aisle[1] > 20 && mclaren.trail[1] > 44, JSON.stringify(mclaren))
   console.log('McLaren trail, amphitheater aisle and La Grande tank collision passed.')
+  const parks = await page.evaluate(async () => {
+    const { world, walker } = demo
+    const { hillStands } = await import('/src/landscapes.ts')
+    // Older park trees north of z=2200 share the measured canopy's 250 m
+    // sectors. Both sets must survive when streaming walking geometry.
+    const mixed = [...hillStands.keys()].filter(k => world.land.stands.get(k)?.points.length)
+    await world.arrive(-3235, 2081)
+    const trail = Math.hypot(walker.position.x + 3235, walker.position.z - 2081)
+    const trees = hillStands.get('-13_8') ?? []
+    return { mixed: mixed.length, trail, trees: trees.length }
+  })
+  assert.ok(parks.mixed > 0 && parks.trail < 0.2 && parks.trees > 30, JSON.stringify(parks))
+  console.log('Buena Vista trail and overlapping city park tree layers passed.')
   // Test the actual link. A camera target in the water fails arrival even in flight mode.
   await page.evaluate(() => {
     location.hash = 'merced'

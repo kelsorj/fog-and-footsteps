@@ -1822,8 +1822,9 @@ export class CityWorld {
       ...rows.flatMap((t) => t.b).filter((b) => !palaceLots.has(b.id) || b.id === hall),
     ]
     // Keep trail landings on the hillside, even beside a switchback.
-    const forest = this.land.onHillside(x, z)
     const trunks = nearby.flatMap((key) => hillStands.get(key) ?? [])
+    const forest = this.land.onHillside(x, z) ||
+      (trunks.length > 0 && rows.some(tile => tile.p.some(ring => contains(ring, x, z))))
     const valid = (a: number, b: number) =>
       (this.deckAt(a, b) ?? this.terrain.at(a, b)) > 0.15 &&
       !inLagoon(a, b) &&

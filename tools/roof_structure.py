@@ -189,14 +189,14 @@ def main():
         if len(rows) % 10000 == 0:
             print(len(rows), flush=True)
     rows.sort()
-    meta = dict(
-        reference="USDA NAIP 2022 via CDFW",
-        source=URL,
-        render=args.run,
-        method="tools/roof_structure.py",
-        columns=COLUMNS,
-        counts=dict(sorted(Counter(row[8] for row in rows).items())),
-    )
+    meta = {
+        "reference": "USDA NAIP 2022 via CDFW",
+        "source": URL,
+        "render": args.run,
+        "method": "tools/roof_structure.py",
+        "columns": COLUMNS,
+        "counts": dict(sorted(Counter(row[8] for row in rows).items())),
+    }
     print(meta, flush=True)
     dest = Path("docs/roof-structure.json")
     with dest.with_suffix(".tmp").open("w") as f:

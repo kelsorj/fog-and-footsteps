@@ -89,16 +89,16 @@ def layout():
     field = mask.difference(fence).buffer(-0.5)
     rng = np.random.default_rng(PARK)
     points = rng.uniform(BOUNDS[:2], BOUNDS[2:], size=(4500, 2)).round(1)
-    data = dict(
-        bunches=points[sh.contains_xy(field, *points.T)].tolist(),
-        floor=floor,
-        loop=coords(ring),
-        drive=coords(drive),
-        yard=coords(features[YARD][1]),
-        trails=trails,
-        steps=steps,
-        fence=[list(point) for point in FENCE],
-    )
+    data = {
+        "bunches": points[sh.contains_xy(field, *points.T)].tolist(),
+        "floor": floor,
+        "loop": coords(ring),
+        "drive": coords(drive),
+        "yard": coords(features[YARD][1]),
+        "trails": trails,
+        "steps": steps,
+        "fence": [list(point) for point in FENCE],
+    }
     return data, mask
 
 

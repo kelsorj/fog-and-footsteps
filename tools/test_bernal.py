@@ -1,10 +1,10 @@
 import unittest
+from pathlib import Path
 
 import numpy as np
 import shapely as sh
 from bernal import FENCE, layout
-from street_survey import read, WORLD
-from pathlib import Path
+from street_survey import WORLD, read
 
 
 class TestBernal(unittest.TestCase):

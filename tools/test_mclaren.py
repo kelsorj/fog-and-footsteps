@@ -1,5 +1,5 @@
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 import numpy as np
 import shapely as sh
@@ -24,4 +24,6 @@ class TestMcLaren(unittest.TestCase):
         self.assertEqual(len(baked["seating"]), 1)
         for key in ("fairway", "soccer", "tennis", "green", "stage", "seating"):
             for ring in baked[key]:
-                self.assertFalse(sh.contains_xy(sh.Polygon(ring), *trees[:, :2].T).any())
+                self.assertFalse(
+                    sh.contains_xy(sh.Polygon(ring), *trees[:, :2].T).any()
+                )

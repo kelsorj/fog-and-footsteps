@@ -55,8 +55,13 @@ WATER = 30969894
 
 def survey(bounds=BOUNDS, levels=range(8)):
     area = sh.transform(sh.box(*bounds), utm, interleaved=False)
+    yield from survey_areas([area], levels)
+
+
+def survey_areas(areas, levels):
+    """Read first returns for EPT tiles intersecting any UTM survey area."""
     inverse = Transformer.from_crs(3857, 26910, always_xy=True).transform
-    for key in nodes(read(fetch("ept.json")), levels, [area]):
+    for key in nodes(read(fetch("ept.json")), levels, areas):
         las = laspy.read(
             fetch(f"ept-data/{key}.laz"), laz_backend=laspy.LazBackend.Lazrs
         )

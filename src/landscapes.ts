@@ -7,6 +7,7 @@ import { paintKezar } from './kezarSite'
 import { shore, onLanding } from './parkShore'
 import { urbanTrees, type TreeLocation } from './trees'
 import parkPresidioTrees from './parkPresidioTrees.json'
+import parkCanopy from './parkCanopy.json'
 import * as T from 'three'
 import { Batch, random, type Point, type Elevation, type Finish } from './geometry'
 import { boatGrade, onDock, boathouse } from './rowing'
@@ -27,7 +28,7 @@ import { mclarenFloor, mclarenTrees, paintMcLaren } from './mclaren'
 import { bernalFloor, bernalTrees, paintBernal, bernalGrass } from './bernal'
 
 export const hillStands = new Map<string, typeof sutroCanopy>()
-for (const tree of [...sutroCanopy, ...bernalTrees, ...mclarenTrees]) {
+for (const tree of [...sutroCanopy, ...bernalTrees, ...mclarenTrees, ...(parkCanopy as typeof sutroCanopy)]) {
   const key = Math.floor(tree[0] / 250) + '_' + Math.floor(tree[1] / 250)
   if (!hillStands.has(key)) hillStands.set(key, [])
   hillStands.get(key)!.push(tree)
@@ -192,9 +193,11 @@ export class LandscapesMap {
       }
     }
     for (const [k, trees] of hillStands) {
-      const b = new Batch(t, finish)
+      // A measured stand can share a tile with earlier park plantings.
+      // Keep both the distant geometry and the nearby tree locations.
+      const b = stands.get(k) ?? new Batch(t, finish)
       sutroTrees(b, trees)
-      this.stands.set(k, { points: [], group: new T.Group() })
+      if (!this.stands.has(k)) this.stands.set(k, { points: [], group: new T.Group() })
       stands.set(k, b)
     }
     for (const [k, b] of stands) {

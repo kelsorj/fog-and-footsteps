@@ -8,6 +8,12 @@ const read = (name) => JSON.parse(readFileSync('public/world/' + name + '.json')
 const info = read('index')
 const plan = read('planting')
 const sutro = JSON.parse(readFileSync('src/mountSutro.json'))
+const measured = [
+  ...sutro.trees,
+  ...JSON.parse(readFileSync('src/bernalHill.json')).trees,
+  ...JSON.parse(readFileSync('src/mclarenPark.json')).trees,
+  ...JSON.parse(readFileSync('src/parkCanopy.json')),
+]
 const streets = read('street-detail')
 const map = new StreetDetail(streets, {})
 
@@ -40,7 +46,8 @@ test('streamed trees and park stands clear roads, service drives and crossing st
   land.planting.push(...read('open-spaces').trees)
   const islands = read('islands')
   const keyAt = ([x, z]) => Math.floor(x / 250) + '_' + Math.floor(z / 250)
-  const forest = Object.groupBy(sutro.trees, keyAt)
+  const forest = Object.groupBy(measured, keyAt)
+  for (const key of Object.keys(forest)) assert.ok(info.tiles.includes(key), 'Unloaded grove ' + key)
   const parks = Object.groupBy(parkTrees(plan, land.planting.concat(islands.trees)), keyAt)
   const paths = [
     ...read('open-spaces').works.map((p) => [[p], 8, 'worksite']),
@@ -121,7 +128,7 @@ test('Street and park trunks clear building footprints across streaming tile bou
   const omit = new Set([...spaces.omit, ...islands.omit, ...waterfront.omit, '0015294', '0168809'])
   const ground = { ...streets.groundPlans, ...read('railways').clearance }
   const buildings = [...islands.lots, ...waterfront.lots]
-  add(sutro.trees, 1)
+  add(measured, 1)
   add(parkTrees(plan, [...read('landscapes').planting, ...spaces.trees, ...islands.trees]), 0.399)
   for (const key of info.tiles) {
     const { b, t } = read(key)
