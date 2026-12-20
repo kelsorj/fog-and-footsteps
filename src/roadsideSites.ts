@@ -3,8 +3,10 @@ import { point, volume, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
 
 // Keep the survey IDs in the source tiles for future comparisons. Remove
-// only the confirmed road and embankment boxes from the streamed scene.
+// only the confirmed false building footprints from the streamed scene.
 export function clearStreetLot({ id, p }: Building) {
+  // The scan follows tree crowns beside the Oxford Street basketball court.
+  if (id === '0162981' && p.length === 12 && p[0][0] === -2021.87) return true
   return (id === '0167994' && p.length === 5 && p[0][0] === -7641.56) || // 31st
     (id === '0169087' && p.length === 4 && p[0][0] === -405.01) || // Hampshire
     (id === '0168938' && p.length === 4 && p[0][0] === -5261.6) // De Wolf

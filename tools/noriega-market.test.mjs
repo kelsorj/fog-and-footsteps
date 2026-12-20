@@ -66,7 +66,7 @@ test('Noriega market ramp reaches the roof, street obstructions stay clear and c
   const down = walk(1, 0, 1000)
   assert.ok(Math.abs(down.y - 86.03) < 0.05 && Math.hypot(down.x - x, down.z - z) < 1.5, 'return to 30th')
 
-  for (const [key, id] of [['-31_12', '0167994'], ['-22_32', '0168938'], ['-2_11', '0169087']]) {
+  for (const [key, id] of [['-31_12', '0167994'], ['-22_32', '0168938'], ['-2_11', '0169087'], ['-9_29', '0162981']]) {
     const { lot, height } = site(key, id)
     assert.equal(height, 0)
     assert.equal(clearStreetLot(lot), true)

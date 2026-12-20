@@ -1,5 +1,5 @@
 import type * as T from 'three'
-import { Batch, random, type Elevation, type Finish, type Point, type V } from './geometry'
+import { Batch, Wall, random, type Elevation, type Finish, type Point, type V } from './geometry'
 import type { Walker } from './physics'
 import { trace } from './parkWater'
 import park from './mclarenPark.json'
@@ -132,8 +132,33 @@ export function tankProxy(x: number, z: number) {
   return z > 7330 && z < 8000 && tanks.some(t => Math.abs(x - t.x) < 6 && Math.abs(z - t.z) < 6)
 }
 
+// The two Oxford Street half courts share a post. The 2023 returns put
+// their backboards 2.6 m apart and the top edges at about 83.5 m.
+function oxfordCourt(b: Batch, player: Walker) {
+  const post = new Wall(b, -2020.94, 7456.69, -2021.05, 7455.7)
+  const y = b.at(post.x, post.z)
+  const steel = 0x5c6263
+  post.ledge(steel, 0, y + 1.65, 0.16, 3.6, 0.16)
+  player.box(post.x, y + 1.65, post.z, 0.16, 3.6, 0.16, post.yaw)
+  for (const side of [-1, 1]) {
+    const out = side * 1.3
+    b.rod(steel, post.pt(0, y + 2.53), post.pt(0, y + 3.35, out), 0.12)
+    post.ledge(steel, 0, y + 3.35, 0.12, 0.12, 1.3, out / 2)
+    post.ledge(0xe6e7e3, 0, y + 3.49, 1.82, 1.15, 0.08, out)
+    for (const s of [-1, 1]) {
+      post.ledge(steel, s * 0.29, y + 3.27, 0.035, 0.44, 0.02, out + side * 0.045)
+      post.ledge(steel, 0, y + 3.27 + s * 0.21, 0.61, 0.035, 0.02, out + side * 0.045)
+    }
+    const ring = (angle: number) =>
+      post.pt(0.23 * Math.cos(angle), y + 3.05, out + side * (0.37 + 0.23 * Math.sin(angle)))
+    post.ledge(0xb34b27, 0, y + 3.05, 0.13, 0.04, 0.17, out + side * 0.1)
+    for (let i = 0; i < 16; i++) b.rod(0xb34b27, ring(i * Math.PI / 8), ring((i + 1) * Math.PI / 8), 0.032)
+  }
+}
+
 export function buildMcLaren(scene: T.Scene, t: Elevation, finish: Finish, player: Walker) {
   const b = new Batch(t, finish)
+  oxfordCourt(b, player)
   for (const { x, z, radius, base, top, p } of tanks) {
     const blue = radius < 5
     const wall = blue ? 0x39a6c7 : 0x91a498

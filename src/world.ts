@@ -12,6 +12,7 @@ import { bayviewFronts } from './bayviewFronts'
 import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
+import { brookdaleHome } from './brookdaleHomes'
 import { mansellHome } from './mansellHomes'
 import { hasMiltonHome, miltonHome } from './miltonHomes'
 import { rankinDrives, rankinRow } from './rankin'
@@ -638,6 +639,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        brookdaleHome(batch, item, near) ??
         mansellHome(batch, item, near) ??
         miltonHome(batch, item, near, near && hasMiltonHome(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         rankinRow(batch, item, near) ??

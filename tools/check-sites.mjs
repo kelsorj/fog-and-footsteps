@@ -149,16 +149,19 @@ export async function checkSites(page) {
     }
     const tower = await walk(-2539, 7338, 0.985, 0.174, 500)
     const lots = world.loaded.get('-11_29').data.b.filter(b => ['9000072', '0123879'].includes(b.id))
+    const clearing = await walk(-2021.5, 7441, 0, 1, 110)
+    const phantom = world.loaded.get('-9_29').data.b.some(b => b.id === '0162981')
     const aisle = await walk(-1976, 7713, 0.925, 0.381, 320)
     const trail = await walk(-1588.6, 7806.4, -0.974, -0.226, 700)
-    return { tower, aisle, trail, ids: lots.map(b => b.id) }
+    return { tower, aisle, trail, clearing, phantom, ids: lots.map(b => b.id) }
   })
   assert.deepEqual(mclaren.ids, ['0123879'])
-  for (const [start] of [mclaren.tower, mclaren.aisle, mclaren.trail])
+  assert.ok(!mclaren.phantom && mclaren.clearing[1] > 6, JSON.stringify(mclaren))
+  for (const [start] of [mclaren.tower, mclaren.aisle, mclaren.trail, mclaren.clearing])
     assert.ok(start < 0.2, JSON.stringify(mclaren))
   assert.ok(mclaren.tower[1] > 24 && mclaren.tower[1] < 26, JSON.stringify(mclaren))
   assert.ok(mclaren.aisle[1] > 20 && mclaren.trail[1] > 44, JSON.stringify(mclaren))
-  console.log('McLaren trail, amphitheater aisle and La Grande tank collision passed.')
+  console.log('McLaren trail, Oxford clearing, amphitheater aisle and La Grande tank collision passed.')
   const parks = await page.evaluate(async () => {
     const { world, walker } = demo
     const { hillStands } = await import('/src/landscapes.ts')

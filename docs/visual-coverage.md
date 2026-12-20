@@ -2,7 +2,7 @@
 
 **176,347 of 176,347 buildings (100.00%)** have a first visual comparison.
 
-Street photos show usable detail for **12,467 buildings (7.07%)**. The remaining comparisons cover 162,266 buildings seen only from above and 1,614 with blocked or misaligned street views.
+Street photos show usable detail for **12,552 buildings (7.12%)**. The remaining comparisons cover 162,148 buildings seen only from above and 1,647 with blocked or misaligned street views.
 
 These logs record observations and rechecks. No entry certifies all five checks for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. See the [survey methods and corrections](city-survey.md).
 
@@ -12,7 +12,7 @@ These logs record observations and rechecks. No entry certifies all five checks 
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only | Rechecked |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 176,347 | 100.00% | 0 | 12,467 | 8,005 | 4,462 | 1,614 | 162,266 | 3,208 |
+| Citywide | 176,347 | 176,347 | 100.00% | 0 | 12,552 | 8,064 | 4,488 | 1,647 | 162,148 | 3,227 |
 | Bayview Hunters Point | 11,181 | 11,181 | 100.00% | 0 | 54 | 45 | 9 | 35 | 11,092 | 232 |
 | Bernal Heights | 7,050 | 7,050 | 100.00% | 0 | 32 | 22 | 10 | 3 | 7,015 | 47 |
 | Castro/Upper Market | 4,937 | 4,937 | 100.00% | 0 | 16 | 12 | 4 | 1 | 4,920 | 20 |
@@ -30,7 +30,7 @@ These logs record observations and rechecks. No entry certifies all five checks 
 | Lincoln Park | 127 | 127 | 100.00% | 0 | 83 | 65 | 18 | 25 | 19 | 3 |
 | Lone Mountain/USF | 2,495 | 2,495 | 100.00% | 0 | 201 | 143 | 58 | 1 | 2,293 | 29 |
 | Marina | 4,415 | 4,415 | 100.00% | 0 | 19 | 13 | 6 | 2 | 4,394 | 39 |
-| McLaren Park | 233 | 233 | 100.00% | 0 | 27 | 23 | 4 | 27 | 179 | 16 |
+| McLaren Park | 233 | 233 | 100.00% | 0 | 112 | 82 | 30 | 60 | 61 | 35 |
 | Mission | 8,139 | 8,139 | 100.00% | 0 | 68 | 57 | 11 | 15 | 8,056 | 88 |
 | Mission Bay | 420 | 420 | 100.00% | 0 | 7 | 6 | 1 | 0 | 413 | 75 |
 | Nob Hill | 1,792 | 1,792 | 100.00% | 0 | 13 | 9 | 4 | 3 | 1,776 | 91 |
@@ -56,7 +56,7 @@ These logs record observations and rechecks. No entry certifies all five checks 
 | West of Twin Peaks | 13,757 | 13,757 | 100.00% | 0 | 766 | 431 | 335 | 221 | 12,770 | 153 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 | 39 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 3,243 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,208 distinct buildings. They do not increase the coverage count.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 3,361 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,227 distinct buildings. They do not increase the coverage count.
 
 ## Automated roof screening
 

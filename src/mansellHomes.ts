@@ -1,27 +1,15 @@
 import { Wall, type Batch, type Building } from './geometry'
 import {
-  arch, bay, garage, iron, ivory, point, ridge, roundel, shell, shrub, volume, windowPane, type Part,
+  arch, garage, iron, ivory, point, ridge, roundel, shell, shrub, volume, windowPane, type Part,
 } from './houseDetails'
 import { entry, hood } from './judahShops'
+import { gate, projection } from './surveyDetails'
 import { recordProfile } from './surveyLevels'
 
 // Mansell Street and the University Street corner. Absolute roof elevations
 // follow the 2023 point cloud. The street photos are listed in city-survey.md.
 function wall(b: Batch, lot: Building, i: number) {
   return new Wall(b, ...lot.p[i], ...lot.p[(i + 1) % lot.p.length])
-}
-
-function gate(w: Wall, x: number, span: number, color: number, near: boolean) {
-  entry(w, x, span, 2.36, color)
-  if (!near) return
-  const base = w.b.at(...point(w, x, 0))
-  for (let k = -5; k <= 5; k++) w.ledge(color, x + k * span / 11, base + 1.1, 0.03, 2.38, 0.04, 0.14)
-  for (const h of [0.2, 1.96, 2.26]) w.ledge(color, x, base + h, span, 0.037, 0.045, 0.14)
-}
-
-function projection(w: Wall, parts: Part[], x: number, span: number, base: number, top: number, color: number) {
-  const l = x - span / 2, r = x + span / 2
-  return bay(w, [[l, -0.03], [l, 0.54], [r, 0.54], [r, -0.03]], base, top, color, parts)[1]
 }
 
 // Four successive houses step down the hill. The small gables cover the

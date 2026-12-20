@@ -14,6 +14,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   t.after(() => server.close())
   const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { brookdaleHome } = await server.ssrLoadModule('/src/brookdaleHomes.ts')
   const { westernFronts } = await server.ssrLoadModule('/src/westernFronts.ts')
   const { bayviewFronts } = await server.ssrLoadModule('/src/bayviewFronts.ts')
   const { missionFronts } = await server.ssrLoadModule('/src/missionFronts.ts')
@@ -57,6 +58,24 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     ['-12_24', '0148473', 64.92],
     ['-12_24', '0144689', 64.22],
     ['-12_24', '0143485', 64.77],
+    ['-11_34', '0121346', 73.48],
+    ['-11_34', '0121000', 73.44],
+    ['-11_34', '0099249', 73.31],
+    ['-11_34', '0106339', 73.33],
+    ['-11_34', '0122545', 72.95],
+    ['-11_34', '0119871', 72.41],
+    ['-11_35', '0057077', 71.92],
+    ['-11_35', '0127359', 71.15],
+    ['-11_35', '0132146', 70.23],
+    ['-11_35', '0092558', 69.27],
+    ['-11_35', '0080769', 71.49],
+    ['-11_35', '0103034', 68.06],
+    ['-11_35', '0133031', 67.36],
+    ['-11_35', '0136362', 66.68],
+    ['-11_35', '0141033', 65.97],
+    ['-11_35', '0144997', 65.4],
+    ['-11_35', '0126862', 64.36],
+    ['-5_31', '0149927', 106.93],
     ['-27_19', '0001578', 139.79],
     ['-27_19', '0006969', 115.47],
     ['-27_18', '0009941', 112.44],
@@ -89,7 +108,8 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
-        mansellHome(b, item, near) ?? miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
+        brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
+        miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
         missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, []) ?? westernFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
       assert.equal(build({ ...lot, p: [[0, 0], ...lot.p.slice(1)] }), undefined)
@@ -112,6 +132,10 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
         const w = new Wall(b, ...lot.p[edge], ...lot.p[edge + 1])
         const [x, , z] = w.pt(u, 0, -d)
         assert.ok(Math.abs(measuredRoof(lot, x, z) - y) < 0.001, id + ' at ' + u + ',' + d)
+      }
+      if (id === '0080769') {
+        check(2, 4, 2, 68.57)
+        check(2, 4, 9, 71.49)
       }
       if (id === '0114823') {
         check(3, 2, 0.4, 108.27)
