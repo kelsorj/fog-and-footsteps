@@ -164,6 +164,7 @@ import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
+import { eastEscolta, eastSite, keepEscoltaTree } from './escoltaEast'
 import { escoltaSouth, escoltaSouthSite } from './escoltaSouth'
 import { escoltaCuts, escoltaHome, escoltaSite } from './escolta'
 import { forestWest } from './forestWest'
@@ -666,6 +667,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        eastEscolta(batch, item, near, near && eastSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         escoltaSouth(batch, item, near, near && escoltaSouthSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         escoltaHome(batch, item, near, near && escoltaSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         forestWest(batch, item, near, near && id === '0057922' ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1389,6 +1391,7 @@ export class CityWorld {
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
+                (key !== '-32_19' || keepEscoltaTree(x, z)) &&
                 this.waterfront.keepTree(x, z) &&
                 santiagoTree(key, x, z) &&
                 !balboaPlanter(x, z) &&
@@ -1552,7 +1555,11 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
-        if (x === -8000 && z === 4750) escoltaCuts(cut)
+        if (x === -8000 && z === 4750) {
+          escoltaCuts(cut)
+          // Driveway beside the brick fence on eastern Escolta.
+          cut([-7838.92, 4871.27], [-7837.27, 4866.01], 1.42)
+        }
         if (x === -9250 && z === 4000) taravalDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoDrives(data.b, undefined, cut)
         sylvanDrives(x, z, (at, curb, width) => cut(at, curb, width / 2))

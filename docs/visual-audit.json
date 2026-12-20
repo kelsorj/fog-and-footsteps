@@ -25825,7 +25825,29 @@
       "photo": "e361fe421a076c948878d4aad93a8653593ddc2a5da14dd05f01a222826c1bdc",
       "model": "49394da911d54dde75ecb19eaf552f6786b5c2df71071f5f231294db111b418e",
       "finding": "partial",
-      "note": "Large trees and parked cars conceal most of a red building and fence."
+      "note": "Large trees and parked cars conceal most of a red building and fence.",
+      "recheck": {
+        "revision": "escolta-east",
+        "model": "0ffbc49cca603c1ace13655cf6c2f00528ab05fd7f756022f3f075f6c660585e",
+        "note": "The green doors, high window band, brick and timber returns and canopy are in place. All eight trunks stopped the walker and both sections along the fence are clear. The land record gives no use and foliage hides the full run of windows.",
+        "registration": {
+          "x": -7842.85,
+          "z": 4865.78,
+          "yaw": 0.9902676,
+          "recordedX": -7829.41,
+          "recordedZ": 4866.65,
+          "source": "430e2acd0238472b10bfba538d0e0f4d0e9d2f28aef5a7b3654d19ed4481587e"
+        },
+        "alignedBaseline": {
+          "baseline": "3899ff7f9db3619226e75f7aa15c7fc5d8b69585",
+          "source": "430e2acd0238472b10bfba538d0e0f4d0e9d2f28aef5a7b3654d19ed4481587e",
+          "date": "2016-09-13",
+          "photo": "75426f92a1c35ca45c652b8a91c19f939075f802837828a46c4580ef6d5a0c13",
+          "model": "2c4147b17560966bc7db9999d7bf7ed79b7af69a3d95518a0ff4bbcb990ddc03",
+          "yaw": 0.9902676,
+          "note": "Repeated storefront windows and a bare apron replace the brick walls, green double doors and long fenced frontage."
+        }
+      }
     },
     {
       "id": "0134271",
@@ -25890,7 +25912,29 @@
       "photo": "627334817872012c051624936949d76b247715fee6da4542fe82687502a3c7b7",
       "model": "7dfc28be8a344ec95d1b8ccc587dc4caccfcfbe4f94475b1361a93a581a922a8",
       "finding": "partial",
-      "note": "White van and large bush block the entry below the peaked roof."
+      "note": "White van and large bush block the entry below the peaked roof.",
+      "recheck": {
+        "revision": "escolta-east",
+        "model": "32de4e34d51bd8fef357dc7210bbe54a55ffead6e219aad68e12bfce2b0a5043",
+        "note": "Rebuilt the red and pale gables, stack and dark recessed door. The shared drive works. A car and large shrub still conceal the base of the house in the street view.",
+        "registration": {
+          "x": -7841.54,
+          "z": 4846.97,
+          "yaw": 1.9714886,
+          "recordedX": -7847.14,
+          "recordedZ": 4844.57,
+          "source": "83c643fe8f9cd905cb16ba404e33bc256914134aa6c8c3b34834a81e1fc3df92"
+        },
+        "alignedBaseline": {
+          "baseline": "3899ff7f9db3619226e75f7aa15c7fc5d8b69585",
+          "source": "83c643fe8f9cd905cb16ba404e33bc256914134aa6c8c3b34834a81e1fc3df92",
+          "date": "2016-09-14",
+          "photo": "5b6aa7cf09da1e798bc7cd189f7c4455cd370cb32f2a4b2201b02d9b511ac6e5",
+          "model": "8eb5d02ccf2f8f604a2b9cbb3eaade3ba893c117de183a0d4674069917a96e88",
+          "yaw": 1.9714886,
+          "note": "The missing pair of peaks, tall red chimney and inset garage leave a flat front beside the cream shuttered house."
+        }
+      }
     },
     {
       "id": "0068478",
@@ -313283,6 +313327,171 @@
           "recordedX": -7858.66,
           "recordedZ": 4847.77,
           "source": "a2c22a514d2decd8d6f2f5342d22604703f0fe64b056eb87d124346995bed9a0"
+        }
+      }
+    },
+    {
+      "id": "0114895",
+      "segment": "5245000",
+      "angle": 4,
+      "baseline": "3899ff7f9db3619226e75f7aa15c7fc5d8b69585",
+      "source": "106bc6264ad3650192de3dbf1e860dcf2a7fd67fe53c583289cd8e9060cb1558",
+      "date": "2016-09-13",
+      "photo": "581e9b841f1dd5eba7fe884af45bf1720f49e876b85faf55326d6532952b207b",
+      "model": "146590c3740863da39150fe58e6b9c93e0f9717608a8d21cc26f656c44e447cc",
+      "yaw": -2.0889575,
+      "note": "A square two-level facade with a green ground entrance replaces the inset stair, large raised window and two low vents.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-east",
+        "model": "e3fd096438419a2533e1280d979db1164dc4b701bbb3adfb81c0f3c011362276",
+        "note": "The right gable, dark trim and vents line up beside the flight. I added the cross-street garage, chimney and clipped bushes from the side view. The walk reaches 41.27 m but the landing door remains behind the return.",
+        "registration": {
+          "x": -7821.82,
+          "z": 4866.11,
+          "yaw": -2.0889575,
+          "recordedX": -7816.32,
+          "recordedZ": 4873.25,
+          "source": "106bc6264ad3650192de3dbf1e860dcf2a7fd67fe53c583289cd8e9060cb1558"
+        }
+      }
+    },
+    {
+      "id": "0134271",
+      "segment": "5245000",
+      "angle": 4,
+      "baseline": "3899ff7f9db3619226e75f7aa15c7fc5d8b69585",
+      "source": "f32265cec353afce1e33f162e6e62156ad3c4dfed6db449c595d1b3cc40fc051",
+      "date": "2016-09-13",
+      "photo": "9d3d70840534c73f9927d5a44c00317cd8cc2a3aff7ee4749b227474f3245083",
+      "model": "d154a151ae920771b50c7983f50f5e58ce602754f3bfc10e607a8aa3f46c2d0d",
+      "yaw": -2.3996401,
+      "note": "The side-looking image shows a pale recessed garage with a hedge and iron stair where the game has a ground door and stacked windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-east",
+        "model": "9038fd74b1397d375283b97eee9165f3b584d81490302ef33e1e10b6d667701c",
+        "note": "The white garage and stairs are now on the correct sides of the hedge. The walk reaches the raised landing at 42.69 m. Glare and a parked SUV obscure much of the facade.",
+        "registration": {
+          "x": -7802.87,
+          "z": 4868.17,
+          "yaw": -2.3996401,
+          "recordedX": -7800.16,
+          "recordedZ": 4872.65,
+          "source": "f32265cec353afce1e33f162e6e62156ad3c4dfed6db449c595d1b3cc40fc051"
+        }
+      }
+    },
+    {
+      "id": "0128062",
+      "segment": "5245000",
+      "angle": 4,
+      "baseline": "3899ff7f9db3619226e75f7aa15c7fc5d8b69585",
+      "source": "9acdd803c5d859a5223171e8644ba635c48efb79a84130cc088f8658b4fdae64",
+      "date": "2016-09-13",
+      "photo": "2fed8f8cbc979b058022d4eb936b0bba73b991b758b9e702b39fa7062b03fc2b",
+      "model": "3a17891c568137a6428d0bc5b38fb517044d353d986307ebed0b281087ac9b26",
+      "yaw": -0.4449266,
+      "note": "The original camera showed the wrong corner house. In the view toward the end of the street the right garage has a white door in a pink wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-east",
+        "model": "3dfbe1519b60ca3c0d4e3abc9badf59bd1a66e4b7782c5a35f7979e88e9e2e26",
+        "note": "I aligned the garage with the right curb opening and added dark frames, pale projecting blocks and the hedge under the left windows. The shared gap between houses is at the edge of the photo and the separate entrance cannot be confirmed.",
+        "registration": {
+          "x": -7816.72,
+          "z": 4868.14,
+          "yaw": -0.4449266,
+          "recordedX": -7808.57,
+          "recordedZ": 4871.51,
+          "source": "9acdd803c5d859a5223171e8644ba635c48efb79a84130cc088f8658b4fdae64"
+        }
+      }
+    },
+    {
+      "id": "0102446",
+      "segment": "5245000",
+      "angle": 4,
+      "baseline": "3899ff7f9db3619226e75f7aa15c7fc5d8b69585",
+      "source": "e2f3c4969b5ed9d5bcde43b78a381a063c6da89294e2a809f8e335f8e70e5b46",
+      "date": "2016-09-13",
+      "photo": "24177176e11e8d1d10a1f154d7e5d1feff8cd0ea4e6c4ba736c26dbb53dc3890",
+      "model": "1b5636d8de9a17fc2194d23127eb13b438555b951b4d80c83d2223357ef4830d",
+      "yaw": -1.4917871,
+      "note": "A repeated brown frontage with a street-level green door replaces the inset red steps, cream bay and trellis.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-east",
+        "model": "4ddf199d245b866c47ccea34bf08f2358f84e46bd03c9896ac8f5cd459cd3153",
+        "note": "The cream hip, three-part window and trellis are left of the dark entrance. The chimney, upright side windows and dark vehicle door also agree with the view around the corner. The climbing plant is simplified.",
+        "registration": {
+          "x": -7784.76,
+          "z": 4870.06,
+          "yaw": -1.4917871,
+          "recordedX": -7777.76,
+          "recordedZ": 4874.77,
+          "source": "e2f3c4969b5ed9d5bcde43b78a381a063c6da89294e2a809f8e335f8e70e5b46"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "4ddf199d245b866c47ccea34bf08f2358f84e46bd03c9896ac8f5cd459cd3153",
+          "use": "Residential DAGid_136199_20261208 matches the raised corner house with a separate driveway on the cross street.",
+          "roof": "One principal floor sits above the garage level. The grey hipped roof breaks forward over the trellised bay and a pale stack rises at the end.",
+          "doors": "A dark entry and narrow sidelight sit at the back of the red flight. A separate dark panelled garage faces the crossing street.",
+          "windows": "Three broad panes above the trellis, then a small square light and tall windows beyond the door, with a second wide group on the return.",
+          "access": "The flight gained 1.77 m to the landing at 43.19 m. The side approach stopped 0.33 m before the garage and both walks returned to grade."
+        }
+      }
+    },
+    {
+      "id": "0076664",
+      "segment": "5245000",
+      "angle": 4,
+      "baseline": "3899ff7f9db3619226e75f7aa15c7fc5d8b69585",
+      "source": "83c643fe8f9cd905cb16ba404e33bc256914134aa6c8c3b34834a81e1fc3df92",
+      "date": "2016-09-14",
+      "photo": "2204d4e4ba7f9cdad3c7d1906e31d72b7d5432a349fd6259a4bdd17705775806",
+      "model": "040c0054bfede5e18753de508220361d73a512e2785044814d4ebef283dcdbd8",
+      "yaw": 1.6094466,
+      "note": "The house nearest the brick fence lacks the short projecting gable and its recessed left garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-east",
+        "model": "080adaa23c20f5dfd1b0c5c6f2cf5e5e8be3b6f39992b2d7a30dbeb186d22507",
+        "note": "The pale gables now step forward on the right, with the small shuttered light over the garage on the left. I extended the drive to the curb. The van and hedge prevent confirmation of the lower openings.",
+        "registration": {
+          "x": -7841.54,
+          "z": 4846.97,
+          "yaw": 1.6094466,
+          "recordedX": -7847.14,
+          "recordedZ": 4844.57,
+          "source": "83c643fe8f9cd905cb16ba404e33bc256914134aa6c8c3b34834a81e1fc3df92"
+        }
+      }
+    },
+    {
+      "id": "0166195",
+      "segment": "5245000",
+      "angle": 4,
+      "baseline": "3899ff7f9db3619226e75f7aa15c7fc5d8b69585",
+      "source": "430e2acd0238472b10bfba538d0e0f4d0e9d2f28aef5a7b3654d19ed4481587e",
+      "date": "2016-09-13",
+      "photo": "b869101afa05581b24c736931f9c1b0a0267be5dbad308337453d2ef93ff8af4",
+      "model": "0846224626901b971cfe22926a461c078db718fb1d6474dc7a491ad6909973d7",
+      "yaw": 1.1423116,
+      "note": "The low structure beside the brick building looks like a separate shop with a display window and a large street door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-east",
+        "model": "dc704857286d08438b40ae30a57635b60164d20597bd3a9bfecd820699f5d306",
+        "note": "I added a low tiled saddle, brick walls and small barred openings behind the fence. The center ray passes above the roof to 0006392. Its function and the far wall remain unresolved.",
+        "registration": {
+          "x": -7842.85,
+          "z": 4865.78,
+          "yaw": 1.1423116,
+          "recordedX": -7829.41,
+          "recordedZ": 4866.65,
+          "source": "430e2acd0238472b10bfba538d0e0f4d0e9d2f28aef5a7b3654d19ed4481587e"
         }
       }
     }

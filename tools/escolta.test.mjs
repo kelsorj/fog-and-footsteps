@@ -130,3 +130,54 @@ test('South Escolta follows the bend with separate garage walls and four usable 
     assert.deepEqual(...geometry)
   }
 })
+
+test('Eastern Escolta has cross-street garages, accessible inset entries and one trunk per recorded planting', async t => {
+  const { server, Batch, contains, Wall, terrain, point } = await setup(t)
+  const { eastEscolta, eastSite, keepEscoltaTree } = await server.ssrLoadModule('/src/escoltaEast.ts')
+  const lots = read('-32_19').b.filter(lot => eastSite(lot.id))
+  assert.equal(lots.length, 8)
+  const trees = read('planting').add['-32_19'].filter(pt => !keepEscoltaTree(...pt))
+  assert.equal(trees.length, 8)
+  const landings = {
+    '0114895': [4, 7.96, 3.68, 41.26],
+    '0102446': [6, 5.31, 4.54, 43.18],
+    '0134271': [2, 6.89, 2.01, 42.68],
+  }
+  const garages = {
+    '0114895': [1, 1.68, 6.51], '0102446': [11, 1.69, 8.41],
+    '0134271': [2, 1.74, 3.57], '0128062': [4, 5.68, 3.12],
+    '0073820': [4, 1.61, 12.49], '0076664': [6, 1.61, 11.99],
+  }
+  for (const raw of lots) {
+    const { id, p } = raw
+    const geometry = []
+    for (const near of [false, true]) {
+      const b = new Batch(terrain, {})
+      const access = { walker: { box: (...args) => args }, colliders: [] }
+      const wall = e => new Wall(b, ...p[e], ...p[(e + 1) % p.length])
+      assert.equal(eastEscolta(b, { ...raw, p: p.slice(1) }, near), undefined)
+      const parts = eastEscolta(b, { ...raw }, near, near ? access : undefined)
+      assert.ok(parts?.length && parts.every(q => q.top > q.base && q.p.flat().every(Number.isFinite)), id)
+      geometry.push(parts)
+      const solid = (q, h) => parts.some(part => part.base <= h && h < part.top && contains(part.p, ...q))
+      if (id === '0006392') {
+        for (const pt of trees) assert.ok(solid(pt, terrain.at(...pt) + 1))
+        assert.ok(solid(point(wall(0), 3.39, 12.13), 40.63))
+      }
+      if (garages[id]) {
+        const [e, u, length] = garages[id]
+        for (let d = 0.13; d < length; d += 0.27)
+          assert.ok(!solid(point(wall(e), u, d), raw.base + 1.27), id)
+        assert.ok(solid(point(wall(e), u, -0.12), raw.base + 1.27), id)
+      }
+      assert.equal(access.colliders.length, near && landings[id] ? 2 : 0)
+      if (landings[id]) {
+        const [e, u, reach, h] = landings[id]
+        for (let d = 0.17; d < reach; d += 0.12)
+          assert.ok(!solid(point(wall(e), u, -d), h + 1.79), id)
+        assert.ok(solid(point(wall(e), u, -reach - 0.16), h + 1.15), id)
+      }
+    }
+    assert.deepEqual(...geometry)
+  }
+})
