@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**105,815 of 176,347 buildings (60.00%)** have a recorded comparison. 70,532 still lack an individual visual check. Street photos show usable detail for 12,256 buildings (6.95%).
+**112,782 of 176,347 buildings (63.95%)** have a recorded comparison. 63,565 still lack an individual visual check. Street photos show usable detail for 12,256 buildings (6.95%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,14 +10,14 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 105,815 | 60.00% | 70,532 | 12,256 | 7,826 | 4,430 | 1,469 | 92,090 |
-| Bayview Hunters Point | 11,181 | 2,197 | 19.65% | 8,984 | 36 | 30 | 6 | 5 | 2,156 |
-| Bernal Heights | 7,050 | 1,315 | 18.65% | 5,735 | 20 | 13 | 7 | 1 | 1,294 |
-| Castro/Upper Market | 4,937 | 431 | 8.73% | 4,506 | 16 | 12 | 4 | 1 | 414 |
+| Citywide | 176,347 | 112,782 | 63.95% | 63,565 | 12,256 | 7,826 | 4,430 | 1,469 | 99,057 |
+| Bayview Hunters Point | 11,181 | 2,204 | 19.71% | 8,977 | 36 | 30 | 6 | 5 | 2,163 |
+| Bernal Heights | 7,050 | 7,050 | 100.00% | 0 | 20 | 13 | 7 | 1 | 7,029 |
+| Castro/Upper Market | 4,937 | 434 | 8.79% | 4,503 | 16 | 12 | 4 | 1 | 417 |
 | Chinatown | 1,046 | 1,046 | 100.00% | 0 | 110 | 59 | 51 | 2 | 934 |
-| Excelsior | 10,690 | 2,279 | 21.32% | 8,411 | 33 | 20 | 13 | 2 | 2,244 |
+| Excelsior | 10,690 | 2,281 | 21.34% | 8,409 | 33 | 20 | 13 | 2 | 2,246 |
 | Financial District/South Beach | 1,225 | 1,225 | 100.00% | 0 | 22 | 19 | 3 | 2 | 1,201 |
-| Glen Park | 3,188 | 366 | 11.48% | 2,822 | 12 | 9 | 3 | 1 | 353 |
+| Glen Park | 3,188 | 367 | 11.51% | 2,821 | 12 | 9 | 3 | 1 | 354 |
 | Golden Gate Park | 369 | 369 | 100.00% | 0 | 119 | 82 | 37 | 7 | 243 |
 | Haight Ashbury | 2,991 | 2,991 | 100.00% | 0 | 12 | 8 | 4 | 0 | 2,979 |
 | Hayes Valley | 2,028 | 2,028 | 100.00% | 0 | 61 | 44 | 17 | 6 | 1,961 |
@@ -29,18 +29,18 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Lone Mountain/USF | 2,495 | 2,495 | 100.00% | 0 | 201 | 143 | 58 | 1 | 2,293 |
 | Marina | 4,415 | 4,415 | 100.00% | 0 | 19 | 13 | 6 | 2 | 4,394 |
 | McLaren Park | 233 | 233 | 100.00% | 0 | 7 | 7 | 0 | 2 | 224 |
-| Mission | 8,139 | 1,443 | 17.73% | 6,696 | 25 | 17 | 8 | 10 | 1,408 |
+| Mission | 8,139 | 1,452 | 17.84% | 6,687 | 25 | 17 | 8 | 10 | 1,417 |
 | Mission Bay | 420 | 420 | 100.00% | 0 | 7 | 6 | 1 | 0 | 413 |
 | Nob Hill | 1,792 | 1,792 | 100.00% | 0 | 13 | 9 | 4 | 3 | 1,776 |
-| Noe Valley | 6,356 | 612 | 9.63% | 5,744 | 18 | 8 | 10 | 4 | 590 |
+| Noe Valley | 6,356 | 619 | 9.74% | 5,737 | 18 | 8 | 10 | 4 | 597 |
 | North Beach | 1,664 | 1,664 | 100.00% | 0 | 39 | 27 | 12 | 0 | 1,625 |
 | Oceanview/Merced/Ingleside | 7,337 | 7,337 | 100.00% | 0 | 90 | 63 | 27 | 4 | 7,243 |
-| Outer Mission | 6,269 | 891 | 14.21% | 5,378 | 85 | 53 | 32 | 5 | 801 |
+| Outer Mission | 6,269 | 896 | 14.29% | 5,373 | 85 | 53 | 32 | 5 | 806 |
 | Outer Richmond | 9,997 | 9,997 | 100.00% | 0 | 1,717 | 1,213 | 504 | 85 | 8,195 |
-| Outside neighborhood polygons | 1,459 | 341 | 23.37% | 1,118 | 7 | 4 | 3 | 4 | 330 |
+| Outside neighborhood polygons | 1,459 | 1,459 | 100.00% | 0 | 7 | 4 | 3 | 4 | 1,448 |
 | Pacific Heights | 3,276 | 3,276 | 100.00% | 0 | 25 | 16 | 9 | 2 | 3,249 |
-| Portola | 4,364 | 919 | 21.06% | 3,445 | 23 | 21 | 2 | 0 | 896 |
-| Potrero Hill | 3,433 | 658 | 19.17% | 2,775 | 14 | 10 | 4 | 0 | 644 |
+| Portola | 4,364 | 925 | 21.20% | 3,439 | 23 | 21 | 2 | 0 | 902 |
+| Potrero Hill | 3,433 | 709 | 20.65% | 2,724 | 14 | 10 | 4 | 0 | 695 |
 | Presidio | 807 | 807 | 100.00% | 0 | 262 | 191 | 71 | 100 | 445 |
 | Presidio Heights | 2,219 | 2,219 | 100.00% | 0 | 42 | 32 | 10 | 1 | 2,176 |
 | Russian Hill | 2,433 | 2,433 | 100.00% | 0 | 14 | 11 | 3 | 1 | 2,418 |
@@ -50,11 +50,11 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Tenderloin | 796 | 796 | 100.00% | 0 | 8 | 6 | 2 | 0 | 788 |
 | Treasure Island | 641 | 641 | 100.00% | 0 | 3 | 1 | 2 | 1 | 637 |
 | Twin Peaks | 1,827 | 1,827 | 100.00% | 0 | 33 | 30 | 3 | 1 | 1,793 |
-| Visitacion Valley | 4,584 | 1,088 | 23.73% | 3,496 | 19 | 12 | 7 | 1 | 1,068 |
-| West of Twin Peaks | 13,757 | 2,335 | 16.97% | 11,422 | 744 | 411 | 333 | 195 | 1,396 |
+| Visitacion Valley | 4,584 | 1,093 | 23.84% | 3,491 | 19 | 12 | 7 | 1 | 1,073 |
+| West of Twin Peaks | 13,757 | 2,353 | 17.10% | 11,404 | 744 | 411 | 333 | 195 | 1,414 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 94,957 buildings have [aerial comparisons](aerial-checks.json), including 2,867 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,024 distinct buildings. They do not increase the coverage count.
+Across the city, 101,944 buildings have [aerial comparisons](aerial-checks.json), including 2,887 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,162 distinct buildings. They do not increase the coverage count.
 
 ## Automated roof screening
 

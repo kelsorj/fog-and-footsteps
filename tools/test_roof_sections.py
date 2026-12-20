@@ -32,6 +32,25 @@ class RoofSectionsTest(unittest.TestCase):
         colors[u > 16] = [48, 93, 50]
         self.assertEqual(fit(u, v, colors, train), ("obstructed", None))
 
+    def test_narrow_roof_needs_enough_evidence_on_each_side(self):
+        u, v = np.indices((18, 4)).reshape(2, -1)
+        train = (u + v) % 3 != 0
+        v = v - 1.5
+        colors = np.where((u < 9)[:, None], [100.0] * 3, [139.0] * 3)
+        reason, (cut, _, _) = fit(u, v, colors, train)
+        self.assertEqual((reason, cut), ("accepted", 9))
+        # With only 23 reserved points, even a clean transition is uncertain.
+        fewer = train.copy()
+        fewer[0] = True
+        self.assertEqual(fit(u, v, colors, fewer), ("small validation set", None))
+        # Keep 24 points, but leave one stripe with only four.
+        skewed = train.copy()
+        skewed[[0, 12]] = True
+        skewed[[2, 7]] = False
+        self.assertEqual(fit(u, v, colors, skewed), ("inconsistent width", None))
+        colors[u >= 9] = 138
+        self.assertEqual(fit(u, v, colors, train), ("weak contrast", None))
+
 
 if __name__ == "__main__":
     unittest.main()

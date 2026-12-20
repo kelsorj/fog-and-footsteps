@@ -1,22 +1,23 @@
 {
   "source": "https://gis.wildlife.ca.gov/images/rest/services/Base_Remote_Sensing/NAIP_2022/ImageServer/exportImage",
   "credit": "USDA NAIP 2022 via California Department of Fish and Wildlife",
-  "method": "Single change in finish across the long axis, 1.1 m inset. Check both halves of the width on held-out source pixels. No change to roof height or outline.",
+  "method": "Single change in finish across the long axis, 1.1 m inset. Require at least 24 validation samples, including five clear samples in each half of both sections. No change to roof height or outline.",
   "footprints": 176347,
-  "candidates": 70467,
+  "candidates": 109321,
   "results": {
-    "accepted": 236,
-    "complex boundary": 10,
-    "inconsistent width": 2661,
-    "insufficient length": 51,
-    "obstructed": 142,
-    "overlapping outline": 6,
-    "reserved or no base tint": 441,
-    "small interior": 6281,
-    "small or uniform": 33320,
-    "uncertain in wider view": 84,
-    "unreliable exposure": 18,
-    "weak contrast": 27201,
-    "weak validation": 16
+    "accepted": 375,
+    "complex boundary": 20,
+    "inconsistent width": 4096,
+    "insufficient length": 1513,
+    "obstructed": 162,
+    "overlapping outline": 7,
+    "reserved or no base tint": 579,
+    "small interior": 26189,
+    "small or uniform": 41586,
+    "small validation set": 5081,
+    "uncertain in wider view": 158,
+    "unreliable exposure": 27,
+    "weak contrast": 29414,
+    "weak validation": 114
   }
 }
