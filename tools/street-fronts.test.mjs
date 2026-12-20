@@ -5,7 +5,7 @@ import { createServer } from 'vite'
 
 const read = (file) => JSON.parse(readFileSync('public/world/' + file + '.json'))
 
-test('Carroll, 43rd and San Jose keep the measured projections when approaching on foot', async (t) => {
+test('Surveyed fronts keep their collision and roof profiles when approaching on foot', async (t) => {
   const server = await createServer({
     configFile: false,
     server: { middlewareMode: true, hmr: false, watch: null },
@@ -14,6 +14,7 @@ test('Carroll, 43rd and San Jose keep the measured projections when approaching 
   t.after(() => server.close())
   const { Batch, Elevation, Wall } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { southernFronts } = await server.ssrLoadModule('/src/southernFronts.ts')
   const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
   const bytes = new Uint8Array(readFileSync('public/world/relief.bin'))
   const terrain = new Elevation(
@@ -30,12 +31,16 @@ test('Carroll, 43rd and San Jose keep the measured projections when approaching 
     ['-21_31', '0130235', 106.34],
     ['-21_31', '0127900', 106.91],
     ['-21_31', '0129679', 105.86],
+    ['-5_20', '0008453', 48.65],
+    ['-4_22', '0002912', 22.92],
+    ['-7_19', '0001380', 29.48],
+    ['-3_30', '0008609', 26.1],
   ]) {
     const lot = read(tile).b.find((b) => b.id === id)
     const parts = []
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
-      const build = (item) => streetFronts(b, item, near)
+      const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
       assert.equal(build({ ...lot, p: [[0, 0], ...lot.p.slice(1)] }), undefined)
       const sections = build(lot)
@@ -59,6 +64,18 @@ test('Carroll, 43rd and San Jose keep the measured projections when approaching 
         check(6, 1.5, 1.8, 29.26)
         check(6, 1.5, 5, 33.01)
         check(6, 1.5, 0, lot.base)
+      }
+      if (id === '0008453') {
+        check(2, 1.5, 1, 48.65)
+        check(2, 1.5, 12, 44.1)
+        check(2, 1.5, -1, lot.base)
+      }
+      if (id === '0002912') check(2, 7.66, 15, 22.92)
+      if (id === '0001380') check(7, 9.3, 15, 29.48)
+      if (id === '0008609') {
+        check(0, 3, -0.4, 23.41)
+        check(0, 3, -1, lot.base)
+        check(2, 3, 1, 26.1)
       }
     }
     assert.deepEqual(parts[0], parts[1], id)

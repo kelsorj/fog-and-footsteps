@@ -1,6 +1,6 @@
 # Building comparisons by neighborhood
 
-**112,782 of 176,347 buildings (63.95%)** have a recorded comparison. 63,565 still lack an individual visual check. Street photos show usable detail for 12,256 buildings (6.95%).
+**115,592 of 176,347 buildings (65.55%)** have a recorded comparison. 60,755 still lack an individual visual check. Street photos show usable detail for 12,280 buildings (6.96%).
 
 A comparison records what could be seen. It does not certify that a model is accurate. See the [survey methods and corrections](city-survey.md).
 
@@ -10,14 +10,14 @@ A comparison records what could be seen. It does not certify that a model is acc
 
 | Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 112,782 | 63.95% | 63,565 | 12,256 | 7,826 | 4,430 | 1,469 | 99,057 |
+| Citywide | 176,347 | 115,592 | 65.55% | 60,755 | 12,280 | 7,845 | 4,435 | 1,483 | 101,829 |
 | Bayview Hunters Point | 11,181 | 2,204 | 19.71% | 8,977 | 36 | 30 | 6 | 5 | 2,163 |
-| Bernal Heights | 7,050 | 7,050 | 100.00% | 0 | 20 | 13 | 7 | 1 | 7,029 |
+| Bernal Heights | 7,050 | 7,050 | 100.00% | 0 | 32 | 22 | 10 | 3 | 7,015 |
 | Castro/Upper Market | 4,937 | 434 | 8.79% | 4,503 | 16 | 12 | 4 | 1 | 417 |
 | Chinatown | 1,046 | 1,046 | 100.00% | 0 | 110 | 59 | 51 | 2 | 934 |
-| Excelsior | 10,690 | 2,281 | 21.34% | 8,409 | 33 | 20 | 13 | 2 | 2,246 |
+| Excelsior | 10,690 | 2,285 | 21.38% | 8,405 | 35 | 21 | 14 | 4 | 2,246 |
 | Financial District/South Beach | 1,225 | 1,225 | 100.00% | 0 | 22 | 19 | 3 | 2 | 1,201 |
-| Glen Park | 3,188 | 367 | 11.51% | 2,821 | 12 | 9 | 3 | 1 | 354 |
+| Glen Park | 3,188 | 442 | 13.86% | 2,746 | 15 | 12 | 3 | 2 | 425 |
 | Golden Gate Park | 369 | 369 | 100.00% | 0 | 119 | 82 | 37 | 7 | 243 |
 | Haight Ashbury | 2,991 | 2,991 | 100.00% | 0 | 12 | 8 | 4 | 0 | 2,979 |
 | Hayes Valley | 2,028 | 2,028 | 100.00% | 0 | 61 | 44 | 17 | 6 | 1,961 |
@@ -28,7 +28,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Lincoln Park | 127 | 127 | 100.00% | 0 | 83 | 65 | 18 | 25 | 19 |
 | Lone Mountain/USF | 2,495 | 2,495 | 100.00% | 0 | 201 | 143 | 58 | 1 | 2,293 |
 | Marina | 4,415 | 4,415 | 100.00% | 0 | 19 | 13 | 6 | 2 | 4,394 |
-| McLaren Park | 233 | 233 | 100.00% | 0 | 7 | 7 | 0 | 2 | 224 |
+| McLaren Park | 233 | 233 | 100.00% | 0 | 7 | 7 | 0 | 6 | 220 |
 | Mission | 8,139 | 1,452 | 17.84% | 6,687 | 25 | 17 | 8 | 10 | 1,417 |
 | Mission Bay | 420 | 420 | 100.00% | 0 | 7 | 6 | 1 | 0 | 413 |
 | Nob Hill | 1,792 | 1,792 | 100.00% | 0 | 13 | 9 | 4 | 3 | 1,776 |
@@ -39,8 +39,8 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Outer Richmond | 9,997 | 9,997 | 100.00% | 0 | 1,717 | 1,213 | 504 | 85 | 8,195 |
 | Outside neighborhood polygons | 1,459 | 1,459 | 100.00% | 0 | 7 | 4 | 3 | 4 | 1,448 |
 | Pacific Heights | 3,276 | 3,276 | 100.00% | 0 | 25 | 16 | 9 | 2 | 3,249 |
-| Portola | 4,364 | 925 | 21.20% | 3,439 | 23 | 21 | 2 | 0 | 902 |
-| Potrero Hill | 3,433 | 709 | 20.65% | 2,724 | 14 | 10 | 4 | 0 | 695 |
+| Portola | 4,364 | 929 | 21.29% | 3,435 | 26 | 24 | 2 | 1 | 902 |
+| Potrero Hill | 3,433 | 3,433 | 100.00% | 0 | 17 | 12 | 5 | 1 | 3,415 |
 | Presidio | 807 | 807 | 100.00% | 0 | 262 | 191 | 71 | 100 | 445 |
 | Presidio Heights | 2,219 | 2,219 | 100.00% | 0 | 42 | 32 | 10 | 1 | 2,176 |
 | Russian Hill | 2,433 | 2,433 | 100.00% | 0 | 14 | 11 | 3 | 1 | 2,418 |
@@ -50,11 +50,11 @@ A comparison records what could be seen. It does not certify that a model is acc
 | Tenderloin | 796 | 796 | 100.00% | 0 | 8 | 6 | 2 | 0 | 788 |
 | Treasure Island | 641 | 641 | 100.00% | 0 | 3 | 1 | 2 | 1 | 637 |
 | Twin Peaks | 1,827 | 1,827 | 100.00% | 0 | 33 | 30 | 3 | 1 | 1,793 |
-| Visitacion Valley | 4,584 | 1,093 | 23.84% | 3,491 | 19 | 12 | 7 | 1 | 1,073 |
+| Visitacion Valley | 4,584 | 1,096 | 23.91% | 3,488 | 20 | 13 | 7 | 4 | 1,072 |
 | West of Twin Peaks | 13,757 | 2,353 | 17.10% | 11,404 | 744 | 411 | 333 | 195 | 1,414 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 101,944 buildings have [aerial comparisons](aerial-checks.json), including 2,887 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,162 distinct buildings. They do not increase the coverage count.
+Across the city, 104,754 buildings have [aerial comparisons](aerial-checks.json), including 2,925 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,166 distinct buildings. They do not increase the coverage count.
 
 ## Automated roof screening
 

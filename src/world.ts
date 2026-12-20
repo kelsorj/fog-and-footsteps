@@ -7,6 +7,7 @@ import { griffithGround } from './griffith'
 import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
+import { southernFronts } from './southernFronts'
 import { rankinDrives, rankinRow } from './rankin'
 import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
@@ -621,6 +622,7 @@ function architecture(
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
         streetFronts(batch, item, near) ??
+        southernFronts(batch, item, near, entry.owned) ??
         rankinRow(batch, item, near) ??
         fultonBuilding(batch, item, near, entry.owned) ??
         balboaBuilding(batch, item, near, entry.owned) ??
@@ -1292,6 +1294,9 @@ export class CityWorld {
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' ? trees.map(irvingTree)
               : key === '-31_3' || key === '-32_3' || key === '-33_3' ? trees.map(cabrilloTree)
+              // On Folsom the trunk stands left of the arched window, clear of the entry.
+              : key === '-5_20' ? trees.map(([x, z]): Point =>
+                x === -1168.5 && z === 5003.9 ? [-1168.2, 5000.6] : [x, z])
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
@@ -1299,6 +1304,8 @@ export class CityWorld {
                 santiagoTree(key, x, z) &&
                 !balboaPlanter(x, z) &&
                 riveraTree(x, z) &&
+                // Open driveway to the San Bruno roll-up. Keep the tree at the office.
+                !(x === -568.9 && z === 7514.6) &&
                 (key !== '-24_9' || !judahPalm(x, z)) &&
                 // Check both the raw Carroll planting and its sidewalk relocation.
                 !(x === 413.2 && z === 7751.9) &&
