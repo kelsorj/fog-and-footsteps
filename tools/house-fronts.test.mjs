@@ -384,24 +384,47 @@ test('Eucalyptus garages face real curb openings, including both side streets', 
   )
 })
 
-test('Sylvan has ten pairs and five single garages, each aligned with a lowered curb', () => {
+test('Sylvan keeps the hedge, balcony and gables on successive lots from Ocean', () => {
   const doubles = new Set([
-    '0068535',
-    '0063019',
-    '0069518',
-    '0069522',
-    '0044691',
-    '0068393',
-    '0070394',
-    '0063656',
-    '0062298',
-    '0064750',
+    '0068535', '0063019', '0067700', '0069518', '0069522', '0044691', '0087862',
+    '0068393', '0070394', '0063656', '0062298', '0064750',
   ])
   const singles = new Set(['0090213', '0084830', '0084569', '0084239', '0096648'])
-  checkGarages(-7750, 5500, members('12365000'), 15, (id) => (doubles.has(id) ? 2 : singles.has(id) ? 1 : 0))
-  const rechecked = entries.filter((e) => e.segment === '12365000' && e.recheck?.revision === 'sylvan-1')
-  assert.deepEqual(new Set(rechecked.map((e) => e.id)), new Set([...doubles, ...singles]))
-  for (const e of rechecked) assert.notEqual(e.recheck.model, e.model)
+  checkGarages(-7750, 5500, members('12365000'), 17, (id) => (doubles.has(id) ? 2 : singles.has(id) ? 1 : 0))
+  const block = entries.filter((e) => e.segment === '12365000')
+  const original = block.filter((e) => (e.recheck?.previous ?? e.recheck)?.revision === 'sylvan-1')
+  const aligned = block.filter((e) => e.recheck?.revision === 'sylvan-2')
+  const first = new Set([...doubles, ...singles])
+  first.delete('0067700')
+  first.delete('0087862')
+  assert.deepEqual(new Set(original.map((e) => e.id)), first)
+  assert.deepEqual(new Set(aligned.map((e) => e.id)),
+    new Set([...doubles, ...singles, '0030944', '0023808', '0072248', '0032244', '0080561']))
+  for (const { model, recheck } of aligned) {
+    assert.ok(recheck.registration)
+    assert.notEqual(recheck.model, recheck.alignedBaseline?.model ?? model)
+  }
+  const lots = JSON.parse(readFileSync('public/world/-31_22.json')).b
+  const sequence = lots.filter(({ id }) => doubles.has(id)).filter(({ p }) => p[0][0] < -7690)
+    .sort((a, b) => a.p[0][1] - b.p[0][1])
+  assert.equal(sequence.length, 7)
+  const doors = [0x924639, 0xb49170, 0xe4e0d7, 0xf6f1e3, 0x312e30, 0xeee9e3, 0x647154]
+  for (const [index, { id, p, base, top }] of sequence.entries()) {
+    const fronts = p.flatMap(([x, z], j) => {
+      const [a, b] = p[(j + 1) % p.length]
+      const w = wall(Math.hypot(a - x, b - z), base)
+      w.dx = (a - x) / w.len
+      w.dz = (b - z) / w.len
+      w.yaw = Math.atan2(-w.dz, w.dx)
+      w.pt = (u, h, d = 0) => [x + w.dx * u - w.dz * d, h, z + w.dz * u + w.dx * d]
+      w.b.at = () => base
+      houseFront(w, id, j, base - 2, top, false)
+      return w.faces
+    })
+    const panels = fronts.filter(([kind, c, , , width, height]) =>
+      kind === 'flat' && c === doors[index] && width > 2.6 && height > 2.3)
+    assert.equal(panels.length, 2, id)
+  }
 })
 
 function checkGarages(tileX, tileZ, ids, count, expectedDoors, row = new Map()) {

@@ -36,6 +36,58 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
+  const { sylvanSteps, hasSylvanSteps } = await server.ssrLoadModule('/src/sylvanSteps.ts')
+  const { measuredHeight } = await server.ssrLoadModule('/src/surveyLevels.ts')
+  const flights = read('-31_22').b.filter(({ id }) => hasSylvanSteps(id))
+  assert.equal(flights.length, 9)
+  for (const lot of flights) {
+    const batch = new Batch(terrain, {})
+    const access = { walker: { box: (...args) => args }, colliders: [] }
+    const top = lot.base + measuredHeight(lot)
+    const sides = lot.p.filter((a, edge) => {
+      const b = lot.p[(edge + 1) % lot.p.length]
+      const w = new Wall(batch, ...a, ...b)
+      const changed = new Wall(batch, ...a, b[0] + w.dx, b[1] + w.dz)
+      assert.equal(sylvanSteps(changed, lot.id, edge, lot.base, top, access), false)
+      return sylvanSteps(w, lot.id, edge, lot.base, top, access)
+    })
+    assert.equal(sides.length, 1, lot.id)
+    assert.equal(access.colliders.length, 2, lot.id)
+    const [[x, y, z, width], [rx, ry, rz, span, , slope]] = access.colliders
+    assert.ok(Math.abs(span - width) < 1e-8, lot.id)
+    assert.ok(width > 1 && y > lot.base + 1.9 && y < top - 2, lot.id)
+    assert.ok(slope > 4.1 && ry < y && !contains(lot.p, rx, rz), lot.id)
+    assert.ok(!contains(lot.p, x, z), lot.id)
+  }
+  const { sylvanEnd, sylvanDrives } = await server.ssrLoadModule('/src/sylvanEnds.ts')
+  const ends = new Set(['0072248', '0032244', '0080561', '0030944', '0023808'])
+  const approaches = []
+  for (const z of [5250, 5500]) sylvanDrives(-7750, z, (...args) => approaches.push(args))
+  assert.equal(approaches.length, 6)
+  assert.deepEqual(approaches[0], approaches[1]) // Ocean crosses the seam.
+  for (const lot of read('-31_22').b.filter(({ id }) => ends.has(id))) {
+    const batch = new Batch(terrain, {})
+    const access = { walker: { box: (...args) => args }, colliders: [] }
+    const parts = sylvanEnd(batch, lot, true, access)
+    const far = sylvanEnd(new Batch(terrain, {}), lot, false)
+    assert.deepEqual(far, parts)
+    assert.equal(Math.max(...parts.map(({ top }) => top)), lot.base + measuredHeight(lot))
+    const corner = lot.id === '0030944' || lot.id === '0023808'
+    assert.equal(access.colliders.length, corner ? 2 : 0)
+    for (const [x, y, z] of access.colliders)
+      assert.ok(!parts.some((part) => part.base < y && contains(part.p, x, z)), lot.id)
+    const edge = !corner ? 0 : lot.id === '0030944' ? 1 : 3
+    const w = new Wall(batch, ...lot.p[edge], ...lot.p[(edge + 1) % lot.p.length])
+    const [tx, , tz] = w.pt(!corner ? w.len / 2 : edge === 1 ? 3.48 : 17.6, 0)
+    const paths = approaches.slice(1).filter(([[x, z]]) => Math.hypot(tx - x, tz - z) < 0.02)
+    assert.equal(paths.length, 1, lot.id)
+    const [[x, z], [u, v], width] = paths[0]
+    assert.ok(Math.abs((u - x) * w.dx + (v - z) * w.dz) < 0.03 && (v - z) * w.dx > (u - x) * w.dz)
+    assert.equal(width > 6, corner)
+    assert.equal(sylvanEnd(batch, { ...lot, p: lot.p.slice(1) }, false), undefined)
+    ends.delete(lot.id)
+  }
+  assert.equal(ends.size, 0)
   const { engine24, stationReturn, engineDrives } = await server.ssrLoadModule('/src/fireStations.ts')
   // Stations 11 and 39 front the next tile. The pier drive crosses a tile seam.
   const engineAprons = new Map()

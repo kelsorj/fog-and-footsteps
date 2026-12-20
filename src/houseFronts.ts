@@ -22,6 +22,7 @@ type Front = {
   split?: [edge: number, width: number]
   gables?: boolean
   hip?: boolean
+  hipPitch?: number
   grass?: boolean
   siding?: boolean
   timber?: boolean
@@ -639,7 +640,8 @@ const sylvan: Point[] = [
   [-7690.08, 5637.49],
 ]
 const sylvanFronts = new Map<string, Front>([
-  // West side. Leave the house between the cream and gray pairs open for review.
+  // West side. The middle hedge is on the third pair. The pine stands
+  // between that pair and the white balcony. The split front starts at the gables.
   [
     '0068535',
     {
@@ -648,6 +650,7 @@ const sylvanFronts = new Map<string, Front>([
       drive: 29.6,
       paint: 0xaa5847,
       door: 0x924639,
+      cap: 0x803f35,
       grass: true,
       panels: 'solid',
       skirt: brick,
@@ -667,50 +670,44 @@ const sylvanFronts = new Map<string, Front>([
     },
   ],
   [
+    '0067700',
+    {
+      edge: 2, width: 8.3, drive: 50.9, paint: 0xc3beb5, door: 0xe4e0d7, cap: 0x867f71,
+      grass: true, glass: true, panels: 'frosted',
+    },
+  ],
+  [
     '0069518',
     {
-      edge: 0,
-      width: 7.8,
-      drive: 61.4,
-      paint: 0xc3beb5,
-      door: 0xe4e0d7,
-      grass: true,
-      glass: true,
-      panels: 'frosted',
+      edge: 0, width: 7.8, drive: 61.4, paint: 0xe9e6dc, door: ivory,
+      grass: true, balcony: 'left', panels: 'solid',
     },
   ],
   [
     '0069522',
     {
-      edge: 4,
-      width: 3.8,
-      split: [0, 4.6],
-      drive: 72.4,
-      paint: 0xe9e6dc,
-      door: ivory,
-      grass: true,
-      balcony: 'left',
-      panels: 'solid',
+      edge: 4, width: 3.8, split: [0, 4.6], drive: 72.2, paint: 0xbdbbb9,
+      door: 0x312e30, panels: 'solid', gables: true, rise: 0.98,
     },
   ],
   [
     '0044691',
     {
-      edge: 2,
-      width: 3.9,
-      split: [4, 4],
-      drive: 82.5,
-      paint: 0xbdbbb9,
-      door: 0x312e30,
-      panels: 'solid',
-      gables: true,
-      rise: 0.98,
+      edge: 2, width: 3.9, split: [4, 4], drive: 82.5, paint: 0xd5cdc4,
+      door: 0xeee9e3, panels: 'solid', band: 0x767375, cap: 0x656365,
+    },
+  ],
+  [
+    '0087862',
+    {
+      edge: 4, width: 3.9, split: [0, 4.54], drive: 92.5, paint: 0xcac9b6,
+      door: 0x647154, panels: 'frosted', glass: true, band: 0x697550,
     },
   ],
   // East side. Single garage bays are recessed to the left of the living room.
   [
     '0068393',
-    { edge: 2, width: 8, drive: -28.3, paint: 0xa6afbc, door: 0xadb4bf, grass: true, panels: 'solid' },
+    { edge: 2, width: 8, drive: -28.3, paint: 0xa6afbc, door: 0xadb4bf, cap: 0x545867, grass: true, panels: 'solid' },
   ],
   [
     '0070394',
@@ -765,6 +762,7 @@ const sylvanFronts = new Map<string, Front>([
       drive: -77.9,
       paint: 0xf1f0ed,
       door: 0x424457,
+      cap: 0x494957,
       single: true,
       peak: 'left',
       rise: 1,
@@ -781,6 +779,7 @@ const sylvanFronts = new Map<string, Front>([
       split: [3, 4.8],
       drive: -87.8,
       paint: 0xbac4ba,
+      cap: 0x343538,
       door: ivory,
       single: true,
       glass: true,
@@ -824,9 +823,10 @@ const sylvanFronts = new Map<string, Front>([
       drive: -118.1,
       paint: 0x647193,
       door: 0x83879b,
+      cap: 0x434559,
+      hipPitch: 0.42,
       single: true,
       hip: true,
-      shutter: true,
     },
   ],
 ])
@@ -1089,7 +1089,7 @@ export function houseCuts(x: number, z: number, cut: (a: Point, b: Point, r: num
   }
 }
 
-function paving(w: Wall, u: number, v: number, depth: number, color: number, lift = 0, skew = 0) {
+export function paving(w: Wall, u: number, v: number, depth: number, color: number, lift = 0, skew = 0) {
   // Skew is the change in depth per meter along an angled frontage.
   const end = (a: number) => Math.max(0, depth + (a - w.len / 2) * skew)
   const length = Math.max(end(u), end(v))
@@ -1166,7 +1166,7 @@ function roofForm(w: Wall, f: Front, left: number, width: number, y: number, rig
   const deep = f.hip ? 1.38 : 0
   let rise = f.rise ?? (right ? 1.38 : 1.57)
   if (f.timber) rise = 2.2
-  else if (f.hip) rise = Math.min(width * 0.3, 1.68)
+  else if (f.hip) rise = Math.min(width * (f.hipPitch ?? 0.3), 1.68)
   else if (f.single && right && f.gables) rise = 0.8
   const rafters = f.timber ? 0x562f25 : ivory
   const a = w.pt(left - 0.12, y, front),
@@ -1230,6 +1230,163 @@ function shrub(w: Wall, u: number, out: number, width: number, height: number, c
     width * 0.84,
     w.yaw + 0.52,
   )
+}
+
+// Front rooms on Sylvan step out separately, even over paired drives.
+// Use the same local axes as the windows so the trim follows each setback.
+function sylvanTrim(w: Wall, id: string, right: boolean, x: number, span: number,
+  floor: number, bottom: number, top: number, out: number, width: number, height: number) {
+  const y = bottom + 0.68, left = x - span / 2, middle = y + height / 2
+  const tile = (rise: number, color: number) => {
+    const a = top + 0.04, end = out + 0.45, back = end - 2.35
+    const slope = (u: number, t: number) => w.pt(u, a + rise * t, end - 2.35 * t)
+    w.b.quad('flat', color, slope(left, 0), slope(left + span, 0), slope(left + span, 1), slope(left, 1))
+    for (const u of [left, left + span])
+      w.b.triangle('flat', color, slope(u, 0), slope(u, 1), w.pt(u, a, back))
+    w.ledge(color, x, a + rise / 2, span, rise, 0.06, back)
+    for (let k = 0; k <= 20; k++) {
+      const u = left + span * k / 20
+      w.b.rod(color + 0x0b0704, slope(u, 0), slope(u, 1), 0.083)
+    }
+  }
+  const shutters = (color: number) => {
+    for (const s of [-1, 1]) {
+      const u = x + s * (width / 2 + 0.23)
+      w.ledge(color, u, middle, 0.43, height, 0.06, out + 0.05)
+      for (let j = 1; j < 13; j++)
+        w.ledge(ivory, u, y + j * height / 13, 0.42, 0.055, 0.075, out + 0.09)
+    }
+  }
+  const divides = (count: number) => {
+    for (let j = 1; j < count; j++)
+      w.ledge(ivory, x - width / 2 + width * j / count, middle, 0.032, height, 0.045, out + 0.085)
+  }
+  const belt = floor + 2.68
+  if (id === '0068535') {
+    tile(0.52, 0x793e33)
+    if (right) {
+      for (let k = 0; k < 15; k++)
+        w.ledge(0x8e4539, x, belt + 0.12 + k * 0.18, span, 0.025, 0.035, out + 0.03)
+      w.ledge(0xd48b72, x, y - 0.12, width + 0.32, 0.16, 0.52, out + 0.23)
+    }
+  } else if (id === '0063019') {
+    shutters(0x584e46)
+    divides(4)
+    for (let k = 0; k < 5; k++)
+      w.ledge(0x957457, x, belt + 0.135 * k, span, 0.018, 0.04, out + 0.19)
+    for (const s of [-1, 1])
+      w.ledge(0xf0dfcc, x + s * (span / 2 - 0.09), middle, 0.14, height + 0.8, 0.13, out + 0.07)
+  } else if (id === '0067700' || id === '0069518') {
+    tile(id === '0067700' ? 0.69 : 1.08, id === '0067700' ? 0x63564c : 0x803d34)
+    if (!right && id === '0067700') shutters(0x8d887e)
+    if (!right && id === '0069518') {
+      w.ledge(ivory, x, belt - 0.03, span + 0.12, 0.27, 1.35, 0.56)
+      for (const h of [0.13, 0.53, 0.99]) w.ledge(ivory, x, belt + h, span, 0.077, 0.081, 1.16)
+      for (const s of [-1, 1]) w.ledge(ivory, x + s * (span / 2 - 0.13), (top + belt) / 2, 0.16, top - belt, 0.23, 1.09)
+      for (let k = -8; k <= 8; k++) w.ledge(ivory, x + k * 0.18, belt + 0.49, 0.054, 0.93, 0.055, 1.16)
+    }
+  } else if (id === '0063656' || id === '0069522') {
+    if (right === (id === '0069522')) {
+      w.ledge(ivory, x, top + 0.38, 0.51, 0.54, 0.15, 0.61)
+      for (let k = 0; k < 4; k++)
+        w.ledge(0x72675d, x, top + 0.22 + k * 0.1, 0.33, 0.043, 0.06, 0.7)
+    }
+    w.ledge(ivory, x, belt, span, 0.12, 0.84, 0.35)
+    for (const s of [-1, 1]) w.ledge(coal, x + s * (span / 2 - 0.27), belt - 0.33, 0.095, 0.21, 0.13, 0.12)
+  } else if (id === '0044691' || id === '0087862') {
+    const gray = id === '0044691'
+    tile(gray ? 1.8 : 0.63, gray ? 0x595454 : 0x7e7565)
+    divides(4)
+    for (let k = 0; k < 8; k++)
+      w.ledge(gray ? 0x686568 : 0x596444, left + 0.22 + k * span / 8, belt + 0.27, 0.025, 0.68, 0.05, out + 0.18)
+    if (gray && right) {
+      w.ledge(0xcbbfb2, span - 0.19, top + 0.16, 0.69, 4.78, 0.94, -1.91)
+      w.ledge(0x6d453c, span - 0.19, top + 2.56, 0.79, 0.14, 1.04, -1.91)
+      shrub(w, 0.15, 1.04, 1.35, 2.28)
+      for (let k = 0; k < 5; k++) shrub(w, span - 0.14, 0.62 + k * 0.79, 0.88, 0.87)
+    }
+    if (!gray && !right) {
+      w.ledge(brick, 0.14, floor + 0.48, 0.57, 1.04, 0.69, 0.57)
+      for (let j = 0; j < 8; j++)
+        w.ledge(0xbf8a7d, 0.14, floor + 0.12 * j, 0.58, 0.016, 0.7, 0.57)
+    }
+  } else if (id === '0068393') {
+    tile(0.7, 0x505361)
+    w.ledge(ivory, x, belt - 0.04, span, 0.14, 0.77, 0.36)
+    for (const s of [-1, 1]) {
+      w.ledge(ivory, x + s * (span / 2 - 0.05), (top + belt) / 2, 0.092, top - belt, 0.22, out + 0.04)
+      w.ledge(coal, x + s * 1.01, floor + 0.28, 0.41, 0.14, 0.04, 0.1)
+    }
+    divides(4)
+    for (let j = 1; j < 7; j++)
+      w.ledge(ivory, x, y + j * height / 7, width, 0.021, 0.04, out + 0.09)
+  } else if (id === '0070394') {
+    if (right) {
+      tile(1.27, 0x7d403b)
+      for (const s of [-1, 1]) for (let j = 0; j < 4; j++)
+        w.ledge(0xcf7370, x + s * (span / 2 - 0.24), y - 0.07 + 0.57 * j, 0.29, 0.26, 0.065, out + 0.07)
+    }
+    divides(12)
+    w.ledge(0xad4336, x, floor + 1.54, 0.39, 0.16, 0.03, 0.09)
+  } else if (id === '0062298') {
+    // Horizontal blue siding turns onto the return over both garages.
+    w.ledge(0x4b7390, x, belt + 0.31, span, 0.94, 0.53, out + 0.24)
+    for (let k = 0; k <= 4; k++)
+      w.ledge(0x7694a6, left + k * span / 4, belt + 0.31, 0.06, 0.94, 0.06, out + 0.53)
+    for (let k = 0; k < 5; k++)
+      w.ledge(0x345166, x, belt - 0.12 + k * 0.19, span, 0.017, 0.04, out + 0.52)
+    for (let k = -1; k <= 1; k++) for (let row = 0; row < 4; row++) {
+      if (row === 2) continue
+      const u = x + k * 0.98, h = floor + 0.31 + row * 0.6
+      w.ledge(0xebe4d6, u, h, 0.75, 0.34, 0.032, 0.09)
+      for (const s of [-1, 1]) w.b.rod(coal, w.pt(u, h + 0.07, 0.12), w.pt(u + s * 0.32, h - 0.06, 0.12), 0.032)
+    }
+    divides(4)
+  } else if (id === '0064750') {
+    if (right) shutters(0x756b5e)
+    else divides(4)
+    w.ledge(ivory, x, belt - 0.08, span, 0.12, 0.6, out + 0.17)
+  } else if (id === '0090213') {
+    if (right) {
+      for (let k = 0; k < 9; k++) {
+        const h = floor + 0.22 * k
+        w.ledge(0xe6ad94, x, h, span, 0.018, 0.02, 0.033)
+        for (let j = 0; j < 6; j++)
+          w.ledge(0xe6ad94, left + (j + 0.25 + k % 2 * 0.5) * span / 6, h + 0.11, 0.019, 0.22, 0.024, 0.033)
+      }
+      w.ledge(0x486135, x, bottom + 0.12, width, 0.3, 0.53, 0.31)
+    }
+    for (const side of [-1, 1]) w.ledge(0x655a56, x + side * (width / 2 + 0.06), middle, 0.15, height + 0.2, 0.23, out + 0.07)
+    w.ledge(coal, x, y - 0.06, width + 0.26, 0.12, 0.34, out + 0.11)
+  } else if (id === '0084830') {
+    if (right) {
+      w.face('flat', 0x915447, 0, floor - 0.12, span, 0.9, 0.06)
+      for (let j = 0; j < 12; j++)
+        w.ledge(0x394844, left + (j + 0.5) * span / 12, (floor + top + 0.8) / 2, 0.032, top - floor - 0.8, out + 0.09, out / 2)
+    } else w.ledge(0x3a4545, x, belt + 0.33, span, 0.14, 0.09, out + 0.08)
+  } else if (id === '0084569') {
+    w.ledge(ivory, x, y - 0.16, width + 0.36, 0.18, 0.43, out + 0.19)
+    if (right) w.ledge(0x27412c, x, floor + 0.73, 2.78, 1.45, 1.13, 1.06)
+    else for (let k = 0; k < 16; k++)
+      w.ledge(0xc2b29c, left + (k + 0.5) * span / 16, (belt + top) / 2, 0.02, top - belt, 0.03, out + 0.012)
+  } else if (id === '0084239') {
+    if (!right) tile(0.58, 0x6f433f)
+    else {
+      w.ledge(0x49542d, x, floor + 0.55, 3.65, 1.18, 1.17, 1.17)
+      w.ledge(0x606f39, x, floor + 1.37, 2.64, 0.67, 0.96, 0.94)
+    }
+  } else if (id === '0096648' && right) {
+    for (const s of [-1, 1]) {
+      const u = x + s * (span / 2 - 0.33)
+      w.ledge(0x96a1bb, u, middle, 0.67, height + 1.03, 0.12, out + 0.08)
+      for (let j = 0; j <= 5; j++) w.ledge(coal, u, y - 0.27 + j * 0.52, 0.68, 0.034, 0.08, out + 0.14)
+    }
+    for (let k = 0; k < 6; k++) {
+      const u = x - 1.45 + k * 0.48
+      for (const s of [0, 1])
+        w.b.rod(coal, w.pt(u, bottom + 0.56 * s, 0.43), w.pt(u + 0.48, bottom + 0.56 * (1 - s), 0.43), 0.041)
+    }
+  }
 }
 
 // Leave any independently mapped elevations in place. Narrow passages
@@ -1608,12 +1765,25 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     // A changed outline may put the old edge index on a side wall.
     // Never extend its driveway along the street or into the building.
     if (angled && Math.sign(f.drive) * cosine > -0.8) return false
-    const depth = Math.max(0, setback - 7.5) / Math.abs(cosine)
+    const depth = Math.max(0, setback - (angledRoad === sylvan ? 6.44 : 7.5)) / Math.abs(cosine)
     const skew = angled ? (w.dx * line.dz - w.dz * line.dx) / cosine : 0
     const strip = (a: number, b: number, color: number, lift = 0) => paving(w, a, b, depth, color, lift, skew)
     const singleRight = f.single && right !== !!f.rightGarage
     const grass = singleRight || (f.single && !split)
     strip(0, width, grass ? 0x809451 : 0xc4b4a3)
+    // The single drives run on the recessed half. Carry the lawn out
+    // beside them and keep the concrete walk at the side stairs.
+    if (angledRoad === sylvan && f.single && !right) {
+      strip(-1.24, 0.22, 0x738544, 0.017)
+      strip(-1.29, -0.48, 0xc3b39e, 0.028)
+    }
+    if (angledRoad === sylvan && split && !f.single) {
+      strip(right ? 0 : width - 0.32, right ? 0.32 : width, id === '0069522' ? 0x725240 : 0x788746, 0.015)
+    }
+    if (id === '0069518') strip(-1.7, 0.4, 0x748644, 0.014)
+    if (id === '0087862' && !right) {
+      strip(-0.88, 0.36, 0x778849, 0.02)
+    }
     if (f.single && !split) {
       const u = f.rightGarage ? width * 0.51 : 0.24
       strip(u, u + width * 0.46, f.apron ?? 0xd2beaa, 0.018)
@@ -1642,14 +1812,37 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
   if (id === '0093322' || id === '0090762' || id === '0092045' || id === '0095772') {
     for (const u of [0.32, width / 2, width - 0.32]) shrub(w, u, 0.86, 0.81, id === '0090762' ? 1.56 : 1.03)
   }
-  if (id === '0069518') for (const u of [0.14, width / 2, width - 0.14]) shrub(w, u, 1.05, 1.4, 2.85)
+  if (id === '0067700') {
+    for (const u of [0.1, width - 0.1]) shrub(w, u, 1.05, 1.47, 2.94, 0x2d4129)
+    shrub(w, width / 2, 1.28, 1.78, 3.49, 0x3f572d)
+  }
+  if (id === '0069518') {
+    const u = width + 0.87
+    const [x, , z] = w.pt(u, 0, 2.1)
+    const y = w.b.at(x, z)
+    w.ledge(0x62493a, u, y + 2.73, 0.22, 5.47, 0.22, 2.1)
+    for (let k = 0; k < 7; k++) {
+      const size = 2.15 - k * 0.24
+      w.b.solid('crown', k % 2 ? 0x293e24 : 0x354827, x, y + 1.4 + k * 0.81, z, size, 1.89, size, k)
+      for (let j = 0; j < 5; j++) {
+        const at = k + j * 1.257
+        w.b.solid('crown', 0x334d2c, x + Math.cos(at) * size * 0.44, y + 1.33 + k * 0.81,
+          z + Math.sin(at) * size * 0.44, size * 0.58, 0.73, size * 0.57, at)
+      }
+    }
+  }
+  if (id === '0084830' && right) {
+    for (let k = 0; k < 6; k++) shrub(w, 2.32 + 0.32 * Math.sin(1.9 * k), 1.35 + 0.24 * Math.cos(1.9 * k), 0.41, 0.43 + k * 0.06, k % 2 ? 0x927784 : 0x697444)
+  }
+  if (id === '0068393') shrub(w, width - 0.01, 1.15, 1.55, 1.57)
+  if (id === '0062298') w.ledge(f.paint, 0.42, top + 0.26, 0.62, 1.31, 0.83, -1.14)
   if (id === '0063656' || id === '0070394') shrub(w, width / 2, 1.04, 0.74, 0.88)
   // On split walls the center of each wall is a garage opening.
-  if (id === '0044691' && right) shrub(w, 0.03, 1.04, 0.74, 0.88)
-  if (id === '0069522' && right) shrub(w, 0.06, 0.8, 0.66, 1.45)
-  if (right && sylvanFronts.has(id) && f.single)
+  if (id === '0069522' && right) shrub(w, 0.03, 1.04, 0.74, 0.88)
+  if (id === '0069518') shrub(w, width / 2, 0.8, 0.66, 1.45)
+  if (right && sylvanFronts.has(id) && f.single && id !== '0096648')
     for (const u of [0.68, width - 0.68]) shrub(w, u, 0.82, 0.97, 1.18)
-  if ((id === '0090213' && right) || (id === '0044691' && right) || id === '0068393') {
+  if ((id === '0069522' && right) || id === '0068393') {
     const u = right ? width - 0.48 : 0.44
     w.ledge(f.paint, u, top + 0.46, 0.82, 1.38, 0.81, -1.48)
     w.ledge(coal, u, top + 1.19, 0.93, 0.1, 0.92, -1.48)
@@ -1719,6 +1912,7 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     const projects = !(split && onSylvan) && second === raisedRight
     const outset = ledge ? 0.08 : projects ? 0.33 : 0.14
     const bottom = singleBay && !f.basement ? floor + 1.98 : belt
+    const facePaint = id === '0084830' && second ? 0x4e5e59 : f.paint
     if (singleBay && f.basement) windows(w, center, floor + 1.24, 1.68, 0.84, 0.1)
     if (f.basement && !singleBay && f.paint !== coal)
       w.face('flat', 0xe8dcc7, half * i, base, half, belt - base, 0.014)
@@ -1732,7 +1926,7 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     if (!singleBay) garage(w, f, center, Math.min(2.98, half - 0.68), belt)
     const shingles = id === '0064750' && !second
     w.ledge(
-      shingles ? 0xac9984 : f.inset && !second ? 0x654743 : id === '0088347' && second ? 0x858766 : f.paint,
+      shingles ? 0xac9984 : f.inset && !second ? 0x654743 : id === '0088347' && second ? 0x858766 : facePaint,
       half * (i + 0.5),
       (bottom + top) / 2,
       half,
@@ -1740,7 +1934,7 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
       outset,
       0.5 * outset,
     )
-    if (f.band) {
+    if (f.band && id !== '0062298') {
       w.ledge(f.band, half * (i + 0.5), belt + 0.3, half, 0.68, 0.18, outset + 0.07)
       for (let k = 0; k < 4; k++)
         w.ledge(f.band, half * (i + 0.5), belt + k * 0.16, half, 0.03, 0.06, outset + 0.17)
@@ -1757,21 +1951,25 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     } else if (f.siding || shingles)
       for (let y = bottom + 0.07; y < top - 0.1; y += 0.2)
         w.face('flat', 0x656463, half * i, y, half, 0.019, outset + 0.013)
-    const windowHeight = singleBay ? 1.96 : Math.min(1.67, (top - bottom) * 0.61)
+    const windowHeight = singleBay ? (onSylvan ? Math.min(1.96, top - bottom - 0.87) : 1.96) : Math.min(1.67, (top - bottom) * 0.61)
+    const narrow = (id === '0064750' && second) || (id === '0067700' && !second) || id === '0063019' ||
+      (!second && (id === '0090213' || id === '0096648' || id === '0084239' || id === '0084569' || id === '0068535'))
+    const windowWidth = narrow ? 1.98 : Math.min(2.9, half * 0.73)
     windows(
       w,
       center,
       bottom + 0.68,
-      Math.min(2.9, half * 0.73),
+      windowWidth,
       windowHeight,
       outset + 0.034,
-      f.paint === 0x39363b || id === '0056829' || f.timber,
+      f.paint === 0x39363b || id === '0056829' || id === '0090213' || f.timber,
     )
+    if (onSylvan) sylvanTrim(w, id, second, half * (i + 0.5), half, floor, bottom, top, outset, windowWidth, windowHeight)
     const eave =
       top +
       (id === '0039992' && second
         ? 1.12
-        : !f.hip && !f.gables && (onSylvan ? projects : second && f.drive < 0)
+        : !f.hip && !f.gables && (onSylvan ? projects && id !== '0070394' && id !== '0068393' : second && f.drive < 0)
           ? 0.21
           : 0)
     w.ledge(f.cap ?? trim, half * (i + 0.5), eave, half + 0.11, 0.16, 0.8 + outset, outset * 0.6)
@@ -1780,7 +1978,11 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
       else w.face('flat', f.paint, i * half, top, half, eave - top, outset)
     }
     if (f.gables || f.peak === (second ? 'right' : 'left'))
-      roofForm(w, { ...f, hip: false }, i * half, half, eave, second)
+      roofForm(w, { ...f, hip: id === '0090213' }, i * half, half, eave, second, onSylvan ? 0.58 : 0.28)
+    if (id === '0090213' && right) {
+      w.ledge(f.paint, width - 0.44, top + 0.65, 0.88, 1.73, 0.86, -2.36)
+      w.ledge(coal, width - 0.44, top + 1.55, 0.99, 0.13, 1, -2.36)
+    }
     if (id === '0036231' || id === '0084815') {
       if (second)
         for (let k = 0; k < 3; k++)
@@ -1798,7 +2000,7 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
       w.face('flat', 0xa26a4c, 0, floor - 0.12, half, 0.92, 0.063)
       for (const k of [0.17, 0.5, 0.83]) w.ledge(trim, half * k, floor + 1.29, 0.15, 1.28, 0.17, 0.15)
     }
-    if (ledge) {
+    if (ledge && id !== '0069518') {
       w.ledge(trim, center, belt, 3.24, 0.16, 0.9, 0.45)
       for (const u of [-1.54, 0, 1.54]) w.ledge(trim, center + u, belt + 0.47, 0.058, 0.92, 0.06, 0.81)
       for (const h of [0.24, 0.76, 0.94]) w.ledge(trim, center, belt + h, 3.13, 0.046, 0.055, 0.82)

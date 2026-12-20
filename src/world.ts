@@ -162,6 +162,8 @@ import { urbanTrees } from './trees'
 import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
+import { sylvanDrives, sylvanEnd } from './sylvanEnds'
+import { hasSylvanSteps, sylvanSteps } from './sylvanSteps'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
@@ -378,6 +380,7 @@ function groundTexture(
   }
   if (garageDrives) garageDrives(block.b, paintDrive)
   engineDrives(x, z, paintDrive)
+  sylvanDrives(x, z, paintDrive)
   if (x === -6750 && z === 2000) pharmacyLot(g)
   if (x === -6500 && (z === 1750 || z === 2000)) nineteenthPaving(g)
   if (z === 1250 && (x === -1750 || x === -3000)) fultonGround(g, x === -1750)
@@ -652,6 +655,8 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        sylvanEnd(batch, item, near,
+          near && (id === '0030944' || id === '0023808') ? { walker: world, colliders: entry.colliders } : undefined) ??
         hillHome(batch, item, near) ?? balconyHome(batch, item, near) ??
         baconCornerHome(batch, item, near) ??
         southHome(batch, item, near) ??
@@ -853,6 +858,8 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
+    if (near && !mapped && hasSylvanSteps(id) &&
+      sylvanSteps(w, id, i, base, top, { walker: world, colliders: entry.colliders })) continue
     if (near && houseFront(w, id, i, base, top, !!mapped)) continue
     if (stationFront(w, id, i, base, top, entry.owned, near)) continue
     if (!mapped && stationReturn(w, item, i, base, top)) continue
@@ -1346,6 +1353,10 @@ export class CityWorld {
               // On Folsom the trunk stands left of the arched window, clear of the entry.
               : key === '-5_20' ? trees.map(([x, z]): Point =>
                 x === -1168.5 && z === 5003.9 ? [-1168.2, 5000.6] : [x, z])
+              // The relocated survey trunk landed against the Eucalyptus stair.
+              // Keep it in the planting strip on the low wing instead.
+              : key === '-31_22' ? trees.map(([x, z]): Point =>
+                x === -7667.6 && z === 5629.4 ? [-7676.57, 5631.65] : [x, z])
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
@@ -1512,6 +1523,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        sylvanDrives(x, z, (at, curb, width) => cut(at, curb, width / 2))
         engineDrives(x, z, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -2250 && z === 7250 || x === -1500 && (z === 7500 || z === 7750)) {
           const drives = x === -1500 ? universityDrives : harvardDrives
