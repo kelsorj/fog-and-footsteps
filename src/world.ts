@@ -163,7 +163,8 @@ import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
-import { hasSylvanSteps, sylvanSteps } from './sylvanSteps'
+import { eucalyptusPorch, springfieldHouse } from './eucalyptus'
+import { hasSideSteps, sideSteps } from './sideSteps'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
@@ -656,6 +657,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        springfieldHouse(batch, item, near) ??
         sylvanEnd(batch, item, near,
           near && (id === '0030944' || id === '0023808') ? { walker: world, colliders: entry.colliders } : undefined) ??
         hillHome(batch, item, near) ?? balconyHome(batch, item, near) ??
@@ -859,9 +861,17 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
-    if (near && !mapped && hasSylvanSteps(id) &&
-      sylvanSteps(w, id, i, base, top, { walker: world, colliders: entry.colliders })) continue
-    if (near && houseFront(w, id, i, base, top, !!mapped)) continue
+    if (near && !mapped && id === '0021146' && i === 6 &&
+      eucalyptusPorch(w, base, top, { walker: world, colliders: entry.colliders })) continue
+    if (near && !mapped && hasSideSteps(id) &&
+      sideSteps(w, id, i, base, top, { walker: world, colliders: entry.colliders })) continue
+    if (near && houseFront(w, id, i, base, top, !!mapped)) {
+      if (id === '0016964' && i === 7 && Math.abs(w.len - 9.38) < 0.12) {
+        const [x, , z] = w.pt(4.93, 0, 1.02)
+        entry.colliders.push(world.box(x, batch.at(x, z) + 1.17, z, 8.12, 2.93, 1.59, w.yaw))
+      }
+      continue
+    }
     if (stationFront(w, id, i, base, top, entry.owned, near)) continue
     if (!mapped && stationReturn(w, item, i, base, top)) continue
     if ((id === '0000005' || id === '0000010') && pierFront(w, id, i, base, top, entry.owned, p)) continue

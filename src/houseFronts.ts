@@ -438,6 +438,8 @@ const eucalyptusFronts = new Map<string, Front>([
       drive: -110.4,
       paint: 0xc7b299,
       door: 0xe2d4bb,
+      glass: true,
+      panels: 'frosted',
       vertical: true,
       siding: true,
       grass: true,
@@ -451,6 +453,7 @@ const eucalyptusFronts = new Map<string, Front>([
       drive: -120.8,
       paint: 0xc3c5c6,
       door: 0xf1f0ee,
+      glass: true,
       panels: 'frosted',
       grass: true,
       slats: true,
@@ -473,7 +476,7 @@ const eucalyptusFronts = new Map<string, Front>([
   // South row. The outlines step in and out around projecting living rooms.
   [
     '0074524',
-    { edge: 4, width: 6, split: [0, 3.4], drive: 48.7, paint: 0xf2e1be, door: 0xd6bc87, hip: true },
+    { edge: 4, width: 6, split: [0, 3.4], drive: 48.7, paint: 0xf2e1be, door: 0xd6bc87, balcony: 'right', hip: true },
   ],
   [
     '0092045',
@@ -498,7 +501,6 @@ const eucalyptusFronts = new Map<string, Front>([
       paint: 0xd0bc9d,
       door: 0xb39e84,
       single: true,
-      peak: 'right',
       basement: true,
     },
   ],
@@ -511,6 +513,9 @@ const eucalyptusFronts = new Map<string, Front>([
       drive: 79.6,
       paint: 0xe2d7c0,
       door: ivory,
+      panels: 'frosted',
+      glass: true,
+      hipPitch: 0.45,
       hip: true,
       balcony: 'right',
       grass: true,
@@ -539,6 +544,7 @@ const eucalyptusFronts = new Map<string, Front>([
       drive: 99.6,
       paint: 0xe2d8c7,
       door: ivory,
+      panels: 'frosted',
       glass: true,
       grass: true,
     },
@@ -552,9 +558,9 @@ const eucalyptusFronts = new Map<string, Front>([
       drive: 109.6,
       paint: 0xbdbfc4,
       door: ivory,
+      panels: 'frosted',
       glass: true,
       balcony: 'right',
-      hip: true,
     },
   ],
   [
@@ -579,6 +585,7 @@ const eucalyptusFronts = new Map<string, Front>([
       drive: 124.6,
       paint: 0xe9d9b8,
       door: ivory,
+      panels: 'solid',
       single: true,
       rightGarage: true,
       siding: true,
@@ -609,6 +616,7 @@ const eucalyptusFronts = new Map<string, Front>([
       drive: 145.2,
       paint: 0xfaf8f4,
       door: ivory,
+      panels: 'solid',
       single: true,
       rightGarage: true,
       hip: true,
@@ -624,8 +632,7 @@ const eucalyptusFronts = new Map<string, Front>([
       split: [2, 3.3],
       drive: 158.2,
       paint: 0xc6b28e,
-      door: 0xae986f,
-      shutter: true,
+      door: 0xae986f, panels: 'solid',
       hip: true,
       grass: true,
     },
@@ -1232,6 +1239,161 @@ function shrub(w: Wall, u: number, out: number, width: number, height: number, c
   )
 }
 
+// The two rows along Eucalyptus have similar paired garages but different
+// bay outlines, siding, garage panels and landscaping on nearly every lot.
+function eucalyptusTrim(w: Wall, id: string, right: boolean, u: number, span: number,
+  floor: number, top: number, out: number, windowWidth: number) {
+  const belt = floor + 2.68
+  const left = u - span / 2
+  const lintel = (paint: number, y: number, h: number) =>
+    w.ledge(paint, u, y, span, h, 0.12, out + 0.075)
+  const chimney = (x: number, paint = ivory) => {
+    w.ledge(paint, x, top + 0.37, 0.67, 1.35, 0.84, -1.79)
+    w.ledge(0x574e47, x, top + 1.07, 0.78, 0.12, 0.97, -1.79)
+    w.ledge(0x473c36, x, top + 1.21, 0.31, 0.23, 0.34, -1.79)
+  }
+  const grille = (rows: number, columns: number, paint: number, low = belt + 0.68, height = 1.6) => {
+    for (let i = 1; i < columns; i++)
+      w.ledge(paint, u + windowWidth * (i / columns - 0.5), low + height / 2, 0.033, height, 0.04, out + 0.096)
+    for (let i = 1; i < rows; i++)
+      w.ledge(paint, u, low + height * i / rows, windowWidth, 0.033, 0.04, out + 0.096)
+  }
+  if (id === '0090355' || id === '0096374') {
+    grille(8, 4, 0xc4c1b5)
+    const paint = id === '0090355' ? 0x99634f : 0x9e5642
+    const x = right ? left + span - 0.09 : left + 0.09
+    w.ledge(paint, x, floor + 0.08, 0.29, 0.45, 2.43, 1.21)
+    shrub(w, x, 1.67, 0.58, 0.45, 0x804037)
+    if (id === '0096374') {
+      lintel(0xc9b798, belt + 0.27, 0.78)
+      for (let k = 0; k < 5; k++) lintel(0xe4d8c3, belt + k * 0.15, 0.038)
+      for (let i = 0.12; i < span; i += 0.87)
+        w.ledge(0xb3a185, left + i, belt + 0.27, 0.061, 0.82, 0.17, out + 0.09)
+    }
+  }
+  if (id === '0089034' || id === '0090762' || id === '0095772') {
+    if (right) chimney(w.len - 0.36)
+    if (id === '0090762' || id === '0095772') {
+      const x = left + 0.19
+      w.b.post(0x614933, ...w.pt(x, floor, 1.31), 1.7, 0.11)
+      for (const h of [0.54, 1.18, 1.81])
+        w.b.solid('crown', 0x314422, ...w.pt(x, floor + h, 1.31), 0.91, 0.71, 0.94)
+    }
+    lintel(id === '0089034' ? 0x746f68 : 0x876f57, top + (right ? 0.15 : -0.05), 0.105)
+    if (id === '0089034') {
+      for (const dir of [-1, 1]) {
+        const x = u + dir * 0.34
+        for (let j = -2; j <= 2; j++)
+          w.b.rod(ivory, w.pt(x, floor + 1.87, 0.09), w.pt(x + 0.29 * j, floor + 2.31, 0.09), 0.037)
+      }
+      if (right) for (const d of [-0.27, 0.27])
+        w.ledge(ivory, u + d, belt + 0.17, 0.13, 0.47, 0.08, out + 0.17)
+    } else if (id === '0095772') {
+      lintel(ivory, belt, 0.11)
+      if (right) for (let j = 0; j < 13; j++)
+        w.face('flat', 0x938270, left, belt + 0.22 * j, span, 0.022, out + 0.012)
+    } else grille(3, 5, 0xe2e1d9)
+  }
+  if (id === '0093322') {
+    for (const x of [left + 0.12, left + span - 0.12])
+      for (let j = 0; j < 9; j++) w.face('flat', 0xd8b19a, x + (j % 2 ? -0.071 : 0.048), floor + 0.26 * j, 0.018, 0.13, 0.026)
+    grille(4, 4, 0x9eafa0)
+    lintel(0x375e3f, top + (right ? 0.19 : -0.02), 0.16)
+    if (right) chimney(left + 0.7)
+  }
+  if (id === '0092045') {
+    for (let j = 0; j < 16; j++)
+      w.ledge(0x74534a, u, floor + 0.08 + 0.14 * j, 2.96, 0.039, 0.034, 0.092)
+    if (right) {
+      lintel(0x665048, belt + 0.56, 0.93)
+      for (const dir of [-1, 1]) for (let j = 0; j < 7; j++) {
+        const x = u + dir * 1.19, y = belt + 0.79 + j * 0.193
+        w.b.rod(0x453638, w.pt(x - 0.2, y, out + 0.14), w.pt(x + 0.2, y + 0.29, out + 0.14), 0.043)
+      }
+    } else chimney(0.38)
+  }
+  if (id === '0074524' || id === '0094952') {
+    if (right) {
+      if (id === '0094952') {
+        // The balcony is reached by taller glazed doors with lattice shutters.
+        windows(w, u, belt + 0.06, 1.82, 2.27, out + 0.16)
+        for (const sign of [-1, 1]) {
+          const x = u + sign * 1.12
+          w.ledge(ivory, x, belt + 1.21, 0.39, 2.4, 0.07, out + 0.19)
+          for (let j = 0; j < 6; j++) for (const k of [-1, 1]) {
+            const y = belt + 0.21 + j * 0.38
+            w.b.rod(0xa8a399, w.pt(x - 0.16, y + k * 0.16, out + 0.24), w.pt(x + 0.16, y - k * 0.16, out + 0.24), 0.03)
+          }
+        }
+      }
+      for (let i = -4; i <= 4; i++) {
+        const pos = u + i * 0.31
+        w.b.rod(0x564e4c, w.pt(pos - 0.14, belt + 0.17, 0.85), w.pt(pos + 0.14, belt + 0.87, 0.85), 0.034)
+      }
+    } else if (id === '0094952') {
+      const cap = 0xd7cab2
+      w.ledge(cap, u, top + 0.21, 1.87, 0.53, 0.3, 0.2)
+      w.b.triangle('flat', cap, w.pt(u - 0.97, top + 0.47, 0.36), w.pt(u + 0.97, top + 0.47, 0.36), w.pt(u, top + 1.02, 0.36))
+      for (const sign of [-1, 1]) for (let k = 0; k < 5; k++)
+        w.ledge(cap, u + sign * 1.78, belt + 0.28 + k * 0.59, 0.32, 0.39, 0.09, out + 0.05)
+    }
+    const x = right ? left + 0.01 : left + 0.19
+    shrub(w, x, 1.16, right ? 0.79 : 0.83, id === '0094952' ? 1.95 : 0.79)
+  }
+  if (id === '0090053') {
+    if (!right) {
+      for (let h = 0; h <= 4; h++) lintel(0x967e69, belt + h * 0.14, 0.045)
+      chimney(0.73, 0xcbb396)
+    } else {
+      for (let k = 0; k < 4; k++) shrub(w, left + 0.58 + k * 0.9, 1.06, 0.76, 0.54)
+    }
+  }
+  if (id === '0099665') {
+    for (let j = 0; j < 14; j++) w.ledge(0x235445, u, floor + 0.14 + 0.16 * j, 2.87, 0.023, 0.026, 0.087)
+    if (!right) w.ledge(0x5c5b58, u, top + 0.38, 0.26, 0.44, 0.08, 0.42)
+    for (let j = -7; j <= 7; j++) w.ledge(0xd8d6d1, u + j * 0.22, top - 0.15, 0.026, 0.44, 0.038, out + 0.02)
+  }
+  if (id === '0093644') {
+    grille(7, 4, 0xc1c6c6)
+    if (right) {
+      for (const x of [0.16, span - 0.16]) w.ledge(ivory, x, (belt + top) / 2, 0.12, top - belt, 0.13, 0.82)
+      for (let i = -6; i <= 6; i++) w.ledge(ivory, u + i * 0.22, belt + 0.49, 0.03, 0.89, 0.043, 0.84)
+    } else {
+      chimney(0.37)
+      shrub(w, 0.27, 1.26, 0.75, 0.51)
+    }
+  }
+  if (id === '0092001' && !right) {
+    grille(3, 4, ivory, floor + 2.66, 1.93)
+    for (let j = 0; j < 6; j++) shrub(w, 0.26 + j * 0.74, 2.18, 0.92, 0.48, 0x405924)
+  }
+  if (id === '0084042') {
+    if (!right) grille(3, 3, ivory, floor + 2.66, 2.04)
+    else w.ledge(ivory, u, belt - 0.05, span + 0.23, 0.13, 0.66, 0.28)
+  }
+  if (id === '0077089') {
+    if (!right) {
+      for (let j = 0; j < 13; j++) lintel(0x523a37, floor + 2.08 + j * 0.21, 0.031)
+      chimney(0.34)
+    }
+    w.ledge(0xd6c3a8, u, top + 0.32, 0.25, 0.25, 0.12, 0.41)
+  }
+  if (id === '0039992') {
+    if (!right) {
+      grille(4, 7, ivory, floor + 2.66, 2.15)
+      chimney(0.35)
+      for (const x of [u - 1.74, u + 1.74]) w.ledge(ivory, x, floor + 2.15, 0.12, 0.8, 0.13, out + 0.16)
+    } else grille(4, 4, ivory)
+  }
+  if (id === '0088347') {
+    lintel(0x858669, belt + 0.29, 0.71)
+    if (!right) chimney(0.42, 0xc4ad88)
+    else for (const x of [0.21, span - 0.21])
+      for (let k = 0; k < 5; k++) w.ledge(ivory, x, belt + 0.34 + k * 0.57, 0.21, 0.19, 0.085, out + 0.07)
+    shrub(w, right ? span - 0.05 : 0.25, 1.87, 0.79, 1.87)
+  }
+}
+
 // Front rooms on Sylvan step out separately, even over paired drives.
 // Use the same local axes as the windows so the trim follows each setback.
 function sylvanTrim(w: Wall, id: string, right: boolean, x: number, span: number,
@@ -1416,36 +1578,24 @@ function eucalyptusCorner(w: Wall, id: string, edge: number, base: number, top: 
   const doors = (mid: number, double: boolean, depth: number) => {
     const f = { edge, width: w.len, drive: 0, paint: cream, door: 0xe2d7c6 }
     const half = double ? 3.4 : 1.7
-    for (const off of double ? [-1.57, 1.57] : [0]) garage(w, f, mid + off, 2.89, y + 2.68)
+    for (const off of double ? [-1.57, 1.57] : [0]) {
+      const u = mid + off
+      garage(w, { ...f, panels: 'solid' }, u, 2.89, y + 2.68)
+      for (const d of [-0.89, 0, 0.89]) {
+        for (let j = -2; j <= 2; j++)
+          w.b.rod(coal, w.pt(u + d, y + 1.88, 0.09), w.pt(u + d + j * 0.18, y + 2.27 - 0.05 * j * j, 0.09), 0.057)
+      }
+    }
     paving(w, mid - half, mid + half, depth, 0xcbbca8)
   }
   if (id === '0026635' && edge === 2 && Math.abs(w.len - 15.6) < 0.18) {
-    wall(cream)
     const wide = { edge, width: w.len, drive: 0, paint: cream, door: ivory, panels: 'solid' } as const
     garage(w, wide, 3.67, 5.97, y + 2.7)
     paving(w, 0.3, 7.04, 2.5, 0xcbbca8)
-    const gable = { edge, width: w.len, drive: 0, paint: cream, door: ivory, rise: 1.42 }
-    roofForm(w, gable, 7.2, 6.8, top, false)
-    // A short porch roof projects above the double garage.
-    const a = w.pt(0, y + 2.75, 0.46),
-      b = w.pt(7.14, y + 2.75, 0.46)
-    const peak = w.pt(3.57, y + 4.12, 0.46)
-    w.b.triangle('flat', cream, a, b, peak)
-    for (const [u, end] of [
-      [0, a],
-      [7.14, b],
-    ] as const) {
-      w.b.rod(ivory, end, peak, 0.16, 'matte', 'box')
-      w.b.quad('flat', 0x66564c, end, peak, w.pt(3.57, y + 4.12), w.pt(u, y + 2.75))
-    }
-    for (const h of [y + 0.92, top - 2.36]) windows(w, 10.55, h, 3.39, 1.66, 0.13)
+    windows(w, 10.55, y + 0.92, 3.39, 1.66, 0.13)
+    for (const u of [9.14, 10.59, 12]) shrub(w, u, 0.86, 1, 0.61)
     paving(w, 7.3, w.len, 2.1, 0x758849)
-    for (const u of [13.44, 14.35, 15.2]) shrub(w, u, 0.91, 1.53, 2.18)
-    return true
-  }
-  if (id === '0026635' && (edge === 3 || edge === 5)) {
-    wall(cream)
-    for (const h of [y + 0.87, top - 2.23]) windows(w, w.len / 2, h, w.len * 0.64, 1.52, 0.08)
+    for (const u of [13.19, 14.11, 15.12]) shrub(w, u, 0.91, 1.89, 2.96)
     return true
   }
   if (id === '0021146' && [0, 5, 6].includes(edge)) {
@@ -1458,12 +1608,18 @@ function eucalyptusCorner(w: Wall, id: string, edge: number, base: number, top: 
       windows(w, 6.58, top - 2.21, 3.4, 1.62, 0.14)
     } else if (edge === 5) {
       doors(3.55, true, 2.45)
+      for (let h = y + 3.12; h < top; h += 0.22)
+        w.face('flat', 0x837665, 3.23, h, w.len - 3.23, 0.017, 0.031)
+      w.ledge(0x524940, 8.01, top - 0.07, 10.28, 0.19, 0.87, 0.38)
+      for (const u of [4.72, 10.22]) for (const d of [-1, 1])
+        w.ledge(ivory, u + d * 1.01, top - 1.35, 0.23, 1.45, 0.11, 0.08)
       for (const u of [4.72, 10.22]) windows(w, u, top - 2.06, 1.74, 1.42, 0.11)
       w.ledge(ivory, 3.6, y + 2.97, 7.11, 0.1, 0.14, 0.16)
       for (let u = 0.15; u < 3.15; u += 0.26) w.ledge(ivory, u, y + 3.44, 0.044, 0.88, 0.06, 0.16)
       w.ledge(ivory, 1.59, y + 3.9, 3.18, 0.06, 0.08, 0.16)
       for (const u of [8.8, 11.14]) {
         windows(w, u, y + 1.36, 0.94, 1.36, 0.1)
+        for (let i = -2; i <= 2; i++) w.ledge(coal, u + 0.16 * i, y + 2.04, 0.028, 1.29, 0.04, 0.15)
         shrub(w, u - 0.11, 0.88, 1.58, 1.4)
       }
       paving(w, 7.01, w.len, 1.46, 0x78894e)
@@ -1481,12 +1637,21 @@ function eucalyptusCorner(w: Wall, id: string, edge: number, base: number, top: 
   for (const u of [0.25, 0.75]) windows(w, w.len * u, top - 2.64, 3.3, 1.96, 0.14)
   paving(w, 0, w.len, hedge ? 2 : 2.64, hedge ? 0xa85a41 : 0x788852)
   if (hedge) {
+    for (const u of [1.75, 6.88]) {
+      w.ledge(cream, u, top + 0.34, 0.79, 0.89, 0.93, -1.72)
+      w.ledge(coal, u, top + 0.83, 0.92, 0.12, 0.98, -1.72)
+    }
+    for (const u of [0.25, 0.75]) {
+      for (let i = 1; i < 5; i++) w.ledge(ivory, w.len * u, top - 2.64 + i * 0.39, 3.19, 0.033, 0.03, 0.22)
+    }
     for (let i = 0; i < 9; i++) {
       const [a, , b] = w.pt(1.93 + i * 0.75, 0, 1.02)
       const h = 3.18 - Math.abs(i - 4) * 0.04
       w.b.solid('ball', 0x2d481e, a, w.b.at(a, b) + h * 0.42, b, 2.65, h, 1.88, w.yaw)
     }
   } else {
+    w.ledge(cream, 0.39, top + 0.3, 0.72, 1.25, 0.65, -1.15)
+    for (let j = 0; j < 20; j++) w.face('flat', 0x3c3230, j * 0.23, y + 2, 0.023, top - y - 2, 0.065)
     for (const u of [0.8, 3.33, 4.56, 7.85]) shrub(w, u, 1.04, 1.4, u === 3.33 ? 2.1 : 1.6)
   }
   return true
@@ -1797,6 +1962,11 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
         strip(mid - 0.27, mid + 0.27, ivory, 0.031)
       }
     }
+    if (id === '0088347') strip(0.04, width - 0.09, 0xa15345, 0.016)
+    if (id === '0092045') {
+      strip(0, 0.57, 0xa74434, 0.024)
+      strip(width - 0.57, width, 0xa74434, 0.024)
+    }
     if (f.grass && !singleRight) {
       const positions = split ? [right ? width - 0.36 : 0.36] : [0.35, width / 2, width - 0.35]
       if (id === '0064473') {
@@ -1810,7 +1980,7 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     }
   }
   if (id === '0093322' || id === '0090762' || id === '0092045' || id === '0095772') {
-    for (const u of [0.32, width / 2, width - 0.32]) shrub(w, u, 0.86, 0.81, id === '0090762' ? 1.56 : 1.03)
+    for (const u of [0.32, width / 2, width - 0.32]) shrub(w, u, 0.86, 0.81, id === '0090762' || id === '0092045' || id === '0095772' ? 1.56 : 1.03)
   }
   if (id === '0067700') {
     for (const u of [0.1, width - 0.1]) shrub(w, u, 1.05, 1.47, 2.94, 0x2d4129)
@@ -1854,6 +2024,10 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
   }
   if (id === '0084042' && !right) for (const u of [0.87, 2.46, 4.02]) shrub(w, u, 1.23, 1.36, 1.15)
   if (id === '0095772') {
+    paving(w, -6.62, 0, 5.6, 0x78874a)
+    for (let i = 0; i < 20; i++)
+      w.ledge(0xdfd8c7, -3.91 - i * 0.17, floor + 0.82, 0.158, 2.04, 0.13, 0.58)
+    for (const y of [0.15, 1.72, 1.96]) w.ledge(ivory, -5.53, floor + y, 3.43, 0.11, 0.14, 0.65)
     for (let i = 0; i < 21; i++) w.ledge(0x90634b, -0.09 - i * 0.18, floor + 0.88, 0.17, 1.98, 0.08, 0.53)
     for (const h of [0.39, 1.45]) w.ledge(0x78513e, -1.89, floor + h, 3.8, 0.12, 0.08, 0.47)
   }
@@ -1912,8 +2086,11 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     const projects = !(split && onSylvan) && second === raisedRight
     const outset = ledge ? 0.08 : projects ? 0.33 : 0.14
     const bottom = singleBay && !f.basement ? floor + 1.98 : belt
-    const facePaint = id === '0084830' && second ? 0x4e5e59 : f.paint
-    if (singleBay && f.basement) windows(w, center, floor + 1.24, 1.68, 0.84, 0.1)
+    const facePaint = id === '0092045' && second ? 0x856d61 : id === '0084830' && second ? 0x4e5e59 : f.paint
+    if (singleBay && f.basement) {
+      if (id === '0090053') windows(w, center, floor + 0.77, 2.86, 1.33, 0.1)
+      else windows(w, center, floor + 1.24, 1.68, 0.84, 0.1)
+    }
     if (f.basement && !singleBay && f.paint !== coal)
       w.face('flat', 0xe8dcc7, half * i, base, half, belt - base, 0.014)
     if (id === '0111735' && second) {
@@ -1942,7 +2119,7 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     if (f.slats && second)
       for (let k = 0; k < 3; k++)
         w.ledge(ivory, center, belt + 0.16 * k, half + 0.07, 0.085, 0.18, outset + 0.05)
-    if (f.shutter)
+    if (f.shutter && id !== '0092045')
       for (const side of [-1, 1])
         w.ledge(0x705e4f, center + side * half * 0.41, bottom + 1.5, 0.26, 1.65, 0.085, outset + 0.052)
     if (f.siding && f.vertical) {
@@ -1952,7 +2129,8 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
       for (let y = bottom + 0.07; y < top - 0.1; y += 0.2)
         w.face('flat', 0x656463, half * i, y, half, 0.019, outset + 0.013)
     const windowHeight = singleBay ? (onSylvan ? Math.min(1.96, top - bottom - 0.87) : 1.96) : Math.min(1.67, (top - bottom) * 0.61)
-    const narrow = (id === '0064750' && second) || (id === '0067700' && !second) || id === '0063019' ||
+    const narrow = (id === '0092045' && second) || (id === '0093322' && !second) ||
+      (id === '0077089' && second) || (id === '0064750' && second) || (id === '0067700' && !second) || id === '0063019' ||
       (!second && (id === '0090213' || id === '0096648' || id === '0084239' || id === '0084569' || id === '0068535'))
     const windowWidth = narrow ? 1.98 : Math.min(2.9, half * 0.73)
     windows(
@@ -1964,11 +2142,13 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
       outset + 0.034,
       f.paint === 0x39363b || id === '0056829' || id === '0090213' || f.timber,
     )
+    if (angledRoad === eucalyptus)
+      eucalyptusTrim(w, id, second, center, half, floor, top, outset, windowWidth)
     if (onSylvan) sylvanTrim(w, id, second, half * (i + 0.5), half, floor, bottom, top, outset, windowWidth, windowHeight)
     const eave =
       top +
-      (id === '0039992' && second
-        ? 1.12
+      (id === '0084042' && second ? 0.59
+        : id === '0039992' && second ? 1.12
         : !f.hip && !f.gables && (onSylvan ? projects && id !== '0070394' && id !== '0068393' : second && f.drive < 0)
           ? 0.21
           : 0)
@@ -1976,6 +2156,13 @@ export function houseFront(w: Wall, id: string, edge: number, base: number, top:
     if (eave > top) {
       if (id === '0039992') w.ledge(f.paint, half / 2, (top + eave) / 2, half, eave - top, 4.8, outset - 2.4)
       else w.face('flat', f.paint, i * half, top, half, eave - top, outset)
+    }
+    if (id === '0090053' && !second) {
+      roofForm(w, { ...f, rise: 1.08 }, 0, width, eave, false, 0.52)
+      for (let j = -7; j <= 7; j++) {
+        const height = 0.94 - Math.abs(j) * 0.12
+        w.ledge(0x937b62, half + j * 0.5, eave + height / 2, 0.031, height, 0.05, 0.56)
+      }
     }
     if (f.gables || f.peak === (second ? 'right' : 'left'))
       roofForm(w, { ...f, hip: id === '0090213' }, i * half, half, eave, second, onSylvan ? 0.58 : 0.28)

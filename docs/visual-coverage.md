@@ -1,16 +1,16 @@
 # Street verification by neighborhood
 
-**85 of 176,347 buildings (0.0482%)** have passed all five street checks. **176,262** still need verification.
+**98 of 176,347 buildings (0.0556%)** have passed all five street checks. **176,249** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 12,688 usable street comparisons, 8,184 buildings originally showed differences and 4,504 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 12,688 usable street comparisons, 8,186 buildings originally showed differences and 4,502 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 85 | 0.0482% | 176,262 | 12,603 | 1,650 | 162,009 | 0 |
+| Citywide | 176,347 | 98 | 0.0556% | 176,249 | 12,590 | 1,650 | 162,009 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 0 | 0.00% | 7,050 | 32 | 3 | 7,015 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
@@ -46,7 +46,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Russian Hill | 2,433 | 0 | 0.00% | 2,433 | 14 | 1 | 2,418 | 0 |
 | Seacliff | 1,013 | 0 | 0.00% | 1,013 | 28 | 3 | 982 | 0 |
 | South of Market | 1,907 | 0 | 0.00% | 1,907 | 27 | 4 | 1,876 | 0 |
-| Sunset/Parkside | 24,602 | 17 | 0.0691% | 24,585 | 6,242 | 760 | 17,583 | 0 |
+| Sunset/Parkside | 24,602 | 30 | 0.12% | 24,572 | 6,229 | 760 | 17,583 | 0 |
 | Tenderloin | 796 | 0 | 0.00% | 796 | 8 | 0 | 788 | 0 |
 | Treasure Island | 641 | 0 | 0.00% | 641 | 3 | 1 | 637 | 0 |
 | Twin Peaks | 1,827 | 0 | 0.00% | 1,827 | 33 | 1 | 1,793 | 0 |

@@ -3,12 +3,12 @@ import { point } from './houseDetails'
 import type { Access } from './portalSteps'
 import { stoop } from './surveyDetails'
 
-// Flights seen in the November 2016 Sylvan sequence. The landing is
+// Flights seen in the November 2016 Sylvan and Eucalyptus sequences. The landing is
 // behind the street face, reached along the side of the house. The
 // concealed part of each entry is estimated from the width of the alley.
-const flights = new Map<string, [number, number, number]>([
-  // Side edge, length, plaster
-  ['0063019', [5, 6.79, 0xe6d5bf]],
+const flights = new Map<string, [edge: number, length: number, plaster: number, right?: boolean]>([
+  // Sylvan Drive
+  ['0063019', [5, 6.79, 0xe6d5bf, true]],
   ['0069518', [3, 17.2, 0xe9e6dc]],
   ['0068393', [1, 17.05, 0xa6afbc]],
   ['0063656', [1, 17.08, 0xd6c9b2]],
@@ -17,16 +17,27 @@ const flights = new Map<string, [number, number, number]>([
   ['0084830', [0, 13.49, 0xbac4ba]],
   ['0084569', [0, 13.50, 0xece6d8]],
   ['0084239', [0, 13.83, 0xe7b9bc]],
+  // Eucalyptus Drive. The fourth field places the stairs to the right
+  // of the facade when viewed from the street.
+  ['0095772', [3, 15.18, 0xd5bfa7, true]],
+  ['0090762', [3, 15.33, 0xc7b299, true]],
+  ['0089034', [3, 15.33, 0xc3c5c6, true]],
+  ['0093644', [1, 14.13, 0xbdbfc4, true]],
+  ['0093322', [3, 15.24, 0xdce5c9, true]],
+  ['0074524', [3, 15.97, 0xf2e1be]],
+  ['0092045', [3, 15.17, 0xe4d2c0]],
+  ['0094952', [3, 15.12, 0xe2d7c0]],
+  ['0099665', [3, 15.2, 0xf4f3ed]],
 ])
 
-export function hasSylvanSteps(id: string) {
+export function hasSideSteps(id: string) {
   return flights.has(id)
 }
 
-export function sylvanSteps(w: Wall, id: string, edge: number, base: number, top: number, access: Access) {
+export function sideSteps(w: Wall, id: string, edge: number, base: number, top: number, access: Access) {
   const flight = flights.get(id)
   if (!flight || edge !== flight[0] || Math.abs(w.len - flight[1]) > 0.18) return false
-  const reverse = id === '0063019'
+  const reverse = flight[3]
   const u = reverse ? 5.2 : w.len - 5.2
   const width = 1.13
   const wall = new Wall(w.b, ...point(w, u, reverse ? 0 : width), ...point(w, u, reverse ? width : 0))

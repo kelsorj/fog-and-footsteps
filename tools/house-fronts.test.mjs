@@ -104,10 +104,13 @@ test('Both revised Eucalyptus Drive blocks have follow-ups from multiple angles'
     for (const id of members(cnn)) {
       const pairs = entries.filter((e) => e.segment === cnn && e.id === id)
       assert.ok(new Set(pairs.map((e) => e.source)).size >= 2, id)
-      assert.ok(
-        pairs.some((e) => e.recheck?.revision === 'eucalyptus-1' && e.recheck.note),
-        id,
-      )
+      const history = pairs.flatMap(({ recheck }) => [recheck, recheck?.previous])
+      assert.ok(history.some((r) => r?.revision === 'eucalyptus-1' && r.note), id)
+      const aligned = pairs.filter(({ recheck }) => recheck?.revision === 'eucalyptus-2')
+      assert.equal(aligned.length, 1, id)
+      const { source, recheck } = aligned[0]
+      assert.equal(recheck.registration.source, source)
+      assert.notEqual(recheck.model, (recheck.alignedBaseline ?? aligned[0]).model)
     }
   }
 })
@@ -143,7 +146,7 @@ function wall(len, y) {
     len,
     faces,
     pt: (u, h, out = 0) => [u, h, out],
-    b: { at: (x, z) => y + x * 0.065 - z * 0.04, quad: record, rod: record, triangle: record, solid: record },
+    b: { at: (x, z) => y + x * 0.065 - z * 0.04, quad: record, rod: record, post: record, triangle: record, solid: record },
     face(...args) {
       assert.ok(args[4] > 0 && args[5] > 0)
       record(...args)

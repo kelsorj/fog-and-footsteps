@@ -36,20 +36,23 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
-  const { sylvanSteps, hasSylvanSteps } = await server.ssrLoadModule('/src/sylvanSteps.ts')
+  const { eucalyptusPorch, springfieldHouse } = await server.ssrLoadModule('/src/eucalyptus.ts')
+  const { sideSteps, hasSideSteps } = await server.ssrLoadModule('/src/sideSteps.ts')
   const { measuredHeight } = await server.ssrLoadModule('/src/surveyLevels.ts')
-  const flights = read('-31_22').b.filter(({ id }) => hasSylvanSteps(id))
-  assert.equal(flights.length, 9)
-  for (const lot of flights) {
+  const sylvan = read('-31_22').b.filter(({ id }) => hasSideSteps(id))
+  const eucalyptus = read('-32_22').b.filter(({ id }) => hasSideSteps(id))
+  assert.equal(sylvan.length, 9)
+  assert.equal(eucalyptus.length, 9)
+  for (const lot of [...sylvan, ...eucalyptus]) {
     const batch = new Batch(terrain, {})
     const access = { walker: { box: (...args) => args }, colliders: [] }
-    const top = lot.base + measuredHeight(lot)
+    const top = lot.base + (measuredHeight(lot) ?? (lot.top - lot.base))
     const sides = lot.p.filter((a, edge) => {
       const b = lot.p[(edge + 1) % lot.p.length]
       const w = new Wall(batch, ...a, ...b)
       const changed = new Wall(batch, ...a, b[0] + w.dx, b[1] + w.dz)
-      assert.equal(sylvanSteps(changed, lot.id, edge, lot.base, top, access), false)
-      return sylvanSteps(w, lot.id, edge, lot.base, top, access)
+      assert.equal(sideSteps(changed, lot.id, edge, lot.base, top, access), false)
+      return sideSteps(w, lot.id, edge, lot.base, top, access)
     })
     assert.equal(sides.length, 1, lot.id)
     assert.equal(access.colliders.length, 2, lot.id)
@@ -58,6 +61,35 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     assert.ok(width > 1 && y > lot.base + 1.9 && y < top - 2, lot.id)
     assert.ok(slope > 4.1 && ry < y && !contains(lot.p, rx, rz), lot.id)
     assert.ok(!contains(lot.p, x, z), lot.id)
+  }
+  {
+    const lot = read('-32_22').b.find(({ id }) => id === '0021146')
+    const batch = new Batch(terrain, {})
+    const access = { walker: { box: (...args) => args }, colliders: [] }
+    const top = lot.base + (measuredHeight(lot) ?? (lot.top - lot.base))
+    const wall = (i) => new Wall(batch, ...lot.p[i], ...lot.p[(i + 1) % lot.p.length])
+    assert.equal(eucalyptusPorch(wall(5), lot.base, top, access), false)
+    assert.equal(eucalyptusPorch(wall(6), lot.base, top, access), true)
+    assert.equal(access.colliders.length, 2)
+    const [[x, y, z, width], [rx, ry, rz, span, , slope]] = access.colliders
+    assert.equal(width, 1.68)
+    assert.ok(Math.abs(width - span) < 1e-8)
+    assert.ok(slope > 2.21 && ry < y && y < top - 2)
+    assert.ok(!contains(lot.p, x, z) && !contains(lot.p, rx, rz))
+  }
+  {
+    const lot = read('-32_22').b.find(({ id }) => id === '0026635')
+    const batch = new Batch(terrain, {})
+    const parts = springfieldHouse(batch, lot, true)
+    assert.deepEqual(parts, springfieldHouse(new Batch(terrain, {}), lot, false))
+    assert.equal(springfieldHouse(batch, { ...lot, p: lot.p.slice(1) }, true), undefined)
+    const w = new Wall(batch, ...lot.p[2], ...lot.p[3])
+    const inside = (u, depth, height) => {
+      const [x, , z] = w.pt(u, 0, -depth)
+      return parts.some(({ p, base, top }) => base < height && height < top && contains(p, x, z))
+    }
+    assert.ok(inside(3.67, 2, 33) && !inside(3.67, 2, 37))
+    assert.ok(inside(3.67, 7, 37) && inside(10, 2, 37))
   }
   const { sylvanEnd, sylvanDrives } = await server.ssrLoadModule('/src/sylvanEnds.ts')
   const ends = new Set(['0072248', '0032244', '0080561', '0030944', '0023808'])

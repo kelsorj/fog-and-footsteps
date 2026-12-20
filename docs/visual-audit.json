@@ -18247,9 +18247,31 @@
       "finding": "mismatch",
       "note": "A green bay over a planted front garden occupies the center. The game has a brown flat front, three upper windows and a door at grade.",
       "recheck": {
-        "model": "9c4f274bd13a822ed7c60644e437d07b125df5aaf04c1747cb1f89e85a52a901",
-        "revision": "eucalyptus-1",
-        "note": "The tall central planting and smaller shrub now cover part of the green bay. The crown is more angular and the single garage is an estimate behind foliage."
+        "revision": "eucalyptus-2",
+        "model": "d17e33c590dd405998f81b8f193de64bb84ec062ae0086b89aca90cb65641cce",
+        "note": "Added the low band of planting and divided living room glass. The large evergreen hides enough of the ground level to leave the opening count uncertain.",
+        "registration": {
+          "x": -7883.76,
+          "z": 5614.26,
+          "yaw": 2.2676177,
+          "recordedX": -7888.84,
+          "recordedZ": 5619.33,
+          "source": "440314f500f73abf3feed9e4cbd29e5bf87f44ce2f88eb377cae7974e97beb36"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "440314f500f73abf3feed9e4cbd29e5bf87f44ce2f88eb377cae7974e97beb36",
+          "date": "2016-11-11",
+          "photo": "c2d79f70b3aababefed6b3d43757a26dec1877a7cc1cbda7d4878cf553d95863",
+          "model": "51101d78cce9a59dba70e85352a77eb0fdf1bb20c2f27a37aa98dfc3f3c1b3b4",
+          "yaw": 2.2676177,
+          "note": "The low vegetation under the tall tree and divisions in the broad left glass were absent."
+        },
+        "previous": {
+          "model": "9c4f274bd13a822ed7c60644e437d07b125df5aaf04c1747cb1f89e85a52a901",
+          "revision": "eucalyptus-1",
+          "note": "The tall central planting and smaller shrub now cover part of the green bay. The crown is more angular and the single garage is an estimate behind foliage."
+        }
       }
     },
     {
@@ -18265,9 +18287,40 @@
       "finding": "mismatch",
       "note": "The light green house has two pale garages with red brick surrounds and separate drives. Only half the garage front shows in the game.",
       "recheck": {
-        "model": "fa8dcf424841978f6c72c982a7697ff912ef31c121308a1014d2b7d3aa9a00e7",
-        "revision": "eucalyptus-1",
-        "note": "Both full green garage doors are visible with brick piers and a planted divider. The upper windows remain wider and the right projection is shallow."
+        "revision": "eucalyptus-2",
+        "model": "4cf3063d326f140451ceea80074ed11108e0c8dbb449698f7b26102e8819e9d4",
+        "note": "The divided windows are now unequal and a working flight follows the red jambs at right. The adjacent frame 505979244148195 also shows both eaves.",
+        "registration": {
+          "x": -7872.7,
+          "z": 5619.41,
+          "yaw": -1.4038973,
+          "recordedX": -7872.52,
+          "recordedZ": 5621.4,
+          "source": "73731701f78243010515ecf1235f8ff1eb206038835841c2c7346578bfade200"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "73731701f78243010515ecf1235f8ff1eb206038835841c2c7346578bfade200",
+          "date": "2016-11-11",
+          "photo": "5a1b265fb57e63e4a3d52b1b1336d0a74a588b3aee468f22198a152a205b1e83",
+          "model": "9577415e0465af5184010763c6b1f0b870cdd1d8a930d8d080b67f38bb34660b",
+          "yaw": -1.4038973,
+          "note": "The narrower mint window, red masonry joints and stair on the right return were missing."
+        },
+        "previous": {
+          "model": "fa8dcf424841978f6c72c982a7697ff912ef31c121308a1014d2b7d3aa9a00e7",
+          "revision": "eucalyptus-1",
+          "note": "Both full green garage doors are visible with brick piers and a planted divider. The upper windows remain wider and the right projection is shallow."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "4cf3063d326f140451ceea80074ed11108e0c8dbb449698f7b26102e8819e9d4",
+          "use": "A mint dwelling with two separate garages matches residential DAGid_65189_20261208 beside the gray house.",
+          "roof": "The neighboring wider frame 505979244148195 shows two levels with a dark green lip stepping up over the right room.",
+          "doors": "Pale solid panel doors below the overhanging room, separated by red brickwork.",
+          "windows": "Narrow left and broad right windows with green frames above a brick base and clipped shrubs.",
+          "access": "Both drive strips and the right stair are reachable. The flight returned to within 5 cm of the start."
+        }
       }
     },
     {
@@ -18373,9 +18426,31 @@
       "finding": "partial",
       "note": "Two yellow garage doors show beside an exterior stair and the brown garage next door. Confirm the offset and the boundary between the garages.",
       "recheck": {
-        "model": "48b0e5c943e765ed48fd7b85fc63f6a5aa19fb91a1ae198391719bcf0db6a7ec",
-        "revision": "eucalyptus-1",
-        "note": "The two ochre garage doors line up behind the parked car. The left return is too wide and the side steps are missing."
+        "revision": "eucalyptus-2",
+        "model": "9d3785b36d1cd0a8ca9e9de289b75f0ba7f98a18682fea415807b38b44c28f26",
+        "note": "Added a usable flight, planting and the rail over the cream garage. A parked car conceals the right driveway edge.",
+        "registration": {
+          "x": -7942.67,
+          "z": 5585.55,
+          "yaw": 2.7236394,
+          "recordedX": -7946.8,
+          "recordedZ": 5587.4,
+          "source": "e1f54384126378a048b8d7269fb169614b79a2b4dbf87621e7261afbdefd6b8b"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "e1f54384126378a048b8d7269fb169614b79a2b4dbf87621e7261afbdefd6b8b",
+          "date": "2016-11-11",
+          "photo": "3ef74896d94bf84942528ecb5948def05e14d7a4e05d2c5de3fbc9e0a0c26f92",
+          "model": "0e86b5eb5729d124303a9169ea94bf0044eceee4f0eba3010ad7e58915a0698a",
+          "yaw": 2.7236394,
+          "note": "The left passage was empty and the narrow right window lacked its rail."
+        },
+        "previous": {
+          "model": "48b0e5c943e765ed48fd7b85fc63f6a5aa19fb91a1ae198391719bcf0db6a7ec",
+          "revision": "eucalyptus-1",
+          "note": "The two ochre garage doors line up behind the parked car. The left return is too wide and the side steps are missing."
+        }
       }
     },
     {
@@ -18391,9 +18466,40 @@
       "finding": "partial",
       "note": "A gabled front and a darker twin garage flank the center. The model spacing makes the precise lot unclear.",
       "recheck": {
-        "model": "5501565fcc539ea62ef6112e9788839eec63373a3c6026f868ae906178470cf4",
-        "revision": "eucalyptus-1",
-        "note": "A tan garage now sits left of a low window under the right peak. The roof still lacks the smaller left peak and chimney."
+        "revision": "eucalyptus-2",
+        "model": "0958936eae16e080134d860ac0232b18ec44ab74e9cb3b6111f9c605d4c3d753",
+        "note": "The ribbed gable spans both rooms and a wide low window now overlooks a short planting strip opposite the drive.",
+        "registration": {
+          "x": -7934.16,
+          "z": 5589.26,
+          "yaw": 1.7703294,
+          "recordedX": -7929.8,
+          "recordedZ": 5588.36,
+          "source": "68ac914bb71c0cbead34af4713efc878cfa2db58d18a7b17f3fdf68d1e4d988b"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "68ac914bb71c0cbead34af4713efc878cfa2db58d18a7b17f3fdf68d1e4d988b",
+          "date": "2016-11-11",
+          "photo": "7dfe648649b0dd87e63264c4f4da85ba2167b603a3105f5b16cf77cacd567030",
+          "model": "186e6751c24b23637c506caf2a3b82bb1f5a17ce0bcd2c2eb2bedb398c52023b",
+          "yaw": 1.7703294,
+          "note": "The single-drive house had a gable on one half, a tiny lower window and no horizontal apron or planting."
+        },
+        "previous": {
+          "model": "5501565fcc539ea62ef6112e9788839eec63373a3c6026f868ae906178470cf4",
+          "revision": "eucalyptus-1",
+          "note": "A tan garage now sits left of a low window under the right peak. The roof still lacks the smaller left peak and chimney."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "0958936eae16e080134d860ac0232b18ec44ab74e9cb3b6111f9c605d4c3d753",
+          "use": "Residential DAGid_65322_20261208 has one garage and a lower room between two paired-drive houses.",
+          "roof": "Two levels under one low gable with vertical board ends above the pair of upper windows.",
+          "doors": "Single buff door on the left beside a wide ground-floor window on the right.",
+          "windows": "Tan stucco with two broad open frames, shingled apron above the door and a low planted strip.",
+          "access": "Walked to the left garage from the curb and back with the lawn remaining on the right."
+        }
       }
     },
     {
@@ -18538,9 +18644,40 @@
       "finding": "mismatch",
       "note": "The cream house has one recessed white garage on the right and a low broad window above a lawn on the left. The game shows two small doors.",
       "recheck": {
-        "model": "041450f3365557771f686eed50e26342ad5da529d812399d7c4c62c816fa8e31",
-        "revision": "eucalyptus-1",
-        "note": "A cream sided front, three shrubs and a single light garage are present. The garage wing is partly hidden at this angle."
+        "revision": "eucalyptus-2",
+        "model": "9aa7fb3f1aa87e4459936f8c379f5a26e05d5d582d1239089a241589816aaa87",
+        "note": "The yellow projecting room now has a tall divided light, a white garage behind it and a higher eave over the right bay.",
+        "registration": {
+          "x": -7877.12,
+          "z": 5617.47,
+          "yaw": 2.0746566,
+          "recordedX": -7873.63,
+          "recordedZ": 5623.43,
+          "source": "105531ebf5f0aeff3636d02f453c726bd8bdca5a45bd6d0ec494235519b5e7ef"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "105531ebf5f0aeff3636d02f453c726bd8bdca5a45bd6d0ec494235519b5e7ef",
+          "date": "2016-11-11",
+          "photo": "875b01f1309e811c5be238bc920aa1cfcecbe989e6c2f1baf076ee5cf3309d41",
+          "model": "b9ad8ae868fee7a576ca235359dde34d5b3bc4b56324471c613910943f413045",
+          "yaw": 2.0746566,
+          "note": "The left room lacked the deep grid, the recessed garage had a dark top row and the eaves stepped the wrong way."
+        },
+        "previous": {
+          "model": "041450f3365557771f686eed50e26342ad5da529d812399d7c4c62c816fa8e31",
+          "revision": "eucalyptus-1",
+          "note": "A cream sided front, three shrubs and a single light garage are present. The garage wing is partly hidden at this angle."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "9aa7fb3f1aa87e4459936f8c379f5a26e05d5d582d1239089a241589816aaa87",
+          "use": "The single recessed garage below a residential window is consistent with house DAGid_65325_20261208.",
+          "roof": "Two offset floors, projecting left room and higher shallow roof at the right setback.",
+          "doors": "One solid white garage on the recessed right half. Lawn below the left room.",
+          "windows": "Large vertically and horizontally divided left light, shorter right window and pale yellow horizontal siding.",
+          "access": "Walked the single drive from the curb to 33 cm from the right door and back beside the lawn."
+        }
       }
     },
     {
@@ -18672,9 +18809,31 @@
       "finding": "partial",
       "note": "A narrow stair separates two white doors from two bright green garage doors. The game centers a window between two entrances.",
       "recheck": {
-        "model": "fce094c85009fc9e04fe40f4428ab41f0053bc7ddafb9836cd4e7e7add41bbff",
-        "revision": "eucalyptus-1",
-        "note": "Two solid green doors face the road beneath white bays. The projection of the narrow gable and side steps still differ."
+        "revision": "eucalyptus-2",
+        "model": "722b1a222d532dbe8ac031b03dc2834bfd92fce3bec43a953782b3b66202418a",
+        "note": "The recheck shows ribbed green doors, the vent on the wider gable and steps in the left gap. The silver car blocks the lower drive.",
+        "registration": {
+          "x": -7910.09,
+          "z": 5604.96,
+          "yaw": 2.5578236,
+          "recordedX": -7914.64,
+          "recordedZ": 5606.75,
+          "source": "37b6e6ede1408cecc432a08a809d1481e67558eec6373619740902c24ed8d625"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "37b6e6ede1408cecc432a08a809d1481e67558eec6373619740902c24ed8d625",
+          "date": "2016-11-11",
+          "photo": "c6cbf180db767aa3e9319369424195b39dad248a50edbd3dd20c7ac134aea285",
+          "model": "4dbdf9d18e8681b0a267839a7e7fab81fd11e581398964e790f5cfbcf89b708a",
+          "yaw": 2.5578236,
+          "note": "The green doors were flat and the vent and side stair were absent."
+        },
+        "previous": {
+          "model": "fce094c85009fc9e04fe40f4428ab41f0053bc7ddafb9836cd4e7e7add41bbff",
+          "revision": "eucalyptus-1",
+          "note": "Two solid green doors face the road beneath white bays. The projection of the narrow gable and side steps still differ."
+        }
       }
     },
     {
@@ -18690,9 +18849,31 @@
       "finding": "mismatch",
       "note": "The oblique angle confirms the clipped hedge, red ground cover and low roof wrapping the corner. All three are absent in the render.",
       "recheck": {
-        "model": "2c3db4d6bf8e26925da6a18ec4f6d82dec7c4d54df1c92e358f70acf75327a38",
-        "revision": "eucalyptus-1",
-        "note": "Rounded foliage covers the lower story. The reference hedge and red ground cover continue much farther along the side."
+        "revision": "eucalyptus-2",
+        "model": "8de845dcf647c572cdb1de4331da403dd48341d6b276ac1a9fdca99bfe58c6ea",
+        "note": "Added glazing bars and a solid hedge. The walker stopped 2.15 m from the wall and traversed the full 9.5 m past it. The lower wall is hidden by the hedge.",
+        "registration": {
+          "x": -7931.36,
+          "z": 5590.52,
+          "yaw": -1.8330754,
+          "recordedX": -7931.09,
+          "recordedZ": 5590.04,
+          "source": "b584eb24f79a1d09367eacd3020c7593b0c4cb6a38dc6bc3538f386a745ff994"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "b584eb24f79a1d09367eacd3020c7593b0c4cb6a38dc6bc3538f386a745ff994",
+          "date": "2016-11-11",
+          "photo": "4d4b39bcb1a5dfc574b53d907fa7e12edb9221dfeae03d2107b14c06e0532559",
+          "model": "eb55d3f5d85f973863d36ff70b6479450c2cab716520a4b118e6793ff897b9ab",
+          "yaw": -1.8330754,
+          "note": "The hedge could be walked through and the upper windows lacked the visible divisions."
+        },
+        "previous": {
+          "model": "2c3db4d6bf8e26925da6a18ec4f6d82dec7c4d54df1c92e358f70acf75327a38",
+          "revision": "eucalyptus-1",
+          "note": "Rounded foliage covers the lower story. The reference hedge and red ground cover continue much farther along the side."
+        }
       }
     },
     {
@@ -18752,9 +18933,40 @@
       "finding": "mismatch",
       "note": "Both projecting bays and both garage doors are clear here. The flat model has small lower windows and no apron.",
       "recheck": {
-        "model": "cc40c0eb157a41de55056a2a3371bf3ff42e60137bcd6b2693b8c5b2771cbb5a",
-        "revision": "eucalyptus-1",
-        "note": "Two upper bays now have shutters above separate doors. The center planting strip and side wall are absent."
+        "revision": "eucalyptus-2",
+        "model": "43f83e10541a83462a18a6bc3239cc65762f7889cc187046ba06667adbf1b68f",
+        "note": "Low red edges frame both drives. The windows now show the narrow horizontal divisions behind the shutters.",
+        "registration": {
+          "x": -7947.33,
+          "z": 5582.31,
+          "yaw": -1.3632876,
+          "recordedX": -7947.66,
+          "recordedZ": 5583.55,
+          "source": "60fb6946be3380075b61ea0f42d50537462f23b9dafdbf3d9f9e9c00bccc2265"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "60fb6946be3380075b61ea0f42d50537462f23b9dafdbf3d9f9e9c00bccc2265",
+          "date": "2016-11-11",
+          "photo": "3018c2c8866e9b7238dc24a43734253004b5cc739d8e5249bec17431112008e7",
+          "model": "a57d6d699b5c6eedd0354a90990c9d8ae040662fa89e4d70e1241e18579448cb",
+          "yaw": -1.3632876,
+          "note": "The concrete approach lacked the pair of brick beds and the broad upper openings were undivided."
+        },
+        "previous": {
+          "model": "cc40c0eb157a41de55056a2a3371bf3ff42e60137bcd6b2693b8c5b2771cbb5a",
+          "revision": "eucalyptus-1",
+          "note": "Two upper bays now have shutters above separate doors. The center planting strip and side wall are absent."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "43f83e10541a83462a18a6bc3239cc65762f7889cc187046ba06667adbf1b68f",
+          "use": "The last shuttered house before the corner hedge matches the residential use on DAGid_65172_20261208.",
+          "roof": "Two floors, offset shallow caps with the right eave higher than the left.",
+          "doors": "Two buff garage doors with dark upper glazing and a wide plaster pier.",
+          "windows": "Two gridded picture windows with brown shutters set into the lighter horizontal siding.",
+          "access": "Both doors reachable from the street between the planters. The stair at left is visible past the bed."
+        }
       }
     },
     {
@@ -18819,9 +19031,40 @@
       "finding": "mismatch",
       "note": "The house to the left of the side stairs has two dark garages and a narrower right bay. The red-brown game front on that side has flush lower windows.",
       "recheck": {
-        "model": "4ac87002d281cb254176ea97a36466217176c486d5035857cd878d6b13ffe478",
-        "revision": "eucalyptus-1",
-        "note": "The brown pair is beside the ochre garages. The dark striped right bay and planted central strip are still understated."
+        "revision": "eucalyptus-2",
+        "model": "087be89174dbb78468ac08089c9245a33f4ab2c7efc46b6de3887d4f8839d0bf",
+        "note": "Restored the brown surround and sloped shutter bars, horizontal slats and the stair along the left wall.",
+        "registration": {
+          "x": -7942.98,
+          "z": 5583.98,
+          "yaw": 1.763584,
+          "recordedX": -7946.8,
+          "recordedZ": 5587.4,
+          "source": "e1f54384126378a048b8d7269fb169614b79a2b4dbf87621e7261afbdefd6b8b"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "e1f54384126378a048b8d7269fb169614b79a2b4dbf87621e7261afbdefd6b8b",
+          "date": "2016-11-11",
+          "photo": "715a34ba90a265d162f268303dab7265b6a9adc9274081a08e800125e61973b9",
+          "model": "de0fe076c5bf32281767f4f7c0836781962105d1f0f6a2907d661bd73f5b8518",
+          "yaw": 1.763584,
+          "note": "The dark projecting right room and diagonal trim were lost against a uniform stucco front. Garage ribs and the side flight were absent."
+        },
+        "previous": {
+          "model": "4ac87002d281cb254176ea97a36466217176c486d5035857cd878d6b13ffe478",
+          "revision": "eucalyptus-1",
+          "note": "The brown pair is beside the ochre garages. The dark striped right bay and planted central strip are still understated."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "087be89174dbb78468ac08089c9245a33f4ab2c7efc46b6de3887d4f8839d0bf",
+          "use": "The paired garage and living rooms fit residential record DAGid_65321_20261208 between the yellow house and single garage.",
+          "roof": "Two levels with a pitched roof rising behind the projecting cream bay.",
+          "doors": "Two dark horizontally ribbed doors with shrubs at the sides and center.",
+          "windows": "Broad left picture window and smaller opening with diagonal brown shutters on the darker right bay.",
+          "access": "Walked both sloped drive strips and the left flight. The right-hand passage leads up beside 0074524."
+        }
       }
     },
     {
@@ -18837,9 +19080,40 @@
       "finding": "partial",
       "note": "The game again inserts a generic brown front between two recognizable photo walls. The aerial crop shows a distinct roof here. Check photo registration before editing the footprint.",
       "recheck": {
-        "model": "4d2a41f5ec8395191104ec37b5693b2d80df384b3c0392851f121ce892263f01",
-        "revision": "eucalyptus-1",
-        "note": "The paired gray doors are between tan and green fronts. The center viewpoint is shifted but the intervening brown facade is gone."
+        "revision": "eucalyptus-2",
+        "model": "c64e7f7859cba4a6726b77dfd1e71a360bfaa3e9846526c2dc61e4cec1f690a5",
+        "note": "Added the paired fan patterns, frosted doors, chimney and right flight. The white rails under the right window now include twin center strips.",
+        "registration": {
+          "x": -7879.2,
+          "z": 5620.02,
+          "yaw": -1.6694923,
+          "recordedX": -7886.21,
+          "recordedZ": 5622.43,
+          "source": "1f8e6d44717300f81d448677d00fd8161c90a60e98a53a8271a2fd85831d6eb6"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "1f8e6d44717300f81d448677d00fd8161c90a60e98a53a8271a2fd85831d6eb6",
+          "date": "2016-11-11",
+          "photo": "dda86832a08782841edb58a2d5f1b15a4cc48ee3e2edfd8b940765a15c56eed5",
+          "model": "3ac0bbf75c8cfd3e0cd7d66b6116577ed7b287be328b3496e2ba46235918b9be",
+          "yaw": -1.6694923,
+          "note": "The white decorative fans and stair beside the green house were absent. The garage panels were plain."
+        },
+        "previous": {
+          "model": "4d2a41f5ec8395191104ec37b5693b2d80df384b3c0392851f121ce892263f01",
+          "revision": "eucalyptus-1",
+          "note": "The paired gray doors are between tan and green fronts. The center viewpoint is shifted but the intervening brown facade is gone."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "c64e7f7859cba4a6726b77dfd1e71a360bfaa3e9846526c2dc61e4cec1f690a5",
+          "use": "The two-drive dwelling between the beige and green houses agrees with residential parcel DAGid_65190_20261208.",
+          "roof": "Two levels with staggered shallow eaves and the chimney at the right corner.",
+          "doors": "Paired pale framed garage doors with dark fanlight detail on the upper panels.",
+          "windows": "Gray front, two light framed windows, short white slats below the right room.",
+          "access": "Walked to both doors beside the grass strips and up the narrow stair between the gray and green houses."
+        }
       }
     },
     {
@@ -18945,9 +19219,40 @@
       "finding": "partial",
       "note": "A stair divides green garages from a stucco house with a small balcony and two white doors. Check the lot break against the centered model door.",
       "recheck": {
-        "model": "2329a860d437337975471d866a5df56f04e39c0bb64ef6ca635ddc2461df90cc",
-        "revision": "eucalyptus-1",
-        "note": "The right upper railing and two white garage doors are now distinct. The roof pitch, planting and center approach are simplified."
+        "revision": "eucalyptus-2",
+        "model": "93f7c3a3cb867d6576e3231981a3a68e8e243f7ebc497ac4104165af07476fc0",
+        "note": "The recheck shows the narrow raised cap and balcony lattice, a pair of pale panel doors and a usable stair on the left.",
+        "registration": {
+          "x": -7919.51,
+          "z": 5599.92,
+          "yaw": 2.5176803,
+          "recordedX": -7922.62,
+          "recordedZ": 5601.78,
+          "source": "ab3e5e64d15d4659fbb44c1931e2bdc4c43341a22dda21f8157804f9c2087b37"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "ab3e5e64d15d4659fbb44c1931e2bdc4c43341a22dda21f8157804f9c2087b37",
+          "date": "2016-11-11",
+          "photo": "ef72ca53751203f72f96d0afadd17817eee1c07e0df20e6a0d4009f4cda3bcd7",
+          "model": "bc8090c50f585b5403cf179784aab68f6a94bcffb482c4b091634473c0cdd677",
+          "yaw": 2.5176803,
+          "note": "The clipped shrubs, short pediment, divided doors, balcony shutters and side access were missing."
+        },
+        "previous": {
+          "model": "2329a860d437337975471d866a5df56f04e39c0bb64ef6ca635ddc2461df90cc",
+          "revision": "eucalyptus-1",
+          "note": "The right upper railing and two white garage doors are now distinct. The roof pitch, planting and center approach are simplified."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "93f7c3a3cb867d6576e3231981a3a68e8e243f7ebc497ac4104165af07476fc0",
+          "use": "Home on DAGid_65323_20261208 with two garages below a living room and balcony, between the green doors and the tan gable.",
+          "roof": "Two floors under a dark sloping roof with a raised central detail on the wider bay.",
+          "doors": "Two light gridded doors separated by the taller clipped planting.",
+          "windows": "Pale stone trim on the broad left opening and tall balcony doors between crossed shutters at right.",
+          "access": "Reached both doors across separate strips and climbed the left side stairs. The landing behind the front room is estimated."
+        }
       }
     },
     {
@@ -20964,9 +21269,31 @@
       "finding": "mismatch",
       "note": "The corner house beside the green garages has dark vertical siding around the left bay, low shrubs and a deep eave. No street door shows on this side.",
       "recheck": {
-        "model": "af431ea1549a5b05aef63e84854b666292b4bd67b34240aefad86c7689c7ac9b",
-        "revision": "eucalyptus-1",
-        "note": "The dark accent and cream wall remain visible beside the green garage. The roof overhang should extend farther and the side stairs are missing."
+        "revision": "eucalyptus-2",
+        "model": "1c9b486ef95fb44e7df143d2f96a78ec54bc2ab214ee319f4004dbb9b1607ad5",
+        "note": "The dark upper return and bushes frame the side flight next door. The black car obscures the sidewalk and the lower corner wall.",
+        "registration": {
+          "x": -7865.93,
+          "z": 5623.53,
+          "yaw": -1.1148452,
+          "recordedX": -7866.12,
+          "recordedZ": 5624.07,
+          "source": "073572454e7181062384b1f38ac715f6ee305f33dcd340b27abb478430bb5d3a"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "073572454e7181062384b1f38ac715f6ee305f33dcd340b27abb478430bb5d3a",
+          "date": "2016-11-11",
+          "photo": "83f6d3005aaed23774af114a245af84ee5c6d2484ce51a6d552eccf181a6b5b4",
+          "model": "a918e87ccbab0499a0a21839be27a8f24e07237caac0d4418e3950367cf4eb79",
+          "yaw": -1.1148452,
+          "note": "The corner room lacked the vertical brown boards and planting around the side stairs."
+        },
+        "previous": {
+          "model": "af431ea1549a5b05aef63e84854b666292b4bd67b34240aefad86c7689c7ac9b",
+          "revision": "eucalyptus-1",
+          "note": "The dark accent and cream wall remain visible beside the green garage. The roof overhang should extend farther and the side stairs are missing."
+        }
       }
     },
     {
@@ -20982,9 +21309,40 @@
       "finding": "mismatch",
       "note": "The double garage faces the side street under a separate small gable. The upper bay projects below a second peak. Neither is present on the modeled side wall.",
       "recheck": {
-        "model": "5124efec133a32bcae31a404e623b83a7439239550ce63be003ce812dfea1b79",
-        "revision": "eucalyptus-1",
-        "note": "The Springfield elevation now has one wide door under its own peak and two windows to the right. The upper bay is too flat and the lower roof is shallow."
+        "revision": "eucalyptus-2",
+        "model": "b64838ad384cf9693eb50947ef2367dd7d2deb72a1befd4519ec354c42e9b2a3",
+        "note": "Split the low garage, projecting upper room and rear ridge. Confirmed the hedge and low right return in the wider view 1200728637050159.",
+        "registration": {
+          "x": -7927.41,
+          "z": 5584.48,
+          "yaw": 0.1210628,
+          "recordedX": -7927.16,
+          "recordedZ": 5584.7,
+          "source": "7e54fa8d1acf8bc63802818529ae1399f9189da57ecc1d1b5999ecd0394deaad"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "7e54fa8d1acf8bc63802818529ae1399f9189da57ecc1d1b5999ecd0394deaad",
+          "date": "2016-11-11",
+          "photo": "ae4a1f9a7797cd237d1761982113fd5f3db0306ab05d4209d7ccbf77115dfe6a",
+          "model": "0c26c9a55d594d5945452f699f8b3d87af9467e84046c343be3ac1f49890432e",
+          "yaw": 0.1210628,
+          "note": "A two-story wall rose immediately behind the double garage gable. The upper window had no bay and the right shed roof was missing."
+        },
+        "previous": {
+          "model": "5124efec133a32bcae31a404e623b83a7439239550ce63be003ce812dfea1b79",
+          "revision": "eucalyptus-1",
+          "note": "The Springfield elevation now has one wide door under its own peak and two windows to the right. The upper bay is too flat and the lower roof is shallow."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "b64838ad384cf9693eb50947ef2367dd7d2deb72a1befd4519ec354c42e9b2a3",
+          "use": "Corner house with an attached garage on residential parcel DAGid_65192_20261208.",
+          "roof": "Two stories behind the single-story garage. The two staggered gables and rear ridge follow the street photo and 2023 roof points.",
+          "doors": "One wide white sectional door on Springfield, low window and a clipped hedge at the corner.",
+          "windows": "Cream stucco under dark roofing with a tall divided upper window in a shallow projecting box.",
+          "access": "Walked up the clear driveway to 33 cm from the door and back. The second photo shows the walk turning beside the hedge."
+        }
       }
     },
     {
@@ -21000,9 +21358,31 @@
       "finding": "mismatch",
       "note": "Between tan and brown houses, a white left bay and raised right garage tower sit beside a red drive. The game has small doors below two flush windows.",
       "recheck": {
-        "model": "e8d3ff53cfa313f2bc01e6ba35d7e161583ff0403884c5f007ddb557b02d4bf0",
-        "revision": "eucalyptus-1",
-        "note": "A higher white right bay and red driveway now separate the tan and brown homes. The front railing and cap profile still differ."
+        "revision": "eucalyptus-2",
+        "model": "51a8d73db9f2bff0753a2979624681e0f27ace06607b87c73d2f00ddf4f4f01c",
+        "note": "The larger left grid and smaller right window are distinct again and the white garage is solid. Distance and glare obscure the left entry detail.",
+        "registration": {
+          "x": -7853.15,
+          "z": 5618.85,
+          "yaw": 2.1476114,
+          "recordedX": -7850.88,
+          "recordedZ": 5620.32,
+          "source": "e5ce17b6853103a097ea963dc5ab94240198856f546bd0b6dae73a6a08652f72"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "e5ce17b6853103a097ea963dc5ab94240198856f546bd0b6dae73a6a08652f72",
+          "date": "2016-11-11",
+          "photo": "e8bc9a0cec21657c00cf768fe11ea3b40162e27d134bd785f880cc956e03a0b5",
+          "model": "aa47ab4679f046bcf11ace993ef756054ffe9fccab517cd97f0cdeba6af75e50",
+          "yaw": 2.1476114,
+          "note": "Plain dark openings replaced the two differently divided white windows above the red drive."
+        },
+        "previous": {
+          "model": "e8d3ff53cfa313f2bc01e6ba35d7e161583ff0403884c5f007ddb557b02d4bf0",
+          "revision": "eucalyptus-1",
+          "note": "A higher white right bay and red driveway now separate the tan and brown homes. The front railing and cap profile still differ."
+        }
       }
     },
     {
@@ -21018,9 +21398,31 @@
       "finding": "mismatch",
       "note": "Behind the lamp post a dark faced projecting gable adjoins one recessed brown garage. The game puts a small door under each bay.",
       "recheck": {
-        "model": "504ac51902676cdfecfeed3fc1de412e2fa4792550a0ee1f1b1fdfbcac3223e9",
-        "revision": "eucalyptus-1",
-        "note": "A projecting brown bay now steps back to a single dark door. The recess and gable trim remain approximate."
+        "revision": "eucalyptus-2",
+        "model": "cc81765f5652abd82c730b38f164028600962d5926c1324a272785b276bd174f",
+        "note": "The projecting brown bay has horizontal shadow lines and divided glass. A pole still cuts across the recessed garage.",
+        "registration": {
+          "x": -7875.77,
+          "z": 5620.86,
+          "yaw": 1.410495,
+          "recordedX": -7874.07,
+          "recordedZ": 5627.27,
+          "source": "34579fe2667979b3cfdbacbb35b63fe96b25e83daa3b2f831aeba92f45697beb"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "34579fe2667979b3cfdbacbb35b63fe96b25e83daa3b2f831aeba92f45697beb",
+          "date": "2016-11-11",
+          "photo": "45c6ff24fe4a0265d88992103b133326f3612b0e156a54dbd37baa1a90a7b85b",
+          "model": "a5467166dbeb257a875a4b5c95605d92084cbbadc21def84b76c9bb380773b47",
+          "yaw": 1.410495,
+          "note": "The dark left bay lacked boards, window detail and gable accents."
+        },
+        "previous": {
+          "model": "504ac51902676cdfecfeed3fc1de412e2fa4792550a0ee1f1b1fdfbcac3223e9",
+          "revision": "eucalyptus-1",
+          "note": "A projecting brown bay now steps back to a single dark door. The recess and gable trim remain approximate."
+        }
       }
     },
     {
@@ -21049,9 +21451,31 @@
       "finding": "mismatch",
       "note": "The tan house next to the white gable has a green accent around the right bay, two garage doors and red driveway edges. The game substitutes windows.",
       "recheck": {
-        "model": "77b787756f50a967fd50f93ef2b9be3aff83d2b68a9c9efc8b2aff24fa5fdbeb",
-        "revision": "eucalyptus-1",
-        "note": "The tan garage pair has a raised left eave and olive right bay. Red apron borders, low hedges and chimney remain absent."
+        "revision": "eucalyptus-2",
+        "model": "9c3e9ff0fe817148b15bda966aded451045d546e66c14beedc27485cdc07a725",
+        "note": "Red paving now meets the two separate garage bays below the olive trim. The car covers part of the curb and hedge.",
+        "registration": {
+          "x": -7854.05,
+          "z": 5622.44,
+          "yaw": 1.5364616,
+          "recordedX": -7851.22,
+          "recordedZ": 5630.22,
+          "source": "285a435c2ea6a8acca57d3db177a00ad39c109657ec030e2ff3c44a2ad3b7fb6"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "285a435c2ea6a8acca57d3db177a00ad39c109657ec030e2ff3c44a2ad3b7fb6",
+          "date": "2016-11-11",
+          "photo": "a5172cf59e615cddeaaf640ddc68f7feb9d96d80c9adc6b7e7aff9b5a9f5bf1e",
+          "model": "511c9eb4a3b30dcb9985037bbc5f316eb706109185f4caad54bb3c322d085f20",
+          "yaw": 1.5364616,
+          "note": "Missing olive band, quoin blocks and the red drive surfaces beside the white house."
+        },
+        "previous": {
+          "model": "77b787756f50a967fd50f93ef2b9be3aff83d2b68a9c9efc8b2aff24fa5fdbeb",
+          "revision": "eucalyptus-1",
+          "note": "The tan garage pair has a raised left eave and olive right bay. Red apron borders, low hedges and chimney remain absent."
+        }
       }
     },
     {
@@ -21085,9 +21509,40 @@
       "finding": "mismatch",
       "note": "Three successive houses show tan, gray and green garages. Counting east from the gabled corner puts the tan twin garage here, not the cropped gray garage image.",
       "recheck": {
-        "model": "a4ddde1879532cf6e14819e7506f844a9d0d15805d3cc6ca925b191cb907ca24",
-        "revision": "eucalyptus-1",
-        "note": "The sequence is now tan, gray, green from the gabled corner. The game centers on the tan house while the photo centers on the gray one."
+        "revision": "eucalyptus-2",
+        "model": "3a58c013d378aa54b422ee60814eadce65cff52ffd8adbdcecfdf9578c6ccdda",
+        "note": "The right-hand steps and chimney now separate the vertically boarded house from the gray neighbor. Rechecked the clipped trees and garage glazing.",
+        "registration": {
+          "x": -7889.76,
+          "z": 5616.29,
+          "yaw": -1.6016822,
+          "recordedX": -7898.24,
+          "recordedZ": 5615.77,
+          "source": "b2e6acbdbc356113bc5850751020693118d850910cf04b7880779bd9a7acb5ae"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "b2e6acbdbc356113bc5850751020693118d850910cf04b7880779bd9a7acb5ae",
+          "date": "2016-11-11",
+          "photo": "13e4901b1094dffff19fe2dfa148087b32f75e7ca7f12343ba0207a17729ba10",
+          "model": "04d1938028a8d675da11bad627e0d7709354d733cf7f75eb7874fb39c809e591",
+          "yaw": -1.6016822,
+          "note": "The beige house was missing the chimney, clipped trees, glazed garage panels and side flight."
+        },
+        "previous": {
+          "model": "a4ddde1879532cf6e14819e7506f844a9d0d15805d3cc6ca925b191cb907ca24",
+          "revision": "eucalyptus-1",
+          "note": "The sequence is now tan, gray, green from the gabled corner. The game centers on the tan house while the photo centers on the gray one."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "3a58c013d378aa54b422ee60814eadce65cff52ffd8adbdcecfdf9578c6ccdda",
+          "use": "Paired private garages and living rooms on DAGid_65191_20261208 next to the Springfield corner support its residential use.",
+          "roof": "Two levels with a shallow offset roof and right chimney.",
+          "doors": "Two cream gridded garage doors flanked by shaped shrubs.",
+          "windows": "Vertical beige boards around multi-pane upstairs glazing, lighter trim than the siding.",
+          "access": "Walked both doors and the stair against the gray house. Its hidden landing is estimated."
+        }
       }
     },
     {
@@ -21186,9 +21641,40 @@
       "finding": "mismatch",
       "note": "The long side of the cream corner house has two low garages at left, a roof terrace and red steps at the right. The model has regular windows and one small door.",
       "recheck": {
-        "model": "d977026ba0d1263c90320400f937e7eaddf2bdc3a359398a235fb075929114c7",
-        "revision": "eucalyptus-1",
-        "note": "Two doors now face Eucalyptus below a terrace rail with a pair of low windows to the right. The red entry steps fall outside this crop."
+        "revision": "eucalyptus-2",
+        "model": "a1a8cfc6119188c1722aeed45575aae2d4304b699e502971ed16ecbea4d42698",
+        "note": "The stair rises to the iron screen under a canopy beside the low windows. The pair of fanlight doors faces Eucalyptus.",
+        "registration": {
+          "x": -7963.53,
+          "z": 5567.77,
+          "yaw": 2.0354241,
+          "recordedX": -7967.03,
+          "recordedZ": 5574.1,
+          "source": "f9aee6aeaeb20d411793d34aedc5d6a7967510a380f4142279fedf1b9a172390"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "f9aee6aeaeb20d411793d34aedc5d6a7967510a380f4142279fedf1b9a172390",
+          "date": "2016-11-11",
+          "photo": "6a52c6bf1b21b6324d44d0d5cee7fb5e95e36236340e15c9b454ed8558379406",
+          "model": "f8698961a73dcaa64138ff646a83df8a601fa3a1e71e4e556d17a11ea8412d0f",
+          "yaw": 2.0354241,
+          "note": "The corner entry had a short red platform with no functional stairs, iron screen or canopy. The garage lights were black rectangles."
+        },
+        "previous": {
+          "model": "d977026ba0d1263c90320400f937e7eaddf2bdc3a359398a235fb075929114c7",
+          "revision": "eucalyptus-1",
+          "note": "Two doors now face Eucalyptus below a terrace rail with a pair of low windows to the right. The red entry steps fall outside this crop."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "a1a8cfc6119188c1722aeed45575aae2d4304b699e502971ed16ecbea4d42698",
+          "use": "The corner house and raised front entry agree with residential use DAGid_65319_20261208.",
+          "roof": "Long two-level frontage with a lower parapet to the left and dark overhang above the upper siding.",
+          "doors": "Two fanlight doors on the left and a recessed screened entry up the red flight at right.",
+          "windows": "Two shuttered windows in horizontal siding above barred low openings and garden shrubs.",
+          "access": "Reached both fanlight doors and the return garage. Climbed 1.36 m to the screen and returned to within 1 cm of the start."
+        }
       }
     },
     {
@@ -21269,9 +21755,40 @@
       "finding": "mismatch",
       "note": "The first house beside the wood fence has a staggered tan upper floor, two white garage openings and trimmed shrubs. The model has dark windows at grade.",
       "recheck": {
-        "model": "62e866b040c4807c2f89ede2c320f3d8ae2ef64bb95b38946b2efcc86d2058d0",
-        "revision": "eucalyptus-1",
-        "note": "The short brown fence now reaches the tan house. The pale return, wider lawn and tiered shrubs still differ."
+        "revision": "eucalyptus-2",
+        "model": "692c069f27a0e9e9e3c24ae364a97f2050069ddca2308b3897229d2fcd33cdf7",
+        "note": "The paired drive now ends beside stacked shrubs, a two-color fence and the stair visible from the next house.",
+        "registration": {
+          "x": -7968.37,
+          "z": 5574.08,
+          "yaw": -0.6037146,
+          "recordedX": -7970.95,
+          "recordedZ": 5576.07,
+          "source": "0581b59215f7c74d972a28daf4ebd46f86f99ae6d86fc8a1065bdb83536d7931"
+        },
+        "alignedBaseline": {
+          "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+          "source": "0581b59215f7c74d972a28daf4ebd46f86f99ae6d86fc8a1065bdb83536d7931",
+          "date": "2016-11-11",
+          "photo": "3b705b321f63bec8740ad0bba89584d92d0ef71eeecc1d0200471d188c91ee89",
+          "model": "1d94a2c877948e4ab90e01a2028fa77891224f3e97690279ef2183fd80b7895b",
+          "yaw": -0.6037146,
+          "note": "The cream fence section, clipped shrubs, side steps and siding on the second bay were missing."
+        },
+        "previous": {
+          "model": "62e866b040c4807c2f89ede2c320f3d8ae2ef64bb95b38946b2efcc86d2058d0",
+          "revision": "eucalyptus-1",
+          "note": "The short brown fence now reaches the tan house. The pale return, wider lawn and tiered shrubs still differ."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "692c069f27a0e9e9e3c24ae364a97f2050069ddca2308b3897229d2fcd33cdf7",
+          "use": "The two garage bays below living rooms agree with residential parcel DAGid_65173_20261208.",
+          "roof": "Two levels with shallow projecting eaves, stepping up slightly over the right half.",
+          "doors": "Separate pale doors with dark lights across the top and a narrow center pier.",
+          "windows": "Plain tan left return with two small openings and a horizontally lined right window bay.",
+          "access": "Walked both strips and climbed the steps between this and 0090355. The concealed landing is estimated."
+        }
       }
     },
     {
@@ -308792,6 +309309,76 @@
           "doors": "Two white grid doors with dark ornament in three rows and an unbroken glazed row. Red masonry piers sit to either side.",
           "windows": "Two broad divided window groups on yellow stucco behind a blue horizontal panel band with vertical joints.",
           "access": "The two driveway slabs meet the curb between contrasting gravel strips. Both garage approaches and the stair visible in the left gap were walked in both directions."
+        }
+      }
+    },
+    {
+      "id": "0096374",
+      "segment": "5283000",
+      "angle": 4,
+      "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+      "source": "37b6e6ede1408cecc432a08a809d1481e67558eec6373619740902c24ed8d625",
+      "date": "2016-11-11",
+      "photo": "65862770c8200df80fb7442862231ef0f05029a130b27b2a23f5e86eb4a10f6b",
+      "model": "303c138484aeb439d59ec7098375b4fd4baacb89fabda959ea03c6203f4ac23e",
+      "yaw": 1.5847789,
+      "note": "Missing cream screen, brick planters and closely divided upper glass on the house beside the green garage doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "eucalyptus-2",
+        "model": "a58f58626fad4a6dea8846c7ca9b110ac9718eecafaf724961d5cea3c75ff288",
+        "note": "Cream horizontal slats and vertical battens span the paired drives. Narrow brick beds and light gridded doors now meet the street.",
+        "registration": {
+          "x": -7910.45,
+          "z": 5604.37,
+          "yaw": 1.5847789,
+          "recordedX": -7914.64,
+          "recordedZ": 5606.75,
+          "source": "37b6e6ede1408cecc432a08a809d1481e67558eec6373619740902c24ed8d625"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "a58f58626fad4a6dea8846c7ca9b110ac9718eecafaf724961d5cea3c75ff288",
+          "use": "The house between white and gray neighbors on DAGid_65316_20261208 has two private garage openings below the living level.",
+          "roof": "Two floors with shallow offset caps over unequal projecting bays.",
+          "doors": "Two separate pale panel doors with white horizontal and vertical rails.",
+          "windows": "Warm cream slats under two gridded upper windows, red masonry edging beside the drives.",
+          "access": "Both garage walks returned to within 4 cm of the start. Side passages follow the steps on the adjacent lots."
+        }
+      }
+    },
+    {
+      "id": "0093644",
+      "segment": "5283000",
+      "angle": 4,
+      "baseline": "d84d34d2c0b05e541ea3251e0bc51336f6d7e3f1",
+      "source": "74b1bf1ce4c4e2602186905947b2c1ddea75107528c57be0f827d14f115779fb",
+      "date": "2016-11-11",
+      "photo": "b06cf5d7a15a0c593eee65790d813812160617c47afeffaa780147bddc185006",
+      "model": "728fde7a97ceec5d8225bcd7b55a5402724056b9e7077e9a6a3f5a79147f8ec1",
+      "yaw": 1.5976885,
+      "note": "There was an extra hip, empty side passage and sparse balcony railing next to the cream house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "eucalyptus-2",
+        "model": "fa057d28e338904afa6b7c37ed5e8a017da59df6636e48f6403b677118940c76",
+        "note": "Removed the extra hip and added the right flight, balcony uprights, chimney and closely divided lights.",
+        "registration": {
+          "x": -7901.41,
+          "z": 5609.73,
+          "yaw": 1.5976885,
+          "recordedX": -7906.3,
+          "recordedZ": 5611.31,
+          "source": "74b1bf1ce4c4e2602186905947b2c1ddea75107528c57be0f827d14f115779fb"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "fa057d28e338904afa6b7c37ed5e8a017da59df6636e48f6403b677118940c76",
+          "use": "The gray two-bay home agrees with residential lot DAGid_65317_20261208 between the pale screen and evergreen.",
+          "roof": "Shallow continuous eaves above two floors, chimney at the left.",
+          "doors": "Two glazed ladder-panel garage doors, the right one below the covered balcony.",
+          "windows": "Cool gray walls, screened upper windows and narrow white rail with upright posts to the right.",
+          "access": "Walked the two drives and went up and down the new right stair, rising 2.77 m from the street approach."
         }
       }
     }
