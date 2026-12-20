@@ -12,6 +12,7 @@ import { bayviewFronts } from './bayviewFronts'
 import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
+import { universityDrives, universityHome } from './universityHomes'
 import { harvardDrives, harvardHome } from './harvardHomes'
 import { brookdaleHome } from './brookdaleHomes'
 import { mansellHome } from './mansellHomes'
@@ -344,6 +345,7 @@ function groundTexture(
   if (x === -8750 && z === 2500) lawtonCourt(g)
   if (x === -7000 && z === 5500) gableYards(g, block.b)
   const garageDrives = x === -7000 && (z === 4750 || z === 5500) ? gableDrives
+    : x === -1500 && z === 7500 ? universityDrives
     : x === -2250 && (z === 7000 || z === 7250) ? harvardDrives
     : x === -6750 && z === 3500 ? nineteenthDrives
     : x === -6250 && z === -250 ? gymDrive
@@ -641,6 +643,8 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        universityHome(batch, item, near, entry.owned,
+          near && id === '0152408' ? { walker: world, colliders: entry.colliders } : undefined) ??
         harvardHome(batch, item, near,
           near && (id === '0089325' || id === '0139443') ? { walker: world, colliders: entry.colliders } : undefined) ??
         brookdaleHome(batch, item, near) ??
@@ -1344,6 +1348,10 @@ export class CityWorld {
                 !(x === 329.9 && z === 6359.1) &&
                 // The sidewalk opens in front of the Clipper steps above the tree row.
                 !(x === -3250.9 && z === 4350.1) &&
+                // Three automatically relocated trunks land in the University
+                // gates, stair and driveway. Plantings flank the entries instead.
+                !(key === '-6_30' && (x === -1470 && z === 7681.5 || x === -1471.5 && z === 7671.5 ||
+                  x === -1475.2 && z === 7648.9)) &&
                 // University Street has a clipped hedge along the end wall of 0129138.
                 !(key === '-6_30' && x >= -1483.3 && x <= -1472.5 && z >= 7561 && z <= 7562.1) &&
                 // Open driveway to the San Bruno roll-up. Keep the tree at the office.
@@ -1488,10 +1496,12 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
-        if (x === -2250 && z === 7250)
-          harvardDrives(data.b, (at, curb, width, newCut) => {
+        if (x === -2250 && z === 7250 || x === -1500 && z === 7500) {
+          const drives = x === -1500 ? universityDrives : harvardDrives
+          drives(data.b, (at, curb, width, newCut) => {
             if (newCut) cut(at, curb, width / 2)
           })
+        }
         if (x === -7000 && (z === 4750 || z === 5500))
           gableDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (z === 750 && x >= -8250 && x <= -7750)

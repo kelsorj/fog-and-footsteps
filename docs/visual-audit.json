@@ -299138,7 +299138,38 @@
       "photo": "2eb7eddef1743d59557dd7e6c6e8bba92ddf42d0a366f140e7f07b14a10b19de",
       "model": "89dd181b1404a259698f21020a71de9338bfbbab601ee8cc2b9e64fc6521e2b5",
       "finding": "mismatch",
-      "note": "Gray siding, a small railed balcony and garage are absent from the flat dark red model."
+      "note": "Gray siding, a small railed balcony and garage are absent from the flat dark red model.",
+      "recheck": {
+        "revision": "university-1",
+        "model": "2954349c987d9d0bff81e8e0ee41a0afb451fc7e7f59a379b53acec0af5873c5",
+        "note": "The flat brown model is now a grey house with a crossed balcony rail, side light and low shrubs.",
+        "registration": {
+          "x": -1490.05,
+          "z": 7606.05,
+          "yaw": -0.1080873,
+          "recordedX": -1488.02,
+          "recordedZ": 7607.57,
+          "source": "5aa7bd6aea55bed42fb505feae68819ee65285cbace7ca6f54c79063b11e4c3a"
+        },
+        "alignedBaseline": {
+          "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+          "source": "5aa7bd6aea55bed42fb505feae68819ee65285cbace7ca6f54c79063b11e4c3a",
+          "date": "2016-10-04",
+          "photo": "cb7fbd1effe7029c3a23bd2a6087cd29550fff2412b05fd7d02992d2befa69cb",
+          "model": "545bdff4d77b68439655d5f4d26dc81572be8c51c1aa226b06ab61d3326dd53f",
+          "yaw": -0.1080873,
+          "note": "Blue-grey vertical siding and a balcony over a glazed garage replace the apparent three-window brown frontage in the old render."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "2954349c987d9d0bff81e8e0ee41a0afb451fc7e7f59a379b53acec0af5873c5",
+          "use": "Residential record DAGid_37449_20261208 matches the private garage beside a narrow gated entrance.",
+          "roof": "Two levels with a low dark roof above the porch, reaching 59.33 m.",
+          "doors": "A grille with a small side opening sits left of the grey top-lit garage.",
+          "windows": "The blue-grey vertical boards, white window surrounds and cross-braced balcony follow the close view.",
+          "access": "The view downhill shows the sloping drive between plants. The entrance and garage were both reachable."
+        }
+      }
     },
     {
       "id": "0132124",
@@ -299164,7 +299195,38 @@
       "photo": "ae4dd1baa47732bc8018e66588fe58f2bf2bc70a1f1135f88b4e543f09cc3051",
       "model": "ecdf78a8b10799c39c3c43c0e27e84cf20041b01b6b5d2536043f87bd6a01dfb",
       "finding": "mismatch",
-      "note": "The two-tone raised bay, recessed entrance and white garage are missing from the brown two-story wall."
+      "note": "The two-tone raised bay, recessed entrance and white garage are missing from the brown two-story wall.",
+      "recheck": {
+        "revision": "university-1",
+        "model": "8b8b8cb5a22c2519164251a81abea06645cf042dcafde810ca3f0c9c98746442",
+        "note": "Removing the misplaced trunk revealed the short staircase, pale room above and white horizontal garage door.",
+        "registration": {
+          "x": -1478.31,
+          "z": 7678.63,
+          "yaw": -0.630582,
+          "recordedX": -1477.9,
+          "recordedZ": 7680.55,
+          "source": "c97b3043ff6743deb2514ea06571f6b13e2935b67dbcf3c92cefb719b7b6b9a4"
+        },
+        "alignedBaseline": {
+          "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+          "source": "c97b3043ff6743deb2514ea06571f6b13e2935b67dbcf3c92cefb719b7b6b9a4",
+          "date": "2016-10-04",
+          "photo": "4611e892cd5bd5a55960534712457018c9380fb9d54172e3dd934c94b7ec2d19",
+          "model": "ba25fde6ca0a3505711060e48260a41ea656d587deb258c7bfd8c8143cec9b03",
+          "yaw": -0.630582,
+          "note": "The olive house has a pale projecting room above a short flight and a white garage. The model has a flush entry behind a trunk."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "8b8b8cb5a22c2519164251a81abea06645cf042dcafde810ca3f0c9c98746442",
+          "use": "The recessed entry, stoop and private garage agree with residential record DAGid_37440_20261208.",
+          "roof": "The two-level olive home has a dark shallow hip over the pale projection, peak 76.05 m.",
+          "doors": "A brown door above the short steps is left of a plain white horizontal garage.",
+          "windows": "The lighter projecting left room has a smaller window than the wider right opening in olive stucco.",
+          "access": "The sidewalk rises toward the garage. The walker reached the 69.22 m landing between shrubs and descended to the sidewalk."
+        }
+      }
     },
     {
       "id": "0006210",
@@ -301644,7 +301706,38 @@
       "photo": "29fd42f863e13701f2ad504e1026d97e0b06c4b5d28619bdd49a7e40053e5330",
       "model": "50508ec84cdcf11c8ac7a2a2bcff0608ca8c4eca52c0c7786aba8d1c6893db8f",
       "finding": "mismatch",
-      "note": "The peach garage and the pale projecting gable with a broad gate follow the hill. The model has flat brown fronts without the recessed entries or garage."
+      "note": "The peach garage and the pale projecting gable with a broad gate follow the hill. The model has flat brown fronts without the recessed entries or garage.",
+      "recheck": {
+        "revision": "university-1",
+        "model": "d7fc033b13df66ab409e56f7808617324586e5372989cc120c73302d6feb9121",
+        "note": "A pale front gable and grille now replace the brown parapet, with a short shade over the uphill garage.",
+        "registration": {
+          "x": -1481.77,
+          "z": 7658.06,
+          "yaw": -0.0273411,
+          "recordedX": -1481,
+          "recordedZ": 7664.5,
+          "source": "f1a980f49259c8cdb739c4c3610d268013e46817e66bc72cf4822b57c0faa7c4"
+        },
+        "alignedBaseline": {
+          "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+          "source": "f1a980f49259c8cdb739c4c3610d268013e46817e66bc72cf4822b57c0faa7c4",
+          "date": "2016-10-04",
+          "photo": "2e21bdfac43b8362ddbb719c0e9d4b731c4e98d3829cd4fc21a6196da5d000e1",
+          "model": "9fcbf93e21d816cbed1a7cff1511f94e6770847a75eedff37381d74ec15bb131",
+          "yaw": -0.0273411,
+          "note": "A white projecting gable over a pale grille stands above the orange house. The model has a brown parapet and no garage."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "d7fc033b13df66ab409e56f7808617324586e5372989cc120c73302d6feb9121",
+          "use": "Residential record DAGid_37442_20261208 matches the gated home with a single-car door.",
+          "roof": "Two floors, left gable reaching 71.93 m and a lower eave over the garage.",
+          "doors": "Pale metal grille under the bay, light garage with three dark upper panes under the shade.",
+          "windows": "White horizontal finish with two light-trimmed window groups, the downhill group projecting.",
+          "access": "The driveway is clear uphill of the gated entry. The downhill view supplements the cropped sidewalk and both walk approaches passed."
+        }
+      }
     },
     {
       "id": "0011745",
@@ -302472,6 +302565,550 @@
       "model": "9be16cf5f2fab83c38da96ae1b028e56932dafcfe8d5a54ea8ed2611cfdc3aab",
       "finding": "obscured",
       "note": "The yellow and red house by the white fence in the foreground is on a different corner."
+    },
+    {
+      "id": "0127847",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "5c5a5da012a50be51452c9d76cd7c97dd52fee492674460432b13cb2b50e5653",
+      "yaw": 1.4797882,
+      "photo": "4f321b37eed69eebaaf6a00df62b32adb0bb1bda36e13360d53539a27e756163",
+      "model": "9f55d7f16391941970182a6200b244bce6dd1406a378317f30296c5d8125d4d4",
+      "finding": "obscured",
+      "note": "Cross street viewpoint catches the end house rather than the fourth entrance."
+    },
+    {
+      "id": "0128385",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "888e7ae9efe2120a2270a6415de4756130702603233c2e0610ba942f2cc471cb",
+      "yaw": 0.1013657,
+      "photo": "124ce56352b81f926ba77dbad97bcc42c505a9af10d6c198eee7aab73aee9025",
+      "model": "c404b5ea017cc5a85e2c417e22563d6c91150556ee57250434590128f9c2568e",
+      "finding": "obscured",
+      "note": "Two houses farther down University, the balcony and arch are visible but the grey front is outside the frame."
+    },
+    {
+      "id": "0112732",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "7cc063f34656f109d352f879d0a4860ffd34b2860b445a1c802e83d551c93576",
+      "yaw": -1.8261933,
+      "photo": "f444e20625ead938c7a9e3249bb843e380770a406e2a6b0f0e7b07aad658c216",
+      "model": "f37fa15294858a418f96f5ee09fe06426c362b9115d91a94cdb08e31297d07f0",
+      "finding": "obscured",
+      "note": "A side wall at the far corner intervenes."
+    },
+    {
+      "id": "0115758",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "37e311b6d523820966bbb26b5585f8debc994ef2389d871d7b947a3a85fe7ad7",
+      "yaw": -2.2466709,
+      "photo": "0dd20386e76f3f1c643d7876308a9d824e15e61f0d06417e325ec012e08bfa74",
+      "model": "f05a93432a3be52ed184302f475f58a36cf6d8cd0eb4e3d425babff00d992caa",
+      "finding": "mismatch",
+      "note": "The yellow end turns onto a pale green lower wall with dark red trim. The game has uniformly brown walls."
+    },
+    {
+      "id": "0152408",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "b51cb9fa59fc6027af127dc9895e8248f99474017141155d049e6ec4f83a3dcb",
+      "yaw": 0.1405832,
+      "photo": "375a680ba355b0ddebba3149e0289c668fbf5439bdf2ec2b9ae628ed0fba340d",
+      "model": "9688d3dd6c9a601ad0e209209844ef93c563cbcdb9da35ee62c9b615b8222b43",
+      "finding": "obscured",
+      "note": "The flowering vine belongs to the neighbor. Only the left side of the olive upper story enters the frame."
+    },
+    {
+      "id": "0127847",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "17e855443e28688e110e28938ae641b124ca826e6b81e38742416240d3bed4d5",
+      "yaw": 1.6693376,
+      "photo": "a1dae3a8cb3234159a3a3f65fb59efc611718f861be21db9fa39fd608a64ce23",
+      "model": "054afc13e35ff2671d1befae048771a86ab9fa2efcf0c72a3a33d5c6ac37b4f1",
+      "finding": "obscured",
+      "note": "Distant brick above a fence does not show the University balcony."
+    },
+    {
+      "id": "0128385",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "5d77c63652aebffd5772ce86146b080b9f612ee48d28f8086e0b7c0463589dcf",
+      "yaw": -1.4733728,
+      "photo": "86041e977f9dae64e590623e050f98fe0f44d3c7a53e5546cc188de811d3c388",
+      "model": "30c2fa0bab07ff505aea344b3013de0f5e38892d116e7bd2e2f6f3aa651d4466",
+      "finding": "obscured",
+      "note": "The long view down University does not separate this gate from its neighbors."
+    },
+    {
+      "id": "0152408",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "689a647529bf1efbff067ef2af2e0f57a41e2e7c7ad50cd19a74ca1152859daf",
+      "yaw": -1.1644682,
+      "photo": "0cbbb645b1a66a896ea5f7546c71c354b17d9140fe57ef32ef6023bb72f5e1da",
+      "model": "9d835541cdb99450ef74dad9f3613cd755d4b99c69435082132b80191e627eb7",
+      "finding": "obscured",
+      "note": "The yellow end house blocks the lower part of the olive home."
+    },
+    {
+      "id": "0127847",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 3,
+      "date": "2023-10-10",
+      "source": "36e7263285456ee28a680d221506358737d748675600b382edb94f01a7adf178",
+      "yaw": 1.3435574,
+      "photo": "e9edb3dbe091497a8f46199395e64f2d2cafa6df723f8f7fe66c04ac018f821a",
+      "model": "427beff33df8c6b47aeaf32f1d1899ee4271f4efc36e00d067507b59db464f58",
+      "finding": "obscured",
+      "note": "Camera looks across the Mansell corner and misses this frontage."
+    },
+    {
+      "id": "0128385",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 3,
+      "date": "2016-10-04",
+      "source": "41fbbc6b994a1a94a456875223b9cb02928b3769db9a89a6d145b5514f8257f7",
+      "yaw": -1.5753552,
+      "photo": "907cc7a6762a3b282c8133deb079ae531e91312239bf3cad870926b3e22d491a",
+      "model": "b195c8226d79b920383943771f5a642d6d559a5cea23e9f942ea856be32934e6",
+      "finding": "obscured",
+      "note": "The grey house is too far down the row for an entrance comparison."
+    },
+    {
+      "id": "0078539",
+      "segment": "12886000",
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "angle": 3,
+      "date": "2016-10-04",
+      "source": "924398d5e78f6dcabcffa32d911099fef5bd81f26241c6a673b0b7f1ed312756",
+      "yaw": -1.4676787,
+      "photo": "bb971a7db95292fe1a3f7144fc67f0610f19bfc781c7e05fe0fdb2a501516aae",
+      "model": "e5318b3ddfa8787e1ee1ad48e07288d3960cd488a776129c1f7e65dc3f59519d",
+      "finding": "obscured",
+      "note": "The slant past the white and green projection does not resolve the arch."
+    },
+    {
+      "id": "0129138",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "a1e060359020ebdc69c24b9242960e682e16c5ba25f4b058740e8a55e1c057a6",
+      "date": "2016-10-04",
+      "photo": "d5e6f829db5d8eff0a7574c26bd5b7bfced2faed00cbc7f438c9ab2b1debd89b",
+      "model": "fe5e1a809ee056e21f682663064f239dda68045ac16d3de92eda8cd09cc76f71",
+      "yaw": 1.0100876,
+      "note": "The Mansell side has its pediment and hedge but the University return is blank, missing the garage and upper windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "3806718e71ff9e11e5d0a54568b7ff78d06420e4a86b658c29cf75f839156b1b",
+        "note": "The University side now has the wide glazed garage and a pair of upper windows. Walking to the garage succeeded. The corner hedge hides the pedestrian entrance in this view.",
+        "registration": {
+          "x": -1496.65,
+          "z": 7551.99,
+          "yaw": 1.0100876,
+          "recordedX": -1496.65,
+          "recordedZ": 7551.99,
+          "source": "a1e060359020ebdc69c24b9242960e682e16c5ba25f4b058740e8a55e1c057a6"
+        }
+      }
+    },
+    {
+      "id": "0129768",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "224e5d0ecd454ad56bcd261feb8980337424b8dcbda14f11d0a5e087f31073cc",
+      "date": "2016-10-04",
+      "photo": "e79e7ba9c8967ee166191d0bdf08fdd722ffe3d3bdb3cca1737d0111dfea6cb9",
+      "model": "d575fcabbc1c3810b2482f1693340531cb80db915163a6a88131eb7862072fbf",
+      "yaw": -0.2310688,
+      "note": "A brick lower floor, cream garage and balcony with crossed rails are repeated on adjacent game walls.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "655e8f0eb2d5da98daf5d0bd3dc757ace8321b399a219c375975babf7decea79",
+        "note": "The balcony and brick base now occupy just one frontage. The parked car covers the pedestrian threshold and most of the curb.",
+        "registration": {
+          "x": -1495.82,
+          "z": 7577.25,
+          "yaw": -0.2310688,
+          "recordedX": -1491.73,
+          "recordedZ": 7583.98,
+          "source": "224e5d0ecd454ad56bcd261feb8980337424b8dcbda14f11d0a5e087f31073cc"
+        }
+      }
+    },
+    {
+      "id": "0131160",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "b5891649d4d23d01d0e2cc2c9d7ddccab99d3ae5de7ccfc5d4ef9a6e28f8ac42",
+      "date": "2016-10-04",
+      "photo": "0119c404a93f611b68257d42f9a030dc8cd308e795064e96ccbfdbf8e8a4b674",
+      "model": "cfa2393c610bf0f47739baa1e8104a873d56f756c4a9b85cdf45da969d4d9c6a",
+      "yaw": -0.5981265,
+      "note": "A single pale green front with a projecting gable and two brick planters is split and smeared near the pavement.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "94ba51cdc0bebb9fb85a2f899f4119f29690207f10491b90170902e57fc6e11b",
+        "note": "The mint gable is back on the third house, between the brick base and the signed balcony.",
+        "registration": {
+          "x": -1493.48,
+          "z": 7588.3,
+          "yaw": -0.5981265,
+          "recordedX": -1489.77,
+          "recordedZ": 7594.74,
+          "source": "b5891649d4d23d01d0e2cc2c9d7ddccab99d3ae5de7ccfc5d4ef9a6e28f8ac42"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "94ba51cdc0bebb9fb85a2f899f4119f29690207f10491b90170902e57fc6e11b",
+          "use": "The domestic garage and paired windows agree with residential lot DAGid_37452_20261208.",
+          "roof": "Two levels with a triangular left front over the entry. The ridge is at 58.71 m.",
+          "doors": "A broad light grille with red planters and a mint panel garage on its right.",
+          "windows": "Two dark-edged window groups, with the left one projecting. The chimney is just uphill of the gable.",
+          "access": "The apron is clear between planters and the neighbor. Both approaches returned to the pavement in the walk test."
+        }
+      }
+    },
+    {
+      "id": "0127847",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "888e7ae9efe2120a2270a6415de4756130702603233c2e0610ba942f2cc471cb",
+      "date": "2016-10-04",
+      "photo": "a3b60f2bdf1dbc3f4d13cb951beeb73173fd10e3115d9fc32cef541bb3e1f563",
+      "model": "b85ffa54a9fe28baa546cf6961cdc60ac1032a2632f28f6e6d4ffd5202253b16",
+      "yaw": -0.4744195,
+      "note": "The light gabled front with the daycare balcony sits too far up the row. The game shows the neighboring mint wall here.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "ceccdadf54bc31a466a01c7ce2a0b50be6b2dce3513b64258ede59f1c2e81837",
+        "note": "The fourth house now carries its own balcony and a simplified child care sign without contact details.",
+        "registration": {
+          "x": -1492.41,
+          "z": 7594.46,
+          "yaw": -0.4744195,
+          "recordedX": -1488.98,
+          "recordedZ": 7600.67,
+          "source": "888e7ae9efe2120a2270a6415de4756130702603233c2e0610ba942f2cc471cb"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "ceccdadf54bc31a466a01c7ce2a0b50be6b2dce3513b64258ede59f1c2e81837",
+          "use": "Residential lot DAGid_37451_20261208 has a day care banner on the balcony in the 2016 photo.",
+          "roof": "Two levels with a narrow gable over the left half. Peak at 58.67 m.",
+          "doors": "A dark pedestrian grille and a separate cream garage under the balcony.",
+          "windows": "Light yellow finish, white trim, a projecting left room and a recessed upper opening behind thin rails.",
+          "access": "The photo shows both approaches meeting a near-level sidewalk. Both walked clear in the game."
+        }
+      }
+    },
+    {
+      "id": "0078539",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "888e7ae9efe2120a2270a6415de4756130702603233c2e0610ba942f2cc471cb",
+      "date": "2016-10-04",
+      "photo": "50d73c7162aa8ad97f49c0d7f26e7c665107c64267a51557713e74b96ce85760",
+      "model": "875204dda66f136a01480ecab3e750e95627bbffeecf5fcb21f74c64a2c0ab75",
+      "yaw": 0.3293608,
+      "note": "A pale upper floor runs across a rounded grille and garage. The model repeats the balcony and then switches to a generic brown facade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "0fb23ceb509a5497de384defd69fc814a6f513628921353b457d8255ee5c744d",
+        "note": "The rounded grille, continuous upper projection and glazed garage now sit immediately below the grey house. A car obscures the approach to the arch.",
+        "registration": {
+          "x": -1492.41,
+          "z": 7594.46,
+          "yaw": 0.3293608,
+          "recordedX": -1488.98,
+          "recordedZ": 7600.67,
+          "source": "888e7ae9efe2120a2270a6415de4756130702603233c2e0610ba942f2cc471cb"
+        }
+      }
+    },
+    {
+      "id": "0060568",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "67038df5bc769be857e48cd067f0a60855d41a5fcb1171433552202b99086ecd",
+      "date": "2016-10-04",
+      "photo": "18f816bf3124602c8639c2ff82e3406d0c8e38824d7e746fe699038763c5818a",
+      "model": "e57f55078a54abaa372c83c44f99a95763b50978d348aa8e0897c3a44775f2df",
+      "yaw": -0.0756178,
+      "note": "The cream bay and small metal rail over the garage are missing from this flat brown house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "637e0fffbbf03c029039b30323965ec58e7b5449a2888eaa10aa0e172ac776ab",
+        "note": "The projecting cream room and small dark rail now step up from the grey house.",
+        "registration": {
+          "x": -1488.92,
+          "z": 7613.47,
+          "yaw": -0.0756178,
+          "recordedX": -1485.57,
+          "recordedZ": 7622.41,
+          "source": "67038df5bc769be857e48cd067f0a60855d41a5fcb1171433552202b99086ecd"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "637e0fffbbf03c029039b30323965ec58e7b5449a2888eaa10aa0e172ac776ab",
+          "use": "Residential parcel DAGid_37448_20261208 with one private garage and a sheltered home entrance.",
+          "roof": "Two floors with a short gabled section at the front, crest 60.61 m.",
+          "doors": "A metal entry grille is below the gable and a light sectional door sits to its right.",
+          "windows": "A smaller framed window faces out from the cream bay, beside a wider opening with a shallow iron rail.",
+          "access": "The low red planter borders the gate. Both the lower path and the uphill drive were walked in both directions."
+        }
+      }
+    },
+    {
+      "id": "0128308",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "64f6f229d969318baa416f1075ab82b5ad5e2ad49afe010d1a7467e0a1d0b64f",
+      "date": "2016-10-04",
+      "photo": "f7f803d458901bf23956142b5272851098e2206c686822585a20a58876cc1d14",
+      "model": "a60b08f90a55eece7c650f3009bc86cfc79a0c0538862382e3ee0b3dd520115d",
+      "yaw": -0.1156119,
+      "note": "White with green timber trim and a matching garage grid. The game places this treatment one house uphill.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "2e909ae2d678dcaac9bc4c5b2920efee4abc39dab5629158eff2ce27a900638f",
+        "note": "The green trim and garage grid now belong to the white house immediately downhill of the pink one.",
+        "registration": {
+          "x": -1487.43,
+          "z": 7621.18,
+          "yaw": -0.1156119,
+          "recordedX": -1484.64,
+          "recordedZ": 7629.46,
+          "source": "64f6f229d969318baa416f1075ab82b5ad5e2ad49afe010d1a7467e0a1d0b64f"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "2e909ae2d678dcaac9bc4c5b2920efee4abc39dab5629158eff2ce27a900638f",
+          "use": "Residential record DAGid_37447_20261208 agrees with the balcony over a single garage.",
+          "roof": "Two levels with a narrow framed gable above the left side, topping out at 62.42 m.",
+          "doors": "Light pedestrian grille on the left, green grid around the light garage panels on the right.",
+          "windows": "Green verticals edge the white projection, and the recessed right opening is behind a matching balcony rail.",
+          "access": "A pair of low planted edges leaves the gate and sloping driveway clear on foot."
+        }
+      }
+    },
+    {
+      "id": "0081364",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "3ebce2fbab76833eda373f033a6f0dcfd2e544a336cab0566560a5f19e46b0d2",
+      "date": "2016-10-04",
+      "photo": "36a9002415a3bcb1266d65392e4c252e8079958049e8c6e3cab1dd114772287a",
+      "model": "bc0cf74d48ed711d95615969ed03ff1e6f3954466fe9fd1e0fcfa6b2bd12b36a",
+      "yaw": -0.0601841,
+      "note": "Salmon boards and burgundy bars at both upper windows, with a matching garage grid. The game shows the downhill green balcony here.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "febd8c476359a2fb29968b17154ee85725972d93a1627d4b8b5fe2fe59b5d69b",
+        "note": "Pink siding and a burgundy grid now appear between the white and green home and the white shingled one.",
+        "registration": {
+          "x": -1486.28,
+          "z": 7628.35,
+          "yaw": -0.0601841,
+          "recordedX": -1483.83,
+          "recordedZ": 7636.54,
+          "source": "3ebce2fbab76833eda373f033a6f0dcfd2e544a336cab0566560a5f19e46b0d2"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "febd8c476359a2fb29968b17154ee85725972d93a1627d4b8b5fe2fe59b5d69b",
+          "use": "The gated house with its own garage matches residential record DAGid_37446_20261208.",
+          "roof": "Two levels. The left room projects to a 63.91 m gable, with the garage uphill.",
+          "doors": "A dark grille occupies the lower side. The garage has deep red rails and a glazed top row.",
+          "windows": "Salmon horizontal siding, a narrow barred window in the projection and a wider barred opening with shutters.",
+          "access": "The lower entrance and higher drive match the direction of the slope. The walker reached both and backed out."
+        }
+      }
+    },
+    {
+      "id": "0131973",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "41fbbc6b994a1a94a456875223b9cb02928b3769db9a89a6d145b5514f8257f7",
+      "date": "2016-10-04",
+      "photo": "8a335a57b1b120ac6ebf4a8d0e64123a8294a1e0fb191627c7fc554ec164693a",
+      "model": "a914a7447c342cac627560e1e50573aae5527213cd077d4d9ecdace77370cb87",
+      "yaw": -0.9495314,
+      "note": "A short white shingled projection just uphill from the pink house has a narrow dark window. The gate and garage are partly hidden.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "77ec247656c6bf8527f4188b2927d7e851409e8ef698aceba5a20fb5dad25b79",
+        "note": "The white shingled projection follows the break in the footprint. Parked vehicles and the oblique angle leave the garage and its approach uncertain.",
+        "registration": {
+          "x": -1484,
+          "z": 7645.6,
+          "yaw": -0.9495314,
+          "recordedX": -1480.66,
+          "recordedZ": 7649.99,
+          "source": "41fbbc6b994a1a94a456875223b9cb02928b3769db9a89a6d145b5514f8257f7"
+        }
+      }
+    },
+    {
+      "id": "0112732",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "d83c1782c1c6df1c9677d3987030d7d3a2f2ccba04a56388abf95f02760eb085",
+      "date": "2016-10-04",
+      "photo": "c290f96f776bfbb05eaa6c620b73100eb1eb8f9ec38d9444312e209209287d5b",
+      "model": "486576ccdbeb8259ba5cdcedf6edc28c3de0cd6f86df75f68d2b34be35ea2e56",
+      "yaw": -1.0362476,
+      "note": "The oblique view shows a yellow gable between white and orange houses. The ground floor is obscured by vehicles and planting.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "c1d023147a28cf5ca0e160981bd85dd7c5b57bc7dbe987c5d9718191e282c1f1",
+        "note": "The yellow house now has the gable and barred high window seen next to the orange house. The gate and driveway are obscured.",
+        "registration": {
+          "x": -1483,
+          "z": 7655.6,
+          "yaw": -1.0362476,
+          "recordedX": -1477.77,
+          "recordedZ": 7663.64,
+          "source": "d83c1782c1c6df1c9677d3987030d7d3a2f2ccba04a56388abf95f02760eb085"
+        }
+      }
+    },
+    {
+      "id": "0125331",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "fba300535414f0d6e01d5ae048be662a07f59a03d33f2416f35c0f755adb62fd",
+      "date": "2016-10-04",
+      "photo": "4a44b4bc34cf0507e0ba021ccd7212008b45fa0d1d1a768c5c270a0412aae93a",
+      "model": "b516b6059401e0f2bf63e1cc3b89eea6c344a4b42d10b1035c0642be3e2f5410",
+      "yaw": -0.1620757,
+      "note": "Orange boards, dark rectangular frames and a grille behind planting appear as standard punched windows in a flat ochre wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "24eb3fe8aff126162f92a8a482154b050b7c5018b52b7e563d3b8d3ca1d0ae94",
+        "note": "The orange flat-topped front now has its own grille, framed garage and a short hood instead of a regular window grid.",
+        "registration": {
+          "x": -1483.03,
+          "z": 7651.69,
+          "yaw": -0.1620757,
+          "recordedX": -1483.02,
+          "recordedZ": 7643.41,
+          "source": "fba300535414f0d6e01d5ae048be662a07f59a03d33f2416f35c0f755adb62fd"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "24eb3fe8aff126162f92a8a482154b050b7c5018b52b7e563d3b8d3ca1d0ae94",
+          "use": "The side-by-side gate and private garage match residential parcel DAGid_37443_20261208.",
+          "roof": "Two levels under a shallow stepped cap at 69.58 m, without the neighboring gable.",
+          "doors": "A broad grille between plants and a matching orange panel door under a narrow shade.",
+          "windows": "Vertical boarding on the projecting left room, horizontal courses at right and two dark window surrounds.",
+          "access": "The lower entry path separates the planted beds. The upper garage apron meets the steep sidewalk. Both were walk tested."
+        }
+      }
+    },
+    {
+      "id": "0132124",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "b51cb9fa59fc6027af127dc9895e8248f99474017141155d049e6ec4f83a3dcb",
+      "date": "2016-10-04",
+      "photo": "8b679682b99c0fd1e3590968aef5d08a52533eed679ce3bb56dd620d1337e6d5",
+      "model": "ceacd22c54daf75e3350eb60b1db0a479f7af9dce2e92a63fdb62c5e17ee02e8",
+      "yaw": 0.0165436,
+      "note": "Brown frames and white siding surround a flowering vine and upper projection. A blue vehicle masks the threshold.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "f77456dbc511ffa1c6327606924d14f5ab315dd31534602b784cc057864d7fd7",
+        "note": "The revised white house has brown window frames and red flowers around the grille. The parked blue vehicle hides most of the apron and gate base.",
+        "registration": {
+          "x": -1480.97,
+          "z": 7665.19,
+          "yaw": 0.0165436,
+          "recordedX": -1480.64,
+          "recordedZ": 7671.49,
+          "source": "b51cb9fa59fc6027af127dc9895e8248f99474017141155d049e6ec4f83a3dcb"
+        }
+      }
+    },
+    {
+      "id": "0115758",
+      "segment": "12886000",
+      "angle": 4,
+      "baseline": "ff2c6a4d07e25df2cc84ef52264265fd0c629355",
+      "source": "689a647529bf1efbff067ef2af2e0f57a41e2e7c7ad50cd19a74ca1152859daf",
+      "date": "2016-10-04",
+      "photo": "25c6915cecda66a3cc96c92df988c6edb95beca8c7ed3f2808e597af36ca2ad3",
+      "model": "c5275df89783daffb4fbdf00374662facf95e867ebf85523f3d53cce40ea43ce",
+      "yaw": -0.9383897,
+      "note": "Yellow siding, a green lower return and a red garage surround are missing at the uphill corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-1",
+        "model": "ce17fdc8860d66425f37e969aff4931cc8a0fb10dd9c722c9fe56976a26e7a0b",
+        "note": "The upper corner now has yellow boards, a sage return and dark red trim. The downhill view shows the gated entrance beside its garage.",
+        "registration": {
+          "x": -1475.6,
+          "z": 7689.26,
+          "yaw": -0.9383897,
+          "recordedX": -1473.18,
+          "recordedZ": 7684.75,
+          "source": "689a647529bf1efbff067ef2af2e0f57a41e2e7c7ad50cd19a74ca1152859daf"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "ce17fdc8860d66425f37e969aff4931cc8a0fb10dd9c722c9fe56976a26e7a0b",
+          "use": "Residential corner DAGid_37439_20261208 shows a single garage and sheltered gate with an upper living floor.",
+          "roof": "Two levels with a red-edged, nearly level eave wrapping the corner at 77.41 m.",
+          "doors": "Red-framed panel garage on the uphill side, with a dark grille under the downhill projection.",
+          "windows": "The paired upper openings are in yellow boards. Narrow windows continue around the green and yellow return.",
+          "access": "The apron reaches the corner before the side street. Tests reached the grille and garage and returned clear of the beds."
+        }
+      }
     }
   ]
 }

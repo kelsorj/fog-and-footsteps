@@ -54,6 +54,13 @@ test('Only five documented exterior checks tied to a distinct street render coun
   const testCoverage = (v) => coverage(survey, [v, entry('1', 'obscured')], [entry('1')])
   assert.equal(testCoverage(view).total.verified, 1)
   assert.equal(testCoverage(view).groups[0].verified, 1)
+  const registration = { source: view.source, x: 1, z: 2, yaw: 0.1 }
+  const alignedBaseline = { source: view.source, date: view.date, photo: 'f'.repeat(64), model: '1'.repeat(64), yaw: 0.1 }
+  const aligned = (overrides) => testCoverage({ ...view, recheck: { ...view.recheck, registration, alignedBaseline, ...overrides } })
+  assert.equal(aligned({}).total.verified, 1)
+  assert.throws(() => aligned({ registration: { ...registration, source: '2'.repeat(64) } }), /Invalid street verification/)
+  assert.throws(() => aligned({ alignedBaseline: { ...alignedBaseline, yaw: 0.3 } }), /Invalid street verification/)
+  assert.throws(() => aligned({ alignedBaseline: { ...alignedBaseline, model: evidence.render } }), /Invalid street verification/)
   assert.equal(coverage(survey, [], [view]).total.verified, 0)
   assert.throws(() => testCoverage({ ...view, finding: 'obscured' }), /Invalid street verification/)
   for (const bad of [{ access: '' }, { use: evidence.doors }, { inspected: '2022-01-01' }, { render: view.model }]) {
@@ -106,4 +113,21 @@ test('Neighborhood report agrees with the current logs and street index', () => 
     readFileSync('docs/visual-coverage.md', 'utf8'),
     'Run npm run survey:coverage after adding comparisons',
   )
+})
+
+test('Aligned block cameras match the indexed sources and game rechecks', () => {
+  const views = JSON.parse(readFileSync('src/registeredViews.json'))
+  const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+  const found = new Set()
+  for (const { id, source, yaw, recheck } of entries) {
+    if (!recheck?.registration) continue
+    const pose = views[id]
+    assert.match(pose.ref, /^(?:[0-9]{7}(?:\/[1-3])?|side\/[0-9]+\/[01]\/[0-9]+)$/)
+    assert.equal(pose.source, source)
+    assert.equal(pose.yaw, recheck.alignedBaseline?.yaw ?? yaw)
+    for (const k of ['x', 'z', 'yaw', 'source']) assert.equal(pose[k], recheck.registration[k])
+    assert.ok(!found.has(id))
+    found.add(id)
+  }
+  assert.deepEqual(found, new Set(Object.keys(views)))
 })

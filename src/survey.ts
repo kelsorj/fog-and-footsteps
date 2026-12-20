@@ -8,6 +8,7 @@ import { sites } from './buildingReview'
 import { readWallState, loadWalls, wallUrl, type Face, type WallState } from './wallPhotos'
 import roofs from '../docs/roof-survey.json'
 import aerialChecks from '../docs/aerial-checks.json'
+import views from './registeredViews.json'
 import { sloatWings } from './sloatPlan'
 
 // Several landmarks are assigned to cross streets. Use the same walkable
@@ -382,17 +383,26 @@ function compare(
   section.append(load)
 }
 
+// Measured from the street sequence, curb openings and surveyed lot edges.
+// A refreshed index must never apply an old correction to a different frame.
+const registeredViews = new Map(Object.entries(views))
+
 function previewLink(id: string, outside: boolean, alternates = 0, preferAlternate = false) {
   const section = get('reference')
   const result = document.createElement('div')
   const camera = document.createElement('select')
-  if (alternates) {
+  const registered = registeredViews.get(id)
+  if (alternates || registered) {
     camera.setAttribute('aria-label', 'Street photo angle')
     camera.add(new Option('Primary view', ''))
     for (let i = 1; i <= alternates; i++) camera.add(new Option('Alternate view ' + i, '/' + i))
     if (preferAlternate) {
       camera.value = '/1'
       camera.options[1].text = 'Alternate view 1 · suggested'
+    }
+    if (registered) {
+      camera.add(new Option('Aligned block view', '/aligned'))
+      camera.value = '/aligned'
     }
     section.append(camera)
   }
@@ -402,7 +412,14 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
     camera.disabled = true
     load.textContent = 'Loading photo…'
     try {
-      const { image, photo, yaw, panorama, positionShift } = await data('photo/' + id + camera.value)
+      const view = camera.value === '/aligned' ? registered : undefined
+      const { image, photo, yaw: recordedYaw, panorama, positionShift } = await data('photo/' + (view?.ref ?? id + camera.value))
+      if (view) {
+        const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(photo?.id))
+        const source = Array.from(new Uint8Array(hash), (b) => b.toString(16).padStart(2, '0')).join('')
+        if (source !== view.source) throw Error('Street photo changed')
+      }
+      const yaw = view?.yaw ?? recordedYaw
       if (!photo || photo.license !== 'CC-BY-SA-4.0') throw Error('No licensed image')
       const img = new Image()
       img.alt = 'Nearby photo for review'
@@ -419,6 +436,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
         link('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0'),
         projected ? ' · perspective crop' : ' · full frame',
         projected && !panorama ? ' · dark borders are outside the camera view.' : '',
+        view ? ' · Aligned to the block. Camera adjustment ' + num(Math.hypot(view.x - photo.x, view.z - photo.z)) + ' m.' : '',
         ' · Check the address.',
       )
       result.replaceChildren(projected ?? img, by)
@@ -453,7 +471,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
       }
       if (outside)
         by.append(' This footprint is outside the base terrain. Check map coverage before comparing in 3D.')
-      else if (projected) compare(result, id, { x: photo.x, z: photo.z, yaw }, projected)
+      else if (projected) compare(result, id, { x: view?.x ?? photo.x, z: view?.z ?? photo.z, yaw }, projected)
     } catch {
       load.textContent = 'Photo unavailable · retry'
     } finally {

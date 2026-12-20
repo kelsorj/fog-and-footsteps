@@ -38,11 +38,16 @@ export function showComparison(target: HTMLElement, id: string, angle?: string) 
     const note = document.createElement('p')
     const label =
       r.finding === 'mismatch' ? 'Difference' : r.finding === 'obscured' ? 'Obscured' : 'Partial view'
-    const camera = r.angle ? 'Alternate ' + r.angle : r.view
+    const camera = r.angle === 4 ? 'Aligned block view' : r.angle ? 'Alternate ' + r.angle : r.view
     note.textContent =
       [angle ? '' : camera, label, r.date + ' photo'].filter(Boolean).join(' · ') + ' — ' + r.note
     target.append(note)
     if (r.recheck) {
+      if (r.recheck.alignedBaseline) {
+        const before = document.createElement('p')
+        before.textContent = 'Aligned block view · ' + r.recheck.alignedBaseline.note
+        target.append(before)
+      }
       const follow = document.createElement('p')
       follow.textContent = 'Rechecked · ' + r.recheck.revision + ' — ' + r.recheck.note
       target.append(follow)

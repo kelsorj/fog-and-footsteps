@@ -147,6 +147,12 @@ function endWall(b: Batch, lot: Building, near: boolean) {
   shell(b, parts, lot.p, lot.base - 0.72, top, 0xe8d8bd)
   hood(w, parts, w.len, w.len / 2, top - 0.16, 0.16, 0.31, 0xc9b796)
   if (university) {
+    const front = wall(b, lot, 2)
+    garage(front, 5.49, b.at(...point(front, 5.49, 0)), 3.1, ivory, true)
+    const bay = projection(front, parts, 1.96, 3.88, 54.47, top, 0xe8d8bd)
+    windowPane(bay, 1.91, 55.22, 2.24, 1.68, 3)
+    windowPane(front, 5.59, 55.31, 1.85, 1.54, 2)
+    if (near) for (const x of [0.38, 1.41, 2.44]) shrub(front, x, 0.72, 1.07)
     ridge(w, 0.1, w.len - 0.1, top, 58.12, 6.87, 0x625650, 0xdbceb8, true)
     ridge(w, 4.17, 6.51, top, 58.25, 1.83, 0x7d6d5d, 0xdcc8b5, false, 0.29)
     parts.push(volume(w, w.len / 2, -3.42, w.len, 6.88, top, 58.12), volume(w, 5.34, -0.78, 2.36, 2.1, top, 58.25))
