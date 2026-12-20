@@ -306344,6 +306344,1546 @@
       "model": "ec28b62f9509b48d36981dd738039641d3d195c4e7cc3dfa31987bbf111e01f1",
       "finding": "partial",
       "note": "Both blue frames appear behind the parked car, and the shingled roof rises above the yellow wall."
+    },
+    {
+      "id": "0061823",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "3dc3cbd78982350b259e918d2c6328a34e39c9cdd9009afed5dbfa1c055b2921",
+      "yaw": 0.0313161,
+      "photo": "cd521ce3c9e01a99a25c94446203518a889ecad75fc29221e29ffe7c7ab1edfc",
+      "model": "b0147b95841cc435db90dfd970a7e97946e08f1f21b86802e5b7ff92dda963b1",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The corner has cream siding with red trim, a projecting right upper window and a red garage grid where the game uses a flat row of small brown windows. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0090757",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "79216a2d627d8387fdbfc7173f639af1efd9b251e837f4eb477e6f6ee2f98449",
+      "yaw": -0.1597614,
+      "photo": "a2227795585b02f92930710e29fa9a02ca049115591c0931744a8fa7d76b9e6e",
+      "model": "8ea89a16d30f4e777ad2964a23e46d080a8681678a8e87408ff1d214066f197b",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. Scaffolding shades much of the facade between the red corner and the apricot bay. A truck covers one side of the apron. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0082694",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "a1a2d17526c646c323733f4ef607cfeaccdf6a1a3177b3268ddbd5112f4e0d8a",
+      "yaw": -0.2811013,
+      "photo": "485ca336eff15c1e2cfc255b81c057220f8037d61ed7a12fc86bb19d0b65d97c",
+      "model": "d8f92966db1a8adcee4aed1cfb901c1742855ba3d59ba29339ce26e6a8d6bb5c",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. An orange trimmed boxed window and cream rollup face University beside a left entrance. The model has no equivalent. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0074736",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "ebe1651fb19167fa913e9a7e5a9ad7d4abaa04168c5648574d3c20df3b8cf865",
+      "yaw": -0.530202,
+      "photo": "23f738112da50a1c02025d6f8bce97e05980ebac7a7be2595563bb35d0b99567",
+      "model": "6487360857e260b570547301299dcb2aa31c3d627f368682492b62131f7def8c",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The brown projecting window with a dark crosshatched garage beside the red front appears here. The model repeats a row of small upstairs openings. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "ffa375b6dd110f6ff1d20aff1b61cefab044e1ea1392d9a1edea9ee71a472f03",
+        "note": "The projecting red upper wall continues across both openings to the yellow house.",
+        "registration": {
+          "x": -1605.63,
+          "z": 6908.41,
+          "yaw": -0.2505602,
+          "recordedX": -1606.66,
+          "recordedZ": 6916.3,
+          "source": "ebe1651fb19167fa913e9a7e5a9ad7d4abaa04168c5648574d3c20df3b8cf865"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "ebe1651fb19167fa913e9a7e5a9ad7d4abaa04168c5648574d3c20df3b8cf865",
+          "date": "2023-10-10",
+          "photo": "58c635961075c45a3095a0467b30b34cbd18c1e4ca8ed041171a780d11902c00",
+          "model": "b1c1c5a7e2276796442279ccd66547badccbf86978c495a6785e3681373e5d2d",
+          "yaw": -0.2505602,
+          "note": "The photo shows a red garage with four lights, right gate and two upper window groups framed by white strips. The game texture clips the upper half."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "ffa375b6dd110f6ff1d20aff1b61cefab044e1ea1392d9a1edea9ee71a472f03",
+          "use": "Residential parcel DAGid_32937_20261208 with an individual gated entry and private garage.",
+          "roof": "Two levels terminate in a straight pale roof edge at 64.67 m, just below the brown projection.",
+          "doors": "Four decorative lights across a red door to the left of a separate metal gate.",
+          "windows": "Two approximately equal groups with four vertical white edges on the red projection.",
+          "access": "The driveway runs from the pavement beneath the red wall. Tested the door and the right entrance separately and returned to the curb."
+        }
+      }
+    },
+    {
+      "id": "0078325",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "eb171f6d8ff304254c2579d1623439a6c6e49e04a69956eaf9c5bdde32421e65",
+      "yaw": -0.5407447,
+      "photo": "b3c50626521c49fcab3da50da0e91d5ec09fa2beb0e16e220e3ba02fdd6fe31b",
+      "model": "9161b6206626e92069e97862744198c8f54b424d8788f1d1dc7619fab2b77ab9",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The red upper front has white stripes and a matching red garage with a right entry. Only part of that elevation is on the model. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "22472d795e6f285eb0c692081805212d3ef81c9b596cc9303aaefacc05a885f5",
+        "note": "The yellow projection, pair of brown window groups and four garage lights now match. A car covers the end of the drive.",
+        "registration": {
+          "x": -1603.81,
+          "z": 6915.5,
+          "yaw": -0.2290855,
+          "recordedX": -1605.5,
+          "recordedZ": 6923.63,
+          "source": "eb171f6d8ff304254c2579d1623439a6c6e49e04a69956eaf9c5bdde32421e65"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "eb171f6d8ff304254c2579d1623439a6c6e49e04a69956eaf9c5bdde32421e65",
+          "date": "2023-10-10",
+          "photo": "c8840a7465fb3dd3f4caf8dad703e787b30f1af30ecf0c0b68e915b745ca83b2",
+          "model": "0955034ea413fca2c2121d820583064e56fe4690fa996d8c7c42ca7912a3a438",
+          "yaw": -0.2290855,
+          "note": "The yellow cantilever and right entrance are cropped in the model. A vehicle overlaps the left side of the driveway."
+        }
+      }
+    },
+    {
+      "id": "0077672",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "bef79f95eef19f108e7d50eb145940725365fd367c0c73c34e89c85fd907f142",
+      "yaw": -0.490344,
+      "photo": "91146450a2dee4e133c075ead746de13e1658f6b95353ed3a5515978abdb5dea",
+      "model": "50276f0d82dfbce33c6f35fa801cdab426e4cc0ad8ad66b4fcb101e7dd4dfd97",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The yellow upper projection with two dark framed windows over a wide white door and a grille is offset in the game. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "1ac20bef101851869b36437413a4b9e98e34f07f917f99684ee025398496d4c5",
+        "note": "Horizontal siding, the red grid below it and the narrow grille are present. The bins obstruct the right side and the game tree covers the upper corner.",
+        "registration": {
+          "x": -1602.57,
+          "z": 6922.51,
+          "yaw": -0.1827281,
+          "recordedX": -1604.33,
+          "recordedZ": 6930.91,
+          "source": "bef79f95eef19f108e7d50eb145940725365fd367c0c73c34e89c85fd907f142"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "bef79f95eef19f108e7d50eb145940725365fd367c0c73c34e89c85fd907f142",
+          "date": "2023-10-10",
+          "photo": "04172c3684520b4b76912881d03d39ec753be53a503a70fd9175458c378a0e5b",
+          "model": "69fb5be4480e0b2947567c5b3bb5e90c3379502d3e45474845b432a48e20b739",
+          "yaw": -0.1827281,
+          "note": "Siding above a red gridded garage is replaced with windows and two trees on the game wall. Bins partly block the apron."
+        }
+      }
+    },
+    {
+      "id": "0075597",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "bef79f95eef19f108e7d50eb145940725365fd367c0c73c34e89c85fd907f142",
+      "yaw": -0.1787282,
+      "photo": "a614bae495dfba37e493937f8aaa6f7935d6cde6e94817014004b85526f83916",
+      "model": "3a9335b94ce2d7ee6e4b032f5dbc66339622eb022f1b75144aa40063b4d38cea",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. Two window groups span red siding above a white door with dark crossbars. The game has a grey wall and trees. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0074271",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "bef79f95eef19f108e7d50eb145940725365fd367c0c73c34e89c85fd907f142",
+      "yaw": 0.1455163,
+      "photo": "db5c5562b16280f28958327b575890712fd900e0fc7b8361f60a9189dbd3d016",
+      "model": "1ed61a36e85d221bd039aa3b3063796a7bc2974db581c02880f323ec46608219",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. White framed brown garage panels below a brown cantilever and a narrow right gate appear only partly in the game. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0077537",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "32f0664c4a1a50cdd6a096d989d2ac58b3193bc90f172d5cb18364292c7cb5b3",
+      "yaw": 0.1742323,
+      "photo": "be3354db863ec2a064693a463510b076703d48c60546ac87e0246631f111445e",
+      "model": "4fb971921d5b5300e2146be1cd576299dfbb7b7d770d7ed40ed10b7c242776e1",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. A warm yellow upper wall with rails under the windows replaces the cropped strip of garage and window on the game face. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0085667",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "83386a1f47e939b23db18cb497b81ae1c46697a87a744b3f472b99a5bc95fa04",
+      "yaw": 0.2376102,
+      "photo": "4c761577ce501d897ab88dc81c4fd7e70dd5af9dd90bf28cfa407f58fb68f7f3",
+      "model": "ab64aea5bbd9befc0b87607c11d6ebbcac925a0d852d130eab0953b6c4e335c9",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The white house with a wide garage and right grille follows the yellow house. Its upper storey is cut off on the texture. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0071935",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "e21c9aade42154ad743fa86201e800eb851daeb998e81bfe3152b8bb67ff3098",
+      "yaw": -0.2300066,
+      "photo": "cbea8666a37993164e3239d3515e405ae0721f605ffa2020836449a7a3db7aff",
+      "model": "7b158ef3a9f17a2959359c20ebf89aed3cb922953feadcbb32bbcde0a45d585f",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The white house has blue outlines, a broad light garage and two planter pots. The texture cuts off the sill and cornice. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0120572",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "e21c9aade42154ad743fa86201e800eb851daeb998e81bfe3152b8bb67ff3098",
+      "yaw": 0.1323972,
+      "photo": "ca86c1d301cfa6cff1f57a517c0c40a1160b824bf36529f683cf1357962d4fee",
+      "model": "24c18c8ef9b9ab661a49ea9b4e3eefb0072397f40cfb21d7feed18f00bfba9c2",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The peach garage between two columns with side lights above and the entrance on its right appear only partly. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0093172",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "77e8e1487e65398e0a0416a16e7d12345c5335cf504f5dc4aade95918aef221b",
+      "yaw": 0.1144594,
+      "photo": "9fb93750d2cf4617ffd6217b8bcc10631864ece396a27f88ee5d207c565cb9c9",
+      "model": "275fd09a51487dcda9f18abed2ecc624a0e4d85af8d3fcc6491293a693e2d827",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The grey upper window group is above a dark red wall with a light garage. The game combines sections of adjoining houses. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0118519",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "969aa4946cae2309766d137295464aaf16efc56c61d013e62dda3dac9ad360cc",
+      "yaw": -0.6295514,
+      "photo": "99a4aff1dccacf4e94aa87145b028e28a3484f952e2ddc0ebb9696bc42d1d411",
+      "model": "9ed164707cbe9eeb8fc35fe0c826d75385e164720aafc4cc5d7ecfadbf797273",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. A salmon projecting upper wall with two guard rails is missing from the brown elevation. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "387abc78d7230b791bdd3a3d6d6cd98d5f4c16dd01e197a60fc5a160f7864128",
+        "note": "The dark green home now stands between the salmon and pale corner homes. Its garage follows the downhill grade.",
+        "registration": {
+          "x": -1594.07,
+          "z": 6984.67,
+          "yaw": -0.3220476,
+          "recordedX": -1594.38,
+          "recordedZ": 6992.16,
+          "source": "969aa4946cae2309766d137295464aaf16efc56c61d013e62dda3dac9ad360cc"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "969aa4946cae2309766d137295464aaf16efc56c61d013e62dda3dac9ad360cc",
+          "date": "2023-10-10",
+          "photo": "daf31a6387cbd14610bb1ede50a34fa706583489c9b29b3cd1e0b88ee67a7142",
+          "model": "96bffba2327afc888dca494af146e5e395fd2e9856c4f446ad141396a98cbc92",
+          "yaw": -0.3220476,
+          "note": "Two light edged upper openings above a dark green garage and grille are truncated at the edge of a bare patch of ground."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "387abc78d7230b791bdd3a3d6d6cd98d5f4c16dd01e197a60fc5a160f7864128",
+          "use": "Residential parcel DAGid_32927_20261208 has an individual garage below a projecting domestic upper level.",
+          "roof": "Two levels under a shallow light projecting roof edge at 62.36 m between adjacent roof steps.",
+          "doors": "Dark narrow gate on the left and green garage on the right with a top band of dark lights.",
+          "windows": "The charcoal-green siding has paired light framed windows with distinct lower divisions.",
+          "access": "The continuous sloping drive crosses to the right bay. Both the garage and gate stopped the walker at 0.33 m and allowed the return."
+        }
+      }
+    },
+    {
+      "id": "0050514",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "969aa4946cae2309766d137295464aaf16efc56c61d013e62dda3dac9ad360cc",
+      "yaw": -0.1829517,
+      "photo": "702404ce475389e9477a69569b07654f7034ae7b0fc39dd01ed4a53915c4ba1a",
+      "model": "3b24d1db0f62258ea081e7110ce099721c50883c3d825ae1ad4ae8e94cca6aa7",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The dark green projecting wall over an olive garage and left entrance is cropped along its white roofline. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "1bb2c59d0e466e982fa69d1be88479f9f1ff5ddf3754b5fb66ce2eb8a272dc18",
+        "note": "The pale projecting end house and sloping Felton return are now present in both street directions.",
+        "registration": {
+          "x": -1594.16,
+          "z": 6980.07,
+          "yaw": 0.657945,
+          "recordedX": -1594.38,
+          "recordedZ": 6992.16,
+          "source": "969aa4946cae2309766d137295464aaf16efc56c61d013e62dda3dac9ad360cc"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "969aa4946cae2309766d137295464aaf16efc56c61d013e62dda3dac9ad360cc",
+          "date": "2023-10-10",
+          "photo": "e8ab46d648147891ffc21364a5a211b28884bc1557b3104490b156e304aff45a",
+          "model": "a11c900d1e2a2fe0bb97d2536673bd948965c016033f3e46d1d2a733d2721ece",
+          "yaw": 0.657945,
+          "note": "A white garage and ornate grille carry the pale projecting corner above the drop to Felton. The model stops one house early."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "1bb2c59d0e466e982fa69d1be88479f9f1ff5ddf3754b5fb66ce2eb8a272dc18",
+          "use": "Residential corner parcel DAGid_32926_20261208 with private garage and upper domestic windows on both streets.",
+          "roof": "The lowest two-storey flat roof on the row has a 61.51 m return and a straight overhanging side edge.",
+          "doors": "Dark ornate grille to the left of a light gridded garage terminating before the corner.",
+          "windows": "Two front groups in pale siding turn to five groups over two lower windows confirmed from Felton.",
+          "access": "The garage opens above the curb bend with the pedestrian gate uphill. I walked both routes out and back beside the corner."
+        }
+      }
+    },
+    {
+      "id": "0096437",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "c11dc3bd2b1ae60853e08782272b4586d13881175b2b0f1f4bf8b4cfac1cb828",
+      "yaw": 3.0116642,
+      "photo": "b655c6ebd3c6e801695028658e39bb85ab9870d5a6658c8ab62d75b8c717bf28",
+      "model": "061fc568f89972ca0b02d33658b6d744dcaf6f22aa9499fbcda4e1c4c225d83c",
+      "finding": "partial",
+      "note": "The wooden fence abuts the right side of the pale stepped house. The model shows a painted teal blank corner.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "68c321905d0d940f01e42dfc75feeb0ddd0961df331931d3e409f6c3fb03b581",
+        "note": "The white garage, pink barred projections and wood fence now bound the gap at the side.",
+        "registration": {
+          "x": -1604.18,
+          "z": 6891.15,
+          "yaw": 2.516531,
+          "recordedX": -1609.49,
+          "recordedZ": 6899.59,
+          "source": "c11dc3bd2b1ae60853e08782272b4586d13881175b2b0f1f4bf8b4cfac1cb828"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "c11dc3bd2b1ae60853e08782272b4586d13881175b2b0f1f4bf8b4cfac1cb828",
+          "date": "2023-10-10",
+          "photo": "96a15a0ff67c85d434fd95b5b5a6b7f162863e1424edbdbcb217011963b924cb",
+          "model": "c59f9054cd0dcd87f7a93e6f0d23e20bd295644307953afb2e8f5ac1fe9c5d61",
+          "yaw": 2.516531,
+          "note": "The game has angled blue bays with no garage. The pale house has pink trim, window bars and a white double door beside the wood fence."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "68c321905d0d940f01e42dfc75feeb0ddd0961df331931d3e409f6c3fb03b581",
+          "use": "Residential parcel DAGid_32976_20261208 with individual parking alongside the fenced yard.",
+          "roof": "The two-storey pink wall has a raised vertical strip at the split and a roof at 65.76 m.",
+          "doors": "White double-width garage beside a left metal screen, with timber fencing immediately on the right.",
+          "windows": "Two broad projecting pink sections have barred panes and a darker recessed division.",
+          "access": "The gap between the parked vehicles reveals the sloping apron left of the fence. The walker reached both entries and returned."
+        }
+      }
+    },
+    {
+      "id": "0035789",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "ebe1651fb19167fa913e9a7e5a9ad7d4abaa04168c5648574d3c20df3b8cf865",
+      "yaw": -2.8417796,
+      "photo": "2e12304af5e202dd9dcd6aca2a70c46d8b7acb58941e8a9e25fe3a68ed45f745",
+      "model": "317251cd64e6f4720d794b2719230e82576d962f79b983673b87e5b2c4e00962",
+      "finding": "mismatch",
+      "note": "A pale red bay projects above brickwork, a left grille and white divided garage. The game substitutes a brown flat elevation."
+    },
+    {
+      "id": "0032616",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "eb171f6d8ff304254c2579d1623439a6c6e49e04a69956eaf9c5bdde32421e65",
+      "yaw": -2.9532113,
+      "photo": "9289d5cab3becf2c14164c23ee9ca041ce6705e1062fe4ee18ab90b16be9eb7e",
+      "model": "bfcd35336e074f327bbff60e384366844f99dbf2bb1d21980f591e978d82269d",
+      "finding": "mismatch",
+      "note": "A red tiled brow covers a salmon extension above a white garage with the door on the right. The model shows a brown garage grid.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "cce20380ada1b1f4b51ac2d187acc324ec294db1d22b6a64359a284bf0f0b6f9",
+        "note": "The terracotta strip now runs over the peach upper front with a distinct lower red wall.",
+        "registration": {
+          "x": -1600.95,
+          "z": 6914.74,
+          "yaw": -3.4483446,
+          "recordedX": -1605.5,
+          "recordedZ": 6923.63,
+          "source": "eb171f6d8ff304254c2579d1623439a6c6e49e04a69956eaf9c5bdde32421e65"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "eb171f6d8ff304254c2579d1623439a6c6e49e04a69956eaf9c5bdde32421e65",
+          "date": "2023-10-10",
+          "photo": "9ce3db9351efbfc80699ea9c7ba6b10b52a1e782415d770e5a9efe5e39a94f49",
+          "model": "ac693d6fb4a4f192122cd40b7b44e5527d0b2b29429da332ed4a61ac7e53c6a8",
+          "yaw": -3.4483446,
+          "note": "The garage has a white grid and a separate right arch below an orange projection with a tiled edge. The game has flat brick and a brown panel door."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "cce20380ada1b1f4b51ac2d187acc324ec294db1d22b6a64359a284bf0f0b6f9",
+          "use": "Residential parcel DAGid_32947_20261208 has one arch and one garage serving the dwelling.",
+          "roof": "A pitched tile strip crowns the second storey at 65.98 m below the neighboring balcony roof.",
+          "doors": "One broad white garage divided into three sections beside a separate arched right entry.",
+          "windows": "Two light trimmed upper groups set across the yellow peach wall, each with three panes.",
+          "access": "The broad concrete ramp rises between the wall edges and the pots flank the gate. Tested the uphill drive and gate and returned to street level."
+        }
+      }
+    },
+    {
+      "id": "0045056",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "bef79f95eef19f108e7d50eb145940725365fd367c0c73c34e89c85fd907f142",
+      "yaw": -3.0638293,
+      "photo": "1debf1658480e69703d78db2a6acc33a688437943fa970b75665c21d238cd1c8",
+      "model": "54aa2353790e825e497ffaf2ff80b9dd12dff67c1f3f901182340cf12c2806f1",
+      "finding": "mismatch",
+      "note": "The white stucco upper wall has a wide railed recess and two small yellow garages. Only one white door appears in the model.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "402041b177ca11463e2f48da0c5b9070615ed3d0ab6aa64cf2645d774d3a2e8d",
+        "note": "The pale recessed balcony is now above the two yellow doors and the right gate.",
+        "registration": {
+          "x": -1598.82,
+          "z": 6922.25,
+          "yaw": 2.7918867,
+          "recordedX": -1604.33,
+          "recordedZ": 6930.91,
+          "source": "bef79f95eef19f108e7d50eb145940725365fd367c0c73c34e89c85fd907f142"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "bef79f95eef19f108e7d50eb145940725365fd367c0c73c34e89c85fd907f142",
+          "date": "2023-10-10",
+          "photo": "8a8261688b906803ec718658149a4f05c08e515764a1d6b525b2a616a33fe880",
+          "model": "cdc2a19661cbe3aeaae0004b089df07b7d8a54fed7921a3cd14b6ee4acb2f1ec",
+          "yaw": 2.7918867,
+          "note": "The light balcony sits to the right of a row of small windows above yellow garages on a brick base. The game has a standard single door and white garage."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "402041b177ca11463e2f48da0c5b9070615ed3d0ab6aa64cf2645d774d3a2e8d",
+          "use": "Residential parcel DAGid_32948_20261208 has two private parking doors below the domestic balcony.",
+          "roof": "Two levels with a continuous shallow red tile roof at 66.98 m shared in profile with the salmon neighbor.",
+          "doors": "Two pale yellow single bays separated by brick-colored piers, with a separate gate on the right.",
+          "windows": "Four short white framed openings on the left and larger glazing inside the right balcony behind the white railing.",
+          "access": "The double drive is open to the curb. Three uphill tests reached the gate and both garage doors individually and reversed."
+        }
+      }
+    },
+    {
+      "id": "0038865",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "bef79f95eef19f108e7d50eb145940725365fd367c0c73c34e89c85fd907f142",
+      "yaw": 2.7718894,
+      "photo": "37ef6eefe402056dbada8203d46b6d5e9336bde6f4b6aef206a5986515ebc8a8",
+      "model": "60b0235bf809970c34d232cf35be2ee693c683f8d71a44f045fdaa3292b9a424",
+      "finding": "mismatch",
+      "note": "A second recessed balcony above two pale garages is on the pink front immediately left of the white home. The game wall has no garages."
+    },
+    {
+      "id": "0172292",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2016-09-20",
+      "source": "5364bba654ced0a264da8af29df48035c38807d7b13f1e78963089599f64297d",
+      "yaw": -1.7213767,
+      "photo": "715b0a35dcdcc29e4969ec8f7d61612f2efb267e46b9c5e6ce2db4c3a2e33930",
+      "model": "6efbcc23494885b83d54795a088aff72335cf4db6b2feb71e6b05accf026f469",
+      "finding": "obscured",
+      "note": "The setback outbuilding cannot be identified beyond the side wall on the cross street."
+    },
+    {
+      "id": "0057349",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "77e8e1487e65398e0a0416a16e7d12345c5335cf504f5dc4aade95918aef221b",
+      "yaw": -3.1132032,
+      "photo": "974fce7a46ff4bc694f2a31ca5899a614c475023c42fe6b2d3a3a708b1cd0173",
+      "model": "7c7945a745a3da3b1736a0553d5be9fec6045de06d947b458f9e990a460ba9ae",
+      "finding": "mismatch",
+      "note": "The recessed pale house behind hedges has a white garage below a long terrace. The game has a diamond decoration on a different garage."
+    },
+    {
+      "id": "0073588",
+      "segment": "12881000",
+      "baseline": "b146e1d2ce4a873b7f02fe62e3eb984c22dfaa38",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "3d4daa0899f24d5e8fdf830fa4b040bc76a5de533d5998fb5bf40d8cc89a79a8",
+      "yaw": 3.120842,
+      "photo": "bf3e6682079d4df1702bafcb2151e5f4a68db63d2729d6d0af30b3921eaedd1e",
+      "model": "5e1d1763eb7bad8cc0cf93cee1a89ec795f284a952b37741140a6ca4d6990f88",
+      "finding": "mismatch",
+      "note": "Twin narrow brown window frames and a dark grille beside the driveway are absent from the grey facade."
+    },
+    {
+      "id": "0061823",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "4982701ab16b25246f2568e134e4c4fd9ab7823445bb60cec4a280b0c4d5219a",
+      "yaw": -0.1726758,
+      "photo": "5207845f6fe084562d5b1def2a27c4bd2908a81abac3d464ddc4b21451e69b91",
+      "model": "58c981c2cff5914ea5893c108071afb21701166eeac6f4afabf229b9205259fe",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. A broad light window projects from the red edged cream corner above a patterned garage. A tall narrow recess stands on the left. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0090757",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "4982701ab16b25246f2568e134e4c4fd9ab7823445bb60cec4a280b0c4d5219a",
+      "yaw": 0.260175,
+      "photo": "7e3b2175a8f73c16d3fe03c7fef573735952045c309fa8b96cc424abd990b220",
+      "model": "a8af04672c21dbca66595289c63bb133e5df970066385cab2694ded80f3b41ad",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. Mesh and scaffolding conceal the upper front between the red and orange roof trims. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0082694",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "c5a34ddf32c9ea355d1a49edbbea342ebdb4f0a50645339ab0df77656d455f5b",
+      "yaw": 0.0947079,
+      "photo": "eddabaa50817d001b348cb0873c985fce08502fc387a8c25cdf5a4e292d183ab",
+      "model": "b84170f2a56c9a656fbc1cccf930bd482a1046740f4a37617531d76adbac2932",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The cream garage with four top lights sits beneath the right orange bay. The lower grille is on its left. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0074736",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "7f81cc8660f6588c1fe6062241a57818376dc1895bf0abd51e6731564e2edb90",
+      "yaw": -0.3132835,
+      "photo": "989eb6d5256913ee1975458dc81a6f0dfad5359ab3187e56b084d3339d218867",
+      "model": "e4e303d8aa45aad320f42ffd69f150eb4c8b5a60630ce1d26da86b9b01b864b2",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. Dark rails cross the brown garage below the right rectangular projection. The two-storey model repeats narrow panes. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0078325",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "ebe1651fb19167fa913e9a7e5a9ad7d4abaa04168c5648574d3c20df3b8cf865",
+      "yaw": -0.2385608,
+      "photo": "48d362d36865a71fabff1362f17f17048fa6bd0e48c435b035e692dc7e16b5fd",
+      "model": "45e3f3ce813ed9458671c74e1c15dcd5014f67d498ca62f5565d2ad177e4aeb2",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The full red projection has four white vertical strips, two window groups and a garage outlined in white. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0077672",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "eb171f6d8ff304254c2579d1623439a6c6e49e04a69956eaf9c5bdde32421e65",
+      "yaw": -0.2250855,
+      "photo": "be8f01e237c9ff2420586c47eb009ff8290a72a08738df6176deb58fef9dd111",
+      "model": "e9546ed12bdf11ee279914ec256ef46a4ec5b35e5656f4ac84a4f50556f8c309",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The buttery yellow house has a white four-light door, dark side gate and a pair of brown framed window groups. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0075597",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "32f0664c4a1a50cdd6a096d989d2ac58b3193bc90f172d5cb18364292c7cb5b3",
+      "yaw": -0.6535108,
+      "photo": "cd9eaeba9532dd819d1a3a5d5dcc8f41ae6a66073d599727626003eddab0b108",
+      "model": "39e8fccbcf8833525ae615443d2be932cb43627a39034ab75450743511018465",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The older red siding stretches across the white garage with red crossbars. Bins obscure the right jamb. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "efc3c2528df905fbc1e1c1c2f0a013c0b383c4d6577d5bdd1a441515f282b723",
+        "note": "The broad white grid, right gate and linked frames now occupy the brown frontage. Two tree crowns obscure parts of the game windows.",
+        "registration": {
+          "x": -1601.62,
+          "z": 6929.08,
+          "yaw": -0.0806678,
+          "recordedX": -1603.26,
+          "recordedZ": 6937.51,
+          "source": "32f0664c4a1a50cdd6a096d989d2ac58b3193bc90f172d5cb18364292c7cb5b3"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "32f0664c4a1a50cdd6a096d989d2ac58b3193bc90f172d5cb18364292c7cb5b3",
+          "date": "2023-10-10",
+          "photo": "47e4fe18e728a728d45159077ff70c0ee5167cde0d2e717fa570e72d493ab7cf",
+          "model": "a34e0e416c81ed16b400b3d8ea60bddba05a48ca20685df5fdef80ef5f80de80",
+          "yaw": -0.0806678,
+          "note": "The right grille, wide divided brown door and white framed upper window groups are cropped in the model."
+        }
+      }
+    },
+    {
+      "id": "0074271",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "32f0664c4a1a50cdd6a096d989d2ac58b3193bc90f172d5cb18364292c7cb5b3",
+      "yaw": -0.1246394,
+      "photo": "86636c7a3a8c4a8776cb696c7aed1eb76c4cb77d6fb10248fefe5c6a357aed82",
+      "model": "df5f020b6bcbd8b330124ccfeeca2068ab6b7e2556cba6261270419b732f4d4a",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The white divided brown garage, white window frames and metal grille appear here together. The game cuts away the right side. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0077537",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "83386a1f47e939b23db18cb497b81ae1c46697a87a744b3f472b99a5bc95fa04",
+      "yaw": -0.0602203,
+      "photo": "203b3375aa655687c011e9ad42c1ec879d906c43480b5a408f5da20b4d8450aa",
+      "model": "1d412aa43eecf73a34d64c553bb3897e3c33f4a6eac24947a93c94a5c3b0b235",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The second view shows two separate short rails below white framed windows above a pale yellow grid garage. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "874362d42084c3cd7da34609b98ef0e60ca3f4a659ffc78a9ea8c91812b08fd3",
+        "note": "Both upper groups and the decorative garage lights are present. The curb shrub masks where the drive meets the street.",
+        "registration": {
+          "x": -1598.7,
+          "z": 6936.63,
+          "yaw": 0.6007572,
+          "recordedX": -1602.21,
+          "recordedZ": 6944.28,
+          "source": "83386a1f47e939b23db18cb497b81ae1c46697a87a744b3f472b99a5bc95fa04"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "83386a1f47e939b23db18cb497b81ae1c46697a87a744b3f472b99a5bc95fa04",
+          "date": "2023-10-10",
+          "photo": "b608c8b0ba6bcadddba1f0ef9cdb5f005a7a7a5553fad96eb5e72cdf0c215f82",
+          "model": "e9f7a5ab9a0c61574952bd869903a13c4cb6d04b1129575fc429312bd2587627",
+          "yaw": 0.6007572,
+          "note": "The wide cream garage has four decorative lights and the white upper wall has two groups. A tree overlaps the wall and the roof cuts off the windows."
+        }
+      }
+    },
+    {
+      "id": "0085667",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "e21c9aade42154ad743fa86201e800eb851daeb998e81bfe3152b8bb67ff3098",
+      "yaw": -0.7680503,
+      "photo": "30837c76526c7a9c0d2dd2a6798e6b26e3f49d0b45a914f96a7227492ea6f4a4",
+      "model": "85a6bb03ca06929178228174b0672fd117d30d072a975f25bf7a90b8cc1be003",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The white upper window groups sit between the railed yellow and blue trimmed houses. An unrelated tree covers the game front. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "02f31240296404055787ac8ce70d66aca2f3a1088e291d580d65a71aeb69bf62",
+        "note": "The pale blue edging and white garage are legible. One tree overlaps the left window and its neighbor's entrance in this view.",
+        "registration": {
+          "x": -1597.61,
+          "z": 6953.9,
+          "yaw": -0.2899348,
+          "recordedX": -1599.43,
+          "recordedZ": 6962.37,
+          "source": "e21c9aade42154ad743fa86201e800eb851daeb998e81bfe3152b8bb67ff3098"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "e21c9aade42154ad743fa86201e800eb851daeb998e81bfe3152b8bb67ff3098",
+          "date": "2023-10-10",
+          "photo": "a051d78594269c73f0e6f7e190932276c812ae1c6457f3bc10a380310f051592",
+          "model": "0ebc9a1fed54c06562b940414265797ce25c75a7b375765478ed6931916dc1ab",
+          "yaw": -0.2899348,
+          "note": "The white house has blue trim above a wide garage and gated right entrance. The game truncates the two windows."
+        }
+      }
+    },
+    {
+      "id": "0071935",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "100b9ccf8951e43bcdaa7b192195c06b6cd69638e1dd208e3b20c49c06af87c3",
+      "yaw": 0.2339429,
+      "photo": "5efb31a9e9e5b8e78a4191045302be759cc2631a72b841595223089cb44b6db2",
+      "model": "f63226045fd2f712cbaa75041a632416e9f45984a058895a205e8fe18222fd40",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The short blue parapet is above two blue edged window groups and the gated right entry. The game clips it. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0120572",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "77e8e1487e65398e0a0416a16e7d12345c5335cf504f5dc4aade95918aef221b",
+      "yaw": -0.3154623,
+      "photo": "bd8c117d9d54b356ba96f1b90179c2a1b2eb51e881ee511621b5f5ee437e2e74",
+      "model": "47da3e6dc25e36da7330f85ec04d1accc411020cd935669fa66924ee3392c548",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The light peach house has a pale garage with seven small lights and steps toward the grille on its right. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "4b04120e18d1331bd4d5c53247f1a23f854304b462e79e7fc2092ecec137dc0a",
+        "note": "The light guards sit below two tall groups and the white door is right of the entry. Two parked cars cover the approach.",
+        "registration": {
+          "x": -1595.81,
+          "z": 6961.14,
+          "yaw": 0.4705973,
+          "recordedX": -1598.33,
+          "recordedZ": 6970.01,
+          "source": "77e8e1487e65398e0a0416a16e7d12345c5335cf504f5dc4aade95918aef221b"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "77e8e1487e65398e0a0416a16e7d12345c5335cf504f5dc4aade95918aef221b",
+          "date": "2023-10-10",
+          "photo": "0bbd118a576843dd6ecd95e05714303b95aa85f7eb9ea49a12bc0431e291200b",
+          "model": "b27bb62687294df231b0e99a214d89ea828a08994afc3e6822674dbb3793b98c",
+          "yaw": 0.4705973,
+          "note": "A left entry and wide white door are under two framed groups with pale guards. The game clips the surrounding grey projection."
+        }
+      }
+    },
+    {
+      "id": "0093172",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "47253fd96bab34bc2900589cff079c14f264b2b12a5dc323b9f64305c439cde3",
+      "yaw": -0.8067025,
+      "photo": "2908bcccf683bfb43cf3bae0bb5ccb8a6e1f50bfb6a50e68dfb6b4e3737d0c95",
+      "model": "a4751604aac058ab8ab5ffee0609dbbb84e17b23e397902d10336df04ec9e77c",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. Two framed groups over a left opening and a light door are present on the grey unit. A black vehicle masks the approach. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "f5e9861bf79918ad8a1697b07b10ee237d0186647cae2f8dbbcf73e733a624fd",
+        "note": "The salmon upper storey now projects over a red base with a recessed left entrance.",
+        "registration": {
+          "x": -1594.92,
+          "z": 6975.9,
+          "yaw": -0.2261879,
+          "recordedX": -1595.91,
+          "recordedZ": 6985.02,
+          "source": "47253fd96bab34bc2900589cff079c14f264b2b12a5dc323b9f64305c439cde3"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "47253fd96bab34bc2900589cff079c14f264b2b12a5dc323b9f64305c439cde3",
+          "date": "2023-10-10",
+          "photo": "bae23e4b36435827beaae9dc09eabe0b4bbe356368c0079a177898e48e1d0ef5",
+          "model": "6dd9fd08d5613d324f83d2fdd6e1b35213e64304d474d0b0d757037ad97683f3",
+          "yaw": -0.2261879,
+          "note": "A peach upper projection with short paired rails and a white garage over a red brick base replaces a plain brown wall."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "f5e9861bf79918ad8a1697b07b10ee237d0186647cae2f8dbbcf73e733a624fd",
+          "use": "Residential parcel DAGid_32928_20261208 has private household parking below two living room openings.",
+          "roof": "A pale continuous parapet over two floors steps down to the green house. Roof returns center on 63.18 m.",
+          "doors": "An inset left entry is separate from the four-light white door against the brick-colored wall.",
+          "windows": "Short light rails cross both tall salmon-framed groups, with vertical light trim to either side.",
+          "access": "The parked car ends at the adjacent garage. The descending apron and entrance meet the pavement and both walking tests returned to it."
+        }
+      }
+    },
+    {
+      "id": "0118519",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "47253fd96bab34bc2900589cff079c14f264b2b12a5dc323b9f64305c439cde3",
+      "yaw": -0.3020421,
+      "photo": "81b6a3bb5dc8da12810e410054883080debb4a5b5d86f8c59575042fe6b6e4f4",
+      "model": "c48c7e292bf2caef6d3e4a4012f55053018950610de67169999fc476e9beff2b",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The salmon house with rails over red brick and a white garage appears in full. The game uses an interrupted strip and a generic brown house. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0050514",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "47253fd96bab34bc2900589cff079c14f264b2b12a5dc323b9f64305c439cde3",
+      "yaw": 0.3005486,
+      "photo": "a72069e0b4f4bd26f5f26820adf559ebe428e9cc2077c05e55fc95b61c4247b1",
+      "model": "3da002820e4110b67d4e09d723315bbf893092f79f98461ffa6421f8e58c64ca",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The charcoal green front has a pair of light guards, dark left gate and green garage. The side of the model opens on bare ground. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0096437",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "7a6d31f56a665d352ec75931f79109693089c752a9811782343d56814f2707bf",
+      "yaw": -2.7751329,
+      "photo": "6b07d6d43e097e800eeb4e503ee5fae59f7e38da0e9700c785a207df80c7b11c",
+      "model": "a474bc082d62959fd274117245c25c1d512943f62de22a2d9813260feeab2f57",
+      "finding": "partial",
+      "note": "A cream stepped bay and a timber fence flank the empty space beside the yellow house. The view is off center."
+    },
+    {
+      "id": "0035789",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "7f81cc8660f6588c1fe6062241a57818376dc1895bf0abd51e6731564e2edb90",
+      "yaw": 2.9562784,
+      "photo": "f100229f7c9ebd5173dfe9b958599b760c1fb725b7c21ebd97e079817885c4c7",
+      "model": "31abeb54aa25f972bc25e9348c6383b11e61d0b99faa06dded03d94df6333a43",
+      "finding": "mismatch",
+      "note": "A curved tile eyebrow and red edged bay sit above the gridded garage. The game's green wall lacks this detail.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "23420174819d84839b4386f739d93ff4c76c62412b9dccd702009e3e2901c7d8",
+        "note": "Two cream projections and an arched side entrance now stand beside the pink house.",
+        "registration": {
+          "x": -1602.72,
+          "z": 6902.12,
+          "yaw": 2.579225,
+          "recordedX": -1607.82,
+          "recordedZ": 6909.85,
+          "source": "7f81cc8660f6588c1fe6062241a57818376dc1895bf0abd51e6731564e2edb90"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "7f81cc8660f6588c1fe6062241a57818376dc1895bf0abd51e6731564e2edb90",
+          "date": "2023-10-10",
+          "photo": "810637caff41b2dc40c551d191cb5612007ba8c42fa48e1396e3f51f80522d72",
+          "model": "85d894071d27890d1f0863476f59d075ada682c8a6ded548d954571de0445dff",
+          "yaw": 2.579225,
+          "note": "The cream projections and tiled eyebrow above a divided garage and arched ironwork are missing from the dark green wall."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "23420174819d84839b4386f739d93ff4c76c62412b9dccd702009e3e2901c7d8",
+          "use": "Residential parcel DAGid_32946_20261208 has a single recessed entry alongside household parking.",
+          "roof": "Two floors under a low angular tile brow with surveyed top at 66.05 m.",
+          "doors": "Arched metal gate left of the broad white garage with brown divisions.",
+          "windows": "The left cream projection carries the wider dark framed group and the smaller group sits in the right box.",
+          "access": "The parked cars leave a central approach visible to the garage and arch. Both approaches are walkable and reversible."
+        }
+      }
+    },
+    {
+      "id": "0032616",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "ebe1651fb19167fa913e9a7e5a9ad7d4abaa04168c5648574d3c20df3b8cf865",
+      "yaw": 2.8031068,
+      "photo": "a74e5066aa62994aa7d312a6a117cff8504dc0f3436fbfde39d356c9af3af2f4",
+      "model": "108157592d990e65a30f8becfc918347a96ea043e3703adce2a6dd3849ea3674",
+      "finding": "mismatch",
+      "note": "The tiled orange home has two upper groups and a white garage with an arched opening at right. The modeled door is brown."
+    },
+    {
+      "id": "0045056",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "eb171f6d8ff304254c2579d1623439a6c6e49e04a69956eaf9c5bdde32421e65",
+      "yaw": 2.6818604,
+      "photo": "aa69939b8477a922d5368d50bd69b1751b715789245361aa77c7331982573272",
+      "model": "0f3a1a5a66f34202ca9b4e7ca1d4f197fe71d1706b6cf6d1c13c54fda3b8302b",
+      "finding": "mismatch",
+      "note": "A white balcony fronts two light yellow garage leaves to the left of a dark gate. The game has one square door."
+    },
+    {
+      "id": "0038865",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "32f0664c4a1a50cdd6a096d989d2ac58b3193bc90f172d5cb18364292c7cb5b3",
+      "yaw": -2.9860878,
+      "photo": "a570ac53d1163b133dc1642ea2d54fb29ec527ff90857d81459ccc8b62d2de6f",
+      "model": "28aaa6942d554107be9bac298cfde26847d6bc2545c53a6570e77abb3245c60f",
+      "finding": "mismatch",
+      "note": "The pink and white houses both have inset balconies with pale rails. The pink frontage has two garages missing in game.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "3620a802f3daa34833e71f62000171d6d81d6607d75a5785dde18f0bac666297",
+        "note": "The pink balcony and two separate pale garages now continue the adjacent roof line. A red car covers one of the ramps.",
+        "registration": {
+          "x": -1599.39,
+          "z": 6928.94,
+          "yaw": 2.63758,
+          "recordedX": -1603.26,
+          "recordedZ": 6937.51,
+          "source": "32f0664c4a1a50cdd6a096d989d2ac58b3193bc90f172d5cb18364292c7cb5b3"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "32f0664c4a1a50cdd6a096d989d2ac58b3193bc90f172d5cb18364292c7cb5b3",
+          "date": "2023-10-10",
+          "photo": "1a4a8b2c583d4a9220762890b8377e07bcb3f6e06a78b4718b3213af0244e854",
+          "model": "73eabadde6e4636a4370979a64c0669984590e1fe28ba410bc83ef7829f76db5",
+          "yaw": 2.63758,
+          "note": "The left upper windows, railed balcony and two pale garages in the salmon wall are missing above the driveway. A red vehicle overlaps the apron."
+        }
+      }
+    },
+    {
+      "id": "0057349",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "e6c6c7a949aef50af5c682c5e94518e6d6b396a33fd36e8430ff9b2f31afcb79",
+      "yaw": -2.7956352,
+      "photo": "ba10173cace92d6367fc48bf59d705e99c9ec07f0d69ca32ed66000f65a54c1a",
+      "model": "d2819a8ff0a47cd52eff5ce1a0da1c27a8df2758e1ad837f8ef7aaf0b86b4a6a",
+      "finding": "partial",
+      "note": "The diamond garage is visible beside another pale home. The frame does not resolve the frontage by the hedges."
+    },
+    {
+      "id": "0073588",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "e6c6c7a949aef50af5c682c5e94518e6d6b396a33fd36e8430ff9b2f31afcb79",
+      "yaw": 3.0596281,
+      "photo": "aa4da0e520e05e0b7cfe766c569df3651ad99cfb3edbeaee2bf979de4362df58",
+      "model": "6008dc0d6a123e240b01b15009cdc3de82242fd89181064509bed179a5524079",
+      "finding": "mismatch",
+      "note": "White walls with two broad upper windows above a diamond garage continue beside the stepped gate. The game cuts the gate short."
+    },
+    {
+      "id": "0037174",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "32f0664c4a1a50cdd6a096d989d2ac58b3193bc90f172d5cb18364292c7cb5b3",
+      "yaw": 2.6895332,
+      "photo": "cb91a8bc29acf96ee667cee9d41ec6eee2dd5fa1559fde367b52b173e8f267ed",
+      "model": "f5e21922e01a53f14beb7116162edc9804a3e964808a0c88154d0ad647ea55cb",
+      "finding": "mismatch",
+      "note": "Two peaked projections on a white wall are beside the pink balconies. The shape in game has a flat brown cap."
+    },
+    {
+      "id": "0020383",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "100b9ccf8951e43bcdaa7b192195c06b6cd69638e1dd208e3b20c49c06af87c3",
+      "yaw": -3.1263682,
+      "photo": "65da3b34595df29b94c08e855c4aa36fcede8fe6a79749226c407947e3356cec",
+      "model": "93f5fee0e1d74c99b36b73a8797c1b5b8de69591dec300d9b3442b2af5f8c10c",
+      "finding": "mismatch",
+      "note": "A low terrace behind the tree and hedge stands near the twin gables. The game has regularly spaced ground floor windows."
+    },
+    {
+      "id": "0061823",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "79216a2d627d8387fdbfc7173f639af1efd9b251e837f4eb477e6f6ee2f98449",
+      "yaw": -0.4855231,
+      "photo": "74b07188a435ca799ed652ec3d9df9df3e9822c7e87e8fda2a446422b3d43f9f",
+      "model": "433eba11e3148bea48cbb31c906be8ab974934d04258bdf06b0fe150e93cd60d",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The corner house has a large inset panel divided in three above a patterned grid garage. A pickup partly blocks the sidewalk. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "0fcf61ba8a4d5c833c2701c8f75f763fc9f7994458eabb3e1c1ce12b2ea5bf47",
+        "note": "The visible red and white garage and left entry are in place. The construction mesh conceals the arrangement upstairs.",
+        "registration": {
+          "x": -1609.52,
+          "z": 6885.79,
+          "yaw": -0.2673444,
+          "recordedX": -1610.48,
+          "recordedZ": 6893.04,
+          "source": "79216a2d627d8387fdbfc7173f639af1efd9b251e837f4eb477e6f6ee2f98449"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "79216a2d627d8387fdbfc7173f639af1efd9b251e837f4eb477e6f6ee2f98449",
+          "date": "2023-10-10",
+          "photo": "89c14c2a36ff84b957f97bc10ed2f5868b56cd13042e805882728ea200a30cb4",
+          "model": "26abf3a6850d7a223c7ffefcca3cdcac20d9087f4969ffa7a446c41839c6d8fe",
+          "yaw": -0.2673444,
+          "note": "The scaffold masks the upper projection but a red garage with a white grid and a tall left recess are visible. The game has a small front door on each half."
+        }
+      }
+    },
+    {
+      "id": "0090757",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "c11dc3bd2b1ae60853e08782272b4586d13881175b2b0f1f4bf8b4cfac1cb828",
+      "yaw": -0.4168253,
+      "photo": "4bc328deda27ac63b716168adf32ab4884cd00035bcde49b7b31fd1cf0b84309",
+      "model": "c258a0ddd2d69316cd15b787973c9d99be940a5265d4a75c1b2bafa49d6e9118",
+      "finding": "obscured",
+      "note": "Initial angle, before locating the Silliman corner. Dark mesh covers the upper wall and the scaffold crosses the grille beside the neighboring peach garage. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0082694",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "7f81cc8660f6588c1fe6062241a57818376dc1895bf0abd51e6731564e2edb90",
+      "yaw": -0.6041945,
+      "photo": "48f8110727dfe34129d5902067005a60d11644dbe7f99a734b39ab2c64dba5aa",
+      "model": "ba5e94fc8f663b26541304b6a41279d000f16293d8b6a526afd32f93642b1713",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The orange projection has white horizontal divisions above a single broad garage. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "e132a24ffe654cdfd5a8b071677e08e5cb701ba9dab8e33009eeb39f65d98070",
+        "note": "The dark divided door now lines up below the projecting brown bay beside the red house.",
+        "registration": {
+          "x": -1605.83,
+          "z": 6902.0,
+          "yaw": -0.4050253,
+          "recordedX": -1607.82,
+          "recordedZ": 6909.85,
+          "source": "7f81cc8660f6588c1fe6062241a57818376dc1895bf0abd51e6731564e2edb90"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "7f81cc8660f6588c1fe6062241a57818376dc1895bf0abd51e6731564e2edb90",
+          "date": "2023-10-10",
+          "photo": "dd47bee15b2ada0d97b2a4f1556d13fbab0f05e510fe8e22f0958843e1d07ed5",
+          "model": "79095d13aa1d874e87fb11355182cf63ff3ef1d16c6e7c2e98b960c372e6609f",
+          "yaw": -0.4050253,
+          "note": "A white edged right bay and dark divided garage are missing on the brown game wall."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "e132a24ffe654cdfd5a8b071677e08e5cb701ba9dab8e33009eeb39f65d98070",
+          "use": "Residential parcel DAGid_32938_20261208 with its own parking bay and narrow entry.",
+          "roof": "Two storeys with elevated brown cornice over the right bay at 64.79 m.",
+          "doors": "The front has a narrow left entrance beside the brown garage with dark horizontal and vertical divisions.",
+          "windows": "Cream liners frame the small square pane and the wider right group within the brown projection.",
+          "access": "A pedestrian crosses the lower apron but both thresholds and the driveway edges are visible. Both routes reached their respective doors."
+        }
+      }
+    },
+    {
+      "id": "0074736",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "c11dc3bd2b1ae60853e08782272b4586d13881175b2b0f1f4bf8b4cfac1cb828",
+      "yaw": 0.3894196,
+      "photo": "930cd5cea51bd38557440475de622a11824dd712d0ceb24f5cd8b858bfff9b1c",
+      "model": "6e82d0244dc6174c9cbb5633ce3ef1375f057abd1d2fe56c82e2c9868acc3781",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The rectangular brown bay sits between the gridded orange bay and the red house on the right. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0077672",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "ebe1651fb19167fa913e9a7e5a9ad7d4abaa04168c5648574d3c20df3b8cf865",
+      "yaw": 0.2945053,
+      "photo": "ae10d138060666291ecc89b8cb7de386b72128fa56e646b4375255fa291caf4d",
+      "model": "bfc4f821945a49cfa7c30e161b5736e219b1a24df3a4f07f1f84f7796121999a",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The white garage and two upper dark frames sit beside the bright red facade. A vehicle masks access. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0075597",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "eb171f6d8ff304254c2579d1623439a6c6e49e04a69956eaf9c5bdde32421e65",
+      "yaw": 0.3103746,
+      "photo": "a78baa5a3bc85e82f9a2bcdc6c505e80cc389a14adde0deba09ba05db430eff3",
+      "model": "000eabcb2e407ec7f55e7d4a0657109c1ec9506fb48bed5b72a35d8e07dde762",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The bins obstruct the driveway near the red trimmed garage. A second window appears where the game shows a tree. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0074271",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "83386a1f47e939b23db18cb497b81ae1c46697a87a744b3f472b99a5bc95fa04",
+      "yaw": -0.6015981,
+      "photo": "69d44df9d44dd1d2dc7b02a165eb2196ff6aeeb111f1d7e3adbcd4099ebad838",
+      "model": "0c9d3fd953590540130a282c039297529a7499fc3e5828afee220570d1cace06",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The gate stands to the right of a brown door with four cream bordered columns. The framing also includes the neighboring parcel. See the realigned comparison for identification.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "101bb9ce3b33b132980c1e47ce347242cb3b49b7aa65d4d64ec5d916717e20fe",
+        "note": "The paired window rails and divided yellow door are built. The game tree conceals part of the left group and the adjoining entrance.",
+        "registration": {
+          "x": -1600.79,
+          "z": 6935.23,
+          "yaw": 0.0552636,
+          "recordedX": -1602.21,
+          "recordedZ": 6944.28,
+          "source": "83386a1f47e939b23db18cb497b81ae1c46697a87a744b3f472b99a5bc95fa04"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "83386a1f47e939b23db18cb497b81ae1c46697a87a744b3f472b99a5bc95fa04",
+          "date": "2023-10-10",
+          "photo": "dd6c5fb2b7f83155084951740867e25d137a1c1b5730dbe6fc1cf1f6af7f52d2",
+          "model": "cbf00698a8598eb1f85e564776d14852c0753d80c9ad3a7dc97237085559f0dd",
+          "yaw": 0.0552636,
+          "note": "A clipped photo and a tree substitute for the complete yellow wall with pale garage grid and two window rails."
+        }
+      }
+    },
+    {
+      "id": "0077537",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "100b9ccf8951e43bcdaa7b192195c06b6cd69638e1dd208e3b20c49c06af87c3",
+      "yaw": -0.768892,
+      "photo": "c9bc0d41dc97552090153db58598031661bd7213bdf9f626879cd59260ccde15",
+      "model": "a36d13c51c203f4a8342fb2ddcd38bc066d8233b9a0631f08f61bd1a953c5cdc",
+      "finding": "partial",
+      "note": "Initial angle, before locating the Silliman corner. The yellow clapboard wall projects over the apron. A shrub partly masks the garage. The framing also includes the neighboring parcel. See the realigned comparison for identification."
+    },
+    {
+      "id": "0050514",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "c197fd2252462233b04cce13b1f19f6495701b1659debb5372373628eca93dc9",
+      "yaw": -1.2315617,
+      "photo": "a7e034522b7c4be5304da1deeb5bd80b8deb8638c5ab741a22a83b9061376856",
+      "model": "1c023b96fec12b09249cd3464b7a9e08a78ebb1b5e305b60add8e44d0ffb9414",
+      "finding": "mismatch",
+      "note": "Across Felton the pale corner projects over the ground floor. Its two levels of side openings are missing in the game."
+    },
+    {
+      "id": "0096437",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "79216a2d627d8387fdbfc7173f639af1efd9b251e837f4eb477e6f6ee2f98449",
+      "yaw": 2.5798453,
+      "photo": "4a7ad8ec2ff4ca7b0bb0eb0ff44dc0db0787dfd64c4a29ea7b3ed544bd49843d",
+      "model": "0136d6e6111b26cf7b914b723e5913b80a7faf3cc6068cd4e5be2a799a95ff1b",
+      "finding": "partial",
+      "note": "The side view shows the projecting pink and white upper walls beside the fence. The gray game wall is on the wrong side of the space."
+    },
+    {
+      "id": "0035789",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "8dc124067721621baab9068575d60cd7d38c69761154e1a1fa6cafee896e67e4",
+      "yaw": 2.5429079,
+      "photo": "0a6e1f44f64c17f74aff26ac0f13cdc1324e3e5b8d23abba093e788801f9c889",
+      "model": "4608331dc153134123911facf1e84882b0ece302e85ac250d2819ca4afeb5645",
+      "finding": "partial",
+      "note": "The older view centers on the adjoining pink bays. Only a narrow part of the next red trimmed house fits in the frame."
+    },
+    {
+      "id": "0037174",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "502659b263c7c6af852c64101702c1e9f97b382a303856ca5ba7f30956d2775e",
+      "yaw": -2.7203141,
+      "photo": "7832634abf401daffc6f904bc2249b91e7438c5f22779c654f234aade609fcaa",
+      "model": "1cbba9e638c6570b0e01ed39cd588ca3e3f8f278a06a9bddb0c402547afe752b",
+      "finding": "mismatch",
+      "note": "The double gable extends over a low garage and a tall right entry on the sloping site next to the balcony."
+    },
+    {
+      "id": "0020383",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2023-10-10",
+      "source": "7a6d196aa0dc6d8eff8051cf25222102d10c4aef8520c879a1536e1019ee5736",
+      "yaw": 2.4347524,
+      "photo": "c658eb01b83973f55179d9e494edcd5e07ae92e0e4b48b35b7baa7b4a393f74f",
+      "model": "a4ddd1a4aa2a5b2abdd86665246002baa24138816dfbedf053078b7d0164b211",
+      "finding": "partial",
+      "note": "The hedge and white stairs appear left of the double gables. A foreground vehicle obscures the terrace drive."
+    },
+    {
+      "id": "0057349",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "64bf7e26b4d49419de50b0ca7c748f424774d24d19bd56f0f11adce0b4fe06ac",
+      "yaw": 3.0467904,
+      "photo": "372d12009ed16a6bb43786ec037b6369b1a01931be705d7a5476e049d7404e75",
+      "model": "cd9a55e41924f3cf01ed015614c532f519a67b3460a4a49b5426dd7727e3747b",
+      "finding": "mismatch",
+      "note": "The house between the stepped white wall and the hedge has a dark diamond centered on its garage under two matching divided windows.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "c3c426f96a7be45875d0f52646679f85f50b221d9427a0c9f09d67cbb6c17ee4",
+        "note": "The old photograph confirms a dark garage diamond and two brown edged groups above it. Parked vehicles hide the right end of the approach and the newer angle is blocked.",
+        "registration": {
+          "x": -1594.78,
+          "z": 6968.29,
+          "yaw": 3.0667877,
+          "recordedX": -1587.42,
+          "recordedZ": 6967.38,
+          "source": "64bf7e26b4d49419de50b0ca7c748f424774d24d19bd56f0f11adce0b4fe06ac"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "64bf7e26b4d49419de50b0ca7c748f424774d24d19bd56f0f11adce0b4fe06ac",
+          "date": "2016-10-04",
+          "photo": "645968f8bc96a3b0413e7b6abc18d375c8a95706c840671bd22d3fddaaa93990",
+          "model": "42f7bf4250bc977a0f49633e35d990992a8d660dab1d13d7560ca2af84c80e86",
+          "yaw": 3.0667877,
+          "note": "The two window groups project above the entrance and narrow garage. The model has a truncated flat photo strip and no relief at the window frames."
+        }
+      }
+    },
+    {
+      "id": "0073588",
+      "segment": "12881000",
+      "baseline": "35d19c5577313a91f2c89bbcc4e6fd05e00f0e45",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "64bf7e26b4d49419de50b0ca7c748f424774d24d19bd56f0f11adce0b4fe06ac",
+      "yaw": 2.6333176,
+      "photo": "0db49551175160660a04cf2905ddcca20a6c01068c62e460f181441c68803157",
+      "model": "75012b805b96c9c0277f7e5d9d5dde3708b9644591d183d92ef1df0a2d95076d",
+      "finding": "mismatch",
+      "note": "The raised left section of the stepped house and the smaller right bay have narrow white window trim where the game cuts off the upper rooms.",
+      "recheck": {
+        "revision": "university-6",
+        "model": "e6f028211919745c019f83d05912f01f3721ab7342bbc656be8045d356990b18",
+        "note": "A white stepped left edge, grey right projection and garage grid appear in the game. The older view crops the left side and conceals part of the entry.",
+        "registration": {
+          "x": -1594.97,
+          "z": 6971.35,
+          "yaw": 2.6133203,
+          "recordedX": -1587.42,
+          "recordedZ": 6967.38,
+          "source": "64bf7e26b4d49419de50b0ca7c748f424774d24d19bd56f0f11adce0b4fe06ac"
+        },
+        "alignedBaseline": {
+          "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+          "source": "64bf7e26b4d49419de50b0ca7c748f424774d24d19bd56f0f11adce0b4fe06ac",
+          "date": "2016-10-04",
+          "photo": "efd179aa11ed5463782fb83b5d5c8bd788ff33bfa664637a981dfac5870f775e",
+          "model": "df866e92e052f826760f1b5f67d83d04314ecb7dd3e1a7a98e6a89f9fcd2b2d3",
+          "yaw": 2.6133203,
+          "note": "The stepped upper wall with asymmetrical white trim over a narrow garage and right grille is cut off in the game."
+        }
+      }
+    },
+    {
+      "id": "0090757",
+      "segment": "12881000",
+      "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+      "angle": 3,
+      "date": "2023-10-10",
+      "source": "7a6d31f56a665d352ec75931f79109693089c752a9811782343d56814f2707bf",
+      "yaw": -0.812452,
+      "photo": "cfcdf3f2e9404e632f2aacd2569c6db4ee63a413cff572d5fe30e6bd10c1bc04",
+      "model": "7e766d82c5cd206d4ff9d52f6425b96b80eeb77dc9b4eb948e96d31c0c24af48",
+      "finding": "partial",
+      "note": "The centered orange projection is on the assigned site. The red divided garage behind scaffolding belongs to the house on its left."
+    },
+    {
+      "id": "0063009",
+      "segment": "11882000",
+      "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+      "angle": 0,
+      "date": "2023-10-10",
+      "source": "3dc3cbd78982350b259e918d2c6328a34e39c9cdd9009afed5dbfa1c055b2921",
+      "yaw": -0.2869154,
+      "photo": "be374716a8871ec882c22b96a80c564e6b8c24d89ab661b896ab47f61e7ef118",
+      "model": "0be4a288141a094bd0b0f2a886301dde9dc2984aaf6f24deae074925de72e1ac",
+      "finding": "mismatch",
+      "note": "The stop sign is at the cream house with red cornice. The first reconstruction incorrectly put that wall on the adjoining University parcel.",
+      "stage": "university-6-first-pass",
+      "recheck": {
+        "model": "0b29bf54fb12a6235168ef4c67c356d9fa66d43abcab0a2d41c3cb15c5a7cc08",
+        "revision": "university-6",
+        "note": "The stop corner now carries the cream and red projecting bay. The cross street angle confirms the deep entry to the left of the divided garage. A pole cuts across it."
+      }
+    },
+    {
+      "id": "0063009",
+      "segment": "11882000",
+      "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+      "angle": 1,
+      "date": "2023-10-10",
+      "source": "7c754f7141455188948af8f65819ed3c01e7d0e31b958d825e46b516626d1cac",
+      "yaw": 0.8722006,
+      "photo": "231b76afdd8a3c46cd9f46bcad5666ec0e3bdbbadaf057d3df1d3f5ef26122a1",
+      "model": "83f575934bded937a5655332ed17c55d5ca06357d60c49af96086738724dc475",
+      "finding": "partial",
+      "note": "Two small side windows and siding are visible to the left of the intersection. The front is out of view.",
+      "stage": "university-6-first-pass"
+    },
+    {
+      "id": "0050514",
+      "segment": "12881000",
+      "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+      "angle": 3,
+      "date": "2023-10-10",
+      "source": "9d861fb6aa7070b9507410751a070b2c7951b2cac2614bc6264dff0a757fe220",
+      "yaw": -1.1054921,
+      "photo": "350a17bbc3deae11865110c7b2f43e25680424ac94e318c0192460bc6df4c977",
+      "model": "10ba9acf2fecefc064756134fd5141039ceed22ca8b28f2cbdfb4617b60f9325",
+      "finding": "mismatch",
+      "note": "The return on Felton has pale siding, five groups of upper openings and two small lower windows. The interim model mistakenly ends with the dark green house next door.",
+      "stage": "university-6-first-pass",
+      "recheck": {
+        "model": "ac6ceed22eb2bf997c729cc664625e98d2e5731d2c8489be66d60d28c8fa54c6",
+        "revision": "university-6",
+        "note": "The pale house now stands at the Felton corner with five upper groups including the small central one and two lower windows. The siding ends above the sloping return."
+      }
+    },
+    {
+      "id": "0063009",
+      "segment": "11882000",
+      "angle": 4,
+      "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+      "source": "4982701ab16b25246f2568e134e4c4fd9ab7823445bb60cec4a280b0c4d5219a",
+      "date": "2023-10-10",
+      "photo": "a8860868b8d9639d29746cbdb64ca29e1d2423df996d86080af0c236a67fb830",
+      "model": "0702de3d349e408e74cafe8ebcd5a8ac966d787bc5aaecaabf66c098ad138827",
+      "yaw": -0.3739146,
+      "note": "The game has two flat window rows beside the corner. The cream wall has a raised red cornice, a right box and a dark red gridded garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-6",
+        "model": "8eaf0d1678c815c6784c4c3d527de4a9cebab0b329d8864e68ce44c7dd87da2a",
+        "note": "The raised red edge, cream bay and gridded garage wrap the corner. The pickup and utility pole still limit the view of the approach.",
+        "registration": {
+          "x": -1610.21,
+          "z": 6879.53,
+          "yaw": -0.3739146,
+          "recordedX": -1611.47,
+          "recordedZ": 6886.44,
+          "source": "4982701ab16b25246f2568e134e4c4fd9ab7823445bb60cec4a280b0c4d5219a"
+        }
+      }
+    },
+    {
+      "id": "0090757",
+      "segment": "12881000",
+      "angle": 4,
+      "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+      "source": "a1a2d17526c646c323733f4ef607cfeaccdf6a1a3177b3268ddbd5112f4e0d8a",
+      "date": "2023-10-10",
+      "photo": "225770356c7f46e41801b1e9c625ef93115e43deba5fadd8c9baef6dde8b2964",
+      "model": "189890d859fdcda641048332d1c9b986d52410f02971757e98c042f9a4f301ad",
+      "yaw": -0.4591943,
+      "note": "The orange edged projecting right window is over the cream garage beside a left gate. The game has individual doors below two windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-6",
+        "model": "502ebb7c02e1220d16843c968a8fa730015def49a5ad82761327af6f09b98eef",
+        "note": "The orange bay is in the right place relative to the scaffold. The light garage runs beneath it.",
+        "registration": {
+          "x": -1607.56,
+          "z": 6895.64,
+          "yaw": -0.4591943,
+          "recordedX": -1608.99,
+          "recordedZ": 6902.88,
+          "source": "a1a2d17526c646c323733f4ef607cfeaccdf6a1a3177b3268ddbd5112f4e0d8a"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "502ebb7c02e1220d16843c968a8fa730015def49a5ad82761327af6f09b98eef",
+          "use": "Residential parcel DAGid_32939_20261208 with private garage beside the recessed home entrance.",
+          "roof": "Two floors with a step up over the right projection and a 64.70 m roof return.",
+          "doors": "Left dark grille and broad cream garage with four small upper lights.",
+          "windows": "The smaller left window and larger screened right window have orange surrounds and a raised orange cap.",
+          "access": "The open area beyond the white pickup reaches both entries. Both downhill walks met the wall and reversed cleanly."
+        }
+      }
+    },
+    {
+      "id": "0071935",
+      "segment": "12881000",
+      "angle": 4,
+      "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+      "source": "77e8e1487e65398e0a0416a16e7d12345c5335cf504f5dc4aade95918aef221b",
+      "date": "2023-10-10",
+      "photo": "98b348f2d65bf2ef704751ff31555105bfbf9c1808ad3f402bef39e8526c1816",
+      "model": "ff032ec10841c5d48b502bb5dc91ccf2b8e24886232ae88f76167c5fabd59975",
+      "yaw": -0.192092,
+      "note": "The wide peach garage has eight lights and the grille is on the right of the light wall. The model shows only one window group.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-6",
+        "model": "55684e114b30c341ef0826d16abd204af584f58b4380a558eade0ea58dc241fb",
+        "note": "The peach house has a light top band, two window groups and eight small garage lights. A tree overlaps the upper group and left edge of the drive.",
+        "registration": {
+          "x": -1595.61,
+          "z": 6960.09,
+          "yaw": -0.192092,
+          "recordedX": -1598.33,
+          "recordedZ": 6970.01,
+          "source": "77e8e1487e65398e0a0416a16e7d12345c5335cf504f5dc4aade95918aef221b"
+        }
+      }
+    },
+    {
+      "id": "0037174",
+      "segment": "12881000",
+      "angle": 4,
+      "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+      "source": "100b9ccf8951e43bcdaa7b192195c06b6cd69638e1dd208e3b20c49c06af87c3",
+      "date": "2023-10-10",
+      "photo": "e1aef85723d8dbcc08b6942c310bdb6da522d180fd11bdb28716fc6e503229bd",
+      "model": "7ccf613dc52ff725118c64ca2976e5b400abe854f7f3a546822251fa10eaa89f",
+      "yaw": -3.050514,
+      "note": "The two white peaked bays above the low divided garage and tall barred entry are replaced by a single brown bay with a flat cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-6",
+        "model": "1694469f806902eb2a0a63e1d099de7eb47c9418e94cbb38b2fb12228f0b1e23",
+        "note": "Two individually roofed angular bays replace the single flat-fronted box above the garage.",
+        "registration": {
+          "x": -1597.94,
+          "z": 6945.77,
+          "yaw": -3.050514,
+          "recordedX": -1600.53,
+          "recordedZ": 6954.9,
+          "source": "100b9ccf8951e43bcdaa7b192195c06b6cd69638e1dd208e3b20c49c06af87c3"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "1694469f806902eb2a0a63e1d099de7eb47c9418e94cbb38b2fb12228f0b1e23",
+          "use": "Residential parcel DAGid_32950_20261208 has an individual multilight garage and screened entry beneath paired bays.",
+          "roof": "Two floors with separate shallow hip caps in front of a straight parapet, measured top 67.35 m.",
+          "doors": "The light garage has four upper lights with the tall narrow barred entrance on its right.",
+          "windows": "The two projecting white bays have broad front panes, narrow angled sides and a low dividing rail on each face.",
+          "access": "The broad uphill apron ends at the planted steps of the adjoining yard. The garage and gate walks climbed independently and returned to the curb."
+        }
+      }
+    },
+    {
+      "id": "0020383",
+      "segment": "12881000",
+      "angle": 4,
+      "baseline": "f28700d59d79e7c08220646830e404d2fa039892",
+      "source": "77e8e1487e65398e0a0416a16e7d12345c5335cf504f5dc4aade95918aef221b",
+      "date": "2023-10-10",
+      "photo": "99d18b4e4d4225e121ab7f6529638fb54a9b406887a684704284189cef9935b3",
+      "model": "9bc5b88971164912f31619105b90a1187b2b5e9e66f31b8f31379ff7c8e8ef48",
+      "yaw": -3.1172032,
+      "note": "A low terrace and hedges over a white garage occupy a broad stepped footprint. The model fills the terrace with a row of generic windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "university-6",
+        "model": "8acd6fa989408f4a3db0540f6f9569d647a79df5182572d60fd1add1e60c251e",
+        "note": "The hedge and low porch above the white garage are present. The side steps, planted return and concealed entrance remain incomplete.",
+        "registration": {
+          "x": -1597.78,
+          "z": 6957.96,
+          "yaw": -3.1172032,
+          "recordedX": -1598.33,
+          "recordedZ": 6970.01,
+          "source": "77e8e1487e65398e0a0416a16e7d12345c5335cf504f5dc4aade95918aef221b"
+        }
+      }
     }
   ]
 }

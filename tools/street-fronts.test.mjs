@@ -14,6 +14,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   t.after(() => server.close())
   const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { hillHome, hillDrives } = await server.ssrLoadModule('/src/universityHill.ts')
   const { balconyHome, balconyDrives } = await server.ssrLoadModule('/src/universityBalconies.ts')
   const { baconCornerHome, baconCornerDrives, vacantUniversityLot, universityFence } =
     await server.ssrLoadModule('/src/universityNorth.ts')
@@ -41,6 +42,14 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   const fence = universityFence(new Batch(terrain, {}), true)
   assert.ok(contains(fence.p, -1540.415, 7357.685))
   assert.deepEqual(fence, universityFence(new Batch(terrain, {}), false))
+  const hillAprons = new Set()
+  hillDrives(read('-7_27').b, (at, curb, width, cut) => {
+    assert.ok(width >= 3 && !cut)
+    const depth = Math.hypot(at[0] - curb[0], at[1] - curb[1])
+    assert.ok(depth > 1 && depth < 12, String(curb))
+    hillAprons.add(curb.join())
+  })
+  assert.equal(hillAprons.size, 25)
   const balconyAprons = []
   balconyDrives(read('-7_28').b, (at, curb, width, cut) => {
     assert.ok(width >= 5 && !cut)
@@ -101,6 +110,31 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   assert.deepEqual(aprons.filter((a) => a.cut).map((a) => a.curb), [[-2074.03, 7363]])
   for (const [tile, id, top] of [
     ...harvard,
+    ['-7_27', '0063009', 64.62],
+    ['-7_27', '0061823', 64.65],
+    ['-7_27', '0090757', 64.70],
+    ['-7_27', '0082694', 64.79],
+    ['-7_27', '0074736', 64.67],
+    ['-7_27', '0078325', 64.62],
+    ['-7_27', '0077672', 64.51],
+    ['-7_27', '0075597', 64.38],
+    ['-7_27', '0074271', 64.27],
+    ['-7_27', '0077537', 64.16],
+    ['-7_27', '0085667', 64.07],
+    ['-7_27', '0071935', 63.72],
+    ['-7_27', '0120572', 63.82],
+    ['-7_27', '0093172', 63.18],
+    ['-7_27', '0118519', 62.36],
+    ['-7_27', '0050514', 61.51],
+    ['-7_27', '0096437', 65.76],
+    ['-7_27', '0035789', 66.05],
+    ['-7_27', '0032616', 65.98],
+    ['-7_27', '0045056', 66.98],
+    ['-7_27', '0038865', 66.98],
+    ['-7_27', '0037174', 67.35],
+    ['-7_27', '0020383', 65.31],
+    ['-7_27', '0057349', 64.46],
+    ['-7_27', '0073588', 63.73],
     ['-7_28', '0038713', 63.1],
     ['-7_28', '0032298', 61.13],
     ['-7_28', '0026551', 61.2],
@@ -239,7 +273,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
-        balconyHome(b, item, near) ?? baconCornerHome(b, item, near) ?? southHome(b, item, near) ?? terraceHome(b, item, near) ?? universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
+        hillHome(b, item, near) ?? balconyHome(b, item, near) ?? baconCornerHome(b, item, near) ?? southHome(b, item, near) ?? terraceHome(b, item, near) ?? universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
         miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
         missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, []) ?? westernFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)

@@ -791,8 +791,12 @@ async function run() {
     const address = new URL(location.href)
     if (isTour(filter.value)) address.searchParams.set('tour', filter.value)
     else address.searchParams.delete('tour')
-    address.hash = subject
-    history.replaceState(null, '', address)
+    // A reload between choosing a side and drawing its strip must retain
+    // the sample number. Write the complete side URL in sample() below.
+    if (active) {
+      address.hash = subject
+      history.replaceState(null, '', address)
+    }
     text('street', label(name) + ' · ' + cnn)
     const compared = members.filter(([id]) => inspected.has(id)).length
     const rechecked = members.filter(([id]) => revisited.has(id)).length
@@ -878,13 +882,13 @@ async function run() {
     get('images').replaceChildren()
     token++
     if (active) void show(active, token)
-    else showSide(s, key)
+    else showSide(s, key, address)
     list()
   }
   function sideTitle(side: string) {
     return side + ' side · check crossings, paths and open spaces'
   }
-  function showSide(s: Segment, side: string) {
+  function showSide(s: Segment, side: string, address: URL) {
     const index = sideNames.indexOf(side)
     const codes = Array.from(sides[s[0]][index])
     const strip = get('strip')
@@ -905,7 +909,8 @@ async function run() {
     )
     async function sample(i: number) {
       samplePositions.set(subject, i)
-      history.replaceState(null, '', '#' + subject + '/' + (i + 1))
+      address.hash = subject + '/' + (i + 1)
+      history.replaceState(null, '', address)
       const request = ++token
       samples.forEach((item, j) => item.setAttribute('aria-current', String(i === j)))
       strip.scrollLeft = samples[i].offsetLeft - strip.offsetLeft - strip.clientWidth / 2
