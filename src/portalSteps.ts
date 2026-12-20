@@ -13,11 +13,12 @@ export function portalSteps(
   access?: Access,
   rails = [0, at.len],
   color = 0xb5a692,
+  lowerLanding?: number,
 ) {
   // Use a continuous walking surface under the treads. A wall collider
   // lacks a top face and would leave the player between successive risers.
   const half = at.len / 2
-  const foot = Math.min(...[-half, half].map((dx) => at.b.at(...point(at, half + dx, run)))) - 0.08
+  const foot = lowerLanding ?? Math.min(...[-half, half].map((dx) => at.b.at(...point(at, half + dx, run)))) - 0.08
   const count = Math.ceil((floor - foot) / 0.178)
   for (let j = 0; j < count; j++) {
     const depth = run / count,

@@ -98840,9 +98840,23 @@
       "finding": "mismatch",
       "note": "Front view confirms a yellow arch above a small white garage and a right stair under an awning. Two dark doors and flat windows replace this arrangement.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "3fc5077adb74f6ad167f7f7251b3068a097692886b40772039cb218148df6b3c",
-        "note": "The arch, paired small ornaments and garage align with the broad yellow wall. The right stair is longer than pictured and the shrub on the left is narrower."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "3fc5077adb74f6ad167f7f7251b3068a097692886b40772039cb218148df6b3c",
+          "note": "The arch, paired small ornaments and garage align with the broad yellow wall. The right stair is longer than pictured and the shrub on the left is narrower."
+        },
+        "revision": "santiago-3",
+        "model": "dc49c746599de3de49627db7b913fe54f01b52d117e7e21741660f8e1dd25017",
+        "note": "The tiled corner has a bounded driveway and a second band of tile at the canopy above the walkable porch.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "dc49c746599de3de49627db7b913fe54f01b52d117e7e21741660f8e1dd25017",
+          "use": "The yellow house on residential parcel DAGid_130072_20261208 faces the avenue with its long wall along Santiago.",
+          "roof": "Two front levels under a red tile strip. The side view shows the smaller setback above, consistent with the 90.95 m and 93.5 m roof returns.",
+          "doors": "Light panel door with peaked surround below the arch. Recessed porch to the right under a projecting canopy.",
+          "windows": "Tall arched grille, ornamental vents, warm yellow stucco and red tile align with the corner in the image.",
+          "access": "Clipped planting flanks a paved apron and a separate wide stair with gold side walls. The walker crosses the landing to the door and returns to 28th."
+        }
       }
     },
     {
@@ -99653,9 +99667,14 @@
       "finding": "mismatch",
       "note": "Across the junction the orange chimney rises above a stepped yellow wall with small scattered windows. The game fills the side with two continuous rows.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "d0a022d8d944145270b1b72375345ff5bc06f93908597fd7913ae9c0198e025a",
-        "note": "Across the junction the orange chimney, low side roof and raised room with three openings are visible together. Window spacing and the western neighbors still need review."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "d0a022d8d944145270b1b72375345ff5bc06f93908597fd7913ae9c0198e025a",
+          "note": "Across the junction the orange chimney, low side roof and raised room with three openings are visible together. Window spacing and the western neighbors still need review."
+        },
+        "revision": "santiago-3",
+        "model": "22fb45c50e704374f8ceead0273918364e483e5c446d6ebdd75520d1fd80ef5a",
+        "note": "Checked the long return, red chimney and setback from Santiago. The corner vehicle masks the lower side windows."
       }
     },
     {
@@ -101460,9 +101479,23 @@
       "finding": "mismatch",
       "note": "The mint house has an open diagonal stair and an inset paneled garage. The game uses a plain door and window with narrow vertical projections on either side.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "0a847ea46e34d40fa8b42dc916b928873a8a0d11df56d3f7e1066b3ec03ff441",
-        "note": "Two dark window groups, left garage and right stairs are in the correct order. The right window in the photo is smaller with a diagonal stair wall."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "0a847ea46e34d40fa8b42dc916b928873a8a0d11df56d3f7e1066b3ec03ff441",
+          "note": "Two dark window groups, left garage and right stairs are in the correct order. The right window in the photo is smaller with a diagonal stair wall."
+        },
+        "revision": "santiago-3",
+        "model": "36ba5058c826881a2959008fb59b2b6e39aa474f2914e940281279e839fb9454",
+        "note": "Removed a false wall over the shared stair and exposed the low double window at the landing.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "36ba5058c826881a2959008fb59b2b6e39aa474f2914e940281279e839fb9454",
+          "use": "Residential DAGid_129112_20261208 is the mint house between the pink and tan stairways.",
+          "roof": "Two levels under stepped flat edges with a slight lift on the garage bay, roof near 16.25 m over grade near 10.17 m.",
+          "doors": "Dark divisions on the left garage, a low window on the right and an upper recessed entrance beneath a short hood.",
+          "windows": "Dark frames break the green finish into a wide three-part window over the drive and a shorter one over the landing.",
+          "access": "Clear curb opening left of the shrub. The gray stair rises on the right and turns left beside the red stair. Both walks return to the street."
+        }
       }
     },
     {
@@ -101498,9 +101531,14 @@
       "finding": "mismatch",
       "note": "The blue house has a balcony rail on the projecting bay, a pale blue sectional garage and outside stairs. The dark flat model lacks those features.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "8d211ea727585e97fead08e0b200151161b33b1c1d31229bf8211aa590c10ce4",
-        "note": "Blue bay, narrow balcony and pale garage appear beside the right stair. The photograph has a lighter balustrade and a wall in front of the steps."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "8d211ea727585e97fead08e0b200151161b33b1c1d31229bf8211aa590c10ce4",
+          "note": "Blue bay, narrow balcony and pale garage appear beside the right stair. The photograph has a lighter balustrade and a wall in front of the steps."
+        },
+        "revision": "santiago-3",
+        "model": "aeab7d241fae144159646df539b6410041a50dbb7a03a7798a4b753b658c0b92",
+        "note": "Pale blue balcony and paneled garage line up under the shallow hip. The adjoining parked car hides the stair foot."
       }
     },
     {
@@ -101531,9 +101569,23 @@
       "finding": "mismatch",
       "note": "The taller cream house steps back over a projecting middle story and garage with a shallow roof cap. The model instead has three flush stories with equal openings.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "998fef5749431fb0985c95e3aafb480f68bb6d5f9df20dd4d532d335e1069d6e",
-        "note": "The third level sits behind a lower pair of windows, with the gate left of the cream garage. This camera sees less of the pitched roofs."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "998fef5749431fb0985c95e3aafb480f68bb6d5f9df20dd4d532d335e1069d6e",
+          "note": "The third level sits behind a lower pair of windows, with the gate left of the cream garage. This camera sees less of the pitched roofs."
+        },
+        "revision": "santiago-3",
+        "model": "910afe091390f61ea3df75f4cb70884acdadac2fda45eb5fda37daa70c933fba",
+        "note": "Removed the tree blocking the gate and reinstated low foliage on the approach. The middle bay now reads clearly below the setback.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "910afe091390f61ea3df75f4cb70884acdadac2fda45eb5fda37daa70c933fba",
+          "use": "DAGid_129115_20261208 is the taller residential lot between a brown gable and the blue balcony house.",
+          "roof": "Two levels in front of a third set back under a low hip and chimney. Upper roof median 17.81 m over grade around 9 m.",
+          "doors": "Narrow left security gate below the projecting window and pale garage at right with a dark strip near the top.",
+          "windows": "Cream stucco with a wide three-part group, a narrow pair over the drive and two upper groups.",
+          "access": "The spiky planting sits off the gate and the low shrub borders the drive. Both approaches return to the street without hitting a trunk."
+        }
       }
     },
     {
@@ -101550,9 +101602,14 @@
       "finding": "mismatch",
       "note": "The brown house has a triangular gable over a shallow bay and a dark red garage under a tiled roof. The model has a flat parapet and two lower windows.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "dd8b4cc55d8c7d57cadcc90fa767df08daf78877059ce36df35ce6b1b255da68",
-        "note": "The raised left gable and the red garage are on the right house. The low fence to the left and the adjacent corner are unresolved."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "dd8b4cc55d8c7d57cadcc90fa767df08daf78877059ce36df35ce6b1b255da68",
+          "note": "The raised left gable and the red garage are on the right house. The low fence to the left and the adjacent corner are unresolved."
+        },
+        "revision": "santiago-3",
+        "model": "c88088aae2097e73a42845dde368caada9bec5249dd76d5a8471bf55b2315680",
+        "note": "The brown tiled roof and dark edge now follow the gable over the gate. A car and bins limit the ground floor check."
       }
     },
     {
@@ -101611,9 +101668,14 @@
       "finding": "mismatch",
       "note": "Pale siding over the red garage is visible beside a dark gray gable and white garage. The game has no red garage or adjacent gable.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "e0a70da2f61a800408cb5547a3e8e4e997537062c9266ef6a509c607d2c02bb3",
-        "note": "Pale siding and red garage now sit immediately east of the gray gable. Only the right half is visible in this view. Left window and entry are estimates."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "e0a70da2f61a800408cb5547a3e8e4e997537062c9266ef6a509c607d2c02bb3",
+          "note": "Pale siding and red garage now sit immediately east of the gray gable. Only the right half is visible in this view. Left window and entry are estimates."
+        },
+        "revision": "santiago-3",
+        "model": "8949e1158bf3b74baac1d3735ec5b781b4e0d02f66c74ec26e2c6f44f7b729de",
+        "note": "Confirmed siding above the red panel door beside the gray gable and tested the drive. The left entrance falls outside the image."
       }
     },
     {
@@ -101630,9 +101692,23 @@
       "finding": "mismatch",
       "note": "Gray gable over a gated entrance and a white framed garage beside the peach bay. The game lacks the gable and merges part of the peach wall with its neighbor.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "8d3a766c91907f57ea2c9ad0d4d998d67f64842eda443977d37d3900ad1accc0",
-        "note": "The small vented gable, upper pair and arch over the gate now sit left of the segmented white garage. The roof over the garage reads flatter here."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "8d3a766c91907f57ea2c9ad0d4d998d67f64842eda443977d37d3900ad1accc0",
+          "note": "The small vented gable, upper pair and arch over the gate now sit left of the segmented white garage. The roof over the garage reads flatter here."
+        },
+        "revision": "santiago-3",
+        "model": "4604b604b9b235fb665c58aa89930ef810abb59579e8ea17f3af6fd50b6dec25",
+        "note": "Added the sloping gable trim, crossed grille, dark panels inside the white garage grid and a light between the bays.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "4604b604b9b235fb665c58aa89930ef810abb59579e8ea17f3af6fd50b6dec25",
+          "use": "DAGid_132344_20261208 is the gray residential frontage between a red garage and the peach house.",
+          "roof": "Two floors with a vented left gable and a lower cross ridge, consistent with roof returns around 15.26 m plus the pitch.",
+          "doors": "Left rounded grille under the gable, white ladder frame around dark panels at the right.",
+          "windows": "Two white divided window groups interrupt the gray finish. The left one projects on brackets below the gable.",
+          "access": "The planted pockets border the grille and leave the broad drive clear. Both walking tests reach the frontage and return across the curb."
+        }
       }
     },
     {
@@ -101668,9 +101744,23 @@
       "finding": "mismatch",
       "note": "The white cladding, brown porch frame and low fenced front yard sit below a stepped parapet. The game cuts the porch image off at an adjoining two-story block.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "0c2d7c0aa340391599e8a1079987cc5565a036be68c4321c476a94a7198fbedc",
-        "note": "The white siding, stepped top, porch timbers, low lattice and red side fence read together now. The planting and neighboring corner still differ."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "0c2d7c0aa340391599e8a1079987cc5565a036be68c4321c476a94a7198fbedc",
+          "note": "The white siding, stepped top, porch timbers, low lattice and red side fence read together now. The planting and neighboring corner still differ."
+        },
+        "revision": "santiago-3",
+        "model": "2122ce5b96a2b0b8e5fb98549d4c794aca721ecf181cf43f1ffe718cdc0e6f9a",
+        "note": "The fan pattern on the solid right door and low lattice under the pergola now continue into the taller garden enclosure.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "2122ce5b96a2b0b8e5fb98549d4c794aca721ecf181cf43f1ffe718cdc0e6f9a",
+          "use": "Residential parcel DAGid_132342_20261208 shows a single house with a fenced forecourt beside the salmon bay.",
+          "roof": "Two levels with a slight step in the left parapet, consistent with the 14.49 m roof return over grade near 8.84 m.",
+          "doors": "Inset glazing in the pedestrian door at left, paired decorative fans on the cream panel door to the right.",
+          "windows": "Pale horizontal siding with taller double panes on the left and a short pair above the panel door.",
+          "access": "The brown frame runs behind the low diamond lattice. Both approaches stop at the fence with a continuous sidewalk in front."
+        }
       }
     },
     {
@@ -101967,9 +102057,14 @@
       "finding": "mismatch",
       "note": "Beige projecting bay over a garage and red steps. Game gives it a door and lower window.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "8f7b59bb1eeec814d854eb2259a528933a2e4e0725a0dc1bf226c83d15b349d8",
-        "note": "Upper opening and tall tan bay read above the white garage. The neighboring wall and the depth of the landing are still wrong."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "8f7b59bb1eeec814d854eb2259a528933a2e4e0725a0dc1bf226c83d15b349d8",
+          "note": "Upper opening and tall tan bay read above the white garage. The neighboring wall and the depth of the landing are still wrong."
+        },
+        "revision": "santiago-3",
+        "model": "bbdc83a2993e6e5b46fe545bdc65f792cefbf21095bbaab4a81979e3d1e9bbd9",
+        "note": "The red steps turn right toward the upper entrance opposite the mint staircase. The parked SUV covers the garage threshold."
       }
     },
     {
@@ -102005,9 +102100,14 @@
       "finding": "mismatch",
       "note": "Pink bay above garage beside red stair between blue and mint houses. Model has dark red flush windows and a thin projecting strip.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "4bfd7b0c5587a68f46849f3e4ecd5639fd43a42fef93ab9953d7b1adca16a9a9",
-        "note": "The white trim, pink projection and step color read together beside blue. The stair starts nearer the sidewalk than in the photo."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "4bfd7b0c5587a68f46849f3e4ecd5639fd43a42fef93ab9953d7b1adca16a9a9",
+          "note": "The white trim, pink projection and step color read together beside blue. The stair starts nearer the sidewalk than in the photo."
+        },
+        "revision": "santiago-3",
+        "model": "dbea5d6129f87bf2be54efd91979f7757254e7feca2575612803c95b53a5c5db",
+        "note": "The tall bay, pale garage grid, narrow grille and red stair now appear together. A parked car blocks the bottom of the driveway."
       }
     },
     {
@@ -102161,9 +102261,23 @@
       "finding": "mismatch",
       "note": "A close crop stretches the green garage and neighboring white entry across a full-height wall. The two upper floors are mostly missing from the texture.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "27c1a5a0a1a963156839413f6245160fbd655502b106e39296763010341d0fbe",
-        "note": "This view confirms the height of both upper windows over separate openings. Paving and the shrub across the shared boundary still differ."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "27c1a5a0a1a963156839413f6245160fbd655502b106e39296763010341d0fbe",
+          "note": "This view confirms the height of both upper windows over separate openings. Paving and the shrub across the shared boundary still differ."
+        },
+        "revision": "santiago-3",
+        "model": "ba5243cd2aff055c0b2e7f3c93c3cc2a4f2da9fe68375a42eb2006a65d964699",
+        "note": "Green door with a narrow dark strip, diamond ornament and ironwork beside the gray gable.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "ba5243cd2aff055c0b2e7f3c93c3cc2a4f2da9fe68375a42eb2006a65d964699",
+          "use": "DAGid_132343_20261208 is residential. One peach house sits between the gray gable and the white garden house.",
+          "roof": "Single upper floor, left projection and a shallow hipped cap, with roof near 14.93 m over grade near 9.19 m.",
+          "doors": "Left entry grille has diagonal bars. The green sectional door at right has a horizontal glazed band.",
+          "windows": "Tall black framed pair on the projecting left room with a low horizontal rail and a shorter pair above the garage.",
+          "access": "The planting stays left of the gate. The sloping drive opens to the right and the walker reaches both closed doors and returns."
+        }
       }
     },
     {
@@ -102180,9 +102294,14 @@
       "finding": "mismatch",
       "note": "Long red fence against the end wall of the white house. The model ends the row with an unbroken brown facade and leaves the fence out.",
       "recheck": {
-        "revision": "santiago-2",
-        "model": "f4d3fb36d236a7f62ce204d6be3ab27b9a7d680c946e84f4057ddedf29907df8",
-        "note": "Red fence and porch framing are present at the west end. The photo shows a longer side fence and a window in the side wall."
+        "previous": {
+          "revision": "santiago-2",
+          "model": "f4d3fb36d236a7f62ce204d6be3ab27b9a7d680c946e84f4057ddedf29907df8",
+          "note": "Red fence and porch framing are present at the west end. The photo shows a longer side fence and a window in the side wall."
+        },
+        "revision": "santiago-3",
+        "model": "2eedb8ae8f22dbee67a63ecc54a285fd063a75c6d44a503bf08e5322e000bca3",
+        "note": "The west-facing upper window and long solid fence now span the same gap as in the side view. Vehicles screen the sidewalk."
       }
     },
     {

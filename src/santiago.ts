@@ -1,3 +1,4 @@
+import type { Access } from './portalSteps'
 import { fuelPump, priceSign } from './fuelStation'
 import { santiagoHouses } from './santiagoHouses'
 import { type Batch, type Building, type Point, Wall, roof } from './geometry'
@@ -167,7 +168,7 @@ function pair(b: Batch, { p, base }: Building, near: boolean, blue: boolean) {
   return parts
 }
 
-export function santiagoBuilding(b: Batch, lot: Building, near: boolean) {
+export function santiagoBuilding(b: Batch, lot: Building, near: boolean, access?: Access) {
   const x = lot.p[0]?.[0]
   switch (lot.id) {
     case '0160387':
@@ -185,5 +186,5 @@ export function santiagoBuilding(b: Batch, lot: Building, near: boolean) {
     case '0046588':
       if (x === -6640.24 && lot.p.length === 12) return pair(b, lot, near, false)
   }
-  return santiagoHouses(b, lot, near)
+  return santiagoHouses(b, lot, near, access)
 }

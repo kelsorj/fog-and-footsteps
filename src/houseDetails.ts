@@ -114,11 +114,11 @@ export function garage(w: Wall, u: number, floor: number, width: number, color: 
   }
 }
 
-export function railing(w: Wall, u: number, floor: number, span: number, out: number) {
-  for (const h of [0.08, 0.82]) w.ledge(iron, u, floor + h, span, 0.05, 0.05, out)
+export function railing(w: Wall, u: number, floor: number, span: number, out: number, paint = iron) {
+  for (const h of [0.08, 0.82]) w.ledge(paint, u, floor + h, span, 0.05, 0.05, out)
   const divisions = Math.ceil(span / 0.2)
   for (let j = 0; j <= divisions; j++)
-    w.ledge(iron, u + span * (j / divisions - 0.5), floor + 0.45, 0.026, 0.75, 0.026, out)
+    w.ledge(paint, u + span * (j / divisions - 0.5), floor + 0.45, 0.026, 0.75, 0.026, out)
 }
 
 export type Part = { p: Point[]; base: number; top: number }

@@ -190,7 +190,7 @@ import { gymDrive } from './richmondSchools'
 import { riveraField, riveraTrack } from './riveraField'
 import { riveraCrossPaving, riveraCrossStreet, riveraTree } from './riveraCrossings'
 import { riveraBuilding, riveraPaving } from './rivera'
-import { santiagoPaving, santiagoTree } from './santiagoHouses'
+import { santiagoDrives, santiagoTree, santiagoStairs } from './santiagoHouses'
 import { santiagoBuilding, santiagoGround, santiagoTrees } from './santiago'
 import { vicenteHouse } from './vicente'
 import { wawonaCottage } from './wawona'
@@ -393,7 +393,7 @@ function groundTexture(
   if ((x === -7500 || x === -7750) && z === 6250) garageDrive(g)
   if ((x === -7000 || x === -6750) && z === 7250) juniperoPaving(g)
   if (x === -8500 && z === 3000) libraryPaving(g)
-  if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
+  if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoDrives(block.b, g)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
     g.save()
     g.translate(sites.coit.x, sites.coit.z)
@@ -618,7 +618,8 @@ function architecture(
         pierBuilding(batch, item) ??
         zephyr(batch, item, near, entry.owned) ??
         taravalBuilding(batch, item, near, entry.owned) ??
-        santiagoBuilding(batch, item, near) ??
+        santiagoBuilding(batch, item, near,
+          near && santiagoStairs(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         moragaCorner(batch, item, near) ??
         roadsideCover(batch, item, near) ??
         junipero(batch, item, near, entry.owned,
@@ -1523,6 +1524,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoDrives(data.b, undefined, cut)
         sylvanDrives(x, z, (at, curb, width) => cut(at, curb, width / 2))
         engineDrives(x, z, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -2250 && z === 7250 || x === -1500 && (z === 7500 || z === 7750)) {
