@@ -1,6 +1,6 @@
 # Street verification by neighborhood
 
-**104 of 176,347 buildings (0.0590%)** have passed all five street checks. **176,243** still need verification.
+**107 of 176,347 buildings (0.0607%)** have passed all five street checks. **176,240** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 104 | 0.0590% | 176,243 | 12,584 | 1,650 | 162,009 | 0 |
+| Citywide | 176,347 | 107 | 0.0607% | 176,240 | 12,581 | 1,650 | 162,009 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 0 | 0.00% | 7,050 | 32 | 3 | 7,015 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
@@ -51,7 +51,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Treasure Island | 641 | 0 | 0.00% | 641 | 3 | 1 | 637 | 0 |
 | Twin Peaks | 1,827 | 0 | 0.00% | 1,827 | 33 | 1 | 1,793 | 0 |
 | Visitacion Valley | 4,584 | 0 | 0.00% | 4,584 | 20 | 4 | 4,560 | 0 |
-| West of Twin Peaks | 13,757 | 1 | 0.0073% | 13,756 | 765 | 221 | 12,770 | 0 |
+| West of Twin Peaks | 13,757 | 4 | 0.0291% | 13,753 | 762 | 221 | 12,770 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
 Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 3,500 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,333 distinct buildings across both logs. Repeat visits alone never qualify a site.

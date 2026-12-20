@@ -71315,9 +71315,40 @@
       "finding": "mismatch",
       "note": "A blue Beacon canopy on thin columns shelters pumps and a car. A closed green building with tall windows fills the pump island in game.",
       "recheck": {
-        "revision": "ulloa-1",
-        "model": "44a5d802b948be6b64802150e059f309d4878225e42b7172da17d1ffb95cf455",
-        "note": "The long blue canopy now leaves the forecourt open with a white shop beside it. Signage and the transverse crossing remain different."
+        "revision": "ulloa-2",
+        "model": "2310bb8a360249fb4f87d9949ab7a937591ea2c35814a68d5bac382f3d0985ba",
+        "note": "The blue and white canopy, edge-on sign outside the left island and concrete approach line up. The opposite view at 0020176 shows the face of the board.",
+        "registration": {
+          "x": -5749.1,
+          "z": 4836.79,
+          "yaw": 3.2166019,
+          "recordedX": -5750.08,
+          "recordedZ": 4832.1,
+          "source": "10bef9271e420ee9fafc36e11cc44af7f4b6a0eda561a43e18375e337c6a599c"
+        },
+        "alignedBaseline": {
+          "baseline": "a25736f36b70abcc74d2134f259d8bb4f48ea96b",
+          "source": "10bef9271e420ee9fafc36e11cc44af7f4b6a0eda561a43e18375e337c6a599c",
+          "date": "2026-10-07",
+          "photo": "47a10749145396ace3a89ec9dcda8098d4cea299c06919a39b885a9166a4bbfc",
+          "model": "60675e3d8c38ca4382621aa9b4e42e36234efac3b710f921b92e5883cdd62a7b",
+          "yaw": 3.2166019,
+          "note": "The blue fascia has no lettering. The tall marker at the left end, steel canopy braces and concrete forecourt are missing."
+        },
+        "previous": {
+          "revision": "ulloa-1",
+          "model": "44a5d802b948be6b64802150e059f309d4878225e42b7172da17d1ffb95cf455",
+          "note": "The long blue canopy now leaves the forecourt open with a white shop beside it. Signage and the transverse crossing remain different."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "2310bb8a360249fb4f87d9949ab7a937591ea2c35814a68d5bac382f3d0985ba",
+          "use": "Fuel sales beside two repair openings on industrial parcel DAGid_146331_20261208. The photograph shows dispensers and a price board.",
+          "roof": "Flat blue roof at 5.16 m over the local base, close to the measured 5.14 m median return.",
+          "doors": "Open forecourt with two braced supports and low separated pump islands. The enclosed office belongs to the building behind.",
+          "windows": "Beacon name in white on the street-facing blue edge, pale soffit and tall two-post sign. Price rows are schematic.",
+          "access": "Walked both outer lanes and between the islands, then approached each pump. The posts stop short of the two open paths. The parked vehicle is transient."
+        }
       }
     },
     {
@@ -71334,9 +71365,31 @@
       "finding": "mismatch",
       "note": "The Beacon pylon and a broad paved entrance occupy the near side of the junction. A brown corner block covers the forecourt in the render.",
       "recheck": {
-        "revision": "ulloa-1",
-        "model": "b6226f7188da744f84da156c2dedca6c60206f0afb7edec336a24e918666b169",
-        "note": "The tan backing wall now rises behind the end of the canopy. The service door is plain and roof signs are absent."
+        "revision": "ulloa-2",
+        "model": "1b10ea3730113e83b6fb44794780c6133652238f4fc069dbdae02f86ba0438ee",
+        "note": "The raised gray double leaf, jambs and board on two posts now show. The entrance is reachable. The view does not establish the full roof or the billboard structure.",
+        "registration": {
+          "x": -5761.87,
+          "z": 4859.97,
+          "yaw": -2.1698544,
+          "recordedX": -5762.93,
+          "recordedZ": 4854.74,
+          "source": "390a72fc405145822e4b2fca24a1382a2644218807440c16a10bc7df3274198e"
+        },
+        "alignedBaseline": {
+          "baseline": "a25736f36b70abcc74d2134f259d8bb4f48ea96b",
+          "source": "390a72fc405145822e4b2fca24a1382a2644218807440c16a10bc7df3274198e",
+          "date": "2026-10-07",
+          "photo": "8afa969df1b8f4c1b9bcbcae31f64847325df6e21de8896fe2ea695526cbd160",
+          "model": "89420c9c6d5486fabebf778f97a3571645c1ff80c91ff3c93e4ec47864f93dbe",
+          "yaw": -2.1698544,
+          "note": "The tan wall behind the blue canopy has a low flat patch across the service opening and no matching forecourt sign in front."
+        },
+        "previous": {
+          "revision": "ulloa-1",
+          "model": "b6226f7188da744f84da156c2dedca6c60206f0afb7edec336a24e918666b169",
+          "note": "The tan backing wall now rises behind the end of the canopy. The service door is plain and roof signs are absent."
+        }
       }
     },
     {
@@ -72171,9 +72224,31 @@
       "finding": "obscured",
       "note": "Teal service bays behind forecourt, aim flagged.",
       "recheck": {
-        "revision": "ulloa-1",
-        "model": "a7f5e15be81a99e4ed6e3f1a0e41bcd21853b5ba1f004e3be6c2a4015727dac6",
-        "note": "A glazed band is visible beside the pumps, though the photo is shaded and alignment is flagged. The forecourt is brighter in game."
+        "revision": "ulloa-2",
+        "model": "0eb1a05c29c2f7d0a17bdcec6c1ca906ed2510bccb9756f57c3a65ddf807faa8",
+        "note": "The two headers, new concrete panels and individually graded thresholds are visible. Three approach walks passed. The sightline picks the building behind the low roof so this remains unverified.",
+        "registration": {
+          "x": -5771.83,
+          "z": 4884.51,
+          "yaw": 0.2832556,
+          "recordedX": -5774.47,
+          "recordedZ": 4878.65,
+          "source": "c83f3f1c35e770fb4fa345fe815db4f152161030ef47f7e0bbae37adc18b2a59"
+        },
+        "alignedBaseline": {
+          "baseline": "a25736f36b70abcc74d2134f259d8bb4f48ea96b",
+          "source": "c83f3f1c35e770fb4fa345fe815db4f152161030ef47f7e0bbae37adc18b2a59",
+          "date": "2026-10-07",
+          "photo": "d3e0463a8ce3db2905698addb7592672dbfe5dc773c6c5e5f56c9d391e8356a3",
+          "model": "71e5128f89f217e235b41a67b68a0a11c55a9cdbe95817f639551d1abdbb406b",
+          "yaw": 0.2832556,
+          "note": "A single window strip runs into a low pair of bays with no red headers on the sloping forecourt."
+        },
+        "previous": {
+          "revision": "ulloa-1",
+          "model": "a7f5e15be81a99e4ed6e3f1a0e41bcd21853b5ba1f004e3be6c2a4015727dac6",
+          "note": "A glazed band is visible beside the pumps, though the photo is shaded and alignment is flagged. The forecourt is brighter in game."
+        }
       }
     },
     {
@@ -72952,9 +73027,40 @@
       "finding": "mismatch",
       "note": "Open pump island beneath teal and yellow band replaced by windowed box.",
       "recheck": {
-        "revision": "ulloa-1",
-        "model": "4f9a71b327125b2e6886fe53b0a13d6ff4401f29befc0743301c45cadaff5f1e",
-        "note": "Both islands sit below a thin roof in front of the service bays. The forecourt is too pale, with no freestanding sign."
+        "revision": "ulloa-2",
+        "model": "acdf50bf78f6a612d71c84b81ed60ffbfc617adcf65d05adcd1d9e4ac4dab90c",
+        "note": "Rechecked the yellow-edged canopy, new sign in a hedge and the paving through the islands. Sign graphics are simplified and omit prices.",
+        "registration": {
+          "x": -5767.98,
+          "z": 4876.35,
+          "yaw": -0.0600532,
+          "recordedX": -5770.57,
+          "recordedZ": 4870.17,
+          "source": "d2db093745bb70059b1ccb047e86b2440c4dc76e0df07b00edead12004796f92"
+        },
+        "alignedBaseline": {
+          "baseline": "a25736f36b70abcc74d2134f259d8bb4f48ea96b",
+          "source": "d2db093745bb70059b1ccb047e86b2440c4dc76e0df07b00edead12004796f92",
+          "date": "2026-10-07",
+          "photo": "52f707f35a6d39b4664a76b8a34f4b9c3f78a82b22ecacc19184b2ec4f6748ee",
+          "model": "f02586d071f71b90f2f1164a124776420ea41dc647c90468c085bf810d7ef471",
+          "yaw": -0.0600532,
+          "note": "The turquoise fuel roof is missing its name and the planted roadside marker is absent. Bare ground continues under the pumps."
+        },
+        "previous": {
+          "revision": "ulloa-1",
+          "model": "4f9a71b327125b2e6886fe53b0a13d6ff4401f29befc0743301c45cadaff5f1e",
+          "note": "Both islands sit below a thin roof in front of the service bays. The forecourt is too pale, with no freestanding sign."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "acdf50bf78f6a612d71c84b81ed60ffbfc617adcf65d05adcd1d9e4ac4dab90c",
+          "use": "Two open pump islands by a repair shop match the vehicle service use on industrial parcel DAGid_146545_20261208.",
+          "roof": "One thin flat canopy on separate posts. Its upper edge is 4.94 m above the local datum with a 4.61 m median canopy return.",
+          "doors": "Both ends and the long sides are open. Two dispensers sit between protective posts under the roof.",
+          "windows": "Turquoise fascia with white Valero lettering above a yellow line, white columns and a low freestanding board on the left.",
+          "access": "Two long passes under the roof and a cross walk cleared the islands. Each pump stopped the walker and both returns were clear. The car is on the road beyond the islands."
+        }
       }
     },
     {
@@ -79647,9 +79753,31 @@
       "finding": "mismatch",
       "note": "A broad dark glazed wall faces the courtyard perpendicular to the clipped trees. The lower light wing and planting behind the flag are absent from the flat brown return.",
       "recheck": {
-        "revision": "ulloa-1",
-        "model": "c6e777721e5b46595381a0e35ead49d355cc9b4d0b6e064d2a3d5a2ad340601c",
-        "note": "The glazed side wall and dark projecting roof edge are visible around the corner. The side yard is much emptier than in the photo."
+        "revision": "ulloa-2",
+        "model": "e008077a2546866c3c1ab14cedcc26b33867a0e86f8536e6c69bdd059d7248d0",
+        "note": "The long wall now has panel lines, the tall opening has dark reveals and the return has deep mullions and shrubs. The entrance beyond the trees and adjoining wing remain unresolved.",
+        "registration": {
+          "x": -4880.44,
+          "z": 4765.56,
+          "yaw": 3.0042946,
+          "recordedX": -4893.23,
+          "recordedZ": 4770.73,
+          "source": "82820e7935b9c79af857600916953f20401f185506f653262b327f591c2508b5"
+        },
+        "alignedBaseline": {
+          "baseline": "a25736f36b70abcc74d2134f259d8bb4f48ea96b",
+          "source": "82820e7935b9c79af857600916953f20401f185506f653262b327f591c2508b5",
+          "date": "2026-10-06",
+          "photo": "efd072e82b014616500005c0c67fd0c1cbe7084aed2d90ede785ada7fcd4db7f",
+          "model": "3bff60e4d479048fae5cce60ff703bd47928ca30d3dcbc539a5edacdc4bc6836",
+          "yaw": 3.0042946,
+          "note": "The hall has no seams at the street end and the glass return lacks uprights, braces and planting."
+        },
+        "previous": {
+          "revision": "ulloa-1",
+          "model": "c6e777721e5b46595381a0e35ead49d355cc9b4d0b6e064d2a3d5a2ad340601c",
+          "note": "The glazed side wall and dark projecting roof edge are visible around the corner. The side yard is much emptier than in the photo."
+        }
       }
     },
     {
@@ -79704,9 +79832,40 @@
       "finding": "mismatch",
       "note": "The small gray front steps down beside the high pale wall. The paired white-trimmed windows above a white garage and planted strip are missing from the game.",
       "recheck": {
-        "revision": "ulloa-1",
-        "model": "cce2f0f3055d7a64ecea1fdd596cd251fe5e2adfc5c503ea8a900cece2ed7c1c",
-        "note": "The projecting tan front and small hedge now sit below the tall window of the hall. The entry and window trim remain plain."
+        "revision": "ulloa-2",
+        "model": "52ffc9e261d0f2402985de915e100e5eb30287889461fb8fd8359bfd992698f8",
+        "note": "The ridge sits behind the small gable. The lower garage wing and divided lights meet a paved driveway at the new curb cut.",
+        "registration": {
+          "x": -4914.06,
+          "z": 4809.53,
+          "yaw": -2.4654775,
+          "recordedX": -4924.97,
+          "recordedZ": 4815.37,
+          "source": "ce6af87919bdf4d603d2924d9e15920271dd22e0d3e435202a9f4c48915ae169"
+        },
+        "alignedBaseline": {
+          "baseline": "a25736f36b70abcc74d2134f259d8bb4f48ea96b",
+          "source": "ce6af87919bdf4d603d2924d9e15920271dd22e0d3e435202a9f4c48915ae169",
+          "date": "2026-10-06",
+          "photo": "dd2039f6450e2f93e750f23a1535de2603aa1fd56acb65a97d4b62ac3072f7de",
+          "model": "31dda07fc1a307c1a6ae7cf0e8e43b3831b54c83439f5557c54031b525d914ca",
+          "yaw": -2.4654775,
+          "note": "The full-width gable reaches the street wall, the small upper light is missing and there is no separate drive across the sidewalk."
+        },
+        "previous": {
+          "revision": "ulloa-1",
+          "model": "cce2f0f3055d7a64ecea1fdd596cd251fe5e2adfc5c503ea8a900cece2ed7c1c",
+          "note": "The projecting tan front and small hedge now sit below the tall window of the hall. The entry and window trim remain plain."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "52ffc9e261d0f2402985de915e100e5eb30287889461fb8fd8359bfd992698f8",
+          "use": "The home immediately downhill of the institutional hall has its own single garage and residential parcel DAGid_144601_20261208.",
+          "roof": "Two floors below a short raised roof at 8.32 m over the local datum. Lidar shows the ridge starting behind the front and a lower flat garage wing.",
+          "doors": "Narrow left entrance and a white single garage with high lights at right. Their separate thresholds follow the slope.",
+          "windows": "Taupe walls, horizontal ledge, two stacked window groups and a small light beside the upper group. Low planting sits under the front glazing.",
+          "access": "The driveway runs about 10.4 m from the garage to the curb. Walked 14 m from the road toward each opening and returned within six centimetres."
+        }
       }
     },
     {
@@ -79723,9 +79882,31 @@
       "finding": "mismatch",
       "note": "White two bay repair garage with high square fixtures and office replaced by five residential windows.",
       "recheck": {
-        "revision": "ulloa-1",
-        "model": "f948e512cbb16959939af5d071ac5b3e4c49f31b0ea90bbe4e4f3f85d5d0bc1f",
-        "note": "The white shop now has a long low parapet and separate gridded bays and dark opening. Its uphill neighbor still has the wrong height and finish."
+        "revision": "ulloa-2",
+        "model": "981af226d5d0dc46fad17e1ed8dfce9dd2afaf77d6dfd6bf1f24ca6818ccfa00",
+        "note": "Rechecked the three light boxes, graded thresholds and glazed office door. The approaches to all three openings worked. Parked cars cover part of the right bay.",
+        "registration": {
+          "x": -5751.37,
+          "z": 4840.06,
+          "yaw": -2.3814989,
+          "recordedX": -5751.98,
+          "recordedZ": 4835.06,
+          "source": "44130295fdf7ad5b28417975c4305ca370e9408eeb181e0f6ea966b8aa5b6b14"
+        },
+        "alignedBaseline": {
+          "baseline": "a25736f36b70abcc74d2134f259d8bb4f48ea96b",
+          "source": "44130295fdf7ad5b28417975c4305ca370e9408eeb181e0f6ea966b8aa5b6b14",
+          "date": "2026-10-07",
+          "photo": "af33ced175985979167f9436c4c6154305e58d1bd004e63b05478671c4a85e8b",
+          "model": "acd2be5e0ac3b91dfb6c3b11ba9ba95837fc5faa9ec6fb7a3e0c80fec0a0485e",
+          "yaw": -2.3814989,
+          "note": "The bright repair facade has two bays set to a common level and lacks the prominent row of dark square light boxes."
+        },
+        "previous": {
+          "revision": "ulloa-1",
+          "model": "f948e512cbb16959939af5d071ac5b3e4c49f31b0ea90bbe4e4f3f85d5d0bc1f",
+          "note": "The white shop now has a long low parapet and separate gridded bays and dark opening. Its uphill neighbor still has the wrong height and finish."
+        }
       }
     },
     {
@@ -79837,9 +80018,31 @@
       "finding": "mismatch",
       "note": "White square corner tower, red portal and gable with crest missing behind game trees.",
       "recheck": {
-        "revision": "ulloa-1",
-        "model": "b80f452d887c59fb73fb4621ba9c7754a5e3cde3912638338411bd693d1d4316",
-        "note": "The red door, bell opening and pitched cap sit at the corner. The model crops the tower tip at this angle and lacks the side sign."
+        "revision": "ulloa-2",
+        "model": "6101186d2ca9ccee9f1d554dd3a901385b5d1c5e64527adc77df2e254fcd2c9a",
+        "note": "The bell openings have louvers, the entrance has piers and steps, and the gable has a crest. The approach climbed 0.57 m and returned to grade. The inscription and use record remain unresolved.",
+        "registration": {
+          "x": -7135.31,
+          "z": 4595.38,
+          "yaw": -0.3918336,
+          "recordedX": -7134.61,
+          "recordedZ": 4591.65,
+          "source": "d2457a10236ff3b2883fb2dc7c63ad4281362284961ff9af7066f26625712db1"
+        },
+        "alignedBaseline": {
+          "baseline": "a25736f36b70abcc74d2134f259d8bb4f48ea96b",
+          "source": "d2457a10236ff3b2883fb2dc7c63ad4281362284961ff9af7066f26625712db1",
+          "date": "2016-09-14",
+          "photo": "6687a79ef0e8a67ae91d1e238675e469c2eaec3665163b0835f1400621c5c843",
+          "model": "d7fc4d55cba2118571f8de589bbc7d4954d4502cd649cfed97f464afbc897501",
+          "yaw": -0.3918336,
+          "note": "The white tower has a flat red arched door with disconnected decorative steps. The side windows run in a uniform row and the crest is absent."
+        },
+        "previous": {
+          "revision": "ulloa-1",
+          "model": "b80f452d887c59fb73fb4621ba9c7754a5e3cde3912638338411bd693d1d4316",
+          "note": "The red door, bell opening and pitched cap sit at the corner. The model crops the tower tip at this angle and lacks the side sign."
+        }
       }
     },
     {

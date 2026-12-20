@@ -168,7 +168,7 @@ import { hasSideSteps, sideSteps } from './sideSteps'
 import { entryBelowCrop, houseCuts, houseFront, maskedEntry } from './houseFronts'
 import { duneWall } from './greatHighway'
 import { sloatCourt } from './sloatCourt'
-import { ulloaBuilding } from './ulloa'
+import { portolaDrive, ulloaBuilding, ulloaPaving } from './ulloa'
 import { taravalBuilding } from './taraval'
 import { forecourt, pachecoCuts, stationWall } from './pachecoStation'
 import { garageCuts } from './pachecoRow'
@@ -380,6 +380,8 @@ function groundTexture(
     g.restore()
   }
   if (garageDrives) garageDrives(block.b, paintDrive)
+  if (x === -5000 && z === 4750) portolaDrive(block.b, paintDrive)
+  if (z === 4750 && (x === -6000 || x === -5750)) ulloaPaving(g)
   engineDrives(x, z, paintDrive)
   sylvanDrives(x, z, paintDrive)
   if (x === -6750 && z === 2000) pharmacyLot(g)
@@ -705,7 +707,10 @@ function architecture(
         riveraCrossStreet(batch, item, near) ??
         riveraField(batch, item, near) ??
         riveraRow(batch, item, near) ??
-        ulloaBuilding(batch, item, near) ??
+        ulloaBuilding(
+          batch, item, near, entry.owned,
+          near && id === '0026713' ? { walker: world, colliders: entry.colliders } : undefined,
+        ) ??
         vicenteHouse(batch, item, near) ??
         wawonaCottage(batch, item, near) ??
         oceanPark(batch, item, entry.owned, near)
@@ -1580,6 +1585,8 @@ export class CityWorld {
         if ((x === -6500 || x === -6750) && z === 2750)
           lawtonDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (x === -6250 && z === 3500) garageCuts(cut)
+        if (x === -5000 && z === 4750)
+          portolaDrive(data.b, (at, curb, width) => cut(at, curb, width / 2))
         // Forecourt entrances on both sides of Ulloa and Claremont.
         if (z === 4750 && (x === -6000 || x === -5750)) {
           cut([-5731, 4860], [-5732, 4868], 3.55)

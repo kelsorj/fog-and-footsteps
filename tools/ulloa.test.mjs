@@ -23,8 +23,18 @@ test('Every Ulloa assignment has a usable street or roof record and each revised
   }
   assert.equal(assigned.size, 516)
   for (const id of ['0109653', '0124804', '0019323', '0020176', '0102040', '0005543', '0123127', '0026713']) {
-    const views = street.filter((e) => e.id === id && e.recheck?.revision === 'ulloa-1')
-    assert.ok(views.every((e) => e.recheck.note && e.recheck.model !== e.model))
+    const views = street.filter((e) => e.id === id && e.angle < 4 && e.recheck)
+    const aligned = views.filter((e) => e.recheck.revision === 'ulloa-2')
+    assert.equal(aligned.length, 1, id)
+    const { recheck } = aligned[0]
+    assert.equal(recheck.registration.source, aligned[0].source)
+    assert.notEqual(recheck.model, recheck.alignedBaseline.model)
+    assert.ok(recheck.note && recheck.alignedBaseline.note)
+    for (const { recheck, model } of views) {
+      const first = recheck.previous ?? recheck
+      assert.equal(first.revision, 'ulloa-1')
+      assert.ok(first.note && first.model !== model)
+    }
     assert.deepEqual(
       views.map((e) => e.angle).sort(),
       ['0020176', '0102040'].includes(id) ? [1, 2, 3] : [0, 1, 2, 3],
@@ -40,7 +50,7 @@ test('Ulloa landmarks use the measured roof levels and leave both forecourts wal
   })
   try {
     const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
-    const { ulloaBuilding } = await server.ssrLoadModule('/src/ulloa.ts')
+    const { ulloaBuilding, forecourtSign, portolaDrive } = await server.ssrLoadModule('/src/ulloa.ts')
     const { grid } = JSON.parse(readFileSync('public/world/index.json'))
     const raw = new Uint8Array(readFileSync('public/world/relief.bin'))
     const terrain = new Elevation(
@@ -50,6 +60,18 @@ test('Ulloa landmarks use the measured roof levels and leave both forecourts wal
     const lots = ['-20_19', '-23_19', '-24_19', '-29_18'].flatMap(
       (tile) => JSON.parse(readFileSync('public/world/' + tile + '.json')).b,
     )
+    const drives = []
+    portolaDrive(lots, (...drive) => drives.push(drive))
+    assert.equal(drives.length, 1)
+    const [[at, lip, width]] = drives
+    const house = lots.find((b) => b.id === '0123127')
+    const garage = new Wall(new Batch(terrain, {}), ...house.p[4], ...house.p[5])
+    const [gx, , gz] = garage.pt(1.92, 0, 0)
+    assert.ok(Math.hypot(at[0] - gx, at[1] - gz) < 0.02)
+    assert.ok(width >= 3.02 && width < garage.len)
+    const road = new Wall(garage.b, -4875.08, 4735.66, -4941.47, 4831.49)
+    const lateral = (lip[1] - road.z) * road.dx - (lip[0] - road.x) * road.dz
+    assert.ok(Math.abs(Math.abs(lateral) - 7) < 0.02)
     const heights = {
       '0109653': 4.94,
       '0124804': 5.16,
@@ -84,6 +106,11 @@ test('Ulloa landmarks use the measured roof levels and leave both forecourts wal
           return parts.some((a) => a.base < y + 1.9 && a.top > y && contains(a.p, x, z))
         }
         assert.ok(parts[0].base > lot.base + 3.5)
+        const { ends } = forecourtSign(w, id === '0109653')
+        for (const [x, z] of ends) {
+          assert.ok(!contains(parts[0].p, x, z), 'sign outside canopy')
+          assert.ok(parts.some((a) => a.base < terrain.at(x, z) && contains(a.p, x, z)), 'solid sign post')
+        }
         for (let u = 0; u <= w.len; u += 0.1) {
           assert.ok(!blocked(u, -1) && !blocked(u, -5.6), 'clear lanes at ' + id)
         }
