@@ -164,6 +164,7 @@ import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
+import { escoltaCuts, escoltaHome, escoltaSite } from './escolta'
 import { forestWest } from './forestWest'
 import { forestHome, forestSite } from './forestView'
 import { eucalyptusPorch, springfieldHouse } from './eucalyptus'
@@ -664,6 +665,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        escoltaHome(batch, item, near, near && escoltaSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         forestWest(batch, item, near, near && id === '0057922' ? { walker: world, colliders: entry.colliders } : undefined) ??
         forestHome(batch, item, near, near && forestSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         springfieldHouse(batch, item, near) ??
@@ -1548,6 +1550,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -8000 && z === 4750) escoltaCuts(cut)
         if (x === -9250 && z === 4000) taravalDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoDrives(data.b, undefined, cut)
         sylvanDrives(x, z, (at, curb, width) => cut(at, curb, width / 2))

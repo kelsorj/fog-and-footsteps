@@ -25929,7 +25929,29 @@
       "photo": "6b8853d4a0e17775ebc875ceeb2af1feb8ce427e6b865e6528f54961f90edbda",
       "model": "9f1070048d345bc52ee52702a714e9bd34fea6e0d26c8ebd5231f893de04ab22",
       "finding": "partial",
-      "note": "Yellow balcony house behind white pickets appears shifted to the left of the flat model."
+      "note": "Yellow balcony house behind white pickets appears shifted to the left of the flat model.",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "2646bba463fa74cb2e81a6d2b9599615741ce0732f7db1eb8ca22ac935f6ae39",
+        "note": "Restored the yellow gables, recessed balcony, low wing, hedges and returning pickets. All five fence sections stopped a perpendicular approach. A car covers the garage threshold and the house entrance is out of view.",
+        "registration": {
+          "x": -7853.9,
+          "z": 4852.69,
+          "yaw": -1.7452086,
+          "recordedX": -7861.28,
+          "recordedZ": 4851.18,
+          "source": "0bddd68e01d393972fef1b46951928ea89fefe03c5f329a00f3f5dbfa5e7dbf2"
+        },
+        "alignedBaseline": {
+          "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+          "source": "0bddd68e01d393972fef1b46951928ea89fefe03c5f329a00f3f5dbfa5e7dbf2",
+          "date": "2016-09-14",
+          "photo": "6029d6dd5528b1106c88d4e90b3cea2e5661e0857d9114cbbe40f6dc4a966df9",
+          "model": "f2d5f092ecebb0de36dd7f815d036f883ca7d0e489c6ec4fbf61aa5685ced33f",
+          "yaw": -1.7452086,
+          "note": "The corner is a full height square block with two doors and no fence or gables."
+        }
+      }
     },
     {
       "id": "0083627",
@@ -26020,7 +26042,29 @@
       "photo": "2b36f0c4a7c3b395c490002ddf85f3c5b9e27dee1794096c13e8bf712bdd481d",
       "model": "6a0cbfbcd8512e1141f609f58c52bce18f34bafe9f4327a5e5dce72faf22fd72",
       "finding": "mismatch",
-      "note": "Two tall windows with iron rails and an arched garage differ from the plain rectangular windows and single door."
+      "note": "Two tall windows with iron rails and an arched garage differ from the plain rectangular windows and single door.",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "3d6960fdd0cadea0af8550345c82e9b6f1ef0dd3231d2b9b664e21de38154f4c",
+        "note": "Added the white gable, black rail, side light, red steps and porch column. The side passage looks wider in the image and the sedan hides the garage sill.",
+        "registration": {
+          "x": -7891.69,
+          "z": 4814.66,
+          "yaw": -0.6404725,
+          "recordedX": -7888.54,
+          "recordedZ": 4819.9,
+          "source": "bfbebacd7bcd6fc595cee98c85aa073f932a2dfbb57f16fbcace0f671c7b7d86"
+        },
+        "alignedBaseline": {
+          "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+          "source": "bfbebacd7bcd6fc595cee98c85aa073f932a2dfbb57f16fbcace0f671c7b7d86",
+          "date": "2016-09-13",
+          "photo": "2125071c9652bd7b16c6667c97290d2538194ba54fffbb1f97e80d3fd7281e42",
+          "model": "a7d3c1350109f653538d728354bb646c91c88dc57d22babbe095e2a730a750f2",
+          "yaw": -0.6404725,
+          "note": "Flat brown walls lack the projecting white upper room, balcony and column at the garage."
+        }
+      }
     },
     {
       "id": "0066978",
@@ -26100,9 +26144,31 @@
       "finding": "mismatch",
       "note": "Tall arched window, single garage and red entry stair absent from the flat brown front beside the balcony.",
       "recheck": {
-        "revision": "compact-garages",
-        "model": "68c9588288b7d0710b198357bc3f9c8a07b09052d58c4eadd8b7137ec6dbac02",
-        "note": "Green door in pink front. Neighbor balcony preserved but high arch and tiled gable missing."
+        "revision": "escolta-north",
+        "model": "b97adeeac1f41a4aee1c5116792f2d6416a4f37108345f1435f451671ff18f73",
+        "note": "The single round opening, low cabinet, garage and real stair under the left arch now meet the tan balcony next door. A sedan hides the lower end of the steps and drive.",
+        "registration": {
+          "x": -7914.48,
+          "z": 4808.87,
+          "yaw": -1.6446353,
+          "recordedX": -7915.91,
+          "recordedZ": 4809.75,
+          "source": "257ef44fca2cc581eaf2422551e6e6b6f2880d139855cf8bfa29f349b885236d"
+        },
+        "alignedBaseline": {
+          "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+          "source": "257ef44fca2cc581eaf2422551e6e6b6f2880d139855cf8bfa29f349b885236d",
+          "date": "2016-09-13",
+          "photo": "b5fe7a93293f72b7bf886eae870b5b6ce67047700adbee69382c9e929f290625",
+          "model": "1abaea877b9d13628eb8a47796803a665c5ca5e3bed5cad0d3566f514fe4920d",
+          "yaw": -1.6446353,
+          "note": "Two square windows and a green garage replace the white gable and single round opening."
+        },
+        "previous": {
+          "revision": "compact-garages",
+          "model": "68c9588288b7d0710b198357bc3f9c8a07b09052d58c4eadd8b7137ec6dbac02",
+          "note": "Green door in pink front. Neighbor balcony preserved but high arch and tiled gable missing."
+        }
       }
     },
     {
@@ -26269,7 +26335,29 @@
       "photo": "e2455f355b793c763f5da1be3f01294a42e468fef8829a23550ef5c8fc1b0bfc",
       "model": "b51e78c3bde75587bd6cebb7b7b0f7b73db36bec9aa15169d895ceb9d7570b72",
       "finding": "partial",
-      "note": "Long white external stair and metal balcony visible behind a cropped frame. Model tree conceals the selected center."
+      "note": "Long white external stair and metal balcony visible behind a cropped frame. Model tree conceals the selected center.",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "ab3adccf9d515a361fda3dedfe3f4992435820e0b9099c76fedd9a43dc99f6dd",
+        "note": "The flight starts out in the yard and reaches the white shuttered frontage with its iron balcony. I reached 39.55 m and returned. The vehicle blocks much of the recess.",
+        "registration": {
+          "x": -7879.84,
+          "z": 4827.12,
+          "yaw": -0.7028009,
+          "recordedX": -7875.44,
+          "recordedZ": 4833.64,
+          "source": "3585db21dcca8e5add3c0cbbfc3d7d63cfe2119fc4a50db7358a319f485516af"
+        },
+        "alignedBaseline": {
+          "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+          "source": "3585db21dcca8e5add3c0cbbfc3d7d63cfe2119fc4a50db7358a319f485516af",
+          "date": "2016-09-13",
+          "photo": "258c17f717b5b0f116399b5c2f030bd8422d852c51e1e2b0602ad8c41cfcde85",
+          "model": "d2b5386e766e0ed8e939d53158ea9389300845916b4895da1a4fbdb58974dc43",
+          "yaw": -0.7028009,
+          "note": "A yellow garage and dark ground door occupy the white balcony and steps."
+        }
+      }
     },
     {
       "id": "0076301",
@@ -312632,6 +312720,328 @@
           "recordedX": -7530.19,
           "recordedZ": 5506.7,
           "source": "596c37928344026b71e97e816cfb20ff3b65be780062e34739aa289e7fe055e4"
+        }
+      }
+    },
+    {
+      "id": "0055166",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "4f75d389920451b849b4f33ec87ba22f29e27adfbf4c345320e4ab90bfbaef1f",
+      "date": "2016-09-14",
+      "photo": "ec8b66d21a3b0624ce05e8d58fe74912e344b71bbac4eabfa534dd6e4381abec",
+      "model": "75d5edaf3f03c6ac8738cb4f766cf68adc9b54403c4070277c5290be6076f15e",
+      "yaw": -0.991639,
+      "note": "A green flat house has a front door and a window instead of the deep driveway and high white bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "e1550cd7d8e7eee338d26ced9605942f0833f30437627061fd488c6f5abd649a",
+        "note": "The grey trim, white gable, upper railing and arched bay now align. The right flight works but I could not see the actual door behind the tree and return.",
+        "registration": {
+          "x": -7974.73,
+          "z": 4803.07,
+          "yaw": -0.991639,
+          "recordedX": -7965.31,
+          "recordedZ": 4802.4,
+          "source": "4f75d389920451b849b4f33ec87ba22f29e27adfbf4c345320e4ab90bfbaef1f"
+        }
+      }
+    },
+    {
+      "id": "0096698",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "98c8fad4b334c020d7a1fd4b7aca9897d51114eb2f9e78815c1b81c2aa4dadb9",
+      "date": "2016-09-13",
+      "photo": "974109deac36206086a15087a4efbe1e9bdc7243fefae16d40b6964ef2f7aeb1",
+      "model": "409b515e052b6e5a495ea7939b3c6aa4c4c7be798d848e50792d00adb85b1aa4",
+      "yaw": -1.866123,
+      "note": "There is a brown door below a square window where a full garage arch should open.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "531ad7fcb96bd48072a59cecf1017a56c9c190e2052c7a4dbc74e92e85e269e0",
+        "note": "The tall cream arch, smaller railed window, red crest and side steps are in place. The car and one way sign cover parts of the openings. The street tree is offset.",
+        "registration": {
+          "x": -7957.52,
+          "z": 4806.06,
+          "yaw": -1.866123,
+          "recordedX": -7952.23,
+          "recordedZ": 4806.18,
+          "source": "98c8fad4b334c020d7a1fd4b7aca9897d51114eb2f9e78815c1b81c2aa4dadb9"
+        }
+      }
+    },
+    {
+      "id": "0092945",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "5a5badcd5f9e8bb33f96d27a32e6df87b425dd94a67c2c1271f24a1d2eb4eae4",
+      "date": "2016-09-14",
+      "photo": "6f45d2f472e65704740ddfb91b4134da4fce1133f10c8717381cc8e6b777193f",
+      "model": "08724a6411bcb8f15b28e338d6eff535d98788309dafb97197fc0d429fb3d8ba",
+      "yaw": -1.1500778,
+      "note": "A red ground door and plain tan frontage replace the brown grid and red apron.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "ba009e84c945ef4105187082e764970becb5279b44e85f490c30fb5147ab03b0",
+        "note": "I restored the divided brown garage, red drive, canopy and pale shutters. The street tree blocks most of the upper room in the game and the photograph conceals the west entry.",
+        "registration": {
+          "x": -7957.73,
+          "z": 4807.27,
+          "yaw": -1.1500778,
+          "recordedX": -7945.35,
+          "recordedZ": 4804.07,
+          "source": "5a5badcd5f9e8bb33f96d27a32e6df87b425dd94a67c2c1271f24a1d2eb4eae4"
+        }
+      }
+    },
+    {
+      "id": "0087085",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "15df7f2e9276fbd4d36a8bd4d05dc1178f74655fe2cd133756cffedb45dbc11d",
+      "date": "2016-09-14",
+      "photo": "f6deab688efde5958b22a0ff20d573d1db9f2132cadaa47178211a53198ef45c",
+      "model": "caae75e86166e580d2f007e47e125853bda3b300f4394008b957a09363f64130",
+      "yaw": -1.1328912,
+      "note": "The crossed green rail appears on the wrong frontage while the central model has brick across both levels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "8ee4f43402c4c5ac98ad1b2de30046ded7444cbb9e7f3f409167106063c1a712",
+        "note": "The mint gallery, brick piers, divided green garage and clipped trees now face the correct drive. Climbed to the porch, but the topiary hides the actual alignment of the lower steps.",
+        "registration": {
+          "x": -7949.15,
+          "z": 4805.35,
+          "yaw": -1.1328912,
+          "recordedX": -7938.62,
+          "recordedZ": 4804.8,
+          "source": "15df7f2e9276fbd4d36a8bd4d05dc1178f74655fe2cd133756cffedb45dbc11d"
+        }
+      }
+    },
+    {
+      "id": "0094671",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "5b8c51aa297dd92ea1fb77849bea9c173d60a8fff853b53f9e12f89e48474003",
+      "date": "2016-09-13",
+      "photo": "6411e1fdc4754639ee3783bb3973ab4c8048c7eed7c629c0abf03e2a16133a9f",
+      "model": "6c18e2ba4d07540c45d9d7ee5b2b01431580a38bb50d000297fa9d72260cb924",
+      "yaw": -1.4570543,
+      "note": "The plain flat roof and inset image have no projecting bow or actual flight along the left wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "671481f7f7414bd7679a810e611239fd8b45172ff1c29507a826783bfe61efd0",
+        "note": "The gable, tall vent, three angled lights and recessed brown garage now stand between the green gallery and the twin arches. The bow holds its shape at both distances.",
+        "registration": {
+          "x": -7938.59,
+          "z": 4805.4,
+          "yaw": -1.4570543,
+          "recordedX": -7933.26,
+          "recordedZ": 4807.53,
+          "source": "5b8c51aa297dd92ea1fb77849bea9c173d60a8fff853b53f9e12f89e48474003"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "671481f7f7414bd7679a810e611239fd8b45172ff1c29507a826783bfe61efd0",
+          "use": "Residential DAGid_136158_20261208 matches the house with a narrow raised entrance and one garage under the bow.",
+          "roof": "Two levels with a steep street gable on the front room, high central vent and lower flat deck behind.",
+          "doors": "The light brown vehicle door with upper panes sits behind a square reveal. Red stairs lead to the landing on the left.",
+          "windows": "Three upright dark frames on a faceted projection sit directly above the garage, with a pale sill and a slim cap.",
+          "access": "The player reached the garage between the shrubs, climbed the red flight to 36.15 m and returned along both routes."
+        }
+      }
+    },
+    {
+      "id": "0084309",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "e7486cfa75c1fb8b592f85ef8dbf457fbe3eabc436637339827e1fc355c2f46c",
+      "date": "2016-09-13",
+      "photo": "046ac9fd127994a2bb0a0d369df8e684aa208b884684073971f72ed724d9c12b",
+      "model": "18546c889b96a15146ca4b30ab3c214053ceb579115f072151a42d93d5a90060",
+      "yaw": -1.7899927,
+      "note": "A bow window and cropped stairs on the flat wall replace two round headed upper openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "9d1879de4023c23bfc7644def1fcdcda46d2a33c040af7daec0afcc26e40364d",
+        "note": "The pair of arches is now one lot west of the pink house. A newly cut side flight, chimney and pale garage follow the gabled white wall.",
+        "registration": {
+          "x": -7928.79,
+          "z": 4807.75,
+          "yaw": -1.7899927,
+          "recordedX": -7924.21,
+          "recordedZ": 4808.61,
+          "source": "e7486cfa75c1fb8b592f85ef8dbf457fbe3eabc436637339827e1fc355c2f46c"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "9d1879de4023c23bfc7644def1fcdcda46d2a33c040af7daec0afcc26e40364d",
+          "use": "Residential DAGid_136157_20261208 matches the single dwelling with a gabled front, recessed garage and separate stair arch.",
+          "roof": "Two floors under a shallow red edged gable with a taller stack on the right and lower cap over the left stairs.",
+          "doors": "Plain pale garage under a rectangular opening and narrow arched passage to its left with red treads.",
+          "windows": "The two tall adjacent upper arches have dark frames and divided lights with their lower edges aligned above the garage.",
+          "access": "Reached the inset garage between the two planted edges and climbed to 36.47 m under the side arch. Both returns cleared the piers."
+        }
+      }
+    },
+    {
+      "id": "0093626",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "94087966b855ad7fc134abea7830708994131c7d94c9325bcf4283ffdc61e829",
+      "date": "2016-09-14",
+      "photo": "5758aa8886667b8ca4384e62e284c434fea0dd97cdc9efa97495d78cf44dd729",
+      "model": "a76d0662d378bac50007a55cdf40e1372565c6e578e407d3e00c274b41dc86fc",
+      "yaw": -1.6873578,
+      "note": "A flat grey wall and glazed ground door occupy the pink house between the two arched stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "72617c42137a34294e80e3a1cfdd189baf9361bbd228b0bbd8efc02480560f71",
+        "note": "The two capped upper lights, rose wall, hipped roof and curved garage opening are visible. The car still conceals most of the lower garage and curb.",
+        "registration": {
+          "x": -7921.7,
+          "z": 4808.55,
+          "yaw": -1.6873578,
+          "recordedX": -7911.22,
+          "recordedZ": 4808.1,
+          "source": "94087966b855ad7fc134abea7830708994131c7d94c9325bcf4283ffdc61e829"
+        }
+      }
+    },
+    {
+      "id": "0035787",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "cb17dc6bf83b17ab3bb634a6655edd7314fa45ef3b7eeede66c1c74db4f66d45",
+      "date": "2016-09-13",
+      "photo": "ac7f15cad0b9948618aa33ed46842c50490defd43caa5f0d4f44959b508c7a41",
+      "model": "0bbabd91a7b4863d60bf914358925df796bc6b5fd5dc5b20e67403a66b2dd1a6",
+      "yaw": -1.628976,
+      "note": "The balcony and gate are visible but the right gable, paved paths and actual recesses are missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "82e63f3e9916d3376b766668e482cd674b4eb271c04174edd3b2dceec2a3715a",
+        "note": "The red paths now meet the separate white door and black arch. A cross rail projects over the garage and a gable caps the right room.",
+        "registration": {
+          "x": -7907.31,
+          "z": 4811.5,
+          "yaw": -1.628976,
+          "recordedX": -7900.6,
+          "recordedZ": 4813.48,
+          "source": "cb17dc6bf83b17ab3bb634a6655edd7314fa45ef3b7eeede66c1c74db4f66d45"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "82e63f3e9916d3376b766668e482cd674b4eb271c04174edd3b2dceec2a3715a",
+          "use": "Residential DAGid_136154_20261208 matches the broad tan frontage immediately east of the single white arch.",
+          "roof": "Two levels with a low transverse roof over the balcony and a small red clad gable over the projecting right room.",
+          "doors": "White garage below the left balcony. The darker gate is recessed beneath a shallow arch to the right.",
+          "windows": "Wide sliding lights behind a projecting white cross rail face the garage. A single shorter pair sits above the gate.",
+          "access": "Both red strips lead to distinct accessible recesses. Reached each door, turned back and cleared the center pier."
+        }
+      }
+    },
+    {
+      "id": "0093805",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "3565c272686b1b52713da5c8878b206cdeaed8c9910213fe7b7d00783435dc0a",
+      "date": "2016-09-14",
+      "photo": "dad83da790fc31fc3cc594c4a718611ced7e238c67493eb32c73fce51f48fb37",
+      "model": "23704c644684806a7f73129741a4af96a19db08426227c31d415b2038aedc4f8",
+      "yaw": -0.9444562,
+      "note": "A dark rectangular window and ground floor door replace the flowering vine and upper arch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "72aa90f8e1d07c0f17873c059da7a07dd1dd40a5decf491d7e9732e16e1d56fc",
+        "note": "The white arched flight, red flowers and pale garage are now on the bend. Dense planting conceals most of the lower door and part of the upper window.",
+        "registration": {
+          "x": -7903.73,
+          "z": 4808.7,
+          "yaw": -0.9444562,
+          "recordedX": -7892.74,
+          "recordedZ": 4813.48,
+          "source": "3565c272686b1b52713da5c8878b206cdeaed8c9910213fe7b7d00783435dc0a"
+        }
+      }
+    },
+    {
+      "id": "0066978",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "819c34eacd589ddbc6117d1a710a15adc9b99f3ef6648f4e99e08a75e469951d",
+      "date": "2016-09-14",
+      "photo": "e78255fe7c89aafd0aebcfec96323d2d06de792c3616ab1e3a0445f90c790a1c",
+      "model": "5763e382e93bfc40b5fb2c9a21624503810d05081cfa47a489c7361483a05005",
+      "yaw": -0.7396871,
+      "note": "Three flat brown windows and a white framed door replace a tall pair of balconies and recessed drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "4dbc334e0a469e18bf844b61b23bf6eb4d6f21aa7f668dc3a4472fa9f53f8184",
+        "note": "The tan hip, dark grille, curved garage reveal and two separate balcony rails now line up with the openings.",
+        "registration": {
+          "x": -7897.53,
+          "z": 4810.04,
+          "yaw": -0.7396871,
+          "recordedX": -7887.94,
+          "recordedZ": 4817.01,
+          "source": "819c34eacd589ddbc6117d1a710a15adc9b99f3ef6648f4e99e08a75e469951d"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "4dbc334e0a469e18bf844b61b23bf6eb4d6f21aa7f668dc3a4472fa9f53f8184",
+          "use": "Residential DAGid_136152_20261208 matches the tan home between two pale gables. It has a narrow gated entry beside its drive.",
+          "roof": "Two floors beneath a dark hipped front roof with a small chimney behind the right edge.",
+          "doors": "A rectangular black grille sits below the lower left terrace. A wider brown door with dark upper lights stands back under the arch to its right.",
+          "windows": "Two tall dark openings have individual low arched heads and separate iron balcony rails over the banded tan wall.",
+          "access": "Walked up to the narrow gate and inside the garage reveal from the driveway. Returned to street level from both."
+        }
+      }
+    },
+    {
+      "id": "0076301",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "dff6d9473025750b9604127e55149abd9ecb35f9",
+      "source": "3585db21dcca8e5add3c0cbbfc3d7d63cfe2119fc4a50db7358a319f485516af",
+      "date": "2016-09-13",
+      "photo": "132ec75b0aa2272bedfb0fbf1edf1b63ccd00e14b1c9ddf3a5183e738f478936",
+      "model": "bc5c8b4187e99b52219898e7f09d5fdbd105e74face9d3293b372aa7ecea1f1a",
+      "yaw": -1.268379,
+      "note": "Two low glass doors replace the driveway and pale green upper gable beside the white steps.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-north",
+        "model": "a0536a40468c3cc199c6a9acd724fdcaeab7ba6ff1958275bb6fe21140aec336",
+        "note": "The green projection, divided grey garage and left flight are visible. A blue car and hoop obscure the lower level and the second angle only shows the side wall.",
+        "registration": {
+          "x": -7879.84,
+          "z": 4827.12,
+          "yaw": -1.268379,
+          "recordedX": -7875.44,
+          "recordedZ": 4833.64,
+          "source": "3585db21dcca8e5add3c0cbbfc3d7d63cfe2119fc4a50db7358a319f485516af"
         }
       }
     }
