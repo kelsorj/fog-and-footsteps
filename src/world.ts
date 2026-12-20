@@ -7,6 +7,7 @@ import { griffithGround } from './griffith'
 import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
+import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
 import { mansellHome } from './mansellHomes'
@@ -625,6 +626,8 @@ function architecture(
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
         streetFronts(batch, item, near) ??
+        missionFronts(batch, item, near, entry.owned,
+          near && (id === '0014689' || id === '0010926') ? { walker: world, colliders: entry.colliders } : undefined) ??
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
@@ -1659,7 +1662,9 @@ export class CityWorld {
       urbanTrees(b, santiagoTrees.slice(1), 2.35)
     }
     if (near) {
-      const limits = canopyLimits(this.planting.young?.[key])
+      const limits = canopyLimits(this.planting.young?.[key]) ?? new Map<string, number>()
+      // The young curb tree beside the church reaches the lower lancet window.
+      if (key === '-8_18') limits.set('-1982.2,4631.9', 0.49)
       urbanTrees(
         b,
         data.t.filter(([a, d]) => plazaHeight(a, d) === undefined),

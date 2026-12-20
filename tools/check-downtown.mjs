@@ -943,6 +943,9 @@ async function checkHouseSteps(page) {
     const routes = []
     for (const [x, z, vx, vz, u, v, ux, uz, travel, floor] of [
       [-3253.4, 4344.96, 6.09, 0.48, 4.3, 3.9, 0, -1, 3.2, 109.2],
+      // Cesar Chavez church and three separate workshop entrances on Potrero.
+      [-1991.49, 4628.28, 11.94, 0.9, 5.99, 2.98, 0, -1, 2.36, 29.61],
+      ...[1.61, 9.06, 15.24].map(u => [-327.17, 3271.49, -1.41, 16.18, u, 4, 0, -1, 3.38, 22.86]),
       // Enter between the two raised garden beds on Jersey Street.
       [-2975.26, 4213.5, -19.84, -1.61, 9.95, 4.32, 0, -1, 3.56, 69.94],
       // Milton runs straight out to the sidewalk. Bosworth rises across the facade.
@@ -987,5 +990,5 @@ async function checkHouseSteps(page) {
     else assert.ok(r.climb > 2.25 && r.climb < 2.95, JSON.stringify(r))
     assert.ok(Math.abs(r.out) < 0.2 && Math.abs(r.drop) < 0.18, JSON.stringify(r))
   }
-  console.log('Both directions of seventeen Clipper, Jersey, Milton, Bosworth, Irving and 21st stair flights passed.')
+  console.log(`Both directions of ${routes.length} Mission, Clipper, Jersey, Milton, Bosworth, Irving and 21st stair flights passed.`)
 }

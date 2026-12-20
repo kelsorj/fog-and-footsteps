@@ -14,6 +14,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   t.after(() => server.close())
   const { Batch, Elevation, Wall } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { missionFronts } = await server.ssrLoadModule('/src/missionFronts.ts')
   const { noeFronts } = await server.ssrLoadModule('/src/noeFronts.ts')
   const { southernFronts } = await server.ssrLoadModule('/src/southernFronts.ts')
   const { mansellHome } = await server.ssrLoadModule('/src/mansellHomes.ts')
@@ -54,6 +55,12 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     ['-12_24', '0148473', 64.92],
     ['-12_24', '0144689', 64.22],
     ['-12_24', '0143485', 64.77],
+    ['-8_18', '0014689', 47.25],
+    ['-4_15', '0000320', 24.63],
+    ['-7_17', '0006904', 33.78],
+    ['-7_16', '0002718', 31.59],
+    ['-2_13', '0010926', 28.65],
+    ['-4_13', '0001110', 24.56],
     ['-12_16', '0007796', 82.1],
     ['-12_16', '0005487', 69.44],
     ['-13_16', '0025460', 81.31],
@@ -69,7 +76,8 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
-        mansellHome(b, item, near) ?? miltonHome(b, item, near) ?? noeFronts(b, item, near, [])
+        mansellHome(b, item, near) ?? miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
+        missionFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
       assert.equal(build({ ...lot, p: [[0, 0], ...lot.p.slice(1)] }), undefined)
       const sections = build(lot)
@@ -95,6 +103,21 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
       if (id === '0114823') {
         check(3, 2, 0.4, 108.27)
         check(3, 3, 3, 112.61)
+      }
+      if (id === '0014689') {
+        check(4, 1.35, 0.8, 47.25)
+        check(4, 6, 7, 42.06)
+        check(4, 10.62, 0.8, 38.76)
+        check(4, 6, -1, lot.base)
+      }
+      if (id === '0000320') {
+        check(33, 3, -3.15, 17.54)
+        check(33, 3, -4, lot.base)
+      }
+      if (id === '0006904') {
+        check(0, 17.41, 3.1, 33.78)
+        check(0, 6, 1, 30.77)
+        check(0, 6, 9, 28.51)
       }
       if (id === '0007796') {
         check(1, 10, 8, 82.1)

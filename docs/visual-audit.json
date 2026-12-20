@@ -295011,7 +295011,12 @@
       "photo": "bb641990a5ba6fd36cad0b508d2ea1d233b42c686b8805c509e2c76507381739",
       "model": "1ab6377650e4b1938fff0dfe7a99c2ea8d43c24a45f7eaf45dad168707b053ce",
       "finding": "mismatch",
-      "note": "Low charcoal shop behind a forecourt with stairs on the left becomes a two-level triple garage."
+      "note": "Low charcoal shop behind a forecourt with stairs on the left becomes a two-level triple garage.",
+      "recheck": {
+        "model": "abcd893d388ef7ec18d3bbf762b2632d9fd2cef7435015bfca12b0577ef37c0f",
+        "revision": "mission-fronts",
+        "note": "The gray workshop now has three raised entries, divided windows and gold lettering. The parapet is a bit higher and the side walls and rail details differ."
+      }
     },
     {
       "id": "0006002",
@@ -295193,7 +295198,12 @@
       "photo": "3d75c205a9455987ad5bec76e729fcae8c86465edeb7e844e84e63324864dcb1",
       "model": "3d822520f22d3329d6eea7fb0e0569b40167632c7bb13e64ff2a1886fe3cf320",
       "finding": "mismatch",
-      "note": "Cream drugstore with strip windows, red frames and sign band replaced by residential window rows."
+      "note": "Cream drugstore with strip windows, red frames and sign band replaced by residential window rows.",
+      "recheck": {
+        "model": "739cc19b4e9521ed147f37f68f5b5f7b8e16d6c15970be6a0fdfab1ad203f26d",
+        "revision": "mission-fronts",
+        "note": "Red pharmacy lettering, upper strip windows and lower display panes are visible. The storefront is offset and its poster details and lettering style differ."
+      }
     },
     {
       "id": "0007813",
@@ -295310,7 +295320,12 @@
       "photo": "73c607fb15992c858ff276eab366ad4882a0af0ed220a0e64851e55fa7094729",
       "model": "48d20024ac6f1bc12ae56e1bc6afb8175d7a4dd868b2ce196132f32239f03d96",
       "finding": "mismatch",
-      "note": "Pale church with pointed arches and a small pitched porch appears as modern shop glazing below square windows."
+      "note": "Pale church with pointed arches and a small pitched porch appears as modern shop glazing below square windows.",
+      "recheck": {
+        "model": "cef0e8a0e5986d73f8ca0cf52ff2e53d35d1fa9c8c93b34143a9814546066303",
+        "revision": "mission-fronts",
+        "note": "Pointed windows, pale siding and stepped porch now read clearly between the towers. Lower planting beds, inscription and bicycle stands are absent. The cropped view excludes the steeple."
+      }
     },
     {
       "id": "0013946",
@@ -295336,7 +295351,12 @@
       "photo": "0d71b6553502cf54009a83aa7906e180baf722c679da0e4013322f8ec04d2f7c",
       "model": "48d580dee6c11611ad3373899ec69fca8a99becf0ec3ee950bbe48fe2845fd62",
       "finding": "mismatch",
-      "note": "Corner bank with tall arches, tile roof and raised entrance tower replaced by flat residential block."
+      "note": "Corner bank with tall arches, tile roof and raised entrance tower replaced by flat residential block.",
+      "recheck": {
+        "model": "504a76d26b89fc9012944bd7e79b53325457cc647038c7e739de93090dd5fd8e",
+        "revision": "mission-fronts",
+        "note": "Two arches and tower entrance now align. Roof tiling, trim and glazing depth are approximate. Sign lettering differs."
+      }
     },
     {
       "id": "0004215",
@@ -295427,7 +295447,12 @@
       "photo": "83b33417e1abc48400b915841a5f510b85a3e9add80ab844dac64fbaeb0b724d",
       "model": "c174281c80107ce97c958e407506b511ee6e9fc887a8eaf1b1fe6d1571a53a4b",
       "finding": "mismatch",
-      "note": "Pink school with a gated central opening and open gallery appears as beige flats around a recess."
+      "note": "Pink school with a gated central opening and open gallery appears as beige flats around a recess.",
+      "recheck": {
+        "model": "1c6cb1a560947f8c9ccecee9cfaea39b988e1314597861360a320ecf15a9335c",
+        "revision": "mission-fronts",
+        "note": "Pink wings, gray piers and signed blue gate are present. The dark gallery is simulated, with no visible courtyard through it. The upper wall on the right extends too high in frame."
+      }
     },
     {
       "id": "0001110",
@@ -295440,7 +295465,12 @@
       "photo": "6dee4919ba88a52900467131856bc41e074957c0a357d656d5f26e5f89646b48",
       "model": "64bdc813e7b40b6419071e1795eca3f86cf9d11086222dd6b179f04676fd6f9c",
       "finding": "mismatch",
-      "note": "Three industrial window bands flanking a solid vertical panel replaced by four evenly glazed floors."
+      "note": "Three industrial window bands flanking a solid vertical panel replaced by four evenly glazed floors.",
+      "recheck": {
+        "model": "66f34ea89c1951d0ad2c7f55324195cca9c5ad1a3dec577c90d3eeaa503d669a",
+        "revision": "mission-fronts",
+        "note": "Three bands of divided glazing with a solid vertical panel and dark blue spandrels. Base rail, entrance details and reflection patterns remain unresolved."
+      }
     },
     {
       "id": "0028875",
