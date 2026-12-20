@@ -8,6 +8,7 @@ import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGa
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
 import { southernFronts } from './southernFronts'
+import { mansellHome } from './mansellHomes'
 import { rankinDrives, rankinRow } from './rankin'
 import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
@@ -623,6 +624,7 @@ function architecture(
         floatingHome(batch, item, near) ??
         streetFronts(batch, item, near) ??
         southernFronts(batch, item, near, entry.owned) ??
+        mansellHome(batch, item, near) ??
         rankinRow(batch, item, near) ??
         fultonBuilding(batch, item, near, entry.owned) ??
         balboaBuilding(batch, item, near, entry.owned) ??
@@ -1304,6 +1306,8 @@ export class CityWorld {
                 santiagoTree(key, x, z) &&
                 !balboaPlanter(x, z) &&
                 riveraTree(x, z) &&
+                // University Street has a clipped hedge along the end wall of 0129138.
+                !(key === '-6_30' && x >= -1483.3 && x <= -1472.5 && z >= 7561 && z <= 7562.1) &&
                 // Open driveway to the San Bruno roll-up. Keep the tree at the office.
                 !(x === -568.9 && z === 7514.6) &&
                 (key !== '-24_9' || !judahPalm(x, z)) &&
