@@ -291595,7 +291595,12 @@
       "photo": "07bde8965bebf5eac04ddb9aa5969c84fc8bad7afb81231fe4529c16f1cafe2c",
       "model": "86dfe929a06947ae2d8317e3db6ee6529b014cd549ff70b6180e22a4b8b96b8b",
       "finding": "mismatch",
-      "note": "Deep white canopy above a dark opening at the corner. Game has a flat brick corner with a door."
+      "note": "Deep white canopy above a dark opening at the corner. Game has a flat brick corner with a door.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "64969645b7fa6986d867248335f3f0c6a4867f6e8e7ed601c384cdd426a3ee1a",
+        "note": "The overhanging eave on the far right falls outside the matching game view. The end wall toward Beverly looks too plain."
+      }
     },
     {
       "id": "0001750",
@@ -291707,7 +291712,12 @@
       "photo": "728f07381aae950b7c82ebc3c1efb4707499d6a7d0e1fc43a491a2e2946a0065",
       "model": "869fcdb456e36b95253c49a3f634b7b5f349a98d1491500abe83778540400410",
       "finding": "mismatch",
-      "note": "A tall light bell tower with a needle spire stands above a dark gabled nave. The model has a three story white block with flat roof."
+      "note": "A tall light bell tower with a needle spire stands above a dark gabled nave. The model has a three story white block with flat roof.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "5515b63955c38aa0f0b09752d4c91c1591e266bfa0ef69aef2b6d44a66819364",
+        "note": "The stepped spire rises above a low windowed wing again. The tree to its left is smaller and the traffic lights are absent."
+      }
     },
     {
       "id": "0001868",
@@ -291721,7 +291731,12 @@
       "photo": "6daef5ffca95cee885d1a614f1c3ba90e855889e6d4cb4d633c924d0a3b3035d",
       "model": "caef0b533d8b3a29ec72336e5acee5f0d82da98e40647e7477459d4850f7ec2e",
       "finding": "mismatch",
-      "note": "A band of high windows under a projecting pale eave runs above a ribbed white wall. The game shows two rows of apartment windows."
+      "note": "A band of high windows under a projecting pale eave runs above a ribbed white wall. The game shows two rows of apartment windows.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "bcdf1bb47f88def047a2f02235c4237d1d3007965f980b285d8959c0c9b329a0",
+        "note": "The ribbed wall now slopes down beneath a band of windows and four soffit lights. The glass is darker and the small upper opening at left is absent."
+      }
     },
     {
       "id": "0001750",
@@ -291847,7 +291862,12 @@
       "photo": "390ad0fc5b13382e6ffd658e86232a952e1e50244508efe673b90ba8b19aac88",
       "model": "9502441698b20275a4c7c0015fc7781bff750b4303843e38dd7e295c366ecf50",
       "finding": "mismatch",
-      "note": "The pale shaft rises over three low window groups and sits beside a two storey red wing. The model has three identical rows and no shaft."
+      "note": "The pale shaft rises over three low window groups and sits beside a two storey red wing. The model has three identical rows and no shaft.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "8992e398586c624edfe775a6762f7bdfae5d8daae4b58ca4e0fea1c5b0164801",
+        "note": "The divided tower slot, stairs and two levels of glazing on the red wing now face the boulevard. The right wing looks brighter and wider."
+      }
     },
     {
       "id": "0001868",
@@ -291861,7 +291881,12 @@
       "photo": "a390c31cc19a863af5908f121581789e6118e4e4ac1a227e50393614146ebf49",
       "model": "af111d632901b965d032e7573591a2c179f14483d7bdf55ad19b0b7d02b91924",
       "finding": "mismatch",
-      "note": "A large vehicle opening cuts through a gridded concrete panel wall with a narrow ramp. The game shows domestic windows on the same corner."
+      "note": "A large vehicle opening cuts through a gridded concrete panel wall with a narrow ramp. The game shows domestic windows on the same corner.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "d9238999002be2e21218ffe7649273c39ab91c414e583b34a938f9555b273769",
+        "note": "The Beverly loading bay is recessed with lights behind a shallow beam. The service door is simplified and the line of bollards is missing."
+      }
     },
     {
       "id": "0001750",
@@ -291973,7 +291998,12 @@
       "photo": "7f74b5d7c7857c8238775bf99504893623266b2f3ed9dda5e2acd3d23ecbc15f",
       "model": "5a3400323999b5cfe23c60e1bb0f3ea8d638512627bcb4c7c1cc17a1775f4692",
       "finding": "mismatch",
-      "note": "Needle spire, red brick terrace and low window band to the left of parking. The white rectangular building lacks the tower and parking forecourt."
+      "note": "Needle spire, red brick terrace and low window band to the left of parking. The white rectangular building lacks the tower and parking forecourt.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "cfd2e6bbee197acb06a608a0dcb2cbb3073908244bd774f782d79120bb95870d",
+        "note": "The stepped brick entrance and long windows sit behind the front wing. A pole, denser tree cover and the wall beside the driveway are missing."
+      }
     },
     {
       "id": "0001868",
@@ -291987,7 +292017,12 @@
       "photo": "b6efcbfe3bce732026dfc2ec83c814221e691b100620e4b9d1a5e57354094039",
       "model": "ad214cbaf3728a89d729d617b47869743fbf55a6d3fd51793880b353a421df78",
       "finding": "mismatch",
-      "note": "Pale paneled utility wall and dark fence on slope. Brown masonry with four large garage shutters in game."
+      "note": "Pale paneled utility wall and dark fence on slope. Brown masonry with four large garage shutters in game.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "7729da71f6fdac61c90b847f9fe468f570477f0b6b7b15c23e92ae25a2402aab",
+        "note": "The paneled wall and dark slats appear by Beverly. The street-facing cabinets and several utility lines are missing."
+      }
     },
     {
       "id": "0001750",
@@ -292085,7 +292120,88 @@
       "photo": "13bb0f94a49b05af90f93b168db54b0d989ea1c68296bc99c92f7398e4a91d29",
       "model": "6e30af8c99363bbbfa7ba64da491e2d76bdf8b83a7802c2bd3f0febaf01cd3ca",
       "finding": "mismatch",
-      "note": "A broad tree shades brick terraces beside the tall tower and drive. The model leaves the forecourt bare in front of a white rectangular block."
+      "note": "A broad tree shades brick terraces beside the tall tower and drive. The model leaves the forecourt bare in front of a white rectangular block.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "a25a178df4d662bb12e627b9dd9087ee7e111288611225a3ff9eb1b91fbef086",
+        "note": "The red wing and lower court are now distinct from the nave and steeple. The paved forecourt and road markings differ."
+      }
+    },
+    {
+      "id": "0012649",
+      "segment": "931000",
+      "baseline": "d9173ab31ac554cbf9576188374267cb9823be55",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2026-10-06",
+      "source": "4a6a1a0725cc1bbf484ff92bf0dcebebdf05a3f7ae8c401464437e2831051cac",
+      "yaw": 0.2727179,
+      "photo": "03a0b44ce4bd642065aab64bf6f4a62a7bbb71b4f3a04552e333f9be1811294d",
+      "model": "71f38fda6e78c15a59dc1579b74e3c2c1af06bc478b766241af858d84c7ab083",
+      "finding": "mismatch",
+      "note": "One continuous low canopy, an angled corner and a planted base are visible. The game has two full rows and dark shop windows.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "32d59885a15796e663aa1b18a8736e88932a28b0d43fdf1bdc3a1d4bf3c1384c",
+        "note": "The low horizontal glazing and cream canopy are present beside the red church wing. The hedges are more regular and the signal is missing."
+      }
+    },
+    {
+      "id": "0012649",
+      "segment": "931000",
+      "baseline": "d9173ab31ac554cbf9576188374267cb9823be55",
+      "wallCatalog": "1797628783228181608",
+      "angle": 1,
+      "date": "2026-10-06",
+      "source": "88509f8d48175c928df80ac555a33d719cc5fd7c2427085d935ce24670d27cfe",
+      "yaw": -0.4626593,
+      "photo": "799a5c1056220a94a2b0e22f3429da8f8494fed5599caba22e48e142e12081f1",
+      "model": "37e14f39a57a294f0ac0b0331a2cdf16d10887acb59c1173907475b8e7ee541c",
+      "finding": "mismatch",
+      "note": "A rounded cream corner supports a dark band below lettering on two sides. The model shows a square two floor store.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "b46c15d28bddefd0333a14a853c90411a23930cfa8716480bf07bd65577e791c",
+        "note": "The corner entrance and steps now sit below the wraparound sign. The curved glazing is too dark and the tree stands closer to the road."
+      }
+    },
+    {
+      "id": "0012649",
+      "segment": "931000",
+      "baseline": "d9173ab31ac554cbf9576188374267cb9823be55",
+      "wallCatalog": "1797628783228181608",
+      "angle": 2,
+      "date": "2026-10-06",
+      "source": "6684f390426b4d69152de0ea664f36485ae357d802445ad673602bd6249eeded",
+      "yaw": -0.0978419,
+      "photo": "a41098e192eb235e92e6dc4bf0c088d9f054ee5c2cb1ef8f1008431372876670",
+      "model": "ba67b021a5468d3c66a2bb15cf796217674bbdfc6c0d98c8e33bf8de61afde8a",
+      "finding": "mismatch",
+      "note": "The lettered canopy returns over a recessed entry and a ramp on the right. Model has ground level glass panels and a tree in front.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "efaafbda6f4fe21024e0ce4559bd8c67cdda68d6a13aa38a3260c0be86d2d4b6",
+        "note": "The canopy continues to the stairs and the low side wing. A tree obscures part of the fascia and the hedges are shorter."
+      }
+    },
+    {
+      "id": "0012649",
+      "segment": "931000",
+      "baseline": "d9173ab31ac554cbf9576188374267cb9823be55",
+      "wallCatalog": "1797628783228181608",
+      "angle": 3,
+      "date": "2026-10-06",
+      "source": "8d1167eee5662ae08a2ff1b03b737b715a5cfd5ba57a5c9225d583a8b08aad85",
+      "yaw": 0.8408271,
+      "photo": "a28e50f4d352600b5d97aaed94962b7fedd36246d6b144b748667f97b82c294c",
+      "model": "5821bc39b39293d32643000d4e38d3ad5fd1e4eca73c0cadccc81f56c4e831cc",
+      "finding": "mismatch",
+      "note": "Hedges and a long dark window strip frame the approach from the tracks. The model has two heavy awnings and an unplanted setback.",
+      "recheck": {
+        "revision": "junipero-v1",
+        "model": "f1bddccddcc5d1c04bbd0ca604f04b09947e97daf9b8a6b333a14115f055f156",
+        "note": "The low setback between the church and the triangular building is visible. The dark hedge and traffic poles at the corner remain different."
+      }
     }
   ]
 }

@@ -160,6 +160,7 @@ import { riveraRow, riveraRowPaving } from './riveraWest'
 import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
 import { clearStreetLot, roadsideCover } from './roadsideSites'
+import { junipero, juniperoCuts, juniperoPaving } from './junipero'
 import { holyName, holyNameCanopies } from './holyName'
 import { stateDriveCuts, garageDrive, garageGrade, garageLanding, stateGarage } from './stateDrive'
 import { courtDrives, courtGround, ignatius, tennisLanding } from './ignatius'
@@ -365,6 +366,7 @@ function groundTexture(
   if ((x === -7250 || x === -7000) && z === 3000) noriegaPaving(g)
   if (x === -7750 && z === 3000) marketPaving(g)
   if ((x === -7500 || x === -7750) && z === 6250) garageDrive(g)
+  if ((x === -7000 || x === -6750) && z === 7250) juniperoPaving(g)
   if (x === -8500 && z === 3000) libraryPaving(g)
   if ((x === -9500 && z === 3750) || (x === -7500 && z === 4000)) santiagoPaving(g, block.b)
   if (Math.abs(x + 125 - sites.coit.x) < 195 && Math.abs(z + 125 - sites.coit.z) < 195) {
@@ -593,6 +595,9 @@ function architecture(
         santiagoBuilding(batch, item, near) ??
         moragaCorner(batch, item, near) ??
         roadsideCover(batch, item, near) ??
+        junipero(batch, item, near, entry.owned,
+          near && (id === '0001472' || id === '0012649')
+            ? { walker: world, colliders: entry.colliders, trees: urbanTrees } : undefined) ??
         holyName(batch, item, near,
           near && (id === '0001106' || id === '0004908') ? { walker: world, colliders: entry.colliders } : undefined) ??
         stateGarage(batch, item, near, entry.owned, near && id === '0000034' ? { walker: world, colliders: entry.colliders, trees: urbanTrees } : undefined) ??
@@ -1438,6 +1443,7 @@ export class CityWorld {
         if (x === -250 && z === 6000)
           rankinDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if ((x === -7500 || x === -7750) && z === 6250) stateDriveCuts(cut)
+        if ((x === -7000 || x === -6750) && z === 7250) juniperoCuts(cut)
         if (x === -8500 && z === 3750) courtDrives(cut)
         if (x === -7750 && z === 3000) marketDrives(cut)
         if (x === -8750 && z === 2500) lawtonCuts(cut)

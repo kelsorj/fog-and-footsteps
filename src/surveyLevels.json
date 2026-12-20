@@ -100,5 +100,8 @@
   "0000965": { "street": "Rivera", "x": -8331.13, "vertices": 8, "height": 3.34, "overview": 3.19 },
   "0001106": { "street": "Lawton", "x": -8383.46, "vertices": 21, "height": 38.21, "overview": 20.1 },
   "0004908": { "street": "Lawton", "x": -8431.11, "vertices": 24, "height": 13.59, "overview": 12.69 },
-  "0000034": { "street": "State", "x": -7341.29, "vertices": 32, "height": 20.11, "overview": 13.67 }
+  "0000034": { "street": "State", "x": -7341.29, "vertices": 32, "height": 20.11, "overview": 13.67 },
+  "0001472": { "street": "Shields", "x": -6759.13, "vertices": 27, "height": 38.27, "overview": 11.71 },
+  "0012649": { "street": "19th", "x": -6798.22, "vertices": 17, "height": 6.5, "overview": 6.5 },
+  "0001868": { "street": "Beverly", "x": -6753.92, "vertices": 15, "height": 9.88, "overview": 9.25 }
 }
