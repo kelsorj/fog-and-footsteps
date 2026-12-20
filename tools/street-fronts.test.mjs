@@ -14,6 +14,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   t.after(() => server.close())
   const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { terraceHome, universityBarrier } = await server.ssrLoadModule('/src/universityTerrace.ts')
   const { universityHome, universityDrives } = await server.ssrLoadModule('/src/universityHomes.ts')
   const { harvardHome, harvardDrives } = await server.ssrLoadModule('/src/harvardHomes.ts')
   const { brookdaleHome } = await server.ssrLoadModule('/src/brookdaleHomes.ts')
@@ -30,6 +31,18 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
+  const rail = universityBarrier(new Batch(terrain, {}))
+  assert.ok(contains(rail.p, -1466.255, 7747.38))
+  assert.ok(!contains(rail.p, -1461.17, 7750.72))
+  const across = ['-6_30', '-6_31'].map(tile => {
+    const crossing = []
+    universityDrives(read(tile).b, (at, curb, width, cut) => {
+      if (curb[1] === 7750.72) crossing.push({ at, curb, width, cut })
+    })
+    return crossing
+  })
+  assert.equal(across[0].length, 1)
+  assert.deepEqual(...across)
   const harvard = [
     ['-9_28', '0061786', 107.98],
     ['-9_28', '0112583', 107.99],
@@ -45,13 +58,13 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     ['-9_29', '0130708', 92.98],
   ]
   const drives = new Set()
-  universityDrives(read('-6_30').b, (at, curb, width, cut) => {
+  universityDrives([...read('-6_30').b, ...read('-6_31').b], (at, curb, width, cut) => {
     const distance = Math.hypot(at[0] - curb[0], at[1] - curb[1])
     assert.ok(distance > 2 && distance < 5 && width >= 2.8)
-    assert.equal(cut, curb[1] === 7569.18)
+    assert.equal(cut, curb[1] === 7569.18 || curb[1] === 7750.72)
     drives.add(curb[1])
   })
-  assert.equal(drives.size, 16)
+  assert.equal(drives.size, 26)
   const aprons = []
   for (const tile of ['-9_28', '-9_29'])
     harvardDrives(read(tile).b, (at, curb, width, cut) => {
@@ -63,6 +76,16 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   assert.deepEqual(aprons.filter((a) => a.cut).map((a) => a.curb), [[-2074.03, 7363]])
   for (const [tile, id, top] of [
     ...harvard,
+    ['-6_30', '0029294', 97.08],
+    ['-6_31', '0042870', 97.98],
+    ['-6_31', '0043325', 99.26],
+    ['-6_31', '0040518', 103.15],
+    ['-6_31', '0034118', 105.35],
+    ['-6_31', '0078739', 103.09],
+    ['-6_31', '0133056', 107.14],
+    ['-6_31', '0149295', 106.09],
+    ['-6_31', '0150300', 107.36],
+    ['-6_31', '0118977', 108.72],
     ['-6_30', '0129768', 58.56],
     ['-6_30', '0131160', 58.71],
     ['-6_30', '0127847', 58.67],
@@ -157,7 +180,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
-        universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
+        terraceHome(b, item, near) ?? universityHome(b, item, near) ?? harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
         miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
         missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, []) ?? westernFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
@@ -271,6 +294,18 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
       if (id === '0127825') {
         check(6, 3.2, 1.45, 119.92)
         check(6, 3.2, 6, 118.96)
+      }
+      if (id === '0133056') {
+        check(0, 1.91, 2, 107.14)
+        check(0, 5.6, 2, 104.72)
+      }
+      if (id === '0034118') {
+        check(0, 3.8, 1, 101.79)
+        check(0, 3.8, 7, 105.11)
+      }
+      if (id === '0040518') {
+        check(0, 3.85, 0.5, 100.42)
+        check(0, 3.85, 8, 103.15)
       }
       if (id === '0129138') {
         check(1, 5.34, 1, 58.25)

@@ -12,6 +12,7 @@ import { bayviewFronts } from './bayviewFronts'
 import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
+import { terraceHome, universityBarrier } from './universityTerrace'
 import { universityDrives, universityHome } from './universityHomes'
 import { harvardDrives, harvardHome } from './harvardHomes'
 import { brookdaleHome } from './brookdaleHomes'
@@ -345,7 +346,7 @@ function groundTexture(
   if (x === -8750 && z === 2500) lawtonCourt(g)
   if (x === -7000 && z === 5500) gableYards(g, block.b)
   const garageDrives = x === -7000 && (z === 4750 || z === 5500) ? gableDrives
-    : x === -1500 && z === 7500 ? universityDrives
+    : x === -1500 && (z === 7500 || z === 7750) ? universityDrives
     : x === -2250 && (z === 7000 || z === 7250) ? harvardDrives
     : x === -6750 && z === 3500 ? nineteenthDrives
     : x === -6250 && z === -250 ? gymDrive
@@ -643,6 +644,8 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        terraceHome(batch, item, near,
+          near && id === '0133056' ? { walker: world, colliders: entry.colliders } : undefined) ??
         universityHome(batch, item, near, entry.owned,
           near && id === '0152408' ? { walker: world, colliders: entry.colliders } : undefined) ??
         harvardHome(batch, item, near,
@@ -1496,7 +1499,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
-        if (x === -2250 && z === 7250 || x === -1500 && z === 7500) {
+        if (x === -2250 && z === 7250 || x === -1500 && (z === 7500 || z === 7750)) {
           const drives = x === -1500 ? universityDrives : harvardDrives
           drives(data.b, (at, curb, width, newCut) => {
             if (newCut) cut(at, curb, width / 2)
@@ -1575,6 +1578,10 @@ export class CityWorld {
   // The driveway survey replays this stage on candidate lots before it
   // publishes any paving. Only doors that survived all overrides count.
   private buildings(key: string, data: Block, near: boolean, b: Batch, block: Loaded, renderedDrives?: Set<string>) {
+    if (key === '-6_30') {
+      const rail = universityBarrier(b)
+      if (near) block.colliders.push(this.player.wall(rail.p, rail.base, rail.top))
+    }
     for (const item of data.b) {
       if (item.id === '0003030' || tankPlans.has(item.id)) continue // Permanent hilltop models
       const platform = thirdPlatform(b, item, near ? this.player : undefined)

@@ -3,6 +3,7 @@ import { Wall, type Batch, type Building, type Point } from './geometry'
 import { arch, garage, hip, iron, ivory, panel, point, ridge, shell, shrub, volume, windowPane, type Part } from './houseDetails'
 import { block, projection, sign, stoop } from './surveyDetails'
 import type { Access } from './portalSteps'
+import { terraceDrives } from './universityTerrace'
 import { measuredHeight, recordProfile } from './surveyLevels'
 
 // East side, looking uphill from Mansell. Eaves and peaks are absolute
@@ -48,6 +49,7 @@ function edges(lot: Building, h: Front) {
 }
 
 export function universityDrives(lots: Building[], visit: (at: Point, curb: Point, width: number, cut: boolean) => void) {
+  terraceDrives(lots, visit)
   for (const lot of lots) {
     if (lot.id === '0129138' && lot.p.length === 4 && lot.p[0][0] === -1473.89) {
       visit([-1487.19, 7569.0], [-1490.24, 7569.18], 3.1, true)
