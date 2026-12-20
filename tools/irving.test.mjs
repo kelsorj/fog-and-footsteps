@@ -296,3 +296,66 @@ test('Western Irving separates exposed stairs, the foundation tower, and the upp
     assert.deepEqual(profiles[0], profiles[1])
   }
 })
+
+test('7th to 9th on Irving keeps the same roof, entry recesses, and shopfronts at both distances', async (t) => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { Batch, Elevation, contains, Wall } = await server.ssrLoadModule('/src/geometry.ts')
+  const { eighthAvenue } = await server.ssrLoadModule('/src/irvingEighth.ts')
+  const { point } = await server.ssrLoadModule('/src/houseDetails.ts')
+  const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+  const terrain = new Elevation(
+    read('index').grid,
+    Float32Array.from(new Int16Array(new Uint8Array(readFileSync('public/world/relief.bin')).buffer), (x) => x / 100),
+  )
+  const lots = read('-22_9').b
+  const entries = {
+    '0035967': [91.47, 3, 4, [[3.39, -1.1], [8.55, 0]]],
+    '0009259': [88.31, 0, 1, [[1.65, -0.84], [3.36, -0.84], [6.48, 0], [7.92, 0.38], [9.3, 0.38], [13.69, 0]]],
+    '0017415': [87.52, 1, 2, [[6.62, -0.61]]],
+    '0017481': [89.76, 0, 1, [[1.08, 0], [4.02, 0]]],
+    '0043570': [91.5, 0, 6, [[2.34, 0], [5.1, 0], [8.88, 0]]],
+    '0015647': [94.44, 1, 2, [[4.58, 0], [5.82, 0]]],
+    '0016180': [93.74, 0, 1, [[1, 0], [6.46, 0]]],
+    '0018628': [98.04, 3, 12, [[3.28, -0.51], [6.31, -0.51], [13.34, -0.51]]],
+    '0007524': [89.33, 5, 6, [[3.74, 0], [5.42, 0]]],
+    '0004805': [90.18, 4, 5, [[3.86, 0], [12.01, 0], [17.2, 0], [34.22, 0]]],
+    '0004904': [86.73, 8, 9, [[19.45, 0]]],
+  }
+  for (const [id, [height, start, end, doors]] of Object.entries(entries)) {
+    const raw = lots.find((l) => l.id === id)
+    assert.ok(raw, id)
+    const profiles = []
+    for (const near of [true, false]) {
+      const b = new Batch(terrain, {})
+      const lot = { ...raw }
+      const { p } = lot
+      assert.equal(eighthAvenue(b, { ...lot, p: p.slice(1) }, near), undefined)
+      assert.equal(eighthAvenue(b, { ...lot, p: [[1, 2], ...p.slice(1)] }, near), undefined)
+      const parts = eighthAvenue(b, lot, near)
+      profiles.push(parts)
+      assert.equal(lot.top, height, id)
+      const wall = new Wall(b, ...p[start], ...p[end])
+      const solid = (u, d) => {
+        const pt = point(wall, u, d)
+        const y = terrain.at(...pt)
+        return parts.some((part) => part.base < y + 1.85 && part.top > y && contains(part.p, ...pt))
+      }
+      for (const [u, d] of doors) {
+        assert.ok(solid(u, d - 0.03), id + ' threshold ' + u)
+        for (let offset = d + 0.03; offset < 4; offset += 0.2) assert.ok(!solid(u, offset), id + ' approach ' + u)
+      }
+      if (id === '0016180') {
+        assert.equal(measuredRoof(lot, ...point(wall, 4, -10)), 93.74)
+        assert.equal(measuredRoof(lot, ...point(wall, 4, -25)), 90.11)
+      }
+      for (const group of b.surfaces.values()) assert.ok(group.xyz.every(Number.isFinite))
+      for (const group of b.instances.values()) assert.ok(group.matrices.every(Number.isFinite))
+    }
+    assert.deepEqual(...profiles)
+  }
+})

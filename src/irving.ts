@@ -35,7 +35,7 @@ export type Scene = {
 const soot = 0x302e30,
   red = 0x8d3435
 
-function glassDoor(w: Wall, x: number, floor: number, frame: number, width = 1) {
+export function glassDoor(w: Wall, x: number, floor: number, frame: number, width = 1) {
   w.face('flat', frame, x - width / 2, floor - 0.24, width, 2.46, 0.065)
   w.face('flat', 0x283338, x - width / 2 + 0.08, floor + 0.17, width - 0.16, 1.94, 0.074)
   w.ledge(frame, x, floor + 1, width, 0.055, 0.045, 0.09)
@@ -95,7 +95,7 @@ function terrace(w: Wall, center: number, y: number, span: number, near: boolean
   }
 }
 
-function streetTree(s: Scene, u: number, d: number, height: number, crown: number) {
+export function streetTree(s: Scene, u: number, d: number, height: number, crown: number) {
   const { b, w, parts } = s
   const y = b.at(...point(w, u, d))
   b.rod(0x614d3b, w.pt(u, y - 0.21, d), w.pt(u, y + height - 0.45, d), 0.12, 'matte', 'post')
@@ -345,7 +345,7 @@ function shops(s: Scene, id: string) {
   }
   if (id === '0008519') {
     shell(b, parts, p, base, 86.74, 0xc7b38e, 0x928a80)
-    shell(b, parts, [p[3], p[0], point(w, w.len, -18.2), point(w, 0, -18.2)], 86.74, 87.59, red, 0x939089)
+    shell(b, parts, [p[3], p[0], point(w, w.len, -18.2), point(w, 0, -18.2)], 86.74, 87.59, 0x503638, 0x939089)
     glassDoor(w, 3.45, 82.27, 0x9f7950, 1.48)
     windowPane(w, 1.39, 82.73, 2.45, 2.01, 1, 0, 0x9f7950)
     windowPane(w, 2.55, 84.79, 4.92, 0.78, 2, 0, 0x9f7950)
@@ -353,31 +353,26 @@ function shops(s: Scene, id: string) {
     w.ledge(0xbc9b67, 2.57, 86.32, 4.95, 1.62, 0.26, 0.11)
     w.ledge(0x6e8180, 2.57, 86.32, 4.61, 1.34, 0.26, 0.15)
     sign(s, 'The Posh Bagel', 0.44, 85.98, 4.23, 0.67, 0.3, '#18282a')
-    const x = 5.17,
-      span = w.len - x
-    shop(w, x, 82.66, span, 0x654336, 0.5, 2.86)
-    w.ledge(red, x + span / 2, 86.26, span, 2.88, 0.29, 0.1)
-    for (const u of [x + 0.13, w.len - 0.14]) w.ledge(0xc3986a, u, 83.62, 0.27, 2.74, 0.24, 0.08)
-    sign(s, 'PROGRESS HARDWARE', x + 0.23, 87.04, span - 0.46, 0.54, 0.26)
-    sign(s, 'PAINT & SUPPLIES     TOOLS     ELECTRICAL', x + 0.25, 85.88, span - 0.5, 0.38, 0.26)
-    sign(s, '724 IRVING          KEYS MADE', x + 0.18, 84.98, span - 0.36, 0.27, 0.26)
-    w.ledge(ivory, mid, 87.74, w.len, 0.16, 0.5, 0.11)
+    // The October views place a dark shop with grille windows between
+    // the bagel shop and the painted hardware sign on the next parcel.
+    w.face('flat', 0x503638, 5.17, base, w.len - 5.17, 87.57 - base, 0.03)
+    for (const [x, width] of [[7.38, 4.05], [12.41, 3.07]]) {
+      windowPane(w, x, 83.24, width, 1.91, 6, 0.05, 0x6b6761)
+      w.ledge(0x88827d, x, 83.2, width, 0.51, 0.22, 0.08)
+    }
+    glassDoor(w, 10.15, 82.63, 0x832f2a, 1.41)
+    canopy(w, 5.17, 85.46, w.len - 5.2, 0x392f32)
   }
   if (id === '0014229') {
-    shell(b, parts, p, base, 88.4, 0xd5be97, 0xbcb8b1)
-    for (const left of [0, mid]) {
-      const color = left ? 0xa45739 : 0x694640
-      shop(w, left + 0.1, left ? 83.24 : 83.02, mid - 0.22, color, left ? 0.16 : 0.72, 3.42)
-      w.ledge(color, left + mid / 2, 87.38, mid, 1.94, 0.23, 0.12)
-      w.ledge(ivory, left + mid / 2, 87.08, mid - 0.22, 1.03, 0.36, 0.24)
-      w.ledge(ivory, left + mid / 2, 88.38, mid, 0.21, 0.48, 0.11)
-      if (left) {
-        w.ledge(0x7e432e, left + mid / 2, 87.06, mid - 0.5, 0.76, 0.04, 0.44)
-        for (const x of [left + 0.06, w.len - 0.08]) w.ledge(ivory, x, 85.68, 0.15, 5.21, 0.35, 0.19)
-      }
-    }
-    sign(s, 'POKE ORIGIN', 0.26, 86.89, mid - 0.52, 0.55, 0.44, '#4c323a')
-    canopy(w, mid + 0.04, 86.02, mid - 0.08, 0xdcc5a8)
+    shell(b, parts, p, base, 88.4, red, 0xbcb8b1)
+    const span = w.len
+    shop(w, 0, 83.13, span, 0x654336, 0.5, 2.86)
+    w.ledge(red, span / 2, 86.91, span, 2.88, 0.29, 0.1)
+    for (const u of [0.13, w.len - 0.14]) w.ledge(0xc3986a, u, 84.39, 0.27, 2.74, 0.24, 0.08)
+    sign(s, 'PROGRESS HARDWARE', 0.23, 87.71, span - 0.46, 0.54, 0.26)
+    sign(s, 'PAINT & SUPPLIES     TOOLS     ELECTRICAL', 0.25, 86.55, span - 0.5, 0.38, 0.26)
+    sign(s, '724 IRVING          KEYS MADE', 0.18, 85.65, span - 0.36, 0.27, 0.26)
+    w.ledge(ivory, mid, 88.41, w.len, 0.16, 0.5, 0.11)
   }
 }
 
@@ -798,10 +793,19 @@ export function irvingTrees(key: string, trees: Point[]): Point[] {
       x === -6098.8 && z === 2219.1 ? [-6101.47, 2216.4] : [x, z])
   if (key === '-22_9') return trees
     .filter(([x, z]) => !(x === -5344.1 && z === 2296.5 || x === -5325.3 && z === 2298.9 ||
-      x === -5428.8 && z === 2268.8 || x === -5404.4 && z === 2271.7 || x === -5310.6 && z === 2281.8))
+      x === -5428.8 && z === 2268.8 || x === -5404.4 && z === 2271.7 || x === -5310.6 && z === 2281.8 ||
+      x === -5427.4 && z === 2288 || x === -5421.6 && z === 2288.7 ||
+      x === -5391.8 && z === 2292.3 || x === -5387.4 && z === 2266.3 ||
+      x === -5383.3 && z === 2274.3 || x === -5389.9 && z === 2273.2 ||
+      x === -5341.7 && z === 2278.4 || x === -5454.1 && z === 2316 ||
+      x === -5291.3 && z === 2283.3 || x === -5295.7 && z === 2282.9))
     .map(([x, z]) =>
-      x === -5420.3 && z === 2270.2 ? [-5421.32, 2270.18] :
-      x === -5414.5 && z === 2270.7 ? [-5413.33, 2271.06] : [x, z])
+      x === -5454.6 && z === 2321.4 ? [-5457.37, 2317.71] :
+      x === -5408.4 && z === 2290.7 ? [-5410.43, 2287.34] :
+      x === -5401.4 && z === 2291.5 ? [-5402.27, 2288.79] :
+      x === -5385.2 && z === 2293.1 ? [-5383.03, 2291.78] :
+      x === -5420.3 && z === 2270.2 ? [-5422.5, 2270.18] :
+      x === -5414.5 && z === 2270.7 ? [-5415.18, 2271.06] : [x, z])
   return trees
 }
 

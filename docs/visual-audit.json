@@ -182482,7 +182482,38 @@
       "photo": "ee35e30ea1df972c6795dd76f8b8ba5b048e0dd4e181a19f0ec2cd8b4b863d50",
       "model": "087dbd91b1c34b19fa10473079d61dd2bc125c86fd1d6bacea66ca346d0f1be4",
       "finding": "mismatch",
-      "note": "The two adjoining low stores have pastel signs and a continuous line of glazing. The model shows two rows of apartment windows."
+      "note": "The two adjoining low stores have pastel signs and a continuous line of glazing. The model shows two rows of apartment windows.",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "8b905daef83bf08681b888af6c161e5e0b38a7f502a4f7648344ac46af873a5e",
+        "note": "The yellow restaurant, divided shops and projecting corner now occur in sequence. There is a real recess in the blue half and a flush entrance in the other.",
+        "registration": {
+          "x": -5301.37,
+          "z": 2292.8,
+          "yaw": -1.732346,
+          "recordedX": -5305.39,
+          "recordedZ": 2290.97,
+          "source": "6fb3a3a4a4af27d0ff2dd03b3db67d5a7f0e8cc7b5f7c3a335e9779c8d332bc5"
+        },
+        "alignedBaseline": {
+          "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+          "source": "6fb3a3a4a4af27d0ff2dd03b3db67d5a7f0e8cc7b5f7c3a335e9779c8d332bc5",
+          "date": "2026-10-06",
+          "photo": "7c30644cf73505ee5f6cddc1f007a8cbac84490b621dbc80632402ece34c6420",
+          "model": "2a5bad46647d8cb68e83abd642f44cbbe82411d98b5beac85e75a2156fa98867",
+          "yaw": -1.732346,
+          "note": "A single brown wall with two tiers of windows occupies the two low stores west of the corner flats."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "8b905daef83bf08681b888af6c161e5e0b38a7f502a4f7648344ac46af873a5e",
+          "use": "Retail DAGid_111917_20261208 shows two shopfronts under a common roof. The October oblique view confirms the split and the placement beside the restaurant.",
+          "roof": "One high sign zone over one row of displays. The laser median is 91.47 m with a higher edge near 92.4 m. Both adjoining buildings stand taller.",
+          "doors": "The dark opening in the blue store is flanked by shades. The peach shop entrance has the narrower pane to its left.",
+          "windows": "Aqua boards and two blue blinds give way to the peach panel and a long khaki blind. The sign panels differ on each side.",
+          "access": "Both approaches and returns passed. The recessed walk continues 1.10 m past the front line and the other stops flush."
+        }
+      }
     },
     {
       "id": "0021188",
@@ -182595,15 +182626,7 @@
       "recheck": {
         "revision": "irving-2",
         "model": "2340c92d549b32258b405a093249efe6649a4177e47395a1c22d78ca0ba3d891",
-        "note": "Lowered the cap, separated the framed signs and added pale jambs to the right shop. Both paths passed. The clearest front view dates from 2020 and vehicles conceal the threshold.",
-        "registration": {
-          "x": -5402.94,
-          "z": 2283.7,
-          "yaw": -1.9367661,
-          "recordedX": -5404.42,
-          "recordedZ": 2278.98,
-          "source": "2fbb4fa917a1cafebc426a6c969036ffb0ea30d2e0d0019ccd808d41273b5294"
-        },
+        "note": "This angle was later found to show storefronts east of the target. The corrected view is the one showing Progress Hardware.",
         "alignedBaseline": {
           "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
           "source": "2fbb4fa917a1cafebc426a6c969036ffb0ea30d2e0d0019ccd808d41273b5294",
@@ -182617,6 +182640,14 @@
           "revision": "irving-stores",
           "model": "da1241074241c49b0ab977cb6203975786dc24061a18742c0034ee80c0f3ee34",
           "note": "Two separate small shops with light fascias visible. Second sign obscured by tree in game."
+        },
+        "retiredRegistration": {
+          "x": -5402.94,
+          "z": 2283.7,
+          "yaw": -1.9367661,
+          "recordedX": -5404.42,
+          "recordedZ": 2278.98,
+          "source": "2fbb4fa917a1cafebc426a6c969036ffb0ea30d2e0d0019ccd808d41273b5294"
         }
       }
     },
@@ -182684,7 +182715,29 @@
       "photo": "f580a8a2ea5334ce44dfd55b9d545b42db1b8df5f39e83b427ab3b3ba94922b2",
       "model": "3b8ee54643ec12e8cd3b3d049ea0ef76684aff351e6f1e649dab8e1018aff7e4",
       "finding": "mismatch",
-      "note": "The next shop has an upper bay with a pitched cap. The flat window above a red awning in the game has no projection."
+      "note": "The next shop has an upper bay with a pitched cap. The flat window above a red awning in the game has no projection.",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "a92759841c752fb030c47db1f77090211cdf1c08f378ad36fe8d9d2a55054302",
+        "note": "Two gables now project above the differently colored shops. The center doorway is independent and all three approaches passed. A tree obscures the left shop entry in both years.",
+        "registration": {
+          "x": -5388.36,
+          "z": 2284.38,
+          "yaw": 2.0958666,
+          "recordedX": -5393.69,
+          "recordedZ": 2279.31,
+          "source": "313f724ee516dfcab8477287fa057208332cbd32bb8195a3109b67eee4359a4f"
+        },
+        "alignedBaseline": {
+          "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+          "source": "313f724ee516dfcab8477287fa057208332cbd32bb8195a3109b67eee4359a4f",
+          "date": "2026-10-06",
+          "photo": "78a18c72c01391a811ac1137cfa1cd6aa421cd20d21efda0ecb8e6466bf55b7d",
+          "model": "a17540b274001be52af195be0a9293e214ffa260290decfc158d321c8595b400",
+          "yaw": 2.0958666,
+          "note": "A retail strip misses the projecting windows and the thin blue portal between two stores."
+        }
+      }
     },
     {
       "id": "0009259",
@@ -310896,16 +310949,325 @@
       "note": "The bagel shop lacks a divided transom and both ground floors appear as the same sequence of panels.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "irving-2",
-        "model": "7365bcd85e891c8d6ba6bcc215df3ad3651128499d4031ed2ea01adbc656c3aa",
-        "note": "The narrow left frontage now has a paired transom and wide right entrance. The red sign sits above a separate hardware entrance. Both walks passed but trees and parked vehicles obscure the middle division.",
+        "revision": "irving-eighth",
+        "model": "9ce9ef672e78138fcf6df3e6ed2cced56ad1527c46c679c54b7e3d33454bd5be",
+        "note": "A dark grille-fronted shop with a red entrance now separates the bagel shop from the hardware sign. Both walks passed. Foliage still blocks its upper band.",
         "registration": {
-          "x": -5425.98,
-          "z": 2279.51,
-          "yaw": -1.1089689,
+          "x": -5416.82,
+          "z": 2280.53,
+          "yaw": -1.8090448,
           "recordedX": -5423.03,
           "recordedZ": 2275.71,
           "source": "9f7efe8125233cb1bdf93cbd5f073542e377824db6dd52ac8f1acac5c9f669b4"
+        },
+        "alignedBaseline": {
+          "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+          "source": "9f7efe8125233cb1bdf93cbd5f073542e377824db6dd52ac8f1acac5c9f669b4",
+          "date": "2026-10-06",
+          "photo": "6df87d9e6dc9586ea59081bd54540a324a59c8494179652f6d2b4ad2737dfeab",
+          "model": "965c77f5a0fd17cde0764f62c29a3f9a4236dd027374e593e63e47ea41fa5570",
+          "yaw": -1.8090448,
+          "note": "The red hardware sign starts immediately after the bagel shop, omitting a whole storefront."
+        },
+        "previous": {
+          "revision": "irving-2",
+          "model": "7365bcd85e891c8d6ba6bcc215df3ad3651128499d4031ed2ea01adbc656c3aa",
+          "note": "The narrow left frontage now has a paired transom and wide right entrance. The red sign sits above a separate hardware entrance. Both walks passed but trees and parked vehicles obscure the middle division.",
+          "registration": {
+            "x": -5425.98,
+            "z": 2279.51,
+            "yaw": -1.1089689,
+            "recordedX": -5423.03,
+            "recordedZ": 2275.71,
+            "source": "9f7efe8125233cb1bdf93cbd5f073542e377824db6dd52ac8f1acac5c9f669b4"
+          }
+        }
+      }
+    },
+    {
+      "id": "0009259",
+      "segment": "7285000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "623b7e14032ce41946b2c872345dc5001daf67fc1e4d63922c3a202aff383c06",
+      "date": "2026-10-06",
+      "photo": "39ed5ef97aad188634106a9d505b95699bdbbec6afefe936d4979a05c6d644d6",
+      "model": "55678aa5f2c02cfb6c8ed85224fa33daf17aded560b99399c94269f80a7232da",
+      "yaw": 2.0132699,
+      "note": "A continuous awning and two identical black portals replace the glass bank entrance and ATM wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "3d39e7ccb0711b1855c8c9e9aae67d43ed3a3cbaf9f4551a606b2bd8250613a6",
+        "note": "The October frame shows two red machines where the February 2020 view had four. The rebuilt short bank sits between the pink stripes and the rose gables.",
+        "registration": {
+          "x": -5400.6,
+          "z": 2282.55,
+          "yaw": 2.0132699,
+          "recordedX": -5407.27,
+          "recordedZ": 2277.66,
+          "source": "623b7e14032ce41946b2c872345dc5001daf67fc1e4d63922c3a202aff383c06"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "3d39e7ccb0711b1855c8c9e9aae67d43ed3a3cbaf9f4551a606b2bd8250613a6",
+          "use": "Retail DAGid_112459_20261208 has the bank sign, numbered glass door and machine pair in the same opening sequence. The light box separates it from Lale.",
+          "roof": "The level cap and deep brown sign span one floor. The scan gives a median of 88.31 m and the roof sits below the projecting windows to the east.",
+          "doors": "A deep pair of tall glazed panels at left, a separate glass door just left of the ATMs and a narrow door beneath the projecting sign at right.",
+          "windows": "The glazing over the machines is a continuous three-part transom. Two machines sit below it on a pale rectangular surround. Trees break up the view of the long fascia.",
+          "access": "Both recessed approaches reached 0.84 m behind the front. The two flush doors and both projecting ATM faces were reachable, with six clear returns."
+        }
+      }
+    },
+    {
+      "id": "0017415",
+      "segment": "7285000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "cea0dcf1429089374b31360be28edace467e05815e1ae3a8e1e56ecd1ea2134a",
+      "date": "2026-10-06",
+      "photo": "8c9cac0d243d94f4cc509ce65a108131b58759cd29333ca2b5f8dcafe695d477",
+      "model": "287161736687129e23587f3e5c413439bcbc870194551fa30d320f104e536055",
+      "yaw": 1.0358724,
+      "note": "The pink and black cafe is a small brown building with isolated domestic windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "10effa1b7acafcb180683cf2220a17b0d88b817e0ee881723977f63626cee255",
+        "note": "Three pink bands now run above the orange panel and recessed right entrance. The round trip reached the recess, but the parklet hides the lower part of the store.",
+        "registration": {
+          "x": -5425.17,
+          "z": 2279.11,
+          "yaw": 1.0358724,
+          "recordedX": -5431.69,
+          "recordedZ": 2274.73,
+          "source": "cea0dcf1429089374b31360be28edace467e05815e1ae3a8e1e56ecd1ea2134a"
+        }
+      }
+    },
+    {
+      "id": "0016180",
+      "segment": "396000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "4c9df8b0b232ce0c6366a608641c8b468ecb292098cefb2677664596c6fd990a",
+      "date": "2026-10-06",
+      "photo": "c995451d1c2e0b122ee88d3c3937de6751f2e2b78b29886e9478bf6e910bf38a",
+      "model": "535df061663c90ba1b240d32cbfa55cd516e491ca169f5ea240a63754deaa167",
+      "yaw": 1.8938249,
+      "note": "Three equal upper windows and a single low door replace the corner shop and its side entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "0552fec7727bb4a6733056be610f433642e54215bc0b9734b9c34556eb8fd55f",
+        "note": "The yellow sign, raised parapet, separate left portal and right shop entrance now line up with the corner. The older cross street view also shows the change of roof height.",
+        "registration": {
+          "x": -5349.12,
+          "z": 2287.42,
+          "yaw": 1.8938249,
+          "recordedX": -5354.83,
+          "recordedZ": 2284.42,
+          "source": "4c9df8b0b232ce0c6366a608641c8b468ecb292098cefb2677664596c6fd990a"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "0552fec7727bb4a6733056be610f433642e54215bc0b9734b9c34556eb8fd55f",
+          "use": "Retail DAGid_112415_20261208 matches the Emporium at the edge of the crosswalk, directly beside the recessed red store.",
+          "roof": "Two floors against Irving with a high plain parapet over the window heads. The measured front roof is near 93.74 m with a low rear near 90.11 m.",
+          "doors": "One narrow left entry with a high transom and a separate shop door to the right of the two display windows.",
+          "windows": "Two narrow upper windows and one double window wrap toward 8th. The projecting blade is at the right end of a pale horizontal fascia.",
+          "access": "Both approaches passed on the sloping walk. The left and right paths ended 0.33 m from their doors and returned to their starting ground levels."
+        }
+      }
+    },
+    {
+      "id": "0015647",
+      "segment": "7285000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "2fbb4fa917a1cafebc426a6c969036ffb0ea30d2e0d0019ccd808d41273b5294",
+      "date": "2020-02-29",
+      "photo": "067ee8a0ca06b99af95008b5d3d869f82cc4a6dc6cbbb65b23bd966e325bd835",
+      "model": "9d7a8736a9b8b22bce068439c00d4db3aef963fb384166f86b8884b7fa2809a7",
+      "yaw": 1.1405336,
+      "note": "A dark photo wall lacks a modeled arch, grille, pilasters and cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "457bca29dbe02518ef738880a647d563b7ef3bdc55b7ec64f2d099586065a881",
+        "note": "Added a barred double entrance, tall rounded light, string courses and four pilasters. Both walks passed. The clear reference is from 2020. Scaffolding blocks the current finish.",
+        "registration": {
+          "x": -5389.22,
+          "z": 2283.87,
+          "yaw": 1.1405336,
+          "recordedX": -5404.42,
+          "recordedZ": 2278.98,
+          "source": "2fbb4fa917a1cafebc426a6c969036ffb0ea30d2e0d0019ccd808d41273b5294"
+        }
+      }
+    },
+    {
+      "id": "0017481",
+      "segment": "7285000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "cea0dcf1429089374b31360be28edace467e05815e1ae3a8e1e56ecd1ea2134a",
+      "date": "2026-10-06",
+      "photo": "1bc88df390187a56014c51b80e059e46deb3232b996f250f626b0cc539c7cd41",
+      "model": "6856a14061b37a1a6f1e077f88f2034225c61b6cb6efe0ee01a3cfe4092b382e",
+      "yaw": 1.8173961,
+      "note": "Plain high windows replace the paired white gables above the restaurant.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "86133bdeea0749f63716237cff769c5d1a232f1258cf9346aaa0cb2fa4989c9c",
+        "note": "The central light and dark hood now sit between stepped white bays above a red awning. All four openings were reachable. The residential record does not explain the visible dining frontage and the parklet hides the thresholds.",
+        "registration": {
+          "x": -5425.1,
+          "z": 2279.37,
+          "yaw": 1.8173961,
+          "recordedX": -5431.69,
+          "recordedZ": 2274.73,
+          "source": "cea0dcf1429089374b31360be28edace467e05815e1ae3a8e1e56ecd1ea2134a"
+        }
+      }
+    },
+    {
+      "id": "0018628",
+      "segment": "359000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "6fb3a3a4a4af27d0ff2dd03b3db67d5a7f0e8cc7b5f7c3a335e9779c8d332bc5",
+      "date": "2026-10-06",
+      "photo": "171792496c4815331028f39a0f8a7f0d11105df15b6ac1c34c2e2e8b8eea8693",
+      "model": "d20b1ad835ca8033e382cabdd339d47289333cbefb115eac9451a204d022e94b",
+      "yaw": -0.921794,
+      "note": "Repeated straight windows and a brown domestic base replace the projecting cream corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "4bc6115268c01a6d2486aa3f1ae19b04ad0de5b04e1ba52cbe78b258deb3e672",
+        "note": "Four projections and a fire escape rise above the two canopies. All three walks now reach the actual storefront line after moving the solid wall back. A delivery van hides most of the right shop.",
+        "registration": {
+          "x": -5301.37,
+          "z": 2292.8,
+          "yaw": -0.921794,
+          "recordedX": -5305.39,
+          "recordedZ": 2290.97,
+          "source": "6fb3a3a4a4af27d0ff2dd03b3db67d5a7f0e8cc7b5f7c3a335e9779c8d332bc5"
+        }
+      }
+    },
+    {
+      "id": "0007524",
+      "segment": "395000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "7c8d367ec19cf248e97767b5dec1ac59d060ba1f13ab1fafc4009456f7894c4f",
+      "date": "2026-10-06",
+      "photo": "76ff5dc15b6c2294c0e18f92d5798c4d60e6770eb0473b35dbe8063edadc0ed9",
+      "model": "d7c12495b77a81911237813e675e517c01678b0df713a6f45e6cab17a753f700",
+      "yaw": -1.32,
+      "note": "Tall plain windows replace the pizzeria and the adjacent narrow shops along the north side of Irving.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "59cede3c483688f0e4b37f954b4fde705c970f7dd35a8c9da57198149c26df00",
+        "note": "The striped awning, green base and projecting sign reach the 8th Avenue corner. Added the recessed pair including Poke Origin and the separate west shop. Five walks passed. Scaffolding and a truck obscure portions of the west end.",
+        "registration": {
+          "x": -5380.39,
+          "z": 2286.27,
+          "yaw": -1.32,
+          "recordedX": -5387.09,
+          "recordedZ": 2280.18,
+          "source": "7c8d367ec19cf248e97767b5dec1ac59d060ba1f13ab1fafc4009456f7894c4f"
+        }
+      }
+    },
+    {
+      "id": "0004805",
+      "segment": "395000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "4c9df8b0b232ce0c6366a608641c8b468ecb292098cefb2677664596c6fd990a",
+      "date": "2026-10-06",
+      "photo": "35e3d07702625f3b5d737fcb9e6ace9a587da9211675e655fdf79f25631c43df",
+      "model": "b7fbf3b39b8fb9e43b749c8ff65bb47a1e8a1320de208a1ecd40c10af68575f0",
+      "yaw": -1.2735356,
+      "note": "The model repeats domestic windows on two floors for the length of the corner block.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "30560848c5f1550d399e3ca7a9787faded3f8afed3a2a29598d662bbacc68582",
+        "note": "A single line of canopies now follows five shops along the common roof. The three dark fascias and red awning face Irving. All five walks passed. Parked cars and a tree hide the eastern divisions and some sills.",
+        "registration": {
+          "x": -5349.12,
+          "z": 2287.42,
+          "yaw": -1.2735356,
+          "recordedX": -5354.83,
+          "recordedZ": 2284.42,
+          "source": "4c9df8b0b232ce0c6366a608641c8b468ecb292098cefb2677664596c6fd990a"
+        }
+      }
+    },
+    {
+      "id": "0004904",
+      "segment": "432000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "71a2d510716ecf1ae40e1110512e3a2533061aae72ea28bea427216df288051b",
+      "date": "2026-10-08",
+      "photo": "5b9c16cf1c53a374b6a32a32e23a7b467a47d82d6be48cd80906dd2b951dfe9d",
+      "model": "bef49a78fb53763c9fb02a4047f22d2bb3ebb081d21e50a861faae0b0e352eb9",
+      "yaw": -0.08,
+      "note": "Identical dark panels repeat across the two storefronts on 9th.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "f82b3efbafc006c9598a19e6034ff52c3dcf33985ff90ba2af9d141dc31fb081",
+        "note": "Split the high blue clerestory and skyline panel from the stepped shoe shop. Four walks passed. The original sight line passed above the low roof to a different building and the Irving corner is obscured.",
+        "registration": {
+          "x": -5468.76,
+          "z": 2312.97,
+          "yaw": -0.08,
+          "recordedX": -5472.21,
+          "recordedZ": 2304.19,
+          "source": "71a2d510716ecf1ae40e1110512e3a2533061aae72ea28bea427216df288051b"
+        }
+      }
+    },
+    {
+      "id": "0014229",
+      "segment": "7285000",
+      "angle": 4,
+      "baseline": "14b91bc7bb2b52ff402888adcc859dc6f6454e27",
+      "source": "3e2626a46b8d8407da095838a744b46062cd50eddcfb09a1fc239417a9b27648",
+      "date": "2026-10-06",
+      "photo": "ba0832943feca5fe7577bceb89e9fdcb1fbd312926b5f065159a1feb474dce60",
+      "model": "0832e3604213ba836214ddd2ac517e5bb5ef8d65a2dffdf0f0d64fc456e3d2c6",
+      "yaw": -1.5972863,
+      "note": "The model puts Poke Origin here. The cross-block views put the hardware sign here, one frontage farther east than previously drawn.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-eighth",
+        "model": "e4c2df9dbbff35603701b0442e1dd553f88218fb729c3f37dc9d8bae25d120de",
+        "note": "The red sign now occupies the frontage between the dark grilled shop and the scaffolded storefront. Poke Origin is farther east on the pizzeria footprint.",
+        "registration": {
+          "x": -5408.69,
+          "z": 2282.53,
+          "yaw": -1.5972863,
+          "recordedX": -5414.82,
+          "recordedZ": 2276.72,
+          "source": "3e2626a46b8d8407da095838a744b46062cd50eddcfb09a1fc239417a9b27648"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "e4c2df9dbbff35603701b0442e1dd553f88218fb729c3f37dc9d8bae25d120de",
+          "use": "Retail DAGid_111879_20261208 aligns with the numbered Progress Hardware frontage. Two October positions show the bagel shop, intervening dark storefront and hardware shop in that order.",
+          "roof": "One tall painted sign band runs up to a pale cap. The 88.2 m laser median and the edge returns put it a little above its west neighbor.",
+          "doors": "A single centered glazed entrance interrupts the low display strip beneath the keys lettering. The edge of the next shop is a separate opening.",
+          "windows": "Warm vertical jambs frame the windows below the burgundy painted panel. The name and smaller lines sit at different heights. The view from the west confirms the right jamb.",
+          "access": "The center walk passed between curb trees, stopped 0.33 m from the entrance and returned to within 0.01 m of its start."
         }
       }
     }

@@ -38,6 +38,7 @@ import { cabrilloBuilding, cabrilloDrives, cabrilloTree } from './cabrillo'
 import { lincolnBuilding, lincolnPaving, lincolnAprons } from './lincoln'
 import { irvingSteps } from './irvingSteps'
 import { gardenPlan, irvingMarket, irvingAprons, irvingCourt, marketTrees, pharmacyLot } from './irvingMarket'
+import { eighthAvenue } from './irvingEighth'
 import { emptyIrvingLot, irvingBuilding, irvingTrees } from './irving'
 import { hillwayPlan, parnassus } from './parnassus'
 import { judahBuilding, judahPalm } from './judah'
@@ -694,6 +695,7 @@ function architecture(
         openRoof(batch, item, near) ??
         irvingSteps(batch, item, near, entry.owned) ??
         irvingMarket(batch, item, near, entry.owned) ??
+        eighthAvenue(batch, item, near, entry.owned) ??
         irvingBuilding(batch, item, near, entry.owned,
           near && (id === '0113149' || id === '0116378' || id === '0098893') ? { walker: world, colliders: entry.colliders } : undefined) ??
         parnassus(batch, item, near, entry.owned) ??
