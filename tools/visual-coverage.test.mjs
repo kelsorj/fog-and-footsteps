@@ -26,6 +26,7 @@ test('Alternate views, paired rechecks and aerial overlap count once per buildin
   assert.deepEqual(result.total, {
     name: 'Citywide',
     total: 5,
+    verified: 0,
     compared: 4,
     remaining: 1,
     usable: 2,
@@ -38,8 +39,28 @@ test('Alternate views, paired rechecks and aerial overlap count once per buildin
   })
   assert.equal(result.groups[0].usable, 2)
   assert.equal(result.groups[1].remaining, 1)
-  assert.match(report(result), /1 still awaiting comparison/)
-  assert.match(report(result), /Citywide [|] 5 [|] 4 [|] 80.00% [|] 1 [|] 2 [|] 1 [|] 1 [|] 1 [|] 1 [|] 3 [|]/)
+  assert.match(report(result), /Citywide [|] 5 [|] 0 [|] 0.00% [|] 5 [|] 2 [|] 1 [|] 1 [|] 1 [|]/)
+})
+
+test('Only five documented exterior checks tied to a distinct street render count', () => {
+  const evidence = {
+    use: 'Residential parcel with garage', roof: 'Flat roof above two levels', doors: 'Entry to the right',
+    windows: 'Bay with white trim', access: 'Open driveway', inspected: '2026-12-20', render: 'd'.repeat(64),
+  }
+  const view = {
+    ...entry('1', 'mismatch', 'a'.repeat(64)), source: 'b'.repeat(64), model: 'c'.repeat(64), date: '2023-04-14',
+    recheck: { revision: 'v1', model: evidence.render, note: 'Corrected', verification: evidence },
+  }
+  const testCoverage = (v) => coverage(survey, [v, entry('1', 'obscured')], [entry('1')])
+  assert.equal(testCoverage(view).total.verified, 1)
+  assert.equal(testCoverage(view).groups[0].verified, 1)
+  assert.equal(coverage(survey, [], [view]).total.verified, 0)
+  assert.throws(() => testCoverage({ ...view, finding: 'obscured' }), /Invalid street verification/)
+  for (const bad of [{ access: '' }, { use: evidence.doors }, { inspected: '2022-01-01' }, { render: view.model }]) {
+    const recheck = { ...view.recheck, verification: { ...evidence, ...bad } }
+    assert.throws(() => testCoverage({ ...view, recheck }), /Invalid street verification/)
+  }
+  assert.throws(() => coverage(survey, [view, { ...view, photo: 'e'.repeat(64) }], []), /Duplicate street verification/)
 })
 
 test('Reject unknown sites, duplicate assignments or comparisons, and missing evidence', () => {
@@ -75,6 +96,7 @@ test('Neighborhood report agrees with the current logs and street index', () => 
   const { flagged, below, uncertain } = result.screen
   assert.equal(flagged + below + uncertain, result.total.total)
   for (const row of [result.total, ...result.groups]) {
+    assert.ok(row.verified <= row.usable)
     assert.equal(row.compared + row.remaining, row.total)
     assert.equal(row.mismatch + row.partial, row.usable)
     assert.equal(row.usable + row.obscured + row.overheadOnly, row.compared)

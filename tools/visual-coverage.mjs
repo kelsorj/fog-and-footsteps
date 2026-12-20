@@ -1,3 +1,4 @@
+import { streetCheck } from '../src/streetEvidence.ts'
 import assert from 'node:assert/strict'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
@@ -6,6 +7,7 @@ import { pathToFileURL } from 'node:url'
 const tally = (name) => ({
   name,
   total: 0,
+  verified: 0,
   compared: 0,
   remaining: 0,
   usable: 0,
@@ -42,6 +44,11 @@ export function coverage(survey, street, aerial) {
   for (const entry of street) {
     if (entry.id === 'unity') continue // Plaza, no building.
     const site = lookup(entry)
+    if (entry.recheck?.verification) {
+      assert.ok(streetCheck(entry), 'Invalid street verification ' + entry.id)
+      assert.ok(!site.verified, 'Duplicate street verification ' + entry.id)
+      site.verified = true
+    }
     const pair = [entry.id, entry.photo, entry.model].join('/')
     assert.ok(!pairs.has(pair), 'Duplicate street pair ' + entry.id)
     pairs.add(pair)
@@ -59,6 +66,7 @@ export function coverage(survey, street, aerial) {
   for (const site of buildings.values()) {
     for (const row of [site.group, total]) {
       row.total++
+      if (site.verified) row.verified++
       if (site.aerial) row.overhead++
       if (site.revisited) row.revisited++
       if (site.street) row[site.street]++
@@ -107,43 +115,41 @@ export function screenCoverage(survey, ledger, inspected) {
 }
 
 const fmt = (n) => n.toLocaleString('en-US')
-const percent = (n, d) => (d ? ((100 * n) / d).toFixed(2) + '%' : '–')
+const percent = (n, d) => (d ? ((100 * n) / d).toFixed(n && n / d < 0.001 ? 4 : 2) + '%' : '–')
 export function report({ total, groups, screen }) {
   const row = (g) =>
     '| ' +
     [
       g.name,
       fmt(g.total),
-      fmt(g.compared),
-      percent(g.compared, g.total),
-      ...[g.remaining, g.usable, g.mismatch, g.partial, g.obscured, g.overheadOnly, g.revisited].map(fmt),
+      fmt(g.verified),
+      percent(g.verified, g.total),
+      ...[g.total - g.verified, g.usable - g.verified, g.obscured, g.overheadOnly, g.remaining].map(fmt),
     ].join(' | ') +
     ' |'
   return [
-    '# Building comparisons by neighborhood',
+    '# Street verification by neighborhood',
     '',
-    '**' +
-      fmt(total.compared) +
-      ' of ' +
-      fmt(total.total) +
-      ' buildings (' +
-      percent(total.compared, total.total) +
-      ')** have a first visual comparison.' +
-      (total.remaining ? ' The inventory includes ' + fmt(total.remaining) + ' still awaiting comparison.' : ''),
+    '**' + fmt(total.verified) + ' of ' + fmt(total.total) + ' buildings (' +
+      percent(total.verified, total.total) + ')** have passed all five street checks. **' +
+      fmt(total.total - total.verified) + '** still need verification.',
     '',
-    'Street photos show usable detail for **' + fmt(total.usable) + ' buildings (' +
-      percent(total.usable, total.total) + ')**. The remaining comparisons cover ' +
-      fmt(total.overheadOnly) + ' buildings seen only from above and ' + fmt(total.obscured) +
-      ' with blocked or misaligned street views.',
+    'Verification requires an identifiable, dated street photograph and a matching in-game recheck. ' +
+      'The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, ' +
+      'windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and ' +
+      'render. See the [survey methods and corrections](city-survey.md).',
     '',
-    'These logs record observations and rechecks. No entry certifies all five checks for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. See the [survey methods and corrections](city-survey.md).',
+    '- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. ' +
+      'Across all ' + fmt(total.usable) + ' usable street comparisons, ' + fmt(total.mismatch) +
+      ' buildings originally showed differences and ' + fmt(total.partial) + ' had partial views. ' +
+      'Earlier findings remain on file after correction.',
+    '- **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence ' +
+      'and no street comparison. **Unseen** counts buildings with neither kind of comparison.',
+    '- **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned ' +
+      'street segment. Multiple angles count once. Unity Plaza is excluded.',
     '',
-    '- **Usable street** counts buildings with a visible difference or a partial assessment. A difference takes priority across all angles. A later correction keeps the original finding.',
-    '- **Blocked** means the street views were obscured or misaligned. These sites can also have aerial evidence. **Overhead only** counts buildings without a street comparison. Roof views cannot confirm the facade.',
-    '- **Compared** adds usable street, blocked and overhead only. Each footprint belongs to one neighborhood by its assigned street segment. Unity Plaza is excluded. **Rechecked** counts distinct buildings with a follow-up comparison.',
-    '',
-    '| Neighborhood | Buildings | Compared | Share | Remaining | Usable street | Difference | Partial | Blocked | Overhead only | Rechecked |',
-    '|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|',
+    '| Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |',
+    '|---|---:|---:|---:|---:|---:|---:|---:|---:|',
     row(total),
     ...groups.map(row),
     '',
@@ -153,7 +159,7 @@ export function report({ total, groups, screen }) {
       fmt(total.overhead - total.overheadOnly) +
       ' that also have [street comparisons](visual-audit.json). Follow-up checks cover ' +
       fmt(total.revisited) +
-      ' distinct buildings. They do not increase the coverage count.',
+      ' distinct buildings across both logs. Repeat visits alone never qualify a site.',
     '',
     ...(screen ? [
       '## Automated roof screening',

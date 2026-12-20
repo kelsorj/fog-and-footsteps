@@ -1,4 +1,4 @@
-import { differences, inspected, needsAngle, obstructed, revisited, showComparison } from './visualAudit'
+import { differences, inspected, needsAngle, obstructed, revisited, verifiedStreet, showComparison } from './visualAudit'
 import {
   aerialHeight, aerialWidth, alignmentWarning, frameWidth, frameHeight, focal, gridCos, gridSin, horizon,
   roofCamera, type SurveyCamera, type SurveyRender,
@@ -522,14 +522,12 @@ async function run() {
   const usable = (id: string) => inspected.has(id) && !obstructed.has(id)
   const assessed = inspected.size - obstructed.size
   const partial = assessed - differences.size
-  const roofOnly = [...roofChecks.keys()].filter((id) => !inspected.has(id)).length
   text(
     'comparison-count',
-    `Of ${num(inspected.size)} buildings compared at street level, ${num(differences.size)} showed differences, ` +
-      `${num(partial)} had only partial views and ${num(obstructed.size)} had no usable view. ` +
-      `Codex rechecked ${num(revisited.size)} in 3D. ${num(roofChecks.size)} roof comparisons included ` +
-      `${num(roofOnly)} additional buildings, bringing the total to ${num(inspected.size + roofOnly)}. ` +
-      'Corrections go straight into the game. Notes are optional.',
+    `All five street checks passed for ${num(verifiedStreet.size)} of ${num(summary.footprints)} buildings. ` +
+      `Among ${num(inspected.size)} buildings compared at street level, ${num(differences.size)} showed differences, ` +
+      `${num(partial)} had partial views and ${num(obstructed.size)} had no usable view. ` +
+      'Original findings stay on record after corrections. Roof comparisons and camera leads are tracked separately.',
   )
   const rules = Object.entries(reasons)
   const photos = new Map<string, [string, Face][]>()
@@ -578,6 +576,7 @@ async function run() {
     const rows = [
       [num(segments.length), 'DataSF segments'],
       [num(count), 'footprints indexed'],
+      [num(verifiedStreet.size), 'street exteriors verified'],
       [num(leads) + ' · ' + ((100 * leads) / count).toFixed(1) + '%', 'street-level leads'],
       [
         num(assessed) + ' · ' + ((100 * assessed) / count).toFixed(2) + '%',
@@ -606,6 +605,10 @@ async function run() {
     const tour = tours.get(filter.value)
     if (tour) return tour.has(b[0])
     switch (filter.value) {
+      case 'street-verified':
+        return verifiedStreet.has(b[0])
+      case 'street-needed':
+        return !verifiedStreet.has(b[0])
       case 'compared':
         return inspected.has(b[0])
       case 'usable':

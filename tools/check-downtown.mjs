@@ -969,6 +969,9 @@ async function checkHouseSteps(page) {
       ...[1.61, 9.06, 15.24].map(u => [-327.17, 3271.49, -1.41, 16.18, u, 4, 0, -1, 3.38, 22.86]),
       // Enter between the two raised garden beds on Jersey Street.
       [-2975.26, 4213.5, -19.84, -1.61, 9.95, 4.32, 0, -1, 3.56, 69.94],
+      // The high entrance on Burrows and the short flight beside the Harvard planter.
+      [-2095.08, 7237.71, -1.34, 0.25, 0.68, 5.24, 0, -1, 4.81, 104.60],
+      [-2090.8, 7273.85, 1.22, 7.51, 6.54, 3.36, 0, -1, 2.93, 96.07],
       // Milton runs straight out to the sidewalk. Bosworth rises across the facade.
       [-2773.15, 6090.61, -0.24, 7.57, 3.15, 5.55, 0, -1, 4.82, 57.14],
       [-2774.11, 6098.16, -0.24, 7.54, 2.56, 5.55, 0, -1, 4.82, 57.46],

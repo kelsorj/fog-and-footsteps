@@ -12,6 +12,7 @@ import { bayviewFronts } from './bayviewFronts'
 import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
+import { harvardDrives, harvardHome } from './harvardHomes'
 import { brookdaleHome } from './brookdaleHomes'
 import { mansellHome } from './mansellHomes'
 import { hasMiltonHome, miltonHome } from './miltonHomes'
@@ -343,6 +344,7 @@ function groundTexture(
   if (x === -8750 && z === 2500) lawtonCourt(g)
   if (x === -7000 && z === 5500) gableYards(g, block.b)
   const garageDrives = x === -7000 && (z === 4750 || z === 5500) ? gableDrives
+    : x === -2250 && (z === 7000 || z === 7250) ? harvardDrives
     : x === -6750 && z === 3500 ? nineteenthDrives
     : x === -6250 && z === -250 ? gymDrive
     : x === -6250 && z === 3000 ? noriegaDrives
@@ -639,6 +641,8 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        harvardHome(batch, item, near,
+          near && (id === '0089325' || id === '0139443') ? { walker: world, colliders: entry.colliders } : undefined) ??
         brookdaleHome(batch, item, near) ??
         mansellHome(batch, item, near) ??
         miltonHome(batch, item, near, near && hasMiltonHome(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1334,6 +1338,8 @@ export class CityWorld {
                 // Their garden hedges and clipped trees are in westernFronts.
                 !(key === '-26_19' && x >= -6499.9 && x <= -6490.3 && z >= 4750.6 && z <= 4833.3) &&
                 !(key === '-27_19' && x >= -6501 && x <= -6500.2 && z >= 4839 && z <= 4851.8) &&
+                // The two Harvard trunks straddle the same garage apron.
+                !(key === '-9_29' && (x === -2091.9 && z === 7274.4 || x === -2090.2 && z === 7273.9)) &&
                 // Clear the driveway and the pair of tiled bays at 0038305.
                 !(x === 329.9 && z === 6359.1) &&
                 // The sidewalk opens in front of the Clipper steps above the tree row.
@@ -1482,6 +1488,10 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -2250 && z === 7250)
+          harvardDrives(data.b, (at, curb, width, newCut) => {
+            if (newCut) cut(at, curb, width / 2)
+          })
         if (x === -7000 && (z === 4750 || z === 5500))
           gableDrives(data.b, (at, curb, width) => cut(at, curb, width / 2))
         if (z === 750 && x >= -8250 && x <= -7750)

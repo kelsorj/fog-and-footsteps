@@ -121,5 +121,17 @@
   "0141033": { "street": "Brookdale", "x": -2671.14, "vertices": 4, "height": 6.52 },
   "0144997": { "street": "Brookdale", "x": -2678.38, "vertices": 4, "height": 6.4 },
   "0126862": { "street": "Brookdale", "x": -2686.2, "vertices": 10, "height": 6.39 },
-  "0149927": { "street": "Hamilton", "x": -1071.15, "vertices": 8, "height": 10.0 }
+  "0149927": { "street": "Hamilton", "x": -1071.15, "vertices": 8, "height": 10.0 },
+  "0113383": { "street": "Harvard", "x": -2077.72, "vertices": 6, "height": 6.64 },
+  "0120565": { "street": "Harvard", "x": -2076.54, "vertices": 6, "height": 8.01 },
+  "0139443": { "street": "Harvard", "x": -2077.45, "vertices": 4, "height": 8.25 },
+  "0137040": { "street": "Harvard", "x": -2076.22, "vertices": 4, "height": 8.42 },
+  "0137507": { "street": "Harvard", "x": -2075.08, "vertices": 4, "height": 8.6 },
+  "0128452": { "street": "Harvard", "x": -2072.26, "vertices": 4, "height": 8.98 },
+  "0059860": { "street": "Harvard", "x": -2066.27, "vertices": 4, "height": 8.95 },
+  "0070133": { "street": "Harvard", "x": -2065.66, "vertices": 4, "height": 9.11 },
+  "0130708": { "street": "Harvard", "x": -2070.1, "vertices": 4, "height": 6.5 },
+  "0089325": { "street": "Harvard", "x": -2088.49, "vertices": 8, "height": 8.04 },
+  "0061786": { "street": "Harvard", "x": -2111.58, "vertices": 6, "height": 7.52 },
+  "0112583": { "street": "Harvard", "x": -2090.52, "vertices": 4, "height": 6.84 }
 }

@@ -298708,7 +298708,21 @@
       "photo": "8da55842bca7debaea666fb96c75c7b1d229e62fef92aefdd6a81021473c95f3",
       "model": "963c2c35d82808ec8ecba5d109f28199ad104c9f504124e525d6c18d343e5c2f",
       "finding": "mismatch",
-      "note": "The pale green corner house has a white garage, elevated balcony and side stairs missing from the two flat window rows."
+      "note": "The pale green corner house has a white garage, elevated balcony and side stairs missing from the two flat window rows.",
+      "recheck": {
+        "model": "4d3b25bcf0a4ca9d56a1687b11bbcd3c0a7cbbb0f6302f76915cb752b09fd937",
+        "revision": "harvard-1",
+        "note": "The corner now has a balcony, white garage, paired shrubs and an exterior stair on the Burrows side.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "4d3b25bcf0a4ca9d56a1687b11bbcd3c0a7cbbb0f6302f76915cb752b09fd937",
+          "use": "Olive two-level home on residential land use record DAGid_34687_20261208, with a domestic garage below the living room.",
+          "roof": "Low flat parapet with chimney on the left. The main roof is at 107.58 m from the lidar profile.",
+          "doors": "One broad light garage with a glazed top row, separate upper entrance at right.",
+          "windows": "Broad white-trimmed upper opening with a black Juliet rail. The green side return is visible in alternate 2.",
+          "access": "A driveway between shrubs meets Burrows. The side flight reached the landing at 104.60 m and returned to the sidewalk."
+        }
+      }
     },
     {
       "id": "0113383",
@@ -298721,7 +298735,21 @@
       "photo": "3d6e0e5bd967c452657b0feb541efac47c0c43c6513065529414ae629940cc23",
       "model": "d7573bf41969834a7b332be2370788b8eef6a69bf36e258d86296501840a79f0",
       "finding": "mismatch",
-      "note": "The left garage and recessed gated entrance behind a brick planter differ from the model door and plain window at grade."
+      "note": "The left garage and recessed gated entrance behind a brick planter differ from the model door and plain window at grade.",
+      "recheck": {
+        "model": "5a10ea606c62c3414e45d6bb9ad5b373dcd3149028aba3b49968b4534f1888fa",
+        "revision": "harvard-1",
+        "note": "The brown window grid has given way to the cream projection with garage and separate right gate visible in both views.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "5a10ea606c62c3414e45d6bb9ad5b373dcd3149028aba3b49968b4534f1888fa",
+          "use": "Residential land use record DAGid_34686_20261208 with a private entry and garage under living space.",
+          "roof": "One living level projects over the base beneath a flat light cornice at 103.98 m.",
+          "doors": "The left cream panel garage and dark right gate flank a low planted bed.",
+          "windows": "Two white-framed three-part window groups span the projecting cream face.",
+          "access": "The driveway crosses the slope left of the planting. Walking to the right gate and back cleared the bed."
+        }
+      }
     },
     {
       "id": "0119890",
@@ -298747,7 +298775,21 @@
       "photo": "f4a06c15e50f57d0e9ff26a10115cdbd0971c775a90d01bbf66e1066185f1a3d",
       "model": "546cd6adae804ae89cc5dc156c835ca157cdd5afeb521fd2b93e6d5b33b319d8",
       "finding": "mismatch",
-      "note": "Two barred upper windows with small projecting rails sit over a garage and planted entry. The lower model wall has a window and narrow door."
+      "note": "Two barred upper windows with small projecting rails sit over a garage and planted entry. The lower model wall has a window and narrow door.",
+      "recheck": {
+        "model": "f6852e5cfbbe954e5c236d134d8f3b8a232b752a1711201b5e3aeadb3311ebae",
+        "revision": "harvard-1",
+        "note": "Both rails and the green-edged garage now appear between the cream and ochre fronts without trees blocking the apron.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "f6852e5cfbbe954e5c236d134d8f3b8a232b752a1711201b5e3aeadb3311ebae",
+          "use": "Narrow two-level home on residential land use record DAGid_34685_20261208 with a single vehicle opening.",
+          "roof": "A light parapet caps the full-width upper overhang at 103.18 m.",
+          "doors": "Left sectional door with green grid, sheltered pedestrian gate on the right.",
+          "windows": "Blush finish with separate metal rails at the narrow left and wider right windows.",
+          "access": "The shrubs sit between the clear apron and the gate. The walker could approach and return on the grade."
+        }
+      }
     },
     {
       "id": "0130708",
@@ -298760,7 +298802,12 @@
       "photo": "bcf8b1c766dc3c51506d31870497145f2f40ea9c102445af5d6c294f8d911637",
       "model": "afb5bed09dfd4acfe09488777677ca92cf8f16d51b729608ef6d181c204d33f2",
       "finding": "mismatch",
-      "note": "The corner's gray side has high small windows and shrubs with no sidewalk openings. The game shows a two-row white front."
+      "note": "The corner's gray side has high small windows and shrubs with no sidewalk openings. The game shows a two-row white front.",
+      "recheck": {
+        "model": "bbd09feb1b73396aec3491b23a204ebc07ab7a3cc33f5cf33b9f457a2a2169aa",
+        "revision": "harvard-1",
+        "note": "The gray lap siding, paired small center lights and line of shrubs now run along the side without a door facing Harvard."
+      }
     },
     {
       "id": "0137040",
@@ -298773,7 +298820,21 @@
       "photo": "f82f8ec336d7678e0e8b50d482a0411bec25efe556ca5552c28e9788f80a274f",
       "model": "3ece7210c416989b65a9db904ddef9544fa006cec4a6e7f205fb65bd1c7529fe",
       "finding": "mismatch",
-      "note": "An offset parapet, red-framed garage and screened entry are missing from the continuous brown frontage."
+      "note": "An offset parapet, red-framed garage and screened entry are missing from the continuous brown frontage.",
+      "recheck": {
+        "model": "2f2002d0dd05f8b65ef2605de14f03ad30f3f5b5b6f433fd984c1900a1462c40",
+        "revision": "harvard-1",
+        "note": "The offset bay, red trim and deep protected entrance are visible on the downhill side of the ochre house.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "2f2002d0dd05f8b65ef2605de14f03ad30f3f5b5b6f433fd984c1900a1462c40",
+          "use": "Two-level garage home on residential land use record DAGid_34696_20261208.",
+          "roof": "Boxed left projection and recessed right portion under the same shallow roof at 101.17 m.",
+          "doors": "Red-trimmed panel garage beside a wide gated recess and brick base.",
+          "windows": "Horizontal tan siding, broad burgundy-framed opening on the left and smaller opening under the right return.",
+          "access": "The driveway is left of the short wall. Walking to the downhill end of the grille and back cleared the planter."
+        }
+      }
     },
     {
       "id": "0170460",
@@ -299424,7 +299485,12 @@
       "photo": "726e14ea047640a8a73880b27e997e1bd24509fbd895f11cf79ed949234adaa7",
       "model": "5828ba3430a849445cded740926cded91ed0800dcf779a9a98c8a9d22fadd717",
       "finding": "mismatch",
-      "note": "A sage-green house with a broad upper window, garage and red planter by a metal gate is represented by regularly spaced dark windows."
+      "note": "A sage-green house with a broad upper window, garage and red planter by a metal gate is represented by regularly spaced dark windows.",
+      "recheck": {
+        "model": "0d149a2b2c2a38654da997bf3c62d506a42db29720974c89cd2461ad6460a6fa",
+        "revision": "harvard-1",
+        "note": "The green paneled bay and grid now show above the garage, but the matching crop still cuts off most of the right entrance."
+      }
     },
     {
       "id": "0131113",
@@ -299450,7 +299516,21 @@
       "photo": "0800fc4f2e599b7d14a419f4108fb5b44f5335c1e531cd914c36011946cf4d1e",
       "model": "49c5fa2fd90d044a863943a480b78e0bae072ccf831cbd8c5093ec6d3cc48ee7",
       "finding": "mismatch",
-      "note": "The pale green front has a large garage and short wall beside the barred entrance, where the model shows three windows and a narrow door."
+      "note": "The pale green front has a large garage and short wall beside the barred entrance, where the model shows three windows and a narrow door.",
+      "recheck": {
+        "model": "45804d63c193d99be4372481794be367d164831947c3b445331bbbda30eb425a",
+        "revision": "harvard-1",
+        "note": "The barred bay, white garage with high lights and small wall at the recessed gate now follow the slope.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "45804d63c193d99be4372481794be367d164831947c3b445331bbbda30eb425a",
+          "use": "Pale house on residential land use record DAGid_34695_20261208, with a single internal garage and private entry.",
+          "roof": "Upper left box above the garage, open overhang on the right and straight roof edge at 99.83 m.",
+          "doors": "White top-light garage at left, low solid wall and narrow light gate at right.",
+          "windows": "Two gridded openings, a wider one over the garage and a smaller inset one, with pale green wall finish.",
+          "access": "The sloping drive and separate approach beside the low wall are visible again in alternate 2. The gate walk cleared the wall both ways."
+        }
+      }
     },
     {
       "id": "0029294",
@@ -299619,7 +299699,12 @@
       "photo": "7efe12f403b3f28a43830805477b110373898e7305788a631a614f944ac43943",
       "model": "5039743f982ff25ac922973965bec49ec5c7163f716013b36027d7a61f49ca0a",
       "finding": "mismatch",
-      "note": "The pale green upper bay and garage with small lights across the top are missing from this oblique game view."
+      "note": "The pale green upper bay and garage with small lights across the top are missing from this oblique game view.",
+      "recheck": {
+        "model": "8bbc9d93f3fcd687718fd7a6c8ccde80477578c603397976c9c047b4e7c67188",
+        "revision": "harvard-1",
+        "note": "The side angle confirms a projecting barred window above the white garage and a short wall by the right gate."
+      }
     },
     {
       "id": "0131306",
@@ -301374,7 +301459,21 @@
       "photo": "2869aaba2e3bae3e4b2890c391644661425426da7f62df8592a4af6ae56dae24",
       "model": "acc2f41e03636a599e924e8f42601aec2db03303113c5e9745fbcb051cd433c5",
       "finding": "mismatch",
-      "note": "The pale front has an upper box window over a garage and a wide grille protecting red steps. A line of narrow pedestrian doors replaces the garages in the game."
+      "note": "The pale front has an upper box window over a garage and a wide grille protecting red steps. A line of narrow pedestrian doors replaces the garages in the game.",
+      "recheck": {
+        "model": "b5e286944f0958dd1882d2d89e9a5c324006acd19b3db92185a1b8c994bf87fd",
+        "revision": "harvard-1",
+        "note": "The pale box bay, tan garage and broad gated recess now replace the dark grid at the end of the visible row.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "b5e286944f0958dd1882d2d89e9a5c324006acd19b3db92185a1b8c994bf87fd",
+          "use": "Residential land use record DAGid_34682_20261208, garage and protected entrance below house windows.",
+          "roof": "Two levels under a flat cap at 96.97 m. The left window sits in the forward volume.",
+          "doors": "Tan and cream garage grid with a separate barred recess behind a low brick base.",
+          "windows": "Vertical ivory paneling, larger left window group and smaller right window beneath the deep lip.",
+          "access": "The downhill gate is clear of the brickwork and the concrete apron is on the left. The walk to the entrance and back succeeded."
+        }
+      }
     },
     {
       "id": "0128452",
@@ -301387,7 +301486,21 @@
       "photo": "0b7e7a5a6c7a186bdb47c0b500e97bf809815bd231d268b013f5746404feb316",
       "model": "fd057821b37a93562e38f8011da7ec877cba043578266dcfe6500094a0bb00b4",
       "finding": "mismatch",
-      "note": "The white projecting bay sits over a dark wood garage beside a recessed metal entry. The model has three flush upper windows and no garage opening."
+      "note": "The white projecting bay sits over a dark wood garage beside a recessed metal entry. The model has three flush upper windows and no garage opening.",
+      "recheck": {
+        "model": "adc7bdba2a907d1fb6ee405b51d1e909a61d3fb19beb1305290af6a061a05c75",
+        "revision": "harvard-1",
+        "note": "The gray projecting upper front now sits above the dark garage and broad screen, beside the pale green home.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "adc7bdba2a907d1fb6ee405b51d1e909a61d3fb19beb1305290af6a061a05c75",
+          "use": "Residential land use record DAGid_34684_20261208 with house windows above the vehicle and pedestrian entries.",
+          "roof": "Two levels with a projecting left bay under a flat fascia at 98.82 m.",
+          "doors": "Dark brown garage at left, full-height grille and brick half wall protecting the right entry.",
+          "windows": "Vertical pale gray boards, a wide upper window over the garage and a narrower inset window at right.",
+          "access": "The apron on the slope clears the low brickwork. The walking test reached the right end of the screen and returned."
+        }
+      }
     },
     {
       "id": "0139443",
@@ -301400,7 +301513,21 @@
       "photo": "6dd974ce119559415ba8dda59f2fc45ee7806a51a1bbdee1f405c1468c87b7c7",
       "model": "240633eff3c2f6c43b5df4e713fa69b9083e6e59b8b764d59913004dc041f6b7",
       "finding": "mismatch",
-      "note": "The cream house has ochre trim, an inset entry on the right and a cream sectional garage on the left. The model has a left entry below a regular window grid."
+      "note": "The cream house has ochre trim, an inset entry on the right and a cream sectional garage on the left. The model has a left entry below a regular window grid.",
+      "recheck": {
+        "model": "454b9d35b0eb0cfb582d799af569ba190496d33646fc8215edb42b52c14d5f82",
+        "revision": "harvard-1",
+        "note": "A new ochre frame ties the projection to the garage trim. Steps lead up beside the brick planter.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "454b9d35b0eb0cfb582d799af569ba190496d33646fc8215edb42b52c14d5f82",
+          "use": "Residential land use record DAGid_34697_20261208 with garage below a single upper floor and a separate house door.",
+          "roof": "Two levels under a straight ochre-edged roof. Lidar places the cap at 102.16 m.",
+          "doors": "Light panels in an ochre grid on the left and a raised brown door on the right.",
+          "windows": "Dark frames on a yellow cream upper face with the wider window group at right.",
+          "access": "The apron aligns with the left opening. The walk over the short flight beside the brick wall reached 96.07 m and returned clear."
+        }
+      }
     },
     {
       "id": "0164251",
@@ -301557,6 +301684,794 @@
       "model": "de51fd973e3c971dcd16f40b95c080dd465e91a2524c3c47c43e53025f01b5a3",
       "finding": "obscured",
       "note": "A van masks the lower part of the small red gable. The camera points across the open hillside beyond the row and cannot confirm the target."
+    },
+    {
+      "id": "0061786",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-09-20",
+      "source": "1f13c74cfdee324cb0bca1289eed306248a21f90f20e040e18c01a11da25c24d",
+      "yaw": 1.4296276,
+      "photo": "f4fa6fb2dbb37062d51f6cde1e26b5d287fa628a8ea9024b7abeabba76679eb9",
+      "model": "8eb05c8b4d77d43dfb6007274a3f577a04fef9aefb5e3beb00f70a0a9598096d",
+      "finding": "mismatch",
+      "note": "Pale return with two broad upper lights and paired lower security grilles. Game repeats square windows and a brown street entry along the same side.",
+      "recheck": {
+        "model": "88012d27e37b0e9ae49f3c0ca2b805afec95e73e245b768c58e6d09232a78182",
+        "revision": "harvard-1",
+        "note": "Two larger high windows above the short grilles now face Felton. The Harvard entry remains distant even in alternate 3."
+      }
+    },
+    {
+      "id": "0051947",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "84c87d93eef4579a39f2620b124acbb32b94189a0436a0579c7f1020c83cde02",
+      "yaw": 1.6776306,
+      "photo": "de11cb15e8fca4b23c056870ef044758e9341dabe384751d71273f33fffcf5b7",
+      "model": "9bcfb2dcbc0c14d0441456bde2c24ed9bec33bf3f1776b4e30a1077506ccdc6c",
+      "finding": "obscured",
+      "note": "The narrow yellow bay by the fence belongs to the corner at 0077224. The camera misses this entrance."
+    },
+    {
+      "id": "0055066",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "84c87d93eef4579a39f2620b124acbb32b94189a0436a0579c7f1020c83cde02",
+      "yaw": 1.6486141,
+      "photo": "de30b77c6dc51632b6476dc3182f7eca40f08ac362bcb49713293090d32c5dc3",
+      "model": "32133bee747c3a980c815f1337b3eed3d622cb38e807612fb8cdd48a690ba86c",
+      "finding": "obscured",
+      "note": "View repeats the yellow three-light bay at 0077224. No isolated frontage for this lot."
+    },
+    {
+      "id": "0063494",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "ccff8a4f62f44fd2a67b593d57f494b3483531221d66029099b0ead08f748953",
+      "yaw": -1.505554,
+      "photo": "fca9443dbbef902840bfa88e16360038c1516f97c1aa44d1ea63999b05510684",
+      "model": "81d7cd61d0ff4cb98b8f00b732695e86fd4b23754255ff3e74c34e3757746b11",
+      "finding": "obscured",
+      "note": "Parked car below a tan upper projection. View aims down the block at the tan garage on 0112583."
+    },
+    {
+      "id": "0052651",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "ccff8a4f62f44fd2a67b593d57f494b3483531221d66029099b0ead08f748953",
+      "yaw": -1.4773274,
+      "photo": "811e071b74fcea2037a09497298a85974cc7266854eed7b94b1d5f3887a3b5a6",
+      "model": "4448a5bfc5c6610bea268afaa52b3cbad5527f6515a22b47960a63761e29bfe0",
+      "finding": "obscured",
+      "note": "Camera lands on the tan corner beside the car at 0112583. The intervening house is outside the crop."
+    },
+    {
+      "id": "0089447",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "ccff8a4f62f44fd2a67b593d57f494b3483531221d66029099b0ead08f748953",
+      "yaw": -1.4349703,
+      "photo": "a21fea84a3674189dee247ab6efe6f20cca4353103167715f00245618ed6332a",
+      "model": "b1014a13a79b0a5b5b6f74f1abaf9eaccba5b09a55609fdece62f1fd96ba7fa6",
+      "finding": "obscured",
+      "note": "The tan corner garage on 0112583 fills the frame instead of this facade."
+    },
+    {
+      "id": "0112583",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "613ed186be2a3187787fb465bb60af420478aa412ae0df3b8f5967bc899d1806",
+      "yaw": -1.6199955,
+      "photo": "52ac14e0dd87251b4e0ff200dac15d20b7303572a7b5dd0e35cddea122b0aa39",
+      "model": "f4ee6933c6a83788dd5f8a43f85755c0a9c155c4a663b89dadafc8a0bf10b23b",
+      "finding": "mismatch",
+      "note": "Tan horizontal siding and uneven upper openings under a red eave return above a white base with a grille at left and tan garage to the right. Game has a pale wall and no vehicle opening.",
+      "recheck": {
+        "model": "e0065514472c82b483296502e0b6f0416b80f03d3d2d90ffb46a1802bf112774",
+        "revision": "harvard-1",
+        "note": "The Burrows front now wraps a tan upper bay around the corner and has a garage at right in the white lower wall.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "e0065514472c82b483296502e0b6f0416b80f03d3d2d90ffb46a1802bf112774",
+          "use": "Two-level corner dwelling on residential land use record DAGid_34007_20261208 with a garage under living space.",
+          "roof": "Low red eave over a projecting top floor. The roof cap follows lidar at 107.99 m.",
+          "doors": "Left entry grille next to a small window, wide tan garage to the right.",
+          "windows": "Horizontal tan finish with a broad corner window wrapping onto Harvard and a smaller light above the garage.",
+          "access": "Alternate 1 shows the corner approach beside the parked car. The garage matches the Burrows curb opening and the walk to the gate cleared the corner."
+        }
+      }
+    },
+    {
+      "id": "0058119",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-09-20",
+      "source": "86b63b3843d64d1386bfb2f5d76b13448fa968d00275e49c0a9d58de5a0af9af",
+      "yaw": 2.7370929,
+      "photo": "b78df10ca30110a6c5556e9305776c0e238ec933e73d094e903ee48a37362a57",
+      "model": "9a984867b9ca2a9e93567915470495444992e13dbed3721f1df9cfcf7656715f",
+      "finding": "obscured",
+      "note": "Faceted two-level corner bays at the left edge. The render points at the middle of the row."
+    },
+    {
+      "id": "0056893",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "baee9cab1391e08cea23b5824e7dc51f215547cbaa53f0625137cb985d7ed0d4",
+      "yaw": 2.3006866,
+      "photo": "e16396bc6a2f6564ec6e33f2926946a5a1f39b480a0b502ed17c1d1e6cb2bebf",
+      "model": "008a279f64bb6f46a6c35771a2243d40582d4696bb3a93231994b5cba91f4126",
+      "finding": "obscured",
+      "note": "The car and side of the neighboring corner house dominate the image. The game selects 0058119."
+    },
+    {
+      "id": "0134694",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "ac3b57bba7260a202d790b8be9cdfc395976aed46c238622ef42562fbe12fd58",
+      "yaw": 2.090263,
+      "photo": "9b57ebe68bddf339b6a8ca657f4d0bd9a9ca94baffd3a520eddc25fc71c9b8ab",
+      "model": "0e2f1acd3b9eae68da9df6ecf0deec308772140814ebeab3b4d311664db53ae2",
+      "finding": "obscured",
+      "note": "Felton street sign on a pole beside a blank wall and curb ramp. The camera picks 0056893."
+    },
+    {
+      "id": "0133749",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "14d20878c393c24b6cd48cf2f3b4f5b583ab2b300a51329a1c7add628343aa28",
+      "yaw": 2.0622791,
+      "photo": "07184c58f82a8bcd3409fe1ad1855bfebc5fb45330bd2c99b2b3c63cd7eefc66",
+      "model": "5e2bfa89aeaa9e63b1cad9ba37b59f9cd76d2b12d1b37232c2aa9b0723faf1d0",
+      "finding": "obscured",
+      "note": "Uphill Felton crossing with little of this building visible. Game looks downhill toward 0134694."
+    },
+    {
+      "id": "0043870",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "14d20878c393c24b6cd48cf2f3b4f5b583ab2b300a51329a1c7add628343aa28",
+      "yaw": 1.8076086,
+      "photo": "5e95a75699e160a15a0c61e026c313824c0b0b441b3c76f24facf65795dbe65b",
+      "model": "1abfbf3117fbd4e4804eb496deae73b5df843901f2cf8d15f5e9ed29d9aab00c",
+      "finding": "obscured",
+      "note": "Camera at the crossing points along the roadway. The downhill render cannot be matched to a front in the uphill view."
+    },
+    {
+      "id": "0125665",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "14d20878c393c24b6cd48cf2f3b4f5b583ab2b300a51329a1c7add628343aa28",
+      "yaw": 1.8293563,
+      "photo": "f70353dd3054c00d41381de1e4cea05bc5029d03b1baa9ad12866705de0d55d9",
+      "model": "eda22ddf8d204acae064ce2283e3fd9bf2acc37a42e67dead86fba4f8c80ce56",
+      "finding": "obscured",
+      "note": "The frame along Felton misses this parcel and the model view instead selects 0043870."
+    },
+    {
+      "id": "0095173",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "14d20878c393c24b6cd48cf2f3b4f5b583ab2b300a51329a1c7add628343aa28",
+      "yaw": 1.7989631,
+      "photo": "9a30db7a5680b08672eec24da14651cb1008777be5800febb86e86c9ddaad769",
+      "model": "34b306bd5a369047216999e46c64accdf9884fb817b78f5b32ed3cdc56550681",
+      "finding": "obscured",
+      "note": "Road and crossing fill the view uphill from the corner. The game targets 0043870."
+    },
+    {
+      "id": "0040878",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-09-20",
+      "source": "dee5da4fa4a676d7cc06de266f43f9215f730a25cf95de13d491d700eafc007d",
+      "yaw": -1.6750867,
+      "photo": "324f71432134022d84cbeebc28d131a1825b8f1e4c088cda79bdcb9bcf17ba47",
+      "model": "a9ff570347ec7891a117af4db31c142097144884462106ea18380438d0e18df5",
+      "finding": "obscured",
+      "note": "Red and silver cars below the painted corner house. Trees and a white fence screen the row behind the alley."
+    },
+    {
+      "id": "0083793",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-09-20",
+      "source": "dee5da4fa4a676d7cc06de266f43f9215f730a25cf95de13d491d700eafc007d",
+      "yaw": -1.4937835,
+      "photo": "2c9ca974e0824a8ae20e2733554cef3329ef46a488f22d50c53b9afb97db364d",
+      "model": "4d073d2d75ee3cc9926a9750128ac4eab4fd422e411ede7adde3815dfa42e1ec",
+      "finding": "obscured",
+      "note": "Foliage and parked cars dominate this alley view. Render centers on 0100007."
+    },
+    {
+      "id": "0163555",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-09-20",
+      "source": "dee5da4fa4a676d7cc06de266f43f9215f730a25cf95de13d491d700eafc007d",
+      "yaw": -1.7633536,
+      "photo": "82301a10fcacbdb3d1665cb0bede01134e62526d2f9005666c63a5f50d96eba4",
+      "model": "563c7f7861973681f88db161e5700c833713d6f0e22d52522a9ed92440147de1",
+      "finding": "obscured",
+      "note": "The fence beside the red car conceals the lot. Render looks toward 0091687."
+    },
+    {
+      "id": "0100036",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-09-20",
+      "source": "dee5da4fa4a676d7cc06de266f43f9215f730a25cf95de13d491d700eafc007d",
+      "yaw": -1.3676046,
+      "photo": "bffbe9852eef380b17b5623febaa0960d7c59529de2c795e7c6126909bb24a4f",
+      "model": "86435dfd6585ad4df348e4818dc95cdeab5158bd5e853f887e2a572fc29ec1c0",
+      "finding": "obscured",
+      "note": "The view past the parked silver car leads to the painted corner. The game selects 0096518."
+    },
+    {
+      "id": "0096608",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "6af37a2fda544e4ef07748d0d5a06785739ec74ba112bd40336f548285319f41",
+      "yaw": -2.1739546,
+      "photo": "ab6744b09900703eaf4989826de3b7adcf45c2fb6fb96c4e4fe56e4bd997bd4b",
+      "model": "c561790a5361388b36a2aa4d43470b97a34da4e6b603c342e2dda44ca590fc26",
+      "finding": "obscured",
+      "note": "The camera points up the road by the park with only a distant white garage visible beyond the trees."
+    },
+    {
+      "id": "0090080",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "6af37a2fda544e4ef07748d0d5a06785739ec74ba112bd40336f548285319f41",
+      "yaw": -2.4097443,
+      "photo": "ad22126a96f28ca9df0bb41b46f1aa6868b791e97f00f8ed5e0b08168cbd590e",
+      "model": "82dea86bc240d518ef13c1c4a5a99e170b2b00ef04b824850efc007fec3cb2f6",
+      "finding": "obscured",
+      "note": "Trees conceal the far side of the park road. The model faces the opposite slope."
+    },
+    {
+      "id": "0100007",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 0,
+      "date": "2016-10-04",
+      "source": "8b033259848ec5d7eeff7446152520995b8845fad43f07906aed3986b3843db6",
+      "yaw": -2.7065212,
+      "photo": "f68cb2a0adc0f24b8d38278ff87fa6ae1f0fa9f028d3fe4c0c517e68e500aee4",
+      "model": "47e3bb2e7a0fae9603ba7c37b580990fd0e0173b086f7291c2ea512da97db445",
+      "finding": "obscured",
+      "note": "The white house at the right edge of the park view is too far away to distinguish this facade."
+    },
+    {
+      "id": "0089325",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "1560d90bfbed806a152b5e0148c51db6f4f853520ff1afc45a6028ab4db8e3dc",
+      "yaw": 1.7683289,
+      "photo": "ce5bb553b07204a280bc8ef685b09852843613d5c179a5ac1275330ada74d288",
+      "model": "f514b28bc173fcdb8e8accd62ff3ab333f145b55fca2b327f9e8f35b1761ea9b",
+      "finding": "mismatch",
+      "note": "Olive two-level corner home with one short iron rail over a white garage and a stair on the right. Both levels have dark punched windows in the game.",
+      "recheck": {
+        "model": "22e3ab94c2024683f31914aba81e290a1da1d4ae6d4398824de86fa483e12aff",
+        "revision": "harvard-1",
+        "note": "The balcony is over the white garage, the stairs are at the right edge and the clipped plants flank the driveway."
+      }
+    },
+    {
+      "id": "0113383",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "52b7a876a246d57503c8ec7c2fcf83890bf1264c528ad3f90713b36cb440a00a",
+      "yaw": -0.5608002,
+      "photo": "2e613c5fc4c270099ac3fb23a7685a3110e77f2582b649ce4befc6433824a43f",
+      "model": "d04767f1d1be1b7bf412fec791260a44ae28908fc8c15f72159f76273be1c1ea",
+      "finding": "mismatch",
+      "note": "An uninterrupted cream upper face above a garage and a gated entry takes the place of a brown modeled side wall with base windows.",
+      "recheck": {
+        "model": "5df1bd128df946f8a13f4a1f0e5422e27497a312a9b2b2430a997ecfb57a8eff",
+        "revision": "harvard-1",
+        "note": "The oblique view shows both upper window groups over the cream garage with a separate grille at right."
+      }
+    },
+    {
+      "id": "0120565",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "655777f5e6b39a38d62ea8bcfc58c5a967ffa82a8d887f446d0ddd0a99d88a25",
+      "yaw": 0.8511373,
+      "photo": "239dc46673e67761eeebc1740f9a6aadc894dc9e3769f681ec86e6643296101f",
+      "model": "e1aa8af954b4872ca28e9db1d5bdf4984bf37c05914ef97c39c3e9545e6ed798",
+      "finding": "obscured",
+      "note": "This angle looks past the green fence and yellow bay down the street. The balcony pair is out of frame."
+    },
+    {
+      "id": "0137040",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "740b206325155ddbec64f9e1ac23940d11028432788211e2aa02bb78281ee312",
+      "yaw": 0.2046539,
+      "photo": "cbc6e7c57dc3ac58f75a31d5d7c1e3f4a9efb196c25ac4e7ed30bf2afd076253",
+      "model": "955f5038c70c789dc71d7a58633b228725f14f82caf2cf124c802ef0b767dc97",
+      "finding": "mismatch",
+      "note": "The burgundy garage, offset bay and protected entrance beside the ochre house are missing in the brown row.",
+      "recheck": {
+        "model": "5e6a5ade236787892f3e814b5da9af08a7786bceffc5c1bb0b5354e28792a423",
+        "revision": "harvard-1",
+        "note": "The narrow right window is set behind the red-trimmed box bay and the gate reaches across the brick base."
+      }
+    },
+    {
+      "id": "0130708",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "27b96de46ed2bd5f59b121abd9b4bf7e44a0cdb74a33742dfc4de08760ac7c9e",
+      "yaw": 0.2451323,
+      "photo": "8c2cbc776486f14d248bc900a7ba2c05df2c473a56a4e16b9ed5ca61f0259389",
+      "model": "f0675cb73b5ffe0c7c754a757680829a11c002cbd3cd8a0d47e8569d38268667",
+      "finding": "mismatch",
+      "note": "The gray wall at the end of Harvard has small square high windows, siding and a line of shrubs. The model adds a pedestrian door along the side.",
+      "recheck": {
+        "model": "a8632e8591f2663a9b74d7aa4b839f4fdf653ca363d37d5c8efa79dacc9e63db",
+        "revision": "harvard-1",
+        "note": "There is no longer a door among the shrubs. Small high lights remain between two larger end windows."
+      }
+    },
+    {
+      "id": "0089325",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-09-20",
+      "source": "bb451ac9ef015ba609d85936957e66dbe8fa034dd3e520f8b85afe8372cbecf1",
+      "yaw": -0.0300781,
+      "photo": "21aef20a3e2d967007e23b703a6e1fc35e924b3b2b3d21ff354ac9056b774096",
+      "model": "685c9fc7ee412cf62d10e7566f4e6d3d7b9aade6e00c0ef148843043b4ba5152",
+      "finding": "mismatch",
+      "note": "The light green return across the junction has a single high window. The game shows two full rows.",
+      "stage": "harvard-first-pass",
+      "recheck": {
+        "model": "ec3da30bb1e2829ab87c9e824558dbd08f1a25b76ee76eb938f94ef4c06ee9ee",
+        "revision": "harvard-1",
+        "note": "One small upper window and a pale green side wall replace the stock window grid above the corner."
+      }
+    },
+    {
+      "id": "0113383",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "11edb7a537e61ecef0a8d1926a078589ad7ee57dd28ecce4059c08503f6120de",
+      "yaw": 1.0690022,
+      "photo": "49fa2ab0c0b63e6aa7332467197b0d786e14057ab004f3c9b19323af667f8966",
+      "model": "6a2ef99fe175990f03f2115a1a58de70fa186572be361541a006569cd4989707",
+      "finding": "obscured",
+      "note": "The camera sees the green wall, fence and street tree at the corner instead of the cream house.",
+      "stage": "harvard-first-pass"
+    },
+    {
+      "id": "0137040",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "11edb7a537e61ecef0a8d1926a078589ad7ee57dd28ecce4059c08503f6120de",
+      "yaw": 1.2329852,
+      "photo": "5cd73ccd1fc7fb3f858bed774ea513a01aa9e9db42cfa91157ef0c6e0e414716",
+      "model": "75980e281bef37d488a48d159fd5c1bb0e0dc61086cb8a4d62aff26dd7efe7c9",
+      "finding": "obscured",
+      "note": "View along the pale fence has no useful sightline to the burgundy-trimmed house.",
+      "stage": "harvard-first-pass"
+    },
+    {
+      "id": "0119890",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "c9274b28fd598ea9b13eaefb4e104e04c4e1a0d4c67b384075ddad2b9ba21c51",
+      "yaw": 0.7898989,
+      "photo": "e06b1e93f7dff6af4c90751b06083f3090d22496f4be64e36514a91d208b4f74",
+      "model": "a989314540b651c8e0c547006fac71803c9006bf37545bbfec7b06dae3700ff5",
+      "finding": "obscured",
+      "note": "A gray fence behind a white house with a tan garage hides this frontage. The render looks past two standard brown fronts.",
+      "stage": "harvard-first-pass"
+    },
+    {
+      "id": "0130708",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "a9bf65be9a178f17a2197ec9ff434316c0ffc30162019565b47c2716c146ac99",
+      "yaw": -1.4315187,
+      "photo": "3093b5b5e1c4f8da40410078e8a097680fc5b43dcd0b250b12d2f54fc40d0e7e",
+      "model": "dbe630837b2dc71519b80479b050171179fa24a0af6964365e356cc7ffa0f94a",
+      "finding": "mismatch",
+      "note": "The cropped Bacon end shows one panel garage and a white grille over a planter. The first reconstruction has two garage doors.",
+      "stage": "harvard-first-pass",
+      "recheck": {
+        "model": "72318ed62fbcaab4b9301c66d08f9fe8db401e4f0a122d7c8a0aed5d5d2567c1",
+        "revision": "harvard-1",
+        "note": "The single garage remains at the left edge and the broad white grille at the right has a low planter."
+      }
+    },
+    {
+      "id": "0089325",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 3,
+      "date": "2016-10-04",
+      "source": "a7dd82549dcdc338a3391d4d5eb82544c2dcb2d307e6d249d2c7f673d6c2d9b3",
+      "yaw": -0.3129426,
+      "photo": "16e00c64a1624f38358b8eda7465247955fb1b69e4a5cb139e4cf1236c87f826",
+      "model": "5022b82ee62db7eb20db27d8afd081fb1c55d8c42fab03568dd871579704a26e",
+      "finding": "obscured",
+      "note": "A tree in front of the green fence and the next house dominate the crop. Little of the corner remains visible.",
+      "stage": "harvard-first-pass"
+    },
+    {
+      "id": "0113383",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 3,
+      "date": "2016-09-20",
+      "source": "8d720eb5155fbf4778d867bb4e668854c1cb68d17cbb2b97fafd449ce8bb61ac",
+      "yaw": 1.1760959,
+      "photo": "b7c0144c583dae2a5e638905a7f49c4a84171724c17315fe5e1f9d298ed2a960",
+      "model": "8ff4006f843a230d4af93574944cb71bfd4c7eb9ef6ce7c8b9f7ae341a90ee71",
+      "finding": "obscured",
+      "note": "The camera is centered on the olive corner home with a balcony at 0089325.",
+      "stage": "harvard-first-pass"
+    },
+    {
+      "id": "0130708",
+      "segment": "6773000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 3,
+      "date": "2016-10-04",
+      "source": "64388bd21d3cd83c1801acfc63a3e4f0a99668defcec9aa443ee0c533dc456c7",
+      "yaw": -1.0555068,
+      "photo": "4296f989ab76d16abb5815e477a9fef4e68fbc416b1db89bfc341e9d0f17826d",
+      "model": "4757ed4596719fe707611d62819d141b57271204d4bba0a673457797a2a58bd6",
+      "finding": "mismatch",
+      "note": "The straight view down the slope resolves the left garage and a separate gated entrance with a low planter where the interim model repeats the garage.",
+      "stage": "harvard-first-pass",
+      "recheck": {
+        "model": "94eb6050529f5f2c988d3f9e8dcebe20852a9859b63f40242807fcc0aa23d9df",
+        "revision": "harvard-1",
+        "note": "The Bacon side now has one brown garage and a tall white grille beside it, correcting the second garage in the first pass.",
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "94eb6050529f5f2c988d3f9e8dcebe20852a9859b63f40242807fcc0aa23d9df",
+          "use": "Corner home on residential land use record DAGid_34679_20261208. The checks apply to the main house facing Bacon, excluding the rear structures.",
+          "roof": "White trim caps two levels at 92.98 m, with the Harvard wall following the hill.",
+          "doors": "One panel garage at left with a separate white entry grille and small planter at right.",
+          "windows": "Gray lap siding with two window groups toward Bacon and four openings on Harvard including the two small central lights.",
+          "access": "The driveway runs to Bacon, with shrubs along Harvard. The walking test reached the gate left of the planter and returned."
+        }
+      }
+    },
+    {
+      "id": "0061786",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-09-20",
+      "source": "2c2ae95f3ce3b16bfa25f4cb7cf2ae93342a468bb60347c91adba692fb3f0e7d",
+      "yaw": 1.9326946,
+      "photo": "47a49e27cf8ac25b830922e531c621e1828a1aef35a7eb3a31c7a9962d379451",
+      "model": "0aa768dac0b207d135f77a5dcc308dd4080929bc7232aead46d90e8f5a858143",
+      "finding": "mismatch",
+      "note": "Side under the red eave has a pair of larger upper windows and two short grilled windows above a car. A door incorrectly opens onto Felton.",
+      "recheck": {
+        "model": "f3606bac9c0d88abfac824d1888358a51cb9640bf93b8530208eb3c4db4e70d0",
+        "revision": "harvard-1",
+        "note": "A shallow upper overhang above two short grilles now faces the parked car on Felton."
+      }
+    },
+    {
+      "id": "0051947",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-09-20",
+      "source": "2c2ae95f3ce3b16bfa25f4cb7cf2ae93342a468bb60347c91adba692fb3f0e7d",
+      "yaw": 1.4206661,
+      "photo": "c3104f5d3a39237d082d4188fe89c342657f14cc5263d57a72d877553b79260e",
+      "model": "38e61d4cdb91039c599117d6540a4861c485f3c75900ce96e125cbb29acbbb73",
+      "finding": "obscured",
+      "note": "The side of the corner at 0061786 fills the right half of this view. The fence behind the white car cuts off the target."
+    },
+    {
+      "id": "0063494",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-09-20",
+      "source": "92f14c7660c7b4f50fef748d5e1af93de919e287aabd8bc63df8b1ae4b2cee73",
+      "yaw": -1.4941032,
+      "photo": "0b0854d5df60ecc26e8df85ad6e28a72033f6f28bedcfd07962c472b328405e9",
+      "model": "94bb1954c5a6de74da72295839652afd8204d68faa8bfc0fd07ee7656f19d930",
+      "finding": "obscured",
+      "note": "The return of the tan corner and a tree by a dark car dominate the view up Harvard."
+    },
+    {
+      "id": "0052651",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-09-20",
+      "source": "92f14c7660c7b4f50fef748d5e1af93de919e287aabd8bc63df8b1ae4b2cee73",
+      "yaw": -1.4522833,
+      "photo": "6e0e7fa95906174499e117ccd03473048b10b7fbe181cde91cb53bbc3aa481e4",
+      "model": "fc7678ca7521fd39a4036da573091ea7273c6853db83c0656e4972157d257109",
+      "finding": "obscured",
+      "note": "Looking up Harvard past the intersection, the car and corner occupy most of the image. The upper row is too distant to separate."
+    },
+    {
+      "id": "0089447",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-09-20",
+      "source": "92f14c7660c7b4f50fef748d5e1af93de919e287aabd8bc63df8b1ae4b2cee73",
+      "yaw": -1.3915001,
+      "photo": "914fd74f32616158c5f7431cb9795f70321915bb04464451eefa84bf2920132f",
+      "model": "6af42ed387d966caa1da1e24f7fd4e0e896b7ba09dc3da1a701f9c5cc77b04d9",
+      "finding": "obscured",
+      "note": "The tan projection at the corner conceals the next facade up the slope."
+    },
+    {
+      "id": "0112583",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "ccff8a4f62f44fd2a67b593d57f494b3483531221d66029099b0ead08f748953",
+      "yaw": -1.4652655,
+      "photo": "09f9d923abe9318949d7bd0451616ab5289ccbbe90b6c27863ef99f4292de5d2",
+      "model": "55168737f57defe8248e42a122844f1bee95980f39614044fd63e09c903ac842",
+      "finding": "mismatch",
+      "note": "The red roof edge and tan overhang wrap onto Harvard. The short barred window and entry under the overhang are missing in game.",
+      "recheck": {
+        "model": "005494d17247fd8e488018b71894e844e626009ace3eff6b63fe54ff8bc1a5dc",
+        "revision": "harvard-1",
+        "note": "The side of the tan projection now wraps around the gate with the long red roof edge above it."
+      }
+    },
+    {
+      "id": "0058119",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "2d51e1280d8771418daca3d731ef64cc7f67077ee67a9df69fa7fb3f9fa93dc0",
+      "yaw": 1.4097407,
+      "photo": "82a64de2a138064a6417d0aeefd8a2d6208852b55e017ff339b426ee9d0b9d7a",
+      "model": "1e29544cf34d06123d36106f238e3778d221e55cef6726c357e499323f63efd2",
+      "finding": "obscured",
+      "note": "The side wall and a tree behind a parked car fill the image. The model looks through the gap instead."
+    },
+    {
+      "id": "0133749",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "baee9cab1391e08cea23b5824e7dc51f215547cbaa53f0625137cb985d7ed0d4",
+      "yaw": 1.7335612,
+      "photo": "1023a7c421793e7c631e2de0ec53199f4d1b1c65d0c3d92874eb52d12b6ca637",
+      "model": "2b909cf6df471ca1abde974f39031ce574bb7611b465711670ca1ee11c09d316",
+      "finding": "obscured",
+      "note": "The view terminates at the stop sign and the blank side wall across the intersection."
+    },
+    {
+      "id": "0125665",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "baee9cab1391e08cea23b5824e7dc51f215547cbaa53f0625137cb985d7ed0d4",
+      "yaw": 1.5956528,
+      "photo": "1cc9592ae9e91d70b67f45bca87ff6f41b4d49458345c8230be64f5b3c443010",
+      "model": "7ef5dff2dbe33e0a077952bcf8cab6e343ca41d7239481af7f632fec2af9329f",
+      "finding": "obscured",
+      "note": "The camera faces a car alongside the stop sign below the gray bay at the corner."
+    },
+    {
+      "id": "0095173",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-10-04",
+      "source": "baee9cab1391e08cea23b5824e7dc51f215547cbaa53f0625137cb985d7ed0d4",
+      "yaw": 1.5689665,
+      "photo": "863e2d70d3017ded8a6882dd736c8314ac5821c722964247740baa29d7e6623f",
+      "model": "0d8ca758da6f1eecdaf7362375b1702734b132ce94a5b027713a376e74fde728",
+      "finding": "obscured",
+      "note": "A parked car, a single window and the Felton sign dominate this crop of the corner."
+    },
+    {
+      "id": "0096608",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-09-20",
+      "source": "92f14c7660c7b4f50fef748d5e1af93de919e287aabd8bc63df8b1ae4b2cee73",
+      "yaw": -1.8770739,
+      "photo": "2e090ce79b055d71c3d423f78f780ab4e0753cbcc35362d6256937ca9a2e3a8e",
+      "model": "597b01dc66146b6dbae94d722fc55232d1157ad211fde1cbafd641cbc884fca8",
+      "finding": "obscured",
+      "note": "The tree behind the black car masks the frontage. View across Harvard cannot isolate it."
+    },
+    {
+      "id": "0090080",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 1,
+      "date": "2016-09-20",
+      "source": "dee5da4fa4a676d7cc06de266f43f9215f730a25cf95de13d491d700eafc007d",
+      "yaw": -1.5242645,
+      "photo": "6f7ad6f785045ed093050bf6aca59319ed4593857b978186edf5e32dab4890bb",
+      "model": "c2963ce6cb79abb59f6f477ed8272e856619f2a4a9200994c3feb0833d6be353",
+      "finding": "obscured",
+      "note": "Dense foliage screens the hill above the red and silver cars. No clear view of the entrance."
+    },
+    {
+      "id": "0061786",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "76834162898abb6188275d6cef2c3f7ecfc2d348cf0ced2ff458ec71462d7222",
+      "yaw": 0.2257348,
+      "photo": "6579bcbd175f76213f9e128829bed6757ae9b3900cad1303826fc1d1057d534c",
+      "model": "6015c6ba8a7e0e0705b0a3508f3494f3b29c5ece05860d12a65d834f1cf6893d",
+      "finding": "partial",
+      "note": "Across the intersection the red eave continues above a garage on Harvard. The game corner has a regular horizontal window sequence in the distance."
+    },
+    {
+      "id": "0051947",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-09-20",
+      "source": "0c7f35267222246d813e9cdb57174c078b334e5b3d1545dfbf6f4a3d2585664e",
+      "yaw": 0.8636278,
+      "photo": "35fc4d08b901944a92977bc21152f3c321f63f268d10b9646ec55fef648a6b99",
+      "model": "f4637330eafa57c1710106c1bea607460c726297d5a537afc0e1c55015a9efc3",
+      "finding": "obscured",
+      "note": "The gray corner and a white van are in the foreground. Only a distant view of the far side is available."
+    },
+    {
+      "id": "0112583",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-09-20",
+      "source": "4094e718ecaeeaf522b132161ebef92fd5a09076d7d1f333c0ba54515da19a41",
+      "yaw": -0.748786,
+      "photo": "1bf421710b03f359930289cadbd61c5b2899b256e391540043a3b754935ff09f",
+      "model": "c75addc9a19bfa642b08741b51fffca84fa5290be1c5e8c3091ce1a2a8fcd432",
+      "finding": "obscured",
+      "note": "Looking downhill through the intersection. The tan house is too small beside the distant crossing to resolve."
+    },
+    {
+      "id": "0058119",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "33367c6d13cab02eadceddef50286544cfcc0c95c65c4a4a0e9bdb499cf7150f",
+      "yaw": 1.0096978,
+      "photo": "cade0074e04ae9d0a377609f11b510f9724fd96534bf31266a1dfc1c5bde5cb8",
+      "model": "d8d655cca528c5fa7b582c6f6dede1b6f35acff0d9115823fb241ccf64b298f6",
+      "finding": "obscured",
+      "note": "The tree and blank fence beside the side windows obscure the entrance and most of the building."
+    },
+    {
+      "id": "0133749",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-09-20",
+      "source": "1f13c74cfdee324cb0bca1289eed306248a21f90f20e040e18c01a11da25c24d",
+      "yaw": 1.8471671,
+      "photo": "c62c042db47546e9d8316511710d786a85c9e1949262502fc563509d22f2226c",
+      "model": "8ee937a67bd4b61f93116ad43e6e0aeece7471d16bb1994628ab8e17ebc2a624",
+      "finding": "obscured",
+      "note": "Alternate view across Felton returns to 0061786 and the parked white car."
+    },
+    {
+      "id": "0096608",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 2,
+      "date": "2016-10-04",
+      "source": "ccff8a4f62f44fd2a67b593d57f494b3483531221d66029099b0ead08f748953",
+      "yaw": -2.1259524,
+      "photo": "e211192111bbf259e63da1691f2733ff1df26788ea3474fa8a3bc8c030048ec2",
+      "model": "1ae68275b5dc6c6a4bea77ba9d5ecdba5f1835020a5f0fc2aec39d780281e91c",
+      "finding": "obscured",
+      "note": "The tan corner across Harvard is prominent and the opposite row is too distant to identify a single house."
+    },
+    {
+      "id": "0061786",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 3,
+      "date": "2016-10-04",
+      "source": "9eda0d269e3dde95f4a6cbcd1fa1d829d1833b42d3661a261dfa3a2b91a054d6",
+      "yaw": 0.3311095,
+      "photo": "03e5532038511611827cb0fb63afc0bf967a04de2688cc48597f1f265937e483",
+      "model": "aabf7dc2a9441a5700e81d52706fc72e7607b91b6f319b92afc1b3044298e627",
+      "finding": "mismatch",
+      "note": "The angled view along Felton shows the wide garage below a shallow red-edged projection facing Harvard. The original building has ordinary ground-floor windows.",
+      "recheck": {
+        "model": "dabdcadf10cd6f944747052f23e5bf1b5423f4314a2e8076a5f7441a85a02263",
+        "revision": "harvard-1",
+        "note": "A garage and gate now face Harvard. This distant angle does not resolve the full entry treatment or the rear wing."
+      }
+    },
+    {
+      "id": "0112583",
+      "segment": "6772000",
+      "baseline": "e46fdcc6ac6fc3ef69253793e26e1ea466411436",
+      "angle": 3,
+      "date": "2016-09-20",
+      "source": "742ab959311da3355c21e79bf7193de5ff6d047f2d2a3b227113901e72a85024",
+      "yaw": -0.6958655,
+      "photo": "d00c0150e33520275e895e2021cf35b8981cf5b3a738aa0189b8425e75c49fc0",
+      "model": "9be16cf5f2fab83c38da96ae1b028e56932dafcfe8d5a54ea8ed2611cfdc3aab",
+      "finding": "obscured",
+      "note": "The yellow and red house by the white fence in the foreground is on a different corner."
     }
   ]
 }

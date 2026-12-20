@@ -14,6 +14,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   t.after(() => server.close())
   const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { harvardHome, harvardDrives } = await server.ssrLoadModule('/src/harvardHomes.ts')
   const { brookdaleHome } = await server.ssrLoadModule('/src/brookdaleHomes.ts')
   const { westernFronts } = await server.ssrLoadModule('/src/westernFronts.ts')
   const { bayviewFronts } = await server.ssrLoadModule('/src/bayviewFronts.ts')
@@ -28,7 +29,31 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
+  const harvard = [
+    ['-9_28', '0061786', 107.98],
+    ['-9_28', '0112583', 107.99],
+    ['-9_28', '0089325', 107.58],
+    ['-9_29', '0113383', 103.98],
+    ['-9_29', '0120565', 103.18],
+    ['-9_29', '0139443', 102.16],
+    ['-9_29', '0137040', 101.17],
+    ['-9_29', '0137507', 99.83],
+    ['-9_29', '0128452', 98.82],
+    ['-9_29', '0059860', 97.59],
+    ['-9_29', '0070133', 96.97],
+    ['-9_29', '0130708', 92.98],
+  ]
+  const aprons = []
+  for (const tile of ['-9_28', '-9_29'])
+    harvardDrives(read(tile).b, (at, curb, width, cut) => {
+      const distance = Math.hypot(at[0] - curb[0], at[1] - curb[1])
+      assert.ok(distance > 2 && distance < 9 && width >= 3)
+      aprons.push({ curb, cut })
+    })
+  assert.equal(aprons.length, harvard.length)
+  assert.deepEqual(aprons.filter((a) => a.cut).map((a) => a.curb), [[-2074.03, 7363]])
   for (const [tile, id, top] of [
+    ...harvard,
     ['1_30', '0002322', 12.52],
     ['-35_2', '0113108', 33.83],
     ['-35_2', '0112977', 33.65],
@@ -108,7 +133,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     for (const near of [false, true]) {
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
-        brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
+        harvardHome(b, item, near) ?? brookdaleHome(b, item, near) ?? mansellHome(b, item, near) ??
         miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
         missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, []) ?? westernFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)

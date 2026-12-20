@@ -1,3 +1,4 @@
+import { exterior, streetCheck } from './streetEvidence'
 import report from '../docs/visual-audit.json'
 
 // Inspection notes describe one captured pair. They must never set the
@@ -11,6 +12,7 @@ for (const entry of report.entries) {
 }
 
 export const inspected = new Set([...records.keys()].filter((key) => key !== 'unity'))
+export const verifiedStreet = new Set([...inspected].filter((id) => records.get(id)!.some(streetCheck)))
 export const revisited = new Set([...inspected].filter((id) => records.get(id)!.some((r) => r.recheck)))
 // Group by footprint, so a second angle can resolve an obstruction without
 // double-counting a house or erasing a difference in another view.
@@ -44,6 +46,17 @@ export function showComparison(target: HTMLElement, id: string, angle?: string) 
       const follow = document.createElement('p')
       follow.textContent = 'Rechecked · ' + r.recheck.revision + ' — ' + r.recheck.note
       target.append(follow)
+      const evidence = streetCheck(r)
+      if (evidence) {
+        const title = document.createElement('strong')
+        title.textContent = 'Street exterior verified · ' + evidence.inspected
+        target.append(title)
+        for (const key of Object.keys(exterior) as (keyof typeof exterior)[]) {
+          const detail = document.createElement('p')
+          detail.textContent = exterior[key] + ' · ' + evidence[key]
+          target.append(detail)
+        }
+      }
     }
   }
 }
