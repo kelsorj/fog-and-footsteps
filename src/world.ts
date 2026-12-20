@@ -164,6 +164,7 @@ import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
+import { escoltaSouth, escoltaSouthSite } from './escoltaSouth'
 import { escoltaCuts, escoltaHome, escoltaSite } from './escolta'
 import { forestWest } from './forestWest'
 import { forestHome, forestSite } from './forestView'
@@ -665,6 +666,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        escoltaSouth(batch, item, near, near && escoltaSouthSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         escoltaHome(batch, item, near, near && escoltaSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         forestWest(batch, item, near, near && id === '0057922' ? { walker: world, colliders: entry.colliders } : undefined) ??
         forestHome(batch, item, near, near && forestSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??

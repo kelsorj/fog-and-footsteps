@@ -82,3 +82,51 @@ test('Escolta recessed openings, stair headroom and picket return agree at both 
     assert.deepEqual(...profiles)
   }
 })
+
+test('South Escolta follows the bend with separate garage walls and four usable flights', async t => {
+  const { server, Batch, contains, Wall, terrain, point } = await setup(t)
+  const { escoltaSouthSite, escoltaSouth } = await server.ssrLoadModule('/src/escoltaSouth.ts')
+  const lots = read('-32_19').b.filter(lot => escoltaSouthSite(lot.id))
+  assert.equal(lots.length, 9)
+  const garages = {
+    '0072573': [0, 1.91, 7.87], '0057785': [0, 2.22, 4.35],
+    '0094120': [0, 1.76, 4.81], '0077234': [11, 1.72, 7.47],
+    '0083627': [1, 1.65, 8.82], '0078050': [2, 1.61, 9.97], '0068478': [0, 1.65, 10.73],
+  }
+  const steps = {
+    '0057785': [0, 9.28, 0, 36.81], '0088676': [0, 4.47, -1.97, 37.86],
+    '0094120': [2, 5.59, -6.07, 38.68], '0102888': [4, 5.89, 0.71, 38.19],
+  }
+  for (const raw of lots) {
+    const { id, p } = raw
+    const geometry = []
+    for (const near of [false, true]) {
+      const b = new Batch(terrain, {})
+      const access = { walker: { box: (...args) => args }, colliders: [] }
+      const wall = e => new Wall(b, ...p[e], ...p[e + 1])
+      assert.equal(escoltaSouth(b, { ...raw, p: p.slice(1) }, near), undefined, id)
+      const parts = escoltaSouth(b, { ...raw }, near, near ? access : undefined)
+      assert.ok(parts?.length && parts.every(q => q.top > q.base && q.p.flat().every(Number.isFinite)), id)
+      geometry.push(parts)
+      const solid = (q, h) => parts.some(part => part.base <= h && h < part.top && contains(part.p, ...q))
+      if (garages[id]) {
+        const [e, u, length] = garages[id]
+        const w = wall(e)
+        for (let d = 0.11; d < length; d += 0.2) {
+          const q = point(w, u, d)
+          assert.ok(!solid(q, terrain.at(...q) + 1), id + ' closed driveway')
+        }
+        assert.ok(solid(point(w, u, -0.18), raw.base + 1), id)
+      }
+      assert.equal(access.colliders.length, near && steps[id] ? 2 : 0, id)
+      if (steps[id]) {
+        const [e, u, d, h] = steps[id]
+        const at = k => id === '0102888' ? point(wall(e), u - k, d) : point(wall(e), u, d + k)
+        assert.ok(!solid(at(0.53), h + 1.83), id + ' low headroom')
+        assert.ok(solid(at(-0.12), h + 0.8), id + ' missing wall')
+        if (near) assert.ok(Math.abs(access.colliders[0][1] + 0.1 - h) < 0.001)
+      }
+    }
+    assert.deepEqual(...geometry)
+  }
+})

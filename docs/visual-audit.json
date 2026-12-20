@@ -25903,7 +25903,29 @@
       "photo": "619b3adc8248dada6bcb22f0f4524ca001d6e4b3069bb1b426a4de36e0516f9d",
       "model": "4a6f701e5ae9442695af4ec7c366c609a42b7d7c6b248e3f117c5d08b83edf36",
       "finding": "partial",
-      "note": "White and red cars hide the garage doors beneath a pair of gables."
+      "note": "White and red cars hide the garage doors beneath a pair of gables.",
+      "recheck": {
+        "revision": "escolta-south",
+        "model": "5df2e037b301e9168c52659f60f2fdb1f4d010732a3733945a2be28cfedb5695",
+        "note": "The left garage, brown shutters, stack and projecting gable now line up with the shared apron. A large tree and parked car prevent checking the complete ground floor and the forward window.",
+        "registration": {
+          "x": -7848.38,
+          "z": 4854.72,
+          "yaw": 2.3009931,
+          "recordedX": -7850.34,
+          "recordedZ": 4847.08,
+          "source": "73603aa43ab38fd5aab7aeef9543269b4159658a0c63ef3b7354502c893ecc1e"
+        },
+        "alignedBaseline": {
+          "baseline": "d45e33ba413686cf165fee45d407f912541e11f7",
+          "source": "73603aa43ab38fd5aab7aeef9543269b4159658a0c63ef3b7354502c893ecc1e",
+          "date": "2016-09-14",
+          "photo": "89d376e9dd04313b9a70df548c2c3dae65d87e4a65c9bbc776268a10a4889bfc",
+          "model": "f8321cb6890bae9f763b0d2fbe00f8d80a161c125cfc1efe2b0a0c3196cc86f3",
+          "yaw": 2.3009931,
+          "note": "Square windows and a sidewalk-level door fill the two parts of the cream shuttered house beside the red car."
+        }
+      }
     },
     {
       "id": "0078050",
@@ -25916,7 +25938,29 @@
       "photo": "b83ab471aa7ecf837a721963069cf33741814cf7a0a56abf8027cac51e63ce34",
       "model": "5623ed12fc605a2a548c0ba29d4e5791860487677b23cc25343e6db44ca775db",
       "finding": "partial",
-      "note": "Pole and a leafy tree split the distant houses. Confirm which peaked bay is selected."
+      "note": "Pole and a leafy tree split the distant houses. Confirm which peaked bay is selected.",
+      "recheck": {
+        "revision": "escolta-south",
+        "model": "84bd7b79bf4cb43599bcd683dc19c63954024dea99c3f561baf4757d7a75e02b",
+        "note": "I added paired peaks, dark trim, vent slats, a recessed right garage and foundation shrubs. The player can approach the door. The car, hedge and pole obscure the lower wall and the placement of the entry remains uncertain.",
+        "registration": {
+          "x": -7848.38,
+          "z": 4854.72,
+          "yaw": 2.7669123,
+          "recordedX": -7850.34,
+          "recordedZ": 4847.08,
+          "source": "73603aa43ab38fd5aab7aeef9543269b4159658a0c63ef3b7354502c893ecc1e"
+        },
+        "alignedBaseline": {
+          "baseline": "d45e33ba413686cf165fee45d407f912541e11f7",
+          "source": "73603aa43ab38fd5aab7aeef9543269b4159658a0c63ef3b7354502c893ecc1e",
+          "date": "2016-09-14",
+          "photo": "dc996fcfdf48e4bd2b71faeeea6d9c95b81c0e1ad6bd9fc743324e2ed0338026",
+          "model": "5932bcb041e284e3ec0998ade8d55a4c9af6008e040fcbbc652495276a71a0e3",
+          "yaw": 2.7669123,
+          "note": "A plain ochre block has a flat roof and two identical levels. The return to the shared drive is hard to distinguish."
+        }
+      }
     },
     {
       "id": "0053175",
@@ -25977,7 +26021,29 @@
       "photo": "0e72468c53860ca5c5cc21db8e65209fe5114901430cb2977b5054371ba2978c",
       "model": "36891d21c2854232f618c1aa9eae5392ad69bd974f2520556e03f5e87a290d7b",
       "finding": "mismatch",
-      "note": "Gabled projection above a gridded garage and a white rail missing on a flat ochre model."
+      "note": "Gabled projection above a gridded garage and a white rail missing on a flat ochre model.",
+      "recheck": {
+        "revision": "escolta-south",
+        "model": "7ec82e094b7f9c36c7712cedec128e6a5d79ac6101db008ff50631f6e9402137",
+        "note": "The green garage now sits behind the garden beside the taller beige gable. I restored the small vent, upper light, chimney and high rear roof. Foliage hides most of the lower wing and personal entrance.",
+        "registration": {
+          "x": -7875.18,
+          "z": 4834.8,
+          "yaw": 1.9672717,
+          "recordedX": -7865.71,
+          "recordedZ": 4839.69,
+          "source": "3a06276703af646398ca36fdca7f5a8d0b4a7fc791e4a8d03e789697b82d99b3"
+        },
+        "alignedBaseline": {
+          "baseline": "d45e33ba413686cf165fee45d407f912541e11f7",
+          "source": "3a06276703af646398ca36fdca7f5a8d0b4a7fc791e4a8d03e789697b82d99b3",
+          "date": "2016-09-14",
+          "photo": "8e30c6ac917dcaa030a60edd97d6a932763ed754edc180283de3d9e9a348b965",
+          "model": "dcecae284148e3cbc68372f3b471f7da3e91c66226c5d7765925fff67a5ec302",
+          "yaw": 1.9672717,
+          "note": "A white box with a blue entry replaces the green gabled end of a shared driveway."
+        }
+      }
     },
     {
       "id": "0094120",
@@ -26090,7 +26156,29 @@
       "photo": "4dd3b4611adcede47768e9b71d37d541b2309dff7ad3cafdae7a1b434cb31335",
       "model": "f792f3d40e4d4c5c470cbe1342a48ca7af85d7912c6871ba1761212999871249",
       "finding": "mismatch",
-      "note": "Small railed upper window over a blue glazed garage replaced by an ordinary door and window."
+      "note": "Small railed upper window over a blue glazed garage replaced by an ordinary door and window.",
+      "recheck": {
+        "revision": "escolta-south",
+        "model": "da23cd44d8154954f647fa136b78fe5fabf1b43d60cf6c5707cf744e589c13e4",
+        "note": "The upper lights wrap a white gabled bay on a brick base and there is a brick divider beside the blue garage. The stairs rise to 37.87 m. The tree obscures the landing and part of the front glazing.",
+        "registration": {
+          "x": -7900.57,
+          "z": 4811.17,
+          "yaw": 1.7076103,
+          "recordedX": -7890.04,
+          "recordedZ": 4813.32,
+          "source": "c671b2a634a71a2c30c3ba2e35eb192c8e06789a4efe9c129f1a2a42b303f7ca"
+        },
+        "alignedBaseline": {
+          "baseline": "d45e33ba413686cf165fee45d407f912541e11f7",
+          "source": "c671b2a634a71a2c30c3ba2e35eb192c8e06789a4efe9c129f1a2a42b303f7ca",
+          "date": "2016-09-14",
+          "photo": "e9cd23e9f39d877a37bb13efec7a63673c408a5102a1e0661bddf656128f0444",
+          "model": "cc1d7237b305cd06d3c237ba9bef697d360c330290b48f4ea16bac2c99dbc970",
+          "yaw": 1.7076103,
+          "note": "The projecting corner is a dark green block. The foot of the flight, brick base and dividing wall are absent."
+        }
+      }
     },
     {
       "id": "0093805",
@@ -26213,7 +26301,38 @@
       "photo": "18d7cf8f204a17e988422d773e06b315cd5b97bd60895f8b7aeabe7b15b59b4c",
       "model": "f6d7dc4f9d33dae89d8cf890d8f42441fa01d63a0cb3a372cb062ed3308b67e7",
       "finding": "mismatch",
-      "note": "Narrow balcony, gridded garage and fence missing from the long row of dark windows."
+      "note": "Narrow balcony, gridded garage and fence missing from the long row of dark windows.",
+      "recheck": {
+        "revision": "escolta-south",
+        "model": "f17b766a090a54d96123c2fc773921ea2d4b72a241d1eff32433a6dfb7bf3370",
+        "note": "The alternate side view resolves four pairs of brown shutters above the board fence. The corrected corner has the pale upper cladding and a shallow railed balcony directly over the drive.",
+        "registration": {
+          "x": -7942.13,
+          "z": 4805.8,
+          "yaw": 1.3329063,
+          "recordedX": -7930.65,
+          "recordedZ": 4806.08,
+          "source": "e1fe603c7f6fc1cacd0a6047524c450db251cf446054d45a9fc826b166dc975a"
+        },
+        "alignedBaseline": {
+          "baseline": "d45e33ba413686cf165fee45d407f912541e11f7",
+          "source": "e1fe603c7f6fc1cacd0a6047524c450db251cf446054d45a9fc826b166dc975a",
+          "date": "2016-09-14",
+          "photo": "88802b7f548ffa1f8289bc605e9d92fb0a30274bf7c6cde43b9fc79c258dc016",
+          "model": "08f049af5546ce646830289455864ee1867971d215bd3c6fcb361f32da82159b",
+          "yaw": 1.3329063,
+          "note": "Repeated ground doors on two walls replace a garage and enclosed yard. The long side has no shutters or gabled end."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "f17b766a090a54d96123c2fc773921ea2d4b72a241d1eff32433a6dfb7bf3370",
+          "use": "Residential DAGid_136235_20261208 matches the shuttered corner house with a fenced side and private driveway.",
+          "roof": "Two storeys with a short vented gable over the far end of the long wall, a flat section at the garage and a higher return.",
+          "doors": "The divided reddish brown garage faces northwest under the small white railing. The adjacent wall has no entrance through the fenced yard.",
+          "windows": "Four shuttered upper openings follow the long elevation. A narrower divided light sits above the garage behind the railing.",
+          "access": "The northwest approach ends 0.33 m before the garage. A second walk stops at the board fence and both return to the street."
+        }
+      }
     },
     {
       "id": "0094671",
@@ -313042,6 +313161,128 @@
           "recordedX": -7875.44,
           "recordedZ": 4833.64,
           "source": "3585db21dcca8e5add3c0cbbfc3d7d63cfe2119fc4a50db7358a319f485516af"
+        }
+      }
+    },
+    {
+      "id": "0057785",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "d45e33ba413686cf165fee45d407f912541e11f7",
+      "source": "c671b2a634a71a2c30c3ba2e35eb192c8e06789a4efe9c129f1a2a42b303f7ca",
+      "date": "2016-09-14",
+      "photo": "6f9ab00697d44fb9da4042e6eb1a8025181d21715ade59567368d0662beb7b7e",
+      "model": "fa14eac38869d98a83879c7efcda0c8493f25aaefaccebb86de46374af5605ad",
+      "yaw": 2.4789978,
+      "note": "Two tiers of repeated windows and a blue pedestrian door fill the space occupied by a panelled garage and shallow balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-south",
+        "model": "c6ae4e8a8d6438485961ac92a46f40c5b09756bb138414776899a269789ab31d",
+        "note": "The blue door grid, small matching rail, chimney, iron frontage and red steps now follow the photo pair. Both approaches and the fence stop work. A tree conceals the exact position of the right doorway.",
+        "registration": {
+          "x": -7900.57,
+          "z": 4811.17,
+          "yaw": 2.4789978,
+          "recordedX": -7890.04,
+          "recordedZ": 4813.32,
+          "source": "c671b2a634a71a2c30c3ba2e35eb192c8e06789a4efe9c129f1a2a42b303f7ca"
+        }
+      }
+    },
+    {
+      "id": "0102888",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "d45e33ba413686cf165fee45d407f912541e11f7",
+      "source": "3cff509a322b2d0f1ad128254f3db3d5977fc4b7eb84a696e6a7e1e433e21b02",
+      "date": "2016-09-14",
+      "photo": "8d0a4986b530078594891022d37081719084febbbc26cf6421cc9d014a5251a3",
+      "model": "f76b8c2de1151a189996b5974ac2f2e73496255308b760c61855a6f9cb356fb9",
+      "yaw": 2.7897263,
+      "note": "A dark two-storey block with an entrance on the sidewalk stands in place of the raised grey house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-south",
+        "model": "f8d38a2882f4b4c5b37888cc04bec228df02df004e9962db19a9e9ddb4189a17",
+        "note": "The aligned view shows the red door between grey walls beneath a white cornice. The stairs rise across the face to a guarded landing and flowering shrubs occupy the right corner.",
+        "registration": {
+          "x": -7883.04,
+          "z": 4824.6,
+          "yaw": 2.7897263,
+          "recordedX": -7874.14,
+          "recordedZ": 4829.35,
+          "source": "3cff509a322b2d0f1ad128254f3db3d5977fc4b7eb84a696e6a7e1e433e21b02"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "f8d38a2882f4b4c5b37888cc04bec228df02df004e9962db19a9e9ddb4189a17",
+          "use": "Residential DAGid_136236_20261208 fits the raised house between the brick corner and paired gables.",
+          "roof": "The principal floor stands above a high closed base. Two grey hipped roof sections meet over the recessed entry, with a stack on the left.",
+          "doors": "The red door with a small transom and pale surround sits high at the right end of the long wall, facing the street above a brick stair.",
+          "windows": "A three-part window and a small round vent are left of the door. The short projecting wing has a separate divided window.",
+          "access": "The walk up the crosswise stair gained 1.78 m and stopped at the guard on the 38.20 m landing. Returning down the steps restored the starting height."
+        }
+      }
+    },
+    {
+      "id": "0094120",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "d45e33ba413686cf165fee45d407f912541e11f7",
+      "source": "3a06276703af646398ca36fdca7f5a8d0b4a7fc791e4a8d03e789697b82d99b3",
+      "date": "2016-09-14",
+      "photo": "a5eeecc9ec835c120000bedcc3b5559b4d91953c03cd7e3adb222cec33149cda",
+      "model": "b4e8b3ad16e2abd5c8efa555f9ccded67dc41dd88006d237356ffcd6c6d753e8",
+      "yaw": 2.8166532,
+      "note": "The garage bay appears as square windows on both floors. There is no grille, chimney, gable or side access.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-south",
+        "model": "146a8e62e13952cbd0237000eb45481217164aae6d333be5eb7df7bac737b8c6",
+        "note": "Both peaks, the pale divided garage, small white balcony and large chimney are in place. A second view from the right located the narrow red stairs between the houses. The tree still shades the forward room.",
+        "registration": {
+          "x": -7875.18,
+          "z": 4834.8,
+          "yaw": 2.8166532,
+          "recordedX": -7865.71,
+          "recordedZ": 4839.69,
+          "source": "3a06276703af646398ca36fdca7f5a8d0b4a7fc791e4a8d03e789697b82d99b3"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "146a8e62e13952cbd0237000eb45481217164aae6d333be5eb7df7bac737b8c6",
+          "use": "Residential DAGid_136237_20261208 agrees with the single driveway beside the green house and a separate side approach.",
+          "roof": "The garage gable is behind and to the left of a deeper gable with a central chimney. Both peaks rise above light horizontal cladding.",
+          "doors": "The pale garage grid has dark upper lights below the balcony. The right passage leads back to the raised entrance.",
+          "windows": "One tall window sits behind the white rail, and the projecting room has windows flanking the chimney plus a return light.",
+          "access": "The garage and right flight are both reachable. The side route gained 2.26 m to the 38.69 m landing and returned to the approach."
+        }
+      }
+    },
+    {
+      "id": "0083627",
+      "segment": "5246000",
+      "angle": 4,
+      "baseline": "d45e33ba413686cf165fee45d407f912541e11f7",
+      "source": "a2c22a514d2decd8d6f2f5342d22604703f0fe64b056eb87d124346995bed9a0",
+      "date": "2016-09-14",
+      "photo": "f20047cf540f8a7375818bbfc9815b0a1151eceff8fb1f20fe8ac8baf9d630c7",
+      "model": "ec16130e9f16c124fe0296d065d9206e6d70b2f8512bd81944f33a675e748785",
+      "yaw": 3.0406707,
+      "note": "Generic brown openings replace a pale shuttered window and garage. The projecting low tiled roof is missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escolta-south",
+        "model": "b2cf32b4af41acd8afbbac22c509ea02b1afb275231a396aec96abc941907598",
+        "note": "The light room now has a low gable and a divided window, and the driveway leads to the white bay beside the ochre house. Cars overlap the lower panels and the hedge hides the steps.",
+        "registration": {
+          "x": -7855.3,
+          "z": 4852.8,
+          "yaw": 3.0406707,
+          "recordedX": -7858.66,
+          "recordedZ": 4847.77,
+          "source": "a2c22a514d2decd8d6f2f5342d22604703f0fe64b056eb87d124346995bed9a0"
         }
       }
     }
