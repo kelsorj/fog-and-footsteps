@@ -938,11 +938,26 @@ async function checkAvenueSteps(page) {
 }
 
 async function checkHouseSteps(page) {
+  const forecourt = await page.evaluate(async () => {
+    const { walker, world } = demo
+    const dx = 10.47 / Math.hypot(10.47, 10.04), dz = 10.04 / Math.hypot(10.47, 10.04)
+    const x = 341.74 + dx * 5.2 - dz * 1.5, z = 6236.08 + dz * 5.2 + dx * 1.5
+    await world.arrive(x, z, true)
+    walker.spawn(x, z)
+    const distance = () => (walker.position.x - x) * dz - (walker.position.z - z) * dx
+    for (let j = 0; j < 150; j++) walker.tick(dz, -dx, 4)
+    const recess = distance()
+    for (let j = 0; j < 150 && distance() > 0.05; j++) walker.tick(-dz, dx, 4)
+    return { recess, out: distance() }
+  })
+  assert.ok(forecourt.recess > 7.25 && forecourt.recess < 8 && Math.abs(forecourt.out) < 0.2, JSON.stringify(forecourt))
   const routes = await page.evaluate(async () => {
     const { walker, world } = demo
     const routes = []
     for (const [x, z, vx, vz, u, v, ux, uz, travel, floor] of [
       [-3253.4, 4344.96, 6.09, 0.48, 4.3, 3.9, 0, -1, 3.2, 109.2],
+      // The Bayview church steps run along the recessed right side of the facade.
+      [355.01, 6299.17, -4.73, -4.52, 6.25, 1.43, -1, 0, 5.25, 21.68],
       // Cesar Chavez church and three separate workshop entrances on Potrero.
       [-1991.49, 4628.28, 11.94, 0.9, 5.99, 2.98, 0, -1, 2.36, 29.61],
       ...[1.61, 9.06, 15.24].map(u => [-327.17, 3271.49, -1.41, 16.18, u, 4, 0, -1, 3.38, 22.86]),
@@ -990,5 +1005,5 @@ async function checkHouseSteps(page) {
     else assert.ok(r.climb > 2.25 && r.climb < 2.95, JSON.stringify(r))
     assert.ok(Math.abs(r.out) < 0.2 && Math.abs(r.drop) < 0.18, JSON.stringify(r))
   }
-  console.log(`Both directions of ${routes.length} Mission, Clipper, Jersey, Milton, Bosworth, Irving and 21st stair flights passed.`)
+  console.log(`Both directions of ${routes.length} Bayview, Mission, Clipper, Jersey, Milton, Bosworth, Irving and 21st stair flights passed.`)
 }

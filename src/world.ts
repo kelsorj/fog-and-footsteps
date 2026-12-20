@@ -7,6 +7,7 @@ import { griffithGround } from './griffith'
 import { bayEntrance, bayFacade, type BayCatalog, type BayRecord } from './bayGarage'
 import { zephyr } from './zephyr'
 import { streetFronts } from './streetFronts'
+import { bayviewFronts } from './bayviewFronts'
 import { missionFronts } from './missionFronts'
 import { noeFronts } from './noeFronts'
 import { southernFronts } from './southernFronts'
@@ -626,6 +627,8 @@ function architecture(
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
         streetFronts(batch, item, near) ??
+        bayviewFronts(batch, item, near, entry.owned,
+          near && id === '0007576' ? { walker: world, colliders: entry.colliders } : undefined) ??
         missionFronts(batch, item, near, entry.owned,
           near && (id === '0014689' || id === '0010926') ? { walker: world, colliders: entry.colliders } : undefined) ??
         noeFronts(batch, item, near, entry.owned,
@@ -1318,6 +1321,8 @@ export class CityWorld {
                 santiagoTree(key, x, z) &&
                 !balboaPlanter(x, z) &&
                 riveraTree(x, z) &&
+                // Clear the driveway and the pair of tiled bays at 0038305.
+                !(x === 329.9 && z === 6359.1) &&
                 // The sidewalk opens in front of the Clipper steps above the tree row.
                 !(x === -3250.9 && z === 4350.1) &&
                 // University Street has a clipped hedge along the end wall of 0129138.

@@ -296172,7 +296172,12 @@
       "photo": "67f87a511df86b91c7b0cf98beda641bbe603431dd8fb602ffface43ca97b412",
       "model": "44b15db8208c478675cb84add3a2a1f80a1de784f60050af3be002d5b4217b3c",
       "finding": "mismatch",
-      "note": "The twin tiled bay caps and brick lower level with garage disappear into a low plain frontage."
+      "note": "The twin tiled bay caps and brick lower level with garage disappear into a low plain frontage.",
+      "recheck": {
+        "model": "4404c71a2d45cb767c1245ab543baa4e379207b6738671b9e484908dc3104c6a",
+        "revision": "bayview-fronts",
+        "note": "Both projecting groups of windows, tile caps, brick base, grille and garage are visible. Brick courses and entry details are approximate and the house is offset."
+      }
     },
     {
       "id": "0015002",
@@ -296237,7 +296242,12 @@
       "photo": "e976e3b9f1a20663533307b2c930953421be1df5ef1cf7d314819f3a3097bbe8",
       "model": "9c86e8452a43fd5890873c03c3ec96190ef5a107d72341a074e9638e2b420cb2",
       "finding": "mismatch",
-      "note": "Saint Paul Tabernacle has an exterior stair, high solid wall, cross and lettering where the model has two rows of square windows."
+      "note": "Saint Paul Tabernacle has an exterior stair, high solid wall, cross and lettering where the model has two rows of square windows.",
+      "recheck": {
+        "model": "85511f43255397c94d89902e0a92a0664b9137e1bbf48e46b1efdb6a62c67bd2",
+        "revision": "bayview-fronts",
+        "note": "The tall right wall, lettering and cross are visible above a lateral stair and landing. The metal gate is missing and the left tree and canopy differ."
+      }
     },
     {
       "id": "0004629",
@@ -296510,7 +296520,12 @@
       "photo": "1c10c930889ed47ab5e7c6bc1fba17639f4189195ae45224771a4d6c43e07f31",
       "model": "4dd931cf7f9778573a4c0e25748dcc9398c3c11749b4f33bad36f66becdd75b6",
       "finding": "mismatch",
-      "note": "Four Mile Cleaners has a sloped canopy with lettering and a brick display base. The game has a dark strip beside tall house windows."
+      "note": "Four Mile Cleaners has a sloped canopy with lettering and a brick display base. The game has a dark strip beside tall house windows.",
+      "recheck": {
+        "model": "3cf3cd6cbd4234ba5c6c3ccf2097d1cd2bc3a2168546d4ce6417780b335397ea",
+        "revision": "bayview-fronts",
+        "note": "The orange bays, sloping canopy, brick base and sign now appear. The photo cuts off part of the shop. The blade sign, display contents and sidewalk hydrant are absent."
+      }
     },
     {
       "id": "0000745",
@@ -296523,7 +296538,12 @@
       "photo": "15d472eef69eab0f6707cd9a7e4b356be490d1a99128718f13004f8df0ab7be0",
       "model": "f016f279de8d10d669bee3bdca04d543baa89b9a2ffb76907d363b64a3294c0b",
       "finding": "mismatch",
-      "note": "City College has a cylindrical stair tower, deep sheltered forecourt and upper cutout. The model closes this with a flat two-story window grid."
+      "note": "City College has a cylindrical stair tower, deep sheltered forecourt and upper cutout. The model closes this with a flat two-story window grid.",
+      "recheck": {
+        "model": "f78994ef74c5e66286a2a3e97223a45066ce3b73d5afa57fa7a6da2a0091d467",
+        "revision": "bayview-fronts",
+        "note": "The stair cylinder, lettering, deep covered entrance and cutout now appear. The gallery, apron, handrails and flagpole still differ."
+      }
     },
     {
       "id": "0003768",
@@ -296757,7 +296777,12 @@
       "photo": "f1935b93c29836f7f35e62e30173f300ba660381f99e5cc74d1a229ff55bda38",
       "model": "0e5806f0021ff9b13dc71ac8626c079bfbe30a83f94d2ae1056650588940de7d",
       "finding": "mismatch",
-      "note": "A blue gable with two garage bays at the end of the row appears as a flat brown block with four windows."
+      "note": "A blue gable with two garage bays at the end of the row appears as a flat brown block with four windows.",
+      "recheck": {
+        "model": "d360628341c79c38bcbd202689d5789c5f16862e568a356fc4fc2b5fceec1e84",
+        "revision": "bayview-fronts",
+        "note": "The blue gable, upper window and garage pair are visible at the end of the row. The adjacent red fencing is missing and the driveway differs."
+      }
     },
     {
       "id": "0081079",

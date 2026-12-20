@@ -54,7 +54,7 @@ A comparison records what could be seen. It does not certify that a model is acc
 | West of Twin Peaks | 13,757 | 13,757 | 100.00% | 0 | 766 | 431 | 335 | 221 | 12,770 |
 | Western Addition | 1,161 | 1,161 | 100.00% | 0 | 89 | 68 | 21 | 2 | 1,070 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 3,243 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,197 distinct buildings. They do not increase the coverage count.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 3,243 that also have [street comparisons](visual-audit.json). Follow-up checks cover 3,202 distinct buildings. They do not increase the coverage count.
 
 ## Automated roof screening
 

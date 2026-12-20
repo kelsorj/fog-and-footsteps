@@ -12,8 +12,9 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     optimizeDeps: { noDiscovery: true },
   })
   t.after(() => server.close())
-  const { Batch, Elevation, Wall } = await server.ssrLoadModule('/src/geometry.ts')
+  const { Batch, Elevation, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
   const { streetFronts } = await server.ssrLoadModule('/src/streetFronts.ts')
+  const { bayviewFronts } = await server.ssrLoadModule('/src/bayviewFronts.ts')
   const { missionFronts } = await server.ssrLoadModule('/src/missionFronts.ts')
   const { noeFronts } = await server.ssrLoadModule('/src/noeFronts.ts')
   const { southernFronts } = await server.ssrLoadModule('/src/southernFronts.ts')
@@ -55,6 +56,11 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     ['-12_24', '0148473', 64.92],
     ['-12_24', '0144689', 64.22],
     ['-12_24', '0143485', 64.77],
+    ['1_24', '0000745', 31.92],
+    ['1_25', '0007576', 29.32],
+    ['1_25', '0038305', 35.06],
+    ['-2_31', '0150248', 42.61],
+    ['1_28', '0035489', 15.97],
     ['-8_18', '0014689', 47.25],
     ['-4_15', '0000320', 24.63],
     ['-7_17', '0006904', 33.78],
@@ -77,7 +83,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
       const b = new Batch(terrain, {})
       const build = (item) => streetFronts(b, item, near) ?? southernFronts(b, item, near, []) ??
         mansellHome(b, item, near) ?? miltonHome(b, item, near) ?? noeFronts(b, item, near, []) ??
-        missionFronts(b, item, near, [])
+        missionFronts(b, item, near, []) ?? bayviewFronts(b, item, near, [])
       assert.equal(build({ ...lot, p: lot.p.slice(0, -1) }), undefined)
       assert.equal(build({ ...lot, p: [[0, 0], ...lot.p.slice(1)] }), undefined)
       const sections = build(lot)
@@ -103,6 +109,24 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
       if (id === '0114823') {
         check(3, 2, 0.4, 108.27)
         check(3, 3, 3, 112.61)
+      }
+      if (id === '0000745') {
+        check(25, 1, 1.49, 31.92)
+        check(25, 5, 3, 29.2)
+        check(25, 10, 11, 25.36)
+        // The overhead classroom must not enclose the forecourt below it.
+        const at = new Wall(b, ...lot.p[25], ...lot.p[26])
+        const [x, , z] = at.pt(5, 19, -3)
+        assert.ok(!sections.some(part => part.base <= 19 && part.top > 19 && contains(part.p, x, z)))
+      }
+      if (id === '0007576') {
+        check(7, 2, 1, 25.1)
+        check(7, 9.5, 11, 29.32)
+      }
+      if (id === '0038305') check(0, 2.37, -0.4, 33.83)
+      if (id === '0150248') {
+        check(1, 3.3, 4, 42.61)
+        check(1, 0.15, 4, 40.86)
       }
       if (id === '0014689') {
         check(4, 1.35, 0.8, 47.25)
