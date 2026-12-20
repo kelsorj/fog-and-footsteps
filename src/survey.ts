@@ -25,6 +25,24 @@ const ulloaViews = new Map<string, View>([
   ['0102040', ['Claremont repair shop', -5745, 4838]],
 ])
 
+const irvingViews = new Map<string, View>([
+  ['0004052', ['Auto service and corner shop', -5272, 2316]],
+  ['0021188', ['Restaurant with rooftop billboard', -5309, 2291]],
+  ['0014674', ['Blue flats and fire escape', -5316, 2291]],
+  ['0010147', ['Mission parapet', -5332, 2288]],
+  ['0020014', ['Recessed red shop', -5349, 2287]],
+  ['0014229', ['Twin storefronts', -5403, 2284]],
+  ['0008519', ['Hardware and bagel shops', -5426, 2280]],
+  ['0018413', ['White gallery', -5425, 2280]],
+  ['0026973', ['Corner laundry', -6043, 2215]],
+  ['0089059', ['Blue front and dormer', -6050, 2214]],
+  ['0035006', ['Stacked balconies', -6056, 2216]],
+  ['0139593', ['Arched gate', -6069, 2215]],
+  ['0113149', ['Shop and side stair', -6077, 2214]],
+  ['0084226', ['Pale blue flats', -6085, 2213]],
+  ['0116378', ['Shared staircase', -6093, 2209]],
+  ['0098893', ['Stone front and vacant lot', -6102, 2209]],
+])
 const taravalViews = new Map<string, View>([
   ['0008903', ['West Portal School', -5634, 4527]],
   ['0118579', ['School rear wing', -5602, 4575]],
@@ -132,7 +150,7 @@ const tours = new Map([
   ['rivera-field', riveraFieldViews],
   ['rivera-west', riveraWestViews],
   ['rivera', riveraViews],
-  ['ulloa', ulloaViews], ['taraval', taravalViews],
+  ['ulloa', ulloaViews], ['taraval', taravalViews], ['irving', irvingViews],
   ['santiago', santiagoViews], ['santiago-west', sunsetViews],
 ])
 const walkViews = new Map([...tours.values()].flatMap((group) => [...group]))

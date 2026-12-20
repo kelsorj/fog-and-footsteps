@@ -12,8 +12,9 @@ test('Irving roof steps, setback entrances, and the empty 16th Avenue parcel sur
     optimizeDeps: { noDiscovery: true },
   })
   t.after(() => server.close())
-  const { Batch, Elevation, contains } = await server.ssrLoadModule('/src/geometry.ts')
-  const { irvingBuilding, emptyIrvingLot, irvingTree } = await server.ssrLoadModule('/src/irving.ts')
+  const { Batch, Elevation, contains, Wall } = await server.ssrLoadModule('/src/geometry.ts')
+  const { irvingBuilding, emptyIrvingLot, irvingTrees } = await server.ssrLoadModule('/src/irving.ts')
+  const { point } = await server.ssrLoadModule('/src/houseDetails.ts')
   const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
   const bytes = new Uint8Array(readFileSync('public/world/relief.bin'))
   const terrain = new Elevation(
@@ -21,12 +22,18 @@ test('Irving roof steps, setback entrances, and the empty 16th Avenue parcel sur
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
   const lots = ['-21_8', '-21_9', '-22_8', '-22_9', '-25_8', '-25_9'].flatMap((k) => read(k).b)
-  const trees = read('-25_8').t
-  const moved = trees.map(irvingTree).filter((pt, i) => pt !== trees[i])
-  assert.equal(moved.length, 1)
-  const [[x, z]] = moved
-  const irvingAxis = 2217.34 + ((x + 6026.9) * 10.21) / 98.58
-  assert.ok(z - irvingAxis > 5.8 && z - irvingAxis < 7.6)
+  const { streetTrees } = await server.ssrLoadModule('/src/planting.ts')
+  const trees = streetTrees(read('planting'), '-25_8', read('-25_8').t)
+  const planted = irvingTrees('-25_8', trees)
+  assert.ok(planted.every(([x, z]) => Math.hypot(x + 6053, z - 2222.7) > 1.5))
+  assert.equal(irvingTrees('-25_9', trees), trees)
+  const moved = planted.filter(([x, z]) => !trees.some(([a, b]) => a === x && b === z))
+  assert.equal(moved.length, 6)
+  for (const [x, z] of moved) {
+    const irvingAxis = 2217.34 + ((x + 6026.9) * 10.21) / 98.58
+    assert.ok(z - irvingAxis > 5.8 && z - irvingAxis < 7.6)
+    assert.ok(!lots.some((l) => contains(l.p, x, z)))
+  }
   const empty = lots.filter(emptyIrvingLot)
   assert.deepEqual(
     empty.map((l) => l.id),
@@ -60,7 +67,37 @@ test('Irving roof steps, setback entrances, and the empty 16th Avenue parcel sur
       const b = new Batch(terrain, {})
       for (const p of [lot.p.slice(1), [[0, 0], ...lot.p.slice(1)]])
         assert.equal(irvingBuilding(b, { ...lot, p }, near), undefined)
-      const parts = irvingBuilding(b, lot, near)
+      const access = { walker: { box: (...args) => args }, colliders: [] }
+      const parts = irvingBuilding(b, lot, near, [], near ? access : undefined)
+      const { p } = lot
+      const open = (i, j, u, depth) => {
+        const pt = point(new Wall(b, ...p[i], ...p[j]), u, depth)
+        const y = terrain.at(...pt)
+        return !parts.some((part) => part.base < y + 1.85 && part.top > y && contains(part.p, ...pt))
+      }
+      if (id === '0004052') {
+        for (const u of [0.7, 2.69, 4.67]) {
+          assert.ok(open(7, 0, u, -2.26))
+          assert.ok(!open(7, 0, u, -2.37))
+        }
+        assert.ok(!open(7, 0, 5, -0.2))
+      }
+      if (id === '0035006') assert.ok(open(7, 4, 6.77, -0.8) && !open(7, 4, 6.77, -0.85))
+      if (id === '0020014') {
+        for (const u of [3.36, 4.4]) assert.ok(open(0, 1, u, -1.19) && !open(0, 1, u, -1.25))
+        assert.ok(!open(0, 1, 1, -0.2))
+      }
+      if (near && (id === '0113149' || id === '0116378')) {
+        const studio = id === '0113149'
+        assert.ok(open(0, 1, studio ? 6.09 : 1.32, 1.72))
+        const ramp = access.colliders.find((box) => typeof box[6] === 'object')
+        assert.ok(ramp && ramp[6].x ** 2 + ramp[6].z ** 2 > 0.05)
+        assert.equal(access.colliders.length, studio ? 1 : 2)
+      }
+      if (near && (id === '0098893' || id === '0116378')) {
+        const deck = access.colliders.find((box) => typeof box[6] === 'number')
+        assert.ok(deck && Math.abs(deck[1] + deck[4] / 2 - 80.28) < 0.01 && deck[5] > 1)
+      }
       profiles.push(parts)
       assert.ok(Math.abs(lot.top - height) < 1e-6, id)
       for (const { p, base, top } of parts) {

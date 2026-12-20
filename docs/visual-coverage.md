@@ -1,6 +1,6 @@
 # Street verification by neighborhood
 
-**113 of 176,347 buildings (0.0641%)** have passed all five street checks. **176,234** still need verification.
+**119 of 176,347 buildings (0.0675%)** have passed all five street checks. **176,228** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 113 | 0.0641% | 176,234 | 12,577 | 1,650 | 162,007 | 0 |
+| Citywide | 176,347 | 119 | 0.0675% | 176,228 | 12,571 | 1,650 | 162,007 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 0 | 0.00% | 7,050 | 32 | 3 | 7,015 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
@@ -22,7 +22,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Haight Ashbury | 2,991 | 0 | 0.00% | 2,991 | 12 | 0 | 2,979 | 0 |
 | Hayes Valley | 2,028 | 1 | 0.0493% | 2,027 | 60 | 6 | 1,961 | 0 |
 | Inner Richmond | 4,161 | 0 | 0.00% | 4,161 | 616 | 40 | 3,505 | 0 |
-| Inner Sunset | 7,062 | 0 | 0.00% | 7,062 | 1,162 | 135 | 5,765 | 0 |
+| Inner Sunset | 7,062 | 6 | 0.0850% | 7,056 | 1,156 | 135 | 5,765 | 0 |
 | Japantown | 280 | 0 | 0.00% | 280 | 15 | 1 | 264 | 0 |
 | Lakeshore | 2,616 | 0 | 0.00% | 2,616 | 121 | 50 | 2,445 | 0 |
 | Lincoln Park | 127 | 0 | 0.00% | 127 | 83 | 25 | 19 | 0 |

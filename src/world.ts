@@ -38,7 +38,7 @@ import { cabrilloBuilding, cabrilloDrives, cabrilloTree } from './cabrillo'
 import { lincolnBuilding, lincolnPaving, lincolnAprons } from './lincoln'
 import { irvingSteps } from './irvingSteps'
 import { gardenPlan, irvingMarket, irvingAprons, irvingCourt, marketTrees, pharmacyLot } from './irvingMarket'
-import { emptyIrvingLot, irvingBuilding, irvingTree } from './irving'
+import { emptyIrvingLot, irvingBuilding, irvingTrees } from './irving'
 import { hillwayPlan, parnassus } from './parnassus'
 import { judahBuilding, judahPalm } from './judah'
 import { lawtonCourt, lawtonCuts, westLawton } from './lawtonWest'
@@ -694,7 +694,8 @@ function architecture(
         openRoof(batch, item, near) ??
         irvingSteps(batch, item, near, entry.owned) ??
         irvingMarket(batch, item, near, entry.owned) ??
-        irvingBuilding(batch, item, near, entry.owned) ??
+        irvingBuilding(batch, item, near, entry.owned,
+          near && (id === '0113149' || id === '0116378' || id === '0098893') ? { walker: world, colliders: entry.colliders } : undefined) ??
         parnassus(batch, item, near, entry.owned) ??
         judahBuilding(
           batch, item, near, entry.owned,
@@ -1359,7 +1360,7 @@ export class CityWorld {
             data.r = roads.filter(([name, , path]) => !bernalWalk(name, path))
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
-            const planted = key === '-25_8' ? trees.map(irvingTree)
+            const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
               : key === '-31_3' || key === '-32_3' || key === '-33_3' ? trees.map(cabrilloTree)
               // Move the trunk opposite the rose window to the right of the steps.
               : key === '-27_19' ? trees.map(([x, z]): Point =>

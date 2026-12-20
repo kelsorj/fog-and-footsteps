@@ -1,6 +1,7 @@
 import type { MeshLambertMaterial } from 'three'
 import { Wall, type Batch, type Building, type Point } from './geometry'
 import {
+  arch,
   bay,
   garage,
   iron,
@@ -11,13 +12,13 @@ import {
   ridge,
   roundel,
   shell,
-  stair,
   volume,
   windowPane,
   type Part,
 } from './houseDetails'
 import { artwork, lettering } from './waterfrontGeometry'
 import { recordProfile } from './surveyLevels'
+import { portalSteps, type Access } from './portalSteps'
 
 // Eastern Irving. Fronts face opposite directions on the two sides of the tracks.
 // Absolute roof steps follow the 2023 laser returns, with separate low back rooms.
@@ -29,9 +30,17 @@ export type Scene = {
   near: boolean
   parts: Part[]
   owned: MeshLambertMaterial[]
+  access?: Access
 }
 const soot = 0x302e30,
   red = 0x8d3435
+
+function glassDoor(w: Wall, x: number, floor: number, frame: number, width = 1) {
+  w.face('flat', frame, x - width / 2, floor - 0.24, width, 2.46, 0.065)
+  w.face('flat', 0x283338, x - width / 2 + 0.08, floor + 0.17, width - 0.16, 1.94, 0.074)
+  w.ledge(frame, x, floor + 1, width, 0.055, 0.045, 0.09)
+  w.ledge(0xd2c09d, x + width / 2 - 0.15, floor + 1.12, 0.035, 0.4, 0.08, 0.13)
+}
 
 export function shop(w: Wall, left: number, floor: number, span: number, frame: number, door = 0.5, height = 3.2) {
   const n = Math.max(3, Math.round(span / 1.32))
@@ -86,6 +95,20 @@ function terrace(w: Wall, center: number, y: number, span: number, near: boolean
   }
 }
 
+function streetTree(s: Scene, u: number, d: number, height: number, crown: number) {
+  const { b, w, parts } = s
+  const y = b.at(...point(w, u, d))
+  b.rod(0x614d3b, w.pt(u, y - 0.21, d), w.pt(u, y + height - 0.45, d), 0.12, 'matte', 'post')
+  for (const du of [-0.27, 0.27])
+    b.rod(0x86644a, w.pt(u + du, y - 0.23, d), w.pt(u + du, y + 1.39, d), 0.05, 'matte', 'post')
+  for (let j = 0; j < 7; j++) {
+    const tip = w.pt(u + crown * 0.47 * Math.sin(j * 2.4), y + height - j * 0.21, d + crown * 0.45 * Math.cos(j * 2.4))
+    b.rod(0x665542, w.pt(u, y + 1.62, d), tip, 0.056, 'matte', 'post')
+    b.solid('crown', [0x657038, 0x505b32, 0x838245][j % 3], ...tip, crown, crown, crown, j)
+  }
+  parts.push(volume(w, u, d, 0.61, 0.15, y - 0.2, y + 1.54))
+}
+
 function crepevine(s: Scene) {
   const { w, base, b, p, parts, near } = s
   const ochre = 0xd6a358
@@ -99,9 +122,11 @@ function crepevine(s: Scene) {
     ochre,
     0x75777b,
   )
-  shop(w, 0.58, 85.75, w.len - 1.16, 0x70432b, 0.63, 3.69)
-  canopy(w, 0.6, 89.07, w.len - 1.2, red)
-  sign(s, 'CREPEVINE', 0.8, 88.69, 3.21, 0.36, 1.31)
+  glassDoor(w, 0.56, 85.67, 0x644433, 0.91)
+  shop(w, 1.12, 85.75, w.len - 1.42, 0x70432b, 0.51, 3.38)
+  canopy(w, 1, 89.07, w.len - 1.2, red)
+  sign(s, 'CREPEVINE', 1.15, 88.89, 2.41, 0.34, 1.31)
+  streetTree(s, 6.55, 3.52, 3.83, 1.47)
   for (const u of [0.32, 4.28]) {
     const front = bay(
       w,
@@ -130,7 +155,7 @@ function crepevine(s: Scene) {
     b.rod(iron, w.pt(1.5, 96, -d), w.pt(0.37, 94, -d), 0.1)
   }
   if (near)
-    for (const u of [1, 2.55, 6.36]) {
+    for (const u of [2.25, 6.36]) {
       b.post(iron, ...w.pt(u, 85.54, 1.6), 0.98, 0.09)
       w.ledge(0xaa7552, u, 86.52, 0.73, 0.065, 0.68, 1.6)
       for (const off of [-0.54, 0.54]) {
@@ -147,11 +172,13 @@ function blueHouse(s: Scene) {
   shell(b, parts, p, base, 90.08, blue, 0x77797d)
   shell(b, parts, [p[2], p[3], point(w, w.len, -16), point(w, 0, -16)], 90.08, 98.36, blue, 0x696e75)
   shop(w, 0.14, 85.85, 5.7, 0x543b31, 0.48, 3.28)
-  shop(w, 5.92, 85.85, 1.53, ivory)
+  glassDoor(w, 6.83, 85.68, ivory, 1.14)
   w.ledge(0x513834, 2.92, 89.32, 5.75, 0.79, 0.32, 0.19)
   sign(s, 'MEZZE AND MOORE', 0.46, 89.08, 4.98, 0.46, 0.37)
   for (const y of [90.34, 94.34]) {
-    windowPane(w, 3.01, y + 0.21, 2.24, 2.28, 2)
+    for (const x of [0.88, 1.76]) w.ledge(0xb5b9b3, x, y + 1.35, 0.06, 1.93, 0.08, 0.06)
+    for (const h of [0.38, 2.32]) w.ledge(0xb5b9b3, 1.32, y + h, 0.88, 0.06, 0.08, 0.06)
+    windowPane(w, 3.35, y + 0.21, 2.08, 2.28, 2)
     windowPane(w, 6.14, y + 0.21, 1.06, 2.28, 1)
     terrace(w, y < 94 ? 5.9 : 5.08, y, 3.13, near)
   }
@@ -166,7 +193,20 @@ function blueHouse(s: Scene) {
 function cornerHall(s: Scene) {
   const { w, base, b, p, parts, near } = s
   const aqua = 0x76ada4
-  shell(b, parts, p, base, 92.25, 0xd0c5b7, 0x989692)
+  const side = new Wall(b, ...p[7], ...p[0])
+  // The auto shop shares the corner footprint. Recess the service bay over
+  // the existing six-metre driveway, keeping its sign clear of the opening.
+  shell(b, parts, [...p, point(side, 0.54, 0), point(side, 0.54, -2.32),
+    point(side, 4.83, -2.32), point(side, 4.83, 0)], base, 92.25, 0xd0c5b7, 0x989692)
+  const lintel = volume(side, 2.685, -1.16, 4.29, 2.32, 91.13, 92.25)
+  shell(b, parts, lintel.p, lintel.base, lintel.top, ivory, 0x989692)
+  side.face('flat', 0x292629, 0.54, 87.6, 4.29, 3.53, -2.3)
+  side.ledge(ivory, 3.85, 91.83, 7.7, 1.32, 0.21, 0.09)
+  side.ledge(0x704441, 3.85, 92.49, 7.72, 0.13, 0.47, 0.15)
+  glassDoor(side, 5.63, 87.8, 0x4d3f36, 1.17)
+  windowPane(side, 6.79, 88.25, 1.01, 1.79, 1, 0, soot)
+  windowPane(side, 6.17, 90.13, 2.3, 0.91, 3)
+  sign({ ...s, w: side }, 'AUTO SERVICE', 0.67, 91.51, 5.64, 0.57, 0.21, '#8a4137')
   w.face('flat', aqua, 0, base, 14.5, 92.23 - base, 0.009)
   for (const [u, end, c] of [
     [0.22, 14.36, 0x574141],
@@ -177,21 +217,25 @@ function cornerHall(s: Scene) {
     shop(w, u, y, end - u, c, 0.76, 4.18)
     w.ledge(c, (u + end) / 2, 91.45, end - u, 0.18, 0.48, 0.16)
   }
-  const side = new Wall(b, ...p[7], ...p[0])
-  side.face('flat', aqua, 0, base, side.len, 92.25 - base, 0.01)
-  side.ledge(0x733f40, side.len / 2, 91.4, side.len, 0.18, 0.42, 0.17)
-  shop(side, 16.8, 86.97, 5.84, 0x574141, 0.57, 4.05)
-  windowPane(side, 7.53, 89.27, 1.66, 0.98, 1, 0.025, soot)
+  const siding = panel(side, 7.7, side.len, 0)
+  siding.face('flat', aqua, 0, base, siding.len, 92.25 - base, 0.01)
+  siding.ledge(0x733f40, siding.len / 2, 91.4, siding.len, 0.18, 0.42, 0.17)
+  shop(side, 17.05, 86.97, 5.63, 0x574141, 0.57, 4.05)
+  windowPane(side, 10.42, 89.13, 1.24, 0.92, 1, 0.025, soot)
   if (near) {
-    for (let y = 86.96; y < 91.28; y += 0.26) side.ledge(0x679991, 8.24, y, 16.46, 0.029, 0.024, 0.025)
+    for (let y = 86.96; y < 91.28; y += 0.26) siding.ledge(0x679991, 4.66, y, 9.32, 0.029, 0.024, 0.025)
     for (let j = 0; j < 32; j++) {
       const edge = (i: number) =>
         side.pt(
-          14.28 + Math.sin((Math.PI * i) / 16) * 1.31,
+          14.7 + Math.sin((Math.PI * i) / 16) * 1.31,
           89.23 + Math.cos((Math.PI * i) / 16) * 1.31,
           0.08,
         )
-      b.triangle('flat', 0xab5776, side.pt(14.28, 89.23, 0.08), edge(j), edge(j + 1))
+      b.triangle('flat', 0xab5776, side.pt(14.7, 89.23, 0.08), edge(j), edge(j + 1))
+    }
+    for (const d of [-1, 1]) {
+      const line = (i: number) => side.pt(14.7 + d * 0.77 * Math.sin(i * 0.2), 90.04 - i * 0.156, 0.115)
+      for (let j = 0; j < 11; j++) b.rod(ivory, line(j), line(j + 1), 0.068)
     }
   }
 }
@@ -204,15 +248,31 @@ function missionFront(s: Scene) {
   front.ledge(ivory, w.len / 2, (94.62 + base) / 2, w.len, 94.62 - base, 1.18, -0.61)
   parts.push(volume(w, w.len / 2, 0.05, w.len, 1.1, base, 94.62))
   const mid = w.len / 2
-  shop(front, 0.21, 85.56, mid - 0.3, 0x3b3133, 0.32)
-  shop(front, mid + 0.12, 85.39, mid - 0.34, 0x483334, 0.48)
+  front.face('flat', 0x2b2c45, 0, 85, w.len, 3.48, 0.018)
+  front.face('flat', 0x492e2b, 0.24, 85.32, 1.71, 2.73, 0.04)
+  for (const u of [2.43, 6.68, 10.49]) glassDoor(front, u, 85.6 - u * 0.019, 0x643e35)
+  for (const [u, width] of [[4.54, 3.16], [8.6, 2.75], [12.36, 2.61]])
+    windowPane(front, u, 85.96, width, 2.18, 1, 0.025, soot)
   front.ledge(0x2b2c45, mid, 89.1, w.len, 1.74, 0.23, 0.09)
+  front.ledge(0x693b35, 12.83, 89.19, 0.31, 1.39, 2.25, 1.21)
+  for (const dir of [-1, 1]) {
+    const side = new Wall(b, ...point(front, 12.83 + dir * 0.16, 1.21 + dir * 1.08),
+      ...point(front, 12.83 + dir * 0.16, 1.21 - dir * 1.08))
+    side.face('flat', ivory, 0, 88.54, 2.16, 1.31, 0.006)
+    roundel(side, 1.08, 89.43, 0.26, 16, 0.019)
+    side.face('flat', 0x453d46, 0.25, 88.73, 1.66, 0.18, 0.02)
+  }
   front.ledge(0x352f35, mid, 90.24, w.len, 0.17, 0.33, 0.12)
   for (const center of [2.56, mid, w.len - 2.56]) {
     if (center !== mid) front.ledge(0x50413e, center, 93.92, 4.22, 0.35, 0.18, 0.04)
     for (const x of [-1.39, 0, 1.39]) windowPane(front, center + x, 90.86, 1.16, 2.44, 1, 0.03, soot)
   }
   terrace(front, mid, 90.74, 8.53, near)
+  if (near) {
+    for (let j = 0; j < 6; j++) b.rod(iron, front.pt(3.5 + j * 1.57, 90.16), front.pt(3.5 + j * 1.57, 90.74, 0.84), 0.055)
+    for (const u of [4.75, 5.36]) front.ledge(iron, u, 93.31, 0.05, 5.18, 0.055, 0.61)
+    for (let j = 0; j < 17; j++) front.ledge(iron, 5.055, 91 + j * 0.3, 0.61, 0.04, 0.05, 0.61)
+  }
   for (const u of [0.27, mid - 2.45, mid + 2.45, w.len - 0.27]) {
     front.ledge(ivory, u, 94.05, 0.44, 2.22, 0.38, 0.11)
     front.ledge(0x673f34, u, 95.15, 0.67, 0.15, 0.51, 0.18)
@@ -241,16 +301,35 @@ function shops(s: Scene, id: string) {
   const { b, w, p, parts, base } = s
   const mid = w.len / 2
   if (id === '0020014') {
-    shell(b, parts, p, base, 90.09, 0x986957, 0x707277)
-    shop(w, 0.16, 85.18, w.len - 0.32, 0x463635, 0.33, 3.28)
+    // Two display cases turn in toward the pair of doors.
+    const ends = [point(w, 2.14, 0), point(w, 2.81, -1.23), point(w, 4.96, -1.23), point(w, 5.58, 0)]
+    shell(b, parts, [p[0], ...ends, ...p.slice(1)], base, 90.09, 0x986957, 0x707277)
+    const inner = panel(w, 2.81, 4.96, -1.23)
+    for (const x of [0.55, 1.59]) glassDoor(inner, x, 85.18, 0x463635)
+    for (const edge of [new Wall(b, ...ends[0], ...ends[1]), new Wall(b, ...ends[2], ...ends[3]),
+      panel(w, 0, 2.14, 0), panel(w, 5.58, w.len, 0)]) {
+      windowPane(edge, edge.len / 2, 85.64, edge.len - 0.05, 2.48, 1, 0, 0x968678)
+      edge.ledge(0x422c2a, edge.len / 2, 85.32, edge.len, 0.66, 0.15, 0)
+    }
+    const head = volume(w, mid, -0.61, 3.45, 1.25, 88.13, 90.09)
+    shell(b, parts, head.p, head.base, head.top, 0x723736, 0x707277)
     w.ledge(0xd9ae83, mid, 89.01, w.len - 0.33, 1.43, 0.16, 0.09)
     w.ledge(red, mid, 89.01, w.len - 0.51, 1.23, 0.17, 0.13)
     w.ledge(0x5d3b32, mid, 90.17, w.len, 0.28, 0.57, 0.21)
+    w.ledge(0x723736, mid, 88.3, 0.23, 1.03, 1.96, 1.06)
+    if (s.near) for (let j = 0; j < 38; j++) {
+      const x = j * 0.2 + 0.12
+      b.rod(0x894435, w.pt(x, 90.32, 0), w.pt(x, 90.2, 0.56), 0.13)
+    }
   }
   if (id === '0018413') {
     const inner = panel(w, 0, w.len, -2.07)
     shell(b, parts, [point(inner, 0, 0), point(inner, w.len, 0), p[1], p[2]], base, 88.24, ivory, 0xd8d7ce)
-    shop(inner, 0.22, 81.92, w.len - 0.44, 0x9b7b53, 0.63, 5.64)
+    windowPane(inner, 3.83, 85.12, 6.55, 2.35, 4, 0, 0x67564b)
+    windowPane(inner, 2.18, 82.51, 3.53, 2.23, 2, 0, 0x94724b)
+    glassDoor(inner, 4.68, 81.98, 0x765332, 1.31)
+    windowPane(inner, 6.32, 82.52, 1.81, 2.22, 1, 0, 0x94724b)
+    streetTree(s, 3.53, 2.46, 3.37, 0.49)
     for (const u of [0.19, w.len - 0.19]) {
       const pier = volume(w, u, -1.04, 0.38, 2.21, base, 89.1)
       shell(b, parts, pier.p, base, 89.1, ivory, ivory)
@@ -267,7 +346,10 @@ function shops(s: Scene, id: string) {
   if (id === '0008519') {
     shell(b, parts, p, base, 86.74, 0xc7b38e, 0x928a80)
     shell(b, parts, [p[3], p[0], point(w, w.len, -18.2), point(w, 0, -18.2)], 86.74, 87.59, red, 0x939089)
-    shop(w, 0.09, 82.26, 4.94, 0x95734c, 0.31, 3.41)
+    glassDoor(w, 3.45, 82.27, 0x9f7950, 1.48)
+    windowPane(w, 1.39, 82.73, 2.45, 2.01, 1, 0, 0x9f7950)
+    windowPane(w, 2.55, 84.79, 4.92, 0.78, 2, 0, 0x9f7950)
+    for (const x of [0.12, 2.6, 5.04]) w.ledge(0xc49b65, x, 83.92, 0.15, 3.55, 0.21, 0)
     w.ledge(0xbc9b67, 2.57, 86.32, 4.95, 1.62, 0.26, 0.11)
     w.ledge(0x6e8180, 2.57, 86.32, 4.61, 1.34, 0.26, 0.15)
     sign(s, 'The Posh Bagel', 0.44, 85.98, 4.23, 0.67, 0.3, '#18282a')
@@ -275,6 +357,7 @@ function shops(s: Scene, id: string) {
       span = w.len - x
     shop(w, x, 82.66, span, 0x654336, 0.5, 2.86)
     w.ledge(red, x + span / 2, 86.26, span, 2.88, 0.29, 0.1)
+    for (const u of [x + 0.13, w.len - 0.14]) w.ledge(0xc3986a, u, 83.62, 0.27, 2.74, 0.24, 0.08)
     sign(s, 'PROGRESS HARDWARE', x + 0.23, 87.04, span - 0.46, 0.54, 0.26)
     sign(s, 'PAINT & SUPPLIES     TOOLS     ELECTRICAL', x + 0.25, 85.88, span - 0.5, 0.38, 0.26)
     sign(s, '724 IRVING          KEYS MADE', x + 0.18, 84.98, span - 0.36, 0.27, 0.26)
@@ -285,12 +368,16 @@ function shops(s: Scene, id: string) {
     for (const left of [0, mid]) {
       const color = left ? 0xa45739 : 0x694640
       shop(w, left + 0.1, left ? 83.24 : 83.02, mid - 0.22, color, left ? 0.16 : 0.72, 3.42)
-      w.ledge(color, left + mid / 2, 88.01, mid, 3.12, 0.23, 0.12)
-      w.ledge(ivory, left + mid / 2, 87.17, mid - 0.22, 1.21, 0.36, 0.24)
-      w.ledge(ivory, left + mid / 2, 89.55, mid, 0.21, 0.48, 0.11)
+      w.ledge(color, left + mid / 2, 87.38, mid, 1.94, 0.23, 0.12)
+      w.ledge(ivory, left + mid / 2, 87.08, mid - 0.22, 1.03, 0.36, 0.24)
+      w.ledge(ivory, left + mid / 2, 88.38, mid, 0.21, 0.48, 0.11)
+      if (left) {
+        w.ledge(0x7e432e, left + mid / 2, 87.06, mid - 0.5, 0.76, 0.04, 0.44)
+        for (const x of [left + 0.06, w.len - 0.08]) w.ledge(ivory, x, 85.68, 0.15, 5.21, 0.35, 0.19)
+      }
     }
     sign(s, 'POKE ORIGIN', 0.26, 86.89, mid - 0.52, 0.55, 0.44, '#4c323a')
-    canopy(w, mid + 0.04, 86.22, mid - 0.08, 0xd19e6d)
+    canopy(w, mid + 0.04, 86.02, mid - 0.08, 0xdcc5a8)
   }
 }
 
@@ -304,13 +391,15 @@ function laundry(s: Scene) {
   const side = new Wall(b, ...p[13], ...p[14])
   const step = side.len - 13.74
   shell(b, parts, [...p.slice(0, 8), point(side, step, 0), p[14]], 85.11, 88.32, stone, 0x767980)
-  shop(w, 0.28, 78.38, w.len - 0.62, red, 0.54)
+  w.face('flat', red, 0.1, 78.04, w.len - 0.2, 3.48, 0.02)
+  for (const center of [1.96, 7.61]) windowPane(w, center, 79.08, 3.58, 2.18, 3, 0.03, soot)
+  for (const u of [4.24, 5.24]) glassDoor(w, u, 78.38, soot)
   shop(side, side.len - 5.1, 78.53, 4.83, red, 0.75)
   for (const wall of [w, side]) {
     const span = wall === w ? w.len : 5.24
-    wall.ledge(blue, wall.len - span / 2, 81.42, span, 0.79, 0.52, 0.28)
+    canopy(wall, wall.len - span, 81.32, span, blue)
   }
-  sign(s, 'SUNSET BLUES LAUNDRY', 1.1, 81.16, w.len - 2.2, 0.5, 0.56)
+  sign(s, 'SUNSET BLUES LAUNDRY', 2.18, 81.16, w.len - 4.36, 0.32, 1.3)
   const projection = bay(
     w,
     [
@@ -326,7 +415,11 @@ function laundry(s: Scene) {
   )[1]
   for (const y of [82.26, 85.31]) {
     windowPane(projection, projection.len / 2, y, 4.41, 2.29, 4, 0, blue)
-    for (const u of [1.26, 8.23]) windowPane(w, u, y, 0.78, 2.1, 1, 0, blue)
+    for (const u of [1.26, 8.23]) {
+      arch(w, u, y, 0.39, 1.93, 0.18, 0.045, blue, 0x414858)
+      w.ledge(blue, u, y + 0.95, 0.05, 1.92, 0.09, 0.08)
+      w.ledge(blue, u, y, 1.08, 0.14, 0.32, 0.1)
+    }
     for (const u of [9.61, 11.95, 15.62, 18.9, 21.51, 23.75]) {
       if (y > 85 && u < step) continue
       windowPane(
@@ -373,9 +466,14 @@ function dormer(s: Scene) {
   const { w, b, p, parts, base, near } = s
   const dark = 0x303048
   shell(b, parts, p, base, 80.89, 0x7caac6, 0x858080)
-  garage(w, 1.67, 78.32, 2.88, ivory, true)
-  w.face('flat', iron, 3.26, 78.17, 1.09, 2.41, 0.035)
-  windowPane(w, 5.39, 78.68, 1.99, 1.83, 1)
+  garage(w, 1.53, 78.32, 2.52, ivory, false)
+  for (const u of [0.65, 1.18, 1.73]) w.face('flat', 0x594c48, u, 79.59, 0.33, 0.32, 0.071)
+  glassDoor(w, 3.34, 78.28, iron)
+  windowPane(w, 5.22, 78.68, 2.46, 1.83, 1)
+  if (near) {
+    for (let j = 0; j < 11; j++) w.ledge(0x748292, 4.16 + j * 0.21, 79.4, 0.032, 1.26, 0.023, 0.074)
+    for (const u of [0.64, 2.48]) windowPane(w, u, 81.25, 0.57, 1.81, 1, -2.75, iron)
+  }
   if (near) railing(w, 3.41, 80.88, 6.3, 0.02)
   const upper = panel(w, 0, w.len, -2.75)
   shell(
@@ -402,7 +500,7 @@ function dormer(s: Scene) {
     parts,
   )
   for (const wall of bow) windowPane(wall, wall.len / 2, 81.39, wall.len - 0.09, 1.78, 1)
-  upper.face('flat', 0x6f3933, 1.01, 80.94, 1.13, 2.22, 0.04)
+  glassDoor(upper, 1.57, 80.94, 0x773937, 1.13)
   windowPane(upper, 1.64, 84.35, 1.34, 1.92, 1, 0.05)
   windowPane(upper, 4.52, 84.35, 2.98, 1.92, 3, 0.05)
   upper.ledge(ivory, 3.36, 87.07, w.len, 0.19, 0.76, 0.33)
@@ -470,16 +568,24 @@ function lotFence(s: Scene) {
 function balconies(s: Scene) {
   const { b, w, p, base, parts, near } = s
   const taupe = 0x74544c
-  shell(b, parts, [p[7], ...p.slice(4, 7)], base, 81.68, taupe, 0x9f9587)
+  // Two entrances flank the display. The right-hand door is back under the flats.
+  shell(b, parts, [p[7], point(w, 6.13, 0), point(w, 6.13, -0.82),
+    point(w, w.len - 0.22, -0.82), point(w, w.len - 0.22, 0), ...p.slice(4, 7)], base, 81.68, taupe)
   shell(b, parts, [p[7], p[4], point(w, w.len, -17.83), point(w, 0.3, -17.83)], 81.68, 88.28, taupe, 0xbab8b2)
-  shop(w, 0.14, 78.19, w.len - 0.28, 0x392e2c, 0.81, 3.03)
+  glassDoor(w, 1.31, 78.19, 0x392e2c, 1.76)
+  windowPane(w, 4.01, 78.69, 3.62, 2.51, 2, 0, soot)
+  glassDoor(panel(w, 6.13, w.len - 0.22, -0.82), 0.64, 78.14, 0x426560, 1.17)
+  for (const u of [0.23, 5.98]) w.ledge(0xad8569, u, 79.75, 0.29, 3.61, 0.13)
   for (const y of [81.72, 84.83]) {
     windowPane(w, 3.91, y + 0.22, 5.86, 1.74, 5, 0, 0x433d3b)
     const slab = volume(w, 5.28, 0.62, 3.44, 1.31, y - 0.13, y + 0.1)
     shell(b, parts, slab.p, slab.base, slab.top, 0x533d36)
     w.ledge(taupe, 5.28, y + 0.54, 3.44, 1.03, 0.16, 1.22)
     for (const u of [3.64, 6.92]) w.ledge(taupe, u, y + 0.54, 0.16, 1.03, 1.27, 0.63)
-    if (near) for (const h of [1.1, 1.21]) w.ledge(iron, 5.28, y + h, 3.53, 0.05, 0.05, 1.22)
+    if (near) {
+      for (const h of [1.1, 1.28]) w.ledge(iron, 5.28, y + h, 3.53, 0.05, 0.05, 1.22)
+      for (const u of [3.64, 5.28, 6.92]) w.ledge(iron, u, y + 1.16, 0.05, 0.28, 0.05, 1.22)
+    }
   }
   for (const u of [6.07, 6.72]) b.rod(iron, w.pt(u, 85.9, 0.65), w.pt(u, 89.1, 0.65), 0.054)
   if (near) for (let j = 0; j < 11; j++) w.ledge(iron, 6.395, 86 + j * 0.3, 0.65, 0.04, 0.05, 0.65)
@@ -495,7 +601,23 @@ function whiteBay(s: Scene) {
   shell(b, parts, attic.p, attic.base, attic.top, ivory, 0x777677)
   windowPane(w, 2.08, 88.57, 1.67, 1.22, 2, -1.135)
   w.ledge(ivory, w.len / 2, 88.24, w.len, 0.28, 0.56, 0.17)
-  shop(w, 0.07, 78.1, w.len - 0.14, 0x426c89, 0.44, 3.47)
+  w.face('flat', 0x426c89, 0, 77.68, w.len, 3.9, 0.015)
+  arch(w, 1.29, 78.03, 0.94, 2.17, 0.24, 0.063, 0x325473, soot)
+  glassDoor(w, 3.41, 78.1, 0x9ba9ac, 1.18)
+  windowPane(w, 5.99, 78.78, 2.23, 1.81, 1, 0.02, 0xc5c6c0)
+  w.face('flat', 0xb5b8ab, 2.41, 80.82, 4.81, 0.55, 0.037)
+  if (s.near) {
+    for (const x of [0.36, 4.02]) {
+      const width = x < 1 ? 1.86 : 0.74
+      const count = x < 1 ? 14 : 6
+      for (let i = 0; i <= count; i++)
+        w.ledge(0x949799, x + (i * width) / count, 79.18, 0.023, 2.25, 0.04, 0.116)
+      for (const y of [78.24, 79.18, 80.22]) w.ledge(0x999b9b, x + width / 2, y, width, 0.04, 0.06, 0.116)
+    }
+    roundel(w, 1.29, 79.19, 0.31, 16, 0.17)
+    w.ledge(0xbdbeb9, 1.29, 79.18, 0.055, 2.26, 0.046, 0.19)
+    for (let i = 0; i <= 12; i++) w.ledge(0x707573, 2.41 + i * 0.4, 81.11, 0.032, 0.57, 0.046, 0.07)
+  }
   w.ledge(ivory, w.len / 2, 81.58, w.len, 0.14, 0.59, 0.23)
   const bow = bay(
     w,
@@ -534,15 +656,17 @@ function steppedShops(s: Scene, stairSide: boolean) {
     stairSide ? 0x89847d : 0xc3c2bb,
   )
   const shopWidth = stairSide ? w.len : width
-  shop(
-    w,
-    0.09,
-    stairSide ? 78.02 : 77.89,
-    shopWidth - 0.19,
-    stairSide ? 0x766052 : 0xd5c8ae,
-    stairSide ? 0.17 : 0.79,
-    2.62,
-  )
+  if (stairSide) {
+    glassDoor(w, 1.17, 78.01, soot, 0.94)
+    windowPane(w, 3.02, 78.68, 2.33, 1.57, 1, 0, soot)
+  } else {
+    w.face('flat', 0xded7c5, 0, 77.46, shopWidth, 3.36, 0.018)
+    glassDoor(w, 1.48, 77.91, 0xcac4b1, 0.9)
+    glassDoor(w, 5.9, 77.85, 0xb2ac9f, 0.94)
+    for (const [x, width] of [[0.58, 0.78], [3.62, 2.84], [7.04, 1.26]])
+      windowPane(w, x, 78.61, width, 1.51, 1, 0.02, 0xd1cbbb)
+    for (const u of [1.24, 4, 6.64]) w.ledge(0xbdb3a3, u, 80.51, 2.38, 0.41, 0.09, 0.06)
+  }
   w.ledge(stairSide ? iron : ivory, shopWidth / 2, low - 0.02, shopWidth, 0.14, 0.35, 0.14)
   const center = stairSide ? 2.11 : 5.22,
     door = stairSide ? 6.09 : 1.61
@@ -567,12 +691,12 @@ function steppedShops(s: Scene, stairSide: boolean) {
   upper.ledge(cornice, door, 83.18, 2.82, 0.31, 1.45, 0.61)
   upper.ledge(cornice, width / 2, 86.61, width, 0.41, 0.84, 0.34)
   if (near) for (let j = 0; j < 17; j++) upper.ledge(0x684535, 0.25 + j * 0.44, 86.32, 0.12, 0.29, 0.38, 0.16)
-  if (stairSide) stair(upper, door, 77.99, 1.71, low - 77.99, cornice, parts, near)
+  if (stairSide) portalSteps(panel(upper, door - 0.77, door + 0.77, 0), low, 3.86, near, s.access, undefined, 0x645753)
 }
 
 function endHouse(s: Scene, end: boolean) {
   const { w, p, base, b, parts, near } = s
-  const color = end ? 0x9d7461 : 0xc8aa99
+  const color = end ? 0x9d7866 : 0xb49b92
   const top = end ? 86.71 : 87.48
   const front = end ? w : panel(w, 0, 6.89, 0)
   const left = end ? 0 : 4.26
@@ -586,6 +710,15 @@ function endHouse(s: Scene, end: boolean) {
     0x78797f,
   )
   front.face('flat', color, 0, base, front.len, top - base, 0.014)
+  if (near) {
+    const step = end ? 0.29 : 0.155
+    for (let j = 1; 80.24 + j * step < 86.36; j++) {
+      const y = 80.24 + j * step
+      front.face('flat', end ? 0xb99c84 : 0xa48c84, 0, y, front.len, 0.018, 0.017)
+      if (end) for (let u = j % 2 ? 0.31 : 0.68; u < front.len; u += 0.68)
+        front.face('flat', 0xb99c84, u, y - step, 0.018, step, 0.017)
+    }
+  }
   front.face('flat', 0x705346, 0, base, front.len, 80.24 - base, 0.035)
   front.ledge(ivory, front.len / 2, 80.22, front.len, 0.12, 0.31, 0.13)
   garage(
@@ -597,14 +730,30 @@ function endHouse(s: Scene, end: boolean) {
     false,
   )
   if (end) {
-    garage(panel(front, 0, front.len, 0.05), 4.9, 77.71, 2.66, 0x43514c, true)
-    front.face('flat', soot, 6.54, 77.69, 0.87, 2.37, 0.06)
+    windowPane(front, 4.38, 78.19, 2.05, 1.71, 2, 0.06, 0x59453c)
+    glassDoor(front, 6.04, 77.69, soot, 1.06)
     const flank = new Wall(b, ...p[5], ...p[6])
     for (const y of [81.27, 84.32]) windowPane(flank, 7.71, y, 0.62, 1.25, 1, 0, 0x939d81)
     lotFence(s)
-  } else stair(front, 5.6, 77.82, 2.16, 2.46, 0x715951, parts, near)
+  } else {
+    portalSteps(panel(front, 4.71, 6.65, 1.15), 80.28, 3.03, near, s.access, undefined, 0x5e4c45)
+    front.ledge(0x897567, 2.11, 87.39, 2.73, 0.19, 1.84, -0.62)
+    front.ledge(0x907872, 2.11, 86.9, 2.47, 0.82, 1.62, -0.64)
+  }
+  // One flight serves both upper doors, with a level turn above the white garage.
+  const landing = end ? 1.14 : 6.02
+  const span = end ? 3.54 : 3.02
+  front.ledge(0x755d50, landing, 80.2, span, 0.16, 1.18, 0.57)
+  if (s.access) s.access.colliders.push(
+    s.access.walker.box(...front.pt(landing, 80.2, 0.57), span, 0.16, 1.18, front.yaw),
+  )
+  if (end) {
+    railing(front, 1.2, 80.28, 3.38, 1.14)
+    for (const u of [0.25, front.len - 0.27]) front.ledge(color, u, 86.47, 0.56, 0.68, 0.39, 0)
+  }
   const entry = left + 1.42
-  front.face('flat', 0x583731, entry - 0.8, 80.29, 1.6, 2.37, 0.09)
+  front.face('flat', end ? 0x872f28 : 0x493534, entry - 0.8, 80.29, 1.6, 2.37, 0.09)
+  for (const offset of [-0.61, 0.61]) windowPane(front, entry + offset, 80.63, 0.36, 1.62, 1, 0.09, 0x664334)
   front.ledge(0x594238, entry, 82.94, 2.89, 0.22, 1.51, 0.63)
   for (const d of [-1, 1])
     front.b.rod(0x492f29, front.pt(entry, 83.36, 1.45), front.pt(entry + d * 1.57, 83.02, 1.45), 0.16)
@@ -634,9 +783,26 @@ function endHouse(s: Scene, end: boolean) {
       front.ledge(0x6c5346, 0.21 + (j * (front.len - 0.42)) / 21, 86.03, 0.078, 0.27, 0.37, 0.16)
 }
 
-// Keep the trunk in front of the laundry, clear of the projecting room and tracks.
-export function irvingTree(pt: Point): Point {
-  return pt[0] === -6046.3 && pt[1] === 2224.7 ? [-6047.2, 2222.23] : pt
+// The October views put the trunks along the curb. Leave the recessed shop,
+// white garage, laundry's neighbor and the fence opening free of trees.
+export function irvingTrees(key: string, trees: Point[]): Point[] {
+  if (key === '-25_8') return trees
+    .filter(([x, z]) => !(x === -6053.2 && z === 2224.2 || x === -6053 && z === 2222.7 ||
+      x === -6111.3 && z === 2217.5))
+    .map(([x, z]) =>
+      x === -6046.3 && z === 2224.7 ? [-6047.2, 2222.23] :
+      x === -6063.6 && z === 2223.1 ? [-6064.22, 2220.31] :
+      x === -6076.4 && z === 2222.4 ? [-6078.49, 2219.03] :
+      x === -6080.7 && z === 2221.8 ? [-6082.15, 2218.52] :
+      x === -6090.2 && z === 2220.2 ? [-6091.54, 2217.49] :
+      x === -6098.8 && z === 2219.1 ? [-6101.47, 2216.4] : [x, z])
+  if (key === '-22_9') return trees
+    .filter(([x, z]) => !(x === -5344.1 && z === 2296.5 || x === -5325.3 && z === 2298.9 ||
+      x === -5428.8 && z === 2268.8 || x === -5404.4 && z === 2271.7 || x === -5310.6 && z === 2281.8))
+    .map(([x, z]) =>
+      x === -5420.3 && z === 2270.2 ? [-5421.32, 2270.18] :
+      x === -5414.5 && z === 2270.7 ? [-5413.33, 2271.06] : [x, z])
+  return trees
 }
 
 export function emptyIrvingLot(lot: Building) {
@@ -662,14 +828,14 @@ const sites = new Map<string, [number, number, number, number]>([
   ['0098893', [14, -6094.34, 0, 5]],
   ['0116378', [15, -6091.39, 0, 1]],
 ])
-export function irvingBuilding(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[] = []) {
+export function irvingBuilding(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[] = [], access?: Access) {
   const { p, id } = lot
   const site = sites.get(id)
   if (!site || p.length !== site[0] || p[0][0] !== site[1]) return
   const base = Math.min(lot.base, ...p.map((pt) => b.at(...pt))) - 0.43
   const wall = new Wall(b, ...p[site[2]], ...p[site[3]])
   const w = id === '0116378' ? panel(wall, wall.len - 6.89, wall.len, 0) : wall
-  const s: Scene = { b, p, base, near, owned, w, parts: [] }
+  const s: Scene = { b, p, base, near, owned, w, parts: [], access }
   switch (id) {
     case '0021188':
       crepevine(s)

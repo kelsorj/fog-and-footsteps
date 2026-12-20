@@ -182593,9 +182593,31 @@
       "finding": "mismatch",
       "note": "A low parade of differently colored shop fronts has awnings and cornice steps. Two tall blank framed panes replace the small store between them.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "da1241074241c49b0ab977cb6203975786dc24061a18742c0034ee80c0f3ee34",
-        "note": "Two separate small shops with light fascias visible. Second sign obscured by tree in game."
+        "revision": "irving-2",
+        "model": "2340c92d549b32258b405a093249efe6649a4177e47395a1c22d78ca0ba3d891",
+        "note": "Lowered the cap, separated the framed signs and added pale jambs to the right shop. Both paths passed. The clearest front view dates from 2020 and vehicles conceal the threshold.",
+        "registration": {
+          "x": -5402.94,
+          "z": 2283.7,
+          "yaw": -1.9367661,
+          "recordedX": -5404.42,
+          "recordedZ": 2278.98,
+          "source": "2fbb4fa917a1cafebc426a6c969036ffb0ea30d2e0d0019ccd808d41273b5294"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "2fbb4fa917a1cafebc426a6c969036ffb0ea30d2e0d0019ccd808d41273b5294",
+          "date": "2020-02-29",
+          "photo": "5ac1af25e946e312fb2376c5ea3ddb54fae29f0ef98eb8c6a11dd0b5161bc710",
+          "model": "2aa7c9ef0f457e0b23ac5ce6a74fb9687598b12d50cbde56b2edcd38275244f7",
+          "yaw": -1.9367661,
+          "note": "The second shop has a tall blank brown band and deep yellow awning. The parapet stands well above the measured height."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "da1241074241c49b0ab977cb6203975786dc24061a18742c0034ee80c0f3ee34",
+          "note": "Two separate small shops with light fascias visible. Second sign obscured by tree in game."
+        }
       }
     },
     {
@@ -183491,9 +183513,31 @@
       "finding": "mismatch",
       "note": "A projecting shallow single-storey shop sits below a white and brown upper wall beside steps. The game fills the setback with flat windows.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "458b596b90c88d1c01cc37d0cad290fd330e48b6ad8b0f94257df216aa005ba3",
-        "note": "White bay projects above blue frontage, lacks opening bars and transom glazing."
+        "revision": "irving-2",
+        "model": "422e0055f1b3c6aaa522923e9cfbd081e8778d1303f9f8ada2459698afc5b8e1",
+        "note": "The gate, narrow glass entrance and right display sit below the projecting white bay. Both approaches passed. The apparent commercial frontage still conflicts with the residential use record.",
+        "registration": {
+          "x": -6068.96,
+          "z": 2215.06,
+          "yaw": 1.4637975,
+          "recordedX": -6063.59,
+          "recordedZ": 2216.46,
+          "source": "2f6d7b1c8a425f6a39c054a9aec064421eaa7f88c55de5cb46d97b4ebd9ad296"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "2f6d7b1c8a425f6a39c054a9aec064421eaa7f88c55de5cb46d97b4ebd9ad296",
+          "date": "2026-10-06",
+          "photo": "6437aabdfcd2a11b384f2ea5b7e1665097df9ab3bb39ded1680506929bb62cc3",
+          "model": "0483893d64c607503a8d2b4dbf3f6d76b11fe25d417eef986531d59c1ca242c1",
+          "yaw": 1.4637975,
+          "note": "The blue base repeats five identical dark panels. The arched gate with a central ring, bright transom strip and grating are absent."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "458b596b90c88d1c01cc37d0cad290fd330e48b6ad8b0f94257df216aa005ba3",
+          "note": "White bay projects above blue frontage, lacks opening bars and transom glazing."
+        }
       }
     },
     {
@@ -183510,9 +183554,31 @@
       "finding": "mismatch",
       "note": "A stair between pale upper walls with brown eaves and a lower shop behind a tree differs from the flat dark doors under a white parapet.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "2731400e8b494609ae5d81ad4e9cf37e05445af99adc93e8ed532ca394934fab",
-        "note": "Low shop visible left of stair, tree covers the upper sash."
+        "revision": "irving-2",
+        "model": "b058b1931aae6a3426a9a1b51286c942df4a404ee40dcd0120cadf86c62d30b1",
+        "note": "The separate dark door and single display now sit beside a working flight up to the setback entrance. The ascent gained 2.93 m. The use of the low unit is unclear.",
+        "registration": {
+          "x": -6076.79,
+          "z": 2213.87,
+          "yaw": 1.3894308,
+          "recordedX": -6071.62,
+          "recordedZ": 2215.73,
+          "source": "cc61f607fb8b378110c178957983fd205f3e4c8bfa4630006b492d37d2da6c74"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "cc61f607fb8b378110c178957983fd205f3e4c8bfa4630006b492d37d2da6c74",
+          "date": "2026-10-06",
+          "photo": "1f92c9b9b3ba8fed78f0f2c8db47844566818a16725ed97d033aaec383708655",
+          "model": "448acca1e840ac8c8c19263aabfa33899b8131d4e82d4a558aa76e0a6c8b3354",
+          "yaw": 1.3894308,
+          "note": "The low front has multiple transoms and a full width dark sill. The side stair acts as a wall."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "2731400e8b494609ae5d81ad4e9cf37e05445af99adc93e8ed532ca394934fab",
+          "note": "Low shop visible left of stair, tree covers the upper sash."
+        }
       }
     },
     {
@@ -183529,9 +183595,31 @@
       "finding": "mismatch",
       "note": "Stacked angled windows beside a raised porch under a small pitched roof are missing from the dark red front.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "774da6aa7d047ee637d245574539b30df797901f001478d26be7a2148e34d89a",
-        "note": "Cream ground strip under blue windows, stair by the left edge. Door arrangement differs."
+        "revision": "irving-2",
+        "model": "f0448c6005220f346138a5d9677496db5c0827f9a713367f995131d839981437",
+        "note": "Both entrances are accessible below the blue flats and the right window is distinct. Branches obscure the left end and the route to the upper door is unclear.",
+        "registration": {
+          "x": -6084.85,
+          "z": 2212.97,
+          "yaw": 1.4470978,
+          "recordedX": -6080.03,
+          "recordedZ": 2214.87,
+          "source": "dccbca18cef65f1a0f17629e2d016b91483eb368741fc77ba40a47d9586b3483"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "dccbca18cef65f1a0f17629e2d016b91483eb368741fc77ba40a47d9586b3483",
+          "date": "2026-10-06",
+          "photo": "4c872030330bfb246fa227560a3b16eaf68bff62f88877a037621f049c6298a5",
+          "model": "70c5cabbd4088467741f4d835a44b8c4317d76d63d61ef839e656856511a9077",
+          "yaw": 1.4470978,
+          "note": "There is one door in a curtain of repeated glass across the cream base. The photograph shows two separate entries and a display between them."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "774da6aa7d047ee637d245574539b30df797901f001478d26be7a2148e34d89a",
+          "note": "Cream ground strip under blue windows, stair by the left edge. Door arrangement differs."
+        }
       }
     },
     {
@@ -183548,9 +183636,40 @@
       "finding": "mismatch",
       "note": "A brick upper wall has a pronounced cornice and stairs shared with the pale neighbor above two garage openings. The game shows repeated rectangular entries here.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "6a0cdfbb4e3f08ac10e59e577de73411ad85ee450a73f59d2ac7fd1efab2a567",
-        "note": "Pink bays and high stair beside white garage. Entry canopy is less deep."
+        "revision": "irving-2",
+        "model": "84ed25f54de7405153e8b2cbbdaa686350423c4e85d2210a218d66dd1407f3ba",
+        "note": "The shared landing and raised bay cap now match the view to the right of the pale blue shop. The stair and garage approaches both passed.",
+        "registration": {
+          "x": -6093.47,
+          "z": 2209.47,
+          "yaw": 1.339531,
+          "recordedX": -6088.6,
+          "recordedZ": 2213.96,
+          "source": "cfda48885133214503c9854b8d1024b12b23925e8301c46f2e5ff61ef8087136"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "cfda48885133214503c9854b8d1024b12b23925e8301c46f2e5ff61ef8087136",
+          "date": "2026-10-06",
+          "photo": "1f22a7ba0db6c8cfbcbfdba3e5cdd8db794cd49f8c15882d90dcd8151cec9ded",
+          "model": "22c50f707393310262431e563a1b4038b8f535b3c33008d6cda6ff28703f8ba3",
+          "yaw": 1.339531,
+          "note": "The front stair stops at one doorway and meets a vertical collider. The cornice has no raised cap over the bay."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "6a0cdfbb4e3f08ac10e59e577de73411ad85ee450a73f59d2ac7fd1efab2a567",
+          "note": "Pink bays and high stair beside white garage. Entry canopy is less deep."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "84ed25f54de7405153e8b2cbbdaa686350423c4e85d2210a218d66dd1407f3ba",
+          "use": "The high entry, private garage and stacked bay on DAGid_112743_20261208 agree with a house, distinct from the storefront to its left.",
+          "roof": "The garage and two upper levels rise to the flat cornice with a short raised section over the bay. The median roof is 9.02 m above base.",
+          "doors": "A wide brown garage is below the left bay. The stair at right leads to the shaded porch and also serves the red door next door.",
+          "windows": "Muted rose siding surrounds the canted bay with white frames on both levels. A single top sash is aligned over the porch.",
+          "access": "The climb gained 2.64 m. I crossed the landing to the second door and back at an unchanged 80.29 m walking level, descended and separately approached the garage at the curb opening."
+        }
       }
     },
     {
@@ -183690,9 +183809,40 @@
       "finding": "mismatch",
       "note": "A narrow shop with a high dark sign, pale trim and shaded entry stands beside a white open frontage. The model shows train windows here.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "7fbd475a18502c3cabcc6d1c7b4654cd367edfc7bca235ab22c716493177dcd7",
-        "note": "Deep opening below the white beam beside the bagel shop. The tree is further left and occupies more of the entry."
+        "revision": "irving-2",
+        "model": "2daf241d6b439f1787f64b65eea3491eab5e02071c71d412e04760d5bb696e38",
+        "note": "The small staked tree stands left of the entrance. The upper lights and lower door now occupy separate rows behind the broad white beam.",
+        "registration": {
+          "x": -5425.13,
+          "z": 2279.55,
+          "yaw": -1.9668006,
+          "recordedX": -5431.69,
+          "recordedZ": 2274.73,
+          "source": "cea0dcf1429089374b31360be28edace467e05815e1ae3a8e1e56ecd1ea2134a"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "cea0dcf1429089374b31360be28edace467e05815e1ae3a8e1e56ecd1ea2134a",
+          "date": "2026-10-06",
+          "photo": "8ec662817ff1f31e8b4faf679c0ea95c51e3dbb4481412ca36fec39cfbb5da0f",
+          "model": "8ede84213aa356924c320ab0bacc768f8b1d308cd5a3b12060adf88128086985",
+          "yaw": -1.9668006,
+          "note": "A full mature crown obscures the tall white recess and a single grid runs through the transom."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "7fbd475a18502c3cabcc6d1c7b4654cd367edfc7bca235ab22c716493177dcd7",
+          "note": "Deep opening below the white beam beside the bagel shop. The tree is further left and occupies more of the entry."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "2daf241d6b439f1787f64b65eea3491eab5e02071c71d412e04760d5bb696e38",
+          "use": "The recessed sales front with one high display opening fits retail on DAGid_111881_20261208 between the bay-fronted corner and bagel shop.",
+          "roof": "The two horizontal bands divide a single high opening. The stepped white cap is above the next storefront. Median roof height is 7.30 m over base.",
+          "doors": "The door is to the right of center between wide left and narrow right glass. It sits deep behind the piers.",
+          "windows": "White square jambs and a layered cornice frame the shadowed upper glazing. The lower display has warm narrow frames.",
+          "access": "The door walk reached 2.07 m behind the facade line and returned. A second direct walk met the sapling and stakes off the door axis."
+        }
       }
     },
     {
@@ -183709,9 +183859,31 @@
       "finding": "mismatch",
       "note": "The dark house has white window trim, a dormer and a white garage next to the laundry. The laundry image extends too far onto it.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "5d80b322783d0b32a9170475e29e159cc4288ab44583b5092805ce1e5c87208d",
-        "note": "Laundry sign and red trim in front of garage block, now distinct from it. The dark roof is cropped."
+        "revision": "irving-2",
+        "model": "578ac4f1ef4d533fe21809a43c541904bd690cba8e8771eeba87c37db7601620",
+        "note": "Paired glass doors, red window bases and a projecting blue canopy now line up under the bay. Walked both doors. The aligned photo cuts off the upper roof detail.",
+        "registration": {
+          "x": -6042.97,
+          "z": 2214.89,
+          "yaw": 1.5964879,
+          "recordedX": -6038.47,
+          "recordedZ": 2218.73,
+          "source": "36569982c861464e5e037750939dc2ad45f8d384db773445b31c1ff4403850a8"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "36569982c861464e5e037750939dc2ad45f8d384db773445b31c1ff4403850a8",
+          "date": "2026-10-06",
+          "photo": "ee12cab851833fb8a7d80d6a22f596d8ff140647e2ab982637815b05c2493f72",
+          "model": "1bfa74997c17d228ec28951e77c8f66875c139604ffc7ea1d0c5fb37c77f755d",
+          "yaw": 1.5964879,
+          "note": "The laundry has a single door below a rectangular band. It lacks the sloping shade and narrow arched side lights."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "5d80b322783d0b32a9170475e29e159cc4288ab44583b5092805ce1e5c87208d",
+          "note": "Laundry sign and red trim in front of garage block, now distinct from it. The dark roof is cropped."
+        }
       }
     },
     {
@@ -183728,9 +183900,31 @@
       "finding": "mismatch",
       "note": "The dark base and broad bay of the house directly beside the fence differ from the tall green game wall. The empty parcel is next door.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "8f099c99ae92e71eac14fa453f90299c9e59978510c70f8aabd84849e63d5854",
-        "note": "Two distinctly colored garages next to mesh fence. The tree obscures much of the smaller bay."
+        "revision": "irving-2",
+        "model": "f9182faceb68ee72d66f8c2969ebb255e615f50e1218ecb9d224244ecb658388",
+        "note": "The white garage, adjacent window and dark door have separate approaches. The upper red door connects to the neighboring stair. A vehicle obscures the base of the window and the extent of commercial use remains uncertain.",
+        "registration": {
+          "x": -6101.75,
+          "z": 2208.89,
+          "yaw": 1.3185971,
+          "recordedX": -6097.26,
+          "recordedZ": 2213.05,
+          "source": "7922ad9256d53f183c34966fca2796f73fb970601027d78ad9269e8af650d87b"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "7922ad9256d53f183c34966fca2796f73fb970601027d78ad9269e8af650d87b",
+          "date": "2026-10-06",
+          "photo": "13d471f490dc00d3910540945e784d19b846c6000d52c842fc877edb77f30ae4",
+          "model": "182a07cda7daf03a52d84fdc42a872faf2816c6c9d0d52ddd9725cfc1ce61291",
+          "yaw": 1.3185971,
+          "note": "A second green garage takes up the ground floor next to the white door. The red upper entrance has no landing."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "8f099c99ae92e71eac14fa453f90299c9e59978510c70f8aabd84849e63d5854",
+          "note": "Two distinctly colored garages next to mesh fence. The tree obscures much of the smaller bay."
+        }
       }
     },
     {
@@ -183775,9 +183969,31 @@
       "finding": "mismatch",
       "note": "A tan pair of shallow projections sits above a striped shop awning below a billboard. The game has flat rectangular windows and a deep dark lintel.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "1c51930a3fc6cc97453946545a207488e7fbab562d3d791152e7f7f87970c473",
-        "note": "Sign above two broad sections, canopy and tables are visible. Tree covers right bay."
+        "revision": "irving-2",
+        "model": "adf82f9556f18495a3e252df81c9ea22d7ddb2ed9131146c90b07c94d5ecbace",
+        "note": "The tree is lower, a separate door is visible to the left of the canopy and the cafe path passes the tables. Both walks reached the front. Street furniture and foliage conceal part of the right entrance.",
+        "registration": {
+          "x": -5308.89,
+          "z": 2291.37,
+          "yaw": -1.8889224,
+          "recordedX": -5313.17,
+          "recordedZ": 2289.9,
+          "source": "354e5ff357bd9808cac57342710248ba85baa65434962df122e7867114ec4cd7"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "354e5ff357bd9808cac57342710248ba85baa65434962df122e7867114ec4cd7",
+          "date": "2026-10-06",
+          "photo": "6f1b5b9238fd3b5a84f324ce5e459a3769c420361bd54b38c811363273f3d36d",
+          "model": "b6461ccde37ad3d8def4c1d748a33928734d46524fc81fdd154b9961c468d6f1",
+          "yaw": -1.8889224,
+          "note": "A tree covers most of the restaurant and the table at the left is across the entrance beside the dining room."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "1c51930a3fc6cc97453946545a207488e7fbab562d3d791152e7f7f87970c473",
+          "note": "Sign above two broad sections, canopy and tables are visible. Tree covers right bay."
+        }
       }
     },
     {
@@ -183794,9 +184010,31 @@
       "finding": "mismatch",
       "note": "A light shop with white pilasters and display windows beside the blue tower is missing from the game. The pickup partially covers the lower wall.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "8b1577d4b6547c87a59bd7231283cb226fc3bba99c5eb8fe1de555efd84bd4b2",
-        "note": "Blue upper wall and exterior escape framed by white hall and balcony building. Sign is clearer than in photo."
+        "revision": "irving-2",
+        "model": "d0ef464c9322e73853d985ac40e19c881f80a9d21991249cf870fb1eeb9993b3",
+        "note": "The small entry, outlined panels, fire escape and dark shop are visible together. Both doors are accessible. The residential classification and visible restaurant still need reconciliation.",
+        "registration": {
+          "x": -5308.89,
+          "z": 2291.37,
+          "yaw": 2.5488774,
+          "recordedX": -5313.17,
+          "recordedZ": 2289.9,
+          "source": "354e5ff357bd9808cac57342710248ba85baa65434962df122e7867114ec4cd7"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "354e5ff357bd9808cac57342710248ba85baa65434962df122e7867114ec4cd7",
+          "date": "2026-10-06",
+          "photo": "e27ff392de242c1a52bcdb67b47b47bad8e906c6e4ae17d5b96486726d92a39d",
+          "model": "14c32cada48e36ac1d2f2153c6b06c223fc016e139b5486aad7a7eedbb68451e",
+          "yaw": 2.5488774,
+          "note": "A repeated strip of glazing stands in for the separate light door. The upper left outlined panels are missing."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "8b1577d4b6547c87a59bd7231283cb226fc3bba99c5eb8fe1de555efd84bd4b2",
+          "note": "Blue upper wall and exterior escape framed by white hall and balcony building. Sign is clearer than in photo."
+        }
       }
     },
     {
@@ -184088,9 +184326,40 @@
       "finding": "mismatch",
       "note": "White stepped second floor and iron balcony over broad dark canopy.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "b7a77bc648c34d6e43610147fcd4c21fd6177d19d50593aaedce4807d6b4281e",
-        "note": "Arched central parapet, round inset, iron rail and three sash groups visible above dark awning. Blade sign missing."
+        "revision": "irving-2",
+        "model": "63f14dee46b26f267888932b76787dd7cf3e92b147fe0763c9f81c61a385eb01",
+        "note": "The dark band carries a perpendicular blade, the gallery has braces and a ladder and the four openings lead to distinct parts of the frontage.",
+        "registration": {
+          "x": -5331.92,
+          "z": 2288.42,
+          "yaw": 1.7268922,
+          "recordedX": -5337.35,
+          "recordedZ": 2286.56,
+          "source": "f26d5a53953994e402c90b82e751f3938ec309223338a719a3316e0d32fce560"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "f26d5a53953994e402c90b82e751f3938ec309223338a719a3316e0d32fce560",
+          "date": "2026-10-06",
+          "photo": "a0d153a5aa841a64149eb99f6875d2cc1b0a379ad35f00c05e70e6a6b2015f1c",
+          "model": "f4f771eab82369396b6286224eccc11c2efd2f384085e8b9d60de708c03b3b77",
+          "yaw": 1.7268922,
+          "note": "Two similar storefronts miss the left end opening, middle door and projecting sign. The upper gallery has no ladder to the roof."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "b7a77bc648c34d6e43610147fcd4c21fd6177d19d50593aaedce4807d6b4281e",
+          "note": "Arched central parapet, round inset, iron rail and three sash groups visible above dark awning. Blade sign missing."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "63f14dee46b26f267888932b76787dd7cf3e92b147fe0763c9f81c61a385eb01",
+          "use": "DAGid_112417_20261208 has a row of shop windows and separate access below upper rooms, consistent with its mixed retail record.",
+          "roof": "One upper floor, a raised center with a round vent and opposing tiled caps stand above the commercial floor. The main roof median is 9.16 m over base and the crest rises higher.",
+          "doors": "The dark opening at the left, slim door beside it and two doors between windows match the front and oblique views.",
+          "windows": "Three sets of three openings occupy the white upper wall. A long iron escape crosses the middle group and the navy band spans both shops.",
+          "access": "All four approaches stopped close to the projecting wall and returned. The projecting sign clears the walkway and no drive crosses the displays."
+        }
       }
     },
     {
@@ -184164,9 +184433,31 @@
       "finding": "mismatch",
       "note": "Low turquoise return below pipe rail, small high opening and bay to left.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "9db41339a77ba1d593cf602763592a8879eacea1c86421c432865d5c447c5e27",
-        "note": "Low side has horizontal boards and a plain pink disc. The neighboring auto opening remains indistinct."
+        "revision": "irving-2",
+        "model": "b02f438b79affa2cab2177a32dd85605eaeebd59a50c86e484488e6e6b396a2e",
+        "note": "The service bay now has a deep recess, white surround and separate office. All three routes passed including the corner shop. The Irving-facing row remains partly obscured.",
+        "registration": {
+          "x": -5271.68,
+          "z": 2315.62,
+          "yaw": 2.9803273,
+          "recordedX": -5274.87,
+          "recordedZ": 2314.12,
+          "source": "6870049448ac4784beadac132f716ba5243a9b24fb6d22166f4b0f3f4915a429"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "6870049448ac4784beadac132f716ba5243a9b24fb6d22166f4b0f3f4915a429",
+          "date": "2026-10-07",
+          "photo": "744721fa73120e8ea0da85f44afc14d81c825468e46ba49825c1ae0475d7f626",
+          "model": "17fb2e5fc35f2a4fb651b5f5403cd9315c9eed8975c6305e65a9efa60991c3a6",
+          "yaw": 2.9803273,
+          "note": "The turquoise wall continues across the entire avenue frontage and closes a garage near the tall neighbor."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "9db41339a77ba1d593cf602763592a8879eacea1c86421c432865d5c447c5e27",
+          "note": "Low side has horizontal boards and a plain pink disc. The neighboring auto opening remains indistinct."
+        }
       }
     },
     {
@@ -184202,9 +184493,40 @@
       "finding": "mismatch",
       "note": "Single tall red fascia over low retail glazing beside white stucco.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "3338f4c0cf68ffc375dbc4f2c90b531894e869ec6ec49aec401a0f55312071bc",
-        "note": "Low red shop below the tile edge on the right. Tree blocks part of sign at this angle."
+        "revision": "irving-2",
+        "model": "f16db50a81e7c06c5966b5c5478b558b6b9afbcd7b7eba69ae7c23c22b7d7c9a",
+        "note": "The shop has two inward returns and paired doors behind the red band. Both paths reached the back of the recess.",
+        "registration": {
+          "x": -5349.16,
+          "z": 2287.26,
+          "yaw": 1.2864323,
+          "recordedX": -5354.83,
+          "recordedZ": 2284.42,
+          "source": "4c9df8b0b232ce0c6366a608641c8b468ecb292098cefb2677664596c6fd990a"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "4c9df8b0b232ce0c6366a608641c8b468ecb292098cefb2677664596c6fd990a",
+          "date": "2026-10-06",
+          "photo": "3dc3bd224fca71532045bf15f0108ad6f931a994c80880ecc5d0b4a87621b058",
+          "model": "248ad9773d4b531d53327643e22b3743ad2456617661744634d90865d2143c1a",
+          "yaw": 1.2864323,
+          "note": "A tree and flush dark wall fill the center where the photo shows two angled cases and an entrance beneath a blade sign."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "3338f4c0cf68ffc375dbc4f2c90b531894e869ec6ec49aec401a0f55312071bc",
+          "note": "Low red shop below the tile edge on the right. Tree blocks part of sign at this angle."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "f16db50a81e7c06c5966b5c5478b558b6b9afbcd7b7eba69ae7c23c22b7d7c9a",
+          "use": "A single low commercial unit with display cases beneath the fascia agrees with the retail record for DAGid_112416_20261208.",
+          "roof": "The shop has one level and a tiled edge well below the Mission parapet to the left. The 4.81 m median matches the low roof.",
+          "doors": "The inward returns frame two glazed leaves at the center. The narrow opening at the right edge of the photo belongs to the next building.",
+          "windows": "A red sign field with a thin pale border sits over tall glass on dark bases. The projecting blade comes out above the entry.",
+          "access": "Walked both leaves between the projecting cases to the back wall 1.23 m inside the street line. No tree or curb ramp interrupts the threshold."
+        }
       }
     },
     {
@@ -184221,9 +184543,40 @@
       "finding": "mismatch",
       "note": "Flat brown return and balcony slabs beside dark blue pair of white oriels.",
       "recheck": {
-        "revision": "irving-stores",
-        "model": "a04ccc9b593f109dd4863c5cfc0801b664faefc6bd3b33b50ed15f24899723ed",
-        "note": "Blue garage base set forward of white windows beside laundry, simplified compared with original."
+        "revision": "irving-2",
+        "model": "1ba28153172cfab450736d37b7c861c71cc2a5dbf517893a8d518ee86f84260c",
+        "note": "The tree is clear of the low front. Three small lights sit halfway up the garage alongside a narrow entrance and wide barred window.",
+        "registration": {
+          "x": -6050.21,
+          "z": 2214.42,
+          "yaw": 1.861826,
+          "recordedX": -6045.21,
+          "recordedZ": 2218.19,
+          "source": "a98b3cf27e0ec79bc34d71b9480fc2fbc9617af488eab4246f44a4fab367ba0b"
+        },
+        "alignedBaseline": {
+          "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+          "source": "a98b3cf27e0ec79bc34d71b9480fc2fbc9617af488eab4246f44a4fab367ba0b",
+          "date": "2026-10-06",
+          "photo": "4df336550286e3ea498dd96809e82ca9279b97f405edd1e97d3de1ee2a018638",
+          "model": "666a2a1f6db120ebf5676d126c14f1243dcb8bbc78eb911e5d24f91fec0ba780",
+          "yaw": 1.861826,
+          "note": "The mature trunk is across the door to the right of the garage. The white panel has one continuous top row of glazing and the window lacks bars."
+        },
+        "previous": {
+          "revision": "irving-stores",
+          "model": "a04ccc9b593f109dd4863c5cfc0801b664faefc6bd3b33b50ed15f24899723ed",
+          "note": "Blue garage base set forward of white windows beside laundry, simplified compared with original."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "1ba28153172cfab450736d37b7c861c71cc2a5dbf517893a8d518ee86f84260c",
+          "use": "The low blue unit and independent upper dwelling agree with the mixed frontage of DAGid_112748_20261208. No active tenant can be read.",
+          "roof": "Three levels plus a small light dormer. The first roof is well forward of the dark upper rooms. The laser median is 9.47 m above base.",
+          "doors": "The left garage is narrower than the right window and entry together. The gate and the terrace door higher up are distinct.",
+          "windows": "The dark recessed upper wall has a single left sash and a white triple group over the bay. Pale blue trim frames the lower openings.",
+          "access": "Walked the garage axis in line with the three metre curb cut and reached the narrow entrance independently. Both return routes cleared the tree."
+        }
       }
     },
     {
@@ -310492,6 +310845,67 @@
           "recordedX": -5668.73,
           "recordedZ": 4525.61,
           "source": "94bfc6cf3de19f3b4a6f964afd0deb01647565d3a64345d056d15d9029b6e70a"
+        }
+      }
+    },
+    {
+      "id": "0035006",
+      "segment": "7292000",
+      "angle": 4,
+      "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+      "source": "a1bc15643d870ee4cb07e751c150e35f084e809788e1b98bb24ce0de1cdcba78",
+      "date": "2026-10-06",
+      "photo": "7d56922cd0692ee93acf31bb66bb7366bf4acfef38be202aff97af056dda685d",
+      "model": "65967fc9541e27d08d44b5f5ac50d42d199288778e4f5c12d6a438672a255b9f",
+      "yaw": 2.0095734,
+      "note": "The only flush shop door is on the right and a tree stands under the balconies. The October views show a wide dark entrance to the left and a separate narrow recess at the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-2",
+        "model": "cdfbec0fba14dea5f8dcae1f3bebea4f82367c05ec226a7165e46d67ca65967c",
+        "note": "Two pale piers, a dark left door, broad glass and a sheltered door now sit below the stacked projecting parapets.",
+        "registration": {
+          "x": -6055.65,
+          "z": 2215.86,
+          "yaw": 2.0095734,
+          "recordedX": -6050.2,
+          "recordedZ": 2217.78,
+          "source": "a1bc15643d870ee4cb07e751c150e35f084e809788e1b98bb24ce0de1cdcba78"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "cdfbec0fba14dea5f8dcae1f3bebea4f82367c05ec226a7165e46d67ca65967c",
+          "use": "The two shopfront entrances beneath flats on DAGid_112747_20261208 agree with mixed retail use.",
+          "roof": "The neighboring dormer view shows the flat parapet above two upper floors. The 9.6 m median and 88.28 m roof agree with that section.",
+          "doors": "The wide entrance on the left faces the street. The right door is back one step in plan past the pier and next to the blue gate.",
+          "windows": "Two brown projecting balconies with a low metal guard sit to the right of dark horizontal window bands. The upper ladder rises past the roof.",
+          "access": "The sidewalk leads to each opening. The second walk passed behind the plane of the window and reached the door 0.82 m back. Both returned to grade."
+        }
+      }
+    },
+    {
+      "id": "0008519",
+      "segment": "7285000",
+      "angle": 4,
+      "baseline": "d7c7bdcc542c7d0ed377e33be210d716fd548a78",
+      "source": "9f7efe8125233cb1bdf93cbd5f073542e377824db6dd52ac8f1acac5c9f669b4",
+      "date": "2026-10-06",
+      "photo": "527b389cf23153da8c3b9ddd7ed5ccb551e708bc92ae8577a1724dc0fd72f0cf",
+      "model": "fe6dd03967971481a933b0c998716cc4165447dc063d9b46ace46deded3619dd",
+      "yaw": -1.1089689,
+      "note": "The bagel shop lacks a divided transom and both ground floors appear as the same sequence of panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-2",
+        "model": "7365bcd85e891c8d6ba6bcc215df3ad3651128499d4031ed2ea01adbc656c3aa",
+        "note": "The narrow left frontage now has a paired transom and wide right entrance. The red sign sits above a separate hardware entrance. Both walks passed but trees and parked vehicles obscure the middle division.",
+        "registration": {
+          "x": -5425.98,
+          "z": 2279.51,
+          "yaw": -1.1089689,
+          "recordedX": -5423.03,
+          "recordedZ": 2275.71,
+          "source": "9f7efe8125233cb1bdf93cbd5f073542e377824db6dd52ac8f1acac5c9f669b4"
         }
       }
     }
