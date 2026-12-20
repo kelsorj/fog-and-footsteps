@@ -1,16 +1,16 @@
 # Street verification by neighborhood
 
-**98 of 176,347 buildings (0.0556%)** have passed all five street checks. **176,249** still need verification.
+**104 of 176,347 buildings (0.0590%)** have passed all five street checks. **176,243** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 12,688 usable street comparisons, 8,186 buildings originally showed differences and 4,502 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 12,688 usable street comparisons, 8,189 buildings originally showed differences and 4,499 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 98 | 0.0556% | 176,249 | 12,590 | 1,650 | 162,009 | 0 |
+| Citywide | 176,347 | 104 | 0.0590% | 176,243 | 12,584 | 1,650 | 162,009 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 0 | 0.00% | 7,050 | 32 | 3 | 7,015 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
@@ -28,7 +28,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Lincoln Park | 127 | 0 | 0.00% | 127 | 83 | 25 | 19 | 0 |
 | Lone Mountain/USF | 2,495 | 0 | 0.00% | 2,495 | 201 | 1 | 2,293 | 0 |
 | Marina | 4,415 | 0 | 0.00% | 4,415 | 19 | 2 | 4,394 | 0 |
-| McLaren Park | 233 | 20 | 8.58% | 213 | 156 | 40 | 17 | 0 |
+| McLaren Park | 233 | 26 | 11.16% | 207 | 150 | 40 | 17 | 0 |
 | Mission | 8,139 | 1 | 0.0123% | 8,138 | 67 | 15 | 8,056 | 0 |
 | Mission Bay | 420 | 0 | 0.00% | 420 | 7 | 0 | 413 | 0 |
 | Nob Hill | 1,792 | 0 | 0.00% | 1,792 | 13 | 3 | 1,776 | 0 |

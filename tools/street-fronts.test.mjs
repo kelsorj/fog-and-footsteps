@@ -22,7 +22,7 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
   const { terraceHome, universityBarrier } = await server.ssrLoadModule('/src/universityTerrace.ts')
   const { universityHome, universityDrives } = await server.ssrLoadModule('/src/universityHomes.ts')
   const { harvardHome, harvardDrives } = await server.ssrLoadModule('/src/harvardHomes.ts')
-  const { brookdaleHome } = await server.ssrLoadModule('/src/brookdaleHomes.ts')
+  const { brookdaleHome, brookdaleOpenings } = await server.ssrLoadModule('/src/brookdaleHomes.ts')
   const { westernFronts } = await server.ssrLoadModule('/src/westernFronts.ts')
   const { bayviewFronts } = await server.ssrLoadModule('/src/bayviewFronts.ts')
   const { missionFronts } = await server.ssrLoadModule('/src/missionFronts.ts')
@@ -36,6 +36,35 @@ test('Surveyed fronts keep their collision and roof profiles when approaching on
     read('index').grid,
     Float32Array.from(new Int16Array(bytes.buffer), (x) => x / 100),
   )
+  const { openingTiles } = await server.ssrLoadModule('/src/curbOpenings.ts')
+  const cuts = openingTiles(new Uint32Array(new Uint8Array(readFileSync('public/world/curb-openings.bin')).buffer))
+  const fronts = new Set()
+  for (const tile of ['-11_34', '-11_35', '-5_31']) {
+    const [tx, tz] = tile.split('_').map(Number)
+    const words = cuts.get(tile)
+    for (const lot of read(tile).b) {
+      const opening = brookdaleOpenings(lot)
+      if (!opening) continue
+      const { edge, gateX, span, u, narrow, flats } = opening
+      const face = new Wall(new Batch(terrain, {}), ...lot.p[edge], ...lot.p[(edge + 1) % lot.p.length])
+      const gateHalf = narrow ? 0.875 : flats ? 0.61 : 0.72
+      assert.ok(gateX > gateHalf && gateX + gateHalf < face.len, lot.id)
+      assert.ok(u > span / 2 && u + span / 2 < face.len, lot.id)
+      assert.ok(Math.abs(u - gateX) > span / 2 + gateHalf, lot.id)
+      // Brookdale curves downhill. Test each garage in its own wall frame.
+      let aligned = false
+      for (let j = 0; j < words.length; j += 2) {
+        const x = tx * 250 + ((words[j] & 65535) - 1000) / 100 - face.x
+        const z = tz * 250 + ((words[j] >>> 16) - 1000) / 100 - face.z
+        const v = z * face.dx - x * face.dz
+        const half = (words[j + 1] >>> 16) / 200
+        if (v > 0 && v < 10 && Math.abs(x * face.dx + z * face.dz - u) < half - 0.25) aligned = true
+      }
+      assert.ok(aligned, 'No curb cut at garage ' + lot.id)
+      fronts.add(lot.id)
+    }
+  }
+  assert.equal(fronts.size, 18)
   const { eucalyptusPorch, springfieldHouse } = await server.ssrLoadModule('/src/eucalyptus.ts')
   const { sideSteps, hasSideSteps } = await server.ssrLoadModule('/src/sideSteps.ts')
   const { measuredHeight } = await server.ssrLoadModule('/src/surveyLevels.ts')

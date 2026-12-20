@@ -298846,9 +298846,31 @@
       "finding": "obscured",
       "note": "The bright green garage home is one of a similar row. The camera cannot isolate its footprint between the adjacent houses.",
       "recheck": {
-        "model": "dc9c785473d9353686aa3aabab2ead579c7c7f69e157b9336364fb2b1b462b08",
-        "revision": "brookdale-homes",
-        "note": "Green wall and garage with white bars appear between ochre and cream facades. The camera points near a parcel boundary and the decorative trim is simplified."
+        "revision": "brookdale-2",
+        "model": "f3cbf7b7d7c6ceb4a1aa9cbb1e04bc5984b09f7369aa4f2307faf7ff3aa9e08d",
+        "note": "Restored the light lines, diamond accents and tall green end. The original camera assignment was obscured, so this remains a partial comparison.",
+        "registration": {
+          "x": -2608.16,
+          "z": 8738.64,
+          "yaw": 1.1550125,
+          "recordedX": -2605.13,
+          "recordedZ": 8736.3,
+          "source": "21b6509214402146fec5ebacbaa90e7cb6f80418c70c4a0e31b3d80eae150ab5"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "21b6509214402146fec5ebacbaa90e7cb6f80418c70c4a0e31b3d80eae150ab5",
+          "date": "2016-09-20",
+          "photo": "ae750db3bff25ddec67b9034cbd4ce669793c26d9650ad8ffb2ea9a8f8db03d7",
+          "model": "310e0d80c31828f1366d5bdf28361280fdaa37393eafbb9b9bc541078a180610",
+          "yaw": 1.1550125,
+          "note": "Vertical garage divisions and a dark gate replace horizontal details and pale decorative metalwork."
+        },
+        "previous": {
+          "model": "dc9c785473d9353686aa3aabab2ead579c7c7f69e157b9336364fb2b1b462b08",
+          "revision": "brookdale-homes",
+          "note": "Green wall and garage with white bars appear between ochre and cream facades. The camera points near a parcel boundary and the decorative trim is simplified."
+        }
       }
     },
     {
@@ -298877,9 +298899,31 @@
       "finding": "obscured",
       "note": "A pink and white garage pair is visible but the model center crosses a different section of the row. Exact lot uncertain.",
       "recheck": {
-        "model": "61bfc44940480b58cf2bc34b7583cac87bd92d256fa861d11cd91cc982be7395",
-        "revision": "brookdale-homes",
-        "note": "The light green upper wall, horizontal stripe and right gate align with the adjoining pink home in the sequence. The camera shift and parked cars limit an exact comparison."
+        "revision": "brookdale-2",
+        "model": "b0930324f21e72436963f982739b53300490810054fc0281f9e60ffcbbc9b1f3",
+        "note": "Divided the garage lights and both window groups. The pickup masks the entry. The higher rear section is based on elevation data.",
+        "registration": {
+          "x": -2639.71,
+          "z": 8752.77,
+          "yaw": 1.2037664,
+          "recordedX": -2634.56,
+          "recordedZ": 8753.91,
+          "source": "937612d62d1490200300b3306dee79b7abe2db7d5e305b7abe7c0b6b65598bb4"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "937612d62d1490200300b3306dee79b7abe2db7d5e305b7abe7c0b6b65598bb4",
+          "date": "2016-09-20",
+          "photo": "c1de98a5a4ee71a28d0305f32a5f83fbe3fdc6e7e7d03ddcaa66f548b6691355",
+          "model": "899db6bc24f6fa24d6e27243364966b24547fe26d9a1affbae0fdd046df79805",
+          "yaw": 1.2037664,
+          "note": "The pale green upper windows are plain and the garage has an uninterrupted dark stripe."
+        },
+        "previous": {
+          "model": "61bfc44940480b58cf2bc34b7583cac87bd92d256fa861d11cd91cc982be7395",
+          "revision": "brookdale-homes",
+          "note": "The light green upper wall, horizontal stripe and right gate align with the adjoining pink home in the sequence. The camera shift and parked cars limit an exact comparison."
+        }
       }
     },
     {
@@ -298908,9 +298952,31 @@
       "finding": "obscured",
       "note": "Pink siding and a blue garage are visible but the centerline falls between the models. The row cannot be paired reliably.",
       "recheck": {
-        "model": "818234ab42b36cfc00fcf19460f458a138cfd2ffebeef0a5311e22b125b9136f",
-        "revision": "brookdale-homes",
-        "note": "The blue garage, gate and two upper openings are visible beside the green house. The stonework at the base and window proportions differ."
+        "revision": "brookdale-2",
+        "model": "01e9f8216a7ec7ced337d0a0ea193ca132f85d487310e4aa088089efc288620e",
+        "note": "Pink cladding now surrounds both openings with glazing across the blue door. The car cuts across the gate and pavement.",
+        "registration": {
+          "x": -2628.72,
+          "z": 8751.3,
+          "yaw": 1.4394547,
+          "recordedX": -2626.3,
+          "recordedZ": 8751.56,
+          "source": "228c1ebb168bc288f5f8766993f859545a495614532cbbc73075e3c84c99f939"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "228c1ebb168bc288f5f8766993f859545a495614532cbbc73075e3c84c99f939",
+          "date": "2016-09-20",
+          "photo": "43d7210786ad2a153bb5c5e36703041865b31e4e9c16777e63c72dfd358d7a3d",
+          "model": "0467abe7c1dd91489b2512d151a18d62bea26c1275ffb132da31040482346bd8",
+          "yaw": 1.4394547,
+          "note": "The pink front lacks the stonework and the smaller inset in the blue garage."
+        },
+        "previous": {
+          "model": "818234ab42b36cfc00fcf19460f458a138cfd2ffebeef0a5311e22b125b9136f",
+          "revision": "brookdale-homes",
+          "note": "The blue garage, gate and two upper openings are visible beside the green house. The stonework at the base and window proportions differ."
+        }
       }
     },
     {
@@ -298926,9 +298992,40 @@
       "finding": "mismatch",
       "note": "The paired projections over a garage and gated door are replaced by a flat facade with three upper windows.",
       "recheck": {
-        "model": "fa660a0feb6f9f1267a6f52195f45824c7de9dbf2d13890b8bf0545dac0cbc3f",
-        "revision": "brookdale-homes",
-        "note": "The olive front, pale bay surround and shrub beside the gate appear next to twin gray projections. Garage color and trim depth differ."
+        "revision": "brookdale-2",
+        "model": "172121284f4714a27ba7432e19c5324956fb2f104c8c804c3544feb8c1702f42",
+        "note": "The shutter pair, white ironwork and darker garage with a pale central stile now match the aligned front.",
+        "registration": {
+          "x": -2590.24,
+          "z": 8720.51,
+          "yaw": 0.4914095,
+          "recordedX": -2585.26,
+          "recordedZ": 8716.47,
+          "source": "6225276a6cf01c61bb13c0188e71cb2a4a2ec1ba5eb2e9a7e1ce3f3123a92ab5"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "6225276a6cf01c61bb13c0188e71cb2a4a2ec1ba5eb2e9a7e1ce3f3123a92ab5",
+          "date": "2016-09-20",
+          "photo": "2000bce6981964a7aca00895992d2a22c5cd569763a3e912298aaa06d4552cb3",
+          "model": "5fc8a5b653e8386d519251e0099c8c72ef9ca9bc1bbc50eb2d5d62d3dd4dbb9d",
+          "yaw": 0.4914095,
+          "note": "The olive house has a white garage, no shutter crosses and a plain grille."
+        },
+        "previous": {
+          "model": "fa660a0feb6f9f1267a6f52195f45824c7de9dbf2d13890b8bf0545dac0cbc3f",
+          "revision": "brookdale-homes",
+          "note": "The olive front, pale bay surround and shrub beside the gate appear next to twin gray projections. Garage color and trim depth differ."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "172121284f4714a27ba7432e19c5324956fb2f104c8c804c3544feb8c1702f42",
+          "use": "Residential DAGid_42129_20261208 matches the private gated house downhill of the blue cornice.",
+          "roof": "Two storeys to the 73.3 m roof with a small higher edge over the right room.",
+          "doors": "Two columns of olive garage panels, planting between openings and white pedestrian ironwork.",
+          "windows": "White shutter boards with dark crosses, olive wall, supports below the left sill and a projecting right window.",
+          "access": "The left driveway lines up with the curb cut. The shrub leaves both the drive and the right entry route clear on the round trips."
+        }
       }
     },
     {
@@ -298957,9 +299054,31 @@
       "finding": "mismatch",
       "note": "Two upper openings and a garage in the pale row contrast with three upper windows and two at sidewalk level.",
       "recheck": {
-        "model": "d62a08f7c9ca42f8f29cbb46cf4971c700f27e08b8e1e301ce38b90eddc05828",
-        "revision": "brookdale-homes",
-        "note": "The upper windows and garage sequence are visible. The yellow front in the photo is one position farther right in the render and the patterned base is simplified."
+        "revision": "brookdale-2",
+        "model": "80b1d1d8a6fd5c261d625a8a6b5442742ce06e2cfa3c384b7d42ea456bcb9a79",
+        "note": "The stone facing, upper siding and grille are visible. Cars block the foot of both openings.",
+        "registration": {
+          "x": -2651.07,
+          "z": 8757.88,
+          "yaw": 0.7771907,
+          "recordedX": -2643.49,
+          "recordedZ": 8757.62,
+          "source": "b156145307eb637d4db56f993502a32518b24b2da63142da6f247f003014138e"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "b156145307eb637d4db56f993502a32518b24b2da63142da6f247f003014138e",
+          "date": "2016-09-20",
+          "photo": "0bb6a23efbf3d258d1a6ddc4b313b709dfd361f40e916bf3e6995d0a230dcd88",
+          "model": "46be3db02e44215acd3102b6c87c48f06d6585f262854e0d2fcf392ec19ede3c",
+          "yaw": 0.7771907,
+          "note": "A solid maroon band replaces the pale stone facing around the left gate and right garage."
+        },
+        "previous": {
+          "model": "d62a08f7c9ca42f8f29cbb46cf4971c700f27e08b8e1e301ce38b90eddc05828",
+          "revision": "brookdale-homes",
+          "note": "The upper windows and garage sequence are visible. The yellow front in the photo is one position farther right in the render and the patterned base is simplified."
+        }
       }
     },
     {
@@ -298975,9 +299094,40 @@
       "finding": "mismatch",
       "note": "Projecting upper window boxes, patterned gates and garage doors are absent from the straight lower wall.",
       "recheck": {
-        "model": "9c9bd720c9defa34e6bc078e5d518aa8deb120c8cd224a341370dc365881ede1",
-        "revision": "brookdale-homes",
-        "note": "Twin gray upper projections are visible over the garage and entry. The real left window is narrower and the entry has an arch."
+        "revision": "brookdale-2",
+        "model": "6157a5d6c6465393e33386ee0e2d343d0aedb2cd49ac3d48aea01202d4c81d00",
+        "note": "The darker frame now encloses raised gray panels and the right room has an upper crest and brackets.",
+        "registration": {
+          "x": -2595.79,
+          "z": 8724.1,
+          "yaw": 0.6448789,
+          "recordedX": -2592.03,
+          "recordedZ": 8723.22,
+          "source": "5e1d78911336bce8db8f21dbe1fa714372e62b49abf8d6217ba99d8a67f0e496"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "5e1d78911336bce8db8f21dbe1fa714372e62b49abf8d6217ba99d8a67f0e496",
+          "date": "2016-09-20",
+          "photo": "d907b8a9253bb571bf8a6fd71b2d53273b1afb97a73ea513d61fdeadca00d286",
+          "model": "cde302e8ea20146ede252b30ba3676663246ecc97a687e2625f9cffe3bd489ad",
+          "yaw": 0.6448789,
+          "note": "The paired rooms lack the right crest and dark surrounds. The garage has a light grid on dark panels."
+        },
+        "previous": {
+          "model": "9c9bd720c9defa34e6bc078e5d518aa8deb120c8cd224a341370dc365881ede1",
+          "revision": "brookdale-homes",
+          "note": "Twin gray upper projections are visible over the garage and entry. The real left window is narrower and the entry has an arch."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "6157a5d6c6465393e33386ee0e2d343d0aedb2cd49ac3d48aea01202d4c81d00",
+          "use": "The home between olive and pink matches residential DAGid_42128_20261208.",
+          "roof": "Two upper projections above street level, with a flat roof near 73.3 m and a higher trim line at right.",
+          "doors": "Dark frame around five rows of inset garage panels alongside the arched iron gate.",
+          "windows": "Muted brown-gray finish, two divided windows, dark cornice and a light horizontal rail on the right.",
+          "access": "The parked sedan leaves the house thresholds in view. Walks met the left drive and gate, then returned within six centimetres."
+        }
       }
     },
     {
@@ -299073,9 +299223,31 @@
       "finding": "mismatch",
       "note": "Paired raised sections over garage doors and gated entries differ from the single flat dark facade.",
       "recheck": {
-        "model": "acc35a1dbc724aeb6b28c467cf05493eab22b61a8a1106e4d1e6d90a379886ae",
-        "revision": "brookdale-homes",
-        "note": "The pink projecting bay above the grille and the paneled garage appear beside the brown home. Gate pattern and parapet ornaments differ."
+        "revision": "brookdale-2",
+        "model": "3acf4ea8360d162baf4136663681b11885183b4e1cf0cde7653ddfc5b24ebfbf",
+        "note": "Rechecked the raised cap, white bars and upper garage lights. The SUV hides the lower gate approach.",
+        "registration": {
+          "x": -2602.02,
+          "z": 8730.11,
+          "yaw": 0.578302,
+          "recordedX": -2598.59,
+          "recordedZ": 8729.88,
+          "source": "deeb5958925d89d5a04d699aad7685a94352b0c535005ed31449919227c406b5"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "deeb5958925d89d5a04d699aad7685a94352b0c535005ed31449919227c406b5",
+          "date": "2016-09-20",
+          "photo": "7b2c7429654fbc3a8c31fcb1f3c172bd472d196ce5de545afdd06d8d43d81cfa",
+          "model": "d0df41b9fc3da3e311ac010e21eaab80de45468495120403353164ef14162951",
+          "yaw": 0.578302,
+          "note": "The pink room lacks the double parapet, grille and dark band at the garage."
+        },
+        "previous": {
+          "model": "acc35a1dbc724aeb6b28c467cf05493eab22b61a8a1106e4d1e6d90a379886ae",
+          "revision": "brookdale-homes",
+          "note": "The pink projecting bay above the grille and the paneled garage appear beside the brown home. Gate pattern and parapet ornaments differ."
+        }
       }
     },
     {
@@ -299109,9 +299281,31 @@
       "finding": "partial",
       "note": "Part of a beige garage front is visible but the red truck covers the lower doorway and the left edge is cut off.",
       "recheck": {
-        "model": "83ff53da21cd2539e29044bd053f9eaac19a435625b132a9526e08c31ccb3ab0",
-        "revision": "brookdale-homes",
-        "note": "The cream facade and light garage with grid are visible. The red truck in the photo hides the lower entry, and the roof edge differs."
+        "revision": "brookdale-2",
+        "model": "a65291189041cd0c581acb1f7788fbe318e76c311d584a818cd43abb121e76c2",
+        "note": "The grille, cream panel grid and small pier ornaments now show. The red pickup blocks the entry.",
+        "registration": {
+          "x": -2618.41,
+          "z": 8743.91,
+          "yaw": 0.8682932,
+          "recordedX": -2611.68,
+          "recordedZ": 8742,
+          "source": "b1ddc9d4372d1aeed3d778c54fde619b5a39d48c7f1de49c36d1154cc6c4bdf5"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "b1ddc9d4372d1aeed3d778c54fde619b5a39d48c7f1de49c36d1154cc6c4bdf5",
+          "date": "2016-09-20",
+          "photo": "188dc664f04fcac5c81c0ace1df4058a6faeecfc0da5824e666cd9bb05d3f602",
+          "model": "0fd5b0efe0c9a097dbac0968e60c9c05f4378632fda5c8ad8ee417c44edbdcbf",
+          "yaw": 0.8682932,
+          "note": "The cream house lacks the left diamond accents and the garage divisions are faint."
+        },
+        "previous": {
+          "model": "83ff53da21cd2539e29044bd053f9eaac19a435625b132a9526e08c31ccb3ab0",
+          "revision": "brookdale-homes",
+          "note": "The cream facade and light garage with grid are visible. The red truck in the photo hides the lower entry, and the roof edge differs."
+        }
       }
     },
     {
@@ -299127,9 +299321,31 @@
       "finding": "mismatch",
       "note": "The long gray garage and two upper windows are replaced by a narrow door and three upper windows.",
       "recheck": {
-        "model": "04c51267c61e0b1c1d1d22d137888a1e7a31facf1c9db9102f33ceb32a4efd7a",
-        "revision": "brookdale-homes",
-        "note": "The broad garage and upper pair with the entrance to the right appear. The sloping apron and gate detailing are different."
+        "revision": "brookdale-2",
+        "model": "378a02055019ea7910b2e568d91a1557dfeb223d439a9337808a34aa9c5e790a",
+        "note": "Both features now show but the pole and car interrupt the approach. No matching land-use record.",
+        "registration": {
+          "x": -2622.96,
+          "z": 8746.4,
+          "yaw": 1.2413981,
+          "recordedX": -2618.48,
+          "recordedZ": 8747.31,
+          "source": "5db00eb52ef533cc451fef2b3c66fde800616422f1745389a2b4354c397235e9"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "5db00eb52ef533cc451fef2b3c66fde800616422f1745389a2b4354c397235e9",
+          "date": "2016-09-20",
+          "photo": "092b0c56ec9217f626ef3cb43d843a91dd5e81ad2e8cd963c23cf646a6420bbb",
+          "model": "77817750a85db088ea88a98f80b8f71b85420f23342a6e9216785092a7e2095a",
+          "yaw": 1.2413981,
+          "note": "The gray house lacks garage lights and the right upper window grid."
+        },
+        "previous": {
+          "model": "04c51267c61e0b1c1d1d22d137888a1e7a31facf1c9db9102f33ceb32a4efd7a",
+          "revision": "brookdale-homes",
+          "note": "The broad garage and upper pair with the entrance to the right appear. The sloping apron and gate detailing are different."
+        }
       }
     },
     {
@@ -299158,9 +299374,31 @@
       "finding": "mismatch",
       "note": "Peach siding, a gridded garage on the right and two upper openings replace the model's three upper windows over two lower windows.",
       "recheck": {
-        "model": "dcf3427a0b44b361692fada9e24f5b1588630afd76ba69dd258d405724be315b",
-        "revision": "brookdale-homes",
-        "note": "The peach home has paired upper windows, a left gate and a brown gridded garage. Garage rails are lighter and the sidewalk grade differs."
+        "revision": "brookdale-2",
+        "model": "524829d5ab405b88da29c47eb43bde8537bf931585ca2b25d9338f3975960a55",
+        "note": "The gridded windows have side shutters and the gate has diagonal bars. A white sedan blocks the lower part.",
+        "registration": {
+          "x": -2655.2,
+          "z": 8754.74,
+          "yaw": 1.8488287,
+          "recordedX": -2658.23,
+          "recordedZ": 8756.92,
+          "source": "427c5bd5d5829ce7bacd764b597f0ffe32d313cf6216ad8464e645f91d0b2a15"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "427c5bd5d5829ce7bacd764b597f0ffe32d313cf6216ad8464e645f91d0b2a15",
+          "date": "2016-09-20",
+          "photo": "80787abfce54717dab94bb5d49d90634d489f6536ae856ec3afbe000976d4ed7",
+          "model": "e17bfc7d007a662570873c4f348818be8dbb90a87819e83508328b02c20ce16a",
+          "yaw": 1.8488287,
+          "note": "No shutters or grille pattern on the tan frontage with a brown garage."
+        },
+        "previous": {
+          "model": "dcf3427a0b44b361692fada9e24f5b1588630afd76ba69dd258d405724be315b",
+          "revision": "brookdale-homes",
+          "note": "The peach home has paired upper windows, a left gate and a brown gridded garage. Garage rails are lighter and the sidewalk grade differs."
+        }
       }
     },
     {
@@ -299233,9 +299471,40 @@
       "finding": "mismatch",
       "note": "The muted green house has two upper windows, a metal gate and a broad garage. The model has three upper windows above a pair of lower ones.",
       "recheck": {
-        "model": "20077033c8cf927d9ed0ec010881b041b02fb9aa86c50ba3b7ef878d320b55ae",
-        "revision": "brookdale-homes",
-        "note": "The muted green upper story, left gate and broad right garage now appear. The window divisions and dark glazing differ."
+        "revision": "brookdale-2",
+        "model": "7fece52edf9d6e1a8a1e9878197b5761524cf390656f2595b8d6c556a73a468b",
+        "note": "The second garage row is glazed and the gate has diagonal bars. Both upper windows have contrasting shutter boards.",
+        "registration": {
+          "x": -2666.16,
+          "z": 8754.59,
+          "yaw": 2.2118267,
+          "recordedX": -2667.85,
+          "recordedZ": 8752.95,
+          "source": "7af9650a59671a1664a52317047fb378066b2493907048e756f22e561f2fc062"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "7af9650a59671a1664a52317047fb378066b2493907048e756f22e561f2fc062",
+          "date": "2016-09-20",
+          "photo": "210ce71183492a12cfbe41b2172cf4159eb54b41962221ea7d58125e2468dfe7",
+          "model": "12ccb5d9c8130b780c49e183aa47154102e122828e3bc1e5fe47a568d3e07896",
+          "yaw": 2.2118267,
+          "note": "The gray-green house is missing the dark shutters, window grids and band of garage glass."
+        },
+        "previous": {
+          "model": "20077033c8cf927d9ed0ec010881b041b02fb9aa86c50ba3b7ef878d320b55ae",
+          "revision": "brookdale-homes",
+          "note": "The muted green upper story, left gate and broad right garage now appear. The window divisions and dark glazing differ."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "7fece52edf9d6e1a8a1e9878197b5761524cf390656f2595b8d6c556a73a468b",
+          "use": "Residential DAGid_42057_20261208 corresponds to the gated house between the coral and peach fronts.",
+          "roof": "Two storeys under a shallow cap at about 65.2 m with no upper projection.",
+          "doors": "Left security grille and white right garage with a narrow dark band under the header row.",
+          "windows": "Gray-green stucco and dark side shutters flanking the two gridded upper windows.",
+          "access": "The aligned garage cut and the separate gate were reachable in both directions. The grade falls toward the peach house."
+        }
       }
     },
     {
@@ -299901,9 +300170,31 @@
       "finding": "mismatch",
       "note": "The garage front and two-window upper row of the pink house repeat on the neighboring panel, obscuring the gray house.",
       "recheck": {
-        "model": "e23b791664fde6c9833cbd82a9a52c3017468916ac63349e7f61d3fc0718bb41",
-        "revision": "brookdale-homes",
-        "note": "The duplicated pink front is gone. The gray flats have two upper window pairs over a garage and gate. Window spacing and driveway slope differ."
+        "revision": "brookdale-2",
+        "model": "b2c5a7dbed364836a2c874585a1935a635c44026394516361989b48d21f3a3ce",
+        "note": "Restored recessed-color bands and four door lights. The image clips the top floor and the roof remains unverified.",
+        "registration": {
+          "x": -1059.03,
+          "z": 7974.45,
+          "yaw": 3.0975855,
+          "recordedX": -1054.98,
+          "recordedZ": 7973.29,
+          "source": "bfa1ca18f9c7f300308ac4a9c925a1af8ea1ebaf0e52be5b00a710fdcf61ea40"
+        },
+        "alignedBaseline": {
+          "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+          "source": "bfa1ca18f9c7f300308ac4a9c925a1af8ea1ebaf0e52be5b00a710fdcf61ea40",
+          "date": "2016-10-10",
+          "photo": "7993fe4399163fedf765df23da7bac108185e4ac78c0870a635dac2dda9bcdbb",
+          "model": "9ce78607019b8252a9827d3b913e95da00b59c24f379dddb9ce493c8d807853d",
+          "yaw": 3.0975855,
+          "note": "The gray Hamilton flats have blank spandrels and three lights above the garage."
+        },
+        "previous": {
+          "model": "e23b791664fde6c9833cbd82a9a52c3017468916ac63349e7f61d3fc0718bb41",
+          "revision": "brookdale-homes",
+          "note": "The duplicated pink front is gone. The gray flats have two upper window pairs over a garage and gate. Window spacing and driveway slope differ."
+        }
       }
     },
     {
@@ -309379,6 +309670,189 @@
           "doors": "Two glazed ladder-panel garage doors, the right one below the covered balcony.",
           "windows": "Cool gray walls, screened upper windows and narrow white rail with upright posts to the right.",
           "access": "Walked the two drives and went up and down the new right stair, rising 2.77 m from the street approach."
+        }
+      }
+    },
+    {
+      "id": "0121346",
+      "segment": "3234000",
+      "angle": 4,
+      "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+      "source": "b24e7355b73152254b8fbf0dc72314bf7d12506674227144d6567e504574d5b2",
+      "date": "2016-09-20",
+      "photo": "6fff40a0e36d9eb5f184c6fd204a1ea07e33523cd0d8f7c766c2fc5a67bc8b02",
+      "model": "fb90a1318da9fdef2dc0fef42f8c2f4fb7557d0b436ba98703ee9988cc5d88cc",
+      "yaw": 1.0465408,
+      "note": "The uphill end has a blank return, a straight white gate and a flat cap over the bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "brookdale-2",
+        "model": "c19f86ef6eb0e8953cd97d3ff935bdb542b32ae9624fb708f0de780d569b1033",
+        "note": "The return now has side windows. The right bay has a banded step and round ornament above an arched grille between shrubs.",
+        "registration": {
+          "x": -2576.33,
+          "z": 8704.16,
+          "yaw": 1.0465408,
+          "recordedX": -2572.67,
+          "recordedZ": 8701.59,
+          "source": "b24e7355b73152254b8fbf0dc72314bf7d12506674227144d6567e504574d5b2"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "c19f86ef6eb0e8953cd97d3ff935bdb542b32ae9624fb708f0de780d569b1033",
+          "use": "The corner house with a private garage agrees with residential DAGid_42131_20261208.",
+          "roof": "Two levels and a low flat roof near 73.4 m step up over the right bay.",
+          "doors": "Red grid on a white single garage at left and a dark arched pedestrian gate at right.",
+          "windows": "Cream finish, red heads, window grilles and shaded brackets below the projection.",
+          "access": "The pole is left of the driveway. Both walks reach the front between or beside the shrubs and retrace the apron."
+        }
+      }
+    },
+    {
+      "id": "0121000",
+      "segment": "3234000",
+      "angle": 4,
+      "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+      "source": "660af68aefe419a69188aca515706536c6433e6692cf9f42d7810d42a246a1a7",
+      "date": "2016-09-20",
+      "photo": "98c12a0c554320f177bdfab652f4bf32c76f0bb781e5a82d611bad4f1842f89f",
+      "model": "a4f7438636e37b982a29fb1553c60e92b5ad7aa146ebe6f17c216098a16edb73",
+      "yaw": 0.9667403,
+      "note": "Blue garage crossbars and a square grille replace the photo’s plain panels and dark gate under a striped cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "brookdale-2",
+        "model": "9d0b4cba0aba78674f632dfda16796e96855983a6edab3edf010e9cdb7b8cc39",
+        "note": "The garage has horizontal seams. The blue cap steps up and the panel below the right window is visible.",
+        "registration": {
+          "x": -2581.69,
+          "z": 8711.13,
+          "yaw": 0.9667403,
+          "recordedX": -2578.83,
+          "recordedZ": 8709.24,
+          "source": "660af68aefe419a69188aca515706536c6433e6692cf9f42d7810d42a246a1a7"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "9d0b4cba0aba78674f632dfda16796e96855983a6edab3edf010e9cdb7b8cc39",
+          "use": "House between the end unit and olive bay, residential DAGid_42130_20261208.",
+          "roof": "One room level over the garage. The right parapet rises above the approximately 73.3 m roof.",
+          "doors": "Pale left garage and separate black grille below the right projection.",
+          "windows": "White stucco, blue bands on the bay, two divided openings and a pale rail across the right one.",
+          "access": "The opposite SUV leaves the pavement at this lot visible. Both eight metre approaches reached the wall and returned through the sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0119871",
+      "segment": "3234000",
+      "angle": 4,
+      "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+      "source": "deeb5958925d89d5a04d699aad7685a94352b0c535005ed31449919227c406b5",
+      "date": "2016-09-20",
+      "photo": "d41fdbac34bcc96735a0bbda0af420c8921d8f0c5eca8ea8bd2bd89c4a928fb9",
+      "model": "632efa05801e18ecf6eda9b3f025b16b2e57836002e80d810e0b70c1d1228a19",
+      "yaw": 1.1122614,
+      "note": "The ochre house has a brown gridded door and no stepped cap or arched entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "brookdale-2",
+        "model": "016f2d065aefcf1ba66a2459f0297d8c2bf57671e61e97278bac7c2a85b60c98",
+        "note": "The cream garage now has two fan patterns. The SUV still covers much of the sill and the pavement.",
+        "registration": {
+          "x": -2602.25,
+          "z": 8732.23,
+          "yaw": 1.1122614,
+          "recordedX": -2598.59,
+          "recordedZ": 8729.88,
+          "source": "deeb5958925d89d5a04d699aad7685a94352b0c535005ed31449919227c406b5"
+        }
+      }
+    },
+    {
+      "id": "0133031",
+      "segment": "3234000",
+      "angle": 4,
+      "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+      "source": "b156145307eb637d4db56f993502a32518b24b2da63142da6f247f003014138e",
+      "date": "2016-09-20",
+      "photo": "eb4ac6cebac24a2da487c9bdd5070a5cdd02c45d8e301c55e7c1886d198a4c11",
+      "model": "afdf014aa8da9f1586c68f4732d2cb2b8ceb10245173fe1ac8a0413817f5f836",
+      "yaw": 1.3078185,
+      "note": "The cream garage is undivided and the window caps and pale blinds are missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "brookdale-2",
+        "model": "40f3dd923078d31614758414d563d131ccf08417308535edf539e6ed58ab9205",
+        "note": "Panel grid and shallow lintels are now visible. The pole overlaps the left opening and car hides the path.",
+        "registration": {
+          "x": -2653.83,
+          "z": 8755.11,
+          "yaw": 1.3078185,
+          "recordedX": -2643.49,
+          "recordedZ": 8757.62,
+          "source": "b156145307eb637d4db56f993502a32518b24b2da63142da6f247f003014138e"
+        }
+      }
+    },
+    {
+      "id": "0141033",
+      "segment": "3234000",
+      "angle": 4,
+      "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+      "source": "7af9650a59671a1664a52317047fb378066b2493907048e756f22e561f2fc062",
+      "date": "2016-09-20",
+      "photo": "7bb4b6ff0d977d85d30594e5df78c3f84de2c3035232da2b4d8b580511ba0a82",
+      "model": "89a42cddb1e235e53c48f05c1e991b980465ffac13f4278f4810984193bec2cb",
+      "yaw": 1.6751838,
+      "note": "The rose house has unshaded windows and three horizontal garage divisions.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "brookdale-2",
+        "model": "95383ba8fc1c306a629ae14f0b8a2b147810cb01e59591306ccc4843a61f6a1a",
+        "note": "Restored the light blinds, narrow caps and five rows of white garage panels framed in coral.",
+        "registration": {
+          "x": -2664.84,
+          "z": 8754.32,
+          "yaw": 1.6751838,
+          "recordedX": -2667.85,
+          "recordedZ": 8752.95,
+          "source": "7af9650a59671a1664a52317047fb378066b2493907048e756f22e561f2fc062"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "95383ba8fc1c306a629ae14f0b8a2b147810cb01e59591306ccc4843a61f6a1a",
+          "use": "The private drive and separate entrance match residential DAGid_42058_20261208.",
+          "roof": "Two flat-fronted floors near 65.8 m at the roof, dropping from the brown house next door.",
+          "doors": "Recess-colored left gate, four columns of white panels on the right and dark fittings low on the door.",
+          "windows": "Coral stucco, wider left window and two shallow horizontal trims above pale window coverings.",
+          "access": "The bare sidewalk slopes to the right. Both eight metre walks reached the door faces and returned to street level."
+        }
+      }
+    },
+    {
+      "id": "0126862",
+      "segment": "3234000",
+      "angle": 4,
+      "baseline": "ab2a32582c3aad0b99c1c4fd147dc57a94be3bb1",
+      "source": "7af9650a59671a1664a52317047fb378066b2493907048e756f22e561f2fc062",
+      "date": "2016-09-20",
+      "photo": "1f8d55fef5c394b09883cd014ae45b6959a1e4c9bac27ce82784c27870f30757",
+      "model": "57cd419242a59ef43cb03c50408e163c5939f3790dc8829047bbe4774d975e5c",
+      "yaw": 2.587386,
+      "note": "The peach house lacks the shallow projection over the downhill garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "brookdale-2",
+        "model": "b6a2eb2c62b14405c8493a952064905664277136339cd699bcb2a4fff00ee1c2",
+        "note": "The paneled right projection and light garage grid now show. The oblique view compresses the neighboring entries and the lower approach.",
+        "registration": {
+          "x": -2668.74,
+          "z": 8756.3,
+          "yaw": 2.587386,
+          "recordedX": -2667.85,
+          "recordedZ": 8752.95,
+          "source": "7af9650a59671a1664a52317047fb378066b2493907048e756f22e561f2fc062"
         }
       }
     }
