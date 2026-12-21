@@ -1,5 +1,5 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { hip, panel, point, shell, volume, type Part } from './houseDetails'
+import { hip, panel, point, railing, shell, volume, type Part } from './houseDetails'
 import { block, projection } from './surveyDetails'
 import { saddle } from './escondido'
 
@@ -80,4 +80,20 @@ export type AvenueHouse = Front & {
 export function shortHip(w: Wall, parts: Part[], h: AvenueHouse, tile = 0x524c49) {
   hip(w, w.len, 3.6, h.eave, h.peak - h.eave, tile)
   parts.push(volume(w, w.len / 2, -1.44, w.len * 0.26, 1.49, h.eave, h.peak))
+}
+
+export function balcony(w: Wall, span: number, y: number, color: number, cross: boolean) {
+  const x = w.len / 2
+  w.ledge(color, x, y - 0.066, span, 0.13, 0.61, 0.27)
+  if (!cross) railing(w, x, y, span, 0.55, color)
+  else {
+    w.ledge(color, x, y + 0.86, span, 0.076, 0.074, 0.55)
+    const n = Math.round(span / 1.14), step = span / n
+    for (let i = 0; i < n; i++) {
+      const u = x - span / 2 + step * i
+      for (const sign of [0, 1])
+        w.b.rod(color, w.pt(u, y + sign * 0.85, 0.55), w.pt(u + step, y + (1 - sign) * 0.85, 0.55), 0.064)
+    }
+  }
+  for (const s of [-1, 1]) w.ledge(color, x + s * span / 2, y + 0.82, 0.062, 0.059, 0.55, 0.275)
 }

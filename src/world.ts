@@ -167,6 +167,7 @@ import { sylvanDrives, sylvanEnd } from './sylvanEnds'
 import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
 import { taravalWest } from './taravalWest'
 import { westSunset, westSunsetSite } from './westSunset'
+import { pachecoWest } from './pachecoWest'
 import { quintaraWest } from './quintaraWest'
 import { quintaraEast } from './quintaraEast'
 import { riveraAvenueWest } from './riveraAvenueWest'
@@ -717,6 +718,7 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (westSunsetSite(id) ? westSunset(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        pachecoWest(batch, item, near) ??
         quintaraWest(batch, item, near) ??
         quintaraEast(batch, item, near) ??
         riveraAvenueWest(batch, item, near) ??
