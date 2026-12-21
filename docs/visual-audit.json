@@ -334511,6 +334511,538 @@
           "source": "5f4d49f631ec2570e3e8f471cb7eabcfee3a6508ca119fc5f83af41f680ca159"
         }
       }
+    },
+    {
+      "id": "0070773",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "987069418d4d378d237bec063ca2cf665f9937d1c6eb88c999fff71a38ff5ad6",
+      "date": "2016-09-13",
+      "photo": "3cf2b7cfeae1942945cf8c601ba3db345d04ddb30f9ebfe33271a5c82c3ac1ac",
+      "model": "bd41a7f5ccf7e3bc44e6bea7614b3eeb6562c924553467d39bc19268b5f150ba",
+      "yaw": -2.8031462,
+      "note": "The three dark projections at the Lincoln end fell straight to the sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "9dd16382cbeacf6e0f43343f02f837796861ecae29949d0a772ecda0b59d7554",
+        "note": "Opened the pair of drives on the left, shifted the grille to the right and rebuilt the outer bays around a shallow central section. The top is cropped.",
+        "registration": {
+          "x": -8459.52,
+          "z": 1795.1,
+          "yaw": -2.8031462,
+          "recordedX": -8449.62,
+          "recordedZ": 1791.08,
+          "source": "987069418d4d378d237bec063ca2cf665f9937d1c6eb88c999fff71a38ff5ad6",
+          "photoYaw": -2.8941462
+        }
+      }
+    },
+    {
+      "id": "0043981",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "2afbae94c04496be508f2957aabd8ee2cf8ed599cb0e101c1235d7187158b1d0",
+      "date": "2016-09-13",
+      "photo": "a8d4a285d12731620e7f395d02a5fc5a071e1f493fcf60935adc60fbb13df002",
+      "model": "8654759925eaed713e639c10013a3211e12a03e45dcb070c62992e257fc491ec",
+      "yaw": -2.4557832,
+      "note": "A tall narrow brick entrance took the place of the ochre upper floors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "91c0b7b59eed1361bcf147244069fdc0a5b1f7280d69a141523525a4b17afec1",
+        "note": "Replaced it with paired angled bays over a left arch and broad cream garage. The top of the bays is clipped.",
+        "registration": {
+          "x": -8460.32,
+          "z": 1810.71,
+          "yaw": -2.4557832,
+          "recordedX": -8451.75,
+          "recordedZ": 1808.3,
+          "source": "2afbae94c04496be508f2957aabd8ee2cf8ed599cb0e101c1235d7187158b1d0"
+        }
+      }
+    },
+    {
+      "id": "0093314",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "2afbae94c04496be508f2957aabd8ee2cf8ed599cb0e101c1235d7187158b1d0",
+      "date": "2016-09-13",
+      "photo": "7e6e8f2318424ae1b9736e86f4a29a251b123d45997647749f57e0d28b0ed139",
+      "model": "1d6a59efb01d84e4b5aabcf540799f87d8656f1bbca2471760024152a3c32b24",
+      "yaw": -3.0238789,
+      "note": "The flat brown house had a red ground-level door where the garage should be.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "f4aad72f4b350db772bc46a16003aa2ab21be13be5549e3707a6468349b8a348",
+        "note": "Rebuilt the low gray front, arched right drive, broad white window and tiled canopy. Raised the soffit over the stair until the player could reach the door.",
+        "registration": {
+          "x": -8460.32,
+          "z": 1810.71,
+          "yaw": -3.0238789,
+          "recordedX": -8451.75,
+          "recordedZ": 1808.3,
+          "source": "2afbae94c04496be508f2957aabd8ee2cf8ed599cb0e101c1235d7187158b1d0"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "f4aad72f4b350db772bc46a16003aa2ab21be13be5549e3707a6468349b8a348",
+          "use": "Residential DAGid_110442_20261208 is the short gray house between two taller pairs of bays.",
+          "roof": "A short red tile peak rises to 36.33 m over the upper room. The separate left canopy sits much lower.",
+          "doors": "The left staircase goes back beneath its own tile canopy. A segmented gray garage fills the right arch.",
+          "windows": "Five tall lights under a band of smaller panes fill the white frame beneath the peak. The wall beside the stair is blank.",
+          "access": "Climbed 2.79 m to the recessed landing at 32.55 m and returned within 4 cm. The separate drive stopped at 29.82 m."
+        }
+      }
+    },
+    {
+      "id": "0056530",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "3e4d0332cc61dfcecdbf8ae14f870a69f41354f5ed115d43d9ebf945d936934a",
+      "date": "2016-09-13",
+      "photo": "9af09ea66283ec312865e341157d0db8092048f116e398e9ff95677f050eb590",
+      "model": "575f76ae891da8adc41b96a42183a08c477dbfcf0e257d349205f81c8538c3c0",
+      "yaw": -2.9677559,
+      "note": "A single dark bay tower ran to the pavement beside a red door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "c08b9e198df8d061d234c46d315a7155660fed81950c01b015bc01d1fc9df042",
+        "note": "Split the cream upper rooms under two hipped caps and added the brick base, wide drive and right grille. A parked car masks part of the base.",
+        "registration": {
+          "x": -8460.88,
+          "z": 1818.93,
+          "yaw": -2.9677559,
+          "recordedX": -8453.15,
+          "recordedZ": 1816.36,
+          "source": "3e4d0332cc61dfcecdbf8ae14f870a69f41354f5ed115d43d9ebf945d936934a"
+        }
+      }
+    },
+    {
+      "id": "0150074",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "1944e4c6622adbe1c4d5b687dbb9a576901f8e2125f92a85205f7a4d9293a13b",
+      "date": "2016-09-13",
+      "photo": "4ef6ca2abae6f1a226d11f1508cff795a7ac3d4eaaec840d95c0010ac34bfadf",
+      "model": "d4eb264fbeac6a14ce38b03b25c437eb759c4786f896824d5fd5e2923d4f47cb",
+      "yaw": -3.0141616,
+      "note": "A flat dark block had an entrance flush with the sidewalk and no front yard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "e9f931982f4662cf781edcd44fa76159da28e3cedc231daa41427a6eabff5509",
+        "note": "Added the low red fence, pale yellow upper storeys, broad left bay and raised double entry on the right.",
+        "registration": {
+          "x": -8461.68,
+          "z": 1825.33,
+          "yaw": -3.0141616,
+          "recordedX": -8454.88,
+          "recordedZ": 1824.6,
+          "source": "1944e4c6622adbe1c4d5b687dbb9a576901f8e2125f92a85205f7a4d9293a13b",
+          "photoYaw": -2.8891616
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "e9f931982f4662cf781edcd44fa76159da28e3cedc231daa41427a6eabff5509",
+          "use": "Residential DAGid_110444_20261208 is the yellow house with a front garden between the steel blue bungalow and the brick garage.",
+          "roof": "A hip reaches 39.46 m above two yellow living floors and a low raised base. There is no garage opening.",
+          "doors": "A shallow white pediment marks two dark red door leaves reached by the right flight. The fence closes off the rest of the yard.",
+          "windows": "A cream angled bay spans the left side on both floors. A narrower rectangular light sits over the entry on the right.",
+          "access": "The player stopped at the fence at 30.11 m and climbed the uncovered stairs to 31.24 m, returning within 5 cm."
+        }
+      }
+    },
+    {
+      "id": "0111187",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "67b764526c00cf0ad88632e37ca5546dad03bd87a4c17caac6bd149fa05d88ee",
+      "date": "2016-09-13",
+      "photo": "865d6f819d3836ee9bfc1e384a90ef5807682d0556f5f1f130c7e82b2d30e362",
+      "model": "5c29375e1049ad70ed158ebdec804844c6bcccf5b93cf799cfd5c8324a678ce0",
+      "yaw": -2.9466393,
+      "note": "A tall brown block with a ground-level blue door replaced the low projecting room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "90ded37ed11569f2b007831886d903f9ea7a7c7ce867b11a5a59463756a1c78a",
+        "note": "Restored the short blue front, angled white sash, two red planters and right stair. Checked the stair from the next position along the block.",
+        "registration": {
+          "x": -8462.94,
+          "z": 1834.23,
+          "yaw": -2.9466393,
+          "recordedX": -8456.83,
+          "recordedZ": 1832.85,
+          "source": "67b764526c00cf0ad88632e37ca5546dad03bd87a4c17caac6bd149fa05d88ee",
+          "photoYaw": -2.8446393
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "90ded37ed11569f2b007831886d903f9ea7a7c7ce867b11a5a59463756a1c78a",
+          "use": "Residential DAGid_110445_20261208 is the blue bungalow between the yellow garden and the tall pair of drives.",
+          "roof": "One living floor sits above the garage. A narrow white cap runs over the angled front at 36.14 m.",
+          "doors": "A horizontal white light band crosses the central garage. The stair rises on its right to the deep side entry.",
+          "windows": "Five lights wrap the sloping sides of the broad blue bay. Red beds with shrubs flank the driveway below.",
+          "access": "The right passage reached 32.58 m after a 2.71 m climb. Returned within 2 cm and reached the garage at 30.27 m."
+        }
+      }
+    },
+    {
+      "id": "0121616",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "c82068ab1c20b2ea396b3532f9f568189c0239463d75f6c24f2e2481ecca5617",
+      "date": "2016-09-13",
+      "photo": "c53b824ead7a98317e6856a3eea80dd1fa6c18e1edea84b3766cf52b97bcecc4",
+      "model": "82b1331b0f27ffa4215197c0729b63903df67c8adb8d97513b089d4791d85be0",
+      "yaw": -2.970059,
+      "note": "An oversized white garage and a third row of square windows filled the ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "533f935ca673a2563a6d1e50ff194ac025c1ba27bd3739a150b0205fb64de3f1",
+        "note": "Split the drive into two doors and added a left arch, right upper projection and low balcony rail. The upper edge is lost outside the frame.",
+        "registration": {
+          "x": -8464.25,
+          "z": 1841.25,
+          "yaw": -2.970059,
+          "recordedX": -8458.77,
+          "recordedZ": 1840.72,
+          "source": "c82068ab1c20b2ea396b3532f9f568189c0239463d75f6c24f2e2481ecca5617",
+          "photoYaw": -2.796059
+        }
+      }
+    },
+    {
+      "id": "0122408",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "c82068ab1c20b2ea396b3532f9f568189c0239463d75f6c24f2e2481ecca5617",
+      "date": "2016-09-13",
+      "photo": "5df84a8a57809c422d2c398d5de91a320df064621d3ea93e59253cf9e90bbc9e",
+      "model": "d368797afa3902bb14c07257e13a5bffae307e19ced44659f8192eda53298b5a",
+      "yaw": -3.532779,
+      "note": "A dark wall with a single wide opening concealed the two separate drives.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "b04dcd130c38825f650be7d45834d58b2c526e156a8c8f4b6cce619957a06b54",
+        "note": "Built the taupe front with two paneled drives, a left entrance grille and the projecting right room.",
+        "registration": {
+          "x": -8464.25,
+          "z": 1841.25,
+          "yaw": -3.532779,
+          "recordedX": -8458.77,
+          "recordedZ": 1840.72,
+          "source": "c82068ab1c20b2ea396b3532f9f568189c0239463d75f6c24f2e2481ecca5617",
+          "photoYaw": -3.358779
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "b04dcd130c38825f650be7d45834d58b2c526e156a8c8f4b6cce619957a06b54",
+          "use": "Residential DAGid_110447_20261208 is the three-level taupe house beside the white balconies.",
+          "roof": "Two living floors rise above the garage level with a shallow roof sloping back from the upper face to 39.71 m.",
+          "doors": "The left arched grille stands beside two brown-trimmed garage doors. Each drive has its own small dark light.",
+          "windows": "Broad groups of panes fill the left of both floors. The smaller square windows sit in the projecting right section.",
+          "access": "Reached the gate at 29.94 m and both garage faces at 29.95 and 29.98 m. Each round trip ended within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0113440",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "28db315cd67a7c2b092e24ce54ae3d549fbc9b023d5eeb76b58a37638ae28ed0",
+      "date": "2016-09-13",
+      "photo": "2b925a9dc3efd51e1ffab96e480b77bbd41d7117dfec4c78b60ca7c04d7b8e98",
+      "model": "9896a2b58adf2bacb9299be60e13fb89c9fd2fcf933772b2e27e2bb3bb37697c",
+      "yaw": -3.4055689,
+      "note": "A flat dark face and a wide gray garage replaced the white gabled house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "1e0c16eeaf53c61422898c787df154d7456ca48d80ad3852274d7caf6f3cca05",
+        "note": "Matched the two balconies and flower ledge. Used the neighboring view to see the garage doors behind the pickup.",
+        "registration": {
+          "x": -8464.56,
+          "z": 1850.55,
+          "yaw": -3.4055689,
+          "recordedX": -8460.95,
+          "recordedZ": 1848.61,
+          "source": "28db315cd67a7c2b092e24ce54ae3d549fbc9b023d5eeb76b58a37638ae28ed0",
+          "photoYaw": -3.2965689
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "1e0c16eeaf53c61422898c787df154d7456ca48d80ad3852274d7caf6f3cca05",
+          "use": "Residential DAGid_110448_20261208 is the white three-level house between the peach bays and taupe paired drives.",
+          "roof": "The gable over the right windows reaches 39.61 m above a lower flat balcony section.",
+          "doors": "A black arched gate sits left of two white garage leaves with round lights, visible beyond the truck from farther along 41st.",
+          "windows": "Two wide glazed groups open to stacked black railings. Smaller windows on the right have a red ledge under the upper pair.",
+          "access": "Walked to the gate and both drives at 29.91–29.92 m. All three returns finished within 6 cm of the start."
+        }
+      }
+    },
+    {
+      "id": "0054832",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "e06f1d75a19121f7e8452d9a2e4078b04fc089743425894535d5fa718fa700ca",
+      "date": "2016-09-13",
+      "photo": "61ee505683097cdd05283f6fac7dd86e03c5c560f4de01f1640164a520d709be",
+      "model": "3ed486b5cac8113700aac64662a5cb993623e75253f6d4921c2c0f5547df689c",
+      "yaw": -3.381787,
+      "note": "A dark projecting column and center garage occupied the peach frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "791228fb0e393b2230efb36d8e4dde7a3fc0defb9780b4ab97e9d61761277e2d",
+        "note": "Added the brick base, paired salmon bays, low arch and right grille. The game tree blocks part of the comparison.",
+        "registration": {
+          "x": -8465.23,
+          "z": 1858.78,
+          "yaw": -3.381787,
+          "recordedX": -8463.37,
+          "recordedZ": 1856.35,
+          "source": "e06f1d75a19121f7e8452d9a2e4078b04fc089743425894535d5fa718fa700ca",
+          "photoYaw": -3.260787
+        }
+      }
+    },
+    {
+      "id": "0126901",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "5fc8079562c6736f76c6192fa963dfed98b1d992d7ab553d00637ed6264b84f9",
+      "date": "2016-09-13",
+      "photo": "caacd7ef06beeb015f36ba9fe517628ab4c649a5a48f33b560bbebb390c9eb7c",
+      "model": "7d1c078a4041609adb4e1f73e7b3179138d36687685d705c00242a3d6ebff673",
+      "yaw": -2.827256,
+      "note": "An extra floor and a red ground-level entrance erased the stair across the white wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "8299acf1466660413488c86a6af47aca4f7b84168b623fd5a8c6020172528160",
+        "note": "Rebuilt the gable, lower door, brown garage and return stair. Walked the turn up to 32.49 m and back. The tree hides the landing in the street view.",
+        "registration": {
+          "x": -8467.07,
+          "z": 1874.05,
+          "yaw": -2.827256,
+          "recordedX": -8463.8,
+          "recordedZ": 1876.65,
+          "source": "5fc8079562c6736f76c6192fa963dfed98b1d992d7ab553d00637ed6264b84f9"
+        }
+      }
+    },
+    {
+      "id": "0113199",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "5fc8079562c6736f76c6192fa963dfed98b1d992d7ab553d00637ed6264b84f9",
+      "date": "2016-09-13",
+      "photo": "889d1c8836b40d890289d539152adbaee7b4460e991acc199c74649280485068",
+      "model": "32c0eeb7fdeb5a45cc551344fff95df752555ae02ad7fcddf88a4a43a3c4bc88",
+      "yaw": -3.3471029,
+      "note": "The flat green front lacked the upper gable and recessed entry lights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "df54c15f822f7ae7fde1b2f0e3ba650312d763cfb8bbfe83a8d40db230aa354a",
+        "note": "Rebuilt the upper green peak, paired red lights, lower side door and right drive. Foliage covers the porch.",
+        "registration": {
+          "x": -8467.07,
+          "z": 1874.05,
+          "yaw": -3.3471029,
+          "recordedX": -8463.8,
+          "recordedZ": 1876.65,
+          "source": "5fc8079562c6736f76c6192fa963dfed98b1d992d7ab553d00637ed6264b84f9"
+        }
+      }
+    },
+    {
+      "id": "0114635",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "e139b593d6c5eb27e03b9982a64855bc116cb757162bee09e1b343642b78d8fc",
+      "date": "2016-09-13",
+      "photo": "bb7168c9dc4ec50162f5a31b7049972f9661320c0525dd4da6b16b139ea981f0",
+      "model": "8f2dc4ea95219dd66d9c46d2c8d72e28f60b34f88c878230d41f2f194f41cb79",
+      "yaw": -3.3765024,
+      "note": "A square wall with regular dark windows replaced a curved upper room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "345f92e19714b2290f6204b3984ba49c4cc660911dfd63570078e3509edc18a7",
+        "note": "Curved the five-light bay over the orange garage and added a walkable right stair. The side entry is partly hidden.",
+        "registration": {
+          "x": -8467.58,
+          "z": 1882.14,
+          "yaw": -3.3765024,
+          "recordedX": -8461.63,
+          "recordedZ": 1882.88,
+          "source": "e139b593d6c5eb27e03b9982a64855bc116cb757162bee09e1b343642b78d8fc",
+          "photoYaw": -3.2415024
+        }
+      }
+    },
+    {
+      "id": "0095511",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "d23b742077ca8d382c4b810ccc92efef2e6d81923ab8e7ed85b06f6a801f99d1",
+      "date": "2016-09-13",
+      "photo": "4febd39d19fab1a30ff63c48248f710190201adc3978f429644cc13209545a8a",
+      "model": "ce41c7718bfa6d84e7b2e39fba1f7f0d5fc65dc6777fde816cddfee087c4d2ea",
+      "yaw": -3.0854135,
+      "note": "A flush white door and garage replaced a recessed drive and twin side entrances.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "b63e25e1d5732c12fe155456e4d7f3a7c290997501ce494379f7f73024aeeffd",
+        "note": "Recessed the central garage between two doorways and restored the paired upper windows, center setback and shrubs.",
+        "registration": {
+          "x": -8469.48,
+          "z": 1893.38,
+          "yaw": -3.0854135,
+          "recordedX": -8463.41,
+          "recordedZ": 1891.94,
+          "source": "d23b742077ca8d382c4b810ccc92efef2e6d81923ab8e7ed85b06f6a801f99d1"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "b63e25e1d5732c12fe155456e4d7f3a7c290997501ce494379f7f73024aeeffd",
+          "use": "Residential DAGid_110453_20261208 is the light brown two-level house next to the curved bay.",
+          "roof": "A flat parapet reaches 37.47 m over the narrow center recess and square side rooms.",
+          "doors": "Two dark doors flank the shadowed brown garage. The trimmed shrubs stand between the drive and each entrance.",
+          "windows": "Each upper room has a square pair of dark panes. A narrow blind strip separates the two groups over the drive.",
+          "access": "Both entrances and the center drive stopped at 29.91–29.92 m. The player returned to the sidewalk within 6 cm on all three paths."
+        }
+      }
+    },
+    {
+      "id": "0053010",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "fb926b6bdfdc6e1a171223688e5b557f2b01387d5713fa015efe07a2d42718e6",
+      "date": "2016-09-13",
+      "photo": "a920d750dff9cef7973a3af0dd0a45260f3631fe57f159882e2f18c3b4ee9cdf",
+      "model": "d0a2f2f04d6113309ff95aecabcc45206f5b4fa63a8fff68c787d1312e8ba2be",
+      "yaw": -2.9808497,
+      "note": "The flat center portion had a small white garage with an adjacent window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "bebc8c56e0028ce585243ef388a11a676375515468c47b752d484636bfdaab7a",
+        "note": "Built two stacked white bays over brick, a wide cream garage and a dark gate. A truck hides the bottom edge.",
+        "registration": {
+          "x": -8469.45,
+          "z": 1902.32,
+          "yaw": -2.9808497,
+          "recordedX": -8465.32,
+          "recordedZ": 1900.99,
+          "source": "fb926b6bdfdc6e1a171223688e5b557f2b01387d5713fa015efe07a2d42718e6"
+        }
+      }
+    },
+    {
+      "id": "0054820",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "368b3727bc992bbbbc2eb554892df2e319011534bfd5a2ae9489743713b9373c",
+      "date": "2016-09-13",
+      "photo": "e4e8621a892d2a5332e61ed26e6131fc0e9677a66911d42e785090a350e8ea98",
+      "model": "4a93f808897f9aaeb2da7e2a78533ef7979d1a9fd4a66b31313334612c8e495a",
+      "yaw": 3.3486832,
+      "note": "The garage was absent beneath a brown projection with a red door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "0cbb91187463186d6f51d937c68a56416d2de5061baf742fd223cd09373ecdfd",
+        "note": "Set the broad red garage left of a metal arch, added two ivory bays and wrapped them in burgundy trim. The photo clips the roof.",
+        "registration": {
+          "x": -8470.06,
+          "z": 1910.29,
+          "yaw": 3.3486832,
+          "recordedX": -8470.8,
+          "recordedZ": 1909.28,
+          "source": "368b3727bc992bbbbc2eb554892df2e319011534bfd5a2ae9489743713b9373c",
+          "photoYaw": 3.2846832
+        }
+      }
+    },
+    {
+      "id": "0054554",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "368b3727bc992bbbbc2eb554892df2e319011534bfd5a2ae9489743713b9373c",
+      "date": "2016-09-13",
+      "photo": "67533af21234ca59d01de6ae889ebeb3fa6bfade3ed7dd3d9c32526975f11a8d",
+      "model": "853121ee4648a49f84f3c09491e3c65f17f65b1eccec5dfbc67e3ed1530fda0a",
+      "yaw": 2.8088284,
+      "note": "A narrow dark tower occupied the center of the garage level.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "9f3833b945e1d859afeea9f6ebf77524943395a0704582aec57123c86b91dbe0",
+        "note": "Added the olive bands, paired upper bays and wide matching drive beside the arched gate. A car and tree obscure the lower front.",
+        "registration": {
+          "x": -8470.06,
+          "z": 1910.29,
+          "yaw": 2.8088284,
+          "recordedX": -8470.8,
+          "recordedZ": 1909.28,
+          "source": "368b3727bc992bbbbc2eb554892df2e319011534bfd5a2ae9489743713b9373c",
+          "photoYaw": 2.7448284
+        }
+      }
+    },
+    {
+      "id": "0005120",
+      "segment": "1910000",
+      "angle": 4,
+      "baseline": "ac230ef0e15c750243b970931c33e37f535500ce",
+      "source": "b89b71db1cf399ea98dfce218b38bebf458d8682953d5c8dbcfbde08c10c52fc",
+      "date": "2016-09-13",
+      "photo": "780236a0013a98c91d6c851113d4a7da07805b9e211935e3960d9922dc816d22",
+      "model": "71238c26ba775f1842ac25fb59683ae8d9209ff62871a9317ab60133a728c2e6",
+      "yaw": -3.085291,
+      "note": "The corner had repeated dark doors in place of the grille garage and shopfronts.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-avenue-west",
+        "model": "a7fca996c0151f5adf2ca087ea586c42a9a7f01763821bc79e5331a350ff2134",
+        "note": "Rebuilt the pale wraparound bays, grille garage and separate Irving shop entrances and walked both storefronts and the arched entry. The precise division between shops is uncertain.",
+        "registration": {
+          "x": -8471.19,
+          "z": 1928.88,
+          "yaw": -3.085291,
+          "recordedX": -8472.26,
+          "recordedZ": 1928.66,
+          "source": "b89b71db1cf399ea98dfce218b38bebf458d8682953d5c8dbcfbde08c10c52fc"
+        }
+      }
     }
   ]
 }

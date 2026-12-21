@@ -1048,18 +1048,21 @@ const eastLincoln = new Map([
 test('East 41st from Lincoln to Irving keeps the market recess, twin garages and stair entries open at both distances', t =>
   check(t, eastLincoln, 'lincolnAvenueEast', 'lincolnAvenueEast', ['-34_7']))
 
-test('The four return stairs above Irving clear the bay windows all the way to the door', async t => {
+test('The five return stairs above Irving clear the bay windows all the way to the door', async t => {
   const { server, Batch, contains, Wall, terrain, point } = await setup(t)
   const { lincolnAvenueEast } = await server.ssrLoadModule('/src/lincolnAvenueEast.ts')
+  const { lincolnAvenueWest } = await server.ssrLoadModule('/src/lincolnAvenueWest.ts')
   const block = read('-34_7').b
   for (const [id, floor, run] of [['0131154', 32.77, 3.375], ['0120093', 32.43, 3.09],
-    ['0134962', 32.14, 3.09], ['0126672', 32.39, 3.33]]) {
+    ['0134962', 32.14, 3.09], ['0126672', 32.39, 3.33], ['0126901', 32.48, 3.19]]) {
     const lot = block.find(l => l.id === id)
-    const [e, u, out, , end] = eastLincoln.get(id)[1]
-    const b = new Batch(terrain, {}), w = new Wall(b, ...lot.p[e], ...lot.p[end])
+    const east = eastLincoln.has(id)
+    const [e, u, out, , end] = east ? eastLincoln.get(id)[1] : westLincoln.get(id)[2]
+    const direction = east ? 1 : -1, half = east ? 0.63 : 0.67
+    const b = new Batch(terrain, {}), w = new Wall(b, ...lot.p[e], ...lot.p[end ?? e + 1])
     const access = { walker: { box: (...args) => args }, colliders: [] }
-    const parts = lincolnAvenueEast(b, lot, true, access)
-    const front = out - 0.73, foot = terrain.at(...point(w, u + 0.63 + run, front))
+    const parts = (east ? lincolnAvenueEast : lincolnAvenueWest)(b, lot, true, access)
+    const front = out - (east ? 0.73 : 0.745), foot = terrain.at(...point(w, u + direction * (half + run), front))
     const clear = (x, z, level) => {
       const p = point(w, x, z)
       assert.ok(!parts.some(part => part.base < level + 1.79 && part.top > level + 0.21 &&
@@ -1067,8 +1070,32 @@ test('The four return stairs above Irving clear the bay windows all the way to t
     }
     assert.ok(access.colliders.some(c => Math.abs(c[1] + c[4] / 2 - floor) < 0.01 && c[5] === out), id)
     for (const d of [-0.32, 0, 0.32]) {
-      for (let x = 0; x <= run; x += 0.08) clear(u + 0.63 + x, front + d, floor + (foot - floor) * x / run)
+      for (let x = 0; x <= run; x += 0.08) clear(u + direction * (half + x), front + d, floor + (foot - floor) * x / run)
       for (let z = 0.08; z < front; z += 0.08) clear(u + d, z, floor)
     }
   }
 })
+
+const westLincoln = new Map([
+  ['0070773', [[7, 1.97, 0, null, 2], [7, 5.21, 0, null, 2], [7, 9.75, 0, null, 2]]],
+  ['0043981', [[0, 4.87, 0, null, 6], [0, 1.26, 0, null, 6]]],
+  ['0093314', [[0, 4.66], [0, 1.09, -4.61, 32.54, null, 0.65, 3.91]]],
+  ['0056530', [[0, 2.97, 0, null, 5], [0, 6.71, 0, null, 5]]],
+  ['0150074', [[6, 2.17, 5.38], [6, 5.49, 0, 31.23, null, 0.65, 2.39]]],
+  ['0111187', [[7, 2.71, 0, null, 9], [7, 6.21, -3.36, 32.57, 9, 0.65, 3.82]]],
+  ['0121616', [[0, 3.54], [0, 6.2], [0, 1.11]]],
+  ['0122408', [[2, 3.42], [2, 6.08], [2, 1.05]]],
+  ['0113440', [[0, 3.43], [0, 6.09], [0, 1.13]]],
+  ['0054832', [[6, 3.05, 0, null, 11], [6, 6.83, 0, null, 11]]],
+  ['0126901', [[0, 2.27], [0, 0.54], [0, 6.53, 1.49]]],
+  ['0113199', [[6, 5.51, 0, null, 9], [6, 1.09, 0, null, 9]]],
+  ['0114635', [[0, 3.08, 0, null, 2], [0, 7.03, -2.59, 32.53, 2, 0.65, 3.82]]],
+  ['0095511', [[10, 3.84], [10, 6.85], [10, 0.73]]],
+  ['0053010', [[0, 2.82, 0, null, 5], [0, 6.64, 0, null, 5]]],
+  ['0054820', [[6, 2.91, 0, null, 12], [6, 6.58, 0, null, 12]]],
+  ['0054554', [[0, 2.89, 0, null, 5], [0, 6.55, 0, null, 5]]],
+  ['0005120', [[21, 20.71, 0, null, 30], [21, 12.9, 0, null, 30], [21, 25.46, 0, null, 30], [13, 4.89, 0, null, 21], [13, 12.37, 0, null, 21], [13, 16.91, 0, null, 21]]],
+])
+
+test('West 41st from Lincoln to Irving keeps garage pairs, front stairs and the corner stores accessible', t =>
+  check(t, westLincoln, 'lincolnAvenueWest', 'lincolnAvenueWest', ['-34_7']))
