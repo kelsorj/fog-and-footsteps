@@ -128,6 +128,7 @@ test('Aligned block cameras match the indexed sources and game rechecks', () => 
     const pose = views[id]
     if (pose.ref.startsWith('registered/')) assert.equal(pose.ref, 'registered/' + id)
     else assert.match(pose.ref, /^(?:[0-9]{7}(?:\/[1-3])?|side\/[0-9]+\/[01]\/[0-9]+)$/)
+    if (pose.levelCamera) assert.equal(pose.ref, 'registered/' + id)
     if (pose.originalGPS) {
       assert.equal(pose.ref, 'registered/' + id)
       assert.equal(recheck.verification, undefined, 'Displaced camera must remain partial')

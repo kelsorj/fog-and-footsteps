@@ -48,6 +48,10 @@ class StreetSurvey(unittest.TestCase):
         self.assertEqual(registered_preview("0000012", views, db), load.return_value)
         load.assert_called_once()
         self.assertEqual(load.call_args.args[0], "81")
+        self.assertEqual(load.call_args.kwargs, {})
+        view["levelCamera"] = True
+        registered_preview("0000012", views, db)
+        self.assertEqual(load.call_args.kwargs, {"level_camera": True})
 
     @patch("street_preview.preview")
     def test_displaced_camera_still_requires_source_digest_and_original_location(self, load):
@@ -209,6 +213,13 @@ class StreetSurvey(unittest.TestCase):
             self.assertEqual(level["lens"]["parameters"], meta["camera_parameters"])
             self.assertAlmostEqual(level["lens"]["aspect"], 16 / 9)
             np.testing.assert_allclose(level["frame"], [0, 0, 1, 0, -1, 0, 1, 0, 0])
+            calibrated = dict(source, frame=[0, 0.6, 0.8, 0, -0.8, 0.6, 1, 0, 0])
+            with patch("photo_worker.mapillary_source", side_effect=lambda *args: calibrated.copy()):
+                self.assertNotIn("level", preview("100", E + 3, N)["photo"])
+                alternate = preview("100", E + 3, N, level_camera=True)["photo"]
+                self.assertEqual(alternate["frame"], calibrated["frame"])
+                self.assertEqual(alternate["level"], level)
+                self.assertEqual(alternate["lens"], level["lens"])
             for bad in ({"exif_orientation": 6}, {"height": 0},
                         {"camera_parameters": [0.59, float("nan"), 0]}):
                 with patch.dict(meta, bad):

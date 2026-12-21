@@ -51,7 +51,7 @@ def position_shift(meta):
     return round(distance) if math.isfinite(distance) else None
 
 
-def preview(key, east, north, *, check_gps_at=None):
+def preview(key, east, north, *, check_gps_at=None, level_camera=False):
     path, meta, credit = mapillary_photo(
         key, preview=True, allow_flat=True, allow_half_turn=True
     )
@@ -78,9 +78,11 @@ def preview(key, east, north, *, check_gps_at=None):
         try:
             photo = pose_for(key, photo["x"], photo["z"], meta, credit)
         except ValueError:
-            # Some side cameras have a wildly pitched reconstruction despite
-            # level verticals in the JPEG. Offer a level alternative only to
-            # the aligned survey. Never substitute it in the texture pipeline.
+            level_camera = True
+        if level_camera:
+            # Reconstructed pitch can disagree with verticals in a side
+            # photo even when calibration passed. Keep the calibrated pose
+            # intact and offer a separate frame only for aligned comparisons.
             try:
                 lens = lens_for(meta)
             except ValueError:
@@ -116,6 +118,8 @@ def registered_preview(building, views, cameras):
         # Aim along the registered ray. Keep the original pose in the response
         # so the survey can report displacement and independently check the ID.
         options = {"check_gps_at": (x, z)} if use_gps else {}
+        if view.get("levelCamera") is True:
+            options["level_camera"] = True
         x += 10 * math.cos(view["yaw"])
         z += 10 * math.sin(view["yaw"])
         return preview(str(key), E + x * C + z * S, N + x * S - z * C, **options)
