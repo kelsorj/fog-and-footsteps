@@ -291273,7 +291273,29 @@
       "photo": "7146b703be4aaa23184e21cd61f150c1d3b00f8388eae45ff5acaaef036e6888",
       "model": "73e8f71b93a158d0529b963fa253652ede3ead49b9269281744003daf91fbe26",
       "finding": "mismatch",
-      "note": "A rectangular portico with two pillars leads into a school with broad bands of small panes. The game has separated residential windows."
+      "note": "A rectangular portico with two pillars leads into a school with broad bands of small panes. The game has separated residential windows.",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "7abb36023a371eb735ae6f55c8fa0d4e8596fdb817d93c21dabaaf9918e4a4d0",
+        "note": "Two classroom wings now flank the recessed porch, turquoise columns, glass stairwell and paired doors. The main route climbed 1.64 m to the landing. The truck hides part of the actual entrance and lower steps.",
+        "registration": {
+          "x": -8742.88,
+          "z": 4528.4,
+          "yaw": -0.3105192,
+          "recordedX": -8738.9,
+          "recordedZ": 4539.06,
+          "source": "cbcbe5251d33a8b9f0f795b22fd7dfd209df304469e075a040adf4c6cc6dca9b"
+        },
+        "alignedBaseline": {
+          "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+          "source": "cbcbe5251d33a8b9f0f795b22fd7dfd209df304469e075a040adf4c6cc6dca9b",
+          "date": "2016-09-13",
+          "photo": "488f5a2c34b7a4d6dacdd48b958fc5ed8e4cef207c808bcf5cacc9545402753b",
+          "model": "54b30bfdb33d070ffa4566063ea7d81f1a26aa3330f4e3077f39a36bef59833e",
+          "yaw": -0.3105192,
+          "note": "The school entrance has been replaced with three storeys of brown residential bays, with flat doors across the foot of the stair."
+        }
+      }
     },
     {
       "id": "0000696",
@@ -318282,6 +318304,293 @@
           "recordedZ": 5034.48,
           "source": "4d5d86d686b46a03be4ef7425e1db4f01f95eab7ca80ba74563abae857f6175a",
           "photoYaw": -2.3956644
+        }
+      }
+    },
+    {
+      "id": "0003879",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "00559779f7a2482f0acae21229881c3b193508ff20d56021fd66dd0164ac3d65",
+      "date": "2016-09-13",
+      "photo": "0e368651ce0b9a9452833ad91d3bcd9fc5f436a4230e306c8a2b8ddb12861049",
+      "model": "896e1a41bcef85f3efdc6093203db119c14308d2f9833cb779918c1e8b912512",
+      "yaw": -0.3405581,
+      "note": "An apartment entrance and several short dark windows face the approach to the school hall. The photograph shows tall angled glazing, a blue pier and a separate double door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "428c3d32922db2a195a0987dd4eb7e833ebea4e6241d46a4d09603e492921407",
+        "note": "The hall now has an upper glass corner, side canopy and short red stair. The player climbed 0.28 m. A street tree obscures the corner and this view cannot establish the whole courtyard frontage.",
+        "registration": {
+          "x": -8736.51,
+          "z": 4490.24,
+          "yaw": -0.3405581,
+          "recordedX": -8733.08,
+          "recordedZ": 4479.66,
+          "source": "00559779f7a2482f0acae21229881c3b193508ff20d56021fd66dd0164ac3d65"
+        }
+      }
+    },
+    {
+      "id": "0133190",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "5a30c7892809ecc218513d972355f2d1b83a8eeb352f6eef7cea8952e1538c31",
+      "date": "2016-09-13",
+      "photo": "017c485e4d06661243090660be52b9bf2b8c16b7cd33a0ab86530c6ca2bbc2eb",
+      "model": "ad09bc46d5996a379aeac5ccf7db07fa1005ac9c48b4d25f4055f048585b123a",
+      "yaw": -0.1771046,
+      "note": "A brown box with a solid door misses the stepped yellow front, light garage, shutters and ironwork beside the school.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "6403cd33fef2faa5957a16e5700f5afa1209862281b61f3980c530d5215d19a7",
+        "note": "The left room and higher roof now project over a dark gate. A separate drive meets the right garage. The boundary fence to the school remains unresolved.",
+        "registration": {
+          "x": -8746.35,
+          "z": 4568.95,
+          "yaw": -0.1771046,
+          "recordedX": -8741.3,
+          "recordedZ": 4569.01,
+          "source": "5a30c7892809ecc218513d972355f2d1b83a8eeb352f6eef7cea8952e1538c31"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "6403cd33fef2faa5957a16e5700f5afa1209862281b61f3980c530d5215d19a7",
+          "use": "Residential DAGid_135216_20261208 agrees with the gated house and one private garage next to the school.",
+          "roof": "Two storeys with a higher short gray pitch above the left room, offset from a lower matching roof at right.",
+          "doors": "The metal grille is on the left under the overhang. The right side has a pale paneled garage and its own concrete approach.",
+          "windows": "The broad left opening and narrower right one have pale closed blinds. The right sill projects on brackets.",
+          "access": "Both walks stopped 0.33 m from the front. The left path returned within 0.02 m and the garage path within 0.03 m."
+        }
+      }
+    },
+    {
+      "id": "0135556",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "5a30c7892809ecc218513d972355f2d1b83a8eeb352f6eef7cea8952e1538c31",
+      "date": "2016-09-13",
+      "photo": "da534554b237d36a3b20deadec8399cf208caf3e9375d225d11ba05698140208",
+      "model": "1c08abe0186ef5c4dee4587462feadbdaa7f2f0ffe7ee7213bd392ae52e3ffca",
+      "yaw": 0.4481433,
+      "note": "The repeated flat front has no white gable, attic vent, deep porch or banded garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "b13796da0b2a41e5d0b794fbb83d77437525c279ff2416e666f6d271383acbb9",
+        "note": "The new gable sits above a recessed right entrance beside the lower pitched roof and slate garage. A parked car and shrubs conceal the bottom of the photographed frontage.",
+        "registration": {
+          "x": -8746.35,
+          "z": 4568.95,
+          "yaw": 0.4481433,
+          "recordedX": -8741.3,
+          "recordedZ": 4569.01,
+          "source": "5a30c7892809ecc218513d972355f2d1b83a8eeb352f6eef7cea8952e1538c31"
+        }
+      }
+    },
+    {
+      "id": "0153798",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "e06b10b2d41ae6f7bbb8449680e9aa6c8b0d7849dee4bd0bf0274c155ca42ddd",
+      "date": "2016-09-13",
+      "photo": "97f0cf61210958fe700b5044eb94a5685233ad1b4f5eaf90d1c5dcfe225868a3",
+      "model": "535b7f78216741822b17d4649e242e1ac6f77ec8134de2323dc492e51f9eef01",
+      "yaw": 0.2632299,
+      "note": "The straight brown frontage lacks the pink raised gable and uses a solid door beside an unmarked wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "20ffd0a4108008bed3a3f07ff82639e47ed1044d7a1a15b87a860c7fe45e74ea",
+        "note": "A shaped pink upper front now hangs over the recessed gate. The smaller room has a bracketed sill above the pale garage. The foreground car hides the paths.",
+        "registration": {
+          "x": -8746.71,
+          "z": 4579.19,
+          "yaw": 0.2632299,
+          "recordedX": -8742.03,
+          "recordedZ": 4584.7,
+          "source": "e06b10b2d41ae6f7bbb8449680e9aa6c8b0d7849dee4bd0bf0274c155ca42ddd"
+        }
+      }
+    },
+    {
+      "id": "0152214",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "4eb92cb2afd107d801cc48a0e6813a8170e7d9854d531b05f455833fb4dc6507",
+      "date": "2016-09-13",
+      "photo": "fe6635f25459fa84a7203506e0832b2561f612b126e57fb22b7a67b631bb49b0",
+      "model": "865e66c692975cb6c469e78a81963d43fa8ffeb9bdcffc978edab7b2cf7a13fc",
+      "yaw": 0.1147933,
+      "note": "The photo shows a stepped pale parapet, metal gate and panel garage in place of a dark brown box with a pale front door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "52bf095a666d3b56606fd6bd809f6a5779bf95b989cc47a9454e11afd9bf6a4d",
+        "note": "The low green facade now has a wider right window and a gate flanked by shrubs. The drive and pedestrian strip reach their separate openings.",
+        "registration": {
+          "x": -8747.69,
+          "z": 4588.48,
+          "yaw": 0.1147933,
+          "recordedX": -8742.2,
+          "recordedZ": 4587.99,
+          "source": "4eb92cb2afd107d801cc48a0e6813a8170e7d9854d531b05f455833fb4dc6507"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "52bf095a666d3b56606fd6bd809f6a5779bf95b989cc47a9454e11afd9bf6a4d",
+          "use": "Residential DAGid_135213_20261208 aligns with the private attached house between the pink gable and hipped white house.",
+          "roof": "The olive two-storey front has a shallow stepped parapet with its high section on the right and no projecting upper bay.",
+          "doors": "A light garage with a single dark horizontal strip sits at left. A narrower black grille sits at right between clipped bushes.",
+          "windows": "Two dark upper frames with slender divisions and plain sills, the broader opening above the pedestrian entrance.",
+          "access": "Both routes reached 0.33 m from their respective lower walls and returned within 0.02 m without hitting the hedge."
+        }
+      }
+    },
+    {
+      "id": "0082953",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "e654c4a3e4704640ac05831393282eceda5d65f0ce3de9a6039a0ac67aabbbd1",
+      "date": "2016-09-13",
+      "photo": "a95b32db9649dacf6e82d8166f97c1cda2b916f7182849c6798304ed4d9a92d1",
+      "model": "5c03288a39cd7562290e9a6ac79d60e13db6cd149300669747ba331176ac8cf9",
+      "yaw": -0.0497209,
+      "note": "The model lacks the white projecting hip, little polygonal window and lower left return behind the hedge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "ba9b7880eccf9ad33e6dd13d34c44bcc72122f474a1b2eb712396591ce6897be",
+        "note": "The setback window and tall dark frame now flank the small divided light. A narrow white door fits next to the garage. A car blocks the lower garage in the source.",
+        "registration": {
+          "x": -8748.39,
+          "z": 4597.8,
+          "yaw": -0.0497209,
+          "recordedX": -8742.33,
+          "recordedZ": 4591.15,
+          "source": "e654c4a3e4704640ac05831393282eceda5d65f0ce3de9a6039a0ac67aabbbd1"
+        }
+      }
+    },
+    {
+      "id": "0142490",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "e654c4a3e4704640ac05831393282eceda5d65f0ce3de9a6039a0ac67aabbbd1",
+      "date": "2016-09-13",
+      "photo": "9f53124a37242f19cac7b2bad33ab3a1bc61715b7bd2f1314beb0d1df55debbc",
+      "model": "fd24f2773adca5a484e5ffb08f49347c8a8ead29bbf09c72cc9e35bbeb377bc8",
+      "yaw": 0.6099881,
+      "note": "A flat brown house lacks the wide window grid over the red arched grille and the second hip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "c5f2947ef8535ff55af1674b60f2e64e1003a9f571e8266621c137b76717372e",
+        "note": "Two tiled hips, a gray projection, arched grille and horizontal garage bands now face the street. A parked vehicle and crop obscure the full width of the drive.",
+        "registration": {
+          "x": -8748.39,
+          "z": 4597.8,
+          "yaw": 0.6099881,
+          "recordedX": -8742.33,
+          "recordedZ": 4591.15,
+          "source": "e654c4a3e4704640ac05831393282eceda5d65f0ce3de9a6039a0ac67aabbbd1"
+        }
+      }
+    },
+    {
+      "id": "0152787",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "0f516fd382f05137369dd3fc79289d7cc4526a1c5a4023527e8a9c8a59b26560",
+      "date": "2016-09-13",
+      "photo": "8bcb7fc74dc712e4205695588b2bd3aed0bb9899f6d7b4e359ed46ccdd3e03e2",
+      "model": "768d07ee6852c277002bca22bea8e43c4901ecda41d166c87f27bf362d421d10",
+      "yaw": -0.2568528,
+      "note": "The cream balcony and taller right bay are missing, leaving an anonymous brown elevation.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "e3788fa936f890e8ffc92935b15291587cd68aef650dcf59d97c77f8be6bdd7a",
+        "note": "A slim guard tops the left garage and the projecting room shelters a dark gate. The red vehicle blocks the lower openings.",
+        "registration": {
+          "x": -8750.05,
+          "z": 4614.57,
+          "yaw": -0.2568528,
+          "recordedX": -8745.46,
+          "recordedZ": 4614.64,
+          "source": "0f516fd382f05137369dd3fc79289d7cc4526a1c5a4023527e8a9c8a59b26560"
+        }
+      }
+    },
+    {
+      "id": "0151744",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "0f516fd382f05137369dd3fc79289d7cc4526a1c5a4023527e8a9c8a59b26560",
+      "date": "2016-09-13",
+      "photo": "80227be58176fc31eebbab4ed733d2e99e1ad946a51bde2d31d49c9debb38cf9",
+      "model": "768ef61d272a9fe4cfaad537819b72ad01ce3d3017273790b306fc0b3c7681ab",
+      "yaw": 0.5196646,
+      "note": "The rectangular model lacks the tiled pitch, dark corner blocks and distinctive garage lights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "8b762f56a4e8217a3e596ed181da7272a411b4bf5d4d40ba4070fcd8eb77731a",
+        "note": "Dark green blocks, a gated arch and fan lights now sit on a cream house with a pitched front. The lower gate and its approach are behind the parked vehicle.",
+        "registration": {
+          "x": -8750.05,
+          "z": 4614.57,
+          "yaw": 0.5196646,
+          "recordedX": -8745.46,
+          "recordedZ": 4614.64,
+          "source": "0f516fd382f05137369dd3fc79289d7cc4526a1c5a4023527e8a9c8a59b26560"
+        }
+      }
+    },
+    {
+      "id": "0152930",
+      "segment": "1923000",
+      "angle": 4,
+      "baseline": "28b1f6629c0696bd2b56484602ba0bedf489a8ff",
+      "source": "1e2b25745b16f0ea66ee9b05469fd7025c7c4de54429288b65d1c514ee1bc6d7",
+      "date": "2016-09-13",
+      "photo": "c5fccfc8c401486bfecef2563dc46ed897ec075e1b2f1589ded404cd6d4147e6",
+      "model": "2c7ed83412809f0a805cda248510deb2f2a07796bf2184afad97e2a2bb61bfd9",
+      "yaw": 0.5237888,
+      "note": "The corner house has the wrong entry and flat dark panels in place of a turning window and pale garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-east",
+        "model": "e37b9305efd770745becb79e7c048538a26ac35a546a72a67ddc06ccb580b4b8",
+        "note": "The yellow corner now has a gridded garage, iron gate and a tall light wrapping the corner, with a barred lower side window.",
+        "registration": {
+          "x": -8751.28,
+          "z": 4621.7,
+          "yaw": 0.5237888,
+          "recordedX": -8748.32,
+          "recordedZ": 4629.47,
+          "source": "1e2b25745b16f0ea66ee9b05469fd7025c7c4de54429288b65d1c514ee1bc6d7"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "e37b9305efd770745becb79e7c048538a26ac35a546a72a67ddc06ccb580b4b8",
+          "use": "Residential DAGid_135208_20261208 matches the corner home with a gated walk and private driveway facing 41st.",
+          "roof": "Two floors terminate in a shallow stepped yellow parapet with a narrow cap above the right corner.",
+          "doors": "A pale divided garage door opens to the left driveway. A tall dark metal gate faces the street on the right.",
+          "windows": "A bracketed three-part window sits over the drive and the taller right window turns the corner above the grille.",
+          "access": "The gate and garage walks stopped 0.33 m from the respective faces. Each returned within 0.02 m of its start."
         }
       }
     }

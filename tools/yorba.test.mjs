@@ -247,3 +247,20 @@ const westAvenue = new Map([
 
 test('West side of 41st preserves the projecting rooms, angled bays and Sloat entrance at both distances', t =>
   check(t, westAvenue, 'fortyFirstWest', 'fortyFirstWest', ['-36_19', '-36_20']))
+
+const vicenteFronts = new Map([
+  ['0003879', [[10, 3.02, 0, 33.51]]],
+  ['0002274', [[7, 5.27, 0, 33.06], [1, 2.09]]],
+  ['0133190', [[6, 5.93], [6, 2.0]]],
+  ['0135556', [[6, 1.95], [6, 5.77, -0.95]]],
+  ['0153798', [[2, 5.59], [2, 1.86, -0.83]]],
+  ['0152214', [[2, 1.91], [2, 5.56]]],
+  ['0142490', [[6, 5.89], [6, 2.02]]],
+  ['0152787', [[2, 1.89], [2, 5.83]]],
+  ['0151744', [[2, 5.62], [2, 1.89]]],
+  ['0152930', [[0, 1.87], [0, 5.72]]],
+  ['0082953', [[4, 3.04], [4, 0.87]]],
+])
+
+test('41st near Vicente preserves the school landing and the nine pairs of house approaches at both distances', t =>
+  check(t, vicenteFronts, 'vicenteEast', 'vicenteEast', ['-35_17', '-35_18']))
