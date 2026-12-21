@@ -168,6 +168,7 @@ import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
 import { taravalWest } from './taravalWest'
 import { formerPortable, sunsetSchool, sunsetSchoolSite } from './sunsetSchool'
 import { westSunset, westSunsetSite } from './westSunset'
+import { attachedPorch, lincoln42West, lincoln42WestSite } from './lincoln42West'
 import { lincoln42East, lincoln42EastSite } from './lincoln42East'
 import { lincolnAvenueWest, lincolnAvenueWestSite } from './lincolnAvenueWest'
 import { lincolnAvenueEast, lincolnAvenueEastSite } from './lincolnAvenueEast'
@@ -720,6 +721,8 @@ function architecture(
         grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
+        (lincoln42WestSite(id) ? lincoln42West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lincoln42EastSite(id) ? lincoln42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lincolnAvenueWestSite(id) ? lincolnAvenueWest(batch, item, near,
@@ -1541,6 +1544,7 @@ export class CityWorld {
             )
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
+              if (key === '-35_7' && lot.id === '0174954' && attachedPorch(lot, data.b.find(b => b.id === '0121989'))) return []
               if (clearStreetLot(lot)) return []
               const measured = measuredPlan(lot)
               if (measured) return [measured]

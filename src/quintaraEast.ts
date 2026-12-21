@@ -1,8 +1,8 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { arch, garage, iron, ivory, panel, point, railing, shrub, volume, windowPane, type Part } from './houseDetails'
+import { arch, garage, iron, ivory, panel, point, railing, shrub, windowPane, type Part } from './houseDetails'
 import { block, gate } from './surveyDetails'
 import { driveway } from './forestView'
-import { rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
+import { gambrel, rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
 import { recordProfile } from './surveyLevels'
 import { stone } from './vicenteWest'
 
@@ -84,21 +84,6 @@ const homes = new Map<string, House>([
 export const quintaraEastSite = (id: string) => homes.has(id)
 
 // The two broken pitches have a clipped shoulder and a shallow upper ridge.
-function gambrel(w: Wall, parts: Part[], h: House, tile: number) {
-  const { eave, peak, paint } = h
-  const shoulder = eave + (peak - eave) * 0.72
-  const span = w.len, mid = span / 2, depth = 6.4
-  const outline = [[0, eave], [0.48, shoulder], [mid, peak], [span - 0.48, shoulder], [span, eave]]
-  for (let i = 1; i < outline.length; i++) {
-    const [a, u] = outline[i - 1], [b, v] = outline[i]
-    w.b.quad('flat', tile, w.pt(a, u, 0.1), w.pt(b, v, 0.1), w.pt(b, v, -depth), w.pt(a, u, -depth))
-    w.b.triangle('flat', paint, w.pt(mid, eave, 0), w.pt(b, v, 0), w.pt(a, u, 0))
-    w.b.triangle('flat', paint, w.pt(mid, eave, -depth), w.pt(a, u, -depth), w.pt(b, v, -depth))
-  }
-  parts.push(volume(w, mid, -depth / 2, span - 0.96, depth, eave, shoulder),
-    volume(w, mid, -depth / 2, span * 0.29, depth, shoulder, peak))
-}
-
 function roofs(left: Wall, right: Wall, parts: Part[], h: House, id: string) {
   const { roof, eave, peak, paint } = h
   const tile = id === '0142948' ? 0x994f47 : id === '0142263' ? 0x855044 :

@@ -1157,3 +1157,57 @@ test('East 42nd return flights clear the bay soffits and meet both landings', as
     }
   }
 })
+
+const westLincoln42 = new Map([
+  ['0051953', [[12, 1.92], [12, 4.93], [12, 7.73, -1.81]]],
+  ['0088242', [[4, 6.27, 1.44, null, 7]]],
+  ['0101572', [[5, 6.28, 1.31]]],
+  ['0141068', [[3, 2.79], [3, 6.48, 0, 30.52, null, 0.65, 4.68]]],
+  ['0144548', [[0, 2.62], [0, 6.37, 0, 30.47, null, 0.65, 4.72]]],
+  ['0123935', [[7, 3.03], [7, 6.23, 0, 30.38, null, 0.65, 4.62]]],
+  ['0142767', [[0, 2.61], [0, 6.11, 0, 30.34, null, 0.65, 4.77]]],
+  ['0123018', [[5, 2.39], [5, 6.45, 0, 30.49, null, 0.65, 4.65]]],
+  ['0116155', [[5, 6.19], [5, 1.66, 0, 30.18, null, 0.65, 4.06]]],
+  ['0105918', [[5, 2.73], [5, 6.31, 0, 30.44, null, 0.65, 4.67]]],
+  ['0120823', [[5, 6.64, 0, 30.61, null, 0.65, 4.54]]],
+  ['0132756', [[5, 5.97, 0, 30.64, null, 0.65, 4.89]]],
+  ['0135391', [[5, 6.21, 0, 30.53, null, 0.65, 4.76]]],
+  ['0121989', [[0, 5.63], [0, 1.23, 0, 28.72, null, 0.65, 1.53]]],
+  ['0053960', [[8, 4.66, -2.81], [8, 2.79, -2.81], [8, 1.16, -2.81, 28.48, null, 0.65, 1.61]]],
+  ['0083720', [[0, 4.81, -2.47], [0, 1.13, -2.47, 28.29, null, 0.65, 1.34]]],
+])
+
+test('West 42nd from Lincoln to Irving keeps entrances and porches clear', t =>
+  check(t, westLincoln42, 'lincoln42West', 'lincoln42West', ['-35_7']))
+
+test('West 42nd porches carry both turns to the upper doors and keep the covered stair open', async t => {
+  const { server, Batch, contains, Wall, terrain, point } = await setup(t)
+  const { lincoln42West, attachedPorch } = await server.ssrLoadModule('/src/lincoln42West.ts')
+  const block = read('-35_7').b
+  const porch = block.find(l => l.id === '0174954'), parent = block.find(l => l.id === '0121989')
+  assert.ok(attachedPorch(porch, parent))
+  assert.ok(!attachedPorch(porch))
+  assert.ok(!attachedPorch(porch, { ...parent, p: parent.p.slice(1) }))
+  for (const [id, foot, floor] of [['0088242', 2.24, 30.27], ['0101572', 2.13, 30.31]]) {
+    const lot = block.find(l => l.id === id)
+    const [e, , depth, , end] = westLincoln42.get(id)[0]
+    const b = new Batch(terrain, {}), w = new Wall(b, ...lot.p[e], ...lot.p[end ?? 0])
+    const access = { walker: { box: (...args) => args }, colliders: [] }
+    const parts = lincoln42West(b, lot, true, access)
+    const clear = (u, v) => {
+      const pt = point(w, u, v)
+      assert.ok(!parts.some(p => p.base < floor + 1.79 && p.top > floor + 0.2 && contains(p.p, ...pt)), id)
+      assert.ok(access.colliders.some(c => {
+        const dx = c[0] - pt[0], dz = c[2] - pt[1]
+        return Math.abs(c[1] + c[4] / 2 - floor) < 0.01 &&
+          Math.abs(dx * Math.cos(w.yaw) - dz * Math.sin(w.yaw)) <= c[3] / 2 + 0.001 &&
+          Math.abs(dx * Math.sin(w.yaw) + dz * Math.cos(w.yaw)) <= c[5] / 2 + 0.001
+      }), id + ' missing floor at ' + [u, v])
+    }
+    for (const offset of [-0.32, 0, 0.32]) {
+      for (let z = depth + 0.95; z > 0.93; z -= 0.05) clear(foot + offset, z)
+      for (let x = foot; x < 6.17; x += 0.05) clear(x, 0.93 + offset)
+      for (let z = 0.93; z > 0.04; z -= 0.05) clear(6.17 + offset, z)
+    }
+  }
+})

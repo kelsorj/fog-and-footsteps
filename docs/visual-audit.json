@@ -335668,6 +335668,504 @@
           "access": "Walked to the garage at 27.53 m and to the grille at 27.55 m. Both routes returned to the sidewalk within 1 cm."
         }
       }
+    },
+    {
+      "id": "0051953",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "6ed52c496b54bc3768049a69ab381503fdc801857e27526860a296487ae2ea6c",
+      "date": "2016-09-13",
+      "photo": "3f8bb350c8e1eee20d0a962a30c752d3e89b163e353acbb28339aabb8bebe96f",
+      "model": "b3138d8087c6c14f364ef2833255b75d644f915f0a2667be1b6c773d2b15218c",
+      "yaw": -3.2147418,
+      "note": "A flat brown front showed one broad white garage and a flush green door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "5e5720a79229619042959dad332d378dd61b8efc20b9f6ea8d6730ee7161f3b4",
+        "note": "Split both the drives and the pink upper bays, rounded the crest and set the entrance back under the right corner.",
+        "registration": {
+          "x": -8555.04,
+          "z": 1791.23,
+          "yaw": -3.2147418,
+          "recordedX": -8551.25,
+          "recordedZ": 1782.27,
+          "source": "6ed52c496b54bc3768049a69ab381503fdc801857e27526860a296487ae2ea6c"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5e5720a79229619042959dad332d378dd61b8efc20b9f6ea8d6730ee7161f3b4",
+          "use": "Residential DAGid_110394_20261208 is the salmon house between the tall apartments and the pale gable.",
+          "roof": "The two-storey wall ends at a shallow convex parapet with square shoulders. Its highest point is 34.49 m.",
+          "doors": "Two separate pale roll-ups occupy the left and middle. The dark pedestrian entrance sits in a deep recess at the right.",
+          "windows": "There are two broad upper groups with white transoms on separate projecting panels and a solid strip between them.",
+          "access": "Both drives stop at 27.09–27.15 m. The walker goes 1.81 m farther under the right bay to the door at 27.03 m and returns within 5 cm."
+        }
+      }
+    },
+    {
+      "id": "0088242",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "54d2188c90de1f563bc226d93f80178a31ce1ab4c7a3aa850743dab7dcbaab0c",
+      "date": "2016-09-13",
+      "photo": "28a148e646d45f7537342edecf628179b6ef7b7f8b3c57f4ef928ddd62ab7319",
+      "model": "d8e35b58dba075941ea25ab34136308288872e9e72d70e99f5870ee936116e98",
+      "yaw": -3.1361672,
+      "note": "A small brown garage and street-level entry sat under a flat parapet.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "3e01c7fca832c595e51fab9d7b4cfc67f38f8fce6e11232fc69cd8b78a52c4ff",
+        "note": "Added the pale gable, red door, porch and split-level approach. Checked the lower windows from inside the tree line and crossed the porch in both directions.",
+        "registration": {
+          "x": -8556.05,
+          "z": 1800.84,
+          "yaw": -3.1361672,
+          "recordedX": -8552.01,
+          "recordedZ": 1791.74,
+          "source": "54d2188c90de1f563bc226d93f80178a31ce1ab4c7a3aa850743dab7dcbaab0c"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "3e01c7fca832c595e51fab9d7b4cfc67f38f8fce6e11232fc69cd8b78a52c4ff",
+          "use": "Residential DAGid_110395_20261208 is the gray-beige gabled home immediately left of the pink parapet. The adjacent green-house frame also shows its stair.",
+          "roof": "A steep triangle above the main living level reaches 36.98 m, with white edge boards and exposed brackets.",
+          "doors": "The light garage with dark upper panes projects on the right. A stair to its left climbs to a railed gallery leading right to a dark red door.",
+          "windows": "Four narrow lights fill the attic projection above the broad left bank of living room windows. The entry is to their right.",
+          "access": "Climbed 3.21 m then turned right along the 30.28 m porch. Reached the door with 33 cm body clearance, retraced the turn and checked the separate garage."
+        }
+      }
+    },
+    {
+      "id": "0101572",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "f007353f874a2034ba778bee8a198893627feb40151324b37e35c746f2858556",
+      "date": "2016-09-13",
+      "photo": "aa604bcf1ab1dcea87520d95521895f31f2b6d351a4ff76b1e207ed6151cd418",
+      "model": "65c6e50d8c831cf74c7ae63e6d0d576fc0debb0f2bdfc54ae2e5204272612fc5",
+      "yaw": -3.08556,
+      "note": "A green box with a small drive and an entry at road level had no stair or upper gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "2e9c996e13fccace8a31bf1ab5def74aa8c4dff1f01f11bbb14144bc041ba1ff",
+        "note": "Set a green dormer across the roof and added the white carriage door, black straps, red steps and gallery. Checked again from just inside the street tree.",
+        "registration": {
+          "x": -8556.87,
+          "z": 1811.22,
+          "yaw": -3.08556,
+          "recordedX": -8553.05,
+          "recordedZ": 1801.68,
+          "source": "f007353f874a2034ba778bee8a198893627feb40151324b37e35c746f2858556"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "2e9c996e13fccace8a31bf1ab5def74aa8c4dff1f01f11bbb14144bc041ba1ff",
+          "use": "Residential DAGid_110396_20261208 is the sage house beside the pale gable with a glazed garage.",
+          "roof": "The raised main storey has a dark pitched roof carrying a projecting green dormer, reaching 37.63 m.",
+          "doors": "The left red flight leads across to a right-hand door behind a black rail above the white garage with contrasting hinges.",
+          "windows": "Two white-framed panes fill the dormer over a broad divided bank on the left and a small basement light below it.",
+          "access": "The separate garage stops at 27.74 m. The climb and right turn across the 30.32 m deck reach the door and the return ends at the original sidewalk level."
+        }
+      }
+    },
+    {
+      "id": "0141068",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "989fd92c82c246ec29eba13869801b5785fb7c44e8de64dafa6a7900be64f052",
+      "date": "2016-09-13",
+      "photo": "67644cd065b3e3e7b5c7b3c0a20fa8ec7e01a6bd4d36c02b4d14355177f0f5a8",
+      "model": "7f869c075df1d4c7df0d2904da9f7d0d86f5fdc2bce0ef4efeee25d148175a5a",
+      "yaw": -2.9843175,
+      "note": "A flat three-level brick box lacked the lower drive and stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "f8afdf1582b53a534900504b8908daaa45de616f15cd47e0d924e90f7ac78908",
+        "note": "Restored the gray-green front, hipped dormer, garage on the left and right flight to 30.53 m. Branches and a parked car hide the entry.",
+        "registration": {
+          "x": -8558.39,
+          "z": 1821.47,
+          "yaw": -2.9843175,
+          "recordedX": -8554.25,
+          "recordedZ": 1811.98,
+          "source": "989fd92c82c246ec29eba13869801b5785fb7c44e8de64dafa6a7900be64f052"
+        }
+      }
+    },
+    {
+      "id": "0144548",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "c49a9cfbcaff45198cf8b3944f7df0a44d62ee973201980d1846915a6e99b6b8",
+      "date": "2016-09-13",
+      "photo": "33a273bfdc1433e34138bba06df11c463f30ca9cd241c02f88da39f2381eaac8",
+      "model": "4580e389d851654f34dd46d16ece0befbbde453664c97e77223f9762d2a15fcf",
+      "yaw": -2.9760644,
+      "note": "A low rectangular tan building had its door on the pavement.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "47928ba44b5991d8e7f3c335e7637caeeef1b9a19c5cc0f107c73b493af228fd",
+        "note": "Built the peaked roof, raised porch and red steps beside the narrow lower garage. The construction covering and scaffolding leave the finished front uncertain.",
+        "registration": {
+          "x": -8559.17,
+          "z": 1830.89,
+          "yaw": -2.9760644,
+          "recordedX": -8556.57,
+          "recordedZ": 1832.2,
+          "source": "c49a9cfbcaff45198cf8b3944f7df0a44d62ee973201980d1846915a6e99b6b8"
+        }
+      }
+    },
+    {
+      "id": "0123935",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "1db00d783b76be2438c805217ac82b49316b836c716c55df6f09b9ed88cd429b",
+      "date": "2016-09-13",
+      "photo": "5985d4bcda9e168e16521aac62b2a3e1bd0a7b0b2a7a385e219d5d93f159ad12",
+      "model": "c850bdb48cdd21385700e679c7f245257f0742a122a528d47b37f4c94d9fdf2c",
+      "yaw": -3.0347204,
+      "note": "The tan box had a shallow drive and no stair to the upper storey.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "2ba0909c8329465774e2101eefb758a8bece009397b248baa4bc1e73f65a07f0",
+        "note": "Rebuilt the light front with a left drive and red stair under the canopy. The visible step run is clear but foliage hides the upper roof.",
+        "registration": {
+          "x": -8560.23,
+          "z": 1839.16,
+          "yaw": -3.0347204,
+          "recordedX": -8557.68,
+          "recordedZ": 1841.92,
+          "source": "1db00d783b76be2438c805217ac82b49316b836c716c55df6f09b9ed88cd429b"
+        }
+      }
+    },
+    {
+      "id": "0142767",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "ba4bb0aa5b46330c2dc2390bc2df4c90b6ead14f2e1e748e703fc1163fab99af",
+      "date": "2016-09-13",
+      "photo": "1d2d4bdb2d87ce585b3aed6bd9dd91704e7af7c59112f14b7a814ee41ac59e0e",
+      "model": "bd1c0631685563f7c6c9e9c8f4941066bb65ba817e2a8d797f6638ff3835c9bc",
+      "yaw": -2.4705639,
+      "note": "A photographed gray gambrel was applied to the tree-covered parcel on the right of the frame.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "1fad4841e5c58a4c309420d39500c8c6bd85042c548a808a81c4015413b09636",
+        "note": "Removed the misplaced front. Used the measured heights, driveway cut and visible light siding to fit a provisional house. The actual entrance and roof remain hidden by the tree.",
+        "registration": {
+          "x": -8562.88,
+          "z": 1857.3,
+          "yaw": -2.4705639,
+          "recordedX": -8558.65,
+          "recordedZ": 1851.72,
+          "source": "ba4bb0aa5b46330c2dc2390bc2df4c90b6ead14f2e1e748e703fc1163fab99af"
+        }
+      }
+    },
+    {
+      "id": "0123018",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "ba4bb0aa5b46330c2dc2390bc2df4c90b6ead14f2e1e748e703fc1163fab99af",
+      "date": "2016-09-13",
+      "photo": "adc7d4f8427bd10926447fafbb5fc40fb06e66ee15924a81868f96adda06863a",
+      "model": "87a11face00375e802bb3549d10dc8b9ad12282e5411179431a121d8331f0a56",
+      "yaw": -3.0213517,
+      "note": "The real gambrel lot had a flat tan two-storey wall and a pale rectangular garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "5a70ac8687dfc2ff41e740aa23725de33d2584ca26d029f7a99fbfca3fab7dd3",
+        "note": "Put the gray gambrel back over its own drive and restored the bracketed bay, porch and right flight. Rechecked below the tree canopy.",
+        "registration": {
+          "x": -8562.88,
+          "z": 1857.3,
+          "yaw": -3.0213517,
+          "recordedX": -8558.65,
+          "recordedZ": 1851.72,
+          "source": "ba4bb0aa5b46330c2dc2390bc2df4c90b6ead14f2e1e748e703fc1163fab99af"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5a70ac8687dfc2ff41e740aa23725de33d2584ca26d029f7a99fbfca3fab7dd3",
+          "use": "Residential DAGid_110401_20261208 is the gray house next to the white gable with red flowers. A second view from the south shows the two roof slopes.",
+          "roof": "The broken slope rises on both sides to a shallow triangular ridge at 37.22 m with pale radial trim.",
+          "doors": "A dark paneled garage sits below the left bay. Red steps on the right lead up to a shaded door under the projecting eave.",
+          "windows": "Two small lights sit high in the gambrel. Three tall lower panes share a supported sill to the left of the stairs.",
+          "access": "Walked from the sidewalk to the 27.72 m garage and up the separate 3.31 m climb to 30.50 m. Both returns ended within 3 cm."
+        }
+      }
+    },
+    {
+      "id": "0116155",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "0493d0669aa15397e070581b504994ff153bcdacf9d51b2e868251d423256885",
+      "date": "2016-09-13",
+      "photo": "14b7aad5bec54f6478c9dc70fa8d1040cb59d0e4d7cf4a3d98dfc30ca81cca1b",
+      "model": "e7fe6ec645198600e20a4d8cfca54a4878815093e64eec617ff19ae80bb1a9d8",
+      "yaw": -2.9641641,
+      "note": "The visible garage was on the left and the flower-framed stair was absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "0ba64f32b970a235d362491e8f20c12471bd8b8a16aa527635f43f8c82b8d00d",
+        "note": "Moved the garage right, added the white gable, red flight, basement window and flowering tree. Its crown obscures the exact upper entry.",
+        "registration": {
+          "x": -8563.81,
+          "z": 1867.31,
+          "yaw": -2.9641641,
+          "recordedX": -8559.6,
+          "recordedZ": 1861.31,
+          "source": "0493d0669aa15397e070581b504994ff153bcdacf9d51b2e868251d423256885"
+        }
+      }
+    },
+    {
+      "id": "0105918",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "bba7e5775e0fadceefeeadbc40808e77ec652eeba8e4f29e14647cd8e9218372",
+      "date": "2016-09-13",
+      "photo": "4d63c674928ccd92bb0dbe740dd12e2759bd176d6fb4d4aa4b20d74e6df16ef0",
+      "model": "2549912192ec3f8fe6cb63f5e5b2689266603aac6d1b9148c28436c834c6948f",
+      "yaw": -2.9315509,
+      "note": "A tan front showed the entry on the left and a pale drive on the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "97de31ca1efd3e704ccabf331a420f3f0ea36b7a48784905189b1c4f21b09a3d",
+        "note": "Added a turquoise broken roof with pale trim and a bracketed light group. Moved the drive left and the red steps right. Trees obscure the door and part of the bay.",
+        "registration": {
+          "x": -8565.05,
+          "z": 1876.66,
+          "yaw": -2.9315509,
+          "recordedX": -8560.71,
+          "recordedZ": 1871.06,
+          "source": "bba7e5775e0fadceefeeadbc40808e77ec652eeba8e4f29e14647cd8e9218372"
+        }
+      }
+    },
+    {
+      "id": "0120823",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "bba7e5775e0fadceefeeadbc40808e77ec652eeba8e4f29e14647cd8e9218372",
+      "date": "2016-09-13",
+      "photo": "00051f854921227ab656804992a560da8e8f476f2f58fc9bdc94b358206d2a71",
+      "model": "62617d836cf0265cbfa994efa5098130078fbb28011a6162a4d144e3ac26167d",
+      "yaw": -3.5688176,
+      "note": "A tall brown box lacked the raised porch and layered roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "e36abc8811fb3d938ddd78ee48cc903971248d1f52e76c31b68f1cd7c7d4b05c",
+        "note": "Restored the broad hipped dormer, low basement window and high right steps. Checked the gray treads from close range. Foliage blocks the exact entry.",
+        "registration": {
+          "x": -8565.05,
+          "z": 1876.66,
+          "yaw": -3.5688176,
+          "recordedX": -8560.71,
+          "recordedZ": 1871.06,
+          "source": "bba7e5775e0fadceefeeadbc40808e77ec652eeba8e4f29e14647cd8e9218372"
+        }
+      }
+    },
+    {
+      "id": "0132756",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "3ef8ee169795fad8f52eb90f41b39608f6b8cf8cdb5fab8afa34c17f5db6b74f",
+      "date": "2016-09-13",
+      "photo": "194795a1e482a8174c66d589d55470549611802a1ae7a221eeffd493a56e43df",
+      "model": "f430017284a1b022daf5432cb4c0fb1e0af26b1c2d37eb05cf990fb1f4fefafa",
+      "yaw": -3.0099642,
+      "note": "A green flat-roofed front had a ground-level entrance at the wrong end.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "7fad0ce810965294fa383de82e8e2a0552e7445b19ed9900c59c8d8bf092cbcb",
+        "note": "Rebuilt the pale cross roof and red stair beside the wide bay and checked the red door from the side of the tree. The top of the dormer is cropped.",
+        "registration": {
+          "x": -8566.97,
+          "z": 1894.24,
+          "yaw": -3.0099642,
+          "recordedX": -8562.93,
+          "recordedZ": 1891.01,
+          "source": "3ef8ee169795fad8f52eb90f41b39608f6b8cf8cdb5fab8afa34c17f5db6b74f"
+        }
+      }
+    },
+    {
+      "id": "0135391",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "65dd07d75a74c1cee625a85e92480d17e42bd1476b1779155ac83f5b3c28d236",
+      "date": "2016-09-13",
+      "photo": "3c379950e67a5345672491551cb219302f13faf77ce8f8fc5c03a40e6452d829",
+      "model": "b2f1d501007c29b36672a7a3d26f0c042a78fb89a4ed7646a89a093e613b3ada",
+      "yaw": -3.0375947,
+      "note": "The three-level brown block had no timberwork or stepped garden.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "a53b5094b35ec2b89f164ba07f03f1f7d7e380dd7f449ae9fa172a3cbde87067",
+        "note": "Rebuilt the black timber pattern, gambrel, white plaster, broad left glazing and right steps. The tree still obscures part of the porch and door.",
+        "registration": {
+          "x": -8567.31,
+          "z": 1903.95,
+          "yaw": -3.0375947,
+          "recordedX": -8563.12,
+          "recordedZ": 1899.94,
+          "source": "65dd07d75a74c1cee625a85e92480d17e42bd1476b1779155ac83f5b3c28d236"
+        }
+      }
+    },
+    {
+      "id": "0121989",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "82b19413f2a10b7e22d52d7966eaa96f7af8c446ae8570a0c00afc852093b89c",
+      "date": "2016-09-13",
+      "photo": "9ea02ac39ca4e48bbc97306777f0e78af3edb3fef195740b0e5964ae5b4198ed",
+      "model": "b218751a640f7739a32407a66a9c0bdd8ba5c599b55022cdb049aaa995df43c0",
+      "yaw": -3.1341872,
+      "note": "A separate tall narrow building blocked the left entrance and the main wall lacked the right garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "6e73fa6e87a068db1b217531d662f6746c8dd0e579d98bc4a9d7f38b55849726",
+        "note": "Modeled the projecting shingled room over an open stair and the right drive with a single dark light. Rechecked the low door under the projection. Branches hide the left upper window.",
+        "registration": {
+          "x": -8566.71,
+          "z": 1912.83,
+          "yaw": -3.1341872,
+          "recordedX": -8564.37,
+          "recordedZ": 1909.82,
+          "source": "82b19413f2a10b7e22d52d7966eaa96f7af8c446ae8570a0c00afc852093b89c",
+          "photoYaw": -2.9751872
+        }
+      }
+    },
+    {
+      "id": "0053960",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "37a51b5a6b4097f7a041bbe01c875daf45ee1ae2dbfc12b359c187fb034de0c0",
+      "date": "2016-09-13",
+      "photo": "aa22d3e6669cf274ec6c488ff19b758345afe94819fb882e1f16d0612168e8d1",
+      "model": "6d5e14025e9b5f6aed5eb7fe12b3c2c3a74fc92f8c0e423c7983ff2520895d5b",
+      "yaw": -3.1121213,
+      "note": "The pink front projected a tall tower over the steps and omitted both the garage and the service door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "837170f1c7cb47e28888db11cda4160ea93ebbadc805b7c9702b3dc182c645d0",
+        "note": "Replaced the tower with a white gable and porch, set the drives back behind the front steps and checked the center service door separately.",
+        "registration": {
+          "x": -8568.42,
+          "z": 1921.14,
+          "yaw": -3.1121213,
+          "recordedX": -8569.27,
+          "recordedZ": 1914.36,
+          "source": "37a51b5a6b4097f7a041bbe01c875daf45ee1ae2dbfc12b359c187fb034de0c0"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "837170f1c7cb47e28888db11cda4160ea93ebbadc805b7c9702b3dc182c645d0",
+          "use": "Residential DAGid_110408_20261208 is the white gabled house between brown shingles and the terracotta parapet. A second angle clears the gable tip.",
+          "roof": "The white siding continues into a triangular front with a high slatted vent. The ridge reaches 35.97 m.",
+          "doors": "Wide red steps lead to a low covered porch at left. A narrow service door separates it from the garage to the right.",
+          "windows": "Two separated pairs of tall upper windows sit below the vent. The garage has a narrow row of lights at the top.",
+          "access": "The porch reaches 28.49 m and the service and garage stops measure 27.81 and 27.83 m. All three return to within 6 cm of the start."
+        }
+      }
+    },
+    {
+      "id": "0083720",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "37a51b5a6b4097f7a041bbe01c875daf45ee1ae2dbfc12b359c187fb034de0c0",
+      "date": "2016-09-13",
+      "photo": "237f4c3e764ec08474279c78aa7c68d0d84b1ac5d0b79e9696d2a8717f2169ee",
+      "model": "3ef3d1a061e9b866b8d4b6867b6c482df01d8f05649fd2c8a47c12eb413dc15e",
+      "yaw": -3.6702581,
+      "note": "A flat dark brown box continued the line of apartment windows with a ground-floor door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "929c3cdcfbbc0bebef1b87e4971d826220aa69a0b878bf98a46c76cc18300a13",
+        "note": "Restored the stepped terracotta parapet, tiled hood, recessed garage line and red porch steps. Checked the entrance in a second view past the white gable.",
+        "registration": {
+          "x": -8568.42,
+          "z": 1921.14,
+          "yaw": -3.6702581,
+          "recordedX": -8569.27,
+          "recordedZ": 1914.36,
+          "source": "37a51b5a6b4097f7a041bbe01c875daf45ee1ae2dbfc12b359c187fb034de0c0"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "929c3cdcfbbc0bebef1b87e4971d826220aa69a0b878bf98a46c76cc18300a13",
+          "use": "Residential DAGid_110409_20261208 is the red stucco house beside the low white corner building toward Irving.",
+          "roof": "Two storeys rise to a symmetrical stair-stepped parapet with a rounded central crown at 36.17 m.",
+          "doors": "The sheltered passage is on the left at the top of short red steps. The muted olive garage occupies the right side.",
+          "windows": "Two pairs of upper windows share a projecting red hood. The narrow central light above them sits within the curved crown.",
+          "access": "The garage approach stops at 27.69 m. The separate left stair reaches 28.30 m and the walk back finishes within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0174954",
+      "segment": "1932000",
+      "angle": 4,
+      "baseline": "213ba93698188fb505a40793e367f7e9cd2833f5",
+      "source": "82b19413f2a10b7e22d52d7966eaa96f7af8c446ae8570a0c00afc852093b89c",
+      "date": "2016-09-13",
+      "photo": "b618a3bb0fb84593942d56588520c1de6828eb58ff996d05998e3442f2e6318e",
+      "model": "beb54a8725a5a383b5b1020867e64b0ec851cc7e11a7b8ea8a5b2dd1095a307d",
+      "yaw": -3.3106491,
+      "note": "A narrow stand-alone green wall filled the space between the white gable and brown house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-42-west",
+        "model": "874e69f76c73e0f44ca49427c6d4564d20e2a0e7d49138d8713d90e35f6acb49",
+        "note": "Joined the overhanging room to 0121989 and walked underneath to the 28.73 m landing. The camera now identifies the parent building. There is no independent street entrance to verify here.",
+        "registration": {
+          "x": -8566.71,
+          "z": 1912.83,
+          "yaw": -3.3106491,
+          "recordedX": -8564.37,
+          "recordedZ": 1909.82,
+          "source": "82b19413f2a10b7e22d52d7966eaa96f7af8c446ae8570a0c00afc852093b89c",
+          "photoYaw": -3.1516491
+        }
+      }
     }
   ]
 }

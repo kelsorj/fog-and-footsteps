@@ -156,3 +156,18 @@ export function crossGate(w: Wall, h: AvenueHouse, rounded = false) {
       w.pt(u - s * 0.09, y + z + 0.47, 0.18), 0.023)
   }
 }
+
+export function gambrel(w: Wall, parts: Part[], h: Pick<Front, 'eave' | 'peak' | 'paint'>, tile: number, inset = 0.48, depth = 6.4) {
+  const { eave, peak, paint } = h
+  const shoulder = eave + (peak - eave) * 0.72
+  const span = w.len, mid = span / 2
+  const outline = [[0, eave], [inset, shoulder], [mid, peak], [span - inset, shoulder], [span, eave]]
+  for (let i = 1; i < outline.length; i++) {
+    const [a, u] = outline[i - 1], [b, v] = outline[i]
+    w.b.quad('flat', tile, w.pt(a, u, 0.1), w.pt(b, v, 0.1), w.pt(b, v, -depth), w.pt(a, u, -depth))
+    w.b.triangle('flat', paint, w.pt(mid, eave, 0), w.pt(b, v, 0), w.pt(a, u, 0))
+    w.b.triangle('flat', paint, w.pt(mid, eave, -depth), w.pt(a, u, -depth), w.pt(b, v, -depth))
+  }
+  parts.push(volume(w, mid, -depth / 2, span - 2 * inset, depth, eave, shoulder),
+    volume(w, mid, -depth / 2, span * 0.29, depth, shoulder, peak))
+}
