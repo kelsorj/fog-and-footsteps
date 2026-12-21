@@ -64,3 +64,20 @@ export function roomRoof(w: Wall, parts: Part[], front: Front, kind: 'hip' | 'fl
     w.ledge(paint, w.len / 2, height - 0.06, w.len + 0.08, 0.12, 0.18, 0.04)
   } else saddle(w, parts, eave, height, 6.47, tile, paint, kind === 'slope')
 }
+
+export type AvenueHouse = Front & {
+  anchor: number
+  count: number
+  roof: 'gable' | 'hip' | 'flat' | 'steps'
+  garage: number
+  span: number
+  cut: number
+  reach: number
+  enamel: number
+  trim?: number
+}
+
+export function shortHip(w: Wall, parts: Part[], h: AvenueHouse, tile = 0x524c49) {
+  hip(w, w.len, 3.6, h.eave, h.peak - h.eave, tile)
+  parts.push(volume(w, w.len / 2, -1.44, w.len * 0.26, 1.49, h.eave, h.peak))
+}

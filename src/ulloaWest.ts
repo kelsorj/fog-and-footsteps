@@ -1,8 +1,8 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { arch, garage, hip, iron, ivory, panel, point, railing, shell, shrub, volume, windowPane, type Part } from './houseDetails'
+import { arch, garage, iron, ivory, panel, point, railing, shell, shrub, windowPane, type Part } from './houseDetails'
 import { block, gate, projection, stoop } from './surveyDetails'
 import { driveway } from './forestView'
-import { rowHouse, roomRoof, type Front } from './rowHouse'
+import { rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
 import { recordProfile } from './surveyLevels'
 import { shutters } from './yorbaRow'
 import { stone } from './vicenteWest'
@@ -10,18 +10,6 @@ import type { Access } from './portalSteps'
 
 // West side of 41st from Taraval south to Ulloa. A zero door station
 // means the pedestrian entrance is on another edge of the footprint.
-type House = Front & {
-  anchor: number
-  count: number
-  roof: 'gable' | 'hip' | 'flat' | 'steps'
-  garage: number
-  span: number
-  cut: number
-  reach: number
-  enamel: number
-  trim?: number
-}
-
 const homes = new Map<string, House>([
   ['0075398', { anchor: -8725.19, count: 4, edge: 0, outline: 'plain', project: 'right', trim: 0x43484b,
     paint: 0x9ca3a9, roof: 'hip', eave: 39.88, peak: 40.97, door: 0, garage: 1.67, cut: 4.08, reach: 7.84,
@@ -100,11 +88,6 @@ const homes = new Map<string, House>([
 export const ulloaWestSite = (id: string) => homes.has(id)
 const slate = 0x524c49
 
-function pitch(w: Wall, parts: Part[], h: House, tile = slate) {
-  hip(w, w.len, 3.6, h.eave, h.peak - h.eave, tile)
-  parts.push(volume(w, w.len / 2, -1.44, w.len * 0.26, 1.49, h.eave, h.peak))
-}
-
 function archedGate(w: Wall, x: number, width: number, paint: number) {
   const y = w.b.at(...point(w, x, 0))
   arch(w, x, y - 0.15, width / 2, 2.36, 0.38, 0.047, paint, 0x221e22)
@@ -174,10 +157,10 @@ function highFront(w: Wall, parts: Part[], h: House, id: string, near: boolean) 
   if (h.roof === 'gable') {
     const gable = id === '0132190' ? plain : bay
     roomRoof(gable, parts, h, 'gable')
-    pitch(gable === plain ? bay : plain, parts, { ...h, peak: eave + 0.57 })
+    shortHip(gable === plain ? bay : plain, parts, { ...h, peak: eave + 0.57 })
   } else {
-    pitch(bay, parts, h, id === '0128741' ? 0x704f43 : slate)
-    pitch(plain, parts, h)
+    shortHip(bay, parts, h, id === '0128741' ? 0x704f43 : slate)
+    shortHip(plain, parts, h)
   }
   if (!near) return
   if (door) {
@@ -210,7 +193,7 @@ function notched(b: Batch, lot: Building, parts: Part[], h: House, near: boolean
   const w = new Wall(b, ...p[edge], ...p[(edge + 1) % p.length])
   const side = new Wall(b, ...p[edge - 2], ...p[edge - 1])
   shell(b, parts, p, lot.base - 0.96, eave, paint)
-  pitch(w, parts, h, red ? 0x636354 : slate)
+  shortHip(w, parts, h, red ? 0x636354 : slate)
   if (red) {
     stoop(side, 0.535, 1.04, 34.55, 3.6, near, access, 0xb49185)
   } else {
@@ -287,13 +270,13 @@ function upper(left: Wall, right: Wall, parts: Part[], h: House, id: string, nea
   const flat = offset === left ? right : left
   if (roof === 'gable') {
     roomRoof(offset, parts, id === '0108334' ? { ...h, paint: 0x88c4cf } : h, 'gable', slate, peak)
-    pitch(flat, parts, { ...h, peak: eave + 0.52 }, id === '0108334' ? 0x91513a : slate)
+    shortHip(flat, parts, { ...h, peak: eave + 0.52 }, id === '0108334' ? 0x91513a : slate)
   } else if (roof === 'hip') {
-    pitch(offset, parts, h)
-    pitch(flat, parts, h)
+    shortHip(offset, parts, h)
+    shortHip(flat, parts, h)
   } else {
     roomRoof(offset, parts, h, 'flat')
-    if (id === '0149405' || id === '0142342') pitch(flat, parts, h, 0x82483c)
+    if (id === '0149405' || id === '0142342') shortHip(flat, parts, h, 0x82483c)
     else roomRoof(flat, parts, h, 'flat', slate, peak - 0.21)
   }
   if (roof === 'steps') {
