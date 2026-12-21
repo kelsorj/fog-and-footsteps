@@ -356333,6 +356333,589 @@
           "source": "3f14f93877b26dbd7d44f21f210db630759cb50e9142677213915895bcb7b773"
         }
       }
+    },
+    {
+      "id": "0058350",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "53f9fb8bf77e6ebc6ca447eff19cf02f5c6d67857f030929429d56635e3cecb8",
+      "date": "2016-09-13",
+      "photo": "66ff2d4f5a23e08f119bfc9b51cd27adbbe4be29466907661f68fd0dbbb1b45d",
+      "model": "fdce2f0459507951d6ee3724db6e9e6c6bc64500192ad15bb58a743fb164b609",
+      "yaw": -0.148704,
+      "note": "Brown window rows erased the open corner and the blue end gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "b4a512b77b07fdb1314149984a0afbf7f1d00ce1c4133cf0983389821c01ae29",
+        "note": "Checked the pier beneath the green upper story, blue siding, red band, uneven light sizes and blue screen. The porch door sits in shadow and the ends require separate views, so the corner remains partial.",
+        "registration": {
+          "x": -8923.54,
+          "z": 4442.57,
+          "yaw": -0.148704,
+          "recordedX": -8919.71,
+          "recordedZ": 4439.71,
+          "source": "53f9fb8bf77e6ebc6ca447eff19cf02f5c6d67857f030929429d56635e3cecb8"
+        }
+      }
+    },
+    {
+      "id": "0143454",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "161806c1ff00d12710743b0fb819ad4bdad98244bb292b0c82d87264fa0846d3",
+      "date": "2016-09-13",
+      "photo": "9b51e0716547de0dbe24fe9edb102e8bc18847c05ace74f52a24f45caf0bab70",
+      "model": "408fe468ec8c428dc9152082e8391fede51d61ea80fc43c28a8b1dceab382cbb",
+      "yaw": -0.2003873,
+      "note": "Flush dark frontage omitted both the central garage and the right stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "9daac110e1e64ab5c8ee3c2d20eb482ea58bbc024f0b15de23c70ec2cbce4a3d",
+        "note": "Matched sand parapet, two light sizes, white and tan garage, small left door and exterior stairs. Climbed to the landing and back. The car hides much of the garage base.",
+        "registration": {
+          "x": -8924.41,
+          "z": 4457.79,
+          "yaw": -0.2003873,
+          "recordedX": -8921.24,
+          "recordedZ": 4464.01,
+          "source": "161806c1ff00d12710743b0fb819ad4bdad98244bb292b0c82d87264fa0846d3",
+          "photoYaw": -0.1683873
+        }
+      }
+    },
+    {
+      "id": "0140884",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "b182423de68d0a4760fcb1c12bfdb02c6073b4367ee4a506f9c87679b2640914",
+      "date": "2016-09-13",
+      "photo": "056f069a76d678745c7133c8277653eea1cc9387d513a1da6bbd0c83051c796d",
+      "model": "1930ea5a7e8ffaee79b1244ee40d652ca9287458ef29c5cead9d39e4e6cf0d53",
+      "yaw": -0.314838,
+      "note": "The left door and flat brown roof missed the split roof and screened entry on the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "c4c8844dbead78a79457608060c2a5c755ee7dc1b8dc8ee7b2656ec1c266c3e9",
+        "note": "Compared the two roof levels, projecting square room, brown panel grid, patterned grille and shrubs with the side stair and white neighbor as boundaries.",
+        "registration": {
+          "x": -8925.3,
+          "z": 4467.62,
+          "yaw": -0.314838,
+          "recordedX": -8922.27,
+          "recordedZ": 4474.08,
+          "source": "b182423de68d0a4760fcb1c12bfdb02c6073b4367ee4a506f9c87679b2640914",
+          "photoYaw": -0.227838
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "c4c8844dbead78a79457608060c2a5c755ee7dc1b8dc8ee7b2656ec1c266c3e9",
+          "use": "Residential DAGid_135308_20261208 is the taupe home immediately south of the open stairs.",
+          "roof": "Two floors with a low dark hip to the left, chimney at the seam and higher squared parapet on the right.",
+          "doors": "Brown framed garage with light infill on the left, crossed metal grille in a shallow recess beneath the right overhang.",
+          "windows": "The left window is wider than the right pair. Warm pale walls and clipped shrubs flank the gate.",
+          "access": "Walked the drive to the gridded garage and the path to the right gate, then returned to 43rd from each."
+        }
+      }
+    },
+    {
+      "id": "0062397",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "b182423de68d0a4760fcb1c12bfdb02c6073b4367ee4a506f9c87679b2640914",
+      "date": "2016-09-13",
+      "photo": "bec1a585229094e3708fb8d07bca59837014ec86b012381e81bba478312720d4",
+      "model": "f4dbc52bcdd1aea25eecc5de3985032138f52c96f98f7209c49f75baf3ba02fb",
+      "yaw": 0.3870875,
+      "note": "The old brown front faced the street with a red door and a flat cap.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "21a0db7e4af20bc2de0eed5787958d894cfe287bfed9d840f301ffaf1dc5a441",
+        "note": "Checked the matching low hips, chimney, dark shutter pairs and soft green garage against the frame shared with the lattice gate.",
+        "registration": {
+          "x": -8925.3,
+          "z": 4467.62,
+          "yaw": 0.3870875,
+          "recordedX": -8922.27,
+          "recordedZ": 4474.08,
+          "source": "b182423de68d0a4760fcb1c12bfdb02c6073b4367ee4a506f9c87679b2640914",
+          "photoYaw": 0.4740875
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "21a0db7e4af20bc2de0eed5787958d894cfe287bfed9d840f301ffaf1dc5a441",
+          "use": "Residential DAGid_135307_20261208 is the white home with a pale green drive door immediately south of the taupe parapet.",
+          "roof": "Two floors with adjoining tile hips, central stack and the right room standing out above the entry.",
+          "doors": "Mint sectional with a row of dark lights to the left and a black round headed gate to the right.",
+          "windows": "Dark shutter flanks on both upper openings, broad divided window over the drive and a narrower one above the gate, small shrubs below.",
+          "access": "Reached both the mint sectional and the arch from the sidewalk and retraced the two approaches."
+        }
+      }
+    },
+    {
+      "id": "0039556",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "d6e472ba392d2d2a840d184965c9a2ab02b89a6a333a3a7a85ea0d851a3d6675",
+      "date": "2016-09-13",
+      "photo": "f096e0cc050ebfa79c4385842375a35112a1e1b23b60a494e742c0ebed884712",
+      "model": "68b2b2f64edabc3c80d32fd849d68ba329557dcf04140453616e8c65743af450",
+      "yaw": 0.177719,
+      "note": "Dark green upper bays omitted the raised cream front and banded detail.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "7b42a40ba4ea3ca3295c7bfcc597b32be8f905825b852d061c57f097e12fcc1e",
+        "note": "Checked the pale stepped parapet, right pilasters, dark sash and left light strip. The parked vehicle cuts across the garage.",
+        "registration": {
+          "x": -8926.4,
+          "z": 4477.33,
+          "yaw": 0.177719,
+          "recordedX": -8923.37,
+          "recordedZ": 4484.58,
+          "source": "d6e472ba392d2d2a840d184965c9a2ab02b89a6a333a3a7a85ea0d851a3d6675",
+          "photoYaw": 0.233719
+        }
+      }
+    },
+    {
+      "id": "0138565",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "468ba5cce9b1ea5956eecd524f7303d5426c35fce0ef8fbf03d55fce3c8dfdb3",
+      "date": "2016-09-13",
+      "photo": "2ecdfa4db7a3d9db8a1d78ea59a711e53a495f9135f99524c389183bc495c2de",
+      "model": "cf4f1274d1b96037c686d3460a06bf4447d9c37e999151440ec7c8a67402902a",
+      "yaw": -0.0517367,
+      "note": "Flat tan wall omitted the triangular end, siding and right overhang.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "b2ad72c822d927b5461ca2965fff206acdf4ea6104945a1f3591aa7e89729fbd",
+        "note": "Compared the siding across both rooms, the three garage lights and the arched metal gate with the cream and yellow neighbors.",
+        "registration": {
+          "x": -8927.55,
+          "z": 4487.93,
+          "yaw": -0.0517367,
+          "recordedX": -8924.48,
+          "recordedZ": 4495.3,
+          "source": "468ba5cce9b1ea5956eecd524f7303d5426c35fce0ef8fbf03d55fce3c8dfdb3",
+          "photoYaw": 0.0362633
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "b2ad72c822d927b5461ca2965fff206acdf4ea6104945a1f3591aa7e89729fbd",
+          "use": "Residential DAGid_135305_20261208 is the pale clapboard home between the cream parapet and yellow shutters.",
+          "roof": "Two stories with a right gable over the projecting room, left roof lower under a dark hip.",
+          "doors": "Left off white garage with three lights and a narrow right walk to a dark arched grille with a bush beside it.",
+          "windows": "Close horizontal boards behind two unequal upstairs windows, white surrounds and pale triangular face.",
+          "access": "Walked between the plantings to the iron gate and separately to the light garage, backing down each path."
+        }
+      }
+    },
+    {
+      "id": "0143250",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "468ba5cce9b1ea5956eecd524f7303d5426c35fce0ef8fbf03d55fce3c8dfdb3",
+      "date": "2016-09-13",
+      "photo": "a47d0f2fe22ae1243aab3792bc00ea52cd4fa8bcaef08b1ab2559c6ebeb9d080",
+      "model": "72cc54e75c15e18ed323ff8f145be8009e2d233108701c608295ae7cc6362981",
+      "yaw": 0.5372315,
+      "note": "Tan front and blue door missed the yellow walls, shutters and projecting right side.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "006b08f1a4bb281b58b7ca4c7d93cbd00058a29a99610518cf180cddc86b168d",
+        "note": "Checked the white shutters, right hand grille, bracket line and divided garage. A pole crosses the left room and parked vehicles hide part of the drive.",
+        "registration": {
+          "x": -8927.55,
+          "z": 4487.93,
+          "yaw": 0.5372315,
+          "recordedX": -8924.48,
+          "recordedZ": 4495.3,
+          "source": "468ba5cce9b1ea5956eecd524f7303d5426c35fce0ef8fbf03d55fce3c8dfdb3",
+          "photoYaw": 0.6252315
+        }
+      }
+    },
+    {
+      "id": "0142079",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "775d306a00ec4844fa41f70e4383928af9b9e4c2e95188cbfd9f6afe3b88cbd3",
+      "date": "2016-09-13",
+      "photo": "6f154364d80ffadcbe871eb334c73ec7f2ee45db9872ddf694f64886813ea013",
+      "model": "d092c4860918040a04de1043d15609225af4e1f6d8e8f2b03380bae8c5d6cd59",
+      "yaw": -0.9566566,
+      "note": "The flat brown front had no red shutter pair or red garage grid.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "596604ab2bae3fbfc902537aa62edbeca978e7855e33edab0db323bfb53a6ad9",
+        "note": "Rechecked the tan hip between yellow and green at a distance. Cars hide the entry and the view along the block leaves window widths uncertain.",
+        "registration": {
+          "x": -8928.15,
+          "z": 4518.77,
+          "yaw": -0.9566566,
+          "recordedX": -8929.42,
+          "recordedZ": 4522.65,
+          "source": "775d306a00ec4844fa41f70e4383928af9b9e4c2e95188cbfd9f6afe3b88cbd3",
+          "photoYaw": -0.8886566
+        }
+      }
+    },
+    {
+      "id": "0115125",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "450554eb10a913b96198028202089cf4cc95e263b531b965c49e763d41c588e0",
+      "date": "2017-05-22",
+      "photo": "e28e005c50c959392a051a7e821b6a1b2f9c73f8de03f340ea7ad78590f18288",
+      "model": "23be19c708b1fc2bd74507513b706694bbda2a59bf3a1ece0335add089f4ae51",
+      "yaw": -1.0962793,
+      "note": "The repeated brown window row missed the higher pale green parapet.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "b9dac515766abd5cb80d962f2c7a815f3a176abfdfc7fafd4085b2ecba587a3a",
+        "note": "Compared the step, pale walls and dark lower panels in the view along the avenue. Parked cars and the angle prevent checking both openings.",
+        "registration": {
+          "x": -8930.4,
+          "z": 4535.12,
+          "yaw": -1.0962793,
+          "recordedX": -8931.61,
+          "recordedZ": 4543.05,
+          "source": "450554eb10a913b96198028202089cf4cc95e263b531b965c49e763d41c588e0",
+          "photoYaw": -1.0622793
+        }
+      }
+    },
+    {
+      "id": "0139005",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "09fbf2e870678127684d34bf8c129e7ecede2c798d77135c4c59766a5d8cc07b",
+      "date": "2016-09-13",
+      "photo": "03d2eba49b7c889420c537d18bcf993cfbdc695e7f397411dff270314daa4f24",
+      "model": "50942be3717f9d4be5022cba3ca7006b0d45a4d5a2f9687f679c932aca5541e6",
+      "yaw": -0.3238505,
+      "note": "The flat dark facade missed the russet hip, deep right entrance and green garage frame.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "b5c00566777e61f8a916eddabfffd92490494e4bd6060c19eaf344fb250c79d9",
+        "note": "Checked the low cap, russet overhang and green garage panels. Bins and a person obscure the entrance.",
+        "registration": {
+          "x": -8930.47,
+          "z": 4521.66,
+          "yaw": -0.3238505,
+          "recordedX": -8929.6,
+          "recordedZ": 4527.94,
+          "source": "09fbf2e870678127684d34bf8c129e7ecede2c798d77135c4c59766a5d8cc07b",
+          "photoYaw": -0.2768505
+        }
+      }
+    },
+    {
+      "id": "0140815",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "09fbf2e870678127684d34bf8c129e7ecede2c798d77135c4c59766a5d8cc07b",
+      "date": "2016-09-13",
+      "photo": "44d58222db08e54491aa503b4e227ec06795d56dd3a69f5474868afcc07ce2ca",
+      "model": "4959b6e2fc65b16a3b2909717bd2e60db05cfe200b19f070e3b48e66232c487e",
+      "yaw": 0.2978587,
+      "note": "The generic front lacked the stepped light parapet, pale drive door and projecting right room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "6826cc2c447f3a36d550dbb5b81293799782e7dc525a8d1d90154137ee384666",
+        "note": "Checked the raised parapet ends, two dark garage lights, shadow in the right recess and low red planters.",
+        "registration": {
+          "x": -8930.47,
+          "z": 4521.66,
+          "yaw": 0.2978587,
+          "recordedX": -8929.6,
+          "recordedZ": 4527.94,
+          "source": "09fbf2e870678127684d34bf8c129e7ecede2c798d77135c4c59766a5d8cc07b",
+          "photoYaw": 0.3448587
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "6826cc2c447f3a36d550dbb5b81293799782e7dc525a8d1d90154137ee384666",
+          "use": "Residential DAGid_135300_20261208 is the pale house between the red hip and tan gable.",
+          "roof": "Two floors under a stepped parapet with raised ends above the left room and a taller projecting right front.",
+          "doors": "White divided sectional on the left with two lights in the top corners, separate recessed passage to the right behind low brick edging.",
+          "windows": "Pale blush finish, wide three part left opening and narrower divided right light with white trim.",
+          "access": "Walked up the left driveway and between the two planters to the recessed right door, returning to the sidewalk both times."
+        }
+      }
+    },
+    {
+      "id": "0141689",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "d289aa0b734f45182d9f60c0e0da7a284f0353f9efb586302e456260894f7039",
+      "date": "2016-09-13",
+      "photo": "42722d20a1a2b3bf3a1c664338b85b374e186607b33e4db06d18fc2d3aa2e3f6",
+      "model": "39662ff4c4ef31c027502249dd51d10d7bb446e3af44812c20f1a518a37f3fd3",
+      "yaw": 0.1990332,
+      "note": "The flat cream front missed the right gable, darker trim and inset entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "3ed7cd4e3e3abdf6c1aa673b31a75fc0ed182e3a1a126bf9834a355593e7e593",
+        "note": "Checked the gable, lower hip, three lights and rounded entry with the fluted white house on the downhill side.",
+        "registration": {
+          "x": -8931.42,
+          "z": 4530.44,
+          "yaw": 0.1990332,
+          "recordedX": -8929.69,
+          "recordedZ": 4528.63,
+          "source": "d289aa0b734f45182d9f60c0e0da7a284f0353f9efb586302e456260894f7039",
+          "photoYaw": 0.2140332
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "3ed7cd4e3e3abdf6c1aa673b31a75fc0ed182e3a1a126bf9834a355593e7e593",
+          "use": "Residential DAGid_135299_20261208 is the tan gabled home just below the stepped parapet.",
+          "roof": "Two levels with a dark edged front gable above the right projection, low pitched roof over the left room.",
+          "doors": "Buff sectional with a three light row on the left, recessed entrance beneath a shallow arch on the right and two brick planters.",
+          "windows": "Light tan walls with a wide dark edged left opening and a smaller right pair high in the projecting room.",
+          "access": "Walked to the lit panel row and through the right arch to the recessed door, then returned down both approaches."
+        }
+      }
+    },
+    {
+      "id": "0139587",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "5c518a83ddad000f1460777e2b49ef64241bcf220665f4cfc737d2fb0e1ff5d3",
+      "date": "2016-09-13",
+      "photo": "638c460d9a9a82004b3eed749e812040403cabef61fdae8b483beb4083886f95",
+      "model": "b4ace594ecdaf8d34eb9369fd3eb8c08c86e7a121246ee8e73fa3972e5a8944e",
+      "yaw": -0.0650964,
+      "note": "White flush frontage omitted the stepped and ribbed upper volume.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "2675c4f68d26d88e18a89691c1da1cff9304e75ff4a7f935f2ec6a23b8819871",
+        "note": "Checked the flutes and the rising edge, plain white sectional, asymmetric windows and the opening beneath the overhang against the tilted view.",
+        "registration": {
+          "x": -8932.42,
+          "z": 4541.77,
+          "yaw": -0.0650964,
+          "recordedX": -8929.68,
+          "recordedZ": 4527.81,
+          "source": "5c518a83ddad000f1460777e2b49ef64241bcf220665f4cfc737d2fb0e1ff5d3",
+          "photoYaw": 1.4529036
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "2675c4f68d26d88e18a89691c1da1cff9304e75ff4a7f935f2ec6a23b8819871",
+          "use": "Residential DAGid_135298_20261208 is the white home with the fluted bay between tan and gray.",
+          "roof": "Two floors capped by a low parapet to the left with a taller ribbed rectangular bay over the right passage.",
+          "doors": "Plain white left garage without the light band of its neighbor, squared recessed passage to the right.",
+          "windows": "White render, dark glass with a wider opening over the garage and close vertical ribs flanking the right window.",
+          "access": "Went to the white garage and into the right setback on separate walks and cleared both on return."
+        }
+      }
+    },
+    {
+      "id": "0095125",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "c8b77e85bfe68c77efb6ceb4292bc7d5e0080bb4dce57156c2fff26e23c270a1",
+      "date": "2016-09-13",
+      "photo": "8cb3c3e148419e59ca7081ae6f439425e2b2bc9c69c512ac6cb202c522788065",
+      "model": "65d374b437c77bc8033c6458c756ecafa4948a5f41e2e9b71c24251050237492",
+      "yaw": -0.1021463,
+      "note": "Brown flush front lacked the twin blue lines and blue garage grid.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "1c41463680843f49cf6185bc24e1e6611d9838911d24b2bed3c2cccc34490c1b",
+        "note": "Compared the low left hip and higher gray room, white sash, navy bands and blue grid. The van hides the lower entry and much of the driveway.",
+        "registration": {
+          "x": -8933.4,
+          "z": 4548.97,
+          "yaw": -0.1021463,
+          "recordedX": -8930.24,
+          "recordedZ": 4552.8,
+          "source": "c8b77e85bfe68c77efb6ceb4292bc7d5e0080bb4dce57156c2fff26e23c270a1",
+          "photoYaw": -0.0941463
+        }
+      }
+    },
+    {
+      "id": "0143186",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "7798ebde0a80494b372e970ff1643f28685a52055602bbd29ebe3a5e66aed3ae",
+      "date": "2016-09-13",
+      "photo": "57481a3a1dde62da29173136b8193af7b386b6288571d86ac5b2e9c870325eb6",
+      "model": "2fc085b26730bc0eccf3253fe0835993cb933baa6f4fc22507741eea041ad60a",
+      "yaw": -0.2990573,
+      "note": "The brown facade omitted the peach step, high stack and hedges.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "e92dafc191dba66d5192aa799457e5fea44835ceedbcce396c3c3e705d48c790",
+        "note": "Checked the two pale bands on the right, light strip on the tan garage, recess and low plantings. A car and hedge conceal the threshold.",
+        "registration": {
+          "x": -8934.41,
+          "z": 4558.71,
+          "yaw": -0.2990573,
+          "recordedX": -8931.1,
+          "recordedZ": 4561.84,
+          "source": "7798ebde0a80494b372e970ff1643f28685a52055602bbd29ebe3a5e66aed3ae",
+          "photoYaw": -0.2640573
+        }
+      }
+    },
+    {
+      "id": "0112365",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "7798ebde0a80494b372e970ff1643f28685a52055602bbd29ebe3a5e66aed3ae",
+      "date": "2016-09-13",
+      "photo": "32324732ef3f5b1a9de9eafe033cbe8e96ca79924d18cb65227b9dfcc541614b",
+      "model": "6199c4e3812a71eece82300ff39eceb404191eb16eeaad06af533986840082a7",
+      "yaw": 0.3678247,
+      "note": "The old brown house had a flat top and no green overhang or white garage surround.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "49965423773b5a1e9a6fef8706fc95921dec67d75f93dc2aa564acca18b30e48",
+        "note": "Compared both hips, white framed lights, green walls and arched recess with the peach and cream houses on either side.",
+        "registration": {
+          "x": -8934.41,
+          "z": 4558.71,
+          "yaw": 0.3678247,
+          "recordedX": -8931.1,
+          "recordedZ": 4561.84,
+          "source": "7798ebde0a80494b372e970ff1643f28685a52055602bbd29ebe3a5e66aed3ae",
+          "photoYaw": 0.4028247
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "49965423773b5a1e9a6fef8706fc95921dec67d75f93dc2aa564acca18b30e48",
+          "use": "Residential DAGid_135295_20261208 is the green home between the tall peach and cream parapets.",
+          "roof": "Two floors, low hip roofs and a chimney at their seam with a projection above the right passage.",
+          "doors": "White framed green sectional with twin fanlights on the left and a gray green door behind the right arch.",
+          "windows": "Pale green walls, white divided openings above, wider lower pane band on the left, broad paved drive below.",
+          "access": "Reached the fanlight garage and the recessed green door separately and returned across the paved apron."
+        }
+      }
+    },
+    {
+      "id": "0110860",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "fc493a1a17ed583331e52de341e4bdd1485d0f0b451f0c05c4db12c238be1c20",
+      "date": "2016-09-13",
+      "photo": "573b2641c410394ef9f769ff3356481a8076819038b6410beb9749db29f94099",
+      "model": "3776b3a27d1b21e8e2d37d11aabae31c92b246223510720071c2489cfbd9b2ed",
+      "yaw": -0.3976272,
+      "note": "A plain brown window row missed the raised cream room and dark garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "c425da0e76a7054eb0f186d6cac848f714eebd69ecd340cf947ed4e47d37a352",
+        "note": "Compared the horizontal relief, dark framed window above the green garage and recessed right entry. The edge crop and truck limit the driveway check.",
+        "registration": {
+          "x": -8936.34,
+          "z": 4575.1,
+          "yaw": -0.3976272,
+          "recordedX": -8932.1,
+          "recordedZ": 4570.83,
+          "source": "fc493a1a17ed583331e52de341e4bdd1485d0f0b451f0c05c4db12c238be1c20",
+          "photoYaw": -0.4146272
+        }
+      }
+    },
+    {
+      "id": "0139994",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "fc493a1a17ed583331e52de341e4bdd1485d0f0b451f0c05c4db12c238be1c20",
+      "date": "2016-09-13",
+      "photo": "3b0926811d990575b578453e1a435219e848f09b30e523e51554831d2737e29e",
+      "model": "3e2c622c6843fa2b285b1587cf88a1e9da5fd02da45838d4cfcb8f478a5e2f1e",
+      "yaw": 0.289941,
+      "note": "The old pale block omitted the right gable, chimney, red garage and arched gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "9eeabb1f53e0ceefed5250967226033794dd365a7b801bf7c630745244cef4db",
+        "note": "Rechecked the slate walls, white gable face, dark gate and red and white grid at the break before the apartments.",
+        "registration": {
+          "x": -8936.34,
+          "z": 4575.1,
+          "yaw": 0.289941,
+          "recordedX": -8932.1,
+          "recordedZ": 4570.83,
+          "source": "fc493a1a17ed583331e52de341e4bdd1485d0f0b451f0c05c4db12c238be1c20",
+          "photoYaw": 0.272941
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "9eeabb1f53e0ceefed5250967226033794dd365a7b801bf7c630745244cef4db",
+          "use": "Residential DAGid_3029_20261208 is the final small detached front uphill of the apartments.",
+          "roof": "Two floors under a right end gable with a pale face, a low left hip and a stack beside the roof break.",
+          "doors": "White gridded red garage with dark upper lights on the left, barred arch below the right projection, planted strips along the approaches.",
+          "windows": "Blue gray walls with wine colored surrounds and a wide left sash with a low transom line, narrower window in the gable.",
+          "access": "Walked the drive and the narrower path to the arched gate and cleared both on the way back."
+        }
+      }
+    },
+    {
+      "id": "0014993",
+      "segment": "1967000",
+      "angle": 4,
+      "baseline": "751c6d2f3b73c8532a0300e237978db848968522",
+      "source": "cbe169caecd10a1fd6af28a8a9668c5dfd3acdd0c21ab0f8338a8fabd2457cbe",
+      "date": "2016-09-13",
+      "photo": "293fb52705f9bc8915798fa743e5a3a233801a2e9324a035b0b1b4771bf47e6e",
+      "model": "ec68b13b83406ab11fd0c140185de900561eb38da7935a4976f0274586249382",
+      "yaw": 0.3264072,
+      "note": "The corner was a flat wall with a single door where two levels of exterior galleries and stairs belong.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-43-east",
+        "model": "7cb35d9a0ec71cd2192c45492101b81a5aea1ee9c203556b7181cb9c0f3c97ef",
+        "note": "Checked the short and long flights, landings, light wing, sage cladding and Vicente garages. Walked both flights to the upper door and back to 43rd as well as the two garages. Tree cover hides the northern end and the garage views are oblique.",
+        "registration": {
+          "x": -8938.21,
+          "z": 4597.66,
+          "yaw": 0.3264072,
+          "recordedX": -8934.18,
+          "recordedZ": 4588.5,
+          "source": "cbe169caecd10a1fd6af28a8a9668c5dfd3acdd0c21ab0f8338a8fabd2457cbe"
+        }
+      }
     }
   ]
 }
