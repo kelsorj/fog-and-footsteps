@@ -2639,3 +2639,52 @@ const eastSantiago43 = new Map([
 
 test('East 43rd below Santiago connects two raised entries and eight apartment garages', t =>
   check(t, eastSantiago43, 'santiago43East', 'santiago43East', ['-36_16']))
+const westSantiago43 = new Map([
+  ['0149966', [[0, 1.78], [0, 5.64, -0.16]]],
+  ['0153510', [[2, 5.55], [2, 1.83, -0.14]]],
+  ['0124989', [[2, 1.76], [2, 5.67, -0.19]]],
+  ['0140140', [[4, 5.41], [4, 1.76, -0.15]]],
+  ['0152405', [[2, 1.71], [2, 5.49, -0.17]]],
+  ['0151476', [[2, 5.95], [2, 1.97, -0.2]]],
+  ['0153423', [[2, 1.92], [2, 5.58, -0.13]]],
+  ['0071049', [[10, 1.87], [10, 5.31, -0.14]]],
+  ['0137790', [[6, 5.86], [6, 1.98, -0.24]]],
+  ['0139249', [[6, 1.76], [6, 5.55, -0.13]]],
+  ['0137016', [[6, 5.74, 7.68], [6, 1.94, 7.68]]],
+  ['0137134', [[6, 1.98], [6, 5.31, -0.21]]],
+  ['0125824', [[4, 1.76], [4, 5.29, -0.19]]],
+  ['0121663', [[2, 1.99], [2, 5.51, -0.41]]],
+  ['0039989', [[6, 1.95], [6, 5.72, -0.41]]],
+  ['0029430', [[6, 2.81], [6, 6.53, -0.6]]],
+  ['0030608', [[6, 2.95, 0, null, 11], [6, 6.59, -0.26, null, 11]]],
+  ['0133943', [[2, 1.78], [2, 5.29, 5.65]]],
+  ['0095102', [[4, 1.9], [4, 5.77, -0.73]]],
+  ['0039671', [[4, 0.24]]],
+  ['0009468', [[6, 3.42], [6, 7.26], [6, 12.1], [6, 15.91]]],
+])
+
+test('West 43rd below Santiago keeps the driveway pairs, fences and courtyard open', t =>
+  check(t, westSantiago43, 'santiago43West', 'santiago43West', ['-36_16']))
+
+test('West 43rd below Santiago links the turning steps and both ends of the Taraval gallery', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8908, 4165, 75)
+  const { santiago43West } = await server.ssrLoadModule('/src/santiago43West.ts')
+  const b = new Batch(terrain, {}), lots = read('-36_16').b
+  for (const [id, edge] of [['0039671', 2], ['0009468', 6]]) {
+    const lot = lots.find(lot => lot.id === id)
+    const parts = santiago43West(b, lot, true, { walker, colliders: [] })
+    for (const part of parts) walker.wall(part.p, part.base, part.top)
+    const w = new Wall(b, ...lot.p[edge], ...lot.p[edge + 1])
+    if (id === '0039671') {
+      roundTrip(point, walker, w, [
+        [0.77, 8.32], [0.77, 0.92, 28.38], [3.73, 0.92, 29.51], [3.73, 0.42, 29.51],
+      ])
+    } else {
+      for (const [x, door] of [[0.84, 15.91], [w.len - 0.84, 3.42]])
+        roundTrip(point, walker, w, [
+          [x, 11.82], [x, 0.69, 28.61], [w.len / 2, 0.69, 28.61], [door, 0.69, 28.61], [door, 0.41, 28.61],
+        ])
+    }
+  }
+})
