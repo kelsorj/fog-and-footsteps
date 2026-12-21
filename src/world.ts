@@ -187,6 +187,7 @@ import { wawona42East, wawona42EastSite } from './wawona42East'
 import { wawona42West, wawona42WestSite } from './wawona42West'
 import { wawona43West, wawona43WestSite } from './wawona43West'
 import { santiago43West, santiago43WestSite } from './santiago43West'
+import { noriega43East, noriega43EastSite } from './noriega43East'
 import { ortega43West, ortega43WestSite } from './ortega43West'
 import { ortega43East, ortega43EastSite } from './ortega43East'
 import { pacheco43West, pacheco43WestSite } from './pacheco43West'
@@ -792,6 +793,7 @@ function architecture(
         (wawona42EastSite(id) ? wawona42East(batch, item, near) : undefined) ??
         (wawona42WestSite(id) ? wawona42West(batch, item, near) : undefined) ??
         (wawona43WestSite(id) ? wawona43West(batch, item, near) : undefined) ??
+        (noriega43EastSite(id) ? noriega43East(batch, item, near) : undefined) ??
         (ortega43WestSite(id) ? ortega43West(batch, item, near) : undefined) ??
         (ortega43EastSite(id) ? ortega43East(batch, item, near) : undefined) ??
         (pacheco43WestSite(id) ? pacheco43West(batch, item, near) : undefined) ??
