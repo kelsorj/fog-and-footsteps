@@ -2420,3 +2420,18 @@ test('East 43rd below Wawona clears the last riser of all three side entrances',
     if (floor) roundTrip(point, walker, new Wall(b, ...p[e], ...p[e + 1]), [[u, 8.24], [u, 0.42, floor]])
   }
 })
+const westWawona43 = new Map([
+  ['0140546', [[0, 5.92], [0, 1.87, -0.47]]],
+  ['0143835', [[3, 5.76], [3, 1.95, -0.33]]],
+  ['0146590', [[0, 5.67], [0, 1.87, -1.02]]],
+  ['0144959', [[0, 5.74], [0, 1.93, -0.75]]],
+  ['0128570', [[0, 5.74], [0, 1.97, -0.64]]],
+  ['0129061', [[3, 5.89], [3, 1.93, 7.58]]],
+  ['0131992', [[0, 5.61], [0, 1.86, -0.54]]],
+  ['0134800', [[4, 5.76, 7.01, null, 1], [4, 1.91, 7.01, null, 1]]],
+  ['0137801', [[4, 5.71, 6.77, null, 1], [4, 1.92, 6.77, null, 1]]],
+  ['0133807', [[4, 2.02, 0, null, 1], [4, 5.76, -0.65, null, 1]]],
+])
+
+test('West 43rd below Wawona stops at the mesh gates and clears the unfenced approaches', t =>
+  check(t, westWawona43, 'wawona43West', 'wawona43West', '-36_19'))
