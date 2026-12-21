@@ -2511,3 +2511,50 @@ const eastUlloa43 = new Map([
 
 test('East 43rd below Ulloa keeps the corner porch, side stairs and Vicente garages accessible', t =>
   check(t, eastUlloa43, 'ulloa43East', 'ulloa43East', ['-36_17', '-36_18']))
+const westUlloa43 = new Map([
+  ['0151493', [[1, 1.88], [1, -0.48]]],
+  ['0151083', [[0, 1.82], [0, 8.88]]],
+  ['0035760', [[0, 5.98], [0, 1.81, -0.16]]],
+  ['0125711', [[0, 5.69], [0, 1.78, -0.14]]],
+  ['0101962', [[7, 5.68, 0, null, 0], [7, 1.82, -0.74, null, 0]]],
+  ['0120641', [[2, 5.67], [2, 1.74, -0.12]]],
+  ['0126955', [[0, 5.71], [0, 1.85, -0.13]]],
+  ['0121656', [[0, 5.81, 0, null, 3], [0, 1.95, -0.13, null, 3]]],
+  ['0127181', [[0, 5.81], [0, 1.89, -0.89]]],
+  ['0121137', [[0, 5.83], [0, 1.92, -0.45]]],
+  ['0126967', [[0, 5.73, 0, null, 3], [0, 1.89, -0.12, null, 3]]],
+  ['0125869', [[0, 5.86, 0, null, 3], [0, 1.74, -0.91, null, 3]]],
+  ['0124157', [[0, 5.81, 0, null, 3], [0, 1.97, -0.76, null, 3]]],
+  ['0038265', [[3, 5.76], [3, 1.91, -0.47]]],
+  ['0034815', [[0, 5.62, 0, null, 3], [0, 1.76, -0.11, null, 3]]],
+  ['0037388', [[0, 5.72], [0, 1.83, -0.12]]],
+  ['0052228', [[0, 5.63], [0, 1.71, -0.14]]],
+  ['0106417', [[6, 5.62], [6, 1.87, -0.75]]],
+  ['0015009', [[0, 2.44, 0], [0, 6.87, 0], [4, 11.36, -6.56], [4, 14.53, -6.56]]],
+])
+
+test('West 43rd below Ulloa checks both side gates, sixteen pairs and the two Vicente carport spaces', t =>
+  check(t, westUlloa43, 'ulloa43West', 'ulloa43West', ['-36_17', '-36_18']))
+
+test('Both Vicente stair galleries on 43rd allow a round trip from the street to the upper door', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8941, 4598)
+  const b = new Batch(terrain, {}), lots = read('-36_18').b
+  for (const [id, name, edge, first, inset] of [
+    ['0014993', 'ulloa43East', 3, 21.13, 0],
+    ['0015009', 'ulloa43West', 4, 20.53, 1.29],
+  ]) {
+    const model = (await server.ssrLoadModule('/src/' + name + '.ts'))[name]
+    const lot = lots.find(lot => lot.id === id)
+    const parts = model(b, lot, true, { walker, colliders: [] })
+    for (const part of parts) walker.wall(part.p, part.base, part.top)
+    const wall = new Wall(b, ...lot.p[edge], ...lot.p[edge + 1])
+    const at = u => inset ? 5.75 - u : u
+    roundTrip(point, walker, wall, [
+      [at(2.19), 6.25 - inset], [at(2.19), 2.2 - inset],
+      [at(5.05), 2.2 - inset, first], [at(5.05), 0.79 - inset, first],
+      [at(0.56), 0.79 - inset, first], [at(0.56), 2.2 - inset, first],
+      [at(5.05), 2.2 - inset, first + 2.74], [at(5.05), 0.5 - inset, first + 2.74],
+    ])
+  }
+})

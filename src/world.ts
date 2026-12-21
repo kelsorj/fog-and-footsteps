@@ -180,6 +180,7 @@ import { pacheco42West, pacheco42WestSite } from './pacheco42West'
 import { rivera42West, rivera42WestSite } from './rivera42West'
 import { santiago42East, santiago42EastSite } from './santiago42East'
 import { santiago42West, santiago42WestSite } from './santiago42West'
+import { ulloa43West, ulloa43WestSite } from './ulloa43West'
 import { ulloa43East, ulloa43EastSite } from './ulloa43East'
 import { wawona43East, wawona43EastSite } from './wawona43East'
 import { wawona42East, wawona42EastSite } from './wawona42East'
@@ -770,6 +771,8 @@ function architecture(
         (rivera42WestSite(id) ? rivera42West(batch, item, near) : undefined) ??
         (santiago42EastSite(id) ? santiago42East(batch, item, near) : undefined) ??
         (santiago42WestSite(id) ? santiago42West(batch, item, near) : undefined) ??
+        (ulloa43WestSite(id) ? ulloa43West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (ulloa43EastSite(id) ? ulloa43East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (wawona43EastSite(id) ? wawona43East(batch, item, near,
@@ -2015,6 +2018,11 @@ export class CityWorld {
         limits.set('-8706.9,4128.2', 0.52)
         limits.set('-8707.8,4135.2', 0.55)
         limits.set('-8708.7,4143.2', 0.44)
+      }
+      // Both crowns stop below the upper windows beside the Vicente stair galleries.
+      if (key === '-36_18') {
+        limits.set('-8946,4603.4', 0.33)
+        limits.set('-8946.5,4606.4', 0.36)
       }
       // Low curb trees leave the classroom bands and the paired roof caps visible on 42nd.
       if (key === '-36_16') {

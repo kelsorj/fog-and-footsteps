@@ -1,8 +1,9 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { iron, ivory, panel, paneled, point, volume, railing, shell, shrub, windowPane, type Part } from './houseDetails'
+import { iron, ivory, panel, paneled, point, volume, shell, shrub, windowPane, type Part } from './houseDetails'
 import { block, projection } from './surveyDetails'
 import { avenueSteps, garageArch, roomRoof } from './rowHouse'
-import { portalSteps, type Access } from './portalSteps'
+import type { Access } from './portalSteps'
+import { vicenteGalleries } from './vicenteGalleries'
 import { driveway } from './forestView'
 import { pairedCap, pairedRooms, pairDrive, pairEntry, shutters, type PairHouse } from './avenuePair'
 import { recordProfile } from './surveyLevels'
@@ -210,28 +211,8 @@ function vicenteCorner(b: Batch, lot: Building, parts: Part[], near: boolean, ac
   shell(b, parts, p, 20.98, 26.72, limestone)
   const bay = projection(south, parts, 6.87, 2.79, 23.76, 26.68, sage)
   block(porch, parts, 2.88, 5.79, 3.07, 3.12, 26.46, 26.76, limestone)
-  const stair = new Wall(b, ...point(porch, 4.36, 1.54), ...point(porch, 4.36, 2.86))
-  for (const [y, run] of [[21.13, 1.56], [23.87, 3.31]]) {
-    const low = y < 22
-    const deck = (u: number, d: number, width: number, depth: number) => {
-      porch.ledge(limestone, u, y - 0.11, width, 0.17, depth, d)
-      porch.ledge(tread, u, y - 0.019, width, 0.047, depth, d)
-      if (access) access.colliders.push(access.walker.box(...porch.pt(u, y - 0.1, d), width, 0.2, depth, porch.yaw))
-    }
-    deck(2.87, 0.77, 5.75, 1.54)
-    deck(5.05, 2.2, 1.39, 1.32)
-    if (low) deck(0.53, 2.2, 1.06, 1.32)
-    portalSteps(stair, y, run, near, access, [0, stair.len], tread, low ? undefined : 21.13, true)
-    if (near) {
-      railing(porch, 5.05, y, 1.39, 2.83)
-      railing(porch, low ? 0.53 : 2.16, y, low ? 1.06 : 4.32, low ? 2.83 : 1.5)
-      for (const u of [0.68, 5.16]) porch.face('flat', 0x665849, u - 0.47, y, 0.94, 2.14, 0.057)
-      windowPane(porch, 2.88, y + 0.41, 2.71, 1.66, 3, 0.06)
-    }
-  }
+  vicenteGalleries(porch, 21.13, false, near, access)
   if (!near) return
-  for (const u of [4.43, 5.56]) b.post(limestone, ...porch.pt(u, 19.47, 2.74), 6.99, 0.073)
-  for (const u of [0.11, 0.98]) b.post(limestone, ...porch.pt(u, 19.57, 2.74), 1.53, 0.072)
   driveway(porch, 3.51, 2.82, 5.47, tread, 3.91)
   south.face('flat', sage, 0, 23.76, 5.51, 2.91, 0.034)
   for (const pane of [south, bay]) {
