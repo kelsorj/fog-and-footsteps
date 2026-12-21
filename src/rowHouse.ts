@@ -79,6 +79,23 @@ export type AvenueHouse = Front & {
   trim?: number
 }
 
+// Span the surveyed front corners, skipping footprint vertices belonging to
+// upper projections. Keep the rear polygon and cut recessed entries to grade.
+export function streetShell(b: Batch, lot: Building, parts: Part[], h: AvenueHouse & { end?: number; width: number },
+  inset = h.recess) {
+  const p = lot.p
+  const end = h.end ?? (h.edge + 1) % p.length
+  const w = new Wall(b, ...p[h.edge], ...p[end])
+  const ring = [p[h.edge], ...p.slice(end, h.edge > end ? h.edge : p.length)]
+  if (h.edge < end) ring.push(...p.slice(0, h.edge))
+  if (inset) {
+    const l = h.door - h.width / 2 - 0.06, r = h.door + h.width / 2 + 0.06
+    ring.splice(1, 0, point(w, l, 0), point(w, l, -inset), point(w, r, -inset), point(w, r, 0))
+  }
+  shell(b, parts, ring, lot.base - 1, h.eave, h.paint)
+  return w
+}
+
 export function shortHip(w: Wall, parts: Part[], h: AvenueHouse, tile = 0x524c49) {
   hip(w, w.len, 3.6, h.eave, h.peak - h.eave, tile)
   parts.push(volume(w, w.len / 2, -1.44, w.len * 0.26, 1.49, h.eave, h.peak))
@@ -174,15 +191,30 @@ export function gambrel(w: Wall, parts: Part[], h: Pick<Front, 'eave' | 'peak' |
 
 // The raised doors line up over the drives. The player turns from the
 // sidewalk onto a transverse stair, then turns back toward the landing.
-export function transverseFlight(w: Wall, h: AvenueHouse, parts: Part[], y: number, start: number, end: number, offset: number, brick: boolean, near: boolean, access?: Access) {
+export function transverseFlight(w: Wall, h: AvenueHouse, parts: Part[], y: number, start: number, end: number, offset: number, brick: boolean, near: boolean, access?: Access, upperFloor?: number) {
   const sign = start > h.door ? 1 : -1, outside = h.door - sign * 0.74
   const center = (end + outside) / 2, width = Math.abs(end - outside)
   const run = Math.abs(end - start), depth = offset + 1.54
   const a = point(w, end, depth), b = point(w, end, offset + 0.02)
   const edge = sign > 0 ? new Wall(w.b, ...a, ...b) : new Wall(w.b, ...b, ...a)
-  block(w, parts, center, width, depth, depth + 0.02, y - 0.21, y, h.paint)
-  if (access) access.colliders.push(access.walker.box(...w.pt(center, y - 0.1, depth / 2), width, 0.2, depth, w.yaw))
+  const base = upperFloor === undefined ? y - 0.21 : w.b.at(...point(w, center, depth)) - 0.41
+  block(w, parts, center, width, depth, depth + 0.02, base, y, h.paint)
+  if (access) {
+    const landingDepth = upperFloor === undefined ? depth : depth - offset
+    access.colliders.push(access.walker.box(...w.pt(center, y - 0.1, depth - landingDepth / 2), width, 0.2, landingDepth, w.yaw))
+  }
   portalSteps(edge, y, run, near, access, [sign > 0 ? 0 : edge.len], brick ? 0x8b4c3d : 0x635953)
+  // A short lower run can turn into a recessed second flight beside the
+  // garage. Both ramps meet the same intermediate landing elevation.
+  if (upperFloor !== undefined) {
+    const u = h.door, inset = h.recess ?? 1.1, width = h.width ?? 1.36
+    const top = panel(w, 0, w.len, -inset)
+    const flight = panel(top, u - width / 2, u + width / 2, 1.1)
+    portalSteps(flight, upperFloor, inset + offset - 1.1, near, access, [0], brick ? 0x954032 : 0xbfb8ab, y)
+    if (access) access.colliders.push(access.walker.box(...top.pt(u, upperFloor - 0.1, 0.55), width, 0.2, 1.1, w.yaw))
+    top.ledge(h.paint, u, upperFloor - 1.4, width, 2.8, 1.1, 0.55)
+    if (near) top.face('flat', 0x4c332b, u - 0.51, upperFloor, 1.02, 2.19, 0.048)
+  }
   const bottom = w.b.at(...point(w, start, depth))
   // Close the underside without placing wall colliders across the walking surface.
   for (let i = 0; i < 5; i++) {
@@ -198,6 +230,7 @@ export function transverseFlight(w: Wall, h: AvenueHouse, parts: Part[], y: numb
     if (brick) w.face('brick', 0xb27666, x - run / 44, bottom - 0.28, run / 22 + 0.01, height + 0.28, depth + 0.06)
     w.ledge(brick ? ivory : iron, x, bottom + height + 0.52, 0.025, 0.91, 0.025, depth)
   }
+  if (upperFloor !== undefined) return
   const count = h.width! > 2 ? 2 : 1
   for (let i = 0; i < count; i++) {
     const x = h.door + (i - 0.5 * (count - 1)) * 1.03

@@ -1,7 +1,7 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { arch, bay, iron, ivory, panel, paneled, point, railing, roundel, shell, shrub, windowPane, type Part } from './houseDetails'
+import { arch, bay, iron, ivory, panel, paneled, point, railing, roundel, shrub, windowPane, type Part } from './houseDetails'
 import { block, gate, projection } from './surveyDetails'
-import { avenueSteps, balcony, crossGate, garageArch, paneledDrive as drive, roomRoof, type AvenueHouse } from './rowHouse'
+import { avenueSteps, balcony, crossGate, garageArch, paneledDrive as drive, roomRoof, streetShell, type AvenueHouse } from './rowHouse'
 import { recordProfile } from './surveyLevels'
 import { stone } from './vicenteWest'
 import type { Access } from './portalSteps'
@@ -304,15 +304,7 @@ export function judah42East(b: Batch, lot: Building, near: boolean, access?: Acc
   const { id, p } = lot, h = homes.get(id)
   if (!h || p.length !== h.count || p[0][0] !== h.anchor) return
   const parts: Part[] = []
-  const end = h.end ?? (h.edge + 1) % p.length
-  const w = new Wall(b, ...p[h.edge], ...p[end])
-  const ring = [p[h.edge], ...p.slice(end, h.edge > end ? h.edge : p.length)]
-  if (h.edge < end) ring.push(...p.slice(0, h.edge))
-  if (h.recess && id !== '0039758') {
-    const l = h.door - h.width / 2 - 0.06, r = h.door + h.width / 2 + 0.06
-    ring.splice(1, 0, point(w, l, 0), point(w, l, -h.recess), point(w, r, -h.recess), point(w, r, 0))
-  }
-  shell(b, parts, ring, lot.base - 1, h.eave, h.paint)
+  const w = streetShell(b, lot, parts, h, id === '0039758' ? 0 : h.recess)
   if (h.recess) raised(w, h, id, parts, near, access)
   else if (id === '0052871' || id === '0072592') center(w, h, id, parts, near)
   else paired(w, h, id, parts, near)

@@ -20,7 +20,7 @@ async function setup(t) {
   return { server, Batch, contains, Wall, terrain, measuredRoof, point }
 }
 
-// [source edge, distance along it, offset toward the sidewalk, landing elevation, end vertex, stop height]
+// [source edge, distance along it, offset toward the sidewalk, landing elevation, end vertex, stop height, stair run, lower landing elevation]
 const routes = new Map([
   ['0027381', [[3, 2.31], [3, 5.45, -1.48, 39.24], [3, 8.15, 5.14]]],
   ['0020967', [[3, 1.91]]],
@@ -48,20 +48,26 @@ async function check(t, routes, module, name, tile = '-33_20') {
       profiles.push(parts)
       assert.equal(Math.max(...parts.map(part => part.top)), lot.top, id)
       const solid = (pt, h) => parts.some(part => part.base < h && part.top > h && contains(part.p, ...pt))
-      for (const [e, u, d = 0, floor, end, height = 0.65, run] of routes.get(id)) {
+      for (const [e, u, d = 0, floor, end, height = 0.65, run, landing] of routes.get(id)) {
         const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
         const y = floor ?? terrain.at(...point(w, u, d))
         const stop = point(w, u, d - 0.041)
         const key = id + ' at ' + u
         assert.ok(solid(stop, y + height) && measuredRoof(lot, ...stop) > y + height, key + ' stop')
         // An arch over the foot of the stair must clear the player at that step.
-        const foot = run ? terrain.at(...point(w, u, d + run + 1.1)) : y
+        const foot = landing ?? (run ? terrain.at(...point(w, u, d + run + 1.1)) : y)
         for (const dx of [-0.32, 0, 0.32]) {
           for (let v = 0.08; v <= (run ? run + 1.92 : 4.6); v += 0.16) {
             const at = point(w, u + dx, d + v)
             const level = run ? y + (foot - y) * Math.max(0, Math.min(1, (v - 1.1) / run)) : y
             assert.ok(!solid(at, level + 0.65) && !solid(at, level + 1.76), key + ' blocked at ' + v)
           }
+        }
+        if (landing !== undefined && near) {
+          const [x, z] = point(w, u, d + 1.1 + run + 0.77)
+          assert.ok(access.colliders.some(c => typeof c[6] === 'number' &&
+            Math.hypot(c[0] - x, c[2] - z) + 0.32 < Math.min(c[3], c[5]) / 2 &&
+            Math.abs(c[1] + c[4] / 2 - landing) < 0.01), key + ' intermediate landing')
         }
         if (floor && near) {
           const [x, z] = point(w, u, d + 0.55)
@@ -1336,3 +1342,30 @@ const eastJudah42 = new Map([
 
 test('East 42nd south of Judah keeps seven flights, the Judah side entry and all drives clear', t =>
   check(t, eastJudah42, 'judah42East', 'judah42East', ['-35_8', '-35_9']))
+
+const westJudah42 = new Map([
+  ['0084823', [[0, 5.61], [0, 0.96, -3.7, 31.36, null, 0.65, 3.68]]],
+  ['0086726', [[2, 4.52], [2, 0.89]]],
+  ['0091253', [[2, 3.82, 0, null, 5], [2, 0.88, -3.57, 31.2, 5, 0.65, 3.68]]],
+  ['0076125', [[0, 4.65, 0, null, 5], [0, 0.97, -3.88, 31.02, 5, 0.65, 3.68]]],
+  ['0086381', [[0, 5.38], [0, 1.62]]],
+  ['0036797', [[0, 3.13], [0, 6.55, -3.0, 31.13, null, 0.65, 3.68]]],
+  ['0114216', [[0, 3.32], [0, 6.91, -3.81, 31.0, null, 0.65, 3.68]]],
+  ['0098382', [[0, 2.48, 0, null, 3], [0, 6.26, -3.16, 31.04, 3, 0.65, 3.68]]],
+  ['0052567', [[0, 3.02, 0, null, 3], [0, 6.52, -2.29, 30.78, 3, 0.65, 3.68]]],
+  ['0072169', [[0, 2.57, 0, null, 5], [0, 6.49, -1.89, 30.75, 5, 0.65, 1.86, 29.13]]],
+  ['0072643', [[0, 4.03], [0, 0.82, -2.93, 30.79, null, 0.65, 3.68]]],
+  ['0087628', [[0, 1.88, 0, null, 4], [0, 5.54, 0, null, 4]]],
+  ['0082259', [[0, 2.18], [0, 5.65]]],
+  ['0080318', [[1, 2.41, 0, null, 4], [1, 5.9, -1.79, 30.44, 4, 0.65, 1.76, 28.82]]],
+  ['0072322', [[0, 2.95, 0, null, 3], [0, 6.68, -1.69, 30.44, 3, 0.65, 3.68]]],
+  ['0123332', [[0, 2.12], [0, 5.76]]],
+  ['0112682', [[0, 2.38], [0, 5.95]]],
+  ['0034846', [[0, 2.46], [0, 5.65, -1.92]]],
+  ['0041772', [[6, 2.39, 0, null, 9], [6, 5.95, -2.3, null, 9]]],
+  ['0047174', [[3, 10.54], [3, 13.63], [3, 15.67], [3, 22.45]]],
+  ['0166307', [[0, 1.69]]],
+])
+
+test('West 42nd south of Judah keeps nine straight flights, both passages and the Kirkham yard clear', t =>
+  check(t, westJudah42, 'judah42West', 'judah42West', ['-35_8', '-35_9']))
