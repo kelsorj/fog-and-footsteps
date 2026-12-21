@@ -130,7 +130,7 @@ function courtyard(b: Batch, lot: Building, parts: Part[], near: boolean, access
   const end = east ? w.len : 0, direction = east ? 1 : -1
   const core = east ? [...p.slice(0, 3), ...p.slice(5)] : [...p.slice(0, 9), p[11]]
   shell(b, parts, core, lot.base - 1.11, top, paint)
-  roomRoof(w, parts, { eave: top, peak: top + 0.62, paint, edge: 0, outline: 'plain', door: 0 }, 'gable', 0x796661, top + 0.62, 19.26)
+  roomRoof(w, parts, { eave: top, peak: top + 0.62, paint }, 'gable', 0x796661, top + 0.62, 19.26)
   const center = end + direction * 1.03
   upper(w, parts, center, 2.06, -5.24, 9.08, y, paint, access)
   const at = panel(w, center - 0.8, center + 0.8, -5.24)

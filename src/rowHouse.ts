@@ -55,7 +55,7 @@ export function rowHouse(b: Batch, lot: Building, parts: Part[], front: Front) {
   return { wall, left: room(lo, split, 'left'), right: room(split, hi, 'right'), setback: d, split }
 }
 
-export function roomRoof(w: Wall, parts: Part[], front: Front, kind: 'hip' | 'flat' | 'slope' | 'gable',
+export function roomRoof(w: Wall, parts: Part[], front: Pick<Front, 'paint' | 'eave' | 'peak'>, kind: 'hip' | 'flat' | 'slope' | 'gable',
   tile = 0x534e4c, height = front.peak, depth?: number) {
   const { paint, eave } = front
   if (kind === 'hip') {

@@ -186,6 +186,7 @@ import { wawona43East, wawona43EastSite } from './wawona43East'
 import { wawona42East, wawona42EastSite } from './wawona42East'
 import { wawona42West, wawona42WestSite } from './wawona42West'
 import { wawona43West, wawona43WestSite } from './wawona43West'
+import { taraval43East, taraval43EastSite } from './taraval43East'
 import { vicente43East, vicente43EastSite } from './vicente43East'
 import { vicente43West, vicente43WestSite } from './vicente43West'
 import { vicente42West, vicente42WestSite } from './vicente42West'
@@ -780,6 +781,7 @@ function architecture(
         (wawona42EastSite(id) ? wawona42East(batch, item, near) : undefined) ??
         (wawona42WestSite(id) ? wawona42West(batch, item, near) : undefined) ??
         (wawona43WestSite(id) ? wawona43West(batch, item, near) : undefined) ??
+        (taraval43EastSite(id) ? taraval43East(batch, item, near) : undefined) ??
         (vicente43EastSite(id) ? vicente43East(batch, item, near) : undefined) ??
         (vicente43WestSite(id) ? vicente43West(batch, item, near) : undefined) ??
         (vicente42WestSite(id) ? vicente42West(batch, item, near, entry.owned) : undefined) ??
@@ -1583,6 +1585,9 @@ export class CityWorld {
               // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
               : key === '-35_9' ? trees.map(([x, z]): Point =>
                 x === -8705.6 && z === 2422.6 ? [-8707, 2420.5] : [x, z])
+              // Center the 43rd Avenue tree in front of the brown house, clear of the recessed arch.
+              : key === '-36_17' ? trees.map(([x, z]): Point =>
+                x === -8904.2 && z === 4347.8 ? [-8904.4, 4341.24] : [x, z])
               : key === '-35_10' ? trees.map(lawton42Tree)
               : key === '-31_3' || key === '-32_3' || key === '-33_3' ? trees.map(cabrilloTree)
               // Move the trunk opposite the rose window to the right of the steps.
