@@ -292690,7 +292690,29 @@
       "photo": "b0a051ffb71735be9e8d89bbb87217e989b952e77d2dd8a7e0d87398ec3ed570",
       "model": "0b176d9a7e1e948264c6f237e64561c06e36d218281066853d270631be9adfea",
       "finding": "mismatch",
-      "note": "Red service doors behind a fenced wall face the street. The model has domestic windows opening onto grass."
+      "note": "Red service doors behind a fenced wall face the street. The model has domestic windows opening onto grass.",
+      "recheck": {
+        "revision": "west-sunset-stands",
+        "model": "68761b55708dbb92231788b3655d24e2672650e1419e85a557a1d385e4f6e337",
+        "note": "The wall and mesh now front red service bays and vents below stepped stadium seating. The 2016 views predate completion of the renovation, so the finishes and covered openings remain estimates.",
+        "registration": {
+          "x": -8639.34,
+          "z": 3553.01,
+          "yaw": 0.166699,
+          "recordedX": -8639.8,
+          "recordedZ": 3559.95,
+          "source": "6f0af715a67c3c22b4c1ce296f59df77402e0e5ae3fe676ab98ffba36038b32a"
+        },
+        "alignedBaseline": {
+          "baseline": "a4c46017f8c6ca3327ce9d8f8dc7faac8061091d",
+          "source": "6f0af715a67c3c22b4c1ce296f59df77402e0e5ae3fe676ab98ffba36038b32a",
+          "date": "2016-09-13",
+          "photo": "6ffcffc24c0c86b86cbad5e201860151178a5a8e826ab30ab861c89c0ed4619d",
+          "model": "bd150954c6487b6c63ca6acfc46e3d60f70fb9b0e3dcc6bc6ab84603d18b264a",
+          "yaw": 0.166699,
+          "note": "Two levels of residential windows replaced a concrete retaining wall, screened openings, vents and red service doors."
+        }
+      }
     },
     {
       "id": "0000696",
@@ -324485,6 +324507,32 @@
           "recordedX": -8663.46,
           "recordedZ": 3799.67,
           "source": "3b449b669a42c6943310439edf524d4c666e1f37aa6baf1877c4cd094154e25c"
+        }
+      }
+    },
+    {
+      "id": "0057163",
+      "segment": "1918000",
+      "angle": 4,
+      "baseline": "a4c46017f8c6ca3327ce9d8f8dc7faac8061091d",
+      "source": "f421ab93f2f7076d3114e4860d57e99b15ae4165d95358c6e8e20524e319dae5",
+      "date": "2016-09-13",
+      "photo": "36d1dc0374ff370510ce31da9b21c8cf90610cd27de8538d5656bdf67aefe397",
+      "model": "2b81881bc7d348d6ca91939e10775f0819171596f8ee4618b4352fed190b9a1c",
+      "yaw": 0.128625,
+      "note": "A three-story block with windows and a door blocked the outdoor stair from 41st Avenue to the athletic field.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "west-sunset-stands",
+        "model": "ffa65b5ff364bd28840f928e26c335dbb10819b7e4a713936c5306f138714343",
+        "note": "A diagonal flight and handrails now connect the sidewalk to the higher field beside terraced planting. Construction obscured the upper landing. Left, middle and right walks returned to the sidewalk.",
+        "registration": {
+          "x": -8635.44,
+          "z": 3520.3,
+          "yaw": 0.128625,
+          "recordedX": -8635.9,
+          "recordedZ": 3527.24,
+          "source": "f421ab93f2f7076d3114e4860d57e99b15ae4165d95358c6e8e20524e319dae5"
         }
       }
     }

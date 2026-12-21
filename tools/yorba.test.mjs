@@ -525,3 +525,51 @@ const westQuintara = new Map([
 
 test('West side of 41st south of Quintara keeps 24 drives, 22 front doors, two side doors and both yard barriers at both distances', t =>
   check(t, westQuintara, 'quintaraWest', 'quintaraWest', ['-35_14','-35_15']))
+
+test('West Sunset retains stepped bleachers and a through route from 41st to the field', async t => {
+  const { server, Batch, Wall, terrain, point, measuredRoof } = await setup(t)
+  const { westSunset } = await server.ssrLoadModule('/src/westSunset.ts')
+  const { Walker } = await server.ssrLoadModule('/src/physics.ts')
+  const { PlaneGeometry, Mesh } = await import('three')
+  const R = await import('@dimforge/rapier3d-compat')
+  await R.init()
+  const walker = new Walker(terrain)
+  t.after(() => walker.world.free())
+  const ground = new PlaneGeometry(52, 52, 52, 52).rotateX(-Math.PI / 2).translate(-8627, 0, 3528)
+  const vertices = ground.getAttribute('position')
+  for (let i = 0; i < vertices.count; i++)
+    vertices.setY(i, terrain.at(vertices.getX(i), vertices.getZ(i)))
+  walker.ground(new Mesh(ground))
+
+  const lots = read('-35_14').b, colliders = []
+  function build(id) {
+    const lot = lots.find(lot => lot.id === id)
+    const b = new Batch(terrain, {})
+    assert.equal(westSunset(b, { ...lot, p: lot.p.slice(1) }, true), undefined)
+    const far = westSunset(b, { ...lot }, false)
+    const parts = westSunset(b, lot, true, { walker, colliders })
+    assert.deepEqual(parts, far)
+    for (const part of parts) walker.wall(part.p, part.base, part.top)
+    return lot
+  }
+  const stands = build('0006051'), stairs = build('0057163')
+  const b = new Batch(terrain, {})
+  const wall = new Wall(b, ...stands.p[2], ...stands.p[3])
+  const roof = d => measuredRoof(stands, ...point(wall, 12, d))
+  assert.ok(roof(-0.4) > roof(-4) && roof(-4) > roof(-7.5))
+  assert.equal(roof(1.1), 31.14)
+  assert.equal(roof(2.75), stands.base)
+  assert.ok(stairs.top < 34)
+  const front = new Wall(b, ...stairs.p[4], ...stairs.p[5])
+  const flight = new Wall(b, ...point(front, 7.21, -7.29), ...point(front, 9.49, -5.51))
+  for (const u of [0.72, 1.435, 2.15]) {
+    const [x, z] = point(flight, u, 14)
+    walker.spawn(x, z)
+    const depth = () => (walker.position.x - x) * flight.dz - (walker.position.z - z) * flight.dx
+    const start = walker.position.y
+    for (let i = 0; i < 500 && depth() < 19.6; i++) walker.tick(flight.dz, -flight.dx, 4)
+    assert.ok(depth() >= 19.6 && walker.position.y - start > 2.75, 'reach field at ' + u)
+    for (let i = 0; i < 500 && depth() > 0.06; i++) walker.tick(-flight.dz, flight.dx, 4)
+    assert.ok(Math.abs(depth()) <= 0.06 && Math.abs(walker.position.y - start) < 0.06, 'return at ' + u)
+  }
+})
