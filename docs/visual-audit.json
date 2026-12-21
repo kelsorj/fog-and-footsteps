@@ -348250,6 +348250,687 @@
           "access": "Two separate salmon strips reach the sidewalk on either side of a clipped hedge. Tested the straight walks to door and garage and back."
         }
       }
+    },
+    {
+      "id": "0140943",
+      "segment": "11076000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "4137d8df91cacba99267e7da74c0efe5bd187e744fea2a0d17bf39f51f2374f1",
+      "date": "2016-09-13",
+      "photo": "b92d63fdad71e0aaf614e8d635c7f3f20ac2eb86790b064e29b067acbccda0c4",
+      "model": "ce0c133094f5773c2de997d4b0c02531f7b4bf88af0469990d99c75d217b257e",
+      "yaw": -3.0096646,
+      "note": "The Rivera corner had two stacked windows on 42nd with no entrance or drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "4931536f66b543d0f5f359c654c3cec262017cc15cf95099a890db9b764a96bb",
+        "note": "Rechecked the higher fluted bay and lower plain corner, black entry and pale garage with three glazed sections.",
+        "registration": {
+          "x": -8767.37,
+          "z": 3823.99,
+          "yaw": -3.0096646,
+          "recordedX": -8765.17,
+          "recordedZ": 3825.56,
+          "source": "4137d8df91cacba99267e7da74c0efe5bd187e744fea2a0d17bf39f51f2374f1"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "4931536f66b543d0f5f359c654c3cec262017cc15cf95099a890db9b764a96bb",
+          "use": "Residential DAGid_129354_20261208 has an individual walk and drive facing 42nd with Rivera alongside the garage.",
+          "roof": "Two levels with the stepped parapet on the left above a straight flat edge on the right. Top of the main roof at 34.04 m.",
+          "doors": "The dark recessed door is below the flutes. The single cream garage opens on the Rivera side of this frontage.",
+          "windows": "Two separated vertical pairs with the left one in a ribbed projection and the other close to the exposed corner.",
+          "access": "The forecourt extends to the corner. Walked straight to the gate under the higher bay and up the right drive and returned."
+        }
+      }
+    },
+    {
+      "id": "0143158",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "b9fb54e482f330984dd3a3d0da33a6e5c4ea360f7bfb51096c9cb14df66c1b3f",
+      "date": "2016-09-13",
+      "photo": "07888ea246ae2e36bb3630830feaa64cd7146053f3b4f8cd0953b81e47edfc2f",
+      "model": "6a4d56e5b52d8a81ac613fbd54afd62672c676a3e2fcadfab426a6417cad71c1",
+      "yaw": -2.8948824,
+      "note": "An uninterrupted brown grid omitted both projecting windows and the chimney.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "ab70d2a9e217ce4524498f5b02c67f2a50fc1b860df1993afbeca43af0ebc909",
+        "note": "Checked two gray bays, brown roof, diamond shutters, iron rail and paired sculpted bushes. Parked vehicle hides part of the garage access.",
+        "registration": {
+          "x": -8768.11,
+          "z": 3832.69,
+          "yaw": -2.8948824,
+          "recordedX": -8765.97,
+          "recordedZ": 3837.71,
+          "source": "b9fb54e482f330984dd3a3d0da33a6e5c4ea360f7bfb51096c9cb14df66c1b3f"
+        }
+      }
+    },
+    {
+      "id": "0138031",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "b9fb54e482f330984dd3a3d0da33a6e5c4ea360f7bfb51096c9cb14df66c1b3f",
+      "date": "2016-09-13",
+      "photo": "09b9b76257d10593d0fdb2972e5e6f1b3a0344406c5d4c045e9a333d45e26536",
+      "model": "0d9c7e214a5d189d057549bf1fd589aba4b859132ff8f5337abe09df4032ba58",
+      "yaw": -3.564221,
+      "note": "The mint house had no stepped upper bay or recessed gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "0a23ce64d3ada7df81ededf856f178f39f9461efcf7fea6a7d1979007b55a3c2",
+        "note": "Compared fluted mint siding, left projection, pale panels and the two tall shrubs against the aligned frame. Foliage conceals much of the gate.",
+        "registration": {
+          "x": -8768.11,
+          "z": 3832.69,
+          "yaw": -3.564221,
+          "recordedX": -8765.97,
+          "recordedZ": 3837.71,
+          "source": "b9fb54e482f330984dd3a3d0da33a6e5c4ea360f7bfb51096c9cb14df66c1b3f"
+        }
+      }
+    },
+    {
+      "id": "0124446",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "b9fb54e482f330984dd3a3d0da33a6e5c4ea360f7bfb51096c9cb14df66c1b3f",
+      "date": "2016-09-13",
+      "photo": "1c36f9256862519afe46777e17110b862efcd3908919e5ae0de5010edb79d441",
+      "model": "06dc42dd0cde47173c7f1436ace646e54702dc0f00fc78685a63420a7d65267b",
+      "yaw": -3.8635707,
+      "note": "The row of brown walls gave no indication of the red garage left of the mint house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "df6dcbe97b3f5cd515f0bc5854c365247f7de68b3787703f82749920c94abe1f",
+        "note": "Only the edge of the russet garage and adjoining pale wall can be placed in this frame. Entry and roof remain approximate.",
+        "registration": {
+          "x": -8768.11,
+          "z": 3832.69,
+          "yaw": -3.8635707,
+          "recordedX": -8765.97,
+          "recordedZ": 3837.71,
+          "source": "b9fb54e482f330984dd3a3d0da33a6e5c4ea360f7bfb51096c9cb14df66c1b3f"
+        }
+      }
+    },
+    {
+      "id": "0143396",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "2d382a0619604d36a0ff803451662cc067a61b507aac8dc5e72378be4f748dbd",
+      "date": "2016-09-13",
+      "photo": "09491ae2587175b2646654353889fb791dd0bc46b2d214fcf2063ebe6a09ab1e",
+      "model": "910c12e89e94ab3bad01fe5398fb56959f387cebbd2f8de4d865e8db4157d1b7",
+      "yaw": -2.2354703,
+      "note": "The pink planting and shuttered window were missing on the cream house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "3b15300c44ee1d4f74f752982b04111eaa1bfeff24b21867fa6d74efb41bde5f",
+        "note": "Rechecked the blue shutters, short rail and tall flowers beside the sage gable. The parked cars obscure the driveway and the right edge of the facade is clipped.",
+        "registration": {
+          "x": -8771.63,
+          "z": 3865.03,
+          "yaw": -2.2354703,
+          "recordedX": -8767.63,
+          "recordedZ": 3853.33,
+          "source": "2d382a0619604d36a0ff803451662cc067a61b507aac8dc5e72378be4f748dbd"
+        }
+      }
+    },
+    {
+      "id": "0107859",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "2d382a0619604d36a0ff803451662cc067a61b507aac8dc5e72378be4f748dbd",
+      "date": "2016-09-13",
+      "photo": "b1395122d6aabb39aec7d116568c1aaa2d272110a384af7e258515b534f42eac",
+      "model": "56d2d447c96697a6f86884336b80a9fd4b71808b1b1dfc5495fc47f6da0b13f7",
+      "yaw": -2.7272234,
+      "note": "The sage gable appeared as a flat brown wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "2330aa01b95fd56e5c8129a3d9f72fb9eff49700d33fb8b801990e281826a6a4",
+        "note": "Compared the new peak, small balcony, pale siding and single recessed gate. Cars on the right hide the garage base.",
+        "registration": {
+          "x": -8771.63,
+          "z": 3865.03,
+          "yaw": -2.7272234,
+          "recordedX": -8767.63,
+          "recordedZ": 3853.33,
+          "source": "2d382a0619604d36a0ff803451662cc067a61b507aac8dc5e72378be4f748dbd"
+        }
+      }
+    },
+    {
+      "id": "0091897",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "2d382a0619604d36a0ff803451662cc067a61b507aac8dc5e72378be4f748dbd",
+      "date": "2016-09-13",
+      "photo": "e2884b1d0972f14876f703a8855d4537dc6698669f0c3d538e5ad350dc61d30e",
+      "model": "43eac52348d7f0ea42f5749e1e98792a38f260d6396a3176f2b7c9e2187fdd7d",
+      "yaw": -3.3622843,
+      "note": "The light projecting room with a short railing was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "f6d1d4b6edc88499904ac376d4cc00ba56ccb410db2dd25f1f79433dddb68d38",
+        "note": "Rechecked the grouped left window and right overhang with its dark rail above the entry. The pickup hides the apron.",
+        "registration": {
+          "x": -8771.63,
+          "z": 3865.03,
+          "yaw": -3.3622843,
+          "recordedX": -8767.63,
+          "recordedZ": 3853.33,
+          "source": "2d382a0619604d36a0ff803451662cc067a61b507aac8dc5e72378be4f748dbd"
+        }
+      }
+    },
+    {
+      "id": "0088359",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "0ed645195769ee09d9ad40da7596c23f032294b9a5173725698f22aa26ceed80",
+      "date": "2016-09-13",
+      "photo": "fdfdfb2fe71fc0e4349459e6f9970df6cefc4bc9bfa77dc5789aa2117fd1f58a",
+      "model": "775ae42e1142fcebb464d9c0d1fdc38040e8f26550e00f76f9fc2b069b6a2095",
+      "yaw": -3.0973215,
+      "note": "The tan front with a red roof and central tree had plain stacked windows instead.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "fe0658d97b201516e9edacfdd9844f8a165db85a1cd5dc45934828128472a18f",
+        "note": "Rechecked the terracotta hip, shutters, left garage and planted forecourt. Foliage masks the right entry.",
+        "registration": {
+          "x": -8772.96,
+          "z": 3875.7,
+          "yaw": -3.0973215,
+          "recordedX": -8768.92,
+          "recordedZ": 3863.65,
+          "source": "0ed645195769ee09d9ad40da7596c23f032294b9a5173725698f22aa26ceed80"
+        }
+      }
+    },
+    {
+      "id": "0096593",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "1c762d7ff1f31415ef7e895805f1070720be2f5d2829027da96fe42258e7b229",
+      "date": "2016-09-13",
+      "photo": "4cfb46dd8abb52cdd3f25d61acbb41d60e81303afe2d561d66a631a9cd0ea9f2",
+      "model": "35a8f46b2722887c498d92bd3808bfdbb5608c38aa4d3393c3ff2837fee3083c",
+      "yaw": -2.8604431,
+      "note": "A pale flat grid had neither the dark bands nor the strong garage grid.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "2989ac28bf7ba5380260eba949ea9fedb11e6c8a8ab74e2edad614b3a8cb2b61",
+        "note": "Compared the two short hoods, black cornice, divided garage and dark door. Both ground openings now face the right paths.",
+        "registration": {
+          "x": -8774.21,
+          "z": 3885.89,
+          "yaw": -2.8604431,
+          "recordedX": -8769.95,
+          "recordedZ": 3874.32,
+          "source": "1c762d7ff1f31415ef7e895805f1070720be2f5d2829027da96fe42258e7b229",
+          "photoYaw": -2.7554431
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "2989ac28bf7ba5380260eba949ea9fedb11e6c8a8ab74e2edad614b3a8cb2b61",
+          "use": "Residential DAGid_129362_20261208 has a private door and single drive between the shuttered ivory and tan houses.",
+          "roof": "Two upstairs rooms under a straight dark-edged cap at 35.75 m with the right bay slightly forward.",
+          "doors": "Left cream panels divided by a very dark garage frame. Right dark gate below the wider room with small diamonds on the pier between them.",
+          "windows": "Narrow dark-framed window at left and broader divided group on the right, each with a separate horizontal shade.",
+          "access": "Paved strips lead across the open front yard. Walked to the garage and into the 0.56 m recess before retracing each approach."
+        }
+      }
+    },
+    {
+      "id": "0090948",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "1c762d7ff1f31415ef7e895805f1070720be2f5d2829027da96fe42258e7b229",
+      "date": "2016-09-13",
+      "photo": "a8dcf52dc816a761c141b5e8ba781b08e3bbf8951723871ebdb58559f90c61e9",
+      "model": "5703337f7bca47121e64d4a660d2770e30e92f69b3ab82630e26e4ca9c5840cb",
+      "yaw": -3.5258271,
+      "note": "A brown wall with ground floor windows replaced the shuttered rooms and planted walk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "4c9fc506267e3dcd2b6db1a5dfcf8b5c1fa6882a8ed9128211100ae676942507",
+        "note": "Rechecked both shutter pairs, clipped bushes, drive and gate in the same view as the black-banded neighbor.",
+        "registration": {
+          "x": -8774.21,
+          "z": 3885.89,
+          "yaw": -3.5258271,
+          "recordedX": -8769.95,
+          "recordedZ": 3874.32,
+          "source": "1c762d7ff1f31415ef7e895805f1070720be2f5d2829027da96fe42258e7b229",
+          "photoYaw": -3.4208271
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "4c9fc506267e3dcd2b6db1a5dfcf8b5c1fa6882a8ed9128211100ae676942507",
+          "use": "Residential DAGid_129363_20261208 has a single garage and separate narrow walk framed by round bushes.",
+          "roof": "Low gray hip with a higher ridge over the right bay, 36.03 m at the eaves and 37.22 m at the peak.",
+          "doors": "White left garage with high dark glass and a right grille recessed below the small shuttered window.",
+          "windows": "Large rectangular group above the drive, a shorter span on the projecting right room and slatted white shutters on both.",
+          "access": "Three round bushes leave the straight pedestrian strip clear. Reached the gate and the left garage from the sidewalk and walked back."
+        }
+      }
+    },
+    {
+      "id": "0088183",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "d5fe42175db0042ee586b3a10e627f219178687a7d4fe8ec2d703156172b31f3",
+      "date": "2016-09-13",
+      "photo": "34e965f925b34345dea3c4ee4ab43e8d1f27cb79d7bba4b53c55562cdbfc5cf1",
+      "model": "cb73705833d742c3060a4e71bcbca9ba18202875f0e5ed368730f021bca0728c",
+      "yaw": -3.0836852,
+      "note": "The repeated street grid had no projecting room or pair of iron balconies.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "79d0435728d5ab36d79549ca3fbef73ff85135040648298bfafba5f4ed1f2823",
+        "note": "Checked the two separate short black rails, right recess and light paneled garage. White van conceals most of the drive.",
+        "registration": {
+          "x": -8775.06,
+          "z": 3898.75,
+          "yaw": -3.0836852,
+          "recordedX": -8771.24,
+          "recordedZ": 3885.37,
+          "source": "d5fe42175db0042ee586b3a10e627f219178687a7d4fe8ec2d703156172b31f3"
+        }
+      }
+    },
+    {
+      "id": "0072925",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "3beaaa20497f4e7838c9de40c1180cee222c6474ed7ac63cada46c9c72f4d106",
+      "date": "2016-09-13",
+      "photo": "da9456f38db08eeddcec18400f79efa2a095d6d3555c8f75fdcd6662937d1814",
+      "model": "0ecafdffb74608d86328e51962b41b192fd55d479b2a0a059d330bb14b3898e4",
+      "yaw": -2.8406412,
+      "note": "A white facade with a left garage reversed the khaki house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "488a72419b4c3a1682ef6a9588dcb43de8e6e73702d601d07b84d8c2fd24d9e5",
+        "note": "Compared the khaki box, broad arched gate to the left and matching garage below the right projection. Cars cover both approaches.",
+        "registration": {
+          "x": -8776.44,
+          "z": 3909.08,
+          "yaw": -2.8406412,
+          "recordedX": -8772.17,
+          "recordedZ": 3896.46,
+          "source": "3beaaa20497f4e7838c9de40c1180cee222c6474ed7ac63cada46c9c72f4d106"
+        }
+      }
+    },
+    {
+      "id": "0148173",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "3beaaa20497f4e7838c9de40c1180cee222c6474ed7ac63cada46c9c72f4d106",
+      "date": "2016-09-13",
+      "photo": "5dedc0ce353320729b01f4afca2ac810ab6fe049f3d2aa9597a107d873759f3e",
+      "model": "4ccdc75b122ca4fdc74834a89d1eb21d98938463072b0128c30d3fa34086ce9a",
+      "yaw": -3.4926972,
+      "note": "The deep pale porch appeared as windows in a dark wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "0f4be4670d54d7b7d648a5ddcc1f99b134b99ff0af75a8194e335782ffd1e199",
+        "note": "Checked the two upper groups and stepped cap and darkened the porch return so the inner door reads behind the opening. Planting and a parked car hide the lower walk.",
+        "registration": {
+          "x": -8776.44,
+          "z": 3909.08,
+          "yaw": -3.4926972,
+          "recordedX": -8772.17,
+          "recordedZ": 3896.46,
+          "source": "3beaaa20497f4e7838c9de40c1180cee222c6474ed7ac63cada46c9c72f4d106"
+        }
+      }
+    },
+    {
+      "id": "0055152",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "f908e828ebe52d4259532bf470d138c8a525c8fe8b1102e18d66dc903f6ea375",
+      "date": "2016-09-13",
+      "photo": "4873a65d09b6c22ce05fe45a060ace42ac9c03fb6699bb217b869f83ea8a545a",
+      "model": "4f6be143990b45e0715f7b955d15b441e364cc471b182de618fcee6f6c30f3e5",
+      "yaw": -3.2749543,
+      "note": "The dark slab omitted the green rails and circular gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "6001948a20ae39a25559184e8925a14e21d6fcfe8d2194b8c0ce7c2e6ce94463",
+        "note": "Compared the new radial grille, balcony and green garage surround. Checked that the second-floor windows remain visible across the fluted siding.",
+        "registration": {
+          "x": -8777.24,
+          "z": 3919.44,
+          "yaw": -3.2749543,
+          "recordedX": -8773.02,
+          "recordedZ": 3907.52,
+          "source": "f908e828ebe52d4259532bf470d138c8a525c8fe8b1102e18d66dc903f6ea375"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "6001948a20ae39a25559184e8925a14e21d6fcfe8d2194b8c0ce7c2e6ce94463",
+          "use": "Residential DAGid_129367_20261208 has one ornate gate and a separate garage beneath the white and green upper story.",
+          "roof": "Shallow brown slope across both rooms with a green edge and an upper limit of 37.48 m.",
+          "doors": "Left recessed grille with a round center and radiating spokes. Four light columns of panels in the dark green garage on the right.",
+          "windows": "Two broad groups framed in green on pale vertical siding. A thin green rail crosses the left opening.",
+          "access": "The tree is to the left of the approach. Walked to the center of the grille and the right door and back, then checked the trunk stops movement."
+        }
+      }
+    },
+    {
+      "id": "0065634",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "3f1038fe21351cdcbe17bf1b759087fa2a8ddc02af8dcd169fca0d15a4f3c699",
+      "date": "2016-09-13",
+      "photo": "9dbf9d6390eea22a08fda86eff36bbffe65ca5e92673c46ada76386adbcff7b0",
+      "model": "2b0221a85b4c42d7907824a70bd32f6d10b91f61f22718e7f5a37f76db6a247c",
+      "yaw": -2.9281068,
+      "note": "The olive projection and brick garden edge were missing from the brown row.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "5ce0ad32728ca8ca83f8903c419803a778c48a4a46365ece4e0dc4e89889206d",
+        "note": "Compared the light X rail and low hip, brown garage and brick wall. The parked van hides the gate threshold.",
+        "registration": {
+          "x": -8777.72,
+          "z": 3931.13,
+          "yaw": -2.9281068,
+          "recordedX": -8773.97,
+          "recordedZ": 3918.63,
+          "source": "3f1038fe21351cdcbe17bf1b759087fa2a8ddc02af8dcd169fca0d15a4f3c699"
+        }
+      }
+    },
+    {
+      "id": "0115747",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "3f1038fe21351cdcbe17bf1b759087fa2a8ddc02af8dcd169fca0d15a4f3c699",
+      "date": "2016-09-13",
+      "photo": "35325167be1193d2b6eed71110468a71f89cacce3a861455d48a1d421e40fc22",
+      "model": "cdbc611d9f1455bd58d3781431e83f03d82e5a7383600ee269599c89dc48c2fc",
+      "yaw": -3.5476032,
+      "note": "The pale projecting box and boarded opening appeared as a dark grid.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "c35663dd97d5c53cd3d10cda2ad86938682b8db9745475a8f72a95ca85d150ca",
+        "note": "Rechecked the light trim, raised square bay and timber covering the left opening. A vehicle blocks the lower half.",
+        "registration": {
+          "x": -8777.72,
+          "z": 3931.13,
+          "yaw": -3.5476032,
+          "recordedX": -8773.97,
+          "recordedZ": 3918.63,
+          "source": "3f1038fe21351cdcbe17bf1b759087fa2a8ddc02af8dcd169fca0d15a4f3c699"
+        }
+      }
+    },
+    {
+      "id": "0141283",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "cb15d4ba7db6a8ed51633602c8d69fa332c03401889fadca523bb1baa5b805e3",
+      "date": "2016-09-13",
+      "photo": "84de5fae12d1545510970b8017a59777cd9a6c2f9ef9864b5a81b2ac9f7f5484",
+      "model": "d6d2755743ec84cc45e7278174566ee1e7c2caa67da264e8214a5dfe6e195143",
+      "yaw": -3.2718679,
+      "note": "No red upper siding or long overhang was visible on the dark rectangular model.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "71468394511c2dee3965f37325a2cf44e0663ca591241aac8d42b7b671a14447",
+        "note": "Compared the deep red face, yellow base, vertical battens and two unobstructed upper windows after adjusting the trim depth. Car and skip obscure the approach.",
+        "registration": {
+          "x": -8778.97,
+          "z": 3942.4,
+          "yaw": -3.2718679,
+          "recordedX": -8775.14,
+          "recordedZ": 3929.68,
+          "source": "cb15d4ba7db6a8ed51633602c8d69fa332c03401889fadca523bb1baa5b805e3"
+        }
+      }
+    },
+    {
+      "id": "0097639",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "850167a4ae1e16b3770abfccdb38cbda231cf6791a40e902799a04fee44e7a54",
+      "date": "2016-09-13",
+      "photo": "7340144c197991906880ccc3aaf0753b379214288e15458f201ebc8bd3cb85cd",
+      "model": "062443726e139bbfde647ac23e0f626c3433301b9093404e69bd3de47e15bce3",
+      "yaw": -2.9168414,
+      "note": "The white gabled house was a flat two-storey block with a red door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "15dfe3147f7fa7484119fb5657425271596e8a037eb74fd3b0b35579ab2f8ed5",
+        "note": "Checked the large right peak, small barred lower window and red path up to the narrow left gate. A car hides the garage.",
+        "registration": {
+          "x": -8780.24,
+          "z": 3953.65,
+          "yaw": -2.9168414,
+          "recordedX": -8776.58,
+          "recordedZ": 3940.67,
+          "source": "850167a4ae1e16b3770abfccdb38cbda231cf6791a40e902799a04fee44e7a54"
+        }
+      }
+    },
+    {
+      "id": "0142511",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "aabbcef43534e5960c25eee0e371aaabaffb785ce84deeef3e1499891f808c4d",
+      "date": "2016-09-13",
+      "photo": "b8e53ee6bf340b872de2782ff204e0c5787e55684deaf28d29631cd37cd4960f",
+      "model": "d01294b8f492dd14bb67488010a563842672e751ff0d4450a21871c66a049c80",
+      "yaw": -2.6873019,
+      "note": "The continuous dark grid lacked a porch or sloping roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "8278e0d363603506ca35051b1b8516d3888c882c07fc5624076f43b40c02345d",
+        "note": "Rechecked the shallow arch, darker porch return, scalloped ironwork and six garage lights against the clear frontage.",
+        "registration": {
+          "x": -8781.78,
+          "z": 3964.12,
+          "yaw": -2.6873019,
+          "recordedX": -8777.96,
+          "recordedZ": 3951.68,
+          "source": "aabbcef43534e5960c25eee0e371aaabaffb785ce84deeef3e1499891f808c4d"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "8278e0d363603506ca35051b1b8516d3888c882c07fc5624076f43b40c02345d",
+          "use": "Residential DAGid_129372_20261208 contains the pink home between the white gable and the tall evergreen, with its own sheltered entrance.",
+          "roof": "Continuous tan slope across two rooms. Eave at 37.81 m and top at 39.06 m above the pink walls.",
+          "doors": "The recessed left porch has a shallow curved head, inner door and adjacent pane. A pale pink segmented garage with high lights is on the right.",
+          "windows": "Two brown-framed groups, the wider one above the garage and three shallow hanging loops below the left panes.",
+          "access": "Walked the paved drive, entered the 1.89 m deep porch and returned to the sidewalk. The low brick edge stops a separate walk at the left."
+        }
+      }
+    },
+    {
+      "id": "0137503",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "aabbcef43534e5960c25eee0e371aaabaffb785ce84deeef3e1499891f808c4d",
+      "date": "2016-09-13",
+      "photo": "1535571e8512d9236a563a303b42fd15c305799fca35313d67e612c9ce300c60",
+      "model": "1fea3a4284e6ed0ae28ea128f13568f0468291714b21d5185758276946655233",
+      "yaw": -3.3651924,
+      "note": "The high gray-blue projection and tall tree were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "5aaa9dd86fd0eaf27227f500a55200d2c001ab79041cf9d8290ad90b18ecbe06",
+        "note": "Checked the projecting roof line, horizontal boards and upper glass clear of the siding. Evergreen and car block the entry.",
+        "registration": {
+          "x": -8781.78,
+          "z": 3964.12,
+          "yaw": -3.3651924,
+          "recordedX": -8777.96,
+          "recordedZ": 3951.68,
+          "source": "aabbcef43534e5960c25eee0e371aaabaffb785ce84deeef3e1499891f808c4d"
+        }
+      }
+    },
+    {
+      "id": "0148303",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "1d001f9edd6ffafdfa567cccf92410bfe4e543bb50910546a77b7c6f9555dc28",
+      "date": "2016-09-13",
+      "photo": "5803181d2946454d2e664cb3b2e4297d23c9a9808b6b32fa9d00926a664f90ae",
+      "model": "e9a03f30c1cca3485ed5675ff9acfae404c5eb8863afcfe9fdb44758158d149a",
+      "yaw": -3.0969916,
+      "note": "A generic wall omitted the clipped green cap and paneled cream garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "57f6dd11bae97ee89c6412e0690fa33f0ea39258e8bfb80d321d78ace4b8cebc",
+        "note": "Compared the moss roof shape, divided windows, right garage and left gate. A pickup masks the foreground and a tree overlaps the right corner.",
+        "registration": {
+          "x": -8782.4,
+          "z": 3974.4,
+          "yaw": -3.0969916,
+          "recordedX": -8779.46,
+          "recordedZ": 3963.17,
+          "source": "1d001f9edd6ffafdfa567cccf92410bfe4e543bb50910546a77b7c6f9555dc28",
+          "photoYaw": -3.1949916
+        }
+      }
+    },
+    {
+      "id": "0113308",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "6b00bd886a82775235db92ea7ac88c121a8bd977b386e5608dbd7884db001095",
+      "date": "2016-09-13",
+      "photo": "d6066ef3230784c76e8651ad8ddc73e019a14ba5ec63c13637deb83cfe33e1c7",
+      "model": "fb7144b06d222ea94255f74e6c486c77e692cdabc4b38feb88e4b9602ef12f1a",
+      "yaw": -3.0821264,
+      "note": "A flat brown grid had no vented peak over the drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "741ce494817d54eb497d3a6ee5a9f17503c4b9028e98a6c7f453909a60e2d13e",
+        "note": "Rechecked the gable vent, broad right panes, grille and short brick bed between the two walks.",
+        "registration": {
+          "x": -8783.35,
+          "z": 3982.0,
+          "yaw": -3.0821264,
+          "recordedX": -8780.04,
+          "recordedZ": 3973.87,
+          "source": "6b00bd886a82775235db92ea7ac88c121a8bd977b386e5608dbd7884db001095"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "741ce494817d54eb497d3a6ee5a9f17503c4b9028e98a6c7f453909a60e2d13e",
+          "use": "Residential DAGid_129375_20261208 has a private grilled entry and single drive between the green roof and the crossed balcony.",
+          "roof": "The low left roof steps up to a front-facing right gable with a small vent. The ridge reaches 39.71 m.",
+          "doors": "Dark crossed grille at left, then a low brick planter and cream garage under the gable with small high lights.",
+          "windows": "A smaller recessed pair in the left room and a large divided picture window in horizontal pale boards above the right drive.",
+          "access": "Walked up the narrow strip to the grille and the paved strip to the garage, then walked back from each. Checked the low bed blocks the way between them."
+        }
+      }
+    },
+    {
+      "id": "0087546",
+      "segment": "1942000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "7c65b784a9575ce17166de9e8b7254201481db1d5cfd167fc6f8ce39a98e68ab",
+      "date": "2016-09-13",
+      "photo": "32c61146b75e177e180d207e17bfe021b9b6a108c0ce3fb988ff19b72a6f2274",
+      "model": "3cde5b5d6cf3f1c8c54b4696be12f0ad8d97081c7a47958ba5b649b6c4ad910e",
+      "yaw": -3.1110678,
+      "note": "The pale green balcony and broad sided bay were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "be17acc6653ba4755bac9d0d8fc6e310ecdc0c7b93b3b124a4973308a43a38e7",
+        "note": "Checked the white crossed railing and right group below the low hip. Two cars conceal the lower openings.",
+        "registration": {
+          "x": -8784.33,
+          "z": 3989.43,
+          "yaw": -3.1110678,
+          "recordedX": -8780.87,
+          "recordedZ": 3982.83,
+          "source": "7c65b784a9575ce17166de9e8b7254201481db1d5cfd167fc6f8ce39a98e68ab"
+        }
+      }
+    },
+    {
+      "id": "0096592",
+      "segment": "11634000",
+      "angle": 4,
+      "baseline": "0a5ea73ebd738ccba2b08396df3f41fcdffe0ec6",
+      "source": "72457a9e9e9b06493477d36725654fa647e4b8f34edd6baabab4747c2d3250a4",
+      "date": "2016-09-13",
+      "photo": "d380d7f434c792158accf864c67d3b77c20b42cc9653e843fa0b6964aabb3335",
+      "model": "d6cc098b8c913cde8fc26c7ec4a525a7d4152e35d1f5431851b7312ba1c72879",
+      "yaw": -3.2859181,
+      "note": "The Santiago end of the row had no corner garage facing the avenue.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-42-west",
+        "model": "3df3c08dde165a2d3492ae211dbaeafe2c832fc3e319f62e7553ca24ce2f48f0",
+        "note": "Rechecked cream vertical siding, dark right grille, and left garage beside the cross street. A foreground car clips the approach to the gate.",
+        "registration": {
+          "x": -8784.63,
+          "z": 3995.19,
+          "yaw": -3.2859181,
+          "recordedX": -8781.66,
+          "recordedZ": 3989.7,
+          "source": "72457a9e9e9b06493477d36725654fa647e4b8f34edd6baabab4747c2d3250a4"
+        }
+      }
     }
   ]
 }
