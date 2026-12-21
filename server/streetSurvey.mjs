@@ -23,6 +23,19 @@ async function alternateAngles(id, primary) {
   return group?.[0] === primary ? group.slice(1, 4) : []
 }
 
+async function previewArgs(ref, frame, slot) {
+  if (/^registered\/\d{7}(?:\.\d+)?$/.test(ref)) return ['--registered', ref.slice(11)]
+  if (!frame && !/^\d{7}(?:\.\d+)?$/.test(ref)) return
+  const primary = frame ? frame[2] : (await index('leads.json'))[ref]
+  const angle = slot && (await alternateAngles(ref, primary))[Number(slot[2]) - 1]
+  if (slot && !angle) return
+  const key = angle ? angle[0] : primary
+  const target = angle
+    ? angle.slice(1)
+    : frame ?? (await index('aim.json').catch(() => ({})))[ref] ?? (await index('naip/index.json'))[ref]
+  if (key && /^\d+$/.test(key) && target) return [key, String(target[0]), String(target[1])]
+}
+
 export function streetSurvey(enabled = false) {
   return async (req, res, next) => {
     if (!req.url?.startsWith('/api/street-survey/')) return next()
@@ -95,21 +108,16 @@ export function streetSurvey(enabled = false) {
         }
       }
       if (preview) {
-        if (!enabled || (!side && !footprint)) return reply(404, '{}')
-        const primary = frame ? frame[2] : (await index('leads.json'))[ref]
-        const angle = slot && (await alternateAngles(ref, primary))[Number(slot[2]) - 1]
-        if (slot && !angle) return reply(404, '{}')
-        const key = angle ? angle[0] : primary
-        const target = angle
-          ? angle.slice(1)
-          : frame ?? (await index('aim.json').catch(() => ({})))[ref] ?? (await index('naip/index.json'))[ref]
-        if (!key || !/^\d+$/.test(key) || !target) return reply(404, '{}')
+        if (!enabled) return reply(404, '{}')
+        const args = await previewArgs(ref, frame, slot)
+        if (!args) return reply(404, '{}')
+        const key = args[0] === '--registered' ? ref : args[0]
         if (loading.size >= 2 || loading.has(key)) return reply(429, '{}')
         loading.add(key)
         try {
           const { stdout } = await execute(
             '.venv/bin/python',
-            ['tools/street_preview.py', key, String(target[0]), String(target[1])],
+            ['tools/street_preview.py', ...args],
             { timeout: 42000, maxBuffer: 6 * 1024 * 1024 },
           )
           return reply(200, stdout)

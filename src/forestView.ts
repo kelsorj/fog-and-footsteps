@@ -45,9 +45,9 @@ export function forestSite(id: string) {
   return houses.has(id) || id === '0024274' || id === '0044002'
 }
 
-export function driveway(w: Wall, garage: number, cut: number, depth: number, color: number) {
+export function driveway(w: Wall, garage: number, cut: number, depth: number, color: number, width = 2.68) {
   const at = (t: number, side: number) => {
-    const pt = w.pt(garage + t * (cut - garage) + side * 1.34, 0, t * depth)
+    const pt = w.pt(garage + t * (cut - garage) + side * width / 2, 0, t * depth)
     pt[1] = w.b.at(pt[0], pt[2]) + 0.068
     return pt
   }

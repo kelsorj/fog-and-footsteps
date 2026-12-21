@@ -1,9 +1,13 @@
 """Show one indexed street reference at a time in the local survey."""
 
 import base64
+import hashlib
 import json
 import math
+import sqlite3
 import sys
+from contextlib import closing
+from pathlib import Path
 
 from scipy.spatial.transform import Rotation
 
@@ -76,5 +80,31 @@ def preview(key, east, north):
     }
 
 
+def registered_preview(building, views, cameras):
+    """Resolve a supplemental view by its saved digest within this block."""
+    view = views.get(building)
+    if not view or view["ref"] != f"registered/{building}":
+        raise ValueError("No registered camera")
+    x, z = view["x"], view["z"]
+    for (key,) in cameras.execute(
+        "SELECT id FROM camera WHERE x BETWEEN ? AND ? AND z BETWEEN ? AND ?",
+        (x - 50, x + 50, z - 50, z + 50),
+    ):
+        if hashlib.sha256(str(key).encode()).hexdigest() != view["source"]:
+            continue
+        # Aim along the registered ray. Keep the original pose in the response
+        # so the survey can report displacement and independently check the ID.
+        x += 10 * math.cos(view["yaw"])
+        z += 10 * math.sin(view["yaw"])
+        return preview(str(key), E + x * C + z * S, N + x * S - z * C)
+    raise ValueError("Missing registered image in local camera index")
+
+
 if __name__ == "__main__":
-    print(json.dumps(preview(*sys.argv[1:]), allow_nan=False))
+    if sys.argv[1] == "--registered":
+        views = json.loads(Path("src/registeredViews.json").read_text())
+        with closing(sqlite3.connect("file:.cache/facades/pipeline/queue.sqlite3?mode=ro", uri=True)) as db:
+            result = registered_preview(sys.argv[2], views, db)
+    else:
+        result = preview(*sys.argv[1:])
+    print(json.dumps(result, allow_nan=False))

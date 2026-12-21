@@ -125,7 +125,8 @@ test('Aligned block cameras match the indexed sources and game rechecks', () => 
   for (const { id, source, yaw, recheck } of entries) {
     if (!recheck?.registration) continue
     const pose = views[id]
-    assert.match(pose.ref, /^(?:[0-9]{7}(?:\/[1-3])?|side\/[0-9]+\/[01]\/[0-9]+)$/)
+    if (pose.ref.startsWith('registered/')) assert.equal(pose.ref, 'registered/' + id)
+    else assert.match(pose.ref, /^(?:[0-9]{7}(?:\/[1-3])?|side\/[0-9]+\/[01]\/[0-9]+)$/)
     assert.equal(pose.source, source)
     assert.equal(pose.yaw, recheck.alignedBaseline?.yaw ?? yaw)
     for (const k of ['x', 'z', 'yaw', 'source']) assert.equal(pose[k], recheck.registration[k])

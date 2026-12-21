@@ -1,4 +1,5 @@
 import hashlib
+import sqlite3
 import unittest
 from pathlib import Path
 from unittest.mock import patch
@@ -15,7 +16,7 @@ from scipy.spatial.transform import Rotation
 from side_survey import select_frames, stations
 from story_survey import decision
 from street_angles import add_angle, faces_wall, fill_weak_angles
-from street_preview import position_shift, preview, upright_camera
+from street_preview import position_shift, preview, registered_preview, upright_camera
 from street_survey import (
     additional_sightlines,
     assign,
@@ -31,6 +32,23 @@ from survey_sightlines import panel_views
 
 
 class StreetSurvey(unittest.TestCase):
+    @patch("street_preview.preview")
+    def test_supplemental_view_requires_exact_building_and_nearby_camera(self, load):
+        db = sqlite3.connect(":memory:")
+        self.addCleanup(db.close)
+        db.execute("CREATE TABLE camera (id INTEGER, x REAL, z REAL)")
+        db.executemany("INSERT INTO camera VALUES(?,?,?)", [(82, 0, 0), (81, 7, 3), (80, 51, 3)])
+        view = dict(ref="registered/0000012", x=0, z=0, yaw=0)
+        views = {"0000012": view, "0000013": view}
+        for building, key in [("0000012", "80"), ("0000012", "79"), ("0000013", "81"), ("0000014", "81")]:
+            view["source"] = hashlib.sha256(key.encode()).hexdigest()
+            with self.assertRaises(ValueError):
+                registered_preview(building, views, db)
+        load.assert_not_called()
+        self.assertEqual(registered_preview("0000012", views, db), load.return_value)
+        load.assert_called_once()
+        self.assertEqual(load.call_args.args[0], "81")
+
     def test_camera_shift_uses_planar_meters_and_tolerates_missing_metadata(self):
         recorded = {"coordinates": [-122.374614, 37.737958, 10]}
         computed = {"coordinates": [-122.375013, 37.739772, 80]}
