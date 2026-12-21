@@ -4,7 +4,7 @@ import { block } from './surveyDetails'
 import { balcony, garageArch } from './rowHouse'
 import { entry } from './judahShops'
 import { driveway } from './forestView'
-import { fanlights, meshFence, quoins, pairedCap, pairedRooms, pairDrive, pairEntry, type PairHouse } from './avenuePair'
+import { fanlights, gableSweeps, meshFence, quoins, pairedCap, pairedRooms, pairDrive, pairEntry, type PairHouse } from './avenuePair'
 import { recordProfile } from './surveyLevels'
 import { stone } from './vicenteWest'
 
@@ -192,13 +192,7 @@ export function pacheco43East(b: Batch, lot: Building, near: boolean) {
     }
     if (id === pink || id === blue || id === rail || id === garden || id === green)
       for (const x of [0, r.len]) b.rod(ivory, r.pt(x, eave, 0.139), r.pt(mid, peak, 0.139), 0.086)
-    if (id === pink) {
-      // Paired sweeps in the stucco below the gable.
-      for (const s of [-1, 1]) {
-        const at = (t: number) => r.pt(mid + s * 1.57 * (1 - Math.cos(t)), eave + 0.83 * Math.sin(t), 0.111)
-        for (let i = 0; i < 7; i++) b.rod(ivory, at(i * 0.157), at((i + 1) * 0.157), 0.095)
-      }
-    }
+    if (id === pink) gableSweeps(r, eave, ivory)
     if (id === green || id === pink || id === blue || id === rail || id === terrace)
       r.ledge(ivory, mid, eave, r.len, 0.082, 0.088, 0.1)
     if (id === peakHouse) {

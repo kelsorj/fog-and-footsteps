@@ -146,3 +146,12 @@ export function fanlights(w: Wall, h: PairHouse, y: number, count: number) {
       w.b.rod(h.enamel, w.pt(x, y + 1.8, 0.2), w.pt(x + 0.22 * s, y + 2.04, 0.2), 0.033)
   }
 }
+
+// Paired sweeps in the stucco below a gable.
+export function gableSweeps(room: Wall, eave: number, color: number) {
+  const mid = room.len / 2
+  for (const s of [-1, 1]) {
+    const at = (t: number) => room.pt(mid + s * 1.57 * (1 - Math.cos(t)), eave + 0.83 * Math.sin(t), 0.111)
+    for (let i = 0; i < 7; i++) room.b.rod(color, at(i * 0.157), at((i + 1) * 0.157), 0.095)
+  }
+}
