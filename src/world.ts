@@ -188,6 +188,7 @@ import { wawona42West, wawona42WestSite } from './wawona42West'
 import { wawona43West, wawona43WestSite } from './wawona43West'
 import { santiago43West, santiago43WestSite } from './santiago43West'
 import { kirkham43East, kirkham43EastSite } from './kirkham43East'
+import { judah43West, judah43WestSite, judah43WestTree } from './judah43West'
 import { judah43East, judah43EastSite, judah43Tree } from './judah43East'
 import { kirkham43West, kirkham43WestSite } from './kirkham43West'
 import { lawton43West, lawton43WestSite } from './lawton43West'
@@ -803,6 +804,8 @@ function architecture(
         (wawona43WestSite(id) ? wawona43West(batch, item, near) : undefined) ??
         (kirkham43EastSite(id) ? kirkham43East(batch, item, near) : undefined) ??
         (judah43EastSite(id) ? judah43East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (judah43WestSite(id) ? judah43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (kirkham43WestSite(id) ? kirkham43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -1638,7 +1641,7 @@ export class CityWorld {
               : key === '-35_9' ? trees.map(([x, z]): Point =>
                 x === -8705.6 && z === 2422.6 ? [-8707, 2420.5]
                   // Keep the tree across the avenue off the diagonal garage apron.
-                  : x === -8717.2 && z === 2394.4 ? [-8717.04, 2392.87] : judah43Tree([x, z]))
+                  : x === -8717.2 && z === 2394.4 ? [-8717.04, 2392.87] : judah43WestTree(judah43Tree([x, z])))
               // Center the 43rd Avenue tree in front of the brown house, clear of the recessed arch.
               : key === '-36_17' ? trees.map(([x, z]): Point =>
                 x === -8904.2 && z === 4347.8 ? [-8904.4, 4341.24] : [x, z])
@@ -2079,6 +2082,11 @@ export class CityWorld {
       if (key === '-35_9') {
         limits.set('-8689.15,2275.68', 0.31)
         limits.set('-8696.18,2331.39', 0.46)
+        limits.set('-8705.84,2281.26', 0.52)
+        limits.set('-8706.2,2284.9', 0.54)
+        limits.set('-8707.04,2294.58', 0.41)
+        limits.set('-8710.68,2329.61', 0.36)
+        limits.set('-8710.8,2335.2', 0.42)
         limits.set('-8725.6,2472.8', 0.28)
         limits.set('-8717.04,2392.87', 0.6)
         limits.set('-8716.7,2387.9', 0.67)

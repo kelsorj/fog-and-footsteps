@@ -3317,3 +3317,56 @@ test('East 43rd below Judah reaches the straight and turning flights from the st
     }
   }
 })
+const westJudah43 = new Map([
+  ['0120862', [[0, 5.07], [0, 1.84, -0.57]]],
+  ['0122798', [[6, 2.57], [6, 5.79, -0.48]]],
+  ['0123825', [[6, 5.03], [6, 1.95, -0.42]]],
+  ['0120841', [[6, 2.51], [6, 5.88, -0.49]]],
+  ['0112843', [[6, 5.97, 0, null, 11], [6, 3.81, -0.0, 28.01, 11, 0.65, 3.89]]],
+  ['0079436', [[6, 4.68, 0, null, 12], [6, 1.27, -0.45, null, 12]]],
+  ['0069869', [[9, 2.88, 0, null, 2], [9, 6.43, -0.42, null, 2]]],
+  ['0141085', [[6, 5.27, 0, null, 9]]],
+  ['0156805', [[2, 2.29, -0.32, null, 3]]],
+  ['0073857', [[4, 2.55, 0, null, 7], [4, 5.71, -0.0, 28.25, 7, 0.65, 3.89]]],
+  ['0110200', [[0, 5.28], [0, 1.76, -0.82]]],
+  ['0134667', [[6, 5.63], [6, 1.8, -0.85]]],
+  ['0112948', [[6, 5.54], [6, 1.81, -0.84]]],
+  ['0145879', [[6, 1.6], [6, 4.54, -0.41, 28.35, null, 0.65, 3.89]]],
+  ['0077245', [[0, 2.66, 0, null, 5], [0, 6.08, -0.74, 28.78, 5, 0.65, 3.89]]],
+  ['0086512', [[9, 4.18, 0, null, 12], [9, 6.3, -1.15, 28.89, 12, 0.65, 3.89]]],
+  ['0075893', [[10, 3.12, 0, null, 0], [10, 6.57, -3.52, 29.31, 0, 0.65, 3.89]]],
+  ['0100986', [[2, 4.19, 0, null, 7], [2, 5.9, 0, null, 7], [2, 0.86, -3.84, 29.41, 7, 0.65, 3.89]]],
+  ['0078932', [[2, 2.96], [2, 6.39, -0.69]]],
+  ['0069418', [[2, 2.81], [2, 6.33, -0.52]]],
+  ['0102024', [[6, 3.34], [6, 1.53], [6, 6.89, -3.73, 29.58, null, 0.65, 3.89]]],
+  ['0108880', [[10, 3.01, 0, null, 12], [10, 1.2, 0, null, 12], [10, 6.41, -3.78, 29.6, 12, 0.65, 3.89]]],
+  ['0071077', [[2, 3.71], [2, 6.74, -3.86, 29.42, null, 0.65, 3.89]]],
+  ['0091009', [[4, 3.38, 3.47]]],
+])
+
+test('West 43rd below Judah keeps the bay-front homes accessible at both distances', t =>
+  check(t, westJudah43, 'judah43West', 'judah43West', ['-35_8', '-35_9']))
+
+test('West 43rd below Judah reaches all eleven upper landings from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8710, 2252, 189)
+  const { judah43West } = await server.ssrLoadModule('/src/judah43West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-35_8', '-35_9'].flatMap(tile => read(tile).b).filter(lot => westJudah43.has(lot.id))
+  assert.equal(lots.length, 24)
+  for (const lot of lots) {
+    for (const part of judah43West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    if (id === '0141085') {
+      const w = new Wall(b, ...p[6], ...p[9])
+      roundTrip(point, walker, w, [[-0.48, 7.2], [-0.48, 0.85], [3.39, 0.85, 28.12], [3.39, 0.38, 28.12]])
+    }
+    for (const [edge, door, depth, floor, end] of westJudah43.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      roundTrip(point, walker, w, [[door, 7.24], [door, depth + 0.39, floor]])
+    }
+  }
+})
