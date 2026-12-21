@@ -3260,3 +3260,60 @@ test('West 43rd below Kirkham reaches all twenty-one upper landings from the str
     }
   }
 })
+const eastJudah43 = new Map([
+  ['0145127', [[2, 4.93], [2, 1.56, -0.54]]],
+  ['0127498', [[2, 5.69], [2, 1.83, -0.61]]],
+  ['0134030', [[2, 5.64], [2, 1.91, -0.6]]],
+  ['0127374', [[2, 6.13, 0, null, 5], [2, 2.09, -0.64, null, 5]]],
+  ['0012591', [[26, 7.63, 0, null, 3], [26, 12.94, -0.43, null, 3], [26, 4.31, 0, null, 3], [26, 0.82, -3.87, 28.73, 3, 0.65, 3.84]]],
+  ['0100458', [[6, 4.57, 0, null, 11], [6, 0.84, -3.86, 29.07, 11, 0.65, 3.84]]],
+  ['0100981', [[6, 4.71, 0, null, 11], [6, 0.86, -3.84, 29.1, 11, 0.65, 3.84]]],
+  ['0109277', [[3, 4.37, 0, null, 8], [3, 0.86, -3.75, 29.13, 8, 0.65, 3.84]]],
+  ['0106308', [[0, 4.68, 0, null, 3], [0, 6.45, 0, null, 3], [0, 0.84, -3.86, 29.07, 3, 0.65, 3.84]]],
+  ['0093483', [[6, 4.64, 0, null, 11], [6, 0.89, -3.92, 29.17, 11, 0.65, 3.84]]],
+  ['0067099', [[0, 4.55, 0, null, 4], [0, 6.34, 0, null, 4], [0, 0.86, -3.83, 29.04, 4, 0.65, 3.84]]],
+  ['0071955', [[1, 4.41, 0, null, 5], [1, 0.86, -3.63, 29.02, 5, 0.65, 3.84]]],
+  ['0108867', [[1, 4.54, 0, null, 6], [1, 0.86, -3.88, 28.99, 6, 0.65, 3.84]]],
+  ['0095637', [[0, 4.55, 0, null, 4], [0, 0.86, -3.74, 29.04, 4, 0.65, 3.84]]],
+  ['0106152', [[0, 4.2, 0, null, 4], [0, 6.0, 0, null, 4], [0, 0.86, -3.78, 29.08, 4, 0.65, 3.84]]],
+  ['0052132', [[0, 4.53, 0, null, 5], [0, 6.285, 0, null, 5], [0, 0.87, -3.87, 29.07, 5, 0.65, 3.84]]],
+  ['0098254', [[0, 4.71, 0, null, 4], [0, 0.84, -3.83, 29.17, 4, 0.65, 3.84]]],
+  ['0052552', [[0, 2.51, 0, null, 3]]],
+  ['0129877', [[0, 2.75, 0, null, 3]]],
+  ['0081891', [[0, 4.73, 0, null, 3], [0, 0.94, -3.93, 29.52, 3, 0.65, 3.84]]],
+  ['0090220', [[0, 4.21], [0, 0.89, -3.92, 29.78, null, 0.65, 3.84]]],
+  ['0086925', [[0, 4.49, 0, null, 3], [0, 0.88, -3.83, 29.61, 3, 0.65, 3.84]]],
+  ['0068815', [[0, 4.17], [0, 0.88, -3.87, 29.55, null, 0.65, 3.84]]],
+])
+
+test('East 43rd below Judah keeps split frontages and garage aprons accessible at both distances', t =>
+  check(t, eastJudah43, 'judah43East', 'judah43East', ['-35_8', '-35_9']))
+
+test('East 43rd below Judah reaches the straight and turning flights from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8690, 2255, 189)
+  const { judah43East } = await server.ssrLoadModule('/src/judah43East.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-35_8', '-35_9'].flatMap(tile => read(tile).b).filter(lot => eastJudah43.has(lot.id))
+  assert.equal(lots.length, 23)
+  for (const lot of lots) {
+    for (const part of judah43East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    if (id === '0012591') {
+      const w = new Wall(b, ...p[26], ...p[3])
+      roundTrip(point, walker, w, [[12.91, 7.31], [12.91, 0.87], [7.97, 0.87, 29.07], [7.97, 0.38, 29.07]])
+    }
+    if (id === '0052552' || id === '0129877') {
+      const aqua = id === '0052552', w = new Wall(b, ...p[0], ...p[3])
+      const [turn, door, floor, y] = aqua ? [3.72, 6.31, 27.35, 29.44] : [3.78, 5.98, 27.17, 29.48]
+      roundTrip(point, walker, w, [[turn, 7.13], [turn, 2.39], [door, 2.39, floor], [door, -1.94, y]])
+    }
+    for (const [edge, door, depth, floor, end] of eastJudah43.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      roundTrip(point, walker, w, [[door, 7.24], [door, depth + 0.39, floor]])
+    }
+  }
+})

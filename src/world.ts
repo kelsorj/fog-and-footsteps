@@ -188,6 +188,7 @@ import { wawona42West, wawona42WestSite } from './wawona42West'
 import { wawona43West, wawona43WestSite } from './wawona43West'
 import { santiago43West, santiago43WestSite } from './santiago43West'
 import { kirkham43East, kirkham43EastSite } from './kirkham43East'
+import { judah43East, judah43EastSite, judah43Tree } from './judah43East'
 import { kirkham43West, kirkham43WestSite } from './kirkham43West'
 import { lawton43West, lawton43WestSite } from './lawton43West'
 import { lawton43East, lawton43EastSite } from './lawton43East'
@@ -801,6 +802,8 @@ function architecture(
         (wawona42WestSite(id) ? wawona42West(batch, item, near) : undefined) ??
         (wawona43WestSite(id) ? wawona43West(batch, item, near) : undefined) ??
         (kirkham43EastSite(id) ? kirkham43East(batch, item, near) : undefined) ??
+        (judah43EastSite(id) ? judah43East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (kirkham43WestSite(id) ? kirkham43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lawton43WestSite(id) ? lawton43West(batch, item, near,
@@ -1630,11 +1633,12 @@ export class CityWorld {
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
+              : key === '-35_8' ? trees.map(judah43Tree)
               // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
               : key === '-35_9' ? trees.map(([x, z]): Point =>
                 x === -8705.6 && z === 2422.6 ? [-8707, 2420.5]
                   // Keep the tree across the avenue off the diagonal garage apron.
-                  : x === -8717.2 && z === 2394.4 ? [-8717.04, 2392.87] : [x, z])
+                  : x === -8717.2 && z === 2394.4 ? [-8717.04, 2392.87] : judah43Tree([x, z]))
               // Center the 43rd Avenue tree in front of the brown house, clear of the recessed arch.
               : key === '-36_17' ? trees.map(([x, z]): Point =>
                 x === -8904.2 && z === 4347.8 ? [-8904.4, 4341.24] : [x, z])
@@ -2069,9 +2073,12 @@ export class CityWorld {
       if (key === '-8_18') limits.set('-1982.2,4631.9', 0.49)
       // The thin tree at Moraga reaches the lower edge of the balcony.
       if (key === '-35_11') limits.set('-8646.9,2760.8', 0.46)
+      if (key === '-35_8') limits.set('-8684.18,2233.02', 0.48)
       // The sapling between the paired bows is below the upper windows.
       // The two trees by the pink steps reach the parapets.
       if (key === '-35_9') {
+        limits.set('-8689.15,2275.68', 0.31)
+        limits.set('-8696.18,2331.39', 0.46)
         limits.set('-8725.6,2472.8', 0.28)
         limits.set('-8717.04,2392.87', 0.6)
         limits.set('-8716.7,2387.9', 0.67)
