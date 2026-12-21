@@ -3506,3 +3506,57 @@ test('East 43rd below Lincoln reaches all fourteen upper landings from the stree
     }
   }
 })
+const westLincoln43 = new Map([
+  ['0154614', [[0, 2.21, 0, null, 3]]],
+  ['0152153', [[2, 5.72, 0, null, 5]]],
+  ['0122939', [[0, 1.48], [0, 4.14], [0, 6.57, -0.84]]],
+  ['0099978', [[2, 3.66, 0, 26.43, null, 0.65, 2.5]]],
+  ['0144693', [[5, 1.16, -4.38, 27.6, null, 0.65, 3.89], [3, 0.58], [3, 2.98]]],
+  ['0154627', [[0, 2.08, 0, null, 3], [0, 6.23, -0.32, null, 3]]],
+  ['0135883', [[6, 2.18]]],
+  ['0108461', [[4, 4.38, 0, null, 7], [4, 1.32, 0, null, 7], [2, 0.5892, 0, 27.59, null, 0.65, 3.89]]],
+  ['0113361', [[4, 3.68, 0, null, 7], [2, 0.5687, 0, 27.59, null, 0.65, 3.89]]],
+  ['0103534', [[4, 5.85], [4, 3.68, 0, 27.41, null, 0.65, 4.16]]],
+  ['0138231', [[2, 2.72], [2, 0.64], [2, 5.84, -0.94]]],
+  ['0103562', [[6, 2.81], [6, 0.64], [6, 6.16, -0.81]]],
+  ['0073749', [[6, 2.42], [6, 0.64], [6, 5.74, -0.55]]],
+  ['0086487', [[10, 2.53], [10, 0.64], [10, 5.72, -0.48]]],
+  ['0103758', [[6, 2.71], [6, 0.64], [6, 5.68, -0.93]]],
+  ['0053828', [[7, 2.55], [7, 0.64], [7, 5.61, -0.34]]],
+  ['0101936', [[7, 5.57], [7, 1.79, -0.52]]],
+  ['0081922', [[2, 3.37, 0, null, 7], [2, 6.09, -0.53, null, 7]]],
+  ['0098691', [[7, 2.86, 0, null, 11], [5, 1.1264, 0, 27.86, null, 0.65, 3.89]]],
+  ['0085361', [[1, 5.49], [1, 2.08], [1, 8.73], [13, 1.212, 0, 27.71, null, 0.65, 3.89]]],
+  ['0100769', [[1, 7.42, 0, null, 4], [1, 10.29, 0, null, 4], [1, 13.02, -2.97, 27.65, 4, 0.65, 3.89], [0, 0.81], [[[-8676.3119276, 1930.2306929], [-8674.404072, 1928.7230684]], 1.215817]]],
+])
+
+test('West 43rd below Lincoln keeps the 21 west-side buildings accessible at both distances', t =>
+  check(t, westLincoln43, 'lincoln43West', 'lincoln43West', ['-35_6', '-35_7']))
+
+test('West 43rd below Lincoln reaches all eleven upper landings from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8650, 1844, 189)
+  const { lincoln43West } = await server.ssrLoadModule('/src/lincoln43West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-35_6', '-35_7'].flatMap(tile => read(tile).b).filter(lot => westLincoln43.has(lot.id))
+  assert.equal(lots.length, 21)
+  for (const lot of lots) {
+    for (const part of lincoln43West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    if (id === '0154614' || id === '0152153' || id === '0135883') {
+      const [edge, , , , end] = westLincoln43.get(id)[0]
+      const w = new Wall(b, ...p[edge], ...p[end ?? edge + 1])
+      const [turn, door, y] = id === '0154614' ? [w.len - 0.77, 4.48, 27.12]
+        : id === '0152153' ? [0.77, 3.42, 27.12] : [3.8, 6.39, 27.63]
+      roundTrip(point, walker, w, [[turn, 7.36], [turn, 0.57, y - 1.13], [door, 0.57, y], [door, 0.4, y]])
+    }
+    for (const [edge, door, depth, floor, end] of westLincoln43.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = [[door, 7.24], [door, depth + 0.49, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})

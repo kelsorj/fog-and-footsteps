@@ -85,6 +85,13 @@ const gray = 0x514d48
 // Match the small yard trees to the garden strips, leaving the
 // recessed stair mouths and the double landing unobstructed.
 const planting = new Map<string, [Point, number]>([
+  // West side. The large crown is at the Irving end of the row.
+  ['-8651.6,1758.7', [[-8652, 1754.27], 0.43]],
+  ['-8658.2,1768.2', [[-8658.79, 1769.16], 0.32]],
+  ['-8663,1814', [[-8661.85, 1814.6], 0.62]],
+  ['-8665.4,1838', [[-8667.52, 1834.29], 0.27]],
+  ['-8670,1882.2', [[-8668.11, 1881.07], 0.92]],
+  // East side.
   ['-8637.9,1756.1', [[-8637.59, 1753.65], 0.42]],
   ['-8635.6,1785.8', [[-8640.43, 1777.11], 0.91]],
   ['-8637,1801', [[-8637.86, 1802.7], 0.36]],
