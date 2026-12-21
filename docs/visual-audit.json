@@ -341368,6 +341368,685 @@
           "source": "c0bdde5dccb30c921a4138f94115820d73842a973db723dcc72e28979ada6314"
         }
       }
+    },
+    {
+      "id": "0142878",
+      "segment": "9368000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "1e374167cf2576a3681d940608d98ee3bcbf2a34267de0497759364db8a3e5fd",
+      "date": "2016-09-13",
+      "photo": "43c9b6e8b22120bdaee9dc90dc7ac0d8e430101b0a0dba7bcd100f459f9ada8a",
+      "model": "a4b5455f9fb1d24f0030c0e159f0b0d839817dad0d197e695fcdddb1d13af9d2",
+      "yaw": -2.5591648,
+      "note": "The green two-story corner showed ground-floor windows in place of the garage and had no trim band or Moraga gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "15b0e3b67937bc59cbcdc2e9812421fe4e55dc3fe7a4897cc94db017e1bad37d",
+        "note": "Restored the red-orange corner, the pale horizontal band, white garage and gate in the Moraga notch. The walker reached both sides. The roof ridge is clipped in the front view.",
+        "registration": {
+          "x": -8661.67,
+          "z": 2797.45,
+          "yaw": -2.5591648,
+          "recordedX": -8657.97,
+          "recordedZ": 2789.41,
+          "source": "1e374167cf2576a3681d940608d98ee3bcbf2a34267de0497759364db8a3e5fd"
+        }
+      }
+    },
+    {
+      "id": "0129694",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "1e374167cf2576a3681d940608d98ee3bcbf2a34267de0497759364db8a3e5fd",
+      "date": "2016-09-13",
+      "photo": "1d5a40b4f881eb0b7e06bfcf3e7607585c2df56bd82b9bd2ed05390e087a197d",
+      "model": "9fd51540f590539e7dad271a0e615a6b138dbd21bf9ea29dfe9070604b631dc8",
+      "yaw": -3.4022627,
+      "note": "The white box had three upper units, a blue door and no balcony above its garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "472bcc779fb7c60edb03f0cc7b083472fd895c5766d62ea50b2c77ea75cb08a1",
+        "note": "The paired upper rooms now have a shallow balcony and a projecting white bay above the metal gate. The gable tip and part of the left roof are outside the image.",
+        "registration": {
+          "x": -8661.67,
+          "z": 2797.45,
+          "yaw": -3.4022627,
+          "recordedX": -8657.97,
+          "recordedZ": 2789.41,
+          "source": "1e374167cf2576a3681d940608d98ee3bcbf2a34267de0497759364db8a3e5fd"
+        }
+      }
+    },
+    {
+      "id": "0134205",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "4c81c10ca3845caa66aa6cbd8372d04c0f69792266c77026e42c686a88557e01",
+      "date": "2016-09-13",
+      "photo": "677ae25d941098f0a2be64569c47a0ff20ae77e680e2c39ad9a21cb1f1f32560",
+      "model": "09b8d6bf03186f318e916639931978f343d4a66224a5091bfdb763eb4aa5d91e",
+      "yaw": -3.2220134,
+      "note": "The brown flat house had three similar windows, a plain right door and no ledge over its garage window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "1ac6e27a646a82baf051ce1f02f4eb94edf177f430e648b28b894bf5177fc505",
+        "note": "Compared the wide upper pane and small projecting room over the grille between the red and white neighbors. Both paths clear the plants.",
+        "registration": {
+          "x": -8662.17,
+          "z": 2806.62,
+          "yaw": -3.2220134,
+          "recordedX": -8659.61,
+          "recordedZ": 2801.32,
+          "source": "4c81c10ca3845caa66aa6cbd8372d04c0f69792266c77026e42c686a88557e01"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "1ac6e27a646a82baf051ce1f02f4eb94edf177f430e648b28b894bf5177fc505",
+          "use": "Residential DAGid_120746_20261208 is the cream house with a small gated walk on the right of its parking strip.",
+          "roof": "A shallow stepped parapet finishes the two upper rooms. The street wall rises from about 26 m to a cap at 32.28 m.",
+          "doors": "A pale paneled garage with a horizontal mail slot sits to the left of the dark barred entrance. The two openings have separate walks.",
+          "windows": "A wide three-part light has a projecting lintel on the left. A short pair of panes over the gate sits forward of it in cream stucco.",
+          "access": "The garage walk ended at 25.99 m. The narrow right approach reached the gate at 26.02 m between the drive and low shrubs and returned clear."
+        }
+      }
+    },
+    {
+      "id": "0141476",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "56bbb2bb0b0ec9b88dc6f16354498c00ccd31da0523aea8f3a0355ea5a6e5724",
+      "date": "2016-09-13",
+      "photo": "3bbffdc433a1abef4a1d4d6067a59a846b09af12f97bcb1aa1a93e9dac766a0e",
+      "model": "eeccd094485396197355be6ab8849907b4c2abcee8e3cd5ba3f761b32db5f81b",
+      "yaw": -2.934555,
+      "note": "Three black-framed openings on a flat tan facade replaced two red upper rooms. A flush red door filled the entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "f4cb41fb7347fdc959e0aa6154d3af616ac9065fe0743a5eef378c2dca6e3d44",
+        "note": "After the first pass I reopened a grille concealed by the gray finish. The angled return and the arch are both visible on the second pass.",
+        "registration": {
+          "x": -8662.66,
+          "z": 2816.67,
+          "yaw": -2.934555,
+          "recordedX": -8660.29,
+          "recordedZ": 2811.33,
+          "source": "56bbb2bb0b0ec9b88dc6f16354498c00ccd31da0523aea8f3a0355ea5a6e5724"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "f4cb41fb7347fdc959e0aa6154d3af616ac9065fe0743a5eef378c2dca6e3d44",
+          "use": "Residential DAGid_120747_20261208 has the two red rooms and gray garage level in the middle of this group of private homes.",
+          "roof": "Two low dark hip roofs cap the projecting right room and left room above a full garage level. The higher hip reaches 33.27 m.",
+          "doors": "The light brown garage has an arched surround and top lights. A shrub divides it from the recessed dark gate under the right arch.",
+          "windows": "Two small white window groups interrupt the red stucco above the gray base. The right-hand group sits forward of the left.",
+          "access": "From the sidewalk the walker passed beside the shrub to the garage at 25.93 m and into the 0.47 m recess at 25.96 m. Both returns were clear."
+        }
+      }
+    },
+    {
+      "id": "0131396",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "54dbbd99dc4aea448294ca110c962c855b1d1ebbb10bf26cee9da1e2ca8bae30",
+      "date": "2016-09-13",
+      "photo": "e410127c9a550e3b0f516a8e527c776a9087cbb505ee07de22ef6c09dde14b9a",
+      "model": "74e51bf53a81d40f3cf03cd1596fc372808302258d790ba278b2a5663d9dcaf4",
+      "yaw": -2.5927093,
+      "note": "The gray block had three upper panes, a blue garage and an unguarded red door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "57b7a75e1a66182200a592354ab9ba18a8bffb685f12c97c4c4120fddb8fb2b2",
+        "note": "Matched the flat stepped bays, cream window surrounds, red garage panels and right-hand grille. Rechecked the drive beside the steps of the green house.",
+        "registration": {
+          "x": -8663.15,
+          "z": 2828.65,
+          "yaw": -2.5927093,
+          "recordedX": -8661.09,
+          "recordedZ": 2821.87,
+          "source": "54dbbd99dc4aea448294ca110c962c855b1d1ebbb10bf26cee9da1e2ca8bae30"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "57b7a75e1a66182200a592354ab9ba18a8bffb685f12c97c4c4120fddb8fb2b2",
+          "use": "Residential DAGid_120748_20261208 has a narrow pedestrian approach separate from its red and white garage between green and red houses.",
+          "roof": "Two full levels terminate in flat offset parapets above the left garage and projecting right room, with a highest edge of 32.09 m.",
+          "doors": "A red panel door with pale rails and high glass sits left of the metal grille. The front wall steps out over the right-hand entrance.",
+          "windows": "White trim outlines a larger left window and smaller pair on the projecting right bay against tan walls. A shelf caps the wide window.",
+          "access": "The garage returned from 25.87 m and the grille from 25.90 m. Both routes stayed separate from the neighboring side flight."
+        }
+      }
+    },
+    {
+      "id": "0084409",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "54dbbd99dc4aea448294ca110c962c855b1d1ebbb10bf26cee9da1e2ca8bae30",
+      "date": "2016-09-13",
+      "photo": "210a4f09cbd93031313f1273610b452c4863dcfa056ea20a0ca17027c1c4f75a",
+      "model": "1c8c4b09533223f843f4a2c23fd72f86ad818adc46b53fff6ed4bd42c70950ae",
+      "yaw": -3.2616187,
+      "note": "The brick flat box had a row of windows at street height in place of the drive and no side stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "452fc923ea20c6fc18b436e34747318ef640c89a0db4b1588684d95c6d03f0d0",
+        "note": "Rechecked the vented green gable on paired supports, the center drive and the narrow climb between this house and its neighbor.",
+        "registration": {
+          "x": -8663.15,
+          "z": 2828.65,
+          "yaw": -3.2616187,
+          "recordedX": -8661.09,
+          "recordedZ": 2821.87,
+          "source": "54dbbd99dc4aea448294ca110c962c855b1d1ebbb10bf26cee9da1e2ca8bae30"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "452fc923ea20c6fc18b436e34747318ef640c89a0db4b1588684d95c6d03f0d0",
+          "use": "Residential DAGid_120749_20261208 is the green house with a central garage below the broad upper room and steps up its right side.",
+          "roof": "The sage upper room projects above the ground floor. Its triangular pediment rises from a 31.53 m eave to 32.92 m and has a pale vent.",
+          "doors": "A narrow side entry stands above the long flight. White posts flank the garage with a small ground-level light to its right.",
+          "windows": "The single broad window group fills the gable center with three vertical sections. The green wall extends past the white supports at both ends.",
+          "access": "I walked to the garage at 25.85 m and climbed the right flight beside the posts to 28.49 m. The landing and return stayed clear of the adjoining house."
+        }
+      }
+    },
+    {
+      "id": "0082444",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "eff8e2607f26e5397de8241cdc97d564f893a72200cde54ea59c70c4c365c9ec",
+      "date": "2016-09-13",
+      "photo": "30e4d48c937a1bb2f8378fde00afdc8e4ed86ab3a6527e52ed991eed6a2008b5",
+      "model": "b5b15fe98798ee21753191d44951c8a5afb807a5357cc7b558eb129ddc95d6d4",
+      "yaw": -3.0600105,
+      "note": "A flat brown block had an extra upper opening and a red level entry where steps rise between houses.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "6f587f7f80b5b024920607c262260ce9865c4721d1e05562ce99ebb6107a999e",
+        "note": "Rebuilt the light gray hip roof and small pediment, narrow balcony and recessed flight. The white car hides the lower left door and part of the apron.",
+        "registration": {
+          "x": -8665.13,
+          "z": 2838.83,
+          "yaw": -3.0600105,
+          "recordedX": -8661.94,
+          "recordedZ": 2832.78,
+          "source": "eff8e2607f26e5397de8241cdc97d564f893a72200cde54ea59c70c4c365c9ec"
+        }
+      }
+    },
+    {
+      "id": "0064917",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "8975aa79c04d8f37fda4aa4a602f15ae55031f5ef9bbeafe3fe7f57b56e3173e",
+      "date": "2016-09-13",
+      "photo": "250cb6cd22661e2d525093796730c466fb3d2fe54f04c5a28c2e5ad015bf38bd",
+      "model": "194fd96bd3cd1cc1f6147d8ff36d72b76fd47c52cbad564d19bcfeedca636214",
+      "yaw": -2.8092036,
+      "note": "The brown flat facade and flush door missed the blue gable, narrow balcony and deep side flight.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "1a486a03c992806ff8aae403a0be8c173941243a7bd60c8750f3edc30e5c781e",
+        "note": "Checked the gable vent, white railing, blue door panels and the stair setback from both oblique and centered street frames.",
+        "registration": {
+          "x": -8666.16,
+          "z": 2849.36,
+          "yaw": -2.8092036,
+          "recordedX": -8665.23,
+          "recordedZ": 2865.21,
+          "source": "8975aa79c04d8f37fda4aa4a602f15ae55031f5ef9bbeafe3fe7f57b56e3173e"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "1a486a03c992806ff8aae403a0be8c173941243a7bd60c8750f3edc30e5c781e",
+          "use": "Residential DAGid_120751_20261208 is the blue house with the single garage at left and shrubs beneath the small right balcony.",
+          "roof": "The broad blue gable with a slot vent rises to 33.13 m. A smaller hipped cap sits above the open railing at the side of the upper floor.",
+          "doors": "The blue panel garage has pale dividers. The raised entrance is set behind the balcony at the head of the right-hand stairs.",
+          "windows": "Three tall panes span the broad blue room. White balcony posts frame the narrow right opening over two shrubs.",
+          "access": "The drive reached the garage at 25.80 m. The walker climbed the right stair between the wall and neighboring house to 28.50 m and came down to the public walk."
+        }
+      }
+    },
+    {
+      "id": "0072792",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "8975aa79c04d8f37fda4aa4a602f15ae55031f5ef9bbeafe3fe7f57b56e3173e",
+      "date": "2016-09-13",
+      "photo": "bbb963afd4f58ac445da34a1c2d62b81357a375113a0ce63a3643b71853b8b0a",
+      "model": "65ee4452a5671d4665d5f2c647eb4eaf2ba206ed4ca6b35171a20de0a5939039",
+      "yaw": -3.4178503,
+      "note": "The former dark facade lacked the paired arched lights, upper rail and recessed stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "9adeccdb63654b5a9144f16da3d6e895037323cb597f86f8e7dd153437d65c85",
+        "note": "Restored the double warm hip roof, arched windows, iron balcony and right stair. The large dark vehicle prevents a full check of the garage and curb.",
+        "registration": {
+          "x": -8666.16,
+          "z": 2849.36,
+          "yaw": -3.4178503,
+          "recordedX": -8665.23,
+          "recordedZ": 2865.21,
+          "source": "8975aa79c04d8f37fda4aa4a602f15ae55031f5ef9bbeafe3fe7f57b56e3173e"
+        }
+      }
+    },
+    {
+      "id": "0133344",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "8975aa79c04d8f37fda4aa4a602f15ae55031f5ef9bbeafe3fe7f57b56e3173e",
+      "date": "2016-09-13",
+      "photo": "03b619199893e9d04995ebb473dc92436ab190501aaecfe6e50e980b11b9498b",
+      "model": "7fafaa094606a158aa26a9eb3a1ff344c2bf80f6539c1c858591fb04a76c9fa7",
+      "yaw": -3.8371087,
+      "note": "A brown box with a plain lintel replaced a visible arched surround and the iron balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "21502dda74adf6b92c7afa643cc9bc94fce9b9e0b410a33e8dcae9793b509b71",
+        "note": "Matched the gray-brown front, left iron railing and pale arch using the overlapping edges of two frames. The center and the approach are still too obscured to credit.",
+        "registration": {
+          "x": -8665.94,
+          "z": 2849.3,
+          "yaw": -3.8371087,
+          "recordedX": -8665.23,
+          "recordedZ": 2865.21,
+          "source": "8975aa79c04d8f37fda4aa4a602f15ae55031f5ef9bbeafe3fe7f57b56e3173e"
+        }
+      }
+    },
+    {
+      "id": "0132266",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "6be919303d16710b3975ad9da8e3535eb1e99986a545d8fc62e2ce2bbf61be10",
+      "date": "2016-09-13",
+      "photo": "2fa0aa41570f4986439a7f67dde55da7db6beb56ce3dcc344bc12ba0f4ecd6a0",
+      "model": "dc52ff217dbcf2c8f11f3bccff8f8df3a60d2e38037c98b1106ae160bbeaff17",
+      "yaw": -2.4311902,
+      "note": "The level brown roof missed a pale gable with a round relief above the entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "1af119fb7fd93fcb47508b517d5c184f24dbfe36c1904e4744be8655fc2e9c68",
+        "note": "Restored the gable, planter below the small right window, pale metal balcony and separate grille. The SUV masks the left threshold and most of the driveway.",
+        "registration": {
+          "x": -8668.71,
+          "z": 2877.42,
+          "yaw": -2.4311902,
+          "recordedX": -8667.55,
+          "recordedZ": 2886.38,
+          "source": "6be919303d16710b3975ad9da8e3535eb1e99986a545d8fc62e2ce2bbf61be10"
+        }
+      }
+    },
+    {
+      "id": "0131704",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "6be919303d16710b3975ad9da8e3535eb1e99986a545d8fc62e2ce2bbf61be10",
+      "date": "2016-09-13",
+      "photo": "21f8491d4feaeafdcf9a213f3b36347fb80216a0f2ac26506bf5bd297224a1f9",
+      "model": "5a5eb339d8a3429524143f6f6b8367e8ece28cc97025c8b68c1f198f10576ad4",
+      "yaw": -2.9631209,
+      "note": "A tan wall with three units and a blue garage missed the projecting green room with white quoins.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "f34c9f1f677c9b9130a36ba03cd6486a4fe5e0139f816d139c5dd8889da1a7dd",
+        "note": "Matched the hip roof, barred balcony, recessed arch and planted path edges. Two parked vehicles conceal most of the lower openings.",
+        "registration": {
+          "x": -8668.71,
+          "z": 2877.42,
+          "yaw": -2.9631209,
+          "recordedX": -8667.55,
+          "recordedZ": 2886.38,
+          "source": "6be919303d16710b3975ad9da8e3535eb1e99986a545d8fc62e2ce2bbf61be10"
+        }
+      }
+    },
+    {
+      "id": "0129055",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "6be919303d16710b3975ad9da8e3535eb1e99986a545d8fc62e2ce2bbf61be10",
+      "date": "2016-09-13",
+      "photo": "eabc58148a7859bef2538995a2e1fdca969e5c48da846e210dce095ed8b89782",
+      "model": "6bd0900f522873b914f876108d63c8789f028e51a3601635c2f03dc786aa935b",
+      "yaw": -3.5308737,
+      "note": "The uniform tan roof and straight white door lost the dark red front gable and metal gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "f4b0a7fc8c4f69d4499fed5eb41d76823b10ae8e57749e6fd74b4c01b9b6168f",
+        "note": "Restored the red timber detailing, small opening over the arched grille and left balcony with a hedge beside the walk. The garage approach is partly concealed.",
+        "registration": {
+          "x": -8668.71,
+          "z": 2877.42,
+          "yaw": -3.5308737,
+          "recordedX": -8667.55,
+          "recordedZ": 2886.38,
+          "source": "6be919303d16710b3975ad9da8e3535eb1e99986a545d8fc62e2ce2bbf61be10"
+        }
+      }
+    },
+    {
+      "id": "0046854",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "6be919303d16710b3975ad9da8e3535eb1e99986a545d8fc62e2ce2bbf61be10",
+      "date": "2016-09-13",
+      "photo": "f33f096a7a8b7415a527a8f86c4e827b8b121c3d3a0bc780526bb58ee2f322e3",
+      "model": "98a1e6125490292e72a741317eb68b20409eb38b01ed07d679e660c37931ee74",
+      "yaw": -3.8661024,
+      "note": "The continuous flat brown row missed the pale projecting bay and dark garage seen at opposite edges of adjacent frames.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "4fbe23a166127967d6429667e6c15e8fa1a60762f560665f0d66e3731d27851e",
+        "note": "Matched the visible edge of the ironwork, high window, garage and arched door. No clear full frontage survives between these two frames.",
+        "registration": {
+          "x": -8668.17,
+          "z": 2877.16,
+          "yaw": -3.8661024,
+          "recordedX": -8667.55,
+          "recordedZ": 2886.38,
+          "source": "6be919303d16710b3975ad9da8e3535eb1e99986a545d8fc62e2ce2bbf61be10"
+        }
+      }
+    },
+    {
+      "id": "0140180",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "dfcb78669a78cf6c1de38971eae0a341bf904fc3838cc215805a211ccb30e243",
+      "date": "2016-09-13",
+      "photo": "9580aff8cc2d9dc662f6bf261df213c8a3f77e5ff35e69044cf808151342ded7",
+      "model": "3dec91ff4ba46dd760f3ed73f13aee334755758058959bc1ef937805247a9edb",
+      "yaw": -2.567501,
+      "note": "The former gray mass and featureless door missed the white gabled garage bay and steps between the two rooflines.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "c8f175d33659ac32d6323a6aa9baecfa54e2c68b9c7799d201dde00691b042de",
+        "note": "The white gable, vent, dark grille and short red flight now separate the olive house from the tan two-story row.",
+        "registration": {
+          "x": -8670.91,
+          "z": 2906.39,
+          "yaw": -2.567501,
+          "recordedX": -8668.77,
+          "recordedZ": 2893.11,
+          "source": "dfcb78669a78cf6c1de38971eae0a341bf904fc3838cc215805a211ccb30e243"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "c8f175d33659ac32d6323a6aa9baecfa54e2c68b9c7799d201dde00691b042de",
+          "use": "Residential DAGid_120758_20261208 is the white split-level house immediately south of the last full-height tan facade.",
+          "roof": "A garage room peaks at 32.58 m beneath a steep pale gable with a small dark vent. A sloping roof meets it above the lower living room.",
+          "doors": "The white panel garage has three top lights. Red steps lead to the separate barred entrance on its right under a short hood.",
+          "windows": "One upper window sits within the white trimmed corners of the tall bay. A larger dark opening sits lower beside the stair on the right.",
+          "access": "The garage approach ended at 25.73 m. The open path from the sidewalk to the red stair reached the narrow 26.72 m landing and returned without entering the drive."
+        }
+      }
+    },
+    {
+      "id": "0139643",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "dfcb78669a78cf6c1de38971eae0a341bf904fc3838cc215805a211ccb30e243",
+      "date": "2016-09-13",
+      "photo": "82a760ed9577648d468c6d78d73b69930cd84f408c481846f784ed65ab0c9b12",
+      "model": "9acc3b6875b2e3b9dd556a02b45c4c88fdd26bcfa36db064f5ea8e9162b6b960",
+      "yaw": -3.0749429,
+      "note": "The generic rectangle put the upper windows level and omitted the short stair and hip roof over the left bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "16d5b9c9275a1d9d0a0636e5947cdccbb22cd4e53d6f87885a0f6bfa5b66df8e",
+        "note": "Compared the split roofs, light garage, dark front door and low window against the street frame. The stair is clear of the bed.",
+        "registration": {
+          "x": -8670.91,
+          "z": 2906.39,
+          "yaw": -3.0749429,
+          "recordedX": -8668.77,
+          "recordedZ": 2893.11,
+          "source": "dfcb78669a78cf6c1de38971eae0a341bf904fc3838cc215805a211ccb30e243"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "16d5b9c9275a1d9d0a0636e5947cdccbb22cd4e53d6f87885a0f6bfa5b66df8e",
+          "use": "Residential DAGid_120759_20261208 is the olive house between the double pink gable and the white gable, with a domestic drive and garden.",
+          "roof": "A compact hip rises above the garage to 31.93 m. The low roof crosses the living room on the right below the upper window head.",
+          "doors": "A pale garage sits on the left. Central brick-red stairs reach a dark glazed door under a shallow arch beside the low room.",
+          "windows": "A small divided upper pane and larger three-section right window have light trim against olive walls. The planted bed stays under the low opening.",
+          "access": "I followed the left apron to 25.60 m and the middle path up the red steps to 26.84 m. Both return paths cleared the planted edges."
+        }
+      }
+    },
+    {
+      "id": "0059448",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "bdf321d4db0cab665c050883d66727f82cf57b7dfb8ba09c7ff2372ef7998118",
+      "date": "2016-09-13",
+      "photo": "c68285aab4f17bb345ac39db18ed4460b6ac5b32cea7331882744931d5ab3996",
+      "model": "21515cbbe7839c961021f87be8383a90bbe7f6199e511de08e77bb1c41f508a3",
+      "yaw": -2.811741,
+      "note": "The tan flat box omitted both the small front gable and the taller one behind it.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "7bcd3ad737c3530e26e473c03b1371afe9e36b547879b866a389658dfdfbd2e6",
+        "note": "The second gable now rises behind the pink garage room. The middle flight reaches the porch, but the parked car covers much of the garage face.",
+        "registration": {
+          "x": -8672.79,
+          "z": 2917.4,
+          "yaw": -2.811741,
+          "recordedX": -8669.56,
+          "recordedZ": 2909.29,
+          "source": "bdf321d4db0cab665c050883d66727f82cf57b7dfb8ba09c7ff2372ef7998118"
+        }
+      }
+    },
+    {
+      "id": "0141832",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "bdf321d4db0cab665c050883d66727f82cf57b7dfb8ba09c7ff2372ef7998118",
+      "date": "2016-09-13",
+      "photo": "e23caeb4ef8a7e0be7aa0d2d549aea4b4dffb38ba48491a5946892fee62c4b20",
+      "model": "762ffa305aeb9ffef400e08d3901878f292c8026dc0f56bb974d1302b7d60114",
+      "yaw": -3.3899486,
+      "note": "The flat block had no change of level, grille, raised entry or distinct left garage room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "8e81e56bc28cee29e0f3c10976ed3557c5b7f9b2ab88801e0ae0bc9b229d21d5",
+        "note": "Restored the stepped flat roofs, central red flight and pale garage. The car cuts across the right half of the approach.",
+        "registration": {
+          "x": -8672.79,
+          "z": 2917.4,
+          "yaw": -3.3899486,
+          "recordedX": -8669.56,
+          "recordedZ": 2909.29,
+          "source": "bdf321d4db0cab665c050883d66727f82cf57b7dfb8ba09c7ff2372ef7998118"
+        }
+      }
+    },
+    {
+      "id": "0140102",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "d9d0cb91b0265de70dcf56bdc1a563fee7e9635f78a9480d8977ee36056e0692",
+      "date": "2016-09-13",
+      "photo": "4bd618c9f200da0c8e0ee82b1b72feaf9c2a65adb893cdc16c09666c2c58010a",
+      "model": "b36517d502e499733ce76e7c730f20720fc0b2d02c42c8918f8b14600daa14de",
+      "yaw": -3.1389873,
+      "note": "The brown two-story wall had no recessed-looking central staircase, low side room or picket bed.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "304ae19a71d692a67662c60aa735ca188c31a6e49daa6787ea055c89242d4df5",
+        "note": "Rechecked the green hip, the combined red apron, steps and low pickets. A separate walk stopped against the fence without crossing it.",
+        "registration": {
+          "x": -8673.69,
+          "z": 2928.42,
+          "yaw": -3.1389873,
+          "recordedX": -8671.08,
+          "recordedZ": 2925.47,
+          "source": "d9d0cb91b0265de70dcf56bdc1a563fee7e9635f78a9480d8977ee36056e0692"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "304ae19a71d692a67662c60aa735ca188c31a6e49daa6787ea055c89242d4df5",
+          "use": "Residential DAGid_120762_20261208 is the green split-level home with the red driveway and a small fenced bed on the right.",
+          "roof": "A compact hip over the left garage reaches 31.24 m. The right wing sits lower with a dark sloping cap and a short entry roof between them.",
+          "doors": "A light paneled door with three top lights stands left of a raised arched metal grille. The red steps run beside the drive and clear the bed.",
+          "windows": "The gray-green bay has pale corners and a small divided window over the garage. A larger vertical group faces the garden under the lower eave.",
+          "access": "The red apron led to the garage at 25.29 m and the red stair reached 26.47 m. The walker stopped short of the fixed pickets at 25.20 m, then reversed cleanly on all three routes."
+        }
+      }
+    },
+    {
+      "id": "0143156",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "a9a725374951b62caf451985d2a36998422ee11d4dc1b63aec2654a1c83b39f5",
+      "date": "2016-09-13",
+      "photo": "b0392da14130e95a8b43e3744ac828011d66d8a1f9cfda2ba83e6ef286c5ab06",
+      "model": "c38f9e21302777641bfe15bd9a9012ed9aa523f4206b4f429029c2b3a7c6c2b0",
+      "yaw": -2.9340555,
+      "note": "The former uniform block missed a gabled upper window, dark red arch and clipped tree at the edge of the drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "8eb3d46a925d3046479322168662b1654779dbe210e8199110087fe7f9edcc06",
+        "note": "Restored the gable and raised arch, low window, red apron and tree. I checked both routes and the trunk separately. The tree hides part of the garage edge.",
+        "registration": {
+          "x": -8675.63,
+          "z": 2938.57,
+          "yaw": -2.9340555,
+          "recordedX": -8673.47,
+          "recordedZ": 2941.25,
+          "source": "a9a725374951b62caf451985d2a36998422ee11d4dc1b63aec2654a1c83b39f5"
+        }
+      }
+    },
+    {
+      "id": "0120088",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "9be0ef9101eb56f1ebe2031c7d2564c8243fd0c0e2d2148d6893ffbfd4ae93e6",
+      "date": "2016-09-13",
+      "photo": "e1c9ac7115b718c69c2d3b0ac3e2131bba58edf8783eff0fd572a5a092e02a39",
+      "model": "ee1ca2a6c58cf354dee6ea0e5990c7dd05d5e5adca52fc2ce2db68ce99d64615",
+      "yaw": -2.4009583,
+      "note": "The plain brown building missed the narrow balcony over the garage and low arched porch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "47062efa3dde08a8569669d31df427a5c7347851e2eb4a29ce4a1bc79c0c12ab",
+        "note": "The cream tower now carries a dark iron balcony beside the red-trimmed hood and low side room. Both angles cut off part of the right window and path.",
+        "registration": {
+          "x": -8676.16,
+          "z": 2956.8,
+          "yaw": -2.4009583,
+          "recordedX": -8674.91,
+          "recordedZ": 2955.91,
+          "source": "9be0ef9101eb56f1ebe2031c7d2564c8243fd0c0e2d2148d6893ffbfd4ae93e6"
+        }
+      }
+    },
+    {
+      "id": "0122470",
+      "segment": "1937000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "9be0ef9101eb56f1ebe2031c7d2564c8243fd0c0e2d2148d6893ffbfd4ae93e6",
+      "date": "2016-09-13",
+      "photo": "6af32c11f5e41f6f90a73acf5e7fa38ee0331597d8575a700dbff2e4c184728a",
+      "model": "6c40e4f255d644d09c30adb9c7180c660c2fbaed606459ff84db7a78cadccac1",
+      "yaw": -2.968414,
+      "note": "A flat brown house had two large dark ground openings and no upper gable or gallery.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "bbd6d0d9b9ada4fe4f3a14f54246979e5c7c76241dd0bcaf99b9aed1cf10032a",
+        "note": "Rechecked the narrow crossed balcony, fan-pattern gate, low right window and iron boundary fence against the front and oblique frames.",
+        "registration": {
+          "x": -8676.16,
+          "z": 2956.8,
+          "yaw": -2.968414,
+          "recordedX": -8674.91,
+          "recordedZ": 2955.91,
+          "source": "9be0ef9101eb56f1ebe2031c7d2564c8243fd0c0e2d2148d6893ffbfd4ae93e6"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "bbd6d0d9b9ada4fe4f3a14f54246979e5c7c76241dd0bcaf99b9aed1cf10032a",
+          "use": "Residential DAGid_120765_20261208 is the cool gray house immediately beside the last white corner. Its own barred entrance lies to the right of its garage.",
+          "roof": "The tall left front has a gable peaking at 30.97 m and a semicircle under the ridge. A sloped cap covers the lower wing on the right.",
+          "doors": "A pale panel garage sits below a crossed white rail. A grille with diagonal bars fills the narrow opening between the two front rooms.",
+          "windows": "Pale horizontal lines cross the gray gable wall around the high balcony window. A large divided lower window flanks the dark gate.",
+          "access": "The walker reached the garage at 24.73 m and the grille at 24.81 m. The separate gate and iron lot fence on the left stopped the walker without obstructing either return."
+        }
+      }
+    },
+    {
+      "id": "0076802",
+      "segment": "9677000",
+      "angle": 4,
+      "baseline": "d628dd85ca3daf66e2c59602741ab1eac6c0935e",
+      "source": "2992ba0d7d94fcde877c7963ccc21708f280b7177848a7ba214d4b9cd4a5a7b2",
+      "date": "2016-09-13",
+      "photo": "2631444434413f2e04a609b4603545324b6ab981c66819fa231fff02ad130212",
+      "model": "9bad1e67999e6e90b3931e8a44e8989bbfd1f4eb42b4dc12cd95cd35f9d32035",
+      "yaw": -3.2156612,
+      "note": "The one-level corner had two dark ground windows instead of a split front, pale garage and balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-42-west",
+        "model": "4f21eea5984c26f4929f1a316a80d34f151d037e112bf86b73f44da6168b71d4",
+        "note": "Restored the hip roofs and ironwork on 42nd, the chimney and the side stair visible on Noriega. After shifting the fence to the post I tested the gate, fence, garage and raised side landing separately. The cross-street approach is partly hidden by a vehicle.",
+        "registration": {
+          "x": -8677.3,
+          "z": 2963.02,
+          "yaw": -3.2156612,
+          "recordedX": -8675.19,
+          "recordedZ": 2961.73,
+          "source": "2992ba0d7d94fcde877c7963ccc21708f280b7177848a7ba214d4b9cd4a5a7b2"
+        }
+      }
     }
   ]
 }
