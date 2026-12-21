@@ -131,3 +131,18 @@ export function shutters(w: Wall, y: number, span: number, color: number, slats:
       w.b.rod(iron, w.pt(x + a * 0.08, y + 0.93, 0.16), w.pt(x, y + 0.93 + b * 0.16, 0.16), 0.035)
   }
 }
+
+export function quoins(w: Wall, y: number, paint: number, levels = 6) {
+  for (const x of [0.21, w.len - 0.21]) for (let i = 0; i < levels; i++)
+    w.ledge(paint, x, y + 0.24 + 0.49 * i, 0.41, 0.46, 0.094, 0.04)
+}
+
+export function fanlights(w: Wall, h: PairHouse, y: number, count: number) {
+  const step = (h.span - 0.24) / count
+  for (let i = 0; i < count; i++) {
+    const x = h.garage + step * (i + 0.5 - count / 2)
+    arch(w, x, y + 1.8, step * 0.46, 0.043, 0.21, 0.17, h.enamel, iron)
+    for (const s of [-1, 1])
+      w.b.rod(h.enamel, w.pt(x, y + 1.8, 0.2), w.pt(x + 0.22 * s, y + 2.04, 0.2), 0.033)
+  }
+}

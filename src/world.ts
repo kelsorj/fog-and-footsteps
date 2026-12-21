@@ -186,6 +186,7 @@ import { wawona43East, wawona43EastSite } from './wawona43East'
 import { wawona42East, wawona42EastSite } from './wawona42East'
 import { wawona42West, wawona42WestSite } from './wawona42West'
 import { wawona43West, wawona43WestSite } from './wawona43West'
+import { santiago43East, santiago43EastSite } from './santiago43East'
 import { taraval43West, taraval43WestSite } from './taraval43West'
 import { taraval43East, taraval43EastSite } from './taraval43East'
 import { vicente43East, vicente43EastSite } from './vicente43East'
@@ -782,6 +783,8 @@ function architecture(
         (wawona42EastSite(id) ? wawona42East(batch, item, near) : undefined) ??
         (wawona42WestSite(id) ? wawona42West(batch, item, near) : undefined) ??
         (wawona43WestSite(id) ? wawona43West(batch, item, near) : undefined) ??
+        (santiago43EastSite(id) ? santiago43East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (taraval43WestSite(id) ? taraval43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (taraval43EastSite(id) ? taraval43East(batch, item, near) : undefined) ??

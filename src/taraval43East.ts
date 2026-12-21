@@ -4,7 +4,7 @@ import { block, gate, projection } from './surveyDetails'
 import { balcony, garageArch, roomRoof, streetShell } from './rowHouse'
 import { entry } from './judahShops'
 import { driveway } from './forestView'
-import { meshFence, pairedCap, pairedRooms, pairDrive, pairEntry, type PairHouse } from './avenuePair'
+import { fanlights, meshFence, quoins, pairedCap, pairedRooms, pairDrive, pairEntry, type PairHouse } from './avenuePair'
 import { recordProfile } from './surveyLevels'
 
 const homes = new Map<string, PairHouse>([
@@ -75,21 +75,6 @@ const white = '0138942', olive = '0133891', blue = '0135222', brown = '0137858'
 const lemon = '0137667', red = '0136762', vent = '0139676', sage = '0102516'
 
 export const taraval43EastSite = (id: string) => homes.has(id) || id === shop || id === ulloa
-
-function quoins(w: Wall, y: number, paint: number, levels = 6) {
-  for (const x of [0.21, w.len - 0.21]) for (let i = 0; i < levels; i++)
-    w.ledge(paint, x, y + 0.24 + 0.49 * i, 0.41, 0.46, 0.094, 0.04)
-}
-
-function fanlights(w: Wall, h: PairHouse, y: number, count: number) {
-  const step = (h.span - 0.24) / count
-  for (let i = 0; i < count; i++) {
-    const x = h.garage + step * (i + 0.5 - count / 2)
-    arch(w, x, y + 1.8, step * 0.46, 0.043, 0.21, 0.17, h.enamel, iron)
-    for (const s of [-1, 1])
-      w.b.rod(h.enamel, w.pt(x, y + 1.8, 0.2), w.pt(x + 0.22 * s, y + 2.04, 0.2), 0.033)
-  }
-}
 
 // Three double garages separate the Taraval shop from the lower houses.
 function tall(b: Batch, lot: Building, parts: Part[], h: PairHouse, near: boolean) {
