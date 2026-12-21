@@ -421,16 +421,16 @@ function compare(
 // A refreshed index must never apply an old correction to a different frame.
 const registeredViews = new Map(Object.entries(views))
 
-function previewLink(id: string, outside: boolean, alternates = 0, preferAlternate = false) {
+function previewLink(id: string, outside: boolean, alternates = 0, preferAlternate = false, primary = true) {
   const section = get('reference')
   const result = document.createElement('div')
   const camera = document.createElement('select')
   const registered = registeredViews.get(id)
   if (alternates || registered) {
     camera.setAttribute('aria-label', 'Street photo angle')
-    camera.add(new Option('Primary view', ''))
+    if (primary) camera.add(new Option('Primary view', ''))
     for (let i = 1; i <= alternates; i++) camera.add(new Option('Alternate view ' + i, '/' + i))
-    if (preferAlternate) {
+    if (primary && preferAlternate) {
       camera.value = '/1'
       camera.options[1].text = 'Alternate view 1 · suggested'
     }
@@ -1050,7 +1050,10 @@ async function run() {
     if (photos.has(id)) get('links').append(link('./facades.html#' + id, 'Inspect wall ↗'))
     const { preview, roof, lead, use, story, alternates, preferAlternate } = await data(id).catch(() => ({}))
     if (request !== token) return
-    if (preview && roof && lead && /^\d+$/.test(lead)) previewLink(id, !!(flags[id] & 256), alternates, preferAlternate)
+    // Some lots appear only in an aligned frame from the neighboring frontage.
+    const primary = !!lead && /^\d+$/.test(lead)
+    if (preview && roof && (primary || registeredViews.has(id)))
+      previewLink(id, !!(flags[id] & 256), alternates, preferAlternate, primary)
     if (lead && /^\d+$/.test(lead))
       get('links').append(link('https://www.mapillary.com/app/?pKey=' + lead, 'Mapillary lead ↗'))
     if (code & 2) {
