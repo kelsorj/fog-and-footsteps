@@ -102,7 +102,7 @@ export function balcony(w: Wall, span: number, y: number, color: number, cross: 
 
 // Distance from the door back to the garage plane is zero on a front
 // stoop. The recessed side flights have a cheek only on the outer edge.
-export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, setback: number, near: boolean, access?: Access) {
+export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, setback: number, near: boolean, access?: Access, outer = -1) {
   const u = h.door, span = h.width ?? 1.36
   const front = setback === 0
   stoop(w, u, span, y, run, near, access, front ? 0xb5897f : 0x923c37)
@@ -112,7 +112,7 @@ export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, set
     w.ledge(h.paint, u, y + 2.66, 2.88, 0.34, 1.17, 0.56)
     for (let i = -4; i <= 4; i++) w.ledge(iron, u + i * 0.13, y + 1.11, 0.027, 2.26, 0.026, 0.16)
   }
-  for (const s of front ? [-1, 1] : [-1]) {
+  for (const s of front ? [-1, 1] : [outer]) {
     const x = u + s * span / 2, end = w.b.at(...point(w, x, 1.1 + run))
     w.ledge(h.paint, x, y - 1.43, 0.13, 4.38, 1.12, 0.55)
     for (let j = 0; j < 8; j++) {
@@ -122,4 +122,17 @@ export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, set
     w.b.rod(ivory, w.pt(x, y + 1, 1.1), w.pt(x, end + 1, 1.1 + run), 0.064)
   }
   driveway(w, u, u, h.reach + setback, 0xb6aba2, span)
+}
+
+export function garageArch(w: Wall, g: number, span: number, floor: number, paint: number) {
+  // Cover just the spandrels so the door panels continue under the arch.
+  const spring = floor + 2.03
+  for (let j = 0; j < 16; j++) {
+    const pt = (i: number, top: boolean) => {
+      const t = i * Math.PI / 16
+      return w.pt(g + (span / 2 + 0.1) * Math.cos(t), spring + (top ? 0.41 : 0.34 * Math.sin(t)), 0.16)
+    }
+    w.b.quad('flat', paint, pt(j, false), pt(j, true), pt(j + 1, true), pt(j + 1, false))
+    w.b.rod(paint, pt(j, false), pt(j + 1, false), 0.083)
+  }
 }

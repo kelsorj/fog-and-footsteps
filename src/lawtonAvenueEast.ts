@@ -2,7 +2,7 @@ import { type Batch, type Building, Wall } from './geometry'
 import { arch, garage, iron, ivory, panel, paneled, point, roundel, shrub, windowPane, type Part } from './houseDetails'
 import { gate, projection } from './surveyDetails'
 import { driveway } from './forestView'
-import { avenueSteps, balcony, rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
+import { avenueSteps, balcony, garageArch, rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
 import { recordProfile } from './surveyLevels'
 import { saddle } from './escondido'
 import type { Access } from './portalSteps'
@@ -191,16 +191,7 @@ function lower(w: Wall, lot: Building, h: House) {
   if (['0084843', '0091150', '0098119', '0119679', '0128825'].includes(id))
     w.ledge(iron, g, floor + 1.93, span - 0.24, 0.28, 0.04, 0.13)
   if (['0115719', '0130076', '0081424', '0091150', '0114907'].includes(id)) {
-    // Cover just the spandrels so the door panels continue under the arch.
-    const spring = floor + 2.03
-    for (let j = 0; j < 16; j++) {
-      const pt = (i: number, top: boolean) => {
-        const t = i * Math.PI / 16
-        return w.pt(g + (span / 2 + 0.1) * Math.cos(t), spring + (top ? 0.41 : 0.34 * Math.sin(t)), 0.16)
-      }
-      w.b.quad('flat', h.paint, pt(j, false), pt(j, true), pt(j + 1, true), pt(j + 1, false))
-      w.b.rod(h.paint, pt(j, false), pt(j + 1, false), 0.083)
-    }
+    garageArch(w, g, span, floor, h.paint)
   }
   if (id === '0152095') for (const dx of [-1.81, -1.44, 1.44, 1.81])
     w.b.rod(h.paint, w.pt(g + dx, floor + 2.43, 0), w.pt(g + dx, h.eave - 3.08, 0.47), 0.16)
