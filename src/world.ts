@@ -187,6 +187,7 @@ import { wawona42East, wawona42EastSite } from './wawona42East'
 import { wawona42West, wawona42WestSite } from './wawona42West'
 import { wawona43West, wawona43WestSite } from './wawona43West'
 import { santiago43West, santiago43WestSite } from './santiago43West'
+import { kirkham43East, kirkham43EastSite } from './kirkham43East'
 import { lawton43West, lawton43WestSite } from './lawton43West'
 import { lawton43East, lawton43EastSite } from './lawton43East'
 import { moraga43West, moraga43WestSite } from './moraga43West'
@@ -798,6 +799,7 @@ function architecture(
         (wawona42EastSite(id) ? wawona42East(batch, item, near) : undefined) ??
         (wawona42WestSite(id) ? wawona42West(batch, item, near) : undefined) ??
         (wawona43WestSite(id) ? wawona43West(batch, item, near) : undefined) ??
+        (kirkham43EastSite(id) ? kirkham43East(batch, item, near) : undefined) ??
         (lawton43WestSite(id) ? lawton43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lawton43EastSite(id) ? lawton43East(batch, item, near,
@@ -1631,7 +1633,9 @@ export class CityWorld {
               // Center the 43rd Avenue tree in front of the brown house, clear of the recessed arch.
               : key === '-36_17' ? trees.map(([x, z]): Point =>
                 x === -8904.2 && z === 4347.8 ? [-8904.4, 4341.24] : [x, z])
-              : key === '-35_10' ? trees.map(lawton42Tree)
+              // Move the 43rd Avenue trunk off the gray house's gate post.
+              : key === '-35_10' ? trees.map(([x, z]): Point =>
+                x === -8715.5 && z === 2506.6 ? [-8716.44, 2505.88] : lawton42Tree([x, z]))
               : key === '-31_3' || key === '-32_3' || key === '-33_3' ? trees.map(cabrilloTree)
               // Move the trunk opposite the rose window to the right of the steps.
               : key === '-27_19' ? trees.map(([x, z]): Point =>

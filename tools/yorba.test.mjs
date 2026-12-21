@@ -3200,3 +3200,14 @@ test('West 43rd below Lawton reaches seven straight stairs and both turning stai
     }
   }
 })
+const eastKirkham43 = new Map([
+  ['0109929', [[2, 5.58, 0], [2, 2.12, -0.48]]],
+  ['0110342', [[2, 5.49, 0], [2, 1.96, -0.71]]],
+  ['0086709', [[6, 5.86, 0], [6, 1.99, -0.64]]],
+  ['0039070', [[6, 4.89, -1.04, null, 9], [6, 1.81, -0.44, null, 9]]],
+  ['0056175', [[3, 4.56, -1.04], [3, 1.49, -0.47]]],
+  ['0013005', [[2, 0.91], [2, 5.66], [2, 10.83], [2, 12.24], [2, 15.4], [2, 19.96], [2, 23.12], [11, 5.19]]],
+])
+
+test('East 43rd below Kirkham keeps five pairs of entries and drives, the courtyard and both Lawton fronts clear', t =>
+  check(t, eastKirkham43, 'kirkham43East', 'kirkham43East', ['-35_9', '-35_10']))
