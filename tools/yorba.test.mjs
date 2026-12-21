@@ -1733,10 +1733,11 @@ async function checkPairWalks(t, name, routesById, tiles, ground) {
   for (const { id, p } of lots) {
     const routes = routesById.get(id)
     const walks = routes.filter(([, , v = 0]) => v <= 0)
-    assert.equal(walks.length, id === '0020858' ? 4 : id === '0118866' || id === '0128215' ? 3 : 2, id)
+    assert.equal(walks.length, id === '0020858' ? 4 : ['0118866', '0128215', '0139485'].includes(id) ? 3 : 2, id)
     for (const [e, u, v = 0, , end] of routes) {
       const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
-      const start = name.endsWith('East') ? Math.max(5.8, v + 1.3) : v > 0 ? v + 0.92 : e === 7 && id === '0118866' ? 5.4 : 8.52
+      const start = name.endsWith('East') ? Math.max(5.8, v + 1.3) : v > 0 ? v + 0.92 :
+        e === 7 && id === '0118866' ? 5.4 : e === 1 && id === '0139485' ? 4.9 : 8.52
       roundTrip(point, walker, w, [[u, start], [u, v + 0.36]])
       if (v <= 0) continue
       const [x, z] = point(w, u, v + 0.33)
@@ -1789,4 +1790,43 @@ test('East 42nd south of Ortega keeps paths clear between three trunks, four fen
     assert.equal(keepOrtegaTree(x, z + 0.1), true)
   }
   await checkPairWalks(t, 'ortega42East', eastOrtega42, ['-35_12', '-35_13'], [-8697, 3300, 226])
+})
+
+const westOrtega42 = new Map([
+  ['0139485', [[0, 1.94], [0, 5.84], [0, 0.11, 5.08, null, null, 0.42], [0, 3.86, 6.91, null, null, 0.42], [0, 7.699, 6.91, null, null, 0.42], [1, 4.15]]],
+  ['0140304', [[0, 5.84], [0, 1.96]]],
+  ['0141482', [[2, 5.71], [2, 1.97, -0.34]]],
+  ['0140595', [[0, 5.72, 0, null, 2], [0, 1.94, -0.29, null, 2]]],
+  ['0136458', [[0, 5.98, 0, null, 3], [0, 2.04, 0, null, 3]]],
+  ['0144797', [[2, 5.73], [2, 1.87]]],
+  ['0143436', [[0, 5.76], [0, 2.01, -0.78]]],
+  ['0098777', [[2, 5.74], [2, 1.97]]],
+  ['0123828', [[0, 5.73], [0, 1.96]]],
+  ['0090000', [[0, 5.77], [0, 1.99]]],
+  ['0087859', [[2, 5.73], [2, 2.07]]],
+  ['0068144', [[4, 5.98], [4, 2.01]]],
+  ['0138995', [[2, 5.93], [2, 2.05]]],
+  ['0104426', [[4, 5.78], [4, 1.95]]],
+  ['0145290', [[0, 5.44, 0, null, 3], [0, 1.86, 0, null, 3]]],
+  ['0141463', [[0, 5.85, 0, null, 3], [0, 1.96, 0, null, 3]]],
+  ['0142441', [[0, 5.79], [0, 2.04], [0, 7.386, 7.09]]],
+  ['0142161', [[2, 5.93], [2, 1.99]]],
+  ['0078184', [[4, 5.72], [4, 1.96], [4, 0.1, 5.555], [4, 3.92, 5.555], [4, 7.74, 5.555], [4, 11.63, 5.555]]],
+  ['0101960', [[0, 5.91, 0, null, 3], [0, 2.01, -0.19, null, 3]]],
+  ['0139503', [[0, 5.82], [0, 2.11]]],
+  ['0141278', [[0, 5.72], [0, 1.96], [0, 7.4515, 7.22], [0, 8.3615, 7.22]]],
+  ['0139287', [[0, 5.67], [0, 1.87]]],
+  ['0145150', [[2, 5.61], [2, 1.94, -0.61], [2, 7.2353, 7.1], [2, 0.09, 7.1]]],
+])
+
+test('West 42nd south of Ortega keeps all paired gates and garages clear beside fences and corner walls', t =>
+  check(t, westOrtega42, 'ortega42West', 'ortega42West', ['-35_12', '-35_13']))
+
+test('West 42nd south of Ortega keeps the two garden walks under the arbor clear of posts and trunks', async t => {
+  const { server } = await setup(t)
+  const { keepWestOrtegaTree } = await server.ssrLoadModule('/src/ortega42West.ts')
+  const trees = ['-35_12', '-35_13'].flatMap(key => read(key).t)
+  const removed = trees.filter(([x, z]) => !keepWestOrtegaTree(x, z))
+  assert.equal(removed.length, 6)
+  await checkPairWalks(t, 'ortega42West', westOrtega42, ['-35_12', '-35_13'], [-8721, 3290, 216])
 })
