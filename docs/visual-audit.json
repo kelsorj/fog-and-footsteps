@@ -330664,6 +330664,675 @@
           "photoYaw": -0.3788853
         }
       }
+    },
+    {
+      "id": "0106782",
+      "segment": "7881000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "7774e3fe13e333518026006c0c76446ea83a41e93ccadcc62e03da03d9cbf7b7",
+      "date": "2016-09-13",
+      "photo": "f80130194f83c8fe223d4f1e1163fe08083c974af279ac0e087f99fb28a65ee0",
+      "model": "6123dcb566c4d868241543aafa08416ba92d2ac106044ca29ed280882ee85e3b",
+      "yaw": 3.6981956,
+      "note": "Ground floor windows faced 41st at the corner where the pale garage sits.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "3eb0b5f60d395792efc2639903c7af0646904152c0f48547770deb440760a0ad",
+        "note": "A tan projecting room and a light rail now face 41st. The garage and narrow side return are walkable. The corner car and oblique side view leave the exact Kirkham entrance uncertain.",
+        "registration": {
+          "x": -8519.84,
+          "z": 2397.16,
+          "yaw": 3.6981956,
+          "recordedX": -8516.91,
+          "recordedZ": 2384.37,
+          "source": "7774e3fe13e333518026006c0c76446ea83a41e93ccadcc62e03da03d9cbf7b7",
+          "photoYaw": 3.5281956
+        }
+      }
+    },
+    {
+      "id": "0086992",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "d62f671dc4b9af3dff7bd61c7d76e40fdf2ee639ee67835c10859f872a4453c7",
+      "date": "2016-09-13",
+      "photo": "fee4d46aa16387a769baf760a8ce7ae96527d51cc935679fb9f77b3262a9035d",
+      "model": "b8d16acb72093d5e362165327804d53dcb51261077cda9f08e871927a6306754",
+      "yaw": 3.5606764,
+      "note": "The green street door and broad brown garage omitted the upper entrance reached by a stair on the left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "dd5754053b8c5f4889124381fe57af5a92b74c3de7c8a98dbc3f9e9b5e6594c2",
+        "note": "The narrow open flight now reaches the red door between the tan wall and the yellow hip. A second frame from farther south confirms the door at the top.",
+        "registration": {
+          "x": -8520.64,
+          "z": 2402.91,
+          "yaw": 3.5606764,
+          "recordedX": -8516.98,
+          "recordedZ": 2391.05,
+          "source": "d62f671dc4b9af3dff7bd61c7d76e40fdf2ee639ee67835c10859f872a4453c7",
+          "photoYaw": 3.3636764
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "dd5754053b8c5f4889124381fe57af5a92b74c3de7c8a98dbc3f9e9b5e6594c2",
+          "use": "Residential DAGid_118070_20261208 is the yellow house with the red garage just south of the Kirkham corner.",
+          "roof": "The square two-level front is capped by a dark hip just above 40 m, dropping to the narrow stair opening on its left.",
+          "doors": "The wide red double-leaf garage has a shallow arch and a separate raised red entrance at the back of the side flight.",
+          "windows": "The broad divided window has white trim and a short iron rail between yellow corner blocks.",
+          "access": "The player reached the garage at 32.61 m and climbed 2.91 m to 35.46 m in the side slot. The stair return was within a centimetre."
+        }
+      }
+    },
+    {
+      "id": "0035857",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "8dc14fe10b2c170e23f58e3dc7dbb918677795b1da53fd10318993398d6a95e3",
+      "date": "2016-09-13",
+      "photo": "76bd65b6f8f4866d528bbb05378bf8f3bb205e79c7228bbb149516a082ed87cd",
+      "model": "fa10587cdd54f3008683f4cf059d629cbf9e9bf9670316db8b4a6824f8197eba",
+      "yaw": 3.3821068,
+      "note": "A flush ground-floor door and two pale panels filled the space below three square lights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "e8b0845fed07f750fb38087c90c63ce83e5768efd588e6d8bce23b6d208b681d",
+        "note": "The larger upper window has an iron rail and a separate opening projects above the recessed entry. Cars hide portions of the garage approach.",
+        "registration": {
+          "x": -8521.31,
+          "z": 2408.13,
+          "yaw": 3.3821068,
+          "recordedX": -8517.16,
+          "recordedZ": 2399.69,
+          "source": "8dc14fe10b2c170e23f58e3dc7dbb918677795b1da53fd10318993398d6a95e3",
+          "photoYaw": 3.2801068
+        }
+      }
+    },
+    {
+      "id": "0127434",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "1544f73535df8fd8c16b66e372e4baee1c66646f9d64e6eb6553d0f30d077240",
+      "date": "2016-09-13",
+      "photo": "c00ad8beb86994a5d299d8be9e0d26cb32cec1581e8f92deb77fa1f435a421e8",
+      "model": "f13aea5eb7e8366c0f0f61e3e93fd2d0dfdf896bb336db7d276f4de0f67d0986",
+      "yaw": 3.4576684,
+      "note": "A level parapet and glazed panel door omitted the right-hand white peak and rounded grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "b52123973303a0816746adcfa190fc6c88bea80605453e32b57c3d16a8277140",
+        "note": "The shuttered gable is now above the arch. The smaller left roof breaks over the porch and garage.",
+        "registration": {
+          "x": -8522.41,
+          "z": 2416.49,
+          "yaw": 3.4576684,
+          "recordedX": -8517.69,
+          "recordedZ": 2410.22,
+          "source": "1544f73535df8fd8c16b66e372e4baee1c66646f9d64e6eb6553d0f30d077240",
+          "photoYaw": 3.3366684
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "b52123973303a0816746adcfa190fc6c88bea80605453e32b57c3d16a8277140",
+          "use": "Residential DAGid_118072_20261208 is the white house immediately north of the paired dark pediments.",
+          "roof": "Two levels with the white right-hand gable in front of the darker transverse slope. Ridge height is about 40.1 m.",
+          "doors": "The light paneled door sits under a shallow left arch, beside a narrower dark grille with a much higher crown.",
+          "windows": "White shutters flank both upper windows. The left rail and right horizontal boards now occupy different rooms.",
+          "access": "The garage and grille were reached separately at 32.81 and 32.79 m with three centimetres of return error on each path."
+        }
+      }
+    },
+    {
+      "id": "0127285",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "013eb17bdc8bbbaa83dac0503c08beff760593eaac35bb268538bfa297b6e387",
+      "date": "2016-09-13",
+      "photo": "5ad1640fe1716af158c2121de9884b4c341cc74a5a82108a39a030003b6f1aac",
+      "model": "04c8f62f1b39790e7f880e0c6586c67ccfd28c0e8bbaf55d7be452f9eb321345",
+      "yaw": -2.8272957,
+      "note": "A pale garage and red door sat below a featureless flat cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "3b0401df9574560994ce3bff5818846987e99d78692a516dbd200590f96d2e98",
+        "note": "Two black framed lights have their own small triangular outlines, above dark openings. A moving car hides the sidewalk edge and the right opening is uncertain.",
+        "registration": {
+          "x": -8523.08,
+          "z": 2423.99,
+          "yaw": -2.8272957,
+          "recordedX": -8518.56,
+          "recordedZ": 2422.4,
+          "source": "013eb17bdc8bbbaa83dac0503c08beff760593eaac35bb268538bfa297b6e387"
+        }
+      }
+    },
+    {
+      "id": "0131762",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "7ac4bfbeaff8380eb0bcdb29129162ef66b0c78fb0096133feba9512becdb25f",
+      "date": "2016-09-13",
+      "photo": "b4d75c9cffca3ac9ecf759372048f804f9af2cc176c84c9c49a4c1abfabe5dfa",
+      "model": "9b3daf837d837715b2714e6925f3a8d2b1cee30c39678e55c3ef2316d2ce3ec1",
+      "yaw": -2.696152,
+      "note": "The pink hipped home appeared as a flat front beside a tree.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "de94dc3f9a53422eeab489f0456b0c51fd53c953218e035c98857c8efde12814",
+        "note": "The pale pink panel garage and offset upper bay now sit beneath a brown hip. A tree and green car screen the ground level.",
+        "registration": {
+          "x": -8524.42,
+          "z": 2434.28,
+          "yaw": -2.696152,
+          "recordedX": -8519.74,
+          "recordedZ": 2435.32,
+          "source": "7ac4bfbeaff8380eb0bcdb29129162ef66b0c78fb0096133feba9512becdb25f"
+        }
+      }
+    },
+    {
+      "id": "0119525",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "7ac4bfbeaff8380eb0bcdb29129162ef66b0c78fb0096133feba9512becdb25f",
+      "date": "2016-09-13",
+      "photo": "1755e62493ae1729c629604eb8854274adf2eff531c57b7af377d23fc916ea45",
+      "model": "7ad1fbf5b9642a5bace02f70202bd40f052fe473dcf918597ec78a76b145c248",
+      "yaw": -3.156394,
+      "note": "Dark windows were repeated across the garage line of the blue-gray house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "e61c233e775fea56fab70df00df087f9648c525343ffaab7011e547c16f522ec",
+        "note": "The blue gable, ribbed front, shuttered side opening and arched gate replace those windows. A car blocks the bottom of the entry.",
+        "registration": {
+          "x": -8524.42,
+          "z": 2434.28,
+          "yaw": -3.156394,
+          "recordedX": -8519.74,
+          "recordedZ": 2435.32,
+          "source": "7ac4bfbeaff8380eb0bcdb29129162ef66b0c78fb0096133feba9512becdb25f"
+        }
+      }
+    },
+    {
+      "id": "0087132",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "f859e9cc544dfdb53266c55f1a75638b89544de027de4d689a9df2b39d979624",
+      "date": "2016-09-13",
+      "photo": "22f39455e4e409cc48ca4ac7d81a280abcb3673198c19afa4ac5ecbfb6d2bab1",
+      "model": "5eaba494e9f9be44651e3917f27307a494ff6d2037c258421022885ef3cfa84c",
+      "yaw": -2.9565435,
+      "note": "A nearly blank tan block omitted the matched pair of small rails and barred entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "565d03492bc6d1cc9eaa9374874fbc9673f11f6832f92c10ceccd3c24f7acfec",
+        "note": "Both tall upper lights now face the avenue above a cream grid door and a wide grille.",
+        "registration": {
+          "x": -8525.37,
+          "z": 2445.3,
+          "yaw": -2.9565435,
+          "recordedX": -8521.48,
+          "recordedZ": 2449.01,
+          "source": "f859e9cc544dfdb53266c55f1a75638b89544de027de4d689a9df2b39d979624"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "565d03492bc6d1cc9eaa9374874fbc9673f11f6832f92c10ceccd3c24f7acfec",
+          "use": "Residential DAGid_118076_20261208 is the beige home between the blue ribbed gable and taupe gable.",
+          "roof": "Two levels under a continuous dark cross slope rising to about 40.16 m above the light wall.",
+          "doors": "The garage on the left has pale panel bars. The distinct right arch carries dark iron work.",
+          "windows": "Two long dark-framed openings have separate short pale rails and line up with the two ground openings.",
+          "access": "On the open apron the player reached both garage and grille at 33.06 and 33.05 m. The two paths returned within three centimetres."
+        }
+      }
+    },
+    {
+      "id": "0115482",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "e528eb766997679edee8ae9336c92d9ceb80f3b2a30f8481448f2de751619681",
+      "date": "2016-09-13",
+      "photo": "53c26bb29ba36f1225cce2bbbf6e6b6bdfd8a0d3283a67ef5d60268415d3bfed",
+      "model": "db44b4bb2ff69859c7487fc90238e7fcf8ba5385cd532e1fa591d767bc441fbd",
+      "yaw": -2.7993085,
+      "note": "The brown square front missed the round vent over the projecting window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "1e705abf8005e491c979eccb04b982bf1755e97411d362234a939bd5be3a2f9f",
+        "note": "The taupe peak and arched entrance now meet a red paved approach. The tree and car conceal the left half of the garage.",
+        "registration": {
+          "x": -8526.23,
+          "z": 2455.34,
+          "yaw": -2.7993085,
+          "recordedX": -8523.65,
+          "recordedZ": 2463.1,
+          "source": "e528eb766997679edee8ae9336c92d9ceb80f3b2a30f8481448f2de751619681",
+          "photoYaw": -2.7493085
+        }
+      }
+    },
+    {
+      "id": "0014406",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "940ffb6ec6c5f0657ae78a42c73e779a0af8adbf798fe006698b90e9a4526b14",
+      "date": "2016-09-13",
+      "photo": "fe3d7776301b6b97c8d71243ba1aeb381d28ff2db9686d752b24401751fe05c9",
+      "model": "669d52a1c7bdd841788565772e62e98bb2653c2876ddecc974b63fd230ec44d3",
+      "yaw": -2.8063793,
+      "note": "The double parcel was rendered as an apartment wall and a flat, unrelated brown front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "76d84dabefa159fa15cbca931967ad42be2f68c012d11c76ca0e0a0530f1f99d",
+        "note": "A long white gallery and neighboring green hip each have a garage and grille. All four approaches returned within three centimetres. A tree screens their join.",
+        "registration": {
+          "x": -8527.27,
+          "z": 2466.67,
+          "yaw": -2.8063793,
+          "recordedX": -8526.8,
+          "recordedZ": 2478.59,
+          "source": "940ffb6ec6c5f0657ae78a42c73e779a0af8adbf798fe006698b90e9a4526b14",
+          "photoYaw": -2.8913793
+        }
+      }
+    },
+    {
+      "id": "0119308",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "122d5551e26991ea1aadf57569a5d09261e178501a4f4a6b44d775eca7d7b19c",
+      "date": "2016-09-13",
+      "photo": "9c0be8c9ddeae6c3ba1b122ed6e8ae0c8bbfe463db0c0f0b4cc256773cd04c19",
+      "model": "e4a24eaca01d30cffc8b15a52309248f277a172816725fc4373663a59ebe8851",
+      "yaw": -2.9009593,
+      "note": "A brown capped wall and pale door replaced the blue rail and red hip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "9e1bed05da96786e9a0ad73dfc273622f423233a6b1cb3eb269881904d11fd90",
+        "note": "The red roof, separate iron gate and dark blue window trim are now present. An in-game tree obscures the right room.",
+        "registration": {
+          "x": -8528.81,
+          "z": 2476.32,
+          "yaw": -2.9009593,
+          "recordedX": -8527.45,
+          "recordedZ": 2486.11,
+          "source": "122d5551e26991ea1aadf57569a5d09261e178501a4f4a6b44d775eca7d7b19c"
+        }
+      }
+    },
+    {
+      "id": "0113850",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "122d5551e26991ea1aadf57569a5d09261e178501a4f4a6b44d775eca7d7b19c",
+      "date": "2016-09-13",
+      "photo": "df5378d998f8a66120e0f0769d13a2334daac9fb5b0c4a1fef03ea15f6470ca7",
+      "model": "1eca278034396524ffe609bee54c9ceaad6cb71a2992fd6efa94198597a0d9da",
+      "yaw": -3.3684119,
+      "note": "The adjacent gallery was incorrectly attached to this yellow house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "da226c687391be2014a17e62e4695393b3e77b99c4e8c88450abe95233f76c67",
+        "note": "The cream gable and short crossed balcony now face the correct garage, with the white gallery further north.",
+        "registration": {
+          "x": -8528.81,
+          "z": 2476.32,
+          "yaw": -3.3684119,
+          "recordedX": -8527.45,
+          "recordedZ": 2486.11,
+          "source": "122d5551e26991ea1aadf57569a5d09261e178501a4f4a6b44d775eca7d7b19c"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "da226c687391be2014a17e62e4695393b3e77b99c4e8c88450abe95233f76c67",
+          "use": "Residential DAGid_118094_20261208 is the light yellow house between the blue rail and cactus garden.",
+          "roof": "Two stories with a raised left gable, circular vent and lower roof over the right room at a common eave near 38.9 m.",
+          "doors": "The white garage below the projecting room and dark arched entrance beside it have separate openings.",
+          "windows": "The upper left dark light is set behind a pale crossed rail. The other light is shorter and flat to the wall.",
+          "access": "The player reached the garage at 33.34 m and the gate at 33.29 m with both returns within three centimetres."
+        }
+      }
+    },
+    {
+      "id": "0113666",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "7f6d5c4ea5b8a41ccf1b340fcfbc1ef029030ec427f8baca006ec1e959d6460e",
+      "date": "2016-09-13",
+      "photo": "74a1c642ca36515036bd37c0e872d0c38a14588a737d2507ba845f3447389c0d",
+      "model": "343a25de1eae6f6b2f2b2fdf525e0248c32048b8055f7199345d4e417254a423",
+      "yaw": -3.1301827,
+      "note": "The flat brown slab missed the two matching iron rails behind the planting.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "978e03da76dbf0af670da3266faa8987f0414992d1cf740235a05f7a5242ec4b",
+        "note": "The paired tall lights sit below a common slope with the door on the right. Cacti and a white car block the lower half.",
+        "registration": {
+          "x": -8529.94,
+          "z": 2487.9,
+          "yaw": -3.1301827,
+          "recordedX": -8528.32,
+          "recordedZ": 2493.91,
+          "source": "7f6d5c4ea5b8a41ccf1b340fcfbc1ef029030ec427f8baca006ec1e959d6460e"
+        }
+      }
+    },
+    {
+      "id": "0027468",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "7f6d5c4ea5b8a41ccf1b340fcfbc1ef029030ec427f8baca006ec1e959d6460e",
+      "date": "2016-09-13",
+      "photo": "b279adb12fcd32d516ae09017519990cd8af1f881811dd6ab5cf99c263f95d4d",
+      "model": "92626f53d37f15e2a9e929c36dd9c791565a841893aad3ba532b1434018748b8",
+      "yaw": -3.5461618,
+      "note": "The dark upper grid was split into two equal windows without the projecting picture window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "4c6eb8e151a54d92aa0d44e3e33c267a0be57240859612d7238c03f3a2afb774",
+        "note": "A broad left opening projects above the divided garage. The car and edge crop obscure the entrance and driveway.",
+        "registration": {
+          "x": -8529.94,
+          "z": 2487.9,
+          "yaw": -3.5461618,
+          "recordedX": -8528.32,
+          "recordedZ": 2493.91,
+          "source": "7f6d5c4ea5b8a41ccf1b340fcfbc1ef029030ec427f8baca006ec1e959d6460e"
+        }
+      }
+    },
+    {
+      "id": "0110142",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "356803075668fba4ece5406b6dd02344436ff535bf03d850dbadc24b2cb6e451",
+      "date": "2016-09-13",
+      "photo": "33caa1fc1a3cc8b25d379247528bbf8a056d3dd2081758c8382c5f9f6643b851",
+      "model": "97b47d422e57e5141bc5d49208079b38600c913c0c13c9304991db491f82b9db",
+      "yaw": 3.3605018,
+      "note": "The flat white rectangle missed both small roof peaks and the high dark grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "c49576e7812076c00a4db94770fb8452cb0671ff40b645c52c06fe34991b2037",
+        "note": "The two triangular caps now sit on the dark cross slope above individual railed lights. A utility pole and parked cars limit the left edge and drive check.",
+        "registration": {
+          "x": -8532.21,
+          "z": 2506.04,
+          "yaw": 3.3605018,
+          "recordedX": -8530.22,
+          "recordedZ": 2513.84,
+          "source": "356803075668fba4ece5406b6dd02344436ff535bf03d850dbadc24b2cb6e451"
+        }
+      }
+    },
+    {
+      "id": "0102635",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "356803075668fba4ece5406b6dd02344436ff535bf03d850dbadc24b2cb6e451",
+      "date": "2016-09-13",
+      "photo": "5c621972cb71f872a7db2f0c4ffa36ae9d1c40ffc38d0ef83d64d0577313ed43",
+      "model": "0577afa74e4adedba4fd5dbb4dd3f7e8500cec563993d766a3953adbd3006011",
+      "yaw": 2.8923683,
+      "note": "An oversized raised roof appeared alongside a blank lower wall, with no red tile or arched surround.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "a8e09d2b1c46917d26d3bdb72252986ad5c63bce732179ae871df1e97cc4afd1",
+        "note": "A short red gable and arched trim stand over the pale garage with brown shutters to the right. The parked car obscures the approach and the measured ridge is uncertain.",
+        "registration": {
+          "x": -8532.21,
+          "z": 2506.04,
+          "yaw": 2.8923683,
+          "recordedX": -8530.22,
+          "recordedZ": 2513.84,
+          "source": "356803075668fba4ece5406b6dd02344436ff535bf03d850dbadc24b2cb6e451"
+        }
+      }
+    },
+    {
+      "id": "0107876",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "c97fb70f229a034cb75e11b6cf6401275e4b1bb403b6a70dbb9f39fed04261c7",
+      "date": "2016-09-13",
+      "photo": "891499763ba17db51d070e9a1ca303a0089ff2a7ab2672a484474ff6c37f65ec",
+      "model": "6c7c0cb245e4aa13a90819c55e2bbbbe124c068f7bccd9fb21b63acd3fd548e0",
+      "yaw": 3.2668692,
+      "note": "The game placed the bright red bay and green wall on the neighbor while this parcel carried a square tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "45cbbfcba4e63e2bc01dd6dd59ea4011d40407cd7d60313a47e46d03f2bdb64d",
+        "note": "The timber door and red projection now line up with the upper band of windows. The upper floor steps back at two depths.",
+        "registration": {
+          "x": -8532.31,
+          "z": 2520.05,
+          "yaw": 3.2668692,
+          "recordedX": -8530.15,
+          "recordedZ": 2525.2,
+          "source": "c97fb70f229a034cb75e11b6cf6401275e4b1bb403b6a70dbb9f39fed04261c7",
+          "photoYaw": 3.1348692
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "45cbbfcba4e63e2bc01dd6dd59ea4011d40407cd7d60313a47e46d03f2bdb64d",
+          "use": "Residential DAGid_118099_20261208 identifies the green house between the tile-trimmed peak and cream horizontal siding.",
+          "roof": "Two street levels with a flat red projecting parapet and a recessed third level. Laser profiles rise first behind the left room and then behind the right to 42.8 m.",
+          "doors": "A timber paneled garage occupies the left opening beneath the red projection. A separate dark grille stands below the small right window.",
+          "windows": "The large divided and barred picture window has a deep red surround, with a smaller pale light in the green wall and a strip of windows above.",
+          "access": "The two red paved strips reached the garage and the gate at 33.57 and 33.56 m. Both returns finished within four centimetres."
+        }
+      }
+    },
+    {
+      "id": "0085440",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "9de8447b21653651ea4fe42acb8d61c82120a54838e42f76603e384f7d6cf777",
+      "date": "2016-09-13",
+      "photo": "4ba026871ec9e7a53acd65dde2a557cf7b3bfcb786c89e71a2333c3640756780",
+      "model": "ce115f35941f1ba89e8c9481ace71a7912ed42b380126dddf132c6d3dada03f8",
+      "yaw": 3.311149,
+      "note": "A dark three-story building occupied the two-level cream sided house next to the green addition.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "ee5da77587052a02ca4d00d8998ff098f805c5a76de15e7f94cc8b8976087291",
+        "note": "The low hipped room and green grid garage have replaced the misplaced upper story.",
+        "registration": {
+          "x": -8533.07,
+          "z": 2528.47,
+          "yaw": 3.311149,
+          "recordedX": -8530.55,
+          "recordedZ": 2536,
+          "source": "9de8447b21653651ea4fe42acb8d61c82120a54838e42f76603e384f7d6cf777"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "ee5da77587052a02ca4d00d8998ff098f805c5a76de15e7f94cc8b8976087291",
+          "use": "Residential DAGid_118100_20261208 identifies the pale boarded house immediately south of the green one.",
+          "roof": "Two levels with a small projecting hip above the garage and lower slope covering the right-hand room near 39.13 m at the eave.",
+          "doors": "The green paneled garage sits on the left of a rounded dark gate. The narrow planting strip is between the two approaches.",
+          "windows": "Horizontal boards run behind the tall dark divided left window and smaller right light, with contrasting dark trim.",
+          "access": "The garage and gate were reached at 33.54 and 33.56 m. Both routes came back within four centimetres."
+        }
+      }
+    },
+    {
+      "id": "0109457",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "9de8447b21653651ea4fe42acb8d61c82120a54838e42f76603e384f7d6cf777",
+      "date": "2016-09-13",
+      "photo": "65cd6f3e6bc832cb58200548383c4891ad3dd147f7c23c5e46efafb1e93883fa",
+      "model": "c753033a955c554dd5f574f8d15c9851221f425c60a37f2f071f5183adeca503",
+      "yaw": 2.8585656,
+      "note": "The game used a bright red picture window from farther up the street.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "86b8366fc1022ff515f90d749dcc1f2c63a8aae69870eda23dcefc23a5239afe",
+        "note": "The pale gallery now spans a gray garage and rounded gate. A dark car hides the lower garage.",
+        "registration": {
+          "x": -8533.07,
+          "z": 2528.47,
+          "yaw": 2.8585656,
+          "recordedX": -8530.55,
+          "recordedZ": 2536,
+          "source": "9de8447b21653651ea4fe42acb8d61c82120a54838e42f76603e384f7d6cf777"
+        }
+      }
+    },
+    {
+      "id": "0114897",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "28b27f8cf69e3703aaeb40d734d3ac027bb04dc547552223a2ac1e824c4a448b",
+      "date": "2016-09-13",
+      "photo": "6e1fd7c2a42c416f96a83a3f7490d7aca9b3c0623f57a3af9954468acbce1d91",
+      "model": "131db026e952495d87fbc2e48dd992cceac4304339075394d1dd289f450d8fb4",
+      "yaw": -2.6442502,
+      "note": "A dark grid of windows omitted the projecting pink gable and balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "aa3fb159ee5c8ca18d8184ffc3f2c181e4e39f7711c9375bbeda289bc9bfd8ca",
+        "note": "The vent, cross slope and long ledge now face the correct driveway and arch.",
+        "registration": {
+          "x": -8534.98,
+          "z": 2549.51,
+          "yaw": -2.6442502,
+          "recordedX": -8532.82,
+          "recordedZ": 2556.51,
+          "source": "28b27f8cf69e3703aaeb40d734d3ac027bb04dc547552223a2ac1e824c4a448b"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "aa3fb159ee5c8ca18d8184ffc3f2c181e4e39f7711c9375bbeda289bc9bfd8ca",
+          "use": "Residential DAGid_118102_20261208 is the pink house next to the gray gallery.",
+          "roof": "Two floors beneath a circular-vented pink gable over the left and lower cross slope over the right. The peak is near 40.59 m.",
+          "doors": "A pale garage with dark top lights sits beneath the balcony, next to a narrower arched security grille.",
+          "windows": "A dark tall light is behind the pale balcony and a shorter window is set back to the right on the pink wall.",
+          "access": "Separate left drive and right walkway reached 33.51 m. The player reversed both paths to within a centimetre."
+        }
+      }
+    },
+    {
+      "id": "0093373",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "28b27f8cf69e3703aaeb40d734d3ac027bb04dc547552223a2ac1e824c4a448b",
+      "date": "2016-09-13",
+      "photo": "32f634ca63959bfe0a59ab3a3e3437bec9d479de5496a82806b0243ec797622d",
+      "model": "58fd3733f60bd20407f8399e5d4bc1e6f99cf805cb32cc583f3c45ab3cdb185b",
+      "yaw": -3.5011682,
+      "note": "The corner gallery texture had shifted one house north onto this cream front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "89a826a1b42c214e5de8eec67e949ec5fee33a6245b8b4807c0d2c5f2cd8eea1",
+        "note": "The right gable now has vents over a wide three-light window and white garage. Street trees hide most of the result at this camera.",
+        "registration": {
+          "x": -8534.98,
+          "z": 2549.51,
+          "yaw": -3.5011682,
+          "recordedX": -8532.82,
+          "recordedZ": 2556.51,
+          "source": "28b27f8cf69e3703aaeb40d734d3ac027bb04dc547552223a2ac1e824c4a448b"
+        }
+      }
+    },
+    {
+      "id": "0110296",
+      "segment": "1913000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "ef78960077c95fa70050ba8729f5cfd05222e5f03bb4d447ed124cf3f91110dd",
+      "date": "2016-09-13",
+      "photo": "7fe3aa2bfb06ebe09aec2fd62fd8cf1df2438c34d0638d615848af07604214f7",
+      "model": "9c3c3cff14c988e9917b3e5f8722adbfabe617866367f13638aa67202efe5975",
+      "yaw": -2.6325875,
+      "note": "The straight cap missed the left hip as well as the narrow right window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "643897f4569f817d16d6d9bfa7048b90983346af10015a59866d31b8e0894aaf",
+        "note": "A taller hip stands over the left bay beside the arched gate. Both the red SUV and the game trees obscure the garage.",
+        "registration": {
+          "x": -8535.64,
+          "z": 2557.32,
+          "yaw": -2.6325875,
+          "recordedX": -8534.66,
+          "recordedZ": 2565.94,
+          "source": "ef78960077c95fa70050ba8729f5cfd05222e5f03bb4d447ed124cf3f91110dd",
+          "photoYaw": -2.5275875
+        }
+      }
+    },
+    {
+      "id": "0111552",
+      "segment": "8222000",
+      "angle": 4,
+      "baseline": "1dc1f6e9bb2225e71809e7fcf385257cc17f3750",
+      "source": "9bd2f8ab38d7dff564c0a397083ccfdd9a73cf286188be42909e149f4483133c",
+      "date": "2016-09-13",
+      "photo": "8afb236d75b025557eadbe1d04b8c503f599d88ad44757729dcdea30a58e64a5",
+      "model": "8a2455e354b786d2662db82a442b7f1b03bfc00fe7d9755ae25f51a5836e0dde",
+      "yaw": -2.8780607,
+      "note": "A six-window brown wall occupied the corner and its distinctive crossed gallery appeared on the neighboring house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "kirkham-avenue-west",
+        "model": "9e83175d58250ea3442af36cf9e4ec99c5bee68493622feb7b0993d6f0a406a8",
+        "note": "The gray corner now has a full-width white crossed gallery above a small barred window and right garage. The pedestrian entrance cannot be located from this view.",
+        "registration": {
+          "x": -8539.13,
+          "z": 2567.89,
+          "yaw": -2.8780607,
+          "recordedX": -8536.69,
+          "recordedZ": 2574.61,
+          "source": "9bd2f8ab38d7dff564c0a397083ccfdd9a73cf286188be42909e149f4483133c"
+        }
+      }
     }
   ]
 }
