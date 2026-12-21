@@ -103005,7 +103005,29 @@
       "photo": "dcfc4d672e344ebc0c7f584d759ca59f3419cbadf474ecae6562e42994c4d9d1",
       "model": "201c9d0d91f5754cf5725875bde0c278bb986c565686e76784fc71a59d72426e",
       "finding": "mismatch",
-      "note": "The opposite corner has a pale projecting window bay, a small gable and a wide garage facing the crossing. The corner beyond the crossing in game is flat with repeated windows."
+      "note": "The opposite corner has a pale projecting window bay, a small gable and a wide garage facing the crossing. The corner beyond the crossing in game is flat with repeated windows.",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "9c3e1209e869b5ae173cc320bbdc941f58c6cae5b6309a3017ea54ed025ce8f1",
+        "note": "The corner glass now turns toward Santiago beneath the light roof band. The corner shrub obscures the recess.",
+        "registration": {
+          "x": -8671.28,
+          "z": 4023.28,
+          "yaw": -2.6442999,
+          "recordedX": -8668.28,
+          "recordedZ": 4019.79,
+          "source": "37730c6fe54b5acec1b14e5bc0ebe74b91bd2394f89660e8c77b50c5386c449d"
+        },
+        "alignedBaseline": {
+          "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+          "source": "37730c6fe54b5acec1b14e5bc0ebe74b91bd2394f89660e8c77b50c5386c449d",
+          "date": "2016-04-30",
+          "photo": "66aa7944e0d9651641fb6bc9c1a1d0e440af1749e6f119c0cf9a5256812ca950",
+          "model": "c241d5cb04e0360015dee8e9273deaae5341e62dacb7432d036fe5e3c7a4343f",
+          "yaw": -2.6442999,
+          "note": "The end building lacked its turning bay, left walk and dark horizontal parking grille."
+        }
+      }
     },
     {
       "id": "0051466",
@@ -322456,6 +322478,670 @@
           "recordedX": -8685.02,
           "recordedZ": 4001.94,
           "source": "0c21645e5afb364fe97079d3da8e3b6da30040086545f289915575a3bd906ab9"
+        }
+      }
+    },
+    {
+      "id": "0118557",
+      "segment": "11075000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "108bbedb61e3be13e6931960458ab5c243c908efe32f6206e3e3748b47835d5b",
+      "date": "2016-09-13",
+      "photo": "d346fcc28e5d6003e5f5d3c6b4c4495a1b4a0617aceecbda9f38c0040bdcdfe8",
+      "model": "3b1a43f13cded456a06b7074006dfa5404a4e4877f0040ced0eee5f2f66922bd",
+      "yaw": 2.4214329,
+      "note": "The dark gridded end building had neither the pale Rivera return nor the narrow garage.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "604a6ca332fe28b2307c959d56f905d70387f98922b1394c5f7b3bac4ece06a2",
+        "note": "The light flat parapet now wraps onto Rivera with separate upper lights. Camera displacement limits confidence.",
+        "registration": {
+          "x": -8663.47,
+          "z": 3815.35,
+          "yaw": 2.4214329,
+          "recordedX": -8675.78,
+          "recordedZ": 3913.38,
+          "source": "108bbedb61e3be13e6931960458ab5c243c908efe32f6206e3e3748b47835d5b",
+          "photoYaw": -0.5511598
+        }
+      }
+    },
+    {
+      "id": "0114631",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "108bbedb61e3be13e6931960458ab5c243c908efe32f6206e3e3748b47835d5b",
+      "date": "2016-09-13",
+      "photo": "855c1779b57c0bd53f962f8fc58de786b5fee131b8795a3520248f7ee4a5b45c",
+      "model": "4ebf2f56898b1a106d34276fc87651253e88e7e95b198078fcff6ad3e13b6d50",
+      "yaw": 2.2483803,
+      "note": "Brown square window bays replaced the pale balcony beside the corner.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "77097220e2bc9c20a43eb9becc1578c8d3a77b717f9a3889571e6d5973669a76",
+        "note": "A pale frontage and shallow rail follow the end house. The view is oblique and the camera location unreliable.",
+        "registration": {
+          "x": -8663.47,
+          "z": 3815.35,
+          "yaw": 2.2483803,
+          "recordedX": -8675.78,
+          "recordedZ": 3913.38,
+          "source": "108bbedb61e3be13e6931960458ab5c243c908efe32f6206e3e3748b47835d5b",
+          "photoYaw": -0.7242124
+        }
+      }
+    },
+    {
+      "id": "0117299",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "108bbedb61e3be13e6931960458ab5c243c908efe32f6206e3e3748b47835d5b",
+      "date": "2016-09-13",
+      "photo": "4661c5b80177f8364d5a2b40e5018abf050e4ed3d3006d723e6e8d13e360e21f",
+      "model": "7097cd89aa5d1e7218e67acc68acf6f1d10394ea1c59ac3dfaba2c95c4972ce3",
+      "yaw": 2.1419497,
+      "note": "The tan balcony front and driveway looked like another flat brown unit.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "2785d0f73e1e551f56c998aada1d9ef9fee705955a35c7e81ba6d53d9fecf4f5",
+        "note": "A warm flat parapet and upper guard now sit behind the first two houses. The side-on view and camera shift limit certainty.",
+        "registration": {
+          "x": -8663.47,
+          "z": 3815.35,
+          "yaw": 2.1419497,
+          "recordedX": -8675.78,
+          "recordedZ": 3913.38,
+          "source": "108bbedb61e3be13e6931960458ab5c243c908efe32f6206e3e3748b47835d5b",
+          "photoYaw": -0.830643
+        }
+      }
+    },
+    {
+      "id": "0122028",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "a6448f97975dddfb8f4f2c5d16f9c9c2aa417d9eb0fa40cd8d40500be445d345",
+      "date": "2016-09-13",
+      "photo": "ff73228dad27c0e731408b63c0809101bf136e0ed977917ac5e6b1e2aa617819",
+      "model": "4c4e136507c37dbbee97aca8edcba7c382d86bfab4c3d5c05b5e471d06d7affc",
+      "yaw": 3.8542946,
+      "note": "The pink gable and small balcony were missing behind a green box.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "b979fe17dd361fce759b9e1ac930f5f8fc842e3a79b7b104c8ffdd9a1587d1dc",
+        "note": "The balcony now stands over the garage beside a separate peak. The view is cropped with a substantial camera shift.",
+        "registration": {
+          "x": -8673.63,
+          "z": 3867.18,
+          "yaw": 3.8542946,
+          "recordedX": -8663.44,
+          "recordedZ": 3823.57,
+          "source": "a6448f97975dddfb8f4f2c5d16f9c9c2aa417d9eb0fa40cd8d40500be445d345",
+          "photoYaw": 3.6432946
+        }
+      }
+    },
+    {
+      "id": "0135905",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "a6448f97975dddfb8f4f2c5d16f9c9c2aa417d9eb0fa40cd8d40500be445d345",
+      "date": "2016-09-13",
+      "photo": "6f1ddda05240b3e94b796ef1cda674f8a9443111c5655e092226552ab1e2b954",
+      "model": "e008e0355f315809285edb8bf816b569ba22802d952a238f7a0695ef8f122af0",
+      "yaw": 3.4972786,
+      "note": "The game showed a flush low white garage and red door under a flat roof.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "0ef53f4d89dd38d041e344c77825e476e2fb71214de619fa3b83bd5b2c2b742b",
+        "note": "The shuttered right gable, chimney and raised band above the parking door follow the photo. The camera displacement still exceeds the threshold.",
+        "registration": {
+          "x": -8673.63,
+          "z": 3867.18,
+          "yaw": 3.4972786,
+          "recordedX": -8663.44,
+          "recordedZ": 3823.57,
+          "source": "a6448f97975dddfb8f4f2c5d16f9c9c2aa417d9eb0fa40cd8d40500be445d345",
+          "photoYaw": 3.2862786
+        }
+      }
+    },
+    {
+      "id": "0102077",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "a6448f97975dddfb8f4f2c5d16f9c9c2aa417d9eb0fa40cd8d40500be445d345",
+      "date": "2016-09-13",
+      "photo": "9d036a6657398376dbaba679e3313cc51ffc663e93bed8adbbc32e66e872ebd5",
+      "model": "b79dcf92780cf03206755dc2439452174b14fb5127711e2f7b8c6069c1939e6b",
+      "yaw": 2.9472394,
+      "note": "The blue raised room and gridded garage were another dark green rectangle.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "9d4ec5a47c0640e0a499eb37aa0bfe51a5b21dc498510b8e0ae58b2020978715",
+        "note": "The paired fins frame a single opening over the right gate. The camera warning remains.",
+        "registration": {
+          "x": -8673.63,
+          "z": 3867.18,
+          "yaw": 2.9472394,
+          "recordedX": -8663.44,
+          "recordedZ": 3823.57,
+          "source": "a6448f97975dddfb8f4f2c5d16f9c9c2aa417d9eb0fa40cd8d40500be445d345",
+          "photoYaw": 2.7362394
+        }
+      }
+    },
+    {
+      "id": "0138241",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "674f558b0f851ea67100715809693a5b8dd694d499d6f3723110035e98853c70",
+      "date": "2016-09-13",
+      "photo": "d0b00fe6fa4607e8f7301e01687e3e805341f23f2486952e8276d72cecc238e9",
+      "model": "146e38791d490f0acd80e7ea8ec26b73962397a5d21af46ff9b395a07971fb07",
+      "yaw": 3.0167621,
+      "note": "The house had identical brown windows, no ground-level grille and no hip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "bf831619d28eadd912bc51d5ac4fcd2f843c2b51a3ae90156b2562d3dd3f2af5",
+        "note": "The right pair now has brown shutters over the grille. A grid with four diamond lights faces the left driveway.",
+        "registration": {
+          "x": -8674.72,
+          "z": 3875.58,
+          "yaw": 3.0167621,
+          "recordedX": -8662.29,
+          "recordedZ": 3838.38,
+          "source": "674f558b0f851ea67100715809693a5b8dd694d499d6f3723110035e98853c70",
+          "photoYaw": 2.7967621
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "bf831619d28eadd912bc51d5ac4fcd2f843c2b51a3ae90156b2562d3dd3f2af5",
+          "use": "Residential DAGid_129416_20261208 is the tan shuttered home between peach and pale blue.",
+          "roof": "Two shallow hips rise to the stack between the upper rooms over one parking floor.",
+          "doors": "A metal gate under the right bay sits next to the diamond lights in the brown garage grid.",
+          "windows": "The two upper lights differ in size and only the right one carries brown shutters.",
+          "access": "The paths pass either side of the planting strip. The gate and garage approaches both reached their stops."
+        }
+      }
+    },
+    {
+      "id": "0132696",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "315d586bd13b3fe839fc9e2d4e052b582b8ba3c462ecc2f3ac348ba0c784c110",
+      "date": "2016-09-13",
+      "photo": "52af960d56f58f6ee661a8e4edf2d548cea7c383bd511f5d0c411524589ce1a3",
+      "model": "3776c157b70260aa6e4d335e11ead93670a443eb1b41dd907afe244252a1756b",
+      "yaw": 3.6633295,
+      "note": "The model lost the offset roof cap and planted divide beside the pale driveway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "c211ed7ee28cac044400f5766730eb9273c7ffe756922057b100c6889d475a2a",
+        "note": "The stepped parapet and separate planting strip now lead to the shaded doorway on the right.",
+        "registration": {
+          "x": -8677.09,
+          "z": 3892.65,
+          "yaw": 3.6633295,
+          "recordedX": -8662.22,
+          "recordedZ": 3869.75,
+          "source": "315d586bd13b3fe839fc9e2d4e052b582b8ba3c462ecc2f3ac348ba0c784c110",
+          "photoYaw": 3.4753295
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "c211ed7ee28cac044400f5766730eb9273c7ffe756922057b100c6889d475a2a",
+          "use": "Residential DAGid_129417_20261208 corresponds to the peach home between two shuttered neighbors.",
+          "roof": "The right parapet rises above a shorter flat left wing over the garage level.",
+          "doors": "The pale left parking door sits beside a separate shaded pedestrian entrance under the projection.",
+          "windows": "A small right light and larger left window interrupt the peach wall above the two openings.",
+          "access": "The planted divider leads up from the sidewalk. The walker passed between the shrubs into the 66 cm recess and returned."
+        }
+      }
+    },
+    {
+      "id": "0141352",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "315d586bd13b3fe839fc9e2d4e052b582b8ba3c462ecc2f3ac348ba0c784c110",
+      "date": "2016-09-13",
+      "photo": "47c7ab3fd61e7f2e7363479cd0d8819ccd5f177abda75ccd2c5ced9af0e908d3",
+      "model": "0f1275c542769912478c4515ed699c5ac8b386e7f3c36991ef6d0b084ba7c44e",
+      "yaw": 3.1183787,
+      "note": "The flat brown house lacked a garage and the lower sloped roof on the left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "99646a398fc5c7a5a77ab1365c1d55a2d70ad8a9aae755bafd5b5de0f1fa24d0",
+        "note": "The gray garage and hip now adjoin a higher projecting shuttered room with a dark door below.",
+        "registration": {
+          "x": -8677.09,
+          "z": 3892.65,
+          "yaw": 3.1183787,
+          "recordedX": -8662.22,
+          "recordedZ": 3869.75,
+          "source": "315d586bd13b3fe839fc9e2d4e052b582b8ba3c462ecc2f3ac348ba0c784c110",
+          "photoYaw": 2.9303787
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "99646a398fc5c7a5a77ab1365c1d55a2d70ad8a9aae755bafd5b5de0f1fa24d0",
+          "use": "Residential DAGid_129418_20261208 matches the cool gray house next to the fluted pale facade.",
+          "roof": "A stack divides the short hip from a higher parapet above the right bay and parking floor.",
+          "doors": "The left door is solid gray and the dark right entry sits back below a pair of shutters.",
+          "windows": "A larger divided left window contrasts with the two narrow panes between muted green shutters.",
+          "access": "The walk and left driveway crossed the forecourt and returned separately. The entrance stops behind the projecting wall."
+        }
+      }
+    },
+    {
+      "id": "0136884",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "db568395469bda15a1cdb28c7620da377f0bc0a9149a5f0dccc0c9e7c2c3199a",
+      "date": "2016-09-13",
+      "photo": "61a1aaf6f8d1d4f2cc6714b82b49142e7ac3fd3f21a1b6189b0d4c5ca4e60352",
+      "model": "9dda714341d6addc4dcda8cf6dc6ff841921eb6a63c3127faef9d1a0b610fb24",
+      "yaw": -3.182058,
+      "note": "The flat facade lacked both the fluting at right and the dark top lights of the left garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "43333b77e8eb350f7870508587722d81999efbe04f3480ec62b5e68a03bd7554",
+        "note": "The white ribs and gate now stand clear of the garage. A car still covers much of the drive.",
+        "registration": {
+          "x": -8678.91,
+          "z": 3899.83,
+          "yaw": -3.182058,
+          "recordedX": -8663.45,
+          "recordedZ": 3885.15,
+          "source": "db568395469bda15a1cdb28c7620da377f0bc0a9149a5f0dccc0c9e7c2c3199a",
+          "photoYaw": -3.297058
+        }
+      }
+    },
+    {
+      "id": "0137461",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "4754d381b491984ad47552a3b54c8bed895de9d69eb2e8e1d9d81614bc05c54a",
+      "date": "2016-09-13",
+      "photo": "c6b10ea3969578f70ced04d1ce69d29fe4b8d1a69cf7ba0b34dd6cc27158cfcf",
+      "model": "3e3a891abcafbcc65414bf1af87acbfb92c3aa73909eb566279b2f88966a76e3",
+      "yaw": -3.1365744,
+      "note": "The dark plain rectangle omitted the triangular roof and the entry recess below it.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "5eb7d2cccb56eb275ecc512efd8b7bf36890d129e04d4ac54c99c00d7e494af7",
+        "note": "The cream front projects beside a low hip over the garage. Vehicles block the garage base and walk.",
+        "registration": {
+          "x": -8680.11,
+          "z": 3907.85,
+          "yaw": -3.1365744,
+          "recordedX": -8665.04,
+          "recordedZ": 3900.1,
+          "source": "4754d381b491984ad47552a3b54c8bed895de9d69eb2e8e1d9d81614bc05c54a",
+          "photoYaw": -3.2355744
+        }
+      }
+    },
+    {
+      "id": "0134223",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "63d11e0ea99433077f559deb2a08dac0ebd2d11cf968bc7958f6f0272a2357eb",
+      "date": "2016-09-13",
+      "photo": "e27987a3342ad054499e76fcc31757e6e5c52c7d54dbd146fd81d5a6f31b6a99",
+      "model": "51d0c4d13b61542cdc5e246d1f1f5b6efe32aeaa4ec0d0ac830e69f23948c266",
+      "yaw": 3.1768337,
+      "note": "The lilac house was drawn as a plain cream box with no driveway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "9b984ba05d91b4ce9825f64c14d11843873abdbaa181e13006195712b82d1672",
+        "note": "The wine-colored window shutters now repeat the garage grid and the entry is recessed under the shelf. A passing vehicle covers part of the apron.",
+        "registration": {
+          "x": -8680.92,
+          "z": 3915.8,
+          "yaw": 3.1768337,
+          "recordedX": -8666.15,
+          "recordedZ": 3914.92,
+          "source": "63d11e0ea99433077f559deb2a08dac0ebd2d11cf968bc7958f6f0272a2357eb",
+          "photoYaw": 3.0868337
+        }
+      }
+    },
+    {
+      "id": "0121809",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "db0b6aab95e0b7f43eab2e7649e1f3263964b4d8ff801a849de7f68e87c1b126",
+      "date": "2016-09-13",
+      "photo": "57d9d7dacf3ad67cef0f24c2864d29c91c6a8ca45f64a11d635115532fd955ea",
+      "model": "6a15e258a064b254f8a14fcfa0bf80728dfc20c9b09fd7c43e2e4ec915d84e1e",
+      "yaw": 3.2546589,
+      "note": "A green square block missed the pink gable above the garage and the broad driveway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "5d11f01dcecb1176855b13f04cbdf5720ddd849569158e4725bf53559cefd538",
+        "note": "The entry is left of the pale garage. White shutters and the vent in the gable now distinguish this house.",
+        "registration": {
+          "x": -8681.0,
+          "z": 3924.39,
+          "yaw": 3.2546589,
+          "recordedX": -8666.59,
+          "recordedZ": 3929.21,
+          "source": "db0b6aab95e0b7f43eab2e7649e1f3263964b4d8ff801a849de7f68e87c1b126",
+          "photoYaw": 3.1246589
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5d11f01dcecb1176855b13f04cbdf5720ddd849569158e4725bf53559cefd538",
+          "use": "Residential DAGid_129422_20261208 marks the salmon gable between the olive and lilac houses.",
+          "roof": "The vented right gable rises above a low pitched wing and two full levels at the sidewalk.",
+          "doors": "A dark left recess with a side light and a pale right garage with top glazing match the change in door order.",
+          "windows": "White shutters surround the right window below the vent. The left window sits flush with the warm wall.",
+          "access": "The wide approach is clear from the sidewalk to the garage and on through the short recess at the left."
+        }
+      }
+    },
+    {
+      "id": "0118357",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "6a31a42d4e808657ef23cf46037b1788f620af31402cffca044b809610b900aa",
+      "date": "2016-09-13",
+      "photo": "fde95549709f3d847c203ccc9eb68191eeaefcae81de7578052693805753ab62",
+      "model": "c05c4e1183e94886f41f8cad47d9fa15abc7860f9743dadb38fef16d495589be",
+      "yaw": 3.1620677,
+      "note": "A flat square brown wall replaced the olive frontage with its grille, hedge and pale shutters.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "7fc2beb136f694e515727c2d1b811538dd6084fdb6a54de6476497a5de0e3e39",
+        "note": "The shallow tiled hips now cap an olive front. A small barred opening sits to the left of the metal gate.",
+        "registration": {
+          "x": -8681.27,
+          "z": 3930.72,
+          "yaw": 3.1620677,
+          "recordedX": -8666.92,
+          "recordedZ": 3943.13,
+          "source": "6a31a42d4e808657ef23cf46037b1788f620af31402cffca044b809610b900aa",
+          "photoYaw": 3.1300677
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "7fc2beb136f694e515727c2d1b811538dd6084fdb6a54de6476497a5de0e3e39",
+          "use": "Residential DAGid_129423_20261208 is the olive house flanked by two gabled neighbors.",
+          "roof": "Low tiled hips rise to different heights over two upper rooms with parking below.",
+          "doors": "A barred light and separate grille face the left path. The garage under the projection has pale solid panels.",
+          "windows": "Light shutters frame the wider upper window over the drive beside the smaller paired left panes.",
+          "access": "The planting pockets leave separate routes to the gate and right garage. Both cleared the front wall on return."
+        }
+      }
+    },
+    {
+      "id": "0119242",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "be3468bdd2ba0f3f474a89201e9d8ef86e5a2586544309fa0a0295bcebebfaee",
+      "date": "2016-09-13",
+      "photo": "2ce9a88ceaad6c9fe8e6f5fb8f160e045d097a509ffe8d90fd6a2e66417130b5",
+      "model": "f9784d83d1c76a4f9b1c0ffbdaaddbac9b567df10fc07f00e2cac1526416920c",
+      "yaw": -3.155493,
+      "note": "The flat-fronted house had no blue gable, side light or white door on the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "9db5e7bfcd5c0eecbe5a1c242df4c2f0f581aa855b6a5ae329b448abc7950d28",
+        "note": "The blue peaked room stands above the parking door beside a recessed entrance and small side light. The land use record is unknown, so the residential use remains unconfirmed.",
+        "registration": {
+          "x": -8681.85,
+          "z": 3937.85,
+          "yaw": -3.155493,
+          "recordedX": -8667.74,
+          "recordedZ": 3956.93,
+          "source": "be3468bdd2ba0f3f474a89201e9d8ef86e5a2586544309fa0a0295bcebebfaee",
+          "photoYaw": -3.138493
+        }
+      }
+    },
+    {
+      "id": "0118662",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "7b5e76109771b448e6d13c56e587f1a43e67a9c63330a148974dbdc38687f70c",
+      "date": "2016-09-13",
+      "photo": "59de4f08e9f128db194abfe223ee654e4d92da399994e9bb5c4387dd6e01b74f",
+      "model": "2a0798601176e51b930ace90a26cf3ca2b1f3b6b365a0eec63ef724370fc59a0",
+      "yaw": -3.1523792,
+      "note": "A dark unbroken facade obscured the yellow house with its red pitched roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "cbc84c9d4ed4a248a1832f9cbc6d7ca1c79f752b1c9f540b82a8501aa683517a",
+        "note": "The stepped hips, two barred openings and pale garage now follow the street photograph. A parked car hides the base of the gate.",
+        "registration": {
+          "x": -8682.54,
+          "z": 3945.58,
+          "yaw": -3.1523792,
+          "recordedX": -8669.39,
+          "recordedZ": 3971.12,
+          "source": "7b5e76109771b448e6d13c56e587f1a43e67a9c63330a148974dbdc38687f70c",
+          "photoYaw": -3.1113792
+        }
+      }
+    },
+    {
+      "id": "0122033",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "26b09088252ca6dc449d83dd4152c41aee5b5f1055d7c95ea42724d59be2f8f0",
+      "date": "2016-09-13",
+      "photo": "e82a3028e71c640da8d8401b3859750787e0e6be311f31c1fe0cd96a1a2d4ffb",
+      "model": "6bf315115a03b39a016ae53aefe0bb7b4f528758536e3305c7c8233ba333443a",
+      "yaw": -3.1723237,
+      "note": "The dark repeated front lacked the pale pink stepped parapet and centered stack.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "7b4db2b0f655c3f89a9e0b2a4489ff44f165fb1825ce5f866c9cb0be2cfe7d1d",
+        "note": "The projecting right window and garage have matching light trim beside a separate gate. The foreground car masks part of the walk.",
+        "registration": {
+          "x": -8683.15,
+          "z": 3952.85,
+          "yaw": -3.1723237,
+          "recordedX": -8671.62,
+          "recordedZ": 3984.89,
+          "source": "26b09088252ca6dc449d83dd4152c41aee5b5f1055d7c95ea42724d59be2f8f0",
+          "photoYaw": -3.0903237
+        }
+      }
+    },
+    {
+      "id": "0118836",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "f2c115eb36fb87412636cd2decb04e90a03e2cbbeb9ea5900d860d2f89eb62a5",
+      "date": "2016-09-13",
+      "photo": "e03797e8a3c6b5cf71f30232c4f72f645fec7d9d38693d95eadef187ee06057d",
+      "model": "5b7aea19d4c3910bdca9a93ffd30cd1f6b2d297fc9163d891cd73d7a0c8d2466",
+      "yaw": -3.1492406,
+      "note": "Three full floors rose directly from the sidewalk in place of the low front gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "59a5910b49f984c49624277d06baabdd9c88af61fb768a94653cb019c90399bb",
+        "note": "The third floor is set back behind the two-story front and the blue grid door. Parked cars hide the bottom of the approach.",
+        "registration": {
+          "x": -8684.16,
+          "z": 3960.81,
+          "yaw": -3.1492406,
+          "recordedX": -8674.29,
+          "recordedZ": 3998.88,
+          "source": "f2c115eb36fb87412636cd2decb04e90a03e2cbbeb9ea5900d860d2f89eb62a5",
+          "photoYaw": -3.0602406
+        }
+      }
+    },
+    {
+      "id": "0118332",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "9cb735786a230804aa6562e5ae16a744722aad5927a73c77b613b5737b1aeff1",
+      "date": "2016-09-13",
+      "photo": "70538c0038f7fd144fc43fde7c6992c7dcfd6f909aa7a1bcce5fdc8851eab619",
+      "model": "806efb8b8f846d4083c49a2df5bc84a3421dcd03969afb55a47958a7df8ac446",
+      "yaw": -3.150418,
+      "note": "The plain rectangle had a red door where the left recessed entry belongs.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "f4012fd43730340c62947d9d044b5b7b8f867b501ffa8345d2fa8c99289c8f46",
+        "note": "The brown garage and shuttered upper room now sit under a hipped cap. A car covers the garage and the camera location is uncertain.",
+        "registration": {
+          "x": -8685.05,
+          "z": 3968.32,
+          "yaw": -3.150418,
+          "recordedX": -8677.28,
+          "recordedZ": 4013.14,
+          "source": "9cb735786a230804aa6562e5ae16a744722aad5927a73c77b613b5737b1aeff1",
+          "photoYaw": -3.018418
+        }
+      }
+    },
+    {
+      "id": "0143500",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "410c547f3813af0151ff7baa45fed948011c3e2f58fc6343157a377d77402c79",
+      "date": "2016-09-13",
+      "photo": "44fabf5ce095e0e4f7a4c2ae4a4fcb9143c0b6a632bb6acf20e0d002a5b767e0",
+      "model": "2604acba7d61180b70c3a588e46bf24df7c35eaa4411aca953fde5fdb77d04a7",
+      "yaw": -2.9839616,
+      "note": "The white frontage and shallow right guard were missing from the brown house.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "33439bed9c8b5e8ef895fc3085bc0964a83a79ae53ec1755e8ef8b3d6f28162c",
+        "note": "The white projecting room now sits over the left gate beside the parking door. The camera offset is unresolved.",
+        "registration": {
+          "x": -8686.03,
+          "z": 3979.13,
+          "yaw": -2.9839616,
+          "recordedX": -8680.55,
+          "recordedZ": 4027.58,
+          "source": "410c547f3813af0151ff7baa45fed948011c3e2f58fc6343157a377d77402c79"
+        }
+      }
+    },
+    {
+      "id": "0148092",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "410c547f3813af0151ff7baa45fed948011c3e2f58fc6343157a377d77402c79",
+      "date": "2016-09-13",
+      "photo": "61246711bd6ec6e3b7fb0377f9eb48c8099fb9eaa39fe4f8ed61302149c1bed8",
+      "model": "b13dab5b607f6d981bbd6ac4fd8b55523502e0dc9fc30a7319787ebfa566f905",
+      "yaw": -3.4929259,
+      "note": "The peach and burgundy gable house had a dark flat elevation.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "c9671858189f20c1512d2a181bf1eefa06ad67c87910c4967c91fa0f081632c2",
+        "note": "The red gable braces and matching garage grid now adjoin the white house. The location warning remains.",
+        "registration": {
+          "x": -8686.03,
+          "z": 3979.13,
+          "yaw": -3.4929259,
+          "recordedX": -8680.55,
+          "recordedZ": 4027.58,
+          "source": "410c547f3813af0151ff7baa45fed948011c3e2f58fc6343157a377d77402c79"
+        }
+      }
+    },
+    {
+      "id": "0150261",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "42d04783a3bce7f5eb9d35c9fa56de0bf63499f7fb403db8099f39405ce4f1dc",
+      "date": "2016-09-13",
+      "photo": "3de917927bbeaa846a23101b2f959b60c4f8aa0bcf4355bcffb031747fa67fe7",
+      "model": "ad44febf0fee2b92688e5de8c61f61848845362a8ac3ccfb213474650d87ad27",
+      "yaw": -2.0792803,
+      "note": "A dark square box stood in place of the light green gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "5375818bf23801021594b4f85e2f59086c2ff843c9355a0497d651c6a0cffb9a",
+        "note": "The sloped roof and recessed entrance continue the row behind the tan gable. The distant view does not resolve the gate.",
+        "registration": {
+          "x": -8675.96,
+          "z": 4034.19,
+          "yaw": -2.0792803,
+          "recordedX": -8687.26,
+          "recordedZ": 4025.99,
+          "source": "42d04783a3bce7f5eb9d35c9fa56de0bf63499f7fb403db8099f39405ce4f1dc",
+          "photoYaw": -1.8812803
+        }
+      }
+    },
+    {
+      "id": "0146532",
+      "segment": "1920000",
+      "angle": 4,
+      "baseline": "8c4d78367ac6bcb5155eb095d2bfaaf17c9fff49",
+      "source": "42d04783a3bce7f5eb9d35c9fa56de0bf63499f7fb403db8099f39405ce4f1dc",
+      "date": "2016-09-13",
+      "photo": "ffd9330e1bdf41c99569e254b32aaab2e0da8d438a0489dd38fc262f0f1bd1e5",
+      "model": "b8e7b44bf2d2d0073fec6781dea321f7226b51ad8bfa2cbb0abf200b46cda411",
+      "yaw": -2.1842676,
+      "note": "The tan peaked roof and separate metal gate were absent beside the corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "rivera-west-avenue",
+        "model": "b7d135ea5bd4be97c52a2e01ae0a672112e5ac4f3b2a2b0951e3e5d356f8d65a",
+        "note": "The tan gable now faces the street to the right of the corner bay. The oblique view does not resolve all lower openings.",
+        "registration": {
+          "x": -8675.96,
+          "z": 4034.19,
+          "yaw": -2.1842676,
+          "recordedX": -8687.26,
+          "recordedZ": 4025.99,
+          "source": "42d04783a3bce7f5eb9d35c9fa56de0bf63499f7fb403db8099f39405ce4f1dc",
+          "photoYaw": -1.9862676
         }
       }
     }
