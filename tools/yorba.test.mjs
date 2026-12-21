@@ -1693,23 +1693,52 @@ const eastNoriega42 = new Map([
 test('East 42nd south of Noriega keeps all paired gates and garages clear beside fences and corner walls', t =>
   check(t, eastNoriega42, 'noriega42East', 'noriega42East', '-35_12'))
 
-test('East 42nd south of Noriega allows both walks at each house and stops at yard obstacles', async t => {
+const westNoriega42 = new Map([
+  ['0118866', [[0, 5.58, 0, null, 1], [0, 1.83, 0, null, 1], [7, 10.2]]],
+  ['0128156', [[7, 5.88], [7, 2.08], [7, 7.4067, 5.56]]],
+  ['0104117', [[0, 5.63, 0, null, 3], [0, 1.81, 0, null, 3]]],
+  ['0100320', [[6, 5.91], [6, 1.95, -0.32], [6, 7.4515, 6.12]]],
+  ['0118918', [[7, 5.64], [7, 1.89], [7, 7.4305, 7.15], [7, 1.125, 7.015], [7, 3.975, 7.015]]],
+  ['0120180', [[0, 5.47], [0, 1.96], [0, 7.4572, 7.35]]],
+  ['0110965', [[6, 5.82], [6, 1.96]]],
+  ['0115508', [[6, 5.79], [6, 1.86]]],
+  ['0020858', [[7, 5.86, 0, null, 11], [7, 1.91, 0, null, 11], [7, 7.525, 7.29, null, 11], [11, 5.79], [11, 2.04], [11, 7.5129, 7.63]]],
+  ['0063601', [[0, 2.18], [0, 5.97], [0, 7.4793, 7.79]]],
+  ['0153824', [[2, 5.57], [2, 1.87, -0.48], [2, 7.3521, 7.67], [2, 1.105, 7.745], [2, 3.975, 7.745]]],
+  ['0153875', [[2, 2.19], [2, 5.68], [2, 7.5444, 7.77]]],
+  ['0152076', [[2, 5.51], [2, 1.88]]],
+  ['0053074', [[4, 1.95], [4, 5.67, -0.38]]],
+  ['0153596', [[0, 5.77], [0, 1.82]]],
+  ['0104312', [[4, 1.89], [4, 5.61]]],
+  ['0134186', [[0, 5.81], [0, 2.04]]],
+  ['0144711', [[5, 2.05], [5, 5.62]]],
+  ['0125421', [[2, 5.41], [2, 1.77]]],
+  ['0154260', [[2, 2.07], [2, 5.71]]],
+  ['0124805', [[4, 2.13], [4, 5.93]]],
+])
+
+test('West 42nd south of Noriega keeps all paired gates and garages clear beside fences and corner walls', t =>
+  check(t, westNoriega42, 'noriega42West', 'noriega42West', '-35_12'))
+
+async function checkNoriegaWalks(t, east) {
   const { server, terrain, Wall, Batch, point } = await setup(t)
-  const { noriega42East } = await server.ssrLoadModule('/src/noriega42East.ts')
-  const walker = await walkingGround(t, server, terrain, -8677, 3089, 204)
+  const name = east ? 'noriega42East' : 'noriega42West'
+  const models = await server.ssrLoadModule('/src/' + name + '.ts')
+  const routesById = east ? eastNoriega42 : westNoriega42
+  const walker = await walkingGround(t, server, terrain, east ? -8677 : -8701, 3089, 204)
   const b = new Batch(terrain, {})
-  const lots = read('-35_12').b.filter(lot => eastNoriega42.has(lot.id))
-  assert.equal(lots.length, 24)
+  const lots = read('-35_12').b.filter(lot => routesById.has(lot.id))
+  assert.equal(lots.length, east ? 24 : 21)
   for (const lot of lots) {
-    for (const part of noriega42East(b, lot, true, { walker, colliders: [] }))
-      walker.wall(part.p, part.base, part.top)
+    for (const part of models[name](b, lot, true)) walker.wall(part.p, part.base, part.top)
   }
   for (const { id, p } of lots) {
-    const routes = eastNoriega42.get(id)
-    assert.equal(routes.filter(([, , v = 0]) => v <= 0).length, 2, id)
+    const routes = routesById.get(id)
+    const walks = routes.filter(([, , v = 0]) => v <= 0)
+    assert.equal(walks.length, id === '0020858' ? 4 : id === '0118866' ? 3 : 2, id)
     for (const [e, u, v = 0, , end] of routes) {
       const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
-      const start = Math.max(5.8, v + 1.3)
+      const start = east ? Math.max(5.8, v + 1.3) : v > 0 ? v + 0.92 : e === 7 && id === '0118866' ? 5.4 : 8.52
       roundTrip(point, walker, w, [[u, start], [u, v + 0.36]])
       if (v <= 0) continue
       const [x, z] = point(w, u, v + 0.33)
@@ -1719,4 +1748,9 @@ test('East 42nd south of Noriega allows both walks at each house and stops at ya
       assert.ok(Math.hypot(walker.position.x - x, walker.position.z - z) < 0.07, id)
     }
   }
-})
+}
+
+test('East 42nd south of Noriega allows both walks at each house and stops at yard obstacles', t =>
+  checkNoriegaWalks(t, true))
+test('West 42nd south of Noriega keeps both paths through the fence returns and four walks on the joined footprint', t =>
+  checkNoriegaWalks(t, false))

@@ -175,6 +175,7 @@ import { irving42West, irving42WestSite } from './irving42West'
 import { judah42East, judah42EastSite } from './judah42East'
 import { lawton42West, lawton42WestSite } from './lawton42West'
 import { noriega42East, noriega42EastSite } from './noriega42East'
+import { noriega42West, noriega42WestSite } from './noriega42West'
 import { moraga42West, moraga42WestSite } from './moraga42West'
 import { moraga42East, moraga42EastSite } from './moraga42East'
 import { lawton42East, lawton42EastSite, lawton42Tree } from './lawton42East'
@@ -743,6 +744,7 @@ function architecture(
         (lawton42WestSite(id) ? lawton42West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (noriega42EastSite(id) ? noriega42East(batch, item, near) : undefined) ??
+        (noriega42WestSite(id) ? noriega42West(batch, item, near) : undefined) ??
         (moraga42WestSite(id) ? moraga42West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (moraga42EastSite(id) ? moraga42East(batch, item, near,

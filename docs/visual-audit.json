@@ -220804,9 +220804,31 @@
       "finding": "mismatch",
       "note": "Pale yellow upper windows under tile roof and deep arched entry replaced by dark flat facade.",
       "recheck": {
-        "revision": "masked-paint",
-        "model": "eb2662b26b42da8ba51e426a3dbf0a807c549d0d536264e1f074d56a0f93b137",
-        "note": "Paler front and light garage remain behind tree. Entry needs arch recess."
+        "revision": "noriega-42-west",
+        "model": "aa34feac1b632e0b3ef5f57f879ef4c835cb148dd933e467cf026d578703719c",
+        "note": "Rechecked the left balcony above the garage, lavender walls, hedge and right pedestrian gate. The parked vehicle conceals the garage panels.",
+        "registration": {
+          "x": -8692.54,
+          "z": 3108.76,
+          "yaw": -2.7671732,
+          "recordedX": -8689.17,
+          "recordedZ": 3099.97,
+          "source": "9282552c55250808f0dc26a66883206447388ec68db71f456f680136b904c2b9"
+        },
+        "alignedBaseline": {
+          "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+          "source": "9282552c55250808f0dc26a66883206447388ec68db71f456f680136b904c2b9",
+          "date": "2016-09-13",
+          "photo": "bfc7bb05daabb955b7f1c4eb2178bf41bf51d9519ccc8b580bf921055f63d49e",
+          "model": "f7b5d76fd6315eb4833b6d537f52430e30fb9ca109d6d2f56c9811011c063d27",
+          "yaw": -2.7671732,
+          "note": "A flat brown house with a red door and tile-like black windows missed the split roof and small projecting balcony."
+        },
+        "previous": {
+          "revision": "masked-paint",
+          "model": "eb2662b26b42da8ba51e426a3dbf0a807c549d0d536264e1f074d56a0f93b137",
+          "note": "Paler front and light garage remain behind tree. Entry needs arch recess."
+        }
       }
     },
     {
@@ -342752,6 +342774,581 @@
           "recordedX": -8695.29,
           "recordedZ": 3165.9,
           "source": "19300226630a461f6db42234ba2d4d711bbdf09ad9854b4efbfce2bb14bbdb13"
+        }
+      }
+    },
+    {
+      "id": "0118866",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "36eb76d7ef44c605030f44db1a175356520a2ac8091258608a37eeaee8932dc2",
+      "date": "2016-09-13",
+      "photo": "cc65944149bea965db44d9fb2fb751b57f8984e6a828689eec2b68b8bc17e4e7",
+      "model": "a02387beb5c79e929c1d7fb434903460d1327ae008beae5d633344ccb16f2842",
+      "yaw": -3.1095228,
+      "note": "A red street door and three shop-like windows replaced the long wall along 42nd. The Noriega face was blank.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "7c13e32123e14a843325ccd1ad58d669f3ea92e7ff167378743c7a8c80589848",
+        "note": "Rechecked the roof and chimney, light belt course and narrow side window. The garage, balcony and main entrance face Noriega and the arched side gate opens on 42nd. A long vehicle obscures the sidewalk edge.",
+        "registration": {
+          "x": -8681.93,
+          "z": 3003.64,
+          "yaw": -3.1095228,
+          "recordedX": -8679.28,
+          "recordedZ": 2999.49,
+          "source": "36eb76d7ef44c605030f44db1a175356520a2ac8091258608a37eeaee8932dc2"
+        }
+      }
+    },
+    {
+      "id": "0128156",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "f66e5b4075ef1cebde29a8db27aa177683810a7103e9385ab9feacab0e28de25",
+      "date": "2016-09-13",
+      "photo": "a2beb8c22db6db645c8563838904b548a512fcc5afcf2e8e7830b29db0864017",
+      "model": "a2270d6f218673f350401d4a28fb0e7582863a86a6804853802ef23f17c77307",
+      "yaw": -3.0613431,
+      "note": "The brown box had a left door and no garage, balcony or fenced side yard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "54dfd90a668702106fb7e2aefb8be9227cfc57e657a74eb61f8a08f37c2eb328",
+        "note": "The upper gable, blue-gray shutters, balcony over the gate and divided garage align next to the red fence. A pickup screens the lower left.",
+        "registration": {
+          "x": -8684.04,
+          "z": 3021.68,
+          "yaw": -3.0613431,
+          "recordedX": -8682.4,
+          "recordedZ": 3026.34,
+          "source": "f66e5b4075ef1cebde29a8db27aa177683810a7103e9385ab9feacab0e28de25"
+        }
+      }
+    },
+    {
+      "id": "0104117",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "f66e5b4075ef1cebde29a8db27aa177683810a7103e9385ab9feacab0e28de25",
+      "date": "2016-09-13",
+      "photo": "d872b8f97a41fa324850801f7f86f5e8efb4d6c8b1143b606dfe4f4cf1621069",
+      "model": "4439166a4098af2d4b69f2e4040026649df9ac2b5c9e62189d1ab7fb0e2e6ab3",
+      "yaw": -3.6352951,
+      "note": "The green box lacked the shallow hip and chimney and had no yard planting.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "41c3812a4c7f5343673137dc0db89774f178ebd43700146d07610b2b7d1af3ca",
+        "note": "Matched the visible pale upper wall, roof and light garage in oblique views. Vehicles and shrubs hide the left opening.",
+        "registration": {
+          "x": -8684.04,
+          "z": 3021.68,
+          "yaw": -3.6352951,
+          "recordedX": -8682.4,
+          "recordedZ": 3026.34,
+          "source": "f66e5b4075ef1cebde29a8db27aa177683810a7103e9385ab9feacab0e28de25"
+        }
+      }
+    },
+    {
+      "id": "0100320",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "149c8ace776673ee55b4c7e718f82bdbe0fc02803dc12b1e00e859909aac7ae1",
+      "date": "2016-09-13",
+      "photo": "fb76749275c5253f6a3062bd7ee32f5c94c1b3a66dd1c79aa3809f68dea94f1a",
+      "model": "13f2bfd4ce2a0d76c50ea24b9949618a9e968fa765e146d016c93bac4ee2f3b2",
+      "yaw": 3.7915136,
+      "note": "A flat gray wall and white garage replaced a projecting gable and red garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "608019823611c51039f6ea31d846de055331578697393a15cebf943d2aba6afb",
+        "note": "Checked the sage gable, side light beside the recessed grille, chimney and gate walk. Shrubs and cars block part of the lower wall.",
+        "registration": {
+          "x": -8685.61,
+          "z": 3043.65,
+          "yaw": 3.7915136,
+          "recordedX": -8685.24,
+          "recordedZ": 3037.73,
+          "source": "149c8ace776673ee55b4c7e718f82bdbe0fc02803dc12b1e00e859909aac7ae1",
+          "photoYaw": 3.4365136
+        }
+      }
+    },
+    {
+      "id": "0118918",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "149c8ace776673ee55b4c7e718f82bdbe0fc02803dc12b1e00e859909aac7ae1",
+      "date": "2016-09-13",
+      "photo": "eb07289ec1420341cda8aebfdcf1903dbbf4e1dabe3bf03be865fb061d99ce52",
+      "model": "532330b67efaaca42023ce36fd6b2d11f673d46725373fe91a87d8ffff11da65",
+      "yaw": 3.1747721,
+      "note": "A brown house with three upstairs lights had a plain blue door and no garage or front fence.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "b11e6857ec52a6d44faee7053cb30471880444a48bcd103c33c9a549ba35abd2",
+        "note": "Matched the gold walls, long narrow rail and two front fence returns. The right end of the side fence and both short panels stop the player while the opening between the panels stays clear.",
+        "registration": {
+          "x": -8685.61,
+          "z": 3043.65,
+          "yaw": 3.1747721,
+          "recordedX": -8685.24,
+          "recordedZ": 3037.73,
+          "source": "149c8ace776673ee55b4c7e718f82bdbe0fc02803dc12b1e00e859909aac7ae1",
+          "photoYaw": 2.8197721
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "b11e6857ec52a6d44faee7053cb30471880444a48bcd103c33c9a549ba35abd2",
+          "use": "Residential DAGid_123995_20261208 is the yellow home between the white balcony and the red garage.",
+          "roof": "A broad, low hipped roof spans the two upstairs rooms with a dark fascia at 31.28 m and a 32.39 m ridge.",
+          "doors": "A patterned grille opens on the left opposite a tan paneled garage on the right. The two openings sit under one balcony.",
+          "windows": "Dark red trim frames the wider divided window and the smaller pair behind the long metal railing.",
+          "access": "The narrow path through the opening in the front fence reached the grille at 25.42 m. The open right driveway reached 25.37 m. Both routes returned."
+        }
+      }
+    },
+    {
+      "id": "0120180",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "1f4a384ea2140d90c610153f7103f021030dc0ad39f93add20a9adbedf10b948",
+      "date": "2016-09-13",
+      "photo": "09426be536c986c639530cc26398e3367c26ce4ba419f433bce3bec9e7eedbeb",
+      "model": "4658f6b7b0b7ef1986fb2be45b7233e6e52e304fa6af66b9203a0c569b34c5c2",
+      "yaw": 3.3342556,
+      "note": "The previous white model had one large open black recess across the ground floor and no defined right garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "9c7cdc2fc04202d5e2de290e7c03bd1a415487e6963baeffc61694709e543f3d",
+        "note": "Separated the arched pedestrian opening and light garage. The balcony now sits over the garage, the left window projects and the boundary post stays outside both approaches.",
+        "registration": {
+          "x": -8686.79,
+          "z": 3053.25,
+          "yaw": 3.3342556,
+          "recordedX": -8682.77,
+          "recordedZ": 3046.2,
+          "source": "1f4a384ea2140d90c610153f7103f021030dc0ad39f93add20a9adbedf10b948",
+          "photoYaw": 3.0282556
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "9c7cdc2fc04202d5e2de290e7c03bd1a415487e6963baeffc61694709e543f3d",
+          "use": "Residential DAGid_123996_20261208 is the bright white house beside the long balcony on the gold frontage.",
+          "roof": "A stepped parapet caps two floors. The projecting left room rises to 31.83 m with a lower flat section over the garage.",
+          "doors": "A dark broad arch occupies the left side. A horizontal pair of lights divides the upper panels of the white garage on the right.",
+          "windows": "A wide divided light projects on the left. Horizontal white rails run past the smaller right sash. Each opening has a projecting white hood.",
+          "access": "The driveway and left walk run parallel to the right fence. Checked the apron in the neighboring frame. The walker returned from 25.47 m and 25.48 m."
+        }
+      }
+    },
+    {
+      "id": "0110965",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "1f4a384ea2140d90c610153f7103f021030dc0ad39f93add20a9adbedf10b948",
+      "date": "2016-09-13",
+      "photo": "1e77c6c2bbd2b43a38244148188a6133c0f9c3ba19af0b3c5a751beac1c93663",
+      "model": "25a3d5b7b6b9166c123420f5ed342d89eec605f34d9527404ce9a12659ca5b47",
+      "yaw": 2.7524181,
+      "note": "The generic brown home had an ordinary red pedestrian door and a row of small black windows below the flat roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "09dd4701af23099d66dd5c10fc414d4cf29a19bcaa423b7ca1fecc38262b52e2",
+        "note": "Confirmed the wide metal grille under the ocher gable and alternating white and tan garage panels. The street tree stands beyond the two unobstructed walks.",
+        "registration": {
+          "x": -8686.79,
+          "z": 3053.25,
+          "yaw": 2.7524181,
+          "recordedX": -8682.77,
+          "recordedZ": 3046.2,
+          "source": "1f4a384ea2140d90c610153f7103f021030dc0ad39f93add20a9adbedf10b948",
+          "photoYaw": 2.4464181
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "09dd4701af23099d66dd5c10fc414d4cf29a19bcaa423b7ca1fecc38262b52e2",
+          "use": "Residential DAGid_123997_20261208 stands between the olive house and the white parapet, with a broad left grille.",
+          "roof": "The projecting left upper room ends in a triangular gable above the 31.31 m eaves. A lower dark slope adjoins it over the garage.",
+          "doors": "The wide, patterned dark gate fills most of the left bay. The ocher right door has a pale two-column panel grid.",
+          "windows": "A broad three-part picture window projects on the left, with a narrower divided light recessed on the right. Both are pale framed.",
+          "access": "Both paths cross a broad pebbled forecourt. They reached the gate and the panel door at 25.49 m and returned to the sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0115508",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "e32a7ed21013d101179183f40a45805387ad4ee4b542c179ee0ab0845435afef",
+      "date": "2016-09-13",
+      "photo": "c3f752bb7824428260e7db30a0b80f046af4a93620e5e87593b34c28ce7ab164",
+      "model": "ed96db28b16fc63be3edb7c17cfd56ffd1a58e606a9b2594b623da6b024ca126",
+      "yaw": 2.9729284,
+      "note": "A flat brown facade with a plain red left door lacked the projecting room and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "d8e48e09b3acbf19142248b18b87181865b1bdb03569db8afa6a9a21a4f31454",
+        "note": "The green stucco, brown hip and wide left light now line up. A white car conceals most of the right garage.",
+        "registration": {
+          "x": -8687.37,
+          "z": 3064.09,
+          "yaw": 2.9729284,
+          "recordedX": -8680.47,
+          "recordedZ": 3055.12,
+          "source": "e32a7ed21013d101179183f40a45805387ad4ee4b542c179ee0ab0845435afef",
+          "photoYaw": 2.6339284
+        }
+      }
+    },
+    {
+      "id": "0020858",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "8749c3fce4bc035db0e8eaace6d295c2b8bec659bfacd499ff30928bb2934bc6",
+      "date": "2016-09-13",
+      "photo": "5a85e47252aef05d304537318a5bdb8f77286ab7185cbf78265ab97555ca1caa",
+      "model": "5255c7fccf2f9065d1d0e9a77c4c4f64058bf3c4f830a778dc2fbde613340d06",
+      "yaw": -3.0153562,
+      "note": "The merged footprint rendered as one long wall of repeated dark rooms and generic lower windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "5603026ca6801031d613af150130fd9c77b23adec598ae7112f6fd32f51b4929",
+        "note": "Split the building at the front jog. The southern house has an ocher gable with shutters and a red approach. The pale northern one has a dark arch and white door. All four walks returned, but cars mask the south drive.",
+        "registration": {
+          "x": -8689.5,
+          "z": 3086.4,
+          "yaw": -3.0153562,
+          "recordedX": -8686.6,
+          "recordedZ": 3077.72,
+          "source": "8749c3fce4bc035db0e8eaace6d295c2b8bec659bfacd499ff30928bb2934bc6"
+        }
+      }
+    },
+    {
+      "id": "0063601",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "f59c1f2ab88bc786ab88f7a0749367a06f7e564de978ef73078284959a6438e7",
+      "date": "2016-09-13",
+      "photo": "659024963a42c7c909add06f3c251b594b10a2e455d5413fbb04d524e49c0135",
+      "model": "ae3e575734562cd09c0a606e8dec340a47404225d344dee035dc4f3c82dd7a13",
+      "yaw": -2.4742096,
+      "note": "The brown shell had a green entrance and no garage or rail.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "50bd75e920184dbe4f2e83ebda5b45e3aaae4020ce346e8d0f2362bf65704c77",
+        "note": "The left balcony over a pale garage, projecting parapet and right grille now match. An SUV hides much of the lower left.",
+        "registration": {
+          "x": -8691.88,
+          "z": 3097.93,
+          "yaw": -2.4742096,
+          "recordedX": -8687.77,
+          "recordedZ": 3088.96,
+          "source": "f59c1f2ab88bc786ab88f7a0749367a06f7e564de978ef73078284959a6438e7"
+        }
+      }
+    },
+    {
+      "id": "0153824",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "f59c1f2ab88bc786ab88f7a0749367a06f7e564de978ef73078284959a6438e7",
+      "date": "2016-09-13",
+      "photo": "d80b6303641f17e1c33eeca97a31130e8759688c3e95137c78a584712432446c",
+      "model": "14160e45b23189e3ea926dfa361628962dfa7c98c1a127bb5e5e7436fe11d82f",
+      "yaw": -3.0224838,
+      "note": "The previous green facade had three upstairs windows and lacked the gable and front fences.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "ea4831b4a2b3a3a17b8891eadd27c1309a175c393fadfb8f8cd76cf5054b974b",
+        "note": "Rechecked the pale green gable, recessed left entrance, path opening and two front panels. A van blocks the lower garage.",
+        "registration": {
+          "x": -8691.88,
+          "z": 3097.93,
+          "yaw": -3.0224838,
+          "recordedX": -8687.77,
+          "recordedZ": 3088.96,
+          "source": "f59c1f2ab88bc786ab88f7a0749367a06f7e564de978ef73078284959a6438e7"
+        }
+      }
+    },
+    {
+      "id": "0152076",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "9282552c55250808f0dc26a66883206447388ec68db71f456f680136b904c2b9",
+      "date": "2016-09-13",
+      "photo": "ba3a04e61438c5464ef9978152e5a059ed9e578b75aecfb351ca567c58ff3a17",
+      "model": "d5514c56738d4a0880acdd4e05d6b1069c633c505eb779c1f9a8a521aacca64b",
+      "yaw": -3.3399889,
+      "note": "The gray box had repeated upstairs panes and no railing over the parking strip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "022557a808af0c17f3e1cf5a64c391c6e051c08f210fbc320227ce213c08f2b1",
+        "note": "Restored the long cream railing, olive walls, low hip and separate left entrance. A sedan blocks the lower right.",
+        "registration": {
+          "x": -8692.54,
+          "z": 3108.76,
+          "yaw": -3.3399889,
+          "recordedX": -8689.17,
+          "recordedZ": 3099.97,
+          "source": "9282552c55250808f0dc26a66883206447388ec68db71f456f680136b904c2b9"
+        }
+      }
+    },
+    {
+      "id": "0053074",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "a765a542cf3d7c22e4652512e6f3daf453ef0083da1a070a6a4b84e1a3528f37",
+      "date": "2016-09-13",
+      "photo": "8291e9a739a9f1ba431eae2b7dccd5fd43690444dabfd0f2f257b1fe1445eb2d",
+      "model": "0b8a0e239f7a4340a47dc3b9193b0ddd7a64ed0f9f7200e4794abcc876974cda",
+      "yaw": -3.2002644,
+      "note": "The white flat building lacked the projecting dark bay and pale side garden.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "75f68f1f256ebe4700ab3afd7443db890c9bb62e87b7d7e50bedd88241ba4a69",
+        "note": "Matched the plum exterior and right recess under a shallow brown hip. The SUV obscures the vehicle entrance.",
+        "registration": {
+          "x": -8693.0,
+          "z": 3118.09,
+          "yaw": -3.2002644,
+          "recordedX": -8690.29,
+          "recordedZ": 3111.03,
+          "source": "a765a542cf3d7c22e4652512e6f3daf453ef0083da1a070a6a4b84e1a3528f37",
+          "photoYaw": -3.0792644
+        }
+      }
+    },
+    {
+      "id": "0153596",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "a765a542cf3d7c22e4652512e6f3daf453ef0083da1a070a6a4b84e1a3528f37",
+      "date": "2016-09-13",
+      "photo": "820e8fb86e8ac4009674a3eb9d3ae277786d4a32dc2d9bc2828e375e32fc8ac3",
+      "model": "9bf8e0bea41313bbe2c33af594333b8e973749e8e64a2b042210b68ad008d632",
+      "yaw": -3.7072111,
+      "note": "The white wall and generic lower door lacked the shuttered window, triangular gable and green entry path.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "26ca2d36c15acb1ca4054fed855d73801924f619082e26b7c94aaf64af1d227c",
+        "note": "Restored the light siding, left gate, projecting right gable and narrow green strip. The hedge interrupts the view of the garage.",
+        "registration": {
+          "x": -8693.0,
+          "z": 3118.09,
+          "yaw": -3.7072111,
+          "recordedX": -8690.29,
+          "recordedZ": 3111.03,
+          "source": "a765a542cf3d7c22e4652512e6f3daf453ef0083da1a070a6a4b84e1a3528f37",
+          "photoYaw": -3.5862111
+        }
+      }
+    },
+    {
+      "id": "0104312",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "979eca749a7f307d8955fc15bda4cbc435546b8dd01946df53a981bc13e74828",
+      "date": "2016-09-13",
+      "photo": "1f3a365c3dad51686ffd9e42f6376beadf6a1723781e1605f068a492c0838a3a",
+      "model": "dd828773444c87cc4f5dd6b3b18244f01f874df31d3ca68e6f92bdf2980971e3",
+      "yaw": -2.6985108,
+      "note": "A dark brown frontage placed its blue pedestrian door on the left where the garage belongs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "fe93036b25f3c9d3a28fe6b87f8d0436671ab381a3b66691cc2dbb1534a9b421",
+        "note": "Rechecked the pink projecting room and pale garage below a green hip. Flowering vines obscure the right gate.",
+        "registration": {
+          "x": -8695.23,
+          "z": 3139.94,
+          "yaw": -2.6985108,
+          "recordedX": -8694.48,
+          "recordedZ": 3149.43,
+          "source": "979eca749a7f307d8955fc15bda4cbc435546b8dd01946df53a981bc13e74828",
+          "photoYaw": -1.3595108
+        }
+      }
+    },
+    {
+      "id": "0134186",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "979eca749a7f307d8955fc15bda4cbc435546b8dd01946df53a981bc13e74828",
+      "date": "2016-09-13",
+      "photo": "342a04c258cc4dd644eafb18b2d02421ddba990e34c25e36df860d5a772980ae",
+      "model": "0b225b27b328aa9919305b51339a8c29091259b10eb2ac87e1646655d10d9fa4",
+      "yaw": -3.3422764,
+      "note": "The earlier white box showed a blue door and two ground windows below a flat wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "13f257badcc4f488b9013278a78227e930c8e25e2e94368914cd56d900f8211d",
+        "note": "The upper right projection now has a pale rail over a garage and the two window hoods step with the parapet. A car hides the garage sill.",
+        "registration": {
+          "x": -8695.23,
+          "z": 3139.94,
+          "yaw": -3.3422764,
+          "recordedX": -8694.48,
+          "recordedZ": 3149.43,
+          "source": "979eca749a7f307d8955fc15bda4cbc435546b8dd01946df53a981bc13e74828",
+          "photoYaw": -2.0032764
+        }
+      }
+    },
+    {
+      "id": "0144711",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "80c4c5859e1861ca66921823dd7f6429c22cd1c476e62156f9cd8b3dfbb2d9dc",
+      "date": "2016-09-13",
+      "photo": "c426cff176f7e64d3029fd2f47ce24a3e391df72869b5f6476729378526648f9",
+      "model": "e405ac9f90de9746a5a7597ec0df386676a9bc1472e493e42b80b11ca4d3d33e",
+      "yaw": 3.2164815,
+      "note": "The white model showed the garage on the right and a red pedestrian door to the left with no shutters.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "007109eaeaca5e62b8a16d5d00044ebdddad281b64ce0808b408cc5a6a4e832e",
+        "note": "Rechecked the swapped entrances, clipped gate corners, dark roof and white shutters. A second view shows the planting strip beside the curb.",
+        "registration": {
+          "x": -8696.93,
+          "z": 3150.77,
+          "yaw": 3.2164815,
+          "recordedX": -8694.09,
+          "recordedZ": 3141.48,
+          "source": "80c4c5859e1861ca66921823dd7f6429c22cd1c476e62156f9cd8b3dfbb2d9dc",
+          "photoYaw": 3.0024815
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "007109eaeaca5e62b8a16d5d00044ebdddad281b64ce0808b408cc5a6a4e832e",
+          "use": "Residential DAGid_124009_20261208 is the taupe frontage between the pale balcony and the pink house.",
+          "roof": "Two floors with a low charcoal hip above the forward left room and a lower pitch over the other window. The peak reaches 32.92 m.",
+          "doors": "The light garage on the left has two long horizontal panes. The dark gate to its right has angled top corners and ornamental metalwork.",
+          "windows": "The wider left picture window has a low cross rail. The smaller right pair has pale shutters with horizontal slats.",
+          "access": "Shrubs flank the grille and the low hedge follows the right edge of the walk. The walker reached 25.83 m at the gate and 25.84 m at the garage and returned."
+        }
+      }
+    },
+    {
+      "id": "0125421",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "b8241fdf8fcb568b109ceae078a4d15cc4af90e2e21467ff7aa4414cdb5f9123",
+      "date": "2016-09-13",
+      "photo": "5538a41b35857d3338270e2c6bf5b54a6a7d08e6a957d15ca6f1c4438a5efdbd",
+      "model": "654341b700517780ec30215e94090d8863b0aa3b49888986523a73aed3bdbbe1",
+      "yaw": -3.0998626,
+      "note": "The pale shell with a brown front door and no garage lacked the pink bay and red drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "38c32d295d1aee90e60b504f728825954bacdcc51b274dd11a63daa6f2d2e3cc",
+        "note": "Checked the pink walls, wide lower grille and red apron to the right garage. The SUV hides part of both openings.",
+        "registration": {
+          "x": -8698.08,
+          "z": 3157.5,
+          "yaw": -3.0998626,
+          "recordedX": -8693.83,
+          "recordedZ": 3150.54,
+          "source": "b8241fdf8fcb568b109ceae078a4d15cc4af90e2e21467ff7aa4414cdb5f9123"
+        }
+      }
+    },
+    {
+      "id": "0154260",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "4d31d2a29b6946bec5c0ef261038a2fe2c4a50bdb454ed49f4261ebf8bdcd96c",
+      "date": "2016-09-13",
+      "photo": "d22db9efeeab5929e3090dc0fc64cde3d4dfa090a005f7baa02ee33cb9e51d5c",
+      "model": "3763f2643155e29508632860180ab90263d2c51fe2a3f582c22f1b38c48ee63d",
+      "yaw": -2.5530424,
+      "note": "A gray facade had a blue door and lacked the two iron balconies or divided garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "f22efd4ec01b0711a2878ec69c71c9ea8ac1f56805470b8a40a2a37f85aa982a",
+        "note": "Rechecked the wide and narrow balconies above the fan-patterned panel garage and gate. The gable tip is cropped in the clearest frontal shot.",
+        "registration": {
+          "x": -8699.29,
+          "z": 3171.25,
+          "yaw": -2.5530424,
+          "recordedX": -8694.94,
+          "recordedZ": 3164.43,
+          "source": "4d31d2a29b6946bec5c0ef261038a2fe2c4a50bdb454ed49f4261ebf8bdcd96c"
+        }
+      }
+    },
+    {
+      "id": "0124805",
+      "segment": "1938000",
+      "angle": 4,
+      "baseline": "8cd5a24611ae2fca2e65c776fd0a2d2f5c44b794",
+      "source": "4d31d2a29b6946bec5c0ef261038a2fe2c4a50bdb454ed49f4261ebf8bdcd96c",
+      "date": "2016-09-13",
+      "photo": "d41c4a57337620cbfac9e21b8dda4b048e83074d21ed06987a8d0c868ff853ac",
+      "model": "99d5e4333c9f678c2627a0ea5d3aee5e88a71574b0a0d004bbcf97b356b049a7",
+      "yaw": -3.2754283,
+      "note": "The brown corner had a green entrance on the left and no garage, wraparound window or red walk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "noriega-42-west",
+        "model": "bf362ae07f12a7207cd088dce89a6f0ac8907029090b2bcd62c41ae9c33b9767",
+        "note": "Matched the pale corner room, warm-colored trim, clipped gate corners and narrow red path. Checked the return window along Ortega.",
+        "registration": {
+          "x": -8699.29,
+          "z": 3171.25,
+          "yaw": -3.2754283,
+          "recordedX": -8694.94,
+          "recordedZ": 3164.43,
+          "source": "4d31d2a29b6946bec5c0ef261038a2fe2c4a50bdb454ed49f4261ebf8bdcd96c"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "bf362ae07f12a7207cd088dce89a6f0ac8907029090b2bcd62c41ae9c33b9767",
+          "use": "Residential DAGid_124012_20261208 is the white Ortega corner beside the twin iron balconies.",
+          "roof": "A gray hip caps the second story above the left garage with a low adjoining slope to the right. The roof peaks at 32.83 m.",
+          "doors": "A pale, nearly flush left garage has a low horizontal slot. The right opening ends in a metal grille with clipped upper corners.",
+          "windows": "The picture window turns the corner above the garage. Warm edging outlines it and the smaller divided window on the right.",
+          "access": "The red walkway crosses the pebbled forecourt to the gate at 25.78 m. The broad concrete drive meets the plain garage at 25.66 m. Both returned to the sidewalk."
         }
       }
     }
