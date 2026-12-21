@@ -165,6 +165,7 @@ import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
 import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
+import { fortyFirst } from './fortyFirst'
 import { yorbaGables } from './yorbaGables'
 import { yorbaRow } from './yorbaRow'
 import { yorbaWest, yorbaWestSite } from './yorbaWest'
@@ -700,6 +701,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        fortyFirst(batch, item, near) ??
         (yorbaEndSite(id) ? yorbaEnd(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined,
           (key, source) => {
