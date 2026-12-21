@@ -40,12 +40,12 @@ export function pairedRooms(b: Batch, lot: Building, parts: Part[], h: PairHouse
 
 // A low cross hip above the projecting room intersects the main roof.
 // In the mixed version a taller flat parapet hides the right-hand slope.
-export function pairedCap(b: Batch, lot: Building, parts: Part[], h: PairHouse, tile: number) {
+export function pairedCap(b: Batch, lot: Building, parts: Part[], h: PairHouse, tile: number, leftHip = false) {
   if (h.roof === 'hip') {
-    const { w, l } = pairedRooms(b, lot, parts, { ...h, project: undefined }, tile, h.paint, 'hip', 0.12)
-    const r = projection(w, parts, w.len * 0.75, w.len / 2, h.eave - 2.91, h.eave, h.paint)
-    roomRoof(r, parts, h, 'hip', tile, h.peak - 0.14, 4.13)
-    return { w, l, r }
+    const { w, l, r } = pairedRooms(b, lot, parts, { ...h, project: undefined }, tile, h.paint, 'hip', 0.12)
+    const room = projection(w, parts, w.len * (leftHip ? 0.25 : 0.75), w.len / 2, h.eave - 2.91, h.eave, h.paint)
+    roomRoof(room, parts, h, 'hip', tile, h.peak - 0.14, 4.13)
+    return leftHip ? { w, l: room, r } : { w, l, r: room }
   }
   const w = streetShell(b, lot, parts, h)
   const half = w.len / 2

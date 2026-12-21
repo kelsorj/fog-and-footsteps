@@ -49,7 +49,9 @@ async function check(t, routes, module, name, tile = '-33_20') {
       assert.equal(Math.max(...parts.map(part => part.top)), lot.top, id)
       const solid = (pt, h) => parts.some(part => part.base < h && part.top > h && contains(part.p, ...pt))
       for (const [e, u, d = 0, floor, end, height = 0.65, run, landing] of routes.get(id)) {
-        const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
+        // An inset diagonal doorway has its own normal between two survey edges.
+        const w = Array.isArray(e) ? new Wall(b, ...e[0], ...e[1])
+          : new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
         const y = floor ?? terrain.at(...point(w, u, d))
         const stop = point(w, u, d - 0.041)
         const key = id + ' at ' + u
@@ -2435,3 +2437,27 @@ const westWawona43 = new Map([
 
 test('West 43rd below Wawona stops at the mesh gates and clears the unfenced approaches', t =>
   check(t, westWawona43, 'wawona43West', 'wawona43West', '-36_19'))
+const eastVicente43 = new Map([
+  ['0103007', [[1, 5.74], [1, 1.93, -0.14]]],
+  ['0107406', [[6, 5.72], [6, 1.84, -0.1]]],
+  ['0104466', [[6, 5.75], [6, 1.86, -0.13]]],
+  ['0109649', [[6, 5.7], [6, 1.91, -0.13]]],
+  ['0095750', [[4, 5.6], [4, 1.91, -0.15]]],
+  ['0102514', [[6, 5.84], [6, 1.9, -0.12]]],
+  ['0067440', [[2, 5.82], [2, 1.95, -0.14]]],
+  ['0136954', [[2, 5.66], [2, 1.92, -0.09]]],
+  ['0104001', [[6, 5.75], [6, 1.97, -0.14]]],
+  ['0138250', [[2, 5.78, 3.96], [2, 1.9, 3.96]]],
+  ['0134424', [[2, 5.56], [2, 1.84, -0.12]]],
+  ['0140466', [[2, 5.74], [2, 1.93, -0.66]]],
+  ['0132349', [[2, 5.8], [2, 2.04, -0.98]]],
+  ['0140881', [[2, 5.68], [2, 1.88, -0.89]]],
+  ['0133542', [[2, 5.77], [2, 1.88, -0.84]]],
+  ['0139895', [[2, 5.69], [2, 1.86, -0.12]]],
+  ['0134279', [[2, 5.83], [2, 1.94, -0.11]]],
+  ['0134143', [[0, 5.82, 0, null, 3], [0, 1.93, -0.16, null, 3]]],
+  ['0004429', [[0, 10.32], [1, 13.45], [2, 4.48], [2, 9.72], [2, 17.84], [[[-8932.10245, 4640.71943], [-8934.24233, 4642.42835]], 1.96]]],
+])
+
+test('East 43rd below Vicente checks the gated drive, 17 open pairs and six store approaches', t =>
+  check(t, eastVicente43, 'vicente43East', 'vicente43East', ['-36_18', '-36_19']))
