@@ -83,7 +83,11 @@ function fuel(w: Wall, parts: Part[], top: number, near: boolean) {
     for (const s of [-1, 1]) {
       fuelPump(w, center, y, z + 1.31 * s, near, orange)
       if (near) {
-        w.b.post(orange, ...w.pt(center, y, z + 2.16 * s), 0.89, 0.15)
+        // The low rails wrap the ends of both pump islands.
+        const end = z + 2.16 * s
+        for (const x of [center - 0.51, center + 0.51])
+          w.b.post(orange, ...w.pt(x, y, end), 0.89, 0.095)
+        w.ledge(orange, center, y + 0.88, 1.09, 0.1, 0.11, end)
         w.ledge(0xfff1c7, center + 2.34 * s, underside - 0.025, 0.47, 0.08, 1.2, z)
       }
     }
@@ -94,7 +98,7 @@ function fuel(w: Wall, parts: Part[], top: number, near: boolean) {
 
 // Preserve the opening in the auto shop. The back wall and the two
 // side wings meet below an uninterrupted fascia and a low pitched roof.
-function shop(w: Wall, parts: Part[], top: number, near: boolean) {
+function shop(w: Wall, parts: Part[], top: number, near: boolean, owned: Owned) {
   const eave = 32.42,
     base = 27.6,
     n = w.len
@@ -113,7 +117,18 @@ function shop(w: Wall, parts: Part[], top: number, near: boolean) {
   w.face('flat', slate, 0.36, 28.4, 4.96, 3.41, 0.03)
   for (const x of [0.36, 1.52, 3.4, 5.32]) w.ledge(white, x, 30.12, 0.073, 3.4, 0.1, 0.08)
   for (const x of [5.6, 12.66]) w.ledge(white, x, 30.33, 0.28, 3.96, 0.48, 0.12)
-  if (near) for (const x of [7.35, 10.86]) w.ledge(0xffffdf, x, eave - 0.405, 2.26, 0.063, 0.16, -1.9)
+  // The gable faces 42nd. Keep the bay openings on the Lawton side.
+  const side = new Wall(w.b, ...point(w, 0, -9.75), ...point(w, 0, 0))
+  side.face('flat', 0xd5cfc1, 0, base, 9.75, eave - base, 0.023)
+  if (!near) return
+  title(side, owned, 'Auto Care', '#ffffff', 2.01, 30.71, 3.26, 0.061, '#852328')
+  windowPane(side, 4.27, 29.55, 1.14, 1.24, 1, 0.054)
+  for (const u of [6.86, 8.03, 9.2]) {
+    side.face('flat', 0x81504b, u - 0.54, 30.94, 1.08, 1.27, 0.05)
+    side.ledge(white, u, 31.25, 0.96, 0.077, 0.062, 0.085)
+  }
+  for (let j = 0; j < 5; j++) side.ledge(dark, 4.87, eave + 0.09 + j * 0.085, 0.72, 0.046, 0.18, 0.11)
+  for (const x of [7.35, 10.86]) w.ledge(0xffffdf, x, eave - 0.405, 2.26, 0.063, 0.16, -1.9)
 }
 
 function title(
@@ -287,7 +302,7 @@ export function westLawton(b: Batch, lot: Building, near: boolean, owned: Owned)
       fuel(w, parts, top, near)
       break
     case '0052412':
-      shop(w, parts, top, near)
+      shop(w, parts, top, near, owned)
       break
     case '0012142':
       chapel(w, parts, top, near)
