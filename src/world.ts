@@ -180,6 +180,7 @@ import { pacheco42West, pacheco42WestSite } from './pacheco42West'
 import { rivera42West, rivera42WestSite } from './rivera42West'
 import { santiago42East, santiago42EastSite } from './santiago42East'
 import { santiago42West, santiago42WestSite } from './santiago42West'
+import { wawona42East, wawona42EastSite } from './wawona42East'
 import { vicente42West, vicente42WestSite } from './vicente42West'
 import { ulloa42West, ulloa42WestSite } from './ulloa42West'
 import { ulloa42East, ulloa42EastSite } from './ulloa42East'
@@ -763,6 +764,7 @@ function architecture(
         (rivera42WestSite(id) ? rivera42West(batch, item, near) : undefined) ??
         (santiago42EastSite(id) ? santiago42East(batch, item, near) : undefined) ??
         (santiago42WestSite(id) ? santiago42West(batch, item, near) : undefined) ??
+        (wawona42EastSite(id) ? wawona42East(batch, item, near) : undefined) ??
         (vicente42WestSite(id) ? vicente42West(batch, item, near, entry.owned) : undefined) ??
         (ulloa42WestSite(id) ? ulloa42West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??

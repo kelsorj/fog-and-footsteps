@@ -1,10 +1,10 @@
 import type { MeshLambertMaterial } from 'three'
 import { type Batch, type Building, Wall } from './geometry'
 import { arch, iron, ivory, panel, point, shell, shrub, windowPane, type Part } from './houseDetails'
-import { block, projection, sign } from './surveyDetails'
-import { balcony, streetShell, roomRoof } from './rowHouse'
+import { block, sign } from './surveyDetails'
+import { balcony } from './rowHouse'
 import { driveway } from './forestView'
-import { meshFence, pairedRooms, pairDrive, pairEntry, shutters, type PairHouse } from './avenuePair'
+import { meshFence, pairedCap, pairedRooms, pairDrive, pairEntry, shutters, type PairHouse } from './avenuePair'
 import { recordProfile } from './surveyLevels'
 
 const homes = new Map<string, PairHouse>([
@@ -124,25 +124,9 @@ function apartments(b: Batch, lot: Building, parts: Part[], near: boolean, owned
 function front(b: Batch, lot: Building, parts: Part[], h: PairHouse) {
   const { id } = lot
   const roof = [north, slate].includes(id) ? 0x754e43 : id === butter ? 0x977457 : 0x545453
-  const pair = () => {
-    if (h.roof === 'hip') {
-      const { w, l } = pairedRooms(b, lot, parts, { ...h, project: undefined }, roof, h.paint, 'hip', 0.12)
-      const r = projection(w, parts, w.len * 0.75, w.len / 2, h.eave - 2.91, h.eave, h.paint)
-      // The smaller cross hip runs into the main roof behind the chimney.
-      roomRoof(r, parts, h, 'hip', roof, h.peak - 0.14, 4.13)
-      return { w, l, r }
-    }
-    if (id !== salmon) return pairedRooms(b, lot, parts, h, roof, h.paint, 'hip')
-    const w = streetShell(b, lot, parts, h)
-    const half = w.len / 2
-    const l = panel(w, 0, half, 0)
-    const r = projection(w, parts, half * 1.5, half, h.eave - 2.89, h.eave, h.paint)
-    block(w, parts, h.door, h.width + 0.18, 0.04, 0.84, h.eave - 2.91, h.eave, h.paint)
-    roomRoof(l, parts, h, 'hip', roof, h.peak + 0.18, 4.1)
-    roomRoof(r, parts, h, 'flat')
-    return { w, l, r }
-  }
-  const { w, l, r } = pair()
+  const { w, l, r } = h.roof === 'hip' || id === salmon
+    ? pairedCap(b, lot, parts, h, roof)
+    : pairedRooms(b, lot, parts, h, roof, h.paint, 'hip')
   const x = l.len + (id === sand ? 0.47 : id === gable ? -0.79 : 0)
   const top = h.peak + (h.roof === 'flat' ? 0.39 : 0.21)
   block(w, parts, x, 0.59, -0.23, 0.76, h.eave - 0.1, top, h.paint, iron)
