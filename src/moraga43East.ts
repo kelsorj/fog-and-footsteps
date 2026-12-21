@@ -4,7 +4,7 @@ import { block, projection, stoop } from './surveyDetails'
 import { portalSteps, type Access } from './portalSteps'
 import { balcony, garageArch, roomRoof, streetShell } from './rowHouse'
 import { driveway } from './forestView'
-import { pairDrive, pairEntry, pairedRooms, quoins, type PairHouse } from './avenuePair'
+import { pairDrive, pairEntry, pairedRooms, splitRooms, quoins, type PairHouse } from './avenuePair'
 import { stone } from './vicenteWest'
 import { recordProfile } from './surveyLevels'
 
@@ -219,26 +219,10 @@ function slatGate(w: Wall, parts: Part[], near: boolean) {
 
 function split(b: Batch, lot: Building, parts: Part[], h: PairHouse, near: boolean, access?: Access) {
   const { id } = lot
-  const { door, garage, eave, paint, trim, width, recess = 0 } = h
-  const mirrored = h.project === 'right', dir = mirrored ? -1 : 1
-  const floor = eave - 4.07, lower = eave - 1.17
-  const w = streetShell(b, lot, parts, { ...h, eave: lower })
-  const a = door - width / 2 - 0.08, z = door + width / 2 + 0.08
-  const high = mirrored ? panel(w, z, w.len, 0) : panel(w, 0, a, 0)
-  const low = mirrored ? panel(w, 0, a, 0) : panel(w, z, w.len, 0)
-  const entry = panel(w, 0, w.len, -recess)
-  const x = high.len / 2, u = low.len / 2
+  const { door, garage, eave, paint, trim, width } = h
   const tile = [sand, rail, lemon, ochre].includes(id) ? 0x71493b : id === white ? 0x8b8580 : 0x504d4b
-  const cap = panel(w, a - 0.09, z + 0.09, 0.72)
-  block(high, parts, x, high.len, 0, 7.38, lower - 0.03, eave, paint)
-  block(w, parts, door, z - a, 0.67, recess + 0.74, floor + 2.44, lower, paint)
-  roomRoof(high, parts, h, h.roof, tile, h.peak, 4.32)
-  const wing = mirrored ? panel(w, 0, z, 0) : panel(w, a, w.len, 0)
-  roomRoof(wing, parts, { ...h, eave: lower }, h.roof === 'flat' ? 'flat' : 'slope', tile, eave - 0.19, 3.89)
-  if (h.roof !== 'flat') roomRoof(cap, parts, { ...h, eave: lower }, 'hip', tile, lower + 0.51, 1.65)
   const step = [ochre, marine, lilac].includes(id) ? 0x59403a : id === celadon || id === fence ? 0xb2afa8 : 0x9f4037
-  const run = 1.92
-  stoop(entry, door, width, floor, run, near, access, step)
+  const { w, high, low, entry, a, z, x, u, dir, floor, run, lower } = splitRooms(b, lot, parts, h, tile, step, near, access)
   if (id === lilac) addition(low, h, parts, near)
   if (id === fence) {
     slatGate(panel(w, 3.18, w.len, 4.07), parts, near)

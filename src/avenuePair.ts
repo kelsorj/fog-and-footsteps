@@ -1,6 +1,7 @@
 import { type Batch, type Building, Wall } from './geometry'
 import { arch, iron, ivory, panel, paneled, point, volume, windowPane, type Part } from './houseDetails'
-import { block, gate, projection } from './surveyDetails'
+import type { Access } from './portalSteps'
+import { block, gate, projection, stoop } from './surveyDetails'
 import { crossGate, gambrel, roomRoof, streetShell, type AvenueHouse } from './rowHouse'
 import { driveway } from './forestView'
 
@@ -154,4 +155,29 @@ export function gableSweeps(room: Wall, eave: number, color: number) {
     const at = (t: number) => room.pt(mid + s * 1.57 * (1 - Math.cos(t)), eave + 0.83 * Math.sin(t), 0.111)
     for (let i = 0; i < 7; i++) room.b.rod(color, at(i * 0.157), at((i + 1) * 0.157), 0.095)
   }
+}
+
+// A row can reverse its garage and low living room while retaining the
+// half-story offset, roof over the landing and central stair cutout.
+export function splitRooms(b: Batch, lot: Building, parts: Part[], h: PairHouse,
+  tile: number, step: number, near: boolean, access?: Access) {
+  const { door, eave, paint, width, recess = 0 } = h
+  const mirrored = h.project === 'right', dir = mirrored ? -1 : 1
+  const floor = eave - 4.07, lower = eave - 1.17
+  const w = streetShell(b, lot, parts, { ...h, eave: lower })
+  const a = door - width / 2 - 0.08, z = door + width / 2 + 0.08
+  const high = mirrored ? panel(w, z, w.len, 0) : panel(w, 0, a, 0)
+  const low = mirrored ? panel(w, 0, a, 0) : panel(w, z, w.len, 0)
+  const entry = panel(w, 0, w.len, -recess)
+  const x = high.len / 2, u = low.len / 2
+  const cap = panel(w, a - 0.09, z + 0.09, 0.72)
+  block(high, parts, x, high.len, 0, 7.38, lower - 0.03, eave, paint)
+  block(w, parts, door, z - a, 0.67, recess + 0.74, floor + 2.44, lower, paint)
+  roomRoof(high, parts, h, h.roof, tile, h.peak, 4.32)
+  const wing = mirrored ? panel(w, 0, z, 0) : panel(w, a, w.len, 0)
+  roomRoof(wing, parts, { ...h, eave: lower }, h.roof === 'flat' ? 'flat' : 'slope', tile, eave - 0.19, 3.89)
+  if (h.roof !== 'flat') roomRoof(cap, parts, { ...h, eave: lower }, 'hip', tile, lower + 0.51, 1.65)
+  const run = 1.92
+  stoop(entry, door, width, floor, run, near, access, step)
+  return { w, high, low, entry, a, z, x, u, dir, floor, run, lower }
 }
