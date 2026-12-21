@@ -3,7 +3,7 @@ import { iron, ivory, panel, point, shrub, windowPane, type Part } from './house
 import { block } from './surveyDetails'
 import { balcony } from './rowHouse'
 import { driveway } from './forestView'
-import { pairedRooms, pairDrive, pairEntry, type PairHouse } from './avenuePair'
+import { pairedRooms, shutters, pairDrive, pairEntry, type PairHouse } from './avenuePair'
 import { recordProfile } from './surveyLevels'
 
 const homes = new Map<string, PairHouse>([
@@ -88,17 +88,6 @@ const chalk = '0091897', cream = '0088359', stripe = '0096593', ivoryHouse = '00
 const khaki = '0072925', porch = '0148173', green = '0055152', olive = '0065634', grayBoard = '0115747'
 const red = '0141283', white = '0097639', blush = '0142511', spruce = '0137503', moss = '0148303'
 const clay = '0113308', aqua = '0087546', santiago = '0096592'
-
-function shutters(w: Wall, y: number, span: number, color: number, slats: boolean) {
-  for (const s of [-1, 1]) {
-    const x = w.len / 2 + s * (span / 2 + 0.31)
-    w.ledge(color, x, y + 0.89, 0.49, 1.89, 0.09, 0.07)
-    if (slats) for (let j = 0; j < 11; j++)
-      w.ledge(color, x, y + 0.048 + j * 0.164, 0.49, 0.072, 0.06, 0.129)
-    else for (const a of [-1, 1]) for (const b of [-1, 1])
-      w.b.rod(iron, w.pt(x + a * 0.08, y + 0.93, 0.16), w.pt(x, y + 0.93 + b * 0.16, 0.16), 0.035)
-  }
-}
 
 function highRooms(w: Wall, l: Wall, r: Wall, h: PairHouse, id: string) {
   const { eave, peak, trim } = h

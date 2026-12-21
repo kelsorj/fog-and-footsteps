@@ -101,3 +101,14 @@ export function meshFence(fence: Wall, parts: Part[], near: boolean, color: numb
     b.rod(0x948f84, fence.pt((j + 0.5) * fence.len / 21, y + 0.1, 0),
       fence.pt((j + 0.5) * fence.len / 21 + sign * 0.116, y + 1, 0), 0.025)
 }
+
+export function shutters(w: Wall, y: number, span: number, color: number, slats: boolean) {
+  for (const s of [-1, 1]) {
+    const x = w.len / 2 + s * (span / 2 + 0.31)
+    w.ledge(color, x, y + 0.89, 0.49, 1.89, 0.09, 0.07)
+    if (slats) for (let j = 0; j < 11; j++)
+      w.ledge(color, x, y + 0.048 + j * 0.164, 0.49, 0.072, 0.06, 0.129)
+    else for (const a of [-1, 1]) for (const b of [-1, 1])
+      w.b.rod(iron, w.pt(x + a * 0.08, y + 0.93, 0.16), w.pt(x, y + 0.93 + b * 0.16, 0.16), 0.035)
+  }
+}
