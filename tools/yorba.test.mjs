@@ -31,11 +31,11 @@ const routes = new Map([
   ['0029843', [[7, 1.28], [5, 0.8, 0, 39.49]]],
 ])
 
-async function check(t, routes, module, name) {
+async function check(t, routes, module, name, tile = '-33_20') {
   const { server, Batch, contains, Wall, terrain, measuredRoof, point } = await setup(t)
   const homes = await server.ssrLoadModule('/src/' + module + '.ts')
   const yorba = homes[name], yorbaSite = homes[name + 'Site']
-  const lots = read('-33_20').b.filter(lot => yorbaSite(lot.id))
+  const lots = read(tile).b.filter(lot => yorbaSite(lot.id))
   assert.deepEqual(new Set(lots.map(lot => lot.id)), new Set(routes.keys()))
   for (const raw of lots) {
     const { id, p } = raw
@@ -84,3 +84,17 @@ const corners = new Map([
 
 test('Separate Yorba and 35th Avenue entrances across the corner and easement sites', t =>
   check(t, corners, 'yorbaCorners', 'yorbaCorner'))
+
+const bend = new Map([
+  ['0029127', [[12, 1.94], [4, 1.19, 0, 39.19], [3, 5.1, 3.015], [3, 17.32, 3.015]]],
+  ['0067118', [[2, 1.8], [4, 2.1]]],
+  ['0063520', [[3, 5.79], [3, 1.93]]],
+  ['0055932', [[2, 2.08], [2, 4.87, -1.3]]],
+  ['0055178', [[4, 2.79], [9, 1.04, 0, 38.83]]],
+  ['0053580', [[1, 10.67]]],
+  ['0065227', [[3, 2.32], [3, 5.75]]],
+  ['0067824', [[0, 5.7], [0, 1.75]]],
+])
+
+test('Yorba through 36th keeps the corner drives, gallery, gates and stepped entries accessible', t =>
+  check(t, bend, 'yorbaBend', 'yorbaBend', '-34_20'))

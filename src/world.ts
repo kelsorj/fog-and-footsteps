@@ -164,6 +164,7 @@ import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
+import { yorbaBend, yorbaBendSite } from './yorbaBend'
 import { yorbaCorner, yorbaCornerSite } from './yorbaCorners'
 import { yorba, yorbaSite } from './yorba'
 import { southEscondido, southEscondidoSite } from './escondidoSouth'
@@ -671,6 +672,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        yorbaBend(batch, item, near, near && yorbaBendSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         yorbaCorner(batch, item, near, near && yorbaCornerSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         yorba(batch, item, near, near && yorbaSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         southEscondido(batch, item, near, near && southEscondidoSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1563,6 +1565,9 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        // Two private drives facing different streets on the north side of Yorba.
+        if (z === 5000 && x === -8500) cut([-8279.95, 5092.45], [-8279.84, 5100.6], 1.49)
+        if (z === 5000 && x === -8250) cut([-8246.94, 5080], [-8238.61, 5081.13], 1.46)
         // Single drive at 35th on the far side of the garden fence.
         if (x === -8250 && z === 5000) cut([-8216.87, 5093.89], [-8225.47, 5092.96], 1.39)
         // Yorba's eastern drive is separate from the next house's curb cut.
