@@ -168,6 +168,7 @@ import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
 import { taravalWest } from './taravalWest'
 import { formerPortable, sunsetSchool, sunsetSchoolSite } from './sunsetSchool'
 import { westSunset, westSunsetSite } from './westSunset'
+import { kirkhamAvenueEast, kirkhamAvenueEastSite } from './kirkhamAvenueEast'
 import { lawtonAvenueWest, lawtonAvenueWestSite } from './lawtonAvenueWest'
 import { lawtonAvenueEast, lawtonAvenueEastSite } from './lawtonAvenueEast'
 import { moragaAvenueWest } from './moragaAvenueWest'
@@ -711,6 +712,8 @@ function architecture(
         grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
+        (kirkhamAvenueEastSite(id) ? kirkhamAvenueEast(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lawtonAvenueWestSite(id) ? lawtonAvenueWest(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lawtonAvenueEastSite(id) ? lawtonAvenueEast(batch, item, near,
