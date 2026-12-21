@@ -291407,7 +291407,29 @@
       "photo": "30f5afa5423f39af5be5665fd30e7157c093b10dc1b12c14650f83fe21fd5e35",
       "model": "9fa976d8d2542c87549e3dd424bbb69cd84a746b3028f08009fb4e465b06a193",
       "finding": "mismatch",
-      "note": "The blue school has a mural, dark eave and recessed entrance under a canopy. The model shows a three-story green corner."
+      "note": "The blue school has a mural, dark eave and recessed entrance under a canopy. The model shows a three-story green corner.",
+      "recheck": {
+        "revision": "sunset-school",
+        "model": "f5f3f25ab7566b6f3a3165d03f1b1064d6c6be01b92f553d4661139993fedae4",
+        "note": "Two stories of gridded classroom glazing now meet the recessed north wing. A signed canopy covers the entrance and steps beside an original landscape panel. Three walks each reached the main landing and the south exit. Foliage obscures part of the upper wall and the panel is an interpretation.",
+        "registration": {
+          "x": -8609.65,
+          "z": 3244.08,
+          "yaw": 0.4028693,
+          "recordedX": -8603.19,
+          "recordedZ": 3244.43,
+          "source": "678a327adcdb670cc2f19ef934bd6582191c3959e86f9da0244d1c4f9f93efcf"
+        },
+        "alignedBaseline": {
+          "baseline": "07bba175339f0aebc781a935f78dc24f2558696f",
+          "source": "678a327adcdb670cc2f19ef934bd6582191c3959e86f9da0244d1c4f9f93efcf",
+          "date": "2016-09-13",
+          "photo": "d1d2db06664ee9418303d298c967663f25a339813fcd0d5421f54f211e726c5b",
+          "model": "d1635b884c66e63648a8e85471c7d75e3742628930e67d6b79c7b23b77335835",
+          "yaw": 0.4028693,
+          "note": "Three levels of residential windows and narrow doors replaced the blue classroom banks and covered school entrance."
+        }
+      }
     },
     {
       "id": "0000649",
@@ -325230,6 +325252,84 @@
           "recordedX": -8641.75,
           "recordedZ": 3589.79,
           "source": "604e261fd5210fea60acafb3e0f9a2ff5a3cce40c4fde83d650c2c9119e1fc3c"
+        }
+      }
+    },
+    {
+      "id": "0011951",
+      "segment": "1917000",
+      "angle": 4,
+      "baseline": "07bba175339f0aebc781a935f78dc24f2558696f",
+      "source": "a59aa97101e2873c38a10bcd360ef639a1623435a8bcb1236e55eeba6888d919",
+      "date": "2016-09-13",
+      "photo": "d9e36d958c319f3adef459b9d76f2c7371fee5945f6c38a86d58210bd63a37c0",
+      "model": "652c9ce83e050dbd1b0b12ead4f20e0cdc8321ce2c0b5a71ee97f678b637b3f8",
+      "yaw": 0.0874336,
+      "note": "The building above the lawn had a level roof with house windows and a front door facing the bank.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sunset-school",
+        "model": "013e53658bdb087c2e643dd84755711cc9b4cda96923262f8f0955b3d89b8fd8",
+        "note": "Three sloping classroom roof sections now rise behind a planted bank. Two climbs reached the wall and returned to the sidewalk. Trees screen the middle windows and the photo does not resolve the entrance.",
+        "registration": {
+          "x": -8613.31,
+          "z": 3318.91,
+          "yaw": 0.0874336,
+          "recordedX": -8614.64,
+          "recordedZ": 3317.34,
+          "source": "a59aa97101e2873c38a10bcd360ef639a1623435a8bcb1236e55eeba6888d919"
+        }
+      }
+    },
+    {
+      "id": "0068334",
+      "segment": "1917000",
+      "angle": 4,
+      "baseline": "07bba175339f0aebc781a935f78dc24f2558696f",
+      "source": "613231871e3931257ad3e3c9f5c554943ccb1f628948c634835b98f815c556e6",
+      "date": "2016-09-13",
+      "photo": "9a2a17d1c34024ceedd167cb4a8ad29da2f1901cef9df4ef42bbce33380708cd",
+      "model": "f8ef7ca307d693d908f9c5f1ea3e63f2d7d5777e374a7b1f1a023631c29f587a",
+      "yaw": 0.1521671,
+      "note": "The brown house stands where a gray portable classroom appears in the older photo.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sunset-school",
+        "model": "3c1f2040b3b597822771f33f10a81d5a7f3958086fb216adc0991988cbde48a5",
+        "note": "The open area now matches the low returns across the footprint in the 2023 scan. No residential wall remains in the recheck. The 2016 street photo still shows a portable, so present street appearance is unresolved.",
+        "registration": {
+          "x": -8619.22,
+          "z": 3345.9,
+          "yaw": 0.1521671,
+          "recordedX": -8618.01,
+          "recordedZ": 3348.64,
+          "source": "613231871e3931257ad3e3c9f5c554943ccb1f628948c634835b98f815c556e6"
+        }
+      }
+    },
+    {
+      "id": "0005824",
+      "segment": "1917000",
+      "angle": 4,
+      "baseline": "07bba175339f0aebc781a935f78dc24f2558696f",
+      "source": "06d75e91467a0e81148487e4560efa96dfc1f86c276a366bd7b69c6d36db5d51",
+      "date": "2016-09-13",
+      "photo": "43fb368301be8e06b0b89d9034226b1341614d44a3b0ea196c94748c9bc43087",
+      "model": "5369e6a31a40f327dd87d2df0239eee9e9e4b53eec825ed3064222982d6737bc",
+      "yaw": -0.0249982,
+      "note": "A brown residential facade with small windows replaced a low blue building with metal doors, brick and hedges.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sunset-school",
+        "model": "6b74439ee75a8dc839a5a11f674580ef91701e752ebd5795cd42f789203f0ed2",
+        "note": "A broad eave, long window groups, brick planters and an inset glass entry now face the sidewalk. The stair and side ramp reach the same landing and the walker can turn from the ramp to the door. The trees hide the right window divisions and the exact end of the planter.",
+        "registration": {
+          "x": -8622.22,
+          "z": 3364.87,
+          "yaw": -0.0249982,
+          "recordedX": -8620.01,
+          "recordedZ": 3368.54,
+          "source": "06d75e91467a0e81148487e4560efa96dfc1f86c276a366bd7b69c6d36db5d51"
         }
       }
     }

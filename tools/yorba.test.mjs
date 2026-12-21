@@ -603,3 +603,10 @@ const westPacheco = new Map([
 
 test('West side of 41st between Pacheco and Quintara keeps all 24 garages and gates clear at both distances', t =>
   check(t, westPacheco, 'pachecoWest', 'pachecoWest', ['-35_13','-35_14']))
+
+test('Sunset Elementary entrance, south exit, classroom bank and neighboring landing', t =>
+  check(t, new Map([
+    ['0000696', [[5, 11.4, -1.06, 29.8], [7, 47, -1.45], [7, 6.02]]],
+    ['0011951', [[2, 5]]],
+    ['0005824', [[3, 8.15, -0.56, 29.98], [3, 16, 1.37], [3, 5.75]]],
+  ]), 'sunsetSchool', 'sunsetSchool', '-35_13'))

@@ -166,6 +166,7 @@ import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
 import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
 import { taravalWest } from './taravalWest'
+import { formerPortable, sunsetSchool, sunsetSchoolSite } from './sunsetSchool'
 import { westSunset, westSunsetSite } from './westSunset'
 import { pachecoWest } from './pachecoWest'
 import { quintaraWest } from './quintaraWest'
@@ -716,6 +717,8 @@ function architecture(
         southernFronts(batch, item, near, entry.owned) ??
         (vicenteEastSite(id) ? vicenteEast(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (sunsetSchoolSite(id) ? sunsetSchool(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (westSunsetSite(id) ? westSunset(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         pachecoWest(batch, item, near) ??
@@ -1504,6 +1507,7 @@ export class CityWorld {
                 const fence = gardenPlan(lot)
                 if (fence) return [fence]
               }
+              if (key === '-35_13' && formerPortable(lot)) return []
               if (key === '-7_29' && vacantUniversityLot(lot)) return []
               if (key === '-25_8' && emptyIrvingLot(lot)) return []
               if (key === '-19_9') {

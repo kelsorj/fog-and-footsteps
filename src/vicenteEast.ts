@@ -51,7 +51,7 @@ export function vicenteEastSite(id: string) {
 
 const plaster = 0xddceb0, tile = 0x809895
 
-function panes(w: Wall, x: number, y: number, span: number, height: number, nx: number, ny: number, trim = ivory) {
+export function panes(w: Wall, x: number, y: number, span: number, height: number, nx: number, ny: number, trim = ivory) {
   w.face('flat', 0x53616b, x - span / 2, y, span, height, 0.028)
   for (let i = 0; i <= nx; i++)
     w.ledge(trim, x + (i / nx - 0.5) * span, y + height / 2, 0.057, height + 0.045, 0.061, 0.07)
