@@ -2288,3 +2288,31 @@ test('The west Vicente stair connects all three landings to 42nd Avenue', async 
   roundTrip(point, walker, w, [[8.76, 6.5], [8.76, -2.35, 23.86], [9.97, -2.35, 23.86],
     [9.97, 3.11, 26.82], [8.76, 3.11, 26.82], [8.76, -2.35, 29.78]])
 })
+
+test('Ulloa School has separate approaches for the hall, lobby and south exit', async t => {
+  const { server, Batch, terrain, Wall, point, measuredRoof } = await setup(t)
+  const { ulloaSchool } = await server.ssrLoadModule('/src/ulloaSchool.ts')
+  const walker = await walkingGround(t, server, terrain, -8843, 4730, 198)
+  const b = new Batch(terrain, {})
+  function build(id, tile) {
+    const lot = read(tile).b.find(lot => lot.id === id)
+    const parts = ulloaSchool(b, lot, true, { walker, colliders: [] })
+    assert.deepEqual(ulloaSchool(b, { ...lot }, false), parts)
+    assert.equal(ulloaSchool(b, { ...lot, p: lot.p.slice(1) }, true), undefined)
+    for (const part of parts) walker.wall(part.p, part.base, part.top)
+    return function face(edge, x) {
+      const w = new Wall(b, ...lot.p[edge], ...lot.p[edge + 1])
+      assert.ok(measuredRoof(lot, ...point(w, x, -0.13)) > 26)
+      return w
+    }
+  }
+  const hall = build('0000649', '-36_18')
+  const south = build('0001083', '-36_19')
+  roundTrip(point, walker, hall(5, 10.29), [[22.33, 9.6], [22.33, 1.78, 22.3], [10.29, 1.78, 22.83], [10.29, 0.53, 22.83]])
+  const lobby = south(1, 7.21)
+  for (const u of [5.69, 8.73]) roundTrip(point, walker, lobby, [[u, 13.1], [u, 0.55, 23.38]])
+  roundTrip(point, walker, lobby, [[1.47, 13.1], [1.47, 0.55, 23.38], [5.69, 0.55, 23.38]])
+  const yard = south(5, 1.96)
+  roundTrip(point, walker, yard, [[1.96, 14.55], [1.96, 8.94, 23.22], [1.96, 0.55, 23.22]])
+  roundTrip(point, walker, yard, [[18.56, 14.55], [18.56, 7.59], [5.01, 7.59, 23.22], [1.96, 7.59, 23.22], [1.96, 0.55, 23.22]])
+})

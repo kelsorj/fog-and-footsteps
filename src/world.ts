@@ -167,6 +167,7 @@ import { sylvanDrives, sylvanEnd } from './sylvanEnds'
 import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
 import { taravalWest } from './taravalWest'
 import { formerPortable, sunsetSchool, sunsetSchoolSite } from './sunsetSchool'
+import { ulloaSchool, ulloaSchoolSite } from './ulloaSchool'
 import { formerKeyPortable, keySchool, keySchoolSite } from './keySchool'
 import { westSunset, westSunsetSite } from './westSunset'
 import { attachedPorch, lincoln42West, lincoln42WestSite } from './lincoln42West'
@@ -838,6 +839,8 @@ function architecture(
         (vicenteEastSite(id) ? vicenteEast(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (sunsetSchoolSite(id) ? sunsetSchool(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
+        (ulloaSchoolSite(id) ? ulloaSchool(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (keySchoolSite(id) ? keySchool(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??

@@ -291613,7 +291613,38 @@
       "photo": "fb9d41b38a3c00c238e8cc9af409438d7738098e1e030e58ec3f6e9fbb4026b4",
       "model": "b1c33707e7d80154149972754fc14f96c669e2f61641f85f57dbe9beae3b8a23",
       "finding": "mismatch",
-      "note": "There is a broad entrance behind a red screen with glass doors and a paved forecourt. The model has separate solid doors on ochre walls."
+      "note": "There is a broad entrance behind a red screen with glass doors and a paved forecourt. The model has separate solid doors on ochre walls.",
+      "recheck": {
+        "revision": "ulloa-school",
+        "model": "bfc38f223936852ef918669fab82e9cd8acf8cd633173859fb19db1dcda925c4",
+        "note": "Matched the red tile returns and steps, blue piers, two banks of lobby doors and low classroom ribbon. The adjacent angle identifies the school on the projecting return.",
+        "registration": {
+          "x": -8859.77,
+          "z": 4732.83,
+          "yaw": -0.1754012,
+          "recordedX": -8856.77,
+          "recordedZ": 4727.43,
+          "source": "a0801b05f19258bf2ba430637f054023c772c9ee413be0c7c411404f5f6ab63b"
+        },
+        "alignedBaseline": {
+          "baseline": "f88cb9b7e4d4e7c9c47685418e7f826c31bb3b4f",
+          "source": "a0801b05f19258bf2ba430637f054023c772c9ee413be0c7c411404f5f6ab63b",
+          "date": "2016-09-13",
+          "photo": "7f913f5211278f41a2bc0df0045afdb22ff5bb779b3afdce3758d649c25deaa7",
+          "model": "9b148d8342e264da778dcc10f53ea59cbe0029967c3805cfa171358670388bcc",
+          "yaw": -0.1754012,
+          "note": "A single brown door, four short windows and a two-level classroom block stood in place of the school entrance."
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "bfc38f223936852ef918669fab82e9cd8acf8cd633173859fb19db1dcda925c4",
+          "use": "Institutional DAGid_135886_20261208 includes the signed main entrance and southern wing of Ulloa School facing 42nd Avenue.",
+          "roof": "Single-level classrooms under a low flat roof and a taller blue entry canopy at roughly 29 m elevation.",
+          "doors": "Two dark double doors behind a broad stair with a separate straight ramp on the left and a covered exit at the far end of the classroom row.",
+          "windows": "Large gridded lobby glazing between red tile returns. Pale classroom walls have long metal-framed window bands and a thin blue fascia.",
+          "access": "Walked up and back from each lobby door by the steps, crossed the landing by the side ramp and reached the south exit by both its stair and its long ramp in both directions."
+        }
+      }
     },
     {
       "id": "0004367",
@@ -352760,6 +352791,41 @@
           "recordedZ": 4641.4,
           "source": "ac28909330bcbbe00391b7da0795c651b37db2c71edd79caa8f8d635d0eb9f06",
           "photoYaw": 2.5453136
+        }
+      }
+    },
+    {
+      "id": "0000649",
+      "segment": "1946000",
+      "angle": 4,
+      "baseline": "f88cb9b7e4d4e7c9c47685418e7f826c31bb3b4f",
+      "source": "b08b7e42970270c547df74e54068a64f72fc2e2d9e2e92fe5e1683bcdd747a0b",
+      "date": "2016-09-13",
+      "photo": "f105147ddcba9fad9c1a5d133b9f4be7dc71e60bc62f0d2ba87cdee58baa5000",
+      "model": "33ff17662f91ced31ded343c09bc6c6bb1217c0fa112e10cafd4572f6f6ce2c9",
+      "yaw": 0.0599188,
+      "note": "Two tiers of windows on a brown block replaced the tall school hall and its raised approach.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-school",
+        "model": "14064463c02e6266ece5e8a7dca26835bb28f2ba430a4fc95caf9205003926ac",
+        "note": "Rechecked the blue roof edge, central pair and deep windows after lowering the north hall to the measured roof. The view to the right confirms the turn onto the railed approach.",
+        "registration": {
+          "x": -8852.65,
+          "z": 4671.79,
+          "yaw": 0.0599188,
+          "recordedX": -8850.88,
+          "recordedZ": 4668.45,
+          "source": "b08b7e42970270c547df74e54068a64f72fc2e2d9e2e92fe5e1683bcdd747a0b"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "14064463c02e6266ece5e8a7dca26835bb28f2ba430a4fc95caf9205003926ac",
+          "use": "Institutional DAGid_135886_20261208 is the north hall and adjoining classrooms on the signed Ulloa School campus.",
+          "roof": "One tall glazed storey under a flat roof near 27.8 m elevation, slightly above the cream wing set back to the right.",
+          "doors": "Dark paired doors in the center of the tall window wall with a raised landing, retaining wall and hedge.",
+          "windows": "Closely spaced vertical metal frames, transoms and shaded panels fill the broad opening under a narrow blue edge.",
+          "access": "Walked in from the sidewalk at the right, turned left up the long ramp to the double doors and returned through the same landing."
         }
       }
     }
