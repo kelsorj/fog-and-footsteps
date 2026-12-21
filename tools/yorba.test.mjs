@@ -3006,3 +3006,68 @@ const westNoriega43 = new Map([
 
 test('West 43rd below Noriega checks the chapel fence and both paths to twenty houses', t =>
   check(t, westNoriega43, 'noriega43West', 'noriega43West', ['-36_11', '-36_12']))
+
+// First and last facade vertex, garage, door, inset, landing elevation.
+const eastMoraga43 = new Map([
+  ['0134376', [2, 3, 5.66, 0.84, 2.64, 27.37]],
+  ['0146279', [0, 3, 5.19, 0.84, 2.64, 27.3]],
+  ['0139847', [2, 6, 5.72, 0.84, 2.64, 27.23]],
+  ['0095347', [2, 5, 5.07, 1.22, 4.02, 27.16]],
+  ['0135281', [6, 7, 5.86, 2.05, 0.56, null]],
+  ['0143332', [2, 7, 1.83, 4.31, 1.13, 25.29]],
+  ['0143245', [2, 7, 1.88, 4.41, 1.19, 25.15]],
+  ['0143104', [2, 7, 1.76, 4.33, 1.15, 25.02]],
+  ['0141147', [2, 7, 1.89, 4.44, 1.18, 24.88]],
+  ['0144071', [2, 7, 1.86, 4.39, 1.22, 24.74]],
+  ['0141314', [2, 7, 1.84, 4.38, 1.14, 24.62]],
+  ['0137442', [4, 9, 1.79, 4.38, 1.06, 24.6]],
+  ['0066690', [10, 15, 1.83, 4.38, 1.24, 24.29]],
+  ['0144014', [2, 7, 1.81, 4.35, 1.18, 24.34]],
+  ['0141767', [2, 7, 1.82, 4.35, 1.2, 24.18]],
+  ['0122143', [4, 9, 1.82, 4.27, 1.28, 23.91]],
+  ['0140352', [2, 7, 1.84, 4.42, 1.11, 23.86]],
+  ['0143094', [2, 7, 1.79, 4.29, 1.24, 23.66]],
+  ['0132041', [0, 5, 1.9, 4.5, 1.19, 23.69]],
+  ['0122163', [1, 6, 6.21, 3.64, 1.28, 23.47]],
+  ['0123921', [1, 6, 6.19, 3.61, 1.18, 23.28]],
+  ['0113105', [1, 2, 1.92, 4.51, 1.21, 23.05]],
+  ['0141464', [2, 7, 5.79, 0.84, 2.64, 27.54]],
+])
+
+test('East 43rd below Moraga keeps the garage row, porches and slat fence clear at both distances', t => {
+  const routes = new Map()
+  for (const [id, [e, end, garage, door, inset, floor]] of eastMoraga43) {
+    const path = [[e, garage, 0, null, end]]
+    if (inset === 2.64) path.push([e, door, -inset, floor, end, 0.65, 1.54, floor - 1])
+    else if (!floor) path.push([e, door, -inset, null, end])
+    else if (id === '0143094') path.push([e, door, 4.07, null, end])
+    else path.push([e, door, -inset, floor, end, 0.65, id === '0095347' ? 4.41 : 1.92])
+    routes.set(id, path)
+  }
+  return check(t, routes, 'moraga43East', 'moraga43East', '-35_11')
+})
+
+test('East 43rd below Moraga allows a return trip on all four double turns and the split-level stairs', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8751, 2870, 213)
+  const { moraga43East } = await server.ssrLoadModule('/src/moraga43East.ts')
+  const b = new Batch(terrain, {}), lots = read('-35_11').b.filter(lot => eastMoraga43.has(lot.id))
+  assert.equal(lots.length, 23)
+  for (const lot of lots) {
+    const parts = moraga43East(b, lot, true, { walker, colliders: [] })
+    for (const part of parts) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    const [e, end, garage, door, inset, floor] = eastMoraga43.get(id)
+    const w = new Wall(b, ...p[e], ...p[end])
+    roundTrip(point, walker, w, [[garage, 5.86], [garage, 0.39]])
+    if (inset === 2.64) {
+      roundTrip(point, walker, w, [
+        [3.36, 5.86], [3.36, 0.68, floor - 1.93], [door, 0.68, floor - 1], [door, 0.39 - inset, floor],
+      ])
+    } else if (id === '0143094') {
+      roundTrip(point, walker, w, [[door, 5.86], [door, 4.43]])
+      roundTrip(point, walker, w, [[door, 3.21], [door, 0.39 - inset, floor]])
+    } else roundTrip(point, walker, w, [[door, 5.86], [door, 0.39 - inset, floor ?? undefined]])
+  }
+})
