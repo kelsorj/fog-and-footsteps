@@ -2386,3 +2386,37 @@ const westWawona42 = new Map([
 
 test('West 42nd below Wawona keeps 14 entrance pairs and both Sloat garages open', t =>
   check(t, westWawona42, 'wawona42West', 'wawona42West', '-36_19'))
+const eastWawona43 = new Map([
+  ['0118979', [[3, 3.18, 3.42], [1, 0.72, 0, 23.61, null, 0.65, 3.49]]],
+  ['0115152', [[6, 1.89], [2, 0.64, 0, 23.57, null, 0.65, 4.14]]],
+  ['0111792', [[4, 3.15], [4, -0.71]]],
+  ['0123182', [[4, 3.07], [2, 0.54, 0, 23.51, null, 0.65, 3.61]]],
+  ['0081864', [[2, 3.4], [2, 0.99, -0.38], [2, 6.17]]],
+  ['0103367', [[2, 1.88], [2, 5.84, -0.46]]],
+  ['0112258', [[2, 1.83], [2, 5.55, -0.38]]],
+  ['0087271', [[2, 1.98], [2, 5.73, -0.48]]],
+  ['0110824', [[1, 1.95], [1, 5.58, -0.68]]],
+  ['0099803', [[2, 1.95], [2, 5.79, -0.6]]],
+  ['0110097', [[2, 1.89], [2, 5.55, -0.31]]],
+  ['0102697', [[2, 1.97], [2, 5.89, -0.43]]],
+  ['0117509', [[2, 1.86], [5, 1.79], [5, 5.27]]],
+])
+
+test('East 43rd below Wawona keeps three stairways, twin drives and Sloat side garages accessible', t =>
+  check(t, eastWawona43, 'wawona43East', 'wawona43East', '-36_19'))
+
+test('East 43rd below Wawona clears the last riser of all three side entrances', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const { wawona43East } = await server.ssrLoadModule('/src/wawona43East.ts')
+  const walker = await walkingGround(t, server, terrain, -8955, 4858)
+  const b = new Batch(terrain, {})
+  const lots = read('-36_19').b.filter(lot => eastWawona43.has(lot.id))
+  for (const lot of lots) {
+    const parts = wawona43East(b, lot, true, { walker, colliders: [] })
+    for (const part of parts) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    const [e, u, , floor] = eastWawona43.get(id)[1]
+    if (floor) roundTrip(point, walker, new Wall(b, ...p[e], ...p[e + 1]), [[u, 8.24], [u, 0.42, floor]])
+  }
+})
