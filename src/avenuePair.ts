@@ -71,7 +71,7 @@ export function pairEntry(w: Wall, h: PairHouse, style: 'round' | 'point' | 'bar
   return y
 }
 
-export function pairDrive(w: Wall, h: PairHouse, infill: number, lights: number, path = 0xb9af9e) {
+export function pairDrive(w: Wall, h: AvenueHouse, infill: number, lights: number, path = 0xb9af9e) {
   const { garage, span, enamel } = h
   const y = w.b.at(...point(w, garage, 0))
   driveway(w, garage, h.cut, h.reach, path, span + 0.27)
