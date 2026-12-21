@@ -1585,3 +1585,51 @@ test('The walker reaches the raised doors on west 42nd and turns behind the Mora
     roundTrip(point, walker, new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length]), path)
   }
 })
+
+const eastMoraga42 = new Map([
+  ['0128185', [[6, 5.55], [3, 0.46]]],
+  ['0138329', [[2, 5.81], [2, 2.01]]],
+  ['0128572', [[2, 5.58], [2, 2.03]]],
+  ['0116897', [[2, 5.84], [2, 1.87]]],
+  ['0116749', [[2, 5.68], [2, 1.72]]],
+  ['0064745', [[8, 5.43], [8, 1.73]]],
+  ['0037163', [[6, 5.37], [6, 1.68]]],
+  ['0117280', [[2, 5.52], [2, 1.85]]],
+  ['0117346', [[6, 5.46], [6, 1.69]]],
+  ['0123673', [[8, 5.55], [8, 1.52, -1.43]]],
+  ['0119163', [[2, 5.51], [2, 1.66]]],
+  ['0127476', [[6, 5.49], [6, 1.79]]],
+  ['0128911', [[2, 5.72], [2, 1.97]]],
+  ['0133398', [[2, 5.57], [2, 1.92]]],
+  ['0023213', [[4, 5.66], [4, 1.99], [4, 3.55, 1.77]]],
+  ['0134615', [[2, 5.56], [2, 1.92]]],
+  ['0134025', [[2, 5.76], [2, 1.96]]],
+  ['0123567', [[10, 5.56], [10, 1.72]]],
+  ['0126988', [[2, 5.78], [2, 1.76]]],
+  ['0114210', [[0, 5.55], [0, 1.99]]],
+  ['0129851', [[1, 6.13], [1, 3.36, -1.6, 26.28, null, 0.65, 1.73]]],
+  ['0120010', [[1, 6.15, 0, null, 4], [1, 3.54, -1.38, 26.47, 4, 0.65, 1.95]]],
+  ['0118573', [[1, 2.15], [4, 0.69], [1, -0.66, 0.04]]],
+])
+
+test('East 42nd south of Moraga keeps both side notches, two raised entries and the drives clear', t =>
+  check(t, eastMoraga42, 'moraga42East', 'moraga42East', '-35_11'))
+
+test('Noriega split levels meet the low roofs and carry the walker to each landing', async t => {
+  const { server, terrain, Wall, Batch, point, contains } = await setup(t)
+  const { moraga42East } = await server.ssrLoadModule('/src/moraga42East.ts')
+  const walker = await walkingGround(t, server, terrain, -8661, 2955)
+  const b = new Batch(terrain, {})
+  const lots = read('-35_11').b
+  for (const [id, level] of [['0129851', 30.42], ['0120010', 30.57], ['0118573', 30.25]]) {
+    const lot = lots.find(lot => lot.id === id)
+    const parts = moraga42East(b, lot, true, { walker, colliders: [] })
+    for (const part of parts) walker.wall(part.p, part.base, part.top)
+    const [[e, garage, , , end], [, door, v, floor]] = eastMoraga42.get(id)
+    const wall = new Wall(b, ...lot.p[e], ...lot.p[end ?? e + 1])
+    const belowRoof = point(wall, garage, -0.13)
+    assert.ok(parts.some(part => part.base <= level - 0.96 && part.top >= level + 0.4 &&
+      contains(part.p, ...belowRoof)), id)
+    if (floor) roundTrip(point, walker, wall, [[door, 4.91], [door, v + 0.54, floor]])
+  }
+})
