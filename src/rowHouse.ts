@@ -1,8 +1,8 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { hip, iron, ivory, panel, point, railing, shell, volume, type Part } from './houseDetails'
+import { arch, hip, paneled, windowPane, iron, ivory, panel, point, railing, shell, volume, type Part } from './houseDetails'
 import { driveway } from './forestView'
 import type { Access } from './portalSteps'
-import { block, projection, stoop } from './surveyDetails'
+import { block, gate, projection, stoop } from './surveyDetails'
 import { saddle } from './escondido'
 
 // Edges in the footprint are *upper* walls. A stepped outline includes
@@ -134,5 +134,25 @@ export function garageArch(w: Wall, g: number, span: number, floor: number, pain
     }
     w.b.quad('flat', paint, pt(j, false), pt(j, true), pt(j + 1, true), pt(j + 1, false))
     w.b.rod(paint, pt(j, false), pt(j + 1, false), 0.083)
+  }
+}
+
+export function paneledDrive(w: Wall, h: AvenueHouse, x = h.garage, lights = 0) {
+  const { span, enamel } = h, y = w.b.at(...point(w, x, 0))
+  driveway(w, x, h.cut, h.reach, 0xbab3a7, span + 0.23)
+  paneled(w, x, span, y, enamel, enamel)
+  if (lights) windowPane(w, x, y + 1.38, span - 0.16, 0.39, lights, 0.13, 0x726453)
+  return y
+}
+
+export function crossGate(w: Wall, h: AvenueHouse, rounded = false) {
+  const { door, width = 1.41, paint } = h
+  const y = w.b.at(...point(w, door, 0))
+  if (rounded) arch(w, door, y, width * 0.53, 2.15, 0.4, 0.031, paint, iron)
+  gate(w, door, width, 0x45413e, true)
+  for (let j = -2; j <= 2; j++) for (const z of [0.35, 1.18]) {
+    const u = door + j * width * 0.175
+    for (const s of [-1, 1]) w.b.rod(0xb8b1a8, w.pt(u + s * 0.09, y + z, 0.18),
+      w.pt(u - s * 0.09, y + z + 0.47, 0.18), 0.023)
   }
 }

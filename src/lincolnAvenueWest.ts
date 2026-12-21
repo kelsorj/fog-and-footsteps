@@ -1,8 +1,8 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { arch, bay, garage, iron, ivory, panel, paneled, point, roundel, shell, shrub, windowPane, type Part } from './houseDetails'
-import { block, gate, projection, stoop } from './surveyDetails'
+import { arch, bay, garage, iron, ivory, panel, point, roundel, shell, shrub, windowPane, type Part } from './houseDetails'
+import { block, projection, stoop } from './surveyDetails'
 import { driveway } from './forestView'
-import { avenueSteps, balcony, garageArch, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
+import { avenueSteps, balcony, garageArch, crossGate as bars, paneledDrive as drive, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
 import { recordProfile } from './surveyLevels'
 import { saddle } from './escondido'
 import { portalSteps, type Access } from './portalSteps'
@@ -65,26 +65,6 @@ const homes = new Map<string, House & { end?: number }>([
 ])
 
 export const lincolnAvenueWestSite = (id: string) => homes.has(id)
-
-function drive(w: Wall, h: House, x = h.garage, lights = 0) {
-  const { span, enamel } = h, y = w.b.at(...point(w, x, 0))
-  driveway(w, x, h.cut, h.reach, 0xbab3a7, span + 0.23)
-  paneled(w, x, span, y, enamel, enamel)
-  if (lights) windowPane(w, x, y + 1.38, span - 0.16, 0.39, lights, 0.13, 0x726453)
-  return y
-}
-
-function bars(w: Wall, h: House, rounded = false) {
-  const { door, width = 1.41, paint } = h
-  const y = w.b.at(...point(w, door, 0))
-  if (rounded) arch(w, door, y, width * 0.53, 2.15, 0.4, 0.031, paint, iron)
-  gate(w, door, width, 0x45413e, true)
-  for (let j = -2; j <= 2; j++) for (const z of [0.35, 1.18]) {
-    const u = door + j * width * 0.175
-    for (const s of [-1, 1]) w.b.rod(0xb8b1a8, w.pt(u + s * 0.09, y + z, 0.18),
-      w.pt(u - s * 0.09, y + z + 0.47, 0.18), 0.023)
-  }
-}
 
 function paired(w: Wall, h: House, parts: Part[], id: string, near: boolean) {
   const { eave, paint, trim = ivory } = h

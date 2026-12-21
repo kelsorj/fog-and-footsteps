@@ -1099,3 +1099,61 @@ const westLincoln = new Map([
 
 test('West 41st from Lincoln to Irving keeps garage pairs, front stairs and the corner stores accessible', t =>
   check(t, westLincoln, 'lincolnAvenueWest', 'lincolnAvenueWest', ['-34_7']))
+
+const eastLincoln42 = new Map([
+  ['0041496', [[3, 14.89], [3, 8.92], [2, 1.92], [2, 4.45], [2, 6.98]]],
+  ['0094082', [[2, 1.54], [2, 4.36], [2, 6.66], [2, -2.14, 3.68]]],
+  ['0045117', [[2, 4.96], [2, 1.39]]],
+  ['0130473', [[6, 5.91], [6, 4.04, 0, 29.84, null, 0.65, 3.21], [6, 1.54, 2.86]]],
+  ['0145600', [[2, 5.04], [2, 1.59]]],
+  ['0131486', [[2, 5.27], [2, 1.66]]],
+  ['0110458', [[8, 5.11], [8, 1.53]]],
+  ['0085771', [[0, 6.24, 0, null, 4], [0, 6.8, 0, null, 4], [0, 0.63, 0, null, 4]]],
+  ['0081570', [[2, 1.82, 0, null, 5], [2, 1.32, 0, null, 5], [2, 7.11, 0, null, 5]]],
+  ['0131834', [[0, 5.81], [0, 6.23]]],
+  ['0128137', [[6, 5.47], [6, 2.12]]],
+  ['0106738', [[7, 5.55], [7, 2.04]]],
+  ['0080328', [[0, 5.75], [0, 1.79]]],
+  ['0091573', [[5, 2.58, 0, null, 7], [5, 6.11, 0, null, 7]]],
+  ['0101459', [[6, 2.74, 0, null, 8], [6, 6.44, 0, null, 8]]],
+  ['0106943', [[0, 5.84], [0, 1.77]]],
+  ['0057871', [[4, 1.19, 0, 28.71, null, 0.65, 2.03]]],
+  ['0135081', [[1, 4.61, 0, null, 4], [1, 2.36, 4.23, null, 4], [1, 1.25, 0.54, null, 4]]],
+  ['0143474', [[3, 4.97], [3, 1.57]]],
+  ['0123776', [[2, 5.48], [2, 1.52]]],
+  ['0086760', [[0, 5.34], [0, 1.42]]],
+])
+
+test('East 42nd from Lincoln to Irving keeps the four corner drives, stoops and gates accessible', t =>
+  check(t, eastLincoln42, 'lincoln42East', 'lincoln42East', ['-35_7']))
+
+test('East 42nd return flights clear the bay soffits and meet both landings', async t => {
+  const { server, Batch, contains, Wall, terrain, point } = await setup(t)
+  const { lincoln42East } = await server.ssrLoadModule('/src/lincoln42East.ts')
+  const block = read('-35_7').b
+  for (const [id, door, floor, center, foot, end, lower] of [
+    ['0130473', 0.79, 31.31, 0.55, 3.32, 1.51, 29.84],
+    ['0085771', 6.8, 31.01, 1.91, 1.32, 4.89],
+    ['0081570', 1.32, 31.1, 1.91, 6.51, 2.86],
+    ['0131834', 6.23, 30.71, 0.78, 1.22, 4.45],
+  ]) {
+    const lot = block.find(l => l.id === id)
+    const [e, , , , last] = eastLincoln42.get(id)[0]
+    const access = { walker: { box: (...args) => args }, colliders: [] }
+    const b = new Batch(terrain, {}), w = new Wall(b, ...lot.p[e], ...lot.p[last ?? e + 1])
+    const parts = lincoln42East(b, lot, true, access)
+    const bottom = lower ?? terrain.at(...point(w, foot, center))
+    const clear = (x, z, y) => {
+      const pt = point(w, x, z)
+      assert.ok(!parts.some(p => p.base < y + 1.79 && p.top > y + 0.21 && contains(p.p, ...pt)),
+        id + ' blocked at ' + [x, z, y])
+    }
+    assert.ok(access.colliders.some(c => Math.abs(c[1] + c[4] / 2 - floor) < 0.01), id)
+    for (const d of [-0.32, 0, 0.32]) {
+      for (let i = 0; i <= 80; i++)
+        clear(foot + (end - foot) * i / 80, center + d, bottom + (floor - bottom) * i / 80)
+      for (let i = 0; i <= 30; i++) clear(end + (door - end) * i / 30, center + d, floor)
+      for (let z = 0.08; z < center; z += 0.08) clear(door + d, z, floor)
+    }
+  }
+})
