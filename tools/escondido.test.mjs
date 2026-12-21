@@ -55,6 +55,11 @@ async function check(t, paths, module, name) {
       assert.ok(parts.every(part => part.top > part.base && part.p.flat().every(Number.isFinite)), id)
       assert.ok(parts.some(part => Math.abs(part.top - lot.top) < 0.001), id)
       const solid = (pt, h) => parts.some(part => part.base < h && part.top > h && contains(part.p, ...pt))
+      if (id === '0039822') {
+        const room = new Wall(b, ...p[1], ...p[2])
+        for (const u of [-0.26, 4.27]) assert.ok(solid(point(room, u, 1.26), 39.7), 'palm trunk')
+        for (let u = -1; u < 5; u += 0.2) assert.ok(!solid(point(room, u, 0.59), 39.7), 'walk behind palms')
+      }
       for (const [e, u, d = 0, floor] of paths.get(id)) {
         const w = new Wall(b, ...p[e], ...p[(e + 1) % p.length])
         const y = floor ?? terrain.at(...point(w, u, d))
@@ -82,3 +87,26 @@ async function check(t, paths, module, name) {
 
 test('North Escondido garages, pickets, entry headroom and upper landings', t =>
   check(t, north, 'escondido', 'escondido'))
+
+const south = new Map([
+  ['0055829', [[7, 1.77], [3, 1.17, 0, 40.4]]],
+  ['0058002', [[3, 1.77]]],
+  ['0050183', [[7, 1.94], [3, 0.96, 0, 40.34]]],
+  ['0057702', [[3, 1.78]]],
+  ['0057395', [[7, 1.79]]],
+  ['0057249', [[3, 1.79]]],
+  ['0057258', [[7, 1.79], [3, 1.09, 0, 40.25]]],
+  ['0056486', [[3, 1.8]]],
+  ['0042597', [[7, 1.81], [3, 1.07, 0, 40.15]]],
+  ['0056737', [[3, 1.8]]],
+  ['0039822', [[7, 1.81]]],
+  ['0056295', [[3, 1.81]]],
+  ['0039690', [[9, 1.8]]],
+  ['0050240', [[3, 1.79]]],
+  ['0055378', [[7, 1.78]]],
+  ['0055271', [[3, 1.78]]],
+  ['0014849', [[3, 3.26], [1, 12.33, 0, 38.98], [3, 7.49, -0.71]]],
+])
+
+test('South Escondido paired driveways, side steps and corner fence', t =>
+  check(t, south, 'escondidoSouth', 'southEscondido'))

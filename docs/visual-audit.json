@@ -25610,7 +25610,29 @@
       "photo": "2d6dcf42d9e97b19600cd184c60b0db8eb953b1fa7844a267dbae165afcb384c",
       "model": "fe0bc6c89d59858c7722cfb3a512ef3744d8fd0dac4cdb5d7bb69c93763dff40",
       "finding": "partial",
-      "note": "Oblique street view with trees hiding the entry beside a light window bay."
+      "note": "Oblique street view with trees hiding the entry beside a light window bay.",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "338738c22b985bdab684dcff11edddc0567fcba772536a6f99bdefc7e779a9b6",
+        "note": "Restored the light bay return, gable over the garage and rising red steps. The hedge hides part of the stair and garage.",
+        "registration": {
+          "x": -8072.17,
+          "z": 5148.16,
+          "yaw": 0.697778,
+          "recordedX": -8075.75,
+          "recordedZ": 5150.2,
+          "source": "4cd3e3f01835d1bab6bc026a33a473027177417df5a1aa348667e8a61ec8c265"
+        },
+        "alignedBaseline": {
+          "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+          "source": "4cd3e3f01835d1bab6bc026a33a473027177417df5a1aa348667e8a61ec8c265",
+          "date": "2016-09-13",
+          "photo": "c3e8fb2d9e11df062e7fff3bed39d6da435c641241c1c759df20b09cd616d2d8",
+          "model": "81bbcdce053048883530421972595f5eff30aaeb6e710397a53d276938b2ef62",
+          "yaw": 0.697778,
+          "note": "A red door and dark stacked windows stand where a low corner bay meets a side stair."
+        }
+      }
     },
     {
       "id": "0047366",
@@ -25941,7 +25963,29 @@
       "photo": "b0e2d92a0df42e68b0767db957cad7ddab51321665e7a541ccc9b3787168d080",
       "model": "2e8cfaf50663dc670429d9aae69a36c4017c42683ff2745f61617f1c7b48c70a",
       "finding": "partial",
-      "note": "A red-trimmed window at right and low side wall beyond. The frame is directed down the street."
+      "note": "A red-trimmed window at right and low side wall beyond. The frame is directed down the street.",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "de3282b05a580ddb2546494035ff891b8964b20ec1cd611aa83c89596ecd6b39",
+        "note": "The white divided garage sits below a pair of windows. Added a brick base to the projecting room. The tree leaves the lower wall partly hidden.",
+        "registration": {
+          "x": -8113.87,
+          "z": 5144.96,
+          "yaw": 0.5332847,
+          "recordedX": -8114.5,
+          "recordedZ": 5145.34,
+          "source": "5fd634185d7492edeb73f735e4561f1e93cf422809a9cffefd7c19afefc51e8a"
+        },
+        "alignedBaseline": {
+          "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+          "source": "5fd634185d7492edeb73f735e4561f1e93cf422809a9cffefd7c19afefc51e8a",
+          "date": "2016-09-13",
+          "photo": "85899c25ea1b683016844e185843dff40f4ade52f6811bdcb9bc3e325c31f9c6",
+          "model": "277b125445d47fb74d9e76d489f223dbe9a3fb47d904466d50a7b6b1ff4b58e5",
+          "yaw": 0.5332847,
+          "note": "Two identical rows of windows fill the area of the light garage and brick base."
+        }
+      }
     },
     {
       "id": "0050183",
@@ -313821,6 +313865,414 @@
           "recordedX": -7899.28,
           "recordedZ": 5149.1,
           "source": "cdc05a50cccd0e450fce0461df4c76df595d99ea7a1532277475557306b29529"
+        }
+      }
+    },
+    {
+      "id": "0055829",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "34e80f5d288d5e38e1df607a1855a9dcefd0f5adf172d8dba41add0ef6acc161",
+      "date": "2016-09-13",
+      "photo": "1e86b222c0a14b8a0afe925ccc7c326beeb0fb19b3fe5737906365beddfc98ac",
+      "model": "48cd1ede0640200f0c26d79799b87c5383de72e717081e730f788d3d23d586fd",
+      "yaw": 1.0389407,
+      "note": "Two tiers of dark glazing and a red street door fill the garage, lower front room and stair return.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "ffb616872fd739576bb3d19df1a175276319e6a4bd25b804046a9dc9cb7955db",
+        "note": "The second angle shows a divided garage behind the clipped hedge, white shutters and a side stair against the chimney. The garden is simplified.",
+        "registration": {
+          "x": -8137.35,
+          "z": 5140.34,
+          "yaw": 1.0389407,
+          "recordedX": -8136.5,
+          "recordedZ": 5140.38,
+          "source": "34e80f5d288d5e38e1df607a1855a9dcefd0f5adf172d8dba41add0ef6acc161"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "ffb616872fd739576bb3d19df1a175276319e6a4bd25b804046a9dc9cb7955db",
+          "use": "Residential DAGid_137555_20261208 matches a corner house with private drive and raised side entrance.",
+          "roof": "The projecting room has a low hip in front of a taller two-level return. A chimney stands between its side glass and the stairs.",
+          "doors": "The segmented pale garage is left of the hedge from the street. The recessed dark entry sits above red steps at the right.",
+          "windows": "Broad shuttered glazing and a narrow side light wrap the low room. There is a separate tall pair over the garage and smaller lights on the return.",
+          "access": "From the road the garage and raised door both stop the walker 0.33 m out. The stairs reach 40.41 m. Both routes reverse."
+        }
+      }
+    },
+    {
+      "id": "0058002",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "87f008c1a21e16371b3c65b483128f04cb6342ee32cee80c946b68fb682d9d5f",
+      "date": "2016-09-13",
+      "photo": "1a9154dc5918745e205f19acaed7480f8fbe231ed113da3b7c18f984299f3762",
+      "model": "4763411a850132f21534c91eab243b7fbcc27e4b0bb19c4db91174089d3c37e8",
+      "yaw": -3.6898918,
+      "note": "The dark box omits the gable and puts a red door at the front window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "9e53fae5bb0233960515018e604a01d241e2c1240fb0df073f9ea6d4788f7043",
+        "note": "The yellow front room has a shallow gable and shuttered window ahead of the divided garage. The side doorway is hidden by the projection.",
+        "registration": {
+          "x": -8103.53,
+          "z": 5146.68,
+          "yaw": -3.6898918,
+          "recordedX": -8105.09,
+          "recordedZ": 5146.73,
+          "source": "87f008c1a21e16371b3c65b483128f04cb6342ee32cee80c946b68fb682d9d5f"
+        }
+      }
+    },
+    {
+      "id": "0050183",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "5fd634185d7492edeb73f735e4561f1e93cf422809a9cffefd7c19afefc51e8a",
+      "date": "2016-09-13",
+      "photo": "fc9a3e7b65840e52ce9bb3ce6232bdf8c8f7b2412d7d0c9b5361cec34e146bda",
+      "model": "44e20a4df82f1d4222ee1a7d74ab81fc89431508c142ce223aa978867d8d4a55",
+      "yaw": 0.8506583,
+      "note": "Brown walls with two rows of square windows omit the red tiled gable, corner glazing and recessed porch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "ad93f6aa30e16c0f8f7d446b2a6bb2f35953dc9b7518f186cc53e235c0375f7d",
+        "note": "A second view confirms the peach return, chimney and cover over the raised entrance. The rebuilt room has red bands and three upright marks beside the wraparound window.",
+        "registration": {
+          "x": -8113.87,
+          "z": 5144.96,
+          "yaw": 0.8506583,
+          "recordedX": -8114.5,
+          "recordedZ": 5145.34,
+          "source": "5fd634185d7492edeb73f735e4561f1e93cf422809a9cffefd7c19afefc51e8a"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "ad93f6aa30e16c0f8f7d446b2a6bb2f35953dc9b7518f186cc53e235c0375f7d",
+          "use": "Residential DAGid_137557_20261208 matches a house with a private drive alongside the adjoining grey home.",
+          "roof": "There are two levels on the left with a tiled gable over the garage. A hip steps down over the projecting room with another gable behind.",
+          "doors": "A light tan garage sits below the left upper window. The right return leads past a pale chimney to steps under the porch roof.",
+          "windows": "A pair over the garage and large front and side lights with dark red trim replace the uniform upper and lower grid.",
+          "access": "The garage and recessed door each stop the walker at 0.33 m. The steps reach 40.35 m and the return clears the chimney."
+        }
+      }
+    },
+    {
+      "id": "0057395",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "81b4d4d0241ab2917f4683fd9f0ebce3a7e035eba74d21f11a5bd1c8f07ebc05",
+      "date": "2016-09-13",
+      "photo": "6de47b3673606f0c044b46e18bd387c6e45d13c00f88c2bc39dd5365314d57bd",
+      "model": "63ea1996ddb4e346aa5f2e82d6c2ecbdeae59a3adcf085a49c7be48b953460d3",
+      "yaw": 0.8565967,
+      "note": "A green street door and even-height block replace the dark garage and shorter pink wing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "35e1cfe6a4446b8317edf133bbd919728a36c46d4452e0520384b04b8e6d93ff",
+        "note": "The dark garage, pink horizontal bands and front room now line up behind the tree. Its branches hide the window and the right approach.",
+        "registration": {
+          "x": -8089.94,
+          "z": 5146.47,
+          "yaw": 0.8565967,
+          "recordedX": -8091.41,
+          "recordedZ": 5147.95,
+          "source": "81b4d4d0241ab2917f4683fd9f0ebce3a7e035eba74d21f11a5bd1c8f07ebc05"
+        }
+      }
+    },
+    {
+      "id": "0057249",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "b8066eed4226876cd89e8feea343c8dd578ef2d020bf004f4f4b65d6b1c54dd2",
+      "date": "2016-09-13",
+      "photo": "4b936d029c8f89973bbd99f42bca55f8527f98b53a2a32b9968417b7406518a6",
+      "model": "7e4b849684079dae785a9915a3d4e4868cd0d0c7c8c60da4c255441f1174f296",
+      "yaw": 0.7606353,
+      "note": "The white garage has an extra green entrance alongside it. The projecting low room is missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "1b89058956f74600b1f2922ffa5a79ec6594e8e369cb66c918ec4e08d7d561be",
+        "note": "The taller ochre wing now carries a single upper pair above the white garage. The tall shrub partly covers the side approach.",
+        "registration": {
+          "x": -8081.92,
+          "z": 5146.44,
+          "yaw": 0.7606353,
+          "recordedX": -8083.72,
+          "recordedZ": 5149.03,
+          "source": "b8066eed4226876cd89e8feea343c8dd578ef2d020bf004f4f4b65d6b1c54dd2"
+        }
+      }
+    },
+    {
+      "id": "0056486",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "692f193ad1c2ac6259f38341fd9bdd54e56d31235f5ec4f7e218e88f23922e1c",
+      "date": "2016-09-13",
+      "photo": "84031128ece8c34bb896b3975723f6571a5bf4708e179e4ddf3eabcbeaf777f7",
+      "model": "ff2a762d540da3875f7ecc0362b4e5ba4466f335f0ca098454a138e45a0b5434",
+      "yaw": -3.619,
+      "note": "Uniform windows at two heights replace the white-trimmed corner window and shallow roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "4788cc96106832448b2015972e0e29be075d18b8636a24c44dcc49c0ca64b276",
+        "note": "A darker wall now carries two panes with a light sill and a side pane. The small tree and angle screen the driveway and entry.",
+        "registration": {
+          "x": -8030.17,
+          "z": 5154.75,
+          "yaw": -3.619,
+          "recordedX": -8016.67,
+          "recordedZ": 5157.56,
+          "source": "692f193ad1c2ac6259f38341fd9bdd54e56d31235f5ec4f7e218e88f23922e1c"
+        }
+      }
+    },
+    {
+      "id": "0042597",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "8f2a0394975a89f251d27995be9991d4669d6560957d2e18a701e0ddc85685ce",
+      "date": "2016-09-13",
+      "photo": "cbfc61a52ca19a73e0b0972bd49eed0f4cb58f0a94732230aa382fbcfd41e553",
+      "model": "3e89654c3280ae85b36efbfa6d631861fec8bf71c200827da0aa1e7a2d0798fd",
+      "yaw": -3.6083548,
+      "note": "A box with matching square windows omits the divided garage, shuttered gable and raised porch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "a35c06bebbb8ff4d8917933529546e97b2a042051502d9024f67e9574c8fa888",
+        "note": "The red house now has a projecting gable and chimney next to a flight of red steps. The upper setback follows the later roof returns and is partly out of frame.",
+        "registration": {
+          "x": -8019.33,
+          "z": 5154.71,
+          "yaw": -3.6083548,
+          "recordedX": -8004.87,
+          "recordedZ": 5158.96,
+          "source": "8f2a0394975a89f251d27995be9991d4669d6560957d2e18a701e0ddc85685ce"
+        }
+      }
+    },
+    {
+      "id": "0056737",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "a0036d578a7a4689e4f450d8b45fb7dd09858946ca933159aed276dfbce07236",
+      "date": "2019-12-14",
+      "photo": "e3d451475322332a5b17e9e836a61c7a94caa3329c2f10091803046d78b2dd2d",
+      "model": "4738dfb96079c5c688677019f66e41da2b3a4003174c6eb7259a00e74617a404",
+      "yaw": 0.536678,
+      "note": "The grey block with stacked dark openings omits the white gable with black trim.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "830dca5f7de775594e37b3bf008d7a36ee4a76e7a2a4f80f5d5f3d57f77d4cd9",
+        "note": "Added the dark-rimmed gable over a recessed garage. Parked cars hide the lower front, so its finish and entrance remain estimates.",
+        "registration": {
+          "x": -8041.4,
+          "z": 5153.13,
+          "yaw": 0.536678,
+          "recordedX": -8048,
+          "recordedZ": 5153.74,
+          "source": "a0036d578a7a4689e4f450d8b45fb7dd09858946ca933159aed276dfbce07236"
+        }
+      }
+    },
+    {
+      "id": "0039822",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "ef52331fa877742fce6d814401bd4de42678bf96913ea5413fcb98f6fa314d12",
+      "date": "2016-09-13",
+      "photo": "21c9b1d945bdc4b3d76320b39f70ce386295793df36617f2e9a92fe299f066b3",
+      "model": "077656bbc28ab662966924781aeb8444e1451fc8d590ea06dda98c135af7db1b",
+      "yaw": -3.6476452,
+      "note": "A plain brown front lacks the palms, dark garage and change in roof height.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "54cd9c3ef1367ccd43ba1c507e0f237b92d0d17ebc723e79caa4fc4012196ab9",
+        "note": "The white front now steps up behind the gable, with two solid palm trunks by the front window. The entry behind the trees remains hidden.",
+        "registration": {
+          "x": -7993.25,
+          "z": 5158.17,
+          "yaw": -3.6476452,
+          "recordedX": -7972.7,
+          "recordedZ": 5162.68,
+          "source": "ef52331fa877742fce6d814401bd4de42678bf96913ea5413fcb98f6fa314d12"
+        }
+      }
+    },
+    {
+      "id": "0056295",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "d15b1eab12d58ae61f7cb284345e3e756b3feeeb5efc87fdfbd380d0a1016bdf",
+      "date": "2016-09-13",
+      "photo": "4215f8104f093ec1e94f2b26f0cb98b1707a795f24a2e927d34fdee16cc8de86",
+      "model": "843c866a409538dc68c6ed49dc6e1b8d39c85e425c97b2d2eeedd66b2c8253ec",
+      "yaw": 0.5421068,
+      "note": "A two-storey brown grid replaces the light garage and narrow upper light behind the palms.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "a924ac3aec7bcb1edb3ad5395c82796649dfa5b0b9dae231641d04d8f3b9295e",
+        "note": "The cream house now has a setback door with divided panels and light shutters. Neighbouring trees and the angle hide the side entrance.",
+        "registration": {
+          "x": -8015.71,
+          "z": 5155.48,
+          "yaw": 0.5421068,
+          "recordedX": -8028.25,
+          "recordedZ": 5153.06,
+          "source": "d15b1eab12d58ae61f7cb284345e3e756b3feeeb5efc87fdfbd380d0a1016bdf"
+        }
+      }
+    },
+    {
+      "id": "0039690",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "248fece31fe716281d6f397bc219fd66a5ed02ab97c58318fdf03b793ab85b4d",
+      "date": "2016-09-13",
+      "photo": "06e7d7c85a4c76696b683129a11054707cc366a55e6473b756b3d062c5417c74",
+      "model": "87fb822aef0c93fa02afa7e2adcc04fa340ef01a6b841eb980a9632394f27f91",
+      "yaw": 0.7220932,
+      "note": "An even-height green block with a street door omits the high return and small side light.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "3eb6b0e4f09ce3ea30a6b0e5a28fcffc5f92a11b707f1f712eff921e0d78ba6d",
+        "note": "The long upper light sits behind the low green room with its square side opening. The hedges and neighbouring car hide part of the garage.",
+        "registration": {
+          "x": -7994.53,
+          "z": 5158.47,
+          "yaw": 0.7220932,
+          "recordedX": -8007.41,
+          "recordedZ": 5154.98,
+          "source": "248fece31fe716281d6f397bc219fd66a5ed02ab97c58318fdf03b793ab85b4d"
+        }
+      }
+    },
+    {
+      "id": "0050240",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "248fece31fe716281d6f397bc219fd66a5ed02ab97c58318fdf03b793ab85b4d",
+      "date": "2016-09-13",
+      "photo": "eee491328090073c4da0419b75e803d2f279666c7866ea0152005d4944cbc063",
+      "model": "201ef8de7ac2a98faedad2b7cb6f7302dd9877b975ac3f98ec6f05b54c61072e",
+      "yaw": 0.4619607,
+      "note": "The dark frontage has no change of level between garage and living room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "d24d07e0c73017b371f32f49a6a128fc92e4fd632249ca59dd48e8f0bce572d4",
+        "note": "Added a low pale corner room, stepped upper level and single garage. The neighbouring green home screens the pedestrian entry.",
+        "registration": {
+          "x": -7994.53,
+          "z": 5158.47,
+          "yaw": 0.4619607,
+          "recordedX": -8007.41,
+          "recordedZ": 5154.98,
+          "source": "248fece31fe716281d6f397bc219fd66a5ed02ab97c58318fdf03b793ab85b4d"
+        }
+      }
+    },
+    {
+      "id": "0055378",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "587f3c2c5565933c80b50f87dcce355467e774be3164a196bca52c01fcd2c720",
+      "date": "2016-09-13",
+      "photo": "dacb7e486976600173ee24233723acab805b3e121556215f900b8e00613e04d8",
+      "model": "7fdb02f64af7324df29a352eb6014679f8080b520a5c9d0b01f172fedd90b337",
+      "yaw": -3.5884558,
+      "note": "A tall brown grid stands where a navy house has white shutters and a divided garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "765918aec3330cafd745500f5011b205760bba2e2378326f4ab02e84886c033a",
+        "note": "The divided garage and upper shutters are now framed in blue. The hedge also follows the front room. The porch is behind the projection.",
+        "registration": {
+          "x": -7943.15,
+          "z": 5163.0,
+          "yaw": -3.5884558,
+          "recordedX": -7942.39,
+          "recordedZ": 5164.41,
+          "source": "587f3c2c5565933c80b50f87dcce355467e774be3164a196bca52c01fcd2c720"
+        }
+      }
+    },
+    {
+      "id": "0055271",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "04b5a21cf36b83759da47ec1fb2d26024c01ac2a2d267604ffeb9b1a4fe76bd9",
+      "date": "2016-09-13",
+      "photo": "5bd5248a903c0da3d2d1d5433d91b48ddac60cf364f0533a2f0e90d0abc850ff",
+      "model": "4e73dd756b628f24f8f0d88a0a936f0a1fbf200258341312fd2c01b69e45a018",
+      "yaw": 0.8365287,
+      "note": "A dark overhang and square grid omit the gabled garage and low buff room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "55486e8f7daf5b07270116d0848f173e963b9147dd175a2a77f127cdc6923920",
+        "note": "The far garage now has a glazed strip, contrasting upper shutters and a triangle above. Only part of the side approach is visible.",
+        "registration": {
+          "x": -7957.85,
+          "z": 5162.32,
+          "yaw": 0.8365287,
+          "recordedX": -7967.8,
+          "recordedZ": 5159.51,
+          "source": "04b5a21cf36b83759da47ec1fb2d26024c01ac2a2d267604ffeb9b1a4fe76bd9"
+        }
+      }
+    },
+    {
+      "id": "0014849",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "fef12f9c89f64f3c0d26f2bb4c2010d7c34f04b2",
+      "source": "a1c28166816268dc71b696d7282dd13e9ab65d046ac9a1bd1140be4ae5c81c3d",
+      "date": "2016-09-13",
+      "photo": "02d86c31e73b1d23c5986de39d80e0ca87e0de75a9b0b92c76a5ec61101739fc",
+      "model": "505452b4954d1c947377ccf4c5a3f1c94cacc586bb5d3a81d57a99e83ed7145d",
+      "yaw": 0.6675653,
+      "note": "Two rows of brick apartment windows stand in place of a wide garage with a set back upper room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-south",
+        "model": "6dbf3886ea7c0cef8d0ad9e6c22711d3644036c505e63eb0b80f5fe838c893a6",
+        "note": "The pale corner now has two wall lights, a board fence, a tall chimney and a smaller upper gable. The stair location behind the planting cannot be confirmed.",
+        "registration": {
+          "x": -7948.13,
+          "z": 5163.82,
+          "yaw": 0.6675653,
+          "recordedX": -7958.92,
+          "recordedZ": 5160.9,
+          "source": "a1c28166816268dc71b696d7282dd13e9ab65d046ac9a1bd1140be4ae5c81c3d"
         }
       }
     }
