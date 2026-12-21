@@ -165,6 +165,7 @@ import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
 import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
+import { ulloaWest, ulloaWestSite } from './ulloaWest'
 import { vicenteWest } from './vicenteWest'
 import { vicenteEast, vicenteEastSite } from './vicenteEast'
 import { fortyFirst } from './fortyFirst'
@@ -705,6 +706,8 @@ function architecture(
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
         (vicenteEastSite(id) ? vicenteEast(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (ulloaWestSite(id) ? ulloaWest(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         vicenteWest(batch, item, near) ??
         fortyFirst(batch, item, near) ??

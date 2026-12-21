@@ -215,7 +215,7 @@ function pairedGarages(w: Wall, h: House, near: boolean) {
     for (let k = 0; k < 19; k++) w.ledge(k % 3 ? 0x994f3e : 0xb27056, u, deck - 0.18 * k, 0.29, 0.16, 0.13, 0.071)
 }
 
-function stone(w: Wall, a: number, end: number, y: number, top: number, warm: boolean) {
+export function stone(w: Wall, a: number, end: number, y: number, top: number, warm: boolean) {
   const tones = warm ? [0x877064, 0xb6927b, 0x9c8672, 0xc5ab99] : [0x9f9684, 0xbfb4a3, 0xb0a493, 0xd0c5b2]
   for (let k = 0; y + k * 0.19 < top; k++) {
     const n = Math.ceil((end - a) / 1.09) + k % 2
