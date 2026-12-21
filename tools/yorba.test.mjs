@@ -964,3 +964,58 @@ const eastIrving = new Map([
 
 test('East 41st from Irving to Judah keeps the garage row, grilles and stair landings clear at both distances', t =>
   check(t, eastIrving, 'irvingAvenueEast', 'irvingAvenueEast', ['-34_7', '-34_8']))
+
+const westIrving = new Map([
+  ['0122917', [[0, 5.98], [0, 1.67]]],
+  ['0131940', [[2, 5.63], [2, 1.68]]],
+  ['0135305', [[2, 5.66], [2, 1.84]]],
+  ['0093198', [[2, 5.47], [2, 1.82]]],
+  ['0067940', [[2, 4.92, 0, null, 7], [2, 0.99, 0, null, 7]]],
+  ['0052474', [[7, 4.67], [7, 1.01]]],
+  ['0097806', [[4, 3.03, 0, null, 6], [4, 0.68, 0, null, 6], [4, 6.9, -4.41, 33.82, 6, 0.65, 4.05]]],
+  ['0117228', [[6, 5.51], [6, 1.75]]],
+  ['0094154', [[7, 3.17, 0, null, 9], [7, 0.68, 0, null, 9], [7, 6.93, -3.87, 33.75, 9, 0.65, 4.05]]],
+  ['0093964', [[0, 5.21], [0, 1.84]]],
+  ['0092334', [[7, 5.69], [7, 1.94]]],
+  ['0117839', [[4, 2.51], [4, -0.67, -1.38], [4, 4.93]]],
+  ['0140529', [[0, 1.83], [0, 6.89, 1.46]]],
+  ['0036020', [[3, 2.71], [3, 6.05, -2.78, 33.54, null, 0.65, 4.05]]],
+  ['0119802', [[0, 5.82], [0, 1.66]]],
+  ['0070782', [[0, 3.21], [0, 6.96, -2.64, 33.74, null, 0.65, 4.05]]],
+  ['0058118', [[2, 3.47], [2, -0.47, -3.22, 34.25, null, 0.65, 4.05]]],
+  ['0078228', [[2, 2.45, 0, null, 7], [2, 6.56, 0, null, 7]]],
+  ['0124053', [[0, 1.59], [0, 6.2, -2.52], [1, 1.19]]],
+  ['0105776', [[2, 0.84], [2, 4.24]]],
+  ['0100077', [[0, 1.97], [0, 5.66]]],
+  ['0109197', [[0, 1.88], [0, 5.71]]],
+])
+
+test('West 41st from Irving to Judah keeps the two bay stairways, inset drive and side door clear at both distances', t =>
+  check(t, westIrving, 'irvingAvenueWest', 'irvingAvenueWest', ['-34_7', '-35_8']))
+
+test('The blue house on west 41st has a transverse flight clear of the garage and a landing at the right door', async t => {
+  const { server, Batch, Wall, terrain, point, contains } = await setup(t)
+  const { irvingAvenueWest } = await server.ssrLoadModule('/src/irvingAvenueWest.ts')
+  const lot = read('-35_8').b.find(l => l.id === '0140529')
+  const b = new Batch(terrain, {}), access = { walker: { box: (...args) => args }, colliders: [] }
+  const parts = irvingAvenueWest(b, lot, true, access)
+  const w = new Wall(b, ...lot.p[0], ...lot.p[1])
+  const floor = 33.71
+  const [landing, slope] = access.colliders
+  const at = (collider, u) => {
+    const [x, z] = point(w, u, 0.73)
+    assert.ok(Math.hypot(collider[0] - x, collider[2] - z) < 0.16)
+  }
+  at(landing, 6.89)
+  at(slope, 4.745)
+  assert.ok(Math.abs(landing[1] + landing[4] / 2 - floor) < 0.01)
+  const start = terrain.at(...point(w, 3.14, 0.73))
+  const run = Math.sqrt(slope[5] ** 2 - (floor - start + 0.08) ** 2)
+  assert.ok(6.35 - run > 1.83 + 2.29 / 2, 'first tread crosses the garage')
+  for (let x = 3.14; x <= 7.2; x += 0.1) {
+    const y = start + (floor - start) * Math.min(1, (x - 3.14) / 3.21)
+    for (const v of [0.4, 0.73, 1.06]) {
+      assert.ok(!parts.some(p => p.base < y + 1.76 && p.top > y + 0.18 && contains(p.p, ...point(w, x, v))))
+    }
+  }
+})
