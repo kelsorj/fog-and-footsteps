@@ -174,6 +174,7 @@ import { chisholmVillage, villagePlan } from './chisholmVillage'
 import { irving42West, irving42WestSite } from './irving42West'
 import { judah42East, judah42EastSite } from './judah42East'
 import { lawton42West, lawton42WestSite } from './lawton42West'
+import { noriega42East, noriega42EastSite } from './noriega42East'
 import { moraga42West, moraga42WestSite } from './moraga42West'
 import { moraga42East, moraga42EastSite } from './moraga42East'
 import { lawton42East, lawton42EastSite, lawton42Tree } from './lawton42East'
@@ -741,6 +742,7 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lawton42WestSite(id) ? lawton42West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (noriega42EastSite(id) ? noriega42East(batch, item, near) : undefined) ??
         (moraga42WestSite(id) ? moraga42West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (moraga42EastSite(id) ? moraga42East(batch, item, near,
@@ -1538,6 +1540,9 @@ export class CityWorld {
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
+                // Two relocated trees cover a garage and a gate. The small
+                // conifer and curb sapling are placed in noriega42East.
+                !(key === '-35_12' && (x === -8670.1 && z === 3033 || x === -8669.2 && z === 3025.3)) &&
                 (key !== '-32_19' || keepEscoltaTree(x, z)) &&
                 this.waterfront.keepTree(x, z) &&
                 santiagoTree(key, x, z) &&

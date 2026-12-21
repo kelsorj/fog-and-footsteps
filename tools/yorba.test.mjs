@@ -1662,3 +1662,61 @@ const westMoraga42 = new Map([
 
 test('West 42nd south of Moraga keeps four side flights, eight short stairways and both corner returns accessible', t =>
   check(t, westMoraga42, 'moraga42West', 'moraga42West', '-35_11'))
+
+const eastNoriega42 = new Map([
+  ['0151545', [[2, 1.97], [2, 0.12, 4.31], [2, 7.5702, 4.31], [2, 5.77]]],
+  ['0155121', [[0, 5.34], [0, 1.73]]],
+  ['0154166', [[2, 2.03], [2, 6.16, -0.43]]],
+  ['0153499', [[0, 5.47], [0, 0.83, 1.4], [0, 1.99]]],
+  ['0155164', [[2, 1.86], [2, 6.41, 5.6], [2, 5.34]]],
+  ['0124315', [[4, 5.31], [4, 1.94]]],
+  ['0154210', [[0, 2.1], [0, 5.44]]],
+  ['0154562', [[2, 5.11], [2, 1.87]]],
+  ['0153456', [[0, 1.99], [0, 5.22]]],
+  ['0129210', [[6, 5.35], [6, 1.85]]],
+  ['0098993', [[6, 5.72], [6, 1.77]]],
+  ['0141295', [[0, 1.91], [0, 5.72]]],
+  ['0143883', [[4, 1.69], [4, 5.32]]],
+  ['0043207', [[10, 1.95], [10, 5.37]]],
+  ['0101458', [[0, 5.73], [0, 2.23]]],
+  ['0079129', [[8, 5.59], [8, 1.88, -0.36]]],
+  ['0127286', [[2, 5.28], [2, 1.8]]],
+  ['0098957', [[10, 5.47], [10, 3.59, 1.7], [10, 1.97]]],
+  ['0081273', [[0, 5.57], [0, 7.5637, 2.73], [0, 1.94]]],
+  ['0081489', [[0, 5.47, 0, null, 3], [0, 1.84, 0, null, 3]]],
+  ['0152729', [[2, 5.65], [2, 7.6521, 1.91], [2, 1.91]]],
+  ['0153620', [[2, 2.03], [2, 6.21]]],
+  ['0153833', [[2, 5.51], [2, 1.74]]],
+  ['0152792', [[0, 5.69], [0, 7.6236, 1.65], [0, 1.98]]],
+])
+
+test('East 42nd south of Noriega keeps all paired gates and garages clear beside fences and corner walls', t =>
+  check(t, eastNoriega42, 'noriega42East', 'noriega42East', '-35_12'))
+
+test('East 42nd south of Noriega allows both walks at each house and stops at yard obstacles', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const { noriega42East } = await server.ssrLoadModule('/src/noriega42East.ts')
+  const walker = await walkingGround(t, server, terrain, -8677, 3089, 204)
+  const b = new Batch(terrain, {})
+  const lots = read('-35_12').b.filter(lot => eastNoriega42.has(lot.id))
+  assert.equal(lots.length, 24)
+  for (const lot of lots) {
+    for (const part of noriega42East(b, lot, true, { walker, colliders: [] }))
+      walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    const routes = eastNoriega42.get(id)
+    assert.equal(routes.filter(([, , v = 0]) => v <= 0).length, 2, id)
+    for (const [e, u, v = 0, , end] of routes) {
+      const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
+      const start = Math.max(5.8, v + 1.3)
+      roundTrip(point, walker, w, [[u, start], [u, v + 0.36]])
+      if (v <= 0) continue
+      const [x, z] = point(w, u, v + 0.33)
+      const [x0, z0] = point(w, u, v + 1.33)
+      walker.spawn(x0, z0)
+      for (let i = 0; i < 80; i++) walker.tick(x - x0, z - z0, 4)
+      assert.ok(Math.hypot(walker.position.x - x, walker.position.z - z) < 0.07, id)
+    }
+  }
+})

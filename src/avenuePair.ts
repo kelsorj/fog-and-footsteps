@@ -1,0 +1,85 @@
+import { type Batch, type Building, Wall } from './geometry'
+import { arch, iron, ivory, panel, paneled, point, volume, windowPane, type Part } from './houseDetails'
+import { block, gate, projection } from './surveyDetails'
+import { crossGate, roomRoof, streetShell, type AvenueHouse } from './rowHouse'
+import { driveway } from './forestView'
+
+export type PairHouse = AvenueHouse & {
+  end?: number
+  width: number
+  trim: number
+  roof: 'hip' | 'flat' | 'gable' | 'slope'
+}
+
+// Two upper rooms over a drive and a separate entrance. Front projections
+// can sit above either opening. Keep the cutout below clear for the walker.
+export function pairedRooms(b: Batch, lot: Building, parts: Part[], h: PairHouse,
+  tile: number, accent = h.paint, otherRoof: 'hip' | 'slope' = 'slope') {
+  const { eave, roof, peak, paint, recess, door, width, project } = h
+  const w = streetShell(b, lot, parts, h), half = w.len / 2
+  if (recess) block(w, parts, door, width + 0.22, 0.038, recess + 0.11, eave - 2.93, eave, paint)
+  const room = (x: number, overhang: boolean) => overhang
+    ? projection(w, parts, x + half / 2, half, eave - 2.91, eave, accent)
+    : panel(w, x, x + half, 0)
+  const l = room(0, project === 'left'), r = room(half, project === 'right')
+  const main = project === 'right' ? r : l, other = main === r ? l : r
+  if (!project || roof === 'slope') roomRoof(w, parts, h, roof, tile, peak, 4.95)
+  else {
+    roomRoof(main, parts, { ...h, paint: accent }, roof, tile, peak, 4.17)
+    const side = roof === 'flat' ? 'flat' : otherRoof
+    roomRoof(other, parts, h, side, tile, Math.max(eave + 0.15, peak - (roof === 'gable' ? 0.62 : 0.28)), 4.03)
+  }
+  return { w, l, r, main, other }
+}
+
+export function pairEntry(w: Wall, h: PairHouse, style: 'round' | 'point' | 'bars' | 'cross',
+  path = 0xb9ae9e, rim = h.paint) {
+  const { door, width, recess = 0 } = h
+  const at = panel(w, 0, w.len, -recess)
+  const y = w.b.at(...point(at, door, 0))
+  if (style === 'cross') crossGate(at, h)
+  else {
+    if (style !== 'bars') arch(at, door, y, width / 2, 2.08, 0.4, 0.038, rim, iron, style === 'point')
+    gate(at, door, width, iron, true)
+  }
+  driveway(at, door, door, h.reach + recess, path, width)
+  return y
+}
+
+export function pairDrive(w: Wall, h: PairHouse, infill: number, lights: number, path = 0xb9af9e) {
+  const { garage, span, enamel } = h
+  const y = w.b.at(...point(w, garage, 0))
+  driveway(w, garage, h.cut, h.reach, path, span + 0.27)
+  paneled(w, garage, span, y, enamel, infill)
+  if (lights) windowPane(w, garage, y + 1.38, span - 0.19, 0.45, lights, 0.134, enamel)
+  return y
+}
+
+// The post line and the solid strip share a center and length. Keep the
+// open grillwork out of the roof mesh while retaining a stop at a distance.
+export function yardFence(w: Wall, parts: Part[], x: number, length: number, near: boolean,
+  color = iron, height = 1.04) {
+  const base = (d: number) => w.b.at(...point(w, x, d))
+  const y = base(0), foot = base(length)
+  parts.push(volume(w, x, length / 2, 0.061, length, Math.min(y, foot) - 0.45, Math.max(y, foot) + height))
+  // Give the end post its own square face at the sidewalk.
+  block(w, parts, x, 0.15, length, 0.15, foot - 0.32, foot + height + 0.055, color)
+  if (!near) return
+  const count = Math.ceil(length / 0.21)
+  for (let j = 0; j <= count; j++) {
+    const d = length * j / count
+    w.b.post(color, ...w.pt(x, base(d), d), height, j === 0 || j === count ? 0.059 : 0.025)
+  }
+  for (const lift of [0.14, height - 0.09])
+    w.b.rod(color, w.pt(x, y + lift, 0), w.pt(x, foot + lift, length), 0.048)
+}
+
+export function gallery(w: Wall, eave: number, paint = ivory) {
+  const y = eave - 2.83, half = w.len / 2
+  w.ledge(paint, half, y, w.len, 0.14, 0.96, 0.43)
+  w.ledge(paint, half, eave, w.len, 0.16, 0.94, 0.41)
+  for (const u of [0.13, half, w.len - 0.13]) w.ledge(paint, u, y + 1.41, 0.1, 2.83, 0.1, 0.79)
+  for (const lift of [0.12, 0.94]) w.ledge(paint, half, y + lift, w.len, 0.064, 0.065, 0.8)
+  const n = Math.round(w.len / 0.23)
+  for (let i = 1; i < n; i++) w.ledge(paint, w.len * i / n, y + 0.51, 0.041, 0.86, 0.047, 0.8)
+}
