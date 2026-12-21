@@ -59,7 +59,7 @@ export function saddle(w: Wall, parts: Part[], y: number, top: number, depth: nu
   parts.push(volume(w, w.len / 2, -depth / 2, w.len * (across ? 1 : 0.34), depth * (across ? 0.34 : 1), y, top))
 }
 
-function pickets(w: Wall, parts: Part[], near: boolean) {
+export function pickets(w: Wall, parts: Part[], near: boolean) {
   const y = w.b.at(...point(w, w.len / 2, 0))
   parts.push(volume(w, w.len / 2, 0, w.len, 0.11, y - 0.46, y + 1.02))
   for (const h of [0.21, 0.82]) w.ledge(ivory, w.len / 2, y + h, w.len, 0.087, 0.075)
