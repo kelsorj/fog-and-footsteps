@@ -1019,3 +1019,56 @@ test('The blue house on west 41st has a transverse flight clear of the garage an
     }
   }
 })
+
+const eastLincoln = new Map([
+  ['0114826', [[4, 6.32, 0, null, 8], [4, -0.74, -4.45, 32.77, 8, 0.65, 3.7]]],
+  ['0121613', [[5, 4.4], [5, -0.74, -3.61, 32.57, null, 0.65, 3.36]]],
+  ['0130807', [[2, 1.55], [2, 4.24], [2, 6.67]]],
+  ['0127802', [[6, 5.16], [6, 1.97]]],
+  ['0131154', [[0, 6.36, 0, null, 3], [0, 1.01, 1.46, null, 3]]],
+  ['0049401', [[0, 5.36, 0, null, 5], [0, 2.19, -0.0, 32.51, 5, 0.65, 3.74]]],
+  ['0085261', [[2, 2.99], [2, -0.61, -2.92, 32.46, null, 0.65, 3.36]]],
+  ['0044133', [[14, 4.65, 0, null, 18], [14, 1.17, 0, null, 18]]],
+  ['0150687', [[0, 4.92], [0, 2.06]]],
+  ['0148102', [[2, 5.23, 0, null, 7], [2, 1.93, -0.0, 32.41, 7, 0.65, 3.68]]],
+  ['0118215', [[2, 2.07], [2, 5.67, -0.0, 32.19, null, 0.65, 3.68]]],
+  ['0054872', [[0, 1.75], [0, 6.55, -0.0, 32.08, null, 0.65, 3.68]]],
+  ['0120093', [[0, 5.14, 0, null, 4], [0, 1.1, 2.48, null, 4], [0, 7.0604, 0, null, 4]]],
+  ['0120926', [[4, 5.37, 0, null, 7], [4, 7.153, 0, null, 7], [4, 1.14, -0.0, 32.42, 7, 0.65, 3.68]]],
+  ['0134962', [[6, 4.68, 0, null, 10], [6, 0.91, 2.48, null, 10], [6, 6.6378, 0, null, 10]]],
+  ['0126672', [[0, 5.75, 0, null, 2], [0, 1.16, 1.46, null, 2], [0, 7.4946, 0, null, 2]]],
+  ['0101546', [[0, 5.21], [0, 1.86]]],
+  ['0130385', [[0, 5.36, 0, null, 2], [0, 1.14, -0.0, 32.55, 2, 0.65, 3.68]]],
+  ['0099612', [[0, 5.69, 0, null, 4], [0, 2.74, -0.0, 32.65, 4, 0.65, 3.81]]],
+  ['0101148', [[1, 5.5, 0, null, 5], [1, 2.65, -0.0, 32.65, 5, 0.65, 3.81]]],
+  ['0116292', [[1, 3.61], [1, 6.3], [1, 1.33]]],
+  ['0018308', [[5, 8.68, -0.86], [5, 3.94], [5, 13.06]]],
+])
+
+test('East 41st from Lincoln to Irving keeps the market recess, twin garages and stair entries open at both distances', t =>
+  check(t, eastLincoln, 'lincolnAvenueEast', 'lincolnAvenueEast', ['-34_7']))
+
+test('The four return stairs above Irving clear the bay windows all the way to the door', async t => {
+  const { server, Batch, contains, Wall, terrain, point } = await setup(t)
+  const { lincolnAvenueEast } = await server.ssrLoadModule('/src/lincolnAvenueEast.ts')
+  const block = read('-34_7').b
+  for (const [id, floor, run] of [['0131154', 32.77, 3.375], ['0120093', 32.43, 3.09],
+    ['0134962', 32.14, 3.09], ['0126672', 32.39, 3.33]]) {
+    const lot = block.find(l => l.id === id)
+    const [e, u, out, , end] = eastLincoln.get(id)[1]
+    const b = new Batch(terrain, {}), w = new Wall(b, ...lot.p[e], ...lot.p[end])
+    const access = { walker: { box: (...args) => args }, colliders: [] }
+    const parts = lincolnAvenueEast(b, lot, true, access)
+    const front = out - 0.73, foot = terrain.at(...point(w, u + 0.63 + run, front))
+    const clear = (x, z, level) => {
+      const p = point(w, x, z)
+      assert.ok(!parts.some(part => part.base < level + 1.79 && part.top > level + 0.21 &&
+        contains(part.p, ...p)), id + ' blocked at ' + [x, z])
+    }
+    assert.ok(access.colliders.some(c => Math.abs(c[1] + c[4] / 2 - floor) < 0.01 && c[5] === out), id)
+    for (const d of [-0.32, 0, 0.32]) {
+      for (let x = 0; x <= run; x += 0.08) clear(u + 0.63 + x, front + d, floor + (foot - floor) * x / run)
+      for (let z = 0.08; z < front; z += 0.08) clear(u + d, z, floor)
+    }
+  }
+})
