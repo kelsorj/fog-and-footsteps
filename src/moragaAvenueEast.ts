@@ -2,7 +2,7 @@ import { type Batch, type Building, Wall } from './geometry'
 import { arch, garage, iron, ivory, panel, paneled, point, roundel, shell, shrub, windowPane, type Part } from './houseDetails'
 import { block, gate, stoop } from './surveyDetails'
 import { driveway } from './forestView'
-import { balcony, rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
+import { avenueSteps, balcony, rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
 import { recordProfile } from './surveyLevels'
 import { saddle } from './escondido'
 import type { Access } from './portalSteps'
@@ -71,28 +71,6 @@ export const moragaAvenueEastSite = (id: string) => homes.has(id) || id === '011
 
 const stairs: Record<string, [number, number]> = {
   '0135252': [34.52, 4.07], '0149381': [33.11, 4.16], '0093056': [32.92, 4.51], '0132119': [32.96, 4.12],
-}
-
-function flight(w: Wall, h: House, id: string, near: boolean, access?: Access) {
-  const [y, run] = stairs[id], u = h.door, span = h.width!
-  const front = id === '0135252'
-  stoop(w, u, span, y, run, near, access, front ? 0xb5897f : 0x923c37)
-  if (!near) return
-  w.face('flat', 0x403735, u - 0.51, y, 1.02, 2.23, 0.06)
-  if (front) {
-    w.ledge(h.paint, u, y + 2.66, 2.88, 0.34, 1.17, 0.56)
-    for (let i = -4; i <= 4; i++) w.ledge(iron, u + i * 0.13, y + 1.11, 0.027, 2.26, 0.026, 0.16)
-  }
-  for (const s of front ? [-1, 1] : [-1]) {
-    const x = u + s * span / 2, end = w.b.at(...point(w, x, 1.1 + run))
-    w.ledge(h.paint, x, y - 1.43, 0.13, 4.38, 1.12, 0.55)
-    for (let j = 0; j < 8; j++) {
-      const height = (y - end) * (1 - j / 8) + 0.91
-      w.ledge(h.paint, x, end + height / 2 - 0.11, 0.13, height, run / 8, 1.1 + run * (j + 0.5) / 8)
-    }
-    w.b.rod(ivory, w.pt(x, y + 1, 1.1), w.pt(x, end + 1, 1.1 + run), 0.064)
-  }
-  driveway(w, u, u, h.reach + (front ? 0 : id === '0093056' ? 4.17 : 2.5), 0xb6aba2, span)
 }
 
 const widths: Record<string, [number, number]> = {
@@ -285,7 +263,10 @@ export function moragaAvenueEast(b: Batch, lot: Building, near: boolean, access?
     else shortHip(bay, parts, h, tile)
     saddle(id === '0093056' ? w : other, parts, eave, peak - 0.37, 3.46, tile, paint, true)
   }
-  if (stairs[id]) flight(new Wall(b, ...p[0], ...p[1]), h, id, near, access)
+  if (stairs[id]) {
+    const [landing, run] = stairs[id], front = id === '0135252'
+    avenueSteps(new Wall(b, ...p[0], ...p[1]), h, landing, run, front ? 0 : id === '0093056' ? 4.17 : 2.5, near, access)
+  }
   if (near) {
     upper(w, left, right, id, h)
     streetLevel(w, id, h)

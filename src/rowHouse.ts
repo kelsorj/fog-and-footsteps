@@ -1,6 +1,8 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { hip, panel, point, railing, shell, volume, type Part } from './houseDetails'
-import { block, projection } from './surveyDetails'
+import { hip, iron, ivory, panel, point, railing, shell, volume, type Part } from './houseDetails'
+import { driveway } from './forestView'
+import type { Access } from './portalSteps'
+import { block, projection, stoop } from './surveyDetails'
 import { saddle } from './escondido'
 
 // Edges in the footprint are *upper* walls. A stepped outline includes
@@ -96,4 +98,28 @@ export function balcony(w: Wall, span: number, y: number, color: number, cross: 
     }
   }
   for (const s of [-1, 1]) w.ledge(color, x + s * span / 2, y + 0.82, 0.062, 0.059, 0.55, 0.275)
+}
+
+// Distance from the door back to the garage plane is zero on a front
+// stoop. The recessed side flights have a cheek only on the outer edge.
+export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, setback: number, near: boolean, access?: Access) {
+  const u = h.door, span = h.width ?? 1.36
+  const front = setback === 0
+  stoop(w, u, span, y, run, near, access, front ? 0xb5897f : 0x923c37)
+  if (!near) return
+  w.face('flat', 0x403735, u - 0.51, y, 1.02, 2.23, 0.06)
+  if (front) {
+    w.ledge(h.paint, u, y + 2.66, 2.88, 0.34, 1.17, 0.56)
+    for (let i = -4; i <= 4; i++) w.ledge(iron, u + i * 0.13, y + 1.11, 0.027, 2.26, 0.026, 0.16)
+  }
+  for (const s of front ? [-1, 1] : [-1]) {
+    const x = u + s * span / 2, end = w.b.at(...point(w, x, 1.1 + run))
+    w.ledge(h.paint, x, y - 1.43, 0.13, 4.38, 1.12, 0.55)
+    for (let j = 0; j < 8; j++) {
+      const height = (y - end) * (1 - j / 8) + 0.91
+      w.ledge(h.paint, x, end + height / 2 - 0.11, 0.13, height, run / 8, 1.1 + run * (j + 0.5) / 8)
+    }
+    w.b.rod(ivory, w.pt(x, y + 1, 1.1), w.pt(x, end + 1, 1.1 + run), 0.064)
+  }
+  driveway(w, u, u, h.reach + setback, 0xb6aba2, span)
 }
