@@ -48,16 +48,19 @@ async function check(t, routes, module, name, tile = '-33_20') {
       profiles.push(parts)
       assert.equal(Math.max(...parts.map(part => part.top)), lot.top, id)
       const solid = (pt, h) => parts.some(part => part.base < h && part.top > h && contains(part.p, ...pt))
-      for (const [e, u, d = 0, floor, end, height = 0.65] of routes.get(id)) {
+      for (const [e, u, d = 0, floor, end, height = 0.65, run] of routes.get(id)) {
         const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
         const y = floor ?? terrain.at(...point(w, u, d))
         const stop = point(w, u, d - 0.041)
         const key = id + ' at ' + u
         assert.ok(solid(stop, y + height) && measuredRoof(lot, ...stop) > y + height, key + ' stop')
+        // An arch over the foot of the stair must clear the player at that step.
+        const foot = run ? terrain.at(...point(w, u, d + run + 1.1)) : y
         for (const dx of [-0.32, 0, 0.32]) {
-          for (let v = 0.08; v <= 4.6; v += 0.16) {
+          for (let v = 0.08; v <= (run ? run + 1.92 : 4.6); v += 0.16) {
             const at = point(w, u + dx, d + v)
-            assert.ok(!solid(at, y + 0.65) && !solid(at, y + 1.76), key + ' blocked at ' + v)
+            const level = run ? y + (foot - y) * Math.max(0, Math.min(1, (v - 1.1) / run)) : y
+            assert.ok(!solid(at, level + 0.65) && !solid(at, level + 1.76), key + ' blocked at ' + v)
           }
         }
         if (floor && near) {
@@ -880,3 +883,29 @@ const westKirkham = new Map([
 
 test('West 41st from Kirkham to Lawton keeps the stair and both homes on the double lot accessible at both distances', t =>
   check(t, westKirkham, 'kirkhamAvenueWest', 'kirkhamAvenueWest', ['-35_9', '-35_10']))
+
+const eastJudah = new Map([
+  ['0113398', [[1, 2.18, 0], [1, 6.57, 0], [1, 9.72]]],
+  ['0106013', [[1, 2.85, 0], [1, 5.42, 0], [1, 10.17], [1, 13.72]]],
+  ['0112418', [[2, 2.25, 0], [2, 5.45, 0]]],
+  ['0036284', [[0, 3.16, 0], [0, 6.68, -5.32, 35.27, null, 0.65, 3.94]]],
+  ['0095807', [[2, 2.53, 0], [2, 6.5, -5.32, 35.3, null, 0.65, 3.94], [2, 0.62]]],
+  ['0101601', [[2, 5.58, 0], [2, 1.6, 0]]],
+  ['0114063', [[2, 2.16, 0], [2, 5.99, 0]]],
+  ['0108762', [[0, -2.18, -0.49366], [0, 1.46, -0.49366], [0, 0.15, 0.36634, null, null, 0.25]]],
+  ['0048092', [[6, 2.76, 0], [6, 6.08, -5.32, 35.05, null, 0.65, 3.94]]],
+  ['0053659', [[4, 4.73, 0], [4, 1.73, -5.32, 35.34, null, 0.65, 3.94]]],
+  ['0072463', [[2, 2.94, 0], [2, 6.41, 0]]],
+  ['0085182', [[2, 4.51, 0], [2, 1.08, -3.52, 35.02, null, 0.65, 3.94]]],
+  ['0086810', [[0, 3.38, 0], [0, 6.98, -3.56, 34.91, null, 0.65, 3.94]]],
+  ['0106241', [[0, 2.19, 0], [0, 5.93, 0]]],
+  ['0080898', [[0, 2.09, 0], [0, 5.8, 0]]],
+  ['0106484', [[0, 2.03, 0], [0, 5.89, 0]]],
+  ['0098952', [[4, 2.12, 0], [4, 6.04, 0]]],
+  ['0101976', [[2, 2.06, 0], [2, 5.84, 0]]],
+  ['0138283', [[0, 6.69, 0], [0, 1.76, 0]]],
+  ['0131555', [[2, 2.01], [1, 5, 0.66]]],
+])
+
+test('East 41st from Judah to Kirkham keeps the six side flights, garages and fence stops at both distances', t =>
+  check(t, eastJudah, 'judahAvenueEast', 'judahAvenueEast', ['-34_8', '-34_9', '-35_9']))
