@@ -3097,3 +3097,52 @@ const westMoraga43 = new Map([
 
 test('West 43rd below Moraga keeps both approaches to each home clear', t =>
   check(t, westMoraga43, 'moraga43West', 'moraga43West', ['-36_11']))
+const eastLawton43 = new Map([
+  ['0112450', [[2, 2.05], [2, 5.95, -0.44]]],
+  ['0113227', [[2, 1.99], [2, 5.67, -0.45]]],
+  ['0106660', [[2, 1.91], [2, 5.61, -0.47]]],
+  ['0123616', [[2, 1.87], [2, 5.44, -0.56]]],
+  ['0081878', [[2, 1.91], [2, 5.8, -0.52]]],
+  ['0115005', [[2, 1.91], [2, 5.61, -0.41]]],
+  ['0087567', [[4, 1.87], [4, 5.74, -0.5]]],
+  ['0116354', [[2, 1.94], [2, 5.72, -0.49]]],
+  ['0119161', [[2, 1.93], [2, 5.6, -0.52]]],
+  ['0111522', [[0, 1.94], [0, 5.75, -0.41]]],
+  ['0080629', [[6, 1.88], [6, 5.78, -1.28]]],
+  ['0108751', [[2, 5.73], [2, 1.82, -0.56]]],
+  ['0128675', [[2, 5.71], [2, 1.88, -0.62]]],
+  ['0132520', [[2, 5.62], [2, 1.92, -0.64]]],
+  ['0019284', [[3, 13.09], [3, 10.38, 1.88], [2, 10.37]]],
+  ['0004474', [[3, 8.69, -2.67, 28.23, null, 0.65, 1.62]]],
+  ['0127076', [[0, 1.91], [0, 7.16, 5.88], [0, 6.76, -1.24, 27.69, null, 0.65, 1.37, 26.35]]],
+  ['0114718', [[2, 3.55], [2, 6.99, -3.51, 28.81, null, 0.65, 3.74]]],
+  ['0116668', [[2, 3.51], [2, 6.89, -3.58, 28.73, null, 0.65, 3.74]]],
+  ['0133038', [[4, 2.39], [4, 5.74, -4.25, 28.6, null, 0.65, 3.74]]],
+  ['0073460', [[8, 3.57, 0, null, 10], [8, 6.9, -3.59, 28.54, 10, 0.65, 3.74]]],
+  ['0077149', [[6, 3.73], [6, 7.02, -4.41, 28.42, null, 0.65, 3.74]]],
+])
+
+test('East 43rd below Lawton keeps the corner shop, recessed stair and twenty pairs of home approaches accessible', t =>
+  check(t, eastLawton43, 'lawton43East', 'lawton43East', ['-35_10', '-35_11']))
+
+test('East 43rd below Lawton reaches the hall, five raised side entrances and both turns behind the Moraga fence', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8741, 2671, 189)
+  const { lawton43East } = await server.ssrLoadModule('/src/lawton43East.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-35_10', '-35_11'].flatMap(tile => read(tile).b).filter(lot => eastLawton43.has(lot.id))
+  assert.equal(lots.length, 22)
+  for (const lot of lots) {
+    for (const part of lawton43East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    for (const [edge, door, depth, floor, end] of eastLawton43.get(id)) {
+      if (!floor) continue
+      const w = new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = id === '0127076'
+        ? [[3.74, 6.76], [3.74, 2], [6.76, 2, 26.35], [door, depth + 0.39, floor]]
+        : [[door, id === '0004474' ? 3.62 : 6.74], [door, depth + 0.39, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})
