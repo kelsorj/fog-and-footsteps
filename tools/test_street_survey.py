@@ -49,6 +49,32 @@ class StreetSurvey(unittest.TestCase):
         load.assert_called_once()
         self.assertEqual(load.call_args.args[0], "81")
 
+    @patch("street_preview.preview")
+    def test_displaced_camera_still_requires_source_digest_and_original_location(self, load):
+        db = sqlite3.connect(":memory:")
+        self.addCleanup(db.close)
+        db.execute("CREATE TABLE camera (id INTEGER, x REAL, z REAL)")
+        db.executemany("INSERT INTO camera VALUES(?,?,?)", [(81, 1, 0), (80, 105, 3), (79, 199, 3)])
+        view = dict(ref="registered/0000012", x=2, z=1, yaw=0, originalGPS=True)
+        for key in ["79", "82"]:
+            view["source"] = hashlib.sha256(key.encode()).hexdigest()
+            with self.assertRaises(ValueError):
+                registered_preview("0000012", {"0000012": view}, db)
+        load.assert_not_called()
+        view["source"] = hashlib.sha256(b"80").hexdigest()
+        registered_preview("0000012", {"0000012": view}, db)
+        self.assertEqual(load.call_args.args[0], "80")
+        self.assertEqual(load.call_args.kwargs, {"check_gps_at": (2, 1)})
+
+    @patch("street_preview.mapillary_photo")
+    def test_displaced_preview_rejects_unconfirmed_original_gps(self, load):
+        a = {"coordinates": [-122.374614, 37.737958]}
+        b = {"coordinates": [-122.375013, 37.7390]}
+        for meta in [{}, {"geometry": a, "computed_geometry": a}, {"geometry": a, "computed_geometry": b}]:
+            load.return_value = None, meta, None
+            with self.assertRaisesRegex(ValueError, "displacement|Original GPS"):
+                preview("80", 0, 0, check_gps_at=(0, 0))
+
     def test_camera_shift_uses_planar_meters_and_tolerates_missing_metadata(self):
         recorded = {"coordinates": [-122.374614, 37.737958, 10]}
         computed = {"coordinates": [-122.375013, 37.739772, 80]}

@@ -346100,6 +346100,731 @@
           "source": "810e6895bd28fd16353c30b7d63abfd29ff8eec22a7e7b84a18b9a596ded2288"
         }
       }
+    },
+    {
+      "id": "0105101",
+      "segment": "10876000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "135827871dd2209e3a634191a6a67195e645164c220aac0d1f58d2e22c4119ee",
+      "date": "2016-09-13",
+      "photo": "7654ed6359fffb88e8e5c03a2decc723cf2fef22e5e87abeffc42cdd3770cb8a",
+      "model": "ae6f12cfe15d3b0558917f969ef9ef12ed8c8c746c17f7078467c77528be53f0",
+      "yaw": 0.5011048,
+      "note": "A row of regular brown windows and a front door occupied the corner with the mesh enclosure.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "6d56af67ce0f17c90db1934b28e87f358e5e86fdc5177b136a654a0f252a1bdd",
+        "note": "Compared the cream stepped parapet, panel drive on the right and low window behind the fence. The gate along Quintara is still an estimate.",
+        "registration": {
+          "x": -8743.45,
+          "z": 3612.24,
+          "yaw": 0.5011048,
+          "recordedX": -8740.68,
+          "recordedZ": 3607.66,
+          "source": "135827871dd2209e3a634191a6a67195e645164c220aac0d1f58d2e22c4119ee"
+        }
+      }
+    },
+    {
+      "id": "0119104",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "040960fa496c8790bf06baf0744bef52d68e2e95aa92f10a9399bc87d5b30220",
+      "date": "2016-09-13",
+      "photo": "b51053220a5eaec8708e6eaef918537ea7bc4370fd9bb12af61a80aea932b114",
+      "model": "b263600b947872567c84fa47662da5c1938d0d3bb09f04e613c58fccc30f76d6",
+      "yaw": -0.1233477,
+      "note": "The corner neighbor had a brown box with windows filling the garage position.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "9041cce0da64dc8d1abaa5df2b43a070e58955750acd3f11aff42da336a30b1f",
+        "note": "Compared the right hip, dark frames and red garage grid between low yard walls. Walked to both openings and both wall ends.",
+        "registration": {
+          "x": -8746.15,
+          "z": 3628.13,
+          "yaw": -0.1233477,
+          "recordedX": -8742.06,
+          "recordedZ": 3623.23,
+          "source": "040960fa496c8790bf06baf0744bef52d68e2e95aa92f10a9399bc87d5b30220"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "9041cce0da64dc8d1abaa5df2b43a070e58955750acd3f11aff42da336a30b1f",
+          "use": "Residential DAGid_127802_20261208 is the first full lot after the mesh corner on 42nd.",
+          "roof": "Two floors under a dark raised hip over the right room, peak 33.2 m.",
+          "doors": "The left gate has an arched head and the cream drive door has a red frame and dark lights.",
+          "windows": "A deep brown pair of frames sits against pale stucco with the broader window over the garage.",
+          "access": "Both the entrance walk and drive leave the sidewalk between red boundaries. The walker reached the bars and garage and returned."
+        }
+      }
+    },
+    {
+      "id": "0118259",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "a99267a92bde62f3481c178e66fef35f476d6da2535ef973cd8f4239fea93d52",
+      "date": "2016-09-13",
+      "photo": "31f760f5ddaf19caf35f8e5bbecf3582f608aa5c544bf46bee288aa564333cb8",
+      "model": "3fb9cc864b5cf5fb92ee6d9566e1a12ac7c8589f96b5615d47428c9c83241870",
+      "yaw": -0.299483,
+      "note": "A tan slab lacked the tall pink gable over the gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "91d0a92c56b95f0857419c16792a7cf50faa297154831e4e98948368a0fa07d4",
+        "note": "Rechecked the left vent, pale shutters and crossed balcony over the matching pink garage. The silver car obscures the entrance path.",
+        "registration": {
+          "x": -8746.57,
+          "z": 3638.64,
+          "yaw": -0.299483,
+          "recordedX": -8743.76,
+          "recordedZ": 3633.6,
+          "source": "a99267a92bde62f3481c178e66fef35f476d6da2535ef973cd8f4239fea93d52"
+        }
+      }
+    },
+    {
+      "id": "0120242",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "a99267a92bde62f3481c178e66fef35f476d6da2535ef973cd8f4239fea93d52",
+      "date": "2016-09-13",
+      "photo": "abf941412971b422bb904f41c660fe79a87d44ab3626c67e1153d22a4d0a1183",
+      "model": "39c5f35319a6795f6a7ef6c53fc2de124c5939245d2b966caaf7906a352dbc4d",
+      "yaw": 0.233508,
+      "note": "Flat gray masonry omitted the horizontal siding and raised parapet.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "874c7203a74f4869fb61910cedc3cd6850195185b4af28eba4f81e16ac91dd62",
+        "note": "Checked the projecting right room, light siding, fine guard and gray garage. Parked cars cover the drive and part of the gate.",
+        "registration": {
+          "x": -8746.57,
+          "z": 3638.64,
+          "yaw": 0.233508,
+          "recordedX": -8743.76,
+          "recordedZ": 3633.6,
+          "source": "a99267a92bde62f3481c178e66fef35f476d6da2535ef973cd8f4239fea93d52"
+        }
+      }
+    },
+    {
+      "id": "0117770",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "eb89f155213e5b4318c4fa229ded1aca4beef460033617dee9c279d234bf600a",
+      "date": "2016-09-13",
+      "photo": "554f12bf6b2d2db6848426fb1957459877d5214a5fc348ec835131d0e4cd5957",
+      "model": "c5fccd54372aed3dc7acba1a47bda45e5676d0d56ae281e9a678a099adbc408e",
+      "yaw": -0.0108211,
+      "note": "The flat tan roof hid the change to red tile.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "3cbb0e1c60d302e1b6e719cc01904dcec8b5642c44cf3f93a79b60ee3d398089",
+        "note": "Rechecked the lemon walls, wide iron gate and white crossed balcony. A dark car masks the bottom of the right drive.",
+        "registration": {
+          "x": -8748.28,
+          "z": 3649.72,
+          "yaw": -0.0108211,
+          "recordedX": -8745.36,
+          "recordedZ": 3644.79,
+          "source": "eb89f155213e5b4318c4fa229ded1aca4beef460033617dee9c279d234bf600a",
+          "photoYaw": -0.0178211
+        }
+      }
+    },
+    {
+      "id": "0111299",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "1de677d2fd138d62c4b2ee9e4f3b1c4008e81e52ee9118e0d00965819fee0175",
+      "date": "2016-09-13",
+      "photo": "4928be9093a11518e0dfd92033ec3a0ad85ab87452d50ba64f75f39e86a0ed14",
+      "model": "80f4ec3adb6b6adc4e0946ed517bd1404d687ca2e5476c9cf0f9b6927c498da5",
+      "yaw": -0.2935318,
+      "note": "The former balcony had the wrong openings and no inset below the left half.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "2a2f8510022eceac5381e7b2dd43a4d53b5f53e03ec5aa1fdb574356555d1716",
+        "note": "Compared the full white crossed gallery, plum shutters and door color with the photo between the red hip and blue shutters.",
+        "registration": {
+          "x": -8749.3,
+          "z": 3661.46,
+          "yaw": -0.2935318,
+          "recordedX": -8746.65,
+          "recordedZ": 3656.43,
+          "source": "1de677d2fd138d62c4b2ee9e4f3b1c4008e81e52ee9118e0d00965819fee0175",
+          "photoYaw": -0.2925318
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "2a2f8510022eceac5381e7b2dd43a4d53b5f53e03ec5aa1fdb574356555d1716",
+          "use": "Residential DAGid_127798_20261208 has its own gate and drive under a continuous gallery.",
+          "roof": "Two storeys with a shallow dark roof carried forward over both bays at 32.99 m.",
+          "doors": "A dark recessed square gate sits left of a solid wine paneled garage.",
+          "windows": "Two broad shuttered windows face the full width white guard and three upright supports.",
+          "access": "Walked into the 0.36 m entrance recess and up the neighboring garage strip and returned to the sidewalk from both."
+        }
+      }
+    },
+    {
+      "id": "0115203",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "1de677d2fd138d62c4b2ee9e4f3b1c4008e81e52ee9118e0d00965819fee0175",
+      "date": "2016-09-13",
+      "photo": "e7160af6d83c14cdb16aee5cfe4eada8c9fdc00822f610f90b40234d1f01e460",
+      "model": "643eabcb9804c5d623037d63879df088fc2c9eecd39269382c63d4a76060ead8",
+      "yaw": 0.22719,
+      "note": "A brown flat front missed the white gable and narrow lawn strips.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "3064db86dbaea7509470e8bfb3124a8d8a2b47f7d9895355be12f268124348f1",
+        "note": "Checked the dark shutters, gable, short crossed rail and light overhead door. The center walk remains separate from the drive.",
+        "registration": {
+          "x": -8749.3,
+          "z": 3661.46,
+          "yaw": 0.22719,
+          "recordedX": -8746.65,
+          "recordedZ": 3656.43,
+          "source": "1de677d2fd138d62c4b2ee9e4f3b1c4008e81e52ee9118e0d00965819fee0175",
+          "photoYaw": 0.22819
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "3064db86dbaea7509470e8bfb3124a8d8a2b47f7d9895355be12f268124348f1",
+          "use": "Residential DAGid_127797_20261208 sits between the plum gallery and the cream curved brow.",
+          "roof": "The second floor projects on the right to a white triangular gable at 33.81 m.",
+          "doors": "Black arched gate at left and pale paneled garage with a row of lights at right.",
+          "windows": "White horizontal siding surrounds the narrow blue shutter pair and the wide window over the small balcony.",
+          "access": "The walk through two grass strips reached the gate, and a separate straight pass reached the garage. Both passed the return check."
+        }
+      }
+    },
+    {
+      "id": "0120857",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "1fd951736ca970cbc3fdd68d4256e5475def76999afc963af1e39de204e38fd3",
+      "date": "2016-09-13",
+      "photo": "f299d621321667276a30301b2cd7ee6bf554c50a38d5d87a945c793d86b28dfd",
+      "model": "7a4df038cac653e4d059a6948c6dfc72f1159e2e560b70ad91fe87f085118986",
+      "yaw": -0.0301479,
+      "note": "Missing rounded brow, low margins and white panel garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "7f8b36eaaa0ae662970d910744ae25bd898f1a94f76060f3b70ba917b9e3cbb5",
+        "note": "Compared the raised dark roof, curved face and brick capped yard walls. The SUV screens most of the garage.",
+        "registration": {
+          "x": -8750.69,
+          "z": 3673.1,
+          "yaw": -0.0301479,
+          "recordedX": -8747.68,
+          "recordedZ": 3668.35,
+          "source": "1fd951736ca970cbc3fdd68d4256e5475def76999afc963af1e39de204e38fd3",
+          "photoYaw": -0.0521479
+        }
+      }
+    },
+    {
+      "id": "0122571",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "3e89a44c39bd4c13adf03a6574c86f00c852c1686a878eecdac7a6287677e614",
+      "date": "2016-09-13",
+      "photo": "e9f9d189f67a31b6acc81100d9b2a0e19a090c71f797fbf09b8c50c8b07cec1a",
+      "model": "6226cf567322df6342c38eeae55d66596b7f89746c77abe30d14be0d92650746",
+      "yaw": -0.3061599,
+      "note": "A flat box missed the worn gable over the drive and the two clipped trees.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "86a93b6a2ccee5217c0d882b87d003c65c636197e8ae17e6e08cf497bc1ff5f1",
+        "note": "Both trunks stop the walker while the left route between them is open. Vehicles and foliage conceal the ground floor.",
+        "registration": {
+          "x": -8751.88,
+          "z": 3684.44,
+          "yaw": -0.3061599,
+          "recordedX": -8747.84,
+          "recordedZ": 3678.39,
+          "source": "3e89a44c39bd4c13adf03a6574c86f00c852c1686a878eecdac7a6287677e614",
+          "photoYaw": -0.3431599
+        }
+      }
+    },
+    {
+      "id": "0115157",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "3e89a44c39bd4c13adf03a6574c86f00c852c1686a878eecdac7a6287677e614",
+      "date": "2016-09-13",
+      "photo": "68144d8d8ad89afd2f7cf6170d6ea29bc8a021a893f88e48b969a720d5f4e490",
+      "model": "fe4d6fb4f9631e09972812d05af6b75febd8b356616e8dc94cde4c1de8fd54a0",
+      "yaw": 0.2053629,
+      "note": "The paired yellow upper openings and wide crossed balcony were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "4e29e8112125a33438305c5e65e4c5476d539875279ebceecc40a847d68386c5",
+        "note": "Rechecked both short yard walls and the long right guard below two projecting hoods. Vehicles obscure most of the drive.",
+        "registration": {
+          "x": -8751.88,
+          "z": 3684.44,
+          "yaw": 0.2053629,
+          "recordedX": -8747.84,
+          "recordedZ": 3678.39,
+          "source": "3e89a44c39bd4c13adf03a6574c86f00c852c1686a878eecdac7a6287677e614",
+          "photoYaw": 0.1683629
+        }
+      }
+    },
+    {
+      "id": "0117385",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "bdaf807541866848bb686fc3056c57b13d5750b78c5bd8f1df71695ea8d852d0",
+      "date": "2016-09-13",
+      "photo": "2fb669c1454c8464806a8d430776efe06aef2699da375d2db45aee9bb135fd8d",
+      "model": "eb0c7e37098867eae57d6544d14b82b989fa255e2903bc736f1e22d47fd94a9e",
+      "yaw": -0.1298145,
+      "note": "Missing tall vented gable and red window and garage trim.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "7a039e4aa8c08eaac4b877fd8f74085ebbe3aece0ea5d558062f836cf45bc3aa",
+        "note": "Matched the red rails and striped garage beside the ochre balcony using the original GPS. The 98 m camera conflict and car over the approach preclude verification.",
+        "registration": {
+          "x": -8753.4,
+          "z": 3696.91,
+          "yaw": -0.1298145,
+          "recordedX": -8761.8,
+          "recordedZ": 3787.35,
+          "source": "bdaf807541866848bb686fc3056c57b13d5750b78c5bd8f1df71695ea8d852d0",
+          "photoYaw": -0.1668145
+        }
+      }
+    },
+    {
+      "id": "0119625",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "bdaf807541866848bb686fc3056c57b13d5750b78c5bd8f1df71695ea8d852d0",
+      "date": "2016-09-13",
+      "photo": "aeb798c9e111ac3e1051ac2c5da594bb22822cdf123a8913e8844e86ab972969",
+      "model": "62d9aabc7e66411b4bbea8b6aeeb3cdeb246272eec27d1fa64a0a1902a196b3b",
+      "yaw": 0.3979153,
+      "note": "The brown hip, cream shutters and narrow drive were missing.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "81a2c0a71e1440cd6026e079c53b4f59df3ef15c25d7a071dcaf39b9df0ba3ff",
+        "note": "Checked the small crossed balcony and pale frame beside the red gate house. The same source has a 98 m position conflict and a foreground car.",
+        "registration": {
+          "x": -8753.4,
+          "z": 3696.91,
+          "yaw": 0.3979153,
+          "recordedX": -8761.8,
+          "recordedZ": 3787.35,
+          "source": "bdaf807541866848bb686fc3056c57b13d5750b78c5bd8f1df71695ea8d852d0",
+          "photoYaw": 0.3609153
+        }
+      }
+    },
+    {
+      "id": "0112515",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "9c64971b0c2a6c8ef0d8856c4b3a60b91b637a4b9b8095cfb87f867006a63215",
+      "date": "2016-09-13",
+      "photo": "b44427450f80dbc040b538a9f720d5c9ec2e49b745ab06d0069ec7c6072471c5",
+      "model": "2ff3a78706c12642120153bc08d56f11a3cd5a93fcad87934ca3757000ce290c",
+      "yaw": 0.044645,
+      "note": "The flat roof and uniform upper grid lacked the gallery across both rooms.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "ec1510af625f4592369128f108cd28f6842def7a7c5212c0153f9b3b333dd7cf",
+        "note": "Compared the three braced posts, pale shutters and paired bushes. A parked car hides the right approach.",
+        "registration": {
+          "x": -8754.39,
+          "z": 3709.86,
+          "yaw": 0.044645,
+          "recordedX": -8750.23,
+          "recordedZ": 3702.57,
+          "source": "9c64971b0c2a6c8ef0d8856c4b3a60b91b637a4b9b8095cfb87f867006a63215",
+          "photoYaw": 0.052645
+        }
+      }
+    },
+    {
+      "id": "0120984",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "9c64971b0c2a6c8ef0d8856c4b3a60b91b637a4b9b8095cfb87f867006a63215",
+      "date": "2016-09-13",
+      "photo": "32946b3c590a16e2f7bdafd8b8e08b97b93e4297da2910734367fad49a351ed0",
+      "model": "a28a5d9c31060d834e65ec64f8c0f48ca5a5272252a57229a94efee006ac058b",
+      "yaw": 0.524642,
+      "note": "The gray window grid lacked the red lower courses surrounding both ground openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "0b6360bcdc55923d53209ac7ac233e760b80120bd09c823d69e57562d8f84cb2",
+        "note": "Checked the two roof levels and brick surround behind the narrow pole in the reference. Both openings and their apron edges are visible.",
+        "registration": {
+          "x": -8754.39,
+          "z": 3709.86,
+          "yaw": 0.524642,
+          "recordedX": -8750.23,
+          "recordedZ": 3702.57,
+          "source": "9c64971b0c2a6c8ef0d8856c4b3a60b91b637a4b9b8095cfb87f867006a63215",
+          "photoYaw": 0.532642
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "0b6360bcdc55923d53209ac7ac233e760b80120bd09c823d69e57562d8f84cb2",
+          "use": "Residential DAGid_127790_20261208 lies between the gray gallery and the white gable.",
+          "roof": "Two floors with a raised gray hip on the right, 33.9 m peak.",
+          "doors": "The red masonry surrounds a dark left arched gate and a bright segmented drive door with glazing.",
+          "windows": "The light gray upper floor has white frames and the right window is wider and projects over the drive.",
+          "access": "From 42nd the pedestrian path meets the arch left of the broad concrete drive. Both stops and the routes back were clear."
+        }
+      }
+    },
+    {
+      "id": "0119529",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "ccaee7bd843344af7a91f2b3daec5d553a1712ed28cac22284937bbbec58ccfb",
+      "date": "2016-09-13",
+      "photo": "39f3815665883fbf8ff15c5b099ec4b0aa21a8ae6bbb5cead614ce115caeca6a",
+      "model": "92afe01d7c3e254d4ca9a211f74ce6fafb916ae190fbcdf10d9afd693dd44a53",
+      "yaw": -0.5719722,
+      "note": "A tan box replaced the right white gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "a9639389aaffb0f8b1ba5a1306c7b19a1e4aa1ace665a6eef943e6af2ed45169",
+        "note": "Compared the narrow left window and broad projecting right room. The white car masks both lower openings.",
+        "registration": {
+          "x": -8757.45,
+          "z": 3735.56,
+          "yaw": -0.5719722,
+          "recordedX": -8753.61,
+          "recordedZ": 3729.99,
+          "source": "ccaee7bd843344af7a91f2b3daec5d553a1712ed28cac22284937bbbec58ccfb",
+          "photoYaw": -0.3469722
+        }
+      }
+    },
+    {
+      "id": "0115431",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "ccaee7bd843344af7a91f2b3daec5d553a1712ed28cac22284937bbbec58ccfb",
+      "date": "2016-09-13",
+      "photo": "7700739213121a200b5fac61eddac1b3269469aaa0b6deb6ac03f80f55a784ef",
+      "model": "861f58ee7ee7171cb91b3bda04f70d0eba1d9c250f906e0081830134725bfe0e",
+      "yaw": -0.1569928,
+      "note": "No tan shutters, short rounded brow or ochre garage grid.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "6ad2832cb1a182923e39828456cf9943816721a302744bfa11e68fc8dedabeaa",
+        "note": "Checked the pale yellow wall, raised dark tile and contrasting overhead door. The game tree masks part of the right room at this bearing.",
+        "registration": {
+          "x": -8757.45,
+          "z": 3735.56,
+          "yaw": -0.1569928,
+          "recordedX": -8753.61,
+          "recordedZ": 3729.99,
+          "source": "ccaee7bd843344af7a91f2b3daec5d553a1712ed28cac22284937bbbec58ccfb",
+          "photoYaw": 0.0680072
+        }
+      }
+    },
+    {
+      "id": "0049855",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "7ec00a479dc87d5099716c26e8ba4bc5fdbc9581395b76c3531864a50662cb96",
+      "date": "2016-09-13",
+      "photo": "61e322bf7511271275e361ec167209315b04b38529f3bf338c07caaa6eeab325",
+      "model": "2ed1fa829b6cc93bb83120da6c47f39546525323f6cfb5c242c6580d1f879b5f",
+      "yaw": -0.3552204,
+      "note": "The regular red brown grid missed a darker shuttered house with a vented left gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "5de312dcb722ce186e1c3992ceda01728ee709a099cacb624f6c9630711c15e0",
+        "note": "Rechecked the cladding and wine shutters between the curved brow and stone patterned gable. Both low edges follow the walk and drive.",
+        "registration": {
+          "x": -8758.61,
+          "z": 3746.19,
+          "yaw": -0.3552204,
+          "recordedX": -8756.63,
+          "recordedZ": 3742.22,
+          "source": "7ec00a479dc87d5099716c26e8ba4bc5fdbc9581395b76c3531864a50662cb96",
+          "photoYaw": -0.2712204
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5de312dcb722ce186e1c3992ceda01728ee709a099cacb624f6c9630711c15e0",
+          "use": "Residential DAGid_127787_20261208 is the home directly before the higher stone gable.",
+          "roof": "Two floors with a dark transverse slope and short forward gable above the left aperture at 34.23 m.",
+          "doors": "An arched pedestrian grille at left pairs with a deep red drive door containing a dark top row.",
+          "windows": "Both windows have dark red shutters on brown horizontal courses. The broader right opening sits under the lower slope.",
+          "access": "The walk from the sidewalk and the concrete drive pass between the low red margins. Each round trip stopped at the correct face."
+        }
+      }
+    },
+    {
+      "id": "0123135",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "7ec00a479dc87d5099716c26e8ba4bc5fdbc9581395b76c3531864a50662cb96",
+      "date": "2016-09-13",
+      "photo": "e622bacef20152b77c43a9ab3627a2b8306bb787042e7bc37e6b2bb08adcf163",
+      "model": "b66938800beb2c7c4bbda27bc51b075005f1ba529e47994ff8804d8f1a637a37",
+      "yaw": 0.1376209,
+      "note": "The tan block missed the high left gable, patterned wall and white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "f6a3814b354f09c399b8344a10e39bff33077665de1a8361ae06f649b3cebeb7",
+        "note": "Compared staggered stone bands, gable vent, black grille and pale sectional garage including the return to the sidewalk.",
+        "registration": {
+          "x": -8758.61,
+          "z": 3746.19,
+          "yaw": 0.1376209,
+          "recordedX": -8756.63,
+          "recordedZ": 3742.22,
+          "source": "7ec00a479dc87d5099716c26e8ba4bc5fdbc9581395b76c3531864a50662cb96",
+          "photoYaw": 0.2216209
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "f6a3814b354f09c399b8344a10e39bff33077665de1a8361ae06f649b3cebeb7",
+          "use": "Residential DAGid_127786_20261208 is the patterned house just north of the peach gallery.",
+          "roof": "Tall left gable with an apex at 34.9 m over the two storeys and lower roof on the right.",
+          "doors": "A narrow dark entry grille lies directly below the gable and a white glazed panel garage occupies the other side.",
+          "windows": "The left opening is tall and narrow and the right window wider. Light frames sit against varied horizontal gray brown bands.",
+          "access": "The gate opens onto its own path with shrubs to the sides. The walker reached the gate and adjacent driveway door and cleared both on return."
+        }
+      }
+    },
+    {
+      "id": "0108566",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "0b66a71411690f4b4dabe7ccf6b36f101585952d2c9c7bdce1c2516fd4156fcc",
+      "date": "2016-09-13",
+      "photo": "e49a14ccf08341e6e3350699d5228d32fd3f79bd81da5aa8e6392e6d0a64fb72",
+      "model": "78468822d8517e0a4ed1760949fbd5f1f2bfe294901c145c76ed7f07d535c144",
+      "yaw": -0.2013103,
+      "note": "A rose box lacked the full peach gallery and thin rail supports.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "8cea40a456845626df689b38cd2d29a28028fb223873e87ce08c094b8ad43e74",
+        "note": "Compared crossed end posts and panel framing against the continuous pale balcony. The black car hides the foot of the gate.",
+        "registration": {
+          "x": -8760.49,
+          "z": 3758.8,
+          "yaw": -0.2013103,
+          "recordedX": -8758.78,
+          "recordedZ": 3754.46,
+          "source": "0b66a71411690f4b4dabe7ccf6b36f101585952d2c9c7bdce1c2516fd4156fcc",
+          "photoYaw": -0.1413103
+        }
+      }
+    },
+    {
+      "id": "0118490",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "0b66a71411690f4b4dabe7ccf6b36f101585952d2c9c7bdce1c2516fd4156fcc",
+      "date": "2016-09-13",
+      "photo": "cad2d16e0c99ae66cf3a1cd1e29d6675460e3725234d75aabc6e6cb9afb5c7fb",
+      "model": "d190a3329a234f5422bcbf36dd5b932f42914f46f5ba3ff6e6c9d55cac9b4664",
+      "yaw": 0.2994548,
+      "note": "The former flat beige frontage lacked a pitched roof, balcony and two planting pockets.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "ddc7a011573d680ecaccfcb3a1526533b21c2f97fd842c50380740914efc0787",
+        "note": "Compared the blush finish, dark short rail and pale drive with the two separate shrub beds below.",
+        "registration": {
+          "x": -8760.49,
+          "z": 3758.8,
+          "yaw": 0.2994548,
+          "recordedX": -8758.78,
+          "recordedZ": 3754.46,
+          "source": "0b66a71411690f4b4dabe7ccf6b36f101585952d2c9c7bdce1c2516fd4156fcc",
+          "photoYaw": 0.3594548
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "ddc7a011573d680ecaccfcb3a1526533b21c2f97fd842c50380740914efc0787",
+          "use": "Residential DAGid_127784_20261208 is the hip roof home beside the peach porch.",
+          "roof": "Two storeys with a slightly taller hip over the right room reaching 34.4 m.",
+          "doors": "Wide arched iron pedestrian gate to the left of the light paneled garage with pink trim.",
+          "windows": "The pale pink front has a narrower left opening and a broad white framed right window behind a short metal rail.",
+          "access": "The gate path runs between two low shrubs. Checked the gate and garage approaches separately, including both trips back to 42nd."
+        }
+      }
+    },
+    {
+      "id": "0091354",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "50a6dd53c7a3d5f004acb18fc6a38a6f232a5b76dc6a0ec4699c63ed4456e993",
+      "date": "2016-09-13",
+      "photo": "ff0814701d2f69f1ce385a283a11e7128a396f824d762dbc50b1032f0c852680",
+      "model": "ccc015d02ed9b214347ef8758a2f0a5ad53a83507c906df5ae830ae67260f239",
+      "yaw": 0.1196542,
+      "note": "The old brown block omitted two hoods and the thin projecting rail.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "ed756139c8a95e68539b2df3bea7b3faeca31ad22be47d65821a022e783bfc93",
+        "note": "Compared the gray stepped parapet, recessed dark gate and large shrubs at the garage. A car covers the sidewalk edge.",
+        "registration": {
+          "x": -8761.3,
+          "z": 3768.83,
+          "yaw": 0.1196542,
+          "recordedX": -8760.15,
+          "recordedZ": 3765.24,
+          "source": "50a6dd53c7a3d5f004acb18fc6a38a6f232a5b76dc6a0ec4699c63ed4456e993",
+          "photoYaw": 0.0956542
+        }
+      }
+    },
+    {
+      "id": "0113060",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "db0f588e724cfa46b3542b7d12d4bb1ec4082b5dd87ea8cbdfe02c6c8e4eeda3",
+      "date": "2016-09-13",
+      "photo": "05aba6dbc3cd9338e9a40f1d0fd2875e6361368f2e2cbf3d51fa551b2e0c87ec",
+      "model": "10cd8a7e00f6d5ac512b702d9fbb555ffb7613bfc1ee9e9b6764982cb4f44a2f",
+      "yaw": 0.0108187,
+      "note": "The unbroken flat roof missed the taller tile over the blue outlined drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "e367f3b83ffce5cdc8652a3ec824d10c41fcf00db9a7dd4692662adb0283d40a",
+        "note": "Rechecked the dark frame rhythm, raised hip and blue grid against the yellow front between the gray and olive homes.",
+        "registration": {
+          "x": -8762.28,
+          "z": 3778.33,
+          "yaw": 0.0108187,
+          "recordedX": -8761,
+          "recordedZ": 3774.81,
+          "source": "db0f588e724cfa46b3542b7d12d4bb1ec4082b5dd87ea8cbdfe02c6c8e4eeda3",
+          "photoYaw": -0.0441813
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "e367f3b83ffce5cdc8652a3ec824d10c41fcf00db9a7dd4692662adb0283d40a",
+          "use": "Residential DAGid_127782_20261208 has a single pedestrian gate and single garage on 42nd.",
+          "roof": "The tile roof rises to a short hip over the right half of the second floor, peak 34.6 m.",
+          "doors": "Arched grille left of a cream garage with blue frame and dark rectangular lights.",
+          "windows": "The yellow wall has narrow dark trim on the left and a taller broad right frame above the garage.",
+          "access": "Both openings have distinct runs to the sidewalk. Walked to the bars and to the blue garage face and returned without obstruction."
+        }
+      }
+    },
+    {
+      "id": "0121909",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "b74833b188419ba7cba7efd16572ca10d97fcbdcad3352d1f81291a943c16ad8",
+      "date": "2016-09-13",
+      "photo": "c9fa41b2f2c7a2effaa753ab627b16a264fdf7c94b54b369ded764098b6fa0d0",
+      "model": "601e26919387ee20c4d8761a7ef6816d40a69c6c69394464c23a9ac5050a4cad",
+      "yaw": -0.0233852,
+      "note": "Flat tan panels missed the olive shutters, right gable and balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "d5d61b13050c0acb72c8ce09586d9bed2c2cbc9d428a24fd27030a9095497b75",
+        "note": "Rechecked the small green railing below the gable and the dark gate between shrubs. Both are clear beside the white corner.",
+        "registration": {
+          "x": -8762.98,
+          "z": 3786.32,
+          "yaw": -0.0233852,
+          "recordedX": -8761.35,
+          "recordedZ": 3782.55,
+          "source": "b74833b188419ba7cba7efd16572ca10d97fcbdcad3352d1f81291a943c16ad8",
+          "photoYaw": -0.0873852
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "d5d61b13050c0acb72c8ce09586d9bed2c2cbc9d428a24fd27030a9095497b75",
+          "use": "Residential DAGid_127781_20261208 is the last interior house before Rivera.",
+          "roof": "The second storey has a right gable at 35.35 m above the short balcony. The left roof falls away in tile.",
+          "doors": "A tall dark gate with an arched top is set left of the pale garage with a row of lights.",
+          "windows": "Broad gray green shutters flank the left window and a darker vertical rail crosses the right one.",
+          "access": "The path between bushes reaches the gate and the driveway meets the overhead door. Checked both returns to 42nd."
+        }
+      }
+    },
+    {
+      "id": "0121574",
+      "segment": "1941000",
+      "angle": 4,
+      "baseline": "197ff9d002d8650f78d5d8c166b5ee93d69ed686",
+      "source": "b74833b188419ba7cba7efd16572ca10d97fcbdcad3352d1f81291a943c16ad8",
+      "date": "2016-09-13",
+      "photo": "7b573476cba50e596b3fe4da65298bdea69c62eab679208d6559c84cad6792ed",
+      "model": "535d7057f3836ecadd1dfef2af6ffe9d5dd1f8f176283324d0acadb6f36e4df6",
+      "yaw": 0.4784791,
+      "note": "The corner had a normal front door where the street view shows a low window and enclosed yard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "quintara-42-east",
+        "model": "75e6e17d9ce7475776c6e2df65af2fe47a284e02e7846d392605a7a1fb89d9ef",
+        "note": "Rechecked the reversed garage, curved brow, climbing plant and red return along Rivera. The side entrance remains estimated.",
+        "registration": {
+          "x": -8762.98,
+          "z": 3786.32,
+          "yaw": 0.4784791,
+          "recordedX": -8761.35,
+          "recordedZ": 3782.55,
+          "source": "b74833b188419ba7cba7efd16572ca10d97fcbdcad3352d1f81291a943c16ad8",
+          "photoYaw": 0.4144791
+        }
+      }
     }
   ]
 }

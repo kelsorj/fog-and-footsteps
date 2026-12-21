@@ -12,7 +12,7 @@ from pathlib import Path
 from scipy.spatial.transform import Rotation
 
 from facades import mapillary_source
-from geo import C, E, N, S, project
+from geo import C, E, N, S, local, project
 from imagery import mapillary_photo
 from photo_worker import lens_for, pose_for
 
@@ -51,10 +51,20 @@ def position_shift(meta):
     return round(distance) if math.isfinite(distance) else None
 
 
-def preview(key, east, north):
+def preview(key, east, north, *, check_gps_at=None):
     path, meta, credit = mapillary_photo(
         key, preview=True, allow_flat=True, allow_half_turn=True
     )
+    if check_gps_at is not None:
+        # The reconstruction sometimes places a whole sequence a block away.
+        # Only the saved camera is eligible, and its original GPS must agree
+        # with the aligned view. Preserve the discrepancy in the response.
+        shift = position_shift(meta)
+        if shift is None or shift < 40:
+            raise ValueError("Missing camera displacement")
+        location = local(*meta["geometry"]["coordinates"][:2])
+        if not math.dist(location, check_gps_at) <= 20:
+            raise ValueError("Original GPS outside the aligned street")
     meta = upright_camera(meta)
     photo = mapillary_source(key, meta, credit, survey_preview=True)
     e, n = float(east) - E, float(north) - N
@@ -95,17 +105,20 @@ def registered_preview(building, views, cameras):
     if not view or view["ref"] != f"registered/{building}":
         raise ValueError("No registered camera")
     x, z = view["x"], view["z"]
+    use_gps = view.get("originalGPS") is True
+    radius = 180 if use_gps else 50
     for (key,) in cameras.execute(
         "SELECT id FROM camera WHERE x BETWEEN ? AND ? AND z BETWEEN ? AND ?",
-        (x - 50, x + 50, z - 50, z + 50),
+        (x - radius, x + radius, z - radius, z + radius),
     ):
         if hashlib.sha256(str(key).encode()).hexdigest() != view["source"]:
             continue
         # Aim along the registered ray. Keep the original pose in the response
         # so the survey can report displacement and independently check the ID.
+        options = {"check_gps_at": (x, z)} if use_gps else {}
         x += 10 * math.cos(view["yaw"])
         z += 10 * math.sin(view["yaw"])
-        return preview(str(key), E + x * C + z * S, N + x * S - z * C)
+        return preview(str(key), E + x * C + z * S, N + x * S - z * C, **options)
     raise ValueError("Missing registered image in local camera index")
 
 
