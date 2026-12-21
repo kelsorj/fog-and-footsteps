@@ -175,6 +175,7 @@ import { irving42West, irving42WestSite } from './irving42West'
 import { judah42East, judah42EastSite } from './judah42East'
 import { lawton42West, lawton42WestSite } from './lawton42West'
 import { noriega42East, noriega42EastSite } from './noriega42East'
+import { pacheco42East, pacheco42EastSite } from './pacheco42East'
 import { ortega42East, ortega42EastSite, keepOrtegaTree } from './ortega42East'
 import { ortega42West, ortega42WestSite, keepWestOrtegaTree } from './ortega42West'
 import { noriega42West, noriega42WestSite } from './noriega42West'
@@ -746,6 +747,8 @@ function architecture(
         (lawton42WestSite(id) ? lawton42West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (noriega42EastSite(id) ? noriega42East(batch, item, near) : undefined) ??
+        (pacheco42EastSite(id) ? pacheco42East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (ortega42EastSite(id) ? ortega42East(batch, item, near) : undefined) ??
         (ortega42WestSite(id) ? ortega42West(batch, item, near) : undefined) ??
         (noriega42WestSite(id) ? noriega42West(batch, item, near) : undefined) ??
