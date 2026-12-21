@@ -373054,6 +373054,42 @@
       "model": "da31eb906484195375be33598ad780680c6259614619a6b193122d7d3dfbdc04",
       "finding": "obscured",
       "note": "The street view shows the church drive and the weathered gable at the front of the parcel. The rear house is behind that gable and cannot be checked from here."
+    },
+    {
+      "id": "0005372",
+      "segment": "7680000",
+      "angle": 4,
+      "baseline": "c1efdba526d8c16a6161a55aefa29a62836df2da",
+      "source": "e223f220f2323496b89b7a1f4c9c258f80901f03e6ccb3bf01739f605f21fdd1",
+      "date": "2016-09-13",
+      "photo": "79dd1821e1c8c02bf8b02c51b83c02b9692e630ea582622d88d89455e5f1d827",
+      "model": "4bb7ea11090d6842704ebd709217164c109e37fbd6e90710679c4c5aa47960d1",
+      "yaw": -3.1597344,
+      "note": "Two rows of short rectangular windows ran down the church on 43rd. There was no projecting entry at the corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-43-side",
+        "model": "5c351f1386bf3e48ceaf955866b919652348228140ccc547a6a09b53446e08f5",
+        "note": "Rechecked the five arches along the nave. A separate 43rd view clears the tree in front of the small gable and a Judah view confirms the pink tower entrance. The two trees still differ in placement from the older photograph.",
+        "registration": {
+          "x": -8681.13,
+          "z": 2121.33,
+          "yaw": -3.1597344,
+          "recordedX": -8679.94,
+          "recordedZ": 2127.25,
+          "source": "e223f220f2323496b89b7a1f4c9c258f80901f03e6ccb3bf01739f605f21fdd1",
+          "photoYaw": -3.1597344
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5c351f1386bf3e48ceaf955866b919652348228140ccc547a6a09b53446e08f5",
+          "use": "Institutional DAGid_114030_20261208, corner church with a bell tower and long sanctuary at 43rd and Judah.",
+          "roof": "Low tiled nave roof, shallow cross gable at the avenue entrance and taller Judah gable beside the stepped bell tower.",
+          "doors": "Dark double doors under a pointed transom face 43rd, with pink paired doors at the foot of the tower on Judah.",
+          "windows": "Four tall divided lights and a blind fifth arch under a projecting eave, a narrow railed window over the avenue entrance and tall mullioned glazing on Judah.",
+          "access": "Approached the side doors across the apron from 43rd and the tower doors from Judah. Walked back to each sidewalk without a height jump."
+        }
+      }
     }
   ]
 }

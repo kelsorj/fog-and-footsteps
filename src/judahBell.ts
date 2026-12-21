@@ -1,5 +1,6 @@
 import { Wall, type Batch, type Building } from './geometry'
 import { arch, panel, point, ridge, shell, shrub, volume, windowPane, type Part } from './houseDetails'
+import { driveway } from './forestView'
 import { recordProfile } from './surveyLevels'
 
 const cream = 0xe0cbb7,
@@ -33,6 +34,51 @@ function belfry(w: Wall, near: boolean) {
       w.b.rod(trim, w.pt(x + 0.58 * side, 39, -0.35), w.pt(x, 39.54, -0.35), 0.2, 'matte', 'box')
     }
   }
+}
+
+// 43rd Avenue. Four pointed nave windows and a blind arch at the north
+// end. The smaller gabled doorway faces the same street, projecting
+// slightly past the nave wall on the return around the Judah corner.
+function avenue(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const w = new Wall(b, ...lot.p[15], ...lot.p[16])
+  const bay = w.len / 5
+  w.ledge(rose, w.len / 2, 25.49, w.len, 0.68, 0.09, 0.04)
+  w.ledge(clay, w.len / 2, 31.94, w.len + 0.18, 0.14, 0.51, 0.14)
+  for (let k = 0; k < 5; k++) {
+    const u = bay * (k + 0.5)
+    if (near) {
+      arch(w, u, 25.83, bay * 0.46, 5.16, 0.69, 0.036, trim, cream, true)
+      for (let j = 0; j < 8; j++) w.ledge(trim, k * bay + j * bay / 8, 31.78, 0.082, 0.24, 0.38, 0.18)
+    }
+    if (k === 4) continue
+    arch(w, u, 27.46, 0.73, 2.93, 0.37, 0.095, trim, 0x3c4856, true)
+    if (!near) continue
+    for (const y of [27.48, 28.46, 29.23, 29.88, 30.39])
+      w.ledge(trim, u, y, 1.43, y === 27.48 ? 0.11 : 0.051, 0.09, 0.16)
+    w.ledge(glass, u, 29.04, 0.04, 3.16, 0.069, 0.16)
+    shrub(w, u + 0.48, 0.72, 0.52)
+  }
+  const corner = new Wall(b, ...lot.p[13], ...lot.p[14])
+  const door = panel(corner, -0.45, corner.len + 0.65, 3.05)
+  const u = door.len / 2
+  const floor = b.at(...point(door, u, 0))
+  const vestibule = volume(door, u, -1.525, door.len, 3.05, lot.base - 1, 31.96)
+  shell(b, parts, vestibule.p, vestibule.base, vestibule.top, cream, clay)
+  ridge(door, 0, door.len, 31.96, 32.84, 3.05, cream, cream, false, 0.03)
+  parts.push({ ...vestibule, base: 31.96, top: 32.84 })
+  const south = new Wall(b, ...vestibule.p[0], ...vestibule.p[1])
+  windowPane(south, 1.35, 29.98, 0.98, 1.34, 2, 0, trim)
+  door.ledge(rose, u, 25.49, door.len, 0.68, 0.05, 0.025)
+  arch(door, u, floor, 1.02, 2.39, 0.47, 0.056, trim, glass, true)
+  for (const s of [-1, 1]) door.ledge(0x432e36, u + 0.47 * s, floor + 1.11, 0.92, 2.22, 0.08, 0.118)
+  windowPane(door, u, 29.14, 1.07, 1.99, 2, 0.06, trim)
+  if (!near) return
+  for (let j = -3; j <= 3; j++) {
+    door.ledge(trim, u + j * 0.23, floor + 2.39, 0.035, 0.34, 0.036, 0.14)
+    door.ledge(0x817778, u + j * 0.16, 29.51, 0.028, 0.88, 0.029, 0.28)
+  }
+  for (const y of [29.07, 29.91]) door.ledge(0x817778, u, y, 1.18, 0.049, 0.08, 0.28)
+  driveway(door, u, u, 9.39, 0xb7aea5, 2.31)
 }
 
 // Distances run east from the left jamb of the projecting tower. Heights
@@ -114,12 +160,7 @@ export function judahBell(b: Batch, lot: Building, near: boolean) {
   }
   shrub(w, -6.18, -10.78, 3.81)
   shrub(w, -7.42, -11.4, 2.48)
-  const flank = new Wall(b, ...lot.p[15], ...lot.p[16])
-  for (let j = 0; j < 7; j++) {
-    const x = 1.53 + j * 2.36
-    windowPane(flank, x, 30.06, 0.94, 1.34, 1)
-    if (near) windowPane(flank, x, 26.97, 0.94, 1.68, 1)
-  }
+  avenue(b, lot, parts, near)
   for (const [x, d, h] of [
     [-5.7, 0, 1.3],
     [-4.53, -0.3, 1.94],

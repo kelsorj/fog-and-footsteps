@@ -13,7 +13,7 @@ test('Judah landmarks retain surveyed heights and all three portals are reachabl
     optimizeDeps: { noDiscovery: true },
   })
   t.after(() => server.close())
-  const { Batch, Elevation } = await server.ssrLoadModule('/src/geometry.ts')
+  const { Batch, Elevation, Wall } = await server.ssrLoadModule('/src/geometry.ts')
   const { Walker } = await server.ssrLoadModule('/src/physics.ts')
   const { judahBuilding, judahPalm } = await server.ssrLoadModule('/src/judah.ts')
   const bytes = new Uint8Array(readFileSync('public/world/relief.bin'))
@@ -51,6 +51,14 @@ test('Judah landmarks retain surveyed heights and all three portals are reachabl
         if (near && lot === church) player.wall(part.p, part.base, part.top)
       }
       if (lot === bell) {
+        const entry = new Wall(batch, ...bell.p[13], ...bell.p[14])
+        const at = (d) => {
+          const [x, , z] = entry.pt(entry.len / 2 + 0.1, 0, d + 3.05)
+          return measuredRoof(bell, x, z)
+        }
+        assert.equal(at(-4.05), 34.69, 'Judah gable behind side entry')
+        assert.equal(at(-1), 32.84, '43rd Avenue entrance gable')
+        for (const d of [0.12, 1.5, 3.4, 7.5]) assert.equal(at(d), bell.base, 'side door approach')
         // Tower, gable, west wing and open court, in local street coordinates.
         for (const [u, d, level] of [
           [2.43, 2, 40.29],
