@@ -3211,3 +3211,52 @@ const eastKirkham43 = new Map([
 
 test('East 43rd below Kirkham keeps five pairs of entries and drives, the courtyard and both Lawton fronts clear', t =>
   check(t, eastKirkham43, 'kirkham43East', 'kirkham43East', ['-35_9', '-35_10']))
+const westKirkham43 = new Map([
+  ['0097213', [[7, 5.25, 0, null, 0], [7, 1.29, -0.0, 29.25, 0, 0.65, 3.89]]],
+  ['0056477', [[2, 2.47, 0, null, 8], [2, 6.79, -0.0, 29.35, 8, 0.65, 3.89]]],
+  ['0111603', [[6, 5.09, 0, null, 1], [6, 1.12, -0.0, 29.45, 1, 0.65, 3.89]]],
+  ['0056859', [[6, 2.71, 0, null, 13], [6, 7.06, -0.0, 29.56, 13, 0.65, 3.89]]],
+  ['0094601', [[6, 2.32, 0, null, 8], [6, 5.52, -4.09, 29.75, 8, 0.65, 3.89]]],
+  ['0042920', [[6, 2.29, 0, null, 9], [6, 5.46, -4.15, 29.82, 9, 0.65, 3.89]]],
+  ['0062610', [[3, 2.91, 0, null, 5], [3, 6.35, -4.11, 30.05, 5, 0.65, 3.89]]],
+  ['0043398', [[6, 2.89, 0, null, 9], [6, 6.39, -4.12, 30.35, 9, 0.65, 3.89]]],
+  ['0046745', [[4, 3.34, 0, null, 6], [4, 7.02, -4.07, 30.27, 6, 0.65, 3.89]]],
+  ['0050959', [[6, 3.09, 0, null, 9], [6, 6.73, -4.09, 30.47, 9, 0.65, 3.89]]],
+  ['0055760', [[5, 3.06, 0, null, 7], [5, 6.7, -4.18, 30.56, 7, 0.65, 3.89]]],
+  ['0040291', [[6, 3.15, 0, null, 8], [6, 6.69, -4.06, 30.66, 8, 0.65, 3.89]]],
+  ['0058086', [[5, 3.03, 0, null, 7], [5, 6.67, -4.12, 30.83, 7, 0.65, 3.89]]],
+  ['0057485', [[3, 3.08], [3, 6.46, -3.94, 31.1, null, 0.65, 3.89]]],
+  ['0030282', [[6, 3.23, 0, null, 9], [6, 7.01, -4.16, 31.11, 9, 0.65, 3.89]]],
+  ['0037781', [[6, 4.78, 0, null, 8], [6, 0.92, -4.21, 31.19, 8, 0.65, 3.89]]],
+  ['0053088', [[3, 4.63, 0, null, 5], [3, 0.89, -4.08, 31.21, 5, 0.65, 3.89]]],
+  ['0061750', [[4, 2.96, 0, null, 6], [4, 6.52, -4.13, 31.08, 6, 0.65, 3.89]]],
+  ['0055512', [[4, 3.29, 0, null, 9], [4, 6.91, -4.11, 30.92, 9, 0.65, 3.89]]],
+  ['0057477', [[3, 3.03, 0, null, 8], [3, 6.65, -4.12, 30.71, 8, 0.65, 3.89]]],
+  ['0075679', [[3, 3.89, 0, null, 6], [3, 0.89, -0.95, null, 6]]],
+  ['0068611', [[7, 4.45, 0, null, 9], [7, 1.68, -0.68, null, 9]]],
+  ['0055919', [[8, 4.66, 0, null, 1], [8, 1.79, -0.72, null, 1]]],
+  ['0055718', [[6, 3.12, 0, null, 11], [6, 6.88, -4.28, 30.3, 11, 0.65, 3.89]]],
+])
+
+test('West 43rd below Kirkham keeps the bay-front homes accessible at both distances', t =>
+  check(t, westKirkham43, 'kirkham43West', 'kirkham43West', ['-35_9','-35_10']))
+
+test('West 43rd below Kirkham reaches all twenty-one upper landings from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8731, 2460, 189)
+  const { kirkham43West } = await server.ssrLoadModule('/src/kirkham43West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-35_9','-35_10'].flatMap(tile => read(tile).b).filter(lot => westKirkham43.has(lot.id))
+  assert.equal(lots.length, 24)
+  for (const lot of lots) {
+    for (const part of kirkham43West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    for (const [edge, door, depth, floor, end] of westKirkham43.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      roundTrip(point, walker, w, [[door, 7.24], [door, depth + 0.39, floor]])
+    }
+  }
+})
