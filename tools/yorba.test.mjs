@@ -1394,7 +1394,7 @@ test('Key School has two stepped entries, the recessed passage and a fence on 42
     ['0120786', []],
   ]), 'keySchool', 'keySchool', '-35_9'))
 
-test('The walker clears the five stair windows on 42nd and both turns on the Key School ramp', async t => {
+test('The walker clears ten flights on 42nd and both turns on the Key School ramp', async t => {
   const { server, terrain, Wall, Batch, point } = await setup(t)
   const { keySchool, formerKeyPortable } = await server.ssrLoadModule('/src/keySchool.ts')
   const { kirkham42West } = await server.ssrLoadModule('/src/kirkham42West.ts')
@@ -1431,9 +1431,52 @@ test('The walker clears the five stair windows on 42nd and both turns on the Key
     const p = build(id, kirkham42West, homes)
     roundTrip(homes, new Wall(b, ...p[e], ...p[end]), [[u, 5], [u, v + 0.49, floor]])
   }
+  const { kirkham42East, kirkhamPorch } = await server.ssrLoadModule('/src/kirkham42East.ts')
+  const porch = lots.find(lot => lot.id === '0175068')
+  assert.deepEqual(lots.filter(kirkhamPorch), [porch])
+  assert.equal(kirkhamPorch({ ...porch, p: porch.p.slice(1) }), false)
+  const east = await walkingGround(t, server, terrain, -8605, 2400)
+  for (const [id, routes] of eastKirkham42) {
+    const [e, u, v, floor, end] = routes[1]
+    if (floor == null) continue
+    const p = build(id, kirkham42East, east)
+    const wall = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
+    for (const d of id === '0138954' ? [-0.32, -0.16, 0, 0.16, 0.32] : [0])
+      roundTrip(east, wall, [[u + d, 5], [u + d, v + 0.49, floor]])
+  }
   const p = build('0000842', keySchool, campus)
   roundTrip(campus, new Wall(b, ...p[14], ...p[15]), [
     [-18, 0.9], [-11.69, 0.9, 27.03], [-11.69, -0.5, 27.03],
     [-17.73, -0.5, 27.53], [-17.73, -1.9, 27.53], [-8.9, -1.9, 28.03],
   ])
 })
+
+const eastKirkham42 = new Map([
+  ['0118376', [[5, 5.73, 0, null, 2], [5, 1.69, -3.36, 30.34, 2, 0.65, 3.82]]],
+  ['0138954', [[2, 5.57, 0, null, 5], [2, 1.63, -3.14, 30.55, 5, 0.65, 3.82]]],
+  ['0085345', [[10, 5.67, 0, null, 13], [10, 1.25, -3.26, 30.41, 13, 0.65, 3.82]]],
+  ['0127963', [[2, 5.52, 0, null, 5], [2, 1.31, -3.18, 30.5, 5, 0.65, 3.82]]],
+  ['0070875', [[9, 5.38], [9, 1.78]]],
+  ['0036693', [[6, 3.06], [6, 6.54, -3.62, 30.89, null, 0.65, 3.82]]],
+  ['0109485', [[2, 5.29], [2, 1.96]]],
+  ['0074336', [[6, 5.31], [6, 1.75]]],
+  ['0101997', [[2, 5.41], [2, 1.82]]],
+  ['0097382', [[2, 5.42], [2, 1.79]]],
+  ['0058470', [[6, 5.41], [6, 1.85]]],
+  ['0044337', [[8, 5.61, 0, null, 11], [8, 1.98, 0, null, 11]]],
+  ['0111122', [[2, 5.41], [2, 1.85]]],
+  ['0105571', [[2, 5.29], [2, 1.81]]],
+  ['0104595', [[4, 5.43], [4, 1.81]]],
+  ['0104877', [[0, 5.42], [0, 1.8]]],
+  ['0084458', [[2, 5.58], [2, 1.83]]],
+  ['0106774', [[2, 5.45], [2, 1.71]]],
+  ['0068348', [[6, 5.39], [6, 1.81]]],
+  ['0108100', [[2, 5.43], [2, 1.87]]],
+  ['0104348', [[2, 5.46], [2, 1.95]]],
+  ['0136114', [[2, 1.68], [2, 5.92, -0.97]]],
+  ['0154158', [[2, 1.65], [2, 5.32]]],
+  ['0094886', [[0, 1.75], [0, 5.71, -1.35]]],
+])
+
+test('East 42nd south of Kirkham keeps five flights, two inset doors and all drives clear', t =>
+  check(t, eastKirkham42, 'kirkham42East', 'kirkham42East', ['-35_10', '-35_9']))

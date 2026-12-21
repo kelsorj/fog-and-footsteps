@@ -173,6 +173,7 @@ import { attachedPorch, lincoln42West, lincoln42WestSite } from './lincoln42West
 import { chisholmVillage, villagePlan } from './chisholmVillage'
 import { irving42West, irving42WestSite } from './irving42West'
 import { judah42East, judah42EastSite } from './judah42East'
+import { kirkham42East, kirkham42EastSite, kirkhamPorch } from './kirkham42East'
 import { judah42West, judah42WestSite } from './judah42West'
 import { kirkham42West, kirkham42WestSite } from './kirkham42West'
 import { irving42East, irving42EastSite } from './irving42East'
@@ -733,6 +734,8 @@ function architecture(
         (id === '0004367' ? chisholmVillage(batch, item, near) : undefined) ??
         (irving42WestSite(id) ? irving42West(batch, item, near) : undefined) ??
         (judah42EastSite(id) ? judah42East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (kirkham42EastSite(id) ? kirkham42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (judah42WestSite(id) ? judah42West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -1584,7 +1587,7 @@ export class CityWorld {
               }
               if (key === '-35_12' && clearNoriegaYard(lot)) return []
               if (key === '-35_13' && formerPortable(lot)) return []
-              if (key === '-35_9' && formerKeyPortable(lot)) return []
+              if (key === '-35_9' && (formerKeyPortable(lot) || kirkhamPorch(lot))) return []
               if (key === '-7_29' && vacantUniversityLot(lot)) return []
               if (key === '-25_8' && emptyIrvingLot(lot)) return []
               if (key === '-19_9') {
