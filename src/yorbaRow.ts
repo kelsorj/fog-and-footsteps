@@ -33,7 +33,7 @@ export function yorbaRowSite(id: string) {
 }
 
 const slate = 0x504e50, burgundy = 0x723f3f
-function shutters(w: Wall, x: number, y: number, span: number, color: number, ornament = false) {
+export function shutters(w: Wall, x: number, y: number, span: number, color: number, ornament = false) {
   windowPane(w, x, y, span, 1.74, 2)
   for (const side of [-1, 1]) {
     const u = x + side * (span / 2 + 0.26)

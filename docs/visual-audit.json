@@ -38549,7 +38549,38 @@
       "photo": "2af01522aaef346f2a04956d6526024a52858e2274e033473890ecdbe06299d0",
       "model": "ce2babfdc54673d37205b1c00e4ef760b904b85bc404742c8a076026bd9e0935",
       "finding": "mismatch",
-      "note": "Very light green stepped parapet over two large upper openings and a garage with carefully clipped trees. The model has three windows across and no drive."
+      "note": "Very light green stepped parapet over two large upper openings and a garage with carefully clipped trees. The model has three windows across and no drive.",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "e5895f00571b2f566123b8495a9bcf30c635959a7613a11aafe526a6f4bf7b26",
+        "note": "The projection, twin clipped trees and white crossbars on the garage are in place. Frame 325279318985606 clears the bins from the garage foot.",
+        "registration": {
+          "x": -8658.59,
+          "z": 5067.25,
+          "yaw": -0.9857637,
+          "recordedX": -8651.5,
+          "recordedZ": 5065.24,
+          "source": "f204450a4afd18623f5206411d107da2884bf7b0a1d12d2e0087859295a0e8c2"
+        },
+        "alignedBaseline": {
+          "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+          "source": "f204450a4afd18623f5206411d107da2884bf7b0a1d12d2e0087859295a0e8c2",
+          "date": "2016-09-13",
+          "photo": "cab9a2e020c5b5e8d6cd8d8da301df878ad606b826fe020b471534aad739e1cf",
+          "model": "dd31d1cbc78100f3cc14362ae43742004b8aff383ebee555f2dd0b756a721354",
+          "yaw": -0.9857637,
+          "note": "The tan frontage lacks the blue left projection, covered arch and many lights in the garage."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "e5895f00571b2f566123b8495a9bcf30c635959a7613a11aafe526a6f4bf7b26",
+          "use": "Residential DAGid_137191_20261208 matches a blue house with one drive and a separate entrance framed by clipped trees.",
+          "roof": "Two levels have a shallow sloping roof with a chimney above the seam and a left upper projection.",
+          "doors": "An arched recess between two shaped trees leads to a dark entrance. A white grid of glazed panels fills the right garage opening.",
+          "windows": "A white-framed pair sits in the darker blue projecting room. A wider divided light faces the drive above the garage.",
+          "access": "The recessed walk cleared both trees and the overhang. It and the drive each stopped at 0.33 m and returned within 0.01 m."
+        }
+      }
     },
     {
       "id": "0138409",
@@ -38601,7 +38632,29 @@
       "photo": "5c262753a87e2c7e53fc57440ecb398b5d9f05a3cdaf5c85c70a397dd533cefb",
       "model": "ade7fa8c449407a52d86d5f9f5522b759b54ce2a6021d048179d03dc587e539a",
       "finding": "mismatch",
-      "note": "A red chimney divides two ornate glazed bays above an open garage at the white fence. Flat brown model has a single ordinary doorway."
+      "note": "A red chimney divides two ornate glazed bays above an open garage at the white fence. Flat brown model has a single ordinary doorway.",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "111a36c0984f5d25bf264b38ab480cc84d908b2664da7e29924813e6f8ff5751",
+        "note": "The salmon front now has distinct hipped rooms, red and white shutters and a dark open-bay face beside the wide grille. Bins hide the left threshold and only the exterior is modeled.",
+        "registration": {
+          "x": -8674.42,
+          "z": 5064.59,
+          "yaw": -0.843832,
+          "recordedX": -8669.71,
+          "recordedZ": 5060.02,
+          "source": "f86652a99151671e5a8074b919ba9caf55d7203f5d99426932fa475d3c143e1b"
+        },
+        "alignedBaseline": {
+          "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+          "source": "f86652a99151671e5a8074b919ba9caf55d7203f5d99426932fa475d3c143e1b",
+          "date": "2016-09-13",
+          "photo": "da76494bc1183129e91d14ef22824f2995376749410843aad5ad36ef3ebaed29",
+          "model": "61fd08ec9beb92984ba0a29d58c4bc07d2d496194b826b07926b5f0c5e1bf439",
+          "yaw": -0.843832,
+          "note": "The dark brick row misses the salmon corner of the group by the white fence."
+        }
+      }
     },
     {
       "id": "0084199",
@@ -315848,6 +315901,433 @@
           "doors": "A segmented cream garage door closes the left drive. A deep recess on the right leads to the separate front door.",
           "windows": "White shutters flank the pair in the yellow gable. A wider divided light spans the drive.",
           "access": "The garage stopped at 0.34 m and the recessed door at 0.33 m. Both paths returned within 0.02 m."
+        }
+      }
+    },
+    {
+      "id": "0131053",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "92008488d735cd2d11d2e80ee4d1a3c27f4c4f0ae0ab193de66d759875dd58be",
+      "date": "2016-09-13",
+      "photo": "5ef1bd57200a40bfbdc17d083501a2216422e134166b9b2f6c1e43bd4056775b",
+      "model": "6855f780fcd797debd6509721e1b050eb2f5cb126b43cc01752a0e31149daac9",
+      "yaw": -2.6925482,
+      "note": "The grey grid has ground-floor windows where the porch and garage should be on 39th.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "fae9ee76c6985ad52bbbaffb214fc36feda3a1e577ef3c4e514c86b2a7c6d3dc",
+        "note": "The olive house now has a covered walk between dry planting strips, paired shuttered openings, a right garage and a side garden. Frame 767930943864358 confirms the return along Yorba.",
+        "registration": {
+          "x": -8614.29,
+          "z": 5088.95,
+          "yaw": -2.6925482,
+          "recordedX": -8608.04,
+          "recordedZ": 5063.24,
+          "source": "92008488d735cd2d11d2e80ee4d1a3c27f4c4f0ae0ab193de66d759875dd58be"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "fae9ee76c6985ad52bbbaffb214fc36feda3a1e577ef3c4e514c86b2a7c6d3dc",
+          "use": "Residential DAGid_137413_20261208 matches an individual house with a single private drive at the south corner.",
+          "roof": "Two low hips cover a two-storey corner with a taller left bay and a chimney alongside the neighbor.",
+          "doors": "A recessed dark entrance with a narrow sidelight faces the path on the left. A solid olive garage closes the right drive.",
+          "windows": "White shutters frame two upper openings and continue around the corner. A small metal ornament sits between the front windows.",
+          "access": "The drive, recessed door and timber fence each stopped at 0.33 m. The longest return error was 0.06 m at the fence."
+        }
+      }
+    },
+    {
+      "id": "0136964",
+      "segment": "1883000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "ffa7f32e806d2e6ff4ea0b4f2202ef75e83a9d8242816c14ad5f28a5c5fb06e6",
+      "date": "2016-09-13",
+      "photo": "0bc2885c2a15abf606c4a176683e9859833f006bd1754df661064b68597b6dd2",
+      "model": "91958f8048ba7841a9ee8586c62ccb66b051f8a8394716f5bfb4b7ff649a7a40",
+      "yaw": -3.1324122,
+      "note": "A flat brown grid hides a covered entrance and the different glazing over the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "edbe39ae140805ca7542969d41aa37524cfa50993043d6c4c8216a3c63bc965e",
+        "note": "A cream projecting room sits on the left over the deep porch with brick cheeks. Bins cover the approach even in the adjacent frame.",
+        "registration": {
+          "x": -8610.02,
+          "z": 5093.23,
+          "yaw": -3.1324122,
+          "recordedX": -8608.42,
+          "recordedZ": 5085.04,
+          "source": "ffa7f32e806d2e6ff4ea0b4f2202ef75e83a9d8242816c14ad5f28a5c5fb06e6"
+        }
+      }
+    },
+    {
+      "id": "0135852",
+      "segment": "1882000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "d407a09f84a12136a26292ee829ada542fc33bd110501a76281eeca6e7235c0b",
+      "date": "2016-09-13",
+      "photo": "9a616fe6c98927d09a555c778e684003a53780b73afa10a7f0f07315850a7db8",
+      "model": "336c7323fc75203cddf33db559f87e57874719eff9e0d1fb080986c7346e2ca0",
+      "yaw": -2.4689745,
+      "note": "The dark brick front misses the blue gable above a narrow covered entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "e9d3fcdae4f1e6c359e17648d9b210b3d6d71a482a273dd7606fd2d7eeaa4efc",
+        "note": "The light blue front has burgundy shutters and a violet outlined garage with five rows of pale panels. The car blocks the foot of the passage in the clearest frontal view.",
+        "registration": {
+          "x": -8607.02,
+          "z": 5058.29,
+          "yaw": -2.4689745,
+          "recordedX": -8598.31,
+          "recordedZ": 5034.39,
+          "source": "d407a09f84a12136a26292ee829ada542fc33bd110501a76281eeca6e7235c0b"
+        }
+      }
+    },
+    {
+      "id": "0136011",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "ad36ee83afe051fa7bfe0c5042b94b064317385ef754434f3e66f63f16660700",
+      "date": "2016-09-13",
+      "photo": "56fa3d3169bc3141e9260ebb8c7744bde7050ebb723146d5e8233d617ebeb3de",
+      "model": "8e4ce9f89566d2710590c39de960e17997de4b7d73a807a60bf3383fbebf11ce",
+      "yaw": -2.0560737,
+      "note": "The model has a brown wall and apartment windows around the corner instead of the pale flat frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "c58b50b9ad5c64df6d8aea068bb5fc13a9421dbdf382f3d0ea1d70de0ead2af0",
+        "note": "The corner now has the white garage and iron entrance facing 39th. Side view 292293352341851 confirms the pipe and lower barred opening on Yorba.",
+        "registration": {
+          "x": -8612.32,
+          "z": 5070.3,
+          "yaw": -2.0560737,
+          "recordedX": -8607.97,
+          "recordedZ": 5070.74,
+          "source": "ad36ee83afe051fa7bfe0c5042b94b064317385ef754434f3e66f63f16660700"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "c58b50b9ad5c64df6d8aea068bb5fc13a9421dbdf382f3d0ea1d70de0ead2af0",
+          "use": "Residential DAGid_137189_20261208 agrees with the individual corner home, gated door and single garage facing the avenue.",
+          "roof": "Two storeys have a stepped flat roof, a low parapet at the corner and a projecting upper entrance bay.",
+          "doors": "A narrow dark grille beneath the right bay and a white panel garage at the left open to a broad paved setback.",
+          "windows": "Single tall windows wrap around the pale blue corner. Two upper lights flank the drain on the long wall with a barred window below.",
+          "access": "Both front paths stopped at 0.33 m with returns within 0.01 m. The separate walk to the side fence returned within 0.05 m."
+        }
+      }
+    },
+    {
+      "id": "0132933",
+      "segment": "1902000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "bb1508a816e8046c884c4272c93da933bc9688317fb3ddf053531f60d99c49fd",
+      "date": "2016-09-13",
+      "photo": "02f1aee8c99439b9a05444f32d89b306af64cefaa1083485cb25dba51079d04a",
+      "model": "20cd99bf96c59ab7667227349487e4b34ca61bc43cf22b24215157a67fc51ede",
+      "yaw": -0.2643058,
+      "note": "A dark door between regular windows misses the covered arch, raised left room and long side wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "9749bb3ed1d258e9f21ddd0b05ce42f8c2ffaff29867aba5e0b88948d745b0b1",
+        "note": "The grey front projects over a sheltered entry beside the white garage. The split-level garden wall and smaller white gate were checked separately in 792722164702829.",
+        "registration": {
+          "x": -8702.4,
+          "z": 5052.54,
+          "yaw": -0.2643058,
+          "recordedX": -8696.98,
+          "recordedZ": 5050.48,
+          "source": "bb1508a816e8046c884c4272c93da933bc9688317fb3ddf053531f60d99c49fd"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "9749bb3ed1d258e9f21ddd0b05ce42f8c2ffaff29867aba5e0b88948d745b0b1",
+          "use": "Residential DAGid_137194_20261208 fits the private two-level house with its garage on 40th and a side gate on Yorba.",
+          "roof": "A stepped cornice tops two flat-roofed levels. The raised front room overhangs the left entrance, with a vent visible above the side wall.",
+          "doors": "A narrow arch leads back to a dark door. Two high dark lights span the white right garage and a white garden door faces Yorba.",
+          "windows": "Two narrow white-framed pairs face the avenue. Another two pairs and a single lower opening sit along the long grey side.",
+          "access": "The garage, sheltered door, garden gate and white boards stopped at 0.33 m. All four paths returned within 0.01 m."
+        }
+      }
+    },
+    {
+      "id": "0104160",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "f204450a4afd18623f5206411d107da2884bf7b0a1d12d2e0087859295a0e8c2",
+      "date": "2016-09-13",
+      "photo": "16b399d77573166b6378196aa0e7108c4d97ea06221b3705323f97269d2be7c4",
+      "model": "9fd56af7ed0bf32569bff3ee2428f24628d2a402db020e278fd39171c62b01a5",
+      "yaw": -1.6291653,
+      "note": "The tan grid misses the projecting cream room and clipped trees on the approach.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "74503e7565f3fd6989f6d3f22d3d7cc59d06e53702b061b5204ac1f904ac2618",
+        "note": "The stepped cream parapet, topiary and transom garage now flank the wide grille. The trees and long white vehicle hide the lower entry.",
+        "registration": {
+          "x": -8658.59,
+          "z": 5067.25,
+          "yaw": -1.6291653,
+          "recordedX": -8651.5,
+          "recordedZ": 5065.24,
+          "source": "f204450a4afd18623f5206411d107da2884bf7b0a1d12d2e0087859295a0e8c2"
+        }
+      }
+    },
+    {
+      "id": "0073595",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "01c8520e60463da499dde4b48707da13c89e3d89d9966d13d656a6c67d7ca4b3",
+      "date": "2016-09-13",
+      "photo": "06dc06857b3fec5d10d20b89659b09d5ae3af10763ff48384a68b132e619f529",
+      "model": "d1291cf5b4090f0e7941033f9cbb34ee47418368992954ea95572b4d329468b2",
+      "yaw": -1.7623691,
+      "note": "The flat brown wall misses a tall gable, side chimney and garage at the end of the row.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "b2cfdb58fbe85b59f7ac280401c000b8238436c3d4a7c9a195be2f31df1feb09",
+        "note": "The right window now follows the angle of its own wall. The tall chimney meets the fence beside the pale garage.",
+        "registration": {
+          "x": -8641.26,
+          "z": 5071.43,
+          "yaw": -1.7623691,
+          "recordedX": -8635.34,
+          "recordedZ": 5069.42,
+          "source": "01c8520e60463da499dde4b48707da13c89e3d89d9966d13d656a6c67d7ca4b3"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "b2cfdb58fbe85b59f7ac280401c000b8238436c3d4a7c9a195be2f31df1feb09",
+          "use": "Residential DAGid_137190_20261208 matches the main dwelling with a fenced garden. The small rear structure is separate and hidden.",
+          "roof": "Two storeys culminate in a triangular left gable, a lower reddish roof over the drive and a tall end chimney.",
+          "doors": "A broad dark grille narrows at its lower edge under the left projection. The cream sectional garage sits to its right.",
+          "windows": "A white pair fills the gable. A wider divided window over the drive stops just short of the chimney.",
+          "access": "Both walks reached the correct wall at 0.33 m and returned within 0.01 m. The chimney and yard wall leave the drive clear."
+        }
+      }
+    },
+    {
+      "id": "0130553",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "e2b5e9897a9286ad848ef98380acb1433f11bcaf36d04a65eb8b5a364eb9e513",
+      "date": "2016-09-13",
+      "photo": "03c2949fe8e455b6c0ce499772783e630229afc96323809fa58309b455921d3e",
+      "model": "8f1b461b2afd466a872477e01c70c0848a5ec6d5e040f667fbe8f729e333ac77",
+      "yaw": 2.0972243,
+      "note": "A repeating ground-level grid replaces the individual grille and drive beside the blue house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "afe1f320c75b784a814023aa8d38991a2e0efe239e3df0504673eb643c157880",
+        "note": "The tan home now has a wide grille and projecting upper room to the right of the glazed garage. A parked sedan hides the threshold of the garage.",
+        "registration": {
+          "x": -8687.71,
+          "z": 5064.07,
+          "yaw": 2.0972243,
+          "recordedX": -8695.58,
+          "recordedZ": 5063.77,
+          "source": "e2b5e9897a9286ad848ef98380acb1433f11bcaf36d04a65eb8b5a364eb9e513"
+        }
+      }
+    },
+    {
+      "id": "0129783",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "e2b5e9897a9286ad848ef98380acb1433f11bcaf36d04a65eb8b5a364eb9e513",
+      "date": "2016-09-13",
+      "photo": "4409bde88c3b6d78bd03c352aee834920be0347a11ae00998e040b6a43a66db2",
+      "model": "4296460665d4f1b20c04298be9be73124d6b56818325e6fe0e495824ca897241",
+      "yaw": 1.359359,
+      "note": "A uniform pale wall with a dark door omits the metal gallery and blue gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "a4aef1c1604bc87e1c8b74266cfd5f1a56eaae1954f0d54243a8ad7a142eea9d",
+        "note": "The upper gallery, tall pane and stepped entry opening now line up with the garage and hedge break. Frame 281852173661023 confirms the full garage width.",
+        "registration": {
+          "x": -8687.71,
+          "z": 5064.07,
+          "yaw": 1.359359,
+          "recordedX": -8695.58,
+          "recordedZ": 5063.77,
+          "source": "e2b5e9897a9286ad848ef98380acb1433f11bcaf36d04a65eb8b5a364eb9e513"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "a4aef1c1604bc87e1c8b74266cfd5f1a56eaae1954f0d54243a8ad7a142eea9d",
+          "use": "Residential DAGid_137449_20261208 matches a single blue home with a private balcony beside the green gabled house.",
+          "roof": "A triangular right gable rises over a two-level front, with the lower slope and chimney over the balcony.",
+          "doors": "A solid blue garage on the left faces a narrow drive. The stepped passage on the right sits between the hedge ends.",
+          "windows": "A white rail and post cross the tall left glazing, with a shuttered double light high in the projecting right room.",
+          "access": "The center of the hedge opening and the drive both led to a 0.33 m stop and returned to the street within 0.01 m."
+        }
+      }
+    },
+    {
+      "id": "0103639",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "9f2db6dcb7bfea7b4538ba38828ee62549f2efdc9233fed9f8abb1386db6a892",
+      "date": "2016-09-13",
+      "photo": "4aba6abf5fa9aad32e4cc70fa5b16b480bd3ef3f8b085f562ab1dcf36dbfbb12",
+      "model": "f4cf812ed51105d9ef0e19bca0191a4a14c6268d2d48bab4038c95b54b3b5e8d",
+      "yaw": 1.4097024,
+      "note": "The plain vertical grid omits a pale gable, deep right entrance and narrow hedges.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "36299d5070cd07754307abd28fc773b77894536a31aae1bacd16b14c0ac80fa7",
+        "note": "The light green gable and shutters now sit to the right of the solid garage. Dense hedges and a car still hide the bottom of the entry.",
+        "registration": {
+          "x": -8679.56,
+          "z": 5065.22,
+          "yaw": 1.4097024,
+          "recordedX": -8688.1,
+          "recordedZ": 5063.99,
+          "source": "9f2db6dcb7bfea7b4538ba38828ee62549f2efdc9233fed9f8abb1386db6a892"
+        }
+      }
+    },
+    {
+      "id": "0084199",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "91d721b236692fa32d34d823148807e79cca754094d3be353f8153e8094a02eb",
+      "date": "2016-09-13",
+      "photo": "9089c3c8393521981da5e6f738fc5d998f356abe671ad3d1215e2682da77b086",
+      "model": "08902d9ae85062e7747c8ec49d6a38a1f52e215e47b7e1d14fd68523e463f6cb",
+      "yaw": 1.435406,
+      "note": "The generic brown front misses the small raised parapet, peach finish and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "e84f44e958493f3582aaa0a41bfdd6e36503f749f837fda9612c052e343d142a",
+        "note": "The peach upper room now overhangs a brown door framed with low brickwork beside a garage with upper panes. A dark wagon obscures the pedestrian threshold.",
+        "registration": {
+          "x": -8671.73,
+          "z": 5066.17,
+          "yaw": 1.435406,
+          "recordedX": -8680.19,
+          "recordedZ": 5064.73,
+          "source": "91d721b236692fa32d34d823148807e79cca754094d3be353f8153e8094a02eb"
+        }
+      }
+    },
+    {
+      "id": "0108998",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "ecdd8ea0097ec3c9f1294e0ff457d346bd1237c3a286caedeee2273f6eb40641",
+      "date": "2016-09-13",
+      "photo": "f17102b45dbcd9e233b7ff7cce042dc0db2125d99920f74e479a76689764c4c2",
+      "model": "97822d8f35855e39449714224f601c0c2207fdbcd6c2fe57a6568f24f62c9bd5",
+      "yaw": 1.4913,
+      "note": "The repeated brown grid misses the vertical ribs and slim upper window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "9aed11b3ac44cc87d026e924e9b8406b3eb94530b5ddfe8ee98efd314faafd9d",
+        "note": "Stepped ribs now run up the grey-blue projecting room above the grille. A red car and bin conceal the join between the front path and the pavement.",
+        "registration": {
+          "x": -8663.59,
+          "z": 5067.32,
+          "yaw": 1.4913,
+          "recordedX": -8672.28,
+          "recordedZ": 5065.55,
+          "source": "ecdd8ea0097ec3c9f1294e0ff457d346bd1237c3a286caedeee2273f6eb40641"
+        }
+      }
+    },
+    {
+      "id": "0138409",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "ac5cd6e9e3486503c9709c4a36bfb10fbc65db80fdfb6e98446a3f1e565fa6f3",
+      "date": "2016-09-13",
+      "photo": "7d91c5b223ce518697c7e5d48205224327b961f5229293569195795e5ca660e9",
+      "model": "24a053ac7be7f169de04cca280b86732cece5123d22288d20ef04b24da253005",
+      "yaw": 1.5624203,
+      "note": "The flat grid misses the double hip, shuttered bay and cream-panel drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "3de9bc07127ce82ea9d98def83d865fc12b9ee371f695cd9623a6d9a88978802",
+        "note": "A cream gate surround, ivory shutters and divided garage window now distinguish the tan home from the ribbed wall next door.",
+        "registration": {
+          "x": -8655.37,
+          "z": 5068.2,
+          "yaw": 1.5624203,
+          "recordedX": -8664.15,
+          "recordedZ": 5066.25,
+          "source": "ac5cd6e9e3486503c9709c4a36bfb10fbc65db80fdfb6e98446a3f1e565fa6f3"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "3de9bc07127ce82ea9d98def83d865fc12b9ee371f695cd9623a6d9a88978802",
+          "use": "Residential DAGid_137453_20261208 fits a privately gated house between the grey ribbed house and the stone-colored end house.",
+          "roof": "The second floor projects above the right gate under two adjoining low hips with a light chimney at their join.",
+          "doors": "The left cream panel door opens to the drive. A narrow iron grille occupies the right path between low bushes.",
+          "windows": "A broad divided opening spans the left drive, with light shutters on both sides of the right-hand window.",
+          "access": "The grille and garage each stopped at 0.33 m and returned across the sidewalk within 0.01 m, clear of the flanking planting."
+        }
+      }
+    },
+    {
+      "id": "0135328",
+      "segment": "13763000",
+      "angle": 4,
+      "baseline": "c3501b4fc2f4a2cac3bb4b00bb74c591c63ca902",
+      "source": "4b36d3c0a99337ec520048be8b030458a295a2858ebd14c23263961bcd401c80",
+      "date": "2016-09-13",
+      "photo": "049134ada1659e44fe459a11f0ea7dc7b6ea96a603b2b6e6f95feb54a4a60945",
+      "model": "6c9e32ede373680fb2f43f82938187664546575a35db5dcb28d0f50a6f79c455",
+      "yaw": 1.7149634,
+      "note": "Two levels of repeated brown windows miss the white garage and the last house beside the weathered boards.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-gables",
+        "model": "0427845d95a3091db39e6617cf4e0abd98033cb1349265374d141d5495b973f4",
+        "note": "The light grey house now has an independent garage apron, wide brick-edged approach and small trained tree beside the gate.",
+        "registration": {
+          "x": -8645.99,
+          "z": 5069.53,
+          "yaw": 1.7149634,
+          "recordedX": -8655.55,
+          "recordedZ": 5067.37,
+          "source": "4b36d3c0a99337ec520048be8b030458a295a2858ebd14c23263961bcd401c80"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "0427845d95a3091db39e6617cf4e0abd98033cb1349265374d141d5495b973f4",
+          "use": "Residential DAGid_137454_20261208 agrees with the single house at the fence end of the south row with its private left garage.",
+          "roof": "Two shallow hips cap a two-level front with a light chimney behind the meeting of the two roofs.",
+          "doors": "A white paneled garage is left of the dark gate. Red edging separates its drive from the wide paved approach under the projection.",
+          "windows": "A large divided white window sits above the garage. Matching grey shutters surround the smaller upper pair on the right.",
+          "access": "Both paths cleared the low planting and reached 0.33 m from their doors. The two returns were within 0.01 m of their starting positions."
         }
       }
     }
