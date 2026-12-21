@@ -102,10 +102,10 @@ export function balcony(w: Wall, span: number, y: number, color: number, cross: 
 
 // Distance from the door back to the garage plane is zero on a front
 // stoop. The recessed side flights have a cheek only on the outer edge.
-export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, setback: number, near: boolean, access?: Access, outer = -1) {
+export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, setback: number, near: boolean, access?: Access, outer = -1, tread?: number) {
   const u = h.door, span = h.width ?? 1.36
   const front = setback === 0
-  stoop(w, u, span, y, run, near, access, front ? 0xb5897f : 0x923c37)
+  stoop(w, u, span, y, run, near, access, tread ?? (front ? 0xb5897f : 0x923c37))
   if (!near) return
   w.face('flat', 0x403735, u - 0.51, y, 1.02, 2.23, 0.06)
   if (front) {
