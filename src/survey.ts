@@ -462,7 +462,10 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
       if (!load.isConnected) return
       const tilt = panorama && photo.tiltedFrame
       const pose = tilt ? { ...photo, frame: tilt } : photo
-      const projected = panorama || photo.lens ? towardBuilding(img, pose, yaw) : undefined
+      // A heading correction rotates the game camera relative to the source
+      // frame. Keep the original crop fixed when positioning the second view.
+      const photoYaw = view && 'photoYaw' in view ? view.photoYaw : yaw
+      const projected = panorama || photo.lens ? towardBuilding(img, pose, photoYaw) : undefined
       const by = document.createElement('figcaption')
       by.append(
         link(photo.source, photo.by + ' · ' + photo.date + ' on Mapillary'),
@@ -473,6 +476,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
         view ? ' · Aligned to the block. Camera adjustment ' + num(Math.hypot(view.x - photo.x, view.z - photo.z)) + ' m.' : '',
         ' · Check the address.',
       )
+      if (photoYaw !== yaw) by.append(' · Heading adjustment ' + Math.round((yaw - photoYaw) * 180 / Math.PI) + '°.')
       result.replaceChildren(projected ?? img, by)
       // A corrected position may be more accurate. Warn without rejecting a
       // potentially useful angle or moving it back to the recorded location.
@@ -494,7 +498,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
         toggle.setAttribute('aria-pressed', 'true')
         toggle.onclick = () => {
           const apply = toggle.getAttribute('aria-pressed') !== 'true'
-          const crop = towardBuilding(img, apply ? pose : photo, yaw)
+          const crop = towardBuilding(img, apply ? pose : photo, photoYaw)
           if (!crop) return
           const ctx = projected.getContext('2d')!
           ctx.clearRect(0, 0, projected.width, projected.height)

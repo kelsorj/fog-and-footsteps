@@ -166,6 +166,7 @@ import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
 import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
 import { fortyFirst } from './fortyFirst'
+import { fortyFirstWest } from './fortyFirstWest'
 import { yorbaGables } from './yorbaGables'
 import { yorbaRow } from './yorbaRow'
 import { yorbaWest, yorbaWestSite } from './yorbaWest'
@@ -702,6 +703,7 @@ function architecture(
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
         fortyFirst(batch, item, near) ??
+        fortyFirstWest(batch, item, near) ??
         (yorbaEndSite(id) ? yorbaEnd(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined,
           (key, source) => {

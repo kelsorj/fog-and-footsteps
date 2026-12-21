@@ -317586,6 +317586,704 @@
           "source": "d6238578bab96a491c00a36afcb62ffeac9487793493f7761e981438ef6d7d25"
         }
       }
+    },
+    {
+      "id": "0135771",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "33c7adc533303c13bcd15f2acbd7b1cc0f588d6d127cd0fca470bc31480a0f21",
+      "date": "2016-09-13",
+      "photo": "9cdf43efbbc46106263c280199103d8fe7c3d4d8cbefe2eeb0051fdf74768948",
+      "model": "33ad4c28e5627b52265ee31b050f8a2a1bd66eb19bd792dbea58f5cacf48ab38",
+      "yaw": -3.1934808,
+      "note": "The dark brown front has neither the yellow upper room nor the warm wooden garage beside the taller corner building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "27a03b220c577735f8f5494af423923632133670aee4b62bd6c8163827ee3b82",
+        "note": "The low hips and cream projecting bay now sit over a grille and ochre garage. A tree covers the central window edges, and its real location differs from the game planting.",
+        "registration": {
+          "x": -8778.14,
+          "z": 4870.28,
+          "yaw": -3.1934808,
+          "recordedX": -8776.02,
+          "recordedZ": 4872.08,
+          "source": "33c7adc533303c13bcd15f2acbd7b1cc0f588d6d127cd0fca470bc31480a0f21"
+        }
+      }
+    },
+    {
+      "id": "0138378",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "c40ee0a6475d70a0b4444a9b6a06c89d9cd08cc50f508853c1dc69920233a394",
+      "date": "2016-09-13",
+      "photo": "821ba1de4ea73361468272fe26b704365311a05ef779a8c54ef00d8fc8bce230",
+      "model": "569e7a550273bcf099c548bbe68ba96870533a4f0e077b8afe51bb16405c252f",
+      "yaw": -3.3433259,
+      "note": "A brown wall and plain blue door replace the ribbed pale house. The ground opening beneath the larger window is missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "6199f5b5d353d39338cc9bc85eeb3271352bfba3d280231ba4e317a25cb25940",
+        "note": "The high ribbed bay and lower garage wing have independent roof edges. The narrow walk passes between small shrubs.",
+        "registration": {
+          "x": -8778.71,
+          "z": 4876.09,
+          "yaw": -3.3433259,
+          "recordedX": -8776.7,
+          "recordedZ": 4878,
+          "source": "c40ee0a6475d70a0b4444a9b6a06c89d9cd08cc50f508853c1dc69920233a394"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "6199f5b5d353d39338cc9bc85eeb3271352bfba3d280231ba4e317a25cb25940",
+          "use": "Residential DAGid_137276_20261208 agrees with the private gated entrance and single enclosed parking space in this row.",
+          "roof": "The projecting left room of the two-storey house has vertical fins along the stepped top. The right room has a lower plain parapet.",
+          "doors": "A tall narrow grille occupies the left opening. The pale garage with dark lights is on the right, on a separate paved strip.",
+          "windows": "A slender divided light is enclosed between the ribs. The three-part frame over the garage is broader and lower.",
+          "access": "Both approaches stopped 0.33 m from the lower wall behind the projecting face. The return error was 0.03 m on both runs."
+        }
+      }
+    },
+    {
+      "id": "0135246",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "068245d97e68b62a06b068b7176a5335e72b4d5a6477a8cf7ed1bca1ac619563",
+      "date": "2016-09-13",
+      "photo": "47f8626509627d4f5c17c561b8e9409f34ec33de89785ab4dfb34d638874bde0",
+      "model": "1dd445bac557baea0f59360f3fc20eae5c9f50ea8715c72f543ebac0f13ff4a7",
+      "yaw": -2.8393847,
+      "note": "The brown facade has a right entry and left garage where the photograph shows a green shuttered room with an entrance below it.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "4d1cfec4ee95e982da5e02bb57266e74d191d60a097fea25ca4f6389b637e15c",
+        "note": "The green twin hips, left recess and gridded garage are restored. In-game trees cover much of the upper floor from the street, and the photograph does not resolve the door in shadow.",
+        "registration": {
+          "x": -8779.93,
+          "z": 4889.43,
+          "yaw": -2.8393847,
+          "recordedX": -8778.32,
+          "recordedZ": 4892.12,
+          "source": "068245d97e68b62a06b068b7176a5335e72b4d5a6477a8cf7ed1bca1ac619563"
+        }
+      }
+    },
+    {
+      "id": "0137181",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "502572b0dbd1e01180a532d9772426a8d2412f8766f3ec7d5d8346654c9dfa05",
+      "date": "2016-09-13",
+      "photo": "d591b984682f94798c9243d540f4b31e5cfecf0682b2e2ef23f14c206729e61a",
+      "model": "af5aa6a988001d7bfc5dfb1436bfbacb95ecd5fbc3e35e0584e30001432fcb75",
+      "yaw": -2.7569481,
+      "note": "A plain ochre building substitutes a white door and garage for the deep porch and dark blue garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "e8186aff9d5cc91cee355dc55fb5775479a92a2f89ae18282fa0826e93c4746b",
+        "note": "The stepped top, pale shutters, brick base and blue garage now line up. The tree in the game hides part of the shuttered room and the garage head.",
+        "registration": {
+          "x": -8780.63,
+          "z": 4898.21,
+          "yaw": -2.7569481,
+          "recordedX": -8780.38,
+          "recordedZ": 4903.61,
+          "source": "502572b0dbd1e01180a532d9772426a8d2412f8766f3ec7d5d8346654c9dfa05"
+        }
+      }
+    },
+    {
+      "id": "0136378",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "cc04115de0cbdf60e1f67725761cf16338fd3b4c8ea86b3b5ece6f49bac9f04b",
+      "date": "2016-09-13",
+      "photo": "6e818b89259e93773b815f6399f04edcc70b50ef6ffa36e6ccb475e06709652a",
+      "model": "9dee1a9628ad9ab182d49e26e231f2cd292bdcfae8efbb0633a95a44b873af99",
+      "yaw": -2.6326634,
+      "note": "The dark grid has a solid door and flat top in place of a gated pink gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "1530edf5abd0bad1369ac3bfffa7679f1bf3bafbb887b628e61ce3060b0d2b34",
+        "note": "A shuttered gable, pink bands and split paving face the street. A parked sedan covers the lower right door and much of the driveway.",
+        "registration": {
+          "x": -8781.82,
+          "z": 4907.77,
+          "yaw": -2.6326634,
+          "recordedX": -8782.37,
+          "recordedZ": 4915.16,
+          "source": "cc04115de0cbdf60e1f67725761cf16338fd3b4c8ea86b3b5ece6f49bac9f04b"
+        }
+      }
+    },
+    {
+      "id": "0117578",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "294dafd3c203dce88f21f43baf36132069bd1534895d1bef6f809a681c6403e5",
+      "date": "2016-09-13",
+      "photo": "747b67b8a7ab39e6bdf8b5e5bee086688b535e19f983df67180c24a1c24d94a8",
+      "model": "44ee335f7ebf7ad28ee72f1681382f74e5f5ba2432866025e889c216a9974d44",
+      "yaw": -2.4988083,
+      "note": "The repeated brown front has no blue projection, vertical fluting or blue grid garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "2a2d5ee0c973e8a55fb01915fec2e19db8d3ea5686fa34cf5e45a51bf17089db",
+        "note": "The pale blue bay now projects above a gate, beside a blue paneled door. The lower drive is obscured by a car and bins.",
+        "registration": {
+          "x": -8783.01,
+          "z": 4917.91,
+          "yaw": -2.4988083,
+          "recordedX": -8784.78,
+          "recordedZ": 4927.12,
+          "source": "294dafd3c203dce88f21f43baf36132069bd1534895d1bef6f809a681c6403e5"
+        }
+      }
+    },
+    {
+      "id": "0139875",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "294dafd3c203dce88f21f43baf36132069bd1534895d1bef6f809a681c6403e5",
+      "date": "2016-09-13",
+      "photo": "dd365c0d70ed911e8c4acebcfc14ec144cc694b16c97f48cf43c7bc83f67dff5",
+      "model": "bf0213b8a1eedac59232b232f86da3b40082822f298bfe5317b2f7903bd05f6f",
+      "yaw": -3.0234978,
+      "note": "A pale apartment wall lacks the combination of projecting beige room and exposed masonry seen around the gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "59f2f5ec80d55aa531d3c23437571dadede38005cd376e73947cf5ea7723e5d2",
+        "note": "The high pale left bay, stone trim and lower hip now flank the chimney. A dark SUV masks most of the garage and the in-game tree covers the second floor.",
+        "registration": {
+          "x": -8783.01,
+          "z": 4917.91,
+          "yaw": -3.0234978,
+          "recordedX": -8784.78,
+          "recordedZ": 4927.12,
+          "source": "294dafd3c203dce88f21f43baf36132069bd1534895d1bef6f809a681c6403e5"
+        }
+      }
+    },
+    {
+      "id": "0133902",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "2c89f3c36eed6bba7584201adabc873722a25de2afcfe993c03103efab871f65",
+      "date": "2016-09-13",
+      "photo": "f701d6f9d62e65dca7b28b4d52f868c042a0dd5e540961fc90bfdeefbd16f6e6",
+      "model": "75dc7d4e0e6f6b960d29e0b1dedbed4e5f927205bd08fa8ae64ac17378a59370",
+      "yaw": -3.005551,
+      "note": "The generic dark building lacks the cream plaster around the left entry and dark right garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "d7bc6fd9fe5ed1213231ffac18d0aab42eeabebea580cdd06c0935d8edb807b4",
+        "note": "The separate left recess and blue door replace the window row. A tall tree covers most of the left room. Its finish and entry depth are estimates.",
+        "registration": {
+          "x": -8783.2,
+          "z": 4925.6,
+          "yaw": -3.005551,
+          "recordedX": -8779.61,
+          "recordedZ": 4937.46,
+          "source": "2c89f3c36eed6bba7584201adabc873722a25de2afcfe993c03103efab871f65"
+        }
+      }
+    },
+    {
+      "id": "0134941",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "add324b4817119f6ca76c58a2f48e5493fbc504f4c404f3e300052e7122903bd",
+      "date": "2016-09-13",
+      "photo": "a4402767f79e2edd11a607decccff9a3edfa2abb62f0099895d4e3822d6ac650",
+      "model": "f2a6347a86d8016ca69ebba67b6fc31ff1a4275a0b99cb5daf990f3bd79650bb",
+      "yaw": -2.8109653,
+      "note": "A brown flat roof and uninterrupted lower windows replace the small gray gable with an open garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "4036517941094e6ccde1cfbaf59540724f076a20c706e83259235214451b276c",
+        "note": "The gray shuttered projection now overhangs a darker inset door with a shadowed garage to its right. Motorcycles and people hide the lower opening. Interior depth is unresolved.",
+        "registration": {
+          "x": -8784.73,
+          "z": 4935.94,
+          "yaw": -2.8109653,
+          "recordedX": -8780.51,
+          "recordedZ": 4947.76,
+          "source": "add324b4817119f6ca76c58a2f48e5493fbc504f4c404f3e300052e7122903bd"
+        }
+      }
+    },
+    {
+      "id": "0135406",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "add324b4817119f6ca76c58a2f48e5493fbc504f4c404f3e300052e7122903bd",
+      "date": "2016-09-13",
+      "photo": "1915f5d68020be87fc3d0521c5b611dba13a9f339908ce3b79eec0e4dd9440c1",
+      "model": "a5e17a7174b9cb294671fa21f6cd0885563a374fbfd58b319bf7fea962b5f7f1",
+      "yaw": -3.3280235,
+      "note": "Two rows of apartment windows replace a projecting cream room and a low right wing. The flue is missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "b81a1cee8988cceaeecae25bc4ab8be7b505c84b6d1a156dbe8f975d7112ae44",
+        "note": "A tall narrow flue rises above the stepped parapet. The single garage and narrow iron entrance occupy separate wall openings.",
+        "registration": {
+          "x": -8784.73,
+          "z": 4935.94,
+          "yaw": -3.3280235,
+          "recordedX": -8780.51,
+          "recordedZ": 4947.76,
+          "source": "add324b4817119f6ca76c58a2f48e5493fbc504f4c404f3e300052e7122903bd"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "b81a1cee8988cceaeecae25bc4ab8be7b505c84b6d1a156dbe8f975d7112ae44",
+          "use": "Residential DAGid_137284_20261208 agrees with the narrow private gate and adjoining single garage beside the gray gable.",
+          "roof": "A shallow step divides the two flat upper rooms. A slender exposed stack extends above the shared dividing wall.",
+          "doors": "A narrow grille sits beneath the deeper left room, with a separate white garage and glazed top row at the right.",
+          "windows": "The smaller left upper opening sits in horizontal bands. A wide divided light fills the right side over the drive.",
+          "access": "The grille and garage were reachable to 0.33 m behind their respective upper edges. Both returns rounded to zero displacement."
+        }
+      }
+    },
+    {
+      "id": "0135709",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "7fd0bd620f47b34e76960eb77d71c0e9ccc82ac3cc40c3c99e5940342e85a1f7",
+      "date": "2016-09-13",
+      "photo": "8b78be1235ed81e608a735e535011bf287be9c69f5b065504decb1078b336576",
+      "model": "773e4cd69802d7e72f21b170244d83d87cf481cbce55291fa466f9196c3ef513",
+      "yaw": -3.149578,
+      "note": "A flat brown wall with a white door and square ground glazing misses the low hips and dark right-hand garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "5ffb9c4c48ed57ce032602e2910eb798e2f2a8aa39a2a50ee1f8589accac7452",
+        "note": "The beige frontage now has the shuttered left projection, center stack and dark brown garage.",
+        "registration": {
+          "x": -8785.83,
+          "z": 4946.49,
+          "yaw": -3.149578,
+          "recordedX": -8781.77,
+          "recordedZ": 4958.17,
+          "source": "7fd0bd620f47b34e76960eb77d71c0e9ccc82ac3cc40c3c99e5940342e85a1f7"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5ffb9c4c48ed57ce032602e2910eb798e2f2a8aa39a2a50ee1f8589accac7452",
+          "use": "Residential DAGid_137285_20261208 and the private garden path and driveway identify the house between the coral and cream fronts.",
+          "roof": "A pale stack divides the shallow dark hips, above the second floor and its projecting shuttered room.",
+          "doors": "A single metal grille sits between plantings below the left room. The broad dark panel door on the right meets a paved drive.",
+          "windows": "The smaller left opening has muted shutters and horizontal siding. The right window has tall vertical divisions under the hip.",
+          "access": "The walk between the shrubs and the separate garage run both ended 0.33 m out. Each returned within 0.02 m."
+        }
+      }
+    },
+    {
+      "id": "0105824",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "162cd77caf4398141134207e84abae225bea000f505df5ae404c917a7945d2d7",
+      "date": "2016-09-13",
+      "photo": "46e1fab1aae1764f16e9b6fb025b2897d65584a7cf574be1da0c36596800085b",
+      "model": "9688647f50f59145d336a9c6a4af1d41e8d7b4c39084e3c5f8b8f8abee1a21ef",
+      "yaw": -2.9246849,
+      "note": "The brown block lacks the peach parapet and white grid across the garage. Ground windows occupy the driveway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "f6702b4712e6ad647aa6f2929a050a7033d24d8af0d769fcfd7b404fec8cad0b",
+        "note": "The left room projects over a narrow gate. A broader matching paved forecourt now spans the two entrances.",
+        "registration": {
+          "x": -8787.02,
+          "z": 4957.08,
+          "yaw": -2.9246849,
+          "recordedX": -8783.38,
+          "recordedZ": 4968.75,
+          "source": "162cd77caf4398141134207e84abae225bea000f505df5ae404c917a7945d2d7"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "f6702b4712e6ad647aa6f2929a050a7033d24d8af0d769fcfd7b404fec8cad0b",
+          "use": "Residential DAGid_137286_20261208 matches the private grille and single garage on the coral house beside the dark hip roof.",
+          "roof": "A higher left parapet steps down to the right above a two-level front with a short central stack.",
+          "doors": "The narrow gate has dark ironwork on the left. The right door has coral infill, white crossbars and a band of dark glazing.",
+          "windows": "The projecting room has a narrow dark frame. The wider grille over the garage fills the recessed right panel.",
+          "access": "The wide apron permits both approach runs. Each stopped 0.33 m from its own opening and returned within 0.03 m."
+        }
+      }
+    },
+    {
+      "id": "0135808",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "97c46aa456526fb68de2309b744314fc1b8bc5d42c3a1bda48a20fc8cc907d10",
+      "date": "2016-09-13",
+      "photo": "8e4e0235ca49eeca61a8763d09e9d992d01efeee4a1dce801f8af7bd813e34b4",
+      "model": "4772dce2a0dbce0b23192e7bf1e0be38f982369a12641c94ced00c46c0b98346",
+      "yaw": -2.697664,
+      "note": "The dull flat block next to the taller building has no small triangular gable, and a solid door replaces the grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "2e373c7f0e4d5af0114df7b4af97aee87b5a68d9e865135121827ed8e52aefa7",
+        "note": "Brown shutters and a pale gable now flank a lower dark roof. A car hides much of the entrance and drive.",
+        "registration": {
+          "x": -8788.3,
+          "z": 4967.81,
+          "yaw": -2.697664,
+          "recordedX": -8785.44,
+          "recordedZ": 4979.62,
+          "source": "97c46aa456526fb68de2309b744314fc1b8bc5d42c3a1bda48a20fc8cc907d10"
+        }
+      }
+    },
+    {
+      "id": "0053517",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "97c46aa456526fb68de2309b744314fc1b8bc5d42c3a1bda48a20fc8cc907d10",
+      "date": "2016-09-13",
+      "photo": "e982f7ba60cfbf8c826ee1f82b95bd6980bff4becfe26d457d5d8d0b6ca9bcc7",
+      "model": "4c1bf8a5d2f0a6010a78da3cbf48ca06caff7bc8121ac906f732f1ef9baa2515",
+      "yaw": -3.225855,
+      "note": "The taller block has a pink window grid and no clipped bay, brick garage base or arched glazing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "cfc48c7916ba72b1f50a8afc12fd45a8b4c687aa6fb696c3169a002c1f7d7c2c",
+        "note": "The three-storey house now has an angled double-height bay above a brick ground floor with a dark gate, pale garage and contrasting trim.",
+        "registration": {
+          "x": -8788.3,
+          "z": 4967.81,
+          "yaw": -3.225855,
+          "recordedX": -8785.44,
+          "recordedZ": 4979.62,
+          "source": "97c46aa456526fb68de2309b744314fc1b8bc5d42c3a1bda48a20fc8cc907d10"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "cfc48c7916ba72b1f50a8afc12fd45a8b4c687aa6fb696c3169a002c1f7d7c2c",
+          "use": "Residential DAGid_137288_20261208 is consistent with the individual front walk, enclosed garage and upper residential bay.",
+          "roof": "A shallow tile hip caps the taller three-level building. Dark cornices delineate both projected floors above the red brick base.",
+          "doors": "The left walk passes between shrubs to the gate. The garage to its right has a strong dark grid around the white panels.",
+          "windows": "Both upper floors have five tall arched frames. Three face the street and one wraps each angled return. Dark courses and corner blocks outline the white finish.",
+          "access": "The garage and gate runs both cleared the bay, stopping 0.33 m away. The returns were within 0.02 m of their starts."
+        }
+      }
+    },
+    {
+      "id": "0134390",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "148fb17c0fb8249c6bd6a49fc3fe43768175631c4187a1737b2a7d17fefd258b",
+      "date": "2016-09-13",
+      "photo": "4431d78bd6b99fc7156b70af6ba634cfa254729cf8e63afd5fcf9595fd0f2a61",
+      "model": "37c21eeebe735750aad575ccada6caee512adbe7eb4809a57dbbbafade2c5e8b",
+      "yaw": -2.9994843,
+      "note": "A plain brown flat wall replaces the yellow gable to the left of the three-storey bay house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "088d04d87c4b0c07ea66c34ddd8cda2d8fcbee1b4445412c9b7c3a7799bcf076",
+        "note": "The yellow gable and stone surround now frame a left grille with the garage beneath the shorter hip. A car and scooter obscure the thresholds.",
+        "registration": {
+          "x": -8790.09,
+          "z": 4978.66,
+          "yaw": -2.9994843,
+          "recordedX": -8788.15,
+          "recordedZ": 4990.81,
+          "source": "148fb17c0fb8249c6bd6a49fc3fe43768175631c4187a1737b2a7d17fefd258b"
+        }
+      }
+    },
+    {
+      "id": "0139978",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "148fb17c0fb8249c6bd6a49fc3fe43768175631c4187a1737b2a7d17fefd258b",
+      "date": "2016-09-13",
+      "photo": "5ef7995240ac8f2bcdf911a877a49b76df64a737641c35e93344fd59ed9daeaa",
+      "model": "bf5a5af34dd23e0d85b760bb8eaf9f45c8b1578d786e6bd83c5dd1941a6eb20f",
+      "yaw": -3.4881628,
+      "note": "A generic ochre grid has ground glazing across the position of the drive, and no raised room at the left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "969db38b41b892c3b19d38e71e776601bf6831db987a99566190ab4004b607e8",
+        "note": "The warm stepped parapet and wide front grille are in place. A white truck masks the lower garage and the right part of the approach.",
+        "registration": {
+          "x": -8790.09,
+          "z": 4978.66,
+          "yaw": -3.4881628,
+          "recordedX": -8788.15,
+          "recordedZ": 4990.81,
+          "source": "148fb17c0fb8249c6bd6a49fc3fe43768175631c4187a1737b2a7d17fefd258b"
+        }
+      }
+    },
+    {
+      "id": "0132002",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "4a3b80f0a912e582ec50192d180f807edc26148912f1f22270041ebf56f99c8b",
+      "date": "2016-09-13",
+      "photo": "5dbc95d406fae2b90191ae610ca588bf82ce7daa8c60facea29753d0888016c2",
+      "model": "323bcd3041b29c468e160750b24a39ad9d015ec13402b2ac6c75badb0456b68e",
+      "yaw": -2.406605,
+      "note": "A repetitive brown street wall has no shuttered upper projection and no private garage approach.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "3738a31f9b768f16942e78a38e0cd6d419ca231f02011f3f3925b7db9d5404ad",
+        "note": "The off-white projected room sits over an iron entrance with separate planting. The red hips and right garage are in place. Planting conceals the bottom of the left gate in the photograph.",
+        "registration": {
+          "x": -8797.21,
+          "z": 5001.36,
+          "yaw": -2.406605,
+          "recordedX": -8791.31,
+          "recordedZ": 5004.61,
+          "source": "4a3b80f0a912e582ec50192d180f807edc26148912f1f22270041ebf56f99c8b"
+        }
+      }
+    },
+    {
+      "id": "0099507",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "4a3b80f0a912e582ec50192d180f807edc26148912f1f22270041ebf56f99c8b",
+      "date": "2016-09-13",
+      "photo": "5c0e4294415cb230b0ede3a0a62b16e6df86adf523c4d979d63e54036ede9043",
+      "model": "3f235daf8b73bf97811a4791ba2b2aee2b73dea48737630bbd2823f41458b455",
+      "yaw": -2.9611339,
+      "note": "The plain brown house lacks the emphatic ribs over the door and the two brick-edged beds.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "b461863978f45b07d4726253911e5980fe7508f0d81d80ef1a04e93025176409",
+        "note": "The taller fluted entrance is now above the gated walk between the two long beds, with the garage on the right.",
+        "registration": {
+          "x": -8797.21,
+          "z": 5001.36,
+          "yaw": -2.9611339,
+          "recordedX": -8791.31,
+          "recordedZ": 5004.61,
+          "source": "4a3b80f0a912e582ec50192d180f807edc26148912f1f22270041ebf56f99c8b"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "b461863978f45b07d4726253911e5980fe7508f0d81d80ef1a04e93025176409",
+          "use": "Residential DAGid_137292_20261208 agrees with the private garden walk, metal gate and single enclosed garage in this stucco row.",
+          "roof": "The flat two-level front steps up over the left walk. Vertical ribs cross the upper wall and continue above the coping beside a short chimney.",
+          "doors": "A metal gate closes the left opening. The door on the right has a light sectional finish and a row of dark lights. Brick-edged beds line the pedestrian approach.",
+          "windows": "The narrow white frame on the left is flanked by paired vertical fins. A wider divided bank sits above the white garage.",
+          "access": "The walker passed between both planted strips and separately reached the garage. Both stops were 0.33 m from the wall and returned within 0.01 m."
+        }
+      }
+    },
+    {
+      "id": "0140649",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "1d1995ba0f5cdb24200ed2777b794d38f4708ba86e8925c9fcfe68fc1847db6d",
+      "date": "2016-09-13",
+      "photo": "f5caf0c2c8f6a77bef06730036f2fac90c16e46a9153b74aaa9f93783021848e",
+      "model": "d48ad295482f8636c9661bbd622a390b7091fbf4d59dcf3e73de25b000c2e5b7",
+      "yaw": -2.7971985,
+      "note": "A flat tan grid with no garage opening misses the drive to the left of the dark gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "2e04ef2f58f12aa88a30eac693f7309543432626b479e72b01a194f429c41a22",
+        "note": "The garage is on the left with a projecting upper window and a separate shuttered room to its right, above the hedge-lined gate.",
+        "registration": {
+          "x": -8799.0,
+          "z": 5010.98,
+          "yaw": -2.7971985,
+          "recordedX": -8796.79,
+          "recordedZ": 5017.09,
+          "source": "1d1995ba0f5cdb24200ed2777b794d38f4708ba86e8925c9fcfe68fc1847db6d"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "2e04ef2f58f12aa88a30eac693f7309543432626b479e72b01a194f429c41a22",
+          "use": "Residential DAGid_137293_20261208 fits the independent drive and smaller gated entrance between low hedges on the bend.",
+          "roof": "The two low hips meet at a central stack over the second floor, with the garage side forward of the room above the gate.",
+          "doors": "The banded white door with dark glazing is on the left. A right-hand path between clipped hedges runs to a narrow grille.",
+          "windows": "The left window has a low light guard above the garage. The smaller opening on the right has pale shutters and a shallow shelf.",
+          "access": "The hedge opening and the left drive both permitted 0.33 m stops. Both returns fell within 0.03 m."
+        }
+      }
+    },
+    {
+      "id": "0123100",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "9a0c54ed3a01a715c452e2152295fb025f55061f641febe9b3790975c3945578",
+      "date": "2016-09-13",
+      "photo": "d2a23e1069ee7644df46fe8ce176aa26c4d91d9f8641a14c9b774390c627a287",
+      "model": "5a9c2f3ee3076e7da7c9cb870dc6438e9ab6df72e3f27f8c6aab60177b62f4c3",
+      "yaw": -2.7214591,
+      "note": "The block beside the diagonal row has a plain white grid and omits both the corner glazing and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "68480b75b17703af42a4b061689f6e21d28b83f84084e04f9bc811435588f403",
+        "note": "Upper glazing now wraps the left corner over a flowering shrub. The right bay projects above the gate. Bins hide the bottom of the garage and part of the driveway.",
+        "registration": {
+          "x": -8803.02,
+          "z": 5020.39,
+          "yaw": -2.7214591,
+          "recordedX": -8802.93,
+          "recordedZ": 5029.43,
+          "source": "9a0c54ed3a01a715c452e2152295fb025f55061f641febe9b3790975c3945578"
+        }
+      }
+    },
+    {
+      "id": "0135811",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "ca0f46f750268e661ea9d5ce5621fc91fcb66c8c72cb88cd8bf147949836d516",
+      "date": "2016-09-13",
+      "photo": "81b815b3b540e47615ecf532779675b07a570ee3682b54a626bca4b83eb28df7",
+      "model": "557ee30f8751a1efb347e4b1a5cf85b71db8e5e49000df9c9f8af0a6de2b1d18",
+      "yaw": -2.9361026,
+      "note": "The purple front has been applied to a different property. The building next to the side gap is a dark tan block with regular windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "22d1d08921aded84de106d88726b45f864175c39e221707b18b4658f9c269bec",
+        "note": "The purple shuttered bay and gray garage now sit on the end beside the open strip. The wall around the corner has horizontal siding.",
+        "registration": {
+          "x": -8807.08,
+          "z": 5028.75,
+          "yaw": -2.9361026,
+          "recordedX": -8809.14,
+          "recordedZ": 5041.06,
+          "source": "ca0f46f750268e661ea9d5ce5621fc91fcb66c8c72cb88cd8bf147949836d516"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "22d1d08921aded84de106d88726b45f864175c39e221707b18b4658f9c269bec",
+          "use": "The individual iron walk and single garage adjoining the side yard match residential DAGid_137295_20261208.",
+          "roof": "The two-level lavender building has a stepped flat top above the gate, a short stack and a dark sloped roof over the lower wing.",
+          "doors": "A narrow ornamental grille is on the left below the projecting room. The gray garage has a high row of lights, with a broad pink drive approaching both.",
+          "windows": "The white shutters flank a smaller pair over the entrance. The right opening is wider with a low white sill and vertical divisions.",
+          "access": "The grille and garage paths on the pink apron each ended 0.33 m from the facade. Both returns were within 0.02 m."
+        }
+      }
+    },
+    {
+      "id": "0123748",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "ca0f46f750268e661ea9d5ce5621fc91fcb66c8c72cb88cd8bf147949836d516",
+      "date": "2016-09-13",
+      "photo": "aec8070fd32b29fa90f47b7dd9db3523023c593b009b305e45a7fb105000c640",
+      "model": "2122b1165ff56953f8daf9b2b875cd124c0e03644ab4f8e95dabdd4aedb27676",
+      "yaw": -3.3255732,
+      "note": "The mint facade with white cladding is missing between the lavender end and the green gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "14014c2f259604f4367b134a603a29c42294bdc2e38c1031b4f5d308d5fd775c",
+        "note": "The mint upper room now sits over the grille. The right room has pale siding above the garage. The gate is partially hidden by a bin and pole, and its lower frame is uncertain.",
+        "registration": {
+          "x": -8807.08,
+          "z": 5028.75,
+          "yaw": -3.3255732,
+          "recordedX": -8809.14,
+          "recordedZ": 5041.06,
+          "source": "ca0f46f750268e661ea9d5ce5621fc91fcb66c8c72cb88cd8bf147949836d516"
+        }
+      }
+    },
+    {
+      "id": "0134421",
+      "segment": "1924000",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "addd0a50eddfe090ac22a124ba8bd506f9d22aa2a9dcd65e500c890d69aaffab",
+      "date": "2016-09-13",
+      "photo": "2501fb0ef85ecf34a273c05db28ac51eea524bd798c19e4a1df35aeb1ad3adce",
+      "model": "dd4cf1a4dbdc4aec2526526430c4235315457e4ef25abc55fc84b7628b2ac03b",
+      "yaw": -2.5632177,
+      "note": "The game repeats the lavender end facade here instead of the green gable next to the corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "98e489f21f64ee94ca3a61fcd7b72c1d00a2ed90521992d5c07789abc15ad689",
+        "note": "The green gable, light shutters and two rows of low hedges flank a clipped entry. A vehicle covers the right garage and its driveway.",
+        "registration": {
+          "x": -8817.14,
+          "z": 5047.27,
+          "yaw": -2.5632177,
+          "recordedX": -8820.23,
+          "recordedZ": 5039.45,
+          "source": "addd0a50eddfe090ac22a124ba8bd506f9d22aa2a9dcd65e500c890d69aaffab",
+          "photoYaw": -1.7332177
+        }
+      }
+    },
+    {
+      "id": "0081715",
+      "segment": "11961201",
+      "angle": 4,
+      "baseline": "927acb48233d7d3075dbb4a18642d1434b70e203",
+      "source": "4d5d86d686b46a03be4ef7425e1db4f01f95eab7ca80ba74563abae857f6175a",
+      "date": "2016-09-13",
+      "photo": "57c2d744a89ff7c9ed0bfd7e5c5d840c2a10143789a80806c6c319358f39bbc5",
+      "model": "e3073b6477b16e17efd09f862c7c2675dae1193d7b142fc8c0f6fe4644f45008",
+      "yaw": -2.0346644,
+      "note": "The Sloat side has repeated ground-floor windows and omits the actual entry on the long return.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "forty-first-west",
+        "model": "b08bbe35a85ccd48125cdcee78cbf0e2d0a439bbe76b4a3857e71cad961bb08d",
+        "note": "The low hip now covers a projected front room, a pale garage and a much plainer return with spaced glazing and a single door. The side door is visible only obliquely, and the forecourt is partly hidden by the car.",
+        "registration": {
+          "x": -8827.5,
+          "z": 5062.6,
+          "yaw": -2.0346644,
+          "recordedX": -8816.52,
+          "recordedZ": 5034.48,
+          "source": "4d5d86d686b46a03be4ef7425e1db4f01f95eab7ca80ba74563abae857f6175a",
+          "photoYaw": -2.3956644
+        }
+      }
     }
   ]
 }
