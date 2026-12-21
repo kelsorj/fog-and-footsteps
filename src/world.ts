@@ -167,12 +167,14 @@ import { sylvanDrives, sylvanEnd } from './sylvanEnds'
 import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
 import { taravalWest } from './taravalWest'
 import { formerPortable, sunsetSchool, sunsetSchoolSite } from './sunsetSchool'
+import { formerKeyPortable, keySchool, keySchoolSite } from './keySchool'
 import { westSunset, westSunsetSite } from './westSunset'
 import { attachedPorch, lincoln42West, lincoln42WestSite } from './lincoln42West'
 import { chisholmVillage, villagePlan } from './chisholmVillage'
 import { irving42West, irving42WestSite } from './irving42West'
 import { judah42East, judah42EastSite } from './judah42East'
 import { judah42West, judah42WestSite } from './judah42West'
+import { kirkham42West, kirkham42WestSite } from './kirkham42West'
 import { irving42East, irving42EastSite } from './irving42East'
 import { lincoln42East, lincoln42EastSite } from './lincoln42East'
 import { lincolnAvenueWest, lincolnAvenueWestSite } from './lincolnAvenueWest'
@@ -734,6 +736,8 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (judah42WestSite(id) ? judah42West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (kirkham42WestSite(id) ? kirkham42West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (irving42EastSite(id) ? irving42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lincoln42EastSite(id) ? lincoln42East(batch, item, near,
@@ -779,6 +783,8 @@ function architecture(
         (vicenteEastSite(id) ? vicenteEast(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (sunsetSchoolSite(id) ? sunsetSchool(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
+        (keySchoolSite(id) ? keySchool(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (westSunsetSite(id) ? westSunset(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -1495,6 +1501,9 @@ export class CityWorld {
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
+              // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
+              : key === '-35_9' ? trees.map(([x, z]): Point =>
+                x === -8705.6 && z === 2422.6 ? [-8707, 2420.5] : [x, z])
               : key === '-31_3' || key === '-32_3' || key === '-33_3' ? trees.map(cabrilloTree)
               // Move the trunk opposite the rose window to the right of the steps.
               : key === '-27_19' ? trees.map(([x, z]): Point =>
@@ -1575,6 +1584,7 @@ export class CityWorld {
               }
               if (key === '-35_12' && clearNoriegaYard(lot)) return []
               if (key === '-35_13' && formerPortable(lot)) return []
+              if (key === '-35_9' && formerKeyPortable(lot)) return []
               if (key === '-7_29' && vacantUniversityLot(lot)) return []
               if (key === '-25_8' && emptyIrvingLot(lot)) return []
               if (key === '-19_9') {

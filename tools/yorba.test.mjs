@@ -535,21 +535,25 @@ const westQuintara = new Map([
 test('West side of 41st south of Quintara keeps 24 drives, 22 front doors, two side doors and both yard barriers at both distances', t =>
   check(t, westQuintara, 'quintaraWest', 'quintaraWest', ['-35_14','-35_15']))
 
-test('West Sunset retains stepped bleachers and a through route from 41st to the field', async t => {
-  const { server, Batch, Wall, terrain, point, measuredRoof } = await setup(t)
-  const { westSunset } = await server.ssrLoadModule('/src/westSunset.ts')
+async function walkingGround(t, server, terrain, x, z) {
   const { Walker } = await server.ssrLoadModule('/src/physics.ts')
   const { PlaneGeometry, Mesh } = await import('three')
   const R = await import('@dimforge/rapier3d-compat')
   await R.init()
   const walker = new Walker(terrain)
   t.after(() => walker.world.free())
-  const ground = new PlaneGeometry(52, 52, 52, 52).rotateX(-Math.PI / 2).translate(-8627, 0, 3528)
+  const ground = new PlaneGeometry(52, 52, 52, 52).rotateX(-Math.PI / 2).translate(x, 0, z)
   const vertices = ground.getAttribute('position')
   for (let i = 0; i < vertices.count; i++)
     vertices.setY(i, terrain.at(vertices.getX(i), vertices.getZ(i)))
   walker.ground(new Mesh(ground))
+  return walker
+}
 
+test('West Sunset retains stepped bleachers and a through route from 41st to the field', async t => {
+  const { server, Batch, Wall, terrain, point, measuredRoof } = await setup(t)
+  const { westSunset } = await server.ssrLoadModule('/src/westSunset.ts')
+  const walker = await walkingGround(t, server, terrain, -8627, 3528)
   const lots = read('-35_14').b, colliders = []
   function build(id) {
     const lot = lots.find(lot => lot.id === id)
@@ -1369,3 +1373,67 @@ const westJudah42 = new Map([
 
 test('West 42nd south of Judah keeps nine straight flights, both passages and the Kirkham yard clear', t =>
   check(t, westJudah42, 'judah42West', 'judah42West', ['-35_8', '-35_9']))
+
+const westKirkham42 = new Map([
+  ['0123623', [[0, 5.45, 0, null, 3], [0, 1.27, -3.02, 31.76, 3, 0.65, 3.75]]],
+  ['0133666', [[2, 5.36, 0, null, 5], [2, 1.25, -2.87, 31.72, 5, 0.65, 3.75]]],
+  ['0126189', [[2, 5.46, 0, null, 5], [2, 1.29, -3.08, 31.72, 5, 0.65, 3.75]]],
+  ['0111641', [[6, 5.43, 0, null, 9], [6, 1.34, -3.05, 31.43, 9, 0.65, 3.75]]],
+  ['0059260', [[0, 5.24, 0, null, 3], [0, 1.27, -3.07, 31.62, 3, 0.65, 3.75]]],
+  ['0012330', [[3, 2.33, 0, null, 11], [3, 15.27, 0, null, 11], [3, 16.83, 0, null, 11], [3, 20.55, -1.62, null, 11], [3, 24.35, 0, null, 11], [3, 26.83, -1.62, null, 11], [3, 29.56, 0, null, 11], [0, 8.64, 0, null, 3]]],
+])
+
+test('West 42nd south of Kirkham keeps five stairs, the Lawton workshop bays and all drives clear', t =>
+  check(t, westKirkham42, 'kirkham42West', 'kirkham42West', ['-35_10', '-35_9']))
+
+test('Key School has two stepped entries, the recessed passage and a fence on 42nd', t =>
+  check(t, new Map([
+    ['0000842', [[14, -8.9, -2.6, 28.03, 15, 0.65, 2.66], [14, 36.86, 2.16, 28.21, 15, 0.65, 1.45],
+      [14, -0.96, -1.32], [14, -3.65, -6.96], [14, 12], [14, 67], [14, 86, 0.68],
+      [15, 0, 71.39, null, 14], [15, -49, 71.39, null, 14]]],
+    ['0120786', []],
+  ]), 'keySchool', 'keySchool', '-35_9'))
+
+test('The walker clears the five stair windows on 42nd and both turns on the Key School ramp', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const { keySchool, formerKeyPortable } = await server.ssrLoadModule('/src/keySchool.ts')
+  const { kirkham42West } = await server.ssrLoadModule('/src/kirkham42West.ts')
+  const lots = [...read('-35_9').b, ...read('-35_10').b]
+  const b = new Batch(terrain, {})
+  const old = lots.find(lot => lot.id === '0120802')
+  assert.equal(formerKeyPortable(old), true)
+  assert.equal(formerKeyPortable({ ...old, p: old.p.slice(1) }), false)
+  const homes = await walkingGround(t, server, terrain, -8639, 2509)
+  const campus = await walkingGround(t, server, terrain, -8698, 2379)
+  function build(id, model, walker) {
+    const lot = lots.find(lot => lot.id === id)
+    const parts = model(b, lot, true, { walker, colliders: [] })
+    for (const part of parts) walker.wall(part.p, part.base, part.top)
+    return lot.p
+  }
+  function roundTrip(walker, w, path) {
+    walker.spawn(...point(w, ...path[0]))
+    for (const [u, v, floor] of [...path, ...path.slice(0, -1).reverse()]) {
+      const [x, z] = point(w, u, v)
+      for (let i = 0; i < 540; i++) {
+        const dx = x - walker.position.x, dz = z - walker.position.z, len = Math.hypot(dx, dz)
+        if (len < 0.025) break
+        walker.tick(dx / len, dz / len, 1.67)
+      }
+      for (let i = 0; i < 16; i++) walker.tick(0, 0, 0)
+      assert.ok(Math.hypot(x - walker.position.x, z - walker.position.z) < 0.13, 'reach ' + [x, z])
+      assert.ok(Math.abs(walker.position.y - 0.87 - (floor ?? terrain.at(x, z))) < 0.08, 'floor ' + [x, z])
+    }
+  }
+  for (const [id, routes] of westKirkham42) {
+    const [e, u, v, floor, end] = routes[1]
+    if (floor == null) continue
+    const p = build(id, kirkham42West, homes)
+    roundTrip(homes, new Wall(b, ...p[e], ...p[end]), [[u, 5], [u, v + 0.49, floor]])
+  }
+  const p = build('0000842', keySchool, campus)
+  roundTrip(campus, new Wall(b, ...p[14], ...p[15]), [
+    [-18, 0.9], [-11.69, 0.9, 27.03], [-11.69, -0.5, 27.03],
+    [-17.73, -0.5, 27.53], [-17.73, -1.9, 27.53], [-8.9, -1.9, 28.03],
+  ])
+})
