@@ -223,24 +223,34 @@ def jobs_for(views, best, pose=None):
     return jobs
 
 
+def lens_for(meta):
+    """Validate intrinsics independently of the reconstructed orientation."""
+    try:
+        params = [float(k) for k in meta["camera_parameters"]]
+        aspect = meta["width"] / meta["height"]
+    except (KeyError, TypeError, ZeroDivisionError) as exc:
+        raise ValueError("calibration") from exc
+    if (
+        meta.get("camera_type") not in ("perspective", "fisheye")
+        or len(params) != 3
+        or not all(map(math.isfinite, params))
+        or not 0.05 < params[0] < 8
+        or not 0.2 < aspect < 5
+        or meta.get("exif_orientation", 1) != 1
+    ):
+        raise ValueError("calibration")
+    return {"type": meta["camera_type"], "parameters": params, "aspect": aspect}
+
+
 def pose_for(key, x, z, meta, credit):
     pose = mapillary_source(str(key), meta, credit)
     if math.hypot(pose["x"] - x, pose["z"] - z) > 1.2:
         raise ValueError("shift")
     kind = meta.get("camera_type", "spherical")
     if kind in ("perspective", "fisheye"):
-        params = [float(k) for k in meta["camera_parameters"]]
-        aspect = meta["width"] / meta["height"]
-        if (
-            "frame" not in pose
-            or len(params) != 3
-            or not all(map(math.isfinite, params))
-            or not 0.05 < params[0] < 8
-            or not 0.2 < aspect < 5
-            or meta.get("exif_orientation", 1) != 1
-        ):
+        if "frame" not in pose:
             raise ValueError("calibration")
-        pose["lens"] = {"type": kind, "parameters": params, "aspect": aspect}
+        pose["lens"] = lens_for(meta)
     return pose
 
 

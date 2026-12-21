@@ -160,6 +160,34 @@ class StreetSurvey(unittest.TestCase):
             self.assertIn("lens", result["photo"])
             pose.assert_called_once()
 
+    def test_level_preview_preserves_lens_without_promoting_a_bad_rotation(self):
+        # Eastward flat frame, with the reconstruction tilted far above the road.
+        from photo_worker import pose_for
+
+        source = {"x": 0, "z": 0, "heading": 80.96}
+        meta = dict(camera_type="perspective", camera_parameters=[0.59, -0.31, 0.08],
+                    width=1920, height=1080, exif_orientation=1)
+        with (
+            patch("street_preview.mapillary_photo", return_value=(Path(__file__), meta, {})),
+            patch("street_preview.mapillary_source", side_effect=lambda *args, **kw: source.copy()),
+            patch("photo_worker.mapillary_source", return_value=source.copy()),
+        ):
+            with self.assertRaisesRegex(ValueError, "calibration"):
+                pose_for("100", 0, 0, meta, {})
+            result = preview("100", E + 3, N)
+            self.assertFalse(result["panorama"])
+            photo = result["photo"]
+            self.assertNotIn("lens", photo)
+            self.assertNotIn("frame", photo)
+            level = photo["level"]
+            self.assertEqual(level["lens"]["parameters"], meta["camera_parameters"])
+            self.assertAlmostEqual(level["lens"]["aspect"], 16 / 9)
+            np.testing.assert_allclose(level["frame"], [0, 0, 1, 0, -1, 0, 1, 0, 0])
+            for bad in ({"exif_orientation": 6}, {"height": 0},
+                        {"camera_parameters": [0.59, float("nan"), 0]}):
+                with patch.dict(meta, bad):
+                    self.assertNotIn("level", preview("100", E + 3, N)["photo"])
+
     def test_angular_width_and_unobstructed_panel(self):
         def match(distance, depth, heading, extra=(), hill=0):
             lot = sh.box(distance, -depth / 2, distance + 2, depth / 2)

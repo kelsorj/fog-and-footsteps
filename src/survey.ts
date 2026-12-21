@@ -461,17 +461,19 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
       await img.decode()
       if (!load.isConnected) return
       const tilt = panorama && photo.tiltedFrame
-      const pose = tilt ? { ...photo, frame: tilt } : photo
+      const level = view && !panorama && photo.level
+      const pose = tilt ? { ...photo, frame: tilt } : level ? { ...photo, ...level } : photo
       // A heading correction rotates the game camera relative to the source
       // frame. Keep the original crop fixed when positioning the second view.
       const photoYaw = view && 'photoYaw' in view ? view.photoYaw : yaw
-      const projected = panorama || photo.lens ? towardBuilding(img, pose, photoYaw) : undefined
+      const projected = panorama || pose.lens ? towardBuilding(img, pose, photoYaw) : undefined
       const by = document.createElement('figcaption')
       by.append(
         link(photo.source, photo.by + ' · ' + photo.date + ' on Mapillary'),
         ' · ',
         link('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0'),
         projected ? ' · perspective crop' : ' · full frame',
+        projected && level ? ' · Level camera assumed' : '',
         projected && !panorama ? ' · dark borders are outside the camera view.' : '',
         view ? ' · Aligned to the block. Camera adjustment ' + num(Math.hypot(view.x - photo.x, view.z - photo.z)) + ' m.' : '',
         ' · Check the address.',

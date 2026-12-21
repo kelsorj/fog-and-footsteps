@@ -14,7 +14,7 @@ from scipy.spatial.transform import Rotation
 from facades import mapillary_source
 from geo import C, E, N, S, project
 from imagery import mapillary_photo
-from photo_worker import pose_for
+from photo_worker import lens_for, pose_for
 
 
 def upright_camera(meta):
@@ -68,8 +68,17 @@ def preview(key, east, north):
         try:
             photo = pose_for(key, photo["x"], photo["z"], meta, credit)
         except ValueError:
-            # Still useful as a full-frame reference without a calibrated lens.
-            pass
+            # Some side cameras have a wildly pitched reconstruction despite
+            # level verticals in the JPEG. Offer a level alternative only to
+            # the aligned survey. Never substitute it in the texture pipeline.
+            try:
+                lens = lens_for(meta)
+            except ValueError:
+                pass  # Still useful as a full-frame reference.
+            else:
+                yaw = math.radians(photo["heading"] - 80.96)
+                c, s = math.cos(yaw), math.sin(yaw)
+                photo["level"] = {"frame": [-s, 0, c, 0, -1, 0, c, 0, s], "lens": lens}
     return {
         "photo": photo,
         "positionShift": position_shift(meta),
