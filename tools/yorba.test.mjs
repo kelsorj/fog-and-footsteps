@@ -1211,3 +1211,56 @@ test('West 42nd porches carry both turns to the upper doors and keep the covered
     }
   }
 })
+
+const eastIrving42 = new Map([
+  ['0029036', [[4, 12.88], [4, 15.29, -1.34], [3, 5.32]]],
+  ['0105400', [[2, 1.49], [2, 4.25], [2, 7.02], [2, 9.91]]],
+  ['0148323', [[0, 5.39, 0, null, 4], [0, 2.94, 0, 30.01, 4, 0.65, 3.03]]],
+  ['0095600', [[1, 5.49, 0, null, 4], [1, 1.01, 0, 30.34, 4, 0.65, 3.67]]],
+  ['0048357', [[6, 2.86], [6, 6.38]]],
+  ['0114476', [[8, 5.44]]],
+  ['0114577', [[2, 6.41, 0, 28.64, null, 0.65, 1.86], [2, 2.74, 2.535]]],
+  ['0139058', [[2, 0.99, 0, 28.76, null, 0.65, 1.86], [2, 5.04, 2.535]]],
+  ['0066559', [[5, 2.64], [5, 6.12]]],
+  ['0103485', [[2, 5.22], [2, 1.39]]],
+  ['0068832', [[6, 4.95, 0, null, 9], [6, 1.34, 0, null, 9]]],
+  ['0063380', [[0, 4.66, 0, null, 2], [0, 1.24, 0, null, 2]]],
+  ['0085084', [[0, 5.56, 0, null, 3], [0, 1.92, 0, null, 3]]],
+  ['0110518', [[0, 5.38, 0, null, 3], [0, 1.86, 0, null, 3]]],
+  ['0105047', [[0, 5.76], [0, 1.94]]],
+  ['0128519', [[0, 5.51], [0, 1.69]]],
+  ['0085717', [[5, 1.58], [5, 4.23], [5, 6.43]]],
+  ['0086336', [[6, 1.56], [6, 4.23], [6, 6.42]]],
+  ['0121478', [[0, 2.49], [0, 6.52]]],
+  ['0131585', [[0, 5.32], [0, 1.52]]],
+  ['0017803', [[2, 1.51], [2, 4.91], [2, 7.69], [2, 10.57], [2, -1.65, -1.4], [3, 6.52]]],
+])
+
+test('East 42nd between Irving and Judah keeps the shop, cottage fences and individual drives accessible', t =>
+  check(t, eastIrving42, 'irving42East', 'irving42East', ['-35_7', '-35_8']))
+
+test('East 42nd peach gable has a passage behind the transverse stair and a clear upper landing', async t => {
+  const { server, Batch, contains, Wall, terrain, point } = await setup(t)
+  const { irving42East } = await server.ssrLoadModule('/src/irving42East.ts')
+  const lot = read('-35_8').b.find(l => l.id === '0114476')
+  const b = new Batch(terrain, {}), w = new Wall(b, ...lot.p[8], ...lot.p[9])
+  const access = { walker: { box: (...args) => args }, colliders: [] }
+  const parts = irving42East(b, lot, true, access)
+  const landing = 30.36, bottom = terrain.at(...point(w, -0.57, 1.91))
+  const clear = (u, v, y) => {
+    const pt = point(w, u, v)
+    assert.ok(!parts.some(p => p.base < y + 1.79 && p.top > y + 0.21 && contains(p.p, ...pt)),
+      'blocked at ' + [u, v, y])
+  }
+  assert.ok(access.colliders.some(c => Math.abs(c[1] + c[4] / 2 - landing) < 0.01))
+  for (const d of [-0.32, 0, 0.32]) {
+    for (let v = 0.62; v < 5.65; v += 0.08) clear(-1.17 + d, v, bottom)
+    for (let u = -1.17; u < 0.63; u += 0.08) clear(u, 0.62 + d, bottom)
+    for (let v = 0.08; v < 0.62; v += 0.08) clear(0.62 + d, v, bottom)
+    for (let u = -0.57; u < 3.16; u += 0.04)
+      clear(u, 1.91 + d, bottom + (landing - bottom) * Math.min(1, (u + 0.57) / 3.08))
+    for (let v = 0.08; v < 1.92; v += 0.08) clear(3.15 + d, v, landing)
+  }
+  for (const [u, y] of [[0.62, bottom], [3.15, landing]])
+    assert.ok(parts.some(p => p.base < y && p.top > y + 1.79 && contains(p.p, ...point(w, u, -0.04))))
+})

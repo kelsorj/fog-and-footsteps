@@ -169,6 +169,7 @@ import { taravalWest } from './taravalWest'
 import { formerPortable, sunsetSchool, sunsetSchoolSite } from './sunsetSchool'
 import { westSunset, westSunsetSite } from './westSunset'
 import { attachedPorch, lincoln42West, lincoln42WestSite } from './lincoln42West'
+import { irving42East, irving42EastSite } from './irving42East'
 import { lincoln42East, lincoln42EastSite } from './lincoln42East'
 import { lincolnAvenueWest, lincolnAvenueWestSite } from './lincolnAvenueWest'
 import { lincolnAvenueEast, lincolnAvenueEastSite } from './lincolnAvenueEast'
@@ -722,6 +723,8 @@ function architecture(
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
         (lincoln42WestSite(id) ? lincoln42West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (irving42EastSite(id) ? irving42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lincoln42EastSite(id) ? lincoln42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??

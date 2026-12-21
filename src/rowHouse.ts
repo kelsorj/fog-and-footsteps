@@ -1,7 +1,7 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { arch, hip, paneled, windowPane, iron, ivory, panel, point, railing, shell, volume, type Part } from './houseDetails'
+import { arch, hip, roundel, paneled, windowPane, iron, ivory, panel, point, railing, shell, volume, type Part } from './houseDetails'
 import { driveway } from './forestView'
-import type { Access } from './portalSteps'
+import { portalSteps, type Access } from './portalSteps'
 import { block, gate, projection, stoop } from './surveyDetails'
 import { saddle } from './escondido'
 
@@ -170,4 +170,38 @@ export function gambrel(w: Wall, parts: Part[], h: Pick<Front, 'eave' | 'peak' |
   }
   parts.push(volume(w, mid, -depth / 2, span - 2 * inset, depth, eave, shoulder),
     volume(w, mid, -depth / 2, span * 0.29, depth, shoulder, peak))
+}
+
+// The raised doors line up over the drives. The player turns from the
+// sidewalk onto a transverse stair, then turns back toward the landing.
+export function transverseFlight(w: Wall, h: AvenueHouse, parts: Part[], y: number, start: number, end: number, offset: number, brick: boolean, near: boolean, access?: Access) {
+  const sign = start > h.door ? 1 : -1, outside = h.door - sign * 0.74
+  const center = (end + outside) / 2, width = Math.abs(end - outside)
+  const run = Math.abs(end - start), depth = offset + 1.54
+  const a = point(w, end, depth), b = point(w, end, offset + 0.02)
+  const edge = sign > 0 ? new Wall(w.b, ...a, ...b) : new Wall(w.b, ...b, ...a)
+  block(w, parts, center, width, depth, depth + 0.02, y - 0.21, y, h.paint)
+  if (access) access.colliders.push(access.walker.box(...w.pt(center, y - 0.1, depth / 2), width, 0.2, depth, w.yaw))
+  portalSteps(edge, y, run, near, access, [sign > 0 ? 0 : edge.len], brick ? 0x8b4c3d : 0x635953)
+  const bottom = w.b.at(...point(w, start, depth))
+  // Close the underside without placing wall colliders across the walking surface.
+  for (let i = 0; i < 5; i++) {
+    const x = end + (i + 0.5) * (start - end) / 5
+    parts.push(volume(w, x, depth - 0.76, run / 5, 1.51, bottom - 0.53, bottom - 0.18 + (y - bottom) * (4 - i) / 5))
+  }
+  if (!near) return
+  railing(w, center, y, width, depth, brick ? ivory : iron)
+  for (let j = 0; j < 22; j++) {
+    const x = end + (j + 0.5) * (start - end) / 22, height = (y - bottom) * (1 - (j + 0.5) / 22)
+    w.ledge(brick ? 0x905140 : h.paint, x, bottom + height / 2 - 0.12, run / 22 + 0.01,
+      height + 0.23, 0.1, depth)
+    if (brick) w.face('brick', 0xb27666, x - run / 44, bottom - 0.28, run / 22 + 0.01, height + 0.28, depth + 0.06)
+    w.ledge(brick ? ivory : iron, x, bottom + height + 0.52, 0.025, 0.91, 0.025, depth)
+  }
+  const count = h.width! > 2 ? 2 : 1
+  for (let i = 0; i < count; i++) {
+    const x = h.door + (i - 0.5 * (count - 1)) * 1.03
+    w.face('flat', count === 1 ? ivory : 0x8d4f35, x - 0.49, y, 0.98, 2.28, 0.04)
+    roundel(w, x, y + 1.52, 0.28, 10, 0.09)
+  }
 }

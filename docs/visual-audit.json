@@ -336166,6 +336166,619 @@
           "photoYaw": -3.1516491
         }
       }
+    },
+    {
+      "id": "0029036",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "0f68ebe0bede17af2e806c54806d444ac728080aef337dd2fbcb494e6d3e9ced",
+      "date": "2016-09-13",
+      "photo": "48b9001e6b607b14d9d7cbccbef3fcb87cef578e137f3ba00357d2d849e73dde",
+      "model": "87949d2c92019ec105f41813b627a7a4c2a10dcb3d22d0dc41a1aef6f5c3f892",
+      "yaw": -0.1317492,
+      "note": "A brown two-storey front had residential windows at grade and its only entrance at the north corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "eb7d7948c3532b882d8c47b4e6a4bbeea49ccd3531bf58e8f0898d677370b233",
+        "note": "Restored the ochre side wall, red vents and trim, service door and recessed entry. Tested both stops and the Irving storefront. The oblique view of the retail frontage leaves the exact glazing uncertain.",
+        "registration": {
+          "x": -8575.8,
+          "z": 1977.87,
+          "yaw": -0.1317492,
+          "recordedX": -8573.63,
+          "recordedZ": 1973.34,
+          "source": "0f68ebe0bede17af2e806c54806d444ac728080aef337dd2fbcb494e6d3e9ced"
+        }
+      }
+    },
+    {
+      "id": "0105400",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "6d792eb898c2137013a5e3d5735357c99929b9289065291ce2df19ff31bf2d65",
+      "date": "2016-09-13",
+      "photo": "291c3fec2a501c05fa70ab1e2aedec26f63fe9c2bae78e4f7349c4967d623421",
+      "model": "458c0cf5e308d700129d66339bdc779d51abc69f782acb16114a0ef9333c8c51",
+      "yaw": 0.3063486,
+      "note": "A three-storey apartment grid lacked all three garage openings and the southern gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "d3c10870a82d07fc08081eebae5b827466a0d48ff7f36e5a3fd6628a8db2acc1",
+        "note": "Set three garage doors under the green-gray front, raised the roof, added the small balcony and walked to each door. The shared mixed-use parcel does not resolve the individual use of the upper floors.",
+        "registration": {
+          "x": -8577.09,
+          "z": 1987.01,
+          "yaw": 0.3063486,
+          "recordedX": -8574.09,
+          "recordedZ": 1982.54,
+          "source": "6d792eb898c2137013a5e3d5735357c99929b9289065291ce2df19ff31bf2d65"
+        }
+      }
+    },
+    {
+      "id": "0148323",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "d753fd8fee0c258b1b206ed1c6b55751fa106cb964659304d2f8e0e801cbfe82",
+      "date": "2016-09-13",
+      "photo": "e6218f2ed6453623ef6297e48a76c54ba092750863e2eb6f4be3bf10b2780853",
+      "model": "1e52991a9f5f1d3a94210497949f8fa51dd9839e51fbcfe217117353fc270443",
+      "yaw": -0.4708605,
+      "note": "The gold box had a tall strip of dark windows and no stair, octagonal bay or red tile.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "4b2a8fe7d8405b0ef81876746aac8027e3320355aab64bdf0137d0b9e503b56c",
+        "note": "Added the stepped approach, two small tile hoods and angled right bay. The walker reaches 30.02 m. The left return at the porch is partly hidden and approximated.",
+        "registration": {
+          "x": -8577.82,
+          "z": 2007.18,
+          "yaw": -0.4708605,
+          "recordedX": -8574.34,
+          "recordedZ": 2002.28,
+          "source": "d753fd8fee0c258b1b206ed1c6b55751fa106cb964659304d2f8e0e801cbfe82"
+        }
+      }
+    },
+    {
+      "id": "0095600",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "d753fd8fee0c258b1b206ed1c6b55751fa106cb964659304d2f8e0e801cbfe82",
+      "date": "2016-09-13",
+      "photo": "b92394b7049911bf95bf5d6dccc16ce116293592f18bce21d14c2af4a2697ebc",
+      "model": "37bc45f55d7d140cff6907e033d342e9dbe145b819df7b77d19c26d8413cef2d",
+      "yaw": 0.0559639,
+      "note": "The tan house had an image of a much taller neighbor with a wide metal grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "0966c0da9e12d863ddeada1d40fc1c1c99d6f40ac917741d472d5687e10a3516",
+        "note": "Replaced the misplaced front with a stepped parapet, a round light, a red left door and an arched garage. Tested the stair beside the two planters.",
+        "registration": {
+          "x": -8577.82,
+          "z": 2007.18,
+          "yaw": 0.0559639,
+          "recordedX": -8574.34,
+          "recordedZ": 2002.28,
+          "source": "d753fd8fee0c258b1b206ed1c6b55751fa106cb964659304d2f8e0e801cbfe82"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "0966c0da9e12d863ddeada1d40fc1c1c99d6f40ac917741d472d5687e10a3516",
+          "use": "Residential DAGid_113936_20261208 is the buff house between the tile-roofed home and the taller brick-base block.",
+          "roof": "Two levels rise to an asymmetric parapet capped in brown at 34.29 m with a raised panel over the drive.",
+          "doors": "A left flight climbs to a shaded red door. The garage opens under the projecting right room with a curved header.",
+          "windows": "A small round light separates the door and a paired dark-framed window with a deep projecting sill.",
+          "access": "The walk up the left steps climbs 2.62 m to 30.35 m. The right garage stops at 27.68 m. Both walks return within 2 cm."
+        }
+      }
+    },
+    {
+      "id": "0048357",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "32b37e73a56d692715abc647e16b892c449abf26d1341c09a0206fd3b6142085",
+      "date": "2016-09-13",
+      "photo": "5723d2c2c195ea283e00275cdf77c412506a651d9dcf8854324a354ed4e04edd",
+      "model": "77416418c1e05d7c6ba1a192efb06f965fa644f3c3dd3e640e27110d6badce48",
+      "yaw": -0.0182765,
+      "note": "The red-brown grid had a left door at grade and no garage, brick band or white upper bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "cd7084a61a5901246fc5c8db25a65f2e8c232e24b2dc1d88126f21aa0d478975",
+        "note": "Moved the gate right and rebuilt the drive under a brick base and two tall window strips. The two approaches are clear. The roof is cut by the frame.",
+        "registration": {
+          "x": -8580.03,
+          "z": 2015.98,
+          "yaw": -0.0182765,
+          "recordedX": -8574.55,
+          "recordedZ": 2009.48,
+          "source": "32b37e73a56d692715abc647e16b892c449abf26d1341c09a0206fd3b6142085"
+        }
+      }
+    },
+    {
+      "id": "0114476",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "e9eba48af8f8a795349289ac987df9f1582d15cefa20e0d07a4f0bf6889fd98e",
+      "date": "2016-09-13",
+      "photo": "a95a79ba3aa8008f259312c744000d8f716a3090ed33bbcb39633f73113b9fca",
+      "model": "46bcf3fbc30a035c0ad2fd0a4ca6b1f0cf5af55aa5fed4c6c7406b9580e1e773",
+      "yaw": -0.2864756,
+      "note": "A flat green apartment wall replaced a tall peach gable and stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "b772bcbb66254b0a9072cc11ba4acfe75553d1cf4f88187aa88be00eb58b71fa",
+        "note": "Added the garage under the right bay, left lower door and transverse steps. Walked behind the steps to 27.65 m and up to 30.37 m. The crest and the turn at the top are only partly visible.",
+        "registration": {
+          "x": -8580.61,
+          "z": 2027.59,
+          "yaw": -0.2864756,
+          "recordedX": -8575.82,
+          "recordedZ": 2020.15,
+          "source": "e9eba48af8f8a795349289ac987df9f1582d15cefa20e0d07a4f0bf6889fd98e"
+        }
+      }
+    },
+    {
+      "id": "0114577",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "5f1f0318f1c6a42dc7d80bebb9834d394cee1e40643a7dd62d1bb34083b3a100",
+      "date": "2016-09-13",
+      "photo": "66823c93dfbedbf3313f8352846a4b433ade7c9cb18fe08489a06e2b27c76993",
+      "model": "5479f103300ef0e6fdbb2e0098c26e737d38e2d2021d950b1b2373255dd4e30d",
+      "yaw": -0.3857618,
+      "note": "The low cottage was a tan two-level garage house. The camera also picked the neighboring footprint.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "6b96540a5a1de04d173a9fb2ac840adeb931fe09b7e88e395d56cf6b7001089a",
+        "note": "Lowered the roof, removed the invented garage and restored the right-hand stair and white lattice. The new model centers correctly and the landing is at 28.65 m. The first comparison picked the wrong building.",
+        "registration": {
+          "x": -8581.99,
+          "z": 2038.39,
+          "yaw": -0.3857618,
+          "recordedX": -8576.8,
+          "recordedZ": 2030.85,
+          "source": "5f1f0318f1c6a42dc7d80bebb9834d394cee1e40643a7dd62d1bb34083b3a100",
+          "photoYaw": -0.3667618
+        }
+      }
+    },
+    {
+      "id": "0139058",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "5f1f0318f1c6a42dc7d80bebb9834d394cee1e40643a7dd62d1bb34083b3a100",
+      "date": "2016-09-13",
+      "photo": "1ba5887b9619a2ddf347ba21155022e09493aeaa4edde6998c77def2b301fa21",
+      "model": "f63489d7598c988a36e48c76af32a514957770b8c8ada32d321914f894775035",
+      "yaw": -0.0027225,
+      "note": "The second cottage had a second floor of brown windows and a garage at grade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "6f93ba2abf8151510d1ab329369f6205ef5345ac51d0af95ef2d11b0a002b8af",
+        "note": "Rebuilt the dark gray cottage, white fence and 28.77 m inner landing facing its twin. A palm and a car obscure most of the entry.",
+        "registration": {
+          "x": -8581.99,
+          "z": 2038.39,
+          "yaw": -0.0027225,
+          "recordedX": -8576.8,
+          "recordedZ": 2030.85,
+          "source": "5f1f0318f1c6a42dc7d80bebb9834d394cee1e40643a7dd62d1bb34083b3a100",
+          "photoYaw": 0.0162775
+        }
+      }
+    },
+    {
+      "id": "0066559",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "86d551f02abbe5a4ff1c75b08e877809b325f56e4b67af39be34cdd70e273d0e",
+      "date": "2016-09-13",
+      "photo": "133c187f6371374e153e5801a66cd5f0779b9e8e9abc0682f298fa3057735778",
+      "model": "81a90d40225561fd86b07759f2839fc1cb7185bb8db8e402fa8235d0823f27cc",
+      "yaw": -0.1491197,
+      "note": "Three uniform brown levels had no garage, projecting window or small balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "5011665631d7c60e502cedcb3abc5ff4122526a681c9f7e603f7f288a233a7bb",
+        "note": "Built a gray front with narrow left windows, a balcony on the right, a drive and a separate gate. Checked against both adjacent views.",
+        "registration": {
+          "x": -8583.24,
+          "z": 2047.74,
+          "yaw": -0.1491197,
+          "recordedX": -8578.11,
+          "recordedZ": 2041.68,
+          "source": "86d551f02abbe5a4ff1c75b08e877809b325f56e4b67af39be34cdd70e273d0e",
+          "photoYaw": -0.1761197
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5011665631d7c60e502cedcb3abc5ff4122526a681c9f7e603f7f288a233a7bb",
+          "use": "Residential DAGid_113933_20261208 is the tall gray building between the low fenced cottages and the red house.",
+          "roof": "Two upper storeys rise above the garage level with a short dark hipped roof to the left reaching 37.5 m and a lower flat right edge.",
+          "doors": "A broad garage occupies the left of the ground floor and a metal gate fills the narrower right opening.",
+          "windows": "The narrow stacked windows project on the left. The wider pair above the gate includes a lower navy rail. The walls have horizontal siding.",
+          "access": "Walked to the drive at 27.68 m and gate at 27.72 m. Both stop at 33 cm clearance and return within 2 cm."
+        }
+      }
+    },
+    {
+      "id": "0103485",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "86d551f02abbe5a4ff1c75b08e877809b325f56e4b67af39be34cdd70e273d0e",
+      "date": "2016-09-13",
+      "photo": "fccfbe0263f60280ae62df0fe5a5fe75c34d1491094661c6db0031eda0fdf596",
+      "model": "0a8a0176941098c89c8ae4fd615855aba0089bfbd4687c398db7b9c52365411e",
+      "yaw": 0.389847,
+      "note": "The red house carried its blue neighbor's photographed windows, balcony and gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "01aef77a2b5910e6c4f3d3ec3054d3a20d3c5c77caa7833b61d3e3aa9d643477",
+        "note": "Rebuilt the red frontage, white corner blocks, left balcony, ironwork and red garage and checked the right roof against the view looking north.",
+        "registration": {
+          "x": -8583.24,
+          "z": 2047.74,
+          "yaw": 0.389847,
+          "recordedX": -8578.11,
+          "recordedZ": 2041.68,
+          "source": "86d551f02abbe5a4ff1c75b08e877809b325f56e4b67af39be34cdd70e273d0e",
+          "photoYaw": 0.362847
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "01aef77a2b5910e6c4f3d3ec3054d3a20d3c5c77caa7833b61d3e3aa9d643477",
+          "use": "Residential DAGid_113932_20261208 is the bright red home between the gray and blue façades.",
+          "roof": "The three-level front has a low dark hipped cap rising above the right bay to 37.76 m and a lower flat left edge.",
+          "doors": "The pedestrian gate is set at the left beside a shrub. The red roll-up door is below the projecting right side.",
+          "windows": "White blocks border the right window stack. The left lower living room window opens over a white rail.",
+          "access": "Reached the gate at 27.78 m and the garage at 27.84 m. The separate walks stop 33 cm from each face and return within 1 cm."
+        }
+      }
+    },
+    {
+      "id": "0068832",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "833d07fbb56ff27a3977358a93757e8d3e641c739458ed2b2ff31a03768abf9c",
+      "date": "2016-09-13",
+      "photo": "455bdd05a21185429167da77e8eaf42e3f27ba54b6016f93f5ae5e441b18536d",
+      "model": "49c5dc5d0d855cfd37a4ae6911198b2d8cd98b24a1df7a7eb7f26020573d1f18",
+      "yaw": 0.0562414,
+      "note": "A plain three-level brown block had no blue siding, gable or gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "879410be066639f41a68babcbeadd88d568da3e37d79e12deafcf94f81a06475",
+        "note": "Restored the blue front, projecting gable, left rail and divided drive. Checked the roof against the adjacent gray-bay view.",
+        "registration": {
+          "x": -8584.67,
+          "z": 2059.89,
+          "yaw": 0.0562414,
+          "recordedX": -8579.24,
+          "recordedZ": 2052.74,
+          "source": "833d07fbb56ff27a3977358a93757e8d3e641c739458ed2b2ff31a03768abf9c"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "879410be066639f41a68babcbeadd88d568da3e37d79e12deafcf94f81a06475",
+          "use": "Residential DAGid_113931_20261208 is the blue house just south of the red and white front.",
+          "roof": "A pale lower storey supports two blue levels. The projecting right section ends in a small vented gable at 37.70 m.",
+          "doors": "A barred gate stands at left of the wide right-hand blue garage with segmented upper lights.",
+          "windows": "Paired windows face the street over the gate and the garage. The lower left opening has a blue crossed rail and the right panes sit over projecting blue sills.",
+          "access": "The left gate stops at 27.88 m and the garage at 27.90 m. Walks return within 3 cm without crossing the neighboring driveway."
+        }
+      }
+    },
+    {
+      "id": "0063380",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "50cf0115d36eeff7efe70711939f3ec17d1a03033f295384fc178bbfc4541cfb",
+      "date": "2016-09-13",
+      "photo": "bb9531bb10e4840da3c310e1b5a96a4c80e2c48d4ac73defb1db420f3f4c7326",
+      "model": "f66e86ad23c88021fc2fbe5702477644d788f74e6b02482f0fa27c8e9c94a864",
+      "yaw": -0.1240324,
+      "note": "The left doorway was surrounded by a tall flat brown grid with no angled window stack.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "b173ebcfa07ce4e1bcae78bc28cfae60a1d8f5245edd46e7b5dc17b8fecedcde",
+        "note": "Built the lilac-gray three-sided bay, two small black balconies and garage below. The frame clips the upper roof and a pole crosses a side pane.",
+        "registration": {
+          "x": -8584.88,
+          "z": 2070.16,
+          "yaw": -0.1240324,
+          "recordedX": -8580.14,
+          "recordedZ": 2063.35,
+          "source": "50cf0115d36eeff7efe70711939f3ec17d1a03033f295384fc178bbfc4541cfb"
+        }
+      }
+    },
+    {
+      "id": "0085084",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "a91eb4874fef34989f43150d5157fe044e2b5d60187d20685ef0a49224db6b7b",
+      "date": "2016-09-13",
+      "photo": "b73cac8b41517147efd4614eb88acefa586cbc93e49502dadd501817d2c7b8f1",
+      "model": "86b5244fe9db3e762dda0e2a0f96d43873c696641d42889581bdaec6c61e77fb",
+      "yaw": -0.3347772,
+      "note": "The brown building had three levels with a narrow white door and no drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "995a2f352ae3f27d023b9344eb89bb6374e15927c95bed1ad9af9a4f65f5a30e",
+        "note": "Lowered the roof, rebuilt the projecting light siding, left entry and small balcony over the right garage. A shrub and parked car conceal the base of the entrance.",
+        "registration": {
+          "x": -8585.85,
+          "z": 2080.77,
+          "yaw": -0.3347772,
+          "recordedX": -8581.27,
+          "recordedZ": 2073.85,
+          "source": "a91eb4874fef34989f43150d5157fe044e2b5d60187d20685ef0a49224db6b7b"
+        }
+      }
+    },
+    {
+      "id": "0110518",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "a91eb4874fef34989f43150d5157fe044e2b5d60187d20685ef0a49224db6b7b",
+      "date": "2016-09-13",
+      "photo": "aa1b81e80377b351290c306a37d81632dc7617f71de3f66a298066e001fbf219",
+      "model": "d17066e2cebb5ce6af703f13af43727145dcacce8b41c06cfde8dd3c0e448970",
+      "yaw": 0.2272794,
+      "note": "The green house had a third level and garage on the wrong side.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "984a863c1dcbe268b9d5a0531ee0fa572d58acd078f5f5ab6c5d795c5141702f",
+        "note": "Lowered the front to two levels, added the left triangular roof and pointed grille and moved the drive right.",
+        "registration": {
+          "x": -8585.85,
+          "z": 2080.77,
+          "yaw": 0.2272794,
+          "recordedX": -8581.27,
+          "recordedZ": 2073.85,
+          "source": "a91eb4874fef34989f43150d5157fe044e2b5d60187d20685ef0a49224db6b7b"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "984a863c1dcbe268b9d5a0531ee0fa572d58acd078f5f5ab6c5d795c5141702f",
+          "use": "Residential DAGid_113928_20261208 is the dark green house between the pale clapboard and white-and-cedar fronts.",
+          "roof": "A short projecting green gable rises over the left half to 35.34 m while the right has a red sloping roof.",
+          "doors": "The left gate has a pointed top under the overhang. The cream garage at right has three high lights.",
+          "windows": "The upper floor has a pair of pale outlined windows with a wider group over the garage and a narrower pair in the gabled bay.",
+          "access": "The covered gate stops at 28.01 m and the right drive at 28.04 m. Both walks return within 2 cm and clear the overhang."
+        }
+      }
+    },
+    {
+      "id": "0105047",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "ef1ff30dcb0c6e8abd76c449950c5aa25e30ff013958a0d93b4a4b0331ef1cba",
+      "date": "2016-09-13",
+      "photo": "cf56a9802a5273cb0c3a4d8c3416f913024d389d1251f2186570082503b41b1c",
+      "model": "49e9b52150a071ddd3befb5cb21a1617cc1ca0abcff26f7046c4c02eeb9143b7",
+      "yaw": -0.0503042,
+      "note": "The maroon box had a flat top and a white garage on the left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "e9cc33d28100cc96a162344b5f0c98a830f6ec4d724076c16c8ee7ab788ee61f",
+        "note": "Rebuilt the white projecting room and cedar-colored return over the right drive, with a barred entry below the projection.",
+        "registration": {
+          "x": -8586.89,
+          "z": 2091.71,
+          "yaw": -0.0503042,
+          "recordedX": -8582.22,
+          "recordedZ": 2084.4,
+          "source": "ef1ff30dcb0c6e8abd76c449950c5aa25e30ff013958a0d93b4a4b0331ef1cba"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "e9cc33d28100cc96a162344b5f0c98a830f6ec4d724076c16c8ee7ab788ee61f",
+          "use": "Residential DAGid_113927_20261208 is the white and cedar house next to the long blue balcony.",
+          "roof": "Two levels end in a low brown roof that hips forward over the left projection to 35 m.",
+          "doors": "The gated entry is under the left room. The right drive has a cream sectional door with a contrasting red-brown grid.",
+          "windows": "The left upper room has one dark-framed bank. The wider right glazing is set into a cedar-colored panel behind a shallow rail.",
+          "access": "The left stop is at 28.06 m and the garage at 28.12 m. The return ends within 6 cm after both approaches."
+        }
+      }
+    },
+    {
+      "id": "0128519",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "ef1ff30dcb0c6e8abd76c449950c5aa25e30ff013958a0d93b4a4b0331ef1cba",
+      "date": "2016-09-13",
+      "photo": "c71efcbca5c77bd85208cb0f9a0301425e7aa27b4eaf2cc0591baf99212019eb",
+      "model": "1289c39d15e4cd9144fc3c210ca52d84d3074362beae80363bbf382135cbbd3f",
+      "yaw": 0.4955101,
+      "note": "A brown and cream building lacked the blue balcony, narrow drive and stone base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "6f965e2613a1629c3b29a0250b9ff094d1cf5282ccbcf3c068a1b0ab3da1df2f",
+        "note": "Added the full-width railed porch, gray lower wall and gated door, then walked to both openings.",
+        "registration": {
+          "x": -8586.89,
+          "z": 2091.71,
+          "yaw": 0.4955101,
+          "recordedX": -8582.22,
+          "recordedZ": 2084.4,
+          "source": "ef1ff30dcb0c6e8abd76c449950c5aa25e30ff013958a0d93b4a4b0331ef1cba"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "6f965e2613a1629c3b29a0250b9ff094d1cf5282ccbcf3c068a1b0ab3da1df2f",
+          "use": "Residential DAGid_113926_20261208 is the low blue-gray building just north of the tall double-garage pair.",
+          "roof": "Two levels sit under a shallow blue-gray pitched roof with a long straight eave and a 35.30 m ridge.",
+          "doors": "The pedestrian gate sits on the left in the dark base. A narrow pale garage with two small panes is on the right.",
+          "windows": "Two upper windows with horizontal slats face a continuous blue balcony divided by posts and crossed railing panels.",
+          "access": "The gate stops at 28.21 m and drive at 28.30 m. Both routes clear the shrub and return within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0085717",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "760260f15aee7c4e1e278130251865cac321b1a018fd2f00d1300c8dfc754808",
+      "date": "2016-09-13",
+      "photo": "d7b2234b6d78fca5b27f722e4d1529c677a89d82162f311cb0df46656cef646f",
+      "model": "c1fe975a5dcaec00a661d7de7e109f5747d850d06d4da4d9b8d30d0427ede4b9",
+      "yaw": -0.3541319,
+      "note": "The brown block gave the cream house only one wide garage and a door on the left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "d9f5218cb07533c28a3e47c7c76d7b8bf791ea6c0d4ff3b3c9d9f5023257bf35",
+        "note": "Built two individual drives, the right-hand grille and cream siding with brown and yellow lower window panels. Walked all three routes. The image crops the roof.",
+        "registration": {
+          "x": -8589.37,
+          "z": 2111.8,
+          "yaw": -0.3541319,
+          "recordedX": -8584.29,
+          "recordedZ": 2105.49,
+          "source": "760260f15aee7c4e1e278130251865cac321b1a018fd2f00d1300c8dfc754808"
+        }
+      }
+    },
+    {
+      "id": "0086336",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "760260f15aee7c4e1e278130251865cac321b1a018fd2f00d1300c8dfc754808",
+      "date": "2016-09-13",
+      "photo": "3dbab078a7b5a39539366065e4e1d343251f45a06f0313151fdffeeaf1c1e65e",
+      "model": "f464ef722025c3723f15d9bc6936f4eacde15a9e9767e587c786bbf1e7ded1e4",
+      "yaw": 0.156959,
+      "note": "The adjacent tall gray home had a two-level brown facade with the entry left of a single drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "ef633d7ced1ebabfaa5789acbff3c470bf82daef684a9ea348b79c380bcd2dcd",
+        "note": "Restored two living levels over the two drives and right grille. The three walks stop at 28.37–28.39 m. The upper parapet is cut off.",
+        "registration": {
+          "x": -8589.37,
+          "z": 2111.8,
+          "yaw": 0.156959,
+          "recordedX": -8584.29,
+          "recordedZ": 2105.49,
+          "source": "760260f15aee7c4e1e278130251865cac321b1a018fd2f00d1300c8dfc754808"
+        }
+      }
+    },
+    {
+      "id": "0121478",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "8f23d8f9dfd435898b12d0dcc63973e8cc6d7ad1a3851eaf6a7a1c37328439a3",
+      "date": "2016-09-13",
+      "photo": "5352ae4040aeb8340cedd912873248fb6f7bfb4e55af19bc57bdfc2c5888961e",
+      "model": "6ae7edc4dbd1083653a866f19ff764244355b4b1def2a3311ab177a30e0f5a60",
+      "yaw": -0.5023131,
+      "note": "A white apartment grid had no garage or projecting center room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "4b0e3cf669c5d51c7ba0d92e6a03f8bf63531ff738681807210369b014ceb2de",
+        "note": "Rebuilt the first half of the paired frontage with an outside garage on the left, inner grille, sill and planters. A car obscures the ground floor in the aligned frame.",
+        "registration": {
+          "x": -8592.75,
+          "z": 2129.07,
+          "yaw": -0.5023131,
+          "recordedX": -8589.96,
+          "recordedZ": 2127.71,
+          "source": "8f23d8f9dfd435898b12d0dcc63973e8cc6d7ad1a3851eaf6a7a1c37328439a3"
+        }
+      }
+    },
+    {
+      "id": "0131585",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "8f23d8f9dfd435898b12d0dcc63973e8cc6d7ad1a3851eaf6a7a1c37328439a3",
+      "date": "2016-09-13",
+      "photo": "1759ce068666e5aad6ca99f08470b0de507560033abfb026b2ce72e58e9da385",
+      "model": "a00053f7362b14b5f44940c1707259563ff905435e2643f86aa0dc5ca40daded",
+      "yaw": -0.0189334,
+      "note": "The second white box had a flush door and identical ground-floor windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "f832a93f12dfcea3a3358580cfc508e4b91e5089ec0a96d7b94699532e286779",
+        "note": "Restored the inner grille on the left and garage on the right and checked both approaches. A car obscures the bottom of the gate.",
+        "registration": {
+          "x": -8592.75,
+          "z": 2129.07,
+          "yaw": -0.0189334,
+          "recordedX": -8589.96,
+          "recordedZ": 2127.71,
+          "source": "8f23d8f9dfd435898b12d0dcc63973e8cc6d7ad1a3851eaf6a7a1c37328439a3"
+        }
+      }
+    },
+    {
+      "id": "0017803",
+      "segment": "1933000",
+      "angle": 4,
+      "baseline": "a0bd5b8e97d028233ae729ba848532f55d8c016f",
+      "source": "25253e9c30d165e2dd167fb15714ef092582728f4e0bad5f61212b1f74cd466e",
+      "date": "2016-09-13",
+      "photo": "977df1b2f87b07033750609bfd5609559d4da0b067cc9b9fcbf4bcb15d9b4753",
+      "model": "af965cb9f3cca1e6cabbd2c62cae7ec800f3376043b64e1c30bbab7f7e3e53d8",
+      "yaw": -0.2058631,
+      "note": "The Judah corner showed housing windows across an entire row of garage doors and a full-height annex.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-42-east",
+        "model": "7056ad6381bff2929112940947babfe6e63a249c88e796405fe60a83df1fa518",
+        "note": "Built the low annex, four main doors, staggered windows and recessed-looking entry around the corner. Tested all five garage stops and the Judah approach. The top is cropped and shrubs hide part of the entrance.",
+        "registration": {
+          "x": -8595.5,
+          "z": 2145.35,
+          "yaw": -0.2058631,
+          "recordedX": -8591.92,
+          "recordedZ": 2143.32,
+          "source": "25253e9c30d165e2dd167fb15714ef092582728f4e0bad5f61212b1f74cd466e"
+        }
+      }
     }
   ]
 }
