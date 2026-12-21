@@ -355686,6 +355686,653 @@
           "source": "687b3659641ab59f0e01a79d1643b53606e02ec54c6f336ea7e8f7416aea728f"
         }
       }
+    },
+    {
+      "id": "0088623",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "4755a238246c0537f4b9448773b791636c4ee487d7cb2c0a1165da22b090ebb4",
+      "date": "2016-09-13",
+      "photo": "aed9b24e7fb3fbd4c18f3808287145091ca8c76e0dea230653f9037855fad21e",
+      "model": "fe72803afd0141736eed629ac0cbb64ed740bfd7233a6ffbf333676871037142",
+      "yaw": -3.1051185,
+      "note": "Flat light block with a narrow ground door lacked the blue sided upstairs and right garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "f2071fd6361520225c06f59e02fd733b3f896be712894560cc01e3eb059b441f",
+        "note": "Checked the blue siding, white ground wall and garage grid beside the open lot. The SUV hides the arched grille and apron.",
+        "registration": {
+          "x": -8946.48,
+          "z": 4668.24,
+          "yaw": -3.1051185,
+          "recordedX": -8943.97,
+          "recordedZ": 4659.17,
+          "source": "4755a238246c0537f4b9448773b791636c4ee487d7cb2c0a1165da22b090ebb4",
+          "photoYaw": -3.2261185
+        }
+      }
+    },
+    {
+      "id": "0139001",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "c833b3767631873e8938c4d1a561f653dbd052045ea146fa553edb7e551c90f4",
+      "date": "2016-09-13",
+      "photo": "136b3e86d38a746a4edd8f999d21bf78e7122c3f7ced1a9de5cbd88a326ba854",
+      "model": "054d3ef49ddf1a609f440a6cf691436d3a9026338dcf8610998cc0b30285f05b",
+      "yaw": -3.1269161,
+      "note": "Plain gray wall repeated ground windows under a level parapet.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "1087a048dd73a9a43f7d79574493093b28bea1c4bd2a1a588af496b305141892",
+        "note": "Compared the vented light gable over the gate and the lower brown tiled roof above the light gridded garage. Cars cover the foot of the walk.",
+        "registration": {
+          "x": -8947.63,
+          "z": 4675.54,
+          "yaw": -3.1269161,
+          "recordedX": -8944.82,
+          "recordedZ": 4668.29,
+          "source": "c833b3767631873e8938c4d1a561f653dbd052045ea146fa553edb7e551c90f4",
+          "photoYaw": -3.1269161
+        }
+      }
+    },
+    {
+      "id": "0098314",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "9b41de9d09a9f26fb38803c1a04c1c2a368331a9377f460eb0087590d0b6aa76",
+      "date": "2016-09-13",
+      "photo": "a16371d3e03a60d8bf90312af6d8c156702a694949d6dffbc3e07763b1481496",
+      "model": "c8c9feefab24ca89192ac79f9086469a66491b0eea3e4eec015e1021b7583ae0",
+      "yaw": -2.9495286,
+      "note": "Plain white wall lacked the higher olive bay and balcony over the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "5a14b46173c7034124acdc876d24900d5c47d0185e1590bfbe97dd503e7757c7",
+        "note": "Compared the left peak between raised ends and short rail under the right window. Dense shrubs and a parked car hide most of the gate and garage.",
+        "registration": {
+          "x": -8948.74,
+          "z": 4685.4,
+          "yaw": -2.9495286,
+          "recordedX": -8945.98,
+          "recordedZ": 4677.65,
+          "source": "9b41de9d09a9f26fb38803c1a04c1c2a368331a9377f460eb0087590d0b6aa76",
+          "photoYaw": -2.9775286
+        }
+      }
+    },
+    {
+      "id": "0142011",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "09eaa955fb5281e4795632f061147892d997b1ec04c75cec9f1b20fe793fa07d",
+      "date": "2016-09-13",
+      "photo": "a7ff4fd9f7609d0fc99c0cc4ea1e437cb9b98a163be08256dc94e213989e2151",
+      "model": "f322a70a7d04b5d4eb4937b1e59265d701733f812b3032a5938cf9d22d46a62b",
+      "yaw": -2.8501695,
+      "note": "Flat gray block had two ground windows instead of a gate and white sectional.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "41f32537761b27c14b9c00daa32c100dcabb1595aa02276ccdee8ae8998127b7",
+        "note": "Rechecked the white gable and vent, black frames and pale garage with darker grid. Covered car conceals the entry.",
+        "registration": {
+          "x": -8950.02,
+          "z": 4694.44,
+          "yaw": -2.8501695,
+          "recordedX": -8947.18,
+          "recordedZ": 4687.26,
+          "source": "09eaa955fb5281e4795632f061147892d997b1ec04c75cec9f1b20fe793fa07d",
+          "photoYaw": -2.8481695
+        }
+      }
+    },
+    {
+      "id": "0138768",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "09eaa955fb5281e4795632f061147892d997b1ec04c75cec9f1b20fe793fa07d",
+      "date": "2016-09-13",
+      "photo": "5f5e1b6d4eb1a63606cbb91640fbb3a7b33df94b88900a7e14c08bdce578989d",
+      "model": "755310f1341fdca197b7b02aaa712d29fe4c5da9daa648a3456961028ab76fb1",
+      "yaw": -3.3642368,
+      "note": "A plain flat front repeated the neighboring window pattern and omitted the balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "33b8bf96d5c0d079dcdaecc74d1928f68d1b72c170d2d6089062687e593b68a9",
+        "note": "Matched the low tan parapet and the metal rail beneath the right sash. Tree canopy obscures most of the left room and the car covers the drive.",
+        "registration": {
+          "x": -8950.02,
+          "z": 4694.44,
+          "yaw": -3.3642368,
+          "recordedX": -8947.18,
+          "recordedZ": 4687.26,
+          "source": "09eaa955fb5281e4795632f061147892d997b1ec04c75cec9f1b20fe793fa07d",
+          "photoYaw": -3.3622368
+        }
+      }
+    },
+    {
+      "id": "0133935",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "ff69d4fd229d0d7ccc4efc616e0d6bff1a12afbea3611e1d84d6f413766f7990",
+      "date": "2016-09-13",
+      "photo": "6caec45031dabd1d61823a8562343cc8a774107d00596f0a246b2686af28afb1",
+      "model": "342d7a529c1f0d19887877cf897011a5b564cf82e8d072e0bb7a0c8f05fdaa44",
+      "yaw": 2.9966213,
+      "note": "Narrow brown doorway and square upper openings missed the pale broken gable above the recess.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "7f92077e3ade7da5559fde70caacdd1d5aee8aaa1cfe1cfd462d7495618afa56",
+        "note": "Compared the gambrel, vent and dark arch. Two vehicles and people obscure the lower front and the drive.",
+        "registration": {
+          "x": -8950.36,
+          "z": 4703.27,
+          "yaw": 2.9966213,
+          "recordedX": -8949.36,
+          "recordedZ": 4695.68,
+          "source": "ff69d4fd229d0d7ccc4efc616e0d6bff1a12afbea3611e1d84d6f413766f7990",
+          "photoYaw": 2.9436213
+        }
+      }
+    },
+    {
+      "id": "0134503",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "d9a26ffd526c7e6c87bb771611fd83f50d08fb813be02da87f623c518b75337c",
+      "date": "2016-09-13",
+      "photo": "407f0f75a60c4e51445b72040847c1a8654d5eb0123a9146e1c2441f479c7c4f",
+      "model": "4569d9c03d743de2c8f44cba5dbca062302cecbf642aa771d9a757ac4ecd0077",
+      "yaw": 3.2245899,
+      "note": "Green wall with a red door missed the recessed arch, terracotta tiles and black garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "f627f3311bdac6492cdd328ad9d02299d46d92e3d02e4fa28aeee67de23a2d75",
+        "note": "Compared the short tiled brow after increasing its overhang and rechecked the diamond garage and bracketed upper sill.",
+        "registration": {
+          "x": -8951.19,
+          "z": 4714.36,
+          "yaw": 3.2245899,
+          "recordedX": -8949.66,
+          "recordedZ": 4705.7,
+          "source": "d9a26ffd526c7e6c87bb771611fd83f50d08fb813be02da87f623c518b75337c",
+          "photoYaw": 3.1185899
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "f627f3311bdac6492cdd328ad9d02299d46d92e3d02e4fa28aeee67de23a2d75",
+          "use": "Residential DAGid_135795_20261208 marks the sand colored house between a cream gambrel and gray hip.",
+          "roof": "Two levels, raised piers flanking a short terracotta brow over the projected left room and three small dark beams along the lower right parapet.",
+          "doors": "Tall round shaded entry on the left, low planting edges and charcoal sectional with a pair of diamonds to the right.",
+          "windows": "Warm sand stucco, broad light divided gridded left pane in a dark frame and two narrower lights on a dark bracketed sill.",
+          "access": "Walked into the shadow of the rounded portal to the back wall and separately up to the black garage with clear returns."
+        }
+      }
+    },
+    {
+      "id": "0102794",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "f959d2c77a79f71230eb5168dffd84fadf6e613ce78a559e93018caa0af34aca",
+      "date": "2016-09-13",
+      "photo": "a7e016e8bc42af17111d2e967ce80d89dd8936e845f807418f421a0b54322411",
+      "model": "d4a2511700830d710d828bac8bb02e60253b62170b1ba856e957c71e54de15e2",
+      "yaw": 3.3035224,
+      "note": "Red door and ground windows below an undifferentiated flat wall missed the actual two bay front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "503802754dbc8ba58f3c2da3807943bd17d15a5da744b9d6ad59b62a9b21dca5",
+        "note": "Compared the hip, pale sash bars, grille and narrow line of garage lights against the centered view clear of the pole.",
+        "registration": {
+          "x": -8952.82,
+          "z": 4722.76,
+          "yaw": 3.3035224,
+          "recordedX": -8950.21,
+          "recordedZ": 4715.68,
+          "source": "f959d2c77a79f71230eb5168dffd84fadf6e613ce78a559e93018caa0af34aca",
+          "photoYaw": 3.3035224
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "503802754dbc8ba58f3c2da3807943bd17d15a5da744b9d6ad59b62a9b21dca5",
+          "use": "Residential DAGid_135813_20261208 is the warm gray home adjacent to the terracotta brow.",
+          "roof": "Two stories with projecting left room under a shallow dark hip that runs over the right bay.",
+          "doors": "Crossed metal grille at the left and gray sectional with a row of small dark lights under the right sash.",
+          "windows": "Gray stucco, white edged wide three part window and smaller right sash both with strong horizontal lower divisions.",
+          "access": "Crossed the wide apron to the left grille and the line of garage lights and returned independently from each."
+        }
+      }
+    },
+    {
+      "id": "0137638",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "5dcd2cc5988d8278ae76048652a39fa28ecb83a6179a4d70abc1449cf4002dd9",
+      "date": "2016-09-13",
+      "photo": "e45922d08d7f78c8991923a99004f65c826dc3b98461958b69f7195bc77131b0",
+      "model": "fd184e5acb39f0fda7f853370d335b43c1f84adb464fd1e105d524482e84b2bb",
+      "yaw": -2.7238854,
+      "note": "Dark facade with ground windows missed the pale projecting room and white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "13bce03f9fbb1350bebeef392915586c39a70dd6324930beedb464b21fe677ea",
+        "note": "Compared the low step, pale trim and dark entry flanked by shrubs. The car and hedges conceal the foot of the entry and part of the garage.",
+        "registration": {
+          "x": -8953.47,
+          "z": 4734.3,
+          "yaw": -2.7238854,
+          "recordedX": -8951.15,
+          "recordedZ": 4725.94,
+          "source": "5dcd2cc5988d8278ae76048652a39fa28ecb83a6179a4d70abc1449cf4002dd9",
+          "photoYaw": -2.7778854
+        }
+      }
+    },
+    {
+      "id": "0137078",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "5dcd2cc5988d8278ae76048652a39fa28ecb83a6179a4d70abc1449cf4002dd9",
+      "date": "2016-09-13",
+      "photo": "7174d6c3c6fe9a3d27da90d0d63ac6b67e49438c7a1b4f493b43fe48dc6812db",
+      "model": "dd54cf59426a72da5cf2eb670b4c82b7f40f9829edbc0ea8d5eeeb4cd3712c86",
+      "yaw": -3.2542185,
+      "note": "Flat white face with red ground door had no raised pink room or corner decoration.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "1141f10a3f61630a6ef164f4e948cf29909fe43782e1770dfcb2b1c77bce0cd9",
+        "note": "Rechecked the new brown shingled slope, white corner blocks, pale accents above the arch and the garage lights.",
+        "registration": {
+          "x": -8953.47,
+          "z": 4734.3,
+          "yaw": -3.2542185,
+          "recordedX": -8951.15,
+          "recordedZ": 4725.94,
+          "source": "5dcd2cc5988d8278ae76048652a39fa28ecb83a6179a4d70abc1449cf4002dd9",
+          "photoYaw": -3.3082185
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "1141f10a3f61630a6ef164f4e948cf29909fe43782e1770dfcb2b1c77bce0cd9",
+          "use": "Residential DAGid_135796_20261208 identifies the rose house between the two light colored neighbors.",
+          "roof": "Two floors under a steep brown shingled roof higher above the projecting left room and lower over the drive.",
+          "doors": "Black grille under the arch with radiating light accents between red edged beds, pale sectional with two dark lights on the right.",
+          "windows": "Pink stucco, three pairs of white corner accents, black bordered left window and a narrow right sash on a bracketed sill.",
+          "access": "Walked between the planting beds to the grille and to the garage under the smaller sash, then reversed both walks."
+        }
+      }
+    },
+    {
+      "id": "0049750",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "124507078e80a4ab512a6a55b22f2cb0088cfa91727a773323e1682c4fe0920b",
+      "date": "2016-09-13",
+      "photo": "af2c1d37b1c479af3779b06c5193a39e182060615e959c05fff2989075a51330",
+      "model": "345a7e17f9bb470c8a9bc47cea60eddf5935818b506de80b082b84dfe6c3ecf3",
+      "yaw": -3.0572143,
+      "note": "White box omitted the shingled projections and garage, with two windows at pavement level.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "7c652bd0e815d9df0ee594c6959c3c985d76ded3da8a293ca9378a6886b075b0",
+        "note": "Compared the revised left shingled slope and pale garage grid after rebuilding the two room front.",
+        "registration": {
+          "x": -8954.77,
+          "z": 4744.58,
+          "yaw": -3.0572143,
+          "recordedX": -8952.11,
+          "recordedZ": 4736.27,
+          "source": "124507078e80a4ab512a6a55b22f2cb0088cfa91727a773323e1682c4fe0920b",
+          "photoYaw": -3.0902143
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "7c652bd0e815d9df0ee594c6959c3c985d76ded3da8a293ca9378a6886b075b0",
+          "use": "Residential DAGid_135797_20261208 is the off white home between the rose front and the red trimmed gable.",
+          "roof": "Two floors with a high projecting left room and two gray shingled slopes stepping down to the right.",
+          "doors": "Narrow dark grille directly under the wider left sash and light blush sectional with three dark upper lights to the right.",
+          "windows": "Pale cream pink walls with dark window frames, a low crossbar in the left opening and a smaller paired right opening.",
+          "access": "Reached the grille along the narrow walk and the three light garage from the drive and walked back to the sidewalk from both."
+        }
+      }
+    },
+    {
+      "id": "0142680",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "d678ae3b36c3502101005427a7a310e02cc102bbde98bedf2c279628295fa1f0",
+      "date": "2016-09-13",
+      "photo": "262a3798602a22f2691301da7aec42ddcd1add69fe5765c87c461b8e67ff64aa",
+      "model": "3ec3d4b6efc0f74000930eed7f878dd53a9d7f8c2b06f44c319e93002568c91a",
+      "yaw": 3.4167687,
+      "note": "A flush pale facade had ground windows where the orange framed garage belongs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "36c77029e768a5b420af9bef45dc9d398a52948033f997553cc765a9187791ba",
+        "note": "Compared the orange border around the light sectional after separating trim from panels and checked the left gable against the adjacent view.",
+        "registration": {
+          "x": -8955.75,
+          "z": 4755.1,
+          "yaw": 3.4167687,
+          "recordedX": -8953.97,
+          "recordedZ": 4746.39,
+          "source": "d678ae3b36c3502101005427a7a310e02cc102bbde98bedf2c279628295fa1f0",
+          "photoYaw": 3.2707687
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "36c77029e768a5b420af9bef45dc9d398a52948033f997553cc765a9187791ba",
+          "use": "Residential DAGid_135798_20261208 is the orange trimmed house between olive and pearl neighbors.",
+          "roof": "Two levels with a white triangular gable with colored vent above the projecting left room and a shallower right roof.",
+          "doors": "Wide black entrance on the left beside a solid light garage with a red orange outline, narrow concrete drive past the bins.",
+          "windows": "White walls with warm red edging on both gridded windows, broad left opening and red bracketed ledge beneath the right.",
+          "access": "Walked to the dark entrance and returned beside the low garden edge and completed a round trip to the right sectional."
+        }
+      }
+    },
+    {
+      "id": "0139100",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "e00cedb918e874c9c27348e3838448b2c7d25b698ff2b3a2a21734f9b0fc8e2a",
+      "date": "2016-09-13",
+      "photo": "022d90add19fdf69b25b4f9a498ffd294b25e5bd55c7b5e61f578e680c2eb7bf",
+      "model": "38ad1f725d174555c1b7d49861ff483e485e14e144518ff30446226a0023ce60",
+      "yaw": 3.5263497,
+      "note": "Flat light facade missed the olive gable and dark framed garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "f6d166e171d87abab6390abd650d6f28e5b0548513d0ea2161c356a6ac09594f",
+        "note": "Compared the peak with small vent, tall right sash and barred arch. A parked car covers much of the garage.",
+        "registration": {
+          "x": -8956.59,
+          "z": 4764.26,
+          "yaw": 3.5263497,
+          "recordedX": -8954.24,
+          "recordedZ": 4756.55,
+          "source": "e00cedb918e874c9c27348e3838448b2c7d25b698ff2b3a2a21734f9b0fc8e2a",
+          "photoYaw": 3.4563497
+        }
+      }
+    },
+    {
+      "id": "0070279",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "e00cedb918e874c9c27348e3838448b2c7d25b698ff2b3a2a21734f9b0fc8e2a",
+      "date": "2016-09-13",
+      "photo": "b8b1c4df9de22d8faa2ba5ad3161edfb32f2229784baa11e0d81f884466c680d",
+      "model": "ba5aa370c1a6888589d2dfe784a635e7adf727eae62090992ee79fb2352c6df1",
+      "yaw": 3.0152387,
+      "note": "Blank lower windows and a narrow ground door left out the teal grid and shingled cap.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "4a14ef9f04b5cbfc64dd9a0f6a090ad199dcbfe24649136ee980e5688f4cf0d5",
+        "note": "Compared the rebuilt shingle courses, belt across both rooms, dark entry and strong garage divisions on the centered and neighboring views.",
+        "registration": {
+          "x": -8956.59,
+          "z": 4764.26,
+          "yaw": 3.0152387,
+          "recordedX": -8954.24,
+          "recordedZ": 4756.55,
+          "source": "e00cedb918e874c9c27348e3838448b2c7d25b698ff2b3a2a21734f9b0fc8e2a",
+          "photoYaw": 2.9452387
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "4a14ef9f04b5cbfc64dd9a0f6a090ad199dcbfe24649136ee980e5688f4cf0d5",
+          "use": "Residential DAGid_135800_20261208 is the peach house with deep green trim beside the olive gable.",
+          "roof": "Two levels with a steep dark green slope above the projecting left room and a lower straight shingled slope to its right.",
+          "doors": "Dark round headed grille on the left with a light garage divided into teal panels and a horizontal upper strip on the right.",
+          "windows": "Peach finish, dark teal band below both upper openings, broad left window with lower crosspiece and narrower right pair.",
+          "access": "Reached the teal gate and the gridded garage on separate walks and returned to the sidewalk from each."
+        }
+      }
+    },
+    {
+      "id": "0144362",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "b76ff8aad8882db8ff94459821836c5053e6484c8f4860b43d1d8ba4d040541c",
+      "date": "2016-09-13",
+      "photo": "ca82016ee9982f186082e74881445067f23838593ce6c68ba6fb0dbffc8b2356",
+      "model": "75642f6afcd174b6ff7bca5434fc299693c7c5159a82ff9d201d92bb8c49c5c1",
+      "yaw": 3.1756367,
+      "note": "White ground windows occupied the position of the timber garage and the roof was level.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "13ecb139fe5e976e3835c4b7967f0981a881e7d1596108a9be72857562cfbbe3",
+        "note": "Compared the high gable and grids, brown sectional and reddish driveway. Truck hides the walk to the left entrance.",
+        "registration": {
+          "x": -8957.85,
+          "z": 4774.1,
+          "yaw": 3.1756367,
+          "recordedX": -8954.78,
+          "recordedZ": 4766.43,
+          "source": "b76ff8aad8882db8ff94459821836c5053e6484c8f4860b43d1d8ba4d040541c",
+          "photoYaw": 3.1156367
+        }
+      }
+    },
+    {
+      "id": "0138401",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "57ca1d871ac55a8ddd3361c40aec143392206165e94477526aeb2d96ea7b2be2",
+      "date": "2016-09-13",
+      "photo": "5fa49175f805e2fb84c9e1d937a2a071a996d9e60979d3457ec4ff2f06b2489b",
+      "model": "3e7b3e5beb9c26cd783cb738759aacea618bbe1e3daceeede70e4a88c436c85a",
+      "yaw": -2.9336931,
+      "note": "Repetitive flat wall with windows at the driveway missed the light sectional and upper step.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "562e4431e5f53a9870d9a7b8c76cf0cea21880f66843d448ffe7a18ba370f397",
+        "note": "Rechecked the difference in parapet heights and the thin blue outline around the light panels after removing blue infill.",
+        "registration": {
+          "x": -8958.53,
+          "z": 4784.31,
+          "yaw": -2.9336931,
+          "recordedX": -8955.48,
+          "recordedZ": 4776.71,
+          "source": "57ca1d871ac55a8ddd3361c40aec143392206165e94477526aeb2d96ea7b2be2",
+          "photoYaw": -2.9836931
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "562e4431e5f53a9870d9a7b8c76cf0cea21880f66843d448ffe7a18ba370f397",
+          "use": "Residential DAGid_135802_20261208 is the pale stepped home next to the high white gable.",
+          "roof": "Two stories with a taller cap above the projecting left room, a lower flat cap over the garage and light edge bands.",
+          "doors": "Dark narrow grille beside a straight path on the left, pale sectional with a slim blue gray perimeter on the right.",
+          "windows": "Ivory walls, blue gray trim and broad divided windows of different widths over the two entrances.",
+          "access": "Followed the walk beside the low plant to the left grille and crossed the separate drive to the light sectional with a return from each."
+        }
+      }
+    },
+    {
+      "id": "0136355",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "57ca1d871ac55a8ddd3361c40aec143392206165e94477526aeb2d96ea7b2be2",
+      "date": "2016-09-13",
+      "photo": "dbda77a9e5c037f5e2fe94474c1321e761a33855b1d6b482cb27a0ccc9d873d5",
+      "model": "b3a9c154126888afe9758f8ddac317c89546c17f3678a0c36da559fab44ba5db",
+      "yaw": -3.4273638,
+      "note": "Ground windows and a level roof missed a gray slope and row of garage lights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "208b440582beb9110fcd19bba4749fb431f996ffe6a346cdc9eba30c7fb04b22",
+        "note": "Compared the gate, line of upper lights and low shingled front across three frames. The simulated tree obscures part of the upper room and sits closer to the adjacent lot so this remains partial.",
+        "registration": {
+          "x": -8958.53,
+          "z": 4784.31,
+          "yaw": -3.4273638,
+          "recordedX": -8955.48,
+          "recordedZ": 4776.71,
+          "source": "57ca1d871ac55a8ddd3361c40aec143392206165e94477526aeb2d96ea7b2be2",
+          "photoYaw": -3.4773638
+        }
+      }
+    },
+    {
+      "id": "0138251",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "cf77a725255e3c8c06fa00b2146a82bbdac304364a755b4f6350434bc7922255",
+      "date": "2016-09-13",
+      "photo": "7590b622e41dcf2324effc6ac63fd4ca32bd94fa5025b36dce7846d8c282af62",
+      "model": "37088316d97b832137dfdced1de766c4347fda135fd75379b6d5165ba3192dbc",
+      "yaw": -3.2983634,
+      "note": "Ground windows rather than a garage continued the repeating light frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "895ddf78ed3f77279e64cf10cd2a6416010f0e87dda64c1fcd34e7ae1b6d8584",
+        "note": "Checked the brown hip, dark window trim and matching black garage and gate between two lighter homes.",
+        "registration": {
+          "x": -8959.61,
+          "z": 4794.06,
+          "yaw": -3.2983634,
+          "recordedX": -8956.36,
+          "recordedZ": 4786.98,
+          "source": "cf77a725255e3c8c06fa00b2146a82bbdac304364a755b4f6350434bc7922255",
+          "photoYaw": -3.3063634
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "895ddf78ed3f77279e64cf10cd2a6416010f0e87dda64c1fcd34e7ae1b6d8584",
+          "use": "Residential DAGid_135804_20261208 is the chocolate brown home immediately north of the tan gambrel.",
+          "roof": "Two levels with a low dark hip above a projecting left bay, dark fascia and a lower slope to the right.",
+          "doors": "Black arched grille on the left, dark solid sectional with no visible lights to the right and open apron in front.",
+          "windows": "Coffee brown walls with a wide black framed opening above the gate and a narrower upright pair above the garage.",
+          "access": "Walked from the apron to the arched opening beside the tree, then to the solid dark garage, returning all the way each time."
+        }
+      }
+    },
+    {
+      "id": "0143140",
+      "segment": "1968000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "6bfa8d52d050ef0b583513494623121c75cc8d06c40730b076e446e42230042a",
+      "date": "2016-09-13",
+      "photo": "2d2d829db09eb4bbb1704a42b6a04abfb429440fc0e0221cc9bbb11f0aaafdf1",
+      "model": "caa4aa34a98cc365d9d99f22173ab724fef2075d274d3a22a8eeb895afe66d38",
+      "yaw": -3.1385433,
+      "note": "The ochre flat box lacked the tan gambrel, left grille and light garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "4d2529caf6cf691f851ff801f1cf8fc3e89c38be1c8f38a8b7f096532afefc60",
+        "note": "Rechecked the broken slopes, vent, narrow white gridded openings and garage lights from both sides of the pole.",
+        "registration": {
+          "x": -8960.5,
+          "z": 4804.14,
+          "yaw": -3.1385433,
+          "recordedX": -8957.31,
+          "recordedZ": 4796.75,
+          "source": "6bfa8d52d050ef0b583513494623121c75cc8d06c40730b076e446e42230042a",
+          "photoYaw": -3.1425433
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "4d2529caf6cf691f851ff801f1cf8fc3e89c38be1c8f38a8b7f096532afefc60",
+          "use": "Residential DAGid_135805_20261208 locates the last tan house before the fenced corner property.",
+          "roof": "Two floors with a tan vented gambrel on the left and a lower brown shingled roof over the garage.",
+          "doors": "Left decorative metal gate beneath a shallow arch with small projecting supports and a pale sectional with multiple small lights to the right.",
+          "windows": "Tan stucco with white three part frames differentiated by width, light sills and a ledge at the right window.",
+          "access": "Reached the gate under the broken gable and the white sectional on separate routes and returned over the unobstructed apron."
+        }
+      }
+    },
+    {
+      "id": "0134875",
+      "segment": "13497000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "fc4d3fa8defac1bab616a6bf141b0fbb7aba2e274aed048bae7b447c773cda12",
+      "date": "2016-09-13",
+      "photo": "006c7bb6db7ea866a8b95aea4eaa5a46340c8d663686354b431ff58892f0c4b3",
+      "model": "169c00a10204095806b003566fb9f525ed1656e36e2df7f385c5b12ecd12638e",
+      "yaw": -2.9801215,
+      "note": "Flat pale Wawona corner lacked the burgundy bands, fence and gate canopy.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "6b83387fff23f07cc7e425f5ed8b5f967ca71bd2b6582b47e5b048bbe108f6b1",
+        "note": "Compared the horizontal red stripes wrapping onto Wawona, side glazing, covered entry and front fence. Walker stopped at both gates. Car and foliage hide lower openings.",
+        "registration": {
+          "x": -8961.4,
+          "z": 4814.05,
+          "yaw": -2.9801215,
+          "recordedX": -8958.44,
+          "recordedZ": 4806.24,
+          "source": "fc4d3fa8defac1bab616a6bf141b0fbb7aba2e274aed048bae7b447c773cda12",
+          "photoYaw": -2.9831215
+        }
+      }
+    },
+    {
+      "id": "0007850",
+      "segment": "13270000",
+      "angle": 4,
+      "baseline": "52f0ab251e8fc3a772d15e82ae897607dd173be4",
+      "source": "3f14f93877b26dbd7d44f21f210db630759cb50e9142677213915895bcb7b773",
+      "date": "2016-09-13",
+      "photo": "32c159e23922f6bf0f1d09bfbafafc053b6b3d47bcd1924ea8957d514787b668",
+      "model": "63ae9efc585cb117e0a23a8db320fae23c0bf6c05c0524dd4cd256399c347b97",
+      "yaw": 3.1235829,
+      "note": "A flat picture misplaced the arches behind a raised base and flattened the projecting rooms and escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-43-west",
+        "model": "27acf19d4793c22c72ec9bb8e4b6a6d19d9433ecaf292264b5fbca0269672dba",
+        "note": "Compared three singles, black gate and double garage along 43rd, projecting rooms, two fire escape decks and the two double doors on Vicente. All seven approaches returned. The upper floor is cropped and the side is oblique.",
+        "registration": {
+          "x": -8943.64,
+          "z": 4643.16,
+          "yaw": 3.1235829,
+          "recordedX": -8942.8,
+          "recordedZ": 4636.45,
+          "source": "3f14f93877b26dbd7d44f21f210db630759cb50e9142677213915895bcb7b773"
+        }
+      }
     }
   ]
 }
