@@ -2202,3 +2202,46 @@ test('The Taraval passage clears both apartment stairs and the 42nd gallery has 
     assert.ok(parts.some(p => p.top === 32.49 && contains(p.p, ...point(gallery, x, 1.32))))
   }
 })
+
+const eastUlloa42 = new Map([
+  ['0081713', [[0, 2.01], [0, 5.71, -0.61]]],
+  ['0142465', [[2, 1.94], [2, 5.67, -0.46]]],
+  ['0109951', [[6, 1.96], [6, 5.75, -0.5]]],
+  ['0108962', [[6, 1.92], [6, 5.79, -0.75]]],
+  ['0110630', [[6, 1.94], [6, 5.71, -0.65]]],
+  ['0141774', [[2, 2.04], [2, 5.65, -0.86]]],
+  ['0097298', [[0, 1.83], [0, 5.83, -0.39]]],
+  ['0097969', [[6, 1.82], [6, 5.96, -0.68]]],
+  ['0109284', [[6, 1.81], [6, 5.5, -1.02]]],
+  ['0077780', [[6, 5.97, 0, null, 9], [6, 2.02, -0.39, null, 9]]],
+  ['0129464', [[2, 5.69], [2, 2.15, -1.18]]],
+  ['0143773', [[2, 1.93], [2, 5.72, -0.72]]],
+  ['0142221', [[2, 1.96], [2, 5.79, -0.7]]],
+  ['0106941', [[6, 1.87], [6, 5.45, -0.68]]],
+  ['0142601', [[2, 1.97], [2, 5.64, -0.92]]],
+  ['0077530', [[9, 1.92], [9, 5.65, -0.52]]],
+  ['0073641', [[2, 5.22], [2, 1.81, -0.56]]],
+  ['0036369', [[0, 5.28], [0, 1.88, -0.83]]],
+  ['0064593', [[2, 5.18], [2, 1.12, -1.94, 28.56, null, 0.65, 1.91, 26.94]]],
+  ['0057786', [[0, 5.3, 0, null, 3], [0, 1.22, -1.98, 27.63, 3, 0.65, 1.95, 26.01]]],
+  ['0004451', [[4, 3.12, -5.63, null, 13], [4, 6.79, -5.63, null, 13], [4, 9.37, 0, null, 13], [4, 12.25, 0, null, 13], [4, 15.13, 0, null, 13], [4, 18.01, 0, null, 13], [4, 20.89, 0, null, 13], [4, 23.77, 0, null, 13], [4, 26.65, 0, null, 13]]],
+])
+
+test('East 42nd south of Ulloa preserves both stairwells and the Vicente drive court and garage row', t =>
+  check(t, eastUlloa42, 'ulloa42East', 'ulloa42East', ['-36_17', '-36_18']))
+
+test('Both turns above the Vicente court reach the upper doors on east 42nd', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const { ulloa42East } = await server.ssrLoadModule('/src/ulloa42East.ts')
+  const lots = read('-36_18').b
+  const walker = await walkingGround(t, server, terrain, -8833, 4585)
+  const b = new Batch(terrain, {})
+  for (const [id, approach] of [['0064593', 3.86], ['0057786', 4.32]]) {
+    const lot = lots.find(lot => lot.id === id)
+    const parts = ulloa42East(b, lot, true, { walker, colliders: [] })
+    for (const part of parts) walker.wall(part.p, part.base, part.top)
+    const [edge, door, depth, floor, end, , , turn] = eastUlloa42.get(id)[1]
+    const w = new Wall(b, ...lot.p[edge], ...lot.p[end ?? edge + 1])
+    roundTrip(point, walker, w, [[approach, 4.54], [approach, 1.84], [door, 1.84, turn], [door, depth + 0.55, floor]])
+  }
+})
