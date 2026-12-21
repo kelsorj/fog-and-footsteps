@@ -1,10 +1,10 @@
 import { type Batch, type Building, Wall } from './geometry'
 import { iron, ivory, panel, point, shrub, windowPane, type Part } from './houseDetails'
 import { block, gate, projection } from './surveyDetails'
-import { avenueSteps, balcony, roomRoof, streetShell } from './rowHouse'
+import { avenueSteps, turningSteps, balcony, roomRoof, streetShell } from './rowHouse'
 import { driveway } from './forestView'
 import { pairedRooms, pairDrive, pairEntry, shutters, yardFence, type PairHouse } from './avenuePair'
-import { portalSteps, type Access } from './portalSteps'
+import type { Access } from './portalSteps'
 import { recordProfile } from './surveyLevels'
 
 const homes = new Map<string, PairHouse>([
@@ -106,19 +106,8 @@ function masonry(w: Wall, top: number, rows: number) {
 // the walk turns ninety degrees and climbs back across the house.
 function stairTurn(w: Wall, h: PairHouse, id: string, parts: Part[], y: number, near: boolean, access?: Access) {
   const { paint, door, eave, trim } = h
-  const right = w.len - 0.77, lower = y - 1.13
-  const bottom = w.b.at(...point(w, right, 3.92))
   const color = id === ash ? 0x863d34 : id === ochre ? 0x778492 : 0x998d81
-  const depth = 1.84, radius = 0.67, run = right - door - radius * 2
-  for (const [x, level] of [[door, y], [right, lower]]) {
-    block(w, parts, x, radius * 2, depth, depth, bottom - 0.6, level, paint)
-    if (access) access.colliders.push(access.walker.box(...w.pt(x, level - 0.1, depth / 2), radius * 2, 0.2, depth, w.yaw))
-  }
-  const cross = new Wall(w.b, ...point(w, door + radius, depth), ...point(w, door + radius, 0))
-  portalSteps(cross, y, run, near, access, [], color, lower)
-  portalSteps(panel(w, right - radius, right + radius, depth), lower, 2.49, near, access, [radius * 2], color)
-  // Close the underside without putting a second wall through the turn.
-  block(w, parts, (door + right) / 2, run, depth, depth, bottom - 0.6, lower - 0.06, paint)
+  turningSteps(w, h, parts, y, true, color, near, access, id === pearl || id === tan)
   const main = projection(w, parts, 2.28, 4.56, y + 0.04, eave, paint)
   roomRoof(main, parts, h, h.roof, 0x4c4742, h.peak, 3.11)
   const other = panel(w, 4.56, w.len, 0)
@@ -134,7 +123,6 @@ function stairTurn(w: Wall, h: PairHouse, id: string, parts: Part[], y: number, 
     masonry(panel(w, 0, 3.2, 0), y, 13)
   }
   if (id === red) other.face('flat', contrast, 0, y - 0.14, other.len, eave - y + 0.14, 0.019)
-  const barred = id === pearl || id === tan
   const border = id === cream || id === tan || id === ochre ? iron : trim
   const sill = y + 0.68
   windowPane(main, 1.72, sill, 2.17, 1.59, 2, 0.068, border)
@@ -148,15 +136,6 @@ function stairTurn(w: Wall, h: PairHouse, id: string, parts: Part[], y: number, 
     for (const x of [0.85, 2.56]) for (let k = 0; k < 5; k++)
       main.ledge(trim, x + 0.012, y - 0.056 - 0.068 * k, 0.16, 0.073, 0.62 - k * 0.068, -0.19)
   }
-  const foot = right + radius
-  for (let i = 0; i < 26; i++) {
-    const x = door - radius + (i + 0.5) * (foot - door + radius) / 26
-    const level = y - Math.min(1, Math.max(0, (x - door - radius) / run)) * (y - lower)
-    w.ledge(paint, x, (bottom + level) / 2 + 0.29, 0.18, level - bottom + 1.17, 0.13, depth)
-    if (barred) w.ledge(iron, x, (eave + level + 0.84) / 2, 0.029, eave - level - 0.84, 0.029, depth)
-  }
-  if (barred) w.ledge(iron, (door - radius + foot) / 2, eave - 0.05, foot - door + radius, 0.07, 0.08, depth)
-  driveway(w, right, right, h.reach, 0xb4aea4, 1.42)
 }
 
 function straightStair(w: Wall, h: PairHouse, id: string, parts: Part[], y: number, near: boolean, access?: Access) {

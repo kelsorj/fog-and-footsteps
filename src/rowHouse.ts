@@ -238,3 +238,35 @@ export function transverseFlight(w: Wall, h: AvenueHouse, parts: Part[], y: numb
     roundel(w, x, y + 1.52, 0.28, 10, 0.09)
   }
 }
+
+
+// The first flight climbs away from the sidewalk. The second runs
+// parallel to the facade. Reverse its normal for a left-hand approach.
+export function turningSteps(w: Wall, h: AvenueHouse, parts: Part[], y: number, fromRight: boolean,
+  color: number, near: boolean, access?: Access, barred = false) {
+  const { door, paint, eave } = h
+  const sign = fromRight ? 1 : -1
+  const turn = fromRight ? w.len - 0.77 : 0.77, lower = y - 1.13
+  const bottom = w.b.at(...point(w, turn, 3.92))
+  const depth = 1.84, radius = 0.67, run = Math.abs(turn - door) - radius * 2
+  for (const [x, level] of [[door, y], [turn, lower]]) {
+    block(w, parts, x, radius * 2, depth, depth, bottom - 0.6, level, paint)
+    if (access) access.colliders.push(access.walker.box(...w.pt(x, level - 0.1, depth / 2), radius * 2, 0.2, depth, w.yaw))
+  }
+  const base = door + sign * radius
+  const cross = new Wall(w.b, ...point(w, base, fromRight ? depth : 0), ...point(w, base, fromRight ? 0 : depth))
+  portalSteps(cross, y, run, near, access, [], color, lower)
+  portalSteps(panel(w, turn - radius, turn + radius, depth), lower, 2.49, near, access, [fromRight ? radius * 2 : 0], color)
+  // Close the underside without putting a second wall through the turn.
+  block(w, parts, (door + turn) / 2, run, depth, depth, bottom - 0.6, lower - 0.06, paint)
+  if (!near) return
+  const span = Math.abs(turn - door) + 2 * radius
+  for (let i = 0; i < 26; i++) {
+    const x = door + sign * ((i + 0.5) * span / 26 - radius)
+    const level = y - Math.min(1, Math.max(0, sign * (x - base) / run)) * (y - lower)
+    w.ledge(paint, x, (bottom + level) / 2 + 0.29, 0.18, level - bottom + 1.17, 0.13, depth)
+    if (barred) w.ledge(iron, x, (eave + level + 0.84) / 2, 0.029, eave - level - 0.84, 0.029, depth)
+  }
+  if (barred) w.ledge(iron, (door + turn) / 2, eave - 0.05, span, 0.07, 0.08, depth)
+  driveway(w, turn, turn, h.reach, 0xb4aea4, 1.42)
+}

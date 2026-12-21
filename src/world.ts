@@ -179,6 +179,7 @@ import { pacheco42West, pacheco42WestSite } from './pacheco42West'
 import { rivera42West, rivera42WestSite } from './rivera42West'
 import { santiago42East, santiago42EastSite } from './santiago42East'
 import { santiago42West, santiago42WestSite } from './santiago42West'
+import { taraval42West, taraval42WestSite } from './taraval42West'
 import { taraval42East, taraval42EastSite } from './taraval42East'
 import { rivera42East, rivera42EastSite } from './rivera42East'
 import { quintara42West, quintara42WestSite } from './quintara42West'
@@ -758,6 +759,8 @@ function architecture(
         (rivera42WestSite(id) ? rivera42West(batch, item, near) : undefined) ??
         (santiago42EastSite(id) ? santiago42East(batch, item, near) : undefined) ??
         (santiago42WestSite(id) ? santiago42West(batch, item, near) : undefined) ??
+        (taraval42WestSite(id) ? taraval42West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (taraval42EastSite(id) ? taraval42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (rivera42EastSite(id) ? rivera42East(batch, item, near,

@@ -2146,3 +2146,59 @@ test('Nine east Taraval stairways turn left on a level platform and meet the rai
   }
   assert.equal(doors.size, 0)
 })
+
+const westTaraval42 = new Map([
+  ['0141985', [[0, 5.84], [0, 2.22, -0.44]]],
+  ['0143641', [[0, 1.77], [0, 5.57, -0.58], [0, 4.46, 1.07], [0, 6.74, 1.07]]],
+  ['0150805', [[0, 1.58], [0, 5.02, -0.42]]],
+  ['0144313', [[2, 1.74, 0, null, 5], [2, 5.61, -0.28, null, 5]]],
+  ['0057449', [[0, 1.76], [0, 5.53, -0.42], [0, 0.14, 6.91], [0, 7.2147, 6.91]]],
+  ['0143949', [[0, 1.79], [0, 5.72, -0.25]]],
+  ['0142314', [[2, 1.85], [2, 5.58, -0.33]]],
+  ['0143204', [[2, 1.6], [2, 5.17, -0.24]]],
+  ['0143168', [[0, 5.36], [0, 1.94, -0.36]]],
+  ['0129884', [[0, 5.37], [0, 1.87, -0.31]]],
+  ['0153871', [[0, 1.91], [0, 5.67, -0.28]]],
+  ['0089846', [[8, 1.67], [8, 5.38, -0.4]]],
+  ['0134604', [[0, 1.91, 0, null, 3], [0, 5.71, -0.73, null, 3]]],
+  ['0137738', [[0, 1.68], [0, 5.37, -0.38]]],
+  ['0143541', [[0, 1.57], [0, 4.93, -0.55]]],
+  ['0094184', [[0, 5.87], [0, 1.87, -0.38]]],
+  ['0152431', [[0, 6.04, 0, null, 3]]],
+  ['0152686', [[0, 1.84, 0, null, 3], [0, 4.51, 2.45, null, 3, 0.19]]],
+  ['0155047', [[0, 5.72, 0, null, 3]]],
+  ['0149203', [[2, 2.07, 0, null, 5]]],
+  ['0028580', [[1, 7.84, 0, null, 6], [1, 1.28, 2.12, null, 6], [1, 17.22, 2.12, null, 6]]],
+  ['0030979', [[0, 3.7]]],
+  ['0030400', [[0, 4.01]]],
+])
+
+test('West 42nd south of Taraval keeps the galleries, gate returns and planter separate from the drives', t =>
+  check(t, westTaraval42, 'taraval42West', 'taraval42West', ['-36_16','-36_17']))
+
+test('The Taraval passage clears both apartment stairs and the 42nd gallery has a continuous deck', async t => {
+  const { server, terrain, Batch, contains, Wall, point } = await setup(t)
+  const { taraval42West } = await server.ssrLoadModule('/src/taraval42West.ts')
+  const b = new Batch(terrain, {}), access = { walker: { box: (...args) => args }, colliders: [] }
+  const lots = read('-36_16').b.filter(lot => ['0028580', '0030979', '0030400'].includes(lot.id))
+  const face = (id, i, j) => {
+    const p = lots.find(lot => lot.id === id).p
+    return new Wall(b, ...p[i], ...p[j])
+  }
+  const parts = lots.flatMap(lot => taraval42West(b, lot, true, access))
+  const court = face('0030979', 0, 1)
+  const gallery = face('0028580', 1, 6)
+  assert.equal(access.colliders.filter(c => typeof c[6] === 'object').length, 3)
+  const clearance = (w, u, v, y) => {
+    const position = point(w, u, v)
+    assert.ok(!parts.some(p => p.top > y + 0.2 && p.base < y + 1.84 && contains(p.p, ...position)), [u, v].join(', '))
+  }
+  const bridge = point(court, 11.37, -0.84)
+  assert.ok(parts.some(p => p.base > 31 && contains(p.p, ...bridge)))
+  for (let v = 3; v >= -21; v -= 0.15) for (const u of [11, 11.37, 11.74])
+    clearance(court, u, v, terrain.at(...point(court, u, v)))
+  for (let x = 1.87; x < 14.09; x += 0.12) {
+    clearance(gallery, x, 1.32, 32.49)
+    assert.ok(parts.some(p => p.top === 32.49 && contains(p.p, ...point(gallery, x, 1.32))))
+  }
+})

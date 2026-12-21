@@ -14,6 +14,7 @@ export function portalSteps(
   rails = [0, at.len],
   color = 0xb5a692,
   lowerLanding?: number,
+  openTreads = false,
 ) {
   // Use a continuous walking surface under the treads. A wall collider
   // lacks a top face and would leave the player between successive risers.
@@ -24,7 +25,8 @@ export function portalSteps(
     const depth = run / count,
       z = (j + 0.5) * depth
     const top = floor - ((floor - foot) * j) / count
-    at.ledge(color, half, (top + foot - 0.25) / 2, half * 2, top - foot + 0.25, depth, z)
+    if (openTreads) at.ledge(color, half, top - 0.049, half * 2, 0.098, depth, z)
+    else at.ledge(color, half, (top + foot - 0.25) / 2, half * 2, top - foot + 0.25, depth, z)
     if (near) at.ledge(0xe8d9c5, half, top, half * 2, 0.024, 0.065, z + depth / 2)
   }
   if (access) {
@@ -39,6 +41,7 @@ export function portalSteps(
     )
   }
   for (const x of rails) {
+    if (openTreads) at.b.rod(color, at.pt(x, floor - 0.06, 0), at.pt(x, foot + 0.04, run), 0.148)
     at.b.rod(0x463f38, at.pt(x, floor + 0.93, 0), at.pt(x, foot + 1.08, run), 0.055)
     for (let j = 0; j <= 4; j++)
       at.b.post(0x463f38, ...at.pt(x, floor - ((floor - foot) * j) / 4, (run * j) / 4), 1.01, 0.047)
