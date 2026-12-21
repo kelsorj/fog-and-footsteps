@@ -164,6 +164,7 @@ import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
+import { yorbaRow } from './yorbaRow'
 import { yorbaWest, yorbaWestSite } from './yorbaWest'
 import { yorbaBend, yorbaBendSite } from './yorbaBend'
 import { yorbaCorner, yorbaCornerSite } from './yorbaCorners'
@@ -673,6 +674,7 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        yorbaRow(batch, item, near) ??
         yorbaWest(batch, item, near, near && yorbaWestSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         yorbaBend(batch, item, near, near && yorbaBendSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         yorbaCorner(batch, item, near, near && yorbaCornerSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1567,6 +1569,8 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        // The end garage west of the arched entries faces Yorba, despite the 39th Avenue address.
+        if (x === -8750 && z === 5000) cut([-8598.4, 5078.3], [-8598.01, 5084.66], 1.48)
         // Two private drives facing different streets on the north side of Yorba.
         if (z === 5000 && x === -8500) cut([-8279.95, 5092.45], [-8279.84, 5100.6], 1.49)
         if (z === 5000 && x === -8250) cut([-8246.94, 5080], [-8238.61, 5081.13], 1.46)
