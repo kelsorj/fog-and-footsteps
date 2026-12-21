@@ -354019,6 +354019,435 @@
           "photoYaw": 0.5961281
         }
       }
+    },
+    {
+      "id": "0120255",
+      "segment": "13496000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "9d144af2963a56bd41e273c322e4bb75e0bedbe0f513a7cfdd4f0cce9cd74e4a",
+      "date": "2016-09-13",
+      "photo": "342b115d4cdfae02cb10168a8bd56aeed2f078b50459d9c860e5f2d6e63e1105",
+      "model": "6be55a459948a53e120dfb89af24d733024c5b0b716ea7809b0fc26047142229",
+      "yaw": -3.4143118,
+      "note": "A pale level wall with dark sashes and no vehicle opening turned the corner at Wawona.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "f0d8843053c0a5a3d75bc36e81b4a504899bda684b239139ff344fa60c829e27",
+        "note": "Rechecked the red framed upper windows and rail, white left garage and screened right recess under the deep eave. A car cuts across the sidewalk approach.",
+        "registration": {
+          "x": -8871.75,
+          "z": 4849.81,
+          "yaw": -3.4143118,
+          "recordedX": -8868.08,
+          "recordedZ": 4844.92,
+          "source": "9d144af2963a56bd41e273c322e4bb75e0bedbe0f513a7cfdd4f0cce9cd74e4a"
+        }
+      }
+    },
+    {
+      "id": "0125789",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "e804b0725b7030d852930759469a5092e1ca8ce6c41bdb2d3fe40e5837965695",
+      "date": "2016-09-13",
+      "photo": "c868500ffb6064476b31268cd7ee3021654b1d99f24e1b5f8f7e81317e12fb7e",
+      "model": "74fec816c385039ac219722622026267330e0aa6a1ab6e08392968d501bbdb01",
+      "yaw": -3.1830056,
+      "note": "Flush brown frontage lacked both the sectional at left and overhanging right room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "30e9728e996de259575dfea2226999a8bb2ec2977b32ea56ab8a32490d169030",
+        "note": "Compared both sides of the small tree and the adjoining mustard corner. Reduced the canopy and checked the dark railing again.",
+        "registration": {
+          "x": -8873.34,
+          "z": 4860.5,
+          "yaw": -3.1830056,
+          "recordedX": -8868.86,
+          "recordedZ": 4853.3,
+          "source": "e804b0725b7030d852930759469a5092e1ca8ce6c41bdb2d3fe40e5837965695",
+          "photoYaw": -3.3060056
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "30e9728e996de259575dfea2226999a8bb2ec2977b32ea56ab8a32490d169030",
+          "use": "Residential DAGid_137327_20261208 is the first home south of the red trim at Wawona.",
+          "roof": "Two levels with a shallow dark hip across the front and a lower hip over the projecting shuttered room on the right.",
+          "doors": "A mint sectional with a charcoal grid at left and a broad dark barred entrance recessed at right beside the shrubs.",
+          "windows": "Gray green walls, wide left picture window with narrow side panes and black balcony and a smaller white pair between slate shutters.",
+          "access": "Walked up the left driveway and back and followed the separate approach to the right grille past the tree and back to 42nd."
+        }
+      }
+    },
+    {
+      "id": "0125761",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "78d71023c3639f28ddf743e11395f2ead98d47648850ad90568e233d70f5dc54",
+      "date": "2016-09-13",
+      "photo": "e43042d86ff8a990688fc202781ba0e74a331fd9d7bf0239ac106674eec178a8",
+      "model": "ff6b9108d60111de9c25f163e3eda2f5df183374b0046504f5f2563a0c8783ca",
+      "yaw": -3.0684582,
+      "note": "Flat brown house had a single light door with no drive or upper bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "76d3f67d56dd89c4b49c505fdd8969e87d879512110b53f3772536e45042718e",
+        "note": "Rechecked the revised steep dark roof against both views on either side of the foreground car. The low arch frames the wide metal gate.",
+        "registration": {
+          "x": -8874.28,
+          "z": 4869.26,
+          "yaw": -3.0684582,
+          "recordedX": -8874.27,
+          "recordedZ": 4882.91,
+          "source": "78d71023c3639f28ddf743e11395f2ead98d47648850ad90568e233d70f5dc54",
+          "photoYaw": -3.0944582
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "76d3f67d56dd89c4b49c505fdd8969e87d879512110b53f3772536e45042718e",
+          "use": "Residential DAGid_137328_20261208 stands between the pink front and the mint sectional.",
+          "roof": "Two floors under a shallow shingled left section and a taller flared roof face over the projecting right room.",
+          "doors": "Solid cream paneled garage left and divided iron grille under a low arch right with a rounded bush at the divider.",
+          "windows": "Pale gray stucco with white shutters around the paired right lights and three white framed left lights above a low crossbar.",
+          "access": "Walked to the cream sectional beside the bush and back and went under the projecting room to the arched gate and returned separately."
+        }
+      }
+    },
+    {
+      "id": "0113448",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "78d71023c3639f28ddf743e11395f2ead98d47648850ad90568e233d70f5dc54",
+      "date": "2016-09-13",
+      "photo": "9a592e8d6037aa2643c0fc7205d9c74a2de1a31c0310b6efd828c850a7f63708",
+      "model": "4f4ba91c4de37939f970e15cc4f0de6855103847685d0fae0d1cbb2e3106b7c0",
+      "yaw": -3.6282806,
+      "note": "Plain brown wall lacked the projecting blue room and grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "b7880b7da99c9b12e7b08d02cd9c1d539b0addad41b1f1d426b67adfca83c5aa",
+        "note": "Compared the new pink wall, pale blue right cladding and screened entrance beside the white garage grid. The left end is cropped.",
+        "registration": {
+          "x": -8874.28,
+          "z": 4869.26,
+          "yaw": -3.6282806,
+          "recordedX": -8874.27,
+          "recordedZ": 4882.91,
+          "source": "78d71023c3639f28ddf743e11395f2ead98d47648850ad90568e233d70f5dc54",
+          "photoYaw": -3.6542806
+        }
+      }
+    },
+    {
+      "id": "0103881",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "c9379a635a22e66e570ecc7ba21b0d161280a459410da4080849e7df34e3f6a4",
+      "date": "2016-09-13",
+      "photo": "5031483d17e6f691a136e277ca1f2fc0239b16e63a2e90f064b9f0e5044e6cf0",
+      "model": "2560949377df87d420f2bbbaa4f39419284f8b52bc7698fc2b5b5fd714539c91",
+      "yaw": 2.1385432,
+      "note": "White two story front had a central strip of narrow glazing and no driveway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "613669b6c5f0bcb7d5551b11479e8ba38fb1a8ed03be61e23f57cd2a675cfc6c",
+        "note": "Matched the peach wall, left balcony with blue rail and right garage to the oblique view. The angle hides part of the lower level.",
+        "registration": {
+          "x": -8872.24,
+          "z": 4859.56,
+          "yaw": 2.1385432,
+          "recordedX": -8870.7,
+          "recordedZ": 4856.68,
+          "source": "c9379a635a22e66e570ecc7ba21b0d161280a459410da4080849e7df34e3f6a4"
+        }
+      }
+    },
+    {
+      "id": "0139783",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "c7a1cc907e6e7e1b9a166410a636758f21a280483f7561c91f4813d8474f6189",
+      "date": "2016-09-13",
+      "photo": "b17f93dbbf99e6b4350f881cd147bd3ac64067b6016ca21f67337c821d697473",
+      "model": "4e9f090c03b817ff16f46b03eeccf055a1f471f1db9ff64c038647c35fdb6641",
+      "yaw": -2.371786,
+      "note": "Flat tan front had a flush door and no distinction between floors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "eaa297929c1d57a0eba7f6b8ed4a4f09cd9444326fd4d37b7b75a233f23e7a21",
+        "note": "Rechecked the white gable, dark rail, arched entrance underneath and right sectional. Parked car and crop hide the lower right.",
+        "registration": {
+          "x": -8877.71,
+          "z": 4904.2,
+          "yaw": -2.371786,
+          "recordedX": -8878.96,
+          "recordedZ": 4902.15,
+          "source": "c7a1cc907e6e7e1b9a166410a636758f21a280483f7561c91f4813d8474f6189",
+          "photoYaw": -2.345786
+        }
+      }
+    },
+    {
+      "id": "0097912",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "c7a1cc907e6e7e1b9a166410a636758f21a280483f7561c91f4813d8474f6189",
+      "date": "2016-09-13",
+      "photo": "4b562ad58fedea42c1aa3449772d0d51fddbc4ab9a8870ad071fd8e743e8df65",
+      "model": "6e529f3418ac0a76487135fc7f3e39b061dc92b61d0bedbecec155d48986b08a",
+      "yaw": -2.7068809,
+      "note": "Level brown house had an ordinary window in place of the porch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "7da82107ce6a55ad427088ae5647a3fdc1983472a771bdb479adcf58074082ba",
+        "note": "Rechecked the stepped gray roof, broad upper panes and divided right sash above the red brick pier and recessed porch. The car covers the lower garage and approach.",
+        "registration": {
+          "x": -8877.71,
+          "z": 4904.2,
+          "yaw": -2.7068809,
+          "recordedX": -8878.96,
+          "recordedZ": 4902.15,
+          "source": "c7a1cc907e6e7e1b9a166410a636758f21a280483f7561c91f4813d8474f6189",
+          "photoYaw": -2.6808809
+        }
+      }
+    },
+    {
+      "id": "0138814",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "c7a1cc907e6e7e1b9a166410a636758f21a280483f7561c91f4813d8474f6189",
+      "date": "2016-09-13",
+      "photo": "9e34979e34c7e39f33473c582f211ced6ddf5316c4b4898ddfead404cb8fa55f",
+      "model": "260fa43053f20d0a1b663269adec9a878048b0e1da048975a6d3f998582668c2",
+      "yaw": -3.2944444,
+      "note": "Blue gray flat wall had neither a peak nor a garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "98b16cddc779c1ccab88eb5c3270d211d14384bad2232560cdfadcaad0b590e6",
+        "note": "Matched the small rectangular vent and two garage lights, then checked the white gate from the adjoining view past the parked car.",
+        "registration": {
+          "x": -8877.71,
+          "z": 4904.2,
+          "yaw": -3.2944444,
+          "recordedX": -8878.96,
+          "recordedZ": 4902.15,
+          "source": "c7a1cc907e6e7e1b9a166410a636758f21a280483f7561c91f4813d8474f6189",
+          "photoYaw": -3.2684444
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "98b16cddc779c1ccab88eb5c3270d211d14384bad2232560cdfadcaad0b590e6",
+          "use": "Residential DAGid_137333_20261208 sits between the olive gable and gray recessed porch.",
+          "roof": "Two stories with a shallow dark roof on the left and a taller front facing gable over the right garage with a white framed vent.",
+          "doors": "Wide diagonal white grille at left and a cream paneled garage under two divided fanlights at right.",
+          "windows": "Buff stucco, smaller white framed left pair and a broad double window in the projecting right room below the vent.",
+          "access": "Walked from 42nd to the light gate beside the shrub and back and made a separate round trip up the right drive to the sectional."
+        }
+      }
+    },
+    {
+      "id": "0071872",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "5d4c6516987ecab0c94c3a1f3d18d8439a0162cceba8c744f36ceecc9f4a0772",
+      "date": "2016-09-13",
+      "photo": "200f13d91386f2726a97ad8e01835bec58b6312e45808285118572455e34af46",
+      "model": "2fe148ca6c79e0f4ff869a0f480a7b69600432319e1aacfb87ede70bf113783c",
+      "yaw": -3.0939303,
+      "note": "Plain brown facade had no gable or vehicle opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "b69c3e34f260e256ebe18689a23a2fa7cfb4a58c17284fbde8715e833f4a639c",
+        "note": "Compared the olive right gable and round vent, triple upper lights and green gridded sectional. A white truck hides the left recess.",
+        "registration": {
+          "x": -8879.4,
+          "z": 4914.41,
+          "yaw": -3.0939303,
+          "recordedX": -8880.04,
+          "recordedZ": 4912.56,
+          "source": "5d4c6516987ecab0c94c3a1f3d18d8439a0162cceba8c744f36ceecc9f4a0772",
+          "photoYaw": -3.0659303
+        }
+      }
+    },
+    {
+      "id": "0067934",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "600a0067fae1f1f762aeef9a5fddfa7430fef64459e4d8592c9f911ede5d846a",
+      "date": "2016-09-13",
+      "photo": "e01d7d9220518e5b040ba7395d08900a348f2bdb6d4f60c4b1d2cd318a664791",
+      "model": "20c81affe8cc7079b83b4db30edaddd373a55db27d86de6ceb086ecea162e852",
+      "yaw": -2.8620791,
+      "note": "Unbroken blue gray parapet missed the hip roof and overhang.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "d7a753a08f5ff9f76d67da1f1b38789f1883d4acc2469085fd88ed56d4b1f22e",
+        "note": "Checked the cream projecting room with white shutters, chimney and broad right sash. Parked vehicles obscure both approaches.",
+        "registration": {
+          "x": -8880.24,
+          "z": 4925.0,
+          "yaw": -2.8620791,
+          "recordedX": -8881.46,
+          "recordedZ": 4923.14,
+          "source": "600a0067fae1f1f762aeef9a5fddfa7430fef64459e4d8592c9f911ede5d846a",
+          "photoYaw": -2.8530791
+        }
+      }
+    },
+    {
+      "id": "0081326",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "81cfa38c64774c7fc2afd0cb7093878960613c59320c3c05727130a557070914",
+      "date": "2016-09-13",
+      "photo": "0708b8320d8dd8c83baf3577b010ccd53813197ac17c92bf34ff83ee9e7d86a0",
+      "model": "0d3afa764e054eff50ec12ca18f7e6efdf0dad8f4638354acdac7f51c4e02cac",
+      "yaw": -2.7170517,
+      "note": "Dark green wall with a level parapet had no stepped bay or drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "88eb035b1377e9bbc24d678fb62af359d4a2317227168dc7ea57b476333d89d8",
+        "note": "Checked the taller left parapet and bracket sill, horizontal blue siding and patterned dark gate. The pickup masks part of the garage.",
+        "registration": {
+          "x": -8881.34,
+          "z": 4934.33,
+          "yaw": -2.7170517,
+          "recordedX": -8883.29,
+          "recordedZ": 4933.91,
+          "source": "81cfa38c64774c7fc2afd0cb7093878960613c59320c3c05727130a557070914",
+          "photoYaw": -2.6630517
+        }
+      }
+    },
+    {
+      "id": "0135875",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "81cfa38c64774c7fc2afd0cb7093878960613c59320c3c05727130a557070914",
+      "date": "2016-09-13",
+      "photo": "8fc3927573a054c5ada3578a8acc49c7d055794da98bde9a72d9877f799d1094",
+      "model": "204971c3ca4f3ae4479475f9ed5085b34880a46ef5356de338984ec4255f57e8",
+      "yaw": -3.2993368,
+      "note": "Dark green flat wall and small brown door missed the peak and vehicle opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "28bf5cd6e0e78e2e30e81805dc40bc5e965542eab3f3559b8d6062fe83ef45d7",
+        "note": "Compared the cream left peak and dark recess beside the divided right sash. The garage is partly raised in the photo and shown closed here.",
+        "registration": {
+          "x": -8881.34,
+          "z": 4934.33,
+          "yaw": -3.2993368,
+          "recordedX": -8883.29,
+          "recordedZ": 4933.91,
+          "source": "81cfa38c64774c7fc2afd0cb7093878960613c59320c3c05727130a557070914",
+          "photoYaw": -3.2453368
+        }
+      }
+    },
+    {
+      "id": "0136264",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "06cf9f53ebfe93c3123ff05e4daacdc18ebc13ffceb06755b57d70615cccfc7a",
+      "date": "2016-09-13",
+      "photo": "152de32b21ddb2f24f4cf2fbe076b1e7f311dea28fc42d726e836e1b31397e29",
+      "model": "0fc66d84a2d15c420f012d0743acb225a2e566fcc20a811aa2c468063336dc76",
+      "yaw": -2.3580005,
+      "note": "Tan upper wall and dark windows had no projecting room or drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "d4a1c0d9a51284673ebb5ddb6871d64a54ebd0fcfa32ed4a8704630c2e9aecd7",
+        "note": "Rechecked the white step, lower grille and edge of the red driveway. The right garage falls partly outside this view.",
+        "registration": {
+          "x": -8883.69,
+          "z": 4955.42,
+          "yaw": -2.3580005,
+          "recordedX": -8881.68,
+          "recordedZ": 4952.55,
+          "source": "06cf9f53ebfe93c3123ff05e4daacdc18ebc13ffceb06755b57d70615cccfc7a",
+          "photoYaw": -2.2490005
+        }
+      }
+    },
+    {
+      "id": "0136872",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "06cf9f53ebfe93c3123ff05e4daacdc18ebc13ffceb06755b57d70615cccfc7a",
+      "date": "2016-09-13",
+      "photo": "a5ba0000251ea095874eb859e161f28845588e90974c09d8d9d95ad2050621b0",
+      "model": "02e166648e0528550958e83733acac9ff19525d3eaf1d1630bb707f9281b00eb",
+      "yaw": -2.8322456,
+      "note": "Pale wall had three identical upper windows without rails or an overhang.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "f026dd3e5247383eda55d2372a634bbd7016a4763eb9da558384bce7bb39fdd4",
+        "note": "Compared the two iron rails, low cross hip, chimney and screened recess at right. A car hides the lower sectional.",
+        "registration": {
+          "x": -8883.69,
+          "z": 4955.42,
+          "yaw": -2.8322456,
+          "recordedX": -8881.68,
+          "recordedZ": 4952.55,
+          "source": "06cf9f53ebfe93c3123ff05e4daacdc18ebc13ffceb06755b57d70615cccfc7a",
+          "photoYaw": -2.7232456
+        }
+      }
+    },
+    {
+      "id": "0095196",
+      "segment": "1947000",
+      "angle": 4,
+      "baseline": "184e9ea3f5e9d5c0315e2e728bfbc91cfeca12b2",
+      "source": "8383c0a4d67350e2b9ce1acde49307a677d8f20edcacb2032f3f5c96df136910",
+      "date": "2016-09-13",
+      "photo": "cb8a96a78c3651f81bac9af890cd134eebd6d4a1ffe37302df6c6229535811be",
+      "model": "0d27e9f167a0c02c89445d9d5641be35b1ce028ce1b038fbf6150dcfd273cdca",
+      "yaw": -2.7418419,
+      "note": "Long flat wall at the bend lacked both garages and the upper projection.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-42-west",
+        "model": "16c2ba50f1aa0a2357789da8ce99d3bcb3c545ee2aecfeb6c69e9c71fdbe7c7e",
+        "note": "Checked the shuttered room over a barred window, two white grid doors and red drive. The hedge and tree hide the side entrance area.",
+        "registration": {
+          "x": -8885.77,
+          "z": 4970.0,
+          "yaw": -2.7418419,
+          "recordedX": -8885.94,
+          "recordedZ": 4967.96,
+          "source": "8383c0a4d67350e2b9ce1acde49307a677d8f20edcacb2032f3f5c96df136910"
+        }
+      }
     }
   ]
 }
