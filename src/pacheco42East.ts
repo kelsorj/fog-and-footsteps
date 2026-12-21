@@ -1,8 +1,8 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { iron, ivory, panel, point, roundel, shrub, volume, windowPane, type Part } from './houseDetails'
+import { iron, ivory, panel, point, roundel, shrub, windowPane, type Part } from './houseDetails'
 import { block, gate } from './surveyDetails'
 import { avenueSteps, balcony, roomRoof, streetShell } from './rowHouse'
-import { gallery, pairedRooms, pairDrive, pairEntry, yardFence, type PairHouse } from './avenuePair'
+import { gallery, meshFence, pairedRooms, pairDrive, pairEntry, yardFence, type PairHouse } from './avenuePair'
 import type { Access } from './portalSteps'
 import { recordProfile } from './surveyLevels'
 
@@ -201,9 +201,8 @@ function corner(b: Batch, lot: Building, w: Wall, h: PairHouse, parts: Part[], n
   const { p } = lot
   const side = new Wall(b, ...p[1], ...p[2]), color = 0x797773
   const fence = panel(w, 3.29, w.len, h.reach)
-  const y = b.at(...point(fence, 0, 0))
   for (const u of [3.29, w.len - 0.08]) yardFence(w, parts, u, h.reach, near, color)
-  parts.push(volume(fence, fence.len / 2, 0, fence.len, 0.12, y - 0.31, y + 0.99))
+  meshFence(fence, parts, near, color)
   block(side, parts, 6.48, 0.67, 0.025, 0.71, h.eave - 0.37, h.peak + 0.83, h.paint)
   if (!near) return
   gate(side, h.door, h.width, iron, true)
@@ -212,10 +211,6 @@ function corner(b: Batch, lot: Building, w: Wall, h: PairHouse, parts: Part[], n
     windowPane(side, x, h.eave - 2.38, 0.98, 1.6, 2, 0.07)
     windowPane(side, x, h.eave - 5.12, 1.03, 1.11, 2, 0.07)
   }
-  for (const lift of [0.08, 1]) fence.ledge(color, fence.len / 2, y + lift, fence.len, 0.056, 0.06, 0)
-  for (let j = 0; j < 21; j++) for (const sign of [-1, 1])
-    b.rod(0x948f84, fence.pt((j + 0.5) * fence.len / 21, y + 0.1, 0),
-      fence.pt((j + 0.5) * fence.len / 21 + sign * 0.116, y + 1, 0), 0.025)
 }
 
 // The last two stairwells are open to the sky. End the roof at the

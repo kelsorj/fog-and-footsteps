@@ -89,3 +89,15 @@ export function gallery(w: Wall, eave: number, paint = ivory) {
   const n = Math.round(w.len / 0.23)
   for (let i = 1; i < n; i++) w.ledge(paint, w.len * i / n, y + 0.51, 0.041, 0.86, 0.047, 0.8)
 }
+
+// The cross fence closes a corner yard between the two returns without
+// drawing an opaque wall over low windows viewed from across the street.
+export function meshFence(fence: Wall, parts: Part[], near: boolean, color: number) {
+  const b = fence.b, y = b.at(...point(fence, 0, 0))
+  parts.push(volume(fence, fence.len / 2, 0, fence.len, 0.12, y - 0.31, y + 0.99))
+  if (!near) return
+  for (const lift of [0.08, 1]) fence.ledge(color, fence.len / 2, y + lift, fence.len, 0.056, 0.06, 0)
+  for (let j = 0; j < 21; j++) for (const sign of [-1, 1])
+    b.rod(0x948f84, fence.pt((j + 0.5) * fence.len / 21, y + 0.1, 0),
+      fence.pt((j + 0.5) * fence.len / 21 + sign * 0.116, y + 1, 0), 0.025)
+}
