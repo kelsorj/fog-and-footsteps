@@ -1,7 +1,7 @@
 import { type Batch, type Building, Wall } from './geometry'
 import { arch, iron, ivory, panel, paneled, point, volume, windowPane, type Part } from './houseDetails'
 import { block, gate, projection } from './surveyDetails'
-import { crossGate, roomRoof, streetShell, type AvenueHouse } from './rowHouse'
+import { crossGate, gambrel, roomRoof, streetShell, type AvenueHouse } from './rowHouse'
 import { driveway } from './forestView'
 
 export type PairHouse = AvenueHouse & {
@@ -9,12 +9,13 @@ export type PairHouse = AvenueHouse & {
   width: number
   trim: number
   roof: 'hip' | 'flat' | 'gable' | 'slope'
+  gambrel?: boolean
 }
 
 // Two upper rooms over a drive and a separate entrance. Front projections
 // can sit above either opening. Keep the cutout below clear for the walker.
 export function pairedRooms(b: Batch, lot: Building, parts: Part[], h: PairHouse,
-  tile: number, accent = h.paint, otherRoof: 'hip' | 'slope' = 'slope') {
+  tile: number, accent = h.paint, otherRoof: 'hip' | 'slope' = 'slope', roofOverhang = 0) {
   const { eave, roof, peak, paint, recess, door, width, project } = h
   const w = streetShell(b, lot, parts, h), half = w.len / 2
   if (recess) block(w, parts, door, width + 0.22, 0.038, recess + 0.11, eave - 2.93, eave, paint)
@@ -23,8 +24,13 @@ export function pairedRooms(b: Batch, lot: Building, parts: Part[], h: PairHouse
     : panel(w, x, x + half, 0)
   const l = room(0, project === 'left'), r = room(half, project === 'right')
   const main = project === 'right' ? r : l, other = main === r ? l : r
-  if (!project || roof === 'slope') roomRoof(w, parts, h, roof, tile, peak, 4.95)
-  else {
+  if (h.gambrel) {
+    gambrel(main, parts, h, tile, 0.5, 4.17)
+    roomRoof(other, parts, h, otherRoof, tile, peak - 0.92, 4.03)
+  } else if (!project || roof === 'slope') {
+    const front = roofOverhang ? panel(w, 0, w.len, roofOverhang) : w
+    roomRoof(front, parts, h, roof, tile, peak, 4.95 + roofOverhang)
+  } else {
     roomRoof(main, parts, { ...h, paint: accent }, roof, tile, peak, 4.17)
     const side = roof === 'flat' ? 'flat' : otherRoof
     roomRoof(other, parts, h, side, tile, Math.max(eave + 0.15, peak - (roof === 'gable' ? 0.62 : 0.28)), 4.03)
@@ -58,12 +64,12 @@ export function pairDrive(w: Wall, h: PairHouse, infill: number, lights: number,
 // The post line and the solid strip share a center and length. Keep the
 // open grillwork out of the roof mesh while retaining a stop at a distance.
 export function yardFence(w: Wall, parts: Part[], x: number, length: number, near: boolean,
-  color = iron, height = 1.04) {
+  color = iron, height = 1.04, post = 0.15) {
   const base = (d: number) => w.b.at(...point(w, x, d))
   const y = base(0), foot = base(length)
   parts.push(volume(w, x, length / 2, 0.061, length, Math.min(y, foot) - 0.45, Math.max(y, foot) + height))
   // Give the end post its own square face at the sidewalk.
-  block(w, parts, x, 0.15, length, 0.15, foot - 0.32, foot + height + 0.055, color)
+  block(w, parts, x, post, length, post, foot - 0.32, foot + height + 0.055, color)
   if (!near) return
   const count = Math.ceil(length / 0.21)
   for (let j = 0; j <= count; j++) {

@@ -343351,6 +343351,652 @@
           "access": "The red walkway crosses the pebbled forecourt to the gate at 25.78 m. The broad concrete drive meets the plain garage at 25.66 m. Both returned to the sidewalk."
         }
       }
+    },
+    {
+      "id": "0124163",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "a2d14cc2d865b2d8e40372724f3f3abb7cb92b55400b1b9f303c1cf246214096",
+      "date": "2016-09-13",
+      "photo": "d78f7bcf9021d5d2302ec52fd522e3b04685836dd4e4f3363ace52ba59151f50",
+      "model": "19264557239ad850dc92c7cce13a790296a01578dbd7a1ac52d01cd408c18b6f",
+      "yaw": -0.3651465,
+      "note": "A flat brown front stopped short of the blue corner and lacked the balcony, red roof and yard screen.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "5352fa0d85bf52082bdb70babb995c167b520c5cc48bb1c4447c43011ad45eff",
+        "note": "Checked the white frame over the left gate, right bay and two-tone screen against the straight and receding views. Rechecked the path behind the parked car from farther south.",
+        "registration": {
+          "x": -8705.46,
+          "z": 3235.2,
+          "yaw": -0.3651465,
+          "recordedX": -8702.24,
+          "recordedZ": 3228.71,
+          "source": "a2d14cc2d865b2d8e40372724f3f3abb7cb92b55400b1b9f303c1cf246214096"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5352fa0d85bf52082bdb70babb995c167b520c5cc48bb1c4447c43011ad45eff",
+          "use": "Residential DAGid_124757_20261208 is the first white house south of the gap behind the Ortega corner.",
+          "roof": "The red tiled slope crosses both upper rooms above a white horizontal eave at 31.43 m.",
+          "doors": "A rectangular metal grille sits under the left balcony. The light segmented garage occupies the wider apron on the right.",
+          "windows": "Divided glass sits behind white X rails with three tall supports. A wide three-part window projects over the drive.",
+          "access": "The walker reached the grille at 25.74 m, the garage at 25.69 m and the screen to their left at 25.78 m and retraced all three paths."
+        }
+      }
+    },
+    {
+      "id": "0121291",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "a2d14cc2d865b2d8e40372724f3f3abb7cb92b55400b1b9f303c1cf246214096",
+      "date": "2016-09-13",
+      "photo": "18d5d7688038118250675ff994b60eb4a66e1565c754828f5045cd6caddbf64b",
+      "model": "62d4e62576e52db68b9dd44b3bfd603d902a0529d150fcae52533bed63cf4529",
+      "yaw": 0.146678,
+      "note": "The middle brown frontage had no pointed bay or shutters.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "47c6ec31713d951084d5c2b760c18654b307d4b399d44a30e744d3be293df862",
+        "note": "The light blue gabled room stands over the garage with shutters on the left pair. The passing wagon cuts across the threshold.",
+        "registration": {
+          "x": -8705.46,
+          "z": 3235.2,
+          "yaw": 0.146678,
+          "recordedX": -8702.24,
+          "recordedZ": 3228.71,
+          "source": "a2d14cc2d865b2d8e40372724f3f3abb7cb92b55400b1b9f303c1cf246214096"
+        }
+      }
+    },
+    {
+      "id": "0126871",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "9a7280d00a9fb422e0f2704e31aa718fa6efba3b02356abbdb8929db537c755c",
+      "date": "2016-09-13",
+      "photo": "e833be0165707e4e3225bd51092a92c1fde08ee14cad44b6ce9b2d5bb1a1ec61",
+      "model": "d4715a3ccbb1ec5ee63c80be44b18404d2aa28b345888829729421687f0aed29",
+      "yaw": -0.0832706,
+      "note": "The flat brown front had a red door and a second window at ground level.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "7c26c3dce1834af53608501ed1b733e8f0bdb1febda74a3673629875d545ea2c",
+        "note": "The darker sunken gate sits beside a trimmed tree. The tan upper room now projects over the drive. A white car hides the garage base.",
+        "registration": {
+          "x": -8706.42,
+          "z": 3246.26,
+          "yaw": -0.0832706,
+          "recordedX": -8702.78,
+          "recordedZ": 3239.64,
+          "source": "9a7280d00a9fb422e0f2704e31aa718fa6efba3b02356abbdb8929db537c755c"
+        }
+      }
+    },
+    {
+      "id": "0093809",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "9a7280d00a9fb422e0f2704e31aa718fa6efba3b02356abbdb8929db537c755c",
+      "date": "2016-09-13",
+      "photo": "e0391bc87479975e25fdbdc9b6c8c0539e74ccbc310dcea70fd73681be95c8bb",
+      "model": "f9876dc259a1965abdd59b75448ac09299f5f2c11506b046fc14e429e81f60ca",
+      "yaw": 0.422527,
+      "note": "A green box with a red door lacked the gallery and all its open framing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "6aa5aa2c1db521d2340ae51797711858a5cb95f67401a0dbc64eae7fc22bde3c",
+        "note": "Rechecked the two openings below the gallery. White diagonal bracing connects the outer supports and middle post beneath the long dark eave.",
+        "registration": {
+          "x": -8706.42,
+          "z": 3246.26,
+          "yaw": 0.422527,
+          "recordedX": -8702.78,
+          "recordedZ": 3239.64,
+          "source": "9a7280d00a9fb422e0f2704e31aa718fa6efba3b02356abbdb8929db537c755c"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "6aa5aa2c1db521d2340ae51797711858a5cb95f67401a0dbc64eae7fc22bde3c",
+          "use": "Residential DAGid_124755_20261208 is the ivory double-gallery house immediately south of the tan projecting room.",
+          "roof": "A continuous dark roof extends over both rooms and the full gallery with its eave at 31.84 m.",
+          "doors": "The wide arched gate lies on the left. A light sectional garage with a dark split row of glass lies on the right.",
+          "windows": "Two separate glazed groups sit behind the white upper railing with crossed lattice supports at both ends and in the middle.",
+          "access": "A concrete apron with red edge strips remains open. The left gate at 25.64 m and right garage at 25.65 m both passed the walk and return."
+        }
+      }
+    },
+    {
+      "id": "0113858",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "5d11a3b9a7981d99f61cd57c5a1814d76bf1596c0c414f672c25d7b0e8eb5a22",
+      "date": "2016-09-13",
+      "photo": "0f475e0147114a11648cd6e2c5010ef87e786b74bf5cad0b57f55f7ed96d78b6",
+      "model": "793f6c0c418cfcee589985d8d8aa37f71265b6d650692168f07fa034bdce7292",
+      "yaw": -0.8205882,
+      "note": "The colored door and bare flat roof omitted a balcony and upper projection.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "d7b3605c575ba389793c89649a30c4355d6056dfe7774ecbc8365a5db7f897ab",
+        "note": "The light lemon wall has a white rail above the garage and an arched gate on the left. Both views are too oblique for the smaller window divisions.",
+        "registration": {
+          "x": -8714.81,
+          "z": 3283.64,
+          "yaw": -0.8205882,
+          "recordedX": -8707.15,
+          "recordedZ": 3276.26,
+          "source": "5d11a3b9a7981d99f61cd57c5a1814d76bf1596c0c414f672c25d7b0e8eb5a22",
+          "photoYaw": -0.9085882
+        }
+      }
+    },
+    {
+      "id": "0128013",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "1b1ae410499c1cf89e5e6f159b89a65ec9ecca7800cd79bdff7df49e16c86383",
+      "date": "2016-09-13",
+      "photo": "308aa97b22e5020cf343edb06314a9e6f7be3e0dc65f461b74ed9b59c31d51bc",
+      "model": "4232f17721c928666ed6e3304bb229d5e611ddbe1f5ab242df9ba7ba246c3c56",
+      "yaw": -0.6767515,
+      "note": "The blue-gray box lacked the projecting left room and had the wrong upper openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "144ee6e2c0a7c14df9e2fe687a85ca100d438f3d4ca218cefa49bb0d886bdb88",
+        "note": "Checked the roof from down the block and the gate, panels and dark window surrounds in the nearby frame.",
+        "registration": {
+          "x": -8708.95,
+          "z": 3279.27,
+          "yaw": -0.6767515,
+          "recordedX": -8707.9,
+          "recordedZ": 3272.25,
+          "source": "1b1ae410499c1cf89e5e6f159b89a65ec9ecca7800cd79bdff7df49e16c86383"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "144ee6e2c0a7c14df9e2fe687a85ca100d438f3d4ca218cefa49bb0d886bdb88",
+          "use": "Residential DAGid_124753_20261208 lies between the lemon balcony and the peach parapet.",
+          "roof": "A shallow dark hip rises over the protruding left room with a lower roof over the right opening. Eave and ridge are 31.71 m and 32.79 m.",
+          "doors": "A patterned dark grille stands under the projecting room. The right garage has a contrasting grid with a strip of dark lights.",
+          "windows": "Dark framing separates a broad left group from a smaller inset right sash on the pale upper story.",
+          "access": "The walker reached the left grille at 25.64 m and right apron at 25.65 m, then returned to the slope of 42nd."
+        }
+      }
+    },
+    {
+      "id": "0137328",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "1b1ae410499c1cf89e5e6f159b89a65ec9ecca7800cd79bdff7df49e16c86383",
+      "date": "2016-09-13",
+      "photo": "d8600141f1e50e2df8fa6e3a7fb08d67f4835ae1610d29edd3d8cafa67005e47",
+      "model": "4475eb7a220908c9dfb45e7cf7a33abbdd7d649bf26ac3fab96bf0a8b178b108",
+      "yaw": -0.2718427,
+      "note": "The old peach image showed window hoods and a projecting band on a flat surface.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "57cd6c9b6002db617f12809acb461a9f9f01008e51d3a9bff272ad7b0d27d55d",
+        "note": "Replaced the image with a stepped crown, relief around both windows, a ledge above the garage and a patterned left gate. The parked car hides the right approach.",
+        "registration": {
+          "x": -8708.95,
+          "z": 3279.27,
+          "yaw": -0.2718427,
+          "recordedX": -8707.9,
+          "recordedZ": 3272.25,
+          "source": "1b1ae410499c1cf89e5e6f159b89a65ec9ecca7800cd79bdff7df49e16c86383"
+        }
+      }
+    },
+    {
+      "id": "0108199",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "1b1ae410499c1cf89e5e6f159b89a65ec9ecca7800cd79bdff7df49e16c86383",
+      "date": "2016-09-13",
+      "photo": "c34309e038a75234675de6374745e1dcd268f96afb2da5b88aa3fca7e98bbce1",
+      "model": "04c8b5b6b5066b12727de02b88772b69e690e3874cebdc9646c92b8f6e8e3042",
+      "yaw": 0.2703451,
+      "note": "The pale image front flattened the upper right room and used a dark rectangular cutout for the front gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "7bf46da98c419d3957b1959546403065c8521bdc5cad74eccc8b8f1f3bc8b3c1",
+        "note": "Rechecked the real projection over the patterned gate, blue garage grid and black sashes. A car covers part of the left garage.",
+        "registration": {
+          "x": -8708.95,
+          "z": 3279.27,
+          "yaw": 0.2703451,
+          "recordedX": -8707.9,
+          "recordedZ": 3272.25,
+          "source": "1b1ae410499c1cf89e5e6f159b89a65ec9ecca7800cd79bdff7df49e16c86383"
+        }
+      }
+    },
+    {
+      "id": "0105040",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "2a0cb8e428d7742035db8bec49a6798887c96d9656c628c70c81abe55d744089",
+      "date": "2016-09-13",
+      "photo": "db1baaf4e7a747284ecf8d2cfd67798eafef269188419e74c9d9c3fd3774e88c",
+      "model": "a53b5cf5f877fa601a0994d4044acd4a3d4b933486d690fcf450e29fb00b4a45",
+      "yaw": 0.0193843,
+      "note": "A flat tan house with a green door and light garage lacked the steep red gable. A trunk obstructed the entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "901dfd813646b58084dbd663d50158889642e72f092d2536405dd9be618ea0c3",
+        "note": "Matched the red walls and chimney, slate bands, shutters and recessed gate. The smaller tree now stands between the routes. Its foliage and bins obscure lower panels in the source.",
+        "registration": {
+          "x": -8710.64,
+          "z": 3290.07,
+          "yaw": 0.0193843,
+          "recordedX": -8708.66,
+          "recordedZ": 3283.72,
+          "source": "2a0cb8e428d7742035db8bec49a6798887c96d9656c628c70c81abe55d744089"
+        }
+      }
+    },
+    {
+      "id": "0107973",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "13ee8e7c0584956fc937c49a485ec314a87c72e429d9c83bf6dc5dbc68b89981",
+      "date": "2016-09-13",
+      "photo": "800026b629780f1bc1bc8e62600d09826b4b2b123e714d50cf7207d3d6892b2c",
+      "model": "45f267ee289aa5c487d5d705211687cc1d6df08b7beebd3ada4bfc0e5f1d42bb",
+      "yaw": -0.1991658,
+      "note": "The pink flat model omitted the tall fluted right bay, and the tree encroached on the driveway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "73dbe1504951848de066ef9d2a2d5e8a4620b8aa134909f4df1fa79bcecd1196",
+        "note": "Rechecked the projecting peach room, narrow vertical ribs and rust-colored garage with its high light strip. Cleared the path to the gate beside the shrub.",
+        "registration": {
+          "x": -8711.81,
+          "z": 3301.02,
+          "yaw": -0.1991658,
+          "recordedX": -8709.28,
+          "recordedZ": 3294.83,
+          "source": "13ee8e7c0584956fc937c49a485ec314a87c72e429d9c83bf6dc5dbc68b89981"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "73dbe1504951848de066ef9d2a2d5e8a4620b8aa134909f4df1fa79bcecd1196",
+          "use": "Residential DAGid_124749_20261208 stands between the red gable and the pink hip with fan windows.",
+          "roof": "The stepped flat parapet rises to 32.5 m above the right room. Two slender vertical ribs continue down to the ledge.",
+          "doors": "The rust paneled garage with dark top lights is on the left. The narrower metal grille sits beneath the right overhang.",
+          "windows": "A wider left window with a low horizontal division faces the street. A narrower upright pair sits between the ribs.",
+          "access": "The left apron reaches 25.54 m. The separate right path reaches 25.48 m beside the clipped shrub. The walker returned on both."
+        }
+      }
+    },
+    {
+      "id": "0103672",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "13ee8e7c0584956fc937c49a485ec314a87c72e429d9c83bf6dc5dbc68b89981",
+      "date": "2016-09-13",
+      "photo": "34be99880d707dd666bf5ec34720002fd93287f3268d4617fbdd2f33f053b1c0",
+      "model": "395cce059e5db5259d2c15b9fb094fbf05d63ab668bfa215c6d93a5067566914",
+      "yaw": 0.3235672,
+      "note": "The flat brown house with a red door lacked the pink projection, shutters and garage lights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "55fdc013f1bfef9495b6eecea56038202fd2d9b39f3676ef295dfe37f11af12f",
+        "note": "Checked the three dark fans, two planters beside the gate, chimney and shuttered upper room. Both walks fit between the planting beds.",
+        "registration": {
+          "x": -8711.81,
+          "z": 3301.02,
+          "yaw": 0.3235672,
+          "recordedX": -8709.28,
+          "recordedZ": 3294.83,
+          "source": "13ee8e7c0584956fc937c49a485ec314a87c72e429d9c83bf6dc5dbc68b89981"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "55fdc013f1bfef9495b6eecea56038202fd2d9b39f3676ef295dfe37f11af12f",
+          "use": "Residential DAGid_124748_20261208 is the pink house immediately south of the fluted peach bay.",
+          "roof": "A dark shallow hip with a painted chimney steps up behind the pink projecting room. The upper ridge reaches 32.54 m.",
+          "doors": "Three fan motifs run across the left garage. The dark patterned grille on the right stands between low planters.",
+          "windows": "The large left window is dark framed. Peach shutters flank the pair on the right against the horizontally lined bay.",
+          "access": "Checked the landing between the planters at 25.42 m and the garage at 25.47 m. Both routes climbed from the sidewalk and returned."
+        }
+      }
+    },
+    {
+      "id": "0106488",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "517b46623f9f00ee898c49b9206ec138de646cdd1f2f6140be91fd2739c7fed4",
+      "date": "2016-09-13",
+      "photo": "ec8f8a97e6943ca0ab62c8d1dcb440ad825649fa10bb5308869c7ea8fd494f35",
+      "model": "cef0e928ca7e82e21ce0590da31a3b4dcc025056e098d106568e5420932b5fec",
+      "yaw": 0.1016214,
+      "note": "The dark green house had a flat wall and uniform square lights. A source tree was behind the facade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "24d1e843cede8e4000208154b07794425fecb7b7a2116341e664f5458fe9e8ac",
+        "note": "The blue-gray projection and high trim are visible around the replanted tree. The tree masks much of the gate in the image.",
+        "registration": {
+          "x": -8712.92,
+          "z": 3311.7,
+          "yaw": 0.1016214,
+          "recordedX": -8709.84,
+          "recordedZ": 3305.86,
+          "source": "517b46623f9f00ee898c49b9206ec138de646cdd1f2f6140be91fd2739c7fed4"
+        }
+      }
+    },
+    {
+      "id": "0067392",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "ec080e6ba2d1cc9ee4e9e50fc2bbac5bf2db8d92d9e6b8437b77c217e1de4af2",
+      "date": "2016-09-13",
+      "photo": "c0d7948367fa40cb2c4d359ab7ce63247b166d8ae852b02fb7c9ae2ea2a32716",
+      "model": "98e31a8bc9d9e2ea937dd29b1a8b7ae0b1b786001591bb9e16c6c74a4ace2502",
+      "yaw": -0.5291846,
+      "note": "The repeated tan frontage lacked the pointed roof and contrasting motor door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "ca6974a9e5de0e34213ba5d88dd3e4db54ae90b44fb10241010e07d8b51c6ab2",
+        "note": "Rechecked a dark gable, burgundy trim, flanking lights and cream garage panels. The parked wagon screens the foot of the gate.",
+        "registration": {
+          "x": -8715.54,
+          "z": 3329.75,
+          "yaw": -0.5291846,
+          "recordedX": -8711.59,
+          "recordedZ": 3328.01,
+          "source": "ec080e6ba2d1cc9ee4e9e50fc2bbac5bf2db8d92d9e6b8437b77c217e1de4af2"
+        }
+      }
+    },
+    {
+      "id": "0129069",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "ec080e6ba2d1cc9ee4e9e50fc2bbac5bf2db8d92d9e6b8437b77c217e1de4af2",
+      "date": "2016-09-13",
+      "photo": "83bc4e8e78174847f27756277ea20c64ad2f8c3a34dc1c3d209a026fae7e1eea",
+      "model": "53d594ee38f1d6c57d9dc72c4298389f532321d06759c9735be6cbba7e588541",
+      "yaw": -0.1082431,
+      "note": "A flat ochre house had no blue color, hip, chimney or set of contrasting garage panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "048c425276d4ee770070f21d40123890a6f485de3c9f0010d712df2fde55d237",
+        "note": "Checked the blue hip, black-framed sashes and left grille. A second angle shows the base of the white garage grid behind the foreground vehicle.",
+        "registration": {
+          "x": -8715.54,
+          "z": 3329.75,
+          "yaw": -0.1082431,
+          "recordedX": -8711.59,
+          "recordedZ": 3328.01,
+          "source": "ec080e6ba2d1cc9ee4e9e50fc2bbac5bf2db8d92d9e6b8437b77c217e1de4af2"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "048c425276d4ee770070f21d40123890a6f485de3c9f0010d712df2fde55d237",
+          "use": "Residential DAGid_124745_20261208 is the vivid blue house between the burgundy trim and gray projecting room.",
+          "roof": "A short blue chimney rises above the dark hip at the division of the two rooms. The top ridge is 32.36 m.",
+          "doors": "The patterned gate on the left sits in a gap in the planting. The blue garage on the right has white panel dividers and dark upper glass.",
+          "windows": "A narrower two-part window sits in the projecting left box. Dark mullions divide the right opening above the garage.",
+          "access": "The walker approached the left grille at 25.07 m and garage at 24.99 m, then returned to the sidewalk on both paths."
+        }
+      }
+    },
+    {
+      "id": "0128172",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "ec080e6ba2d1cc9ee4e9e50fc2bbac5bf2db8d92d9e6b8437b77c217e1de4af2",
+      "date": "2016-09-13",
+      "photo": "8fc4b5ba2a662349565d85c6c0adab636ba57981f312d490c13efb3bcc5b826d",
+      "model": "8512e78b940543e8b3d31ecabb78165d96c62d3aa45a4dd064f11a863d95dfa2",
+      "yaw": 0.3842036,
+      "note": "The prior gray-brown front had a flat roof and no projection over the entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "8598646d88007a33c5023077a480cbe59cb23fd7ae201a94df81268e31f27e5c",
+        "note": "Restored the hipped brown roof, chimney, narrow left planting and projecting room. The pole and parked vehicles interrupt the view of the lower drive.",
+        "registration": {
+          "x": -8715.54,
+          "z": 3329.75,
+          "yaw": 0.3842036,
+          "recordedX": -8711.59,
+          "recordedZ": 3328.01,
+          "source": "ec080e6ba2d1cc9ee4e9e50fc2bbac5bf2db8d92d9e6b8437b77c217e1de4af2"
+        }
+      }
+    },
+    {
+      "id": "0141459",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "79c7ee76da34ca16ea0db136032d70cdd1d8489fe19b33f2a7971201f957a67c",
+      "date": "2016-09-13",
+      "photo": "39e1ab62b6201cb490dcc87af36ab8ea2aacef7924f4f9f562fb2ed96aa30e63",
+      "model": "dbe49873d19562d42480e5ebc7afa58e1373a5b9584ad7df4b6ab9b0761dce53",
+      "yaw": 0.1533973,
+      "note": "A pink box with a right door and ground window lacked the shaped roof and left garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "76ea1fa20da373bc6c2ed8f97d1a443e14ce1bf3ae4922e84a191fbed3e1a1ee",
+        "note": "Rechecked the clipped shoulders, small vent, blue-gray belt and side fence beside the gate. A pickup hides the end of the apron.",
+        "registration": {
+          "x": -8716.88,
+          "z": 3340.95,
+          "yaw": 0.1533973,
+          "recordedX": -8713.61,
+          "recordedZ": 3337.91,
+          "source": "79c7ee76da34ca16ea0db136032d70cdd1d8489fe19b33f2a7971201f957a67c",
+          "photoYaw": 0.1833973
+        }
+      }
+    },
+    {
+      "id": "0115723",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "b7e496e72a47ce3f892013c01336700d55648843914c15478493168579b8642a",
+      "date": "2016-09-13",
+      "photo": "21b3af46f97eca650655718862d9f6f890058ed2742433a52c90200e68b1c68e",
+      "model": "7bed38f3c97dd0dc8e2612cb528815538393718f78d3589dd562b6e29117c8d6",
+      "yaw": 0.0152458,
+      "note": "The dark flat front was missing the raised hip and open garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "26082a8a3b4d4ebb8d7ebe0041e70cf49811b0bbbed6c1feef637d63cf58a05e",
+        "note": "Matched the pale yellow projecting bay, shutters, arched gate and red paving. A vehicle occupies the opening so the door behind it is uncertain.",
+        "registration": {
+          "x": -8718.16,
+          "z": 3350.5,
+          "yaw": 0.0152458,
+          "recordedX": -8715.03,
+          "recordedZ": 3347.27,
+          "source": "b7e496e72a47ce3f892013c01336700d55648843914c15478493168579b8642a"
+        }
+      }
+    },
+    {
+      "id": "0138111",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "b7e496e72a47ce3f892013c01336700d55648843914c15478493168579b8642a",
+      "date": "2016-09-13",
+      "photo": "82c2456685de4d56c273d52db103ac5e6ab5a0388c50e5c80ad59357d0831739",
+      "model": "c61202df3557d86b6be899b5027cb14e92a3680a0c7bc31e013ccb50f3042030",
+      "yaw": 0.4963672,
+      "note": "The light generic front had no raised right bay or contrasting white garage grid.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "c766373519d3e1d7b8794c141052abab749294471ead72a78c1f2de9d032260b",
+        "note": "Rechecked the shallow hip, wide divided sash, light garage grid and dark patterned grille. A car masks the driveway end.",
+        "registration": {
+          "x": -8718.16,
+          "z": 3350.5,
+          "yaw": 0.4963672,
+          "recordedX": -8715.03,
+          "recordedZ": 3347.27,
+          "source": "b7e496e72a47ce3f892013c01336700d55648843914c15478493168579b8642a"
+        }
+      }
+    },
+    {
+      "id": "0137860",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "f7023695dd12aa604e926adf3c16c9024c9126f581a4f1a6a6fde5d660128868",
+      "date": "2016-09-13",
+      "photo": "1ad73774448edcc2f870f7cacf060bacc28e34467ffa969edd547062be32298e",
+      "model": "dd12cf2de01a9de884881d060c46f4e8acaa79e60f836f3df9f31ecd7778996d",
+      "yaw": 0.4041848,
+      "note": "The original brown front had a flat top, red door and dark garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "5e0ce68180887ec0c231e6ccdc34e0e3e4c70ed8a654ad59194ea2d8ad15fa15",
+        "note": "Rechecked the pale green upper floor, stepped gable trim, balcony and red lower wall. The broad red apron now extends below both openings.",
+        "registration": {
+          "x": -8719.04,
+          "z": 3359.95,
+          "yaw": 0.4041848,
+          "recordedX": -8716.08,
+          "recordedZ": 3355.88,
+          "source": "f7023695dd12aa604e926adf3c16c9024c9126f581a4f1a6a6fde5d660128868"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5e0ce68180887ec0c231e6ccdc34e0e3e4c70ed8a654ad59194ea2d8ad15fa15",
+          "use": "Residential DAGid_163545_20261208 is the green and red house between the taupe bay and cream gable.",
+          "roof": "The low triangular crown sits between raised ends with two pale sloping bands above the projecting right room. Its peak is 31.52 m.",
+          "doors": "The pale paneled garage on the left and dark grille on the right are both set in the brick-red lower wall.",
+          "windows": "A short pale balcony fronts the left window. The wider right opening has a distinct low horizontal division.",
+          "access": "The red drive and path to the right gate are clear across the frontage. The walker reached 24.65 m and 24.62 m and returned from each."
+        }
+      }
+    },
+    {
+      "id": "0141868",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "3760ed1ce512b0d4fc984f18bd1c071cb8815af2f1a65a147f0e76dcc5a9169a",
+      "date": "2016-09-13",
+      "photo": "b5eba24ccc0dd07f1d3cbb8f608b3b356dcb06fa041ea050047e6c1d9ac59436",
+      "model": "405f4f8e354704b60c7004bd971cfe5c6ae64fa495c0f60600027bd32d62bb18",
+      "yaw": -0.0963274,
+      "note": "The white flat model had a red door with no pointed projection or side planting.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "ebe6ba9571b6289e068effa42e0e3ebe8d35c1df05abe0fa1986574b2e19d7f8",
+        "note": "Rechecked the cream gable, garage with four lights, fence and hedge. Shrubs and a parked car obscure the lower arch.",
+        "registration": {
+          "x": -8720.75,
+          "z": 3375.29,
+          "yaw": -0.0963274,
+          "recordedX": -8717.5,
+          "recordedZ": 3370.35,
+          "source": "3760ed1ce512b0d4fc984f18bd1c071cb8815af2f1a65a147f0e76dcc5a9169a"
+        }
+      }
+    },
+    {
+      "id": "0137335",
+      "segment": "1939000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "bc0b1dbc5b06cbde77078c9784b4cf62a6ac5dfb4fabe706bc2f6552546d4164",
+      "date": "2016-09-13",
+      "photo": "b1a3a235b92e5632d1f9c11977d142be9c752f96ac63a182aa1063140460484b",
+      "model": "ba733309c561fe9e516813e4eb89ae88988f268f1b686685deb346c2c212d248",
+      "yaw": 0.0605968,
+      "note": "A brown flat corner lacked the dark hipped projection, round light and boundary fence.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "0f9c0541c9092009312ce31d3fa375b586c27f8ff98c110e86bebd3ab957466a",
+        "note": "Checked the circular inset beside the offset window and alternating garage panels. Widened the fence end post after a walk slid around it and repeated the test.",
+        "registration": {
+          "x": -8721.11,
+          "z": 3380.65,
+          "yaw": 0.0605968,
+          "recordedX": -8717.75,
+          "recordedZ": 3375.43,
+          "source": "bc0b1dbc5b06cbde77078c9784b4cf62a6ac5dfb4fabe706bc2f6552546d4164"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "0f9c0541c9092009312ce31d3fa375b586c27f8ff98c110e86bebd3ab957466a",
+          "use": "Residential DAGid_124738_20261208 is the pale end house on the north side of Pacheco.",
+          "roof": "A dark hipped cap rises over the projecting right room with a lower tiled section over the garage. The eave is 30.59 m.",
+          "doors": "The striped dark and light garage is on the left. An arched black gate stands under the projection on the right.",
+          "windows": "The dark-framed right window is offset from a round inset. The smaller left window is centered above the striped garage.",
+          "access": "The left garage and right arch were reached at 24.59 m and 24.58 m. A separate run stopped at the fence post at 24.49 m. All three returned."
+        }
+      }
+    },
+    {
+      "id": "0128215",
+      "segment": "10030000",
+      "angle": 4,
+      "baseline": "f11fe8211d1de06f66f7267a6894f712290ed5ba",
+      "source": "93ae4ccdb24ba7cd9b1c6d3de00c8de3336619e627580cda7d5e15315d0aa9a8",
+      "date": "2016-09-13",
+      "photo": "425349a6a5367f91d7a3439083462701379813f44d581162b6340958765c07c3",
+      "model": "5564f877bec1b532d21d2819b6d2a17ce90f4f03846c7c1e40fca3550929c630",
+      "yaw": 0.396599,
+      "note": "Four wide upper and four lower openings filled an invented brown row across the Ortega wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ortega-42-east",
+        "model": "9f0e6feaa71e5b1e1d50ce5669faffb9b948e2294d2aed375ff80ed731632166",
+        "note": "The blue corner now has a small gable, circular light, side door and low flowering hedge. Rechecked three routes including the wall on Ortega. The far 42nd opening remains oblique.",
+        "registration": {
+          "x": -8702.39,
+          "z": 3205.01,
+          "yaw": 0.396599,
+          "recordedX": -8698.8,
+          "recordedZ": 3203.3,
+          "source": "93ae4ccdb24ba7cd9b1c6d3de00c8de3336619e627580cda7d5e15315d0aa9a8"
+        }
+      }
     }
   ]
 }
