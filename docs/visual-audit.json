@@ -373090,6 +373090,645 @@
           "access": "Approached the side doors across the apron from 43rd and the tower doors from Judah. Walked back to each sidewalk without a height jump."
         }
       }
+    },
+    {
+      "id": "0042897",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "f3c90aa07d94a3a00d7aeafbbe4fbf1811331d16ddb4b087d05444d0c3926ceb",
+      "date": "2016-09-13",
+      "photo": "0e556795c6a8e491f7c313a926fdb8af431470960d2865d674351a6bfa4552ce",
+      "model": "c8690a195cfa240bf99c4868c6ace4b74c0b4b63d00306c9c7e3254bd0bb28ad",
+      "yaw": 0.3796072,
+      "note": "The Lincoln corner had repetitive paired openings in a dark wall and no garage on 43rd.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "1df8c22ca341cfd60bb1f89bdd2dc842a766f4fbf0af7d92f0a6abe25c0eff93",
+        "note": "Rechecked both streets. The pale side wall now has five upper lights, a blue door and a garage at the south end. The second blue door and transom face Lincoln. The threshold behind the hedge still needs detail.",
+        "registration": {
+          "x": -8644.11,
+          "z": 1756.66,
+          "yaw": 0.3796072,
+          "recordedX": -8643.81,
+          "recordedZ": 1759.34,
+          "source": "f3c90aa07d94a3a00d7aeafbbe4fbf1811331d16ddb4b087d05444d0c3926ceb",
+          "photoYaw": 0.3796072
+        }
+      }
+    },
+    {
+      "id": "0127022",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "056c03aa5bb35e00bbf91c3258ca10f8ed2f2bbce2bb68d2735d01b5108b26ee",
+      "date": "2016-09-13",
+      "photo": "fae4e5a2be0c8c463ea5aacb4c1dca664578a89bf732162456df45dad69ae853",
+      "model": "ce1cd336cbfcb2b9a7f5ebb85a8ba5d4fec457890a0b1ac69f12be560706e1f8",
+      "yaw": 0.1940905,
+      "note": "A box with a central doorway replaced the projecting upper story and omitted the gate and side door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "44e8637b57f0293fbc506c6bd365f3fdf108dea8649123c1fd1ef54ce035e279",
+        "note": "Rechecked the fence end, low peak and pair of wide upstairs windows. All three openings are now on the correct side of the red steps next door.",
+        "registration": {
+          "x": -8647.74,
+          "z": 1782.19,
+          "yaw": 0.1940905,
+          "recordedX": -8644.69,
+          "recordedZ": 1788.31,
+          "source": "056c03aa5bb35e00bbf91c3258ca10f8ed2f2bbce2bb68d2735d01b5108b26ee",
+          "photoYaw": 0.4060905
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "44e8637b57f0293fbc506c6bd365f3fdf108dea8649123c1fd1ef54ce035e279",
+          "use": "Residential DAGid_110432_20261208 just beyond the fenced garden behind Lincoln.",
+          "roof": "Two levels with a broad shallow pediment over a full width overhang.",
+          "doors": "The left barred entry sits in a recess, followed by a brown garage and slim separate door at right.",
+          "windows": "Light brown stucco, twin white divided picture windows and a narrow band below them.",
+          "access": "Walked from the sidewalk into the left recess, then checked the garage and the service door separately and returned from each."
+        }
+      }
+    },
+    {
+      "id": "0132831",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "a9711523eccf8826562bee5b6d03f66f34080841e3124ac642110548cf6fa7d5",
+      "date": "2016-09-13",
+      "photo": "e491a80645794d97f014da4a9a2542a4de2f29ae25b6757e3adcc2a44cfad708",
+      "model": "e40096f6b114173bdc7913cfa21c691ac75147a3380f462f2b2b79cf9fe20714",
+      "yaw": -0.3765297,
+      "note": "The ivory projecting room and red steps were missing. The game showed an unrelated narrow vertical bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "d82bf621d900b7d0ac27bb2cc3316f296aafccf48a2f0d405526d55f625647f7",
+        "note": "Compared the swag over the upper window, red left flight, central garage and narrow service door. The lower openings remain partly behind cars.",
+        "registration": {
+          "x": -8649.86,
+          "z": 1798.65,
+          "yaw": -0.3765297,
+          "recordedX": -8645.64,
+          "recordedZ": 1798.08,
+          "source": "a9711523eccf8826562bee5b6d03f66f34080841e3124ac642110548cf6fa7d5",
+          "photoYaw": -0.2955297
+        }
+      }
+    },
+    {
+      "id": "0129916",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "a9711523eccf8826562bee5b6d03f66f34080841e3124ac642110548cf6fa7d5",
+      "date": "2016-09-13",
+      "photo": "ac00cb2151e36884d79927758c184f2e5081a3e24d63362fceb6c17760d96752",
+      "model": "a423f254cddcf8857cad3d6907ca2298e644329317380f36d306deba2bfcee31",
+      "yaw": 0.1000462,
+      "note": "There was no gable over the right room and the entrance was on the left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "0d60fe8295ae8ee3a2b47625bb10fe51692aa5f2fd8ae9a388f3c745ecd1f136",
+        "note": "Checked the dark green and black upper projection, shutters and recessed gate. A parked car hides much of the door under the left window.",
+        "registration": {
+          "x": -8649.86,
+          "z": 1798.65,
+          "yaw": 0.1000462,
+          "recordedX": -8645.64,
+          "recordedZ": 1798.08,
+          "source": "a9711523eccf8826562bee5b6d03f66f34080841e3124ac642110548cf6fa7d5",
+          "photoYaw": 0.1810462
+        }
+      }
+    },
+    {
+      "id": "0068788",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "13cb9e4e268d2a0bb7d5901034d1422c2e6460473220cdaf9d5ad846bab37509",
+      "date": "2016-09-13",
+      "photo": "271cc7140d43945c942e04aa24051edc3833b58edc55b14a3be81039d1ffabd1",
+      "model": "a8283a97d53b79a7daec8a97e110fe56a8ea97fbe4a797d3cea074d6ce8f410a",
+      "yaw": 0.139309,
+      "note": "A plain brown wall put the drive to the left and lacked the raised entrance and projecting room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "5b7ca60b0cb7ac88797ba3464e3fb36c95705ffceb3a14b5bed1d316ad8bfa35",
+        "note": "Compared the left gate, short red stair and blue lines on the projecting right room. The separate pass door remains visible at the right edge.",
+        "registration": {
+          "x": -8650.03,
+          "z": 1805.13,
+          "yaw": 0.139309,
+          "recordedX": -8647.76,
+          "recordedZ": 1818.52,
+          "source": "13cb9e4e268d2a0bb7d5901034d1422c2e6460473220cdaf9d5ad846bab37509",
+          "photoYaw": -0.057691
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5b7ca60b0cb7ac88797ba3464e3fb36c95705ffceb3a14b5bed1d316ad8bfa35",
+          "use": "Residential DAGid_110429_20261208 between the green house and the taller gambrel.",
+          "roof": "Two floors below a low stepped parapet, with the right upper room projecting over the drive.",
+          "doors": "Barred arch at the head of a short left stair, divided garage at right and narrow utility door beside it.",
+          "windows": "Sand walls with slate blue bands and a single broad divided window projecting over the garage.",
+          "access": "Climbed the short red steps to the gate, returned to 43rd and approached both the garage and utility door."
+        }
+      }
+    },
+    {
+      "id": "0138176",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "b6ba6d74ea18b2d2a5b3a2b17e08cea5bc193aeea9f285b6cd6ea385211d8412",
+      "date": "2016-09-13",
+      "photo": "e67cb2c73ec3205faf831f3ea8ccc105ba360510eb2151964051628d0a2404ef",
+      "model": "491de80ebe1084b53272202cdac3179050f2738dd53a209e8ae8e243a133f4de",
+      "yaw": -0.1732213,
+      "note": "Three uniform floors missed the large shingled roof, elevated doorway and garage below the picture window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "c17240b44d0ec8d2d988b234e94a355f9fbd5a9d8c55296c21cbb7a7434e4c42",
+        "note": "Compared the steep two-pitch sides, tall divided light in the peak, railings and garage under the right room. A sign and a tree interrupt the lower view.",
+        "registration": {
+          "x": -8652.27,
+          "z": 1817.5,
+          "yaw": -0.1732213,
+          "recordedX": -8648.85,
+          "recordedZ": 1829,
+          "source": "b6ba6d74ea18b2d2a5b3a2b17e08cea5bc193aeea9f285b6cd6ea385211d8412",
+          "photoYaw": -0.2202213
+        }
+      }
+    },
+    {
+      "id": "0156173",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "b6ba6d74ea18b2d2a5b3a2b17e08cea5bc193aeea9f285b6cd6ea385211d8412",
+      "date": "2016-09-13",
+      "photo": "678696dd16e8ac4a043ed53bb6d795c7d438759d57a724247f670259d67bdf04",
+      "model": "312fdf549076520f2b25e8238e1ff7235689db44c4eb6a37967cf69b35e8ecdc",
+      "yaw": 0.3065203,
+      "note": "The game showed a flat roof, no bay and a door facing the street under a window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "6abdd539c87e96ac1ca5152d929ecb4de7804d2493d11827b599f2db7b612e6c",
+        "note": "Rechecked the peaked roof over shutters, the blue-trimmed bow and the stair behind the right corner. The parked car still limits inspection of the garage face.",
+        "registration": {
+          "x": -8652.27,
+          "z": 1817.5,
+          "yaw": 0.3065203,
+          "recordedX": -8648.85,
+          "recordedZ": 1829,
+          "source": "b6ba6d74ea18b2d2a5b3a2b17e08cea5bc193aeea9f285b6cd6ea385211d8412",
+          "photoYaw": 0.2595203
+        }
+      }
+    },
+    {
+      "id": "0096892",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "3379c6d68d242e995b69d10d1da6b348f8fcbf4f9defb6675866255e7895e0cd",
+      "date": "2016-09-13",
+      "photo": "3a721d71acdede6a12bfe29976190544834a1f278476d91bbba99fdb48f3f3d9",
+      "model": "8d89ced72b512e32c0dbd39875c31ffd53801c079131935ab8d0e228503bfcf0",
+      "yaw": -0.0035987,
+      "note": "A generic full-width box missed both the tall framed windows and deep stair between the rooms.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "055604f4dfd46062905db894adf8f80c50b271ca4fb18f61305fb4c66402a2d2",
+        "note": "Rechecked the dark projecting window stack, front band and red garage. The silver car cuts across the lower part of the garage.",
+        "registration": {
+          "x": -8654.67,
+          "z": 1831.07,
+          "yaw": -0.0035987,
+          "recordedX": -8649.81,
+          "recordedZ": 1839.74,
+          "source": "3379c6d68d242e995b69d10d1da6b348f8fcbf4f9defb6675866255e7895e0cd",
+          "photoYaw": 0.1814013
+        }
+      }
+    },
+    {
+      "id": "0148393",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "3379c6d68d242e995b69d10d1da6b348f8fcbf4f9defb6675866255e7895e0cd",
+      "date": "2016-09-13",
+      "photo": "4729a7e3aa9db95be246d0c1432e29f17d35bab0dde4e38cb458445cfc8b53d8",
+      "model": "b2e9cd4a02c0c62b296156bf68d80a53639b4a0b4d8ca0df2392f04ad45b436a",
+      "yaw": 0.4274762,
+      "note": "The model put three rectangular window rows over a white drive, with no red stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "35f3ae111b2f0d5cee7bda47b6c6d3316aa159523ed7f4f2081db75a2cb5c371",
+        "note": "Rechecked the pale gambrel over red walls and the living room above the pale garage at left. The vehicle and outer edge of the image interrupt the approach to the high door.",
+        "registration": {
+          "x": -8654.67,
+          "z": 1831.07,
+          "yaw": 0.4274762,
+          "recordedX": -8649.81,
+          "recordedZ": 1839.74,
+          "source": "3379c6d68d242e995b69d10d1da6b348f8fcbf4f9defb6675866255e7895e0cd",
+          "photoYaw": 0.6124762
+        }
+      }
+    },
+    {
+      "id": "0119437",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "8aa314bf0d15b11915f75f36e5e4d3493ac14d83d5235df371934601e431078e",
+      "date": "2016-09-13",
+      "photo": "a871fa3cb3c6e32c409be1c70c83235e44270954fd1dae15c5d857bffaf1597b",
+      "model": "88018cb409390f740b4638336e454e86b86d38a5a0a3af8b9fcca1c69fe9827a",
+      "yaw": -0.9454329,
+      "note": "Flat panels omitted the high pale gable, small balcony and stair to the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "adb1bcf2cb49388087176f28c1c1d94ed3af83b7286af5d0f54e2abd3b4f5c6a",
+        "note": "Compared the white peak, dark railing and arch over the garage at a steep angle. The entrance is largely hidden by trees and the image edge.",
+        "registration": {
+          "x": -8656.8,
+          "z": 1868.38,
+          "yaw": -0.9454329,
+          "recordedX": -8656.38,
+          "recordedZ": 1860.92,
+          "source": "8aa314bf0d15b11915f75f36e5e4d3493ac14d83d5235df371934601e431078e",
+          "photoYaw": -0.9294329
+        }
+      }
+    },
+    {
+      "id": "0064664",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "8aa314bf0d15b11915f75f36e5e4d3493ac14d83d5235df371934601e431078e",
+      "date": "2016-09-13",
+      "photo": "492e2b595651235e6f82ec06639606609c149f1692e98941d9d5eb4d1d9bdb9a",
+      "model": "d96e99c3fff23ee66454f3333b58447d703b0cf391a104f616eeb56d8a8ac336",
+      "yaw": -0.7793876,
+      "note": "The brown square front lacked the bright blue gable and upper railing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "0d4019af2c84fff5d1400205710565f261bad799d3f36b7c8722558523194db6",
+        "note": "Rechecked the blue walls and white garage in a second oblique view. Neither view gives a clear look into the right recess.",
+        "registration": {
+          "x": -8656.8,
+          "z": 1868.38,
+          "yaw": -0.7793876,
+          "recordedX": -8656.38,
+          "recordedZ": 1860.92,
+          "source": "8aa314bf0d15b11915f75f36e5e4d3493ac14d83d5235df371934601e431078e",
+          "photoYaw": -0.7633876
+        }
+      }
+    },
+    {
+      "id": "0111777",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "cbdf4041c8b9a8fd8965dab6799a6d0ed4470fa87a2b0e366ca88b9974542a17",
+      "date": "2016-09-13",
+      "photo": "5a1264e285c8f20fca64cd5dcf110bc2f364566cec9129352a6896c54fc5b8bf",
+      "model": "07752e9eda28721a796b401d0ce26659517743e3b7925eff1561f7037a64f3de",
+      "yaw": -0.1323343,
+      "note": "A box with two small upper windows missed the tile peak and the stair inside the right opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "44b9a59f91a7a71152c8227b0c83772ec4554dd73cb7f5fb291a9f23a916eec0",
+        "note": "Rechecked the inset steps and raised arch beside the divided upper light. A second angle confirms the lower panels of the garage.",
+        "registration": {
+          "x": -8654.55,
+          "z": 1862.38,
+          "yaw": -0.1323343,
+          "recordedX": -8650.92,
+          "recordedZ": 1850.58,
+          "source": "cbdf4041c8b9a8fd8965dab6799a6d0ed4470fa87a2b0e366ca88b9974542a17",
+          "photoYaw": -0.2993343
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "44b9a59f91a7a71152c8227b0c83772ec4554dd73cb7f5fb291a9f23a916eec0",
+          "use": "Residential DAGid_110422_20261208 beside the bright blue gable.",
+          "roof": "Two levels and a broad front gable with a red edge and triangular vent.",
+          "doors": "Pale arched drive below the tall window, with the stair entering a narrow deep arch at the right.",
+          "windows": "Light gray walls, gridded white sash and a single circular opening above the stair.",
+          "access": "Walked in from the avenue, climbed through the arch to the inner landing and returned. Checked the garage separately."
+        }
+      }
+    },
+    {
+      "id": "0071503",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "cbdf4041c8b9a8fd8965dab6799a6d0ed4470fa87a2b0e366ca88b9974542a17",
+      "date": "2016-09-13",
+      "photo": "c4353a921256935b5ab05e45842ba0cdf2b21913c4415d6da4ef0492816ba243",
+      "model": "7b9cca72294dacf044c42ff8354b4920c1d0e8b12cadcbd4d035cc0d132c7f9f",
+      "yaw": 0.4060646,
+      "note": "Flat flush windows and a blank ground floor missed the three faces of the projecting window and right stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "633361bf3aeec9b71a354d75e0ddd2d66e5b2418a2536720ce0836f9077798be",
+        "note": "The adjoining view clears the drive and shows the glazed service door, central garage, small square light and right-hand flight.",
+        "registration": {
+          "x": -8654.55,
+          "z": 1862.38,
+          "yaw": 0.4060646,
+          "recordedX": -8650.92,
+          "recordedZ": 1850.58,
+          "source": "cbdf4041c8b9a8fd8965dab6799a6d0ed4470fa87a2b0e366ca88b9974542a17",
+          "photoYaw": 0.2390646
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "633361bf3aeec9b71a354d75e0ddd2d66e5b2418a2536720ce0836f9077798be",
+          "use": "Residential DAGid_110421_20261208 immediately right of the round vent.",
+          "roof": "Two levels with a low parapet over a wide three-sided bay.",
+          "doors": "Service door left of the central sectional garage, small light to the right and separate steps on the far right.",
+          "windows": "Taupe stucco with a white central picture window and two narrower angled windows under a projecting rim.",
+          "access": "Reached the left service door, garage and recessed upper door via the right stair, then returned to the street from each."
+        }
+      }
+    },
+    {
+      "id": "0091802",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "be6f7734cddd8800ccdd94d98ae2f2a995d8f3fb96a8ae0a6ceed453ed110cfb",
+      "date": "2016-09-13",
+      "photo": "bb71bb44ed1d789b9097180f8f85496cdf0743fc1ac7e7ebfd5c82f2fd1f713d",
+      "model": "4f258a60a339fc2af5d047c0819f905e8d38b1f4877d862f58c01bedd7671edc",
+      "yaw": 0.0097642,
+      "note": "The flat box omitted the bracketed roof edge and both arched openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "354d7aed1906ed438aaedf33777f24eb16fdd7c99d2e2dae59bec05b79d7158d",
+        "note": "Confirmed both arches, the two paired upper lights and the right double doors below the overhanging red trim.",
+        "registration": {
+          "x": -8656.54,
+          "z": 1875.49,
+          "yaw": 0.0097642,
+          "recordedX": -8654.18,
+          "recordedZ": 1883.62,
+          "source": "be6f7734cddd8800ccdd94d98ae2f2a995d8f3fb96a8ae0a6ceed453ed110cfb",
+          "photoYaw": 0.0577642
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "354d7aed1906ed438aaedf33777f24eb16fdd7c99d2e2dae59bec05b79d7158d",
+          "use": "Residential DAGid_110420_20261208 facing 43rd between the taupe bow and twin tile peaks.",
+          "roof": "Two stories, level parapet and projecting bracketed cornice.",
+          "doors": "Recessed gated left arch and paired wood doors with glazing in the wider right opening.",
+          "windows": "Ochre walls with red brown horizontal bands and matching frames around two separate broad upper windows.",
+          "access": "Walked to the inner gate from the left path, then across the wider apron to the double doors and back."
+        }
+      }
+    },
+    {
+      "id": "0053038",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "25c7bcbc99601cdced9e1d8d98795fd88d55ac0529d7b391ce9742570179d063",
+      "date": "2016-09-13",
+      "photo": "75ff7c588a0b49d0053bea3fdf92ef44ae0b6e9980239e443b2732299048aa40",
+      "model": "78032486e403fafa4c6197a38f107ce07ee5364007f376b80c96c7ea70e5d19f",
+      "yaw": -0.2152189,
+      "note": "The old mass lacked both clay peaks and the flight to a cross landing above the service door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "56e3e429a4312c5b9b7bd2c0364e23be1658834d7fa3fda0a0f0ccd89b71b86d",
+        "note": "Rechecked both peaks and the left steps, turn and railing. The vehicle masks the base of the right garage.",
+        "registration": {
+          "x": -8657.86,
+          "z": 1886.6,
+          "yaw": -0.2152189,
+          "recordedX": -8655.22,
+          "recordedZ": 1894.42,
+          "source": "25c7bcbc99601cdced9e1d8d98795fd88d55ac0529d7b391ce9742570179d063",
+          "photoYaw": -0.1972189
+        }
+      }
+    },
+    {
+      "id": "0058334",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "25c7bcbc99601cdced9e1d8d98795fd88d55ac0529d7b391ce9742570179d063",
+      "date": "2016-09-13",
+      "photo": "2f1831071638e9c7acdd59bb420401d19a50cfcc97b542bc963a5cc27e4ef05c",
+      "model": "98da5a3ca52629bce9989da82c1fccd2a8940d32b27554b1d1bad0e5039a244b",
+      "yaw": 0.327321,
+      "note": "A square box with repetitive dark openings replaced the tiled bows, raised entrance and red drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "c84b7cde0630b8e08171346e8bce24778120c13b7f40e46be8e02b5a2ceadb7e",
+        "note": "The second view clears the stair and confirms the arched group over the garage. Walked the top turn in both directions.",
+        "registration": {
+          "x": -8657.86,
+          "z": 1886.6,
+          "yaw": 0.327321,
+          "recordedX": -8655.22,
+          "recordedZ": 1894.42,
+          "source": "25c7bcbc99601cdced9e1d8d98795fd88d55ac0529d7b391ce9742570179d063",
+          "photoYaw": 0.345321
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "c84b7cde0630b8e08171346e8bce24778120c13b7f40e46be8e02b5a2ceadb7e",
+          "use": "Residential DAGid_110418_20261208 between two tile peaks and the five-light bow.",
+          "roof": "Two floors with separate tile caps over both rooms and a higher cap over the door.",
+          "doors": "Red flight on the left leads to the central entrance. A service door is below it, with a red and white sectional garage on the right.",
+          "windows": "White stucco, burgundy frames around a broad arch with two narrow flanking arches, and a smaller left bow.",
+          "access": "Climbed from 43rd to the landing, turned right and reached the upper door. Retraced that route and checked the garage and lower door from the sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0064901",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "03bb908afe6f66bd5c5a959d24e28f0f5ff53e8e09ab3d4462386b60cad88c66",
+      "date": "2016-09-13",
+      "photo": "26028b9fbd761ff2a39fd16258ef7944e543f6cf3dce5383951a8d116e43e272",
+      "model": "72b279d9bad6182606c511c7db3ee1d83a1f77efaf8a67cafe48a9963aa6b36b",
+      "yaw": 0.037454,
+      "note": "The model lacked the curved window group and side flight. A high unbroken wall faced the avenue.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "81a8cfa89db07e4d7e004bdc1151c91a5952154975c25034a1b6c09670bca574",
+        "note": "Rechecked the five lights, tile cap, arched garage and right stair. A parked car blocks the lower part of the garage door.",
+        "registration": {
+          "x": -8659.18,
+          "z": 1897.31,
+          "yaw": 0.037454,
+          "recordedX": -8656.21,
+          "recordedZ": 1904.22,
+          "source": "03bb908afe6f66bd5c5a959d24e28f0f5ff53e8e09ab3d4462386b60cad88c66",
+          "photoYaw": 0.069454
+        }
+      }
+    },
+    {
+      "id": "0075740",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "03bb908afe6f66bd5c5a959d24e28f0f5ff53e8e09ab3d4462386b60cad88c66",
+      "date": "2016-09-13",
+      "photo": "80d4cbf3b3c93113a438f4ef3021997493094f08c0775d476d75827107a8aa27",
+      "model": "9076aaf3ba78ce671f8c782d6be17cfc33dab86ce8e9f1a07c24704e6ccde225",
+      "yaw": 0.6058932,
+      "note": "The plain dark box missed both upper rooms and the ground-floor gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "96e91d4fdf3bd802bbfa8497f823569d64f5f3a6d5ca19fb7c9dc72de37f182e",
+        "note": "Rechecked the white wall and the cross pattern over the right gate. The adjoining photo gives a clearer look at the lower garage and the two different windows.",
+        "registration": {
+          "x": -8659.18,
+          "z": 1897.31,
+          "yaw": 0.6058932,
+          "recordedX": -8656.21,
+          "recordedZ": 1904.22,
+          "source": "03bb908afe6f66bd5c5a959d24e28f0f5ff53e8e09ab3d4462386b60cad88c66",
+          "photoYaw": 0.6378932
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "96e91d4fdf3bd802bbfa8497f823569d64f5f3a6d5ca19fb7c9dc72de37f182e",
+          "use": "Residential DAGid_110416_20261208 immediately south of the five-light bay.",
+          "roof": "Two levels and a low flat parapet across paired projecting rooms.",
+          "doors": "Pale sectional garage left and dark recessed lattice entry right, each under its own window.",
+          "windows": "White finish with fine over-window trim, a wide divided light on the left and smaller pair on the right.",
+          "access": "Approached the left drive and recessed right gate separately, returning to the sidewalk both times."
+        }
+      }
+    },
+    {
+      "id": "0101331",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "3b4ae86b9ec994cb94cf670aaeb20ee6d0ac012ee8e20a8138a1af5110b9ada8",
+      "date": "2016-09-13",
+      "photo": "43a612e9aa507eac54700744c6ff4ce4b7c5ba6de63f103665bdbf072c709efb",
+      "model": "33fbae1461e34cb570b135717b2ef47811983b4a4346166fd028cddfb059b350",
+      "yaw": -0.2457097,
+      "note": "The gray blue projecting room, white ornament and flight on the left were all missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "27662fcf03a27cf5b15d75f17aa38919153030ea7d59201423b152193f0ec138",
+        "note": "Rechecked the ornament and service door beside the garage. Trees hide the landing in the frontal view, and a truck cuts across the second view.",
+        "registration": {
+          "x": -8661.56,
+          "z": 1917.3,
+          "yaw": -0.2457097,
+          "recordedX": -8661.66,
+          "recordedZ": 1912.42,
+          "source": "3b4ae86b9ec994cb94cf670aaeb20ee6d0ac012ee8e20a8138a1af5110b9ada8",
+          "photoYaw": -0.3567097
+        }
+      }
+    },
+    {
+      "id": "0128444",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "3b4ae86b9ec994cb94cf670aaeb20ee6d0ac012ee8e20a8138a1af5110b9ada8",
+      "date": "2016-09-13",
+      "photo": "bbc561e2dd3c554778a59dccdd763303256c8c98af5c8eda1fef7a402b1231e4",
+      "model": "09cfcb081ef94745cc0b83e4cd2580afe88a218a83511ba658b7e2efac36da2a",
+      "yaw": 0.282732,
+      "note": "The old building had no siding, upper projection or barred entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "5ae0fc0bea528aa57705cb4f1a88eb430abd0e30ffa6476158794c83f07b0e14",
+        "note": "Compared the upper right projection and solid left door with a second angle from the corner. Both lower approaches are open.",
+        "registration": {
+          "x": -8661.56,
+          "z": 1917.3,
+          "yaw": 0.282732,
+          "recordedX": -8661.66,
+          "recordedZ": 1912.42,
+          "source": "3b4ae86b9ec994cb94cf670aaeb20ee6d0ac012ee8e20a8138a1af5110b9ada8",
+          "photoYaw": 0.171732
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5ae0fc0bea528aa57705cb4f1a88eb430abd0e30ffa6476158794c83f07b0e14",
+          "use": "Residential DAGid_110414_20261208 immediately north of the Irving corner.",
+          "roof": "Two levels with a low horizontal cap and a raised projecting right section.",
+          "doors": "Plain solid garage on the left, dark gated entry under the projecting room on the right.",
+          "windows": "Light olive horizontal siding above a plain lower wall. Two dark rectangular window groups of different widths.",
+          "access": "Walked straight to the solid door and into the recessed gate separately, returning to the sidewalk from each."
+        }
+      }
+    },
+    {
+      "id": "0106409",
+      "segment": "1954000",
+      "angle": 4,
+      "baseline": "4fb84b75207b828c62824bbf3f249aa61426f621",
+      "source": "4c3fb06d92c7e4405008dff027628db19358e3f1a5c6b476047635e2df1298c7",
+      "date": "2016-09-13",
+      "photo": "dbd7564827f0cb0ca4b0cea7b2ec71737ff2cd0df3e063cd0f740528e4cceca1",
+      "model": "fdbdf0d5bb232b371fabed8f944895031d806fc98d6c878c0458ae76fc763a7e",
+      "yaw": 0.1686198,
+      "note": "The square corner had no stepped roof edge, shutter or barred openings. Its garage was missing on Irving.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lincoln-43-east",
+        "model": "309acdf3e175d8e83684737316b5be8553cb6641689954cb257235744d154e87",
+        "note": "Rechecked the dark band along both streets and the drive on Irving. A car still obscures the base of the barred entrance on 43rd.",
+        "registration": {
+          "x": -8661.45,
+          "z": 1926.92,
+          "yaw": 0.1686198,
+          "recordedX": -8661.4,
+          "recordedZ": 1921.48,
+          "source": "4c3fb06d92c7e4405008dff027628db19358e3f1a5c6b476047635e2df1298c7",
+          "photoYaw": 0.0956198
+        }
+      }
     }
   ]
 }

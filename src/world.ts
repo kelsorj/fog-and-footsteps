@@ -191,6 +191,7 @@ import { kirkham43East, kirkham43EastSite } from './kirkham43East'
 import { judah43West, judah43WestSite, judah43WestTree } from './judah43West'
 import { irving43East, irving43EastSite } from './irving43East'
 import { irving43West, irving43WestSite } from './irving43West'
+import { lincoln43East, lincoln43EastSite, lincoln43Tree, lincoln43Canopies } from './lincoln43East'
 import { judah43East, judah43EastSite, judah43Tree } from './judah43East'
 import { kirkham43West, kirkham43WestSite } from './kirkham43West'
 import { lawton43West, lawton43WestSite } from './lawton43West'
@@ -812,6 +813,8 @@ function architecture(
         (irving43EastSite(id) ? irving43East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (irving43WestSite(id) ? irving43West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (lincoln43EastSite(id) ? lincoln43East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (kirkham43WestSite(id) ? kirkham43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -1642,6 +1645,7 @@ export class CityWorld {
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
+              : key === '-35_7' ? trees.map(lincoln43Tree)
               : key === '-35_8' ? trees.map(judah43Tree)
               // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
               : key === '-35_9' ? trees.map(([x, z]): Point =>
@@ -2082,6 +2086,7 @@ export class CityWorld {
       if (key === '-8_18') limits.set('-1982.2,4631.9', 0.49)
       // The thin tree at Moraga reaches the lower edge of the balcony.
       if (key === '-35_11') limits.set('-8646.9,2760.8', 0.46)
+      if (key === '-35_7') lincoln43Canopies(limits)
       if (key === '-35_8') limits.set('-8684.18,2233.02', 0.48)
       // The sapling between the paired bows is below the upper windows.
       // The two trees by the pink steps reach the parapets.
