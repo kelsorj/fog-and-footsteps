@@ -164,6 +164,7 @@ import { canopyLimits, parkTrees, streetTrees, type Planting } from './planting'
 import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
+import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
 import { yorbaGables } from './yorbaGables'
 import { yorbaRow } from './yorbaRow'
 import { yorbaWest, yorbaWestSite } from './yorbaWest'
@@ -603,6 +604,30 @@ function surface(terrain: Relief, x: number, z: number, material: T.Material) {
   return mesh
 }
 
+function wallMaterial(batch: Batch, entry: Loaded, key: string, photo: Face, color: number, blendSpan?: number, ground = false) {
+  const mat = new T.MeshLambertMaterial({
+    color,
+    vertexColors: true,
+    alphaTest: photo.recovery ? 0.5 : 0,
+  })
+  entry.owned.push(mat)
+  batch.materials[key] = mat
+  loader.load(wallUrl(key, photo), (map) => {
+    if (!entry.root.parent) {
+      map.dispose()
+      return
+    }
+    if (!ground) {
+      finishWallTexture(map, photo.mask, blendSpan)
+    }
+    map.colorSpace = T.SRGBColorSpace
+    map.anisotropy = 4
+    mat.map = map
+    mat.color.set(white)
+    mat.needsUpdate = true
+  })
+}
+
 function architecture(
   batch: Batch,
   item: Building,
@@ -675,6 +700,14 @@ function architecture(
         noeFronts(batch, item, near, entry.owned,
           near && (id === '0007796' || id === '0149166') ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernFronts(batch, item, near, entry.owned) ??
+        (yorbaEndSite(id) ? yorbaEnd(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined,
+          (key, source) => {
+            const face = faces[key]
+            if (!face || face.photo !== source || face.reviewed || !matches(face, p[3], p[0])) return false
+            wallMaterial(batch, entry, key, face, 0x91a4af)
+            return true
+          }) : undefined) ??
         yorbaGables(batch, item, near) ??
         yorbaRow(batch, item, near) ??
         yorbaWest(batch, item, near, near && yorbaWestSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -976,37 +1009,14 @@ function architecture(
         [0, photo.cut ?? 0, 1, aligned === undefined ? Math.min(1, (photoTop - photo.bottom) / span) : 1],
         0.88,
       )
-      const texture = (key: string) => {
-        const mat = new T.MeshLambertMaterial({
-          color,
-          vertexColors: true,
-          alphaTest: photo.recovery ? 0.5 : 0,
-        })
-        entry.owned.push(mat)
-        batch.materials[key] = mat
-        loader.load(wallUrl(key, photo), (map) => {
-          if (!entry.root.parent) {
-            map.dispose()
-            return
-          }
-          if (key === name) {
-            // Leave transparent pixels open above purpose-built infill geometry.
-            const blend = photo.recovery && !photo.cut && !persistent && aligned === undefined
-            finishWallTexture(map, photo.mask, blend ? span : undefined)
-          }
-          map.colorSpace = T.SRGBColorSpace
-          map.anisotropy = 4
-          mat.map = map
-          mat.color.set(white)
-          mat.needsUpdate = true
-        })
-      }
-      texture(name)
+      // Leave transparent pixels open above purpose-built infill geometry.
+      const blend = photo.recovery && !photo.cut && !persistent && aligned === undefined
+      wallMaterial(batch, entry, name, photo, color, blend ? span : undefined)
       if (photo.ground) {
         const key = name + '-ground'
         const ring = groundFront(w, p, key, photo, photo.bottom, 'stucco')
         entry.colliders.push(world.wall(ring, photo.bottom, photo.bottom + photo.ground.height))
-        texture(key)
+        wallMaterial(batch, entry, key, photo, color, undefined, true)
       }
       continue
     }

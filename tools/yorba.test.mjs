@@ -48,8 +48,8 @@ async function check(t, routes, module, name, tile = '-33_20') {
       profiles.push(parts)
       assert.equal(Math.max(...parts.map(part => part.top)), lot.top, id)
       const solid = (pt, h) => parts.some(part => part.base < h && part.top > h && contains(part.p, ...pt))
-      for (const [e, u, d = 0, floor] of routes.get(id)) {
-        const w = new Wall(b, ...p[e], ...p[(e + 1) % p.length])
+      for (const [e, u, d = 0, floor, end] of routes.get(id)) {
+        const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
         const y = floor ?? terrain.at(...point(w, u, d))
         const stop = point(w, u, d - 0.041)
         const key = id + ' at ' + u
@@ -162,3 +162,23 @@ const gables = new Map([
 
 test('Yorba between 39th and 40th has clear garage approaches, gates and covered entries', t =>
   check(t, gables, 'yorbaGables', 'yorbaGables', '-35_20'))
+
+const endHomes = new Map([
+  ['0124787', [[2, 4.94, 0, null, 6], [2, 0.98, -0.91, null, 6]]],
+  ['0123471', [[2, 4.55, 0, null, 4], [2, 0.91, 0, null, 4]]],
+  ['0123558', [[3, 4.94, 0, null, 0], [3, 0.91, 0, null, 0]]],
+  ['0053687', [[3, 3.06], [3, 6.61]]],
+  ['0056264', [[3, 3.06], [3, 6.61]]],
+  ['0051754', [[3, 2.81, -0.76], [3, 5.45, -0.76], [3, 7.92, -5.33, 25.31]]],
+  ['0147245', [[0, 6.22, 1.43]]],
+  ['0077387', [[0, 2.17], [0, 5.06], [0, 7.41], [0, 8.81, -1.42]]],
+  ['0131200', [[1, 2.08, 0], [1, 5.72, -0.62]]],
+  ['0136104', [[1, -1.86, -0.6847], [1, 1.97, -1.7847]]],
+  ['0136934', [[1, -1.84, -0.6748], [1, 1.97, -0.6748]]],
+  ['0135288', [[1, -1.86, -0.6041], [1, 1.93, -0.6041]]],
+  ['0134991', [[7, 1.81, 0], [7, 5.66, 0]]],
+  ['0135293', [[1, 5.65, 0], [1, 1.88, 0]]],
+])
+
+test('Yorba west of 40th preserves the entrances on both sides of the tile boundary', t =>
+  check(t, endHomes, 'yorbaEnd', 'yorbaEnd', ['-35_20', '-36_20']))
