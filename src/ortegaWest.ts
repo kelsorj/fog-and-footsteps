@@ -1,5 +1,5 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { arch, garage, iron, ivory, panel, point, railing, roundel, shell, shrub, volume, windowPane, type Part } from './houseDetails'
+import { arch, garage, iron, ivory, panel, paneled, point, railing, roundel, shell, shrub, volume, windowPane, type Part } from './houseDetails'
 import { block, gate } from './surveyDetails'
 import { driveway } from './forestView'
 import { balcony, rowHouse, roomRoof, shortHip, type AvenueHouse as House } from './rowHouse'
@@ -81,12 +81,6 @@ const homes = new Map<string, House>([
 ])
 
 export const ortegaWestSite = (id: string) => homes.has(id)
-
-function paneled(w: Wall, x: number, span: number, floor: number, trim: number) {
-  garage(w, x, floor, span, 0xe0dbcf, false)
-  for (let k = 0; k <= 4; k++) w.ledge(trim, x, floor + k * 0.55, span, 0.085, 0.054, 0.094)
-  for (const s of [-0.5, 0, 0.5]) w.ledge(trim, x + span * s, floor + 1.08, 0.09, 2.24, 0.054, 0.094)
-}
 
 function apartments(b: Batch, lot: Building, parts: Part[], near: boolean, h: House) {
   const { p, id } = lot, { eave, peak, paint, door, cut, reach, garage: g, span, enamel, trim = ivory } = h

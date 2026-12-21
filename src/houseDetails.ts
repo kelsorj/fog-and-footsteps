@@ -234,3 +234,9 @@ export function palm(w: Wall, u: number, d: number, h: number, scale = 1) {
     }
   }
 }
+
+export function paneled(w: Wall, x: number, span: number, floor: number, trim: number, enamel = 0xe0dbcf) {
+  garage(w, x, floor, span, enamel, false)
+  for (let k = 0; k <= 4; k++) w.ledge(trim, x, floor + k * 0.55, span, 0.085, 0.054, 0.094)
+  for (const s of [-0.5, 0, 0.5]) w.ledge(trim, x + span * s, floor + 1.08, 0.09, 2.24, 0.054, 0.094)
+}
