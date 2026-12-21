@@ -1,7 +1,7 @@
 import { type Batch, type Building, Wall } from './geometry'
 import { hip, iron, ivory, panel, point, railing, shell, shrub, volume, windowPane, type Part } from './houseDetails'
 import { block, gate } from './surveyDetails'
-import { approach } from './escondido'
+import { approach, saddle } from './escondido'
 import { driveway } from './forestView'
 import { rowHouse, roomRoof, type Front } from './rowHouse'
 import { recordProfile } from './surveyLevels'
@@ -50,8 +50,39 @@ const homes = new Map<string, House>([
     paint: 0xc6b894, eave: 28.21, peak: 28.69, roof: 'flat', door: 5.86, garage: 2.01, cut: 2.71, reach: 7.83, enamel: 0xe2d8ba }],
 ])
 
+const north = new Map<string, House>([
+  ['0144669', { anchor: -8755.07, count: 4, edge: 1, outline: 'plain', project: 'left',
+    paint: 0xd0c6a5, eave: 30.61, peak: 31.99, roof: 'hip', door: 5.72, recess: 1.16, width: 2.23, garage: 2.08, cut: 2.54, reach: 5.68, enamel: 0xcdc5ad, balcony: iron }],
+  ['0138450', { anchor: -8756.61, count: 4, edge: 2, outline: 'plain', project: 'left',
+    paint: 0xd3d0c8, eave: 30.47, peak: 31.05, roof: 'flat', door: 5.76, garage: 2.03, cut: 1.94, reach: 4.84, enamel: 0xc8bcae, balcony: ivory }],
+  ['0145335', { anchor: -8757.4, count: 4, edge: 2, outline: 'plain', project: 'left',
+    paint: 0xc8a184, eave: 30.21, peak: 31.05, roof: 'flat', door: 5.82, garage: 2.25, cut: 1.65, reach: 5.83, enamel: 0xd2b792 }],
+  ['0141549', { anchor: -8756.79, count: 4, edge: 2, outline: 'plain', project: 'left',
+    paint: 0xe4dac0, eave: 29.96, peak: 30.4, roof: 'flat', door: 5.89, garage: 2.12, cut: 1.19, reach: 6.4, enamel: 0xe2cfad }],
+  ['0116060', { anchor: -8754.28, count: 4, edge: 2, outline: 'plain', project: 'left',
+    paint: 0xd5bd9f, eave: 29.93, peak: 30.37, roof: 'flat', door: 5.81, garage: 2.14, cut: 1.22, reach: 7.29, enamel: 0xd5c4ac }],
+  ['0082488', { anchor: -8752.1, count: 8, edge: 2, outline: 'plain', project: 'left',
+    paint: 0xb8846b, eave: 29.83, peak: 31.19, roof: 'hip', door: 5.88, garage: 2.07, cut: 1.81, reach: 7.36, enamel: 0x963e33 }],
+  ['0092344', { anchor: -8754.52, count: 4, edge: 2, outline: 'plain', project: 'left',
+    paint: 0x374160, eave: 29.47, peak: 30.88, roof: 'hip', door: 5.73, garage: 2.14, cut: 2.56, reach: 7.1, enamel: ivory, balcony: ivory }],
+  ['0133041', { anchor: -8758.58, count: 6, edge: 1, outline: 'plain', project: 'left',
+    paint: 0xd7d1cf, eave: 29.64, peak: 30.98, roof: 'gable', door: 5.61, recess: 1.03, width: 2.26, garage: 2.01, cut: 1.32, reach: 7.29, enamel: 0xc4bcae }],
+  ['0107487', { anchor: -8759.29, count: 8, edge: 1, outline: 'plain', project: 'right',
+    paint: 0xbae3a0, eave: 29.27, peak: 29.97, roof: 'flat', door: 5.66, garage: 2.05, cut: 2.58, reach: 7.46, enamel: 0xb8d497 }],
+  ['0107260', { anchor: -8759.5, count: 8, edge: 2, outline: 'plain', project: 'right',
+    paint: 0xd6bca3, eave: 29.13, peak: 30.03, roof: 'hip', door: 5.87, recess: 1.18, width: 1.69, garage: 2.08, cut: 1.71, reach: 7.62, enamel: 0xd3b97e, shutter: 0xe1c978 }],
+  ['0107921', { anchor: -8760.29, count: 8, edge: 2, outline: 'plain', project: 'right',
+    paint: 0x79867b, eave: 28.94, peak: 29.4, roof: 'flat', door: 5.91, garage: 2.13, cut: 1.73, reach: 7.82, enamel: 0x918f7f }],
+  ['0102801', { anchor: -8759.65, count: 8, edge: 2, outline: 'plain', project: 'right',
+    paint: 0xc27470, eave: 28.35, peak: 29.29, roof: 'hip', door: 5.75, recess: 0.97, garage: 2.09, cut: 1.96, reach: 7.68, enamel: 0xca7471, balcony: ivory }],
+  ['0108300', { anchor: -8761.81, count: 8, edge: 2, outline: 'plain', project: 'right',
+    paint: 0xd7b99a, eave: 28.47, peak: 28.86, roof: 'flat', door: 5.83, garage: 2.14, cut: 2.32, reach: 7.69, enamel: 0x7e3332 }],
+  ['0107714', { anchor: -8762.56, count: 8, edge: 2, outline: 'plain', project: 'right',
+    paint: 0xb8c9d0, eave: 28.36, peak: 29.19, roof: 'gable', door: 5.83, garage: 2.11, cut: 1.69, reach: 7.71, enamel: 0xc2cacc, shutter: 0x9eafb7 }],
+])
+
 export function fortyFirstSite(id: string) {
-  return homes.has(id) || id === '0027412'
+  return north.has(id) || id === '0088119' || homes.has(id) || id === '0027412'
 }
 
 function bungalow(b: Batch, lot: Building, parts: Part[], near: boolean) {
@@ -186,9 +217,168 @@ function frontage(w: Wall, left: Wall, right: Wall, id: string, h: House) {
   planting(w, id, door, reach)
 }
 
+// Wawona corner. The garage opens on the forward wall, the grille
+// is one step back and the upper room extends over the driveway.
+function wawona(b: Batch, lot: Building, parts: Part[], near: boolean) {
+  const p = lot.p, w = new Wall(b, ...p[4], ...p[5]), entrance = new Wall(b, ...p[6], ...p[7])
+  const white = 0xe0ded2, lower = 27.57, eave = 30.79
+  const base = [...p.slice(0, 5), point(w, 1.01, 0), point(w, 1.01, -0.66),
+    point(w, 3.89, -0.66), point(w, 3.89, 0), ...p.slice(5)]
+  shell(b, parts, base, lot.base - 0.91, lower, white)
+  const edge = point(w, 4.74, -1.16)
+  shell(b, parts, [...p.slice(0, 4), point(w, 0, 0.48), point(w, 4.74, 0.48), edge, ...p.slice(7)], lower, eave, white)
+  const room = panel(w, 0, 4.74, 0.48), small = new Wall(b, ...edge, ...p[7])
+  room.ledge(white, 2.37, eave, 5.49, 0.18, 0.91, 0.33)
+  if (!near) return
+  for (let i = 0; i < 16; i++) room.ledge(0xcccac1, 2.37, lower + i * 0.2, room.len, 0.029, 0.04)
+  windowPane(room, 2.15, 28.13, 3.64, 2.22, 3, 0, 0x877f73)
+  windowPane(small, 1.76, 28.03, 2.76, 1.87, 3, 0, 0x877f73)
+  const inset = panel(w, 0, w.len, -0.66), y = b.at(...point(inset, 2.45, 0))
+  inset.ledge(0x211f23, 2.45, y + 0.98, 2.88, 2.59, 0.058, 0.04)
+  inset.ledge(white, 2.45, y + 1.91, 2.87, 0.52, 0.081, 0.11)
+  for (const u of [1.87, 3.01]) inset.ledge(iron, u, y + 1.93, 0.48, 0.22, 0.067, 0.17)
+  for (let i = 0; i < 3; i++) for (let j = 0; j < 4; j++)
+    w.ledge((i + j) % 3 ? 0xb0a392 : 0x888881, 0.16 + i * 0.33, y + 0.35 * j, 0.32, 0.34, 0.07)
+  driveway(inset, 2.45, 3.03, 5.84, 0xb1aa9c, 2.95)
+  gate(entrance, 1.19, 2.25, iron, true)
+  driveway(entrance, 1.19, 1.19, 6.17, 0xa99a87, 2.28)
+  shrub(w, 4.64, 0.42, 1.02)
+  shrub(w, 5.18, 0.82, 1.76)
+}
+
+function frontHip(w: Wall, parts: Part[], h: House, tile: number, peak: number) {
+  hip(w, w.len, 3.09, h.eave, peak - h.eave, tile)
+  parts.push(volume(w, w.len / 2, -1.18, 1.12, 1.26, h.eave, peak))
+}
+
+function northFront(w: Wall, left: Wall, right: Wall, id: string, h: House) {
+  const { paint, door, garage, eave, reach, recess = 0, width = 1.36, shutter } = h
+  const dark = id === '0144669' || id === '0141549', burgundy = id === '0082488'
+  const blue = id === '0092344', pink = id === '0102801', sage = id === '0107921'
+  const tan = id === '0145335', wide = tan || blue || burgundy || id === '0141549' || id === '0138450'
+  const back = panel(w, 0, w.len, -recess), y = w.b.at(...point(back, door, 0))
+  const x = left.len / 2, u = right.len / 2, trim = dark ? 0x38343d : burgundy ? 0x732d28 : ivory
+  approach(w, garage, h.cut, reach, h.enamel, blue || id === '0141549' ? 2.32 : 2.64, !blue)
+  if (blue) {
+    const base = w.b.at(...point(w, garage, 0))
+    for (const side of [1, -1]) {
+      const mid = garage + side * 0.48
+      for (let j = -2; j <= 2; j++) w.ledge(0x2f2e37, mid + 0.16 * j,
+        base + 1.92 - 0.017 * j * j, 0.15, 0.21 - 0.032 * j * j, 0.051, 0.135)
+    }
+    left.ledge(ivory, left.len, eave, w.len, 0.16, 0.24, 0.059)
+  }
+  if (pink || tan || dark || sage || id === '0107714') {
+    const color = tan ? 0x4b2c2c : pink || sage ? ivory : 0x686f74
+    const y0 = w.b.at(...point(w, garage, 0))
+    for (let i = 0; i <= 5; i++) w.ledge(color, garage, y0 + i * 0.44, 2.64, 0.055, 0.04, 0.144)
+    for (const i of [-1, 1]) w.ledge(color, garage + i * 0.44, y0 + 1.1, 0.046, 2.21, 0.048, 0.14)
+  }
+  driveway(back, door, door, reach + recess - 0.39, pink ? 0xab6654 : 0xbfb5a8, wide ? 2.19 : 1.46)
+  if (recess) {
+    back.ledge(0x383337, door, y + 1.01, width, 2.61, 0.07, 0.04)
+    const pos = door - (width - 1.16) / 2
+    back.ledge(pink ? 0x6e3942 : 0x715443, pos, y + 1.06, 1.04, 2.2, 0.061, 0.09)
+    back.ledge(0xd2b66e, pos + 0.38, y + 0.96, 0.09, 0.11, 0.074, 0.14)
+    if (width > 2) windowPane(back, door + 0.57, y + 0.19, 0.92, 1.9, 2, 0.115)
+  } else {
+    const span = wide ? 2.14 : id === '0116060' ? 1.68 : 1.26
+    gate(w, door, span, iron, true)
+    if (wide || sage || id === '0116060') for (let i = 0; i < 6; i++) {
+      const a = door + (i - 2.5) * span / 6
+      if (burgundy || blue || sage) w.ledge(0x857975, door, y + 0.39 * i, span, 0.037, 0.052, 0.167)
+      else w.b.rod(0x938d87, w.pt(a - 0.16, y, 0.17), w.pt(a + 0.16, y + 2.26, 0.17), 0.046)
+    }
+  }
+  if (blue || tan || pink || ['0107714', '0107487', '0133041', '0108300'].includes(id)) {
+    if (recess) w.ledge(paint, door, (y + 2.35 + eave - 3.01) / 2, width + 0.035, eave - 3.01 - y - 2.35, 0.24, -0.096)
+    const half = (recess ? width : wide ? 2.14 : 1.26) / 2
+    for (const sign of [-1, 1]) for (let j = 0; j < 4; j++)
+      w.ledge(paint, door + sign * half * (1 - 0.102 * j), y + 2.04 + 0.088 * j,
+        0.08 + half * j * 0.215, 0.12, 0.25, recess ? -0.091 : 0.085)
+  }
+  const wideGlass = h.project === 'left'
+  windowPane(left, x, eave - 2.52, wideGlass ? 2.91 : 2.16, wideGlass ? 1.94 : 1.76, 3, 0, trim)
+  if (shutter) {
+    shutters(right, u, eave - 2.36, 1.33, shutter, id === '0107260')
+    if (id === '0107714') for (const s of [-1, 1]) for (let i = 0; i < 3; i++)
+      right.ledge(0xd3dbd7, u + s * 0.92, eave - 2.14 + 0.59 * i, 0.47, 0.26, 0.049, 0.15)
+  } else windowPane(right, u, eave - 2.33, wideGlass ? 2.07 : 1.39, 1.58, 2, 0, trim)
+  if (h.balcony || tan || burgundy) {
+    const room = pink || burgundy ? left : right
+    railing(room, room.len / 2, eave - 2.59, burgundy ? 2.95 : 2.51, tan ? 0.16 : 0.45, h.balcony || (tan ? 0x6c4136 : trim))
+    room.ledge(blue ? ivory : paint, room.len / 2, eave - 2.68, room.len, 0.139, 0.59, 0.22)
+  }
+  if (tan || id === '0138450' || blue || id === '0144669') {
+    const cap = tan ? 0x602c34 : id === '0144669' ? 0x6b8182 : ivory
+    if (tan || id === '0138450') {
+      left.ledge(cap, x, h.peak - 0.05, left.len + 0.13, 0.14, tan ? 0.26 : 0.97, 0.17)
+      if (tan) right.ledge(cap, u, eave + (h.peak - eave) * 0.47 - 0.04, right.len, 0.14, 0.23, 0.08)
+    } else {
+      for (const room of [left, right]) room.ledge(cap, room.len / 2, eave - 2.87, room.len, 0.21, 0.68, 0.23)
+    }
+  }
+  if (id === '0138450' || id === '0116060')
+    for (let j = 0; j < 16; j++) left.ledge(0xb6ac99, x, eave - j * 0.186, left.len, 0.02, 0.033)
+  if (sage) {
+    for (let j = -7; j <= 7; j++) right.ledge(0x5e6f61, u + j * 0.24, eave - 1.27, 0.019, 3.34, 0.055)
+    for (let j = -4; j <= 4; j++) right.ledge(ivory, u, eave - 1.55 + j * 0.16, 1.42, 0.027, 0.04, 0.12)
+  }
+  if (pink) {
+    for (const s of [1, -1]) {
+      driveway(w, garage + s * 1.69, h.cut + s * 1.69, reach - 0.08, 0x6f8042, 0.54)
+      for (let i = 0; i < 5; i++) right.ledge(ivory, u + s * 0.83, eave - 2.22 + i * 0.35, i % 2 ? 0.34 : 0.22, 0.32, 0.131, 0.08)
+    }
+  }
+  if (id === '0107260') {
+    shrub(w, 0.47, 0.86, 2.13)
+    shrub(w, 3.85, 1.24, 1.37)
+  }
+  if (['0144669', '0133041', '0116060', '0107714', '0092344', '0082488', '0102801'].includes(id)) {
+    const purple = id === '0133041'
+    for (const u of [0.45, 3.97]) {
+      w.ledge(0x9d503c, u, y + 0.08, 0.93, 0.28, 0.93, 0.6)
+      shrub(w, u, 0.61, purple ? 1.21 : 0.84)
+      if (purple || id === '0116060') for (let j = 0; j < 7; j++)
+        w.b.solid('crown', purple ? 0xb560a2 : 0xd05567, ...w.pt(u + 0.35 * Math.cos(j),
+          y + (purple ? 0.83 : 0.48) + j * 0.05, 0.88 + 0.22 * Math.sin(j)), 0.21, 0.17, 0.17)
+    }
+  }
+}
+
 export function fortyFirst(b: Batch, lot: Building, near: boolean) {
   const { id, p } = lot, parts: Part[] = []
-  if (id === '0027412' && p.length === 10 && p[0][0] === -8796.37) {
+  if (id === '0088119' && p.length === 10 && p[0][0] === -8750.3) {
+    wawona(b, lot, parts, near)
+  } else if (north.has(id)) {
+    const h = north.get(id)!
+    if (p.length !== h.count || p[0][0] !== h.anchor) return
+    const { wall, left, right } = rowHouse(b, lot, parts, h)
+    const tile = id === '0082488' || id === '0092344' || id === '0102801' ? 0x8c4f38 : 0x514c4b
+    if (id === '0144669' || id === '0092344') {
+      const wide = panel(wall, 0, wall.len, 0.54)
+      if (id === '0092344') saddle(wide, parts, h.eave, h.peak, 2.55, tile, h.paint, true)
+      else {
+        hip(wide, wide.len, 4.7, h.eave, h.peak - h.eave, tile)
+        parts.push(volume(wide, wide.len / 2, -1.52, 2.41, 1.6, h.eave, h.peak))
+      }
+    } else {
+      const projectsLeft = h.project === 'left'
+      const main = projectsLeft ? left : right, other = projectsLeft ? right : left
+      if (h.roof !== 'hip') roomRoof(main, parts, h, h.roof, tile)
+      else frontHip(main, parts, h, tile, h.peak)
+      if (h.roof === 'flat') roomRoof(other, parts, h, 'flat', tile, h.eave + (h.peak - h.eave) * 0.47)
+      else if (projectsLeft) saddle(other, parts, h.eave, h.eave + 0.83, 2.34, tile, h.paint, true)
+      else frontHip(other, parts, h, tile, h.peak - (h.roof === 'gable' ? 0.28 : 0.04))
+    }
+    if (id === '0107921') for (let j = 0; j < 5; j++)
+      block(right, parts, 0.26 + 0.823 * j, 0.42, 0, 0.41, h.peak, h.peak + 0.26, h.paint)
+    if (['0107260', '0102801', '0107714', '0107487'].includes(id)) {
+      block(wall, parts, 3.83, 0.61, -0.71, 0.85, h.eave, h.peak + 0.39, h.paint)
+      wall.ledge(0x6b6862, 3.83, h.peak + 0.41, 0.74, 0.086, 1, -1.12)
+    }
+    if (near) northFront(wall, left, right, id, h)
+  } else if (id === '0027412' && p.length === 10 && p[0][0] === -8796.37) {
     bungalow(b, lot, parts, near)
     garden(b, lot, parts, near)
   } else {
