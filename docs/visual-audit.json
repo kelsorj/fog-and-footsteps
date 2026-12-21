@@ -314490,6 +314490,172 @@
           "access": "Both approaches stop 0.33 m from their respective walls. The covered landing reaches 39.50 m and the route clears the return wall in both directions."
         }
       }
+    },
+    {
+      "id": "0040836",
+      "segment": "13756000",
+      "angle": 4,
+      "baseline": "79aca50a557e54c61df297e20009ba8ce5f79f96",
+      "source": "310f3f97ac98745ba8070f6f727db797d44daf5f598b27e6ab95600c02305a4b",
+      "date": "2016-09-13",
+      "photo": "44834f9e9a7b8be3a95f0e1023900f2fab55b6991d57558376ec448dde0b80c9",
+      "model": "8b1a86eef0d28f76243555bca9aaf7b23f95f2145f03f2e6b752c4932aea6a0c",
+      "yaw": -1.7259597,
+      "note": "An uninterrupted two-storey block has a single dark entry, repeated upper lights and no garage openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-corners",
+        "model": "203c1875328f1c1d74052bfcc8aac8a099dc9cb24983f7af131ea3833c2f69a8",
+        "note": "The white house now steps down to the right of a recessed porch. Two white garages face the paired driveway and shrubs frame the steps.",
+        "registration": {
+          "x": -8159.0,
+          "z": 5071.31,
+          "yaw": -1.7259597,
+          "recordedX": -8158.17,
+          "recordedZ": 5066.05,
+          "source": "310f3f97ac98745ba8070f6f727db797d44daf5f598b27e6ab95600c02305a4b"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "203c1875328f1c1d74052bfcc8aac8a099dc9cb24983f7af131ea3833c2f69a8",
+          "use": "Residential DAGid_136970_20261208 agrees with the single entrance and two private garages under the left bedroom wing.",
+          "roof": "A taller left block with shallow roof drops to a lower brown hip over the right rooms, with a small chimney above.",
+          "doors": "Two white doors occupy the left side and an inset landing with steps and black rails sits directly to their right.",
+          "windows": "Two separated high lights face the street over the garages. Two lower windows and a wider horizontal light follow the right wing.",
+          "access": "Both garage walks stopped at 0.33 m. The steps rose to 40.68 m with a clear approach and return."
+        }
+      }
+    },
+    {
+      "id": "0044780",
+      "segment": "13756000",
+      "angle": 4,
+      "baseline": "79aca50a557e54c61df297e20009ba8ce5f79f96",
+      "source": "5064e1269dffbe920f440ec06ccc62c43e1e80ada61bb626fac45b9cf7a058bc",
+      "date": "2016-09-13",
+      "photo": "abee56010eba93dc7ac93d60209022963c1af35431a1b61c2e27366c8cf86ad9",
+      "model": "9e7bd457c450d3e132f2fadd36408f679cfdc6da20b0f3b4b0082c04b26c46d8",
+      "yaw": 1.0403337,
+      "note": "The green block has two dark entrances and continuous windows where two garage doors, a side stair and a lattice return belong.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-corners",
+        "model": "f51acf4d1805478e2352cad8004acf5c711d332399895b25945aa3b3041ee95f",
+        "note": "The sage double garage now has shuttered lights and a lattice screen on its right. A lower window bay, sheltered stair and clipped trees extend left.",
+        "registration": {
+          "x": -8172.59,
+          "z": 5071.38,
+          "yaw": 1.0403337,
+          "recordedX": -8171.89,
+          "recordedZ": 5067.44,
+          "source": "5064e1269dffbe920f440ec06ccc62c43e1e80ada61bb626fac45b9cf7a058bc"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "f51acf4d1805478e2352cad8004acf5c711d332399895b25945aa3b3041ee95f",
+          "use": "Residential DAGid_130674_20261208 matches the adjoining pair of private garage doors and single sheltered entry shown head on and across the road.",
+          "roof": "A straight high parapet caps the two-storey right section with a pitched roof dropping to the left at the porch.",
+          "doors": "Two framed green garage leaves flank a center post. Left of the pair, steps lead under clipped corners to the door.",
+          "windows": "The taller face has a wide shuttered left window and narrower right light. Two groups flank the middle of the projecting lower bay.",
+          "access": "The door landing reached 40.86 m. The garage pair and lattice each stopped the walker at 0.33 m. All four routes reversed cleanly."
+        }
+      }
+    },
+    {
+      "id": "0063084",
+      "segment": "13757000",
+      "angle": 4,
+      "baseline": "79aca50a557e54c61df297e20009ba8ce5f79f96",
+      "source": "5bd6cba07a458bd53064e2979ad5d41211c8a241799588b496e1613c5f8ad038",
+      "date": "2016-09-13",
+      "photo": "d7c12cc9983bb5d6442eae1762d33a3b0dc615420c5ab3fef3d51bf826bc0064",
+      "model": "528ce1cbf4d772bc00db9dc519efb35724cdaa824c9e86fa0c97ace724e32fc4",
+      "yaw": -0.9806214,
+      "note": "A dark flat building with a corner door replaces the tall red stair, shuttered bay and white garage on the side street.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-corners",
+        "model": "34bb5030fde236daa51ee33c89b24c2a41b7a9bb341a3a6127fd9ba0a2a6a7e5",
+        "note": "The left entry now climbs above the corner. A divided window turns the corner beside shutters, with the broad garage and pickets farther right.",
+        "registration": {
+          "x": -8223.41,
+          "z": 5083.49,
+          "yaw": -0.9806214,
+          "recordedX": -8221.8,
+          "recordedZ": 5076.77,
+          "source": "5bd6cba07a458bd53064e2979ad5d41211c8a241799588b496e1613c5f8ad038"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "34bb5030fde236daa51ee33c89b24c2a41b7a9bb341a3a6127fd9ba0a2a6a7e5",
+          "use": "Residential DAGid_136972_20261208 agrees with a single raised porch and a wide private garage on the return.",
+          "roof": "Intersecting hip roofs over the corner lead to the higher two-level garage section, confirmed by a closer side view.",
+          "doors": "Red stairs face diagonally under the left canopy. A single double-width light door with upper glazing faces the side street.",
+          "windows": "A tall shuttered window and side pane flank the projecting corner. Paired lights and a narrow outer window follow it over the drive.",
+          "access": "The stair climbed to 40.20 m. The garage stopped at 0.33 m and the side fence at 0.39 m, all with clear returns."
+        }
+      }
+    },
+    {
+      "id": "0094779",
+      "segment": "13757000",
+      "angle": 4,
+      "baseline": "79aca50a557e54c61df297e20009ba8ce5f79f96",
+      "source": "b6dc75bdf3bc76ba024270173ebef36e15a68d285b2433b16d2ce78284ccd0be",
+      "date": "2016-09-13",
+      "photo": "4d12e374ea57882b941e77885d15575712fcb769b32f2368f482ad520eeafebb",
+      "model": "64ce43d4a5e2a3e1d76f85dec226138e370c42df5f17fec499c1b6d5f3df681c",
+      "yaw": 0.0987733,
+      "note": "Two small entrances and a regular brown window grid conceal the centered garage, covered stair and fenced side garden.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-corners",
+        "model": "c5e1c5debdd8dd453649213478df9cd0ffe31b9bfced43740c3571a59faf82f5",
+        "note": "The blue-grey home now faces 35th with a central door under the balcony, a stair on the right and a garden arbor facing Yorba.",
+        "registration": {
+          "x": -8229.17,
+          "z": 5092.37,
+          "yaw": 0.0987733,
+          "recordedX": -8229.13,
+          "recordedZ": 5087.73,
+          "source": "b6dc75bdf3bc76ba024270173ebef36e15a68d285b2433b16d2ce78284ccd0be"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "c5e1c5debdd8dd453649213478df9cd0ffe31b9bfced43740c3571a59faf82f5",
+          "use": "Residential DAGid_137539_20261208 matches the corner house with a single private garage, upstairs landing and enclosed side garden.",
+          "roof": "A dark hip rises above two floors behind raised and banded side piers. A narrow canopy covers the side approach.",
+          "doors": "The square garage door sits in the middle of the facade. An angle past the tree shows steps rising in the narrow recess on the right.",
+          "windows": "Three tall upper lights share a projecting sill, iron railing and shallow canopy. Banded piers frame the group.",
+          "access": "A 2.93 m climb reached the landing at 40.01 m. The drive and side fence stopped at 0.33 and 0.39 m. Walks cleared the bend in both directions."
+        }
+      }
+    },
+    {
+      "id": "0037532",
+      "segment": "2194000",
+      "angle": 4,
+      "baseline": "79aca50a557e54c61df297e20009ba8ce5f79f96",
+      "source": "9653c03a123b9fbd55161a209a8604ae0e8f79214913dc97f3cbf203f0b6aa96",
+      "date": "2016-09-13",
+      "photo": "800e1ae8023c642a7524c31a0a11ec6fc9e7929ad29f33c6c3284b8857fd8eee",
+      "model": "3d3212fcc04fea85754292d397ec9616aba3d9278c50e3dad8d3f51d2c3e41d5",
+      "yaw": 1.1358818,
+      "note": "A brown grid and paired doors replace a pale single-storey house with a low garage behind white pickets.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "yorba-corners",
+        "model": "ef472aee2d379137f93bca1affd24abeeb05304fdae7c8d62d4dd628f696d92f",
+        "note": "The house now faces Yorba with a gabled bay, divided lights, shorter hip over the right garage and stepped white fence. The rail and landing are visible from another angle but the pedestrian door remains concealed.",
+        "registration": {
+          "x": -8204.03,
+          "z": 5075.03,
+          "yaw": 1.1358818,
+          "recordedX": -8210.87,
+          "recordedZ": 5074.13,
+          "source": "9653c03a123b9fbd55161a209a8604ae0e8f79214913dc97f3cbf203f0b6aa96"
+        }
+      }
     }
   ]
 }

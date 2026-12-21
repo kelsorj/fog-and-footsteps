@@ -31,9 +31,10 @@ const routes = new Map([
   ['0029843', [[7, 1.28], [5, 0.8, 0, 39.49]]],
 ])
 
-test('Yorba garage setbacks, fence stops and covered entry flights at both distances', async t => {
+async function check(t, routes, module, name) {
   const { server, Batch, contains, Wall, terrain, measuredRoof, point } = await setup(t)
-  const { yorba, yorbaSite } = await server.ssrLoadModule('/src/yorba.ts')
+  const homes = await server.ssrLoadModule('/src/' + module + '.ts')
+  const yorba = homes[name], yorbaSite = homes[name + 'Site']
   const lots = read('-33_20').b.filter(lot => yorbaSite(lot.id))
   assert.deepEqual(new Set(lots.map(lot => lot.id)), new Set(routes.keys()))
   for (const raw of lots) {
@@ -68,4 +69,18 @@ test('Yorba garage setbacks, fence stops and covered entry flights at both dista
     }
     assert.deepEqual(profiles[0], profiles[1], id)
   }
-})
+}
+
+test('Yorba garage setbacks, fence stops and covered entry flights at both distances', t =>
+  check(t, routes, 'yorba', 'yorba'))
+
+const corners = new Map([
+  ['0040836', [[3, 1.57], [3, 4.68], [3, 8.2, -1.23, 40.67]]],
+  ['0044780', [[1, 14.88], [1, 17.79], [1, 10.49, -1.23, 40.85]]],
+  ['0063084', [[3, 1.48, 0, 40.19], [9, 2.51], [9, 7.04, 0.56]]],
+  ['0094779', [[3, 1.92], [6, 0.63, 0, 40], [1, 9.17, 4.62]]],
+  ['0037532', [[3, 0.72, 0, 39.45], [9, 2.43]]],
+])
+
+test('Separate Yorba and 35th Avenue entrances across the corner and easement sites', t =>
+  check(t, corners, 'yorbaCorners', 'yorbaCorner'))
