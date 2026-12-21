@@ -20,7 +20,7 @@ async function setup(t) {
   return { server, Batch, contains, Wall, terrain, measuredRoof, point }
 }
 
-// [source edge, distance along it, offset toward the sidewalk, landing elevation]
+// [source edge, distance along it, offset toward the sidewalk, landing elevation, end vertex, stop height]
 const routes = new Map([
   ['0027381', [[3, 2.31], [3, 5.45, -1.48, 39.24], [3, 8.15, 5.14]]],
   ['0020967', [[3, 1.91]]],
@@ -48,12 +48,12 @@ async function check(t, routes, module, name, tile = '-33_20') {
       profiles.push(parts)
       assert.equal(Math.max(...parts.map(part => part.top)), lot.top, id)
       const solid = (pt, h) => parts.some(part => part.base < h && part.top > h && contains(part.p, ...pt))
-      for (const [e, u, d = 0, floor, end] of routes.get(id)) {
+      for (const [e, u, d = 0, floor, end, height = 0.65] of routes.get(id)) {
         const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
         const y = floor ?? terrain.at(...point(w, u, d))
         const stop = point(w, u, d - 0.041)
         const key = id + ' at ' + u
-        assert.ok(solid(stop, y + 0.65) && measuredRoof(lot, ...stop) > y + 0.65, key + ' stop')
+        assert.ok(solid(stop, y + height) && measuredRoof(lot, ...stop) > y + height, key + ' stop')
         for (const dx of [-0.32, 0, 0.32]) {
           for (let v = 0.08; v <= 4.6; v += 0.16) {
             const at = point(w, u + dx, d + v)
@@ -382,3 +382,27 @@ const eastTaraval = new Map([
 
 test('East side of 41st at Taraval has 20 homes, three garages and the corner storefronts at both distances', t =>
   check(t, eastTaraval, 'taravalEast', 'taravalEast', ['-35_16']))
+
+const westTaraval = new Map([
+  ['0047281', [[0, 2.68], [0, 6.39, -0.65]]],
+  ['0037755', [[0, 2.83], [0, 6.46, -0.81]]],
+  ['0058157', [[2, 2.88], [2, 6.43, -0.97]]],
+  ['0041961', [[0, 2.79], [0, 6.24, -1.22]]],
+  ['0066699', [[2, 3.11], [2, 6.51, -0.35]]],
+  ['0053212', [[2, 3.17], [2, 6.42, -0.86]]],
+  ['0050025', [[2, 3.17], [2, 6.64, -1.08]]],
+  ['0047853', [[2, 3.0], [2, 6.32, -1.3]]],
+  ['0050687', [[2, 3.08], [2, 6.28, -0.51]]],
+  ['0032418', [[4, 3.05], [4, 6.23, -0.26]]],
+  ['0130894', [[2, 2.21], [2, 5.71], [2, 7.14, 5.25]]],
+  ['0127720', [[2, 2.35], [2, 5.94], [2, 0.51, 2.245, null, null, 0.19], [2, 4.27, 2.245, null, null, 0.19]]],
+  ['0015633', [[9, 5.05], [9, 9.35]]],
+  // The shared fence stops below cover the three structures behind it.
+  ['0168254', []],
+  ['0173621', []],
+  ['0129351', []],
+  ['0053303', [[0, 3.64, 4.136], [0, 14.25, 4.4], [0, 28.57, 4.75], [0, -11.97, 3.75]]],
+])
+
+test('West side of 41st at Taraval has 12 homes, apartments and school fence stops at both distances', t =>
+  check(t, westTaraval, 'taravalWest', 'taravalWest', ['-35_16']))

@@ -165,6 +165,7 @@ import type { Walker } from './physics'
 import type { Network } from './traffic/service'
 import { sylvanDrives, sylvanEnd } from './sylvanEnds'
 import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
+import { taravalWest } from './taravalWest'
 import { taravalEast } from './taravalEast'
 import { ulloaEast } from './ulloaEast'
 import { ulloaWest, ulloaWestSite } from './ulloaWest'
@@ -709,6 +710,7 @@ function architecture(
         southernFronts(batch, item, near, entry.owned) ??
         (vicenteEastSite(id) ? vicenteEast(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        taravalWest(batch, item, near) ??
         taravalEast(batch, item, near) ??
         ulloaEast(batch, item, near) ??
         (ulloaWestSite(id) ? ulloaWest(batch, item, near,
@@ -1828,6 +1830,13 @@ export class CityWorld {
       const limits = canopyLimits(this.planting.young?.[key]) ?? new Map<string, number>()
       // The young curb tree beside the church reaches the lower lancet window.
       if (key === '-8_18') limits.set('-1982.2,4631.9', 0.49)
+      // The young trees in the school block reach the first window row.
+      if (key === '-35_16') {
+        limits.set('-8706.1,4120.3', 0.55)
+        limits.set('-8706.9,4128.2', 0.52)
+        limits.set('-8707.8,4135.2', 0.55)
+        limits.set('-8708.7,4143.2', 0.44)
+      }
       urbanTrees(
         b,
         data.t.filter(([a, d]) => plazaHeight(a, d) === undefined),
