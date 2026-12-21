@@ -348931,6 +348931,494 @@
           "source": "72457a9e9e9b06493477d36725654fa647e4b8f34edd6baabab4747c2d3250a4"
         }
       }
+    },
+    {
+      "id": "0001621",
+      "segment": "11633000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "a52455e6d4e863bfbb38be599a7cc68a2ff7238c529d41fadf3b027dd19b87b4",
+      "date": "2016-09-13",
+      "photo": "b52cfbcdd56d73bdeb5df8a050429f191e0c10e7a8c70ed493c55d3425e87450",
+      "model": "43cf72b9ae025b37fa7e143634d85c4f644b7084cbd322ea9c3965bdb229dc56",
+      "yaw": -0.3280876,
+      "note": "The low school wing read as a two-storey apartment behind oversized trees.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "6886b3c33a85b8e3c3d7ac9f11c63ccee4fb0a156ebfbdda8436a2170ffc0523",
+        "note": "Rechecked four groups of high red-framed windows, gray lower panels, projecting eave and the short end wall. Walked the service drive beside it. Santiago entrance is only partly visible.",
+        "registration": {
+          "x": -8789.68,
+          "z": 4052.4,
+          "yaw": -0.3280876,
+          "recordedX": -8786.27,
+          "recordedZ": 4046.17,
+          "source": "a52455e6d4e863bfbb38be599a7cc68a2ff7238c529d41fadf3b027dd19b87b4",
+          "photoYaw": -0.5380876
+        }
+      }
+    },
+    {
+      "id": "0055322",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "8a95b4d075f4d1d12e1ce481fd2e99a3bcff978f94de1483d4217b298ebff39d",
+      "date": "2016-09-13",
+      "photo": "c2a690f2bc9b930e39b7558b0bc1006e07e31b5bab945f81849ba17c956105ec",
+      "model": "0cd4c498a547404cdf5fc2cd34070d1ca232a07f4940c3c443c43042ef335d3c",
+      "yaw": 0.0384283,
+      "note": "The yard had a clear view to a generic building where the photo shows a long wooden screen.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "faf2c6811d3a398044642b945fe561dec76ed46336034e1aad7c3ba07ed84592",
+        "note": "Checked the screen from the street and walked up to its face. The building behind it is obscured and only its measured envelope is represented.",
+        "registration": {
+          "x": -8794.66,
+          "z": 4082.62,
+          "yaw": 0.0384283,
+          "recordedX": -8790.1,
+          "recordedZ": 4075.98,
+          "source": "8a95b4d075f4d1d12e1ce481fd2e99a3bcff978f94de1483d4217b298ebff39d"
+        }
+      }
+    },
+    {
+      "id": "0015526",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "3487726bbd759c96f76702c24db703c3a61577aa2041e0d6fc325b2e168796ef",
+      "date": "2016-09-13",
+      "photo": "ada79af9c98861541cbabc6ecdabee40e809137b6a689058c66071b782ca4c28",
+      "model": "df44ccb2c2b652e5a66b1cfbeb96aa2a796b422b1ee370cae39c4873c37f6a3a",
+      "yaw": 0.3059075,
+      "note": "An unfenced two-storey grid occupied the south end of the schoolyard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "353bd6006f1d0c6349c5b68595cb03c1dd8c45fdd0844a00e44a4a760d86e7fc",
+        "note": "Rechecked the low tan annex, pitched shed, fence and bushes and walked to the fence. Trees and parked vehicles mask the inner doorway.",
+        "registration": {
+          "x": -8796.03,
+          "z": 4091.89,
+          "yaw": 0.3059075,
+          "recordedX": -8790.01,
+          "recordedZ": 4087.91,
+          "source": "3487726bbd759c96f76702c24db703c3a61577aa2041e0d6fc325b2e168796ef"
+        }
+      }
+    },
+    {
+      "id": "0049145",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "6d4887479d9546a4a7b192a00daf95cb7e0208cdfe6195cff5f14c1924315347",
+      "date": "2016-09-13",
+      "photo": "db11d3277f33a4f1d80faa10d60c890a696e86d11a5be2b0fce6f72f3c111958",
+      "model": "8d5ac8d0f7ec3d40654fedfa2c47f78e41b21e23fc5ddd4cacc552adabd9e2e8",
+      "yaw": 0.1198102,
+      "note": "An apartment grid with a ground-floor window stood in place of the first wide garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "9c89938f35decec492257ac0663ad4692acde5acaef90fb47ea765845ab74bfe",
+        "note": "Checked the peach uprights, brick edge, glazed garage and left inset gate. Passing car masks most of the apron.",
+        "registration": {
+          "x": -8795.59,
+          "z": 4105.35,
+          "yaw": 0.1198102,
+          "recordedX": -8791.82,
+          "recordedZ": 4098.82,
+          "source": "6d4887479d9546a4a7b192a00daf95cb7e0208cdfe6195cff5f14c1924315347"
+        }
+      }
+    },
+    {
+      "id": "0053775",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "65a455765d73353fd747399632adebd11403ae4471c0ed0c85788a752de535aa",
+      "date": "2016-09-13",
+      "photo": "9b9f4347aa1cbef9a6f6e062ac0e5dda5d7d6ead7705d6b65a50fdb7af610bc8",
+      "model": "ab2ddebdacb546b1295fd3558888ddc3351d5e43259500b1cb9b86c6fcfdeba7",
+      "yaw": -0.0920602,
+      "note": "The dark slab lacked the two roof caps, balcony rails and deep red brick opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "043bc09319390fe92365d351847662cfe5f44b18a9a03a9e4f212ae0358f4347",
+        "note": "Rechecked both caps and their short valley above a single continuous lower floor. White car blocks the right portion of the drive.",
+        "registration": {
+          "x": -8797.0,
+          "z": 4116.01,
+          "yaw": -0.0920602,
+          "recordedX": -8793.12,
+          "recordedZ": 4109.06,
+          "source": "65a455765d73353fd747399632adebd11403ae4471c0ed0c85788a752de535aa"
+        }
+      }
+    },
+    {
+      "id": "0046240",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "65a455765d73353fd747399632adebd11403ae4471c0ed0c85788a752de535aa",
+      "date": "2016-09-13",
+      "photo": "9b4829018a91bc7b11fe430e3ebd0852db297bde94de04a195979a8b9a366148",
+      "model": "1ba1ad61f08773bb4233abb2ce9f6a25b881190e9fff0a8f25af6fe780fff891",
+      "yaw": 0.4069597,
+      "note": "The generic brown upper floor omitted the recessed yellow panels, narrow windows and wide garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "e1519b730ea2e40b373e051b8674de128323890985c1fd6ed278f1ef15e4de1f",
+        "note": "Rechecked both narrow panes and the wider divided window. Flattened the backing behind the three panels so the long right inset is visible.",
+        "registration": {
+          "x": -8797.0,
+          "z": 4116.01,
+          "yaw": 0.4069597,
+          "recordedX": -8793.12,
+          "recordedZ": 4109.06,
+          "source": "65a455765d73353fd747399632adebd11403ae4471c0ed0c85788a752de535aa"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "e1519b730ea2e40b373e051b8674de128323890985c1fd6ed278f1ef15e4de1f",
+          "use": "Residential DAGid_132022_20261208 is the single ochre home between twin caps and the cream double garage.",
+          "roof": "Two floors under a rectangular flat cap with three lighter framed insets along the parapet at 42.63 m.",
+          "doors": "A narrow black gate recessed on the left and a pale double garage divided by gold strips with a dark glass band.",
+          "windows": "Two separate slim dark windows at the left and a wide four-part grouping over the right side of the drive.",
+          "access": "The narrow walk beside the gold brick pier and the wide driveway are both clear. Reached the gate and garage from the sidewalk and walked back."
+        }
+      }
+    },
+    {
+      "id": "0054677",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "c2691d0986faa26ff41859cd7676ea94f0703a4df42d6057bd2f7fd33279d997",
+      "date": "2016-09-13",
+      "photo": "46ece156c0d4d567ab63852f44b270ef79cc240e74d863bc1cbf0e02127e903d",
+      "model": "1849d689d1efde1cd99b8c2b8ca03fe0d6e0b0bf2f2d92e2dcc1e6b5cb2d76b8",
+      "yaw": 0.209317,
+      "note": "The old model repeated the same two small windows over a garage and a contrasting red doorway on the wrong side.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "5cd872e0d6cea5cddbec2164b975b89f4cfb83bfdfa7259d8f311b9f21bf20bc",
+        "note": "Rechecked the dark roof, white panes, thin central trim and wide brown garage beside the mauve peak.",
+        "registration": {
+          "x": -8797.95,
+          "z": 4127.09,
+          "yaw": 0.209317,
+          "recordedX": -8794.02,
+          "recordedZ": 4119.25,
+          "source": "c2691d0986faa26ff41859cd7676ea94f0703a4df42d6057bd2f7fd33279d997"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "5cd872e0d6cea5cddbec2164b975b89f4cfb83bfdfa7259d8f311b9f21bf20bc",
+          "use": "Residential DAGid_132021_20261208 has one gate and a double garage under the paired cream rooms.",
+          "roof": "Two floors and a straight transverse slope in dark brown with eave at 40.76 m and ridge at 42.91 m.",
+          "doors": "The black gate sits 0.9 m behind the left piers. The broad dark garage is divided into panels by a light grid.",
+          "windows": "Two white-framed groups of three with a low horizontal division and a narrow darker strip between the rooms.",
+          "access": "Walked from the sidewalk past the shrub to the left gate and up the wide right apron. Returned over both paths."
+        }
+      }
+    },
+    {
+      "id": "0044217",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "af144ce75188109ed44430023e165cc0ec97e775dd626f5f72b60e44b7f55772",
+      "date": "2016-09-13",
+      "photo": "27a764618b60aa7f6b25175c6f2dfeca9778616ce96291c804f36adeb5151aa1",
+      "model": "8f741db81adcfa92de4b625600fe1194ac0402df20473807c66744dcb168fe76",
+      "yaw": -0.0460633,
+      "note": "The flat continuous row lost the mauve gable, rails and vertical garage inserts.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "7d915bc491778e47f7b988824c032f66a5268094c8a3914a83a0eb5c254025cb",
+        "note": "Rechecked the peak over both rooms, two dark rails, four upright panels and narrow raised planting bed.",
+        "registration": {
+          "x": -8799.21,
+          "z": 4138.41,
+          "yaw": -0.0460633,
+          "recordedX": -8794.51,
+          "recordedZ": 4129.76,
+          "source": "af144ce75188109ed44430023e165cc0ec97e775dd626f5f72b60e44b7f55772"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "7d915bc491778e47f7b988824c032f66a5268094c8a3914a83a0eb5c254025cb",
+          "use": "Residential DAGid_132020_20261208 is a single gabled home with its own entry between two transverse rooflines.",
+          "roof": "One broad forward gable rises from 40.32 m to 42.2 m above two floors and spans both windows.",
+          "doors": "The dark left entry is behind a stone pier. The maroon garage has four separate pale-edged vertical panels.",
+          "windows": "Two equal light-trimmed groups beneath the peak with separate short iron balconies across their lower edges.",
+          "access": "Walked along the entry side and the drive side of the stone planter. Both routes reach their doors and return. The end of the bed stops a third walk."
+        }
+      }
+    },
+    {
+      "id": "0049693",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "5e3cb49ce508d9ed15ee649ac3ae0caa45f3eb46645503f5b6b445d9106f666b",
+      "date": "2016-09-13",
+      "photo": "0b054a5d41f84d504bb583346a08620e2f0154b4cfcd24dd0fa3977eae9b2198",
+      "model": "d50038a1c2ecd64e0a456aff9bed0b0cf2839fae6a28b252df0506567989a821",
+      "yaw": -0.2895367,
+      "note": "A generic wall ignored the twin caps and yellow rooms above a single garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "d56f2f0f0264874029ec675c6cec2b5389e638b786cb32bed507fba027677bf2",
+        "note": "Compared the two pale roof caps, rails, hedge and garage grid. A dark sedan covers the left part of the garage.",
+        "registration": {
+          "x": -8800.12,
+          "z": 4149.56,
+          "yaw": -0.2895367,
+          "recordedX": -8794.36,
+          "recordedZ": 4140.54,
+          "source": "5e3cb49ce508d9ed15ee649ac3ae0caa45f3eb46645503f5b6b445d9106f666b"
+        }
+      }
+    },
+    {
+      "id": "0047177",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "5e3cb49ce508d9ed15ee649ac3ae0caa45f3eb46645503f5b6b445d9106f666b",
+      "date": "2016-09-13",
+      "photo": "4e385e7680a519bc457b44492618f9e7d616c313269223926fb38b24732913ac",
+      "model": "371104e1a8db7d2e285fa5713a8d53bb8b176a30e3b3fb9b6a7272bcab9d7cc3",
+      "yaw": 0.2334127,
+      "note": "Two small grid windows replaced the pale front gable and broad white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "1ba80ff68c43211d1d693a92878e7145a018f2099dd66f976a72e1448225d0e4",
+        "note": "Checked roof, lower opening, hedge and left gate beneath the tree. Canopy covers most of the upstairs glass.",
+        "registration": {
+          "x": -8800.12,
+          "z": 4149.56,
+          "yaw": 0.2334127,
+          "recordedX": -8794.36,
+          "recordedZ": 4140.54,
+          "source": "5e3cb49ce508d9ed15ee649ac3ae0caa45f3eb46645503f5b6b445d9106f666b"
+        }
+      }
+    },
+    {
+      "id": "0048954",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "9a8f4922e57f3ed3ef7d73307ecc1f933dbffbcd2deb98984bc17da0f18007a0",
+      "date": "2016-09-13",
+      "photo": "a9a396680911351b61eae91fde10eed80d3d2f7c4d1f50bb84679768f2765444",
+      "model": "f8b09da6162849e9c70705276ce63036a676b73461968156b306b08e05d7826b",
+      "yaw": 0.2470692,
+      "note": "The pink front and textured center strip were missing from the brown grid.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "168e6be53c5f54a61c886ba4d09af727fe685f673ac2824d37e8934574783c57",
+        "note": "Checked the long light cap, central divider and pink garage. Two cars and a tree block the lower front.",
+        "registration": {
+          "x": -8800.06,
+          "z": 4156.61,
+          "yaw": 0.2470692,
+          "recordedX": -8794.17,
+          "recordedZ": 4151.63,
+          "source": "9a8f4922e57f3ed3ef7d73307ecc1f933dbffbcd2deb98984bc17da0f18007a0"
+        }
+      }
+    },
+    {
+      "id": "0053636",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "4d673be865482344e96433d7968064f8d96e0c66971c396e2e0df5ba6e7b1166",
+      "date": "2016-09-13",
+      "photo": "c7c99d7ee487b2335d816f18400c5e6cd7b63b24c1e8eb7402704dab2c97d21e",
+      "model": "d23a05e8cd431ff1bdb089315763601916d6a27a86d02eb3ba059fc262f15f5f",
+      "yaw": 0.0239839,
+      "note": "The red-and-white trim, dark red roof and double garage were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "b223df0409aebf4f6c6562ebde776f6b2a6bb39dd7f38c35aa65d582e420d0c2",
+        "note": "Rechecked the full width of the red rooms, white verticals and garage lights. SUV and planting obscure the left entry.",
+        "registration": {
+          "x": -8800.95,
+          "z": 4167.44,
+          "yaw": 0.0239839,
+          "recordedX": -8796.08,
+          "recordedZ": 4161.84,
+          "source": "4d673be865482344e96433d7968064f8d96e0c66971c396e2e0df5ba6e7b1166"
+        }
+      }
+    },
+    {
+      "id": "0047557",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "4d673be865482344e96433d7968064f8d96e0c66971c396e2e0df5ba6e7b1166",
+      "date": "2016-09-13",
+      "photo": "7d75320baca983b2b8dde668936f700e0b5c872aade21c2db01a1bd5158bb2d8",
+      "model": "816d685fa5bee625fc6ca5e30c6e1635a539a1932538a318f08bc37d623bb111",
+      "yaw": 0.5531932,
+      "note": "The light box and untrimmed garage missed the red brick surround and dark upper room borders.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "ba55609f3c242f5490fc5afa515abfa326967fe98089511eabbdea86f52fa666",
+        "note": "Rechecked four small lights high on the wide door and lowered the shrub by the gate. The white window frames now sit above the brick band.",
+        "registration": {
+          "x": -8800.95,
+          "z": 4167.44,
+          "yaw": 0.5531932,
+          "recordedX": -8796.08,
+          "recordedZ": 4161.84,
+          "source": "4d673be865482344e96433d7968064f8d96e0c66971c396e2e0df5ba6e7b1166"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "ba55609f3c242f5490fc5afa515abfa326967fe98089511eabbdea86f52fa666",
+          "use": "Residential DAGid_132015_20261208 is the last double garage before the taller peach house and has a private grilled entry.",
+          "roof": "The low gray transverse slope over two rooms runs from the 38 m eave to 39.69 m.",
+          "doors": "Narrow dark gate under the red brick frame to the left of a light garage with four high panes.",
+          "windows": "Two white-trimmed window groups with low rails between chocolate vertical bands on a brown upper wall.",
+          "access": "Walked in and back to both openings. A separate pass stopped at the low brick strip between the recessed gate and the garage."
+        }
+      }
+    },
+    {
+      "id": "0115497",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "4a2673ee2934a7c781517587ccc7cca785c0f5be3a787c474e20f46bc1cec0ea",
+      "date": "2016-09-13",
+      "photo": "d78c99af996138c8ea63cb67c89ff43472de70d086be114666d18a81ebb27fe6",
+      "model": "1448f49902d63fb60b4f4ad4af2515bfc0345403d33827fe2130de8f95d7118e",
+      "yaw": -0.3216942,
+      "note": "The tall apartment grid was flush to the street with no open balcony or drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "1b55e3e3b85ae5c53ed0ae038deb5f45c377b4aa88e8524d7f8b9afbb9ee3fcd",
+        "note": "Rechecked the recessed upper room, balcony rail, partial porch wall and red plank door. The photograph clips the top floor.",
+        "registration": {
+          "x": -8803.7,
+          "z": 4186.22,
+          "yaw": -0.3216942,
+          "recordedX": -8798.95,
+          "recordedZ": 4179.68,
+          "source": "4a2673ee2934a7c781517587ccc7cca785c0f5be3a787c474e20f46bc1cec0ea"
+        }
+      }
+    },
+    {
+      "id": "0133252",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "06a12e12ae8097114fc0f14ae11a8091b7040bc4038034907ca1e8797bf33f4b",
+      "date": "2016-09-13",
+      "photo": "6aedec56d2e7ee5a34cf74730f81e85616a4539cef9090f5b9617d94fda5c240",
+      "model": "78f5645f7168a78416ca79fd6fb8868c4cc16fb61f660071744590d4c124d873",
+      "yaw": -0.2989785,
+      "note": "The brown slab had no hip, siding or pedestrian door beside a garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "4d403d1e3e7fb519810820d7451218d052e06e932380fb439487509676be7ac3",
+        "note": "Compared the sage projection, low roof, single paneled drive and white door between small plants. The light door and gray panel grid are clear.",
+        "registration": {
+          "x": -8804.81,
+          "z": 4193.95,
+          "yaw": -0.2989785,
+          "recordedX": -8799.98,
+          "recordedZ": 4187.17,
+          "source": "06a12e12ae8097114fc0f14ae11a8091b7040bc4038034907ca1e8797bf33f4b"
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "4d403d1e3e7fb519810820d7451218d052e06e932380fb439487509676be7ac3",
+          "use": "Residential DAGid_131998_20261208 has a separate street door and single drive between the tall peach house and the white one.",
+          "roof": "Two floors with a short hip on the projecting left room, lower roof on the sided room and a chimney above the joint.",
+          "doors": "White glazed door under the projection on the left and gray-framed panels at the right garage.",
+          "windows": "Horizontal pair in the left projection and a taller divided opening above the right garage in pale horizontal siding.",
+          "access": "Checked the two short approaches between parked cars in the street view. Walked to the white door between the plants and the right garage and returned to 42nd."
+        }
+      }
+    },
+    {
+      "id": "0099701",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "99948d689acd5c499ed8cf2b7c97d4137794e936249a58b5d2deb601997fd08d",
+      "date": "2016-09-13",
+      "photo": "2a6559847f8d9a1109e28d58882976d3cb460ab22326cb657753f86299258f2c",
+      "model": "015cd829e80e14fd96e33cc26088cfd355af934f16ba5635fb0475702c1c4e34",
+      "yaw": -0.1843226,
+      "note": "A plain upper rectangle with ground floor glass replaced the raised white front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "975510d2ef86ad507cd0e9df3f156267bf31894cabe4efc9660bc4b292d5cda1",
+        "note": "Rechecked the stepped cap, projected left room, right siding, short lower window and gridded gate. A parked car clips the entrance walk.",
+        "registration": {
+          "x": -8805.25,
+          "z": 4200.22,
+          "yaw": -0.1843226,
+          "recordedX": -8800.59,
+          "recordedZ": 4193.5,
+          "source": "99948d689acd5c499ed8cf2b7c97d4137794e936249a58b5d2deb601997fd08d"
+        }
+      }
+    },
+    {
+      "id": "0126103",
+      "segment": "1943000",
+      "angle": 4,
+      "baseline": "6a7db5bf27cc7ea0330850381412b0269ae53a54",
+      "source": "99948d689acd5c499ed8cf2b7c97d4137794e936249a58b5d2deb601997fd08d",
+      "date": "2016-09-13",
+      "photo": "94b9f40b51c7f7d26903697a342bd69effe2aa44a6b4bbb65cb31febeb564bd2",
+      "model": "117828c8e99ab0a20700b0044bb20a3c792b13ed06fd880224430f74d23b5cc6",
+      "yaw": 0.4243241,
+      "note": "The corner had a generic red door, repeated windows and no Taraval drives.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-42-east",
+        "model": "cd00b1bb320f6e91dcd96e343f08efa7e54f342836cc5c6d238ace7c5ee0a38f",
+        "note": "Rechecked the overhang and crossed gate between two shaped trees. Walked to both side garages confirmed by the Taraval view. Parked cars and planting obscure the lower corner.",
+        "registration": {
+          "x": -8805.25,
+          "z": 4200.22,
+          "yaw": 0.4243241,
+          "recordedX": -8800.59,
+          "recordedZ": 4193.5,
+          "source": "99948d689acd5c499ed8cf2b7c97d4137794e936249a58b5d2deb601997fd08d"
+        }
+      }
     }
   ]
 }

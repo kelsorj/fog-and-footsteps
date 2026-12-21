@@ -2010,3 +2010,43 @@ const westRivera42 = new Map([
 
 test('West 42nd south of Rivera keeps both walks clear of the raised beds and trees', t =>
   check(t, westRivera42, 'rivera42West', 'rivera42West', ['-36_15']))
+
+const eastSantiago42 = new Map([
+  ['0049145', [[2, 4.57], [2, 1.06, -0.99], [2, 1.98, 1.64]]],
+  ['0053775', [[2, 4.31, 0, null, 6], [2, 0.94, -1.18, null, 6], [2, 1.92, 2.27, null, 6]]],
+  ['0046240', [[2, 4.61], [2, 1.02, -0.83]]],
+  ['0054677', [[2, 4.62], [2, 1.08, -0.9]]],
+  ['0044217', [[2, 4.59], [2, 0.99, -0.79], [2, 1.92, 2.13]]],
+  ['0049693', [[2, 4.31, 0, null, 6], [2, 0.98, -0.74, null, 6], [2, 1.92, 2.39, null, 6]]],
+  ['0047177', [[6, 4.72], [6, 1.06, -0.96], [6, 1.92, 1.64]]],
+  ['0048954', [[2, 4.63], [2, 1.03, -0.84]]],
+  ['0053636', [[2, 4.57], [2, 1.01, -0.98]]],
+  ['0047557', [[2, 4.58], [2, 1.03, -1.05], [2, 1.98, 1.64]]],
+  ['0115497', [[4, 5.85], [4, 2.26, -1.29], [4, 0.62, 0.16]]],
+  ['0133252', [[2, 5.67], [2, 2.45, -0.12]]],
+  ['0099701', [[1, 5.61], [1, 2.36, -0.44]]],
+  ['0126103', [[0, 2.13, -0.5], [0, 0.83, 0.65], [0, 3.3, 0.65], [1, 6.82], [1, 10.17]]],
+  ['0001621', [[8, 12.29], [8, 40.94, 0.12]]],
+  ['0055322', [[2, 9.3, 24.97]]],
+  ['0015526', [[1, 8.7, 2.18]]],
+])
+
+test('East 42nd south of Santiago keeps the school drive, double garages and Taraval returns clear', t =>
+  check(t, eastSantiago42, 'santiago42East', 'santiago42East', ['-35_16', '-36_16']))
+
+test('The 42nd Avenue service drive passes between the classroom wing and yard screen', async t => {
+  const { server, Batch, contains, Wall, terrain, point } = await setup(t)
+  const { santiago42East } = await server.ssrLoadModule('/src/santiago42East.ts')
+  const b = new Batch(terrain, {})
+  const lots = read('-35_16').b
+  const wing = lots.find(lot => lot.id === '0001621')
+  const screen = lots.find(lot => lot.id === '0055322')
+  const wall = new Wall(b, ...wing.p[8], ...wing.p[9])
+  for (const near of [false, true]) {
+    const solids = [wing, screen].flatMap(lot => santiago42East(b, { ...lot }, near))
+    for (const u of [43.7, 44.13, 44.56]) for (let v = 5.8; v > -12.8; v -= 0.1) {
+      const pt = point(wall, u, v), y = terrain.at(...pt)
+      assert.ok(!solids.some(part => part.base < y + 1.8 && part.top > y && contains(part.p, ...pt)))
+    }
+  }
+})

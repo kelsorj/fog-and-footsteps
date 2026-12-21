@@ -177,6 +177,7 @@ import { lawton42West, lawton42WestSite } from './lawton42West'
 import { noriega42East, noriega42EastSite } from './noriega42East'
 import { pacheco42West, pacheco42WestSite } from './pacheco42West'
 import { rivera42West, rivera42WestSite } from './rivera42West'
+import { santiago42East, santiago42EastSite } from './santiago42East'
 import { rivera42East, rivera42EastSite } from './rivera42East'
 import { quintara42West, quintara42WestSite } from './quintara42West'
 import { quintara42East, quintara42EastSite } from './quintara42East'
@@ -753,6 +754,7 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (noriega42EastSite(id) ? noriega42East(batch, item, near) : undefined) ??
         (rivera42WestSite(id) ? rivera42West(batch, item, near) : undefined) ??
+        (santiago42EastSite(id) ? santiago42East(batch, item, near) : undefined) ??
         (rivera42EastSite(id) ? rivera42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (quintara42WestSite(id) ? quintara42West(batch, item, near,
@@ -1978,6 +1980,16 @@ export class CityWorld {
         limits.set('-8706.9,4128.2', 0.52)
         limits.set('-8707.8,4135.2', 0.55)
         limits.set('-8708.7,4143.2', 0.44)
+      }
+      // Low curb trees leave the classroom bands and the paired roof caps visible on 42nd.
+      if (key === '-36_16') {
+        for (const key of ['-8779,4037.5', '-8779.8,4044', '-8780.5,4049.6', '-8780.8,4056.1', '-8781.2,4060.1', '-8781.9,4064.6'])
+          limits.set(key, 0.37)
+        limits.set('-8784.3,4101.1', 0.41)
+        limits.set('-8783,4105.6', 0.39)
+        limits.set('-8788.4,4142.6', 0.38)
+        limits.set('-8789.2,4151', 0.65)
+        limits.set('-8790.4,4158.1', 0.62)
       }
       urbanTrees(
         b,
