@@ -1480,3 +1480,62 @@ const eastKirkham42 = new Map([
 
 test('East 42nd south of Kirkham keeps five flights, two inset doors and all drives clear', t =>
   check(t, eastKirkham42, 'kirkham42East', 'kirkham42East', ['-35_10', '-35_9']))
+
+const eastLawton42 = new Map([
+  ['0131768', [[6, 5.64], [3, 0.65]]],
+  ['0134019', [[2, 3.12, 0, null, 5], [0, 0.57, 0, 32.03, null, 0.65, 3.82]]],
+  ['0133212', [[0, 1.86], [0, 5.74]]],
+  ['0138051', [[0, 5.12], [0, 1.61]]],
+  ['0104549', [[0, 5.56], [0, 1.68]]],
+  ['0087671', [[0, 5.33, 0, null, 4], [0, 1.47, 0, null, 4]]],
+  ['0089500', [[0, 1.96], [0, 5.69, -0.72]]],
+  ['0082050', [[0, 2.1], [0, 5.84]]],
+  ['0090275', [[0, 2.03], [0, 5.74]]],
+  ['0119421', [[0, 5.33], [0, 1.71]]],
+  ['0076877', [[6, 5.27], [6, 1.71]]],
+  ['0110215', [[0, 5.32], [0, 1.71]]],
+  ['0112832', [[0, 5.36], [0, 1.68]]],
+  ['0123850', [[0, 5.14], [0, 1.75]]],
+  ['0070926', [[0, 5.63], [0, 1.73]]],
+  ['0133473', [[0, 5.38], [0, 1.79]]],
+  ['0086394', [[0, 5.47], [0, 1.72]]],
+  ['0039591', [[0, 1.88], [0, 5.78]]],
+  ['0054971', [[6, 4.98], [6, 1.62]]],
+  ['0049517', [[0, 5.33], [0, 1.83]]],
+  ['0066464', [[6, 4.45], [6, 0.89, -3.31, 29.83, null, 0.65, 3.82]]],
+  ['0104970', [[2, 3.11], [0, 0.61]]],
+  ['0029530', [[3, 16.32], [3, 7.65]]],
+])
+
+test('East 42nd south of Lawton keeps both corner returns, side stairs and all drives clear', t =>
+  check(t, eastLawton42, 'lawton42East', 'lawton42East', ['-35_10', '-35_11']))
+
+test('42nd near Moraga keeps the full angled garage apron open between both garden fences', async t => {
+  const { server, Batch, Wall, terrain, point, contains } = await setup(t)
+  const { lawton42East, lawton42Tree } = await server.ssrLoadModule('/src/lawton42East.ts')
+  const tile = read('-35_10')
+  const lot = tile.b.find(l => l.id === '0066464')
+  const b = new Batch(terrain, {})
+  const w = new Wall(b, ...lot.p[6], ...lot.p[7])
+  for (const near of [true, false]) {
+    const parts = lawton42East(b, { ...lot }, near)
+    const blocked = (u, v) => parts.some(part => contains(part.p, ...point(w, u, v)))
+    for (const x of [2.08, 6.69]) assert.ok(blocked(x, 3.94))
+    for (let v = 3.78; v < 4.11; v += 0.02) {
+      const center = 4.45 - (4.45 - 3.72) * v / 7.71
+      for (let dx = -1.46; dx <= 1.46; dx += 0.04) assert.ok(!blocked(center + dx, v))
+    }
+  }
+  for (const [id, e, end, u, cut, reach, clearance] of [
+    ['0131768', 6, 7, 5.64, 6.38, 4.13, 1.53], ['0086394', 0, 1, 1.72, 1.72, 7.72, 0.89],
+    ['0066464', 6, 7, 0.89, 0.89, 7.71, 0.89], ['0104970', 0, 1, 0.61, 0.61, 9.23, 0.66],
+  ]) {
+    const p = [...tile.b, ...read('-35_11').b].find(l => l.id === id).p
+    const wall = new Wall(b, ...p[e], ...p[end])
+    const trees = tile.t.map(lawton42Tree)
+    for (let t = 0; t <= 1; t += 0.02) {
+      const [x, z] = point(wall, u + (cut - u) * t, t * reach)
+      assert.ok(trees.every(([a, b]) => Math.hypot(a - x, b - z) > clearance), id)
+    }
+  }
+})

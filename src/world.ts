@@ -173,6 +173,7 @@ import { attachedPorch, lincoln42West, lincoln42WestSite } from './lincoln42West
 import { chisholmVillage, villagePlan } from './chisholmVillage'
 import { irving42West, irving42WestSite } from './irving42West'
 import { judah42East, judah42EastSite } from './judah42East'
+import { lawton42East, lawton42EastSite, lawton42Tree } from './lawton42East'
 import { kirkham42East, kirkham42EastSite, kirkhamPorch } from './kirkham42East'
 import { judah42West, judah42WestSite } from './judah42West'
 import { kirkham42West, kirkham42WestSite } from './kirkham42West'
@@ -734,6 +735,8 @@ function architecture(
         (id === '0004367' ? chisholmVillage(batch, item, near) : undefined) ??
         (irving42WestSite(id) ? irving42West(batch, item, near) : undefined) ??
         (judah42EastSite(id) ? judah42East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (lawton42EastSite(id) ? lawton42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (kirkham42EastSite(id) ? kirkham42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -1507,6 +1510,7 @@ export class CityWorld {
               // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
               : key === '-35_9' ? trees.map(([x, z]): Point =>
                 x === -8705.6 && z === 2422.6 ? [-8707, 2420.5] : [x, z])
+              : key === '-35_10' ? trees.map(lawton42Tree)
               : key === '-31_3' || key === '-32_3' || key === '-33_3' ? trees.map(cabrilloTree)
               // Move the trunk opposite the rose window to the right of the steps.
               : key === '-27_19' ? trees.map(([x, z]): Point =>
@@ -1928,6 +1932,8 @@ export class CityWorld {
       const limits = canopyLimits(this.planting.young?.[key]) ?? new Map<string, number>()
       // The young curb tree beside the church reaches the lower lancet window.
       if (key === '-8_18') limits.set('-1982.2,4631.9', 0.49)
+      // The thin tree at Moraga reaches the lower edge of the balcony.
+      if (key === '-35_11') limits.set('-8646.9,2760.8', 0.46)
       // The young trees in the school block reach the first window row.
       if (key === '-35_16') {
         limits.set('-8706.1,4120.3', 0.55)
