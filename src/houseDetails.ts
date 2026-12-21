@@ -197,6 +197,19 @@ export function bay(w: Wall, profile: Point[], base: number, top: number, color:
   return p.slice(1).map((end, i) => new Wall(w.b, ...p[i], ...end))
 }
 
+export function archedLight(w: Wall, u: number, y: number, span: number, trim: number, pointed = false) {
+  const rise = pointed ? 1.05 : Math.min(0.78, span * 0.43)
+  const spring = y + 2.14 - rise
+  arch(w, u, y, span / 2, spring - y, rise, 0.083, trim, slate, pointed)
+  w.ledge(trim, u, spring, span, 0.052, 0.054, 0.13)
+  w.ledge(trim, u, y, span + 0.15, 0.08, 0.19, 0.12)
+  for (const side of [-1, 1]) {
+    if (span > 1.6) w.ledge(trim, u + side * span * 0.24, y + 0.95, 0.079, 1.9, 0.057, 0.139)
+    else w.b.rod(trim, w.pt(u, spring, 0.12), w.pt(u + side * span * 0.36, spring + rise * 0.68, 0.12), 0.041)
+  }
+  w.ledge(trim, u, y + 1.06, 0.043, 2.12, 0.041, 0.13)
+}
+
 export function roundel(w: Wall, u: number, y: number, radius: number, sides: number, out: number) {
   const edge = (i: number) => {
     const t = 2 * Math.PI * i / sides

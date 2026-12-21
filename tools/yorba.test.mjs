@@ -3413,3 +3413,48 @@ test('East 43rd below Irving reaches all six upper landings from the street', as
     }
   }
 })
+const westIrving43 = new Map([
+  ['0072046', [[0, 2.04], [0, 5.44], [7, 5.31, 0, 27.55, null, 0.65, 3.89]]],
+  ['0072528', [[4, 5.24], [4, 2.69, 0, 27.88, null, 0.65, 3.89]]],
+  ['0072127', [[3, 5.04], [3, 1.16, 0, 28.13, null, 0.65, 3.89]]],
+  ['0072078', [[0, 5.39], [0, 1.22, 0, 28.81, null, 0.65, 3.89]]],
+  ['0117611', [[6, 3.07, 0, null, 9], [10, 0.7623, 0, 28.82, null, 0.65, 3.89]]],
+  ['0118301', [[7, 3.1, 0, null, 9], [10, 0.6642, 0, 28.88, null, 0.65, 3.89]]],
+  ['0116823', [[0, 3.11, 0, null, 3], [4, 0.6642, 0, 28.86, null, 0.65, 3.89]]],
+  ['0114745', [[0, 3.21, 0, null, 3], [4, 0.6085, 0, 28.85, null, 0.65, 3.89]]],
+  ['0101051', [[0, 3.11, 0, null, 2], [3, 0.6388, 0, 28.89, null, 0.65, 3.89]]],
+  ['0065254', [[4, 3.17, 0, null, 7], [8, 0.7035, 0, 28.89, null, 0.65, 3.89]]],
+  ['0043265', [[15, 3.05, 0, null, 0], [15, 6.38, -0.91, null, 0]]],
+  ['0093125', [[0, 3.03, 0, null, 2], [3, 0.7085, 0, 28.9, null, 0.65, 3.89]]],
+  ['0071551', [[6, 2.94], [4, 0.7786, 0, 28.05, null, 0.65, 3.89]]],
+  ['0137300', [[3, 2.77]]],
+  ['0099744', [[0, 3.03, 0, null, 2], [3, 0.7338, 0, 28.96, null, 0.65, 3.89]]],
+  ['0049755', [[0, 3.02, 0, null, 2], [3, 0.7388, 0, 28.92, null, 0.65, 3.89]]],
+  ['0037647', [[0, 3.79, 0, null, 5], [6, 0.6736, 0, 28.82, null, 0.65, 3.89], [0, 1.94, 0, null, 5]]],
+  ['0085584', [[0, 3.16, 0, null, 2], [3, 0.7179, 0, 28.96, null, 0.65, 3.89]]],
+  ['0103282', [[0, 3.02, 0, null, 4], [5, 0.6777, 0, 28.88, null, 0.65, 3.89]]],
+  ['0121537', [[4, 2.33], [4, 6.21, 0, 28.42, null, 0.65, 3.89]]],
+])
+
+test('West 43rd below Irving keeps the bay-front homes accessible at both distances', t =>
+  check(t, westIrving43, 'irving43West', 'irving43West', ['-35_7', '-35_8']))
+
+test('West 43rd below Irving reaches all eighteen upper landings from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8690, 2050, 189)
+  const { irving43West } = await server.ssrLoadModule('/src/irving43West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-35_7', '-35_8'].flatMap(tile => read(tile).b).filter(lot => westIrving43.has(lot.id))
+  assert.equal(lots.length, 20)
+  for (const lot of lots) {
+    for (const part of irving43West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    for (const [edge, door, depth, floor, end] of westIrving43.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      roundTrip(point, walker, w, [[door, 7.24], [door, depth + 0.39, floor]])
+    }
+  }
+})
