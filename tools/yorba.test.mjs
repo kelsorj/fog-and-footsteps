@@ -3370,3 +3370,46 @@ test('West 43rd below Judah reaches all eleven upper landings from the street', 
     }
   }
 })
+const eastIrving43 = new Map([
+  ['0045254', [[1, 3.34], [1, 6.89, -1.21]]],
+  ['0063664', [[10, 2.96], [10, 6.51, -1.28]]],
+  ['0069252', [[10, 2.99], [10, 6.42, -1.26]]],
+  ['0072472', [[0, 2.94], [0, 6.37, -1.28]]],
+  ['0044812', [[7, 3.62, 0, null, 9], [5, 0.7791, 0, 27.82, null, 0.65, 3.89]]],
+  ['0113136', [[2, 5.32], [2, 1.88, -0.31]]],
+  ['0066631', [[2, 5.19], [2, 1.47, -0.35]]],
+  ['0070702', [[3, 4.68], [3, 1.29, -0.56]]],
+  ['0030196', [[2, 3.61, 0, null, 4], [2, -0.71, -0.19, null, 4]]],
+  ['0144635', [[1, 1.72]]],
+  ['0154950', [[2, 2.29], [2, 4.51, -0.14], [4, 0.8697, 0, 28.21, null, 0.65, 3.89]]],
+  ['0148624', [[2, 3.5], [0, 0.5274, 0, 28.48, null, 0.65, 3.89]]],
+  ['0148659', [[3, 3.32, 0, null, 5], [1, 0.5328, 0, 28.52, null, 0.65, 3.89]]],
+  ['0149916', [[4, 3.45], [2, 0.5328, 0, 28.48, null, 0.65, 3.89]]],
+])
+
+test('East 43rd below Irving keeps the bay-front homes accessible at both distances', t =>
+  check(t, eastIrving43, 'irving43East', 'irving43East', ['-35_7', '-35_8']))
+
+test('East 43rd below Irving reaches all six upper landings from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8665, 2050, 189)
+  const { irving43East } = await server.ssrLoadModule('/src/irving43East.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-35_7', '-35_8'].flatMap(tile => read(tile).b).filter(lot => eastIrving43.has(lot.id))
+  assert.equal(lots.length, 14)
+  for (const lot of lots) {
+    for (const part of irving43East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    if (id === '0144635') {
+      const w = new Wall(b, ...p[1], ...p[2])
+      roundTrip(point, walker, w, [[7.29, 7.2], [7.29, 0.9], [3.43, 0.9, 28.35], [3.43, 0.38, 28.35]])
+    }
+    for (const [edge, door, depth, floor, end] of eastIrving43.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      roundTrip(point, walker, w, [[door, 7.24], [door, depth + 0.39, floor]])
+    }
+  }
+})
