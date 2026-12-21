@@ -668,3 +668,41 @@ const eastNoriega = new Map([
 
 test('East 41st from Noriega to Ortega retains 22 entries, garages, side fence and shed at both distances', t =>
   check(t, eastNoriega, 'noriegaAvenueEast', 'noriegaAvenueEast', '-35_12'))
+
+const westNoriega = new Map([
+  ['0138784', [[6, 1.92], [6, 5.42, 0]]],
+  ['0143523', [[7, 5.41], [7, 1.79, 0]]],
+  ['0142668', [[0, 1.94], [0, 6.14, 0]]],
+  ['0138362', [[6, 5.49], [6, 1.88, -0.83]]],
+  ['0131554', [[7, 1.95], [7, 5.49, -0.34]]],
+  ['0140642', [[6, 5.17], [6, 1.79, 0]]],
+  ['0051731', [[10, 1.94], [10, 5.64, -0.15]]],
+  ['0074012', [[4, 5.36], [4, 1.81, 0]]],
+  ['0138481', [[0, 5.42], [0, 1.86, 0]]],
+  ['0070420', [[2, 3.01], [2, 6.33, 0]]],
+  ['0110416', [[6, 5.27], [6, 1.96, -0.61]]],
+  ['0133130', [[6, 1.94], [6, 5.93, 0]]],
+  ['0138986', [[6, 5.52], [6, 1.81, 0]]],
+  ['0134744', [[0, 1.96], [0, 5.68, 0]]],
+  ['0140665', [[6, 5.51], [6, 1.52, 0]]],
+  ['0119667', [[0, 3.18], [2, 0.63, 0, 31.18]]],
+  ['0043162', [[10, 5.62], [10, 1.93, -2.58]]],
+  ['0077059', [[2, 5.72], [2, 2.16, 0]]],
+  ['0105190', [[0, 5.44], [0, 2.01, -0.2]]],
+  ['0154128', [[2, 1.91], [2, 5.46, 0]]],
+  ['0153420', [[0, 5.38], [0, 1.39, 0]]],
+  ['0154187', [[0, 1.9], [0, 5.53, 0]]],
+  ['0153252', [[3, 1.86], [3, 5.37, 0]]],
+  ['0139408', [[0, 5.44], [0, 1.76, 0]]],
+])
+
+test('West 41st from Noriega to Ortega preserves the side stair, deep recess and 24 garages at both distances', t =>
+  check(t, westNoriega, 'noriegaAvenueWest', 'noriegaAvenueWest', '-35_12'))
+
+test('The rear strip off 41st excludes only the obsolete nine-metre extrusion', async t => {
+  const { server } = await setup(t)
+  const { clearNoriegaYard } = await server.ssrLoadModule('/src/noriegaAvenueWest.ts')
+  const cleared = read('-35_12').b.filter(clearNoriegaYard)
+  assert.deepEqual(cleared.map(lot => lot.id), ['0172735'])
+  assert.equal(clearNoriegaYard({ ...cleared[0], p: cleared[0].p.slice(1) }), false)
+})

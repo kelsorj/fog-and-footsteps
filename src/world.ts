@@ -168,6 +168,7 @@ import { yorbaEnd, yorbaEndSite } from './yorbaEnd'
 import { taravalWest } from './taravalWest'
 import { formerPortable, sunsetSchool, sunsetSchoolSite } from './sunsetSchool'
 import { westSunset, westSunsetSite } from './westSunset'
+import { noriegaAvenueWest, noriegaAvenueWestSite, clearNoriegaYard } from './noriegaAvenueWest'
 import { noriegaAvenueEast } from './noriegaAvenueEast'
 import { ortegaWest } from './ortegaWest'
 import { pachecoWest } from './pachecoWest'
@@ -706,6 +707,8 @@ function architecture(
         grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
         floatingHome(batch, item, near) ??
+        (noriegaAvenueWestSite(id) ? noriegaAvenueWest(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         noriegaAvenueEast(batch, item, near) ??
         ortegaWest(batch, item, near) ??
         streetFronts(batch, item, near) ??
@@ -1511,6 +1514,7 @@ export class CityWorld {
                 const fence = gardenPlan(lot)
                 if (fence) return [fence]
               }
+              if (key === '-35_12' && clearNoriegaYard(lot)) return []
               if (key === '-35_13' && formerPortable(lot)) return []
               if (key === '-7_29' && vacantUniversityLot(lot)) return []
               if (key === '-25_8' && emptyIrvingLot(lot)) return []
