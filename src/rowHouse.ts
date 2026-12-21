@@ -56,21 +56,21 @@ export function rowHouse(b: Batch, lot: Building, parts: Part[], front: Front) {
 }
 
 export function roomRoof(w: Wall, parts: Part[], front: Front, kind: 'hip' | 'flat' | 'slope' | 'gable',
-  tile = 0x534e4c, height = front.peak) {
+  tile = 0x534e4c, height = front.peak, depth?: number) {
   const { paint, eave } = front
   if (kind === 'hip') {
-    hip(w, w.len, 6.43, eave, height - eave, tile)
-    parts.push(volume(w, w.len / 2, -2.38, w.len * 0.25, 1.76, eave, height))
+    hip(w, w.len, depth ?? 6.43, eave, height - eave, tile)
+    parts.push(volume(w, w.len / 2, depth ? -depth * 0.37 : -2.38, w.len * 0.25, depth ? depth * 0.274 : 1.76, eave, height))
   } else if (kind === 'flat') {
     block(w, parts, w.len / 2, w.len, 0, 4.63, eave, height, paint)
     w.ledge(paint, w.len / 2, height - 0.06, w.len + 0.08, 0.12, 0.18, 0.04)
-  } else saddle(w, parts, eave, height, 6.47, tile, paint, kind === 'slope')
+  } else saddle(w, parts, eave, height, depth ?? 6.47, tile, paint, kind === 'slope')
 }
 
 export type AvenueHouse = Front & {
   anchor: number
   count: number
-  roof: 'gable' | 'hip' | 'flat' | 'steps'
+  roof: 'gable' | 'hip' | 'flat' | 'steps' | 'slope'
   garage: number
   span: number
   cut: number

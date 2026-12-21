@@ -171,6 +171,7 @@ import { westSunset, westSunsetSite } from './westSunset'
 import { attachedPorch, lincoln42West, lincoln42WestSite } from './lincoln42West'
 import { chisholmVillage, villagePlan } from './chisholmVillage'
 import { irving42West, irving42WestSite } from './irving42West'
+import { judah42East, judah42EastSite } from './judah42East'
 import { irving42East, irving42EastSite } from './irving42East'
 import { lincoln42East, lincoln42EastSite } from './lincoln42East'
 import { lincolnAvenueWest, lincolnAvenueWestSite } from './lincolnAvenueWest'
@@ -728,6 +729,8 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (id === '0004367' ? chisholmVillage(batch, item, near) : undefined) ??
         (irving42WestSite(id) ? irving42West(batch, item, near) : undefined) ??
+        (judah42EastSite(id) ? judah42East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (irving42EastSite(id) ? irving42East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lincoln42EastSite(id) ? lincoln42East(batch, item, near,
