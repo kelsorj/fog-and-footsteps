@@ -2080,3 +2080,69 @@ const westSantiago42 = new Map([
 
 test('West 42nd from Santiago to Taraval separates each pair of paths from trees and brick beds', t =>
   check(t, westSantiago42, 'santiago42West', 'santiago42West', ['-36_16']))
+
+const eastTaraval42 = new Map([
+  ['0149050', [[0, 5.53, 0, null, 3], [0, 2.31, -2.48, 32.65, 3, 0.65, 3.94], [0, 0.16, 4.48, null, 3]]],
+  ['0136755', [[0, 5.49], [0, 2.08, -0.36]]],
+  ['0128799', [[0, 5.39, 0, null, 3], [0, 1.97, -0.42, null, 3]]],
+  ['0149349', [[1, 5.71, 0, null, 4], [1, 2.76, -2.32, 33.15, 4, 0.65, 3.94]]],
+  ['0053042', [[0, 5.49, 0, null, 3], [0, 0.88, -2.38, 33.27, 3, 0.65, 3.94], [0, 2.61, 0, null, 3]]],
+  ['0109507', [[0, 5.27, 0, null, 3], [0, 0.92, -2.47, 33.34, 3, 0.65, 3.94], [0, 2.65, 0, null, 3]]],
+  ['0150222', [[0, 5.7, 0, null, 3], [0, 2.85, -2.4, 33.46, 3, 0.65, 3.94]]],
+  ['0109459', [[0, 5.42], [0, 1.99, -0.49]]],
+  ['0152146', [[0, 1.58, 0, null, 3]]],
+  ['0151897', [[2, 1.65, 0, null, 5]]],
+  ['0152923', [[0, 1.6, 0, null, 3]]],
+  ['0151581', [[0, 1.59, 0, null, 3]]],
+  ['0152102', [[0, 1.6, 0, null, 3]]],
+  ['0151346', [[0, 1.57, 0, null, 3]]],
+  ['0126126', [[0, 5.86], [0, 2.31, -0.32]]],
+  ['0133446', [[0, 5.08], [0, 1.75, -0.34]]],
+  ['0153155', [[0, 1.66, 0, null, 3]]],
+  ['0151859', [[0, 1.64, 0, null, 3], [0, 0.15, 5.32, null, 3], [0, 7.8051, 5.32, null, 3]]],
+  ['0082317', [[0, 1.66, 0, null, 3]]],
+  ['0138004', [[0, 5.71], [0, 2.04, -0.47]]],
+  ['0135194', [[0, 5.51], [0, 1.98, -0.46]]],
+  ['0134886', [[0, 5.46], [0, 1.97, -0.31]]],
+  ['0135958', [[0, 2.11, 0, null, 3], [0, 6.53, 0, null, 3]]],
+  ['0130803', [[2, 5.61, 0, null, 3], [1, 1.43], [1, 5.01], [1, 6.86, -1.09], [1, 11.51]]],
+])
+
+test('East 42nd south of Taraval keeps five straight stairs, both corner returns and the picket fence clear', t =>
+  check(t, eastTaraval42, 'taraval42East', 'taraval42East', ['-36_16','-36_17']))
+
+test('Nine east Taraval stairways turn left on a level platform and meet the raised entrance', async t => {
+  const { server, terrain, Batch, Wall, point, contains } = await setup(t)
+  const { taraval42East } = await server.ssrLoadModule('/src/taraval42East.ts')
+  const doors = new Map([
+    ['0152146', [3.93, 33.82]], ['0151897', [3.98, 33.97]], ['0152923', [3.91, 34.16]],
+    ['0151581', [4.01, 34.33]], ['0152102', [3.98, 34.55]], ['0151346', [3.91, 34.71]],
+    ['0153155', [4.03, 35.07]], ['0151859', [4.02, 35.23]], ['0082317', [3.94, 35.45]],
+  ])
+  for (const lot of [...read('-36_16').b, ...read('-36_17').b]) {
+    if (!doors.has(lot.id)) continue
+    const [door, level] = doors.get(lot.id)
+    const b = new Batch(terrain, {})
+    const access = { walker: { box: (...args) => args }, colliders: [] }
+    const parts = taraval42East(b, lot, true, access)
+    const edge = lot.id === '0151897' ? 2 : 0
+    const w = new Wall(b, ...lot.p[edge], ...lot.p[edge + 3])
+    const right = w.len - 0.77
+    const ramps = access.colliders.filter(c => typeof c[6] === 'object')
+    assert.equal(ramps.length, 2, lot.id)
+    for (const [u, height] of [[right, level - 1.13], [door, level]]) {
+      const [x, z] = point(w, u, 0.92)
+      assert.ok(access.colliders.some(c => Math.hypot(c[0] - x, c[2] - z) < 0.01 &&
+        Math.abs(c[1] + c[4] / 2 - height) < 0.01), lot.id)
+    }
+    for (let u = door; u <= right; u += 0.13) {
+      const y = level - 1.13 * Math.min(1, Math.max(0, (u - door - 0.67) / (right - door - 1.34)))
+      for (const offset of [0.71, 1.02, 1.33]) {
+        const pt = point(w, u, offset)
+        assert.ok(!parts.some(p => p.top > y + 0.65 && p.base < y + 1.76 && contains(p.p, ...pt)), lot.id)
+      }
+    }
+    doors.delete(lot.id)
+  }
+  assert.equal(doors.size, 0)
+})
