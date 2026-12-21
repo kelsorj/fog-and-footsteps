@@ -25391,7 +25391,29 @@
       "photo": "08cf64f14ec397aed73d15def2866f6987448ad118750482e18e5f63bc2a3050",
       "model": "c2254032fae744d582181bf51d5cc4aa016f4ac15ae3e449e97b79f62b79edfa",
       "finding": "partial",
-      "note": "Wide white garage and shuttered room beside a large bush. The precise footprint is uncertain."
+      "note": "Wide white garage and shuttered room beside a large bush. The precise footprint is uncertain.",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "0317f3d593a3772cf21fdaca3c53848abea48075a74729869bc49b9d8d820799",
+        "note": "The wide light garage now carries a shuttered window and the left porch sits back under its gable. The evergreen screens most of the entrance, so the landing is estimated.",
+        "registration": {
+          "x": -8000.48,
+          "z": 5157.14,
+          "yaw": -1.4039275,
+          "recordedX": -7994,
+          "recordedZ": 5157.37,
+          "source": "cfeaee57d540cc8eb4e2c6ae863a22a2f0bb19565f562e3edfb4fce7ee82f2f1"
+        },
+        "alignedBaseline": {
+          "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+          "source": "cfeaee57d540cc8eb4e2c6ae863a22a2f0bb19565f562e3edfb4fce7ee82f2f1",
+          "date": "2016-09-13",
+          "photo": "28ca3386d4926b5fa4f25007747ea66ccab950628979a29dce21a48c4b0d5c17",
+          "model": "e39d7564ee1d5a714c7ed44d3c424e8adad7eaa8bd1889a5df7d5cc582393213",
+          "yaw": -1.4039275,
+          "note": "A brown garage and evenly high walls omit the shuttered upper level and lower gabled porch."
+        }
+      }
     },
     {
       "id": "0039822",
@@ -25419,9 +25441,31 @@
       "finding": "mismatch",
       "note": "Exterior stair, paneled garage and red tiled gable are missing from the flat model.",
       "recheck": {
-        "revision": "compact-garages",
-        "model": "7275e3d7e803958333b15a64269bbbfbe210124d41a524d325a981f72283a0da",
-        "note": "Vehicle door barely visible around right corner. Front garage and exterior stairs missing."
+        "revision": "escondido-north",
+        "model": "ef83e7f232702937fcd5f6abbd0f26be7685f1a5401a468a5f99eb754f6ff18b",
+        "note": "The cream garage has a divided dark band and white trellis below the upper room. Green rails follow the ochre steps. Trees obscure the glazing above the garage and much of the side garden.",
+        "registration": {
+          "x": -8019.14,
+          "z": 5154.72,
+          "yaw": -0.9388709,
+          "recordedX": -8013.72,
+          "recordedZ": 5155.15,
+          "source": "cad8eca5fe2d3c43032e1b5a7077c65373a37cb83525c93d94e99c27c53c1348"
+        },
+        "alignedBaseline": {
+          "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+          "source": "cad8eca5fe2d3c43032e1b5a7077c65373a37cb83525c93d94e99c27c53c1348",
+          "date": "2016-09-13",
+          "photo": "0046a5d3810a6914b40ce143f6087597c83ac9a9e17e1fede87a07b634ae021f",
+          "model": "1fe7f8369b913b3eb0b2fa90df36c601f755f812c297681ed5c7da53428b8e46",
+          "yaw": -0.9388709,
+          "note": "The plain brown door and right-hand flat box omit the white garage trellis, stair and gabled opening."
+        },
+        "previous": {
+          "revision": "compact-garages",
+          "model": "7275e3d7e803958333b15a64269bbbfbe210124d41a524d325a981f72283a0da",
+          "note": "Vehicle door barely visible around right corner. Front garage and exterior stairs missing."
+        }
       }
     },
     {
@@ -25474,7 +25518,38 @@
       "photo": "e0b5c25a10b7a6355d4052a6b01fd5d488fc1fd65e53711afbe567401d13e086",
       "model": "af6b0af32fbf73e46be116035704010d79fbdaa73849a95b571b86aceeffbaf4",
       "finding": "partial",
-      "note": "Same red garage and stair as 0036390. The center points at the steps and the modeled split requires checking."
+      "note": "Same red garage and stair as 0036390. The center points at the steps and the modeled split requires checking.",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "d84a6dd20b037b9218be8491ebbde10d695d4604fa45f0ec71102e6c971ab6d3",
+        "note": "The arched lower light sits below four tall panes. The shallow blue bay has two angled returns above the red garage. The roof peak is constrained by the height scan.",
+        "registration": {
+          "x": -8039.5,
+          "z": 5153.53,
+          "yaw": -1.4561968,
+          "recordedX": -8033.76,
+          "recordedZ": 5153.07,
+          "source": "37dc4c7ea1619427f90a89cf9d4e34db46364a9726c745fc8cf9e8d2b8581862"
+        },
+        "alignedBaseline": {
+          "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+          "source": "37dc4c7ea1619427f90a89cf9d4e34db46364a9726c745fc8cf9e8d2b8581862",
+          "date": "2016-09-13",
+          "photo": "f83b88a9df6eb71de50bb5b3dd8592b2e4013b5f850f62b52a190e5a2117104d",
+          "model": "a277160e3346651cdddb05cf5d82241750d9bb7acd8392147c6b4474b72ad031",
+          "yaw": -1.4561968,
+          "note": "A dark ground-floor door occupies the lower window. Missing red garage, blue bay, stairs and gable."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "d84a6dd20b037b9218be8491ebbde10d695d4604fa45f0ec71102e6c971ab6d3",
+          "use": "Residential DAGid_136911_20261208 matches the house with a single front garage and higher private landing.",
+          "roof": "The right-hand gable rises above two levels. The short roof across the left wing steps down beside the central porch.",
+          "doors": "The dark red garage is on the left with a separate maroon entry at the top of the pale flight in the middle.",
+          "windows": "A blue-edged projecting triple sits over the garage. Four vertical panes fill the upper gable above the small arched basement window.",
+          "access": "The walker reaches the landing at 41.05 m. It and the garage each stop movement at 0.33 m and the walks retrace to within 0.01 m."
+        }
+      }
     },
     {
       "id": "0056486",
@@ -25500,7 +25575,29 @@
       "photo": "cd654b9a9eb748061e45c120a641783f306ae2740a2d85e48a202910bb922177",
       "model": "c531b47db36217f80e4f25d59964b13a9b268437807c4ce04ca18b5cf3bd1380",
       "finding": "mismatch",
-      "note": "Arched windows, red stair and pale garage absent beside the modeled central projection."
+      "note": "Arched windows, red stair and pale garage absent beside the modeled central projection.",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "29700238bb847118a62bc79ec131e843cc8d6e0aa62a66fb9990c2b2e3b3f5bb",
+        "note": "Replaced the wedge with a red flight and added the white garage, narrow paired balconies and arched bay using the next view east. The parcel use remains unknown.",
+        "registration": {
+          "x": -8058.88,
+          "z": 5151.41,
+          "yaw": -0.9648261,
+          "recordedX": -8053.8,
+          "recordedZ": 5150.8,
+          "source": "b8e345cdc247033a2e691162bd3068b3e88492ee37fdf711090fbf03754bcea5"
+        },
+        "alignedBaseline": {
+          "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+          "source": "b8e345cdc247033a2e691162bd3068b3e88492ee37fdf711090fbf03754bcea5",
+          "date": "2016-09-13",
+          "photo": "1929f3459bb3e04bd36352b9126793f53eafce2efb63c29dcbcf05372a0eceb9",
+          "model": "9306266f911cf6655ae05ccbf971e4d785a2ed90699e3f1a537659b1236c7795",
+          "yaw": -0.9648261,
+          "note": "The recessed garage and two arched windows are absent. The original footprint puts a solid projection in the stairway."
+        }
+      }
     },
     {
       "id": "0057258",
@@ -25604,7 +25701,38 @@
       "photo": "4caef7116ba4e739a4aea86737293ce1511e71c334694b5bd259516e4ef67de2",
       "model": "3d8d6f710ea36142c08c7cdff5700eaacc4da3845c56afa9da1ccb4c84f58e15",
       "finding": "partial",
-      "note": "Fence, path and gray garage beneath a tall projecting bay are visible. Center looks toward the side yard."
+      "note": "Fence, path and gray garage beneath a tall projecting bay are visible. Center looks toward the side yard.",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "355b56fca06f78d387777d8ace4cfbe613e5f6ed5dddafeebef67ca497499c22",
+        "note": "The second garage now sits eight metres back. The shallow bay projects above the near garage and the steps fit under the right return. The drive surfaces are simplified.",
+        "registration": {
+          "x": -8103.25,
+          "z": 5145.9,
+          "yaw": -1.1667602,
+          "recordedX": -8099.05,
+          "recordedZ": 5145.61,
+          "source": "9d2f324bc744c81aeb9b940ed0790ec32d9bc6b387ffdbcb26d0ae540049734e"
+        },
+        "alignedBaseline": {
+          "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+          "source": "9d2f324bc744c81aeb9b940ed0790ec32d9bc6b387ffdbcb26d0ae540049734e",
+          "date": "2016-09-13",
+          "photo": "dbfd9a86726f74d02034dc14ba370540373fb194b2367199e0767b40b95757f0",
+          "model": "7a3be5f7c774c3222fa2e62372bfb6227a6457b330f4840b47a0e122efb9b924",
+          "yaw": -1.1667602,
+          "note": "The green box has a street door under the bay. Neither the two garages nor the red flight is present."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "355b56fca06f78d387777d8ace4cfbe613e5f6ed5dddafeebef67ca497499c22",
+          "use": "Residential DAGid_136919_20261208 matches a gabled home with two separate drives and one raised entrance.",
+          "roof": "Two levels, a steep grey gable and chimney over the nearest garage, a lower hipped section over the right entry and a short roof over the set-back garage.",
+          "doors": "A narrow white garage stands on the far left. A second white door sits below the bay. The dark pedestrian door opens at the top of the red steps to their right.",
+          "windows": "The projecting four-part upper glazing includes short angled returns and horizontal slats. Two smaller lights are above the rear garage.",
+          "access": "Both drives reach their own walls and the red stairs reach 41.33 m without hitting the porch beam. All three walks return to the street."
+        }
+      }
     },
     {
       "id": "0050183",
@@ -25643,7 +25771,38 @@
       "photo": "46c90611e38e948bbd1bc357d7d3a0a666826d53b13650196ec4d4521405d20c",
       "model": "34a086cd0fe2b401dc06160f2b4ef98c136cb162dd4ae7e362dff539409f1af0",
       "finding": "mismatch",
-      "note": "Green corner house has blue shutters, garage and exterior stair where the game shows narrow entries on flat walls."
+      "note": "Green corner house has blue shutters, garage and exterior stair where the game shows narrow entries on flat walls.",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "d9c94f8fe5128bb1c1d9ef2de3152511c584a20e6cab80011f7b0dd3e7f6ca4b",
+        "note": "The cross street now faces a grey-green house with navy strips framing the higher left wing. The corner chimney and lower right wing also appear in the view along Escondido.",
+        "registration": {
+          "x": -8144.22,
+          "z": 5131.35,
+          "yaw": -0.1340235,
+          "recordedX": -8143.32,
+          "recordedZ": 5131.08,
+          "source": "c1e708db001df3e8d6e5c1b8f3f5a5cf8635536de6398f84d2f6f925b9e24c2b"
+        },
+        "alignedBaseline": {
+          "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+          "source": "c1e708db001df3e8d6e5c1b8f3f5a5cf8635536de6398f84d2f6f925b9e24c2b",
+          "date": "2016-09-13",
+          "photo": "b8aa9ee65bd823703df9a26ef2f713430e7552f79f5080f65fa89349e4f8f1a8",
+          "model": "e95870b83dc05378c5d933da97ddf9cdb54d755e44824a55d3f9bfb7fbcf3cb2",
+          "yaw": -0.1340235,
+          "note": "The garage, central steps and low hipped corner were replaced by two rows of apartment windows."
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "d9c94f8fe5128bb1c1d9ef2de3152511c584a20e6cab80011f7b0dd3e7f6ca4b",
+          "use": "Residential DAGid_136920_20261208 matches the corner house with its own front steps and drive.",
+          "roof": "The tall squared garage wing drops to a lower hipped living room on the right. The chimney stands on the Escondido side.",
+          "doors": "A divided garage is at the left, then short pale steps to a dark entry beside the lower wing.",
+          "windows": "A single pair above the garage and three sections on the right replace the duplicate rows. The side view also resolves the return glass.",
+          "access": "The garage, central landing and side board fence stopped all three approaches at 0.33 m. The landing was at 39.98 m and all three walks reversed."
+        }
+      }
     },
     {
       "id": "0055829",
@@ -25708,7 +25867,29 @@
       "photo": "65db6b8bc7ff5b0b78d790dc8b06cd9806a92ace6eb062ce98f8baebd3a76027",
       "model": "281a5b65c35a5aa6813b74c32d4cfcfb545de11280b6ab309676ada78ed12fba",
       "finding": "mismatch",
-      "note": "Broad cream sectional garage and short entry stair replaced by narrow door and ground windows."
+      "note": "Broad cream sectional garage and short entry stair replaced by narrow door and ground windows.",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "cc972d22d45312f8d4b53ed5144753134ef2daa6b7d144f1e4c576dbb8a6879d",
+        "note": "Added the low hip roofs, wide light garage, octagonal light and short steps. Bushes hide the window arrangement along the deep porch.",
+        "registration": {
+          "x": -7990.43,
+          "z": 5158.7,
+          "yaw": -0.8372288,
+          "recordedX": -7984.19,
+          "recordedZ": 5158.38,
+          "source": "c4a4306acf56a1c16380cba63de9066f4deaae8590e1b46b48b704dbebb25d8e"
+        },
+        "alignedBaseline": {
+          "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+          "source": "c4a4306acf56a1c16380cba63de9066f4deaae8590e1b46b48b704dbebb25d8e",
+          "date": "2016-09-13",
+          "photo": "5a3361eca9abdfa00b93df9380c66116d921e12a1b8db0d34bbf081b1486145d",
+          "model": "efcf67c9a588d9a4483bb235590b5740016fcf95e3c390975b8a91126f47a0a2",
+          "yaw": -0.8372288,
+          "note": "Street-level glazing and an entry fill the position of the double garage. There is no hip roof or covered side entrance."
+        }
+      }
     },
     {
       "id": "0008506",
@@ -313492,6 +313673,154 @@
           "recordedX": -7829.41,
           "recordedZ": 4866.65,
           "source": "430e2acd0238472b10bfba538d0e0f4d0e9d2f28aef5a7b3654d19ed4481587e"
+        }
+      }
+    },
+    {
+      "id": "0033239",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+      "source": "d99978f2990cfaddcadb20e2d5f6b48fc24362e8d64ff7a6196b90a039cedc19",
+      "date": "2016-09-13",
+      "photo": "57af042763a30a6155762da2a30976c6942335066cb41420096e99ff051ab032",
+      "model": "126e410158a9be74850882988f13e75a6bbc79414018819363e604bea19fa0d3",
+      "yaw": -1.6391878,
+      "note": "A green entrance and window grid fill a pale wall screened by a tall evergreen. The side porch is missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "9319e3ebb7508d76401c8815f264bb8a837bf4f9069f6475feffb410ee3d3730",
+        "note": "Added the left garage, upper rail, tile roof and narrow red steps. The hedge hides most of the large wall and prevents a window check.",
+        "registration": {
+          "x": -8086.52,
+          "z": 5148.17,
+          "yaw": -1.6391878,
+          "recordedX": -8081.71,
+          "recordedZ": 5147.83,
+          "source": "d99978f2990cfaddcadb20e2d5f6b48fc24362e8d64ff7a6196b90a039cedc19"
+        }
+      }
+    },
+    {
+      "id": "0034447",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+      "source": "45fb5251691128c353b886177cdf1d2eef103994f49f5de6fe59245d8513bdf4",
+      "date": "2016-09-13",
+      "photo": "cd9a9ef53494014e952fda1b49918c4af2d48f38142e2ad9aad072a384a633cb",
+      "model": "1a0244ff4e8ccc82d9ba8b07ecb642e8f6e19b929fe90c3952217982b2aab750",
+      "yaw": -1.3285244,
+      "note": "The flat front has two repeated doors in place of an arched upper window, black garage and red stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "1d4e103d3636148245ef883a5eed309356018bdf2fc9e7d3f6b25b44adbf83c5",
+        "note": "The left wing is recessed behind the low hedge and the taller gabled room. The red stairs rise along the garage to the inset landing.",
+        "registration": {
+          "x": -8077.4,
+          "z": 5149.33,
+          "yaw": -1.3285244,
+          "recordedX": -8072.65,
+          "recordedZ": 5148.72,
+          "source": "45fb5251691128c353b886177cdf1d2eef103994f49f5de6fe59245d8513bdf4"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "1d4e103d3636148245ef883a5eed309356018bdf2fc9e7d3f6b25b44adbf83c5",
+          "use": "Residential DAGid_136917_20261208 is consistent with the private garage and upper home entrance beside it.",
+          "roof": "Two levels with a broad shallow tile gable over the front room, behind which a lower roof crosses the recessed left wing.",
+          "doors": "The single dark garage sits to the left of the red steps. The pedestrian entrance is set back beside the upper room.",
+          "windows": "A wide shallow arch with dark trim is above the smaller square lower opening. A separate horizontal window spans the garage.",
+          "access": "Garage and steps each stop 0.33 m off the correct plane. The steps reach 41.33 m and the return clears the hedge."
+        }
+      }
+    },
+    {
+      "id": "0047366",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+      "source": "b8e345cdc247033a2e691162bd3068b3e88492ee37fdf711090fbf03754bcea5",
+      "date": "2016-09-13",
+      "photo": "f74b53e39081c94a9b693a1bdc05cb6347e44f771f72ebaa62a754da11216bed",
+      "model": "655afcfdfd148869af81ce03edeaf8a38d834e20343c0c80c6d7402c594665ca",
+      "yaw": -1.9317187,
+      "note": "The dark flat roof, street door and isolated windows omit both front gables and the large glazed bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "7b8972e61e7f3e7a45a94acf653ec155c0c5e72c93b43b95dfc4fdf35bb6a4db",
+        "note": "The cream and dark timber front now has a faceted bay, brick-sided stair and a narrow setback garage. A second view from the west shows the otherwise hidden garage and entry.",
+        "registration": {
+          "x": -8058.88,
+          "z": 5151.41,
+          "yaw": -1.9317187,
+          "recordedX": -8053.8,
+          "recordedZ": 5150.8,
+          "source": "b8e345cdc247033a2e691162bd3068b3e88492ee37fdf711090fbf03754bcea5"
+        },
+        "verification": {
+          "inspected": "2026-12-20",
+          "render": "7b8972e61e7f3e7a45a94acf653ec155c0c5e72c93b43b95dfc4fdf35bb6a4db",
+          "use": "Residential DAGid_136913_20261208 agrees with the house, raised entry and single private garage in the second view.",
+          "roof": "Two timber-trimmed front gables step down toward the low pitched roof over the inset garage. A tall chimney is on the right.",
+          "doors": "A dark garage sits back on the far left. The central brick flight leads to the upper entry just left of the projecting bay.",
+          "windows": "Dark divided panes wrap both bay returns and a smaller divided pair sits over the garage in the westward approach photo.",
+          "access": "Both the deep drive and brick stairs finish 0.33 m short of their doors. The walker reaches 41.18 m and returns from each."
+        }
+      }
+    },
+    {
+      "id": "0036390",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+      "source": "0c4c09252ed8c7cde6cb5725e00bc832400351e75554e405c9a602802791daff",
+      "date": "2016-09-13",
+      "photo": "4e411b3296c5c1b8577f5946ef38ea7bf36919e74bf130b87bc9a0190b0a6b37",
+      "model": "0776e41233245391ad4539357fe2f9803cc9745f56ada555e32a2c0e90c711b5",
+      "yaw": -1.4716601,
+      "note": "The tree masks a generic ground door. The inset white garage, staircase and balcony under the canopy are missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "b06acfb4a28e82cd1c9b0242e698756c954a568848c285711dd520352a3b0eec",
+        "note": "Added the light garage, red steps, lower window pair and upper rail behind the mapped tree. The branches hide the landing and much of the roof.",
+        "registration": {
+          "x": -8029.85,
+          "z": 5155.27,
+          "yaw": -1.4716601,
+          "recordedX": -8023.67,
+          "recordedZ": 5154.12,
+          "source": "0c4c09252ed8c7cde6cb5725e00bc832400351e75554e405c9a602802791daff"
+        }
+      }
+    },
+    {
+      "id": "0029419",
+      "segment": "5247000",
+      "angle": 4,
+      "baseline": "bbf9ef9d537471027b8fb49ca8c27464132476bd",
+      "source": "cdc05a50cccd0e450fce0461df4c76df595d99ea7a1532277475557306b29529",
+      "date": "2016-09-13",
+      "photo": "da36aaae74ab1a831f15306eff21a2ade1b9808d58fad1074a9aa240edafdd0f",
+      "model": "f476f8ff03da000e853c7a997671ae9c4c2edae6a5eea8ac7b45e3547b8066ac",
+      "yaw": -2.8585097,
+      "note": "A wall of apartment lights replaces a low garden front behind pickets. No stair reaches the front door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "escondido-north",
+        "model": "32526e2c6f73d2d744b72c8a2130a53e54434ddc58091fdc1590fcf5a95bc1d6",
+        "note": "The corner has a low roof, red steps, white pickets and a passable gate. Trees leave too little street evidence to confirm the window pattern or exact garden depth.",
+        "registration": {
+          "x": -7899.64,
+          "z": 5156.38,
+          "yaw": -2.8585097,
+          "recordedX": -7899.28,
+          "recordedZ": 5149.1,
+          "source": "cdc05a50cccd0e450fce0461df4c76df595d99ea7a1532277475557306b29529"
         }
       }
     }
