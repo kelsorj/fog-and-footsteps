@@ -1264,3 +1264,45 @@ test('East 42nd peach gable has a passage behind the transverse stair and a clea
   for (const [u, y] of [[0.62, bottom], [3.15, landing]])
     assert.ok(parts.some(p => p.base < y && p.top > y + 1.79 && contains(p.p, ...point(w, u, -0.04))))
 })
+
+const westIrving42 = new Map([
+  ['0125536', [[0, 1.98], [0, 8.58], [0, 5.18]]],
+  ['0059415', [[0, 4.46, 0, null, 3], [0, 0.98, 0, null, 3]]],
+  ['0048788', [[4, 2.87, 0, null, 6], [4, 6.62, 0, null, 6]]],
+  ['0117939', [[0, 4.61], [0, 1.26]]],
+  ['0073086', [[0, 2.47], [0, 6.77]]],
+  ['0101495', [[2, 2.94, 0, null, 5], [2, 6.41, 0, null, 5]]],
+  ['0135910', [[0, 2.19], [0, 6.49]]],
+  ['0153187', [[0, 6.42], [0, 0.89]]],
+  ['0153855', [[2, 2.32], [2, 7.43]]],
+  ['0124648', [[2, 9.0], [2, 3.35, -1.42]]],
+])
+
+test('West 42nd between Irving and Judah preserves the two drives and inset corner entry', t =>
+  check(t, westIrving42, 'irving42West', 'irving42West', ['-35_7', '-35_8']))
+
+test('Shirley Chisholm Village replaces only the old annex and keeps both streets and both courts accessible', async t => {
+  const { server, Batch, contains, Wall, terrain, measuredRoof, point } = await setup(t)
+  const { chisholmVillage, villagePlan } = await server.ssrLoadModule('/src/chisholmVillage.ts')
+  const raw = read('-35_8').b.find(l => l.id === '0004367')
+  assert.equal(villagePlan({ ...raw, id: '0135910' }), undefined)
+  assert.equal(villagePlan({ ...raw, p: raw.p.slice(1) }), undefined)
+  const lot = villagePlan(raw)
+  assert.equal(villagePlan(lot), undefined)
+  for (const near of [false, true]) {
+    const b = new Batch(terrain, {})
+    assert.equal(chisholmVillage(b, raw, near), undefined)
+    const parts = chisholmVillage(b, lot, near)
+    const open = pt => !parts.some(part => part.base < terrain.at(...pt) + 1.82 && contains(part.p, ...pt))
+    for (const pt of [[-8623, 2091], [-8662, 2077]]) assert.ok(open(pt))
+    const ring = [...lot.p].reverse()
+    for (const [start, end, u] of [[2, 1, 33.14], [0, 26, 5.52], [0, 26, 25.24]]) {
+      const wall = new Wall(b, ...ring[start], ...ring[end])
+      const door = point(wall, u, -0.06)
+      assert.ok(!open(door))
+      assert.equal(measuredRoof(lot, ...door), lot.top)
+      for (let d = 0.08; d < 10; d += 0.15)
+        for (const shift of [-0.33, 0, 0.33]) assert.ok(open(point(wall, u + shift, d)))
+    }
+  }
+})
