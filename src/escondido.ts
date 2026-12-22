@@ -59,12 +59,12 @@ export function saddle(w: Wall, parts: Part[], y: number, top: number, depth: nu
   parts.push(volume(w, w.len / 2, -depth / 2, w.len * (across ? 1 : 0.34), depth * (across ? 0.34 : 1), y, top))
 }
 
-export function pickets(w: Wall, parts: Part[], near: boolean) {
+export function pickets(w: Wall, parts: Part[], near: boolean, color = ivory) {
   const y = w.b.at(...point(w, w.len / 2, 0))
   parts.push(volume(w, w.len / 2, 0, w.len, 0.11, y - 0.46, y + 1.02))
-  for (const h of [0.21, 0.82]) w.ledge(ivory, w.len / 2, y + h, w.len, 0.087, 0.075)
+  for (const h of [0.21, 0.82]) w.ledge(color, w.len / 2, y + h, w.len, 0.087, 0.075)
   if (near) for (let j = 0; j < w.len; j += 0.148)
-    w.ledge(ivory, j, w.b.at(...point(w, j, 0)) + 0.52, 0.091, 1.04, 0.06, 0.06)
+    w.ledge(color, j, w.b.at(...point(w, j, 0)) + 0.52, 0.091, 1.04, 0.06, 0.06)
 }
 
 export function escondido(b: Batch, lot: Building, near: boolean, access?: Access) {
