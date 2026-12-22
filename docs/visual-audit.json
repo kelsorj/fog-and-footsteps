@@ -44650,7 +44650,31 @@
       "photo": "b48d449d2b82ac831ede5ed2c25d2eea3d722b76450a6e3e2ffc8c427f2824ce",
       "model": "dc544e2c07f9122e1fb9243c86c83cbd215b2ed805246f00615c951e63982f9e",
       "finding": "obscured",
-      "note": "A black car and yellow row appear on the right. The central wall belongs to 0092640 in the model."
+      "note": "A black car and yellow row appear on the right. The central wall belongs to 0092640 in the model.",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "16b7dc411cbf8dbd2d2e6a375076bc45516d1a255c98930372775c8bc53aac7b",
+        "note": "The adjusted view shows the staggered rooms and white garage rails beside the cream arch. Kept the original obstructed result and left the hidden gate partial.",
+        "registration": {
+          "x": -9115.35,
+          "z": 4418.53,
+          "yaw": 2.0058995,
+          "recordedX": -9115.35,
+          "recordedZ": 4418.53,
+          "source": "edad5bd03da1dbc2bc1149b9a302028c74a5d9227a95db6fbf69ab75d57e36dd",
+          "photoYaw": 2.0909877,
+          "zoom": 2.5
+        },
+        "alignedBaseline": {
+          "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+          "source": "edad5bd03da1dbc2bc1149b9a302028c74a5d9227a95db6fbf69ab75d57e36dd",
+          "date": "2016-07-10",
+          "photo": "a03c2e8c79f34aadfa5639154ee90dbda7e2d66a77d9a3787be102143c7ccbcd",
+          "model": "bed5f5a59371ab6a2810835e7269c92f5d9bad0d8633b95ea252f61116eebfd2",
+          "yaw": 2.0058995,
+          "note": "Flat brown front with no apricot projection in the down-block view."
+        }
+      }
     },
     {
       "id": "0102779",
@@ -44692,7 +44716,31 @@
       "photo": "112c972e604e87d1d931251fd466418b0a392f5e790baa5d9bbeeae798c948ab",
       "model": "20134e13bc23355e26810389c92b99d2413ee168feb2c3c54de46c9ea0ecc7de",
       "finding": "partial",
-      "note": "A yellow house and the adjoining front are visible beyond the corner pole, with a parked car obscuring the garage."
+      "note": "A yellow house and the adjoining front are visible beyond the corner pole, with a parked car obscuring the garage.",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "8768290f8b198934d8cf82fa4a47ad37f44206ee4cfe2b7dd598b193cd8903d3",
+        "note": "Checked the pale upper wall, banded chimney and stone below the sash. The pole and truck hide part of the entry and garage.",
+        "registration": {
+          "x": -9112.06,
+          "z": 4390.88,
+          "yaw": 1.9419749,
+          "recordedX": -9112.06,
+          "recordedZ": 4390.88,
+          "source": "23e569272a9fd13721a6125a9594b03e324686007c74f613b4c3d74484734a14",
+          "photoYaw": 2.0339926,
+          "zoom": 3.0
+        },
+        "alignedBaseline": {
+          "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+          "source": "23e569272a9fd13721a6125a9594b03e324686007c74f613b4c3d74484734a14",
+          "date": "2016-07-10",
+          "photo": "4f87f4986591bf1583414053cab7ab87a02dc2aea5827e02c7bf0ce51ef4bf89",
+          "model": "b3737309ffc28107ca585107468cb3db0ebbab852e8fdd1dc9d5271f47a55cb3",
+          "yaw": 1.9419749,
+          "note": "Brown flat front behind the corner, no yellow hip or chimney."
+        }
+      }
     },
     {
       "id": "0076415",
@@ -395101,6 +395149,631 @@
           "source": "2324c8e61064efd261bff648af8786d14194e395215fd88bef38543ca2102eac",
           "photoYaw": -1.093228,
           "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0086928",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "5bfab179be9e4d5d81891b0e0b87f083f4c10cdd0f97a8b6bdf4e10928a6ee68",
+      "date": "2016-07-10",
+      "photo": "a0d86ad906b2c66ef84c0e43b2f2f0780e5a32dd65736c4fd80352142d9de733",
+      "model": "d3b5d57d92d40d566b5278c775a2043dd8cabb7b64a04655b442283e36782e3f",
+      "yaw": 2.0531676,
+      "note": "Light parapet, ordinary upper windows and no balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "2d4185ed489f5254573c3c8ea82a62c7b20bb706847dbfe30c934f846a4c6272",
+        "note": "Rechecked the low red parapet, slender balcony, brick base and dark garage. A car blocks the left opening below the rail.",
+        "registration": {
+          "x": -9113.87,
+          "z": 4407.69,
+          "yaw": 2.0531676,
+          "recordedX": -9113.87,
+          "recordedZ": 4407.69,
+          "source": "5bfab179be9e4d5d81891b0e0b87f083f4c10cdd0f97a8b6bdf4e10928a6ee68",
+          "photoYaw": 2.1666583,
+          "zoom": 2.1
+        }
+      }
+    },
+    {
+      "id": "0092640",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "edad5bd03da1dbc2bc1149b9a302028c74a5d9227a95db6fbf69ab75d57e36dd",
+      "date": "2016-07-10",
+      "photo": "86cc86542eab559023b0b28e611d1f5328bd152df85c290e4b954e2d22cbcd51",
+      "model": "b8a90d7fe5ce7aa7c93c3bb727266f528465a0ce7bd05d299ea2f0e8d91a6954",
+      "yaw": 2.1206607,
+      "note": "Brown box with one flat ground entry rather than the projecting pale room and iron gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "ff9039fd1bf5f6a0c499cdb4e003f38952d21a8b1a037c5c994e0c2a664f47d4",
+        "note": "Checked paired dark windows, higher right hip, divided garage panels and lamps on both sides of the grille. A car overlaps the threshold.",
+        "registration": {
+          "x": -9115.35,
+          "z": 4418.53,
+          "yaw": 2.1206607,
+          "recordedX": -9115.35,
+          "recordedZ": 4418.53,
+          "source": "edad5bd03da1dbc2bc1149b9a302028c74a5d9227a95db6fbf69ab75d57e36dd",
+          "photoYaw": 2.2399412,
+          "zoom": 1.6
+        }
+      }
+    },
+    {
+      "id": "0089776",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "83b8f99631044803a262980a65d1af6865563d2b38c5ad65e406c3ea84aadfbf",
+      "date": "2016-07-10",
+      "photo": "c95c7ab1377d2166380416dbc8db88d6cde79699e921c33442978e85643bb00e",
+      "model": "978bfab818c2a3651369dbdfdb517c38ca98645fba2a4124913e17c80143beeb",
+      "yaw": 2.1002302,
+      "note": "Plain light-edged box without a tiled cap or balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "af27f6b159c467c10aa6feb6e954cd8a4d1078454e39ed0879c453618a512459",
+        "note": "Matched the ochre right room and narrow iron balcony under the left window. A parked sedan hides the drive and approach.",
+        "registration": {
+          "x": -9116.43,
+          "z": 4429.73,
+          "yaw": 2.1002302,
+          "recordedX": -9116.43,
+          "recordedZ": 4429.73,
+          "source": "83b8f99631044803a262980a65d1af6865563d2b38c5ad65e406c3ea84aadfbf",
+          "photoYaw": 2.1869412,
+          "zoom": 2.2
+        }
+      }
+    },
+    {
+      "id": "0105361",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "c9a8ef25ee331cad56336749f935eab24c7493482a233405f1611622cdff2c24",
+      "date": "2016-07-10",
+      "photo": "75cfcbdb97933b0e3cd3402b5286a4a726e6d69f7c96cf7b2f172e93986aeda2",
+      "model": "362c19b457a5040af0692815a9cfa0f0979b307a7ccbbd2e8e2910f9731eb1e6",
+      "yaw": 2.2302819,
+      "note": "Dark level frontage with no change in roof height.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "1e09cbc8a03c0abc77000d4e455074b0539d76393d27f5e592045bebc80abfeb",
+        "note": "Checked cream upper walls, light balcony and stone around garage lights. Only the top of the right opening is visible.",
+        "registration": {
+          "x": -9117.54,
+          "z": 4440.92,
+          "yaw": 2.2302819,
+          "recordedX": -9117.54,
+          "recordedZ": 4440.92,
+          "source": "c9a8ef25ee331cad56336749f935eab24c7493482a233405f1611622cdff2c24",
+          "photoYaw": 2.2849584,
+          "zoom": 1.9
+        }
+      }
+    },
+    {
+      "id": "0107927",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "c9a8ef25ee331cad56336749f935eab24c7493482a233405f1611622cdff2c24",
+      "date": "2016-07-10",
+      "photo": "84228e8c925e319bb1e24100a861c710248b4101badadaedf9423ecdb834ac67",
+      "model": "6012ffb246fda9a7925c81fb94f05710d1993cc283090a25523fc841fab27529",
+      "yaw": 2.0738064,
+      "note": "Dark flat frontage in place of a hipped projecting room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "6ab2a07fea6461e8292202e83c6be2ccd840f3bc280141502871f786435f82e5",
+        "note": "Checked white walls, dark window trim and arch below the right-hand projection. Topiary hides the doorway.",
+        "registration": {
+          "x": -9117.54,
+          "z": 4440.92,
+          "yaw": 2.0738064,
+          "recordedX": -9117.54,
+          "recordedZ": 4440.92,
+          "source": "c9a8ef25ee331cad56336749f935eab24c7493482a233405f1611622cdff2c24",
+          "photoYaw": 2.1645287,
+          "zoom": 2.6
+        }
+      }
+    },
+    {
+      "id": "0102779",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "aaa24c9e30d2508ecbe7710d3ef8e01842ccac159e42090cfd0d4d9728bac2c1",
+      "date": "2016-07-10",
+      "photo": "64b4d918c364a677756af6221629b4026feb96d6bbc84fdfee374c4897eda190",
+      "model": "290eb2042089640420221a4be870b237800c8b92326494c9963d258dee067833",
+      "yaw": 2.1406816,
+      "note": "Wide rectangular upper windows and a flat dark cap without vent or chimney.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "9819b20a0badb409e2ec6a8f09b44da7374e6c44e7d3280f13a764ea7998a5de",
+        "note": "Checked mustard projection, round vent, white lower sash rail and chimney. Right part of the front is cut off in the close view and vehicles cover the base from farther away.",
+        "registration": {
+          "x": -9118.82,
+          "z": 4452.23,
+          "yaw": 2.1406816,
+          "recordedX": -9118.82,
+          "recordedZ": 4452.23,
+          "source": "aaa24c9e30d2508ecbe7710d3ef8e01842ccac159e42090cfd0d4d9728bac2c1",
+          "photoYaw": 2.2119584,
+          "zoom": 2.3
+        }
+      }
+    },
+    {
+      "id": "0056164",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "aaa24c9e30d2508ecbe7710d3ef8e01842ccac159e42090cfd0d4d9728bac2c1",
+      "date": "2016-07-10",
+      "photo": "dd28dacd5258e7b59685fbac7cad5a5a1b35a86729bd0371b6a526c454ccd2cf",
+      "model": "1e7f673c103aa060aa185de070ff855eb3d16bcafe7b05708cc6a8d6c05441dc",
+      "yaw": 2.0216761,
+      "note": "Brown flush frontage with no railing or chimney.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "d985abf8c5428d03484806326b6656993cc9d55339c1ba99e7542d72f673e507",
+        "note": "Checked the gray parapet, dark capped stack and iron balcony against the neighboring yellow wall. A van covers the lower front.",
+        "registration": {
+          "x": -9118.82,
+          "z": 4452.23,
+          "yaw": 2.0216761,
+          "recordedX": -9118.82,
+          "recordedZ": 4452.23,
+          "source": "aaa24c9e30d2508ecbe7710d3ef8e01842ccac159e42090cfd0d4d9728bac2c1",
+          "photoYaw": 2.0944558,
+          "zoom": 3.0
+        }
+      }
+    },
+    {
+      "id": "0122375",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "11ad6d6e39d1bec517d31e99797e18989b1ea94143daf6038b1091a9406342a4",
+      "date": "2016-07-10",
+      "photo": "c28e4c3b630a4ec62d99d1d80356a376a0457c40b0714d906ab8e4c7be72c24f",
+      "model": "d60bcb6b3fb2284466c1b508b5350c9a9d06bad84364f5ef4e68f0e289638426",
+      "yaw": 2.0748856,
+      "note": "Flat dark house, no stack or change of roof plane.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "ad5e836221eac4c7e4c15aefb27ec89b46536b2c696338f66851cf56a569f2fa",
+        "note": "Rechecked coral chimney, red hip and broad window. Tree and screen obscure the lower openings.",
+        "registration": {
+          "x": -9120.11,
+          "z": 4464.07,
+          "yaw": 2.0748856,
+          "recordedX": -9120.11,
+          "recordedZ": 4464.07,
+          "source": "11ad6d6e39d1bec517d31e99797e18989b1ea94143daf6038b1091a9406342a4",
+          "photoYaw": 2.1415967,
+          "zoom": 2.6
+        }
+      }
+    },
+    {
+      "id": "0116068",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "afedc9f46ee2d36e71619bd668e830f625a5c4499d0af4d7890709d241205e99",
+      "date": "2016-07-10",
+      "photo": "0cbd8f9e068f8a660fbc6d429a33feef189197eb09d679e564c52ebdc59a5e59",
+      "model": "cf76ef0ff0315fa48a7cd4c67d241510a8600b200f353edb591707257092db91",
+      "yaw": 2.1587229,
+      "note": "Brown box with no gable or pair of tall windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "244eda476ebf2791018ef9317006fa50f759b98a13e3efb95571134b41d90010",
+        "note": "Matched the two dark sills and brackets, pale gabled end and garage under the pair. Car blocks the threshold and right side.",
+        "registration": {
+          "x": -9121.11,
+          "z": 4475.91,
+          "yaw": 2.1587229,
+          "recordedX": -9121.11,
+          "recordedZ": 4475.91,
+          "source": "afedc9f46ee2d36e71619bd668e830f625a5c4499d0af4d7890709d241205e99",
+          "photoYaw": 2.2302167,
+          "zoom": 2.2
+        }
+      }
+    },
+    {
+      "id": "0119204",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "afedc9f46ee2d36e71619bd668e830f625a5c4499d0af4d7890709d241205e99",
+      "date": "2016-07-10",
+      "photo": "a75f34601afee901dfd019e8e90d911207d28a72910adfaef0bc4ed02fae9dc2",
+      "model": "207a9865e28619c068556ffeb85637528d69e49a3312384f37e9894ce4f028f2",
+      "yaw": 2.0343968,
+      "note": "Flat brown front with split upper windows rather than the wide framed sash under a projecting cap.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "979624baf16487aeae1239133f41b9c423181da48cfa3b4a43e3094f01be6718",
+        "note": "Compared the lower openings beside the arched neighbor and checked the chimney bands and hood from opposite the house. The shrub covers part of the garage panel but leaves its outline and position visible.",
+        "registration": {
+          "x": -9121.11,
+          "z": 4475.91,
+          "yaw": 2.0343968,
+          "recordedX": -9121.11,
+          "recordedZ": 4475.91,
+          "source": "afedc9f46ee2d36e71619bd668e830f625a5c4499d0af4d7890709d241205e99",
+          "photoYaw": 2.0981588,
+          "zoom": 2.9
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "979624baf16487aeae1239133f41b9c423181da48cfa3b4a43e3094f01be6718",
+          "use": "Residential DAGid_135433_20261208 between the cream gable and pale balcony.",
+          "roof": "Two levels with a flat white-edged parapet and a left chimney with two pale bands.",
+          "doors": "Narrow white-edged entrance left and larger blue segmented garage right, with a shrub by its outer jamb.",
+          "windows": "Blue stucco, single white-trimmed three-part window with low cross rail and separate projecting white hood.",
+          "access": "Walked from the sidewalk to the drive at 14.60 m and entry at 14.59 m and back to the starting line."
+        }
+      }
+    },
+    {
+      "id": "0108647",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "4114c0e71397a47bcdb138bfa6e0b7037ad96f73d76df0a2cbed4acfe0c16541",
+      "date": "2016-07-10",
+      "photo": "16f6a426d05cecf509468ac527e7f34819d7c408d1fd9030a7895537922908ae",
+      "model": "2cf3634b3a5128e19e2583fe297667fb8a5f6dac6c8b2fb3ff6563b2b5a796e2",
+      "yaw": 2.0853893,
+      "note": "Flat brown facade missing the balcony and pale projecting room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "81f9e70f9bed6e9f9544f1af02fa7d4449db9fdaf8b9f3ac77d34a1a42df74d3",
+        "note": "Rechecked cream room over arched opening and the white rail using the two views beside the blue chimney. Car and hedge conceal the lower door.",
+        "registration": {
+          "x": -9122.85,
+          "z": 4488.07,
+          "yaw": 2.0853893,
+          "recordedX": -9122.85,
+          "recordedZ": 4488.07,
+          "source": "4114c0e71397a47bcdb138bfa6e0b7037ad96f73d76df0a2cbed4acfe0c16541",
+          "photoYaw": 2.1627833,
+          "zoom": 2.4
+        }
+      }
+    },
+    {
+      "id": "0098588",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "a1e6f8dceffec66450c88d768bb54792452c7a5a752d9e06aa38d17dafc5ecc9",
+      "date": "2016-07-10",
+      "photo": "4e562ed23a5b60302dfb2fb98358057ea165db2ff313648306f721155e8c27b9",
+      "model": "8ecebb7ed367728492bff5c521957bc9b3bfb2c57626b49c96080a2c5cc1ac06",
+      "yaw": 2.1547426,
+      "note": "Flush brown house, no paired hip or balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "e177a9b690fe83a02fd10d27fb86877779a848a92eb5af7d4433ac44dea4634f",
+        "note": "Checked olive trim, two tiled roof sections, narrow right sash and balcony above the planted edge. Tall shrubs obscure the ground floor.",
+        "registration": {
+          "x": -9124.04,
+          "z": 4499.66,
+          "yaw": 2.1547426,
+          "recordedX": -9124.04,
+          "recordedZ": 4499.66,
+          "source": "a1e6f8dceffec66450c88d768bb54792452c7a5a752d9e06aa38d17dafc5ecc9",
+          "photoYaw": 2.2732795,
+          "zoom": 2.1
+        }
+      }
+    },
+    {
+      "id": "0094143",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "a1e6f8dceffec66450c88d768bb54792452c7a5a752d9e06aa38d17dafc5ecc9",
+      "date": "2016-07-10",
+      "photo": "3b247e8b1431e7bfd34041b04d849b47f551e32eab5379345a74c729778cf370",
+      "model": "8912b4a3058e9a85023c57b582788737293797768c70f1feec148ef3cf86d092",
+      "yaw": 2.0376895,
+      "note": "Plain dark front, no rail under the upper window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "15a427cc1df9335281593266d608951370519dd030756e7b353ba1af7b4dae79",
+        "note": "Checked silver walls, white balcony and light hip at the hedge. The drive lights are visible but the approach is hidden.",
+        "registration": {
+          "x": -9124.04,
+          "z": 4499.66,
+          "yaw": 2.0376895,
+          "recordedX": -9124.04,
+          "recordedZ": 4499.66,
+          "source": "a1e6f8dceffec66450c88d768bb54792452c7a5a752d9e06aa38d17dafc5ecc9",
+          "photoYaw": 2.1150932,
+          "zoom": 2.7
+        }
+      }
+    },
+    {
+      "id": "0098731",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "9e471af087f43b136d7e1b6ed09b379d13f5354091a2e24f39db638cd17c082a",
+      "date": "2016-07-10",
+      "photo": "00bea210220059d81a95312e14dc89a47f0a59436d42fd7f41d49c8eb8afb6bd",
+      "model": "f115c9955fbeb028955fdb6e9b8bd840186fe4d7849cf819073b79665d6b472d",
+      "yaw": 2.101626,
+      "note": "Flat frontage and standard dark door with no security lattice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "a717acdd4cca305b5ceb1bff16b370b566ad13b8a75465968c549d8daea38fae",
+        "note": "Checked light wall, larger left window over the drive and right barred recess. The near frame clips the right gate and a hedge covers its base farther back.",
+        "registration": {
+          "x": -9125.13,
+          "z": 4511.38,
+          "yaw": 2.101626,
+          "recordedX": -9125.13,
+          "recordedZ": 4511.38,
+          "source": "9e471af087f43b136d7e1b6ed09b379d13f5354091a2e24f39db638cd17c082a",
+          "photoYaw": 2.1532795,
+          "zoom": 2.3
+        }
+      }
+    },
+    {
+      "id": "0080385",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "9e471af087f43b136d7e1b6ed09b379d13f5354091a2e24f39db638cd17c082a",
+      "date": "2016-07-10",
+      "photo": "d75ab0a15b863d283b6990fdfc05279a9b5107f2e491a6db982e951b7092c88a",
+      "model": "f96658ff97b072cea51f0b3d8842c2b58b37dfe29ca5691c9b070571ad35e674",
+      "yaw": 2.0061821,
+      "note": "Brown house with generic shop-like lower windows and no stone surround.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "a9d22988a5e55cab303fa06344d0c63ba8fb793b095f2b40aab0f854a49cb806",
+        "note": "Checked vertical siding, narrow left window, higher horizontal right window and contrasting lower masonry. Partial van cover and planting leave the exact width of the glazed opening uncertain.",
+        "registration": {
+          "x": -9125.13,
+          "z": 4511.38,
+          "yaw": 2.0061821,
+          "recordedX": -9125.13,
+          "recordedZ": 4511.38,
+          "source": "9e471af087f43b136d7e1b6ed09b379d13f5354091a2e24f39db638cd17c082a",
+          "photoYaw": 2.0563137,
+          "zoom": 3.0
+        }
+      }
+    },
+    {
+      "id": "0070399",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "74fb48702486f366438074daf1806d180f0b86197ede4acbb66f65f4a3eea9eb",
+      "date": "2016-07-10",
+      "photo": "9fcc3a50d81b21f8efdc3d18687027b70528a777cadd52477cdee16a10611f25",
+      "model": "61f63ad4b9404c018fcd036a165e1acf6f55edd0491608fc9eccc14049e3772d",
+      "yaw": 2.0236759,
+      "note": "Flat box without the yellow projecting room or a roof break.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "c15338e03cf1d39e2ce7b4a60cacd99b5c6d25617c676bf2cebd4752b69c3167",
+        "note": "Rechecked warm tiled roof, setback and divided left window. Vehicles cover most of the lower front.",
+        "registration": {
+          "x": -9126.08,
+          "z": 4523.02,
+          "yaw": 2.0236759,
+          "recordedX": -9126.08,
+          "recordedZ": 4523.02,
+          "source": "74fb48702486f366438074daf1806d180f0b86197ede4acbb66f65f4a3eea9eb",
+          "photoYaw": 2.1100416,
+          "zoom": 2.6
+        }
+      }
+    },
+    {
+      "id": "0107997",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "bbd3cfaeb72d80da8485d0939753761e22a39ed397ab517732ae08995a32f5d8",
+      "date": "2016-07-10",
+      "photo": "f38447be03cbde0f92b550057d49c389c7d0d8cf301ae197865cb6cf1e686413",
+      "model": "95ad5fc2e8846de344000b91485cc9296c49037ba5671451d902e00b37f6a240",
+      "yaw": 2.078302,
+      "note": "Plain rectangular frontage with no clay roof or balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "9dc65a36c08ff48c9e31fed77984413da139c04f1103de92e67b092ef06cfe85",
+        "note": "Matched the brown tiled roof, projecting sand-colored room and small dark rail. Street sign and parked vehicles conceal details below.",
+        "registration": {
+          "x": -9126.43,
+          "z": 4534.66,
+          "yaw": 2.078302,
+          "recordedX": -9126.43,
+          "recordedZ": 4534.66,
+          "source": "bbd3cfaeb72d80da8485d0939753761e22a39ed397ab517732ae08995a32f5d8",
+          "photoYaw": 2.1530891,
+          "zoom": 2.3
+        }
+      }
+    },
+    {
+      "id": "0106470",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "98501fcefb0bd428257d66cc7405aab9f3cc99646adb6d59f5fa945ae4e694d3",
+      "date": "2016-07-10",
+      "photo": "8cac60cf39ce04064db68caaf7820f3d5056866c6a8ad71ceee63d368b59e72c",
+      "model": "d1649b1d8317830a7aee6479c346061e334d795c0dd3f2808689095c81bdb417",
+      "yaw": 2.143717,
+      "note": "Dark level upper story with a flush ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "73bb21c81fb89730fdfca0ee34b049c9d968b387a6fe595e9daa1e6fb5719f92",
+        "note": "Checked the left narrow light, broad right projection and raised parapet. Used the newer Vicente cross view for the white finish. Car occludes the entrances.",
+        "registration": {
+          "x": -9127.17,
+          "z": 4545.86,
+          "yaw": 2.143717,
+          "recordedX": -9127.17,
+          "recordedZ": 4545.86,
+          "source": "98501fcefb0bd428257d66cc7405aab9f3cc99646adb6d59f5fa945ae4e694d3",
+          "photoYaw": 2.1954201,
+          "zoom": 2.0
+        }
+      }
+    },
+    {
+      "id": "0123165",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "2219118b5a70928aa53d19b794abfdeb58593de202fee9b44ba41db666d78d8a",
+      "date": "2024-09-11",
+      "photo": "5c253dba8ea7a7dda4fdb62708e0806c794cb636e355a95be13b65da6a4e031a",
+      "model": "5513b740943c0cd6b47b7c273373a8bf54d3eb60a0f81300d5a11b576aa342a9",
+      "yaw": -2.1231135,
+      "note": "Brown two-window house with no upper band or chimney.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "b2b4d345bfe6c966166f315190624c29f8cd5b6cef68941b8816ae83cab8ce08",
+        "note": "Checked the pink finish, band under unequal windows and stack on the left in the 2024 cross view. Planting overlaps the entry.",
+        "registration": {
+          "x": -9121.47,
+          "z": 4600.53,
+          "yaw": -2.1231135,
+          "recordedX": -9121.47,
+          "recordedZ": 4600.53,
+          "source": "2219118b5a70928aa53d19b794abfdeb58593de202fee9b44ba41db666d78d8a",
+          "photoYaw": -2.091657,
+          "zoom": 3.2
+        }
+      }
+    },
+    {
+      "id": "0122791",
+      "segment": "2011000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "3de668db66544c43cc43d10ec18ce5ad6e59ff3ae3071a065caba7b222db7744",
+      "date": "2024-09-11",
+      "photo": "7f28453d179cc02d087447a77a300bc982a205943369d28f609e2008101bb6a0",
+      "model": "adec90a3f61f2bf1cdfb97b970e4a3c585b8a4c1cec551136a8dda3af252c045",
+      "yaw": -2.1706432,
+      "note": "Brown flat house with a pale garage instead of a dark drive under a pitched roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "580ce15524bd8189c6407931fbdc1f7e836fc372a5802a3eb33d060455279b9d",
+        "note": "Matched the slate-blue chimney and hip, single broad sash and dark garage from Vicente. Entry is in deep shadow next to the screened bay.",
+        "registration": {
+          "x": -9125.21,
+          "z": 4600.18,
+          "yaw": -2.1706432,
+          "recordedX": -9125.21,
+          "recordedZ": 4600.18,
+          "source": "3de668db66544c43cc43d10ec18ce5ad6e59ff3ae3071a065caba7b222db7744",
+          "photoYaw": -2.1110693,
+          "zoom": 2.5
+        }
+      }
+    },
+    {
+      "id": "0108974",
+      "segment": "12823000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "5eb823966f18fd70f4999a8c25e3c5769f862e14a6ab50d92e6d91c5866d5ee0",
+      "date": "2016-07-10",
+      "photo": "66a4547e2024cb6921d7be8ee7e5414b11c62ddcf08977adfa84bb6bdd034f10",
+      "model": "f920e660e7e458c184e45c29440c5886dd3017fec5da59a73d8096051c2dfed3",
+      "yaw": 1.9791211,
+      "note": "Dark flat corner with no upper return or masonry base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "9965630dd2ac99bf181962176d051777cebb542a8472a8a5211db0b8d76591ea",
+        "note": "Checked the Ulloa hip, horizontal courses, dark corner window and lower garage against a second corner view. Truck, trees and pole conceal some of both fronts.",
+        "registration": {
+          "x": -9111.26,
+          "z": 4385.85,
+          "yaw": 1.9791211,
+          "recordedX": -9111.26,
+          "recordedZ": 4385.85,
+          "source": "5eb823966f18fd70f4999a8c25e3c5769f862e14a6ab50d92e6d91c5866d5ee0",
+          "photoYaw": 2.0944558,
+          "zoom": 2.7
+        }
+      }
+    },
+    {
+      "id": "0111136",
+      "segment": "13272000",
+      "angle": 4,
+      "baseline": "2b74d9cf1c3f5026128b51757452ef076c9a1f21",
+      "source": "eb49c8aa47237dd34195da6a29c4b355b10dfa93a25289cfe8a849fc694d5363",
+      "date": "2024-09-11",
+      "photo": "9c8393ab5fd3663d6024eda10cfd9239d24e932365e862b5e2c4d7e4c20552ad",
+      "model": "a9e68caa6c3d00bfb821b8e63ecbe32fb49e67b88affa4410b4b99b1fe59dca6",
+      "yaw": -2.3651002,
+      "note": "Long flat brown building with evenly spaced windows on Vicente and no bay or fence.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ulloa-45-west",
+        "model": "1516de0ed3d3a5d14e5a6dde8672b6385d1d93f251bfda21ed82e33a4dabec9e",
+        "note": "Rechecked the hip, white pickets, porthole, side door and drive. Modeled the visible dark upper screen. It conceals the corner glazing.",
+        "registration": {
+          "x": -9128.36,
+          "z": 4599.92,
+          "yaw": -2.3651002,
+          "recordedX": -9128.36,
+          "recordedZ": 4599.92,
+          "source": "eb49c8aa47237dd34195da6a29c4b355b10dfa93a25289cfe8a849fc694d5363",
+          "photoYaw": -2.2869486,
+          "zoom": 1.6
         }
       }
     }

@@ -271,3 +271,18 @@ export function tileEdge(face: Wall, y: number) {
     face.b.rod(i % 2 ? 0xb6664d : 0xae5641, face.pt(x, y + 0.18, -0.06), face.pt(x, y + 0.03, 0.34), 0.129)
   }
 }
+
+// Several of the sliding windows have no upper transom. The horizontal
+// rail on the remaining sashes is given as a distance above the sill.
+export function sash(w: Wall, u: number, y: number, width: number, height: number, panes: number,
+  rail = 0, trim = ivory, out = 0) {
+  const left = u - width / 2
+  w.face('flat', trim, left, y, width, height, out + 0.025)
+  w.face('flat', slate, left + 0.072, y + 0.07, width - 0.144, height - 0.14, out + 0.041)
+  for (let i = 1; i < panes; i++) {
+    const offset = panes === 3 ? (i === 1 ? 0.23 : 0.77) : i / panes
+    w.face('flat', trim, left + width * offset - 0.027, y, 0.054, height, out + 0.057)
+  }
+  if (rail) w.ledge(trim, u, y + rail, width, 0.052, 0.052, out + 0.071)
+  w.ledge(trim, u, y, width + 0.083, 0.071, 0.17, out + 0.069)
+}

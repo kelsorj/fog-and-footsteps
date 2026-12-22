@@ -1,5 +1,5 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { arch, iron, slate, ivory, panel, point, roundel, shell, shrub, windowPane, type Part } from './houseDetails'
+import { arch, iron, sash, ivory, panel, point, roundel, shell, shrub, windowPane, type Part } from './houseDetails'
 import { block } from './surveyDetails'
 import { approach } from './escondido'
 import { avenueSteps, balcony, roomRoof } from './rowHouse'
@@ -81,21 +81,6 @@ export const vicente45EastSite = (id: string) => id === corner || homes.has(id)
 
 function facade(b: Batch, lot: Building, e: number) {
   return new Wall(b, ...lot.p[e], ...lot.p[(e + 1) % lot.p.length])
-}
-
-// Several of the sliding windows have no upper transom. The horizontal
-// rail on the remaining sashes is given as a distance above the sill.
-function sash(w: Wall, u: number, y: number, width: number, height: number, panes: number,
-  rail = 0, trim = ivory, out = 0) {
-  const left = u - width / 2
-  w.face('flat', trim, left, y, width, height, out + 0.025)
-  w.face('flat', slate, left + 0.072, y + 0.07, width - 0.144, height - 0.14, out + 0.041)
-  for (let i = 1; i < panes; i++) {
-    const offset = panes === 3 ? (i === 1 ? 0.23 : 0.77) : i / panes
-    w.face('flat', trim, left + width * offset - 0.027, y, 0.054, height, out + 0.057)
-  }
-  if (rail) w.ledge(trim, u, y + rail, width, 0.052, 0.052, out + 0.071)
-  w.ledge(trim, u, y, width + 0.083, 0.071, 0.17, out + 0.069)
 }
 
 // A single survey outline includes both the apartment corner and the
