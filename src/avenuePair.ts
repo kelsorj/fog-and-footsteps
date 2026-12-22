@@ -181,7 +181,7 @@ export function gableSweeps(room: Wall, eave: number, color: number) {
 // A row can reverse its garage and low living room while retaining the
 // half-story offset, roof over the landing and central stair cutout.
 export function splitRooms(b: Batch, lot: Building, parts: Part[], h: PairHouse,
-  tile: number, step: number, near: boolean, access?: Access) {
+  tile: number, step: number, near: boolean, access?: Access, run = 1.92) {
   const { door, eave, paint, width, recess = 0 } = h
   const mirrored = h.project === 'right', dir = mirrored ? -1 : 1
   const floor = eave - 4.07, lower = eave - 1.17
@@ -198,7 +198,6 @@ export function splitRooms(b: Batch, lot: Building, parts: Part[], h: PairHouse,
   const wing = mirrored ? panel(w, 0, z, 0) : panel(w, a, w.len, 0)
   roomRoof(wing, parts, { ...h, eave: lower }, h.roof === 'flat' ? 'flat' : 'slope', tile, eave - 0.19, 3.89)
   if (h.roof !== 'flat') roomRoof(cap, parts, { ...h, eave: lower }, 'hip', tile, lower + 0.51, 1.65)
-  const run = 1.92
   stoop(entry, door, width, floor, run, near, access, step)
   return { w, high, low, entry, a, z, x, u, dir, floor, run, lower }
 }
