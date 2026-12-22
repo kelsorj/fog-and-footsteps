@@ -4068,3 +4068,63 @@ const eastMoraga44 = new Map([
 
 test('East 44th below Moraga keeps the gate and drive facing Noriega and the picket openings clear', t =>
   check(t, eastMoraga44, 'moraga44East', 'moraga44East', '-36_11'))
+
+
+
+const westMoraga44 = new Map([
+  ['0143307', [[2, 2.48], [2, -0.51, -3.89, 23.41, null, 0.65, 3.67]]],
+  ['0143960', [[4, 2.4], [4, -0.51, -3.945, 23.57, null, 0.65, 3.67]]],
+  ['0143139', [[4, 2.39], [4, -0.51, -3.847, 23.75, null, 0.65, 3.67]]],
+  ['0137855', [[4, 2.48], [4, -0.51, -0.887, 23.64, null, 0.65, 3.67]]],
+  ['0017329', [[[[-8863.91, 2812.19], [-8862.9, 2803.13]], 4.22]]],
+  ['0001609', [[[[-8871.54, 2910.28], [-8871.08, 2906.24]], 2.03]]],
+  ['0166736', [[0, 4.43]]],
+  ['0167118', []],
+  ['0175722', []],
+  ['0176241', []],
+  ['0172665', []],
+  ['0176060', []],
+  ['0176062', []],
+])
+
+test('West 44th below Moraga keeps the Noriega center gates and four drives accessible at both distances', t =>
+  check(t, westMoraga44, 'moraga44West', 'moraga44West', '-36_11'))
+
+test('West 44th below Moraga reaches all four raised entries from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8850, 2805, 176)
+  const { moraga44West } = await server.ssrLoadModule('/src/moraga44West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-36_11'].flatMap(tile => read(tile).b).filter(lot => westMoraga44.has(lot.id))
+  assert.equal(lots.length, 13)
+  for (const lot of lots) {
+    for (const part of moraga44West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    for (const [edge, door, depth, floor, end] of westMoraga44.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = [[door, 7.24], [door, depth + 0.49, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})
+
+test('Noriega schoolyard stays open inside the fence and the rear sheds stay below the classrooms', async t => {
+  const { server, terrain, Batch, contains } = await setup(t)
+  const { moraga44West } = await server.ssrLoadModule('/src/moraga44West.ts')
+  const lots = read('-36_11').b.filter(lot => westMoraga44.has(lot.id))
+  const omitted = new Set(read('open-spaces').omit)
+  for (const id of ['0007554', '0163379']) assert.ok(omitted.has(id))
+  for (const near of [true, false]) {
+    const b = new Batch(terrain, {})
+    const parts = lots.flatMap(lot => moraga44West(b, lot, near))
+    for (const [x, z] of [[-8871.7, 2817.8], [-8877.2, 2905.8]]) {
+      const y = terrain.at(x, z) + 0.86
+      assert.ok(!parts.some(part => part.base < y && part.top > y && contains(part.p, x, z)))
+    }
+    for (const lot of lots.filter(l => ['0167118', '0175722'].includes(l.id)))
+      assert.ok(lot.top < 22 && lot.top > lot.base + 1.8)
+  }
+})

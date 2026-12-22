@@ -297,8 +297,16 @@ export class OpenSpaces {
         { path: outline(track.rings), lanes, color: track.lines.length >= 3 ? '#ad5647' : '#568094' },
       ])
     }
-    for (const field of data.fields)
+    for (const field of data.fields) {
+      // The Noriega center has painted lines on a paved play yard.
+      if (field.id === 1202312173) {
+        const yard: Point[] = [[-8862.59, 2800.18], [-8884.97, 2797.85], [-8891.2, 2856.32], [-8868.62, 2858.7]]
+        items.push([yard, { path: outline([yard]), color: '#767779' }])
+        items.push([field.rings[0], { path: outline(field.rings), color: '#d6d2be', width: 0.075 }])
+        continue
+      }
       items.push([field.rings[0], { field, path: outline(field.rings), color: field.id === 74143793 ? '#46715e' : pitchColor(field.sport) }])
+    }
     for (const [p, item] of items) {
       const { west, north, east, south } = bounds(p)
       for (let i = Math.floor(west / 250); i <= Math.floor(east / 250); i++)

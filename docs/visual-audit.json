@@ -157724,7 +157724,30 @@
       "photo": "b53e6d5357cd47e5c13407e4ceb8051e8a07959537625e4ca20967d85c58cd85",
       "model": "d3e774b675098e6d288873d787cf81656b2c508806843786a4240761ba60e6f3",
       "finding": "mismatch",
-      "note": "Slate gray hip and chimney over railing and garage with white grid replaced by low brown wall with windows."
+      "note": "Slate gray hip and chimney over railing and garage with white grid replaced by low brown wall with windows.",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "87d9df120a67bab3c1d29f5850524fb0dbe1cd32790373cb680a2f00c20ee9b3",
+        "note": "Rechecked the gray hip, white balcony and paneled drive. The dark car overlaps the bottom of the side stair and this angle misses the Moraga return.",
+        "registration": {
+          "x": -8846.63,
+          "z": 2774.23,
+          "yaw": -2.9488587,
+          "recordedX": -8846.22,
+          "recordedZ": 2774.72,
+          "source": "b438b5708b18817ba82b0cb0ee5b68c09dc23dfdddd5b84eb66520af99387f3e",
+          "photoYaw": -3.0068587
+        },
+        "alignedBaseline": {
+          "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+          "source": "b438b5708b18817ba82b0cb0ee5b68c09dc23dfdddd5b84eb66520af99387f3e",
+          "date": "2016-09-13",
+          "photo": "e4cd50a4a6d94a2d496493419929e16ab5b89c8f9c52d9a0a5898a0786794608",
+          "model": "0a9e472196a147bcb26155eb3748adbc1a2059fc5856d5df18ef91f47bd85a37",
+          "yaw": -2.9488587,
+          "note": "The gray Moraga corner had ground windows instead of a drive, balcony and side stair on 44th."
+        }
+      }
     },
     {
       "id": "0145084",
@@ -380927,6 +380950,348 @@
           "recordedZ": 2939.28,
           "source": "54985fa2479661cab605a8c65c8acd4359ef5649526ab498e4f4a2920784d3ba",
           "photoYaw": -0.0004318
+        }
+      }
+    },
+    {
+      "id": "0143960",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "5a2290f95c004571f32d4b9fa8188b4f6c4ebaa817be6923cf1c815befb8401b",
+      "date": "2016-09-13",
+      "photo": "0fd292723f8d92f7bc1d13d122db05100fb97bbd3a2079d47798a03bd7edb8b5",
+      "model": "471d9249ebc6d5f20eb99e8a5317cfb5dd4e0b2bf4874af836b872d6d3faf7bb",
+      "yaw": -2.8000282,
+      "note": "The pale flat box put a red entrance at grade to the right of the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "528b3ea715c4215065e1f2d9265aa9aac24cf1309964d91fefa046dd7ecac7a9",
+        "note": "Rechecked the navy gable frame, round vent, diamond pair and stair to the left of the painted drive.",
+        "registration": {
+          "x": -8848.24,
+          "z": 2783.46,
+          "yaw": -2.8000282,
+          "recordedX": -8846.68,
+          "recordedZ": 2782.53,
+          "source": "5a2290f95c004571f32d4b9fa8188b4f6c4ebaa817be6923cf1c815befb8401b",
+          "photoYaw": -2.9630282
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "528b3ea715c4215065e1f2d9265aa9aac24cf1309964d91fefa046dd7ecac7a9",
+          "use": "Residential DAGid_120658_20261208 between the gray hip at Moraga and the pale blue landing.",
+          "roof": "Two stories and a forward triangular gable to the left of a taller chimney.",
+          "doors": "Blue gridded garage below the projecting room with an exterior flight to its left, rising to the door in the narrow slot.",
+          "windows": "Cream wall with deep blue rake trim and a wide white divided light below the small round vent.",
+          "access": "Reached the panels at 21.11 m and climbed to 23.58 m, then returned within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0143139",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "2552bee2be280e4770d21c8e8993e597c838fed5f3ee37e8eb77b468bb3e6c52",
+      "date": "2016-09-13",
+      "photo": "918cd022ae80c8c6aed468a4f417043475137e10007cab250468cb2b24e82417",
+      "model": "e39a5eacc2e6af6605105a1020bb825287cc3b98c3fbe4e0eac06d379964c5bc",
+      "yaw": -2.858757,
+      "note": "The photographed blue wall did not give the walker the red staircase to its left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "0ffede7b6acd4522484101bf6d1e16d04ee5baddbf78d7e187314fafc3fee231",
+        "note": "Rechecked the blue projection, separate balcony and red flight in the slot beside the white porch.",
+        "registration": {
+          "x": -8848.48,
+          "z": 2790.4,
+          "yaw": -2.858757,
+          "recordedX": -8847.56,
+          "recordedZ": 2791.18,
+          "source": "2552bee2be280e4770d21c8e8993e597c838fed5f3ee37e8eb77b468bb3e6c52",
+          "photoYaw": -2.862757
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "0ffede7b6acd4522484101bf6d1e16d04ee5baddbf78d7e187314fafc3fee231",
+          "use": "Residential DAGid_120659_20261208 between the crossed balcony and blue-trimmed gable.",
+          "roof": "Two floors with a shallow flat parapet and a taller flue on the right.",
+          "doors": "Blue panel garage with a reddish strip of paving in front, side flight to a deeply set upper door on the left.",
+          "windows": "Light blue walls, a wide left window and narrow balcony in front of the right upper light.",
+          "access": "Walked to the garage at 21.18 m and climbed the side stair to 23.76 m then returned within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0137855",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "df2df519e61b46f252cb7808ccf390b3c0d104cce050ce28991892a880463d08",
+      "date": "2016-09-13",
+      "photo": "2059005d32d767754e7da23c0b8450fbc11669e98c59a634a7f238a52d5daf25",
+      "model": "5bdb7d3287cd3df0a7b0a207f837126ae73c1bd226f3644e9d21d4bbdb3a48c8",
+      "yaw": -2.7175638,
+      "note": "A dark green front door below a simple white box occupied the position of a garage and side stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "f8a12a80282a6c8be6b2bf4af47942a94d9c395969d152cdf4cc061dceda5d3c",
+        "note": "Checked the crossed upper porch, garage lights and outside landing. A parked car obscures the bottom of the steps at the school wall.",
+        "registration": {
+          "x": -8849.27,
+          "z": 2799.5,
+          "yaw": -2.7175638,
+          "recordedX": -8848.78,
+          "recordedZ": 2800.52,
+          "source": "df2df519e61b46f252cb7808ccf390b3c0d104cce050ce28991892a880463d08",
+          "photoYaw": -2.7175638
+        }
+      }
+    },
+    {
+      "id": "0007554",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "7d67d71c488b58d360d5f837e5e24facb5612df4e8164449828b31a1d1606ed0",
+      "date": "2016-09-13",
+      "photo": "a4bc2c857ddb0e481c50b434db438ea7f0abbccdb8a8a65e048fe30392754d61",
+      "model": "2ac1344059f16b9841d01345c62c5141d97300fecb682496f676d1e776b27824",
+      "yaw": -3.0687924,
+      "note": "A grass and dirt baseball diamond occupied the paved yard inside the north gate.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "a54f098e9c3c4335f2c7653194f47ad9d070f285be28df9c4be701f9763c841b",
+        "note": "Rechecked the paved surface and gate stop. This is already an omitted footprint and the sightline reaches the classroom wing across the yard.",
+        "registration": {
+          "x": -8853.25,
+          "z": 2812.19,
+          "yaw": -3.0687924,
+          "recordedX": -8850.75,
+          "recordedZ": 2810.4,
+          "source": "7d67d71c488b58d360d5f837e5e24facb5612df4e8164449828b31a1d1606ed0",
+          "photoYaw": -3.0687924
+        }
+      }
+    },
+    {
+      "id": "0176241",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "7d67d71c488b58d360d5f837e5e24facb5612df4e8164449828b31a1d1606ed0",
+      "date": "2016-09-13",
+      "photo": "e0eca7c6fe871635dcc7f347c7b4e78ea32b5322780f19b37c33f3aba5403f1a",
+      "model": "3bcd84720c72636d6fe4b34024642be5c1813f34f8c5474defda76845b6f01e3",
+      "yaw": -2.8821853,
+      "note": "The sightline passes the yard toward a concealed rear structure with an excessive default height.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "fb8d419159208286a307ce8cc3a1190ae5946a7a173116a5adce2ada69335312",
+        "note": "Lowered the rear volume to the measured roof band behind the brick wall. No reliable view of its facade.",
+        "registration": {
+          "x": -8853.25,
+          "z": 2812.19,
+          "yaw": -2.8821853,
+          "recordedX": -8850.75,
+          "recordedZ": 2810.4,
+          "source": "7d67d71c488b58d360d5f837e5e24facb5612df4e8164449828b31a1d1606ed0",
+          "photoYaw": -2.8821853
+        }
+      }
+    },
+    {
+      "id": "0172665",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "7d67d71c488b58d360d5f837e5e24facb5612df4e8164449828b31a1d1606ed0",
+      "date": "2016-09-13",
+      "photo": "ac6b3f244fc8ed6dacc9297f1583bc803fc272f834802fb4a6328812d652e6c9",
+      "model": "7c01f84b4e5da7488c05d313bc013d9615dfb40f1d7e4da17f2ed1d0f6adde88",
+      "yaw": -2.7885278,
+      "note": "The rear structure beyond the yard was missing the screening wall in front of it.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "075c2d1ce2dfd8837f3063c0f8f36c50d6a60ae6a7edaf5067dace37956cf35f",
+        "note": "Rechecked the new brick boundary. The neighboring shed is obscured and the frame does not resolve this footprint separately.",
+        "registration": {
+          "x": -8853.25,
+          "z": 2812.19,
+          "yaw": -2.7885278,
+          "recordedX": -8850.75,
+          "recordedZ": 2810.4,
+          "source": "7d67d71c488b58d360d5f837e5e24facb5612df4e8164449828b31a1d1606ed0",
+          "photoYaw": -2.7885278
+        }
+      }
+    },
+    {
+      "id": "0017329",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "6941277efb989b3ff83ec54309e25db626570c46c4edc4f708342808625bf3e9",
+      "date": "2016-09-13",
+      "photo": "fa4f83a4e63dfb9342ffaad341ab22c397879b9a280d7159bac4adf82ffb2e6f",
+      "model": "c7d1dc59489a77c34e6abc40d8090ce1c71dc321451417604be0dd138a5cbf82",
+      "yaw": -3.1600361,
+      "note": "The low school wing looked like a brick block with a tall windowed room sticking up behind it.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "b96cadfa84b391d555340ade8b895f424d94f29e4841f357b2a8eb60b62584e3",
+        "note": "Rechecked the pale wing, window band, canopy and rail across the paved court. The fence and parked cars obscure the entrance approach.",
+        "registration": {
+          "x": -8853.55,
+          "z": 2817.78,
+          "yaw": -3.1600361,
+          "recordedX": -8850.65,
+          "recordedZ": 2817.25,
+          "source": "6941277efb989b3ff83ec54309e25db626570c46c4edc4f708342808625bf3e9",
+          "photoYaw": -3.1600361
+        }
+      }
+    },
+    {
+      "id": "0166736",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "b8ab0da6aa86f909f0c6aac47340e382dcc551fe226c15bbdc9831e377a13800",
+      "date": "2016-09-13",
+      "photo": "863f3c3702b33d8016db750ba582030df5e8abdbdabae52597843dc8321dda00",
+      "model": "06194aea8ee333f5b1d08a8185ebf0a62bd88f902340c6184aab4c641f091741",
+      "yaw": -2.8207293,
+      "note": "The utility building had a residential door and window with no playground fence.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "e84064d70c664362cd68a9bd7938a4a4d91eb8d22856b7476b19664c01e85f45",
+        "note": "Checked the double service doors, dark trim, plain roofline and adjoining mesh against the palm. Bins prevent a full threshold check.",
+        "registration": {
+          "x": -8860.7,
+          "z": 2901.29,
+          "yaw": -2.8207293,
+          "recordedX": -8856.32,
+          "recordedZ": 2888.74,
+          "source": "b8ab0da6aa86f909f0c6aac47340e382dcc551fe226c15bbdc9831e377a13800",
+          "photoYaw": -2.8207293
+        }
+      }
+    },
+    {
+      "id": "0163379",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "3527abb12246d6543612bd8ac320726018ed892d2dba1aa893ffe86aa49c0517",
+      "date": "2016-09-13",
+      "photo": "10e18a0662668533369c0706b685552d0cd8a991dae5a7374099bfc2929257b8",
+      "model": "070a55cfe1d3e4e7a17ff92e06a1323295fea3aecc7560cd62df7796c920a181",
+      "yaw": -2.6254267,
+      "note": "The open approach to the center lacked the gate, planting and palm.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "f5dd2bba4e272c699465dfbaa57df00c741bd59eefe80175c4717cdc7dee9158",
+        "note": "Rechecked the sign and walked to the gate. The ray reaches the classroom structure behind this excluded footprint.",
+        "registration": {
+          "x": -8860.0,
+          "z": 2913.89,
+          "yaw": -2.6254267,
+          "recordedX": -8860.16,
+          "recordedZ": 2918.27,
+          "source": "3527abb12246d6543612bd8ac320726018ed892d2dba1aa893ffe86aa49c0517",
+          "photoYaw": -2.7754267
+        }
+      }
+    },
+    {
+      "id": "0176060",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "3527abb12246d6543612bd8ac320726018ed892d2dba1aa893ffe86aa49c0517",
+      "date": "2016-09-13",
+      "photo": "e7c959ecb885712d83ac832d24a4050714b4ea59c0934f1b4db44787e954ed8c",
+      "model": "62faad75f4646233590497fb3426bf7332b2e44ac33f71b002073d63116484b9",
+      "yaw": -3.5118756,
+      "note": "The play structure was a box instead of posts, rails and a peaked cap behind the low wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "3d2b9ababff7cee607062041b8cd0488c3c47e5958c97ed10f8fb77ac0dd0cff",
+        "note": "Rechecked the northern green canopy and low wall. Only the upper portion of the structure can be seen above the wall.",
+        "registration": {
+          "x": -8860.0,
+          "z": 2913.89,
+          "yaw": -3.5118756,
+          "recordedX": -8860.16,
+          "recordedZ": 2918.27,
+          "source": "3527abb12246d6543612bd8ac320726018ed892d2dba1aa893ffe86aa49c0517",
+          "photoYaw": -3.6618756
+        }
+      }
+    },
+    {
+      "id": "0176062",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "26de93fd22e2dcef3a0ef8297beb68f6b1fcf958e21d25fcbb1f1332694dcead",
+      "date": "2016-09-13",
+      "photo": "070f4ac0c74637cba928ba5977e72de78e2e210ccfccf6f950f25791f3a24d4c",
+      "model": "a757a1e28f4646199977a2bed89aaa948f0bfd216edf7c4e8ba222323bbd8455",
+      "yaw": -2.3702322,
+      "note": "The second play structure was also enclosed and lacked a green cap.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "d6f3dde2140268cc551f38a79f7a9277286960f559e97d9a22c6bdfd3a1ab5c6",
+        "note": "Checked the second canopy from the south. The photo edge and low wall cut off part of the structure.",
+        "registration": {
+          "x": -8860.99,
+          "z": 2940.46,
+          "yaw": -2.3702322,
+          "recordedX": -8861.21,
+          "recordedZ": 2927.62,
+          "source": "26de93fd22e2dcef3a0ef8297beb68f6b1fcf958e21d25fcbb1f1332694dcead",
+          "photoYaw": -2.3702322
+        }
+      }
+    },
+    {
+      "id": "0001609",
+      "segment": "9679000",
+      "angle": 4,
+      "baseline": "0213d1dddeecd549b4d08eeb645e6776e7c5a246",
+      "source": "63dd4916d3cbf4d82e7591f34a517906558b92c450f49a2754659c0ac37766f1",
+      "date": "2016-09-13",
+      "photo": "8c490a5c44978bdafed18cd0210229f39f6a1de1dfb338e76637a33796ee2320",
+      "model": "8a36c21a460ce432c1b7ed9472d9370e56b2dcab6392d1aac050010e0795df65",
+      "yaw": -3.4315277,
+      "note": "Generic separate punched windows along the long school wing replaced continuous classroom glazing and a fenced play yard.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "moraga-44-west",
+        "model": "85d38b102b4674f6009a271c72d5a079121177bbd4f4ac2588ef8d204488bfab",
+        "note": "Checked the classroom bands, low roof edge, small yard shed and mesh. The parked cars and oblique view prevent a complete check of classroom doors.",
+        "registration": {
+          "x": -8857.46,
+          "z": 2835.91,
+          "yaw": -3.4315277,
+          "recordedX": -8854.94,
+          "recordedZ": 2865.68,
+          "source": "63dd4916d3cbf4d82e7591f34a517906558b92c450f49a2754659c0ac37766f1",
+          "photoYaw": -3.4315277
         }
       }
     }
