@@ -4813,3 +4813,55 @@ test('East 44th below Vicente lets the walker reach the six garages, gate and tu
     }
   }
 })
+const westVicente44 = new Map([
+  ['0146777', [[0, 2.01], [0, 6.11, -0.64]]],
+  ['0148382', [[0, 5.76], [0, 1.67, -0.72]]],
+  ['0147155', [[0, 5.74], [0, 1.65, -0.71]]],
+  ['0143524', [[0, 5.74], [0, 1.96, -0.68]]],
+  ['0134775', [[0, 5.67], [0, 1.81, -0.72]]],
+  ['0132932', [[0, 5.81], [0, 1.86, -0.69]]],
+  ['0118593', [[0, 5.66], [0, 1.67, -0.78]]],
+  ['0138403', [[0, 5.56], [0, 1.82, -0.81]]],
+  ['0132979', [[0, 5.79], [0, 1.81, -0.79]]],
+  ['0091631', [[0, 1.81], [0, 5.83, -0.55]]],
+  ['0095782', [[0, 1.81], [0, 5.9, -0.94]]],
+  ['0066922', [[0, 3.47], [0, 6.19], [0, 1.01, -0.62]]],
+  ['0068895', [[2, 3.47], [2, 6.19], [2, 1.13, -0.68]]],
+  ['0092654', [[0, 1.84], [0, 5.91, -0.91]]],
+  ['0083159', [[0, 1.91], [0, 5.71, -0.94]]],
+  ['0101524', [[0, 1.79], [0, 5.81, -0.69]]],
+  ['0088330', [[0, 1.9], [0, 5.92, -0.81]]],
+  ['0096284', [[0, 1.81], [0, 5.87, -0.76]]],
+  ['0092936', [[0, 1.89], [0, 5.88, -0.79]]],
+  ['0078220', [[0, 5.83], [0, 1.87, -0.87]]],
+  ['0080709', [[0, 5.71], [0, 1.94, -0.79]]],
+  ['0055368', [[0, 5.81], [0, 1.96, -0.74]]],
+  ['0148651', [[0, 5.83], [0, 1.76, -0.87]]],
+  ['0147026', [[2, 5.75], [2, 1.86, -0.78]]],
+])
+
+test('West 44th below Vicente keeps 24 gates and both pairs of garage doors accessible', t =>
+  check(t, westVicente44, 'vicente44West', 'vicente44West', ['-37_18', '-37_19']))
+
+test('West 44th below Vicente has an open gate through the orange pickets and two clear corner sidewalks', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const { vicente44West } = await server.ssrLoadModule('/src/vicente44West.ts')
+  const b = new Batch(terrain, {})
+  for (const [key, id, edge, d, side] of [
+    ['-37_18', '0146777', 0, 6.17, 8.64],
+    ['-37_19', '0147026', 2, 7.95, -0.97],
+  ]) {
+    const lot = read(key).b.find(lot => lot.id === id)
+    const w = new Wall(b, ...lot.p[edge], ...lot.p[edge + 1])
+    const walker = await walkingGround(t, server, terrain, ...point(w, 4, d))
+    for (const part of vicente44West(b, lot, true)) walker.wall(part.p, part.base, part.top)
+    const [, x, inset] = westVicente44.get(id)[1]
+    roundTrip(point, walker, w, [[side, d - 4], [side, d + 1], [x, d + 1], [x, inset + 0.51]])
+    if (id === '0146777') {
+      walker.spawn(...point(w, 4.97, d + 1.92))
+      for (let i = 0; i < 130; i++) walker.tick(w.dz, -w.dx, 1.67)
+      const [a, z] = point(w, 4.97, d + 0.055)
+      assert.ok(Math.abs(Math.hypot(a - walker.position.x, z - walker.position.z) - 0.33) < 0.08)
+    }
+  }
+})
