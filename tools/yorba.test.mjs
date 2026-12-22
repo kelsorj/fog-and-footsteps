@@ -4769,3 +4769,47 @@ test('West 44th below Ulloa leaves a sidewalk around both fences and stops the w
     assert.ok(Math.abs(Math.hypot(x - walker.position.x, z - walker.position.z) - 0.33) < 0.08)
   }
 })
+const eastVicente44 = new Map([
+  ['0015750', [[1, 2.05, 0, null, 4], [1, 5.37, 0, null, 4], [1, 8.68, 0, null, 4], [1, 16.48, 0, null, 4], [1, 19.81, 0, null, 4], [1, 23.12, 0, null, 4], [1, 12.57, -1.32, null, 4]]],
+  ['0143529', [[2, 1.87, 0, null, 5], [2, 5.66, -0.79, null, 5]]],
+  ['0139350', [[2, 1.89], [2, 5.88, -0.87]]],
+  ['0142304', [[2, 1.78], [2, 5.59, -0.83]]],
+  ['0040486', [[6, 1.94], [6, 5.83, -0.88]]],
+  ['0062007', [[2, 5.61]]],
+  ['0043790', [[2, 1.83], [2, 5.75, -0.94]]],
+  ['0113614', [[6, 1.81], [6, 5.75, -0.72]]],
+  ['0141059', [[2, 1.88], [2, 5.86, -0.89]]],
+  ['0145074', [[0, 1.87], [0, 5.54, -0.67]]],
+  ['0131340', [[2, 1.84], [2, 5.82, -0.91]]],
+  ['0091911', [[6, 1.97], [6, 5.88, -0.84]]],
+  ['0117965', [[6, 1.94], [6, 5.79, -0.89]]],
+  ['0100939', [[2, 1.96], [2, 5.61, -0.78]]],
+  ['0106682', [[4, 1.89], [4, 5.81, -0.91]]],
+  ['0098236', [[0, 1.87], [0, 5.88, -0.73]]],
+  ['0088709', [[0, 1.85], [0, 5.59, -0.89]]],
+  ['0128238', [[2, 5.79], [2, 1.78, -0.81]]],
+  ['0135673', [[2, 5.61], [2, 1.83, -0.93]]],
+  ['0124343', [[2, 5.79], [2, 1.81, -0.78]]],
+  ['0133200', [[0, 5.78], [0, 1.74, -0.86]]],
+])
+
+test('East 44th below Vicente keeps the gallery gate, six garage doors and the row to Wawona open', t =>
+  check(t, eastVicente44, 'vicente44East', 'vicente44East', ['-37_18', '-37_19']))
+
+test('East 44th below Vicente lets the walker reach the six garages, gate and turning stair and return', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const { vicente44East } = await server.ssrLoadModule('/src/vicente44East.ts')
+  const walker = await walkingGround(t, server, terrain, -9034, 4663, 94)
+  const b = new Batch(terrain, {})
+  for (const lot of read('-37_18').b.filter(lot => ['0015750', '0062007'].includes(lot.id))) {
+    for (const part of vicente44East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+    if (lot.id === '0015750') {
+      const w = new Wall(b, ...lot.p[1], ...lot.p[4])
+      for (const [, x, d] of eastVicente44.get(lot.id))
+        roundTrip(point, walker, w, [[x, 4.39], [x, (d ?? 0) + 0.48]])
+    } else {
+      const w = new Wall(b, ...lot.p[2], ...lot.p[3])
+      roundTrip(point, walker, w, [[0.77, 7.2], [0.77, 0.89, 18.78], [3.04, 0.89, 19.72], [3.04, 0.47, 19.72]])
+    }
+  }
+})
