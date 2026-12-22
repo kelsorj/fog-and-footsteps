@@ -17,6 +17,7 @@ export type Front = {
   door: number
   recess?: number
   width?: number
+  frontHip?: boolean
   project?: 'left' | 'right'
 }
 
@@ -55,12 +56,13 @@ export function rowHouse(b: Batch, lot: Building, parts: Part[], front: Front) {
   return { wall, left: room(lo, split, 'left'), right: room(split, hi, 'right'), setback: d, split }
 }
 
-export function roomRoof(w: Wall, parts: Part[], front: Pick<Front, 'paint' | 'eave' | 'peak'>, kind: 'hip' | 'flat' | 'slope' | 'gable',
+export function roomRoof(w: Wall, parts: Part[], front: Pick<Front, 'paint' | 'eave' | 'peak' | 'frontHip'>, kind: 'hip' | 'flat' | 'slope' | 'gable',
   tile = 0x534e4c, height = front.peak, depth?: number) {
   const { paint, eave } = front
   if (kind === 'hip') {
-    hip(w, w.len, depth ?? 6.43, eave, height - eave, tile)
-    parts.push(volume(w, w.len / 2, depth ? -depth * 0.37 : -2.38, w.len * 0.25, depth ? depth * 0.274 : 1.76, eave, height))
+    hip(w, w.len, depth ?? 6.43, eave, height - eave, tile, front.frontHip)
+    parts.push(front.frontHip ? volume(w, w.len / 2, -0.71, w.len - 1.68, 0.62, eave, height)
+      : volume(w, w.len / 2, depth ? -depth * 0.37 : -2.38, w.len * 0.25, depth ? depth * 0.274 : 1.76, eave, height))
   } else if (kind === 'flat') {
     block(w, parts, w.len / 2, w.len, 0, 4.63, eave, height, paint)
     w.ledge(paint, w.len / 2, height - 0.06, w.len + 0.08, 0.12, 0.18, 0.04)

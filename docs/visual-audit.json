@@ -389508,6 +389508,718 @@
           "source": "a7350b51edaaa0d3a24a0a3a4e69c668e9bb1f7d03ba4fa48d350746815026e4"
         }
       }
+    },
+    {
+      "id": "0019180",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "35bc75f7bafbc7f5945bc74c8e60cee16b7c406659012bbc3af5423203229280",
+      "date": "2016-09-13",
+      "photo": "a687991eb2293f3f7a79bafcc8d186d5e5bd48e3abbe81f5643d3da952c588d2",
+      "model": "1de24ec0a37be4c69cf86af543071d38d61574dce3cfa09c9485384980a2e4f5",
+      "yaw": -0.1762827,
+      "note": "Flat two story grid with a ground level door on 44th.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "7975860deb60bd8fb7154fef8c3da9e0bd8629df4c9284d5fdb4192f0a2ad2b2",
+        "note": "Checked the three floors, canted corner bay, two 44th garage doors and the Taraval stair from street grade through 23.81 and 26.36 m. The lower flight and far end of the Taraval wall are partly hidden.",
+        "registration": {
+          "x": -8998.78,
+          "z": 4220.21,
+          "yaw": -0.1762827,
+          "recordedX": -8994.93,
+          "recordedZ": 4216.95,
+          "source": "35bc75f7bafbc7f5945bc74c8e60cee16b7c406659012bbc3af5423203229280",
+          "photoYaw": -0.3592827
+        }
+      }
+    },
+    {
+      "id": "0029561",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "f2bb210ca649abd47a19154b87c09ace47a578dc1f73d120ce2acdbcb014d637",
+      "date": "2016-09-13",
+      "photo": "52207879fa30b9c3bea19ca05c0f06ff8d845ce296d0702940c8761ec602c7d0",
+      "model": "3712ad3da960dde13429de46e3487fa077ab56f7413ef9d42225718cef6f204c",
+      "yaw": -0.7391156,
+      "note": "Solid ochre front without a stair in the courtyard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "630e2cbb3773d9015d2a68f6ea85ab12a5e964d4acfae962e5b6bf8073a7fac6",
+        "note": "Matched the north half of the court, horizontal siding and inward facing stair. The opposite wall identifies the paired approach.",
+        "registration": {
+          "x": -8995.7,
+          "z": 4234.57,
+          "yaw": -0.7391156,
+          "recordedX": -8995.34,
+          "recordedZ": 4226.43,
+          "source": "f2bb210ca649abd47a19154b87c09ace47a578dc1f73d120ce2acdbcb014d637",
+          "photoYaw": -0.5281156
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "630e2cbb3773d9015d2a68f6ea85ab12a5e964d4acfae962e5b6bf8073a7fac6",
+          "use": "Residential DAGid_132601_20261208, north apartment building at the common walk.",
+          "roof": "Two stories below a flat projecting white eave that turns into the court.",
+          "doors": "Small vents along the base and doors on the inside return above the red steps.",
+          "windows": "Horizontal off-white boards with small left lights and wide windows wrapping the right corner.",
+          "access": "Climbed the red stoop and open stair to 24.64 m, turned toward the door and returned to the sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0027786",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "2d31e20de7084533b44f841e18857b25d5b31c0146aefca73e7a195ffbce9782",
+      "date": "2016-09-13",
+      "photo": "d186d9daf56296d1cd6fe9f32b081518c6d9657de7139815cd3c4509fac7ae5a",
+      "model": "c5e81f6b1a77b7d04177ec8e552717cf552295ecabd48ffad47245c0b250304d",
+      "yaw": -0.3710215,
+      "note": "Brown box with street door and no shared stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "6767a94b6c3a627fda8bfc6a276d9fe2e3f3adb81bb65430bc1196873fb18d0f",
+        "note": "Rechecked horizontal siding, small right lights and mirrored open stair to 24.61 m. Tree hides the broad lower window.",
+        "registration": {
+          "x": -9000.74,
+          "z": 4245.25,
+          "yaw": -0.3710215,
+          "recordedX": -8996.41,
+          "recordedZ": 4237.89,
+          "source": "2d31e20de7084533b44f841e18857b25d5b31c0146aefca73e7a195ffbce9782",
+          "photoYaw": -0.1580215
+        }
+      }
+    },
+    {
+      "id": "0050464",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "2d31e20de7084533b44f841e18857b25d5b31c0146aefca73e7a195ffbce9782",
+      "date": "2016-09-13",
+      "photo": "be9e2398ee3130d010bb631e7aca2e782d0a40049bc648c2b2a969c12b17d0d4",
+      "model": "0c6c310df64526dc0e43dbdef7cd489cbcbba9a8180c6747b6c164ec8b241fdc",
+      "yaw": 0.2263131,
+      "note": "Flat gray grid without drive or gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "8b4c4b9f5c1d4eb583bbe09278a395c5519332f76f8d530ecf3f68a2c16b4871",
+        "note": "Both views identify the tan bay between the shared court and the blue balcony. Rechecked after reducing the curb tree.",
+        "registration": {
+          "x": -9000.74,
+          "z": 4245.25,
+          "yaw": 0.2263131,
+          "recordedX": -8996.41,
+          "recordedZ": 4237.89,
+          "source": "2d31e20de7084533b44f841e18857b25d5b31c0146aefca73e7a195ffbce9782",
+          "photoYaw": 0.4393131
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "8b4c4b9f5c1d4eb583bbe09278a395c5519332f76f8d530ecf3f68a2c16b4871",
+          "use": "Residential DAGid_132597_20261208 beside the south apartment wall.",
+          "roof": "Two stories, a stepped flat left side and projecting right gable with three dots and chimney.",
+          "doors": "Brown paneled left garage at the checked apron and recessed iron gate on the red path.",
+          "windows": "Tan walls with a narrow dark left sash and wide three part right glazing under the gable.",
+          "access": "Reached the garage at 21.40 m and the grille at 21.48 m, returned within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0079917",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "2a0b6e102f9bee36716cf56aa92616cda19a61b41c83b13b8ee5127e60057de5",
+      "date": "2016-09-13",
+      "photo": "95161284af72388b8d5e99b394dfc98c2ba2aebf4193577f7e798f21a4be2be5",
+      "model": "657d905d4867ea4c1ec87c0a078dfab0911c977afdaf6739745212c377a802b0",
+      "yaw": 0.149039,
+      "note": "Brown flat wall without a balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "e47c65589b99216553c718b3476fd59c2e073b2388db7d5ad47349df73ed77a6",
+        "note": "Checked blue finish, crossed balcony, clipped dark roof and right gate. Sedan covers the garage.",
+        "registration": {
+          "x": -8999.12,
+          "z": 4254.32,
+          "yaw": 0.149039,
+          "recordedX": -8997.46,
+          "recordedZ": 4248.21,
+          "source": "2a0b6e102f9bee36716cf56aa92616cda19a61b41c83b13b8ee5127e60057de5",
+          "photoYaw": 0.215039
+        }
+      }
+    },
+    {
+      "id": "0045109",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "588b676be320e91c4ec6d23428e79feef3df956764c5135c045e1b0647c4a7bd",
+      "date": "2016-09-13",
+      "photo": "15b8de0fec513a53470d269b0aea1b2dbe75933f9a13da4b75ce33644427857e",
+      "model": "0454c32a238d549a85a52d2ab9d351293878cf44cb35af365d8b5371404d1ed1",
+      "yaw": -0.0382526,
+      "note": "Flat brown wall and white door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "59c3666e2df9ae8b2630883eccf2e84589ef99138d0492d4bf62c920ce13df6b",
+        "note": "Checked lime gable, round vent and arched gate. The car and open door leave the garage finish uncertain.",
+        "registration": {
+          "x": -9000.7,
+          "z": 4263.83,
+          "yaw": -0.0382526,
+          "recordedX": -8998.44,
+          "recordedZ": 4258.91,
+          "source": "588b676be320e91c4ec6d23428e79feef3df956764c5135c045e1b0647c4a7bd",
+          "photoYaw": -0.0232526
+        }
+      }
+    },
+    {
+      "id": "0052461",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "588b676be320e91c4ec6d23428e79feef3df956764c5135c045e1b0647c4a7bd",
+      "date": "2016-09-13",
+      "photo": "705db64e8d5eb9d3d9dadc478285836a5bcbad371a6400e170cd7d87a7c3e65e",
+      "model": "391a89bfb39822566103e73e3301e0d5ab4ae35db7a21325af85f33121ce1e8a",
+      "yaw": 0.5233465,
+      "note": "Cream grid and turquoise ground door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "cbf8b9d7e1fd47da4168ec382be8bbb2672de63b6aa29bf9ea226405c66a5486",
+        "note": "Checked both upper windows, stone courses and arched entrance beside the lime gable. The next frame confirms the pale garage.",
+        "registration": {
+          "x": -9000.7,
+          "z": 4263.83,
+          "yaw": 0.5233465,
+          "recordedX": -8998.44,
+          "recordedZ": 4258.91,
+          "source": "588b676be320e91c4ec6d23428e79feef3df956764c5135c045e1b0647c4a7bd",
+          "photoYaw": 0.5383465
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "cbf8b9d7e1fd47da4168ec382be8bbb2672de63b6aa29bf9ea226405c66a5486",
+          "use": "Residential DAGid_132594_20261208 beside the green house.",
+          "roof": "Two levels with a hipped roof above the projecting right room.",
+          "doors": "Pale left garage and inset passage under the right stone arch.",
+          "windows": "Blush walls, white framed upper sashes and a stone faced lower floor.",
+          "access": "Walked the drive to 21.82 m and passage to 21.89 m, back within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0130855",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "51890be85d69113167ccccab335f9774f76f4222055e9740a09ac469c7af0646",
+      "date": "2016-09-13",
+      "photo": "eda287389a7dfca42624289e7c3a707453efeab5a18324dab82fba9a16938057",
+      "model": "2a6caf32171500b2cc1e36dea7f9e47f9c0dcf6bb5af029479937c343ee5474d",
+      "yaw": -0.4297172,
+      "note": "Red grid and plain door without balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "539454e3a6985b8a5f50cc1875539d92208eb207bd1a654a122439406e736807",
+        "note": "Rechecked light gray walls, hip, balcony, garage window band and red entry walk. Open gate leaves the iron pattern uncertain.",
+        "registration": {
+          "x": -9004.11,
+          "z": 4285.7,
+          "yaw": -0.4297172,
+          "recordedX": -9001.36,
+          "recordedZ": 4280.38,
+          "source": "51890be85d69113167ccccab335f9774f76f4222055e9740a09ac469c7af0646",
+          "photoYaw": -0.4127172
+        }
+      }
+    },
+    {
+      "id": "0102363",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "51890be85d69113167ccccab335f9774f76f4222055e9740a09ac469c7af0646",
+      "date": "2016-09-13",
+      "photo": "07b45c692fa4167734e209ebf782f54b2a71ff1e3d3f1800d963a9a6a90998ba",
+      "model": "3ef0690a5d05f21bc4aa377606e5abfc2f05fa6049484dd3c706bd13e7d44fca",
+      "yaw": 0.030303,
+      "note": "Beige wall with garage on the wrong side.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "a9d599342e59a18b3efe0773563813ec78f493cf6449a75c66877c18c1acd74f",
+        "note": "Matched the two small door lights, lower brick band and iron balcony against the adjacent vented gable.",
+        "registration": {
+          "x": -9004.11,
+          "z": 4285.7,
+          "yaw": 0.030303,
+          "recordedX": -9001.36,
+          "recordedZ": 4280.38,
+          "source": "51890be85d69113167ccccab335f9774f76f4222055e9740a09ac469c7af0646",
+          "photoYaw": 0.047303
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "a9d599342e59a18b3efe0773563813ec78f493cf6449a75c66877c18c1acd74f",
+          "use": "Residential DAGid_132592_20261208 between gray hip and cream gable.",
+          "roof": "Two stories, a low slope over the left balcony and a projecting right gable.",
+          "doors": "Paired blue gray garage doors on the left and iron gate at right above the brick base.",
+          "windows": "Pale blue finish, tall divided opening behind black rails and a narrow white framed right sash.",
+          "access": "Garage at 21.95 m and recessed entrance at 22.01 m, returned within 2 cm."
+        }
+      }
+    },
+    {
+      "id": "0129718",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "51890be85d69113167ccccab335f9774f76f4222055e9740a09ac469c7af0646",
+      "date": "2016-09-13",
+      "photo": "9fe29abd54ff6acf7ed15bab913b908a8006f8dec897aec2832127bcb2335b1c",
+      "model": "88051f6825f5bc2a69818fd2939a595c5a78b6e7418fbaf1cf61421e1f1c4d2d",
+      "yaw": 0.5507914,
+      "note": "Flat beige house with no projecting vent or balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "f1f0982bf91202cbdfc1029a416e41a0adb2772a600056dee62438e57bc6e738",
+        "note": "Rechecked the fanlights, stair free passage and vented gable in the next view too.",
+        "registration": {
+          "x": -9004.11,
+          "z": 4285.7,
+          "yaw": 0.5507914,
+          "recordedX": -9001.36,
+          "recordedZ": 4280.38,
+          "source": "51890be85d69113167ccccab335f9774f76f4222055e9740a09ac469c7af0646",
+          "photoYaw": 0.5677914
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "f1f0982bf91202cbdfc1029a416e41a0adb2772a600056dee62438e57bc6e738",
+          "use": "Residential DAGid_132593_20261208 beside the blue gray garage doors.",
+          "roof": "Two stories with the vent above the right room and low red brown tile on the left.",
+          "doors": "Pale garage with two fanlights and a right iron gate under an arch.",
+          "windows": "Warm cream plaster, balcony guard at the larger left window and narrow right sash.",
+          "access": "Drive at 21.99 m and gate at 22.02 m, both returns within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0130054",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "94a7132bb76856e0ea491b96178a4146149cc7d6aeb95c2b4f9727eb006f35af",
+      "date": "2016-09-13",
+      "photo": "b7c50d38d044d3b6398bf06ccad9b5e4f94ccc158a7ad0db69b8682b7e8ac6cd",
+      "model": "bd4cf0e2e2690b0726acf4fad4a6a717b8177c35474a9bdb95826fd99b641a9f",
+      "yaw": 0.2843587,
+      "note": "White grid without a roof projection or gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "7e6a503ee8e66aaaccec3a6c2056b464115b1b236d8a022fc3733982c46e1303",
+        "note": "Rechecked warm walls, corner blocks and contrasting red framed garage. Parked car hides lower garage panels.",
+        "registration": {
+          "x": -9005.15,
+          "z": 4297.5,
+          "yaw": 0.2843587,
+          "recordedX": -9002.59,
+          "recordedZ": 4291.55,
+          "source": "94a7132bb76856e0ea491b96178a4146149cc7d6aeb95c2b4f9727eb006f35af",
+          "photoYaw": 0.2833587
+        }
+      }
+    },
+    {
+      "id": "0113305",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "3cabd166c6a43dd6e2694a575255307e820d7ea7ef6b9cf42633c46c687a9858",
+      "date": "2016-09-13",
+      "photo": "9b241b4702eea0d24ef1149fc3d68ad9197c441f8a618a2ba63ce62147acfbf3",
+      "model": "a96141de4d35c583b936a9b60671fe30444ddf459d059f135a6c5f570fccc799",
+      "yaw": 0.0236205,
+      "note": "Unarticulated dark grid at the end of the paired houses.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "fbc4d37d27b9fcf350dd407555b57922f1dce95f7303a2c6ab9d6a5ef6dadc86",
+        "note": "Matched the reversal of garage and gate and the flat blue projection from both angles.",
+        "registration": {
+          "x": -9006.83,
+          "z": 4308.69,
+          "yaw": 0.0236205,
+          "recordedX": -9003.46,
+          "recordedZ": 4302.45,
+          "source": "3cabd166c6a43dd6e2694a575255307e820d7ea7ef6b9cf42633c46c687a9858",
+          "photoYaw": 0.0036205
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "fbc4d37d27b9fcf350dd407555b57922f1dce95f7303a2c6ab9d6a5ef6dadc86",
+          "use": "Residential DAGid_132589_20261208 beside the blue rail stair.",
+          "roof": "Two levels, flat parapet and projecting left room.",
+          "doors": "Inset barred entrance on left, light garage with a window band to the right.",
+          "windows": "Powder blue plaster, two white framed sashes with a projecting sill on the right.",
+          "access": "Garage at 21.95 m and grille at 21.99 m, returned within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0153341",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "733c587eee6a674ce317ed5f0076211695b9ac9da8ab42f1039945b519ff5f67",
+      "date": "2016-09-13",
+      "photo": "90065078c0f9d7afbed86dfb52352980a154cf6bb47e827a6f197dfa004ff745",
+      "model": "4a26e64cd9e829ef1d9800832f009cc2718a3002e0994e28a7d5ee825a94e93a",
+      "yaw": -0.1338117,
+      "note": "Flat grid with a ground floor entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "64777d84b74c7da460063ac29336155354f5e612c8cde1a385f715cb3bee0eff",
+        "note": "Rechecked the blue rail and solid wall under the returning stair from consecutive street views.",
+        "registration": {
+          "x": -9008.03,
+          "z": 4318.57,
+          "yaw": -0.1338117,
+          "recordedX": -9004.07,
+          "recordedZ": 4313.52,
+          "source": "733c587eee6a674ce317ed5f0076211695b9ac9da8ab42f1039945b519ff5f67",
+          "photoYaw": -0.2608117
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "64777d84b74c7da460063ac29336155354f5e612c8cde1a385f715cb3bee0eff",
+          "use": "Residential DAGid_132588_20261208 where the row steps down to the cottages.",
+          "roof": "Two levels below a flat blue edged parapet with a shallow door canopy.",
+          "doors": "White garage at left, open right flight then a transverse climb to the upper door.",
+          "windows": "Tan plaster, blue ledge and two divided windows flanking a white upper door.",
+          "access": "Garage at 21.96 m. Tested the turn at 23.30 m and upper landing at 24.73 m in both directions."
+        }
+      }
+    },
+    {
+      "id": "0111668",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "733c587eee6a674ce317ed5f0076211695b9ac9da8ab42f1039945b519ff5f67",
+      "date": "2016-09-13",
+      "photo": "d58373abf589469ef670893eba35b2d722e2788cd992bada5dbcfebc107b62e9",
+      "model": "4bbf1cce4086b8a01475ddff21ae9631b4ff8c81a41b2130a4d5e1c9c65ab563",
+      "yaw": 0.3668872,
+      "note": "Low brown wall with no stoop or garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "f3e040d17f043cbc5001dcbc5076f7a05d0a6d8e3b0ce7e3f0f1b4a06233cc59",
+        "note": "Matched the blue entry flanked by pots, white stepped parapet and the right garage beside the gray porch.",
+        "registration": {
+          "x": -9008.03,
+          "z": 4318.57,
+          "yaw": 0.3668872,
+          "recordedX": -9004.07,
+          "recordedZ": 4313.52,
+          "source": "733c587eee6a674ce317ed5f0076211695b9ac9da8ab42f1039945b519ff5f67",
+          "photoYaw": 0.2398872,
+          "lowRise": true
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "f3e040d17f043cbc5001dcbc5076f7a05d0a6d8e3b0ce7e3f0f1b4a06233cc59",
+          "use": "Residential DAGid_132587_20261208, first low house south of the tall stair.",
+          "roof": "Single raised floor with a higher flat parapet over the left room.",
+          "doors": "Blue recessed door above steps between planter walls, white garage to its right.",
+          "windows": "White finish with wide left glazing, high transom and dark garage lights.",
+          "access": "Reached the garage at 21.94 m and the landing at 23.18 m and returned within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0109719",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "cc25ff56ad8dd59c8f677766c027d974d29439a9fa096f4cd7c8dd6a95abb0a1",
+      "date": "2016-09-13",
+      "photo": "0fea34cdc9941892f04f17a058ca858cbb3422bb45f12124fd5f7a3df2a76fc6",
+      "model": "720e2c44debfc4e000710e5a5d970ee9e095d3b70dee589c47a31b8d9824bc4d",
+      "yaw": 0.0487334,
+      "note": "Brown slab with green door flush to street.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "7ffc4d8eea2b34520a9ecf6bf2655860fa03505c8e80fcd318cccf52c71c6e97",
+        "note": "Rechecked gray hip, small gabled entrance and dark garage. Vehicles obscure the right steps and apron.",
+        "registration": {
+          "x": -9009.07,
+          "z": 4330.94,
+          "yaw": 0.0487334,
+          "recordedX": -9004.2,
+          "recordedZ": 4324.79,
+          "source": "cc25ff56ad8dd59c8f677766c027d974d29439a9fa096f4cd7c8dd6a95abb0a1",
+          "photoYaw": -0.0562666,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0112027",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "47503157ad075d1d9c250d3d0aba785524936d63c94653a52a6a62a22fbddcda",
+      "date": "2016-09-13",
+      "photo": "0c1b7f181eae970dcf02f7b7f4f7e303e9a9c04e0e2245f42510af44adf7a22f",
+      "model": "dff671d304cc14523b2db91dc21ccdd68c474319d605b560ae79c8e02f1e3031",
+      "yaw": -0.1011809,
+      "note": "Brown grid without the left gable or porch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "9d96454b746667a2fc9b68debd540a1a453c5e859bc9fb570b8444ce1edcd7f3",
+        "note": "Matched the red door and gray garage beneath the red slope. Bush and parked car obscure the lower front.",
+        "registration": {
+          "x": -9010.05,
+          "z": 4340.91,
+          "yaw": -0.1011809,
+          "recordedX": -9003.94,
+          "recordedZ": 4335.52,
+          "source": "47503157ad075d1d9c250d3d0aba785524936d63c94653a52a6a62a22fbddcda",
+          "photoYaw": -0.2751809,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0106864",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "47503157ad075d1d9c250d3d0aba785524936d63c94653a52a6a62a22fbddcda",
+      "date": "2016-09-13",
+      "photo": "a53b7f9abf69ba38dceb464901d5c1e22de04e3d274b2d9401c4f5fe31b8b599",
+      "model": "31c53ffb915a42acc111f5130b44aeac7a1b8c112dfe1e107bcfdc302fb1c65e",
+      "yaw": 0.3671364,
+      "note": "Brown grid with the wrong door finish.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "a8ef488537c7cef3f57ddb08f1f3f96c920f48e0234d34d72d4262ae635e9f7c",
+        "note": "Rechecked white stepped parapet, red door and handrails. Right window is obscured by trees.",
+        "registration": {
+          "x": -9010.05,
+          "z": 4340.91,
+          "yaw": 0.3671364,
+          "recordedX": -9003.94,
+          "recordedZ": 4335.52,
+          "source": "47503157ad075d1d9c250d3d0aba785524936d63c94653a52a6a62a22fbddcda",
+          "photoYaw": 0.1931364,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0110528",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "ffa1c77498584e425346df9c14f9656eaaa977d29ebb8fb6532cf9ca38b088ce",
+      "date": "2016-09-13",
+      "photo": "6cd6081a253923770578a1c95307934775b790670365b2bef831bda90f4df3d6",
+      "model": "37b4219d15359b9a75e49906663a74a2157032c3da0209d98130363540916f6c",
+      "yaw": -0.3717713,
+      "note": "Small brown box without porch or awning.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "1477aaa5926d76a5e96b189c9c2f41c8376d6e21cb54d1d3a76223cfc1382f9c",
+        "note": "Matched green plaster, awnings, tiled gable and right garage. Van hides the lower wall.",
+        "registration": {
+          "x": -9011.91,
+          "z": 4361.23,
+          "yaw": -0.3717713,
+          "recordedX": -9008.16,
+          "recordedZ": 4354.85,
+          "source": "ffa1c77498584e425346df9c14f9656eaaa977d29ebb8fb6532cf9ca38b088ce",
+          "photoYaw": -0.3287713,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0121315",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "ffa1c77498584e425346df9c14f9656eaaa977d29ebb8fb6532cf9ca38b088ce",
+      "date": "2016-09-13",
+      "photo": "43cd1574187afd31ae359cd51982f997356b211b65c495a62ca273c0428c8021",
+      "model": "8897b4133d52315a9ecf7e9abc025f978df3d4e273f6e15d3e75b69084c90930",
+      "yaw": 0.0554849,
+      "note": "Flat brown wall with no garage or garden fence.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "f94236a7b8e1310ede14a4de6c3b72d081232d193cbeaf22eccf74c57f7f03c9",
+        "note": "Rechecked sage gable over left garage, inset stair and wood pickets. SUV masks the lower garage.",
+        "registration": {
+          "x": -9011.91,
+          "z": 4361.23,
+          "yaw": 0.0554849,
+          "recordedX": -9008.16,
+          "recordedZ": 4354.85,
+          "source": "ffa1c77498584e425346df9c14f9656eaaa977d29ebb8fb6532cf9ca38b088ce",
+          "photoYaw": 0.0984849,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0111141",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "05a026707feb213683e06b82cdc7944af052d40c23f67e0976dd533e7cb90e23",
+      "date": "2016-09-13",
+      "photo": "11cc9ba3a8b55f451fca286c57033517b5c56fbec3374306baedbb8daf494ee0",
+      "model": "5fa76e3376364faf16bdc837538cea118164203034b00fafe2588a3256e5525c",
+      "yaw": 0.0430505,
+      "note": "Tan grid with no garden fence or stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "801b955ab0e4e59be4704304d08821bde709dc0c99f92762a1ab60df1e9ee10b",
+        "note": "Checked the olive parapet and red door in two frames. Rechecked the white fence and garage return in game.",
+        "registration": {
+          "x": -9012.41,
+          "z": 4369.11,
+          "yaw": 0.0430505,
+          "recordedX": -9009.3,
+          "recordedZ": 4363.88,
+          "source": "05a026707feb213683e06b82cdc7944af052d40c23f67e0976dd533e7cb90e23",
+          "photoYaw": -0.0009495,
+          "lowRise": true
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "801b955ab0e4e59be4704304d08821bde709dc0c99f92762a1ab60df1e9ee10b",
+          "use": "Residential DAGid_132581_20261208 between sage gable and black cottage.",
+          "roof": "Raised single floor with a higher flat parapet over the left window and a lower garage wing.",
+          "doors": "Wine door reached by central stairs, right olive garage and white pickets across the left yard.",
+          "windows": "Olive finish, white divided left window and pale horizontal fascia above the porch.",
+          "access": "Walked the garage at 21.49 m and landing at 22.79 m, returned within 5 cm."
+        }
+      }
+    },
+    {
+      "id": "0113370",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "4b2b6a41adea36373ba5e1591c6a27bb777d54b803052d153c0cdc716184a2bf",
+      "date": "2016-09-13",
+      "photo": "256de061de77f696c1233a675736851c17b3d2f1585af7ce827cf9189c508e73",
+      "model": "eec9886e32eb34382d0b5e82da1d764bad95f8c941da8b1649cca0bb6fff04e7",
+      "yaw": -0.0148903,
+      "note": "Brown box missing the two gables.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "84e1d5001280218fced319b15076a691bbf312566d381e7a6574cdb97f6da51a",
+        "note": "Rechecked black facade, yellow door and accent, hedge and white garden pickets. Car covers part of garage in both views.",
+        "registration": {
+          "x": -9013.73,
+          "z": 4377.76,
+          "yaw": -0.0148903,
+          "recordedX": -9010.08,
+          "recordedZ": 4371.56,
+          "source": "4b2b6a41adea36373ba5e1591c6a27bb777d54b803052d153c0cdc716184a2bf",
+          "photoYaw": -0.0088903,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0105658",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "4eb9249c27e8184f32d7140b14cb51ba35eb4c7e0ca20657ee8476d77b09f809",
+      "date": "2016-09-13",
+      "photo": "853020a07ddd9cf7200588b7f0976ae2b8f4b3b37fdb4b5b4c3e9a334196d9d7",
+      "model": "e77955517c7083fb8319468a5d9d60c8954a0985dc68f9eac5e0437dc05dc7c7",
+      "yaw": 0.1221137,
+      "note": "Brown front with ground level white door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "340c5ed1570897ec424e049169bad86fb8bd0ccb8896f345c28f03f8596bbd2a",
+        "note": "Matched blue hip, green door, brick steps and paired white posts. White sedan obscures the garage.",
+        "registration": {
+          "x": -9014.55,
+          "z": 4382.81,
+          "yaw": 0.1221137,
+          "recordedX": -9010.66,
+          "recordedZ": 4378.41,
+          "source": "4eb9249c27e8184f32d7140b14cb51ba35eb4c7e0ca20657ee8476d77b09f809",
+          "photoYaw": 0.0231137,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0101179",
+      "segment": "1988000",
+      "angle": 4,
+      "baseline": "9ce8b055590564410225560e17f81064134a278b",
+      "source": "b5251f2993d77dfa8ed5a4e120f27c03297dc43c15059145ea94101601a89331",
+      "date": "2016-09-13",
+      "photo": "c0f9534d6050c5e7c1fbb7fa1c35e2b60094f8765fb0953bfd143d5b289ef808",
+      "model": "4748985cba3d17bd15b6ca59da2b708e9204d5c7c145126a4c9516385d0db8d5",
+      "yaw": 0.2212223,
+      "note": "Flat brown wall with a street level red door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taraval-44-east",
+        "model": "ca2c15554ea3e1e05d7703e135091e0abb7a5ab6b306815d9c7c0a10092949c5",
+        "note": "Rechecked cream corner, side windows, planter and mesh fence with right stair to 23.21 m. Side garden, roof edge and utility details are only partly visible.",
+        "registration": {
+          "x": -9015.33,
+          "z": 4388.96,
+          "yaw": 0.2212223,
+          "recordedX": -9010.98,
+          "recordedZ": 4383.67,
+          "source": "b5251f2993d77dfa8ed5a4e120f27c03297dc43c15059145ea94101601a89331",
+          "photoYaw": 0.1582223,
+          "lowRise": true
+        }
+      }
     }
   ]
 }

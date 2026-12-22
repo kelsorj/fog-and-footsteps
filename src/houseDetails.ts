@@ -156,13 +156,13 @@ export function stair(w: Wall, u: number, y: number, width: number, rise: number
   parts.push(volume(w, u, run / 2, width, run, y - 0.46, y + rise))
 }
 
-export function hip(w: Wall, width: number, depth: number, y: number, rise: number, tile: number) {
+export function hip(w: Wall, width: number, depth: number, y: number, rise: number, tile: number, frontHip = false) {
   const corners = [
     w.pt(-0.06, y, 0.22), w.pt(width + 0.06, y, 0.22),
     w.pt(width + 0.06, y, -depth), w.pt(-0.06, y, -depth),
   ]
-  const inset = Math.min(width * 0.46, depth * 0.6)
-  const peak = -depth * 0.36
+  const inset = frontHip ? 0.84 : Math.min(width * 0.46, depth * 0.6)
+  const peak = frontHip ? -0.71 : -depth * 0.36
   const left = w.pt(inset, y + rise, peak)
   const right = w.pt(width - inset, y + rise, peak)
   const [a, b, c, d] = corners

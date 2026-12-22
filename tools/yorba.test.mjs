@@ -4553,3 +4553,75 @@ test('West 44th below Santiago reaches four landings and stops at the striped co
     }
   }
 })
+const eastTaraval44 = new Map([
+  ['0019180', [[8, 2.71], [8, 5.96]]],
+  ['0029561', [[0, 4.36]]],
+  ['0027786', [[6, 4.36]]],
+  ['0050464', [[2, 1.76], [2, 5.57, -0.86]]],
+  ['0079917', [[2, 1.96, 0, null, 5], [2, 5.64, -0.83, null, 5]]],
+  ['0045109', [[0, 1.78], [0, 5.53, -0.87]]],
+  ['0052461', [[6, 1.91], [6, 5.62, -0.95]]],
+  ['0130855', [[2, 1.89], [2, 5.55, -1.03]]],
+  ['0102363', [[6, 1.94], [6, 5.6, -0.98]]],
+  ['0129718', [[2, 1.99], [2, 5.99, -0.87]]],
+  ['0130054', [[2, 1.84], [2, 5.56, -0.88]]],
+  ['0113305', [[10, 5.81], [10, 1.97, -0.67]]],
+  ['0153341', [[2, 1.52, 0, null, 5]]],
+  ['0111668', [[6, 6.21, 0, null, 9], [6, 3.56, -0.69, 23.17, 9, 0.65, 2.24]]],
+  ['0109719', [[6, 1.5], [6, 3.64, -0.42, 23.1, null, 0.65, 2.24]]],
+  ['0112027', [[6, 5.99, 0, null, 9], [6, 3.75, -0.67, 22.99, 9, 0.65, 2.24]]],
+  ['0106864', [[6, 1.52, 0, null, 9], [6, 3.64, -0.53, 22.92, 9, 0.65, 2.24]]],
+  ['0110528', [[6, 5.96], [6, 3.39, -0.62, 22.77, null, 0.65, 2.24]]],
+  ['0121315', [[6, 1.59], [6, 3.73, -0.71, 22.62, null, 0.65, 2.24]]],
+  ['0111141', [[6, 6.04, 0, null, 9], [6, 3.65, -0.78, 22.78, 9, 0.65, 2.24]]],
+  ['0113370', [[0, 1.51, 0, null, 3], [0, 3.74, -0.55, 22.88, 3, 0.65, 2.24]]],
+  ['0105658', [[6, 5.99, 0, null, 9], [6, 3.6, -0.52, 23.19, 9, 0.65, 2.24]]],
+  ['0101179', [[0, 1.59, 0, null, 3]]],
+])
+
+test('East 44th below Taraval keeps the two corner garages, recessed gates and raised entrances accessible', t =>
+  check(t, eastTaraval44, 'taraval44East', 'taraval44East', ['-36_16', '-36_17']))
+
+test('East 44th below Taraval links both courtyard galleries, nine stoops and both turning stairs', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8997, 4305, 218)
+  const { taraval44East } = await server.ssrLoadModule('/src/taraval44East.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-36_16', '-36_17'].flatMap(tile => read(tile).b).filter(lot => eastTaraval44.has(lot.id))
+  for (const lot of lots) {
+    for (const part of taraval44East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p, base } of lots) {
+    const routes = eastTaraval44.get(id)
+    const [e, , , , end] = routes[0]
+    const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
+    if (id === '0029561' || id === '0027786') {
+      const north = id === '0029561', u = north ? w.len + 0.98 : -0.98
+      const y = north ? 24.64 : 24.61
+      roundTrip(point, walker, w, [
+        [u, 3.04], [u, -0.79, base + 0.58], [u, -5.65, y], [north ? w.len + 0.44 : -0.44, -5.65, y],
+      ])
+    } else if (id === '0153341' || id === '0101179') {
+      const [door, y, turn] = id === '0153341' ? [3.98, 24.73, 23.30] : [3.87, 23.21, 22.42]
+      const from = w.len - 0.77
+      roundTrip(point, walker, w, [[from, 7.35], [from, 1.04, turn], [door, 1.04, y], [door, 0.47, y]])
+    } else if (routes[1]?.[3]) {
+      const [, u, d, floor] = routes[1]
+      roundTrip(point, walker, w, [[u, 7.26], [u, d + 0.47, floor]])
+    }
+  }
+})
+
+test('East 44th below Taraval has a through stair between the two open galleries', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8971, 4211)
+  const { taraval44East } = await server.ssrLoadModule('/src/taraval44East.ts')
+  const b = new Batch(terrain, {})
+  const lot = read('-36_16').b.find(lot => lot.id === '0019180')
+  for (const part of taraval44East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  const side = new Wall(b, ...lot.p[4], ...lot.p[5])
+  roundTrip(point, walker, side, [
+    [6.45, 4.41], [6.45, 1.95], [0.97, 1.95, 23.81], [0.97, 0.61, 23.81],
+    [0.97, 3.13, 23.81], [6.45, 3.13, 26.36], [6.45, 0.61, 26.36], [0.97, 0.61, 26.36],
+  ])
+})

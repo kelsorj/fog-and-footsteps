@@ -204,6 +204,7 @@ import { ortega44East, ortega44EastSite } from './ortega44East'
 import { rivera44West, rivera44WestSite } from './rivera44West'
 import { santiago44West, santiago44WestSite } from './santiago44West'
 import { santiago44East, santiago44EastSite } from './santiago44East'
+import { taraval44East, taraval44EastSite } from './taraval44East'
 import { rivera44East, rivera44EastSite } from './rivera44East'
 import { quintara44West, quintara44WestSite } from './quintara44West'
 import { quintara44East, quintara44EastSite } from './quintara44East'
@@ -863,6 +864,8 @@ function architecture(
         (santiago44WestSite(id) ? santiago44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (santiago44EastSite(id) ? santiago44East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (taraval44EastSite(id) ? taraval44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (rivera44EastSite(id) ? rivera44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -2268,6 +2271,12 @@ export class CityWorld {
         // A young curb tree in front of the orange garage on 44th.
         limits.set('-8973.8,4093.6', 0.28)
         limits.set('-8995.19,4141.95', 0.22)
+      }
+      // Young curb trees in the Taraval to Ulloa frames, below the gable and awning.
+      if (key === '-36_17') limits.set('-8990.8,4251', 0.29)
+      if (key === '-37_17') {
+        limits.set('-9001.8,4354.3', 0.43)
+        limits.set('-9001.6,4351.7', 0.32)
       }
       // Both crowns stop below the upper windows beside the Vicente stair galleries.
       if (key === '-36_18') {
