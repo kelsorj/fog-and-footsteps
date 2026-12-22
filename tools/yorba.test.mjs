@@ -3930,3 +3930,63 @@ test('West 44th below Kirkham reaches all nine upper landings from the street', 
     }
   }
 })
+const eastLawton44 = new Map([
+  ['0099912', [[1, 6.56, -4.37, 28.37, null, 0.65, 3.93], [1, 3.47, 2.41]]],
+  ['0119281', [[2, 6.41], [2, 9.49, -0.57], [[[-8815.46, 2575.61], [-8816.27, 2584.66]], 7.56]]],
+  ['0123903', [[0, 2.05], [0, 5.38, -0.56]]],
+  ['0079019', [[0, 2.11], [0, 5.72, -0.67]]],
+  ['0078112', [[[[-8817.31, 2610.67], [-8818.01, 2618.2]], 3.04], [[[-8817.31, 2610.67], [-8818.01, 2618.2]], 6.79, -1.81]]],
+  ['0076312', [[[[-8818.01, 2618.2], [-8818.85, 2625.94]], 3.01], [[[-8818.01, 2618.2], [-8818.85, 2625.94]], 6.81, -3.49, 26.79, null, 0.65, 3.93]]],
+  ['0128142', [[[[-8815.44, 2626.2], [-8816.35, 2633.7]], 5.42]]],
+  ['0130138', [[[[-8816.35, 2633.7], [-8817.03, 2641.29]], 5.59]]],
+  ['0063932', [[6, 2.35], [6, 6.0, -0.57]]],
+  ['0118477', [[[[-8821.14, 2648.45], [-8821.77, 2656.13]], 2.13], [[[-8821.14, 2648.45], [-8821.77, 2656.13]], 6.69, -3.48, 26.07, null, 0.65, 3.93]]],
+  ['0137384', [[[[-8821.77, 2656.13], [-8822.74, 2663.76]], 2.16], [[[-8821.77, 2656.13], [-8822.74, 2663.76]], 6.79, -3.53, 25.8, null, 0.65, 3.93]]],
+  ['0073309', [[[[-8822.74, 2663.76], [-8823.51, 2671.4]], 2.78], [[[-8822.74, 2663.76], [-8823.51, 2671.4]], 6.87, -3.93, 25.64, null, 0.65, 3.93]]],
+  ['0065904', [[[[-8823.51, 2671.4], [-8824.37, 2678.92]], 2.71], [[[-8823.51, 2671.4], [-8824.37, 2678.92]], 5.59, -1.14]]],
+  ['0078229', [[[[-8824.37, 2678.92], [-8825.19, 2686.52]], 3.21], [[[-8824.37, 2678.92], [-8825.19, 2686.52]], 6.26, -1.28]]],
+  ['0075854', [[[[-8825.19, 2686.52], [-8825.92, 2693.81]], 3.11], [[[-8825.19, 2686.52], [-8825.92, 2693.81]], 6.49, -3.89, 25.13, null, 0.65, 3.93]]],
+  ['0086278', [[0, 5.39], [0, 2.03, -0.63]]],
+  ['0116369', [[0, 5.52], [0, 1.92, -0.79]]],
+  ['0112772', [[0, 5.76], [0, 1.69, -0.53]]],
+  ['0140321', [[0, 1.84, 0, null, 5], [0, 4.34, -0.73, 23.38, 5, 0.65, 2.26]]],
+  ['0078001', [[0, 1.88, 0, null, 5], [0, 4.45, -0.54, 23.34, 5, 0.65, 2.26]]],
+  ['0117039', [[0, 1.91, 0, null, 5], [0, 4.43, -0.63, 23.36, 5, 0.65, 2.26]]],
+  ['0115141', [[0, 1.88, 0, null, 5], [0, 4.41, -0.54, 23.34, 5, 0.65, 2.26], [0, 6.66, 3.67, null, 5]]],
+])
+
+test('East 44th below Lawton keeps the bay-front homes accessible at both distances', t =>
+  check(t, eastLawton44, 'lawton44East', 'lawton44East', ['-36_10', '-36_11']))
+
+test('East 44th below Lawton reaches the high and low entries and both stair turns from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8828, 2658, 176)
+  const { lawton44East } = await server.ssrLoadModule('/src/lawton44East.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-36_10', '-36_11'].flatMap(tile => read(tile).b).filter(lot => eastLawton44.has(lot.id))
+  assert.equal(lots.length, 22)
+  for (const lot of lots) {
+    for (const part of lawton44East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  const turns = new Map([
+    ['0128142', [2.89, 0.79, 26.63]],
+    ['0130138', [2.89, 0.84, 26.39]],
+  ])
+  for (const { id, p } of lots) {
+    if (turns.has(id)) {
+      const [from, door, y] = turns.get(id)
+      const [a, c] = eastLawton44.get(id)[0][0]
+      const w = new Wall(b, ...a, ...c)
+      roundTrip(point, walker, w, [
+        [from, 6.37], [from, 1.52, y - 0.73], [door, 1.52, y], [door, 0.43, y],
+      ])
+    }
+    for (const [edge, door, depth, floor, end] of eastLawton44.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = [[door, 7.24], [door, depth + 0.49, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})

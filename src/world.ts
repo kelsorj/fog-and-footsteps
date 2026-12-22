@@ -195,6 +195,7 @@ import { irving44, irving44Site } from './irving44'
 import { irving44East, irving44EastSite } from './irving44East'
 import { kirkham44East, kirkham44EastSite } from './kirkham44East'
 import { kirkham44West, kirkham44WestSite } from './kirkham44West'
+import { lawton44East, lawton44EastSite } from './lawton44East'
 import { judah44West, judah44WestSite } from './judah44West'
 import { judah44East, judah44EastSite, judah44Porch } from './judah44East'
 import { irving44West, irving44WestSite } from './irving44West'
@@ -831,6 +832,8 @@ function architecture(
         (kirkham44EastSite(id) ? kirkham44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (kirkham44WestSite(id) ? kirkham44West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (lawton44EastSite(id) ? lawton44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (judah44WestSite(id) ? judah44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -1680,6 +1683,10 @@ export class CityWorld {
                 x === -8815.4 && z === 2369 ? [-8810.23, 2371.71] :
                   x === -8812.3 && z === 2394.6 ? [-8811.99, 2393.21] :
                   x === -8809.3 && z === 2363.8 ? [-8808.81, 2360.73] : [x, z])
+              : key === '-36_10' ? trees.map(([x, z]): Point =>
+                x === -8826.8 && z === 2674.1 ? [-8828.69, 2671.18] :
+                  x === -8832.5 && z === 2719.5 ? [-8832.51, 2723.11] :
+                    x === -8833.6 && z === 2727.3 ? [-8833.26, 2729.95] : [x, z])
               : key === '-35_7' ? trees.map(lincoln43Tree)
               : key === '-35_8' ? trees.map(judah43Tree)
               // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
@@ -2149,6 +2156,15 @@ export class CityWorld {
         limits.set('-8824.7,2511.7', 0.51)
         limits.set('-8825,2517.6', 0.27)
         limits.set('-8825.6,2524', 0.28)
+        // Small curb trees by the double fanlights and the Moraga steps.
+        limits.set('-8822.7,2623.4', 0.24)
+        limits.set('-8826.5,2661.4', 0.26)
+        limits.set('-8828.69,2671.18', 0.62)
+        limits.set('-8828.7,2679', 0.22)
+        limits.set('-8829.3,2685.4', 0.21)
+        limits.set('-8832.51,2723.11', 0.33)
+        limits.set('-8833.26,2729.95', 0.28)
+        limits.set('-8833.9,2731', 0.27)
       }
       if (key === '-35_7') lincoln43Canopies(limits)
       if (key === '-35_8') limits.set('-8684.18,2233.02', 0.48)

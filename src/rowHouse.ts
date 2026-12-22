@@ -141,13 +141,13 @@ export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, set
   driveway(w, u, u, h.reach + setback, 0xb6aba2, span)
 }
 
-export function garageArch(w: Wall, g: number, span: number, floor: number, paint: number) {
+export function garageArch(w: Wall, g: number, span: number, floor: number, paint: number, rise = 0.34) {
   // Cover just the spandrels so the door panels continue under the arch.
-  const spring = floor + 2.03
+  const spring = floor + 2.37 - rise
   for (let j = 0; j < 16; j++) {
     const pt = (i: number, top: boolean) => {
       const t = i * Math.PI / 16
-      return w.pt(g + (span / 2 + 0.1) * Math.cos(t), spring + (top ? 0.41 : 0.34 * Math.sin(t)), 0.16)
+      return w.pt(g + (span / 2 + 0.1) * Math.cos(t), top ? floor + 2.44 : spring + rise * Math.sin(t), 0.16)
     }
     w.b.quad('flat', paint, pt(j, false), pt(j, true), pt(j + 1, true), pt(j + 1, false))
     w.b.rod(paint, pt(j, false), pt(j + 1, false), 0.083)
