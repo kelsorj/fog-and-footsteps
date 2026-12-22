@@ -192,6 +192,7 @@ import { judah43West, judah43WestSite, judah43WestTree } from './judah43West'
 import { irving43East, irving43EastSite } from './irving43East'
 import { irving43West, irving43WestSite } from './irving43West'
 import { irving44, irving44Site } from './irving44'
+import { irving44East, irving44EastSite } from './irving44East'
 import { lincoln43West, lincoln43WestSite } from './lincoln43West'
 import { lincoln43East, lincoln43EastSite, lincoln43Tree, lincoln43Canopies } from './lincoln43East'
 import { judah43East, judah43EastSite, judah43Tree } from './judah43East'
@@ -820,6 +821,8 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (irving44Site(id) ? irving44(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
+        (irving44EastSite(id) ? irving44East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lincoln43WestSite(id) ? lincoln43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (kirkham43WestSite(id) ? kirkham43West(batch, item, near,
@@ -1651,6 +1654,12 @@ export class CityWorld {
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
+              // Match the planted edges of the driveways on east 44th.
+              : key === '-36_7' ? trees.map(([x, z]): Point =>
+                x === -8756.1 && z === 1983 ? [-8751.76, 1983.98] : [x, z])
+              : key === '-36_8' ? trees.map(([x, z]): Point =>
+                x === -8765.5 && z === 2067.9 ? [-8765.48, 2066.53] :
+                  x === -8767.4 && z === 2085.4 ? [-8767.15, 2082.82] : [x, z])
               : key === '-35_7' ? trees.map(lincoln43Tree)
               : key === '-35_8' ? trees.map(judah43Tree)
               // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
@@ -2092,6 +2101,11 @@ export class CityWorld {
       if (key === '-8_18') limits.set('-1982.2,4631.9', 0.49)
       // The thin tree at Moraga reaches the lower edge of the balcony.
       if (key === '-35_11') limits.set('-8646.9,2760.8', 0.46)
+      if (key === '-36_7') limits.set('-8751.76,1983.98', 0.54)
+      if (key === '-36_8') {
+        limits.set('-8765.48,2066.53', 0.28)
+        limits.set('-8767.15,2082.82', 0.92)
+      }
       if (key === '-35_7') lincoln43Canopies(limits)
       if (key === '-35_8') limits.set('-8684.18,2233.02', 0.48)
       // The sapling between the paired bows is below the upper windows.

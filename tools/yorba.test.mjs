@@ -3591,3 +3591,53 @@ test('Irving at 44th keeps the short house landing clear of the adjacent screen'
   const w = new Wall(b, ...p[0], ...p[3])
   roundTrip(point, walker, w, [[1.04, 6.8], [1.04, -0.82, 23.02]])
 })
+const eastIrving44 = new Map([
+  ['0125356', [[2, 5.65], [2, 1.9, -0.95]]],
+  ['0126717', [[2, 5.29], [2, 1.72, -0.41]]],
+  ['0123166', [[0, 5.89], [0, 1.95, -0.81]]],
+  ['0102425', [[6, 2.93, 0, null, 9], [6, -0.8, -2.64, 25.25, 9, 0.65, 3.89]]],
+  ['0081310', [[2, 3.09, 0, null, 5], [2, -0.8, -3.19, 25.38, 5, 0.65, 3.89]]],
+  ['0092301', [[5, 2.9, 0, null, 7], [5, -0.59, -3.19, 25.68, 7, 0.65, 3.89]]],
+  ['0095288', [[7, 3.12, 0, null, 9], [7, -0.78, -3.42, 25.51, 9, 0.65, 3.89]]],
+  ['0092327', [[8, 3.31, 0, null, 11], [8, -0.65, -3.64, 25.49, 11, 0.65, 3.89]]],
+  ['0110349', [[2, 3.03, 0, null, 4], [2, -0.66, -3.18, 25.72, 4, 0.65, 3.89]]],
+  ['0113938', [[3, 3.31, 0, null, 6], [3, -0.69, -3.12, 25.61, 6, 0.65, 3.89]]],
+  ['0100832', [[3, 2.58, 0, null, 6], [3, -0.51, -3.69, 25.67, 6, 0.65, 3.89]]],
+  ['0120534', [[6, 2.77, 0, null, 8], [6, -0.56, -3.69, 25.57, 8, 0.65, 3.89], [9, 0.6619]]],
+  ['0119643', [[6, 2.58, 0, null, 9], [6, -0.56, -3.69, 25.6, 9, 0.65, 3.89]]],
+  ['0122588', [[6, 2.58, 0, null, 8], [6, -0.56, -3.69, 25.63, 8, 0.65, 3.89]]],
+  ['0116936', [[6, 2.82, 0, null, 8], [6, -0.56, -3.69, 25.73, 8, 0.65, 3.89]]],
+  ['0118734', [[6, 2.66, 0, null, 9], [6, -0.56, -3.69, 25.84, 9, 0.65, 3.89]]],
+  ['0123024', [[6, 2.68, 0, null, 8], [6, -0.56, -3.69, 25.75, 8, 0.65, 3.89]]],
+  ['0099695', [[2, 2.64], [2, 5.91, -0.95]]],
+  ['0100152', [[2, 3.01, 0, null, 7], [2, 7.16, -2.92, 25.54, 7, 0.65, 3.89]]],
+  ['0106069', [[2, 2.23, 0, null, 3], [2, 5.48, -3.19, 25.84, 3, 0.65, 3.89]]],
+  ['0079324', [[2, 2.14], [2, -0.7, -3.19, 25.94, null, 0.65, 3.89]]],
+  ['0104355', [[0, 5.72], [0, 1.72, -0.27]]],
+  ['0026061', [[0, 1.79], [1, 10.27]]],
+  ['0137575', [[2, 5.42, -0.4], [1, 4.49]]],
+])
+
+test('East 44th below Irving keeps the bay-front homes accessible at both distances', t =>
+  check(t, eastIrving44, 'irving44East', 'irving44East', ['-35_7', '-35_8', '-36_8']))
+
+test('East 44th below Irving reaches all seventeen upper landings from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8762, 2037, 184)
+  const { irving44East } = await server.ssrLoadModule('/src/irving44East.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-35_7', '-35_8', '-36_8'].flatMap(tile => read(tile).b).filter(lot => eastIrving44.has(lot.id))
+  assert.equal(lots.length, 24)
+  for (const lot of lots) {
+    for (const part of irving44East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    for (const [edge, door, depth, floor, end] of eastIrving44.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = [[door, 7.24], [door, depth + 0.49, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})

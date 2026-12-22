@@ -197,6 +197,15 @@ export function bay(w: Wall, profile: Point[], base: number, top: number, color:
   return p.slice(1).map((end, i) => new Wall(w.b, ...p[i], ...end))
 }
 
+export function bow(w: Wall, parts: Part[], u: number, span: number, bottom: number, top: number,
+  paint: number, count = 3) {
+  const stops = count === 3 ? [0, 0.21, 0.79, 1] : [0, 0.2, 0.4, 0.6, 0.8, 1]
+  const profile: Point[] = [[u - span / 2, -0.03]]
+  for (const t of stops) profile.push([u + span * (t - 0.5), 0.38 + 0.53 * Math.sin(t * Math.PI)])
+  profile.push([u + span / 2, -0.03])
+  return bay(w, profile, bottom, top, paint, parts).slice(1, -1)
+}
+
 export function archedLight(w: Wall, u: number, y: number, span: number, trim: number, pointed = false) {
   const rise = pointed ? 1.05 : Math.min(0.78, span * 0.43)
   const spring = y + 2.14 - rise

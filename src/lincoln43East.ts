@@ -1,5 +1,5 @@
 import { type Batch, type Building, type Point, Wall } from './geometry'
-import { arch, archedLight, bay, iron, ivory, panel, point, railing, roundel, shrub, windowPane, type Part } from './houseDetails'
+import { arch, archedLight, bow, iron, ivory, panel, point, railing, roundel, shrub, windowPane, type Part } from './houseDetails'
 import type { Access } from './portalSteps'
 import { block, projection, stoop } from './surveyDetails'
 import { avenueSteps, gambrel, garageArch, roomRoof, streetShell } from './rowHouse'
@@ -190,15 +190,6 @@ function ornament(w: Wall, y: number) {
     w.b.rod(ivory, w.pt(x, y, 0.11), w.pt(x + s * 0.71, y + 0.17, 0.11), 0.049)
     w.ledge(ivory, x + s * 0.71, y, 0.08, 0.29, 0.104, 0.089)
   }
-}
-
-function bow(w: Wall, parts: Part[], u: number, span: number, bottom: number, top: number,
-  paint: number, count = 3) {
-  const stops = count === 3 ? [0, 0.21, 0.79, 1] : [0, 0.2, 0.4, 0.6, 0.8, 1]
-  const profile: Point[] = [[u - span / 2, -0.03]]
-  for (const t of stops) profile.push([u + span * (t - 0.5), 0.38 + 0.53 * Math.sin(t * Math.PI)])
-  profile.push([u + span / 2, -0.03])
-  return bay(w, profile, bottom, top, paint, parts).slice(1, -1)
 }
 
 // Four taller houses in a row. The inner pair share a deep opening
