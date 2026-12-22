@@ -3560,3 +3560,34 @@ test('West 43rd below Lincoln reaches all eleven upper landings from the street'
     }
   }
 })
+const irvingAt44 = new Map([
+  ['0007311', [[2, 5.49], [2, 9.03], [2, 12.56], [2, 0.81], [2, 17.59]]],
+  ['0139675', [[2, 1.47], [2, 4.26], [2, 6.05, -0.41]]],
+  ['0131438', [[3, 1.49], [3, 4.28], [3, 6.15, -0.49]]],
+  ['0134092', [[2, 1.48], [2, 4.27], [2, 6.51, -0.78]]],
+  ['0019336', [[3, 2.39, 0, null, 0], [3, 7.33, 0, null, 0], [0, 7.68]]],
+  ['0020786', [[0, 2.37, 0, null, 5], [8, 5.63, 0, null, 12]]],
+  ['0018134', [[8, 0.94, 0.65], [8, 8.27]]],
+  ['0073029', [[1, 6.23, -0.38]]],
+  ['0078640', [[0, 6.36, -0.26]]],
+  ['0076043', [[2, 6.32, -0.39]]],
+  ['0078411', [[10, 6.32, -0.53], [10, 2.77]]],
+  ['0073498', [[0, 5.22, 0, null, 3], [0, 1.04, -1.25, 23.02, 3, 0.65, 3.49]]],
+])
+
+test('Irving at 44th keeps both sides of the street accessible, including the glass shop and the corner returns', t =>
+  check(t, irvingAt44, 'irving44', 'irving44', ['-35_7', '-36_7']))
+
+test('Irving at 44th keeps the short house landing clear of the adjacent screen', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8811, 1943)
+  const { irving44 } = await server.ssrLoadModule('/src/irving44.ts')
+  const b = new Batch(terrain, {})
+  const lots = read('-36_7').b.filter(lot => irvingAt44.has(lot.id))
+  for (const lot of lots) {
+    for (const part of irving44(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  const { p } = lots.find(lot => lot.id === '0073498')
+  const w = new Wall(b, ...p[0], ...p[3])
+  roundTrip(point, walker, w, [[1.04, 6.8], [1.04, -0.82, 23.02]])
+})
