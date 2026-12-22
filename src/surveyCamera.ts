@@ -4,7 +4,10 @@ export const frameWidth = 640
 export const frameHeight = 400
 export const focal = 340
 export const horizon = 240
-export type SurveyCamera = { x: number; z: number } & ({ yaw: number } | { roofWidth: number })
+// A high lens shift can put the center ray behind a one-story home.
+// Use the same smaller shift for both sides of a registered comparison.
+export const streetHorizon = (lowRise = false) => lowRise ? frameHeight / 2 + 12 : horizon
+export type SurveyCamera = { x: number; z: number } & ({ yaw: number; lowRise?: boolean } | { roofWidth: number })
 export type SurveyRender = (camera: SurveyCamera) => Promise<{ image: string; centerBuilding?: string }>
 
 // Inverse of tools/geo.py utm(). The aerial tile is in EPSG:26910, while
@@ -22,11 +25,12 @@ export function roofCamera(east: number, north: number, width: number) {
 // The lens shift puts the middle of the picture above eye level. If it
 // clears a low roof, require two lower rays to agree on the same building.
 // Never let a lower ray override a different building at the center.
-export function surveyBuilding(pick: (ndcY: number) => string | undefined) {
+export function surveyBuilding(pick: (ndcY: number) => string | undefined, lowRise = false) {
+  const centerRow = streetHorizon(lowRise)
   const center = pick(0)
   if (center) return center
-  const level = pick(1 - (2 * horizon) / frameHeight)
-  const below = 1 - (2 * (horizon + 20)) / frameHeight
+  const level = pick(1 - (2 * centerRow) / frameHeight)
+  const below = 1 - (2 * (centerRow + 20)) / frameHeight
   return level && level === pick(below) ? level : undefined
 }
 

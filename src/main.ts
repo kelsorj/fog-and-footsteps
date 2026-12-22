@@ -1,6 +1,6 @@
 import { loadPairs, roofTone } from './roofTones'
 import {
-  aerialHeight, aerialWidth, frameWidth, frameHeight, focal, gridCos, gridSin, horizon,
+  aerialHeight, aerialWidth, frameWidth, frameHeight, focal, gridCos, gridSin, streetHorizon,
   surveyBuilding, type SurveyRender,
 } from './surveyCamera'
 import { sites as auditSites } from './buildingReview'
@@ -1593,7 +1593,6 @@ async function boot() {
     const view = camera.clone()
     view.aspect = frameWidth / frameHeight
     view.fov = T.MathUtils.radToDeg(2 * Math.atan(frameHeight / (2 * focal)))
-    view.setViewOffset(frameWidth, frameHeight, 0, frameHeight / 2 - horizon, frameWidth, frameHeight)
     let generation = 0
     const surveySnapshot: SurveyRender = async (shot) => {
       const { x, z } = shot
@@ -1628,6 +1627,7 @@ async function boot() {
         return { image: canvas.toDataURL('image/png') }
       }
       renderer.setSize(frameWidth, frameHeight, false)
+      view.setViewOffset(frameWidth, frameHeight, 0, frameHeight / 2 - streetHorizon(shot.lowRise), frameWidth, frameHeight)
       view.position.set(x, y, z)
       view.lookAt(x + Math.cos(shot.yaw), y, z + Math.sin(shot.yaw))
       renderer.render(city, view)
@@ -1637,7 +1637,7 @@ async function boot() {
         ...world.cores,
         ...Array.from(world.loaded.values()).flatMap((tile) => tile.data.b),
       ]
-      const centerBuilding = surveyBuilding((v) => pickBuilding(view, 0, v, buildings))
+      const centerBuilding = surveyBuilding((v) => pickBuilding(view, 0, v, buildings), shot.lowRise)
       return { image: canvas.toDataURL('image/png'), centerBuilding }
     }
     Object.assign(window, { surveySnapshot })

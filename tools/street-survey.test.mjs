@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { lookup, roofTone, storyRows } from '../src/roofTones.ts'
 import { parcelFront } from '../src/parcelFront.ts'
-import { alignmentWarning, frameHeight, gridCos, gridSin, horizon, roofCamera, surveyBuilding } from '../src/surveyCamera.ts'
+import { alignmentWarning, frameHeight, gridCos, gridSin, horizon, roofCamera, streetHorizon, surveyBuilding } from '../src/surveyCamera.ts'
 
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
@@ -169,6 +169,20 @@ test('Crestlake low roofs need consistent lower hits when the shifted frame clea
   assert.equal(surveyBuilding((y) => (y === 0 ? undefined : y < -0.25 ? '0024123' : '0046829')), undefined)
   assert.equal(surveyBuilding((y) => (y < -0.25 ? '0024123' : undefined)), undefined)
   assert.equal(surveyBuilding(() => undefined), undefined)
+})
+
+test('Low cottage views keep the center hit authoritative and sample the adjusted horizon', () => {
+  assert.equal(streetHorizon(), horizon)
+  assert.equal(streetHorizon(true), 212)
+  const rows = []
+  assert.equal(surveyBuilding((y) => {
+    const row = Math.round((1 - y) * frameHeight / 2)
+    rows.push(row)
+    return row >= 212 ? '0114815' : undefined
+  }, true), '0114815')
+  assert.deepEqual(rows, [200, 212, 232])
+  assert.equal(surveyBuilding(y => y === 0 ? '0137830' : '0114815', true), '0137830')
+  assert.equal(surveyBuilding(y => y < -0.1 ? '0114815' : undefined, true), undefined)
 })
 
 test('Visual comparisons resolve to the exact footprint on the surveyed block', () => {

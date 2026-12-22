@@ -136,7 +136,7 @@ test('Aligned block cameras match the indexed sources and game rechecks', () => 
     assert.equal(pose.source, source)
     assert.equal(pose.yaw, recheck.alignedBaseline?.yaw ?? yaw)
     if (pose.photoYaw !== undefined) assert.ok(Number.isFinite(pose.photoYaw))
-    for (const k of ['x', 'z', 'yaw', 'photoYaw', 'source']) assert.equal(pose[k], recheck.registration[k])
+    for (const k of ['x', 'z', 'yaw', 'photoYaw', 'lowRise', 'source']) assert.equal(pose[k], recheck.registration[k])
     assert.ok(!found.has(id))
     found.add(id)
   }

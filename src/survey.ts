@@ -1,6 +1,6 @@
 import { differences, inspected, needsAngle, obstructed, revisited, verifiedStreet, showComparison } from './visualAudit'
 import {
-  aerialHeight, aerialWidth, alignmentWarning, frameWidth, frameHeight, focal, gridCos, gridSin, horizon,
+  aerialHeight, aerialWidth, alignmentWarning, frameWidth, frameHeight, focal, gridCos, gridSin, streetHorizon,
   roofCamera, type SurveyCamera, type SurveyRender,
 } from './surveyCamera'
 import { projectPhoto, type CameraPose } from './projection'
@@ -281,7 +281,8 @@ function figure(content: HTMLElement, caption: string | HTMLElement) {
   return f
 }
 // Leave any rays outside a flat camera’s field of view transparent.
-function towardBuilding(img: HTMLImageElement, pose: CameraPose, yaw: number) {
+function towardBuilding(img: HTMLImageElement, pose: CameraPose, yaw: number, lowRise: boolean) {
+  const horizon = streetHorizon(lowRise)
   const source = document.createElement('canvas')
   const w = (source.width = img.naturalWidth),
     h = (source.height = img.naturalHeight)
@@ -466,7 +467,8 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
       // A heading correction rotates the game camera relative to the source
       // frame. Keep the original crop fixed when positioning the second view.
       const photoYaw = view && 'photoYaw' in view ? view.photoYaw : yaw
-      const projected = panorama || pose.lens ? towardBuilding(img, pose, photoYaw) : undefined
+      const lowRise = !!view && 'lowRise' in view && view.lowRise === true
+      const projected = panorama || pose.lens ? towardBuilding(img, pose, photoYaw, lowRise) : undefined
       const by = document.createElement('figcaption')
       by.append(
         link(photo.source, photo.by + ' · ' + photo.date + ' on Mapillary'),
@@ -500,7 +502,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
         toggle.setAttribute('aria-pressed', 'true')
         toggle.onclick = () => {
           const apply = toggle.getAttribute('aria-pressed') !== 'true'
-          const crop = towardBuilding(img, apply ? pose : photo, photoYaw)
+          const crop = towardBuilding(img, apply ? pose : photo, photoYaw, lowRise)
           if (!crop) return
           const ctx = projected.getContext('2d')!
           ctx.clearRect(0, 0, projected.width, projected.height)
@@ -511,7 +513,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
       }
       if (outside)
         by.append(' This footprint is outside the base terrain. Check map coverage before comparing in 3D.')
-      else if (projected) compare(result, id, { x: view?.x ?? photo.x, z: view?.z ?? photo.z, yaw }, projected)
+      else if (projected) compare(result, id, { x: view?.x ?? photo.x, z: view?.z ?? photo.z, yaw, lowRise }, projected)
     } catch {
       load.textContent = 'Photo unavailable · retry'
     } finally {
