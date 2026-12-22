@@ -202,6 +202,7 @@ import { noriega44West, noriega44WestSite, ortega44CornerHomes } from './noriega
 import { noriega44East, noriega44EastSite } from './noriega44East'
 import { ortega44East, ortega44EastSite } from './ortega44East'
 import { rivera44West, rivera44WestSite } from './rivera44West'
+import { santiago44West, santiago44WestSite } from './santiago44West'
 import { santiago44East, santiago44EastSite } from './santiago44East'
 import { rivera44East, rivera44EastSite } from './rivera44East'
 import { quintara44West, quintara44WestSite } from './quintara44West'
@@ -858,6 +859,8 @@ function architecture(
         (noriega44EastSite(id) ? noriega44East(batch, item, near) : undefined) ??
         (ortega44EastSite(id) ? ortega44East(batch, item, near) : undefined) ??
         (rivera44WestSite(id) ? rivera44West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (santiago44WestSite(id) ? santiago44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (santiago44EastSite(id) ? santiago44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -1729,6 +1732,11 @@ export class CityWorld {
                 x === -8947 && z === 3819.8 ? [-8948.44, 3819.99] :
                   x === -8959 && z === 3943.8 ? [-8956.52, 3942.41] :
                     x === -8963.1 && z === 3975.5 ? [-8961.93, 3974.4] : [x, z])
+              // The tree is beyond the blue balcony. The second trunk stands
+              // on the boundary between the yellow and black garage aprons.
+              : key === '-36_16' ? trees.map(([x, z]): Point =>
+                x === -8992.4 && z === 4123.1 ? [-8990.55, 4121.46] :
+                  x === -8998.7 && z === 4138.5 ? [-8995.19, 4141.95] : [x, z])
               : key === '-35_7' ? trees.map(lincoln43Tree)
               : key === '-35_8' ? trees.map(judah43Tree)
               // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
@@ -2259,6 +2267,7 @@ export class CityWorld {
       if (key === '-36_16') {
         // A young curb tree in front of the orange garage on 44th.
         limits.set('-8973.8,4093.6', 0.28)
+        limits.set('-8995.19,4141.95', 0.22)
       }
       // Both crowns stop below the upper windows beside the Vicente stair galleries.
       if (key === '-36_18') {

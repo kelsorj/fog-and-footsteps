@@ -4498,3 +4498,58 @@ const eastSantiago44 = new Map([
 
 test('East 44th below Santiago keeps the two flights, gates, garages and Taraval shopfront open', t =>
   check(t, eastSantiago44, 'santiago44East', 'santiago44East', ['-36_16']))
+const westSantiago44 = new Map([
+  ['0156100', [[0, 5.45], [0, 1.01, -0.29]]],
+  ['0091064', [[10, 2.45], [10, 6.04, -1.38]]],
+  ['0064477', [[0, 2.18], [0, 5.61, -1.08]]],
+  ['0081366', [[4, 1.99], [4, 5.53, -0.39]]],
+  ['0091002', [[4, 2.59], [4, 5.84, -0.35]]],
+  ['0099258', [[2, 2.24], [2, 5.78, -0.33]]],
+  ['0089636', [[6, 1.99, 0, null, 11], [6, 5.5, -0.44, null, 11]]],
+  ['0092256', [[6, 2.05], [6, 5.68, -0.38]]],
+  ['0111063', [[2, 2.31], [2, 6.21, -0.32]]],
+  ['0135583', [[2, 2.01], [2, 5.57, -0.38]]],
+  ['0137877', [[2, 2.13], [2, 5.76, -0.81]]],
+  ['0105650', [[2, 2.29], [2, 5.74, -0.41]]],
+  ['0045124', [[4, 2.14], [4, 5.61, -0.38]]],
+  ['0097168', [[2, 2.01], [2, 5.85, -0.42]]],
+  ['0041657', [[6, 2.15], [6, 5.87, -0.41]]],
+  ['0116816', [[3, 5.49], [3, 2.11, -0.34]]],
+  ['0105160', [[2, 2.34], [2, 5.65, -0.41]]],
+  ['0134206', [[2, 2.59, 0, null, 5], [2, 6.6, -0.91, 24.21, 5, 0.65, 4.21]]],
+  ['0136040', [[2, 2.82, 0, null, 5], [2, 6.46, -0.89, 24.15, 5, 0.65, 4.21]]],
+  ['0135714', [[2, 2.55], [2, 6.6, -1.05, 24.09, null, 0.65, 4.21]]],
+  ['0141592', [[4, 2.52, 0, null, 7], [4, 6.91, -1.18, 24.12, 7, 0.65, 4.21]]],
+  ['0060018', [[9, 7.96]]],
+])
+
+test('West 44th below Santiago keeps the four flights and the garages between Santiago and Taraval open', t =>
+  check(t, westSantiago44, 'santiago44West', 'santiago44West', ['-36_16', '-37_16']))
+
+test('West 44th below Santiago reaches four landings and stops at the striped corner garden', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8996, 4100, 210)
+  const { santiago44West } = await server.ssrLoadModule('/src/santiago44West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-36_16', '-37_16'].flatMap(key => read(key).b).filter(lot => westSantiago44.has(lot.id))
+  for (const lot of lots) {
+    for (const part of santiago44West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    if (id === '0060018') {
+      const w = new Wall(b, ...p[9], ...p[10])
+      for (const u of [-8.1, -1, 4.4]) {
+        walker.spawn(...point(w, u, 6.74))
+        for (let j = 0; j < 160; j++) walker.tick(w.dz, -w.dx, 4)
+        const [x, z] = point(w, u, 3.2)
+        const distance = Math.hypot(walker.position.x - x, walker.position.z - z)
+        assert.ok(distance > 0.28 && distance < 0.42, 'fence at ' + u + ' stopped at ' + distance)
+      }
+    }
+    for (const [edge, u, depth, floor, end] of westSantiago44.get(id)) {
+      if (!floor) continue
+      const w = new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      roundTrip(point, walker, w, [[u, 7.86], [u, depth + 0.49, floor]])
+    }
+  }
+})
