@@ -72,11 +72,11 @@ export function pairEntry(w: Wall, h: PairHouse, style: 'round' | 'point' | 'bar
   return y
 }
 
-export function pairDrive(w: Wall, h: AvenueHouse, infill: number, lights: number, path = 0xb9af9e) {
+export function pairDrive(w: Wall, h: AvenueHouse, infill: number, lights: number, path = 0xb9af9e, columns: 2 | 3 = 2) {
   const { garage, span, enamel } = h
   const y = w.b.at(...point(w, garage, 0))
   driveway(w, garage, h.cut, h.reach, path, span + 0.27)
-  paneled(w, garage, span, y, enamel, infill)
+  paneled(w, garage, span, y, enamel, infill, columns)
   if (lights) windowPane(w, garage, y + 1.38, span - 0.19, 0.45, lights, 0.134, enamel)
   return y
 }
