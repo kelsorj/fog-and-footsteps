@@ -108555,7 +108555,15 @@
       "outline": "8b3f09c43b68919b6fdd4b907463b95f4e22bf4faaaf97084ab5947d223eb747",
       "model": "203bbefa97242870d0cf48e01f3b1f1e5c94431f84dc152ffccdc7dc705fe66a",
       "revision": "canopy-06b643768",
-      "note": "A dark edge or shadow makes the aerial roof boundary uncertain."
+      "note": "A dark edge or shadow makes the aerial roof boundary uncertain.",
+      "recheck": {
+        "revision": "davidson-cross",
+        "width": 25,
+        "photo": "1e4e31e44b0045ca09505df7241ed9ba56ab5c927be4a949cec1ef518ba1e53c",
+        "outline": "fb78d82e6d3bd7da70c920bb0e9311e0e086516a0cf308cd412a5a69c645b814",
+        "model": "d4757decc3bd12c43073cf70c74b813314f5c39545f13123f387e22a2c68ddca",
+        "note": "At 25 m across, the long rectangle matches the arms of the Mount Davidson Cross. The model now has a small square shaft on a round platform and open space below both arms. Checked the seven steps from the path in the game."
+      }
     },
     {
       "id": "0175319",

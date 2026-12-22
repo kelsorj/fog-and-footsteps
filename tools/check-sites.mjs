@@ -123,6 +123,37 @@ export async function checkSites(page) {
   assert.ok(forest.closest > 0.45 && forest.closest < 1.4, info)
   assert.ok(Math.hypot(forest.start[0] + 4945, forest.start[2] - 3236) < 0.2 && forest.walk > 33, info)
   console.log('Mount Sutro forest landing, trunk collision and Historic Trail walk passed.')
+  const davidson = await page.evaluate(async () => {
+    const { walker, world, city } = demo
+    const { davidsonPoint, davidsonProxy } = await import('/src/mountDavidson.ts')
+    const { topHeight } = await import('/tools/stair-clearance.ts')
+    const center = davidsonPoint(0, 0)
+    const height = topHeight(city.getObjectByName('Mount Davidson Cross'))
+    await world.arrive(...center)
+    const distance = () => Math.hypot(walker.position.x - center[0], walker.position.z - center[1])
+    const landing = distance()
+    const floor = walker.position.y - 0.882
+    const shaft = world.loaded.get('-20_21').data.b.find(lot => lot.id === '0163795')
+    const radius = Math.max(...shaft.p.map(([x, z]) => Math.hypot(x - center[0], z - center[1])))
+    const walks = []
+    for (const u of [0, -4, 4]) {
+      // The old rectangular building blocked both of these paths at ground level.
+      await world.arrive(...davidsonPoint(u, 14), true)
+      const depth = () => 0.952 * (walker.position.x - center[0]) + 0.305 * (walker.position.z - center[1])
+      for (let i = 0; i < 380; i++) walker.tick(-0.952, -0.305, 3)
+      const end = depth(), platform = walker.position.y - 0.882
+      for (let i = 0; i < 340; i++) walker.tick(0.952, 0.305, 3)
+      walks.push({ end, platform, back: depth() })
+    }
+    return { height, landing, floor, radius, walks, proxy: davidsonProxy(-4903.5, 5252.25) }
+  })
+  const summit = JSON.stringify(davidson)
+  assert.ok(davidson.proxy && davidson.radius < 2.2 && davidson.landing > 1.8 && davidson.landing < 4, summit)
+  assert.ok(Math.abs(davidson.height - davidson.floor - 103 * 0.3048) < 0.06, summit)
+  assert.ok(davidson.walks.every(w => w.back > 11 && Math.abs(w.platform - davidson.floor) < 0.04), summit)
+  assert.ok(davidson.walks[0].end > 1.8 && davidson.walks[0].end < 1.95, summit)
+  assert.ok(davidson.walks.slice(1).every(w => w.end < -2), summit)
+  console.log('Mount Davidson cross height, landing, stairs and passage beneath both arms passed.')
   const hill = await page.evaluate(async () => {
     const { walker, world } = demo
     await world.arrive(-1376, 5306)

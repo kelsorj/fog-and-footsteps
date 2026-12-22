@@ -346,6 +346,7 @@ import { vicenteHouse } from './vicente'
 import { wawonaCottage } from './wawona'
 import { sloatGarden } from './sloatGarden'
 import { buildMcLaren, tankPlans } from './mclaren'
+import { buildDavidson, davidsonCross, davidsonFloor } from './mountDavidson'
 import { bernalFence, bernalWalk, buildBernal } from './bernal'
 import { groveBuilding, groveTrees } from './sloatGrove'
 import { motorCourt, oceanPark } from './oceanPark'
@@ -658,7 +659,7 @@ function groundTexture(
     paintCrossings(g, block.details)
     g.lineCap = 'round'
     for (const { p, id } of block.b) {
-      if (palaceLots.has(id) || id === '0003030') continue
+      if (palaceLots.has(id) || id === '0003030' || id === davidsonCross.id) continue
       draw(p)
       g.closePath()
       g.strokeStyle = '#1a16132d'
@@ -1678,6 +1679,7 @@ export class CityWorld {
       new OpenSpaces(spaces),
       streetData.groundPlans['0000004'],
     )
+    buildDavidson(scene, this.terrain, finish, player)
     buildBernal(scene, this.terrain, finish, player)
     buildMcLaren(scene, this.terrain, finish, player)
     buildSummit(scene, this.terrain, finish, streetData.summit)
@@ -1906,6 +1908,7 @@ export class CityWorld {
               if (lot.id === '9000072') return [] // Duplicate La Grande outline
               const tank = tankPlans.get(lot.id)
               if (tank) return [{ ...lot, p: tank.p, base: tank.base, top: tank.top }]
+              if (lot.id === davidsonCross.id) return [davidsonCross]
               if (lot.id === '0003030') return [{ ...lot, p: bernalFence, base: 120, top: 159.74 }]
               if (lot.id === fireboatHouse.id) return [fireboatHouse]
               const wings = sloatWings.get(lot.id)
@@ -2102,7 +2105,7 @@ export class CityWorld {
       if (near) block.colliders.push(this.player.wall(rail.p, rail.base, rail.top))
     }
     for (const item of data.b) {
-      if (item.id === '0003030' || tankPlans.has(item.id)) continue // Permanent hilltop models
+      if (item.id === '0003030' || item.id === davidsonCross.id || tankPlans.has(item.id)) continue // Permanent hilltop models
       const platform = thirdPlatform(b, item, near ? this.player : undefined)
       if (platform) {
         block.colliders.push(...platform)
@@ -2433,6 +2436,7 @@ export class CityWorld {
   }
   private deckAt(x: number, z: number) {
     return (
+      davidsonFloor(x, z) ??
       tennisLanding(x, z) ??
       harborDeck(x, z, this.terrain) ??
       creekDeck(x, z) ??

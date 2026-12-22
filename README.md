@@ -167,6 +167,7 @@ Press **G** to choose a view or append its shortcut to the game URL.
 | `/#glen-canyon` | [Glen Canyon Park](docs/glen-canyon.jpg) looking along the wooded canyon floor |
 | `/#buena-vista` | [Buena Vista Park](docs/buena-vista.jpg) with paths across the wooded hill |
 | `/#mount-davidson` | [Mount Davidson](docs/mount-davidson.jpg) above the forest |
+| `/#mount-davidson-cross` | [Mount Davidson Cross](docs/mount-davidson-cross.jpg) from the summit path |
 | `/#stern-grove` | [Stern Grove](docs/stern-grove.jpg) above the recreation grounds |
 | `/#sutro` | [Sutro Tower](docs/sutro.jpg) with three open truss legs, equipment decks and separate antenna masts |
 | `/#stonestown` | [Stonestown Galleria](docs/stonestown.jpg) with stepped rooflines, skylights, shop entrances and parking aisles |

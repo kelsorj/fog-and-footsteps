@@ -1,3 +1,4 @@
+import { davidsonProxy } from './mountDavidson'
 import { tankProxy } from './mclaren'
 import { stadiumProxy } from './kezarSite'
 import { parkProxy } from './parkShore'
@@ -209,6 +210,7 @@ export class Overview {
         (x === -7011 && z === 6232.75) ||
         (x > -3959 && x < -3899 && z > 3560 && z < 3615) ||
         (Math.abs(x + 1374) < 23 && Math.abs(z - 5278) < 16) || // Bernal radio compound
+        davidsonProxy(x, z) ||
         tankProxy(x, z) ||
         parkProxy(x, z) ||
         stadiumProxy(x, z) ||
