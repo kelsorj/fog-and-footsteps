@@ -375475,6 +375475,591 @@
           "photoYaw": 0.2471255
         }
       }
+    },
+    {
+      "id": "0094547",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "35169f73e0ffa3a23500245b43be6a366975666fafaaab701c2e4d17fd1f3e9d",
+      "date": "2016-09-13",
+      "photo": "b52d32205baf16404a52b6ea622b2bb363a4bdb9f07725cdc14d6d45cc83674b",
+      "model": "6a2fd1ef9ac511fcfd314f3b319f9ea7294dbb96a5bdab5d565fb84e524b2eab",
+      "yaw": -3.0174821,
+      "note": "A dark stepped house with two doors occupied the site of the turret and transverse stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "8a498d0fbe334e199c981e8e457097d17cfeeb54c823d0aa93804ca012cd6d27",
+        "note": "Compared the five arched lights, inset white upper door, tiled right turret and two flights. The first landing crowded the bay. Rechecked the widened passage after shortening the bay.",
+        "registration": {
+          "x": -8767.32,
+          "z": 1980.55,
+          "yaw": -3.0174821,
+          "recordedX": -8762.42,
+          "recordedZ": 1986.7,
+          "source": "35169f73e0ffa3a23500245b43be6a366975666fafaaab701c2e4d17fd1f3e9d",
+          "photoYaw": -2.9234821
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "8a498d0fbe334e199c981e8e457097d17cfeeb54c823d0aa93804ca012cd6d27",
+          "use": "Residential DAGid_114034_20261208 directly south of the glass shop annex.",
+          "roof": "Two residential levels under a ribbed flat parapet, small triangular peak and separate red tile cap at the right.",
+          "doors": "White paired carriage panels left of the stucco stair wall. Outside steps rise on the right then turn left to the upper door.",
+          "windows": "Pale gray stucco, five tall white framed arches over the drive and a second short three-sided projection at the turn.",
+          "access": "Reached the carriage doors and returned. Climbed from 44th to the 24.15 m turn and 25.28 m landing, reached the door and retraced both flights."
+        }
+      }
+    },
+    {
+      "id": "0069087",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "35169f73e0ffa3a23500245b43be6a366975666fafaaab701c2e4d17fd1f3e9d",
+      "date": "2016-09-13",
+      "photo": "fc245627bd8b367bb66c71d0edcf294e075cc5c4464835f331a3fd1fe785191f",
+      "model": "ac2b66bcb332ac062b473b8b18c30286ea632bf1b263a3a035aecbe3c3837e24",
+      "yaw": -3.5573033,
+      "note": "The plain brown two-column house omitted the continuous curved upper bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "af9402a94b33dc82890b99dfbf15e5f152f3a7898425fa8cb6f6d40e0190708d",
+        "note": "The pale bow now carries five openings in plum trim over a wine drive and recessed grille. The SUV and pole obscure much of the street floor.",
+        "registration": {
+          "x": -8767.32,
+          "z": 1980.55,
+          "yaw": -3.5573033,
+          "recordedX": -8762.42,
+          "recordedZ": 1986.7,
+          "source": "35169f73e0ffa3a23500245b43be6a366975666fafaaab701c2e4d17fd1f3e9d",
+          "photoYaw": -3.4633033
+        }
+      }
+    },
+    {
+      "id": "0160741",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "8e38979b113156f4eff32edd546e1620ca5eb823ced36ed991017800e03d7c00",
+      "date": "2016-09-13",
+      "photo": "3c2d02fa304347dbf295bf50819e3f1edc234f1453386c491eb186d3a0ea8d86",
+      "model": "276f102db16b519d43bdba2519b2422c216d7fa94e2585efad20a3be10ef8cdb",
+      "yaw": -3.2096727,
+      "note": "The glass shop outbuilding had a tall pink stair tower with stacked dark windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "28c4f4535fb016cc83179d9ea5d71aa19139150adad35c418fa1d2c1a4be20a1",
+        "note": "Replaced the tower with a low olive service wall and a Sunset Glass panel, also visible beside the turret in the wider view. A truck covers the lower shutter so its width remains approximate.",
+        "registration": {
+          "x": -8763.12,
+          "z": 1970.88,
+          "yaw": -3.2096727,
+          "recordedX": -8759.81,
+          "recordedZ": 1957.53,
+          "source": "8e38979b113156f4eff32edd546e1620ca5eb823ced36ed991017800e03d7c00",
+          "photoYaw": -3.2096727
+        }
+      }
+    },
+    {
+      "id": "0103617",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "e7a86d6851957c9fdeb9501cba6d3ea8d72cd3f13e5df31287de1fb9c2cff794",
+      "date": "2016-09-13",
+      "photo": "faff52db36641c766f8226707ae9f6595c6087b74cf3dee5745bac2bb1426450",
+      "model": "316e9e40accd5d5bf209c0602344decc2a3c12eefc7c78171cc6dbdf54cc7f79",
+      "yaw": 2.4777444,
+      "note": "The two dark bays along the street missed the pale upper window band.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "36329992a838a44195e61258553f9e5f4b9e32f2a66b510ecc85804450e35f43",
+        "note": "Fitted a four-window pale yellow projection between the mint and plum houses. Cars cover the base from this oblique camera, so the lower door remains provisional.",
+        "registration": {
+          "x": -8757.59,
+          "z": 1975.22,
+          "yaw": 2.4777444,
+          "recordedX": -8762.24,
+          "recordedZ": 1971.8,
+          "source": "e7a86d6851957c9fdeb9501cba6d3ea8d72cd3f13e5df31287de1fb9c2cff794",
+          "photoYaw": 2.2197444
+        }
+      }
+    },
+    {
+      "id": "0137076",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "5912a9cb75e8f91d04d209de5b8fe86b7b868f8ea9047a23d7a2263b4afd1224",
+      "date": "2016-09-13",
+      "photo": "e3453f87ede78d6920ec2192cc5e98905653ccb69b96aff33494a50dbbada19a",
+      "model": "5774b57aaa5317366cc90e535891cb9556ecd051d4462e43b4d77633ad5cd4e3",
+      "yaw": -2.3623243,
+      "note": "The generic two-window wall and red door missed the garage and outside stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "67e6858f02322c0316f317c9e0c9ff9b8432299cf05f4d7cb1d924ea817157a8",
+        "note": "Compared the mint wall, five upright lights and light drive with the stair tucked to its left. The far end is cropped off this frame.",
+        "registration": {
+          "x": -8769.4,
+          "z": 2012.67,
+          "yaw": -2.3623243,
+          "recordedX": -8762.38,
+          "recordedZ": 1998,
+          "source": "5912a9cb75e8f91d04d209de5b8fe86b7b868f8ea9047a23d7a2263b4afd1224",
+          "photoYaw": -1.9353243
+        }
+      }
+    },
+    {
+      "id": "0099511",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "5912a9cb75e8f91d04d209de5b8fe86b7b868f8ea9047a23d7a2263b4afd1224",
+      "date": "2016-09-13",
+      "photo": "b7f34f061f7cdbeb62d8cc968d75093566928c926ea80e235334ce6fa6fb8662",
+      "model": "057c4285effb6cf069adf84acdce75ec276c9037ea6a0fd78b134c1f95238d52",
+      "yaw": -2.7937711,
+      "note": "The brown house had a grid of square windows in place of the cream projection and stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "005cbd0c7fb31fce03ad16e244410ac7c849c13f15f2a350a575e49ae4e08e39",
+        "note": "Matched four upper openings, a narrow service gate and the stair on the left beside the red house. Parked cars still mask the garage threshold.",
+        "registration": {
+          "x": -8769.4,
+          "z": 2012.67,
+          "yaw": -2.7937711,
+          "recordedX": -8762.38,
+          "recordedZ": 1998,
+          "source": "5912a9cb75e8f91d04d209de5b8fe86b7b868f8ea9047a23d7a2263b4afd1224",
+          "photoYaw": -2.3667711
+        }
+      }
+    },
+    {
+      "id": "0127695",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "5912a9cb75e8f91d04d209de5b8fe86b7b868f8ea9047a23d7a2263b4afd1224",
+      "date": "2016-09-13",
+      "photo": "ad60daa860311c7245e4ce8da7e337ca6b2a31de1aced774c242851fd37be62c",
+      "model": "e3f3030eed8f1589aba26d056124e30e8f00ba8081ebdbcd466bbd6f547ce17e",
+      "yaw": -3.3574936,
+      "note": "The old brown wall had two regular window columns where the red projecting upper room should be.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "7b4f749a20864324643f6c6c77ba2e06ff5cd0da3a3aad5271ddbf5cb093abbb",
+        "note": "Compared the revised gold stripes and the slim red side door beside the garage, with a second view across the neighboring pale bay showing the stair head.",
+        "registration": {
+          "x": -8769.4,
+          "z": 2012.67,
+          "yaw": -3.3574936,
+          "recordedX": -8762.38,
+          "recordedZ": 1998,
+          "source": "5912a9cb75e8f91d04d209de5b8fe86b7b868f8ea9047a23d7a2263b4afd1224",
+          "photoYaw": -2.9304936
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "7b4f749a20864324643f6c6c77ba2e06ff5cd0da3a3aad5271ddbf5cb093abbb",
+          "use": "Residential DAGid_114039_20261208 between the two cream houses south of Irving.",
+          "roof": "Low two-story flat-topped house with a straight parapet behind a curved upper room.",
+          "doors": "Red single garage flanked by a matching narrow utility door on its right and outside steps on its left.",
+          "windows": "Saturated red finish, five tall narrow openings on a shallow bow and gold bands at the sill and head.",
+          "access": "Walked to the garage and the utility door, climbed the left steps to 25.05 m and returned to the sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0115956",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "3a710fe1a71be2a1ca5e72cd165a137b60f9c8eb9e049a30796f163c53d02dd2",
+      "date": "2016-09-13",
+      "photo": "c73d85ff3c7d061832c8cef870bd521cc1c6e802e74038b3c491f2c0ab45d586",
+      "model": "a511e897ca8c26d53ab7bd73a02034d8362e6fd15f90856cc7628d113cd7c998",
+      "yaw": -3.0418746,
+      "note": "A flat rectangular block with square windows missed the recessed left stair and faceted room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "0604499719fb739b684561a3579dfe3d21c48fbb9f0df2419a8e49f888bdeb05",
+        "note": "Matched the wide center light, narrow angled returns, cream plaster crest and stair between the cream and charcoal fronts.",
+        "registration": {
+          "x": -8771.82,
+          "z": 2024.08,
+          "yaw": -3.0418746,
+          "recordedX": -8768.48,
+          "recordedZ": 2008.13,
+          "source": "3a710fe1a71be2a1ca5e72cd165a137b60f9c8eb9e049a30796f163c53d02dd2",
+          "photoYaw": -2.7758746
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "0604499719fb739b684561a3579dfe3d21c48fbb9f0df2419a8e49f888bdeb05",
+          "use": "Residential DAGid_114040_20261208 immediately south of the scarlet facade.",
+          "roof": "Two floors under a flat parapet raised over the center of the three-sided bay.",
+          "doors": "Light paneled single garage with a band of high lights and a separate recessed stair at left.",
+          "windows": "Off-white plaster, shallow relief above a horizontal cornice, broad center window and narrow side lights.",
+          "access": "Reached the garage and took the recessed steps from 44th to the 25.23 m landing and back."
+        }
+      }
+    },
+    {
+      "id": "0089863",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "b7a922d4b64dd5e8161f516557eb4308153814674a3187ee13942530e225c0f9",
+      "date": "2016-09-13",
+      "photo": "9ed6ca365b1ee5aa51d74f7cce465627a1ec5fdddd6943e392e4f2b504be9d38",
+      "model": "ab63a49c6361fd9b6ab46bb503f9268cfb2d04baf2e38f180fe4efd073f22495",
+      "yaw": -3.1898019,
+      "note": "The brown flush facade lacked the projecting cornice, gray bay and lower drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "6eb15d827713a619b2902d2d2e010707425bbf44c86682ca2c9ae83ce408f69b",
+        "note": "Compared the gray three-sided projection, white raised ornament, dark upper rail and flanking evergreens. Foliage and a basketball hoop cover the lower entry.",
+        "registration": {
+          "x": -8772.36,
+          "z": 2029.57,
+          "yaw": -3.1898019,
+          "recordedX": -8762.56,
+          "recordedZ": 2014.55,
+          "source": "b7a922d4b64dd5e8161f516557eb4308153814674a3187ee13942530e225c0f9",
+          "photoYaw": -3.1888019
+        }
+      }
+    },
+    {
+      "id": "0086886",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "b52e290c10e9c5847df090ae289527181fc6aa6893f9153671257923decc3a53",
+      "date": "2016-09-13",
+      "photo": "9f7dd57379a6a65929bca7a8947bc3d3c11d973d09dd4437d72f5e7940b05ac0",
+      "model": "3e153e29ed58bf14daf93e03a1646a23eb1b5053ca7931d17ab79b30e08b5f0c",
+      "yaw": -2.9335476,
+      "note": "Two flat wall bays missed the raised entrance, lower projection and porch roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "d4fa0531a0dce54baf0c536c1bd004359396a6418f4b440271d9dc56f154b41d",
+        "note": "Matched the ochre three-level front, right flight and columns, lower bay and high circular vent. The car hides the lower garage and this view cuts off the raised center of the parapet.",
+        "registration": {
+          "x": -8772.71,
+          "z": 2041.22,
+          "yaw": -2.9335476,
+          "recordedX": -8767.58,
+          "recordedZ": 2036.83,
+          "source": "b52e290c10e9c5847df090ae289527181fc6aa6893f9153671257923decc3a53",
+          "photoYaw": -2.8725476
+        }
+      }
+    },
+    {
+      "id": "0081754",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "b52e290c10e9c5847df090ae289527181fc6aa6893f9153671257923decc3a53",
+      "date": "2016-09-13",
+      "photo": "8292a81f1e593e6e0269b1bb57e24873efd63a76aa28cceaae5de9f642ff109c",
+      "model": "93db8099234c29e7f84c87e9757120e63adb69e0027d746122fafb52a8b74ffd",
+      "yaw": -3.5288438,
+      "note": "The gabled room appeared as a clipped photographic wall beside a flat brown neighbor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "1bca924c48d07fbb550921bd646b4e5912f77cc31b4e45bf3df4c4f6e4524b30",
+        "note": "Matched the olive projection, small left gable, right balcony and light drive as separate geometry. A covered vehicle masks the lower left opening.",
+        "registration": {
+          "x": -8772.71,
+          "z": 2041.22,
+          "yaw": -3.5288438,
+          "recordedX": -8767.58,
+          "recordedZ": 2036.83,
+          "source": "b52e290c10e9c5847df090ae289527181fc6aa6893f9153671257923decc3a53",
+          "photoYaw": -3.4678438
+        }
+      }
+    },
+    {
+      "id": "0063839",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "3343159baf061d5f714e3742d2b588033770ef7ab1baad3fc52e4e8d92b1323b",
+      "date": "2016-09-13",
+      "photo": "b98f1a5fe63af5417bbea97f35b8941b6f79ab76d134bc2438be9acd361c027f",
+      "model": "37c41edf9f6d3d98a553750506920b3c75091df6080118d3affa56d9aacdaf10",
+      "yaw": -3.5626878,
+      "note": "Flat dark walls replaced the white tile-capped bow and broad garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "e7ab2f1c49621bdfbb347335b0468b42ea68cd1f1e32eb95842b080868e9bdd2",
+        "note": "Compared the five dark upright windows, red tile edge, wide garage and stair at right. Vehicles and a pole obscure the right entrance.",
+        "registration": {
+          "x": -8773.6,
+          "z": 2048.66,
+          "yaw": -3.5626878,
+          "recordedX": -8770.02,
+          "recordedZ": 2056.43,
+          "source": "3343159baf061d5f714e3742d2b588033770ef7ab1baad3fc52e4e8d92b1323b",
+          "photoYaw": -3.4026878
+        }
+      }
+    },
+    {
+      "id": "0081146",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "fb76567129fcc92fbb5653a282bf7a35ed9d375e0e878ad1a34d16a44e841a91",
+      "date": "2016-09-13",
+      "photo": "ae1e9d596ce81c1095eaa1c458216bbcca45d9d445856a5c8b8324e028f2ed99",
+      "model": "6d5b510e79bf765cbb7f651ae1cbca7412a0ee3651ada41577f2dcee00f22c71",
+      "yaw": -2.2372202,
+      "note": "The narrow beige tiled projection and entrance stair were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "4c135af7ac2dedf55c8239666c375da3039ad882baa53870ff77e78629093441",
+        "note": "Restored the buff window bay, tiled shoulder and right flight from the angled view. The lower story and drive are hidden by a tree and car.",
+        "registration": {
+          "x": -8775.83,
+          "z": 2077.88,
+          "yaw": -2.2372202,
+          "recordedX": -8771.3,
+          "recordedZ": 2065.99,
+          "source": "fb76567129fcc92fbb5653a282bf7a35ed9d375e0e878ad1a34d16a44e841a91",
+          "photoYaw": -2.3932202
+        }
+      }
+    },
+    {
+      "id": "0064852",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "fb76567129fcc92fbb5653a282bf7a35ed9d375e0e878ad1a34d16a44e841a91",
+      "date": "2016-09-13",
+      "photo": "25959635c5a8088d0384f3344acfc367938d264372419e41c9ae9b7c5bae47d9",
+      "model": "434b94fc3b083908ecda19b61f76ce003506cab5b258938b14365c1041b1016c",
+      "yaw": -2.5685409,
+      "note": "The old repeated window grid missed the distinctive pale green arches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "012408b90f32e8d309a2d198c77f02d04f66453ee06beeb786dbb2d6fdc4c899",
+        "note": "Compared five pointed lights and the tiled return over a green stair wall. A covered car masks the lower opening and the foot of the stair.",
+        "registration": {
+          "x": -8775.83,
+          "z": 2077.88,
+          "yaw": -2.5685409,
+          "recordedX": -8771.3,
+          "recordedZ": 2065.99,
+          "source": "fb76567129fcc92fbb5653a282bf7a35ed9d375e0e878ad1a34d16a44e841a91",
+          "photoYaw": -2.7245409
+        }
+      }
+    },
+    {
+      "id": "0150513",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "fb76567129fcc92fbb5653a282bf7a35ed9d375e0e878ad1a34d16a44e841a91",
+      "date": "2016-09-13",
+      "photo": "d0f7565d5cf994d4d515d8c853b31ebe02145e49d1684b64eba4ecd21c039105",
+      "model": "f39e83793d72c9183c1bfe871d0002d6892e14d50f158e6ab95ea73163f48ca1",
+      "yaw": -3.0633782,
+      "note": "The plain square house lacked the scalloped parapet, attic lights and projecting tiled bow.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "c9ce83318648fe2901d88d20feab347be0397caaf69e0d70f536768b91d59c6a",
+        "note": "Matched the two attic windows over the five-part red tile bow and brick flight. The neighboring camera shows the full outline of the raised center.",
+        "registration": {
+          "x": -8775.83,
+          "z": 2077.88,
+          "yaw": -3.0633782,
+          "recordedX": -8771.3,
+          "recordedZ": 2065.99,
+          "source": "fb76567129fcc92fbb5653a282bf7a35ed9d375e0e878ad1a34d16a44e841a91",
+          "photoYaw": -3.2193782
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "c9ce83318648fe2901d88d20feab347be0397caaf69e0d70f536768b91d59c6a",
+          "use": "Residential DAGid_114047_20261208 beside the pointed sage bay.",
+          "roof": "Two stories and two small attic windows under a high curved mission parapet with stepped shoulders.",
+          "doors": "A single garage below the bow and a separate brick-colored flight to a small arched opening on the left.",
+          "windows": "Muted olive stucco, a curved red tile hood over five tall tan-framed lights, and a light edge along the crest.",
+          "access": "Walked the single drive and climbed the left brick steps to 25.58 m and back down."
+        }
+      }
+    },
+    {
+      "id": "0054888",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "09f83b3914d97420efbb02b92232c030053e9632bc64324b9c8ed5d5dab6888d",
+      "date": "2016-09-13",
+      "photo": "e72e5b5b8e695dbc64905fb83ab4671ceefe3ff6cd3290edd824a2f770d1e063",
+      "model": "7e53062d5b24eb4067f3fb32dc86473336beb39d38b5ad7dc597113b78be5d63",
+      "yaw": -3.2419295,
+      "note": "A flat brown house lacked the small hipped top, white window group and planted forecourt.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "8ca4eb5f8b4d4ea170ef279581df15a64e393eae16e433438a27a8c06ee3cbe1",
+        "note": "Compared the white upper room, dark central drive and brick garden posts. Bushes obscure the pedestrian approach beside the house.",
+        "registration": {
+          "x": -8776.89,
+          "z": 2083.45,
+          "yaw": -3.2419295,
+          "recordedX": -8772.43,
+          "recordedZ": 2075.52,
+          "source": "09f83b3914d97420efbb02b92232c030053e9632bc64324b9c8ed5d5dab6888d",
+          "photoYaw": -3.1389295
+        }
+      }
+    },
+    {
+      "id": "0038945",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "f1e73067ae339dfbaf3b3000108797485dc853a965b45e65d41a3e97fb0bb3be",
+      "date": "2016-09-13",
+      "photo": "65efb06533de28e06c791ce9631c9bbdc8b8f4104618c985b6e075dcf78db456",
+      "model": "8e9cd44aa899cac84b478a491d0a8a5fa9f5db2e04804f8352b6252d734a5d41",
+      "yaw": -2.9785936,
+      "note": "The pale box with strip windows and the photographic shingle texture were on different frontages.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "cefb8c6493bde5786278a9ee235e2431c535579b7fcce79c68494b6410095991",
+        "note": "Fitted both green shingle bays, two upper window tiers, left grille and wide drive to the same footprint. The roof is outside the photograph.",
+        "registration": {
+          "x": -8778.22,
+          "z": 2093.92,
+          "yaw": -2.9785936,
+          "recordedX": -8773.53,
+          "recordedZ": 2084.72,
+          "source": "f1e73067ae339dfbaf3b3000108797485dc853a965b45e65d41a3e97fb0bb3be",
+          "photoYaw": -2.9595936
+        }
+      }
+    },
+    {
+      "id": "0112371",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "7a361cd73ed5c6ca52a4d644613ff7896ec79d477d0c6be94272414f0d4bd6f4",
+      "date": "2016-09-13",
+      "photo": "4c965ae9c8750abffe7e401302a93b57549bb08f84f258681fe19afbfbd5bda4",
+      "model": "a3638bfe1c1f57a74e5199da1b47f9d53cc34463e6f15fa9277df4d05e7d9c6e",
+      "yaw": -3.0018886,
+      "note": "A two-story grid lacked the third floor and external ladder.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "198392ddda9d26daf59cd6be6e99ed0cb0f7dbe37a63b3833112970e62164db8",
+        "note": "Compared the tan front, covered stair, small utility panel, red garage and balcony with its ladder. The frame clips the top of the building above the bracketed eave.",
+        "registration": {
+          "x": -8779.29,
+          "z": 2101.03,
+          "yaw": -3.0018886,
+          "recordedX": -8777.6,
+          "recordedZ": 2123.41,
+          "source": "7a361cd73ed5c6ca52a4d644613ff7896ec79d477d0c6be94272414f0d4bd6f4",
+          "photoYaw": -2.8548886
+        }
+      }
+    },
+    {
+      "id": "0063326",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "7a361cd73ed5c6ca52a4d644613ff7896ec79d477d0c6be94272414f0d4bd6f4",
+      "date": "2016-09-13",
+      "photo": "f3160d03ca687c4e8d2cbcfcae5629c9f7a85309bf43ccce53de9b936954b36c",
+      "model": "0fd4317da6638001caa655784f38415016cc8afb1ebe493c2b58dc58a5548132",
+      "yaw": -3.5657604,
+      "note": "The double cantilevered bays and stepped roofline were missing from the low tan frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "8316e159dd944171db202d4fe676bbd601d36b1a47890cd9344b8f3bb7a4ff9b",
+        "note": "Compared the paired bays and raised ornament over a broad paneled drive with two different pedestrian openings.",
+        "registration": {
+          "x": -8779.29,
+          "z": 2101.03,
+          "yaw": -3.5657604,
+          "recordedX": -8777.6,
+          "recordedZ": 2123.41,
+          "source": "7a361cd73ed5c6ca52a4d644613ff7896ec79d477d0c6be94272414f0d4bd6f4",
+          "photoYaw": -3.4187604
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "8316e159dd944171db202d4fe676bbd601d36b1a47890cd9344b8f3bb7a4ff9b",
+          "use": "Residential DAGid_114051_20261208 next to the Judah shops.",
+          "roof": "Two-story flat roof, parapet with a raised center panel and low plaster relief over the projecting rooms.",
+          "doors": "Recessed walk-in at left, wide segmented garage with an upper light strip and a slim flush utility door on the right.",
+          "windows": "Light buff stucco, matching polygonal bays with white center frames and narrower return lights, and an overhanging upper band.",
+          "access": "Walked from the street to the left inset, garage and separate right service door, returning along all three approaches."
+        }
+      }
+    },
+    {
+      "id": "0008382",
+      "segment": "1977000",
+      "angle": 4,
+      "baseline": "50545c5eb31ca1ac280e371b72d486948970ecee",
+      "source": "5bb908a5860e7f689221ea0465e274c9a6fbaee5a9157a1bb77cb7786aeaccff",
+      "date": "2016-09-13",
+      "photo": "ccb96426ac5ac5556eeb0c640cbff2fc2752871e5e048aac61d969257a172b7c",
+      "model": "ccde7575589f3d7003023547b45e8217e5c40164401386458e90ac4a2980c03f",
+      "yaw": -1.8397772,
+      "note": "A two-story block continued across the corner with no diagonal cut or differentiation between shops.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "irving-44-west",
+        "model": "c7774140a0cee9ca1d0f393655c1ca312f84bb2063bc264353759a0ba82bcce5",
+        "note": "Matched the single-story cafe, angled door and black canopy, with red awnings along Judah and the blue end wall on 44th. Walked the three shop approaches. The side view and cars leave the far storefront divisions uncertain.",
+        "registration": {
+          "x": -8785.37,
+          "z": 2143.68,
+          "yaw": -1.8397772,
+          "recordedX": -8779.64,
+          "recordedZ": 2137.87,
+          "source": "5bb908a5860e7f689221ea0465e274c9a6fbaee5a9157a1bb77cb7786aeaccff",
+          "photoYaw": -1.9577772
+        }
+      }
     }
   ]
 }

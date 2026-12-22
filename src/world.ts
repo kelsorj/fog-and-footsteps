@@ -193,6 +193,7 @@ import { irving43East, irving43EastSite } from './irving43East'
 import { irving43West, irving43WestSite } from './irving43West'
 import { irving44, irving44Site } from './irving44'
 import { irving44East, irving44EastSite } from './irving44East'
+import { irving44West, irving44WestSite } from './irving44West'
 import { lincoln43West, lincoln43WestSite } from './lincoln43West'
 import { lincoln43East, lincoln43EastSite, lincoln43Tree, lincoln43Canopies } from './lincoln43East'
 import { judah43East, judah43EastSite, judah43Tree } from './judah43East'
@@ -823,6 +824,8 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (irving44EastSite(id) ? irving44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (irving44WestSite(id) ? irving44West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (lincoln43WestSite(id) ? lincoln43West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (kirkham43WestSite(id) ? kirkham43West(batch, item, near,

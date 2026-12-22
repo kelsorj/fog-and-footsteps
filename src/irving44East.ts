@@ -1,5 +1,5 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { arch, archedLight, bow, iron, ivory, panel, railing, shrub, windowPane, type Part } from './houseDetails'
+import { arch, archedLight, bow, iron, ivory, panel, railing, shrub, tileEdge, windowPane, type Part } from './houseDetails'
 import type { Access } from './portalSteps'
 import { block, gate, projection } from './surveyDetails'
 import { avenueSteps, balcony, roomRoof, streetShell } from './rowHouse'
@@ -109,15 +109,6 @@ function stair(w: Wall, parts: Part[], h: Home, depth: number, near: boolean, ac
     landing.ledge(iron, door, floor + 1.83, width, 0.066, 0.077, 0.17)
   } else windowPane(landing, door, floor + 0.82, 0.65, 1.13, 2, 0.07, h.trim)
   landing.ledge(h.trim, door, eave - 0.39, width + 0.12, 0.11, 0.4, 0.18)
-}
-
-function tileEdge(face: Wall, y: number) {
-  face.ledge(clay, face.len / 2, y, face.len + 0.06, 0.18, 0.42, 0.12)
-  const n = Math.round(face.len / 0.19)
-  for (let i = 0; i < n; i++) {
-    const x = (i + 0.5) * face.len / n
-    face.b.rod(i % 2 ? 0xb6664d : 0xae5641, face.pt(x, y + 0.18, -0.06), face.pt(x, y + 0.03, 0.34), 0.129)
-  }
 }
 
 function frieze(face: Wall, y: number, color: number, archColor: number) {

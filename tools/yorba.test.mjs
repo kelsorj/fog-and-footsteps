@@ -3641,3 +3641,53 @@ test('East 44th below Irving reaches all seventeen upper landings from the stree
     }
   }
 })
+const westIrving44 = new Map([
+  ['0094547', [[10, 1.93, 0, null, 0]]],
+  ['0069087', [[2, 2.61, 0, null, 4], [2, 6.04, -0.51, null, 4]]],
+  ['0103617', [[8, 3.34, 0, null, 10], [8, 5.62, -0.24, null, 10]]],
+  ['0137076', [[11, 3.16, 0, null, 0], [11, -0.62, -3.06, 25.05, 0, 0.65, 3.89]]],
+  ['0099511', [[15, 3.12, 0, null, 0], [15, -0.62, -3.06, 25.01, 0, 0.65, 3.89], [15, 5.879, 0, null, 0]]],
+  ['0127695', [[11, 3.1, 0, null, 0], [11, -0.63, -3.06, 25.05, 0, 0.65, 3.89], [11, 5.7387, 0, null, 0]]],
+  ['0115956', [[0, 4.04, 0, null, 2], [0, 0.79, -3.43, 25.23, 2, 0.65, 3.89]]],
+  ['0089863', [[6, 4.17, 0, null, 11], [6, 0.89, -3.36, 25.17, 11, 0.65, 3.89]]],
+  ['0086886', [[15, 2.14, 0, null, 0], [15, 5.38, -0.83, 24.77, 0, 0.65, 3.89]]],
+  ['0081754', [[6, 5.37], [6, 1.71, -0.33]]],
+  ['0063839', [[6, 3.11, 0, null, 10], [6, 6.63, -3.11, 25.32, 10, 0.65, 3.89]]],
+  ['0081146', [[8, 2.81, 0, null, 13], [8, 6.47, 0, 25.42, 13, 0.65, 3.89]]],
+  ['0064852', [[0, 2.32, 0, null, 4], [0, 6.27, 0, 25.53, 4, 0.65, 3.89]]],
+  ['0150513', [[7, 3.89], [7, 0.96, 0, 25.58, null, 0.65, 3.89]]],
+  ['0054888', [[0, 3.26], [0, 7.22, -3.32, 25.2, null, 0.65, 3.89]]],
+  ['0038945', [[2, 4.88, 0, null, 8], [2, 1.24, -0.46, null, 8]]],
+  ['0112371', [[6, 4.26], [6, 1.33, -3.46, 24.82, null, 0.65, 3.89], [6, 2.69]]],
+  ['0063326', [[7, 4.14], [7, 1.09, -0.96], [7, 6.7017]]],
+  ['0008382', [[0, 3.9, 0.05], [0, 11.78, 0.05], [[[-8791.942352, 2126.109739], [-8790.317504, 2124.787877]], 1.0473]]],
+  ['0160741', [[0, 3.56]]],
+])
+
+test('West 44th below Irving keeps the bay-front homes accessible at both distances', t =>
+  check(t, westIrving44, 'irving44West', 'irving44West', ['-36_7', '-36_8']))
+
+test('West 44th below Irving reaches the turning flight and twelve straight stairs from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8783, 2048, 192)
+  const { irving44West } = await server.ssrLoadModule('/src/irving44West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-36_7', '-36_8'].flatMap(tile => read(tile).b).filter(lot => westIrving44.has(lot.id))
+  assert.equal(lots.length, 20)
+  for (const lot of lots) {
+    for (const part of irving44West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    if (id === '0094547') {
+      const w = new Wall(b, ...p[10], ...p[0])
+      roundTrip(point, walker, w, [[6.86, 7.31], [6.86, 0.92, 24.15], [4.16, 0.92, 25.28], [4.16, 0.42, 25.28]])
+    }
+    for (const [edge, door, depth, floor, end] of westIrving44.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = [[door, 7.24], [door, depth + 0.49, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})

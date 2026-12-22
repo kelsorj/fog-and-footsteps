@@ -199,7 +199,7 @@ export function bay(w: Wall, profile: Point[], base: number, top: number, color:
 
 export function bow(w: Wall, parts: Part[], u: number, span: number, bottom: number, top: number,
   paint: number, count = 3) {
-  const stops = count === 3 ? [0, 0.21, 0.79, 1] : [0, 0.2, 0.4, 0.6, 0.8, 1]
+  const stops = count === 3 ? [0, 0.21, 0.79, 1] : count === 4 ? [0, 0.25, 0.5, 0.75, 1] : [0, 0.2, 0.4, 0.6, 0.8, 1]
   const profile: Point[] = [[u - span / 2, -0.03]]
   for (const t of stops) profile.push([u + span * (t - 0.5), 0.38 + 0.53 * Math.sin(t * Math.PI)])
   profile.push([u + span / 2, -0.03])
@@ -261,4 +261,13 @@ export function paneled(w: Wall, x: number, span: number, floor: number, trim: n
   garage(w, x, floor, span, enamel, false)
   for (let k = 0; k <= 4; k++) w.ledge(trim, x, floor + k * 0.55, span, 0.085, 0.054, 0.094)
   for (const s of [-0.5, 0, 0.5]) w.ledge(trim, x + span * s, floor + 1.08, 0.09, 2.24, 0.054, 0.094)
+}
+
+export function tileEdge(face: Wall, y: number) {
+  face.ledge(0x9c5040, face.len / 2, y, face.len + 0.06, 0.18, 0.42, 0.12)
+  const n = Math.round(face.len / 0.19)
+  for (let i = 0; i < n; i++) {
+    const x = (i + 0.5) * face.len / n
+    face.b.rod(i % 2 ? 0xb6664d : 0xae5641, face.pt(x, y + 0.18, -0.06), face.pt(x, y + 0.03, 0.34), 0.129)
+  }
 }
