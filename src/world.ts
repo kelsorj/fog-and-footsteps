@@ -201,6 +201,7 @@ import { moraga44West, moraga44WestSite } from './moraga44West'
 import { noriega44West, noriega44WestSite, ortega44CornerHomes } from './noriega44West'
 import { noriega44East, noriega44EastSite } from './noriega44East'
 import { ortega44East, ortega44EastSite } from './ortega44East'
+import { quintara44West, quintara44WestSite } from './quintara44West'
 import { quintara44East, quintara44EastSite } from './quintara44East'
 import { pacheco44East, pacheco44EastSite } from './pacheco44East'
 import { ortega44West, ortega44WestSite } from './ortega44West'
@@ -853,6 +854,8 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (noriega44EastSite(id) ? noriega44East(batch, item, near) : undefined) ??
         (ortega44EastSite(id) ? ortega44East(batch, item, near) : undefined) ??
+        (quintara44WestSite(id) ? quintara44West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (quintara44EastSite(id) ? quintara44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (pacheco44EastSite(id) ? pacheco44East(batch, item, near) : undefined) ??
@@ -2219,6 +2222,13 @@ export class CityWorld {
         limits.set('-8707.8,4135.2', 0.55)
         limits.set('-8708.7,4143.2', 0.44)
       }
+      // A sapling beside the hoop and low plantings on the approach to Rivera.
+      // Keep the inventory locations, with crowns below the projecting rooms.
+      if (key === '-36_14') {
+        limits.set('-8947,3690.9', 0.36)
+        limits.set('-8952.4,3743.4', 0.27)
+      }
+      if (key === '-36_15') limits.set('-8954.7,3766.6', 0.28)
       // Both crowns stop below the upper windows beside the Vicente stair galleries.
       if (key === '-36_18') {
         limits.set('-8946,4603.4', 0.33)

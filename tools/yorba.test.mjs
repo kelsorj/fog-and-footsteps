@@ -4347,3 +4347,52 @@ const eastQuintara44 = new Map([
 
 test('East 44th below Quintara preserves garage, gate and stair access from Quintara to Rivera', t =>
   check(t, eastQuintara44, 'quintara44East', 'quintara44East', ['-36_14', '-36_15']))
+const westQuintara44 = new Map([
+  ['0093539', [[4, 5.28, 0, null, 7], [4, 1.24, -2.14, 18.22, 7, 0.65, 4.21]]],
+  ['0143229', [[2, 5.04, -2.92], [2, 1.25, -4.57, 18.45, null, 0.65, 4.21]]],
+  ['0107029', [[2, 5.32, 0, null, 5], [2, 1.13, -1.75, 18.76, 5, 0.65, 4.21]]],
+  ['0107490', [[2, 5.13, 0, null, 5], [2, 1.22, -2.17, 18.86, 5, 0.65, 4.21]]],
+  ['0092867', [[6, 5.29, 0, null, 9], [6, 1.27, -2.16, 19.12, 9, 0.65, 4.21]]],
+  ['0110271', [[5, 5.07], [5, 1.28, -2.36, 19.34, null, 0.65, 4.21]]],
+  ['0112990', [[4, 4.71, 0, null, 7], [4, 1.02, -2.32, 19.45, 7, 0.65, 4.21]]],
+  ['0038960', [[14, 5.84, 0, null, 19], [14, 1.39, -2.77, 19.61, 19, 0.65, 4.21]]],
+  ['0049397', [[12, 5.18, 0, null, 15], [12, 1.14, -2.48, 20.01, 15, 0.65, 4.21]]],
+  ['0134710', [[2, 5.43, 0, null, 5], [2, 1.21, -2.41, 20.12, 5, 0.65, 4.21]]],
+  ['0134229', [[2, 5.01, 0, null, 5], [2, 1.16, -2.13, 20.34, 5, 0.65, 4.21]]],
+  ['0136908', [[2, 5.42, 0, null, 5], [2, 1.23, -2.62, 20.5, 5, 0.65, 4.21]]],
+  ['0132418', [[2, 5.25, 0, null, 5], [2, 1.19, -2.16, 20.81, 5, 0.65, 4.21]]],
+  ['0130690', [[2, 5.16, 0, null, 5], [2, 1.15, -1.78, 20.86, 5, 0.65, 4.21]]],
+  ['0124079', [[6, 4.43, 0, null, 9], [6, 6.245, 0, null, 9], [6, 1.27, -2.11, 20.82, 9, 0.65, 4.21]]],
+  ['0134591', [[2, 5.32, 0, null, 5], [2, 1.16, -2.36, 21.2, 5, 0.65, 4.21]]],
+  ['0132992', [[2, 5.19, 0, null, 5], [2, 1.31, -1.96, 21.32, 5, 0.65, 4.21]]],
+  ['0135208', [[2, 5.3, 0, null, 5], [2, 1.22, -2.39, 21.55, 5, 0.65, 4.21]]],
+  ['0132101', [[2, 5.15, 0, null, 5], [2, 1.28, -2.17, 21.74, 5, 0.65, 4.21]]],
+  ['0096451', [[6, 4.62, 0, null, 9], [6, 6.475, 0, null, 9], [6, 1.15, -2.06, 21.89, 9, 0.65, 4.21]]],
+  ['0111674', [[4, 5.27, 0, null, 7], [4, 1.22, -2.16, 22.13, 7, 0.65, 4.21]]],
+  ['0134747', [[2, 4.78, 0, null, 5], [2, 6.62, 0, null, 5], [2, 1.16, -1.88, 22.32, 5, 0.65, 4.21]]],
+  ['0111841', [[0, 5.11, 0, null, 3], [0, 1.39, -2.11, 18.12, 3, 0.65, 4.21]]],
+  ['0136402', [[4, 2.98, 0, null, 7], [4, 6.81, -1.73, 22.31, 7, 0.65, 4.21]]],
+])
+
+test('West 44th below Quintara keeps both corner stairs, 22 interior flights and all garage paths clear', t =>
+  check(t, westQuintara44, 'quintara44West', 'quintara44West', ['-36_14', '-36_15']))
+
+test('The hoop fence blocks the boards but leaves a path to the stairs and garage', async t => {
+  const { server, Batch, Wall, terrain, measuredRoof, point } = await setup(t)
+  const { quintara44West } = await server.ssrLoadModule('/src/quintara44West.ts')
+  const raw = read('-36_14').b.find(h => h.id === '0136908')
+  for (const near of [false, true]) {
+    const lot = { ...raw }
+    const b = new Batch(terrain, {})
+    quintara44West(b, lot, near)
+    const w = new Wall(b, ...lot.p[2], ...lot.p[5])
+    for (const x of [0.27, 2.48, 7.34]) {
+      const pt = point(w, x, 7.17)
+      assert.ok(measuredRoof(lot, ...pt) > terrain.at(...pt) + 1)
+    }
+    for (const x of [0.91, 1.23, 1.55, 5.42]) {
+      const pt = point(w, x, 7.17)
+      assert.equal(measuredRoof(lot, ...pt), lot.base)
+    }
+  }
+})

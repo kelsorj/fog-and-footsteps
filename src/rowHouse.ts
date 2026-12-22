@@ -119,7 +119,7 @@ export function balcony(w: Wall, span: number, y: number, color: number, cross: 
 
 // Distance from the door back to the garage plane is zero on a front
 // stoop. The recessed side flights have a cheek only on the outer edge.
-export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, setback: number, near: boolean, access?: Access, outer = -1, tread?: number) {
+export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, setback: number, near: boolean, access?: Access, outer = -1, tread?: number, walk = 0xb6aba2) {
   const u = h.door, span = h.width ?? 1.36
   const front = setback === 0
   stoop(w, u, span, y, run, near, access, tread ?? (front ? 0xb5897f : 0x923c37))
@@ -138,7 +138,7 @@ export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, set
     }
     w.b.rod(ivory, w.pt(x, y + 1, 1.1), w.pt(x, end + 1, 1.1 + run), 0.064)
   }
-  driveway(w, u, u, h.reach + setback, 0xb6aba2, span)
+  driveway(w, u, u, h.reach + setback, walk, span)
 }
 
 export function garageArch(w: Wall, g: number, span: number, floor: number, paint: number, rise = 0.34) {
