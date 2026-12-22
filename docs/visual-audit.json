@@ -393816,6 +393816,678 @@
           "source": "6cb95fd92f58dfa51e83b6433c29c4a0223a0db56540129e9307c32882992f72"
         }
       }
+    },
+    {
+      "id": "0151772",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "a7758cfd7d5adff40586650df673c96364909874db3b301be2c81e959f0636b5",
+      "date": "2016-07-10",
+      "photo": "9007535e79ffa0016a3993730e6db7c8eb4c2799a455c88ee1bf878fd17c147b",
+      "model": "92551b0bc2e90a22f76f44bb1164658ebe4b6408e92640b894d3a7b792f2c87a",
+      "yaw": 2.0415345,
+      "note": "The first house beyond the corner lacked its short gable above the window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "c096a8248d82c973b0f7822c92e7bc9a71f9361c7235e45467b973ecaff8b7f9",
+        "note": "Rechecked the gray pitch and white trim with the returning stair wall. The parked vehicle obscures the garage.",
+        "registration": {
+          "x": -9134.11,
+          "z": 4602.26,
+          "yaw": 2.0415345,
+          "recordedX": -9134.11,
+          "recordedZ": 4602.26,
+          "source": "a7758cfd7d5adff40586650df673c96364909874db3b301be2c81e959f0636b5",
+          "photoYaw": 2.0587642,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0152878",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "0625effe63085fb3dc838dbfe6b0882cf17914c3e12bf9d6ffdde55c4d978ad8",
+      "date": "2016-07-10",
+      "photo": "22a1c20c564c5e363ba948f644b582b073217eaf8558ed4ea822af484b0c617b",
+      "model": "920e4ffa46b314c141b4de1f7bf0402a57b782e108c0f181c83b08b0f369c776",
+      "yaw": 2.0982853,
+      "note": "Dark flush openings and an unbroken roof edge behind the gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "71c4c4502b87f72e3ffb23a9021d69e470e696d79f7bb899cbbacde97cdf4e38",
+        "note": "Compared the light parapet beside the gray roof and walked the offset stair. Foliage covers most of the opening pattern.",
+        "registration": {
+          "x": -9134.03,
+          "z": 4611.36,
+          "yaw": 2.0982853,
+          "recordedX": -9134.03,
+          "recordedZ": 4611.36,
+          "source": "0625effe63085fb3dc838dbfe6b0882cf17914c3e12bf9d6ffdde55c4d978ad8",
+          "photoYaw": 2.1093137,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0124233",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "aaa607612de0ba0950dd51f0ae4959ea08c4c3a92ac88fd9d2b6a16496a13c1f",
+      "date": "2016-07-10",
+      "photo": "35acf39bd26f648586a36ef5fcc25cd17a091bcd34a7dc0b32430b82fa9ccdfc",
+      "model": "c6a34a88fb3a1ba24a18d2e6115a3d68318a7583dbd416c50091a8b8a9f32326",
+      "yaw": 2.117017,
+      "note": "Dark paneled front with no raised approach or drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "53c2ce6e2a1d62b6903744572b10b476c4da950561559a1656e3754f050dad6c",
+        "note": "Rechecked the light finish, upper window and stucco cheek. The tree and parked vehicles limit the lower comparison.",
+        "registration": {
+          "x": -9134.99,
+          "z": 4620.17,
+          "yaw": 2.117017,
+          "recordedX": -9134.99,
+          "recordedZ": 4620.17,
+          "source": "aaa607612de0ba0950dd51f0ae4959ea08c4c3a92ac88fd9d2b6a16496a13c1f",
+          "photoYaw": 2.1224119,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0085272",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "1fe31e177ec2d01f30024fcc094bd7f90abe0eb8916adf428d19100c264b51ac",
+      "date": "2016-07-10",
+      "photo": "603cfc60895417661a6cc8a9d5f44d60a147b21ec5d1f9c5a7bb86b9c9ffa16f",
+      "model": "60e8ca4586dd7b6179d9b1ae02c191bdb0c1f21a7686a0fb34e8a4b95c40aa45",
+      "yaw": 2.1330145,
+      "note": "Brown wall and door at grade in place of the pale yellow shuttered front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "76d508463ea19bfb79252f7faae5efb546d5420ac4f7fb35183aa25490cce424",
+        "note": "Checked the dark shutters against the low tile edge. Walked the skewed right recess. Tree overlap limits the comparison at the threshold.",
+        "registration": {
+          "x": -9136.25,
+          "z": 4629.56,
+          "yaw": 2.1330145,
+          "recordedX": -9136.25,
+          "recordedZ": 4629.56,
+          "source": "1fe31e177ec2d01f30024fcc094bd7f90abe0eb8916adf428d19100c264b51ac",
+          "photoYaw": 2.1808823,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0138705",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "1fe31e177ec2d01f30024fcc094bd7f90abe0eb8916adf428d19100c264b51ac",
+      "date": "2016-07-10",
+      "photo": "4d9630ce2b3cfa388c93c7a38cd12334719b4432d529ffb1fa90a6dadd36ad18",
+      "model": "41a0f2475b95216ff4b7db42dfafd9390927e41867e146b7334a59d2c2613ca0",
+      "yaw": 2.0541978,
+      "note": "Plain rectangular glazing with no pitch or front steps.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "80ef504f377a813c36efef346a98a851879a7a60e9941f3c2c4038b9b4e6b989",
+        "note": "Rechecked the arch under the warm gable and the solid stair walls. The drive is screened in the street image.",
+        "registration": {
+          "x": -9136.25,
+          "z": 4629.56,
+          "yaw": 2.0541978,
+          "recordedX": -9136.25,
+          "recordedZ": 4629.56,
+          "source": "1fe31e177ec2d01f30024fcc094bd7f90abe0eb8916adf428d19100c264b51ac",
+          "photoYaw": 2.0724201,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0134075",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "44ecc4ca4fb088c540a558bc19c4825d7fb8189a0ca06ffc4203d94e9cec29ec",
+      "date": "2016-07-10",
+      "photo": "72d50ef758fbbb4824a13052ce6805b85cf18ce60d689d3f5752a12b2f98a9bc",
+      "model": "ca3b7a1d38b464b9e34d4f40508617a2cb1dcf0ecdadbe74d145172607ada6f4",
+      "yaw": 2.1108784,
+      "note": "Brown square front behind the first arch, with no raised porch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "0638c8d391f1e08df6de7b2c4c24ed5d430b38a7ac0193ded6bd8c012d286c13",
+        "note": "Compared the yellow upper wall and covered landing beside the dark gray house. Vehicles obscure the lower bay.",
+        "registration": {
+          "x": -9136.77,
+          "z": 4639.58,
+          "yaw": 2.1108784,
+          "recordedX": -9136.77,
+          "recordedZ": 4639.58,
+          "source": "44ecc4ca4fb088c540a558bc19c4825d7fb8189a0ca06ffc4203d94e9cec29ec",
+          "photoYaw": 2.1778823,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0043927",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "3ec1ab30403fd4d7c76e43f4db1f7da654a27047b04d9bab46152e6a9db12609",
+      "date": "2016-07-10",
+      "photo": "120cacd2d3fd05f93bb99aa7075155eec7f8d5a41bc2e067e7fed613d6f2fc2e",
+      "model": "ae4a94869ccf5ab5247f5cde699b54d4a8fc8958448c04bd3596bb23fa2db0b5",
+      "yaw": 2.15251,
+      "note": "Flush grid without an arch or separate raised entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "2b4fd5f0bf211bebfb5dd42a3775670b744aeea7e298e6d899a3af1e9c4ca758",
+        "note": "Checked the gray gable and arch beside the pale rail. The garage face remains behind a parked vehicle.",
+        "registration": {
+          "x": -9137.84,
+          "z": 4649.69,
+          "yaw": 2.15251,
+          "recordedX": -9137.84,
+          "recordedZ": 4649.69,
+          "source": "3ec1ab30403fd4d7c76e43f4db1f7da654a27047b04d9bab46152e6a9db12609",
+          "photoYaw": 2.1920749,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0136793",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "3ec1ab30403fd4d7c76e43f4db1f7da654a27047b04d9bab46152e6a9db12609",
+      "date": "2016-07-10",
+      "photo": "0f92dde87b7b0ac5aca6611709c3a74b047fd8dc64997e4c0d6381fa31657928",
+      "model": "0bbeb14c03538bdbedfbe8c48e6d9bc4f726042915cd489607ed0bf5d5e4aac8",
+      "yaw": 2.0435471,
+      "note": "Tall dark openings and flat roof in place of the white gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "aeeed9556b33df736d046cdef65d486cf93b5f260277420f63b1a4167b00e4c7",
+        "note": "Rechecked the pale pitch and divided upper light. The sign and parked cars prevent a complete comparison.",
+        "registration": {
+          "x": -9137.84,
+          "z": 4649.69,
+          "yaw": 2.0435471,
+          "recordedX": -9137.84,
+          "recordedZ": 4649.69,
+          "source": "3ec1ab30403fd4d7c76e43f4db1f7da654a27047b04d9bab46152e6a9db12609",
+          "photoYaw": 2.071505,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0134552",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "b8e5064eef95d49943ff1f036c1d1ad97e9ecb0fad2007adb1c980cb23c720fc",
+      "date": "2016-07-10",
+      "photo": "0d1cb3cd458476fbfb4e54797d7304c34b644066b9204c1117fe290babf9eebc",
+      "model": "851c579b29ce2f45f7dc816b86eeac0121fb5bb7b852cabc1f9338bf24a42cc3",
+      "yaw": 2.0641363,
+      "note": "Brown front with a common flat top and ground-level door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "89266ac8a73589c910cbb21a51c1555f06428f348063d1a81ffaa1aa4e79e83f",
+        "note": "Compared the rust upper front, dark porch and transverse pitch. Lower details remain hidden.",
+        "registration": {
+          "x": -9139.23,
+          "z": 4659.72,
+          "yaw": 2.0641363,
+          "recordedX": -9139.23,
+          "recordedZ": 4659.72,
+          "source": "b8e5064eef95d49943ff1f036c1d1ad97e9ecb0fad2007adb1c980cb23c720fc",
+          "photoYaw": 2.1229759,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0138207",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "173695cedbd6cd8cf97b277eaa854fc050b54460b74132f0cafc35634918cab0",
+      "date": "2016-07-10",
+      "photo": "3890d55197325317305dc57ae15b476765b46bdf718597f56d0d4ded46b12a5f",
+      "model": "5f7c12b7cdc2ae55452fcbced761049b752fbe474b5d29c046df3ef64e4b4e28",
+      "yaw": 2.0649218,
+      "note": "Flat tan roof edge without the little forward gable or stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "5503e2093c1cbe1daf4d8542d9d22396961dddb05131b51a2b2fd1ba0769763c",
+        "note": "Rechecked the ochre front and recessed landing beyond the red house. Foliage screens the drive.",
+        "registration": {
+          "x": -9140.36,
+          "z": 4669.45,
+          "yaw": 2.0649218,
+          "recordedX": -9140.36,
+          "recordedZ": 4669.45,
+          "source": "173695cedbd6cd8cf97b277eaa854fc050b54460b74132f0cafc35634918cab0",
+          "photoYaw": 2.1533313,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0143463",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "a12c37377d2837958648283eb0a24b1cafc80fcfa085a3e5716989fa8fab8451",
+      "date": "2016-07-10",
+      "photo": "4dd2424a1bc042ea20e9c14f0812ab23dc7131ae5049c463205ffbc9623c585a",
+      "model": "25732e847a295406842b337728ca775f25cc5ebaf6c290b99ec8eeb72f1f694c",
+      "yaw": 2.1074512,
+      "note": "Flush two-level frontage without an exterior flight.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "5510cd4ae238fa1657f702cd44e13dfd54af46b37577a30d2be54cb12422e8f1",
+        "note": "Checked the pale roof edge next to the tree and the modeled stair. The canopy hides much of the elevation.",
+        "registration": {
+          "x": -9141.56,
+          "z": 4679.33,
+          "yaw": 2.1074512,
+          "recordedX": -9141.56,
+          "recordedZ": 4679.33,
+          "source": "a12c37377d2837958648283eb0a24b1cafc80fcfa085a3e5716989fa8fab8451",
+          "photoYaw": 2.1591177,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0093660",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "a12c37377d2837958648283eb0a24b1cafc80fcfa085a3e5716989fa8fab8451",
+      "date": "2016-07-10",
+      "photo": "b20c74dd0676fe217b4a8c45816f6b62c325361cde8b6a1bfb85430e4bdc21b3",
+      "model": "dc493a4048a864494dccc30d8d72c0e0c18c786070acc1470d9764cec0580d5e",
+      "yaw": 1.996243,
+      "note": "Plain window bands and a narrow white door under a level cap.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "1efe611c1ca88e6fb426a7856c7260fde09b6c8beb5b7f3b709bf33c0e021e07",
+        "note": "Matched the short tile cap and dark divided light. The recessed stair and lower opening are obscured from this angle.",
+        "registration": {
+          "x": -9141.56,
+          "z": 4679.33,
+          "yaw": 1.996243,
+          "recordedX": -9141.56,
+          "recordedZ": 4679.33,
+          "source": "a12c37377d2837958648283eb0a24b1cafc80fcfa085a3e5716989fa8fab8451",
+          "photoYaw": 2.0449912,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0097330",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "1ff03c68d300a4f0183cf940e5639a00d46a5648a02e970d605629cc1b747c5d",
+      "date": "2016-07-10",
+      "photo": "46eca4272de169eab70d90733974709dd909bad225c807b7bb7199dde5e8accb",
+      "model": "89a623c8b22bd27877bcce4d64aa7e0b458ba5cf066fab6e0603efc26735439d",
+      "yaw": 2.2372387,
+      "note": "Flat blue frontage and dark vertical panels without a gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "1e24527f73f05e7e8cc484737eb18450469c03ae025dbac304ea710b1faf1d4b",
+        "note": "Rechecked the coral pitch and green trim around the arched light. The crop omits part of the front and landscaping hides the base.",
+        "registration": {
+          "x": -9143.22,
+          "z": 4698.99,
+          "yaw": 2.2372387,
+          "recordedX": -9143.22,
+          "recordedZ": 4698.99,
+          "source": "1ff03c68d300a4f0183cf940e5639a00d46a5648a02e970d605629cc1b747c5d",
+          "photoYaw": 2.1475853,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0094613",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "1ff03c68d300a4f0183cf940e5639a00d46a5648a02e970d605629cc1b747c5d",
+      "date": "2016-07-10",
+      "photo": "a50d78cf358274e23689c79c274cf8009ace50360357e91e2fa090bc4a91edbc",
+      "model": "975f5ba050c96e833a1ac3e3b49fa228e9bc396d775b47f438b246ef9fb755e2",
+      "yaw": 2.0594761,
+      "note": "Brown wall without the small gable and masonry courses.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "688106b05758ee4cffd517acde0e862662031cc077445df0727db0ec1500f16e",
+        "note": "Compared the pale courses, divided upper window and narrower right return. Fence and vehicle overlap leave the ground floor uncertain.",
+        "registration": {
+          "x": -9143.22,
+          "z": 4698.99,
+          "yaw": 2.0594761,
+          "recordedX": -9143.22,
+          "recordedZ": 4698.99,
+          "source": "1ff03c68d300a4f0183cf940e5639a00d46a5648a02e970d605629cc1b747c5d",
+          "photoYaw": 2.0419118,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0087967",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "26499e2c6a86c00de3da320e25feb70818577e67baa5e667b377b5f1b11a8092",
+      "date": "2016-07-10",
+      "photo": "45525bc7b2d38fe73b6b7196ceb94bc383c2612975567e52af9dbb4904280152",
+      "model": "18fb30cf9f5e1d49cc9bee20a4c0925bd6ca0b79b94447ad4c97944942feb206",
+      "yaw": 2.1589373,
+      "note": "Brown flush room over a generic white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "9b1f74879f5131a969295e639fc84e2af592230fa24a5974fc42151e54e81343",
+        "note": "Rechecked the pale yellow upper wall and short tile lip. Walked the skewed left approach, hidden in the photo.",
+        "registration": {
+          "x": -9143.83,
+          "z": 4709.53,
+          "yaw": 2.1589373,
+          "recordedX": -9143.83,
+          "recordedZ": 4709.53,
+          "source": "26499e2c6a86c00de3da320e25feb70818577e67baa5e667b377b5f1b11a8092",
+          "photoYaw": 2.1130416,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0092508",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "aee8496f739cf396e1c4a791b004954d7363de4d506e71dc0a48fd37d421b021",
+      "date": "2016-07-10",
+      "photo": "452807c4286fcf393aa467fcd439dce3de67e5f9cbdb9f2ffea9ad6a2bfda78e",
+      "model": "caefbd257f455935256202f5054f1f7a99d96c0be1b5c3cc0e5dadd2db6e8c39",
+      "yaw": 2.1836185,
+      "note": "Blue-green wall without the projecting taupe window surround.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "3b0a6ebb69013cc640fd95ff718131c4486b7ccf96d9c0642639a13eca4c0673",
+        "note": "Compared the square projecting surround and reduced the flight width to clear the angled side wall. The truck conceals the lower approach.",
+        "registration": {
+          "x": -9144.91,
+          "z": 4720.79,
+          "yaw": 2.1836185,
+          "recordedX": -9144.91,
+          "recordedZ": 4720.79,
+          "source": "aee8496f739cf396e1c4a791b004954d7363de4d506e71dc0a48fd37d421b021",
+          "photoYaw": 2.2090588,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0098393",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "7c02a592ec4cd0f4e29fd48cf7be1f1816103cb7d9e1ac66b3349b9c5b15845a",
+      "date": "2016-07-10",
+      "photo": "44ffa9f5ea10cd4e8254fe602ecdb9b36531e5ca546368f38dc50c5147fd8897",
+      "model": "562bbd17733863e373a5567d5198e11c14be006d07de512362f94569d2d91957",
+      "yaw": 2.3090546,
+      "note": "Flat dark brown wall without a projecting pitched room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "8ce2e1db8f5fc86243a9a6b31f7e086d90ef281bf7535c4ef46c07b4ed91ddd9",
+        "note": "Rechecked the mint front with light trim and the lights across the garage. The stair is outside the clear part of the frame.",
+        "registration": {
+          "x": -9146.37,
+          "z": 4731.27,
+          "yaw": 2.3090546,
+          "recordedX": -9146.37,
+          "recordedZ": 4731.27,
+          "source": "7c02a592ec4cd0f4e29fd48cf7be1f1816103cb7d9e1ac66b3349b9c5b15845a",
+          "photoYaw": 2.2252358,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0097055",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "7c02a592ec4cd0f4e29fd48cf7be1f1816103cb7d9e1ac66b3349b9c5b15845a",
+      "date": "2016-07-10",
+      "photo": "a906b210504b876b1d9fc6bc401dc2573f92c815176af00e33fe25433a0fc62b",
+      "model": "be36406b70086182b7d6f0fa48104f1dc99fdd0b1bf6c33d27099ec8563a9c49",
+      "yaw": 2.1009399,
+      "note": "Blank parapet above a small flush window and dark green garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "5a1900cb745ddc386111734ae2aa5d9cd42a852984c77baaf5f3b5a689f667fa",
+        "note": "Rechecked the ochre gable and balcony across the arched opening. The tree and van hide the lower face.",
+        "registration": {
+          "x": -9146.37,
+          "z": 4731.27,
+          "yaw": 2.1009399,
+          "recordedX": -9146.37,
+          "recordedZ": 4731.27,
+          "source": "7c02a592ec4cd0f4e29fd48cf7be1f1816103cb7d9e1ac66b3349b9c5b15845a",
+          "photoYaw": 2.1083035,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0082582",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "9fdabcca53227efed51dcbb49fbb9686005c49695b6cbeebe06778f22acf7340",
+      "date": "2016-07-10",
+      "photo": "0914f9e23d5e5cdd7ead1a09a437c553ed324a676441d294f057652dea9448ab",
+      "model": "29a9b6a563282e2f04f714fc8e3c170181ca5c6b5940509d0a97beb30283a6d1",
+      "yaw": 2.1671633,
+      "note": "Flat brown upper front without the shallow tiled peak.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "3f5e5ea52540077274fe1dab017b9904c3a11dbc757576ab1973d4794e2cf369",
+        "note": "Checked the pale projecting front beside the stone bay. The van covers much of the glazing and lower level.",
+        "registration": {
+          "x": -9147.51,
+          "z": 4742,
+          "yaw": 2.1671633,
+          "recordedX": -9147.51,
+          "recordedZ": 4742,
+          "source": "9fdabcca53227efed51dcbb49fbb9686005c49695b6cbeebe06778f22acf7340",
+          "photoYaw": 2.1592442,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0101184",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "9fdabcca53227efed51dcbb49fbb9686005c49695b6cbeebe06778f22acf7340",
+      "date": "2016-07-10",
+      "photo": "a71964802839de55b62d0c9bad8c7d4bf6b39f560d79393a8f9aa25919c5311a",
+      "model": "151df318fe12655695cef554419f6516996e1bc316cd05e482c09eeef1af8c6f",
+      "yaw": 2.0594291,
+      "note": "Blue-gray window surround without masonry or a gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "55436cb26b806cfebbba7c3f7712a4c9c91bd28342433a90fd52d587d7b50bc6",
+        "note": "Compared the stone upper window and tiled pitch. The parked vehicles conceal the drive and side steps.",
+        "registration": {
+          "x": -9147.51,
+          "z": 4742,
+          "yaw": 2.0594291,
+          "recordedX": -9147.51,
+          "recordedZ": 4742,
+          "source": "9fdabcca53227efed51dcbb49fbb9686005c49695b6cbeebe06778f22acf7340",
+          "photoYaw": 2.0490382,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0100862",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "4249ddbf9b61917008ebd0dd5d231768af5836d5e0ec1959f9e009a753f0f1ba",
+      "date": "2016-07-10",
+      "photo": "8163245a871e993a3a8b22064dca01834aa372066728356ac9f8418cd3182ee2",
+      "model": "f9318559e58876aa946a4d3fc58eb0678e7babbec9be6a6a3288fa50bbe36161",
+      "yaw": 2.0952703,
+      "note": "Dark rectangular openings in a flat brown wall with no raised entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "8ed236ba41fddd5bef1f5100b041dd0039de3c61e542ca037a9e0eef08696623",
+        "note": "Rechecked the stepped brown roof group and right approach. The red vehicle hides the base and part of the upper front.",
+        "registration": {
+          "x": -9148.34,
+          "z": 4752.46,
+          "yaw": 2.0952703,
+          "recordedX": -9148.34,
+          "recordedZ": 4752.46,
+          "source": "4249ddbf9b61917008ebd0dd5d231768af5836d5e0ec1959f9e009a753f0f1ba",
+          "photoYaw": 2.081678,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0091495",
+      "segment": "2012000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "4249ddbf9b61917008ebd0dd5d231768af5836d5e0ec1959f9e009a753f0f1ba",
+      "date": "2016-07-10",
+      "photo": "17ec98ddc7904d7ab11e25e8f9b3da91eb64f0f214aed5b5ce2d5ea43eea305d",
+      "model": "ff2dd5a4a19a19f83d4654ae4d6b619c5058d7284f8a98726a042c1c3f94924c",
+      "yaw": 1.977037,
+      "note": "Flat blue-green section without the warm projecting gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "3efe67acbc4348556fcb4d5e11ded04a76a3756c5de82dac6f957dc55622230e",
+        "note": "Checked the ochre projection against the pale corner and walked the narrow landing. The red vehicle blocks the ground floor.",
+        "registration": {
+          "x": -9148.34,
+          "z": 4752.46,
+          "yaw": 1.977037,
+          "recordedX": -9148.34,
+          "recordedZ": 4752.46,
+          "source": "4249ddbf9b61917008ebd0dd5d231768af5836d5e0ec1959f9e009a753f0f1ba",
+          "photoYaw": 2.0206353,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0152479",
+      "segment": "13272000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "371a10ff973b3fc0215dbed6e446d0f44ddcdc822d04037a000baa775e01ab73",
+      "date": "2024-09-11",
+      "photo": "0b55b3dc3d2f70e4a4868aedeeb33cf0593f9e977ae06906ef783a318be9b3b0",
+      "model": "fc612a15778c5e697776e71f353527fc45ceb0918fdfa9b00b03e3c6b2fe9280",
+      "yaw": 2.0718817,
+      "note": "Two plain rows of windows on the corner, with a red door at street level.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "5dcd0d4f926ca816262e6d0f8c6da969af699cdf2ebb30329bc8eafeca39824c",
+        "note": "Rechecked the tan parapet step, arched landing, shuttered side window and brackets from Vicente. Trees obscure the 45th Avenue drive.",
+        "registration": {
+          "x": -9135.45,
+          "z": 4599.29,
+          "yaw": 2.0718817,
+          "recordedX": -9135.45,
+          "recordedZ": 4599.29,
+          "source": "371a10ff973b3fc0215dbed6e446d0f44ddcdc822d04037a000baa775e01ab73",
+          "photoYaw": 2.1111767,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0065448",
+      "segment": "13499000",
+      "angle": 4,
+      "baseline": "07d2a04e6f366f5ed2cb3675768e9217ed1a5bee",
+      "source": "b8e6adeb8bea531dbdb346011c1aa3b280d69beb4f8e971948f19c4fea7a2042",
+      "date": "2016-07-10",
+      "photo": "26f1bee8b01f03f0d91ea9f5380365ee81b3a6ca141d77969e303ee51d1e7f97",
+      "model": "4c5969f7c126632af099dadf08a5b8173d42be3c7ee7bfced2f2e9fd37323ef6",
+      "yaw": 1.984985,
+      "note": "Square dark corner without a pitched projection or raised flight.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vicente-45-west",
+        "model": "2c2b7ad1ad8a304b655d72daa3b40596c7621c37018077562f288c82b83f04d2",
+        "note": "Compared the cream gable, projecting window and drive at the end of the row. The pole crosses the room and the oblique image misses the full stair.",
+        "registration": {
+          "x": -9148.71,
+          "z": 4761.83,
+          "yaw": 1.984985,
+          "recordedX": -9148.71,
+          "recordedZ": 4761.83,
+          "source": "b8e6adeb8bea531dbdb346011c1aa3b280d69beb4f8e971948f19c4fea7a2042",
+          "photoYaw": 2.0884201,
+          "lowRise": true
+        }
+      }
     }
   ]
 }
