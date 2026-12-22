@@ -58,6 +58,19 @@ export function pairedCap(b: Batch, lot: Building, parts: Part[], h: PairHouse, 
   return { w, l, r }
 }
 
+// Extend the shallow street hip along the exposed return of a corner lot.
+export function returnHip(side: Wall, parts: Part[], eave: number, tile: number) {
+  const b = side.b
+  const rise = 0.98, depth = 2.79, end = side.len
+  const a = side.pt(0, eave, 0.12), c = side.pt(end, eave, 0.12)
+  const d = side.pt(end - depth, eave + rise, -depth), e = side.pt(depth, eave + rise, -depth)
+  b.quad('flat', tile, a, c, d, e)
+  b.triangle('flat', tile, c, side.pt(end, eave, -depth), d)
+  b.quad('flat', tile, e, d, side.pt(end - depth, eave, -5.3), side.pt(depth, eave, -5.3))
+  side.ledge(tile, end / 2, eave, end, 0.13, 0.19, 0.061)
+  parts.push(volume(side, end / 2, -depth, end - 2 * depth, 1.3, eave, eave + rise))
+}
+
 export function pairEntry(w: Wall, h: PairHouse, style: 'round' | 'point' | 'bars' | 'cross',
   path = 0xb9ae9e, rim = h.paint) {
   const { door, width, recess = 0 } = h

@@ -1,8 +1,8 @@
 import { type Batch, type Building, Wall } from './geometry'
-import { iron, ivory, panel, point, shrub, volume, windowPane, type Part } from './houseDetails'
+import { iron, ivory, panel, point, shrub, windowPane, type Part } from './houseDetails'
 import { block } from './surveyDetails'
 import { balcony } from './rowHouse'
-import { fanlights, pairedRooms, pairDrive, pairEntry, quoins, shutters, sideDoor, type PairHouse } from './avenuePair'
+import { fanlights, pairedRooms, returnHip, pairDrive, pairEntry, quoins, shutters, sideDoor, type PairHouse } from './avenuePair'
 import { recordProfile } from './surveyLevels'
 
 type Home = PairHouse & {
@@ -111,14 +111,7 @@ export function ortega44East(b: Batch, lot: Building, near: boolean) {
   const mid = l.len / 2, y = eave - 2.91, base = b.at(...point(w, garage, 0))
   if (blue) {
     const side = new Wall(b, ...lot.p[1], ...lot.p[2])
-    const rise = 0.98, depth = 2.79, end = side.len
-    const a = side.pt(0, eave, 0.12), c = side.pt(end, eave, 0.12)
-    const d = side.pt(end - depth, eave + rise, -depth), e = side.pt(depth, eave + rise, -depth)
-    b.quad('flat', tile, a, c, d, e)
-    b.triangle('flat', tile, c, side.pt(end, eave, -depth), d)
-    b.quad('flat', tile, e, d, side.pt(end - depth, eave, -5.3), side.pt(depth, eave, -5.3))
-    side.ledge(tile, end / 2, eave, end, 0.13, 0.19, 0.061)
-    parts.push(volume(side, end / 2, -depth, end - 2 * depth, 1.3, eave, eave + rise))
+    returnHip(side, parts, eave, tile)
   }
   if (olive) block(w, parts, 0.03, 0.15, h.reach, h.reach, base - 0.52, base + 0.51, 0xb5a386)
   if (canopy) {

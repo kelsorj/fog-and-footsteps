@@ -201,6 +201,7 @@ import { moraga44West, moraga44WestSite } from './moraga44West'
 import { noriega44West, noriega44WestSite, ortega44CornerHomes } from './noriega44West'
 import { noriega44East, noriega44EastSite } from './noriega44East'
 import { ortega44East, ortega44EastSite } from './ortega44East'
+import { ortega44West, ortega44WestSite } from './ortega44West'
 import { moraga44East, moraga44EastSite } from './moraga44East'
 import { judah44West, judah44WestSite } from './judah44West'
 import { judah44East, judah44EastSite, judah44Porch } from './judah44East'
@@ -849,6 +850,7 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (noriega44EastSite(id) ? noriega44East(batch, item, near) : undefined) ??
         (ortega44EastSite(id) ? ortega44East(batch, item, near) : undefined) ??
+        (ortega44WestSite(id) ? ortega44West(batch, item, near) : undefined) ??
         (moraga44EastSite(id) ? moraga44East(batch, item, near) : undefined) ??
         (judah44WestSite(id) ? judah44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
