@@ -4625,3 +4625,53 @@ test('East 44th below Taraval has a through stair between the two open galleries
     [0.97, 3.13, 23.81], [6.45, 3.13, 26.36], [6.45, 0.61, 26.36], [0.97, 0.61, 26.36],
   ])
 })
+const westTaraval44 = new Map([
+  ['0111640', [[4, 4.96, 0, null, 7], [4, 2.95, -0.56, null, 7]]],
+  ['0105688', [[2, 3.83], [2, 0.79, -1.52, 24.27, null, 0.65, 4.19]]],
+  ['0062367', [[4, 3.98, 0, null, 7], [4, 6.59, -1.16, null, 7]]],
+  ['0051308', [[6, 3.38, 0, null, 9], [6, 0.79, -1.32, 24.35, 9, 0.65, 4.19]]],
+  ['0110228', [[4, 3.46], [4, 0.79, -1.29, 24.35, null, 0.65, 4.19]]],
+  ['0144105', [[2, 1.92], [2, 5.53, -0.87]]],
+  ['0094486', [[2, 1.88], [2, 5.76, -0.89]]],
+  ['0142682', [[2, 1.88], [2, 5.45, -0.92]]],
+  ['0117117', [[2, 5.52], [2, 1.62, -0.8]]],
+  ['0140195', [[6, 5.74], [6, 1.89, -0.86]]],
+  ['0138896', [[0, 5.91], [0, 1.95, -0.89]]],
+  ['0141555', [[6, 5.88], [6, 1.94, -1.25]]],
+  ['0067244', [[4, 5.96], [4, 2.12, -0.75]]],
+  ['0085036', [[6, 5.93], [6, 2.36, -0.63]]],
+  ['0076015', [[9, 1.96], [9, 5.64, -0.81]]],
+  ['0113854', [[7, 1.76], [7, 5.86, -0.87]]],
+  ['0120622', [[2, 2.11], [2, 6.48, -0.78]]],
+  ['0125646', [[3, 10.37, -2.14]]],
+  ['0006171', [[0, 4.82, -0.34, null, 11], [0, 1.36, -0.55, null, 11], [0, 18.48, -0.87, null, 11], [14, 13.03, -1.14, null, 22]]],
+])
+
+test('West 44th below Taraval keeps the clinic, gate, stair and garage approaches open', t =>
+  check(t, westTaraval44, 'taraval44West', 'taraval44West', ['-37_16','-37_17']))
+
+test('West 44th below Taraval has three clear stair slots, a walk-in garage and a fenced yard', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -9016, 4305, 218)
+  const { taraval44West } = await server.ssrLoadModule('/src/taraval44West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-37_16', '-37_17'].flatMap(tile => read(tile).b).filter(lot => westTaraval44.has(lot.id))
+  for (const lot of lots) {
+    for (const part of taraval44West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    const routes = westTaraval44.get(id)
+    const [e, , , , end] = routes[0]
+    const w = new Wall(b, ...p[e], ...p[end ?? (e + 1) % p.length])
+    if (routes[1]?.[3]) {
+      const [, u, d, floor] = routes[1]
+      roundTrip(point, walker, w, [[u, 7.18], [u, d + 0.47, floor]])
+    } else if (id === '0125646') {
+      roundTrip(point, walker, w, [[10.37, 7.15], [10.37, -1.63]])
+      walker.spawn(...point(w, 4, 7.15))
+      const [x, z] = point(w, 4, 5.83)
+      for (let i = 0; i < 120; i++) walker.tick(w.dz, -w.dx, 1.67)
+      assert.ok(Math.abs(Math.hypot(x - walker.position.x, z - walker.position.z) - 0.36) < 0.1)
+    }
+  }
+})

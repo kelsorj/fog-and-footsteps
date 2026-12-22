@@ -204,6 +204,7 @@ import { ortega44East, ortega44EastSite } from './ortega44East'
 import { rivera44West, rivera44WestSite } from './rivera44West'
 import { santiago44West, santiago44WestSite } from './santiago44West'
 import { santiago44East, santiago44EastSite } from './santiago44East'
+import { taraval44West, taraval44WestSite } from './taraval44West'
 import { taraval44East, taraval44EastSite } from './taraval44East'
 import { rivera44East, rivera44EastSite } from './rivera44East'
 import { quintara44West, quintara44WestSite } from './quintara44West'
@@ -865,6 +866,8 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (santiago44EastSite(id) ? santiago44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (taraval44WestSite(id) ? taraval44West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (taraval44EastSite(id) ? taraval44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (rivera44EastSite(id) ? rivera44East(batch, item, near,
@@ -2274,7 +2277,16 @@ export class CityWorld {
       }
       // Young curb trees in the Taraval to Ulloa frames, below the gable and awning.
       if (key === '-36_17') limits.set('-8990.8,4251', 0.29)
+      if (key === '-37_16') {
+        limits.set('-9001.1,4216.4', 0.4)
+        limits.set('-9001.8,4225.9', 0.56)
+        limits.set('-9003.3,4236.3', 0)
+      }
       if (key === '-37_17') {
+        limits.set('-9010.9,4298.5', 0.45)
+        limits.set('-9016.5,4365.5', 0.49)
+        limits.set('-9009,4292.2', 0.38)
+        limits.set('-9019.9,4344.1', 0.35)
         limits.set('-9001.8,4354.3', 0.43)
         limits.set('-9001.6,4351.7', 0.32)
       }
