@@ -207,6 +207,7 @@ import { santiago44East, santiago44EastSite } from './santiago44East'
 import { ulloa44East, ulloa44EastSite } from './ulloa44East'
 import { vicente44West, vicente44WestSite } from './vicente44West'
 import { ulloa44West, ulloa44WestSite } from './ulloa44West'
+import { wawona44, wawona44Site } from './wawona44'
 import { vicente44East, vicente44EastSite } from './vicente44East'
 import { taraval44West, taraval44WestSite } from './taraval44West'
 import { taraval44East, taraval44EastSite } from './taraval44East'
@@ -873,6 +874,8 @@ function architecture(
         (ulloa44EastSite(id) ? ulloa44East(batch, item, near) : undefined) ??
         (vicente44WestSite(id) ? vicente44West(batch, item, near) : undefined) ??
         (ulloa44WestSite(id) ? ulloa44West(batch, item, near) : undefined) ??
+        (wawona44Site(id) ? wawona44(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (vicente44EastSite(id) ? vicente44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (taraval44WestSite(id) ? taraval44West(batch, item, near,

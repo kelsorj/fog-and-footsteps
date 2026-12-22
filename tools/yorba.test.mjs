@@ -4865,3 +4865,41 @@ test('West 44th below Vicente has an open gate through the orange pickets and tw
     }
   }
 })
+const wawona44Walk = new Map([
+  ['0132651', [[2, 2.05], [2, 5.91, -0.83]]],
+  ['0138042', [[2, 1.86], [2, 5.28, -0.91]]],
+  ['0132741', [[2, 2.01, 0, null, 5], [2, 5.81, -0.95, null, 5]]],
+  ['0138536', [[2, 1.83], [2, 5.53, -0.81]]],
+  ['0135376', [[2, 1.97], [2, 5.71, -0.76]]],
+  ['0105296', [[2, 2.96, 0, null, 7], [2, 5.27, -0.57, null, 7], [8, 0.54, 0, 19.6, null, 0.65, 3.32]]],
+  ['0104555', [[2, 3.11], [4, 0.428, 0, 19.56, null, 0.65, 3.32]]],
+  ['0031626', [[0, 4.88], [0, 1.11, -1.17]]],
+  ['0031429', [[7, 2.89], [7, 6.57, -1.17]]],
+  ['0031092', [[0, 4.74], [0, 1.12, -1.17]]],
+  ['0017439', [[0, 2.62], [0, 7.04], [1, 4.48], [1, 8.01, -1.31], [1, 12.12], [1, 16.42]]],
+  ['0003758', [[14, 1.87, -4.11], [14, 9.53, -4.11]]],
+  ['0005974', [[1, 1.09, 0, null, 4], [5, 0.96, -1.15], [9, 3.92, -1.46, null, 12], [16, 2.43]]],
+])
+
+test('44th below Wawona keeps the hotel drives, grocer, flats and seven cottages accessible', t =>
+  check(t, wawona44Walk, 'wawona44', 'wawona44', '-37_19'))
+
+test('44th below Wawona has two narrow side flights and two hotel driveways that allow return trips', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const { wawona44 } = await server.ssrLoadModule('/src/wawona44.ts')
+  const b = new Batch(terrain, {})
+  const lots = read('-37_19').b.filter(lot => wawona44Walk.has(lot.id))
+  for (const [x0, hotel] of [[-9055, false], [-9101, true]]) {
+    const walker = await walkingGround(t, server, terrain, x0, 4880)
+    for (const lot of lots.filter(lot => (lot.id === '0003758') === hotel)) {
+      for (const part of wawona44(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+    }
+    for (const lot of lots) {
+      for (const [edge, x, depth, floor] of wawona44Walk.get(lot.id)) {
+        if (hotel ? lot.id !== '0003758' : !floor) continue
+        const w = new Wall(b, ...lot.p[edge], ...lot.p[edge + 1])
+        roundTrip(point, walker, w, [[x, 7.12], [x, depth + 0.47, floor]])
+      }
+    }
+  }
+})
