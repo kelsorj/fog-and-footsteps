@@ -31,11 +31,12 @@ const routes = new Map([
   ['0029843', [[7, 1.28], [5, 0.8, 0, 39.49]]],
 ])
 
-async function check(t, routes, module, name, tile = '-33_20') {
+async function check(t, routes, module, name, tile = '-33_20', extraLots) {
   const { server, Batch, contains, Wall, terrain, measuredRoof, point } = await setup(t)
   const homes = await server.ssrLoadModule('/src/' + module + '.ts')
   const yorba = homes[name], yorbaSite = homes[name + 'Site']
   const lots = [tile].flat().flatMap(t => read(t).b).filter(lot => yorbaSite(lot.id))
+  if (extraLots) lots.push(...homes[extraLots]())
   assert.deepEqual(new Set(lots.map(lot => lot.id)), new Set(routes.keys()))
   for (const raw of lots) {
     const { id, p } = raw
@@ -4155,3 +4156,52 @@ const eastNoriega44 = new Map([
 
 test('East 44th below Noriega preserves garage and gate access including the fenced corner', t =>
   check(t, eastNoriega44, 'noriega44East', 'noriega44East', ['-36_11', '-36_12']))
+
+
+const westNoriega44 = new Map([
+  ['0128460', [[0, 5.98], [0, 2.67, -0.53]]],
+  ['0077911', [[2, 3.22], [4, 0.61, 0, 21.99, null, 0.65, 3.49]]],
+  ['0112806', [[2, 3.17, 0, null, 5], [6, 0.66, 0, 21.97, null, 0.65, 3.78]]],
+  ['0131380', [[0, 5.72], [0, 1.96, -0.49]]],
+  ['0089200', [[6, 5.68], [6, 2.06, -0.26]]],
+  ['0047240', [[10, 5.63], [10, 1.97, -0.27]]],
+  ['0124900', [[2, 5.56], [2, 1.99, -0.51]]],
+  ['0132099', [[2, 5.68], [2, 1.96, -0.42]]],
+  ['0061375', [[6, 1.98], [6, 5.59, -0.31]]],
+  ['0127212', [[0, 2.94], [0, 0.72, -0.17]]],
+  ['0043666', [[6, 1.85], [6, 5.51, -0.36]]],
+  ['0118929', [[6, 1.91], [6, 5.46, -0.33]]],
+  ['0154085', [[2, 1.82], [2, 5.64, -0.41]]],
+  ['0135436', [[6, 1.9], [6, 5.61, -0.34]]],
+  ['0152763', [[0, 1.87], [0, 5.47, -0.7]]],
+  ['0152887', [[2, 1.88], [2, 5.78, -0.51]]],
+  ['0152609', [[2, 1.82], [2, 5.48, -0.25]]],
+  ['0153507', [[2, 1.8], [2, 5.59, -0.53]]],
+  ['0153206', [[2, 1.85], [2, 5.47, -0.25]]],
+  ['ortega44-yellow', [[0, 1.84], [0, 5.51, -0.31]]],
+  ['ortega44-pink', [[0, 6.18], [0, 2.24, -0.32]]],
+])
+
+test('West 44th below Noriega keeps both approaches open including the two omitted Ortega houses', t =>
+  check(t, westNoriega44, 'noriega44West', 'noriega44West', '-36_12', 'ortega44CornerHomes'))
+
+test('West 44th below Noriega reaches both raised entries from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8891, 3070, 174)
+  const { noriega44West } = await server.ssrLoadModule('/src/noriega44West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-36_12'].flatMap(tile => read(tile).b).filter(lot => westNoriega44.has(lot.id))
+  assert.equal(lots.length, 19)
+  for (const lot of lots) {
+    for (const part of noriega44West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    for (const [edge, door, depth, floor, end] of westNoriega44.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = [[door, 14.81], [door, 7.4], [door, depth + 0.49, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})

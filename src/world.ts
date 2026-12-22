@@ -198,6 +198,7 @@ import { kirkham44West, kirkham44WestSite } from './kirkham44West'
 import { lawton44East, lawton44EastSite } from './lawton44East'
 import { lawton44West, lawton44WestSite } from './lawton44West'
 import { moraga44West, moraga44WestSite } from './moraga44West'
+import { noriega44West, noriega44WestSite, ortega44CornerHomes } from './noriega44West'
 import { noriega44East, noriega44EastSite } from './noriega44East'
 import { moraga44East, moraga44EastSite } from './moraga44East'
 import { judah44West, judah44WestSite } from './judah44West'
@@ -843,6 +844,8 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (moraga44WestSite(id) ? moraga44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
+        (noriega44WestSite(id) ? noriega44West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (noriega44EastSite(id) ? noriega44East(batch, item, near) : undefined) ??
         (moraga44EastSite(id) ? moraga44East(batch, item, near) : undefined) ??
         (judah44WestSite(id) ? judah44West(batch, item, near,
@@ -1619,7 +1622,7 @@ export class CityWorld {
     this.central = buildDowntown(scene, this.terrain, finish, spaces, player)
     this.central.push(...buildTollPlaza(scene, this.terrain, finish, player, streetData.toll))
     tunnels.build(scene, this.terrain, finish, player)
-    this.additions.push(...this.central, ...islandData.lots, ...this.waterfront.lots)
+    this.additions.push(...ortega44CornerHomes(), ...this.central, ...islandData.lots, ...this.waterfront.lots)
     this.additions.push({ id: 'radio-yard', p: streetData.summit.yard.slice(0, -1), base: 252, top: 265.45 })
     for (const bridge of this.land.bridges) bridge.colliders(player)
     parkLandmarks(scene, this.terrain, finish, player, this.land.lakes, landscapes.features.creek)
