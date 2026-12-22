@@ -380254,6 +380254,681 @@
           "access": "Walked from the avenue to 21.04 m at the garage and from Moraga to 20.74 m at the side gate, returning within 6 cm."
         }
       }
+    },
+    {
+      "id": "0105527",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "0b4fd5746789b3146e1d21d39043934f343b7d9791f95f5a4a7b637b57213708",
+      "date": "2016-09-13",
+      "photo": "f781e016a15fefabde7024bc508889e2a1632ec3b2f9d9250df2202cc4cb86b7",
+      "model": "1a3013adf00ed7f92fb3885b2bc37dcf9538b97bc0e6178fa8e2af16fd2442c7",
+      "yaw": -0.2147698,
+      "note": "Flat brown frontage lacked the pink corner room and white pickets.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "222501fd344e0f1bfd46ad04bc41f92fcde1eb020e4103d0444b0ef33c4fff72",
+        "note": "Checked the pink shingle courses, pale garage and squared right opening. The SUV obscures the bottom of the entrance and fence in the aligned view.",
+        "registration": {
+          "x": -8848.2,
+          "z": 2777.22,
+          "yaw": -0.2147698,
+          "recordedX": -8843.35,
+          "recordedZ": 2778.16,
+          "source": "0b4fd5746789b3146e1d21d39043934f343b7d9791f95f5a4a7b637b57213708",
+          "photoYaw": 0.0142302
+        }
+      }
+    },
+    {
+      "id": "0135372",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "9a4f2cc34b096e6fcc65bd0a98a6c8fc83378f7b05825bc665f0bb04f46fdc83",
+      "date": "2016-09-13",
+      "photo": "3a2bfbcfececc8340e94f4392af4937b47f67b5c52416fca61ad357baac44964",
+      "model": "c6aa5869f1c6695247d7c1051ee4a7a2d8c224a5c6105eabe7965145a0a13a0c",
+      "yaw": -0.1017801,
+      "note": "A straight brown roofline and narrow red entry replaced the moss gable and deep opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "8579bcdc7c0c4fbae0dcfa23afb224718ac1ed6bdada5274e7a26c7ac1de27f9",
+        "note": "Rechecked the right gable and left drive between the pink corner and the vertical red garage.",
+        "registration": {
+          "x": -8848.27,
+          "z": 2784.04,
+          "yaw": -0.1017801,
+          "recordedX": -8845.37,
+          "recordedZ": 2786.02,
+          "source": "9a4f2cc34b096e6fcc65bd0a98a6c8fc83378f7b05825bc665f0bb04f46fdc83",
+          "photoYaw": -0.0207801
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "8579bcdc7c0c4fbae0dcfa23afb224718ac1ed6bdada5274e7a26c7ac1de27f9",
+          "use": "Residential DAGid_120695_20261208 beside the corner pickets.",
+          "roof": "Two floors with a forward right gable above the entrance and lower brown hip above the drive.",
+          "doors": "Dark divided garage on the left and deep rectangular entry on the right.",
+          "windows": "Gray-green walls, dark mullions and taller three-part glass in the projecting gabled room.",
+          "access": "Reached the drive and inset entry at 21.60 m and returned within 2 cm."
+        }
+      }
+    },
+    {
+      "id": "0136528",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "9a4f2cc34b096e6fcc65bd0a98a6c8fc83378f7b05825bc665f0bb04f46fdc83",
+      "date": "2016-09-13",
+      "photo": "c74c5d9f87c20fe4ad888cbfe030f24a83bca237e69d10563647d4f04230e2c2",
+      "model": "71c10dbba8fb94e48d73180e7bcb5269e399632b4e87eed0de525e6fb167b763",
+      "yaw": 0.512807,
+      "note": "An unbroken brown wall had low windows where the red slatted garage belongs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "91b1e8de46074da03f69ad80d27c1fc649136affa2cb01e0d77aacb665cebcf5",
+        "note": "Checked both entrances and the upper step against the house between the green gable and cream chimney.",
+        "registration": {
+          "x": -8848.27,
+          "z": 2784.04,
+          "yaw": 0.512807,
+          "recordedX": -8845.37,
+          "recordedZ": 2786.02,
+          "source": "9a4f2cc34b096e6fcc65bd0a98a6c8fc83378f7b05825bc665f0bb04f46fdc83",
+          "photoYaw": 0.593807
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "91b1e8de46074da03f69ad80d27c1fc649136affa2cb01e0d77aacb665cebcf5",
+          "use": "Residential DAGid_120743_20261208 with pots beside the entry in the photo.",
+          "roof": "Two levels with a taller flat parapet on the projecting right room and a short chimney beside it.",
+          "doors": "Vertical red boards over the left drive and a recessed metal grille on the right.",
+          "windows": "Taupe walls with dark red-brown trim, wide divided left light and narrower glass on the projection.",
+          "access": "Walked to the garage at 21.54 m and the gate at 21.53 m then back within 1 cm."
+        }
+      }
+    },
+    {
+      "id": "0137387",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "1fb8b06288fee7bf5daee48bbdf953e6020da5ef83afd664fa0dbd19feb1b178",
+      "date": "2016-09-13",
+      "photo": "a918219fb4fa484f6dbaef3926a5f49ba3bbed83b7dc2964e463b7d7e2a5b4e8",
+      "model": "dd390217095d1dd46bc72babd969d893321218576952b49c98ce0775759fff13",
+      "yaw": 0.4471923,
+      "note": "A brown upper strip lacked the stepped pale projection and flue.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "51cca0ce33fcb6c2e213f54e77348d6d59bcb3accc05d3d6b1a4fc8db8c7631a",
+        "note": "Rechecked the cream chimney, centered upper trim and barred right gate. The covered boat and parked vehicles obscure the lower garage.",
+        "registration": {
+          "x": -8849.71,
+          "z": 2792.48,
+          "yaw": 0.4471923,
+          "recordedX": -8847.14,
+          "recordedZ": 2794.27,
+          "source": "1fb8b06288fee7bf5daee48bbdf953e6020da5ef83afd664fa0dbd19feb1b178",
+          "photoYaw": 0.4951923
+        }
+      }
+    },
+    {
+      "id": "0143760",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "64c9807574285f1b0b0a457baa607ae7f0301c577ed6cf4b99bc7d773addb08a",
+      "date": "2016-09-13",
+      "photo": "a82c8b82c3049c705f11aab9c2a595ddcd1fb3f444868a5859a956b82962c301",
+      "model": "2daecf3cf691f1ed2a7ab77957b7b0e84a822fdb93474c27dd8e6df81f7d48ed",
+      "yaw": 0.2841526,
+      "note": "The reddish box lacked the paler left room and right sidelights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "a90434c33ffaac09bd25047dbc3d335b7dcb857764302b82054157923995e7a6",
+        "note": "Checked the two grays, projecting room and recessed grille with narrow side glass. A parked car fills the driveway.",
+        "registration": {
+          "x": -8850.1,
+          "z": 2801.85,
+          "yaw": 0.2841526,
+          "recordedX": -8848.36,
+          "recordedZ": 2803.42,
+          "source": "64c9807574285f1b0b0a457baa607ae7f0301c577ed6cf4b99bc7d773addb08a",
+          "photoYaw": 0.3111526
+        }
+      }
+    },
+    {
+      "id": "0140851",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "c403b4403c8697f03049f2695adcf507649a14108c6b8e88f856d7d4ea880ab7",
+      "date": "2016-09-13",
+      "photo": "502501fa80d8a366a10c5315f1f17ccca857b22847ce21baf9af645849c29d2c",
+      "model": "7b893661eee95eece7e06c3e98e67ad255dc4ba6d765ef84aaf15e7aaf9b1343",
+      "yaw": 0.2063913,
+      "note": "The old flat block had no recessed balcony behind the projecting cream room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "8eca54f05ab576c30aed68aa4fb98a7a1777dbb9835c3a2ff9bb5a048b5f62a1",
+        "note": "Checked the reddish roof, dark brown base and horizontal balcony rail. The car across the right opening hides its threshold.",
+        "registration": {
+          "x": -8851.07,
+          "z": 2810.38,
+          "yaw": 0.2063913,
+          "recordedX": -8849.11,
+          "recordedZ": 2812.52,
+          "source": "c403b4403c8697f03049f2695adcf507649a14108c6b8e88f856d7d4ea880ab7",
+          "photoYaw": 0.1643913
+        }
+      }
+    },
+    {
+      "id": "0140909",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "8e20519c1dd5b76dafa72c22547295d8796ac1f3f64c39ff3aa3195ccbaeb433",
+      "date": "2016-09-13",
+      "photo": "26fd9ecd6cb141a1cab6b34ac16f9dacc31ac58e5f2b7515444166fc55a1b048",
+      "model": "f41326648379f1b0950b56f6c9855ec4435b40df05b6539d529ea6d60f46f987",
+      "yaw": 0.0486893,
+      "note": "The beige box continued ordinary ground windows across the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "d8e144b8e9122f5677fb78eb428e093fe4db74ded394be48d0e4d77909a6c0f0",
+        "note": "Rechecked the vertical boards, pale yellow panels and metal entrance with its sidelight on the right.",
+        "registration": {
+          "x": -8852.45,
+          "z": 2819.97,
+          "yaw": 0.0486893,
+          "recordedX": -8849.51,
+          "recordedZ": 2822.18,
+          "source": "8e20519c1dd5b76dafa72c22547295d8796ac1f3f64c39ff3aa3195ccbaeb433",
+          "photoYaw": -0.0313107
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "d8e144b8e9122f5677fb78eb428e093fe4db74ded394be48d0e4d77909a6c0f0",
+          "use": "Residential DAGid_120740_20261208 between the brown and blue balcony houses.",
+          "roof": "Two floors with a shallow flat roof and a stepped left upper projection above the drive.",
+          "doors": "Left pale yellow sectional with white rails and a barred gate with narrow side glass on the right.",
+          "windows": "Yellow siding with a wide white divided left window and smaller white pair beside it.",
+          "access": "Walked to the garage at 21.41 m and the entry at 21.42 m and back within 3 cm."
+        }
+      }
+    },
+    {
+      "id": "0034712",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "c8f55b009f9cde7d17fef45a873c02cbee5b5856e2a056967b55b55e7e829304",
+      "date": "2016-09-13",
+      "photo": "530406ce3238b7b7e3aef7f060225a9afd2414839496890bc976fff48470e889",
+      "model": "0caf86f5d5db31f24245c3e12143b6dcaa34b15be33f21b0ba74faddf92bce4a",
+      "yaw": -0.0957342,
+      "note": "The earlier photo wall carried the blue finish but flattened its balcony, chimney and grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "898b37e70d37d9759545cd5c4b71d29cc4da3d5fec29f5b390e1fb66a7ef5fa6",
+        "note": "Rechecked the blue upper step, red tile edge and two angled grille wings in relief. The parked sedan cuts across the lower drive.",
+        "registration": {
+          "x": -8853.36,
+          "z": 2829.56,
+          "yaw": -0.0957342,
+          "recordedX": -8849.38,
+          "recordedZ": 2831.99,
+          "source": "c8f55b009f9cde7d17fef45a873c02cbee5b5856e2a056967b55b55e7e829304",
+          "photoYaw": -0.2337342
+        }
+      }
+    },
+    {
+      "id": "0038653",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "c8f55b009f9cde7d17fef45a873c02cbee5b5856e2a056967b55b55e7e829304",
+      "date": "2016-09-13",
+      "photo": "50583d086a68a2a1d73027889543a4d90874ce34964a72b0064ecb77b3ad0220",
+      "model": "0ee3b202590c9f766479850bd6d3c3b6f2127b22e0ea6cd0e457c58e5ecb980e",
+      "yaw": 0.4451398,
+      "note": "The brown flat block had no shallow gable, white sweeps or topiary.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "b1d5cec8d242aa52dc159959ad25c97adc14ba1b1b3407d69bfdf02884901003",
+        "note": "Checked the sage gable above the right garage, divided glass and pair of shrubs. A pole and car obscure the left entrance.",
+        "registration": {
+          "x": -8853.36,
+          "z": 2829.56,
+          "yaw": 0.4451398,
+          "recordedX": -8849.38,
+          "recordedZ": 2831.99,
+          "source": "c8f55b009f9cde7d17fef45a873c02cbee5b5856e2a056967b55b55e7e829304",
+          "photoYaw": 0.3071398
+        }
+      }
+    },
+    {
+      "id": "0119202",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "010770fafae3d20488acc4c1922abc86df4bcc1b7be295ab0f9c656b82d0eb18",
+      "date": "2016-09-13",
+      "photo": "c3d89fc86d55ec6a0e8821b50416d33b892c653c7409bfff1a6727bfe0c2d38c",
+      "model": "d533344c087a7e82642d40f5e7655ddaa3fb9bcce895060d6ec2c177caba5b9d",
+      "yaw": -0.3826019,
+      "note": "A brown wall with a red pedestrian door missed the raised pink right room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "2f3bdd549e0489593bebe473b800f49fb631636a0448ce26ab12ed419cf96d44",
+        "note": "Rechecked the pink courses, barred glass and brick piers. Shrubs hide the gate and the parked vehicle covers the garage approach.",
+        "registration": {
+          "x": -8854.1,
+          "z": 2848.92,
+          "yaw": -0.3826019,
+          "recordedX": -8848.77,
+          "recordedZ": 2840.76,
+          "source": "010770fafae3d20488acc4c1922abc86df4bcc1b7be295ab0f9c656b82d0eb18",
+          "photoYaw": -0.3566019
+        }
+      }
+    },
+    {
+      "id": "0105446",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "4275a95911a57728e05fba6fa808ba4880f7f2923d1998d6707de32b1a517b26",
+      "date": "2016-09-13",
+      "photo": "f19e14c22083b42e0d454e92c18a1f74b53dc2e2e059a277436df7df5a0a1b0a",
+      "model": "23d458ca0e5133978d69c33ca71db2257896f04079453e28c39f06296315e8c0",
+      "yaw": -0.5555471,
+      "note": "A straight cornice and single red door stood where the narrow gable projects.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "69f07d6945577efb67cfa6f09c61aa0e5dba50cf30644177c01f3e1d71504ecf",
+        "note": "Checked the horizontal siding, paneled pedestrian door and right white balcony. A sedan covers the lower part of the garage.",
+        "registration": {
+          "x": -8854.57,
+          "z": 2858.98,
+          "yaw": -0.5555471,
+          "recordedX": -8850.29,
+          "recordedZ": 2850.3,
+          "source": "4275a95911a57728e05fba6fa808ba4880f7f2923d1998d6707de32b1a517b26",
+          "photoYaw": -0.5015471
+        }
+      }
+    },
+    {
+      "id": "0110535",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "4275a95911a57728e05fba6fa808ba4880f7f2923d1998d6707de32b1a517b26",
+      "date": "2016-09-13",
+      "photo": "683f18fbd4ab0f47b38f7c99e9e79b9682992024573a915701cd11835308e195",
+      "model": "f12fb5608820906fd312885182a8c741e94e2f874d6eda1dd80c3c1ce726cf0a",
+      "yaw": -0.0454298,
+      "note": "A brown lintel and little dark door replaced the hipped blue-gray projection.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "9ee31b1f58462530904354b30280a91e43517c5efad67ca86de63593d9dde565",
+        "note": "Rechecked the left grille and black crossed balcony over the right drive. The dark car blocks the lower garage.",
+        "registration": {
+          "x": -8854.57,
+          "z": 2858.98,
+          "yaw": -0.0454298,
+          "recordedX": -8850.29,
+          "recordedZ": 2850.3,
+          "source": "4275a95911a57728e05fba6fa808ba4880f7f2923d1998d6707de32b1a517b26",
+          "photoYaw": 0.0085702
+        }
+      }
+    },
+    {
+      "id": "0093010",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "36e4973e5dd019410f7b6e53c3a827c81e8ffe1cc9b662406c1db573d51934e5",
+      "date": "2016-09-13",
+      "photo": "b4f9b6a899f2cbc6d124a439d028c59abba41574a114499b37a8270cb3e0d5cb",
+      "model": "30a01d44af0f493cd26b586338117d0df873d28e53f9df06bbce608ec65c3f1e",
+      "yaw": -0.2330571,
+      "note": "A flat brown roof and red door missed the projecting white gable and light balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "4997a7755dfa9bc5c091d365865e2a7dead1f29d3f01f7ccf79286ec692a0d8d",
+        "note": "Rechecked both lower openings and the white projection between the blue-gray hip and navy-edged garage.",
+        "registration": {
+          "x": -8855.97,
+          "z": 2868.99,
+          "yaw": -0.2330571,
+          "recordedX": -8851.92,
+          "recordedZ": 2860.17,
+          "source": "36e4973e5dd019410f7b6e53c3a827c81e8ffe1cc9b662406c1db573d51934e5",
+          "photoYaw": -0.1770571
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "4997a7755dfa9bc5c091d365865e2a7dead1f29d3f01f7ccf79286ec692a0d8d",
+          "use": "Residential DAGid_120734_20261208 with low plantings flanking the gate.",
+          "roof": "Two stories with a projecting left gable and a lower dark slope on the right.",
+          "doors": "Grilled left entrance with a narrow sidelight and a light paneled garage with a dark band of glass at right.",
+          "windows": "White walls and corner trim, paired left glass and a pale balcony across the wide right window.",
+          "access": "Reached the drive at 20.87 m and gate at 20.94 m then walked back within 3 cm."
+        }
+      }
+    },
+    {
+      "id": "0085331",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "36e4973e5dd019410f7b6e53c3a827c81e8ffe1cc9b662406c1db573d51934e5",
+      "date": "2016-09-13",
+      "photo": "5310a89d9676cd64672212a4dafa3c7ad6cbabe6f13d487ef7b21c10147c6e93",
+      "model": "b401bed94e9c6e1e350380f90a40ec0181e77c71bf9a75438758d40328ecf412",
+      "yaw": 0.3757166,
+      "note": "The brown and charcoal wall omitted the deep eave and dark garage grid.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "330a17ac1bf3e49034e78330c26e24052cb0eaad952481de51dd8996ed3aa885",
+        "note": "Checked the off-white overhang, low horizontal window and navy garage rails. The black car hides the lower panels.",
+        "registration": {
+          "x": -8855.97,
+          "z": 2868.99,
+          "yaw": 0.3757166,
+          "recordedX": -8851.92,
+          "recordedZ": 2860.17,
+          "source": "36e4973e5dd019410f7b6e53c3a827c81e8ffe1cc9b662406c1db573d51934e5",
+          "photoYaw": 0.4317166
+        }
+      }
+    },
+    {
+      "id": "0129656",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "26348208e4b44ece26a8c64f668ca587653c71673f371e9845868141a54b0930",
+      "date": "2016-09-13",
+      "photo": "367ce975656dbcbd2a18d5c1bcbaea2ffd3347bc819cbc2b1affa6840a166316",
+      "model": "08ddf6a5123e92fe1186185aae8d06afb6dbca4869d0bc5204f16ef3a9a3f91a",
+      "yaw": 0.1445914,
+      "note": "A flat wall with no porch ran between the white overhang and the green gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "fc5dc02abb9458f4ea668195cb9c35d6329365eb820905df3dafa7f7ed7263ee",
+        "note": "Rechecked the full balcony and the positions of the two lower openings against the front-on view.",
+        "registration": {
+          "x": -8856.93,
+          "z": 2879.58,
+          "yaw": 0.1445914,
+          "recordedX": -8853.42,
+          "recordedZ": 2870.06,
+          "source": "26348208e4b44ece26a8c64f668ca587653c71673f371e9845868141a54b0930",
+          "photoYaw": 0.2435914
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "fc5dc02abb9458f4ea668195cb9c35d6329365eb820905df3dafa7f7ed7263ee",
+          "use": "Residential DAGid_120732_20261208 with a planting strip between the approaches.",
+          "roof": "Two levels and a full-width upper gallery beneath a continuous brown sloping roof.",
+          "doors": "Light tan garage to the left and dark shallow arch over a recessed entry on the right.",
+          "windows": "Taupe stucco with white porch posts, pale vertical balusters and paired shuttered windows.",
+          "access": "Walked to the garage at 20.76 m and the gate at 20.74 m and back within 3 cm."
+        }
+      }
+    },
+    {
+      "id": "0116150",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "3cd5b70ce4de5c7b9e5e8c9a856b54d2cbe9d9d55039bdb7005d6d9c1c8769b0",
+      "date": "2016-09-13",
+      "photo": "bae5b4984bc20cb0dc721e81b9e1fdb6fb8f3b6a06b6a4ca1b732e9fc4944873",
+      "model": "81006f78461a16239c71cc837ec29718e67adfcdad4d06fd780c7e3eb6f21f90",
+      "yaw": 0.1165024,
+      "note": "The brown block had no green gable, vent or projecting planter ledge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "3f48a10ca091194fcfeb1c4671238307ace5d27ca82c7fb1b5f8c829b9113242",
+        "note": "Checked the sage right gable, pale sill, clay pots and entry beneath. The red car masks the low garage panels.",
+        "registration": {
+          "x": -8858.11,
+          "z": 2887.53,
+          "yaw": 0.1165024,
+          "recordedX": -8854.92,
+          "recordedZ": 2879.89,
+          "source": "3cd5b70ce4de5c7b9e5e8c9a856b54d2cbe9d9d55039bdb7005d6d9c1c8769b0",
+          "photoYaw": 0.0915024
+        }
+      }
+    },
+    {
+      "id": "0134382",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "59f123a3d68fe7a38ca2ddc1fc2eb8594bd07d9d0f344639cf63ac8400d6d400",
+      "date": "2016-09-13",
+      "photo": "722dd93e14c63db3f428b0f028ee8ce4252a78710efe7f7eaa5a9dfdb6fa4ed5",
+      "model": "ef7e829b2a75a13541cdf8b56e9b025ed01a22f7a91d540a826986ada2cc6e60",
+      "yaw": -0.2081204,
+      "note": "A brown parapet replaced the blue projecting room and high central vent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "a44ecdd2a548706553e418da56ffaa282b1082daa48439332547afa7b7914867",
+        "note": "Rechecked the stepped peak, white divided windows and blue garage rails. A parked SUV obscures the drive.",
+        "registration": {
+          "x": -8858.91,
+          "z": 2899.28,
+          "yaw": -0.2081204,
+          "recordedX": -8856.12,
+          "recordedZ": 2890.02,
+          "source": "59f123a3d68fe7a38ca2ddc1fc2eb8594bd07d9d0f344639cf63ac8400d6d400",
+          "photoYaw": -0.1361204
+        }
+      }
+    },
+    {
+      "id": "0140375",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "d9b211ebf18fb15c3b897de62bd9bb6375dea62c5d286d0e8e11aa6fca3b4f16",
+      "date": "2016-09-13",
+      "photo": "2d7f2941ff48d8ac5cae7736136c87216d866e00c184c1775059685f062abb66",
+      "model": "543dc5770d675a5a2bbdd71e37275c2d12306788a1144d5a4cf4f6f0426e1e82",
+      "yaw": -0.2074123,
+      "note": "The brown house lacked the plain white upper band and dark opening beside the bush.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "2b137deb9abf32dacb17f8f7be50ae1ad670f047856e90764d0dd8180e6155e2",
+        "note": "Rechecked the white flat front, garage lights and wider right window. Foliage hides the entrance.",
+        "registration": {
+          "x": -8860.91,
+          "z": 2907.03,
+          "yaw": -0.2074123,
+          "recordedX": -8857.13,
+          "recordedZ": 2900,
+          "source": "d9b211ebf18fb15c3b897de62bd9bb6375dea62c5d286d0e8e11aa6fca3b4f16",
+          "photoYaw": -0.2994123
+        }
+      }
+    },
+    {
+      "id": "0135142",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "d9b211ebf18fb15c3b897de62bd9bb6375dea62c5d286d0e8e11aa6fca3b4f16",
+      "date": "2016-09-13",
+      "photo": "bec2ec725c43517802e31d23d36135eece44d3c894ab02c88ae6dfd333f40363",
+      "model": "d4e2f844cbb1b76243671d02638f245462a421dd12944498b43b00e0c77f258a",
+      "yaw": 0.3575645,
+      "note": "An undivided brown cornice omitted both slopes and the paired garage fanlights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "961b77baa9b1e9180176b11c768aaa8a891c3e3c815e45a2874485f5ae1bc0af",
+        "note": "Rechecked the higher roof over the left projection, right sill and fanlights. The bush obscures the left gate.",
+        "registration": {
+          "x": -8860.91,
+          "z": 2907.03,
+          "yaw": 0.3575645,
+          "recordedX": -8857.13,
+          "recordedZ": 2900,
+          "source": "d9b211ebf18fb15c3b897de62bd9bb6375dea62c5d286d0e8e11aa6fca3b4f16",
+          "photoYaw": 0.2655645
+        }
+      }
+    },
+    {
+      "id": "0125247",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "0d9c647f3255df6aafc0c765915d195b334196405da64f849e24115d1a53bde4",
+      "date": "2016-09-13",
+      "photo": "d7895d2097ce303cdddd66c01237f5a7755b6f1502d50600f2d8b8b21cae6147",
+      "model": "bbacc0cf8e92ebe1e7c666993fbb697ef214b75e175403b4577fdad424a5bf00",
+      "yaw": 0.1293583,
+      "note": "A flat brown wall had no pale blue hip over the entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "d8cfd3f5af6d125bc44264d4021534b94cd594d80cff45ac9fe4ff9de15f55a5",
+        "note": "Rechecked the wider projecting right window, hip and pale garage below the smaller left light. The pickup rack and passing car obstruct the lower level.",
+        "registration": {
+          "x": -8861.81,
+          "z": 2917.68,
+          "yaw": 0.1293583,
+          "recordedX": -8858,
+          "recordedZ": 2910.08,
+          "source": "0d9c647f3255df6aafc0c765915d195b334196405da64f849e24115d1a53bde4",
+          "photoYaw": 0.0713583
+        }
+      }
+    },
+    {
+      "id": "0133366",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "1fdacb6a6439ffa6646bff667b943c4e53dfb5f63903b732439496ef8be2a4e2",
+      "date": "2016-09-13",
+      "photo": "9f96d7347a1833b8a0dfb8ae778fb3bae41c703ada008fa287fd8e728031a3a8",
+      "model": "7fb7c33ae4b2966bf3884f35e13142b3c5ec051d34d6ecdc5b49544dfad12089",
+      "yaw": 0.0059605,
+      "note": "The flat reddish block had a brown entrance in place of the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "0027572101171b447fa656342d596d7b9436d784af9e79593e5119a6ef8c2cb1",
+        "note": "Rechecked the low cream peak, right wood panels and left grille in the gap between the parked vehicles.",
+        "registration": {
+          "x": -8862.91,
+          "z": 2926.77,
+          "yaw": 0.0059605,
+          "recordedX": -8858.61,
+          "recordedZ": 2919.71,
+          "source": "1fdacb6a6439ffa6646bff667b943c4e53dfb5f63903b732439496ef8be2a4e2",
+          "photoYaw": -0.1070395
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "0027572101171b447fa656342d596d7b9436d784af9e79593e5119a6ef8c2cb1",
+          "use": "Residential DAGid_120726_20261208 just north of the ornamental gable.",
+          "roof": "Two floors with a low pointed parapet over the forward left room and a level right roofline.",
+          "doors": "Metal grille beneath the left projection and a dark wood sectional with a strip of glass at right.",
+          "windows": "Cream stucco around dark divided windows, in both upper rooms above the entrance and drive.",
+          "access": "Reached the garage at 20.14 m and gate at 20.18 m and returned within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0136713",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "521bcd31fb2b193bda6902ea961d00e4764497df9e921cc208d7ddc9fff74635",
+      "date": "2016-09-13",
+      "photo": "f777afd31c5160ae1e73f09cd15faf57c2912b148b2e06de61f9bc9e0fe89f1d",
+      "model": "9444a04abe7651049f9f9c6a20e73ac12b5a01b630e345a71ba5f63b0db7f2b6",
+      "yaw": -0.1059317,
+      "note": "The dark flattened photograph lost the projecting gable and the side fence was open in game.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "f670cbaabdfbf980412e4c09c014f03dfcaf9ddc5ba3715079d38a022b4ed416",
+        "note": "Checked the white gable ornament, paneled left garage and timber fence stop. A dark car still masks the bottom of the grille.",
+        "registration": {
+          "x": -8863.82,
+          "z": 2935.58,
+          "yaw": -0.1059317,
+          "recordedX": -8858.81,
+          "recordedZ": 2928.6,
+          "source": "521bcd31fb2b193bda6902ea961d00e4764497df9e921cc208d7ddc9fff74635",
+          "photoYaw": -0.2019317
+        }
+      }
+    },
+    {
+      "id": "0103588",
+      "segment": "1981000",
+      "angle": 4,
+      "baseline": "5af8bebac1af40dc4b6c4aad4c2790d1034e5b36",
+      "source": "54985fa2479661cab605a8c65c8acd4359ef5649526ab498e4f4a2920784d3ba",
+      "date": "2016-09-13",
+      "photo": "de1c666afbe3e7ff8dc1e727b0996fded047dde761c2a1cd6569405b2126fb7c",
+      "model": "ec61ba9c813d6deb3486220b89fd5b933b6e8819c63c653815be6550550678f9",
+      "yaw": 0.3145682,
+      "note": "A brown house with a false 44th Avenue entrance filled the corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "moraga-44-east",
+        "model": "541e40bc63b10719555469f8653a8fa4103ec94eafa7a983e4438bd1b4692780",
+        "note": "Checked the burgundy fascia, twin panes, octagonal vent and planting bed. A van obscures the base. Separate Noriega angles locate the near gate and rear garage on distinct returns.",
+        "registration": {
+          "x": -8865.72,
+          "z": 2942.99,
+          "yaw": 0.3145682,
+          "recordedX": -8858.68,
+          "recordedZ": 2939.28,
+          "source": "54985fa2479661cab605a8c65c8acd4359ef5649526ab498e4f4a2920784d3ba",
+          "photoYaw": -0.0004318
+        }
+      }
     }
   ]
 }

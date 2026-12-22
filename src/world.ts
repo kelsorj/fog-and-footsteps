@@ -197,6 +197,7 @@ import { kirkham44East, kirkham44EastSite } from './kirkham44East'
 import { kirkham44West, kirkham44WestSite } from './kirkham44West'
 import { lawton44East, lawton44EastSite } from './lawton44East'
 import { lawton44West, lawton44WestSite } from './lawton44West'
+import { moraga44East, moraga44EastSite } from './moraga44East'
 import { judah44West, judah44WestSite } from './judah44West'
 import { judah44East, judah44EastSite, judah44Porch } from './judah44East'
 import { irving44West, irving44WestSite } from './irving44West'
@@ -838,6 +839,7 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lawton44WestSite(id) ? lawton44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (moraga44EastSite(id) ? moraga44East(batch, item, near) : undefined) ??
         (judah44WestSite(id) ? judah44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (judah44EastSite(id) ? judah44East(batch, item, near,
