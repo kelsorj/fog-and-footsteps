@@ -3880,3 +3880,53 @@ test('East 44th below Kirkham reaches sixteen recessed stairs and five turning f
     }
   }
 })
+const westKirkham44 = new Map([
+  ['0145462', [[2, 3.29, 0, null, 6], [2, 6.72, -3.84, 26.6, 6, 0.65, 3.89]]],
+  ['0148703', [[2, 4.16, 0, null, 5], [2, 0.9, -4.13, 26.54, 5, 0.65, 3.89]]],
+  ['0143189', [[2, 4.89, 0, null, 7], [2, 0.89, -4.24, 26.68, 7, 0.65, 3.89]]],
+  ['0149411', [[6, 5.27, 0, null, 9], [6, 0.96, -4.51, 26.85, 9, 0.65, 3.89]]],
+  ['0103445', [[6, 2.79, 0, null, 11], [6, 5.86, -0.23, 27.09, 11, 0.65, 3.89]]],
+  ['0085336', [[2, 3.17, 0, null, 4], [2, 6.93, -4.62, 27.38, 4, 0.65, 3.89]]],
+  ['0080076', [[4, 3.14, 0, null, 7], [4, 0.86, -1.14, null, 7]]],
+  ['0129168', [[2, 1.93], [2, 5.38, -0.87]]],
+  ['0069813', [[10, 2.47], [10, 5.86, -0.16]]],
+  ['0046642', [[2, 5.96], [2, 1.88, -0.67]]],
+  ['0083365', [[4, 2.05], [4, 5.31, -0.51]]],
+  ['0090773', [[2, 2.13], [2, 5.99, -0.69]]],
+  ['0121651', [[6, 5.76], [6, 2.02, -0.48]]],
+  ['0086978', [[6, 3.08], [6, 6.85, -4.37, 29.05, null, 0.65, 3.89], [6, 5.21]]],
+  ['0060115', [[5, 3.22, 0, null, 8], [5, 6.76, -4.78, 28.94, 8, 0.65, 3.89]]],
+  ['0066274', [[5, 5.83, 0, null, 8], [5, 2.09, -0.43, null, 8]]],
+  ['0140633', [[6, 5.72], [6, 2.17, -0.56]]],
+  ['0141366', [[6, 5.87], [6, 2.06, -0.36]]],
+  ['0013951', [[14, 4.66, 0, null, 16], [14, 0.88, -4.26, 28.7, 16, 0.65, 3.89]]],
+  ['0149849', [[1, 1.66], [2, 1.69]]],
+  ['0147673', [[7, 6.29]]],
+  ['0152289', [[1, 9.62]]],
+  ['0172564', [[[[-8831.92, 2528.79], [-8830.74, 2517.94]], 2.72]]],
+  ['0174413', [[[[-8831.92, 2528.79], [-8830.74, 2517.94]], 7.98]]],
+])
+
+test('West 44th below Kirkham keeps the homes and court accessible at both distances', t =>
+  check(t, westKirkham44, 'kirkham44West', 'kirkham44West', ['-36_9', '-36_10']))
+
+test('West 44th below Kirkham reaches all nine upper landings from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8822, 2451, 188)
+  const { kirkham44West } = await server.ssrLoadModule('/src/kirkham44West.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-36_9', '-36_10'].flatMap(tile => read(tile).b).filter(lot => westKirkham44.has(lot.id))
+  assert.equal(lots.length, 24)
+  for (const lot of lots) {
+    for (const part of kirkham44West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    for (const [edge, door, depth, floor, end] of westKirkham44.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = [[door, 7.24], [door, depth + 0.49, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})

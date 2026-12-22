@@ -194,6 +194,7 @@ import { irving43West, irving43WestSite } from './irving43West'
 import { irving44, irving44Site } from './irving44'
 import { irving44East, irving44EastSite } from './irving44East'
 import { kirkham44East, kirkham44EastSite } from './kirkham44East'
+import { kirkham44West, kirkham44WestSite } from './kirkham44West'
 import { judah44West, judah44WestSite } from './judah44West'
 import { judah44East, judah44EastSite, judah44Porch } from './judah44East'
 import { irving44West, irving44WestSite } from './irving44West'
@@ -828,6 +829,8 @@ function architecture(
         (irving44EastSite(id) ? irving44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (kirkham44EastSite(id) ? kirkham44East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (kirkham44WestSite(id) ? kirkham44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (judah44WestSite(id) ? judah44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -1672,6 +1675,11 @@ export class CityWorld {
               : key === '-36_8' ? trees.map(([x, z]): Point =>
                 x === -8765.5 && z === 2067.9 ? [-8765.48, 2066.53] :
                   x === -8767.4 && z === 2085.4 ? [-8767.15, 2082.82] : [x, z])
+              // Planted in the curb strip, clear of the blue garage and the Victorian.
+              : key === '-36_9' ? trees.map(([x, z]): Point =>
+                x === -8815.4 && z === 2369 ? [-8810.23, 2371.71] :
+                  x === -8812.3 && z === 2394.6 ? [-8811.99, 2393.21] :
+                  x === -8809.3 && z === 2363.8 ? [-8808.81, 2360.73] : [x, z])
               : key === '-35_7' ? trees.map(lincoln43Tree)
               : key === '-35_8' ? trees.map(judah43Tree)
               // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
@@ -2127,6 +2135,20 @@ export class CityWorld {
         limits.set('-8804,2442.5', 0.42)
         limits.set('-8805,2450.8', 0.27)
         limits.set('-8805.7,2456.4', 0.56)
+        // The clipped tree at Kirkham reaches the middle floor. The saplings
+        // at the red steps and the Victorian are still below the eaves.
+        limits.set('-8808.81,2360.73', 0.55)
+        limits.set('-8810.23,2371.71', 0.37)
+        limits.set('-8810.2,2373.1', 0.63)
+        limits.set('-8811.6,2387.3', 0.34)
+        limits.set('-8811.99,2393.21', 0.38)
+        limits.set('-8812.7,2401.4', 0.26)
+        limits.set('-8819.7,2464.9', 0.25)
+      }
+      if (key === '-36_10') {
+        limits.set('-8824.7,2511.7', 0.51)
+        limits.set('-8825,2517.6', 0.27)
+        limits.set('-8825.6,2524', 0.28)
       }
       if (key === '-35_7') lincoln43Canopies(limits)
       if (key === '-35_8') limits.set('-8684.18,2233.02', 0.48)
