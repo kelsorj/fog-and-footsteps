@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { lookup, roofTone, storyRows } from '../src/roofTones.ts'
 import { parcelFront } from '../src/parcelFront.ts'
-import { alignmentWarning, frameHeight, gridCos, gridSin, horizon, roofCamera, streetHorizon, surveyBuilding } from '../src/surveyCamera.ts'
+import { alignmentWarning, frameHeight, gridCos, gridSin, horizon, roofCamera, streetFocal, streetHorizon, surveyBuilding } from '../src/surveyCamera.ts'
 
 const data = JSON.parse(gunzipSync(readFileSync('public/audit/streets.json.gz')))
 const summary = (name) => JSON.parse(readFileSync('docs/' + name + '-survey.json'))
@@ -172,6 +172,10 @@ test('Crestlake low roofs need consistent lower hits when the shifted frame clea
 })
 
 test('Low cottage views keep the center hit authoritative and sample the adjusted horizon', () => {
+  assert.equal(streetFocal(), 340)
+  assert.equal(streetFocal(2.5), 850)
+  assert.equal(streetFocal(4), 1360)
+  for (const zoom of [NaN, Infinity, 0, 4.1, '3']) assert.throws(() => streetFocal(zoom), /magnification/)
   assert.equal(streetHorizon(), horizon)
   assert.equal(streetHorizon(true), 212)
   const rows = []

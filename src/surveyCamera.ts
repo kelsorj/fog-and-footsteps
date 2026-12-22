@@ -3,11 +3,17 @@
 export const frameWidth = 640
 export const frameHeight = 400
 export const focal = 340
+// Apply the same magnification to the source rays and the rendered camera.
+// Distant, oblique comparisons need a narrower field than curbside shots.
+export function streetFocal(zoom = 1) {
+  if (!Number.isFinite(zoom) || zoom < 1 || zoom > 4) throw Error('Invalid street magnification')
+  return focal * zoom
+}
 export const horizon = 240
 // A high lens shift can put the center ray behind a one-story home.
 // Use the same smaller shift for both sides of a registered comparison.
 export const streetHorizon = (lowRise = false) => lowRise ? frameHeight / 2 + 12 : horizon
-export type SurveyCamera = { x: number; z: number } & ({ yaw: number; lowRise?: boolean } | { roofWidth: number })
+export type SurveyCamera = { x: number; z: number } & ({ yaw: number; lowRise?: boolean; zoom?: number } | { roofWidth: number })
 export type SurveyRender = (camera: SurveyCamera) => Promise<{ image: string; centerBuilding?: string }>
 
 // Inverse of tools/geo.py utm(). The aerial tile is in EPSG:26910, while

@@ -23,7 +23,7 @@ type Pair = {
     model: string
     note: string
     verification?: StreetCheck
-    registration?: { source: string; x: number; z: number; yaw: number; photoYaw?: number; lowRise?: true }
+    registration?: { source: string; x: number; z: number; yaw: number; photoYaw?: number; lowRise?: true; zoom?: number }
     alignedBaseline?: { photo: string; model: string; source: string; date: string; yaw: number }
   }
 }
@@ -38,6 +38,7 @@ export function streetCheck(entry: Pair) {
   if (pose && (pose.source !== entry.source || ![pose.x, pose.z, pose.yaw].every(Number.isFinite))) return
   if (pose?.photoYaw !== undefined && !Number.isFinite(pose.photoYaw)) return
   if (pose?.lowRise !== undefined && pose.lowRise !== true) return
+  if (pose?.zoom !== undefined && (!Number.isFinite(pose.zoom) || pose.zoom < 1 || pose.zoom > 4)) return
   if (aligned && (!pose || aligned.source !== pose.source || aligned.yaw !== pose.yaw || aligned.date !== entry.date)) return
   const before = aligned ?? entry
   const digests = [before.source, before.photo, before.model, follow.model]

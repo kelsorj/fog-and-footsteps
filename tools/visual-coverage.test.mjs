@@ -60,6 +60,9 @@ test('Only five documented exterior checks tied to a distinct street render coun
   const alignedBaseline = { source: view.source, date: view.date, photo: 'f'.repeat(64), model: '1'.repeat(64), yaw: 0.1 }
   const aligned = (overrides) => testCoverage({ ...view, recheck: { ...view.recheck, registration, alignedBaseline, ...overrides } })
   assert.equal(aligned({}).total.verified, 1)
+  assert.equal(aligned({ registration: { ...registration, zoom: 2.5 } }).total.verified, 1)
+  for (const zoom of [NaN, Infinity, 0, 4.01, '2'])
+    assert.throws(() => aligned({ registration: { ...registration, zoom } }), /Invalid street verification/)
   assert.throws(() => aligned({ registration: { ...registration, photoYaw: NaN } }), /Invalid street verification/)
   assert.throws(() => aligned({ registration: { ...registration, source: '2'.repeat(64) } }), /Invalid street verification/)
   assert.throws(() => aligned({ alignedBaseline: { ...alignedBaseline, yaw: 0.3 } }), /Invalid street verification/)
@@ -135,8 +138,9 @@ test('Aligned block cameras match the indexed sources and game rechecks', () => 
     }
     assert.equal(pose.source, source)
     assert.equal(pose.yaw, recheck.alignedBaseline?.yaw ?? yaw)
+    if (pose.zoom !== undefined) assert.ok(Number.isFinite(pose.zoom) && pose.zoom >= 1 && pose.zoom <= 4)
     if (pose.photoYaw !== undefined) assert.ok(Number.isFinite(pose.photoYaw))
-    for (const k of ['x', 'z', 'yaw', 'photoYaw', 'lowRise', 'source']) assert.equal(pose[k], recheck.registration[k])
+    for (const k of ['x', 'z', 'yaw', 'photoYaw', 'lowRise', 'zoom', 'source']) assert.equal(pose[k], recheck.registration[k])
     assert.ok(!found.has(id))
     found.add(id)
   }

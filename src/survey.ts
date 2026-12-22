@@ -1,6 +1,6 @@
 import { differences, inspected, needsAngle, obstructed, revisited, verifiedStreet, showComparison } from './visualAudit'
 import {
-  aerialHeight, aerialWidth, alignmentWarning, frameWidth, frameHeight, focal, gridCos, gridSin, streetHorizon,
+  aerialHeight, aerialWidth, alignmentWarning, frameWidth, frameHeight, streetFocal, gridCos, gridSin, streetHorizon,
   roofCamera, type SurveyCamera, type SurveyRender,
 } from './surveyCamera'
 import { projectPhoto, type CameraPose } from './projection'
@@ -281,7 +281,7 @@ function figure(content: HTMLElement, caption: string | HTMLElement) {
   return f
 }
 // Leave any rays outside a flat camera’s field of view transparent.
-function towardBuilding(img: HTMLImageElement, pose: CameraPose, yaw: number, lowRise: boolean) {
+function towardBuilding(img: HTMLImageElement, pose: CameraPose, yaw: number, lowRise: boolean, focal = streetFocal()) {
   const horizon = streetHorizon(lowRise)
   const source = document.createElement('canvas')
   const w = (source.width = img.naturalWidth),
@@ -468,7 +468,8 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
       // frame. Keep the original crop fixed when positioning the second view.
       const photoYaw = view && 'photoYaw' in view ? view.photoYaw : yaw
       const lowRise = !!view && 'lowRise' in view && view.lowRise === true
-      const projected = panorama || pose.lens ? towardBuilding(img, pose, photoYaw, lowRise) : undefined
+      const zoom = view && 'zoom' in view && typeof view.zoom === 'number' ? view.zoom : 1
+      const projected = panorama || pose.lens ? towardBuilding(img, pose, photoYaw, lowRise, streetFocal(zoom)) : undefined
       const by = document.createElement('figcaption')
       by.append(
         link(photo.source, photo.by + ' · ' + photo.date + ' on Mapillary'),
@@ -480,6 +481,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
         view ? ' · Aligned to the block. Camera adjustment ' + num(Math.hypot(view.x - photo.x, view.z - photo.z)) + ' m.' : '',
         ' · Check the address.',
       )
+      if (zoom !== 1) by.append(' · Photo and model magnified ' + zoom + '×.')
       if (photoYaw !== yaw) by.append(' · Heading adjustment ' + Math.round((yaw - photoYaw) * 180 / Math.PI) + '°.')
       result.replaceChildren(projected ?? img, by)
       // A corrected position may be more accurate. Warn without rejecting a
@@ -502,7 +504,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
         toggle.setAttribute('aria-pressed', 'true')
         toggle.onclick = () => {
           const apply = toggle.getAttribute('aria-pressed') !== 'true'
-          const crop = towardBuilding(img, apply ? pose : photo, photoYaw, lowRise)
+          const crop = towardBuilding(img, apply ? pose : photo, photoYaw, lowRise, streetFocal(zoom))
           if (!crop) return
           const ctx = projected.getContext('2d')!
           ctx.clearRect(0, 0, projected.width, projected.height)
@@ -513,7 +515,7 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
       }
       if (outside)
         by.append(' This footprint is outside the base terrain. Check map coverage before comparing in 3D.')
-      else if (projected) compare(result, id, { x: view?.x ?? photo.x, z: view?.z ?? photo.z, yaw, lowRise }, projected)
+      else if (projected) compare(result, id, { x: view?.x ?? photo.x, z: view?.z ?? photo.z, yaw, lowRise, zoom }, projected)
     } catch {
       load.textContent = 'Photo unavailable · retry'
     } finally {
