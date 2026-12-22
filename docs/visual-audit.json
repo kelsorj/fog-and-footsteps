@@ -130453,7 +130453,30 @@
       "photo": "10652700356682e6cac71c3f1096614139b93940b903f2893796bb5b2ad367ec",
       "model": "122dc2303e739c2b378ca885c69120138b62b470e03735800f58d82769c82ae0",
       "finding": "mismatch",
-      "note": "Stepped tan parapet and garage by charcoal hip replaced by plain windows."
+      "note": "Stepped tan parapet and garage by charcoal hip replaced by plain windows.",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "6c16fb1006734c617ec31262fdeafd99c867ba7a5e5cb67ec36809fc335d98bf",
+        "note": "Compared the side windows and fence from Pacheco and the red door and round light from 44th. A white vehicle hides the garage base.",
+        "registration": {
+          "x": -8912.57,
+          "z": 3391.73,
+          "yaw": 0.114594,
+          "recordedX": -8908.56,
+          "recordedZ": 3385.52,
+          "source": "743bf6ac8e60108632e1e5467bd8c5fbd8173a9f3aab3f2a4651ad0dfe44bf7e",
+          "photoYaw": 0.276594
+        },
+        "alignedBaseline": {
+          "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+          "source": "743bf6ac8e60108632e1e5467bd8c5fbd8173a9f3aab3f2a4651ad0dfe44bf7e",
+          "date": "2016-09-13",
+          "photo": "02483e349f1beefe60f7ab1181500e2a1f3fc95f19066cae9256762bc0dc6c33",
+          "model": "7102b1025050ea22d3473c8505fd28a677e1873f01b9236c227ce3350af960d0",
+          "yaw": 0.114594,
+          "note": "The corner had brown grid windows in place of the dark return, porthole and drive."
+        }
+      }
     },
     {
       "id": "0034372",
@@ -383857,6 +383880,717 @@
           "recordedZ": 3163.94,
           "source": "0a553fd3abefe03b2ccedcbfb4f72dbe2db705a88f7f980b3f825fa9be82f5d1",
           "photoYaw": 2.2590799
+        }
+      }
+    },
+    {
+      "id": "0141891",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "f2c1f551cdcb869bb2f03809c3bdbf357eb4e324b7006a2859af5851d2337b75",
+      "date": "2016-09-13",
+      "photo": "32bac60b5c178dbbe84e9f7be39c43b1386e5c2d4beb01db0bbae1adccb7eed9",
+      "model": "3894802b84667fded96e05d18d9e67a03ea00113dd85d5a7965e2e0eb1818f3d",
+      "yaw": -0.0165616,
+      "note": "The flat gray row with a red entry lacked the buff siding and peaked parapet.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "9752b869d62ba5eb2616ee0dd218d30ad21c655527efca5ed09428874e49b62a",
+        "note": "Compared the stepped apex, two dark sashes and left grille in both views near Pacheco.",
+        "registration": {
+          "x": -8912.89,
+          "z": 3401.28,
+          "yaw": -0.0165616,
+          "recordedX": -8910.77,
+          "recordedZ": 3395.96,
+          "source": "f2c1f551cdcb869bb2f03809c3bdbf357eb4e324b7006a2859af5851d2337b75",
+          "photoYaw": 0.0394384
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "9752b869d62ba5eb2616ee0dd218d30ad21c655527efca5ed09428874e49b62a",
+          "use": "Residential DAGid_127162_20261208 adjoining the charcoal corner house.",
+          "roof": "Two levels with the left bay rising into a shouldered gable beside a brown tiled slope.",
+          "doors": "Recessed dark patterned gate at left and a single beige sectional with high lights at right.",
+          "windows": "Warm stucco below horizontal beige siding, larger dark framed opening above the gate and a narrower pair on the right.",
+          "access": "Walked uphill to the drive at 16.77 m and gate at 16.73 m then back within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0142819",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "a481f073c2b702e0185e6b7c85c90c70e3243d960915bc3d9712b88e2cbff2c1",
+      "date": "2016-09-13",
+      "photo": "ab1bd1f519a0053c6b5bbdd555b9f0568fda6c668f2733d26bbc582924d5a6d6",
+      "model": "3a1e5b6729add1e799b9324f765ad93498009a6e7733294ac4adf1220f184faa",
+      "yaw": -0.2344632,
+      "note": "A dark narrow door and plain cream garage missed the wide light facade and ironwork.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "103765d70ae1b8f175c0996d4ec6e963ee9b64946a016660a83720ce772237b0",
+        "note": "Checked the shallow step in the parapet, window grouping and two lower openings from successive views.",
+        "registration": {
+          "x": -8913.78,
+          "z": 3412.27,
+          "yaw": -0.2344632,
+          "recordedX": -8912.52,
+          "recordedZ": 3406.51,
+          "source": "a481f073c2b702e0185e6b7c85c90c70e3243d960915bc3d9712b88e2cbff2c1",
+          "photoYaw": -0.1734632
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "103765d70ae1b8f175c0996d4ec6e963ee9b64946a016660a83720ce772237b0",
+          "use": "Residential DAGid_127161_20261208 with one drive and one gate between two gables.",
+          "roof": "Two floors with a flat front, higher cap on the left and no deep projecting balcony.",
+          "doors": "Patterned metal grille on the left, two shrubs beside it and a white right sectional with dark glazing.",
+          "windows": "Pale gray green stucco and a broad divided window on the left with a smaller white framed pair on the right.",
+          "access": "Reached the garage at 16.83 m and gate at 16.81 m and walked back within 3 cm."
+        }
+      }
+    },
+    {
+      "id": "0142904",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "e1c1f8d83a3ac09445849a99318197c5a9d7960d748f4ad28daaa2c073185c50",
+      "date": "2016-09-13",
+      "photo": "a660f1746cd2611fd1bb998c856a0f0c449f64249f74060490df9365da95cdb1",
+      "model": "8fb1bfb1618a5ca9bdb30b67df4818b6a845127f882f1152c6323f491b4b6213",
+      "yaw": -0.3852576,
+      "note": "The pale flat facade with brown sectional lacked the pink trimmed gable and its projecting room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "1a0d9c35008a7b5d0dbfe5b56daaf80b05d439afaf6ad30d016c0cb04fdcd385",
+        "note": "The second photograph clears the SUV and shows the lower gate, pink door frame and pavement.",
+        "registration": {
+          "x": -8915.14,
+          "z": 3422.43,
+          "yaw": -0.3852576,
+          "recordedX": -8913.82,
+          "recordedZ": 3417.25,
+          "source": "e1c1f8d83a3ac09445849a99318197c5a9d7960d748f4ad28daaa2c073185c50",
+          "photoYaw": -0.3802576
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "1a0d9c35008a7b5d0dbfe5b56daaf80b05d439afaf6ad30d016c0cb04fdcd385",
+          "use": "Residential DAGid_127160_20261208 with an individual drive under the shorter right half.",
+          "roof": "Two levels under a triangular left gable and adjoining lower tiled hip.",
+          "doors": "Dark recessed arched gate on the left and a white infill garage door with salmon frame on the right.",
+          "windows": "Cream stucco, paired sweeps under salmon gable trim, tall divided opening on the left and shorter right window.",
+          "access": "Reached the right driveway at 16.89 m and gate at 16.87 m and walked back within 5 cm."
+        }
+      }
+    },
+    {
+      "id": "0144910",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "e1c1f8d83a3ac09445849a99318197c5a9d7960d748f4ad28daaa2c073185c50",
+      "date": "2016-09-13",
+      "photo": "763b71bd48124d5062f020a2a863627200605805b92c63f6f69635c3f1809df1",
+      "model": "5e3c14986784a017bc6c2ed036d5ad7a6aacf52e416a8899c0e583598c4e09be",
+      "yaw": 0.0948681,
+      "note": "A pink flat grid and blue door missed the white hip and planted entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "c7572f39fb3fcc82b72d6d7acb281671bb5cf0f7208c518e6d5506275c7c09a8",
+        "note": "Compared the paired bushes, cream door and projecting white upper room in the unobstructed middle view.",
+        "registration": {
+          "x": -8915.14,
+          "z": 3422.43,
+          "yaw": 0.0948681,
+          "recordedX": -8913.82,
+          "recordedZ": 3417.25,
+          "source": "e1c1f8d83a3ac09445849a99318197c5a9d7960d748f4ad28daaa2c073185c50",
+          "photoYaw": 0.0998681
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "c7572f39fb3fcc82b72d6d7acb281671bb5cf0f7208c518e6d5506275c7c09a8",
+          "use": "Residential DAGid_127159_20261208 between the peach trimmed gable and pink balcony house.",
+          "roof": "Two floors under a low dark hip over the left opening with a long shallow slope on the right.",
+          "doors": "Separate arched gate between two shrubs and cream right sectional with three high lights.",
+          "windows": "White stucco with larger divided window on the projecting left room and recessed smaller white trimmed right window.",
+          "access": "Walked through the shrubs to the entry at 16.92 m and to the drive at 16.93 m then back within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0142299",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "dc71f5e022f48ad13e18426d265e07066513be9052a8bb0226e8115cd4d5f3af",
+      "date": "2016-09-13",
+      "photo": "8baeef40ee5fe27da0780bdbb535d44cec9be34fd0d94886bcff4fad253f843d",
+      "model": "117313a0a6bca0bfe101be6a511084c6c9598e9ac3b925f4ff4f13c666ef4cc3",
+      "yaw": -0.1349348,
+      "note": "Dark ochre walls and a plain garage lacked the pink front and little pediment.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "9e5d244c61c234479c4f24f64725ecec6928b78f084b3c2549b36408dfb4d40c",
+        "note": "Checked the pink bay, paired white edges and white rail. The tree reaches across the right room.",
+        "registration": {
+          "x": -8916.03,
+          "z": 3433.36,
+          "yaw": -0.1349348,
+          "recordedX": -8914.81,
+          "recordedZ": 3427.94,
+          "source": "dc71f5e022f48ad13e18426d265e07066513be9052a8bb0226e8115cd4d5f3af",
+          "photoYaw": -0.1379348
+        }
+      }
+    },
+    {
+      "id": "0140894",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "df1d5430e77b78ed09c1b5d13bffa17792571a4e0f3444987889b3596158b5d8",
+      "date": "2016-09-13",
+      "photo": "72da1bbfc3f87d2297b3d0128a5b758a0bdc67d3e46e987ee3caaca18e2ab74b",
+      "model": "83ca3d93a3eba13652eedd4c73a9eb482ec1c8b54426d374c5d3f314cf1e03de",
+      "yaw": -0.2603479,
+      "note": "The flat ochre front lacked the blue gable, round vent and upper cross rail.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "2a402aad8d956389ef77546ac923eae6a989da4cd47dcd3ea052d6fefa1585b5",
+        "note": "Rechecked the right balcony and sectional. The tree conceals much of the left gate and upper opening.",
+        "registration": {
+          "x": -8916.71,
+          "z": 3442.93,
+          "yaw": -0.2603479,
+          "recordedX": -8915.31,
+          "recordedZ": 3438.69,
+          "source": "df1d5430e77b78ed09c1b5d13bffa17792571a4e0f3444987889b3596158b5d8",
+          "photoYaw": -0.3473479
+        }
+      }
+    },
+    {
+      "id": "0100089",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "df1d5430e77b78ed09c1b5d13bffa17792571a4e0f3444987889b3596158b5d8",
+      "date": "2016-09-13",
+      "photo": "ea75fb9853f9a29a9f403b43ff15ed3f778e6b2b8b80347eeeb54ccd50aff180",
+      "model": "7b2895e4f085a37d26c04cf2098a15dbc415a3cac026deb32465e344e2941bee",
+      "yaw": 0.2585703,
+      "note": "The dark gray slab had no ochre projection, fanlights or balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "a3e854ff035468ec00f90e48392ea19797ac642724c4545d5c23c696b97dc6a6",
+        "note": "Compared the tiled approach, white surrounds, right balcony and top lights in the central frame.",
+        "registration": {
+          "x": -8916.71,
+          "z": 3442.93,
+          "yaw": 0.2585703,
+          "recordedX": -8915.31,
+          "recordedZ": 3438.69,
+          "source": "df1d5430e77b78ed09c1b5d13bffa17792571a4e0f3444987889b3596158b5d8",
+          "photoYaw": 0.1715703
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "a3e854ff035468ec00f90e48392ea19797ac642724c4545d5c23c696b97dc6a6",
+          "use": "Residential DAGid_127156_20261208 with single garage and separate metal passage.",
+          "roof": "Two floors with a flat projecting left room, thin cornice and slightly lower parapet on the right.",
+          "doors": "Dark decorative gate in a pale reveal at left and a white framed ochre garage with twin arched top lights on the right.",
+          "windows": "Ochre walls, broad white divided sash with lower bar on the left and narrow right window behind a white balcony.",
+          "access": "Walked up to the garage at 16.96 m and entry at 16.98 m and returned within 2 cm."
+        }
+      }
+    },
+    {
+      "id": "0120360",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "bcaeef87eeb956cdfd35e2dc877df582fa27533c13b4aeb5549cef36ef1f1aaf",
+      "date": "2016-09-13",
+      "photo": "07bb4130e17ce1467673fe300f8f6c90cd1a0a39a1d3d19089264c82721d486f",
+      "model": "90d96b638d0270363eb4081d8aa205fd4e1fc38f5ffcf1897580da0c4cba5324",
+      "yaw": -0.5488697,
+      "note": "A brown flat wall missed the gambrel and red garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "da52c3d1ae2f9e725794835e0c16eb461ac78ce9279d828554e0c42b8edb2e62",
+        "note": "Rechecked the broken roof slopes, dark vent and cream rails across red panels. Planting obscures the entry.",
+        "registration": {
+          "x": -8919.54,
+          "z": 3463.89,
+          "yaw": -0.5488697,
+          "recordedX": -8912.28,
+          "recordedZ": 3461.01,
+          "source": "bcaeef87eeb956cdfd35e2dc877df582fa27533c13b4aeb5549cef36ef1f1aaf",
+          "photoYaw": -0.5668697
+        }
+      }
+    },
+    {
+      "id": "0074131",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "bcaeef87eeb956cdfd35e2dc877df582fa27533c13b4aeb5549cef36ef1f1aaf",
+      "date": "2016-09-13",
+      "photo": "f256eb9724be1b4e6437f6eeea92344d79415cbb42f6e7adc5ebd605fac80261",
+      "model": "6093fc1fec55faf77d595193cab0f4e17ea288696e934fdb66d932f5df302bad",
+      "yaw": -0.1124709,
+      "note": "The brown slab with a narrow red door missed the paired roof posts and arched entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "2218c6181bab1d5920602782fc2cb9e192606e6dc476203d82c7599034546212",
+        "note": "Compared the dark finials, short red tiled cap, grille and high garage lights in the clearest front frame.",
+        "registration": {
+          "x": -8919.54,
+          "z": 3463.89,
+          "yaw": -0.1124709,
+          "recordedX": -8912.28,
+          "recordedZ": 3461.01,
+          "source": "bcaeef87eeb956cdfd35e2dc877df582fa27533c13b4aeb5549cef36ef1f1aaf",
+          "photoYaw": -0.1304709
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "2218c6181bab1d5920602782fc2cb9e192606e6dc476203d82c7599034546212",
+          "use": "Residential DAGid_127154_20261208 between the red garage and the tree screened olive house.",
+          "roof": "Two levels with a flat roof, short tiled cap and two projecting piers with finials above the left room.",
+          "doors": "Separate rounded dark grille on the left and cream garage on the right with four high windows.",
+          "windows": "Ivory stucco, broad divided left window between piers, smaller right window with dark projecting sill and three square accents above.",
+          "access": "Walked to the drive at 16.87 m and through the arch recess to 16.90 m then back within 3 cm."
+        }
+      }
+    },
+    {
+      "id": "0137726",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "8277ad64133861fb7e3518e16495b76e47ea5f345d2ab3c430331c81ed0f8118",
+      "date": "2016-09-13",
+      "photo": "01ecf9b57f94ea64d0ca8e070927fa2bc127a56512b1c94d3a1e8485be946fd2",
+      "model": "3d039a12d78915c6001d8d7d1f171e536f7809ea41b40f85f8ec070bb9dc2005",
+      "yaw": -0.1913178,
+      "note": "The dark slab lacked the low hip and white sectional.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "c6e35e659b2bacd7595df40d70c9f02832c648bd7e5094df623c9fea2d5e5ee6",
+        "note": "Checked both exposures of the olive house. The tree covers the windows and parked car obscures the entrance.",
+        "registration": {
+          "x": -8918.98,
+          "z": 3471.81,
+          "yaw": -0.1913178,
+          "recordedX": -8913.22,
+          "recordedZ": 3470.67,
+          "source": "8277ad64133861fb7e3518e16495b76e47ea5f345d2ab3c430331c81ed0f8118",
+          "photoYaw": -0.3383178
+        }
+      }
+    },
+    {
+      "id": "0139290",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "8277ad64133861fb7e3518e16495b76e47ea5f345d2ab3c430331c81ed0f8118",
+      "date": "2016-09-13",
+      "photo": "6ed42f42541f3dc8cffc4396b91c679ca28758b71e6955a390321f043fece1f5",
+      "model": "6ab43c8c53314ecacdabec15b528f1c9420335256072563f43c2706b433bb857",
+      "yaw": 0.3670793,
+      "note": "The long gray slab with green garage missed the projecting rose bay and high trim.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "f1d5478d77d44295020c98989050090e9166312246099285b7f71039f67f17ed",
+        "note": "Rechecked the large divided left sash and right garage glazing. The SUV and bins block parts of the thresholds.",
+        "registration": {
+          "x": -8918.98,
+          "z": 3471.81,
+          "yaw": 0.3670793,
+          "recordedX": -8913.22,
+          "recordedZ": 3470.67,
+          "source": "8277ad64133861fb7e3518e16495b76e47ea5f345d2ab3c430331c81ed0f8118",
+          "photoYaw": 0.2200793
+        }
+      }
+    },
+    {
+      "id": "0089853",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "3d1373522aa787954dd44954555fa36c43aa41164184b9adf9d78b8948864598",
+      "date": "2016-09-13",
+      "photo": "6b4e2e92ec2f7576e43cfa1f498b2dff37f44c23fe5c06e5c505840b1c9b4e97",
+      "model": "fbc9021741551bbbce8692186a19c75346a6c233fd2ba8442ac1a530a399dc00",
+      "yaw": 0.1535949,
+      "note": "The dark facade with a ground window at right omitted the gray hipped front and white sectional.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "601b94878075c328ad709b4708782dc199014b1882221954d435f7d100d28081",
+        "note": "Checked the four fanlights, trim blocks and entry between the two gravel strips against the adjacent view.",
+        "registration": {
+          "x": -8919.49,
+          "z": 3482.02,
+          "yaw": 0.1535949,
+          "recordedX": -8913.94,
+          "recordedZ": 3480.14,
+          "source": "3d1373522aa787954dd44954555fa36c43aa41164184b9adf9d78b8948864598",
+          "photoYaw": 0.0255949
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "601b94878075c328ad709b4708782dc199014b1882221954d435f7d100d28081",
+          "use": "Residential DAGid_127151_20261208 between a pink flat roof and buff gable.",
+          "roof": "Two floors with a higher dark hip on the left projection and lower right slope.",
+          "doors": "Recessed rounded grille at left and white paneled drive door with dark grid and four fanlights at right.",
+          "windows": "Cool gray stucco with corner blocks, wide divided left window and narrower white trimmed right sash.",
+          "access": "Reached the drive at 16.61 m and gate at 16.65 m and walked back within a centimeter."
+        }
+      }
+    },
+    {
+      "id": "0144168",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "685675a1238989ccf2b81b2a22ac557c30d94796b8ec065418e0ecf974db2fa1",
+      "date": "2016-09-13",
+      "photo": "a3e76bb4c612696757ff0a09958e5fba83b9ea865b4d12bad3a4eda3ee5cfa48",
+      "model": "67d2c4122093ec917ea12cd595b8f8c65b5efc9adb2715b61ab53860fef962de",
+      "yaw": -0.1567812,
+      "note": "The flat white row with a blue door missed the brown slope, buff gable and lawn strips.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "3067f25143bc4e68a8fd47ef50e9c7524529b02a6633638eab3e7e1ad73bc789",
+        "note": "Checked the arched grille, paired dark garage lights and capped left gable from both angles.",
+        "registration": {
+          "x": -8921.02,
+          "z": 3494.31,
+          "yaw": -0.1567812,
+          "recordedX": -8916.15,
+          "recordedZ": 3483.3,
+          "source": "685675a1238989ccf2b81b2a22ac557c30d94796b8ec065418e0ecf974db2fa1",
+          "photoYaw": -0.1517812
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "3067f25143bc4e68a8fd47ef50e9c7524529b02a6633638eab3e7e1ad73bc789",
+          "use": "Residential DAGid_127150_20261208 on a separate lot next to the steel gray house.",
+          "roof": "Two floors with an ornamented raised left gable ending in a short flat cap and a lower brown tile slope at right.",
+          "doors": "Ornamental recessed gate and tan two column sectional with twin arched top lights.",
+          "windows": "Buff colored walls with darker trim, wide dark left sash between corner blocks and smaller right pair.",
+          "access": "Walked the two paths to the drive at 16.51 m and grille at 16.57 m then back within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0140548",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "685675a1238989ccf2b81b2a22ac557c30d94796b8ec065418e0ecf974db2fa1",
+      "date": "2016-09-13",
+      "photo": "aba6d9663ab2d183e454e3e848d41d36cb7ddebe1a8a3032e2e5ab431d53fa11",
+      "model": "34417ae3b044f19873e7b30c5534cbc5b67124e179c844704be7a2335e95829a",
+      "yaw": 0.4009303,
+      "note": "The flat pink facade lacked the white gable with round vent and small right balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "bc3c6d586b8131af3f373cac446f114cbd06bd0ed243bac2b6dadd2313e45560",
+        "note": "Compared the balcony, red framed door and dark trim. A motorcycle masks the bottom of the arch.",
+        "registration": {
+          "x": -8921.02,
+          "z": 3494.31,
+          "yaw": 0.4009303,
+          "recordedX": -8916.15,
+          "recordedZ": 3483.3,
+          "source": "685675a1238989ccf2b81b2a22ac557c30d94796b8ec065418e0ecf974db2fa1",
+          "photoYaw": 0.4059303
+        }
+      }
+    },
+    {
+      "id": "0142467",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "c5a91977310977b6be0894005d6a45399ae6139d15dfdd9c11cee328f2c0f3a8",
+      "date": "2016-09-13",
+      "photo": "c573477a4dbc21a62636718dd3dc1917b34b94651a209c092f35be7998949d47",
+      "model": "5a35925e5029a8102964355b7d0543b8c74e4ebd32bde94d9aef02c73b690676",
+      "yaw": 0.2682571,
+      "note": "Pale yellow walls and a white slab door missed the olive hip and white garage frame.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "2977a2754adcf0f32382dc95d8c219dcfc9edc84f9e02191879d4e77860bf2cc",
+        "note": "Checked the divided upper openings and gate in the clear view before the black car enters the foreground.",
+        "registration": {
+          "x": -8921.99,
+          "z": 3503.52,
+          "yaw": 0.2682571,
+          "recordedX": -8917.18,
+          "recordedZ": 3493.24,
+          "source": "c5a91977310977b6be0894005d6a45399ae6139d15dfdd9c11cee328f2c0f3a8",
+          "photoYaw": 0.2412571
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "2977a2754adcf0f32382dc95d8c219dcfc9edc84f9e02191879d4e77860bf2cc",
+          "use": "Residential DAGid_127148_20261208 alongside the flat brick house.",
+          "roof": "Two levels with a higher left hip and lower dark slope over the recessed right room.",
+          "doors": "Dark patterned metal entry beneath the projection on the left and olive colored right sectional with white grid.",
+          "windows": "Olive stucco, wide white framed three part left window, smaller divided right sash with projecting pale sill.",
+          "access": "Reached the drive at 16.36 m and gate at 16.39 m and walked back within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0050603",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "16ab57372d573968e95fa3bf375789659a30d1ab1226beffde24140b6aec583c",
+      "date": "2016-09-13",
+      "photo": "30bb13346348e05a213bf3e8ec68e0daea30f1ee96dc19ae981ad03809ec6d7e",
+      "model": "da8bdb9adf7805fbf95cecddaccf231532499b259f2f050e2255d6bdd7bfaabc",
+      "yaw": 0.0489005,
+      "note": "The mauve flat front with a single dark door omitted the brick courses, hedge and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "00f1ace0bfd0e30bce94a8605faac10911b5b008c37ca95794eb57029087ddb2",
+        "note": "Rechecked the left dark frame, horizontal right bars and brown sectional. Moving cars obscure the foot of the left entry.",
+        "registration": {
+          "x": -8924.06,
+          "z": 3514.1,
+          "yaw": 0.0489005,
+          "recordedX": -8921.26,
+          "recordedZ": 3509.48,
+          "source": "16ab57372d573968e95fa3bf375789659a30d1ab1226beffde24140b6aec583c",
+          "photoYaw": 0.0699005
+        }
+      }
+    },
+    {
+      "id": "0054786",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "3b3a24cf85126220300ffc9669d73c67f86e6345db42011cd0e0779eda341c07",
+      "date": "2016-09-13",
+      "photo": "d880c702604f34d671c397a225c59fa7129e355f144f2d2211579ae4c23e4afd",
+      "model": "73a4f2fefd71361ae008763d37e54acc154b9b88045f44aab7d21f03bf5b916b",
+      "yaw": -0.0301148,
+      "note": "The narrow rectangular blue facade missed the gable and fanlights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "4e91c071f998752e4d10d2a7dbdf72df7d07f1c5614f827049352dc195a2dd1b",
+        "note": "Checked the sky blue relief and right garage in two exposures. The lower grille is blurred.",
+        "registration": {
+          "x": -8925.25,
+          "z": 3522.61,
+          "yaw": -0.0301148,
+          "recordedX": -8921.98,
+          "recordedZ": 3518.19,
+          "source": "3b3a24cf85126220300ffc9669d73c67f86e6345db42011cd0e0779eda341c07",
+          "photoYaw": 0.0928852
+        }
+      }
+    },
+    {
+      "id": "0144412",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "3b3a24cf85126220300ffc9669d73c67f86e6345db42011cd0e0779eda341c07",
+      "date": "2016-09-13",
+      "photo": "3bcedacce2d31158bf40d008130d962db8a6bb0e94f6d24ebc7d3e12f727d9ff",
+      "model": "2f0f0e81180b45bb01e3c332355e7dc8f2bbede448bd91ae8c0accb3e2b61aea",
+      "yaw": 0.4859639,
+      "note": "The flat ochre wall had no gray hip, balcony or garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "8907efa690a5f4fb9e72e28860a8772df5cd431f5fb9ed11739cf2e9cf5938c9",
+        "note": "Rechecked the large left window, corner blocks and cross rail. Parked cars obscure both lower openings.",
+        "registration": {
+          "x": -8925.25,
+          "z": 3522.61,
+          "yaw": 0.4859639,
+          "recordedX": -8921.98,
+          "recordedZ": 3518.19,
+          "source": "3b3a24cf85126220300ffc9669d73c67f86e6345db42011cd0e0779eda341c07",
+          "photoYaw": 0.6089639
+        }
+      }
+    },
+    {
+      "id": "0140004",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "12014b371fd44bc6032225b98742dda5243d196bcd148152848250e14c2aef75",
+      "date": "2016-09-13",
+      "photo": "35b37ca8fc3cfd59c399491c91a63788b39d0b1787bb1ee0a8343a75ee7c9d59",
+      "model": "45c6da32aba6d595592f3ed1c9e23c8eef35fcf5e973b74c5e92b02a58f690f1",
+      "yaw": 0.2369454,
+      "note": "The flat white wall missed the broken slopes, vent and projecting white room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "754e4047e1c88641cd50a71cdb0e51aa860afa525fc0472edb825929762f956d",
+        "note": "Rechecked the gambrel, contrasting dark slope and garage top lights. The red vehicle and shrubs screen the gate.",
+        "registration": {
+          "x": -8926.56,
+          "z": 3534.28,
+          "yaw": 0.2369454,
+          "recordedX": -8925.02,
+          "recordedZ": 3528.37,
+          "source": "12014b371fd44bc6032225b98742dda5243d196bcd148152848250e14c2aef75",
+          "photoYaw": 0.3959454
+        }
+      }
+    },
+    {
+      "id": "0142567",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "8dcd5fcd34c631ba2b91762ffd6cb80ab95170c35579488aa68f9ae89fb309ed",
+      "date": "2016-09-13",
+      "photo": "cd8685d60cd32ee10094d23d4700e36ba2297f996ecab26fc1dfc9edc5b01fd5",
+      "model": "8a7bd20bc95bd5200f48d85a79283190dbd4b7ffe28fb4a82a3b56f20ad434ca",
+      "yaw": 0.1670325,
+      "note": "The brown grid with a green garage lacked the high brown piers and short tiled cap.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "b31beb7f9a6146acfc79a8f9038a02fefb0b30e3a34e4c14d716f9b236dc4c9a",
+        "note": "Rechecked the brown surround and dark arched grille in adjacent frames. The right garage is mostly hidden behind a parked vehicle.",
+        "registration": {
+          "x": -8927.99,
+          "z": 3542.57,
+          "yaw": 0.1670325,
+          "recordedX": -8927.19,
+          "recordedZ": 3537.4,
+          "source": "8dcd5fcd34c631ba2b91762ffd6cb80ab95170c35579488aa68f9ae89fb309ed",
+          "photoYaw": 0.2500325
+        }
+      }
+    },
+    {
+      "id": "0140438",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "c58d0551f1bb69b535d58c369d713a84241a7881e617d15cca1ace07ca9e7424",
+      "date": "2016-09-13",
+      "photo": "cf364209d83039842b919cc048ce1973135b8472df30a5595efd046e0062a5d5",
+      "model": "681665db028f943341b3acbbb672f120ab504e406d53f378f741176ae9ef2af2",
+      "yaw": 0.053944,
+      "note": "The brown facade with an untrimmed white garage missed the pink cornice and rail.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "faa78eb909cc415c464eb8be0bebf22b6df63dd1bf5960de48b7e6852be198ff",
+        "note": "Checked the white balcony and tightly clipped shrubs. A silver car hides the garage threshold.",
+        "registration": {
+          "x": -8927.98,
+          "z": 3551.93,
+          "yaw": 0.053944,
+          "recordedX": -8928.83,
+          "recordedZ": 3545.72,
+          "source": "c58d0551f1bb69b535d58c369d713a84241a7881e617d15cca1ace07ca9e7424",
+          "photoYaw": 0.178944
+        }
+      }
+    },
+    {
+      "id": "0143362",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "6bd1ef4dfa4fd7aa49a1f4a5dfaa17ecc1815818daa3af97eb68cd93ef234f58",
+      "date": "2016-09-13",
+      "photo": "a442b51d0fa4cab96dd2db582e95ae9501f45b609d051caeb679072b723663f2",
+      "model": "c6d2ce28f362589c39f1bfc8474ba83e08a96192382a1ba375b1935259fde205",
+      "yaw": -0.2122962,
+      "note": "The ochre row missed the hipped projection, light corner blocks and recessed gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "d407fbb318174880b7985b6f87583a09cc384d25750e1812dea9c95f6c248f01",
+        "note": "Compared the white trim around the gate and right sectional at the edge of the fenced corner.",
+        "registration": {
+          "x": -8930.08,
+          "z": 3563.54,
+          "yaw": -0.2122962,
+          "recordedX": -8930.45,
+          "recordedZ": 3559.21,
+          "source": "6bd1ef4dfa4fd7aa49a1f4a5dfaa17ecc1815818daa3af97eb68cd93ef234f58",
+          "photoYaw": -0.2212962
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "d407fbb318174880b7985b6f87583a09cc384d25750e1812dea9c95f6c248f01",
+          "use": "Residential DAGid_127141_20261208 beside the stone corner on Quintara.",
+          "roof": "Two floors with a short left hip and a longer gray slope over the right room.",
+          "doors": "Dark decorative left gate flanked by light blocks and a white right garage with two dark upper lights.",
+          "windows": "Muted pink tan facade with white quoins, broad divided window above the gate and smaller light framed right window.",
+          "access": "Walked up to the garage at 15.95 m and gate at 15.98 m then back within 2 cm."
+        }
+      }
+    },
+    {
+      "id": "0141091",
+      "segment": "1984000",
+      "angle": 4,
+      "baseline": "8d986001aa4beb7a8f653f027c64fad4003d7041",
+      "source": "6bd1ef4dfa4fd7aa49a1f4a5dfaa17ecc1815818daa3af97eb68cd93ef234f58",
+      "date": "2016-09-13",
+      "photo": "e9744b2c2e8b3e1c8fb6c25bf3f5d67d702d72565abfdf321a76ae4dcd8fc33b",
+      "model": "8e06b68a49f477e12030493a9dc7bcdc24324e0c5a087fc899ccc3c827cbce40",
+      "yaw": 0.2831897,
+      "note": "The flat gray block had a ground window in place of the garage and missed the fenced yard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacheco-44-east",
+        "model": "5d26fc225a645e4834ae23fd3073c0284f6f6dc24ec26fd2e4eb6572e250ce53",
+        "note": "Checked the left drive, reverse gate, red paving and wraparound corner sash along Quintara. The lower fence and planting are partly screened.",
+        "registration": {
+          "x": -8930.08,
+          "z": 3563.54,
+          "yaw": 0.2831897,
+          "recordedX": -8930.45,
+          "recordedZ": 3559.21,
+          "source": "6bd1ef4dfa4fd7aa49a1f4a5dfaa17ecc1815818daa3af97eb68cd93ef234f58",
+          "photoYaw": 0.2741897
         }
       }
     }
