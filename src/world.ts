@@ -196,6 +196,7 @@ import { irving44East, irving44EastSite } from './irving44East'
 import { kirkham44East, kirkham44EastSite } from './kirkham44East'
 import { kirkham44West, kirkham44WestSite } from './kirkham44West'
 import { lawton44East, lawton44EastSite } from './lawton44East'
+import { lawton44West, lawton44WestSite } from './lawton44West'
 import { judah44West, judah44WestSite } from './judah44West'
 import { judah44East, judah44EastSite, judah44Porch } from './judah44East'
 import { irving44West, irving44WestSite } from './irving44West'
@@ -834,6 +835,8 @@ function architecture(
         (kirkham44WestSite(id) ? kirkham44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (lawton44EastSite(id) ? lawton44East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (lawton44WestSite(id) ? lawton44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (judah44WestSite(id) ? judah44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -1684,6 +1687,7 @@ export class CityWorld {
                   x === -8812.3 && z === 2394.6 ? [-8811.99, 2393.21] :
                   x === -8809.3 && z === 2363.8 ? [-8808.81, 2360.73] : [x, z])
               : key === '-36_10' ? trees.map(([x, z]): Point =>
+                x === -8843.9 && z === 2702.9 ? [-8844.17, 2706.58] :
                 x === -8826.8 && z === 2674.1 ? [-8828.69, 2671.18] :
                   x === -8832.5 && z === 2719.5 ? [-8832.51, 2723.11] :
                     x === -8833.6 && z === 2727.3 ? [-8833.26, 2729.95] : [x, z])
@@ -2156,6 +2160,11 @@ export class CityWorld {
         limits.set('-8824.7,2511.7', 0.51)
         limits.set('-8825,2517.6', 0.27)
         limits.set('-8825.6,2524', 0.28)
+        // Short crowns along the west curb, clear of the raised entries.
+        limits.set('-8837.9,2641.9', 0.35)
+        limits.set('-8841,2671.3', 0.25)
+        limits.set('-8842.9,2675.8', 0.23)
+        limits.set('-8844.17,2706.58', 0.45)
         // Small curb trees by the double fanlights and the Moraga steps.
         limits.set('-8822.7,2623.4', 0.24)
         limits.set('-8826.5,2661.4', 0.26)

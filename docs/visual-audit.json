@@ -379525,6 +379525,735 @@
           "access": "Walked to the garage at 21.74 m and up 2.01 m to 23.35 m, stopped at the pickets and returned within 6 cm."
         }
       }
+    },
+    {
+      "id": "0117242",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "06a21dc77dd0a9daabd804246ca83b7ae4d2f452bc3a36c744b56f94ebce1504",
+      "date": "2016-09-13",
+      "photo": "94e53b078e8f83be1413bf3a620f0ba2d32b5985e52b90893e965f3791025f5e",
+      "model": "543a0464fc735252c91d0d511baa74c69cbc78e672e168a9b6f6a8514f5acd6a",
+      "yaw": -3.5500094,
+      "note": "The earlier light-colored house lacked the little triangular peak and black trim next to the corner hip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "b130ac12c7baab3e0855834e8eed0c5186098975c2aca653b5eac38e82167575",
+        "note": "Checked the gable, beige garage and crossed entry grille. The blue car cuts across the lower driveway.",
+        "registration": {
+          "x": -8825.79,
+          "z": 2569.01,
+          "yaw": -3.5500094,
+          "recordedX": -8824.36,
+          "recordedZ": 2569.28,
+          "source": "06a21dc77dd0a9daabd804246ca83b7ae4d2f452bc3a36c744b56f94ebce1504",
+          "photoYaw": -3.5250094
+        }
+      }
+    },
+    {
+      "id": "0131243",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "c0b825656d98b6a2811edfe04f4f474cb32a356723f2e3208187882f545551ff",
+      "date": "2016-09-13",
+      "photo": "54caef69a15f40fff4fd1092c0c8d29fd467e4992b1faa7a0d3cfb9892ed71b2",
+      "model": "1730cb0b6d2ecc4c2aa61edbcc9ad0aa5ad06ec6a00185773729613ea1d0203c",
+      "yaw": -2.771695,
+      "note": "Three dark upper lights crossed a pale wall without the projecting balcony or paired garage fanlights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "90084e72d83bbcd046614190e9145ec992421fdcc3efa48549287381a5264fb8",
+        "note": "Checked the thin white hood, shallow balcony and two half-round windows over the cream panels between the two adjoining gray and tan houses.",
+        "registration": {
+          "x": -8828.43,
+          "z": 2585.1,
+          "yaw": -2.771695,
+          "recordedX": -8824.67,
+          "recordedZ": 2578.62,
+          "source": "c0b825656d98b6a2811edfe04f4f474cb32a356723f2e3208187882f545551ff",
+          "photoYaw": -2.622695
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "90084e72d83bbcd046614190e9145ec992421fdcc3efa48549287381a5264fb8",
+          "use": "Residential DAGid_118656_20261208 south of the pale gable near Lawton.",
+          "roof": "Two floors with a raised flat parapet above the projecting left room and a lower step to its right.",
+          "doors": "Cream left garage with paired fanlights, dark round-headed gate at right and two red paved approaches.",
+          "windows": "Salmon stucco, small white balcony over the drive and white-framed paired windows with a hood and sill.",
+          "access": "Walked to the garage at 24.84 m and the gate at 24.92 m then back within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0084717",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "c0b825656d98b6a2811edfe04f4f474cb32a356723f2e3208187882f545551ff",
+      "date": "2016-09-13",
+      "photo": "4e262fe6f0b0e4c4ffd815f9a6020c8bc387fbc815f8ecd8530d04c203d0f9d9",
+      "model": "7af34a9168ab20968ee384f35ff962d72578faaa3bd861d399edcb342f5a10a7",
+      "yaw": -3.4914092,
+      "note": "A white box with a tall dark strip replaced a gray hipped projection and white crossed balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "0bdbb4cea6bb95fdce351fc7fbae4fbe9329c7cf6aa11beb3cd547871da2fd56",
+        "note": "Rechecked the front hip, balcony and screened right entrance. A silver sedan masks the bottom half of the garage.",
+        "registration": {
+          "x": -8828.43,
+          "z": 2585.1,
+          "yaw": -3.4914092,
+          "recordedX": -8824.67,
+          "recordedZ": 2578.62,
+          "source": "c0b825656d98b6a2811edfe04f4f474cb32a356723f2e3208187882f545551ff",
+          "photoYaw": -3.3424092
+        }
+      }
+    },
+    {
+      "id": "0138017",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "6d3e4f8cd292e845c868763c308ba47c797eca230fa23b087e3af7f09bdc73dd",
+      "date": "2016-09-13",
+      "photo": "2efc93470c2e7f5591e7af1090f95c85b4f766c3585e92c940f2c55ebb832058",
+      "model": "a579983d2bd3135f8ca5fc019cb6ec91eac9e5ee1f9c3c1632b33a905b777e10",
+      "yaw": 3.3217339,
+      "note": "The pale blue frontage had a straight dark slot below the upper overhang and no pair of window hoods.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "7bbaa29bd503099bca4c5f3a4b4182681a8a71500bc18762cc08586e41b803e0",
+        "note": "Rechecked the wider shaded arch and upper hoods against the clear view from between the parked cars.",
+        "registration": {
+          "x": -8829.35,
+          "z": 2599.01,
+          "yaw": 3.3217339,
+          "recordedX": -8828.62,
+          "recordedZ": 2594.6,
+          "source": "6d3e4f8cd292e845c868763c308ba47c797eca230fa23b087e3af7f09bdc73dd",
+          "photoYaw": 2.8867339
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "7bbaa29bd503099bca4c5f3a4b4182681a8a71500bc18762cc08586e41b803e0",
+          "use": "Residential DAGid_118658_20261208 just north of the change to fenced front gardens.",
+          "roof": "Two floors with a flat roof behind a shallow stepped parapet and projecting right bay.",
+          "doors": "White paneled garage at left and a broad shallow arch across a deep entry on the right.",
+          "windows": "Powder blue walls, paired pale hoods and narrow left glass beside the wider three-part right light.",
+          "access": "Reached the garage at 24.31 m and the inset door at 24.42 m and returned within 3 cm."
+        }
+      }
+    },
+    {
+      "id": "0100881",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "9d3519d6b682bc16c3064cf121bbce28227697fa7ff18ec0ad94a6aa62705e5f",
+      "date": "2016-09-13",
+      "photo": "32924520b9919ac31fa35e9289393da3057fe9ca6967cbdc7fd605d5027ed646",
+      "model": "3b836b6d74797096cefc61c54ce93c50a14156aac09ef6cc2f61f3b898b4197e",
+      "yaw": 3.537641,
+      "note": "A flat brown apartment front had no visible high stair, hipped roof or fence beside the blue house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "00ebe754d8aa8134fd7779380f87694e75006e814b84774a68eb7c0cd207e396",
+        "note": "Checked the extra level above the porch, red steps, canopy and pickets. The car and fence cut off the foot of the stairs and part of the garage.",
+        "registration": {
+          "x": -8830.08,
+          "z": 2609.54,
+          "yaw": 3.537641,
+          "recordedX": -8826.35,
+          "recordedZ": 2604.94,
+          "source": "9d3519d6b682bc16c3064cf121bbce28227697fa7ff18ec0ad94a6aa62705e5f",
+          "photoYaw": 3.225641
+        }
+      }
+    },
+    {
+      "id": "0081784",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "9d3519d6b682bc16c3064cf121bbce28227697fa7ff18ec0ad94a6aa62705e5f",
+      "date": "2016-09-13",
+      "photo": "813965e741e0a9ecfcf196061475ea2c1db330b739f3181878474b660d1c143e",
+      "model": "0bbda39d0d0c41091410e4eb8bff1f4a30aa8af41fba7206ab3a9793ebc3b84e",
+      "yaw": 3.0328387,
+      "note": "The flat pale box replaced a roof dormer and open flight with tall opaque strips.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "64cfbe6247cf8a0a2269e454876864040b5a1dff39d1631a6bdc68dd623b5da1",
+        "note": "Compared the small centered dormer and right-hand stair with both views along the white pickets. A shrub masks the garage edge and the sedan covers part of the fence.",
+        "registration": {
+          "x": -8830.08,
+          "z": 2609.54,
+          "yaw": 3.0328387,
+          "recordedX": -8826.35,
+          "recordedZ": 2604.94,
+          "source": "9d3519d6b682bc16c3064cf121bbce28227697fa7ff18ec0ad94a6aa62705e5f",
+          "photoYaw": 2.7208387
+        }
+      }
+    },
+    {
+      "id": "0098988",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "e1a6147f0d17ed81373d8f6e78082678e95d0e5e0f3e9f38b4b80f62e59ef914",
+      "date": "2016-09-13",
+      "photo": "3515e5401535553843d4018998a63c1c112df421abff66d797d983b1163add99",
+      "model": "ac3371c42a7e6de23f56867a3510a40ed3fb22dc417aa77e0e9bc39f3217f5db",
+      "yaw": 3.1861462,
+      "note": "The cottage had a flat cap instead of the wide pointed roof and lacked the separated picket strips.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "b9f7b7db6710f91b520b15c19688ce04d6e7f75a4f8018b31fa8292600e94743",
+        "note": "Rechecked the gable, blue porch door and divided front window. The descending drive ends higher relative to the window in the model than in the street image.",
+        "registration": {
+          "x": -8829.62,
+          "z": 2620.14,
+          "yaw": 3.1861462,
+          "recordedX": -8825.45,
+          "recordedZ": 2615.43,
+          "source": "e1a6147f0d17ed81373d8f6e78082678e95d0e5e0f3e9f38b4b80f62e59ef914",
+          "photoYaw": 2.9141462
+        }
+      }
+    },
+    {
+      "id": "0106535",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "ba86d4f23e7103730189ab5f0ead5f268fbae0c69997ae516544f7263a8fc092",
+      "date": "2016-09-13",
+      "photo": "b554b4e0ea9cad022736b932d858296a8a0a83b8d4a2db07bfe043b305792eef",
+      "model": "a931c7284c4cefbbd7cb65ad3722cb2ac960a3d52abea76ee7b88eb531586fb5",
+      "yaw": -2.9946821,
+      "note": "The rose house had no cross rail, security bars or mesh fence along the gravel edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "bbdba20eee8322fc359e32caf5301430856d1d0d0b3d03b4e07c8f85db0651ff",
+        "note": "Checked the hip, two sets of black bars and screened gate from the clear space between the cars. The fence separates the approach from the next house.",
+        "registration": {
+          "x": -8832.24,
+          "z": 2628.82,
+          "yaw": -2.9946821,
+          "recordedX": -8825.17,
+          "recordedZ": 2626.26,
+          "source": "ba86d4f23e7103730189ab5f0ead5f268fbae0c69997ae516544f7263a8fc092",
+          "photoYaw": -3.0896821
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "bbdba20eee8322fc359e32caf5301430856d1d0d0b3d03b4e07c8f85db0651ff",
+          "use": "Residential DAGid_118662_20261208 between the low cottage and gray flat parapet.",
+          "roof": "Two floors with a short high hip over the left bay and the lower slope extending to the right.",
+          "doors": "Rose garage left and a separate inset gate with crossed metalwork right of the drive.",
+          "windows": "Pink stucco with a small crossed balcony, paired barred windows and projecting right sill.",
+          "access": "Reached the garage at 23.30 m and the gate at 22.99 m and retraced both approaches within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0112270",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "b312c5b420ee9d515e3a13009453f0b6026036aa2be070b244b5b0b74f9dbf81",
+      "date": "2016-09-13",
+      "photo": "fdc88d5c410690db743c1b6092d6372aec2268069876bc60b6188bfe69f92dc0",
+      "model": "5dd592b6c62e2c6c817b7bdbdedb2c14f8ccf9760e24d5b8c98e0c8a4f531fb5",
+      "yaw": -2.8316099,
+      "note": "The tan apartment front had a small door at left and no paired balcony or right gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "f66d0c3b26b113a5a3bc687ca60e548ef58d31b9632bb9749422f56c3b7b02ca",
+        "note": "Checked the raised flat bay, two white hoods, garage and right grille. The foreground car and chain link fence overlap the walk.",
+        "registration": {
+          "x": -8833.3,
+          "z": 2638.88,
+          "yaw": -2.8316099,
+          "recordedX": -8825.88,
+          "recordedZ": 2637.89,
+          "source": "b312c5b420ee9d515e3a13009453f0b6026036aa2be070b244b5b0b74f9dbf81",
+          "photoYaw": -2.8216099
+        }
+      }
+    },
+    {
+      "id": "0043708",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "b312c5b420ee9d515e3a13009453f0b6026036aa2be070b244b5b0b74f9dbf81",
+      "date": "2016-09-13",
+      "photo": "5c889651abef6eb3f9dcf9e906978e83641b4bdcc7504884f997eaf06e24f2f7",
+      "model": "a2becf0bfbbf398abb1bfcb7ca056f1d57b8e86e71a327b213808d694d8601fc",
+      "yaw": -3.3297963,
+      "note": "A brown upper wall with equal windows replaced the two-tone mint gable with a narrow balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "e27b9d64392b75486ab665af70aa08cf6fb24f3964cdfed88fa89e1406a14c82",
+        "note": "Rechecked the black base, pale gable and slim vertical bars. Foliage, a pole and a vehicle cover parts of the drive and entry.",
+        "registration": {
+          "x": -8833.3,
+          "z": 2638.88,
+          "yaw": -3.3297963,
+          "recordedX": -8825.88,
+          "recordedZ": 2637.89,
+          "source": "b312c5b420ee9d515e3a13009453f0b6026036aa2be070b244b5b0b74f9dbf81",
+          "photoYaw": -3.3197963
+        }
+      }
+    },
+    {
+      "id": "0114153",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "a994972f24e32d233b902d33d6c6927f1a02517a02672c21800a8aa5ac3c3e7b",
+      "date": "2016-09-13",
+      "photo": "b5fcd1ff06a1ef1552fd937d796eaa09b29da12e9376826230f0041302f326b6",
+      "model": "76b197a57cf6f1662f3916e5bc4626aad5a9d34feb8c873718c0b7f5d5b63990",
+      "yaw": -3.154777,
+      "note": "Brown walls and a small green entrance missed the red upper story and gridded garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "0c70e9b860c6eb86b73000b3c1caa317be34be5b06336aca419547056fd29cb7",
+        "note": "Checked the red upper band, white shutters, garage grid and staggered shrubs. The right doorway is largely hidden in foliage and shade.",
+        "registration": {
+          "x": -8833.52,
+          "z": 2649.47,
+          "yaw": -3.154777,
+          "recordedX": -8827.69,
+          "recordedZ": 2649.92,
+          "source": "a994972f24e32d233b902d33d6c6927f1a02517a02672c21800a8aa5ac3c3e7b",
+          "photoYaw": -3.028777
+        }
+      }
+    },
+    {
+      "id": "0066613",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "a994972f24e32d233b902d33d6c6927f1a02517a02672c21800a8aa5ac3c3e7b",
+      "date": "2016-09-13",
+      "photo": "f93351d294d68b486f97049df513be375b43bbdcdf295987c3301f2279efc53f",
+      "model": "01834a0e6b6800c5db7954050a715d617560ff45cfa7858683530e1c3dab8f7c",
+      "yaw": -3.6082455,
+      "note": "The previous off-white box missed the dark projecting gable and pointed canopy.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "421a4c31fd3bdecb37bea39631b8a9a0991b7d36c8526f2b1f08920a51736a0e",
+        "note": "Checked both roof triangles and the dark palette against two angles. A pickup and hedge cover the lower half of the house.",
+        "registration": {
+          "x": -8833.52,
+          "z": 2649.47,
+          "yaw": -3.6082455,
+          "recordedX": -8827.69,
+          "recordedZ": 2649.92,
+          "source": "a994972f24e32d233b902d33d6c6927f1a02517a02672c21800a8aa5ac3c3e7b",
+          "photoYaw": -3.4822455
+        }
+      }
+    },
+    {
+      "id": "0071206",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "13effaff37df4509da718095e1a7f266109ee9205e76aac94d899e3f23cdd2b3",
+      "date": "2016-09-13",
+      "photo": "e8bbe18eb54c6fc7c7aeb86886976993e65232802ecb93d221cf5c41597fb87e",
+      "model": "89943a75a983c1e0b31ed736767ddc64154ed0531b9614a6e1ba54db0fd0993e",
+      "yaw": -2.2784763,
+      "note": "The rows of dark panes and straight parapet missed the sandy balcony and hip roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "e01db2717a8772973f06b411eb8480772b0ad2b9f2ae88e7f28a8dc3ca151855",
+        "note": "Compared the visible crossed rail and garage with the oblique view down the block. The entry is near the frame edge and the parked truck hides the lower panels.",
+        "registration": {
+          "x": -8838.83,
+          "z": 2679.68,
+          "yaw": -2.2784763,
+          "recordedX": -8835.3,
+          "recordedZ": 2674.86,
+          "source": "13effaff37df4509da718095e1a7f266109ee9205e76aac94d899e3f23cdd2b3",
+          "photoYaw": -2.3124763
+        }
+      }
+    },
+    {
+      "id": "0084550",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "13effaff37df4509da718095e1a7f266109ee9205e76aac94d899e3f23cdd2b3",
+      "date": "2016-09-13",
+      "photo": "a74f243ea4df4810c501d1d2f1465634685a5dd8f313efb5de577f08344f0440",
+      "model": "5c78ef467864fa4d98c7b58dd2e4d0e3a1a2b29546858e46dc74c59b36edcedd",
+      "yaw": -2.63852,
+      "note": "The original box lacked the high chimney, white peak and outside stair rising on the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "490cd0a66fa55590e6b78da8771cc17905988e2f3cef25f3928a5360d1f330ab",
+        "note": "Checked the chimney, small vents, dark window and red steps. Bins and the raised side wall conceal parts of the garage and upper threshold.",
+        "registration": {
+          "x": -8838.83,
+          "z": 2679.68,
+          "yaw": -2.63852,
+          "recordedX": -8835.3,
+          "recordedZ": 2674.86,
+          "source": "13effaff37df4509da718095e1a7f266109ee9205e76aac94d899e3f23cdd2b3",
+          "photoYaw": -2.67252
+        }
+      }
+    },
+    {
+      "id": "0052232",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "13effaff37df4509da718095e1a7f266109ee9205e76aac94d899e3f23cdd2b3",
+      "date": "2016-09-13",
+      "photo": "2288929a93ec3029b44bbdbaa7b439c786aa82484321d91bd5fd2c237a7cedb8",
+      "model": "f971e40da750f54c6f60c40c81e910d9009aee9d6fb55ae1ca8de9bc39f95c75",
+      "yaw": -3.1685326,
+      "note": "The brown flat front had a ground door and no right flight beside the pale projected room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "f3efe816e93961d7ed80a451be27e839165af19d3ef9cedc79609209a77a4c18",
+        "note": "Compared the long gray stair, raised chimney and divided front glass against the neighboring triangular peak.",
+        "registration": {
+          "x": -8838.83,
+          "z": 2679.68,
+          "yaw": -3.1685326,
+          "recordedX": -8835.3,
+          "recordedZ": 2674.86,
+          "source": "13effaff37df4509da718095e1a7f266109ee9205e76aac94d899e3f23cdd2b3",
+          "photoYaw": -3.2025326
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "f3efe816e93961d7ed80a451be27e839165af19d3ef9cedc79609209a77a4c18",
+          "use": "Residential DAGid_118669_20261208 next to the red stair and pale gable.",
+          "roof": "Two levels with a shallow dark roof slope above a projecting bay and a tall left chimney.",
+          "doors": "Gray garage on the left and an exposed pale stair on the right up to a sheltered door.",
+          "windows": "Cool gray horizontal boards, white-trimmed three-part window and a small diamond over the garage.",
+          "access": "Reached the drive at 22.06 m and climbed 2.62 m to the landing at 24.84 m. Both returns were within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0109249",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "2309276a62b93ad8e00112a602a3f1d41e7850477fe40ceb0522cfea068dbcd3",
+      "date": "2016-09-13",
+      "photo": "84e373a074d844a2a3acc014f08b2fbf9cd4f584e663b03d230a7039d03ebe24",
+      "model": "c1d1170dedd845995ac075c4f311ad65e74ea515ce0c053ef1305c9b675c9581",
+      "yaw": -2.6073765,
+      "note": "An ocher shell with a pale garage on the left reversed the two ground openings and missed the chimney.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "2c6d3424a3458b4ba24ef9fffa9fee23aa1a3bde7c1a474547b0d9dbc87666a9",
+        "note": "Checked the small chimney, brown shutters and matching dark gridded door with the oblique view from the north.",
+        "registration": {
+          "x": -8840.29,
+          "z": 2694.55,
+          "yaw": -2.6073765,
+          "recordedX": -8837.12,
+          "recordedZ": 2691.81,
+          "source": "2309276a62b93ad8e00112a602a3f1d41e7850477fe40ceb0522cfea068dbcd3",
+          "photoYaw": -2.6513765
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "2c6d3424a3458b4ba24ef9fffa9fee23aa1a3bde7c1a474547b0d9dbc87666a9",
+          "use": "Residential DAGid_118670_20261208 next to the raised gray entrance.",
+          "roof": "Two floors with a low warm hipped roof and square blue-green chimney below a narrow flue.",
+          "doors": "Dark inset gate at left and a brown grid of panels over the right driveway.",
+          "windows": "Teal stucco, rust shutters on the narrower left pane and dark divided rectangular light over the garage.",
+          "access": "Walked up the drive at 21.95 m and reached the gate at 21.88 m. The return distances were within 5 cm."
+        }
+      }
+    },
+    {
+      "id": "0023019",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "2309276a62b93ad8e00112a602a3f1d41e7850477fe40ceb0522cfea068dbcd3",
+      "date": "2016-09-13",
+      "photo": "5be5a7a853ab456d2c70c237bf9f54895e6aa8b32396a937134a3dc65818e5b5",
+      "model": "ff0626eb7e10a82357bd6d819fd4cd36d7aea073a471dc783cba15bb4919fb18",
+      "yaw": -3.2122884,
+      "note": "Brown walls lacked the black-edged offset parapet and the dark garage frame with cream inserts.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "850b8bb8f7f8c70ba0835a83667c72116230d65d11a8b0ecb7ad9c46d3631909",
+        "note": "Compared the two flat levels and garage beside the shuttered teal house, then checked the other end of the facade from the south.",
+        "registration": {
+          "x": -8840.29,
+          "z": 2694.55,
+          "yaw": -3.2122884,
+          "recordedX": -8837.12,
+          "recordedZ": 2691.81,
+          "source": "2309276a62b93ad8e00112a602a3f1d41e7850477fe40ceb0522cfea068dbcd3",
+          "photoYaw": -3.2562884
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "850b8bb8f7f8c70ba0835a83667c72116230d65d11a8b0ecb7ad9c46d3631909",
+          "use": "Residential DAGid_118671_20261208 between the teal house and the white crossed balcony.",
+          "roof": "Two floors with a raised left flat parapet above a projecting square room and dark roof edges.",
+          "doors": "Dark recessed entry at left and cream right garage divided by heavy black horizontal and vertical bars.",
+          "windows": "Ivory horizontal boards with a narrow dark left pair and broader right glazing.",
+          "access": "Reached both openings at 21.78 and 21.82 m and walked back within 2 cm."
+        }
+      }
+    },
+    {
+      "id": "0038944",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "fa6f5b35abdfd09423c10973848fb8fcb8d30c5b3f3d7d925b5169413905ab5e",
+      "date": "2016-09-13",
+      "photo": "13c6cbf8e196313d45df9ae085f5a91d32f8f42cada96364ee975679ce137214",
+      "model": "54c477a414b1be9e0a8195a43154bb539f802e92b001ca5bf58a4d4fa52c146d",
+      "yaw": -3.1013927,
+      "note": "The brown front had no red shutters, narrow cross rail or recessed gate to the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "66b0164a05e16e65e79b87d3a7c3355e8e044c8623b6f368848a84772a2b9c5b",
+        "note": "Rechecked the rusty shutters, balcony and short chimney with the tree clear of the garage. Two parked cars cover the lower openings in the photograph.",
+        "registration": {
+          "x": -8841.42,
+          "z": 2703.27,
+          "yaw": -3.1013927,
+          "recordedX": -8837.7,
+          "recordedZ": 2701.62,
+          "source": "fa6f5b35abdfd09423c10973848fb8fcb8d30c5b3f3d7d925b5169413905ab5e",
+          "photoYaw": -3.0903927
+        }
+      }
+    },
+    {
+      "id": "0096712",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "fbda344886146eee2eb3653b9af755e1b4764c6792a8bf13d1f0866a474c7ae0",
+      "date": "2016-09-13",
+      "photo": "d681449811f55713bf22e2911030fb98badfbf56cb28e444abf8748ec759d508",
+      "model": "0f9e92b92ffaa55ddc3d26f88afd50c383516945303aabdc94a931568a7f6b30",
+      "yaw": 3.2666465,
+      "note": "The flat brown walls had no cream gable, shutters or brown-framed two-leaf door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "f70ee8339a3a006229612e18a2e1e10af31a55ce9b451337b2a157ad5e586c34",
+        "note": "Rechecked the right gable and parallel horizontal bars on the left window. The source camera required a large heading correction, leaving the match partial.",
+        "registration": {
+          "x": -8841.89,
+          "z": 2711.7,
+          "yaw": 3.2666465,
+          "recordedX": -8828.47,
+          "recordedZ": 2699.53,
+          "source": "fbda344886146eee2eb3653b9af755e1b4764c6792a8bf13d1f0866a474c7ae0",
+          "photoYaw": 2.5176465
+        }
+      }
+    },
+    {
+      "id": "0132769",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "43f6ea5a796754c9934e0f516fefb2cf5a5fdd04741a929b93917e39185df343",
+      "date": "2016-09-13",
+      "photo": "36501c385204f1ac41ec0ec13c7665b6d82c14e825f485ed4f90c843a926769c",
+      "model": "df8b1d1df15f6f7c42664d79076c3bfc894a57a97110f0b54ecf0414797cac4f",
+      "yaw": 3.6351513,
+      "note": "The flat pink apartment shell missed the pale blue walls, pink shutters and yellow garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "fed6a62dbd46b0276fa198b55802b84ef599ce700cebca74bb9e25109344113f",
+        "note": "Checked the pale roof band, louvered shutters and low box by the white door. Shrubs and parked vehicles conceal parts of the drive.",
+        "registration": {
+          "x": -8842.15,
+          "z": 2723.14,
+          "yaw": 3.6351513,
+          "recordedX": -8840.09,
+          "recordedZ": 2714.11,
+          "source": "43f6ea5a796754c9934e0f516fefb2cf5a5fdd04741a929b93917e39185df343",
+          "photoYaw": 3.4541513
+        }
+      }
+    },
+    {
+      "id": "0130252",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "04d5877ecf29b2e49739d5d9859732955f130a96f469e37d89e1d6cf243826bb",
+      "date": "2016-09-13",
+      "photo": "788f9cf5523dc735141ccdadba0c7f201cf04ffd95f38b276a40389d89abb8a4",
+      "model": "31d1242037488d0b18df41ae2e3048f357be8b8124238c3c10e874778b50a403",
+      "yaw": -2.4968777,
+      "note": "The brown facade was missing the banded stone base, ribbed upper walls and yellow garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "b483ee9fd440ecd2ee04ecb470a8af5b3ffab0af71d4aa16de1a191353184854",
+        "note": "Checked the offset parapets, short courses around both openings and white-framed upper windows against two adjacent views.",
+        "registration": {
+          "x": -8842.87,
+          "z": 2732.93,
+          "yaw": -2.4968777,
+          "recordedX": -8839.46,
+          "recordedZ": 2724.24,
+          "source": "04d5877ecf29b2e49739d5d9859732955f130a96f469e37d89e1d6cf243826bb",
+          "photoYaw": -2.6308777
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "b483ee9fd440ecd2ee04ecb470a8af5b3ffab0af71d4aa16de1a191353184854",
+          "use": "Residential DAGid_118675_20261208 immediately north of the pink gable by Moraga.",
+          "roof": "Two floors with a stepped flat roof and slightly higher right-hand projection.",
+          "doors": "Yellow left garage with dark horizontal lights and a deep dark grille at right separated by stonework.",
+          "windows": "Horizontal taupe stone below cream vertical siding and a broad divided left light next to a smaller right pair.",
+          "access": "Reached the two openings at 21.20 and 21.24 m and returned within 5 cm."
+        }
+      }
+    },
+    {
+      "id": "0131546",
+      "segment": "1980000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "04d5877ecf29b2e49739d5d9859732955f130a96f469e37d89e1d6cf243826bb",
+      "date": "2016-09-13",
+      "photo": "23550849e903cd05d8bb35967aa26e17c76cd139458c86dd2e36dfd6fdc8424f",
+      "model": "1639c97092839a3024c7e0885b04c29fbbf6c07af046e44db754d9cb61672a06",
+      "yaw": -3.1846545,
+      "note": "A square pink front had an ordinary red ground door on the left in place of the arched garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "65ee0ceefcb66e65654cc9ff19a8a43be96ce5095a5edaab44687fa94b51dabf",
+        "note": "Checked the raised right gable, short projecting brackets and dark grille. Bins and a small tree cut across the garage apron.",
+        "registration": {
+          "x": -8842.87,
+          "z": 2732.93,
+          "yaw": -3.1846545,
+          "recordedX": -8839.46,
+          "recordedZ": 2724.24,
+          "source": "04d5877ecf29b2e49739d5d9859732955f130a96f469e37d89e1d6cf243826bb",
+          "photoYaw": -3.3186545
+        }
+      }
+    },
+    {
+      "id": "0120485",
+      "segment": "8225000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "06a21dc77dd0a9daabd804246ca83b7ae4d2f452bc3a36c744b56f94ebce1504",
+      "date": "2016-09-13",
+      "photo": "b929d71a11ec18761c3ff27b678f3c28077f60beee40c07d1d9df5167f82fb65",
+      "model": "1d5539b4d5b81410310f41f009df6d4a3955df10d86cb465e8b2c1693733f051",
+      "yaw": -2.9220041,
+      "note": "The Lawton corner was a reddish apartment with a ground door facing the avenue and no green drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "36c55f6001f67a242f6d81f5261c75908b20cbdf0ec5e96920d4a2661b2aab9b",
+        "note": "Checked the clipped tree and blind niche on 44th. A second view looking down Lawton shows the side entrance and windows.",
+        "registration": {
+          "x": -8825.79,
+          "z": 2569.01,
+          "yaw": -2.9220041,
+          "recordedX": -8824.36,
+          "recordedZ": 2569.28,
+          "source": "06a21dc77dd0a9daabd804246ca83b7ae4d2f452bc3a36c744b56f94ebce1504",
+          "photoYaw": -2.8970041
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "36c55f6001f67a242f6d81f5261c75908b20cbdf0ec5e96920d4a2661b2aab9b",
+          "use": "Residential DAGid_118654_20261208 on the southwest corner of Lawton and 44th.",
+          "roof": "Two floors under a dark hip with a higher cross hip over the left garage bay.",
+          "doors": "White sectional garage with two fanlights and green apron faces 44th. A round-headed entrance opens on Lawton.",
+          "windows": "Brown stucco, broad left divided window and narrower right light above a blind niche with low hedges.",
+          "access": "Reached the garage at 25.04 m and walked from Lawton to the side entrance at 24.64 m, returning within 4 cm."
+        }
+      }
+    },
+    {
+      "id": "0138528",
+      "segment": "9370000",
+      "angle": 4,
+      "baseline": "f9bad84b22437abd5ee7dedc14aaed7e60ddbea1",
+      "source": "219cd64936a1822af3061cf6f6c61199e03d5c331c4243e7c56386982d342f1f",
+      "date": "2016-09-13",
+      "photo": "4571e60b84f7d249379bf60e1677c384722f25d9d5d76ace6064714c56f887ea",
+      "model": "3a4048048c5cb5b59998cde84babc1337e21eae79f4f4038123942f51cf41238",
+      "yaw": -3.2684734,
+      "note": "The Moraga corner showed a white apartment shell with no garage or octagonal light on the avenue.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lawton-44-west",
+        "model": "4a92e116cea7dc701b26708bf11c1035f8a6c5e46f79dd1bae863ddb83afa866",
+        "note": "Compared the shuttered and unshuttered upper windows, round inset and Moraga elevation using views from each street.",
+        "registration": {
+          "x": -8843.8,
+          "z": 2739.71,
+          "yaw": -3.2684734,
+          "recordedX": -8839.57,
+          "recordedZ": 2731.79,
+          "source": "219cd64936a1822af3061cf6f6c61199e03d5c331c4243e7c56386982d342f1f",
+          "photoYaw": -3.3504734
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "4a92e116cea7dc701b26708bf11c1035f8a6c5e46f79dd1bae863ddb83afa866",
+          "use": "Residential DAGid_118677_20261208 on the northwest corner of Moraga and 44th.",
+          "roof": "Two floors with a brown hipped roof and smaller cross hip above the right-hand projection.",
+          "doors": "Pale paneled garage on the right of the 44th front, with the separate entrance and barred windows around the Moraga side.",
+          "windows": "Pale peach walls, white shutters left of a tall three-part light, corner blocks and a small eight-sided lower pane.",
+          "access": "Walked from the avenue to 21.04 m at the garage and from Moraga to 20.74 m at the side gate, returning within 6 cm."
+        }
+      }
     }
   ]
 }
