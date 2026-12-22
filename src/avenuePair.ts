@@ -81,6 +81,14 @@ export function pairDrive(w: Wall, h: AvenueHouse, infill: number, lights: numbe
   return y
 }
 
+export function sideDoor(w: Wall, x: number, width: number, paint: number, reach: number) {
+  const y = w.b.at(...point(w, x, 0))
+  w.ledge(paint, x, y + 1.09, width, 2.18, 0.11, 0.068)
+  windowPane(w, x, y + 1.36, width - 0.16, 0.59, 2, 0.13, paint)
+  w.ledge(iron, x - width * 0.32, y + 1.09, 0.046, 0.17, 0.045, 0.16)
+  driveway(w, x, x, reach, 0xb5a89b, width + 0.07)
+}
+
 // The post line and the solid strip share a center and length. Keep the
 // open grillwork out of the roof mesh while retaining a stop at a distance.
 export function yardFence(w: Wall, parts: Part[], x: number, length: number, near: boolean,

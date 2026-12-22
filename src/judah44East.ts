@@ -3,7 +3,7 @@ import { arch, bow, iron, ivory, panel, point, railing, shell, shrub, tileEdge, 
 import { type Access } from './portalSteps'
 import { block, gate, projection } from './surveyDetails'
 import { avenueSteps, balcony, roomRoof, streetShell } from './rowHouse'
-import { meshFence, pairDrive, pairEntry, type PairHouse } from './avenuePair'
+import { meshFence, pairDrive, pairEntry, sideDoor, type PairHouse } from './avenuePair'
 import { driveway } from './forestView'
 import { recordProfile } from './surveyLevels'
 
@@ -133,14 +133,6 @@ function rearLot(b: Batch, lot: Building, parts: Part[], h: Home, near: boolean)
       fence.ledge(0x957744, u - width / 2 + j * 0.23, y + 0.95, 0.022, 2.1, 0.026, 0.061)
   }
   meshFence(panel(fence, 3.32, 5.71, 0), parts, near, 0x8e8a7b)
-}
-
-function sideDoor(w: Wall, x: number, width: number, paint: number, reach: number) {
-  const y = w.b.at(...point(w, x, 0))
-  w.ledge(paint, x, y + 1.09, width, 2.18, 0.11, 0.068)
-  windowPane(w, x, y + 1.36, width - 0.16, 0.59, 2, 0.13, paint)
-  w.ledge(iron, x - width * 0.32, y + 1.09, 0.046, 0.17, 0.045, 0.16)
-  driveway(w, x, x, reach, 0xb5a89b, width + 0.07)
 }
 
 function twins(w: Wall, parts: Part[], h: Home, near: boolean) {

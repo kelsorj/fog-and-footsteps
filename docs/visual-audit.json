@@ -376717,6 +376717,663 @@
           "photoYaw": -0.1492515
         }
       }
+    },
+    {
+      "id": "0040666",
+      "segment": "7681000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "62363ec34602c1b185c434abe1bb84c864b52fedc2aabaaf405ee4f7a704c9b7",
+      "date": "2016-09-13",
+      "photo": "2c9ef3b5f87178bb8e0cc75c6949a1ec00402f72c69886cd3d88c03d25aad592",
+      "model": "6d79583345f6b714722f6719d2cc70f74344e6f59e8047477e1995faa57a1b0b",
+      "yaw": -2.8725519,
+      "note": "A flat gray duplex faced 44th without the arched drive or the Judah shopfront.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "c92a05694269a7584bc54acdeea7ca0f4e1e796705824fcbc124b2d6e7e84aa2",
+        "note": "Compared the tan upper boxes, shallow arch and window at grade. Added the grille and retail glass around the corner using the separate 2024 Judah views. A parked car and the oblique angle limit the shop check.",
+        "registration": {
+          "x": -8784.91,
+          "z": 2156.99,
+          "yaw": -2.8725519,
+          "recordedX": -8781.46,
+          "recordedZ": 2146.57,
+          "source": "62363ec34602c1b185c434abe1bb84c864b52fedc2aabaaf405ee4f7a704c9b7",
+          "photoYaw": -2.8725519
+        }
+      }
+    },
+    {
+      "id": "0108536",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "80808cb171b1f875b83cce2af58eb4e397c00012bb975090b889ae78b4ede1a7",
+      "date": "2016-09-13",
+      "photo": "25567e7d68ad2c09aee8ca908b4b4a17ce7cbdfefde5a3110d90822d4503ce84",
+      "model": "ef7515a44808195dc9d5a42f7d6b902a751385692a8b9209a3dfc1780a3b6b5a",
+      "yaw": -2.7697168,
+      "note": "Olive rectangular windows and a blue door stood in for the tiled house by the corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "ef694ef4ac16a40bf8915807f175fd4ba69244df7e60cf7273b5879ee51b2aec",
+        "note": "Rechecked the red tile, paired railings and pale lattice over the white drive. The masonry band now stops either side of the black gate.",
+        "registration": {
+          "x": -8785.49,
+          "z": 2166.03,
+          "yaw": -2.7697168,
+          "recordedX": -8782.63,
+          "recordedZ": 2154.81,
+          "source": "80808cb171b1f875b83cce2af58eb4e397c00012bb975090b889ae78b4ede1a7",
+          "photoYaw": -2.7697168
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "ef694ef4ac16a40bf8915807f175fd4ba69244df7e60cf7273b5879ee51b2aec",
+          "use": "Residential DAGid_114467_20261208 between the Judah corner and vertical siding.",
+          "roof": "Two floors with a pitched tile strip over the wider left opening and a forward gable on the right.",
+          "doors": "White paneled garage on the left, right barred entrance and a low red brick base.",
+          "windows": "Ivory stucco and paired upper railings, the larger pale balcony above the drive and a smaller dark one above the gate.",
+          "access": "Reached the garage and gate separately and returned to within 5 cm of the two starts."
+        }
+      }
+    },
+    {
+      "id": "0121223",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "80808cb171b1f875b83cce2af58eb4e397c00012bb975090b889ae78b4ede1a7",
+      "date": "2016-09-13",
+      "photo": "fe5ebb7ec7cb434dbc08fb0b7906889248b0fcf53cef138421c6ca117b4c8c59",
+      "model": "326081f64ec4660e3e5d16b8dde9e918c8b88a5c657651374481d73d8d49f7f8",
+      "yaw": -3.4732173,
+      "note": "The red inset square and single dark door did not match the tall ribbed wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "4cdbd26c194cb01bb750754594f61cd6cf8342aa4b4d78c20706ea5a7778dea8",
+        "note": "Fitted the wood panel garage below the large upper sash and the narrow gate to the left. A tree hides the upper left corner.",
+        "registration": {
+          "x": -8785.49,
+          "z": 2166.03,
+          "yaw": -3.4732173,
+          "recordedX": -8782.63,
+          "recordedZ": 2154.81,
+          "source": "80808cb171b1f875b83cce2af58eb4e397c00012bb975090b889ae78b4ede1a7",
+          "photoYaw": -3.4732173
+        }
+      }
+    },
+    {
+      "id": "0121334",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "0577b82d01d4b5d3d1e1ed081cecf1e51e983c40db228442077ed5ca6ae15e85",
+      "date": "2016-09-13",
+      "photo": "de09047f1cd4ab20552a3e15aae55cb2be87d8031a2db9b49e2ae01be29c0a58",
+      "model": "704cbde5ea0757f12808bb43d8142bf4bed5cbe921b6c50910a497f61386217c",
+      "yaw": -3.3075138,
+      "note": "A single square pane and blue entry replaced two balconies and a garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "3cd51b25187b786ec167902331ee9d92777e412fac8d505f4ea6a3fb0cff9d0f",
+        "note": "Compared the projecting left room and both iron guards, including the circles on the larger guard. The black gate and light garage now have separate returns.",
+        "registration": {
+          "x": -8787.06,
+          "z": 2175.49,
+          "yaw": -3.3075138,
+          "recordedX": -8783.41,
+          "recordedZ": 2163.65,
+          "source": "0577b82d01d4b5d3d1e1ed081cecf1e51e983c40db228442077ed5ca6ae15e85",
+          "photoYaw": -3.3075138
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "3cd51b25187b786ec167902331ee9d92777e412fac8d505f4ea6a3fb0cff9d0f",
+          "use": "Residential DAGid_114469_20261208 immediately north of the deep red hillside stoop.",
+          "roof": "Two stories with a gray hip over the projecting left room and a second slope over the right.",
+          "doors": "Pale divided drive on the left and dark recessed arch on the right with bushes at the foot.",
+          "windows": "Gray-green walls, wide three-light left window, narrower paired right light, black balcony guards and white belt.",
+          "access": "Walked to the pale garage and arched entrance from the street and returned with 6 and 4 cm residuals respectively."
+        }
+      }
+    },
+    {
+      "id": "0060116",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "382bd789208dd854ab0f57739ab681f9e3bf078a2aa132e6e7f35f619ac6fc87",
+      "date": "2016-09-13",
+      "photo": "1df58266134c7ebc4e2497f698b7e1a28ba1191745e3b97485590819398c8fb8",
+      "model": "88630c83ac121c215dbfa79ec55b748a5e5cd0aa6f69d464ab5a2cd585069f69",
+      "yaw": -3.0600641,
+      "note": "The brown wall had a pedestrian entrance below a square window with no exposed stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "df2a9957f5960551311f0f696900349a890d0bd0c77d788c78689cd19be2f0f2",
+        "note": "Matched the red facade to the left drive, small center projection and high grille to the right. Rechecked the low brown cap and white steps.",
+        "registration": {
+          "x": -8788.29,
+          "z": 2185.11,
+          "yaw": -3.0600641,
+          "recordedX": -8785.67,
+          "recordedZ": 2194.05,
+          "source": "382bd789208dd854ab0f57739ab681f9e3bf078a2aa132e6e7f35f619ac6fc87",
+          "photoYaw": -3.0600641
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "df2a9957f5960551311f0f696900349a890d0bd0c77d788c78689cd19be2f0f2",
+          "use": "Residential DAGid_114470_20261208 between the sage balcony house and mirror-image tan stair.",
+          "roof": "Two-story flat edge with raised end blocks and a small hip over the narrow forward room.",
+          "doors": "Pale garage on the left and outside stair climbing along the right to a gated arch.",
+          "windows": "Red stucco with a wide dark framed window above the drive, a narrow center light and shrubs below.",
+          "access": "Returned from the garage within 4 cm and from the 26.30 m high landing within 1 cm."
+        }
+      }
+    },
+    {
+      "id": "0114773",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "382bd789208dd854ab0f57739ab681f9e3bf078a2aa132e6e7f35f619ac6fc87",
+      "date": "2016-09-13",
+      "photo": "98d80318420751cd98d3889d1aee1e010504582bfbbeab8686b9a4990c4f53d4",
+      "model": "e89ca32cf9abcd8001b438e4685d6dedcbfa325235573844363b454c884fe205",
+      "yaw": -3.5712028,
+      "note": "The short front door and two dark squares missed the left stair entirely.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "159965457071b41a04f5e0ca3a02cdfeb2fd4f9242d8e0501a693f9fe9db7d38",
+        "note": "Compared the tan bay, red frames and the landing beside the projecting room. Bins and shrubs obscure the lower garage and gate.",
+        "registration": {
+          "x": -8788.29,
+          "z": 2185.11,
+          "yaw": -3.5712028,
+          "recordedX": -8785.67,
+          "recordedZ": 2194.05,
+          "source": "382bd789208dd854ab0f57739ab681f9e3bf078a2aa132e6e7f35f619ac6fc87",
+          "photoYaw": -3.5712028
+        }
+      }
+    },
+    {
+      "id": "0059315",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "3d807f38b982691e971a0fd876f39f94ff772e9d14ea9810128096c07d255f28",
+      "date": "2016-09-13",
+      "photo": "d3815b5f80a1fb7c55cfd5e3549b790353f0225d5587c9f36943ac2f38302617",
+      "model": "a0edd322a788170c2417e274e38749a357ff451d6b8e1d2736e3c026aca91a2d",
+      "yaw": 2.218327,
+      "note": "The peach balcony and front rail were missing along this stretch of identical dark windows.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "ef136d313c5ae28ceedba9fec9a9aa5e8784cdc456fd2325a52cb52d43e4ad89",
+        "note": "Added the light crossed rail and bushes below the three windows. The foreshortened view still targets the adjacent house, so the opening alignment remains uncertain.",
+        "registration": {
+          "x": -8787.66,
+          "z": 2180.89,
+          "yaw": 2.218327,
+          "recordedX": -8782.31,
+          "recordedZ": 2176.89,
+          "source": "3d807f38b982691e971a0fd876f39f94ff772e9d14ea9810128096c07d255f28",
+          "photoYaw": 2.218327
+        }
+      }
+    },
+    {
+      "id": "0119446",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "34bba7df6416867d6b6ad7566b065ba90ed74854d5c5ea8fa6ae607960e15b7f",
+      "date": "2016-09-13",
+      "photo": "43d0cb0f04de60cec0910f8b39cb9cfce65d6ac572b792311f8057d051e168c1",
+      "model": "77c57fc8c40d180b147df3dda3886f3df057a5e44c421cfa169a13e47e8ab445",
+      "yaw": -2.8156776,
+      "note": "The flat tan face omitted the sea green gable and taller rear room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "65fe891c177b2d332630262000d05daf07176e852296be7ea4b633ef0dc0a484",
+        "note": "Checked the white gable light and gate beside the drive. Both trees and parked vehicles conceal parts of the house.",
+        "registration": {
+          "x": -8790.63,
+          "z": 2211.1,
+          "yaw": -2.8156776,
+          "recordedX": -8786.9,
+          "recordedZ": 2204.66,
+          "source": "34bba7df6416867d6b6ad7566b065ba90ed74854d5c5ea8fa6ae607960e15b7f",
+          "photoYaw": -2.8156776
+        }
+      }
+    },
+    {
+      "id": "0076144",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "e00d76a01d5c50eb5a6a9df4438929d3c4a88886563ddc297e9d51a63fe88a0f",
+      "date": "2016-09-13",
+      "photo": "d0ac1fafac6b1b5b53106fbb861b01e652e2e8adffa6e94b453219561d210cd0",
+      "model": "5e65653004b61f373afc4b2df8075ff0632fc6f4816093f1b53b3da09d6c234a",
+      "yaw": -2.5939731,
+      "note": "A plain square window and small entry missed the curved row of tall lights and paneled drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "f752511ddc1dfc68c1d72491b2c0f37bf9fc8fb7b30f56bde9eec397cea90af4",
+        "note": "Compared the clay-edged bow above the drive and set the stair back on the right. Its upper door is hard to see from the street.",
+        "registration": {
+          "x": -8789.79,
+          "z": 2222.85,
+          "yaw": -2.5939731,
+          "recordedX": -8788.13,
+          "recordedZ": 2215.15,
+          "source": "e00d76a01d5c50eb5a6a9df4438929d3c4a88886563ddc297e9d51a63fe88a0f",
+          "photoYaw": -2.6389731
+        }
+      }
+    },
+    {
+      "id": "0104122",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "e00d76a01d5c50eb5a6a9df4438929d3c4a88886563ddc297e9d51a63fe88a0f",
+      "date": "2016-09-13",
+      "photo": "50b512113406ba4a99a2deaa9871525f6b000b17c432a3dc1df8ff8118e550b6",
+      "model": "a17ad4b73fcf13e60fbf4907ccc18d5b37315ba08590a4bb386a3318041a2a91",
+      "yaw": -3.1276118,
+      "note": "The game placed one narrow garage under a rectangular tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "4b9fa3be18326abbaaff92ccae782391e367effa3e6ef3b454fc887e7005d289",
+        "note": "Matched two long bands of windows, a wider drive and a raised door on the left. Two cars mask the garage and a conifer covers the entry.",
+        "registration": {
+          "x": -8789.79,
+          "z": 2222.85,
+          "yaw": -3.1276118,
+          "recordedX": -8788.13,
+          "recordedZ": 2215.15,
+          "source": "e00d76a01d5c50eb5a6a9df4438929d3c4a88886563ddc297e9d51a63fe88a0f",
+          "photoYaw": -3.1726118
+        }
+      }
+    },
+    {
+      "id": "0100291",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "3e8f493cb38e5addeb68f7aa81e7e676b6db2c99531a70248ff3fbddd98eb349",
+      "date": "2016-09-13",
+      "photo": "aea4bedf23d0c294c1df36902b2f3ccd1a71742954c53f401bf11054b0c05a6c",
+      "model": "6c265b942bc21f01320bab13d68c4ccae49acc810831fd20d5f42f325767abdd",
+      "yaw": -3.0397205,
+      "note": "The white undulating parapet was a square projecting tower in the game.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "58b8b253fac7f02be4adc0656e2cc89d84eceb139d3ef0fe71b900ece8d60a27",
+        "note": "Compared the centered curve, upper row of windows and right drive with its service entrance. Foliage still masks the upper stair and part of the roof.",
+        "registration": {
+          "x": -8791.16,
+          "z": 2231.36,
+          "yaw": -3.0397205,
+          "recordedX": -8789.07,
+          "recordedZ": 2225.51,
+          "source": "3e8f493cb38e5addeb68f7aa81e7e676b6db2c99531a70248ff3fbddd98eb349",
+          "photoYaw": -3.0397205
+        }
+      }
+    },
+    {
+      "id": "0091922",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "25c3f3ca706e853cb945b4b681e01b7abd94da456d5091ce809390b0d9dc2002",
+      "date": "2016-09-13",
+      "photo": "f68016bc5dc053a18fdef0cad87af09da0217106982d1649b23aed93674732f6",
+      "model": "dd32d5f9c7c01918bc823f61ea4fc8682b09c0beb6610b1942b03cd3ad2c3b9b",
+      "yaw": -2.7771883,
+      "note": "Dark panels stood where the two round lights and red chimney belong.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "78ab73b5ba81db871686824ab96d3206dab44f082755f9f3f90d4c783478de87",
+        "note": "Rechecked both portholes and the red upper box. A street tree and car prevent a full check of the lower level.",
+        "registration": {
+          "x": -8792.58,
+          "z": 2242.12,
+          "yaw": -2.7771883,
+          "recordedX": -8790.08,
+          "recordedZ": 2235.84,
+          "source": "25c3f3ca706e853cb945b4b681e01b7abd94da456d5091ce809390b0d9dc2002",
+          "photoYaw": -2.7771883
+        }
+      }
+    },
+    {
+      "id": "0110019",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "5d3ddb27b932b243a20bcaa57680bf090e8040ab1da76732f21807f3a4d37500",
+      "date": "2016-09-13",
+      "photo": "85f50ec93d87bc242f77cb4e51e17419c70b09c0cd991c42777a81140b81866e",
+      "model": "a37601b520eab03652b415c1389cc9a4683b905fac54d4d26690f97f81280e79",
+      "yaw": -2.7640312,
+      "note": "Repeated dark rectangular windows missed the rounded silver bay and the flight alongside it.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "b1910774f396087c9c98e691c9b3c3e9639fa30e64f265b3019cec922d3a31e6",
+        "note": "Rechecked the five openings, reliefs above them, gray garage and set-back stair. Shifted the ground wall behind the projection so the walker can reach the grille.",
+        "registration": {
+          "x": -8794.84,
+          "z": 2250.55,
+          "yaw": -2.7640312,
+          "recordedX": -8792.43,
+          "recordedZ": 2256.59,
+          "source": "5d3ddb27b932b243a20bcaa57680bf090e8040ab1da76732f21807f3a4d37500",
+          "photoYaw": -2.6370312
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "b1910774f396087c9c98e691c9b3c3e9639fa30e64f265b3019cec922d3a31e6",
+          "use": "Residential DAGid_114478_20261208 beside the shuttered brown house.",
+          "roof": "Two stories with short end posts flanking a curved red tile cap over the bow.",
+          "doors": "Narrow raised entrance on the left with outside steps beside the darker sectional drive under the bow.",
+          "windows": "Silver exterior and five narrow white-framed vertical lights below small applied ornaments.",
+          "access": "Climbed to 26.18 m and walked back within 4 cm of the start. The drive return differed by 2 cm."
+        }
+      }
+    },
+    {
+      "id": "0059754",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "5d3ddb27b932b243a20bcaa57680bf090e8040ab1da76732f21807f3a4d37500",
+      "date": "2016-09-13",
+      "photo": "021b5bd9add0010bd49d5c5e160cdfc88057e377c68f8894581e4f6cd9a6649e",
+      "model": "22e0fe52d0d7b44f6f7739216cfe0c2ef5fbfff6de3180afb556dbfec6fb1a3d",
+      "yaw": -3.2815985,
+      "note": "The brown house had three upper openings and a blue garage without the distinctive grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "c6270a26cd1cb5ced380fb467fba6c2ac8ae78c93d73d2c597d96e16d9fc1bf5",
+        "note": "Rechecked the roof slopes, white shutters and dark arched opening with square lattice beside the drive.",
+        "registration": {
+          "x": -8794.84,
+          "z": 2250.55,
+          "yaw": -3.2815985,
+          "recordedX": -8792.43,
+          "recordedZ": 2256.59,
+          "source": "5d3ddb27b932b243a20bcaa57680bf090e8040ab1da76732f21807f3a4d37500",
+          "photoYaw": -3.1545985
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "c6270a26cd1cb5ced380fb467fba6c2ac8ae78c93d73d2c597d96e16d9fc1bf5",
+          "use": "Residential DAGid_114479_20261208 between the broad gallery and silver bow.",
+          "roof": "Two floors under intersecting shallow brown pitched roofs with a forward hip over the left room.",
+          "doors": "Brown paneled garage on the left and patterned metal gate on the right beside the planting strip.",
+          "windows": "Dusty rose finish with a dark wide left window and paired white shutters at the right window.",
+          "access": "Both approaches reached the wall and both walks back ended within 1 cm of the start."
+        }
+      }
+    },
+    {
+      "id": "0094812",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "5d3ddb27b932b243a20bcaa57680bf090e8040ab1da76732f21807f3a4d37500",
+      "date": "2016-09-13",
+      "photo": "75f9ef21d3717caae745dd0cb561d966261493320fe7fbd8b874d4edaab489f0",
+      "model": "67a92a6177b699ba12bd2f72d4d9cf836e51f2bb802baefc9b5867ec74dd386a",
+      "yaw": -3.7228744,
+      "note": "A tree and flat tan wall occupied the view of the broad gray second floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "1ab82779e3ae14d94d0fa99d35cde8c52af3e68988d72d13bdbd1422fcfc7eea",
+        "note": "Checked the black continuous balcony and glazed bays. The vehicle conceals too much of the lower level to confirm both doors.",
+        "registration": {
+          "x": -8794.84,
+          "z": 2250.55,
+          "yaw": -3.7228744,
+          "recordedX": -8792.43,
+          "recordedZ": 2256.59,
+          "source": "5d3ddb27b932b243a20bcaa57680bf090e8040ab1da76732f21807f3a4d37500",
+          "photoYaw": -3.5958744
+        }
+      }
+    },
+    {
+      "id": "0021285",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "e1895d3328db61bb1275195e19dd74826fbe9d8077a05d38b8b650714842360f",
+      "date": "2016-09-13",
+      "photo": "1fab78ad82843f353d180eab1e4d9ba81360097b1025c5b2b18ec78883450595",
+      "model": "9b96a3f83dc0e828ad03b7e3d99b3c7216e4cc6110cd7f2f07351d0915ea1f43",
+      "yaw": -2.7798093,
+      "note": "A ground-floor window replaced the adjacent pair of garage doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "4fa3af37a1e8ef631deb1df4f488fbf2f35784a903a90292f4a9de2a09b47019",
+        "note": "Added separate drives and patterned piers under a long bank of white-framed glass. The cars hide most of the second door and part of the entry.",
+        "registration": {
+          "x": -8796.18,
+          "z": 2274.1,
+          "yaw": -2.7798093,
+          "recordedX": -8793.48,
+          "recordedZ": 2266.94,
+          "source": "e1895d3328db61bb1275195e19dd74826fbe9d8077a05d38b8b650714842360f",
+          "photoYaw": -2.7358093
+        }
+      }
+    },
+    {
+      "id": "0026476",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "e1895d3328db61bb1275195e19dd74826fbe9d8077a05d38b8b650714842360f",
+      "date": "2016-09-13",
+      "photo": "dfb3a18ceb519b1646de9c7b7a4eea06ee4377944132216840cd778e0801d5f4",
+      "model": "7d8ffac28c31c5903d5949c8a4b7fa05affa780ac5759e48b4a1012d19892898",
+      "yaw": -3.4962384,
+      "note": "The flat pale block lacked the dark gabled room and outside stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "fe720b3ba6775cb4cbf79718802a15d8af74df4cbf9f0dd591e982bd208b5fe3",
+        "note": "Compared the shingle finish, upper gable and recessed stair. Parked cars cover the lower part of the steps and garage.",
+        "registration": {
+          "x": -8796.18,
+          "z": 2274.1,
+          "yaw": -3.4962384,
+          "recordedX": -8793.48,
+          "recordedZ": 2266.94,
+          "source": "e1895d3328db61bb1275195e19dd74826fbe9d8077a05d38b8b650714842360f",
+          "photoYaw": -3.4522384
+        }
+      }
+    },
+    {
+      "id": "0105704",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "b69640f11c9ed915ce6218f2204f7b539234712a6c12c9d87b86c508bab0cbb9",
+      "date": "2016-09-13",
+      "photo": "4e8b91bd37ec975313f41e68dc452796bfb26b5b4d5ec8188b67229ba4f16e18",
+      "model": "f1fe2c4d2aba65f43706ae675b95360fe1d1d4f3c05c6e31910e3cda369f3911",
+      "yaw": -2.8812237,
+      "note": "A bare apartment frontage and several unsubstantiated ground doors showed through an empty garden.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "6784c097ca23cc945f4ef59866271a9932aab56dd648f3c7deac399c0753fe6d",
+        "note": "Set the upper wall back behind the trees, hedge and fence. Tested the garden gate only. The house entry is hidden.",
+        "registration": {
+          "x": -8799.88,
+          "z": 2296.31,
+          "yaw": -2.8812237,
+          "recordedX": -8792.06,
+          "recordedZ": 2290.34,
+          "source": "b69640f11c9ed915ce6218f2204f7b539234712a6c12c9d87b86c508bab0cbb9",
+          "photoYaw": -2.8812237
+        }
+      }
+    },
+    {
+      "id": "0126447",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "55667998ae304814c76abc9541ba59f467eb0740fcd730f323d27faea66fd1b8",
+      "date": "2016-09-13",
+      "photo": "4a9fd3e1809a2c49732176e618128b599894bce6fe658f931aa596fb980ebc25",
+      "model": "122ed17aff6196e8957fa8206bbac71c1e7c66f5d54af00992b15050cd29fa4f",
+      "yaw": -2.9489714,
+      "note": "The plain gray wall had no way up to the raised door and no driveway fence.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "e5316720c78d36d1b1a7c3a5573416fbb2faf44b135a0a30527803d0dd9b6851",
+        "note": "Compared the two opposing flights, full turn landing and cream parapet beside the right garage. The walker can climb and descend both flights. A van masks part of the landing and the doorway faces away.",
+        "registration": {
+          "x": -8800.08,
+          "z": 2308.16,
+          "yaw": -2.9489714,
+          "recordedX": -8793.39,
+          "recordedZ": 2300.65,
+          "source": "55667998ae304814c76abc9541ba59f467eb0740fcd730f323d27faea66fd1b8",
+          "photoYaw": -2.9489714
+        }
+      }
+    },
+    {
+      "id": "0095879",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "dbd50c864dc57ed07b23d4cc2a4859f7077824843abd4ef1b785b8ab399796ea",
+      "date": "2016-09-13",
+      "photo": "8013e00304164f9e3985b77f5c4b555064cdd09456edf60e3c4c01cf47a7adbd",
+      "model": "b3d4064acee928e2d81f40a0ae5953a1e67bcea22f7e0ae55da7aad069be8e38",
+      "yaw": -2.8133974,
+      "note": "A flat two-level block missed the full upper story and three projecting window groups.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "94f647eacace9eaf16b5cb1914500656cbb77fdc27caa0f0d9d76b901bfbf328",
+        "note": "Rechecked the green clapboards, two top rooms and brick first steps below the raised green entrance.",
+        "registration": {
+          "x": -8799.95,
+          "z": 2317.85,
+          "yaw": -2.8133974,
+          "recordedX": -8795.15,
+          "recordedZ": 2309.15,
+          "source": "dbd50c864dc57ed07b23d4cc2a4859f7077824843abd4ef1b785b8ab399796ea",
+          "photoYaw": -2.8293974
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "94f647eacace9eaf16b5cb1914500656cbb77fdc27caa0f0d9d76b901bfbf328",
+          "use": "Residential DAGid_114485_20261208 between the loggia and tan switchback house.",
+          "roof": "Three floors beneath a broad low overhanging hip with separate projections at both top corners.",
+          "doors": "Green left garage below a middle bay and right raised entrance reached by a straight stair with four red lower treads.",
+          "windows": "Deep green horizontal siding, two white-edged paired upper windows and a wider three-light pane above the drive.",
+          "access": "Reached the garage and walked up to 26.23 m at the green door. Both returns were within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0096389",
+      "segment": "1978000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "dbd50c864dc57ed07b23d4cc2a4859f7077824843abd4ef1b785b8ab399796ea",
+      "date": "2016-09-13",
+      "photo": "b42e49c117fd279c08c83b492e3387bdcaf1c38004bee5173ac0cbd1185c596a",
+      "model": "657a8bd6e751f65301b81d28184d1c212d9685c35a59fa24f54257256d54261d",
+      "yaw": -3.3550659,
+      "note": "The square brown tower lacked the upper gallery and arched entrance below it.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "40ba0dd97338d8b37c87a7f8b70bb2fd1600ff18c10e0435bc223b4667f595cf",
+        "note": "Checked the open balcony and the gable against the adjacent tall green house. The rounded gate now spans the space under the balcony.",
+        "registration": {
+          "x": -8799.95,
+          "z": 2317.85,
+          "yaw": -3.3550659,
+          "recordedX": -8795.15,
+          "recordedZ": 2309.15,
+          "source": "dbd50c864dc57ed07b23d4cc2a4859f7077824843abd4ef1b785b8ab399796ea",
+          "photoYaw": -3.3710659
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "40ba0dd97338d8b37c87a7f8b70bb2fd1600ff18c10e0435bc223b4667f595cf",
+          "use": "Residential DAGid_114486_20261208 immediately north of the red pickets on Kirkham.",
+          "roof": "Two levels with a red tile slope over the left gallery and a projecting gable on the right.",
+          "doors": "Wide dark arched gate on the left, paneled drive on the right with a low wire fence along the edge.",
+          "windows": "Cream finish, narrow balcony posts, three tall lights under the right gable and clay trim.",
+          "access": "Reached the arch and right garage from separate starts. Returns differed by 4 cm or less."
+        }
+      }
+    },
+    {
+      "id": "0101486",
+      "segment": "7884000",
+      "angle": 4,
+      "baseline": "d21fcdfb0d4b8870cfcc3b01942213c1a57ae739",
+      "source": "5e1c7269f5f82a238df60788c0729b41110c77c2060f922c44d582b891a01827",
+      "date": "2016-09-13",
+      "photo": "d197974045df8b20e0d16b727d366552d5d6ea4fbd1ffe629c4bf7582b728828",
+      "model": "60bb3a4983c8833acba0bd584581141a374c84d6f12b475726cbc2ff13d60f75",
+      "yaw": -3.2840582,
+      "note": "The green corner building had no fence and no side entrance toward Kirkham.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "judah-44-west",
+        "model": "dcf811b913cfa364ece1e6fc06ca4cb83921e5e6c2adc3ae8eeb8ae444c7a056",
+        "note": "Rechecked the curved dark trim, black drive and red corner pickets. The street tree masks the approach to the side door.",
+        "registration": {
+          "x": -8801.1,
+          "z": 2326.81,
+          "yaw": -3.2840582,
+          "recordedX": -8797.93,
+          "recordedZ": 2320.51,
+          "source": "5e1c7269f5f82a238df60788c0729b41110c77c2060f922c44d582b891a01827",
+          "photoYaw": -3.0530582
+        }
+      }
     }
   ]
 }
