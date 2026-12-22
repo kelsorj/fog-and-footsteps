@@ -4903,3 +4903,20 @@ test('44th below Wawona has two narrow side flights and two hotel driveways that
     }
   }
 })
+
+const sloat45 = new Map([
+  ['0002560', [1.31, 3.73, 6.15, 33.07, 35.49, 37.91].map(x => [2, x, -1.26])],
+  ['0026718', [[7, 4.95], [7, 13.72], [7, 3.09, 0.89, null, null, 0.51], [7, 6.32, 0.89, null, null, 0.51],
+    [7, 10.04, 0.89, null, null, 0.51], [[[-9133.2, 4876.72], [-9128.536, 4876.788]], 3.63]]],
+])
+
+test('45th below Wawona preserves both hall entrances and the shop doors between planters', t =>
+  check(t, sloat45, 'wawona45', 'wawona45', '-37_19'))
+
+test('45th below Wawona replaces the three paired café tree records only', async t => {
+  const { server } = await setup(t)
+  const { sloatCafeTrees } = await server.ssrLoadModule('/src/wawona45.ts')
+  const points = read('-37_19').t
+  assert.deepEqual(sloatCafeTrees(points), points.filter(([x, z]) =>
+    !['-9138.2,4880.1', '-9138.7,4880.1', '-9142.8,4879.2', '-9143.3,4879.3', '-9147.1,4878.3', '-9147.7,4878.2'].includes([x, z].join())))
+})

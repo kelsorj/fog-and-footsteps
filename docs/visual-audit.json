@@ -393754,6 +393754,68 @@
           "photoYaw": -1.2793018
         }
       }
+    },
+    {
+      "id": "0002560",
+      "segment": "2013000",
+      "angle": 4,
+      "baseline": "27908e908d3cb9a7b814c433faf820977fde51ad",
+      "source": "46013682e74737f65846e382a8696e78b945092452d4cec35c19071b40773ee4",
+      "date": "2016-09-13",
+      "photo": "a9326784ec5421dd87dc1042c9aec0eba8b6bc83c66e81cbfc9c157250a6c706",
+      "model": "f0ef80d85b862034e1c05d85ed9ebe41cc6bb22971eedade99a5ec5d7821a9ed",
+      "yaw": -1.2346288,
+      "note": "Regular three-story window grid above an uninterrupted commercial glass strip, without a steep roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "wawona-45",
+        "model": "78f28b2bacbb833460268a0220d51e0f5699c9b16111791dd71433241d358c8c",
+        "note": "Rechecked from Sloat and around both ends of 45th. Compared the Wawona entry separately against July 2016 and December 2019 views and the southern piers against a second September view.",
+        "registration": {
+          "x": -9162.83,
+          "z": 4894.51,
+          "yaw": -1.2346288,
+          "recordedX": -9161.57,
+          "recordedZ": 4893.39,
+          "source": "46013682e74737f65846e382a8696e78b945092452d4cec35c19071b40773ee4",
+          "photoYaw": -1.2206288
+        },
+        "verification": {
+          "inspected": "2026-12-21",
+          "render": "78f28b2bacbb833460268a0220d51e0f5699c9b16111791dd71433241d358c8c",
+          "use": "Institutional DAGid_137394_20261208 with Irish Cultural Center lettering at both ends of the hall.",
+          "roof": "Two wall levels below a tall wrapping mansard with small gabled dormers, chimney stacks and a low central ridge.",
+          "doors": "Groups of deeply sheltered dark doors at opposite ends of the stone base separated by full-height piers.",
+          "windows": "Solid olive upper wall and shield groups over the entrances. Small divided lights under the pointed dormer caps replace the regular rows.",
+          "access": "Walked three openings at each end of the hall. Northern stops were at 13.18–13.19 m and southern at 13.04–13.06 m, all returns within 6 cm."
+        }
+      }
+    },
+    {
+      "id": "0026718",
+      "segment": "2013000",
+      "angle": 4,
+      "baseline": "27908e908d3cb9a7b814c433faf820977fde51ad",
+      "source": "6cb95fd92f58dfa51e83b6433c29c4a0223a0db56540129e9307c32882992f72",
+      "date": "2026-10-08",
+      "photo": "747e7d3e7b2b288fa13879e07996055c900bd4fb4828869067b1dbd5f09656b3",
+      "model": "02b510f6292e8aa5cb592c15f76adbcd31693cd09f08627df531bea4456dc249",
+      "yaw": -1.680222,
+      "note": "Residential openings, duplicated broad canopy trees and a continuous low roof in front of the hall.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "wawona-45",
+        "model": "92dec715b410506b7db65bd738f9c7840f55b7fdf3743ebeedd63f7ae2ab1682",
+        "note": "Rechecked separate blue café and high white pizzeria fronts and the angled glazed counter. Walked the two café doors and white side door and stopped at each tub. Cars hide the lower frontage and the local land-use match is missing.",
+        "registration": {
+          "x": -9135.52,
+          "z": 4890.79,
+          "yaw": -1.680222,
+          "recordedX": -9134.77,
+          "recordedZ": 4888.98,
+          "source": "6cb95fd92f58dfa51e83b6433c29c4a0223a0db56540129e9307c32882992f72"
+        }
+      }
     }
   ]
 }

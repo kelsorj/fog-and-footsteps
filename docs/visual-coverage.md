@@ -1,6 +1,6 @@
 # Street verification by neighborhood
 
-**1,074 of 176,347 buildings (0.61%)** have passed all five street checks. **175,273** still need verification.
+**1,075 of 176,347 buildings (0.61%)** have passed all five street checks. **175,272** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
@@ -10,7 +10,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 1,074 | 0.61% | 175,273 | 14,025 | 1,687 | 159,561 | 0 |
+| Citywide | 176,347 | 1,075 | 0.61% | 175,272 | 14,024 | 1,688 | 159,560 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 0 | 0.00% | 7,050 | 32 | 3 | 7,015 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
@@ -46,7 +46,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Russian Hill | 2,433 | 0 | 0.00% | 2,433 | 14 | 1 | 2,418 | 0 |
 | Seacliff | 1,013 | 0 | 0.00% | 1,013 | 28 | 3 | 982 | 0 |
 | South of Market | 1,907 | 0 | 0.00% | 1,907 | 27 | 4 | 1,876 | 0 |
-| Sunset/Parkside | 24,602 | 982 | 3.99% | 23,620 | 7,681 | 797 | 15,142 | 0 |
+| Sunset/Parkside | 24,602 | 983 | 4.00% | 23,619 | 7,680 | 798 | 15,141 | 0 |
 | Tenderloin | 796 | 0 | 0.00% | 796 | 8 | 0 | 788 | 0 |
 | Treasure Island | 641 | 0 | 0.00% | 641 | 3 | 1 | 637 | 0 |
 | Twin Peaks | 1,827 | 0 | 0.00% | 1,827 | 33 | 1 | 1,793 | 0 |
@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 5,948 that also have [street comparisons](visual-audit.json). Follow-up checks cover 6,108 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 5,949 that also have [street comparisons](visual-audit.json). Follow-up checks cover 6,110 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 

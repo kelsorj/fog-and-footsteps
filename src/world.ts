@@ -207,6 +207,7 @@ import { santiago44East, santiago44EastSite } from './santiago44East'
 import { ulloa44East, ulloa44EastSite } from './ulloa44East'
 import { vicente44West, vicente44WestSite } from './vicente44West'
 import { ulloa44West, ulloa44WestSite } from './ulloa44West'
+import { sloatCafeTrees, wawona45, wawona45Site } from './wawona45'
 import { wawona44, wawona44Site } from './wawona44'
 import { vicente44East, vicente44EastSite } from './vicente44East'
 import { taraval44West, taraval44WestSite } from './taraval44West'
@@ -874,6 +875,7 @@ function architecture(
         (ulloa44EastSite(id) ? ulloa44East(batch, item, near) : undefined) ??
         (vicente44WestSite(id) ? vicente44West(batch, item, near) : undefined) ??
         (ulloa44WestSite(id) ? ulloa44West(batch, item, near) : undefined) ??
+        (wawona45Site(id) ? wawona45(batch, item, near, entry) : undefined) ??
         (wawona44Site(id) ? wawona44(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (vicente44EastSite(id) ? vicente44East(batch, item, near,
@@ -1729,6 +1731,7 @@ export class CityWorld {
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
+              : key === '-37_19' ? sloatCafeTrees(trees)
               // Match the planted edges of the driveways on east 44th.
               : key === '-36_7' ? trees.map(([x, z]): Point =>
                 x === -8756.1 && z === 1983 ? [-8751.76, 1983.98] : [x, z])
