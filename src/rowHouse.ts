@@ -81,7 +81,7 @@ export type AvenueHouse = Front & {
 
 // Span the surveyed front corners, skipping footprint vertices belonging to
 // upper projections. Keep the rear polygon and cut recessed entries to grade.
-export function streetShell(b: Batch, lot: Building, parts: Part[], h: AvenueHouse & { end?: number; width: number },
+export function streetShell(b: Batch, lot: Building, parts: Part[], h: Pick<Front, 'edge' | 'paint' | 'eave' | 'door' | 'recess'> & { end?: number; width: number },
   inset = h.recess) {
   const p = lot.p
   const end = h.end ?? (h.edge + 1) % p.length
@@ -119,7 +119,7 @@ export function balcony(w: Wall, span: number, y: number, color: number, cross: 
 
 // Distance from the door back to the garage plane is zero on a front
 // stoop. The recessed side flights have a cheek only on the outer edge.
-export function avenueSteps(w: Wall, h: AvenueHouse, y: number, run: number, setback: number, near: boolean, access?: Access, outer = -1, tread?: number, walk = 0xb6aba2) {
+export function avenueSteps(w: Wall, h: Pick<AvenueHouse, 'door' | 'paint' | 'width' | 'reach'>, y: number, run: number, setback: number, near: boolean, access?: Access, outer = -1, tread?: number, walk = 0xb6aba2) {
   const u = h.door, span = h.width ?? 1.36
   const front = setback === 0
   stoop(w, u, span, y, run, near, access, tread ?? (front ? 0xb5897f : 0x923c37))
@@ -191,7 +191,7 @@ export function gambrel(w: Wall, parts: Part[], h: Pick<Front, 'eave' | 'peak' |
 
 // The raised doors line up over the drives. The player turns from the
 // sidewalk onto a transverse stair, then turns back toward the landing.
-export function transverseFlight(w: Wall, h: AvenueHouse, parts: Part[], y: number, start: number, end: number, offset: number, brick: boolean, near: boolean, access?: Access, upperFloor?: number) {
+export function transverseFlight(w: Wall, h: Pick<Front, 'door' | 'paint' | 'width' | 'recess'>, parts: Part[], y: number, start: number, end: number, offset: number, brick: boolean, near: boolean, access?: Access, upperFloor?: number) {
   const sign = start > h.door ? 1 : -1, outside = h.door - sign * 0.74
   const center = (end + outside) / 2, width = Math.abs(end - outside)
   const run = Math.abs(end - start), depth = offset + 1.54

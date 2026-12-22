@@ -4425,3 +4425,50 @@ const eastRivera44 = new Map([
 
 test('East 44th below Rivera keeps the ten elevated entries, fourteen gates and drives open', t =>
   check(t, eastRivera44, 'rivera44East', 'rivera44East', ['-36_15']))
+const westRivera44 = new Map([
+  ['0098784', [[8, 4.8, -2.14, null, 1], [8, 0.98, -0.91, 22.18, 1, 0.65, 4.21]]],
+  ['0097275', [[5, 3.08, 0, null, 0], [5, 6.85, -0.87, 22.39, 0, 0.65, 4.21]]],
+  ['0126069', [[0, 4.8], [0, 0.96, -1.11, 23.16, null, 0.65, 4.21]]],
+  ['0127738', [[7, 4.74, 0, null, 0], [7, 2.19, 0, null, 0], [7, 0.91, -1.04, 23.43, 0, 0.65, 4.21]]],
+  ['0133489', [[6, 5.98, 0, null, 9], [6, 0.99, -0.73, 21.13, 9, 0.65, 1.24]]],
+  ['0110479', [[6, 6.04, 0, null, 9], [6, 1.32, -0.81, 21.46, 9, 0.65, 1.24]]],
+  ['0113102', [[4, 1.72], [4, 6.24, -0.49, 21.36, null, 0.65, 1.24]]],
+  ['0117432', [[4, 1.67, -2.14, null, 7], [4, 5.43, -0.41, 21.22, 7, 0.65, 1.24]]],
+  ['0113292', [[4, 1.78], [4, 5.42, -0.72, 21.27, null, 0.65, 1.24]]],
+  ['0095623', [[10, 1.68, 0, null, 13], [10, 5.48, -0.49, 21.53, 13, 0.65, 1.24]]],
+  ['0086605', [[7, 5.88], [7, 1.04, -0.51]]],
+  ['0105056', [[4, 5.92], [4, 1.01, -0.48]]],
+  ['0132230', [[6, 5.91], [6, 0.94, -0.63]]],
+  ['0103663', [[8, 5.98], [8, 1.01, -0.51]]],
+  ['0148517', [[0, 1.83], [0, 5.68, -0.35]]],
+  ['0133270', [[6, 2.03, 0, null, 9], [6, 6.59, -0.48, null, 9], [6, 5.19, -0.48, null, 9]]],
+  ['0152662', [[4, 1.91], [4, 6.59, -0.45], [4, 5.26, -0.45]]],
+  ['0007155', [[[[-8974.62, 3949.81], [-8971.6, 3921.38]], 1.25, 0.06], [[[-8974.62, 3949.81], [-8971.6, 3921.38]], 14, 0.06], [[[-8974.62, 3949.81], [-8971.6, 3921.38]], 27, 0.06]]],
+  ['0096932', [[5, 4.02]]],
+  ['0118641', [[3, 1.81], [4, 6.34, -1.41, 24.96, 5, 0.65, 3.91]]],
+])
+
+test('West 44th below Rivera keeps the front flights, two open garages and the paired gates accessible', t =>
+  check(t, westRivera44, 'rivera44West', 'rivera44West', ['-36_15']))
+
+test('West 44th below Rivera allows round trips on all twelve stairs including the corner turn', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8973, 3892, 218)
+  const { rivera44West } = await server.ssrLoadModule('/src/rivera44West.ts')
+  const b = new Batch(terrain, {})
+  const lots = read('-36_15').b.filter(lot => westRivera44.has(lot.id))
+  for (const lot of lots) {
+    for (const part of rivera44West(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    if (id === '0096932') {
+      const side = new Wall(b, ...p[0], ...p[1])
+      roundTrip(point, walker, side, [[0.02, 5.31], [0.02, 0.78], [5.22, 0.78, 21.98], [5.22, 0.43, 21.98]])
+    }
+    for (const [edge, u, depth, floor, end] of westRivera44.get(id)) {
+      if (!floor) continue
+      const w = new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      roundTrip(point, walker, w, [[u, 7.86], [u, depth + 0.49, floor]])
+    }
+  }
+})

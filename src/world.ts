@@ -201,6 +201,7 @@ import { moraga44West, moraga44WestSite } from './moraga44West'
 import { noriega44West, noriega44WestSite, ortega44CornerHomes } from './noriega44West'
 import { noriega44East, noriega44EastSite } from './noriega44East'
 import { ortega44East, ortega44EastSite } from './ortega44East'
+import { rivera44West, rivera44WestSite } from './rivera44West'
 import { rivera44East, rivera44EastSite } from './rivera44East'
 import { quintara44West, quintara44WestSite } from './quintara44West'
 import { quintara44East, quintara44EastSite } from './quintara44East'
@@ -855,6 +856,8 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (noriega44EastSite(id) ? noriega44East(batch, item, near) : undefined) ??
         (ortega44EastSite(id) ? ortega44East(batch, item, near) : undefined) ??
+        (rivera44WestSite(id) ? rivera44West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (rivera44EastSite(id) ? rivera44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (quintara44WestSite(id) ? quintara44West(batch, item, near,
@@ -2241,6 +2244,10 @@ export class CityWorld {
       }
       if (key === '-36_15') {
         limits.set('-8954.7,3766.6', 0.28)
+        limits.set('-8958.6,3804.4', 0.29)
+        limits.set('-8970.3,3863.8', 0.31)
+        limits.set('-8968.3,3889.7', 0.35)
+        limits.set('-8969.4,3904.4', 0.39)
         // Young trees by the Rivera gates and the Santiago stair.
         limits.set('-8948.44,3819.99', 0.51)
         limits.set('-8956.52,3942.41', 0.29)
