@@ -202,6 +202,7 @@ import { noriega44West, noriega44WestSite, ortega44CornerHomes } from './noriega
 import { noriega44East, noriega44EastSite } from './noriega44East'
 import { ortega44East, ortega44EastSite } from './ortega44East'
 import { rivera44West, rivera44WestSite } from './rivera44West'
+import { santiago44East, santiago44EastSite } from './santiago44East'
 import { rivera44East, rivera44EastSite } from './rivera44East'
 import { quintara44West, quintara44WestSite } from './quintara44West'
 import { quintara44East, quintara44EastSite } from './quintara44East'
@@ -857,6 +858,8 @@ function architecture(
         (noriega44EastSite(id) ? noriega44East(batch, item, near) : undefined) ??
         (ortega44EastSite(id) ? ortega44East(batch, item, near) : undefined) ??
         (rivera44WestSite(id) ? rivera44West(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (santiago44EastSite(id) ? santiago44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (rivera44EastSite(id) ? rivera44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -2252,6 +2255,10 @@ export class CityWorld {
         limits.set('-8948.44,3819.99', 0.51)
         limits.set('-8956.52,3942.41', 0.29)
         limits.set('-8961.93,3974.4', 0.38)
+      }
+      if (key === '-36_16') {
+        // A young curb tree in front of the orange garage on 44th.
+        limits.set('-8973.8,4093.6', 0.28)
       }
       // Both crowns stop below the upper windows beside the Vicente stair galleries.
       if (key === '-36_18') {
