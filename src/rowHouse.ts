@@ -243,12 +243,12 @@ export function transverseFlight(w: Wall, h: AvenueHouse, parts: Part[], y: numb
 // The first flight climbs away from the sidewalk. The second runs
 // parallel to the facade. Reverse its normal for a left-hand approach.
 export function turningSteps(w: Wall, h: AvenueHouse, parts: Part[], y: number, fromRight: boolean,
-  color: number, near: boolean, access?: Access, barred = false, depth = 1.84) {
+  color: number, near: boolean, access?: Access, barred = false, depth = 1.84, upperRise = 1.13, radius = 0.67) {
   const { door, paint, eave } = h
   const sign = fromRight ? 1 : -1
-  const turn = fromRight ? w.len - 0.77 : 0.77, lower = y - 1.13
+  const turn = fromRight ? w.len - 0.77 : 0.77, lower = y - upperRise
   const bottom = w.b.at(...point(w, turn, depth + 2.08))
-  const radius = 0.67, run = Math.abs(turn - door) - radius * 2
+  const run = Math.abs(turn - door) - radius * 2
   for (const [x, level] of [[door, y], [turn, lower]]) {
     block(w, parts, x, radius * 2, depth, depth, bottom - 0.6, level, paint)
     if (access) access.colliders.push(access.walker.box(...w.pt(x, level - 0.1, depth / 2), radius * 2, 0.2, depth, w.yaw))

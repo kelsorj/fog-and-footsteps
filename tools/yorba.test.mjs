@@ -3815,3 +3815,68 @@ test('West 44th below Judah reaches nine straight stairs and the turning flight 
     }
   }
 })
+const eastKirkham44 = new Map([
+  ['0108144', [[[[-8790.3, 2359.01], [-8791.1, 2366.32]], 2.04]]],
+  ['0079651', [[[[-8791.1, 2366.32], [-8791.88, 2373.96]], 5.46]]],
+  ['0072371', [[[[-8791.88, 2373.96], [-8792.67, 2381.44]], 2.02]]],
+  ['0065569', [[[[-8792.67, 2381.44], [-8793.39, 2389.12]], 5.52]]],
+  ['0079517', [[[[-8793.39, 2389.12], [-8794.24, 2396.32]], 5.55]]],
+  ['0050745', [[9, 3.61, 0, null, 2], [9, 6.81, -4.76, 27.6, 2, 0.65, 3.93]]],
+  ['0039604', [[7, 3.93, 0, null, 9], [7, 6.31, -4.82, 27.89, 9, 0.65, 3.93]]],
+  ['0045893', [[8, 3.38, 0, null, 0], [8, 5.84, -4.67, 28.03, 0, 0.65, 3.93]]],
+  ['0065387', [[2, 4.11, 0, null, 5], [2, 1.13, -2.59, 28.2, 5, 0.65, 3.93]]],
+  ['0082664', [[2, 3.2, 0, null, 5], [2, 6.41, -4.68, 28.3, 5, 0.65, 3.93]]],
+  ['0067524', [[2, 3.24, 0, null, 8], [2, 6.79, -4.74, 28.45, 8, 0.65, 3.93]]],
+  ['0061732', [[5, 3.32, 0, null, 2], [5, 7.04, -4.8, 28.55, 2, 0.65, 3.93], [5, 1.43, 0, null, 2]]],
+  ['0048703', [[6, 3.84, 0, null, 9], [6, 6.69, -4.73, 28.71, 9, 0.65, 3.93], [6, 1.94, 0, null, 9]]],
+  ['0073724', [[5, 3.37, 0, null, 2], [5, 6.72, -4.8, 28.95, 2, 0.65, 3.93]]],
+  ['0067386', [[0, 3.32, 0, null, 2], [0, 5.91, -0.74, null, 2]]],
+  ['0072008', [[2, 3.59, 0, null, 5], [2, 6.14, -4.51, 29.04, 5, 0.65, 3.93]]],
+  ['0087850', [[2, 3.23, 0, null, 5], [2, 6.71, -4.71, 29.09, 5, 0.65, 3.93]]],
+  ['0098141', [[2, 3.26, 0, null, 5], [2, 6.69, -4.76, 29.01, 5, 0.65, 3.93]]],
+  ['0090249', [[2, 3.42, 0, null, 7], [2, 6.64, -0.8, null, 7]]],
+  ['0089388', [[2, 3.65, 0, null, 5], [2, 6.72, -4.71, 28.91, 5, 0.65, 3.93]]],
+  ['0093973', [[2, 4.3, 0, null, 4], [2, 6.84, -4.78, 28.86, 4, 0.65, 3.93]]],
+  ['0087172', [[2, 3.05, 0, null, 6], [2, 6.97, -0.74, null, 6], [2, 0.83, 0, null, 6]]],
+  ['0097033', [[2, 3.16, 0, null, 5], [2, 6.78, -4.12, 28.77, 5, 0.65, 3.93], [2, 1.12, 0, null, 5]]],
+  ['0063743', [[0, 3.77, 0, null, 2], [0, 0.95, -4.73, 28.7, 2, 0.65, 3.93]]],
+])
+
+test('East 44th below Kirkham keeps the bay-front homes accessible at both distances', t =>
+  check(t, eastKirkham44, 'kirkham44East', 'kirkham44East', ['-36_9', '-36_10']))
+
+test('East 44th below Kirkham reaches sixteen recessed stairs and five turning flights from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8801, 2451, 176)
+  const { kirkham44East } = await server.ssrLoadModule('/src/kirkham44East.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-36_9', '-36_10'].flatMap(tile => read(tile).b).filter(lot => eastKirkham44.has(lot.id))
+  assert.equal(lots.length, 24)
+  for (const lot of lots) {
+    for (const part of kirkham44East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  const turns = new Map([
+    ['0108144', [6.5836, 4.66, 26.81]],
+    ['0079651', [0.77, 3.04, 26.94]],
+    ['0072371', [6.7516, 4.58, 27.12]],
+    ['0065569', [0.77, 3.04, 27.18]],
+    ['0079517', [0.77, 3.46, 27.21]],
+  ])
+  for (const { id, p } of lots) {
+    if (turns.has(id)) {
+      const [from, door, y] = turns.get(id)
+      const [a, c] = eastKirkham44.get(id)[0][0]
+      const w = new Wall(b, ...a, ...c)
+      roundTrip(point, walker, w, [
+        [from, 6.37], [from, 1.52, y - 0.73], [door, 1.52, y], [door, 0.43, y],
+      ])
+    }
+    for (const [edge, door, depth, floor, end] of eastKirkham44.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = [[door, 7.24], [door, depth + 0.49, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})

@@ -193,6 +193,7 @@ import { irving43East, irving43EastSite } from './irving43East'
 import { irving43West, irving43WestSite } from './irving43West'
 import { irving44, irving44Site } from './irving44'
 import { irving44East, irving44EastSite } from './irving44East'
+import { kirkham44East, kirkham44EastSite } from './kirkham44East'
 import { judah44West, judah44WestSite } from './judah44West'
 import { judah44East, judah44EastSite, judah44Porch } from './judah44East'
 import { irving44West, irving44WestSite } from './irving44West'
@@ -825,6 +826,8 @@ function architecture(
         (irving44Site(id) ? irving44(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (irving44EastSite(id) ? irving44East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (kirkham44EastSite(id) ? kirkham44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (judah44WestSite(id) ? judah44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
@@ -2118,6 +2121,12 @@ export class CityWorld {
         // Newly planted in the street view between the paired garages south of Judah.
         limits.set('-8777,2183.9', 0.32)
         for (const key of ['-8781.9,2227', '-8782,2230.6', '-8782.5,2234.6']) limits.set(key, 0.52)
+      }
+      // Smaller curb trees beneath the bowed windows between Kirkham and Lawton.
+      if (key === '-36_9') {
+        limits.set('-8804,2442.5', 0.42)
+        limits.set('-8805,2450.8', 0.27)
+        limits.set('-8805.7,2456.4', 0.56)
       }
       if (key === '-35_7') lincoln43Canopies(limits)
       if (key === '-35_8') limits.set('-8684.18,2233.02', 0.48)
