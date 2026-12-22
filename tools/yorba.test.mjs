@@ -3691,3 +3691,72 @@ test('West 44th below Irving reaches the turning flight and twelve straight stai
     }
   }
 })
+const eastJudah44 = new Map([
+  ['0009317', [[3, 18.46], [2, 1.2978]]],
+  ['0122562', [[6, 5.23], [6, 1.31, -0.33]]],
+  ['0081976', [[0, 3.42], [0, 1.21, -0.31], [0, 6.21]]],
+  ['0109028', [[[[-8775.11, 2190.91], [-8775.9, 2198.51]], 4.51]]],
+  ['0080445', [[4, 5.72, 0, null, 8], [4, 1.32, -0.43, null, 8], [4, 3.15, 0, null, 8]]],
+  ['0090248', [[6, 2.02, 0, null, 12], [6, 6.33, -0.56, null, 12], [6, 4.51, 0, null, 12]]],
+  ['0089528', [[0, 5.79, 0, null, 4], [0, 1.26, -0.59, null, 4], [0, 3.15, 0, null, 4]]],
+  ['0014202', [[7, 2.31, 0, null, 10], [7, 4.8, 0, null, 10], [7, -1.04, -1.76, null, 10], [7, 9.02, -3.13, 26.12, 10, 0.65, 3.67]]],
+  ['0079699', [[14, 1.95], [14, -0.78, -2.41, 26.01, null, 0.65, 3.67], [14, 4.79]]],
+  ['0061830', [[4, 3.1], [4, 6.45, -0.53], [4, 0.87]]],
+  ['0059055', [[6, 2.42], [6, 5.81, -0.83]]],
+  ['0083848', [[2, 2.47], [2, 5.17, -0.71]]],
+  ['0115589', [[8, 4.43, 0, null, 10], [8, 0.88, -3.51, 26.47, 10, 0.65, 3.67]]],
+  ['0113796', [[5, 4.28, 0, null, 7], [5, 7.36, -4.25, null, 7], [5, 0.81, -3.32, 26.35, 7, 0.65, 3.67]]],
+  ['0105679', [[4, 2.91, 0, null, 6], [4, 5.39, -3.49, 26.48, 6, 0.65, 3.67]]],
+  ['0081639', [[8, 4.47, 0, null, 10], [8, 0.97, -3.28, 26.57, 10, 0.65, 3.67]]],
+  ['0105557', [[6, 3.79], [6, 6.76, -0.28], [6, 0.87]]],
+  ['0122284', [[6, 1.85], [6, 6.11, -0.3]]],
+  ['0136532', [[2, 1.49, 0, null, 6], [2, 6.02, -0.28, null, 6]]],
+  ['0139389', [[2, 1.51], [2, 6.04, -0.27]]],
+  ['0128322', [[0, 1.88], [0, 6.81, 2.39]]],
+])
+
+test('East 44th below Judah keeps the bay-front homes accessible at both distances', t =>
+  check(t, eastJudah44, 'judah44East', 'judah44East', ['-36_8', '-35_8', '-36_9']))
+
+test('East 44th below Judah reaches six upper landings from the street', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -8782, 2244, 215)
+  const { judah44East } = await server.ssrLoadModule('/src/judah44East.ts')
+  const b = new Batch(terrain, {})
+  const lots = ['-36_8', '-35_8', '-36_9'].flatMap(tile => read(tile).b).filter(lot => eastJudah44.has(lot.id))
+  assert.equal(lots.length, 21)
+  for (const lot of lots) {
+    for (const part of judah44East(b, lot, true, { walker, colliders: [] })) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    for (const [edge, door, depth, floor, end] of eastJudah44.get(id)) {
+      if (!floor) continue
+      const w = Array.isArray(edge) ? new Wall(b, ...edge[0], ...edge[1]) :
+        new Wall(b, ...p[edge], ...p[end ?? (edge + 1) % p.length])
+      const path = [[door, 7.24], [door, depth + 0.49, floor]]
+      roundTrip(point, walker, w, path)
+    }
+  }
+})
+
+test('The narrow 44th survey strip leaves the gabled house door and drive clear only with its parent', async t => {
+  const { server, Batch, terrain, contains, Wall, point } = await setup(t)
+  const { judah44East, judah44Porch } = await server.ssrLoadModule('/src/judah44East.ts')
+  const lots = read('-36_9').b
+  const house = lots.find(lot => lot.id === '0083848')
+  const porch = lots.find(lot => lot.id === '0175999')
+  assert.deepEqual(lots.filter(lot => judah44Porch(lot, house)), [porch])
+  assert.equal(judah44Porch(porch), false)
+  assert.equal(judah44Porch(porch, { ...house, p: house.p.slice(1) }), false)
+  const b = new Batch(terrain, {})
+  const w = new Wall(b, ...house.p[2], ...house.p[3])
+  for (const near of [false, true]) {
+    const parts = judah44East(b, { ...house }, near)
+    for (const u of [2.47, 5.17]) {
+      const pt = point(w, u, 0.33)
+      assert.ok(contains(porch.p, ...pt))
+      const above = parts.filter(part => contains(part.p, ...pt))
+      assert.ok(above.length && above.every(part => part.base > terrain.at(...pt) + 2))
+    }
+  }
+})

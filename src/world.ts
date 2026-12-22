@@ -193,6 +193,7 @@ import { irving43East, irving43EastSite } from './irving43East'
 import { irving43West, irving43WestSite } from './irving43West'
 import { irving44, irving44Site } from './irving44'
 import { irving44East, irving44EastSite } from './irving44East'
+import { judah44East, judah44EastSite, judah44Porch } from './judah44East'
 import { irving44West, irving44WestSite } from './irving44West'
 import { lincoln43West, lincoln43WestSite } from './lincoln43West'
 import { lincoln43East, lincoln43EastSite, lincoln43Tree, lincoln43Canopies } from './lincoln43East'
@@ -823,6 +824,8 @@ function architecture(
         (irving44Site(id) ? irving44(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (irving44EastSite(id) ? irving44East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (judah44EastSite(id) ? judah44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (irving44WestSite(id) ? irving44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
@@ -1744,6 +1747,7 @@ export class CityWorld {
             // The same plan drives the exterior, streamed colliders, inset and landing tests.
             data.b = data.b.flatMap((lot) => {
               if (key === '-35_7' && lot.id === '0174954' && attachedPorch(lot, data.b.find(b => b.id === '0121989'))) return []
+              if (key === '-36_9' && lot.id === '0175999' && judah44Porch(lot, data.b.find(b => b.id === '0083848'))) return []
               if (clearStreetLot(lot)) return []
               if (key === '-35_8') {
                 const village = villagePlan(lot)
@@ -2108,6 +2112,9 @@ export class CityWorld {
       if (key === '-36_8') {
         limits.set('-8765.48,2066.53', 0.28)
         limits.set('-8767.15,2082.82', 0.92)
+        // Newly planted in the street view between the paired garages south of Judah.
+        limits.set('-8777,2183.9', 0.32)
+        for (const key of ['-8781.9,2227', '-8782,2230.6', '-8782.5,2234.6']) limits.set(key, 0.52)
       }
       if (key === '-35_7') lincoln43Canopies(limits)
       if (key === '-35_8') limits.set('-8684.18,2233.02', 0.48)
