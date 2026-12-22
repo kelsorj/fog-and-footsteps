@@ -201,6 +201,7 @@ import { moraga44West, moraga44WestSite } from './moraga44West'
 import { noriega44West, noriega44WestSite, ortega44CornerHomes } from './noriega44West'
 import { noriega44East, noriega44EastSite } from './noriega44East'
 import { ortega44East, ortega44EastSite } from './ortega44East'
+import { rivera44East, rivera44EastSite } from './rivera44East'
 import { quintara44West, quintara44WestSite } from './quintara44West'
 import { quintara44East, quintara44EastSite } from './quintara44East'
 import { pacheco44East, pacheco44EastSite } from './pacheco44East'
@@ -854,6 +855,8 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (noriega44EastSite(id) ? noriega44East(batch, item, near) : undefined) ??
         (ortega44EastSite(id) ? ortega44East(batch, item, near) : undefined) ??
+        (rivera44EastSite(id) ? rivera44East(batch, item, near,
+          near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (quintara44WestSite(id) ? quintara44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (quintara44EastSite(id) ? quintara44East(batch, item, near,
@@ -1715,6 +1718,11 @@ export class CityWorld {
                 x === -8826.8 && z === 2674.1 ? [-8828.69, 2671.18] :
                   x === -8832.5 && z === 2719.5 ? [-8832.51, 2723.11] :
                     x === -8833.6 && z === 2727.3 ? [-8833.26, 2729.95] : [x, z])
+              // Keep the trunks beside the flights to the terrace and the corner bay.
+              : key === '-36_15' ? trees.map(([x, z]): Point =>
+                x === -8947 && z === 3819.8 ? [-8948.44, 3819.99] :
+                  x === -8959 && z === 3943.8 ? [-8956.52, 3942.41] :
+                    x === -8963.1 && z === 3975.5 ? [-8961.93, 3974.4] : [x, z])
               : key === '-35_7' ? trees.map(lincoln43Tree)
               : key === '-35_8' ? trees.map(judah43Tree)
               // The school tree falls on the left rail of the main stair. Keep the trunk in the planting strip.
@@ -1746,6 +1754,9 @@ export class CityWorld {
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
+                // Both source trunks are inside the houses. Their automatic
+                // relocations cover the iron stair and the mint gable.
+                !(key === '-36_15' && (x === -8943.7 && z === 3835.9 || x === -8949.9 && z === 3889.3)) &&
                 // Two relocated trees cover a garage and a gate. The small
                 // conifer and curb sapling are placed in noriega42East.
                 !(key === '-35_12' && (x === -8670.1 && z === 3033 || x === -8669.2 && z === 3025.3)) &&
@@ -2228,7 +2239,13 @@ export class CityWorld {
         limits.set('-8947,3690.9', 0.36)
         limits.set('-8952.4,3743.4', 0.27)
       }
-      if (key === '-36_15') limits.set('-8954.7,3766.6', 0.28)
+      if (key === '-36_15') {
+        limits.set('-8954.7,3766.6', 0.28)
+        // Young trees by the Rivera gates and the Santiago stair.
+        limits.set('-8948.44,3819.99', 0.51)
+        limits.set('-8956.52,3942.41', 0.29)
+        limits.set('-8961.93,3974.4', 0.38)
+      }
       // Both crowns stop below the upper windows beside the Vicente stair galleries.
       if (key === '-36_18') {
         limits.set('-8946,4603.4', 0.33)
