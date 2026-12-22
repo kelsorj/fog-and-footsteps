@@ -4722,3 +4722,50 @@ test('East 44th below Ulloa reaches both double-garage gates and stops at the la
     }
   }
 })
+
+const westUlloa44 = new Map([
+  ['0148066', [[0, 1.91], [0, 5.84, -0.8]]],
+  ['0141397', [[0, 1.98], [0, 5.53, -0.37]]],
+  ['0142901', [[0, 1.94], [0, 5.56, -1.09]]],
+  ['0144751', [[0, 1.69], [0, 5.73, -0.65]]],
+  ['0137082', [[0, 1.96], [0, 5.72, -0.84]]],
+  ['0143088', [[0, 1.92], [0, 5.72, -0.81]]],
+  ['0146045', [[0, 1.86], [0, 5.59, -0.93]]],
+  ['0137211', [[0, 1.92], [0, 5.82, -0.92]]],
+  ['0139343', [[0, 1.85], [0, 5.74, -0.83]]],
+  ['0143889', [[0, 1.93], [0, 5.64, -0.87]]],
+  ['0145235', [[0, 1.92], [0, 5.47, -0.82]]],
+  ['0137366', [[0, 1.94], [0, 5.91, -1.08]]],
+  ['0105298', [[0, 1.65], [0, 5.18, -0.88]]],
+  ['0135226', [[0, 1.95], [0, 6.1, -0.83]]],
+  ['0111845', [[0, 1.94], [0, 5.64, -0.89]]],
+  ['0049804', [[7, 1.95], [7, 5.92, -0.79]]],
+  ['0087315', [[0, 1.93], [0, 5.67, -0.86]]],
+  ['0142381', [[2, 1.96], [2, 5.69, -0.83]]],
+  ['0162593', [[0, 2.13]]],
+  ['0150701', [[0, 1.86], [0, 5.79, -0.73]]],
+  ['0154067', [[1, 5.5], [1, 1.82, -0.78]]],
+])
+
+test('West 44th below Ulloa keeps twenty entries, drives and a detached garage accessible', t =>
+  check(t, westUlloa44, 'ulloa44West', 'ulloa44West', ['-37_17', '-37_18']))
+
+test('West 44th below Ulloa leaves a sidewalk around both fences and stops the walker at the boards', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const { ulloa44West } = await server.ssrLoadModule('/src/ulloa44West.ts')
+  const b = new Batch(terrain, {})
+  for (const [key, id, edge, d, start] of [
+    ['-37_18', '0150701', 1, 6.67, -0.36],
+    ['-37_17', '0154067', 0, 4.17, -5.81],
+  ]) {
+    const lot = read(key).b.find(lot => lot.id === id)
+    const w = new Wall(b, ...lot.p[edge], ...lot.p[edge + 1])
+    const walker = await walkingGround(t, server, terrain, ...point(w, 4, d))
+    for (const part of ulloa44West(b, lot, true)) walker.wall(part.p, part.base, part.top)
+    roundTrip(point, walker, w, [[start - 1.11, d - 3], [start - 1.11, d + 1], [7.55, d + 1]])
+    walker.spawn(...point(w, 3.92, d + 2.75))
+    for (let i = 0; i < 180; i++) walker.tick(w.dz, -w.dx, 1.67)
+    const [x, z] = point(w, 3.92, d + 0.04)
+    assert.ok(Math.abs(Math.hypot(x - walker.position.x, z - walker.position.z) - 0.33) < 0.08)
+  }
+})

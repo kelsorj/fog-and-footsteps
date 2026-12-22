@@ -205,6 +205,7 @@ import { rivera44West, rivera44WestSite } from './rivera44West'
 import { santiago44West, santiago44WestSite } from './santiago44West'
 import { santiago44East, santiago44EastSite } from './santiago44East'
 import { ulloa44East, ulloa44EastSite } from './ulloa44East'
+import { ulloa44West, ulloa44WestSite } from './ulloa44West'
 import { taraval44West, taraval44WestSite } from './taraval44West'
 import { taraval44East, taraval44EastSite } from './taraval44East'
 import { rivera44East, rivera44EastSite } from './rivera44East'
@@ -868,6 +869,7 @@ function architecture(
         (santiago44EastSite(id) ? santiago44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (ulloa44EastSite(id) ? ulloa44East(batch, item, near) : undefined) ??
+        (ulloa44WestSite(id) ? ulloa44West(batch, item, near) : undefined) ??
         (taraval44WestSite(id) ? taraval44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (taraval44EastSite(id) ? taraval44East(batch, item, near,
@@ -1755,6 +1757,12 @@ export class CityWorld {
               // Center the 43rd Avenue tree in front of the brown house, clear of the recessed arch.
               : key === '-36_17' ? trees.map(([x, z]): Point =>
                 x === -8904.2 && z === 4347.8 ? [-8904.4, 4341.24] : [x, z])
+              // Leave the 44th Avenue garage apron and the mint and scroll entries clear.
+              : key === '-37_17' ? trees.map(([x, z]): Point =>
+                x === -9025.5 && z === 4436.9 ? [-9026.64, 4432.37] :
+                  x === -9027.6 && z === 4455.3 ? [-9027.88, 4456.67] :
+                    x === -9026.7 && z === 4451.1 ? [-9026.3, 4452.4] :
+                      x === -9028.6 && z === 4465.9 ? [-9030.09, 4468.08] : [x, z])
               // Move the 43rd Avenue trunk off the gray house's gate post.
               : key === '-35_10' ? trees.map(([x, z]): Point =>
                 x === -8715.5 && z === 2506.6 ? [-8716.44, 2505.88] : lawton42Tree([x, z]))
@@ -2287,6 +2295,9 @@ export class CityWorld {
         limits.set('-9001.8,4225.9', 0.56)
       }
       if (key === '-37_17') {
+        limits.set('-9027.88,4456.67', 0.3)
+        limits.set('-9026.3,4452.4', 0.36)
+        limits.set('-9030.09,4468.08', 0.33)
         limits.set('-9010.8,4298', 0.45)
         limits.set('-9016.5,4365.5', 0.49)
         limits.set('-9008.7,4290.5', 0.38)
