@@ -204,6 +204,7 @@ import { ortega44East, ortega44EastSite } from './ortega44East'
 import { rivera44West, rivera44WestSite } from './rivera44West'
 import { santiago44West, santiago44WestSite } from './santiago44West'
 import { santiago44East, santiago44EastSite } from './santiago44East'
+import { ulloa44East, ulloa44EastSite } from './ulloa44East'
 import { taraval44West, taraval44WestSite } from './taraval44West'
 import { taraval44East, taraval44EastSite } from './taraval44East'
 import { rivera44East, rivera44EastSite } from './rivera44East'
@@ -866,6 +867,7 @@ function architecture(
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (santiago44EastSite(id) ? santiago44East(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
+        (ulloa44EastSite(id) ? ulloa44East(batch, item, near) : undefined) ??
         (taraval44WestSite(id) ? taraval44West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) : undefined) ??
         (taraval44EastSite(id) ? taraval44East(batch, item, near,
@@ -1774,6 +1776,9 @@ export class CityWorld {
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
+                // The 44th Avenue clinic apron and the relocated trunk at the scroll gable.
+                !(key === '-37_16' && x === -9003.3 && z === 4236.3) &&
+                !(key === '-37_18' && x === -9016.3 && z === 4510.6) &&
                 // Both source trunks are inside the houses. Their automatic
                 // relocations cover the iron stair and the mint gable.
                 !(key === '-36_15' && (x === -8943.7 && z === 3835.9 || x === -8949.9 && z === 3889.3)) &&
@@ -2280,12 +2285,11 @@ export class CityWorld {
       if (key === '-37_16') {
         limits.set('-9001.1,4216.4', 0.4)
         limits.set('-9001.8,4225.9', 0.56)
-        limits.set('-9003.3,4236.3', 0)
       }
       if (key === '-37_17') {
-        limits.set('-9010.9,4298.5', 0.45)
+        limits.set('-9010.8,4298', 0.45)
         limits.set('-9016.5,4365.5', 0.49)
-        limits.set('-9009,4292.2', 0.38)
+        limits.set('-9008.7,4290.5', 0.38)
         limits.set('-9019.9,4344.1', 0.35)
         limits.set('-9001.8,4354.3', 0.43)
         limits.set('-9001.6,4351.7', 0.32)

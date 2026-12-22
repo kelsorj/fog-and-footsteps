@@ -4675,3 +4675,50 @@ test('West 44th below Taraval has three clear stair slots, a walk-in garage and 
     }
   }
 })
+const eastUlloa44 = new Map([
+  ['0132617', [[0, 1.72], [0, 4.26]]],
+  ['0140194', [[2, 1.72], [2, 5.85, -0.75]]],
+  ['0085172', [[2, 5.65], [2, 1.82, -0.87]]],
+  ['0143540', [[2, 5.81], [2, 2.09, -1.21]]],
+  ['0142203', [[2, 5.54], [2, 1.73, -0.86]]],
+  ['0136527', [[2, 5.98], [2, 1.91, -0.69]]],
+  ['0144491', [[2, 5.66], [2, 1.77, -1.05]]],
+  ['0134968', [[2, 5.91], [2, 1.91, -0.85]]],
+  ['0095123', [[4, 5.99], [4, 1.83, -0.74]]],
+  ['0144916', [[2, 5.69], [2, 1.77, -0.96]]],
+  ['0070282', [[6, 6.09], [6, 1.96, -0.84]]],
+  ['0114034', [[2, 5.73], [2, 1.91, -0.69]]],
+  ['0142158', [[2, 5.77], [2, 1.81, -0.72]]],
+  ['0141439', [[2, 5.92], [2, 1.82, -0.74]]],
+  ['0140613', [[2, 5.64], [2, 1.7, -0.59]]],
+  ['0139947', [[2, 5.7], [2, 1.88, -0.88]]],
+  ['0140767', [[2, 5.83], [2, 1.86, -0.72]]],
+  ['0131655', [[0, 5.78], [0, 1.95, -0.67]]],
+  ['0105994', [[1, 2.02], [1, 5.39], [1, 9.73, -1.05]]],
+  ['0082974', [[1, 1.86], [1, 5.25], [1, 10.97, -0.84]]],
+])
+
+test('East 44th below Ulloa keeps the corner side wall, nineteen entries and twenty-one drives in place', t =>
+  check(t, eastUlloa44, 'ulloa44East', 'ulloa44East', ['-37_17', '-37_18']))
+
+test('East 44th below Ulloa reaches both double-garage gates and stops at the lattice wall', async t => {
+  const { server, terrain, Wall, Batch, point } = await setup(t)
+  const walker = await walkingGround(t, server, terrain, -9029, 4590)
+  const { ulloa44East } = await server.ssrLoadModule('/src/ulloa44East.ts')
+  const b = new Batch(terrain, {})
+  const lots = read('-37_18').b.filter(lot => ['0105994', '0082974'].includes(lot.id))
+  for (const lot of lots) {
+    for (const part of ulloa44East(b, lot, true)) walker.wall(part.p, part.base, part.top)
+  }
+  for (const { id, p } of lots) {
+    const w = new Wall(b, ...p[1], ...p[2])
+    const [, u, v] = eastUlloa44.get(id)[2]
+    roundTrip(point, walker, w, [[u, 4.26], [u, v + 0.49]])
+    if (id === '0105994') {
+      walker.spawn(...point(w, w.len + 1.15, 4.21))
+      const [x, z] = point(w, w.len + 1.15, 0.26)
+      for (let i = 0; i < 240; i++) walker.tick(w.dz, -w.dx, 1.67)
+      assert.ok(Math.abs(Math.hypot(x - walker.position.x, z - walker.position.z) - 0.33) < 0.08)
+    }
+  }
+})
