@@ -397622,6 +397622,679 @@
           "zoom": 2.4
         }
       }
+    },
+    {
+      "id": "0152380",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "e4cdeaa4f9b7419e93f2fef56dbe56319f7c03d40bab2dc948cadf70af58d872",
+      "date": "2016-07-10",
+      "photo": "192344fcca3da1cf65d0bea96751fd8cbecda16d25c726335b4eee2a43ba68a7",
+      "model": "ac0490ba993fd4fb10dbce9ca790098647386b63daf8e422f4339f8602e0618d",
+      "yaw": 2.2518242,
+      "note": "Flat ground windows under the angled room blocked the drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "ce071c605ee9e055c5369682a4a03d52b0eaa8517d727695c1c49c8dbe168cf0",
+        "note": "Rechecked the separate sage bay over a high-light garage and the open flight on its left. A covered motorcycle and hedge mask the landing approach.",
+        "registration": {
+          "x": -9071.75,
+          "z": 3994.69,
+          "yaw": 2.2518242,
+          "recordedX": -9071.75,
+          "recordedZ": 3994.69,
+          "source": "e4cdeaa4f9b7419e93f2fef56dbe56319f7c03d40bab2dc948cadf70af58d872",
+          "photoYaw": 2.1893417,
+          "zoom": 1.4
+        }
+      }
+    },
+    {
+      "id": "0153568",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "e4cdeaa4f9b7419e93f2fef56dbe56319f7c03d40bab2dc948cadf70af58d872",
+      "date": "2016-07-10",
+      "photo": "1543abd7c4b9db0087baa38318c48c2771f2b6d1444fbe0ea31cebd4890c9d68",
+      "model": "3dd22f210a512146531bf2f4ace7f495e3642654e84f263b9bd6b9a86085468a",
+      "yaw": 2.0555042,
+      "note": "Repeated flat windows and ground door instead of the stone base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "8ec425e39ef3fd2f7374397feb6fd9c29807ab26d2582b88f8a83d7f5b44dfc9",
+        "note": "Checked two gridded windows, a separate gable vent, side stair and exposed block pattern above the plants. The lower entrance is indistinct behind a sign.",
+        "registration": {
+          "x": -9071.75,
+          "z": 3994.69,
+          "yaw": 2.0555042,
+          "recordedX": -9071.75,
+          "recordedZ": 3994.69,
+          "source": "e4cdeaa4f9b7419e93f2fef56dbe56319f7c03d40bab2dc948cadf70af58d872",
+          "photoYaw": 2.0660749,
+          "zoom": 2.1
+        }
+      }
+    },
+    {
+      "id": "0151183",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "f312e08c6ed92fbe4661dc991229c11cc3f87962b4f18ba85d4daf8e34be5fd0",
+      "date": "2016-07-10",
+      "photo": "ac25c1364f36e1c64e285824015dad2dccf3fb7f13d6a8992a343f2c5030a3ca",
+      "model": "c2d549f5fca5583e92be0c7ffe809bcee25cbc0d6468760ee9ba33bd0d39e717",
+      "yaw": 2.1840709,
+      "note": "Straight brown front without the shallow right gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "a18499ee9d4c1bbef79b226ee889a119f1635ecd99f1b8e3de24fb2c01bf56f2",
+        "note": "Rechecked the cream gable, brackets and light sectional door. The flowering shrub obscures the entry.",
+        "registration": {
+          "x": -9072.53,
+          "z": 4007.04,
+          "yaw": 2.1840709,
+          "recordedX": -9072.53,
+          "recordedZ": 4007.04,
+          "source": "f312e08c6ed92fbe4661dc991229c11cc3f87962b4f18ba85d4daf8e34be5fd0",
+          "photoYaw": 2.1739759,
+          "zoom": 1.6
+        }
+      }
+    },
+    {
+      "id": "0035248",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "f312e08c6ed92fbe4661dc991229c11cc3f87962b4f18ba85d4daf8e34be5fd0",
+      "date": "2016-07-10",
+      "photo": "6ab071e58eee18dab3bdaf6baff7e9b8ab5c77a78ce0eac3e5fd39815ec4e41a",
+      "model": "ccea6baaadcdc5eeed743f3d366641129b0e9976533f864075d7195b9f699d25",
+      "yaw": 2.0098454,
+      "note": "Flat parapet instead of a rounded crest over the taller right light.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "5d150c2e66f6999ad9cc2ea858cd3513139a6eb363332a130448aa85d08204fd",
+        "note": "Checked the brown projection, rail, crest and lower grille from the avenue. A van masks most of the lower floor.",
+        "registration": {
+          "x": -9072.53,
+          "z": 4007.04,
+          "yaw": 2.0098454,
+          "recordedX": -9072.53,
+          "recordedZ": 4007.04,
+          "source": "f312e08c6ed92fbe4661dc991229c11cc3f87962b4f18ba85d4daf8e34be5fd0",
+          "photoYaw": 2.0292669,
+          "zoom": 2.4
+        }
+      }
+    },
+    {
+      "id": "0117183",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "23f8272974b69683f35528cce9703f322bb4fe357108bd7882b5c9cab5fde656",
+      "date": "2016-07-10",
+      "photo": "d037cad1849cb196088e6658d431656f51aa4e5035f81832c0d33390267b8031",
+      "model": "65248c1b622131c52e6afc62734c5de348495097c47d4217957df87c3a65bde2",
+      "yaw": 2.1472237,
+      "note": "Plain brick face with no gallery along the second floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "a9c4abd66bf068ebd740b67a4ce70b25bb489009985c887da7a3a23dfdd41d1b",
+        "note": "Checked the divided lights behind the long railing and eave supports. The pickup obscures the lower openings.",
+        "registration": {
+          "x": -9073.71,
+          "z": 4019.99,
+          "yaw": 2.1472237,
+          "recordedX": -9073.71,
+          "recordedZ": 4019.99,
+          "source": "23f8272974b69683f35528cce9703f322bb4fe357108bd7882b5c9cab5fde656",
+          "photoYaw": 2.1522952,
+          "zoom": 2.0
+        }
+      }
+    },
+    {
+      "id": "0095853",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "4c54b3334bc39aea3f1c7f5489328e679f0185f98cdf52d7711702638cb7f4ba",
+      "date": "2016-07-10",
+      "photo": "a1a598bfe7f41ec0942cb62e1501b0fcff52afd976f5425a288aaf970bf46c16",
+      "model": "1d256f62aeb0ca71fd3318468c43fe9398673b7e7c55cddec6f1db494a2a6aab",
+      "yaw": 2.3300068,
+      "note": "Ground-level door where the stairs lead up beside a porthole.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "477dc076d6c0cb15f9fa97eaf11f9671e56417263927414ffab849e60e9ac800",
+        "note": "Rechecked cream finish, upper landing on the right and round light. The cars cover the lower recess and foot of the stairs.",
+        "registration": {
+          "x": -9074.61,
+          "z": 4032.03,
+          "yaw": 2.3300068,
+          "recordedX": -9074.61,
+          "recordedZ": 4032.03,
+          "source": "4c54b3334bc39aea3f1c7f5489328e679f0185f98cdf52d7711702638cb7f4ba",
+          "photoYaw": 2.2450241,
+          "zoom": 1.7
+        }
+      }
+    },
+    {
+      "id": "0122981",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "4c54b3334bc39aea3f1c7f5489328e679f0185f98cdf52d7711702638cb7f4ba",
+      "date": "2016-07-10",
+      "photo": "6580eacfad214917a24d5b26387a8cb4ce62be3f8ccafc90bf270e61465c4620",
+      "model": "6bc7cb272e9c4e4a1386a21076ef318db8740be42348c3bff0c29dd28db542d1",
+      "yaw": 2.0996362,
+      "note": "Unbroken brick end without the dark arch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "8bb6f6cd7318cb414a2d1e87643430f991a502f6d6aa5f57703262f253631347",
+        "note": "Rechecked arched left light and high solid stair cheek on the right. Parked cars hide the drive.",
+        "registration": {
+          "x": -9074.61,
+          "z": 4032.03,
+          "yaw": 2.0996362,
+          "recordedX": -9074.61,
+          "recordedZ": 4032.03,
+          "source": "4c54b3334bc39aea3f1c7f5489328e679f0185f98cdf52d7711702638cb7f4ba",
+          "photoYaw": 2.1099926,
+          "zoom": 2.2
+        }
+      }
+    },
+    {
+      "id": "0125795",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "60a7bb8d088c912543c61650909ddd0d17e3d26febc4a863ab5fe211f2900d3f",
+      "date": "2016-07-10",
+      "photo": "9d5e6e191b39659020487ca2705aa33ba8233eae7ead43da64fb830e3431d448",
+      "model": "4eaf2061c3afb57ebe34849b1cf2033bfff038f26ea3ce249287dd7e883cebca",
+      "yaw": 2.1734584,
+      "note": "Plain brown rectangle without a raised entrance or roof pitch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "04039502ef121c8f19479b2efc11bffa666be2fbe5eef3369e8f9ab4ddf0f2c5",
+        "note": "Checked the pale gable, high narrow light beside the main window and right stair behind the white cheek. The garage is partly hidden by a car.",
+        "registration": {
+          "x": -9075.94,
+          "z": 4044.3,
+          "yaw": 2.1734584,
+          "recordedX": -9075.94,
+          "recordedZ": 4044.3,
+          "source": "60a7bb8d088c912543c61650909ddd0d17e3d26febc4a863ab5fe211f2900d3f",
+          "photoYaw": 2.2041177,
+          "zoom": 1.8
+        }
+      }
+    },
+    {
+      "id": "0122260",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "60a7bb8d088c912543c61650909ddd0d17e3d26febc4a863ab5fe211f2900d3f",
+      "date": "2016-07-10",
+      "photo": "16184b91bea999ba8358c5a93e0064fa667f07de6a779840299cc8f70153d85e",
+      "model": "20ac5c8adf917779789e9fcda3f78c97bcfdd9110344a9795052f2357cc76345",
+      "yaw": 2.0616416,
+      "note": "Pink edge and light door where a yellow room sits beside a stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "6eafe82c14abef3bc4b1b6bfd8d416a9a4e4e6aa1fa8465372e73d1e1c0228f2",
+        "note": "Rechecked the hip and solid yellow cheek beside the raised entry. The tree still obscures the opening below.",
+        "registration": {
+          "x": -9075.94,
+          "z": 4044.3,
+          "yaw": 2.0616416,
+          "recordedX": -9075.94,
+          "recordedZ": 4044.3,
+          "source": "60a7bb8d088c912543c61650909ddd0d17e3d26febc4a863ab5fe211f2900d3f",
+          "photoYaw": 2.0697504,
+          "zoom": 2.5
+        }
+      }
+    },
+    {
+      "id": "0128697",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "054c0cff42d1d4566f6f7dcbb032cef4aa6fbcbcf2fdb14469f92c2a915d335d",
+      "date": "2016-07-10",
+      "photo": "d756b52c967cc755f04f93d7acefa5e9a76f29eccbf009e115890ca70e89005b",
+      "model": "3cbd49f77fa1140ca9afbdfc097a1f331baf06e5d73be75baf8dff745116cd81",
+      "yaw": 2.1258317,
+      "note": "Generic flat top with a blue-gray garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "21d8f5a20abe881d0411a02a7c03d92d0e05b52a3129d805408535d9d41ebe22",
+        "note": "Rechecked the brown frontage, roundel and tiled edge above the right stair. Foliage covers the lower door.",
+        "registration": {
+          "x": -9077.37,
+          "z": 4056.48,
+          "yaw": 2.1258317,
+          "recordedX": -9077.37,
+          "recordedZ": 4056.48,
+          "source": "054c0cff42d1d4566f6f7dcbb032cef4aa6fbcbcf2fdb14469f92c2a915d335d",
+          "photoYaw": 2.109603,
+          "zoom": 2.1
+        }
+      }
+    },
+    {
+      "id": "0130707",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "60ad7ea2fb63012df7072db1818c619fbe6ec212d4e4a7e8ca8f75e84cb03c03",
+      "date": "2016-07-10",
+      "photo": "ee8a5e1d5cd843304104547892a65aa9fa1b7159f2bd778aac41602c92f4f98d",
+      "model": "88b6715421ca7c184586401b030082b68044de82888d01582fe55d906a23db77",
+      "yaw": 2.2697106,
+      "note": "Dark regular windows across a plain two-level block.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "bfee071dbed5a7de7d7b0af376a1d17fcbbabefb2a6d202510ca61661b95757a",
+        "note": "Checked the brick base, black framed translucent panels and dark window surrounds. Shadow at right hides the entry.",
+        "registration": {
+          "x": -9078.7,
+          "z": 4068.71,
+          "yaw": 2.2697106,
+          "recordedX": -9078.7,
+          "recordedZ": 4068.71,
+          "source": "60ad7ea2fb63012df7072db1818c619fbe6ec212d4e4a7e8ca8f75e84cb03c03",
+          "photoYaw": 2.2172795,
+          "zoom": 1.7
+        }
+      }
+    },
+    {
+      "id": "0111238",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "60ad7ea2fb63012df7072db1818c619fbe6ec212d4e4a7e8ca8f75e84cb03c03",
+      "date": "2016-07-10",
+      "photo": "76dd7a7bed45f228c1961587041a470f5674752a60ddbbdcadda990bd0b48e48",
+      "model": "fc6d217f08f68d08a03da22d014c92dc8188d3590411e5ef34b640d96b54ecc8",
+      "yaw": 2.0910625,
+      "note": "Brick and white lintels in place of the projecting light gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "674d9d2f6ce5f1661768cee4495f63e3e6ad74c342f119c547d8777a3a27db4c",
+        "note": "Rechecked the gable and right sill brackets over the dark gate. The sedan hides the left garage.",
+        "registration": {
+          "x": -9078.7,
+          "z": 4068.71,
+          "yaw": 2.0910625,
+          "recordedX": -9078.7,
+          "recordedZ": 4068.71,
+          "source": "60ad7ea2fb63012df7072db1818c619fbe6ec212d4e4a7e8ca8f75e84cb03c03",
+          "photoYaw": 2.0794201,
+          "zoom": 2.4
+        }
+      }
+    },
+    {
+      "id": "0129160",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "83f242fd37e8acc3ecdaedca35212393e510cd6686ee7ecdf0cb95c59ee33ad8",
+      "date": "2016-07-10",
+      "photo": "38d954e243ffdeafe64773c9696ebda2d18519294767649d5a534c275693837f",
+      "model": "8b94e734813b0bf928fe1f377133df847ec898e99434904f92a891237ac49fbf",
+      "yaw": 2.1878593,
+      "note": "Gray two-level box without the mustard bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "b03e707bc276c7b7885d5d0da3efa24ab3329c4ef31de775491b5454001e14c1",
+        "note": "Checked the low window rails, lamp, divided high lights above the left drive and white grille on the right. The car masks the threshold.",
+        "registration": {
+          "x": -9079.58,
+          "z": 4080.54,
+          "yaw": 2.1878593,
+          "recordedX": -9079.58,
+          "recordedZ": 4080.54,
+          "source": "83f242fd37e8acc3ecdaedca35212393e510cd6686ee7ecdf0cb95c59ee33ad8",
+          "photoYaw": 2.1677833,
+          "zoom": 2.0
+        }
+      }
+    },
+    {
+      "id": "0128886",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "8ed72ba1e79d3b99a79d0486e0aa008cbbc065afcada715123a5f22453b99534",
+      "date": "2016-07-10",
+      "photo": "66d24d6f23fc52c4be4838433517565b4488553ac24e2c8cae98b26e045e0be2",
+      "model": "c6edd283976a2eb29752923d8ff832f63358ce9d5766a8c56f08f4ea2cc0c225",
+      "yaw": 2.3069098,
+      "note": "Flush brown drive and no projection over it.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "7d834452a71beb6a75b8abfd2d8f25b138ed61760144cabfebc2d1bc8d9f1b4f",
+        "note": "Rechecked the olive hip, narrow projecting room and dark brown drive. Hedge obscures access on the right.",
+        "registration": {
+          "x": -9080.85,
+          "z": 4092.4,
+          "yaw": 2.3069098,
+          "recordedX": -9080.85,
+          "recordedZ": 4092.4,
+          "source": "8ed72ba1e79d3b99a79d0486e0aa008cbbc065afcada715123a5f22453b99534",
+          "photoYaw": 2.2282167,
+          "zoom": 1.7
+        }
+      }
+    },
+    {
+      "id": "0125373",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "8ed72ba1e79d3b99a79d0486e0aa008cbbc065afcada715123a5f22453b99534",
+      "date": "2016-07-10",
+      "photo": "4917a3473e08a68695efd73a5099ade3bbdd31a6490fc849e6d8448a0147d2c6",
+      "model": "745aeef2ddc844efc9cfa0f3fc6e34df9eae206ca4c34934bf79e746bb48ca16",
+      "yaw": 2.1183844,
+      "note": "Regular grid without the large shaded gable and white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "e131278711e43751409f377506b1d7aa3a6df815b26624e24043f24d097089c1",
+        "note": "Rechecked moss finish, projection on the left and brackets under the other window. Cars and a hedge obscure the entry.",
+        "registration": {
+          "x": -9080.85,
+          "z": 4092.4,
+          "yaw": 2.1183844,
+          "recordedX": -9080.85,
+          "recordedZ": 4092.4,
+          "source": "8ed72ba1e79d3b99a79d0486e0aa008cbbc065afcada715123a5f22453b99534",
+          "photoYaw": 2.1107545,
+          "zoom": 2.3
+        }
+      }
+    },
+    {
+      "id": "0133885",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "a2a47bb8fb7b9be950f870a56a9669d4e2454073d0d78130b6a959192604603f",
+      "date": "2016-07-10",
+      "photo": "1ea4dad0f11c75e2253ce0d81b95409d2a3da7f3cc21526345144837ba8a2b34",
+      "model": "b76b15011c2fa6f881ea35f54d82011fd058b76d7aa45bf87d0cfa4e9cd1834d",
+      "yaw": 2.2212471,
+      "note": "Gray block with a white left drive in place of an arched opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "36044bca93e62bb6682821d922b53ebc7fafe465be7679e2905a3d6afa3a8b82",
+        "note": "Checked the pink finish, left entry and hip from the oblique. Garage on the right remains partly hidden.",
+        "registration": {
+          "x": -9082.03,
+          "z": 4104.6,
+          "yaw": 2.2212471,
+          "recordedX": -9082.03,
+          "recordedZ": 4104.6,
+          "source": "a2a47bb8fb7b9be950f870a56a9669d4e2454073d0d78130b6a959192604603f",
+          "photoYaw": 2.2137048,
+          "zoom": 1.9
+        }
+      }
+    },
+    {
+      "id": "0110204",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "a2a47bb8fb7b9be950f870a56a9669d4e2454073d0d78130b6a959192604603f",
+      "date": "2016-07-10",
+      "photo": "ad33bdecfd17fc844f1e4ef1e0bc6861dd101d71946f862072094b88abaacdab",
+      "model": "60b8b90549cf4f89edfbe7ca1f974fdbfeee4b73e000c7fe9ed09bcbda1c315e",
+      "yaw": 2.1132203,
+      "note": "Plain wall without tiled returns or an exterior flight.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "88ba3503461e8c92af055750126b22c6e406283089e7cf94f43605954261c799",
+        "note": "Rechecked the pale raised crest, red tiled shoulders, three lights and stair. The lower wall behind the SUV remains uncertain.",
+        "registration": {
+          "x": -9082.03,
+          "z": 4104.6,
+          "yaw": 2.1132203,
+          "recordedX": -9082.03,
+          "recordedZ": 4104.6,
+          "source": "a2a47bb8fb7b9be950f870a56a9669d4e2454073d0d78130b6a959192604603f",
+          "photoYaw": 2.0703035,
+          "zoom": 2.6
+        }
+      }
+    },
+    {
+      "id": "0057828",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "929bca08170903691b5033814779fcdcee0cb2655abb907a1d31e4bef114c6df",
+      "date": "2016-07-10",
+      "photo": "00e0b3f08a6389193f5158021c0bfae8662ad7f6e629f4c96c1b84ba1e4bd760",
+      "model": "285cb34977577abe42b11b252b8adea47a2257771fb426d58b730ebe8de43d32",
+      "yaw": 2.1336072,
+      "note": "Ordinary paired windows and a flat top in place of a full balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "b42d40318ad6e0d6f9b49d9a14990f1788542c4e9bb96fa433aeac7b1523d7f9",
+        "note": "Checked the X rails, paired tall doors, arched gate and right brown garage. The black vehicle obscures the lower drive.",
+        "registration": {
+          "x": -9083.57,
+          "z": 4116.78,
+          "yaw": 2.1336072,
+          "recordedX": -9083.57,
+          "recordedZ": 4116.78,
+          "source": "929bca08170903691b5033814779fcdcee0cb2655abb907a1d31e4bef114c6df",
+          "photoYaw": 2.1064201,
+          "zoom": 2.0,
+          "lowRise": true
+        }
+      }
+    },
+    {
+      "id": "0038703",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "4364a6bac56b5fe9dc16de4fb56f058ea06483e2b76315334f300592cffbd51f",
+      "date": "2016-07-10",
+      "photo": "29d9bdb27d337634427c55ebd5e5f568d7cf92917dc6961cf46e20e48bb4c835",
+      "model": "9bb6648a15ebfdbc2f8863dd8e10914389031cc71bd7f284679386d8a2dd9b24",
+      "yaw": 2.1728241,
+      "note": "Brown regular front without the blue gable or rising left stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "fe136701424005e556af955e4d8be374e39089d25ccdfb4847ddd496214e26d7",
+        "note": "Rechecked the red ridge, tall triple light, white lower panels and small hatch. Width and use of the white opening remain unclear.",
+        "registration": {
+          "x": -9084.73,
+          "z": 4128.33,
+          "yaw": 2.1728241,
+          "recordedX": -9084.73,
+          "recordedZ": 4128.33,
+          "source": "4364a6bac56b5fe9dc16de4fb56f058ea06483e2b76315334f300592cffbd51f",
+          "photoYaw": 2.1813548,
+          "zoom": 1.7
+        }
+      }
+    },
+    {
+      "id": "0140193",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "4364a6bac56b5fe9dc16de4fb56f058ea06483e2b76315334f300592cffbd51f",
+      "date": "2016-07-10",
+      "photo": "69ceb6b776649d8b63c5fb7d80aefa6fe62f5f1a17f3b54bacdafc6ba4cc7b0c",
+      "model": "f7c3995493f0943b97ef2438c19d98004f71c70f6bcf7b10b603fe8f4593bd9b",
+      "yaw": 2.0326545,
+      "note": "Unbroken brown face with a ground door instead of left steps.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "71630c671b5e11efd8eaf39634f6cc8462d2c0752215a93ac2f6b5633f1bd726",
+        "note": "Checked the cream gable and horizontal trim over the drive. The tree hides the upper entrance and part of the window.",
+        "registration": {
+          "x": -9084.73,
+          "z": 4128.33,
+          "yaw": 2.0326545,
+          "recordedX": -9084.73,
+          "recordedZ": 4128.33,
+          "source": "4364a6bac56b5fe9dc16de4fb56f058ea06483e2b76315334f300592cffbd51f",
+          "photoYaw": 2.0472348,
+          "zoom": 2.3
+        }
+      }
+    },
+    {
+      "id": "0137039",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "3de929a549c9956273a3b7288b3b0693377adadcc9d5445f880660ac6a8f224d",
+      "date": "2024-09-11",
+      "photo": "d9ca31c8777f63a298abc3228d5bc9a71cc4d35057a97fdb3eb3316245ddd8fe",
+      "model": "f67b9c826dd11864dcbd0e7d37abbb4d6141a065b1f38497d7cbf60aed059404",
+      "yaw": -2.1509054,
+      "note": "Low flat trim with no raised gable or stepped approach.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "609d2df51951a3000f28fa0de9a65d9ec66d87f761a4fe50fcc9539209429cba",
+        "note": "Compared the light repaint beside the blue gable and rechecked the newly inset left steps. Tree cover leaves the garage uncertain.",
+        "registration": {
+          "x": -9071.07,
+          "z": 4195.85,
+          "yaw": -2.1509054,
+          "recordedX": -9071.07,
+          "recordedZ": 4195.85,
+          "source": "3de929a549c9956273a3b7288b3b0693377adadcc9d5445f880660ac6a8f224d",
+          "photoYaw": -2.2073252,
+          "zoom": 4
+        }
+      }
+    },
+    {
+      "id": "0141977",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "dacd075ed322a740bbac823ca2c51e9d141160cf555fb8b153be435a702b7401",
+      "date": "2019-12-14",
+      "photo": "51c7ebcfa4356007102d748341370345bd45f9a455661933f7454d835c413ded",
+      "model": "b2575ae728ea2c951adf5db6e4ca1cc5d540f7d73e1145c78244c36b83ae05b2",
+      "yaw": -2.4607097,
+      "note": "Rectangular block without the stepped cornice or separate stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "17b26be84d92551b53b5ec4454131ad5a9369eda972ed40c9515aade77c35349",
+        "note": "Compared the earlier pink and later blue views and checked the banded projection. Both views have foliage over the left entrance.",
+        "registration": {
+          "x": -9067.25,
+          "z": 4189.31,
+          "yaw": -2.4607097,
+          "recordedX": -9067.25,
+          "recordedZ": 4189.31,
+          "source": "dacd075ed322a740bbac823ca2c51e9d141160cf555fb8b153be435a702b7401",
+          "photoYaw": -2.5162358,
+          "zoom": 3.7
+        }
+      }
+    },
+    {
+      "id": "0127530",
+      "segment": "2009000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "e59bc44de4e0ea7b84f505744e6f056a998b79151ec9f448aed61bdc174fa83d",
+      "date": "2024-09-11",
+      "photo": "8e82651c7eb1ccfd7dfb85e60e22c702a3d836d9bd715361f7b4dce767315e6a",
+      "model": "d54c0d06a88559630e2c2b70fc3894f6fd7c5f85bf2b602f6a9cc3eeeb3a5554",
+      "yaw": -2.2379537,
+      "note": "Corner with ordinary repeated windows and no stepped head.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "3ef1b97bc5a6534af35a8b969d6f35b0448fd00b8142293423aa68dd7d459fcd",
+        "note": "Rechecked the three tall lights, banded parapet and return windows around Taraval. A parked car obscures the garage and stair base.",
+        "registration": {
+          "x": -9080.76,
+          "z": 4194.18,
+          "yaw": -2.2379537,
+          "recordedX": -9080.76,
+          "recordedZ": 4194.18,
+          "source": "e59bc44de4e0ea7b84f505744e6f056a998b79151ec9f448aed61bdc174fa83d",
+          "photoYaw": -2.3137914,
+          "zoom": 2.5
+        }
+      }
+    },
+    {
+      "id": "0144320",
+      "segment": "11637000",
+      "angle": 4,
+      "baseline": "ac433bb939a18e29b48d056b06181ff8891d1da9",
+      "source": "40d59eaa0be6a3dfa0828b82efffa3b2f2a22f75e02256c0ef3d7aad5827d09c",
+      "date": "2016-07-10",
+      "photo": "5013272268ef73c84046b444154aea8a3fb90c35e512592d0c821c2171f70e1e",
+      "model": "4828bbadf3705ffb8ff15974bca90c1820b56f992bdf78d6accbea8f279e8315",
+      "yaw": 1.9564473,
+      "note": "Dark flat box with regular windows wrapping the corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "santiago-45-west",
+        "model": "206ab42808025ce5b9cbb091bc15ac63f0bf680b3440784795a4c1dc5a53f2bc",
+        "note": "Checked the brown drive, left flight, narrow light by the corner and divided sash turning onto Santiago. The tree hides the upper landing.",
+        "registration": {
+          "x": -9069.94,
+          "z": 3973.26,
+          "yaw": 1.9564473,
+          "recordedX": -9069.94,
+          "recordedZ": 3973.26,
+          "source": "40d59eaa0be6a3dfa0828b82efffa3b2f2a22f75e02256c0ef3d7aad5827d09c",
+          "photoYaw": 2.1159118,
+          "zoom": 2
+        }
+      }
     }
   ]
 }

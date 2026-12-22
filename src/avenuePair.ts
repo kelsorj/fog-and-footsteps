@@ -11,6 +11,7 @@ export type PairHouse = AvenueHouse & {
   trim: number
   roof: 'hip' | 'flat' | 'gable' | 'slope'
   gambrel?: boolean
+  upperEntry?: boolean
 }
 
 // Two upper rooms over a drive and a separate entrance. Front projections
@@ -19,7 +20,7 @@ export function pairedRooms(b: Batch, lot: Building, parts: Part[], h: PairHouse
   tile: number, accent = h.paint, otherRoof: 'hip' | 'slope' = 'slope', roofOverhang = 0) {
   const { eave, roof, peak, paint, recess, door, width, project } = h
   const w = streetShell(b, lot, parts, h), half = w.len / 2
-  if (recess) block(w, parts, door, width + 0.22, 0.038, recess + 0.11, eave - 2.93, eave, paint)
+  if (recess && !h.upperEntry) block(w, parts, door, width + 0.22, 0.038, recess + 0.11, eave - 2.93, eave, paint)
   const room = (x: number, overhang: boolean) => overhang
     ? projection(w, parts, x + half / 2, half, eave - 2.91, eave, accent)
     : panel(w, x, x + half, 0)
