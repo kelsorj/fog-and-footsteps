@@ -31,7 +31,7 @@ async function district(t) {
   const { grid } = JSON.parse(readFileSync('public/city/district.json'))
   const h = readFileSync('public/city/heights.bin')
   const ground = new Elevation(grid, new Float32Array(h.buffer, h.byteOffset, h.length / 4))
-  return { architecture, measuredRoof, Batch, ground }
+  return { architecture, measuredRoof, Batch, ground, server }
 }
 
 test('Nob Hill reserves display windows for matched street-facing retail walls', async (t) => {
@@ -348,5 +348,22 @@ test('Pine above Taylor keeps upper bays off the sidewalk and signs on the clean
     assert.ok(batch.instances.size + batch.surfaces.size <= 15)
     for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite) && s.uv.every(Number.isFinite))
     for (const s of batch.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+  }
+})
+
+test('Pine at Jones uses the full street rings and drops projecting detail in the distance', async (t) => {
+  const { server, Batch, ground } = await district(t)
+  const { pineJones } = await server.ssrLoadModule('/src/pineJones.ts')
+  const lots = JSON.parse(readFileSync('public/world/-2_0.json')).b
+  for (const [id, top] of [['0013133', 93.75], ['0049288', 85.37]]) {
+    const lot = lots.find((row) => row.id === id)
+    const b = new Batch(ground, { leaves: {} })
+    const near = pineJones(b, lot, true)
+    assert.equal(near[0].top, top)
+    assert.ok(near.length > 2)
+    assert.equal(pineJones(b, lot, false).length, 1)
+    assert.equal(pineJones(b, { ...lot, p: lot.p.slice(1) }, true), undefined)
+    for (const s of b.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
+    for (const s of b.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
   }
 })

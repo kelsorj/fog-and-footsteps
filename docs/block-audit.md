@@ -48,6 +48,10 @@ For each linked node, record the result of the visual corner and crossing review
 
 ## Pine west of Taylor
 
+The two [Pine buildings at Jones](http://127.0.0.1:5175/blocks.html#060750119012000) use the detailed street footprints, including their side wells. The white bays sit above the garage window. At the corner, arched glazing returns on Jones and the fire escape faces uphill. The entrance canopy and metal rails are simplified.
+
+White apartments ([before](../public/audit/changes/pinewhite-before.png), [after](../public/audit/changes/pinewhite-after.png)) · Jones corner ([before](../public/audit/changes/jonesrose-before.png), [after](../public/audit/changes/jonesrose-after.png))
+
 Five [Pine residences](http://127.0.0.1:5175/blocks.html#060750119012000) now have distinct doors, upper rooms and cornices. At 0018298 the 2025 blue finish supersedes the 2021 red paint. The nearby iron driveway gate stops the walker at z = 94.47 m. The two flights of exterior steps and the sidewalks passed in-game walking tests. Ornament, flowers and gate details are simplified.
 
 Pale bays ([before](../public/audit/changes/pinebows-before.png), [after](../public/audit/changes/pinebows-after.png)) · Raised porch ([before](../public/audit/changes/pineroses-before.png), [after](../public/audit/changes/pineroses-after.png)) · Blue apartments ([before](../public/audit/changes/pineblue-before.png), [after](../public/audit/changes/pineblue-after.png)) · Olive bays ([before](../public/audit/changes/pineolive-before.png), [after](../public/audit/changes/pineolive-after.png)) · Pine arch ([before](../public/audit/changes/pinearch-before.png), [after](../public/audit/changes/pinearch-after.png))
@@ -61,6 +65,7 @@ On [Pine west of Taylor](http://127.0.0.1:5175/blocks.html#060750119012000), the
 Pine cleaners ([before](../public/audit/changes/yellowcleaners-before.png), [after](../public/audit/changes/yellowcleaners-after.png)) · Glass bays ([before](../public/audit/changes/glasspine-before.png), [after](../public/audit/changes/glasspine-after.png))
 | Nob Hill Inn | 1,117 | 2 | Reached the inn gate, checked the west wing planting and walked both sides of the Pine and Taylor corner. |
 | Pine residences | 1,122 | 5 | Walked past five more homes in both directions, reached each approach and checked both stairs and the driveway gate. |
+| Pine and Jones | 1,124 | 2 | Reached the two residential entries by Jones and passed the corner on foot. |
 
 ## California Street
 

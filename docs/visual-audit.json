@@ -400289,6 +400289,76 @@
           "access": "Reached the arch near x = -382.53 and z = 96.91 m. Walked from the garage end of the block to the next driveway and back near z = 99.1 m."
         }
       }
+    },
+    {
+      "id": "0049288",
+      "segment": "10471000",
+      "angle": 4,
+      "baseline": "ed757b7a2b6c87928d9462a8600385b71c38f490",
+      "source": "3c1743b39eb882d2eceb8efbe54bbc79d0aa29b111a2ed5ffe07d0e69e93d0a8",
+      "date": "2021-08-11",
+      "photo": "19f5d7a8d7cc2274e9792e37fcac17c1205d4576d0c95fea401600751de0dc6d",
+      "model": "6cecf95f7abf1f82f1ceda5a1e61af9c9c48748b7257034eca2817a7e0f2991d",
+      "yaw": -1.76,
+      "note": "Plain pale masonry covered both projecting rooms. The small left door was square and the garage was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-jones",
+        "model": "99af512b4e1bce2705f531a5b48682238e9937d290c6563b405e2fc71d1d8b7a",
+        "note": "Compared the same road view again, then checked the garage and roof edge in the adjacent July 2025 view. The upper projections now clear the wide window over the garage. The white trim motifs are simplified.",
+        "registration": {
+          "source": "3c1743b39eb882d2eceb8efbe54bbc79d0aa29b111a2ed5ffe07d0e69e93d0a8",
+          "x": -410.25,
+          "z": 107.81,
+          "yaw": -1.76,
+          "recordedX": -410.25,
+          "recordedZ": 107.81
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "99af512b4e1bce2705f531a5b48682238e9937d290c6563b405e2fc71d1d8b7a",
+          "use": "Residential DAGid_77693_20261208. The double apartment entrance and garage are west of the taller parking structure.",
+          "roof": "A 2023 main plane near 85.3 m is lower than both neighbors. A deep pale cornice follows two projecting rooms.",
+          "doors": "Shallow arch over paired glass doors on the left. A white garage and a separate small service door occupy the right.",
+          "windows": "The pale divided window immediately above the garage follows a shallow arch. Two rows of angled white bays bracket an open central escape.",
+          "access": "Reached the double doors at x = -415.63 and z = 97.05 m. Walked both ways near z = 98.4 m below the projecting rooms."
+        }
+      }
+    },
+    {
+      "id": "0013133",
+      "segment": "7577000",
+      "angle": 4,
+      "baseline": "ed757b7a2b6c87928d9462a8600385b71c38f490",
+      "source": "264867ce2ad9f26c55d91c0802b09fdaeb3fd40f9c35891d0ac919967c5f3d0a",
+      "date": "2025-08-07",
+      "photo": "01ceb29ab76aa009d5c6b0aafe35aec1dd88336d524bf16f7fe732b9d902c3ab",
+      "model": "91fb667bd5b977f505978ea832c240f386c3d58228a4ec1ecb62ae9098642a47",
+      "yaw": -1.01,
+      "note": "The flat image included baked foliage at the entry. The Jones wall had generic flat windows and no matching arched corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-jones",
+        "model": "b090a0a1c6c1d8584fd956675c81d9355bbc8a10085ee5f2e288cf9037aecb25",
+        "note": "Rebuilt both faces and checked the corner and two uphill views. Removed the baked foliage in favor of separate planting. Trees screen part of the entrance. The metal pediment, railings and brickwork are simplified.",
+        "registration": {
+          "source": "264867ce2ad9f26c55d91c0802b09fdaeb3fd40f9c35891d0ac919967c5f3d0a",
+          "x": -431.14,
+          "z": 105.45,
+          "yaw": -1.01,
+          "recordedX": -431.14,
+          "recordedZ": 105.45
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "b090a0a1c6c1d8584fd956675c81d9355bbc8a10085ee5f2e288cf9037aecb25",
+          "use": "Residential DAGid_77694_20261208. The corner apartment building has its own projecting entrance on Pine below raised living areas.",
+          "roof": "A higher 93.75 m main roof follows the 2023 roof cluster above four tall rows of bays and a raised arch level.",
+          "doors": "A dark entrance below a peaked metal portico lies between planters with a separate service opening to its right.",
+          "windows": "Large round arches turn onto Jones beneath warm pink brown projecting stacks, dark railings and an uphill escape.",
+          "access": "Reached the entrance near x = -423.99 and z = 96.48 m. Passed both directions on Pine and walked uphill to z = 76.66 and downhill to z = 99.52 on Jones."
+        }
+      }
     }
   ]
 }

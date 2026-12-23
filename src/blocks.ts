@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750119012000',
+    image: 'pinewhite',
+    title: 'White apartments',
+    note: 'The recessed double doors sit to the left of the garage under twin white bays.',
+    id: '0049288',
+    shot: '195560949263029',
+  },
+  {
+    code: '060750119012000',
+    image: 'jonesrose',
+    title: 'Jones corner',
+    note: 'The corner now has arched windows on both sides, a projecting entrance and separate planters.',
+    id: '0013133',
+    shot: '1087038613379391',
+  },
+  {
+    code: '060750119012000',
     image: 'pinebows',
     title: 'Pale bays',
     note: 'The new stair is beside the iron driveway gate. The escape descends between two unequal bows.',

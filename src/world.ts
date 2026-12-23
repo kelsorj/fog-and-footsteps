@@ -1,3 +1,4 @@
+import { pineJones } from './pineJones'
 import { goldmanCourts, goldmanPlan, goldmanClub, goldmanGrade } from './goldman'
 import { waterMaterial } from './bay'
 import { grantBuilding } from './grantAvenue'
@@ -821,7 +822,7 @@ function architecture(
   const parts =
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
-      : goldmanClub(batch, item, near, entry.owned) ??
+      : pineJones(batch, item, near) ?? goldmanClub(batch, item, near, entry.owned) ??
         engine24(batch, item, entry.owned, near) ??
         pierBuilding(batch, item) ??
         zephyr(batch, item, near, entry.owned) ??
