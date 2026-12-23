@@ -14,7 +14,7 @@ async function district(t) {
           if (id.endsWith('/src/materials.ts'))
             return `export { cell } from './geometry'
           export const sign = (label) => {
-            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET', 'THE HUNTINGTON HOTEL', '1075', 'H', 'CLEANERS', 'One Thousand Pine', 'Gramercy Towers', 'P', 'EXIT', 'PARKING', '1040', '1190', 'F A I R M O N T    G A R A G E', 'EXIT                        ENTER', 'F'].includes(label))
+            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET', 'THE HUNTINGTON HOTEL', '1075', 'H', 'CLEANERS', 'One Thousand Pine', 'Gramercy Towers', 'P', 'EXIT', 'PARKING', '1040', '1170', '1190', 'F A I R M O N T    G A R A G E', 'EXIT                        ENTER', 'F'].includes(label))
               throw Error('Unexpected shop sign ' + label)
             return [0,0,1,1]
           }`

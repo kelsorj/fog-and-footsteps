@@ -11,7 +11,7 @@ test('Taylor houses above Sacramento keep the walk clear beneath their upper bay
         name: 'headless-materials',
         load(id) {
           if (id.endsWith('/src/materials.ts'))
-            return `export const sign=(label)=>{ if(label!=='1190')throw Error('Unexpected sign '+label); return [0,0,1,1] }`
+            return `export const sign=(label)=>{ if(label!=='1190'&&label!=='1170')throw Error('Unexpected sign '+label); return [0,0,1,1] }`
         },
       },
     ],
@@ -35,6 +35,7 @@ test('Taylor houses above Sacramento keep the walk clear beneath their upper bay
     ['0051475', -158, 96.73],
     ['0073334', -114, 127.55],
     ['0143184', -116, 102.91, -263],
+    ['0003110', -138, 160.74, -245],
   ]) {
     const lot = buildings.find((v) => v.id === id)
     const source = structuredClone(lot)
@@ -75,6 +76,20 @@ test('Taylor houses above Sacramento keep the walk clear beneath their upper bay
       assert.equal(measuredRoof(lot, -263, -119.5), 100.18)
       assert.equal(measuredRoof(lot, -263, -111.5), 93.3)
       assert.ok(walls.filter((w) => w.base < 90).every((w) => w.p.every(([, z]) => z < -112)))
+    }
+    if (id === '0003110') {
+      assert.equal(measuredRoof(lot, -251.5, -124), 155.76)
+      assert.equal(measuredRoof(lot, -246, -146), 160.74)
+      assert.equal(boxes.filter(([, , , , h]) => h === 2).length, 9)
+      assert.ok(b.surfaces.has('label'))
+      for (let z = -114; z > -157; z--)
+        for (const x of [-251, -240]) {
+          assert.ok(!walls.some((w) => w.base < 91.5 && w.top > 89.5 && contains(w.p, x, z)))
+        }
+      for (let x = -251; x <= -240; x++)
+        assert.ok(!walls.some((w) => w.base < 91.5 && w.top > 89.5 && contains(w.p, x, -158)))
+      assert.ok(!walls.some((w) => w.base < 91.5 && w.top > 89.5 && contains(w.p, -245.56, -118)))
+      assert.ok(walls.some((w) => w.base < 91.5 && contains(w.p, -245.56, -119.2)))
     }
     if (id === '0131066') {
       assert.equal(measuredRoof(lot, -284.5, z), 97.65)

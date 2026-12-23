@@ -56,6 +56,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Taylor north of Sacramento | 1,132 | 4 | Walked past the four homes in both directions, reached the blue and rose entrances and climbed the recessed stairs at the gray house. |
 | Taylor stairways | 1,135 | 4 | Walked to the paired doors and climbed the longer stair beside the garage. Walked under the canopy at 1190 and approached all three arches next door. |
 | Fairmont Hotel | 1,138 | 3 | Walked under the canopy, approached both garage openings and checked the Sacramento shutter, Powell wall, gardens and flanking sidewalks. |
+| Taylor north of Sacramento | 1,139 | 1 | Climbed to the 1170 gate and walked the full carriage loop behind the tower in each direction. |
 
 ## Fairmont Hotel
 
@@ -64,6 +65,10 @@ The [Fairmont block](http://127.0.0.1:5175/blocks.html#060750112002001) now has 
 Fairmont Hotel ([before](../public/audit/changes/fairmontentry-before.png), [after](../public/audit/changes/fairmontentry-after.png)) · Fairmont Garage ([before](../public/audit/changes/fairmontgarage-before.png), [after](../public/audit/changes/fairmontgarage-after.png)) · Fairmont Tower ([before](../public/audit/changes/fairmonttower-before.png), [after](../public/audit/changes/fairmonttower-after.png))
 
 ## Taylor north of Sacramento
+
+At [1170 Sacramento](http://127.0.0.1:5175/blocks.html#060750112004001), open drives flank the vaulted stair and paired pendant lamps. The tower has a raised service roof and upper balconies.
+
+1170 Sacramento ([before](../public/audit/changes/sacramento1170-before.png), [after](../public/audit/changes/sacramento1170-after.png))
 
 Four more fronts on [Taylor north of Sacramento](http://127.0.0.1:5175/blocks.html#060750112004001) include the balconies at 1190 Sacramento, the three grilled arches next door and two raised entries. The buff house and both Sacramento addresses passed all five checks. The mint building has a garage and an arched stair, but the upper door is obscured.
 

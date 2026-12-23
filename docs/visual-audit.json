@@ -398991,7 +398991,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "flood-mansion",
-        "model": "c99fe5d27142ba68471b6dd14192cc29662f36faa2cfeed9f4edb88a388c9ac4",
+        "model": "7dd449d4ab7cfb49e9b69d33ff001c8eba716449216edd072c27c7de5e24d532",
         "note": "Compared the California Street entrance again and cross-checked seven additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified. A second check added the paired clipped trees and divided fanlight at the stair, the framed service gate and a clear entrance behind it at Cushman.",
         "registration": {
           "source": "e509fd8cc74330811e86206cd1bbcda756e9a0b900c62d29bf6c850ed1b4cc1f",
@@ -399003,7 +399003,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "c99fe5d27142ba68471b6dd14192cc29662f36faa2cfeed9f4edb88a388c9ac4",
+          "render": "7dd449d4ab7cfb49e9b69d33ff001c8eba716449216edd072c27c7de5e24d532",
           "use": "Institutional DAGid_77521_20261208. The Pacific-Union clubhouse occupies the fenced block at 1000 California, with a single formal entrance facing the cable tracks.",
           "roof": "A higher rectangular main roof at 107.3 m with a raised center parapet, balustrade and flagstaff above a much lower porch. Rounded wings step down to about 99 m on both sides.",
           "doors": "The central brownstone stair climbs between paired lamps to an arched, recessed double door behind four square columns. No street shops.",
@@ -400706,7 +400706,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-buff-bays",
-        "model": "3904fe0111a9665b9209ca45072bc6936525ab6f4326d8314c436d07fc12b51b",
+        "model": "6ac2e7f09f5993b2b7d32fc953d0c16e4bd619784a1f05eb07d65a27471bf490",
         "note": "Examined the two upper bays and recessed stair from across the street and confirmed the light buff masonry and dark door leaves from the sidewalk in July 2025. The masonry joints, stairs and upper setback are simplified.",
         "registration": {
           "source": "808da5ea69b4b52ba3d7dd5207456106f52148e6b58ba5d86c2e3fdeca07d959",
@@ -400718,7 +400718,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "3904fe0111a9665b9209ca45072bc6936525ab6f4326d8314c436d07fc12b51b",
+          "render": "6ac2e7f09f5993b2b7d32fc953d0c16e4bd619784a1f05eb07d65a27471bf490",
           "use": "Residential DAGid_77239_20261208. Residential raised entrance and lower basement openings.",
           "roof": "2023 returns behind the projecting bays reach 100.56 m over the front half with a rear portion near 98.04 m.",
           "windows": "Two canted bays with dark frames sit above a row of narrower windows. A pair of small low windows faces Taylor.",
@@ -400741,7 +400741,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-mint-arch",
-        "model": "93791d3c947f33699ee9fbec3e8c2fec245af08ccbaf6c672326a5314a944426",
+        "model": "747624f8e62de4e7e0a24433cb27657c8cc1e2cf1dcf956c5ffdf96a3b141dbe",
         "note": "Checked the mint frontage in two oblique views as well as a July 2025 close-up of the arch, white stairs and darker masonry base. The roof screen and ornamental details are simplified. The precise mix of uses beyond the entry is unknown. The upper door remains hidden from the public stair approach and needs a separate check.",
         "registration": {
           "source": "e9793b0e225399df04cd607c264eecc9ea1fbcf135fe68b06c88ccc0de7d541f",
@@ -400767,7 +400767,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-1190-sacramento",
-        "model": "f5029998c9f5c95d43fbca69ac0a27aeb073ad300342d25e93fc2e19ed0e831e",
+        "model": "73758dd93202337aadd9a4432811c8ca83d0b4b6b3cc3b18c83d76f21288fcd8",
         "note": "Compared the corner from both streets, checking the canopy lettering against the closer 2021 view. The tall pale building now has narrow dark-framed windows, broader strip glazing and two sets of balconies. The interior, upper railings and rear openings are simplified.",
         "registration": {
           "source": "5d494c02f4d315e9319737674894e0209aab0c2e4544ef3c03f3ac070d9f36ac",
@@ -400779,7 +400779,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "f5029998c9f5c95d43fbca69ac0a27aeb073ad300342d25e93fc2e19ed0e831e",
+          "render": "73758dd93202337aadd9a4432811c8ca83d0b4b6b3cc3b18c83d76f21288fcd8",
           "use": "Residential DAGid_77235_20261208. Address 1190 on the Sacramento side with service access on Taylor.",
           "roof": "2023 returns show a large flat roof at 127.55 m and two higher service structures at roughly 131 and 132 m. Repeated balcony edges are spaced about 3.15 m apart.",
           "windows": "Dark mullions divide wide corner openings, with smaller isolated vertical lights and an external ladder between the Sacramento balconies.",
@@ -400802,7 +400802,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "sacramento-three-arches",
-        "model": "b083083847e7ceb4b6accb9f749be743b5c1e9bdb14d3866dbc68a12ea554351",
+        "model": "2775a9f6d1812294ba83d7c232479471007212d65dd438c629cf989602dcbdb0",
         "note": "Compared the ground floor at close range and checked the two window tiers and paneled balcony in a wider July 2025 view. The dark trim and triangular hoods are represented. Ornamental ironwork, the attic and the rear remain simplified.",
         "registration": {
           "source": "40c539588600e8b8b598b15bb3690c5392ece116719b4f33bfe2443184bb34ad",
@@ -400814,7 +400814,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "b083083847e7ceb4b6accb9f749be743b5c1e9bdb14d3866dbc68a12ea554351",
+          "render": "2775a9f6d1812294ba83d7c232479471007212d65dd438c629cf989602dcbdb0",
           "use": "Residential DAGid_77234_20261208. Narrow light-colored residential frontage on Sacramento.",
           "roof": "2023 returns rise from about 100.2 m to 102.9 m, with a lower transverse gap in the center. A steep sloped section faces Sacramento.",
           "windows": "Two levels of three dark divided lights with triangular hoods and rectangular decorative panels. The lower level has a projecting balcony.",
@@ -400872,7 +400872,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "fairmont-garage",
-        "model": "3ccda60995b87f15498c310354ae256a4f8c83bf6a14925e9b03ee897ff5aa1c",
+        "model": "4066474e2b8219b798d38b5f1574b5cb5364ce1f9ff71653e5e0589d22a2fa25",
         "note": "Compared the Powell garage and arched doors with the screens downhill, then checked the separate California opening, medallion and adjoining classical window bays. The drives end at the first bay. Roof garden layout, planting and relief are approximations.",
         "registration": {
           "source": "bbcd49bbd14a52d8c5a4f2cc5e87b8c061f2fd23eca1631283cf94f5ab049796",
@@ -400884,7 +400884,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "3ccda60995b87f15498c310354ae256a4f8c83bf6a14925e9b03ee897ff5aa1c",
+          "render": "4066474e2b8219b798d38b5f1574b5cb5364ce1f9ff71653e5e0589d22a2fa25",
           "use": "Visitor DAGid_77520_20261208. Hotel parking and function wing below the terrace between the historic hotel and the Sacramento tower.",
           "roof": "The 2023 USGS returns show a low terrace around 88 to 91 m with a higher southeast corner near 93 m. The much taller slab stands north of this roof.",
           "windows": "Arched ground-floor glazing and perforated concrete screens on Powell. Five narrow openings high on the brick California corner beside a pale two-row wing with heavy lintels.",
@@ -400925,6 +400925,41 @@
           "windows": "Blind panels and brick courses between pale piers at street level. A repeated grid of broad glazed bays starts above the base.",
           "doors": "Large ribbed metal loading shutter on Sacramento uphill from a narrow dark service door near Powell. The planted Powell retaining wall has no residential doors.",
           "access": "Approached the shutter at z = -99.74, the corner service door at z = -99 and the Powell wall at x = -10.95. Walked the Sacramento sidewalk from x = -10 to -55.31 and back from x = -55 to -12.68."
+        }
+      }
+    },
+    {
+      "id": "0003110",
+      "segment": "12056000",
+      "angle": 4,
+      "baseline": "1c104af1a4eae68da666c9f35b0ac43024dcccb6",
+      "source": "e5013feef562f94b1894db79ffe364274deeb1e46bf8b991c1d3d694c6c13602",
+      "date": "2025-08-22",
+      "photo": "a86b3364cbbbbf03c1fe3729637a1cbbe10c1f899833a2cc3d37acd6e0d010af",
+      "model": "f0ad1dcab3fd2c06b936a58b0b7fe6e5b385d17ce0c9db8b2e13460957e24439",
+      "yaw": -1.481,
+      "note": "The solid rectangular ground floor hid the central stair, suspended lamps and both drives at 1170 Sacramento.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "1170-sacramento-carriage-court",
+        "model": "e9a69f3517850a1d5698831e26444c668a1bd605b75eada6b004c6d7cf99062d",
+        "note": "Compared the arcade from the street, checked the grate and paired urns in the July 2025 stair view and matched the open drive to a 2022 view and the August 2025 entrance. Modeled the permanent facade without the temporary July scaffolding. Upper apartments, rear rail, grilles and vehicles are simplified.",
+        "registration": {
+          "source": "e5013feef562f94b1894db79ffe364274deeb1e46bf8b991c1d3d694c6c13602",
+          "x": -246.12,
+          "z": -107.6,
+          "yaw": -1.481,
+          "recordedX": -246.12,
+          "recordedZ": -107.6
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e9a69f3517850a1d5698831e26444c668a1bd605b75eada6b004c6d7cf99062d",
+          "use": "Residential DAGid_77265_20261208. The 1170 plaque and paired carriageways identify the Sacramento entrance to the apartment tower.",
+          "roof": "The main flat roof is about 155.76 m with a cross-shaped service volume near 160.74 m in the 2023 returns. The tower bridges the lower arcade.",
+          "windows": "The tall street arches open into two colonnades under a regular grid of dark apartment lights, projecting bay windows and side balconies.",
+          "doors": "Pale stair and paired rails in a deep central recess. Two pendant lamps hang over the approach to the tall grille with a planter on each side.",
+          "access": "Climbed to the gate at x = -245.56, z = -118.67. From Sacramento I walked in the west drive, crossed behind the core at z = -157.43 and exited through the east drive. Reversed the loop and walked both directions along the sidewalk."
         }
       }
     }

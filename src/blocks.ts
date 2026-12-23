@@ -18,6 +18,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112004001',
+    image: 'sacramento1170',
+    title: '1170 Sacramento',
+    note: 'Follow the steps to the recessed gate, or walk through the two open drives beside it.',
+    id: '0003110',
+    shot: '1512618816572881',
+  },
+  {
     code: '060750112002001',
     image: 'fairmontentry',
     title: 'Fairmont Hotel',

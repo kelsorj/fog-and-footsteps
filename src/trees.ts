@@ -52,7 +52,10 @@ export function branch() {
 export function groves(b: Batch, world: Walker, trees: V[]) {
   if (!b.materials.leaves) b.materials.leaves = branch()
   const r = random(265)
-  for (const [x, z, scale] of trees) {
+  for (const [tx, tz, scale] of trees) {
+    // Either side of the 1170 Sacramento approach, in line with the piers.
+    const x = tx === -246.72 && tz === -108.86 ? -248.45 : tx === -241 && tz === -108.96 ? -242.55 : tx
+    const z = x === tx ? tz : -109
     // Two mapped trunks stood across the Sacramento arcade in the game.
     // Preserve the random sequence for all other trees in the block.
     if ((x === -261.75 && z === -109.12) || (x === -264.43 && z === -109.1)) {

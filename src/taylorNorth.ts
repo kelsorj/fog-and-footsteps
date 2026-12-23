@@ -2,6 +2,9 @@
 // projecting windows. Only the walls behind them meet the pavement.
 import { type Batch, type Building, cell, Wall } from './geometry'
 import { arch, bay, garage, ivory, ridge, shell, volume, panel, point, railing, type Part } from './houseDetails'
+import { Vector3, Quaternion } from 'three'
+import { parked } from './parkedCar'
+import { shrub } from './houseDetails'
 import { sign } from './materials'
 import { hood } from './nobHillFronts'
 import type { Walker } from './physics'
@@ -556,6 +559,208 @@ function corner(b: Batch, world: Walker, lot: Building, parts: Part[]) {
   for (let i = 0; i < 12; i++) w.ledge(trim, 17.08, y + 0.11 + i * 0.129, 1.52, 0.056, 0.063, 0.061)
 }
 
+// 1170 Sacramento. A central lobby separates two open carriageways that
+// join behind the core. The upper apartment footprint bridges all three.
+const stone = 0xccbdac,
+  soffit = 95.28
+function arcade(w: Wall, from: number, to: number, spring: number, rise: number, depth: number) {
+  const edge = (i: number, v: number) => w.pt(from + ((to - from) * i) / 10, spring + rise * (1 - (i / 5 - 1) ** 2), v)
+  for (let i = 0; i < 10; i++) {
+    const a = edge(i, 0),
+      c = edge(i + 1, 0),
+      r = edge(i, -depth),
+      s = edge(i + 1, -depth)
+    w.b.quad('flat', stone, a, c, [c[0], soffit, c[2]], [a[0], soffit, a[2]])
+    w.b.quad('flat', stone, s, r, [r[0], soffit, r[2]], [s[0], soffit, s[2]])
+    w.b.quad('flat', 0xb3a494, a, r, s, c)
+    w.b.rod(0xb6a591, a, c, 0.078)
+  }
+}
+
+function drive(
+  w: Wall,
+  world: Walker,
+  u: number,
+  distance: number,
+  run: number,
+  start: number,
+  end: number,
+  width: number,
+) {
+  const height = 0.16
+  const q = new Quaternion().setFromAxisAngle(new Vector3(1, 0, 0), Math.atan2(end - start, run))
+  const length = Math.hypot(run, end - start)
+  const center = w.pt(u, (start + end - height) / 2, -distance - run / 2)
+  w.b.solid('box', 0x5a5856, ...center, width, height, length, 0, 'matte', q)
+  world.box(...center, width, height, length, q)
+}
+
+function entrance(w: Wall, world: Walker) {
+  const b = w.b,
+    u = 9.6,
+    base = 88.56,
+    top = base + 8 * 0.164
+  for (let i = 0; i <= 8; i++) {
+    const depth = i === 8 ? 3.1 : 0.35
+    const center = w.pt(u, base + 0.164 * Math.min(i + 1, 8) - 1, -0.38 - 0.35 * i - depth / 2)
+    b.box(ivory, ...center, 4.38, 2, depth)
+    world.box(...center, 4.38, 2, depth)
+  }
+  const back = panel(w, 7.4, 11.8, -6.28)
+  const brass = 0x94774e
+  door(back, 2.2, top, 2.02, 0x684e34, 2)
+  back.face('glass', 0x926f45, 1.22, top + 0.05, 1.96, 2.77, 0.088, cell(24))
+  for (let j = 0; j <= 16; j++)
+    back.ledge(brass, 1.22 + j * 0.1225, top + 1.43, j === 8 ? 0.084 : 0.028, 2.84, 0.045, 0.125)
+  for (const h of [0.08, 0.54, 1.51, 2.13, 2.79]) back.ledge(brass, 2.2, top + h, 2.04, 0.066, 0.066, 0.13)
+  back.face(
+    'label',
+    0xffffff,
+    1.65,
+    top + 3.03,
+    1.1,
+    0.31,
+    0.052,
+    sign('1170', '#c9b9a5', '#3b3129', 'bold 92px Georgia'),
+  )
+  w.face(
+    'label',
+    0xffffff,
+    12.25,
+    base + 1.79,
+    0.69,
+    0.19,
+    0.052,
+    sign('1170', '#342b21', '#c7af80', 'bold 86px Georgia'),
+  )
+  for (const side of [-1, 1]) {
+    const rail = u + side * 1.37
+    for (const d of [0.52, 3.13, 4.09]) b.post(iron, ...w.pt(rail, d < 1 ? base + 0.11 : top, -d), 0.93, 0.053)
+    b.rod(iron, w.pt(rail, base + 1.04, -0.52), w.pt(rail, top + 0.93, -3.13), 0.063)
+    b.rod(iron, w.pt(rail, top + 0.93, -3.13), w.pt(rail, top + 0.93, -4.09), 0.063)
+    w.ledge(0x615c54, u + side * 1.79, top + 0.24, 0.62, 0.5, 0.62, -5.63)
+    b.solid('cone', 0x405136, ...w.pt(u + side * 1.79, top + 1, -5.63), 0.71, 1.12, 0.71)
+  }
+  for (let i = 0; i < 2; i++) {
+    const v = -1.57 - 2.58 * i
+    b.post(iron, ...w.pt(u, 93.29, v), soffit - 93.29, 0.037)
+    b.solid('cone', iron, ...w.pt(u, 93.22, v), 0.69, 0.29, 0.69)
+    b.solid('post', 0xb69d76, ...w.pt(u, 92.78, v), 0.54, 0.67, 0.54)
+    b.solid('ball', iron, ...w.pt(u, 92.4, v), 0.46, 0.25, 0.46)
+    for (const x of [-0.27, 0, 0.27]) b.post(iron, ...w.pt(u + x, 92.45, v + 0.29), 0.69, 0.043)
+  }
+}
+
+function apartmentWindows(w: Wall, u: number, y: number, width: number) {
+  w.face('flat', 0x5f584f, u - width / 2, y, width, 2.46, 0.027)
+  w.face(
+    'glass',
+    0xa6b0b7,
+    u - width / 2 + 0.075,
+    y + 0.08,
+    width - 0.15,
+    2.3,
+    0.041,
+    cell(16 + (Math.floor(y + u) % 16)),
+  )
+  for (const f of [-0.27, 0.27]) w.face('flat', 0xa9a29a, u + width * f - 0.03, y, 0.06, 2.46, 0.061)
+  w.face('flat', 0xaaa69e, u - width / 2, y + 0.69, width, 0.062, 0.064)
+}
+
+function tower(b: Batch, world: Walker, lot: Building, parts: Part[]) {
+  const w = new Wall(b, -255.16, -112.72, -235.96, -112.72)
+  const east = new Wall(b, -235.96, -112.72, -235.96, -160.72)
+  const west = new Wall(b, -255.16, -160.72, -255.16, -112.72)
+  const north = new Wall(b, -235.96, -160.72, -255.16, -160.72)
+  const body = volume(w, 9.6, -24, 19.2, 48, soffit, 155.76)
+  shell(b, parts, body.p, soffit, body.top, stone)
+  b.quad('flat', 0xb3a38f, w.pt(0, soffit), w.pt(0, soffit, -48), w.pt(19.2, soffit, -48), w.pt(19.2, soffit))
+  const pier = (u: number, v: number, width: number, depth: number) => {
+    const piece = volume(w, u, v, width, depth, lot.base, soffit)
+    shell(b, parts, piece.p, piece.base, piece.top, stone)
+  }
+  pier(9.6, -24.62, 8.12, 36.68)
+  for (const u of [6.47, 12.73]) pier(u, -3.14, 1.86, 6.28)
+  for (const [l, r] of [
+    [0.74, 5.54],
+    [7.4, 11.8],
+    [13.66, 18.46],
+  ])
+    arcade(w, l, r, 94.15, 0.53, 0.68)
+  entrance(w, world)
+  // Keep the columns on the outside of the drives. The ground falls
+  // away below the raised deck at the rear, beyond the last arches.
+  for (const f of [east, west]) {
+    for (let i = 0; i < 12; i++) {
+      const start = i * 4
+      const col = volume(f, start + 0.37, -0.37, 0.74, 0.74, lot.base, soffit)
+      shell(b, parts, col.p, col.base, col.top, stone)
+      arcade(f, start + 0.74, start + 4, 94.23, 0.48, 0.74)
+    }
+  }
+  for (const u of [0.37, 18.83]) pier(u, u < 1 ? -0.37 : -47.63, 0.74, 0.74)
+  for (const u of [3.14, 16.06]) {
+    drive(w, world, u, 0, 14.4, u < 9 ? 88.68 : 88.5, 89.82, 4.8)
+    drive(w, world, u, 14.4, 28.56, 89.82, 89.82, 4.8)
+  }
+  drive(w, world, 9.6, 42.96, 5.04, 89.82, 89.82, 17.72)
+  for (let i = 0; i < 6; i++) w.ledge(0x56493a, 9.6, 89.92 + i * 0.15, 17.76, 0.08, 0.08, -47.81)
+  parts.push(volume(w, 9.6, -47.81, 17.76, 0.1, lot.base, 90.83))
+  const site = { w, lot, parts, near: true, owned: [] }
+  parked(site, 1.91, -18, 89.82, 0xd8d5cd)
+  parked(site, 1.91, -28, 89.82, 0x353437)
+  parked(site, 17.26, -23, 89.82, 0x485965)
+  // Preserve the narrow planted side passage visible from Sacramento.
+  const gate = panel(w, -4.69, 0, -0.22)
+  for (let i = 0; i < 24; i++) gate.ledge(iron, 0.1 + i * 0.195, 89.47, 0.034, 2.4, 0.059)
+  for (const y of [88.65, 90.32]) gate.ledge(iron, 2.35, y, 4.7, 0.056, 0.056)
+  parts.push(volume(gate, 2.35, 0, 4.7, 0.08, lot.base, 90.65))
+  for (let i = 0; i < 8; i++) shrub(w, -1.18 - (i % 3) * 1.05, -1.4 - i * 1.3, 1.24)
+  for (const f of [w, north, east, west]) {
+    const short = f.len < 20,
+      groups = short ? 3 : 9,
+      pitch = f.len / groups
+    for (let i = 0; i < groups; i++) {
+      const x = (i + 0.5) * pitch
+      const glazing =
+        short && i !== 1
+          ? bay(
+              f,
+              [
+                [x - 2.36, -0.02],
+                [x - 2.36, 0.89],
+                [x + 2.36, 0.89],
+                [x + 2.36, -0.02],
+              ],
+              95.68,
+              155.46,
+              stone,
+              parts,
+            )[1]
+          : panel(f, x - 2.36, x + 2.36, 0)
+      for (let k = 0; k < 19; k++) {
+        const y = 95.69 + 3.14 * k
+        apartmentWindows(glazing, 2.36, y + 0.24, i === 1 && short ? 2.67 : 4.31)
+        if (!short && i % 2 === 1) {
+          f.ledge(stone, x, y + 0.14, 4.75, 0.22, 1.16, 0.48)
+          f.face('flat', 0x655e52, x - 2.3, y + 0.29, 4.6, 0.52, 1.04)
+          f.ledge(iron, x, y + 0.99, 4.61, 0.047, 0.053, 1.045)
+          for (const dx of [-2.29, 0, 2.29]) f.face('flat', iron, x + dx - 0.03, y + 0.29, 0.06, 0.71, 1.061)
+        }
+      }
+    }
+  }
+  // The raised roof is cruciform. Keep the roof camera low elsewhere.
+  for (const [v, width, d] of [
+    [-24, 10.99, 11.92],
+    [-14.56, 5.71, 6.96],
+    [-33.44, 5.71, 6.96],
+  ]) {
+    const pent = volume(w, 9.6, v, width, d, 155.76, 160.74)
+    shell(b, parts, pent.p, pent.base, pent.top, stone)
+  }
+}
+
 export function taylorNorth(b: Batch, world: Walker, lot: Building): boolean {
   const parts: Part[] = []
   if (lot.id === '0131066' && lot.p.length === 13 && lot.p[8][0] === -284.34) blueHouse(b, lot, parts)
@@ -566,6 +771,7 @@ export function taylorNorth(b: Batch, world: Walker, lot: Building): boolean {
   else if (lot.id === '0051475' && lot.p.length === 9 && lot.p[2][0] === -284.86) mintHouse(b, world, lot, parts)
   else if (lot.id === '0073334' && lot.p.length === 6 && lot.p[0][0] === -284.38) corner(b, world, lot, parts)
   else if (lot.id === '0143184' && lot.p.length === 6 && lot.p[1][0] === -266.04) threeArches(b, lot, parts)
+  else if (lot.id === '0003110' && lot.p.length === 38 && lot.p[2][0] === -255.3) tower(b, world, lot, parts)
   else return false
   recordProfile(lot, parts)
   for (const { p, base, top } of parts) world.wall(p, base, top)
