@@ -5,6 +5,14 @@ import { verifiedStreet, differences, inspected, obstructed } from './visualAudi
 
 const changes = [
   {
+    code: '060759803001033',
+    image: 'goldman',
+    title: 'Goldman Tennis Center',
+    note: 'The clubhouse now faces a sunken stadium court. All 16 full courts and five mini courts have markings, nets and fenced surrounds. The entrance passed its street check. The grounds remain open for review.',
+    id: '0011349',
+    shot: '167877286260345',
+  },
+  {
     code: '060750112002002',
     image: 'club',
     title: 'Pacific-Union Club',
@@ -66,7 +74,10 @@ async function start() {
     el('totals').append(box)
   }
   el('rule').textContent =
-    ((counts.verified * 100) / total).toFixed(4) + '% of buildings verified · How blocks are counted'
+    ((counts.verified * 100) / total).toFixed(4) +
+    '% of buildings verified · ' +
+    (counts.verified - 1086).toLocaleString('en-US', { signDisplay: 'always' }) +
+    ' since the 1,086 baseline · How blocks are counted'
   el('region').textContent =
     num(all.length - boundary.length) +
     ' San Francisco blocks and ' +
@@ -122,7 +133,7 @@ async function start() {
     if (!block) return
     history.replaceState(null, '', '#' + selected)
     if (block.code === '060759803001033')
-      el('sites').append(link('Goldman Tennis Center · Site review open ↗', './#walk--4750_1501'))
+      el('sites').append(link('Goldman Tennis Center · Site review open ↗', './#goldman-tennis'))
     for (const r of block.rows) {
       const a = link('', './survey.html#' + r.segment + '/' + r.id)
       a.className = 'row'
@@ -160,6 +171,7 @@ async function start() {
       link('Survey record', './survey.html#' + r.segment + '/' + r.id),
       link('Street photo ↗', 'https://www.mapillary.com/app/?pKey=' + c.shot),
     )
+    if (c.image === 'goldman') el('actions').append(link('Explore courts ↗', './#goldman-tennis'))
     for (const button of el('switches').children)
       button.setAttribute('aria-pressed', String(button.textContent === c.title))
   }

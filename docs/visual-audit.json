@@ -399509,6 +399509,41 @@
           "recordedZ": 22.2
         }
       }
+    },
+    {
+      "id": "0011349",
+      "segment": "3050000",
+      "angle": 4,
+      "baseline": "f99dea71a4d54cf1d6bffa953f7da7990cb4d86a",
+      "source": "9f454dea15e41ba94ed20760747a679cab44e1481c45b14e0d590736b0128a30",
+      "date": "2023-06-13",
+      "photo": "871e17b56dd8a246fe8687c6e76e5b05b996236a45a26638d6e08c7a71ce3707",
+      "model": "e1a54576ced2bb56920917f0dc0f1560831814c9d39b0d43770b42edb7d310d5",
+      "yaw": 1.37,
+      "note": "At the park entrance the old small rectangular building stood off to the southwest. The long clubhouse, its garden wall and the entrance facing the path were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "goldman",
+        "model": "983c1654222ae050cc7bc987ee4e48445fd1a2e97262a5aeb5cdf5f859e22638",
+        "note": "Repeated the west approach, checked a second angle on the path and a third view of the sign. The new clubhouse stands between the entry walk and the lower stadium. This check covers its public entrance frontage. The grounds, planting, court-facing details and exact fence and gate positions remain a separate site review.",
+        "registration": {
+          "source": "9f454dea15e41ba94ed20760747a679cab44e1481c45b14e0d590736b0128a30",
+          "x": -4764.19,
+          "z": 1657.58,
+          "yaw": 1.37,
+          "recordedX": -4764.19,
+          "recordedZ": 1657.58
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "983c1654222ae050cc7bc987ee4e48445fd1a2e97262a5aeb5cdf5f859e22638",
+          "use": "The mixed-use parcel DAGid_154948_20261208 covers park land. The entrance sign, tennis courts and Tennis Coalition facility record identify a tennis clubhouse here.",
+          "roof": "One low storey with a long parapet and a shallow flat roof. The wedge-shaped roof follows the 2023 USGS roof returns at about 79 m above datum, roughly four metres over the approach.",
+          "doors": "A deep break between pale solid wall sections shelters the dark entry doors under a flat canopy. There are three short bollards before the wall and a small sign alongside the opening.",
+          "windows": "The west face is mostly uninterrupted pale masonry, with dark glass inside the entry recess. Glazing faces the courts on the other side as shown in the EHDD project views.",
+          "access": "Walked along the approach past the low wall, turned through the recess and reached the glass doors. The two walk probes stopped inside the recess at local u = -23.82 and -24.18 m and could back out."
+        }
+      }
     }
   ]
 }

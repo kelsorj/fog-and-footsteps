@@ -359,6 +359,7 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
       'golden-gate-park',
       { name: 'Golden Gate Park', x: -6770, z: 1510, yaw: -1.48, pitch: 1.37, zoom: 1.535 },
     ],
+    ['goldman-tennis', { name: 'Goldman Tennis Center', x: -4710, z: 1698, yaw: 1.35, pitch: 0.68, zoom: 0.65 }],
     ['blue-heron', { name: 'Blue Heron Lake', x: -6110, z: 1609, yaw: -1.22, pitch: 1.06, zoom: 1.07 }],
     [
       'strawberry-hill',

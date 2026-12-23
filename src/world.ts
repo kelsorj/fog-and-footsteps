@@ -1,3 +1,4 @@
+import { goldmanCourts, goldmanPlan, goldmanClub, goldmanGrade } from './goldman'
 import { waterMaterial } from './bay'
 import { grantBuilding } from './grantAvenue'
 import { townsendEquipment, townsendPlan } from './townsend'
@@ -447,6 +448,7 @@ export class Relief extends Elevation {
     if (this.parkway && x > -4690 && x < -3645 && z > -1910 && z < -1710)
       return this.parkway.grade(x, z, h)
     if (x > -5280 && x < -5140 && z > -1320 && z < -860) return portalGrade(x, z, h)
+    if (x > -4800 && x < -4726 && z > 1645 && z < 1745) return goldmanGrade(x, z, h)
     if (onNoriega(x, z)) return noriega.height(x, z, h)
     if (onOrtega(x, z)) return ortegaHeight(x, z, h)
     return x < -5410 && z < -2480 ? tollHeight(x, z, h) : h
@@ -819,7 +821,8 @@ function architecture(
   const parts =
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
-      : engine24(batch, item, entry.owned, near) ??
+      : goldmanClub(batch, item, near, entry.owned) ??
+        engine24(batch, item, entry.owned, near) ??
         pierBuilding(batch, item) ??
         zephyr(batch, item, near, entry.owned) ??
         taravalBuilding(batch, item, near, entry.owned,
@@ -1974,6 +1977,10 @@ export class CityWorld {
             data.b = data.b.flatMap((lot) => {
               if (key === '-35_7' && lot.id === '0174954' && attachedPorch(lot, data.b.find(b => b.id === '0121989'))) return []
               if (key === '-36_9' && lot.id === '0175999' && judah44Porch(lot, data.b.find(b => b.id === '0083848'))) return []
+              if (key === '-20_6') {
+                const plan = goldmanPlan(lot)
+                if (plan) return [plan]
+              }
               if (clearStreetLot(lot)) return []
               if (key === '-35_8') {
                 const village = villagePlan(lot)
@@ -2317,6 +2324,7 @@ export class CityWorld {
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
+    if (key === '-19_6') block.colliders.push(...goldmanCourts(b, near, this.player))
     if (near) {
       this.land.details(b, x, z, (u, y, v, width) =>
         block.colliders.push(this.player.box(u, y + 1.6, v, width, 4.6, width)),

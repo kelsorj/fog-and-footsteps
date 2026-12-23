@@ -19,3 +19,14 @@ The inventory covers game buildings, including the playable southern margin. The
 | Nob Hill retail correction, 97f63cd39 | 1,087 | 0 | District-wide change needs individual comparisons |
 | Mason row, 195315a0d | 1,095 | 8 | Side entrance hidden by a gate |
 | Garage and Sacramento, f99dea71a | 1,099 | 4 | Terrace and Mason return still lack clear entrances |
+| [Goldman Tennis Center](http://127.0.0.1:5175/blocks.html#060759803001033) | 1,100 | 1 | Clubhouse entrance checked. Site still open |
+
+## Goldman Tennis Center
+
+[Before](../public/audit/changes/goldman-before.png) · [After](../public/audit/changes/goldman-after.png) · [Explore in 3D](http://127.0.0.1:5175/#goldman-tennis) · [Compare the entrance](http://127.0.0.1:5175/survey.html#3050000/0011349)
+
+The pin by Nancy Pelosi Drive is in Golden Gate Park. The [Tennis Coalition](https://www.tenniscoalitionsf.org/goldman-tennis-center) lists 16 full courts and five mini courts. [EHDD](https://ehdd.com/project/golden-gate-park-tennis-center/) shows the west wall and the glass facing the courts. I compared the mapped court banks with 2022 USDA NAIP imagery, checked the stadium depression and clubhouse roof against 2023 USGS lidar and compared the [public approach](city-survey.md#street-verification) with three June 2023 street views.
+
+- **Building 0011349** passed the five entrance-frontage checks. The former building sat southwest of the current footprint. The replacement has a recessed entrance, pale masonry, a low roof and a glazed court side.
+- **Grounds** remain open. The game now has marked courts, nets, fencing, lighting poles, stepped seats and a separate entrance walk. Walk tests reached the clubhouse doors, passed through a stadium gate and stopped at a fence and three nets. Individual gate locations, seating, light spacing, planting, court-facing details and the rest of the perimeter still need direct comparison. None of the 21 courts adds building credit.
+- **Rendering cost** in the two saved overhead views went from 266 to 272 draw calls and 2,483,550 to 2,520,246 triangles. This is a single camera comparison. The survey inventory and images load separately from the game.

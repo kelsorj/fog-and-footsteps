@@ -1,3 +1,4 @@
+import { paintGoldman, insideGoldman } from './goldman'
 import type { OpenSpaces } from './openSpaces'
 import type { Islands } from './islands'
 import { summitGround, type Summit } from './twinPeaks'
@@ -29,6 +30,7 @@ import { bernalFloor, bernalTrees, paintBernal, bernalGrass } from './bernal'
 
 export const hillStands = new Map<string, typeof sutroCanopy>()
 for (const tree of [...sutroCanopy, ...bernalTrees, ...mclarenTrees, ...(parkCanopy as typeof sutroCanopy)]) {
+  if (insideGoldman(tree[0], tree[1])) continue
   const key = Math.floor(tree[0] / 250) + '_' + Math.floor(tree[1] / 250)
   if (!hillStands.has(key)) hillStands.set(key, [])
   hillStands.get(key)!.push(tree)
@@ -163,6 +165,13 @@ export class LandscapesMap {
     // Append the measured canopy last to keep the seeded trees elsewhere unchanged.
     for (const tree of [...data.planting, ...islands.data.trees, ...(parkPresidioTrees as TreeLocation[])]) {
       const [x, z, height] = tree
+      const h = height ?? (z < 2200 ? 8 : 6) + 10 * rng(),
+        d = h * (height ? 0.57 + 0.18 * rng() : 0.64 + 0.41 * rng())
+      if (insideGoldman(x, z)) {
+        // Keep the two crown variations in sequence for the rest of the city.
+        for (let i = 0; i < 6; i++) rng()
+        continue
+      }
       const size = z < 2200 ? 250 : 500
       const k = (size === 250 ? '' : 'wide-') + Math.floor(x / size) + '_' + Math.floor(z / size)
       if (size === 250) {
@@ -174,9 +183,7 @@ export class LandscapesMap {
         b = new Batch(t, finish)
         stands.set(k, b)
       }
-      const y = t.at(x, z),
-        h = height ?? (z < 2200 ? 8 : 6) + 10 * rng(),
-        d = h * (height ? 0.57 + 0.18 * rng() : 0.64 + 0.41 * rng())
+      const y = t.at(x, z)
       b.solid('trunk', 0x574c3a, x, y + h * 0.35, z, 0.62, h * 0.8, 0.62)
       for (const side of [-1, 1]) {
         b.solid(
@@ -298,6 +305,7 @@ export class LandscapesMap {
     }
     paintSutro(g, x, z, w, d)
     this.waterMap(g, x, z, w, d)
+    paintGoldman(g, x, z, w, d)
     paintKezar(g, x, z, w, d)
     paintCourt(g, x, z, w, d)
     if (x <= -8970 && x + w >= -9100 && z <= 6100 && z + d >= 5980) {
