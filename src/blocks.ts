@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112004000',
+    image: 'sprouleinfill',
+    title: 'Missing Sproule corner',
+    note: 'This separate city parcel had no source footprint. Both garages and the projecting glass bays are visible from Clay. The side entrance is provisional.',
+    walk: './#walk--232_-206',
+    shot: '2978385035794646',
+  },
+  {
+    code: '060750112004000',
+    image: 'claydesign',
+    title: 'Clay shopfront',
+    note: 'The diagonal red entrance and glazed display windows sit beneath two rows of bays.',
+    id: '0014273',
+    shot: '130114963208556',
+  },
+  {
+    code: '060750112004000',
+    image: 'claylettering',
+    title: 'Studio windows',
+    note: 'The lettering follows the shop window in a July 2025 sidewalk photograph.',
+    id: '0014273',
+    shot: '1345060824294526',
+  },
+  {
+    code: '060750112004000',
+    image: 'claycasements',
+    title: 'Casements and rails',
+    note: 'The railings stand clear of the retained photo. The inner door behind the iron gate remains unresolved.',
+    id: '0089342',
+    shot: '653943079740269',
+  },
+  {
     code: '060750112002000',
     image: 'clay1083',
     title: '1083 Clay',
@@ -826,9 +858,9 @@ async function start() {
       el<HTMLImageElement>(side).src = url
       el<HTMLAnchorElement>(side + '-full').href = url
     }
-    const r = blocks.get(c.code)!.rows.find((b) => b.id === c.id)!
+    const r = blocks.get(c.code)!.rows.find((b) => b.id === c.id)
     el('actions').replaceChildren(
-      link('Survey record', './survey.html#' + r.segment + '/' + r.id),
+      r ? link('Survey record', './survey.html#' + r.segment + '/' + r.id) : link('Walk here', c.walk!),
       link('Street photo ↗', 'https://www.mapillary.com/app/?pKey=' + c.shot),
     )
     if (c.image === 'goldman') el('actions').append(link('Explore courts ↗', './#goldman-tennis'))

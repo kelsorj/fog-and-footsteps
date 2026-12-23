@@ -65,6 +65,17 @@ For each linked node, record the result of the visual corner and crossing review
 | Clay at Taylor | 1,162 | 5 | Walked the Taylor and Clay sidewalks in both directions, checked the shops, entered both porches and approached the gates and blue garage. |
 | Oxford, Bacon, Cambridge and Wayland | 1,180 | 5 | Approached 29 entrances and 29 garages, including 13 raised landings. Returned at least 5.15 m from each one. |
 | Clay from Wetmore to Powell | 1,190 | 5 | Walked along Clay in both directions, reached the three recessed landings and tested the garages and shop doors. |
+| Clay storefront and Sproule infill | 1,191 | 4 | Walked Clay and Sproule in both directions, entered the studio recess, climbed the Mason stair and checked the Sproule garage approaches. |
+
+## Clay storefront and Sproule infill
+
+**Additional site at the east corner of Clay and Sproule** · The city parcel DAGid_161266_20261208 has two residential units. The source tile has an empty gap between the casement house and Sproule Lane. The 2023 returns show a separate roof near 91.5 m and a higher short section near 93.8 m. I compared the [2022 corner view](https://www.mapillary.com/app/?pKey=2978385035794646) and the [2025 sidewalk view](https://www.mapillary.com/app/?pKey=1268814758216713), then modeled the two garage openings, stone walls, projecting glass and stepped roof. Both garage approaches and the sidewalk pass the walking test. Confirm the side entrance, rear elevation and upper roof detail before sign-off. This site is outside the original inventory and adds no pass.
+
+[Before](../public/audit/changes/sprouleinfill-before.png) · [After](../public/audit/changes/sprouleinfill-after.png)
+
+The [Clay frontage west of Mason](http://127.0.0.1:5175/blocks.html#060750112004000) has a mixed-use corner, two projecting fire escapes and a separate Mason stair. The photographed casements uphill are brighter. The studio sign reflects the July 2025 view. Current tenancy remains unconfirmed.
+
+Clay shopfront ([before](../public/audit/changes/claydesign-before.png), [after](../public/audit/changes/claydesign-after.png)) · Studio windows ([before](../public/audit/changes/claylettering-before.png), [after](../public/audit/changes/claylettering-after.png)) · Casements and rails ([before](../public/audit/changes/claycasements-before.png), [after](../public/audit/changes/claycasements-after.png))
 
 ## Clay from Wetmore to Powell
 

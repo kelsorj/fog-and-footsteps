@@ -400977,7 +400977,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "clay-three-bays",
-        "model": "2e57b4002ed5dbc2c6a0d916646def90928a07d889fb9efff1911c7ca460bcc6",
+        "model": "e3bd5a5c48cd8764eaf20b492a7376d6da8fd48469ad191939a5d800b0225e66",
         "note": "Checked the gate against the closer July 2025 photograph as well as the view from across Clay. The circular iron pattern and sculpted cornice are simplified. The curbside approach is clear.",
         "registration": {
           "source": "9a7a5026f67788c6c342aa0c23d5aa1877333e805ffdefc5848680036fa733d0",
@@ -400989,7 +400989,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "2e57b4002ed5dbc2c6a0d916646def90928a07d889fb9efff1911c7ca460bcc6",
+          "render": "e3bd5a5c48cd8764eaf20b492a7376d6da8fd48469ad191939a5d800b0225e66",
           "use": "Residential DAGid_77252_20261208. The mapped Malvina side is the rear. The primary entrance and garage both face Clay.",
           "roof": "2023 roof points cluster around 88.2 m on the flat upper surface. The middle projection descends lower than its neighbors.",
           "windows": "Three projecting tiers with dark sashes on the ochre wall. The cast ornament below the upper bays is stepped.",
@@ -401047,7 +401047,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "clay-arch",
-        "model": "1909c33fcb800ef0d1f074cb169b393b602071b388d60de6805525fbc96d06ac",
+        "model": "60909f8504e8a453f53023aa3f4e27219eb503b4ebd5e29b0730b50aae7a653c",
         "note": "Compared both angled projections, the narrow left door and garage, and the dark entry above the steps. Fine brick joints and the inner vestibule are simplified.",
         "registration": {
           "source": "ae0c313f378cd209b270d237b700b86e6f7fec041464e8bb6dda8bc536874072",
@@ -401059,7 +401059,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "1909c33fcb800ef0d1f074cb169b393b602071b388d60de6805525fbc96d06ac",
+          "render": "60909f8504e8a453f53023aa3f4e27219eb503b4ebd5e29b0730b50aae7a653c",
           "use": "Residential DAGid_77250_20261208. The Clay frontage includes a raised entry and a lower service door.",
           "roof": "2023 roof points on the main flat volume cluster near 86 m. The two bay bases stop high above the street.",
           "windows": "Two separate brown upper bays with dark side lights. Both banks project over a darker street base.",
@@ -401878,7 +401878,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "clay-sproule-corner",
-        "model": "34d20a48b4b5c198ab98dbc5409af3bdbe65f6e49be892c65fe5d60399b00d09",
+        "model": "9ae864b18a1c0e1a52fdd16a107e4093b73df1f0f0dedb643a4c683795f9b94d",
         "note": "Rechecked from Clay and along Sproule Lane. The lower garage and taller gated stair now follow the slope. The round corner bay steps out over the garage, with smaller projections and basement openings along the lane. The 2023 roof reaches 92.57 m with front trim near 93.15 m. The gate and shade hide the inner door.",
         "registration": {
           "source": "f7ce8fca03742cd0a97aed4e8e415534a21868c2ddaceda6152bb036c5071b00",
@@ -403214,6 +403214,67 @@
           "windows": "Wide windows with three-light transoms flank a central stack of iron fire escapes. The upper downhill-facing Powell view also shows a boarded top opening on the left.",
           "doors": "The August 2025 view shows brown boards across the lower openings below the raised bays. Normal active street doors are not visible.",
           "access": "Approached from Powell at two positions. The middle wall stopped the walker at x = -10.89 and the rising bay side at -10.06. Walked the Clay block from x = -130 to -7.73 and back to -130.75."
+        }
+      }
+    },
+    {
+      "id": "0014273",
+      "segment": "8642000",
+      "angle": 4,
+      "baseline": "523c7d2513be7fb55e540a66959c61753df54c7e",
+      "source": "ebf1c18d7c7ec6de82e4f87127c0112da3afe546b62d73c202366f5a5b4ed54c",
+      "date": "2022-06-10",
+      "photo": "1ddbd1cdc0f70960c85044ffa6fd04fbbba169ffe1856034f1c682f85d369352",
+      "model": "cf8f84bffe475b33454e45ba27668ece6970c56679b03595a1745afe83f0a9c5",
+      "yaw": 1.88,
+      "note": "A single apartment wall came down to the corner with generic windows. There was no red corner door or shop and no apartment stair on Mason.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-mason-design",
+        "model": "d387cf5955ab807ac9114d038002164f6098be6098949178b357017903661751",
+        "note": "Compared across both streets and checked the shop lettering in the 2025 footway photograph. The diagonal red double door, separate entry, two fire escapes and timber bay colors follow those views. The interior, ornamental brackets, tread count and window grilles are simplified.",
+        "registration": {
+          "source": "ebf1c18d7c7ec6de82e4f87127c0112da3afe546b62d73c202366f5a5b4ed54c",
+          "x": -156.37,
+          "z": -205.96,
+          "yaw": 1.88,
+          "recordedX": -156.37,
+          "recordedZ": -205.96
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d387cf5955ab807ac9114d038002164f6098be6098949178b357017903661751",
+          "use": "Residential DAGid_77232_20261208. The July 2025 sidewalk view also shows the Amy Weaver Design business on the Clay ground floor. Used the mixed frontage in the model.",
+          "roof": "2023 USGS roof points near 82.4 m at the street with a curved center parapet. The raised rear part reaches 85.2 m.",
+          "doors": "Red paired door cut across the corner, recessed glazed pair uphill on Clay and a raised residential entry on Mason.",
+          "windows": "Display panes with high transoms below two levels of angled bays. The gray-green front carries projecting fire escapes.",
+          "access": "Walked both directions on Clay. Approached the storefront at x = -162.85 and entered the recess at x = -169.94. Climbed the Mason stair to x = -159.41."
+        }
+      }
+    },
+    {
+      "id": "0089342",
+      "segment": "4099000",
+      "angle": 4,
+      "baseline": "523c7d2513be7fb55e540a66959c61753df54c7e",
+      "source": "11c27f6b3d5ce7c431c229c873faef9f95086796205f8a01ee247eace7d7fbf1",
+      "date": "2022-06-10",
+      "photo": "d62fa0ce16ef697b4f370ec13e578786d97d612776d9408edda41a7e24197689",
+      "model": "cf540091b0a8c2a4ec02855503b1712e85263486052ea6fca4990d50c6b6cdb4",
+      "yaw": 1.23,
+      "note": "The photographed casements and vented utility panels were almost black. A misplaced tree hid the arch and the entire adjoining structure was absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-casements",
+        "model": "2e9a28fca6ff219c0f47532ffcb2141d177ef7c4fc07388aeaee9cd67153a981",
+        "note": "Retained the casement and vent images. Corrected the shaded exposure, added metal rails and shifted the trunk away from the entry. Approached both sets of vents and reached the gate at z = -197. The gate and tree still obscure the inner door in multiple views. This is a partial check.",
+        "registration": {
+          "source": "11c27f6b3d5ce7c431c229c873faef9f95086796205f8a01ee247eace7d7fbf1",
+          "x": -214.07,
+          "z": -205.82,
+          "yaw": 1.23,
+          "recordedX": -214.07,
+          "recordedZ": -205.82
         }
       }
     }

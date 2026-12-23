@@ -38,3 +38,45 @@ test('Clay bays leave the uphill gates clear and the six treads lead under the u
     }
   }
 })
+
+test('Sproule infill is unique and independent of its neighbors, with open walks on both streets', async (t) => {
+  const server = await createServer({
+    configFile: false,
+    server: { middlewareMode: true, hmr: false, watch: null },
+    optimizeDeps: { noDiscovery: true },
+  })
+  t.after(() => server.close())
+  const { addSprouleCorner, clayAtMason, clayPhoto } = await server.ssrLoadModule('/src/clayAtMason.ts')
+  const { Batch, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
+  const { b: lots } = JSON.parse(readFileSync('public/world/-1_-1.json'))
+  const n = lots.length
+  addSprouleCorner(lots)
+  addSprouleCorner(lots)
+  assert.equal(lots.length, n + 1)
+  const corner = lots.at(-1)
+  assert.equal(corner.id, 'sproule-clay')
+  const next = lots.find((b) => b.id === '0089342')
+  const future = [next, { ...corner, id: 'future-source' }]
+  addSprouleCorner(future)
+  assert.equal(future.length, 2)
+  const shop = lots.find((b) => b.id === '0014273')
+  for (const near of [true, false]) {
+    const b = new Batch({ at: (x) => 78 - 0.11 * (x + 215) }, {})
+    const walls = clayAtMason(b, corner, near)
+    assert.ok(contains(walls[0].p, -219, -190))
+    assert.equal(Math.max(...walls.map((p) => p.top)), 93.77)
+    for (const part of walls) assert.ok(part.p.every(([x, z]) => x > -227 && z > -198))
+    const parts = clayAtMason(b, shop, near)
+    const ground = parts[0].p
+    assert.ok(!contains(ground, -169.93, -196.56))
+    assert.ok(!contains(ground, -158.93, -187.7))
+    assert.equal(parts.filter((p) => p.top < 75).length, near ? 3 : 0)
+    assert.equal(clayAtMason(b, { ...shop, p: shop.p.slice(1) }, near), undefined)
+    const front = new Wall(b, ...next.p[2], ...next.p[3])
+    assert.equal(clayPhoto(front, next.id, 2, 'replaced'), 0xffffff)
+    assert.ok(Array.isArray(clayPhoto(front, next.id, 2, '397069501818179')))
+    for (const s of b.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
+    for (const s of b.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+    if (!near) assert.equal(b.surfaces.has('glass'), false)
+  }
+})

@@ -21,7 +21,7 @@ import { boatHeading, boatView } from './rowing'
 import { atHallidie } from './hallidieSite'
 import { palaceView, atPalace } from './palaceSite'
 import { direction, flightSpeed, overheadHeight } from './flight'
-import { CityWorld } from './world'
+import { CityWorld, loadingWallPhotos } from './world'
 import { loadFacades } from './facades'
 import * as T from 'three'
 import * as R from '@dimforge/rapier3d-compat'
@@ -1668,6 +1668,14 @@ async function boot() {
         if (request !== generation) throw Error('Changed viewpoint')
         world.tick(x, z, sun, 0)
         await new Promise((done) => setTimeout(done, 25))
+      }
+      if (!('roofWidth' in shot)) {
+        const deadline = performance.now() + 8000
+        while (loadingWallPhotos()) {
+          if (request !== generation) throw Error('Changed viewpoint')
+          if (performance.now() > deadline) throw Error('Wall photos still loading. Try this view again.')
+          await new Promise((done) => setTimeout(done, 40))
+        }
       }
       if (request !== generation) throw Error('Changed viewpoint')
       const y = 'roofWidth' in shot ? world.terrain.at(x, z) : walker.at(x, z) + 2.45

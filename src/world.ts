@@ -334,8 +334,8 @@ import { CityRoofs, raisedRoof } from './cityRoofs'
 import { measuredHeight, measuredPlan, measuredRoof, recordProfile } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
 import { clayAtTaylor } from './clayAtTaylor'
-import { clayAtMason } from './clayAtMason'
 import { clayEast, clayEastSite } from './clayEast'
+import { clayAtMason, addSprouleCorner, clayPhoto } from './clayAtMason'
 import { oxfordNorth } from './oxfordNorth'
 import { powellUpperWorld } from './powellUpper'
 import { oxfordHome, oxfordPlan } from './oxfordHomes'
@@ -838,8 +838,8 @@ function architecture(
           near && santiagoStairs(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         moragaCorner(batch, item, near) ??
         clayAtTaylor(batch, item, near, entry.owned) ??
-        clayAtMason(batch, item, near) ??
         clayEast(batch, item, near, entry.owned, near && clayEastSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        clayAtMason(batch, item, near, entry.owned) ??
         oxfordNorth(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         powellUpperWorld(batch, item, near, near && (id === '0097544' || id === '0036221') ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordHome(batch, item, near) ??
@@ -1413,7 +1413,7 @@ function architecture(
       }
       w.face(
         name,
-        white,
+        clayPhoto(w, id, i, photo.photo),
         0,
         start,
         l,
@@ -1513,7 +1513,18 @@ function architecture(
     }
   }
 }
-const loader = new T.TextureLoader()
+// A streamed wall can still be a blank placeholder after the terrain is
+// ready. Only the survey camera waits for these photos. Normal play never
+// blocks on them, and missing files finish through the same load manager.
+const wallImages = new T.LoadingManager()
+const loader = new T.TextureLoader(wallImages)
+let loadingWalls = false
+wallImages.onStart = () => { loadingWalls = true }
+wallImages.onLoad = () => { loadingWalls = false }
+
+export function loadingWallPhotos() {
+  return loadingWalls
+}
 
 export class CityWorld {
   readonly loaded = new Map<string, Loaded>()
@@ -2066,6 +2077,14 @@ export class CityWorld {
               const tower = this.skyline.lots.get(lot.id)
               return tower ? [tower] : []
             })
+            if (key === '-1_-1') {
+              addSprouleCorner(data.b)
+              // Keep the existing trees by the curb instead of in the garage approaches.
+              for (const t of data.t) {
+                if (t[0] === -217.3 && t[1] === -197.9) { t[0] = -219.36; t[1] = -198.87 }
+                if (t[0] === -210.9 && t[1] === -197.6) { t[0] = -209.89; t[1] = -198.94 }
+              }
+            }
             for (const lot of this.additions) {
               const [x, z] = lot.p[0]
               if (keyAt(x, z) === key) data.b.push(lot)
