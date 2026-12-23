@@ -4,6 +4,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
+import block_widths
 import junctions
 import numpy as np
 import shapely as sh
@@ -357,7 +358,7 @@ def transit_island(name, runs):
                 [14, runs[1][0], 11.91, [[609.92, 6544.05], [582.76, 6603.48]]]]
 
 
-def main():
+def survey_lines():
     from geo import geometry
     from sources import CACHE, download
 
@@ -376,15 +377,18 @@ def main():
     rows = json.loads(source.read_bytes())
     if len(rows) >= 15000:
         raise ValueError("Incomplete city curb download")
-    curbs = Curbs(
-        [
-            (geometry(r["the_geom"]).simplify(0.035), r["layer"])
-            for r in rows
-            if r.get("the_geom") and r["layer"] in ("ISLANDS", "CURBS")
-        ]
-    )
+    return [
+        (geometry(r["the_geom"]).simplify(0.035), r["layer"])
+        for r in rows
+        if r.get("the_geom") and r["layer"] in ("ISLANDS", "CURBS")
+    ]
+
+
+def main():
+    curbs = Curbs(survey_lines())
     roads = defaultdict(dict)
     by_name = defaultdict(dict)
+    special = defaultdict(dict)
     lots = []
     ids = []
     retired = retired_segments(json.loads((WORLD / "street-detail.json").read_bytes()))
@@ -393,14 +397,13 @@ def main():
         lots.extend(sh.Polygon(lot["p"]) for lot in tile["b"])
         ids.extend(lot["id"] for lot in tile["b"])
         for name, width, line in tile["r"]:
-            if (
-                not name
-                or replaced(name, line, retired)
-                or name in {"Lawton", "Ortega", "Noriega", "15Th", "Pacheco"}
-            ):
+            if not name or replaced(name, line, retired):
                 continue
             path = tuple(map(tuple, line))
             if len(path) > 1 and path[0] != path[-1]:
+                if name in {"Lawton", "Ortega", "Noriega", "15Th", "Pacheco"}:
+                    special[name][path] = width
+                    continue
                 roads[name, *sorted((path[0], path[-1]))][path] = width
                 by_name[name][path] = width
     records = []
@@ -421,7 +424,18 @@ def main():
     Path("docs/sidewalk-clearance.json").write_text(json.dumps(report, indent=2) + "\n")
     write(OUTPUT, records)
     write(SEGMENTS, additional)
-    junctions.bake(by_name, records, additional, curbs, buildings)
+    previous = measured | {(name, path) for name, _, path, *_ in additional}
+    # Never fit the full road width to one leg of a divided route, even
+    # where the city has no surveyed island separating the two sides.
+    for (name, _, _), runs in roads.items():
+        if len(runs) > 1:
+            previous.update((name, path) for path in runs)
+    for name, paths in by_name.items():
+        for pair in paired_runs(paths):
+            previous.update((name, path) for _, parts in pair for path in parts)
+    blocks = block_widths.fits(curbs, by_name, previous, buildings)
+    write(block_widths.OUTPUT, blocks)
+    junctions.bake(by_name, records, additional, curbs, buildings, blocks, special)
 
 
 def write(path, records):

@@ -1,5 +1,6 @@
 import surveyed from './carriageways.json' with { type: 'json' }
 import curbFits from './curbFits.json' with { type: 'json' }
+import blockWidths from './blockWidths.json' with { type: 'json' }
 import junctions from './junctions.json' with { type: 'json' }
 import junctionCrossings from './junctionCrossings.json' with { type: 'json' }
 import type { Point } from './geometry'
@@ -24,6 +25,11 @@ for (const [name, , a, b] of surveyed as [string, string, Run, Run][]) {
 type CurbFit = [string, number, Point[], number, Point[] | null, number]
 for (const [name, width, path, span, fitted] of curbFits as CurbFit[]) {
   measured.set([name, width, ...path].join(), fitted ? [name, span, fitted, 1] : [name, span, path])
+}
+
+// Undivided roads retain the entire routed path, including intermediate bends.
+for (const [name, width, path, span] of blockWidths as [string, number, Point[], number][]) {
+  measured.set([name, width, ...path].join(), [name, span, path])
 }
 
 // Match the fitted route, including the bends. The two lane ends are

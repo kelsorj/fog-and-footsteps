@@ -254,7 +254,9 @@ export async function checkCity(page, base, reload = (url) => page.goto(url)) {
     const { surfaceAt } = await import('/tools/park-ray.ts')
     const surface = world.loaded.get('0_0').root.getObjectByName('Sidewalks and curbs')
     const rise = (x, z) => surfaceAt(surface, x, z)[1] - world.terrain.at(x, z)
-    return { up: walk(7, 1), down: walk(10.8, -1), edge: rise(120, 9.1), ramp: rise(153, 10) }
+    // The surveyed return runs through (153.11, 10.22). Sample the
+    // lowered walk just behind it, not the open roadway at z = 10.
+    return { up: walk(7, 1), down: walk(10.8, -1), edge: rise(120, 9.1), ramp: rise(153, 10.8) }
   })
   for (const [distance, step, grounded] of [curb.up, curb.down]) {
     assert.ok(distance > 2.8 && Math.abs(step - 0.15) < 0.03 && grounded, JSON.stringify(curb))

@@ -130,3 +130,19 @@ test('adjacent tiles agree on the faces and heights of a diagonal curb', () => {
   const raised = ([, h]) => h > 0
   assert.deepEqual(a.filter(raised), b.filter(raised))
 })
+
+test('measured corner radii agree at a tile seam and never bend the straight approaches', () => {
+  const across = ['Side St', 10, [[244, 0], [244, 250]]]
+  const tile = (x, fit) => {
+    // A radius sample near (250,106) inside the southeast corner.
+    const word = (96 << 24) | (1120 << 12) | (2560 - x * 10)
+    return curbMesh(x, 0, [main, across], undefined, clear, grade, undefined, undefined,
+      fit ? Uint32Array.of(word, 0) : undefined)
+  }
+  const west = tile(0, true)
+  const east = tile(250, true)
+  assert.deepEqual(section(west, 250), section(east, 250))
+  const baseline = tile(250, false)
+  assert.notDeepEqual(section(east, 250), section(baseline, 250))
+  for (const x of [255, 256, 261, 275]) assert.deepEqual(section(east, x), section(baseline, x))
+})

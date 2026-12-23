@@ -68,7 +68,7 @@ test('Young canopies do not change the appearance of the mature trees that follo
         quad: (...args) => branches.push(args),
       },
       [
-        [-6668.1, 2927.2],
+        [-6667.5, 2927.3],
         [-6665, 2893.1],
       ],
       1,
@@ -77,7 +77,7 @@ test('Young canopies do not change the appearance of the mature trees that follo
     return { trunks, branches }
   }
   const sizes = canopyLimits(planting.young[key])
-  for (const pt of ['-6667.6,2917.1', '-6668.7,2931.9', '-6668.1,2927.2']) assert.equal(sizes.get(pt), 0.42)
+  for (const pt of ['-6666.5,2917.2', '-6668,2932', '-6667.5,2927.3']) assert.equal(sizes.get(pt), 0.42)
   const before = run(),
     after = run(sizes)
   assert.ok(after.trunks[0][5] < before.trunks[0][5])

@@ -22,6 +22,10 @@ export function pavingTiles(words: Uint32Array) {
   return groupTiles(words, 0x53465031, 4)
 }
 
+export function cornerTiles(words: Uint32Array) {
+  return groupTiles(words, 0x53464a31, 1)
+}
+
 // The two garage corners precede the two lip corners. Draw the whole
 // quadrilateral in each tile so the panel joints also line up at seams.
 export function paintDriveways(

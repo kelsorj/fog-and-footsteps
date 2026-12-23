@@ -5,6 +5,7 @@ import { StreetDetail, dividedPavement } from '../src/streetDetail.ts'
 import surveyed from '../src/carriageways.json' with { type: 'json' }
 import { openingTiles } from '../src/curbOpenings.ts'
 import curbFits from '../src/curbFits.json' with { type: 'json' }
+import blockWidths from '../src/blockWidths.json' with { type: 'json' }
 const world = 'public/world/'
 const read = (name) => JSON.parse(readFileSync(world + name))
 const detail = read('street-detail.json')
@@ -17,6 +18,9 @@ for (const [p, ...row] of JSON.parse(readFileSync(0))) {
 }
 const originals = new Map()
 const narrowed = new Set()
+for (const [, , path, width] of blockWidths) {
+  if (width < 6) narrowed.add(path.join())
+}
 for (const [, , a, b] of surveyed) {
   for (const [, path, width, mid] of [a, b]) {
     const key = [path[0], ...mid, path.at(-1)].join()
@@ -94,7 +98,8 @@ function parking(path, w, limit, cnn, outer) {
               Math.abs((a - ox) * dz - (b - oz) * dx) < across,
           )
         if (blocked) {
-          d += 0.45
+          // Probe to decimetre precision at driveway and crosswalk edges.
+          d += 0.1
           continue
         }
         spaces.push(side * Math.round(10 * (run + d)))

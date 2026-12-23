@@ -4,6 +4,7 @@ import json
 import math
 import unittest
 
+import block_widths
 import shapely as sh
 from curb_survey import (
     OUTPUT,
@@ -190,3 +191,12 @@ class CurbSurveyTest(unittest.TestCase):
                 )
         self.assertFalse(after - before)
         self.assertGreaterEqual(len(before - after), 1600)
+
+        for name, w, path, span in json.loads(block_widths.OUTPUT.read_bytes()):
+            if span > w:
+                self.assertFalse(
+                    buildings.query(
+                        sh.LineString(path), predicate="dwithin", distance=span / 2 + 1.59
+                    ).size,
+                    (name,path),
+                )

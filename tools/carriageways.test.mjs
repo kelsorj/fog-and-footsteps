@@ -5,10 +5,14 @@ import { StreetDetail, crossingEdge } from '../src/streetDetail.ts'
 import { CarFlow } from '../src/carFlow.ts'
 import { curbMesh } from '../src/curbs.ts'
 import surveyed from '../src/carriageways.json' with { type: 'json' }
+import { cornerTiles } from '../src/curbOpenings.ts'
+import blocks from '../src/blockWidths.json' with { type: 'json' }
 import fits from '../src/curbFits.json' with { type: 'json' }
 import junctions from '../src/junctions.json' with { type: 'json' }
 
 const read = (file) => JSON.parse(readFileSync('public/world/' + file + '.json'))
+const raw = readFileSync('public/world/corner-curbs.bin')
+const corners = cornerTiles(new Uint32Array(raw.buffer, raw.byteOffset, raw.length / 4))
 const map = new StreetDetail(read('street-detail'), {})
 
 test('Measured routes reach every neighboring stream tile and keep both graph nodes', () => {
@@ -48,7 +52,7 @@ test('A changed turn, name or width cannot inherit a stale curb fit', () => {
 
 test('Single and split curb fits replace every tile copy, only on an exact source match', () => {
   const expected = new Map()
-  for (const [name, w, p, span, q] of fits) {
+  for (const [name, w, p, span, q] of [...fits, ...blocks]) {
     const key = JSON.stringify([name, w, p])
     assert.ok(!expected.has(key))
     expected.set(key, JSON.stringify(q ? [name, span, q, 1] : [name, span, p]))
@@ -67,7 +71,7 @@ test('Single and split curb fits replace every tile copy, only on an exact sourc
       found.add(source)
     }
   }
-  assert.equal(found.size, fits.length)
+  assert.equal(found.size, fits.length + blocks.length)
 })
 
 test('Divided pavement follows the block tangent through every tile, without moving graph nodes', () => {
@@ -115,6 +119,9 @@ test('The Guerrero curb stays straight all the way to both crosswalks at 14th', 
       details,
       () => {},
       () => 0,
+      undefined,
+      undefined,
+      corners.get(key),
     )
     for (const i of gutter) {
       const dx = positions[i * 3] + 1744.71,
@@ -151,6 +158,9 @@ test('Guerrero has raised walks on both sides of 14th and across the southern ti
       details,
       () => {},
       () => 0,
+      undefined,
+      undefined,
+      corners.get(key),
     )
     const raised = new Set()
     for (let i = 0; i < positions.length; i += 3) {

@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 import shapely as sh
-from crossings import crossing_trims
+from crossings import CrossingConflict, crossing_trims
 
 OUTPUT = Path("src/junctions.json")
 CROSSINGS = Path("src/junctionCrossings.json")
@@ -246,7 +246,7 @@ def fit_crossings(detail, routes, rows, nodes):
             if (
                 hit.geom_type != "LineString"
                 or hit.is_empty
-                or not max(2.5, 0.65 * length) <= hit.length <= 1.5 * length
+                or not max(2.5, 0.55 * length) <= hit.length <= 2 * length
             ):
                 continue
             p, q = sh.get_coordinates(hit)[[0, -1]]
@@ -255,7 +255,7 @@ def fit_crossings(detail, routes, rows, nodes):
             if shift or max(np.linalg.norm(p - a), np.linalg.norm(q - b)) > 0.35:
                 adjusted[i] = [*np.round([*p, *q], 2).tolist(), kind]
             break
-    trims = crossing_trims(adjusted)
+    trims = compatible_trims(detail["marks"], adjusted)
     # Also save any new shared-ramp paint insets on adjacent, unchanged marks.
     return [
         [original, adjusted[i], trims.get(i)]
@@ -264,18 +264,34 @@ def fit_crossings(detail, routes, rows, nodes):
     ]
 
 
+def compatible_trims(originals, adjusted):
+    # A longer crossing can run through a neighbouring stripe band at a
+    # shared ramp. Retain the mapped paths for just the conflicting group.
+    # Each retry restores at least one path, or fails on invalid source data.
+    while True:
+        try:
+            return crossing_trims(adjusted)
+        except CrossingConflict as conflict:
+            restore = [i for i in conflict.indices if adjusted[i] != originals[i]]
+            if not restore:
+                raise
+            for i in restore:
+                adjusted[i] = originals[i]
+
+
 def write(path, rows):
     path.write_text(
         "[\n" + ",\n".join(json.dumps(r, separators=(",", ":")) for r in rows) + "\n]\n"
     )
 
 
-def bake(roads, measured, additional, curbs, buildings):
+def bake(roads, measured, additional, curbs, buildings, blocks, special):
     detail = json.loads(Path("public/world/street-detail.json").read_bytes())
     marks = sh.STRtree(
         [sh.LineString([(x, z), (u, v)]) for x, z, u, v, _ in detail["marks"]]
     )
-    routes = list(fitted_routes(roads, measured, additional))
+    widths = [[*row, None, 0] for row in blocks]
+    routes = list(fitted_routes(roads, measured, additional + widths))
     rows = junctions(routes, curbs, buildings, marks)
     nodes = {
         path[i]
@@ -291,6 +307,8 @@ def bake(roads, measured, additional, curbs, buildings):
         len({r[0] for r in rows}),
         "streets",
     )
+    nodes.update(path[i] for _, _, path, _ in blocks for i in (0, -1))
+    routes.extend(fitted_routes(special, [], []))
     crossings = fit_crossings(detail, routes, rows, nodes)
     print(len(crossings), "crossing adjustments")
     write(OUTPUT, rows)

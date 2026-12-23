@@ -4,6 +4,12 @@ import numpy as np
 import shapely as sh
 
 
+class CrossingConflict(ValueError):
+    def __init__(self, message, pairs):
+        super().__init__(message)
+        self.indices = set(pairs.ravel().tolist())
+
+
 def crossing_trims(marks):
     """Return sparse start/end paint insets, in metres along the mapped paths."""
     if not marks:
@@ -45,10 +51,14 @@ def crossing_trims(marks):
     np.maximum.at(
         trims, (pairs, side), np.minimum(np.ceil(hi[:, None] * 100 + 5) / 100, limit)
     )
-    if np.any(
+    short = (
         trims.sum(axis=1) > np.linalg.norm(points[:, 1] - points[:, 0], axis=1) - 1.999
-    ):
-        raise ValueError("Crossing paint shorter than two metres, inspect shared ramps")
+    )
+    if short.any():
+        raise CrossingConflict(
+            "Crossing paint shorter than two metres, inspect shared ramps",
+            pairs[short[pairs].any(axis=1)],
+        )
     # A mid-block intersection may be impossible to clear by trimming ends.
     # Check the rounded result for the original pairs, including both-end trims.
     axis = points[:, 1] - points[:, 0]
@@ -57,5 +67,8 @@ def crossing_trims(marks):
     paint = sh.buffer(sh.linestrings(inset), 1.5, cap_style="flat")
     hits = sh.intersects(paint[pairs[:, 0]], paint[pairs[:, 1]])
     if hits.any():
-        raise ValueError(f"Crossing paint still overlaps at pairs {pairs[hits].tolist()}")
+        raise CrossingConflict(
+            f"Crossing paint still overlaps at pairs {pairs[hits].tolist()}",
+            pairs[hits],
+        )
     return {i: row.tolist() for i, row in enumerate(trims) if row.any()}

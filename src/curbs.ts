@@ -25,6 +25,7 @@ function stroke(
   radius: number,
   margin: number,
   bearings?: Float32Array,
+  corners?: Float32Array,
 ) {
   const reach = radius + margin
   const left = Math.max(0, Math.ceil(Math.min(x, u) - reach))
@@ -47,9 +48,9 @@ function stroke(
       if (bearings) {
         // Round the inside corner where two roads meet. Parallel strokes,
         // including the two sides of a divided boulevard, retain their width.
-        if (previous < 5 && Math.abs(previous - gap) < 3) {
+        if (previous < 5 && Math.abs(previous - gap) < 5) {
           const angle = Math.sin(bearings[k] - heading)
-          const blend = 3 * angle * angle
+          const blend = (3 + (corners?.[k] ?? 0)) * angle * angle
           const overlap = blend - Math.abs(previous - gap)
           if (overlap > 0) nearest -= (overlap * overlap) / (4 * blend)
         }
@@ -65,6 +66,24 @@ function stroke(
 type Detail = Pick<StreetData, 'marks' | 'paths'>
 type Cut = (a: Point, b: Point, radius: number) => void
 
+// Only the smooth union of intersecting strokes uses these measured
+// radii. Keep the straight road edges and the medians at their full widths.
+function fitCorners(field: Float32Array, words: Uint32Array) {
+  for (const word of words) {
+    const x = ((word & 4095) - 60) / 10,
+      z = (((word >>> 12) & 4095) - 60) / 10
+    const blend = (word >>> 24) / 20
+    if (blend < 1.4 || blend > 4.8) continue
+    for (let j = Math.max(0, Math.ceil(z - 6)); j <= Math.min(size, z + 6); j++) {
+      for (let i = Math.max(0, Math.ceil(x - 6)); i <= Math.min(size, x + 6); i++) {
+        const k = j * stride + i
+        const weight = unit((6 - Math.hypot(i - x, j - z)) / 3)
+        field[k] += (blend - 3) * weight
+      }
+    }
+  }
+}
+
 export function curbMesh(
   x: number,
   z: number,
@@ -74,11 +93,14 @@ export function curbMesh(
   ground: (x: number, z: number) => number,
   customSurface?: (x: number, z: number) => boolean,
   driveway?: (i: number, j: number, depth: number) => number,
+  corners?: Uint32Array,
 ) {
   if (!roads.some(([name, w]) => sidewalkStreet(name, w))) return
   const distance = new Float32Array(stride * stride).fill(6)
   const bearings = new Float32Array(distance.length)
-  const crossings = new Float32Array(distance.length).fill(4)
+  // Reuse this scratch space for the crossing distances once the curbs are set.
+  const crossings = new Float32Array(distance.length)
+  if (corners) fitCorners(crossings, corners)
   const clearance = new Float32Array(distance.length).fill(4)
   const cut: Cut = ([a, b], [u, v], radius) => stroke(clearance, a - x, b - z, u - x, v - z, radius, 3)
   for (const [name, w, path] of roads) {
@@ -86,10 +108,11 @@ export function curbMesh(
     for (let j = 1; j < path.length; j++) {
       const [a, b] = path[j - 1],
         [u, v] = path[j]
-      stroke(distance, a - x, b - z, u - x, v - z, w / 2, 5, bearings)
+      stroke(distance, a - x, b - z, u - x, v - z, w / 2, 5, bearings, corners && crossings)
       if (!raised) cut(path[j - 1], path[j], w / 2 + width)
     }
   }
+  crossings.fill(4)
   // Use the full pedestrian routes, before the stripe ends were trimmed.
   // Crossing lines end just inside the road. Carry the center of each
   // landing into the sidewalk so a sloped approach can meet the paint.

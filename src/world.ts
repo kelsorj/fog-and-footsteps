@@ -355,7 +355,7 @@ import { groveBuilding, groveTrees } from './sloatGrove'
 import { motorCourt, oceanPark } from './oceanPark'
 import { sloatWings } from './sloatPlan'
 import { zooFront, zooGround } from './zooFront'
-import { drivewaySlope, openingTiles, paintDriveways, pavingTiles } from './curbOpenings'
+import { cornerTiles, drivewaySlope, openingTiles, paintDriveways, pavingTiles } from './curbOpenings'
 import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
 import { mLineBridge } from './mLine'
@@ -1490,6 +1490,7 @@ export class CityWorld {
   private entries: Uint32Array = new Uint32Array()
   private approaches = new Map<string, Uint32Array>()
   private openings = new Map<string, Uint32Array>()
+  private corners = new Map<string, Uint32Array>()
   private projections: BayCatalog = {}
   private angledDrives: Uint32Array = new Uint32Array()
   private garages: Uint32Array = new Uint32Array()
@@ -1526,6 +1527,7 @@ export class CityWorld {
       projections,
       foundations,
       openings,
+      corners,
       paving,
       bayPaving,
       angledDrives,
@@ -1551,6 +1553,7 @@ export class CityWorld {
       read<BayCatalog>('bay-garages').catch(() => ({})),
       loadPairs(url + 'raised-entries.bin'),
       loadPairs(url + 'curb-openings.bin'),
+      loadPairs(url + 'corner-curbs.bin'),
       loadPairs(url + 'driveway-paving.bin'),
       loadPairs(url + 'bay-paving.bin'),
       loadPairs(url + 'angled-drives.bin'),
@@ -1594,6 +1597,7 @@ export class CityWorld {
       }
     }
     world.openings = openingTiles(openings)
+    world.corners = cornerTiles(corners)
     world.roofProfiles = roofProfiles
     world.flatRoofs = flatRoofs
     world.roofSections = roofSections
@@ -2148,6 +2152,7 @@ export class CityWorld {
         creekDeck(u, v) !== undefined ||
         (u > -5590 && u < -5440 && v > -2650 && v < -2500),
       drivewaySlope(this.openings.get(keyAt(x, z))),
+      this.corners.get(keyAt(x, z)),
     )
   }
   // The driveway survey replays this stage on candidate lots before it

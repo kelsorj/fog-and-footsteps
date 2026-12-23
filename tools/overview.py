@@ -5,6 +5,7 @@ All inputs are local game geometry. Does not read the imagery cache or credentia
 import json
 from pathlib import Path
 
+import block_widths
 import junctions
 import numpy as np
 import pier70
@@ -42,6 +43,9 @@ def bake(land_only=False):
             )
     for name, width, path, span, fitted, _ in json.loads(Path("src/curbFits.json").read_bytes()):
         measured[name, width, tuple(map(tuple, path))] = span, tuple(map(tuple, fitted or path))
+    for name, width, path, span in json.loads(block_widths.OUTPUT.read_bytes()):
+        line = tuple(map(tuple, path))
+        measured[name, width, line] = span, line
     junction_fits = {}
     for key, path, openings in junctions.surfaces(json.loads(junctions.OUTPUT.read_bytes())):
         junction_fits[key] = path
@@ -106,7 +110,11 @@ def bake(land_only=False):
             protected=[spaces["fort"]["walls"]],
             ages=json.loads(Path("tools/tree_years.json").read_bytes())["trees"],
             driveways=driveway_paths(
-                buildings, np.fromfile(WORLD / "driveways.bin", dtype="<u4").reshape(-1, 2),
+                buildings,
+                np.vstack([
+                    np.fromfile(WORLD / layer, dtype="<u4").reshape(-1, 2)
+                    for layer in ("driveways.bin", "angled-drives.bin")
+                ]),
                 json.loads((WORLD / "bay-garages.json").read_bytes()),
             ),
         )

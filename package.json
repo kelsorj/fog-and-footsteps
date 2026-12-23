@@ -31,6 +31,7 @@
     "survey:coverage": "node tools/visual-coverage.mjs",
     "survey:openings": ".venv/bin/python tools/curb_openings.py && .venv/bin/python tools/driveway_paving.py",
     "survey:stairs": ".venv/bin/python tools/entrance_stairs.py",
+    "survey:intersections": ".venv/bin/python tools/intersection_audit.py",
     "survey:curbs": ".venv/bin/python tools/curb_survey.py && .venv/bin/python tools/overview.py --land-only",
     "survey:angles": ".venv/bin/python tools/street_angles.py",
     "survey:lidar": ".venv/bin/python tools/lidar_survey.py",
