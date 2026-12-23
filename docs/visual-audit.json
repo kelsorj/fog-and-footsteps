@@ -399790,6 +399790,76 @@
           "access": "Walked the sidewalk and reached the large gate at z 96.32 and the small west door at z 96.27 without passing through either."
         }
       }
+    },
+    {
+      "id": "0019235",
+      "segment": "12440000",
+      "angle": 4,
+      "baseline": "955cee86ec7bde40d8ec6e000820b4c127654235",
+      "source": "f90c90ea2d02addd7231b07048c2e6800ec6d8fba534f0a407f07fedf2f904f6",
+      "date": "2025-08-18",
+      "photo": "beeb773cf20724c9e04b5ca6b3398c2734250dfd1e0e9c003291bf72dc87dc9e",
+      "model": "ea3698e74ad0a33875e95c71952264e2100d2c1c34fe4e45d0c13c00592a2440",
+      "yaw": 0.18,
+      "note": "An artificial stepped cream base with a central door and rectangular upper windows hid the actual downhill gate and projecting bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-fronts",
+        "model": "67e31d64a3a29b517825c3b128636fe9f415d9e3547d8c2a1e30d8c1140bc415",
+        "note": "Checked the gray front against August 2025 and June 2022 images. The grille, uphill utility opening and triplets of lower windows are distinct. Tree positions, brackets and the unseen interior remain approximate.",
+        "registration": {
+          "source": "f90c90ea2d02addd7231b07048c2e6800ec6d8fba534f0a407f07fedf2f904f6",
+          "x": -294.57,
+          "z": 64.8,
+          "yaw": 0.18,
+          "recordedX": -294.57,
+          "recordedZ": 64.8
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "67e31d64a3a29b517825c3b128636fe9f415d9e3547d8c2a1e30d8c1140bc415",
+          "use": "Residential building uphill of Pine Taylor Market, with its own gated pedestrian entry facing Taylor.",
+          "roof": "Two upper floors with bowed windows and a lower row of triplets. The roof plateau is near 87.82 m in the 2023 scan.",
+          "doors": "The downhill opening has a shallow arch, closely spaced horizontal metal bars and a call box. A smaller pale door sits under the uphill windows.",
+          "windows": "Two pale gray projecting bays with dark window trim, white sills and corbels. Short windows follow the grade above the gray base.",
+          "access": "Walked the public sidewalk uphill and downhill. Approaches from x -287.90 stopped at x -284.51 at the high door and at the gate."
+        }
+      }
+    },
+    {
+      "id": "0036438",
+      "segment": "12440000",
+      "angle": 4,
+      "baseline": "955cee86ec7bde40d8ec6e000820b4c127654235",
+      "source": "b8fd81a0bd014ed02d6b2961f14fea530117b2e4f307379ff27933ec69844fd3",
+      "date": "2022-06-08",
+      "photo": "6268ffe35ffac16c1719cc000c8238d24c902b6d0537b3b8e22728c0ceb8b403",
+      "model": "71d16d01f397522a09f44d73fd69ed2cee84ad0ba224b615d91d3ec1137a22ae",
+      "yaw": -0.34,
+      "note": "The brown apartment wall lacked the uphill stair and the low garage door. It extended the upper bays down to sidewalk grade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-fronts",
+        "model": "e748964300578f490b23e9bd697dba04032f7ce843bba1491dd0f1c03c28a40c",
+        "note": "Compared the stair and garage with June 2022 and August 2021 frames. A closer August 2025 angle showed two doors under the porch. Pane divisions and the arch are approximate.",
+        "registration": {
+          "source": "b8fd81a0bd014ed02d6b2961f14fea530117b2e4f307379ff27933ec69844fd3",
+          "x": -292.45,
+          "z": 59.01,
+          "yaw": -0.34,
+          "recordedX": -292.45,
+          "recordedZ": 59.01
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e748964300578f490b23e9bd697dba04032f7ce843bba1491dd0f1c03c28a40c",
+          "use": "Clapboard residence directly south of the service lane, with a garage below the downhill windows.",
+          "roof": "The two projecting upper floors rise above a tall occupied floor and partly exposed basement. Front roof returns are near 89.57 m.",
+          "doors": "The covered uphill stair reaches a pair of dark doors. A separate tan garage door faces Taylor on the low side.",
+          "windows": "Warm horizontal boards, white projecting sills and angled bay windows. Tall barred windows sit above a lower single opening beside the garage.",
+          "access": "Climbed the porch to x -282.37. The separate garage approach stopped at x -284.24. Walked the sidewalk in both directions."
+        }
+      }
     }
   ]
 }

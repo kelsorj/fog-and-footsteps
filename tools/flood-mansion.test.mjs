@@ -229,3 +229,23 @@ test('Pine frontages share materials, keep the stairs walkable and use the Taylo
   assert.deepEqual(walls.at(-1), changed.p)
   assert.ok(!fallback.surfaces.has('label'))
 })
+
+test('Taylor follows the hill and keeps the stair clear below the upper bays', async (t) => {
+  const { architecture, measuredRoof, Batch, ground } = await district(t)
+  const lots = JSON.parse(readFileSync('public/city/block-0-1.json')).buildings
+  const batch = new Batch(ground, { leaves: {} })
+  const walls = [], boxes = []
+  const pair = ['0019235', '0036438'].map((id) => lots.find((lot) => lot.id === id))
+  const source = structuredClone(pair)
+  architecture(batch, pair, { wall: (p) => walls.push(p), box: (...args) => boxes.push(args) })
+  assert.deepEqual(source, pair)
+  assert.equal(measuredRoof(pair[0], -283, 67), 87.82)
+  assert.equal(measuredRoof(pair[1], -283, 56), 89.57)
+  assert.ok(walls[0].every(([x]) => x >= -284.18))
+  assert.ok(walls[1].some(([x,z]) => Math.abs(x + 282.04) < 0.001 && z < 56))
+  const steps = boxes.filter(([, , z]) => Math.abs(z - 55.78) < 0.01)
+  assert.equal(steps.length, 6)
+  assert.ok(steps.every(([x,y],i) => !i || x > steps[i-1][0] && y > steps[i-1][1]))
+  assert.ok(!batch.surfaces.has('label'))
+  for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
+})

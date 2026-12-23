@@ -40,6 +40,7 @@ For each linked node, record the result of the visual corner and crossing review
 | [Goldman Tennis Center](http://127.0.0.1:5175/blocks.html#060759803001033) | 1,100 | 1 | Clubhouse entrance checked. Site still open |
 | [Cushman sidewalk](http://127.0.0.1:5175/blocks.html#060750112002002) | 1,100 | 0 | Same building. West perimeter still open |
 | [Pine from Taylor to Vine](http://127.0.0.1:5175/blocks.html#060750119021003) | 1,107 | 7 | 16 of 23 buildings on this block passed. Other frontages and intersections remain open. |
+| Taylor uphill of Pine | 1,109 | 2 | 18 of 23 buildings passed. California and the gated lane remain open. |
 
 ## Pine Street
 

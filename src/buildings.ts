@@ -1,3 +1,4 @@
+import { taylorFronts } from './taylorFronts'
 import { pineRow } from './pineRow'
 import { hillFront, hillBuilding } from './nobHillFronts'
 import { masonRow } from './masonRow'
@@ -102,7 +103,10 @@ export function architecture(
     const { p, id, base } = item
     const r = random(Number(id))
     const fair = !!physics && id === '0000210'
-    if (physics && (pineRow(b, physics, item) || masonRow(b, physics, item) || hillBuilding(b, physics, item))) continue
+    if (physics && (
+      taylorFronts(b, physics, item) || pineRow(b, physics, item) ||
+      masonRow(b, physics, item) || hillBuilding(b, physics, item)
+    )) continue
     if (physics && id === '0001136' && p.length === 34 && p[0][0] === -180.38) {
       floodMansion(b, physics, item)
       continue
