@@ -335,6 +335,7 @@ import { measuredHeight, measuredPlan, measuredRoof, recordProfile } from './sur
 import { lincolnHigh } from './lincolnHigh'
 import { clayAtTaylor } from './clayAtTaylor'
 import { clayAtMason } from './clayAtMason'
+import { clayEast, clayEastSite } from './clayEast'
 import { oxfordNorth } from './oxfordNorth'
 import { powellUpperWorld } from './powellUpper'
 import { oxfordHome, oxfordPlan } from './oxfordHomes'
@@ -838,6 +839,7 @@ function architecture(
         moragaCorner(batch, item, near) ??
         clayAtTaylor(batch, item, near, entry.owned) ??
         clayAtMason(batch, item, near) ??
+        clayEast(batch, item, near, entry.owned, near && clayEastSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordNorth(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         powellUpperWorld(batch, item, near, near && (id === '0097544' || id === '0036221') ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordHome(batch, item, near) ??

@@ -64,6 +64,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Mason at Dawson | 1,159 | 3 | Climbed two Mason stairs and went through the Clay arch. Checked both sidewalks, the basement doors, garage and corner. |
 | Clay at Taylor | 1,162 | 5 | Walked the Taylor and Clay sidewalks in both directions, checked the shops, entered both porches and approached the gates and blue garage. |
 | Oxford, Bacon, Cambridge and Wayland | 1,180 | 5 | Approached 29 entrances and 29 garages, including 13 raised landings. Returned at least 5.15 m from each one. |
+| Clay from Wetmore to Powell | 1,190 | 5 | Walked along Clay in both directions, reached the three recessed landings and tested the garages and shop doors. |
+
+## Clay from Wetmore to Powell
+
+The [Clay side of the Powell block](http://127.0.0.1:5175/blocks.html#060750112002000) now follows ten additional street views. The low salon and its taller neighbor follow the 2025 photographs. The condition of the storefront may have changed. The garage interiors, ornament and railings are simplified.
+
+1083 Clay ([before](../public/audit/changes/clay1083-before.png), [after](../public/audit/changes/clay1083-after.png)) · Wetmore corner ([before](../public/audit/changes/wetmoreolive-before.png), [after](../public/audit/changes/wetmoreolive-after.png)) · Blue window band ([before](../public/audit/changes/clayblue-before.png), [after](../public/audit/changes/clayblue-after.png)) · Powell salon ([before](../public/audit/changes/powellsalon-before.png), [after](../public/audit/changes/powellsalon-after.png)) · Powell fire escape ([before](../public/audit/changes/powellescape-before.png), [after](../public/audit/changes/powellescape-after.png))
 
 ## Oxford, Bacon, Cambridge and Wayland
 

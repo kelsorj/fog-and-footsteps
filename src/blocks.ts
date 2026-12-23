@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112002000',
+    image: 'clay1083',
+    title: '1083 Clay',
+    note: 'Central steps and railings replace two shallow entrances between the trees.',
+    id: '0012240',
+    shot: '1327852844710060',
+  },
+  {
+    code: '060750112002000',
+    image: 'wetmoreolive',
+    title: 'Wetmore corner',
+    note: 'The olive house steps down toward the tiled arch.',
+    id: '0023952',
+    shot: '864258314593996',
+  },
+  {
+    code: '060750112002000',
+    image: 'clayblue',
+    title: 'Blue window band',
+    note: 'A garage and a distinct entry now sit below the horizontal glazing.',
+    id: '0080073',
+    shot: '406578384927033',
+  },
+  {
+    code: '060750112002000',
+    image: 'powellsalon',
+    title: 'Powell salon',
+    note: 'The shop occupies a lower frontage next to the taller apartment house.',
+    id: '0047681',
+    shot: '1554437241668969',
+  },
+  {
+    code: '060750112002000',
+    image: 'powellescape',
+    title: 'Powell fire escape',
+    note: 'A fire escape and boarded windows sit beside the low salon.',
+    id: '0019043',
+    shot: '1812972492974562',
+  },
+  {
     code: '060750259001011',
     image: 'oxfordarches',
     title: 'Three arches',
