@@ -71,7 +71,8 @@ import { gradeWharf, pierHeight } from './wharf'
 import { housingGround } from './housing'
 import { sunnydaleGround } from './sunnydale'
 import { gradeFort, parade } from './fortPoint'
-import { gateLanes, headlands, gradeLanding } from './goldenGate'
+import { bayTraffic } from './bayBridge'
+import { gateTraffic, gateLanes, headlands, gradeLanding } from './goldenGate'
 import { gradeShipyard, yardPaving } from './pier70'
 import { promenade } from './downtownTowers'
 import { gardenPaving } from './moscone'
@@ -1477,6 +1478,9 @@ export class CityWorld {
   readonly waterfront: Waterfront
   private additions: Building[]
   private central: Building[]
+  readonly sea: T.Mesh
+  readonly wetPavement = { value: 0 }
+  readonly decks: Pick<StreetData['approach'][number], 'name' | 'points'>[]
   private streets: StreetDetail
   overview?: Overview
   private uses: Uint32Array = new Uint32Array()
@@ -1606,6 +1610,7 @@ export class CityWorld {
           new Uint8Array(land),
           world.land,
           world.railways,
+          (finish.distant as T.MeshLambertMaterial).map!,
         )
         world.overview = overview
         for (const key of world.loaded.keys()) overview.show(key, false)
@@ -1652,6 +1657,14 @@ export class CityWorld {
     buildKezar(scene, this.terrain, finish, player)
     alignPresidioBuses(net.tables.muni, streetData, (x, z) => this.terrain.at(x, z))
     this.streets = new StreetDetail(streetData, net.atlas)
+    this.decks = [
+      ...streetData.approach,
+      ...streetData.golden,
+      ...streetData.parkway,
+      ...tunnels.tubes,
+      ...gateTraffic(),
+      ...bayTraffic(islandData.span),
+    ]
     gradeSummit(this.terrain, streetData.summit)
     landscapes.planting = parkTrees(planting, landscapes.planting.concat(spaces.trees))
     islandData.trees = parkTrees(planting, islandData.trees)
@@ -1724,6 +1737,7 @@ export class CityWorld {
       new T.PlaneGeometry(120000, 120000),
       new T.MeshStandardMaterial({ color: 0x467f92, roughness: 0.31 }),
     )
+    this.sea = sea
     sea.rotation.x = -Math.PI / 2
     scene.add(sea)
     this.railways = new RailNetwork(tracks)
@@ -1732,7 +1746,41 @@ export class CityWorld {
     if (this.terrain.district(x, z)) return 'Nob Hill'
     const area = this.info.areas.find(([, ring]) => contains(ring, x, z))
     if (area) return area[0]
-    return this.info.southEdge && contains(this.info.southEdge, x, z) ? 'South of San Francisco' : 'San Francisco'
+    return this.info.southEdge && contains(this.info.southEdge, x, z)
+      ? 'South of San Francisco'
+      : 'San Francisco'
+  }
+  // Include transit streets such as Powell at Union Square. The car
+  // network deliberately omits them. Keep the whole rack off corners.
+  bikeCurb([x, z]: Point) {
+    const tile = this.loaded.get(keyAt(x, z))
+    if (!tile) return
+    let best = 18,
+      site
+    for (const [, width, path] of tile.data.r) {
+      if (width < 6 || width > 28) continue
+      for (let i = 1; i < path.length; i++) {
+        const [u, v] = path[i - 1],
+          [p, q] = path[i]
+        const length = Math.hypot(p - u, q - v)
+        const start = i === 1 ? 15 : 6,
+          end = length - (i === path.length - 1 ? 15 : 6)
+        if (end < start) continue
+        const dx = (p - u) / length,
+          dz = (q - v) / length
+        const d = clamp((x - u) * dx + (z - v) * dz, start, end)
+        const side = Math.sign((z - v) * dx - (x - u) * dz) || 1
+        const offset = side * (width / 2 + 0.88)
+        const a = u + dx * d - dz * offset,
+          b = v + dz * d + dx * offset
+        const distance = Math.hypot(x - a, z - b)
+        if (distance < best) {
+          best = distance
+          site = { x: a, z: b, dx: side * dx, dz: side * dz }
+        }
+      }
+    }
+    return site
   }
   name(x: number, z: number) {
     const deck = this.highway.road(x, z, this.player.position.y)
@@ -2168,15 +2216,20 @@ export class CityWorld {
       const plaza = ((x === 0 || x === -250) && z === 750) || (x >= 1000 && x <= 1500 && z >= -500 && z <= 0)
       mat.customProgramCacheKey = () => (plaza ? 'hallidie-ground' : 'city-ground')
       mat.onBeforeCompile = (shader) => {
+        shader.uniforms.wetPavement = this.wetPavement
         shader.uniforms.grainMap = { value: (this.finish.asphalt as T.MeshStandardMaterial).map }
         shader.fragmentShader =
-          'uniform sampler2D grainMap;\n' +
+          'uniform sampler2D grainMap; uniform float wetPavement;\n' +
           shader.fragmentShader.replace(
             '#include <map_fragment>',
             `#include <map_fragment>
           vec3 grit = texture2D(grainMap, vMapUv * 44.0).rgb;
           float variation=clamp(dot(grit,vec3(.3333))*3.4,0.62,1.4);
           diffuseColor.rgb *= mix(variation,1.0,0.48);
+          float wet = wetPavement * (1. - smoothstep(.08,.19,diffuseColor.b));
+          float sheen = pow(1.-abs(normalize(vViewPosition).y), 6.);
+          diffuseColor.rgb *= 1. - wet * .38;
+          diffuseColor.rgb += vec3(.04,.054,.067) * wet * sheen * variation;
           ${plaza ? brickJoints : ''}
         `,
           )

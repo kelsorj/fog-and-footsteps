@@ -34,8 +34,7 @@ export function clockDial() {
   // All faces on a tower share one texture. Refresh on the first visible frame of
   // each minute, including after a sleeping tab or a daylight saving change.
   let lastMinute = -1
-  function update() {
-    const now = Date.now()
+  function update(now = Date.now()) {
     const minute = Math.floor(now / 60000)
     if (lastMinute === minute) return
     lastMinute = minute
@@ -64,6 +63,6 @@ export function clockDial() {
     map.needsUpdate = true
   }
   update()
-  material.onBeforeRender = update
+  material.onBeforeRender = (_, scene) => update(scene?.userData?.sfTime)
   return material
 }

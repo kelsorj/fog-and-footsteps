@@ -84,7 +84,7 @@ try {
     const reason = r.failure()?.errorText
     // A checkCity reload can cancel a pending mocked service poll. Report
     // all other failures, including cancellations outside those navigations.
-    if (reloading && reason === 'net::ERR_ABORTED' && new URL(r.url()).pathname.startsWith('/api/traffic/'))
+    if (reloading && reason === 'net::ERR_ABORTED' && /^\/api\/(traffic|city)\//.test(new URL(r.url()).pathname))
       return
     errors.push(`Failed ${r.url()} (${reason})`)
   })
@@ -100,6 +100,55 @@ try {
   // Reproducible route checks use published service, even if live feeds
   // are temporarily down or a 511 token is configured on this machine.
   await page.route('**/api/traffic/*', (route) => route.fulfill({ json: { status: 'unavailable' } }))
+  await page.route('**/api/city/*', (route) => {
+    const timestamp = Math.floor(Date.now() / 1000)
+    const key = route.request().url().split('/').at(-1)
+    const items = {
+      speeds: [{ route: '1', dir: 'N', point: [-122.469662, 37.791909], mph: 18 }],
+      tide: [{ level: 0.77, trend: 'Rising' }],
+      alerts: [{ name: 'Test advisory', headline: 'Weather test', expires: timestamp + 600 }],
+      stations: [
+        {
+          id: 'sf',
+          name: 'Powell',
+          point: [-122.409, 37.792],
+          bikes: 4,
+          docks: 8,
+          electric: 3,
+          rent: true,
+          returns: true,
+          at: timestamp,
+        },
+      ],
+      closures: [
+        {
+          id: 'work',
+          kind: 'Road closed',
+          active: true,
+          road: 'Sample street',
+          points: [[-122.409, 37.792]],
+          detail: 'Work on road',
+        },
+      ],
+      incidents: [],
+    }
+    return route.fulfill({ json: { timestamp, status: 'ok', items: items[key] } })
+  })
+  await page.route('https://api.open-meteo.com/**', (route) =>
+    route.fulfill({
+      json: {
+        current: {
+          time: Math.floor(Date.now() / 1000),
+          temperature_2m: 57,
+          weather_code: 3,
+          cloud_cover: 93,
+          visibility: 12000,
+          precipitation: 0,
+          wind_speed_10m: 14,
+        },
+      },
+    }),
+  )
   // A slow optional photo catalog used to keep the entire city on the
   // loading screen. Hold the real request until a playable frame is drawn.
   const catalogGate = Promise.withResolvers()
@@ -142,6 +191,59 @@ try {
       yaw: demo.heading(),
       zoom: demo.zoom(),
     }))
+  await page.waitForFunction(
+    () => demo.cars.counts.parked > 0 && document.querySelector('#sf-weather').textContent.includes('57°F'),
+  )
+  // Each 3D layer is opt-in, batched and independent of the map traffic switch.
+  await page.click('#show-layers')
+  const layerState = (name, state) => page.waitForFunction(([name, state]) => {
+    const mesh = demo.city.getObjectByName(name)
+    return mesh.visible === state && Boolean(mesh.geometry.index?.count) === state
+  }, [name, state])
+  await layerState('Road traffic', false)
+  await layerState('Bike lanes', false)
+  await page.click('#traffic-3d')
+  await layerState('Road traffic', true)
+  await page.click('#bike-lanes')
+  await layerState('Bike lanes', true)
+  assert.ok(await page.evaluate(() => demo.traffic.map.overlays.routes.length > 2000))
+  await page.click('#map-flow')
+  assert.equal(await page.locator('#toggle-flow').getAttribute('aria-pressed'), 'false')
+  await layerState('Road traffic', true)
+  await page.click('#traffic-3d')
+  await layerState('Road traffic', false)
+  await layerState('Bike lanes', true)
+  await page.click('#bike-lanes')
+  await layerState('Bike lanes', false)
+  await page.click('#map-flow')
+  await page.keyboard.press('Escape')
+  await page.click('#help')
+  await page.locator('#keys').waitFor({ state: 'visible' })
+  await page.keyboard.press('Escape')
+  await page.click('#clock-mode')
+  await page.waitForFunction(
+    () =>
+      demo.world.sea.position.y > 0.65 &&
+      document.querySelector('#warnings').textContent.includes('Test advisory'),
+  )
+  assert.match(await page.locator('#water-level').textContent(), /Rising/)
+  await page.fill('#set-time', '12:30')
+  await page.selectOption('#weather', 'rain')
+  await page.waitForFunction(
+    () => demo.conditions.wet && !demo.conditions.dark && demo.cars.counts.moving > 0,
+  )
+  assert.ok(
+    await page.evaluate(
+      () => demo.traffic.map.simulation && demo.traffic.samples.every((s) => s.source === 'Schedule'),
+    ),
+  )
+  await page.selectOption('#weather', 'fog')
+  await page.locator('#hour').press('Home')
+  await page.waitForFunction(() => demo.conditions.dark && demo.city.fog.far === 230)
+  await page.selectOption('#weather', 'auto')
+  await page.click('#real-time')
+  await page.keyboard.press('Escape')
+  await page.waitForFunction(() => !demo.traffic.map.simulation && demo.city.fog.far > 230)
   await page.keyboard.press('t')
   await page.locator('#tracker').waitFor({ state: 'visible' })
   await page.waitForFunction(
@@ -149,9 +251,20 @@ try {
       document.querySelector('#muni-status').textContent.includes('unavailable') ||
       document.querySelector('#muni-status').textContent.includes('stale'),
   )
+  await page.click('[data-mode=bikes]')
+  await page.waitForFunction(() =>
+    document.querySelector('#vehicle').textContent.includes('4 bikes available'),
+  )
+  await page.click('[data-mode=roads]')
+  await page.waitForFunction(() => document.querySelector('#vehicle').textContent.includes('Work on road'))
+  await page.waitForFunction(() => document.querySelector('#flow-source').textContent.includes('Caltrans'))
+  assert.ok(await page.locator('#road-key #flow-key').isVisible())
+  await page.click('[data-mode=roads]')
   await checkAircraftRecovery(page)
   await page.click('#replay')
   await page.waitForFunction(() => demo.traffic.samples.some((v) => v.route === 'CA' && Math.abs(v.x) < 50))
+  assert.ok(await page.locator('[data-mode=bikes]').isDisabled())
+  assert.ok(await page.locator('[data-mode=roads]').isDisabled())
   for (const mode of ['bus', 'tram', 'cable', 'caltrain', 'bart']) {
     const row = page.locator('[data-mode="' + mode + '"]')
     assert.ok(Number(await row.locator('b').textContent()) > 0, 'running ' + mode)
@@ -178,6 +291,7 @@ try {
   await page.keyboard.press('p')
   assert.equal(await page.evaluate(() => demo.photos.open), false)
   const start = await state()
+  assert.ok(start.x > 6.45 && start.z > 9.15, 'start clear of both travel lanes at California and Powell')
   const report = await page.evaluate((checkpoints) => {
     const w = demo.walker,
       g = demo.renderer.getContext()
@@ -288,7 +402,7 @@ try {
     ['4', -290],
     ['5', -288],
     ['6', 1.8],
-    ['1', 1.5],
+    ['1', 7.8],
   ]) {
     await page.keyboard.press(key)
     assert.ok(Math.abs((await state()).x - x) < 0.1, 'landmark ' + key)
@@ -450,6 +564,12 @@ try {
   })
   assert.ok(west[0] < -430 && Math.abs(west[1] - 0.882) < 0.15, 'walk beyond the original west border')
   await page.click('#explore')
+  await page.locator('#traffic-settings #flow-key').waitFor({ state: 'visible' })
+  await page.click('#toggle-flow')
+  await page.locator('#flow-key').waitFor({ state: 'hidden' })
+  assert.equal(await page.evaluate(() => demo.traffic.map.showTraffic), false)
+  await page.click('#toggle-flow')
+  await page.locator('#flow-key').waitFor({ state: 'visible' })
   await page.click('#discover')
   await page.waitForFunction(
     () => !document.querySelector('#tracker').open && location.hash.startsWith('#wall-'),

@@ -1,4 +1,5 @@
 import * as T from 'three'
+import type { ApproachRoad } from './westApproach'
 import { rectangle } from './skylineSite'
 import { Batch, clamp, type Elevation, type Building, type Point, type V } from './geometry'
 
@@ -51,6 +52,20 @@ export function gradeLanding(t: Elevation) {
       const blend = clamp(Math.min(14 - Math.abs(along), 23 - Math.abs(across)) / 8, 0, 1)
       t.values[i] += (height - 0.033 * along - t.values[i]) * blend
     }
+}
+
+// Sample the actual deck profile for moving traffic. The atlas below
+// only needs endpoints along the straight section of the bridge.
+export function gateTraffic() {
+  return [-1, 1].map((sign) => {
+    const points: ApproachRoad['points'] = []
+    for (let i = 0; i <= Math.ceil((end - start) / 10); i++) {
+      const s = Math.min(end, start + 10 * i)
+      const [x, y, z] = point(s, sign * 5, deck(s))
+      points.push([x, z, y, 4.68, 3, 3])
+    }
+    return { name: 'Golden Gate Bridge', points: sign < 0 ? points.reverse() : points }
+  })
 }
 
 // The two approaches meet their individual road centerlines at the south

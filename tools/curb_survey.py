@@ -1,4 +1,4 @@
-"""Fit divided surface streets to surveyed curb lines. Run before overview.py."""
+"""Fit surface streets to surveyed curb lines. Run before overview.py."""
 
 import json
 from collections import defaultdict
@@ -10,6 +10,7 @@ from street_rules import replaced, retired_segments
 
 WORLD = Path("public/world")
 OUTPUT = Path("src/carriageways.json")
+SEGMENTS = Path("src/curbFits.json")
 
 
 class Curbs:
@@ -31,7 +32,7 @@ class Curbs:
         return outer, inner
 
 
-def measure(curbs, lane, opposite):
+def measure(curbs, lane, opposite, junctions=()):
     # Exclude the two tapers to the shared junctions. Both remaining runs
     # must stay parallel and face each other over the sampled length.
     a, b = np.array(lane[1:3])
@@ -43,7 +44,16 @@ def measure(curbs, lane, opposite):
     if (np.mean(opposite[1:3], axis=0) - a) @ normal > 0:
         normal *= -1
     cuts = []
-    for point in np.linspace(a, b, 9)[2:7]:
+    points = np.linspace(a, b, 9)[2:7]
+    if junctions:
+        # A side street interrupts the outer curb. Sample both sides of its
+        # opening, never the curb return or the far side of the side street.
+        points = np.linspace(a, b, 17)[3:-3]
+        clear = np.linalg.norm(points[:, None] - junctions, axis=2).min(axis=1) > 10
+        if clear.sum() < 5 or not clear[:3].any() or not clear[-3:].any():
+            return
+        points = points[clear]
+    for point in points:
         hit = sh.LineString([point, point - 15 * normal]).intersection(other)
         if hit.is_empty or hit.geom_type != "Point":
             return
@@ -51,11 +61,12 @@ def measure(curbs, lane, opposite):
     return normal, np.array(cuts)
 
 
-def fit(curbs, pair):
+def fit(curbs, pair, junctions=((), ())):
     if any(len(p) != 4 or w < 7 for p, w in pair):
         return
     (p, _), (q, _) = pair
-    left, right = measure(curbs, p, q), measure(curbs, q, p)
+    left = measure(curbs, p, q, junctions[0])
+    right = measure(curbs, q, p, junctions[1])
     if left is None or right is None:
         return
     samples = np.vstack([left[1], right[1]])
@@ -94,7 +105,8 @@ def fit(curbs, pair):
         # No wider than the original stroke at either edge. Reject a
         # mapping from the other side of a ramp or a service road.
         shift = (outside - inside) / 2
-        if max(outside, inside) > width / 2 + 0.05 or abs(shift) > 1.5:
+        limit = 1.8 if divided and any(junctions) else 1.5
+        if max(outside, inside) > width / 2 + 0.05 or abs(shift) > limit:
             return
         # Include coordinate rounding in the containment bound. Neither
         # straight sections nor junction tapers can encroach on a sidewalk.
@@ -121,6 +133,207 @@ def fit(curbs, pair):
         ):
             return
     return ["island" if divided else "joined", *results]
+
+
+def paired_runs(paths):
+    """Find the two routes between common ends, ignoring same-name degree-two splits."""
+    links = defaultdict(list)
+    for path in sorted(paths):
+        links[path[0]].append(path)
+        links[path[-1]].append(path)
+    used = set()
+    routes = defaultdict(list)
+    for start in sorted(links):
+        if len(links[start]) == 2:
+            continue
+        for edge in links[start]:
+            if edge in used:
+                continue
+            path = [start]
+            parts = []
+            while edge not in used:
+                used.add(edge)
+                parts.append(edge)
+                oriented = edge if edge[0] == path[-1] else edge[::-1]
+                path.extend(oriented[1:])
+                adjacent = links[path[-1]]
+                if len(adjacent) != 2:
+                    break
+                edge = adjacent[1] if adjacent[0] == edge else adjacent[0]
+            if path[-1] != start:
+                routes[start, path[-1]].append((path, parts))
+    for pair in routes.values():
+        if len(pair) == 2 and any(len(parts) > 1 for _, parts in pair):
+            yield pair
+
+
+def frontage_gap(buildings, path, span):
+    if not len(buildings):
+        return np.inf
+    line = sh.LineString(path)
+    return line.distance(buildings.geometries[buildings.nearest(line)]) - span / 2
+
+
+def split_fit(curbs, buildings, paths, pair):
+    """Measure the straight runs together, then restore each source segment."""
+    runs = []
+    junctions = []
+    for path, parts in pair:
+        widths = {paths[edge] for edge in parts}
+        if len(path) < 4 or len(widths) != 1:
+            return
+        axis = sh.LineString([path[1], path[-2]])
+        if sh.hausdorff_distance(axis, sh.LineString(path[1:-1])) > 0.15:
+            return
+        runs.append(([path[0], path[1], path[-2], path[-1]], widths.pop()))
+        junctions.append(
+            list({end for p in parts for end in (p[0], p[-1])} - {path[0], path[-1]})
+        )
+    result = fit(curbs, runs, junctions)
+    if not result:
+        return
+    # A sub-metre island intermittently vanishes between samples of the
+    # one-metre curb mesh. Take a little from each inside edge to keep
+    # the island continuous. Never create a median without survey evidence.
+    inner = 0
+    if result[0] == "island":
+        _, a, b = result
+        gap = sh.LineString(a[3]).distance(sh.LineString(b[3])) - (a[2] + b[2]) / 2
+        inner = max(0, (1.6 - gap) / 2)
+    records = []
+    surfaces = []
+    for i, (path, parts) in enumerate(pair):
+        width, _, span, middle = result[i + 1]
+        # All copies of a side-street node must shift together. Keep the
+        # common junctions at the two ends of the block exactly in place.
+        axis = np.subtract(path[-2], path[1])
+        t = (np.array(path[1:-1]) - path[1]) @ axis / (axis @ axis)
+        if np.any(np.diff(t) <= 0):
+            return
+        # Positive offsets are to the right in the game's south-positive frame.
+        normal = np.array([-axis[1], axis[0]]) / np.linalg.norm(axis)
+        other = np.subtract(pair[1 - i][0][1], path[1])
+        side = 1 if normal @ other < 0 else -1
+        # Roof outlines are extruded down to the ground. Where a bay or
+        # overhang pinches the walk, reserve room at the outside edge along
+        # the whole run. Keep at least 6.6 m for two lanes where available.
+        gap = frontage_gap(buildings, [path[0], *middle, path[-1]], span)
+        outer = min(2, max(0, 1.9 - gap), max(0, span - inner - 6.6))
+        offset = side * normal * (inner - outer) / 2
+        span = float(round(span - inner - outer, 2))
+        points = np.round(
+            middle[0] + t[:, None] * np.subtract(middle[1], middle[0]) + offset, 2
+        )
+        move = np.linalg.norm(points - path[1:-1], axis=1).max()
+        if 2 * move + span > width + 1e-6:
+            return
+        adjusted = dict(zip(path, [path[0], *points.tolist(), path[-1]]))
+        surfaces.append((sh.LineString([adjusted[p] for p in path]), span))
+        for edge in parts:
+            direction = 1 if path.index(edge[0]) < path.index(edge[-1]) else -1
+            records.append(
+                [width, edge, span, [adjusted[p] for p in edge], side * direction]
+            )
+    if result[0] == "joined":
+        # Offsets change the angle of the tapers. Recheck after rounding.
+        (a, wa), (b, wb) = surfaces
+        radius = (wa + wb) / 2 - 0.05
+        if not (a.buffer(radius).covers(b) and b.buffer(radius).covers(a)):
+            return
+    return records
+
+
+def single_fit(curbs, path, width):
+    """Narrow a straight, undivided road only when both surveyed curbs agree."""
+    a, b = np.array(path)
+    dx, dz = b - a
+    length = np.hypot(dx, dz)
+    if length < 30:
+        return
+    normal = np.array([-dz, dx]) / length
+    cuts = np.array(
+        [
+            [curbs.edges(p, normal), curbs.edges(p, -normal)]
+            for p in np.linspace(a, b, 9)[2:7]
+        ]
+    )
+    edges = cuts[:, :, 0]
+    if (
+        not np.isfinite(edges).all()
+        or edges.min() < 2
+        or np.ptp(edges, axis=0).max() > 0.6
+    ):
+        return
+    offsets = np.median(edges, axis=0)
+    span = float(round(offsets.sum(), 2))
+    # Preserve the routing line. Reject off-centre surveys, medians and
+    # small differences that can be explained by coordinate rounding.
+    if (
+        np.ptp(offsets) <= 1
+        and width - span >= 0.85
+        and cuts[:, :, 1].min() > width / 2
+    ):
+        return span
+
+
+def curb_fits(curbs, roads, measured, buildings):
+    records = []
+    blocks = 0
+    for name, paths in sorted(roads.items()):
+        if name.startswith(("Hwy ", "I-")) or name.endswith((" Ramp", " On", " Off")):
+            continue
+        divided = set()
+        for pair in paired_runs(paths):
+            parts = {edge for _, edges in pair for edge in edges}
+            divided.update(parts)
+            if any((name, edge) in measured for edge in parts):
+                continue
+            fits = split_fit(curbs, buildings, paths, pair)
+            if fits:
+                blocks += 1
+                records.extend([name, *row] for row in fits)
+        for path, width in sorted(paths.items()):
+            if len(path) != 2 or path in divided or width < 6:
+                continue
+            # Only change single streets where the asphalt comes within
+            # 1.5 m of a building, including buildings in the next tile.
+            gap = frontage_gap(buildings, path, width)
+            if gap > 1.5:
+                continue
+            span = single_fit(curbs, path, width)
+            if span:
+                # Leave narrow alleys at their surveyed width. On wider
+                # roads allow up to 0.8 m per curb for projecting facades.
+                room = max(0, 1.5 - (gap + (width - span) / 2))
+                span = round(span - min(1.6, room * 2, max(0, span - 6)), 2)
+                records.append([name, width, path, span, None, 0])
+    print(blocks, "split blocks,", sum(not r[-1] for r in records), "single streets")
+    return records
+
+
+def clearance_report(records, buildings, ids):
+    """Track horizontal conflicts without assuming a roof is a ground-floor wall."""
+    before = set()
+    after = set()
+    remaining = defaultdict(set)
+    for name, width, path, span, fitted, _ in records:
+        for points, w, target in [(path, width, before), (fitted or path, span, after)]:
+            hits = buildings.query(
+                sh.LineString(points), predicate="dwithin", distance=w / 2
+            )
+            for i in hits:
+                target.add(ids[i])
+                if target is after:
+                    remaining[name].add(ids[i])
+    if after - before:
+        raise ValueError("New building conflicts in curb fits")
+    return {
+        "segments": len(records),
+        "streetNames": len({row[0] for row in records}),
+        "footprintsBefore": len(before),
+        "footprintsAfter": len(after),
+        "remainingByStreet": {name: sorted(keys) for name, keys in remaining.items()},
+    }
 
 
 def transit_island(name, runs):
@@ -170,11 +383,15 @@ def main():
         ]
     )
     roads = defaultdict(dict)
+    by_name = defaultdict(dict)
+    lots = []
+    ids = []
     retired = retired_segments(json.loads((WORLD / "street-detail.json").read_bytes()))
     for key in json.loads((WORLD / "index.json").read_bytes())["tiles"]:
-        for name, width, line in json.loads((WORLD / (key + ".json")).read_bytes())[
-            "r"
-        ]:
+        tile = json.loads((WORLD / (key + ".json")).read_bytes())
+        lots.extend(sh.Polygon(lot["p"]) for lot in tile["b"])
+        ids.extend(lot["id"] for lot in tile["b"])
+        for name, width, line in tile["r"]:
             if (
                 not name
                 or replaced(name, line, retired)
@@ -184,6 +401,7 @@ def main():
             path = tuple(map(tuple, line))
             if len(path) > 1 and path[0] != path[-1]:
                 roads[name, *sorted((path[0], path[-1]))][path] = width
+                by_name[name][path] = width
     records = []
     for (name, _, _), runs in sorted(roads.items()):
         if len(runs) == 2:
@@ -194,7 +412,17 @@ def main():
     print(
         len(records), "blocks", sum(r[1] == "island" for r in records), "with islands"
     )
-    OUTPUT.write_text(
+    measured = {(name, r[1]) for name, _, a, b in records for r in (a, b)}
+    buildings = sh.STRtree(lots)
+    additional = curb_fits(curbs, by_name, measured, buildings)
+    report = clearance_report(additional, buildings, ids)
+    Path("docs/sidewalk-clearance.json").write_text(json.dumps(report, indent=2) + "\n")
+    write(OUTPUT, records)
+    write(SEGMENTS, additional)
+
+
+def write(path, records):
+    path.write_text(
         "[\n"
         + ",\n".join(json.dumps(row, separators=(",", ":")) for row in records)
         + "\n]\n"

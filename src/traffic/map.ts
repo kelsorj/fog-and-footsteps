@@ -1,4 +1,9 @@
-import { agencies, modes, fresh, airStatus, type Network, type Sample, type Mode } from './service'
+import { MapLayers } from '../mapLayers'
+import { CityFeeds } from '../cityFeeds'
+import { TrafficFlow } from './flow'
+import { streetLabels } from '../streetLabels'
+import { layers, drawLayer, layerDetails, layerStatus, type Layer } from './cityLayers'
+import { project, agencies, modes, fresh, airStatus, type Network, type Sample, type Mode } from './service'
 import type { Point } from '../geometry'
 
 import { info, details, VehicleTip } from './details'
@@ -25,8 +30,9 @@ const labels = new Set([
   'Bayview Hunters Point',
   'Sunset/Parkside',
 ])
-const c = Math.cos(0.164123),
-  s = Math.sin(0.164123)
+const rotation = 0.164123
+const c = Math.cos(rotation),
+  s = Math.sin(rotation)
 function north(x: number, z: number): Point {
   return [x * c + z * s, z * c - x * s]
 }
@@ -37,8 +43,14 @@ export class TrafficMap {
   private canvas = el('network') as HTMLCanvasElement
   private base = document.createElement('canvas')
   private ctx = this.canvas.getContext('2d')!
-  private buttons = new Map<Mode, HTMLButtonElement>()
-  private filter?: Mode
+  readonly city = new CityFeeds(project)
+  readonly flow: TrafficFlow
+  readonly overlays = new MapLayers()
+  private layerRevision = -1
+  showTraffic = true
+  private flowRevision = -1
+  private buttons = new Map<Mode | Layer, HTMLButtonElement>()
+  private filter?: Mode | Layer
   private selected?: string
   private tip = new VehicleTip(el('city-map'))
   private pointer?: Point
@@ -48,12 +60,14 @@ export class TrafficMap {
   private zoom = 1
   explore = false
   shots: { x: number; z: number; yaw: number; score: number; key: string }[] = []
+  onBike?: (point: Point) => void
   onWalk?: (x: number, z: number, yaw?: number, key?: string) => void
   onFollow?: (id: string) => void
   private dirty = true
   private width = 0
   private height = 0
   private started = 0
+  private origin = simStart
   private nextDraw = 0
   private vehicles: Sample[] = []
   private streets = new Path2D()
@@ -61,6 +75,28 @@ export class TrafficMap {
   private paths = new Map<Mode, Path2D>()
   private stations = new Map<Mode, Map<string, Point>>()
   constructor(private net: Network) {
+    this.flow = new TrafficFlow(net.atlas)
+    const toggle = el('toggle-flow')
+    try {
+      this.showTraffic = localStorage.getItem('sf.walk.traffic') !== 'off'
+    } catch {
+      /* Storage may be blocked. */
+    }
+    const syncTraffic = () => {
+      for (const button of [toggle, el('map-flow')]) button.setAttribute('aria-pressed', String(this.showTraffic))
+    }
+    syncTraffic()
+    toggle.onclick = el('map-flow').onclick = () => {
+      this.showTraffic = !this.showTraffic
+      syncTraffic()
+      this.dirty = true
+      this.tip.hide()
+      try {
+        localStorage.setItem('sf.walk.traffic', this.showTraffic ? 'on' : 'off')
+      } catch {
+        /* Retain the setting for this session. */
+      }
+    }
     const path = (p: Path2D, points: number[][]) => {
       for (let j = 0; j < points.length; j++) {
         const [x, y] = north(points[j][0], points[j][1])
@@ -91,28 +127,33 @@ export class TrafficMap {
         }
       }
     }
-    for (const mode of modes) {
-      const [name, color] = info[mode]
+    const options = { ...info, ...layers }
+    for (const mode of [...modes, 'roads', 'bikes'] as const) {
+      const [name, color] = options[mode]
       const button = document.createElement('button')
       button.dataset.mode = mode
       button.style.setProperty('--color', color)
       button.innerHTML = '<i></i><span>' + name + '<small></small></span><b></b>'
       button.setAttribute('aria-pressed', 'false')
       button.onclick = () => {
-        this.filter = this.filter === mode ? undefined : mode
-        for (const [m, b] of this.buttons) b.setAttribute('aria-pressed', String(this.filter === m))
-        this.fit()
+        this.switchTo(this.filter === mode ? undefined : mode)
       }
       el('modes').append(button)
       this.buttons.set(mode, button)
     }
     el('follow').onclick = () => {
+      const detail = this.selected && layerDetails(this.city.data, this.selected)
+      if (detail) {
+        if (this.selected?.startsWith('bike:')) this.onBike?.(detail.point)
+        else this.onWalk?.(...detail.point)
+        return
+      }
       if (this.selected && !this.selected.startsWith('air-')) this.onFollow?.(this.selected)
     }
     el('open-traffic').onclick = () => this.toggle()
     el('exit-map').onclick = () => this.dialog.close()
     el('replay').onclick = () => this.replay(true)
-    el('now').onclick = el('clock-mode').onclick = () => this.replay(false)
+    el('now').onclick = () => this.replay(false)
     el('fit').onclick = () => this.fit()
     el('in').onclick = () => this.zoomTo(1.5)
     el('out').onclick = () => this.zoomTo(1 / 1.5)
@@ -137,7 +178,10 @@ export class TrafficMap {
     }
     this.canvas.onpointermove = (e) => {
       if (!start) {
-        if (!this.explore && e.pointerType !== 'touch') this.pointer = [e.offsetX, e.offsetY]
+        if (e.pointerType !== 'touch') {
+          this.pointer = [e.offsetX, e.offsetY]
+          if (this.explore && this.showTraffic) this.roadTip()
+        }
         return
       }
       const mx = e.offsetX - start[0],
@@ -154,11 +198,9 @@ export class TrafficMap {
     this.canvas.onpointerup = (e) => {
       if (start && Math.hypot(dx, dy) < 5) {
         if (this.explore) {
-          const u = (e.offsetX - this.width / 2) / this.scale + this.focus[0],
-            v = (e.offsetY - this.height / 2) / this.scale + this.focus[1]
-          const x = u * c - v * s,
-            z = u * s + v * c
-          const pick = this.shots.find((f) => Math.hypot(f.x - x, f.z - z) * this.scale < 7)
+          const [x, z] = this.world(e.offsetX, e.offsetY)
+          const pick =
+            !this.showTraffic && !this.overlays.bike && this.shots.find((f) => Math.hypot(f.x - x, f.z - z) * this.scale < 7)
           if (pick) this.onWalk?.(pick.x, pick.z, pick.yaw, pick.key)
           else this.onWalk?.(x, z)
           start = undefined
@@ -180,6 +222,18 @@ export class TrafficMap {
     }
     return found
   }
+  private switchTo(mode?: Mode | Layer) {
+    this.filter = mode
+    this.pointer = undefined
+    for (const [m, b] of this.buttons) b.setAttribute('aria-pressed', String(mode === m))
+    el('map-note').textContent =
+      mode === 'roads'
+        ? 'Red marks full closures, orange marks disruptions and blue marks detours. Select an event for details.'
+        : mode === 'bikes'
+          ? 'Select a station. Green has bikes and docks, orange has no rentals, blue has no returns.'
+          : 'Hover for details. Select a bus or train to follow it in 3D.'
+    this.fit()
+  }
   toggle(explore = false) {
     if (this.dialog.open) {
       this.dialog.close()
@@ -187,9 +241,7 @@ export class TrafficMap {
     }
     if (document.pointerLockElement) document.exitPointerLock()
     if (this.explore !== explore) {
-      this.filter = undefined
-      for (const b of this.buttons.values()) b.setAttribute('aria-pressed', 'false')
-      this.fit()
+      this.switchTo()
     }
     this.explore = explore
     el('traffic-panel').hidden = explore
@@ -199,18 +251,20 @@ export class TrafficMap {
     this.dialog.showModal()
     this.dirty = true
   }
-  replay(enable: boolean) {
+  replay(enable: boolean, epoch = simStart) {
+    if (enable && (this.filter === 'bikes' || this.filter === 'roads')) this.switchTo()
+    this.origin = epoch
+    this.dirty = true
     this.started = enable ? performance.now() : 0
     this.selected = undefined
-    el('replay').setAttribute('aria-pressed', String(enable))
+    el('replay').setAttribute('aria-pressed', String(enable && epoch === simStart))
     el('now').setAttribute('aria-pressed', String(!enable))
-    el('clock-mode').hidden = !enable
   }
   get simulation() {
     return this.started
   }
   get seconds() {
-    return this.started ? simStart + (performance.now() - this.started) / 1000 : Date.now() / 1000
+    return this.started ? this.origin + (performance.now() - this.started) / 1000 : Date.now() / 1000
   }
   private fit() {
     this.focus =
@@ -242,6 +296,20 @@ export class TrafficMap {
       this.height / 2 + (v - this.focus[1]) * this.scale,
     ]
   }
+  private world(px: number, py: number): Point {
+    const u = (px - this.width / 2) / this.scale + this.focus[0]
+    const v = (py - this.height / 2) / this.scale + this.focus[1]
+    return [u * c - v * s, u * s + v * c]
+  }
+  private roadTip() {
+    if (!this.pointer) return
+    const hit = this.flow.at(...this.world(...this.pointer), this.scale)
+    if (hit) this.tip.showDetails(hit, hit.color, ...this.pointer)
+    else this.tip.hide()
+  }
+  private get trafficVisible() {
+    return this.explore ? this.showTraffic : this.filter === 'roads'
+  }
   private background() {
     const { base, canvas } = this
     const ratio = Math.min(devicePixelRatio, 2)
@@ -267,6 +335,34 @@ export class TrafficMap {
     g.strokeStyle = '#324a58'
     g.lineWidth = clamp(5 * scale, 0.55, 3) / scale
     g.stroke(this.streets)
+    this.flowRevision = this.flow.revision
+    const key = el('flow-key')
+    const parent = el(this.explore ? 'traffic-settings' : 'road-key')
+    if (key.parentElement !== parent) parent.append(key)
+    el('road-key').hidden = this.filter !== 'roads'
+    key.hidden = !this.trafficVisible
+    if (this.trafficVisible) {
+      const center = this.world(this.width / 2, this.height / 2)
+      g.save()
+      g.rotate(-rotation)
+      this.flow.draw(g, scale, ...center, Math.hypot(this.width, this.height) / (2 * scale))
+      g.restore()
+      if (this.explore) this.roadTip()
+      el('flow-source').textContent = !this.flow.revision
+        ? 'Loading road traffic…'
+        : this.simulation
+          ? 'Simulated traffic · ' + (this.origin === simStart ? 'Morning replay' : 'Custom time')
+          : this.flow.speedTime
+            ? 'Estimates + Caltrans ' + this.flow.speedTime
+            : 'Estimated traffic · No recent freeway speeds'
+    }
+    this.layerRevision = this.overlays.revision
+    if (this.overlays.bike && (this.explore || this.filter === 'bikes')) {
+      g.save()
+      g.rotate(-rotation)
+      this.overlays.draw(g, scale, ...this.world(this.width / 2, this.height / 2), Math.hypot(this.width, this.height) / (2 * scale))
+      g.restore()
+    }
     if (!this.explore)
       for (const [mode, path] of this.paths) {
         if (this.filter && this.filter !== mode) continue
@@ -283,15 +379,25 @@ export class TrafficMap {
       g.strokeText(name, x, y)
       g.fillText(name, x, y)
     }
-    if (this.zoom > 0.5) {
+    if (this.explore && (this.showTraffic || this.overlays.bike) && scale >= 0.32) {
+      const center = this.world(this.width / 2, this.height / 2)
+      const roads = this.flow.streetNames(...center, Math.hypot(this.width, this.height) / (2 * scale))
+      g.save()
+      streetLabels(g, roads, (x, z) => this.pos(x, z), this.width, this.height, false)
+      g.restore()
+    } else if (this.zoom > 0.5) {
       g.font = '550 11px system-ui'
       g.fillStyle = '#bbced8'
       for (const [name, x, z] of this.net.atlas.labels) {
         if (!labels.has(name) && this.zoom < 2) continue
-        label(name.toUpperCase(), ...this.pos(x, z))
+        const [px, py] = this.pos(x, z)
+        if (px < 0 || px > this.width || py < 0 || py > this.height) continue
+        const text = (this.width < 450 && name === 'Bayview Hunters Point' ? 'Bayview' : name).toUpperCase()
+        const edge = g.measureText(text).width / 2 + 6
+        label(text, clamp(px, edge, this.width - edge), py)
       }
     }
-    if (this.filter && this.stations.has(this.filter)) {
+    if (this.filter && this.filter !== 'roads' && this.filter !== 'bikes' && this.stations.has(this.filter)) {
       g.textAlign = 'left'
       g.font = '12px system-ui'
       g.fillStyle = 'white'
@@ -323,13 +429,19 @@ export class TrafficMap {
     this.dirty = false
   }
   private status(now: number) {
-    el('clock').textContent = (this.started ? 'Dec 17, 2026 · ' : '') + time.format(now * 1000)
+    el('clock').textContent =
+      (this.started ? (this.origin === simStart ? 'Dec 17, 2026 · ' : 'Custom · ') : '') +
+      time.format(now * 1000)
     const counts = new Map<Mode, string[]>()
     for (const v of this.vehicles) {
       if (!counts.has(v.kind)) counts.set(v.kind, [])
       counts.get(v.kind)!.push(v.source)
     }
     for (const [mode, button] of this.buttons) {
+      if (mode === 'roads' || mode === 'bikes') {
+        layerStatus(button, mode, this.city.data, !!this.started)
+        continue
+      }
       const list = counts.get(mode) ?? []
       const types = new Set(list)
       const source = types.has('Position')
@@ -381,7 +493,9 @@ export class TrafficMap {
     }
     const observed = !!fresh(this.net.feeds.muni, now, 165) || !!fresh(this.net.feeds.caltrain, now, 165)
     const note = this.started
-      ? 'Timetable replay. Close the map to see the morning cable car at Powell.'
+      ? this.origin === simStart
+        ? 'Timetable replay. Close the map to see the morning cable car at Powell.'
+        : 'Custom time. Transit follows the timetable. Choose Now for live feeds.'
       : this.net.expired.length
         ? 'Schedule dates outside range for ' + this.net.expired.join(', ') + '. Refresh the GTFS files.'
         : observed
@@ -391,6 +505,8 @@ export class TrafficMap {
   }
   draw(now: number, vehicles: Sample[], player: Point, age: number) {
     if (!this.dialog.open || !this.canvas.clientWidth) return
+    if (this.layerRevision !== this.overlays.revision) this.dirty = true
+    if (this.trafficVisible && this.flowRevision !== this.flow.revision) this.dirty = true
     if (performance.now() < this.nextDraw && !this.dirty) return
     this.nextDraw = performance.now() + 50
     if (this.dirty || this.width !== this.canvas.clientWidth || this.height !== this.canvas.clientHeight)
@@ -411,6 +527,7 @@ export class TrafficMap {
     g.stroke()
     this.hits = []
     if (this.explore) {
+      if (this.showTraffic || this.overlays.bike) return
       g.fillStyle = '#78e6d0'
       g.strokeStyle = '#12212f'
       g.lineWidth = 1.2
@@ -422,7 +539,12 @@ export class TrafficMap {
       }
       return
     }
-    if (this.filter && !this.selected) {
+    const layer = this.filter === 'bikes' || this.filter === 'roads' ? this.filter : undefined
+    if (!this.started && (!this.filter || layer)) {
+      drawLayer(g, this.city.data, layer, this.selected, (x, z) => this.pos(x, z), this.hits, this.zoom)
+      if (layer && !this.selected) this.selected = this.nearest(px, py, Infinity)
+    }
+    if (this.filter && !layer && !this.selected) {
       const suitable = vehicles.filter(
         (v) =>
           v.kind === this.filter &&
@@ -478,6 +600,17 @@ export class TrafficMap {
       g.restore()
     }
     const id = this.pointer && this.nearest(...this.pointer, 12)
+    const overlayId = id ?? this.selected
+    const detail = overlayId && layerDetails(this.city.data, overlayId)
+    if (detail) {
+      this.tip.hide()
+      el('vehicle').hidden = false
+      el('vehicle').textContent = detail.lines.filter(Boolean).join('\n')
+      el('follow').textContent = 'Walk nearby ↗'
+      el('follow').hidden = overlayId !== this.selected
+      return
+    }
+    if (el('follow').textContent !== 'Follow in 3D ↗') el('follow').textContent = 'Follow in 3D ↗'
     const hovered = id && vehicles.find((v) => v.id === id)
     if (this.pointer && hovered) this.tip.show(hovered, now, ...this.pointer)
     else this.tip.hide()

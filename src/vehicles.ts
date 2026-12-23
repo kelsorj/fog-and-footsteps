@@ -6,8 +6,8 @@ import { shadow } from './streets'
 
 const axis = new T.Vector3(0, 0, 1)
 const models = ['miata', 'model3', 'cybertruck', 'civic', 'italia'] as const
-type Model = (typeof models)[number]
-type Car = { near: T.Group; far: T.Group; size: T.Vector3 }
+export type Model = (typeof models)[number]
+export type Car = { near: T.Group; far: T.Group; size: T.Vector3 }
 
 export async function fleet() {
   const loader = new GLTFLoader()

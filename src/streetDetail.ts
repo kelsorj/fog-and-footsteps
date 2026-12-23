@@ -1,4 +1,5 @@
 import surveyed from './carriageways.json' with { type: 'json' }
+import curbFits from './curbFits.json' with { type: 'json' }
 import type { Point } from './geometry'
 import type { Atlas } from './traffic/service'
 import type { ApproachRoad } from './westApproach'
@@ -14,6 +15,13 @@ for (const [name, , a, b] of surveyed as [string, string, Run, Run][]) {
   for (const [width, path, span, middle] of [a, b]) {
     measured.set([name, width, ...path].join(), [name, span, [path[0], ...middle, path[3]]])
   }
+}
+// A divided block can contain several routing segments on just one side.
+// Match each source segment independently so neighboring tiles agree even
+// if they only contain part of the block. A half-road has no yellow centerline.
+type CurbFit = [string, number, Point[], number, Point[] | null, number]
+for (const [name, width, path, span, fitted] of curbFits as CurbFit[]) {
+  measured.set([name, width, ...path].join(), fitted ? [name, span, fitted, 1] : [name, span, path])
 }
 type Walkway = [string, number, Point[], 'steps' | 'footway' | 'pedestrian' | 'cycleway' | 'path']
 type Mark = [number, number, number, number, number]
@@ -236,12 +244,10 @@ export class StreetDetail {
     const details = this.cells.get(key)
     const roads = original.filter(([name, , path]) => !this.replaced(name, path))
     for (const [i, [name, width, path]] of roads.entries()) {
-      if (path.length === 4) {
-        const fitted = measured.get([name, width, ...path].join())
-        if (fitted) {
-          roads[i] = fitted
-          continue
-        }
+      const fitted = measured.get([name, width, ...path].join())
+      if (fitted) {
+        roads[i] = fitted
+        continue
       }
       // Separate carriageways along the Noriega and 15th retaining wall.
       // Keep the full width of the single branch below the switchback.

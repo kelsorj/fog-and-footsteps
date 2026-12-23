@@ -50,7 +50,7 @@ export function positions(buffer) {
 }
 // Concurrent tabs share the same request and quota. Keep the last observation
 // through a brief outage. Clients enforce per-source expiry by observation time.
-function endpoint(url, decode, seconds, fetcher) {
+export function endpoint(url, decode, seconds, fetcher) {
   let next = 0,
     inflight,
     last

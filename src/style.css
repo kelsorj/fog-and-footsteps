@@ -99,36 +99,12 @@ h1 {
 #alt {
   font-variant-numeric: tabular-nums;
 }
-#compass,
-#credits,
-#keys,
 button,
 #edge {
   background: #121b24bd;
   backdrop-filter: blur(14px);
   box-shadow: 0 2px 12px #0001;
   border: 1px solid #ffffff38;
-}
-#compass {
-  position: absolute;
-  right: 30px;
-  top: 28px;
-  width: 64px;
-  height: 64px;
-  border-radius: 100%;
-}
-#credits {
-  position: absolute;
-  top: 102px;
-  right: 30px;
-  min-width: 64px;
-  padding: 6px 10px;
-  font-size: 12px;
-  text-align: center;
-  border-radius: 12px;
-  color: inherit;
-  text-decoration: none;
-  pointer-events: auto;
 }
 #credits:hover,
 #credits:focus-visible {
@@ -148,28 +124,6 @@ button,
 }
 #rose svg {
   width: 29px;
-}
-#controls,
-#keys,
-#keys span {
-  display: flex;
-  align-items: center;
-}
-#controls {
-  position: absolute;
-  right: 30px;
-  bottom: 30px;
-  gap: 8px;
-}
-#keys {
-  gap: 19px;
-  padding: 0 16px;
-  height: 44px;
-  border-radius: 12px;
-  font-size: 12px;
-}
-#keys span {
-  gap: 7px;
 }
 kbd {
   font:
@@ -228,9 +182,6 @@ button svg {
   border-radius: 20px;
 }
 @media (max-width: 880px) {
-  #keys {
-    display: none;
-  }
   .location {
     bottom: 24px;
     left: 24px;
@@ -238,34 +189,14 @@ button svg {
   h1 {
     font-size: 36px;
   }
-  #controls {
-    right: 22px;
-    bottom: 22px;
-  }
 }
-#tools,
-#photo-note,
-#clock-mode {
+#photo-note {
   position: absolute;
-  top: 28px;
-  left: 30px;
+  top: 103px;
+  left: var(--edge-x);
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
-  align-items: center;
-}
-#tools button,
-#clock-mode {
-  width: auto;
-  height: 40px;
-  padding: 0 14px;
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  font: 550 13px system-ui;
-}
-#photo-note,
-#clock-mode {
-  top: 80px;
   background: #121b24e0;
   max-width: calc(100% - 124px);
   font: 13px/1.5 system-ui;
@@ -277,9 +208,6 @@ button svg {
 #tracker a {
   color: #e7edf1;
   text-underline-offset: 3px;
-}
-#clock-mode {
-  background: #733519ed;
 }
 #tracker {
   width: min(1330px, 94vw);
@@ -484,43 +412,19 @@ button svg {
     gap: 5px;
     padding: 6px;
   }
-  #tools {
-    top: 20px;
-    left: 16px;
-    gap: 5px;
-  }
-  #tools button {
-    padding: 0 9px;
-    gap: 5px;
-  }
   #scale {
-    bottom: 36px;
+    bottom: 49px;
   }
-  #photo-note {
-    left: 15px;
+  #attribution {
+    left: 10px;
+    right: 10px;
+    text-align: right;
+    font-size: 10px;
+    line-height: 1.4;
   }
+  #attribution a { font-size: inherit }
 }
 
-#photo-note:not([hidden]) + #clock-mode {
-  display: none;
-}
-#photo-note {
-  flex-wrap: wrap;
-}
-#feed-credit {
-  position: absolute;
-  right: 30px;
-  top: 146px;
-  text-align: right;
-  pointer-events: auto;
-  background: #101d29c9;
-  border-radius: 8px;
-  padding: 6px 10px;
-  font-size: 11px;
-}
-#feed-credit a {
-  color: inherit;
-}
 #tracker button:focus-visible {
   outline: 2px solid #95c5f5;
   outline-offset: 1px;
@@ -538,31 +442,6 @@ button svg {
 }
 #regional code {
   font-size: 11px;
-}
-@media (max-width: 510px) {
-  #tools {
-    flex-wrap: wrap;
-    max-width: calc(100% - 105px);
-  }
-  #tools button {
-    font-size: 11px;
-    padding: 0 7px;
-    height: 34px;
-  }
-  #photo-note {
-    top: 105px;
-  }
-}
-#mly-credit {
-  position: absolute;
-  right: 30px;
-  top: 188px;
-  background: #101d29d9;
-  padding: 6px 10px;
-  color: white;
-  pointer-events: auto;
-  border-radius: 8px;
-  font-size: 12px;
 }
 @media (min-width: 761px) and (max-height: 930px) {
   .panel aside {
@@ -645,10 +524,6 @@ button svg {
   top: 20px;
 }
 #tracking {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  bottom: 106px;
   align-items: center;
   gap: 8px;
   max-width: 93vw;
@@ -661,10 +536,6 @@ button svg {
 #area {
   font-size: clamp(28px, 3.4vw, 44px);
   max-width: 50vw;
-}
-#tools {
-  flex-wrap: wrap;
-  max-width: calc(100vw - 126px);
 }
 #edge {
   top: 16%;
@@ -787,30 +658,16 @@ button svg {
   left: var(--edge-x);
   right: auto;
 }
-[data-inset='br'] #controls {
-  right: var(--next-x);
-}
 [data-inset='bl'] .location {
   left: var(--next-x);
 }
-[data-inset='tl'] :is(#tools, #clock-mode, #photo-note) {
-  left: var(--next-x);
-  max-width: calc(100vw - var(--next-x) - 140px);
-}
-[data-inset='tr'] :is(#compass, #credits, #mly-credit, #feed-credit) {
-  right: var(--next-x);
-}
+#toggle[aria-pressed='true'],
 #city-view[aria-pressed='true'] {
   background: #b7efde;
   color: #112e2c;
 }
 #city-view:disabled {
   opacity: 0.6;
-}
-@media (max-width: 1250px) {
-  [data-inset^='b'] #keys {
-    display: none;
-  }
 }
 @media (max-width: 1040px) {
   #tools kbd {
@@ -821,18 +678,6 @@ button svg {
     --edge-y: 18px;
     --mini-w: 246px;
     --mini-h: 177px;
-  }
-  [data-inset='tr'] #tools {
-    max-width: calc(100vw - var(--next-x) - 118px);
-  }
-  #tools {
-    left: 18px;
-    top: 18px;
-  }
-  #tools button {
-    padding: 0 10px;
-    font-size: 12px;
-    gap: 6px;
   }
   [data-inset^='b'] #area {
     max-width: calc(100vw - var(--next-x) - 210px);
@@ -845,15 +690,6 @@ button svg {
     --mini-w: clamp(170px, 35vw, 230px);
     --mini-h: clamp(130px, 26vw, 166px);
   }
-  #controls {
-    gap: 5px;
-    right: 12px;
-    bottom: 12px;
-  }
-  #controls button {
-    width: 36px;
-    height: 36px;
-  }
   .location {
     left: 14px;
     bottom: 14px;
@@ -862,78 +698,10 @@ button svg {
     font-size: 25px;
     letter-spacing: -0.6px;
   }
-  #tools {
-    left: 12px;
-    top: 12px;
-  }
-  #tools button {
-    padding: 0 8px;
-    height: 34px;
-    font-size: 11px;
-  }
-  #tools svg {
-    display: none;
-  }
-  #hud :is(#compass, #credits, #feed-credit, #mly-credit) {
-    right: 12px;
-  }
-  #hud[data-inset='tr'] :is(#compass, #credits, #feed-credit, #mly-credit) {
-    right: var(--next-x);
-  }
-  #compass {
-    top: 12px;
-    width: 46px;
-    height: 46px;
-  }
-  #rose svg {
-    width: 21px;
-  }
-  #rose b {
-    font-size: 8px;
-    top: 1px;
-  }
-  #credits {
-    top: 65px;
-    min-width: 54px;
-    font-size: 11px;
-  }
-  #feed-credit {
-    top: 98px;
-    font-size: 10px;
-    padding: 4px;
-  }
-  #mly-credit {
-    top: 123px;
-    font-size: 10px;
-    padding: 4px;
-  }
-  #keys {
-    display: none;
-  }
 }
 @media (max-width: 650px) {
-  #hud[data-inset^='t'] #tools {
-    left: 12px;
-    top: var(--next-y);
-    max-width: calc(100% - 24px);
-  }
-  #hud[data-inset^='t'] :is(#clock-mode, #photo-note) {
-    left: 12px;
-    top: calc(var(--next-y) + 80px);
-    max-width: calc(100% - 24px);
-  }
   #hud[data-inset^='b'] #area {
     max-width: calc(100vw - var(--next-x) - 8px);
-  }
-  #hud[data-inset^='b'] #controls {
-    bottom: 12px;
-    right: 12px;
-  }
-  #hud[data-inset='br'] #controls {
-    right: var(--next-x);
-  }
-  #hud[data-inset^='b'] .location {
-    bottom: 62px;
   }
   [data-inset^='b'] .street {
     font-size: 12px;
@@ -941,17 +709,6 @@ button svg {
   }
   #area {
     font-size: 22px;
-  }
-  #tracking {
-    bottom: var(--next-y);
-  }
-  #clock-mode,
-  #photo-note {
-    top: 90px;
-    left: 12px;
-  }
-  #tools {
-    gap: 4px;
   }
 }
 
@@ -1101,7 +858,7 @@ button svg {
   border-color: #18363266;
 }
 #station-info {
-  top: 30px;
+  top: 108px;
   left: auto;
   right: 124px;
   transform: none;
@@ -1124,7 +881,7 @@ button svg {
   display: none;
 }
 #hud.underground
-  :is(#compass, #inset, #toggle, #city-view, #keys, #mly-credit, #locator, #photo-note) {
+  :is(#compass, #inset, #toggle, #city-view, #help, #show-layers, #keys, #mly-credit, #locator, #photo-note) {
   display: none !important;
 }
 #hud.underground .location {
@@ -1135,13 +892,6 @@ button svg {
 #hud.underground #area {
   max-width: 100%;
   font-size: clamp(21px, 3vw, 42px);
-}
-#hud.underground #controls {
-  left: auto;
-  right: 26px;
-  bottom: 26px;
-  transform: none;
-  display: flex;
 }
 #station-exit {
   width: auto;
@@ -1210,17 +960,9 @@ button svg {
   color: #bcf2dd;
 }
 @media (max-width: 700px) {
-  #hud.underground #controls {
-    right: 12px;
-    bottom: 17px;
-  }
   #hud.underground .location {
     left: 12px;
     max-width: calc(100vw - 165px);
-  }
-  #station-info {
-    top: 75px;
-    right: 92px;
   }
 }
 
@@ -1230,4 +972,312 @@ button svg {
   align-items: center;
   gap: 8px;
   padding: 0 13px;
+}
+
+#clock-mode i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #94efce;
+  box-shadow: 0 0 0 3px #94efce1f;
+}
+#clock-mode.custom i { background: #ffac6a; box-shadow: 0 0 0 3px #ffac6a20 }
+#clock-mode svg { width: 17px; height: 17px; color: #c9dfec }
+#clock-mode svg:last-child { width: 13px }
+#sf-weather { max-width: 142px; text-overflow: ellipsis; overflow: hidden }
+#clock-mode.custom #sf-time::before { content: 'Custom · ' }
+#sf-time { border-right: 1px solid #ffffff40; padding-right: 10px }
+#map-layers, #shortcuts, #conditions {
+  margin: 0;
+  pointer-events: auto;
+  width: min(316px, calc(100vw - 24px));
+  padding: 17px 19px;
+  max-height: calc(100dvh - 24px);
+  border: 1px solid #ffffff40;
+  border-radius: 16px;
+  color: white;
+  background: #11202cf5;
+  box-shadow: 0 10px 40px #0004;
+  color-scheme: dark;
+}
+#conditions > div { display: flex; align-items: center; justify-content: space-between; gap: 8px }
+#conditions label { font-weight: 600; font-size: 14px }
+#conditions button, #conditions select {
+  width: auto;
+  height: 32px;
+  border-radius: 8px;
+  background: #263847;
+  border: 1px solid #ffffff36;
+  padding: 0 10px;
+  color: white;
+  font: 550 12px system-ui;
+  cursor: pointer;
+}
+#conditions button[aria-pressed=true], #conditions button:hover { color: #132e2b; background: #b7efde }
+#conditions input[type=time] {
+  background: transparent;
+  font: 550 23px system-ui;
+  margin: 10px 0 0;
+  padding: 0;
+  border: 0;
+}
+#conditions input[type=range] {
+  cursor: pointer;
+  width: 100%;
+  margin: 9px 0 2px;
+  accent-color: #b7efde;
+}
+#conditions .hours, #time-zone { font-size: 11px; color: #c5d6df }
+#conditions .hours { padding-bottom: 15px; margin-bottom: 14px; border-bottom: 1px solid #ffffff26 }
+#conditions p { font-size: 12px; line-height: 1.45; color: #c5d6df; margin: 10px 0 0 }
+#report a { color: #b7efde; text-underline-offset: 2px }
+#alert-count {
+  padding: 2px 6px;
+  background: #ffbc82;
+  color: #342116;
+  border-radius: 5px;
+  font-weight: 650;
+}
+#coast {
+  padding: 12px 0;
+  margin-top: 12px;
+  border-block: 1px solid #ffffff26;
+  font-size: 12px;
+}
+#coast header { display: flex; justify-content: space-between; font-weight: 600; font-size: 13px }
+#coast a { color: #b7efde; font-size: 12px; font-weight: 500; text-decoration: none }
+#coast #water-level { margin: 4px 0 12px }
+#warnings { list-style: none; padding: 0; margin: 6px 0 0; color: #c5d6df }
+#warnings li { color: #ffd1a9; padding-left: 9px; border-left: 2px solid #ffab6f; margin-top: 6px }
+#warnings small { display: block; color: #c5d6df; margin-top: 2px; font-size: 11px }
+#modes button:disabled { opacity: .62; cursor: default }
+#vehicle { max-width: min(410px, calc(100% - 40px)); white-space: pre-line; line-height: 1.48; overflow-wrap: anywhere }
+@media (min-width: 761px) {
+  #traffic-panel { gap: 10px; padding: 18px 20px }
+  #modes button { height: 45px; padding-block: 5px }
+}
+@media (max-width: 760px) {
+  #vehicle { font-size: 12px; padding: 8px 12px; bottom: 60px; left: 10px; max-width: calc(100% - 20px); max-height: 42%; overflow-y: auto; pointer-events: auto }
+  #traffic-panel { padding: 10px 12px; gap: 7px }
+  #modes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px }
+  #modes button { font-size: 11px; min-width: 0; height: auto; min-height: 43px; padding: 5px 6px }
+  #modes b { font-size: 13px }
+  #modes small { font-size: 10px }
+}
+#traffic-settings {
+  background: #0e1b26;
+  border-radius: 12px;
+  border: 1px solid #ffffff28;
+  padding: 0 13px;
+}
+#walk-panel :is(#toggle-flow, #toggle-bike-map) {
+  width: 100%;
+  height: 45px;
+  color: #fff;
+  background: none;
+  padding: 0;
+  border: 0;
+  display: flex;
+  justify-content: flex-start;
+  gap: 8px;
+  font-size: 14px;
+}
+#walk-panel #toggle-bike-map { border-top: 1px solid #ffffff1a; border-radius: 0 }
+#walk-panel :is(#toggle-flow, #toggle-bike-map)::after { content: none }
+:is(#toggle-flow, #toggle-bike-map) span { font-size: 11px; color: #bdd0dc; font-weight: 400 }
+:is(#toggle-flow, #toggle-bike-map, #map-layers button) i {
+  width: 32px;
+  height: 19px;
+  padding: 3px;
+  margin-left: auto;
+  border-radius: 15px;
+  background: #506474;
+}
+:is(#toggle-flow, #toggle-bike-map, #map-layers button) i::before {
+  content: '';
+  display: block;
+  background: white;
+  width: 13px;
+  height: 13px;
+  border-radius: 100%;
+}
+:is(#toggle-flow, #toggle-bike-map, #map-layers button)[aria-pressed='true'] i { background: #a2eed7 }
+:is(#toggle-flow, #toggle-bike-map, #map-layers button)[aria-pressed='true'] i::before { margin-left: auto; background: #11332e }
+#traffic-settings #flow-key { border-top: 1px solid #ffffff1a; padding: 12px 0 }
+.flow-scale {
+  display: flex;
+  align-items: center;
+  font-size: 11px;
+  color: #e5eff5;
+  gap: 7px;
+}
+.flow-scale i {
+  height: 6px;
+  flex: 1;
+  border-radius: 3px;
+  background: linear-gradient(to right, #4ad993 25%, #ffb745 25% 50%, #ff654e 50% 75%, #ca3252 75%);
+}
+.flow-scale b {
+  margin-left: 9px;
+  width: 21px;
+  height: 6px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(90deg, #ec3950 0 4px, #fff5e6 4px 7px);
+}
+#flow-source {
+  display: block;
+  margin-top: 8px;
+  color: #bdd0dc;
+  line-height: 1.45;
+  font-size: 11px;
+}
+@media (max-width: 760px) {
+  #traffic-settings { order: -1 }
+}
+
+/* One toolbar. Respond to the space left by the draggable corner map. */
+#topbar {
+  position: absolute;
+  inset: 16px var(--edge-x) auto;
+  container-type: inline-size;
+  grid-template-columns: minmax(0, 1fr);
+  display: grid;
+  gap: 5px;
+  z-index: 2;
+}
+[data-inset='tl']:not(.underground) #topbar { left: var(--next-x) }
+[data-inset='tr']:not(.underground) #topbar { right: var(--next-x) }
+#topbar nav, #tools, #controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+#topbar nav {
+  pointer-events: auto;
+  background: #101e29ea;
+  border: 1px solid #e6f7ff40;
+  padding: 5px;
+  border-radius: 16px;
+  box-shadow: 0 3px 14px #06121836;
+  backdrop-filter: blur(12px);
+}
+#topbar nav button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font: 560 13px system-ui;
+  white-space: nowrap;
+  height: 38px;
+  width: auto;
+  padding: 0 12px;
+  border-radius: 10px;
+  backdrop-filter: none;
+  box-shadow: none;
+  border: none;
+}
+nav button:not(:hover, :focus-visible, #explore, [aria-pressed='true']) { background: transparent }
+#topbar nav button:focus-visible { outline: 2px solid #8dc9ff }
+#topbar nav button:hover:not(#explore, [aria-pressed='true']) { background: #ffffff20 }
+#topbar nav #clock-mode {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+#tools, #controls { padding-inline: 2px; }
+#tools { border-right: 1px solid #ffffff30; padding-right: 8px }
+#controls { border-left: 1px solid #ffffff30; padding-left: 8px }
+#topbar #controls button:not(#station-exit) { width: 38px; padding: 0 }
+#topbar nav #show-layers {
+  margin-left: auto;
+  color: #eef8ff;
+  background: #e0f4ff13;
+}
+#topbar nav #show-layers.active, #topbar nav #show-layers:hover { background: #315954; color: #c4ffef }
+#compass { width: 38px; height: 38px; margin: 0 4px; flex-shrink: 0 }
+#rose b { font-size: 9px; top: -1px }
+#rose svg { width: 21px }
+#hud-sources {
+  display: flex;
+  flex-wrap: wrap;
+  justify-self: end;
+  justify-content: center;
+  gap: 3px 10px;
+  border-radius: 9px;
+  background: #101e29d9;
+  padding: 5px 10px;
+  font: 500 11px/1.35 system-ui;
+  pointer-events: auto;
+}
+#hud-sources a { color: #f5fbff; text-underline-offset: 2px }
+#credits { text-decoration: none }
+#tracking { justify-self: center; max-width: 100% }
+#map-layers h2, #shortcuts h2 { font: 620 16px system-ui; margin: 0 0 10px }
+#map-layers button {
+  display: flex;
+  width: 100%;
+  height: 39px;
+  background: none;
+  border: 0;
+  padding: 0;
+  gap: 9px;
+  box-shadow: none;
+  font: 600 14px system-ui;
+}
+#map-layers button span, #map-layers p { font: 400 11px/1.45 system-ui; color: #bed0db }
+#map-layers button:hover { color: #a2eed7 }
+#map-layers p { margin: 6px 0; padding-bottom: 13px; border-bottom: 1px solid #ffffff25 }
+#traffic-settings .bike-key { padding: 0 0 12px; gap: 9px }
+#traffic-settings .bike-key span::before { width: 14px; margin-right: 4px }
+.bike-key { display: flex; gap: 16px; font-size: 11px; color: #e5eff5 }
+.bike-key span::before {
+  content: '';
+  display: inline-block;
+  vertical-align: middle;
+  width: 18px;
+  margin-right: 6px;
+  border-top: 4px solid #43cfff;
+}
+.bike-key span:nth-child(2)::before { border-color: #c399ff }
+.bike-key span:last-child::before { border-top: 4px dashed #76f4fc }
+#shortcuts { width: min(248px, calc(100vw - 24px)) }
+#shortcuts span { display: flex; gap: 12px; align-items: center; font-size: 13px; padding: 4px 0 }
+#shortcuts kbd { width: 60px; text-align: center }
+@media (max-width: 760px) {
+  #topbar { top: 10px }
+  [data-inset^='t']:not(.underground) #topbar { inset: var(--next-y) 12px auto }
+  #station-info { top: 165px; right: 12px }
+}
+@container (max-width: 1080px) {
+  #topbar nav button { gap: 5px; padding: 0 8px; font-size: 12px }
+  #tools kbd { display: none }
+  #topbar #controls button:not(#station-exit) { width: 34px }
+  #controls, #tools { padding-inline: 0; gap: 0 }
+}
+@container (max-width: 917px) {
+  #tools svg, #sf-weather { display: none }
+  #topbar nav #clock-mode { gap: 5px }
+}
+@container (max-width: 713px) {
+  #topbar nav { flex-wrap: wrap; gap: 2px }
+  #topbar nav button { height: 34px; padding: 0 6px }
+  #topbar nav #clock-mode { order: 2; font-size: 11px }
+  #topbar nav::after { content: ''; flex-basis: 100%; order: 1; height: 0 }
+  #controls, #compass { order: 3 }
+  #controls { margin-left: auto }
+  #tools { border: none }
+  #tools svg { display: block; width: 16px }
+  #topbar #controls button:not(#station-exit) { width: 32px }
+  #hud-sources { font-size: 10px; gap: 2px 7px }
+  #compass { margin: 0; width: 29px }
+  #alert-count { font-size: 0; padding: 0; width: 8px; height: 8px }
+  #photo-note { top: 152px }
+}
+@container (max-width: 405px) {
+  #clock-mode.custom #sf-time::before { display: none }
+}
+@container (max-width: 355px) {
+  #tools svg, #clock-mode svg:last-child { display: none }
+  #topbar nav #clock-mode { gap: 4px; padding-inline: 3px }
+  #sf-time { padding-right: 4px }
+  #topbar #controls button:not(#station-exit) { width: 30px }
 }

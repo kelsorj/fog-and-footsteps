@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 
 export async function checkDowntown(page) {
+  await checkGuerrero(page)
   await checkBalboa(page)
   await checkBridgeTheatre(page)
   await checkGeary(page)
@@ -798,6 +799,37 @@ async function checkRaisedEntrances(page) {
     assert.ok(r.exit > 0.4 && r.drop > 0.65, JSON.stringify(r))
   }
   console.log('Raised garage entrances reached from the street and descended successfully.')
+}
+
+async function checkGuerrero(page) {
+  const walks = await page.evaluate(async () => {
+    const { walker, world } = demo
+    await world.arrive(-1738, 2428, true)
+    // Walk away from 14th on each sidewalk, including the tile boundary
+    // south of the crossing and the side streets north of it.
+    return [
+      [-1736.67, 2438.56, -0.082, 0.99663, 145],
+      [-1756.97, 2436.9, -0.082, 0.99663, 145],
+      [-1734.52, 2408.77, 0.08025, -0.99677, 163],
+      [-1754.42, 2407.18, 0.08025, -0.99677, 163],
+    ].map(([x, z, dx, dz, length]) => {
+      walker.spawn(x, z)
+      let distance = 0, raised = 0, drift = 0, steps = 0
+      while (steps < length * 15 && distance < length) {
+        walker.tick(dx, dz, 4.7)
+        const p = walker.position
+        distance = (p.x - x) * dx + (p.z - z) * dz
+        drift = Math.max(drift, Math.abs((p.z - z) * dx - (p.x - x) * dz))
+        if (p.y - 0.882 - walker.at(p.x, p.z) > 0.09) raised++
+        steps++
+      }
+      return { x, z, length, distance, drift, sidewalk: raised / steps }
+    })
+  })
+  for (const w of walks) {
+    assert.ok(w.distance >= w.length && w.drift < 1.1 && w.sidewalk > 0.75, JSON.stringify(w))
+  }
+  console.log('Both Guerrero sidewalks north and south of 14th passed.')
 }
 
 async function checkFulton(page) {

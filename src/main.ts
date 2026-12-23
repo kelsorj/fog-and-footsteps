@@ -1,3 +1,6 @@
+import { RoadOverlay } from './roadOverlay'
+import { MotorTraffic } from './motorTraffic'
+import { Conditions } from './conditions'
 import { loadPairs, roofTone } from './roofTones'
 import {
   aerialHeight, aerialWidth, frameWidth, frameHeight, streetFocal, gridCos, gridSin, streetHorizon,
@@ -39,8 +42,10 @@ const city = new T.Scene()
 const camera = new T.PerspectiveCamera(63, 1, 0.09, 70000)
 const photos = new Panorama()
 const pressed = new Set<string>()
-let heading = -0.16,
-  pitch = 0.006,
+// Stand on the southeast corner, clear of both California and Powell traffic.
+const powell: [number, number, number, number] = [7.8, 10.4, -0.32, -0.01]
+let heading = powell[2],
+  pitch = powell[3],
   orbit = 0,
   angle = 0.94,
   zoom = 0,
@@ -57,8 +62,8 @@ function hints() {
     target > 0
       ? '<span><kbd>WASD</kbd> Fly</span><span><kbd>Shift</kbd> Fast</span><span><kbd>Drag</kbd> Orbit</span>' +
         (target > 1.23
-          ? '<span><kbd>Click</kbd> Walk here</span><span><kbd>V</kbd> Land</span>'
-          : '<span><kbd>Scroll</kbd> Zoom</span><span><kbd>M</kbd> Land</span>')
+          ? '<span><kbd>Click</kbd> Walk here</span>'
+          : '<span><kbd>Scroll</kbd> Zoom</span>')
       : '<span><kbd>WASD</kbd> Walk</span><span><kbd>Shift</kbd> Run</span>' +
         (locked() ? '<span><kbd>Esc</kbd> Release</span>' : '<span><kbd>Click</kbd> Look</span>') +
         '<span><kbd>Scroll</kbd> Overhead</span>'
@@ -75,8 +80,8 @@ function aerial(t: number) {
 }
 // Local links open at the same walkable viewpoints as the keyboard shortcuts.
 const views = new Map<string, [number, number, number, number]>([
-  ['powell', [1.5, 4.7, -0.16, 0.006]],
-  ['cars', [11.1, 4.1, 0.66, -0.29]],
+  ['powell', powell],
+  ['cars', [11.1, 10.1, -0.45, -0.28]],
   ['fairmont', [-158, -55.8, 0, 0.45]],
   ['grace', [-290, -38.5, Math.PI, 0.43]],
   ['facades', [-288, -6, 0.68, 0.255]],
@@ -109,7 +114,7 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     map.shots = photosList
     el('discover').hidden = !photosList.length
     el('photo-count').textContent =
-      photosList.length + ' photographed walls shown in mint. Click a dot to face the building.'
+      photosList.length.toLocaleString() + ' photographed walls. Turn Traffic off to see the mint dots.'
   }
   refreshShots()
   async function watchPhotos(initial = false) {
@@ -917,6 +922,16 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
   el('visit-stairs').onclick = () => visitStation(selectStation())
   el('visit-lift').onclick = () => visitStation(selectStation() + '-lift')
   map.onWalk = travel
+  map.onBike = async (point) => {
+    const request = seq + 1
+    await travel(...point)
+    if (request !== seq || map.dialog.open) return
+    const rack = world.bikeCurb(point)
+    if (rack) {
+      heading = Math.atan2(rack.z - player.position.z, rack.x - player.position.x)
+      pitch = -0.13
+    }
+  }
   const visitLandmark = (id: string) => {
     const place = landmarks.get(id)!
     void travel(place.x, place.z, place.yaw, id)
@@ -1094,7 +1109,9 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
   el('toggle').onclick = toggle
   el('home').onclick = home
   window.addEventListener('keydown', (e) => {
-    if (e.metaKey || e.ctrlKey || e.altKey || audit.dialog.open) return
+    if (e.metaKey || e.ctrlKey || e.altKey || audit.dialog.open || el('conditions').matches(':popover-open')) return
+    // Let Escape dismiss the toolbar panel without landing or leaving a vehicle.
+    if (e.code === 'Escape' && document.querySelector('#hud :popover-open')) return
     if (e.code === 'KeyB' && !e.repeat && !traffic.map.dialog.open && !subway.frozen) {
       review()
       return
@@ -1236,9 +1253,12 @@ function run(
   traffic: Traffic,
   world: CityWorld,
   subway: Subway,
+  conditions: Conditions,
+  cars: MotorTraffic,
 ) {
   const landmarks = controls(player, traffic, world, subway)
   const labels = new CityLabels(world.terrain, traffic.net.atlas.labels)
+  const overlay = new RoadOverlay(city, world.terrain, traffic.map)
   const inset = new Inset(world, traffic, district.rotation)
   const hover = new VehicleHover(canvas, traffic.street, player, inset)
   const clock = new T.Timer()
@@ -1266,6 +1286,9 @@ function run(
       s = key('KeyD') - key('KeyA')
     const fast = !!(key('ShiftLeft') || key('ShiftRight'))
     if (subway.active) {
+      conditions.sync(stamp, sun, player.position.x, player.position.z)
+      if (traffic.map.dialog.open)
+        cars.tick(dt, player.position.x, player.position.z, camera, traffic, conditions, false, false)
       if (free && !subway.frozen) {
         heading += (key('ArrowRight') - key('ArrowLeft')) * 1.65 * dt
         pitch = clamp(pitch + (key('ArrowUp') - key('ArrowDown')) * 1.32 * dt, -1.5, 1.5)
@@ -1319,6 +1342,8 @@ function run(
     if (transitView && !follow && !loadingPlace) el('tracking').click()
     const { x, z } = follow ? follow.position : eye,
       y = follow ? follow.position.y + 2 : eye.y + 0.795
+    conditions.sync(stamp, sun, x, z)
+    world.wetPavement.value = conditions.wet ? 1 : 0
     world.tick(x, z, sun, zoom)
     const high = zoom > 0.001 && !transitView
     if (follow) {
@@ -1400,14 +1425,24 @@ function run(
       camera.near = near
       camera.updateProjectionMatrix()
     }
-    if (frame === 0 || Math.hypot(sun.target.position.x - x, sun.target.position.z - z) > 26) {
-      sun.target.position.set(x, y, z)
-      sun.position.copy(sun.target.position).add(new T.Vector3(-114, 138, 68))
-      sun.shadow.needsUpdate = true
+    world.sea.position.y = T.MathUtils.damp(
+      world.sea.position.y,
+      traffic.map.city.data.tide?.level ?? 0,
+      1.2,
+      dt,
+    )
+    conditions.tick(dt, camera, sun, x, y, z, zoom)
+    cars.tick(dt, x, z, camera, traffic, conditions, zoom <= 1.23 && !photos.open, !high && !follow)
+    overlay.tick(x, z, high ? height : 0)
+    if (frame % 30 === 0 && el('map-layers').matches(':popover-open')) {
+      show('road-source', !traffic.map.flow.revision ? 'Loading traffic…' : traffic.map.simulation
+        ? 'Simulated traffic'
+        : traffic.map.flow.speedTime ? 'Estimates + Caltrans ' + traffic.map.flow.speedTime : 'Estimated traffic')
     }
     el('rose').style.transform =
       'rotate(' + (-(high ? orbit : heading) - Math.PI / 2 + district.rotation) + 'rad)'
     el('locator').hidden = !flight && (zoom < 0.19 || zoom > 1.23)
+    el('toggle').setAttribute('aria-pressed', String(target > 0 && target <= 1.23))
     el('city-view').setAttribute('aria-pressed', String(target > 1.23))
     el('city-view').title = target > 1.23 ? 'Return to street (V)' : 'View the entire city in 3D (V)'
     el('tracking').hidden = !transitView
@@ -1511,7 +1546,8 @@ async function boot() {
   sun.shadow.normalBias = 0.081
   sun.shadow.bias = -0.00011
   sun.shadow.radius = 2
-  city.add(sun, sun.target, new T.HemisphereLight(0xd5e7ff, 0xb69f8d, 1.09))
+  const ambient = new T.HemisphereLight(0xd5e7ff, 0xb69f8d, 1.09)
+  city.add(sun, sun.target, ambient)
   el('status').textContent = 'Loading terrain and transit…'
   const [district, finish, cars, transit] = await Promise.all([
     data<District>('district'),
@@ -1557,7 +1593,7 @@ async function boot() {
   )
   bridge(new Batch(world.terrain, finish), city)
   const street = new Batch(heights, finish)
-  streets(street, walker)
+  const heads = streets(street, walker)
   vehicles(street, walker, city, cars)
   park(street, walker)
   street.build(core)
@@ -1645,7 +1681,10 @@ async function boot() {
     return
   }
   const traffic = new Traffic(transit, city, walker, finish, world.railways)
-  walker.spawn()
+  traffic.map.flow.addBridges(world.decks)
+  const conditions = new Conditions(city, traffic.map, ambient, finish)
+  const motors = new MotorTraffic(city, world, walker, cars, finish.shadow, heads)
+  walker.spawn(powell[0], powell[1])
   const subway = new Subway(world.terrain, finish, (h, p) => {
     heading = h
     pitch = p
@@ -1654,6 +1693,8 @@ async function boot() {
     Object.assign(window, {
       demo: {
         walker,
+        conditions,
+        cars: motors,
         subway,
         world,
         traffic,
@@ -1676,7 +1717,7 @@ async function boot() {
     })
   }
   el('status').textContent = 'Drawing the first street…'
-  run(renderer, walker, sun, district, traffic, world, subway)
+  run(renderer, walker, sun, district, traffic, world, subway, conditions, motors)
 }
 boot().catch((e) => {
   console.error(e)

@@ -30,7 +30,11 @@ function chainLink() {
   const map = texture(c)
   map.wrapS = map.wrapT = T.RepeatWrapping
   return new T.MeshBasicMaterial({
-    map, color: 0x525c59, transparent: true, depthWrite: false, side: T.DoubleSide,
+    map,
+    color: 0x525c59,
+    transparent: true,
+    depthWrite: false,
+    side: T.DoubleSide,
   })
 }
 
@@ -74,13 +78,31 @@ function windows() {
           rect('rgba(222,216,197,' + (0.12 + r() * 0.32) + ')', edge + (edge === 17 ? j : -j - 4), 15, 4, 221)
       }
     }
+    // Integrate the head shadow, side reveal and a faint sky reflection
+    // into the same glass atlas as the blinds. Keep frames out of the glare.
+    const reveal = c.createLinearGradient(0, 14, 0, 238)
+    reveal.addColorStop(0, '#04090ec9')
+    reveal.addColorStop(0.18, '#0a0f1908')
+    reveal.addColorStop(0.84, '#0a0f1900')
+    reveal.addColorStop(1, '#05090e63')
+    c.fillStyle = reveal
+    c.fillRect(16, 14, 223, 224)
+    const reflection = c.createLinearGradient(20, 8, 188, 240)
+    reflection.addColorStop(0, '#e3f7ff42')
+    reflection.addColorStop(0.43, '#cbeaff19')
+    reflection.addColorStop(0.44, '#daeeff05')
+    reflection.addColorStop(1, '#c4e3ff10')
+    c.fillStyle = reflection
+    c.fillRect(17, 15, 222, 221)
     for (const x of i % 3 === 0 ? [15, 87, 165, 234] : [15, 125, 234]) {
       rect('#12171c', x - 2, 12, 10, 230)
       rect(bar, x, 12, 6, 230)
+      rect('#ffffff66', x, 12, 1, 230)
     }
     for (const y of i % 2 === 0 ? [12, 80, 234] : [12, 137, 234]) {
       rect('#191e20', 12, y, 231, 9)
       rect(bar, 12, y, 231, 5)
+      rect('#fff8e889', 12, y, 231, 1)
     }
     rect('#10111577', 12, 12, 230, 12)
     rect('#00000044', 12, 12, 10, 230)
@@ -221,6 +243,141 @@ function curtainWall(style: 'glass' | 'precast' | 'ribbon' | 'bronze') {
   })
 }
 
+// Bake daylight, reveals and glazing bars once for streamed walls and the
+// skyline. Each of the 64 bays can mip down independently at city scale.
+function distantWindows() {
+  const c = canvas(512),
+    r = random(621)
+  c.fillStyle = '#efede8'
+  c.fillRect(0, 0, 512, 512)
+  for (let i = 0; i < 64; i++) {
+    c.save()
+    c.translate((i % 8) * 64, Math.floor(i / 8) * 64)
+    const rect = (color: string, x: number, y: number, w: number, h: number) => {
+      c.fillStyle = color
+      c.fillRect(x, y, w, h)
+    }
+    rect('#d0ccc4', 0, 0, 64, 2)
+    rect('#f9f9f9', 0, 2, 64, 1)
+    rect('#c3bdb2', 10, 8, 44, 45)
+    rect('#57534e', 11, 8, 42, 44)
+    rect('#202833', 13, 10, 38, 41)
+    const sky = c.createLinearGradient(0, 10, 0, 50)
+    sky.addColorStop(0, choose(['#abc1cd', '#7695ae', '#b1c1cd', '#687a89'], r))
+    sky.addColorStop(0.52, '#546371')
+    sky.addColorStop(1, i % 13 === 0 ? '#edc583' : '#303942')
+    c.fillStyle = sky
+    c.fillRect(14, 11, 36, 39)
+    for (let x = 14; x < 50; x += 6) rect('#171e2a55', x, 27 + r() * 12, 6, 12)
+    if (r() < 0.54) rect('#dccfbeb0', 14, 11, 36, 6 + Math.floor(24 * r()))
+    rect('#27272b88', 14, 11, 36, 4)
+    rect('#27272b77', 14, 11, 3, 38)
+    const trim = i % 3 === 0 ? '#dbd6c9' : '#343b3d'
+    rect(trim, 31, 10, 2, 41)
+    rect(trim, 13, 22, 38, 2)
+    rect('#948f86', 9, 53, 46, 4)
+    rect('#fffdf8', 8, 51, 48, 2)
+    c.restore()
+  }
+  const map = texture(c)
+  map.wrapS = map.wrapT = T.RepeatWrapping
+  map.anisotropy = 1
+  return map
+}
+
+// Match the mean of the plaster sample used to calibrate surveyed roof
+// tints. Break up the surface with roll seams, patches and fine aggregate.
+function roofing() {
+  const c = canvas(512),
+    r = random(1034)
+  const image = c.createImageData(512, 512)
+  for (let y = 0; y < 512; y++)
+    for (let x = 0; x < 512; x++) {
+      const i = (y * 512 + x) * 4
+      const grain = (r() + r() - 1) * 23
+      image.data.set([142 + grain, 136 + grain, 119 + grain, 255], i)
+    }
+  c.putImageData(image, 0, 0)
+  for (let i = 0; i < 135; i++) {
+    const size = 3 + r() * 62
+    const x = size + r() * (512 - size * 2),
+      y = size + r() * (512 - size * 2)
+    const stain = c.createRadialGradient(x, y, 0, x, y, size)
+    stain.addColorStop(0, r() < 0.65 ? '#342e220b' : '#e9dfca12')
+    stain.addColorStop(1, 'transparent')
+    c.fillStyle = stain
+    c.fillRect(x - size, y - size, size * 2, size * 2)
+  }
+  for (let x = 0; x < 512; x += 64) {
+    const joint = Math.floor(30 + r() * 450)
+    c.fillStyle = '#29262146'
+    c.fillRect(x, 0, 1, 512)
+    c.fillRect(x, joint, 64, 1)
+    c.fillStyle = '#fff4e02b'
+    c.fillRect(x + 1, 0, 1, 512)
+    c.fillRect(x, joint + 1, 64, 1)
+    if (r() < 0.5) {
+      c.fillStyle = '#39383426'
+      c.fillRect(x + 12, joint - 12, 31, 23)
+      c.fillStyle = '#d3caba26'
+      c.fillRect(x + 14, joint - 10, 27, 19)
+    }
+  }
+  const map = texture(c)
+  map.wrapS = map.wrapT = T.RepeatWrapping
+  return map
+}
+
+// One atlas and one instanced box replace each multi-part condenser.
+function condenser() {
+  const c = canvas(256)
+  c.fillStyle = '#c6c5ba'
+  c.fillRect(0, 0, 256, 256)
+  c.save()
+  c.translate(128, 64)
+  c.scale(1, 0.43)
+  function ring(radius: number, color: string) {
+    c.beginPath()
+    c.arc(0, 0, radius, 0, 2 * Math.PI)
+    c.fillStyle = color
+    c.fill()
+  }
+  ring(113, '#e5e4d8')
+  ring(109, '#6b6c66')
+  ring(101, '#192327')
+  for (let i = 0; i < 7; i++) {
+    c.rotate((Math.PI * 2) / 7)
+    c.beginPath()
+    c.moveTo(0, 0)
+    c.quadraticCurveTo(-16, -65, 36, -84)
+    c.lineTo(61, -52)
+    c.closePath()
+    c.fillStyle = '#687075'
+    c.fill()
+  }
+  c.strokeStyle = '#9ca19f'
+  c.lineWidth = 2
+  for (let radius = 22; radius < 102; radius += 9) {
+    c.beginPath()
+    c.arc(0, 0, radius, 0, 2 * Math.PI)
+    c.stroke()
+  }
+  ring(18, '#acaea3')
+  c.restore()
+  c.fillStyle = '#414949'
+  c.fillRect(9, 139, 200, 104)
+  for (let y = 141; y < 242; y += 5) {
+    c.fillStyle = '#95988e'
+    c.fillRect(10, y, 198, 2)
+  }
+  c.fillStyle = '#bdbeb4'
+  for (let x = 57; x < 204; x += 50) c.fillRect(x, 137, 4, 108)
+  c.fillStyle = '#686a66'
+  c.fillRect(220, 145, 25, 15)
+  c.fillRect(0, 250, 256, 6)
+  return new T.MeshLambertMaterial({ map: texture(c) })
+}
+
 export async function materials(scene: T.Scene) {
   const loader = new T.TextureLoader()
   const base = './materials/'
@@ -266,19 +423,6 @@ export async function materials(scene: T.Scene) {
   gradient.addColorStop(1, 'rgba(22,14,10,0)')
   shadow.fillStyle = gradient
   shadow.fillRect(0, 0, 128, 128)
-  const facade = canvas(512)
-  facade.fillStyle = '#dddcd7'
-  facade.fillRect(0, 0, 512, 512)
-  const r = random(1)
-  for (let i = 0; i < 8; i++)
-    for (let j = 0; j < 8; j++) {
-      facade.fillStyle = choose(['#425060', '#62788c', '#63747c', '#333d43', '#898d8e'], r)
-      facade.fillRect(i * 64 + 10, j * 64 + 8, 44, 42)
-      facade.fillStyle = '#a2a09e'
-      facade.fillRect(i * 64 + 10, j * 64 + 50, 45, 4)
-    }
-  const remote = texture(facade)
-  remote.wrapS = remote.wrapT = T.RepeatWrapping
   const finish: Finish = {
     ...photos,
     asphalt,
@@ -293,7 +437,7 @@ export async function materials(scene: T.Scene) {
     unlit: new T.MeshBasicMaterial(),
     flat: new T.MeshLambertMaterial({ vertexColors: true, side: T.DoubleSide }),
     chainLink: chainLink(),
-    roof: new T.MeshLambertMaterial({ vertexColors: true, map: stucco.map, side: T.DoubleSide }),
+    roof: new T.MeshLambertMaterial({ vertexColors: true, map: roofing(), side: T.DoubleSide }),
     curtain: curtainWall('glass'),
     precast: curtainWall('precast'),
     ribbon: curtainWall('ribbon'),
@@ -301,8 +445,14 @@ export async function materials(scene: T.Scene) {
     office0: office(0),
     office1: office(1),
     office2: office(2),
-    distant: new T.MeshLambertMaterial({ vertexColors: true, map: remote }),
-    glass: new T.MeshStandardMaterial({ map: windows(), vertexColors: true, roughness: 0.21, metalness: 0.32 }),
+    distant: new T.MeshLambertMaterial({ vertexColors: true, map: distantWindows() }),
+    condenser: condenser(),
+    glass: new T.MeshStandardMaterial({
+      map: windows(),
+      vertexColors: true,
+      roughness: 0.21,
+      metalness: 0.32,
+    }),
     label: new T.MeshStandardMaterial({ map: texture(signs), vertexColors: true, side: T.DoubleSide }),
     mark: new T.MeshStandardMaterial({
       vertexColors: true,

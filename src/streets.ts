@@ -1,3 +1,4 @@
+import { signalPhase } from './carFlow'
 import { cover, panel } from './photos'
 import { Batch, Wall, white, type Point, type V } from './geometry'
 import { sign } from './materials'
@@ -67,7 +68,18 @@ function streetSign(b: Batch, x: number, y: number, z: number, axis: number, lab
       sign(label, '#f9f7e9', '#18222a', 'bold 89px Arial'),
     )
 }
-function signal(b: Batch, world: Walker, x: number, z: number, name: string, side: number) {
+export type SignalHead = { x: number; y: number; z: number; phase: number }
+
+function signal(
+  b: Batch,
+  world: Walker,
+  x: number,
+  z: number,
+  name: string,
+  side: number,
+  phase: number,
+  heads: SignalHead[],
+) {
   const y = b.at(x, z) + 0.15
   b.post(iron, x, y, z, 5.75, 0.145, 'metal')
   b.post(iron, x, y, z, 0.55, 0.29)
@@ -76,17 +88,11 @@ function signal(b: Batch, world: Walker, x: number, z: number, name: string, sid
   streetSign(b, x, y + 5.04, z, 1, name)
   for (const s of [-1, 1]) {
     b.box(0x252926, x + s * 0.21, y + 3.86, z, 0.39, 1.37, 0.52)
+    heads.push({ x: x + s * 0.55, y: y + 3.85, z, phase })
     for (let j = 0; j < 3; j++) {
       const h = y + 4.29 - j * 0.44
       b.rod(dark, [x + s * 0.38, h, z], [x + s * 0.53, h, z], 0.384)
-      const on = j === (name === 'Powell' ? 2 : 0)
-      b.rod(
-        on ? (j === 0 ? 0xff3922 : 0x44ffab) : 0x211d19,
-        [x + s * 0.52, h, z],
-        [x + s * 0.54, h, z],
-        0.296,
-        on ? 'unlit' : 'matte',
-      )
+      b.rod(0x211d19, [x + s * 0.52, h, z], [x + s * 0.54, h, z], 0.296)
       b.box(dark, x + s * 0.56, h + 0.18, z, 0.32, 0.04, 0.38)
     }
   }
@@ -94,7 +100,16 @@ function signal(b: Batch, world: Walker, x: number, z: number, name: string, sid
   b.box(0xf0c991, x, y + 2.46, z + side * 0.432, 0.25, 0.28, 0.025, 0, 'unlit')
 }
 
-function crossing(b: Batch, world: Walker, x: number, z: number, name: string, width: number, dep: number) {
+function crossing(
+  b: Batch,
+  world: Walker,
+  x: number,
+  z: number,
+  name: string,
+  width: number,
+  dep: number,
+  heads: SignalHead[],
+) {
   for (const s of [-1, 1]) {
     const hx = x + s * (width + 3.9),
       hz = z + s * (dep + 3.9)
@@ -110,7 +125,7 @@ function crossing(b: Batch, world: Walker, x: number, z: number, name: string, w
     for (const t of [-1, 1]) {
       const a = x + s * (width + 1.92),
         c = z + t * (dep + 1.94)
-      if (z === 0 || s === t) signal(b, world, a, c, name, -t)
+      if (z === 0 || s === t) signal(b, world, a, c, name, -t, signalPhase(x, z), heads)
       if (z === 0) stripe(b, false, x + s * width - 3, x + s * width + 3, z + t * (dep + 4), 0.12, paint)
     }
   }
@@ -147,6 +162,7 @@ function booth(b: Batch, world: Walker) {
 }
 
 export function streets(b: Batch, world: Walker) {
+  const heads: SignalHead[] = []
   const xs: [number, string, number][] = [
     [0, 'Powell', 6.45],
     [-146.77, 'Mason', 6.12],
@@ -161,7 +177,8 @@ export function streets(b: Batch, world: Walker) {
     ]) {
       for (const s of [-1, 1]) stripe(b, true, lo, hi, x + s * 0.12, 0.092, gold, 0.022)
     }
-    for (const z of [-104, 0, 107]) crossing(b, world, x, z, name, w, z === 0 ? 9.15 : z === 107 ? 6.2 : 4.65)
+    for (const z of [-104, 0, 107])
+      crossing(b, world, x, z, name, w, z === 0 ? 9.15 : z === 107 ? 6.2 : 4.65, heads)
   }
   for (const z of [0, -104, 107]) {
     for (const [lo, hi] of [
@@ -172,7 +189,8 @@ export function streets(b: Batch, world: Walker) {
     ]) {
       for (const s of [-1, 1]) {
         stripe(b, false, lo, hi, z + s * 0.116, 0.115, gold, 0.022)
-        if (z === 0) for (let v = lo; v < hi - 2; v += 8.9) stripe(b, false, v, v + 2.8, s * 3.58, 0.106, paint)
+        if (z === 0)
+          for (let v = lo; v < hi - 2; v += 8.9) stripe(b, false, v, v + 2.8, s * 3.58, 0.106, paint)
       }
     }
   }
@@ -198,4 +216,5 @@ export function streets(b: Batch, world: Walker) {
   booth(b, world)
   for (const x of [5.7, -60, -140, -228, -287]) cover(b, 'cistern', x, 5.45)
   for (const x of [36, -7, -99, -153, -196, -305]) cover(b, 'bell', x, -4.93)
+  return heads
 }

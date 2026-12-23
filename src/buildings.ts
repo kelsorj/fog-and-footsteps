@@ -231,19 +231,26 @@ export function architecture(
       b.box(0xaba79b, x, top + height / 2, z, size, height, size * 0.83)
       b.box(slate, x, top + height, z, size + 0.22, 0.18, size * 0.83 + 0.22)
       if (physics && radius > 4) {
+        // Alternate service layouts within the surveyed clear roof radius.
         const limit = Math.min(radius * 0.66, 15)
-        for (const s of [-1, 1]) {
-          for (let v = -limit; v < limit - 1; v += 3.13) {
-            if (r() < 0.32) continue
+        const single = radius < 8 || r() < 0.44
+        const side = r() < 0.5 ? -1 : 1
+        for (const s of single ? [side] : [-1, 1]) {
+          const span = limit * (0.5 + r() * 0.4)
+          for (let v = -span + 1.25; v <= span - 1.15; v += 3.13) {
+            if (r() < 0.21) continue
             const a = x + limit * s,
               d = z + v
             b.box(0x676963, a, top + 0.11, d, 2.18, 0.22, 2.49)
-            b.box(0xc7c8c1, a, top + 0.68, d, 1.83, 1.04, 2.2)
-            b.post(0x484c4b, a, top + 1.21, d, 0.12, 1.5)
-            for (let i = 0; i < 3; i++) b.box(0x8e9798, a, top + 1.28, d, 1.32, 0.12, 0.11, i * 1.05)
+            b.solid('condenser', white, a, top + 0.68, d, 1.83, 1.04, 2.2, 0, 'condenser')
+            const y = top + 0.025
+            b.quad(
+              'shadow', white, [a - 2, y, d + 2.3], [a + 2, y, d + 2.3],
+              [a + 2, y, d - 2.3], [a - 2, y, d - 2.3],
+            )
           }
           b.box(0xb4aba0, x + s * limit * 0.63, top + 0.22, z, limit * 0.68, 0.37, 0.46)
-          b.box(0xb4aba0, x + s * limit, top + 0.19, z, 0.46, 0.37, limit * 1.85)
+          b.box(0xb4aba0, x + s * limit, top + 0.19, z, 0.46, 0.37, span * 1.85)
         }
       }
     }

@@ -39,6 +39,8 @@ def bake(land_only=False):
             measured[name, width, tuple(map(tuple, path))] = (
                 span, tuple(map(tuple, [path[0], *middle, path[-1]]))
             )
+    for name, width, path, span, fitted, _ in json.loads(Path("src/curbFits.json").read_bytes()):
+        measured[name, width, tuple(map(tuple, path))] = span, tuple(map(tuple, fitted or path))
     for key in keys:
         b = json.loads((WORLD / (key + ".json")).read_text())
         counts.append(len(b["b"]))

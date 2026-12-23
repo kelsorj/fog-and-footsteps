@@ -15,67 +15,127 @@
     <main>
       <canvas id="view" tabindex="0" aria-label="Explore San Francisco in 3D"></canvas>
       <div id="hud" hidden>
-        <div id="tools">
-          <button id="explore" title="Choose a street anywhere in San Francisco">
-            <svg viewBox="0 0 24 24">
-              <path d="M19 10c0 4-7 11-7 11S5 14 5 10a7 7 0 0 1 14 0Z" />
-              <circle cx="12" cy="10" r="2.5" /></svg
-            >Explore SF <kbd>G</kbd>
-          </button>
-          <button id="open-traffic" title="Citywide transit and flight map (T)">
-            <svg viewBox="0 0 24 24">
-              <rect x="5" y="3" width="14" height="16" rx="4" />
-              <path d="M5 12h14M9 3v9m-1 7-2 3m10-3 2 3M8 15.5h2m4 0h2" />
-            </svg>
-            City traffic <kbd>T</kbd>
-          </button>
+        <div id="topbar">
+          <nav aria-label="City controls">
+            <div id="tools">
+              <button id="explore" title="Choose a street anywhere in San Francisco">
+                <svg viewBox="0 0 24 24">
+                  <path d="M19 10c0 4-7 11-7 11S5 14 5 10a7 7 0 0 1 14 0Z" />
+                  <circle cx="12" cy="10" r="2.5" /></svg
+                >Explore SF <kbd>G</kbd>
+              </button>
+              <button id="open-traffic" title="City traffic, road events and bike share (T)">
+                <svg viewBox="0 0 24 24">
+                  <rect x="5" y="3" width="14" height="16" rx="4" />
+                  <path d="M5 12h14M9 3v9m-1 7-2 3m10-3 2 3M8 15.5h2m4 0h2" />
+                </svg>
+                City traffic <kbd>T</kbd>
+              </button>
+            </div>
+            <button id="clock-mode" popovertarget="conditions" title="Time and weather in San Francisco">
+              <i></i><span id="sf-time"></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path id="sky-icon"/></svg>
+              <span id="sf-weather"></span>
+              <span id="alert-count" hidden></span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <button id="show-layers" popovertarget="map-layers" title="Map layers">
+              <svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>
+              Layers
+            </button>
+            <div id="controls">
+              <button id="station-exit" hidden><kbd>M</kbd> Street</button>
+              <button
+                id="city-view"
+                disabled
+                aria-label="View the entire city in 3D"
+                title="View the entire city in 3D (V)"
+              >
+                <svg viewBox="0 0 24 24">
+                  <path d="M2 21h20M3 21V10h5v11m0 0V4h8v17m0 0V8h5v13M11 8h2m-2 4h2m-2 4h2" />
+                </svg>
+              </button>
+              <button id="toggle" aria-label="Toggle overhead view" title="Switch between street and overhead (M)">
+                <svg viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2ZM9 3v16m6-14v16" /></svg>
+              </button>
+              <button id="home" aria-label="Return to start" title="Return to California and Powell (R)">
+                <svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6" /></svg>
+              </button>
+              <button id="help" popovertarget="shortcuts" aria-label="Keyboard controls" title="Keyboard controls">
+                <svg viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="3"/>
+                  <path d="M5 9h.3M9.5 9h.3M14 9h.3M18.5 9h.3M5 12h.3M9.5 12h.3M14 12h.3M18.5 12h.3M8 15h8"/></svg>
+              </button>
+            </div>
+            <div id="compass" aria-label="Compass">
+              <div id="rose">
+                <b>N</b
+                ><svg viewBox="0 0 28 28">
+                  <path fill="#ef764b" d="M14 0L20 14H8Z" />
+                  <path fill="#fff" d="M8 14H20L14 28Z" />
+                </svg>
+              </div>
+            </div>
+          </nav>
+          <div id="hud-sources">
+            <a id="credits" href="./credits.html" target="_blank" rel="noopener">Credits</a>
+            <a id="mly-credit" hidden href="https://www.mapillary.com/" target="_blank" rel="noopener">Mapillary</a>
+            <div id="feed-credit" hidden>
+              <a id="transit-credit" href="https://511.org/" rel="noopener" target="_blank">Data provided by 511.org</a>
+              <a id="sky-credit" hidden target="_blank" rel="noopener"></a>
+            </div>
+          </div>
+          <button id="tracking" hidden></button>
         </div>
-        <a id="mly-credit" hidden href="https://www.mapillary.com/" target="_blank" rel="noopener">Mapillary</a>
-        <div id="feed-credit" hidden>
-          <a id="transit-credit" href="https://511.org/" rel="noopener" target="_blank">Data provided by 511.org</a>
-          <a id="sky-credit" hidden target="_blank" rel="noopener"></a>
-        </div>
+        <section id="map-layers" popover aria-label="Map layers">
+          <h2>Map layers</h2>
+          <button id="traffic-3d" aria-pressed="false">Traffic <span>3D view</span><i></i></button>
+          <div class="flow-scale">Fast <i></i> Slow <b></b> Closed</div>
+          <p id="road-source">Estimates with available freeway speeds</p>
+          <button id="bike-lanes" aria-pressed="false">Bike lanes <span>3D &amp; maps</span><i></i></button>
+          <div class="bike-key"><span>Lane</span><span>Protected</span><span>Path</span></div>
+          <p id="bike-status" role="status">SFMTA network · Approximate alignment</p>
+          <button id="map-flow" aria-pressed="true">Traffic <span>Explore SF &amp; minimap</span><i></i></button>
+        </section>
+        <section id="shortcuts" popover aria-label="Keyboard controls">
+          <h2>Controls</h2>
+          <div id="keys">
+            <span><kbd>WASD</kbd> Walk</span><span><kbd>Shift</kbd> Run</span><span><kbd>Click</kbd> Look</span
+            ><span><kbd>Scroll</kbd> Overhead</span>
+          </div>
+          <span><kbd>G</kbd> Explore SF</span><span><kbd>T</kbd> City traffic</span>
+          <span><kbd>M</kbd> Overhead / street</span>
+          <span><kbd>V</kbd> City view / street</span><span><kbd>R</kbd> Return to start</span>
+        </section>
         <div id="photo-note" hidden></div>
-        <button id="clock-mode" hidden>Schedule replay · Return to now</button>
+        <section id="conditions" popover aria-label="Time and weather">
+          <div><label for="set-time">San Francisco time</label>
+            <button id="real-time" type="button">Real time</button>
+          </div>
+          <div><input type="time" id="set-time"><span id="time-zone"></span></div>
+          <input id="hour" aria-label="Time of day" type="range" min="0" max="1439" step="1">
+          <div class="hours"><span>12 am</span><span>6 am</span><span>Noon</span><span>6 pm</span><span>12 am</span></div>
+          <div><label for="weather">Weather</label>
+            <select id="weather">
+              <option value="auto">Live weather</option>
+              <option value="clear">Clear</option><option value="clouds">Cloudy</option>
+              <option value="fog">Fog</option><option value="rain">Rain</option>
+            </select>
+          </div>
+          <p id="report"></p>
+          <section id="coast" aria-label="Current Bay conditions">
+            <header>Bay water level <a href="https://tidesandcurrents.noaa.gov/stationhome.html?id=9414290" target="_blank" rel="noopener">NOAA ↗</a></header>
+            <p id="water-level">Checking water level…</p>
+            <header>Weather alerts <a href="https://forecast.weather.gov/MapClick.php?lat=37.7749&amp;lon=-122.4194" target="_blank" rel="noopener">NWS ↗</a></header>
+            <ul id="warnings" aria-live="polite"></ul>
+          </section>
+          <p id="traffic-note"></p>
+        </section>
         <div class="location">
           <span class="place"><i></i> San Francisco</span>
           <h1 id="area">Nob Hill</h1>
           <div class="street">
             <span id="where">California &amp; Powell</span><span class="divider"></span><span id="alt"></span>
           </div>
-        </div>
-        <div id="compass" aria-label="Compass">
-          <div id="rose">
-            <b>N</b
-            ><svg viewBox="0 0 28 28">
-              <path fill="#ef764b" d="M14 0L20 14H8Z" />
-              <path fill="#fff" d="M8 14H20L14 28Z" />
-            </svg>
-          </div>
-        </div>
-        <a id="credits" href="./credits.html" target="_blank" rel="noopener">Credits</a>
-        <div id="controls">
-          <div id="keys">
-            <span><kbd>WASD</kbd> Walk</span><span><kbd>Shift</kbd> Run</span><span><kbd>Click</kbd> Look</span
-            ><span><kbd>Scroll</kbd> Overhead</span>
-          </div>
-          <button id="station-exit" hidden><kbd>M</kbd> Street</button>
-          <button
-            id="city-view"
-            disabled
-            aria-label="View the entire city in 3D"
-            title="View the entire city in 3D (V)"
-          >
-            <svg viewBox="0 0 24 24">
-              <path d="M2 21h20M3 21V10h5v11m0 0V4h8v17m0 0V8h5v13M11 8h2m-2 4h2m-2 4h2" />
-            </svg>
-          </button>
-          <button id="toggle" aria-label="Toggle overhead view" title="Switch between street and overhead (M)">
-            <svg viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2ZM9 3v16m6-14v16" /></svg>
-          </button>
-          <button id="home" aria-label="Return to start" title="Return to California and Powell (R)">
-            <svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6" /></svg>
-          </button>
         </div>
         <aside id="inset" aria-label="Nearby streets">
           <canvas
@@ -109,7 +169,6 @@
         <div id="reticle" aria-hidden="true" hidden></div>
         <div id="locator" hidden></div>
         <div id="edge" role="status" hidden></div>
-        <button id="tracking" hidden></button>
       </div>
       <dialog id="tracker" aria-labelledby="tracker-title">
         <div class="panel">
@@ -117,6 +176,25 @@
             <span class="place"><i></i> San Francisco</span>
             <h2>Explore SF</h2>
             <p>Click anywhere on land to walk there. Drag to pan and scroll to zoom.</p>
+            <div id="traffic-settings">
+              <button id="toggle-flow" aria-pressed="true" aria-label="Traffic on Explore SF and minimap">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M6 17v2m12-2v2M3 16v-5l2-1 2-5h10l2 5 2 1v5H3Zm2-6h14M6 13h2m8 0h2"/>
+                </svg>
+                Traffic <span>Map &amp; minimap</span><i></i>
+              </button>
+              <button id="toggle-bike-map" aria-pressed="false" aria-label="Bike lanes on maps and in 3D">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="5" cy="16" r="4"/><circle cx="19" cy="16" r="4"/>
+                  <path d="M5 16l4-8 4 8H5m8 0 4-8H9m-3-3h4m9 11-3-12h-3"/>
+                </svg>
+                Bike lanes <span>3D &amp; maps</span><i></i>
+              </button>
+              <div id="flow-key">
+                <div class="flow-scale">Fast <i></i> Slow <b></b> Closed</div>
+                <small id="flow-source"></small>
+              </div>
+            </div>
             <section id="stations">
               <label for="station-select">Underground stations</label>
               <select id="station-select"></select>
@@ -138,6 +216,7 @@
             <div id="clock"></div>
             <div id="modes"></div>
             <div id="map-note">Hover for details. Select a bus or train to follow it in 3D.</div>
+            <div id="road-key" hidden></div>
             <div id="time-options">
               <button id="now" aria-pressed="true">Now</button>
               <button id="replay" aria-pressed="false">Morning replay</button>

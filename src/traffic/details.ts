@@ -148,7 +148,9 @@ export class VehicleTip {
     this.card.hidden = true
   }
   show(s: Sample, now: number, x: number, y: number) {
-    const d = details(s, now)
+    this.showDetails(details(s, now), info[s.kind][1], x, y)
+  }
+  showDetails(d: ReturnType<typeof details>, color: string, x: number, y: number) {
     const set = (node: HTMLElement, text: string) => {
       if (node.textContent !== text) node.textContent = text
       node.hidden = !text
@@ -158,7 +160,7 @@ export class VehicleTip {
     set(this.subtitle, d.subtitle)
     set(this.stats, d.stats)
     set(this.source, d.source)
-    this.card.style.setProperty('--accent', info[s.kind][1])
+    this.card.style.setProperty('--accent', color)
     this.card.hidden = false
     const place = (cursor: number, size: number, limit: number) =>
       Math.max(8, cursor + size + 26 > limit ? cursor - size - 18 : cursor + 18)

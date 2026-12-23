@@ -78,6 +78,13 @@ const solids: Record<string, T.BufferGeometry> = {
   ball: new T.SphereGeometry(0.5, 12, 8),
   spire: new T.ConeGeometry(0.5, 1, 8),
 }
+// Reserve the upper half of the condenser atlas for the circular fan.
+const unit = solids.condenser = new T.BoxGeometry()
+const coords = unit.attributes.uv
+for (let i = 0; i < coords.count; i++) {
+  const fan = unit.attributes.normal.getY(i) > 0.5
+  coords.setY(i, (fan ? 0.51 : 0.01) + coords.getY(i) * 0.48)
+}
 const mat = new T.Matrix4(),
   q = new T.Quaternion(),
   size = new T.Vector3(),
@@ -248,9 +255,10 @@ export function roof(b: Batch, p: Point[], y: number, c: number | V, key = 'flat
   const m = b.surface(key),
     n = m.xyz.length / 3,
     tint = typeof c === 'number' ? rgb(c) : c
+  const scale = key === 'roof' ? 12 : 6
   for (const [x, z] of p) {
     m.xyz.push(x, y, z)
-    m.uv.push(x / 6, z / 6)
+    m.uv.push(x / scale, z / scale)
     m.rgb.push(...tint)
   }
   for (const [i, j, k] of T.ShapeUtils.triangulateShape(coords, [])) m.index.push(n + k, n + j, n + i)

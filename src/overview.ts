@@ -94,7 +94,22 @@ export class Overview {
     cover: Uint8Array,
     sites: LandscapesMap,
     tracks: RailNetwork,
+    facade: T.Texture,
   ) {
+    // Scale each face in the vertex shader from its existing instance
+    // transform. Roofs sample a blank plaster texel, never a row of windows.
+    this.material.map = facade
+    this.material.onBeforeCompile = (shader) => {
+      shader.vertexShader = shader.vertexShader.replace(
+        '#include <uv_vertex>',
+        `#include <uv_vertex>
+        #ifdef USE_INSTANCING
+          vec3 span = abs(normal.x) > 0.5 ? instanceMatrix[2].xyz : instanceMatrix[0].xyz;
+          vec2 bays = max(vec2(1.),round(vec2(length(span)/3., instanceMatrix[1].y/3.4)));
+          vMapUv = abs(normal.y) > 0.5 ? vec2(0.009,0.06) : uv*bays/8.;
+        #endif`,
+      )
+    }
     this.group.name = 'San Francisco skyline'
     const [west, north, w, h] = terrain.info
     this.west = west

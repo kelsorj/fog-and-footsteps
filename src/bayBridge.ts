@@ -1,4 +1,5 @@
 import * as T from 'three'
+import type { ApproachRoad } from './westApproach'
 import type { Street } from './streetDetail'
 import { Batch, Wall, roof, type Point, type V } from './geometry'
 
@@ -120,10 +121,41 @@ function deck(
   return { at, length }
 }
 
+const westGrade = (s: number, l: number) => Math.min(69, 45 + s * 0.039, 56 + (l - s) * 0.039)
+const eastGrade = (s: number, l: number) => Math.min(59, 4.7 + (l - s) * 0.024)
+const southGrade = (s: number, l: number) => eastGrade(s, l) - 9 * Math.max(0, 1 - s / 415)
+
+export function bayTraffic({ west, north, south }: BaySpan) {
+  function profile(path: Point[], grade: typeof westGrade, westbound: boolean, width: number) {
+    const points: ApproachRoad['points'] = []
+    let s = 0
+    const lengths = path.slice(1).map(([x, z], i) => Math.hypot(x - path[i][0], z - path[i][1]))
+    const length = lengths.reduce((a, b) => a + b, 0)
+    for (const [i, d] of lengths.entries()) {
+      const [x, z] = path[i],
+        [u, v] = path[i + 1]
+      const count = Math.ceil(d / 27)
+      for (let j = 0; j < count; j++) {
+        const f = j / count
+        points.push([x + (u - x) * f, z + (v - z) * f, grade(s + d * f, length), width, 5, 3])
+      }
+      s += d
+    }
+    points.push([...path.at(-1)!, grade(s, length), width, 5, 3])
+    return { name: 'Bay Bridge', points: westbound ? points.reverse() : points }
+  }
+  return [
+    profile(west, westGrade, true, 9.6),
+    profile(west, (s, l) => westGrade(s, l) - 9, false, 9.6),
+    profile(north, eastGrade, true, 11),
+    profile(south, southGrade, false, 11),
+  ]
+}
+
 function western(b: Batch, { west }: BaySpan) {
   const [approach, a, c, anchor, d, e, rim, portal] = west
   const line = [approach, a, c, anchor, d, e, rim, portal]
-  const height = (s: number, l: number) => Math.min(69, 45 + s * 0.039, 56 + (l - s) * 0.039)
+  const height = westGrade
   const { at, length } = deck(b, line, 10.8, 2.4, steel, height)
   deck(b, line, 10.8, 2, steel, (s, l) => height(s, l) - 9)
   const stations = line.map((p, i) =>
@@ -221,7 +253,7 @@ function clearSupport(
 }
 
 function eastern(b: Batch, span: BaySpan, roads: Street[]) {
-  const grade = (s: number, l: number) => Math.min(59, 4.7 + (l - s) * 0.024)
+  const grade = eastGrade
   const north = deck(b, span.north, 12.2, 5.1, white, grade, 155, false, roads)
   const south = deck(
     b,
@@ -229,7 +261,7 @@ function eastern(b: Batch, span: BaySpan, roads: Street[]) {
     12.2,
     5.1,
     white,
-    (s, l) => grade(s, l) - 9 * Math.max(0, 1 - s / 415),
+    southGrade,
     155,
     true,
     roads,

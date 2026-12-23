@@ -1,3 +1,4 @@
+import { cityMiddleware } from './server/city.mjs'
 import { streetSurvey } from './server/streetSurvey.mjs'
 import { buildingReview } from './server/buildingReview.mjs'
 import { readFile } from 'node:fs/promises'
@@ -40,9 +41,16 @@ export default defineConfig(({ mode }) => {
         cooldownFile: '.cache/traffic/air-cooldown.json',
       }),
     )
+    server.middlewares.use(cityMiddleware(SF_511_TOKEN))
     server.middlewares.use(imagery(!!MAPILLARY_ACCESS_TOKEN))
   }
   return {
+    // Browser checks start a second server in development mode. Keep its
+    // optimizer from invalidating URLs in an open walk on port 5175.
+    cacheDir: mode === 'play' ? 'node_modules/.vite-play' : 'node_modules/.vite',
+    optimizeDeps: {
+      include: ['three/addons/objects/Reflector.js', 'three/addons/utils/BufferGeometryUtils.js'],
+    },
     // Keep Vite's default exclusions and protect the private imagery cache, too.
     server: {
       // Keep ongoing walks intact during city updates. A refresh picks up new models.

@@ -1,0 +1,147 @@
+// Invoked by car_roads.py. Bake only streets surviving the same replacements
+// as the game. A signed decimetre is distance from the start, right (+) or left (-).
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+import { StreetDetail } from '../src/streetDetail.ts'
+import { openingTiles } from '../src/curbOpenings.ts'
+import curbFits from '../src/curbFits.json' with { type: 'json' }
+const world = 'public/world/'
+const read = (name) => JSON.parse(readFileSync(world + name))
+const detail = read('street-detail.json')
+const streets = new StreetDetail(detail, {})
+const metadata = new Map(JSON.parse(readFileSync(0)).map(([p, ...row]) => [p.join(), row]))
+// Preserve the survey IDs on split boulevards and keep side streets
+// connected to the same adjusted junction as the through traffic.
+const divided = new Map()
+const moved = new Map()
+const narrowed = new Set()
+for (const [, , original, width, fitted, side] of curbFits) {
+  if (width < 6) narrowed.add((fitted ?? original).join())
+  if (!side) continue
+  divided.set(fitted.join(), { original, side })
+  for (const i of [0, original.length - 1]) {
+    if (original[i].join() !== fitted[i].join()) moved.set(original[i].join(), fitted[i])
+  }
+}
+const obstacles = new Map()
+const bin = (x, z) => Math.floor(x / 16) * 4096 + Math.floor(z / 16)
+function exclude(x, z, along, across) {
+  for (let i = -1; i <= 1; i++)
+    for (let j = -1; j <= 1; j++) {
+      const key = bin(x, z) + i * 4096 + j
+      if (!obstacles.has(key)) obstacles.set(key, [])
+      obstacles.get(key).push([x, z, along, across])
+    }
+}
+// Actual stripes can be farther from the junction node on an angled
+// approach or wide boulevard. Clear the car length plus half the zebra.
+for (const [x, z, u, v] of detail.marks) {
+  const count = Math.max(1, Math.ceil(Math.hypot(u - x, v - z) / 1.5))
+  for (let i = 0; i <= count; i++) exclude(x + ((u - x) * i) / count, z + ((v - z) * i) / count, 4.6, 1.9)
+}
+// Keep the Station 15 apron clear of residential parking.
+for (let x = -5017; x < -4990; x += 2) exclude(x, 6926 + (x + 5017) * 0.32, 4, 8)
+const bytes = readFileSync(world + 'curb-openings.bin')
+for (const [tile, words] of openingTiles(new Uint32Array(bytes.buffer, bytes.byteOffset, bytes.length / 4))) {
+  const [x, z] = tile.split('_').map((n) => 250 * n)
+  for (let i = 0; i < words.length; i += 2) {
+    exclude(
+      x + ((words[i] & 65535) - 1000) / 100,
+      z + ((words[i] >>> 16) - 1000) / 100,
+      2.38 + (words[i + 1] >>> 16) / 200,
+      2.65,
+    )
+  }
+}
+for (const [, x, z] of Object.values(JSON.parse(readFileSync('public/transit/muni.json')).stops))
+  exclude(x, z, 12, 5.5)
+
+function parking(path, w, limit, cnn, outer) {
+  let spaces = []
+  if (limit <= 0 || w < 8.9) return spaces
+  let run = 0
+  for (let i = 1; i < path.length; i++) {
+    const [x, z] = path[i - 1],
+      [u, v] = path[i]
+    const length = Math.hypot(u - x, v - z),
+      dx = (u - x) / length,
+      dz = (v - z) / length
+    // Reserve both intersections. Stay back from sharp bends.
+    for (const side of [-1, 1]) {
+      if (outer && side !== outer) continue
+      const offset = side * (w * 0.5 - 1.21)
+      for (let d = i === 1 ? 11 : 3; d <= length - (i === path.length - 1 ? 11 : 3);) {
+        const a = x + dx * d - dz * offset,
+          b = z + dz * d + dx * offset
+        const blocked = obstacles
+          .get(bin(a, b))
+          ?.some(
+            ([ox, oz, along, across]) =>
+              Math.abs((a - ox) * dx + (b - oz) * dz) < along &&
+              Math.abs((a - ox) * dz - (b - oz) * dx) < across,
+          )
+        if (blocked) {
+          d += 0.45
+          continue
+        }
+        spaces.push(side * Math.round(10 * (run + d)))
+        d += 5.95
+      }
+    }
+    run += length
+  }
+  // The first or last polyline leg may be shorter than the junction buffer.
+  spaces = spaces.filter((d) => Math.abs(d) >= 110 && Math.abs(d) <= run * 10 - 110)
+  // Keep the census cap, distributed across both curbs.
+  if (spaces.length <= limit) return spaces
+  return Array.from(
+    { length: limit },
+    (_, i) => spaces[Math.floor(((i + (cnn % 97) / 97) * spaces.length) / limit)],
+  )
+}
+const roads = new Map()
+for (const file of readdirSync(world)
+  .filter((f) => /^-?\d+_-?\d+\.json$/.test(f))
+  .sort()) {
+  for (const [name, width, p] of streets.tile(file.slice(0, -5), read(file).r).roads) {
+    const key = p.join()
+    const split = divided.get(key)
+    const source = split?.original ?? p
+    const row = metadata.get([...source[0], ...source.at(-1)].join())
+    if (!row || !name) continue
+    const [id, rank, direction, capacity, profile] = row
+    // Keep mapped one-way connections like Brosnan after correcting their
+    // width. Two-way traffic needs room for both simulated lanes.
+    if (width < 6 && (!narrowed.has(key) || width < (direction === 'B' ? 5.2 : 4))) continue
+    if (roads.has(id)) continue
+    const [x, z] = p[0]
+    if (
+      /^(Market|Bernal Heights|Great Highway|John F Kennedy|Jfk|Esmeralda|Stockton Tunnel|Twin Peaks|Robert C Levy)$/.test(
+        name,
+      ) ||
+      (name === 'Powell' && z > 300) ||
+      (name === 'Lombard' && x > -700 && x < 0 && z < 0)
+    )
+      continue
+    const path = [...p]
+    if (!split) {
+      for (const i of [0, path.length - 1]) path[i] = moved.get(path[i].join()) ?? path[i]
+    }
+    if (direction === 'T') path.reverse()
+    const core = name === 'California' && Math.abs(z) < 10 && x > -390 && x < 150
+    const outer = split ? split.side * (direction === 'T' ? -1 : 1) : 0
+    const spaces = parking(path, width, core ? 0 : capacity, id, outer)
+    roads.set(id, [id, rank, direction === 'B' ? width : -width, path, spaces, profile])
+  }
+}
+const rows = [...roads.values()]
+console.log(
+  'By class, corridor, block',
+  [0, 1, 2].map((kind) => rows.filter((r) => r[5][3] === kind).length),
+)
+console.log(
+  rows.length,
+  'street segments,',
+  rows.reduce((a, r) => a + r[4].length, 0),
+  'curb positions',
+)
+writeFileSync(world + 'car-roads.json', '[\n' + rows.map((row) => JSON.stringify(row)).join(',\n') + '\n]\n')

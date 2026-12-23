@@ -23,6 +23,7 @@ export class Traffic {
     this.street = new StreetTraffic(scene, player, finish, tracks)
   }
   tick(dt: number) {
+    this.map.city.tick()
     const now = this.map.seconds
     const jump = this.mode !== this.map.simulation || Math.abs(now - this.last) > 2
     if (jump || now - this.last >= 0.5) {
@@ -30,9 +31,10 @@ export class Traffic {
       this.last = now
       this.samples = this.net.sample(now, !!this.mode)
       const has511 = this.samples.some((v) => v.source === 'Position')
+      const hasRoads = !this.map.simulation && !!this.map.city.data.roads?.length
       const hasAir = this.samples.some((v) => v.kind === 'air')
-      document.getElementById('feed-credit')!.hidden = !has511 && !hasAir
-      document.getElementById('transit-credit')!.hidden = !has511
+      document.getElementById('feed-credit')!.hidden = !has511 && !hasRoads && !hasAir
+      document.getElementById('transit-credit')!.hidden = !has511 && !hasRoads
       document.getElementById('sky-credit')!.hidden = !hasAir
       const personal = this.net.feeds.air?.provider === 'adsb.fi'
       const name = personal ? 'adsb.fi' : 'adsb.lol · ODbL'
@@ -42,7 +44,7 @@ export class Traffic {
         credit.textContent = name
         credit.href = personal ? 'https://adsb.fi/' : 'https://www.adsb.lol/'
       }
-      document.getElementById('map-credit')!.hidden = !has511
+      document.getElementById('map-credit')!.hidden = !has511 && !hasRoads
       this.street.set(this.samples, jump)
     }
     this.street.tick(dt)
