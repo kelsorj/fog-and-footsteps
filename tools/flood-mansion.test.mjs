@@ -79,6 +79,11 @@ test('1000 California has a stepped profile, gated stair and open sidewalks with
   // Curb 62 on Cushman is at most x -223.8. A traversal farther west
   // can pass by walking in the street, so check the whole sidewalk strip.
   for (const [x, , z, width] of boxes) if (z > -96 && z < -14) assert.ok(x - width / 2 > -222.8)
+  // The closed Sacramento gate has a clear drive behind it. Keep the two
+  // California tree trunks behind the fence on either side of the stair.
+  assert.equal(boxes.filter(([x, , z]) => z === -17.65 && Math.abs(x + 192.52) > 8.9).length, 2)
+  for (const [x, , z, width, , depth] of boxes)
+    assert.ok(x + width / 2 <= -221 || x - width / 2 >= -217.6 || z - depth / 2 >= -88 || z + depth / 2 <= -95.4)
   assert.ok(walls.some((p) => p.length === 2 && p.every(([x]) => x === -222.2)))
   assert.ok(batch.surfaces.has('clubFence'))
   assert.ok(!batch.surfaces.has('label'))

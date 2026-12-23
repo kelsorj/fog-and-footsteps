@@ -398991,8 +398991,8 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "flood-mansion",
-        "model": "a697c6ce226e75ae4dfbc1a0249825c4bbd16b4a4e23f985d150be86d67d5a00",
-        "note": "Compared the California Street entrance again and cross-checked seven additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified.",
+        "model": "5e676ecca18fd2ad4c55adfce1615622e77caed75ec928cf48eb2b474e902d7e",
+        "note": "Compared the California Street entrance again and cross-checked seven additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified. A second check added the paired clipped trees and divided fanlight at the stair, the framed service gate and a clear entrance behind it at Cushman.",
         "registration": {
           "source": "e509fd8cc74330811e86206cd1bbcda756e9a0b900c62d29bf6c850ed1b4cc1f",
           "x": -191.56,
@@ -399003,7 +399003,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "a697c6ce226e75ae4dfbc1a0249825c4bbd16b4a4e23f985d150be86d67d5a00",
+          "render": "5e676ecca18fd2ad4c55adfce1615622e77caed75ec928cf48eb2b474e902d7e",
           "use": "Institutional DAGid_77521_20261208. The Pacific-Union clubhouse occupies the fenced block at 1000 California, with a single formal entrance facing the cable tracks.",
           "roof": "A higher rectangular main roof at 107.3 m with a raised center parapet, balustrade and flagstaff above a much lower porch. Rounded wings step down to about 99 m on both sides.",
           "doors": "The central brownstone stair climbs between paired lamps to an arched, recessed double door behind four square columns. No street shops.",

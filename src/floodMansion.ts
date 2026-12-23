@@ -75,6 +75,12 @@ function terrace(b: Batch, world: Walker) {
   }
   for (let i = 0; i < 14; i++) {
     const a = (i * Math.PI) / 14
+    // A glazed fanlight and thin radial dividers sit inside the arch.
+    const arc = (angle: number) =>
+      front.pt(front.len / 2 + 1.81 * Math.cos(angle), 95.54 + 1.81 * Math.sin(angle), 0.21)
+    const pivot = front.pt(front.len / 2, 95.54, 0.21)
+    b.triangle('flat', 0x67726f, pivot, arc(a), arc(a + Math.PI / 14))
+    if (i % 2 === 0) b.rod(0x362b23, pivot, arc(a), 0.075)
     front.b.rod(
       stone,
       front.pt(front.len / 2 + 1.96 * Math.cos(a), 95.54 + 1.96 * Math.sin(a), 0.23),
@@ -137,7 +143,11 @@ function grounds(b: Batch, world: Walker, lot: Building) {
         [mx, , mz] = w.pt(p, 0),
         y = b.at(mx, mz)
       if (z < -95 && mx < -218) {
-        w.face('clubFence', 0x262b22, u - step, y, step, 2.14, 0, [0, 0, 7, 1])
+        // Paired leaves at the motor court have a solid lower kick plate.
+        w.face('clubFence', 0x2a3932, u - step, y + 0.43, step, 1.69, 0, [0, 0, 6, 1])
+        w.ledge(0x293931, p, y + 0.28, step, 0.56, 0.11)
+        for (const h of [0.57, 1.72, 2.11]) w.ledge(0x304238, p, y + h, step, 0.095, 0.14)
+        w.ledge(0x293931, p, y + 1.1, 0.12, 2.2, 0.18)
         continue
       }
       w.ledge(solid ? 0x354824 : stone, p, y - 0.54, step, solid ? 5.6 : 3, 0.51)
@@ -196,7 +206,7 @@ function grounds(b: Batch, world: Walker, lot: Building) {
     [-172, -18, 22, 4, 1.35],
     [-161, -46, 1.9, 21, 1.4],
     [-189, -84.2, 18, 2, 1.7],
-    [-220.17, -56, 1.2, 72, 2.55],
+    [-220.17, -53, 1.2, 66, 2.55],
     [-161, -80, 2, 19, 1.18],
   ]) {
     const y = b.at(x, z)
@@ -207,11 +217,34 @@ function grounds(b: Batch, world: Walker, lot: Building) {
       b.solid('crown', r() < 0.45 ? 0x4d642c : 0x57733b, u, b.at(u, v) + h * 0.56, v, 2 + r(), h, 2 + r(), r() * 4)
     }
   }
+  // The two clipped crowns stand just behind the front fence. Use the
+  // same leaf atlas and draw batch as the park trees.
+  for (const x of [center - 8.94, center + 8.94]) {
+    const z = -17.65,
+      y = b.at(x, z)
+    b.post(0x59402d, x, y, z, 3.13, 0.27)
+    world.box(x, y + 1.6, z, 0.28, 3.2, 0.28)
+    for (let i = 0; i < 80; i++) {
+      const a = i * 2.4,
+        h = 2 * r() - 1,
+        d = Math.sqrt(1 - h * h) * 2.08
+      const cx = x + d * Math.sin(a),
+        cz = z + d * Math.cos(a),
+        cy = y + 3.84 + h * 1.92
+      const w = 1.04 + r() * 0.53
+      const pt = (side: number, up: number): [number, number, number] => [
+        cx + side * Math.cos(a) * w,
+        cy + up * w,
+        cz - side * Math.sin(a) * w,
+      ]
+      b.quad('leaves', r() < 0.5 ? 0x628244 : 0x769249, pt(-1, -1), pt(1, -1), pt(1, 1), pt(-1, 1), undefined, 0.69)
+    }
+  }
   groves(b, world, [
     [-212, -24, 1.95],
     [-170, -24, 1.93],
     [-160, -92, 1.25],
-    [-220.4, -86, 1.52],
+    [-221.34, -86.4, 2.13],
     [-220.5, -74, 1.29],
     [-218.4, -25, 1.56],
   ])
