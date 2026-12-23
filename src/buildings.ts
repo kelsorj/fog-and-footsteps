@@ -1,3 +1,4 @@
+import { huntington } from './huntington'
 import { apartmentRoof, californiaFront, californiaRoof } from './californiaFronts'
 import { taylorFronts } from './taylorFronts'
 import { pineRow } from './pineRow'
@@ -137,7 +138,7 @@ export function architecture(
       if (w.len < 0.015) continue
       const h = top - base + 4
       if (physics) {
-        if (californiaFront(w, item, a, physics) || projected(w, item, a, facades) || hillFront(w, item, a, physics)) continue
+        if (huntington(w, item, a, physics) || californiaFront(w, item, a, physics) || projected(w, item, a, facades) || hillFront(w, item, a, physics)) continue
         const scale = brick ? 3.3 : 6
         w.face(
           brick ? 'brick' : 'stucco',

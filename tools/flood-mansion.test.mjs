@@ -14,7 +14,7 @@ async function district(t) {
           if (id.endsWith('/src/materials.ts'))
             return `export { cell } from './geometry'
           export const sign = (label) => {
-            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET'].includes(label))
+            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET', 'THE HUNTINGTON HOTEL', '1075', 'H'].includes(label))
               throw Error('Unexpected shop sign ' + label)
             return [0,0,1,1]
           }`
@@ -124,7 +124,8 @@ test('Mason row follows the grade, keeps the passage gated and rejects changed s
   }
   assert.equal(walls.length, 9)
   assert.ok(boxes.find(([x, , z]) => x === -158.04 && z === 32.93))
-  assert.ok(batch.surfaces.has('clubFence'))
+  assert.ok(!batch.surfaces.has('clubFence'))
+  assert.ok(batch.surfaces.has('brick'))
   assert.ok(!batch.surfaces.has('label'))
   assert.ok(batch.instances.size + batch.surfaces.size <= 12)
   for (const s of batch.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
@@ -290,4 +291,30 @@ test('The upper roof west of Crocker only covers the service core and the lamps 
   assert.equal(boxes.length, 2)
   assert.ok(boxes.every(([, , z, , , d]) => z + d / 2 < 8.65))
   for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite) && s.uv.every(Number.isFinite))
+})
+
+test('Huntington has a four-step California entrance, clear walk and a stepped service roof', async (t) => {
+  const { architecture, measuredRoof, Batch, ground } = await district(t)
+  const lot = ['0-1', '1-1'].flatMap((name) =>
+    JSON.parse(readFileSync('public/city/block-' + name + '.json')).buildings
+  ).find((item) => item.id === '0001838')
+  const original = structuredClone(lot)
+  const boxes = []
+  const batch = new Batch(ground, {})
+  architecture(batch, [lot], { wall() {}, box: (...args) => boxes.push(args) })
+  assert.deepEqual(lot, original)
+  assert.ok(batch.surfaces.has('label'))
+  const stairs = boxes.filter(([, , , w]) => w === 4.5)
+  assert.equal(stairs.length, 4)
+  assert.ok(stairs.every(([, y, z], i) => !i || (y < stairs[i-1][1] && z < stairs[i-1][2])))
+  assert.ok(boxes.every(([, , z, , , depth]) => z - depth / 2 > 9.18))
+  assert.equal(measuredRoof(lot, -271, 25), 139.21)
+  assert.equal(measuredRoof(lot, -265, 14), lot.top)
+  for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite) && s.uv.every(Number.isFinite))
+  for (const s of batch.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+  const changed = structuredClone(lot)
+  changed.p[0][0] -= 2
+  const replacement = new Batch(ground, {})
+  architecture(replacement, [changed], { wall() {} })
+  assert.ok(!replacement.surfaces.has('label'))
 })

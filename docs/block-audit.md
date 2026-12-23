@@ -43,6 +43,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Taylor uphill of Pine | 1,109 | 2 | 18 of 23 buildings passed. California and the gated lane remain open. |
 | California near Mason | 1,111 | 2 | 20 of 23 buildings passed. Rechecking the garage adds no new credit. |
 | Apartments west of Crocker Garage | 1,112 | 1 | 21 of 23 passed. The large Taylor corner and gated Mason house remain open. |
+| Huntington Hotel and Nob Hill Place | 1,113 | 1 | 22 of 23 passed. The side entrance behind the gate is still obscured. |
 
 ## California Street
 
@@ -52,7 +53,9 @@ The [townhouse before](../public/audit/changes/california-before.png) and [after
 
 The walk test passed both entrances for 31 m in either direction, then climbed three steps to the townhouse and five to the lobby. Two of four routes from the road into Crocker Garage were blocked by parked cars. All four now reach the first bay. These are checks of the public approaches. The private interiors and roof equipment are outside the views.
 
-Two buildings remain open on this block. At the Huntington Hotel (0001838), the [California approach](https://www.mapillary.com/app/?pKey=1489402808915971) shows a separate projecting canopy and the [east end](https://www.mapillary.com/app/?pKey=165265982859571) shows an entry beside the gap. The game flattens both into one wall. The hotel needs a new comparison after repairs, including its Taylor side. At [0058920](http://127.0.0.1:5175/survey.html#9605000/0058920), a gate hides the side entrance. Neither location earns a pass.
+At the Huntington Hotel (0001838), compare the [old wall](../public/audit/changes/huntington-before.png) and [projecting canopy](../public/audit/changes/huntington-after.png). Both sides of the hotel passed walking tests, including the main stair and separate east door. The hotel finish reflects the [renovation](https://creationnetworks.net/blogs/audio-visual-case-studies/the-huntington-hotel). Earlier street photos show different planting and canopy lettering.
+
+At [0058920](http://127.0.0.1:5175/survey.html#9605000/0058920), the [old gate](../public/audit/changes/nobgate-before.png) and [new gate](../public/audit/changes/nobgate-after.png) show the correction. The [close view](https://www.mapillary.com/app/?pKey=730708113257538) still does not identify the door behind it. Walking west stops at x = -157.65. The gate remains closed and this building has no pass.
 
 ## Pine Street
 

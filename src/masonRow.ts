@@ -160,10 +160,27 @@ function gardenFront(w: Wall, world: Walker, h: House, parts: Part[]) {
     door(w, entry, y, 1.24, Math.min(2.14, spring + 0.13), style === 'rose' ? 0x713b34 : black)
     w.ledge(0xc9ad7d, entry + 0.96, y + 1.36, 0.18, 0.33, 0.12, 0.09)
   }
+  if (end) {
+    w.face('brick', 0xe8b8a5, 0, band - 5.4, w.len, 5.39, 0.047, [0, 0, w.len / 1.95, 2.8])
+    w.ledge(0xceaa61, w.len - 0.43, band - 1.03, 0.42, 0.56, 0.046, 0.087)
+    w.ledge(iron, w.len - 0.09, band - 1.53, 0.16, 0.24, 0.09, 0.12)
+  }
   const start = end ? 0.64 : 2.3,
     span = w.len - start - 0.5
   for (let i = 0; i < 3; i++)
     light(w, start + (span * (i + 0.5)) / 3, band - 2.23, span * 0.227, 1.87, end ? sand : ivory, 2, 0.06)
+  if (end) {
+    for (let i = 0; i < 3; i++) {
+      const at = start + (span * (i + 0.5)) / 3
+      for (let k = -3; k <= 3; k++) w.ledge(iron, at + k * 0.163, band - 1.32, 0.029, 1.89, 0.047, 0.27)
+      for (const h of [0.55, 1.83, 2.08]) w.ledge(iron, at, band - h, 1.22, 0.04, 0.05, 0.28)
+      if (i !== 2) {
+        const u = at + span / 6
+        w.b.post(ivory, ...w.pt(u, band - 2.37, 0.24), 2.11, 0.29)
+        for (const h of [0.34, 2.31]) w.ledge(ivory, u, band - h, 0.39, 0.15, 0.44, 0.22)
+      }
+    }
+  }
   const bed = span - 0.14
   const center = start + span / 2
   // Step the low wall with the street so the uphill half stays visible.
@@ -192,12 +209,48 @@ function gardenFront(w: Wall, world: Walker, h: House, parts: Part[]) {
     }
   }
   if (end) {
-    // The entrance is around the corner, behind the iron gate.
+    // The side entrance is hidden. Model only the visible gate and garden.
     const gate = new Wall(w.b, -158.04, 34.58, -158.04, 31.28)
     const y = w.b.at(-158.04, 32.93) + 0.06
-    gate.face('clubFence', iron, 0, y, gate.len, 2.58, 0, [0, 0, 7, 1])
+    const finish = 0x202a25
+    const divide = 1.03
+    for (const u of [0, divide, gate.len]) gate.ledge(finish, u, y + 1.32, 0.095, 2.71, 0.11)
+    for (const [l, r, n] of [
+      [0, divide, 8],
+      [divide, gate.len, 15],
+    ]) {
+      const high = (u: number) => y + (l === 0 ? 2.51 : 2.19 + 0.29 * Math.sin((Math.PI * (u - l)) / (r - l)))
+      const mid = (l + r) / 2
+      for (const h of [0.11, 0.24]) gate.ledge(finish, mid, y + h, r - l, 0.049, 0.043)
+      for (let i = 0; i < n; i++) {
+        const u = l + ((i + 0.5) * (r - l)) / n,
+          top = high(u)
+        gate.ledge(finish, u, (y + top) / 2 + 0.12, 0.027, top - y + 0.03, 0.028)
+        gate.ledge(finish, u, top + 0.083, 0.059, 0.062, 0.065)
+        if (i % 2 === 0) gate.ledge(finish, u, top + 0.154, 0.038, 0.13, 0.037)
+        for (const h of [0, -0.17]) {
+          const a = l + (i * (r - l)) / n,
+            b = l + ((i + 1) * (r - l)) / n
+          w.b.rod(finish, gate.pt(a, high(a) + h, 0), gate.pt(b, high(b) + h, 0), 0.047, 'matte', 'box')
+        }
+      }
+    }
+    gate.ledge(0xa48256, divide - 0.14, y + 1.16, 0.135, 0.067, 0.1, 0.058)
     world.box(-158.04, y + 1.25, 32.93, 0.12, 2.7, gate.len)
-    for (const u of [0, gate.len / 2, gate.len]) gate.ledge(iron, u, y + 1.32, 0.13, 2.82, 0.12)
+    const trunk = gate.pt(0.47, y - 0.08, -1.24)
+    w.b.post(0x62503c, ...trunk, 5.9, 0.25)
+    for (let i = 0; i < 5; i++) {
+      const x = trunk[0] + 0.6 * Math.cos(i * 2.4),
+        z = trunk[2] + 0.69 * Math.sin(i * 2.4)
+      w.b.rod(0x62503c, [trunk[0], y + 2.2 + i * 0.43, trunk[2]], [x, y + 3.61 + i * 0.67, z], 0.085)
+      if (!w.b.materials.leaves)
+        w.b.solid('crown', i % 2 ? 0x3b5328 : 0x496134, x, y + 4.16 + i * 0.7, z, 1.55, 2.35, 1.58)
+      else {
+        const branch = new Wall(w.b, x - 0.99, z - 0.83, x + 0.99, z + 0.83)
+        branch.face('leaves', 0x6a7b46, 0, y + 2.61 + i * 0.69, 2.36, 2.67, 0)
+      }
+      if (w.b.materials.leaves) gate.face('leaves', 0x536634, -0.27 + i * 0.086, y + 2.75 + i * 0.66, 2.21, 2.58, -0.42)
+    }
   }
   molding(w, band, trim)
   w.ledge(trim, middle, band + 1.55, w.len - 1.33, 3.09, 0.25, 0.076)

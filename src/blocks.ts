@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750119021003',
+    image: 'huntington',
+    title: 'Huntington Hotel',
+    note: 'The canopy stands on two posts. Four steps lead up to the doors. The green and gold finish follows the restoration.',
+    id: '0001838',
+    shot: '1738904882962377',
+  },
+  {
+    code: '060750119021003',
+    image: 'nobgate',
+    title: 'Nob Hill Place',
+    note: 'Two unequal iron gates, a tree, a plaque and barred windows replace the scrollwork panel. The private door remains hidden.',
+    id: '0058920',
+    shot: '2228237474048722',
+  },
+  {
+    code: '060750119021003',
     image: 'californiawest',
     title: 'California lamps',
     note: 'Two lamps stand by the curb. The arch sits between six barred windows below a projecting balcony. The sidewalk behind the lamps stays clear.',

@@ -85,7 +85,9 @@ const parking: [number, number, Model, number][] = [
 export function vehicles(b: Batch, world: Walker, scene: T.Scene, cars: Map<Model, Car>) {
   for (const [side, x, model, color] of parking) {
     const { near, far, size } = cars.get(model)!
-    const z = side * (x > 0 && side < 0 ? 6.87 : 7.84)
+    // Set the two fixed cars outside the hotel wholly below the curb.
+    const hotel = side > 0 && (x === -253 || x === -274)
+    const z = side * (hotel ? 7.07 : x > 0 && side < 0 ? 6.87 : 7.84)
     const car = new T.LOD()
     car.name = model
     const steel = model === 'cybertruck'

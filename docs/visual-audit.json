@@ -398991,7 +398991,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "flood-mansion",
-        "model": "5e676ecca18fd2ad4c55adfce1615622e77caed75ec928cf48eb2b474e902d7e",
+        "model": "feb9523a1f66b8dd3976d0579a90d953c486dd3c2bb7dc2280e95771ac4bfd56",
         "note": "Compared the California Street entrance again and cross-checked seven additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified. A second check added the paired clipped trees and divided fanlight at the stair, the framed service gate and a clear entrance behind it at Cushman.",
         "registration": {
           "source": "e509fd8cc74330811e86206cd1bbcda756e9a0b900c62d29bf6c850ed1b4cc1f",
@@ -399003,7 +399003,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "5e676ecca18fd2ad4c55adfce1615622e77caed75ec928cf48eb2b474e902d7e",
+          "render": "feb9523a1f66b8dd3976d0579a90d953c486dd3c2bb7dc2280e95771ac4bfd56",
           "use": "Institutional DAGid_77521_20261208. The Pacific-Union clubhouse occupies the fenced block at 1000 California, with a single formal entrance facing the cable tracks.",
           "roof": "A higher rectangular main roof at 107.3 m with a raised center parapet, balustrade and flagstaff above a much lower porch. Rounded wings step down to about 99 m on both sides.",
           "doors": "The central brownstone stair climbs between paired lamps to an arched, recessed double door behind four square columns. No street shops.",
@@ -399025,9 +399025,9 @@
       "note": "The exposed brick shell had a continuous pale base with no side gate or planting.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "mason-west",
-        "model": "e28e36b71e4fc7be8387914151bc992482c553725d2acf6650dfc6278eed4278",
-        "note": "Checked the tan bay, red window base, stepped brick planter and iron gate from Mason and the oblique Nob Hill Place view. Approaches stopped at the planter and gate. The door behind the side gate remains unresolved.",
+        "revision": "nob-gate",
+        "model": "c407bd449810f5ceb58b33836b704522a815e8dab30c1b5cf582990f0b4a3176",
+        "note": "Checked the tan bay, red window base, stepped brick planter and iron gate from Mason and the oblique Nob Hill Place view. Approaches stopped at the planter and gate. The door behind the side gate remains unresolved. Checked the rebuilt barred windows, iron gates, masonry piers and tree from Mason and Nob Hill Place. The side door behind the gate remains hidden.",
         "registration": {
           "source": "85b42398d687ec3bb27332ecd5db6cbc63ac552ecb67938fc2049e2c2f43fe22",
           "x": -149.86,
@@ -399052,7 +399052,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-west",
-        "model": "0ec8d19277bdc94ad1c46ecf596d946b033844ce32b0bf66d5706858e85ab7c3",
+        "model": "5732fbf7913cde5369dd02a920a00f6a2a47aa5dc13fbbae94d2adf96f5bfbd2",
         "note": "Matched the black surround and pale upper bay to the white house above the rose facade. Checked its separate hedge and door.",
         "registration": {
           "source": "0289efc2f8d58b70b7799fafe865652bc691044e27804801db48221faaf724d0",
@@ -399064,7 +399064,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "0ec8d19277bdc94ad1c46ecf596d946b033844ce32b0bf66d5706858e85ab7c3",
+          "render": "5732fbf7913cde5369dd02a920a00f6a2a47aa5dc13fbbae94d2adf96f5bfbd2",
           "use": "Residential DAGid_77703_20261208. White house between the red garden wall and the rose house on Mason.",
           "roof": "Three upper rows above the garden level, the upper two on a single angled projection. The measured roof steps down to 92.69 m.",
           "doors": "Dark arched entrance on the downhill left. Three small windows face the hedge to its right.",
@@ -399332,7 +399332,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "6d810d1e1864e36056250ce896133ba6cc7334a3002a8ea95d4d695a9bad6ecf",
+        "model": "78330b9cea08ae5b2277b356c6f437217c06c595b62f70f42c6a15855301429e",
         "note": "Compared both sides and the frontal view again. The street now opens into a shaded first bay with a central planter. The parking interior stops after that bay and the parking and lamp positions are approximate. Rechecked after moving parked cars off the two drives. Four lines of approach from z = 5 reach the first bay past z = 17.",
         "registration": {
           "source": "7fd7d1cd3111fbdb784e56f1d3dc6c4e06db3b37c96b4b379a8a83353abdf579",
@@ -399344,7 +399344,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "6d810d1e1864e36056250ce896133ba6cc7334a3002a8ea95d4d695a9bad6ecf",
+          "render": "78330b9cea08ae5b2277b356c6f437217c06c595b62f70f42c6a15855301429e",
           "use": "Garage DAGid_77721_20261208. Crocker Garage on California, identified by the name on the lintel and two drive openings.",
           "roof": "The roof is a low horizontal deck at 94.14 m with a slightly raised concrete lip above the slots. The upper edge stays below the neighboring apartment floors.",
           "doors": "Two wide open mouths under one continuous soffit. A shrub planter and two recessed posts separate the drives.",
@@ -399428,7 +399428,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "4bb08a9dc5b2dd4ea94ecf3b8c390f2c918a2b05d676bb8ac76f83ea6937a2b6",
+        "model": "f2cd2e0ccdfb5b6511756bce5d0ac3cf4f1b54976c0794b9043ab9cd2db6ff3a",
         "note": "Checked the canopy against two different passes. Its position is approximate, the gold crest is simplified and the drive recess is closed. Retained the existing Mason photo panel.",
         "registration": {
           "source": "b80b241ab5afd76027286c7a45aaa270026e8c63e90f128b288dee49cf697db5",
@@ -399440,7 +399440,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "4bb08a9dc5b2dd4ea94ecf3b8c390f2c918a2b05d676bb8ac76f83ea6937a2b6",
+          "render": "f2cd2e0ccdfb5b6511756bce5d0ac3cf4f1b54976c0794b9043ab9cd2db6ff3a",
           "use": "Residential DAGid_77233_20261208. Residential entrance identified by the lettering on the black awning at 1100 Sacramento.",
           "roof": "Many rows above the broad second-floor cornice, a flat main roof near 124 m and a raised inset top near 127.7 m from the laser survey.",
           "doors": "Arched single entrance under a shallow black and gold canopy, lights to each side and a separate vehicle opening at the far west end.",
@@ -399463,7 +399463,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "4b40ddd9083a54d65918c33d274ec582def8abe65a27fdbf78a952b4514d37c7",
+        "model": "36a23072b61514f8f3c6e5f7a176a81683380ee5470cb4cf1fd912292be694dc",
         "note": "Rechecked the three entrances from the 2022 camera and the stepped top against laser returns. The upper railings and awning trim are simplified.",
         "registration": {
           "source": "253fa4a55622968b9d2dcc12e4ca5ec3beccb92f58534e729b5b88c0280528a8",
@@ -399475,7 +399475,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "4b40ddd9083a54d65918c33d274ec582def8abe65a27fdbf78a952b4514d37c7",
+          "render": "36a23072b61514f8f3c6e5f7a176a81683380ee5470cb4cf1fd912292be694dc",
           "use": "Residential DAGid_77255_20261208. Residential frontage numbered 1130 between the white bows and the pale pink entrance on Sacramento.",
           "roof": "Two projecting stacks over the entry floor and a short window row. The 108.1 m roof has a set-back upper volume reaching 110.9 m.",
           "doors": "Three black doors. The wider center entrance has a dark curved hood marked 1130 and a narrow service door to either side.",
@@ -399603,7 +399603,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "32a48dd47bb8ebfcda09318c3755069a999bf997dca0c7ae34c37640a1ce9b54",
+        "model": "194e59809d6b8be9176239b8145b8d125b6db92281b111e2b59581fb1c78ed7f",
         "note": "Rechecked the central gate and four bays. The gray base, pale trim and white escape follow the July 2025 front and oblique views. Small column details are simplified.",
         "registration": {
           "source": "fcd5604d447009374d859c16e8527c990a6a3152033cf2296b34a50431e6bf11",
@@ -399615,7 +399615,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "32a48dd47bb8ebfcda09318c3755069a999bf997dca0c7ae34c37640a1ce9b54",
+          "render": "194e59809d6b8be9176239b8145b8d125b6db92281b111e2b59581fb1c78ed7f",
           "use": "Wide apartment house immediately east of the pink building with twin arches, with a shared central entrance.",
           "roof": "Three projecting residential levels over a distinct ground floor under a horizontal cornice. The main roof is at 83.60 m.",
           "doors": "A shallow arch frames the black metal gate in the middle, between four groups of short windows and columns.",
@@ -399673,7 +399673,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "5b878f3ae323daedde114245897d43e35453de29ec2d80d4e8cdd07b0bcacc6f",
+        "model": "246bd39407487e1592c8abfd05d65c86f22d0e0220ffd35427eafbafbdb89439",
         "note": "Compared the west porch and three-panel door against two July 2025 views. Cross-checked the dormer and round cap from the east. The roof shapes are simplified.",
         "registration": {
           "source": "a632768edb4bd0c98f6711d625d320c7a83e974b60994a919bec6f39073389a4",
@@ -399685,7 +399685,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "5b878f3ae323daedde114245897d43e35453de29ec2d80d4e8cdd07b0bcacc6f",
+          "render": "246bd39407487e1592c8abfd05d65c86f22d0e0220ffd35427eafbafbdb89439",
           "use": "A pale apartment building with the main entrance set back on the left. The right bay is over a window and solid base.",
           "roof": "Both curved upper bays meet a wavy cornice. A small gable and a round cap rise above the 82.95 m roof.",
           "doors": "The wide stair climbs inside the left recess to dark red framed doors. The projecting wall is supported above the walkable steps.",
@@ -399708,7 +399708,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "065a7209ac132eb381912152619d8a8faa4aa1eccce654f6afa0cbe8e56132cf",
+        "model": "a0b45af38a25d7cb46150c7533238694de3d59be7bbc3dfd935d28e1881ca6a3",
         "note": "Used the pale blue finish visible from both sides in July 2025. An August 2021 photograph shows ochre around the same entrance. Construction barriers in the later views are temporary.",
         "registration": {
           "source": "400d19a3e425b2ada8c525ebae3e3e56ae391e9c63f8cade469be5ebef5e3748",
@@ -399720,7 +399720,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "065a7209ac132eb381912152619d8a8faa4aa1eccce654f6afa0cbe8e56132cf",
+          "render": "a0b45af38a25d7cb46150c7533238694de3d59be7bbc3dfd935d28e1881ca6a3",
           "use": "Small apartment building with a centered gated entrance and lower windows on either side.",
           "roof": "Two bay levels above broad raised windows and a partly exposed lower level. A reddish cap edges the 80.45 m flat roof.",
           "doors": "A pale round-headed surround frames a black metal entrance between grilled lower windows. Slender side panels sit at both ends.",
@@ -399743,7 +399743,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "94d98460f3ebc7c3a81e7b73cb0c90f2b26b6073486c519f53e35aad34445437",
+        "model": "828294c7ff6ebf3d9e6f13f90a8f9575c9c905f3b04c84a38d687b0382372af0",
         "note": "Checked the Pine storefront against July 2025 and August 2021 views, then reviewed the garage and bays from Taylor in 2022 and 2025. Advertising, trim and exact planting distances are approximate.",
         "registration": {
           "source": "d13ba83ee387d50011ce592f62d07ab90284246391c705ba5f379b4a8eb8a772",
@@ -399756,7 +399756,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "94d98460f3ebc7c3a81e7b73cb0c90f2b26b6073486c519f53e35aad34445437",
+          "render": "828294c7ff6ebf3d9e6f13f90a8f9575c9c905f3b04c84a38d687b0382372af0",
           "use": "Pine Taylor Market occupies the corner below apartments. The storefront faces Pine while an olive base continues up Taylor.",
           "roof": "Three apartment floors under a projecting cornice over the shop. The roof steps from 82.67 m at the front to 85.52 m uphill.",
           "doors": "A red named awning spans the central shop door and barred display glass. The garage opens on Taylor.",
@@ -399779,7 +399779,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "00b3b444909a419970d6d8715b8ad8f0d2c6e19b9929b3abf4239d08995e7528",
+        "model": "3b77f6500006756649f6b886fbd30898da0c3b1b0b6a8a7d872d3ac1e2e5152b",
         "note": "Compared a July 2025 close view beside the market and an oblique 2021 frame. Added the lower door missed in the wide shot, then checked both approaches. The private space behind the metal gate is obscured and was left plain.",
         "registration": {
           "source": "a1aba5e5d9e5f6bb3f96c87cff325253a6a27b0a2c22dc94ffc63a814f9c3526",
@@ -399791,7 +399791,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "00b3b444909a419970d6d8715b8ad8f0d2c6e19b9929b3abf4239d08995e7528",
+          "render": "3b77f6500006756649f6b886fbd30898da0c3b1b0b6a8a7d872d3ac1e2e5152b",
           "use": "Gray residential building between Pine Taylor Market and the blue facade. The dark grilled base is separate from the store.",
           "roof": "Two upper bay levels above raised windows and the recessed gated opening. A dark shallow eave terminates the roof near 81.28 m.",
           "doors": "Wide double gate on the east with a solid middle rail and vertical upper bars. Narrow barred door west of the lower window.",
@@ -399849,7 +399849,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-fronts",
-        "model": "e748964300578f490b23e9bd697dba04032f7ce843bba1491dd0f1c03c28a40c",
+        "model": "7a0a11034217f85482c3bb34cd38efb74ede44cbc728b83de4bf5269b65ae83b",
         "note": "Compared the stair and garage with June 2022 and August 2021 frames. A closer August 2025 angle showed two doors under the porch. Pane divisions and the arch are approximate.",
         "registration": {
           "source": "b8fd81a0bd014ed02d6b2961f14fea530117b2e4f307379ff27933ec69844fd3",
@@ -399861,7 +399861,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "e748964300578f490b23e9bd697dba04032f7ce843bba1491dd0f1c03c28a40c",
+          "render": "7a0a11034217f85482c3bb34cd38efb74ede44cbc728b83de4bf5269b65ae83b",
           "use": "Clapboard residence directly south of the service lane, with a garage below the downhill windows.",
           "roof": "The two projecting upper floors rise above a tall occupied floor and partly exposed basement. Front roof returns are near 89.57 m.",
           "doors": "The covered uphill stair reaches a pair of dark doors. A separate tan garage door faces Taylor on the low side.",
@@ -399937,6 +399937,41 @@
           "doors": "Centered iron door in a tall stone arch with a shallow pale threshold. Two freestanding lamps frame the approach from the curb.",
           "windows": "Three slim ground-floor windows per side with dark grilles and ornamental lintels. The projecting railing above the entrance spans a wider balcony than those above.",
           "access": "Walked behind both lamp posts in each direction. Approached at x = -230.6 and stopped against the entrance at z = 11.51 m."
+        }
+      }
+    },
+    {
+      "id": "0001838",
+      "segment": "12440000",
+      "angle": 4,
+      "baseline": "1473335c2be69b1c12b251803989099dfc139117",
+      "source": "16a73cbdb37c1990fc5ee5cb4a0bd0843a6095a016115e3f6566809f3fb3059c",
+      "date": "2021-08-11",
+      "photo": "7f394e4b301a43f0482aeabc7d1df472936c621a96713d3171aeada86a08ddb1",
+      "model": "e75209a590336ee12f90c7529ff82d037c987c648b984d024771432d4f407802",
+      "yaw": 1.68,
+      "note": "The hotel frontage was stretched across the California wall, flattening the canopy, stair and planters. The service opening on Taylor sat at a seam in the picture.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "huntington-exterior",
+        "model": "cf92ce0d44d8764f9520f75a0529e9d997cbffce1938e80235a61e6f62039e6f",
+        "note": "Compared the hotel with three California panoramas and the 2025 Taylor walk. The older registered view shows an earlier valance and ivy. The green canopy, gold monogram and potted topiary follow the restoration photographs. Upper ornament and room bays are simplified. The rear service court is not included.",
+        "registration": {
+          "source": "16a73cbdb37c1990fc5ee5cb4a0bd0843a6095a016115e3f6566809f3fb3059c",
+          "x": -263.26,
+          "z": 2.25,
+          "yaw": 1.68,
+          "recordedX": -263.26,
+          "recordedZ": 2.25
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "cf92ce0d44d8764f9520f75a0529e9d997cbffce1938e80235a61e6f62039e6f",
+          "use": "Visitor DAGid_77718_20261208. The Huntington Hotel has its main public entrance at 1075 California and service openings on Taylor.",
+          "roof": "Tall brick hotel with a pale balustrade. The main roof is about 131 m, with stepped 135.65 and 139.21 m service volumes over the west wing from 2023 USGS returns.",
+          "doors": "Four steps lead to glazed doors beneath a stone arch and projecting green canopy. The east side has a second light-trimmed door. Taylor has a service opening downhill of the brick corner.",
+          "windows": "Regular rectangular upper windows above the pale balustrade. Dark grilles over lower windows and small high openings on the lighter Taylor wall.",
+          "access": "Climbed the California stair at x = -264.66 to z = 11.27 and stopped at the east door at z = 10.98. Walked in both directions along California and Taylor. Moved two parked cars clear of the curb."
         }
       }
     }
