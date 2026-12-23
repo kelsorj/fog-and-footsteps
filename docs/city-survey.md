@@ -1,5 +1,7 @@
 # San Francisco street survey
 
+[Block progress and completion criteria](block-audit.md) · [Open block tracker](http://127.0.0.1:5175/blocks.html)
+
 [Open the survey](http://127.0.0.1:5175/survey.html#9820101/0017243) while running `npm run dev -- --host 127.0.0.1 --port 5175`. Search by street, segment or seven-digit building ID, or select a point on the map. Clear the street field to filter the whole city. Each street is ordered from east to west by segment midpoint. Divided roads can have several segments in one block. Buildings are assigned once to the nearest street. For a corner, check adjoining streets too.
 
 **Walk here** opens the game facing the selected building when it is loaded. Shift-click a loaded building with the pointer released for its survey record or its detailed [Ocean Avenue comparison](ocean-avenue.md). Click the N/W or S/E side to review open spaces, paths, curbs, trees and transit even on segments with no primary building. Choose **Both street sides** and use **Next in queue** to move through each side in turn. The numbered buttons jump between samples on that side. For example, [this link](http://127.0.0.1:5175/survey.html#9820101/N/W/3) opens sample 3. The note covers the whole side. With a building filter, **Next in queue** moves through matching footprints. Save separate notes for each side or building. The citywide notes live in IndexedDB in the current browser profile. Export notes before changing browser or clearing local data. The detailed Ocean workflow has its own history.

@@ -1,0 +1,270 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  color-scheme: dark;
+  font:
+    15px/1.48 system-ui,
+    sans-serif;
+  color: #f1f6f7;
+  background: #101d26;
+  --mint: #a7ebd6;
+  --muted: #afc4cc;
+  --line: #31444f;
+}
+body {
+  max-width: 1460px;
+  margin: auto;
+  padding: 32px 4vw 56px;
+}
+header,
+.bar,
+nav,
+#totals,
+.row,
+#actions,
+#switches {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+nav,
+#actions,
+#switches {
+  flex-wrap: wrap;
+  justify-content: start;
+}
+h1,
+h2,
+p,
+figure {
+  margin: 0;
+}
+h1 {
+  font:
+    600 clamp(36px, 4vw, 52px)/1.13 Georgia,
+    serif;
+  letter-spacing: -0.03em;
+}
+h2 {
+  font-size: 1.21rem;
+  line-height: 1.28;
+}
+small,
+label {
+  display: block;
+  font-size: 0.77rem;
+  font-weight: 650;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+}
+small {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+a,
+summary,
+[aria-pressed='true'] {
+  color: var(--mint);
+}
+a {
+  text-underline-offset: 4px;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+  background: #1d303c;
+  border: 1px solid #435866;
+  border-radius: 7px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.42;
+}
+button:hover:not(:disabled),
+.row:hover,
+[aria-pressed='true'] {
+  background: #28424c;
+}
+button[aria-pressed='true'] {
+  border-color: var(--mint);
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--mint);
+}
+#totals {
+  margin: 24px 0 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 19px;
+  flex-wrap: wrap;
+  color: var(--muted);
+}
+strong {
+  display: block;
+  color: white;
+  font-size: 1.7rem;
+  font-variant-numeric: tabular-nums;
+}
+#totals div:first-child strong,
+.verified {
+  color: var(--mint);
+}
+.rules {
+  margin: 16px 0 24px;
+  max-width: 960px;
+}
+summary {
+  cursor: pointer;
+}
+p {
+  color: var(--muted);
+  margin: 9px 0;
+}
+.changes,
+.inventory,
+.filters {
+  display: grid;
+  gap: clamp(12px, 2vw, 32px);
+  grid-template-columns: 1fr 1fr 1fr;
+}
+.changes {
+  align-items: center;
+  padding: 20px;
+  background: #182b37;
+  border-radius: 12px;
+}
+.changes h2 {
+  margin-top: 8px;
+  font-size: 1.42rem;
+}
+#switches {
+  margin-top: 14px;
+  gap: 7px;
+}
+#switches button {
+  font-size: 0.86rem;
+  padding: 6px 10px;
+}
+figure {
+  position: relative;
+}
+figure img {
+  display: block;
+  width: 100%;
+  border-radius: 7px;
+}
+figcaption {
+  position: absolute;
+  left: 9px;
+  bottom: 9px;
+  padding: 3px 9px;
+  border-radius: 5px;
+  background: #101d26e8;
+  font-size: 0.86rem;
+}
+.filters {
+  margin: 28px 0 18px;
+  grid-template-columns: 1.3fr 1fr 0.8fr;
+}
+input,
+select {
+  width: 100%;
+  margin-top: 5px;
+  font:
+    400 15px/1.4 system-ui,
+    sans-serif;
+  height: 43px;
+}
+input {
+  cursor: text;
+}
+.inventory {
+  grid-template-columns: minmax(290px, 0.86fr) minmax(360px, 1.14fr);
+}
+.bar {
+  min-height: 60px;
+}
+.row {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 11px 10px;
+  background: transparent;
+  font-size: 0.93rem;
+  text-decoration: none;
+  color: inherit;
+}
+.row b {
+  display: block;
+  font-size: 1rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.row span:last-child {
+  white-space: nowrap;
+}
+.row small {
+  letter-spacing: 0.02em;
+  text-transform: none;
+  margin-top: 3px;
+}
+.mismatch {
+  color: #ffbf87;
+}
+#sites a {
+  display: block;
+  padding: 10px 0;
+}
+#buildings {
+  max-height: 780px;
+  overflow: auto;
+}
+@media (max-width: 960px) {
+  .changes {
+    grid-template-columns: 1fr 1fr;
+  }
+  .change-info {
+    grid-column: 1/-1;
+  }
+  .inventory {
+    grid-template-columns: 1fr;
+  }
+  #results {
+    max-height: 255px;
+    overflow: auto;
+  }
+}
+@media (max-width: 660px) {
+  body {
+    padding: 21px 14px;
+  }
+  header,
+  .filters {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .changes {
+    padding: 13px;
+    grid-template-columns: 1fr;
+  }
+  #totals {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 0.88rem;
+  }
+  .row {
+    padding: 10px 0;
+    font-size: 0.85rem;
+    gap: 7px;
+  }
+  .row b {
+    font-size: 0.94rem;
+  }
+}

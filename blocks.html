@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Block by block · San Francisco</title>
+    <link rel="stylesheet" href="./src/blocks.css" />
+  </head>
+  <body>
+    <header>
+      <div>
+        <small>San Francisco &nbsp; / &nbsp; Street survey</small>
+        <h1>Block by block</h1>
+      </div>
+      <nav><a href="./survey.html">Street survey</a><a href="./">Back to 3D ↗</a></nav>
+    </header>
+    <p id="message" role="status">Checking the building inventory…</p>
+    <main hidden>
+      <section id="totals" aria-label="Building verification"></section>
+      <details class="rules">
+        <summary id="rule"></summary>
+        <p>
+          A dated street photo and matching game view must support the use, roof and height, entrance, windows and
+          finishes, and sidewalk access. A pass describes the photographed exterior. A block stays open until every
+          building passes and all street-facing sides and public sites have been checked. Block boundaries follow the
+          2020 Census. Only blocks containing game buildings appear here.
+        </p>
+        <p id="region"></p>
+      </details>
+      <section class="changes">
+        <div class="change-info">
+          <small>In-game changes</small>
+          <h2 id="title"></h2>
+          <p id="change"></p>
+          <div id="actions"></div>
+          <div id="switches"></div>
+        </div>
+        <figure>
+          <img id="before" alt="Earlier game view" />
+          <figcaption>Before</figcaption>
+        </figure>
+        <figure>
+          <img id="after" alt="Updated game view" />
+          <figcaption>After</figcaption>
+        </figure>
+      </section>
+      <section class="filters">
+        <label
+          >Find a block or building<input id="search" type="search" placeholder="Street, block number or building ID"
+        /></label>
+        <label
+          >Neighborhood<select id="district">
+            <option value="">All neighborhoods</option>
+          </select></label
+        >
+        <label
+          >Evidence<select id="status">
+            <option value="">All buildings</option>
+          </select></label
+        >
+      </section>
+      <section class="inventory">
+        <div>
+          <div class="bar">
+            <h2 id="found"></h2>
+            <div>
+              <button id="prev" aria-label="Previous blocks">←</button>
+              <button id="next" aria-label="Next blocks">→</button>
+            </div>
+          </div>
+          <div id="results"></div>
+        </div>
+        <div>
+          <div class="bar"><h2 id="selected"></h2></div>
+          <p id="summary"></p>
+          <div id="sites"></div>
+          <div id="buildings"></div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./src/blocks.ts"></script>
+  </body>
+</html>

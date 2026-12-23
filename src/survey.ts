@@ -1,3 +1,4 @@
+import { loadIndex } from './auditIndex'
 import { differences, inspected, needsAngle, obstructed, revisited, verifiedStreet, showComparison } from './visualAudit'
 import {
   aerialHeight, aerialWidth, alignmentWarning, frameWidth, frameHeight, streetFocal, gridCos, gridSin, streetHorizon,
@@ -529,18 +530,6 @@ function previewLink(id: string, outside: boolean, alternates = 0, preferAlterna
   }
   result.append(load)
   section.append(result)
-}
-
-async function loadIndex<T>(name: string): Promise<T> {
-  const response = await fetch('./audit/' + name + '.json.gz')
-  if (!response.ok) throw Error('Street index unavailable')
-  const blob = await response.blob()
-  const compressed = new Uint8Array(await blob.slice(0, 2).arrayBuffer())[0] === 31
-  return JSON.parse(
-    compressed
-      ? await new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))).text()
-      : await blob.text(),
-  )
 }
 
 // The existing Panoramax atlas sometimes covers a second face of a

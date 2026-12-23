@@ -78,7 +78,7 @@ export default defineConfig(({ mode }) => {
         ],
       },
     },
-    build: { rolldownOptions: { input: ['index.html', 'facades.html', 'survey.html'] } },
+    build: { rolldownOptions: { input: ['index.html', 'facades.html', 'survey.html', 'blocks.html'] } },
     plugins: [
       { name: 'sf-local-data', configureServer: install, configurePreviewServer: install },
       {
