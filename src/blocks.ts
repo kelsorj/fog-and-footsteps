@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112001004',
+    image: 'washmotor',
+    title: 'Washington court',
+    note: 'The red screen spans an open, walkable court with a garage and an entrance at the back.',
+    id: '0014150',
+    shot: '1297544872095747',
+  },
+  {
+    code: '060750112001004',
+    image: 'washgate',
+    title: 'Tiled cap',
+    note: 'The high iron gate and garage now follow the slope below the two bays. The inner door remains hidden.',
+    id: '0013377',
+    shot: '2991641391108789',
+  },
+  {
+    code: '060750112001004',
+    image: 'taylorhood',
+    title: 'Taylor canopy',
+    note: 'A stair with a blue canopy replaces the flat entrance on the opposite side.',
+    id: '0021563',
+    shot: '687939803064037',
+  },
+  {
+    code: '060750112001004',
+    image: 'washstair',
+    title: 'Arched stair',
+    note: 'The landing sits above a broad stair between garages on the hill.',
+    id: '0011000',
+    shot: '1502597630736441',
+  },
+  {
+    code: '060750112001004',
+    image: 'washcorner',
+    title: 'White balconies',
+    note: 'The balcony returns around the corner. The later street view shows the entrance without the former canopy.',
+    id: '0009311',
+    shot: '4012228722365167',
+  },
+  {
     code: '060750251002012',
     image: 'bernalblue',
     title: 'Blue siding',

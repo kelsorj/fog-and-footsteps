@@ -68,6 +68,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Clay storefront and Sproule infill | 1,191 | 4 | Walked Clay and Sproule in both directions, entered the studio recess, climbed the Mason stair and checked the Sproule garage approaches. |
 | Bacon Street rear lots | 1,191 | 1 | Checked five rear roofs and the Bacon Street fence against the visible boundary. |
 | Bernal Heights Boulevard and Powhattan Avenue | 1,199 | 4 | Tested ten entrance and fifteen garage approaches and returned at least 5.15 m from each. |
+| Taylor and Washington | 1,206 | 5 | Walked both sidewalks in both directions, climbed the entrance stairs and entered the motor court to check its rear door and garage. |
+
+## Taylor and Washington
+
+At [Taylor and Washington](http://127.0.0.1:5175/blocks.html#060750112001004) twelve buildings now have distinct street fronts. Seven passed all five checks. The sloping motor court now leads to a recessed garage and door. The corner reflects the more recent of two street views, taken in 2022 and 2025.
+
+Washington court ([before](../public/audit/changes/washmotor-before.png), [after](../public/audit/changes/washmotor-after.png)) · Tiled cap ([before](../public/audit/changes/washgate-before.png), [after](../public/audit/changes/washgate-after.png)) · Taylor canopy ([before](../public/audit/changes/taylorhood-before.png), [after](../public/audit/changes/taylorhood-after.png)) · Arched stair ([before](../public/audit/changes/washstair-before.png), [after](../public/audit/changes/washstair-after.png)) · White balconies ([before](../public/audit/changes/washcorner-before.png), [after](../public/audit/changes/washcorner-after.png))
 
 ## Bernal Heights Boulevard and Powhattan Avenue
 

@@ -8,7 +8,7 @@ import { recordProfile } from './surveyLevels'
 
 const iron = 0x343132,
   cream = 0xe3d3b9
-function light(w: Wall, u: number, y: number, width: number, h: number, trim: number, panes = 1, rail = 0.52) {
+export function light(w: Wall, u: number, y: number, width: number, h: number, trim: number, panes = 1, rail = 0.52) {
   const x = u - width / 2
   w.face('flat', trim, x, y, width, h, 0.026)
   w.face('glass', 0xd7dce2, x + 0.071, y + 0.072, width - 0.142, h - 0.145, 0.041, cell(16 + (Math.floor(y + u) % 16)))
@@ -16,12 +16,12 @@ function light(w: Wall, u: number, y: number, width: number, h: number, trim: nu
   w.ledge(trim, u, y + rail * h, width, 0.044, 0.057, 0.07)
   w.ledge(trim, u, y, width + 0.13, 0.11, 0.19, 0.071)
 }
-function bars(w: Wall, u: number, y: number, width: number, h: number, paint = iron) {
+export function bars(w: Wall, u: number, y: number, width: number, h: number, paint = iron) {
   const n = Math.ceil(width / 0.136)
   for (let i = 0; i <= n; i++) w.ledge(paint, u + width * (i / n - 0.5), y + h / 2, 0.032, h, 0.039, 0.154)
   for (const z of [0, 0.58, 1]) w.ledge(paint, u, y + z * h, width, 0.06, 0.068, 0.154)
 }
-function entry(w: Wall, u: number, y: number, width: number, paint: number, barred = false) {
+export function entry(w: Wall, u: number, y: number, width: number, paint: number, barred = false) {
   w.face('flat', iron, u - width / 2 - 0.044, y - 0.42, width + 0.088, 2.71, 0.031)
   w.face('flat', paint, u - width / 2, y - 0.31, width, 2.53, 0.046)
   if (barred) {
@@ -30,7 +30,7 @@ function entry(w: Wall, u: number, y: number, width: number, paint: number, barr
   }
   w.ledge(0xbca374, u + width * 0.33, y + 0.91, 0.079, 0.17, 0.053, 0.13)
 }
-function frontBay(
+export function frontBay(
   w: Wall,
   parts: Part[],
   near: boolean,
@@ -132,7 +132,7 @@ function sage(w: Wall, lot: Building, parts: Part[], ring: Point[], near: boolea
   entry(w, 6.65, y + 0.27, 0.88, 0xc3af91, true)
 }
 
-function escapeStair(w: Wall, u: number, y: number, step: number, paint: number) {
+export function escapeStair(w: Wall, u: number, y: number, step: number, paint: number) {
   for (let i = 0; i < 2; i++) {
     const h = y + i * step
     w.ledge(paint, u, h, 2.13, 0.09, 1.13, 0.58)
@@ -144,7 +144,7 @@ function escapeStair(w: Wall, u: number, y: number, step: number, paint: number)
 }
 // Warm buff bond and gray stone have fine horizontal joints. Use the neutral
 // shared texture so the red brick diffuse cannot tint these bases.
-function courses(w: Wall, base: number, h: number, color: number, spacing = 0.093) {
+export function courses(w: Wall, base: number, h: number, color: number, spacing = 0.093) {
   w.face('stucco', color, 0, base, w.len, h, 0.008, [0, 0, w.len / 3, h / 3])
   for (let y = base + 0.02; y < base + h; y += spacing)
     w.face('flat', color, 0, y, w.len, 0.012, 0.013, undefined, 0.44)

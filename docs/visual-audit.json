@@ -403613,6 +403613,381 @@
           "access": "Two parallel drives slope from the sidewalk to the garages. The path to the door runs left of the vine. Walked from Powhattan Avenue to the entrance at (-925.13, 5540.56) and garages at (-922.68, 5541.09) and (-918.99, 5541.89). Each approach stopped at the wall and cleared 5.249 m or more on return."
         }
       }
+    },
+    {
+      "id": "0021563",
+      "segment": "12444000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "4f0482e0c203d9abce9dd213d3bcc03a923df1f149e79bdee62618d7d618506f",
+      "date": "2022-06-08",
+      "photo": "37bc6ba7cc65335fe68f265e124f12e731fef1db2cc25d050c38f51949b042e5",
+      "model": "6dab521304d582db3b2ad41df87ec1a74ffcd03c41c3c7663ab7885ceae58b5e",
+      "yaw": -3.113,
+      "note": "The flat wall had a plain entry on the left and two large low windows where the steps and covered door should be.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-canopy",
+        "model": "b8e4f2ec77d6ef64db67a9a50fa303fe7e4f609e0a1784f20614e0558cf62e78",
+        "note": "Checked the cream facade from both approaches. The main door sits behind the right stoop under a supported blue canopy. Two projecting bays replace the flat window grid. The molding, arch and hardware are simplified.",
+        "registration": {
+          "source": "4f0482e0c203d9abce9dd213d3bcc03a923df1f149e79bdee62618d7d618506f",
+          "x": -296.52,
+          "z": -257.29,
+          "yaw": -3.113,
+          "recordedX": -296.52,
+          "recordedZ": -257.29
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "b8e4f2ec77d6ef64db67a9a50fa303fe7e4f609e0a1784f20614e0558cf62e78",
+          "use": "Residential DAGid_77022_20261208. The entrance is reached by a short stair.",
+          "roof": "The 2023 roof is near 96.41 m with a front cap near 96.70 m.",
+          "windows": "Two rounded bays with white trimmed sashes. A small barred light sits low on the left.",
+          "doors": "Narrow blue-gray service door on the left and a recessed wood and glass entrance on the right below the blue canopy.",
+          "access": "Climbed from Taylor at z = -259.54 m to the door at x = -304.63 m and y = 84.51 m. Walked the frontage in both directions."
+        }
+      }
+    },
+    {
+      "id": "0023600",
+      "segment": "12444000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "31918ba3d436c8a7c227be4e7dc6e62f481b18e6f19fe24a688318fd8bb462a1",
+      "date": "2022-06-08",
+      "photo": "e7e2bce2e6664f0e1ea03b6ff0956adb232e2d3ad361e34c06c76f0ffa2b7e5b",
+      "model": "eedb1641a08bfd92ac03442b19d84c737790e31232eb2963a176f834dd673c79",
+      "yaw": -3.137,
+      "note": "Two generic doors on angled walls replaced a covered ground entrance and the long exposed stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-sky-gallery",
+        "model": "b95ad11427cece6ad9c572810e0e71fca7cdf3ad8a604cfab72e80c9e814cea8",
+        "note": "Compared the blue frontage and two-level stair. The left bay has white trim, with a separate open gallery on the right. Walked into the porch and turned to ascend under the gallery to z = -269.47 m and y = 87.56 m. The main roof is near 94.23 m in 2023 returns. The upper doorway is in deep shadow and remains approximate.",
+        "registration": {
+          "source": "31918ba3d436c8a7c227be4e7dc6e62f481b18e6f19fe24a688318fd8bb462a1",
+          "x": -296.47,
+          "z": -265.97,
+          "yaw": -3.137,
+          "recordedX": -296.47,
+          "recordedZ": -265.97
+        }
+      }
+    },
+    {
+      "id": "0016719",
+      "segment": "12444000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "b92afe9da0d58f747fb24eb60de25be8282bfbb5a096b67dd5f24ccbf0cafad1",
+      "date": "2022-06-08",
+      "photo": "bc3c57438413596727b1950569ce1d6673480326203ac14ee984fac1b0c108cf",
+      "model": "2f323c1c74e1094c59b2d8cc72fe79e032ee9de3d8feae759b70ea2e4ef2ec9b",
+      "yaw": -2.991,
+      "note": "A pair of generic doors on full-height projections left no garage or recessed passage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-graphite",
+        "model": "0d8ed92e3deb88cc3da0d87bb25a84aea5caac15789a8b2a51fdf5b56866d264",
+        "note": "Compared from both sides of the porch and across Taylor. The charcoal facade now has a rectangular left recess, dark paneled garage and pale framed bays with relief panels above. The decorative plaster and garage hardware are simplified.",
+        "registration": {
+          "source": "b92afe9da0d58f747fb24eb60de25be8282bfbb5a096b67dd5f24ccbf0cafad1",
+          "x": -296.44,
+          "z": -237.39,
+          "yaw": -2.991,
+          "recordedX": -296.44,
+          "recordedZ": -237.39
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0d8ed92e3deb88cc3da0d87bb25a84aea5caac15789a8b2a51fdf5b56866d264",
+          "use": "Residential DAGid_77024_20261208. Recessed pedestrian entrance and separate garage.",
+          "roof": "The 2023 roof is near 96.46 m, with a high band near 96.78 m over the two bays.",
+          "windows": "Three upper floors of white trimmed sashes in two projecting bays. A narrow iron escape sits in the center.",
+          "doors": "The dark glazed door stands at the back of the left recess. The dark garage to the right has two leaves and a contrasting border.",
+          "access": "Walked into the entrance from Taylor at z = -236.19 m and reached x = -305.12 m. The garage stopped movement at x = -303.42 m. Traversed Taylor in both directions."
+        }
+      }
+    },
+    {
+      "id": "0009649",
+      "segment": "12444000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "900f34bb6619a6f5935c6e750989c12dafbdf94b5d1bfd3fd8e07d442f3db9e0",
+      "date": "2021-08-11",
+      "photo": "2fce01cdb8c4d008203660fe2341a8c41d1b9e9eb4e68d5cea2665a34e0ffa70",
+      "model": "317ac82d439e91f41ea078334c74e35bc347a60981f73a15da7e7d6779425b21",
+      "yaw": -3.058,
+      "note": "Two unrelated street doors replaced the recessed steps, wide canopy and low window bank.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-black-canopy",
+        "model": "747e6804809f896bb77800e65c3bdaf3dfb38b0a29125e0cd1b5811300f9b91a",
+        "note": "Checked from the front and both oblique angles. Rebuilt the slate blue projecting bays and white escape above the dark entrance canopy. A tree hides part of the front in the straight view. The awning lettering and balustrade scrollwork are omitted.",
+        "registration": {
+          "source": "900f34bb6619a6f5935c6e750989c12dafbdf94b5d1bfd3fd8e07d442f3db9e0",
+          "x": -296.43,
+          "z": -247.78,
+          "yaw": -3.058,
+          "recordedX": -296.43,
+          "recordedZ": -247.78
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "747e6804809f896bb77800e65c3bdaf3dfb38b0a29125e0cd1b5811300f9b91a",
+          "use": "Residential DAGid_160850_20261208. Covered shared pedestrian entry.",
+          "roof": "2023 returns show a main roof near 98.97 m and front caps near 98.74 m.",
+          "windows": "Four rows of white trimmed windows in projecting bays and a low group of three windows to the right of the entrance.",
+          "doors": "A dark glazed door and two narrow flanking lights sit behind steps to the left of center. The separate projecting canopy marks the opening.",
+          "access": "Climbed from Taylor at z = -247.92 m to x = -306.11 m and y = 84.87 m under the canopy. Traversed Taylor in both directions."
+        }
+      }
+    },
+    {
+      "id": "0021486",
+      "segment": "12444000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "45b1178cdbb90ea3c2be2e9ad443633fc7201070fffe4ccf5732c90d43faef8b",
+      "date": "2022-06-08",
+      "photo": "2a5fc22741b64287f7dada295ba5003416d6242305acabe2cff2799174317b3b",
+      "model": "635ada0a2e0ac5ed3c92b1d62625bbf606f497dfc115c110404c52090941c7ea",
+      "yaw": 2.961,
+      "note": "A flush door on the left and flat rows of windows replaced a paneled opening, brown-trimmed bays and a covered entrance on the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-dormer",
+        "model": "b92d915b4a96af737aee415ea82deef13987313a4251f9f66a401d34f1a55040",
+        "note": "Compared the cream frontage, solid paneled opening and the projecting bays with brown sashes. The roof rises from about 95.39 m to a steep front with a small dormer near 98.19 m. Entered the right recess at z = -276.02 m to x = -304.78 m. A tree and shadows hide the inner door, which remains approximate.",
+        "registration": {
+          "source": "45b1178cdbb90ea3c2be2e9ad443633fc7201070fffe4ccf5732c90d43faef8b",
+          "x": -296.49,
+          "z": -275.72,
+          "yaw": 2.961,
+          "recordedX": -296.49,
+          "recordedZ": -275.72
+        }
+      }
+    },
+    {
+      "id": "0011122",
+      "segment": "13425000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "9e4506926aae609b5692bbf6d1666b4b91f59b3d43bbec2d70e7cd8036444735",
+      "date": "2022-06-09",
+      "photo": "d726929ed6274f7d70412dd95ef6d5befdbb96f0fecd7675aee281be33dde8bc",
+      "model": "b90226cce0f251cd7d760ae8c478b28743b9bd2667bdadf3229260d24b90e812",
+      "yaw": 1.44,
+      "note": "No entry, stair or garage doors on the steep street. The frontage was a flat grid.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-peaked",
+        "model": "2a4a813a3e9a2ebdd2db71dd5f81875fdeb87f97f268bf0b4271275382e99afe",
+        "note": "Compared from both directions along Washington. The uphill house has gray garage panels, light headers and a peaked opening with a lamp on each side. Its three pale upper bays sit above the charcoal story. The decorative masonry is simplified.",
+        "registration": {
+          "source": "9e4506926aae609b5692bbf6d1666b4b91f59b3d43bbec2d70e7cd8036444735",
+          "x": -406.12,
+          "z": -305.5,
+          "yaw": 1.44,
+          "recordedX": -406.12,
+          "recordedZ": -305.5
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2a4a813a3e9a2ebdd2db71dd5f81875fdeb87f97f268bf0b4271275382e99afe",
+          "use": "Residential DAGid_77032_20261208, with separate garages and a stair entrance.",
+          "roof": "The 2023 main roof is about 112.86 m and the taller front reaches 114.03 m.",
+          "windows": "Three groups of projecting multi-light sashes, narrow center pairs and a metal escape.",
+          "doors": "A dark wood and glass door is visible behind the illuminated peaked entrance, with four graded garage openings.",
+          "access": "Climbed the stair from Washington at x = -402.68 m to z = -294.92 m and y = 101.53 m. The garage at x = -397 m stopped walking at z = -297.80 m. Walked the frontage in both directions."
+        }
+      }
+    },
+    {
+      "id": "0011000",
+      "segment": "13425000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "c6822503dd4b3481acb570a78a3a430de63067f5f9c90cf1b3c0e59f2852a99f",
+      "date": "2025-08-23",
+      "photo": "51e5478cf9d9ea4678e019c5c6104d68ddf61f82e8a5cb616c4967b1bae72813",
+      "model": "53e432a29823da6ebb62d38cf4b977952399f65e002552f57289b650a2d02ea8",
+      "yaw": 1.583,
+      "note": "Two generic flush doors and blue bays extended to grade where there should be garages and a large arched stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-round",
+        "model": "871472e12d42c2f101693d3911e1eae45c4284789f2e761d039730e30b04ac44",
+        "note": "Compared the lower house and its uphill neighbor. Added the dark garage bank, separate service entrance and recessed stair with round molding, lamps and three pale bays overhead. The crest and hardware are simplified.",
+        "registration": {
+          "source": "c6822503dd4b3481acb570a78a3a430de63067f5f9c90cf1b3c0e59f2852a99f",
+          "x": -383.89,
+          "z": -306.2,
+          "yaw": 1.583,
+          "recordedX": -383.89,
+          "recordedZ": -306.2
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "871472e12d42c2f101693d3911e1eae45c4284789f2e761d039730e30b04ac44",
+          "use": "Residential DAGid_77033_20261208, garages and separate pedestrian access.",
+          "roof": "The 2023 main roof is near 109.67 m. The front projections reach 110.37 m.",
+          "windows": "Pale projecting windows with brackets underneath, tall paired sashes between bays and a dark fire escape.",
+          "doors": "Dark framed glass behind the arched stair, narrow service door at the left and garage panels stepping uphill. The shadowed inner glazing is approximate.",
+          "access": "Climbed the Washington stair from x = -385.23 m to z = -294.15 m and y = 98.25 m. A garage stopped walking at z = -297.02 m. Walked both ways along the row."
+        }
+      }
+    },
+    {
+      "id": "0012841",
+      "segment": "13425000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "4a9b1e0828039cebeb39d6a01c2605254efd1b87d79bf4a67b7015fb89731d00",
+      "date": "2022-06-09",
+      "photo": "0bafb14916152bbae2b58f3cf5cac07807c4d7698bc736e6daa6db772731dbe5",
+      "model": "b359d8815775b41eefade170a1f2c75e771d13aff3009434d241a90281f753fe",
+      "yaw": 1.615,
+      "note": "A dark cropped picture obscured the actual geometry of both openings. The entrance was a solid wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-arches",
+        "model": "2641abe6bee6d2ad7fa40efbe143041a8b507460a811816f9f3c379288b5464e",
+        "note": "Compared both oblique angles and the straight view. The left garage has a fanlight arch and the right stair leads to a recessed glazed door under the second arch. The flanking bay profiles and trim are simplified.",
+        "registration": {
+          "source": "4a9b1e0828039cebeb39d6a01c2605254efd1b87d79bf4a67b7015fb89731d00",
+          "x": -362.61,
+          "z": -305.77,
+          "yaw": 1.615,
+          "recordedX": -362.61,
+          "recordedZ": -305.77
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2641abe6bee6d2ad7fa40efbe143041a8b507460a811816f9f3c379288b5464e",
+          "use": "Residential DAGid_77035_20261208 with a garage on the downhill side.",
+          "roof": "2023 returns place the main roof near 105.51 m, with the front rising to approximately 106 m.",
+          "windows": "Two rounded groups of framed sashes and smaller openings between them.",
+          "doors": "A glazed dark door and sidelights in the right recess, with the large radial fanlight above the dark garage on the left.",
+          "access": "Climbed from Washington at x = -366.10 m to z = -294.84 m and y = 94.45 m. The lower garage stopped movement at z = -297.41 m. Traversed both directions."
+        }
+      }
+    },
+    {
+      "id": "0023413",
+      "segment": "13425000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "f25e70787ae234c82c17c9ec2d7dfd6bc8ef3e6688305bb2ab1546c33d5bb580",
+      "date": "2021-08-10",
+      "photo": "e113eccb9a3efeb21bce8e0a8dc3320c86bc5b62ca272be8efea1ce890ff7549",
+      "model": "d9e1407caa32e6e9dca3851b3737a55fbbef8edb69f10ed5b499aa0b320b4132",
+      "yaw": 1.713,
+      "note": "A left hand flush pedestrian door and low paired windows displaced the real garage and arched gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-blush",
+        "model": "3a1ad83874a9d47deb629444ea9029d0918deeb19d8e8cfbf602496db61dfede",
+        "note": "Compared pink stucco, projecting multi-pane windows and the dark belt, left garage and barred right gate. The 2023 roof is about 106.93 m. Walked both directions and tested the gate at x = -374.63 m, blocked at z = -296.93 m. The inner entry is hidden behind metalwork.",
+        "registration": {
+          "source": "f25e70787ae234c82c17c9ec2d7dfd6bc8ef3e6688305bb2ab1546c33d5bb580",
+          "x": -370.68,
+          "z": -306.24,
+          "yaw": 1.713,
+          "recordedX": -370.68,
+          "recordedZ": -306.24
+        }
+      }
+    },
+    {
+      "id": "0009311",
+      "segment": "13425000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "c380225d97a3907279fc6ed80ddc43855dcf041c43e00fd8cdafc40a544a70c1",
+      "date": "2025-07-22",
+      "photo": "7c6087917b32c71bbc1fd9ca45f508ea777f6f0db9935dbd3a7ae51fc854fc22",
+      "model": "d851e397ad305059b7b123b5f5a34c4a5b6f588fd82886aa9fd9bfe94f5c0011",
+      "yaw": -3.082,
+      "note": "Three flush doors and a brown window grid replaced the white balconies, fanlight and covered stair. The Washington entrance was a flat image.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-washington-balconies",
+        "model": "cb28b1bbd8c3255d8b77c3df4665bb6ea78be1398cb48e91db744bf6071a6606",
+        "note": "Checked both sides of the corner. The 2025 Washington photos show a black glazed door between planters and lamps. The canopy in the 2022 view is gone. The Taylor side has an arched opening with divided lights, a separate stair, stacked balconies and a barred corner opening. The main roof sits near 95.64 m, with bay caps near 96.31 m. Walked both sidewalks in each direction and reached the Washington door at z = -295.52 m and the Taylor stair at x = -305.93 m and y = 83.31 m. The inner Taylor door is in shadow and remains approximate.",
+        "registration": {
+          "source": "c380225d97a3907279fc6ed80ddc43855dcf041c43e00fd8cdafc40a544a70c1",
+          "x": -286.71,
+          "z": -280.97,
+          "yaw": -3.082,
+          "recordedX": -286.71,
+          "recordedZ": -280.97
+        }
+      }
+    },
+    {
+      "id": "0014150",
+      "segment": "13425000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "df622c048c23383839a6c33998d68b4ee78259afc6d9dac39e58398c3a99d6b5",
+      "date": "2025-08-21",
+      "photo": "3ab893f0faea9f9854aa0751c1445815e1ec7667555eb017c77bbda1b1acc9ae",
+      "model": "723515f9e12c6868978850733879918ca77d38fd4f1f6a5d8656f08282f5db78",
+      "yaw": 1.641,
+      "note": "A flat dark photograph sealed the downhill motor court, hiding the setback, a garage and the pedestrian entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-motor-court",
+        "model": "80e67feffbd788044383b5beb58ff61f0b8416c5ea227dfca53278fab8d71632",
+        "note": "Compared the street view and two closer views into the court. The peach upper stories now sit over a masonry base with a perforated red screen, separate uphill garage and a line of planters. The brick courses, glazing and hardware are simplified.",
+        "registration": {
+          "source": "df622c048c23383839a6c33998d68b4ee78259afc6d9dac39e58398c3a99d6b5",
+          "x": -338.35,
+          "z": -306.24,
+          "yaw": 1.641,
+          "recordedX": -338.35,
+          "recordedZ": -306.24
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "80e67feffbd788044383b5beb58ff61f0b8416c5ea227dfca53278fab8d71632",
+          "use": "Residential DAGid_77019_20261208 with an entrance and garages at different points on the hill.",
+          "roof": "The 2023 roof returns place the main surface near 104.13 m and the front bays near 104.36 m.",
+          "windows": "Four rows of wide, dark-framed floor-to-ceiling windows project above the garage openings, with low guardrails and a pair of narrow vertical windows between them.",
+          "doors": "A pale garage and dark glazed door share the back wall of the open court. The higher garage and separate narrow service door face Washington directly.",
+          "access": "Walked both directions along Washington. Entered the motor court at x = -335.22 m and reached the door at z = -292.62 m. The recessed garage stopped movement at z = -292.60 m and the higher garage at z = -296.07 m."
+        }
+      }
+    },
+    {
+      "id": "0013377",
+      "segment": "13425000",
+      "angle": 4,
+      "baseline": "35026228581152ff32d2611126a3df309d1d1a1b",
+      "source": "985b87fb04cebda7d464767e9b07831384db18f16edcf90261e34eb8a357eb17",
+      "date": "2021-08-10",
+      "photo": "25c49b708c984cb6f75003a56db45ee6296a9397c9a6c7bc96ea9c157d575a1a",
+      "model": "46eba76db6e1847577030e92ffd7c9a35720f3680092d0c715b0fafe340c7d2e",
+      "yaw": 1.475,
+      "note": "A centered brown door and two full-height window bays took the place of a garage and high iron gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-tile-cap",
+        "model": "2a946be7e2a80db64ecfa9aa3b236fd62e2561e559863cc113a70537d3ea8280",
+        "note": "Checked across Washington and at the gate from both sides. The two dark-framed bays now end above a paneled garage and basement vents. A short red tile roof shelters the center window above the gate. The 2023 main roof is near 98.90 m. Walked both ways, climbed the gate steps at x = -353.19 m to y = 91.37 m and stopped at z = -294.73 m. The garage blocked movement at z = -294.74 m. The inner door remains hidden behind the gate.",
+        "registration": {
+          "source": "985b87fb04cebda7d464767e9b07831384db18f16edcf90261e34eb8a357eb17",
+          "x": -352.88,
+          "z": -306.2,
+          "yaw": 1.475,
+          "recordedX": -352.88,
+          "recordedZ": -306.2
+        }
+      }
     }
   ]
 }

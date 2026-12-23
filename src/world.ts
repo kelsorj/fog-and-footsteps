@@ -334,6 +334,7 @@ import { CityRoofs, raisedRoof } from './cityRoofs'
 import { measuredHeight, measuredPlan, measuredRoof, recordProfile } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
 import { clayAtTaylor } from './clayAtTaylor'
+import { taylorNext } from './taylorNext'
 import { clayEast, clayEastSite } from './clayEast'
 import { clayAtMason, addSprouleCorner, clayPhoto } from './clayAtMason'
 import { oxfordNorth } from './oxfordNorth'
@@ -840,6 +841,7 @@ function architecture(
           near && santiagoStairs(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         moragaCorner(batch, item, near) ??
         clayAtTaylor(batch, item, near, entry.owned) ??
+        taylorNext(batch, item, near, entry.owned, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         clayEast(batch, item, near, entry.owned, near && clayEastSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         clayAtMason(batch, item, near, entry.owned) ??
         oxfordRear(batch, item, near) ??
