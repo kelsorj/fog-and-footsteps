@@ -404757,6 +404757,59 @@
           "recordedZ": -202.08
         }
       }
+    },
+    {
+      "id": "0003202",
+      "segment": "10801000",
+      "angle": 4,
+      "baseline": "1a0604b5d23fa84e435fbe05bd7d7ff2d0b697f6",
+      "source": "95ab4075908310fcbe8053e331a0c9c89406bc2cb8df9a7d29b38501f8df5c9e",
+      "date": "2016-10-04",
+      "photo": "20f5455e9c9e8896cb4ed34d15e694a7b71261376f65edc6282cd648a03470f6",
+      "model": "d86bf942a6eada7dc0969932fb79091ee29ed76a6eaad450bc6b0d0fbae17d05",
+      "yaw": 2.79,
+      "note": "Red pipe supports, a blank end plate and an unpaved lot replaced the covered aisle with painted dividers and counters.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "alemany-stalls",
+        "model": "1ab06a331834f175d6eb2d90c998d61ccbbbadc546f73518435e7d49482dd432",
+        "note": "Compared the 2016 east end and oblique lot view. The canopy rises from about 9.85 to 11.67 m. Walked the covered edge both ways and passed all 28 modeled openings. The partition count and paintings toward the far end remain provisional.",
+        "registration": {
+          "source": "95ab4075908310fcbe8053e331a0c9c89406bc2cb8df9a7d29b38501f8df5c9e",
+          "x": -966,
+          "z": 6076,
+          "yaw": 2.79,
+          "recordedX": -966.48,
+          "recordedZ": 6076.75,
+          "photoYaw": 2.73
+        }
+      }
+    },
+    {
+      "id": "0002891",
+      "segment": "2155000",
+      "angle": 4,
+      "baseline": "1a0604b5d23fa84e435fbe05bd7d7ff2d0b697f6",
+      "source": "930fcd3578f6b2e13c319aef65a97e8d03ec5fab6e781dfa614c6dea4001943d",
+      "date": "2016-10-04",
+      "photo": "144d6d8d856cbcdc481d1dc5d2d3912457400c4a9751071a32a2c5c551d5254f",
+      "model": "d88cf58a4cb01e54c884d2092d7dfd6c88e73cdb849045d304e88628636823e3",
+      "yaw": 3.065,
+      "note": "The short shelter repeated the flat pale roof and narrow red supports of the long row. The lot had no markings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "alemany-stalls",
+        "model": "14aef7626b138c77d4bff851f26f7f458be1042f57822f37743e58c0075e2fc1",
+        "note": "The 2016 view covers only part of the blue canopy. The flared ribs and painted partitions use the 2023 roof slope and additional market photographs. Walked under the roof both ways and passed all 16 modeled openings. The division spacing and exact position of the flower panel remain open.",
+        "registration": {
+          "source": "930fcd3578f6b2e13c319aef65a97e8d03ec5fab6e781dfa614c6dea4001943d",
+          "x": -983,
+          "z": 6115,
+          "yaw": 3.065,
+          "recordedX": -986.05,
+          "recordedZ": 6111.84
+        }
+      }
     }
   ]
 }

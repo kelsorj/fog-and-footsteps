@@ -1,3 +1,4 @@
+import { marketPavilions } from './alemanyMarket'
 import { Wall, roof, type Batch, type Building, type Point } from './geometry'
 import { ivory, point, shell, volume } from './houseDetails'
 import type { Scene } from './irving'
@@ -225,7 +226,7 @@ function covered(s: Scene, id: string, style: Use, top: number, depth: number) {
   const steel = 0xc7c7c0,
     aqua = 0x479891
   const y = top - (style === 'empty' ? 0.6 : style === 'transit' ? 0.18 : 0.31)
-  shell(b, parts, p, y, top, ivory, style === 'market' ? 0x998f79 : 0xbcbab4)
+  shell(b, parts, p, y, top, ivory, 0xbcbab4)
   roof(b, p, y, ivory)
   if (style === 'empty') {
     const n = id === '0009509' ? 3 : 2
@@ -266,41 +267,31 @@ function covered(s: Scene, id: string, style: Use, top: number, depth: number) {
     shell(b, parts, back.p, s.base, y, aqua)
     return
   }
-  if (style === 'parking' || style === 'market') {
-    const market = style === 'market'
+  if (style === 'parking') {
     const outer = id === '0008669' ? -depth + 0.18 : -0.18
-    if (!market) {
-      const back = volume(w, len / 2, outer, len - 0.12, 0.22, s.base, y)
-      shell(b, parts, back.p, s.base, y, ivory)
-    }
-    const rows = market ? [-0.46, 0.46 - depth] : [-depth - outer + 0.24 * Math.sign(outer + depth * 0.5)]
-    const count = Math.round(len / (market ? 4.55 : 5.6))
-    for (const d of rows) {
-      w.ledge(market ? 0x746749 : steel, len / 2, y - 0.13, len, 0.26, 0.24, d)
-      for (let i = 0; i <= count; i++)
-        pillar(s, 0.28 + ((len - 0.56) * i) / count, d, y, 0.22, market ? 0x944f3d : ivory)
-    }
-    if (market)
-      for (const u of [0.16, len - 0.16]) {
-        const end = volume(w, u, -depth / 2, 0.25, depth - 0.33, s.base, y)
-        shell(b, parts, end.p, s.base, y, 0x6d837c)
-      }
+    const back = volume(w, len / 2, outer, len - 0.12, 0.22, s.base, y)
+    shell(b, parts, back.p, s.base, y, ivory)
+    const d = -depth - outer + 0.24 * Math.sign(outer + depth * 0.5)
+    const count = Math.round(len / 5.6)
+    w.ledge(steel, len / 2, y - 0.13, len, 0.26, 0.24, d)
+    for (let i = 0; i <= count; i++)
+      pillar(s, 0.28 + ((len - 0.56) * i) / count, d, y, 0.22, ivory)
   }
 }
 
-export function openRoof(b: Batch, lot: Building, near: boolean) {
+export function openRoof(b: Batch, lot: Building, near: boolean, owned: Scene['owned'] = []) {
   const site = sites.get(lot.id)
   const { p, id } = lot
   if (!site || p.length !== site[0] || p[0][0] !== site[1]) return
   const [, , deck, angle, style] = site
   const { w, depth } = frame(b, p, angle)
   const base = Math.min(lot.base, ...p.map((v) => b.at(...v))) - 0.42
-  const s: Scene = { b, w, p, base, near, parts: [], owned: [] }
-  if (style === 'arcade') arcade(s, deck, depth)
+  const s: Scene = { b, w, p, base, near, parts: [], owned }
+  if (style === 'market') marketPavilions(s, id === '0002891', depth)
+  else if (style === 'arcade') arcade(s, deck, depth)
   else if (
     style === 'transit' ||
     style === 'parking' ||
-    style === 'market' ||
     style === 'wash' ||
     style === 'empty'
   )

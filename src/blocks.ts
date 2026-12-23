@@ -18,6 +18,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750254023006',
+    image: 'alemanylong',
+    title: 'Alemany covered aisle',
+    note: 'The longer row has an ochre fascia, painted panels, a continuous covered walk and split counters.',
+    id: '0003202',
+    shot: '739950093338837',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanyblue',
+    title: 'Blue canopy',
+    note: 'The shorter, broader row has flared supports beneath a blue roof. The flower panel and its placement are approximate.',
+    id: '0002891',
+    shot: '3405285859697736',
+  },
+  {
     code: '060750112001004',
     image: 'sixgarages',
     title: 'Taylor garages',
@@ -1031,6 +1047,8 @@ async function start() {
       r ? link('Survey record', './survey.html#' + r.segment + '/' + r.id) : link('Walk here', c.walk!),
       link('Street photo ↗', 'https://www.mapillary.com/app/?pKey=' + c.shot),
     )
+    if (c.image === 'alemanylong' || c.image === 'alemanyblue')
+      el('actions').append(link('Explore market ↗', './#alemany-market'))
     if (c.image === 'goldman') el('actions').append(link('Explore courts ↗', './#goldman-tennis'))
     for (const button of el('switches').children)
       button.setAttribute('aria-pressed', String(button.textContent === c.title))

@@ -73,6 +73,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Clay between Wetmore and Codman | 1,223 | 2 | Approached the ground floors from Clay and climbed the Wetmore stair to its upper door. |
 | Clay and Powell north corner | 1,223 | 2 | Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell. |
 | Clay and Taylor north corner | 1,225 | 4 | Walked the two sidewalks each way and tested 30 approach and return routes, including the six Taylor garages and three passages. |
+| Alemany Farmers’ Market | 1,225 | 2 | Tested 44 openings, walked both covered sides in both directions and checked two outside routes. |
+
+## Alemany Farmers’ Market
+
+At [100 Alemany Boulevard](http://127.0.0.1:5175/#alemany-market), the two open sheds now follow the grade of the lot. The 2023 USGS measurements put the longer roof at about 9.9 to 11.7 m elevation and the shorter one at 10.5 to 11.6 m. [The city audit](https://sfbos.org/sites/default/files/FileCenter/Documents/37009-Alemany_Farmers_Market_Real_Estate_Div_Final_Report_101310.pdf#page=35) identifies two permanent structures. The [2018 market rules](https://www.sfgov.org/ccsfgsa/sites/default/files/Real%20Estate/Documents/AFMFarmersMarketRules2018.pdf#page=4) describe ten-by-twelve-foot vendor spaces. The 28 and 16 structural openings in the game are estimates. Vendor spaces may share an opening. Original illustrations approximate the [Precita Eyes project](https://www.precitaeyes.org/murals-1976-2005.html) and [the floral sign](https://missionlocal.org/2025/06/s-f-raises-fees-for-alemany-farmers-market-stalls/). The game shows the permanent facilities between market days.
+
+Alemany covered aisle ([before](../public/audit/changes/alemanylong-before.png), [after](../public/audit/changes/alemanylong-after.png)) · Blue canopy ([before](../public/audit/changes/alemanyblue-before.png), [after](../public/audit/changes/alemanyblue-after.png))
 
 ## Clay and Taylor north corner
 

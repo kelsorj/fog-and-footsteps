@@ -26,6 +26,7 @@ import { brookdaleHome } from './brookdaleHomes'
 import { mansellHome } from './mansellHomes'
 import { hasMiltonHome, miltonHome } from './miltonHomes'
 import { rankinDrives, rankinRow } from './rankin'
+import { alemanyPaving } from './alemanyMarket'
 import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
 import { fultonBuilding, fultonGround, fultonOpening } from './fulton'
@@ -608,6 +609,7 @@ function groundTexture(
   }
   if (z === 6750 && (x === -5250 || x === -5500)) brightonGround(g)
   paintWalkways(g, block.details)
+  if (z === 6000 && (x === -1250 || x === -1000)) alemanyPaving(g)
   if (x === 1000 && z === 0) arcadePaving(g)
   for (const [color, pad] of [
     ['#c4bcac', 6.6],
@@ -1158,7 +1160,7 @@ function architecture(
         ) ??
         cabrilloBuilding(batch, item, near) ??
         lincolnBuilding(batch, item, near, entry.owned) ??
-        openRoof(batch, item, near) ??
+        openRoof(batch, item, near, entry.owned) ??
         irvingSteps(batch, item, near, entry.owned) ??
         irvingMarket(batch, item, near, entry.owned) ??
         eighthAvenue(batch, item, near, entry.owned) ??
