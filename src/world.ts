@@ -342,6 +342,7 @@ import { clayAtMason, addSprouleCorner, clayPhoto } from './clayAtMason'
 import { oxfordNorth } from './oxfordNorth'
 import { southernMore } from './southernMore'
 import { taylorRest } from './taylorRest'
+import { upperMore, upperMoreSite } from './upperMore'
 import { oxfordRear } from './oxfordRear'
 import { southernNext } from './southernNext'
 import { powellUpperWorld } from './powellUpper'
@@ -852,6 +853,7 @@ function architecture(
         clayAtMason(batch, item, near, entry.owned) ??
         southernMore(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorRest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordRear(batch, item, near) ??
         southernNext(batch, item, near) ??
         oxfordNorth(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??

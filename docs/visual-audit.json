@@ -405134,6 +405134,610 @@
           "access": "The single stair rises beside the projecting wall. The shared steps to the right pair have a middle handrail and separate paths to the two doors. The outer door stops on Patton Street were (-2149.57, 5761.79) and (-2156.7, 5777.5). Walked all 13 modeled door approaches for this building and moved at least 6.260 m back from each stop."
         }
       }
+    },
+    {
+      "id": "0071057",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "f4a15b91c0b895bdb70853f53535888d11dc79a9fc12629cda9e5052bb7a0067",
+      "date": "2025-07-22",
+      "photo": "6a14d9ba0c0e9df9747fd7be6fc23b1a538dd7fdad966d7dabf0ad10b0b34da4",
+      "model": "e282df55d3c3c2f87023139657e9e243188b7c5484d70b8600802a0b5119a957",
+      "yaw": 3.14,
+      "note": "The cream street wall had two small doors and flat window rows. The red bays, arch and garage were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-vermilion",
+        "model": "1527a4de72114793dd1d2c039d5179bae22cb14137c3d0d2e50dfe2b58ab0598",
+        "note": "Checked the arches against a second Powell view. Rebuilt the red and gold front with shallow pediments, two angled bays and an external stair. The gate tracery is simplified.",
+        "registration": {
+          "source": "f4a15b91c0b895bdb70853f53535888d11dc79a9fc12629cda9e5052bb7a0067",
+          "x": 8.47,
+          "z": -262.11,
+          "yaw": 3.14,
+          "recordedX": -0.01,
+          "recordedZ": -263.44
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1527a4de72114793dd1d2c039d5179bae22cb14137c3d0d2e50dfe2b58ab0598",
+          "use": "Residential DAGid_76946_20261208. Red apartments above an arched gate and yellow garage on the west side of Powell.",
+          "roof": "The 2023 USGS returns cluster around 65.89 m behind the two raised gable edges.",
+          "windows": "Gold trim outlines the angled bay windows on either side of a red fire escape. A three-part arched opening spans the wall above the garage.",
+          "doors": "A small cream door is uphill of the garage. A much taller arched grille occupies the downhill end.",
+          "access": "Approached the service door at x = -9.96 and both the garage and gate at -9.95. Followed Powell downhill to z = -297.93 and back uphill to -256.95."
+        }
+      }
+    },
+    {
+      "id": "0100147",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "4a458fad21b714a24cd10ba7561ac18229c7c1eee2619e8b9181e52edff3c64e",
+      "date": "2025-07-22",
+      "photo": "6f62ef8ffc848f647d2c558e10ac02fc40c91a1339edddd0aa7f755cfef3d829",
+      "model": "17223fd14a3b549ead55f68515901a9933459737330bf0c0c1c127ad3cb9af30",
+      "yaw": 3.14,
+      "note": "Two generic doors and gray window rows replaced the red sign and the projecting room on the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-red-sign",
+        "model": "edb6a36060a241b87f8fb05e0a07b296c3154fab907c3983a8cd5529c8735a20",
+        "note": "Checked the narrow facade in two dated views. Raised the right bay above a red fascia with gold lettering and set the narrow lights around the left entrance. The depth of the other opening is approximate.",
+        "registration": {
+          "source": "4a458fad21b714a24cd10ba7561ac18229c7c1eee2619e8b9181e52edff3c64e",
+          "x": 6.57,
+          "z": -269.14,
+          "yaw": 3.14,
+          "recordedX": -0.37,
+          "recordedZ": -270.35
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "edb6a36060a241b87f8fb05e0a07b296c3154fab907c3983a8cd5529c8735a20",
+          "use": "Residential DAGid_76945_20261208. The city classifies the lot as residential. A separate signed ground floor is visible below two upper levels on Powell.",
+          "roof": "The 2023 USGS returns place the flat roof near 62.46 m and a small raised section near 64.42 m.",
+          "windows": "One narrow pale frame per floor sits uphill of a two-storey projecting bay. Two small lights flank the entrance below the sign.",
+          "doors": "A dark central door and a separate downhill opening sit below the long red fascia.",
+          "access": "Reached both openings from Powell at x = -9.84 and -9.67. Followed Powell downhill to z = -297.93 and back uphill to -256.95."
+        }
+      }
+    },
+    {
+      "id": "0092471",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "64674c06f4e76c4e8816a807d4f35a6d1f68383ebd1c3f1d798cfea984a970d7",
+      "date": "2025-07-22",
+      "photo": "3df8ed13c4f93fb151be8a6a6ecd6e6cefa820696916a15dda159a97b1461e7f",
+      "model": "5f597342ade7ba5db898fe5bdee49486ee38f41eff8947175a01815e3936e5ab",
+      "yaw": 3.14,
+      "note": "The plain cream elevation omitted the yellow shop sign, glazed front and projecting upper window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-yellow-sign",
+        "model": "8b21d0d29ca1c9ae673621218fcc89b505a077bdab6b6816c6cb222f60e0a866",
+        "note": "Matched the Harmony lettering and rebuilt the transoms and upper bay. The window graphics and interior are omitted.",
+        "registration": {
+          "source": "64674c06f4e76c4e8816a807d4f35a6d1f68383ebd1c3f1d798cfea984a970d7",
+          "x": 6.52,
+          "z": -274.6,
+          "yaw": 3.14,
+          "recordedX": -0.81,
+          "recordedZ": -274.82
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8b21d0d29ca1c9ae673621218fcc89b505a077bdab6b6816c6cb222f60e0a866",
+          "use": "Mixed retail DAGid_76944_20261208. Harmony Massage occupies the signed ground floor below a single upper row on Powell in the July 2025 image.",
+          "roof": "The 2023 USGS returns give a main roof height near 60.72 m behind the cornice.",
+          "windows": "A wide cream bay faces Powell on the uphill side, with one narrower window downhill. Two groups of transoms sit above the yellow shop fascia.",
+          "doors": "The shop has a middle door between two display windows and a separate dark grille at the downhill edge.",
+          "access": "Reached the shop and grille at x = -10.03 and -10.02. Followed Powell downhill to z = -297.93 and back uphill to -256.95."
+        }
+      }
+    },
+    {
+      "id": "0107380",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "839988fa094542f9b3052ade233351e4996e0a70a613706286cb80ef7aeb4b1b",
+      "date": "2025-07-22",
+      "photo": "b304da4bad3ef357a3df4acb3a6b8ddeb02da3bda2e39a2df8bdb60571d70dd4",
+      "model": "60f979e4638f01c57f23a74015ae7ca33f9f7853d7bca3e5421b4f2a1fe356ef",
+      "yaw": 3.14,
+      "note": "The narrow generic door and uniform windows missed the restaurant, brick upper wall and external stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-ramen",
+        "model": "38c6f03fad4a0f7c4ff576f188891e252e2fd47b62842e63761a8f85a81e5f3c",
+        "note": "Rebuilt the restaurant front beneath the continuous brick cornice. The lettering follows the dated view. Grillwork and brackets are simplified.",
+        "registration": {
+          "source": "839988fa094542f9b3052ade233351e4996e0a70a613706286cb80ef7aeb4b1b",
+          "x": 7.27,
+          "z": -280.04,
+          "yaw": 3.14,
+          "recordedX": -0.79,
+          "recordedZ": -281.08
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "38c6f03fad4a0f7c4ff576f188891e252e2fd47b62842e63761a8f85a81e5f3c",
+          "use": "Residential DAGid_76943_20261208. The city lists residential use. The July 2025 image also shows RURAL Ramen Bar at street level below two upper rows.",
+          "roof": "The 2023 USGS returns place the roof near 61.14 m with a raised edge at about 61.9 m shared with the corner.",
+          "windows": "Two rows of single and paired windows sit behind a metal fire escape. Dark shop glazing fills the ground floor.",
+          "doors": "A single restaurant entrance breaks the dark display windows under the lettered panel facing Powell.",
+          "access": "Walked to the shop entrance at x = -10.21. Followed Powell downhill to z = -297.93 and back uphill to -256.95."
+        }
+      }
+    },
+    {
+      "id": "0017882",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "f19f5e383a022d6d91ad88731058640d0325516d0b3d92db2d9c2fac08737f0b",
+      "date": "2025-07-16",
+      "photo": "28a459639174e093f9b2af9379f489c7c8052ac68877624b8dcdbf59f95d90f0",
+      "model": "18f01fbcc0b8db0824b2ba2aa07e5b6fcdee8e6840f525f3c3471f7a85457e93",
+      "yaw": 3.14,
+      "note": "Cream walls and repeated small windows replaced the brick corner and its two blue shop fronts.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-cable-car",
+        "model": "ab089824a744ab5406537327f1a8244ef330c2bdc58ac610b1cdee2938042f19",
+        "note": "Continued the bracketed cornice around Washington. Wrapped the blue Cable Car Corner sign onto the return and placed barred displays and a separate uphill gate. Lettering on the neighboring blue sign was unclear and remains omitted.",
+        "registration": {
+          "source": "f19f5e383a022d6d91ad88731058640d0325516d0b3d92db2d9c2fac08737f0b",
+          "x": 3.6,
+          "z": -295.74,
+          "yaw": 3.14,
+          "recordedX": -7.24,
+          "recordedZ": -295.7
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ab089824a744ab5406537327f1a8244ef330c2bdc58ac610b1cdee2938042f19",
+          "use": "Mixed retail DAGid_76942_20261208. Two shops step down Powell toward the Cable Car Corner frontage at Washington, with additional floors above.",
+          "roof": "The 2023 USGS returns place the main roof near 61.35 m behind a brick edge around 61.9 m.",
+          "windows": "Three groups of upper windows repeat across Powell behind the fire escape. Smaller lights continue along Washington and metal bars cover the shop displays.",
+          "doors": "Two shop doors face Powell. A broad metal gate faces Washington. The Codman side is less visible and its service opening is an estimate.",
+          "access": "Reached the shops at x = -10.21 and -10.20, the Washington gate at z = -296.95 and the Codman side at x = -30.01. Followed Powell downhill to z = -297.93 and back uphill to -256.95. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16."
+        }
+      }
+    },
+    {
+      "id": "0048431",
+      "segment": "11801000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "6663f2a3fff855ecce857b7162a0d4cb1eb86cc691f6032bfbabd33adfe599bc",
+      "date": "2022-06-08",
+      "photo": "2cd40f432ec49b31922425bd95795cf36ddb2a5f81dd78b193ab90fc0a703feb",
+      "model": "e83955cc36d929eb788381a800ee1ef41502e4dbbf6b0d9f15c8f968f44290dc",
+      "yaw": -0.29,
+      "note": "The model ran its bays down to grade and placed two narrow doors where the tall gate and garage stand.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-shephard-gate",
+        "model": "85b670f5207623d3d7aeb84f4de880f2724f04e781f8b0505abc5c2bcdfbca60",
+        "note": "Rebuilt the raised cream box bays and paneled trim, then separated the arched gate from the garage and the glazed band above it. The crest is simplified.",
+        "registration": {
+          "source": "6663f2a3fff855ecce857b7162a0d4cb1eb86cc691f6032bfbabd33adfe599bc",
+          "x": -150.32,
+          "z": -254.12,
+          "yaw": -0.29,
+          "recordedX": -151.88,
+          "recordedZ": -257.45
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "85b670f5207623d3d7aeb84f4de880f2724f04e781f8b0505abc5c2bcdfbca60",
+          "use": "Residential DAGid_76965_20261208. Cream residence at the north lip of Shephard Place with the principal openings facing Mason.",
+          "roof": "The 2023 USGS returns place the roof near 75.77 m above both box projections.",
+          "windows": "Broad divided windows face Mason across two tiers of squared bays. A horizontal three-part light sits above the garage and secondary windows turn onto Shephard.",
+          "doors": "A tall iron entrance grille with a curved head stands downhill of a single garage on a slate-colored base.",
+          "access": "Reached the gate at x = -138.61 and the garage at -138.62. Followed Mason downhill to z = -299.31 and back uphill to -252.26."
+        }
+      }
+    },
+    {
+      "id": "0021637",
+      "segment": "8817000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "4b0fb9fe5615d49795d4fc23e83bc25e3791e669bb4e852f766f2f8cdd9e4263",
+      "date": "2022-06-08",
+      "photo": "d04e956aee965b3667b1396fa1575d00665288afa77125c5231b0c1118b75363",
+      "model": "61754cc1be6942a9938bd9fe11c9cdf0d3ece8677da038ea5927b523c5f0f8cb",
+      "yaw": -0.32,
+      "note": "The projected street image included a neighboring gate and the bay walls reached the pavement.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-central-grille",
+        "model": "77ae8edacbbbdc98781f64597cacfca4b0882f461760e728f02da3d44fd291ea",
+        "note": "Checked the barred ground-floor windows against a closer side view. Replaced the projection with raised bays, a pale door surround and individual grilles. The utility panel is simplified.",
+        "registration": {
+          "source": "4b0fb9fe5615d49795d4fc23e83bc25e3791e669bb4e852f766f2f8cdd9e4263",
+          "x": -150.21,
+          "z": -262.16,
+          "yaw": -0.32,
+          "recordedX": -152.56,
+          "recordedZ": -265.46
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "77ae8edacbbbdc98781f64597cacfca4b0882f461760e728f02da3d44fd291ea",
+          "use": "Residential DAGid_164416_20261208. Apartment facade on Mason between the Shephard garage and the long corner building.",
+          "roof": "The 2023 USGS returns cluster near 74.97 m across the main roof.",
+          "windows": "Three tiers of angled bay windows flank a narrower vertical stack over the entrance. Paired grilles cover the lower windows.",
+          "doors": "A single dark gate sits centrally within a light surround, with a low service panel on one side.",
+          "access": "Walked from Mason to the central gate at x = -138.47 and away again. Followed Mason downhill to z = -299.31 and back uphill to -252.26."
+        }
+      }
+    },
+    {
+      "id": "0013584",
+      "segment": "13423000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "43642ec2e78d4dc652e213f026ce0b990004a98086ec531d9f569d53cc7aa305",
+      "date": "2025-07-16",
+      "photo": "7eae031673097eebf6011fd64d6362061a14614bd0cef4a8bce5511f478f39dd",
+      "model": "102f6af61e6e984b1da9958f5ed1f18e56a8ed259b3c8bf3a4c8ae5851d1cbf4",
+      "yaw": 1.57,
+      "note": "The flat green corner omitted the raised rear wing, arched stair and projecting rooms on both streets.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-mason-arch",
+        "model": "847e9b34a34f8828767ffb7669196a5500e6c629a1db5c2962118091b214d3c0",
+        "note": "Used an unobstructed view of the arch and a Mason side view to locate the entrance, utility doors and two fire escapes. Built the stepped roof and an open stair recess. Railings and door trim are approximate.",
+        "registration": {
+          "source": "43642ec2e78d4dc652e213f026ce0b990004a98086ec531d9f569d53cc7aa305",
+          "x": -131.14,
+          "z": -309.52,
+          "yaw": 1.57,
+          "recordedX": -134.63,
+          "recordedZ": -312.11
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "847e9b34a34f8828767ffb7669196a5500e6c629a1db5c2962118091b214d3c0",
+          "use": "Residential DAGid_163251_20261208. Buff apartments turn the corner from Washington onto Mason, with a raised wing farther up Mason.",
+          "roof": "The 2023 USGS returns separate the 71.34 m Washington roof from an uphill wing around 74.12 m and a short projection near 75.21 m.",
+          "windows": "Three tiers of angled windows flank the Washington fire escape. A second escape and a higher bank of windows face Mason.",
+          "doors": "A downhill arch leads to the main stair on Washington. A smaller gray door sits between the uphill lights. Secondary openings follow the Mason grade.",
+          "access": "Climbed 1.34 m to z = -293.27. Reached the gray door at -296.47 and the Mason side at x = -138.84. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16. Followed Mason downhill to z = -299.31 and back uphill to -252.26."
+        }
+      }
+    },
+    {
+      "id": "0019613",
+      "segment": "13423000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "409636f85311001d168dad3d50224756f4e199550d3dd31c6413a631126bfd0f",
+      "date": "2025-07-16",
+      "photo": "8635dd27b9f47a74063573715e2b02342b2c5c5b52f0c93d30174ea754cb6d06",
+      "model": "a3fc9e85a66e404a085997994264ddaaeaea6e174f8c6f05321973ad38d5f204",
+      "yaw": 1.84,
+      "note": "The old photo stretched across full-height extrusions, breaking the row of garage doors and hiding the entry arch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-three-garages",
+        "model": "829ada68f57c1971cbd0c8b03208de85af4af16997109d967df030ce869b94aa",
+        "note": "An unobstructed second view resolves the three separate garage doors and arched stair behind the parked cars. Recessed the stair and shifted each garage to the street grade. The roof is near 70.59 m. The back of the arch is dark in both views, so the upper door remains unverified. Reached the small door at z = -296.71 and the garages at -296.72, -296.73 and -296.74. The entry climbed 0.68 m to -294.29. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16.",
+        "registration": {
+          "source": "409636f85311001d168dad3d50224756f4e199550d3dd31c6413a631126bfd0f",
+          "x": -115.36,
+          "z": -310.2,
+          "yaw": 1.84,
+          "recordedX": -119.25,
+          "recordedZ": -310.74
+        }
+      }
+    },
+    {
+      "id": "0017763",
+      "segment": "13423000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "8d37b984afdc717c41bc503f4aea1b6b4a9b4eb90d926234e579819ad4f4d2a1",
+      "date": "2025-08-23",
+      "photo": "d85af9d6a260f417988c165d127f8b90d0baa79efcba66ad4efa82abfd1edeb3",
+      "model": "ba0b4460c0e90207c729e5d6ed26e951d687e370114becd5d7e58af2e65ca23a",
+      "yaw": 1.45,
+      "note": "Gray window strips ran to the walk, replacing ornamental angled bays over a garage and recessed stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-ornament",
+        "model": "0e5cd35cdb1b426721d27f268b9194d1831745a57a42250f15a68ebebb145d09",
+        "note": "Placed the two brown bays around the metal escape, modeled the small service door and sectional garage with high panes and recessed the stair. The roof is near 69.62 m with a small projection at 72.16 m. The back of the entrance is in shadow. Its depth and inner door still need a clearer view. Reached the side door at z = -296.25 and garage at -296.38. Climbed 0.49 m into the recess to -294.23 and back. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16.",
+        "registration": {
+          "source": "8d37b984afdc717c41bc503f4aea1b6b4a9b4eb90d926234e579819ad4f4d2a1",
+          "x": -109.43,
+          "z": -304.22,
+          "yaw": 1.45,
+          "recordedX": -113.83,
+          "recordedZ": -304.62
+        }
+      }
+    },
+    {
+      "id": "0030140",
+      "segment": "13423000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "a177a3fa6f5acc65029a4f08fd795adfeabfd5fa1356fb4a82819ce20c7a77e0",
+      "date": "2025-07-16",
+      "photo": "134135b1715b0406cb4fa5c0a621e5301086e1089a1b6c67bb25634ee8675d5e",
+      "model": "70a31bd9e5aea0379f9125a661ab902a1e9f5b4be63cc6be765d5ca070eca89e",
+      "yaw": 1.42,
+      "note": "Three stock doors and square bays extending to grade displaced the arched stair and the lower windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-rounded-arch",
+        "model": "cf3f210ec2c743a593a4da000fc4c79a3548e6e9bb94cd3a07c6899c059a93f9",
+        "note": "Checked the downhill arch in a closer Washington view. Replaced the square corners with angled facets, opened the stair and added stone bands and barred windows. Curves and stone joints are approximate.",
+        "registration": {
+          "source": "a177a3fa6f5acc65029a4f08fd795adfeabfd5fa1356fb4a82819ce20c7a77e0",
+          "x": -101.92,
+          "z": -308.84,
+          "yaw": 1.42,
+          "recordedX": -106.5,
+          "recordedZ": -310.98
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "cf3f210ec2c743a593a4da000fc4c79a3548e6e9bb94cd3a07c6899c059a93f9",
+          "use": "Residential DAGid_76971_20261208. Cream residence between the ornamental brown apartments and the white Wetmore corner.",
+          "roof": "The 2023 USGS returns place the roof near 66.67 m and a short raised section near 68.65 m.",
+          "windows": "Rounded banks of upper windows sit over paired barred lower lights and a narrower side light.",
+          "doors": "The downhill entrance has a banded arch over a short stair. A separate narrow utility door stands at the uphill end.",
+          "access": "Climbed 0.71 m into the arch to z = -293.43. Reached the utility door at -296.20. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16."
+        }
+      }
+    },
+    {
+      "id": "0008831",
+      "segment": "13593000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "c8bc61f4c8f62efb55ccc394ac8d5b8f31bff562aa314d1177856cd077946308",
+      "date": "2025-07-16",
+      "photo": "3290f5e17ba709febc2318eb43dd0ddd46261eac94219b42349685215262390c",
+      "model": "f1b09d1996a491b16207fd042a0cd66019879ec26b672a5e566f4ac6521cf22b",
+      "yaw": 1.93,
+      "note": "The old projection wrapped an image of the adjoining frontage into Wetmore. Greenery obscured the entries and the garage wall lacked recesses.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-wetmore-white",
+        "model": "8d4951a6e6c1fb0a4b8fff622b38df1bad4e019d6a3e159a02d93a07095f538b",
+        "note": "Used two closer views to separate the hedge and both passages from the three garage doors. Added four raised bays, narrow lights behind the fire escape and a separate Wetmore wall. The hedges and grille patterns are simplified. An oblique view along Wetmore also shows the edge of the downhill door.",
+        "registration": {
+          "source": "c8bc61f4c8f62efb55ccc394ac8d5b8f31bff562aa314d1177856cd077946308",
+          "x": -80.46,
+          "z": -310.79,
+          "yaw": 1.93,
+          "recordedX": -84.66,
+          "recordedZ": -312.01
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8d4951a6e6c1fb0a4b8fff622b38df1bad4e019d6a3e159a02d93a07095f538b",
+          "use": "Residential DAGid_76972_20261208. White apartment building with several garages on the uphill corner of Washington and Wetmore.",
+          "roof": "The 2023 USGS returns give a main roof near 67.74 m and a raised section near 69.13 m.",
+          "windows": "Four stacks of angled windows flank an external metal stair. Narrow lights rise behind the landings and paired sash windows continue along Wetmore.",
+          "doors": "Three garage doors with blue-green glazing alternate with two covered openings. Clipped hedges mark the middle passage.",
+          "access": "Entered both recesses to z = -295.21. Stopped at the garages at -296.90, -296.90 and -296.89 and reached the side wall at x = -77.20. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16."
+        }
+      }
+    },
+    {
+      "id": "0046157",
+      "segment": "13593000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "6c44de5b3d553863c667eeeaeb57f4de59f169192a77844718271cbc3ff91da1",
+      "date": "2022-06-11",
+      "photo": "7755e824de5fc3ba44e4b14071e635c4c552b4708fe1c99154947da10389fc17",
+      "model": "0a0ba1c8c511b51a163dd1a74df0f4900bd16752c71a235b0e63fde42eac7613",
+      "yaw": 1.38,
+      "note": "Full-height bays and generic doors had replaced the brown lower wall, dark grille and barred lights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-wetmore-brown",
+        "model": "8d69790574e876b1b02b931596857f4de64a92e8844dd8e332333cd619cb2167",
+        "note": "Raised both rounded rooms onto short braces over broad windows. Set a dark grille next to barred lower openings and continued the window rows into Wetmore. The curved frames use short facets.",
+        "registration": {
+          "source": "6c44de5b3d553863c667eeeaeb57f4de59f169192a77844718271cbc3ff91da1",
+          "x": -68.43,
+          "z": -304.57,
+          "yaw": 1.38,
+          "recordedX": -71.69,
+          "recordedZ": -304.55
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8d69790574e876b1b02b931596857f4de64a92e8844dd8e332333cd619cb2167",
+          "use": "Residential DAGid_76978_20261208. Two-tone residential corner on the downhill side of Wetmore, with a long side elevation following the slope.",
+          "roof": "The 2023 USGS returns place the broad roof near 66.38 m and a compact projection near 67.64 m.",
+          "windows": "Two pale rounded bays rise above two broad divided windows. A pair of small barred openings faces Washington at the uphill end.",
+          "doors": "A dark gate occupies the downhill end of the brown base. The position of the side opening on Wetmore is approximate.",
+          "access": "Reached the gate at z = -296.57, the lower wall at -296.62 and -296.64 and the Wetmore side at x = -71.43. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16."
+        }
+      }
+    },
+    {
+      "id": "0048529",
+      "segment": "13422000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "7e6fc71e98a3372b0574b942d89c0fcb8573ac74dfbd5560101e6d831948c485",
+      "date": "2025-08-23",
+      "photo": "0051edbc6f74f74e2afa725bf9e91c0b3986bc6643cc75d80920d547f36a8520",
+      "model": "8dbf4949e12408d585fc2a7cfae8df7c823ee7049c2e4a879bc2a6e5328f2fb4",
+      "yaw": 1.5,
+      "note": "The blue-gray bays descended to grade without the black base, lower garage or high metal grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-round-grille",
+        "model": "4716085c218b0613acad1beba429cde10c6dc15e0c878d8f2af516d5acea8f50",
+        "note": "Used the 2021 view for the lower openings and the July and August 2025 frames for the lighter finish. Rebuilt the round bays and barred arch. Steps behind the grille are in shadow.",
+        "registration": {
+          "source": "7e6fc71e98a3372b0574b942d89c0fcb8573ac74dfbd5560101e6d831948c485",
+          "x": -57.96,
+          "z": -303.67,
+          "yaw": 1.5,
+          "recordedX": -61.58,
+          "recordedZ": -304.66
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4716085c218b0613acad1beba429cde10c6dc15e0c878d8f2af516d5acea8f50",
+          "use": "Residential DAGid_76979_20261208. Pale residence with a dark base between the Wetmore corner and a narrower graphite house.",
+          "roof": "The 2023 USGS returns cluster near 65.60 m on a nearly level roof above both bays.",
+          "windows": "Two round banks of windows have dark trim. A double sash sits above the dark garage and four small panes cross its upper edge.",
+          "doors": "A low door and garage sit downhill of a much taller arched grille guarding the stairs.",
+          "access": "Approached the low door, garage and grille separately. All three stopped the walker at z = -297.09. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16."
+        }
+      }
+    },
+    {
+      "id": "0122539",
+      "segment": "13422000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "64966286e94b77db021443545abd5fd55765dffb4118c6be8b443aa281d0f62f",
+      "date": "2025-07-16",
+      "photo": "0df396423b08f702041f88f752833756e46f293dca7c62c30cba46a4e2816204",
+      "model": "593e721cc6a15090f7ccc1e0862fc087d36aab90fde1c9a848ffab6e77ea690a",
+      "yaw": 1.78,
+      "note": "A flat white elevation and small doors replaced the graphite bay, garage and deep stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-graphite",
+        "model": "f985bd375c4644b1a172439e1f87ed345ed583cff38783cd9ff110c24dfbc1e5",
+        "note": "Built a square white-trimmed bay over the garage, a narrow grille and a recessed uphill flight. The roof is near 61.90 m with a raised section around 64.12 m. The upper landing remains dark across the available views. Its depth and door are estimates pending another view. Stopped at the grille and garage at z = -296.56. Climbed 2.07 m into the recess to -292.18 and returned. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16.",
+        "registration": {
+          "source": "64966286e94b77db021443545abd5fd55765dffb4118c6be8b443aa281d0f62f",
+          "x": -47.68,
+          "z": -310.48,
+          "yaw": 1.78,
+          "recordedX": -50.46,
+          "recordedZ": -311.6
+        }
+      }
+    },
+    {
+      "id": "0116390",
+      "segment": "13422000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "9c494d7c4e3eea56da761006d0d7c19a9107b5225ef646a2817e3f8a22c45cc6",
+      "date": "2021-08-11",
+      "photo": "48a553586de7b412a05ab3948b5786050298766dc12b1a19291289e1e6458577",
+      "model": "20d66a56503aded2aaae52b4ac7efb393a6c1d0643ecc239cfca16685986d587",
+      "yaw": 1.64,
+      "note": "Continuous strips of glass and two stock doors replaced the garage, staggered bays and deep stair recess.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-red-posts",
+        "model": "65fed74e5ad861e477d896b82491cbabb776f64d911f46ff5c1c2d75bb3eec0a",
+        "note": "Compared the lower doors against a second Washington angle. Recessed the stair, set paired doors behind the red posts and placed one lower bay beneath two upper projections. The interior finish and stair depth are approximate.",
+        "registration": {
+          "source": "9c494d7c4e3eea56da761006d0d7c19a9107b5225ef646a2817e3f8a22c45cc6",
+          "x": -43.71,
+          "z": -303.18,
+          "yaw": 1.64,
+          "recordedX": -47.19,
+          "recordedZ": -304.27
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "65fed74e5ad861e477d896b82491cbabb776f64d911f46ff5c1c2d75bb3eec0a",
+          "use": "Residential DAGid_76982_20261208. Red-trimmed residence between the graphite house and the Codman corner.",
+          "roof": "The 2023 USGS returns place the principal roof near 62.23 m and a small top section near 64.41 m.",
+          "windows": "Two angled upper bays with red bands sit over a single lower projection. A short glazed row crosses the white garage.",
+          "doors": "The long downhill stair leads to two doors behind red posts. A white sectional garage and a separate white door occupy the uphill side.",
+          "access": "Climbed 2.37 m to z = -292.52 and backed out. Reached the garage at -296.86 and the service door at -296.81. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16."
+        }
+      }
+    },
+    {
+      "id": "0125998",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "0bddb04d30e20ae2f9934f103988752de6d6f2082eaa430647437d1f17382846",
+      "date": "2022-06-09",
+      "photo": "0550d9ad287f9e0ddc44ba9a07c1c9df1c9f49ed09874159819b90f899317f71",
+      "model": "9d2a69284bbcc6d8f825c53e63cf88b367ab5e1cb7abdbf4ad04662d32a83298",
+      "yaw": 1.71,
+      "note": "The off-center door, broad ground window and tall Codman glazing did not match the narrow corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-codman-canopy",
+        "model": "23a1866fe171ff8f229048cd5fe99852cec94a1b2ab36cba8880c73a162aab06",
+        "note": "Checked a second view from near the alley. Centered the entrance below a shallow green canopy, divided the upper openings into pairs and reduced the side lights. The canopy brackets are simplified.",
+        "registration": {
+          "source": "0bddb04d30e20ae2f9934f103988752de6d6f2082eaa430647437d1f17382846",
+          "x": -36.98,
+          "z": -303.49,
+          "yaw": 1.71,
+          "recordedX": -40.61,
+          "recordedZ": -304.7
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "23a1866fe171ff8f229048cd5fe99852cec94a1b2ab36cba8880c73a162aab06",
+          "use": "Residential DAGid_76983_20261208. Beige residence with a narrow front beside the west lip of Codman Place.",
+          "roof": "The 2023 USGS returns place the low flat roof near 61.49 m behind a narrow dark edge.",
+          "windows": "Two paired sash groups repeat on both upper floors. Two slimmer barred windows flank the door and small upper lights turn onto Codman.",
+          "doors": "A single white door faces Washington under a shallow green canopy between the barred windows.",
+          "access": "Reached the center entrance at z = -296.14 and walked back out to Washington. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16."
+        }
+      }
+    },
+    {
+      "id": "0096540",
+      "segment": "11801000",
+      "angle": 4,
+      "baseline": "44ee254911ad42284b3b62310553bea952b78983",
+      "source": "40879305a59f7b66d25bdd1a8762b9073887fd47a64b5e80cdefa8d9fb17e0d7",
+      "date": "2025-07-22",
+      "photo": "05ee6222394bdca3a7c52f86b42eca73704e795dd89eefcb00e1395af2b03dcb",
+      "model": "04b7111ca8c5b0783c478a79d38b4d4d904ba8587ddb2c030cd197836c55d6ca",
+      "yaw": 0,
+      "note": "An ordinary door and a square upper window replaced the broad arches at the end of Shephard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "shephard-end-arches",
+        "model": "e5799a58f2765818b4205b7556b143a0469f2ff6603c17a7f5f4301e5b78431f",
+        "note": "Checked the end wall from the mouth of the alley at increased magnification and from two nearby views. Built the pale stucco arches, divided the upper opening and added a red roof edge. Fine trim is approximate. The view covers only the public end wall.",
+        "registration": {
+          "source": "40879305a59f7b66d25bdd1a8762b9073887fd47a64b5e80cdefa8d9fb17e0d7",
+          "x": -143.91,
+          "z": -251.46,
+          "yaw": 0,
+          "zoom": 3.9,
+          "recordedX": -144.68,
+          "recordedZ": -255.91
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e5799a58f2765818b4205b7556b143a0469f2ff6603c17a7f5f4301e5b78431f",
+          "use": "Residential DAGid_76987_20261208. Residential parcel closing the view east from Mason along Shephard Place.",
+          "roof": "The 2023 USGS returns place most of the roof near 71.55 m with a shallow rise to about 71.85 m by the red front edge.",
+          "windows": "A large arched opening encloses three upright lights beneath a shallow red peak. A small dark light adjoins the garage.",
+          "doors": "The visible vehicle opening is a single horizontally divided door set under the broad ground-floor arch.",
+          "access": "Walked east from x = -141.50 at Mason to the closed garage at -104.35 and returned 45.65 m along Shephard."
+        }
+      }
     }
   ]
 }

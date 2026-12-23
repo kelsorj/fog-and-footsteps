@@ -86,21 +86,21 @@
   },
   "060750112001002": {
     "name": "Clay between Mason and Wetmore",
-    "checked": "Walked Clay both ways and downhill on Mason, climbed the arched stair and entered the Mason recess.",
+    "checked": "Walked Clay both ways and downhill on Mason, climbed the arched stair and entered the Mason recess. Walked Mason and Washington in both directions and checked the steps from the sidewalk. The three adjacent blocks had 50 approaches and 16 street and alley trials.",
     "evidence": "https://www.mapillary.com/app/?pKey=159900872831611",
-    "open": "Check the other fourteen buildings, the Shephard side, the remaining perimeter and all curb returns and crossings."
+    "open": "Resolve 0017763 and 0019613 in shadow. Six buildings on Shephard and Wetmore still lack a clear frontage view. Check curb transitions and crossings."
   },
   "060750112001001": {
     "name": "Clay between Wetmore and Codman",
-    "checked": "Approached the ground floors from Clay and climbed the Wetmore stair to its upper door.",
+    "checked": "Approached the ground floors from Clay and climbed the Wetmore stair to its upper door. Walked Washington both ways, checked the recessed landings and walked the connecting alleys.",
     "evidence": "https://www.mapillary.com/app/?pKey=520744353297209",
-    "open": "Review the other fifteen buildings, both side streets, crossing positions, accessible curb returns and remaining perimeter."
+    "open": "Review 0122539 and ten screened buildings on Codman and Wetmore. Check the street perimeter and crossings."
   },
   "060750112001000": {
     "name": "Clay and Powell north corner",
-    "checked": "Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell.",
+    "checked": "Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell. Walked Powell both ways and reached the entrances on Powell, Washington and Codman.",
     "evidence": "https://www.mapillary.com/app/?pKey=1471519873879316",
-    "open": "Check the other five buildings, tenant signage, the remaining perimeter, curb ramps and all crossings."
+    "open": "Review curb returns, signals and crossings. Codman is passable along the center. Three straight uphill approaches touched the wall near z = -240.55. Check the service walls and the alley width."
   },
   "060750254023006": {
     "name": "Alemany Farmers’ Market",

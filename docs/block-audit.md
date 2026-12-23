@@ -75,6 +75,27 @@ For each linked node, record the result of the visual corner and crossing review
 | Clay and Taylor north corner | 1,225 | 2 | Walked the two sidewalks each way and tested 30 approach and return routes, including the six Taylor garages and three passages. |
 | Alemany Farmers’ Market | 1,225 | 0 | Tested 44 openings, walked both covered sides in both directions and checked two outside routes. |
 | Patton, Appleton and Highland | 1,231 | 6 | Reached 78 entrances on 47 landings and backed away at least 5.47 m each time. Checked seven passage gates. |
+| Washington and Powell | 1,236 | 5 | Walked Powell both ways and reached the entrances on Powell, Washington and Codman. |
+| Washington between Codman and Wetmore | 1,240 | 4 | Walked Washington both ways, checked the recessed landings and walked the connecting alleys. |
+| Washington between Wetmore and Mason | 1,246 | 6 | Walked Mason and Washington in both directions and checked the steps from the sidewalk. The three adjacent blocks had 50 approaches and 16 street and alley trials. |
+
+## Washington between Wetmore and Mason
+
+On the [Washington between Wetmore and Mason block](http://127.0.0.1:5175/blocks.html#060750112001002), six of eight additional buildings pass, bringing the block to fifteen of twenty-three. The end of Shephard was checked from three views at the mouth of the alley.
+
+Shephard gate ([before](../public/audit/changes/shephardgate-before.png), [after](../public/audit/changes/shephardgate-after.png)) · Washington arch ([before](../public/audit/changes/washmason-before.png), [after](../public/audit/changes/washmason-after.png)) · Shephard arches ([before](../public/audit/changes/shephardend-before.png), [after](../public/audit/changes/shephardend-after.png))
+
+## Washington between Codman and Wetmore
+
+On the [Washington between Codman and Wetmore block](http://127.0.0.1:5175/blocks.html#060750112001001), four of five additional buildings pass, bringing the block to nine of twenty. The inner door of 0122539 is still in shadow.
+
+Arched grille ([before](../public/audit/changes/washgrille-before.png), [after](../public/audit/changes/washgrille-after.png)) · Red posts ([before](../public/audit/changes/washposts-before.png), [after](../public/audit/changes/washposts-after.png))
+
+## Washington and Powell
+
+On the [Washington and Powell block](http://127.0.0.1:5175/blocks.html#060750112001000), all eight buildings now pass the five building checks. Five new comparisons include the two storefronts of the brick corner. The complete block is still open.
+
+Cable Car Corner ([before](../public/audit/changes/cablecarcorner-before.png), [after](../public/audit/changes/cablecarcorner-after.png)) · Powell red sign ([before](../public/audit/changes/powellred-before.png), [after](../public/audit/changes/powellred-after.png)) · Powell shop ([before](../public/audit/changes/ruralramen-before.png), [after](../public/audit/changes/ruralramen-after.png))
 
 ## Patton, Appleton and Highland
 
