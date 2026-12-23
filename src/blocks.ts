@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750119021003',
+    image: 'pinetaylor',
+    title: 'Pine at Taylor',
+    note: 'The market has its awning again. Next door, a high iron gate and smaller barred entrance replace two plain doors.',
+    id: '0036938',
+    shot: '1783194739215417',
+  },
+  {
+    code: '060750119021003',
+    image: 'pinebays',
+    title: 'Pine stair',
+    note: 'The porch sits behind nine climbable steps beneath curved windows. The neighboring blue building has a separate arched gate and barred lower windows.',
+    id: '0025344',
+    shot: '2440390693013666',
+  },
+  {
+    code: '060750119021003',
+    image: 'pinevine',
+    title: 'Pine at Vine',
+    note: 'The tall lobby is behind a curved canopy, stair and two planters. The balconies are recessed below dark divided windows.',
+    id: '0001845',
+    shot: '1037257948395082',
+  },
+  {
     code: '060759803001033',
     image: 'goldman',
     title: 'Goldman Tennis Center',

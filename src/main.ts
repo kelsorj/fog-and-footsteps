@@ -1591,7 +1591,12 @@ async function boot() {
     )
     // The inventory still has mature curb trees in front of the Flood Mansion
     // stairs. The 2025 California Street view shows an open approach here.
-    groves(b, walker, part.trees.filter(([x, z]) => !(x > -225 && x < -158 && z > -12 && z < -9)))
+    const trees = part.trees.filter(([x, z]) => !(x > -225 && x < -158 && z > -12 && z < -9))
+    // The surveyed trunk was centered on the Taylor garage. The August 2025
+    // view places it just uphill. Keep the source point in the original tile.
+    const garageTree = trees.findIndex(([x, z]) => x === -286.94 && z === 77.75)
+    if (garageTree !== -1) trees[garageTree] = [-286.94, 75.47, trees[garageTree][2]]
+    groves(b, walker, trees)
     b.build(city)
   }
   const core = new T.Group()

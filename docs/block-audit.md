@@ -39,6 +39,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Garage and Sacramento, f99dea71a | 1,099 | 4 | Terrace and Mason return still lack clear entrances |
 | [Goldman Tennis Center](http://127.0.0.1:5175/blocks.html#060759803001033) | 1,100 | 1 | Clubhouse entrance checked. Site still open |
 | [Cushman sidewalk](http://127.0.0.1:5175/blocks.html#060750112002002) | 1,100 | 0 | Same building. West perimeter still open |
+| [Pine from Taylor to Vine](http://127.0.0.1:5175/blocks.html#060750119021003) | 1,107 | 7 | 16 of 23 buildings on this block passed. Other frontages and intersections remain open. |
+
+## Pine Street
+
+[Before](../public/audit/changes/pinetaylor-before.png) · [After](../public/audit/changes/pinetaylor-after.png) · [July 2025 view by milam](https://www.mapillary.com/app/?pKey=1783194739215417) on Mapillary ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))
+
+The seven fronts run from the corner market to the shared lobby by Vine. The sidewalk is open in both directions. Walk tests reached the garage on Taylor and both doors of the gray building, climbed the nine recessed steps below the rounded bays and reached the glass lobby between the planters. The nearest street views show a gate at the gray building. The model leaves the area behind it plain. Fine trim, private spaces and exact planting distances remain approximate.
 
 ## Cushman Street
 

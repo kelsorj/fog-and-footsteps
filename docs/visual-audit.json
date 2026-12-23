@@ -399544,6 +399544,252 @@
           "access": "Walked along the approach past the low wall, turned through the recess and reached the glass doors. The two walk probes stopped inside the recess at local u = -23.82 and -24.18 m and could back out."
         }
       }
+    },
+    {
+      "id": "0001845",
+      "segment": "13309000",
+      "angle": 4,
+      "baseline": "3d5e5e2d88b50500c037aecccc6bfb09ebe44146",
+      "source": "df64c442fa34692fa473253509e79124b67c405ca6a9c05e200f230426b0d4b5",
+      "date": "2025-07-14",
+      "photo": "b53c00132c5b69772de0b254bc5da8c4cf01623b80980c99d3632ada7086a260",
+      "model": "3656722e76687fa5dfd8c413fac18c83bbe6679de5dca8af5d0b9da53478ea52",
+      "yaw": -1.484,
+      "note": "Two rows of identical windows and two doors in a pale base replaced the sheltered lobby and planted frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-fronts",
+        "model": "efd086867ede859a0564f7d566c25b0eb6d74ad18037caeb41b1cfe4c6bb5099",
+        "note": "Compared the Pine lobby at three angles in July 2025 imagery, the Vine corner and the balcony in 2021. The tread count, pane divisions and flues are approximate. The rest of Vine still needs checking.",
+        "registration": {
+          "source": "df64c442fa34692fa473253509e79124b67c405ca6a9c05e200f230426b0d4b5",
+          "x": -212.05,
+          "z": 114.59,
+          "yaw": -1.484,
+          "recordedX": -212.05,
+          "recordedZ": 114.59
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "efd086867ede859a0564f7d566c25b0eb6d74ad18037caeb41b1cfe4c6bb5099",
+          "use": "The residential block west of Vine has a shared lobby facing Pine behind a planted edge.",
+          "roof": "Two full window bands over a recessed balcony and a lower planting level. The main roof at 82.24 m has projecting flues.",
+          "doors": "A black curved canopy on two posts shelters the tall glazed lobby. Raised planters leave a break for the entry stair.",
+          "windows": "Brown shingle courses with alternating wide and narrow dark frames. The lower openings have recessed black rails.",
+          "access": "Walked the Pine sidewalk both ways, climbed the steps to z 95.34 and tested the east canopy post and west planter."
+        }
+      }
+    },
+    {
+      "id": "0004832",
+      "segment": "10470000",
+      "angle": 4,
+      "baseline": "3d5e5e2d88b50500c037aecccc6bfb09ebe44146",
+      "source": "fcd5604d447009374d859c16e8527c990a6a3152033cf2296b34a50431e6bf11",
+      "date": "2025-07-14",
+      "photo": "e800557a874ad874f573a525837f3d88a3955c6f517328bc045c5be6f5270567",
+      "model": "06e502e9a05a0a9e563c4abb432a9d9df2456157752c81f131f84a6cc40f98a4",
+      "yaw": -1.722,
+      "note": "A dark brick apartment row continued down to grade and had a small door in the west bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-fronts",
+        "model": "32a48dd47bb8ebfcda09318c3755069a999bf997dca0c7ae34c37640a1ce9b54",
+        "note": "Rechecked the central gate and four bays. The gray base, pale trim and white escape follow the July 2025 front and oblique views. Small column details are simplified.",
+        "registration": {
+          "source": "fcd5604d447009374d859c16e8527c990a6a3152033cf2296b34a50431e6bf11",
+          "x": -231.23,
+          "z": 114.2,
+          "yaw": -1.722,
+          "recordedX": -231.23,
+          "recordedZ": 114.2
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "32a48dd47bb8ebfcda09318c3755069a999bf997dca0c7ae34c37640a1ce9b54",
+          "use": "Wide apartment house immediately east of the pink building with twin arches, with a shared central entrance.",
+          "roof": "Three projecting residential levels over a distinct ground floor under a horizontal cornice. The main roof is at 83.60 m.",
+          "doors": "A shallow arch frames the black metal gate in the middle, between four groups of short windows and columns.",
+          "windows": "Four pale angled bays have dark sash frames. Two narrower windows sit behind the pale central ladder and landings.",
+          "access": "Walked east and west beneath the projections. Approached the center at x -232.92 and stopped at z 96.18."
+        }
+      }
+    },
+    {
+      "id": "0017508",
+      "segment": "10470000",
+      "angle": 4,
+      "baseline": "3d5e5e2d88b50500c037aecccc6bfb09ebe44146",
+      "source": "fc67cdb8ee81d2a44c76b330d0063f58d87f3fa4695f0a2eff6d13775d14823d",
+      "date": "2021-08-11",
+      "photo": "fd461060df0e068e212075ba4dde2ef73df9912c72fc29fe518b17f36072931e",
+      "model": "4d67b4125a1041494c646971009100812cccf5c4e01a479eb31c7cb15dc4e3b7",
+      "yaw": -1.599,
+      "note": "A centered plain door and two ground windows took the place of the garage and arched entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-fronts",
+        "model": "bb8be0d31185d852d07f29c3aee58a9be55f12f6ee4dae659c23ad5ef98314b4",
+        "note": "Checked the arches at close range against the 2021 frame and the upper floors and matching garage in July 2025. The door carving and cornice are simplified.",
+        "registration": {
+          "source": "fc67cdb8ee81d2a44c76b330d0063f58d87f3fa4695f0a2eff6d13775d14823d",
+          "x": -244.77,
+          "z": 104.14,
+          "yaw": -1.599,
+          "recordedX": -244.77,
+          "recordedZ": 104.14
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "bb8be0d31185d852d07f29c3aee58a9be55f12f6ee4dae659c23ad5ef98314b4",
+          "use": "Narrow residential facade with a single garage on the left and a separate pedestrian entrance on the right.",
+          "roof": "The paired bays climb three floors above the two arches to a projecting, dentiled roof edge near 82.3 m.",
+          "doors": "The larger left arch contains a pale sectional garage door. The dark pedestrian door has a smaller divided arch inside the opening.",
+          "windows": "Salmon walls, cream sash trim and paired polygonal bays joined by an exterior pink ladder and rails.",
+          "access": "Both approaches stopped at z 96.12. Walked the full width of the sidewalk below the bays."
+        }
+      }
+    },
+    {
+      "id": "0025344",
+      "segment": "10470000",
+      "angle": 4,
+      "baseline": "3d5e5e2d88b50500c037aecccc6bfb09ebe44146",
+      "source": "a632768edb4bd0c98f6711d625d320c7a83e974b60994a919bec6f39073389a4",
+      "date": "2025-07-14",
+      "photo": "d5cb491207ddf7f0465b8d7913f69377897f3a96f0073f6677d0b953bdb5edd6",
+      "model": "768d190d16a4a315f57f81254b493d270ff2788e545f0d2dbde00738a2017d6a",
+      "yaw": -1.7,
+      "note": "The brick facade lost the two curved towers, uphill doorway and the open staircase.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-fronts",
+        "model": "6d08aa3ca3ae2f9a633a48d204fab59ed77407f4d2c2b062764d025c2f0aff6f",
+        "note": "Compared the west porch and three-panel door against two July 2025 views. Cross-checked the dormer and round cap from the east. The roof shapes are simplified.",
+        "registration": {
+          "source": "a632768edb4bd0c98f6711d625d320c7a83e974b60994a919bec6f39073389a4",
+          "x": -250.66,
+          "z": 114.06,
+          "yaw": -1.7,
+          "recordedX": -250.66,
+          "recordedZ": 114.06
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6d08aa3ca3ae2f9a633a48d204fab59ed77407f4d2c2b062764d025c2f0aff6f",
+          "use": "A pale apartment building with the main entrance set back on the left. The right bay is over a window and solid base.",
+          "roof": "Both curved upper bays meet a wavy cornice. A small gable and a round cap rise above the 82.95 m roof.",
+          "doors": "The wide stair climbs inside the left recess to dark red framed doors. The projecting wall is supported above the walkable steps.",
+          "windows": "Two floors of three-part windows follow each curved bay with a broad ground window to the right.",
+          "access": "Climbed nine steps at x -255.53 and reached z 93.02 with a standing height of 70.88 m. The sidewalk is clear below."
+        }
+      }
+    },
+    {
+      "id": "0029717",
+      "segment": "10470000",
+      "angle": 4,
+      "baseline": "3d5e5e2d88b50500c037aecccc6bfb09ebe44146",
+      "source": "400d19a3e425b2ada8c525ebae3e3e56ae391e9c63f8cade469be5ebef5e3748",
+      "date": "2025-07-14",
+      "photo": "f1977e087231cd8e479bb05dff5e75c8944a5396478a69bf79921d74c329f8dc",
+      "model": "ad8c5dff52eb841e61d60d862cafd0f4f575de1e50a4b5648a7106e80d91b1ae",
+      "yaw": -1.84,
+      "note": "The flat brown wall lacked the pair of bays, grilles, exterior stairs and central arch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-fronts",
+        "model": "065a7209ac132eb381912152619d8a8faa4aa1eccce654f6afa0cbe8e56132cf",
+        "note": "Used the pale blue finish visible from both sides in July 2025. An August 2021 photograph shows ochre around the same entrance. Construction barriers in the later views are temporary.",
+        "registration": {
+          "source": "400d19a3e425b2ada8c525ebae3e3e56ae391e9c63f8cade469be5ebef5e3748",
+          "x": -256.61,
+          "z": 114.15,
+          "yaw": -1.84,
+          "recordedX": -256.61,
+          "recordedZ": 114.15
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "065a7209ac132eb381912152619d8a8faa4aa1eccce654f6afa0cbe8e56132cf",
+          "use": "Small apartment building with a centered gated entrance and lower windows on either side.",
+          "roof": "Two bay levels above broad raised windows and a partly exposed lower level. A reddish cap edges the 80.45 m flat roof.",
+          "doors": "A pale round-headed surround frames a black metal entrance between grilled lower windows. Slender side panels sit at both ends.",
+          "windows": "Pale blue angles, white upper bars and projecting trim above wide windows. A light metal escape spans the central recess.",
+          "access": "Approached the central gate at x -261.85, stopping at z 96.31. Walked the sidewalk both directions."
+        }
+      }
+    },
+    {
+      "id": "0017199",
+      "segment": "12440000",
+      "angle": 4,
+      "baseline": "3d5e5e2d88b50500c037aecccc6bfb09ebe44146",
+      "source": "d13ba83ee387d50011ce592f62d07ab90284246391c705ba5f379b4a8eb8a772",
+      "date": "2025-07-14",
+      "photo": "8e1590213cbaa079e74626757808dec9c4b89091432a5aee72fcf25f53f36bff",
+      "model": "7d813c86ad0045772cc5e659ea7f8823f7c09d5b532464762a330b56d334fe68",
+      "yaw": -1.729,
+      "note": "The corner shop was a plain residential building with a narrow door and no awning.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-fronts",
+        "model": "94d98460f3ebc7c3a81e7b73cb0c90f2b26b6073486c519f53e35aad34445437",
+        "note": "Checked the Pine storefront against July 2025 and August 2021 views, then reviewed the garage and bays from Taylor in 2022 and 2025. Advertising, trim and exact planting distances are approximate.",
+        "registration": {
+          "source": "d13ba83ee387d50011ce592f62d07ab90284246391c705ba5f379b4a8eb8a772",
+          "x": -277.48,
+          "z": 114.61,
+          "yaw": -1.729,
+          "zoom": 1.27,
+          "recordedX": -277.48,
+          "recordedZ": 114.61
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "94d98460f3ebc7c3a81e7b73cb0c90f2b26b6073486c519f53e35aad34445437",
+          "use": "Pine Taylor Market occupies the corner below apartments. The storefront faces Pine while an olive base continues up Taylor.",
+          "roof": "Three apartment floors under a projecting cornice over the shop. The roof steps from 82.67 m at the front to 85.52 m uphill.",
+          "doors": "A red named awning spans the central shop door and barred display glass. The garage opens on Taylor.",
+          "windows": "Pale green twin bays, pale window surrounds and centered metal escape. The west wall has spaced bays above the blank plinth.",
+          "access": "Walked to the shop door at z 97.10, walked uphill on Taylor and reached the garage at x -284.76 after moving the misplaced trunk."
+        }
+      }
+    },
+    {
+      "id": "0036938",
+      "segment": "10470000",
+      "angle": 4,
+      "baseline": "3d5e5e2d88b50500c037aecccc6bfb09ebe44146",
+      "source": "a1aba5e5d9e5f6bb3f96c87cff325253a6a27b0a2c22dc94ffc63a814f9c3526",
+      "date": "2025-07-14",
+      "photo": "88776ffe97ea3ff2e880b36479e18500c3be41ee4f02d7c2ba081f66163d702c",
+      "model": "78537efc1c7d45a19134d0dc8ea570b2a6a8efc8b0f6d60b46c4505055405182",
+      "yaw": -1.478,
+      "note": "Two plain doors replaced a high iron gate on the right and a smaller lower door on the left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-fronts",
+        "model": "212845dc7d3e4823fe015fb320e6e7fea7457a1c865cdfd1b52ee7d4432ccd0e",
+        "note": "Compared a July 2025 close view beside the market and an oblique 2021 frame. Added the lower door missed in the wide shot, then checked both approaches. The private space behind the metal gate is obscured and was left plain.",
+        "registration": {
+          "source": "a1aba5e5d9e5f6bb3f96c87cff325253a6a27b0a2c22dc94ffc63a814f9c3526",
+          "x": -271.69,
+          "z": 114.23,
+          "yaw": -1.478,
+          "recordedX": -271.69,
+          "recordedZ": 114.23
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "212845dc7d3e4823fe015fb320e6e7fea7457a1c865cdfd1b52ee7d4432ccd0e",
+          "use": "Gray residential building between Pine Taylor Market and the blue facade. The dark grilled base is separate from the store.",
+          "roof": "Two upper bay levels above raised windows and the recessed gated opening. A dark shallow eave terminates the roof near 81.28 m.",
+          "doors": "Wide double gate on the east with a solid middle rail and vertical upper bars. Narrow barred door west of the lower window.",
+          "windows": "Two pale angled bays over the pale wall, a wide three-part sash and a distinct charcoal band with a single grilled lower window.",
+          "access": "Walked the sidewalk and reached the large gate at z 96.32 and the small west door at z 96.27 without passing through either."
+        }
+      }
     }
   ]
 }

@@ -14,7 +14,7 @@ async function district(t) {
           if (id.endsWith('/src/materials.ts'))
             return `export { cell } from './geometry'
           export const sign = (label) => {
-            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE'].includes(label))
+            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET'].includes(label))
               throw Error('Unexpected shop sign ' + label)
             return [0,0,1,1]
           }`
@@ -186,4 +186,46 @@ test('Sacramento bays clear the doors and the stepped roofs and terrace match th
   assert.ok(scene.instances.size + scene.surfaces.size <= 14)
   for (const s of scene.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
   for (const s of scene.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
+})
+
+test('Pine frontages share materials, keep the stairs walkable and use the Taylor roof step', async (t) => {
+  const { architecture, measuredRoof, Batch, ground } = await district(t)
+  const lots = [0, 1].flatMap((x) => JSON.parse(readFileSync('public/city/block-' + x + '-1.json')).buildings)
+  const batch = new Batch(ground, { leaves: {} })
+  const boxes = [],
+    walls = []
+  const physics = { box: (...args) => boxes.push(args), wall: (p) => walls.push(p) }
+  const frontages = [
+    ['0001845', -209, 82.24],
+    ['0004832', -233, 83.6],
+    ['0017508', -245, 82.3],
+    ['0025344', -255, 82.95],
+    ['0029717', -262, 80.45],
+    ['0036938', -268, 81.28],
+    ['0017199', -280, 82.67],
+  ]
+  for (const [id, x, top] of frontages) {
+    const lot = lots.find((l) => l.id === id)
+    const source = structuredClone(lot)
+    architecture(batch, [lot], physics)
+    assert.deepEqual(lot, source)
+    assert.equal(measuredRoof(lot, x, 94), top)
+    assert.equal(measuredRoof(lot, x, 99), lot.base)
+    assert.equal(batch.surfaces.has('label'), id === '0017199')
+    if (id === '0017199') assert.equal(measuredRoof(lot, x, 80), 85.52)
+  }
+  assert.equal(walls.length, 7)
+  assert.ok(walls[3].some(([x, z]) => x < -256 && Math.abs(z - 92.69) < 0.001))
+  assert.equal(boxes.filter(([x]) => Math.abs(x + 255.64) < 0.01).length, 9)
+  assert.equal(boxes.filter(([x]) => Math.abs(x + 209.31) < 0.01).length, 5)
+  assert.ok(boxes.every(([, , z, , , d]) => z + d / 2 < 98.3))
+  assert.ok(batch.instances.size + batch.surfaces.size <= 15)
+  for (const s of batch.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+  for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite) && s.uv.every(Number.isFinite))
+  const changed = structuredClone(lots.find((l) => l.id === '0017199'))
+  changed.p[13][0] -= 2
+  const fallback = new Batch(ground, {})
+  architecture(fallback, [changed], physics)
+  assert.deepEqual(walls.at(-1), changed.p)
+  assert.ok(!fallback.surfaces.has('label'))
 })
