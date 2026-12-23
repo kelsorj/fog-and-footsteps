@@ -12,7 +12,7 @@ from scipy.spatial import cKDTree
 OUTPUT = Path("public/world/corner-curbs.bin")
 
 
-def arcs(line):
+def arcs(line, *, detailed=False):
     """Find circular arcs between two long tangent runs on a curb line."""
     points = sh.get_coordinates(line)
     if len(points) < 7:
@@ -43,7 +43,17 @@ def arcs(line):
         if np.max(np.abs(np.linalg.norm(curve - center, axis=1) - radius)) > 0.13:
             continue
         radial = (curve[0] + curve[-1]) / 2 - center
-        yield center + radial * (radius / np.linalg.norm(radial)), radius
+        axis = radial / np.linalg.norm(radial)
+        mid = center + axis * radius
+        if detailed:
+            yield (
+                mid,
+                radius,
+                np.arctan2(axis[1], axis[0]),
+                np.arccos(np.clip(u @ v, -1, 1)) / 2,
+            )
+        else:
+            yield mid, radius
 
 
 def encode(corners):

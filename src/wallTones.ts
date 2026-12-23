@@ -149,3 +149,15 @@ export function wallTone(rgb: V, detail: boolean): V {
     linear(c, rgb[2]) * (detail ? 1.6 : 1.17),
   ]
 }
+
+// For a generic facade borrow the local range of hues, not another
+// address's photograph. Keep this estimate outside the survey and swatches.
+export function blockPaint(samples: number[], seed: number, fallback: number): V | undefined {
+  if (samples.length < 5) return
+  const rgb = samples[(seed >>> 4) % samples.length]
+  const channel = (n: number) => {
+    const value = (rgb >>> n) & 255
+    return 0.64 * Math.max(92, Math.min(value, 212)) + 0.36 * ((fallback >>> n) & 255)
+  }
+  return [channel(16), channel(8), channel(0)]
+}

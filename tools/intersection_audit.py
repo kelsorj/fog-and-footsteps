@@ -6,10 +6,9 @@ import subprocess
 from collections import Counter
 from pathlib import Path
 
-from crossing_insets import bake
-
 import numpy as np
 import shapely as sh
+from crossing_insets import bake
 from scipy.spatial import cKDTree
 
 CACHE = Path(".cache/intersections")
@@ -143,11 +142,13 @@ def audit(points, city, model, path, *, reported, marks):
     print(len(points), "city nodes", dict(sorted(summary.items())))
 
 
-def walking_mesh(name, corners):
+def walking_mesh(name, corners, alignments=b""):
     import corner_curbs
 
     config = CACHE / (name + ".corners")
     config.write_bytes(corner_curbs.encode(corners))
+    aligned = CACHE / (name + ".arcs")
+    aligned.write_bytes(alignments)
     mesh = CACHE / (name + ".bin")
     with mesh.open("wb") as output:
         subprocess.run(
@@ -157,6 +158,7 @@ def walking_mesh(name, corners):
                 "tools/intersection-mesh.mjs",
                 str(CACHE / "marks.json"),
                 str(config),
+                str(aligned),
             ],
             stdout=output,
             check=True,
@@ -184,9 +186,21 @@ def calibrate(points, city, corners):
     changed = [i for i, (_, r) in enumerate(corners) if r > cap]
     if not changed:
         return corners
-    tree = cKDTree([corners[i][0] for i in changed])
     before = walking_mesh("narrow", baseline)
     after = walking_mesh("broad", corners)
+    keep = improving_groups(
+        points, city, before, after, [corners[i][0] for i in changed], 6
+    )
+    for i in keep:
+        baseline[changed[i]] = corners[changed[i]]
+    print(len(keep), "broader returns retained out of", len(changed), "candidates")
+    return baseline
+
+
+def improving_groups(points, city, before, after, centers, reach):
+    if not len(centers):
+        return set()
+    tree = cKDTree(centers)
     ct = cKDTree(city.mean(axis=1))
     bt = cKDTree(before.mean(axis=1))
     at = cKDTree(after.mean(axis=1))
@@ -194,8 +208,8 @@ def calibrate(points, city, corners):
     groups = []
     improved = set()
     for point, _ in points.values():
-        # Include the comparison halo, six metre kernel, and grid diagonal.
-        near = set(tree.query_ball_point(point, RADIUS + 10))
+        # Include the comparison halo, correction radius and grid diagonal.
+        near = set(tree.query_ball_point(point, RADIUS + reach + 4))
         if not near:
             continue
         groups.append(near)
@@ -220,11 +234,7 @@ def calibrate(points, city, corners):
                 improved.update(group)
         if size == len(blocked) + len(improved):
             break
-    keep = improved - blocked
-    for i in keep:
-        baseline[changed[i]] = corners[changed[i]]
-    print(len(keep), "broader returns retained out of", len(changed), "candidates")
-    return baseline
+    return improved - blocked
 
 
 def main():
@@ -232,6 +242,7 @@ def main():
     from curb_survey import survey_lines
     from geo import local
     from sources import download
+    from surveyed_arcs import OUTPUT, align, encode_arcs
 
     CACHE.mkdir(parents=True, exist_ok=True)
     source = CACHE / "nodes.json"
@@ -253,7 +264,14 @@ def main():
     stripes = CACHE / "marks.json"
     city = edges([g for g, _ in lines])
     selected = calibrate(points, city, corners)
-    model = walking_mesh("game", selected)
+    before = walking_mesh("unaligned", selected)
+    suggestions = align([g for g, layer in lines if layer == "CURBS"], points, before)
+    after = walking_mesh("proposed", selected, encode_arcs(suggestions))
+    keep = improving_groups(points, city, before, after, [a[0] for a in suggestions], 8)
+    final = encode_arcs([a for i, a in enumerate(suggestions) if i in keep])
+    model = walking_mesh("game", selected, final)
+    OUTPUT.write_bytes(final)
+    print(len(keep), "surveyed alignments retained out of", len(suggestions))
     corner_curbs.OUTPUT.write_bytes(corner_curbs.encode(selected))
     print(len(selected), "surveyed curb returns")
     audit(

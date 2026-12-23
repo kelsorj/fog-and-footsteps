@@ -750,17 +750,21 @@ The [clearance report](sidewalk-clearance.json) compares those 640 segments with
 
 The [audit table](intersection-audit.csv) has one row per [DataSF Street Intersections](https://data.sf.gov/d/gmfx-8h6i) node, grouped by CNN. Of the 9,727 nodes, 8,273 list multiple street names and 1,454 list one. The latter remain in the table, separate from the multi-street results below.
 
-| Curb comparison | Straightened divided routes | Block widths and corners | Calibrated broader turns |
-| --- | ---: | ---: | ---: |
-| Within tolerance | 561 | 2,487 | 2,494 |
-| Discrepancy | 6,753 | 4,818 | 4,811 |
-| Partial | 60 | 71 | 71 |
-| Insufficient game geometry | 83 | 81 | 81 |
-| Insufficient survey | 816 | 816 | 816 |
+| Curb comparison | Straightened divided routes | Block widths and corners | Broader turns | Surveyed arcs |
+| --- | ---: | ---: | ---: | ---: |
+| Within tolerance | 561 | 2,487 | 2,494 | 2,594 |
+| Discrepancy | 6,753 | 4,818 | 4,811 | 4,711 |
+| Partial | 60 | 71 | 71 | 71 |
+| Insufficient game geometry | 83 | 81 | 81 | 81 |
+| Insufficient survey | 816 | 816 | 816 | 816 |
 
-The latest pass tested 7,850 broad corner returns where the earlier model capped the rounding. It retained 2,590 changes. The audit compares both versions of the walkable curb mesh, groups nearby corners that can affect the same sample and rejects any group that reduces either reported match percentage or loses a passing classification. The lower percentage rose at 923 multi-street intersections and held steady at the other 7,350 compared with `6b5242228`. Seven additional intersections passed. At 14th and Guerrero it rose from 58.8% to 58.9%, still below the threshold.
+The broader turn pass tested 7,850 corners where the earlier model capped the rounding. It retained 2,590 changes. The audit compares both versions of the walkable curb mesh, groups nearby corners that can affect the same sample and rejects any group that reduces either reported match percentage or loses a passing classification. The lower percentage rose at 923 multi-street intersections and held steady at the other 7,350 compared with `6b5242228`. Seven additional intersections passed.
 
-The [paint check](../tools/crossing_insets.py) shortens stripe bands where the game gutter cuts across the painted area. It requires continuous curb coverage across both 3 m landings and agreement with the city curb lines to within 1 m at both ends. It preserves previous ramp clearances, keeps the pedestrian route and skips ambiguous islands. The `curb_fitted_crosswalks` column counts 87 adjusted bands at 83 intersections. These are placement corrections to existing markings.
+The [surveyed arc pass](../tools/surveyed_arcs.py) fits both the position and curvature of clipped turns to the city survey. It checks the approaches and the direction of the curb, skips turns within 1.55 m of a building footprint and tests each group against the same two percentages. Of 2,464 candidate alignments, 1,508 survived. Compared with `7e0358dbe`, 981 multi-street points improved on the lower percentage, 7,292 held steady and 100 additional intersections passed. Neither individual percentage fell at any multi-street point.
+
+[14th and Guerrero](http://127.0.0.1:5175/#walk--1738_2428) still scores 62.9% and 58.9%. The eastern turns come within 0.26 m and 1.45 m of building outlines. The game preserves the straight approaches and continuous sidewalks here pending better evidence for the building fronts.
+
+The [paint check](../tools/crossing_insets.py) shortens stripe bands where the game gutter cuts across the painted area. It requires continuous curb coverage across both 3 m landings and agreement with the city curb lines to within 1 m at both ends. It preserves previous ramp clearances, keeps the pedestrian route and skips ambiguous islands. The `curb_fitted_crosswalks` column counts 86 adjusted bands at 82 intersections. These are placement corrections to existing markings.
 
 The [block survey](../tools/block_widths.py) adjusted 6,272 sections across 743 street names. It queries both outer curbs at seven or more stations, preserving paths and skipping ambiguous splits, islands and hand-modelled frontages. A widening must leave 1.6 m to the original building outlines. A narrowing requires measurements near both junctions so a mid-block width cannot suppress a wider entrance. The [corner survey](../tools/corner_curbs.py) found 15,268 isolated circular returns between straight tangent segments. It uses bounded estimates of their radii to round intersecting pavement strokes. The approach edges stay straight. The curb face and the walking surface share the same vertices.
 

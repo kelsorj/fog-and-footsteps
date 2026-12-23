@@ -87,6 +87,48 @@ function fitCorners(field: Float32Array, words: Uint32Array) {
   }
 }
 
+// Recover the actual centre and tangents of a surveyed corner. Positive
+// distances are sidewalk. Only widen a clipped return, never pinch a lane.
+// Both tiles evaluate the same samples in a shared eight metre halo.
+function alignArcs(field: Float32Array, words: Uint32Array, originX: number, originZ: number) {
+  const infill: Point[] = []
+  for (let k = 0; k + 1 < words.length; k += 2) {
+    const x = ((words[k] & 65535) - 800) / 100
+    const z = ((words[k] >>> 16) - 800) / 100
+    const radius = (words[k + 1] & 1023) / 100
+    const angle = (((words[k + 1] >>> 10) & 16383) - 8192) / 2500
+    const half = (words[k + 1] >>> 24) / 200
+    if (radius < 1 || radius > 7 || half < 0.5 || half > 1.06) continue
+    const u = Math.cos(angle), v = Math.sin(angle)
+    const c = Math.cos(half), s = Math.sin(half)
+    for (let j = Math.max(0, Math.ceil(z - 8)); j <= Math.min(size, z + 8); j++) {
+      for (let i = Math.max(0, Math.ceil(x - 8)); i <= Math.min(size, x + 8); i++) {
+        const n = j * stride + i
+        const d = field[n]
+        if (d <= -2 || d >= 4) continue
+        const dx = i - x, dz = j - z
+        const radial = radius + dx * u + dz * v
+        const lateral = Math.abs(dz * u - dx * v)
+        const projected = lateral * c < radial * s
+          ? Math.sqrt(radial * radial + lateral * lateral)
+          : radial * c + lateral * s
+        const t = unit((8 - Math.sqrt(dx * dx + dz * dz)) / 5)
+        const offset = d + projected - radius
+        if (offset <= 0 || t <= 0) continue
+        // A different nearby stroke can take over at a skew junction.
+        // Ease out if its offset no longer agrees with the sampled turn.
+        const delta = Math.min(1.45, offset) * unit((3.65 - offset) / 1.45)
+        const value = d - delta * t * t * (3 - 2 * t)
+        field[n] = Math.abs(value) < 0.0015 ? 0 : value
+        // On a skew turn the new curb can be several metres beyond the
+        // round-ended road paint. Include the transition to the old gutter.
+        if (delta > 0 && value <= 0) infill.push([originX + i, originZ + j])
+      }
+    }
+  }
+  return infill
+}
+
 export function curbMesh(
   x: number,
   z: number,
@@ -97,6 +139,7 @@ export function curbMesh(
   customSurface?: (x: number, z: number) => boolean,
   driveway?: (i: number, j: number, depth: number) => number,
   corners?: Uint32Array,
+  arcs?: Uint32Array,
 ) {
   if (!roads.some(([name, w]) => sidewalkStreet(name, w))) return
   const distance = new Float32Array(stride * stride).fill(6)
@@ -115,6 +158,7 @@ export function curbMesh(
       if (!raised) cut(path[j - 1], path[j], w / 2 + width)
     }
   }
+  const infill = arcs && alignArcs(distance, arcs, x, z)
   crossings.fill(4)
   // Use the full pedestrian routes, before the stripe ends were trimmed.
   // Crossing lines end just inside the road. Carry the center of each
@@ -233,5 +277,5 @@ export function curbMesh(
       triangle(k, k + stride, k + 1)
       triangle(k + 1, k + stride, k + stride + 1)
     }
-  if (indices.length) return { positions, indices, profile, gutter }
+  if (indices.length) return { positions, indices, profile, gutter, infill }
 }

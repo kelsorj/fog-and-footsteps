@@ -4,8 +4,9 @@ import { test } from 'node:test'
 import { StreetDetail, crossingEdge } from '../src/streetDetail.ts'
 import { CarFlow } from '../src/carFlow.ts'
 import { curbMesh } from '../src/curbs.ts'
+import { gutters as paintGutters } from '../src/curbSurface.ts'
 import surveyed from '../src/carriageways.json' with { type: 'json' }
-import { cornerTiles } from '../src/curbOpenings.ts'
+import { arcTiles, cornerTiles } from '../src/curbOpenings.ts'
 import blocks from '../src/blockWidths.json' with { type: 'json' }
 import fits from '../src/curbFits.json' with { type: 'json' }
 import junctions from '../src/junctions.json' with { type: 'json' }
@@ -13,6 +14,8 @@ import junctions from '../src/junctions.json' with { type: 'json' }
 const read = (file) => JSON.parse(readFileSync('public/world/' + file + '.json'))
 const raw = readFileSync('public/world/corner-curbs.bin')
 const corners = cornerTiles(new Uint32Array(raw.buffer, raw.byteOffset, raw.length / 4))
+const offsets = readFileSync('public/world/curb-arcs.bin')
+const arcs = arcTiles(new Uint32Array(offsets.buffer, offsets.byteOffset, offsets.length / 4))
 const map = new StreetDetail(read('street-detail'), {})
 
 test('Measured routes reach every neighboring stream tile and keep both graph nodes', () => {
@@ -107,6 +110,32 @@ test('Divided pavement follows the block tangent through every tile, without mov
   assert.ok(seen.size > 1500)
 })
 
+test('Skew turns at Java and Lawton have asphalt between the road strokes and the surveyed gutter', () => {
+  for (const [key, u, v] of [
+    ['-15_9', -3519.2, 2310.89],
+    ['-25_11', -6208.76, 2817.45],
+  ]) {
+    const [x, z] = key.split('_').map((n) => 250 * n)
+    const { roads, details } = map.tile(key, read(key).r)
+    const mesh = curbMesh(
+      x, z, roads, details, () => {}, () => 0, undefined, undefined, corners.get(key), arcs.get(key),
+    )
+    let covered = false
+    const canvas = {
+      beginPath() {},
+      moveTo() {},
+      lineTo() {},
+      rect(a, b, w, h) {
+        if (a <= u && u <= a + w && b <= v && v <= b + h) covered = true
+      },
+      fill() { assert.equal(this.fillStyle, '#46474b') },
+      stroke() { assert.ok(covered, key) },
+    }
+    paintGutters(canvas, mesh)
+    assert.ok(covered, key)
+  }
+})
+
 test('The Guerrero curb stays straight all the way to both crosswalks at 14th', () => {
   const gutters = []
   for (const key of ['-7_9', '-8_9']) {
@@ -122,6 +151,7 @@ test('The Guerrero curb stays straight all the way to both crosswalks at 14th', 
       undefined,
       undefined,
       corners.get(key),
+      arcs.get(key),
     )
     for (const i of gutter) {
       const dx = positions[i * 3] + 1744.71,
@@ -161,6 +191,7 @@ test('Guerrero has raised walks on both sides of 14th and across the southern ti
       undefined,
       undefined,
       corners.get(key),
+      arcs.get(key),
     )
     const raised = new Set()
     for (let i = 0; i < positions.length; i += 3) {

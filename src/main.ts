@@ -26,7 +26,7 @@ import { loadFacades } from './facades'
 import * as T from 'three'
 import * as R from '@dimforge/rapier3d-compat'
 import { Batch, clamp, type V } from './geometry'
-import { materials } from './materials'
+import { glazeWindows, materials } from './materials'
 import { Walker, STEP } from './physics'
 import { data, elevation, tile, ambientShade, type District } from './terrain'
 import { architecture } from './buildings'
@@ -1574,6 +1574,7 @@ async function boot() {
     elevation(district.grid, 'heights'), loadFacades(finish), loadPairs('./world/wall-clearance.bin'),
     loadPairs('./world/roof-tones.bin'),
   ])
+  glazeWindows(finish)
   const walker = new Walker(heights)
   const parts = await Promise.all(district.tiles.map((t) => tile(t.id, finish, walker, city)))
   el('status').textContent = 'Building the streets…'

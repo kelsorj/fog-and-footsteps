@@ -146,3 +146,19 @@ test('measured corner radii agree at a tile seam and never bend the straight app
   assert.notDeepEqual(section(east, 250), section(baseline, 250))
   for (const x of [255, 256, 261, 275]) assert.deepEqual(section(east, x), section(baseline, x))
 })
+
+test('surveyed turns match across a seam and leave straight edges and opposite walks alone', () => {
+  const across = ['Side St', 10, [[244, 0], [244, 250]]]
+  const tile = (x, apply) => {
+    const mid = ((10675 + 800) << 16) | (25075 - x * 100 + 800)
+    const shape = (157 << 24) | ((8192 - Math.round(2500 * Math.PI * 0.75)) << 10) | 300
+    return curbMesh(x, 0, [main, across], undefined, clear, grade, undefined, undefined,
+      undefined, apply ? Uint32Array.of(mid, shape) : undefined)
+  }
+  const west = tile(0, true), east = tile(250, true)
+  assert.deepEqual(section(west, 250), section(east, 250))
+  const baseline = section(tile(250, false), 250)
+  assert.notDeepEqual(section(east, 250), baseline)
+  assert.deepEqual(section(east, 250).filter(([z]) => z < 100), baseline.filter(([z]) => z < 100))
+  assert.deepEqual(section(east, 270), section(tile(250, false), 270))
+})

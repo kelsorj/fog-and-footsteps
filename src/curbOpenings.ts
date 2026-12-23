@@ -22,6 +22,10 @@ export function pavingTiles(words: Uint32Array) {
   return groupTiles(words, 0x53465031, 4)
 }
 
+export function arcTiles(words: Uint32Array) {
+  return groupTiles(words, 0x53464131, 2)
+}
+
 export function cornerTiles(words: Uint32Array) {
   return groupTiles(words, 0x53464a31, 1)
 }

@@ -35,6 +35,7 @@
     "survey:curbs": ".venv/bin/python tools/curb_survey.py && .venv/bin/python tools/overview.py --land-only",
     "survey:angles": ".venv/bin/python tools/street_angles.py",
     "survey:lidar": ".venv/bin/python tools/lidar_survey.py",
+    "survey:clannos": ".venv/bin/python tools/clannos.py",
     "survey:profiles": ".venv/bin/python tools/roof_profiles.py",
     "survey:flat-roofs": ".venv/bin/python tools/flat_roofs.py",
     "survey:low": ".venv/bin/python tools/low_survey.py",

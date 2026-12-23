@@ -5,8 +5,16 @@ import type { curbMesh } from './curbs'
 // strokes alone leave square shoulders sticking out at rounded corners.
 export function gutters(
   g: CanvasRenderingContext2D,
-  { gutter, positions }: NonNullable<ReturnType<typeof curbMesh>>,
+  { gutter, positions, infill }: NonNullable<ReturnType<typeof curbMesh>>,
 ) {
+  if (infill?.length) {
+    // Overlap adjacent one-metre samples slightly to hide antialiasing
+    // seams. The gutter and the warning pads are painted on top.
+    g.beginPath()
+    for (const [x, z] of infill) g.rect(x - 0.61, z - 0.61, 1.22, 1.22)
+    g.fillStyle = '#46474b'
+    g.fill()
+  }
   function path(inset: number) {
     g.beginPath()
     for (let i = 0; i < gutter.length; i += 2) {

@@ -40,7 +40,12 @@ function chainLink() {
 
 // A single atlas contains variable reveals, reflected silhouettes, glazing bars,
 // blinds, and curtains. The tint varies deterministically from room to room.
-function windows() {
+export function glazeWindows(finish: Finish) {
+  // Use only the upper stories of the existing, credited SF panels as a
+  // reflection layer. No added texture, second scene render or per-frame work.
+  const street = (finish['facade-0'] as T.MeshLambertMaterial | undefined)?.map?.image
+  const stone = (finish[photoKey('california')] as T.MeshLambertMaterial).map?.image
+  const brick = (finish[photoKey('brick')] as T.MeshLambertMaterial).map?.image
   const c = canvas(2048),
     r = random(873)
   for (let i = 0; i < 64; i++) {
@@ -50,7 +55,7 @@ function windows() {
       c.fillStyle = color
       c.fillRect(x, y, w, h)
     }
-    const bright = i < 24,
+    const bright = i < 32,
       bar = bright ? '#c5bca9' : i < 48 ? '#4a4942' : '#252b2c'
     const win = i % 11 === 0
     rect('#2b2721', 0, 0, 256, 256)
@@ -78,6 +83,22 @@ function windows() {
           rect('rgba(222,216,197,' + (0.12 + r() * 0.32) + ')', edge + (edge === 17 ? j : -j - 4), 15, 4, 221)
       }
     }
+    // The left and right upper facades on page zero are Panoramax and
+    // Mapillary respectively. Reverse the view and vary it between rooms.
+    const image = i % 4 < 2 ? street : i % 4 === 2 ? stone : brick
+    if (image instanceof HTMLImageElement || image instanceof HTMLCanvasElement) {
+      const u = i % 4 < 2 ? (i % 4 === 0 ? 0.024 : 0.579) : 0.04
+      const width = i % 4 < 2 ? 0.16 : 0.45
+      const height = i % 4 < 2 ? 0.22 : 0.36
+      const x = u + (i % 7) * width / 7
+      c.save()
+      c.translate(239, 14)
+      c.scale(-1, 1)
+      c.globalAlpha = win ? 0.11 : 0.28
+      c.drawImage(image, x * image.width, (0.04 + (i % 3) * 0.045) * image.height,
+        width * image.width, height * image.height, 0, 0, 222, 222)
+      c.restore()
+    }
     // Integrate the head shadow, side reveal and a faint sky reflection
     // into the same glass atlas as the blinds. Keep frames out of the glare.
     const reveal = c.createLinearGradient(0, 14, 0, 238)
@@ -94,12 +115,12 @@ function windows() {
     reflection.addColorStop(1, '#c4e3ff10')
     c.fillStyle = reflection
     c.fillRect(17, 15, 222, 221)
-    for (const x of i % 3 === 0 ? [15, 87, 165, 234] : [15, 125, 234]) {
+    for (const x of i < 16 ? [15, 87, 165, 234] : i < 48 ? [15, 125, 234] : [15, 234]) {
       rect('#12171c', x - 2, 12, 10, 230)
       rect(bar, x, 12, 6, 230)
       rect('#ffffff66', x, 12, 1, 230)
     }
-    for (const y of i % 2 === 0 ? [12, 80, 234] : [12, 137, 234]) {
+    for (const y of i < 16 || i >= 48 ? [12, 80, 234] : [12, 137, 234]) {
       rect('#191e20', 12, y, 231, 9)
       rect(bar, 12, y, 231, 5)
       rect('#fff8e889', 12, y, 231, 1)
@@ -109,7 +130,8 @@ function windows() {
     rect('#f5eac966', 6, 246, 245, 6)
     c.restore()
   }
-  return texture(c)
+  const glass = finish.glass as T.MeshStandardMaterial
+  glass.map = texture(c)
 }
 
 const signs = canvas(2048)
@@ -461,6 +483,23 @@ export async function materials(scene: T.Scene) {
   scene.backgroundIntensity = 0.86
   scene.backgroundRotation.y = scene.environmentRotation.y = 1.1
   brick.vertexColors = stucco.vertexColors = true
+  // Share the plaster maps. The local V coordinate counts down from the
+  // roof edge. Negative V marks horizontal siding on low residential rows.
+  const cladding = stucco.clone()
+  cladding.onBeforeCompile = (shader) => {
+    shader.fragmentShader = shader.fragmentShader.replace(
+      '#include <map_fragment>',
+      `#include <map_fragment>
+      float below = abs(vMapUv.y)*5.;
+      float course = below*5.0;
+      float fade = 1. - smoothstep(.18,.48,fwidth(course));
+      float edge = fract(course);
+      float joint = smoothstep(.82,1.,edge)*.27 - (1.-smoothstep(.0,.14,edge))*.09;
+      float siding = step(vMapUv.y,0.)*fade;
+      float eave = .29*(1.-smoothstep(.03,.46,below));
+      diffuseColor.rgb *= (1.-siding*joint)*(1.-eave);`,
+    )
+  }
   const shadow = canvas(128)
   const gradient = shadow.createRadialGradient(64, 64, 0, 64, 64, 64)
   gradient.addColorStop(0, 'rgba(22,14,10,.67)')
@@ -490,6 +529,7 @@ export async function materials(scene: T.Scene) {
     lawn,
     brick,
     stucco,
+    cladding,
     curb: new T.MeshStandardMaterial({ color: 0x938b7d, side: T.DoubleSide }),
     matte: new T.MeshStandardMaterial({ roughness: 0.78 }),
     metal: new T.MeshStandardMaterial({ metalness: 0.56, roughness: 0.33 }),
@@ -508,7 +548,6 @@ export async function materials(scene: T.Scene) {
     distant: new T.MeshLambertMaterial({ vertexColors: true, map: distantWindows() }),
     condenser: condenser(),
     glass: new T.MeshStandardMaterial({
-      map: windows(),
       vertexColors: true,
       roughness: 0.21,
       metalness: 0.32,

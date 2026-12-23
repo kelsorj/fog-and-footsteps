@@ -7,6 +7,7 @@ import numpy as np
 import shapely as sh
 from block_widths import measure
 from corner_curbs import arcs, encode
+from surveyed_arcs import encode_arcs
 from curb_survey import Curbs
 from intersection_audit import crossing_counts, edges, inventory, safe_change, score
 from crossing_insets import fit
@@ -18,6 +19,19 @@ def line(y, start=0, end=100):
 
 
 class IntersectionSurveyTest(unittest.TestCase):
+    def test_surveyed_turn_survives_four_tile_seam(self):
+        data = encode_arcs([((-250.14, 250.25), 4.12, -2.48, 0.75)])
+        self.assertEqual(len(data), 4 * 16)
+        tiles = set()
+        for magic, i, j, count, x, z, shape in struct.iter_unpack("<IbbHHHI", data):
+            tiles.add((i, j))
+            self.assertEqual((magic, count), (0x53464131, 1))
+            self.assertEqual((i * 25000 + x - 800, j * 25000 + z - 800), (-25014, 25025))
+            self.assertEqual(shape & 1023, 412)
+            self.assertEqual(((shape >> 10) & 16383) - 8192, -6200)
+            self.assertEqual(shape >> 24, 150)
+        self.assertEqual(tiles, {(-2, 0), (-2, 1), (-1, 0), (-1, 1)})
+
     def test_extended_returns_require_both_scores_and_preserve_passing_nodes(self):
         baseline = ("within-tolerance", 45, 50, 94, 90)
         self.assertTrue(safe_change(baseline, (*baseline[:3], 94, 93)))

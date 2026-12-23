@@ -62,7 +62,7 @@ import { parcelFront } from './parcelFront'
 import { noriegaArcade } from './noriegaShops'
 import { shopWall, storefront } from './shopfront'
 import { fitWindows, glazedBand, measuredGarage, type WallWindows } from './wallWindows'
-import { paintSample, wallTone, type WallPaint } from './wallTones'
+import { blockPaint, paintSample, wallTone, type WallPaint } from './wallTones'
 import { storyRows, roofSections, roofTone, lookup, loadPairs } from './roofTones'
 import { oceanBuilding, brightonGround } from './ocean'
 import { terminalOpenings } from './unityLayout'
@@ -328,7 +328,8 @@ import { garageCuts } from './pachecoRow'
 import { pachecoBuilding } from './pacheco'
 import { quintaraBuilding } from './quintara'
 import { riveraRow, riveraRowPaving } from './riveraWest'
-import { measuredHeight, measuredPlan, measuredRoof } from './surveyLevels'
+import { CityRoofs, raisedRoof } from './cityRoofs'
+import { measuredHeight, measuredPlan, measuredRoof, recordProfile } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
 import { clearStreetLot, roadsideCover } from './roadsideSites'
 import { junipero, juniperoCuts, juniperoPaving } from './junipero'
@@ -356,7 +357,7 @@ import { groveBuilding, groveTrees } from './sloatGrove'
 import { motorCourt, oceanPark } from './oceanPark'
 import { sloatWings } from './sloatPlan'
 import { zooFront, zooGround } from './zooFront'
-import { cornerTiles, drivewaySlope, openingTiles, paintDriveways, pavingTiles } from './curbOpenings'
+import { arcTiles, cornerTiles, drivewaySlope, openingTiles, paintDriveways, pavingTiles } from './curbOpenings'
 import { curbMesh } from './curbs'
 import { gutters, sidewalk } from './curbSurface'
 import { mLineBridge } from './mLine'
@@ -796,6 +797,7 @@ function architecture(
   entry: Loaded,
   tones: Uint32Array,
   paint: WallPaint[string] | undefined,
+  swatches: number[],
   windows: WallWindows[string] | undefined,
   frontage: number,
   retail: number,
@@ -804,6 +806,7 @@ function architecture(
   driveway: number,
   angledDrive: number,
   foundation: number,
+  cityRoofs: CityRoofs,
   profile: RoofProfile | undefined,
   section: number[] | undefined,
   projection: BayRecord | undefined,
@@ -1252,9 +1255,21 @@ function architecture(
   }
   const height = item.top - item.base
   const shape = profile && !persistent && fitsRoof(profile, p, elevations) ? profile : undefined
-  const top = persistent || item.absoluteRoof
+  const originalTop = persistent || item.absoluteRoof
     ? item.top
     : shape?.eave ?? Math.max(Math.max(...elevations) + 2, elevations.reduce((a, b) => a + b, 0) / p.length + height)
+  // Apply only to ordinary buildings after all hand-built sites. Surveyed
+  // slopes, wings, split ground plans and textured wall heights take priority.
+  const fit = !persistent && clearance && !shape && !section && id !== '0000139'
+    ? cityRoofs.fit(item, originalTop, Math.max(...elevations)) : undefined
+  const cap = fit?.cap
+  const top = fit && !cap && !p.some((_, i) => faces[id + '-' + i]) ? fit.level : originalTop
+  if (fit) {
+    const parts = [{ p, base, top }]
+    if (cap) parts.push(cap)
+    recordProfile(item, parts)
+    if (cap && near) entry.colliders.push(world.wall(cap.p, cap.base, cap.top))
+  }
   const layout = near && !persistent && clearance && residence
     ? streetEntry(batch, residence, p, top, stories, clearance, id) : undefined
   // Supplemental plans yield to every previously measured opening and
@@ -1265,7 +1280,10 @@ function architecture(
         !p.some((_, i) => windows?.[id + '-' + i]?.garage)) driveway = angledDrive
   }
   const color = choose([0xced9d4, 0xe9d6b9, 0xf4ead9, 0xecd7c6, 0xacc2c2, 0xdec38d, 0xe7e0d4, 0xd8b7b3], r)
-  const sample = !persistent && paintSample(item, paint?.[id])
+  const style = Math.imul(Number(id) ^ 0x52a9, 0x9e3779b1) >>> 0
+  const siding = height <= 12 && !retail && !frontage && (style & 7) < 3
+  const sample = !persistent && (paintSample(item, paint?.[id]) ??
+    (!paint?.[id] && height < 30 && blockPaint(swatches, style, color)))
   const plaster = sample ? wallTone(sample, true) : color
   const farColor = sample ? wallTone(sample, false) : color
   const trim = choose([0xfff5df, 0xeae6d9, 0x485864, 0xeee5d4], r)
@@ -1293,6 +1311,7 @@ function architecture(
     else if (pieces) {
       for (const piece of pieces) roof(batch, piece.ring, top, piece.tone, 'roof')
     } else roof(batch, p, top, tone, 'roof')
+    if (cap) raisedRoof(batch, cap, tone)
   }
   for (let i = 0; i < p.length; i++) {
     if (projected?.edges.has(i)) continue
@@ -1352,7 +1371,7 @@ function architecture(
       continue
     }
     const floor = batch.at((a[0] + end[0]) / 2, (a[1] + end[1]) / 2)
-    if (!persistent) w.face('stucco', plaster, 0, base, l, h, 0, [0, 0, l / 5, h / 5], 0.6)
+    if (!persistent) w.face('cladding', plaster, 0, base, l, h, 0, [0, (siding ? -h : h) / 5, l / 5, 0], 0.6)
     if (!persistent) w.ledge(trim, l / 2, top - 0.16, l + 0.08, 0.32, 0.25)
     if (mapped) {
       // Preserve the photographed extent without stretching it over a rooftop.
@@ -1451,7 +1470,9 @@ function architecture(
           ww = Math.min(pitch * 0.64, 1.98)
         // Consume the same seed even when a pane is hidden, so changing
         // one neighbor never retextures the other sides of this house.
-        const variant = cell(Math.floor(r() * 64))
+        // Use a common sash pattern for the building, keeping independent
+        // curtains, interior lights and reflections in each room.
+        const variant = cell((style >>> 30) * 16 + Math.floor(r() * 16))
         if (glazed && (salesFloor || j === rows - 1)) continue
         if (ground && garage && !clearsGarage(garage, u, ww)) continue
         if (flight && y + spacing * 0.22 < flight.step + 2.61 &&
@@ -1510,11 +1531,13 @@ export class CityWorld {
   private entries: Uint32Array = new Uint32Array()
   private approaches = new Map<string, Uint32Array>()
   private openings = new Map<string, Uint32Array>()
+  private arcs = new Map<string, Uint32Array>()
   private corners = new Map<string, Uint32Array>()
   private projections: BayCatalog = {}
   private angledDrives: Uint32Array = new Uint32Array()
   private garages: Uint32Array = new Uint32Array()
   private foundations: Uint32Array = new Uint32Array()
+  private cityRoofs = new CityRoofs(new Uint32Array())
   private roofProfiles: Record<string, RoofProfile> = {}
   private flatRoofs: Record<string, number[]> = {}
   private roofSections: Record<string, number[]> = {}
@@ -1548,10 +1571,12 @@ export class CityWorld {
       foundations,
       openings,
       corners,
+      arcs,
       paving,
       bayPaving,
       angledDrives,
       angledPaving,
+      clannos,
       roofProfiles,
       flatRoofs,
       roofSections,
@@ -1574,10 +1599,12 @@ export class CityWorld {
       loadPairs(url + 'raised-entries.bin'),
       loadPairs(url + 'curb-openings.bin'),
       loadPairs(url + 'corner-curbs.bin'),
+      loadPairs(url + 'curb-arcs.bin'),
       loadPairs(url + 'driveway-paving.bin'),
       loadPairs(url + 'bay-paving.bin'),
       loadPairs(url + 'angled-drives.bin'),
       loadPairs(url + 'angled-paving.bin'),
+      loadPairs(url + 'clannos.bin'),
       read<Record<string, RoofProfile>>('roof-profiles').catch(() => ({})),
       read<Record<string, number[]>>('flat-roofs').catch(() => ({})),
       read<Record<string, number[]>>('roof-sections').catch(() => ({})),
@@ -1617,7 +1644,9 @@ export class CityWorld {
       }
     }
     world.openings = openingTiles(openings)
+    world.arcs = arcTiles(arcs)
     world.corners = cornerTiles(corners)
+    world.cityRoofs = new CityRoofs(clannos)
     world.roofProfiles = roofProfiles
     world.flatRoofs = flatRoofs
     world.roofSections = roofSections
@@ -2170,6 +2199,7 @@ export class CityWorld {
         (u > -5590 && u < -5440 && v > -2650 && v < -2500),
       drivewaySlope(this.openings.get(keyAt(x, z))),
       this.corners.get(keyAt(x, z)),
+      this.arcs.get(keyAt(x, z)),
     )
   }
   // The driveway survey replays this stage on candidate lots before it
@@ -2179,6 +2209,7 @@ export class CityWorld {
       const rail = key === '-7_29' ? universityFence(b, near) : universityBarrier(b)
       if (near) block.colliders.push(this.player.wall(rail.p, rail.base, rail.top))
     }
+    const swatches = Object.values(this.paint[key] ?? {}).flatMap((sources) => sources.map((s) => s.rgb))
     for (const item of data.b) {
       if (item.id === '0003030' || item.id === davidsonCross.id || tankPlans.has(item.id)) continue // Permanent hilltop models
       const platform = thirdPlatform(b, item, near ? this.player : undefined)
@@ -2206,6 +2237,7 @@ export class CityWorld {
           block,
           this.tones,
           this.paint[key],
+          swatches,
           this.windows[key],
           lookup(this.uses, item.id),
           near ? lookup(this.shops, item.id) : 0,
@@ -2214,6 +2246,7 @@ export class CityWorld {
           near ? lookup(this.garages, item.id) : 0,
           near ? lookup(this.angledDrives, item.id) : 0,
           near ? lookup(this.foundations, item.id) : 0,
+          this.cityRoofs,
           this.roofProfiles[item.id],
           this.roofSections[item.id],
           near ? this.projections[item.id] : undefined,
@@ -2532,7 +2565,7 @@ export class CityWorld {
     if (Math.hypot(x - sutroX, z - sutroZ) < 24) top = 552.1
     if (Math.hypot(x - cx, z - cz) < 27) top = palaceFloor + 49.38
     const check = (buildings: Building[]) => {
-      for (const b of buildings) if (b.top > top && contains(b.p, x, z)) top = Math.max(top, measuredRoof(b, x, z))
+      for (const b of buildings) if (contains(b.p, x, z)) top = Math.max(top, measuredRoof(b, x, z))
     }
     if (x > -50 && x < 1850 && z > -1150 && z < 1350) {
       for (const lot of this.skyline.lots.values()) {
