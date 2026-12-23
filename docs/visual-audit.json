@@ -399297,7 +399297,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-west",
-        "model": "61b32d20bf9aa14c6b716622613d9a8b3fdddd23433a8984cd207bff994bdf69",
+        "model": "2fd2bf82d0a839d82ad3dee7d3bac8b17428c33f3fcbfa11982fef33385ff665",
         "note": "Matched the Pine storefront bands and arched entry, then checked the solid Mason return and its paired bays and iron escape. Tenant lettering and temporary posters are omitted.",
         "registration": {
           "source": "945e791484b8f0d34d37b0fd4510293ad7a0b668b2acd6027c4ff4b563479381",
@@ -399309,7 +399309,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "61b32d20bf9aa14c6b716622613d9a8b3fdddd23433a8984cd207bff994bdf69",
+          "render": "2fd2bf82d0a839d82ad3dee7d3bac8b17428c33f3fcbfa11982fef33385ff665",
           "use": "Retail DAGid_77709_20261208. Street retail on Pine beneath upper windows at the southwest end of the row. No storefront doors facing up Mason.",
           "roof": "Two upper rows of bays on the green corner, a cornice above them and a measured low roof at 80.69 m.",
           "doors": "Separate street-level display fronts west of a pale arched entrance and a darker frontage east of it.",
@@ -399332,7 +399332,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "b5bee49019a457332ab3262ad19abce9863a30472dc5cbc95cca89537ecb9a50",
+        "model": "6d810d1e1864e36056250ce896133ba6cc7334a3002a8ea95d4d695a9bad6ecf",
         "note": "Compared both sides and the frontal view again. The street now opens into a shaded first bay with a central planter. The parking interior stops after that bay and the parking and lamp positions are approximate. Rechecked after moving parked cars off the two drives. Four lines of approach from z = 5 reach the first bay past z = 17.",
         "registration": {
           "source": "7fd7d1cd3111fbdb784e56f1d3dc6c4e06db3b37c96b4b379a8a83353abdf579",
@@ -399344,7 +399344,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "b5bee49019a457332ab3262ad19abce9863a30472dc5cbc95cca89537ecb9a50",
+          "render": "6d810d1e1864e36056250ce896133ba6cc7334a3002a8ea95d4d695a9bad6ecf",
           "use": "Garage DAGid_77721_20261208. Crocker Garage on California, identified by the name on the lintel and two drive openings.",
           "roof": "The roof is a low horizontal deck at 94.14 m with a slightly raised concrete lip above the slots. The upper edge stays below the neighboring apartment floors.",
           "doors": "Two wide open mouths under one continuous soffit. A shrub planter and two recessed posts separate the drives.",
@@ -399568,7 +399568,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "efd086867ede859a0564f7d566c25b0eb6d74ad18037caeb41b1cfe4c6bb5099",
+        "model": "2a03f0752aa3c74d6423df3285121a3b1ad93355968d2410abd8256c8c57c24a",
         "note": "Compared the Pine lobby at three angles in July 2025 imagery, the Vine corner and the balcony in 2021. The tread count, pane divisions and flues are approximate. The rest of Vine still needs checking.",
         "registration": {
           "source": "df64c442fa34692fa473253509e79124b67c405ca6a9c05e200f230426b0d4b5",
@@ -399580,7 +399580,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "efd086867ede859a0564f7d566c25b0eb6d74ad18037caeb41b1cfe4c6bb5099",
+          "render": "2a03f0752aa3c74d6423df3285121a3b1ad93355968d2410abd8256c8c57c24a",
           "use": "The residential block west of Vine has a shared lobby facing Pine behind a planted edge.",
           "roof": "Two full window bands over a recessed balcony and a lower planting level. The main roof at 82.24 m has projecting flues.",
           "doors": "A black curved canopy on two posts shelters the tall glazed lobby. Raised planters leave a break for the entry stair.",
@@ -399673,7 +399673,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "6d08aa3ca3ae2f9a633a48d204fab59ed77407f4d2c2b062764d025c2f0aff6f",
+        "model": "5b878f3ae323daedde114245897d43e35453de29ec2d80d4e8cdd07b0bcacc6f",
         "note": "Compared the west porch and three-panel door against two July 2025 views. Cross-checked the dormer and round cap from the east. The roof shapes are simplified.",
         "registration": {
           "source": "a632768edb4bd0c98f6711d625d320c7a83e974b60994a919bec6f39073389a4",
@@ -399685,7 +399685,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "6d08aa3ca3ae2f9a633a48d204fab59ed77407f4d2c2b062764d025c2f0aff6f",
+          "render": "5b878f3ae323daedde114245897d43e35453de29ec2d80d4e8cdd07b0bcacc6f",
           "use": "A pale apartment building with the main entrance set back on the left. The right bay is over a window and solid base.",
           "roof": "Both curved upper bays meet a wavy cornice. A small gable and a round cap rise above the 82.95 m roof.",
           "doors": "The wide stair climbs inside the left recess to dark red framed doors. The projecting wall is supported above the walkable steps.",
@@ -399779,7 +399779,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "212845dc7d3e4823fe015fb320e6e7fea7457a1c865cdfd1b52ee7d4432ccd0e",
+        "model": "00b3b444909a419970d6d8715b8ad8f0d2c6e19b9929b3abf4239d08995e7528",
         "note": "Compared a July 2025 close view beside the market and an oblique 2021 frame. Added the lower door missed in the wide shot, then checked both approaches. The private space behind the metal gate is obscured and was left plain.",
         "registration": {
           "source": "a1aba5e5d9e5f6bb3f96c87cff325253a6a27b0a2c22dc94ffc63a814f9c3526",
@@ -399791,7 +399791,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "212845dc7d3e4823fe015fb320e6e7fea7457a1c865cdfd1b52ee7d4432ccd0e",
+          "render": "00b3b444909a419970d6d8715b8ad8f0d2c6e19b9929b3abf4239d08995e7528",
           "use": "Gray residential building between Pine Taylor Market and the blue facade. The dark grilled base is separate from the store.",
           "roof": "Two upper bay levels above raised windows and the recessed gated opening. A dark shallow eave terminates the roof near 81.28 m.",
           "doors": "Wide double gate on the east with a solid middle rail and vertical upper bars. Narrow barred door west of the lower window.",
@@ -399884,7 +399884,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "california-fronts",
-        "model": "70fd49932b8945c4cd13012debb4bc9fb7308cb4e0467672910a0b821efab486",
+        "model": "7a53b569790b7eb7be61fd17825908dc33eae38a67073e7f9aa46e40ee2f1576",
         "note": "Compared the doorway in two June 2022 street views with the balustrade and cream trim seen above a passing vehicle in November 2026. The upper setback follows the 2023 roof returns. Upper ornament and joinery are simplified.",
         "registration": {
           "source": "fd883c5b5e586c07c8195ba443029c9e6f74d302829dc25d2b13bde3cfeb03de",
@@ -399896,12 +399896,47 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "70fd49932b8945c4cd13012debb4bc9fb7308cb4e0467672910a0b821efab486",
+          "render": "7a53b569790b7eb7be61fd17825908dc33eae38a67073e7f9aa46e40ee2f1576",
           "use": "Residential DAGid_77719_20261208. The narrow, independent house immediately east of Crocker Garage has a single street entrance.",
           "roof": "Two levels face California below a short balustrade. The front roof is at 96.93 m with a separate higher volume at 100.48 m behind it.",
           "doors": "Three shallow treads lead to a dark paired door under a tall round arch between two white-trimmed openings.",
           "windows": "Ochre panels, pale surrounds, two narrow upper windows flanking a wider divided light and a small black rail.",
           "access": "Walked the sidewalk in both directions, then climbed the three steps at x = -185 and stopped at the door at z = 11.25 m."
+        }
+      }
+    },
+    {
+      "id": "0004653",
+      "segment": "3541000",
+      "angle": 4,
+      "baseline": "b7ba0023b7dbf9503fd4e554789051020bef0747",
+      "source": "344f47d8dcb5da7f1c6659dbe8b7ebd9f0ca0f6faafe17790eba3a92e1a08c7f",
+      "date": "2025-08-23",
+      "photo": "d9c1697169f48a27c530605ae64696233f38243c7733481b1f625f23c44f0191",
+      "model": "9fe05126b0ed8e55a2ea2323f6e3755b5bee10e682c54efb3f3e2a06306c8663",
+      "yaw": 1.25,
+      "note": "A broad flat photo left the entrance off center, duplicated the foreground trees, put lamps against the windows and repeated a wide first balcony on higher floors. The service core height extended to the street.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "california-apartments",
+        "model": "20f5531a61ac6401196411b92acf7dfb15b4afbd5c6af5b75ce6b649115c04e0",
+        "note": "Compared the frontal and oblique August 2025 views with the wider August 2021 angle. Used the existing credited facade panel in smaller pieces. Upper windows and rail patterns repeat. Two curb lamps and a wider first balcony now stand free of the wall. The rear wing, paint and ironwork are approximate.",
+        "registration": {
+          "source": "344f47d8dcb5da7f1c6659dbe8b7ebd9f0ca0f6faafe17790eba3a92e1a08c7f",
+          "x": -235.35,
+          "z": 0.07,
+          "yaw": 1.25,
+          "recordedX": -235.35,
+          "recordedZ": 0.07
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "20f5531a61ac6401196411b92acf7dfb15b4afbd5c6af5b75ce6b649115c04e0",
+          "use": "Residential DAGid_77720_20261208. Pale apartment building just west of Crocker Garage, with barred windows and a single formal entrance.",
+          "roof": "Flat main roof measured at 113.18 m in 2023 USGS returns. The taller 116.44 m cluster belongs over the narrow link behind the front wing.",
+          "doors": "Centered iron door in a tall stone arch with a shallow pale threshold. Two freestanding lamps frame the approach from the curb.",
+          "windows": "Three slim ground-floor windows per side with dark grilles and ornamental lintels. The projecting railing above the entrance spans a wider balcony than those above.",
+          "access": "Walked behind both lamp posts in each direction. Approached at x = -230.6 and stopped against the entrance at z = 11.51 m."
         }
       }
     }

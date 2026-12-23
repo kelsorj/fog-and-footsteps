@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750119021003',
+    image: 'californiawest',
+    title: 'California lamps',
+    note: 'Two lamps stand by the curb. The arch sits between six barred windows below a projecting balcony. The sidewalk behind the lamps stays clear.',
+    id: '0004653',
+    shot: '1447763273094262',
+  },
+  {
+    code: '060750119021003',
     image: 'california',
     title: 'California townhouse',
     note: 'The narrow ochre house now has its own arch, three steps, upper rail and a lower front roof. The canopy belongs next door.',

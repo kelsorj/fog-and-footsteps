@@ -42,12 +42,17 @@ For each linked node, record the result of the visual corner and crossing review
 | [Pine from Taylor to Vine](http://127.0.0.1:5175/blocks.html#060750119021003) | 1,107 | 7 | 16 of 23 buildings on this block passed. Other frontages and intersections remain open. |
 | Taylor uphill of Pine | 1,109 | 2 | 18 of 23 buildings passed. California and the gated lane remain open. |
 | California near Mason | 1,111 | 2 | 20 of 23 buildings passed. Rechecking the garage adds no new credit. |
+| Apartments west of Crocker Garage | 1,112 | 1 | 21 of 23 passed. The large Taylor corner and gated Mason house remain open. |
 
 ## California Street
+
+West of the garage, the [original front](../public/audit/changes/californiawest-before.png) had lamp silhouettes and a tree on the wall. The [new entrance](../public/audit/changes/californiawest-after.png) has a wider first balcony and three window openings on each side of the arch. The higher roof returns are from the central service core. Both sidewalk walks passed the curb lamps. The upper ironwork is simplified.
 
 The [townhouse before](../public/audit/changes/california-before.png) and [after](../public/audit/changes/california-after.png) show the corrected boundary with the larger apartment house. Compare the [original projection](../public/audit/changes/californialobby-before.png) with the [rebuilt lobby](../public/audit/changes/californialobby-after.png) and the [frontal street view](https://www.mapillary.com/app/?pKey=1729841827403537). The registered comparison for building 0006767 still looks at its Mason side. The California entrance is an additional view of that building.
 
 The walk test passed both entrances for 31 m in either direction, then climbed three steps to the townhouse and five to the lobby. Two of four routes from the road into Crocker Garage were blocked by parked cars. All four now reach the first bay. These are checks of the public approaches. The private interiors and roof equipment are outside the views.
+
+Two buildings remain open on this block. At the Huntington Hotel (0001838), the [California approach](https://www.mapillary.com/app/?pKey=1489402808915971) shows a separate projecting canopy and the [east end](https://www.mapillary.com/app/?pKey=165265982859571) shows an entry beside the gap. The game flattens both into one wall. The hotel needs a new comparison after repairs, including its Taylor side. At [0058920](http://127.0.0.1:5175/survey.html#9605000/0058920), a gate hides the side entrance. Neither location earns a pass.
 
 ## Pine Street
 

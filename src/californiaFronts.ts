@@ -30,6 +30,7 @@ function doors(w: Wall, world: Walker, u: number, width: number, n: number) {
 
 // 2023 USGS roof returns. The third level sits back from the balustrade.
 export function californiaRoof(lot: Building) {
+  if (lot.id === '0004653' && lot.p.length === 12 && lot.p[1][0] === -219.34) return 113.18
   if (lot.id === '0137942' && lot.p.length === 4 && lot.p[1][0] === -182.52) return 96.93
 }
 
@@ -172,9 +173,37 @@ function residence(w: Wall, lot: Building, world: Walker, top: number) {
 
 export function californiaFront(w: Wall, lot: Building, edge: number, world: Walker) {
   const top = californiaRoof(lot)
-  if (edge === 1 && top !== undefined) townhouse(w, world, lot, top)
+  if (lot.id === '0137942' && edge === 1 && top !== undefined) townhouse(w, world, lot, top)
   else if (edge === 8 && lot.id === '0006767' && lot.p.length === 10 && w.x === -156.76)
     residence(w, lot, world, lot.top)
   else return false
   return true
+}
+
+// The taller returns are concentrated at the service core over the narrow link.
+export function apartmentRoof(w: Wall, lot: Building, world: Walker, top: number) {
+  // The reference image contained two flat lamp silhouettes. Place the real
+  // pair by the curb, keeping the path behind them clear.
+  for (const side of [-1, 1]) {
+    const u = w.len / 2 + side * 5.1
+    const [x, z] = point(w, u, 3.44)
+    const y = w.b.at(x, z) + 0.08
+    w.b.post(dark, x, y, z, 0.39, 0.42)
+    w.b.post(dark, x, y + 0.39, z, 2.27, 0.13)
+    w.b.post(dark, x, y + 0.39, z, 0.35, 0.22)
+    w.b.post(dark, x, y + 2.61, z, 0.11, 0.36)
+    w.b.post(stone, x, y + 2.72, z, 0.58, 0.37)
+    w.b.post(dark, x, y + 3.3, z, 0.12, 0.56)
+    w.b.post(dark, x, y + 3.42, z, 0.09, 0.31)
+    w.b.post(dark, x, y + 3.51, z, 0.12, 0.105)
+    for (const a of [-1, 1])
+      for (const b of [-1, 1])
+        w.b.rod(dark, [x + a * 0.12, y + 2.72, z + b * 0.12], [x + a * 0.19, y + 3.32, z + b * 0.19], 0.04)
+    world.box(x, y + 1.36, z, 0.32, 2.72, 0.32)
+  }
+  const core = volume(w, 9.3, -13.48, 5.1, 7.72, top, 116.44)
+  w.ledge(0xada697, 9.3, (top + core.top) / 2, 5.1, core.top - top, 7.72, -13.48)
+  w.ledge(stone, 9.3, core.top - 0.12, 5.31, 0.24, 7.9, -13.48)
+  world.wall(core.p, top, core.top)
+  recordProfile(lot, [{ p: lot.p, base: lot.base, top }, core])
 }

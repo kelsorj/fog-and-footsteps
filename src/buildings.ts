@@ -1,4 +1,4 @@
-import { californiaFront, californiaRoof } from './californiaFronts'
+import { apartmentRoof, californiaFront, californiaRoof } from './californiaFronts'
 import { taylorFronts } from './taylorFronts'
 import { pineRow } from './pineRow'
 import { hillFront, hillBuilding } from './nobHillFronts'
@@ -116,9 +116,11 @@ export function architecture(
       cathedral(b, physics)
       continue
     }
-    const top = fair ? 125 : (physics && californiaRoof(item)) ?? item.top
+    const measured = physics && californiaRoof(item)
+    const apartment = id === '0004653' && measured !== undefined
+    const top = fair ? 125 : measured ?? item.top
     const club = id === '0004352'
-    const brick = !fair && (club || r() < 0.34)
+    const brick = !fair && !apartment && (club || r() < 0.34)
     const color = fair
       ? 0xfff6dc
       : brick
@@ -139,7 +141,7 @@ export function architecture(
         const scale = brick ? 3.3 : 6
         w.face(
           brick ? 'brick' : 'stucco',
-          color,
+          apartment ? 0xfbf4e8 : color,
           0,
           base - 4,
           w.len,
@@ -150,8 +152,13 @@ export function architecture(
         )
         if (club) universityClub(w, top)
         else if (fair && w.x < -128 && w.dz > 0.99) portico(w, top)
-        else if (id === '0004653' && w.dx < -0.99 && w.z < 12 && w.len > 20) apartments(w, top)
-        else front(w, r, period, top, fair, brick, id, a, clearance, !!shopWall(retail, p.length, a))
+        else if (apartment && a === 1) {
+          apartments(w, top)
+          apartmentRoof(w, item, physics, top)
+        } else if (apartment && (a === 0 || a === 2)) {
+          // California returns toward the garage and the hotel are solid party walls.
+          w.ledge(stucco, w.len / 2, top, w.len, 0.42, 0.53)
+        } else front(w, r, period, top, fair, brick, id, a, clearance, !!shopWall(retail, p.length, a))
       } else if (highrise) {
         const h = top - base + 4,
           cols = Math.max(1, Math.round(w.len / 2.2))
@@ -300,17 +307,41 @@ function universityClub(w: Wall, top: number) {
 
 // Stonework, entry and window bays from 1055 California Street.
 function apartments(w: Wall, top: number) {
-  const y = 87.75
-  panel(w, 'california', 0, y - 0.27, w.len, 6.54, [18, 102, 308, 184])
-  w.ledge(stucco, w.len / 2, y + 6.27, w.len, 0.24, 0.52)
-  const floors = Math.round((top - y - 6.27) / 3.6),
-    h = (top - y - 6.27) / floors
-  for (let i = 0; i < floors; i++) {
-    const bottom = y + 6.27 + h * i
-    panel(w, 'california', 0, bottom, w.len, h, [18, 41, 308, 102])
-    for (let j = 0; j < 6; j++) w.ledge(bronze, ((j + 0.5) * w.len) / 6, bottom + 0.16, 1.95, 0.1, 0.4)
+  const y = 87.94, mid = w.len / 2, tone = 0xeee6d7
+  // Three openings either side of the arch. Sample the clear window instead
+  // of repeating the foreground tree, hedge and lamps on the building.
+  const pitch = (mid - 1.91) / 3
+  panel(w, 'california', 0, y, w.len, 4.6, [102, 103, 112, 183], 0.048, tone)
+  for (const d of [-1, 1]) {
+    for (let j = 0; j < 3; j++) {
+      const u = mid + d * (1.91 + (j + 0.5) * pitch)
+      panel(w, 'california', u - 0.97, y, 1.94, 4.6, [231, 103, 256, 183], 0.061, tone)
+    }
   }
-  w.ledge(stucco, w.len / 2, top, w.len + 0.45, 0.48, 0.78)
+  panel(w, 'california', mid - 1.91, y, 3.82, 4.6, [119, 103, 168, 183], 0.061, tone)
+  w.ledge(stucco, mid, y + 0.095, 2.95, 0.12, 0.36, 0.15)
+  w.ledge(0x292729, mid, y - 0.32, w.len, 0.84, 0.1, 0.025)
+  w.ledge(stucco, mid, y + 4.6, w.len, 0.13, 0.32)
+  const h = (top - y - 4.6) / 7
+  for (let i = 0; i < 7; i++) {
+    const bottom = y + 4.6 + h * i
+    panel(w, 'california', 0, bottom, w.len, h, i ? [0, 0, 288, 42] : [0, 42, 288, 103], 0.048, tone)
+    // The higher crop ends just above the windows. Cover the cut edge
+    // with the lintel, leaving a short strip of wall below the next floor.
+    if (i) for (const pixel of [44, 85, 144, 202, 244]) {
+      const u = w.len * pixel / 288
+      w.ledge(0xd0c6b7, u, bottom + h - 0.18, 1.95, 0.36, 0.125, 0.076)
+      w.ledge(stucco, u, bottom + h - 0.41, 2.04, 0.113, 0.22, 0.086)
+    }
+    const span = i ? 3.24 : 6.22
+    w.ledge(stucco, mid, bottom + 0.05, span, 0.17, 0.68, 0.27)
+    w.ledge(bronze, mid, bottom + 0.94, span, 0.045, 0.04, 0.58)
+    for (const d of [-1, 1]) {
+      w.ledge(bronze, mid + d * span / 2, bottom + 0.94, 0.04, 0.045, 0.56, 0.32)
+      w.ledge(bronze, mid + d * span / 2, bottom + 0.52, 0.045, 0.84, 0.045, 0.58)
+    }
+  }
+  w.ledge(stucco, mid, top, w.len + 0.45, 0.48, 0.78)
 }
 
 function portico(w: Wall, top: number) {

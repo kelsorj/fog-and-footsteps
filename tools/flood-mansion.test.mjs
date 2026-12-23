@@ -275,3 +275,19 @@ test('California keeps the townhouse and lobby separate and leaves a walkable st
   architecture(new Batch(ground, {}), [changed], physics)
   assert.equal(measuredRoof(changed, -185, 12.5), changed.top)
 })
+
+test('The upper roof west of Crocker only covers the service core and the lamps leave the sidewalk open', async (t) => {
+  const { architecture, measuredRoof, Batch, ground } = await district(t)
+  const lot = JSON.parse(readFileSync('public/city/block-1-1.json')).buildings.find((l) => l.id === '0004653')
+  const source = structuredClone(lot)
+  const boxes = []
+  const batch = new Batch(ground, {})
+  architecture(batch, [lot], { wall() {}, box: (...args) => boxes.push(args) })
+  assert.deepEqual(lot, source)
+  assert.equal(measuredRoof(lot, -230, 14), 113.18)
+  assert.equal(measuredRoof(lot, -228, 25), 116.44)
+  assert.equal(measuredRoof(lot, -230, 40), 113.18)
+  assert.equal(boxes.length, 2)
+  assert.ok(boxes.every(([, , z, , , d]) => z + d / 2 < 8.65))
+  for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite) && s.uv.every(Number.isFinite))
+})
