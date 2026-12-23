@@ -71,5 +71,11 @@
     "checked": "Approached both modeled doors and checked the footprint from Oxford and the park path.",
     "evidence": "https://www.mapillary.com/app/?pKey=2592816737685153",
     "open": "Verify the door side, landings, public paths, trees, court equipment and remaining park perimeter before sign-off."
+  },
+  "060750251002012": {
+    "name": "Bernal Heights Boulevard and Powhattan Avenue",
+    "checked": "Tested ten entrance and fifteen garage approaches and returned at least 5.15 m from each.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1325473231408461",
+    "open": "Check the shadowed entrance at 0097836 and the hedge and vehicles at 0143375. Inspect all eight junction records, trees, curbs and the remaining perimeter."
   }
 }

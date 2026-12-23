@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002012',
+    image: 'bernalblue',
+    title: 'Blue siding',
+    note: 'Wide upstairs windows above blue siding and a white garage.',
+    id: '0096945',
+    shot: '1325473231408461',
+  },
+  {
+    code: '060750251002012',
+    image: 'bernaledge',
+    title: 'Downhill end',
+    note: 'A low, dark fascia caps the last home above the slope.',
+    id: '0096356',
+    shot: '976062243492113',
+  },
+  {
+    code: '060750251002012',
+    image: 'powhattanwhite',
+    title: 'Powhattan garages',
+    note: 'Paired garage doors below horizontal rows of windows on the hill.',
+    id: '0146451',
+    shot: '316698156478084',
+  },
+  {
+    code: '060750251002012',
+    image: 'bradfordend',
+    title: 'Bradford end',
+    note: 'The recessed front door is blue in the closer street view.',
+    id: '0143678',
+    shot: '777671034124685',
+  },
+  {
     code: '060750259001011',
     image: 'baconfence',
     title: 'Bacon fence',

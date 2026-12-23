@@ -67,6 +67,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Clay from Wetmore to Powell | 1,190 | 5 | Walked along Clay in both directions, reached the three recessed landings and tested the garages and shop doors. |
 | Clay storefront and Sproule infill | 1,191 | 4 | Walked Clay and Sproule in both directions, entered the studio recess, climbed the Mason stair and checked the Sproule garage approaches. |
 | Bacon Street rear lots | 1,191 | 1 | Checked five rear roofs and the Bacon Street fence against the visible boundary. |
+| Bernal Heights Boulevard and Powhattan Avenue | 1,199 | 4 | Tested ten entrance and fifteen garage approaches and returned at least 5.15 m from each. |
+
+## Bernal Heights Boulevard and Powhattan Avenue
+
+All ten residences on the [Bernal Heights and Powhattan block](http://127.0.0.1:5175/blocks.html#060750251002012) were compared to street photographs. Eight pass all five checks. The different upper stories, window bands, garages and gates now follow the two hillsides. [An additional close view](https://www.mapillary.com/app/?pKey=775985609976104) helped resolve the blue door at the Bradford end.
+
+Blue siding ([before](../public/audit/changes/bernalblue-before.png), [after](../public/audit/changes/bernalblue-after.png)) · Downhill end ([before](../public/audit/changes/bernaledge-before.png), [after](../public/audit/changes/bernaledge-after.png)) · Powhattan garages ([before](../public/audit/changes/powhattanwhite-before.png), [after](../public/audit/changes/powhattanwhite-after.png)) · Bradford end ([before](../public/audit/changes/bradfordend-before.png), [after](../public/audit/changes/bradfordend-after.png))
 
 ## Bacon Street rear lots
 

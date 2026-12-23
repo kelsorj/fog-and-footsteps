@@ -403277,6 +403277,342 @@
           "recordedZ": -205.82
         }
       }
+    },
+    {
+      "id": "0096356",
+      "segment": "3749000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "34a38a7e71816f3447dc39edac167e7bd082c104051e887b7813da51c6638d3e",
+      "date": "2023-10-10",
+      "photo": "e40255054d4da7fa113d8ff09df49a1f5701c8ade68c1311874beed7f7ea15ce",
+      "model": "7b21f6aa970aace6d23adced79968ba02a5adc61564ddac4324318e8b3b6eb22",
+      "yaw": 1.6589690040097564,
+      "note": "The green end wall had three upstairs windows and two ground windows in place of the driveway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "d6b2475bafdf9e5214e8197d4e7b7eb79d1c000e85796f951ec48316c73cff9e",
+        "note": "The downhill view shows horizontal siding along the exposed side. The two nearly continuous front windows sit between dark strips. Planting and grille details are simplified.",
+        "registration": {
+          "source": "34a38a7e71816f3447dc39edac167e7bd082c104051e887b7813da51c6638d3e",
+          "x": -947.37,
+          "z": 5493.82,
+          "yaw": 1.6589690040097564,
+          "recordedX": -950.2,
+          "recordedZ": 5493.38
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d6b2475bafdf9e5214e8197d4e7b7eb79d1c000e85796f951ec48316c73cff9e",
+          "use": "Residential DAGid_27037_20261208. The end house faces Bernal Heights Boulevard even though the nearest segment is Carver. A private garage sits under the upper rooms.",
+          "roof": "Two levels face the boulevard under a flat roof with a narrow dark edge. The ground drops toward the rear. The modeled roof is at 69.19 m on the local elevation grid.",
+          "doors": "A dark gated opening on the left between planted beds and a broad pale sectional garage on the right.",
+          "windows": "Pale vertical boards on the projection. A narrow center panel separates the two groups of dark-trimmed windows.",
+          "access": "The driveway crosses the sidewalk to the right of the planting. The street lamp stands beyond the garage. Walked from Bernal Heights Boulevard to the entrance at (-945.5, 5504.66) and garage at (-949.48, 5503.78). Each approach stopped at the wall and cleared 5.174 m or more on return."
+        }
+      }
+    },
+    {
+      "id": "0096945",
+      "segment": "2946000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "c22070d5bd3dca236e159d2b0cd51978df0107491d95a43f75fc7fa09464c0f6",
+      "date": "2023-10-10",
+      "photo": "828eab88041111fd09abfccab66f4e3cc61c4c552a84088cba6587af9d7e99e3",
+      "model": "2aac554d655d0575bd02e5f385fe066100a89890c40079dd1ce10594b0acf269",
+      "yaw": 2.065442751526307,
+      "note": "A pale brick facade repeated small windows over the drive and omitted the blue overhang.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "933ab966a6a19e1260d8b370dd8dd53ff05d36f1b1f2c5649d2f65b61f8c9715",
+        "note": "The reverse angle beyond the curbside bins shows the path between the shrubs. The gate ornament and small fixture above the garage are simplified.",
+        "registration": {
+          "source": "c22070d5bd3dca236e159d2b0cd51978df0107491d95a43f75fc7fa09464c0f6",
+          "x": -934.3,
+          "z": 5494.33,
+          "yaw": 2.065442751526307,
+          "recordedX": -936.7,
+          "recordedZ": 5493.36
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "933ab966a6a19e1260d8b370dd8dd53ff05d36f1b1f2c5649d2f65b61f8c9715",
+          "use": "Residential DAGid_27038_20261208. A blue home with its own gate and wide garage between the two lighter houses.",
+          "roof": "A straight white roof edge caps a projecting second floor that steps up from the lower end house. The modeled roof is at 69.78 m on the local elevation grid.",
+          "doors": "The left grille sits in shadow between two shrubs. Four dark upper lights span the pale garage to the right.",
+          "windows": "Blue horizontal siding around two white-framed three-part windows with broad center panes.",
+          "access": "A narrow path beside the drive reaches the left grille at sidewalk level. The bins are movable. Walked from Bernal Heights Boulevard to the entrance at (-936.72, 5503.86) and garage at (-940.57, 5503.21). Each approach stopped at the wall and cleared 5.177 m or more on return."
+        }
+      }
+    },
+    {
+      "id": "0097836",
+      "segment": "2946000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "075240ae7ed743ccc029cd39802f376834f05bae398b39913224e1b8fbb5221a",
+      "date": "2023-10-10",
+      "photo": "54a3567f8f1fb62f754b199e577a14f740a851258c0402a334c7c493561a707e",
+      "model": "06991b93454254c3f2a403a4bf9aed9892a175319adecdba15f25d92692e5867",
+      "yaw": 1.951493417703784,
+      "note": "The generic gray house lacked both the panel garage and the projecting upper floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "30fdcc404d436a6ab605dbc51cbaef74f7069c9ddb50521729275a3c09681b5c",
+        "note": "The light blue garage, dark sill strip, vertical lower boards and two sliding window groups agree across the October views. Shrubs and deep shade obscure the left entrance. The grille remains provisional. Walked from Bernal Heights Boulevard to the entrance at (-928.12, 5504.27) and garage at (-931.97, 5503.62). Each approach stopped at the wall and cleared 5.175 m or more on return.",
+        "registration": {
+          "source": "075240ae7ed743ccc029cd39802f376834f05bae398b39913224e1b8fbb5221a",
+          "x": -926.66,
+          "z": 5494.05,
+          "yaw": 1.951493417703784,
+          "recordedX": -929.67,
+          "recordedZ": 5493.47
+        }
+      }
+    },
+    {
+      "id": "0101327",
+      "segment": "2946000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "6d67af2c7041c8e5b68c9e24bea74d5e905d7a4ae87145fc08851cbc009c47a3",
+      "date": "2023-10-10",
+      "photo": "1f75911ed4c0183c4816e832d6a3bac32db3b8536aa519d8e54811fffe8d92bc",
+      "model": "1e21496eca9e7ac45084e028235f79bb0a9823b914099bdcd752fdaa2c4f90bd",
+      "yaw": 1.9756669863532417,
+      "note": "The old mint facade had small ground-floor windows where the dark garage belongs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "1a2d975e566b1d0c73bd15025dc1297515e78860b470926f25333dc215fabf82",
+        "note": "The view past the tan end home confirms the garage width behind the pedestrian and the separate light grille. The grille pattern is simplified.",
+        "registration": {
+          "source": "6d67af2c7041c8e5b68c9e24bea74d5e905d7a4ae87145fc08851cbc009c47a3",
+          "x": -917.83,
+          "z": 5494.55,
+          "yaw": 1.9756669863532417,
+          "recordedX": -920.38,
+          "recordedZ": 5492.85
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1a2d975e566b1d0c73bd15025dc1297515e78860b470926f25333dc215fabf82",
+          "use": "Residential DAGid_27040_20261208. A private garage and gated residential entrance share the dark base of this house.",
+          "roof": "Two boulevard levels with a dark level cap above the pale overhanging story. The modeled roof is at 71.18 m on the local elevation grid.",
+          "doors": "Pale metal grille on the left and broad dark garage on the right against a nearly black lower wall.",
+          "windows": "Smooth gray upper wall with a pair of white-framed sliding windows divided into three lights each.",
+          "access": "The clear drive and short gate approach meet the sidewalk beside a small planting strip. Walked from Bernal Heights Boulevard to the entrance at (-919.46, 5504.48) and garage at (-923.25, 5503.85). Each approach stopped at the wall and cleared 5.154 m or more on return."
+        }
+      }
+    },
+    {
+      "id": "0104668",
+      "segment": "2946000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "6d67af2c7041c8e5b68c9e24bea74d5e905d7a4ae87145fc08851cbc009c47a3",
+      "date": "2023-10-10",
+      "photo": "ced1e7e9f0211fe0ff87dbb767e138ddfd09311f908b761999930618277d54f4",
+      "model": "6ee540e28421152422df24d6b46723ea48acca780b508eb3c4455eeaa9c9bdfe",
+      "yaw": 1.023150156628993,
+      "note": "Tall ground-floor windows and a glazed door replaced the wide pale blue garage and the overhang.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "4aa33e5a2e118fb16ca94dc25b85d0d5973d8f7ab268aaac9375f6388298b60a",
+        "note": "The angled view from beside the gray house clears the parked car. The frontal view confirms the two lower garage vents and the dark roof trim.",
+        "registration": {
+          "source": "6d67af2c7041c8e5b68c9e24bea74d5e905d7a4ae87145fc08851cbc009c47a3",
+          "x": -920.38,
+          "z": 5492.85,
+          "yaw": 1.023150156628993,
+          "recordedX": -920.38,
+          "recordedZ": 5492.85
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4aa33e5a2e118fb16ca94dc25b85d0d5973d8f7ab268aaac9375f6388298b60a",
+          "use": "Residential DAGid_27041_20261208. The tan end house by the trees has a private garage and its own entrance facing the boulevard.",
+          "roof": "Two levels beneath a straight dark fascia, the highest of these five roofs. The modeled roof is at 71.96 m on the local elevation grid.",
+          "doors": "Shaded entrance on the left and light blue sectional garage with two low vents on the right.",
+          "windows": "Tan vertical boards and two broad window groups with dark outer trim and pale inner divisions.",
+          "access": "The sidewalk slopes across the broad drive. The hydrant is beyond the entrance on the tree side. Walked from Bernal Heights Boulevard to the entrance at (-910.62, 5504.72) and garage at (-914.5, 5503.9). Each approach stopped at the wall and cleared 5.160 m or more on return."
+        }
+      }
+    },
+    {
+      "id": "0147716",
+      "segment": "3749000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "4189f21fb4a76af7e0607b6ed9a12c5accfe9a1584ff7c5a5dbca6df044bd9b2",
+      "date": "2016-09-30",
+      "photo": "1c5dff0121747a300a2392298da8059572137a50f93a7d9f7d61b32b2e10dcf3",
+      "model": "3a18b74967e6ffa618ffd7b0f2a1ca4013e4e4fc9d04621e63636de7ca06cb15",
+      "yaw": -1.354,
+      "note": "A stretched image of the neighboring green front cut across the second garage and hid the end gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "a1f4646b25dfedd9bdfcc74987c37c20bfd61eb8fa0abf2667f6fe0459ecf117",
+        "note": "A side view shows the full blank return and roofline. The siding appears beige in 2016 and gray in the 2023 view. The model uses the later color and simplifies the ironwork.",
+        "registration": {
+          "source": "4189f21fb4a76af7e0607b6ed9a12c5accfe9a1584ff7c5a5dbca6df044bd9b2",
+          "x": -957.67,
+          "z": 5544.97,
+          "yaw": -1.354,
+          "photoYaw": -1.701076079970027,
+          "recordedX": -956.91,
+          "recordedZ": 5540.22
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a1f4646b25dfedd9bdfcc74987c37c20bfd61eb8fa0abf2667f6fe0459ecf117",
+          "use": "Residential DAGid_27046_20261208. This end residence faces Powhattan beside the open slope at Carver. Two drives serve the house.",
+          "roof": "Two overhanging residential levels above the garage level with a flat roof and pale cap. The modeled roof is at 62.86 m on the local elevation grid.",
+          "doors": "A narrow metal gate at far left and two white paneled garage doors separated by a solid pier.",
+          "windows": "Horizontal siding around four large dark-trimmed windows with lower divisions and vertical blinds.",
+          "access": "Separate paved strips lead to the gate and the two garage doors, with planters clear of the paths. Walked from Powhattan Avenue to the entrance at (-958.18, 5533.3) and garages at (-956.05, 5533.78) and (-952.79, 5534.52). Each approach stopped at the wall and cleared 5.250 m or more on return."
+        }
+      }
+    },
+    {
+      "id": "0143375",
+      "segment": "10722000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "09a20950d071ec3b92a5923426f107a37f3130cd1e5cd56d1db0b0a07196bbf6",
+      "date": "2016-10-04",
+      "photo": "89caf2ba2c52c200e570e456e71196ec8b2804a08055118f085e8e2fd3a6d5c0",
+      "model": "deddc9cc3bf1cb061b7f4e1f6f19f421c60fd40104573a29e6d6c20c6747bb31",
+      "yaw": -1.354,
+      "note": "A stretched photograph repeated the green window groups and distorted both garage openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "6b193cb986d0deb0a03c6e7339b1ea2e91a727478162ed26b6346de22d3551f6",
+        "note": "The paired upper windows, green siding, pale left grille and flowering vine match the adjoining views. Parked cars and a hedge hide the lower approaches to the two garages and gate. Keep the ground-floor check open. Walked from Powhattan Avenue to the entrance at (-950.29, 5535.08) and garages at (-947.84, 5535.61) and (-944.17, 5536.41). Each approach stopped at the wall and cleared 5.251 m or more on return.",
+        "registration": {
+          "source": "09a20950d071ec3b92a5923426f107a37f3130cd1e5cd56d1db0b0a07196bbf6",
+          "x": -949.32,
+          "z": 5546.72,
+          "yaw": -1.354,
+          "photoYaw": -1.693078909945856,
+          "recordedX": -947.58,
+          "recordedZ": 5543.16
+        }
+      }
+    },
+    {
+      "id": "0146451",
+      "segment": "10722000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "b9aace95c2d175826a3f2af0e3f54db06e6a77630976438053acbaf4cad3fffa",
+      "date": "2016-10-04",
+      "photo": "d60c79bceb3e256d057a8671647d814f5ece56853d464847946e16fa0a53b7c4",
+      "model": "fabd4c6895badd766da57a260c7779b99e9f7eecc8b757c6e56d2852467fca87",
+      "yaw": -1.354,
+      "note": "A pink front with a central green door and one garage displaced the light gray house with two drives.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "b023152de9196fa62d1841fcf6c0c12535c8e8d9cddb84946f79064122596799",
+        "note": "The angle toward the red shingle house shows the straight eave. The view from beside the blue house confirms the left gate and both separate garage openings.",
+        "registration": {
+          "source": "b9aace95c2d175826a3f2af0e3f54db06e6a77630976438053acbaf4cad3fffa",
+          "x": -940.58,
+          "z": 5548.19,
+          "yaw": -1.354,
+          "photoYaw": -1.5646143905601433,
+          "recordedX": -940.82,
+          "recordedZ": 5543.94
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "b023152de9196fa62d1841fcf6c0c12535c8e8d9cddb84946f79064122596799",
+          "use": "Residential DAGid_27044_20261208. The central Powhattan home has two private garage doors beneath its living spaces.",
+          "roof": "A flat roof steps slightly above the green neighbor. Two floors project over the garage level. The modeled roof is at 63.00 m on the local elevation grid.",
+          "doors": "A slim dark grille at the left and two solid white paneled garages divided by a wide pier.",
+          "windows": "Light gray horizontal siding with two pairs of broad pale-framed windows, each with three lower lights.",
+          "access": "The sidewalk continues across two clear sloping driveways. The left gate has its own approach alongside them. Walked from Powhattan Avenue to the entrance at (-941.24, 5536.9) and garages at (-939.11, 5537.38) and (-935.66, 5538.16). Each approach stopped at the wall and cleared 5.250 m or more on return."
+        }
+      }
+    },
+    {
+      "id": "0135451",
+      "segment": "10722000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "d85f342d86149d53c059cacb7256fe0969fd31f453fcdd32e8e9cb28d4a019c7",
+      "date": "2023-10-10",
+      "photo": "d1262357e74eae58552fb4451bc70f9911e83077709b69d1a7058a0480f366ef",
+      "model": "8dc343c152ff26945264231851681cd80b9e48c8e054ec0d83586d2f5dfd0b18",
+      "yaw": -2.2244695747770438,
+      "note": "A cropped photographic wall ended above a solid plinth and eliminated the ground-level openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "79229d9adb1dd77bb8d0f88cb04f87465f9b177db5c37b7b3cfb2c288e08708f",
+        "note": "The 2016 frontal image resolves the gate and both drives behind the parked car in the 2023 view. The later image shows dark window trim and a pale base in place of the earlier stone facing.",
+        "registration": {
+          "source": "d85f342d86149d53c059cacb7256fe0969fd31f453fcdd32e8e9cb28d4a019c7",
+          "x": -916.36,
+          "z": 5557.04,
+          "yaw": -2.2244695747770438,
+          "zoom": 1.8,
+          "recordedX": -916.36,
+          "recordedZ": 5557.04
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "79229d9adb1dd77bb8d0f88cb04f87465f9b177db5c37b7b3cfb2c288e08708f",
+          "use": "Residential DAGid_27043_20261208. The residence immediately beside the shingle house has its own entrance and two separate garages.",
+          "roof": "A slim flat cap above two projecting floors and a taller exposed garage wall on the downhill side. The modeled roof is at 63.12 m on the local elevation grid.",
+          "doors": "A narrow left entrance with two white panel garage doors to its right. The grille pattern is simplified.",
+          "windows": "Pale horizontal siding and four large black-trimmed windows with divided lower sections.",
+          "access": "The clear 2016 view shows the separate driveway aprons and the short path beside the left planter. Walked from Powhattan Avenue to the entrance at (-933.22, 5538.72) and garages at (-931.01, 5539.22) and (-927.7, 5539.98). Each approach stopped at the wall and cleared 5.252 m or more on return."
+        }
+      }
+    },
+    {
+      "id": "0143678",
+      "segment": "3062000",
+      "angle": 4,
+      "baseline": "1413ba62dc2a32fd25a466b51da1391a984c9fb9",
+      "source": "d85f342d86149d53c059cacb7256fe0969fd31f453fcdd32e8e9cb28d4a019c7",
+      "date": "2023-10-10",
+      "photo": "e9b1f93b717afa43df08ef592f7e66370db99ec56c9078b918f371f13905d42d",
+      "model": "8092ad94115546744aa1e53b02ba36a2de61689386846489dc202d0806d3b0b4",
+      "yaw": -1.8664059716286234,
+      "note": "A tan building with small sashes continued around the end where the red shingles and blue garages belong.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bernal-powhattan",
+        "model": "230c2ec8ec8a430913792b9b07559e98465968371292fa35e3117fce6afe4f1b",
+        "note": "The view from the junction shows the exposed gray side. A closer October 2016 view resolves a blue entrance to the left of the garages under the flowering vine.",
+        "registration": {
+          "source": "d85f342d86149d53c059cacb7256fe0969fd31f453fcdd32e8e9cb28d4a019c7",
+          "x": -917.01,
+          "z": 5556.28,
+          "yaw": -1.8664059716286234,
+          "recordedX": -916.36,
+          "recordedZ": 5557.04
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "230c2ec8ec8a430913792b9b07559e98465968371292fa35e3117fce6afe4f1b",
+          "use": "Residential DAGid_27042_20261208. The Bradford end home has its door and two private garages facing Powhattan Avenue.",
+          "roof": "Three visible levels with a dark red projecting roof edge that rises slightly above the neighboring fascia. The modeled roof is at 63.23 m on the local elevation grid.",
+          "doors": "Dark blue door to the left of two blue garages with high lights. A vine frames the openings.",
+          "windows": "Four broad pale-trimmed windows in a red shingled projection above a gray base and a gray horizontal siding return.",
+          "access": "Two parallel drives slope from the sidewalk to the garages. The path to the door runs left of the vine. Walked from Powhattan Avenue to the entrance at (-925.13, 5540.56) and garages at (-922.68, 5541.09) and (-918.99, 5541.89). Each approach stopped at the wall and cleared 5.249 m or more on return."
+        }
+      }
     }
   ]
 }
