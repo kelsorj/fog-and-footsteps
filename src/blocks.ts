@@ -18,6 +18,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750119012000',
+    image: 'yellowcleaners',
+    title: 'Pine cleaners',
+    note: 'Two angled yellow bays project over a narrow shop with separate doors to either side.',
+    id: '0047445',
+    shot: '216018323672264',
+  },
+  {
+    code: '060750119012000',
+    image: 'glasspine',
+    title: 'Glass bays',
+    note: 'Two glass stacks replace the brick towers. The barred vehicle entrance sits to the right of the lobby.',
+    id: '0022791',
+    shot: '24050113004651577',
+  },
+  {
     code: '060750119021003',
     image: 'huntington',
     title: 'Huntington Hotel',

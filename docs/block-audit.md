@@ -44,6 +44,13 @@ For each linked node, record the result of the visual corner and crossing review
 | California near Mason | 1,111 | 2 | 20 of 23 buildings passed. Rechecking the garage adds no new credit. |
 | Apartments west of Crocker Garage | 1,112 | 1 | 21 of 23 passed. The large Taylor corner and gated Mason house remain open. |
 | Huntington Hotel and Nob Hill Place | 1,113 | 1 | 22 of 23 passed. The side entrance behind the gate is still obscured. |
+| Pine west of Taylor | 1,115 | 2 | Walked Pine past the cleaners and glass bays both ways and approached both entrances. |
+
+## Pine west of Taylor
+
+On [Pine west of Taylor](http://127.0.0.1:5175/blocks.html#060750119012000), the yellow cleaners (0047445) and the metal and glass building (0022791) were given separate shop and garage fronts. Pine views in 2021 and 2025 and the 2023 roof measurements establish the bay shapes and roof levels. The blue panels use fixed tints. Only the legible business type appears on the sign.
+
+Pine cleaners ([before](../public/audit/changes/yellowcleaners-before.png), [after](../public/audit/changes/yellowcleaners-after.png)) · Glass bays ([before](../public/audit/changes/glasspine-before.png), [after](../public/audit/changes/glasspine-after.png))
 
 ## California Street
 
