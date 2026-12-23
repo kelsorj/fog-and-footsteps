@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750119012000',
+    image: 'gramercy',
+    title: 'Gramercy Towers',
+    note: 'Lanterns and open gates lead across the patterned drive to the recessed lobby. The Pine garage roof sits far below the apartments.',
+    id: '0001003',
+    shot: '451673057038274',
+  },
+  {
+    code: '060750119012000',
+    image: 'masonic',
+    title: 'The Masonic',
+    note: 'Two rows of columns frame the glass entrance. Five clear routes lead up the stairs. The relief and terrace trees are simplified.',
+    id: '0000391',
+    shot: '256488829646984',
+  },
+  {
+    code: '060750119012000',
     image: 'pinewhite',
     title: 'White apartments',
     note: 'The recessed double doors sit to the left of the garage under twin white bays.',

@@ -203,6 +203,8 @@ export function streets(b: Batch, world: Walker) {
   }
   for (const s of [-1, 1]) {
     for (const x of [-368, -332, -271, -241, -203, -166, -125, -94, -62, -32, 20, 56]) {
+      // The south curb here fronts the Masonic stair and public garage.
+      if (s > 0 && (x === -368 || x === -332)) continue
       const z = s * (x > 0 && s < 0 ? 9.55 : 10.1)
       lamp(b, x, z, b.at(x, z) + 0.15, -s)
       world.box(x, b.at(x, z) + 3, z, 0.23, 6, 0.23)

@@ -14,7 +14,7 @@ async function district(t) {
           if (id.endsWith('/src/materials.ts'))
             return `export { cell } from './geometry'
           export const sign = (label) => {
-            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET', 'THE HUNTINGTON HOTEL', '1075', 'H', 'CLEANERS', 'One Thousand Pine'].includes(label))
+            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET', 'THE HUNTINGTON HOTEL', '1075', 'H', 'CLEANERS', 'One Thousand Pine', 'Gramercy Towers', 'P', 'EXIT', 'PARKING'].includes(label))
               throw Error('Unexpected shop sign ' + label)
             return [0,0,1,1]
           }`
@@ -365,5 +365,43 @@ test('Pine at Jones uses the full street rings and drops projecting detail in th
     assert.equal(pineJones(b, { ...lot, p: lot.p.slice(1) }, true), undefined)
     for (const s of b.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
     for (const s of b.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+  }
+})
+
+test('The Masonic and Gramercy separate their public entrances, roof levels and garages', async (t) => {
+  const { architecture, measuredRoof, Batch, ground } = await district(t)
+  const lots = ['0-0', '0-1'].flatMap((name) =>
+    JSON.parse(readFileSync('public/city/block-' + name + '.json')).buildings
+  )
+  for (const id of ['0000391', '0001003']) {
+    const lot = lots.find((row) => row.id === id)
+    const original = structuredClone(lot)
+    const batch = new Batch(ground, {})
+    const boxes = []
+    architecture(batch, [lot], { wall() {}, box: (...args) => boxes.push(args) })
+    assert.deepEqual(lot, original)
+    assert.ok(batch.surfaces.has('label'))
+    assert.ok(batch.instances.size + batch.surfaces.size <= 12)
+    for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite) && s.uv.every(Number.isFinite))
+    for (const s of batch.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+    if (id === '0000391') {
+      assert.equal(measuredRoof(lot, -369, 44), 117.67)
+      assert.equal(measuredRoof(lot, -327, 44), 112.72)
+      assert.equal(measuredRoof(lot, -327, 22), 107.86)
+      const stairs = boxes.filter(([, , , width]) => width === 21.9)
+      assert.equal(stairs.length, 13)
+      for (const [i, [, y, z]] of stairs.entries()) {
+        if (!i) continue
+        const rise = y - stairs[i - 1][1]
+        assert.ok(rise > 0 && rise < 0.24 && z > stairs[i - 1][2])
+      }
+      assert.ok(boxes.every(([, , z, , , depth]) => z - depth / 2 > 9.9))
+    } else {
+      assert.equal(measuredRoof(lot, -398, 85), 95.73)
+      assert.equal(measuredRoof(lot, -398, 26), lot.base)
+      assert.equal(measuredRoof(lot, -418, 46), 147.46)
+      assert.ok(batch.surfaces.has('clubFence'))
+      assert.ok(boxes.every(([x, , , w]) => Math.abs(x + 398) > w / 2))
+    }
   }
 })

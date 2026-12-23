@@ -1,3 +1,4 @@
+import { nobHillSite } from './nobHillSites'
 import { pineWest } from './pineWest'
 import { huntington } from './huntington'
 import { apartmentRoof, californiaFront, californiaRoof } from './californiaFronts'
@@ -107,7 +108,7 @@ export function architecture(
     const r = random(Number(id))
     const fair = !!physics && id === '0000210'
     if (physics && (
-      taylorFronts(b, physics, item) || pineRow(b, physics, item) || pineWest(b, physics, item) ||
+      nobHillSite(b, physics, item) || taylorFronts(b, physics, item) || pineRow(b, physics, item) || pineWest(b, physics, item) ||
       masonRow(b, physics, item) || hillBuilding(b, physics, item)
     )) continue
     if (physics && id === '0001136' && p.length === 34 && p[0][0] === -180.38) {
