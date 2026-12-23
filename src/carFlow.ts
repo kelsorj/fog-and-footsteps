@@ -5,7 +5,9 @@ import type { ApproachRoad } from './westApproach'
 // centreline in the direction of traffic, parking stations in decimetres.
 type Point = [number, number]
 type Counts = [am: number, pm: number, mph: number, source: 0 | 1 | 2] // class, corridor or exact block
-export type StreetRow = [number, number, number, Point[], number[], Counts]
+// Divided approaches have separate lane centers but share routing nodes.
+type Ends = { nodes?: [Point, Point]; stop?: [number, number] }
+export type StreetRow = [number, number, number, Point[], number[], Counts, Ends?]
 export type Location = { x: number; z: number; dx: number; dz: number }
 export type Auto = Location & {
   id: number
@@ -18,10 +20,11 @@ type Lane = {
   road: Road
   reverse: boolean
   exit: Junction
+  stop: number
   dx: number
   dz: number
 }
-type Junction = { out: Lane[]; cross: boolean; phase: number }
+type Junction = { out: Lane[]; cross: boolean; phase: number; radius: number }
 export type Road = {
   id: number
   rank: number
@@ -139,7 +142,8 @@ function exitBlocked(from: Lane, lane: Lane, queued: Set<Lane>, obstacles: Obsta
     const x = o.x - approach.x,
       z = o.z - approach.z
     const ahead = x * approach.dx + z * approach.dz
-    if (ahead > -14 && ahead < 4 && Math.abs(x * approach.dz - z * approach.dx) < clearance) return true
+    if (ahead > -from.stop && ahead < 4 && Math.abs(x * approach.dz - z * approach.dx) < clearance)
+      return true
   }
   return false
 }
@@ -162,12 +166,16 @@ function route(lane: Lane, id: number, avoid?: (lane: Lane) => boolean) {
   return next
 }
 
+function turnRadius(lane: Lane, next: Lane) {
+  return Math.min(lane.exit.radius, lane.road.length * 0.4, next.road.length * 0.4)
+}
+
 // Blend the approach and departure lane tangents through the intersection.
 // Continue past the node on the same curve, so turning never teleports a car.
 function position(driver: Driver) {
   const { lane, next, distance } = driver
   const left = lane.road.length - distance
-  const radius = next ? Math.min(7, lane.road.length * 0.4, next.road.length * 0.4) : 0
+  const radius = next ? turnRadius(lane, next) : 0
   if (!next || left >= radius) {
     Object.assign(driver, along(lane, distance))
     return
@@ -176,14 +184,25 @@ function position(driver: Driver) {
     b = along(next, radius)
   const t = Math.min(1, (radius - left) / (2 * radius)),
     u = 1 - t
-  const q = radius * 0.9
-  const xx = b.x - a.x - q * (a.dx + b.dx),
-    zz = b.z - a.z - q * (a.dz + b.dz)
-  const dx = q * (u * u * a.dx + t * t * b.dx) + 2 * u * t * xx,
-    dz = q * (u * u * a.dz + t * t * b.dz) + 2 * u * t * zz
+  // A right turn between offset lanes can be much tighter than a left.
+  // Bound both handles by the intersection of the two tangents so the
+  // curve cannot overshoot the receiving lane and double back.
+  let qa = radius * 0.9,
+    qb = qa
+  const cross = a.dx * b.dz - a.dz * b.dx
+  const x = b.x - a.x,
+    z = b.z - a.z
+  if (Math.abs(cross) > 0.7) {
+    qa = Math.max(0.1, Math.min(qa, (0.65 * (x * b.dz - z * b.dx)) / cross))
+    qb = Math.max(0.1, Math.min(qb, (0.65 * (z * a.dx - x * a.dz)) / cross))
+  }
+  const xx = x - qa * a.dx - qb * b.dx,
+    zz = z - qa * a.dz - qb * b.dz
+  const dx = u * u * qa * a.dx + t * t * qb * b.dx + 2 * u * t * xx,
+    dz = u * u * qa * a.dz + t * t * qb * b.dz + 2 * u * t * zz
   const norm = Math.hypot(dx, dz) || 1
-  driver.x = a.x + (b.x - a.x) * t * t * (3 - 2 * t) + 3 * u * t * q * (u * a.dx - t * b.dx)
-  driver.z = a.z + (b.z - a.z) * t * t * (3 - 2 * t) + 3 * u * t * q * (u * a.dz - t * b.dz)
+  driver.x = a.x + x * t * t * (3 - 2 * t) + 3 * u * t * (u * qa * a.dx - t * qb * b.dx)
+  driver.z = a.z + z * t * t * (3 - 2 * t) + 3 * u * t * (u * qa * a.dz - t * qb * b.dz)
   driver.dx = dx / norm
   driver.dz = dz / norm
 }
@@ -208,12 +227,14 @@ export class CarFlow {
   private pmWeight = 0
   constructor(rows: StreetRow[]) {
     const nodes = new Map<string, Junction>()
-    const junction = ([x, z]: Point) => {
+    const junction = ([x, z]: Point, [u, v]: Point) => {
       const key = x + ',' + z
-      if (!nodes.has(key)) nodes.set(key, { out: [], cross: false, phase: signalPhase(x, z) })
-      return nodes.get(key)!
+      if (!nodes.has(key)) nodes.set(key, { out: [], cross: false, phase: signalPhase(x, z), radius: 7 })
+      const node = nodes.get(key)!
+      node.radius = Math.max(node.radius, Math.min(13, 6 + Math.hypot(u - x, v - z)))
+      return node
     }
-    for (const [id, rank, w, path, spaces, [am, pm, mph, source]] of rows) {
+    for (const [id, rank, w, path, spaces, [am, pm, mph, source], ends] of rows) {
       const distances = [0]
       for (let i = 1; i < path.length; i++)
         distances.push(
@@ -242,11 +263,12 @@ export class CarFlow {
         pm: Math.max(floor, pm),
       }
       this.roads.set(id, road)
-      const start = junction(path[0]),
-        end = junction(path.at(-1)!)
+      const start = junction(ends?.nodes?.[0] ?? path[0], path[0]),
+        end = junction(ends?.nodes?.[1] ?? path.at(-1)!, path.at(-1)!)
       for (const reverse of w < 0 ? [false] : [false, true]) {
         const { dx, dz } = sample(road, reverse ? length : 0, 0, reverse)
-        const lane = { road, reverse, exit: reverse ? start : end, dx, dz }
+        const stop = Math.max(14, Math.min(length * 0.45, ends?.stop?.[reverse ? 0 : 1] ?? 14))
+        const lane = { road, reverse, exit: reverse ? start : end, stop, dx, dz }
         road.lanes.push(lane)
         const from = reverse ? end : start
         from.out.push(lane)
@@ -364,7 +386,7 @@ export class CarFlow {
       const count = Math.floor(target + noise(seed))
       for (let i = 0; i < count; i++) {
         const id = Math.imul(seed, 379) + i
-        const margin = Math.min(14, r.length * 0.4)
+        const margin = Math.min(lane.stop, r.length * 0.45)
         const distance = margin + ((r.length - 2 * margin) * (i + 0.19 + 0.62 * noise(id))) / count
         const p = along(lane, distance)
         const d = sq(x - p.x) + sq(z - p.z)
@@ -427,7 +449,7 @@ export class CarFlow {
       // Allow one car length plus the width of the crossing. A fixed
       // buffer can starve side streets on short one-way blocks.
       const clearance = 8 + car.lane.road.width / 2
-      if (car.speed < 1 && car.distance < Math.min(clearance, car.lane.road.length - 14))
+      if (car.speed < 1 && car.distance < Math.min(clearance, car.lane.road.length - car.lane.stop))
         blocked.add(car.lane)
       const key = cell(car.x, car.z, 24)
       if (!buckets.has(key)) buckets.set(key, [])
@@ -441,17 +463,17 @@ export class CarFlow {
       let free = r.speed * r.factor * car.cruise * (wet ? 0.8 : 1)
       const remaining = r.length - car.distance
       let gap = Infinity
-      const approaching = lane.exit.cross && remaining >= 14 - 1e-6 && remaining < 42
+      const approaching = lane.exit.cross && remaining >= lane.stop - 1e-6 && remaining < lane.stop + 28
       if (approaching) {
         if (this.signal(lane.exit.phase, Math.abs(car.dx) > Math.abs(car.dz)) !== 'green')
-          gap = remaining - 14
+          gap = remaining - lane.stop
         else if (car.next && exitBlocked(lane, car.next, blocked, obstacles)) {
           // Let a brief stop clear. If it persists, take an open turn
           // before entering the intersection, never through a closure.
           const alternative =
             car.waiting > 3 && route(lane, car.id, (option) => exitBlocked(lane, option, blocked, obstacles))
           if (alternative) car.next = alternative
-          else gap = remaining - 14
+          else gap = remaining - lane.stop
         }
       }
       const { next } = car
@@ -489,7 +511,7 @@ export class CarFlow {
       )
       car.waiting = car.speed < 0.5 ? car.waiting + dt : 0
       car.distance += car.speed * dt
-      if (car.distance >= r.length + (next ? Math.min(7, r.length * 0.4, next.road.length * 0.4) : 0)) {
+      if (car.distance >= r.length + (next ? turnRadius(lane, next) : 0)) {
         if (!next) continue
         car.distance -= r.length
         car.lane = next

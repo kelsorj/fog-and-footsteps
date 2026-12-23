@@ -15,6 +15,7 @@ from curb_survey import (
     single_fit,
     split_fit,
 )
+from junctions import junctions, reserve_walks
 
 
 def line(y, start=-10, end=110):
@@ -26,6 +27,33 @@ def street(y):
 
 
 class CurbSurveyTest(unittest.TestCase):
+    def test_only_opposed_parallel_lanes_at_a_junction_are_extended(self):
+        empty = sh.STRtree([])
+        left = ("Main", 8, ((0, 0), (12, -5), (85, -5)))
+        right = ("Main", 8, ((78, 5), (11, 5), (0, 0)))
+        side = ("Cross", 9, ((0, -60), (0, 0)))
+        curbs = Curbs([(sh.LineString([(14, -1), (14, 1)]), "ISLANDS")])
+        rows = junctions([left, right, side], curbs, empty, empty)
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0][3:5], [[0, -5], None])
+        self.assertEqual(rows[1][3:5], [None, [0, 5]])
+        ((width, cap),) = rows[0][-1]
+        self.assertAlmostEqual(max(x for x, _ in cap) + width / 2, 14)
+        self.assertEqual(junctions([left, right], curbs, empty, empty), [])
+        fork = ("Main", 8, ((0, 0), (11, 5), (50, 28)))
+        self.assertEqual(junctions([left, fork, side], curbs, empty, empty), [])
+        wall = sh.STRtree([sh.box(3, 8, 5, 12)])
+        self.assertEqual(junctions([left, right, side], curbs, wall, empty), [])
+
+    def test_walk_clearance_is_reserved_for_the_whole_lane(self):
+        runs = [[18, street(y)[0], 8, [(10, y), (90, y)]] for y in [5, -5]]
+        reserve_walks([["Main", "island", *runs]], sh.STRtree([sh.box(5, 9.3, 6, 12)]))
+        width, mid = runs[0][2:]
+        for _, y in mid:
+            self.assertGreaterEqual(9.3 - (y + width / 2), 1.5)
+            self.assertAlmostEqual(y - width / 2, 1, delta=0.01)
+        self.assertEqual(runs[1][2], 8)
+
     def test_asymmetric_median(self):
         curbs = Curbs(
             [

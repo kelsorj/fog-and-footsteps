@@ -7,16 +7,27 @@ export function gutters(
   g: CanvasRenderingContext2D,
   { gutter, positions }: NonNullable<ReturnType<typeof curbMesh>>,
 ) {
-  g.beginPath()
-  for (let i = 0; i < gutter.length; i += 2) {
-    const a = gutter[i] * 3,
-      b = gutter[i + 1] * 3
-    g.moveTo(positions[a], positions[a + 2])
-    g.lineTo(positions[b], positions[b + 2])
+  function path(inset: number) {
+    g.beginPath()
+    for (let i = 0; i < gutter.length; i += 2) {
+      const a = gutter[i] * 3,
+        b = gutter[i + 1] * 3
+      const dx = positions[b] - positions[a],
+        dz = positions[b + 2] - positions[a + 2]
+      const scale = inset && inset / (Math.sqrt(dx * dx + dz * dz) || 1)
+      g.moveTo(positions[a] - scale * dz, positions[a + 2] + scale * dx)
+      g.lineTo(positions[b] - scale * dz, positions[b + 2] + scale * dx)
+    }
   }
-  g.lineWidth = 2.15
+  // The curb mesh winds each edge with (-dz, dx) facing the roadway.
+  // Cover the gap inside rounded, skewed corners without spreading the
+  // asphalt farther onto the ramps. Keep both gutter strokes on the lip.
+  const inset = 0.65
+  path(inset)
+  g.lineWidth = 2.15 + 2 * inset
   g.strokeStyle = '#46474b'
   g.stroke()
+  path(0)
   g.lineWidth = 0.76
   g.strokeStyle = '#777571'
   g.stroke()

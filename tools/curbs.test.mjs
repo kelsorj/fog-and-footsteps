@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import { curbMesh } from '../src/curbs.ts'
+import { gutters } from '../src/curbSurface.ts'
 
 const grade = (x, z) => x * 0.04 + z * 0.1
 const main = [
@@ -38,6 +39,23 @@ test('the curb has a vertical face on both sides and tapers back to the hill', (
     [108, 0.036],
     [109, 0],
   ])
+})
+
+test('the asphalt under the gutter extends into the roadway on both sides, leaving the walks clear', () => {
+  const mesh = curbMesh(0, 0, [main], undefined, clear, grade)
+  let edges
+  const strokes = []
+  const canvas = {
+    beginPath() { edges = new Set() },
+    moveTo(x, z) { edges.add(z) },
+    lineTo(x, z) { edges.add(z) },
+    stroke() { strokes.push([...edges].sort((a, b) => a - b)) },
+  }
+  gutters(canvas, mesh)
+  const [[north, south], lip, rim] = strokes
+  assert.ok(north > 95 && south < 105)
+  assert.deepEqual(lip, [95, 105])
+  assert.deepEqual(rim, lip)
 })
 
 test('a marked crossing reaches road level on both curbs and rises back onto the sidewalk', () => {

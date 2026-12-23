@@ -33,8 +33,9 @@ test('Waterfront carriageways stay separate through Chestnut and Lombard on both
 })
 
 test('Mapped crossings persist at tile seams and contain no zero-length spans', () => {
-  assert.ok(data.marks.length > 10000)
-  for (const mark of data.marks) {
+  assert.equal(map.marks.length, data.marks.length)
+  assert.ok(map.marks.length > 10000)
+  for (const mark of map.marks) {
     const [x, z, u, v] = mark
     assert.ok(Math.hypot(u - x, v - z) > 2)
     for (const [a, b] of [
@@ -343,7 +344,7 @@ test('Waterfront additions have one footprint per part and retire both solid roo
 test('Paint clears shared curb ramps citywide without moving or turning any mapped route', () => {
   const bands = new Map()
   const cells = new Set()
-  for (const mark of data.marks) {
+  for (const mark of map.marks) {
     const [x, z, u, v, style] = mark
     const length = Math.hypot(u - x, v - z)
     const dx = (u - x) / length,

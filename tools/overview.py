@@ -5,6 +5,7 @@ All inputs are local game geometry. Does not read the imagery cache or credentia
 import json
 from pathlib import Path
 
+import junctions
 import numpy as np
 import pier70
 import rasterio as rio
@@ -41,6 +42,11 @@ def bake(land_only=False):
             )
     for name, width, path, span, fitted, _ in json.loads(Path("src/curbFits.json").read_bytes()):
         measured[name, width, tuple(map(tuple, path))] = span, tuple(map(tuple, fitted or path))
+    junction_fits = {}
+    for key, path, openings in junctions.surfaces(json.loads(junctions.OUTPUT.read_bytes())):
+        junction_fits[key] = path
+        for span, opening in openings:
+            roads[tuple(map(tuple, opening))] = span
     for key in keys:
         b = json.loads((WORLD / (key + ".json")).read_text())
         counts.append(len(b["b"]))
@@ -51,6 +57,7 @@ def bake(land_only=False):
                 continue
             path = tuple(map(tuple, line))
             width, path = measured.get((name, width, path), (width, path))
+            path = junction_fits.get((name, width, path), path)
             roads[path] = max(width, roads.get(path, 0))
         trees.extend(b["t"])
     spaces = json.loads((WORLD / "open-spaces.json").read_text())
@@ -59,6 +66,8 @@ def bake(land_only=False):
     vacant_university = {"0142068": -1559.61, "0150774": -1563.73}
     vacant = {b["id"] for b in buildings if len(b["p"]) == 4 and vacant_university.get(b["id"]) == b["p"][0][0]}
     if detail:
+        crossings = {tuple(old): new for old, new, _ in json.loads(junctions.CROSSINGS.read_bytes())}
+        detail["marks"] = [crossings.get(tuple(m), m) for m in detail["marks"]]
         for _, width, line, _ in detail["roads"]:
             path = tuple(map(tuple, line))
             roads[path] = max(width, roads.get(path, 0))

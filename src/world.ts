@@ -92,6 +92,7 @@ import { Islands, type IslandData } from './islands'
 import {
   StreetDetail,
   streetGround,
+  crossingEdge,
   laneLines,
   parkPresidioLines,
   paintCrossings,
@@ -649,7 +650,8 @@ function groundTexture(
         b = p[p.length - 1]
       if (Math.hypot(a[0] - b[0], a[1] - b[1]) < 34) continue
       const inset = (a: Point, b: Point): Point => {
-        const f = Math.min(0.9, 13 / Math.hypot(b[0] - a[0], b[1] - a[1]))
+        const clearance = Math.max(13, crossingEdge(a, b, block.details?.marks) + 0.45)
+        const f = Math.min(p.length === 2 ? 0.49 : 0.9, clearance / Math.hypot(b[0] - a[0], b[1] - a[1]))
         return [a[0] + f * (b[0] - a[0]), a[1] + f * (b[1] - a[1])]
       }
       g.lineWidth = 0.18

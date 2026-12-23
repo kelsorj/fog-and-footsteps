@@ -7,7 +7,7 @@ from collections import defaultdict
 from pathlib import Path
 from statistics import median
 
-from geo import local
+from geo import geometry, local
 from sources import download
 
 data = Path(".cache/mobility")
@@ -94,6 +94,9 @@ for r in roads:
             direction[cnn],
             supply.get(cnn, 0),
             [am, pm, mph or classes[rank][2], source],
+            # Same endpoints, different CNNs. Match the actual bends as
+            # simplified by world.py when the endpoint key is ambiguous.
+            [[round(x, 2), round(z, 2)] for x, z in geometry(r["line"]).simplify(0.55).coords],
         ]
     )
 subprocess.run(

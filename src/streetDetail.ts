@@ -1,5 +1,7 @@
 import surveyed from './carriageways.json' with { type: 'json' }
 import curbFits from './curbFits.json' with { type: 'json' }
+import junctions from './junctions.json' with { type: 'json' }
+import junctionCrossings from './junctionCrossings.json' with { type: 'json' }
 import type { Point } from './geometry'
 import type { Atlas } from './traffic/service'
 import type { ApproachRoad } from './westApproach'
@@ -23,8 +25,50 @@ type CurbFit = [string, number, Point[], number, Point[] | null, number]
 for (const [name, width, path, span, fitted] of curbFits as CurbFit[]) {
   measured.set([name, width, ...path].join(), fitted ? [name, span, fitted, 1] : [name, span, path])
 }
+
+// Match the fitted route, including the bends. The two lane ends are
+// physically separate even when the traffic graph uses one shared node.
+type JunctionFit = [string, number, Point[], Point | null, Point | null, [number, Point[]][]]
+const pavement = new Map<string, Street[]>()
+for (const [name, width, path, start, end, openings] of junctions as JunctionFit[]) {
+  const line = path.slice()
+  if (start) line[0] = start
+  if (end) line[line.length - 1] = end
+  pavement.set([name, width, ...path].join(), [
+    [name, width, line, 1],
+    ...openings.map(([w, p]): Street => [name, w, p, 1]),
+  ])
+}
+
+export function dividedPavement([name, width, path]: Street) {
+  return path.length >= 3 ? pavement.get([name, width, ...path].join()) : undefined
+}
+
 type Walkway = [string, number, Point[], 'steps' | 'footway' | 'pedestrian' | 'cycleway' | 'path']
 type Mark = [number, number, number, number, number]
+type CrossingFit = [Mark, Mark, [number, number] | null]
+const crossingFits = new Map((junctionCrossings as CrossingFit[]).map((fit) => [fit[0].join(), fit]))
+
+// Distance along an approach to the outer edge of its crossing. Do not
+// mistake a cross street's parallel markings for a stop line.
+export function crossingEdge([x, z]: Point, [u, v]: Point, marks: Mark[] = []) {
+  const length = Math.hypot(u - x, v - z) || 1
+  const dx = (u - x) / length,
+    dz = (v - z) / length
+  let edge = 0
+  for (const [a, b, c, d] of marks) {
+    const span = (d - b) * dx - (c - a) * dz
+    const width = Math.hypot(c - a, d - b)
+    if (!width || Math.abs(span) < 0.65 * width) continue
+    const t = ((a - x) * dz - (b - z) * dx) / span
+    if (t < 0 || t > 1) continue
+    const distance = (a - x + t * (c - a)) * dx + (b - z + t * (d - b)) * dz
+    if (distance > 0 && distance < Math.min(length, 23)) {
+      edge = Math.max(edge, distance + (1.5 * width) / Math.abs(span))
+    }
+  }
+  return edge
+}
 export type StreetData = {
   retired: number[][]
   insetAliases: Record<string, string>
@@ -123,6 +167,7 @@ function upperPacheco(name: string, path: Point[]) {
 
 export class StreetDetail {
   private cells = new Map<string, Detail>()
+  readonly marks: Mark[] = []
   readonly groundPlans: StreetData['groundPlans']
   private retired: Set<string>
   private replaced(name: string, p: Point[], aliases?: StreetData['insetAliases']) {
@@ -168,8 +213,11 @@ export class StreetDetail {
     for (const r of data.roads) put(r[2], (cell) => cell.roads.push(r))
     // Tile membership and tree clearance still use the full pedestrian route.
     // All tiles sharing a corner must paint the same inset along each axis.
-    for (const [index, m] of data.marks.entries()) {
-      const inset = data.trims?.[index]
+    for (const [index, original] of data.marks.entries()) {
+      const fit = crossingFits.get(original.join())
+      const m = fit ? fit[1] : original
+      const inset = fit ? fit[2] : data.trims?.[index]
+      this.marks.push(m)
       let paint = m
       if (inset) {
         const [x, z, u, v, style] = m
@@ -240,7 +288,16 @@ export class StreetDetail {
       }
     }
   }
-  tile(key: string, original: Street[]) {
+  stopDistance(a: Point, b: Point) {
+    // The 15 m tile padding covers both ends of a 23 m crossing search
+    // when we look up the tile halfway along it, even across a tile seam.
+    const f = Math.min(0.5, 11.5 / Math.hypot(b[0] - a[0], b[1] - a[1]))
+    const x = Math.floor((a[0] + f * (b[0] - a[0])) / 250)
+    const z = Math.floor((a[1] + f * (b[1] - a[1])) / 250)
+    const cell = this.cells.get(x + '_' + z)
+    return Math.max(14, Math.ceil((crossingEdge(a, b, cell?.marks) + 3) * 10) / 10)
+  }
+  routes(key: string, original: Street[]) {
     const details = this.cells.get(key)
     const roads = original.filter(([name, , path]) => !this.replaced(name, path))
     for (const [i, [name, width, path]] of roads.entries()) {
@@ -270,7 +327,11 @@ export class StreetDetail {
       roads.push([name, 5.4, turn.lower])
     }
     if (details) roads.push(...details.roads)
-    return { roads, details }
+    return roads
+  }
+  tile(key: string, original: Street[]) {
+    const roads = this.routes(key, original).flatMap((r) => dividedPavement(r) ?? [r])
+    return { roads, details: this.cells.get(key) }
   }
 }
 

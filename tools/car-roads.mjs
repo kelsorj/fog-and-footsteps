@@ -1,19 +1,33 @@
 // Invoked by car_roads.py. Bake only streets surviving the same replacements
 // as the game. A signed decimetre is distance from the start, right (+) or left (-).
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
-import { StreetDetail } from '../src/streetDetail.ts'
+import { StreetDetail, dividedPavement } from '../src/streetDetail.ts'
+import surveyed from '../src/carriageways.json' with { type: 'json' }
 import { openingTiles } from '../src/curbOpenings.ts'
 import curbFits from '../src/curbFits.json' with { type: 'json' }
 const world = 'public/world/'
 const read = (name) => JSON.parse(readFileSync(world + name))
 const detail = read('street-detail.json')
 const streets = new StreetDetail(detail, {})
-const metadata = new Map(JSON.parse(readFileSync(0)).map(([p, ...row]) => [p.join(), row]))
+const metadata = new Map()
+for (const [p, ...row] of JSON.parse(readFileSync(0))) {
+  const key = p.join()
+  if (!metadata.has(key)) metadata.set(key, [])
+  metadata.get(key).push(row)
+}
+const originals = new Map()
+const narrowed = new Set()
+for (const [, , a, b] of surveyed) {
+  for (const [, path, width, mid] of [a, b]) {
+    const key = [path[0], ...mid, path.at(-1)].join()
+    originals.set(key, path)
+    if (width < 6) narrowed.add(key)
+  }
+}
 // Preserve the survey IDs on split boulevards and keep side streets
 // connected to the same adjusted junction as the through traffic.
 const divided = new Map()
 const moved = new Map()
-const narrowed = new Set()
 for (const [, , original, width, fitted, side] of curbFits) {
   if (width < 6) narrowed.add((fitted ?? original).join())
   if (!side) continue
@@ -34,7 +48,7 @@ function exclude(x, z, along, across) {
 }
 // Actual stripes can be farther from the junction node on an angled
 // approach or wide boulevard. Clear the car length plus half the zebra.
-for (const [x, z, u, v] of detail.marks) {
+for (const [x, z, u, v] of streets.marks) {
   const count = Math.max(1, Math.ceil(Math.hypot(u - x, v - z) / 1.5))
   for (let i = 0; i <= count; i++) exclude(x + ((u - x) * i) / count, z + ((v - z) * i) / count, 4.6, 1.9)
 }
@@ -102,11 +116,13 @@ const roads = new Map()
 for (const file of readdirSync(world)
   .filter((f) => /^-?\d+_-?\d+\.json$/.test(f))
   .sort()) {
-  for (const [name, width, p] of streets.tile(file.slice(0, -5), read(file).r).roads) {
+  for (const route of streets.routes(file.slice(0, -5), read(file).r)) {
+    const [name, width, p] = route
     const key = p.join()
     const split = divided.get(key)
-    const source = split?.original ?? p
-    const row = metadata.get([...source[0], ...source.at(-1)].join())
+    const source = split?.original ?? originals.get(key) ?? p
+    const matches = metadata.get([...source[0], ...source.at(-1)].join())
+    const row = matches?.length === 1 ? matches[0] : matches?.find((m) => m[5].join() === source.join())
     if (!row || !name) continue
     const [id, rank, direction, capacity, profile] = row
     // Keep mapped one-way connections like Brosnan after correcting their
@@ -122,15 +138,38 @@ for (const file of readdirSync(world)
       (name === 'Lombard' && x > -700 && x < 0 && z < 0)
     )
       continue
-    const path = [...p]
+    const pavement = dividedPavement(route)
+    const path = [...(pavement?.[0][2] ?? p)]
+    const nodes = [p[0], p.at(-1)]
     if (!split) {
-      for (const i of [0, path.length - 1]) path[i] = moved.get(path[i].join()) ?? path[i]
+      for (const [j, i] of [0, path.length - 1].entries()) {
+        nodes[j] = moved.get(nodes[j].join()) ?? nodes[j]
+        if (path[i].join() === p[i].join()) path[i] = nodes[j]
+      }
     }
-    if (direction === 'T') path.reverse()
+    if (direction === 'T') {
+      path.reverse()
+      nodes.reverse()
+    }
     const core = name === 'California' && Math.abs(z) < 10 && x > -390 && x < 150
-    const outer = split ? split.side * (direction === 'T' ? -1 : 1) : 0
+    let outer = split ? split.side * (direction === 'T' ? -1 : 1) : 0
+    if (pavement && !outer) {
+      const start = path[0].join() !== nodes[0].join()
+      const [a, b] = start ? path : path.slice(-2)
+      const [x, z] = start ? nodes[0] : nodes[1]
+      outer = Math.sign((b[0] - a[0]) * (a[1] - z) - (b[1] - a[1]) * (a[0] - x))
+    }
     const spaces = parking(path, width, core ? 0 : capacity, id, outer)
-    roads.set(id, [id, rank, direction === 'B' ? width : -width, path, spaces, profile])
+    const entry = [id, rank, direction === 'B' ? width : -width, path, spaces, profile]
+    const start = streets.stopDistance(path[0], path[1])
+    const end = streets.stopDistance(path.at(-1), path.at(-2))
+    if (pavement || start > 14 || end > 14) {
+      entry.push({
+        nodes: pavement ? nodes : undefined,
+        stop: start > 14 || end > 14 ? [start, end] : undefined,
+      })
+    }
+    roads.set(id, entry)
   }
 }
 const rows = [...roads.values()]

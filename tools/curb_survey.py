@@ -4,6 +4,7 @@ import json
 from collections import defaultdict
 from pathlib import Path
 
+import junctions
 import numpy as np
 import shapely as sh
 from street_rules import replaced, retired_segments
@@ -414,11 +415,13 @@ def main():
     )
     measured = {(name, r[1]) for name, _, a, b in records for r in (a, b)}
     buildings = sh.STRtree(lots)
+    junctions.reserve_walks(records, buildings)
     additional = curb_fits(curbs, by_name, measured, buildings)
     report = clearance_report(additional, buildings, ids)
     Path("docs/sidewalk-clearance.json").write_text(json.dumps(report, indent=2) + "\n")
     write(OUTPUT, records)
     write(SEGMENTS, additional)
+    junctions.bake(by_name, records, additional, curbs, buildings)
 
 
 def write(path, records):

@@ -120,6 +120,57 @@ test('one-way traffic stays on heading, yields to a walker and resumes', () => {
   assert.ok(lead.x > walker.x)
 })
 
+test('a right turn between offset lanes neither cuts through the shared node nor doubles back', () => {
+  const counts = [1200, 1200, 20, 2]
+  const f = new CarFlow([
+    [
+      1,
+      3,
+      -8,
+      [
+        [-140, 5],
+        [0, 5],
+      ],
+      [],
+      counts,
+      {
+        nodes: [
+          [-140, 0],
+          [0, 0],
+        ],
+      },
+    ],
+    [
+      2,
+      3,
+      -8,
+      [
+        [-5, 0],
+        [-5, 140],
+      ],
+      [],
+      counts,
+      {
+        nodes: [
+          [0, 0],
+          [0, 140],
+        ],
+      },
+    ],
+  ])
+  const tick = () => f.tick(0.05, 0, 0, 480, false, false, []).moving
+  const cars = tick().filter((c) => c.lane.road.id === 1)
+  assert.ok(cars.length)
+  for (let i = 0; i < 600; i++) {
+    tick()
+    for (const c of cars) {
+      assert.ok(c.x <= -5 + 1e-6 && c.z >= 5 - 1e-6)
+      assert.ok(c.dx >= -1e-6 && c.dz >= -1e-6)
+    }
+  }
+  assert.ok(cars.every((c) => c.z > 20))
+})
+
 test('stacked traffic uses pavement elevation, not the terrain beneath it', () => {
   const routes = deckCars(
     [26, 35].map((y) => ({
