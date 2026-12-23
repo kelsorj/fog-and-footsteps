@@ -22,6 +22,12 @@ The tracker counts **6,057 distinct blocks**. It starts with 5,620 blocks contai
 
 Run `python tools/audit_blocks.py` when footprints change and `python tools/audit_sites.py` for land and park boundaries. The building join uses an interior point of each original ring. Missing or ambiguous assignments stay visible. The tracker reads the same street log as the survey and is separate from the 3D rendering path.
 
+## Intersections
+
+Search for a city node such as `25835000` at [14th and Guerrero](http://127.0.0.1:5175/blocks.html#060750202022000), or filter by **Curb mismatch**. The [existing comparison](city-survey.md#citywide-intersection-audit) includes 9,727 nodes. Its 21 m samples touch more than one block. The tracker counts each node once citywide and lists it under every SF land block in range. It keeps the 70 outside that search in the counting details. Rebuild `tools/audit_sites.py` after updating the [curb table](intersection-audit.csv).
+
+For each linked node, record the result of the visual corner and crossing review in the block sign-off’s `intersections` field keyed by node ID. Resolve disagreements before sign-off. A measured curb match can coexist with a blocked sidewalk. The tracker requires checks at matching nodes too.
+
 ## Change log
 
 | Work | Five-check total | Newly passed | Remaining issues |

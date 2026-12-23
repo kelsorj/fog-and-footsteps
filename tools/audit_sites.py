@@ -1,5 +1,6 @@
 """Inventory SF land blocks and Recreation and Parks properties for street review."""
 
+import csv
 import gzip
 import json
 from pathlib import Path
@@ -72,7 +73,23 @@ def main():
                 hits[codes[j]] = [round(overlap.area, 2), location(overlap, playable)]
         sites[name] = {"at": location(area, playable), "overlap": hits}
     inventory = {k: location(a, playable) for k, a in zip(codes, shapes)}
-    data = {"land": inventory, "parks": sites}
+    # Use the radius of the existing curb comparison. Keep each observation
+    # once even where its sample circle crosses several land blocks.
+    nodes = {}
+    with Path("docs/intersection-audit.csv").open() as file:
+        for row in csv.DictReader(file):
+            key = row["cnn"]
+            if key in nodes:
+                raise ValueError("Duplicate intersection " + key)
+            x, z = float(row["x"]), float(row["z"])
+            point = sh.Point(*utm(x, z))
+            nearby = tree.query(point, predicate="dwithin", distance=21)
+            nodes[key] = {
+                "streets": row["streets"], "at": [round(x), round(z)],
+                "status": row["status"], "blocks": sorted(codes[j] for j in nearby),
+            }
+    print(len(nodes), "street nodes,", sum(not n["blocks"] for n in nodes.values()), "outside SF land sample")
+    data = {"land": inventory, "parks": sites, "nodes": nodes}
     path = Path("public/audit/sites.json.gz")
     path.write_bytes(gzip.compress(json.dumps(data, sort_keys=True, separators=(",", ":")).encode(), mtime=0))
     print(len(codes), "SF land blocks,", len(sites), "park properties")

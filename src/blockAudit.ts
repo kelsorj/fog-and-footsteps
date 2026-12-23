@@ -26,7 +26,16 @@ export const labels = {
   overhead: 'Overhead only',
 }
 type Location = [number, number] | null
+export const curbStatus = {
+  discrepancy: 'Curb mismatch',
+  'within-tolerance': 'Within tolerance',
+  'insufficient-survey': 'Survey incomplete',
+  'insufficient-game': 'Game geometry incomplete',
+  partial: 'Partial comparison',
+}
+export type StreetNode = { streets: string; at: [number, number]; status: keyof typeof curbStatus; blocks: string[] }
 export type Sites = {
+  nodes: Record<string, StreetNode>
   land: Record<string, Location>
   parks: Record<string, { at: Location; overlap: Record<string, [number, Location]> }>
 }
@@ -35,6 +44,7 @@ export type AuditBlock = {
   rows: BuildingRow[]
   passed: number
   checked: number
+  nodes?: string[]
   land?: Location
   parks?: { name: string; area: number; at: Location }[]
 }
@@ -77,7 +87,16 @@ export function attachSites(blocks: Map<string, AuditBlock>, sites: Sites) {
     const block: AuditBlock = blocks.get(code) ?? { code, rows: [], passed: 0, checked: 0 }
     block.land = land
     block.parks = []
+    block.nodes = []
     blocks.set(code, block)
+  }
+  for (const [id, node] of Object.entries(sites.nodes)) {
+    if (!Object.hasOwn(curbStatus, node.status)) throw Error('Unknown curb status ' + id)
+    for (const code of node.blocks) {
+      const block = blocks.get(code)
+      if (!block?.nodes) throw Error('Missing intersection block ' + code)
+      block.nodes.push(id)
+    }
   }
   const properties = new Map<string, AuditBlock[]>()
   for (const [name, { overlap }] of Object.entries(sites.parks)) {
@@ -100,6 +119,7 @@ type Signoff = {
   publicSites: string
   evidence: string
   parks?: Record<string, string>
+  intersections?: Record<string, string>
 }
 export function signedOff(block: AuditBlock, signoffs: Record<string, Signoff>) {
   const review = signoffs[block.code]
@@ -113,6 +133,12 @@ export function signedOff(block: AuditBlock, signoffs: Record<string, Signoff>) 
   if (!review.frontages.trim() || !review.publicSites.trim() || !review.evidence.startsWith('https://')) return false
   const parks = block.parks ?? []
   if (Object.keys(review.parks ?? {}).length !== parks.length || parks.some((p) => !review.parks?.[p.name]?.trim()))
+    return false
+  const nodes = block.nodes ?? []
+  if (
+    Object.keys(review.intersections ?? {}).length !== nodes.length ||
+    nodes.some((id) => !review.intersections?.[id]?.trim())
+  )
     return false
   const ids = new Set(review.ids)
   return ids.size === review.ids.length && ids.size === block.rows.length && block.rows.every((row) => ids.has(row.id))

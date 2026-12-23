@@ -26,7 +26,14 @@ test('all game buildings appear in a real block once and match the street log', 
   )
   assert.ok(blocks.get('060759803001033').rows.some((b) => b.id === '0011349'))
   assert.ok(blocks.get('060750112002002').rows.some((b) => b.id === '0001136' && b.status === 'verified'))
-  const properties = attachSites(blocks, read('sites'))
+  const sites = read('sites')
+  const properties = attachSites(blocks, sites)
+  assert.equal(Object.keys(sites.nodes).length, 9727)
+  assert.equal(Object.values(sites.nodes).filter((n) => !n.blocks.length).length, 70)
+  const guerrero = sites.nodes['25835000']
+  assert.equal(guerrero.status, 'discrepancy')
+  assert.equal(guerrero.blocks.length, 4)
+  for (const code of guerrero.blocks) assert.ok(blocks.get(code).nodes.includes('25835000'))
   const all = [...blocks.values()]
   assert.equal(blocks.size, 6057)
   assert.equal(properties.size, 253)
@@ -66,6 +73,7 @@ test('five checks alone cannot close a block and an inventory change reopens it'
 test('land without footprints needs a site review, including every intersecting park record', () => {
   const blocks = new Map()
   attachSites(blocks, {
+    nodes: {},
     land: { x: [1, 2], y: null },
     parks: { Meadow: { at: [1, 2], overlap: { x: [500, [1, 2]] } } },
   })
@@ -81,8 +89,15 @@ test('land without footprints needs a site review, including every intersecting 
   assert.equal(signedOff(blocks.get('x'), { x: done }), true)
   assert.equal(signedOff(blocks.get('x'), { x: { ...done, parks: { Meadow: ' ' } } }), false)
   assert.equal(signedOff(blocks.get('y'), { y: review }), false)
+  const corner = { ...blocks.get('x'), nodes: ['a'] }
+  assert.equal(signedOff(corner, { x: done }), false)
+  assert.equal(
+    signedOff(corner, { x: { ...done, intersections: { a: 'Checked both returns and the crossing' } } }),
+    true,
+  )
   assert.throws(
-    () => attachSites(new Map(), { land: {}, parks: { Meadow: { at: [0, 0], overlap: { x: [500, [1, 2]] } } } }),
+    () =>
+      attachSites(new Map(), { nodes: {}, land: {}, parks: { Meadow: { at: [0, 0], overlap: { x: [500, [1, 2]] } } } }),
     /Missing park block/,
   )
 })

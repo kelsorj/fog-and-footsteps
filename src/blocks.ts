@@ -2,6 +2,7 @@ import openReviews from '../docs/block-reviews.json'
 import signoffs from '../docs/block-signoffs.json'
 import { loadIndex } from './auditIndex'
 import {
+  curbStatus,
   attachSites,
   type Sites,
   auditBlocks,
@@ -89,6 +90,29 @@ async function start() {
   const boundary = all.filter((b) => b.code.startsWith('06081'))
   const withoutBuildings = all.filter((b) => !b.rows.length)
   const parkPasses = [...properties.values()].filter((parts) => parts.every(complete)).length
+  const nodes = Object.entries(sites.nodes)
+  const unassigned = nodes.filter(([, n]) => !n.blocks.length)
+  const discrepancy = (id: string) => sites.nodes[id].status === 'discrepancy'
+  const summary = el('curb-summary')
+  summary.textContent =
+    num(nodes.filter(([id]) => discrepancy(id)).length) +
+    ' of ' +
+    num(nodes.length) +
+    ' street nodes have a measured curb discrepancy. ' +
+    num(unassigned.length) +
+    ' have no SF land block within 21 m. These measurements do not verify a street view.'
+  function corner(id: string) {
+    const n = sites.nodes[id]
+    const a = link('', './#walk-' + n.at.join('_'))
+    a.className = 'row'
+    const name = node('span', n.streets)
+    name.append(node('small', 'City node ' + id))
+    const status = node('span', curbStatus[n.status] + ' ↗')
+    if (discrepancy(id)) status.className = 'mismatch'
+    a.append(name, status)
+    return a
+  }
+  el('unassigned').append(...unassigned.map(([id]) => corner(id)))
   const stats: [string, string][] = [
     ['Buildings with five checks', num(counts.verified) + ' / ' + num(total)],
     ['Street checks outstanding', num(total - counts.verified)],
@@ -122,6 +146,9 @@ async function start() {
     ' buildings. Blocks with five checks for every building · ' +
     num(all.filter((b) => b.rows.length && b.rows.length === b.passed).length)
   status.add(new Option('Park property · ' + num(all.filter((b) => b.parks?.length).length) + ' blocks', 'park'))
+  status.add(
+    new Option('Curb mismatch · ' + num(all.filter((b) => b.nodes?.some(discrepancy)).length) + ' blocks', 'curb'),
+  )
   status.add(new Option('No game buildings · ' + num(withoutBuildings.length) + ' blocks', 'empty'))
   status.add(new Option('Outside terrain · ' + num(all.filter((b) => b.land === null).length) + ' blocks', 'outside'))
   for (const district of [...streets.districts].sort()) area.add(new Option(district, district))
@@ -138,6 +165,7 @@ async function start() {
     rows.replaceChildren()
     results.replaceChildren()
     el('sites').replaceChildren()
+    el('corners').replaceChildren()
     el('found').textContent = num(list.length) + (list.length === 1 ? ' matching block' : ' matching blocks')
     prev.disabled = !page
     next.disabled = (page + 1) * size >= list.length
@@ -179,6 +207,18 @@ async function start() {
       : 'Try another street or clear the filters.'
     if (!block) return
     history.replaceState(null, '', '#' + selected)
+    if (block.nodes?.length) {
+      const count = block.nodes.filter(discrepancy).length
+      const details = node('details', '')
+      details.append(
+        node(
+          'summary',
+          'Nearby street nodes · ' + block.nodes.length + ' checked for curb geometry · ' + count + ' mismatches',
+        ),
+      )
+      details.append(...block.nodes.map(corner))
+      el('corners').append(details)
+    }
     const panel = el('sites')
     const review = reviews[block.code]
     if (review) {
@@ -217,6 +257,7 @@ async function start() {
       const state = status.value
       if (
         (state === 'empty' && b.rows.length) ||
+        (state === 'curb' && !b.nodes?.some(discrepancy)) ||
         (state === 'park' && !b.parks?.length) ||
         (state === 'outside' && b.land !== null)
       )
@@ -224,6 +265,7 @@ async function start() {
       const match =
         !q ||
         b.code.includes(q) ||
+        b.nodes?.some((id) => id === q || sites.nodes[id].streets.includes(q)) ||
         reviews[b.code]?.name.toUpperCase().includes(q) ||
         b.parks?.some((p) => p.name.toUpperCase().includes(q))
       const byBuilding = Object.hasOwn(labels, state)

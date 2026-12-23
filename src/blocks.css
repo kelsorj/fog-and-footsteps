@@ -289,3 +289,20 @@ figure a {
 figcaption {
   pointer-events: none;
 }
+
+#corners:not(:empty) {
+  margin: 14px 0;
+}
+#corners summary {
+  font-size: 0.94rem;
+  margin-bottom: 8px;
+}
+#corners .row,
+#unassigned .row {
+  flex-wrap: wrap;
+  gap: 4px;
+}
+#unassigned {
+  max-height: 320px;
+  overflow: auto;
+}
