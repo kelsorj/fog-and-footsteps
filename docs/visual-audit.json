@@ -401257,7 +401257,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "oxford-row",
-        "model": "06c7247d9e42fb53b2dfe2a7a9110bb185bd7dff601340ecf5be479063ddf547",
+        "model": "26236f89e3531ed9397bb673350953c27fd764ff037c3acba32b48e69c952bc8",
         "note": "The claret front has the cream-framed projection and garage. The tree hides the entry and the high lights and stepped parapet need more evidence. Walked from the Oxford sidewalk to the entry at (-1976.86, 7398.66) and garage at (-1976.23, 7402.6). Both stopped at the wall and cleared at least 3.50 m on return.",
         "registration": {
           "source": "5d6832f34fbd2212f4ffde890ff5c7608c36172950b05e0ed4a8773e3e8a986d",
@@ -401283,7 +401283,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "oxford-row",
-        "model": "380b1d0e1420a7730dbc1bdf263a6138f3e8096907ad0ceb8744b02d317df4c7",
+        "model": "1c2892afd08875016fb1af64742270699aaec0b9c679b58b4ca90569f2838829",
         "note": "Rechecked the garage and tiled cap in the mint-house view and the shaded entry in the northward overlapping frame. A tree partly covers the middle floor.",
         "registration": {
           "source": "bcc223ec3d2193ec4a161642b034a21165562f3b90df057c44fa2ec885facfeb",
@@ -401295,7 +401295,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "380b1d0e1420a7730dbc1bdf263a6138f3e8096907ad0ceb8744b02d317df4c7",
+          "render": "1c2892afd08875016fb1af64742270699aaec0b9c679b58b4ca90569f2838829",
           "use": "Residential DAGid_35721_20261208. House facing the park between the claret and mint fronts. The ground floor serves a private garage and entry.",
           "roof": "Three levels, an upper right gable edged in red tile and a lower flat roof at left. The high point is modeled at 85.12 m.",
           "doors": "Dark grille on the left under a shallow arch and a wider tan paneled garage to the right.",
@@ -401948,6 +401948,922 @@
           "yaw": 0.326,
           "recordedX": -297.56,
           "recordedZ": -169.85
+        }
+      }
+    },
+    {
+      "id": "0135525",
+      "segment": "2592000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "5312f9cd019cf344a8dff3d18beb533e7b292811c924ba08777a0ce9a90b1849",
+      "date": "2016-10-04",
+      "photo": "181d7733ec32ca00c662d024a73f6bb4042d5a28d87a7bca8db7a8e369c57dc2",
+      "model": "62594131cb9a7288426347ea587ebbf123692d7543df3f27c1ee41f2216be961",
+      "yaw": -0.4999087050942669,
+      "note": "The Bacon corner faced Oxford with a plain door on the left and two windows where the garage should be.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "2a80969bf9c0854724a923b7b623d9407fb700e0775d235cfbc36e946e7526bd",
+        "note": "Confirmed from Oxford and the oblique view across Bacon. The upper shingle band continues around the corner above a largely blank lower side wall.",
+        "registration": {
+          "source": "5312f9cd019cf344a8dff3d18beb533e7b292811c924ba08777a0ce9a90b1849",
+          "x": -1991.14,
+          "z": 7368.61,
+          "yaw": -0.4999087050942669,
+          "recordedX": -1993.2,
+          "recordedZ": 7362.36
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2a80969bf9c0854724a923b7b623d9407fb700e0775d235cfbc36e946e7526bd",
+          "use": "Residential DAGid_35725_20261208. The corner home has its private garage and elevated entry on Oxford despite its Bacon segment assignment.",
+          "roof": "Three levels with an overhanging ochre shingle band and a nearly level roof behind the upper windows. The modeled high point is 84.86 m in the local elevation grid.",
+          "doors": "Solid pale paneled garage to the left of an elevated brown door with sidelight. A dark lamp sits above the landing.",
+          "windows": "Two paired windows in the upper shingles and a much wider shuttered opening below. The side has two high paired windows.",
+          "access": "Walked from Oxford to the 1.32 m raised landing at (-1981.39, 7366.06) and garage at (-1981.98, 7362.35). Both approaches stopped at the wall and cleared at least 5.17 m on return."
+        }
+      }
+    },
+    {
+      "id": "0133265",
+      "segment": "10070000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "5312f9cd019cf344a8dff3d18beb533e7b292811c924ba08777a0ce9a90b1849",
+      "date": "2016-10-04",
+      "photo": "854c57f9501631542590c2b204b67b7238d6051f248011c3435b766df64a3693",
+      "model": "23f4b6c04d36ec988f746637c62d2aa45138a99bbf6977000b062339eaca1cc3",
+      "yaw": 0.1669732094146947,
+      "note": "A stretched photographic wall had the right shutter color but cut through the garage and omitted the right stair and door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "4d20474b43a817ce3e3e671fe314e858a969347a8c41bc0a30407b191d92995a",
+        "note": "Compared overlapping September and October views to recover the entrance at the right and its steps beyond the parked car.",
+        "registration": {
+          "source": "5312f9cd019cf344a8dff3d18beb533e7b292811c924ba08777a0ce9a90b1849",
+          "x": -1992.1,
+          "z": 7369.26,
+          "yaw": 0.1669732094146947,
+          "recordedX": -1993.2,
+          "recordedZ": 7362.36
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4d20474b43a817ce3e3e671fe314e858a969347a8c41bc0a30407b191d92995a",
+          "use": "Residential DAGid_35724_20261208. A pale green house with a private driveway between the shingled corner and the overhanging siding front.",
+          "roof": "Three levels with a projecting pale roof edge and a shallow ridge farther back. The modeled high point is 85.88 m in the local elevation grid.",
+          "doors": "A segmented light garage in a red-brick surround, with a separate flight to a narrow pale door at the right.",
+          "windows": "Wide white shuttered lights above the garage, a narrower paired upper window over the entry and muted green walls.",
+          "access": "Walked from Oxford to the 1.34 m raised landing at (-1981.05, 7373.72) and garage at (-1981.65, 7370.08). Both approaches stopped at the wall and cleared at least 5.15 m on return."
+        }
+      }
+    },
+    {
+      "id": "0136860",
+      "segment": "10070000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "73bcc9c88ac642d073509108ae9ee54417d59b34dc2838ba527a7e54fd6b909a",
+      "date": "2016-09-20",
+      "photo": "a649eab9d673224bab937c3d2c12f4c45ba4f0e56cc6dcb51565c481688f8ea5",
+      "model": "b75cf6fc57da544f6690671ef50287f44530515cbe1835f616e70e8de09b559f",
+      "yaw": -0.22009859040834437,
+      "note": "The two-level generic front lacked the broad garage and overhanging upper story.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "e621792212b680e85e9874382b38ecaac03ec050d8b7a85ddd91c18a96557ede",
+        "note": "Compared the projecting pale siding, paired upper windows and right door with the adjacent view. A bush and bins obscure the foot of the real stair. Kept the modeled landing provisional. Walked from Oxford to the 1.25 m raised landing at (-1978.66, 7381.1) and garage at (-1979.28, 7377.44). Both approaches stopped at the wall and cleared at least 5.15 m on return.",
+        "registration": {
+          "source": "73bcc9c88ac642d073509108ae9ee54417d59b34dc2838ba527a7e54fd6b909a",
+          "x": -1993.61,
+          "z": 7381.73,
+          "yaw": -0.22009859040834437,
+          "recordedX": -1995.53,
+          "recordedZ": 7374.77
+        }
+      }
+    },
+    {
+      "id": "0133827",
+      "segment": "10070000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "9f27f4d2baed39351d8e93356cc01ef3c7b28699dcf18cd5a56058dd542c3460",
+      "date": "2016-09-20",
+      "photo": "c9c316fd6a8b46623327ff198d60797dbb37532c78de4682490b2e3e7a14ef86",
+      "model": "84cb04741e5fff92fbd51d8ea00e1f4d3fb165141b1225c257f6ff936c491801",
+      "yaw": -0.32214815504374283,
+      "note": "The old flat green front had no garage or right stair and lacked the vertical shingle panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "1a622e31872d78e86c4212782cf4a7218aa82b79f00a385af43413032e47f95e",
+        "note": "The alternating gray and brown panels, stair and pale garage are visible in overlapping September views. A tree cuts across the red doorway and upper right window. Keep this entry provisional. Walked from Oxford to the 1.37 m raised landing at (-1978.54, 7388.7) and garage at (-1979.14, 7385.05). Both approaches stopped at the wall and cleared at least 5.18 m on return.",
+        "registration": {
+          "source": "9f27f4d2baed39351d8e93356cc01ef3c7b28699dcf18cd5a56058dd542c3460",
+          "x": -1993.15,
+          "z": 7390.89,
+          "yaw": -0.32214815504374283,
+          "recordedX": -1993.29,
+          "recordedZ": 7381.26
+        }
+      }
+    },
+    {
+      "id": "0037648",
+      "segment": "10070000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "7a269bdaa9dbe81c6909b635cca278d09d77483aa4113351cfee61f909871390",
+      "date": "2016-10-04",
+      "photo": "55984a7cb3bfe1e8abeff608bdd01173dfc4d8a8850ec836859542f2f9aa248f",
+      "model": "b5d9e4b14917b35a3009260496ff3f25f17e7f69532b9b1ad8c0043c4c557e20",
+      "yaw": -0.4078010115112174,
+      "note": "Plain white windows and a centered green door replaced a tiled house with a projecting arched balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "a1c5f84962288218b88c36e05450758ddb58b6d3d6c2452f4eb1a8c460d2b44e",
+        "note": "Matched the three-arch house between the striped and claret fronts. The claret entry next door is still behind a tree and is excluded.",
+        "registration": {
+          "source": "7a269bdaa9dbe81c6909b635cca278d09d77483aa4113351cfee61f909871390",
+          "x": -1989.43,
+          "z": 7398.72,
+          "yaw": -0.4078010115112174,
+          "recordedX": -1988.67,
+          "recordedZ": 7386.25
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a1c5f84962288218b88c36e05450758ddb58b6d3d6c2452f4eb1a8c460d2b44e",
+          "use": "Residential DAGid_156334_20261208. This two-level residence faces Oxford with its own narrow gate and private garage beneath the balcony.",
+          "roof": "A low front tile slope with short exposed supports and a small raised gable at the balcony in front of a level rear roof. The modeled high point is 83.15 m in the local elevation grid.",
+          "doors": "Narrow arched grille and brick steps on the left, dark brown garage to the right and planters flanking the drive.",
+          "windows": "Terracotta stucco, a shuttered single light and three white-edged arches with a taller central span behind an iron rail.",
+          "access": "Walked from Oxford to the 0.53 m raised landing at (-1978.39, 7391.39) and garage at (-1977.78, 7395.06). Both approaches stopped at the wall and cleared at least 5.16 m on return."
+        }
+      }
+    },
+    {
+      "id": "0123699",
+      "segment": "2592000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "54e04e006d3d49e1acd0803e27d78cf4c0db5dc8d61d282a3efbc048f47e4732",
+      "date": "2016-10-04",
+      "photo": "79b5fdd643dab3fad37f7bb90db908b6c508bc604ab8946a75be4d8608411ecf",
+      "model": "b7750d0fbf5da024d9fb521368b72ca7ac0bf6b027fb7ff565e9f278030c64f1",
+      "yaw": 2.147030367813976,
+      "note": "The uphill mint end and its upper iron balcony were not identifiable in the old Bacon row.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "d869d0f73faaa10c3d230c2eceae65ed4f29a9d22d2fc22c6d4c5f172787e3fb",
+        "note": "Only the upper mint wall, rail and left edge of the garage are visible at the edge of the October frame. The rest of the frontage including the stair remains an estimate. Walked from Bacon to the 1.28 m raised landing at (-1961.67, 7357.22) and garage at (-1958.01, 7356.62). Both approaches stopped at the wall and cleared at least 5.18 m on return.",
+        "registration": {
+          "source": "54e04e006d3d49e1acd0803e27d78cf4c0db5dc8d61d282a3efbc048f47e4732",
+          "x": -1953.61,
+          "z": 7348.73,
+          "yaw": 2.147030367813976,
+          "recordedX": -1958.5,
+          "recordedZ": 7350.13
+        }
+      }
+    },
+    {
+      "id": "0136759",
+      "segment": "2592000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "54e04e006d3d49e1acd0803e27d78cf4c0db5dc8d61d282a3efbc048f47e4732",
+      "date": "2016-10-04",
+      "photo": "67dea0d4e07ab39abb3637561670f535f87c1f305f1cb745748301388acef28b",
+      "model": "453f2a074591e79819768a33e879c2819d7b85c81f1cd19b47556a2a10f91ddf",
+      "yaw": 1.843739806232958,
+      "note": "The gray shell above the broad garage lacked the overhanging top story and raised entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "5c44268c2d9c8cc7d03bf4e174466a60accf1d13a192a41439e6a69834c45eae",
+        "note": "The pole intersects one edge of the garage. The adjacent October view shows the full right stair and the light upper siding.",
+        "registration": {
+          "source": "54e04e006d3d49e1acd0803e27d78cf4c0db5dc8d61d282a3efbc048f47e4732",
+          "x": -1948.82,
+          "z": 7348.29,
+          "yaw": 1.843739806232958,
+          "recordedX": -1958.5,
+          "recordedZ": 7350.13
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "5c44268c2d9c8cc7d03bf4e174466a60accf1d13a192a41439e6a69834c45eae",
+          "use": "Residential DAGid_35727_20261208. Bacon home between the mint end and the shuttered gray house with its own garage and a side entry.",
+          "roof": "A broad overhanging pale third level over a nearly level roof profile behind it. The modeled high point is 83.07 m in the local elevation grid.",
+          "doors": "Wide light paneled garage with top lights and a separate white door to the right above dark steps with a railing.",
+          "windows": "Two equal upper windows set into pale siding above a wider, multi-pane living room light with light-colored shutters.",
+          "access": "Walked from Bacon to the 1.14 m raised landing at (-1953.86, 7357.22) and garage at (-1950.31, 7356.66). Both approaches stopped at the wall and cleared at least 5.13 m on return."
+        }
+      }
+    },
+    {
+      "id": "0133913",
+      "segment": "2592000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "48ce558c2577d8d97e00d431e936930e21cd90cee1e864d7a38db269cbc34885",
+      "date": "2016-10-04",
+      "photo": "44f7f2455be9ffae030c1e634caffa221cd337e0cdc3d46536e150ac549c7c1d",
+      "model": "7bc074786bdb526eb395bbac78a8d098443b02dcfddd7d9ec89123d50d7b0a2f",
+      "yaw": 1.8106511527549347,
+      "note": "The old light-colored ground wall repeated domestic windows instead of a garage and a raised entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "4bf83db6b428ab22a379faa5157401472efc9891a7791d0607d0c70109359c33",
+        "note": "The tree blocks part of the shuttered opening. The adjacent image looking toward the white siding shows the entry stair, rail and light grille.",
+        "registration": {
+          "source": "48ce558c2577d8d97e00d431e936930e21cd90cee1e864d7a38db269cbc34885",
+          "x": -1941.62,
+          "z": 7345.19,
+          "yaw": 1.8106511527549347,
+          "recordedX": -1949.05,
+          "recordedZ": 7348.63
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4bf83db6b428ab22a379faa5157401472efc9891a7791d0607d0c70109359c33",
+          "use": "Residential DAGid_35728_20261208. Private dwelling on Bacon distinguished from the adjacent shingle-front house by the brick garage surround.",
+          "roof": "Three levels with a shallow, higher ridge behind the projecting eave and pale roof trim. The modeled high point is 83.76 m in the local elevation grid.",
+          "doors": "A top-lit light garage with brick around it on the left and a separate raised grille to the right.",
+          "windows": "Gray-beige plaster with broad shuttered white-framed windows above the garage and a narrower upper opening at right.",
+          "access": "Walked from Bacon to the 1.31 m raised landing at (-1946.67, 7354.86) and garage at (-1942.94, 7354.33). Both approaches stopped at the wall and cleared at least 5.17 m on return."
+        }
+      }
+    },
+    {
+      "id": "0132988",
+      "segment": "2592000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "48ce558c2577d8d97e00d431e936930e21cd90cee1e864d7a38db269cbc34885",
+      "date": "2016-10-04",
+      "photo": "446f9595edef0a2b905e1a7ddf12f28d5261672d9b1d23475e33884919084a58",
+      "model": "bd19830ace938b805f68d8178b92c813760b753ffbedca868b29d76df2a8a7fe",
+      "yaw": 1.0793517754613315,
+      "note": "A flat tan wall and small dark door stood in place of the dark vertical shingle strips and stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "a5f14192e94cd116874cae795266f1da1396cfd6e0ec7db599db445058a52304",
+        "note": "The eastern oblique shows the garage panels and the left strip. The next frame shows the stair and grille through the branches. Keep the gate details open behind the trunk. Walked from Bacon to the 1.35 m raised landing at (-1939.01, 7353.74) and garage at (-1935.34, 7353.15). Both approaches stopped at the wall and cleared at least 5.16 m on return.",
+        "registration": {
+          "source": "48ce558c2577d8d97e00d431e936930e21cd90cee1e864d7a38db269cbc34885",
+          "x": -1940.98,
+          "z": 7345.01,
+          "yaw": 1.0793517754613315,
+          "recordedX": -1949.05,
+          "recordedZ": 7348.63
+        }
+      }
+    },
+    {
+      "id": "0078907",
+      "segment": "13515000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "e83c16d7a7ddcdd3b797ed100d261e718bfd3edea9b45074434cc28cf5732ec5",
+      "date": "2016-09-20",
+      "photo": "897fb69bef107db4e2413ced351debb98ac9962f0f475e0a3ea46f36017bab60",
+      "model": "57292f3d305195302925272b3e10d10fbe547a4a8fcf3e870db53365ff290215",
+      "yaw": 4.369909672423878,
+      "note": "A flat shell above street-level windows omitted both projecting bays, the medallion and driveway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "cb932d219f2131808dd75b6a82ba1c01aba02ccbfb26fa01588b0381aef17830",
+        "note": "Matched the end house to the fence beside the corner return, using the Wayland view looking across the driveway.",
+        "registration": {
+          "source": "e83c16d7a7ddcdd3b797ed100d261e718bfd3edea9b45074434cc28cf5732ec5",
+          "x": -1934.74,
+          "z": 7489.52,
+          "yaw": 4.369909672423878,
+          "recordedX": -1935.22,
+          "recordedZ": 7485.64
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "cb932d219f2131808dd75b6a82ba1c01aba02ccbfb26fa01588b0381aef17830",
+          "use": "Residential DAGid_35735_20261208. First two-level house of the four facing Wayland, with a private drive to the left of a separate entrance.",
+          "roof": "A taller square cap and circular detail over the left bay, lower tile edge to the right and a transverse ridge behind. The modeled high point is 81.51 m in the local elevation grid.",
+          "doors": "Muted pale green garage to the left of a narrow dark entry by the neighboring pink garage.",
+          "windows": "Ivory wall and two polygonal bays. The left center light has an arched head and the smaller right bay has rectangular panes.",
+          "access": "Walked from Wayland to the entrance at (-1937.13, 7473.8) and garage at (-1940.76, 7474.5). Both approaches stopped at the wall and cleared at least 5.25 m on return."
+        }
+      }
+    },
+    {
+      "id": "0079173",
+      "segment": "13515000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "e83c16d7a7ddcdd3b797ed100d261e718bfd3edea9b45074434cc28cf5732ec5",
+      "date": "2016-09-20",
+      "photo": "d0c3b95f63fdba7fb1b9298eed61fcb6fdc9ee111bcb71f28fb5fdc857dc3f00",
+      "model": "f4cd980933992301987a4a589b80bfd4d15876ff7b6e9c3e26dfce1833d44841",
+      "yaw": 4.814060735872631,
+      "note": "A three-story pink block with no garage occupied the second of the four Wayland fronts.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "98e382df24998ae3e1da58ad753c16f6e780519e4678840618ff54bb36faca74",
+        "note": "Checked the pink door, both tiled gables and the dark entrance at the right in two September angles, plus the October oblique.",
+        "registration": {
+          "source": "e83c16d7a7ddcdd3b797ed100d261e718bfd3edea9b45074434cc28cf5732ec5",
+          "x": -1934.35,
+          "z": 7489.06,
+          "yaw": 4.814060735872631,
+          "recordedX": -1935.22,
+          "recordedZ": 7485.64
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "98e382df24998ae3e1da58ad753c16f6e780519e4678840618ff54bb36faca74",
+          "use": "Residential DAGid_35736_20261208. The second house from the western fence on Wayland has a private garage under the paired bays.",
+          "roof": "Two levels beneath matching small tile gables and a taller continuous ridge behind the bays. The modeled high point is 81.29 m in the local elevation grid.",
+          "doors": "A wide pink garage on the left, a narrow shaded entrance on the right and planting at the edge of the drive.",
+          "windows": "Pale cream plaster, paired angular bays of similar width and tall straight window frames.",
+          "access": "Walked from Wayland to the entrance at (-1929.54, 7472.56) and garage at (-1933.23, 7473.16). Both approaches stopped at the wall and cleared at least 5.24 m on return."
+        }
+      }
+    },
+    {
+      "id": "0079296",
+      "segment": "13515000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "c945eab6ce3a6cf93eb83de31fafe4465fe8965dd196ee536d8c1527c5c2b7e8",
+      "date": "2016-09-20",
+      "photo": "dfab514c2e66f488f625169cb4bfa7d778d9529ad9d8b6a3eec1c5448dec5a4f",
+      "model": "a845fb14acd8e358f326ccc78e27ba9858ae129cdbd5d78c71ff5a8be42964d7",
+      "yaw": 4.640388231771109,
+      "note": "The previous block had no bay windows, tile gable or driveway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "08b3d63e22f53f305937808c2c957a5c4dacb2bf9ab8e100c47a75c1f1f9db12",
+        "note": "The pole crosses the neighboring bay in the first frame. The October view shows the entrance, garage and right-side upper window of this house clearly.",
+        "registration": {
+          "source": "c945eab6ce3a6cf93eb83de31fafe4465fe8965dd196ee536d8c1527c5c2b7e8",
+          "x": -1923.68,
+          "z": 7490.4,
+          "yaw": 4.640388231771109,
+          "recordedX": -1921.59,
+          "recordedZ": 7482.18
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "08b3d63e22f53f305937808c2c957a5c4dacb2bf9ab8e100c47a75c1f1f9db12",
+          "use": "Residential DAGid_35737_20261208. Third home in the Wayland row, its garage set below the broader left bay.",
+          "roof": "Two levels with one gable over the left opening and a lower eave across the second bay. A transverse ridge rises behind. The modeled high point is 80.58 m in the local elevation grid.",
+          "doors": "A light tan panel garage and narrower dark right entry separated from the next pink garage.",
+          "windows": "Warm cream walls with a shallow relief arch on the wider left bay and a smaller rectangular bay on the right.",
+          "access": "Walked from Wayland to the entrance at (-1921.98, 7471.31) and garage at (-1925.59, 7471.87). Both approaches stopped at the wall and cleared at least 5.25 m on return."
+        }
+      }
+    },
+    {
+      "id": "0077705",
+      "segment": "13515000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "51bb047bb095bfd71dc4d42e9c230332102413e8ac3b529735b361b9bf241d7e",
+      "date": "2016-10-04",
+      "photo": "b96c9dd79ff77f700c11a44e25f27b56cfa6c115099c8ffd0898768eec6b8625",
+      "model": "cfd92316024904864395ddadf694e976f8616646fb21ef10e9f8f613854b4c6c",
+      "yaw": 4.681093010497706,
+      "note": "Both bays and the garage by the east fence were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "b69c9f098015fb21efdaf68b80e35354dbcad57bc40330708d10e73f97851131",
+        "note": "The taller medallion cap and the smaller bay are identifiable in two angles. A parked car blocks the lower garage and the fence-side entry. Keep the approach open. Walked from Wayland to the entrance at (-1914.53, 7470.11) and garage at (-1918.06, 7470.68). Both approaches stopped at the wall and cleared at least 5.24 m on return.",
+        "registration": {
+          "source": "51bb047bb095bfd71dc4d42e9c230332102413e8ac3b529735b361b9bf241d7e",
+          "x": -1917.14,
+          "z": 7483.35,
+          "yaw": 4.681093010497706,
+          "recordedX": -1908.28,
+          "recordedZ": 7480.78
+        }
+      }
+    },
+    {
+      "id": "0135409",
+      "segment": "2592000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "28a1c13068094ca3e3b3ca7523f1985cc9e71c8993c9a342173ff59f5225b64d",
+      "date": "2016-10-04",
+      "photo": "73d28496f21a7216b99cd00dd613225ef8d38b3072e333e00dba92ba2b6b6879",
+      "model": "078102e8174aeef60a960d34731304b498d0c9450935af69ee8f9fa34e080711",
+      "yaw": 2.9164452719011953,
+      "note": "The old Cambridge corner was a two-level white block with a door where the driveway belongs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "e20de32b1fc2f13afaa86eb45ce3410c7d4c79b1911acad9124421ef56d52f18",
+        "note": "Matched the brown shingle wrap at Bacon, upper window pair and raised right grille. A parked car obscures most of the garage and the base of the driveway. Walked from Cambridge to the 1.04 m raised landing at (-1913.51, 7349.81) and garage at (-1912.94, 7353.39). Both approaches stopped at the wall and cleared at least 5.17 m on return.",
+        "registration": {
+          "source": "28a1c13068094ca3e3b3ca7523f1985cc9e71c8993c9a342173ff59f5225b64d",
+          "x": -1901.84,
+          "z": 7349.72,
+          "yaw": 2.9164452719011953,
+          "recordedX": -1900.66,
+          "recordedZ": 7355.11
+        }
+      }
+    },
+    {
+      "id": "0129294",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "8d9c45b9a426ca733a2a9c3713921dd4c78777390ad70245f1d60ad5fc7b920f",
+      "date": "2016-10-04",
+      "photo": "6dcc39e47baf3345942760e909d6e79a56edc6d6d8b55490baa700c142bf6333",
+      "model": "d2b7b4426ded957c97ad0d63cbd91469a6f310dcdeb7453bfa0dfd48e837d72d",
+      "yaw": 2.9758953067512266,
+      "note": "The photo on this lot was the adjacent cream house with a brick base and grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "80263b306689c317c73813726cb2a6825b491e8408e47c84e2e7557b31760f7e",
+        "note": "Confirmed the yellow house between the corner shingles and the cream neighbor with a service door. The paint weathering is simplified.",
+        "registration": {
+          "source": "8d9c45b9a426ca733a2a9c3713921dd4c78777390ad70245f1d60ad5fc7b920f",
+          "x": -1901.13,
+          "z": 7358.13,
+          "yaw": 2.9758953067512266,
+          "recordedX": -1900.39,
+          "recordedZ": 7353.02
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "80263b306689c317c73813726cb2a6825b491e8408e47c84e2e7557b31760f7e",
+          "use": "Residential DAGid_35717_20261208. A Cambridge residence with its own green door and garage, second south of Bacon.",
+          "roof": "Two upper levels beneath a shallow transverse ridge with a thin overhanging eave. The modeled high point is 81.03 m in the local elevation grid.",
+          "doors": "Separate green entry at the top of a railed flight to the right. An off-white garage and clipped shrubs flank the driveway.",
+          "windows": "Yellow stucco and wide white shutters on the broad stacked lights over the garage, with a smaller pair above the door.",
+          "access": "Walked from Cambridge to the 1.26 m raised landing at (-1911.36, 7357.16) and garage at (-1910.78, 7360.89). Both approaches stopped at the wall and cleared at least 5.19 m on return."
+        }
+      }
+    },
+    {
+      "id": "0112565",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "4756a556eb4423468a39281502bfbadd311b023f6c827089a05c130ce77e8fa2",
+      "date": "2016-10-04",
+      "photo": "665771bf05ed5c52410d37a792bbe587692ccbbe8a0628a3a52d6413d9fac7b9",
+      "model": "5b295576e1f5a26bc54309bd1baba230846ef5861d1db249c231c8d5dd2a22e3",
+      "yaw": 3.4021666636115335,
+      "note": "A generic wall repeated ground-level windows and moved the actual cream frontage one parcel north.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "a98121dc89dfe4c8ef19a5d5b5d682e3a69877b74e46e941667592f9c7e9af73",
+        "note": "The blue car cuts across one image. The adjacent oblique looking toward the corner shows the garage and service door with the stair beyond.",
+        "registration": {
+          "source": "4756a556eb4423468a39281502bfbadd311b023f6c827089a05c130ce77e8fa2",
+          "x": -1898.66,
+          "z": 7370.49,
+          "yaw": 3.4021666636115335,
+          "recordedX": -1898.25,
+          "recordedZ": 7379.58
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a98121dc89dfe4c8ef19a5d5b5d682e3a69877b74e46e941667592f9c7e9af73",
+          "use": "Residential DAGid_35718_20261208. Attached cream home immediately south of the yellow one, with a private garage under two upper levels.",
+          "roof": "Three levels, straight eaves and a shallow transverse ridge rising within the front half of the lot. The modeled high point is 80.22 m in the local elevation grid.",
+          "doors": "A narrower white garage with a pale service door beside it in a brick base and a dark gate up a flight on the right.",
+          "windows": "Pale flush walls with the wider divided openings stacked on the left and a smaller upper opening aligned with the stair.",
+          "access": "Walked from Cambridge to the 1.19 m raised landing at (-1910.17, 7364.75) and garage at (-1909.48, 7368.9). Both approaches stopped at the wall and cleared at least 5.18 m on return."
+        }
+      }
+    },
+    {
+      "id": "0111724",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "d4bc9981708c5108bc3f9a760dccfa489cd2f491f7ee3f91c7083592cfe035b8",
+      "date": "2016-10-04",
+      "photo": "a66dd8b8d307ad781f77554dc2cd682aae8b2d831ba0398595cfbb0a87aa819d",
+      "model": "ba25a1bbe4d16c7cadaacd7ef22ed06b9c1215c646660564e1183195e1f1fc6d",
+      "yaw": 3.155346625650376,
+      "note": "The neighboring red balcony house was stretched over the gray and wood front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "2ef367f714c8f8ebc6b2f064c1daec9d93983317d2312697a4e9a80d13bad76d",
+        "note": "The wood-clad center, slim outer windows, left timber door, frosted garage and adjacent narrow door are now in their own positions. The land-use record is unknown, so the use check is open. Walked from Cambridge to the entrance at (-1908.64, 7377.28) and garage at (-1909.15, 7374.55). Both approaches stopped at the wall and cleared at least 5.25 m on return.",
+        "registration": {
+          "source": "d4bc9981708c5108bc3f9a760dccfa489cd2f491f7ee3f91c7083592cfe035b8",
+          "x": -1899.56,
+          "z": 7375.1,
+          "yaw": 3.155346625650376,
+          "recordedX": -1897.7,
+          "recordedZ": 7385.85
+        }
+      }
+    },
+    {
+      "id": "0076404",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "c8918ce777397b31e97c600b3a4204c01390afb8b3a44af8351cc70f6883e9e0",
+      "date": "2016-10-04",
+      "photo": "af2f7831b5501a8909c421b7002e4d37c8bc9e24fb76571054f66c8f10126bc8",
+      "model": "ed25c88260fd5677e151fcb4975b9c036a0b302728a1c5ee0ad859ccd2e62b42",
+      "yaw": 3.0036753780412853,
+      "note": "The red facade straddled the neighboring parcel. The original model was missing a complete stair and garage here.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "ac4d8782076606de8f65ae7fe5193ae0e195225ce488e65531226a3850d6de30",
+        "note": "Cross-checked the light balcony ledges against the blue-car view and the adjacent wood-clad house. Small lamps and tile ornament are simplified.",
+        "registration": {
+          "source": "c8918ce777397b31e97c600b3a4204c01390afb8b3a44af8351cc70f6883e9e0",
+          "x": -1900.36,
+          "z": 7381.27,
+          "yaw": 3.0036753780412853,
+          "recordedX": -1896.77,
+          "recordedZ": 7373.44
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ac4d8782076606de8f65ae7fe5193ae0e195225ce488e65531226a3850d6de30",
+          "use": "Residential DAGid_157190_20261208. Three-level Cambridge house with two residential balcony levels and a garage entrance alongside its gated stoop.",
+          "roof": "Tall straight flat roofline above the two vertically aligned balconies, supported by a level USGS roof profile. The modeled high point is 79.42 m in the local elevation grid.",
+          "doors": "Narrow grille and brick stair at the left with a wider dark brown top-lit garage at the right and brick planters.",
+          "windows": "Red stucco with dark shutters, paired French openings, short white brackets and two black-railed balconies.",
+          "access": "Walked from Cambridge to the 0.34 m raised landing at (-1907.34, 7384.75) and garage at (-1907.98, 7381). Both approaches stopped at the wall and cleared at least 5.18 m on return."
+        }
+      }
+    },
+    {
+      "id": "0065767",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "1795ed633ea1a34c7ee9b7443524f7c50471cef6348c90a98844c3542f546b77",
+      "date": "2016-10-04",
+      "photo": "98ed22824bf5e6f8c86cd7c2fe1d079ff44d3aa6bccabbe852a34c64d99b5fdd",
+      "model": "07128af78ae28912760e5252b5ecffe9a985c641b3b0135f8b3310d2255554ff",
+      "yaw": 2.917415681314316,
+      "note": "A wood-clad modern frontage was pasted across the projection of this tan home.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "5b2b38816faec60297507380597080662cb9eb07bf235180c29f06cf9447a2e1",
+        "note": "Traced the salmon garage and slim metal grille between the red balconies and the numbered mint frontage in two October views.",
+        "registration": {
+          "source": "1795ed633ea1a34c7ee9b7443524f7c50471cef6348c90a98844c3542f546b77",
+          "x": -1895.47,
+          "z": 7387.31,
+          "yaw": 2.917415681314316,
+          "recordedX": -1893.94,
+          "recordedZ": 7396.81
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "5b2b38816faec60297507380597080662cb9eb07bf235180c29f06cf9447a2e1",
+          "use": "Residential DAGid_35719_20261208. Attached residence with the private entry left of the garage and two upper levels.",
+          "roof": "Three levels under a mostly level roof, with the projecting room slightly above the recessed part of the front. The modeled high point is 77.86 m in the local elevation grid.",
+          "doors": "Metal grille on the left and a wide salmon panel garage on the right, both close to grade.",
+          "windows": "Tan stucco and pale trim around stacked three-part windows in the projecting right rooms, with narrow pairs on the left.",
+          "access": "Walked from Cambridge to the entrance at (-1905.37, 7392.24) and garage at (-1905.52, 7388.13). Both approaches stopped at the wall and cleared at least 5.24 m on return."
+        }
+      }
+    },
+    {
+      "id": "0071308",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "502e6d1dec3c6a864dd463cec12d701fd2fc29eea9ee2d75573b9fc81e871a0d",
+      "date": "2016-10-04",
+      "photo": "9fd6169a234e41f5ff8b84d5a3b9d9200a14109918e2b630dd7d30a6a05e4e4b",
+      "model": "25a38fa3daba616a799d7d672ab4828387dec4632d227976c29684f50bf5c385",
+      "yaw": 2.859977506521841,
+      "note": "The old front had generic doors and no trace of the mint projection or medallions.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "23f7fff75e35d882eb41f40c63929d740645e3c684e6213c6d60ab6acaa74cf2",
+        "note": "The tree crosses some upper windows. The adjacent views show a metal entry at the right and a broad left garage. Gate lettering is omitted.",
+        "registration": {
+          "source": "502e6d1dec3c6a864dd463cec12d701fd2fc29eea9ee2d75573b9fc81e871a0d",
+          "x": -1894.25,
+          "z": 7394.15,
+          "yaw": 2.859977506521841,
+          "recordedX": -1887.85,
+          "recordedZ": 7409.95
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "23f7fff75e35d882eb41f40c63929d740645e3c684e6213c6d60ab6acaa74cf2",
+          "use": "Residential DAGid_35720_20261208. Cambridge home between the tan projection and salmon gable. Its metal street gate serves the residence.",
+          "roof": "Three stacked levels with a straight roof, a taller projected front and two circular relief details. The modeled high point is 77.45 m in the local elevation grid.",
+          "doors": "Pale tan garage under the left projection with a separate metal gate to the right. Both openings meet the pavement.",
+          "windows": "Mint-green stucco, broad divided windows at the left, smaller pairs at the right and circular accents above both groups.",
+          "access": "Walked from Cambridge to the entrance at (-1905.01, 7394.71) and garage at (-1904.03, 7398.58). Both approaches stopped at the wall and cleared at least 5.24 m on return."
+        }
+      }
+    },
+    {
+      "id": "0068754",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "bdbda36a37b417411ff083bb4a6fa3c677e5b0e67b28970da67bc9fc02fbcbbf",
+      "date": "2016-10-04",
+      "photo": "e1082da4cb29f20c86ec3e33b1c57ae5404fb273e177dc4b83222d80ae65ba9e",
+      "model": "33a0d7808873b80205ee10c998ce97e629a5972d2027d66c439cc2d66559e34d",
+      "yaw": 3.011433042948299,
+      "note": "The texture of a neighboring square projection displaced the arched window and gable from this home.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "8d0b7da29531361b2087298fc2be88d8072cf8ef3bac1290f8b62846df5d7d61",
+        "note": "The mint-house angle resolves the right gate next to the utility pole. The gable angle shows the three lights above the driveway and the lower garage edge.",
+        "registration": {
+          "source": "bdbda36a37b417411ff083bb4a6fa3c677e5b0e67b28970da67bc9fc02fbcbbf",
+          "x": -1893.96,
+          "z": 7403.44,
+          "yaw": 3.011433042948299,
+          "recordedX": -1891.08,
+          "recordedZ": 7414.83
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8d0b7da29531361b2087298fc2be88d8072cf8ef3bac1290f8b62846df5d7d61",
+          "use": "Residential DAGid_35748_20261208. The salmon residence has a separate street grille right of a private panel garage.",
+          "roof": "Three levels with a short tile-edged gable over the middle bay in front of a level higher roof. The modeled high point is 77.32 m in the local elevation grid.",
+          "doors": "Tan paneled garage below the gable and a dark right entry with cross rail. The gate lettering is omitted.",
+          "windows": "Salmon and rust trim, one taller arched light between two straight windows in the projecting front, and smaller paired lights at right.",
+          "access": "Walked from Cambridge to the entrance at (-1903.93, 7402.24) and garage at (-1903.32, 7406.2). Both approaches stopped at the wall and cleared at least 5.23 m on return."
+        }
+      }
+    },
+    {
+      "id": "0059938",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "bbecd323abcdb199073db71c64cc9db3db20cf67a3f3f1242d01588eecdd4f99",
+      "date": "2016-10-04",
+      "photo": "55651b91d512b228f8d2c90d1922dfc4405f1e59fcd496435ff81dce93ad8dd2",
+      "model": "1e8f37b2d3ac3eefa21c66cf74bc8d49df07d012f5a2692a60899edf07dbadf2",
+      "yaw": 2.4429191277462157,
+      "note": "The neighboring salmon arch and garage occupied the wrong projection here.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "958522290a7885d220ecc3ae49847d5706bc5db69ca62795cfb03e713b677724",
+        "note": "The gray projecting bay, dark sills, left garage and metal right entry are placed from the October obliques. A blue car hides the lower gate and driveway in the matched view. Walked from Cambridge to the entrance at (-1901.73, 7409.72) and garage at (-1901.11, 7413.69). Both approaches stopped at the wall and cleared at least 5.23 m on return.",
+        "registration": {
+          "source": "bbecd323abcdb199073db71c64cc9db3db20cf67a3f3f1242d01588eecdd4f99",
+          "x": -1893.95,
+          "z": 7405.7,
+          "yaw": 2.4429191277462157,
+          "recordedX": -1886.11,
+          "recordedZ": 7419.03
+        }
+      }
+    },
+    {
+      "id": "0068325",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "dc42a4bc10cc2380e549ad49469ee19240ef02cd5189654cb99091a6d70675a7",
+      "date": "2016-10-04",
+      "photo": "bc3aef7085bc5dbcc7ee762c962ce0abb9042cfae117bc79b061cc73ddd752ee",
+      "model": "3751fbb5545ca96380c0fa27aa86033666c27b5a3e23b8ec351437bfaa1c6f81",
+      "yaw": 3.038062746820643,
+      "note": "Plain ground windows and a small red door replaced the garage and left gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "98e71bb7d234137627a24a1f84272feba39c27c37373305384134d6877e2e118",
+        "note": "The pale facade and green ledges align with the paired gray projections. A van hides the lower left gate in the clearest view. The gate position is provisional. Walked from Cambridge to the entrance at (-1900.45, 7422.33) and garage at (-1900.75, 7418.3). Both approaches stopped at the wall and cleared at least 5.24 m on return.",
+        "registration": {
+          "source": "dc42a4bc10cc2380e549ad49469ee19240ef02cd5189654cb99091a6d70675a7",
+          "x": -1890.43,
+          "z": 7418.72,
+          "yaw": 3.038062746820643,
+          "recordedX": -1887.5,
+          "recordedZ": 7425.46
+        }
+      }
+    },
+    {
+      "id": "0054782",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "d8d079c6991aa443e360b2e9831d4937deb9181c0202f1fccd514f0eb6375742",
+      "date": "2016-10-04",
+      "photo": "d2ea183682d9c01ba3b86dbd6c17c1eea257e39a0ae6eadaf277a202cb5bf8aa",
+      "model": "cbe50d1b6ac8ff639fcdd7da049e96bd9772a5222a37492a5d626e59909b84c0",
+      "yaw": 3.1190361093506724,
+      "note": "A photograph of a pale bay with a pink garage displaced the ochre house with the red bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "4b5e78a93e7649ab97ca0dd28a5f080851ca8e08798b22f3fd63df897d6de75c",
+        "note": "The angle past the van and a second more frontal view agree on the canted red trim and entrance handedness. The street number itself is omitted.",
+        "registration": {
+          "source": "d8d079c6991aa443e360b2e9831d4937deb9181c0202f1fccd514f0eb6375742",
+          "x": -1889.25,
+          "z": 7426.9,
+          "yaw": 3.1190361093506724,
+          "recordedX": -1885.87,
+          "recordedZ": 7434.21
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4b5e78a93e7649ab97ca0dd28a5f080851ca8e08798b22f3fd63df897d6de75c",
+          "use": "Residential DAGid_35751_20261208. Three-level residence between the paired gray projections and the first pink garage of the two-level row.",
+          "roof": "Level high roof above the third floor, independent of the lower projecting bay. The modeled high point is 76.95 m in the local elevation grid.",
+          "doors": "A tan paneled garage under the red bay on the left and a separate metal entrance screen to the right.",
+          "windows": "Ochre wall with a red canted bay and divided center glazing over the garage, plus red-trimmed pairs to the right.",
+          "access": "Walked from Cambridge to the entrance at (-1898.71, 7424.56) and garage at (-1898.09, 7428.58). Both approaches stopped at the wall and cleared at least 5.24 m on return."
+        }
+      }
+    },
+    {
+      "id": "0077130",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "d8d079c6991aa443e360b2e9831d4937deb9181c0202f1fccd514f0eb6375742",
+      "date": "2016-10-04",
+      "photo": "cde44280da97ca19f1383b4cb2181273fe7e3554e1599199204da883f68286a8",
+      "model": "78b8c0918246fbc67bcfd374f9ed7ffc8733703ad86a3dd080a99a7342fff01f",
+      "yaw": 2.427979971363893,
+      "note": "The old three-story wall had neither a pink garage nor a recessed portal.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "c3271a84df95cc67d0d43fd5462c1e27cbc9dfd04b585837488bbbe127b15798",
+        "note": "The medallion, curved center pane, pink garage and open left passage are visible. The private threshold behind the passage is hidden, so its depth is an estimate. Walked from Cambridge to the recessed entry at (-1896.93, 7438) and garage at (-1896.45, 7434.03). Both approaches stopped at the wall and cleared at least 5.24 m on return.",
+        "registration": {
+          "source": "d8d079c6991aa443e360b2e9831d4937deb9181c0202f1fccd514f0eb6375742",
+          "x": -1889.59,
+          "z": 7428.55,
+          "yaw": 2.427979971363893,
+          "recordedX": -1885.87,
+          "recordedZ": 7434.21
+        }
+      }
+    },
+    {
+      "id": "0083356",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "691a16760085af6abe17e52a8f26c126b7138a16b3af1d6983ad07af40a7b898",
+      "date": "2016-10-04",
+      "photo": "270a91c2b3789e71b8fc86e41a2257470d053c2f634c48c809b9755960bad05c",
+      "model": "a5ee3c85074142f3e854cb15e71caca3919d46774216bbb1ec19e811caa8fd19",
+      "yaw": 3.3401906516923385,
+      "note": "A blue three-story block with small windows and no garage replaced two projecting bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "c30f8b2a330abbe7045376dff6394713d6918c62c46484975c100491a3ad452c",
+        "note": "The door is behind a pole in the first view. An overlapping view centered on the adjacent twin gables shows the separate left gate and approach.",
+        "registration": {
+          "source": "691a16760085af6abe17e52a8f26c126b7138a16b3af1d6983ad07af40a7b898",
+          "x": -1885.97,
+          "z": 7444.31,
+          "yaw": 3.3401906516923385,
+          "recordedX": -1880.81,
+          "recordedZ": 7443.35
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c30f8b2a330abbe7045376dff6394713d6918c62c46484975c100491a3ad452c",
+          "use": "Residential DAGid_35740_20261208. A two-level house with an individual entry and garage alongside the pink-garage house.",
+          "roof": "A red tile gable on the right and lower eave on the left over two bays, rising to a deeper transverse ridge. The modeled high point is 77.41 m in the local elevation grid.",
+          "doors": "A dusky rose garage under the broader right bay and a narrow gated opening at the left.",
+          "windows": "Light tan walls with two faceted bays and a shallow plaster arch over the wider central opening.",
+          "access": "Walked from Cambridge to the entrance at (-1894.78, 7445.38) and garage at (-1895.34, 7441.72). Both approaches stopped at the wall and cleared at least 5.24 m on return."
+        }
+      }
+    },
+    {
+      "id": "0079252",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "956bdba942e04ceb990fe8b5e78d33754cd7512ea29e5cafd1f48f7e42030240",
+      "date": "2016-10-04",
+      "photo": "65748ef1ea00e396d1af7a233ea8f5ee2b8d304ccbc698dd01a7cf7a85c836cc",
+      "model": "eafc8213fe7238343e2e83d036d95dec594c49bb31735cf2c226adf521519898",
+      "yaw": 2.8401704832714456,
+      "note": "The old pink three-level block had a row of windows in place of the driveway and no gables.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "ed6ecb79cc1fe86bb683d4ae90238f344f51beab836860f8d76f34154ecab32c",
+        "note": "Confirmed the orange-brown garage, two raised gables and the grille at the left. The reverse angle past the motorcycle shows the extended drive.",
+        "registration": {
+          "source": "956bdba942e04ceb990fe8b5e78d33754cd7512ea29e5cafd1f48f7e42030240",
+          "x": -1885.15,
+          "z": 7446.93,
+          "yaw": 2.8401704832714456,
+          "recordedX": -1882.09,
+          "recordedZ": 7448.28
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ed6ecb79cc1fe86bb683d4ae90238f344f51beab836860f8d76f34154ecab32c",
+          "use": "Residential DAGid_35741_20261208. House with an attached garage between two homes with single raised gables.",
+          "roof": "Two residential levels with paired tile-edged front gables, leading to a higher transverse roof at mid-depth. The modeled high point is 77.35 m in the local elevation grid.",
+          "doors": "Warm orange-brown panel garage on the right. The dark metal gate stands in a narrow arched opening on the left.",
+          "windows": "Matching light stucco upper bays with angled sides, tall sash openings and a narrow sill band.",
+          "access": "Walked from Cambridge to the entrance at (-1893.61, 7452.72) and garage at (-1894.18, 7449.18). Both approaches stopped at the wall and cleared at least 5.25 m on return."
+        }
+      }
+    },
+    {
+      "id": "0081802",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "dade397a180f7079b29529ee705da5ef3eadb868897ad63d093a1568a0109661",
+      "date": "2016-10-04",
+      "photo": "f32f71ab928f65fe477ec2dbe4d269750a04d86e01c7f35b8aa24a8ff5e99d64",
+      "model": "07fa6a89947e3fedd13de8b98cad77795c5445c56ee375d5660a55b20874b146",
+      "yaw": 2.7375980525911197,
+      "note": "The plain block had no broad garage along the slope or projecting upper rooms.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "2468c554adcd9959c9325d4e8115dbfdb98ec46e8bc956d184996e86b9103de3",
+        "note": "The sun crosses the roof in the main frame. Two adjoining views show the single gable and left gate clear of the pole.",
+        "registration": {
+          "source": "dade397a180f7079b29529ee705da5ef3eadb868897ad63d093a1568a0109661",
+          "x": -1883.89,
+          "z": 7453.25,
+          "yaw": 2.7375980525911197,
+          "recordedX": -1880.08,
+          "recordedZ": 7449.31
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2468c554adcd9959c9325d4e8115dbfdb98ec46e8bc956d184996e86b9103de3",
+          "use": "Residential DAGid_35742_20261208. The next-to-corner home has one gated entrance beside a broad private drive.",
+          "roof": "Two levels, a tile-edged right gable with shallow arch and lower eave over the left bay. A transverse ridge crosses the lot. The modeled high point is 77.24 m in the local elevation grid.",
+          "doors": "A light blush paneled garage to the right of a separate narrow gated opening near the corner driveway.",
+          "windows": "Ivory stucco, a wider canted window bay on the right and a smaller angular bay to the left.",
+          "access": "Walked from Cambridge to the entrance at (-1892.33, 7460.19) and garage at (-1892.96, 7456.57). Both approaches stopped at the wall and cleared at least 5.25 m on return."
+        }
+      }
+    },
+    {
+      "id": "0069817",
+      "segment": "3626000",
+      "angle": 4,
+      "baseline": "c80fcb52ad8c5c82011eada00800c44b18112b04",
+      "source": "edda19e54966241cbeb6879c15c75ea282045cb0ef7e8203571b04d6bba445ed",
+      "date": "2016-10-04",
+      "photo": "08c45ba4d22756df20b4ab52a533823d0407fe3f5568ac27e0fa570f54672c0e",
+      "model": "667bdca8322f8945a7186cea78a7fb695f74257567d3952a8d3a4af6472019bb",
+      "yaw": 2.875901705243456,
+      "note": "The old flat three-story corner omitted a private drive, the double gables on Wayland and the inset side passage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "oxford-north",
+        "model": "b5a2069ebd28332966357bfff08fe8a46050a294478c8095ad9e6e3fdfbed7eb",
+        "note": "Matched the Cambridge garage, tall medallion bay, open recess and the Wayland return with a projecting bay, central glass stair, high slot lights and two barred lower windows. The interior door is hidden behind the open recess. Keep the entry depth provisional. Walked from Cambridge to the recessed entry at (-1892.04, 7467.91) and garage at (-1891.57, 7464.08). Both approaches stopped at the wall and cleared at least 5.24 m on return.",
+        "registration": {
+          "source": "edda19e54966241cbeb6879c15c75ea282045cb0ef7e8203571b04d6bba445ed",
+          "x": -1882.18,
+          "z": 7462.12,
+          "yaw": 2.875901705243456,
+          "recordedX": -1879.15,
+          "recordedZ": 7453.02
         }
       }
     }

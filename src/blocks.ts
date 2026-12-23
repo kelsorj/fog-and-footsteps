@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750259001011',
+    image: 'oxfordarches',
+    title: 'Three arches',
+    note: 'The tiled balcony has a triple arch above the garage and a narrow gated entrance at left.',
+    id: '0037648',
+    shot: '371492044175790',
+  },
+  {
+    code: '060750259001011',
+    image: 'oxfordright',
+    title: 'Oxford steps',
+    note: 'The brick garage and separate right-hand stair replace a cut-off facade image.',
+    id: '0133265',
+    shot: '874440409802867',
+  },
+  {
+    code: '060750259001011',
+    image: 'baconedge',
+    title: 'Bacon and Oxford',
+    note: 'The corner house has a shingle band above the entrance steps.',
+    id: '0135525',
+    shot: '874440409802867',
+  },
+  {
+    code: '060750259001011',
+    image: 'waylandpink',
+    title: 'Wayland gables',
+    note: 'Two small red gables sit above a pink garage.',
+    id: '0079173',
+    shot: '137800235031591',
+  },
+  {
+    code: '060750259001011',
+    image: 'cambridgegables',
+    title: 'Cambridge gables',
+    note: 'The paired gables and entrance replace a plain wall of apartment windows.',
+    id: '0079252',
+    shot: '286522879780518',
+  },
+  {
     code: '060750112004001',
     image: 'vjgrocery',
     title: 'V J Grocery',

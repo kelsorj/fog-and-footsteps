@@ -63,6 +63,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Yosemite Marsh | 1,156 | 1 | Approached both modeled doors and checked the footprint from Oxford and the park path. |
 | Mason at Dawson | 1,159 | 3 | Climbed two Mason stairs and went through the Clay arch. Checked both sidewalks, the basement doors, garage and corner. |
 | Clay at Taylor | 1,162 | 5 | Walked the Taylor and Clay sidewalks in both directions, checked the shops, entered both porches and approached the gates and blue garage. |
+| Oxford, Bacon, Cambridge and Wayland | 1,180 | 5 | Approached 29 entrances and 29 garages, including 13 raised landings. Returned at least 5.15 m from each one. |
+
+## Oxford, Bacon, Cambridge and Wayland
+
+All 40 street-facing homes on the [Oxford and Cambridge block](http://127.0.0.1:5175/blocks.html#060750259001011) have been compared from the sidewalk or street. Of the 29 in this group, 18 passed the five checks. The 2016 photographs are aligned by house order and corners. The 2023 roof returns supply a separate height check. The approach to a modeled door alone cannot establish that a hidden door is correct.
+
+Three arches ([before](../public/audit/changes/oxfordarches-before.png), [after](../public/audit/changes/oxfordarches-after.png)) · Oxford steps ([before](../public/audit/changes/oxfordright-before.png), [after](../public/audit/changes/oxfordright-after.png)) · Bacon and Oxford ([before](../public/audit/changes/baconedge-before.png), [after](../public/audit/changes/baconedge-after.png)) · Wayland gables ([before](../public/audit/changes/waylandpink-before.png), [after](../public/audit/changes/waylandpink-after.png)) · Cambridge gables ([before](../public/audit/changes/cambridgegables-before.png), [after](../public/audit/changes/cambridgegables-after.png))
 
 ## Clay at Taylor
 
