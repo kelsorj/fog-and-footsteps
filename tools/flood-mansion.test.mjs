@@ -77,3 +77,46 @@ test('1000 California has a stepped profile, gated stair and open sidewalks with
   for (const s of batch.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
   assert.ok(batch.instances.size + batch.surfaces.size <= 15)
 })
+
+test('Mason row follows the grade, keeps the passage gated and rejects changed survey rings', async (t) => {
+  const { architecture, measuredRoof, Batch, ground } = await district(t)
+  const lots = JSON.parse(readFileSync('public/city/block-1-1.json')).buildings
+  const expected = {
+    '0058920': 94.24,
+    '0059157': 92.69,
+    '0097278': 91.19,
+    '0085369': 89.74,
+    '0068853': 87.13,
+    '0075274': 85.27,
+    '0108658': 83.53,
+    '0079037': 82.57,
+    '0040029': 80.69,
+  }
+  const batch = new Batch(ground, { leaves: {} })
+  const walls = [],
+    boxes = []
+  const physics = { wall: (p) => walls.push(p), box: (...args) => boxes.push(args) }
+  for (const [id, top] of Object.entries(expected)) {
+    const lot = lots.find((q) => q.id === id)
+    const source = structuredClone(lot)
+    architecture(batch, [lot], physics)
+    assert.deepEqual(lot, source)
+    const wall = walls.at(-1)
+    const east = wall.filter(([x]) => x > -158)
+    assert.equal(east.length, 2)
+    const z = (east[0][1] + east[1][1]) / 2
+    assert.equal(measuredRoof(lot, -159, z), top)
+    assert.equal(measuredRoof(lot, -155, z), lot.base)
+  }
+  assert.equal(walls.length, 9)
+  assert.ok(boxes.find(([x, , z]) => x === -158.04 && z === 32.93))
+  assert.ok(batch.surfaces.has('clubFence'))
+  assert.ok(!batch.surfaces.has('label'))
+  assert.ok(batch.instances.size + batch.surfaces.size <= 12)
+  for (const s of batch.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+  for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
+  const changed = structuredClone(lots.find((b) => b.id === '0059157'))
+  changed.p[4][0] += 8
+  architecture(batch, [changed], physics)
+  assert.deepEqual(walls.at(-1), changed.p)
+})

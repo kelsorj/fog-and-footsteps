@@ -399011,6 +399011,312 @@
           "access": "Walked north from California to the closed gate at z = -14.27 m, south of the steps. Traversed the four exterior sidewalks past the stair, side wings and rear vehicle gate."
         }
       }
+    },
+    {
+      "id": "0058920",
+      "segment": "9605000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "85b42398d687ec3bb27332ecd5db6cbc63ac552ecb67938fc2049e2c2f43fe22",
+      "date": "2025-08-23",
+      "photo": "a970968b1e2d882f30dee6eb8037f98e7a01878638b2ad0711bf03e07f39140e",
+      "model": "b8030d235d26af0782f311e3c5a808c6fa3548efa8e665b6d215638b16ebc048",
+      "yaw": 3.04,
+      "note": "The exposed brick shell had a continuous pale base with no side gate or planting.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-west",
+        "model": "e28e36b71e4fc7be8387914151bc992482c553725d2acf6650dfc6278eed4278",
+        "note": "Checked the tan bay, red window base, stepped brick planter and iron gate from Mason and the oblique Nob Hill Place view. Approaches stopped at the planter and gate. The door behind the side gate remains unresolved.",
+        "registration": {
+          "source": "85b42398d687ec3bb27332ecd5db6cbc63ac552ecb67938fc2049e2c2f43fe22",
+          "x": -149.86,
+          "z": 37.21,
+          "yaw": 3.04,
+          "recordedX": -149.86,
+          "recordedZ": 37.21
+        }
+      }
+    },
+    {
+      "id": "0059157",
+      "segment": "9605000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "0289efc2f8d58b70b7799fafe865652bc691044e27804801db48221faaf724d0",
+      "date": "2025-08-23",
+      "photo": "bbf97f96edc06672677420fa91c9783ac431f33b1fa8bc9e217858a36591c9cd",
+      "model": "4c93f556ed0327f49294a62fcd817c3f5fbf9228bfdf211e9e96a84f5ee6cd21",
+      "yaw": 3.18,
+      "note": "A brick corner with stepped window panels had no entrance in the street view.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-west",
+        "model": "0ec8d19277bdc94ad1c46ecf596d946b033844ce32b0bf66d5706858e85ab7c3",
+        "note": "Matched the black surround and pale upper bay to the white house above the rose facade. Checked its separate hedge and door.",
+        "registration": {
+          "source": "0289efc2f8d58b70b7799fafe865652bc691044e27804801db48221faaf724d0",
+          "x": -149.61,
+          "z": 44.61,
+          "yaw": 3.18,
+          "recordedX": -149.61,
+          "recordedZ": 44.61
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0ec8d19277bdc94ad1c46ecf596d946b033844ce32b0bf66d5706858e85ab7c3",
+          "use": "Residential DAGid_77703_20261208. White house between the red garden wall and the rose house on Mason.",
+          "roof": "Three upper rows above the garden level, the upper two on a single angled projection. The measured roof steps down to 92.69 m.",
+          "doors": "Dark arched entrance on the downhill left. Three small windows face the hedge to its right.",
+          "windows": "Black frame around three groups of pale divided windows under an angled cream bay and toothed molding.",
+          "access": "Walked across the left threshold to the door at x = -157.43 m and back out past the raised bed."
+        }
+      }
+    },
+    {
+      "id": "0097278",
+      "segment": "13309000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "8345628df55e25dd62142246759fac2401616d3fde80f09b0529a26c439b9d93",
+      "date": "2021-08-11",
+      "photo": "3e984b8322c519c5be3ae4157ff22ccf32831186a3c8fb672ea5f957a21dba91",
+      "model": "7b7ce7df56d7499c65fa7572ba1a4da0e33b54d734182256b80b1649d18e78a6",
+      "yaw": 3.11,
+      "note": "The original tan window wall omitted the rose finish, projecting bay and arched entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-west",
+        "model": "169fd862d496b516e9904d33b4f0dcbd0124f3f9d2cd154d24ddb1eec62c2d58",
+        "note": "Used the unobstructed 2021 view and checked the same door and trim from next door in 2025. The scaffolding in the older view belonged to its downhill neighbor.",
+        "registration": {
+          "source": "8345628df55e25dd62142246759fac2401616d3fde80f09b0529a26c439b9d93",
+          "x": -149.38,
+          "z": 50.65,
+          "yaw": 3.11,
+          "recordedX": -149.38,
+          "recordedZ": 50.65
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "169fd862d496b516e9904d33b4f0dcbd0124f3f9d2cd154d24ddb1eec62c2d58",
+          "use": "Residential DAGid_77704_20261208. Rose house between the black-trimmed and pale yellow fronts.",
+          "roof": "Four visible levels with a stepped cornice over the central upper projection. The main roof returns cluster near 91.19 m.",
+          "doors": "A red-brown door in a light arch on the left, low windows behind the uphill hedge on the right.",
+          "windows": "Pink walls, cream divided lights in three groups and a projecting upper bay with pale horizontal moldings.",
+          "access": "Walked the door line at z = 53.13 m to x = -157.43 m and back onto the sloping sidewalk beside the hedge."
+        }
+      }
+    },
+    {
+      "id": "0085369",
+      "segment": "13309000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "dfa96f99e434d862ac136f3b541ffe7b4aa22d5270bcf5d182da6b99247fa573",
+      "date": "2025-08-23",
+      "photo": "7d2a421d9b2c1cba42f8a609a726531320be91505768db05a5f6e1f3262b3bf5",
+      "model": "cb50ab341c6bd93b6e7c80d6de2913bfc457ceff934ae9d0b201efaa6ba5fbb4",
+      "yaw": 3.26,
+      "note": "The game showed dark brick with no flower boxes, arch or entry path.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-west",
+        "model": "0f4c868f00b34e4f5311c85eae7693604b1ebed19c23dbb5496c37a72a11a7c6",
+        "note": "Rechecked the cream front between the rose house and the blue paired bays, including the raised planting on each side of the low windows.",
+        "registration": {
+          "source": "dfa96f99e434d862ac136f3b541ffe7b4aa22d5270bcf5d182da6b99247fa573",
+          "x": -149.5,
+          "z": 57.88,
+          "yaw": 3.26,
+          "recordedX": -149.5,
+          "recordedZ": 57.88
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0f4c868f00b34e4f5311c85eae7693604b1ebed19c23dbb5496c37a72a11a7c6",
+          "use": "Residential DAGid_77705_20261208. Pale yellow residence immediately uphill of the blue building with three entry doors.",
+          "roof": "Low parapet above a two-level canted bay and a wider window row over the entry. The main roof is near 89.74 m.",
+          "doors": "Black door in the downhill pale arch. The uphill strip of lower lights is screened by planted beds.",
+          "windows": "Three dark flower boxes below divided windows, a cream center projection and a separate narrow uphill sash.",
+          "access": "Approached at z = 59.28 m, reached the entrance at x = -157.43 m and stepped back between the neighboring stair and garden."
+        }
+      }
+    },
+    {
+      "id": "0068853",
+      "segment": "13309000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "343c865ee328da420f0d1a63e7a21b6afa3d701785a746e47e96d92a5064f01a",
+      "date": "2025-08-23",
+      "photo": "5e518f579017da30a08e54744cb303a686aa528a8a54f4a210c10684e2272b7d",
+      "model": "a0556c60f3a5dd68be23bf6f7792fe96fbcfa2f7d99fb6fdfc9a0b1c72d721b4",
+      "yaw": 3.18,
+      "note": "One brown door and regular windows replaced the stepped triple entry and two bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-west",
+        "model": "2d24d2dfd63f30a9050f1596c48c465cd19d1548388261de54a67b720adb0f34",
+        "note": "Matched the right stair and the exposed lower openings. Checked the left railing again after fitting both ends to the slope.",
+        "registration": {
+          "source": "343c865ee328da420f0d1a63e7a21b6afa3d701785a746e47e96d92a5064f01a",
+          "x": -149.46,
+          "z": 64.4,
+          "yaw": 3.18,
+          "recordedX": -149.46,
+          "recordedZ": 64.4
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2d24d2dfd63f30a9050f1596c48c465cd19d1548388261de54a67b720adb0f34",
+          "use": "Residential DAGid_77706_20261208. Pale blue multi-entry residence below the last single-bay house.",
+          "roof": "Two rows of paired bays over the entry floor, with basement openings exposed downhill. Low eave below the 87.13 m roof.",
+          "doors": "Three side-by-side doors at the top of the right flight and a wide window to the left.",
+          "windows": "Pair of angular blue bays with pale sash surrounds, dark divided lower window and iron railing outside the basement.",
+          "access": "Walked the right steps to x = -157.30 m and returned to the sidewalk at z = 62.36 m clear of the rail."
+        }
+      }
+    },
+    {
+      "id": "0075274",
+      "segment": "13309000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "6beb8ad889fa21811b8c71f54f90aa6e1588dd49b4ac575f4ec00d8e88c1ff4b",
+      "date": "2025-08-23",
+      "photo": "79e36136ac3f13ad383a182346f6764baa1913f13f3d18f3c8e20eb206595fc4",
+      "model": "a1bab6040eee3f2ad0aa621461c26b0a5ab92063bb354c6f41f21ba5f7131cfd",
+      "yaw": 2.86,
+      "note": "A dark centered entrance and mottled plaster replaced the double doors and yellow bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-west",
+        "model": "8c21e928b988038b69b68de481546a1b582559ccc5334f44f55caa74d3228de5",
+        "note": "Checked the cream window bands, blue doors, exposed downhill base and steps in the paired view and the adjacent uphill frame.",
+        "registration": {
+          "source": "6beb8ad889fa21811b8c71f54f90aa6e1588dd49b4ac575f4ec00d8e88c1ff4b",
+          "x": -149.39,
+          "z": 69.51,
+          "yaw": 2.86,
+          "recordedX": -149.39,
+          "recordedZ": 69.51
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8c21e928b988038b69b68de481546a1b582559ccc5334f44f55caa74d3228de5",
+          "use": "Residential DAGid_159222_20261208. Golden yellow residence between the blue triple entry and the taupe building.",
+          "roof": "Low roof at 85.27 m over two stacked levels of paired projections and a partly exposed basement downhill.",
+          "doors": "Uphill pair of deep blue doors on a short stair under the right bay, inset behind the facade trim.",
+          "windows": "Cream horizontal bands and surrounds on ochre twin bays with a broad lower window on the left.",
+          "access": "Reached the door pair at x = -157.30 m from z = 69.37 m and walked down to the public path again."
+        }
+      }
+    },
+    {
+      "id": "0108658",
+      "segment": "13309000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "e857d679bf8290b76d9a2e57e7df54e876f13db6f01550eeba25a2dcc22b8c42",
+      "date": "2025-08-23",
+      "photo": "a854d05e069c09fe8119a6bda635380a2b818200e2dfccb609bf63d42f0eccd5",
+      "model": "6113ddd5e08b7587acc180e0f8227c02d32bf5eb6c535f3746e6f3bdccaa81dd",
+      "yaw": 3.21,
+      "note": "Flat brown wall and central blue door omitted the twin bays, arched uphill threshold and downhill lower door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-west",
+        "model": "1617ad787f3eb97f161a7d47524dd424703bd438322d9b170d3f97ed3a1a02b2",
+        "note": "Compared the top floor from the downhill and uphill views. Only the intermediate floor has projecting bays here.",
+        "registration": {
+          "source": "e857d679bf8290b76d9a2e57e7df54e876f13db6f01550eeba25a2dcc22b8c42",
+          "x": -149.34,
+          "z": 78.57,
+          "yaw": 3.21,
+          "recordedX": -149.34,
+          "recordedZ": 78.57
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1617ad787f3eb97f161a7d47524dd424703bd438322d9b170d3f97ed3a1a02b2",
+          "use": "Residential DAGid_77707_20261208. Taupe residence uphill of the two burgundy-leaved trees.",
+          "roof": "Flat upper row under a bracketed eave at 83.53 m, one row of twin bays below and a downhill basement.",
+          "doors": "Short red stair leads to a door in a pale arch on the right. A smaller dark lower opening sits at the left.",
+          "windows": "White-edged projecting windows, broad divided lights below the left bay and narrow light beside the entry.",
+          "access": "Walked up the right stair at z = 77.06 m to x = -157.20 m, then back to the sloped sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0079037",
+      "segment": "13309000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "f6929eb871598ea869edc48389c537b55e6cc160f80ceecbb97564cc21909e49",
+      "date": "2025-08-23",
+      "photo": "ca795bd8b302f624bea58d60b415cf664a56984adbd7b15015e42afa24f415a6",
+      "model": "8c8a8ef9f7ecf4d5a6d518796ada9108a7e567c58feb28a0635eb2eab125a0ab",
+      "yaw": 3.34,
+      "note": "Stepped tan panels and no visible entrance beneath the green trees.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-west",
+        "model": "4d1cf7201102faad9e5334face87a535f2a956070bc5162d48c7e97da5d18a64",
+        "note": "Used a second view from uphill to see the doorway past the trunks and the neighboring frame to check the stepped bay tops. The trees still hide part of the wall.",
+        "registration": {
+          "source": "f6929eb871598ea869edc48389c537b55e6cc160f80ceecbb97564cc21909e49",
+          "x": -149.29,
+          "z": 86.98,
+          "yaw": 3.34,
+          "recordedX": -149.29,
+          "recordedZ": 86.98
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4d1cf7201102faad9e5334face87a535f2a956070bc5162d48c7e97da5d18a64",
+          "use": "Residential DAGid_77708_20261208. Brown-sided house above the green corner building and below the taupe arch.",
+          "roof": "Two square projecting upper stacks above the entry. Short stepped caps finish above the main roof near 82.57 m.",
+          "doors": "Small raised dark entry on the uphill right, a narrow side light and a broad window downhill.",
+          "windows": "Horizontal brown siding with dark divisions in the rectangular windows behind two burgundy street trees.",
+          "access": "Approached from between the two trees at z = 83.4 m, reached the right entry at x = -157.20 m and returned to the sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0040029",
+      "segment": "13309000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "945e791484b8f0d34d37b0fd4510293ad7a0b668b2acd6027c4ff4b563479381",
+      "date": "2021-08-11",
+      "photo": "6ce26fa84a1582cde17414d5585ac4ed525285954e7e708e9637309319f8e4d8",
+      "model": "d97034fe3ccd12d9bb7d229b3749b3fa2663ae0b2722fa3a59ab3d1e200daac3",
+      "yaw": -1.57,
+      "note": "The game used generic residential windows around the corner instead of separate Pine shopfronts.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-west",
+        "model": "7ccd80aa832e4bcfce0ce14dce518e47c6e1fd888cd9d84dcbac1e62e07a32d5",
+        "note": "Matched the Pine storefront bands and arched entry, then checked the solid Mason return and its paired bays and iron escape. Tenant lettering and temporary posters are omitted.",
+        "registration": {
+          "source": "945e791484b8f0d34d37b0fd4510293ad7a0b668b2acd6027c4ff4b563479381",
+          "x": -171.7,
+          "z": 103.95,
+          "yaw": -1.57,
+          "recordedX": -171.7,
+          "recordedZ": 103.95
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "7ccd80aa832e4bcfce0ce14dce518e47c6e1fd888cd9d84dcbac1e62e07a32d5",
+          "use": "Retail DAGid_77709_20261208. Street retail on Pine beneath upper windows at the southwest end of the row. No storefront doors facing up Mason.",
+          "roof": "Two upper rows of bays on the green corner, a cornice above them and a measured low roof at 80.69 m.",
+          "doors": "Separate street-level display fronts west of a pale arched entrance and a darker frontage east of it.",
+          "windows": "Green wall with pale angular bays and a central iron fire escape on Mason. Rust and burgundy bands above Pine glazing.",
+          "access": "Approached the arch from Pine at x = -166 m, stopped at z = 96.64 m and backed out. Walked around the Mason corner past its blank ground floor."
+        }
+      }
     }
   ]
 }

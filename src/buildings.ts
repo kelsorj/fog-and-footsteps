@@ -1,3 +1,4 @@
+import { masonRow } from './masonRow'
 import { residentialDoor } from './residentialEntry'
 import { lookup } from './roofTones'
 import { shopWall, storefront } from './shopfront'
@@ -99,6 +100,7 @@ export function architecture(
     const { p, id, base } = item
     const r = random(Number(id))
     const fair = !!physics && id === '0000210'
+    if (physics && masonRow(b, physics, item)) continue
     if (physics && id === '0001136' && p.length === 34 && p[0][0] === -180.38) {
       floodMansion(b, physics, item)
       continue

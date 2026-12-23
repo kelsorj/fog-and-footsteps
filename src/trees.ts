@@ -58,7 +58,9 @@ export function groves(b: Batch, world: Walker, trees: V[]) {
     b.solid('cone', trunk, x, y + h / 2, z, 0.33 * scale, h, 0.33 * scale)
     world.box(x, y + 1.65, z, 0.27 * scale, 3.32, 0.27 * scale)
     shadow(b, x, z, 2.46, 2.46, 0.189)
-    const color = choose([0x8caa5b, 0x79a255, 0x587e43, 0x6b9146, 0xaeb871], r)
+    // The two trees above Pine on Mason have burgundy foliage.
+    const plum = x > -155 && x < -153 && z > 84 && z < 89
+    const color = choose(plum ? [0x692e3d, 0x673544] : [0x8caa5b, 0x79a255, 0x587e43, 0x6b9146, 0xaeb871], r)
     const count = Math.abs(z) < 110 ? 7 : 4
     for (let j = 0; j < count; j++) {
       const a = 2.4 * j + r() * 0.4
