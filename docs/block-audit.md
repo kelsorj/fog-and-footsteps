@@ -62,6 +62,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Oxford near Wayland | 1,156 | 3 | Tested 22 approaches and returns to individual entrances and garages. Checked the Wayland side of the corner house. |
 | Yosemite Marsh | 1,156 | 1 | Approached both modeled doors and checked the footprint from Oxford and the park path. |
 | Mason at Dawson | 1,159 | 3 | Climbed two Mason stairs and went through the Clay arch. Checked both sidewalks, the basement doors, garage and corner. |
+| Clay at Taylor | 1,162 | 5 | Walked the Taylor and Clay sidewalks in both directions, checked the shops, entered both porches and approached the gates and blue garage. |
+
+## Clay at Taylor
+
+At [Clay and Taylor](http://127.0.0.1:5175/blocks.html#060750112004001) the game now distinguishes [V J Grocery](https://www.sf.gov/sites/default/files/2024-08/item_2h._lbr-2021-22-001_vj_grocery.pdf), the cleaners and [Nob Hill Cafe](https://www.nobhillcafe.com/contact) under one residential building. The awnings and grille are simplified. The six nearby homes include two accessible porches and four entrances that still need clearer photos.
+
+V J Grocery ([before](../public/audit/changes/vjgrocery-before.png), [after](../public/audit/changes/vjgrocery-after.png)) · White porch ([before](../public/audit/changes/claywhite-before.png), [after](../public/audit/changes/claywhite-after.png)) · Sage arch ([before](../public/audit/changes/claysage-before.png), [after](../public/audit/changes/claysage-after.png)) · Sproule Lane ([before](../public/audit/changes/sprouleturret-before.png), [after](../public/audit/changes/sprouleturret-after.png)) · Buff brick gate ([before](../public/audit/changes/claybuff-before.png), [after](../public/audit/changes/claybuff-after.png))
 
 ## Mason at Dawson
 

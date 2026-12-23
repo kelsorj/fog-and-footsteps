@@ -401741,6 +401741,215 @@
           "access": "Climbed from Clay to the inner door at z = -190.60. The garage and adjacent wall stop movement at z = -197.65. Walked both ways around the corner and checked three closed Mason bays at x = -138.62."
         }
       }
+    },
+    {
+      "id": "0057607",
+      "segment": "4100000",
+      "angle": 4,
+      "baseline": "40832ca8b4ec2132bea15776db4f80aebc85f7a0",
+      "source": "4b2ac9896b16ba7d9a3dfcdfd1ee69b4d8c67bae1d7f57cc84aef49a7614718f",
+      "date": "2022-06-10",
+      "photo": "7b2b3b8e23b2ad51e62aede2beb7d2dc44900da060cd1d04bb970b4a925103cb",
+      "model": "429652b2e6abf4a9bf0a935918577de42c85f24590d7c065322c67be35120ccf",
+      "yaw": 1.548,
+      "note": "Two generic doors and full-height bays left no room for the garage or open porch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-white-bays",
+        "model": "515ab2f9c1ee9d730589a70a7012df2e74508a5a70e42d7e4347245df849d9ad",
+        "note": "Compared again across Clay and from the 2025 sidewalk view into the recess. The upper windows now project above a gray base. The entrance, garage and separate utility door follow the slope. The supports and door hardware are simplified.",
+        "registration": {
+          "source": "4b2ac9896b16ba7d9a3dfcdfd1ee69b4d8c67bae1d7f57cc84aef49a7614718f",
+          "x": -263.21,
+          "z": -206.3,
+          "yaw": 1.548,
+          "recordedX": -263.21,
+          "recordedZ": -206.3
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "515ab2f9c1ee9d730589a70a7012df2e74508a5a70e42d7e4347245df849d9ad",
+          "use": "Residential DAGid_77244_20261208. One garage and a sheltered pedestrian entrance.",
+          "roof": "2023 lidar main roof near 95.32 m and upper bay returns near 96.04 m.",
+          "windows": "Two white canted bays have dark frames and tapered undersides. The porch has two narrow sidelights.",
+          "doors": "Wood and glass door at the rear of the left rectangular recess, gray garage and separate plain door to the right.",
+          "access": "Walked from Clay at x = -261.57 m into the open recess to z = -195.40 m. Moved past both bays along the sidewalk in each direction."
+        }
+      }
+    },
+    {
+      "id": "0037550",
+      "segment": "4100000",
+      "angle": 4,
+      "baseline": "40832ca8b4ec2132bea15776db4f80aebc85f7a0",
+      "source": "be7471083cfeff1dc910862828fef6c5278c734a813ca0544ea57c2bb540b3a7",
+      "date": "2022-06-10",
+      "photo": "4751e1ab731a114d8ac83ea82c44898a271afa1cd621e9093f142ce65d1f0a81",
+      "model": "4d43b3f9776bd4aa34a8454413ee60196f10ef2a891fe038ec5f66d147bc8ca0",
+      "yaw": 1.562,
+      "note": "A single flat door between projections reaching the sidewalk replaced the arched porch, garage and secondary entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-sage-arch",
+        "model": "b8a4da01e6962aef009f9aaa7b82e08e9b33d0c1738ce6ebc77c4970e31b36cf",
+        "note": "Compared the pale green base, paired window groups, cream bays and three lower openings from across Clay. The 2025 sidewalk view shows a wood and glass door behind the arch. The arch ornament and brick joints are simplified.",
+        "registration": {
+          "source": "be7471083cfeff1dc910862828fef6c5278c734a813ca0544ea57c2bb540b3a7",
+          "x": -248.08,
+          "z": -206.14,
+          "yaw": 1.562,
+          "recordedX": -248.08,
+          "recordedZ": -206.14
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "b8a4da01e6962aef009f9aaa7b82e08e9b33d0c1738ce6ebc77c4970e31b36cf",
+          "use": "Residential DAGid_77246_20261208. Recessed apartment entrance and one garage.",
+          "roof": "2023 lidar gives 93.02 m for the main roof with the front bay caps near 93.14 m.",
+          "windows": "Two pairs of divided windows below two raised angled bays with layered trim.",
+          "doors": "Arched opening on the left with a light, wood and glass door and sidelights. Tan garage and narrower barred door on the right.",
+          "access": "Entered from x = -246.54 m on Clay and reached the back of the recess at z = -195.55 m. Walked along the sidewalk in both directions."
+        }
+      }
+    },
+    {
+      "id": "0026963",
+      "segment": "4100000",
+      "angle": 4,
+      "baseline": "40832ca8b4ec2132bea15776db4f80aebc85f7a0",
+      "source": "217e163472449eb25cb3881e2cf817ba40bd99461bcf998eff59f64835fe0bbd",
+      "date": "2022-06-10",
+      "photo": "260d75c2e64d62008dd9c4239451c0a811e396fd75102ecbde0a74ebeebd5483",
+      "model": "ad866c534dd30513ae55e267410ad09f1a6c39adb6cce52860593f13dd813ed9",
+      "yaw": 1.519,
+      "note": "A facade photograph was stretched over projections continuing to street level. The wide gate and protected windows needed their own geometry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-silver-gate",
+        "model": "8c372917847d09b438b1a1bf072beede6a0f4386cac7f374dded0bdfd0000d25",
+        "note": "Rechecked from both sides of the frontage. The broad silver gate sits to the right of barred windows and a pale service door. Gray stone courses and two pale bays replace the projected photograph. The 2023 roof returns near 96.36 m rise to 98.16 m at the front. The gate obscures the entry door behind it.",
+        "registration": {
+          "source": "217e163472449eb25cb3881e2cf817ba40bd99461bcf998eff59f64835fe0bbd",
+          "x": -271.49,
+          "z": -206.45,
+          "yaw": 1.519,
+          "recordedX": -271.49,
+          "recordedZ": -206.45
+        }
+      }
+    },
+    {
+      "id": "0037841",
+      "segment": "4100000",
+      "angle": 4,
+      "baseline": "40832ca8b4ec2132bea15776db4f80aebc85f7a0",
+      "source": "f8acaee5fd5754865357e46da0bcf3dd828b7b62cb6a5c83234d079d8500a898",
+      "date": "2022-06-10",
+      "photo": "956b9b44678e686998a53c85dd26426b20f3a87c68c8b76c22be044f34f88b4a",
+      "model": "f64d4b80d2fe7e48d02763007ed1c4090ee05bbc1c3f701f981416278bece27a",
+      "yaw": 1.556,
+      "note": "Two purple bays projected to the pavement in place of a sloping brick base, gate and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-buff-brick-gate",
+        "model": "3ad6bfb85e55ea5c557672175e88231f0a90ab464300eacbf323b6172ff45229",
+        "note": "Rechecked from Clay and the sidewalk. The left iron gate and two narrow sidelights sit under a shallow arch. There is a buff garage and a small door with three lights to the right. Two banks of red-brown sashes sit under the upper bays. The 2023 roof is near 94.37 m. The gate leaves the inner door hidden.",
+        "registration": {
+          "source": "f8acaee5fd5754865357e46da0bcf3dd828b7b62cb6a5c83234d079d8500a898",
+          "x": -256.14,
+          "z": -206.19,
+          "yaw": 1.556,
+          "recordedX": -256.14,
+          "recordedZ": -206.19
+        }
+      }
+    },
+    {
+      "id": "0014401",
+      "segment": "12056000",
+      "angle": 4,
+      "baseline": "40832ca8b4ec2132bea15776db4f80aebc85f7a0",
+      "source": "f7ce8fca03742cd0a97aed4e8e415534a21868c2ddaceda6152bb036c5071b00",
+      "date": "2022-06-10",
+      "photo": "2a2b5d97954aae222da6791d03d35f7ec2499e6f1b278cd77e170ea8a71598f8",
+      "model": "f5a4cee84478752988e1dba27f6fa4df8ead9e08e3c212360aa6c12b62390c4c",
+      "yaw": 1.474,
+      "note": "Two plain doors, stone wall strips and angular towers down to sidewalk level replaced the garage, arched gate and round corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-sproule-corner",
+        "model": "34d20a48b4b5c198ab98dbc5409af3bdbe65f6e49be892c65fe5d60399b00d09",
+        "note": "Rechecked from Clay and along Sproule Lane. The lower garage and taller gated stair now follow the slope. The round corner bay steps out over the garage, with smaller projections and basement openings along the lane. The 2023 roof reaches 92.57 m with front trim near 93.15 m. The gate and shade hide the inner door.",
+        "registration": {
+          "source": "f7ce8fca03742cd0a97aed4e8e415534a21868c2ddaceda6152bb036c5071b00",
+          "x": -239.89,
+          "z": -206.15,
+          "yaw": 1.474,
+          "recordedX": -239.89,
+          "recordedZ": -206.15
+        }
+      }
+    },
+    {
+      "id": "0015252",
+      "segment": "4100000",
+      "angle": 4,
+      "baseline": "40832ca8b4ec2132bea15776db4f80aebc85f7a0",
+      "source": "6961007d8517ef8b9bb835a6ca5232c0023684f210741c04a4bd66fe4497fb4a",
+      "date": "2022-06-08",
+      "photo": "0ba10c8ce729af481a2d46b9bfd60248c03ee0f7ca7fec3b605508c949718514",
+      "model": "bb25e82d2b62745785dc2d30b2267923bfd7a3533128a8308bb089b81b265de1",
+      "yaw": -0.088,
+      "note": "Ordinary apartment windows and a single flush door replaced the grocery and adjacent businesses. The entrance arch, corner canopy and lower cafe continuation were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-taylor-grocery",
+        "model": "ba68034b938728071e59c0b7fea69ef772fd64fd726ada46c05ea00cea0f57d5",
+        "note": "Compared the Taylor and Clay faces with street and sidewalk views. Matched the grocery canopy, arched apartment entry, blue cleaner canopy, striped cafe frontage and both upper fire escapes. The shops are modeled as closed exteriors. Interior merchandise, carved details and a temporary cafe parklet are omitted.",
+        "registration": {
+          "source": "6961007d8517ef8b9bb835a6ca5232c0023684f210741c04a4bd66fe4497fb4a",
+          "x": -297.49,
+          "z": -191.81,
+          "yaw": -0.088,
+          "recordedX": -297.49,
+          "recordedZ": -191.81
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ba68034b938728071e59c0b7fea69ef772fd64fd726ada46c05ea00cea0f57d5",
+          "use": "Mixed retail DAGid_77242_20261208. V J Grocery at 1199 Clay, Nob Spring Cleaners and Nob Hill Cafe under residential floors.",
+          "roof": "2023 lidar shows the main roof near 96.76 m and the narrow single-storey cafe extension near 90.53 m.",
+          "windows": "Two upper floors of white edged bays and narrower sashes on green siding. Broad shop windows flank the arched apartment entry on Taylor.",
+          "doors": "The grocery opens on the clipped corner. A dark door with narrow sidelights sits under a white arch. The cleaners have a central glazed entry and the cafe has wood doors with diagonal grilles under the striped canopy.",
+          "access": "Walked both street fronts in both directions. Reached the Taylor wall at x = -285.32 m at z = -185.48 m by the apartment entrance, -181.90 m by the cleaners and -176.83 m by the cafe. Reached the Clay wall near z = -197.66 m."
+        }
+      }
+    },
+    {
+      "id": "0057595",
+      "segment": "12443000",
+      "angle": 4,
+      "baseline": "40832ca8b4ec2132bea15776db4f80aebc85f7a0",
+      "source": "e937eba6b6e1b061fd26dfe77206087131430b3ac96df46aaa0ee0a3e1447648",
+      "date": "2022-06-08",
+      "photo": "87f528958ccf0fa7d49f63d7a4adbfdc043fbe660a8821b410c06b935ae1dc25",
+      "model": "50e6b01ba8b45a7e0dc0e77d785c81be78158db5cb86e1f1f30d037af9318d03",
+      "yaw": 0.326,
+      "note": "Flat stucco, misplaced projections and a generic door replaced the blue garage and paired upper bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-blue-garage",
+        "model": "d193ae0ec5516ccb25ab9f9642a0a4491a5e0103848101a54adff7e2671ea4b3",
+        "note": "Rechecked the blue-gray upper bays, central escape, blue garage and service door against Taylor street views. The 2023 returns give a roof near 99.08 m. Walked to the wall at x = -284.35 m and along the sidewalk in both directions. Trees, shadows and scaffolding still obscure the left entrance in the street photos. Its door is an approximation.",
+        "registration": {
+          "source": "e937eba6b6e1b061fd26dfe77206087131430b3ac96df46aaa0ee0a3e1447648",
+          "x": -297.56,
+          "z": -169.85,
+          "yaw": 0.326,
+          "recordedX": -297.56,
+          "recordedZ": -169.85
+        }
+      }
     }
   ]
 }

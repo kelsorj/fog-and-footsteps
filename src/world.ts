@@ -333,6 +333,7 @@ import { riveraRow, riveraRowPaving } from './riveraWest'
 import { CityRoofs, raisedRoof } from './cityRoofs'
 import { measuredHeight, measuredPlan, measuredRoof, recordProfile } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
+import { clayAtTaylor } from './clayAtTaylor'
 import { clayAtMason } from './clayAtMason'
 import { powellUpperWorld } from './powellUpper'
 import { oxfordHome, oxfordPlan } from './oxfordHomes'
@@ -834,6 +835,7 @@ function architecture(
         santiagoBuilding(batch, item, near,
           near && santiagoStairs(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         moragaCorner(batch, item, near) ??
+        clayAtTaylor(batch, item, near, entry.owned) ??
         clayAtMason(batch, item, near) ??
         powellUpperWorld(batch, item, near, near && (id === '0097544' || id === '0036221') ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordHome(batch, item, near) ??

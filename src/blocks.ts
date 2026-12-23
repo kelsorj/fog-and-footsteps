@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112004001',
+    image: 'vjgrocery',
+    title: 'V J Grocery',
+    note: 'Green bays and the arched residential entry now sit over the grocery and neighboring storefronts.',
+    id: '0015252',
+    shot: '1601761853604658',
+  },
+  {
+    code: '060750112004001',
+    image: 'claywhite',
+    title: 'White porch',
+    note: 'The raised bays sit above a recessed entrance, garage and utility door.',
+    id: '0057607',
+    shot: '1090763954885576',
+  },
+  {
+    code: '060750112004001',
+    image: 'claysage',
+    title: 'Sage arch',
+    note: 'The arched recess and garage meet the sidewalk at different heights.',
+    id: '0037550',
+    shot: '138151515686643',
+  },
+  {
+    code: '060750112004001',
+    image: 'sprouleturret',
+    title: 'Sproule Lane',
+    note: 'A projecting corner bay sits over the garage. The inner door behind the gate is unresolved.',
+    id: '0014401',
+    shot: '878945620119611',
+  },
+  {
+    code: '060750112004001',
+    image: 'claybuff',
+    title: 'Buff brick gate',
+    note: 'The brick base follows the grade across three distinct openings.',
+    id: '0037841',
+    shot: '1506134853221968',
+  },
+  {
     code: '060750112002000',
     image: 'clayround',
     title: 'Clay and Mason',
