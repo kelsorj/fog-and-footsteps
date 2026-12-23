@@ -401067,6 +401067,181 @@
           "access": "Reached the left door at x = -194.82 and the garage at -196.42. Climbed all six treads at x = -199.1 to z = -195.18. Walked both ways past the stair."
         }
       }
+    },
+    {
+      "id": "0002020",
+      "segment": "13592000",
+      "angle": 4,
+      "baseline": "7f472389ce44769b65efcb90f5cf267fc955f00e",
+      "source": "df01d064b5a3dce3cf9720448f3c8ebb68c4aaac62602f29b6adedbeba52027c",
+      "date": "2022-12-08",
+      "photo": "39296956432cc2478521c8b790e57cd3c47e532f51b72794816260ae7d81ebf3",
+      "model": "e3e7872f8e9686e66a6d37ae7a07548621de84bda36d343053ec076b41f3974b",
+      "yaw": -1.57,
+      "note": "The Sacramento facade had residential windows over the signed, open entrance of the Brocklebank Garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "brocklebank-garage",
+        "model": "6462d6fba3e5bcaf6b4625f27a812a7f2da5ef882980b95fd60a3471feb90475",
+        "note": "Compared the portal with the stepped window groups uphill and downhill from it. Replaced the residential entrance with a recessed drive, bollards, gridded glazing and signs. The drive ends at the back of the first bay. The interior and signs are simplified.",
+        "registration": {
+          "source": "df01d064b5a3dce3cf9720448f3c8ebb68c4aaac62602f29b6adedbeba52027c",
+          "x": -76.67,
+          "z": -105.66,
+          "yaw": -1.57,
+          "recordedX": -76.67,
+          "recordedZ": -105.66
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6462d6fba3e5bcaf6b4625f27a812a7f2da5ef882980b95fd60a3471feb90475",
+          "use": "Residential DAGid_157080_20261208. The street sign identifies 1040 Sacramento as the Brocklebank Garage, a vehicle entrance at the residential block.",
+          "roof": "The 2023 USGS points show an upper parking deck near 88.4 m and a lower deck near 86.5 m, with a raised rear section near 87.3 m.",
+          "windows": "Gridded rectangular openings in groups of two and four, with dressed horizontal bands stepping down to the east.",
+          "doors": "A wide open drive beneath the Brocklebank Garage lettering and 1040 address, with yellow posts inside and a separate service door downhill.",
+          "access": "Walked from Sacramento through the drive to z = -120.60. Approaches to either side of it stop near z = -112.56. Traversed the block sidewalk in both directions."
+        }
+      }
+    },
+    {
+      "id": "0050113",
+      "segment": "11236000",
+      "angle": 4,
+      "baseline": "7f472389ce44769b65efcb90f5cf267fc955f00e",
+      "source": "8f050ddac90ed6b623212c0a0865df591f5a1db9c33102a72ba6b75b4ab267ae",
+      "date": "2022-12-08",
+      "photo": "ca8715594850023aee0ad69a2986f8e742dd444dd623794b123ae53e2637cb16",
+      "model": "d6829eb5ed37a43484ca5196ea7a89260a077310a030a1c7ebed0f1c92fcb97d",
+      "yaw": -1.57,
+      "note": "The western house beside the garage lacked the recessed stair and arched brick entry. The paired bays read as a flat facade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sacramento-arched-residence",
+        "model": "0c867fafe5ef687262b4a413a94b768af77dc0d9e87e864fa4c4d3a19b62a80a",
+        "note": "Compared the arch and the downstairs window with both neighboring entrances. Built the arch over a climbable stair, the lower utility door and the two projecting three-sided bays. Brick and cornice details are simplified.",
+        "registration": {
+          "source": "8f050ddac90ed6b623212c0a0865df591f5a1db9c33102a72ba6b75b4ab267ae",
+          "x": -48.4,
+          "z": -105.29,
+          "yaw": -1.57,
+          "recordedX": -48.4,
+          "recordedZ": -105.29
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0c867fafe5ef687262b4a413a94b768af77dc0d9e87e864fa4c4d3a19b62a80a",
+          "use": "Residential DAGid_163600_20261208. The western house alongside the Brocklebank Garage has a recessed entrance at the uphill end.",
+          "roof": "The 2023 USGS returns put the main roof around 85.1 m, higher than the paired house immediately downhill.",
+          "windows": "Two three-sided projecting bays above a broad flat window with three lights. A small square opening sits below the main window.",
+          "doors": "An arched entrance at the top of a recessed flight of steps and a narrow lower door at the downhill end.",
+          "access": "Climbed the recessed steps from Sacramento to the upper door at z = -116.58. Approaching beside the stair stops at the front wall at z = -112.47."
+        }
+      }
+    },
+    {
+      "id": "0043058",
+      "segment": "11236000",
+      "angle": 4,
+      "baseline": "7f472389ce44769b65efcb90f5cf267fc955f00e",
+      "source": "44b7f6b1a7fec9e1cd48196df475f125eaa4dda7f3ea0e16edd4988595de12d9",
+      "date": "2022-12-08",
+      "photo": "588da313036535f1f92ae366ffe9ab7297699d3976abfe346f200a2585fe6b86",
+      "model": "1c35a83526635a21d566b89c94bcc12b5b1802b2a6613ccc9b44f3b9ad33d255",
+      "yaw": -1.57,
+      "note": "The square stair opening and its stepped trim were absent, and the two upper bays had no projection.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sacramento-square-residence",
+        "model": "2227f68bcc1964f19936194cdf4c77aa1c4593d79ad4822587ec41bf0ba27e27",
+        "note": "Compared the lower window and steps with the arched entry next door and the striped garden wall on the other side. Built a recessed stair behind a pale square frame. The bay trim, doors and colors are approximate.",
+        "registration": {
+          "source": "44b7f6b1a7fec9e1cd48196df475f125eaa4dda7f3ea0e16edd4988595de12d9",
+          "x": -44.49,
+          "z": -105.2,
+          "yaw": -1.57,
+          "recordedX": -44.49,
+          "recordedZ": -105.2
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2227f68bcc1964f19936194cdf4c77aa1c4593d79ad4822587ec41bf0ba27e27",
+          "use": "Residential DAGid_77259_20261208. This is the downhill house between the arched entrance and the striped corner apartments.",
+          "roof": "The 2023 USGS returns show the roof plane around 83.2 m with higher points along the edge, below the adjacent house to the west.",
+          "windows": "Two pale-trimmed faceted upper bays, with a single wider three-light window beside the steps.",
+          "doors": "A squared entrance with short stepped brackets rises to recessed double doors. A separate lower-level door faces Sacramento.",
+          "access": "Climbed the steps to z = -116.00. Checked the closed lower frontage to z = -112.49 and walked both ways along Sacramento."
+        }
+      }
+    },
+    {
+      "id": "0009401",
+      "segment": "11236000",
+      "angle": 4,
+      "baseline": "7f472389ce44769b65efcb90f5cf267fc955f00e",
+      "source": "7a859696d6e58c4091bf1ffa09e95e3190c8f9b313067d301de3149009a282d6",
+      "date": "2025-08-21",
+      "photo": "6552361b51584f266bf87ad315fc34bf3af0227a91936381ccdf15eea8b0f0ac",
+      "model": "91b67321f8e58671e5eea8bf544065a2e90926fd1d53f6cfafb47ab720b38bce",
+      "yaw": 3.14,
+      "note": "On Powell the projected doorway was buried up to the glazing. The stairs, garage door and planters had disappeared below the pavement.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-corner-apartments",
+        "model": "ef45e1a713d77caccef5dbe4d70df07b682f100ffaf656b7025a3c6f17620cfc",
+        "note": "Compared the Powell entry with the full balcony from across the tracks, then checked the four nearly full-height windows and the garden wall on Sacramento. Retained both upper photo panels and rebuilt the base. The ironwork, plants, stone courses and entrance trim are simplified.",
+        "registration": {
+          "source": "7a859696d6e58c4091bf1ffa09e95e3190c8f9b313067d301de3149009a282d6",
+          "x": -3.73,
+          "z": -125.63,
+          "yaw": 3.14,
+          "recordedX": -3.73,
+          "recordedZ": -125.63
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ef45e1a713d77caccef5dbe4d70df07b682f100ffaf656b7025a3c6f17620cfc",
+          "use": "Residential DAGid_77275_20261208. The striped brick apartment building turns the corner at Sacramento and Powell, with its entrance facing Powell.",
+          "roof": "The 2023 USGS returns show a nearly level roof near 89 m and a small raised central section around 90.8 m.",
+          "windows": "Pairs of narrow windows flank the Powell entry below a long metal balcony. A group of four narrow windows faces Sacramento below the striped upper wall.",
+          "doors": "Recessed double doors behind columns, a hanging lamp and steps. A separate single garage with three low vents sits between planters downhill.",
+          "access": "Walked up to the inner Powell door at x = -12.83. The garage stops movement at x = -10.25 and the Sacramento frontage at z = -111.91. Walked past the planters in both directions."
+        }
+      }
+    },
+    {
+      "id": "0004361",
+      "segment": "10686000",
+      "angle": 4,
+      "baseline": "7f472389ce44769b65efcb90f5cf267fc955f00e",
+      "source": "20ed99397649d615e8847d9d0e675c2a186b36986f34ab3b91dd6f0d49a3ec64",
+      "date": "2025-08-21",
+      "photo": "d634aa33e5fa27bba932e8839b37b7d0e9c5497a1856fbec1d9d2bb780487370",
+      "model": "0e8d0768834212a5e4c6473776d6bb84001606409ab7a643399a7fa8d4fefaa2",
+      "yaw": 3.14,
+      "note": "The flat photograph of 925 Powell put the shutter halfway below the sidewalk. The roof rose well above the garage cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-street-garage",
+        "model": "bcd5afaba6e71b63f823e1c3bed603b94cfd76116e16963791fdf8ae64834137",
+        "note": "Compared the address and large shutter with the smaller uphill shutter and downhill window groups. Rebuilt the garage below the apartments with stepped glazing and a projecting sign. The grille and sign details are simplified.",
+        "registration": {
+          "source": "20ed99397649d615e8847d9d0e675c2a186b36986f34ab3b91dd6f0d49a3ec64",
+          "x": -4.09,
+          "z": -140.73,
+          "yaw": 3.14,
+          "recordedX": -4.09,
+          "recordedZ": -140.73
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "bcd5afaba6e71b63f823e1c3bed603b94cfd76116e16963791fdf8ae64834137",
+          "use": "Garage DAGid_77258_20261208. The two-level garage faces the Powell cable-car tracks at 925 Powell.",
+          "roof": "The 2023 USGS returns put the broad flat roof near 70.6 m with a shallow cornice near 71 m.",
+          "windows": "Three-light upper openings between pale piers. Lower groups step down the hill, with a screened panel immediately uphill of the main shutter.",
+          "doors": "A large closed ribbed shutter next to a narrow pedestrian door, below a projecting sign. A second smaller shutter sits at the uphill end.",
+          "access": "Walked to the uphill shutter at x = -10.28, the main bay near x = -10.48 and the downhill end at x = -10.63. Walked the Powell frontage from z = -113 to -154.82 and back."
+        }
+      }
     }
   ]
 }

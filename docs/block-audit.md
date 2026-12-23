@@ -58,6 +58,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Fairmont Hotel | 1,138 | 3 | Walked under the canopy, approached both garage openings and checked the Sacramento shutter, Powell wall, gardens and flanking sidewalks. |
 | Taylor north of Sacramento | 1,139 | 1 | Climbed to the 1170 gate and walked the full carriage loop behind the tower in each direction. |
 | Clay above Mason | 1,142 | 3 | Walked in both directions past the gates and garages, reached the two service doors and climbed the narrow stair on the right. |
+| Sacramento near Powell | 1,147 | 5 | Entered the Brocklebank drive and climbed three recessed stairs. Walked both sidewalks and approached both Powell shutters and the neighboring doors. |
+
+## Sacramento near Powell
+
+On [Sacramento at Powell](http://127.0.0.1:5175/blocks.html#060750112002000), the signed garage takes precedence over a residential parcel label. Three neighboring entrances have recessed steps and 925 Powell has its own garage frontage. The interiors, balcony ornaments and service walls are simplified.
+
+Brocklebank Garage ([before](../public/audit/changes/brocklebankgarage-before.png), [after](../public/audit/changes/brocklebankgarage-after.png)) · Arched stair ([before](../public/audit/changes/sacramentoarch-before.png), [after](../public/audit/changes/sacramentoarch-after.png)) · Paired doors ([before](../public/audit/changes/sacramentosteps-before.png), [after](../public/audit/changes/sacramentosteps-after.png)) · Powell corner ([before](../public/audit/changes/powellcorner-before.png), [after](../public/audit/changes/powellcorner-after.png)) · 925 Powell ([before](../public/audit/changes/powellgarage-before.png), [after](../public/audit/changes/powellgarage-after.png))
 
 ## Clay above Mason
 

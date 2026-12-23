@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112002000',
+    image: 'brocklebankgarage',
+    title: 'Brocklebank Garage',
+    note: 'A recessed drive at 1040 Sacramento replaces a brick apartment wall.',
+    id: '0002020',
+    shot: '1492511987909807',
+  },
+  {
+    code: '060750112002000',
+    image: 'sacramentoarch',
+    title: 'Arched stair',
+    note: 'Climb the steps beneath the high arch at the uphill house.',
+    id: '0050113',
+    shot: '1207940986765316',
+  },
+  {
+    code: '060750112002000',
+    image: 'sacramentosteps',
+    title: 'Paired doors',
+    note: 'A recessed flight and paired doors sit beneath the angled bays.',
+    id: '0043058',
+    shot: '1276085819907946',
+  },
+  {
+    code: '060750112002000',
+    image: 'powellcorner',
+    title: 'Powell corner',
+    note: 'A walkable portico and lower garage meet the sloping street beneath the photographed balcony.',
+    id: '0009401',
+    shot: '804417722746597',
+  },
+  {
+    code: '060750112002000',
+    image: 'powellgarage',
+    title: '925 Powell',
+    note: 'The ribbed shutters and separate pedestrian entrance face the cable tracks.',
+    id: '0004361',
+    shot: '2067506223778289',
+  },
+  {
     code: '060750112004000',
     image: 'clayroundels',
     title: 'Clay ironwork',
