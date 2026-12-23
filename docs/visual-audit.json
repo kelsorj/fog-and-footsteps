@@ -399743,7 +399743,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "14141cd3b24468942672d7fb04bfc5cb83344467fd51d8ae67a78c2f462ce48b",
+        "model": "f46641806ef191384ae727fe5ac66e635ca558c4f3daf4e9e28292cfc3fcf20e",
         "note": "Checked the Pine storefront against July 2025 and August 2021 views, then reviewed the garage and bays from Taylor in 2022 and 2025. Advertising, trim and exact planting distances are approximate.",
         "registration": {
           "source": "d13ba83ee387d50011ce592f62d07ab90284246391c705ba5f379b4a8eb8a772",
@@ -399756,7 +399756,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "14141cd3b24468942672d7fb04bfc5cb83344467fd51d8ae67a78c2f462ce48b",
+          "render": "f46641806ef191384ae727fe5ac66e635ca558c4f3daf4e9e28292cfc3fcf20e",
           "use": "Pine Taylor Market occupies the corner below apartments. The storefront faces Pine while an olive base continues up Taylor.",
           "roof": "Three apartment floors under a projecting cornice over the shop. The roof steps from 82.67 m at the front to 85.52 m uphill.",
           "doors": "A red named awning spans the central shop door and barred display glass. The garage opens on Taylor.",
@@ -400024,7 +400024,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "upper-pine",
-        "model": "0df7e141b85a1a79222c369ee6f15f8d878fc9e4a09b7e02f85a5cc2c04a48ce",
+        "model": "02d146acc8422ad758cc13c289f26b52d5f8d57e49ca05858f14d9fb7048bf07",
         "note": "Checked again across Pine and obliquely from the east. Restored the dark facade, two elevated glass bays and the gated vehicle opening. The glass uses fixed tints and the gate is closed.",
         "registration": {
           "source": "74ce6674ddd1cb8e0eff74d0833004b5440bd291bd91bdf9cbc3a61aa097b30b",
@@ -400036,7 +400036,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "0df7e141b85a1a79222c369ee6f15f8d878fc9e4a09b7e02f85a5cc2c04a48ce",
+          "render": "02d146acc8422ad758cc13c289f26b52d5f8d57e49ca05858f14d9fb7048bf07",
           "use": "Mixed retail DAGid_156778_20261208. The visible street level has glazing, an entrance and a driveway. There is no evidence for two signed shops.",
           "roof": "Four stacked projecting levels above the ground floor end near 85.95 m in the 2023 returns. The higher equipment behind the bays is simplified.",
           "doors": "Glazing at the west end, a narrow framed entrance in the center and a wide barred vehicle gate on the east replace the blue awnings.",
@@ -400059,7 +400059,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-inn",
-        "model": "208193448fd87c6a35a87259cae083ee44bbce2901b1038ffa3c71e81615334b",
+        "model": "3d16f541d10db826e4fc45d67b498d6af74a3411db5e84ace93e7514730387ae",
         "note": "Checked the July 2025 view across Pine against the oblique view from the cleaners and the close window view. Restored the unequal lengths of the two projections, barred basement and lattice flower bed. Plantings and window tracery are simplified.",
         "registration": {
           "source": "60d06532ddc7242cbc4fc1165141179870e86a1d75a36e6314ec7365214b0543",
@@ -400071,7 +400071,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "208193448fd87c6a35a87259cae083ee44bbce2901b1038ffa3c71e81615334b",
+          "render": "3d16f541d10db826e4fc45d67b498d6af74a3411db5e84ace93e7514730387ae",
           "use": "Visitor DAGid_507_20261208. The west wing shares a parcel and the iron-gated visitor entrance next door. No public shop on this frontage.",
           "roof": "The paired bays share a dentiled cornice over the second full upper row at about 81.35 m. This wing is lower than the adjoining turret.",
           "doors": "Glazing behind a hedge on the east replaces the standalone shop door. Dark grilles run below the left bay. Visitor entry is under the black canopy on the corner lot.",
@@ -400112,6 +400112,181 @@
           "doors": "The black arched canopy says One Thousand Pine along the sides. Slim supports flank the path to a dark iron gate with steps behind it.",
           "windows": "Cream surrounds and teal panels follow curved glazing at the corner. The Taylor side has narrower arches between projecting stacks and a painted fire escape.",
           "access": "Walked through the posts to the gate at x = -307.92 and z = 95.12. Walked both directions on Pine near z = 98.4 and on Taylor near x = -301.68."
+        }
+      }
+    },
+    {
+      "id": "0039787",
+      "segment": "10471000",
+      "angle": 4,
+      "baseline": "83380f31d6e1602e63c9e5b312ad6f93fa91a5f2",
+      "source": "445c011bd6471c3b0039955e55615a7b0a05048ace37e9b5844628dd1092afb5",
+      "date": "2021-08-11",
+      "photo": "33d5105a1d03c0ed06b3c427eaa160e7b284b671aa9a01c03aa82e9c152c0057",
+      "model": "fba708e46d68b10a6a6c8c9864c24b99a63f24dd39ede1298d244f0672425397",
+      "yaw": -1.42,
+      "note": "The game had ground floor windows instead of steps, doors and a garage. The adjoining driveway was open.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-residences",
+        "model": "98c4701e7659a035dae6a723b4897a713748db58fc17b7eb04919c5023d7fef3",
+        "note": "Rechecked the pale house across the road and in two July 2025 panoramas. The driveway gate, stair, asymmetric bay bases and painted fire escape are present. The upper window curvature is faceted.",
+        "registration": {
+          "source": "445c011bd6471c3b0039955e55615a7b0a05048ace37e9b5844628dd1092afb5",
+          "x": -343.55,
+          "z": 106.49,
+          "yaw": -1.42,
+          "recordedX": -343.55,
+          "recordedZ": 106.49
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "98c4701e7659a035dae6a723b4897a713748db58fc17b7eb04919c5023d7fef3",
+          "use": "Residential DAGid_77698_20261208. The apartment entrance and single garage have different floor levels beside a separately gated driveway.",
+          "roof": "Pale twin bows share a cornice near 84.08 m in the roof returns. The west bow stops above the steps while the east bow continues down over the garage.",
+          "doors": "Red steps climb to paired wood and glass doors on the west. A gray garage and smaller door occupy the east side.",
+          "windows": "Three rows of dark sash openings edged in pale trim flank a narrow metal escape. The right bay has additional low windows.",
+          "access": "Reached the landing at x = -344.56 and z = 94.38 m. The iron gate across the adjoining drive stopped the walker at z = 94.47. Passed the stair in both directions at z = 99.16."
+        }
+      }
+    },
+    {
+      "id": "0037907",
+      "segment": "10471000",
+      "angle": 4,
+      "baseline": "83380f31d6e1602e63c9e5b312ad6f93fa91a5f2",
+      "source": "a2b122748110f4299286a5ad389bb86fff4e2ce30a09b3f6acd101146fd56481",
+      "date": "2021-08-11",
+      "photo": "f53e3627809064dc6544eb857027dcc54563fdb5b2b797c59e5373a80e3e4c14",
+      "model": "fdd304662e3f269b6f78a8066e9fc968f4bc870de4ab5bb70fea0121b007e736",
+      "yaw": -1.76,
+      "note": "A generic plain wall had no visible stair, projecting trim or residential entrance by the drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-residences",
+        "model": "455f291a27634faeb3c245eee700da2f614252f9b4b227b6b8f267b6e70586e1",
+        "note": "Compared the bays, garage and porch from the road again and cross-checked the adjacent two summer 2025 views. The floral planting and layered trim are simplified.",
+        "registration": {
+          "source": "a2b122748110f4299286a5ad389bb86fff4e2ce30a09b3f6acd101146fd56481",
+          "x": -356.52,
+          "z": 106.76,
+          "yaw": -1.76,
+          "recordedX": -356.52,
+          "recordedZ": 106.76
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "455f291a27634faeb3c245eee700da2f614252f9b4b227b6b8f267b6e70586e1",
+          "use": "Residential DAGid_156410_20261208. This house has a raised private entry and one garage west of the drive. The porch does not face the garage opening.",
+          "roof": "Two polygonal stacks share a double cornice just above the main 82.6 m roof returns. The right bay starts at porch ceiling height.",
+          "doors": "The stair to the right sits between flowering shrubs and ends in a shallow arch over wood doors. A red garage is directly below the left stack.",
+          "windows": "Blue gray outer walls have wine red and cream bands around angled white sash windows. The bay to the left has an extra low row.",
+          "access": "Climbed to the doorway at x = -356.31 and z = 95.88 m. Reached the left garage separately and passed the planting from either side."
+        }
+      }
+    },
+    {
+      "id": "0018298",
+      "segment": "10471000",
+      "angle": 4,
+      "baseline": "83380f31d6e1602e63c9e5b312ad6f93fa91a5f2",
+      "source": "6f907c3abe11cedffac3ec5ad774b0c6aa96f5b034a67c4bf350e0fefd3be1d7",
+      "date": "2025-07-14",
+      "photo": "5f9506a93081d45b57c30c390d066468c042ed68332468e67c988e65b2a411fc",
+      "model": "4d8b84b96f4636b953160559500c8f9900f3d09c2f362769fa5821b224715100",
+      "yaw": -1.594,
+      "note": "A brick slab was flush with the sidewalk. The projecting window stacks and central iron escape were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-residences",
+        "model": "f3195ef283d4092c55c3334743f19536e6b37341bc9aaa3030421ffb543d25f9",
+        "note": "The central tree obscures part of this view. Used the clearer flanking views 3469070363232969 and 1318173083307694 as well. The dated views disagree on color. Used the blue finish in July 2025 instead of the red in August 2021. Confirmed the lower grilles from the sidewalk. The center crest is simplified.",
+        "registration": {
+          "source": "6f907c3abe11cedffac3ec5ad774b0c6aa96f5b034a67c4bf350e0fefd3be1d7",
+          "x": -365.08,
+          "z": 113.91,
+          "yaw": -1.594,
+          "recordedX": -365.08,
+          "recordedZ": 113.91
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f3195ef283d4092c55c3334743f19536e6b37341bc9aaa3030421ffb543d25f9",
+          "use": "Residential DAGid_77699_20261208. Private apartment entry on the east and grilled ground windows face Pine. There are no visible shops.",
+          "roof": "A small arched crest rises above two dark cornices. The broad roof plane sits at about 83.2 m with a higher lip.",
+          "doors": "The recessed dark entry on the east is screened. On the west a row of grilled openings follows the slope below the light blue apartments.",
+          "windows": "Three stories of white framed windows wrap the angled bays. A black open stair descends between them beneath the raised central ornament.",
+          "access": "The walk reached the gated recess near x = -363.8 and z = 95.90 m. Both directions along Pine near z = 99.1 m passed the projecting bays."
+        }
+      }
+    },
+    {
+      "id": "0023134",
+      "segment": "10471000",
+      "angle": 4,
+      "baseline": "83380f31d6e1602e63c9e5b312ad6f93fa91a5f2",
+      "source": "bc21e5917752994c9916d3b67bd1696bd2aebc67d957fd2dca922f98f8792400",
+      "date": "2025-07-14",
+      "photo": "5694c0334ad19915a60708269dc6519fad85694d593a50728968a531b3123ddc",
+      "model": "3871cf59b57ecd37808365c4f556c13084028ad9a30adca29515b1b96ed3d2d4",
+      "yaw": -1.387,
+      "note": "The original block did not show the olive projecting upper rooms, ironwork or distinct lower openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-residences",
+        "model": "62649749f4158bd94ee89c8ca5110c7d68d58c7dbe4af97fc275faa598138018",
+        "note": "Used the July 2025 finish and repeated the comparison from across Pine. The 2021 photo also shows a dark west opening. Carved lintels and recessed lower doors are approximate.",
+        "registration": {
+          "source": "bc21e5917752994c9916d3b67bd1696bd2aebc67d957fd2dca922f98f8792400",
+          "x": -376.45,
+          "z": 114.05,
+          "yaw": -1.387,
+          "recordedX": -376.45,
+          "recordedZ": 114.05
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "62649749f4158bd94ee89c8ca5110c7d68d58c7dbe4af97fc275faa598138018",
+          "use": "Residential DAGid_164554_20261208. Residential frontage with a low vehicle opening on the left and separate framed pedestrian door on the right.",
+          "roof": "An extended light cornice spans two box projections. The front steps above the main roof plane to about 84.5 m.",
+          "doors": "Dark base with a broad recessed left opening, a smaller pale trimmed glass entry on the right and a row of grouped windows above.",
+          "windows": "Olive square bays carry pale trim and short guard rails. The central iron escape separates the two upper stacks.",
+          "access": "Walked up to the right entrance at x = -371.11 and z = 95.65 m. Traversed Pine both ways past the grille and curb tree."
+        }
+      }
+    },
+    {
+      "id": "0014959",
+      "segment": "10471000",
+      "angle": 4,
+      "baseline": "83380f31d6e1602e63c9e5b312ad6f93fa91a5f2",
+      "source": "b029164afd416c82034f5b5612165d89062b7383dc88fe86db8242654715c8b6",
+      "date": "2025-07-14",
+      "photo": "cc5e80babeed1af6c64c876f06d9d868c0c13559413987db732e7b7daea6b025",
+      "model": "abad92d2180238bc8f8c8fb72f772bb17d0461109187e4896ab0a3e8df78f0cc",
+      "yaw": -1.262,
+      "note": "The original wall was missing the arched door, red trim and central pale escape next to the parking structure.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-residences",
+        "model": "fbba50e0fde9a0d5d37a18f4e1005a42621a0d9d76b93292c080f95b96cfdc73",
+        "note": "Compared from both directions on Pine and checked the close door photo. The arch and wood frame are present. Window divisions and roofline trim are simplified.",
+        "registration": {
+          "source": "b029164afd416c82034f5b5612165d89062b7383dc88fe86db8242654715c8b6",
+          "x": -387.86,
+          "z": 113.86,
+          "yaw": -1.262,
+          "recordedX": -387.86,
+          "recordedZ": 113.86
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "fbba50e0fde9a0d5d37a18f4e1005a42621a0d9d76b93292c080f95b96cfdc73",
+          "use": "Residential DAGid_163841_20261208. The residential entrance between matching low windows is distinct from the garage driveway next door.",
+          "roof": "Two square projecting bays have raised red caps on a green and ivory cornice around 84.1 m above the low basement.",
+          "doors": "The doorway has a high round fanlight, white surround and a single glazed wood door. Dark basement panels flank the entrance.",
+          "windows": "Wide white divided sashes sit between red vertical strips. A pale fire escape bridges the recessed central windows.",
+          "access": "Reached the arch near x = -382.53 and z = 96.91 m. Walked from the garage end of the block to the next driveway and back near z = 99.1 m."
         }
       }
     }

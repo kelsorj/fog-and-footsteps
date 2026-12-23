@@ -123,7 +123,7 @@ const row: Record<string, House> = {
 }
 const black = 0x262426,
   sand = 0xdac4a2
-function steps(w: Wall, world: Walker, u: number, span: number, n: number, paint: number) {
+export function steps(w: Wall, world: Walker, u: number, span: number, n: number, paint: number) {
   const [x, z] = point(w, u, 0.23 * n)
   const start = w.b.at(x, z) + 0.16
   const rise = 0.155

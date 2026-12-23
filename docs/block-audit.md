@@ -48,6 +48,10 @@ For each linked node, record the result of the visual corner and crossing review
 
 ## Pine west of Taylor
 
+Five [Pine residences](http://127.0.0.1:5175/blocks.html#060750119012000) now have distinct doors, upper rooms and cornices. At 0018298 the 2025 blue finish supersedes the 2021 red paint. The nearby iron driveway gate stops the walker at z = 94.47 m. The two flights of exterior steps and the sidewalks passed in-game walking tests. Ornament, flowers and gate details are simplified.
+
+Pale bays ([before](../public/audit/changes/pinebows-before.png), [after](../public/audit/changes/pinebows-after.png)) · Raised porch ([before](../public/audit/changes/pineroses-before.png), [after](../public/audit/changes/pineroses-after.png)) · Blue apartments ([before](../public/audit/changes/pineblue-before.png), [after](../public/audit/changes/pineblue-after.png)) · Olive bays ([before](../public/audit/changes/pineolive-before.png), [after](../public/audit/changes/pineolive-after.png)) · Pine arch ([before](../public/audit/changes/pinearch-before.png), [after](../public/audit/changes/pinearch-after.png))
+
 Two wings of [Nob Hill Inn](http://127.0.0.1:5175/blocks.html#060750119012000) share a visitor parcel. At 1000 Pine, the [main entrance](../public/audit/changes/innpine-after.png) has a black canopy on two slim posts. The Taylor side gains a painted fire escape, divided windows and sloped lattice. The west wing has its own lower cornice. The flowers and steps behind the gate are simplified.
 
 Nob Hill Inn ([before](../public/audit/changes/innpine-before.png), [after](../public/audit/changes/innpine-after.png)) · West wing ([before](../public/audit/changes/innwing-before.png), [after](../public/audit/changes/innwing-after.png))
@@ -56,6 +60,7 @@ On [Pine west of Taylor](http://127.0.0.1:5175/blocks.html#060750119012000), the
 
 Pine cleaners ([before](../public/audit/changes/yellowcleaners-before.png), [after](../public/audit/changes/yellowcleaners-after.png)) · Glass bays ([before](../public/audit/changes/glasspine-before.png), [after](../public/audit/changes/glasspine-after.png))
 | Nob Hill Inn | 1,117 | 2 | Reached the inn gate, checked the west wing planting and walked both sides of the Pine and Taylor corner. |
+| Pine residences | 1,122 | 5 | Walked past five more homes in both directions, reached each approach and checked both stairs and the driveway gate. |
 
 ## California Street
 

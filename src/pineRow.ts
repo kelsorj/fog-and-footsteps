@@ -7,7 +7,7 @@ import { sign } from './materials'
 import type { Walker } from './physics'
 import { recordProfile } from './surveyLevels'
 
-function escapeStairs(w: Wall, u: number, y: number, rise: number, span: number, color: number, levels: number) {
+export function escapeStairs(w: Wall, u: number, y: number, rise: number, span: number, color: number, levels: number) {
   for (let i = 0; i < levels; i++) {
     const floor = y + rise * i
     w.ledge(color, u, floor, span, 0.085, 1.15, 0.55)

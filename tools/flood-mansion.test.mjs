@@ -322,11 +322,16 @@ test('Huntington has a four-step California entrance, clear walk and a stepped s
 test('Pine above Taylor keeps upper bays off the sidewalk and signs on the cleaners and inn', async (t) => {
   const { architecture, measuredRoof, Batch, ground } = await district(t)
   const lots = JSON.parse(readFileSync('public/city/block-0-1.json')).buildings
-  for (const [id, x, top] of [
+  for (const [id, x, top, z = 95.35] of [
     ['0047445', -325.4, 81.34],
     ['0022791', -330.3, 85.95],
     ['0026817', -310.25, 83.47],
     ['0052447', -317.85, 81.35],
+    ['0039787', -344.4, 84.08, 94.56],
+    ['0037907', -356.0, 82.72, 96.23],
+    ['0018298', -367.6, 83.28, 96.46],
+    ['0023134', -371.1, 84.47, 96.24],
+    ['0014959', -386.2, 84.08, 97.08],
   ]) {
     const lot = lots.find((item) => item.id === id)
     const original = structuredClone(lot)
@@ -334,12 +339,12 @@ test('Pine above Taylor keeps upper bays off the sidewalk and signs on the clean
     const batch = new Batch(ground, { leaves: {} })
     architecture(batch, [lot], { wall: (p) => walls.push(p), box() {} })
     assert.deepEqual(lot, original)
-    assert.equal(measuredRoof(lot, x, 95.35), top)
+    assert.equal(measuredRoof(lot, x, z), top)
     assert.equal(measuredRoof(lot, x, 98), lot.base)
     assert.equal(batch.surfaces.has('label'), ['0047445', '0026817'].includes(id))
     if (id === '0026817') assert.equal(measuredRoof(lot, -303.3, 89.15), top)
     assert.equal(walls.length, 1)
-    assert.ok(walls[0].every(([, z]) => z < 95))
+    assert.ok(walls[0].every(([, groundZ]) => groundZ < z))
     assert.ok(batch.instances.size + batch.surfaces.size <= 15)
     for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite) && s.uv.every(Number.isFinite))
     for (const s of batch.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
