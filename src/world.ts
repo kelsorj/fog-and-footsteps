@@ -339,6 +339,7 @@ import { clayEast, clayEastSite } from './clayEast'
 import { upperNext, upperNextSite } from './upperNext'
 import { clayAtMason, addSprouleCorner, clayPhoto } from './clayAtMason'
 import { oxfordNorth } from './oxfordNorth'
+import { taylorRest } from './taylorRest'
 import { oxfordRear } from './oxfordRear'
 import { southernNext } from './southernNext'
 import { powellUpperWorld } from './powellUpper'
@@ -846,6 +847,7 @@ function architecture(
         clayEast(batch, item, near, entry.owned, near && clayEastSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperNext(batch, item, near, entry.owned, near && upperNextSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         clayAtMason(batch, item, near, entry.owned) ??
+        taylorRest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordRear(batch, item, near) ??
         southernNext(batch, item, near) ??
         oxfordNorth(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1893,6 +1895,9 @@ export class CityWorld {
             const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
               // The Clay gate is flanked by shrubs. No trunk blocks the entrance.
               : key === '-1_-1' ? trees.filter(([x, z]) => x !== -175 || z !== -197.6)
+              // Clay at Taylor. The young tree stands uphill of the driveway.
+              : key === '-2_-1' ? trees.map(([x, z]): Point =>
+                x === -331.7 && z === -210.9 ? [-337.63, -210.9] : [x, z])
               : key === '-37_19' ? sloatCafeTrees(trees)
               // Match the planted edges of the driveways on east 44th.
               : key === '-36_7' ? trees.map(([x, z]): Point =>
@@ -2395,6 +2400,10 @@ export class CityWorld {
     }
     if (near) {
       const limits = canopyLimits(this.planting.young?.[key]) ?? new Map<string, number>()
+      if (key === '-2_-1') {
+        limits.set('-337.63,-210.9', 0.47)
+        for (const x of [-311.3, -316, -320.3]) limits.set(x + ',-208.4', 0.58)
+      }
       // The young curb tree beside the church reaches the lower lancet window.
       if (key === '-8_18') limits.set('-1982.2,4631.9', 0.49)
       // The thin tree at Moraga reaches the lower edge of the balcony.

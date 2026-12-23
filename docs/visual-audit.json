@@ -404583,6 +404583,180 @@
           "access": "The grille stopped the walker at x = -138.41 and the lower window at -138.51. Followed Mason downhill from z = -210 to -254.77."
         }
       }
+    },
+    {
+      "id": "0008343",
+      "segment": "4101000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "e80977a889f1032abbbb1f118a0837596db641944b58fd1f34425c4e00f8a42e",
+      "date": "2025-07-22",
+      "photo": "7576404a6983584967cbbdff6d745dc1977595bf659161360bd06b993da9048b",
+      "model": "d9a79c36592ec73c7f77163f234fbe27b3c9157ef8a7e6b1a21ff470293de34e",
+      "yaw": 3.116,
+      "note": "The Taylor elevation had a grid of windows and individual doors in place of six garages and two projecting bays. The Clay return lacked its recessed stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-taylor-six-garages",
+        "model": "c6192eedbd2d2102d30becf9221fa65c246e40639032bf4987695c0bfa461dd8",
+        "note": "Compared both sides of the corner again. The July 2025 views show a pink base beneath the brick walls, pale projecting windows, an escape on each street and flowerpots flanking the Clay stair. The brick courses, cornice and planting are simplified.",
+        "registration": {
+          "source": "e80977a889f1032abbbb1f118a0837596db641944b58fd1f34425c4e00f8a42e",
+          "x": -287.47,
+          "z": -221.42,
+          "yaw": 3.116,
+          "recordedX": -287.47,
+          "recordedZ": -221.42
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c6192eedbd2d2102d30becf9221fa65c246e40639032bf4987695c0bfa461dd8",
+          "use": "Residential DAGid_77025_20261208. The apartment entrance faces Clay and the six garage doors follow the grade on Taylor.",
+          "roof": "The flat main roof measures about 98.03 m in the 2023 returns. The parapet and rectangular bays reach about 98.91 m.",
+          "doors": "Separate blue-gray garage doors extend down the Taylor slope. Railings flank a short flight to recessed, wood-framed glazed doors on Clay.",
+          "windows": "Three rows of tall sashes with brick surrounds, shallow arches and paired lights between the projecting Taylor bays. The lower windows uphill of the corner have bars.",
+          "access": "Walked both sidewalks in both directions. All six Taylor approaches stopped at the garage line between x = -303.56 and -303.63 m. Climbed the stair at x = -316.95 m and reached the doors at z = -213.58 m."
+        }
+      }
+    },
+    {
+      "id": "0019776",
+      "segment": "4101000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "9cf7d802951c75bf2ed3e0dd4be69347bd73ec67a3acda1f75eb527baf0c0d8b",
+      "date": "2025-07-16",
+      "photo": "2361f08250e295a87559d67e53851a4f71bdd971764f72a0d656fb4d9e68488f",
+      "model": "bdf353d4a2dc738b40465c7fb934c400da90fff338046ce0f502651b9cc89e4f",
+      "yaw": -1.614,
+      "note": "The bays extended to the pavement and the tree stood where the main garage should open. The side recesses were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-amber-panels",
+        "model": "a1c1e1bbe049eb362533f09a08e41a28dc47c5c826df56eac89484a8f9bee1cb",
+        "note": "The salmon bays have amber panels beneath the windows and flank three levels of balconies and a metal escape. The main roof measures 102.16 m. The central garage was pale in 2021 and dark in July 2025. The tree now stands beside the uphill passage. Walked Clay both ways and reached the garage at z = -211.19 m, the narrower right shutter at -212.01 m and the uphill grille at -214.81 m. The inner entrance remains hidden in shadow behind the grille.",
+        "registration": {
+          "source": "9cf7d802951c75bf2ed3e0dd4be69347bd73ec67a3acda1f75eb527baf0c0d8b",
+          "x": -331.6,
+          "z": -201.83,
+          "yaw": -1.614,
+          "recordedX": -331.6,
+          "recordedZ": -201.83
+        }
+      }
+    },
+    {
+      "id": "0009489",
+      "segment": "4101000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "73173595a81b76fe139863c4c0167b84acc0be814bd158b5360c68bf0077d70e",
+      "date": "2025-07-16",
+      "photo": "5b88cbec1f2337f8bf037f750255cd9b5017245d230f1510ac8929e81649c452",
+      "model": "0b6239a0951b65020c4c6db3c372edb16ffb319047aba1b20b1064d99ed034f4",
+      "yaw": -1.707,
+      "note": "Two flush doors and a uniform window grid replaced a set-back entrance, a separate garage and the planted frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-cream-bays",
+        "model": "d2a985f5a660fabb3dec321989b984c5e6698b87572f09133555ca2f46e57adf",
+        "note": "Compared the July 2025 view and closer angles from June 2022. The cream frontage now has two projecting bays with horizontal siding, a central escape and stepped brick planters. The door rail is visible in the closer angles. Hardware and foliage are simplified.",
+        "registration": {
+          "source": "73173595a81b76fe139863c4c0167b84acc0be814bd158b5360c68bf0077d70e",
+          "x": -344.76,
+          "z": -201.97,
+          "yaw": -1.707,
+          "recordedX": -344.76,
+          "recordedZ": -201.97
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d2a985f5a660fabb3dec321989b984c5e6698b87572f09133555ca2f46e57adf",
+          "use": "Residential DAGid_77044_20261208. Three apartment levels occupy the cream building above its hedge-lined entrance and lower garage.",
+          "roof": "The 2023 returns place the flat roof near 103.15 m with higher bay caps near 103.77 m.",
+          "doors": "A dark double door with a horizontal rail sits back from the sidewalk just right of center. A separate pale paneled garage faces Clay farther downhill.",
+          "windows": "Each of the two three-story angled bays has pale trim, broad glazing and narrow divided side lights. Groups of smaller rectangular windows flank the metal fire escape.",
+          "access": "Walked Clay in both directions and reached the recessed entry at z = -212.66 m and the garage at -211.04 m. Between them the hedge stopped movement at -210.36 m."
+        }
+      }
+    },
+    {
+      "id": "0004923",
+      "segment": "4101000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "6dad189d0576cddda37b677196d2e6469398c22a2b985519afb790965d8e6df4",
+      "date": "2022-06-10",
+      "photo": "1ada0e5252677bfc522764cd1a2ecd19ed024423dae18007b57ca244199de265",
+      "model": "2819e676361b1c84c8ff05ab0b11f0758dd071d7149e974a986737b962480b32",
+      "yaw": -1.524,
+      "note": "A flat wall with single doors filled the garage recess and omitted the green balcony wing and its hedges.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-green-balconies",
+        "model": "bcf635650a5539395d4c115349712fc593bf3e5551b25e7080a35f254072220a",
+        "note": "Compared the June 2022 views with the scaffolded July 2025 frontage. The green wing has recessed balconies, white rails, a diagonal escape and an angled garage with a striped lintel. The 2023 main roof at 105.57 m ends before a rear terrace near 96.64 m. Walked Clay both ways and reached the garage at z = -212.20 m. The hedge blocks the slope beside it. The common entrance and the exact balcony alignment remain unresolved.",
+        "registration": {
+          "source": "6dad189d0576cddda37b677196d2e6469398c22a2b985519afb790965d8e6df4",
+          "x": -363.22,
+          "z": -207.31,
+          "yaw": -1.524,
+          "recordedX": -363.22,
+          "recordedZ": -207.31
+        }
+      }
+    },
+    {
+      "id": "0004770",
+      "segment": "4101000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "62761c39b56f391b9ea539f07ed8057fd4b843e0ffeddf6c3b300c5f9afee5dd",
+      "date": "2022-06-10",
+      "photo": "179d70f90788165cfdc48bf3522e03962cde90096bc9dcf6b2c230e88cd7f29c",
+      "model": "abf18f3720ba882e650119ddc901c456eea038e7e8d2be39c3fd695c5d75e036",
+      "yaw": -1.688,
+      "note": "The uphill wing lacked its angled garage, planter, paired projections and inset balcony stack.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-yellow-balconies",
+        "model": "a73221f490348b6001f06fb5263b3ad8740fc322311451d99c8c3c54c2324743",
+        "note": "The June 2022 views show yellow walls and white-framed projecting windows around the balconies. The 2023 main roof measures 109.12 m, with side caps near 110.75 m and a lower rear terrace near 100.42 m. Walked Clay both ways, reached the garage at z = -212.13 m and checked the planted edges. The shared entry and upper balcony details are still difficult to see, particularly behind the 2025 scaffolding.",
+        "registration": {
+          "source": "62761c39b56f391b9ea539f07ed8057fd4b843e0ffeddf6c3b300c5f9afee5dd",
+          "x": -381.48,
+          "z": -207.58,
+          "yaw": -1.688,
+          "recordedX": -381.48,
+          "recordedZ": -207.58
+        }
+      }
+    },
+    {
+      "id": "0164800",
+      "segment": "4101000",
+      "angle": 4,
+      "baseline": "db95736156765d78597bfc0b33497682c08e48aa",
+      "source": "e0b5a2378b14fb97cb574cba346e26fc3bd56e8d21e2873053cdf22b9a9fc949",
+      "date": "2025-07-16",
+      "photo": "b48adf00c9d43f132e821747617e1c37831dcff9d9c8e299e4a079a0f843c71e",
+      "model": "51ef8ad391f07f38d9a6d1ac65adaa4d06dc13d91a5defa5180e08fe9949665e",
+      "yaw": -1.5734,
+      "note": "Scaffolding blocks the view into the narrow gap. The model placed a wall about seven metres high across the rear of the passage.",
+      "finding": "obscured",
+      "recheck": {
+        "revision": "clay-covered-passage",
+        "model": "e6a50bad5d4afc44a5707ba59d1b6fea5f8250b10ee87342c7db9c77b67b2ccd",
+        "note": "Rejected a camera inside the tunnel. The Clay view faces the gap between the two wings but cannot resolve its rear end. The 2023 ground returns there are near 96.64 m. The model now has low paving, a short stair and a cover between the wings. Walked from Clay at x = -372.69 m beneath the cover to z = -257.64 m and back. The rear layout and access beyond the stairs remain unverified.",
+        "registration": {
+          "source": "e0b5a2378b14fb97cb574cba346e26fc3bd56e8d21e2873053cdf22b9a9fc949",
+          "x": -372.6,
+          "z": -202.08,
+          "yaw": -1.5734,
+          "recordedX": -372.6,
+          "recordedZ": -202.08
+        }
+      }
     }
   ]
 }

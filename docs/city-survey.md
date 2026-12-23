@@ -10,7 +10,7 @@
 
 The [neighborhood report](visual-coverage.md) separates usable street detail, blocked views and overhead-only comparisons for each neighborhood. Run `npm run survey:coverage` after updating either log.
 
-As of December 23, 2026, **1,223 of 176,347 buildings (0.6935%) have passed all five street checks**. The 24,252 comparisons include two views of Unity Plaza and 24,250 pairs across 17,073 buildings. Street photographs showed usable detail for 15,395 buildings (8.73% of the city), including 11,035 original differences and 4,360 partial assessments. Another 1,678 had blocked or misaligned street views. The remaining 159,274 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
+As of December 23, 2026, **1,225 of 176,347 buildings (0.6947%) have passed all five street checks**. The 24,258 comparisons include two views of Unity Plaza and 24,256 pairs across 17,079 buildings. Street photographs showed usable detail for 15,400 buildings (8.73% of the city), including 11,040 original differences and 4,360 partial assessments. Another 1,679 had blocked or misaligned street views. The remaining 159,268 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
 
 ### Street verification
 
@@ -145,6 +145,10 @@ Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/
 On the [Clay and Powell north corner block](http://127.0.0.1:5175/blocks.html#060750112001000), three buildings passed all five checks. The Powell corner uses a simplified floral motif from the 2025 views. The lettering and tenant names are unresolved.
 
 Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [milam · 2025-07-16](https://www.mapillary.com/app/?pKey=1471519873879316), [marker_geo1 · 2025-08-21](https://www.mapillary.com/app/?pKey=2236722250136220), [milam · 2025-07-22](https://www.mapillary.com/app/?pKey=1790930225194536).
+
+All 18 sites on the [Taylor, Clay and Washington block](http://127.0.0.1:5175/blocks.html#060750112001004) have a review. Nine passed all five checks. Of the last six, two passed, three have unresolved entrances or balconies, and one rear building is obscured. A camera inside a tunnel was rejected. The 2023 roof measurements support a low passage between the taller buildings.
+
+Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [milam · 2025-07-22](https://www.mapillary.com/app/?pKey=1080710213553877), [milam · 2025-07-16](https://www.mapillary.com/app/?pKey=1254299946071080), [milam · 2025-07-16](https://www.mapillary.com/app/?pKey=766264735972555), [GoProMAX3M · 2022-06-10](https://www.mapillary.com/app/?pKey=168246565834999), [GoProMAX3M · 2022-06-10](https://www.mapillary.com/app/?pKey=909360406720397), [milam · 2025-07-16](https://www.mapillary.com/app/?pKey=727701639863915).
 
 At [1000 California](http://127.0.0.1:5175/survey.html#4556000/0001136), the [Flood Mansion](https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf) had a shop in place of its front steps. The rebuilt club uses the 2023 USGS roof elevations. I compared the [main entrance](https://www.mapillary.com/app/?pKey=766379542868202) and [service gate](https://www.mapillary.com/app/?pKey=1804233343551624) by marker_geo1, the [rear](https://www.mapillary.com/app/?pKey=307260864527440) by WavyPanels and the [Sacramento corner](https://www.mapillary.com/app/?pKey=206589228393805), [Mason wing](https://www.mapillary.com/app/?pKey=159885549843916), [southeast](https://www.mapillary.com/app/?pKey=532015242169325) and [southwest](https://www.mapillary.com/app/?pKey=174836181809234) views by GoProMAX3M on Mapillary ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Only the primary comparison counts in the log.
 

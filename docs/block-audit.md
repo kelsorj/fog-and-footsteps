@@ -72,6 +72,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Clay between Mason and Wetmore | 1,223 | 3 | Walked Clay both ways and downhill on Mason, climbed the arched stair and entered the Mason recess. |
 | Clay between Wetmore and Codman | 1,223 | 2 | Approached the ground floors from Clay and climbed the Wetmore stair to its upper door. |
 | Clay and Powell north corner | 1,223 | 2 | Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell. |
+| Clay and Taylor north corner | 1,225 | 4 | Walked the two sidewalks each way and tested 30 approach and return routes, including the six Taylor garages and three passages. |
+
+## Clay and Taylor north corner
+
+All 18 sites on the [Taylor, Clay and Washington block](http://127.0.0.1:5175/blocks.html#060750112001004) have a review. Nine passed all five checks. Of the last six, two passed, three have unresolved entrances or balconies, and one rear building is obscured. A camera inside a tunnel was rejected. The 2023 roof measurements support a low passage between the taller buildings.
+
+Taylor garages ([before](../public/audit/changes/sixgarages-before.png), [after](../public/audit/changes/sixgarages-after.png)) · Amber panels ([before](../public/audit/changes/amberclay-before.png), [after](../public/audit/changes/amberclay-after.png)) · Cream bays ([before](../public/audit/changes/creamclay-before.png), [after](../public/audit/changes/creamclay-after.png)) · Clay passage ([before](../public/audit/changes/claypassage-before.png), [after](../public/audit/changes/claypassage-after.png))
 
 ## Clay and Powell north corner
 

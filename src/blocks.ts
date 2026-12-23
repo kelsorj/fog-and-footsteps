@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112001004',
+    image: 'sixgarages',
+    title: 'Taylor garages',
+    note: 'Six garage doors follow the slope under the brick walls and projecting bays.',
+    id: '0008343',
+    shot: '1080710213553877',
+  },
+  {
+    code: '060750112001004',
+    image: 'amberclay',
+    title: 'Amber panels',
+    note: 'The small tree stands uphill of the driveway. The inner entrance is hidden by a grille.',
+    id: '0019776',
+    shot: '1254299946071080',
+  },
+  {
+    code: '060750112001004',
+    image: 'creamclay',
+    title: 'Cream bays',
+    note: 'The ground floor and projecting upper bays follow the uphill frontage.',
+    id: '0009489',
+    shot: '766264735972555',
+  },
+  {
+    code: '060750112001004',
+    image: 'claypassage',
+    title: 'Clay passage',
+    note: 'The passage continues through the former solid wall. The rear footprint stays unverified.',
+    id: '0164800',
+    shot: '727701639863915',
+  },
+  {
     code: '060750112001000',
     image: 'powellflower',
     title: 'Flower corner',
