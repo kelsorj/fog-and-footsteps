@@ -57,6 +57,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Taylor stairways | 1,135 | 4 | Walked to the paired doors and climbed the longer stair beside the garage. Walked under the canopy at 1190 and approached all three arches next door. |
 | Fairmont Hotel | 1,138 | 3 | Walked under the canopy, approached both garage openings and checked the Sacramento shutter, Powell wall, gardens and flanking sidewalks. |
 | Taylor north of Sacramento | 1,139 | 1 | Climbed to the 1170 gate and walked the full carriage loop behind the tower in each direction. |
+| Clay above Mason | 1,142 | 3 | Walked in both directions past the gates and garages, reached the two service doors and climbed the narrow stair on the right. |
+
+## Clay above Mason
+
+The [three Clay homes](http://127.0.0.1:5175/blocks.html#060750112004000) behind Malvina Place have their entrances on the uphill street. The upper bays leave the ground clear. The cast grilles and carved trim are simplified. The rear openings are estimates.
+
+Clay ironwork ([before](../public/audit/changes/clayroundels-before.png), [after](../public/audit/changes/clayroundels-after.png)) · Clay fire escape ([before](../public/audit/changes/claygrilles-before.png), [after](../public/audit/changes/claygrilles-after.png)) · Clay arch ([before](../public/audit/changes/claystair-before.png), [after](../public/audit/changes/claystair-after.png))
 
 ## Fairmont Hotel
 

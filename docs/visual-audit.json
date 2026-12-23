@@ -399428,7 +399428,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "80aa877210c71d63ed0a09157166c8a45fdf87e51411dbb7de6705a073a054a9",
+        "model": "4aa8b2c08bd53782c25301eb7f7498e4e25db7d46f9a36feb321161d61f2ddfc",
         "note": "Checked the canopy against two different passes. Its position is approximate, the gold crest is simplified and the drive recess is closed. Retained the existing Mason photo panel.",
         "registration": {
           "source": "b80b241ab5afd76027286c7a45aaa270026e8c63e90f128b288dee49cf697db5",
@@ -399440,7 +399440,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "80aa877210c71d63ed0a09157166c8a45fdf87e51411dbb7de6705a073a054a9",
+          "render": "4aa8b2c08bd53782c25301eb7f7498e4e25db7d46f9a36feb321161d61f2ddfc",
           "use": "Residential DAGid_77233_20261208. Residential entrance identified by the lettering on the black awning at 1100 Sacramento.",
           "roof": "Many rows above the broad second-floor cornice, a flat main roof near 124 m and a raised inset top near 127.7 m from the laser survey.",
           "doors": "Arched single entrance under a shallow black and gold canopy, lights to each side and a separate vehicle opening at the far west end.",
@@ -399463,7 +399463,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "adb9ea562a34ecc23bd0a0610ac37507e3bd3d3d9ebf0b4357a13bf4a85277e7",
+        "model": "70ca54bd6d996e056d856bf0709a6cc462a2b43e548e32c0683edc9dd751fa89",
         "note": "Rechecked the three entrances from the 2022 camera and the stepped top against laser returns. The upper railings and awning trim are simplified.",
         "registration": {
           "source": "253fa4a55622968b9d2dcc12e4ca5ec3beccb92f58534e729b5b88c0280528a8",
@@ -399475,7 +399475,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "adb9ea562a34ecc23bd0a0610ac37507e3bd3d3d9ebf0b4357a13bf4a85277e7",
+          "render": "70ca54bd6d996e056d856bf0709a6cc462a2b43e548e32c0683edc9dd751fa89",
           "use": "Residential DAGid_77255_20261208. Residential frontage numbered 1130 between the white bows and the pale pink entrance on Sacramento.",
           "roof": "Two projecting stacks over the entry floor and a short window row. The 108.1 m roof has a set-back upper volume reaching 110.9 m.",
           "doors": "Three black doors. The wider center entrance has a dark curved hood marked 1130 and a narrow service door to either side.",
@@ -400960,6 +400960,111 @@
           "windows": "The tall street arches open into two colonnades under a regular grid of dark apartment lights, projecting bay windows and side balconies.",
           "doors": "Pale stair and paired rails in a deep central recess. Two pendant lamps hang over the approach to the tall grille with a planter on each side.",
           "access": "Climbed to the gate at x = -245.56, z = -118.67. From Sacramento I walked in the west drive, crossed behind the core at z = -157.43 and exited through the east drive. Reversed the loop and walked both directions along the sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0030455",
+      "segment": "8642000",
+      "angle": 4,
+      "baseline": "fb881fdd3ad7e30297bac1f7ee0e8aca1445452c",
+      "source": "9a7a5026f67788c6c342aa0c23d5aa1877333e805ffdefc5848680036fa733d0",
+      "date": "2022-06-10",
+      "photo": "9141b0334134edefc361035a41399fb8cd72cf6dbb048f4355eb21bd98eef027",
+      "model": "b6120547195aa04bf4062ef99bd7269ed936462e7606a70bb7c6a097d1bf126c",
+      "yaw": 1.45,
+      "note": "Three projections extended into the public walk at ground level, leaving no legible entrance or garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-three-bays",
+        "model": "2e57b4002ed5dbc2c6a0d916646def90928a07d889fb9efff1911c7ca460bcc6",
+        "note": "Checked the gate against the closer July 2025 photograph as well as the view from across Clay. The circular iron pattern and sculpted cornice are simplified. The curbside approach is clear.",
+        "registration": {
+          "source": "9a7a5026f67788c6c342aa0c23d5aa1877333e805ffdefc5848680036fa733d0",
+          "x": -179.73,
+          "z": -205.81,
+          "yaw": 1.45,
+          "recordedX": -179.73,
+          "recordedZ": -205.81
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2e57b4002ed5dbc2c6a0d916646def90928a07d889fb9efff1911c7ca460bcc6",
+          "use": "Residential DAGid_77252_20261208. The mapped Malvina side is the rear. The primary entrance and garage both face Clay.",
+          "roof": "2023 roof points cluster around 88.2 m on the flat upper surface. The middle projection descends lower than its neighbors.",
+          "windows": "Three projecting tiers with dark sashes on the ochre wall. The cast ornament below the upper bays is stepped.",
+          "doors": "A silver metal entrance with round motifs in a dark surround, shrubs at the center and a timber-trimmed garage on the right.",
+          "access": "Approached from Clay at x = -175.62 and -181.87 to the entry and garage. Walked along the slope in both directions beneath the projections."
+        }
+      }
+    },
+    {
+      "id": "0036784",
+      "segment": "8642000",
+      "angle": 4,
+      "baseline": "fb881fdd3ad7e30297bac1f7ee0e8aca1445452c",
+      "source": "d021aa898ca816447aeeb215a67f3bcf1502b15942b625fa32d5f58399f3d28f",
+      "date": "2022-06-10",
+      "photo": "ee2c8b3304a7c7a854fb537495679070b831fe5f6ff6224943d031df36c42026",
+      "model": "29d42c67abd3d5c263807bf9534e85a44de6a33c4db83596cb36f928c477d031",
+      "yaw": 1.68,
+      "note": "A clipped image of the landing floated between two window stacks. A wall blocked the central entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-escape",
+        "model": "57ba5885c6361c8765105c0972f8513404d316f993fb29288950e0ee4d080b3a",
+        "note": "Checked the fire escape, barred windows and full height street gate against two street panoramas and the close view. Upper details and the worked surround are simplified.",
+        "registration": {
+          "source": "d021aa898ca816447aeeb215a67f3bcf1502b15942b625fa32d5f58399f3d28f",
+          "x": -187.4,
+          "z": -205.7,
+          "yaw": 1.68,
+          "recordedX": -187.4,
+          "recordedZ": -205.7
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "57ba5885c6361c8765105c0972f8513404d316f993fb29288950e0ee4d080b3a",
+          "use": "Residential DAGid_77251_20261208. The main entrance faces Clay with two projecting bays above.",
+          "roof": "Flat street roof around 83.7 m and a raised rear section around 86.2 m in the 2023 returns.",
+          "windows": "Pale green wall with two upper canted bays and two iron balconies connected by a ladder. Bars protect the street windows.",
+          "doors": "A full-height grated central entrance with solid trim and projecting caps sits between the two window groups.",
+          "access": "Walked from z = -202 to the grated entrance at z = -196.9. Passed both bays from each direction."
+        }
+      }
+    },
+    {
+      "id": "0098422",
+      "segment": "8642000",
+      "angle": 4,
+      "baseline": "fb881fdd3ad7e30297bac1f7ee0e8aca1445452c",
+      "source": "ae0c313f378cd209b270d237b700b86e6f7fec041464e8bb6dda8bc536874072",
+      "date": "2021-08-11",
+      "photo": "e09d58f2fc5c6c4f6b78fe1239db689034007947c815cdcae8c135095fc5ad2a",
+      "model": "32d714f880a3ff0fba83061e4ce262d7ff8358f214e6b523b37dc7ec34c34398",
+      "yaw": 1.68,
+      "note": "A window grid replaced two doors, a garage and a raised stair in the small brown facade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-arch",
+        "model": "1909c33fcb800ef0d1f074cb169b393b602071b388d60de6805525fbc96d06ac",
+        "note": "Compared both angled projections, the narrow left door and garage, and the dark entry above the steps. Fine brick joints and the inner vestibule are simplified.",
+        "registration": {
+          "source": "ae0c313f378cd209b270d237b700b86e6f7fec041464e8bb6dda8bc536874072",
+          "x": -195.36,
+          "z": -206.11,
+          "yaw": 1.68,
+          "recordedX": -195.36,
+          "recordedZ": -206.11
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1909c33fcb800ef0d1f074cb169b393b602071b388d60de6805525fbc96d06ac",
+          "use": "Residential DAGid_77250_20261208. The Clay frontage includes a raised entry and a lower service door.",
+          "roof": "2023 roof points on the main flat volume cluster near 86 m. The two bay bases stop high above the street.",
+          "windows": "Two separate brown upper bays with dark side lights. Both banks project over a darker street base.",
+          "doors": "Narrow transom at the left, low arched garage in the middle and recessed entrance above six steps at the right.",
+          "access": "Reached the left door at x = -194.82 and the garage at -196.42. Climbed all six treads at x = -199.1 to z = -195.18. Walked both ways past the stair."
         }
       }
     }

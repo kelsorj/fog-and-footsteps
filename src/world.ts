@@ -333,6 +333,7 @@ import { riveraRow, riveraRowPaving } from './riveraWest'
 import { CityRoofs, raisedRoof } from './cityRoofs'
 import { measuredHeight, measuredPlan, measuredRoof, recordProfile } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
+import { clayAtMason } from './clayAtMason'
 import { clearStreetLot, roadsideCover } from './roadsideSites'
 import { junipero, juniperoCuts, juniperoPaving } from './junipero'
 import { holyName, holyNameCanopies } from './holyName'
@@ -831,6 +832,7 @@ function architecture(
         santiagoBuilding(batch, item, near,
           near && santiagoStairs(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         moragaCorner(batch, item, near) ??
+        clayAtMason(batch, item, near) ??
         roadsideCover(batch, item, near) ??
         junipero(batch, item, near, entry.owned,
           near && (id === '0001472' || id === '0012649')
@@ -1860,6 +1862,8 @@ export class CityWorld {
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
+              // The Clay gate is flanked by shrubs. No trunk blocks the entrance.
+              : key === '-1_-1' ? trees.filter(([x, z]) => x !== -175 || z !== -197.6)
               : key === '-37_19' ? sloatCafeTrees(trees)
               // Match the planted edges of the driveways on east 44th.
               : key === '-36_7' ? trees.map(([x, z]): Point =>

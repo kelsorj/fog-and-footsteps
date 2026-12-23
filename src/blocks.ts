@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112004000',
+    image: 'clayroundels',
+    title: 'Clay ironwork',
+    note: 'Roundels mark the street gate beside the garden and garage. The middle bay extends lower.',
+    id: '0030455',
+    shot: '100588619545606',
+  },
+  {
+    code: '060750112004000',
+    image: 'claygrilles',
+    title: 'Clay fire escape',
+    note: 'Two balconies above the street gate connect by a ladder. Window bars now follow the actual openings.',
+    id: '0036784',
+    shot: '197754502731374',
+  },
+  {
+    code: '060750112004000',
+    image: 'claystair',
+    title: 'Clay arch',
+    note: 'Walk up the six steps inside the arch beside the garage.',
+    id: '0098422',
+    shot: '365825341857308',
+  },
+  {
     code: '060750112004001',
     image: 'sacramento1170',
     title: '1170 Sacramento',

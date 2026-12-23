@@ -10,7 +10,7 @@
 
 The [neighborhood report](visual-coverage.md) separates usable street detail, blocked views and overhead-only comparisons for each neighborhood. Run `npm run survey:coverage` after updating either log.
 
-As of December 23, 2026, **1,139 of 176,347 buildings (0.6459%) have passed all five street checks**. The 24,142 comparisons include two views of Unity Plaza and 24,140 pairs across 16,979 buildings. Street photographs showed usable detail for 15,300 buildings (8.68% of the city), including 10,937 original differences and 4,363 partial assessments. Another 1,679 had blocked or misaligned street views. The remaining 159,368 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
+As of December 23, 2026, **1,142 of 176,347 buildings (0.6476%) have passed all five street checks**. The 24,145 comparisons include two views of Unity Plaza and 24,143 pairs across 16,982 buildings. Street photographs showed usable detail for 15,303 buildings (8.68% of the city), including 10,940 original differences and 4,363 partial assessments. Another 1,679 had blocked or misaligned street views. The remaining 159,365 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
 
 ### Street verification
 
@@ -93,6 +93,10 @@ Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/
 At [1170 Sacramento](http://127.0.0.1:5175/blocks.html#060750112004001), open drives flank the vaulted stair and paired pendant lamps. The tower has a raised service roof and upper balconies.
 
 Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [marker_geo1 · 2025-08-22](https://www.mapillary.com/app/?pKey=1512618816572881), [marker_geo1 · 2025-08-22](https://www.mapillary.com/app/?pKey=2532997980426061), [milam · 2025-07-17](https://www.mapillary.com/app/?pKey=756403926761177), [networklanman · 2022-12-08](https://www.mapillary.com/app/?pKey=128322876530286).
+
+The [three Clay homes](http://127.0.0.1:5175/blocks.html#060750112004000) behind Malvina Place have their entrances on the uphill street. The upper bays leave the ground clear. The cast grilles and carved trim are simplified. The rear openings are estimates.
+
+Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [GoProMAX3M · 2022-06-10](https://www.mapillary.com/app/?pKey=100588619545606), [GoProMAX3M · 2022-06-10](https://www.mapillary.com/app/?pKey=197754502731374), [WavyPanels · 2021-08-11](https://www.mapillary.com/app/?pKey=365825341857308), [GoProMAX3M · 2022-06-10](https://www.mapillary.com/app/?pKey=844095606925571), [milam · 2025-07-16](https://www.mapillary.com/app/?pKey=712058301643629), [milam · 2025-07-16](https://www.mapillary.com/app/?pKey=4325995144353522), [milam · 2025-07-16](https://www.mapillary.com/app/?pKey=721976090689570).
 
 At [1000 California](http://127.0.0.1:5175/survey.html#4556000/0001136), the [Flood Mansion](https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf) had a shop in place of its front steps. The rebuilt club uses the 2023 USGS roof elevations. I compared the [main entrance](https://www.mapillary.com/app/?pKey=766379542868202) and [service gate](https://www.mapillary.com/app/?pKey=1804233343551624) by marker_geo1, the [rear](https://www.mapillary.com/app/?pKey=307260864527440) by WavyPanels and the [Sacramento corner](https://www.mapillary.com/app/?pKey=206589228393805), [Mason wing](https://www.mapillary.com/app/?pKey=159885549843916), [southeast](https://www.mapillary.com/app/?pKey=532015242169325) and [southwest](https://www.mapillary.com/app/?pKey=174836181809234) views by GoProMAX3M on Mapillary ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Only the primary comparison counts in the log.
 
