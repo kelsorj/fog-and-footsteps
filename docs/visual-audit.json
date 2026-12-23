@@ -1,5 +1,5 @@
 {
-  "inspected": "2026-12-21",
+  "inspected": "2026-12-23",
   "baseline": "e229b5fe89e8e162b4a6ffb3848926353e348091",
   "wallCatalog": "1797608021223536884",
   "entries": [
@@ -398974,6 +398974,41 @@
           "source": "ef820f9134eaf8159f792ea07dbf5ea47f4696108e8b3fb90f9324f19ced2c82",
           "photoYaw": 1.1866722,
           "zoom": 2.2
+        }
+      }
+    },
+    {
+      "id": "0001136",
+      "segment": "4556000",
+      "angle": 4,
+      "baseline": "a32969d37ae386f859402094f4bf48dda70be5cc",
+      "source": "e509fd8cc74330811e86206cd1bbcda756e9a0b900c62d29bf6c850ed1b4cc1f",
+      "date": "2025-08-23",
+      "photo": "4ef649227ae20715b38419fc789b8d0b4639cb5ce04a05fd10f452ebe021798d",
+      "model": "609bbb1de1dd20667dadc5c0950def395fce8b04ffc5f977536336ebd9d1d7e5",
+      "yaw": -1.58,
+      "note": "The stair was a projecting cafe, with brick rental floors, random shops, fire escapes and no garden boundary.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "flood-mansion",
+        "model": "e0226b6abae73eb7d5bcfff1132736738a31ff71e7f2463bff6cbb9c1d5bf0b3",
+        "note": "Compared the California Street entrance again and cross-checked six additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified.",
+        "registration": {
+          "source": "e509fd8cc74330811e86206cd1bbcda756e9a0b900c62d29bf6c850ed1b4cc1f",
+          "x": -191.56,
+          "z": 0.55,
+          "yaw": -1.58,
+          "recordedX": -191.56,
+          "recordedZ": 0.55
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e0226b6abae73eb7d5bcfff1132736738a31ff71e7f2463bff6cbb9c1d5bf0b3",
+          "use": "Institutional DAGid_77521_20261208. The Pacific-Union clubhouse occupies the fenced block at 1000 California, with a single formal entrance facing the cable tracks.",
+          "roof": "A higher rectangular main roof at 107.3 m with a raised center parapet, balustrade and flagstaff above a much lower porch. Rounded wings step down to about 99 m on both sides.",
+          "doors": "The central brownstone stair climbs between paired lamps to an arched, recessed double door behind four square columns. No street shops.",
+          "windows": "Tall punched openings with brownstone surrounds and pediments under a shorter attic row. The rotundas have a fan of tall windows under a solid parapet.",
+          "access": "Walked north from California to the closed gate at z = -14.27 m, south of the steps. Traversed the four exterior sidewalks past the stair, side wings and rear vehicle gate."
         }
       }
     }

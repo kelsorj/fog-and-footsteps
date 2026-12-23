@@ -16,6 +16,33 @@ function texture(ctx: CanvasRenderingContext2D) {
 }
 export { cell } from './geometry'
 
+// Repeat the bronze scrollwork across a whole bay on a single quad.
+function clubFence() {
+  const c = canvas(128)
+  c.strokeStyle = '#fff'
+  c.lineWidth = 6
+  for (const y of [4, 17, 111, 124]) {
+    c.moveTo(0, y)
+    c.lineTo(128, y)
+  }
+  for (const x of [0, 64, 128]) {
+    c.moveTo(x, 0)
+    c.lineTo(x, 128)
+    for (const dir of [-1, 1]) {
+      c.moveTo(x, 17)
+      c.bezierCurveTo(x + 76 * dir, 18, x + 12 * dir, 55, x + 14 * dir, 36)
+      c.moveTo(x, 111)
+      c.bezierCurveTo(x + 76 * dir, 110, x + 12 * dir, 73, x + 14 * dir, 92)
+      c.moveTo(x, 32)
+      c.quadraticCurveTo(x + 64 * dir, 64, x, 96)
+    }
+  }
+  c.stroke()
+  const map = texture(c)
+  map.wrapS = T.RepeatWrapping
+  return new T.MeshLambertMaterial({ map, vertexColors: true, alphaTest: 0.38, side: T.DoubleSide })
+}
+
 // A repeating diamond fades into a thin veil in the mipmaps. The tracks
 // must remain visible through the yard fence even from across the street.
 function chainLink() {
@@ -537,6 +564,7 @@ export async function materials(scene: T.Scene) {
     unlit: new T.MeshBasicMaterial(),
     flat: new T.MeshLambertMaterial({ vertexColors: true, side: T.DoubleSide }),
     chainLink: chainLink(),
+    clubFence: clubFence(),
     roof: new T.MeshLambertMaterial({ vertexColors: true, map: roofing(), side: T.DoubleSide }),
     curtain: curtainWall('glass'),
     precast: curtainWall('precast'),

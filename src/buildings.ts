@@ -1,3 +1,4 @@
+import { floodMansion } from './floodMansion'
 import { blockingRoofs } from './wallClearance'
 import { projected, type Facades } from './facades'
 import { panel, photoKey } from './photos'
@@ -152,13 +153,17 @@ export function architecture(
     const { p, id, base } = item
     const r = random(Number(id))
     const fair = !!physics && id === '0000210'
+    if (physics && id === '0001136' && p.length === 34 && p[0][0] === -180.38) {
+      floodMansion(b, physics, item)
+      continue
+    }
     if (physics && id === '0000550') {
       cathedral(b, physics)
       continue
     }
     const top = fair ? 125 : item.top
     const club = id === '0004352'
-    const brick = !fair && (club || id === '0001136' || r() < 0.34)
+    const brick = !fair && (club || r() < 0.34)
     const color = fair
       ? 0xfff6dc
       : brick

@@ -1588,7 +1588,9 @@ async function boot() {
     architecture(b, part.buildings, walker, facades, clearance, (item, fallback) =>
       surveyed.get(item.id) === item ? roofTone(tones, item.id, fallback) : fallback,
     )
-    groves(b, walker, part.trees)
+    // The inventory still has mature curb trees in front of the Flood Mansion
+    // stairs. The 2025 California Street view shows an open approach here.
+    groves(b, walker, part.trees.filter(([x, z]) => !(x > -225 && x < -158 && z > -12 && z < -9)))
     b.build(city)
   }
   const core = new T.Group()
