@@ -23,7 +23,9 @@
           A dated street photo and matching game view must support the use, roof and height, entrance, windows and
           finishes, and sidewalk access. A pass describes the photographed exterior. A block stays open until every
           building passes and all street-facing sides and public sites have been checked. Block boundaries follow the
-          2020 Census. Only blocks containing game buildings appear here.
+          2020 Census. Every SF land block stays in the queue. Each city park record needs a review in every block it
+          overlaps. The park inventory groups some facilities together. Other public spaces and missing structures still
+          need a block walk.
         </p>
         <p id="region"></p>
       </details>
@@ -36,17 +38,20 @@
           <div id="switches"></div>
         </div>
         <figure>
-          <img id="before" alt="Earlier game view" />
+          <a id="before-full" target="_blank" rel="noopener"><img id="before" alt="Earlier game view" /></a>
           <figcaption>Before</figcaption>
         </figure>
         <figure>
-          <img id="after" alt="Updated game view" />
+          <a id="after-full" target="_blank" rel="noopener"><img id="after" alt="Updated game view" /></a>
           <figcaption>After</figcaption>
         </figure>
       </section>
       <section class="filters">
         <label
-          >Find a block or building<input id="search" type="search" placeholder="Street, block number or building ID"
+          >Find a block, building or park<input
+            id="search"
+            type="search"
+            placeholder="Street, park, block number or building ID"
         /></label>
         <label
           >Neighborhood<select id="district">
@@ -55,7 +60,7 @@
         >
         <label
           >Evidence<select id="status">
-            <option value="">All buildings</option>
+            <option value="">All blocks</option>
           </select></label
         >
       </section>

@@ -25,7 +25,19 @@ export const labels = {
   blocked: 'View blocked',
   overhead: 'Overhead only',
 }
-export type AuditBlock = { code: string; rows: BuildingRow[]; passed: number; checked: number }
+type Location = [number, number] | null
+export type Sites = {
+  land: Record<string, Location>
+  parks: Record<string, { at: Location; overlap: Record<string, [number, Location]> }>
+}
+export type AuditBlock = {
+  code: string
+  rows: BuildingRow[]
+  passed: number
+  checked: number
+  land?: Location
+  parks?: { name: string; area: number; at: Location }[]
+}
 export function auditBlocks(streets: Streets, geo: Geography, proof: Evidence) {
   const blocks = new Map<string, AuditBlock>()
   const known = new Set<string>()
@@ -59,17 +71,49 @@ export function auditBlocks(streets: Streets, geo: Geography, proof: Evidence) {
   return { blocks, counts, total: known.size }
 }
 
-type Signoff = { ids: string[]; inspected: string; frontages: string; publicSites: string; evidence: string }
+// The park inventory may add blocks. It cannot change the building denominator.
+export function attachSites(blocks: Map<string, AuditBlock>, sites: Sites) {
+  for (const [code, land] of Object.entries(sites.land)) {
+    const block: AuditBlock = blocks.get(code) ?? { code, rows: [], passed: 0, checked: 0 }
+    block.land = land
+    block.parks = []
+    blocks.set(code, block)
+  }
+  const properties = new Map<string, AuditBlock[]>()
+  for (const [name, { overlap }] of Object.entries(sites.parks)) {
+    const list: AuditBlock[] = []
+    for (const [code, [area, at]] of Object.entries(overlap)) {
+      const block = blocks.get(code)
+      if (!block?.parks) throw Error('Missing park block ' + code)
+      block.parks.push({ name, area, at })
+      list.push(block)
+    }
+    if (list.length) properties.set(name, list)
+  }
+  return properties
+}
+
+type Signoff = {
+  ids: string[]
+  inspected: string
+  frontages: string
+  publicSites: string
+  evidence: string
+  parks?: Record<string, string>
+}
 export function signedOff(block: AuditBlock, signoffs: Record<string, Signoff>) {
   const review = signoffs[block.code]
   if (
     !review ||
-    !block.rows.length ||
+    (!block.rows.length && !block.land) ||
     block.rows.length !== block.passed ||
     !/^\d{4}-\d{2}-\d{2}$/.test(review.inspected)
   )
     return false
   if (!review.frontages.trim() || !review.publicSites.trim() || !review.evidence.startsWith('https://')) return false
+  const parks = block.parks ?? []
+  if (Object.keys(review.parks ?? {}).length !== parks.length || parks.some((p) => !review.parks?.[p.name]?.trim()))
+    return false
   const ids = new Set(review.ids)
-  return ids.size === block.rows.length && block.rows.every((row) => ids.has(row.id))
+  return ids.size === review.ids.length && ids.size === block.rows.length && block.rows.every((row) => ids.has(row.id))
 }

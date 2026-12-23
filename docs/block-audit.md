@@ -1,6 +1,6 @@
 # Block completion
 
-[Open the tracker](http://127.0.0.1:5175/blocks.html) and search by street, building ID or Census block. Each row opens the matching [street survey](city-survey.md). The filters select blocks with at least one match. The right panel always shows the whole block so the outstanding work stays visible.
+[Open the tracker](http://127.0.0.1:5175/blocks.html) and search by street, building ID, park or Census block. Each building row opens the matching [street survey](city-survey.md). The filters select blocks with at least one match. The right panel always shows the whole block so the outstanding work stays visible.
 
 ## What counts
 
@@ -8,7 +8,19 @@
 2. Follow the block perimeter and check all other visible frontages, corners, public spaces and paths. Log gaps and occlusions. A missing structure needs a separate record even if it has no footprint. A facility such as Goldman needs its playing surfaces, equipment, access and surroundings checked separately from its building.
 3. Only close a block after every building passes and the remaining walk has documented evidence. In [block sign-offs](block-signoffs.json), key the review by Census GEOID with the exact building list in `ids`, date in `inspected`, separate `frontages` and `publicSites` notes and an HTTPS `evidence` link. A changed list or lost building pass reopens the block. Withdraw a sign-off if any new difference is found.
 
-The inventory covers game buildings, including the playable southern margin. The [2020 Census block layer](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/10) defines reproducible areas. A Census block may include several street segments. Blocks without buildings are outside this inventory and need a separate public-space inventory before claiming citywide completion. Run `python tools/audit_blocks.py` when footprints change. The join uses an interior point of each original ring. Missing or ambiguous assignments stay visible. The tracker reads the same street log as the survey and is separate from the 3D rendering path.
+Record unfinished perimeter checks and known gaps in [open reviews](block-reviews.json). An open review overrides any sign-off. When closing a block, also record evidence for each intersecting park in the sign-off’s `parks` field, keyed by the property name. A building-free block still requires a perimeter and public-space review. A park record can close only after all its intersecting blocks are signed off. A technical test, a coordinate or a photograph that shows a different level of a street cannot close a block.
+
+## Inventory and exceptions
+
+The tracker counts **6,057 distinct blocks**. It starts with 5,620 blocks containing game buildings and adds 437 SF land blocks with no game footprint. The [2020 Census block layer](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/tigerWMS_Census2020/MapServer/10) defines reproducible areas. A Census block may include several street segments.
+
+- All 5,953 San Francisco blocks with recorded land are included. Four are beyond the game terrain and stay open.
+- Seven additional SF blocks have no recorded land area but contain 24 game footprints. Keep those discrepancies visible for a shoreline check.
+- The playable southern margin adds 97 San Mateo County blocks with 3,218 buildings. They are included in the game total and labeled separately.
+- Of 255 [DataSF Recreation and Parks Properties](https://data.sf.gov/Culture-and-Recreation/Recreation-and-Parks-Properties/gtr9-ntp6), 253 intersect SF land blocks. Camp Mather and Sharp Park are outside those blocks. The 253 records intersect 442 blocks, including 80 with no game building. A record can be a section of a park containing several facilities. This inventory does not enumerate every public space or missing structure.
+- The property overlay retains small boundary overlaps so reviewers can resolve them against imagery. A visit link goes to a point inside the overlap rounded to the game grid. Check the entrance separately.
+
+Run `python tools/audit_blocks.py` when footprints change and `python tools/audit_sites.py` for land and park boundaries. The building join uses an interior point of each original ring. Missing or ambiguous assignments stay visible. The tracker reads the same street log as the survey and is separate from the 3D rendering path.
 
 ## Change log
 

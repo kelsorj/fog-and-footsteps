@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { readFileSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
-import { auditBlocks, signedOff } from '../src/blockAudit.ts'
+import { attachSites, auditBlocks, signedOff } from '../src/blockAudit.ts'
 import { streetCheck } from '../src/streetEvidence.ts'
 
 test('all game buildings appear in a real block once and match the street log', () => {
@@ -26,6 +26,23 @@ test('all game buildings appear in a real block once and match the street log', 
   )
   assert.ok(blocks.get('060759803001033').rows.some((b) => b.id === '0011349'))
   assert.ok(blocks.get('060750112002002').rows.some((b) => b.id === '0001136' && b.status === 'verified'))
+  const properties = attachSites(blocks, read('sites'))
+  const all = [...blocks.values()]
+  assert.equal(blocks.size, 6057)
+  assert.equal(properties.size, 253)
+  assert.equal(properties.get('John McLaren Park').length, 19)
+  assert.ok(!properties.has('Camp Mather'))
+  assert.equal(all.filter((b) => !b.rows.length).length, 437)
+  assert.equal(all.filter((b) => b.land === null).length, 4)
+  assert.equal(all.filter((b) => !b.rows.length && b.parks.length).length, 80)
+  assert.equal(
+    all.reduce((sum, b) => sum + b.rows.length, 0),
+    total,
+  )
+  assert.ok(
+    blocks.get('060759803001033').parks.some((p) => p.name === 'Golden Gate Park - Section 7' && p.area > 150000),
+  )
+  assert.ok(all.filter((b) => !b.rows.length).every((b) => !signedOff(b, {})))
 })
 
 test('five checks alone cannot close a block and an inventory change reopens it', () => {
@@ -44,4 +61,28 @@ test('five checks alone cannot close a block and an inventory change reopens it'
   assert.equal(signedOff({ ...block, passed: 0 }, review), false)
   assert.equal(signedOff({ ...block, rows: [{ id: 'b' }] }, review), false)
   assert.equal(signedOff(block, { x: { ...review.x, publicSites: '' } }), false)
+})
+
+test('land without footprints needs a site review, including every intersecting park record', () => {
+  const blocks = new Map()
+  attachSites(blocks, {
+    land: { x: [1, 2], y: null },
+    parks: { Meadow: { at: [1, 2], overlap: { x: [500, [1, 2]] } } },
+  })
+  const review = {
+    ids: [],
+    inspected: '2026-12-23',
+    frontages: 'Walked both paths',
+    publicSites: 'Gate and shelter',
+    evidence: 'https://example.org/meadow',
+  }
+  assert.equal(signedOff(blocks.get('x'), { x: review }), false)
+  const done = { ...review, parks: { Meadow: 'Gate and paths checked from both ends' } }
+  assert.equal(signedOff(blocks.get('x'), { x: done }), true)
+  assert.equal(signedOff(blocks.get('x'), { x: { ...done, parks: { Meadow: ' ' } } }), false)
+  assert.equal(signedOff(blocks.get('y'), { y: review }), false)
+  assert.throws(
+    () => attachSites(new Map(), { land: {}, parks: { Meadow: { at: [0, 0], overlap: { x: [500, [1, 2]] } } } }),
+    /Missing park block/,
+  )
 })

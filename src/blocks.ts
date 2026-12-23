@@ -1,8 +1,20 @@
+import openReviews from '../docs/block-reviews.json'
 import signoffs from '../docs/block-signoffs.json'
 import { loadIndex } from './auditIndex'
-import { auditBlocks, signedOff, labels, type AuditBlock, type Geography, type Streets } from './blockAudit'
+import {
+  attachSites,
+  type Sites,
+  auditBlocks,
+  signedOff,
+  labels,
+  type AuditBlock,
+  type Geography,
+  type Streets,
+} from './blockAudit'
 import { verifiedStreet, differences, inspected, obstructed } from './visualAudit'
 
+const reviews: Record<string, { name: string; checked: string; open: string; evidence: string; place?: string }> =
+  openReviews
 const changes = [
   {
     code: '060759803001033',
@@ -50,23 +62,32 @@ const search = el<HTMLInputElement>('search'),
 const prev = el<HTMLButtonElement>('prev'),
   next = el<HTMLButtonElement>('next')
 async function start() {
-  const [streets, geo] = await Promise.all([loadIndex<Streets>('streets'), loadIndex<Geography>('blocks')])
+  const [streets, geo, sites] = await Promise.all([
+    loadIndex<Streets>('streets'),
+    loadIndex<Geography>('blocks'),
+    loadIndex<Sites>('sites'),
+  ])
   const { blocks, counts, total } = auditBlocks(streets, geo, {
     verified: verifiedStreet,
     obstructed,
     inspected,
     differences,
   })
+  const properties = attachSites(blocks, sites)
+  const complete = (b: AuditBlock) => !reviews[b.code] && signedOff(b, signoffs)
   const all = [...blocks.values()].sort(
     (a, b) => b.passed - a.passed || b.checked - a.checked || a.code.localeCompare(b.code),
   )
   const boundary = all.filter((b) => b.code.startsWith('06081'))
+  const withoutBuildings = all.filter((b) => !b.rows.length)
+  const parkPasses = [...properties.values()].filter((parts) => parts.every(complete)).length
   const stats: [string, string][] = [
     ['Buildings with five checks', num(counts.verified) + ' / ' + num(total)],
     ['Street checks outstanding', num(total - counts.verified)],
     ['Views blocked', num(counts.blocked)],
     ['Overhead only', num(counts.overhead)],
-    ['Blocks signed off', num(all.filter((b) => signedOff(b, signoffs)).length) + ' / ' + num(all.length)],
+    ['Park records signed off', num(parkPasses) + ' / ' + num(properties.size)],
+    ['Blocks signed off', num(all.filter(complete).length) + ' / ' + num(all.length)],
   ]
   for (const [title, count] of stats) {
     const box = node('div', title)
@@ -79,13 +100,22 @@ async function start() {
     (counts.verified - 1086).toLocaleString('en-US', { signDisplay: 'always' }) +
     ' since the 1,086 baseline · How blocks are counted'
   el('region').textContent =
-    num(all.length - boundary.length) +
-    ' San Francisco blocks and ' +
+    num(Object.keys(sites.land).length) +
+    ' San Francisco blocks contain land, including ' +
+    num(withoutBuildings.length) +
+    ' with no game buildings. ' +
+    num(all.filter((b) => b.land === null).length) +
+    ' are beyond the terrain. The tracker retains ' +
+    num(all.filter((b) => b.code.startsWith('06075') && b.land === undefined).length) +
+    ' SF blocks with a footprint but no recorded land area, plus ' +
     num(boundary.length) +
-    ' adjoining San Mateo County blocks are in the game. The latter contain ' +
+    ' San Mateo County blocks with ' +
     num(boundary.reduce((n, b) => n + b.rows.length, 0)) +
     ' buildings. Blocks with five checks for every building · ' +
-    num(all.filter((b) => b.rows.length === b.passed).length)
+    num(all.filter((b) => b.rows.length && b.rows.length === b.passed).length)
+  status.add(new Option('Park property · ' + num(all.filter((b) => b.parks?.length).length) + ' blocks', 'park'))
+  status.add(new Option('No game buildings · ' + num(withoutBuildings.length) + ' blocks', 'empty'))
+  status.add(new Option('Outside terrain · ' + num(all.filter((b) => b.land === null).length) + ' blocks', 'outside'))
   for (const district of [...streets.districts].sort()) area.add(new Option(district, district))
   for (const [key, label] of Object.entries(labels))
     status.add(new Option(label + ' · ' + num(counts[key as keyof typeof labels]), key))
@@ -100,7 +130,7 @@ async function start() {
     rows.replaceChildren()
     results.replaceChildren()
     el('sites').replaceChildren()
-    el('found').textContent = num(list.length) + ' matching blocks'
+    el('found').textContent = num(list.length) + (list.length === 1 ? ' matching block' : ' matching blocks')
     prev.disabled = !page
     next.disabled = (page + 1) * size >= list.length
     for (const b of list.slice(page * size, (page + 1) * size)) {
@@ -109,11 +139,19 @@ async function start() {
       button.setAttribute('aria-pressed', String(b.code === selected))
       const detail = node('span', '')
       const streets = [...new Set(b.rows.map((r) => r.street))]
+      if (!streets.length) streets.push(...(b.parks ?? []).map((p) => p.name))
+      if (!streets.length) streets.push(b.land ? 'Land without game buildings' : 'Outside terrain')
       detail.append(
         node('b', streets.slice(0, 2).join(' · ') + (streets.length > 2 ? ' …' : '')),
-        node('small', b.code + ' · ' + (b.code.startsWith('06081') ? 'San Mateo County' : b.rows[0].district)),
+        node(
+          'small',
+          b.code + ' · ' + (b.code.startsWith('06081') ? 'San Mateo County' : (b.rows[0]?.district ?? 'San Francisco')),
+        ),
       )
-      button.append(detail, node('span', b.passed + ' / ' + b.rows.length))
+      button.append(
+        detail,
+        node('span', b.rows.length ? b.passed + ' / ' + b.rows.length : complete(b) ? 'Signed off' : 'Open'),
+      )
       button.onclick = () => {
         selected = b.code
         render()
@@ -122,18 +160,37 @@ async function start() {
     }
     el('selected').textContent = block ? 'Block ' + selected : 'No matching blocks'
     el('summary').textContent = block
-      ? block.passed +
-        ' of ' +
-        block.rows.length +
-        ' buildings passed · ' +
-        block.checked +
-        ' with a street comparison · ' +
-        (signedOff(block, signoffs) ? 'Signed off' : 'Block open')
+      ? (block.rows.length
+          ? block.passed +
+            ' of ' +
+            block.rows.length +
+            ' buildings passed · ' +
+            block.checked +
+            ' with a street comparison · '
+          : 'No game buildings · ') + (complete(block) ? 'Signed off' : 'Block open')
       : 'Try another street or clear the filters.'
     if (!block) return
     history.replaceState(null, '', '#' + selected)
-    if (block.code === '060759803001033')
-      el('sites').append(link('Goldman Tennis Center · Site review open ↗', './#goldman-tennis'))
+    const panel = el('sites')
+    const review = reviews[block.code]
+    if (review) {
+      panel.append(
+        node('b', review.name),
+        node('p', review.checked),
+        node('p', 'Still open · ' + review.open),
+        link('Street evidence ↗', review.evidence),
+      )
+      if (review.place) panel.append(link('Explore in 3D ↗', './#' + review.place))
+    }
+    if (block.land === null) panel.append(node('p', 'Outside the playable terrain. Retained for review.'))
+    else if (block.land === undefined && block.code.startsWith('06075'))
+      panel.append(node('p', 'No Census land area. Check the mapped footprint against the shoreline.'))
+    else if (!block.rows.length && block.land) panel.append(link('Visit block ↗', './#walk-' + block.land.join('_')))
+    for (const park of block.parks ?? []) {
+      const label = park.name + ' · ' + (park.area < 1 ? '<1' : num(Math.round(park.area))) + ' m² in block'
+      panel.append(park.at ? link(label + ' ↗', './#walk-' + park.at.join('_')) : node('p', label))
+    }
+
     for (const r of block.rows) {
       const a = link('', './survey.html#' + r.segment + '/' + r.id)
       a.className = 'row'
@@ -148,14 +205,28 @@ async function start() {
   }
   function filter() {
     const q = search.value.trim().toUpperCase()
-    list = all.filter((b) =>
-      b.rows.some(
+    list = all.filter((b) => {
+      const state = status.value
+      if (
+        (state === 'empty' && b.rows.length) ||
+        (state === 'park' && !b.parks?.length) ||
+        (state === 'outside' && b.land !== null)
+      )
+        return false
+      const match =
+        !q ||
+        b.code.includes(q) ||
+        reviews[b.code]?.name.toUpperCase().includes(q) ||
+        b.parks?.some((p) => p.name.toUpperCase().includes(q))
+      const byBuilding = Object.hasOwn(labels, state)
+      if (!b.rows.length) return !byBuilding && !area.value && match
+      return b.rows.some(
         (r) =>
           (!area.value || r.district === area.value) &&
-          (!status.value || r.status === status.value) &&
-          (!q || b.code.includes(q) || r.id.includes(q) || r.street.includes(q)),
-      ),
-    )
+          (!byBuilding || r.status === state) &&
+          (match || r.id.includes(q) || r.street.toUpperCase().includes(q)),
+      )
+    })
     const index = list.findIndex((b) => b.code === selected)
     page = index < 0 ? 0 : Math.floor(index / size)
     if (index < 0) selected = list[0]?.code ?? ''
@@ -164,8 +235,11 @@ async function start() {
   function show(c: (typeof changes)[number]) {
     el('title').textContent = c.title
     el('change').textContent = c.note
-    for (const side of ['before', 'after'])
-      el<HTMLImageElement>(side).src = './audit/changes/' + c.image + '-' + side + '.png'
+    for (const side of ['before', 'after']) {
+      const url = './audit/changes/' + c.image + '-' + side + '.png'
+      el<HTMLImageElement>(side).src = url
+      el<HTMLAnchorElement>(side + '-full').href = url
+    }
     const r = blocks.get(c.code)!.rows.find((b) => b.id === c.id)!
     el('actions').replaceChildren(
       link('Survey record', './survey.html#' + r.segment + '/' + r.id),
