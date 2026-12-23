@@ -398991,7 +398991,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "flood-mansion",
-        "model": "56973cfb37f2fd0dd23aafd8b482ce961e226baf5a5ed7b69cf6f39e00b0e8a3",
+        "model": "5ac5ab3414732d05078c3f6e3c657cfd08e2e49b34693bff906ab14e6de400fd",
         "note": "Compared the California Street entrance again and cross-checked seven additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified. A second check added the paired clipped trees and divided fanlight at the stair, the framed service gate and a clear entrance behind it at Cushman.",
         "registration": {
           "source": "e509fd8cc74330811e86206cd1bbcda756e9a0b900c62d29bf6c850ed1b4cc1f",
@@ -399003,7 +399003,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "56973cfb37f2fd0dd23aafd8b482ce961e226baf5a5ed7b69cf6f39e00b0e8a3",
+          "render": "5ac5ab3414732d05078c3f6e3c657cfd08e2e49b34693bff906ab14e6de400fd",
           "use": "Institutional DAGid_77521_20261208. The Pacific-Union clubhouse occupies the fenced block at 1000 California, with a single formal entrance facing the cable tracks.",
           "roof": "A higher rectangular main roof at 107.3 m with a raised center parapet, balustrade and flagstaff above a much lower porch. Rounded wings step down to about 99 m on both sides.",
           "doors": "The central brownstone stair climbs between paired lamps to an arched, recessed double door behind four square columns. No street shops.",
@@ -399428,7 +399428,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "f2cd2e0ccdfb5b6511756bce5d0ac3cf4f1b54976c0794b9043ab9cd2db6ff3a",
+        "model": "833b2af38c83d66d20a943e49fac3ba640c29d1fe409697870220bbf717fa5ff",
         "note": "Checked the canopy against two different passes. Its position is approximate, the gold crest is simplified and the drive recess is closed. Retained the existing Mason photo panel.",
         "registration": {
           "source": "b80b241ab5afd76027286c7a45aaa270026e8c63e90f128b288dee49cf697db5",
@@ -399440,7 +399440,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "f2cd2e0ccdfb5b6511756bce5d0ac3cf4f1b54976c0794b9043ab9cd2db6ff3a",
+          "render": "833b2af38c83d66d20a943e49fac3ba640c29d1fe409697870220bbf717fa5ff",
           "use": "Residential DAGid_77233_20261208. Residential entrance identified by the lettering on the black awning at 1100 Sacramento.",
           "roof": "Many rows above the broad second-floor cornice, a flat main roof near 124 m and a raised inset top near 127.7 m from the laser survey.",
           "doors": "Arched single entrance under a shallow black and gold canopy, lights to each side and a separate vehicle opening at the far west end.",
@@ -399463,7 +399463,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "36a23072b61514f8f3c6e5f7a176a81683380ee5470cb4cf1fd912292be694dc",
+        "model": "48ba4165c0f862e7dae85cd67608dcf0fc3c89819b5d35eed0146c1c52697559",
         "note": "Rechecked the three entrances from the 2022 camera and the stepped top against laser returns. The upper railings and awning trim are simplified.",
         "registration": {
           "source": "253fa4a55622968b9d2dcc12e4ca5ec3beccb92f58534e729b5b88c0280528a8",
@@ -399475,7 +399475,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "36a23072b61514f8f3c6e5f7a176a81683380ee5470cb4cf1fd912292be694dc",
+          "render": "48ba4165c0f862e7dae85cd67608dcf0fc3c89819b5d35eed0146c1c52697559",
           "use": "Residential DAGid_77255_20261208. Residential frontage numbered 1130 between the white bows and the pale pink entrance on Sacramento.",
           "roof": "Two projecting stacks over the entry floor and a short window row. The 108.1 m roof has a set-back upper volume reaching 110.9 m.",
           "doors": "Three black doors. The wider center entrance has a dark curved hood marked 1130 and a narrow service door to either side.",
@@ -400523,6 +400523,41 @@
           "yaw": 0,
           "recordedX": -294.11,
           "recordedZ": -46.26
+        }
+      }
+    },
+    {
+      "id": "0005574",
+      "segment": "8642000",
+      "angle": 4,
+      "baseline": "a323792de170abe4c2e116bb4da5c9904449e781",
+      "source": "54a8088a0909e4b6ce4a2821bd03ed346ffbb261c313106ee29500fdb4c66b1f",
+      "date": "2022-06-08",
+      "photo": "e03f7054278542df988cbc8b9661c128593159d6865f3c6ef09253eadb6da54e",
+      "model": "7a62b5df2da3f8c63d39563c102c0ddd735523a233687d1fc221fcaa161fa884",
+      "yaw": -2.93,
+      "note": "The entrance wall on Mason had no front door, a flat window grid and a missing section of pavement on the uphill side.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "malvina-mason",
+        "model": "0bd6eda86ebbb67f2e0043c1ed74f539204c13077e8049ebe4802cb4f2bbbb11",
+        "note": "Compared the upper and lower Mason approaches and the close view of the number over the arched entrance. The three projecting bays, peach walls and two burgundy trees now align with the street views. Trim profiles and vegetation are simplified. The alley paving still changes colour.",
+        "registration": {
+          "source": "54a8088a0909e4b6ce4a2821bd03ed346ffbb261c313106ee29500fdb4c66b1f",
+          "x": -145.47,
+          "z": -161.7,
+          "yaw": -2.93,
+          "recordedX": -145.47,
+          "recordedZ": -161.7
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0bd6eda86ebbb67f2e0043c1ed74f539204c13077e8049ebe4802cb4f2bbbb11",
+          "use": "Residential DAGid_77257_20261208. Apartments at 1040 Mason with a single shared entrance on the slope.",
+          "roof": "The 2023 lidar separates a low flat roof near 97.2 m and an inset volume near 100.1 m, behind the cornice.",
+          "windows": "Five rows of projecting faceted bays above a flat base, with dark divided lights and a stepped lower window row following the slope.",
+          "doors": "A single dark arched entry between pale jambs, with a gold 1040 above the door and planting on each side.",
+          "access": "Walked uphill and downhill past the planters at x = -154.5 and along Malvina to x = -194.3. Reached the door from two starting points at z = -164.2 and stopped at x = -157.23."
         }
       }
     }

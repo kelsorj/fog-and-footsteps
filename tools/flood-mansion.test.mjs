@@ -14,7 +14,7 @@ async function district(t) {
           if (id.endsWith('/src/materials.ts'))
             return `export { cell } from './geometry'
           export const sign = (label) => {
-            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET', 'THE HUNTINGTON HOTEL', '1075', 'H', 'CLEANERS', 'One Thousand Pine', 'Gramercy Towers', 'P', 'EXIT', 'PARKING'].includes(label))
+            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET', 'THE HUNTINGTON HOTEL', '1075', 'H', 'CLEANERS', 'One Thousand Pine', 'Gramercy Towers', 'P', 'EXIT', 'PARKING', '1040'].includes(label))
               throw Error('Unexpected shop sign ' + label)
             return [0,0,1,1]
           }`
@@ -492,6 +492,19 @@ test('Huntington Park has a low hip roof and three clear split stairways', async
       assert.ok(rise > 0 && rise < 0.24)
     }
   }
+  for (const s of b.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
+  for (const s of b.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+})
+
+test('1040 Mason has a raised roof and separate entrance and planter barriers', async (t) => {
+  const { architecture, Batch, ground, measuredRoof } = await district(t)
+  const lot = JSON.parse(readFileSync('public/city/block-1-0.json')).buildings.find((row) => row.id === '0005574')
+  const b = new Batch(ground, {})
+  const boxes = []
+  architecture(b, [lot], { wall() {}, box: (...args) => boxes.push(args) })
+  assert.equal(measuredRoof(lot, -170, -164), 100.12)
+  assert.equal(measuredRoof(lot, -180, -164), 97.23)
+  assert.equal(boxes.length, 3)
   for (const s of b.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
   for (const s of b.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
 })

@@ -52,6 +52,13 @@ For each linked node, record the result of the visual corner and crossing review
 | California and Taylor crossings | 1,126 | 0 | Four nodes reviewed. Signals, ramps and the paving seam remain open. |
 | Grace Cathedral | 1,128 | 2 | Reached the cathedral doors from Taylor and California and the chapel from Jones. Walked both ways through 1231 Sacramento and along the Taylor facade. |
 | Huntington Park | 1,128 | 0 | Walked both ways on each side of the handrails at all three stairs and along the three adjoining sidewalks. The service door remains unverified. |
+| Mason and Malvina | 1,129 | 1 | Reached 1040 from two positions, walked the Mason sidewalk both ways and followed Malvina west. |
+
+## Mason and Malvina
+
+At [1040 Mason](http://127.0.0.1:5175/blocks.html#060750112004000), three bays and a dark arch replace a blank ground floor. Two plum-coloured trees stand alongside the planters. The short curb between the alleys now retains its sidewalk. The Mason carriageway holds a consistent 11.7 m span at Malvina Place and the alley is 5.94 m wide.
+
+1040 Mason ([before](../public/audit/changes/malvinamason-before.png), [after](../public/audit/changes/malvinamason-after.png))
 
 ## Huntington Park
 

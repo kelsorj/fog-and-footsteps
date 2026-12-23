@@ -873,3 +873,10 @@ test('Jones has yellow crosswalks at California and white crosswalks at Pine on 
     }
   }
 })
+
+test('Mason stays full width across the narrow mouth of Malvina Place', () => {
+  const roads = tile('-1_-1').roads
+  const near = (name) => roads.filter(([n, , path]) => n === name && path.some(([x, z]) => x === -147.24 && z === -174.1))
+  assert.deepEqual(near('Mason').map(([, w]) => w).sort(), [11.73, 11.74])
+  assert.deepEqual(near('Malvina').map(([, w]) => w), [5.94])
+})

@@ -72,10 +72,14 @@ def lots():
             coords.append((-186.8, 55.1))
         if obj["objectid"] == "49":
             coords.append((-186.8, 55.1))
+        # The short Mason sidewalk between the two alleys is a separate
+        # U-shaped curb (about 84 m²). Its ends join the back of curb 98.
+        if obj["objectid"] == "97" and len(coords) >= 3:
+            coords.extend([(coords[-1][0] - 0.1, coords[-1][1]), (coords[0][0] - 0.1, coords[0][1])])
         if len(coords) < 3:
             continue
         polygon = Polygon(coords).buffer(0)
-        if polygon.area > 100:
+        if polygon.area > 100 or (obj["objectid"] == "97" and polygon.area > 80):
             blocks.append(polygon)
     park = next(geometry(p["shape"]) for p in rows("parks") if "Huntington" in p["property_name"])
     center = Point(-258, -54)

@@ -33,6 +33,11 @@ for (const [name, width, path, span] of blockWidths as [string, number, Point[],
   measured.set([name, width, ...path].join(), [name, span, path])
 }
 
+// Mason has the same curb span on both sides of Malvina. DataSF curbs
+// 97 and 98 bound the narrower alley, which the generic fit skipped.
+measured.set('Mason,9,-147.17,-150.18,-147.24,-174.1', ['Mason', 11.74, [[-147.17, -150.18], [-147.24, -174.1]]])
+measured.set('Malvina,9,-147.24,-174.1,-199.82,-174.32', ['Malvina', 5.94, [[-147.24, -174.1], [-199.82, -174.32]]])
+
 // Match the fitted route, including the bends. The two lane ends are
 // physically separate even when the traffic graph uses one shared node.
 type JunctionFit = [string, number, Point[], Point | null, Point | null, [number, Point[]][]]

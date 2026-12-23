@@ -287,6 +287,10 @@ export function hillBuilding(b: Batch, world: Walker, lot: Building) {
     twinBays(b, world, lot)
     return true
   }
+  if (lot.id === '0005574' && lot.p.length === 8 && lot.p[0][0] === -158.18) {
+    malvina(b, world, lot)
+    return true
+  }
   return crockerGarage(b, world, lot)
 }
 
@@ -363,4 +367,99 @@ function courtWall(w: Wall, lot: Building) {
     for (let j = 0; j < 12; j++) {
       lights(w, ((i + 0.5) * w.len) / count, 89.56 + j * 3.46, 1.23, 1.85, 1, ivory)
     }
+}
+
+// Mason above Malvina. The survey ring captures the upper central bay.
+// Set the entry into the main wall, clear of the curb on the steep grade.
+function malvina(b: Batch, world: Walker, lot: Building) {
+  const p = lot.p,
+    paint = 0xd2ad96,
+    sand = 0xe5c8b4,
+    frame = 0x322e2c
+  const w = new Wall(b, ...p[0], ...p[5]),
+    mid = w.len / 2
+  const parts = recordProfile(lot, [])
+  const walls = [p[0], p[5], p[6], p[7]]
+  shell(b, parts, walls, 69, 97.23, paint)
+  world.wall(walls, 69, 97.23)
+  const pent = volume(w, mid, -11.65, 12.3, 3.82, 97.23, 100.12)
+  shell(b, parts, pent.p, 97.23, 100.12, paint)
+  world.wall(pent.p, 97.23, 100.12)
+  const light = (wall: Wall, x: number, y: number, span: number, height: number, n = 1) => {
+    for (let j = 0; j < n; j++) {
+      const l = x - span / 2 + (j * span) / n
+      wall.face('flat', frame, l, y, span / n, height, 0.06)
+      wall.face(
+        'glass',
+        0xc0ddf1,
+        l + 0.079,
+        y + 0.092,
+        span / n - 0.158,
+        height - 0.164,
+        0.082,
+        cell(16 + (Math.floor(y + x + j) % 8)),
+      )
+      wall.ledge(frame, l + span / n / 2, y + height * 0.49, span / n, 0.062, 0.082, 0.093)
+    }
+    wall.ledge(cream, x, y - 0.083, span + 0.23, 0.146, 0.31, 0.13)
+  }
+  for (const x of [mid - 6.69, mid, mid + 6.69]) {
+    const faces = bay(
+      w,
+      [
+        [x - 2.04, -0.03],
+        [x - 2.04, 0.045],
+        [x - 0.76, 0.96],
+        [x + 0.76, 0.96],
+        [x + 2.04, 0.045],
+        [x + 2.04, -0.03],
+      ],
+      81.92,
+      97.26,
+      paint,
+      parts,
+    )
+    for (const face of faces.slice(1, -1)) {
+      for (let j = 0; j < 5; j++) light(face, face.len / 2, 82.57 + 2.96 * j, face.len - 0.37, 1.91)
+      band(face, 96.82, sand)
+    }
+  }
+  for (const y of [81.81, 96.82, 97.35]) {
+    w.ledge(sand, mid, y, w.len + 0.26, 0.21, 1.63, 0.54)
+    w.ledge(0xb58e74, mid, y - 0.16, w.len, 0.13, 1.49, 0.51)
+  }
+  for (const d of [-1, 1]) {
+    const x = mid + 3.35 * d
+    for (let j = 0; j < 5; j++) light(w, x, 82.57 + 2.96 * j, 1.26, 1.91)
+    const u = mid + d * 6.36
+    light(w, u, 78.89, 3.42, 2.17, 4)
+    if (d === 1) light(w, u, 76.14, 3.42, 2.03, 4)
+    light(w, x, 77.68, 1.07, 1.91)
+    light(w, x, 80.02, 1.07, 1.22)
+    const planter = mid + d * 2.69
+    w.ledge(paint, planter, 77.05, 1.64, 2.03, 1.14, 0.59)
+    w.ledge(sand, planter, 78.1, 1.72, 0.16, 1.19, 0.59)
+    world.box(...w.pt(planter, 77.13, 0.59), 1.64, 2.12, 1.14, w.yaw)
+    b.solid('crown', 0x44612d, ...w.pt(planter, 78.81, 0.69), 1.21, 1.47, 1.08)
+    b.solid('crown', 0x63823a, ...w.pt(planter, 79.31, 0.69), 0.92, 1.21, 0.89)
+    w.ledge(sand, mid + d * 1.55, 78.76, 1.26, 5.51, 0.8, 0.34)
+    for (let i = 0; i < 8; i++) w.ledge(0xb59079, mid + d * 1.55, 77.26 + i * 0.52, 1.26, 0.027, 0.82, 0.36)
+  }
+  w.ledge(sand, mid, 81.21, 4.49, 0.37, 0.92, 0.41)
+  arch(w, mid, 76.93, 1.05, 2.64, 1.08, 0.45, sand, 0x513b2c)
+  arch(w, mid, 76.93, 0.89, 2.49, 0.95, 0.55, frame, 0x201d19)
+  w.face('glass', 0x8b8370, mid - 0.74, 77.16, 1.48, 2.14, 0.61, cell(22))
+  world.box(...w.pt(mid, 78.56, 0.31), 1.95, 3.41, 0.62, w.yaw)
+  w.ledge(brass, mid + 0.56, 78.03, 0.047, 0.4, 0.08, 0.72)
+  w.face('label', white, mid - 0.62, 79.39, 1.24, 0.58, 0.64, sign('1040', '#322419', '#f4dba1', 'italic 72px Georgia'))
+  w.ledge(iron, mid - 1.33, 78.43, 0.34, 0.14, 0.07, 0.76)
+  for (const i of [5, 6, 7]) {
+    const side = new Wall(b, ...p[i], ...p[(i + 1) % 8])
+    const n = Math.floor(side.len / 3.2)
+    for (let j = 0; j < n; j++) {
+      const x = ((j + 0.5) * side.len) / n
+      for (let k = 0; k < 6; k++) light(side, x, 79.61 + 2.96 * k, 1.62, 1.86, 2)
+    }
+    band(side, 97.32, sand)
+  }
 }

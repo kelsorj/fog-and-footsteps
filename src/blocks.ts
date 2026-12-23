@@ -18,6 +18,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112004000',
+    image: 'malvinamason',
+    title: '1040 Mason',
+    note: 'Three upper bays flank a numbered arch on the slope. The sidewalk extends uphill and Malvina has its narrower mouth.',
+    id: '0005574',
+    shot: '151893160920499',
+  },
+  {
     code: '060750112002003',
     image: 'huntingtonpark',
     title: 'Huntington Park',

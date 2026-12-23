@@ -146,7 +146,9 @@ export function urbanTrees(b: Batch, trees: TreeLocation[], size = 1, limits?: M
       full = height === undefined ? size * (clipped ? 0.57 + 0.09 * r() : 0.72 + 0.66 * r()) : height / 6.4,
       scale = Math.min(full, limits?.get(x + ',' + z) ?? full),
       h = 3.5 * scale
-    const c = choose([0x88a553, 0x96a75b, 0x607c40, 0x748642], r)
+    // Plum trees beside the Mason entrance just uphill from Malvina.
+    const plum = x === -155.8 && (z === -167.3 || z === -162.4)
+    const c = choose(plum ? [0x80425d, 0x6f3451] : [0x88a553, 0x96a75b, 0x607c40, 0x748642], r)
     b.solid('cone', 0x635445, x, y + h / 2, z, 0.29 * scale, h, 0.29 * scale)
     for (let k = 0; k < 5; k++) {
       const a = k * 2.4,
