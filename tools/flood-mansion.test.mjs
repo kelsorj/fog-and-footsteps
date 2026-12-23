@@ -468,3 +468,30 @@ test('Grace Cathedral keeps the crossing west of the nave bays and opens the Cha
     }
   }
 })
+
+test('Huntington Park has a low hip roof and three clear split stairways', async (t) => {
+  const { server, architecture, Batch, ground, measuredRoof } = await district(t)
+  const { parkEdges } = await server.ssrLoadModule('/src/huntingtonPark.ts')
+  const { buildings } = JSON.parse(readFileSync('public/city/block-0-0.json'))
+  const house = buildings.find((row) => row.id === '0163816')
+  const b = new Batch(ground, {})
+  const boxes = []
+  const world = { wall() {}, box: (...args) => boxes.push(args) }
+  architecture(b, [house], world)
+  assert.equal(measuredRoof(house, -270, -46), 93.76)
+  assert.equal(b.surfaces.has('glass'), false)
+  parkEdges(b, world)
+  const treads = boxes.filter(([, , , , h, d]) => h === 1.02 && d === 4.02)
+  for (const [axis, value, count] of [[2, -54, 11], [0, -258, 23]]) {
+    assert.equal(treads.filter((box) => box[axis] === value).length, count)
+  }
+  assert.equal(treads.length, 34)
+  for (const [from, to] of [[0, 11], [11, 24], [24, 34]]) {
+    for (let i = from + 1; i < to; i++) {
+      const rise = treads[i][1] - treads[i - 1][1]
+      assert.ok(rise > 0 && rise < 0.24)
+    }
+  }
+  for (const s of b.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
+  for (const s of b.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+})

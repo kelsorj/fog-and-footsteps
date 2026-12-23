@@ -398991,7 +398991,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "flood-mansion",
-        "model": "feb9523a1f66b8dd3976d0579a90d953c486dd3c2bb7dc2280e95771ac4bfd56",
+        "model": "56973cfb37f2fd0dd23aafd8b482ce961e226baf5a5ed7b69cf6f39e00b0e8a3",
         "note": "Compared the California Street entrance again and cross-checked seven additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified. A second check added the paired clipped trees and divided fanlight at the stair, the framed service gate and a clear entrance behind it at Cushman.",
         "registration": {
           "source": "e509fd8cc74330811e86206cd1bbcda756e9a0b900c62d29bf6c850ed1b4cc1f",
@@ -399003,7 +399003,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "feb9523a1f66b8dd3976d0579a90d953c486dd3c2bb7dc2280e95771ac4bfd56",
+          "render": "56973cfb37f2fd0dd23aafd8b482ce961e226baf5a5ed7b69cf6f39e00b0e8a3",
           "use": "Institutional DAGid_77521_20261208. The Pacific-Union clubhouse occupies the fenced block at 1000 California, with a single formal entrance facing the cable tracks.",
           "roof": "A higher rectangular main roof at 107.3 m with a raised center parapet, balustrade and flagstaff above a much lower porch. Rounded wings step down to about 99 m on both sides.",
           "doors": "The central brownstone stair climbs between paired lamps to an arched, recessed double door behind four square columns. No street shops.",
@@ -400497,6 +400497,32 @@
           "windows": "Paired pointed lancets with circular tracery above, divided tall windows in the transept, smaller barred chapel openings on Jones.",
           "doors": "Double doors under the recessed California arch, a second door at the tower, chapel entrance on Jones and broad steps wrapping toward California from Taylor.",
           "access": "Reached the California portal at z = -16.88 and the Jones chapel wall at x = -429.11. Climbed the main Taylor stairs to x = -330.07 and approached the landing from California. Walked along both California and Jones."
+        }
+      }
+    },
+    {
+      "id": "0163816",
+      "segment": "12441000",
+      "angle": 4,
+      "baseline": "b263a0c498a2779bfa51ae484f159cfa84a688a6",
+      "source": "5e773cdc031ce1f05920e38b70fb80b9d5f22d2f96b712b938b5d3bc7ad5fb54",
+      "date": "2025-08-18",
+      "photo": "629c53f2bf720c75a711e355ae4e386587e898cc100d53d3f7ef4536d51248f2",
+      "model": "0c523dbc6ddfc18c8b49231370447c7cd2ee0e61f59086a520f773f4dc2d8f8e",
+      "yaw": 0,
+      "note": "An unbroken parapet and tall flat brown walls replaced a pale green maintenance building with a shallow tiled roof. The adjoining hedge and the Taylor stairs were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "huntington-park-house",
+        "model": "18e45937800d918cb5049375388d5c7d4d87e95e139d3b0f29e69c803232562e",
+        "note": "Compared the Taylor frontage again and checked the roof from California. The red hipped roof rises from 92.96 to about 93.76 m. A dark fascia frames the lighter walls. Walked both sides of the Taylor stair. The hedges conceal the lower facade, door and its approach. The reference from the east was in the tunnel. The door check stays open.",
+        "registration": {
+          "source": "5e773cdc031ce1f05920e38b70fb80b9d5f22d2f96b712b938b5d3bc7ad5fb54",
+          "x": -294.11,
+          "z": -46.26,
+          "yaw": 0,
+          "recordedX": -294.11,
+          "recordedZ": -46.26
         }
       }
     }

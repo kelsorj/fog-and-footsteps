@@ -51,6 +51,13 @@ For each linked node, record the result of the visual corner and crossing review
 | California between Jones and Taylor | 1,126 | 2 | Reached all five Masonic entrance bays and walked through the Gramercy gates. All 13 building checks passed. |
 | California and Taylor crossings | 1,126 | 0 | Four nodes reviewed. Signals, ramps and the paving seam remain open. |
 | Grace Cathedral | 1,128 | 2 | Reached the cathedral doors from Taylor and California and the chapel from Jones. Walked both ways through 1231 Sacramento and along the Taylor facade. |
+| Huntington Park | 1,128 | 0 | Walked both ways on each side of the handrails at all three stairs and along the three adjoining sidewalks. The service door remains unverified. |
+
+## Huntington Park
+
+Across Taylor at [Huntington Park](http://127.0.0.1:5175/blocks.html#060750112002003), the [park site plan](https://www.sfrecpark.org/DocumentCenter/View/1515/Taskforce-Report-PDF#page=61) identifies the small octagonal structure as a maintenance building. Street views and 2023 elevations support a low red roof above pale walls, with hedges beside the paths. The hedge hides the door. The Sacramento gate is shown partly open for passage. East-side tunnel imagery was excluded. See the Sacramento approach [before](../public/audit/changes/parksteps-before.png) and [after](../public/audit/changes/parksteps-after.png).
+
+Huntington Park ([before](../public/audit/changes/huntingtonpark-before.png), [after](../public/audit/changes/huntingtonpark-after.png))
 
 ## Grace Cathedral
 

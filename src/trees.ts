@@ -1,3 +1,4 @@
+import { parkEdges } from './huntingtonPark'
 import * as T from 'three'
 import { Batch, choose, random, type Point, type V } from './geometry'
 import type { Walker } from './physics'
@@ -87,12 +88,16 @@ export function groves(b: Batch, world: Walker, trees: V[]) {
   }
 }
 export function park(b: Batch, world: Walker) {
+  parkEdges(b, world)
   const r = random(631)
   const trees: V[] = []
   for (let i = 0; i < 32; i++) {
     const x = -281 + r() * 46,
       z = -94 + r() * 78
-    if (Math.abs(x + 258) > 4 && Math.abs(z + 54) > 6) trees.push([x, z, 0.7 + r() * 0.86])
+    if (Math.abs(x + 258) > 4 && Math.abs(z + 54) > 6) {
+      const scale = 0.7 + r() * 0.86
+      if (Math.abs(x + 270) > 5.2 || Math.abs(z + 46) > 4) trees.push([x, z, scale])
+    }
   }
   groves(b, world, trees)
   const stone = 0xd2c1a4,

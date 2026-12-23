@@ -18,6 +18,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112002003',
+    image: 'huntingtonpark',
+    title: 'Huntington Park',
+    note: 'A low tiled maintenance building stands behind the hedge. The Taylor entry now has steps. The hedge hides the door in the source, so the building remains open.',
+    id: '0163816',
+    shot: '674054974985832',
+  },
+  {
     code: '060750112002004',
     image: 'chapterhouse',
     title: 'Chapter House',
