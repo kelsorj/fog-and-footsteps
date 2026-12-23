@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112002001',
+    image: 'fairmontentry',
+    title: 'Fairmont Hotel',
+    note: 'A curved canopy with script lettering covers the Mason arrival court. Flower boxes leave the central route open.',
+    id: '0000210',
+    shot: '159885549843916',
+  },
+  {
+    code: '060750112002001',
+    image: 'fairmontgarage',
+    title: 'Fairmont Garage',
+    note: 'Drive lanes replace windows on Powell. The low garage no longer has a duplicate tower.',
+    id: '0000776',
+    shot: '2601640323510075',
+  },
+  {
+    code: '060750112002001',
+    image: 'fairmonttower',
+    title: 'Fairmont Tower',
+    note: 'The service side on Sacramento has a roll-up shutter. The high slab stands behind a planted retaining wall along Powell.',
+    id: '0003060',
+    shot: '202325665578582',
+  },
+  {
     code: '060750112004001',
     image: 'sacramento1190',
     title: '1190 Sacramento',

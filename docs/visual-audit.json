@@ -398991,7 +398991,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "flood-mansion",
-        "model": "5ac5ab3414732d05078c3f6e3c657cfd08e2e49b34693bff906ab14e6de400fd",
+        "model": "c99fe5d27142ba68471b6dd14192cc29662f36faa2cfeed9f4edb88a388c9ac4",
         "note": "Compared the California Street entrance again and cross-checked seven additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified. A second check added the paired clipped trees and divided fanlight at the stair, the framed service gate and a clear entrance behind it at Cushman.",
         "registration": {
           "source": "e509fd8cc74330811e86206cd1bbcda756e9a0b900c62d29bf6c850ed1b4cc1f",
@@ -399003,7 +399003,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "5ac5ab3414732d05078c3f6e3c657cfd08e2e49b34693bff906ab14e6de400fd",
+          "render": "c99fe5d27142ba68471b6dd14192cc29662f36faa2cfeed9f4edb88a388c9ac4",
           "use": "Institutional DAGid_77521_20261208. The Pacific-Union clubhouse occupies the fenced block at 1000 California, with a single formal entrance facing the cable tracks.",
           "roof": "A higher rectangular main roof at 107.3 m with a raised center parapet, balustrade and flagstaff above a much lower porch. Rounded wings step down to about 99 m on both sides.",
           "doors": "The central brownstone stair climbs between paired lamps to an arched, recessed double door behind four square columns. No street shops.",
@@ -399954,7 +399954,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "huntington-exterior",
-        "model": "339549ef9f5c37a40fe138d6abd954aa78bad3e3918ab71b648e53b90ec11af4",
+        "model": "5e7256e4eb7be7bdfc5e3466459ce03e00a45a5fe69b51cff7a012d3afb0699f",
         "note": "Compared the hotel with three California panoramas and the 2025 Taylor walk. The older registered view shows an earlier valance and ivy. The green canopy, gold monogram and potted topiary follow the restoration photographs. Upper ornament and room bays are simplified. The rear service court is not included.",
         "registration": {
           "source": "16a73cbdb37c1990fc5ee5cb4a0bd0843a6095a016115e3f6566809f3fb3059c",
@@ -399966,7 +399966,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "339549ef9f5c37a40fe138d6abd954aa78bad3e3918ab71b648e53b90ec11af4",
+          "render": "5e7256e4eb7be7bdfc5e3466459ce03e00a45a5fe69b51cff7a012d3afb0699f",
           "use": "Visitor DAGid_77718_20261208. The Huntington Hotel has its main public entrance at 1075 California and service openings on Taylor.",
           "roof": "Tall brick hotel with a pale balustrade. The main roof is about 131 m, with stepped 135.65 and 139.21 m service volumes over the west wing from 2023 USGS returns.",
           "doors": "Four steps lead to glazed doors beneath a stone arch and projecting green canopy. The east side has a second light-trimmed door. Taylor has a service opening downhill of the brick corner.",
@@ -400540,7 +400540,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "malvina-mason",
-        "model": "b6b205f9e8c914326d479ac272d6376f5d2f3ff915b52fe5f2b51688d46d1229",
+        "model": "5f205ad19e86fdec19b4412a2db9bcaeeb035cb30db35e2236195bd5574bb68c",
         "note": "Compared the upper and lower Mason approaches and the close view of the number over the arched entrance. The three projecting bays, peach walls and two burgundy trees now align with the street views. Trim profiles and vegetation are simplified. The alley paving still changes colour.",
         "registration": {
           "source": "54a8088a0909e4b6ce4a2821bd03ed346ffbb261c313106ee29500fdb4c66b1f",
@@ -400552,7 +400552,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "b6b205f9e8c914326d479ac272d6376f5d2f3ff915b52fe5f2b51688d46d1229",
+          "render": "5f205ad19e86fdec19b4412a2db9bcaeeb035cb30db35e2236195bd5574bb68c",
           "use": "Residential DAGid_77257_20261208. Apartments at 1040 Mason with a single shared entrance on the slope.",
           "roof": "The 2023 lidar separates a low flat roof near 97.2 m and an inset volume near 100.1 m, behind the cornice.",
           "windows": "Five rows of projecting faceted bays above a flat base, with dark divided lights and a stepped lower window row following the slope.",
@@ -400820,6 +400820,111 @@
           "windows": "Two levels of three dark divided lights with triangular hoods and rectangular decorative panels. The lower level has a projecting balcony.",
           "doors": "Three tall dark grilled arches with timber surrounds sit side by side below the balcony. The street view has no separate storefront.",
           "access": "Approached all three openings to z = -112.21 at x = -264.86, -262.91 and -260.96. Walked both ways under the balcony along Sacramento."
+        }
+      }
+    },
+    {
+      "id": "0000210",
+      "segment": "11236000",
+      "angle": 4,
+      "baseline": "1bf857b9d87ee0e6869273ec6ad2a784a67492a9",
+      "source": "5c23909a61156cf65b239614cf038695f2bad2f56568eb31952c832de3d5b32d",
+      "date": "2022-06-08",
+      "photo": "17361eaac623b5cd2fe93052711579a2b63cc29335f38f80049a290bbc3aa4ca",
+      "model": "1302e43ec6474195bc5003339c71f567d921c6300c4d421329c9327b0972d7dc",
+      "yaw": 0,
+      "note": "The Mason canopy sign was repeated over a rectangular slab. Bare paving replaced the fenced gardens, and the arcade had apartment windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "fairmont-main",
+        "model": "6a06d5a59a4402be88810ab4b9ede83e9ed41a4b984f381bd9bddbc2d99e1e8b",
+        "note": "Compared the Mason entrance, both garden courts, the California arches and the Sacramento service side from multiple panoramas. The curved canopy reuses the Fairmont photograph, with modeled columns, flower boxes and lamps. Ornament, statuary, planting and the basement openings are simplified. Checked the central path and the flanking sidewalks.",
+        "registration": {
+          "source": "5c23909a61156cf65b239614cf038695f2bad2f56568eb31952c832de3d5b32d",
+          "x": -145.4,
+          "z": -54.55,
+          "yaw": 0,
+          "recordedX": -145.4,
+          "recordedZ": -54.55
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6a06d5a59a4402be88810ab4b9ede83e9ed41a4b984f381bd9bddbc2d99e1e8b",
+          "use": "Visitor DAGid_77520_20261208. The historic Fairmont hotel faces Mason with a deep centered vehicle entrance and two garden courts.",
+          "roof": "The 2023 USGS points show the perimeter near 120 m around a lower interior court near 97 m. The raised east roof and California penthouse reach 127 to 130 m. The projecting Mason bay ends much lower, around 101 m.",
+          "windows": "Tall arched windows between rusticated piers, punched rectangular upper rows with dressed sills, and a separate lower row exposed by the California grade.",
+          "doors": "Glazed entrance between paired columns below the curved dark canopy. A separate blue door faces California and loading doors face Sacramento.",
+          "access": "Walked under the canopy from Mason to x = -129.39. The south garden stopped the walker at x = -137.33. Walked along Mason from z = -13 to -94.65. Reached the California and Sacramento walls at z = -14.62 and -98.28."
+        }
+      }
+    },
+    {
+      "id": "0000776",
+      "segment": "10685000",
+      "angle": 4,
+      "baseline": "1bf857b9d87ee0e6869273ec6ad2a784a67492a9",
+      "source": "bbcd49bbd14a52d8c5a4f2cc5e87b8c061f2fd23eca1631283cf94f5ab049796",
+      "date": "2025-08-21",
+      "photo": "1445c93ef393a4b074346579cb990fb2528bc5f7074a915329645ed159a309a8",
+      "model": "03893faec24ced9a8c3ce4653c55a0dfb3b818e7d4376f817da03c16319ba189",
+      "yaw": 3.14,
+      "note": "The Powell garage mouth was a row of apartment windows. A spare tower occupied the hotel roof garden and the brick California wall had a house door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "fairmont-garage",
+        "model": "3ccda60995b87f15498c310354ae256a4f8c83bf6a14925e9b03ee897ff5aa1c",
+        "note": "Compared the Powell garage and arched doors with the screens downhill, then checked the separate California opening, medallion and adjoining classical window bays. The drives end at the first bay. Roof garden layout, planting and relief are approximations.",
+        "registration": {
+          "source": "bbcd49bbd14a52d8c5a4f2cc5e87b8c061f2fd23eca1631283cf94f5ab049796",
+          "x": -3.23,
+          "z": -34.06,
+          "yaw": 3.14,
+          "recordedX": -3.23,
+          "recordedZ": -34.06
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "3ccda60995b87f15498c310354ae256a4f8c83bf6a14925e9b03ee897ff5aa1c",
+          "use": "Visitor DAGid_77520_20261208. Hotel parking and function wing below the terrace between the historic hotel and the Sacramento tower.",
+          "roof": "The 2023 USGS returns show a low terrace around 88 to 91 m with a higher southeast corner near 93 m. The much taller slab stands north of this roof.",
+          "windows": "Arched ground-floor glazing and perforated concrete screens on Powell. Five narrow openings high on the brick California corner beside a pale two-row wing with heavy lintels.",
+          "doors": "Wide signed Powell garage with exit and entrance lanes, a separate glazed pedestrian door to its south, and a smaller opening below the California medallion.",
+          "access": "Walked into the Powell drive to x = -18.32 and the California opening to z = -19.77. The adjoining Powell doors and screen wall stop movement at x = -11.79. Walked both ways along Powell."
+        }
+      }
+    },
+    {
+      "id": "0003060",
+      "segment": "11236000",
+      "angle": 4,
+      "baseline": "1bf857b9d87ee0e6869273ec6ad2a784a67492a9",
+      "source": "f1b0b1d67cadbe67295975773426bcf85785a17387681f52d294d8d6c6fddf5e",
+      "date": "2022-12-08",
+      "photo": "ae74b4d25de8f66568a4479cfd2e0f832f708c660844fa15c32ae1280b5c0c9f",
+      "model": "e4ee301b3a51ceb52e5d80d2d6d90aac2f15f5d5b96efa32b9f6034909c04786",
+      "yaw": 1.57,
+      "note": "Residential doors and windows replaced a broad metal service shutter on Sacramento and a blank planted retaining wall on Powell.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "fairmont-tower",
+        "model": "02d12956825a5d037424326fc01fb38fb91d7037841fd08cbbf068c8deda481e",
+        "note": "Compared the shutter, service door, brick panels and concrete piers on Sacramento and walked past the retaining wall around the corner. The upper glazing rhythm and rooftop equipment are approximate. The loading shutter is not an entrance.",
+        "registration": {
+          "source": "f1b0b1d67cadbe67295975773426bcf85785a17387681f52d294d8d6c6fddf5e",
+          "x": -33.42,
+          "z": -105.35,
+          "yaw": 1.57,
+          "recordedX": -33.42,
+          "recordedZ": -105.35
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "02d12956825a5d037424326fc01fb38fb91d7037841fd08cbbf068c8deda481e",
+          "use": "Visitor DAGid_77520_20261208. Hotel tower over a service base at Sacramento and Powell, separate from the lower garage wing.",
+          "roof": "The 2023 USGS returns place the flat slab roof around 162 m, with higher structures on the west and east ends near 169 m and a mast above the east end.",
+          "windows": "Blind panels and brick courses between pale piers at street level. A repeated grid of broad glazed bays starts above the base.",
+          "doors": "Large ribbed metal loading shutter on Sacramento uphill from a narrow dark service door near Powell. The planted Powell retaining wall has no residential doors.",
+          "access": "Approached the shutter at z = -99.74, the corner service door at z = -99 and the Powell wall at x = -10.95. Walked the Sacramento sidewalk from x = -10 to -55.31 and back from x = -55 to -12.68."
         }
       }
     }

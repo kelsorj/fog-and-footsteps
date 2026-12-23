@@ -55,6 +55,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Mason and Malvina | 1,129 | 1 | Reached 1040 from two positions, walked the Mason sidewalk both ways and followed Malvina west. |
 | Taylor north of Sacramento | 1,132 | 4 | Walked past the four homes in both directions, reached the blue and rose entrances and climbed the recessed stairs at the gray house. |
 | Taylor stairways | 1,135 | 4 | Walked to the paired doors and climbed the longer stair beside the garage. Walked under the canopy at 1190 and approached all three arches next door. |
+| Fairmont Hotel | 1,138 | 3 | Walked under the canopy, approached both garage openings and checked the Sacramento shutter, Powell wall, gardens and flanking sidewalks. |
+
+## Fairmont Hotel
+
+The [Fairmont block](http://127.0.0.1:5175/blocks.html#060750112002001) now has a single tower, the two garage drives and the curved hotel canopy. All three buildings passed the five checks. The garden layouts, metalwork, upper glazing and statuary remain simplified.
+
+Fairmont Hotel ([before](../public/audit/changes/fairmontentry-before.png), [after](../public/audit/changes/fairmontentry-after.png)) · Fairmont Garage ([before](../public/audit/changes/fairmontgarage-before.png), [after](../public/audit/changes/fairmontgarage-after.png)) · Fairmont Tower ([before](../public/audit/changes/fairmonttower-before.png), [after](../public/audit/changes/fairmonttower-after.png))
 
 ## Taylor north of Sacramento
 

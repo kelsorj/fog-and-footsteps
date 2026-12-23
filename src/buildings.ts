@@ -1,3 +1,4 @@
+import { fairmontBlock } from './fairmontBlock'
 import { taylorNorth } from './taylorNorth'
 import { parkHouse } from './huntingtonPark'
 import { chapterHouse, cathedralWings } from './graceCampus'
@@ -17,7 +18,7 @@ import { blockingRoofs } from './wallClearance'
 import { projected, type Facades } from './facades'
 import { panel, photoKey } from './photos'
 import { Batch, Wall, choose, random, roof, white, type Building, type Point, type V } from './geometry'
-import { cell, sign } from './materials'
+import { cell } from './materials'
 import type { Walker } from './physics'
 
 const limestone = 0xe5dac0,
@@ -26,7 +27,7 @@ const limestone = 0xe5dac0,
   slate = 0x41464b
 const plaster = [0xffefda, 0xffe4bf, 0xf0edea, 0xfcecd0, 0xdde3de, 0xd4b6a1, 0xfff7e5, 0xe1dacd]
 function front(
-  w: Wall, r: () => number, period: number, top: number, fairmont: boolean, brick: boolean,
+  w: Wall, r: () => number, period: number, top: number, brick: boolean,
   id: string, edge: number, clearance: Uint32Array, retail: boolean,
 ) {
   const n = Math.max(1, Math.round(w.len / period)),
@@ -39,16 +40,16 @@ function front(
   // checks as streamed buildings. A missing match cannot create a shop.
   const shop = retail && !blocked && storefront(w, id, w.b.at(bx, bz), top)
   const prime = shop || (bx > -330 && bx < 60 && Math.abs(bz) < 105)
-  const h = fairmont ? 4.25 : 3.22
+  const h = 3.22
   const floors = Math.ceil((top - w.b.at(bx, bz) + w.len * 0.15) / h)
-  const trim = fairmont ? 0xfaefd5 : brick ? 0xd8c6a7 : 0xd8d3c7
+  const trim = brick ? 0xd8c6a7 : 0xd8d3c7
   const width = Math.min(pitch * 0.62, 2.2)
-  const offset = brick ? 24 : fairmont ? 0 : choose([0, 24, 48], r)
-  const bays = !brick && !fairmont && r() < 0.31 && n > 3
+  const offset = brick ? 24 : choose([0, 24, 48], r)
+  const bays = !brick && r() < 0.31 && n > 3
   w.ledge(trim, w.len / 2, top - 0.32, w.len + 0.14, 0.28, 0.46)
   w.ledge(trim, w.len / 2, top + 0.18, w.len, 0.38, 0.21)
   w.ledge(slate, w.len / 2, top - 0.63, w.len, 0.095, 0.26)
-  if (fairmont || brick) w.ledge(trim, w.len / 2, top - h, w.len, 0.2, 0.36)
+  if (brick) w.ledge(trim, w.len / 2, top - h, w.len, 0.2, 0.36)
   for (let i = 0; i < n; i++) {
     const u = (i + 0.5) * pitch
     const ground = w.b.at(w.x + u * w.dx, w.z + u * w.dz) + 0.15
@@ -61,7 +62,7 @@ function front(
       w.ledge(brick ? 0xb8a998 : 0xcac3b4, u, ground + 1.52, pitch + 0.01, 4, 0.15)
       w.ledge(trim, u, ground + 3.48, pitch, 0.23, 0.34)
       const entry = n >= 2 && i === Math.floor(n / 2) && pitch > 1.8
-      if (entry && !fairmont) {
+      if (entry) {
         residentialDoor(w, u, ground, ground + 3.4, trim, id)
       } else {
         w.face('glass', white, u - width * 0.5, ground + 0.82, width, 2.03, 0.096, cell(Math.floor(r() * 24)))
@@ -73,30 +74,11 @@ function front(
       if (bottom < ground + (prime ? 3.48 : 0.4)) break
       const variant = offset + Math.floor(r() * (offset === 48 ? 16 : 24))
       if (bottom < limit) continue
-      if (prime && fairmont) {
-        panel(
-          w,
-          'fairmont',
-          u - pitch / 2,
-          bottom - 0.45,
-          pitch,
-          h,
-          [1, 18, 33, 52],
-          0.043,
-          0xeee7da,
-        )
-        w.ledge(trim, u, bottom - 0.03, width + 0.16, 0.12, 0.19, 0.11)
-        continue
-      }
       w.face('glass', white, u - width / 2, bottom, width, h * 0.665, glassOut, cell(variant))
-      if ((prime && j >= floors - 8) || fairmont) {
+      if (prime && j >= floors - 8) {
         w.ledge(trim, u, bottom - 0.055, width + 0.23, 0.11, 0.235, glassOut)
-        if (brick || fairmont) w.ledge(trim, u, bottom + h * 0.675, width + 0.16, 0.15, 0.17, glassOut)
+        if (brick) w.ledge(trim, u, bottom + h * 0.675, width + 0.16, 0.15, 0.17, glassOut)
       }
-    }
-    if (fairmont) {
-      w.ledge(limestone, u - pitch * 0.49, top - 16, 0.32, 23, 0.28, 0.04)
-      w.ledge(limestone, u - pitch * 0.49, top - 4, 0.6, 0.4, 0.44, 0.12)
     }
   }
 }
@@ -109,9 +91,8 @@ export function architecture(
   for (const item of list) {
     const { p, id, base } = item
     const r = random(Number(id))
-    const fair = !!physics && id === '0000210'
     if (physics && (
-      taylorNorth(b, physics, item) ||
+      taylorNorth(b, physics, item) || fairmontBlock(b, physics, item) ||
       parkHouse(b, physics, item) || chapterHouse(b, physics, item) || nobHillSite(b, physics, item) ||
       taylorFronts(b, physics, item) || pineRow(b, physics, item) || pineWest(b, physics, item) ||
       masonRow(b, physics, item) || hillBuilding(b, physics, item)
@@ -126,18 +107,16 @@ export function architecture(
     }
     const measured = physics && californiaRoof(item)
     const apartment = id === '0004653' && measured !== undefined
-    const top = fair ? 125 : measured ?? item.top
+    const top = measured ?? item.top
     const club = id === '0004352'
-    const brick = !fair && !apartment && (club || r() < 0.34)
-    const color = fair
-      ? 0xfff6dc
-      : brick
-        ? choose([0xffe8d6, 0xd5a494, 0xbd9691, 0xd9bcb3], r)
-        : choose(plaster, r)
-    const period = fair ? 3.38 : 2.7 + r() * 1.35
+    const brick = !apartment && (club || r() < 0.34)
+    const color = brick
+      ? choose([0xffe8d6, 0xd5a494, 0xbd9691, 0xd9bcb3], r)
+      : choose(plaster, r)
+    const period = 2.7 + r() * 1.35
     const highrise = !physics && top - base > 35
     const style = id === '0000769' ? 0 : id === '0001729' ? 1 : Math.floor(r() * 3)
-    const retail = physics && !fair ? lookup(shops, id) : 0
+    const retail = physics ? lookup(shops, id) : 0
     if (physics) physics.wall(p, base - 6, top)
     roof(b, p, top, roofColor(item, choose([0xaaa8a6, 0xd3ccbf, 0xe2deda, 0x888c8f], r)), 'roof')
     for (let a = 0; a < p.length; a++) {
@@ -159,14 +138,13 @@ export function architecture(
           0.51,
         )
         if (club) universityClub(w, top)
-        else if (fair && w.x < -128 && w.dz > 0.99) portico(w, top)
         else if (apartment && a === 1) {
           apartments(w, top)
           apartmentRoof(w, item, physics, top)
         } else if (apartment && (a === 0 || a === 2)) {
           // California returns toward the garage and the hotel are solid party walls.
           w.ledge(stucco, w.len / 2, top, w.len, 0.42, 0.53)
-        } else front(w, r, period, top, fair, brick, id, a, clearance, !!shopWall(retail, p.length, a))
+        } else front(w, r, period, top, brick, id, a, clearance, !!shopWall(retail, p.length, a))
       } else if (highrise) {
         const h = top - base + 4,
           cols = Math.max(1, Math.round(w.len / 2.2))
@@ -231,9 +209,7 @@ export function architecture(
       }
     }
     if (!physics) continue
-    if (fair) fairmont(b, physics)
     if (id === '0000551') tower(b, -100, 55, top, 159, 29, 31, 0xc19b7f)
-    if (id === '0000776') tower(b, -36, -55, top, 156, 32, 33, 0xd5d0c4)
   }
 }
 
@@ -350,65 +326,6 @@ function apartments(w: Wall, top: number) {
     }
   }
   w.ledge(stucco, mid, top, w.len + 0.45, 0.48, 0.78)
-}
-
-function portico(w: Wall, top: number) {
-  const y = 87.92
-  // The photo ends at the top of the canopy, above the street entrance.
-  const n = 5
-  for (let i = 0; i < n; i++)
-    w.face('glass', white, (i * w.len) / n, y - 0.23, w.len / n, 3.88, 0.05, cell(i + 48))
-  panel(
-    w,
-    'fairmont',
-    0,
-    y + 3.6,
-    w.len,
-    top - y - 3.6,
-    [
-      [65, 228],
-      [263, 228],
-      [258, 3],
-      [70, 3],
-    ],
-    0.08,
-  )
-  for (const u of [0.24, w.len - 0.24]) {
-    w.ledge(limestone, u, y + 18, 0.44, 37, 0.57)
-    w.ledge(stucco, u, y + 14, 0.92, 0.58, 0.85)
-  }
-  w.ledge(stucco, w.len / 2, top, w.len + 0.45, 0.5, 0.87)
-}
-function fairmont(b: Batch, world: Walker) {
-  const y = 87.9
-  // Align the porte-cochère with the projecting bay on Mason.
-  for (const z of [-62.9, -61.4, -50.2, -48.7]) {
-    b.post(stucco, -130, y, z, 11, 0.82)
-    world.box(-130, y + 5.5, z, 0.82, 11, 0.82)
-    for (const dy of [0, 0.53, 10.2, 10.65]) b.post(limestone, -130, y + dy, z, 0.38, 1.1)
-  }
-  b.box(stucco, -129.84, y + 11, -55.8, 1.92, 0.62, 16.4)
-  b.box(limestone, -129.84, y + 11.42, -55.8, 2.25, 0.3, 16.8)
-  b.box(0x242629, -133, y + 4.1, -55.8, 9, 0.69, 9.1)
-  const w = new Wall(b, -137.54, -60.35, -137.54, -51.25)
-  w.face(
-    'label',
-    white,
-    0,
-    y + 3.73,
-    w.len,
-    0.78,
-    0,
-    sign('F A I R M O N T', '#221f20', '#fbeab9', 'bold 72px Georgia'),
-  )
-  for (const z of [-60, -51.6]) {
-    b.post(bronze, -136.8, y - 0.62, z, 4.65, 0.19)
-    world.box(-136.8, y + 1.72, z, 0.19, 4.65, 0.19)
-  }
-  for (const x of [-117, -60]) {
-    b.post(0xb09e7b, x, 125, -14, 7, 0.076)
-    b.box(0x8c392c, x + 1.2, 131, -14, 2.4, 1.34, 0.08)
-  }
 }
 
 function cathedral(b: Batch, world: Walker, lot: Building) {
