@@ -399317,6 +399317,198 @@
           "access": "Approached the arch from Pine at x = -166 m, stopped at z = 96.64 m and backed out. Walked around the Mason corner past its blank ground floor."
         }
       }
+    },
+    {
+      "id": "0001900",
+      "segment": "9605000",
+      "angle": 4,
+      "baseline": "195315a0d6e2f22a8c5061af7c8d546abc7c8ee0",
+      "source": "7fd7d1cd3111fbdb784e56f1d3dc6c4e06db3b37c96b4b379a8a83353abdf579",
+      "date": "2022-06-08",
+      "photo": "e1467d96a08a7abfe53121f10162ceb95ab655710873b077df0a5b79cf39d19c",
+      "model": "3572c821255dcf9d2ec3488895b4d3a9f712de4ec6d301716f570cf4e89a09c3",
+      "yaw": 1.7,
+      "note": "The garage was a two-row apartment facade with one blue door, an opaque foundation and no drives.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nob-hill-fronts",
+        "model": "a17335cc334d8ddc8aa4eeeb054e7834df63d3b9a963f0ef456fb110535c4227",
+        "note": "Compared both sides and the frontal view again. The street now opens into a shaded first bay with a central planter. The parking interior stops after that bay and the parking and lamp positions are approximate.",
+        "registration": {
+          "source": "7fd7d1cd3111fbdb784e56f1d3dc6c4e06db3b37c96b4b379a8a83353abdf579",
+          "x": -200.42,
+          "z": -2.24,
+          "yaw": 1.7,
+          "recordedX": -200.42,
+          "recordedZ": -2.24
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a17335cc334d8ddc8aa4eeeb054e7834df63d3b9a963f0ef456fb110535c4227",
+          "use": "Garage DAGid_77721_20261208. Crocker Garage on California, identified by the name on the lintel and two drive openings.",
+          "roof": "The roof is a low horizontal deck at 94.14 m with a slightly raised concrete lip above the slots. The upper edge stays below the neighboring apartment floors.",
+          "doors": "Two wide open mouths under one continuous soffit. A shrub planter and two recessed posts separate the drives.",
+          "windows": "Narrow dark vertical slots between concrete fins above the name band. No apartment sash windows on this frontage.",
+          "access": "Walked the sidewalk from x = -218 to -187.22. Each drive admitted the walker to z = 19.81 or 19.82 and back. The planter stopped the center approach at z = 11.52."
+        }
+      }
+    },
+    {
+      "id": "0002932",
+      "segment": "5355000",
+      "angle": 4,
+      "baseline": "195315a0d6e2f22a8c5061af7c8d546abc7c8ee0",
+      "source": "622dd29f8d0cb24809b7a78a21f6c8ff338c8b20891ed351053bb6e43befe87b",
+      "date": "2021-08-11",
+      "photo": "87991785919c93b7eb3f6d9ff98169b4e2490fa6cebe59a9dd7e901f1a24f7ed",
+      "model": "aa954b2b5fb9c32f70cfe033af8ee14d56fd1354eb94779f5143e7072bc140f1",
+      "yaw": -1.56,
+      "note": "The white main entrance, balustrades and bays were replaced by flat brown panels and punched windows down to the ground.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nob-hill-fronts",
+        "model": "932f09145e842ad59ce01d78536f43b714bc0a55acc85804358d35594cdb7803",
+        "note": "Compared the white bays and garden rail to the 2021 image. A second angle in 2022 shows the brass door obscured by a van here. Trees, the curved glass divisions and balusters are simplified.",
+        "registration": {
+          "source": "622dd29f8d0cb24809b7a78a21f6c8ff338c8b20891ed351053bb6e43befe87b",
+          "x": -218.36,
+          "z": -106.9,
+          "yaw": -1.56,
+          "recordedX": -218.36,
+          "recordedZ": -106.9
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "932f09145e842ad59ce01d78536f43b714bc0a55acc85804358d35594cdb7803",
+          "use": "Residential DAGid_77254_20261208. Apartment entrance in the white residential block immediately west of the gold twin bays.",
+          "roof": "Five upper window rows on the outer wings with the entrance bay rising one row higher. USGS returns put the two main roof levels near 108 and 111 m.",
+          "doors": "One centered arched dark door under the raised center bay, with brass edging, a divided fanlight and a walk between globe-topped walls.",
+          "windows": "Pale curving bows and broad groups of picture windows with slender light divisions above the low balustrades.",
+          "access": "The path between the two garden screens leads to the doorway at x = -212.7, z = -113.45. Walked both past and up to it."
+        }
+      }
+    },
+    {
+      "id": "0002467",
+      "segment": "11236000",
+      "angle": 4,
+      "baseline": "195315a0d6e2f22a8c5061af7c8d546abc7c8ee0",
+      "source": "ce30272d128b86bfd9cba58c2084ac83a2f7e96b619c8218ba7fb40f2d626162",
+      "date": "2025-08-22",
+      "photo": "052e1d1e9e77f79b4254931c81e7b9242e305f9cd240cb93e1ade5a21d6c22f6",
+      "model": "5fce660a800033973763ff6e3abf9b46bef9f03efd7aacb7f86c9c45467e0cca",
+      "yaw": -1.56,
+      "note": "A steep wedge of bare paving led up into red brick walls where the photo shows a pale retaining wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nob-hill-fronts",
+        "model": "cb7c07ddb4b2274d8b16d2fcb85967e82e8b2842b98ab5e3d9effffae701ed49",
+        "note": "Restored the solid terrace edge, open balusters and hedge. Walked up to it at z = -111.94. The view only shows the garden side and cannot establish the entrance or confirm all the upper floors.",
+        "registration": {
+          "source": "ce30272d128b86bfd9cba58c2084ac83a2f7e96b619c8218ba7fb40f2d626162",
+          "x": -112.67,
+          "z": -108.04,
+          "yaw": -1.56,
+          "recordedX": -112.67,
+          "recordedZ": -108.04
+        }
+      }
+    },
+    {
+      "id": "0003003",
+      "segment": "5355000",
+      "angle": 4,
+      "baseline": "195315a0d6e2f22a8c5061af7c8d546abc7c8ee0",
+      "source": "b80b241ab5afd76027286c7a45aaa270026e8c63e90f128b288dee49cf697db5",
+      "date": "2025-08-22",
+      "photo": "074f5c240021dad4a27ad0ae03c4fd71c43489ab67d9d29a6c418fdfa9801e2c",
+      "model": "d63108b05494125e3cb73396ac9ca22a861dd243d91b736b111686980ff7a67f",
+      "yaw": -1.46,
+      "note": "A brown wall and a low window replaced the entrance and the distinctive black canopy.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nob-hill-fronts",
+        "model": "c95fd9ab5ce32f6dbc12604d942a92494fa6312eebffdefe7cea883a8cace975",
+        "note": "Checked the canopy against two different passes. Its position is approximate, the gold crest is simplified and the drive recess is closed. Retained the existing Mason photo panel.",
+        "registration": {
+          "source": "b80b241ab5afd76027286c7a45aaa270026e8c63e90f128b288dee49cf697db5",
+          "x": -171.87,
+          "z": -106.75,
+          "yaw": -1.46,
+          "recordedX": -171.87,
+          "recordedZ": -106.75
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c95fd9ab5ce32f6dbc12604d942a92494fa6312eebffdefe7cea883a8cace975",
+          "use": "Residential DAGid_77233_20261208. Residential entrance identified by the lettering on the black awning at 1100 Sacramento.",
+          "roof": "Many rows above the broad second-floor cornice, a flat main roof near 124 m and a raised inset top near 127.7 m from the laser survey.",
+          "doors": "Arched single entrance under a shallow black and gold canopy, lights to each side and a separate vehicle opening at the far west end.",
+          "windows": "Pale pink masonry with grouped pairs alternating with singles, a narrow pair above the door, a layered projecting cornice and a hedge along the foot.",
+          "access": "The walk through the break in the hedge reaches the door at x = -173.73 and z = -112.28. The route along the frontage remains clear."
+        }
+      }
+    },
+    {
+      "id": "0060287",
+      "segment": "11237000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "253fa4a55622968b9d2dcc12e4ca5ec3beccb92f58534e729b5b88c0280528a8",
+      "date": "2022-12-08",
+      "photo": "1b27e105537f51086b59f272a23efe1a492bbbed5528133e7fd052b641b809f7",
+      "model": "3e4ba6609a36a285352ea535461f5577f6ccb861fc72e7dd561a11188f39212e",
+      "yaw": -1.61,
+      "note": "Projecting upper windows met the pavement. Both side doors and the central entrance were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nob-hill-fronts",
+        "model": "141ed938fa269d354221f61f9d2414d881ce92fab1bf19efe049fac4ea010d1c",
+        "note": "Rechecked the three entrances from the 2022 camera and the stepped top against laser returns. The upper railings and awning trim are simplified.",
+        "registration": {
+          "source": "253fa4a55622968b9d2dcc12e4ca5ec3beccb92f58534e729b5b88c0280528a8",
+          "x": -195.33,
+          "z": -106.21,
+          "yaw": -1.61,
+          "recordedX": -195.33,
+          "recordedZ": -106.21
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "141ed938fa269d354221f61f9d2414d881ce92fab1bf19efe049fac4ea010d1c",
+          "use": "Residential DAGid_77255_20261208. Residential frontage numbered 1130 between the white bows and the pale pink entrance on Sacramento.",
+          "roof": "Two projecting stacks over the entry floor and a short window row. The 108.1 m roof has a set-back upper volume reaching 110.9 m.",
+          "doors": "Three black doors. The wider center entrance has a dark curved hood marked 1130 and a narrow service door to either side.",
+          "windows": "Yellow masonry above a dark plinth, pairs of small windows and twin angled bays with narrow framed panes. No shop windows.",
+          "access": "All three approaches from z = -109 reached the recessed wall at z = -112.4 within 0.03 m. The walker can turn back between the two street trees."
+        }
+      }
+    },
+    {
+      "id": "0006767",
+      "segment": "9605000",
+      "angle": 4,
+      "baseline": "97f63cd3929b92b78134cccb9d32f5e0ffb2db4e",
+      "source": "2dd0404702adf89d16fccb5fb06cc4ed5db2f0282c49ee103b08b2b9f1b30923",
+      "date": "2025-08-23",
+      "photo": "862226460b504b278f515308669e760055389a9438bb835378a77f8ac6fdee39",
+      "model": "d3ed114117683fdd057280e9d606e62f8798a5ccf2cfed6da22d3de8130c6e8d",
+      "yaw": 3.14159,
+      "note": "The Mason return lacked the dark stepped base, light coursing and upper rounded projections.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nob-hill-fronts",
+        "model": "b15227bbb59a2fb4cf68953f73ffe1ce9774c513f7f73065d200a16fa749245d",
+        "note": "Rebuilt the sloping planter edge, coursed window band and pale upper bows. The sidewalk is open from z = 12 to 30.37. The adjoining California entrance photo appears displaced and needs a separate check.",
+        "registration": {
+          "source": "2dd0404702adf89d16fccb5fb06cc4ed5db2f0282c49ee103b08b2b9f1b30923",
+          "x": -150.54,
+          "z": 22.2,
+          "yaw": 3.14159,
+          "recordedX": -150.54,
+          "recordedZ": 22.2
+        }
+      }
     }
   ]
 }

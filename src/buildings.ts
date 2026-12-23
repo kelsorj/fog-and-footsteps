@@ -1,3 +1,4 @@
+import { hillFront, hillBuilding } from './nobHillFronts'
 import { masonRow } from './masonRow'
 import { residentialDoor } from './residentialEntry'
 import { lookup } from './roofTones'
@@ -100,7 +101,7 @@ export function architecture(
     const { p, id, base } = item
     const r = random(Number(id))
     const fair = !!physics && id === '0000210'
-    if (physics && masonRow(b, physics, item)) continue
+    if (physics && (masonRow(b, physics, item) || hillBuilding(b, physics, item))) continue
     if (physics && id === '0001136' && p.length === 34 && p[0][0] === -180.38) {
       floodMansion(b, physics, item)
       continue
@@ -128,7 +129,7 @@ export function architecture(
       if (w.len < 0.015) continue
       const h = top - base + 4
       if (physics) {
-        if (projected(w, item, a, facades)) continue
+        if (projected(w, item, a, facades) || hillFront(w, item, a, physics)) continue
         const scale = brick ? 3.3 : 6
         w.face(
           brick ? 'brick' : 'stucco',

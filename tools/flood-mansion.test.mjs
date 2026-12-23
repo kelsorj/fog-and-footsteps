@@ -12,7 +12,12 @@ async function district(t) {
         name: 'headless-materials',
         load(id) {
           if (id.endsWith('/src/materials.ts'))
-            return "export { cell } from './geometry'; export const sign = () => { throw Error('Unexpected shop sign') }"
+            return `export { cell } from './geometry'
+          export const sign = (label) => {
+            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE'].includes(label))
+              throw Error('Unexpected shop sign ' + label)
+            return [0,0,1,1]
+          }`
         },
       },
     ],
@@ -119,4 +124,57 @@ test('Mason row follows the grade, keeps the passage gated and rejects changed s
   changed.p[4][0] += 8
   architecture(batch, [changed], physics)
   assert.deepEqual(walls.at(-1), changed.p)
+})
+
+test('Crocker Garage keeps the two drives open to the first bay and protects the planter', async (t) => {
+  const { architecture, Batch, ground } = await district(t)
+  const lot = JSON.parse(readFileSync('public/city/block-1-1.json')).buildings.find((l) => l.id === '0001900')
+  const walls = [],
+    boxes = []
+  const scene = new Batch(ground, {})
+  architecture(scene, [lot], { wall: (p) => walls.push(p), box: (...args) => boxes.push(args) })
+  assert.equal(walls.length, 1)
+  assert.ok(Math.min(...walls[0].map(([, z]) => z)) > 20)
+  const blocked = (x, z) =>
+    boxes.some(
+      ([cx, cy, cz, w, h, d]) =>
+        Math.abs(x - cx) < w / 2 + 0.32 && Math.abs(z - cz) < d / 2 + 0.32 && Math.abs(cy - 88.7) < h / 2,
+    )
+  assert.ok(blocked(-205, 12.2))
+  for (const x of [-195.2, -211.4]) {
+    for (let z = 11; z < 19.8; z += 0.25) assert.ok(!blocked(x, z))
+  }
+  assert.ok(scene.surfaces.has('label'))
+  const changed = { ...lot, p: lot.p.slice().reverse() }
+  const fallback = new Batch(ground, {})
+  architecture(fallback, [changed], { wall: (p) => assert.deepEqual(p, changed.p) })
+  assert.ok(!fallback.surfaces.has('label'))
+})
+
+test('Sacramento bays clear the doors and the stepped roofs and terrace match the street survey', async (t) => {
+  const { architecture, measuredRoof, Batch, ground } = await district(t)
+  const lots = JSON.parse(readFileSync('public/city/block-1-0.json')).buildings
+  const scene = new Batch(ground, {})
+  const walls = [],
+    boxes = []
+  const draw = (id) => {
+    const lot = lots.find((l) => l.id === id)
+    const snapshot = structuredClone(lot)
+    architecture(scene, [lot], { wall: (p) => walls.push(p), box: (...args) => boxes.push(args) })
+    assert.deepEqual(lot, snapshot)
+    return lot
+  }
+  const twin = draw('0060287')
+  assert.ok(walls[0].every(([, z]) => z < -112.7))
+  assert.equal(measuredRoof(twin, -196, -115), 108.1)
+  assert.equal(measuredRoof(twin, -196, -120), 110.9)
+  assert.equal(measuredRoof(twin, -198, -112.1), 108.1)
+  assert.equal(measuredRoof(twin, -195.8, -112.1), twin.base)
+  assert.equal(measuredRoof(draw('0002932'), -213, -125), 111)
+  assert.equal(measuredRoof(draw('0003003'), -173, -120), 127.7)
+  draw('0002467')
+  assert.ok(boxes.some(([x, , z, width]) => x < -121 && z === -112.5 && width > 32))
+  assert.ok(scene.instances.size + scene.surfaces.size <= 14)
+  for (const s of scene.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+  for (const s of scene.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
 })

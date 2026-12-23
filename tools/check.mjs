@@ -419,6 +419,7 @@ try {
       models,
       lod,
       photos: [...photos].sort(),
+      brickReflection: demo.world.finish['photo-brick'].map.image.naturalWidth > 0,
     }
   }, district.checkpoints)
   console.log(report)
@@ -426,7 +427,12 @@ try {
   assert.ok(report.lod, 'all parked cars have two complete detail levels')
   const manifest = JSON.parse(await readFile('public/facades/manifest.json', 'utf8'))
   assert.equal(report.facades, Object.keys(manifest.walls).length)
-  assert.equal(report.photos.length, 8, 'all city photos are loaded on geometry')
+  // The brick apartment photo supplies reflections in the shared window
+  // atlas. It must not reappear as another building's facade.
+  assert.ok(report.brickReflection)
+  assert.deepEqual(report.photos, [
+    'photo-bell', 'photo-california', 'photo-cathedral', 'photo-cistern', 'photo-club', 'photo-fairmont', 'photo-tower',
+  ])
   assert.ok(report.ferrari > 6.1 && report.ferrari < 6.9, 'parked Ferrari collision')
   assert.ok(report.entrance < -329 && report.entrance > -330.5, 'climb cathedral steps to the door')
   for (const [key, x] of [
