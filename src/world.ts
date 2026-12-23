@@ -1550,7 +1550,7 @@ export class CityWorld {
   private wide = false
   static async load(
     city: T.Scene, player: Walker, finish: Finish, net: Network, cores: Building[],
-    clearance: Uint32Array, tones: Uint32Array,
+    clearance: Uint32Array, tones: Uint32Array, shops: Uint32Array,
   ) {
     const [
       info,
@@ -1563,7 +1563,6 @@ export class CityWorld {
       spaces,
       tracks,
       uses,
-      shops,
       stories,
       entries,
       garages,
@@ -1591,7 +1590,6 @@ export class CityWorld {
       read<SpaceData>('open-spaces'),
       read<RailData>('railways'),
       loadPairs(url + 'parcel-uses.bin'),
-      loadPairs(url + 'shopfronts.bin'),
       loadPairs(url + 'stories.bin'),
       loadPairs(url + 'residential-entries.bin'),
       loadPairs(url + 'driveways.bin'),

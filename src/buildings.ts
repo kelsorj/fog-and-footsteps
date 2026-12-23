@@ -1,3 +1,6 @@
+import { residentialDoor } from './residentialEntry'
+import { lookup } from './roofTones'
+import { shopWall, storefront } from './shopfront'
 import { floodMansion } from './floodMansion'
 import { blockingRoofs } from './wallClearance'
 import { projected, type Facades } from './facades'
@@ -11,11 +14,9 @@ const limestone = 0xe5dac0,
   bronze = 0x3a3530,
   slate = 0x41464b
 const plaster = [0xffefda, 0xffe4bf, 0xf0edea, 0xfcecd0, 0xdde3de, 0xd4b6a1, 0xfff7e5, 0xe1dacd]
-const awnings = [0x1e4b40, 0x263848, 0x812d23, 0x3c3731, 0x9b6c42]
-const stores = ['CAFÉ', 'FLOWERS', 'NOB HILL', 'BOOKS', 'MARKET', 'RESTAURANT', 'LOBBY', 'BAKERY']
 function front(
   w: Wall, r: () => number, period: number, top: number, fairmont: boolean, brick: boolean,
-  id: string, edge: number, clearance: Uint32Array,
+  id: string, edge: number, clearance: Uint32Array, retail: boolean,
 ) {
   const n = Math.max(1, Math.round(w.len / period)),
     pitch = w.len / n
@@ -23,14 +24,15 @@ function front(
   const bx = w.x + (w.dx * w.len) / 2,
     bz = w.z + (w.dz * w.len) / 2
   const blocked = blockingRoofs(clearance, id, edge, n)
-  const prime = bx > -330 && bx < 60 && Math.abs(bz) < 105
+  // The original district shares the same parcel and street-facing wall
+  // checks as streamed buildings. A missing match cannot create a shop.
+  const shop = retail && !blocked && storefront(w, id, w.b.at(bx, bz), top)
+  const prime = shop || (bx > -330 && bx < 60 && Math.abs(bz) < 105)
   const h = fairmont ? 4.25 : 3.22
   const floors = Math.ceil((top - w.b.at(bx, bz) + w.len * 0.15) / h)
   const trim = fairmont ? 0xfaefd5 : brick ? 0xd8c6a7 : 0xd8d3c7
-  const width = Math.min(pitch * 0.62, 2.2),
-    cap = choose(awnings, r)
+  const width = Math.min(pitch * 0.62, 2.2)
   const offset = brick ? 24 : fairmont ? 0 : choose([0, 24, 48], r)
-  const hasShops = !fairmont && r() < 0.53 && n > 2
   const bays = !brick && !fairmont && r() < 0.31 && n > 3
   w.ledge(trim, w.len / 2, top - 0.32, w.len + 0.14, 0.28, 0.46)
   w.ledge(trim, w.len / 2, top + 0.18, w.len, 0.38, 0.21)
@@ -44,62 +46,14 @@ function front(
     const glassOut = bay ? 0.49 : 0.046
     if (bay && top > ground + 6)
       w.ledge(trim, u, (ground + 4 + top - 0.75) / 2, pitch * 0.91, top - ground - 4.75, 0.48, 0.22)
-    const entry = (i === Math.floor(n / 2) || i % 7 === 2) && pitch > 1.8
-    const baseColor = brick ? 0xb8a998 : 0xcac3b4
-    const painted = !hasShops && !brick && !fairmont && (offset === 0 || (entry && i === Math.floor(n / 2)))
-    // Preserve the seeded storefront and window sequence on unblocked sides.
-    const pane = prime && !painted ? r() : 0
-    const shopName = prime && !painted && entry && !fairmont ? choose(stores, r) : ''
-    if (prime && limit <= ground) {
-      w.ledge(baseColor, u, ground + 1.52, pitch + 0.01, 4, 0.15)
+    if (prime && !shop && limit <= ground && ground + 3.48 < top) {
+      w.ledge(brick ? 0xb8a998 : 0xcac3b4, u, ground + 1.52, pitch + 0.01, 4, 0.15)
       w.ledge(trim, u, ground + 3.48, pitch, 0.23, 0.34)
-      if (painted) {
-        const left = entry && i === Math.floor(n / 2) ? 118 : i % 2 === 0 ? 60 : 220
-        panel(
-          w,
-          'california',
-          u - pitch / 2,
-          ground - 0.15,
-          pitch,
-          3.61,
-          [left, 103, left + 50, 181],
-          0.093,
-          0xe2d9cb,
-        )
-        if (entry) w.ledge(bronze, u, ground + 1.08, 0.046, 0.39, 0.14, 0.15, 'metal')
-      } else if (hasShops || entry) {
-        w.face(
-          'glass',
-          white,
-          u - pitch * 0.42,
-          ground + 0.05,
-          pitch * 0.84,
-          2.95,
-          0.094,
-          cell(48 + Math.floor(pane * 16)),
-        )
-        w.ledge(bronze, u, ground + 1.5, 0.075, 2.95, 0.12, 0.13)
-        if (entry) {
-          for (const s of [-1, 1])
-            w.ledge(0xb3a16d, u + s * 0.13, ground + 1.12, 0.035, 0.5, 0.06, 0.2, 'metal')
-        }
-        if (hasShops || (!fairmont && entry)) {
-          w.ledge(cap, u, ground + 3.07, pitch * 0.98, 0.17, 1.18, 0.58)
-          w.ledge(cap, u, ground + 2.89, pitch * 0.98, 0.38, 0.07, 1.14)
-          if (entry)
-            w.face(
-              'label',
-              white,
-              u - 0.91,
-              ground + 2.73,
-              1.82,
-              0.35,
-              1.18,
-              sign(shopName, '#272d2b', '#fff5dc', 'bold 76px Georgia'),
-            )
-        }
+      const entry = n >= 2 && i === Math.floor(n / 2) && pitch > 1.8
+      if (entry && !fairmont) {
+        residentialDoor(w, u, ground, ground + 3.4, trim, id)
       } else {
-        w.face('glass', white, u - width * 0.5, ground + 0.82, width, 2.03, 0.096, cell(Math.floor(pane * 24)))
+        w.face('glass', white, u - width * 0.5, ground + 0.82, width, 2.03, 0.096, cell(Math.floor(r() * 24)))
         w.ledge(trim, u, ground + 0.78, width + 0.2, 0.11, 0.24, 0.095)
       }
     }
@@ -108,28 +62,19 @@ function front(
       if (bottom < ground + (prime ? 3.48 : 0.4)) break
       const variant = offset + Math.floor(r() * (offset === 48 ? 16 : 24))
       if (bottom < limit) continue
-      if (prime && !bay && !brick && (fairmont || offset === 0)) {
-        const crop = fairmont ? ([1, 18, 33, 52] as const) : ([66, 41, 109, 103] as const)
+      if (prime && fairmont) {
         panel(
           w,
-          fairmont ? 'fairmont' : 'california',
+          'fairmont',
           u - pitch / 2,
           bottom - 0.45,
           pitch,
           h,
-          [...crop],
+          [1, 18, 33, 52],
           0.043,
           0xeee7da,
         )
         w.ledge(trim, u, bottom - 0.03, width + 0.16, 0.12, 0.19, 0.11)
-        continue
-      }
-      if (prime && brick && i === Math.floor(n / 2) && n > 3 && j < 6) {
-        panel(w, 'brick', u - pitch / 2, bottom - 0.46, pitch, h, [52, 2, 259, 215], 0.055, 0xae8a7b)
-        w.ledge(bronze, u, bottom - 0.1, pitch, 0.1, 0.68, 0.33, 'metal')
-        w.ledge(bronze, u, bottom + 0.62, pitch, 0.044, 0.044, 0.64, 'metal')
-        for (let k = -5; k <= 5; k++)
-          w.ledge(bronze, u + (pitch * k) / 10, bottom + 0.27, 0.027, 0.7, 0.027, 0.64, 'metal')
         continue
       }
       w.face('glass', white, u - width / 2, bottom, width, h * 0.665, glassOut, cell(variant))
@@ -147,6 +92,7 @@ function front(
 
 export function architecture(
   b: Batch, list: Building[], physics?: Walker, facades: Facades = {}, clearance = new Uint32Array(),
+  shops = new Uint32Array(),
   roofColor: (item: Building, fallback: number) => number | V = (_, fallback) => fallback,
 ) {
   for (const item of list) {
@@ -172,6 +118,7 @@ export function architecture(
     const period = fair ? 3.38 : 2.7 + r() * 1.35
     const highrise = !physics && top - base > 35
     const style = id === '0000769' ? 0 : id === '0001729' ? 1 : Math.floor(r() * 3)
+    const retail = physics && !fair ? lookup(shops, id) : 0
     if (physics) physics.wall(p, base - 6, top)
     roof(b, p, top, roofColor(item, choose([0xaaa8a6, 0xd3ccbf, 0xe2deda, 0x888c8f], r)), 'roof')
     for (let a = 0; a < p.length; a++) {
@@ -195,7 +142,7 @@ export function architecture(
         if (club) universityClub(w, top)
         else if (fair && w.x < -128 && w.dz > 0.99) portico(w, top)
         else if (id === '0004653' && w.dx < -0.99 && w.z < 12 && w.len > 20) apartments(w, top)
-        else front(w, r, period, top, fair, brick, id, a, clearance)
+        else front(w, r, period, top, fair, brick, id, a, clearance, !!shopWall(retail, p.length, a))
       } else if (highrise) {
         const h = top - base + 4,
           cols = Math.max(1, Math.round(w.len / 2.2))

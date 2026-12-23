@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { createServer } from 'vite'
 
-test('1000 California has a stepped profile, gated stair and open sidewalks without storefronts', async (t) => {
+async function district(t) {
   const server = await createServer({
     configFile: false,
     // Exercise the real district dispatch without initializing browser canvases.
@@ -26,6 +26,40 @@ test('1000 California has a stepped profile, gated stair and open sidewalks with
   const { grid } = JSON.parse(readFileSync('public/city/district.json'))
   const h = readFileSync('public/city/heights.bin')
   const ground = new Elevation(grid, new Float32Array(h.buffer, h.byteOffset, h.length / 4))
+  return { architecture, measuredRoof, Batch, ground }
+}
+
+test('Nob Hill reserves display windows for matched street-facing retail walls', async (t) => {
+  const { architecture, Batch } = await district(t)
+  const lot = {
+    id: '0123456',
+    base: 0,
+    top: 12,
+    p: [
+      [0, 0],
+      [0, 10],
+      [10, 10],
+      [10, 0],
+    ],
+  }
+  function build(code) {
+    const b = new Batch({ at: () => 0 }, {})
+    architecture(b, [lot], { wall() {} }, {}, new Uint32Array(), new Uint32Array([123456, code]))
+    assert.ok(!b.surfaces.has('label'))
+    return b.surfaces.get('flat').xyz
+  }
+  const plain = build(0)
+  assert.deepEqual(build((5 << 24) | 1), plain)
+  const matched = build((4 << 24) | 1)
+  assert.notDeepEqual(matched, plain)
+  // The shop's display surround must be on the west edge.
+  const west = (xyz) => xyz.filter((x, i) => i % 3 === 0 && Math.abs(x + 0.07) < 0.0001)
+  assert.ok(west(matched).length > 0)
+  assert.equal(west(plain).length, 0)
+})
+
+test('1000 California has a stepped profile, gated stair and open sidewalks without storefronts', async (t) => {
+  const { architecture, measuredRoof, Batch, ground } = await district(t)
   const lot = JSON.parse(readFileSync('public/city/block-1-0.json')).buildings.find((b) => b.id === '0001136')
   const batch = new Batch(ground, { leaves: {} })
   const boxes = [],

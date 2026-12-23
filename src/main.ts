@@ -1570,9 +1570,9 @@ async function boot() {
     network(),
     R.init(),
   ])
-  const [heights, facades, clearance, tones] = await Promise.all([
+  const [heights, facades, clearance, tones, shops] = await Promise.all([
     elevation(district.grid, 'heights'), loadFacades(finish), loadPairs('./world/wall-clearance.bin'),
-    loadPairs('./world/roof-tones.bin'),
+    loadPairs('./world/roof-tones.bin'), loadPairs('./world/shopfronts.bin'),
   ])
   glazeWindows(finish)
   const walker = new Walker(heights)
@@ -1585,7 +1585,7 @@ async function boot() {
   const surveyed = new Map(cores.map((b) => [b.id, b]))
   for (const part of parts) {
     const b = new Batch(heights, finish)
-    architecture(b, part.buildings, walker, facades, clearance, (item, fallback) =>
+    architecture(b, part.buildings, walker, facades, clearance, shops, (item, fallback) =>
       surveyed.get(item.id) === item ? roofTone(tones, item.id, fallback) : fallback,
     )
     // The inventory still has mature curb trees in front of the Flood Mansion
@@ -1607,6 +1607,7 @@ async function boot() {
     cores,
     clearance,
     tones,
+    shops,
   )
   bridge(new Batch(world.terrain, finish), city)
   const street = new Batch(heights, finish)
