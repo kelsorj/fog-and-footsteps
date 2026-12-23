@@ -98,6 +98,22 @@ def mesh(scene, name, vertices, faces):
     scene.add_geometry(m, geom_name=name, node_name=name)
 
 
+def street_ground(x, z):
+    """Keep the Masonic terrace out of the Taylor Street sidewalk."""
+    y = ground(x, z)
+    # The filtered elevation model interpolates across the retaining wall.
+    # Use the 2023 USGS ground returns at the sidewalk instead, leaving the
+    # road, curb line and upper terrace intact. The mesh adds SIDEWALK later.
+    edge = (x >= -306) & (x <= -301) & (z >= 12) & (z <= 36)
+    if edge.any():
+        level = np.interp(
+            z[edge], np.arange(12, 37, 2),
+            [88.3, 87.9, 87.5, 86.9, 86.4, 85.9, 85.5, 85, 84.6, 84.1, 83.6, 83.1, 82.7],
+        )
+        y[edge] = np.minimum(y[edge], level - SIDEWALK)
+    return y
+
+
 def bake_surfaces(blocks, lawn, tiles):
     x, z = np.meshgrid(np.arange(X, X + WIDTH + 1, 2.0), np.arange(Z, Z + DEPTH + 1, 2.0))
     grid = np.column_stack([x.ravel(), z.ravel()])
@@ -110,7 +126,7 @@ def bake_surfaces(blocks, lawn, tiles):
     green = sh.contains_xy(lawn, *centers.T)
     ir = np.floor((centers[:, 0] - X) / SIZE).astype(int)
     jr = np.floor((centers[:, 1] - Z) / SIZE).astype(int)
-    y = ground(*pts.T)
+    y = street_ground(*pts.T)
     v = np.column_stack([pts[:, 0], y, pts[:, 1]])
     up = v + [0, SIDEWALK, 0]
     # A shared triangulation gives the same curb line to the road and block.
@@ -134,7 +150,7 @@ def bake_surfaces(blocks, lawn, tiles):
         mesh(scene, "curb", np.concatenate([v, up]), walls[border])
         scene.export(str(OUT / (t["id"] + ".glb")))
     # The renderer samples this grid for props, rails and road markings.
-    ground(x, z).astype("<f4").tofile(OUT / "heights.bin")
+    street_ground(x, z).astype("<f4").tofile(OUT / "heights.bin")
     x, z = np.meshgrid(np.arange(-720, 1650, 16), np.arange(-496, 512, 16))
     ground(x, z).astype("<f4").tofile(OUT / "horizon.bin")
 

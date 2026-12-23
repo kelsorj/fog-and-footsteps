@@ -399743,7 +399743,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "d0472c9f7fedb9916a7b08e6fc6ad395d601d7e6e0d89be42e409b54d9fc5e56",
+        "model": "52a68cf66306c073fac5fecc9fa7340d26e35d5f9b5a90025f91138cb11d9a1c",
         "note": "Checked the Pine storefront against July 2025 and August 2021 views, then reviewed the garage and bays from Taylor in 2022 and 2025. Advertising, trim and exact planting distances are approximate.",
         "registration": {
           "source": "d13ba83ee387d50011ce592f62d07ab90284246391c705ba5f379b4a8eb8a772",
@@ -399756,7 +399756,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "d0472c9f7fedb9916a7b08e6fc6ad395d601d7e6e0d89be42e409b54d9fc5e56",
+          "render": "52a68cf66306c073fac5fecc9fa7340d26e35d5f9b5a90025f91138cb11d9a1c",
           "use": "Pine Taylor Market occupies the corner below apartments. The storefront faces Pine while an olive base continues up Taylor.",
           "roof": "Three apartment floors under a projecting cornice over the shop. The roof steps from 82.67 m at the front to 85.52 m uphill.",
           "doors": "A red named awning spans the central shop door and barred display glass. The garage opens on Taylor.",
@@ -399779,7 +399779,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "114ce9ddb327fae789c7aa997070a69b8580893bd2f1fdf15f40d1fa74f96789",
+        "model": "839e8a499eaefc4e15108d644104ad623961e37bb516c121150dec093411b6ca",
         "note": "Compared a July 2025 close view beside the market and an oblique 2021 frame. Added the lower door missed in the wide shot, then checked both approaches. The private space behind the metal gate is obscured and was left plain.",
         "registration": {
           "source": "a1aba5e5d9e5f6bb3f96c87cff325253a6a27b0a2c22dc94ffc63a814f9c3526",
@@ -399791,7 +399791,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "114ce9ddb327fae789c7aa997070a69b8580893bd2f1fdf15f40d1fa74f96789",
+          "render": "839e8a499eaefc4e15108d644104ad623961e37bb516c121150dec093411b6ca",
           "use": "Gray residential building between Pine Taylor Market and the blue facade. The dark grilled base is separate from the store.",
           "roof": "Two upper bay levels above raised windows and the recessed gated opening. A dark shallow eave terminates the roof near 81.28 m.",
           "doors": "Wide double gate on the east with a solid middle rail and vertical upper bars. Narrow barred door west of the lower window.",
@@ -400059,7 +400059,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-inn",
-        "model": "c49503d9ebb6d0a07ac2ba4367022084262206f12f10ecc06748b1bdb147b88f",
+        "model": "78fa9fa4f41107d5b834754f70a3f554641daed04a189134a4d2f82d4839edac",
         "note": "Checked the July 2025 view across Pine against the oblique view from the cleaners and the close window view. Restored the unequal lengths of the two projections, barred basement and lattice flower bed. Plantings and window tracery are simplified.",
         "registration": {
           "source": "60d06532ddc7242cbc4fc1165141179870e86a1d75a36e6314ec7365214b0543",
@@ -400071,7 +400071,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "c49503d9ebb6d0a07ac2ba4367022084262206f12f10ecc06748b1bdb147b88f",
+          "render": "78fa9fa4f41107d5b834754f70a3f554641daed04a189134a4d2f82d4839edac",
           "use": "Visitor DAGid_507_20261208. The west wing shares a parcel and the iron-gated visitor entrance next door. No public shop on this frontage.",
           "roof": "The paired bays share a dentiled cornice over the second full upper row at about 81.35 m. This wing is lower than the adjoining turret.",
           "doors": "Glazing behind a hedge on the east replaces the standalone shop door. Dark grilles run below the left bay. Visitor entry is under the black canopy on the corner lot.",
@@ -400094,7 +400094,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-inn",
-        "model": "15ca57e527bb9a3409cc89307f2c0a1ef18403a7fd4621f3218972f59831fd8e",
+        "model": "2b776830598dcc3a9f3238d92752e61233d81e2eb95c236d74eb8a8c5ea999df",
         "note": "Checked the corner, both sides of the canopy and two views along Taylor. The hotel has a planted entrance and the lattice follows the grade. The canopy lettering, step detail behind the locked gate and planting are approximate.",
         "registration": {
           "source": "eee5c7b874ead23e8e16dad82ccaed9f63e39843677cb648a38a1fb03d320bf2",
@@ -400106,7 +400106,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "15ca57e527bb9a3409cc89307f2c0a1ef18403a7fd4621f3218972f59831fd8e",
+          "render": "2b776830598dcc3a9f3238d92752e61233d81e2eb95c236d74eb8a8c5ea999df",
           "use": "Visitor DAGid_507_20261208. The main guest entrance at Pine and Taylor is labeled One Thousand Pine. The neighboring wing shares the visitor parcel.",
           "roof": "Teal corner turret and angular left stack rise three floors above the entrance to about 83.47 m. The Taylor projections step up over the uphill windows.",
           "doors": "The black arched canopy says One Thousand Pine along the sides. Slim supports flank the path to a dark iron gate with steps behind it.",

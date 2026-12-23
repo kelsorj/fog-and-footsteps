@@ -77,7 +77,8 @@ const parking: [number, number, Model, number][] = [
   [1, -253, 'cybertruck', 0xacb0b1],
   [-1, -268, 'model3', 0xedebe7],
   [1, -274, 'civic', 0x8e867d],
-  [1, -330, 'miata', 0xe4c254],
+  // Clear the Masonic garage and keep both cars on the road side of the curb.
+  [1, -340, 'miata', 0xe4c254],
   [-1, -345, 'model3', 0x3b4052],
   [1, -351, 'civic', 0x474747],
 ]
@@ -85,9 +86,9 @@ const parking: [number, number, Model, number][] = [
 export function vehicles(b: Batch, world: Walker, scene: T.Scene, cars: Map<Model, Car>) {
   for (const [side, x, model, color] of parking) {
     const { near, far, size } = cars.get(model)!
-    // Set the two fixed cars outside the hotel wholly below the curb.
-    const hotel = side > 0 && (x === -253 || x === -274)
-    const z = side * (hotel ? 7.07 : x > 0 && side < 0 ? 6.87 : 7.84)
+    // The south curb narrows by the Huntington and Masonic entrances.
+    const inset = side > 0 && x <= -253
+    const z = side * (inset ? 7.07 : x > 0 && side < 0 ? 6.87 : 7.84)
     const car = new T.LOD()
     car.name = model
     const steel = model === 'cybertruck'

@@ -855,3 +855,21 @@ test('Presidio Parkway carries both directions through Battery and Main Post wit
     }
   }
 })
+
+test('Jones has yellow crosswalks at California and white crosswalks at Pine on every tile', async () => {
+  const { paintCrossings } = await import('../src/streetDetail.ts')
+  for (const [z, color] of [[0, '#eabb56'], [107, '#e7e5dc']]) {
+    const bands = map.marks.filter(([x, a, u, b]) =>
+      Math.abs((x + u) / 2 + 440) < 14 && Math.abs((a + b) / 2 - z) < 14)
+    assert.equal(bands.length, 4)
+    for (const mark of bands) {
+      const colors = new Set()
+      const ctx = {
+        save() {}, restore() {}, translate() {}, rotate() {},
+        fillRect() { colors.add(this.fillStyle) },
+      }
+      paintCrossings(ctx, { paint: [mark] })
+      assert.deepEqual([...colors], [color])
+    }
+  }
+})

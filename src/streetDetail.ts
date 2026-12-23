@@ -52,7 +52,7 @@ export function dividedPavement([name, width, path]: Street) {
 }
 
 type Walkway = [string, number, Point[], 'steps' | 'footway' | 'pedestrian' | 'cycleway' | 'path']
-type Mark = [number, number, number, number, number]
+export type Mark = [number, number, number, number, number]
 type CrossingFit = [Mark, Mark, [number, number] | null]
 const paintInsets = new Map(
   (crosswalkInsets as [Mark, [number, number]][]).map(([mark, trims]) => [mark.join(), trims]),
@@ -428,6 +428,9 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
   for (const [x, z, u, v, parallel] of cell.paint) {
     const length = Math.hypot(u - x, v - z)
     g.save()
+    // Yellow continental markings at California and Jones. Pine is white.
+    if (Math.abs((x + u) / 2 + 440.12) < 14 && Math.abs((z + v) / 2 - 0.29) < 14)
+      g.fillStyle = '#eabb56'
     g.translate(x, z)
     g.rotate(Math.atan2(v - z, u - x))
     const wear = Math.abs(Math.round(x * 37 + z * 17))

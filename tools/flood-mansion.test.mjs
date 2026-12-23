@@ -405,3 +405,28 @@ test('The Masonic and Gramercy separate their public entrances, roof levels and 
     }
   }
 })
+
+test('Taylor follows the sidewalk grade and mapped crossings at California and Pine', async (t) => {
+  const { server, Batch, ground } = await district(t)
+  const { taylorMarkings } = await server.ssrLoadModule('/src/streets.ts')
+  const { marks } = JSON.parse(readFileSync('public/world/street-detail.json'))
+  for (const x of [-304, -302]) {
+    for (let z = 14; z <= 36; z += 2) {
+      const fall = ground.at(x, z - 2) - ground.at(x, z)
+      assert.ok(fall > 0 && fall < 0.8)
+    }
+  }
+  for (const [z, color, left, right] of [[0, 0xeabb56, -305, -286.7], [107, 0xe1dfcf, -303.1, -287.1]]) {
+    const b = new Batch(ground, {})
+    assert.equal(taylorMarkings(b, [], z), false)
+    assert.equal(taylorMarkings(b, marks, z), true)
+    const paint = b.surfaces.get('mark')
+    const sample = new Batch(ground, {})
+    sample.quad('mark', color, [0,0,0], [0,0,1], [1,0,1], [1,0,0])
+    const rgb = sample.surfaces.get('mark').rgb
+    assert.ok(paint.rgb.every((n, i) => n === rgb[i % 3]))
+    const xs = paint.xyz.filter((_, i) => i % 3 === 0)
+    assert.ok(Math.abs(Math.min(...xs) - left + 1.5) < 0.1)
+    assert.ok(Math.abs(Math.max(...xs) - right - 1.5) < 0.1)
+  }
+})

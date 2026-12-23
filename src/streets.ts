@@ -1,3 +1,4 @@
+import type { Mark } from './streetDetail'
 import { signalPhase } from './carFlow'
 import { cover, panel } from './photos'
 import { Batch, Wall, white, type Point, type V } from './geometry'
@@ -107,6 +108,34 @@ function signal(
   b.box(0xf0c991, x, y + 2.46, z + side * 0.432, 0.25, 0.28, 0.025, 0, 'unlit')
 }
 
+// The district uses 3D paint instead of the streamed road texture. Use
+// the same surveyed endpoints on Taylor, including the split north walk.
+export function taylorMarkings(b: Batch, marks: readonly Mark[], z: number) {
+  const bands = marks.filter(([x, a, u, v, style]) =>
+    !style && Math.abs((x + u) / 2 + 293.2) < 15 && Math.abs((a + v) / 2 - z) < 15
+  )
+  if (bands.length < 4) return false
+  for (const [x, a, u, v] of bands) {
+    const length = Math.hypot(u - x, v - a)
+    const dx = (u - x) / length, dz = (v - a) / length
+    const at = (distance: number, offset: number): V => {
+      const px = x + dx * distance - dz * offset
+      const pz = a + dz * distance + dx * offset
+      return [px, b.at(px, pz) + 0.056, pz]
+    }
+    const count = Math.max(2, Math.round(length / 1.32))
+    for (let i = 0; i < count; i++) {
+      const center = ((i + 0.5) * length) / count
+      for (const d of [-1.5, -0.5, 0.5]) {
+        b.quad('mark', z === 0 ? 0xeabb56 : paint,
+          at(center - 0.265, d), at(center - 0.265, d + 1),
+          at(center + 0.265, d + 1), at(center + 0.265, d))
+      }
+    }
+  }
+  return true
+}
+
 function crossing(
   b: Batch,
   world: Walker,
@@ -116,19 +145,30 @@ function crossing(
   width: number,
   dep: number,
   heads: SignalHead[],
+  marks: readonly Mark[],
 ) {
+  const mapped = name === 'Taylor' && (z === 0 || z === 107) && taylorMarkings(b, marks, z)
   for (const s of [-1, 1]) {
     const hx = x + s * (width + 3.9),
       hz = z + s * (dep + 3.9)
-    for (const f of [-1, 1]) {
-      stripe(b, false, hx + f * 1.52 - 0.08, hx + f * 1.52 + 0.08, z, dep * 2 + 0.3, paint, 0.052)
-      stripe(b, true, hz + f * 1.52 - 0.08, hz + f * 1.52 + 0.08, x, width * 2 + 0.3, paint, 0.053)
+    if (!mapped) {
+      for (const f of [-1, 1]) {
+        stripe(b, false, hx + f * 1.52 - 0.08, hx + f * 1.52 + 0.08, z, dep * 2 + 0.3, paint, 0.052)
+        stripe(b, true, hz + f * 1.52 - 0.08, hz + f * 1.52 + 0.08, x, width * 2 + 0.3, paint, 0.053)
+      }
+      for (let v = -width + 0.4; v <= width - 0.25; v += 1.12)
+        stripe(b, true, hz - 1.35, hz + 1.35, x + v, 0.5, paint, 0.057)
+      for (let v = -dep + 0.44; v <= dep - 0.15; v += 1.15)
+        stripe(b, false, hx - 1.35, hx + 1.35, z + v, 0.51, paint, 0.057)
     }
-    for (let v = -width + 0.4; v <= width - 0.25; v += 1.12)
-      stripe(b, true, hz - 1.35, hz + 1.35, x + v, 0.5, paint, 0.057)
-    for (let v = -dep + 0.44; v <= dep - 0.15; v += 1.15)
-      stripe(b, false, hx - 1.35, hx + 1.35, z + v, 0.51, paint, 0.057)
-    stripe(b, false, hx + s * 2.6 - 0.2, hx + s * 2.6 + 0.2, z - (s * dep) / 2, dep - 0.4, paint, 0.063)
+    // Stop bars follow the outer edge of the actual walk. The west Taylor
+    // crossing on California is offset several metres from the east one.
+    const walk = mapped
+      ? marks.find(([a, c, u, v]) => c * 0.5 + v * 0.5 > z - 1 && c * 0.5 + v * 0.5 < z + 1 &&
+          (a - x) * s > 4 && (a - x) * s < 15 && Math.abs(v - c) > 7 && Math.abs(a - u) < 1)
+      : undefined
+    const bar = (walk ? (walk[0] + walk[2]) / 2 : hx) + s * 2.6
+    stripe(b, false, bar - 0.2, bar + 0.2, z - (s * dep) / 2, dep - 0.4, paint, 0.063)
     for (const t of [-1, 1]) {
       const a = x + s * (width + 1.92),
         c = z + t * (dep + 1.94)
@@ -168,7 +208,7 @@ function booth(b: Batch, world: Walker) {
   b.post(0xaf9064, x, y + 5.51, z, 0.19, 0.12)
 }
 
-export function streets(b: Batch, world: Walker) {
+export function streets(b: Batch, world: Walker, marks: readonly Mark[]) {
   const heads: SignalHead[] = []
   const xs: [number, string, number][] = [
     [0, 'Powell', 6.45],
@@ -185,7 +225,7 @@ export function streets(b: Batch, world: Walker) {
       for (const s of [-1, 1]) stripe(b, true, lo, hi, x + s * 0.12, 0.092, gold, 0.022)
     }
     for (const z of [-104, 0, 107])
-      crossing(b, world, x, z, name, w, z === 0 ? 9.15 : z === 107 ? 6.2 : 4.65, heads)
+      crossing(b, world, x, z, name, w, z === 0 ? 9.15 : z === 107 ? 6.2 : 4.65, heads, marks)
   }
   for (const z of [0, -104, 107]) {
     for (const [lo, hi] of [

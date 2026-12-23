@@ -1617,7 +1617,7 @@ async function boot() {
   )
   bridge(new Batch(world.terrain, finish), city)
   const street = new Batch(heights, finish)
-  const heads = streets(street, walker)
+  const heads = streets(street, walker, world.crossingMarks)
   vehicles(street, walker, city, cars)
   park(street, walker)
   street.build(core)

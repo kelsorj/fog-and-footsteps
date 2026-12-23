@@ -1529,6 +1529,9 @@ export class CityWorld {
   readonly wetPavement = { value: 0 }
   readonly decks: Pick<StreetData['approach'][number], 'name' | 'points'>[]
   private streets: StreetDetail
+  get crossingMarks() {
+    return this.streets.marks
+  }
   overview?: Overview
   private uses: Uint32Array = new Uint32Array()
   private shops: Uint32Array = new Uint32Array()
