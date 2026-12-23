@@ -400514,7 +400514,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "huntington-park-house",
-        "model": "3c2679ceb46be5697acda33110cfe209d335f405473ee8c9c17bc1df721821e9",
+        "model": "d37a0fe66a7990b2611c9737453beb21fcc8a7bc3578ed37e262490f8fbc50af",
         "note": "Compared the Taylor frontage again and checked the roof from California. The red hipped roof rises from 92.96 to about 93.76 m. A dark fascia frames the lighter walls. Walked both sides of the Taylor stair. The hedges conceal the lower facade, door and its approach. The reference from the east was in the tunnel. The door check stays open.",
         "registration": {
           "source": "5e773cdc031ce1f05920e38b70fb80b9d5f22d2f96b712b938b5d3bc7ad5fb54",
@@ -400575,7 +400575,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-blue-bay",
-        "model": "6ac8a9bea6ff5f91c331263655af0e490ad51ef1139f8e15e7d1fe7eb89f7f0a",
+        "model": "71fd36afdd88042f8be769569dced8b0c9f204e2c0a02a6c06f7a3c67dea3254",
         "note": "Checked the upper bay, new gray-blue front and arched pedestrian gate from across Taylor. The sidewalk view also shows the vertical gate bars. The relief and crest above the bay are simplified.",
         "registration": {
           "source": "9694a42a62b8361b13d03e13b97de35e00b641b499727f954e8128509a02b980",
@@ -400587,7 +400587,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "6ac8a9bea6ff5f91c331263655af0e490ad51ef1139f8e15e7d1fe7eb89f7f0a",
+          "render": "71fd36afdd88042f8be769569dced8b0c9f204e2c0a02a6c06f7a3c67dea3254",
           "use": "Residential DAGid_77253_20261208. A home with a separate garage.",
           "roof": "2023 returns on the main roof are near 97.77 m. The short angled bay starts above the ground floor.",
           "windows": "A divided upper sash over two narrow slots on the left. Angled windows separated by recessed panels on the right.",
@@ -400610,7 +400610,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-gabled-cottage",
-        "model": "0fa877847b4be86e0a82eba994b134a25df61403224133ded7d98f9d7a7d5a5e",
+        "model": "f0ec0f4cbeb4817015d824a9d13f2abcb53a1ece000c07fd63ddd520013dfa57",
         "note": "Checked the front against the view across Taylor and confirmed the gate and projecting bars in the closer July 2025 side view. The interior beyond the gate and carved gable ornament remain simplified. The narrow street gate is visible and reachable. The private entrance beyond it still needs a clear view.",
         "registration": {
           "source": "122a9f7c42dae1346f708b47199ea559483ebc7d9ebedec46b6a21f0da63b5cb",
@@ -400636,7 +400636,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-rose-bays",
-        "model": "2a7a932e3cff6745b6aaf1bef016c5c5a5ee728c2babba60c9938a715ca109a6",
+        "model": "8ac4ba8b5f91f262c2f5baee153d9dd9717a991df0e2b3b618329828a2a1dd83",
         "note": "Compared the front from two positions across Taylor and approached both entrances. The paired upper projections and separate red door are present. Carved details and metalwork are simplified.",
         "registration": {
           "source": "bcb6c527067013e3b2e728745427b4ddee63926ebeea54e1ce59adcc50194cc6",
@@ -400648,7 +400648,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "2a7a932e3cff6745b6aaf1bef016c5c5a5ee728c2babba60c9938a715ca109a6",
+          "render": "8ac4ba8b5f91f262c2f5baee153d9dd9717a991df0e2b3b618329828a2a1dd83",
           "use": "Residential DAGid_77237_20261208. Multiple entrances in a residential frontage.",
           "roof": "2023 returns near 100.6 m over the front and rear. The bays end below the projecting cornice.",
           "windows": "Grouped lower windows, a smaller barred window at pavement level and two tiers of canted bays with pale sashes above.",
@@ -400671,7 +400671,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-square-bay",
-        "model": "f4f76c6f60a72465409e573cbe5c036553e67b67dc3e6e23f0356988f1434325",
+        "model": "fa8f3c84cbe4852f504a01a1be02facd4b5da1dad65361cb4d2924668d51c130",
         "note": "Checked the gray facade against two views from Taylor and climbed the modeled recessed stair. White trim and black metal escape are in place. The transom pattern and metalwork remain simplified.",
         "registration": {
           "source": "0f03b996298a26cddf9d56aea8b11be34ee1ae3babdd0cf82674a3ef4a992d82",
@@ -400683,12 +400683,143 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "f4f76c6f60a72465409e573cbe5c036553e67b67dc3e6e23f0356988f1434325",
+          "render": "fa8f3c84cbe4852f504a01a1be02facd4b5da1dad65361cb4d2924668d51c130",
           "use": "Residential DAGid_77238_20261208. Raised residential floors over a low basement.",
           "roof": "2023 returns cluster around 98.6 m across the main roof. The broad bay has a slightly raised cap at 98.8 m.",
           "windows": "White three-part window groups on the right with upper openings behind a black fire escape at left and a small basement light below.",
           "doors": "A deep recessed stair inside a light rectangular surround at left. A lower narrow dark door is set to the right.",
           "access": "Climbed from Taylor at z = -146.1 into the recessed entry to x = -281.02. Walked in both directions along the sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0058428",
+      "segment": "12442000",
+      "angle": 4,
+      "baseline": "235e119ec7fa20f332e5bd2af0e9da5dacdfdf91",
+      "source": "808da5ea69b4b52ba3d7dd5207456106f52148e6b58ba5d86c2e3fdeca07d959",
+      "date": "2022-06-08",
+      "photo": "4bd2200df72d866781c8457831d3a1d13ffb7be97c539763d4460fe2ff816986",
+      "model": "67ba6f025478dfaa95d48d53b05f6e1a5388f414d44144165010b30e3d37ec1f",
+      "yaw": -0.061,
+      "note": "A flat tan building erased the twin projecting bays and the stair to the paired doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-buff-bays",
+        "model": "3904fe0111a9665b9209ca45072bc6936525ab6f4326d8314c436d07fc12b51b",
+        "note": "Examined the two upper bays and recessed stair from across the street and confirmed the light buff masonry and dark door leaves from the sidewalk in July 2025. The masonry joints, stairs and upper setback are simplified.",
+        "registration": {
+          "source": "808da5ea69b4b52ba3d7dd5207456106f52148e6b58ba5d86c2e3fdeca07d959",
+          "x": -297.34,
+          "z": -150.25,
+          "yaw": -0.061,
+          "recordedX": -297.34,
+          "recordedZ": -150.25
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "3904fe0111a9665b9209ca45072bc6936525ab6f4326d8314c436d07fc12b51b",
+          "use": "Residential DAGid_77239_20261208. Residential raised entrance and lower basement openings.",
+          "roof": "2023 returns behind the projecting bays reach 100.56 m over the front half with a rear portion near 98.04 m.",
+          "windows": "Two canted bays with dark frames sit above a row of narrower windows. A pair of small low windows faces Taylor.",
+          "doors": "The right hand approach has a shallow covered entry and paired dark doors behind steps. A narrow secondary entrance sits left of the basement windows.",
+          "access": "Walked the public sidewalk both ways and climbed the recessed right entry from Taylor to x = -281.91 at z = -149.11."
+        }
+      }
+    },
+    {
+      "id": "0051475",
+      "segment": "12443000",
+      "angle": 4,
+      "baseline": "235e119ec7fa20f332e5bd2af0e9da5dacdfdf91",
+      "source": "e9793b0e225399df04cd607c264eecc9ea1fbcf135fe68b06c88ccc0de7d541f",
+      "date": "2022-06-08",
+      "photo": "6302f1b569482585e5c43c08948a1be34e2e8dd3dd8737544e250cd7e973bd1d",
+      "model": "e48653bbb175648df46e5e522cd1607fff5f3c6fd42bf5bd63de8a13596afb90",
+      "yaw": -0.075,
+      "note": "The tall doorless brick building had no garage, arched entrance or glazed upper screen.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-mint-arch",
+        "model": "93791d3c947f33699ee9fbec3e8c2fec245af08ccbaf6c672326a5314a944426",
+        "note": "Checked the mint frontage in two oblique views as well as a July 2025 close-up of the arch, white stairs and darker masonry base. The roof screen and ornamental details are simplified. The precise mix of uses beyond the entry is unknown. The upper door remains hidden from the public stair approach and needs a separate check.",
+        "registration": {
+          "source": "e9793b0e225399df04cd607c264eecc9ea1fbcf135fe68b06c88ccc0de7d541f",
+          "x": -297.43,
+          "z": -158.07,
+          "yaw": -0.075,
+          "recordedX": -297.43,
+          "recordedZ": -158.07
+        }
+      }
+    },
+    {
+      "id": "0073334",
+      "segment": "11239000",
+      "angle": 4,
+      "baseline": "235e119ec7fa20f332e5bd2af0e9da5dacdfdf91",
+      "source": "5d494c02f4d315e9319737674894e0209aab0c2e4544ef3c03f3ac070d9f36ac",
+      "date": "2025-07-17",
+      "photo": "36b177ee079f1611b4a5aea52e774acd72bd49d2a90f3e3e23980f636d3d815d",
+      "model": "d9eacab2e66003abe7668f52ea865e49943fe0f941422c5a1d1ab09ed6224fc0",
+      "yaw": -1.829,
+      "note": "A dark flat window grid with no public entrance filled the corner. The canopy, balconies and Taylor service doors were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-1190-sacramento",
+        "model": "f5029998c9f5c95d43fbca69ac0a27aeb073ad300342d25e93fc2e19ed0e831e",
+        "note": "Compared the corner from both streets, checking the canopy lettering against the closer 2021 view. The tall pale building now has narrow dark-framed windows, broader strip glazing and two sets of balconies. The interior, upper railings and rear openings are simplified.",
+        "registration": {
+          "source": "5d494c02f4d315e9319737674894e0209aab0c2e4544ef3c03f3ac070d9f36ac",
+          "x": -268.53,
+          "z": -99.87,
+          "yaw": -1.829,
+          "recordedX": -268.53,
+          "recordedZ": -99.87
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f5029998c9f5c95d43fbca69ac0a27aeb073ad300342d25e93fc2e19ed0e831e",
+          "use": "Residential DAGid_77235_20261208. Address 1190 on the Sacramento side with service access on Taylor.",
+          "roof": "2023 returns show a large flat roof at 127.55 m and two higher service structures at roughly 131 and 132 m. Repeated balcony edges are spaced about 3.15 m apart.",
+          "windows": "Dark mullions divide wide corner openings, with smaller isolated vertical lights and an external ladder between the Sacramento balconies.",
+          "doors": "Glass entrance below the black arched 1190 awning with two brass posts. Pale garage and dark pedestrian door around the corner on Taylor.",
+          "access": "Walked between the posts from Sacramento at x = -274.64 to z = -112.13, reached the Taylor side at x = -284.27 and passed the corner in both directions."
+        }
+      }
+    },
+    {
+      "id": "0143184",
+      "segment": "11239000",
+      "angle": 4,
+      "baseline": "235e119ec7fa20f332e5bd2af0e9da5dacdfdf91",
+      "source": "40c539588600e8b8b598b15bb3690c5392ece116719b4f33bfe2443184bb34ad",
+      "date": "2021-08-11",
+      "photo": "16c52b465142d1dca17bf52f744a770acc371d4ee06196233eec967ee53bf59c",
+      "model": "5a9b71dabee87565299492a01ad019c50bfbfcb37036e8cca4e4a24a7b35c0c6",
+      "yaw": -1.823,
+      "note": "A tree and an undifferentiated blank wall blocked the location of the three arched openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sacramento-three-arches",
+        "model": "b083083847e7ceb4b6accb9f749be743b5c1e9bdb14d3866dbc68a12ea554351",
+        "note": "Compared the ground floor at close range and checked the two window tiers and paneled balcony in a wider July 2025 view. The dark trim and triangular hoods are represented. Ornamental ironwork, the attic and the rear remain simplified.",
+        "registration": {
+          "source": "40c539588600e8b8b598b15bb3690c5392ece116719b4f33bfe2443184bb34ad",
+          "x": -261.45,
+          "z": -106.99,
+          "yaw": -1.823,
+          "recordedX": -261.45,
+          "recordedZ": -106.99
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "b083083847e7ceb4b6accb9f749be743b5c1e9bdb14d3866dbc68a12ea554351",
+          "use": "Residential DAGid_77234_20261208. Narrow light-colored residential frontage on Sacramento.",
+          "roof": "2023 returns rise from about 100.2 m to 102.9 m, with a lower transverse gap in the center. A steep sloped section faces Sacramento.",
+          "windows": "Two levels of three dark divided lights with triangular hoods and rectangular decorative panels. The lower level has a projecting balcony.",
+          "doors": "Three tall dark grilled arches with timber surrounds sit side by side below the balcony. The street view has no separate storefront.",
+          "access": "Approached all three openings to z = -112.21 at x = -264.86, -262.91 and -260.96. Walked both ways under the balcony along Sacramento."
         }
       }
     }

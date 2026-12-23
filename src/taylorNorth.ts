@@ -2,6 +2,8 @@
 // projecting windows. Only the walls behind them meet the pavement.
 import { type Batch, type Building, cell, Wall } from './geometry'
 import { arch, bay, garage, ivory, ridge, shell, volume, panel, point, railing, type Part } from './houseDetails'
+import { sign } from './materials'
+import { hood } from './nobHillFronts'
 import type { Walker } from './physics'
 import { recordProfile } from './surveyLevels'
 
@@ -189,7 +191,7 @@ function entry(
   const width = 1.62,
     depth = n * 0.29 + 0.65,
     y = w.b.at(...point(w, u, 0))
-  const stair = volume(w, u, -depth / 2, width, depth, y + 4.08, top)
+  const stair = volume(w, u, -depth / 2, width, depth, y + Math.max(4.08, n * 0.171 + 2.45), top)
   shell(w.b, parts, stair.p, stair.base, top, paint)
   const back = panel(w, u - width / 2, u + width / 2, -depth)
   door(back, width / 2, y + n * 0.171, 1.3, 0x4f3830, 2)
@@ -203,9 +205,25 @@ function entry(
   for (const x of [u - 0.86, u + 0.86]) {
     w.ledge(trim, x, y + 1.87, 0.15, 4.38, 0.25, 0.08)
     w.ledge(trim, x, y + 3.91, 0.28, 0.21, 0.32, 0.13)
-    w.b.rod(iron, w.pt(x, y + 0.88, 0.01), w.pt(x, y + 0.88 + n * 0.171, -n * 0.29), 0.057)
+    if (!round) w.b.rod(iron, w.pt(x, y + 0.88, 0.01), w.pt(x, y + 0.88 + n * 0.171, -n * 0.29), 0.057)
   }
   if (round) {
+    // The arch returns are dark masonry at stair level. Keep the rails
+    // inside the cut-out so they remain visible from the pavement.
+    for (const side of [-1, 1]) {
+      const end = point(w, u + side * 0.81, 0),
+        back = point(w, u + side * 0.81, -depth)
+      const cheek = side === -1 ? new Wall(w.b, ...end, ...back) : new Wall(w.b, ...back, ...end)
+      cheek.face('flat', trim, 0, y - 0.16, depth, 3.16, 0.018)
+      cheek.ledge(limestone, depth / 2, y + 3, depth, 0.14, 0.071, 0.034)
+      w.b.rod(
+        iron,
+        w.pt(u + side * 0.735, y + 0.88, 0.01),
+        w.pt(u + side * 0.735, y + 0.88 + n * 0.171, -n * 0.29),
+        0.057,
+      )
+    }
+    if (n > 10) w.face('flat', paint, u - 0.81, y + 4.08, 1.62, n * 0.171 + 2.45 - 4.08, 0.042)
     for (let i = 0; i < 12; i++) {
       const edge = (n: number) =>
         w.pt(u + 0.83 * Math.cos((Math.PI * n) / 12), y + 3.34 + 0.74 * Math.sin((Math.PI * n) / 12), 0.052)
@@ -255,12 +273,299 @@ function grayHouse(b: Batch, world: Walker, lot: Building, parts: Part[]) {
   w.ledge(ivory, 3.42, 98.76, 6.97, 0.28, 1.45, 0.42)
 }
 
+function buffHouse(b: Batch, world: Walker, lot: Building, parts: Part[]) {
+  const w = new Wall(b, -283.97, -154.34, -283.97, -147.19)
+  const paint = 0xb69c74,
+    trim = 0x37413a
+  const y = b.at(-284, -151)
+  row(w, lot, parts, 98.04, paint, entry(w, world, parts, 5.31, 6, paint, trim, 98.04, true))
+  // Third floor set back behind the two curved bays, above the lower rear.
+  const attic = volume(w, 3.55, -5.42, 6.85, 7.58, 98.04, 100.56)
+  shell(b, parts, attic.p, attic.base, attic.top, paint)
+  const front = panel(w, 0.13, 6.98, -1.63)
+  for (const u of [1.68, 5.17]) window(front, u, 98.54, 2.12, 1.69, trim, 3)
+  for (const u of [1.83, 5.32]) {
+    const sides = bay(
+      w,
+      [
+        [u - 1.62, -0.01],
+        [u - 0.74, 0.86],
+        [u + 0.74, 0.86],
+        [u + 1.62, -0.01],
+      ],
+      91.2,
+      98.04,
+      paint,
+      parts,
+    )
+    for (const f of sides) {
+      for (const level of [91.93, 95.14]) window(f, f.len / 2, level, f.len - 0.41, 2.09, trim)
+      for (const h of [91.23, 97.95]) f.ledge(trim, f.len / 2, h, f.len + 0.17, 0.16, 0.26, 0.078)
+    }
+    for (const x of [u - 0.68, u + 0.68]) b.rod(trim, w.pt(x, 90.88, 0.16), w.pt(x, 91.2, 0.88), 0.14)
+  }
+  for (const [u, width] of [
+    [0.6, 0.64],
+    [1.81, 1.02],
+    [3.01, 0.64],
+  ])
+    window(w, u, 89.26, width, 1.51, trim)
+  door(w, 0.68, y - 0.32, 0.66, trim)
+  for (const u of [1.87, 2.86]) window(w, u, y + 0.24, 0.78, 0.77, trim)
+  w.ledge(trim, 5.31, 90.97, 3.12, 0.14, 1.24, 0.52)
+  for (const u of [4.09, 6.52]) b.rod(trim, w.pt(u, 90.16, 0.06), w.pt(u, 90.91, 0.93), 0.14)
+}
+
+function mintHouse(b: Batch, world: Walker, lot: Building, parts: Part[]) {
+  const w = new Wall(b, -283.97, -161.52, -283.97, -154.34)
+  const mint = 0xb1c8ba,
+    trim = 0x455653
+  const y = b.at(-284, -158)
+  const recess = entry(w, world, parts, 6.06, 15, mint, trim, 96.73, true)
+  row(w, lot, parts, 96.73, mint, recess)
+  for (const [u, width] of [
+    [0, 5.25],
+    [6.87, 0.31],
+  ]) {
+    w.face('flat', trim, u, y - 0.51, width, 3.11, 0.021)
+    w.ledge(limestone, u + width / 2, y + 2.56, width, 0.236, 0.23, 0.083)
+  }
+  garage(w, 2.52, y, 3.99, 0x273432, false)
+  window(w, 6.06, y + 4.3, 0.71, 1.26, ivory)
+  for (const [level, width] of [
+    [89.93, 3.86],
+    [93.13, 4.86],
+  ]) {
+    const c = 3.14
+    const faces = bay(
+      w,
+      [
+        [c - width / 2, -0.04],
+        [c - width / 2, 0.35],
+        [c - 1.16, 0.35],
+        [c - 0.84, 0.81],
+        [c + 0.84, 0.81],
+        [c + 1.16, 0.35],
+        [c + width / 2, 0.35],
+        [c + width / 2, -0.04],
+      ],
+      level - 0.18,
+      level + 2.45,
+      mint,
+      parts,
+    )
+    for (const i of [1, 2, 3, 4, 5]) {
+      const f = faces[i]
+      window(f, f.len / 2, level, f.len - 0.09, 2.19, ivory, 1, 0.67)
+      for (const h of [level - 0.08, level + 2.29]) f.ledge(ivory, f.len / 2, h, f.len + 0.13, 0.15, 0.27, 0.07)
+    }
+    for (const u of [1.68, 2.74, 3.74, 4.8]) w.ledge(trim, u, level - 0.29, 0.16, 0.32, 0.29, 0.16)
+  }
+  railing(w, 3.24, 93.07, 4.97, 0.94, iron)
+  for (const h of [96.19, 96.77]) w.ledge(limestone, 3.59, h, 7.27, 0.15, 0.51, 0.09)
+  const rear = volume(w, 3.9, -14.51, 5.82, 12.71, 96.73, 98.86)
+  shell(b, parts, rear.p, rear.base, rear.top, mint)
+  const screen = panel(w, 0.21, 6.93, -0.58)
+  window(screen, 3.36, 96.79, 6.67, 1.96, limestone, 12)
+  for (const u of [1.18, 5.73]) {
+    const garden = volume(w, u, -5.15, 1.56, 5.28, 96.73, 99.64)
+    shell(b, parts, garden.p, garden.base, garden.top, trim)
+  }
+}
+
+// At Sacramento the three timber arches are under a projecting cream
+// balcony, with a narrower second set of lights below a steep metal roof.
+function threeArches(b: Batch, lot: Building, parts: Part[]) {
+  const w = new Wall(b, -265.96, -112.54, -259.86, -112.54)
+  const frame = 0x332e2c,
+    timber = 0x794026
+  const top = 100.18
+  shell(
+    b,
+    parts,
+    [lot.p[0], lot.p[1], point(w, 0, 0), point(w, w.len, 0), lot.p[4], lot.p[5]],
+    lot.base,
+    top,
+    limestone,
+  )
+  const y = b.at(-263, -112.54)
+  w.face('flat', 0x332a26, 0, y - 1, w.len, 5.31, 0.023)
+  for (let i = 0; i < 3; i++) {
+    const u = 1.09 + i * 1.96
+    arch(w, u, y - 0.23, 0.92, 3.69, 0.59, 0.079, timber, iron)
+    for (const x of [u - 0.94, u + 0.94]) w.ledge(timber, x, y + 1.58, 0.17, 4.05, 0.24, 0.09)
+    for (let k = 0; k < 2; k++) {
+      const l = u - 0.84 + k * 0.85
+      w.face('glass', 0x667980, l, y - 0.12, 0.83, 3.51, 0.099, cell(16 + i * 2 + k))
+      for (let j = 0; j < 4; j++) w.face('flat', frame, l + 0.185 * j, y - 0.18, 0.039, 3.64, 0.126)
+    }
+    for (const h of [0.47, 1.18, 2.92, 3.42]) w.ledge(frame, u, y + h, 1.76, 0.052, 0.071, 0.15)
+    w.ledge(frame, u, y + 1.57, 0.092, 3.81, 0.09, 0.15)
+  }
+  const balcony = volume(w, 3.05, 0.58, 6.22, 1.42, 93.05, 93.3)
+  shell(b, parts, balcony.p, balcony.base, balcony.top, limestone)
+  railing(w, 3.05, 93.25, 6.13, 1.26, frame)
+  for (const u of [1.11, 3.05, 4.99]) {
+    for (const level of [93.34, 96.59]) {
+      const offset = level === 93.34 ? 1.27 : 0.07
+      const f = panel(w, u - 0.975, u + 0.975, offset)
+      f.face('flat', frame, 0.17, level, 1.61, 0.91, 0.036)
+      f.face('flat', ivory, 0.24, level + 0.062, 1.47, 0.79, 0.054)
+      f.face('flat', frame, 0.61, level + 0.23, 0.73, 0.44, 0.072)
+      f.face('flat', 0x655c56, 0.67, level + 0.28, 0.61, 0.34, 0.085)
+      window(w, u, level + 1.03, 1.64, 2.16, frame, 2, 0.71)
+      w.ledge(frame, u, level + 1.39, 1.64, 0.05, 0.083, 0.08)
+      for (const side of [-1, 1])
+        b.rod(frame, w.pt(u, level + 3.56, 0.13), w.pt(u + side * 0.87, level + 3.15, 0.13), 0.07)
+    }
+  }
+  for (const h of [96.58, 100.12]) w.ledge(ivory, 3.05, h, 6.29, 0.19, 0.32, 0.12)
+  // Recess the upper roof between sloped screens at both ends.
+  for (const [v, sign] of [
+    [0, -1],
+    [-13.91, 1],
+  ]) {
+    const at = (u: number, y: number) => w.pt(u, y, v + (y - top) * sign * 0.48)
+    const a = at(0.16, top),
+      b1 = at(5.94, top),
+      c = at(5.09, 102.91),
+      d = at(1.01, 102.91)
+    b.quad('flat', 0x756f68, a, b1, c, d)
+    b.triangle('flat', 0x887f77, a, d, w.pt(0.16, top, v + sign * 1.31))
+    b.triangle('flat', 0x887f77, b1, c, w.pt(5.94, top, v + sign * 1.31))
+    for (let j = 0; j < 9; j++) b.rod(frame, at(0.16 + j * 0.7225, top), at(1.01 + j * 0.51, 102.91), 0.061)
+  }
+  for (const depth of [-3.59, -10.45]) {
+    const high = volume(w, 3.05, depth, 4.23, 4.58, top, 102.91)
+    shell(b, parts, high.p, top, high.top, 0xafa79d)
+  }
+}
+
+// The Taylor side of 1190 has a service entrance. The address and brass
+// canopy posts are on Sacramento, between the two clipped street trees.
+function corner(b: Batch, world: Walker, lot: Building, parts: Part[]) {
+  const paint = 0xe6e2d7,
+    trim = 0x33363a,
+    brass = 0xc2a264
+  const w = new Wall(b, -283.94, -112.46, -267.92, -112.46)
+  const side = new Wall(b, -283.94, -119.91, -283.94, -112.46)
+  const rear = new Wall(b, -267.92, -119.91, -283.94, -119.91)
+  const east = new Wall(b, -267.92, -112.46, -267.92, -119.91)
+  const block = volume(w, w.len / 2, -3.725, w.len, 7.45, lot.base, 127.55)
+  shell(b, parts, block.p, lot.base, block.top, paint)
+  const y = b.at(-274.64, -112.46)
+  const mid = 9.3
+  w.face('flat', iron, 0, y - 0.44, w.len, 0.59, 0.03)
+  for (let i = 0; i < 7; i++) window(w, 0.58 + i * 0.46, y + 1.93, 0.34, 0.44, ivory)
+  window(w, mid, y - 0.04, 3.02, 2.94, trim, 3, 0.84)
+  w.ledge(brass, mid, y + 0.07, 1.23, 0.105, 0.14, 0.134)
+  w.ledge(brass, mid + 0.43, y + 1.09, 0.052, 0.49, 0.07, 0.123)
+  window(w, 13.91, y + 1.1, 2.19, 1.54, trim, 3, 0.75)
+  hood(w, mid, y + 2.72, 3.88, 2.91, 0.59)
+  w.face(
+    'label',
+    0xffffff,
+    mid - 0.44,
+    y + 2.78,
+    0.88,
+    0.31,
+    2.93,
+    sign('1190', '#211e1f', '#fff9ed', 'italic bold 90px Georgia'),
+  )
+  for (const u of [mid - 1.83, mid + 1.83]) {
+    b.post(brass, ...w.pt(u, y - 0.19, 2.8), 2.84, 0.075)
+    world.box(...w.pt(u, y + 1.2, 2.8), 0.088, 2.65, 0.088)
+  }
+  garage(side, 5.46, y - 0.09, 2.63, 0xcec8b9, false)
+  door(side, 3.36, y - 0.13, 1.06, trim)
+  garage(side, 1.23, y - 0.21, 2.12, 0x47474a, false)
+  const faces = [
+    bay(
+      w,
+      [
+        [0.04, -0.03],
+        [0.04, 0.85],
+        [3.51, 0.85],
+        [3.51, -0.03],
+      ],
+      92.14,
+      127.54,
+      paint,
+      parts,
+    )[1],
+    bay(
+      w,
+      [
+        [6.05, -0.03],
+        [6.05, 0.85],
+        [9.73, 0.85],
+        [9.73, -0.03],
+      ],
+      92.14,
+      127.54,
+      paint,
+      parts,
+    )[1],
+    bay(
+      side,
+      [
+        [4.07, -0.03],
+        [4.07, 0.84],
+        [7.44, 0.84],
+        [7.44, -0.03],
+      ],
+      92.14,
+      127.54,
+      paint,
+      parts,
+    )[1],
+  ]
+  for (let i = 0; i < 11; i++) {
+    const level = 92.45 + i * 3.15
+    for (const face of faces) {
+      window(face, face.len / 2, level + 0.39, face.len - 0.17, 2.26, trim, 1, 0.73)
+      for (const f of [0.24, 0.76]) face.ledge(trim, face.len * f, level + 1.52, 0.064, 2.26, 0.058, 0.068)
+      face.ledge(trim, face.len / 2, level + 0.86, face.len - 0.16, 0.057, 0.061, 0.08)
+    }
+    window(w, 4.89, level + 0.68, 0.63, 1.48, ivory)
+    for (const [f, u, width] of [
+      [w, 12.88, 6.12],
+      [side, 1.95, 3.63],
+    ] as const) {
+      window(f, u, level + 0.19, width - 0.55, 2.53, trim, width > 4 ? 4 : 2, 0.78)
+      f.ledge(trim, u, level, width, 0.126, 1.42, 0.72)
+      railing(f, u, level, width, 1.38, trim)
+      for (const x of [u - width / 2, u + width / 2]) f.ledge(trim, x, level + 0.82, 0.052, 0.056, 1.37, 0.69)
+    }
+    if (i < 10) {
+      for (const u of [10.26, 10.85]) b.rod(0xaca9a4, w.pt(u, level, 0.71), w.pt(u + 1.45, level + 3.15, 0.71), 0.062)
+      for (let j = 0; j < 10; j++) w.ledge(0xaca9a4, 10.55 + 0.145 * j, level + 0.315 * j, 0.62, 0.03, 0.19, 0.71)
+    }
+    for (const u of [1.82, 5.65, 10.38, 14.24]) window(rear, u, level + 0.67, 2.78, 1.74, trim, 3)
+    for (const u of [1.86, 5.55]) window(east, u, level + 0.67, 2.78, 1.74, trim, 3)
+  }
+  for (const [u, width, high] of [
+    [2.61, 2.92, 131.04],
+    [9.44, 4.39, 131.86],
+  ]) {
+    const pent = volume(w, u, -5.78, width, 2.84, 127.55, high)
+    shell(b, parts, pent.p, pent.base, high, paint)
+  }
+  const vent = volume(w, 16.96, -1, 1.99, 2, lot.base, 92.84)
+  shell(b, parts, vent.p, vent.base, vent.top, paint)
+  for (let i = 0; i < 12; i++) w.ledge(trim, 17.08, y + 0.11 + i * 0.129, 1.52, 0.056, 0.063, 0.061)
+}
+
 export function taylorNorth(b: Batch, world: Walker, lot: Building): boolean {
   const parts: Part[] = []
   if (lot.id === '0131066' && lot.p.length === 13 && lot.p[8][0] === -284.34) blueHouse(b, lot, parts)
   else if (lot.id === '0084072' && lot.p.length === 8 && lot.p[3][0] === -284.89) cottage(b, lot, parts)
   else if (lot.id === '0057225' && lot.p.length === 14 && lot.p[7][0] === -285.61) roseHouse(b, lot, parts)
   else if (lot.id === '0082819' && lot.p.length === 12 && lot.p[5][0] === -284.93) grayHouse(b, world, lot, parts)
+  else if (lot.id === '0058428' && lot.p.length === 14 && lot.p[7][0] === -285.45) buffHouse(b, world, lot, parts)
+  else if (lot.id === '0051475' && lot.p.length === 9 && lot.p[2][0] === -284.86) mintHouse(b, world, lot, parts)
+  else if (lot.id === '0073334' && lot.p.length === 6 && lot.p[0][0] === -284.38) corner(b, world, lot, parts)
+  else if (lot.id === '0143184' && lot.p.length === 6 && lot.p[1][0] === -266.04) threeArches(b, lot, parts)
   else return false
   recordProfile(lot, parts)
   for (const { p, base, top } of parts) world.wall(p, base, top)

@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750112004001',
+    image: 'sacramento1190',
+    title: '1190 Sacramento',
+    note: 'Balconies and a curved entrance canopy now face Sacramento. Service doors face Taylor.',
+    id: '0073334',
+    shot: '1808088603389354',
+  },
+  {
+    code: '060750112004001',
+    image: 'sacramentoarches',
+    title: 'Sacramento arches',
+    note: 'Three timber-framed grilles sit beneath the ornate balcony.',
+    id: '0143184',
+    shot: '1042422039827437',
+  },
+  {
+    code: '060750112004001',
+    image: 'taylorbuff',
+    title: 'Buff twins on Taylor',
+    note: 'Two canted bays rise above the basement. Climb the short flight at right to reach the paired doors.',
+    id: '0058428',
+    shot: '2170414129805238',
+  },
+  {
+    code: '060750112004001',
+    image: 'taylormint',
+    title: 'Taylor arch',
+    note: 'A flight of steps leads through the arch beside the garage. The upper door is still hidden from the street.',
+    id: '0051475',
+    shot: '502767995139918',
+  },
+  {
+    code: '060750112004001',
     image: 'taylorblue',
     title: 'Blue bay on Taylor',
     note: 'The upper bay clears a separate garage and arched gate.',

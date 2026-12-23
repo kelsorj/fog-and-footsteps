@@ -6,6 +6,15 @@ import { createServer } from 'vite'
 test('Taylor houses above Sacramento keep the walk clear beneath their upper bays', async (t) => {
   const server = await createServer({
     configFile: false,
+    plugins: [
+      {
+        name: 'headless-materials',
+        load(id) {
+          if (id.endsWith('/src/materials.ts'))
+            return `export const sign=(label)=>{ if(label!=='1190')throw Error('Unexpected sign '+label); return [0,0,1,1] }`
+        },
+      },
+    ],
     server: { middlewareMode: true, hmr: false, watch: null },
     optimizeDeps: { noDiscovery: true },
   })
@@ -17,11 +26,15 @@ test('Taylor houses above Sacramento keep the walk clear beneath their upper bay
   const data = readFileSync('public/city/heights.bin')
   const ground = new Elevation(grid, new Float32Array(data.buffer, data.byteOffset, data.length / 4))
   const { buildings } = JSON.parse(readFileSync('public/city/block-0-0.json'))
-  for (const [id, z, roof] of [
+  for (const [id, z, roof, x = -281] of [
     ['0131066', -122.5, 97.77],
     ['0084072', -130.6, 93.93],
     ['0057225', -137, 100.6],
     ['0082819', -143, 98.65],
+    ['0058428', -151, 100.56],
+    ['0051475', -158, 96.73],
+    ['0073334', -114, 127.55],
+    ['0143184', -116, 102.91, -263],
   ]) {
     const lot = buildings.find((v) => v.id === id)
     const source = structuredClone(lot)
@@ -33,7 +46,7 @@ test('Taylor houses above Sacramento keep the walk clear beneath their upper bay
     assert.equal(walls.length, 0)
     assert.equal(taylorNorth(b, physics, lot), true)
     assert.deepEqual(lot, source)
-    assert.equal(measuredRoof(lot, -281, z), roof, id)
+    assert.equal(measuredRoof(lot, x, z), roof, id)
     assert.equal(measuredRoof(lot, -286, z), lot.base, id)
     assert.ok(walls.length > 0)
     for (const wall of walls) {
@@ -44,6 +57,24 @@ test('Taylor houses above Sacramento keep the walk clear beneath their upper bay
       assert.equal(boxes.length, 11)
       assert.ok(boxes.every(([x]) => x > -284))
       assert.ok(!walls.some((w) => contains(w.p, -283, -146) && w.base < 90))
+    }
+    if (id === '0058428' || id === '0051475') {
+      const buff = id === '0058428'
+      assert.equal(boxes.length, buff ? 7 : 16)
+      assert.ok(boxes.every(([x, y], i) => x > -284 && (!i || (x > boxes[i - 1][0] && y >= boxes[i - 1][1]))))
+      assert.equal(measuredRoof(lot, -271, z), buff ? 98.04 : 98.86)
+    }
+    if (id === '0073334') {
+      assert.equal(boxes.length, 2)
+      assert.ok(boxes.every(([x]) => Math.abs(x + 274.64) > 1.79))
+      assert.equal(measuredRoof(lot, -275, -118), 131.86)
+      assert.equal(measuredRoof(lot, -281, -118), 131.04)
+      assert.ok(b.surfaces.has('label'))
+    }
+    if (id === '0143184') {
+      assert.equal(measuredRoof(lot, -263, -119.5), 100.18)
+      assert.equal(measuredRoof(lot, -263, -111.5), 93.3)
+      assert.ok(walls.filter((w) => w.base < 90).every((w) => w.p.every(([, z]) => z < -112)))
     }
     if (id === '0131066') {
       assert.equal(measuredRoof(lot, -284.5, z), 97.65)

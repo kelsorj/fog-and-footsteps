@@ -34,7 +34,7 @@ function band(w: Wall, y: number, trim = cream) {
   w.ledge(trim, w.len / 2, y - 0.19, w.len, 0.21, 0.29, 0.07)
 }
 
-function hood(w: Wall, u: number, y: number, width: number, depth: number, rise: number) {
+export function hood(w: Wall, u: number, y: number, width: number, depth: number, rise: number) {
   const x = w.pt(u, y, depth)
   const strip = (n: number, d: number) => {
     const a = (Math.PI * n) / 18

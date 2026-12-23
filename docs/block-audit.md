@@ -54,8 +54,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Huntington Park | 1,128 | 0 | Walked both ways on each side of the handrails at all three stairs and along the three adjoining sidewalks. The service door remains unverified. |
 | Mason and Malvina | 1,129 | 1 | Reached 1040 from two positions, walked the Mason sidewalk both ways and followed Malvina west. |
 | Taylor north of Sacramento | 1,132 | 4 | Walked past the four homes in both directions, reached the blue and rose entrances and climbed the recessed stairs at the gray house. |
+| Taylor stairways | 1,135 | 4 | Walked to the paired doors and climbed the longer stair beside the garage. Walked under the canopy at 1190 and approached all three arches next door. |
 
 ## Taylor north of Sacramento
+
+Four more fronts on [Taylor north of Sacramento](http://127.0.0.1:5175/blocks.html#060750112004001) include the balconies at 1190 Sacramento, the three grilled arches next door and two raised entries. The buff house and both Sacramento addresses passed all five checks. The mint building has a garage and an arched stair, but the upper door is obscured.
+
+1190 Sacramento ([before](../public/audit/changes/sacramento1190-before.png), [after](../public/audit/changes/sacramento1190-after.png)) · Sacramento arches ([before](../public/audit/changes/sacramentoarches-before.png), [after](../public/audit/changes/sacramentoarches-after.png)) · Buff twins on Taylor ([before](../public/audit/changes/taylorbuff-before.png), [after](../public/audit/changes/taylorbuff-after.png)) · Taylor arch ([before](../public/audit/changes/taylormint-before.png), [after](../public/audit/changes/taylormint-after.png))
 
 On [Taylor north of Sacramento](http://127.0.0.1:5175/blocks.html#060750112004001), four buildings now have individual street entrances. The low cottage remains open because the private door is hidden. The other three passed the five building checks.
 
