@@ -59,6 +59,20 @@ For each linked node, record the result of the visual corner and crossing review
 | Taylor north of Sacramento | 1,139 | 1 | Climbed to the 1170 gate and walked the full carriage loop behind the tower in each direction. |
 | Clay above Mason | 1,142 | 3 | Walked in both directions past the gates and garages, reached the two service doors and climbed the narrow stair on the right. |
 | Sacramento near Powell | 1,147 | 5 | Entered the Brocklebank drive and climbed three recessed stairs. Walked both sidewalks and approached both Powell shutters and the neighboring doors. |
+| Oxford near Wayland | 1,156 | 3 | Tested 22 approaches and returns to individual entrances and garages. Checked the Wayland side of the corner house. |
+| Yosemite Marsh | 1,156 | 1 | Approached both modeled doors and checked the footprint from Oxford and the park path. |
+
+## Yosemite Marsh
+
+At [Yosemite Marsh](http://127.0.0.1:5175/blocks.html#060759805011001), the [city restroom inventory](https://www.sfrecpark.org/DocumentCenter/View/1515/Taskforce-Report-PDF#page=43) locates a real low structure at the court. The modeled roof reaches 82.12 m, well below the tree canopy. The available images do not establish the door arrangement. No pass was added for the park.
+
+Yosemite Marsh ([before](../public/audit/changes/yosemitemarsh-before.png), [after](../public/audit/changes/yosemitemarsh-after.png))
+
+## Oxford near Wayland
+
+The [Oxford row by McLaren Park](http://127.0.0.1:5175/blocks.html#060750259001011) now has eleven individual street fronts. Nine passed the five building checks. The September 2016 imagery is dated. I aligned the offset views to the Wayland corner and neighboring bays and checked the roof profiles against 2023 lidar. The metalwork and planting are simplified.
+
+Oxford twin gables ([before](../public/audit/changes/oxfordpeaks-before.png), [after](../public/audit/changes/oxfordpeaks-after.png)) · Oxford mint bay ([before](../public/audit/changes/oxfordmint-before.png), [after](../public/audit/changes/oxfordmint-after.png)) · Wayland corner ([before](../public/audit/changes/oxfordcorner-before.png), [after](../public/audit/changes/oxfordcorner-after.png))
 
 ## Sacramento near Powell
 

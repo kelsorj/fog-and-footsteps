@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060759805011001',
+    image: 'yosemitemarsh',
+    title: 'Yosemite Marsh',
+    note: 'The low curved restroom now stands beside the park court. The door arrangement is provisional.',
+    id: '0162981',
+    shot: '2592816737685153',
+  },
+  {
+    code: '060750259001011',
+    image: 'oxfordpeaks',
+    title: 'Oxford twin gables',
+    note: 'Two short tile gables cap the projecting upper windows above a double garage.',
+    id: '0079900',
+    shot: '508400227018291',
+  },
+  {
+    code: '060750259001011',
+    image: 'oxfordmint',
+    title: 'Oxford mint bay',
+    note: 'The stepped projection, garage and side entry follow the house across from the park.',
+    id: '0066165',
+    shot: '270564998090162',
+  },
+  {
+    code: '060750259001011',
+    image: 'oxfordcorner',
+    title: 'Wayland corner',
+    note: 'The front door and garage face Oxford. The side bay follows Wayland.',
+    id: '0071166',
+    shot: '206962834572255',
+  },
+  {
     code: '060750112002000',
     image: 'brocklebankgarage',
     title: 'Brocklebank Garage',

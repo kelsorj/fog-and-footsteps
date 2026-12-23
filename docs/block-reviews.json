@@ -59,5 +59,17 @@
     "checked": "Entered the Brocklebank drive and climbed three recessed stairs. Walked both sidewalks and approached both Powell shutters and the neighboring doors.",
     "evidence": "https://www.mapillary.com/app/?pKey=1492511987909807",
     "open": "Check the Mason and Clay frontages, Dawson Place, service doors, crossings and the rest of the perimeter."
+  },
+  "060750259001011": {
+    "name": "Oxford near Wayland",
+    "checked": "Tested 22 approaches and returns to individual entrances and garages. Checked the Wayland side of the corner house.",
+    "evidence": "https://www.mapillary.com/app/?pKey=508400227018291",
+    "open": "The approach at 0080671 and the doorway at 0037774 need clearer views. Review the remaining homes, intervening sidewalks and corners."
+  },
+  "060759805011001": {
+    "name": "Yosemite Marsh",
+    "checked": "Approached both modeled doors and checked the footprint from Oxford and the park path.",
+    "evidence": "https://www.mapillary.com/app/?pKey=2592816737685153",
+    "open": "Verify the door side, landings, public paths, trees, court equipment and remaining park perimeter before sign-off."
   }
 }

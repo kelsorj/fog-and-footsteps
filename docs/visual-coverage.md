@@ -1,16 +1,16 @@
 # Street verification by neighborhood
 
-**1,147 of 176,347 buildings (0.65%)** have passed all five street checks. **175,200** still need verification.
+**1,156 of 176,347 buildings (0.66%)** have passed all five street checks. **175,191** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 15,308 usable street comparisons, 10,945 buildings originally showed differences and 4,363 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 15,309 usable street comparisons, 10,948 buildings originally showed differences and 4,361 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 1,147 | 0.65% | 175,200 | 14,161 | 1,679 | 159,360 | 0 |
+| Citywide | 176,347 | 1,156 | 0.66% | 175,191 | 14,153 | 1,678 | 159,360 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 0 | 0.00% | 7,050 | 32 | 3 | 7,015 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
@@ -28,7 +28,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Lincoln Park | 127 | 0 | 0.00% | 127 | 83 | 25 | 19 | 0 |
 | Lone Mountain/USF | 2,495 | 0 | 0.00% | 2,495 | 201 | 1 | 2,293 | 0 |
 | Marina | 4,415 | 0 | 0.00% | 4,415 | 19 | 2 | 4,394 | 0 |
-| McLaren Park | 233 | 26 | 11.16% | 207 | 150 | 40 | 17 | 0 |
+| McLaren Park | 233 | 34 | 14.59% | 199 | 143 | 39 | 17 | 0 |
 | Mission | 8,139 | 1 | 0.0123% | 8,138 | 67 | 15 | 8,056 | 0 |
 | Mission Bay | 420 | 0 | 0.00% | 420 | 7 | 0 | 413 | 0 |
 | Nob Hill | 1,792 | 60 | 3.35% | 1,732 | 18 | 3 | 1,711 | 0 |
@@ -39,7 +39,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Outer Richmond | 9,997 | 0 | 0.00% | 9,997 | 1,717 | 85 | 8,195 | 0 |
 | Outside neighborhood polygons | 1,459 | 0 | 0.00% | 1,459 | 7 | 4 | 1,448 | 0 |
 | Pacific Heights | 3,276 | 0 | 0.00% | 3,276 | 25 | 2 | 3,249 | 0 |
-| Portola | 4,364 | 31 | 0.71% | 4,333 | 42 | 5 | 4,286 | 0 |
+| Portola | 4,364 | 32 | 0.73% | 4,332 | 41 | 5 | 4,286 | 0 |
 | Potrero Hill | 3,433 | 1 | 0.0291% | 3,432 | 16 | 1 | 3,415 | 0 |
 | Presidio | 807 | 0 | 0.00% | 807 | 262 | 100 | 445 | 0 |
 | Presidio Heights | 2,219 | 0 | 0.00% | 2,219 | 42 | 1 | 2,176 | 0 |
@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,149 that also have [street comparisons](visual-audit.json). Follow-up checks cover 6,350 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,149 that also have [street comparisons](visual-audit.json). Follow-up checks cover 6,361 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 

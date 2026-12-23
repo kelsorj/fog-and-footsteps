@@ -334,6 +334,7 @@ import { CityRoofs, raisedRoof } from './cityRoofs'
 import { measuredHeight, measuredPlan, measuredRoof, recordProfile } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
 import { clayAtMason } from './clayAtMason'
+import { oxfordHome, oxfordPlan } from './oxfordHomes'
 import { clearStreetLot, roadsideCover } from './roadsideSites'
 import { junipero, juniperoCuts, juniperoPaving } from './junipero'
 import { holyName, holyNameCanopies } from './holyName'
@@ -833,6 +834,7 @@ function architecture(
           near && santiagoStairs(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         moragaCorner(batch, item, near) ??
         clayAtMason(batch, item, near) ??
+        oxfordHome(batch, item, near) ??
         roadsideCover(batch, item, near) ??
         junipero(batch, item, near, entry.owned,
           near && (id === '0001472' || id === '0012649')
@@ -1989,7 +1991,7 @@ export class CityWorld {
                 const plan = goldmanPlan(lot)
                 if (plan) return [plan]
               }
-              if (clearStreetLot(lot)) return []
+              if (clearStreetLot(lot)) return oxfordPlan(lot)
               if (key === '-35_8') {
                 const village = villagePlan(lot)
                 if (village) return [village]
