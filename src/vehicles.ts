@@ -68,11 +68,11 @@ const parking: [number, number, Model, number][] = [
   [1, -102, 'civic', 0x234455],
   [-1, -114, 'model3', 0x312e35],
   [1, -124, 'miata', 0x2b5548],
-  [1, -170, 'model3', 0x687079],
+  // Keep the signed lobby approach at x = -170 clear beside the California steps.
   [-1, -181, 'civic', 0xd0cac2],
-  [1, -193, 'civic', 0x2c3346],
+  // The two drives flank the Crocker planter. Park only in front of the planter.
+  [1, -203.4, 'civic', 0x2c3346],
   [-1, -204, 'miata', 0xd2d4dd],
-  [1, -215, 'model3', 0x801d22],
   [-1, -234, 'civic', 0x315369],
   [1, -253, 'cybertruck', 0xacb0b1],
   [-1, -268, 'model3', 0xedebe7],

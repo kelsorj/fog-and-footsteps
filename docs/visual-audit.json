@@ -399297,7 +399297,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-west",
-        "model": "7ccd80aa832e4bcfce0ce14dce518e47c6e1fd888cd9d84dcbac1e62e07a32d5",
+        "model": "61b32d20bf9aa14c6b716622613d9a8b3fdddd23433a8984cd207bff994bdf69",
         "note": "Matched the Pine storefront bands and arched entry, then checked the solid Mason return and its paired bays and iron escape. Tenant lettering and temporary posters are omitted.",
         "registration": {
           "source": "945e791484b8f0d34d37b0fd4510293ad7a0b668b2acd6027c4ff4b563479381",
@@ -399309,7 +399309,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "7ccd80aa832e4bcfce0ce14dce518e47c6e1fd888cd9d84dcbac1e62e07a32d5",
+          "render": "61b32d20bf9aa14c6b716622613d9a8b3fdddd23433a8984cd207bff994bdf69",
           "use": "Retail DAGid_77709_20261208. Street retail on Pine beneath upper windows at the southwest end of the row. No storefront doors facing up Mason.",
           "roof": "Two upper rows of bays on the green corner, a cornice above them and a measured low roof at 80.69 m.",
           "doors": "Separate street-level display fronts west of a pale arched entrance and a darker frontage east of it.",
@@ -399332,8 +399332,8 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "a17335cc334d8ddc8aa4eeeb054e7834df63d3b9a963f0ef456fb110535c4227",
-        "note": "Compared both sides and the frontal view again. The street now opens into a shaded first bay with a central planter. The parking interior stops after that bay and the parking and lamp positions are approximate.",
+        "model": "b5bee49019a457332ab3262ad19abce9863a30472dc5cbc95cca89537ecb9a50",
+        "note": "Compared both sides and the frontal view again. The street now opens into a shaded first bay with a central planter. The parking interior stops after that bay and the parking and lamp positions are approximate. Rechecked after moving parked cars off the two drives. Four lines of approach from z = 5 reach the first bay past z = 17.",
         "registration": {
           "source": "7fd7d1cd3111fbdb784e56f1d3dc6c4e06db3b37c96b4b379a8a83353abdf579",
           "x": -200.42,
@@ -399344,7 +399344,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "a17335cc334d8ddc8aa4eeeb054e7834df63d3b9a963f0ef456fb110535c4227",
+          "render": "b5bee49019a457332ab3262ad19abce9863a30472dc5cbc95cca89537ecb9a50",
           "use": "Garage DAGid_77721_20261208. Crocker Garage on California, identified by the name on the lintel and two drive openings.",
           "roof": "The roof is a low horizontal deck at 94.14 m with a slightly raised concrete lip above the slots. The upper edge stays below the neighboring apartment floors.",
           "doors": "Two wide open mouths under one continuous soffit. A shrub planter and two recessed posts separate the drives.",
@@ -399428,7 +399428,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "c95fd9ab5ce32f6dbc12604d942a92494fa6312eebffdefe7cea883a8cace975",
+        "model": "4bb08a9dc5b2dd4ea94ecf3b8c390f2c918a2b05d676bb8ac76f83ea6937a2b6",
         "note": "Checked the canopy against two different passes. Its position is approximate, the gold crest is simplified and the drive recess is closed. Retained the existing Mason photo panel.",
         "registration": {
           "source": "b80b241ab5afd76027286c7a45aaa270026e8c63e90f128b288dee49cf697db5",
@@ -399440,7 +399440,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "c95fd9ab5ce32f6dbc12604d942a92494fa6312eebffdefe7cea883a8cace975",
+          "render": "4bb08a9dc5b2dd4ea94ecf3b8c390f2c918a2b05d676bb8ac76f83ea6937a2b6",
           "use": "Residential DAGid_77233_20261208. Residential entrance identified by the lettering on the black awning at 1100 Sacramento.",
           "roof": "Many rows above the broad second-floor cornice, a flat main roof near 124 m and a raised inset top near 127.7 m from the laser survey.",
           "doors": "Arched single entrance under a shallow black and gold canopy, lights to each side and a separate vehicle opening at the far west end.",
@@ -399463,7 +399463,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "141ed938fa269d354221f61f9d2414d881ce92fab1bf19efe049fac4ea010d1c",
+        "model": "4b40ddd9083a54d65918c33d274ec582def8abe65a27fdbf78a952b4514d37c7",
         "note": "Rechecked the three entrances from the 2022 camera and the stepped top against laser returns. The upper railings and awning trim are simplified.",
         "registration": {
           "source": "253fa4a55622968b9d2dcc12e4ca5ec3beccb92f58534e729b5b88c0280528a8",
@@ -399475,7 +399475,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "141ed938fa269d354221f61f9d2414d881ce92fab1bf19efe049fac4ea010d1c",
+          "render": "4b40ddd9083a54d65918c33d274ec582def8abe65a27fdbf78a952b4514d37c7",
           "use": "Residential DAGid_77255_20261208. Residential frontage numbered 1130 between the white bows and the pale pink entrance on Sacramento.",
           "roof": "Two projecting stacks over the entry floor and a short window row. The 108.1 m roof has a set-back upper volume reaching 110.9 m.",
           "doors": "Three black doors. The wider center entrance has a dark curved hood marked 1130 and a narrow service door to either side.",
@@ -399497,9 +399497,9 @@
       "note": "The Mason return lacked the dark stepped base, light coursing and upper rounded projections.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "nob-hill-fronts",
-        "model": "b15227bbb59a2fb4cf68953f73ffe1ce9774c513f7f73065d200a16fa749245d",
-        "note": "Rebuilt the sloping planter edge, coursed window band and pale upper bows. The sidewalk is open from z = 12 to 30.37. The adjoining California entrance photo appears displaced and needs a separate check.",
+        "revision": "california-fronts",
+        "model": "ec48396a1902e25d532553e8c0553ad401496f5bfac70f0c4c0ec61814b25086",
+        "note": "Kept the Mason return and checked it again. The front photo had spilled over the neighboring house. Rebuilt the California entrance and compared it separately against the August 2021 frontal and oblique views. See the California comparisons in the block audit. The canopy metalwork, molding and upper floors are simplified.",
         "registration": {
           "source": "2dd0404702adf89d16fccb5fb06cc4ed5db2f0282c49ee103b08b2b9f1b30923",
           "x": -150.54,
@@ -399507,6 +399507,15 @@
           "yaw": 3.14159,
           "recordedX": -150.54,
           "recordedZ": 22.2
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ec48396a1902e25d532553e8c0553ad401496f5bfac70f0c4c0ec61814b25086",
+          "use": "Mixed retail DAGid_157628_20261208. The visible California frontage has a residential lobby and garage, with no visible shop signs. The Mason side follows the hill.",
+          "roof": "Tall flat roof above paired projecting bays. The game keeps the 115.99 m main parapet, close to the upper 2023 returns around 117 m. Rooftop equipment is simplified.",
+          "doors": "Dark paired entrance at the center of the broad facade, under a curved, paneled canopy and between columns. A separate broad garage door is at the Mason end.",
+          "windows": "Rose upper bays, pale ground floor with narrow horizontal courses, divided windows and light balusters above the entrance.",
+          "access": "Walked both ways from the townhouse to Mason after clearing the car across the steps. Climbed five treads to the doors at z = 10.31 m. Checked the sloping sidewalk on Mason separately."
         }
       }
     },
@@ -399858,6 +399867,41 @@
           "doors": "The covered uphill stair reaches a pair of dark doors. A separate tan garage door faces Taylor on the low side.",
           "windows": "Warm horizontal boards, white projecting sills and angled bay windows. Tall barred windows sit above a lower single opening beside the garage.",
           "access": "Climbed the porch to x -282.37. The separate garage approach stopped at x -284.24. Walked the sidewalk in both directions."
+        }
+      }
+    },
+    {
+      "id": "0137942",
+      "segment": "9605000",
+      "angle": 4,
+      "baseline": "c773f31f77ada99bbbab4124b77f5ad699c4628d",
+      "source": "fd883c5b5e586c07c8195ba443029c9e6f74d302829dc25d2b13bde3cfeb03de",
+      "date": "2022-06-08",
+      "photo": "95a8e3ddfcee5b7b5910252e78cdb47123f9f52f3a8f45efa4d54c794dd9fc9f",
+      "model": "592639190abbeaa368bf2f62a989fb948d8b7ff997cabd6417083de66c996a4c",
+      "yaw": 1.91,
+      "note": "The neighboring canopy, hedge and window were stretched onto the separate ochre house beside the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "california-fronts",
+        "model": "70fd49932b8945c4cd13012debb4bc9fb7308cb4e0467672910a0b821efab486",
+        "note": "Compared the doorway in two June 2022 street views with the balustrade and cream trim seen above a passing vehicle in November 2026. The upper setback follows the 2023 roof returns. Upper ornament and joinery are simplified.",
+        "registration": {
+          "source": "fd883c5b5e586c07c8195ba443029c9e6f74d302829dc25d2b13bde3cfeb03de",
+          "x": -181.12,
+          "z": 1.3,
+          "yaw": 1.91,
+          "recordedX": -181.12,
+          "recordedZ": 1.3
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "70fd49932b8945c4cd13012debb4bc9fb7308cb4e0467672910a0b821efab486",
+          "use": "Residential DAGid_77719_20261208. The narrow, independent house immediately east of Crocker Garage has a single street entrance.",
+          "roof": "Two levels face California below a short balustrade. The front roof is at 96.93 m with a separate higher volume at 100.48 m behind it.",
+          "doors": "Three shallow treads lead to a dark paired door under a tall round arch between two white-trimmed openings.",
+          "windows": "Ochre panels, pale surrounds, two narrow upper windows flanking a wider divided light and a small black rail.",
+          "access": "Walked the sidewalk in both directions, then climbed the three steps at x = -185 and stopped at the door at z = 11.25 m."
         }
       }
     }

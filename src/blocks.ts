@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750119021003',
+    image: 'california',
+    title: 'California townhouse',
+    note: 'The narrow ochre house now has its own arch, three steps, upper rail and a lower front roof. The canopy belongs next door.',
+    id: '0137942',
+    shot: '647487567028560',
+  },
+  {
+    code: '060750119021003',
+    image: 'californialobby',
+    title: 'California lobby',
+    note: 'The lobby has five steps beneath a curved canopy. A permanently parked car had blocked the sidewalk beside the steps.',
+    id: '0006767',
+    shot: '1729841827403537',
+  },
+  {
+    code: '060750119021003',
     image: 'pinetaylor',
     title: 'Pine at Taylor',
     note: 'The market has its awning again. Next door, a high iron gate and smaller barred entrance replace two plain doors.',

@@ -1,3 +1,4 @@
+import { californiaFront, californiaRoof } from './californiaFronts'
 import { taylorFronts } from './taylorFronts'
 import { pineRow } from './pineRow'
 import { hillFront, hillBuilding } from './nobHillFronts'
@@ -115,7 +116,7 @@ export function architecture(
       cathedral(b, physics)
       continue
     }
-    const top = fair ? 125 : item.top
+    const top = fair ? 125 : (physics && californiaRoof(item)) ?? item.top
     const club = id === '0004352'
     const brick = !fair && (club || r() < 0.34)
     const color = fair
@@ -134,7 +135,7 @@ export function architecture(
       if (w.len < 0.015) continue
       const h = top - base + 4
       if (physics) {
-        if (projected(w, item, a, facades) || hillFront(w, item, a, physics)) continue
+        if (californiaFront(w, item, a, physics) || projected(w, item, a, facades) || hillFront(w, item, a, physics)) continue
         const scale = brick ? 3.3 : 6
         w.face(
           brick ? 'brick' : 'stucco',

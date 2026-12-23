@@ -41,6 +41,13 @@ For each linked node, record the result of the visual corner and crossing review
 | [Cushman sidewalk](http://127.0.0.1:5175/blocks.html#060750112002002) | 1,100 | 0 | Same building. West perimeter still open |
 | [Pine from Taylor to Vine](http://127.0.0.1:5175/blocks.html#060750119021003) | 1,107 | 7 | 16 of 23 buildings on this block passed. Other frontages and intersections remain open. |
 | Taylor uphill of Pine | 1,109 | 2 | 18 of 23 buildings passed. California and the gated lane remain open. |
+| California near Mason | 1,111 | 2 | 20 of 23 buildings passed. Rechecking the garage adds no new credit. |
+
+## California Street
+
+The [townhouse before](../public/audit/changes/california-before.png) and [after](../public/audit/changes/california-after.png) show the corrected boundary with the larger apartment house. Compare the [original projection](../public/audit/changes/californialobby-before.png) with the [rebuilt lobby](../public/audit/changes/californialobby-after.png) and the [frontal street view](https://www.mapillary.com/app/?pKey=1729841827403537). The registered comparison for building 0006767 still looks at its Mason side. The California entrance is an additional view of that building.
+
+The walk test passed both entrances for 31 m in either direction, then climbed three steps to the townhouse and five to the lobby. Two of four routes from the road into Crocker Garage were blocked by parked cars. All four now reach the first bay. These are checks of the public approaches. The private interiors and roof equipment are outside the views.
 
 ## Pine Street
 

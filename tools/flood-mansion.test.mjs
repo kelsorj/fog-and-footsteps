@@ -249,3 +249,29 @@ test('Taylor follows the hill and keeps the stair clear below the upper bays', a
   assert.ok(!batch.surfaces.has('label'))
   for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
 })
+
+test('California keeps the townhouse and lobby separate and leaves a walkable strip outside both stairs', async (t) => {
+  const { architecture, measuredRoof, Batch, ground } = await district(t)
+  const lots = JSON.parse(readFileSync('public/city/block-1-1.json')).buildings
+  const pair = ['0137942', '0006767'].map((id) => lots.find((lot) => lot.id === id))
+  const source = structuredClone(pair)
+  const batch = new Batch(ground, { leaves: {} })
+  const boxes = []
+  const physics = { wall() {}, box: (...args) => boxes.push(args) }
+  architecture(batch, pair, physics)
+  assert.deepEqual(pair, source)
+  assert.equal(measuredRoof(pair[0], -185, 12.5), 96.93)
+  assert.equal(measuredRoof(pair[0], -185, 22), 100.48)
+  for (const [center, count] of [[-184.98, 3], [-169.635, 5]]) {
+    const steps = boxes.filter(([x]) => Math.abs(x - center) < 0.024)
+    assert.equal(steps.length, count)
+    assert.ok(steps.every(([,y,z,,,depth], i) =>
+      z - depth/2 > 9.15 && (i === 0 || y < steps[i-1][1] && z < steps[i-1][2])))
+  }
+  assert.ok(!batch.surfaces.has('label'))
+  for (const s of batch.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite))
+  const changed = structuredClone(pair[0])
+  changed.p[1][0] -= 2
+  architecture(new Batch(ground, {}), [changed], physics)
+  assert.equal(measuredRoof(changed, -185, 12.5), changed.top)
+})
