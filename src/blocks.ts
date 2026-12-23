@@ -18,6 +18,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750259001011',
+    image: 'baconfence',
+    title: 'Bacon fence',
+    note: 'A tall wooden fence and lattice screen the rear lot. The view points toward the house beyond it. The roof check is separate.',
+    id: '0174491',
+    shot: '832083354382047',
+  },
+  {
     code: '060750112004000',
     image: 'sprouleinfill',
     title: 'Missing Sproule corner',

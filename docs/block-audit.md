@@ -66,6 +66,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Oxford, Bacon, Cambridge and Wayland | 1,180 | 5 | Approached 29 entrances and 29 garages, including 13 raised landings. Returned at least 5.15 m from each one. |
 | Clay from Wetmore to Powell | 1,190 | 5 | Walked along Clay in both directions, reached the three recessed landings and tested the garages and shop doors. |
 | Clay storefront and Sproule infill | 1,191 | 4 | Walked Clay and Sproule in both directions, entered the studio recess, climbed the Mason stair and checked the Sproule garage approaches. |
+| Bacon Street rear lots | 1,191 | 1 | Checked five rear roofs and the Bacon Street fence against the visible boundary. |
+
+## Bacon Street rear lots
+
+Five rear structures on the [Oxford and Cambridge block](http://127.0.0.1:5175/blocks.html#060750259001011) now use the measured 2023 roof heights. At 0174679 a nine-metre default tower became a low roof after checking 47 returns. The Bacon view shows a wooden fence with lattice at 0174491. Four sites have no clear line of sight and the fifth sits behind the fence. All five stay open.
+
+Bacon fence ([before](../public/audit/changes/baconfence-before.png), [after](../public/audit/changes/baconfence-after.png))
 
 ## Clay storefront and Sproule infill
 

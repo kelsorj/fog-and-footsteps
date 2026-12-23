@@ -337,6 +337,7 @@ import { clayAtTaylor } from './clayAtTaylor'
 import { clayEast, clayEastSite } from './clayEast'
 import { clayAtMason, addSprouleCorner, clayPhoto } from './clayAtMason'
 import { oxfordNorth } from './oxfordNorth'
+import { oxfordRear } from './oxfordRear'
 import { powellUpperWorld } from './powellUpper'
 import { oxfordHome, oxfordPlan } from './oxfordHomes'
 import { clearStreetLot, roadsideCover } from './roadsideSites'
@@ -840,6 +841,7 @@ function architecture(
         clayAtTaylor(batch, item, near, entry.owned) ??
         clayEast(batch, item, near, entry.owned, near && clayEastSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         clayAtMason(batch, item, near, entry.owned) ??
+        oxfordRear(batch, item, near) ??
         oxfordNorth(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         powellUpperWorld(batch, item, near, near && (id === '0097544' || id === '0036221') ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordHome(batch, item, near) ??
