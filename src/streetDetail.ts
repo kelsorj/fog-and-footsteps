@@ -1,3 +1,4 @@
+import crosswalkInsets from './crosswalkInsets.json' with { type: 'json' }
 import surveyed from './carriageways.json' with { type: 'json' }
 import curbFits from './curbFits.json' with { type: 'json' }
 import blockWidths from './blockWidths.json' with { type: 'json' }
@@ -53,6 +54,9 @@ export function dividedPavement([name, width, path]: Street) {
 type Walkway = [string, number, Point[], 'steps' | 'footway' | 'pedestrian' | 'cycleway' | 'path']
 type Mark = [number, number, number, number, number]
 type CrossingFit = [Mark, Mark, [number, number] | null]
+const paintInsets = new Map(
+  (crosswalkInsets as [Mark, [number, number]][]).map(([mark, trims]) => [mark.join(), trims]),
+)
 const crossingFits = new Map((junctionCrossings as CrossingFit[]).map((fit) => [fit[0].join(), fit]))
 
 // Distance along an approach to the outer edge of its crossing. Do not
@@ -222,7 +226,7 @@ export class StreetDetail {
     for (const [index, original] of data.marks.entries()) {
       const fit = crossingFits.get(original.join())
       const m = fit ? fit[1] : original
-      const inset = fit ? fit[2] : data.trims?.[index]
+      const inset = paintInsets.get(m.join()) ?? (fit ? fit[2] : data.trims?.[index])
       this.marks.push(m)
       let paint = m
       if (inset) {
@@ -426,11 +430,22 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
     g.save()
     g.translate(x, z)
     g.rotate(Math.atan2(v - z, u - x))
+    const wear = Math.abs(Math.round(x * 37 + z * 17))
+    g.globalAlpha = 0.82 + (wear % 13) * 0.011
     if (parallel) {
       for (const y of [-1.5, 1.3]) g.fillRect(0.14, y, length - 0.28, 0.2)
     } else {
       const count = Math.max(2, Math.round(length / 1.05))
-      for (let i = 0; i < count; i++) g.fillRect(((i + 0.5) * length) / count - 0.23, -1.49, 0.46, 2.98)
+      for (let i = 0; i < count; i++) {
+        const faded = (wear + i * 7) % 11
+        g.globalAlpha = 0.79 + faded * 0.018
+        const start = ((i + 0.5) * length) / count - 0.23
+        if (faded < 3) {
+          const crack = ((wear + i * 19) % 23) / 10 - 1.2
+          g.fillRect(start, -1.49, 0.46, crack + 1.49)
+          g.fillRect(start, crack + 0.095, 0.46, 1.395 - crack)
+        } else g.fillRect(start, -1.49, 0.46, 2.98)
+      }
     }
     g.restore()
   }

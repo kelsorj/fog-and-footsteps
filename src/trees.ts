@@ -3,6 +3,8 @@ import { Batch, choose, random, type Point, type V } from './geometry'
 import type { Walker } from './physics'
 import { shadow } from './streets'
 
+export const breeze = { value: new T.Vector3() }
+
 export function branch() {
   const c = document.createElement('canvas')
   c.width = c.height = 256
@@ -26,7 +28,25 @@ export function branch() {
   }
   const map = new T.CanvasTexture(c)
   map.colorSpace = T.SRGBColorSpace
-  return new T.MeshLambertMaterial({ map, alphaTest: 0.48, vertexColors: true, side: T.DoubleSide })
+  const mat = new T.MeshLambertMaterial({ map, alphaTest: 0.48, vertexColors: true, side: T.DoubleSide })
+  mat.onBeforeCompile = (shader) => {
+    shader.uniforms.breeze = breeze
+    shader.vertexShader =
+      'uniform vec3 breeze;\n' +
+      shader.vertexShader.replace(
+        '#include <begin_vertex>',
+        `#include <begin_vertex>
+       vec3 branchPoint = (modelMatrix*vec4(position,1.)).xyz;
+       float flutter = 1.-smoothstep(55.,190.,distance(branchPoint,cameraPosition));
+       if (flutter>0.) {
+         float phase = dot(branchPoint, vec3(.31,.46,.17));
+         float bend = .58*sin(phase+1.48*breeze.z) + .22*sin(phase*1.85+3.41*breeze.z);
+         transformed.xz += breeze.xy*flutter*(.004+.012*bend);
+         vColor.rgb *= 1.+.066*flutter*sin(phase);
+       }`,
+      )
+  }
+  return mat
 }
 export function groves(b: Batch, world: Walker, trees: V[]) {
   if (!b.materials.leaves) b.materials.leaves = branch()

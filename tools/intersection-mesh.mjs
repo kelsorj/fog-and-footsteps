@@ -8,7 +8,7 @@ import { cornerTiles } from '../src/curbOpenings.ts'
 const read = (name) => JSON.parse(readFileSync('public/world/' + name + '.json'))
 const streets = new StreetDetail(read('street-detail'), {})
 if (process.argv[2]) writeFileSync(process.argv[2], JSON.stringify(streets.marks))
-const data = readFileSync('public/world/corner-curbs.bin')
+const data = readFileSync(process.argv[3] || 'public/world/corner-curbs.bin')
 const corners = cornerTiles(new Uint32Array(data.buffer, data.byteOffset, data.length / 4))
 for (const key of read('index').tiles) {
   const [x, z] = key.split('_').map((n) => 250 * n)

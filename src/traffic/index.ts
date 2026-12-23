@@ -30,7 +30,10 @@ export class Traffic {
       this.mode = this.map.simulation
       this.last = now
       this.samples = this.net.sample(now, !!this.mode)
-      const has511 = this.samples.some((v) => v.source === 'Position')
+      const has511 =
+        this.samples.some((v) => v.source === 'Position') ||
+        !!this.map.city.data.disruptions?.length ||
+        (!this.map.simulation && !!this.map.city.data.ferries?.length)
       const hasRoads = !this.map.simulation && !!this.map.city.data.roads?.length
       const hasAir = this.samples.some((v) => v.kind === 'air')
       document.getElementById('feed-credit')!.hidden = !has511 && !hasRoads && !hasAir

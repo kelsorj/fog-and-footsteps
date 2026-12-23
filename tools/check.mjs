@@ -100,12 +100,33 @@ try {
   // Reproducible route checks use published service, even if live feeds
   // are temporarily down or a 511 token is configured on this machine.
   await page.route('**/api/traffic/*', (route) => route.fulfill({ json: { status: 'unavailable' } }))
+  await page.route('**/api/traffic/ferries', (route) => {
+    const timestamp = Math.floor(Date.now() / 1000)
+    const ferry = {
+      id: 'SB:Test',
+      agency: 'SB',
+      route: 'OA',
+      at: timestamp,
+      point: [-122.386, 37.797],
+      heading: 17,
+      speed: 1,
+    }
+    return route.fulfill({ json: { timestamp, status: 'ok', items: [ferry] } })
+  })
   await page.route('**/api/city/*', (route) => {
     const timestamp = Math.floor(Date.now() / 1000)
     const key = route.request().url().split('/').at(-1)
     const items = {
       speeds: [{ route: '1', dir: 'N', point: [-122.469662, 37.791909], mph: 18 }],
       tide: [{ level: 0.77, trend: 'Rising' }],
+      wind: [{ direction: 315, speed: 6, gust: 9 }],
+      temperature: [{ degrees: 12 }],
+      waves: [{ meters: 2.1, period: 10 }],
+      quality: [{ aqi: 34, pm: 7.2 }],
+      disruptions: [{ title: 'Detour', routes: ['SF 14'], detail: 'Test reroute' }],
+      garages: [{ id: '14', name: 'Test garage', capacity: 255, address: 'Sample street' }],
+      vacancies: [{ id: '14', free: 6, at: timestamp }],
+      quakes: [{ mag: 2.4, place: 'Bay Area', at: timestamp - 500, point: [-122.4, 37.8] }],
       alerts: [{ name: 'Test advisory', headline: 'Weather test', expires: timestamp + 600 }],
       stations: [
         {
@@ -202,6 +223,13 @@ try {
   }, [name, state])
   await layerState('Road traffic', false)
   await layerState('Bike lanes', false)
+  const fleetVisible = (expected) =>
+    page.waitForFunction((on) => demo.city.getObjectByName('511 Bay ferries').visible === on, expected)
+  await fleetVisible(true)
+  await page.click('#live-ferries')
+  await fleetVisible(false)
+  await page.click('#live-ferries')
+  await fleetVisible(true)
   await page.click('#traffic-3d')
   await layerState('Road traffic', true)
   await page.click('#bike-lanes')
@@ -227,7 +255,12 @@ try {
       document.querySelector('#warnings').textContent.includes('Test advisory'),
   )
   assert.match(await page.locator('#water-level').textContent(), /Rising/)
+  assert.match(await page.locator('#readings').textContent(), /US AQI 34/)
+  assert.match(await page.locator('#parking').textContent(), /6 open/)
+  assert.match(await page.locator('#service').textContent(), /Muni 14/)
+  assert.match(await page.locator('#seismic').textContent(), /M2.4/)
   await page.fill('#set-time', '12:30')
+  await fleetVisible(false)
   await page.selectOption('#weather', 'rain')
   await page.waitForFunction(
     () => demo.conditions.wet && !demo.conditions.dark && demo.cars.counts.moving > 0,

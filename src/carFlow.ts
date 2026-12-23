@@ -295,7 +295,35 @@ export class CarFlow {
   get drivers() {
     return this.queue as readonly Driver[]
   }
+  // Partial permits still need a surveyed segment and a line running
+  // along it. Never infer a closure from a nearby point or crossing road.
+  private permitSpan(road: Road, points: Point[]) {
+    const positions = []
+    for (const [x, z] of points) {
+      let along = 0,
+        gap = Infinity
+      for (let i = 1; i < road.path.length; i++) {
+        const [a, b] = road.path[i - 1],
+          [u, v] = road.path[i]
+        const dx = u - a,
+          dz = v - b
+        const t = Math.max(0, Math.min(1, ((x - a) * dx + (z - b) * dz) / (dx * dx + dz * dz || 1)))
+        const distance = Math.hypot(a + t * dx - x, b + t * dz - z)
+        if (distance < gap) {
+          gap = distance
+          along = road.distances[i - 1] + t * (road.distances[i] - road.distances[i - 1])
+        }
+      }
+      if (gap > 4) return
+      positions.push(along)
+    }
+    const start = Math.min(positions[0], positions.at(-1)!)
+    const end = Math.max(positions[0], positions.at(-1)!)
+    if (end - start >= 18) return { start, end }
+  }
+  readonly workSites: Location[] = []
   applyEvents(events: RoadEvent[]) {
+    this.workSites.length = 0
     const dist = (a: Point, b: Point) => Math.hypot(a[0] - b[0], a[1] - b[1])
     for (const r of this.affected) r.factor = 1
     this.affected.clear()
@@ -306,7 +334,15 @@ export class CarFlow {
         b = r.path.at(-1)!,
         u = e.points[0],
         v = e.points.at(-1)!
-      if (Math.min(Math.max(dist(a, u), dist(b, v)), Math.max(dist(b, u), dist(a, v))) > 15) continue
+      const whole = Math.min(Math.max(dist(a, u), dist(b, v)), Math.max(dist(b, u), dist(a, v))) <= 15
+      const span = whole ? { start: 0, end: r.length } : this.permitSpan(r, e.points)
+      if (!span) continue
+      if (e.kind === 'Roadwork' || e.kind === 'Lane closure') {
+        const start = Math.max(14, span.start),
+          end = Math.min(r.length - 14, span.end)
+        for (let d = start; d <= end; d += 6)
+          this.workSites.push(sample(r, d, Math.max(0, r.width * 0.5 - 0.32)))
+      }
       r.factor = Math.min(r.factor, e.kind === 'Road closed' ? 0 : 0.55)
       this.affected.add(r)
     }

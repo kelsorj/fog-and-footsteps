@@ -27,7 +27,25 @@ export type RoadEvent = {
 type Warning = { name: string; headline: string; onset?: number; ends?: number; expires: number }
 type Tide = { level: number; trend: string }
 export type FreewaySpeed = { route: string; dir: string; point: Point; mph: number }
+export type Ferry = {
+  id: string
+  agency: string
+  route: string
+  point: Point
+  heading?: number
+  speed?: number
+  at: number
+}
 type Items = {
+  wind: { speed: number; direction: number; gust?: number }
+  waves: { meters: number; period?: number }
+  temperature: { degrees: number }
+  quality: { aqi: number; pm?: number }
+  quakes: { mag: number; place: string; at: number; point: Point }
+  ferries: Ferry
+  disruptions: { title: string; detail: string; routes: string[]; end?: number }
+  garages: { id: string; name: string; capacity: number; address: string; asOf?: string }
+  vacancies: { id: string; name: string; free: number; at: number }
   speeds: FreewaySpeed
   stations: Station
   closures: RoadEvent
@@ -43,6 +61,15 @@ type Project = (lat: number, lon: number) => Point
 // Poll cadence and maximum age, in seconds. Use wall time even when the user
 // moves the simulation clock. Never carry a closure or a full rack into replay.
 const limits = {
+  wind: [300, 1800],
+  temperature: [300, 1800],
+  waves: [600, 10800],
+  quality: [1800, 7200],
+  quakes: [300, 900],
+  ferries: [70, 180],
+  disruptions: [300, 900],
+  garages: [21600, 86400],
+  vacancies: [300, 900],
   speeds: [300, 1800],
   stations: [60, 300],
   closures: [300, 1800],
@@ -80,7 +107,33 @@ export function snapshot(feeds: Reports, now: number, project: Project) {
     })
   }
   const roads = incidents || closures ? [...index.values()] : undefined
+  const one = <K extends 'wind' | 'temperature' | 'quality' | 'waves'>(key: K) => {
+    const feed = usable(feeds, key, now)
+    if (feed?.items[0]) return { ...feed.items[0], at: feed.timestamp }
+  }
+  const ferries = usable(feeds, 'ferries', now)
+  const disruptions = usable(feeds, 'disruptions', now)
+  const quakes = usable(feeds, 'quakes', now)
+  const garages = usable(feeds, 'garages', now)
+  const vacancies = usable(feeds, 'vacancies', now)?.items.filter((g) => g.at > now - 900 && g.at <= now + 90)
+  const stock = new Map(vacancies?.map((g) => [g.id, g]))
   return {
+    wind: one('wind'),
+    waves: one('waves'),
+    temperature: one('temperature'),
+    quality: one('quality'),
+    quakes: quakes?.items
+      .filter((q) => q.at > now - 86400 && q.at <= now)
+      .map((q) => ({ ...q, point: pos(q.point) })),
+    quakeAt: quakes?.timestamp,
+    disruptions: disruptions?.items.filter((a) => !a.end || a.end > now),
+    disruptionAt: disruptions?.timestamp,
+    garages: garages?.items.map((g) => ({ ...g, stock: stock.get(g.id) })),
+    vacancies: vacancies?.filter((v) => !garages?.items.some((g) => g.id === v.id)),
+    ferries: ferries?.items
+      .filter((f) => f.at > now - 180 && f.at <= now + 30)
+      .map((f) => ({ ...f, id: 'ferry:' + f.id, point: pos(f.point) })),
+    ferryAt: ferries?.timestamp,
     speeds: speeds?.items.map((s) => ({ ...s, point: pos(s.point) })),
     speedAt: speeds?.timestamp,
     bikes,
@@ -106,7 +159,7 @@ export class CityFeeds {
   }
   private async poll(name: Feed) {
     try {
-      const response = await fetch('./api/city/' + name, {
+      const response = await fetch((name === 'ferries' ? './api/traffic/' : './api/city/') + name, {
         cache: 'no-store',
         signal: AbortSignal.timeout(9000),
       })

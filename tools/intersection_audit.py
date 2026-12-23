@@ -6,6 +6,8 @@ import subprocess
 from collections import Counter
 from pathlib import Path
 
+from crossing_insets import bake
+
 import numpy as np
 import shapely as sh
 from scipy.spatial import cKDTree
@@ -103,6 +105,7 @@ def audit(points, city, model, path, *, reported, marks):
     mt = cKDTree(model.mean(axis=1))
     summary = Counter()
     stripes = crossing_counts(points, marks)
+    insets = bake(points, marks, city, ct, model, mt)
     with path.open("w", newline="") as f:
         out = csv.writer(f, lineterminator="\n")
         out.writerow(
@@ -118,6 +121,7 @@ def audit(points, city, model, path, *, reported, marks):
                 "game_near_survey_pct",
                 "sfmta_continental",
                 "nearby_game_stripe_bands",
+                "curb_fitted_crosswalks",
             ]
         )
         for key, (point, names) in sorted(points.items()):
@@ -132,10 +136,95 @@ def audit(points, city, model, path, *, reported, marks):
                     *values,
                     "yes" if key in reported else "unknown",
                     stripes[key],
+                    insets[key],
                 ]
             )
             summary["multi" if len(names) > 1 else "single", values[0]] += 1
     print(len(points), "city nodes", dict(sorted(summary.items())))
+
+
+def walking_mesh(name, corners):
+    import corner_curbs
+
+    config = CACHE / (name + ".corners")
+    config.write_bytes(corner_curbs.encode(corners))
+    mesh = CACHE / (name + ".bin")
+    with mesh.open("wb") as output:
+        subprocess.run(
+            [
+                "node",
+                "--experimental-strip-types",
+                "tools/intersection-mesh.mjs",
+                str(CACHE / "marks.json"),
+                str(config),
+            ],
+            stdout=output,
+            check=True,
+        )
+    return np.memmap(mesh, mode="r", dtype="f4").reshape(-1, 2, 2)
+
+
+def safe_change(base, candidate):
+    # Preserve both curb-length scores and every passing classification.
+    if base[0] not in ("discrepancy", "within-tolerance") or candidate[0] not in (
+        "discrepancy",
+        "within-tolerance",
+    ):
+        return False
+    return (base[0] != "within-tolerance" or candidate[0] == base[0]) and all(
+        new >= old for old, new in zip(base[3:], candidate[3:])
+    )
+
+
+def calibrate(points, city, corners):
+    # The earlier 4.8 m smooth-min cap truncates broad measured returns.
+    # Test a wider blend in the actual walking mesh before accepting it.
+    cap = 4.8 / (4 - 2 * np.sqrt(2))
+    baseline = [(p, min(r, cap)) for p, r in corners]
+    changed = [i for i, (_, r) in enumerate(corners) if r > cap]
+    if not changed:
+        return corners
+    tree = cKDTree([corners[i][0] for i in changed])
+    before = walking_mesh("narrow", baseline)
+    after = walking_mesh("broad", corners)
+    ct = cKDTree(city.mean(axis=1))
+    bt = cKDTree(before.mean(axis=1))
+    at = cKDTree(after.mean(axis=1))
+    blocked = set()
+    groups = []
+    improved = set()
+    for point, _ in points.values():
+        # Include the comparison halo, six metre kernel, and grid diagonal.
+        near = set(tree.query_ball_point(point, RADIUS + 10))
+        if not near:
+            continue
+        groups.append(near)
+        radius = RADIUS + LIMIT + 1
+        survey = city[ct.query_ball_point(point, radius)]
+        old = score(survey, before[bt.query_ball_point(point, radius)], point)
+        new = score(survey, after[at.query_ball_point(point, radius)], point)
+        if old == new:
+            continue
+        if not safe_change(old, new):
+            blocked.update(near)
+        elif old[3:] != new[3:] or old[0] != new[0]:
+            improved.update(near)
+    # A sampled junction can include neighbours' corners. Treat overlapping
+    # neighbourhoods as a unit so no new combination goes untested.
+    while True:
+        size = len(blocked) + len(improved)
+        for group in groups:
+            if group & blocked:
+                blocked.update(group)
+            if group & improved:
+                improved.update(group)
+        if size == len(blocked) + len(improved):
+            break
+    keep = improved - blocked
+    for i in keep:
+        baseline[changed[i]] = corners[changed[i]]
+    print(len(keep), "broader returns retained out of", len(changed), "candidates")
+    return baseline
 
 
 def main():
@@ -152,28 +241,21 @@ def main():
         raise ValueError("Incomplete street node inventory")
     points = inventory(rows, local)
     lines = survey_lines()
-    corner_curbs.bake([g for g, layer in lines if layer == "CURBS"], points)
+    corners = corner_curbs.surveyed(
+        [g for g, layer in lines if layer == "CURBS"], points
+    )
     data = CACHE / "continental.json"
     download(data, CONTINENTAL + "?%24limit=20000")
     records = json.loads(data.read_bytes())
     if not 0 < len(records) < 20000:
         raise ValueError("Incomplete continental crossing inventory")
     reported = {row["cnn"] for row in records if row.get("continental") == "YES"}
-    mesh = CACHE / "game.bin"
     stripes = CACHE / "marks.json"
-    with mesh.open("wb") as output:
-        subprocess.run(
-            [
-                "node",
-                "--experimental-strip-types",
-                "tools/intersection-mesh.mjs",
-                str(stripes),
-            ],
-            stdout=output,
-            check=True,
-        )
     city = edges([g for g, _ in lines])
-    model = np.memmap(mesh, mode="r", dtype="f4").reshape(-1, 2, 2)
+    selected = calibrate(points, city, corners)
+    model = walking_mesh("game", selected)
+    corner_curbs.OUTPUT.write_bytes(corner_curbs.encode(selected))
+    print(len(selected), "surveyed curb returns")
     audit(
         points,
         city,

@@ -378,6 +378,49 @@ function condenser() {
   return new T.MeshLambertMaterial({ map: texture(c) })
 }
 
+// Add stains and hairline cracks once, before upload. The shared tile
+// keeps the original dimensions, normal map, and number of texture samples.
+function patina(map: T.Texture, road: boolean) {
+  const source = map.image as HTMLImageElement
+  const n = source.width
+  const ctx = canvas(n),
+    r = random(road ? 113 : 787)
+  ctx.drawImage(source, 0, 0)
+  for (let i = 0; i < 42; i++) {
+    const x = r() * n,
+      y = r() * n
+    ctx.save()
+    ctx.translate(x, y)
+    ctx.scale(1, road ? 0.5 + r() : 2 + r() * 2)
+    const radius = 12 + r() * 68
+    const shade = ctx.createRadialGradient(0, 0, 0, 0, 0, radius)
+    shade.addColorStop(0, road ? '#201d1980' : '#59443531')
+    shade.addColorStop(1, '#382d2100')
+    ctx.fillStyle = shade
+    ctx.fillRect(-radius, -radius, radius * 2, radius * 2)
+    ctx.restore()
+  }
+  if (road)
+    for (let i = 0; i < 5; i++) {
+      let x = 100 + r() * (n - 200),
+        y = 120 + r() * (n - 320)
+      ctx.beginPath()
+      ctx.moveTo(x, y)
+      for (let j = 0; j < 22; j++) {
+        x += r() * 26 - 13
+        y += r() * 14
+        ctx.lineTo(x, y)
+        if (j % 7 === 4) {
+          ctx.lineTo(x - 9, y + 9)
+          ctx.lineTo(x - 26, y + 11)
+          ctx.moveTo(x, y)
+        }
+      }
+    }
+  map.image = ctx.canvas
+  map.needsUpdate = true
+}
+
 export async function materials(scene: T.Scene) {
   const loader = new T.TextureLoader()
   const base = './materials/'
@@ -387,6 +430,8 @@ export async function materials(scene: T.Scene) {
         loader.loadAsync(base + name + '_' + s + '_1k.jpg'),
       ),
     )
+    if (name === 'asphalt_02' || name === 'grey_plaster' || name === 'brick_wall_001')
+      patina(map, name === 'asphalt_02')
     map.colorSpace = T.SRGBColorSpace
     for (const t of [map, normalMap]) {
       t.wrapS = t.wrapT = T.RepeatWrapping
@@ -423,7 +468,22 @@ export async function materials(scene: T.Scene) {
   gradient.addColorStop(1, 'rgba(22,14,10,0)')
   shadow.fillStyle = gradient
   shadow.fillRect(0, 0, 128, 128)
+  const pool = canvas(64)
+  const glow = pool.createRadialGradient(32, 32, 0, 32, 32, 32)
+  glow.addColorStop(0, '#ffe0b1')
+  glow.addColorStop(0.52, '#ffca7d6e')
+  glow.addColorStop(1, '#ffbb6500')
+  pool.fillStyle = glow
+  pool.fillRect(0, 0, 64, 64)
   const finish: Finish = {
+    lampPool: new T.MeshBasicMaterial({
+      map: texture(pool),
+      transparent: true,
+      depthWrite: false,
+      side: T.DoubleSide,
+      blending: T.AdditiveBlending,
+      opacity: 0,
+    }),
     ...photos,
     asphalt,
     concrete,

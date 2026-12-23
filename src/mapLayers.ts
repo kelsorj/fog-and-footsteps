@@ -8,14 +8,10 @@ export function anchorPanel(id: string) {
   const position = () => {
     if (!panel.matches(':popover-open')) return
     const box = button.getBoundingClientRect()
-    panel.style.top =
-      Math.max(
-        12,
-        Math.min(
-          el('topbar').querySelector('nav')!.getBoundingClientRect().bottom + 8,
-          innerHeight - panel.offsetHeight - 12,
-        ),
-      ) + 'px'
+    const top = el('topbar').querySelector('nav')!.getBoundingClientRect().bottom + 8
+    const available = innerHeight - top - 12
+    panel.style.maxHeight = Math.max(available, Math.min(160, innerHeight - 24)) + 'px'
+    panel.style.top = Math.max(12, Math.min(top, innerHeight - panel.offsetHeight - 12)) + 'px'
     panel.style.left = Math.max(12, Math.min(box.left, innerWidth - panel.offsetWidth - 12)) + 'px'
   }
   const observer = new ResizeObserver(position)
@@ -32,6 +28,10 @@ type Bikeway = { kind: BikeClass; path: Point[]; x: number; z: number; radius: n
 export class MapLayers {
   traffic = false
   bike = false
+  atmosphere = true
+  ferries = true
+  workZones = true
+  seismic = false
   routes: Bikeway[] = []
   private loading = false
   revision = 0
@@ -42,14 +42,21 @@ export class MapLayers {
     for (const [id, key] of [
       ['traffic-3d', 'traffic'],
       ['bike-lanes', 'bike'],
+      ['bay-effects', 'atmosphere'],
+      ['live-ferries', 'ferries'],
+      ['work-zones', 'workZones'],
+      ['recent-quakes', 'seismic'],
     ] as const) {
       try {
-        this[key] = localStorage.getItem('sf.walk.' + id) === 'on'
+        const saved = localStorage.getItem('sf.walk.' + id)
+        if (saved !== null) this[key] = saved === 'on'
       } catch {
         /* Use the defaults when storage is disabled. */
       }
+      el(id).setAttribute('aria-pressed', String(this[key]))
       el(id).onclick = () => {
         this[key] = !this[key]
+        el(id).setAttribute('aria-pressed', String(this[key]))
         this.sync()
         try {
           localStorage.setItem('sf.walk.' + id, this[key] ? 'on' : 'off')
@@ -69,7 +76,7 @@ export class MapLayers {
     el('traffic-3d').setAttribute('aria-pressed', String(this.traffic))
     for (const id of ['bike-lanes', 'toggle-bike-map']) el(id).setAttribute('aria-pressed', String(this.bike))
     el('explore-bike-key').hidden = !this.bike
-    el('show-layers').classList.toggle('active', this.bike || this.traffic)
+    el('show-layers').classList.toggle('active', this.bike || this.traffic || this.seismic)
     this.revision++
     if (this.bike && !this.routes.length && !this.loading) void this.load()
   }

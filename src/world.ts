@@ -1,3 +1,4 @@
+import { waterMaterial } from './bay'
 import { grantBuilding } from './grantAvenue'
 import { townsendEquipment, townsendPlan } from './townsend'
 import { fortScott } from './fortScott'
@@ -640,6 +641,24 @@ function groundTexture(
   if (near) {
     g.lineCap = 'butt'
     for (const [, w, p, lanes] of block.r) {
+      // Mid-block utility repairs share the road canvas. Seed from global
+      // endpoints so both tiles agree where a patch straddles a seam.
+      const [ax, az] = p[0],
+        [bx, bz] = p[1]
+      const seed = Math.abs(Math.round(ax * 57 + az * 13))
+      if (w >= 7 && lanes === undefined && Math.hypot(bx - ax, bz - az) > 45 && seed % 3 === 1) {
+        g.save()
+        g.translate((ax + bx) / 2, (az + bz) / 2)
+        g.rotate(Math.atan2(bz - az, bx - ax))
+        const offset = (seed % 2 ? 1 : -1) * w * 0.21
+        const length = 1.6 + (seed % 7)
+        g.fillStyle = seed % 5 ? '#1f242b57' : '#8c807b44'
+        g.strokeStyle = '#25242685'
+        g.lineWidth = 0.105
+        g.fillRect(-length / 2, offset - 0.72, length, 1.44)
+        g.strokeRect(-length / 2, offset - 0.72, length, 1.44)
+        g.restore()
+      }
       if (lanes !== undefined) {
         if (lanes > 1) laneLines(g, w, p, lanes)
         continue
@@ -666,10 +685,11 @@ function groundTexture(
       if (palaceLots.has(id) || id === '0003030' || id === davidsonCross.id) continue
       draw(p)
       g.closePath()
-      g.strokeStyle = '#1a16132d'
+      g.strokeStyle = '#1a161322'
       g.lineWidth = 2.6
       g.stroke()
-      g.lineWidth = 0.65
+      g.strokeStyle = '#1b16145c'
+      g.lineWidth = 0.78
       g.stroke()
     }
     paving(g, x, z)
@@ -1739,10 +1759,7 @@ export class CityWorld {
         !inLagoon(x, z) &&
         !this.land.submerged(x, z)
       )
-    const sea = new T.Mesh(
-      new T.PlaneGeometry(120000, 120000),
-      new T.MeshStandardMaterial({ color: 0x467f92, roughness: 0.31 }),
-    )
+    const sea = new T.Mesh(new T.PlaneGeometry(120000, 120000), waterMaterial())
     this.sea = sea
     sea.rotation.x = -Math.PI / 2
     scene.add(sea)
@@ -2235,8 +2252,9 @@ export class CityWorld {
           diffuseColor.rgb *= mix(variation,1.0,0.48);
           float wet = wetPavement * (1. - smoothstep(.08,.19,diffuseColor.b));
           float sheen = pow(1.-abs(normalize(vViewPosition).y), 6.);
-          diffuseColor.rgb *= 1. - wet * .38;
-          diffuseColor.rgb += vec3(.04,.054,.067) * wet * sheen * variation;
+          float film = smoothstep(.68,1.28,variation);
+          diffuseColor.rgb *= 1. - wet * (.28 + film*.24);
+          diffuseColor.rgb += vec3(.057,.081,.103) * wet * sheen * (.45+film);
           ${plaza ? brickJoints : ''}
         `,
           )

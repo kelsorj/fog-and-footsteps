@@ -2,7 +2,7 @@ import { MapLayers } from '../mapLayers'
 import { CityFeeds } from '../cityFeeds'
 import { TrafficFlow } from './flow'
 import { streetLabels } from '../streetLabels'
-import { layers, drawLayer, layerDetails, layerStatus, type Layer } from './cityLayers'
+import { routeNotice, layers, drawLayer, layerDetails, layerStatus, type Layer } from './cityLayers'
 import { project, agencies, modes, fresh, airStatus, type Network, type Sample, type Mode } from './service'
 import type { Point } from '../geometry'
 
@@ -541,7 +541,16 @@ export class TrafficMap {
     }
     const layer = this.filter === 'bikes' || this.filter === 'roads' ? this.filter : undefined
     if (!this.started && (!this.filter || layer)) {
-      drawLayer(g, this.city.data, layer, this.selected, (x, z) => this.pos(x, z), this.hits, this.zoom)
+      drawLayer(
+        g,
+        this.city.data,
+        layer,
+        this.selected,
+        (x, z) => this.pos(x, z),
+        this.hits,
+        this.zoom,
+        this.overlays,
+      )
       if (layer && !this.selected) this.selected = this.nearest(px, py, Infinity)
     }
     if (this.filter && !layer && !this.selected) {
@@ -607,12 +616,22 @@ export class TrafficMap {
       el('vehicle').hidden = false
       el('vehicle').textContent = detail.lines.filter(Boolean).join('\n')
       el('follow').textContent = 'Walk nearby ↗'
-      el('follow').hidden = overlayId !== this.selected
+      el('follow').hidden = overlayId !== this.selected || /^(quake|ferry):/.test(overlayId)
       return
     }
     if (el('follow').textContent !== 'Follow in 3D ↗') el('follow').textContent = 'Follow in 3D ↗'
     const hovered = id && vehicles.find((v) => v.id === id)
-    if (this.pointer && hovered) this.tip.show(hovered, now, ...this.pointer)
+    const vehicleInfo = (v: Sample) => {
+      const d = details(v, now)
+      if (!this.simulation && v.kind !== 'air') {
+        const agency = v.kind === 'bart' ? 'BA' : v.kind === 'caltrain' ? 'CT' : 'SF'
+        const alert = routeNotice(this.city.data, agency, v.route)
+        if (alert) d.source += ' · ' + alert
+      }
+      return d
+    }
+    if (this.pointer && hovered)
+      this.tip.showDetails(vehicleInfo(hovered), info[hovered.kind][1], ...this.pointer)
     else this.tip.hide()
     el('vehicle').hidden = !picked || !!hovered
     el('follow').hidden =
@@ -624,7 +643,7 @@ export class TrafficMap {
       picked.x > 4400
     if (!picked && this.selected && !vehicles.some((v) => v.id === this.selected)) this.selected = undefined
     if (picked) {
-      const d = details(picked, now)
+      const d = vehicleInfo(picked)
       el('vehicle').textContent = [d.badge + ' · ' + d.title, d.subtitle, d.stats, d.source]
         .filter(Boolean)
         .join('\n')

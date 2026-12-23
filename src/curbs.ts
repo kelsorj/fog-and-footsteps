@@ -50,9 +50,12 @@ function stroke(
         // including the two sides of a divided boulevard, retain their width.
         if (previous < 5 && Math.abs(previous - gap) < 5) {
           const angle = Math.sin(bearings[k] - heading)
+          // Match the measured offset at the bisector, tapering to the
+          // original tangents within the existing five metre search.
           const blend = (3 + (corners?.[k] ?? 0)) * angle * angle
-          const overlap = blend - Math.abs(previous - gap)
-          if (overlap > 0) nearest -= (overlap * overlap) / (4 * blend)
+          const span = Math.min(4.8, blend)
+          const overlap = span - Math.abs(previous - gap)
+          if (overlap > 0) nearest -= ((overlap * overlap) / (4 * span)) * (blend / span)
         }
         if (gap < previous) bearings[k] = heading
       }
@@ -73,7 +76,7 @@ function fitCorners(field: Float32Array, words: Uint32Array) {
     const x = ((word & 4095) - 60) / 10,
       z = (((word >>> 12) & 4095) - 60) / 10
     const blend = (word >>> 24) / 20
-    if (blend < 1.4 || blend > 4.8) continue
+    if (blend < 1.4 || blend > 6.6) continue
     for (let j = Math.max(0, Math.ceil(z - 6)); j <= Math.min(size, z + 6); j++) {
       for (let i = Math.max(0, Math.ceil(x - 6)); i <= Math.min(size, x + 6); i++) {
         const k = j * stride + i

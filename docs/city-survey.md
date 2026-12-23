@@ -750,17 +750,21 @@ The [clearance report](sidewalk-clearance.json) compares those 640 segments with
 
 The [audit table](intersection-audit.csv) has one row per [DataSF Street Intersections](https://data.sf.gov/d/gmfx-8h6i) node, grouped by CNN. Of the 9,727 nodes, 8,273 list multiple street names and 1,454 list one. The latter remain in the table, separate from the multi-street results below.
 
-| Curb comparison | After straightening divided routes | After block and corner adjustments |
-| --- | ---: | ---: |
-| Within tolerance | 561 | 2,487 |
-| Discrepancy | 6,753 | 4,818 |
-| Partial | 60 | 71 |
-| Insufficient game geometry | 83 | 81 |
-| Insufficient survey | 816 | 816 |
+| Curb comparison | Straightened divided routes | Block widths and corners | Calibrated broader turns |
+| --- | ---: | ---: | ---: |
+| Within tolerance | 561 | 2,487 | 2,494 |
+| Discrepancy | 6,753 | 4,818 | 4,811 |
+| Partial | 60 | 71 | 71 |
+| Insufficient game geometry | 83 | 81 | 81 |
+| Insufficient survey | 816 | 816 | 816 |
+
+The latest pass tested 7,850 broad corner returns where the earlier model capped the rounding. It retained 2,590 changes. The audit compares both versions of the walkable curb mesh, groups nearby corners that can affect the same sample and rejects any group that reduces either reported match percentage or loses a passing classification. The lower percentage rose at 923 multi-street intersections and held steady at the other 7,350 compared with `6b5242228`. Seven additional intersections passed. At 14th and Guerrero it rose from 58.8% to 58.9%, still below the threshold.
+
+The [paint check](../tools/crossing_insets.py) shortens stripe bands where the game gutter cuts across the painted area. It requires continuous curb coverage across both 3 m landings and agreement with the city curb lines to within 1 m at both ends. It preserves previous ramp clearances, keeps the pedestrian route and skips ambiguous islands. The `curb_fitted_crosswalks` column counts 87 adjusted bands at 83 intersections. These are placement corrections to existing markings.
 
 The [block survey](../tools/block_widths.py) adjusted 6,272 sections across 743 street names. It queries both outer curbs at seven or more stations, preserving paths and skipping ambiguous splits, islands and hand-modelled frontages. A widening must leave 1.6 m to the original building outlines. A narrowing requires measurements near both junctions so a mid-block width cannot suppress a wider entrance. The [corner survey](../tools/corner_curbs.py) found 15,268 isolated circular returns between straight tangent segments. It uses bounded estimates of their radii to round intersecting pavement strokes. The approach edges stay straight. The curb face and the walking surface share the same vertices.
 
-The [audit](../tools/intersection_audit.py) compares [game gutter edges](../tools/intersection-mesh.mjs) with DataSF CURBS and ISLANDS within 21 m of each point. The two percentages measure how much curb length in each layer lies within 1 m of the other, sampled twice per segment of roughly a metre or less. A pass requires at least 24 m on both sides of the comparison and 90% in **each** direction. Under 8 m in either layer counts as insufficient, checking the survey first. Other short samples count as partial. Against commit 458ddd7c5, the lower of the two percentages improved at 5,312 multi-street points, fell at 378 and stayed unchanged at 2,583. At 14th and Guerrero the lower percentage rose from 38.7% to 58.8%. It remains flagged because the game makes room for building projections and a walkable sidewalk.
+The [audit](../tools/intersection_audit.py) compares [game gutter edges](../tools/intersection-mesh.mjs) with DataSF CURBS and ISLANDS within 21 m of each point. The two percentages measure how much curb length in each layer lies within 1 m of the other, sampled twice per segment of roughly a metre or less. A pass requires at least 24 m on both sides of the comparison and 90% in **each** direction. Under 8 m in either layer counts as insufficient, checking the survey first. Other short samples count as partial. In the block width pass against commit 458ddd7c5, the lower of the two percentages improved at 5,312 multi-street points, fell at 378 and stayed unchanged at 2,583. At 14th and Guerrero the lower percentage rose from 38.7% to 58.8%. It remains flagged because the game makes room for building projections and a walkable sidewalk.
 
 This is a fit to the same curb inventory used for calibration. It does not establish a current street-level match, lane allocations, signage, driveway height or the effects of custom terrain masks. The separate [SFMTA Continental Crosswalks](https://data.sf.gov/d/g9zy-srvv) comparison joins affirmative records by CNN. The source is dated July 2023 and has incomplete historical coverage. A striped game band counts only for its closest node within 21 m. Of 3,756 inventory matches, 2,674 have a nearby band and 1,082 have none. The source does not identify which leg is marked. Unknowns are not negative findings, and a nearby band does not verify its placement.
 

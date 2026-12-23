@@ -90,8 +90,8 @@ export function endpoint(url, decode, seconds, fetcher) {
 }
 
 export function sources(token, fetcher = fetch, airOptions) {
-  // One regional snapshot carries both agencies, sharing quota and timestamps.
-  // Unassigned vehicles have no agency prefix and must not be attributed to either.
+  // One regional snapshot carries multiple agencies, sharing quota and timestamps.
+  // Unassigned vehicles have no agency prefix and must not be attributed to any operator.
   const regional = endpoint(
     token && 'https://api.511.org/transit/vehiclepositions?agency=RG&api_key=' + encodeURIComponent(token),
     positions,
@@ -113,6 +113,25 @@ export function sources(token, fetcher = fetch, airOptions) {
   return {
     bart: endpoint('https://api.bart.gov/gtfsrt/tripupdate.aspx', predictions, 30, fetcher),
     air: aircraftSource(fetcher, airOptions),
+    ferries: async () => {
+      const { vehicles, ...report } = await regional()
+      if (!vehicles) return report
+      const items = []
+      for (const v of vehicles) {
+        const agency = (v.trip || v.route || '').split(':')[0]
+        if (!['SB', 'GF', 'AF', 'TF'].includes(agency)) continue
+        items.push({
+          id: agency + ':' + v.id,
+          route: v.route?.replace(/^[A-Z]+:/, '') || agency,
+          agency,
+          point: [v.lon, v.lat],
+          heading: v.heading,
+          speed: v.speed,
+          at: v.at,
+        })
+      }
+      return { ...report, items }
+    },
     muni: transit('SF'),
     caltrain: transit('CT'),
   }
@@ -121,7 +140,7 @@ export function sources(token, fetcher = fetch, airOptions) {
 export function middleware(token, { personalAir = false, cooldownFile } = {}) {
   const feeds = sources(token, fetch, { file: cooldownFile })
   return async (req, res, next) => {
-    const name = req.url?.match(/^\/api\/traffic\/(air|bart|muni|caltrain)$/)?.[1]
+    const name = req.url?.match(/^\/api\/traffic\/(air|bart|muni|caltrain|ferries)$/)?.[1]
     if (!name || req.method !== 'GET') return next()
     const data =
       name === 'air' ? await feeds.air(personalAir && localAircraftRequest(req)) : await feeds[name]()

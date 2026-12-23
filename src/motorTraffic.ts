@@ -31,6 +31,8 @@ const up = new T.Vector3(0, 1, 0),
   axle = new T.Vector3(0, 0, 1),
   nose = new T.Vector3(1, 0, 0)
 const unit = new T.Vector3(1, 1, 1)
+const whiteBeam = new T.Color(0xf9f0d6),
+  brakeBeam = new T.Color(0xeb2114)
 const front = new T.Color(0xffefcd).multiplyScalar(3),
   tail = new T.Color(0xdd2518),
   stop = new T.Color(0xff2714).multiplyScalar(3)
@@ -143,7 +145,12 @@ export class MotorTraffic {
     this.streetActivity = new StreetActivity(scene)
     this.decks = deckCars(world.decks)
     this.layer.name = 'Street cars and parking'
-    const paint = new T.MeshStandardMaterial({ roughness: 0.29, metalness: 0.32, side: T.DoubleSide })
+    const paint = new T.MeshStandardMaterial({
+      roughness: 0.24,
+      metalness: 0.41,
+      envMapIntensity: 1.18,
+      side: T.DoubleSide,
+    })
     for (const [name, car] of fleet) {
       const level = (group: T.Group, max: number) =>
         group.children.map((part, i) => {
@@ -160,11 +167,19 @@ export class MotorTraffic {
     const canvas = document.createElement('canvas')
     canvas.width = canvas.height = 64
     const ctx = canvas.getContext('2d')!
-    const gradient = ctx.createRadialGradient(32, 32, 0, 32, 32, 32)
-    gradient.addColorStop(0, 'rgba(255,219,168,.34)')
-    gradient.addColorStop(1, 'rgba(255,218,164,0)')
-    ctx.fillStyle = gradient
-    ctx.fillRect(0, 0, 64, 64)
+    for (const y of [22, 42]) {
+      ctx.save()
+      ctx.translate(24, y)
+      ctx.scale(1.24, 0.66)
+      const gradient = ctx.createRadialGradient(0, 0, 0, 0, 0, 32)
+      gradient.addColorStop(0, 'rgba(255,249,234,.43)')
+      gradient.addColorStop(0.48, 'rgba(246,238,221,.16)')
+      gradient.addColorStop(1, 'rgba(255,218,164,0)')
+      ctx.fillStyle = gradient
+      ctx.fillRect(-32, -32, 64, 64)
+      ctx.restore()
+    }
+    // Two overlapping headlight lobes and tinted brake spill share one batch.
     this.beam = batch(
       this.layer,
       plane,
@@ -248,7 +263,7 @@ export class MotorTraffic {
     }
     if (distance < 200 ** 2) {
       this.local
-        .makeScale(size.x * 1.45, 1, size.z * 1.73)
+        .makeScale(size.x * 1.36, 1, size.z * 1.59)
         .setPosition(0, 0.045, 0)
         .premultiply(this.matrix)
       add(this.shadows, this.local)
@@ -268,9 +283,13 @@ export class MotorTraffic {
           car.braking ? stop : tail,
         )
       }
+      if (lights && car.braking && distance < 58 ** 2) {
+        this.local.makeScale(-2.8, 1, -3.5).setPosition(-3.1, 0.065, 0).premultiply(this.matrix)
+        add(this.beam, this.local, brakeBeam)
+      }
       if (lights && distance < 130 ** 2) {
         this.local.makeScale(8, 1, 4.3).setPosition(5.4, 0.08, 0).premultiply(this.matrix)
-        add(this.beam, this.local)
+        add(this.beam, this.local, whiteBeam)
       }
     }
     if (car.parked) this.counts.parked++
@@ -291,7 +310,7 @@ export class MotorTraffic {
     if (!this.flow) return
     const live = !traffic.map.simulation
     const city = traffic.map.city.data
-    this.streetActivity.tick(city, this.flow, x, z, this.world, live, visible)
+    this.streetActivity.tick(city, this.flow, x, z, this.world, live, visible, traffic.map.overlays.workZones)
     const { minutes, weekend } = conditions.local
     const volume = demand(minutes, weekend)
     traffic.map.flow.update(

@@ -1,3 +1,5 @@
+import { RenderBudget } from './renderBudget'
+import { BayTraffic } from './bay'
 import { RoadOverlay } from './roadOverlay'
 import { MotorTraffic } from './motorTraffic'
 import { Conditions } from './conditions'
@@ -1245,6 +1247,8 @@ function streetName(x: number, z: number) {
   return (Math.abs(x - xx) < Math.abs(z - zz) ? ns : ew) + ' Street'
 }
 
+const budget = new RenderBudget()
+
 function run(
   renderer: T.WebGLRenderer,
   player: Walker,
@@ -1258,6 +1262,7 @@ function run(
 ) {
   const landmarks = controls(player, traffic, world, subway)
   const labels = new CityLabels(world.terrain, traffic.net.atlas.labels)
+  const bay = new BayTraffic(city)
   const overlay = new RoadOverlay(city, world.terrain, traffic.map)
   const inset = new Inset(world, traffic, district.rotation)
   const hover = new VehicleHover(canvas, traffic.street, player, inset)
@@ -1276,7 +1281,17 @@ function run(
   let frame = 0
   function render(stamp: number) {
     clock.update(stamp)
-    const dt = Math.min(0.1, clock.getDelta())
+    const delta = clock.getDelta()
+    const dt = Math.min(0.1, delta)
+    if (
+      frame > 90 &&
+      !document.hidden &&
+      !traffic.map.dialog.open &&
+      !photos.open &&
+      !loadingPlace &&
+      budget.sample(delta)
+    )
+      renderer.setPixelRatio(budget.ratio(devicePixelRatio, innerWidth, innerHeight))
     traffic.tick(dt)
     zoom = T.MathUtils.damp(zoom, target, 7.6, dt)
     if (Math.abs(zoom - target) < 0.0004) zoom = target
@@ -1431,6 +1446,7 @@ function run(
       1.2,
       dt,
     )
+    bay.tick(world, traffic.map, camera)
     conditions.tick(dt, camera, sun, x, y, z, zoom)
     cars.tick(dt, x, z, camera, traffic, conditions, zoom <= 1.23 && !photos.open, !high && !follow)
     overlay.tick(x, z, high ? height : 0)
@@ -1527,9 +1543,7 @@ async function boot() {
   renderer.shadowMap.autoUpdate = true
   renderer.shadowMap.needsUpdate = true
   function resize() {
-    renderer.setPixelRatio(
-      Math.min(devicePixelRatio, Math.max(1, Math.sqrt(2200000 / (innerWidth * innerHeight)))),
-    )
+    renderer.setPixelRatio(budget.ratio(devicePixelRatio, innerWidth, innerHeight))
     renderer.setSize(innerWidth, innerHeight, false)
     camera.aspect = innerWidth / innerHeight
     camera.updateProjectionMatrix()
@@ -1545,7 +1559,7 @@ async function boot() {
   sun.shadow.camera.updateProjectionMatrix()
   sun.shadow.normalBias = 0.081
   sun.shadow.bias = -0.00011
-  sun.shadow.radius = 2
+  sun.shadow.radius = 2.6
   const ambient = new T.HemisphereLight(0xd5e7ff, 0xb69f8d, 1.09)
   city.add(sun, sun.target, ambient)
   el('status').textContent = 'Loading terrain and transit…'

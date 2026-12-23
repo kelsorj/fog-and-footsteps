@@ -13,7 +13,7 @@ const rubber = 0x212932,
 
 // One shared draw call per prop type. X runs along the curb, +Z points
 // into the sidewalk. Dock counts are scaled to a short illustrative rack.
-function model(kind: 'dock' | 'bike' | 'kiosk' | 'barrier', count: number) {
+function model(kind: 'dock' | 'bike' | 'kiosk' | 'barrier' | 'cone', count: number) {
   const pieces: T.BufferGeometry[] = []
   function add(g: T.BufferGeometry, color: number, x: number, y: number, z: number) {
     const c = new T.Color(color),
@@ -25,7 +25,12 @@ function model(kind: 'dock' | 'bike' | 'kiosk' | 'barrier', count: number) {
   function box(c: number, x: number, y: number, z: number, w: number, h: number, d: number) {
     add(new T.BoxGeometry(w, h, d), c, x, y, z)
   }
-  if (kind === 'dock') {
+  if (kind === 'cone') {
+    box(rubber, 0, 0.035, 0, 0.43, 0.07, 0.43)
+    add(new T.CylinderGeometry(0.039, 0.18, 0.72, 8), orange, 0, 0.42, 0)
+    add(new T.CylinderGeometry(0.082, 0.102, 0.09, 8), white, 0, 0.58, 0)
+    add(new T.CylinderGeometry(0.123, 0.145, 0.1, 8), white, 0, 0.37, 0)
+  } else if (kind === 'dock') {
     box(rubber, 0, 0.045, -0.49, 0.73, 0.09, 0.55)
     box(steel, 0, 0.35, -0.57, 0.22, 0.62, 0.25)
     box(rubber, 0, 0.67, -0.51, 0.24, 0.18, 0.39)
@@ -89,6 +94,7 @@ export class StreetActivity {
   private dock = model('dock', 200)
   private bike = model('bike', 200)
   private kiosk = model('kiosk', 20)
+  private cone = model('cone', 200)
   private barrier = model('barrier', 40)
   private pose = new T.Matrix4()
   private locations = new Map<string, Location>()
@@ -96,10 +102,19 @@ export class StreetActivity {
   private roads?: Data['roads']
   constructor(scene: T.Scene) {
     this.layer.name = 'Bicycle docks and work zones'
-    this.layer.add(this.dock, this.bike, this.kiosk, this.barrier)
+    this.layer.add(this.dock, this.bike, this.kiosk, this.barrier, this.cone)
     scene.add(this.layer)
   }
-  tick(data: Data, flow: CarFlow, x: number, z: number, world: CityWorld, live: boolean, visible: boolean) {
+  tick(
+    data: Data,
+    flow: CarFlow,
+    x: number,
+    z: number,
+    world: CityWorld,
+    live: boolean,
+    visible: boolean,
+    workZones = true,
+  ) {
     const events = live ? data.roads : undefined
     if (this.roads !== events) {
       this.barriers = flow.applyEvents(events ?? [])
@@ -108,16 +123,23 @@ export class StreetActivity {
     this.layer.visible = live && visible
     if (!this.layer.visible) return
     const at = (a: number, b: number) => world.terrain.at(a, b)
-    const props = [this.dock, this.kiosk, this.bike, this.barrier]
+    const props = [this.dock, this.kiosk, this.bike, this.barrier, this.cone]
     for (const p of props) p.count = 0
     const put = (p: T.InstancedMesh) => {
       if (p.count < p.instanceMatrix.count) p.setMatrixAt(p.count++, this.pose)
     }
-    for (const a of this.barriers) {
-      if (Math.hypot(x - a.x, z - a.z) > 220) continue
-      this.pose.makeRotationY(-Math.atan2(a.dz, a.dx)).setPosition(a.x, at(a.x, a.z) + 0.025, a.z)
-      put(this.barrier)
-    }
+    if (workZones)
+      for (const a of flow.workSites) {
+        if ((x - a.x) ** 2 + (z - a.z) ** 2 > 160 ** 2) continue
+        this.pose.makeTranslation(a.x, at(a.x, a.z) + 0.035, a.z)
+        put(this.cone)
+      }
+    if (workZones)
+      for (const a of this.barriers) {
+        if (Math.hypot(x - a.x, z - a.z) > 220) continue
+        this.pose.makeRotationY(-Math.atan2(a.dz, a.dx)).setPosition(a.x, at(a.x, a.z) + 0.025, a.z)
+        put(this.barrier)
+      }
     for (const b of data.bikes ?? []) {
       if ((x - b.point[0]) ** 2 + (z - b.point[1]) ** 2 > 140 ** 2) continue
       if (/^virtual station/i.test(b.name)) continue

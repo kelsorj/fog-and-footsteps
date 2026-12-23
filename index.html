@@ -95,6 +95,11 @@
           <div class="bike-key"><span>Lane</span><span>Protected</span><span>Path</span></div>
           <p id="bike-status" role="status">SFMTA network · Approximate alignment</p>
           <button id="map-flow" aria-pressed="true">Traffic <span>Explore SF &amp; minimap</span><i></i></button>
+          <h3>Live city</h3>
+          <button id="live-ferries" aria-pressed="true">Ferries <span>3D &amp; City traffic</span><i></i></button>
+          <button id="work-zones" aria-pressed="true">Work zones <span>3D barriers</span><i></i></button>
+          <button id="recent-quakes" aria-pressed="false">Earthquakes <span>City traffic · 24h</span><i></i></button>
+          <button id="bay-effects" aria-pressed="true">Wind, waves &amp; haze <span>3D view</span><i></i></button>
         </section>
         <section id="shortcuts" popover aria-label="Keyboard controls">
           <h2>Controls</h2>
@@ -127,6 +132,10 @@
             <p id="water-level">Checking water level…</p>
             <header>Weather alerts <a href="https://forecast.weather.gov/MapClick.php?lat=37.7749&amp;lon=-122.4194" target="_blank" rel="noopener">NWS ↗</a></header>
             <ul id="warnings" aria-live="polite"></ul>
+            <details><summary>Wind, water, air &amp; ferries</summary><div id="readings"></div></details>
+            <details id="service"><summary>Transit alerts</summary><section></section></details>
+            <details id="parking"><summary>Public garages</summary><section></section></details>
+            <details id="seismic"><summary>Nearby earthquakes</summary><section></section></details>
           </section>
           <p id="traffic-note"></p>
         </section>

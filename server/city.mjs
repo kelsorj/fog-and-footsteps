@@ -1,6 +1,7 @@
 // Only return fields displayed or used in the game. In particular, the 511
 // Events response includes a copy of the API key in its pagination links.
 import { endpoint } from './feeds.mjs'
+import { observations } from './observations.mjs'
 import { freewaySpeeds } from './pems.mjs'
 
 const seconds = (iso) => Date.parse(iso) / 1000
@@ -191,6 +192,7 @@ export function citySources(token, fetcher = fetch) {
   const stationList = json(gbfs + 'information.json', (d) => snapshot(d.data.stations), 3600)
   const counts = json(gbfs + 'status.json', (d) => snapshot(d.data.stations, d.last_updated), 60)
   return {
+    ...observations(token, fetcher, json),
     speeds: endpoint(
       'https://pems.dot.ca.gov/feeds/D4/Data/5min/5minagg_latest.txt',
       freewaySpeeds,
@@ -217,7 +219,9 @@ export function citySources(token, fetcher = fetch) {
 export function cityMiddleware(token) {
   const feeds = citySources(token)
   return async (req, res, next) => {
-    const name = req.url?.match(/^\/api\/city\/(stations|incidents|closures|alerts|tide|speeds)$/)?.[1]
+    const name = req.url?.match(
+      /^\/api\/city\/(stations|incidents|closures|alerts|tide|speeds|wind|waves|temperature|quality|quakes|disruptions|garages|vacancies)$/,
+    )?.[1]
     if (!name || req.method !== 'GET') return next()
     const data = await feeds[name]().catch(() => ({ status: 'unavailable' }))
     res.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' })

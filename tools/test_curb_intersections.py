@@ -8,7 +8,8 @@ import shapely as sh
 from block_widths import measure
 from corner_curbs import arcs, encode
 from curb_survey import Curbs
-from intersection_audit import crossing_counts, edges, inventory, score
+from intersection_audit import crossing_counts, edges, inventory, safe_change, score
+from crossing_insets import fit
 from junctions import compatible_trims
 
 
@@ -17,6 +18,26 @@ def line(y, start=0, end=100):
 
 
 class IntersectionSurveyTest(unittest.TestCase):
+    def test_extended_returns_require_both_scores_and_preserve_passing_nodes(self):
+        baseline = ("within-tolerance", 45, 50, 94, 90)
+        self.assertTrue(safe_change(baseline, (*baseline[:3], 94, 93)))
+        self.assertFalse(safe_change(baseline, (*baseline[:3], 93, 97)))
+        self.assertFalse(safe_change(baseline, ("discrepancy", *baseline[1:])))
+
+    def test_paint_stays_inside_both_landings_and_skips_ambiguous_curbs(self):
+        curb = lambda x: sh.LineString([(x, -2), (x, 2)])
+        model = edges([curb(0.7), curb(9.4)])
+        survey = edges([curb(0.6), curb(9.5)])
+        mark = [0, 0, 10, 0, 0]
+        inset = fit(mark, None, model, survey)
+        self.assertGreaterEqual(inset[0], 0.7)
+        self.assertGreaterEqual(inset[1], 0.6)
+        self.assertEqual(fit([10, 0, 0, 0, 0], None, model, survey), inset[::-1])
+        self.assertIsNone(fit(mark, [1, 1], model, survey))
+        self.assertIsNone(fit(mark, None, model, edges([curb(0.7)])))
+        self.assertIsNone(fit(mark, None, model, edges([curb(2.2), curb(9.4)])))
+        self.assertIsNone(fit(mark, None, np.vstack([model, edges([curb(4)])]), survey))
+
     def test_width_is_reversible_and_protects_each_building(self):
         curbs = Curbs([(line(7), "CURBS"), (line(-7), "CURBS")])
         for path in (line(0), line(0, 100, 0)):

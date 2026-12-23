@@ -1,3 +1,6 @@
+import { swell } from './bay'
+import { breeze } from './trees'
+import { readings } from './readings'
 import { anchorPanel } from './mapLayers'
 import { project } from './traffic/service'
 import * as T from 'three'
@@ -47,7 +50,7 @@ function skyDome(texture: T.Texture) {
       cover: { value: 0 },
       daylight: { value: 0 },
       twilight: { value: 0 },
-      drift: { value: 0 },
+      drift: { value: new T.Vector2() },
     },
     vertexShader: `
       varying vec3 ray;
@@ -59,14 +62,16 @@ function skyDome(texture: T.Texture) {
       varying vec3 ray;
       uniform vec3 sun, haze;
       uniform sampler2D hdr;
-      uniform float cover, daylight, twilight, drift;
+      uniform float cover, daylight, twilight;
+      uniform vec2 drift;
       void main() {
         vec3 d = normalize(ray);
         float h = max(0., d.y);
         float angle = dot(d, sun);
-        vec2 uv = vec2(fract(atan(d.z,d.x)*0.159155 + .325 + drift), asin(h)*.31831 + .5);
+        vec3 cloudRay = normalize(d - vec3(drift.x,0.,drift.y) * h);
+        vec2 uv = vec2(fract(atan(cloudRay.z,cloudRay.x)*0.159155 + .325), asin(clamp(cloudRay.y,0.,1.))*.31831 + .5);
         vec3 cloud = min(texture2D(hdr, uv).rgb, vec3(1.8));
-        vec3 night = vec3(.004,.009,.033);
+        vec3 night = vec3(.003,.007,.024) + vec3(.053,.031,.017)*exp(-h*4.) + cloud*cover*.022;
         vec3 blue = vec3(.085,.30,.68);
         vec3 sky = mix(blue, cloud, smoothstep(.0,.65,cover));
         sky = mix(sky, vec3(.42,.49,.54) + cloud*.21, smoothstep(.6,1.,cover));
@@ -74,6 +79,8 @@ function skyDome(texture: T.Texture) {
         vec3 sunset = vec3(1.6,.32,.075) * twilight * (1.-cover*.8);
         sky = mix(haze, sky, smoothstep(0.,.47,h));
         sky += sunset * pow(max(angle,0.), 6.) * exp(-h*3.);
+        sky += twilight * (1.-cover*.68) * exp(-abs(h-.18)*6.) *
+          mix(vec3(.112,.025,.096),vec3(.48,.154,.027),smoothstep(.04,.98,angle)) * (.45+.55*cloud.r);
         float disk = smoothstep(.99992,.99997,angle);
         sky += (vec3(1.,.85,.58)*disk*6. + vec3(1.,.65,.4)*pow(max(angle,0.),85.)*.55)
           * (1.-cover) * daylight;
@@ -116,6 +123,13 @@ function showers() {
 }
 
 export class Conditions {
+  private phase = 0
+  private cloudOffset = new T.Vector2()
+  private windX = 0
+  private windZ = 0
+  private gust = 0
+  private air = 0
+  private effects = true
   private windowLight = { value: 0 }
   private dome: ReturnType<typeof skyDome>
   private rain = showers()
@@ -151,11 +165,20 @@ export class Conditions {
           '#include <emissivemap_fragment>',
           `#include <emissivemap_fragment>
         vec2 room = floor(vMapUv * 8.);
-        float lit = step(.69,fract(dot(room,vec2(.717,.393))));
-        vec2 border = abs(fract(vMapUv * 8.) - .5);
+        float seed = fract(dot(room,vec2(.717,.393)));
+        vec2 uvRoom = fract(vMapUv*8.);
+        vec3 look = normalize(vViewPosition);
+        float graze = 1.-clamp(dot(look,normal),0.,1.);
+        vec2 border = abs(uvRoom - .5);
         float pane = 1. - smoothstep(.39,.43,max(border.x,border.y));
-        totalEmissiveRadiance += vec3(1.0,.61,.28)*windowLight*lit*pane*
-          smoothstep(.004,.1,diffuseColor.b);`,
+        float reveal = smoothstep(.28,.42,max(border.x,uvRoom.y-.5));
+        float reflection = graze*graze*pane;
+        diffuseColor.rgb *= 1.-.32*reveal*pane;
+        diffuseColor.rgb += vec3(.06,.105,.15)*reflection;
+        float blind = smoothstep(.45,.48,uvRoom.y+fract(seed*13.)*.55);
+        vec3 warmth = mix(vec3(1.,.49,.19),vec3(.83,.77,.60),fract(seed*11.));
+        totalEmissiveRadiance += warmth*windowLight*step(.69,seed)*pane*
+          smoothstep(.004,.1,diffuseColor.b)*(.65+.43*blind)*(1.-.48*reflection);`,
         )
     }
     this.dome = skyDome(scene.background as T.Texture)
@@ -203,6 +226,21 @@ export class Conditions {
     const sky = this.override ?? live?.sky ?? 'clear'
     const { cover, rain, visibility } = live ?? presets[sky]
     this.wet = !!rain
+    this.effects = this.map.overlays.atmosphere
+    const environment =
+      !this.override && this.effects && !this.map.simulation ? this.map.city.data : undefined
+    const wind = environment?.wind
+    const angle = wind ? (wind.direction * Math.PI) / 180 + 0.1578 : -Math.PI / 2
+    const speed = Math.min(18, wind?.speed ?? (live?.wind ?? 7) / 3.6)
+    this.windX = -Math.sin(angle) * speed
+    this.windZ = Math.cos(angle) * speed
+    this.gust = Math.min(1.2, Math.max(0, (wind?.gust ?? speed) - speed) / Math.max(1, speed))
+    this.air = T.MathUtils.smoothstep(environment?.quality?.aqi ?? 0, 50, 200)
+    swell.value.y = Math.min(5, environment?.waves?.meters ?? (this.effects ? 0.7 : 0))
+    swell.value.z = environment?.waves?.period ?? 10
+    const pools = this.finish.lampPool
+    pools.opacity = (1 - day) * 0.32
+    pools.visible = pools.opacity > 0.01
     this.windowLight.value = (1 - day) * (this.local.minutes < 330 ? 0.32 : 0.86)
     const asphalt = this.finish.asphalt as T.MeshStandardMaterial
     asphalt.roughness = this.wet ? 0.34 : 0.9
@@ -216,6 +254,7 @@ export class Conditions {
       .lerp(new T.Color(0xc0d7e9), day)
       .lerp(new T.Color(0xe79b76), twilight * 0.74 * (1 - cover * 0.8))
       .lerp(new T.Color(this.dark ? 0x414e5f : 0xaab6bf), cover * 0.56)
+    u.haze.value.lerp(new T.Color(this.dark ? 0x504640 : 0xbaa991), this.air * 0.44)
     this.scene.environmentIntensity = 0.065 + day * 0.27
     this.ambient.color.set(0xb9d0ff).lerp(new T.Color(0xd5e7ff), day)
     this.ambient.intensity = 0.59 + day * (0.5 + cover * 0.8)
@@ -268,11 +307,13 @@ export class Conditions {
     get('traffic-note').textContent =
       'Cars and parking are simulated. ' +
       (manual
-        ? 'Scheduled transit. Water level and alerts stay current.' + (live ? ' Weather stays live.' : '')
+        ? 'Scheduled transit. Readings show current conditions. Ferry and incident layers are paused.' +
+          (live ? ' Weather stays live.' : '')
         : 'Transit uses live feeds when available.')
   }
 
   private coast() {
+    readings(this.map.city.data)
     const { tide, alerts } = this.map.city.data
     const now = Date.now() / 1000
     const level = tide && tide.level * 3.28084
@@ -308,7 +349,9 @@ export class Conditions {
   sync(stamp: number, sun: T.DirectionalLight, x: number, z: number) {
     const now = this.map.seconds
     this.scene.userData.sfTime = now * 1000
+    if (this.effects !== this.map.overlays.atmosphere) this.next = 0
     if (this.lastData !== this.map.city.data) {
+      this.next = 0
       this.coast()
       this.lastData = this.map.city.data
     }
@@ -329,7 +372,17 @@ export class Conditions {
     const now = this.map.seconds
     const u = this.dome.material.uniforms
     this.dome.position.copy(camera.position)
-    u.drift.value += dt * 0.0003
+    this.phase += dt
+    const gust = 1 + this.gust * (0.5 + 0.5 * Math.sin(this.phase * 0.87))
+    const wx = this.windX * gust,
+      wz = this.windZ * gust
+    swell.value.x += dt
+    // Drift in the same ground direction as wind-blown rain.
+    this.cloudOffset.x += dt * wx * 0.00048
+    this.cloudOffset.y += dt * wz * 0.00048
+    u.drift.value.set(Math.sin(this.cloudOffset.x), Math.sin(this.cloudOffset.y))
+    breeze.value.set(wx, wz, this.phase)
+    if (!this.effects || zoom > 0.75) breeze.value.set(0, 0, 0)
     if (
       Math.abs(now - this.lastSun) > 60 ||
       Math.hypot(sun.target.position.x - x, sun.target.position.z - z) > 26
@@ -348,21 +401,26 @@ export class Conditions {
     fog.color.copy(u.haze.value)
     const weather = this.override ? presets[this.override] : (this.weather ?? presets.clear)
     const fade = T.MathUtils.smoothstep(zoom, 0.4, 1.35)
-    fog.far = T.MathUtils.lerp(Math.min(fog.far, Math.max(130, weather.visibility)), fog.far, fade)
+    const coastal =
+      this.effects && (this.override ?? this.weather?.sky) === 'fog'
+        ? 1 - 0.29 * T.MathUtils.smoothstep(-x, 4200, 9000)
+        : 1
+    const range = Math.min(fog.far, weather.visibility) * coastal * (1 - 0.57 * this.air)
+    fog.far = T.MathUtils.lerp(Math.min(fog.far, Math.max(130, range)), fog.far, fade)
     fog.near = Math.min(fog.near, fog.far * 0.14)
     this.rain.visible = this.wet && zoom < 0.7
     if (this.rain.visible) {
       this.rain.position.copy(camera.position)
       const attr = this.rain.geometry.getAttribute('position')
       const a = attr.array
-      const wind = this.override ? 2 : (this.weather?.wind ?? 7) / 3.6
       for (let i = 0; i < this.rain.geometry.drawRange.count * 3; i += 6) {
-        a[i] = ((a[i] + 18 + wind * dt) % 36) - 18
+        a[i] = ((a[i] + 54 + wx * dt) % 36) - 18
+        a[i + 2] = ((a[i + 2] + 54 + wz * dt) % 36) - 18
         a[i + 1] -= dt * 12
         if (a[i + 1] < -11) a[i + 1] += 22
-        a[i + 3] = a[i] - wind * 0.023
+        a[i + 3] = a[i] - wx * 0.023
         a[i + 4] = a[i + 1] + 0.28
-        a[i + 5] = a[i + 2]
+        a[i + 5] = a[i + 2] - wz * 0.023
       }
       attr.needsUpdate = true
     }

@@ -1281,3 +1281,19 @@ nav button:not(:hover, :focus-visible, #explore, [aria-pressed='true']) { backgr
   #sf-time { padding-right: 4px }
   #topbar #controls button:not(#station-exit) { width: 30px }
 }
+
+#map-layers h3 {
+  border-top: 1px solid #ffffff26;
+  margin: 8px 0 4px;
+  padding-top: 12px;
+  font-size: 13px;
+  color: #b7efde;
+}
+#conditions, #map-layers { overflow-y: auto; overscroll-behavior: contain }
+#conditions { width: min(360px, calc(100vw - 24px)) }
+#coast strong { display: block; color: #f5f9fd; font-weight: 600 }
+#readings a { float: right; font-size: 11px }
+#readings p { border-top: 1px solid #ffffff14; padding-top: 7px }
+#coast details { margin-top: 10px; border-top: 1px solid #ffffff26; padding-top: 10px }
+#coast summary { cursor: pointer; color: #b7efde; font-size: 13px; font-weight: 600 }
+#coast details section { padding-top: 9px; font-size: 11px; color: #c5d6df; overflow-wrap: anywhere }

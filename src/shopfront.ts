@@ -77,7 +77,20 @@ export function storefront(w: Wall, id: string, floor: number, ceiling: number) 
       for (let j = 0; j < panes; j++) {
         const u = x + (j * side) / panes
         const width = side / panes - 0.04
-        w.face('flat', 0x3f5c69, u, sill, width, lintel - sill - 0.07, 0.085, undefined, 0.42)
+        // Reuse a frameless crop of the lit glass atlas. Adjacent
+        // display panes share one interior within each shop.
+        const col = (Math.imul(+id, 2654435761) >>> 29) / 8
+        w.face(
+          'glass',
+          0xd7e6ed,
+          u,
+          sill,
+          width,
+          lintel - sill - 0.07,
+          0.085,
+          [col + 0.019, 0.141, col + 0.106, 0.235],
+          0.58,
+        )
         w.face('flat', 0x75929c, u, lintel - 0.52, width, 0.43, 0.09)
         w.face('flat', dark, u, lintel - 0.56, width, 0.04, 0.09)
         w.face('flat', 0x829293, u, sill + 0.58, width, 0.035, 0.09)

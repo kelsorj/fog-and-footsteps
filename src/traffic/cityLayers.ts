@@ -59,6 +59,7 @@ export function drawLayer(
   pos: Position,
   hits: [number, number, string][],
   zoom: number,
+  overlays?: { ferries: boolean; seismic: boolean },
 ) {
   g.save()
   g.strokeStyle = '#10202c'
@@ -81,6 +82,9 @@ export function drawLayer(
       g.stroke()
     }
   }
+  if (!mode && overlays?.seismic)
+    for (const q of live.quakes ?? []) dot(q.point, 'quake:' + q.at, '#f7bc60', Math.max(3, 2 + q.mag))
+  if (!mode && overlays?.ferries) for (const f of live.ferries ?? []) dot(f.point, f.id, '#59effa', 5)
   if (mode === 'bikes') {
     for (const b of live.bikes ?? [])
       dot(
@@ -122,6 +126,28 @@ export function drawLayer(
 }
 
 export function layerDetails(live: Snapshot, id: string) {
+  if (id.startsWith('ferry:')) {
+    const f = live.ferries?.find((f) => f.id === id)
+    if (f)
+      return {
+        point: f.point,
+        lines: [
+          'Ferry · ' + f.id.slice(6).split(':').at(-1),
+          'Route ' + f.route + ' · 511.org · ' + stamp(f.at),
+          routeNotice(live, f.agency, f.route),
+        ],
+      }
+    return
+  }
+  if (id.startsWith('quake:')) {
+    const q = live.quakes?.find((q) => 'quake:' + q.at === id)
+    if (q)
+      return {
+        point: q.point,
+        lines: ['M' + q.mag.toFixed(1) + ' · ' + q.place, 'USGS · ' + date.format(q.at * 1000) + ' PT'],
+      }
+    return
+  }
   if (id.startsWith('bike:')) {
     const b = live.bikes?.find((b) => b.id === id)
     if (!b) return
@@ -152,4 +178,12 @@ export function layerDetails(live: Snapshot, id: string) {
       '511.org · ' + stamp(live.roadAt),
     ],
   }
+}
+
+export function routeNotice(live: Snapshot, agency: string, route: string) {
+  const code = agency + ' ' + route
+  const active = live.disruptions?.find((a) => a.routes.includes(code))
+  if (!active) return ''
+  const summary = active.detail && /alert$/i.test(active.title) ? active.detail : active.title
+  return '511 · ' + (summary.length > 120 ? summary.slice(0, 118) + '…' : summary)
 }

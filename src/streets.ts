@@ -43,6 +43,13 @@ export function shadow(b: Batch, x: number, z: number, w: number, d: number, dy 
 }
 
 function lamp(b: Batch, x: number, z: number, y: number, side: number) {
+  // A terrain-following warm pool uses no per-light shadows.
+  const pool = (u: number, v: number): V => {
+    const a = x + u,
+      c = z + side * (2.62 + v)
+    return [a, b.at(a, c) + 0.051, c]
+  }
+  b.quad('lampPool', white, pool(-5, -4), pool(-5, 4), pool(5, 4), pool(5, -4))
   b.post(iron, x, y, z, 7.3, 0.132, 'metal')
   b.solid('cone', iron, x, y + 0.6, z, 0.39, 1.2, 0.39)
   for (const dy of [0.05, 0.3, 1.05, 5.6, 6.95, 7.18]) b.post(iron, x, y + dy, z, 0.092, 0.245, 'metal')

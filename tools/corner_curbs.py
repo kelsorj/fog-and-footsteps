@@ -54,7 +54,7 @@ def encode(corners):
         x, z = round(10 * x), round(10 * z)
         # For perpendicular strokes the smooth minimum offsets their
         # bisector by blend*sqrt(2)/4, versus radius*(sqrt(2)-1) for an arc.
-        blend = round(20 * min(4.8, max(1.4, (4 - 2 * np.sqrt(2)) * radius)))
+        blend = round(20 * min(6.6, max(1.4, (4 - 2 * np.sqrt(2)) * radius)))
         if blend == 60:
             continue
         for u in range((x - 60) // 2500, (x + 60) // 2500 + 1):
@@ -71,7 +71,7 @@ def encode(corners):
     return buf
 
 
-def bake(lines, points):
+def surveyed(lines, points):
     nodes = cKDTree([p for p, names in points.values() if len(names) > 1])
     near = [(p, r) for line in lines for p, r in arcs(line) if nodes.query(p)[0] <= 23]
     # Nearby candidates for the same corner are ambiguous. Do not average
@@ -80,5 +80,4 @@ def bake(lines, points):
         cKDTree([p for p, _ in near]).query([p for p, _ in near], k=2)[0][:, 1] >= 6
     )
     corners = [c for c, ok in zip(near, isolated) if ok]
-    OUTPUT.write_bytes(encode(corners))
-    print(len(corners), "surveyed curb returns")
+    return corners
