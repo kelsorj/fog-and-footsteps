@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112002000',
+    image: 'clayround',
+    title: 'Clay and Mason',
+    note: 'The arch opens onto a deep stair beside the garage and a curved corner bay.',
+    id: '0036221',
+    shot: '3182023935393209',
+  },
+  {
+    code: '060750112002000',
+    image: 'masondawson',
+    title: 'Above Dawson Place',
+    note: 'The principal stair is separated from the low downhill door by the gray basement wall.',
+    id: '0020854',
+    shot: '188670153188515',
+  },
+  {
+    code: '060750112002000',
+    image: 'dawsonsteps',
+    title: 'Dawson steps',
+    note: 'The narrow house has a stair beside the large window and shrubs at the alley.',
+    id: '0097544',
+    shot: '1505595359949265',
+  },
+  {
     code: '060759805011001',
     image: 'yosemitemarsh',
     title: 'Yosemite Marsh',

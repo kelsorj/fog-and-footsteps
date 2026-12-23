@@ -1,3 +1,4 @@
+import { powellUpper } from './powellUpper'
 import { powellNorth } from './powellNorth'
 import { fairmontBlock } from './fairmontBlock'
 import { taylorNorth } from './taylorNorth'
@@ -93,7 +94,7 @@ export function architecture(
     const { p, id, base } = item
     const r = random(Number(id))
     if (physics && (
-      powellNorth(b, physics, item, facades) ||
+      powellUpper(b, physics, item) || powellNorth(b, physics, item, facades) ||
       taylorNorth(b, physics, item) || fairmontBlock(b, physics, item) ||
       parkHouse(b, physics, item) || chapterHouse(b, physics, item) || nobHillSite(b, physics, item) ||
       taylorFronts(b, physics, item) || pineRow(b, physics, item) || pineWest(b, physics, item) ||

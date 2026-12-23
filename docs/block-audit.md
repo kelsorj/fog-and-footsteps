@@ -61,6 +61,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Sacramento near Powell | 1,147 | 5 | Entered the Brocklebank drive and climbed three recessed stairs. Walked both sidewalks and approached both Powell shutters and the neighboring doors. |
 | Oxford near Wayland | 1,156 | 3 | Tested 22 approaches and returns to individual entrances and garages. Checked the Wayland side of the corner house. |
 | Yosemite Marsh | 1,156 | 1 | Approached both modeled doors and checked the footprint from Oxford and the park path. |
+| Mason at Dawson | 1,159 | 3 | Climbed two Mason stairs and went through the Clay arch. Checked both sidewalks, the basement doors, garage and corner. |
+
+## Mason at Dawson
+
+At [Mason and Dawson Place](http://127.0.0.1:5175/blocks.html#060750112002000), two recessed entrances now follow the slope. The Clay corner has a garage, a curved bay and an arched stair. Ironwork and plants are simplified. The cameras assigned to the two interior lots showed other buildings, so those lots remain open.
+
+Clay and Mason ([before](../public/audit/changes/clayround-before.png), [after](../public/audit/changes/clayround-after.png)) · Above Dawson Place ([before](../public/audit/changes/masondawson-before.png), [after](../public/audit/changes/masondawson-after.png)) · Dawson steps ([before](../public/audit/changes/dawsonsteps-before.png), [after](../public/audit/changes/dawsonsteps-after.png))
 
 ## Yosemite Marsh
 

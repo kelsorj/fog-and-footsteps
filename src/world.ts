@@ -334,6 +334,7 @@ import { CityRoofs, raisedRoof } from './cityRoofs'
 import { measuredHeight, measuredPlan, measuredRoof, recordProfile } from './surveyLevels'
 import { lincolnHigh } from './lincolnHigh'
 import { clayAtMason } from './clayAtMason'
+import { powellUpperWorld } from './powellUpper'
 import { oxfordHome, oxfordPlan } from './oxfordHomes'
 import { clearStreetLot, roadsideCover } from './roadsideSites'
 import { junipero, juniperoCuts, juniperoPaving } from './junipero'
@@ -834,6 +835,7 @@ function architecture(
           near && santiagoStairs(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         moragaCorner(batch, item, near) ??
         clayAtMason(batch, item, near) ??
+        powellUpperWorld(batch, item, near, near && (id === '0097544' || id === '0036221') ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordHome(batch, item, near) ??
         roadsideCover(batch, item, near) ??
         junipero(batch, item, near, entry.owned,

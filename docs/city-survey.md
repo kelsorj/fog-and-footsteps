@@ -10,7 +10,7 @@
 
 The [neighborhood report](visual-coverage.md) separates usable street detail, blocked views and overhead-only comparisons for each neighborhood. Run `npm run survey:coverage` after updating either log.
 
-As of December 23, 2026, **1,156 of 176,347 buildings (0.6555%) have passed all five street checks**. The 24,162 comparisons include two views of Unity Plaza and 24,160 pairs across 16,987 buildings. Street photographs showed usable detail for 15,309 buildings (8.68% of the city), including 10,948 original differences and 4,361 partial assessments. Another 1,678 had blocked or misaligned street views. The remaining 159,360 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
+As of December 23, 2026, **1,159 of 176,347 buildings (0.6572%) have passed all five street checks**. The 24,165 comparisons include two views of Unity Plaza and 24,163 pairs across 16,990 buildings. Street photographs showed usable detail for 15,312 buildings (8.68% of the city), including 10,951 original differences and 4,361 partial assessments. Another 1,678 had blocked or misaligned street views. The remaining 159,357 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
 
 ### Street verification
 
@@ -109,6 +109,10 @@ Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/
 At [Yosemite Marsh](http://127.0.0.1:5175/blocks.html#060759805011001), the [city restroom inventory](https://www.sfrecpark.org/DocumentCenter/View/1515/Taskforce-Report-PDF#page=43) locates a real low structure at the court. The modeled roof reaches 82.12 m, well below the tree canopy. The available images do not establish the door arrangement. No pass was added for the park.
 
 Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [bhousel · 2016-10-04](https://www.mapillary.com/app/?pKey=2592816737685153), [bhousel · 2016-10-04](https://www.mapillary.com/app/?pKey=1175030369592503).
+
+At [Mason and Dawson Place](http://127.0.0.1:5175/blocks.html#060750112002000), two recessed entrances now follow the slope. The Clay corner has a garage, a curved bay and an arched stair. Ironwork and plants are simplified. The cameras assigned to the two interior lots showed other buildings, so those lots remain open.
+
+Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [GoProMAX3M · 2022-06-10](https://www.mapillary.com/app/?pKey=3182023935393209), [WavyPanels · 2021-08-11](https://www.mapillary.com/app/?pKey=188670153188515), [GoProMAX3M · 2022-06-08](https://www.mapillary.com/app/?pKey=1505595359949265).
 
 At [1000 California](http://127.0.0.1:5175/survey.html#4556000/0001136), the [Flood Mansion](https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf) had a shop in place of its front steps. The rebuilt club uses the 2023 USGS roof elevations. I compared the [main entrance](https://www.mapillary.com/app/?pKey=766379542868202) and [service gate](https://www.mapillary.com/app/?pKey=1804233343551624) by marker_geo1, the [rear](https://www.mapillary.com/app/?pKey=307260864527440) by WavyPanels and the [Sacramento corner](https://www.mapillary.com/app/?pKey=206589228393805), [Mason wing](https://www.mapillary.com/app/?pKey=159885549843916), [southeast](https://www.mapillary.com/app/?pKey=532015242169325) and [southwest](https://www.mapillary.com/app/?pKey=174836181809234) views by GoProMAX3M on Mapillary ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Only the primary comparison counts in the log.
 

@@ -401636,6 +401636,111 @@
           "recordedZ": 7437.9
         }
       }
+    },
+    {
+      "id": "0020854",
+      "segment": "4617000",
+      "angle": 4,
+      "baseline": "5d78c99080d3f58c82a43fcd3193df7a4e88b896",
+      "source": "a504d9af58643b6a0712d6ec69f8764977c3ebc4b3eb3ae0efe654584a9c7902",
+      "date": "2021-08-11",
+      "photo": "a042f52781ccf935f0ce2036126db192fb79019d84cb03a31578e9b0a57505cc",
+      "model": "1c431d9f7728ec7b38603b980047a81ec9ecd224eda8e85d30f6ab3a9c35b703",
+      "yaw": 0,
+      "note": "Red brick and repeating sash windows filled the stair and the basement doorway. The upper windows were flat.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-over-dawson",
+        "model": "53aba3f401616012cfac1d434c846a19abb0d48e56cfbbd6bc5f574a43fe50ec",
+        "note": "Compared the steps with the three overhanging bays, paired low windows and downhill fire escape in an additional Mason view. Built a walkable stair and landing. The fire escape, lights and paintwork are simplified.",
+        "registration": {
+          "source": "a504d9af58643b6a0712d6ec69f8764977c3ebc4b3eb3ae0efe654584a9c7902",
+          "x": -145.06,
+          "z": -158.2,
+          "yaw": 0,
+          "recordedX": -145.06,
+          "recordedZ": -158.2
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "53aba3f401616012cfac1d434c846a19abb0d48e56cfbbd6bc5f574a43fe50ec",
+          "use": "Residential DAGid_77261_20261208. Broad residential entrance on Mason uphill from the narrower house at Dawson Place.",
+          "roof": "The 2023 USGS points show a nearly level roof around 90.3 m, roughly two meters higher than the narrow house to the north.",
+          "windows": "Three projecting bays above pale paired windows. The darker basement has a pair of grilles downhill and a smaller opening uphill.",
+          "doors": "A centered recessed stair flanked by wall lamps, with a separate low door immediately downhill from the stair.",
+          "access": "Climbed the Mason stair to x = -134.50. The closed walls beside the entrance stop movement at x = -139.02 and -139.07. Traversed Mason from z = -153 to -198.73 and back."
+        }
+      }
+    },
+    {
+      "id": "0097544",
+      "segment": "4617000",
+      "angle": 4,
+      "baseline": "5d78c99080d3f58c82a43fcd3193df7a4e88b896",
+      "source": "f91a8c6df683f1443a23c0560fb1c27dc15f2d1824c845c8e00e869cda15a105",
+      "date": "2022-06-08",
+      "photo": "34eaf20fdf54004f657976a8fad6c039fe33f038129b49952c5816b522265f05",
+      "model": "bee7be42d3ce858ad1450de0026dc53fffd850a5aa3291541cd02e63ef01315a",
+      "yaw": 0,
+      "note": "The upper bays extended to the sidewalk, with a lone front door replacing the inset steps, large window and shrubs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-at-dawson",
+        "model": "f264f81e2ac80f27f0bb7e92d71fe252885ceacc4bf5f221bf40d13fa75ad295",
+        "note": "Compared the approach from downhill and the adjoining wider house. Rebuilt the clapboard front with two upper bays, an exposed brick base and a recessed entrance. Shrubs, window trim and the less-visible alley side are approximate.",
+        "registration": {
+          "source": "f91a8c6df683f1443a23c0560fb1c27dc15f2d1824c845c8e00e869cda15a105",
+          "x": -145.76,
+          "z": -169.35,
+          "yaw": 0,
+          "recordedX": -145.76,
+          "recordedZ": -169.35
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f264f81e2ac80f27f0bb7e92d71fe252885ceacc4bf5f221bf40d13fa75ad295",
+          "use": "Residential DAGid_77262_20261208. Narrow residence on the uphill side of Dawson Place, with an entrance on Mason.",
+          "roof": "The 2023 USGS returns place the roof near 88.1 m, below the cornice of the house to its south.",
+          "windows": "Two pale faceted bays begin above the first story. A wide three-light window faces the lower end of Mason beside the stairs.",
+          "doors": "A short flight rises between shrubs to a door beneath the uphill bay. The lower bay sits above a window and brick foundation.",
+          "access": "Climbed from Mason to the upper landing at x = -134.51. Approaching the window side stops at x = -138.05. Walked past both sides of the corner along Mason and Dawson Place."
+        }
+      }
+    },
+    {
+      "id": "0036221",
+      "segment": "4617000",
+      "angle": 4,
+      "baseline": "5d78c99080d3f58c82a43fcd3193df7a4e88b896",
+      "source": "a44d722de7f6a290e7cd87ecfa9840dc3615197f501744ab92e6951a49e29b55",
+      "date": "2022-06-10",
+      "photo": "6e1f89ce0f45a1310d220f8c91cb0e7329a449fefdbb7fd6663a011c472cb3ee",
+      "model": "44cdac3aa11dfecbbde978ca3f2965adc1492cf273659455ebe7ef6e44445064",
+      "yaw": 1.57,
+      "note": "Multiple flat walk-in doors replaced the high arched stair, garage and projecting round corner. The Mason side showed an extra street door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-round-corner",
+        "model": "f006eb413d09886322442adcf4bea74d675b9691608fc1fe330b187c47cb8a9f",
+        "note": "Compared Clay, Mason and the side facing Dawson Place. Added the round bay above the garage level, a deep stair, railings, grilles and separate upper bays. The arched trim and metalwork are simplified.",
+        "registration": {
+          "source": "a44d722de7f6a290e7cd87ecfa9840dc3615197f501744ab92e6951a49e29b55",
+          "x": -133.99,
+          "z": -205.28,
+          "yaw": 1.57,
+          "recordedX": -133.99,
+          "recordedZ": -205.28
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f006eb413d09886322442adcf4bea74d675b9691608fc1fe330b187c47cb8a9f",
+          "use": "Residential DAGid_77263_20261208. Corner home at Clay and Mason with a Clay entrance beneath an arch.",
+          "roof": "The 2023 USGS returns cover this corner with a flat roof around 84.5 m. The round corner and projecting window bays carry a continuous cornice.",
+          "windows": "A three-story curved bay wraps the corner. The Mason wall has paired windows with grilles and projecting bays flanking the upper fire escape.",
+          "doors": "Steps rise to the recessed Clay door beneath the pale arch. A separate paneled garage with a transom sits at street level toward Mason.",
+          "access": "Climbed from Clay to the inner door at z = -190.60. The garage and adjacent wall stop movement at z = -197.65. Walked both ways around the corner and checked three closed Mason bays at x = -138.62."
+        }
+      }
     }
   ]
 }
