@@ -78,6 +78,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Washington and Powell | 1,236 | 5 | Walked Powell both ways and reached the entrances on Powell, Washington and Codman. |
 | Washington between Codman and Wetmore | 1,240 | 4 | Walked Washington both ways, checked the recessed landings and walked the connecting alleys. |
 | Washington between Wetmore and Mason | 1,246 | 6 | Walked Mason and Washington in both directions and checked the steps from the sidewalk. The three adjacent blocks had 50 approaches and 16 street and alley trials. |
+| Washington west of Taylor | 1,252 | 6 | Completed six through walks and 56 return probes of stairways, garden edges, entrances and garages. |
+
+## Washington west of Taylor
+
+On [Washington, Taylor and Jackson](http://127.0.0.1:5175/blocks.html#060750108003006), six of sixteen new comparisons pass the five checks. Nine still need clearer evidence and a wall and trees conceal the rear building. Four interior lots have no usable view. The sloped Washington landing was raised and an extra trunk was removed from the red service door.
+
+Gabled entry ([before](../public/audit/changes/washgable-before.png), [after](../public/audit/changes/washgable-after.png)) · Twin garages ([before](../public/audit/changes/taylorochre-before.png), [after](../public/audit/changes/taylorochre-after.png)) · Jackson bays ([before](../public/audit/changes/jacksoncedar-before.png), [after](../public/audit/changes/jacksoncedar-after.png)) · Red arch on Jackson ([before](../public/audit/changes/jacksonred-before.png), [after](../public/audit/changes/jacksonred-after.png))
 
 ## Washington between Wetmore and Mason
 

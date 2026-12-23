@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108003006',
+    image: 'washgable',
+    title: 'Gabled entry',
+    note: 'A brick surround, steps and recessed landing sit under a tiled gable.',
+    id: '0008485',
+    shot: '1936917787085634',
+  },
+  {
+    code: '060750108003006',
+    image: 'taylorochre',
+    title: 'Twin garages',
+    note: 'Glazed doors and a transom sit between matching garage fans.',
+    id: '0012443',
+    shot: '722377357362533',
+  },
+  {
+    code: '060750108003006',
+    image: 'jacksoncedar',
+    title: 'Jackson bays',
+    note: 'Two brown projections stand over a garage and a sheltered entrance.',
+    id: '0022118',
+    shot: '203985438688096',
+  },
+  {
+    code: '060750108003006',
+    image: 'jacksonred',
+    title: 'Red arch on Jackson',
+    note: 'The front bay stands on a red arch beside the garage.',
+    id: '0070035',
+    shot: '1970143750395988',
+  },
+  {
     code: '060750112001002',
     image: 'shephardgate',
     title: 'Shephard gate',

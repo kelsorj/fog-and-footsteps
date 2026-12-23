@@ -343,6 +343,7 @@ import { oxfordNorth } from './oxfordNorth'
 import { southernMore } from './southernMore'
 import { taylorRest } from './taylorRest'
 import { upperMore, upperMoreSite } from './upperMore'
+import { taylorWest } from './taylorWest'
 import { oxfordRear } from './oxfordRear'
 import { southernNext } from './southernNext'
 import { powellUpperWorld } from './powellUpper'
@@ -854,6 +855,7 @@ function architecture(
         southernMore(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorRest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordRear(batch, item, near) ??
         southernNext(batch, item, near) ??
         oxfordNorth(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1904,6 +1906,10 @@ export class CityWorld {
               // Clay at Taylor. The young tree stands uphill of the driveway.
               : key === '-2_-1' ? trees.map(([x, z]): Point =>
                 x === -331.7 && z === -210.9 ? [-337.63, -210.9] : [x, z])
+              // Washington west of Taylor. Move the trunk beside the gable
+              // and clear the duplicated planting in front of the red door.
+              : key === '-2_-2' ? trees.filter(([x, z]) => x !== -346.1 || z !== -308.7)
+                .map(([x, z]): Point => x === -373.3 && z === -307.8 ? [-369.15, -307.8] : [x, z])
               : key === '-37_19' ? sloatCafeTrees(trees)
               // Match the planted edges of the driveways on east 44th.
               : key === '-36_7' ? trees.map(([x, z]): Point =>
