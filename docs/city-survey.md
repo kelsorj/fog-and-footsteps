@@ -10,7 +10,7 @@
 
 The [neighborhood report](visual-coverage.md) separates usable street detail, blocked views and overhead-only comparisons for each neighborhood. Run `npm run survey:coverage` after updating either log.
 
-As of December 23, 2026, **1,129 of 176,347 buildings (0.6402%) have passed all five street checks**. The 24,130 comparisons include two views of Unity Plaza and 24,128 pairs across 16,967 buildings. Street photographs showed usable detail for 15,288 buildings (8.67% of the city), including 10,925 original differences and 4,363 partial assessments. Another 1,679 had blocked or misaligned street views. The remaining 159,380 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
+As of December 23, 2026, **1,132 of 176,347 buildings (0.6419%) have passed all five street checks**. The 24,134 comparisons include two views of Unity Plaza and 24,132 pairs across 16,971 buildings. Street photographs showed usable detail for 15,292 buildings (8.67% of the city), including 10,929 original differences and 4,363 partial assessments. Another 1,679 had blocked or misaligned street views. The remaining 159,376 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
 
 ### Street verification
 
@@ -77,6 +77,10 @@ Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/
 At [1040 Mason](http://127.0.0.1:5175/blocks.html#060750112004000), three bays and a dark arch replace a blank ground floor. Two plum-coloured trees stand alongside the planters. The short curb between the alleys now retains its sidewalk. The Mason carriageway holds a consistent 11.7 m span at Malvina Place and the alley is 5.94 m wide.
 
 Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [GoProMAX3M · 2022-06-08](https://www.mapillary.com/app/?pKey=2547553772052418), [GoProMAX3M · 2022-06-08](https://www.mapillary.com/app/?pKey=151893160920499), [GoProMAX3M · 2022-06-08](https://www.mapillary.com/app/?pKey=702319744361636), [milam · 2025-07-22](https://www.mapillary.com/app/?pKey=755149646904161).
+
+On [Taylor north of Sacramento](http://127.0.0.1:5175/blocks.html#060750112004001), four buildings now have individual street entrances. The low cottage remains open because the private door is hidden. The other three passed the five building checks.
+
+Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [WavyPanels · 2021-08-11](https://www.mapillary.com/app/?pKey=913037145957334), [GoProMAX3M · 2022-06-08](https://www.mapillary.com/app/?pKey=1195931270996226), [GoProMAX3M · 2022-06-08](https://www.mapillary.com/app/?pKey=2659035384232770), [GoProMAX3M · 2022-06-08](https://www.mapillary.com/app/?pKey=834089434310003).
 
 At [1000 California](http://127.0.0.1:5175/survey.html#4556000/0001136), the [Flood Mansion](https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf) had a shop in place of its front steps. The rebuilt club uses the 2023 USGS roof elevations. I compared the [main entrance](https://www.mapillary.com/app/?pKey=766379542868202) and [service gate](https://www.mapillary.com/app/?pKey=1804233343551624) by marker_geo1, the [rear](https://www.mapillary.com/app/?pKey=307260864527440) by WavyPanels and the [Sacramento corner](https://www.mapillary.com/app/?pKey=206589228393805), [Mason wing](https://www.mapillary.com/app/?pKey=159885549843916), [southeast](https://www.mapillary.com/app/?pKey=532015242169325) and [southwest](https://www.mapillary.com/app/?pKey=174836181809234) views by GoProMAX3M on Mapillary ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Only the primary comparison counts in the log.
 

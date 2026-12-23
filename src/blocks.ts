@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112004001',
+    image: 'taylorblue',
+    title: 'Blue bay on Taylor',
+    note: 'The upper bay clears a separate garage and arched gate.',
+    id: '0131066',
+    shot: '913037145957334',
+  },
+  {
+    code: '060750112004001',
+    image: 'taylorcottage',
+    title: 'Taylor cottage',
+    note: 'Low gable, barred windows and a narrow street gate. The door behind the gate is still hidden.',
+    id: '0084072',
+    shot: '1195931270996226',
+  },
+  {
+    code: '060750112004001',
+    image: 'taylorrose',
+    title: 'Rose bays on Taylor',
+    note: 'Two tiers of angled bays above a dark entrance and a second red door.',
+    id: '0057225',
+    shot: '2659035384232770',
+  },
+  {
+    code: '060750112004001',
+    image: 'taylorgray',
+    title: 'Taylor steps',
+    note: 'The square bay sits above a basement beside a recessed stair you can climb.',
+    id: '0082819',
+    shot: '834089434310003',
+  },
+  {
     code: '060750112004000',
     image: 'malvinamason',
     title: '1040 Mason',

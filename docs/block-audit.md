@@ -53,6 +53,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Grace Cathedral | 1,128 | 2 | Reached the cathedral doors from Taylor and California and the chapel from Jones. Walked both ways through 1231 Sacramento and along the Taylor facade. |
 | Huntington Park | 1,128 | 0 | Walked both ways on each side of the handrails at all three stairs and along the three adjoining sidewalks. The service door remains unverified. |
 | Mason and Malvina | 1,129 | 1 | Reached 1040 from two positions, walked the Mason sidewalk both ways and followed Malvina west. |
+| Taylor north of Sacramento | 1,132 | 4 | Walked past the four homes in both directions, reached the blue and rose entrances and climbed the recessed stairs at the gray house. |
+
+## Taylor north of Sacramento
+
+On [Taylor north of Sacramento](http://127.0.0.1:5175/blocks.html#060750112004001), four buildings now have individual street entrances. The low cottage remains open because the private door is hidden. The other three passed the five building checks.
+
+Blue bay on Taylor ([before](../public/audit/changes/taylorblue-before.png), [after](../public/audit/changes/taylorblue-after.png)) · Taylor cottage ([before](../public/audit/changes/taylorcottage-before.png), [after](../public/audit/changes/taylorcottage-after.png)) · Rose bays on Taylor ([before](../public/audit/changes/taylorrose-before.png), [after](../public/audit/changes/taylorrose-after.png)) · Taylor steps ([before](../public/audit/changes/taylorgray-before.png), [after](../public/audit/changes/taylorgray-after.png))
 
 ## Mason and Malvina
 

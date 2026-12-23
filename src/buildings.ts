@@ -1,3 +1,4 @@
+import { taylorNorth } from './taylorNorth'
 import { parkHouse } from './huntingtonPark'
 import { chapterHouse, cathedralWings } from './graceCampus'
 import { nobHillSite } from './nobHillSites'
@@ -110,6 +111,7 @@ export function architecture(
     const r = random(Number(id))
     const fair = !!physics && id === '0000210'
     if (physics && (
+      taylorNorth(b, physics, item) ||
       parkHouse(b, physics, item) || chapterHouse(b, physics, item) || nobHillSite(b, physics, item) ||
       taylorFronts(b, physics, item) || pineRow(b, physics, item) || pineWest(b, physics, item) ||
       masonRow(b, physics, item) || hillBuilding(b, physics, item)

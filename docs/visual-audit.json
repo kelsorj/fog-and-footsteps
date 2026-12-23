@@ -399428,7 +399428,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "833b2af38c83d66d20a943e49fac3ba640c29d1fe409697870220bbf717fa5ff",
+        "model": "80aa877210c71d63ed0a09157166c8a45fdf87e51411dbb7de6705a073a054a9",
         "note": "Checked the canopy against two different passes. Its position is approximate, the gold crest is simplified and the drive recess is closed. Retained the existing Mason photo panel.",
         "registration": {
           "source": "b80b241ab5afd76027286c7a45aaa270026e8c63e90f128b288dee49cf697db5",
@@ -399440,7 +399440,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "833b2af38c83d66d20a943e49fac3ba640c29d1fe409697870220bbf717fa5ff",
+          "render": "80aa877210c71d63ed0a09157166c8a45fdf87e51411dbb7de6705a073a054a9",
           "use": "Residential DAGid_77233_20261208. Residential entrance identified by the lettering on the black awning at 1100 Sacramento.",
           "roof": "Many rows above the broad second-floor cornice, a flat main roof near 124 m and a raised inset top near 127.7 m from the laser survey.",
           "doors": "Arched single entrance under a shallow black and gold canopy, lights to each side and a separate vehicle opening at the far west end.",
@@ -399463,7 +399463,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "nob-hill-fronts",
-        "model": "48ba4165c0f862e7dae85cd67608dcf0fc3c89819b5d35eed0146c1c52697559",
+        "model": "adb9ea562a34ecc23bd0a0610ac37507e3bd3d3d9ebf0b4357a13bf4a85277e7",
         "note": "Rechecked the three entrances from the 2022 camera and the stepped top against laser returns. The upper railings and awning trim are simplified.",
         "registration": {
           "source": "253fa4a55622968b9d2dcc12e4ca5ec3beccb92f58534e729b5b88c0280528a8",
@@ -399475,7 +399475,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "48ba4165c0f862e7dae85cd67608dcf0fc3c89819b5d35eed0146c1c52697559",
+          "render": "adb9ea562a34ecc23bd0a0610ac37507e3bd3d3d9ebf0b4357a13bf4a85277e7",
           "use": "Residential DAGid_77255_20261208. Residential frontage numbered 1130 between the white bows and the pale pink entrance on Sacramento.",
           "roof": "Two projecting stacks over the entry floor and a short window row. The 108.1 m roof has a set-back upper volume reaching 110.9 m.",
           "doors": "Three black doors. The wider center entrance has a dark curved hood marked 1130 and a narrow service door to either side.",
@@ -400514,7 +400514,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "huntington-park-house",
-        "model": "18e45937800d918cb5049375388d5c7d4d87e95e139d3b0f29e69c803232562e",
+        "model": "3c2679ceb46be5697acda33110cfe209d335f405473ee8c9c17bc1df721821e9",
         "note": "Compared the Taylor frontage again and checked the roof from California. The red hipped roof rises from 92.96 to about 93.76 m. A dark fascia frames the lighter walls. Walked both sides of the Taylor stair. The hedges conceal the lower facade, door and its approach. The reference from the east was in the tunnel. The door check stays open.",
         "registration": {
           "source": "5e773cdc031ce1f05920e38b70fb80b9d5f22d2f96b712b938b5d3bc7ad5fb54",
@@ -400540,7 +400540,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "malvina-mason",
-        "model": "0bd6eda86ebbb67f2e0043c1ed74f539204c13077e8049ebe4802cb4f2bbbb11",
+        "model": "b6b205f9e8c914326d479ac272d6376f5d2f3ff915b52fe5f2b51688d46d1229",
         "note": "Compared the upper and lower Mason approaches and the close view of the number over the arched entrance. The three projecting bays, peach walls and two burgundy trees now align with the street views. Trim profiles and vegetation are simplified. The alley paving still changes colour.",
         "registration": {
           "source": "54a8088a0909e4b6ce4a2821bd03ed346ffbb261c313106ee29500fdb4c66b1f",
@@ -400552,12 +400552,143 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "0bd6eda86ebbb67f2e0043c1ed74f539204c13077e8049ebe4802cb4f2bbbb11",
+          "render": "b6b205f9e8c914326d479ac272d6376f5d2f3ff915b52fe5f2b51688d46d1229",
           "use": "Residential DAGid_77257_20261208. Apartments at 1040 Mason with a single shared entrance on the slope.",
           "roof": "The 2023 lidar separates a low flat roof near 97.2 m and an inset volume near 100.1 m, behind the cornice.",
           "windows": "Five rows of projecting faceted bays above a flat base, with dark divided lights and a stepped lower window row following the slope.",
           "doors": "A single dark arched entry between pale jambs, with a gold 1040 above the door and planting on each side.",
           "access": "Walked uphill and downhill past the planters at x = -154.5 and along Malvina to x = -194.3. Reached the door from two starting points at z = -164.2 and stopped at x = -157.23."
+        }
+      }
+    },
+    {
+      "id": "0131066",
+      "segment": "12442000",
+      "angle": 4,
+      "baseline": "8c111c05fda03317fe667360d83a6616170abb24",
+      "source": "9694a42a62b8361b13d03e13b97de35e00b641b499727f954e8128509a02b980",
+      "date": "2021-08-11",
+      "photo": "c62733684d71adf0fa38e406f2540bc006d2caef57ce43f500d1423b2728cfb9",
+      "model": "8a66196f7f22174705c4a744b114cc535de61e313e9df31bccb9d1ac1ed0d40d",
+      "yaw": 0.006,
+      "note": "A brick projection ran to the sidewalk with no garage or entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-blue-bay",
+        "model": "6ac8a9bea6ff5f91c331263655af0e490ad51ef1139f8e15e7d1fe7eb89f7f0a",
+        "note": "Checked the upper bay, new gray-blue front and arched pedestrian gate from across Taylor. The sidewalk view also shows the vertical gate bars. The relief and crest above the bay are simplified.",
+        "registration": {
+          "source": "9694a42a62b8361b13d03e13b97de35e00b641b499727f954e8128509a02b980",
+          "x": -297.3,
+          "z": -124.07,
+          "yaw": 0.006,
+          "recordedX": -297.3,
+          "recordedZ": -124.07
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6ac8a9bea6ff5f91c331263655af0e490ad51ef1139f8e15e7d1fe7eb89f7f0a",
+          "use": "Residential DAGid_77253_20261208. A home with a separate garage.",
+          "roof": "2023 returns on the main roof are near 97.77 m. The short angled bay starts above the ground floor.",
+          "windows": "A divided upper sash over two narrow slots on the left. Angled windows separated by recessed panels on the right.",
+          "doors": "Tall round arch with a barred entrance on the left and a dark garage under the bay.",
+          "access": "Walked to the arch from Taylor at z = -125.6, stopping at x = -284.29. Walked past both homes in each direction."
+        }
+      }
+    },
+    {
+      "id": "0084072",
+      "segment": "12442000",
+      "angle": 4,
+      "baseline": "8c111c05fda03317fe667360d83a6616170abb24",
+      "source": "122a9f7c42dae1346f708b47199ea559483ebc7d9ebedec46b6a21f0da63b5cb",
+      "date": "2022-06-08",
+      "photo": "c2bbea04c58d47738faa0d901f86a331252fde0a18b777b9e3972ef1d3fd2223",
+      "model": "daece60824337b7b51c00ac173d3fc868b60c28fd31b4b9bad03f3e0870d67f6",
+      "yaw": 0.024,
+      "note": "A two-story tan facade hid the short dark cottage and its narrow gated side access.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-gabled-cottage",
+        "model": "0fa877847b4be86e0a82eba994b134a25df61403224133ded7d98f9d7a7d5a5e",
+        "note": "Checked the front against the view across Taylor and confirmed the gate and projecting bars in the closer July 2025 side view. The interior beyond the gate and carved gable ornament remain simplified. The narrow street gate is visible and reachable. The private entrance beyond it still needs a clear view.",
+        "registration": {
+          "source": "122a9f7c42dae1346f708b47199ea559483ebc7d9ebedec46b6a21f0da63b5cb",
+          "x": -297.32,
+          "z": -131.3,
+          "yaw": 0.024,
+          "recordedX": -297.32,
+          "recordedZ": -131.3
+        }
+      }
+    },
+    {
+      "id": "0057225",
+      "segment": "12442000",
+      "angle": 4,
+      "baseline": "8c111c05fda03317fe667360d83a6616170abb24",
+      "source": "bcb6c527067013e3b2e728745427b4ddee63926ebeea54e1ce59adcc50194cc6",
+      "date": "2022-06-08",
+      "photo": "fcf6f4f3d4373d61c8d435a04aade5b275bb67f6d713b0992448cb216dda2f74",
+      "model": "8f3de2c39fa6e4ac396550bd085f1e22ff0ca5b40f65ea4a768fbfe96a170831",
+      "yaw": -0.137,
+      "note": "The tan flat front lacked the twin angled bays, escape and both street entrances.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-rose-bays",
+        "model": "2a7a932e3cff6745b6aaf1bef016c5c5a5ee728c2babba60c9938a715ca109a6",
+        "note": "Compared the front from two positions across Taylor and approached both entrances. The paired upper projections and separate red door are present. Carved details and metalwork are simplified.",
+        "registration": {
+          "source": "bcb6c527067013e3b2e728745427b4ddee63926ebeea54e1ce59adcc50194cc6",
+          "x": -297.23,
+          "z": -135.31,
+          "yaw": -0.137,
+          "recordedX": -297.23,
+          "recordedZ": -135.31
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2a7a932e3cff6745b6aaf1bef016c5c5a5ee728c2babba60c9938a715ca109a6",
+          "use": "Residential DAGid_77237_20261208. Multiple entrances in a residential frontage.",
+          "roof": "2023 returns near 100.6 m over the front and rear. The bays end below the projecting cornice.",
+          "windows": "Grouped lower windows, a smaller barred window at pavement level and two tiers of canted bays with pale sashes above.",
+          "doors": "A large dark paired entrance beneath a shallow arch at left and a separate narrow red door at right.",
+          "access": "Walked along Taylor in both directions and reached the two doors at x = -284.27, z = -139.01 and -134.31."
+        }
+      }
+    },
+    {
+      "id": "0082819",
+      "segment": "12442000",
+      "angle": 4,
+      "baseline": "8c111c05fda03317fe667360d83a6616170abb24",
+      "source": "0f03b996298a26cddf9d56aea8b11be34ee1ae3babdd0cf82674a3ef4a992d82",
+      "date": "2022-06-08",
+      "photo": "6e5c12a8a9aafc5e2ee8c8bba99b92acc755742104f0d99e803e66050d46a303",
+      "model": "8f57e1b51396ab246b7bebabe2b5008abae2bbd5eb9b39269353df139ad57e35",
+      "yaw": -0.183,
+      "note": "The brick facade had no entrance, stair, basement or projecting bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-square-bay",
+        "model": "f4f76c6f60a72465409e573cbe5c036553e67b67dc3e6e23f0356988f1434325",
+        "note": "Checked the gray facade against two views from Taylor and climbed the modeled recessed stair. White trim and black metal escape are in place. The transom pattern and metalwork remain simplified.",
+        "registration": {
+          "source": "0f03b996298a26cddf9d56aea8b11be34ee1ae3babdd0cf82674a3ef4a992d82",
+          "x": -297.21,
+          "z": -142.74,
+          "yaw": -0.183,
+          "recordedX": -297.21,
+          "recordedZ": -142.74
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f4f76c6f60a72465409e573cbe5c036553e67b67dc3e6e23f0356988f1434325",
+          "use": "Residential DAGid_77238_20261208. Raised residential floors over a low basement.",
+          "roof": "2023 returns cluster around 98.6 m across the main roof. The broad bay has a slightly raised cap at 98.8 m.",
+          "windows": "White three-part window groups on the right with upper openings behind a black fire escape at left and a small basement light below.",
+          "doors": "A deep recessed stair inside a light rectangular surround at left. A lower narrow dark door is set to the right.",
+          "access": "Climbed from Taylor at z = -146.1 into the recessed entry to x = -281.02. Walked in both directions along the sidewalk."
         }
       }
     }
