@@ -48,9 +48,14 @@ For each linked node, record the result of the visual corner and crossing review
 
 ## Pine west of Taylor
 
+Two wings of [Nob Hill Inn](http://127.0.0.1:5175/blocks.html#060750119012000) share a visitor parcel. At 1000 Pine, the [main entrance](../public/audit/changes/innpine-after.png) has a black canopy on two slim posts. The Taylor side gains a painted fire escape, divided windows and sloped lattice. The west wing has its own lower cornice. The flowers and steps behind the gate are simplified.
+
+Nob Hill Inn ([before](../public/audit/changes/innpine-before.png), [after](../public/audit/changes/innpine-after.png)) · West wing ([before](../public/audit/changes/innwing-before.png), [after](../public/audit/changes/innwing-after.png))
+
 On [Pine west of Taylor](http://127.0.0.1:5175/blocks.html#060750119012000), the yellow cleaners (0047445) and the metal and glass building (0022791) were given separate shop and garage fronts. Pine views in 2021 and 2025 and the 2023 roof measurements establish the bay shapes and roof levels. The blue panels use fixed tints. Only the legible business type appears on the sign.
 
 Pine cleaners ([before](../public/audit/changes/yellowcleaners-before.png), [after](../public/audit/changes/yellowcleaners-after.png)) · Glass bays ([before](../public/audit/changes/glasspine-before.png), [after](../public/audit/changes/glasspine-after.png))
+| Nob Hill Inn | 1,117 | 2 | Reached the inn gate, checked the west wing planting and walked both sides of the Pine and Taylor corner. |
 
 ## California Street
 

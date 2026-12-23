@@ -399708,7 +399708,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "5b11015ceab419985f19fcf9a604c4a02fbeaf0a355cf7f718289e236edd3174",
+        "model": "d558cdba28e065ec4c82882ce9378536b71d65ae5ee7a289b55d251f6ca30db1",
         "note": "Used the pale blue finish visible from both sides in July 2025. An August 2021 photograph shows ochre around the same entrance. Construction barriers in the later views are temporary.",
         "registration": {
           "source": "400d19a3e425b2ada8c525ebae3e3e56ae391e9c63f8cade469be5ebef5e3748",
@@ -399720,7 +399720,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "5b11015ceab419985f19fcf9a604c4a02fbeaf0a355cf7f718289e236edd3174",
+          "render": "d558cdba28e065ec4c82882ce9378536b71d65ae5ee7a289b55d251f6ca30db1",
           "use": "Small apartment building with a centered gated entrance and lower windows on either side.",
           "roof": "Two bay levels above broad raised windows and a partly exposed lower level. A reddish cap edges the 80.45 m flat roof.",
           "doors": "A pale round-headed surround frames a black metal entrance between grilled lower windows. Slender side panels sit at both ends.",
@@ -399743,7 +399743,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "6f509204ffab0b9a9ad3147d80345ec009c253004caec6e981926ef48b63a3a6",
+        "model": "14141cd3b24468942672d7fb04bfc5cb83344467fd51d8ae67a78c2f462ce48b",
         "note": "Checked the Pine storefront against July 2025 and August 2021 views, then reviewed the garage and bays from Taylor in 2022 and 2025. Advertising, trim and exact planting distances are approximate.",
         "registration": {
           "source": "d13ba83ee387d50011ce592f62d07ab90284246391c705ba5f379b4a8eb8a772",
@@ -399756,7 +399756,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "6f509204ffab0b9a9ad3147d80345ec009c253004caec6e981926ef48b63a3a6",
+          "render": "14141cd3b24468942672d7fb04bfc5cb83344467fd51d8ae67a78c2f462ce48b",
           "use": "Pine Taylor Market occupies the corner below apartments. The storefront faces Pine while an olive base continues up Taylor.",
           "roof": "Three apartment floors under a projecting cornice over the shop. The roof steps from 82.67 m at the front to 85.52 m uphill.",
           "doors": "A red named awning spans the central shop door and barred display glass. The garage opens on Taylor.",
@@ -399779,7 +399779,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pine-fronts",
-        "model": "8e0652e8427c45feb1163dda07e2cb68ef0a2d9f09011cec51bc63ef5bf9720a",
+        "model": "83b71995a3833b30316b2b79218ea6eb04fa6cfaa3b1f28c76ca79fa916a930d",
         "note": "Compared a July 2025 close view beside the market and an oblique 2021 frame. Added the lower door missed in the wide shot, then checked both approaches. The private space behind the metal gate is obscured and was left plain.",
         "registration": {
           "source": "a1aba5e5d9e5f6bb3f96c87cff325253a6a27b0a2c22dc94ffc63a814f9c3526",
@@ -399791,7 +399791,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "8e0652e8427c45feb1163dda07e2cb68ef0a2d9f09011cec51bc63ef5bf9720a",
+          "render": "83b71995a3833b30316b2b79218ea6eb04fa6cfaa3b1f28c76ca79fa916a930d",
           "use": "Gray residential building between Pine Taylor Market and the blue facade. The dark grilled base is separate from the store.",
           "roof": "Two upper bay levels above raised windows and the recessed gated opening. A dark shallow eave terminates the roof near 81.28 m.",
           "doors": "Wide double gate on the east with a solid middle rail and vertical upper bars. Narrow barred door west of the lower window.",
@@ -399954,7 +399954,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "huntington-exterior",
-        "model": "a293c0391b1f7fab92f31c5480d8c47589f399cf1a8e89829c04f91c2d506d6a",
+        "model": "b15d7880cacf47e5e064e7744510f95e47a3c507fec75769471468d20e42e409",
         "note": "Compared the hotel with three California panoramas and the 2025 Taylor walk. The older registered view shows an earlier valance and ivy. The green canopy, gold monogram and potted topiary follow the restoration photographs. Upper ornament and room bays are simplified. The rear service court is not included.",
         "registration": {
           "source": "16a73cbdb37c1990fc5ee5cb4a0bd0843a6095a016115e3f6566809f3fb3059c",
@@ -399966,7 +399966,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "a293c0391b1f7fab92f31c5480d8c47589f399cf1a8e89829c04f91c2d506d6a",
+          "render": "b15d7880cacf47e5e064e7744510f95e47a3c507fec75769471468d20e42e409",
           "use": "Visitor DAGid_77718_20261208. The Huntington Hotel has its main public entrance at 1075 California and service openings on Taylor.",
           "roof": "Tall brick hotel with a pale balustrade. The main roof is about 131 m, with stepped 135.65 and 139.21 m service volumes over the west wing from 2023 USGS returns.",
           "doors": "Four steps lead to glazed doors beneath a stone arch and projecting green canopy. The east side has a second light-trimmed door. Taylor has a service opening downhill of the brick corner.",
@@ -399989,7 +399989,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "upper-pine",
-        "model": "6864194b58a9e5e1359cf47c933d24136365c14bffbf0972131340ec733fc114",
+        "model": "e7baf7f704ef96a2636e012f187b4da48c641652ef70f7c031ab617718185576",
         "note": "Repeated the view from Pine and checked a July 2025 view from across the road. The paired projecting rooms sit over the shop. The sign keeps the readable business type. Small lettering and the interiors are omitted.",
         "registration": {
           "source": "339653d5f697f3115c6eb891a19b41cec6762f4dde10daedef82534a4fa77ce6",
@@ -400001,7 +400001,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "6864194b58a9e5e1359cf47c933d24136365c14bffbf0972131340ec733fc114",
+          "render": "e7baf7f704ef96a2636e012f187b4da48c641652ef70f7c031ab617718185576",
           "use": "Mixed retail DAGid_77697_20261208. A cleaners occupies the narrow middle storefront with separate doorways serving the upper floors.",
           "roof": "Three floors of front rooms rise above the business to a narrow light cornice. The central roof returns sit close to 81.3 m.",
           "doors": "The pale sign is over a glass door between two low windows. Pairs of dark doors and red brick piers flank the storefront.",
@@ -400024,7 +400024,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "upper-pine",
-        "model": "ed0f0c50c8b3bce5667db6071395b89758e21acca988bc73255acee8fd7b93ec",
+        "model": "0df7e141b85a1a79222c369ee6f15f8d878fc9e4a09b7e02f85a5cc2c04a48ce",
         "note": "Checked again across Pine and obliquely from the east. Restored the dark facade, two elevated glass bays and the gated vehicle opening. The glass uses fixed tints and the gate is closed.",
         "registration": {
           "source": "74ce6674ddd1cb8e0eff74d0833004b5440bd291bd91bdf9cbc3a61aa097b30b",
@@ -400036,12 +400036,82 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "ed0f0c50c8b3bce5667db6071395b89758e21acca988bc73255acee8fd7b93ec",
+          "render": "0df7e141b85a1a79222c369ee6f15f8d878fc9e4a09b7e02f85a5cc2c04a48ce",
           "use": "Mixed retail DAGid_156778_20261208. The visible street level has glazing, an entrance and a driveway. There is no evidence for two signed shops.",
           "roof": "Four stacked projecting levels above the ground floor end near 85.95 m in the 2023 returns. The higher equipment behind the bays is simplified.",
           "doors": "Glazing at the west end, a narrow framed entrance in the center and a wide barred vehicle gate on the east replace the blue awnings.",
           "windows": "A strip of charcoal siding separates two square blue glass stacks. Narrow opening panels alternate between floors with shorter dark screens on the outside.",
           "access": "Reached the ground wall near x = -332.05, z = 94.68 m. Walked east and west behind the two sidewalk trees without hitting the upstairs projections."
+        }
+      }
+    },
+    {
+      "id": "0052447",
+      "segment": "10471000",
+      "angle": 4,
+      "baseline": "7423a209a1d5ed09ff0c4f70f0e9e37fb158589f",
+      "source": "60d06532ddc7242cbc4fc1165141179870e86a1d75a36e6314ec7365214b0543",
+      "date": "2025-07-14",
+      "photo": "1a712729dc5b8b470f14b65c5925b130559857a47d0f5c15652fa4bb43c234f1",
+      "model": "f57b34a008cfdf9ebdcd1978c42d1f685fa6487832640b2b0aa6f09143aa5074",
+      "yaw": -1.54,
+      "note": "A flat stucco apartment elevation with a plain green door stood where the planted west wing should be.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-inn",
+        "model": "208193448fd87c6a35a87259cae083ee44bbce2901b1038ffa3c71e81615334b",
+        "note": "Checked the July 2025 view across Pine against the oblique view from the cleaners and the close window view. Restored the unequal lengths of the two projections, barred basement and lattice flower bed. Plantings and window tracery are simplified.",
+        "registration": {
+          "source": "60d06532ddc7242cbc4fc1165141179870e86a1d75a36e6314ec7365214b0543",
+          "x": -316.49,
+          "z": 114.09,
+          "yaw": -1.54,
+          "recordedX": -316.49,
+          "recordedZ": 114.09
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "208193448fd87c6a35a87259cae083ee44bbce2901b1038ffa3c71e81615334b",
+          "use": "Visitor DAGid_507_20261208. The west wing shares a parcel and the iron-gated visitor entrance next door. No public shop on this frontage.",
+          "roof": "The paired bays share a dentiled cornice over the second full upper row at about 81.35 m. This wing is lower than the adjoining turret.",
+          "doors": "Glazing behind a hedge on the east replaces the standalone shop door. Dark grilles run below the left bay. Visitor entry is under the black canopy on the corner lot.",
+          "windows": "Pale green bows have light divided transoms and cream sills. The left stack extends one floor farther down than the right.",
+          "access": "The walk to the hedge stopped at z = 96.57 m. At x = -318.39 the recessed base is reachable at z = 95.12 m. The public sidewalk is clear in both directions."
+        }
+      }
+    },
+    {
+      "id": "0026817",
+      "segment": "12440000",
+      "angle": 4,
+      "baseline": "7423a209a1d5ed09ff0c4f70f0e9e37fb158589f",
+      "source": "eee5c7b874ead23e8e16dad82ccaed9f63e39843677cb648a38a1fb03d320bf2",
+      "date": "2025-08-07",
+      "photo": "88da9cac8bce6a06cf220e6b2eb41bd80c162edfb27fb2b0d486c6d0a16e458f",
+      "model": "fe20fc3c5fc16568b63a6805e72ee2bd38157a0823f98c9556d521b671335e36",
+      "yaw": -1.72,
+      "note": "A generic apartment corner had a square ground floor bay, flat wall and no hotel entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pine-inn",
+        "model": "4ddd1b156b3ec0a631db59f65fe20f1cba3cd670ae29a05959af9f57c3d34e19",
+        "note": "Checked the corner, both sides of the canopy and two views along Taylor. The hotel has a planted entrance and the lattice follows the grade. The canopy lettering, step detail behind the locked gate and planting are approximate.",
+        "registration": {
+          "source": "eee5c7b874ead23e8e16dad82ccaed9f63e39843677cb648a38a1fb03d320bf2",
+          "x": -306.16,
+          "z": 107.42,
+          "yaw": -1.72,
+          "recordedX": -306.16,
+          "recordedZ": 107.42
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4ddd1b156b3ec0a631db59f65fe20f1cba3cd670ae29a05959af9f57c3d34e19",
+          "use": "Visitor DAGid_507_20261208. The main guest entrance at Pine and Taylor is labeled One Thousand Pine. The neighboring wing shares the visitor parcel.",
+          "roof": "Teal corner turret and angular left stack rise three floors above the entrance to about 83.47 m. The Taylor projections step up over the uphill windows.",
+          "doors": "The black arched canopy says One Thousand Pine along the sides. Slim supports flank the path to a dark iron gate with steps behind it.",
+          "windows": "Cream surrounds and teal panels follow curved glazing at the corner. The Taylor side has narrower arches between projecting stacks and a painted fire escape.",
+          "access": "Walked through the posts to the gate at x = -307.92 and z = 95.12. Walked both directions on Pine near z = 98.4 and on Taylor near x = -301.68."
         }
       }
     }

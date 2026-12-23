@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750119012000',
+    image: 'innpine',
+    title: 'Nob Hill Inn',
+    note: 'The domed awning sits between a rounded turret and a three-sided bay. The One Thousand Pine lettering is on the sides.',
+    id: '0026817',
+    shot: '1878490586044113',
+  },
+  {
+    code: '060750119012000',
+    image: 'innwing',
+    title: 'West wing',
+    note: 'The left bow extends down to the basement grilles. A hedge and lattice screen the window below the right bay.',
+    id: '0052447',
+    shot: '1122169256482744',
+  },
+  {
+    code: '060750119012000',
     image: 'yellowcleaners',
     title: 'Pine cleaners',
     note: 'Two angled yellow bays project over a narrow shop with separate doors to either side.',

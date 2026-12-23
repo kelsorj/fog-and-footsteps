@@ -14,7 +14,7 @@ async function district(t) {
           if (id.endsWith('/src/materials.ts'))
             return `export { cell } from './geometry'
           export const sign = (label) => {
-            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET', 'THE HUNTINGTON HOTEL', '1075', 'H', 'CLEANERS'].includes(label))
+            if (!['1130', 'Eleven Hundred Sacramento Street', 'CROCKER  GARAGE', 'PINE TAYLOR MARKET', 'THE HUNTINGTON HOTEL', '1075', 'H', 'CLEANERS', 'One Thousand Pine'].includes(label))
               throw Error('Unexpected shop sign ' + label)
             return [0,0,1,1]
           }`
@@ -319,12 +319,14 @@ test('Huntington has a four-step California entrance, clear walk and a stepped s
   assert.ok(!replacement.surfaces.has('label'))
 })
 
-test('Pine above Taylor keeps upper bays off the sidewalk and signs on the cleaners', async (t) => {
+test('Pine above Taylor keeps upper bays off the sidewalk and signs on the cleaners and inn', async (t) => {
   const { architecture, measuredRoof, Batch, ground } = await district(t)
   const lots = JSON.parse(readFileSync('public/city/block-0-1.json')).buildings
   for (const [id, x, top] of [
     ['0047445', -325.4, 81.34],
     ['0022791', -330.3, 85.95],
+    ['0026817', -310.25, 83.47],
+    ['0052447', -317.85, 81.35],
   ]) {
     const lot = lots.find((item) => item.id === id)
     const original = structuredClone(lot)
@@ -332,9 +334,10 @@ test('Pine above Taylor keeps upper bays off the sidewalk and signs on the clean
     const batch = new Batch(ground, { leaves: {} })
     architecture(batch, [lot], { wall: (p) => walls.push(p), box() {} })
     assert.deepEqual(lot, original)
-    assert.equal(measuredRoof(lot, x, 95.6), top)
+    assert.equal(measuredRoof(lot, x, 95.35), top)
     assert.equal(measuredRoof(lot, x, 98), lot.base)
-    assert.equal(batch.surfaces.has('label'), id === '0047445')
+    assert.equal(batch.surfaces.has('label'), ['0047445', '0026817'].includes(id))
+    if (id === '0026817') assert.equal(measuredRoof(lot, -303.3, 89.15), top)
     assert.equal(walls.length, 1)
     assert.ok(walls[0].every(([, z]) => z < 95))
     assert.ok(batch.instances.size + batch.surfaces.size <= 15)

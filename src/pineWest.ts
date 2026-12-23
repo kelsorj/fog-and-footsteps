@@ -1,6 +1,6 @@
 // Pine, uphill from Taylor. Keep projecting front rooms out of the walker's ground footprint.
-import { Batch, Wall, roof, type Building, type Point } from './geometry'
-import { bay, ivory, iron, point, type Part } from './houseDetails'
+import { Batch, Wall, cell, roof, type Building, type Point } from './geometry'
+import { arch, bay, bow, railing, shrub, ivory, iron, point, type Part } from './houseDetails'
 import { light, molding } from './hillDetails'
 import { sign } from './materials'
 import type { Walker } from './physics'
@@ -108,6 +108,250 @@ function mirrored(w: Wall, parts: Part[], top: number) {
   w.ledge(metal, 8.94, sill - 0.19, 4.35, 0.34, 0.44, 0.15)
 }
 
+const jade = 0xa6c3b7,
+  teal = 0x619397,
+  bone = 0xf2e3c5
+
+function hedge(w: Wall, world: Walker, u: number, span: number, d: number) {
+  const y = w.b.at(...point(w, u, d))
+  w.ledge(0x889a76, u, y, span, 1.28, 0.68, d)
+  world.box(...w.pt(u, y, d), span, 1.28, 0.68, w.yaw)
+  const n = Math.ceil(span / 1.1)
+  for (let i = 0; i < n; i++) {
+    const x = u + ((i + 0.5) / n - 0.5) * span
+    shrub(w, x, d, 1.45 + 0.23 * Math.sin(i * 6.8))
+    for (let j = 0; j < 6; j++)
+      w.b.solid(
+        'crown',
+        j % 3 ? 0xba5554 : 0xf4bec3,
+        ...w.pt(x + 0.46 * Math.sin(j * 3.78), y + 1.12 + 0.19 * Math.cos(i + j * 2.1), d + 0.47),
+        0.115,
+        0.113,
+        0.127,
+      )
+  }
+  for (let k = 0; k < 2; k++) w.ledge(jade, u, y + 0.61 * k, span, 0.063, 0.07, d + 0.68)
+  for (let i = 0; i < span - 0.32; i += 0.21) {
+    const x = u - span / 2 + i
+    for (const j of [0, 1])
+      w.b.rod(jade, w.pt(x, y + 0.61 * j, d + 0.68), w.pt(x + 0.32, y + 0.61 * (1 - j), d + 0.68), 0.034)
+  }
+}
+
+function innWing(w: Wall, parts: Part[], top: number, world: Walker) {
+  const band = top - 6.69
+  const c = w.len / 2
+  const y = w.b.at(...point(w, 5.67, 0.4))
+  w.face('flat', jade, 0, y - 1, w.len, top - y + 1, 0.018, [0, 0, w.len / 5, (top - y + 1) / 5])
+  light(w, 5.71, band - 3.31, 2.38, 2.95, bone, 3, 0.04)
+  for (const off of [-1.49, 1.49]) w.ledge(bone, 5.71 + off, band - 1.87, 0.21, 3.72, 0.36, 0.25)
+  for (const direction of [-1, 1]) {
+    const u = c + direction * 1.9
+    const lower = direction < 0
+    const start = lower ? band - 3.35 : band
+    const panels = bow(w, parts, u, 3.77, start, top, jade, 3)
+    for (const [j, f] of panels.entries()) {
+      const x = f.len / 2
+      for (let k = lower ? -1 : 0; k < 2; k++) {
+        const base = band + k * 3.345
+        const span = f.len - 0.26
+        light(f, x, base + 0.67, span, 2.18, bone, j === 1 ? 2 : 1)
+        const n = j === 1 ? 7 : 3
+        for (let l = 1; l < n; l++) f.ledge(bone, x + span * (l / n - 0.5), base + 2.57, 0.036, 0.56, 0.06, 0.15)
+      }
+      molding(f, top, bone, true)
+      molding(f, start, bone)
+      f.ledge(0x567f7b, x, top - 0.49, f.len, 0.11, 0.08, 0.035)
+    }
+  }
+  for (let i = 0; i < 3; i++) {
+    const u = 0.73 + i * 1.1
+    light(w, u, y - 0.22, 0.76, band - 3.4 - y, iron, 1, 0.03)
+    for (let l = -2; l <= 2; l++)
+      w.ledge(iron, u + l * 0.14, (band - 3.35 + y) / 2, 0.03, band - 3.35 - y + 0.16, 0.04, 0.22)
+  }
+  hedge(w, world, 5.8, 3.1, 1.11)
+}
+
+// The two Pine wings share a parcel. Only the corner has the arched street entrance.
+function innEntrance(w: Wall, parts: Part[], top: number, world: Walker) {
+  const u = 3.86,
+    y = w.b.at(...point(w, u, 0.2))
+  const dark = 0x212125,
+    reach = 2.71,
+    radius = 1.38,
+    line = y + 2.95
+  arch(w, u, y - 0.25, 1.24, 3.11, 1.3, 0.1, bone, 0x232324)
+  w.face('flat', 0xc2b09f, u - 1.06, y, 2.12, 1.19, 0.144)
+  for (let j = 0; j < 6; j++) w.face('flat', 0x514a44, u - 1.06, y + j * 0.19, 2.12, 0.061, 0.165)
+  for (let i = -13; i <= 13; i++) w.ledge(dark, u + i * 0.09, y + 1.37, 0.032, 2.81, 0.047, 0.242)
+  w.ledge(dark, u, y + 1.05, 2.33, 0.12, 0.09, 0.248)
+  w.ledge(dark, u, y + 2.79, 2.33, 0.12, 0.09, 0.248)
+  const pt = (i: number, j: number) => {
+    const a = (i * Math.PI) / 16,
+      b = (j * Math.PI) / 10
+    return w.pt(
+      u + radius * Math.cos(a) * Math.cos(b),
+      line + 1.16 * Math.sin(a),
+      reach + 1.08 * Math.cos(a) * Math.sin(b),
+    )
+  }
+  for (let i = 0; i < 16; i++) {
+    const strip = (n: number, v: number) =>
+      w.pt(u + radius * Math.cos((n * Math.PI) / 16), line + 1.16 * Math.sin((n * Math.PI) / 16), v)
+    w.b.quad('flat', dark, strip(i, 0), strip(i + 1, 0), strip(i + 1, reach), strip(i, reach))
+    if (i > 7) continue
+    for (let j = 0; j < 10; j++) {
+      if (i === 7) w.b.triangle('flat', dark, pt(i, j), pt(i + 1, j), pt(i, j + 1))
+      else w.b.quad('flat', dark, pt(i, j), pt(i + 1, j), pt(i + 1, j + 1), pt(i, j + 1))
+      if (i === 0) {
+        const front = new Wall(
+          w.b,
+          ...point(
+            w,
+            u + radius * Math.cos(((j + 1) * Math.PI) / 10),
+            reach + 1.08 * Math.sin(((j + 1) * Math.PI) / 10),
+          ),
+          ...point(w, u + radius * Math.cos((j * Math.PI) / 10), reach + 1.08 * Math.sin((j * Math.PI) / 10)),
+        )
+        front.face('flat', dark, 0, line - 0.35, front.len, 0.36)
+        front.ledge(teal, front.len / 2, line - 0.35, front.len, 0.055, 0.046, 0.01)
+      }
+    }
+  }
+  for (const d of [-1, 1]) {
+    const at = u + d * radius
+    const a = point(w, at, d < 0 ? 0 : reach),
+      b = point(w, at, d < 0 ? reach : 0)
+    const side = new Wall(w.b, ...a, ...b)
+    side.ledge(dark, reach / 2, line - 0.18, reach, 0.36, 0.04)
+    side.face(
+      'label',
+      0xffffff,
+      0,
+      line - 0.35,
+      reach,
+      0.36,
+      0.025,
+      sign('One Thousand Pine', '#211f21', '#e1c598', 'italic bold 60px Georgia'),
+    )
+    side.ledge(teal, reach / 2, line - 0.35, reach, 0.055, 0.065)
+    const ground = w.b.at(...point(w, at, reach))
+    w.b.rod(0x8a7357, w.pt(at, ground - 0.22, reach), w.pt(at, line, reach), 0.051)
+    world.box(...w.pt(at, line - 1.58, reach), 0.06, 3.16, 0.06, w.yaw)
+    w.ledge(bone, u + d * 1.23, y + 1.27, 0.18, 2.76, 0.26, 0.15)
+    w.ledge(0xb09669, u + d * 1.26, y + 2.24, 0.22, 0.51, 0.24, 0.31)
+  }
+  light(w, 1.17, y + 1, 1.72, 2.45, bone, 2)
+  light(w, 6.87, y + 1, 1.67, 2.53, bone, 2)
+  hedge(w, world, 1.12, 2.06, 1.11)
+  hedge(w, world, 6.91, 2.63, 1.1)
+  const start = top - 10.45
+  const left = bay(
+    w,
+    [
+      [0.04, -0.03],
+      [0.04, 1.19],
+      [0.95, 2.04],
+      [2.67, 2.04],
+      [3.51, 1.19],
+      [3.51, -0.03],
+    ],
+    start,
+    top,
+    teal,
+    parts,
+  )
+  for (const f of left.slice(1, -1)) innWindows(f, start, top, true)
+  const turret: Point[] = [
+    [5.05, -0.05],
+    [5.05, 0.68],
+  ]
+  for (let k = 0; k <= 6; k++) {
+    const a = (k * Math.PI) / 6
+    turret.push([6.96 - 1.91 * Math.cos(a), 0.52 + 1.56 * Math.sin(a)])
+  }
+  turret.push([8.87, -0.76], [8.06, -1.58], [6.26, -1.58])
+  const curve = bay(w, turret, start, top, teal, parts)
+  for (const f of curve.slice(2, -1)) innWindows(f, start, top, false)
+  molding(w, top, bone, true)
+  w.ledge(bone, w.len / 2, start - 0.03, w.len, 0.14, 0.27, 0.1)
+}
+
+function innWindows(f: Wall, start: number, top: number, thick: boolean) {
+  for (let i = 0; i < 3; i++) {
+    const y = start + ((top - start) * i) / 3
+    const center = f.len / 2
+    if (thick) light(f, center, y + 0.72, f.len - 0.29, 2.28, bone)
+    else {
+      f.face('glass', 0xd7e5e9, 0.039, y + 0.68, f.len - 0.078, 2.37, 0.035, cell(17 + i))
+      f.ledge(bone, 0.015, y + 1.875, 0.071, 2.4, 0.11, 0.067)
+      f.ledge(bone, center, y + 1.93, f.len, 0.064, 0.108, 0.069)
+    }
+    for (const h of [0.05, 0.61, 3.09]) f.ledge(bone, center, y + h, f.len + 0.05, 0.13, 0.22, 0.052)
+  }
+  molding(f, top, bone, thick)
+}
+
+function taylorInn(w: Wall, parts: Part[], top: number, world: Walker) {
+  const start = top - 10.45
+  w.face('flat', jade, 0, start - 6.2, w.len, top - start + 6.2, 0.017, [0, 0, w.len / 5, (top - start + 6.2) / 5])
+  light(w, 1.37, start - 2.83, 1.86, 2.47, bone, 2, 0.06)
+  for (const u of [5.64, 13.35, 19.18]) {
+    const base = u === 5.64 ? start : start + 3.48
+    const fs = bay(
+      w,
+      [
+        [u - 1.88, -0.03],
+        [u - 1.02, 0.87],
+        [u + 1.02, 0.87],
+        [u + 1.88, -0.03],
+      ],
+      base,
+      top,
+      teal,
+      parts,
+    )
+    for (const f of fs) {
+      if (base === start) innWindows(f, start, top, true)
+      else {
+        for (const y of [base, base + 3.48]) {
+          light(f, f.len / 2, y + 0.72, f.len - 0.31, 2.28, bone)
+          molding(f, y + 0.46, bone)
+        }
+        molding(f, top, bone)
+      }
+    }
+    const floor = w.b.at(...point(w, u, 0.32))
+    light(w, u, base - 2.62, 2.89, 2.26, bone, 3, 0.05)
+    if (base - floor > 3.85) light(w, u, floor - 0.35, 2.5, 1.24, teal, 3, 0.05)
+  }
+  for (let i = 0; i < 3; i++) {
+    const y = start + i * 3.48
+    arch(w, 9.47, y + 0.95, 0.54, 1.13, 0.31, 0.075, bone, 0x5c6766)
+    light(w, 9.47, y + 1.04, 0.78, 1.05, bone, 1, 0.12)
+    w.ledge(bone, 9.47, y + 0.91, 1.34, 0.14, 0.2, 0.085)
+    const u = 2.4
+    w.ledge(teal, u, y + 0.46, 2.56, 0.08, 1.33, 0.62)
+    railing(w, u, y + 0.46, 2.56, 1.27, teal)
+    if (i === 2) continue
+    for (const d of [-0.29, 0.29])
+      w.b.rod(teal, w.pt(u - 1, y + 0.46, 0.78 + d), w.pt(u + 1, y + 3.94, 0.78 + d), 0.065)
+    for (let k = 1; k < 15; k++)
+      w.ledge(teal, u - 1 + (2 * k) / 15, y + 0.46 + (k * 3.48) / 15, 0.62, 0.04, 0.105, 0.78)
+  }
+  hedge(w, world, 1.57, 2.98, 0.62)
+  const at = (u: number, h: number) => w.pt(u, w.b.at(...point(w, u, 0.53)) + h + 0.14, 0.53)
+  for (let u = 3; u < w.len - 0.45; u += 0.31) {
+    for (const h of [0, 0.68]) w.b.rod(jade, at(u, h), at(u + 0.31, h), 0.067)
+    for (const d of [0, 0.155]) {
+      w.b.rod(jade, at(u + d, 0), at(u + d + 0.29, 0.68), 0.04)
+      w.b.rod(jade, at(u + d, 0.68), at(u + d + 0.29, 0), 0.04)
+    }
+  }
+  for (const u of [8.16, 9.28, 16.8]) shrub(w, u, 0.21, 1.37)
+}
+
 type Site = {
   vertices: number
   first: number
@@ -121,6 +365,17 @@ type Site = {
 
 // Main roof levels from the 2023 returns. Match the source ring as well as the ID.
 const sites: Record<string, Site> = {
+  '0026817': {
+    vertices: 25,
+    first: 0,
+    last: 5,
+    west: -312.07,
+    east: -303.25,
+    top: 83.47,
+    paint: jade,
+    draw: innEntrance,
+  },
+  '0052447': { vertices: 13, first: 7, last: 8, west: -319.76, east: -312.06, top: 81.35, paint: jade, draw: innWing },
   '0047445': {
     vertices: 4,
     first: 2,
@@ -149,7 +404,10 @@ export function pineWest(b: Batch, world: Walker, lot: Building) {
   const { vertices, first, last, west, east, top, paint, draw } = site
   const ring = lot.p
   if (ring.length !== vertices || ring[first][0] !== west || ring[last][0] !== east) return false
-  const p: Point[] = [...ring.slice(0, first + 1), ...ring.slice(last)]
+  const p: Point[] =
+    draw === innEntrance
+      ? [[west, 94.79], [-303.91, 94.79], [-303.91, 73.97], ...ring.slice(18)]
+      : [...ring.slice(0, first + 1), ...ring.slice(last)]
   const base = lot.base - 2
   const parts: Part[] = [{ p, base, top }]
   world.wall(p, base, top)
@@ -157,6 +415,7 @@ export function pineWest(b: Batch, world: Walker, lot: Building) {
   for (const [i, a] of p.entries()) {
     const w = new Wall(b, ...a, ...p[(i + 1) % p.length])
     w.face('stucco', paint, 0, base, w.len, top - base, 0, [0, 0, w.len / 6, (top - base) / 6])
+    if (i === 1 && draw === innEntrance) taylorInn(w, parts, top, world)
     if (i === first) draw(w, parts, top, world)
   }
   recordProfile(lot, parts)
