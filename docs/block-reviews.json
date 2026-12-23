@@ -83,5 +83,23 @@
     "checked": "Walked both sidewalks in both directions, climbed the entrance stairs and entered the motor court to check its rear door and garage.",
     "evidence": "https://www.mapillary.com/app/?pKey=1297544872095747",
     "open": "Five entrances at 0023600, 0021486, 0023413, 0009311 and 0013377 need clearer views. Check the six other lots, corner ramps, crossings and remaining block perimeter."
+  },
+  "060750112001002": {
+    "name": "Clay between Mason and Wetmore",
+    "checked": "Walked Clay both ways and downhill on Mason, climbed the arched stair and entered the Mason recess.",
+    "evidence": "https://www.mapillary.com/app/?pKey=159900872831611",
+    "open": "Check the other fourteen buildings, the Shephard side, the remaining perimeter and all curb returns and crossings."
+  },
+  "060750112001001": {
+    "name": "Clay between Wetmore and Codman",
+    "checked": "Approached the ground floors from Clay and climbed the Wetmore stair to its upper door.",
+    "evidence": "https://www.mapillary.com/app/?pKey=520744353297209",
+    "open": "Review the other fifteen buildings, both side streets, crossing positions, accessible curb returns and remaining perimeter."
+  },
+  "060750112001000": {
+    "name": "Clay and Powell north corner",
+    "checked": "Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1471519873879316",
+    "open": "Check the other five buildings, tenant signage, the remaining perimeter, curb ramps and all crossings."
   }
 }

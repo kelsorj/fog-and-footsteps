@@ -403988,6 +403988,601 @@
           "recordedZ": -306.2
         }
       }
+    },
+    {
+      "id": "0027104",
+      "segment": "4098000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "a44d722de7f6a290e7cd87ecfa9840dc3615197f501744ab92e6951a49e29b55",
+      "date": "2022-06-10",
+      "photo": "a8d32aa434e1af0b36e1017940a4f79c3e9edd76babccbc4f9b8d408720ab22e",
+      "model": "727ddf20488c72006982bd76e739d09ddd93003c70c7d84a02f9e87463dcb00b",
+      "yaw": -1.57,
+      "note": "The two bays extended down over Clay, with a centered doorway and broad ground window in place of the low vent and paired sash windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-mason-yellow",
+        "model": "743033b9a62aab15b3d12ba26880c914836cc11ca0c5c064b88d894edc64be5a",
+        "note": "Raised the bays on both streets. Cross-checked the door against the uphill July 2025 view and used the long Mason elevation to place the pale frames, vents and gates. The door recesses and sash trim are simplified.",
+        "registration": {
+          "source": "a44d722de7f6a290e7cd87ecfa9840dc3615197f501744ab92e6951a49e29b55",
+          "x": -133.99,
+          "z": -205.28,
+          "yaw": -1.57,
+          "recordedX": -133.99,
+          "recordedZ": -205.28
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "743033b9a62aab15b3d12ba26880c914836cc11ca0c5c064b88d894edc64be5a",
+          "use": "Residential DAGid_76960_20261208. Yellow corner residence with a short face on Clay and a longer wall following the grade on Mason.",
+          "roof": "The 2023 USGS returns place the level roof around 78.9 m. A lower floor becomes visible as Mason descends.",
+          "windows": "Two pairs of pale-framed windows on Clay sit below projecting bays. A short horizontal light fills the space between the bays. Three projections face Mason.",
+          "doors": "Clay has a narrow doorway at the downhill end and a low louver to its left. The Mason return has a wood door, a lower service door and a tall grille.",
+          "access": "Reached the Clay door at z = -212.02 and the three Mason approaches at x = -138.12. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01. Followed Mason downhill from z = -210 to -254.77."
+        }
+      }
+    },
+    {
+      "id": "0051563",
+      "segment": "4098000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "d2e4f02efa29672d3950d52c7b51baea9f4c2ade189d01b4b659b88f2ba51627",
+      "date": "2022-06-10",
+      "photo": "1687d386d2cdbc1939bedfbcb880cb37d90368de83c780b330836c191fec4af2",
+      "model": "4fa4f2665020a13e9d0b3eae622cfa1c8526052eede1566ea5d78f5784959e01",
+      "yaw": -1.57,
+      "note": "Two small doors and strips of windows took the place of the garage openings. There was no central metal stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-double-garage",
+        "model": "79febabfbdb1a97967a9e5ce41357ceb80cec2152eb61e387acabd9b45d772c6",
+        "note": "Set the pale box bays above the paired garages, moved the entrance downhill and added a three-level fire escape. The top landing, brackets and window divisions are approximate.",
+        "registration": {
+          "source": "d2e4f02efa29672d3950d52c7b51baea9f4c2ade189d01b4b659b88f2ba51627",
+          "x": -121.94,
+          "z": -205.14,
+          "yaw": -1.57,
+          "recordedX": -121.94,
+          "recordedZ": -205.14
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "79febabfbdb1a97967a9e5ce41357ceb80cec2152eb61e387acabd9b45d772c6",
+          "use": "Residential DAGid_76959_20261208. Light apartment facade beside the yellow Mason corner, identifiable by its two adjacent garages.",
+          "roof": "The 2023 USGS returns place the roof near 83.2 m with one smaller projection reaching about 85.0 m near the middle.",
+          "windows": "Broad squared projections frame a stack of open metal landings and a stair. A dark row of panes crosses each of the two garage doors.",
+          "doors": "Two paneled overhead doors sit beside a narrow dark entry at the downhill edge. The left garage is also visible in the uphill July 2025 view.",
+          "access": "Approached both garage doors, stopping at z = -211.65 and -211.64. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0064127",
+      "segment": "4098000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "fe0fa1236cc228d4a1be8459c1ea220bf44dd93d3893ce28db87bbf7182b8c68",
+      "date": "2022-06-10",
+      "photo": "000e99fb91f90ae70f452ecd2b854175c0cd9c794080bdd7e6af2d6ee353a4d6",
+      "model": "687f6dbd7a6242f836fbbd43aa09bf495b5a67fb76221b4741538ab8ccd130c4",
+      "yaw": -1.57,
+      "note": "The garage and small door were flush with the wall and the wide arch was missing. The model had flat bands of windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-covered-garage",
+        "model": "a6731838288fe3a6b790e74b891ef4467fd18936e845f99252eb213abdadd67c",
+        "note": "Compared the arch against the adjacent garage view and a July 2025 frame. Set the gate and garage into a shared recess, raised a box bay over the opening and added shrubs. The shallow steps behind the gate and muntins are simplified.",
+        "registration": {
+          "source": "fe0fa1236cc228d4a1be8459c1ea220bf44dd93d3893ce28db87bbf7182b8c68",
+          "x": -115.14,
+          "z": -201.21,
+          "yaw": -1.57,
+          "recordedX": -115.14,
+          "recordedZ": -201.21
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a6731838288fe3a6b790e74b891ef4467fd18936e845f99252eb213abdadd67c",
+          "use": "Residential DAGid_76958_20261208. Buff stucco house between the paired garages and the rounded bays uphill of Wetmore.",
+          "roof": "The 2023 USGS returns cluster near a flat 79.9 m roof with the front bay just below the roofline.",
+          "windows": "A wide rectangular bay rises on the downhill side, with a smaller upper opening and rail above the opposite side of the arch.",
+          "doors": "One broad arch covers a dark metal gate on the uphill side and a single tan garage door downhill. Clipped shrubs flank the opening.",
+          "access": "Walked into both sides of the recess, stopping at the gate at z = -212.75 and the garage at -212.67. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0065730",
+      "segment": "4098000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "9283f91f7a09db9020bc4c4f29d372c35acb7a64bd16190e72603d64b018d749",
+      "date": "2021-08-11",
+      "photo": "91d8b199d1b440e37c00ed09414c8a65944b314a59711d75f4a8cc9a9d7c98e7",
+      "model": "0e17b42fc61950b646309f2f42ef2f5ba941a33b0515a29ac8e4d15bd7c232be",
+      "yaw": -1.57,
+      "note": "The generic model extended angular bays to the pavement. Two ground doors displaced the recessed stair and low windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-rounded-stair",
+        "model": "1e2913655ff78918c06d7d066c6c3c22aacbf346f16b8ade1861c9ee2ff7716b",
+        "note": "Checked the arch against the oblique view from the covered garage. Built the two curved rooms from short glazed panels and recessed the steps beneath the right bay. The dark landing and door trim are approximate.",
+        "registration": {
+          "source": "9283f91f7a09db9020bc4c4f29d372c35acb7a64bd16190e72603d64b018d749",
+          "x": -107.78,
+          "z": -201.63,
+          "yaw": -1.57,
+          "recordedX": -107.78,
+          "recordedZ": -201.63
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1e2913655ff78918c06d7d066c6c3c22aacbf346f16b8ade1861c9ee2ff7716b",
+          "use": "Residential DAGid_76957_20261208. Cream house with two rounded upper bays next to the blue house on Clay.",
+          "roof": "The 2023 USGS returns give a main roof near 82.2 m. It falls a few tenths of a metre toward the rear.",
+          "windows": "Bands of dark trim wrap the two rounded upper projections. Paired lower sash windows and a shorter basement pair sit to the left of the steps.",
+          "doors": "The right-hand opening has a light arch over a recessed flight leading to a dark upper door. A banded base follows the walk on both sides.",
+          "access": "Climbed to the closed door at z = -214.57, gaining 1.58 m. The lower window wall stops at -211.04. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0035231",
+      "segment": "4098000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "b6b717dc8a6ebc4a761515c227b5e4af538cebb754255ccb16572f2299b7874f",
+      "date": "2022-06-10",
+      "photo": "bf093a562200513ce518a78c8645720a347663146ebfc3b01244cd677910d2b0",
+      "model": "67dcb6027149b84aa79b6897be9b89ef7c79832d6c7d57345c42b38c28bcefd3",
+      "yaw": -1.57,
+      "note": "The garage had an incorrect glazed band, the pedestrian arch was missing and the gray walls lost the change from brick to pale blue.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-blue-brick",
+        "model": "ce37e04a4459c0736aab77a7a38cad7d85c729eb9674c388d0c0d14abfcc5eed",
+        "note": "Checked the grille from the rounded stair next door. Rebuilt the three openings in a brick-colored base and added two pale blue bays. Brick courses, scrollwork and the small fanlight are simplified.",
+        "registration": {
+          "source": "b6b717dc8a6ebc4a761515c227b5e4af538cebb754255ccb16572f2299b7874f",
+          "x": -99.45,
+          "z": -201.65,
+          "yaw": -1.57,
+          "recordedX": -99.45,
+          "recordedZ": -201.65
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ce37e04a4459c0736aab77a7a38cad7d85c729eb9674c388d0c0d14abfcc5eed",
+          "use": "Residential DAGid_76986_20261208. Pale blue house above a red brick ground floor immediately east of the rounded bays.",
+          "roof": "The 2023 USGS returns place the main roof near 79.9 m with little change from front to back.",
+          "windows": "White-trimmed sash windows turn the corners of two blue projecting bays above the warm brickwork.",
+          "doors": "A pale grille fills the rounded uphill entrance. A light solid sectional garage door separates this gate from a narrow white service door.",
+          "access": "The grille, garage and service door stop approaches at z = -211.36, -211.30 and -211.24 respectively. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0061588",
+      "segment": "4098000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "74f166c2d3ea5d30e122baf9f25227d1a6d4b18111382a3f823a1d2eada74220",
+      "date": "2022-06-10",
+      "photo": "cc41b70c3ed93b74da3b544f35f59100436e35ee48f15c87ca610b182711adb3",
+      "model": "eb87f9382c931ac7af880f6e1220bfe0d6671b1c36b30894e265fa5405e37cbf",
+      "yaw": -1.57,
+      "note": "A lone door below a long strip of glazing replaced the gated opening, barred window and small vent. The projecting bays continued down to the street.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-amber-grille",
+        "model": "01f4ecdb6383eef0450239bc600b6a24c84e0abee86910b3c202ce3527e2740f",
+        "note": "Rebuilt the two raised bays, horizontal siding, deep sill and dark gate with a shallow arch. The decorative ironwork and the lower shutters behind a parked car are approximate.",
+        "registration": {
+          "source": "74f166c2d3ea5d30e122baf9f25227d1a6d4b18111382a3f823a1d2eada74220",
+          "x": -90.04,
+          "z": -201.92,
+          "yaw": -1.57,
+          "recordedX": -90.04,
+          "recordedZ": -201.92
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "01f4ecdb6383eef0450239bc600b6a24c84e0abee86910b3c202ce3527e2740f",
+          "use": "Residential DAGid_76956_20261208. Yellow clapboard residence immediately uphill of the olive Wetmore house.",
+          "roof": "The 2023 USGS returns place the main roof around 80.9 m, higher than the adjacent Wetmore corner.",
+          "windows": "The two upper bays project above a wide barred window on the uphill side. A smaller vent sits below the projecting sill.",
+          "doors": "A tall metal gate with a gently curved top faces Clay at the downhill end. The adjoining house has a separate wider arched entrance.",
+          "access": "Reached the gate at z = -211.07 and the barred window wall at -211.06. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0057248",
+      "segment": "13593000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "be854b93255b9ec716f600ce916342647e8f3a0b3db0c3a85ee76133fafd410d",
+      "date": "2022-06-10",
+      "photo": "47e7b272f711dd9be2de9c2bfe6150899fcf18880544a8a9322bf55607abce1f",
+      "model": "bcff4b9c51d7d224e9685e584182407c4ac5bbf623ebc6fbc4b56467ae7de316",
+      "yaw": -1.57,
+      "note": "The alley corner had pale full-height bays and repeated walk-in doors. The broad arched grille and matching window were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-wetmore-west",
+        "model": "4809779b503f43b4179ba3ed3fa5268ae4fc33ed2a83c647e2a7867132c1ed1f",
+        "note": "Used the adjoining amber house view for the full gate and the opposite corner for the return. Raised the olive bays above two arched openings and a brick-colored foundation. Side windows and ironwork are simplified.",
+        "registration": {
+          "source": "be854b93255b9ec716f600ce916342647e8f3a0b3db0c3a85ee76133fafd410d",
+          "x": -79.99,
+          "z": -202.25,
+          "yaw": -1.57,
+          "recordedX": -79.99,
+          "recordedZ": -202.25
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4809779b503f43b4179ba3ed3fa5268ae4fc33ed2a83c647e2a7867132c1ed1f",
+          "use": "Residential DAGid_76955_20261208. Olive residence on the uphill bank of Wetmore at Clay.",
+          "roof": "The 2023 USGS returns give a nearly flat main roof around 79.0 m above two projecting bays.",
+          "windows": "A broad arched window with light bars and a fan-shaped head faces Clay beside Wetmore. Pale sash frames contrast with the olive upper walls.",
+          "doors": "The uphill opening is a tall arched double gate. The downhill window has a sill raised well above the red foundation.",
+          "access": "Reached the gate at z = -211.21 and the window below the downhill bay at -211.11. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0058953",
+      "segment": "13593000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "6d25300b8be6ae7a38b5efd3ccbdfc1b26e7254a73f55ba9d68340c39c411d12",
+      "date": "2022-06-10",
+      "photo": "a3df6cc9d5c811a6287d51b097138828cdea616ddabdb80fa9230fd59768aea2",
+      "model": "8b2a5f026f23c9d60eab1431577e1129b7a554cac4793be595180f30db1c5a3b",
+      "yaw": -1.57,
+      "note": "The corner bays reached grade, with an isolated narrow door downhill. The covered steps and low transom were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-wetmore-east",
+        "model": "733045ae5a49054273dbf54c56e55beea01bd4d57df09186e292e7e19cb6ed7d",
+        "note": "Compared the Wetmore projection from the opposite bank. Lifted the bays, recessed the stairs and added the white posts, vent and transom. Return windows and door trim are simplified.",
+        "registration": {
+          "source": "6d25300b8be6ae7a38b5efd3ccbdfc1b26e7254a73f55ba9d68340c39c411d12",
+          "x": -65.46,
+          "z": -202.74,
+          "yaw": -1.57,
+          "recordedX": -65.46,
+          "recordedZ": -202.74
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "733045ae5a49054273dbf54c56e55beea01bd4d57df09186e292e7e19cb6ed7d",
+          "use": "Residential DAGid_76954_20261208. Gray horizontal siding faces Clay and turns the downhill corner of Wetmore.",
+          "roof": "The 2023 USGS returns place the main roof around 77.2 m above the angled street projections.",
+          "windows": "The uphill opening has paired sash windows and a low vent to one side. Narrow vertical panes above the steps sit below a raised bay.",
+          "doors": "A recessed flight rises between white posts to a dark door beneath a divided transom. There is no garage on the Clay face.",
+          "access": "Climbed to the upper door at z = -214.76, gaining 1.25 m. The window wall stopped movement at -211.34. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0079538",
+      "segment": "4096000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "15d3d2d211786b66db966175e185434f6a9050e65499009ef72e694452ff5ed4",
+      "date": "2022-06-10",
+      "photo": "d0f03e22ced17929393aaa26bf0c7e24ecf3b95448c16b71fe862e4916876473",
+      "model": "24053106943c4b92775304b95bbbc61af04f8b6a3065e6810271cd8bab5144de",
+      "yaw": -1.57,
+      "note": "The upper walls reached the pavement, with a single door replacing the metal gate and the shallow garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-yellow-garage",
+        "model": "617ac50dd75469d2573956b603cfb9fcaba6a0a529f3ccca40650dd18fb126eb",
+        "note": "Used the adjoining Wetmore view to check the full-height gate. Raised the yellow bays, inserted a low red foundation and added the garage. Window divisions and masonry are simplified.",
+        "registration": {
+          "source": "15d3d2d211786b66db966175e185434f6a9050e65499009ef72e694452ff5ed4",
+          "x": -57.15,
+          "z": -203.02,
+          "yaw": -1.57,
+          "recordedX": -57.15,
+          "recordedZ": -203.02
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "617ac50dd75469d2573956b603cfb9fcaba6a0a529f3ccca40650dd18fb126eb",
+          "use": "Residential DAGid_76953_20261208. Pale yellow residence downhill of the gray Wetmore stair.",
+          "roof": "The 2023 USGS returns put the main roof and projecting front near 77.4 m, with the leading edge slightly higher.",
+          "windows": "A narrow sash sits between the tall gate and a group of three larger windows above the garage. Two yellow bays project overhead.",
+          "doors": "A dark gate runs up the left side of the brick foundation. A low tan overhead door follows the downhill grade on the right.",
+          "access": "Reached the gate at z = -211.66 and the garage at -211.62. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0053933",
+      "segment": "4096000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "7ebe33d42799000ca17ed4a65a1b53c56088b44822939d3fe5a4bd7f529aedb6",
+      "date": "2022-06-10",
+      "photo": "99536dbe2b3966cb8a9ff889f13f3fd332f2f33f214f0e6f24e24e8154da2a81",
+      "model": "2450afaed28b815d4eca71cc279d6d91466ec7724a1830a8f737c01a94445782",
+      "yaw": -1.57,
+      "note": "The facade had tall anonymous strips of glazing and two low doors. Neither the oval window nor the contrasting trim around the gates appeared.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-olive-oval",
+        "model": "b046022e7730b8bb9c922bdf40a526a70735c4819a177a0d8620aad35211f5cc",
+        "note": "Cross-checked both gates against views from the yellow houses. Added gold-framed olive bays, a framed oval, a three-part window and a lower service gate. The textured base and metal scrollwork are simplified.",
+        "registration": {
+          "source": "7ebe33d42799000ca17ed4a65a1b53c56088b44822939d3fe5a4bd7f529aedb6",
+          "x": -49.74,
+          "z": -203.27,
+          "yaw": -1.57,
+          "recordedX": -49.74,
+          "recordedZ": -203.27
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "b046022e7730b8bb9c922bdf40a526a70735c4819a177a0d8620aad35211f5cc",
+          "use": "Residential DAGid_76952_20261208. Olive house with gold trim and a green foundation between two yellow houses.",
+          "roof": "The 2023 USGS returns place the nearly level roof around 76.4 m with its highest returns toward Clay.",
+          "windows": "A small vertical oval sits uphill of the gate. A broad three-light window faces Clay over the lower opening. Two upper bays have contrasting gold trim.",
+          "doors": "A tall grilled door stands near the uphill end. A second shorter gate fits beneath a shallow arch downhill.",
+          "access": "The two gates stopped approaches at z = -211.42 and -211.02. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0087826",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "79afeaad454c361da1aa972638bbb239446d65f7583023381dc1b7e9bfcb8641",
+      "date": "2022-06-10",
+      "photo": "eedd186d80d1418ce837f049c5a7f6552a3b59536b3ad21d246ab3d6648b5be0",
+      "model": "6a6a8579a780899d14bc8a94e6d78ed132b58eb88715c32f5bdf96685b3acc57",
+      "yaw": -1.57,
+      "note": "Repeated ground windows and an ordinary door obscured the narrow garage and the two differently sized gates.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-green-arch",
+        "model": "e52ba965f2956a96615746893f6c5580f6e09a0cf909216ac6ffe318b07cbb76",
+        "note": "Compared the two upper projections in the wider July 2025 view. Rebuilt the green arch, paired garage panels and side gate, leaving the fine grille and molded trim simplified.",
+        "registration": {
+          "source": "79afeaad454c361da1aa972638bbb239446d65f7583023381dc1b7e9bfcb8641",
+          "x": -46.06,
+          "z": -203.41,
+          "yaw": -1.57,
+          "recordedX": -46.06,
+          "recordedZ": -203.41
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e52ba965f2956a96615746893f6c5580f6e09a0cf909216ac6ffe318b07cbb76",
+          "use": "Residential DAGid_76951_20261208. Yellow and green residence immediately uphill of the light blue house beside Codman Place.",
+          "roof": "The 2023 USGS returns give a low, nearly level front around 72.0 m, below both neighboring roofs.",
+          "windows": "Two angular green-trimmed bays project above a pair of wide sash windows and a band of yellow siding.",
+          "doors": "A metal gate sits within a tall green arch uphill of the yellow garage. A narrow separate doorway sits downhill of the garage.",
+          "access": "The main gate and garage stop movement at z = -211.06 and -211.31. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0055430",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "241ffa23ca8771eca6ffc41c9ff15c61832a9c582aecb46a24a74250c70da293",
+      "date": "2025-07-16",
+      "photo": "17fa25be3d02d44b84e1257daa4d269c2c144e11f35d1ac58c65b3816fbaeb87",
+      "model": "f72edf9f678f7a8b97e947f92c15b5d0eb58218ff7032bc5a05e7a4fbd0c3df4",
+      "yaw": -1.57,
+      "note": "The principal opening was an opaque door under a wall of windows. The tall entry gate, small lower vent and projecting side room were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "clay-codman-blue",
+        "model": "ae01591c4774893d9a357fb8dad26d61238553af28393ab1ce7d6150747d8e1e",
+        "note": "Compared the entire front with the closer 2022 view of the adjoining gate. Raised a single pale bay and added horizontal siding, a grille between posts and the vent. The ironwork and post bases are simplified.",
+        "registration": {
+          "source": "241ffa23ca8771eca6ffc41c9ff15c61832a9c582aecb46a24a74250c70da293",
+          "x": -39,
+          "z": -198.02,
+          "yaw": -1.57,
+          "recordedX": -39,
+          "recordedZ": -198.02
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ae01591c4774893d9a357fb8dad26d61238553af28393ab1ce7d6150747d8e1e",
+          "use": "Residential DAGid_76950_20261208. Narrow pale blue residence on the uphill side of Codman Place.",
+          "roof": "The 2023 USGS returns cluster around 73.6 m over the main body with some returns near 74.1 m at the rear.",
+          "windows": "A single projecting room above two lower sash windows has narrow sidelights. A green vent punctures the siding below the pair.",
+          "doors": "A recessed-looking dark grille sits between pale posts with green bases beneath the flat uphill portion of the facade.",
+          "access": "The gate stops the walker at z = -210.99. Approaching the lower vent at the mouth of Codman stops at -210.97. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01."
+        }
+      }
+    },
+    {
+      "id": "0007876",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "9979b9dba199e2a2e26d51d9f86ca12ddcd681793016548e8fac9021291e1aaa",
+      "date": "2025-07-16",
+      "photo": "ba161c39ddaf1ac8168199fb315cb5b32caa7029bc856d4682ee30b91d03f531",
+      "model": "92cd65a279850b6162c43ac63d89f355eb78cfe69ded668f248bee959e25c2a8",
+      "yaw": -1.57,
+      "note": "The lightwell extended through the street floor and a row of identical small doors replaced the painted corner, glazed frontage and Powell stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-clay-floral",
+        "model": "5a7965ad1a6a515598362addf5af481df14496d8a0c3464324bf511a8a20f6f1",
+        "note": "Compared July 2025 views from both streets with older construction views. Added a shared floral motif, dark glazing and an inset Powell stair. Opened the lightwell above the mural and added the raised rear roof. The artwork is an approximation without lettering. Door trim and railings are simplified.",
+        "registration": {
+          "source": "9979b9dba199e2a2e26d51d9f86ca12ddcd681793016548e8fac9021291e1aaa",
+          "x": -19.76,
+          "z": -199.04,
+          "yaw": -1.57,
+          "recordedX": -19.76,
+          "recordedZ": -199.04
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "5a7965ad1a6a515598362addf5af481df14496d8a0c3464324bf511a8a20f6f1",
+          "use": "Residential DAGid_76949_20261208. Apartments with dark shopfront glazing below the projecting rooms at Clay and Powell. No tenant is inferred.",
+          "roof": "The 2023 USGS returns give a main roof near 73.5 m, a covered section at the entrance to the lightwell around 63.8 m and a small raised section near 76.5 m.",
+          "windows": "Four projecting bays flank two stacks of metal landings along Clay. Five pale box bays face Powell above tall glazing and the floral corner.",
+          "doors": "The painted wall wraps a dark corner door, larger shop panes and uphill service openings. Farther north on Powell a stair leads to a recessed door.",
+          "access": "Reached the Clay corner door at z = -211.16 and the uphill doors at -211.19 and -211.20. Climbed the Powell stair to x = -13.05. Walked east along Clay from x = -137 to -11.30 and west from -33 to -139.01. Followed Powell downhill from z = -210 to -261.42."
+        }
+      }
+    },
+    {
+      "id": "0040110",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "881d0be92b45c5cbfcd85e3c1c8d596f2d894de5dfc8ec85bf408172ef7ee900",
+      "date": "2025-08-21",
+      "photo": "1af973cb118044f4b64e8e1605a737312fddc083a3f124bddf2988f5f06e0fe7",
+      "model": "50db2ad6ee89343d04a166c38908472609e0eb47d18179c0236ac3f1c36e1278",
+      "yaw": 3.14,
+      "note": "A tall strip of glazing occupied the stair and a small generic door displaced the boarded shop window. Both paneled projections were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-paneled-bays",
+        "model": "8df2d4ac69eb7dcb588d6f9358960f3176ffa1446c4d1d9be4e4fe09862e505e",
+        "note": "Checked the close August view against the wide July 2025 Powell frame. Cut a stair below the left bay, added paired green doors and modeled the covered shop opening. Panel ornament and transoms are simplified. Current tenancy is unknown.",
+        "registration": {
+          "source": "881d0be92b45c5cbfcd85e3c1c8d596f2d894de5dfc8ec85bf408172ef7ee900",
+          "x": -7.41,
+          "z": -236.42,
+          "yaw": 3.14,
+          "recordedX": -7.41,
+          "recordedZ": -236.42
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8df2d4ac69eb7dcb588d6f9358960f3176ffa1446c4d1d9be4e4fe09862e505e",
+          "use": "Mixed retail DAGid_76948_20261208. Narrow building between the mural corner and the brick apartments. The shop window appears covered in 2025.",
+          "roof": "The 2023 USGS returns cluster around 68.3 m with the paired projections below the street cornice.",
+          "windows": "Two projecting squared rooms have paired sash windows above decorated aprons and rows of short wood brackets.",
+          "doors": "Stairs at the uphill side lead to a pair of dark green doors. A separate narrow street door and a covered display window sit under a shallow fascia.",
+          "access": "Walked up the Powell steps to x = -12.87. The shop side stops movement at -10.40. Followed Powell downhill from z = -210 to -261.42."
+        }
+      }
+    },
+    {
+      "id": "0013703",
+      "segment": "4226000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "26114af2f91ab075f29f620027a6ac534e42af7e7e2f70cdc5f29e994516b241",
+      "date": "2025-07-22",
+      "photo": "b48f959c0af03c758f9fb6d0d1b16949fb081b9bde3f3622776cf74e0046c757",
+      "model": "a59e870babeb05c5e540f7ee22bc1c9f66f149d775308599f4d809fc05c73d73",
+      "yaw": 3.14,
+      "note": "The flat repetitive elevation put windows at street level instead of garages. The three projections and two metal stair stacks were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-brick-escapes",
+        "model": "6aaac67a54a4f0f0b165a569fd7cde55b068553bb5757151a2f788879d1181d8",
+        "note": "Checked the garages against a second July 2025 view through the tree. Added three salmon bays, two fire escapes and a dark green cornice. Masonry, bracket work and the low service opening are simplified. Omitted the temporary banner.",
+        "registration": {
+          "source": "26114af2f91ab075f29f620027a6ac534e42af7e7e2f70cdc5f29e994516b241",
+          "x": 1.92,
+          "z": -240.48,
+          "yaw": 3.14,
+          "recordedX": 1.92,
+          "recordedZ": -240.48
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6aaac67a54a4f0f0b165a569fd7cde55b068553bb5757151a2f788879d1181d8",
+          "use": "Residential DAGid_76947_20261208. Brick apartment house facing the Powell tracks downhill of the paneled wood bays.",
+          "roof": "The 2023 USGS returns place the roof near 68.1 m across the long frontage with a level projecting cornice.",
+          "windows": "Three peach-colored projections have green window frames. Smaller openings face the metal landings between them.",
+          "doors": "A rounded pedestrian entrance, two separated mauve garage doors with curved heads and a low service gate follow the slope.",
+          "access": "Reached the arch at x = -10.40, garages at -10.42 and -10.44 and low service opening at -10.46. Followed Powell downhill from z = -210 to -261.42."
+        }
+      }
+    },
+    {
+      "id": "0041989",
+      "segment": "11801000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "442c28f089ec358b57fc1710a6d0aafe117c9ff577c0eb6ab7e0060eccc46482",
+      "date": "2022-06-08",
+      "photo": "5ba55e494d76885ac86552e01c67a39d572f525f7d367c1b5c3affa6b341c46c",
+      "model": "3445fe6d5e7ad119cf4bd421dc72ecad307d3d91e03c8f722c3da7c6697ee097",
+      "yaw": 0,
+      "note": "The bays reached the sidewalk and the central entrance was flush with the wall. The metal stair and green basement trim were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-green-escape",
+        "model": "5452c8cb843fedfa3f9b7c61a8a5848686bc960ac49bfa8f85c13766e6f9d7ca",
+        "note": "Compared the neighboring June 2022 views and the July 2025 close views of the basement and sash trim. Set the central gate behind its canopy and added green-framed bays and an open stair. The grille and service door are simplified.",
+        "registration": {
+          "source": "442c28f089ec358b57fc1710a6d0aafe117c9ff577c0eb6ab7e0060eccc46482",
+          "x": -151.09,
+          "z": -238.37,
+          "yaw": 0,
+          "recordedX": -151.09,
+          "recordedZ": -238.37
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "5452c8cb843fedfa3f9b7c61a8a5848686bc960ac49bfa8f85c13766e6f9d7ca",
+          "use": "Residential DAGid_76961_20261208. Cream apartment frontage on Mason between the yellow Clay corner and the lighter house by Shephard Place.",
+          "roof": "The 2023 USGS returns give a main roof near 81.0 m above three levels of projecting rooms.",
+          "windows": "Two bays with dark green sash trim flank the central fire escape. Lower paired lights sit above the service entrance and foundation vent.",
+          "doors": "The main entrance is set back beneath a broad lintel. A narrow secondary door sits downhill of the vent.",
+          "access": "Entered the central recess to x = -136.72. The lower wall beside the service door stopped movement at -138.04. Followed Mason downhill from z = -210 to -254.77."
+        }
+      }
+    },
+    {
+      "id": "0052477",
+      "segment": "11801000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "eaa5ec6d56ca2e1adc31e07a6b8ef1e74a1ea1746629278ff02906c77929706c",
+      "date": "2022-06-08",
+      "photo": "f111bb414997cd0d29389b77c662843111c11fe705bf73ebb85efb168aead00d",
+      "model": "158115d3c7590e4328f48bc056f09b911571ca323a1111232b697ba777d6709c",
+      "yaw": 0,
+      "note": "The model had two ordinary doors and tall windows extending to the pavement. The high gate under the uphill bay and the barred basement window were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-shephard-gate",
+        "model": "72a1453c4a74e6466b34be84869da032dd1ba9002b1c6a96e6a84e327d772129",
+        "note": "Checked the gate and basement opening against two adjacent June 2022 frames. Raised the two bays, added the grille, vent and lower window and placed openings along the alley. Parked cars hide the bottom of the gate in the main view. Return windows are approximate.",
+        "registration": {
+          "source": "eaa5ec6d56ca2e1adc31e07a6b8ef1e74a1ea1746629278ff02906c77929706c",
+          "x": -151.34,
+          "z": -245.86,
+          "yaw": 0,
+          "recordedX": -151.34,
+          "recordedZ": -245.86
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "72a1453c4a74e6466b34be84869da032dd1ba9002b1c6a96e6a84e327d772129",
+          "use": "Residential DAGid_76962_20261208. Light stucco house at the edge of Shephard Place on Mason.",
+          "roof": "The 2023 USGS returns cluster around a nearly level 77.6 m roof below the taller green-trimmed house uphill.",
+          "windows": "Two projecting bays over a pair of windows and a high gate face Mason. A lower barred basement window appears at the downhill edge.",
+          "doors": "A tall dark grilled entrance sits beneath the uphill projection. A small vent and a narrow window lie between the gate and its neighbor.",
+          "access": "The grille stopped the walker at x = -138.41 and the lower window at -138.51. Followed Mason downhill from z = -210 to -254.77."
+        }
+      }
     }
   ]
 }

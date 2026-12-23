@@ -69,6 +69,27 @@ For each linked node, record the result of the visual corner and crossing review
 | Bacon Street rear lots | 1,191 | 1 | Checked five rear roofs and the Bacon Street fence against the visible boundary. |
 | Bernal Heights Boulevard and Powhattan Avenue | 1,199 | 4 | Tested ten entrance and fifteen garage approaches and returned at least 5.15 m from each. |
 | Taylor and Washington | 1,206 | 5 | Walked both sidewalks in both directions, climbed the entrance stairs and entered the motor court to check its rear door and garage. |
+| Clay between Mason and Wetmore | 1,223 | 3 | Walked Clay both ways and downhill on Mason, climbed the arched stair and entered the Mason recess. |
+| Clay between Wetmore and Codman | 1,223 | 2 | Approached the ground floors from Clay and climbed the Wetmore stair to its upper door. |
+| Clay and Powell north corner | 1,223 | 2 | Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell. |
+
+## Clay and Powell north corner
+
+On the [Clay and Powell north corner block](http://127.0.0.1:5175/blocks.html#060750112001000), three buildings passed all five checks. The Powell corner uses a simplified floral motif from the 2025 views. The lettering and tenant names are unresolved.
+
+Flower corner ([before](../public/audit/changes/powellflower-before.png), [after](../public/audit/changes/powellflower-after.png)) · Powell brick ([before](../public/audit/changes/powellbrick-before.png), [after](../public/audit/changes/powellbrick-after.png))
+
+## Clay between Wetmore and Codman
+
+On the [Clay between Wetmore and Codman block](http://127.0.0.1:5175/blocks.html#060750112001001), five street fronts passed all five checks. At Wetmore a recessed stair climbs about 1.25 m from the sidewalk.
+
+Wetmore stair ([before](../public/audit/changes/wetmorestair-before.png), [after](../public/audit/changes/wetmorestair-after.png)) · Olive frontage ([before](../public/audit/changes/ovalclay-before.png), [after](../public/audit/changes/ovalclay-after.png))
+
+## Clay between Mason and Wetmore
+
+On the [Clay between Mason and Wetmore block](http://127.0.0.1:5175/blocks.html#060750112001002), nine street fronts passed all five checks. An adjacent view helped resolve the gate by Shephard Place. Ironwork, framing and railings are simplified.
+
+Round bays ([before](../public/audit/changes/roundclay-before.png), [after](../public/audit/changes/roundclay-after.png)) · Blue bays ([before](../public/audit/changes/brickclay-before.png), [after](../public/audit/changes/brickclay-after.png)) · Mason recess ([before](../public/audit/changes/recessmason-before.png), [after](../public/audit/changes/recessmason-after.png))
 
 ## Taylor and Washington
 
