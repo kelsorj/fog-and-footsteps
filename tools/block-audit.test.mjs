@@ -5,6 +5,20 @@ import { gunzipSync } from 'node:zlib'
 import { attachSites, auditBlocks, signedOff } from '../src/blockAudit.ts'
 import { streetCheck } from '../src/streetEvidence.ts'
 
+test('block change log counts verified buildings independently of published pictures', () => {
+  const log = readFileSync('docs/block-audit.md', 'utf8').split('## Change log')[1].split('\n## ')[0]
+  const rows = log.split('\n').filter((s) => s.startsWith('| ')).slice(1)
+  const count = (s) => Number(s.trim().replaceAll(',', ''))
+  let previous = count(rows.shift().split('|')[2])
+  for (const line of rows) {
+    const [, block, total, added] = line.split('|')
+    assert.equal(count(total) - previous, count(added), block.trim())
+    previous = count(total)
+  }
+  const { entries } = JSON.parse(readFileSync('docs/visual-audit.json'))
+  assert.equal(previous, new Set(entries.filter(streetCheck).map((r) => r.id)).size)
+})
+
 test('all game buildings appear in a real block once and match the street log', () => {
   const read = (name) => JSON.parse(gunzipSync(readFileSync('public/audit/' + name + '.json.gz')))
   const entries = JSON.parse(readFileSync('docs/visual-audit.json')).entries

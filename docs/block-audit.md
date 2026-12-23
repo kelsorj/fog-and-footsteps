@@ -53,27 +53,34 @@ For each linked node, record the result of the visual corner and crossing review
 | Grace Cathedral | 1,128 | 2 | Reached the cathedral doors from Taylor and California and the chapel from Jones. Walked both ways through 1231 Sacramento and along the Taylor facade. |
 | Huntington Park | 1,128 | 0 | Walked both ways on each side of the handrails at all three stairs and along the three adjoining sidewalks. The service door remains unverified. |
 | Mason and Malvina | 1,129 | 1 | Reached 1040 from two positions, walked the Mason sidewalk both ways and followed Malvina west. |
-| Taylor north of Sacramento | 1,132 | 4 | Walked past the four homes in both directions, reached the blue and rose entrances and climbed the recessed stairs at the gray house. |
-| Taylor stairways | 1,135 | 4 | Walked to the paired doors and climbed the longer stair beside the garage. Walked under the canopy at 1190 and approached all three arches next door. |
+| Taylor north of Sacramento | 1,132 | 3 | Walked past the four homes in both directions, reached the blue and rose entrances and climbed the recessed stairs at the gray house. |
+| Taylor stairways | 1,135 | 3 | Walked to the paired doors and climbed the longer stair beside the garage. Walked under the canopy at 1190 and approached all three arches next door. |
 | Fairmont Hotel | 1,138 | 3 | Walked under the canopy, approached both garage openings and checked the Sacramento shutter, Powell wall, gardens and flanking sidewalks. |
 | Taylor north of Sacramento | 1,139 | 1 | Climbed to the 1170 gate and walked the full carriage loop behind the tower in each direction. |
 | Clay above Mason | 1,142 | 3 | Walked in both directions past the gates and garages, reached the two service doors and climbed the narrow stair on the right. |
 | Sacramento near Powell | 1,147 | 5 | Entered the Brocklebank drive and climbed three recessed stairs. Walked both sidewalks and approached both Powell shutters and the neighboring doors. |
-| Oxford near Wayland | 1,156 | 3 | Tested 22 approaches and returns to individual entrances and garages. Checked the Wayland side of the corner house. |
-| Yosemite Marsh | 1,156 | 1 | Approached both modeled doors and checked the footprint from Oxford and the park path. |
+| Oxford near Wayland | 1,156 | 9 | Tested 22 approaches and returns to individual entrances and garages. Checked the Wayland side of the corner house. |
+| Yosemite Marsh | 1,156 | 0 | Approached both modeled doors and checked the footprint from Oxford and the park path. |
 | Mason at Dawson | 1,159 | 3 | Climbed two Mason stairs and went through the Clay arch. Checked both sidewalks, the basement doors, garage and corner. |
-| Clay at Taylor | 1,162 | 5 | Walked the Taylor and Clay sidewalks in both directions, checked the shops, entered both porches and approached the gates and blue garage. |
-| Oxford, Bacon, Cambridge and Wayland | 1,180 | 5 | Approached 29 entrances and 29 garages, including 13 raised landings. Returned at least 5.15 m from each one. |
-| Clay from Wetmore to Powell | 1,190 | 5 | Walked along Clay in both directions, reached the three recessed landings and tested the garages and shop doors. |
-| Clay storefront and Sproule infill | 1,191 | 4 | Walked Clay and Sproule in both directions, entered the studio recess, climbed the Mason stair and checked the Sproule garage approaches. |
-| Bacon Street rear lots | 1,191 | 1 | Checked five rear roofs and the Bacon Street fence against the visible boundary. |
-| Bernal Heights Boulevard and Powhattan Avenue | 1,199 | 4 | Tested ten entrance and fifteen garage approaches and returned at least 5.15 m from each. |
-| Taylor and Washington | 1,206 | 5 | Walked both sidewalks in both directions, climbed the entrance stairs and entered the motor court to check its rear door and garage. |
-| Clay between Mason and Wetmore | 1,223 | 3 | Walked Clay both ways and downhill on Mason, climbed the arched stair and entered the Mason recess. |
-| Clay between Wetmore and Codman | 1,223 | 2 | Approached the ground floors from Clay and climbed the Wetmore stair to its upper door. |
-| Clay and Powell north corner | 1,223 | 2 | Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell. |
-| Clay and Taylor north corner | 1,225 | 4 | Walked the two sidewalks each way and tested 30 approach and return routes, including the six Taylor garages and three passages. |
-| Alemany Farmers’ Market | 1,225 | 2 | Tested 44 openings, walked both covered sides in both directions and checked two outside routes. |
+| Clay at Taylor | 1,162 | 3 | Walked the Taylor and Clay sidewalks in both directions, checked the shops, entered both porches and approached the gates and blue garage. |
+| Oxford, Bacon, Cambridge and Wayland | 1,180 | 18 | Approached 29 entrances and 29 garages, including 13 raised landings. Returned at least 5.15 m from each one. |
+| Clay from Wetmore to Powell | 1,190 | 10 | Walked along Clay in both directions, reached the three recessed landings and tested the garages and shop doors. |
+| Clay storefront and Sproule infill | 1,191 | 1 | Walked Clay and Sproule in both directions, entered the studio recess, climbed the Mason stair and checked the Sproule garage approaches. |
+| Bacon Street rear lots | 1,191 | 0 | Checked five rear roofs and the Bacon Street fence against the visible boundary. |
+| Bernal Heights Boulevard and Powhattan Avenue | 1,199 | 8 | Tested ten entrance and fifteen garage approaches and returned at least 5.15 m from each. |
+| Taylor and Washington | 1,206 | 7 | Walked both sidewalks in both directions, climbed the entrance stairs and entered the motor court to check its rear door and garage. |
+| Clay between Mason and Wetmore | 1,215 | 9 | Walked Clay both ways and downhill on Mason, climbed the arched stair and entered the Mason recess. |
+| Clay between Wetmore and Codman | 1,220 | 5 | Approached the ground floors from Clay and climbed the Wetmore stair to its upper door. |
+| Clay and Powell north corner | 1,223 | 3 | Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell. |
+| Clay and Taylor north corner | 1,225 | 2 | Walked the two sidewalks each way and tested 30 approach and return routes, including the six Taylor garages and three passages. |
+| Alemany Farmers’ Market | 1,225 | 0 | Tested 44 openings, walked both covered sides in both directions and checked two outside routes. |
+| Patton, Appleton and Highland | 1,231 | 6 | Reached 78 entrances on 47 landings and backed away at least 5.47 m each time. Checked seven passage gates. |
+
+## Patton, Appleton and Highland
+
+All ten buildings on the [Patton, Appleton and Highland block](http://127.0.0.1:5175/blocks.html#060750254011005) were compared to the October 2016 street photographs. Six passed all five checks. A moving truck had been projected onto an entire Appleton frontage. The corrected doors, stairways and gates are based on several neighboring views.
+
+Truck removed ([before](../public/audit/changes/appletontruck-before.png), [after](../public/audit/changes/appletontruck-after.png)) · Patton stairs ([before](../public/audit/changes/pattonstairs-before.png), [after](../public/audit/changes/pattonstairs-after.png)) · Highland steps ([before](../public/audit/changes/highlanddoors-before.png), [after](../public/audit/changes/highlanddoors-after.png)) · Appleton doors ([before](../public/audit/changes/appletongates-before.png), [after](../public/audit/changes/appletongates-after.png))
 
 ## Alemany Farmers’ Market
 

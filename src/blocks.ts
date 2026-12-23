@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750254011005',
+    image: 'appletontruck',
+    title: 'Truck removed',
+    note: 'The moving truck no longer covers the wall. The side stairs are provisional.',
+    id: '0009524',
+    shot: '291601739237594',
+  },
+  {
+    code: '060750254011005',
+    image: 'pattonstairs',
+    title: 'Patton stairs',
+    note: 'The apartment stairways replace rows of small ground-level windows.',
+    id: '0007870',
+    shot: '236893261562711',
+  },
+  {
+    code: '060750254011005',
+    image: 'highlanddoors',
+    title: 'Highland steps',
+    note: 'The shared entrances have separate landings above the slope.',
+    id: '0009316',
+    shot: '2301117300020077',
+  },
+  {
+    code: '060750254011005',
+    image: 'appletongates',
+    title: 'Appleton doors',
+    note: 'Separate stair flights lead to doors above the sidewalk.',
+    id: '0013103',
+    shot: '1117882418691310',
+  },
+  {
     code: '060750254023006',
     image: 'alemanylong',
     title: 'Alemany covered aisle',

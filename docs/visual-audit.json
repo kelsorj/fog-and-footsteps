@@ -404810,6 +404810,330 @@
           "recordedZ": 6111.84
         }
       }
+    },
+    {
+      "id": "0007887",
+      "segment": "10305000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "64929baef91eda9ec61d26105be884862276988e74eef3d97083bf241d741175",
+      "date": "2016-10-04",
+      "photo": "176db9cc457445f2d74f7792d82b28284a52efc87dfa7a1f7bca95a49d2f3b12",
+      "model": "6dbe562edbc5d55951af010626817bb8e0c708417c3a26b31a6858d7b6ebf050",
+      "yaw": 0.3388048570583668,
+      "note": "The ochre Patton wall had a single glazed door at grade and repeated windows across the missing double stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "599523046ed75512da3d804d5abff91259e674569c07bbeae77278607955bfeb",
+        "note": "The view toward the gray building confirms the separate end door and iron passage gate. Containers obscure part of the Appleton return. That wing and the rooftop equipment are approximate.",
+        "registration": {
+          "source": "64929baef91eda9ec61d26105be884862276988e74eef3d97083bf241d741175",
+          "x": -2152.01,
+          "z": 5729.18,
+          "yaw": 0.3388048570583668,
+          "photoYaw": 0.27613963835553323,
+          "recordedX": -2152.21,
+          "recordedZ": 5730.48
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "599523046ed75512da3d804d5abff91259e674569c07bbeae77278607955bfeb",
+          "use": "Residential DAGid_29002_20261208. The yellow apartment wing wraps from Appleton around to Patton. The short Patton face has three separate residential entrances.",
+          "roof": "Two floors beneath a flat dark cap. The short wing projects toward Patton at the same roof elevation as the set back yellow wall. This street wing is at 76.96 m on the local grid. The median of 362 lidar returns is 76.94 m.",
+          "doors": "Two dark doors beneath a single narrow hood, each with its own light. A separate door by the passage has a shorter stair.",
+          "windows": "Yellow masonry with paired white sashes, dark vents below the cap and a gap between the lower windows for two utility boxes.",
+          "access": "A broad stair with a middle rail rises from the walk to the pair. The right stair stays clear of the iron gate to the gray wing. The outer door stops on Patton Street were (-2141.2, 5732.26) and (-2145.52, 5741.78). Walked all 13 modeled door approaches for this building and moved at least 6.363 m back from each stop."
+        }
+      }
+    },
+    {
+      "id": "0009524",
+      "segment": "2376000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "efea501c3722b5af813066c1b78ed4d064f58fee4e8ef288de49235332bb239a",
+      "date": "2016-10-04",
+      "photo": "edc53d832d0a0f1ce2f1bdfd98ed625265633e2a07a4336b8f51f4906a91310c",
+      "model": "cccbdc344dd778b5a063655edab2d48c81ad60a70ea14f52909b19b6add60f6b",
+      "yaw": 1.9892580507291986,
+      "note": "A close photograph of a moving truck covered the Appleton apartments with red and yellow truck lettering.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "d0761efcce81159aef36561029addca28c09eacb2a6f5433f52c8b652021c7d3",
+        "note": "Views around the truck show gray walls, pale yellow surrounds, a tall flight to the right pair and a metal gate in the passage. The truck still hides the middle entrance and the extent of the rooftop panels is uncertain. Keep this exterior open. The outer door stops on Appleton Avenue were (-2082.72, 5732.59) and (-2095.41, 5726.94). Walked all 5 modeled door approaches for this building and moved at least 6.357 m back from each stop.",
+        "registration": {
+          "source": "efea501c3722b5af813066c1b78ed4d064f58fee4e8ef288de49235332bb239a",
+          "x": -2089.51,
+          "z": 5715.37,
+          "yaw": 1.9892580507291986,
+          "photoYaw": 1.702830849707185,
+          "recordedX": -2094.48,
+          "recordedZ": 5709.72
+        }
+      }
+    },
+    {
+      "id": "0011515",
+      "segment": "2376000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "4049f0207a8d67f56ecbfcb502c8c669932f4fc5f27e58acda210ef14d07eea4",
+      "date": "2016-10-04",
+      "photo": "94f8d075081f98ca6dfc44ed031c3521f946dc8849876644cce66b395a5d6922",
+      "model": "272f690758bb6f726d2bb76157a2156079482f2daee52ed6e8d72e872f743293",
+      "yaw": 1.9992457351830932,
+      "note": "Dark windows ran across the pale front where the Appleton stairs belong. The only visible door was on the recessed wing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "e1706405a1cbacf3f7ab22712e7905f084b5306ff446066d230fd23267db7f48",
+        "note": "The two end pairs are visible in separate views of the yellow building. A tree covers the middle entrance and parked cars hide the bottoms of the stairs. The middle landing and the lower rails remain estimates. The outer door stops on Appleton Avenue were (-2059.77, 5749.41) and (-2072.39, 5743.64). Walked all 5 modeled door approaches for this building and moved at least 6.086 m back from each stop.",
+        "registration": {
+          "source": "4049f0207a8d67f56ecbfcb502c8c669932f4fc5f27e58acda210ef14d07eea4",
+          "x": -2067.12,
+          "z": 5733.66,
+          "yaw": 1.9992457351830932,
+          "photoYaw": 2.022206778813753,
+          "recordedX": -2057.52,
+          "recordedZ": 5737.4
+        }
+      }
+    },
+    {
+      "id": "0013103",
+      "segment": "2376000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "87aec4b6c52e12c9cc7b41a698f5b0aaf25fae7266570f9a16d26949d7c2bd17",
+      "date": "2016-10-04",
+      "photo": "1e19fba6bf6f4448d60ae9fc488831539563738a452fa0903646acdfde359bed",
+      "model": "3de1b9b647d830f430eb652357ee8fff41f20042c64d5cb97e564a57adc6ded1",
+      "yaw": 1.9994037078584672,
+      "note": "The white wall on Appleton had a single dark door to the left with windows in place of the other four entrances.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "46416d4732fd3273c8d2204a343527c21815cc8b35f581cf4d1389c733f7ad90",
+        "note": "The uphill view shows the left pair near grade. The downhill view past the dumpster resolves the middle threshold and the raised right pair. The game trees cross different parts of the openings.",
+        "registration": {
+          "source": "87aec4b6c52e12c9cc7b41a698f5b0aaf25fae7266570f9a16d26949d7c2bd17",
+          "x": -2037.2,
+          "z": 5752.56,
+          "yaw": 1.9994037078584672,
+          "photoYaw": 2.1991178759229695,
+          "recordedX": -2027.4,
+          "recordedZ": 5760.62
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "46416d4732fd3273c8d2204a343527c21815cc8b35f581cf4d1389c733f7ad90",
+          "use": "Residential DAGid_29002_20261208. Gray apartments between two yellow buildings on Appleton. Each door opens directly toward the street.",
+          "roof": "Two floors face Appleton. The flat roof steps down to 83.16 m over the courtyard wing. This street wing is at 84.28 m on the local grid. The median of 122 lidar returns is 84.28 m.",
+          "doors": "A low pair on the left, a single entrance between windows and a pair over steps on the right. The pale yellow surrounds have shallow dark hoods.",
+          "windows": "A narrow sash marks the right end of the gray wall. The broad windows have light frames and a vertical division down the middle.",
+          "access": "The middle path approaches a short stair between trees. The downhill pair shares a railed landing across the sloping strip beside the walk. The outer door stops on Appleton Avenue were (-2036.78, 5766.25) and (-2049.41, 5760.47). Walked all 5 modeled door approaches for this building and moved at least 6.162 m back from each stop."
+        }
+      }
+    },
+    {
+      "id": "0007149",
+      "segment": "2376000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "669bf513e1ad11c9135a603d800592dedf5fe53cf6e041f9c195055b29fb8216",
+      "date": "2016-10-04",
+      "photo": "cd2ada2caeefdeb1791beb4a11a7247368480929c576256a4a5e4018c3356366",
+      "model": "706b913e430c626a9a0d35576eda1948f1fddf06108bccd3ef2411352af93c92",
+      "yaw": 1.9993300615342493,
+      "note": "The end building showed repeated dark sashes across a pale wall and one door in the return instead of the Appleton stoops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "711f513e7ae8bdc188fb786cf0e8986450dbd5a3128c0dfefa0fc33ec872e269",
+        "note": "The right entrance has paired pale doors, a central handrail and a clipped hedge. Another pair appears beside the uphill extension. A van, equipment and temporary fencing obscure the remaining paths. The end approaches are provisional. The outer door stops on Appleton Avenue were (-2013.74, 5783.05) and (-2026.37, 5777.27). Walked all 12 modeled door approaches for this building and moved at least 6.337 m back from each stop.",
+        "registration": {
+          "source": "669bf513e1ad11c9135a603d800592dedf5fe53cf6e041f9c195055b29fb8216",
+          "x": -2021.25,
+          "z": 5767.44,
+          "yaw": 1.9993300615342493,
+          "photoYaw": 1.924587613376958,
+          "recordedX": -2013.27,
+          "recordedZ": 5771.15
+        }
+      }
+    },
+    {
+      "id": "0007141",
+      "segment": "6911000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "ca8be1ce0fc7ae3a193cada5be68d8937d29956925106d72b69e4e15d93d052a",
+      "date": "2016-10-04",
+      "photo": "143ab8f1d9876d5fccf9954f07236a041b7732c08f62c535312469d1c2c37e79",
+      "model": "8aa95de665e23e78e6e732a3c309ccf2c53db3f841a64ff9c6afb5fa479e47d7",
+      "yaw": -1.1420305063801555,
+      "note": "A white rectangular front and lone left door omitted the rising gray wings and shared entrance stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "7a63c2496665d69a1b558cd37aabc52a1e6803bf09d68fdb947e92d9efa44683",
+        "note": "Separate Highland views show three small dishes over the lower entrances and the turn into the last landing. A game tree overlaps the far railing in one view. The paired doors remain reachable from the side.",
+        "registration": {
+          "source": "ca8be1ce0fc7ae3a193cada5be68d8937d29956925106d72b69e4e15d93d052a",
+          "x": -2040.92,
+          "z": 5827.25,
+          "yaw": -1.1420305063801555,
+          "photoYaw": -1.3656119020240245,
+          "recordedX": -2043.9,
+          "recordedZ": 5826.99
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "7a63c2496665d69a1b558cd37aabc52a1e6803bf09d68fdb947e92d9efa44683",
+          "use": "Residential DAGid_29002_20261208. The gray apartments continue uphill in connected wings at the east end of the Highland row.",
+          "roof": "Two stories with level caps. The courtyard return is lower at 85.39 m and the upper wings rise to 87.27 and 88.46 m. This street wing is at 86.18 m on the local grid. The median of 189 lidar returns is 86.19 m.",
+          "doors": "The first pair and middle single have yellow surrounds below the dishes. The next pair is nearer grade. The east end has a shared landing with a guard across its front.",
+          "windows": "The narrow white sash at the downhill corner gives way to broad divided windows. Small round vents punctuate the gray masonry below the roof.",
+          "access": "Separate flights reach the first pair and the single. Walked up the right side of the guarded end landing and turned to each door, then reversed the turn. The outer door stops on Highland Avenue were (-2042.68, 5813.07) and (-2030.05, 5818.84). Walked all 10 modeled door approaches for this building and moved at least 5.478 m back from each stop."
+        }
+      }
+    },
+    {
+      "id": "0012958",
+      "segment": "6911000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "e11629ea18eebabab6a4ec5019b065477648ff3b1cf76f68acbce126afd7e243",
+      "date": "2016-10-04",
+      "photo": "40ac4be6775836e24b5091d0c0a8438690b1e493fb48919fcd2069ccacb7a3c5",
+      "model": "ecf9ed42cdcfe0f318cc6db89f7569566afdac7d28b7b6ad985533f7e6635ab1",
+      "yaw": -1.1419939108894814,
+      "note": "One glazed door and repeated dark sashes replaced the shared stairs and entrances of the yellow Highland building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "a6a48bbcc1a8e07c5140d95261e9f0ee6d51e217b0ea0b04dc62aafc41b4e0b7",
+        "note": "A second view clears the yellow container to show the high left stair. Another view beyond the tree resolves the separate middle entrance and the grille on the right pair.",
+        "registration": {
+          "source": "e11629ea18eebabab6a4ec5019b065477648ff3b1cf76f68acbce126afd7e243",
+          "x": -2069.11,
+          "z": 5820.18,
+          "yaw": -1.1419939108894814,
+          "photoYaw": -1.3143022378064733,
+          "recordedX": -2061.04,
+          "recordedZ": 5820.99
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a6a48bbcc1a8e07c5140d95261e9f0ee6d51e217b0ea0b04dc62aafc41b4e0b7",
+          "use": "Residential DAGid_29002_20261208. The yellow apartment building has five residential doors facing Highland between two gray buildings.",
+          "roof": "A thin dark edge caps two levels. The lower flat return steps down to 83.19 m toward the courtyard. This street wing is at 84.26 m on the local grid. The median of 168 lidar returns is 84.26 m.",
+          "doors": "Dark surrounds frame the high left pair, middle single and low right pair. A metal grille covers the left door of the right pair.",
+          "windows": "Light divided window groups in yellow masonry with a narrow stacked window by the downhill corner and a small dish above the left entry.",
+          "access": "The left landing has a long flight with a central rail. The middle flight is separate and the right pair is only a few steps above the walk. The outer door stops on Highland Avenue were (-2070.48, 5806.83) and (-2057.85, 5812.6). Walked all 5 modeled door approaches for this building and moved at least 6.282 m back from each stop."
+        }
+      }
+    },
+    {
+      "id": "0011340",
+      "segment": "6911000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "2b99234e60eaa799bf0960a3090fb82dcc616bc650ee997c3353de76c1fd2ee3",
+      "date": "2016-10-04",
+      "photo": "2dc4126f75b3a10c1c7cbd9ff274b2ef4a2cb8304598aaab8b56bb7723ea4683",
+      "model": "e4ab20baadf0dc17cf6d12a8b7dc2ecc640d244c7c26f90ebbb967cda9fe62cb",
+      "yaw": -1.2470666735263596,
+      "note": "A flat cream front with a lone door at the left missed the gray building and the three entrance surrounds.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "9451912026cb0c5c753e11034ccaac634795d634d5d6d2315a484d1fa110336a",
+        "note": "The view past the tree shows the right pair of pale doors in yellow trim. Plywood covers the left stair and the center of the ground floor. Their approaches follow the neighboring Highland pattern and remain unverified. The outer door stops on Highland Avenue were (-2098.21, 5800.55) and (-2085.58, 5806.32). Walked all 5 modeled door approaches for this building and moved at least 6.354 m back from each stop.",
+        "registration": {
+          "source": "2b99234e60eaa799bf0960a3090fb82dcc616bc650ee997c3353de76c1fd2ee3",
+          "x": -2093.88,
+          "z": 5814.95,
+          "yaw": -1.2470666735263596,
+          "photoYaw": 4.831936697532724,
+          "recordedX": -2086.28,
+          "recordedZ": 5813.26
+        }
+      }
+    },
+    {
+      "id": "0009316",
+      "segment": "6911000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "c1faf4199e398ea96de77566b73a5a2102c726b01c90f792d952c06f440f9900",
+      "date": "2016-10-04",
+      "photo": "3269c193fec2eaacd841b925aa081cf21870d059b6782a8ba59c45532a80bc1d",
+      "model": "494990dd291af49adb3f7e3b991a638e5fae55e127c568f451b8c969a77983f4",
+      "yaw": -1.1427357814711252,
+      "note": "Seven repeated dark windows ran over a single left door on the white wall. The shared Highland stairs were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "d9d931a92ef3e344b094dca8be67d94887e59138f4b6cc1160abd4c7ca5da1df",
+        "note": "The downhill angle clears the container and shows the space between the first two stairs. The right landing sits close to grade. The planting and door hardware are simplified.",
+        "registration": {
+          "source": "c1faf4199e398ea96de77566b73a5a2102c726b01c90f792d952c06f440f9900",
+          "x": -2124.07,
+          "z": 5808.62,
+          "yaw": -1.1427357814711252,
+          "photoYaw": -1.517188035034461,
+          "recordedX": -2112.86,
+          "recordedZ": 5809.22
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d9d931a92ef3e344b094dca8be67d94887e59138f4b6cc1160abd4c7ca5da1df",
+          "use": "Residential DAGid_29002_20261208. The first yellow apartment building uphill from Patton has individual residential entrances along Highland.",
+          "roof": "Two stories rise above the sloping ground beneath a flat cap. The lower courtyard wing has a separate roof at 79.57 m. This street wing is at 80.60 m on the local grid. The median of 158 lidar returns is 80.62 m.",
+          "doors": "A dark pair under a projecting hood to the left, a single beneath its own light and a second pair on the uphill side.",
+          "windows": "A narrow stacked window at the left precedes broad pale-framed sashes in yellow masonry. Horizontal and vertical bars divide the larger openings.",
+          "access": "The downhill pair shares a railed stair beside the passage fence. The middle path has fewer steps and the uphill pair meets a low landing. The outer door stops on Highland Avenue were (-2126.01, 5794.36) and (-2113.38, 5800.12). Walked all 5 modeled door approaches for this building and moved at least 6.291 m back from each stop."
+        }
+      }
+    },
+    {
+      "id": "0007870",
+      "segment": "10305000",
+      "angle": 4,
+      "baseline": "7135fe0704c9271c7c6f76381e508d7e2f1e0695",
+      "source": "c78996e90fb392a424e6ad3ed3e71c1e03daa7175e7ac78877b86c9a323c996d",
+      "date": "2016-10-04",
+      "photo": "8a9c830ddf3a2b5cbcc6412227d9a0a53de7006ddf1338780f82f41517c6db90",
+      "model": "20fd31465177f14091fc28d51351fac6b14927291c4fa6025a193b95181cff48",
+      "yaw": 0.37379042880297975,
+      "note": "The blue Patton wall had five small ground windows in place of the apartment stairs and the only door was on a setback.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "appleton-highland-patton",
+        "model": "159e68d2e95978eb6c5bf9dce401611dd8055570189c9b11d54c302b79d6c67e",
+        "note": "The closer angle shows two mail slots and separate lamps beneath the shared hood. A second Patton view confirms the single door by the projection and two utility boxes below an upstairs window. The Highland return is only partly visible.",
+        "registration": {
+          "source": "c78996e90fb392a424e6ad3ed3e71c1e03daa7175e7ac78877b86c9a323c996d",
+          "x": -2165.25,
+          "z": 5773.47,
+          "yaw": 0.37379042880297975,
+          "photoYaw": -0.15175123263124707,
+          "recordedX": -2163.38,
+          "recordedZ": 5776.17
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "159e68d2e95978eb6c5bf9dce401611dd8055570189c9b11d54c302b79d6c67e",
+          "use": "Residential DAGid_29002_20261208. Gray residential wings meet near Highland. The recessed Patton wing has separate doors serving the apartments.",
+          "roof": "Two floors with flat caps. The projecting wing steps down to 76.96 m and the Highland roof behind rises to 79.23 m. This street wing is at 78.18 m on the local grid. The median of 273 lidar returns is 78.16 m.",
+          "doors": "A single door on the left and two pairs along the wall. The right pair has a pale yellow surround, two dark leaves and a narrow canopy.",
+          "windows": "A narrow light frame at the right end, paired white sashes to the left of the entrance and small round vents high on the gray wall.",
+          "access": "The single stair rises beside the projecting wall. The shared steps to the right pair have a middle handrail and separate paths to the two doors. The outer door stops on Patton Street were (-2149.57, 5761.79) and (-2156.7, 5777.5). Walked all 13 modeled door approaches for this building and moved at least 6.260 m back from each stop."
+        }
+      }
     }
   ]
 }
