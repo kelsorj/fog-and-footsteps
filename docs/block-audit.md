@@ -32,6 +32,13 @@ Run `python tools/audit_blocks.py` when footprints change and `python tools/audi
 | Mason row, 195315a0d | 1,095 | 8 | Side entrance hidden by a gate |
 | Garage and Sacramento, f99dea71a | 1,099 | 4 | Terrace and Mason return still lack clear entrances |
 | [Goldman Tennis Center](http://127.0.0.1:5175/blocks.html#060759803001033) | 1,100 | 1 | Clubhouse entrance checked. Site still open |
+| [Cushman sidewalk](http://127.0.0.1:5175/blocks.html#060750112002002) | 1,100 | 0 | Same building. West perimeter still open |
+
+## Cushman Street
+
+[Before](../public/audit/changes/cushman-before.png) · [After](../public/audit/changes/cushman-after.png) · [August 2025 view by milam](https://www.mapillary.com/app/?pKey=615415061326059) on Mapillary ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/))
+
+The original walk on Cushman was in the road. City curb 62 runs from roughly x = -223.8 to -224.0 m here. The garden wall used to be at -224.95 m. I moved it to -222.2 m, inset the west bay, repositioned the corner piers and trees, and repeated the walk starting at x = -223.22 m from both ends. The two approaches to the hedge stopped at -222.53 m. The curb comparison alone missed the obstruction because the underlying street mesh was correct. The nearest midblock panorama was taken inside the tunnel, so the block remains open.
 
 ## Goldman Tennis Center
 

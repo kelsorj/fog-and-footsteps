@@ -75,7 +75,11 @@ test('1000 California has a stepped profile, gated stair and open sidewalks with
   for (const x of [-166, -218]) assert.equal(measuredRoof(lot, x, -48), 99.04)
   assert.ok(boxes.some(([x, , z, w]) => x === -192.52 && z === -14.67 && w === 5.72))
   assert.equal(boxes.filter(([x, , , width]) => x === -192.52 && width === 5.32).length, 22)
-  for (const [x, z] of walls.flat()) assert.ok(x > -226 && x < -157 && z > -97 && z < -13)
+  for (const [x, z] of walls.flat()) assert.ok(x > -222.6 && x < -157 && z > -97 && z < -13)
+  // Curb 62 on Cushman is at most x -223.8. A traversal farther west
+  // can pass by walking in the street, so check the whole sidewalk strip.
+  for (const [x, , z, width] of boxes) if (z > -96 && z < -14) assert.ok(x - width / 2 > -222.8)
+  assert.ok(walls.some((p) => p.length === 2 && p.every(([x]) => x === -222.2)))
   assert.ok(batch.surfaces.has('clubFence'))
   assert.ok(!batch.surfaces.has('label'))
   for (const s of batch.surfaces.values()) assert.ok([...s.xyz, ...s.uv].every(Number.isFinite))

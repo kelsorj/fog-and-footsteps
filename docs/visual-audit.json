@@ -398991,8 +398991,8 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "flood-mansion",
-        "model": "e0226b6abae73eb7d5bcfff1132736738a31ff71e7f2463bff6cbb9c1d5bf0b3",
-        "note": "Compared the California Street entrance again and cross-checked six additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified.",
+        "model": "a697c6ce226e75ae4dfbc1a0249825c4bbd16b4a4e23f985d150be86d67d5a00",
+        "note": "Compared the California Street entrance again and cross-checked seven additional views including the Sacramento and Mason corner. The brownstone now has rounded wings, a lower library, a separate motor court and a fenced setback. The ornamental carving, plants and cars are simplified.",
         "registration": {
           "source": "e509fd8cc74330811e86206cd1bbcda756e9a0b900c62d29bf6c850ed1b4cc1f",
           "x": -191.56,
@@ -399003,12 +399003,12 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "e0226b6abae73eb7d5bcfff1132736738a31ff71e7f2463bff6cbb9c1d5bf0b3",
+          "render": "a697c6ce226e75ae4dfbc1a0249825c4bbd16b4a4e23f985d150be86d67d5a00",
           "use": "Institutional DAGid_77521_20261208. The Pacific-Union clubhouse occupies the fenced block at 1000 California, with a single formal entrance facing the cable tracks.",
           "roof": "A higher rectangular main roof at 107.3 m with a raised center parapet, balustrade and flagstaff above a much lower porch. Rounded wings step down to about 99 m on both sides.",
           "doors": "The central brownstone stair climbs between paired lamps to an arched, recessed double door behind four square columns. No street shops.",
           "windows": "Tall punched openings with brownstone surrounds and pediments under a shorter attic row. The rotundas have a fan of tall windows under a solid parapet.",
-          "access": "Walked north from California to the closed gate at z = -14.27 m, south of the steps. Traversed the four exterior sidewalks past the stair, side wings and rear vehicle gate."
+          "access": "Walked north from California to the closed gate at z = -14.27 m. Traversed the California, Mason and Sacramento sidewalks. After moving the hedge behind curb 62, walked the Cushman sidewalk at x = -223.22 m both ways and approached the boundary at z = -55 and -29 m."
         }
       }
     },

@@ -110,10 +110,13 @@ function terrace(b: Batch, world: Walker) {
 }
 
 function grounds(b: Batch, world: Walker, lot: Building) {
-  const nw: Point = [-224.95, -95.85],
+  // DataSF curb 62 runs from x -223.8 to -224.0 on Cushman.
+  // Leave a clear sidewalk outside the hedge and corner pier caps.
+  const west = -222.2
+  const nw: Point = [west, -95.85],
     ne: Point = [-157.87, -95.85],
     se: Point = [-157.87, -14.67],
-    sw: Point = [-224.95, -14.67]
+    sw: Point = [west, -14.67]
   // Low brownstone plinth, patterned bronze panels and square piers.
   function fence(a: Point, d: Point, n: number, solid = false) {
     const w = new Wall(b, ...a, ...d)
@@ -124,9 +127,11 @@ function grounds(b: Batch, world: Walker, lot: Building) {
       const ground = b.at(x, z)
       const gate = (z > -15 && Math.abs(x - center) < 4) || (z < -95 && x < -218)
       const top = ground + (gate ? 2.79 : 2.31)
-      w.ledge(sill, u, top - 1.54, 0.88, 3.08, 0.87)
-      w.ledge(cap, u, top - 0.32, 1.05, 0.17, 1.07)
-      w.ledge(stone, u, top, 1.13, 0.2, 1.11)
+      if (!solid || i === 0 || i === n) {
+        w.ledge(sill, u, top - 1.54, 0.88, 3.08, 0.87)
+        w.ledge(cap, u, top - 0.32, 1.05, 0.17, 1.07)
+        w.ledge(stone, u, top, 1.13, 0.2, 1.11)
+      }
       if (!i) continue
       const p = u - step / 2,
         [mx, , mz] = w.pt(p, 0),
@@ -135,8 +140,30 @@ function grounds(b: Batch, world: Walker, lot: Building) {
         w.face('clubFence', 0x262b22, u - step, y, step, 2.14, 0, [0, 0, 7, 1])
         continue
       }
-      w.ledge(solid ? 0x526037 : stone, p, y - 0.54, step, solid ? 5.6 : 3, 0.51)
-      if (solid) continue
+      w.ledge(solid ? 0x354824 : stone, p, y - 0.54, step, solid ? 5.6 : 3, 0.51)
+      if (solid) {
+        // Follow the grade in short sections, with the ivy facing the lane.
+        const vine = random(1136 + i)
+        for (let k = 0; k < 11; k++) {
+          const at = u - step + ((k + 0.5) * step) / 11
+          const [x, , z] = w.pt(at, 0)
+          const ground = b.at(x, z)
+          for (let row = 0; row < 3; row++) {
+            const size = 1.06 + vine() * 0.42
+            const color = row === 2 && vine() < 0.28 ? 0x9d6238 : vine() < 0.5 ? 0x5d823c : 0x79954e
+            w.face(
+              'leaves',
+              color,
+              at - size / 2 + vine() * 0.24 - 0.12,
+              ground + row * 0.65 - 0.09 + vine() * 0.19,
+              size,
+              size,
+              0.29 + vine() * 0.16,
+            )
+          }
+        }
+        continue
+      }
       w.ledge(cap, p, y + 1, step, 0.17, 0.68)
       w.face('clubFence', bronze, u - step, y + 1.06, step, 0.83, 0, [0, 0, Math.round(step / 1.17), 1])
       w.ledge(bronze, p, y + 1.91, step, 0.073, 0.095)
@@ -169,7 +196,7 @@ function grounds(b: Batch, world: Walker, lot: Building) {
     [-172, -18, 22, 4, 1.35],
     [-161, -46, 1.9, 21, 1.4],
     [-189, -84.2, 18, 2, 1.7],
-    [-222.6, -56, 1.9, 72, 2.8],
+    [-220.17, -56, 1.2, 72, 2.55],
     [-161, -80, 2, 19, 1.18],
   ]) {
     const y = b.at(x, z)
@@ -184,8 +211,9 @@ function grounds(b: Batch, world: Walker, lot: Building) {
     [-212, -24, 1.95],
     [-170, -24, 1.93],
     [-160, -92, 1.25],
-    [-223, -86, 1.52],
-    [-222, -74, 1.29],
+    [-220.4, -86, 1.52],
+    [-220.5, -74, 1.29],
+    [-218.4, -25, 1.56],
   ])
 }
 
@@ -236,10 +264,11 @@ export function floodMansion(b: Batch, world: Walker, lot: Building) {
   )
   for (const sign of [1, -1]) {
     const x = sign > 0 ? -175.4 : -209.8
+    const inset = sign > 0 ? 5.82 : 5.14
     const p: Point[] = [[x, -48.22 + sign * 7.46]]
     for (let j = 0; j <= 16; j++) {
       const a = (j * Math.PI) / 16
-      p.push([x + sign * (5.82 + 7.39 * Math.sin(a)), -48.22 + sign * 7.46 * Math.cos(a)])
+      p.push([x + sign * (inset + 7.39 * Math.sin(a)), -48.22 + sign * 7.46 * Math.cos(a)])
     }
     p.push([x, -48.22 - sign * 7.46])
     shell(p, 99.04, (w, i) => {
@@ -251,7 +280,7 @@ export function floodMansion(b: Batch, world: Walker, lot: Building) {
     })
     for (let j = 0; j < 5; j++) {
       const a = ((j + 0.5) * Math.PI) / 5
-      const u = x + sign * (5.82 + 7.39 * Math.sin(a)),
+      const u = x + sign * (inset + 7.39 * Math.sin(a)),
         v = -48.22 + sign * 7.46 * Math.cos(a)
       const dx = sign * Math.cos(a) * 1.45,
         dz = -sign * Math.sin(a) * 1.45

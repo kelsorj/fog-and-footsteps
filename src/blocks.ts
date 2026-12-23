@@ -33,6 +33,14 @@ const changes = [
     shot: '206589228393805',
   },
   {
+    code: '060750112002002',
+    image: 'cushman',
+    title: 'Cushman sidewalk',
+    note: 'The club wall used to extend into the street. The hedge and piers now sit behind the surveyed curb. The sidewalk is open from California to Sacramento. This is a recheck of the same building.',
+    id: '0001136',
+    shot: '615415061326059',
+  },
+  {
     code: '060750119021003',
     image: 'garage',
     title: 'Crocker Garage',
