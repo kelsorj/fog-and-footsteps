@@ -430,3 +430,41 @@ test('Taylor follows the sidewalk grade and mapped crossings at California and P
     assert.ok(Math.abs(Math.max(...xs) - right - 1.5) < 0.1)
   }
 })
+
+test('Grace Cathedral keeps the crossing west of the nave bays and opens the Chapter House passage', async (t) => {
+  const { architecture, Batch, ground, measuredRoof, server } = await district(t)
+  const { contains } = await server.ssrLoadModule('/src/geometry.ts')
+  const { buildings } = JSON.parse(readFileSync('public/city/block-0-0.json'))
+  for (const id of ['0000550', '0000706']) {
+    const lot = buildings.find((row) => row.id === id)
+    const original = structuredClone(lot)
+    const b = new Batch(ground, {})
+    const walls = []
+    const boxes = []
+    architecture(b, [lot], {
+      wall: (p, base, top) => walls.push({ p, base, top }),
+      box: (...args) => boxes.push(args),
+    })
+    assert.deepEqual(lot, original)
+    assert.ok(b.instances.size + b.surfaces.size <= 14)
+    for (const s of b.surfaces.values()) assert.ok(s.xyz.every(Number.isFinite) && s.uv.every(Number.isFinite))
+    for (const s of b.instances.values()) assert.ok(s.matrices.every(Number.isFinite))
+    const blocked = (x, y, z) => walls.some((p) => p.base <= y && y <= p.top && contains(p.p, x, z))
+    if (id === '0000550') {
+      assert.equal(measuredRoof(lot, -393.7, -39), 158)
+      assert.equal(measuredRoof(lot, -370, -39), 132.04)
+      assert.equal(measuredRoof(lot, -370, -27), 114.08)
+      assert.equal(blocked(-393.7, 95, -19), true)
+      assert.equal(blocked(-377, 95, -19), false)
+      assert.ok(boxes.every(([, , z, , , depth]) => z + depth / 2 < -11.7))
+    } else {
+      assert.equal(measuredRoof(lot, -345, -88), 109.25)
+      assert.equal(measuredRoof(lot, -310, -62), 94.06)
+      assert.equal(blocked(-345, 100, -88), true)
+      for (let z = -95; z <= -80; z++) {
+        for (const x of [-347, -345, -343]) assert.equal(blocked(x, 95.5, z), false)
+        assert.ok(boxes.every(([x, , a, w, , d]) => Math.abs(x + 345) > 2 + w / 2 || Math.abs(z - a) > d / 2))
+      }
+    }
+  }
+})

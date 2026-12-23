@@ -18,6 +18,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112002004',
+    image: 'chapterhouse',
+    title: 'Chapter House',
+    note: 'The open passage at 1231 Sacramento runs beneath the upper rooms. You can walk through from either side.',
+    id: '0000706',
+    shot: '4028161213951588',
+  },
+  {
+    code: '060750112002004',
+    image: 'gracecathedral',
+    title: 'Grace Cathedral',
+    note: 'The California portal moved west to the crossing. Paired lancets and stone piers replace the plain rectangular openings.',
+    id: '0000550',
+    shot: '3289722694616698',
+  },
+  {
     code: '060750119012000',
     image: 'gramercy',
     title: 'Gramercy Towers',

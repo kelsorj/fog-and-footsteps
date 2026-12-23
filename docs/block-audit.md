@@ -50,6 +50,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pine and Jones | 1,124 | 2 | Reached the two residential entries by Jones and passed the corner on foot. |
 | California between Jones and Taylor | 1,126 | 2 | Reached all five Masonic entrance bays and walked through the Gramercy gates. All 13 building checks passed. |
 | California and Taylor crossings | 1,126 | 0 | Four nodes reviewed. Signals, ramps and the paving seam remain open. |
+| Grace Cathedral | 1,128 | 2 | Reached the cathedral doors from Taylor and California and the chapel from Jones. Walked both ways through 1231 Sacramento and along the Taylor facade. |
+
+## Grace Cathedral
+
+At [Grace Cathedral](http://127.0.0.1:5175/blocks.html#060750112002004), the [public entrance from Sacramento](https://gracecathedral.org/accessibility/) now leads through the Chapter House to the plaza. Taylor has a low glazed wall beneath the terrace. On California the transept moved about 17 metres west, the side entrance faces the cable line and the main stair wraps around the corner. The Jones chapel has its own doorway. The carvings, window tracery and landscaping are simplified.
+
+Chapter House ([before](../public/audit/changes/chapterhouse-before.png), [after](../public/audit/changes/chapterhouse-after.png)) · Grace Cathedral ([before](../public/audit/changes/gracecathedral-before.png), [after](../public/audit/changes/gracecathedral-after.png))
 
 ## Pine west of Taylor
 

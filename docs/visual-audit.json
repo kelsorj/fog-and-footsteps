@@ -400429,6 +400429,76 @@
           "access": "Walked up each of the five clear aisles from z = 8 to the doors near z = 17.7. Stopped against a column on a direct line at x = -365. Walked Taylor downhill and reached its side door near z = 23."
         }
       }
+    },
+    {
+      "id": "0000706",
+      "segment": "11240000",
+      "angle": 4,
+      "baseline": "3338a2e01fe7a123ec584246dbe85311010d5e16",
+      "source": "0c53c071907c4b9bbd1b2693e3fd186137566768130f9f225733e766434b138c",
+      "date": "2021-08-11",
+      "photo": "10d8d7a65ae77fe83233fa3bff53b08edffae3c5070d67bea4bba04fd37e5656",
+      "model": "3d9c10b3b9ccacf263c1a584f7ab0c616975c1b419dd98dece3ce7845ecd5c2f",
+      "yaw": 1.56,
+      "note": "A flat image of the Sacramento passage hid a wall across the public route. A residential facade replaced the low terrace on Taylor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "chapter-house",
+        "model": "5250b490d15a1c02c11334193266379b6ffe63a57e337c589674ddbf3ccf5988",
+        "note": "The passage has a clear view through both portals. I checked the lamps and stepped iron fence from two points on Sacramento, and compared the dormered corner and glazed plaza bays on Taylor. The upper rooms, planting and west service walls remain simplified.",
+        "registration": {
+          "source": "0c53c071907c4b9bbd1b2693e3fd186137566768130f9f225733e766434b138c",
+          "x": -344.31,
+          "z": -106.64,
+          "yaw": 1.56,
+          "recordedX": -344.31,
+          "recordedZ": -106.64
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "5250b490d15a1c02c11334193266379b6ffe63a57e337c589674ddbf3ccf5988",
+          "use": "Institutional DAGid_164266_20261208. The linked school and Chapter House buildings border the plaza at Grace Cathedral.",
+          "roof": "The 2023 returns separate a 94 m plaza roof from a hipped Taylor corner near 104 m, a dormered wing near 111 m and low flat roofs near 110 m.",
+          "windows": "Grouped mullioned windows over the passage, taller windows and small dormers on Taylor, lower dark glass bays behind vine-covered piers beneath the plaza.",
+          "doors": "Open uphill passage with pale stone piers and two lamps on Sacramento. Taylor has a separate recessed door between two raised planters.",
+          "access": "Walked at x = -345 from Sacramento through the opening to z = -61.64 and back to z = -100. Reached the Taylor entrance and walked past the planters in both directions."
+        }
+      }
+    },
+    {
+      "id": "0000550",
+      "segment": "7578000",
+      "angle": 4,
+      "baseline": "3338a2e01fe7a123ec584246dbe85311010d5e16",
+      "source": "593ecb191d917ae29e4a0e7e7db8f8032dab2149a6ea1731015c59e6edd91c7f",
+      "date": "2022-06-08",
+      "photo": "64e0cf6a9b7cfc5811e2f0db9cadc250b0d7e321f2690a20de6a52a8b5651434",
+      "model": "9c29d852e4366853a2c683a1fd4cb67296f16c74c66c437c456faee88868bcc5",
+      "yaw": -1.54,
+      "note": "A rectangular transept occupied the wrong bay, leaving a blank wall east of the real California entrance. The chapel along Jones was absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grace-cathedral",
+        "model": "e79fd8e4b79557bf7b23d15d72714cf214bcd24ea516a864c0497c3bca2c5e19",
+        "note": "Checked the Gothic doors from California and the paired windows from the adjacent approach. Compared the Jones chapel and polygonal apse separately. Climbed from Taylor and California. Carvings, stonework and planting are simplified. The outdoor labyrinth and the full plaza remain open.",
+        "registration": {
+          "source": "593ecb191d917ae29e4a0e7e7db8f8032dab2149a6ea1731015c59e6edd91c7f",
+          "x": -407.45,
+          "z": 2.2,
+          "yaw": -1.54,
+          "recordedX": -407.45,
+          "recordedZ": 2.2
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e79fd8e4b79557bf7b23d15d72714cf214bcd24ea516a864c0497c3bca2c5e19",
+          "use": "Institutional DAGid_164266_20261208. Grace Cathedral has its main front on Taylor, a side portal facing California and a smaller chapel on Jones.",
+          "roof": "The 2023 returns show aisle roofs near 114 m, the main ridge around 132 m, the crossing near x = -394 with its central spire near 158 m and two taller east towers above 140 m.",
+          "windows": "Paired pointed lancets with circular tracery above, divided tall windows in the transept, smaller barred chapel openings on Jones.",
+          "doors": "Double doors under the recessed California arch, a second door at the tower, chapel entrance on Jones and broad steps wrapping toward California from Taylor.",
+          "access": "Reached the California portal at z = -16.88 and the Jones chapel wall at x = -429.11. Climbed the main Taylor stairs to x = -330.07 and approached the landing from California. Walked along both California and Jones."
+        }
+      }
     }
   ]
 }

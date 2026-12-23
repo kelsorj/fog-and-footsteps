@@ -1,3 +1,4 @@
+import { chapterHouse, cathedralWings } from './graceCampus'
 import { nobHillSite } from './nobHillSites'
 import { pineWest } from './pineWest'
 import { huntington } from './huntington'
@@ -108,15 +109,16 @@ export function architecture(
     const r = random(Number(id))
     const fair = !!physics && id === '0000210'
     if (physics && (
-      nobHillSite(b, physics, item) || taylorFronts(b, physics, item) || pineRow(b, physics, item) || pineWest(b, physics, item) ||
+      chapterHouse(b, physics, item) || nobHillSite(b, physics, item) ||
+      taylorFronts(b, physics, item) || pineRow(b, physics, item) || pineWest(b, physics, item) ||
       masonRow(b, physics, item) || hillBuilding(b, physics, item)
     )) continue
     if (physics && id === '0001136' && p.length === 34 && p[0][0] === -180.38) {
       floodMansion(b, physics, item)
       continue
     }
-    if (physics && id === '0000550') {
-      cathedral(b, physics)
+    if (physics && id === '0000550' && p.length === 64 && p[0][0] === -375.62) {
+      cathedral(b, physics, item)
       continue
     }
     const measured = physics && californiaRoof(item)
@@ -406,10 +408,9 @@ function fairmont(b: Batch, world: Walker) {
   }
 }
 
-function cathedral(b: Batch, world: Walker) {
+function cathedral(b: Batch, world: Walker, lot: Building) {
   const stone = 0xc7bba5,
     gray = 0x827d72,
-    deep = 0x32383b,
     y = 94.62
   // East-facing nave with stepped buttresses, paired bell towers and rose tracery.
   function mass(x: number, z: number, w: number, d: number, h: number) {
@@ -417,8 +418,7 @@ function cathedral(b: Batch, world: Walker) {
     world.box(x, y + h / 2 - 6, z, w, h + 12, d)
     b.box(gray, x, y + h, z, w + 0.6, 0.6, d + 0.6)
   }
-  mass(-375, -39, 86, 30, 23)
-  mass(-377, -39, 20, 60, 26)
+  cathedralWings(b, world, lot)
   for (const s of [-1, 1]) {
     const z = -39 + s * 14
     mass(-339, z, 14, 12, 48)
@@ -451,20 +451,6 @@ function cathedral(b: Batch, world: Walker) {
     )
     for (const h of [19, 30, 46]) b.box(limestone, -339.6, y + h, z, 15, 0.39, 12.48)
     for (const u of [0.8, 11.2]) wall.ledge(stone, u, y + 24, 0.49, 48, 0.57, 0.26)
-    for (let j = 0; j < 9; j++) {
-      const x = -350 - j * 7.9
-      b.box(gray, x, y + 11, -39 + s * 15, 1.5, 22, 4)
-      b.solid('spire', stone, x, y + 24, -39 + s * 15, 1.5, 5, 1.7)
-      b.box(deep, x - 3.7, y + 13, -39 + s * 15, 3.7, 12, 0.23)
-    }
-    b.quad(
-      'flat',
-      slate,
-      [-332, y + 23, -39 + s * 15],
-      [-418, y + 23, -39 + s * 15],
-      [-418, y + 33, -39],
-      [-332, y + 34, -39],
-    )
   }
   // Match the entrances and rose window to the individual 3D masses.
   // The gable uses just the triangular stone section above the balustrade.
@@ -489,6 +475,27 @@ function cathedral(b: Batch, world: Walker) {
     b.box(stone, x, h - 1.5, -39, 0.8, 3, 16.8)
     world.box(x, h - 1.5, -39, 0.8, 3, 16.8)
     b.box(gray, x + 0.402, h - 0.025, -39, 0.012, 0.045, 16.8)
+    // The broad stair wraps the corner toward California. Pair the return
+    // tread with the same riser on Taylor so there is no diagonal gap.
+    const run = 0.51
+    const width = 0.8 * (j + 1)
+    const zFront = -30.6 + run * j
+    if (j) {
+      b.box(stone, x, h - 1.5, -30.6 + run * j / 2, 0.8, 3, run * j)
+      world.box(x, h - 1.5, -30.6 + run * j / 2, 0.8, 3, run * j)
+    }
+    b.box(stone, -330.4 + width / 2, h - 1.5, zFront + run / 2, width, 3, run)
+    world.box(-330.4 + width / 2, h - 1.5, zFront + run / 2, width, 3, run)
+    b.box(gray, -330.4 + width / 2, h - 0.025, zFront + run + 0.002, width, 0.045, 0.012)
+    for (const xRail of [-317, -311]) {
+      if (xRail > x + 0.4 || h < b.at(xRail, zFront)) continue
+      if (j % 3 === 0) {
+        b.post(bronze, xRail, h - 0.1, zFront, 1.03, 0.065, 'metal')
+        world.box(xRail, h + 0.44, zFront, 0.065, 1, 0.065)
+      }
+      if (j < 35)
+        b.rod(bronze, [xRail, h + 0.93, zFront], [xRail, stepHeight(j + 1) + 0.93, zFront + run], 0.074, 'metal')
+    }
     for (const z of [-47, -42.7, -35.3, -31]) {
       if (j % 4 === 0) {
         b.post(bronze, x, h - 0.1, z, 1.03, 0.065, 'metal')
