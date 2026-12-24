@@ -1,8 +1,10 @@
 import crosswalkInsets from './crosswalkInsets.json' with { type: 'json' }
 import surveyed from './carriageways.json' with { type: 'json' }
 import curbFits from './curbFits.json' with { type: 'json' }
+import lanes from './surveyedLanes.json' with { type: 'json' }
 import blockWidths from './blockWidths.json' with { type: 'json' }
 import junctions from './junctions.json' with { type: 'json' }
+import churchCrossings from './churchCrossings.json' with { type: 'json' }
 import junctionCrossings from './junctionCrossings.json' with { type: 'json' }
 import type { Point } from './geometry'
 import type { Atlas } from './traffic/service'
@@ -29,7 +31,7 @@ for (const [name, width, path, span, fitted] of curbFits as CurbFit[]) {
 }
 
 // Undivided roads retain the entire routed path, including intermediate bends.
-for (const [name, width, path, span] of blockWidths as [string, number, Point[], number][]) {
+for (const [name, width, path, span] of blockWidths.concat(lanes) as [string, number, Point[], number][]) {
   measured.set([name, width, ...path].join(), [name, span, path])
 }
 
@@ -129,14 +131,9 @@ const crossingFits = new Map((junctionCrossings as CrossingFit[]).map((fit) => [
 // The prior road clipped both zebras to the eastern lane. Keep their
 // position along Church and inset the paint 32 cm from each new curb.
 // 29246760531674619 shows six bars each way and seven across 19th.
-const acrossNineteenth: Mark = [-2231.54, 3275.31, -2232.36, 3285, 0]
-const churchNorth: Mark = [-2227.2, 3271.57, -2219.66, 3272.19, 0]
-const churchSouth: Mark = [-2228.55, 3287.84, -2221.01, 3288.47, 0]
-for (const fit of [
-  [[-2231.6, 3276, -2232.3, 3284.3, 0], acrossNineteenth, null],
-  [[-2223, 3271.9, -2220, 3272.2, 0], churchNorth, null],
-  [[-2224.4, 3288.2, -2221.6, 3288.4, 0], churchSouth, null],
-] as CrossingFit[]) crossingFits.set(fit[0].join(), fit)
+const churchFits = churchCrossings as CrossingFit[]
+const [acrossNineteenth, churchNorth, churchSouth] = churchFits.map(([, mark]) => mark)
+for (const fit of churchFits) crossingFits.set(fit[0].join(), fit)
 
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.

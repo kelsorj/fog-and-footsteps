@@ -1,3 +1,4 @@
+import lanes from './surveyedLanes.json' with { type: 'json' }
 import type { Point } from './geometry'
 import type { Street, StreetData } from './streetDetail'
 
@@ -9,9 +10,14 @@ const height = 0.15
 const width = 3.3
 const unit = (x: number) => Math.max(0, Math.min(1, x))
 
+// These narrow streets still have surveyed gutters on both sides. Avoid
+// promoting unrelated pedestrian paths or driveways to raised sidewalks.
+const narrowWalks = new Set(lanes.map(([name, , , span]) => name + ':' + span))
+
 export function sidewalkStreet(name: string, w: number) {
   // These lanes have two surveyed curbs despite the narrow pavement.
   if (name === 'Codman Pl' || name === 'Pratt' || name === 'Auburn' || name === 'Salmon' || name === 'Himmelmann') return true
+  if (w < 4) return narrowWalks.has(name + ':' + w)
   return w >= 4 && !/^(Hwy |I-\d+ |Christmas Tree Point Rd$|Twin Peaks Blvd$)| (Ramp|On|Off)$/.test(name)
 }
 

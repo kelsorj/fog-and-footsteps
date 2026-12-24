@@ -73,7 +73,8 @@ def bake(points, marks, city, ct, model, mt):
     source = json.loads(Path("public/world/street-detail.json").read_bytes())
     fitted = {
         tuple(a): (b, t)
-        for a, b, t in json.loads(Path("src/junctionCrossings.json").read_bytes())
+        for file in ("src/junctionCrossings.json", "src/churchCrossings.json")
+        for a, b, t in json.loads(Path(file).read_bytes())
     }
     nodes = list(points)
     tree = cKDTree([points[key][0] for key in nodes])

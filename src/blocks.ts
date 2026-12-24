@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112002000',
+    image: 'dawsoncorner',
+    title: 'Dawson at Mason',
+    note: 'The curb now turns beside the stairs and leaves a sidewalk on the slope.',
+    walk: './#walk--146_-169',
+    shot: '1505595359949265',
+  },
+  {
+    code: '060750112001002',
+    image: 'shephardsouth',
+    title: 'Shephard at Mason',
+    note: 'The new curb rounds the entrance and follows the narrow lane past the garages.',
+    walk: './#walk--151_-246',
+    shot: '1884239095301417',
+  },
+  {
+    code: '060750112001002',
+    image: 'shephardnorth',
+    title: 'Sidewalk outside the bay',
+    note: 'The sidewalk now continues along the entrance behind the first corner.',
+    walk: './#walk--150_-254',
+    shot: '186930913885285',
+  },
+  {
     code: '060750251002011',
     image: 'peraltasix',
     title: 'Six window pairs',

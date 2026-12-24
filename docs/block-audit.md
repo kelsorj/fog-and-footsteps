@@ -117,6 +117,13 @@ For each linked node, record the result of the visual corner and crossing review
 | East side of Baker at Vallejo | 1,343 | 4 | Six sites corrected. Four more passed, with 14 comparisons across five properties and 158 movement checks including the public stair and driveway crossing. |
 | East walls of the Pacific lanes | 1,343 | 0 | Adjusted 22 walls on three lanes. All 222 walking targets passed after the wall corrections. |
 | West Peralta | 1,348 | 5 | Compared twelve Peralta fronts, checked 24 stops and walked the sidewalk in both directions. Five passed. |
+| Narrow lanes across the city | 1,348 | 0 | Corrected 91 lane widths. Another 125 intersection and street-end locations passed the two-way curb check. |
+
+## Narrow lanes across the city
+
+The [city survey](city-survey.md#narrow-lanes) explains how we fitted 91 narrow streets and checked all 9,727 locations. No building received a pass for curb alignment.
+
+[Shephard](../public/audit/changes/shephardnorth-after.png) and [Dawson](../public/audit/changes/dawsoncorner-after.png) now have sidewalks where the old 9 m road reached the front walls. Both closed ends passed. Both connections with Mason still need work. [Shephard from the south](https://www.mapillary.com/app/?pKey=1884239095301417), [from the north](https://www.mapillary.com/app/?pKey=186930913885285) and [Dawson](https://www.mapillary.com/app/?pKey=1505595359949265) photographed by GoProMAX3M, June 2022, Mapillary [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## West Peralta
 
