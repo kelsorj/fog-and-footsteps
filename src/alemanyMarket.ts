@@ -20,21 +20,21 @@ function paint(g: CanvasRenderingContext2D) {
     g.fill()
   }
   g.scale(0.75, 0.75)
-  for (let i = 0; i < 86; i++) {
+  for (let i = 0; i < 106; i++) {
     const [x, y] = plate(i)
-    if (i >= paintedCounters) {
+    if (i >= paintedCounters && i < 54) {
       g.fillStyle = '#173446'
-      g.fillRect(x, y, 64, 32)
+      g.fillRect(x, y, 48, 32)
       g.fillStyle = '#f5e6b5'
-      g.fillRect(x + 4, y + 3, 56, 26)
+      g.fillRect(x + 4, y + 3, 40, 26)
     }
     g.fillStyle = i < paintedCounters ? '#fff8ea' : '#183242'
     g.textAlign = 'center'
     g.font = 'bold 23px sans-serif'
-    g.fillText(String(i < 54 ? 2 * i + 2 : 9 + (i - 54) * 2), x + 32, y + 24)
+    g.fillText(String(i < 54 ? 2 * i + 2 : 1 + (i - 54) * 2), x + 24, y + 24, 42)
   }
   // The remaining strip holds the fluted awning and parking stencils.
-  const [start, row] = plate(86)
+  const [start, row] = plate(112)
   for (let x = start; x < 704; x += 8) {
     g.fillStyle = '#c9cbcc'
     g.fillRect(x, row, 8, 32)
@@ -44,7 +44,6 @@ function paint(g: CanvasRenderingContext2D) {
     g.fillRect(x + 3, row, 1.5, 32)
   }
   g.fillStyle = '#292d30'
-  for (let i = 0; i < 4; i++) g.fillText(String(1 + i * 2), 720 + 32 * i, row + 24)
   g.font = 'bold 9px sans-serif'
   for (const [i, word] of ['VENDOR', 'PARKING', 'ONLY'].entries()) g.fillText(word, 864, row + 9 + i * 10)
   for (let j = 0; j < 13; j++) {
@@ -158,7 +157,7 @@ function paint(g: CanvasRenderingContext2D) {
 }
 
 function plate(i: number) {
-  return [256 + (i % 12) * 64, 768 + Math.floor(i / 12) * 32]
+  return [256 + (i % 16) * 48, 768 + Math.floor(i / 16) * 32]
 }
 
 // SF Real Estate Division RFP 24-001, exhibit A-2 (2024). Numbered
@@ -211,41 +210,57 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       ])
   }
   const edge = wide ? w : new Wall(b, ...point(w, w.len, -depth), ...point(w, 0, -depth))
-  // Mapillary 3405285859697736 shows a continuous loading platform
-  // outside the blue roof. The 2023 surface rises from 7.42 to 7.51 m.
+  // bhousel, 2016-10-04: 740741896605196, 498163598045010,
+  // 475630146876856 and 469486921000999 follow the loading side.
+  // The white fascia continues beyond both ends of the roof. Only
+  // the gap after 43 crosses the deck. The outer elevations are 2023
+  // laser samples. Interpolate beneath the opaque roof.
   if (wide) {
-    const rail = new Wall(b, ...point(w, 0.15, -6.68), ...point(w, -12.55, -6.68))
-    for (let i = 0; i < 4; i++) {
-      const span = rail.len / 4
-      const mid = (i + 0.5) * span
-      const top = 7.42 + i * 0.03
-      solid(-12.55 + mid, 5.36, span, 2.64, base, top, 0x9c9082)
-      if (!near) continue
-      const at = rail.len - mid
+    const rail = new Wall(b, ...point(w, 149.5, -6.68), ...point(w, -12.55, -6.68))
+    function deck(start: number, end: number, top: number, number: number) {
+      const span = end - start
+      const mid = (start + end) / 2
+      solid(mid, 5.36, span, 2.64, base, top, 0x9c9082)
+      if (!near) return
+      const at = 149.5 - mid
       rail.ledge(0xe7e8e3, at, top - 0.17, span, 0.31, 0.051, 0.025)
       rail.ledge(0x393638, at, top - 0.34, span, 0.04, 0.08, 0.04)
       for (const dx of [-1.23, -0.62, 0.32, 1.3]) rail.ledge(0x393638, at + dx, top - 0.19, 0.037, 0.037, 0.025, 0.056)
-      if (detail) {
-        const u = 704 + 32 * i
-        rail.face(key, 0xffffff, at - 0.16, top - 0.24, 0.22, 0.23, 0.06, [
-          (u + 1) / 1024,
-          1 / 1024,
-          (u + 31) / 1024,
-          31 / 1024,
-        ])
-        rail.face(key, 0xffffff, at + 0.49, top - 0.296, 0.65, 0.26, 0.06, [
-          834 / 1024,
-          1 / 1024,
-          894 / 1024,
-          31 / 1024,
-        ])
+      if (!detail) return
+      const [x, y] = plate(54 + (number - 1) / 2)
+      const uv: [number, number, number, number] = [
+        (x + 1) / 1024,
+        1 - (y + 31) / 1024,
+        (x + 47) / 1024,
+        1 - (y + 1) / 1024,
+      ]
+      rail.face(key, 0xffffff, at - 0.205, top - 0.24, 0.31, 0.23, 0.06, uv)
+      rail.face(key, 0xffffff, at + 0.49, top - 0.296, 0.65, 0.26, 0.06, [834 / 1024, 1 / 1024, 894 / 1024, 31 / 1024])
+      if (number < 9 || number > 71) return
+      // Small square numbers flank the arches above the white strip.
+      const label = at + (number % 4 === 1 ? 1.23 : -1.23)
+      const y0 = roofAt(mid) - 0.83
+      rail.face('flat', 0xc9b398, label - 0.085, y0, 0.17, 0.17, 0.017)
+      rail.face(key, 0xffffff, label - 0.078, y0 + 0.014, 0.156, 0.152, 0.021, uv)
+    }
+    const first = (bays[0].start + 12.55) / 4
+    for (let i = 0; i < 4; i++) deck(-12.55 + first * i, -12.55 + first * (i + 1), 7.42 + i * 0.03, 1 + i * 2)
+    for (const { start, end, stalls } of bays) {
+      const half = (end - start) / 2
+      for (const [i, number] of stalls.entries()) {
+        const l = start + half * i
+        deck(l, l + half, 7.51 + 0.01 * (l + half / 2), number)
       }
     }
+    const tail = [8.54, 8.6, 8.65, 8.7, 8.73, 8.7, 8.66, 8.64, 8.65, 8.68, 8.73, 8.81, 8.88, 8.96, 9.01, 9.05]
+    const last = bays[count - 1].end
+    const span = (149.5 - last) / tail.length
+    for (const [i, top] of tail.entries()) deck(last + i * span, last + (i + 1) * span, top, 73 + 2 * i)
   }
   for (let i = 0; i <= count; i++) {
     const u = bays[i]?.start ?? w.len - 0.28,
       h = roofAt(u)
-    const d = wide ? depth * 0.52 : depth * 0.42
+    const d = wide ? 4.89 : depth * 0.42
     const span = wide ? 3.54 : 3.26
     const bottom = b.at(...point(w, u, -d))
     const color = wide ? blue : stone
@@ -288,6 +303,26 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     const mid = (x + end) / 2,
       top = roofAt(mid)
     solid(mid, depth / 2, end - x, depth, top - 0.17, top, wide ? 0x527da0 : 0xc1beb4)
+    // Parking-side piers and shallow elliptical headers are visible
+    // in 518262702515894. Keep the heads above the open pavement.
+    if (wide && stalls.length) {
+      const color = 0x8c584e
+      for (const at of [u + 0.096, limit - 0.096]) w.ledge(color, at, top - 1.72, 0.38, 2.65, 0.41, -6.475)
+      const steps = near ? 12 : 6
+      const pt = (k: number, v: number, upper = false) => {
+        const angle = (k * Math.PI) / steps
+        return w.pt(
+          u + run / 2 + (run / 2 - 0.265) * Math.cos(angle),
+          top - (upper ? 0.11 : 1.08 - 0.55 * Math.sin(angle)),
+          -v,
+        )
+      }
+      for (let k = 0; k < steps; k++) {
+        b.quad('flat', blue, pt(k, 6.68), pt(k + 1, 6.68), pt(k + 1, 6.68, true), pt(k, 6.68, true))
+        b.quad('flat', blue, pt(k + 1, 6.27), pt(k, 6.27), pt(k, 6.27, true), pt(k + 1, 6.27, true))
+        b.quad('flat', color, pt(k, 6.27), pt(k + 1, 6.27), pt(k + 1, 6.68), pt(k, 6.68))
+      }
+    }
     // At the Tompkins end, photos 129652385855477 and 370027671003580
     // show the front of each partition behind a numbered counter. The
     // first counter is shorter and butts against the end wall.
@@ -300,7 +335,7 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
         w.ledge(wide ? blue : 0xb6b8b5, mid, top - 0.15, end - x, 0.33, 0.105, -edge)
       if (!wide && !awning) w.ledge(lip, mid, top - 0.07, end - x, 0.12, 0.12, -depth)
       if (awning && detail) {
-        const [a, v] = plate(86)
+        const [a, v] = plate(112)
         b.quad(
           key,
           0xffffff,
@@ -322,17 +357,17 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       const height = observed ? 0.47 : 0.345
       solid(cx, v, width, 0.6, ground - 0.28, ground + height, observed ? 0xb18e7e : stone)
       if (near) w.ledge(observed ? 0x575966 : 0xd3b39b, cx, ground + height + 0.015, width, 0.05, 0.64, -v)
-      if (detail) {
-        const [a, row] = plate(wide ? 54 + (number - 9) / 2 : number / 2 - 1)
+      if (detail && !wide) {
+        const [a, row] = plate(number / 2 - 1)
         const at = u + run * (j ? 0.75 : 0.25)
-        const left = observed ? w.len - cx - width / 2 + 0.018 : (wide ? at : w.len - at) - 0.31
+        const left = observed ? w.len - cx - width / 2 + 0.018 : w.len - at - 0.31
         const y = observed ? ground + 0.274 : top - 0.31
-        const out = observed ? v + 0.308 - depth : wide ? 0.035 : 0.084
+        const out = observed ? v + 0.308 - depth : 0.084
         const size = observed ? 0.18 : 0.31
         edge.face(key, 0xffffff, left, y, 2 * size, size, out, [
           (a + 1) / 1024,
           1 - (row + 31) / 1024,
-          (a + 63) / 1024,
+          (a + 47) / 1024,
           1 - (row + 1) / 1024,
         ])
       }
@@ -353,8 +388,13 @@ export function alemanyPaving(g: CanvasRenderingContext2D) {
     [132, -26],
     [168, -10],
     [186, 3],
-    [169, 26],
-    [116, 48],
+    // The 2022 overhead and 469486921000999 show asphalt on
+    // both sides of the exposed platform through the end of 103.
+    [194, 16],
+    [197, 34],
+    [172, 50],
+    [119, 54],
+    [84, 54],
     [45, 43],
     [16, 33],
     [-6, 11],
@@ -367,7 +407,12 @@ export function alemanyPaving(g: CanvasRenderingContext2D) {
   g.clip()
   g.fillStyle = '#bbb3a7'
   g.fillRect(-0.4, -0.12, 174.5, 5.95)
-  g.fillRect(40.1, 18.6, 103, 10.35)
+  g.fillRect(40.1, 18.6, 103, 7.15)
+  g.fillRect(27.6, 21.75, 163.15, 4.05)
+  // Office paving and planted strip along the screened windows.
+  g.fillRect(89, 36.6, 18.9, 8.1)
+  g.fillStyle = '#846e55'
+  g.fillRect(89.5, 44.25, 18.1, 2.73)
   // Both public crossings on exhibit A-1 line up with P on A-2.
   // Leave the gaps open all the way across the loading lanes.
   const bays = marketBays(false, 173.76)
@@ -386,8 +431,20 @@ export function alemanyPaving(g: CanvasRenderingContext2D) {
     if (!stalls.length) continue
     for (const u of [start, (start + end) / 2, end]) g.fillRect(40.675 + u, 29.3, 0.115, 5.12)
   }
+  // 873415936575541 and 381076709740380: clear zones for
+  // turning vehicles beside the two short walls, read from the sheds.
+  g.save()
+  g.textAlign = 'center'
+  g.textBaseline = 'middle'
+  g.font = '900 100px Arial'
+  g.scale(0.011, -0.011)
+  for (const [u, d] of [[86.45, 43.35], [118.2, 42.3]]) {
+    g.fillText('KEEP', u / 0.011, -d / 0.011 - 48)
+    g.fillText('CLEAR', u / 0.011, -d / 0.011 + 48)
+  }
+  g.restore()
   g.fillStyle = '#d3c380'
   for (let i = 0; i <= 4; i++) g.fillRect(40.675 - i * 3.08, 18.3, 0.12, 5.3)
-  for (let i = 0; i <= 16; i++) g.fillRect(142.365 + i * 3.08, 18.3, 0.12, 5.3)
+  for (let i = 0; i <= 16; i++) g.fillRect(142.1 + i * 3.005, 18.3, 0.12, 5.3)
   g.restore()
 }

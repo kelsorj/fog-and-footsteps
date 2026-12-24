@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750254023006',
+    image: 'alemanyarches',
+    title: 'Loading arches',
+    note: 'The white edge continues under the blue roof. The first arch spans spaces 9 and 11.',
+    walk: './#walk--994_6129',
+    shot: '518262702515894',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanygap',
+    title: 'Gap after 43',
+    note: 'The loading deck stops between 43 and 45. The passage leads to the crossing in the opposite shed.',
+    walk: './#walk--1016_6155',
+    shot: '498163598045010',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanyupper',
+    title: 'Putnam arches',
+    note: 'Seven arches cover spaces 45 through 71 on the uphill side of the passage.',
+    walk: './#walk--1061_6183',
+    shot: '475630146876856',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemany103',
+    title: 'Space 103',
+    note: 'In the foreground, the platform and paved parking area continue beyond the roof to space 103.',
+    walk: './#walk--1119_6202',
+    shot: '469486921000999',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanyoffice',
+    title: 'Market office',
+    note: 'The restroom doors flank the market sign. A brick screen with three openings stands beside the nearer door.',
+    walk: './#walk--1023_6162',
+    shot: '873415936575541',
+  },
+  {
     code: '060750113002004',
     image: 'powellbrackets',
     title: 'Powell canopy',

@@ -100,12 +100,23 @@ test('Open roofs preserve pedestrian clearance, individual supports and the over
         const blocked = (x, z) =>
           parts.some((part) => part.base < terrain.at(x, z) + 1.88 && contains(part.p, x, z))
         const cx = (vs) => vs.reduce((s, v) => s + v, 0) / vs.length
+        // The loading platform continues beyond both ends of the blue
+        // Alemany roof. Only its 20 uncovered spaces extend outside.
+        const loading = id === '0002891' ? new Wall(b, ...p[1], ...p[2]) : undefined
+        let outside = 0
         for (const part of parts) {
           assert.ok(part.top > part.base, id)
           const x = cx(part.p.map((v) => v[0])),
             z = cx(part.p.map((v) => v[1]))
           if (part.base < terrain.at(x, z) + 1.88) {
-            assert.ok(contains(p, x, z), id)
+            if (loading && !contains(p, x, z)) {
+              const { dx, dz } = loading
+              const u = (x - loading.x) * dx + (z - loading.z) * dz
+              const d = (x - loading.x) * dz - (z - loading.z) * dx
+              assert.ok((u < 0 || u > loading.len) && u > -12.56 && u < 149.51, id)
+              assert.ok(Math.abs(d - 5.36) < 0.06 && part.top >= 7.42 && part.top <= 9.06, id)
+              outside++
+            } else assert.ok(contains(p, x, z), id)
             assert.ok(blocked(x, z), id)
           }
         }
@@ -119,7 +130,9 @@ test('Open roofs preserve pedestrian clearance, individual supports and the over
               hits++
               if (!blocked(x, z)) available++
             }
-        assert.ok(available / hits > 0.72, id)
+        assert.equal(outside, loading ? 20 : 0, id)
+        // Inside this roof the raised deck also occupies the loading side.
+        assert.ok(available / hits > (loading ? 0.69 : 0.72), id)
         assert.equal(Math.max(...parts.map((v) => v.top)), lot.top)
         if (id === '0003806') {
           const w = new Wall(b, ...p[0], ...p[1])

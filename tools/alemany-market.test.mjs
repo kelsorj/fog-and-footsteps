@@ -115,6 +115,12 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
         const opening = stalls[0] === 2 ? 1.69 : stalls[0] === 18 ? 1.605 : quarter
         checkPath(w, start + opening, -0.5, depth + 0.5, 0.34, 'before ' + stalls[1])
         checkPath(w, end - quarter, -0.5, depth + 0.5, 0.34, 'after ' + stalls[1])
+      } else if (wide) {
+        // The rear deck spans each pair. The public approach stops at
+        // the platform edge, with a single through-passage after 43.
+        checkPath(w, mid, -0.5, 3.74, 0.31, 'pair ' + stalls[0])
+        for (const d of [4.1, 5.36, 6.6]) assert.ok(blocked(w, mid, d))
+        checkPath(w, mid, 7.1, depth + 1, 1.1, 'parking aisle ' + stalls[0])
       } else {
         checkPath(w, mid, -0.5, depth + 0.5, 0.31, 'opening between ' + stalls.join(' and '))
       }
@@ -144,6 +150,21 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
     assert.ok(!blocked(short.w, u, 7.05))
   }
   checkPath(short.w, -13.2, 0, 9, 0.37, 'around vendor platform')
+  for (const [u, top] of [
+    [102.7, 8.54],
+    [123.7, 8.64],
+    [148.5, 9.05],
+  ]) {
+    assert.equal(measuredRoof(short.lot, ...point(short.w, u, -5.35)), top)
+    assert.ok(blocked(short.w, u, 5.35))
+    assert.ok(!blocked(short.w, u, 3.7))
+    assert.ok(!blocked(short.w, u, 7.05))
+  }
+  checkPath(short.w, 150.2, 0, 9, 0.37, 'around Putnam end')
+  for (let u = -13.2; u <= 150.2; u += 0.2) {
+    assert.ok(!blocked(short.w, u, 7.7), 'loading side ' + u)
+    assert.ok(!blocked(short.w, u, 1.4), 'market side ' + u)
+  }
   const { w } = long
   const along = ([x, z]) => (x - w.x) * w.dx + (z - w.z) * w.dz
   const across = ([x, z]) => (x - w.x) * w.dz - (z - w.z) * w.dx
@@ -176,13 +197,18 @@ test('Alemany places sixteen white numbers on low counter faces and marks vendor
         parking = 0
       for (let i = 0; i < uv.length; i += 8) {
         const span = uv[i + 2] - uv[i]
-        if (Math.abs(span - 62 / 1024) < 1e-6) heights.push(xyz[(i / 8) * 12 + 1] - 7)
-        if (Math.abs(span - 318 / 1024) < 1e-6) fluted++
-        if (Math.abs(span - 30 / 1024) < 1e-6) parking++
+        if (Math.abs(span - 46 / 1024) < 1e-6) heights.push(xyz[(i / 8) * 12 + 1] - 7)
+        if (Math.abs(span - 446 / 1024) < 1e-6) fluted++
+        if (Math.abs(span - 60 / 1024) < 1e-6) parking++
       }
-      assert.equal(heights.length, stalls)
+      assert.equal(heights.length, wide ? 52 + 32 : stalls)
       assert.equal(fluted, wide ? 0 : 9)
-      assert.equal(parking, wide ? 4 : 0)
+      assert.equal(parking, wide ? 52 : 0)
+      if (wide) {
+        assert.equal(heights.filter((y) => y < 2).length, 52)
+        assert.equal(heights.filter((y) => y > 2).length, 32)
+        continue
+      }
       heights.forEach((height, i) => {
         if (!wide && i < 16) assert.ok(height > 0.25 && height < 0.29)
         else assert.ok(height > 2)
@@ -192,4 +218,71 @@ test('Alemany places sixteen white numbers on low counter faces and marks vendor
     if (original === undefined) delete globalThis.document
     else globalThis.document = original
   }
+})
+
+test('Alemany office keeps the eaves open and both restroom doors accessible beside the masonry return', async (t) => {
+  const server = await scene(t)
+  const { Batch, Wall, contains } = await server.ssrLoadModule('/src/geometry.ts')
+  const { point } = await server.ssrLoadModule('/src/houseDetails.ts')
+  const { alemanyOffice } = await server.ssrLoadModule('/src/alemanyOffice.ts')
+  const { measuredRoof } = await server.ssrLoadModule('/src/surveyLevels.ts')
+  const lot = read('-5_24').b.find((l) => l.id === '0036667')
+  const b = new Batch({ at: () => 7.3 }, {})
+  const w = new Wall(b, ...lot.p[1], ...lot.p[2])
+  assert.equal(alemanyOffice(b, { ...lot, id: 'other' }, true), undefined)
+  assert.equal(alemanyOffice(b, { ...lot, p: lot.p.slice(1) }, true), undefined)
+  const parts = alemanyOffice(b, lot, true)
+  assert.deepEqual(parts, alemanyOffice(new Batch({ at: () => 7.3 }, {}), lot, false))
+  for (const { xyz } of b.surfaces.values()) assert.ok(xyz.every(Number.isFinite))
+  for (const { matrices } of b.instances.values()) assert.ok(matrices.every(Number.isFinite))
+  const blocked = (u, d) => parts.some((part) => part.base < 9.2 && contains(part.p, ...point(w, u, -d)))
+  for (const door of [2.07, 6.97]) {
+    for (let u = -2; u < 1; u += 0.1) for (const dx of [-0.35, 0, 0.35]) assert.ok(!blocked(u, door + dx))
+    assert.ok(blocked(1.09, door))
+  }
+  assert.ok(blocked(0, 8.04))
+  assert.ok(blocked(0.7, 3.59))
+  assert.ok(!blocked(0, 3.59))
+  assert.ok(!blocked(w.len - 0.55, 4))
+  assert.equal(measuredRoof(lot, ...point(w, 3, -0.4)), 10.68)
+  assert.equal(measuredRoof(lot, ...point(w, 3, -8.66)), 10.53)
+})
+
+test('Alemany paving reaches the exposed end of 103 and keeps both office clear zones on pavement', async (t) => {
+  const server = await scene(t)
+  const { alemanyPaving } = await server.ssrLoadModule('/src/alemanyMarket.ts')
+  const { contains } = await server.ssrLoadModule('/src/geometry.ts')
+  const outline = [],
+    words = []
+  const noop = () => {}
+  let scale = [1, 1]
+  alemanyPaving({
+    save: noop,
+    restore: noop,
+    translate: noop,
+    transform: noop,
+    beginPath: noop,
+    closePath: noop,
+    clip: noop,
+    fill: noop,
+    fillRect: noop,
+    lineTo: (x, y) => outline.push([x, y]),
+    scale: (x, y) => {
+      scale = [x, y]
+    },
+    fillText: (word, x, y) => words.push([word, x * scale[0], y * scale[1]]),
+  })
+  for (const u of [143, 164, 190.2, 191]) {
+    for (const d of [20.5, 24.3, 30]) assert.ok(contains(outline, u, d), 'outside the paved apron ' + u + ', ' + d)
+  }
+  assert.deepEqual(
+    words.map(([word]) => word),
+    ['KEEP', 'CLEAR', 'KEEP', 'CLEAR'],
+  )
+  for (const [, u, d] of words) {
+    assert.ok(contains(outline, u, d))
+    assert.ok(d > 36 && d < 45)
+    assert.ok(u < 89 || u > 108.3)
+  }
+  assert.ok(words[0][1] < 89 && words[2][1] > 108.3)
 })
