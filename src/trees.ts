@@ -162,25 +162,26 @@ export function urbanTrees(b: Batch, trees: TreeLocation[], size = 1, limits?: M
       full = height === undefined ? size * (clipped ? 0.57 + 0.09 * r() : 0.72 + 0.66 * r()) : height / 6.4,
       scale = Math.min(full, limits?.get(x + ',' + z) ?? full),
       h = 3.5 * scale
-    // Plum trees beside the Mason entrance just uphill from Malvina.
-    const plum = x === -155.8 && (z === -167.3 || z === -162.4)
+    // The red-leaved Jones row has a narrow upright crown.
+    const jones = x >= -433.3 && x <= -433.1 && z >= -484.7 && z <= -462.2
+    const plum = jones || (x === -155.8 && (z === -167.3 || z === -162.4))
     const c = choose(plum ? [0x80425d, 0x6f3451] : [0x88a553, 0x96a75b, 0x607c40, 0x748642], r)
     b.solid('cone', 0x635445, x, y + h / 2, z, 0.29 * scale, h, 0.29 * scale)
     for (let k = 0; k < 5; k++) {
       const a = k * 2.4,
-        u = Math.sin(a) * 0.96 * scale,
-        v = Math.cos(a) * 0.96 * scale,
+        u = Math.sin(a) * (jones ? 0.41 : 0.96) * scale,
+        v = Math.cos(a) * (jones ? 0.41 : 0.96) * scale,
         cy = y + h + 0.5 * scale + r() * scale
       b.rod(0x615044, [x, y + h * 0.58, z], [x + u, cy, z + v], 0.135 * scale, 'matte', 'cone')
       const d = scale * 1.8
       for (let j = 0; j < 3; j++) {
         const p = j * 1.047 + a,
-          dx = Math.cos(p) * d,
-          dz = Math.sin(p) * d
+          dx = Math.cos(p) * d * (jones ? 0.49 : 1),
+          dz = Math.sin(p) * d * (jones ? 0.49 : 1)
         const pt = (s: number, t: number): V => [
           x + u + s * dx,
           cy + t * d * 0.84,
-          z + v + s * dz + t * d * 0.33,
+          z + v + s * dz + t * d * (jones ? 0.04 : 0.33),
         ]
         b.quad('leaves', c, pt(-1, -1), pt(1, -1), pt(1, 1), pt(-1, 1), undefined, 0.65)
       }

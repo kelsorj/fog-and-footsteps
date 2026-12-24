@@ -415954,7 +415954,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-next2-a1",
-        "model": "e74f11914806591ccaea4f20e48b5932bff478b88adc7f9dde7bc85dcce62297",
+        "model": "7405c0f850538e680bbdb018c7fb492d04872b4175d3dc83369d8b452c34ad73",
         "note": "The brown house now has a central raised arch between a service door and dark garage. Both bow windows stop above the lower sash. The parked car hides the first steps and stair depth is estimated."
       },
       "view": "Street view from Pacific facing the tall arch"
@@ -415972,7 +415972,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-next2-a2",
-        "model": "917e745aa9884a14ecf86fb25c99eb04c2b9f4d8496f044a023f9e90366a95d2",
+        "model": "e6e69398b2f078ffb97f9244a8e263fddd5eb15ea7395e308d15f2e3c62dd30b",
         "note": "The two tall curved bays and cream bands now span the upper floors. The long stair is recessed into the lower wall. The landing and ornamental carving are simplified.",
         "registration": {
           "source": "3d333934fa4cf81b6e4f3e1c4b71ff02260f995c1a29b24c2130da38b37d3bb8",
@@ -415984,7 +415984,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "917e745aa9884a14ecf86fb25c99eb04c2b9f4d8496f044a023f9e90366a95d2",
+          "render": "e6e69398b2f078ffb97f9244a8e263fddd5eb15ea7395e308d15f2e3c62dd30b",
           "use": "City parcel DAGid_76456_20261208 is residential. The brown house uphill of the striped garage has a single garage of its own.",
           "roof": "Two rounded upper floors stand above a plain residential floor and the darker base. The flat roof at the front has a 2023 USGS median of 92.05 m.",
           "doors": "A narrow service door is downhill of the stair under the tall arch. The garage occupies the uphill end. The depth of the entrance is approximate.",
@@ -416042,7 +416042,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-next2-b1",
-        "model": "39a737ef61b7925fc74358e175afa0938c56a800b29a6c94089627c0c988b3d3",
+        "model": "99de626e26ebc1025cbabf56f7ee732c7af935eab4fb1450b122145e545ead12",
         "note": "The garage and glazed entrance are set back independently. A small glazed panel faces downhill inside the garage recess. Its depth is estimated."
       },
       "view": "Street view from Pacific looking uphill toward the striped door"
@@ -416060,7 +416060,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-next2-c0",
-        "model": "66619b5aedc288d8b642ed5910652080a4321215b29306d9e733f7ed7a04976b",
+        "model": "0782a876b9f195bed2908b39d55ee62e9ee615cffff29db3b3b40732461c6ff0",
         "note": "Two shallow square bays now project only at the upper floor. The pale barred arch is uphill of the black garage. The iron pattern is simplified.",
         "registration": {
           "source": "a1f48e45f6cee022391883d26b831aff724d67205f03e4358b70a57e6304fd50",
@@ -416072,7 +416072,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "66619b5aedc288d8b642ed5910652080a4321215b29306d9e733f7ed7a04976b",
+          "render": "0782a876b9f195bed2908b39d55ee62e9ee615cffff29db3b3b40732461c6ff0",
           "use": "City parcel DAGid_156701_20261208 is residential. The light house with a high gate and dark garage sits just uphill of the green gate.",
           "roof": "Two square upper bays end beneath dark trim. The 2023 USGS front roof median is 86.58 m. A smaller raised structure farther back reaches 89.29 m.",
           "doors": "A dark garage stands downhill of a high pale gate with a rounded head. The gate marks the visible limit of the entry.",
@@ -417797,6 +417797,158 @@
         "note": "The raised corner now turns onto Jones. The low panels and upper windows are distinct. The Jones side still needs a closer view."
       },
       "view": "Street view from Pacific crossing Jones toward the blue corner"
+    },
+    {
+      "id": "0004592",
+      "segment": "10140000",
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "0e10b74de58333cc0ab3e748f3cba16d40cdf34a2fe3225f7b4672d85cfdf54b",
+      "date": "2022-06-09",
+      "photo": "5c627a5f659225d14098fd94dc43a5f4593ed833265be8d6511e57477bf298b3",
+      "model": "ba27d5112d3b432c7ec3e0f68b13e0584d939664b881482d4e5d1891ff8d71d9",
+      "yaw": 1.4145351072686208,
+      "note": "A dark strip ran beneath a regular grid of windows and polygonal bays obstructed the Pacific sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-jones-mid1",
+        "model": "e5288a984f83568d947688e793b9aa320405e79c2a6dac42ec152aeec2708aea",
+        "note": "Four recessed dark garage doors rise uphill with a shared apron. A narrow service door is set to the east. The bays now project above the wall. All 216 original sidewalk targets passed, including the remaining pinch at the adjoining brown stair.",
+        "registration": {
+          "source": "0e10b74de58333cc0ab3e748f3cba16d40cdf34a2fe3225f7b4672d85cfdf54b",
+          "x": -419.9,
+          "z": -506.16,
+          "yaw": 1.4145351072686208,
+          "recordedX": -419.9,
+          "recordedZ": -506.16
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0004592",
+      "segment": "10140000",
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "bc6c9218724e4b77bc058f205f325d0f5dc990c9a6837baa104fc2ae8fc3becd",
+      "date": "2022-06-09",
+      "photo": "71af0ae56d21d9fb40f4728335b1d75f4a7c666732522ab6a658615259697978",
+      "model": "2423b89c83521300c3918bcbbbe624369f47607a998a77c5d3174e3daaf818b4",
+      "yaw": 1.5308176396716058,
+      "note": "A projecting room occupied the sidewalk on the east end.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-jones-east1",
+        "model": "4bb96ec1aacb88f5cceb49cdc4139f54b08ed2e9b3bda5402ac700f33ec38423",
+        "note": "The first projection sits over the narrow service door and first garage. The wall follows the 2023 USGS hits at z −494."
+      },
+      "view": "Street view from Pacific facing the east end"
+    },
+    {
+      "id": "0004592",
+      "segment": "10140000",
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "ed8e69da8f819f1cce073672c262662ccaa296bd6c2892fbbebaf9099d4592c5",
+      "date": "2021-08-10",
+      "photo": "a6b3160f6c33fe2a7f20ca4abcf60e3c7f79be4a24e29bec719de11f15913be6",
+      "model": "ebe2bab5d278c00ffad6e24af5c3d329df4ac1ad13b4a96c5f191ad64341d714",
+      "yaw": 1.5174246909147495,
+      "note": "The western bay touched the street and there was no stepped plinth.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-jones-west0",
+        "model": "801d6fcd4c7279f8bacfac73c3c0a910c408a537e55cc1aad18fd2652bd0699e",
+        "note": "The upper bay floats above the west garage, with the narrow trim line rising uphill."
+      },
+      "view": "Street view from Pacific looking southeast"
+    },
+    {
+      "id": "0004592",
+      "segment": "10140000",
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "ed973cc7123a43abf2a9257907181f94250dc1667f79273a39b0442191c2758b",
+      "date": "2022-06-09",
+      "photo": "191548c45505cb44f2d1d8f9b5be29176d8e8e3713b08672277efded8ddc5f9e",
+      "model": "09a8fcf0e219ce3c9a8c2653ccb1d053c14d6f7f4d3429c3b9d5a8a58fcd700a",
+      "yaw": 1.2320094129229742,
+      "note": "The corner bow came down onto the sidewalk close to the crosswalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-jones-corner0",
+        "model": "173df2eba137152bfc89bf5aff59dae43491e2c2d606a51baa038ce3ae2de8f8",
+        "note": "The corner turns above a flat, dark base. Walked and ran the turn in both directions."
+      },
+      "view": "Street view from the Pacific crossing"
+    },
+    {
+      "id": "0004592",
+      "segment": "10140000",
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "9e8d77b144a1cda58d855aacf55e637a28c19a99443ef50750ebdf5999fd6f84",
+      "date": "2022-06-08",
+      "photo": "84e53b024141da814eba5fc06dc4de3e73f74bafe32e758f619d3cdb24fea878",
+      "model": "47dfe290e6bfb36de28d879c35d6098d15647e03a3f31252f0b48b9a51d80efb",
+      "yaw": 0.21308307575645813,
+      "note": "The generic ground wall pinched the turn onto Jones.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-jones-corner1",
+        "model": "81fdec8097cfd1b621467f568f3151ee36c6f9a063eb85125f355c32bbbf35bb",
+        "note": "The surveyed ground wall at x −430.34 stands back from the polygonal turret and projecting upper windows."
+      },
+      "view": "Street view from Jones facing the corner"
+    },
+    {
+      "id": "0004592",
+      "segment": "10140000",
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "25c9a21b8454b57352e400b98d60b46a82d5b19ec8ac483384fe53b1e7ae10cf",
+      "date": "2022-06-08",
+      "photo": "cf867c302c0ed01b4bd33d1c7a762ccf2d6ec2d1ad68f102dcfbc963cc7ccc14",
+      "model": "e7d1b7008ec7a5977f91be7f9d327656669ea3e2bfc2232087cc280a9317ca53",
+      "yaw": 0.1659909598012543,
+      "note": "A plain door beside the turret replaced the centered opening below the projecting room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-jones-jones1",
+        "model": "34a1bf4fcd1dfc7a2247f9bfab22010a19a70ba3ef6fa1e6c6193c8387290fa2",
+        "note": "The illuminated frame surrounds a recessed grille, with a dark red street tree uphill. The inner door remains hidden."
+      },
+      "view": "Street view from Jones at the lowest grille"
+    },
+    {
+      "id": "0004592",
+      "segment": "10140000",
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "3295b5a73a122d29039583870bf28e2def51f46c5af981e5cc3bb9776a958f3e",
+      "date": "2023-05-21",
+      "photo": "b52a17361be7ec76e1b33ada228bc832e16d0ef7312b26af40822a4508b9cb9e",
+      "model": "db705e1aa04ea72390d27b2c188476becfea8d189b7e6da41ec0662d4ad505f0",
+      "yaw": -0.05123716740341765,
+      "note": "Windows and doors did not follow the slope between the taller trees.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-jones-hillmid1",
+        "model": "8b6ae9b261a10331e15ad530c85d4284d5fb630a2c0ede290de0a78097bb85e3",
+        "note": "A second grille and two narrower openings now sit below stepped windows. The two smaller doors and their depth need stronger evidence."
+      },
+      "view": "Street view from Jones looking toward the middle entrance"
+    },
+    {
+      "id": "0004592",
+      "segment": "10140000",
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "c67960992022116c6ed71b905fff9fbb63647573f5b0ca829421caa60d0ef67c",
+      "date": "2022-06-08",
+      "photo": "5bf7172145804f5c59473fd4ed1338cf0edb0e764a4df41443e3a9f7584f11d5",
+      "model": "6a20aade1d06b76c5a43be1c44e84d910bf928c4cc6671f977cf4c382a8c2824",
+      "yaw": -0.07263705478330518,
+      "note": "The upper end repeated a level entrance and broad windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-jones-crest1",
+        "model": "1baf9f515f7ad044eaf9e30a6ae77e2874eda4de8695b23bb93628c438b8678b",
+        "note": "The third grille and paired lower windows sit below the stepped roof. Measured roof levels span about 95.4 to 97.9 m. All ten approaches stopped 0.33 m from their faces. The adjacent stair on the far side is outside this building."
+      },
+      "view": "Street view from Jones at the last grille"
     }
   ]
 }

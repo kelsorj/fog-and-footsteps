@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108003003',
+    image: 'jonesgarages',
+    title: 'Four Pacific garages',
+    note: 'Raised the upper bays above the sidewalk. Four doors follow the grade behind a shared apron.',
+    id: '0004592',
+    shot: '806762533716858',
+  },
+  {
+    code: '060750108003003',
+    image: 'jonesgate',
+    title: 'Jones entrance',
+    note: 'A grille set between lights replaces a misplaced side door. The door behind the grille is unclear.',
+    id: '0004592',
+    shot: '2353775231465869',
+  },
+  {
+    code: '060750108003003',
+    image: 'jonesturret',
+    title: 'Corner tower',
+    note: 'The upper bow now projects over the turn instead of blocking it.',
+    id: '0004592',
+    shot: '1323662895055635',
+  },
+  {
+    code: '060750108003003',
+    image: 'jonesplums',
+    title: 'Uphill entrance',
+    note: 'The middle gate and paired lower windows rise between slender red-leaved street trees.',
+    id: '0004592',
+    shot: '802806764693832',
+  },
+  {
     code: '060750108002008',
     image: 'goldencitysupply',
     title: 'Golden City Building Supply',

@@ -5,14 +5,14 @@ import type { Batch, Point } from './geometry'
 import type { Walker } from './physics'
 
 // The old building outlines caused the planting filter to discard
-// trees at the entrance and towards Taylor. Append them after the other
+// trees along Pacific on both sides of Jones. Append them after the other
 // trees so their seeded appearance elsewhere on the block stays stable.
 export function phoenixTrees(trees: Point[], survey: Point[]) {
   const planted = trees.map(([x, z]): Point =>
     x === -380.8 && z === -495.6 ? [x, -496.06] : [x, z])
   for (const [x, z] of survey) {
     const terrace = x === -371.9 && (z === -486.1 || z === -489.5)
-    const curb = (x === -365.4 && z === -495.8) || (x === -337.7 && z === -495.9) ||
+    const curb = (x === -473.2 && z === -496.6) || (x === -365.4 && z === -495.8) || (x === -337.7 && z === -495.9) ||
       (x === -310.7 && z === -495.5) || (x === -317.3 && z === -495.3) ||
       (x === -322.4 && z === -495.3) || (x === -328.1 && z === -495.8)
     if ((terrace || curb) && !planted.some(([u, v]) => u === x && Math.abs(v - z) < 1))

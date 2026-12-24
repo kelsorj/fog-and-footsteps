@@ -133,6 +133,13 @@ For each linked node, record the result of the visual corner and crossing review
 | West Peralta between Ripley and Esmeralda | 1,402 | 3 | Compared fourteen west Peralta fronts, checked 30 approaches and walked the 105 m run both ways. Three passed. |
 | Jackson east of Stockton | 1,409 | 7 | Compared ten buildings and tested 38 approaches plus both directions on five streets and alleys. Seven passed. |
 | Pacific west of Jones | 1,417 | 8 | Compared thirteen buildings on Pacific and walked and ran the row both ways. Eight passed. |
+| Pacific at Jones | 1,417 | 0 | Checked both walls from eight angles and reached ten openings. All 216 Pacific targets and 32 walking and running targets around the corner passed. No new building sign-off. |
+
+## Pacific at Jones
+
+At [Pacific and Jones](http://127.0.0.1:5175/blocks.html#060750108003003), eight matched views and the 2023 survey place the lower walls behind the bays. All 216 Pacific sidewalk targets now pass, including the last obstruction beside Phoenix Terrace. Walked and ran the corner both ways, stopping at ten recessed openings. The three exterior gates are visible but the inner doors and details of two smaller openings remain unresolved, so 0004592 stays open. Four neighboring comparisons were replayed with the new corner.
+
+Four Pacific garages ([before](../public/audit/changes/jonesgarages-before.png), [after](../public/audit/changes/jonesgarages-after.png)) · Jones entrance ([before](../public/audit/changes/jonesgate-before.png), [after](../public/audit/changes/jonesgate-after.png)) · Corner tower ([before](../public/audit/changes/jonesturret-before.png), [after](../public/audit/changes/jonesturret-after.png)) · Uphill entrance ([before](../public/audit/changes/jonesplums-before.png), [after](../public/audit/changes/jonesplums-after.png))
 
 ## Pacific west of Jones
 

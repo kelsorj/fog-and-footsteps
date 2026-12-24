@@ -46,7 +46,7 @@ test('Pacific trees match the survey once, preserving the original order elsewhe
   const planted = streetTrees(read('planting'), '-2_-2', tile.t)
   const trees = phoenixTrees(planted, tile.t)
   assert.deepEqual(phoenixTrees(trees, tile.t), trees)
-  for (const x of [-380.8, -365.4, -337.7, -328.1, -322.4, -317.3, -310.7])
+  for (const x of [-473.2, -380.8, -365.4, -337.7, -328.1, -322.4, -317.3, -310.7])
     assert.equal(trees.filter(([u, v]) => u === x && v === -496.06).length, 1)
   assert.equal(trees.filter(([x, z]) => x === -371.9 && (z === -489.5 || z === -486.1)).length, 2)
   assert.deepEqual(trees.slice(0, planted.length).map(p => p[0]), planted.map(p => p[0]))
