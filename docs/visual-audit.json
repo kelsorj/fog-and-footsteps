@@ -411910,7 +411910,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-powder-blue",
-        "model": "8f3eefbb58f329dd2436275ffdd201073e77306f052b26cb597696387c69b2f7",
+        "model": "6b644d5b8bb6645938142f85bf6724e1ab4f9e9b8026397226f36c1a2ae8afff",
         "note": "Added paired upper bays, white corner trim and distinct ground-level openings on the blue wall.",
         "registration": {
           "source": "24c1bef3f142655997d09315d7ca4812c30b189fe5b479a588688b53b45943d2",
@@ -411922,7 +411922,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "8f3eefbb58f329dd2436275ffdd201073e77306f052b26cb597696387c69b2f7",
+          "render": "6b644d5b8bb6645938142f85bf6724e1ab4f9e9b8026397226f36c1a2ae8afff",
           "use": "Residential in the city land use record DAGid_76413_20261208. Residential building with two different street openings.",
           "roof": "The 2023 USGS returns place the main roof near 82.82 m. The upper bays project over the flat row below.",
           "windows": "The blue wall has white corner blocks and surrounds. Wide groups of three sashes run below paired projecting rooms.",
@@ -411980,7 +411980,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-taylor-brown",
-        "model": "9deac341b827c0c1c5ef2079f5ba03277bca06806330579a8f6cc3d302edb5a4",
+        "model": "455db9a95f526f53447c263800eecf5a8ee8e0982db3762ef481d9e22d8dd4c4",
         "note": "Restored the split brown and tan wall, stepped Taylor entrance, two Pacific garages, small red door and metal fire escape.",
         "registration": {
           "source": "32d6cadef02f4fcec2791a716958d8967d6682d32203a08799ed759c684af0e5",
@@ -411992,7 +411992,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "9deac341b827c0c1c5ef2079f5ba03277bca06806330579a8f6cc3d302edb5a4",
+          "render": "455db9a95f526f53447c263800eecf5a8ee8e0982db3762ef481d9e22d8dd4c4",
           "use": "Residential in the city land use record DAGid_76415_20261208. Corner apartments with a stepped entrance on Taylor and garage access from Pacific.",
           "roof": "The 2023 USGS returns place the main roof around 79.73 m. The upper bays start at the change of wall color around 73.19 m.",
           "windows": "Tan bays rise above a reddish band. Smaller windows follow the sloping street under the taller sash pairs and the metal escape.",
@@ -414617,7 +414617,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-next-a1",
-        "model": "fef1379f0743569ba6498b07ef573779cbb3e96297039673d0224cb391112677",
+        "model": "4fc9c769b45dbf167e648ff62fa03f2a7acb609b96f2c30af75030457e4bf588",
         "note": "The tan siding turns onto Himmelmann with a single vertical row of windows near the corner. Two upper bays face Pacific. The pole partly hides the stair.",
         "registration": {
           "source": "7382eaadda4fc377b2f74ede47079c4d0b5e97e8680065b381d0e160aab76f99",
@@ -414629,7 +414629,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "fef1379f0743569ba6498b07ef573779cbb3e96297039673d0224cb391112677",
+          "render": "4fc9c769b45dbf167e648ff62fa03f2a7acb609b96f2c30af75030457e4bf588",
           "use": "City parcel DAGid_76026_20261208 is residential. The tan house with a garage stands on the downhill side of Himmelmann.",
           "roof": "The flat cap over the timber bays has a 2023 USGS median of 71.90 m. The rear roof steps down to 70.61 m.",
           "doors": "A single panel garage separates two low grilles from the long recessed stair at the downhill edge.",

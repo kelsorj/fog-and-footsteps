@@ -5,6 +5,7 @@ import lanes from './surveyedLanes.json' with { type: 'json' }
 import blockWidths from './blockWidths.json' with { type: 'json' }
 import junctions from './junctions.json' with { type: 'json' }
 import churchCrossings from './churchCrossings.json' with { type: 'json' }
+import pacificCrossings from './pacificCrossings.json' with { type: 'json' }
 import junctionCrossings from './junctionCrossings.json' with { type: 'json' }
 import type { Point } from './geometry'
 import type { Atlas } from './traffic/service'
@@ -78,6 +79,17 @@ measured.set('Pratt,9,96.31,-48.02,96.51,0', [
   'Pratt', 3.2, [[96.31, -48.02], [96.51, 0]],
 ])
 
+// DataSF curb lines on the short blocks north of Pacific. Match the
+// measured spans while retaining the existing street and traffic nodes.
+for (const [name, width, path] of [
+  ['Jones', 11.58, [[-440.4, -500.93], [-440.47, -550.28]]],
+  ['Jones', 11.54, [[-440.47, -550.28], [-440.53, -605.12]]],
+  ['Taylor', 10.8, [[-294.27, -500.84], [-294.31, -550.12]]],
+  ['Leavenworth', 11.6, [[-587.27, -529.71], [-587.29, -550.44]]],
+] as Street[]) {
+  measured.set([name, 9, ...path].join(), [name, width, path])
+}
+
 // DataSF curb pairs along the three lanes at Pacific. The default
 // 9 m strokes ran through the adjoining doorways. The north and south
 // openings at Salmon and Auburn are offset. Align the three strokes
@@ -134,6 +146,10 @@ const crossingFits = new Map((junctionCrossings as CrossingFit[]).map((fit) => [
 const churchFits = churchCrossings as CrossingFit[]
 const [acrossNineteenth, churchNorth, churchSouth] = churchFits.map(([, mark]) => mark)
 for (const fit of churchFits) crossingFits.set(fit[0].join(), fit)
+
+// Extend the north crossings at Pacific to the straight curbs. Match the
+// original marks so the white pair on Jones and Taylor stripes stay distinct.
+for (const fit of pacificCrossings as CrossingFit[]) crossingFits.set(fit[0].join(), fit)
 
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.

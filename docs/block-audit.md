@@ -136,6 +136,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific at Jones | 1,417 | 0 | Checked both walls from eight angles and reached ten openings. All 216 Pacific targets and 32 walking and running targets around the corner passed. No new building sign-off. |
 | East Peralta between Samoset and Esmeralda | 1,419 | 2 | Compared twelve buildings on east Peralta, checked 24 stops and returns and walked over 90 m each way. Two passed. |
 | Duncombe Alley at Jackson | 1,419 | 0 | Checked the Duncombe gate from both sides of Jackson, all thirteen adjacent shop approaches and the 42 m alley route with steering. |
+| North of Pacific | 1,419 | 0 | Adjusted four road widths and two crossings. All 476 sidewalk targets passed. Four more junctions passed the curb comparison. |
+
+## North of Pacific
+
+The [north approach on Jones](http://127.0.0.1:5175/blocks.html#060750108003003) now measures 11.58 m at Pacific and 11.54 m north of Bernard. Taylor measures 10.80 m from Pacific to Bernard and Leavenworth measures 11.60 m from Lynch to Bernard. Source centerlines remain in place. The curb survey puts the Jones and Taylor centers about 0.8 m off those lines. Moving the center would squeeze the sidewalk at 0013953. Three tree positions on Jones were adjusted to clear the new gutter. One simulated parking position was lost. The north crossings retain parallel lines on Jones and stripes on Taylor. All 476 sidewalk targets passed on eight paths in both directions at 2.85 and 5.5 m/s. The smallest clearance from the traced player center to a gutter was 0.56 m. The player radius is 0.32 m. Jones at Broadway, Burgoyne at Pacific, the east crossing at Jones and the exact ramp positions need additional work.
+
+Jones at Pacific ([before](../public/audit/changes/jonesnorth-before.png), [after](../public/audit/changes/jonesnorth-after.png))
 
 ## Duncombe Alley at Jackson
 
@@ -171,13 +178,13 @@ On [Jackson east of Stockton](http://127.0.0.1:5175/blocks.html#060750611021000)
 
 On [west Peralta from Ripley to Esmeralda](http://127.0.0.1:5175/blocks.html#060750251002004), fourteen fronts now follow the 2016 street photos and 2023 roof heights. In-game checks reached 30 entrances or garages and traversed 105 m of sidewalk both ways. Three homes passed all five checks. Photo positions were adjusted by 2.27 to 9.31 m to align the walls.
 
-Glazed garage ([before](../public/audit/changes/peraltapowder-before.png), [after](../public/audit/changes/peraltapowder-after.png)) · Shuttered gable ([before](../public/audit/changes/peraltashutter-before.png), [after](../public/audit/changes/peraltashutter-after.png)) · Paired lights ([before](../public/audit/changes/peraltalantern-before.png), [after](../public/audit/changes/peraltalantern-after.png))
+Powder-blue garage ([before](../public/audit/changes/peraltapowder-before.png), [after](../public/audit/changes/peraltapowder-after.png)) · Shuttered gable ([before](../public/audit/changes/peraltashutter-before.png), [after](../public/audit/changes/peraltashutter-after.png)) · Paired lights ([before](../public/audit/changes/peraltalantern-before.png), [after](../public/audit/changes/peraltalantern-after.png))
 
 ## Pacific on both sides of Phoenix Terrace
 
 On [Pacific at Phoenix Terrace](http://127.0.0.1:5175/blocks.html#060750108003002) ten homes were compared against 20 views, with six passes. Checked 211 movement targets including 25 stops and four landings, with walking and running in both directions. The first 216 sidewalk targets had 79 misses before and one after at the neighboring building 0004592. Phoenix is a pedestrian passage with three entrance steps and a 4.57 m opening at the Pacific curb. The 2023 USGS returns constrain its grade. Step edges are approximate. All 66 checks on the three clear walking lines passed. The obsolete road center at x −375.5 crosses the west house and missed 17 of 22 targets. It is excluded from traffic.
 
-Striped garage ([before](../public/audit/changes/pacificstripe-before.png), [after](../public/audit/changes/pacificstripe-after.png)) · Phoenix gate ([before](../public/audit/changes/phoenixgreen-before.png), [after](../public/audit/changes/phoenixgreen-after.png)) · Phoenix Terrace ([before](../public/audit/changes/phoenixcourt-before.png), [after](../public/audit/changes/phoenixcourt-after.png)) · Gray-green entrance ([before](../public/audit/changes/pacificgray-before.png), [after](../public/audit/changes/pacificgray-after.png)) · Arched stair ([before](../public/audit/changes/pacificarched-before.png), [after](../public/audit/changes/pacificarched-after.png))
+Striped garage ([before](../public/audit/changes/pacificstripe-before.png), [after](../public/audit/changes/pacificstripe-after.png)) · Phoenix gate ([before](../public/audit/changes/phoenixgreen-before.png), [after](../public/audit/changes/phoenixgreen-after.png)) · Phoenix Terrace ([before](../public/audit/changes/phoenixcourt-before.png), [after](../public/audit/changes/phoenixcourt-after.png)) · Gray-green entrance ([before](../public/audit/changes/pacificgray-before.png), [after](../public/audit/changes/pacificgray-after.png)) · Pacific arched stair ([before](../public/audit/changes/pacificarched-before.png), [after](../public/audit/changes/pacificarched-after.png))
 
 ## Jackson from Trenton to Stockton
 

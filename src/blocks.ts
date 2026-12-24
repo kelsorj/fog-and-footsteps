@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108003003',
+    image: 'jonesnorth',
+    title: 'Jones at Pacific',
+    note: 'The north approach now measures 11.58 m. The two white lines span the road between the curb ramps.',
+    walk: './#walk--440_-496',
+    shot: '668012054887005',
+  },
+  {
     code: '060750611021000',
     image: 'duncombeleaf',
     title: 'Duncombe gate',
