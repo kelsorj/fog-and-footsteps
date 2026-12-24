@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002004',
+    image: 'esmeraldapaint',
+    title: 'Esmeralda crosswalk',
+    note: 'White bars reach the eastern sidewalk. The northern end is partly hidden in the photographs.',
+    walk: './#walk--855_5346',
+    shot: '343377941399067',
+  },
+  {
+    code: '060750251002004',
+    image: 'esmeraldacream',
+    title: 'Cream sliders',
+    note: 'Paired steel platforms rise over the pale garages. A ladder curves over the parapet.',
+    id: '0046441',
+    shot: '343377941399067',
+  },
+  {
+    code: '060750251002004',
+    image: 'esmeraldawhite',
+    title: 'White fire escapes',
+    note: 'The white apartments have paired doorways, sloping drives and a central steel flight.',
+    id: '0044420',
+    shot: '343377941399067',
+  },
+  {
+    code: '060750251002004',
+    image: 'esmeraldaslate',
+    title: 'Esmeralda red garages',
+    note: 'Red sectional garages now flank the recessed entrance in the slate wall.',
+    id: '0047312',
+    shot: '1333882254187433',
+  },
+  {
+    code: '060750251002004',
+    image: 'esmeraldagreen',
+    title: 'Mint cottage',
+    note: 'The gables step back behind a wood fence next to the lavender garage. The entrance is partly hidden.',
+    id: '0049212',
+    shot: '1333882254187433',
+  },
+  {
     code: '060750110021001',
     image: 'polk1580',
     title: '1580 Pacific',

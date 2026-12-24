@@ -424824,6 +424824,174 @@
         "model": "5558d3f14aba589b6effce537ecd9f4b58d45ebc825a4961835bc010b6654f8b",
         "note": "The steel bay now projects over a separate recessed opening and taller glass. The shop lettering, cladding and palm shape need closer comparison."
       }
+    },
+    {
+      "id": "0099662",
+      "segment": "5252000",
+      "angle": 4,
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "ec1bbbd1cf8580b830e4be94f39aaa4d4cec1b158a41c677f4f04db41b9f82a9",
+      "date": "2023-10-10",
+      "photo": "707ff0c36fa344c8fd247562af2c81c4abab81dd57bc3bd525acc0478c9de958",
+      "model": "474531c523fa6a8cc6ccd5ead67dbdf391e4b1462846a675587427e07a51c95e",
+      "yaw": -1.8540571517636923,
+      "note": "The pale flat wall showed three upper windows and two ground-floor windows flanking a light door. The blue garage and trellis were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "esmeralda-salmon-frame",
+        "model": "ad74e5fb270800d4db0e97b1a165216011681ceadaf5c431ebacbc3f4807e5bf",
+        "note": "Added sky-blue siding, a projecting salmon frame around twin windows, a paneled blue garage to the right and a trellis to the left. Plants obscure the pedestrian entrance so its location is approximate. Mapillary views 852637996439409 and 343377941399067 by marker_geo show the front on 10 October 2023. Camera adjustment 2.88 m. The modeled flat roof matches the 2023 USGS median of 79.35 m from 169 returns in the sampled strip. Reached the entry at (-870.88, 5331.63), garage at (-866.78, 5333.10). Walked back to the start of each approach. Walked over 45 m both ways on the north Esmeralda sidewalk.",
+        "registration": {
+          "source": "ec1bbbd1cf8580b830e4be94f39aaa4d4cec1b158a41c677f4f04db41b9f82a9",
+          "x": -864.82,
+          "z": 5346.25,
+          "yaw": -1.8540571517636923,
+          "photoYaw": -1.8540571517636923,
+          "zoom": 1.16,
+          "recordedX": -862.24,
+          "recordedZ": 5344.97
+        }
+      }
+    },
+    {
+      "id": "0046441",
+      "segment": "5253000",
+      "angle": 4,
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "d933338fcf5ab966f981d6f804c66500b40743e2807b99f3dd0781f66ea8f34a",
+      "date": "2023-10-10",
+      "photo": "206314750ac74e0b5ca3f723b24c34af2f9a38261a2e9c7722129f5387e372a3",
+      "model": "a3f57c294556094ae52ecf542649122f5652c33bf59c803d62194fc737e53352",
+      "yaw": -1.887769516098417,
+      "note": "The game had a short pale wall with three tall windows above a flush green door. The next wall carried a portion of this building’s right garage and windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "esmeralda-cream-sliders",
+        "model": "06cd370258f715f36cfcccfab23b3c61aa200d922a38cc583ba6eb174d2bf1e5",
+        "note": "Added cream siding, dark-edged sliders, two steel platforms, a diagonal flight and a ladder curving over the roofline. Recessed the red entrance between pale garages. The narrower right panel is clearest in the second view. Plants obscure its base, so its function remains uncertain. Mapillary views 343377941399067 and 852637996439409 by marker_geo show the front on 10 October 2023. Camera adjustment 1.80 m.",
+        "registration": {
+          "source": "d933338fcf5ab966f981d6f804c66500b40743e2807b99f3dd0781f66ea8f34a",
+          "x": -854.75,
+          "z": 5345.63,
+          "yaw": -1.887769516098417,
+          "photoYaw": -1.887769516098417,
+          "zoom": 1.26,
+          "recordedX": -852.98,
+          "recordedZ": 5345.28
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "06cd370258f715f36cfcccfab23b3c61aa200d922a38cc583ba6eb174d2bf1e5",
+          "use": "Residential DAGid_26013_20261208. Two residential floors above the paired garages, with a shared central entry and fire escape, agree with the mapped use.",
+          "doors": "Two pale sectional garages each have one dark horizontal light. The second photo confirms a dark red door to the left of a narrower pale panel in the recessed center. The model preserves both approaches.",
+          "windows": "The cream horizontal siding surrounds two pairs of three-part dark-edged sliders. The diagonal flight climbs to the right across the gap between them.",
+          "roof": "The modeled flat roof matches the 2023 USGS median of 81.35 m from 257 returns in the sampled strip.",
+          "access": "Reached the left garage at (-863.03, 5331.85), entry at (-860.31, 5330.93), side panel at (-859.18, 5331.04), right garage at (-857.09, 5332.41). Walked back to the start of each approach. Walked over 45 m both ways on the north Esmeralda sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0044420",
+      "segment": "5253000",
+      "angle": 4,
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "d933338fcf5ab966f981d6f804c66500b40743e2807b99f3dd0781f66ea8f34a",
+      "date": "2023-10-10",
+      "photo": "983bf2be054161c41e80a7f90a66fd33d77b012b71419d2f12423244da96969b",
+      "model": "69a5fc87743623315bacf8209c67a939303a4e41d18fe2ae7335a3fd2b7e73d4",
+      "yaw": -1.2836848388244584,
+      "note": "The wall image included a garage and windows belonging to its cream neighbor. It cut off the right portion of the white frontage and extended below grade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "esmeralda-white-platforms",
+        "model": "7243e542c94a319de7cbb92ed811f1f5eac4d42d6464ba08ef131980c4674d29",
+        "note": "Realigned the white frontage and added dark trim, narrow panel joints, two projecting steel platforms, a diagonal flight and a roof ladder. Recessed the two central doors between white garages and graded the approaches individually. Mapillary views 343377941399067 and 1333882254187433 by marker_geo show the front on 10 October 2023. Camera adjustment 1.80 m.",
+        "registration": {
+          "source": "d933338fcf5ab966f981d6f804c66500b40743e2807b99f3dd0781f66ea8f34a",
+          "x": -854.75,
+          "z": 5345.63,
+          "yaw": -1.2836848388244584,
+          "photoYaw": -1.2836848388244584,
+          "zoom": 1.09,
+          "recordedX": -852.98,
+          "recordedZ": 5345.28
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "7243e542c94a319de7cbb92ed811f1f5eac4d42d6464ba08ef131980c4674d29",
+          "use": "Residential DAGid_26014_20261208. Two upper floors of domestic windows and a center vestibule between private garages agree with the residential classification.",
+          "doors": "Both street views show the recessed central pair between two plain white garage doors. The dark door is on the left and the white door has two dark horizontal slots.",
+          "windows": "Each of the two upper floors has two broad, dark-framed three-part window groups. Their inner edges face the central fire escape.",
+          "roof": "The modeled flat roof matches the 2023 USGS median of 81.37 m from 260 returns in the sampled strip.",
+          "access": "Reached the left garage at (-853.72, 5332.64), inner door at (-851.26, 5331.69), white door at (-850.04, 5331.81), right garage at (-847.99, 5333.18). Walked back to the start of each approach. Walked over 45 m both ways on the north Esmeralda sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0047312",
+      "segment": "5253000",
+      "angle": 4,
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "674ead2f7520c358eea27883328a751eba930ba53618ac19a6e8ddc50caafa21",
+      "date": "2023-10-10",
+      "photo": "82748f2df20ac61c51c5fc9d41b88c7661f70441413c60a58f59784bafbfad28",
+      "model": "b5c7f71e6ac48f902242211349f33bb955abbd0b1e50be844af503039b2389f6",
+      "yaw": -1.3612082342112268,
+      "note": "The flat image included much of the neighboring white apartment front and cut off the right garage and right windows of the gray building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "esmeralda-red-garages",
+        "model": "08f95d70fed35b5757e72bba1715ef0fa5207971c7c071ffe80ee3b8dd6029b8",
+        "note": "Added slate walls, rust-red trim, pale sliders, steel fire escape platforms and ladder, two red sectional garages with three lights each, a recessed red entrance and a narrow red side panel. The planter obscures the lower part of the panel, leaving its function uncertain. Mapillary views 1333882254187433 and 343377941399067 by marker_geo show the front on 10 October 2023. Camera adjustment 0.33 m.",
+        "registration": {
+          "source": "674ead2f7520c358eea27883328a751eba930ba53618ac19a6e8ddc50caafa21",
+          "x": -844.19,
+          "z": 5349.72,
+          "yaw": -1.3612082342112268,
+          "photoYaw": -1.3612082342112268,
+          "zoom": 1.31,
+          "recordedX": -843.95,
+          "recordedZ": 5349.95
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "08f95d70fed35b5757e72bba1715ef0fa5207971c7c071ffe80ee3b8dd6029b8",
+          "use": "Residential DAGid_26012_20261208. Garage spaces and a recessed entry serve the two upper residential floors. The grass planters and fire escape are visible in both street views.",
+          "doors": "Both red garages have three dark upper lights. The central red entry has a dark inset on the left and a narrower red panel alongside it. Both approaches are clear.",
+          "windows": "Two rows of three-part pale-framed sliders flank the fire escape on the gray front. The narrow reddish parapet trim continues across the top.",
+          "roof": "The modeled flat roof matches the 2023 USGS median of 81.40 m from 255 returns in the sampled strip.",
+          "access": "Reached the left garage at (-844.58, 5333.57), entry at (-842.08, 5332.63), side panel at (-840.93, 5332.74), right garage at (-839.03, 5334.09). Walked back to the start of each approach. Walked over 45 m both ways on the north Esmeralda sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0049212",
+      "segment": "5253000",
+      "angle": 4,
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "674ead2f7520c358eea27883328a751eba930ba53618ac19a6e8ddc50caafa21",
+      "date": "2023-10-10",
+      "photo": "238531a674c9bbb348b0810a2e2bddc25fc8705284a180b80b3529778383ea89",
+      "model": "6460d3dc1e45d9a5a9d0e6906782498bf9cc6f93d80068ebd979fdaef93cc3dd",
+      "yaw": -0.8430153425002783,
+      "note": "The low pale wall had a flat roof, a tan center door and a regular grid of windows. Both gables and the lavender garage were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "esmeralda-green-cottage",
+        "model": "ef0bd5030ad6baa35e71d65be2a04c607ef20d90cf35ff5c8cb435f63fca249b",
+        "note": "Added a mint-green main gable with a vent, a smaller projecting gable, lavender garage, broad central sash flanked by two narrow windows and a wooden fence. A parked vehicle and the fence hide the lower entry, so the threshold placement remains approximate. Mapillary views 1333882254187433 and 1331666597739822 by marker_geo show the front on 10 October 2023. Camera adjustment 0.33 m. The modeled gable ridge matches the 2023 USGS median of 78.22 m from 70 returns in the sampled strip. Reached the garage at (-834.98, 5334.37), entry at (-832.83, 5334.57). Walked back to the start of each approach. Walked over 45 m both ways on the north Esmeralda sidewalk.",
+        "registration": {
+          "source": "674ead2f7520c358eea27883328a751eba930ba53618ac19a6e8ddc50caafa21",
+          "x": -844.19,
+          "z": 5349.72,
+          "yaw": -0.8430153425002783,
+          "photoYaw": -0.8430153425002783,
+          "zoom": 1.41,
+          "lowRise": true,
+          "recordedX": -843.95,
+          "recordedZ": 5349.95
+        }
+      }
     }
   ]
 }

@@ -473,6 +473,32 @@ export class StreetDetail {
   }
   tile(key: string, original: Street[]) {
     const roads = this.routes(key, original).flatMap((r) => dividedPavement(r) ?? [r])
+    // Bradford and Esmeralda share a broad paved mouth with Peralta.
+    // Follow DataSF curbs on either side of the overlap. Keep the original
+    // traffic nodes and continue each survey stroke beyond the local fit.
+    if (key === '-4_21') {
+      const mouth: Point = [-867.05, 5343.32]
+      for (const [i, [name, w, path]] of roads.entries()) {
+        if (w !== 9) continue
+        const [x, z] = path[0]
+        if (name === 'Esmeralda' && path.length === 6 && path[5][0] === -867.05 && path[5][1] === 5342.3) {
+          roads[i] = [name, w, [...path.slice(0, 5), [-869.82, 5343.04], mouth], 1]
+          continue
+        }
+        if (x !== -867.05 || z !== 5342.3) continue
+        if (name === 'Esmeralda' && path.length === 4) {
+          roads[i] = [name, w, [mouth, [-844.21, 5345.26], [-835.76, 5346.43], ...path.slice(2)], 1]
+        } else if (name === 'Peralta' && path.length === 4) {
+          roads[i] = [name, w, [mouth, [-862.9, 5347.5], [-844.21, 5350.34], [-832.86, 5355], ...path.slice(1)], 1]
+        } else if (name === 'Bradford' && path.length === 2) {
+          roads[i] = [name, w, [mouth, [-868.9, 5354], [-869.88, 5356.47], path[1]], 1]
+          // Trace the two curb returns with non-routable apron strokes.
+          roads.push(['Bradford', 6, [[-871.18, 5354.6], [-871.91, 5351.73], [-873.95, 5347.43],
+            [-876.83, 5344.14], [-881.31, 5341.25]], 1, 'apron'])
+          roads.push(['Bradford', 6, [[-865.8, 5349.22], [-866.42, 5353.89], [-868.2, 5362.62]], 1, 'apron'])
+        }
+      }
+    }
     // The city curb lines continue straight through the Lyon steps.
     // Keep the dead ends. Short supplemental pavement strokes follow the
     // 2023 laser returns without changing the routable streets or inset.
@@ -612,7 +638,11 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
     g.globalAlpha = 0.82 + (wear % 13) * 0.011
     const acrossChurch = (x === churchNorth[0] && z === churchNorth[1]) || (x === churchSouth[0] && z === churchSouth[1])
     const across19th = x === acrossNineteenth[0] && z === acrossNineteenth[1]
-    if (acrossChurch || across19th) {
+    // White bars on the east arm at Bradford. The final bars behind
+    // parked cars follow the spacing visible in panorama 343377941399067.
+    if (Math.abs(centerX + 859.73) < 0.1 && Math.abs(centerZ - 5345.91) < 0.1) {
+      for (let i = 0; i < 9; i++) g.fillRect(i * (length - 0.62) / 8, -1.49, 0.62, 2.98)
+    } else if (acrossChurch || across19th) {
       const bars = acrossChurch ? 6 : 7
       for (let i = 0; i < bars; i++) g.fillRect(i * (length - 0.58) / (bars - 1), -1.49, 0.58, 2.98)
       if (across19th) for (const y of [-1.49, 1.37]) g.fillRect(0, y, length, 0.12)

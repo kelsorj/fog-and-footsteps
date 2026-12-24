@@ -157,6 +157,20 @@ For each linked node, record the result of the visual corner and crossing review
 | North Pacific from Polk to Larkin | 1,497 | 4 | Compared eight Pacific fronts east of 1580. Four passed. Walked the raised landing, garage approaches and diagonal entrance. |
 | Washington at Sansome | 1,499 | 2 | Two of four more fronts passed. Checked the covered passage, approaches and both ends of Hotaling. |
 | 1580 Pacific at Polk | 1,499 | 0 | Restored the occupied corner at 1580 Pacific. Checked nine approaches, 39 m along Polk and 41 m along Pacific. The garage and walk-up fronts are estimates. |
+| North Esmeralda at Bradford | 1,502 | 3 | Three of five Esmeralda fronts passed. Checked 16 approaches and both directions along the north sidewalk. |
+| Bradford, Esmeralda and Peralta | 1,502 | 0 | Restored the east crossing. Six walks passed and 21105000 meets the curb threshold. |
+
+## Bradford, Esmeralda and Peralta
+
+At [Bradford, Esmeralda and Peralta](http://127.0.0.1:5175/blocks.html#060750251002004), restored the missing east crossing and moved the curbs to follow the city survey. Junction 21105000 now passes both directions of the one-metre curb test, up from 60.8% and 53.1% to 100% and 95%. Cleared a parking space and walked the crosswalk on three lines in both directions. At adjacent junction 21107000 both measures improved but remain below tolerance.
+
+Esmeralda crosswalk ([before](../public/audit/changes/esmeraldapaint-before.png), [after](../public/audit/changes/esmeraldapaint-after.png))
+
+## North Esmeralda at Bradford
+
+At [Esmeralda and Bradford](http://127.0.0.1:5175/blocks.html#060750251002004), rebuilt five fronts and verified three. Checked 16 approaches, each return and 45.64 m of sidewalk in both directions after correcting the curb. The two outer houses have partly hidden doors.
+
+Cream sliders ([before](../public/audit/changes/esmeraldacream-before.png), [after](../public/audit/changes/esmeraldacream-after.png)) · White fire escapes ([before](../public/audit/changes/esmeraldawhite-before.png), [after](../public/audit/changes/esmeraldawhite-after.png)) · Esmeralda red garages ([before](../public/audit/changes/esmeraldaslate-before.png), [after](../public/audit/changes/esmeraldaslate-after.png)) · Mint cottage ([before](../public/audit/changes/esmeraldagreen-before.png), [after](../public/audit/changes/esmeraldagreen-after.png))
 
 ## 1580 Pacific at Polk
 

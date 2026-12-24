@@ -496,6 +496,12 @@ data = {
     "parking": parking,
     "summit": summit,
 }
+# SFMTA lists a continental crossing at 21105000. October 2023
+# Mapillary views 343377941399067 and 852637996439409 show the east
+# arm. Keep the ramp axis beyond both gutters, insetting just the bars.
+data["trims"][len(data["marks"])] = [1.21, 1.13]
+data["marks"].append([-858.52, 5338.6, -860.94, 5353.22, 0])
+
 # Mayflower ends in a garden behind the Bradford sidewalk. The survey
 # connection continued into traffic. Approximate planting edges and the
 # narrow timber entrance from the October 2023 Mapillary panoramas
