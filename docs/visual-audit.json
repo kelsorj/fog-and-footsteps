@@ -414585,6 +414585,505 @@
           "recordedZ": 5422.18
         }
       }
+    },
+    {
+      "id": "0045808",
+      "segment": "6932000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "0da8d86b6a50dc88f8980b2053f0ce17a9bfc2882b6bd05dfb3cdf1728a06971",
+      "date": "2021-08-10",
+      "photo": "9002332d5829c114c4f9b65aaee7fefce3f7f1edee65ac76fbf348107e5603ae",
+      "model": "972c5e40afb6f96829523fadd9634294f686dc6670b9e89324d69e7c24159339",
+      "yaw": -1.22850071836485,
+      "note": "A flush dark door sat where the paired low grilles should be. The garage and long stair were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-a0",
+        "model": "604c67aee9f87919616f5c79fcfe869c4b5343940fb419589db2ccf6b41abd2d",
+        "note": "A recessed panel door now sits between the grilles and a deep staircase. The projecting bays overhang a broad lower window."
+      },
+      "view": "Street view from Pacific facing the garage near Himmelmann"
+    },
+    {
+      "id": "0045808",
+      "segment": "6932000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "7382eaadda4fc377b2f74ede47079c4d0b5e97e8680065b381d0e160aab76f99",
+      "date": "2022-06-09",
+      "photo": "67b76cbae692ead7daa02dd76ae71dd2a537737bd1ba4de9fed4f3d0da1e2750",
+      "model": "a34b42de10ba170eaf9b3f12ec0b6ab28b4d174df77950db4673be10e9ead870",
+      "yaw": -0.43020108551498815,
+      "note": "The flat pink house had a row of identical windows along the alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-a1",
+        "model": "fef1379f0743569ba6498b07ef573779cbb3e96297039673d0224cb391112677",
+        "note": "The tan siding turns onto Himmelmann with a single vertical row of windows near the corner. Two upper bays face Pacific. The pole partly hides the stair.",
+        "registration": {
+          "source": "7382eaadda4fc377b2f74ede47079c4d0b5e97e8680065b381d0e160aab76f99",
+          "x": -248.26,
+          "z": -504.42,
+          "yaw": -0.43020108551498815,
+          "recordedX": -248.26,
+          "recordedZ": -504.42
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "fef1379f0743569ba6498b07ef573779cbb3e96297039673d0224cb391112677",
+          "use": "City parcel DAGid_76026_20261208 is residential. The tan house with a garage stands on the downhill side of Himmelmann.",
+          "roof": "The flat cap over the timber bays has a 2023 USGS median of 71.90 m. The rear roof steps down to 70.61 m.",
+          "doors": "A single panel garage separates two low grilles from the long recessed stair at the downhill edge.",
+          "windows": "Two angled bays project above a broad window. Horizontal siding wraps onto the alley wall with one narrow row of windows near the corner.",
+          "access": "Walked and ran both ways under the bays. Approached the garage and climbed to the recessed door before returning from each."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0015718",
+      "segment": "11324000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "9cd4bb7fa9515b223046b2b3b89a56a9a9c57cee7152755c9e469d735a148ddd",
+      "date": "2022-06-09",
+      "photo": "27689db1420af1ff03e5e9225d92d5e0ceaec74dbb5e67e6f13bf78da8f494e8",
+      "model": "96c5f413ec0aee04acb94bf51203a359d6e16d292c2ea8f8797f669e0d652a36",
+      "yaw": -1.8037009334368863,
+      "note": "The repeated ground windows left no room for the recessed stairs or pale service doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-b0",
+        "model": "f20868d04e34ea3d05dca3925d948798b2fa45e3073a53a92baa42772e01dd32",
+        "note": "The stairs lead to a dark entrance between two rows of pale panels and upper lights. Each side has its own service door. The glazing and handrails are simplified."
+      },
+      "view": "Street view from Pacific facing the central stair"
+    },
+    {
+      "id": "0015718",
+      "segment": "11324000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "abb02d69b545150fedc3a74bbaa31b1edd3b3a9782750bb2670a99d7a9e9a67d",
+      "date": "2021-08-10",
+      "photo": "f5cc8da2d89624860ccfda3a9f3b5882054009a9c3b75847bf45aed22808a877",
+      "model": "ce3c126d93e4ade72e01014e747079168caf9a921f0b312652964d933e388b6e",
+      "yaw": -2.524249486274013,
+      "note": "A uniform tan front with a door on Salmon replaced the broad white building with an escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-b2",
+        "model": "a3edddf48ebfe71f02716fef5fc9744a62d80e2f363f423e1b494302969525e5",
+        "note": "The escape stands uphill of the stair against the pale stucco. Single windows face Salmon and the entrance sits back from Pacific.",
+        "registration": {
+          "source": "abb02d69b545150fedc3a74bbaa31b1edd3b3a9782750bb2670a99d7a9e9a67d",
+          "x": -221.42,
+          "z": -502.75,
+          "yaw": -2.524249486274013,
+          "recordedX": -221.42,
+          "recordedZ": -502.75
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a3edddf48ebfe71f02716fef5fc9744a62d80e2f363f423e1b494302969525e5",
+          "use": "City parcel DAGid_76025_20261208 is residential. The pale building faces Pacific on the uphill side of Salmon.",
+          "roof": "The two upper floors span a tall paneled ground floor. The main flat roof has a 2023 USGS median of 72.73 m.",
+          "doors": "A recessed stair stands between two pale paneled fronts. Each contains a separate utility door.",
+          "windows": "Single windows line the pale upper walls, with wider openings behind a metal escape toward the uphill end.",
+          "access": "Walked and ran along the frontage and across Salmon both ways. Reached both side doors and climbed to the central landing, then returned."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0044922",
+      "segment": "11324000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "9cd4bb7fa9515b223046b2b3b89a56a9a9c57cee7152755c9e469d735a148ddd",
+      "date": "2022-06-09",
+      "photo": "d747f2355f48b8d6f9cc32fd1a44eccfc4472dd8abc68c29f33eb69f89425211",
+      "model": "7b8d5746cee5594efbfdf7b6f58f0eccc692e53950169167802a93552c2ad95f",
+      "yaw": -0.30843025819993025,
+      "note": "The projected room ran all the way down to the sidewalk, with no striped canopy on Salmon.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-c1",
+        "model": "569232e63ebdd38f9f34b527ca5eed82cd411e39268242fb81a2d87d09148f4b",
+        "note": "Added a striped awning and smaller openings along the dark ground floor. The rounded upper rooms now stand above the walkway."
+      },
+      "view": "Street view from Pacific looking downhill at Salmon"
+    },
+    {
+      "id": "0044922",
+      "segment": "11324000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "fe35bb046c48f8b2ca1a8e7c233e8b9a3c6c3ed6fd21f60c310f4bfc14bdba57",
+      "date": "2022-06-09",
+      "photo": "68509752154be3e72954d1f79a804fa47aba01e2937497bb85522460159b66d4",
+      "model": "f48d87cd7cd71757bb136eb4244f10c0f705cc19e9aac732c45dab39becab491",
+      "yaw": -2.1683281237319427,
+      "note": "Two full-height projections and a plain door took the place of a deep arched stair beside the green display.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-c2",
+        "model": "04269e3d8d65e4ce54ab19a1511ca28aaba7e812c3feee6888809a6684d5993f",
+        "note": "The pale arch stands over a recessed flight. A wide green shade sits between it and a narrow dark door. The carved trim and porch details are simplified.",
+        "registration": {
+          "source": "fe35bb046c48f8b2ca1a8e7c233e8b9a3c6c3ed6fd21f60c310f4bfc14bdba57",
+          "x": -213.14,
+          "z": -504.8,
+          "yaw": -2.1683281237319427,
+          "recordedX": -213.14,
+          "recordedZ": -504.8
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "04269e3d8d65e4ce54ab19a1511ca28aaba7e812c3feee6888809a6684d5993f",
+          "use": "City parcel DAGid_76024_20261208 is residential. The street level has a broad display with a dark green shade on the downhill corner of Salmon.",
+          "roof": "Three upper floors stand above the charcoal base. The flat main roof has a 2023 USGS median of 74.92 m.",
+          "doors": "A pale arch frames the stair downhill of the display. A smaller dark door stands at the alley corner.",
+          "windows": "Two stacks of rounded cream windows flank a metal escape. Smaller windows continue onto Salmon above a striped awning.",
+          "access": "Walked and ran past the corner both ways. Climbed under the arch and approached the small door, returning from each."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0044922",
+      "segment": "11324000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "0da8d86b6a50dc88f8980b2053f0ce17a9bfc2882b6bd05dfb3cdf1728a06971",
+      "date": "2021-08-10",
+      "photo": "1b5a6470b376d0a30fa1881ddd73fd1da69b292166f2f4236e83ad14a5fe6517",
+      "model": "1a3b02535ff4b6cae1b42a85caf4f016ec468a48da77d12c93ddd00f98b84fa5",
+      "yaw": -0.21911532006821288,
+      "note": "The pale curved corner and three rows of windows above the shop were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-c4",
+        "model": "576853806a5f018df4b6bf1c10eedf683c6ea1690328767a06701db235ed1bef",
+        "note": "The cream bays have a shared cornice and central escape. The far angle confirms the roofline above the striped awning."
+      },
+      "view": "Street view from Pacific looking downhill past the escape at 1.39×"
+    },
+    {
+      "id": "0076156",
+      "segment": "11324000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "6d9d86022e2e23eb23c66c346f5395b772aacaca397b4612b8461ee637b52816",
+      "date": "2022-06-09",
+      "photo": "4ca5a6906f32bc8e0e1629c862f3df1de4a3d803fb790c91d4ed8773475742cb",
+      "model": "6d374ced0168caf7d62cf655df0fa80ec57cb6cb730cec7997b452b79bf3df71",
+      "yaw": -1.802207301475032,
+      "note": "The ground floor had a single dark door and a plain square window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-d0",
+        "model": "a777fe7a4a9b069bb8f95be6d24b04079b5aa14c41af70bc65941351226fe14c",
+        "note": "Added two uphill gates and one downhill gate around a divided window with grilles and a red base panel. The lower panels are cropped in this close view."
+      },
+      "view": "Street view from Pacific facing the red window surround"
+    },
+    {
+      "id": "0076156",
+      "segment": "11324000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "abb02d69b545150fedc3a74bbaa31b1edd3b3a9782750bb2670a99d7a9e9a67d",
+      "date": "2021-08-10",
+      "photo": "c933a01f88c2753a2ba2a4e26654b27d616d3195cbcd6f7324f459b7db0a40f0",
+      "model": "93edf9fc2f3f2d4144ef46f8f952aa5eb418af3852b7b6a0344362db92239da4",
+      "yaw": -0.5165853003820529,
+      "note": "The flat wall lacked the two projecting rooms and their contrasting window frames.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-d3",
+        "model": "88e1ff9f8367c6666296906152791db168da0c22a178dd9cf1b408025b63d89d",
+        "note": "Two cream bays with red trim now sit over three individual gates. The adjacent escape partly obscures the uphill stack from here.",
+        "registration": {
+          "source": "abb02d69b545150fedc3a74bbaa31b1edd3b3a9782750bb2670a99d7a9e9a67d",
+          "x": -221.42,
+          "z": -502.75,
+          "yaw": -0.5165853003820529,
+          "zoom": 1.15,
+          "recordedX": -221.42,
+          "recordedZ": -502.75
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "88e1ff9f8367c6666296906152791db168da0c22a178dd9cf1b408025b63d89d",
+          "use": "City parcel DAGid_76045_20261208 is residential. The cream house with red trim sits between the cream curved bays and ochre house.",
+          "roof": "Two projecting floors rise above the barred ground openings. The 2023 USGS front roof median is 70.34 m and the rear drops to 66.67 m.",
+          "doors": "Two narrow gates sit together uphill. A separate third gate lies downhill of the red panel.",
+          "windows": "Two angled stacks of red-framed windows project over a single broad barred window with a matching red surround.",
+          "access": "Walked and ran both ways beneath the projections. Approached all three gates individually and returned to the sidewalk."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0155523",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "2702de95377b1e3ee729ad4ceec0c76c5f0902aa053ce57ea63e53906067b9ff",
+      "date": "2021-08-10",
+      "photo": "e0312dfeca3f27736710182c3d2f27f775889f9df6543fff980b14ef3cacf8b9",
+      "model": "c1f6829af5cab794cef9a7559a9227e61d51db10e3973c7683208191ac5c45b9",
+      "yaw": -2.0096235878255064,
+      "note": "Windows reached the pavement in place of a tall metal gate, the lower grille and the paired window above it.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-e0",
+        "model": "a3464bdd025c7ffdefc7cf3da39544d13c93b3bcd393763ddd8c0a9aa5aadd5a",
+        "note": "The tall barred gate has pale green sides. The smaller downhill grille is visible, but the use of this low opening and the space behind the bars remain uncertain."
+      },
+      "view": "Street view from Pacific by the ochre bays"
+    },
+    {
+      "id": "0155523",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "fe35bb046c48f8b2ca1a8e7c233e8b9a3c6c3ed6fd21f60c310f4bfc14bdba57",
+      "date": "2022-06-09",
+      "photo": "72e02a2bf290535c1c6b4a3913a5707c2053609b34c3e9ebbd639cc14dbdb5bc",
+      "model": "1ebf9012b11fb6d568a7a606baf17a1e9dbb1b659cb39bc565260ceaf5f41e37",
+      "yaw": -0.38069541302693616,
+      "note": "The pale projections extended to the ground and lacked the brown framed upper windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-e1",
+        "model": "8c48607999996c2897dcbf8aa3f35905c6793a3a16574f16827a938c3a95a6a4",
+        "note": "Raised two ochre bays above the entrances. The high gate hides any internal stairs, so this frontage stays open."
+      },
+      "view": "Street view from Pacific downhill toward the blue glass"
+    },
+    {
+      "id": "0021155",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "22e28068b357a21338a430962cf3f297dc2efedc991a133c7fd02006c17b99b8",
+      "date": "2021-08-10",
+      "photo": "bf417ba6c29c0f56de643283dccf088977758f17a9d7f7b8b1f3ed33294c640d",
+      "model": "4c6e329818a9f87978c55617ebbb5e04b2a3daf4e7ac2fa838a9b49fd94e14bf",
+      "yaw": -2.6538199792571153,
+      "note": "The low wall had one flat door and small windows instead of a dark entry and projecting glass rooms.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-f5",
+        "model": "0ff89a3b5e3016106c4bd8e9445e299de98619ea63498d3db28ebe177a43f973",
+        "note": "Raised the main roof to 71.47 m using the 2023 laser survey. A recessed door and planter now sit under blue glass. Deep shadow leaves the door layout uncertain."
+      },
+      "view": "Street view from Pacific looking uphill into the deep entry"
+    },
+    {
+      "id": "0021155",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "335587ed858ec93502cc9f1b682ef42be4facc11973694d75321dc3a491a5ee6",
+      "date": "2022-06-09",
+      "photo": "d71aa57f4b59838c0ccc28a8dbdec6c1ea3d6c4eb5496059b2bcb769e771495a",
+      "model": "e1d522baed1170e4583a00382dda7d16cc76a65dd33969d8bf59b8ea56116eec",
+      "yaw": -2.95438992586212,
+      "note": "The low gray building left the taller rear wall exposed and missed the vertical glass bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-f8",
+        "model": "379d5065a0ebca2b029de6059c743e6af834db26925de923731155d5db1d727f",
+        "note": "The two glass stacks flank a higher central roof above the recessed entry and garage. The narrow angle leaves the exact ground openings unclear."
+      },
+      "view": "Street view from Pacific looking uphill past the white garage"
+    },
+    {
+      "id": "0081818",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "22e28068b357a21338a430962cf3f297dc2efedc991a133c7fd02006c17b99b8",
+      "date": "2021-08-10",
+      "photo": "9309d8a160432bb98a6cea1a8c7739e02fd085dfc0e9ba1b4013145e1cf7a9e5",
+      "model": "b3f3c0b55e2b9a296f83f0f420d7ccf6bcae6aa8cddf9e1f770d4d85f56d7dc2",
+      "yaw": -1.1541728496368342,
+      "note": "Black shop doors under two long red canopies replaced a white garage and adjoining window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-g0",
+        "model": "596dfdc560e541af6e56e948c04ddf8d6529a65e71403493b7c472009ae631ca",
+        "note": "A three-panel garage sits uphill of a wide display window with a tiled base. The recessed door lies at the downhill end."
+      },
+      "view": "Street view from Pacific facing the pale green house"
+    },
+    {
+      "id": "0081818",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "335587ed858ec93502cc9f1b682ef42be4facc11973694d75321dc3a491a5ee6",
+      "date": "2022-06-09",
+      "photo": "0749e477cbab9680d535e87668d4d632059974f09b60b1f35dddc46086e23ed2",
+      "model": "2a3ab2fff8cc5df2968f85d1bf435a2c80969a26bceaa823785959ac0937bb17",
+      "yaw": -2.7076891694597456,
+      "note": "The shop windows and canopy ran past the separate stepped entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-g2",
+        "model": "808e7cd75e770a9db52ae9177b8c1eff96f411b44003f1022cf5d67dc9997558",
+        "note": "The display ends short of the recessed entrance. Reached the small landing and returned past the window. Glare washes out part of the garage in this angle."
+      },
+      "view": "Street view from Pacific uphill from the pink arch"
+    },
+    {
+      "id": "0081818",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "21c9f11a199b36aef101fe58c088229b0d43c2dec2f1b72197e34a403cd31074",
+      "date": "2022-06-09",
+      "photo": "0bc4be94aac9888661641dcbf9cd47f99d3345267ea5321fd6320df06422f57b",
+      "model": "03a01a8466bb8f779f59f3e618feeea52a7ad4864e67891d30701aa7e595f23b",
+      "yaw": -0.3827775122710657,
+      "note": "The iron gate and reddish masonry were missing. A red shop canopy extended across the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-g3",
+        "model": "98e9d8084e57dd8cbd9c8aba6625e3c7b2c18c35202a98ba832d15dc25554c42",
+        "note": "Added a dark gate and three groups of pale-framed windows above the white panel garage. The half-height tile base beside the window is simplified.",
+        "registration": {
+          "source": "21c9f11a199b36aef101fe58c088229b0d43c2dec2f1b72197e34a403cd31074",
+          "x": -193.56,
+          "z": -505.37,
+          "yaw": -0.3827775122710657,
+          "lowRise": true,
+          "recordedX": -193.56,
+          "recordedZ": -505.37
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "98e9d8084e57dd8cbd9c8aba6625e3c7b2c18c35202a98ba832d15dc25554c42",
+          "use": "City parcel DAGid_76022_20261208 is mixed retail. The two-story green front has a display beside the garage.",
+          "roof": "The single upper floor ends in a low flat parapet. The 2023 USGS roof median is 63.12 m.",
+          "doors": "An iron gate stands uphill of a white paneled garage. A short stair reaches a separate entrance at the downhill end.",
+          "windows": "Three groups of three white-framed lights span the upper floor. Reddish tile flanks the gate and lines the bottom of the broad display.",
+          "access": "Walked and ran beside the garage both ways. Reached the uphill gate, garage and small stepped entrance and backed out of each."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0112558",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "66420a8abd3e2c0610dafca9bb09fd7da0ad91a9af45cb440ed2ee61327fb3f9",
+      "date": "2021-08-10",
+      "photo": "8797b34b45a3290f30e09ac7e2f39fe186f2aaec73e1d8e4571f9eb487e66fef",
+      "model": "66997184a7be3aabcb03b191eab31c1f7dc4ceb44839662ce512b5e6f336a51a",
+      "yaw": -2.2080110343406503,
+      "note": "The gray house had two plain doors and no arched recess or broad lower window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-h0",
+        "model": "1c1efe668345cd3eea7fb6fc5bb383e0e74dbb796f4261ffe22ef8da032c82e1",
+        "note": "Reached the entrance under the pale arch. A wide window with a curved head and a small low grille break up the brown masonry. The number of treads is approximate on this slope.",
+        "registration": {
+          "source": "66420a8abd3e2c0610dafca9bb09fd7da0ad91a9af45cb440ed2ee61327fb3f9",
+          "x": -170.6,
+          "z": -504.87,
+          "yaw": -2.2080110343406503,
+          "recordedX": -170.6,
+          "recordedZ": -504.87
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1c1efe668345cd3eea7fb6fc5bb383e0e74dbb796f4261ffe22ef8da032c82e1",
+          "use": "City parcel DAGid_76021_20261208 is mixed retail. The pink building uphill of the corner shop shares its parcel but has a distinct footprint.",
+          "roof": "Two pink upper floors stand above a brown masonry base. The 2023 USGS roof median is 66.31 m.",
+          "doors": "A low pale arch and short flight mark the recessed entrance next to the green building.",
+          "windows": "Two projecting pink bays with light trim sit above the arched entry and broad lower window. A small basement grille follows the falling grade.",
+          "access": "Walked and ran past both bays in each direction, climbed to the landing below the arch and returned to Pacific."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0112558",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "7d852d3ad6428fca3eb9c8a4b90bd1f7353e79f82e0b539a5b797284ba63de9e",
+      "date": "2022-06-09",
+      "photo": "8b91bff9c7d2f2ba54c25f5548041d1498c9ba175c8c6d6ccb0e4c7765da0840",
+      "model": "65a00c94e14201d40ed6985de4d8d07bb7514f5935f0879a3cd975964f69040f",
+      "yaw": -0.22177376472307483,
+      "note": "Repeated windows extended to ground level instead of two projecting stacks above brown masonry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-h1",
+        "model": "15c125668ec7f546bf73c6eac9d539e4f5f34a0b55869f055e00a66fddfec446",
+        "note": "Lifted the pink bays over the short stair and wide lower window. The arch molding and brick courses are simplified."
+      },
+      "view": "Street view from Pacific looking downhill at the pink bays"
+    },
+    {
+      "id": "0020841",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "7ebd910ef2b7eedd88a2565986e22fbed39ebf7c612cb3a7c553983fbae70799",
+      "date": "2022-06-11",
+      "photo": "daca1f3e9722f055dffae932e11ecd0aa275bd836b592142473a1530c916ae3c",
+      "model": "861844b66b15ab05736784d68971df80113a2f0b945d5a3a7862a38c880f1165",
+      "yaw": -2.3055759684594404,
+      "note": "Several flat doors and straight projections replaced the round room over the corner storefront.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-i0",
+        "model": "0b6cd0fc2e7b3fc2225a3cf49d5bb17d0a27a0678ebc68a7d8d0197eda803687",
+        "note": "The corner now curves over a clipped entrance framed by two shop windows. The 2022 boards have been left off because the 2025 Mason view shows exposed glass."
+      },
+      "view": "Street view from Mason and Pacific from the opposite corner"
+    },
+    {
+      "id": "0020841",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "6254e0d1bd17a589a7fc7cafa38c501d89d76d344160d5957d3e130c2e434572",
+      "date": "2025-08-21",
+      "photo": "415f5abff6245f182485bccec4a5d48fdd1022fc0c0566f64367f4935e7e104f",
+      "model": "cecebc34a50d7c01c114e58fa4c09689cfa108babeadc24403d1744649981805",
+      "yaw": -2.3094839178274342,
+      "note": "The wall had several repeated door towers. It lacked the shop display, arched steps, service door and downhill garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-j0",
+        "model": "25064b5994ee80118e9e75849e324e3f524e04ec144a14a9716835431b1f3448",
+        "note": "Used the exposed glass and red base visible in August 2025. Three projecting upper rooms stand over the Mason entrance, smaller utility door and garage. The masonry color and arch trim remain approximate.",
+        "registration": {
+          "source": "6254e0d1bd17a589a7fc7cafa38c501d89d76d344160d5957d3e130c2e434572",
+          "x": -152.23,
+          "z": -511.67,
+          "yaw": -2.3094839178274342,
+          "recordedX": -152.23,
+          "recordedZ": -511.67
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "25064b5994ee80118e9e75849e324e3f524e04ec144a14a9716835431b1f3448",
+          "use": "City parcel DAGid_76021_20261208 is mixed retail. The shop faces the intersection of Mason and Pacific on the downhill end of the parcel.",
+          "roof": "A rounded pink room turns the corner above the shop. Two upper floors reach a flat roof with a 2023 USGS median of 65.42 m.",
+          "doors": "The corner entrance is flanked by glass with red bases. Mason has an arched stair, smaller service door and white garage farther downhill.",
+          "windows": "The rounded bay has tall pale-trimmed windows. Three further stacks project over the Mason wall with a low curved window head above the garage.",
+          "access": "Walked and ran around the corner both ways. Reached the clipped entrance, stair landing, service door and garage and returned from each."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0020841",
+      "segment": "10135000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "f50ffb7e5280bfd55231892b9f7153d160406200c02d966ec1819dc6ce8e6050",
+      "date": "2022-06-09",
+      "photo": "403dbc5b2aac26c5a4bd4a98a587c4a09a364a7a7c37e8f83845249d45c604b6",
+      "model": "4300d44df6c5a5ac89f8d83f4652ad8069333b8b5b4d05abcbc42b431098ed4d",
+      "yaw": -2.241417334486712,
+      "note": "Repeated flat doors sat at street level where the photograph shows an arched staircase.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next-j2",
+        "model": "2c88d31d492cbebb3ec67c94e93f57e302fc60ba759b0ecbb362f72aede7f3a4",
+        "note": "Set back the entrance above the stair, keeping the short windows each side of the arch. The parked vehicles obscure the downhill garage in this view."
+      },
+      "view": "Street view from Mason looking across the tracks"
     }
   ]
 }

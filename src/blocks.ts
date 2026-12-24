@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108002000',
+    image: 'pacifichimmeltimber',
+    title: 'Himmelmann timber bays',
+    note: 'Two basement grilles sit beside a recessed garage and stair under the timber bays.',
+    id: '0045808',
+    shot: '601293737547331',
+  },
+  {
+    code: '060750108002000',
+    image: 'pacificflat',
+    title: 'Central stair',
+    note: 'A stair leads into the pale front between glazed ground panels.',
+    id: '0015718',
+    shot: '403181988600830',
+  },
+  {
+    code: '060750108002000',
+    image: 'pacificbar',
+    title: 'Red grilles',
+    note: 'Red bars protect the ground openings under trimmed windows and projecting bays.',
+    id: '0076156',
+    shot: '882143409477850',
+  },
+  {
+    code: '060750108002000',
+    image: 'pacificglass',
+    title: 'Raised glass building',
+    note: 'The main roof now sits 11.4 m higher. The dark entrance still needs a clearer view.',
+    id: '0021155',
+    shot: '361248888983571',
+  },
+  {
+    code: '060750108002000',
+    image: 'pacificcornerglass',
+    title: 'Shop at Mason',
+    note: 'A rounded corner and glazed shop with a red base face the intersection. The shop was boarded in earlier views.',
+    id: '0020841',
+    shot: '1825044681189075',
+  },
+  {
     code: '060750251002008',
     image: 'peraltaoctagon',
     title: 'Octagonal panels',

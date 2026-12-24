@@ -124,6 +124,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific from Auburn to Mason | 1,369 | 6 | Checked seven more street fronts including the Mason turn. The full Pacific approach now passes both ways. Six buildings passed. |
 | East Peralta | 1,374 | 5 | Compared ten fronts and reached 23 approach targets. Walked the east sidewalk each way. Five buildings passed. |
 | Peralta uphill from Mayflower | 1,375 | 1 | Checked eight more homes, 19 approaches and both 60 m walks. One more building passed. |
+| Pacific north from Himmelmann | 1,382 | 7 | Compared nine additional buildings from 21 viewpoints and checked the full northern sidewalk and the Mason return. Seven passed. |
+
+## Pacific north from Himmelmann
+
+Across [nine fronts from Himmelmann to Mason](http://127.0.0.1:5175/blocks.html#060750108002000), 21 paired views supported seven passes. The glass building at 0021155 was 11.4 m too low. Its roof now follows the 2023 laser survey. Mason shop windows reflect August 2025. Checked 22 approaches, six landings and 108.24 m along Pacific and around Mason on foot, walking and running in each direction. All 202 new movement checks and 222 earlier ones passed.
+
+Himmelmann timber bays ([before](../public/audit/changes/pacifichimmeltimber-before.png), [after](../public/audit/changes/pacifichimmeltimber-after.png)) · Central stair ([before](../public/audit/changes/pacificflat-before.png), [after](../public/audit/changes/pacificflat-after.png)) · Red grilles ([before](../public/audit/changes/pacificbar-before.png), [after](../public/audit/changes/pacificbar-after.png)) · Raised glass building ([before](../public/audit/changes/pacificglass-before.png), [after](../public/audit/changes/pacificglass-after.png)) · Shop at Mason ([before](../public/audit/changes/pacificcornerglass-before.png), [after](../public/audit/changes/pacificcornerglass-after.png))
 
 ## Peralta uphill from Mayflower
 

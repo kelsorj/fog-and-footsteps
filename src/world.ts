@@ -376,6 +376,7 @@ import { pacificWalls } from './pacificWalls'
 import { nobRow5, nobRow5Site } from './nobRow5'
 import { nobRow4, nobRow4Site } from './nobRow4'
 import { pacificRow, pacificRowSite } from './pacificRow'
+import { pacificNext, pacificNextSite } from './pacificNext'
 import { nobRow3, nobRow3Site } from './nobRow3'
 import { nobRow2, nobRow2Site } from './nobRow2'
 import { nobRow, nobRowSite } from './nobRow'
@@ -939,6 +940,7 @@ function architecture(
         nobRow5(batch, item, near, near && nobRow5Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         nobRow4(batch, item, near, near && nobRow4Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         pacificRow(batch, item, near, near && pacificRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
+        pacificNext(batch, item, near, near && pacificNextSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         nobRow3(batch, item, near, near && nobRow3Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         nobRow2(batch, item, near, near && nobRow2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         nobRow(batch, item, near, near && nobRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
