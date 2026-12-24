@@ -347,5 +347,11 @@
     "checked": "Compared 14 fronts from 31 views and tested 38 stops and returns. Eleven passed.",
     "evidence": "https://www.mapillary.com/app/?pKey=862565594779401",
     "open": "Check the Jones side of 0014116, landing at 0157426, Taylor side of 0023251, gated open lot and the rest of the perimeter and intersections."
+  },
+  "060750611012008": {
+    "name": "Jackson from Montgomery to Balance",
+    "checked": "Compared seven fronts and tested 26 approaches, plus eight walks on four sides. Six passed.",
+    "evidence": "https://www.mapillary.com/app/?pKey=2328642660645235",
+    "open": "Verify the hidden passage at 0015667, changes in sidewalk height on Balance, the rear elevation on Gold and corner geometry."
   }
 }

@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750611012008',
+    image: 'jacksonzimmermann',
+    title: 'Zimmermann',
+    note: 'Tall dark display windows, a glazed door, paired lanterns and a shallow cornice replace a residential facade.',
+    id: '0015678',
+    shot: '2328642660645235',
+  },
+  {
+    code: '060750611012008',
+    image: 'jacksonwhitedoors',
+    title: 'White doors on brick',
+    note: 'Two white doors flank tall, divided windows above low brick vents.',
+    id: '0043550',
+    shot: '684572683183771',
+  },
+  {
+    code: '060750611012008',
+    image: 'jacksonpediment',
+    title: 'Montgomery corner',
+    note: 'Stone surrounds and a triangular pediment frame the entrance beneath the red upper wall.',
+    id: '0012020',
+    shot: '502048501901212',
+  },
+  {
     code: '060750108002007',
     image: 'pacific1120',
     title: '1120 Pacific',

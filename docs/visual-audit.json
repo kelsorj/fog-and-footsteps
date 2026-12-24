@@ -420678,6 +420678,342 @@
         "note": "A corner opening and long pale panels now sit below a dark transom. A close check on Taylor is still needed."
       },
       "view": "Street view from Pacific facing the corner from the west"
+    },
+    {
+      "id": "0012020",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "dba14289868d3aff563bc30f40cbcd2051d6cf99a9fb46c03141717710922f3c",
+      "date": "2022-12-08",
+      "photo": "b3f432961f55659c48b4d829260861aece89e67e9826efdd131a716550559ec7",
+      "model": "e82057bbc3a22b04fef37e95e61fa20ba4f14d040cb91158d58fa6c77caae491",
+      "yaw": 0.395818,
+      "note": "Three uniform rows of broad windows omitted the stone arches, main steps and corner grilles.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-jackson-dental",
+        "model": "2eaf6a36ce134f7ebde6541745f24d69e90e46bb8613691039e9deefdd8e15e9",
+        "note": "Moved both walls to survey returns, added the coursed stone base, pediment, entrance steps, grilles and brick upper floor.",
+        "registration": {
+          "source": "dba14289868d3aff563bc30f40cbcd2051d6cf99a9fb46c03141717710922f3c",
+          "x": 567.97,
+          "z": -422.39,
+          "yaw": 0.395818,
+          "recordedX": 564.59,
+          "recordedZ": -424.37
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2eaf6a36ce134f7ebde6541745f24d69e90e46bb8613691039e9deefdd8e15e9",
+          "use": "Office in the city land use record DAGid_76238_20261208. The entry plaques and dental sign show the office frontage. The Gold opening and the building beyond it anchor the Montgomery view. Camera adjusted 3.38 m east and 1.98 m south. The independent edge checks within 0.19 m.",
+          "roof": "The 2023 USGS returns put the flat deck at 15.27 m with a higher brick parapet near 16.25 m.",
+          "windows": "The brick upper level has seven narrow dark sashes on Montgomery. Arched street windows alternate with closed brick recesses on Jackson.",
+          "doors": "Two dark entrances on Montgomery include the stepped center beneath a pediment. The corner has grilles on both faces. A glazed entrance at the east end of the Jackson arches is visible in a second view. Step heights and recess depths are approximate.",
+          "access": "Walked to five entrances or grilles and two wall faces, reversing at each. Walked at least 88.2 m each way on Jackson. Continued 23.1 m each way on Montgomery. Walked 88.2 m each way on Gold, where rear entrances remain unverified."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0012020",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "34a7d063b18d017d26406f0037a73f30a3699a3ff9a07afd305a56956dfeff09",
+      "date": "2022-06-10",
+      "photo": "6eaa94ace5a8386e133b2bc603aa4f42710fbaf8b9e49394daee4b4a1f07f4af",
+      "model": "7713f432eea0c0479ddd31b9e69f430a811b1f8373a17a4cce7ca24c3ca2ffe6",
+      "yaw": 0.074087,
+      "note": "Three uniform rows of broad windows omitted the stone arches, main steps and corner grilles.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-jackson-dental-center",
+        "model": "2008b1e0fa225b66dd39968fd9bcfa153f5e5736bdaef51db5f11d1b95c4ca52",
+        "note": "The central entrance sits above short steps, framed by two stone pilasters and small plaques. The grille is near the corner."
+      },
+      "view": "Street view from Montgomery at the pediment"
+    },
+    {
+      "id": "0012020",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "6fb15109553fd085b610549d56bd4349dc5ca2f4e02ac790e6764609c9d717b1",
+      "date": "2022-06-08",
+      "photo": "deaad29929073cb6c131c711341b88d1cc4c12e007664a0fe001456e771770dd",
+      "model": "4f6ef94e8a45eb92cff53a849ce9e141e92f458af0c8372f78427f32652e8564",
+      "yaw": -1.733135,
+      "note": "Three uniform rows of broad windows omitted the stone arches, main steps and corner grilles.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-jackson-dental-jackson",
+        "model": "16aa8dfafaf9e1dfd51224079078e40072d4b585d87022dac6deb6302c7a9fe1",
+        "note": "Closed brick arches and pale sills separate the three tall gridded windows. The center bay has a dark lower panel."
+      },
+      "view": "Street view from Jackson looking at the brick return"
+    },
+    {
+      "id": "0091416",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "b78e060ef7ee5fc84e9f69957c86d6d31798814a1edae8db11b735172ce9345a",
+      "date": "2024-10-18",
+      "photo": "5af38b2662b578cb1aba9bb563746c4dd5389844d08c2b3f8fff9753923fa8c9",
+      "model": "d107395f39101f39019091821f552b235ed80ae4c20a50c8cb2364ec75e73d3a",
+      "yaw": -1.182587,
+      "note": "The plain building had a solid left door and small residential window where the shop should be.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-paired-sashes",
+        "model": "9425034b4775ad28d1377476bb6d470c0adcf0b56a9219e8eb505a023e87d1f5",
+        "note": "Rebuilt the lower shop and separate side entry beneath two pairs of sash windows per floor.",
+        "registration": {
+          "source": "b78e060ef7ee5fc84e9f69957c86d6d31798814a1edae8db11b735172ce9345a",
+          "x": 595.09,
+          "z": -396.21,
+          "yaw": -1.182587,
+          "recordedX": 592.0,
+          "recordedZ": -396.44
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "9425034b4775ad28d1377476bb6d470c0adcf0b56a9219e8eb505a023e87d1f5",
+          "use": "Office in the city land use record DAGid_76237_20261208. A clothing shop occupies the gray lower frontage in the photograph. The parcel record covers the building as a whole. Camera adjusted 3.09 m east and 0.23 m south. The independent edge checks within 0.05 m.",
+          "roof": "The 2023 USGS returns put the principal roof at 15.47 m behind a pale projecting cornice.",
+          "windows": "Two floors of white paired sashes sit above pale yellow siding. A red sign and narrow white shade span the shop display.",
+          "doors": "A glazed shop entrance sits right of the wide display. A second, darker door occupies the far right under its own transom. The depths are estimates.",
+          "access": "Approached and reversed from both doors and the display. Walked at least 88.2 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0058578",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "7a4596270a221379b0ab11ad7f1c99a978c0fb91064a039d1ca88e01c6d9b60e",
+      "date": "2022-06-08",
+      "photo": "71170e6204e1654ceacb6ca3af134a3a1a9327fdbf4df6716bbfffbb3e468111",
+      "model": "f69b3b69e732938d8b7f34814c77e3ecced88b84ad585cf26b2ee4dd71ccf76e",
+      "yaw": -1.320724,
+      "note": "The model had three pale floors, a green leaf and small divided lights instead of two red brick floors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-472",
+        "model": "1a570714a099855906644ebdcc336fa7ce26d8054c2fd0b7b6c2cb73037c858d",
+        "note": "Lowered the façade to two floors. Added the dark six-panel door, brick step and two large steel windows.",
+        "registration": {
+          "source": "7a4596270a221379b0ab11ad7f1c99a978c0fb91064a039d1ca88e01c6d9b60e",
+          "x": 605.39,
+          "z": -401.01,
+          "yaw": -1.320724,
+          "recordedX": 601.51,
+          "recordedZ": -399.87
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1a570714a099855906644ebdcc336fa7ce26d8054c2fd0b7b6c2cb73037c858d",
+          "use": "Office in the city land use record DAGid_76236_20261208. The close view shows 472 at the left entry. The adjacent taller building shares the office parcel. Camera adjusted 3.88 m east and 1.14 m north. The independent edge checks within 0.08 m.",
+          "roof": "The 2023 USGS returns put this distinct lower roof at 13.67 m.",
+          "windows": "Two tall gridded lights rise above vent bands beneath three narrow white-trimmed upper windows in red brick.",
+          "doors": "A single dark six-panel door stands in the left recess beneath a divided transom. One short brick step rises to the threshold. The recess depth is estimated.",
+          "access": "Reached the step and the window wall and reversed from both. Walked at least 88.2 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0043550",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "29775526bf589c3e56b2caefd9298f9de1cc714dd7e3e8a5b3f72f1aaf76d653",
+      "date": "2022-06-08",
+      "photo": "292e33f45609a51f3ac58b4b3a08ee0a6aa672d76a2c067e08501d1a17cecf16",
+      "model": "cd30c37daddd663da59a72cabbd082d1055a28f5e4782c7f5a1ca1d4bf999d3f",
+      "yaw": -2.118905,
+      "note": "A stretched shop image covered the wall, including the next storefront. The entry steps and second doorway had no depth.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-twin-steps",
+        "model": "446ddc947720845618347d75d9b3aedd9232b957e2dcf49f4eff40e3ea80617e",
+        "note": "Separated the buildings, added two walkable brick stairs and tall central windows, and restored the two upper rows.",
+        "registration": {
+          "source": "29775526bf589c3e56b2caefd9298f9de1cc714dd7e3e8a5b3f72f1aaf76d653",
+          "x": 621.08,
+          "z": -401.59,
+          "yaw": -2.118905,
+          "recordedX": 617.28,
+          "recordedZ": -400.03
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "446ddc947720845618347d75d9b3aedd9232b957e2dcf49f4eff40e3ea80617e",
+          "use": "Office in the city land use record DAGid_76236_20261208. The two entrances with plaques serve the taller part of the shared office parcel. A second view exposes the left doorway hidden by a truck. Camera adjusted 3.80 m east and 1.56 m north. The independent edge checks within 0.09 m.",
+          "roof": "The 2023 USGS returns place the deck at 16.97 m with a dentilled front edge about 17.82 m high.",
+          "windows": "The red brick face has four white sash windows per upper tier under shallow curved brick heads.",
+          "doors": "There is a pale panel door on either side of the paired central windows. Both have divided transoms under projecting trim. The setback and step heights are estimates.",
+          "access": "Reached both raised thresholds and the center window wall, reversing out each time. Walked at least 88.2 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0043550",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "fed228becc6085e5dcda08f6e615d925ea147c514ebd54f399f90e308b5a40de",
+      "date": "2021-08-10",
+      "photo": "1db130b51859d99a237096652a8d30aec778e05a6a732ed684b17e9c1ffccded",
+      "model": "ae894ec18c247e6fe366bd01a226563b3f408a0d6f87c6561b9e2043341f19b1",
+      "yaw": -1.232172,
+      "note": "A stretched shop image covered the wall, including the next storefront. The entry steps and second doorway had no depth.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-twin-steps-left",
+        "model": "2d651e529b0788c05539b81375d4cc7689603241db2ad5b9871ff7725c9f3a8d",
+        "note": "The left recess has a pale door, stepped trim and a low brick stair. The alternate camera moved 5.26 m west and 1.10 m south. The next seam west checks within 0.04 m."
+      },
+      "view": "Street view from Jackson at the west doorway"
+    },
+    {
+      "id": "0015678",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "041e92b54e6d67f420b3639ac119312384b52ffb688d9daefb45e1cd166bbc1e",
+      "date": "2022-06-08",
+      "photo": "c00b664ce3cc76f98c278cf01465c5b9cf1ef4a22335a6a1b626a6dfaa166d3d",
+      "model": "1a40d3368d014fc417b8f9a1d38ff2bdf50de954eace844503bdd2ff6de8d72f",
+      "yaw": -1.66003,
+      "note": "Two floors of repeated square windows and an isolated left door obscured the single retail frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-zimmermann",
+        "model": "bac5137746a702a40b11b6481b82a9154655392944955d1fdd202d761bd57d54",
+        "note": "Restored the one-story cream shop with individual shades, two lanterns and one broad right display.",
+        "registration": {
+          "source": "041e92b54e6d67f420b3639ac119312384b52ffb688d9daefb45e1cd166bbc1e",
+          "x": 628.56,
+          "z": -401.39,
+          "yaw": -1.66003,
+          "recordedX": 624.74,
+          "recordedZ": -400.15
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "bac5137746a702a40b11b6481b82a9154655392944955d1fdd202d761bd57d54",
+          "use": "Retail in the city land use record DAGid_76235_20261208. The Zimmermann name is over the right display and the clothing racks confirm retail use. Camera adjusted 3.82 m east and 1.24 m north. The independent edge checks within 0.06 m.",
+          "roof": "The 2023 USGS returns give a deck elevation of 10.70 m with a low projecting cornice.",
+          "windows": "Dark full-height glazing is framed by pale piers. The broad right display has three lights. Each opening has its own light cloth shade.",
+          "doors": "The single black entrance is flanked by hanging lights between three narrow displays and the wider right window. Its shallow setback is approximate.",
+          "access": "Reached the entrance and display before walking back. Walked at least 88.2 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0015678",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "cb92d4668fddd83aa0b0af94422de711e1b8ad7481a757c4c65177193e849bd5",
+      "date": "2022-06-08",
+      "photo": "a4501aa13518b9ba7fe8443afd4155c3d98d841369490a9cb61bcf421f2e1733",
+      "model": "b4b505a3e85dccb1976cd5887fe5cb6629cb0278fa916d2fea3b0cde82e03a30",
+      "yaw": -1.743653,
+      "note": "Two floors of repeated square windows and an isolated left door obscured the single retail frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-zimmermann-right",
+        "model": "5109309eeb678a28b29fb6dc48cfeff2c9314da5d732e53edc3234fd7539db3c",
+        "note": "The second angle shows the narrow black entrance, two lanterns and the name over a three-light window."
+      },
+      "view": "Street view from Jackson toward the right display"
+    },
+    {
+      "id": "0016793",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "15607879d97ce5ab88ce2e34c827d62af6e83f90994959c8c7dccc99fcbf1865",
+      "date": "2022-06-08",
+      "photo": "b9222564ada7044cb41c470bac814ac480f6d8e07b42e9ecd8bcd02c1600be22",
+      "model": "14e95de318757fd20a739962cb22994fc34aef1695b9ab3489be606fff28253e",
+      "yaw": -0.963886,
+      "note": "Small residential windows filled two floors instead of tall dark storefront grids.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-goldwin",
+        "model": "2d9dce28f7f841a3815698546b3aa155a9e0b7bf0c0c5bf89fd56a3b56c9e438",
+        "note": "Rebuilt the two one-story shops with opposing entrance leaves on the central pier and full-height metal grids.",
+        "registration": {
+          "source": "15607879d97ce5ab88ce2e34c827d62af6e83f90994959c8c7dccc99fcbf1865",
+          "x": 635.83,
+          "z": -401.34,
+          "yaw": -0.963886,
+          "recordedX": 632.07,
+          "recordedZ": -400.27
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2d9dce28f7f841a3815698546b3aa155a9e0b7bf0c0c5bf89fd56a3b56c9e438",
+          "use": "Retail in the city land use record DAGid_76234_20261208. The left shop carries the Goldwin name. A later photo shows the east bay for lease. No current tenant is assumed there. Camera adjusted 3.76 m east and 1.07 m north. The independent edge checks within 0.01 m.",
+          "roof": "The 2023 USGS returns place the main deck near 10.69 m with a front parapet rising to about 11.31 m.",
+          "windows": "Each pale storefront opening contains four dark-framed columns with tall upper glazing and a middle transom rail.",
+          "doors": "The left shop has a dark glass door on its right side. The east bay has a separate door on its left side, confirmed by a close view with an exit light. The recesses are shallow estimates.",
+          "access": "Approached the two doors and left display, then reversed. Walked at least 88.2 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0015667",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "9e87259e6c82951fc2bbd7b90264908b20c90ca7e806de6f5602d697a19569dc",
+      "date": "2022-06-08",
+      "photo": "0d33f47f0c7ddadf47b320164ef25b78b8574152afa04ea616fb977338050693",
+      "model": "c9312d45e318c53e68be21e052ee4441ec4e53b86aa5f5049089cf5b9e2fcbef",
+      "yaw": -2.063501,
+      "note": "An enlarged display image covered the Jackson wall. Repeated apartment windows lined the alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-balance-corner-lot7",
+        "model": "5b513b859fe985903bcc9c297bbcdf1b9954c6233be0e689ab10d5618a4bfbdd",
+        "note": "Replaced the stretched shop photo with five brick arches, a recessed passage, glazed doors and five upper windows below the 14.63 m deck. A truck blocks the lower view and the second arch remains partly hidden even in the later photograph. Keep the building open."
+      },
+      "view": "Street view from Jackson at the Balance corner"
+    },
+    {
+      "id": "0015667",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "e68b4523de08362dc4a8e2b2aa855f4dc04a8d9c8646c7b499d1c448feef9790",
+      "date": "2024-12-10",
+      "photo": "2dfc7b655d06a9ba40dfd087066d284841a61dcc64a0aebad75e131d0af8ef9f",
+      "model": "c76ea871a1494c528adc2b0dc48781d7f8415ba7b6beb2a71e0d73b5823e2245",
+      "yaw": -2.077564,
+      "note": "An enlarged display image covered the Jackson wall. Repeated apartment windows lined the alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-balance-corner-brick",
+        "model": "a6313dad8941e02252530a6c94cf2dec52efc0ed895a94637f18d4c868466ddf",
+        "note": "The open view confirms the five arches and blinds in the fourth bay. The supplemental camera moved 5.24 m east and 5.93 m south. The far side of Balance checks within 0.27 m. Trees obscure some upper windows in the game."
+      },
+      "view": "Street view from Jackson after the construction boards came down"
+    },
+    {
+      "id": "0015667",
+      "segment": "6249000",
+      "baseline": "31ccd363ce0f72bbe6eb63626b459b7b33dd47a7",
+      "source": "3d1472855e0985eb6416297867705af8353807678b174765442e09bfe14a30de",
+      "date": "2022-06-08",
+      "photo": "39df3ed701832f28c386b94dbfaf55942bf49e2f125dad9a830a7826a7707374",
+      "model": "d01c86ab8eeff336f45ccefcd13c65d26bc072f34b2933956e0d9dc04e98a828",
+      "yaw": -2.198895,
+      "note": "An enlarged display image covered the Jackson wall. Repeated apartment windows lined the alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-balance-corner-balance",
+        "model": "c37f8093a0f00ddd0cfa4ea0d50a69b24f2c366cbd5b99f01d5e4eb1531513aa",
+        "note": "The return has barred openings and an arched entrance. Reached six positions across both faces and walked 23.2 m each way on Balance. The narrow raised pavement along the alley and the rear entry are unresolved."
+      },
+      "view": "Street view from Balance at Jackson"
     }
   ]
 }

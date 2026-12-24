@@ -143,6 +143,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Stockton north of Jackson | 1,440 | 0 | Checked the east Stockton grade and repeated eight approaches, plus both directions along the shops. |
 | Franconia lower lane | 1,440 | 0 | Compared five additional homes and tested nine approaches along the lower lane. All five remain partial. |
 | North Pacific between Jones and Taylor | 1,451 | 11 | Compared 14 fronts from 31 views and tested 38 stops and returns. Eleven passed. |
+| Jackson from Montgomery to Balance | 1,457 | 6 | Compared seven fronts and tested 26 approaches, plus eight walks on four sides. Six passed. |
+
+## Jackson from Montgomery to Balance
+
+From [Montgomery to Balance on Jackson](http://127.0.0.1:5175/blocks.html#060750611012008), checked 13 views of seven fronts, 26 stops and returns and both directions on Jackson and Gold (88 m each), Montgomery and Balance (23 m each). Six fronts passed all five checks.
+
+Zimmermann ([before](../public/audit/changes/jacksonzimmermann-before.png), [after](../public/audit/changes/jacksonzimmermann-after.png)) · White doors on brick ([before](../public/audit/changes/jacksonwhitedoors-before.png), [after](../public/audit/changes/jacksonwhitedoors-after.png)) · Montgomery corner ([before](../public/audit/changes/jacksonpediment-before.png), [after](../public/audit/changes/jacksonpediment-after.png))
 
 ## North Pacific between Jones and Taylor
 
