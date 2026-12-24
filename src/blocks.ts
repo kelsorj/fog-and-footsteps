@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002004',
+    image: 'peraltapowder',
+    title: 'Glazed garage',
+    note: 'Two pairs of windows over a glazed garage and a sheltered entrance between planters.',
+    id: '0149688',
+    shot: '215168110028488',
+  },
+  {
+    code: '060750251002004',
+    image: 'peraltashutter',
+    title: 'Shuttered gable',
+    note: 'The timber entrance and fanlights are clearer in the adjoining street photograph.',
+    id: '0132495',
+    shot: '1127122161116277',
+  },
+  {
+    code: '060750251002004',
+    image: 'peraltalantern',
+    title: 'Paired lights',
+    note: 'Light blue walls and paired lights frame the garage. A second view shows the door behind the tree.',
+    id: '0150149',
+    shot: '158661966172252',
+  },
+  {
     code: '060750108003002',
     image: 'pacificstripe',
     title: 'Striped garage',

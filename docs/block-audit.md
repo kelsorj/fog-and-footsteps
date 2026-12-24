@@ -130,6 +130,13 @@ For each linked node, record the result of the visual corner and crossing review
 | East Peralta above Mayflower | 1,390 | 2 | Compared seven more houses above Mayflower and reached 27 targets. Walked the 81.4 m sidewalk both ways. Two more buildings passed. |
 | Jackson from Trenton to Stockton | 1,393 | 3 | Compared eight buildings, tested 32 contacts and walked four streets both ways. Three buildings passed. |
 | Pacific on both sides of Phoenix Terrace | 1,399 | 6 | Compared ten fronts around Phoenix, tested the 115.7 m walk each way and checked the pedestrian passage. Six passed. |
+| West Peralta between Ripley and Esmeralda | 1,402 | 3 | Compared fourteen west Peralta fronts, checked 30 approaches and walked the 105 m run both ways. Three passed. |
+
+## West Peralta between Ripley and Esmeralda
+
+On [west Peralta from Ripley to Esmeralda](http://127.0.0.1:5175/blocks.html#060750251002004), fourteen fronts now follow the 2016 street photos and 2023 roof heights. In-game checks reached 30 entrances or garages and traversed 105 m of sidewalk both ways. Three homes passed all five checks. Photo positions were adjusted by 2.27 to 9.31 m to align the walls.
+
+Glazed garage ([before](../public/audit/changes/peraltapowder-before.png), [after](../public/audit/changes/peraltapowder-after.png)) · Shuttered gable ([before](../public/audit/changes/peraltashutter-before.png), [after](../public/audit/changes/peraltashutter-after.png)) · Paired lights ([before](../public/audit/changes/peraltalantern-before.png), [after](../public/audit/changes/peraltalantern-after.png))
 
 ## Pacific on both sides of Phoenix Terrace
 
