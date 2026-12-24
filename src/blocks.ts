@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750105001018',
+    image: 'battery701',
+    title: '701 Battery Street',
+    note: 'A red post divides the painted teal shop bays at the recessed entry.',
+    id: '0021683',
+    shot: '381553323487268',
+  },
+  {
+    code: '060750105001018',
+    image: 'batterycanopy',
+    title: 'Canopy on Battery',
+    note: 'Paired bays and a tan canopy line the mixed-use frontage behind the trees.',
+    id: '0002584',
+    shot: '691841662255338',
+  },
+  {
+    code: '060750105001017',
+    image: 'oldshipsaloon',
+    title: 'Old Ship Saloon',
+    note: 'The recessed door and projecting sign mark the saloon below the apartments.',
+    id: '0041060',
+    shot: '381553323487268',
+  },
+  {
+    code: '060750105001017',
+    image: 'batterybrick',
+    title: 'Brick offices on Battery',
+    note: 'The glazed entrance sits left of the darker opening below three upper window groups.',
+    id: '0007236',
+    shot: '1453972512316575',
+  },
+  {
     code: '060750252003005',
     image: 'ellsworthdeck',
     title: 'Upper Ellsworth timber deck',

@@ -431882,6 +431882,272 @@
           "access": "Reached the green garage at (-1365.22, 5535.98), deck entrance at (-1365.05, 5530.50). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth."
         }
       }
+    },
+    {
+      "id": "0002584",
+      "segment": "2762000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "ebd6842e7f2d66d410a4d6de065071831441c3ab05aa462595411614ad26136e",
+      "date": "2022-06-08",
+      "photo": "1748f6f9d30d0f5f22f9a11b1f828f7cd7d785db97e7ac01b41b21c5ca543891",
+      "model": "35a0f8ed83a4df2d009bc3e87416c83ee625966459047dc58837a7402abe97ed",
+      "yaw": -2.976002,
+      "note": "Pale plaster and uniformly small windows replaced the entire tan frontage and the glass canopy was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-canopy",
+        "model": "85dcab4167e0af66442b654973525f2eb66be31d584d846c2ce3a7e99f3118b9",
+        "note": "Rebuilt the seven dark bays in the banded tan wall, the recessed glass entrance and canopy, and the stepped roof behind.",
+        "registration": {
+          "source": "ebd6842e7f2d66d410a4d6de065071831441c3ab05aa462595411614ad26136e",
+          "x": 819.14,
+          "z": -543.36,
+          "yaw": -2.976002,
+          "recordedX": 821.45,
+          "recordedZ": -543.72
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "85dcab4167e0af66442b654973525f2eb66be31d584d846c2ce3a7e99f3118b9",
+          "use": "Mixed use in the city land use record DAGid_158560_20261208. Retail, visitor and institutional space share this parcel. The street view supports a single glazed lobby. No rear pavilion entrance was checked. Camera moved 2.31 m west and 0.36 m south. The 4 sightlines including an opposite corner fit within 0.21 m.",
+          "roof": "The 2023 USGS returns put the lower street deck at 20.10 m and the parapet at 21.32 m. The western wing reaches 23.26 m and the setback roof rises to 24.46 m below equipment near 26.93 m.",
+          "windows": "Seven broad dark bays have paired lower panes. Most have opaque inserts. Tree cover limits the upper sash detail.",
+          "doors": "The second bay from the north has glass doors and a shallow canopy. Another dark opening faces Battery beside the teal corner.",
+          "access": "Reached the canopy and six other bays and walked 49.44 m each way on the west Battery sidewalk."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0002584",
+      "segment": "2762000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "f3193e3755d3657f3db2c2cbbf9f7b92eff12b28b7d761cd0c564222d8371200",
+      "date": "2022-06-08",
+      "photo": "70475f3b30b341d27fa423207e153c9d82b10340cabc0903e38742980baeaca8",
+      "model": "581bf1de5f1c9540b4444fadc87f333b191e9d5cacf7f9ee9c44fa4c3e5462f1",
+      "yaw": -3.120801,
+      "note": "Pale plaster and uniformly small windows replaced the entire tan frontage and the glass canopy was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-canopy-hall",
+        "model": "b14ba4ac19a11a7600c6613e1694addbcc012945c98ed664bc5c84d402a7561a",
+        "note": "Dark paired lights with pale lower panels are set between the tan piers. The photo shows more tree cover than the game."
+      },
+      "view": "Street view from Battery by the frosted glazing"
+    },
+    {
+      "id": "0002584",
+      "segment": "2762000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "581b4174319c67a60571dcfc706d922d15e3d83011799a428eaa966893e2d5c2",
+      "date": "2022-06-08",
+      "photo": "cd9cb6a9415bde2afe8104e4630fcc1fd1afe420dc53c017da951722f0a04dcd",
+      "model": "0fa98477bb372bb4fbc9d67acf5c9ca43290b523f45aad03459909b8afde322a",
+      "yaw": -2.472764,
+      "note": "Pale plaster and uniformly small windows replaced the entire tan frontage and the glass canopy was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-canopy-south",
+        "model": "18655cb921e651e3aa2f4997dd3551fb6b6ba94e070e9cdedaad01205f51bf36",
+        "note": "Matched the last dark bay at the change from teal to banded tan. Parked vehicles and tree trunks obscure the lower panels."
+      },
+      "view": "Street view from Battery looking north from 701"
+    },
+    {
+      "id": "0021683",
+      "segment": "10119000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "b8a87673d687b5d2ad7569fcc2c4f7217883f96d85d207ae5090ef1e9aa67bf9",
+      "date": "2021-08-11",
+      "photo": "bfe77adab261d1329fab297c4778e56d1c61a3909ea81a3b0653d2b5b74d02eb",
+      "model": "250dda93dbc02abc46b75cf6cacff794b1f67f4bc80d11479484767f2be819c4",
+      "yaw": -2.486689,
+      "note": "The game had a pale four-level Pacific wall and a dark photograph of a traffic signal pasted over the Battery end. It omitted the real corner recess.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-701",
+        "model": "187f7421c957213452a236f4c98191218cffc0a3ba45c8d85477d13d62b6fd1b",
+        "note": "Replaced both walls with three teal levels, a red recessed entrance at 701, metal balconies and green awnings beside the uncovered frame.",
+        "registration": {
+          "source": "b8a87673d687b5d2ad7569fcc2c4f7217883f96d85d207ae5090ef1e9aa67bf9",
+          "x": 817.14,
+          "z": -495.55,
+          "yaw": -2.486689,
+          "recordedX": 813.62,
+          "recordedZ": -498.21
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "187f7421c957213452a236f4c98191218cffc0a3ba45c8d85477d13d62b6fd1b",
+          "use": "Office in the city land use record DAGid_76196_20261208. The city records 6,372 square feet of office space. The Pacific photographs show shops below in 2021. Current tenants are unverified. Camera moved 3.52 m east and 2.66 m south. The 4 sightlines including an opposite corner fit within 0.29 m.",
+          "roof": "The 2023 USGS returns place the main deck near 16.33 m and the parapet near 17 m. The west and east roof enclosures rise to 19.65 and 18.89 m.",
+          "windows": "Two rows of narrow windows with dark lintels cross Pacific. Two small iron platforms face Battery.",
+          "doors": "A red post stands in front of the double door numbered 701. Pacific has a separate narrow entrance, dark shop glazing and two papered bays in the 2021 view.",
+          "access": "Reached 13 points including both sides of the corner recess and its red post. Walked 49.44 m along Battery and 33.18 m on Pacific both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0021683",
+      "segment": "10119000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "7e4b12ecfdebb5dcc7eeb77a27e9b93c4888be790d5c74d20b990eff34d3c375",
+      "date": "2025-08-20",
+      "photo": "08119bace4b356c7a390bbe97f30fe4b932f845a7c0b152c674877c7c649f96a",
+      "model": "2aa461d9fb4bb9e55df3849aad2ce07f8e93ecc1b93a31b342a49c6a2d0a4acf",
+      "yaw": -2.969045,
+      "note": "The game had a pale four-level Pacific wall and a dark photograph of a traffic signal pasted over the Battery end. It omitted the real corner recess.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-701-red",
+        "model": "23992cec934d46fcf8500aee4dffb26972c98ddc0b7d9d4bfebb671e01ae8e7c",
+        "note": "The setback red door at 701 and the two iron platforms remain visible. The traffic signal in the previous wall image is gone."
+      },
+      "view": "Street view from Battery at the red door in 2025"
+    },
+    {
+      "id": "0021683",
+      "segment": "10119000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "581b4174319c67a60571dcfc706d922d15e3d83011799a428eaa966893e2d5c2",
+      "date": "2022-06-08",
+      "photo": "068c40a58561f1070afaafe411816186458a4f8ca1346621c7801ed28bf45f58",
+      "model": "7376748e00e919a62711003977dfe4a9dad064868a76431e756e99d3a2b6cad4",
+      "yaw": 3.039742,
+      "note": "The game had a pale four-level Pacific wall and a dark photograph of a traffic signal pasted over the Battery end. It omitted the real corner recess.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-701-balcony",
+        "model": "e8c3450b8ffb91c6bacb9ee7a0d93cc1b53302a7bbec8746411e28a79eb64f67",
+        "note": "The round red post stands clear of both approaches below the projecting corner."
+      },
+      "view": "Street view from Battery by the shared post"
+    },
+    {
+      "id": "0007236",
+      "segment": "2762000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "321b5c9cc169142ebb06c33fb57eef5843b9b5b59f58f2784f94d475cdf88634",
+      "date": "2025-08-20",
+      "photo": "3793b0a2c3fb5746e507ded54bae45ac4674dc523ab391467174312e0926dd5f",
+      "model": "bdd99ef1519a8e9107a107182875e7f9cd0c9e07662be2313876ae19a0c4caf6",
+      "yaw": -0.587019,
+      "note": "The pale building had an extra story, a centered entrance and an unbroken horizontal window strip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-transoms",
+        "model": "c5d7659cff599c770a74712a2c8f0f1d95f48911b6fd558aae3675d02d4a153a",
+        "note": "Rebuilt two levels of red brick with three divided window banks, a glazed entrance at the left and a narrow recess on the right.",
+        "registration": {
+          "source": "321b5c9cc169142ebb06c33fb57eef5843b9b5b59f58f2784f94d475cdf88634",
+          "x": 819.83,
+          "z": -536.02,
+          "yaw": -0.587019,
+          "recordedX": 822.07,
+          "recordedZ": -536.42
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "c5d7659cff599c770a74712a2c8f0f1d95f48911b6fd558aae3675d02d4a153a",
+          "use": "Office in the city land use record DAGid_76205_20261208. The parcel lists 9,138 square feet of office space and no homes. The ground floor has display glazing and changed signs between 2022 and 2025. Camera moved 2.24 m west and 0.40 m south. The 4 sightlines including an opposite corner fit within 0.30 m.",
+          "roof": "The 2023 USGS returns place the flat roof at 14.53 m and the street parapet near 15.52 m. The taller infill to the south remains missing.",
+          "windows": "Three groups of dark divided upper lights line up above transoms and tall street panes.",
+          "doors": "The recessed left door has glazing on both sides. A second dark reveal beside the right display has no clearly visible door hardware.",
+          "access": "Reached four positions including the two reveals and walked 46.78 m in both directions. The taller neighbor is missing and the gap beside the right wall is unverified."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0007236",
+      "segment": "2762000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "ebd6842e7f2d66d410a4d6de065071831441c3ab05aa462595411614ad26136e",
+      "date": "2022-06-08",
+      "photo": "f6dd22dd2774ac1ef22a96b3b93e97ddc8e4cf1d4614cca0a461ba3b3448eea3",
+      "model": "12a5c16c8133a5ca1b2ea4c5e3957f51b37e8d286c38b030ba6e690bb3028a35",
+      "yaw": -0.17217,
+      "note": "The pale building had an extra story, a centered entrance and an unbroken horizontal window strip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-transoms-brick",
+        "model": "e44a07e598b916eeb32ccf3a0cde64c8a57c8dafad836b1df21e2c6a396c216f",
+        "note": "Three banks of dark divided windows sit above the storefront. The van obscures the lower openings here, which the 2025 view resolves."
+      },
+      "view": "Street view from Battery opposite the three transoms"
+    },
+    {
+      "id": "0041060",
+      "segment": "10118000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "7fa7b0f4c67cda577a0c86a6f580e616dca7be7f6afa827847545c5c145078f9",
+      "date": "2025-08-20",
+      "photo": "8522b151bf35fe9f7e532203366f71f8fd1c7b44d2ddcf7062d756850b6d1740",
+      "model": "15af0df78965f349e166d0e5039bd533a71837ccd7b59a17a8b38ddd0d54afdf",
+      "yaw": 0.076744,
+      "note": "A generic gray block had large square windows, a blank Battery wall at grade, and no sign or corner entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "old-ship-saloon",
+        "model": "6a24a4130f4786023a0304d55927535c03cf7d5863afd6497d9cf114b5d5e20c",
+        "note": "Rebuilt the red brick saloon with paired north doors, dark cornice, narrow sash windows and the long Old Ship sign.",
+        "registration": {
+          "source": "7fa7b0f4c67cda577a0c86a6f580e616dca7be7f6afa827847545c5c145078f9",
+          "x": 819.35,
+          "z": -518.84,
+          "yaw": 0.076744,
+          "recordedX": 821.4,
+          "recordedZ": -519.65
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "6a24a4130f4786023a0304d55927535c03cf7d5863afd6497d9cf114b5d5e20c",
+          "use": "Residential in the city land use record DAGid_76204_20261208. The city lists two dwellings. The photos resolve the saloon below them and the separate door marked 712. Camera moved 2.05 m west and 0.81 m south. The 4 sightlines including an opposite corner fit within 0.38 m.",
+          "roof": "The 2023 USGS returns put the roof near 15.33 m and the parapet near 16.33 m.",
+          "windows": "The ground floor has unevenly spaced shop panes below two rows of narrow dark sash windows. A tree obscures the exact pane divisions at the corner.",
+          "doors": "Two narrow doors face Battery at the north end. The corner entrance sits below a small sign facing Pacific.",
+          "access": "Reached all nine positions including the north doors and the Pacific entrance. Walked 46.78 m along Battery and 15.21 m on Pacific in each direction."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0041060",
+      "segment": "10118000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "15a3e864b9d30fed32912038f95f8147cc4c599bd153be627e53737706d62283",
+      "date": "2025-08-20",
+      "photo": "3493cb27cea4860efc31f8778295187945896e02606887fbbab2fd50c6a48c49",
+      "model": "79edf5a30a9e9dfd70807ed10a18564cfa09a780876acb6b589129e4f9612d4b",
+      "yaw": 0.540039,
+      "note": "A generic gray block had large square windows, a blank Battery wall at grade, and no sign or corner entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "old-ship-saloon-blade",
+        "model": "377303f52ba8db4ba5c8362c7deb2c5c3da498a60cd00b4e5f23c311d30df271",
+        "note": "The number 712 is visible on the left door and the pale sign border ends beyond the windows. The taller adjoining building still needs a model."
+      },
+      "view": "Street view from Battery by the paired north doors"
+    },
+    {
+      "id": "0041060",
+      "segment": "10118000",
+      "baseline": "e9f3028a4b7e62d6003ae441e0c2009d4ac5b646",
+      "source": "b8a87673d687b5d2ad7569fcc2c4f7217883f96d85d207ae5090ef1e9aa67bf9",
+      "date": "2021-08-11",
+      "photo": "d3af8f8367c5c26dc7a9143bf16c339351e42186c4a9db3e5006c443e698b990",
+      "model": "c81ae922777a05e57e27d7d76fd23598c8ddbba24eb8da20b16df0c020857453",
+      "yaw": -0.69542,
+      "note": "A generic gray block had large square windows, a blank Battery wall at grade, and no sign or corner entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "old-ship-saloon-saloonDoor",
+        "model": "f255dd75766daa608db94cab0bdce8e9dd9c0da3b9b06601aa405086b694ea95",
+        "note": "Placed the dark entrance on the short return. Trees hide some upper windows and the 2021 outdoor seating is omitted."
+      },
+      "view": "Street view from Pacific toward the saloon entrance"
     }
   ]
 }

@@ -506,9 +506,9 @@
   },
   "060750105001018": {
     "name": "East Sansome at Pacific",
-    "checked": "Three street fronts passed the five checks. Tested 24 approaches and the Sansome and Pacific sidewalks in both directions. Two more buildings passed at Broadway. Both previous return walks beside 840 Sansome now clear the passage.",
+    "checked": "Three street fronts passed the five checks. Tested 24 approaches and the Sansome and Pacific sidewalks in both directions. Two more buildings passed at Broadway. Both previous return walks beside 840 Sansome now clear the passage. Seven of eight buildings now pass. Crossed the west Battery and Pacific frontages in both directions.",
     "evidence": "https://www.mapillary.com/app/?pKey=1641313233721029",
-    "open": "Check the wall-hugging approach beside 840, any rear exit, brick paving at 755, planting, the deli from another viewpoint and the remaining east side and corners."
+    "open": "Check the wall-hugging approach beside 840, any rear exit, brick paving at 755, planting, the deli from another viewpoint and the remaining east side and corners. Rear site 0095783 is hidden from the street."
   },
   "060750252003005": {
     "name": "Ellsworth above Eugenia",
@@ -527,5 +527,11 @@
     "checked": "Four of seven passed after 31 views, 302 travel points and 19 closed-door or gate tests.",
     "evidence": "https://www.mapillary.com/app/?pKey=124267429919999",
     "open": "Check the shaded entrance and uphill garage offsets of 0003430, dark passage at 0004086, tree cover at 0006331, Octavia windows under scaffolding and remaining perimeter."
+  },
+  "060750105001017": {
+    "name": "East Battery at Pacific",
+    "checked": "Two of seven pass, including the Old Ship Saloon. Checked both frontages and the Battery and Pacific sidewalks.",
+    "open": "Check the three other street fronts and reconcile old records 0110180 and 0170246 with the newer building seen across the gap. Verify corners, current signs and planting.",
+    "evidence": "https://www.mapillary.com/app/?pKey=381553323487268"
   }
 }

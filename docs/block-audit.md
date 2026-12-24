@@ -188,6 +188,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Ellsworth above Eugenia | 1,563 | 6 | Three of five frontages passed. Tested all entries and the west sidewalk in both directions. |
 | Pacific between Laguna and Octavia | 1,567 | 4 | Four of seven passed after 31 views, 302 travel points and 19 closed-door or gate tests. |
 | Upper Ellsworth gables and bays | 1,571 | 4 | Two more homes passed on the west side. Tested the timber deck and enclosed stairs. |
+| Battery north of Pacific | 1,575 | 4 | Seven of eight buildings now pass. Crossed the west Battery and Pacific frontages in both directions. |
+
+## Battery north of Pacific
+
+At [west Battery](http://127.0.0.1:5175/blocks.html#060750105001018) and [east Battery](http://127.0.0.1:5175/blocks.html#060750105001017), 11 photographs and 2023 laser profiles support four passes. The game stopped within 2 cm of all 33 targets. Tested four sidewalk stretches in both directions. The gap beside the Old Ship Saloon still needs the newer residential building visible in the [2025 view](https://www.mapillary.com/app/?pKey=1453972512316575).
+
+701 Battery Street ([before](../public/audit/changes/battery701-before.png), [after](../public/audit/changes/battery701-after.png)) · Canopy on Battery ([before](../public/audit/changes/batterycanopy-before.png), [after](../public/audit/changes/batterycanopy-after.png)) · Old Ship Saloon ([before](../public/audit/changes/oldshipsaloon-before.png), [after](../public/audit/changes/oldshipsaloon-after.png)) · Brick offices on Battery ([before](../public/audit/changes/batterybrick-before.png), [after](../public/audit/changes/batterybrick-after.png))
 
 ## Upper Ellsworth gables and bays
 
