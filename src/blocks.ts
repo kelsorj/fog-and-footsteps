@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750110021002',
+    image: 'vannesspaired',
+    title: 'Paired bays on Van Ness',
+    note: 'The entrance stair is set into the building. The angled upper bays and the fire escape clear the ground-floor wall.',
+    id: '0007417',
+    shot: '174800938560953',
+  },
+  {
+    code: '060750110021002',
     image: 'vannessrecess',
     title: 'Van Ness recessed entry',
     note: 'A low wall below three projecting upper bays leaves the sidewalk passable. The entrance is recessed under a shallow arch.',

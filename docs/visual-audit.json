@@ -426275,6 +426275,43 @@
         "note": "The windows share a dark base beneath raised white-trimmed bays. The blue sign band is approximate. Its text and the lamp position are unresolved. Mapillary 727294990344886 by marker_geo1 on 2025-08-20."
       },
       "view": "Street view from Broadway near the Van Ness return"
+    },
+    {
+      "id": "0007417",
+      "segment": "13163201",
+      "baseline": "092501add43045fb42e32817ab890ac2fc0b7774",
+      "source": "51e3010df10969bf9720497a951b4ba60635dd9683e3fc651eb5bf4f64d38fe4",
+      "date": "2022-06-09",
+      "photo": "99aa9d63a2a83004bac8a6a168cd1604136a02572ff53eccb3fb24f7b42b07b1",
+      "model": "639c2ced87beaebeebcd54d3b7fa555520591f1467cae57bcbd07a5a8f073c16",
+      "yaw": -0.15528240409134336,
+      "angle": 4,
+      "note": "A generic wall with a small white-framed door extended into the sidewalk. The recessed main entrance, paired windows, projecting bays and central fire escape were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-apartment-bays",
+        "model": "e31768dbf2bbed71ccddbdacec931b99ae08dc1efb654b8425c31678783a9093",
+        "note": "Set the ground wall back 1.8 m to clear the sloping sidewalk, recessed the entrance stair and raised two angled window bays over the cream base. GoProMAX3M views 174800938560953, 456682053314959 and 3225370487778150 show the openings on June 9, 2022. The main camera adjustment is 2.18 m. Stair depth and ornament are approximate and the curb trees differ.",
+        "registration": {
+          "source": "51e3010df10969bf9720497a951b4ba60635dd9683e3fc651eb5bf4f64d38fe4",
+          "x": -1164.5,
+          "z": -543.02,
+          "yaw": -0.15528240409134336,
+          "photoYaw": -0.15528240409134336,
+          "zoom": 1,
+          "recordedX": -1164.01,
+          "recordedZ": -545.14
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e31768dbf2bbed71ccddbdacec931b99ae08dc1efb654b8425c31678783a9093",
+          "use": "Residential DAGid_82407_20261208. The raised common entrance, repeated pairs of sash windows and stacked fire escape agree with the residential parcel.",
+          "roof": "The flat roof behind the projecting cornice is 64.80 m, the median of 4,512 USGS 2023 returns in the front roof strip. The parapet rises at the center.",
+          "doors": "The main entrance has dark glazed double doors and sidelights above an inset stair slightly right of center. A separate dark door opens at sidewalk level at the downhill end.",
+          "windows": "Three pairs of windows and two basement lights sit in the cream base. The upper wall has angled bays at both ends and paired windows flanking the central fire escape.",
+          "access": "Walked to the raised double entry and the downhill door and returned from both. Steering kept the four 77 m walks within 0.027 m of their targets. Both short unsteered lines passed this frontage, with up to 0.222 m endpoint error southbound. One longer unsteered approach from Broadway still catches at neighboring 0013595."
+        }
+      }
     }
   ]
 }

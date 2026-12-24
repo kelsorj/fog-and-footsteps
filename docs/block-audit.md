@@ -167,6 +167,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Lyon plaque flight at Vallejo | 1,515 | 0 | Confirmed 14 rises below the plaque and tested both sides uphill and downhill. |
 | Van Ness at Vallejo toward Green | 1,515 | 0 | Walked both platforms in both directions and crossed both sides of Vallejo, north Broadway and south Green. Checked car routes and no parking on the four new approaches. |
 | Van Ness just south of Broadway | 1,516 | 1 | Removed two false obstructions below projecting bays and tested the recessed doors and east sidewalk. One of two fronts passed. |
+| Van Ness apartment below Broadway | 1,517 | 1 | Verified the apartment, both entrance approaches and the sidewalk below the upper bays. |
+
+## Van Ness apartment below Broadway
+
+On [Van Ness below Broadway](http://127.0.0.1:5175/blocks.html#060750110021002), checked apartment 0007417 from five angles. One registered view supports the five checks. Four guided walks cleared 77 m with less than 2.7 cm of endpoint error. The unsteered 17.95 m approach drifted up to 22.2 cm. One longer unsteered path at x −1157.1 still catches on 0013595. The contact is outside the repaired building.
+
+Paired bays on Van Ness ([before](../public/audit/changes/vannesspaired-before.png), [after](../public/audit/changes/vannesspaired-after.png))
 
 ## Van Ness just south of Broadway
 
