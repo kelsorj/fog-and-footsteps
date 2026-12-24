@@ -3447,5 +3447,8 @@
   "0114105": {"ref": "registered/0114105", "source": "4bc6544be2e0faabbeb6ff47596e1d2e008eccd881ebf008f27c6d127b702bb8", "x": -882.18, "z": 5421.63, "yaw": 2.718624762772773, "photoYaw": 2.718624762772773, "zoom": 1},
   "0003140": {"ref": "registered/0003140", "source": "954be0408a76e2e5a7b24023542e7fdfd19ad448aa756d33a1d2464613e3c507", "x": 96.64, "z": -13.89, "yaw": -1.610540159252811, "lowRise": true, "zoom": 2.1},
   "0008933": {"ref": "registered/0008933", "source": "d5255aa05bce7af49c036995534004bd13867f9353918ee4097f0fca1d53dc56", "x": 153.79, "z": -25.68, "yaw": 3.1199459475233438, "lowRise": true},
-  "0075829": {"ref": "registered/0075829", "source": "4d658beb0abf8c6ca3ed89e9a5453be3cd80f4f5bb2d903b33d9a9d05b48306b", "x": 154.02, "z": -47.43, "yaw": 3.0418212947876895}
+  "0075829": {"ref": "registered/0075829", "source": "4d658beb0abf8c6ca3ed89e9a5453be3cd80f4f5bb2d903b33d9a9d05b48306b", "x": 154.02, "z": -47.43, "yaw": 3.0418212947876895},
+  "0141893": {"ref": "registered/0141893", "source": "728fd5047a4f2fd2af0784ce796c38097b480aca8553f7bbd57d52b90fae21ca", "x": -930.08, "z": 5606.37, "yaw": 0.125649402856214, "photoYaw": 0.125649402856214, "zoom": 1.08},
+  "0115358": {"ref": "registered/0115358", "source": "cdbc5797edea511223c7da851d42da0f76dc879b5c5b28d95e32b1af612cc3b3", "x": -932.29, "z": 5610.24, "yaw": 0.44871649211403486, "photoYaw": 0.44871649211403486, "zoom": 1.08},
+  "0095886": {"ref": "registered/0095886", "source": "bab0d2db9891897f64325f557f5a835f762c8b9e2b59d35f346288c794e7bd21", "x": -932.89, "z": 5618.8, "yaw": 0.45595239906914065, "photoYaw": 0.45595239906914065, "zoom": 1.06}
 }

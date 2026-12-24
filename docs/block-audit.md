@@ -94,6 +94,13 @@ For each linked node, record the result of the visual corner and crossing review
 | West Bradford north of Mayflower | 1,286 | 1 | Walked both ways on the 15 m and 36 m sidewalk sections, tested six entries and six garages, and reversed from all twelve stops. |
 | Pratt Place and upper Stockton | 1,286 | 0 | Checked the blind end, Sacramento gate and two buildings above the tunnel. Reached all 50 walking targets within 0.04 m with steering. |
 | Bradford at the Mayflower stairs | 1,286 | 0 | Checked four street angles and walked a 38.5 m stair route and both Bradford sidewalks in both directions. |
+| East Bradford below Powhattan | 1,289 | 3 | Checked street photos and 2023 laser measurements for three houses. Walked 22.87 m or more each way with steering, approached all six doors and garages, and reversed at least 7.73 m from each. |
+
+## East Bradford below Powhattan
+
+On [east Bradford below Powhattan](http://127.0.0.1:5175/blocks.html#060750251003001), all three houses passed the five checks. The blue porch and steep gable replace a false tower, the olive house has a [side entry](https://www.mapillary.com/app/?pKey=3724080921153134) and a second [street angle](https://www.mapillary.com/app/?pKey=663024745919129) shows the ochre door through the iron arch. Two drive aprons initially extended into the lane. The second render confirms both stop on the sidewalk. The gate on the blue house stays open to let the player through.
+
+Picket porch ([before](../public/audit/changes/powpickethome-before.png), [after](../public/audit/changes/powpickethome-after.png)) · Olive return ([before](../public/audit/changes/powolivehome-before.png), [after](../public/audit/changes/powolivehome-after.png)) · Arched ironwork ([before](../public/audit/changes/powironhome-before.png), [after](../public/audit/changes/powironhome-after.png))
 
 ## Bradford at the Mayflower stairs
 

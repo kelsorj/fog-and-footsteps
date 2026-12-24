@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251003001',
+    image: 'powpickethome',
+    title: 'Picket porch',
+    note: 'A steep pale blue gable replaces the false tower. The gate stands open for the climb to the porch.',
+    id: '0141893',
+    shot: '3724080921153134',
+  },
+  {
+    code: '060750251003001',
+    image: 'powolivehome',
+    title: 'Olive return',
+    note: 'The white side door faces the recessed garage. The short awnings and glass blocks sit beside a cypress.',
+    id: '0115358',
+    shot: '1124889178482737',
+  },
+  {
+    code: '060750251003001',
+    image: 'powironhome',
+    title: 'Arched ironwork',
+    note: 'A blue bay projects over the dark garage. The ochre door with oval glass sits behind a curved grille.',
+    id: '0095886',
+    shot: '617840550557897',
+  },
+  {
     code: '060750251002009',
     image: 'mayflowerlane',
     title: 'Clear travel lane',

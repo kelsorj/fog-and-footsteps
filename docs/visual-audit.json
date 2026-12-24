@@ -403593,7 +403593,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bernal-powhattan",
-        "model": "230c2ec8ec8a430913792b9b07559e98465968371292fa35e3117fce6afe4f1b",
+        "model": "9b0d4fa62d55d9924c17c3205f32eae3d9929661624ce48c4425e64336f4ea3b",
         "note": "The view from the junction shows the exposed gray side. A closer October 2016 view resolves a blue entrance to the left of the garages under the flowering vine.",
         "registration": {
           "source": "d85f342d86149d53c059cacb7256fe0969fd31f453fcdd32e8e9cb28d4a019c7",
@@ -403605,7 +403605,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "230c2ec8ec8a430913792b9b07559e98465968371292fa35e3117fce6afe4f1b",
+          "render": "9b0d4fa62d55d9924c17c3205f32eae3d9929661624ce48c4425e64336f4ea3b",
           "use": "Residential DAGid_27042_20261208. The Bradford end home has its door and two private garages facing Powhattan Avenue.",
           "roof": "Three visible levels with a dark red projecting roof edge that rises slightly above the neighboring fascia. The modeled roof is at 63.23 m on the local elevation grid.",
           "doors": "Dark blue door to the left of two blue garages with high lights. A vine frames the openings.",
@@ -408947,6 +408947,117 @@
         }
       },
       "angle": 4
+    },
+    {
+      "id": "0141893",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "9443c3e7b46ef9160066f614e7dbc3ec30ba2a76",
+      "source": "728fd5047a4f2fd2af0784ce796c38097b480aca8553f7bbd57d52b90fae21ca",
+      "date": "2023-10-10",
+      "photo": "580c1865d6ef6afad649966a18c19c17664cfd0f63c422a1cc8421c73d17ea3a",
+      "model": "64256373d802e3057ea3312a174a8be437d800df38e87e01cbdc9fd9b8dc8e0d",
+      "yaw": 0.125649402856214,
+      "note": "The model turned a stair footprint into a tall central tower with two doors at street level and omitted the right garage and steep gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-picket-porch",
+        "model": "69b40446874cec881dbd6e301829fa352958b20ff8e69163a331525e784fa4ce",
+        "note": "Restored the pale blue gable, right bay, porch and painted stairs. The two gate leaves stand open for access. They are closed in the photo. Additional views by marker_geo on Mapillary (1124889178482737 and 333699882673642) confirm the porch depth and door location above the stairs.",
+        "registration": {
+          "source": "728fd5047a4f2fd2af0784ce796c38097b480aca8553f7bbd57d52b90fae21ca",
+          "x": -930.08,
+          "z": 5606.37,
+          "yaw": 0.125649402856214,
+          "photoYaw": 0.125649402856214,
+          "zoom": 1.08,
+          "recordedX": -929.53,
+          "recordedZ": 5604.58
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "69b40446874cec881dbd6e301829fa352958b20ff8e69163a331525e784fa4ce",
+          "use": "Residential DAGid_27564_20261208. House on the east side of Bradford with a fenced front garden, private garage and raised porch below Powhattan.",
+          "roof": "The steep gable reaches 49.28 m at the ridge from 213 USGS 2023 points. The modeled eave at 46.03 m falls between the two measured sides at 45.85 and 46.21 m.",
+          "doors": "A single dark blue door faces the central stair. The blue-gray garage on the right has two columns of panels with a dark upper light band.",
+          "windows": "A pair of white-trimmed attic sashes sits above the porch. The left pair is behind the low rail and the right windows wrap the angled bay.",
+          "access": "Climbed between the rails through the opening in the pickets, returned downhill from the porch and crossed the garage apron. Walked both ways along the 23 m sidewalk section. Reached the porch door at (-915.06, 5608.97) and the garage at (-916.64, 5611.09). Reversed at least 7.738 m from each stop."
+        }
+      }
+    },
+    {
+      "id": "0115358",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "9443c3e7b46ef9160066f614e7dbc3ec30ba2a76",
+      "source": "cdbc5797edea511223c7da851d42da0f76dc879b5c5b28d95e32b1af612cc3b3",
+      "date": "2023-10-10",
+      "photo": "b0096ba75d6393de0d7b6d1fc495cf8b1a57b8c50d7e80858b8b18fbc4ff1205",
+      "model": "426974a7cefbe1b247a81d4e7b7195e83fb69ae2ea3e487cd94031dd55995dff",
+      "yaw": 0.44871649211403486,
+      "note": "Three dark upper windows and a street-facing left door replaced the olive front. Neither the glass-block panel nor the garage recess and side entrance were present.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-olive-return",
+        "model": "2a0be44aaca772b251068e1b12e3918c1a863e2a6b8614bc29a4a318107536eb",
+        "note": "Rebuilt the olive frontage and inset the driveway under the upper floor. Mapillary view 3724080921153134 by marker_geo shows the white door facing into the recess. View 1503538860446358 shows the short dark awnings. The cypress and glass blocks are simplified. Trimmed the apron to end on the sidewalk after the first comparison showed it extending into the road.",
+        "registration": {
+          "source": "cdbc5797edea511223c7da851d42da0f76dc879b5c5b28d95e32b1af612cc3b3",
+          "x": -932.29,
+          "z": 5610.24,
+          "yaw": 0.44871649211403486,
+          "photoYaw": 0.44871649211403486,
+          "zoom": 1.08,
+          "recordedX": -930.35,
+          "recordedZ": 5608.45
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2a0be44aaca772b251068e1b12e3918c1a863e2a6b8614bc29a4a318107536eb",
+          "use": "Residential DAGid_27563_20261208. Two-level olive house below Powhattan with a garage at the uphill end and a planted strip below the glass-block window.",
+          "roof": "The upper wall has a straight cap above the short window awnings. The main roof is 45.22 m from the median of 1,088 USGS 2023 points.",
+          "doors": "The paneled garage has three columns and four rows. A narrow white entrance is set at a right angle to it in the right-hand wall of the recess.",
+          "windows": "A broad white-trimmed three-part opening sits above the garage and a narrower pair above the gridded glass-block panel. Both have dark awnings.",
+          "access": "Turned right inside the garage recess to face the side door and walked back out. Crossed the garage apron and walked the 23 m sidewalk section in both directions. Reached the side door at (-919.40, 5616.28) and the garage at (-918.70, 5614.26). Reversed at least 9.297 m from each stop."
+        }
+      }
+    },
+    {
+      "id": "0095886",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "9443c3e7b46ef9160066f614e7dbc3ec30ba2a76",
+      "source": "bab0d2db9891897f64325f557f5a835f762c8b9e2b59d35f346288c794e7bd21",
+      "date": "2023-10-10",
+      "photo": "cc48d7439fd6f0a2a58d5c71fdf26e9e0e61f15c16b1d7dba541530fb925f286",
+      "model": "ba19188ded72394896ca9a801e99ffc83555741b85713f072e733fb877f28190",
+      "yaw": 0.45595239906914065,
+      "note": "The previous flat roof and tall square projection omitted the red tiles and canted bay. The black door on the left occupied the garage opening. The arched entrance and steps were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-arched-ironwork",
+        "model": "e313a80bc12cf03562dfeb57949923c216289d8fb2edb0f3fcd4a84891d6fa32",
+        "note": "Restored the blue stucco, projecting bay above the garage and tiled roof edge. Mapillary views 663024745919129 and 631833138872478 by marker_geo show the ochre door through the arched grille. Recessed the steps and planters for clearance beside the curb tree and shortened the apron to end on the sidewalk. The metalwork and flowering vine are simplified.",
+        "registration": {
+          "source": "bab0d2db9891897f64325f557f5a835f762c8b9e2b59d35f346288c794e7bd21",
+          "x": -932.89,
+          "z": 5618.8,
+          "yaw": 0.45595239906914065,
+          "photoYaw": 0.45595239906914065,
+          "zoom": 1.06,
+          "recordedX": -932.26,
+          "recordedZ": 5616.57
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e313a80bc12cf03562dfeb57949923c216289d8fb2edb0f3fcd4a84891d6fa32",
+          "use": "Residential DAGid_27562_20261208. Two-level house with a private single garage and separate raised entry on sloping Bradford Street.",
+          "roof": "The nearly flat roof reaches 42.83 m from the median of 185 USGS 2023 points. Short courses of terracotta tiles cap the front and shade the bay.",
+          "doors": "A dark garage sits below the left bay. Red steps lead to an iron gate with an arched fan above it. The ochre entrance door and dark oval are visible through the grille.",
+          "windows": "The blue angled bay carries white gridded windows on three faces. The smaller two-pane opening to its right has a plain white surround.",
+          "access": "Climbed the red steps to the gate and reversed between the planters. Crossed the garage apron and passed the tree in both directions on the 23 m sidewalk section. Reached the arched gate at (-921.30, 5624.92) and the garage at (-922.11, 5621.54). Reversed at least 8.140 m from each stop."
+        }
+      }
     }
   ]
 }
