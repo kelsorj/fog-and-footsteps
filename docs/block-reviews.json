@@ -359,5 +359,23 @@
     "checked": "Compared all 17 fronts in 40 views, with 11 passes. Walked and ran the block in both directions, including the passage behind the shelter.",
     "evidence": "https://www.mapillary.com/app/?pKey=660120565611658",
     "open": "Recheck the Hyde side of 0046949, the dark upper stairs of 0126078 and 0021504, the hidden windows of 0097166, the carport threshold of 0023656, the turret and return on 0071748, the fire alarm, side streets and crossings."
+  },
+  "060750611012007": {
+    "name": "Jackson at Hotaling",
+    "checked": "Of eight fronts in three blocks, seven passed. Tested 30 stops and 20 walks. At 463 Jackson the storefront and side return passed.",
+    "evidence": "https://www.mapillary.com/app/?pKey=684572683183771",
+    "open": "Check the entire Hotaling passage, planters, trees, street signs, upper side walls and remaining block perimeter."
+  },
+  "060750611012009": {
+    "name": "Jackson between Balance and Sansome",
+    "checked": "All three Jackson fronts passed. Checked the street, staircase, side routes and returns.",
+    "open": "Check rear elevations, full perimeter, tree coverage and the crossing at Sansome.",
+    "evidence": "https://www.mapillary.com/app/?pKey=924770219521307"
+  },
+  "060750611012010": {
+    "name": "Jackson south, east of Hotaling",
+    "checked": "Four fronts compared, three passed. Tested the approaches and the south sidewalk in both directions.",
+    "open": "Check outer thresholds of the two wings of 0004798, Hotaling, Sansome and remaining frontage.",
+    "evidence": "https://www.mapillary.com/app/?pKey=585566860039825"
   }
 }

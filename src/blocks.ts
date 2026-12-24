@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750611012007',
+    image: 'hotalinglamps',
+    title: 'Hotaling lamps',
+    note: 'The brick borders turn in from Jackson between measured storefronts. The two globe lamps follow the laser survey. Planter positions are estimates.',
+    id: '0015666',
+    shot: '684572683183771',
+  },
+  {
+    code: '060750611012010',
+    image: 'jacksonapothecary',
+    title: 'Aesop facade',
+    note: 'A tall display, white pilasters and two recessed openings replace a flat residential wall.',
+    id: '0014840',
+    shot: '585566860039825',
+  },
+  {
+    code: '060750611012010',
+    image: 'jackson435',
+    title: '435 Jackson',
+    note: 'The storefront and upper windows now follow the measured facade.',
+    id: '0004045',
+    shot: '442885011343552',
+  },
+  {
+    code: '060750611012009',
+    image: 'sansomearches',
+    title: 'Sansome arches',
+    note: 'Three ground-floor arches include the recessed entrance on the left above a short flight.',
+    id: '0038644',
+    shot: '924770219521307',
+  },
+  {
+    code: '060750611012009',
+    image: 'jacksonblackbalcony',
+    title: 'Black balcony',
+    note: 'The upper glazing and shallow balcony sit over a deep dark storefront.',
+    id: '0112751',
+    shot: '5317335318389240',
+  },
+  {
     code: '060750110022002',
     image: 'hydecorner',
     title: 'Hyde grocery',

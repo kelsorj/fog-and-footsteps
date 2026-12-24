@@ -147,6 +147,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Stockton at Jackson | 1,457 | 0 | Checked both sides of Stockton, ten approaches, the crossing and traffic geometry. |
 | South Ripley west of Peralta | 1,459 | 2 | Compared eight additional Ripley houses. Two passed the five checks. Tested 18 approaches and the full south walk both ways. |
 | North Pacific from Hyde to Leavenworth | 1,470 | 11 | Compared all 17 fronts in 40 views, with 11 passes. Walked and ran the block in both directions, including the passage behind the shelter. |
+| Jackson from Hotaling to Sansome | 1,477 | 7 | Of eight fronts in three blocks, seven passed. Tested 30 stops and 20 walks. At 463 Jackson the storefront and side return passed. |
+
+## Jackson from Hotaling to Sansome
+
+Between [Hotaling](http://127.0.0.1:5175/blocks.html#060750611012007), [Balance](http://127.0.0.1:5175/blocks.html#060750611012010) and [Sansome](http://127.0.0.1:5175/blocks.html#060750611012009), compared eight buildings in 12 views. Seven passed. Tested all 30 approaches and 20 directional walks, including three paths each on Balance and Hotaling. Added two lamps at the surveyed globe locations and two planters whose positions are approximate.
+
+Hotaling lamps ([before](../public/audit/changes/hotalinglamps-before.png), [after](../public/audit/changes/hotalinglamps-after.png)) · Aesop facade ([before](../public/audit/changes/jacksonapothecary-before.png), [after](../public/audit/changes/jacksonapothecary-after.png)) · 435 Jackson ([before](../public/audit/changes/jackson435-before.png), [after](../public/audit/changes/jackson435-after.png)) · Sansome arches ([before](../public/audit/changes/sansomearches-before.png), [after](../public/audit/changes/sansomearches-after.png)) · Black balcony ([before](../public/audit/changes/jacksonblackbalcony-before.png), [after](../public/audit/changes/jacksonblackbalcony-after.png))
 
 ## North Pacific from Hyde to Leavenworth
 
