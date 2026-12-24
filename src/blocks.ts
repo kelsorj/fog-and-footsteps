@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750252003010',
+    image: 'nevadalines',
+    title: 'Nevada south crossing',
+    note: 'The paired white bars follow the slope between the two lowered landings. The uphill connection stays a stair.',
+    walk: './#walk--1058_5516',
+    shot: '718212246401179',
+  },
+  {
+    code: '060750105001019',
+    image: 'jacksonspan',
+    title: 'Jackson across Front',
+    note: 'The east arm now holds the measured width to Davis, and the stripes reach both corners.',
+    walk: './#walk-913_-402',
+    shot: '1273870077289762',
+  },
+  {
     code: '060750131014002',
     image: 'pacific1896',
     title: '1896 Pacific',

@@ -33,7 +33,9 @@ test('Waterfront carriageways stay separate through Chestnut and Lombard on both
 })
 
 test('Mapped crossings persist at tile seams and contain no zero-length spans', () => {
-  assert.equal(map.marks.length, data.marks.length)
+  // The south crossing at Powhattan and Nevada is registered at runtime.
+  assert.equal(map.marks.length, data.marks.length + 1)
+  assert.ok(map.marks.some((m) => m.join() === '-1071.69,5525.42,-1057.25,5527.98,1'))
   assert.ok(map.marks.length > 10000)
   for (const mark of map.marks) {
     const [x, z, u, v] = mark

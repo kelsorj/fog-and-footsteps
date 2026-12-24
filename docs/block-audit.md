@@ -177,6 +177,20 @@ For each linked node, record the result of the visual corner and crossing review
 | Southwest arcade at Jackson and Front | 1,538 | 2 | Two of four records passed. Matched 13 arches, the recessed entrances at 205 and 209 and the upper terrace. Tested the public walk and drive edge. |
 | Harris’s on Van Ness | 1,538 | 0 | Retested the restaurant doors, wall stops and four uphill and downhill routes. |
 | Pacific Avenue from Gough to Franklin | 1,541 | 3 | Three of six passed. Retested the Gough sidewalk and the approaches to steps, garages and shared entrances. |
+| Jackson Street at Front and Davis | 1,541 | 0 | Checked the Jackson and Front intersection on foot and against city curb lines. Junction 24697000 meets the curb tolerance. |
+| Powhattan and the Nevada steps | 1,541 | 0 | The south crossing passed ten walks. The north connection is a stair in the photographs. Both curb checks remain outside tolerance. |
+
+## Powhattan and the Nevada steps
+
+At [Nevada and Powhattan](http://127.0.0.1:5175/blocks.html#060750252003010), restored the downhill crossing, lowered the two curb landings and retained the planted stair uphill. Ten 15.62 m walks cleared the ramps with at most 13 mm sideways drift. Continuing straight instead of turning along the sidewalk ran into the east corner house.
+
+Nevada south crossing ([before](../public/audit/changes/nevadalines-before.png), [after](../public/audit/changes/nevadalines-after.png))
+
+## Jackson Street at Front and Davis
+
+At [Front and Jackson](http://127.0.0.1:5175/blocks.html#060750105001019), removed a bulge from the end of Front and restored the 12.8 m curb span east to Davis. Adjusted two crosswalk lengths. The two directions of the one-metre curb check improved from 75.5% and 70.2% to 100% and 100% at Front. Davis improved from 69.8% and 55.5% to 92.2% and 75.3%. Tested four crossings in both directions on three lines each.
+
+Jackson across Front ([before](../public/audit/changes/jacksonspan-before.png), [after](../public/audit/changes/jacksonspan-after.png))
 
 ## Pacific Avenue from Gough to Franklin
 

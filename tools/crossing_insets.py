@@ -71,6 +71,13 @@ def fit(mark, trims, model, survey):
 
 def bake(points, marks, city, ct, model, mt):
     source = json.loads(Path("public/world/street-detail.json").read_bytes())
+    # The game appends the south Nevada crossing after loading the survey.
+    # Replay only this known addition and its paint trims from nevadaCorner.ts.
+    # An extra or displaced mark anywhere else must still fail the strict zip.
+    nevada = [-1071.69, 5525.42, -1057.25, 5527.98, 1]
+    if len(marks) == len(source["marks"]) + 1 and marks[-1] == nevada:
+        source["trims"][str(len(source["marks"]))] = [2.65, 1.02]
+        source["marks"].append(nevada)
     fitted = {
         tuple(a): (b, t)
         for file in ("src/junctionCrossings.json", "src/churchCrossings.json", "src/pacificCrossings.json")

@@ -7,6 +7,8 @@ import junctions from './junctions.json' with { type: 'json' }
 import churchCrossings from './churchCrossings.json' with { type: 'json' }
 import pacificCrossings from './pacificCrossings.json' with { type: 'json' }
 import junctionCrossings from './junctionCrossings.json' with { type: 'json' }
+// @ts-expect-error Node runs the street survey and tests directly from TypeScript.
+import { nevadaCorner, nevadaCrossing } from './nevadaCorner.ts'
 import type { Point } from './geometry'
 import type { Atlas } from './traffic/service'
 import type { ApproachRoad } from './westApproach'
@@ -361,6 +363,7 @@ export class StreetDetail {
     for (const r of data.roads) put(r[2], (cell) => cell.roads.push(r))
     // Tile membership and tree clearance still use the full pedestrian route.
     // All tiles sharing a corner must paint the same inset along each axis.
+    data = nevadaCrossing(data)
     for (const [index, original] of data.marks.entries()) {
       const fit = crossingFits.get(original.join())
       const m = fit ? fit[1] : original
@@ -488,6 +491,19 @@ export class StreetDetail {
   }
   tile(key: string, original: Street[]) {
     const roads = this.routes(key, original).flatMap((r) => dividedPavement(r) ?? [r])
+    // Front ends at Jackson. End the wide stroke inside the junction
+    // so its round cap cannot create a bulge through the opposite curb.
+    // The surveyed north edge steps 3.4 m between the west and east arms.
+    // Keep the original car graph and use the full east block on both tiles.
+    if (key === '3_-2' || key === '4_-2') {
+      for (const [i, [name, width, path]] of roads.entries()) {
+        if (path.length !== 2) continue
+        if (name === 'Front' && width === 14.95 && path[0][0] === 925.42 && path[1][1] === -500.4)
+          roads[i] = [name, width, [[925.76, -405.85], [925.75, -423.3], path[1]]]
+        if (name === 'Jackson' && width === 9 && path[0][0] === 1030.41 && path[1][0] === 925.42)
+          roads[i] = [name, 12.8, [path[0], [1016, -403.28], [926.1, -403.16]]]
+      }
+    }
     // Bradford and Esmeralda share a broad paved mouth with Peralta.
     // Follow DataSF curbs on either side of the overlap. Keep the original
     // traffic nodes and continue each survey stroke beyond the local fit.
@@ -514,6 +530,7 @@ export class StreetDetail {
         }
       }
     }
+    if (key === '-5_21' || key === '-5_22') nevadaCorner(roads)
     // The city curb lines continue straight through the Lyon steps.
     // Keep the dead ends. Short supplemental pavement strokes follow the
     // 2023 laser returns without changing the routable streets or inset.
