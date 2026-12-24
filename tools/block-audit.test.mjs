@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { readFileSync } from 'node:fs'
+import { readFileSync, statSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
 import { attachSites, auditBlocks, signedOff } from '../src/blockAudit.ts'
 import { streetCheck } from '../src/streetEvidence.ts'
@@ -114,4 +114,18 @@ test('land without footprints needs a site review, including every intersecting 
       attachSites(new Map(), { nodes: {}, land: {}, parks: { Meadow: { at: [0, 0], overlap: { x: [500, [1, 2]] } } } }),
     /Missing park block/,
   )
+})
+
+test('each tracker comparison owns its before and after files', () => {
+  const source = readFileSync('src/blocks.ts', 'utf8')
+  const images = new Set()
+  for (const [, name] of source.matchAll(/\bimage:\s*['"]([^'"]+)['"]/g)) {
+    assert.ok(!images.has(name), 'duplicate comparison ' + name)
+    images.add(name)
+    for (const side of ['before', 'after']) {
+      const path = 'public/audit/changes/' + name + '-' + side + '.png'
+      assert.ok(statSync(path).size > 0, path)
+    }
+  }
+  assert.ok(images.size > 0)
 })

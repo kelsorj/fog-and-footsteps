@@ -405394,7 +405394,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "washington-mason-arch",
-        "model": "847e9b34a34f8828767ffb7669196a5500e6c629a1db5c2962118091b214d3c0",
+        "model": "98a69cb6d9507facf868959bb72fe638ac8db396cd3703073b1783543fc56fec",
         "note": "Used an unobstructed view of the arch and a Mason side view to locate the entrance, utility doors and two fire escapes. Built the stepped roof and an open stair recess. Railings and door trim are approximate.",
         "registration": {
           "source": "43642ec2e78d4dc652e213f026ce0b990004a98086ec531d9f569d53cc7aa305",
@@ -405406,7 +405406,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "847e9b34a34f8828767ffb7669196a5500e6c629a1db5c2962118091b214d3c0",
+          "render": "98a69cb6d9507facf868959bb72fe638ac8db396cd3703073b1783543fc56fec",
           "use": "Residential DAGid_163251_20261208. Buff apartments turn the corner from Washington onto Mason, with a raised wing farther up Mason.",
           "roof": "The 2023 USGS returns separate the 71.34 m Washington roof from an uphill wing around 74.12 m and a short projection near 75.21 m.",
           "windows": "Three tiers of angled windows flank the Washington fire escape. A second escape and a higher bank of windows face Mason.",
@@ -406223,7 +406223,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-consorcia",
-        "model": "2bdc303103f9155ff12b0b423be99de21258ecd8c9814b7d81b561ca3eeb9e35",
+        "model": "8df82783f6313ee3ef9765f53499a8121854f711286ed2da0d9dbc24a22ab890",
         "note": "Checked the Washington view against Mason and enlarged the corner number and the name over the arch. Added raised bays, narrow sash windows, a cut corner with a post and canopy, shop transoms and a blue gate. The shop interiors and lettering are simplified.",
         "registration": {
           "source": "cfe6c9b3882ba53038d4be5f819b6397979f915dd965403c02d5a33406eff915",
@@ -406235,7 +406235,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "2bdc303103f9155ff12b0b423be99de21258ecd8c9814b7d81b561ca3eeb9e35",
+          "render": "8df82783f6313ee3ef9765f53499a8121854f711286ed2da0d9dbc24a22ab890",
           "use": "Residential DAGid_76719_20261208. The Consorcia has apartments over storefronts on Mason. The July 2025 corner cafe and long glazed shop frontage are visible despite the residential parcel classification.",
           "roof": "The 2023 USGS returns put the main plane near 72.59 m and a small raised section near 74.10 m.",
           "windows": "Three rows of windows turn the corner in projecting bays. Smaller single lights break up the long Washington wall between the corner and the rounded downhill bay.",
@@ -406669,7 +406669,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-1230-canopy",
-        "model": "393c9bdee03c39a6223587a511752b6a17543e6bf551b2b525a98cf3ad30f4ce",
+        "model": "cd65f40b892c8bf67e2f12df20f7cad5a054781c8c8fb0bf4b08ec4848740806",
         "note": "Compared the shaded Mason view with two later angles to check the canopy number and the opening between the plants. Added powder-blue projections, an arched brown canopy and a paneled garage. The fine ornaments are simplified.",
         "registration": {
           "source": "3fd4ed6b4282d425d6c14a53c17afc57906df73442f7bfefe873ac4d80c33132",
@@ -406681,7 +406681,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "393c9bdee03c39a6223587a511752b6a17543e6bf551b2b525a98cf3ad30f4ce",
+          "render": "cd65f40b892c8bf67e2f12df20f7cad5a054781c8c8fb0bf4b08ec4848740806",
           "use": "Residential DAGid_160872_20261208. Gray residential building at 1230 Mason.",
           "roof": "The 2023 USGS returns place the broad roof near 68.60 m and a raised rear area near 69.77 m.",
           "windows": "Two raised bays have pale blue surrounds. Narrow central sashes with small pediments sit above the canopy, with two broader lower window pairs below the bays.",
@@ -406704,7 +406704,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-column-stair",
-        "model": "272c4dc7387aa5c7bf6461ae0d3a0e14deef955da06a9774425d0fad67898b7a",
+        "model": "5110721b26444c3a2810884dcbeff1170c73549eddf8deb4d81f25bc1ef861ec",
         "note": "Cross-checked the entrance against the 2022 Mason angle. Raised the left bay over a stair, kept the right projection lower and added paired doors, columns and contrasting cornice bands. The carved trim is simplified.",
         "registration": {
           "source": "ca6a22674c9d599ea63b0f8c3b27a480309059ed989247583142cc9a58375601",
@@ -406716,7 +406716,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "272c4dc7387aa5c7bf6461ae0d3a0e14deef955da06a9774425d0fad67898b7a",
+          "render": "5110721b26444c3a2810884dcbeff1170c73549eddf8deb4d81f25bc1ef861ec",
           "use": "Residential DAGid_161017_20261208. Narrow taupe residence between the salmon shop and 1230 Mason.",
           "roof": "The 2023 USGS returns put the main roof near 67.67 m and a small rear section near 69.57 m.",
           "windows": "Two upper floors have paired angled bays. The right bay continues one level lower beside the stair.",
@@ -406739,7 +406739,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-salmon-shop",
-        "model": "1d975cf684299539d7f32fd16117f95ef2a99bc9ab2d8d8407788021c0f5a851",
+        "model": "5da720734a283e140d126c676881fcf3588ed7357336b9d9bbd25a0d8125e63e",
         "note": "Checked the dark shop openings against the 2022 image. Built the salmon bays, the solid dark fascia, two display panes and a separate metal gate below the left bay.",
         "registration": {
           "source": "d82e5f715e0e4b1751c2c045a72dfe97726b77cf941026f2a69e371055cc9f3e",
@@ -406751,7 +406751,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "1d975cf684299539d7f32fd16117f95ef2a99bc9ab2d8d8407788021c0f5a851",
+          "render": "5da720734a283e140d126c676881fcf3588ed7357336b9d9bbd25a0d8125e63e",
           "use": "Mixed retail DAGid_76720_20261208. Mixed retail frontage on Mason with a shop under two residential levels.",
           "roof": "The 2023 USGS returns put the main plane near 67.46 m above the projecting bays.",
           "windows": "Two stories of angled bays have dark window frames and contrasting bands. The lower display panes flank the shop door.",
@@ -409919,7 +409919,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "washington-turning-stair",
-        "model": "b3df245d535fd1f1740a9b43ff9e8db9cd021cd4b1f060b40d2a507d0d5b7bba",
+        "model": "3c05e58f172ce2adb1f8fb85205dbb0798f9439e580d44cc085201cba6c3ce96",
         "note": "Raised the bays and built a turning stair under the lower arch, a second arch over the porch, the garage and the uphill gate. A closer August view shows the rail behind the stepped wall. The inner stair dimensions are estimates.",
         "registration": {
           "source": "0cf19e13da34a34da900c7573abbdb49acbf7485e4b55f3c4ad180f2f984c87f",
@@ -409931,7 +409931,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "b3df245d535fd1f1740a9b43ff9e8db9cd021cd4b1f060b40d2a507d0d5b7bba",
+          "render": "3c05e58f172ce2adb1f8fb85205dbb0798f9439e580d44cc085201cba6c3ce96",
           "use": "Residential DAGid_76694_20261208. Washington Street apartments with separate ground openings.",
           "roof": "The 2023 USGS returns put the flat main roof near 87.79 m with a small rear projection to 90.28 m.",
           "windows": "Three tiers of sash windows face out from the white uphill bay. Two tiers project over the porch on the right.",
@@ -410025,7 +410025,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "washington-cream-middle",
-        "model": "30457b7aa108b17a83022e33b1c5effbee5cec5444da38de334c0f71697e2163",
+        "model": "6d9c3cb02a17c7b4c3777f09509198af4a7e33f14739c68b4fcb47509f5b7dae",
         "note": "Formed the two angled bays with a recessed center and an iron grille under the shallow arch. The small notice on the gate is omitted.",
         "registration": {
           "source": "ae9376515a791e8c01125631f67500095ab8fd8b0c8c90fdbf2a94cc76e6982a",
@@ -410037,7 +410037,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "30457b7aa108b17a83022e33b1c5effbee5cec5444da38de334c0f71697e2163",
+          "render": "6d9c3cb02a17c7b4c3777f09509198af4a7e33f14739c68b4fcb47509f5b7dae",
           "use": "Residential DAGid_76693_20261208. Washington Street apartments with separate ground openings.",
           "roof": "The 2023 USGS returns place the middle roof near 82.59 m, below its uphill neighbor.",
           "windows": "Three tiers of windows wrap each cream bay. Two divided center windows step between these tiers beneath the black roof band.",
@@ -410078,7 +410078,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "washington-cream-east",
-        "model": "2a08dc08bb07a6a02f062167f23e36a660e5d1c921b1bdb9ab79861eab28853c",
+        "model": "7909e0ec8ddfa1272d6b46a681be6145b4faac7420dd4c5cabae22e6cf4dd8ca",
         "note": "Restored the lower window, pale service panel and metal gate. The close angle confirms the notice at the top of the grille. Its lettering is omitted.",
         "registration": {
           "source": "e6975a8f4cd8c6cde8446487ca681a5d72518513e57f53cecbbfad810253ca35",
@@ -410090,7 +410090,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "2a08dc08bb07a6a02f062167f23e36a660e5d1c921b1bdb9ab79861eab28853c",
+          "render": "7909e0ec8ddfa1272d6b46a681be6145b4faac7420dd4c5cabae22e6cf4dd8ca",
           "use": "Residential DAGid_76693_20261208. Washington Street apartments with separate ground openings.",
           "roof": "The 2023 USGS returns place the lowest of the three roofs near 81.34 m.",
           "windows": "Two groups of three bay windows sit under a stepped dark band. This end unit has a separate low opening beneath the downhill bay.",
@@ -410131,7 +410131,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-diamond-sashes",
-        "model": "c1e03901e1a73d61776135e8a22741722fe0d58fe9ecd082b0d112943ff1138b",
+        "model": "2c8fee649e179ab4b0b1fd33caf4040140ca3549959fdd202d956e449cdb5aa9",
         "note": "Lifted both bays over a dark garage and a recessed stair. A second angle clears the tree enough to see the two shadowed door leaves. The inner trim is approximate.",
         "registration": {
           "source": "14b2cdd4f6b7afbdf660229294fe92bc65049f4f8b1867f580b3c8c0949400e3",
@@ -410143,7 +410143,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "c1e03901e1a73d61776135e8a22741722fe0d58fe9ecd082b0d112943ff1138b",
+          "render": "2c8fee649e179ab4b0b1fd33caf4040140ca3549959fdd202d956e449cdb5aa9",
           "use": "Residential DAGid_161465_20261208. Taylor Street apartments with separate ground openings.",
           "roof": "The 2023 USGS returns place the front roof near 91.13 m with a raised section at the rear near 92.61 m.",
           "windows": "Two tiers of angled windows have pale diamond patterns above the dark frames. A lower three-part window sits over the garage.",
@@ -410184,7 +410184,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-pale-pediments",
-        "model": "18dffa61e71fc5ec9f79429b64d9e6a241761811d209a399e23c331b5c49cbc7",
+        "model": "529cf23a5f61d44525cb283ae1e504d61dfdd67b43d755cb11e326d5f53c6b7e",
         "note": "Built the left stair and white posts, added peaked trim on the two bays and reduced the garage span. The carved profiles are simplified.",
         "registration": {
           "source": "67d0c6cef8cf075c56ba21dadca77feec23d25a3125d44c5961256f282b9c947",
@@ -410196,7 +410196,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "18dffa61e71fc5ec9f79429b64d9e6a241761811d209a399e23c331b5c49cbc7",
+          "render": "529cf23a5f61d44525cb283ae1e504d61dfdd67b43d755cb11e326d5f53c6b7e",
           "use": "Residential DAGid_159665_20261208. Taylor Street apartments with separate ground openings.",
           "roof": "The 2023 USGS returns place the broad main roof near 90.97 m. Small high returns farther back are irregular.",
           "windows": "White trim outlines two tiers of projecting charcoal bays. A smaller glazed group with divided transoms sits above the garage.",
@@ -410290,7 +410290,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-pink-porch",
-        "model": "d53c3cff89edf2bbe5d7f30711e80319305eff4850e83b8315b64d12d0d4ad1d",
+        "model": "f1b23d78a86fa92f2488a4a459616f7f593ab29c1543ef6afb7c9884ae4b78b4",
         "note": "Restored the red base, stepped left recess, timber doors and pale garage. The brackets below the bays are simplified.",
         "registration": {
           "source": "89728e62099c3961d5c36f8bc7a3878657afa0db36f69d3abe1df2cd0e27a354",
@@ -410302,7 +410302,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "d53c3cff89edf2bbe5d7f30711e80319305eff4850e83b8315b64d12d0d4ad1d",
+          "render": "f1b23d78a86fa92f2488a4a459616f7f593ab29c1543ef6afb7c9884ae4b78b4",
           "use": "Residential DAGid_76696_20261208. Taylor Street apartments with separate ground openings.",
           "roof": "The 2023 USGS returns place the main plane near 90.23 m beneath the small raised trim along the front.",
           "windows": "The blush facade has white divided transoms, close-set brackets and three barred windows above the garage.",
@@ -410566,7 +410566,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-blue-parapets",
-        "model": "f82983265af2dd34150ef50f4304cb171fede22a719c0f1c626f1a5abff27079",
+        "model": "479f8598401808c2940f3cc28674f767552ca09e3463cd4ed1848c3f85e4c363",
         "note": "Raised the two bays above three ground openings and traced the two scalloped parapets above the flat roof. The moldings are simplified.",
         "registration": {
           "source": "6b66d2edf85dc9d5e168506c949a76084131a63f0fb56df35ba4ea5d5f3c0b13",
@@ -410578,7 +410578,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "f82983265af2dd34150ef50f4304cb171fede22a719c0f1c626f1a5abff27079",
+          "render": "479f8598401808c2940f3cc28674f767552ca09e3463cd4ed1848c3f85e4c363",
           "use": "Residential in parcel DAGid_76691_20261208. The index follows Marcy Place at the rear. The Mason face has two arched doors and a garage.",
           "roof": "The 2023 USGS returns put the main roof near 66.85 m. The twin parapets reach about 68.16 m and the bays start near 60.12 m.",
           "windows": "Two tiers of divided sash windows wrap the pale blue bays. Loop ornaments sit in the band under each higher window.",
@@ -410672,7 +410672,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-tan-recesses",
-        "model": "06e8d06ad3707f18c61e63a30577278cce3bb73874bcb7d0658d7306c85f09f9",
+        "model": "4c4f491cce9240e18a3f69ca4e5400cfb80e14097003f204741f775900201c2d",
         "note": "Set two pale tan bays over the small low window, narrow inset panel and deeper gated recess. A close view confirms the dark opening between the two piers.",
         "registration": {
           "source": "13598921b24b3c8811a799546bc54b58648c1dcd9837b2209f8f8227d11362fa",
@@ -410684,7 +410684,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "06e8d06ad3707f18c61e63a30577278cce3bb73874bcb7d0658d7306c85f09f9",
+          "render": "4c4f491cce9240e18a3f69ca4e5400cfb80e14097003f204741f775900201c2d",
           "use": "Mixed retail in parcel DAGid_76689_20261208. The index follows Marcy Place at the rear. The Mason face shows residential openings. No specific shop or tenant is visible.",
           "roof": "The 2023 USGS returns place the main roof near 67.46 m. The projecting bays start about 60.48 m with a shallow overhang above.",
           "windows": "Two tiers of three-sided tan bays have dark sash windows. The lower left opening has paired panes with bars.",
@@ -410795,6 +410795,361 @@
           "recordedZ": 5620.66
         }
       }
+    },
+    {
+      "id": "0011810",
+      "segment": "13424000",
+      "baseline": "65b358bdd56120c9db347dccc63993dd706602ed",
+      "source": "46d81ea918a53787ce743e33bc72f3c7fb3e97c096d7ba1d08a39c0a10e45c1c",
+      "date": "2021-08-11",
+      "photo": "966c306082d78147a9b335aa29e6f8b1e6ee45b5f3043e80bf405083e6f835c7",
+      "model": "e4c3623dc470b27c7a519573861808064dfe44090149327096ad0aabb5f6abec",
+      "yaw": 0,
+      "note": "The corner projections ran down to the pavement and a single dark panel replaced the stepped Taylor entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-taylor-corner",
+        "model": "2eb5788bce942a19d11fa3f166be7be9e681fe7ab13bc1e3f8b98496f96e0b13",
+        "note": "Raised the four upper bays above the gray base. Added the separate Washington opening, the steps under the Taylor pediment and two fire escapes.",
+        "registration": {
+          "source": "46d81ea918a53787ce743e33bc72f3c7fb3e97c096d7ba1d08a39c0a10e45c1c",
+          "x": -296.72,
+          "z": -316.58,
+          "yaw": 0,
+          "recordedX": -296.72,
+          "recordedZ": -316.58
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2eb5788bce942a19d11fa3f166be7be9e681fe7ab13bc1e3f8b98496f96e0b13",
+          "use": "Residential in the city land use record DAGid_76695_20261208. Apartment building with separate access on Taylor and Washington.",
+          "roof": "The 2023 USGS returns put the flat roof at 91.82 m. The projecting upper rooms begin near 84.73 m.",
+          "windows": "Two upper stories have angled white bays above the gray base, with contrasting corner trim, sash windows and a lower row of smaller lights.",
+          "doors": "A pediment and short flight frame the recessed Taylor entry. The Washington side has a lower door with a narrower opening beside it.",
+          "access": "Climbed the Taylor steps to x = -282.43 and the Washington recess to z = -312.83. Checked the grille and walked 33.1 m or more in both directions on Washington."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0011810",
+      "segment": "13424000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "fd0a5a16720515b2da309847756370d5793e3643319fa938ccd0282f9631d9cc",
+      "date": "2025-07-16",
+      "photo": "324b4e6f6494b34ce0490d9782b873e2c98d24d853a4fac2c66912fa7f8ee1cb",
+      "model": "5e35a7aed2f1c26de69cbd159b4d91757a191f070ddbd12d9c179baba0c82b98",
+      "yaw": -1.3710697688358884,
+      "note": "The corner projections ran down to the pavement and a single dark panel replaced the stepped Taylor entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-taylor-corner-w1",
+        "model": "f1d710a86a71a671a14397c5728e4b29a415eb7769598ef99d59c3e11d39449e",
+        "note": "The upper corner wraps a diagonal sash and the lower wall has a short basement row under a light belt. Utility poles mask some trim."
+      },
+      "view": "Street view from Washington at the Taylor corner"
+    },
+    {
+      "id": "0011810",
+      "segment": "13424000",
+      "baseline": "65b358bdd56120c9db347dccc63993dd706602ed",
+      "source": "0cfcbc4dcdba95443925c649232112a4b24408fe39d863d6a8cb09309fb15324",
+      "date": "2025-07-16",
+      "photo": "7556376e590eb211e9400c618d2327cb5bce1cf61e74a1a9458d081c45a7d521",
+      "model": "6b15a595f3534d99b15dc4f3846a72c8c7810b521b4cdd4b3bd231a8c0bb0e63",
+      "yaw": -1.04,
+      "note": "The corner projections ran down to the pavement and a single dark panel replaced the stepped Taylor entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-taylor-corner-wentry",
+        "model": "42543ea3196d4931a4b518277bc03e0abb591545e8809866f35a900af022b3df",
+        "note": "The lower opening sits beside a narrow dark grille. A street tree obscures the door itself. Its depth and finish are estimates."
+      },
+      "view": "Street view from uphill on Washington toward the lower entrance"
+    },
+    {
+      "id": "0011810",
+      "segment": "13424000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "8e19d0448c6fb9149adf12d0f594b708805713bdc3fd75845eb489ec9e5fe0bf",
+      "date": "2025-07-16",
+      "photo": "6f75e4232e40577160de53e2b70b4e9956e370a8c7ce0bf6662225c478b39bde",
+      "model": "bfe20912e4bdd8d8b46f11d52327327937380f736903cb831982fd2e8db9bcfb",
+      "yaw": -1.4884988471032532,
+      "note": "The corner projections ran down to the pavement and a single dark panel replaced the stepped Taylor entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-taylor-corner-w3",
+        "model": "f302be0cc83b3cb83abfd471d700f2b4de675e8a4017a3d91b590273bfdbedc2",
+        "note": "The upper bay levels stop above the gray wall at the uphill side of the gate. Trees obscure the lower windows."
+      },
+      "view": "Street view from downhill on Washington beside the gated gap"
+    },
+    {
+      "id": "0013612",
+      "segment": "12445000",
+      "baseline": "65b358bdd56120c9db347dccc63993dd706602ed",
+      "source": "6e8f0dff09022631bac294ad0a6bc8894e3d487175ecfc85b1b1b24933cfcf8f",
+      "date": "2021-08-11",
+      "photo": "36582db86d956544f36b990f93e72be83b4ad2f92fbe37eaf6aaa12e8ef43f00",
+      "model": "79b3b8b7baabb8d3bd2f764f44bdc806b410de008ac9f6af1a1f830c45c77055",
+      "yaw": 0.53,
+      "note": "A plain gray wall and a flush dark doorway replaced the warm yellow front and its recessed stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-ochre-arch",
+        "model": "0736cca2233b04e3d67d929ae18d5406c295fed2893ff6f1a93abac1bbf964ca",
+        "note": "Rebuilt the recessed entry, fan of ironwork, narrow lower service panel and projecting window groups. Upper details behind the trees remain approximate.",
+        "registration": {
+          "source": "6e8f0dff09022631bac294ad0a6bc8894e3d487175ecfc85b1b1b24933cfcf8f",
+          "x": -295.34,
+          "z": -364.65,
+          "yaw": 0.53,
+          "recordedX": -295.34,
+          "recordedZ": -364.65
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0736cca2233b04e3d67d929ae18d5406c295fed2893ff6f1a93abac1bbf964ca",
+          "use": "Residential in the city land use record DAGid_76697_20261208. Residential block with a central stair and grouped sash windows.",
+          "roof": "The 2023 USGS returns place the main plane near 89.66 m with a shallow overhang toward Taylor.",
+          "windows": "The visible tan stucco has dark barred lower windows. The sill heights behind the canopy and the upper projections are approximate.",
+          "doors": "The central flight sits behind a deep rectangular opening with fan-shaped trim. A small lower door faces the courtyard building.",
+          "access": "Walked up the recessed flight to x = -281.59, reversed and checked the low side door. Walked 83.9 m or more in both directions."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0013612",
+      "segment": "12445000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "20fcf962c9bd96e14a1b229b5589401292a1d119fa15d5c522b1122858a95ce2",
+      "date": "2025-07-22",
+      "photo": "3a0c4e04c4f6e3add5184b85f4078c6edabed85fd58ebeb1e6452b8b7073dc54",
+      "model": "ce7697b683df9aaf044dcd3a4d374924f688648a1522ea280e178d153ea137d3",
+      "yaw": -0.025403906948707995,
+      "note": "A plain gray wall and a flush dark doorway replaced the warm yellow front and its recessed stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-ochre-arch-t1",
+        "model": "5d030292bf4989b0d6f2b8f01271037dc4738c9e93caba988d869057b46d57f2",
+        "note": "The tree canopy hides much of the upper wall. The doorway is centered between groups of three windows."
+      },
+      "view": "Street view from Taylor opposite the yellow entrance"
+    },
+    {
+      "id": "0013612",
+      "segment": "12445000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "ed1af1d604fc0f6698600b61f0822e7044a4f11945b76424d4cd3e04d8d37532",
+      "date": "2021-08-11",
+      "photo": "a6696f7995ce64e5ad379ed3ea66d91d878c2d02b7175e5b52b8caa4232e3ef9",
+      "model": "6e674934c95a06057ab9883fb77c28081ef7fbc0f6751919ed0d1d3995c93ba7",
+      "yaw": -0.1483278341217645,
+      "note": "A plain gray wall and a flush dark doorway replaced the warm yellow front and its recessed stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-ochre-arch-t3",
+        "model": "abf70c1141bb69bb71a24d78d7578f6af2b348c736f5fa3d3f8dd9a736fa1841",
+        "note": "The side angle shows the lower grilles and the recessed entrance under the radiating trim. A parked car obscures the steps."
+      },
+      "view": "Street view from the uphill side of Taylor"
+    },
+    {
+      "id": "0005512",
+      "segment": "12445000",
+      "baseline": "65b358bdd56120c9db347dccc63993dd706602ed",
+      "source": "73522391ab986456c449d0eb15316673214e2c8a6258088ae1aa599e31cd53b0",
+      "date": "2021-08-11",
+      "photo": "d46e5d01478fe9d0c2a21aaf7da5fe539b8a67162e648b3fa98b306925eb2515",
+      "model": "e6af56224ab4684331e7d0e643e802991eb2f645fe9e20da5da684bd3cfaffb8",
+      "yaw": -0.12,
+      "note": "Two rows of flat windows and several dark doors replaced three stories and the arched passage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-south-court",
+        "model": "16f26968f9c9ee6edd0c744c082f3715be99368fe9a1f618946f3bef0110e0e5",
+        "note": "Raised the orange apartments above the courtyard and rebuilt the two gates. The southern opening is cut into the building and the central gate crosses the gap.",
+        "registration": {
+          "source": "73522391ab986456c449d0eb15316673214e2c8a6258088ae1aa599e31cd53b0",
+          "x": -295.52,
+          "z": -368.43,
+          "yaw": -0.12,
+          "recordedX": -295.52,
+          "recordedZ": -368.43
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "16f26968f9c9ee6edd0c744c082f3715be99368fe9a1f618946f3bef0110e0e5",
+          "use": "Residential in the city land use record DAGid_76698_20261208. Southern wing of the orange courtyard apartments.",
+          "roof": "The 2023 USGS returns place the west roof near 87.59 m with a lower east wing around 82.28 m.",
+          "windows": "Three tiers of dark divided sashes turn around an angled orange bay. The lowest windows have short guards. Narrow rounded lights flank the bay.",
+          "doors": "A tall arch frames the narrow gate on the right. The separate gate at the far left has a tiled arch and two small metal plates.",
+          "access": "Reached the passage gate at x = -280.8 and the shared court gate at -283.29. Reversed at both, then walked 83.9 m or more each way."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0005512",
+      "segment": "12445000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "f30f0e05c2e088adef8a483c04c4ba47206733b755fdbbe1009948a5a5959a57",
+      "date": "2025-07-22",
+      "photo": "6e659d46c7c0606dab470d38876c52d0cc9708a54063053c1754092050c2d0b6",
+      "model": "32883baf3029e4bba42ad40cfc2cd8183d7de3108c3efd060e900eb8632fdfd9",
+      "yaw": 0.09415584499069304,
+      "note": "Two rows of flat windows and several dark doors replaced three stories and the arched passage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-south-court-t5",
+        "model": "546ba006da90a776bd811da0242f8f2fa9e49c36e9c7d27938f646299f9ce61f",
+        "note": "The wider angle shows the light base, narrow arched opening, dark gate and three tiers of windows. A tree masks some upper trim."
+      },
+      "view": "Street view from Taylor north of the courtyard"
+    },
+    {
+      "id": "0004114",
+      "segment": "7389000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "1f2953c61871c9159cfded471a8969967bb91087be9fa58165d79bfee03b6279",
+      "date": "2025-07-22",
+      "photo": "c28351ffac8e0fd6d9459f8c069d3d48127d948948d260cf1ffa43e78a302aa0",
+      "model": "caa9a53ea995972e6ae9a7603652172a759b760e72e2faeb2b99167bad76fa23",
+      "yaw": -0.3320417862655913,
+      "note": "Separate street doors faced Taylor, the Jackson garage was absent and upper stories extended across the downhill yard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-north-court",
+        "model": "d7e2d875c7f6d4dcc90962d68aaeb42131783d514e81e83b384a7df00fd3c2ed",
+        "note": "Connected the orange Taylor front to a stepped Jackson wing and added the deeply set garage and low fenced yard.",
+        "registration": {
+          "source": "1f2953c61871c9159cfded471a8969967bb91087be9fa58165d79bfee03b6279",
+          "x": -302.04,
+          "z": -382.99,
+          "yaw": -0.3320417862655913,
+          "recordedX": -302.04,
+          "recordedZ": -382.99
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d7e2d875c7f6d4dcc90962d68aaeb42131783d514e81e83b384a7df00fd3c2ed",
+          "use": "Residential in the city land use record DAGid_76698_20261208. Northern wing of the orange courtyard apartments.",
+          "roof": "The 2023 USGS returns put the west roof near 87.85 m and the middle roof near 84.78 m. A retaining wall and fence occupy the low end.",
+          "windows": "The Taylor end has an angled bay and a narrow row of round-headed lights. Metal guards and three tiers of arches sit over the garage.",
+          "doors": "The main Taylor entrance is shared with the wing across the court. Jackson has an inset garage under an arched opening.",
+          "access": "Checked the shared gate, walked 63.5 m or more both ways and reached the garage at z = -393.49. Approached the eastern retaining wall and reversed."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0004114",
+      "segment": "7389000",
+      "baseline": "65b358bdd56120c9db347dccc63993dd706602ed",
+      "source": "b1c66b4e4ad60d02a792108f980cde3f4e0febc78fb15f6645028977f7e4f7f5",
+      "date": "2021-08-10",
+      "photo": "c748e3f3b0792ec9a81e393c8512eff595dfa3239997d458ffdb5d4e36508ffa",
+      "model": "b46ddc0001960fbaecb120ffc3c1fa9605c8c52aafff7911d51802ac84e7ebb3",
+      "yaw": 2.33,
+      "note": "Separate street doors faced Taylor, the Jackson garage was absent and upper stories extended across the downhill yard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-north-court-jhigh",
+        "model": "a757240d51fa4bd237701c9eea77f634c059b8a55e4599f8692747b9c0dded49",
+        "note": "The dark garage sits under three arches with metal guards. The stepped roof above follows the grade. Depth behind the arches is estimated."
+      },
+      "view": "Street view from Jackson uphill past the inset garage"
+    },
+    {
+      "id": "0004114",
+      "segment": "7389000",
+      "baseline": "99bf34b4f395e9112e0438bd29d88bb08bd80102",
+      "source": "ac6c9999cdaac918379f5474562712bb7fec58daa3c22129e528d487c6d82ede",
+      "date": "2025-08-21",
+      "photo": "9e5942823265c91089c175ebca647041cc617e5e22215149dd360751cf4f415a",
+      "model": "79af69b8f56f6c9f5e821b9f4bf0b224db66144adf682601b7b4296fb9c1bcc7",
+      "yaw": 1.57,
+      "note": "Separate street doors faced Taylor, the Jackson garage was absent and upper stories extended across the downhill yard.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-north-court-j2",
+        "model": "ed193b590a3ce1317e9f420bbe20b38a89f5ce0cff8d713af4dad2572e2a120a",
+        "note": "The hillside retaining wall and high fence replace the downhill extension of the upper floors. The tree canopy above this yard is excluded from the roof."
+      },
+      "view": "Street view from Jackson beside the brick barn"
+    },
+    {
+      "id": "0000502",
+      "segment": "8685000",
+      "baseline": "99bf34b4f395e9112e0438bd29d88bb08bd80102",
+      "source": "62a87310d31116dfea0797a628aea5b72ba6b79f7595e9b07ce1c923c3c58648",
+      "date": "2025-07-22",
+      "photo": "69b3f4ec4fc8dacdf1bb374d395bddb05c1c37cffa0637d67a84e7aee01a536b",
+      "model": "85fbe5c4e77e420551221907911f10f622867c956bbe0ea7428feb995f1b547d",
+      "yaw": -3.02,
+      "note": "A gray apartment wall replaced the red brick cable car building. Windows and a solid wall crossed the service bay and both rail approaches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-cable-barn",
+        "model": "a7024a1ea89019451cc5a3db4cf9b3cdaaa9b74e7f4cb15eaf25b5bb593cf3a9",
+        "note": "Rebuilt the museum canopy, workshop recess, Washington and Jackson rail portals and the round chimney. The portals stop at shaded back walls. No interior was verified.",
+        "registration": {
+          "source": "62a87310d31116dfea0797a628aea5b72ba6b79f7595e9b07ce1c923c3c58648",
+          "x": -144.57,
+          "z": -357.22,
+          "yaw": -3.02,
+          "recordedX": -144.57,
+          "recordedZ": -357.22
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a7024a1ea89019451cc5a3db4cf9b3cdaaa9b74e7f4cb15eaf25b5bb593cf3a9",
+          "use": "Institutional in the city land use record DAGid_76692_20261208. Cable car barn and museum. The parcel index points to Marcy Place. Mason, Washington and Jackson photographs show the workshop, museum entry and both rail approaches.",
+          "roof": "The 2023 USGS returns place the main roof near 72.6 m. Raised sections reach about 75.53 m and 77.27 m. The circular chimney lip reaches 87.1 m.",
+          "windows": "Two levels of large gridded windows face Mason with rounded upper openings. Brick bands wrap the corner above the sloped Washington railing.",
+          "doors": "The museum has paired glazed doors under a metal awning near Washington. A large arched service opening occupies the offset Mason wing. Both cable track entrances remain open up to the recessed back walls.",
+          "access": "Walked 56.9 m or more each way on Mason and 57.0 m or more on Washington. Reached both museum doors, the service bay and the Washington entrance. Followed both cable approaches into the exterior recesses."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0000502",
+      "segment": "8685000",
+      "baseline": "99bf34b4f395e9112e0438bd29d88bb08bd80102",
+      "source": "92be2861b9b03ed7767a102e0008490837178e4be327ae1589e2d0911d47a523",
+      "date": "2025-07-22",
+      "photo": "c1cf6eb12678190df8f49e0958ac5f27785afdccaf1cff0bd5c315a7aef97399",
+      "model": "442101e88d69891ee75fb95c79b4db375baba11f006cd45136593e7fef651a73",
+      "yaw": 2.64,
+      "note": "A gray apartment wall replaced the red brick cable car building. Windows and a solid wall crossed the service bay and both rail approaches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-cable-barn-b7",
+        "model": "8ebae2737180b941c61eb3da7963beda13408547aff8e9aa8933620d402eb8df",
+        "note": "A shallow metal awning sits over the museum doors. A brick belt separates two levels of dark industrial glazing. The lettering remains omitted."
+      },
+      "view": "Street view from Mason at Washington"
+    },
+    {
+      "id": "0000502",
+      "segment": "8685000",
+      "baseline": "99bf34b4f395e9112e0438bd29d88bb08bd80102",
+      "source": "0cc1da29be0996e98556ea6efd0a5ebfcb82915e340a857c1e310864c9521319",
+      "date": "2025-08-23",
+      "photo": "8b839ef7344bf87c639a76a98decdaaa9c2bd975454c2d13592046f38fe2cc65",
+      "model": "8d16dd4fc9d80dc0e70230d3672563bd75b80beff2df9665068513490c7ac200",
+      "yaw": -1.57,
+      "note": "A gray apartment wall replaced the red brick cable car building. Windows and a solid wall crossed the service bay and both rail approaches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-cable-barn-b6",
+        "model": "7b9bb0afd430acb9cf1282e6edad36b1d31da1930d53f9c8fe253ad04f8e1581",
+        "note": "Tall rectangular gridded windows sit below the horizontal brick bands. The railing slopes toward Mason."
+      },
+      "view": "Street view from Washington near the lower railing"
     }
   ]
 }

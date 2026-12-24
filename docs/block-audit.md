@@ -110,6 +110,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Mason between Jackson and Washington | 1,312 | 3 | Three Mason buildings passed. Checked eight approaches, both sidewalk directions and the porch stair. Eleven of eighteen buildings now pass. |
 | Baker stairways at Vallejo | 1,312 | 0 | Added the two public stairs, driveway crossing and short parking area. Kept the street grades and retaining wall open. |
 | West Bradford above the cedar house | 1,312 | 0 | Walked two lines on the sidewalk in both directions and reached six entrances and garages. No new passes. |
+| Cable car barn and Taylor courtyard | 1,317 | 5 | Five more buildings passed in 15 views. Reached the corrected stairs and checked the barn and both courtyard wings. Sixteen of eighteen buildings now pass. |
+
+## Cable car barn and Taylor courtyard
+
+On the [cable car barn block](http://127.0.0.1:5175/blocks.html#060750108003005), five more buildings passed using 15 views. The barn has separate museum and service entries along Mason, a chimney and track recesses. The Jackson portal view pointed to a different footprint and was excluded from the count. The first walk caught two steep stairs at Washington and Taylor. Lengthening both runs inside the building let the player reach the landings. All 19 approaches and 10 sidewalk traversals passed with reversals. No clear public view was found for the two rear structures.
+
+Museum entrance ([before](../public/audit/changes/barnmason-before.png), [after](../public/audit/changes/barnmason-after.png)) · Barn service bay ([before](../public/audit/changes/barnservice-before.png), [after](../public/audit/changes/barnservice-after.png)) · Corner pediment ([before](../public/audit/changes/taylorturn-before.png), [after](../public/audit/changes/taylorturn-after.png)) · Fan grille ([before](../public/audit/changes/taylorfanframe-before.png), [after](../public/audit/changes/taylorfanframe-after.png)) · Courtyard arch ([before](../public/audit/changes/taylorcourt-before.png), [after](../public/audit/changes/taylorcourt-after.png)) · Jackson wing ([before](../public/audit/changes/jacksoncourt-before.png), [after](../public/audit/changes/jacksoncourt-after.png))
 
 ## West Bradford above the cedar house
 
