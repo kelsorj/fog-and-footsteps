@@ -1,3 +1,4 @@
+import { lyonGates } from './lyonGates'
 import { gradeLyon, lyonHeight, lyonSteps, paintLyon } from './lyonSteps'
 import { gradeLower, lowerHeight, lyonLower, paintLower } from './lyonLower'
 import { lyonEast, lyonEastSite, lyonEastHeight } from './lyonEast'
@@ -2477,7 +2478,7 @@ export class CityWorld {
         stairGardens(b, data.details.stairGardens, x, z)
       }
       if (key === '-13_-3') {
-        block.colliders.push(...lyonSteps(b, this.player, block.owned), ...lyonLower(b, this.player))
+        block.colliders.push(...lyonSteps(b, this.player, block.owned), ...lyonLower(b, this.player), ...lyonGates(b, this.player))
       }
       if (key === '-18_13') block.colliders.push(...towerFeet(this.player))
       if (key === '-29_20')

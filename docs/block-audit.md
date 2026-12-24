@@ -105,6 +105,11 @@ For each linked node, record the result of the visual corner and crossing review
 | Vallejo between Lyon and Baker | 1,298 | 2 | Walked 84 checks along Vallejo and around Baker. Two more homes passed. Three of six buildings now pass. |
 | Washington and Taylor homes | 1,306 | 8 | Checked eight homes in 16 matched views. Passed 28 walks including the turning stair. |
 | Bradford at Cortland | 1,308 | 2 | Walked both sidewalks in both directions and reached all six approaches. Two more homes passed. |
+| Presidio edge at Lyon | 1,308 | 0 | Checked Broadway, Vallejo and Green against laser returns and street photographs. Adjusted two street ends. All three curb comparisons remain open. |
+
+## Presidio edge at Lyon
+
+See the [street ends and measured discrepancies](lyon-steps.md#presidio-edge). The closed gate and wooded bank are walkable up to the barrier. These changes count as no additional buildings or closed intersections.
 
 ## Bradford at Cortland
 
@@ -116,7 +121,7 @@ Corner siding ([before](../public/audit/changes/bradblue-before.png), [after](..
 
 On [Washington and Taylor](http://127.0.0.1:5175/blocks.html#060750108003005), eight homes passed. Two angles per home show the turning stair, cream row, garage openings and raised porches. Each home counts once. All 28 walks passed, including four sidewalk traversals, 23 approaches and a climb and descent of the turning stair. Camera alignment is approximate in oblique views. Hidden stair depths, rail profiles and carved details are estimates.
 
-Arched porch ([before](../public/audit/changes/washingtonturn-before.png), [after](../public/audit/changes/washingtonturn-after.png)) · Cream bays ([before](../public/audit/changes/washingtonwest-before.png), [after](../public/audit/changes/washingtonwest-after.png)) · Recessed grille ([before](../public/audit/changes/washingtonmid-before.png), [after](../public/audit/changes/washingtonmid-after.png)) · End of the row ([before](../public/audit/changes/washingtoneast-before.png), [after](../public/audit/changes/washingtoneast-after.png)) · Diamond transoms ([before](../public/audit/changes/taylordiamond-before.png), [after](../public/audit/changes/taylordiamond-after.png)) · Peaked trim ([before](../public/audit/changes/taylorpeak-before.png), [after](../public/audit/changes/taylorpeak-after.png)) · Sage porch ([before](../public/audit/changes/taylorsage-before.png), [after](../public/audit/changes/taylorsage-after.png)) · Blush porch ([before](../public/audit/changes/taylorblush-before.png), [after](../public/audit/changes/taylorblush-after.png))
+Arched porch ([before](../public/audit/changes/washingtonturn-before.png), [after](../public/audit/changes/washingtonturn-after.png)) · Washington bays ([before](../public/audit/changes/washingtonwest-before.png), [after](../public/audit/changes/washingtonwest-after.png)) · Recessed grille ([before](../public/audit/changes/washingtonmid-before.png), [after](../public/audit/changes/washingtonmid-after.png)) · End of the row ([before](../public/audit/changes/washingtoneast-before.png), [after](../public/audit/changes/washingtoneast-after.png)) · Diamond transoms ([before](../public/audit/changes/taylordiamond-before.png), [after](../public/audit/changes/taylordiamond-after.png)) · Peaked trim ([before](../public/audit/changes/taylorpeak-before.png), [after](../public/audit/changes/taylorpeak-after.png)) · Sage porch ([before](../public/audit/changes/taylorsage-before.png), [after](../public/audit/changes/taylorsage-after.png)) · Blush porch ([before](../public/audit/changes/taylorblush-before.png), [after](../public/audit/changes/taylorblush-after.png))
 
 ## Vallejo between Lyon and Baker
 

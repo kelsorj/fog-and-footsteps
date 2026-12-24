@@ -151,12 +151,14 @@ export function curbMesh(
   if (corners) fitCorners(crossings, corners)
   const clearance = new Float32Array(distance.length).fill(4)
   const cut: Cut = ([a, b], [u, v], radius) => stroke(clearance, a - x, b - z, u - x, v - z, radius, 3)
-  for (const [name, w, path] of roads) {
+  for (const [name, w, path, , shape] of roads) {
     const raised = sidewalkStreet(name, w)
     for (let j = 1; j < path.length; j++) {
       const [a, b] = path[j - 1],
         [u, v] = path[j]
-      stroke(distance, a - x, b - z, u - x, v - z, w / 2, 5, bearings, corners && crossings)
+      // The apron already traces a fitted corner. Smoothing it as a
+      // second junction would enlarge the pavement beyond its outline.
+      stroke(distance, a - x, b - z, u - x, v - z, w / 2, 5, shape === 'apron' ? undefined : bearings, corners && crossings)
       if (!raised) cut(path[j - 1], path[j], w / 2 + width)
     }
   }

@@ -10,7 +10,7 @@ import type { ApproachRoad } from './westApproach'
 import type { TollPlaza } from './tollPlaza'
 import type { Summit } from './twinPeaks'
 
-export type Street = [string, number, Point[], number?]
+export type Street = [string, number, Point[], number?, 'apron'?]
 // Only replace an exact match from the original survey. Moving the middle
 // of a stroke preserves its junctions and leaves transit routes untouched.
 type Run = [number, Point[], number, [Point, Point]]
@@ -406,6 +406,24 @@ export class StreetDetail {
   }
   tile(key: string, original: Street[]) {
     const roads = this.routes(key, original).flatMap((r) => dividedPavement(r) ?? [r])
+    // The city curb lines continue straight through the Lyon steps.
+    // Keep the dead ends. Short supplemental pavement strokes follow the
+    // 2023 laser returns without changing the routable streets or inset.
+    if (key === '-13_-3') {
+      for (const [name, , path] of roads.slice()) {
+        const [x, z] = path[path.length - 1]
+        if (name === 'Vallejo' && x === -3223.28 && z === -707.11) {
+          // Flat back between the two corner radii at the turnaround.
+          roads.push([name, 7.1, [[x, z - 2.35], [x - 2.4, z - 2.35],
+            [x - 2.4, z + 2.35], [x, z + 2.35]], 1, 'apron'])
+        }
+        if (name === 'Broadway' && x === -3227.63 && z === -600.59) {
+          // The gate apron extends farther west than the through lane.
+          roads.push([name, 6.1, [[x - 1.5, z - 3.6], [x - 7.45, z - 0.8],
+            [x - 7.45, z + 1.8], [x - 3.9, z + 4.2], [x, z + 4.2]], 1, 'apron'])
+        }
+      }
+    }
     return { roads, details: this.cells.get(key) }
   }
 }

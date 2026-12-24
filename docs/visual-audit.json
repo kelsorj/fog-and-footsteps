@@ -403689,7 +403689,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-graphite",
-        "model": "0d8ed92e3deb88cc3da0d87bb25a84aea5caac15789a8b2a51fdf5b56866d264",
+        "model": "afdc4aba050faedf03e3f23f6f5d97e076605f355c4b18e93c3840bbadead58f",
         "note": "Compared from both sides of the porch and across Taylor. The charcoal facade now has a rectangular left recess, dark paneled garage and pale framed bays with relief panels above. The decorative plaster and garage hardware are simplified.",
         "registration": {
           "source": "b92afe9da0d58f747fb24eb60de25be8282bfbb5a096b67dd5f24ccbf0cafad1",
@@ -403701,7 +403701,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "0d8ed92e3deb88cc3da0d87bb25a84aea5caac15789a8b2a51fdf5b56866d264",
+          "render": "afdc4aba050faedf03e3f23f6f5d97e076605f355c4b18e93c3840bbadead58f",
           "use": "Residential DAGid_77024_20261208. Recessed pedestrian entrance and separate garage.",
           "roof": "The 2023 roof is near 96.46 m, with a high band near 96.78 m over the two bays.",
           "windows": "Three upper floors of white trimmed sashes in two projecting bays. A narrow iron escape sits in the center.",
@@ -404528,7 +404528,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-green-escape",
-        "model": "5452c8cb843fedfa3f9b7c61a8a5848686bc960ac49bfa8f85c13766e6f9d7ca",
+        "model": "e5284441bf8bc7ca5cf7543e44bfdaa31dded28b97044e474f8a00035834c26a",
         "note": "Compared the neighboring June 2022 views and the July 2025 close views of the basement and sash trim. Set the central gate behind its canopy and added green-framed bays and an open stair. The grille and service door are simplified.",
         "registration": {
           "source": "442c28f089ec358b57fc1710a6d0aafe117c9ff577c0eb6ab7e0060eccc46482",
@@ -404540,7 +404540,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "5452c8cb843fedfa3f9b7c61a8a5848686bc960ac49bfa8f85c13766e6f9d7ca",
+          "render": "e5284441bf8bc7ca5cf7543e44bfdaa31dded28b97044e474f8a00035834c26a",
           "use": "Residential DAGid_76961_20261208. Cream apartment frontage on Mason between the yellow Clay corner and the lighter house by Shephard Place.",
           "roof": "The 2023 USGS returns give a main roof near 81.0 m above three levels of projecting rooms.",
           "windows": "Two bays with dark green sash trim flank the central fire escape. Lower paired lights sit above the service entrance and foundation vent.",
@@ -409565,7 +409565,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-rust-vertical",
-        "model": "ecaed8d543702c3f3c924d79c735562a964a270e4fe4741f456955c3cf56c7c4",
+        "model": "c50964094c864551d05ad96b525603eec31351820863db15de2886a4b127111e",
         "note": "Modeled the rust-colored upper projection and separate white ground wall. The crown is clearer in Mapillary view 1051100796132775 by marker_geo. View 6756791377769892 by the same contributor shows the pale door through the grille, with the dark left-side opening also visible in 917221572464770 by bhousel. The 2016 image 134888461900432 by bhousel shows four glazed garage sections. The 2023 view shows a solid third section, which the model uses. Gate scrollwork and curtain folds are simplified.",
         "registration": {
           "source": "ffde791e32627333f85119074bf98a5963e7e60d335b32da442066f917e590e1",
@@ -409579,7 +409579,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "ecaed8d543702c3f3c924d79c735562a964a270e4fe4741f456955c3cf56c7c4",
+          "render": "c50964094c864551d05ad96b525603eec31351820863db15de2886a4b127111e",
           "use": "Residential DAGid_27542_20261208. Two-level west Bradford house directly uphill of the blue corner house at Cortland, with a double garage beside a separate entrance.",
           "roof": "The white projecting edge extends 1.33 m beyond the survey front. The flat roof is at 26.96 m from the median of 256 USGS 2023 points.",
           "doors": "A pale door and dark left-side glazing sit behind the ornamental gray grille at the uphill end. The broad garage has three dark panes across four columns and two low vent groups.",
@@ -409601,7 +409601,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "lyon-vallejo-garages",
-        "model": "cdddda80a942bc3f7286a54aaf184d08c3029cad377537355c999efa3c96ee13",
+        "model": "4ee726511ca5532a0012bb4fb70bbf893f342e8ba0f94c006ed2740552d495a7",
         "note": "Replaced the base with coursed stone, paired green arches, flanking lamps and the smaller eastern arch. The low shrubs and carving are simplified. The model slope hides a little more of the door bottoms.",
         "registration": {
           "source": "35c25d3162b84361c689c1092a86d8208e46084498b3a46f36bc2cb03d61c62e",
@@ -409613,7 +409613,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "cdddda80a942bc3f7286a54aaf184d08c3029cad377537355c999efa3c96ee13",
+          "render": "4ee726511ca5532a0012bb4fb70bbf893f342e8ba0f94c006ed2740552d495a7",
           "use": "2460 Lyon is the private house on the uphill corner of Vallejo. The city land-use footprint DAGid_87986_20261208 is residential. The Lyon entrance and address post are visible from the garden in the Getty Images photograph published by SFGATE on July 1, 2025. https://www.sfgate.com/realestate/article/dianne-feinstein-billionaires-row-mansion-20403210.php",
           "roof": "Three brick levels rise above the stone base. The pale projecting cornice fronts a shallow roof. The 2023 USGS median over the Vallejo end is 94.94 m from 1,555 returns, with a higher central section near 95.23 m.",
           "doors": "Two paneled green arches open toward Vallejo. The smaller arched side door sits at their downhill end. Above the garden landing a low iron gate fronts the dark main entrance between four pale piers.",

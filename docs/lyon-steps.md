@@ -43,7 +43,18 @@ The middle garden lies at about 83.36 m. The upper midpoint has a wider landing 
 
 Each route was walked from Broadway through Vallejo to Green and uphill again, using both sides of the terrace. All 56 sections ended within 21 cm of their targets without resetting the walker. The [upper](../tools/lyon-steps.test.mjs) and [lower](../tools/lyon-lower.test.mjs) tests check ramp continuity, collision barriers, rail positions, landings, ground clearance and unloading. The two sides of the island reconnect on foot. The new pavement does not route cars across the stairs.
 
-The [curb register](intersection-audit.csv) still shows discrepancies in both directions of the one-meter comparison. Broadway (26887000) measured 64.1% and 74.8%, Vallejo (30821000) measured 33.1% and 51.3%, and Green (26893000) measured 66.4% and 65.4%. The Green driveway cut is a local detail outside the automated measurement. No intersection or whole block was signed off.
+## Presidio edge
+
+The [laser returns](../public/audit/changes/lyon-intensity.png) show Broadway, Vallejo and Green from left to right. Each view spans 50 m with a red dot every 5 m. The [curb comparison](../public/audit/changes/lyon-survey.png) shows the revised game edges in coral and the city survey in cyan. Survey lines run through the stair alignment. The game keeps the pedestrian route separate from the road. The two [new pavement outlines](../tools/lyon-gates.test.mjs) leave vehicle routing unchanged.
+
+| Location | Street view in the game | Overhead in the game | Reference |
+| --- | --- | --- | --- |
+| Broadway | [Before](../public/audit/changes/lyonpresidio-before.png) · [After](../public/audit/changes/lyonpresidio-after.png) | [Before](../public/audit/changes/lyon-apron-before.png) · [After](../public/audit/changes/lyon-apron-after.png) | [WavyPanels](https://www.mapillary.com/app/?pKey=230758485608836) |
+| Vallejo | [Before](../public/audit/changes/lyonmarker-before.png) · [After](../public/audit/changes/lyonmarker-after.png) | [Before](../public/audit/changes/lyon-end-before.png) · [After](../public/audit/changes/lyon-end-after.png) | [WavyPanels](https://www.mapillary.com/app/?pKey=115499394153395) |
+
+Broadway extends west to a closed iron gate with stone piers. Vallejo has a short straight edge between two curves, a diamond marker and a separate tall pole. Wall heights, foliage, post details and paving finishes are approximate.
+
+The [curb register](intersection-audit.csv) reports the percentage of surveyed edge within one meter of the game, then the reverse measurement. Broadway (26887000) fell from 64.1% and 74.8% to 59.6% and 65.7% after extending the approach to the gate. Vallejo (30821000) rose from 33.1% and 51.3% to 37.5% and 55.2%. Green (26893000) remains at 66.4% and 65.4%. The Green driveway cut is a local detail outside the automated measurement. All three discrepancies remain open. No intersection or whole block was signed off.
 
 ## The house beside the landing
 

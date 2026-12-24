@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750132002005',
+    image: 'lyonmarker',
+    title: 'Vallejo marker',
+    note: 'The flat end of the turnaround faces a wooded bank. The two poles are separate.',
+    walk: './#walk--3222_-706',
+    shot: '115499394153395',
+  },
+  {
+    code: '060750132002005',
+    image: 'lyonreturn',
+    title: 'Stair return',
+    note: 'A low wall follows the slope, leaving a gap beside the stairway.',
+    walk: './#walk--3222_-706',
+    shot: '115499394153395',
+  },
+  {
+    code: '060750132002019',
+    image: 'lyonpresidio',
+    title: 'Presidio gate',
+    note: 'A closed iron gate and two piers stand beyond the short approach. The wooded bank rises to the south.',
+    walk: './#walk--3224_-604',
+    shot: '230758485608836',
+  },
+  {
+    code: '060750132002019',
+    image: 'lyonbroadway',
+    title: 'Broadway corner',
+    note: 'The wider pavement at the gate returns toward Lyon. The city line crosses the stair.',
+    walk: './#walk--3224_-604',
+    shot: '230758485608836',
+  },
+  {
     code: '060750251003009',
     image: 'bradblue',
     title: 'Corner siding',
@@ -52,7 +84,7 @@ const changes = [
   {
     code: '060750108003005',
     image: 'washingtonwest',
-    title: 'Cream bays',
+    title: 'Washington bays',
     note: 'Two bays and a dark cornice replace the extra projection and a photo with wires.',
     id: '0027839',
     shot: '1852149735518278',
@@ -2293,10 +2325,11 @@ async function start() {
       el('actions').append(link('Explore market ↗', './#alemany-market'))
     if (c.image === 'goldman') el('actions').append(link('Explore courts ↗', './#goldman-tennis'))
     for (const button of el('switches').children)
-      button.setAttribute('aria-pressed', String(button.textContent === c.title))
+      button.setAttribute('aria-pressed', String(button.getAttribute('data-view') === c.image))
   }
   for (const c of changes) {
     const b = document.createElement('button')
+    b.dataset.view = c.image
     b.textContent = c.title
     b.onclick = () => {
       search.value = area.value = status.value = ''
