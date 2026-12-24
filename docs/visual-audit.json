@@ -407928,7 +407928,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-olive-grille",
-        "model": "4c55876b400b52af73e2d7ee2f1d7aed924e0b767f5b36f829ee21cf591f4eab",
+        "model": "bf2f376b84c781fa5f637b83c0856490cebe92445adf1b2692f21a4723a6c8f3",
         "note": "Rebuilt two white-trimmed sliders, alternating horizontal and vertical siding and a darker ground floor with a grille, diamond trim and green garage. The main roof measures 78.13 m. The grille conceals the inner doorway. Reached the grille at (-882.23, 5444.77) and the garage at (-883.01, 5448.46). Reversed at least 6.96 m from each stop.",
         "registration": {
           "source": "bdbf325f645ce7a4e876ee592e4929af2530f5273de38b85b0933018d5d15234",
@@ -407956,7 +407956,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-ochre-cottage",
-        "model": "8ed98cdf1385ef2806ed3d910534b4c7abc024fc58c59183d9031bf06fb43c91",
+        "model": "26978fe3a50f30ad8977372c4f5ab45e8a349d178fc665ab24d412db53ba2195",
         "note": "Compared the uphill view with the closer October 2023 photograph. Added ochre boards, a dark gable rising to 76.12 m, a triangular vent and a lower wing with an octagonal window and a level doorstep. The game view now looks across the return, hiding the recessed door. Parked cars obscure part of the threshold in the photograph. The depth of the recess and the side gate need a clearer view. Reached the door at (-885.02, 5455.58). Reversed at least 7.85 m from each stop.",
         "registration": {
           "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252",
@@ -408134,7 +408134,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mayflower-white-projection",
-        "model": "25ed8e0c55f41d379cee6606e995c262d70a770db945372787dae8e5315374a2",
+        "model": "a8ae48809176d6d3697993983e131bbd4ba2760e137ffdf4e7530b277130fff7",
         "note": "The two October 2023 views confirm that this Mayflower parcel opens onto Bradford. Restored the dark entry steps, white sectional garage and overhanging upper room. The planting, hardware and stone joints are simplified.",
         "registration": {
           "source": "bdbf325f645ce7a4e876ee592e4929af2530f5273de38b85b0933018d5d15234",
@@ -408148,7 +408148,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "25ed8e0c55f41d379cee6606e995c262d70a770db945372787dae8e5315374a2",
+          "render": "a8ae48809176d6d3697993983e131bbd4ba2760e137ffdf4e7530b277130fff7",
           "use": "Residential DAGid_27026_20261208. White two-level home on the south side of Mayflower with its entrance and garage facing Bradford.",
           "roof": "The stepped front edge projects above the entrance. The nearly level main surface is at 78.48 m, the median of 230 USGS 2023 returns.",
           "doors": "A dark rectangular door sits above short dark steps between planting beds. A white garage with horizontal panels opens to a wider concrete approach on the right.",
@@ -408632,7 +408632,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-teal-return",
-        "model": "06ffad94f8b8f56202a46e108ea83427cde48de3e38c27194054d18b4fa01985",
+        "model": "edf773b5db70d66c6616774129eecddaf482eb36e0ae2beb47122b5ab11b9935",
         "note": "Rebuilt the two teal projections including the glazed return and muted red window surrounds. The roof is at 85.27 m. The garage is visible between the piers but the pickup screens part of its lower edge and the right entry remains too dark to resolve the door. Reached the recess at (-883.97, 5384.33) and the garage at (-884.58, 5387.91). Reversed at least 7.715 m from each stop.",
         "registration": {
           "source": "7148ead944589695b8c2317277a8b97185ecd88ae1f33612ace4bdf9e11f99f3",
@@ -408716,7 +408716,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-gray-third-floor",
-        "model": "a804e0bd1b9cb9f65e8789d0b2be1ce45a8e4a78654276c648028acd26048659",
+        "model": "87b3a71d940a87c3950e7a8e57f4d16c0f38f453aede83c2f3bf31ee5cdf0470",
         "note": "Rebuilt the gray vertical siding and paired tripartite windows below a lighter third floor with one broad opening. The main roof reaches 84.34 m and the back steps down to 81.90 m. The adjacent view by marker_geo on Mapillary (272472882443186) shows the dark garage and square red gate. The door behind it remains obscured. Reached the entry gate at (-887.92, 5407.27) and the garage at (-888.65, 5410.75). Reversed at least 7.421 m from each stop.",
         "registration": {
           "source": "5b4f0d38fbbc9bf0d62072adf30110ef57dc461b6ec5b498505a9492c4e5775c",
@@ -408772,7 +408772,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-mayflower-corner",
-        "model": "76c058d8a539ebbdd9bb0da0cb96acfe380d29ddc3fddc6fa50c0e97fca83b1a",
+        "model": "6612f6215b2d1f22bb6056a103858bb4c70ad0c81bc044ac361554cf3de75048",
         "note": "Restored the garage, entry hood, planter and white balcony and roof edges. Additional Mapillary views by marker_geo show the recessed front door and Mayflower return (1423683854861242 and 7417855764896284). The side glazing and planter are simplified. The view leaves a wider gap to the adjacent garage than the photo shows.",
         "registration": {
           "source": "4bc6544be2e0faabbeb6ff47596e1d2e008eccd881ebf008f27c6d127b702bb8",
@@ -408786,7 +408786,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "76c058d8a539ebbdd9bb0da0cb96acfe380d29ddc3fddc6fa50c0e97fca83b1a",
+          "render": "6612f6215b2d1f22bb6056a103858bb4c70ad0c81bc044ac361554cf3de75048",
           "use": "Residential DAGid_26919_20261208. Three-level charcoal house with a private garage on Bradford. The lot is indexed to Mayflower on the corner.",
           "roof": "The white cap of the flat roof projects along both street faces. Its main level is 82.99 m from the median of 319 filtered USGS 2023 points.",
           "doors": "A broad flush charcoal garage fills the left bay. The recessed glazed door sits to its right under a narrow white canopy, with a low planter beyond it.",

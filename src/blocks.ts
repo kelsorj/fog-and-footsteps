@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002009',
+    image: 'mayflowerlane',
+    title: 'Clear travel lane',
+    note: 'The steel railing is gone. The timber steps now end behind the sidewalk, clear of the southbound lane.',
+    walk: './#walk--886_5426',
+    shot: '1423683854861242',
+  },
+  {
+    code: '060750251002009',
+    image: 'mayflowerflight',
+    title: 'Timber steps',
+    note: 'The narrow timber flight reaches a garden behind the sidewalk. The planting and upper alignment are approximate.',
+    walk: './#walk--889_5435',
+    shot: '3601030653550223',
+  },
+  {
+    code: '060750251002009',
+    image: 'mayflowergarden',
+    title: 'Downhill planting',
+    note: 'Low planting fills the opening on the opposite side of Bradford. The view toward the bay stays open.',
+    walk: './#walk--889_5435',
+    shot: '3601030653550223',
+  },
+  {
     code: '060750254023006',
     image: 'alemany34',
     title: 'Counter 34',

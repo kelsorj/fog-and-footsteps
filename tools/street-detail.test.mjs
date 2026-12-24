@@ -931,3 +931,27 @@ test('Pratt Place keeps both surveyed curbs and cannot carry opposing traffic', 
   }
   assert.equal(json('world/car-roads').some(([id]) => id === 10740000), false)
 })
+
+test('Mayflower steps stay behind the Bradford sidewalk on foot and on the inset', () => {
+  const { details, roads } = tile('-4_21')
+  const steps = details.paths.find(([name, , points]) => name === 'Mayflower St' && points[0][0] === -928.6)
+  assert.equal(steps[3], 'steps')
+  assert.ok(steps[1] < 1.5)
+  assert.ok(atlas.streets.some((p, i) => atlas.names[i] === 'Mayflower St' && p === steps[2]))
+  const routes = roads.filter(([name]) => name === 'Bradford')
+  assert.ok(routes.length >= 2)
+  for (const [, width, path] of routes) {
+    for (const [x, z] of steps[2]) {
+      for (let j = 1; j < path.length; j++) {
+        const [x0, z0] = path[j - 1]
+        const dx = path[j][0] - x0, dz = path[j][1] - z0
+        const t = Math.min(1, Math.max(0, ((x - x0) * dx + (z - z0) * dz) / (dx * dx + dz * dz)))
+        assert.ok(Math.hypot(x - x0 - t * dx, z - z0 - t * dz) > (width + steps[1]) / 2 + 1.6)
+      }
+    }
+  }
+  assert.ok(details.stairGardens.filter(([ring]) => ring.some(([x, z]) => Math.hypot(x + 885, z - 5435) < 14)).length >= 3)
+  const other = data.paths.filter(([n, , p]) => n === 'Mayflower St' && p[0][0] > -800)
+  assert.ok(other.length >= 2)
+  for (const [name, , line] of other) assert.ok(atlas.streets.some((p, i) => atlas.names[i] === name && p === line))
+})

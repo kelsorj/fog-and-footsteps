@@ -45,7 +45,8 @@ export function stairways(b: Batch, paths: StreetData['paths'], west: number, no
     const [x, z] = path[0]
     const mosaic = name === 'Moraga St' && x >= -6225 && x < -6157 && z > 3028 && z < 3037
     const mandalay = name === 'Mandalay Ln'
-    const wood = (name === 'Filbert Steps' && x >= 570 && x <= 653) || name === 'Harry St'
+    const mayflower = name === 'Mayflower St' && x === -928.6 && z === 5427.5
+    const wood = mayflower || (name === 'Filbert Steps' && x >= 570 && x <= 653) || name === 'Harry St'
     const tread = wood ? 0x967354 : name === 'Greenwich Steps' ? 0xaa7358 : mandalay ? 0x857e73 : 0xb9ae9e
     const rail = wood ? 0x624b38 : 0x384c49
     const within = (u: number, v: number) => u >= west && u < west + 250 && v >= north && v < north + 250
@@ -103,6 +104,8 @@ export function stairways(b: Batch, paths: StreetData['paths'], west: number, no
           }
         }
       }
+      // No metal railing across the opening at Bradford.
+      if (mayflower) continue
       const spans = Math.ceil(length / 1.65)
       for (const side of [-1, 1]) {
         const offset = side * (width / 2 - 0.08)

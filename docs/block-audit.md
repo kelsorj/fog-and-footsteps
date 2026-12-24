@@ -93,6 +93,13 @@ For each linked node, record the result of the visual corner and crossing review
 | California and Pratt Place | 1,285 | 0 | Compared five street views of two buildings and checked both curb ends. Walked the lane and both sides, reached the garage, both front entries and the west alley door. Passed 56 stops with steering. |
 | West Bradford north of Mayflower | 1,286 | 1 | Walked both ways on the 15 m and 36 m sidewalk sections, tested six entries and six garages, and reversed from all twelve stops. |
 | Pratt Place and upper Stockton | 1,286 | 0 | Checked the blind end, Sacramento gate and two buildings above the tunnel. Reached all 50 walking targets within 0.04 m with steering. |
+| Bradford at the Mayflower stairs | 1,286 | 0 | Checked four street angles and walked a 38.5 m stair route and both Bradford sidewalks in both directions. |
+
+## Bradford at the Mayflower stairs
+
+At [Bradford and Mayflower](http://127.0.0.1:5175/blocks.html#060750251002009) a mapped connection carried steps and rails into the street. In the [street view](https://www.mapillary.com/app/?pKey=3601030653550223), the timber steps end in planting behind a continuous sidewalk. The inset and walking route now agree. The measured curb comparison remains open. At Bradford 25.6% of surveyed curb is within one metre of the game. The reverse measure went from 40.3% to 39.2%. At Carver the forward measure stayed at 86.2% and the reverse went from 94.8% to 94.1%. The curb layer includes returns at the foot of the stair where the photo shows continuous pavement.
+
+Clear travel lane ([before](../public/audit/changes/mayflowerlane-before.png), [after](../public/audit/changes/mayflowerlane-after.png)) · Timber steps ([before](../public/audit/changes/mayflowerflight-before.png), [after](../public/audit/changes/mayflowerflight-after.png)) · Downhill planting ([before](../public/audit/changes/mayflowergarden-before.png), [after](../public/audit/changes/mayflowergarden-after.png))
 
 ## Pratt Place and upper Stockton
 

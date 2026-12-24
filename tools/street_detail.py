@@ -496,6 +496,21 @@ data = {
     "parking": parking,
     "summit": summit,
 }
+# Mayflower ends in a garden behind the Bradford sidewalk. The survey
+# connection continued into traffic. Approximate planting edges and the
+# narrow timber entrance from the October 2023 Mapillary panoramas
+# 3601030653550223 and 1423683854861242. Leave the pavement clear.
+for index, (name, _, line, kind) in enumerate(data["paths"]):
+    if name == "Mayflower St" and kind == "steps" and line == [[-928.6, 5427.5], [-886.1, 5436.6]]:
+        data["paths"][index] = [
+            name, 1.24, [line[0], [-917, 5429], [-906, 5430.5], [-893.2, 5433.1]], kind
+        ]
+        data["stairGardens"].extend([
+            [[[-917, 5423.9], [-892.6, 5429.6], [-893.1, 5431.9], [-906, 5429.3], [-917, 5427.8]]],
+            [[[-917, 5430.2], [-906, 5431.7], [-893.6, 5434.3], [-895, 5438.1], [-917, 5433.4]]],
+            [[[-876.8, 5432.9], [-866.9, 5435], [-869.5, 5445], [-879.9, 5442.6]]],
+        ])
+        break
 print({k: len(v) for k, v in data.items()})
 (world / "street-detail.json").write_text(
     json.dumps(data, separators=(",", ":")) + "\n"
