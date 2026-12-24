@@ -103,7 +103,11 @@ test('Open roofs preserve pedestrian clearance, individual supports and the over
         // The loading platform continues beyond both ends of the blue
         // Alemany roof. Only its 20 uncovered spaces extend outside.
         const loading = id === '0002891' ? new Wall(b, ...p[1], ...p[2]) : undefined
-        let outside = 0
+        // The surveyed axis differs slightly from the rounded footprint edge.
+        // Using that edge for depth introduces 5 cm of drift at the far end.
+        const depthAt = ([x, z]) => x * Math.sin(2.617304) - z * Math.cos(2.617304)
+        const front = loading && Math.min(...p.map(depthAt))
+        let platforms = 0, shoulders = 0
         for (const part of parts) {
           assert.ok(part.top > part.base, id)
           const x = cx(part.p.map((v) => v[0])),
@@ -114,8 +118,15 @@ test('Open roofs preserve pedestrian clearance, individual supports and the over
               const u = (x - loading.x) * dx + (z - loading.z) * dz
               const d = (x - loading.x) * dz - (z - loading.z) * dx
               assert.ok((u < 0 || u > loading.len) && u > -12.56 && u < 149.51, id)
-              assert.ok(Math.abs(d - 5.36) < 0.06 && part.top >= 7.42 && part.top <= 9.06, id)
-              outside++
+              assert.ok(part.top >= 7.42 && part.top <= 9.06, id)
+              // The recessed deck has a continuous rear slab and separate
+              // shoulders facing the aisle. Check both edges of every piece.
+              const depths = part.p.map((v) => depthAt(v) - front)
+              const slab = d > 5.1
+              assert.ok(Math.abs(Math.min(...depths) - (slab ? 5.1 : 4.04)) < 0.01, id)
+              assert.ok(Math.abs(Math.max(...depths) - (slab ? 6.68 : 5.1)) < 0.01, id)
+              if (slab) platforms++
+              else shoulders++
             } else assert.ok(contains(p, x, z), id)
             assert.ok(blocked(x, z), id)
           }
@@ -130,7 +141,9 @@ test('Open roofs preserve pedestrian clearance, individual supports and the over
               hits++
               if (!blocked(x, z)) available++
             }
-        assert.equal(outside, loading ? 20 : 0, id)
+        assert.equal(platforms, loading ? 20 : 0, id)
+        // The first Putnam recess abuts the pier, leaving just one shoulder.
+        assert.equal(shoulders, loading ? 39 : 0, id)
         // Inside this roof the raised deck also occupies the loading side.
         assert.ok(available / hits > (loading ? 0.69 : 0.72), id)
         assert.equal(Math.max(...parts.map((v) => v.top)), lot.top)
