@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251003009',
+    image: 'bradboard',
+    title: 'Weathered boards',
+    note: 'Vertical boards now stand over a dark gridded garage with an entry at the side.',
+    id: '0097653',
+    shot: '879751927004775',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradcoral',
+    title: 'Coral siding',
+    note: 'The red upper floor sits above a recessed opening. The door behind the screen is unclear.',
+    id: '0096985',
+    shot: '278070555211886',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradpale',
+    title: 'Pale grille',
+    note: 'The entrance is beside the garage under a mint upper floor with two wide sliders.',
+    id: '0095014',
+    shot: '3476632829241416',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradcedar',
+    title: 'Cedar siding',
+    note: 'The uphill garage steps back under a timber front. The upper railing remains uncertain.',
+    id: '0096981',
+    shot: '315926977826401',
+  },
+  {
     code: '060750132002005',
     image: 'lyonmarker',
     title: 'Vallejo marker',

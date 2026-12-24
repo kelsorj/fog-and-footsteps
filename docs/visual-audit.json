@@ -410431,6 +410431,127 @@
           "access": "Walked 38.8 m each way on the north sidewalk past both trees. Used the entrance apron and crossed the sloping driveway separately. Reached the recessed entrance at (-987.87, 5707.00) and the garage at (-984.52, 5708.25). Reversed at least 7.376 m from each stop."
         }
       }
+    },
+    {
+      "id": "0097653",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "b1bab1e4e2178b404373485acc7c108d7dcb76d29299d08a5d0159daed9f7385",
+      "date": "2023-10-10",
+      "photo": "c7e8f36d0e994dcb6b32ba9c04c55afde6a74ee44ea4d2b7d3bf25daaeeb9e42",
+      "model": "eb874afa385235255f504c4ecd614ad30a5f6ffd2e3e89b37ba36e8f367ce3bf",
+      "yaw": -2.7275103662976132,
+      "note": "The stretched picture of the cream balcony next door replaced much of this house. Its windows ran together and the bottom of the black and white garage disappeared behind the hillside.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-weathered-boards",
+        "model": "01f1e0733cfb9b5ce610e61bbb9ab2fa9d55689f9ad216a6ef5f3152efa9da69",
+        "note": "Restored the projecting room with weathered vertical boards, paired white-trimmed sliders, a white double garage with a black grid and a separate right recess. The main roof median from 252 USGS 2023 returns is 29.62 m. The front lip reaches 29.81 m. Close Mapillary views 777060999848248 and 2945347452373294 by bhousel show the black gate and older pale cladding. View 879751927004775 by marker_geo shows the weathered boards in 2023. The recessed door remains too dark for a full check. Reached the closed grille at (-952.20, 5670.10) and the garage at (-953.04, 5673.55). Reversed at least 6.816 m from each stop. Walked more than 31.8 m each way on the west sidewalk past the curb trees.",
+        "registration": {
+          "source": "b1bab1e4e2178b404373485acc7c108d7dcb76d29299d08a5d0159daed9f7385",
+          "x": -942.6,
+          "z": 5677.21,
+          "yaw": -2.7275103662976132,
+          "photoYaw": -2.7275103662976132,
+          "zoom": 1.16,
+          "recordedX": -945.26,
+          "recordedZ": 5675.02
+        }
+      }
+    },
+    {
+      "id": "0096985",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "18e261ffe367516f8843614cdf92d838004933450e900d6a5a123189126c6b15",
+      "date": "2023-10-10",
+      "photo": "26d7b0225d2d7da9d3b89f83764999247b400c8df69dc321fd3666fde305e9e4",
+      "model": "9b106d43c3facbe1541faa80acb17e809747e33aae4a062c2d19cd177a2e5f01",
+      "yaw": -2.5997478167502988,
+      "note": "A clipped picture of the white shingle house next door displaced the coral upper room. The garage and entrance vanished into a steep slope.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-coral-band",
+        "model": "a9f1a42807935f40ff1d0d32041c1c0a3bd4048beac32707ccabafa6fde07526",
+        "note": "Rebuilt the coral vertical boards, dark slider frames, blue center panel, gray garage with narrow lights and right entry. The USGS 2023 plane is 31.37 m from 173 returns. Views 315926977826401 and 3476632829241416 by marker_geo show the window band clear of most foliage. Mapillary close views 2945347452373294 and 1189073574878367 by bhousel predate the color change and show part of the gate. A pickup and foliage obscure the current door, which stays open for recheck. Reached the closed grille at (-950.44, 5662.69) and the garage at (-951.30, 5666.10). Reversed at least 6.820 m from each stop. Walked more than 31.8 m each way on the west sidewalk past the curb trees.",
+        "registration": {
+          "source": "18e261ffe367516f8843614cdf92d838004933450e900d6a5a123189126c6b15",
+          "x": -942.07,
+          "z": 5670.72,
+          "yaw": -2.5997478167502988,
+          "photoYaw": -2.5997478167502988,
+          "zoom": 1.11,
+          "recordedX": -944,
+          "recordedZ": 5667.98
+        }
+      }
+    },
+    {
+      "id": "0095014",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "078bf085a2e93b313b3695c2ea8bd4bbd4710c30417c7097d2d1b760a5331768",
+      "date": "2023-10-10",
+      "photo": "440b26ff6b0c87cc00776ddfcaf8c8503b5f2e249a7eb658522b98caf8f7d73d",
+      "model": "8325c1b79d7fe197ef71986ac3ca12e930a45685feceacc30c3b770f62efb246",
+      "yaw": -2.849076409985593,
+      "note": "Three tall upper sashes, two lower windows and a dark door on the left replaced the paired broad sliders, pale green garage and separate entrance on the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-mint-grille",
+        "model": "8169369eaf3571c76f6551f935022698c5e6bf3bf1a1f4b85b4db51c561b8eb1",
+        "note": "Rebuilt the horizontal mint boards, four upright white trim strips and pale grille. Mapillary views 656634906537511 and 315926977826401 by marker_geo confirm both windows and the separate entry beyond the small tree. The closer views 497263721315124 and 306485057662863 by bhousel show the pale six-panel leaf and ornamental gate. The folds and metalwork are simplified.",
+        "registration": {
+          "source": "078bf085a2e93b313b3695c2ea8bd4bbd4710c30417c7097d2d1b760a5331768",
+          "x": -939.53,
+          "z": 5660.66,
+          "yaw": -2.849076409985593,
+          "photoYaw": -2.849076409985593,
+          "zoom": 1.05,
+          "recordedX": -941.91,
+          "recordedZ": 5658.22
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8169369eaf3571c76f6551f935022698c5e6bf3bf1a1f4b85b4db51c561b8eb1",
+          "use": "Residential DAGid_27536_20261208. Two-level house on west Bradford uphill of the coral room. Its private garage and separate pedestrian entrance share the lower story.",
+          "roof": "The main flat roof follows 176 USGS 2023 returns at a median of 33.05 m. The raised white cap reaches 33.24 m and extends 1.25 m beyond the survey front.",
+          "doors": "A pale six-panel door stands behind an ornamental grille on the right. The wide mint garage on the left has four sections, a dark band of lights and two low vent groups.",
+          "windows": "Two broad three-part sliders have pale curtains and white trim running up the mint horizontal siding.",
+          "access": "Walked the concrete drive and reached the right gate past the narrow planter. Reached the closed grille at (-948.72, 5655.11) and the garage at (-949.56, 5658.58). Reversed at least 6.814 m from each stop. Walked more than 31.8 m each way on the west sidewalk past the curb trees."
+        }
+      }
+    },
+    {
+      "id": "0096981",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "28229bcd7f50d006cbbdf7693816de1176280285c489e3df645315f1eb5e06b0",
+      "date": "2023-10-10",
+      "photo": "5fa27c9c14675c614647801220d8dfc283b4384a63dec92a8ab3525277acc911",
+      "model": "7a3323586f411460a1896b5ff7c35f694dfd197bfe0d21e88382ba6dfb02f1cd",
+      "yaw": -2.4539904932899455,
+      "note": "The mottled two-story front had three upper sashes, two ground floor windows and a flat door on the left. The wide white garage and dark right recess were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-honey-siding",
+        "model": "8c946bcb70f52b7a86e71a999d0f4afe1f9f53772c97ccf24bc561323d41fed2",
+        "note": "Added honey-colored horizontal boards over a charcoal ground wall, two dark-framed sliders, a white paneled garage and a separate right entry. Mapillary views 3664675730483197 and 3476632829241416 by marker_geo supply the second window beyond the streetlight. Close view 306485057662863 by bhousel shows the climbing plant and ironwork. The entry is in deep shade. The 35.17 m main plane follows 146 USGS 2023 returns. The narrow elevated outline at 36.32 m is drawn as a railing. Its construction and the raised rear features remain uncertain. Reached the closed grille at (-947.02, 5647.78) and the garage at (-947.87, 5651.23). Reversed at least 6.821 m from each stop. Walked more than 31.8 m each way on the west sidewalk past the curb trees.",
+        "registration": {
+          "source": "28229bcd7f50d006cbbdf7693816de1176280285c489e3df645315f1eb5e06b0",
+          "x": -939.21,
+          "z": 5657.44,
+          "yaw": -2.4539904932899455,
+          "photoYaw": -2.4539904932899455,
+          "zoom": 1.1,
+          "recordedX": -941.14,
+          "recordedZ": 5654.79
+        }
+      }
     }
   ]
 }

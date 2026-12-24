@@ -106,6 +106,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Washington and Taylor homes | 1,306 | 8 | Checked eight homes in 16 matched views. Passed 28 walks including the turning stair. |
 | Bradford at Cortland | 1,308 | 2 | Walked both sidewalks in both directions and reached all six approaches. Two more homes passed. |
 | Presidio edge at Lyon | 1,308 | 0 | Checked Broadway, Vallejo and Green against laser returns and street photographs. Adjusted two street ends. All three curb comparisons remain open. |
+| Uphill on Bradford toward Powhattan | 1,309 | 1 | Reached eight more thresholds and walked the steep sidewalk in both directions. One new pass. |
+
+## Uphill on Bradford toward Powhattan
+
+On [Bradford toward Powhattan](http://127.0.0.1:5175/blocks.html#060750251003009), the mint house passed after [two close](https://www.mapillary.com/app/?pKey=497263721315124) [views](https://www.mapillary.com/app/?pKey=306485057662863) clarified the white six-panel door and grille. Three others have corrected roof heights, garages and siding but need more evidence. The sidewalk walk covered 31.87 m downhill and 31.90 m back up a 7.18 m rise.
+
+Weathered boards ([before](../public/audit/changes/bradboard-before.png), [after](../public/audit/changes/bradboard-after.png)) · Coral siding ([before](../public/audit/changes/bradcoral-before.png), [after](../public/audit/changes/bradcoral-after.png)) · Pale grille ([before](../public/audit/changes/bradpale-before.png), [after](../public/audit/changes/bradpale-after.png)) · Cedar siding ([before](../public/audit/changes/bradcedar-before.png), [after](../public/audit/changes/bradcedar-after.png))
 
 ## Presidio edge at Lyon
 
