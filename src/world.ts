@@ -2057,10 +2057,6 @@ export class CityWorld {
             data.details = details
             const trees = streetTrees(this.planting, key, data.t)
             const planted = key === '-25_8' || key === '-22_9' ? irvingTrees(key, trees)
-              // Keep the three Jones trunks clear of the surveyed curbs north of Bernard.
-              : key === '-2_-3' ? trees.map(([x, z]): Point =>
-                (x === -445.8 && z === -581.4) || (x === -446.4 && z === -590.4) ? [-446.85, z]
-                  : x === -434.5 && z === -567.7 ? [-434.12, z] : [x, z])
               // Match the two existing trunks to the Vallejo frontage east of Lyon.
               : key === '-13_-3' ? trees.map(([x, z]): Point =>
                 x === -3175.6 && z === -698.4 ? [-3179.25, -699.4]

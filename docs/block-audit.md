@@ -150,7 +150,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Jackson from Hotaling to Sansome | 1,477 | 7 | Of eight fronts in three blocks, seven passed. Tested 30 stops and 20 walks. At 463 Jackson the storefront and side return passed. |
 | South Ripley west of Alabama | 1,478 | 1 | Nine Ripley fronts compared, one passed. Tested 20 approaches, returns and both directions of the south sidewalk. |
 | Pacific and Jackson crossings | 1,478 | 0 | Tested crossings and both sidewalks on Hyde. Checked the narrow alley approaches and updated the vehicle routes. |
-| North Pacific from Larkin to Hyde | 1,487 | 9 | Five of seven Pacific fronts west of Morrell passed. Tested walking, running and the Larkin stair landing. |
+| North Pacific from Larkin to Hyde | 1,487 | 9 | Five of seven west of Morrell and four of eight east passed. Tested walking, running and the Larkin stair landing. |
 | Montgomery at Washington | 1,493 | 6 | Compared nine more fronts on Montgomery and Washington. Six passed. All 33 stops and 12 walks were clear. |
 | Bradford at Powhattan | 1,493 | 0 | Five more fronts compared. Tested ten approaches and the uphill and downhill sidewalk. No additional passes. |
 
