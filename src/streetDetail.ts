@@ -76,6 +76,19 @@ measured.set('Pratt,9,96.31,-48.02,96.51,0', [
   'Pratt', 3.2, [[96.31, -48.02], [96.51, 0]],
 ])
 
+// DataSF curb pairs along the three lanes at Pacific. The default
+// 9 m strokes ran through the adjoining doorways. The north and south
+// openings at Salmon and Auburn are offset, not a continuous road.
+measured.set('Auburn,9,-218.24,-401.47,-217.41,-500.79', [
+  'Auburn', 3.66, [[-218.24, -401.47], [-217.41, -500.79]],
+])
+measured.set('Salmon,9,-220.68,-500.79,-220.6,-581.88', [
+  'Salmon', 3.2, [[-220.68, -500.79], [-220.6, -581.88]],
+])
+measured.set('Himmelmann,9,-243.44,-611.29,-243.54,-500.81', [
+  'Himmelmann', 2.29, [[-243.44, -611.29], [-243.54, -500.81]],
+])
+
 // The traffic bake needs the same exceptions for surveyed narrow streets,
 // including individual curb corrections such as Malvina Place.
 export function narrowStreetPaths() {

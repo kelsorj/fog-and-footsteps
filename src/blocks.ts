@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108002000',
+    image: 'himmelmannlane',
+    title: 'Himmelmann Place',
+    note: 'The 2.29 m road has a raised edge. The east buildings still crowd the walkway.',
+    walk: './#walk--245_-504',
+    shot: '114815157980008',
+  },
+  {
+    code: '060750108002000',
+    image: 'salmonlane',
+    title: 'Salmon Street',
+    note: 'The curbs follow a 3.20 m lane. The buildings still need adjustment.',
+    walk: './#walk--225_-505',
+    shot: '658319009369905',
+  },
+  {
+    code: '060750108003000',
+    image: 'auburnlane',
+    title: 'Auburn at Jackson',
+    note: 'Both sidewalks flank a single 3.66 m lane. The west sidewalk is walkable. The east wall needs a separate check.',
+    walk: './#walk--218_-411',
+    shot: '1083978693697512',
+  },
+  {
+    code: '060750108003000',
+    image: 'auburnpacific',
+    title: 'Auburn at Pacific',
+    note: 'The short curb returns leave space between Auburn and the separate Salmon opening.',
+    walk: './#walk--217_-505',
+    shot: '540768557510179',
+  },
+  {
+    code: '060750108003000',
+    image: 'auburnjackson',
+    title: 'Jackson corner',
+    note: 'The sidewalk turns the corner into Auburn. The false yellow centre line is gone.',
+    walk: './#walk--223_-398',
+    shot: '595756596704276',
+  },
+  {
     code: '060750108003005',
     image: 'barnmason',
     title: 'Museum entrance',

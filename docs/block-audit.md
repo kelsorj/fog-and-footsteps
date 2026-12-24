@@ -111,6 +111,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Baker stairways at Vallejo | 1,312 | 0 | Added the two public stairs, driveway crossing and short parking area. Kept the street grades and retaining wall open. |
 | West Bradford above the cedar house | 1,312 | 0 | Walked two lines on the sidewalk in both directions and reached six entrances and garages. No new passes. |
 | Cable car barn and Taylor courtyard | 1,317 | 5 | Five more buildings passed in 15 views. Reached the corrected stairs and checked the barn and both courtyard wings. Sixteen of eighteen buildings now pass. |
+| Auburn, Salmon and Himmelmann | 1,317 | 0 | Replaced three 9 m roads with curb measurements. Four junctions now pass the one-metre curb check. Two end checks still fail. |
+
+## Auburn, Salmon and Himmelmann
+
+At [Auburn and Jackson](http://127.0.0.1:5175/blocks.html#060750108003000) the city survey shows 3.66 m between curbs. Across Pacific the two separate alleys measure 3.20 m at Salmon and 2.29 m at Himmelmann. The traffic simulation no longer sends normal cars down these narrow lanes. Six [curb rows](intersection-audit.csv) changed. Auburn at Jackson reached 100% both ways. Auburn, Salmon and Himmelmann at Pacific now measure at least 99.5% both ways. The opposite ends of Salmon and Himmelmann have incomplete city outlines. In the first walk, 99 of 222 waypoints failed, including return trips after contact with a wall. Check building clearances separately. No building or block passes on this evidence alone.
+
+Mapillary photos by milam on July 16, 2025 ([Auburn](https://www.mapillary.com/app/?pKey=1083978693697512), [Jackson](https://www.mapillary.com/app/?pKey=595756596704276)) and GoProMAX3M on June 9, 2022 ([Pacific](https://www.mapillary.com/app/?pKey=540768557510179), [Himmelmann](https://www.mapillary.com/app/?pKey=114815157980008), [Salmon](https://www.mapillary.com/app/?pKey=658319009369905)) are [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ## Cable car barn and Taylor courtyard
 
