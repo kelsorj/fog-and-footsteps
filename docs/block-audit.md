@@ -172,6 +172,13 @@ For each linked node, record the result of the visual corner and crossing review
 | West Nevada below Powhattan | 1,521 | 4 | Compared four west fronts. One passed. Tested the gate and garage recesses and the sidewalk in both directions. |
 | Twin gables on Van Ness | 1,522 | 1 | Verified the office frontage, both gables and the sidewalk at the recessed door. |
 | Pacific Avenue between Franklin and Van Ness | 1,526 | 4 | Four of eight fronts passed. Checked all 17 approaches and three sidewalks in both directions. |
+| Front and Battery between Pacific and Jackson | 1,533 | 7 | Seven of eight building records passed. Checked all four sidewalks in both directions and 50 approaches. |
+
+## Front and Battery between Pacific and Jackson
+
+Between [Front, Jackson, Battery and Pacific](http://127.0.0.1:5175/blocks.html#060750105001019), compared eight buildings from twelve angles. Seven passed all five checks. Tested 50 approaches and returns and both directions of the four sidewalks, 87.35 m each on Front and Battery and 87.55 m on Pacific and Jackson.
+
+Koret Building on Front ([before](../public/audit/changes/frontkoret-before.png), [after](../public/audit/changes/frontkoret-after.png)) · Four arches on Front ([before](../public/audit/changes/frontfan-before.png), [after](../public/audit/changes/frontfan-after.png)) · Factory windows on Front ([before](../public/audit/changes/frontgrids-before.png), [after](../public/audit/changes/frontgrids-after.png)) · 344 Jackson ([before](../public/audit/changes/jackson344-before.png), [after](../public/audit/changes/jackson344-after.png)) · Battery Street return ([before](../public/audit/changes/batteryservice-before.png), [after](../public/audit/changes/batteryservice-after.png))
 
 ## Pacific Avenue between Franklin and Van Ness
 

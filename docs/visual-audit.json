@@ -427343,6 +427343,341 @@
         "note": "Two recesses divide the three upper groups. The cornice continues across them. The parcel is classified as office. The restaurant and shops are visible at street level but the upper use and the layout north of the green hoods remain unresolved. Mapillary 946076150110439 by GoProMAX3M on 2022-06-09."
       },
       "view": "Street view from Pacific and Van Ness across the median"
+    },
+    {
+      "id": "0004477",
+      "segment": "5872000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "4822757b9ec5d67f310d96d89c3fd3bfc301f4111ea8a5dac7e3e2e5bedc497b",
+      "date": "2021-08-10",
+      "photo": "4683f6faf05b38618c7b7d523c1a55f6e851cd876368e6c038ec105e63aa948e",
+      "model": "6e26bea57d7c5ab6f58082e724e9a0402dba60497b70b97976745ff33baa1145",
+      "yaw": -3.099362,
+      "note": "The pale three-level frontage and continuous bank of shop windows missed the two-story red brick Koret Building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-koret",
+        "model": "1cb0e8c33aea64632906b7e9154dbe61794c9b61ba71694f04a8088fb6491efb",
+        "note": "Restored the stepped parapet and lettering, shallow arch heads, dark frames and two curved canopies.",
+        "registration": {
+          "source": "4822757b9ec5d67f310d96d89c3fd3bfc301f4111ea8a5dac7e3e2e5bedc497b",
+          "x": 927.94,
+          "z": -433.14,
+          "yaw": -3.099362,
+          "recordedX": 926.76,
+          "recordedZ": -433.91
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1cb0e8c33aea64632906b7e9154dbe61794c9b61ba71694f04a8088fb6491efb",
+          "use": "Office in the city land use record DAGid_76212_20261208. The Koret Building name is visible over a brick office frontage. Camera moved 1.18 m east and 0.77 m south. The 4 sightlines including an adjacent wall fit within 0.23 m.",
+          "roof": "The 2023 USGS returns place the deck at 13.54 m and raised parapet near 15.30 m.",
+          "windows": "Six narrow upper windows have shallow curved heads. The larger arched openings below have a dark transom bar.",
+          "doors": "The dark glazed entrance sits under the north canopy. A second canopy is visible near the south end in photo 566631571416493. The tree hides its lower opening.",
+          "access": "Reached both canopies and two middle bays, backed out and walked 87.35 m each way on Front."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0014193",
+      "segment": "5872000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "a135056c9e880f678068cff8b919e22e0b08bf1326d0a1927c039eb4222b6106",
+      "date": "2021-08-10",
+      "photo": "d0c32538b02a7538d41d6d8bfb08d9b5f2c52ca52e97ca38595fdbb033c91e4b",
+      "model": "95e042eb7c391eaa831435813384f47f195c4dc1762e2aedc6317ddda0202a08",
+      "yaw": 2.991086,
+      "note": "A pale wall obscured the ground openings and the tall building to the right extended south into the two-level brick frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-four-arches",
+        "model": "a98c897d813a209317a62d8448c27999d74207501aaef7b7ecb8058feef2fcdc",
+        "note": "Moved the common wall to the roof break and restored two rows of four rounded arches, three blinds and one dark recessed entrance.",
+        "registration": {
+          "source": "a135056c9e880f678068cff8b919e22e0b08bf1326d0a1927c039eb4222b6106",
+          "x": 927.22,
+          "z": -448.48,
+          "yaw": 2.991086,
+          "recordedX": 926.59,
+          "recordedZ": -449.35
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a98c897d813a209317a62d8448c27999d74207501aaef7b7ecb8058feef2fcdc",
+          "use": "Office in the city land use record DAGid_76210_20261208. The narrow office frontage sits between Koret and the taller brown escape. Camera moved 0.63 m east and 0.87 m south. The 3 sightlines including an adjacent wall fit within 0.43 m.",
+          "roof": "The 2023 USGS returns place the roof at 12.93 m with a 14.04 m parapet. At z -451.16 the edge steps up to the adjoining warehouse.",
+          "windows": "All eight openings have semicircular heads. The four upper frames have vertical and horizontal divisions.",
+          "doors": "The third arch from the left contains the recessed dark entrance, with blinds across the other three lower openings.",
+          "access": "Reached all four lower arches and reversed. Walked 87.35 m both ways on Front."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0008052",
+      "segment": "5872000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "f1eb07bd21500004ae20716f4360a425bf14104d79f14f4a375a05d36448a2e0",
+      "date": "2022-06-13",
+      "photo": "bb0ea2d7bf68d35ad15eb57617b289e20e873344937342f069abb15a0bde6a87",
+      "model": "5ba4bf03070f952ae9cf5acc7292066810a4d9620a68e9e4d2b476c3bb2eb2a9",
+      "yaw": 3.023555,
+      "note": "The flat image of the dark brick warehouse missed both deep lower bays and the entrance at the right of the left bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-factory-sashes",
+        "model": "7947dc06813b5f7f8e2561bac1a35694466f0a88a736da82d4961dc9ac7bd3b7",
+        "note": "Rebuilt the brown wall, twin groups of three factory sashes and projecting escape. Split the lower glazing into two recesses behind a central pier.",
+        "registration": {
+          "source": "f1eb07bd21500004ae20716f4360a425bf14104d79f14f4a375a05d36448a2e0",
+          "x": 926.84,
+          "z": -458.69,
+          "yaw": 3.023555,
+          "recordedX": 926.37,
+          "recordedZ": -459.24
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "7947dc06813b5f7f8e2561bac1a35694466f0a88a736da82d4961dc9ac7bd3b7",
+          "use": "Office in the city land use record DAGid_76209_20261208. Two tall glazed recesses and an office door face Front below the escape. Camera moved 0.47 m east and 0.55 m south. The 4 sightlines including an adjacent wall fit within 0.32 m.",
+          "roof": "The 2023 USGS returns show a 19.55 m main roof and 21.12 m edge. The neighboring building to the south drops to 12.93 m.",
+          "windows": "Two rows of six multi-pane factory frames in groups of three sit behind the projecting metal escape. Horizontal transoms divide the two ground bays.",
+          "doors": "The glazed door is at the right side of the left recess by the center pier. The opposing bay is glazed. The modeled 1.15 m depth is approximate.",
+          "access": "Reached the left door, both glazed bays and the center pier. Backed out and walked 87.35 m along Front in both directions."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0008857",
+      "segment": "5872000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "abc5f44376c3003f598fb626857a81f1801139dac409ce48435b4e9582f7cfc6",
+      "date": "2021-08-11",
+      "photo": "5c0451112c76d3287af824e65bf62e5c3273b2f2e03fa818f247f1246e2a4eb9",
+      "model": "ae91e2d6c340f8877e27a4d138ee2ffec5a510f0a0a28e3bb7bb16eb4a52a29e",
+      "yaw": -3.106557,
+      "note": "The yellow four-level wall omitted the white three-level elevation and its central pier.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-white-white",
+        "model": "02701c1df091928878aa4c5af69cf68b73960d61173392b5727d369cdc98d5f1",
+        "note": "Restored the 18.96 m deck, white cornice, divided frames, escape and two broad dark lower bays. Reached both bays and the central pier. Trees and vehicles conceal the threshold, including in photo 800238083979244. The visible pair farther north belongs to 0000899. Keep open."
+      },
+      "view": "Street view from Front opposite the trees"
+    },
+    {
+      "id": "0000899",
+      "segment": "10118000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "5d0760739dcfd1a2a0cbcef71db7e1783ced1524b2925ab33a4f7efaeeb08a40",
+      "date": "2022-06-13",
+      "photo": "2f25e76bcfe6b9b56ac1a917fc74cf885d87509ce415dc93f9bf8676b5b7d7f0",
+      "model": "e0f5de83888879550e84837556903053038b0932e5b2748234aeeabbdc4b6697",
+      "yaw": -2.662395,
+      "note": "The four-level tan block missed the horizontal office glazing, dark plinth and inset entrance on Front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-pacific-gray",
+        "model": "9c040db64126a212a73eebe87ed3dd2c4313ef73a47397f08b0b172d7a533563",
+        "note": "Restored the pale office front, dark piers, low horizontal windows, inset glass pair and continuous wall along Battery.",
+        "registration": {
+          "source": "5d0760739dcfd1a2a0cbcef71db7e1783ced1524b2925ab33a4f7efaeeb08a40",
+          "x": 927.4,
+          "z": -472.85,
+          "yaw": -2.662395,
+          "recordedX": 926.19,
+          "recordedZ": -473.32
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "9c040db64126a212a73eebe87ed3dd2c4313ef73a47397f08b0b172d7a533563",
+          "use": "Office in the city land use record DAGid_164823_20261208. The office on Front shares a land record and uninterrupted Battery frontage with the southwest wing. Each wing has its own measured deck and entrance. Camera moved 1.21 m east and 0.47 m south. The 4 sightlines including an adjacent wall fit within 0.11 m.",
+          "roof": "The 2023 USGS returns place the main deck at 15.17 m behind a 16.45 m edge. The raised western volumes range from 18.37 to 20.04 m.",
+          "windows": "Two narrow divided windows sit above the glazed pair. Wider dark frames occupy the middle bay. Low horizontal ribbon windows continue around the corner.",
+          "doors": "A pair of glazed doors is at the south end of Front near z -478.10. The low center and north windows are separate. The precise Pacific openings remain unresolved.",
+          "access": "Reached the Front doors and two low windows, three Battery bays and five Pacific bays. Reversed and cleared 87.35 m both ways on Front and Battery and 87.55 m on Pacific."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0000899",
+      "segment": "10118000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "c629ed2e44cacc975ff9d0ec119f6c71261e5d406dbff192a729ad8976739b61",
+      "date": "2021-08-10",
+      "photo": "2192ee13518ea3483331e10c0e2a84c6b72c9fbee4e095e4842316a2c0718953",
+      "model": "bea06462b3e675a0e18c27bbdd101ee60851b7e0f6e1bb7593ab6232f4b3c15f",
+      "yaw": 2.887104,
+      "note": "The four-level tan block missed the horizontal office glazing, dark plinth and inset entrance on Front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-pacific-gray-front",
+        "model": "9040359a0eb7c725c8b0394d263147d0f2d5c9dc27a2e8893de5de5516cf86b8",
+        "note": "Restored the gray piers, charcoal base, two upper window bands and the pair at the left end. The Pacific canopy is approximate and its internal openings remain unresolved."
+      },
+      "view": "Street view from Front opposite the broad middle bay"
+    },
+    {
+      "id": "0002531",
+      "segment": "7361000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "8b24677fdf99888812134f211d6762ec01d7a9c8405a54e94f78aa741f6f44f5",
+      "date": "2022-06-08",
+      "photo": "3a44bc153e5b6c1bf1f41c21006c5a21dd545fcaec286afed96fb1242604c113",
+      "model": "add8013ff84e0dcbaa59c7a229b1c60e2bf989c5270a6850174310bbe35ac07a",
+      "yaw": 0.420878,
+      "note": "A flat dark image missed the depth of the tall pointed Battery entrance and misplaced the ground line on Jackson.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-pointed-entry",
+        "model": "8d4131317cd235287dd258f775953de56a992cb8bdb17b7447648b6d8596ff54",
+        "note": "Set the Battery and Jackson walls to the measured lines. Restored the tall pointed surround, inset door, horizontal window bands and Jackson utility door.",
+        "registration": {
+          "source": "8b24677fdf99888812134f211d6762ec01d7a9c8405a54e94f78aa741f6f44f5",
+          "x": 819.18,
+          "z": -431.28,
+          "yaw": 0.420878,
+          "recordedX": 817.89,
+          "recordedZ": -430.68
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8d4131317cd235287dd258f775953de56a992cb8bdb17b7447648b6d8596ff54",
+          "use": "Office in the city land use record DAGid_164823_20261208. The southwest office wing shares a land record with 0000899. The pointed entrance on Battery belongs to this wing. Camera moved 1.29 m east and 0.60 m north. The 3 sightlines including an adjacent wall fit within 0.28 m.",
+          "roof": "The 2023 USGS returns place the main deck at 15.66 m, the street edge near 16.4 m and the raised rear section at 19.70 m.",
+          "windows": "Dark piers separate broad gridded window groups. Three bays turn onto Jackson with low horizontal lights in the darker base.",
+          "doors": "The tall pointed opening near z -427.22 encloses the glazed Battery entrance. A small pale service door near x848 faces Jackson.",
+          "access": "Reached the pointed entrance and four other Battery bays plus the three Jackson windows and utility door. Reversed and walked 87.35 m on Battery and 87.55 m on Jackson both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0002531",
+      "segment": "7361000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "e68e05ea31c94a333ba72e34181df3f57b73f66dbf6e3de937f585943e1ea009",
+      "date": "2021-08-10",
+      "photo": "89e3ef577304ce3eb4c24d154d67743b169e34494ed81c7ada4c7a2278c27ddd",
+      "model": "41e7b1124e9d4121c388c866f51d1c6d0f70488988bb38c9e316608997332ceb",
+      "yaw": -1.827354,
+      "note": "A flat dark image missed the depth of the tall pointed Battery entrance and misplaced the ground line on Jackson.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-pointed-entry-service",
+        "model": "36c1630e1cd9939a31ef45168b5c7bffa9b9cff81ae49ea8b83046d44f0cedf6",
+        "note": "Aligned the Jackson wall with the surveyed line and restored the broad center frame between narrower side bays. The beige service door is also visible at the far left of photo 1289173264832596."
+      },
+      "view": "Street view from Jackson opposite the low horizontal windows"
+    },
+    {
+      "id": "0005528",
+      "segment": "7361000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "701b95144f9d4f158cd293f3bbc2a49bbb3ee50716550d42a5c7c52170e00076",
+      "date": "2021-08-10",
+      "photo": "6149487da958f3ac595abcd7914de0ca627ed4f15956f83463b85e8ee3d21840",
+      "model": "50ab7d631de74b5162169b1f26ce4c32595ae6215a03a5f1faccac08bd5d8915",
+      "yaw": -1.914198,
+      "note": "The regular commercial frontage missed the two entrances at the west end, dark shades and low flower boxes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-344",
+        "model": "cbc825bc35f33177ee62293b276aea0fb4dee97ae064ce0333a3cde199c249b0",
+        "note": "Moved the cream wall to the measured line and restored paired upper windows, two separate entrances, three sloping black awnings and flower boxes.",
+        "registration": {
+          "source": "701b95144f9d4f158cd293f3bbc2a49bbb3ee50716550d42a5c7c52170e00076",
+          "x": 861.31,
+          "z": -402.02,
+          "yaw": -1.914198,
+          "recordedX": 859.06,
+          "recordedZ": -402.88
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "cbc825bc35f33177ee62293b276aea0fb4dee97ae064ce0333a3cde199c249b0",
+          "use": "Office in the city land use record DAGid_76215_20261208. The office entrance marked 344 faces Jackson beside a second glazed entrance under the first shade. Camera moved 2.25 m east and 0.86 m south. The 3 sightlines including an adjacent wall fit within 0.24 m.",
+          "roof": "The 2023 USGS returns place the main deck at 21.94 m, the front edge near 23.58 m and localized raised sections near 24.8 m.",
+          "windows": "Four pairs of upper frames sit above three black awnings. Flower boxes mark the lower windows.",
+          "doors": "The recessed glass entrance at x853.75 and wood-framed pair at x857.75 agree within about 0.65 m across both photographs. Exact depths are approximate.",
+          "access": "Reached the two separate entrances and the windows beneath all three shades. Reversed and walked 87.55 m both ways along Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0005528",
+      "segment": "7361000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "e968d5e48e180d8773e1994e28e4e41accf42e6e49a26dfa31f3fc6832e6a788",
+      "date": "2022-06-08",
+      "photo": "d8acf59bf3503aba6466a8a12a23f5547de19a7033c85f032d15da33a74eb5f9",
+      "model": "dd20326f12806a2679061b06a6c3cacf246ee403c8d641152451a295be59ebb0",
+      "yaw": -1.571026,
+      "note": "The regular commercial frontage missed the two entrances at the west end, dark shades and low flower boxes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-344-flower",
+        "model": "4737f8ae50cd80fce25387cc7f501e9251e4992dcd165c39f83088a9ffd768a0",
+        "note": "Inset the left glass entrance and added the separate wooden pair under the first black shade, with low flower boxes under the three windows. The second view confirms the entrance spacing."
+      },
+      "view": "Street view from Jackson opposite the 344 entrance"
+    },
+    {
+      "id": "0005880",
+      "segment": "7361000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "fc8692572c3cb37e56cd4b9ae569c08093e65d7848b131642864f1004acf1350",
+      "date": "2024-10-18",
+      "photo": "ae233475a6f3773e5efa8de9f38dd9f3adc0985ec805ec08e25dc1972081983a",
+      "model": "69d21bad8e696b2d4a5c16f219e8c2f61936e1779ffebca1b0e859a3b93c4627",
+      "yaw": -2.917256,
+      "note": "The faded corner image left the street-level entrance, dark projecting fascia and windows flat against an uneven base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-jackson-tan",
+        "model": "45e4ff7979956ad68c63416361320d95b0bd309538da3fb44dc599f643278d3e",
+        "note": "Brought the tan corner wall to both measured lines. Added a corner recess, dark fascia, shuttered lower windows, paired upper frames and projecting cornice.",
+        "registration": {
+          "source": "fc8692572c3cb37e56cd4b9ae569c08093e65d7848b131642864f1004acf1350",
+          "x": 929.25,
+          "z": -409.85,
+          "yaw": -2.917256,
+          "recordedX": 926.16,
+          "recordedZ": -412.33
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "45e4ff7979956ad68c63416361320d95b0bd309538da3fb44dc599f643278d3e",
+          "use": "Office in the city land use record DAGid_76213_20261208. The office parcel turns the corner of Jackson and Front. Camera moved 3.09 m east and 2.48 m south. The 5 sightlines including an adjacent wall fit within 0.22 m.",
+          "roof": "The 2023 USGS returns place the main roof near 15.34 m and the cornice near 16.2 m. A small rear structure rises to 18.06 m.",
+          "windows": "Six upper frames on Front form a single, two pairs and a single on each level. Dark shutters flank the lower windows. Trees obscure part of the Jackson return.",
+          "doors": "The corner entrance is on Front near z -410.2 below the fascia. A second dark recess on Jackson is visible in photo 355241086208868, but its exact details remain open.",
+          "access": "Reached the Front entry and three other bays, then six Jackson bays. Reversed and cleared 87.35 m on Front and 87.55 m on Jackson both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0005880",
+      "segment": "7361000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "fb66edb425e088e7ad923d90775341e3b6041c4c071c0857b3bcf2c74c2a999a",
+      "date": "2021-08-11",
+      "photo": "dd6d33b0a5f46b146f309a3c1314a38cbcac031cfaed81d6c308f4f21a0e5eb0",
+      "model": "7fba9e72e7a697d179cfb05f628e78b777146676936486a049022bb1bf5a81ea",
+      "yaw": 2.993098,
+      "note": "The faded corner image left the street-level entrance, dark projecting fascia and windows flat against an uneven base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-jackson-tan-beige",
+        "model": "399fbe90f24b0c8efd2cd9637326b332ded59904611c268b358ae5b6c8f3e019",
+        "note": "Restored the tan brick, projecting dark fascia, shuttered lower windows and six upper openings. Trees obscure several Jackson bays. Their spacing and the depth of the Jackson recess remain approximate."
+      },
+      "view": "Street view from Front facing the corner brick wall"
     }
   ]
 }

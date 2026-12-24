@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750105001019',
+    image: 'frontkoret',
+    title: 'Koret Building on Front',
+    note: 'Two stories of brick, shallow arched windows, twin canopies and a stepped name panel.',
+    id: '0004477',
+    shot: '131836352460208',
+  },
+  {
+    code: '060750105001019',
+    image: 'frontfan',
+    title: 'Four arches on Front',
+    note: 'Tall arched openings replace a flat wall. The neighboring upper wall now stops at the surveyed join.',
+    id: '0014193',
+    shot: '320590873069464',
+  },
+  {
+    code: '060750105001019',
+    image: 'frontgrids',
+    title: 'Factory windows on Front',
+    note: 'Rebuilt the tall window grid and the ground-floor openings.',
+    id: '0008052',
+    shot: '1860766740933735',
+  },
+  {
+    code: '060750105001019',
+    image: 'jackson344',
+    title: '344 Jackson',
+    note: 'The projecting fascia runs above the entrance and grouped windows.',
+    id: '0005528',
+    shot: '1289173264832596',
+  },
+  {
+    code: '060750105001019',
+    image: 'batteryservice',
+    title: 'Battery Street return',
+    note: 'Restored the roof break and service frontage.',
+    id: '0002531',
+    shot: '141312788696679',
+  },
+  {
     code: '060750131013004',
     image: 'pacificfranklinblue',
     title: 'Blue corner on Franklin',
