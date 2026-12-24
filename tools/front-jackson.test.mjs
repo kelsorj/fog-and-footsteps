@@ -10,14 +10,17 @@ const source = read('street-detail')
 const streets = new StreetDetail(source, {})
 // Clip each gutter segment to the painted band in crossing coordinates.
 // The closest point on a curved return can be between the mesh vertices.
-function gutterLimits(mesh,[x, z, u, v], low, high) {
+function gutterLimits(mesh, [x, z, u, v], low, high) {
   const length = Math.hypot(u - x, v - z)
-  const dx = (u - x) / length, dz = (v - z) / length
-  const local = i => {
-    const a = mesh.positions[3 * i] - x, b = mesh.positions[3 * i + 2] - z
+  const dx = (u - x) / length,
+    dz = (v - z) / length
+  const local = (i) => {
+    const a = mesh.positions[3 * i] - x,
+      b = mesh.positions[3 * i + 2] - z
     return [a * dx + b * dz, b * dx - a * dz]
   }
-  let left = -Infinity, right = Infinity
+  let left = -Infinity,
+    right = Infinity
   for (let j = 0; j < mesh.gutter.length; j += 2) {
     let [a, b] = local(mesh.gutter[j])
     let [c, d] = local(mesh.gutter[j + 1])
@@ -47,7 +50,17 @@ test('Front terminates inside Jackson and the surveyed width reaches Davis acros
     const { roads } = streets.tile(key, src)
     assert.deepEqual(src, snapshot)
     const jackson = roads.filter(([n, , p]) => n === 'Jackson' && p[0][0] === 1030.41)
-    assert.deepEqual(jackson, [['Jackson', 12.8, [[1030.41, -403.4], [1016, -403.28], [926.1, -403.16]]]])
+    assert.deepEqual(jackson, [
+      [
+        'Jackson',
+        12.8,
+        [
+          [1030.41, -403.4],
+          [1016, -403.28],
+          [926.1, -403.16],
+        ],
+      ],
+    ])
     if (key === '3_-2') {
       const front = roads.find(([n, , p]) => n === 'Front' && p.at(-1)[1] === -500.4)
       assert.equal(front[1], 14.95)
@@ -61,12 +74,36 @@ test('all six Jackson crossing bands stay between the rendered gutters at Front 
   for (const key of ['3_-2', '4_-2']) {
     const [x, z] = key.split('_').map((i) => 250 * i)
     const t = streets.tile(key, read(key).r)
-    const mesh = curbMesh(x, z, t.roads, t.details, () => {}, () => 0, undefined, undefined, corners.get(key), arcs.get(key))
-    const marks = t.details.paint.filter(([a, b]) => a >= Math.max(900, x) && a < Math.min(1040, x + 250) && Math.abs(b + 404) < 12)
+    const mesh = curbMesh(
+      x,
+      z,
+      t.roads,
+      t.details,
+      () => {},
+      () => 0,
+      undefined,
+      undefined,
+      corners.get(key),
+      arcs.get(key),
+    )
+    const marks = t.details.paint.filter(
+      ([a, b]) => a >= Math.max(900, x) && a < Math.min(1040, x + 250) && Math.abs(b + 404) < 12,
+    )
     assert.equal(marks.length, 3)
     for (const p of marks) {
       const rs = []
-      paintCrossings({ save() {}, restore() {}, translate() {}, rotate() {}, fillRect(...args) { rs.push(args) } }, { paint: [p] })
+      paintCrossings(
+        {
+          save() {},
+          restore() {},
+          translate() {},
+          rotate() {},
+          fillRect(...args) {
+            rs.push(args)
+          },
+        },
+        { paint: [p] },
+      )
       assert.ok(rs.length)
       const [l, r] = gutterLimits(mesh, p, -1.49, 1.49)
       assert.ok(Math.min(...rs.map((a) => a[0])) >= l)

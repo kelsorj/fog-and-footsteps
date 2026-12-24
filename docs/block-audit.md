@@ -180,6 +180,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Jackson Street at Front and Davis | 1,541 | 0 | Checked the Jackson and Front intersection on foot and against city curb lines. Junction 24697000 meets the curb tolerance. |
 | Powhattan and the Nevada steps | 1,541 | 0 | The south crossing passed ten walks. The north connection is a stair in the photographs. Both curb checks remain outside tolerance. |
 | West Sansome between Pacific and Broadway | 1,547 | 6 | Six buildings passed including the Broadway corner. All 29 approaches stopped within 4 cm of the intended contact. |
+| Vista North and the Front Street drive | 1,547 | 0 | Compared the residential tower and booth. The 2023 survey places the booth roof at 6.31 m. Rechecked both drive paths and both arcade walks. |
+
+## Vista North and the Front Street drive
+
+At [Vista North](http://127.0.0.1:5175/blocks.html#060750105003000), the tower now has an open arcade and the drive has a smaller glazed booth. The [Gateway gallery](https://thegateway.com/gallery/) and 15 street views informed the residential and retail treatment. All 46 walks on the four crossings, sidewalks, arcades and drive finished within 3 cm of their endpoints. The 28 m outside sidewalk, 29 m covered walkway and both sides of the booth are clear. No new five-check approvals.
+
+Vista North on Jackson ([before](../public/audit/changes/vistawalk-before.png), [after](../public/audit/changes/vistawalk-after.png)) · The booth at the end of Front ([before](../public/audit/changes/vistabooth-before.png), [after](../public/audit/changes/vistabooth-after.png)) · East side of the drive ([before](../public/audit/changes/vistadrive-before.png), [after](../public/audit/changes/vistadrive-after.png)) · Vista North from Front ([before](../public/audit/changes/vistatower-before.png), [after](../public/audit/changes/vistatower-after.png))
 
 ## West Sansome between Pacific and Broadway
 

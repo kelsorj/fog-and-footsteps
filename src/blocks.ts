@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750105003000',
+    image: 'vistawalk',
+    title: 'Vista North on Jackson',
+    note: 'Five openings lead to the continuous arcade. The shops stand behind the walk.',
+    id: '0003629',
+    shot: '992790668178876',
+  },
+  {
+    code: '060750105003000',
+    image: 'vistabooth',
+    title: 'The booth at the end of Front',
+    note: 'Three white planters and two trees occupy the former projection of the booth.',
+    id: '0156698',
+    shot: '4028274847411580',
+  },
+  {
+    code: '060750105003000',
+    image: 'vistadrive',
+    title: 'East side of the drive',
+    note: 'The dark glazed booth has an angled end. The chain and paving details remain unresolved.',
+    id: '0156698',
+    shot: '396530446858909',
+  },
+  {
+    code: '060750105003000',
+    image: 'vistatower',
+    title: 'Vista North from Front',
+    note: 'The skyline uses the pale residential tower with projecting balconies. The park arch is still missing.',
+    id: '0003629',
+    shot: '200310452403702',
+  },
+  {
     code: '060750106002008',
     image: 'sansome825',
     title: '825 Sansome',

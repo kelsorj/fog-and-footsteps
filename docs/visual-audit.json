@@ -429301,6 +429301,276 @@
         }
       },
       "angle": 4
+    },
+    {
+      "id": "0156698",
+      "segment": "7361000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "3bfe4808551566bde204f75ab21ad9508ae796032416d72085e698243bffe086",
+      "date": "2024-10-18",
+      "photo": "e136e635db223c1f90a23bf74a5d509cc458a2f053dd7a222d2830459325dbef",
+      "model": "59c1c56f245b995c7fa076d71a63adae50e7f14d453025a1b73b3971d8975123",
+      "yaw": 1.2375092540835952,
+      "view": "Jackson facing the drive",
+      "note": "A flat residential front fills the planted area in the middle of the drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j3",
+        "model": "bf7bfd572b6bdf3250784863508391b44214b282f190fd4af2b4d148ccf31e97",
+        "note": "Three planted boxes and two trees replace part of the old projection. The traffic island and red curb remain unresolved."
+      }
+    },
+    {
+      "id": "0156698",
+      "segment": "7361000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "d7dec94b00495abfcbe53615b7fdd3b838f19400f807883d60f2c97041b7f832",
+      "date": "2022-06-08",
+      "photo": "c1299571442aef46eabfc4a728b0f349b9fb49ce91b3e065187583ec14cdda64",
+      "model": "e33d6bd2f4a3804b5ef565d0fb748c3d0e3d0ef994fcf3c1c0b582fcfff9025a",
+      "yaw": 1.4555157789213757,
+      "view": "Jackson facing the drive",
+      "note": "A flat residential front fills the planted area in the middle of the drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j8",
+        "model": "7190c140d3489186da7a9c4109d5b8db1c276cc5ff9e7d47103bbb66476a0606",
+        "note": "Retained the drive on both sides of the booth. The rear wall, paving and parked vehicles differ."
+      }
+    },
+    {
+      "id": "0156698",
+      "segment": "7361000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "75e621eaf537133abee7c35dcea671cba05d93ca12a56c5fef13e16265c3f497",
+      "date": "2024-10-18",
+      "photo": "285553a184b18759869dd72f31538edce241c0d979994f9dd2b5025bccb6b8a1",
+      "model": "e3a47ec582c417e3ce9db63c45fb5c9cdddb27f39baaa0c68544d5880183046d",
+      "yaw": 1.6748869733830076,
+      "view": "Jackson facing the drive",
+      "note": "A flat residential front fills the planted area in the middle of the drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j10",
+        "model": "cb18da98cd207db2dafe949472ae9c7407ceb6abdad138772a283dae6495ef9b",
+        "note": "The three planters are separate from the glazed booth. The 2024 image shows a red curb and bollards that still need measurements."
+      }
+    },
+    {
+      "id": "0156698",
+      "segment": "7361000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "19b59c7fa1a51082df8eb3630810b46bf7b248d7940e51d01dfd7865e2ad438e",
+      "date": "2024-10-18",
+      "photo": "d30c88c0c6f921822387fbc57dbce319c9496dfe4a57afe5676f1be7f24aa811",
+      "model": "e9cdd91ae8e8cc82f2d60abb4384fae457f3e9fe318ad56182552eccc0512307",
+      "yaw": 1.9714899849303893,
+      "view": "Jackson facing the drive",
+      "note": "A flat residential front fills the planted area in the middle of the drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j13",
+        "model": "b48ab7c3052eb678970fd239981f5b87fbd1cd5df7053b698ff0934bb5ea4b2c",
+        "note": "The short angled face has dark mullions beneath a roof at 6.31 m. The gate chain and access controls are unresolved."
+      }
+    },
+    {
+      "id": "0156698",
+      "segment": "7361000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "498eefcd5dac4a9563096556533b3dcbd57891341543a6a04fb9e715b3966104",
+      "date": "2024-10-18",
+      "photo": "0ed7778ab68b96ce84b774c08d7012a43c183472342286dc04b5dabe76b5d2fa",
+      "model": "27689be7305b67bf45824b152cd3ba6a0bafa4c6983e7bf414eac6640d6326e2",
+      "yaw": 2.097880865017284,
+      "view": "Jackson facing the drive",
+      "note": "A flat residential front fills the planted area in the middle of the drive.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j17",
+        "model": "06c4093bb3899cf4096f06737e69dad97ad1d6cce7f062c1d7992664f116f3bb",
+        "note": "Matched the short kickout and the trees on the island. The drive closure and the rear gables still need work."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "d2216ff1661b3717a2feb1376df17d7658f8bced166843df4690451b8cb58d29",
+      "date": "2021-08-10",
+      "photo": "f0aea65095cf5a34972db5d182e5ab3dc8456ebd3209475539f9ef38d5515177",
+      "model": "6075aa83d05690df13b7280ebde8bbba21b4e65f13f0b2a095badc4cab3c9385",
+      "yaw": 0.846419996073529,
+      "view": "Jackson facing Vista North",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j18",
+        "model": "2a909c6cb5026587608f30ec519f8e7963c69cf5c57ed27c9776ae18e3a94ce7",
+        "note": "The arcade is open at the corner and the glazing sits behind the white arch. The directional plaques are missing."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "8b4e8a3261bb5b1d7dc872e329b1fd8a0cd400718d185bc09926389de72803f3",
+      "date": "2022-06-08",
+      "photo": "3bedfb73edba051a138c1ade84ee882b06748a989cd96313d8e744f03792089a",
+      "model": "fdbdcccfc357c015e5e1b325ddbdd21c706baea5adf818c405801e17e0b63d83",
+      "yaw": 0.9252780749986664,
+      "view": "Jackson facing Vista North",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j20",
+        "model": "5d0b6dbe3477483bcdd53f0ba0a822eaca75159a24bedfcf2b3ec45c4532ef6f",
+        "note": "The west return remains open behind the Vista North lettering. The corner notices and curb color are unresolved."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "621e6dd3010497c4850a38452734b65c37d629d8cad88451754c22c22095a87b",
+      "date": "2021-08-10",
+      "photo": "d68f1be474a784b72c50b352e79cb43e59735bd7fa2fe8badbe0130bd0cde3fb",
+      "model": "5e2b52dff35c527d21dfde7bc4b5deb0e112df5c60e0e54d47371416e5a4d1ef",
+      "yaw": 1.1250560079302134,
+      "view": "Jackson facing Vista North",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j21",
+        "model": "e504697e974221913e0fc98ed65fe22e4215fe351d259e99465ed4b091894240",
+        "note": "Restored five arched openings, the glass shop line and a clear walk toward the drive. The residential entrance is not identified."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "4e1c55f11fcd4c3cc1ece7f451bbf691fec5895b6789a075df512b0be4939cf6",
+      "date": "2022-06-13",
+      "photo": "4c5f3f6e52be6745a3147992ab8b50f99234d7cda76bfa7031dff7c29fa2e4fb",
+      "model": "78157e9f61c61c35db90f76afabf06478127f86a4deef5cb9e3249b8bbb27bba",
+      "yaw": 1.3316992126666196,
+      "view": "Jackson facing Vista North",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j24",
+        "model": "6497a59d469af20346875dead1d1f2611580229cb8e5ba413c2f045970f8345e",
+        "note": "The balconies now project over the arcade, with the first dark band above the arches. Verify the upper window returns."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "3aa05ba524fbf7917c09235905927d1ecfb741da911770985ccba0c32e56b06c",
+      "date": "2021-08-10",
+      "photo": "a17b17874f7dfd480180071a4208845f925de2ff20002281c3176ea3aee3e54f",
+      "model": "9c94011b8b29bb5b3660fca99a8f57f5a7cd0e3374d9316d4b5833a423f4c707",
+      "yaw": 1.609574691498647,
+      "view": "Jackson facing Vista North",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j28",
+        "model": "9d6d3a4ff59b07b08d68af937fa12d87a76033b92e906775cf6a5e08abc371e8",
+        "note": "The five Jackson openings run behind the tree line. The glazing and positions of doors in the shade remain approximate."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "e39e2f773cdfadeb9ab2a6896d58a5ba99fb53c2fcea24e1892766ac7ed8406c",
+      "date": "2022-06-08",
+      "photo": "bfbbec2433f650cb8f5a05288a5cc2d2fecb226a1b2678d6cbe6b068d2d6d940",
+      "model": "8e338bf1492b7b5f47a55872dd6aa90aaa537f08fd35112133349e2fcf17da1a",
+      "yaw": 1.7861348968895747,
+      "view": "Jackson facing Vista North",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j31",
+        "model": "dda1efce7430646517e57c506e8e39b9470fbf769b83956dd4c57a0ecf8dca09",
+        "note": "The closer view shows dark glass under the arcade. A van obscures the lower panels and sill."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "db072ea3df7cb1cefd9c77be9c28fc7942a5448283805cca212aafc26a3cb79f",
+      "date": "2022-06-13",
+      "photo": "4c888d3392bb9f8d9c6954516ff6051ed77a750b79124f30cf4b0f5725cad0fc",
+      "model": "f84d9964fc8e642e1ef34de0292decab1b276e861937e774d05b3b2b1817dff8",
+      "yaw": 2.1001333169120415,
+      "view": "Jackson facing Vista North",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-j35",
+        "model": "9cd5effcb328fb33f2884f5877bef17f25c8c29366572cf8e6be23b97db39733",
+        "note": "The Jackson shops sit back under shaded arches. Check the connection to the low eastern structure."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "087214d56191e181ea8ea5bbe05c767dc8aa769fee178170e828dff3b4e83ede",
+      "date": "2022-12-08",
+      "photo": "19cf1a2250032a40df502634036e64bf216e1d842b0402778e6feec72f885d5a",
+      "model": "8b7b6a36bcfac01295a7b1e26b57761386385d563e14709e0378514a706b1db0",
+      "yaw": 1.417869186471796,
+      "view": "Front Street looking south",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-north0",
+        "model": "444b6e002157e220bc62ad861a8994633e7c74e019d021d445bb080bf9dbd510",
+        "note": "The pale tower and repeated balcony slabs replace the blue curtain wall above Front. The top frame is not fully resolved."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "e73b2717fda9b18e69364e5ee0449352fd774e945c0a7863b99611530dc89f12",
+      "date": "2022-12-08",
+      "photo": "1854c2f71350d89e79bb816039c278ade1d2b60755a2553b2cb4c232598ceb11",
+      "model": "71c78621c5d6300dd78458642764ac68db0945c7b8e58d9418599718c297adfa",
+      "yaw": 1.3904811795388388,
+      "view": "Front Street looking south",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-north1",
+        "model": "5beafb09e1cb56d60d98b6dced2bd16535e9e557cd79e9d82930dd43507085e7",
+        "note": "Checked the skyline from the north against the December 2022 image. Roof equipment and the open frame remain approximate."
+      }
+    },
+    {
+      "id": "0003629",
+      "segment": "7360000",
+      "baseline": "e03313b58a57d23da30dd4a3936cf63ca8c22dff",
+      "source": "66e3dd521017a41a1355d6893181c1ff3fdd47cd4f57ba32270ce61820f1041c",
+      "date": "2022-06-13",
+      "photo": "52d71acf64cf11f5f3189bbe8ad1b30e37e03c58d25213a5f983286f7533d068",
+      "model": "a89070ddf2a3307003003d1a971d439b073cbdc25422750bb5859f4efbbaea51",
+      "yaw": 1.3156871533360504,
+      "view": "Front Street looking south",
+      "note": "A solid blue glass office wall replaces the arcade and residential tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vista-north-north2",
+        "model": "8542becbc59bcbf29bfff231dce7c1c7b53222797504729959c04f51c21197ef",
+        "note": "The lighter central wall and recessed flank glazing separate the repeated balconies. The park arch and other towers still differ."
+      }
     }
   ]
 }

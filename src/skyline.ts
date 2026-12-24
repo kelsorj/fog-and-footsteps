@@ -1,3 +1,4 @@
+import { isVistaNorth, vistaSkyline } from './vistaNorth'
 import { marketFront } from './marketBuildings'
 import * as T from 'three'
 import {
@@ -462,7 +463,8 @@ export class Skyline {
     ])
     for (const lot of this.lots.values()) {
       if (!lot.site) {
-        highRise(b, lot)
+        if (isVistaNorth(lot)) vistaSkyline(b)
+        else highRise(b, lot)
         continue
       }
       const part = new Batch(terrain, finish)
