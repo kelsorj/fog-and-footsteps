@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110021002',
+    image: 'vannessrecess',
+    title: 'Van Ness recessed entry',
+    note: 'A low wall below three projecting upper bays leaves the sidewalk passable. The entrance is recessed under a shallow arch.',
+    id: '0011786',
+    shot: '1143349816555270',
+  },
+  {
+    code: '060750110021002',
+    image: 'vannessarch',
+    title: 'Broadway corner stairs',
+    note: 'The inset stairs lead to a dark double door under a pale arch. The commercial return remains open for review.',
+    id: '0012426',
+    shot: '649985530247537',
+  },
+  {
     code: '060750130011007',
     image: 'vallejostop',
     title: 'Vallejo boarding islands',

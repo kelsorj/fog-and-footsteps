@@ -166,6 +166,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Van Ness at Pacific | 1,515 | 0 | Walked both sides of Van Ness and crossed at Pacific. The east path clears near the curb. |
 | Lyon plaque flight at Vallejo | 1,515 | 0 | Confirmed 14 rises below the plaque and tested both sides uphill and downhill. |
 | Van Ness at Vallejo toward Green | 1,515 | 0 | Walked both platforms in both directions and crossed both sides of Vallejo, north Broadway and south Green. Checked car routes and no parking on the four new approaches. |
+| Van Ness just south of Broadway | 1,516 | 1 | Removed two false obstructions below projecting bays and tested the recessed doors and east sidewalk. One of two fronts passed. |
+
+## Van Ness just south of Broadway
+
+On [Van Ness south of Broadway](http://127.0.0.1:5175/blocks.html#060750110021002), compared two buildings in eight street views. Ground-level walls sit behind the projecting bays. The east walk at x −1157.8 previously stopped at z −574.29. Both directions now clear more than 75 m. Both entrances were checked. One building passed all five checks. The Broadway storefront and two tighter walking lines remain open.
+
+Van Ness recessed entry ([before](../public/audit/changes/vannessrecess-before.png), [after](../public/audit/changes/vannessrecess-after.png)) · Broadway corner stairs ([before](../public/audit/changes/vannessarch-before.png), [after](../public/audit/changes/vannessarch-after.png))
 
 ## Van Ness at Vallejo toward Green
 

@@ -426106,6 +426106,175 @@
         "note": "The four upper openings follow the 2025 wall. The game tree hides the middle pair. The unshifted angle and the approximate floral band need review."
       },
       "view": "Street view from Pacific at Cheese Plus along the north end of the painted wall"
+    },
+    {
+      "id": "0011786",
+      "segment": "13163201",
+      "baseline": "9fc3a11fa45bc1955fde4c7d370da44855240463",
+      "source": "068070d7e7640d0d076c0970136613d8c85be46f47b9921b6686affcbd9f3959",
+      "date": "2022-06-09",
+      "photo": "df6a760b59d68dd860902f92817688a4875c260844cc330acadbaa3ae541a200",
+      "model": "305a14ae25cfec34f7fdae59bda5086a2187384b40b342fc4342310cd492da6d",
+      "yaw": 0,
+      "note": "Three separate doors stood in projections that extended down to the sidewalk. The photograph shows a single central recess beneath the middle bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-bays-v123",
+        "model": "de8a99710262f6cc95d72ed40ae4aa01c857cec7a1a714cfd13cc67753bd142e",
+        "note": "The paired glazed entry stands behind a low arch and steps. Broad windows flank it, and the three projecting bays start above the continuous street wall. Mapillary 1143349816555270 by GoProMAX3M on 2022-06-09. Camera adjustment 2.24 m.",
+        "registration": {
+          "source": "068070d7e7640d0d076c0970136613d8c85be46f47b9921b6686affcbd9f3959",
+          "x": -1162.08,
+          "z": -569.17,
+          "yaw": 0,
+          "recordedX": -1162.88,
+          "recordedZ": -571.26
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "de8a99710262f6cc95d72ed40ae4aa01c857cec7a1a714cfd13cc67753bd142e",
+          "use": "The residential parcel has one shared stair entrance, a narrow service door and two upper levels over a windowed base.",
+          "roof": "Three projecting bays carry a dark cornice below the taller gray corner. The median 2023 USGS elevation over the front rooms is 58.44 m.",
+          "doors": "Steps lead back through the shallow central arch to dark glazed doors. The narrow secondary door sits beside the north party wall.",
+          "windows": "Dark trim surrounds wide divided ground windows and three angled bay groups on two upper floors. A fire escape links the center and south bays on the cream front.",
+          "access": "Walked over 75 m toward Pacific and back on the east sidewalk in the full game. The raised bays no longer block it. The isolated movement test also reached the door up the steps and returned."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0011786",
+      "segment": "13163201",
+      "baseline": "9fc3a11fa45bc1955fde4c7d370da44855240463",
+      "source": "048c2734180e1b8cc98c8f287245d45c0573ff3bd1ff2b24993d6d5f88c90a51",
+      "date": "2022-06-09",
+      "photo": "92092b4433bff3e595c995c39efbe32a305caf2d6428bf79f65e8b1f1577f661",
+      "model": "0d43d381c27a31e3a21c07f1f65916375556b9293f697caaac5c0221ba1f8f07",
+      "yaw": 0,
+      "note": "Individual doors occupied the lower ends of the bays, including the position of a broad divided window beside the fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-bays-v148",
+        "model": "b64467bdf71a68fbcf62129fe4da7c92e420824de5135918aec0fbe3b85e2b67",
+        "note": "A dark-framed window stands just south of the recessed entry. The angled bay, landing and sloping escape are overhead. The young street tree is absent. Mapillary 5299058010198163 by GoProMAX3M on 2022-06-09. Camera adjustment 2.01 m."
+      },
+      "view": "Street view from the south end of the cream building on Van Ness"
+    },
+    {
+      "id": "0012426",
+      "segment": "13163201",
+      "baseline": "9fc3a11fa45bc1955fde4c7d370da44855240463",
+      "source": "837eef8c60faf45a6cc17b127a6b539e2430746896899ff6318915607c728a66",
+      "date": "2022-06-09",
+      "photo": "4c90ea9b6644116829b79f78f271119cdc678a5f18922aa8f0cc11008a4bdfbd",
+      "model": "c4b520a12db98dc0b570366dd972159077110f607814d76c361d6bea4dec2a7d",
+      "yaw": 0,
+      "note": "A repeated row of dark shop doors and red canopies replaced the pale arch and stairs on the sloping side of the corner building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-bays-v149",
+        "model": "b9f7a5800ff84d9359ab0111415d318a09a15df9b327e019a58ca97c7ac64daf",
+        "note": "The arch opens to steps behind the gray wall. Low windows cross the dark plinth and the bays project above the walk. The separate shop entrance and canopy supports on Broadway need a closer access check. Mapillary 649985530247537 by GoProMAX3M on 2022-06-09. Camera adjustment 2.40 m.",
+        "registration": {
+          "source": "837eef8c60faf45a6cc17b127a6b539e2430746896899ff6318915607c728a66",
+          "x": -1161.77,
+          "z": -583.71,
+          "yaw": 0,
+          "recordedX": -1162.6,
+          "recordedZ": -585.96
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0012426",
+      "segment": "13163201",
+      "baseline": "9fc3a11fa45bc1955fde4c7d370da44855240463",
+      "source": "a68c3a356676fb0e6a1e6408259fef4c9db1d9580c5565b9274d9b197bf07c98",
+      "date": "2022-06-09",
+      "photo": "ceea583caea228f43035ce567dcd318b98282d6d3d4ef169f8eec606500919ce",
+      "model": "aedf627d12ffff9790cba9645069bf0ed79010cc5b1cb6089a5f847e21a27504",
+      "yaw": 0,
+      "note": "The last red canopy projected over dark double doors where the photograph shows framed windows and a dark basement band.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-bays-v124",
+        "model": "52d17f42e5316795e02de7ee808ad8fafbe3e06eb61ee13f0e1f71787c9cb01b",
+        "note": "Two groups of white-trimmed windows and a basement light continue to the party wall. The narrow service door belongs to the cream building on the right. Mapillary 114780457981555 by GoProMAX3M on 2022-06-09. Camera adjustment 1.95 m."
+      },
+      "view": "Street view from the shared wall at the uphill end of the gray Van Ness building"
+    },
+    {
+      "id": "0012426",
+      "segment": "13163201",
+      "baseline": "9fc3a11fa45bc1955fde4c7d370da44855240463",
+      "source": "ae3e23ca4c2358729eb7f820a701756a5031f8fccb38d878250845921453e3e0",
+      "date": "2022-06-10",
+      "photo": "0e432eb8350514a9f79bf6b54600a31f776fd33326bf63eea2dcf4e70fa3fd68",
+      "model": "f1b461e04f09820f66e5b29158eae520880ea2799cb0221b5916d7aa0cf57666",
+      "yaw": 0.2754066655869768,
+      "note": "The corner had a line of shop canopies at grade and a straight roof edge. The neighboring bays continued down to the sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-bays-v143",
+        "model": "d0880aec84af0cfa6151cde1f426ff82251ff1ace5b136b800ebbbc5bd062be0",
+        "note": "The roof steps down from the gray corner to the cream building. Each frontage has three raised bays and one main arched entrance. Median planting and street trees differ from the photograph. Mapillary 445119024441537 by GoProMAX3M on 2022-06-10."
+      },
+      "view": "Street view from across the Van Ness median toward both buildings at 1.6×"
+    },
+    {
+      "id": "0012426",
+      "segment": "13163201",
+      "baseline": "9fc3a11fa45bc1955fde4c7d370da44855240463",
+      "source": "36582694bce4a235116e052a515338227f36df86ba5da2be2b0f604a32a5b3a7",
+      "date": "2025-08-20",
+      "photo": "eba7621e04e616ba99fa0ce01a8693c69de4a473927483f12d2a04f8e4de482e",
+      "model": "d36918a8595ed869fed3059a0d2e27466e88dbac7281534b0176ba83d5e3d315",
+      "yaw": 1.5707963267948966,
+      "note": "Multiple small doors and blank house windows replaced the shop and its blue entrance awning.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-bays-n210",
+        "model": "28280c5acca35a868a39e885972872acf1775861ed7b19c706d729d698e56f4b",
+        "note": "The upper bay rises above a dark shop wall. The blue canopy is over the central opening. The lettering and two thin support posts remain unresolved. Mapillary 3101041806734789 by marker_geo1 on 2025-08-20."
+      },
+      "view": "Street view from Broadway toward the shop awning"
+    },
+    {
+      "id": "0012426",
+      "segment": "13163201",
+      "baseline": "9fc3a11fa45bc1955fde4c7d370da44855240463",
+      "source": "2b9d1e83b6dabaca176dc3edc69877d9515ebd73d7ba7cb066772f44a8686675",
+      "date": "2025-08-20",
+      "photo": "15a6f5242554b89adaa8393c498129c76030cecaf1e757effcfe3fe114cb2a08",
+      "model": "1763437350fa003f92db5e01c3277199a70487f17aef57628b80d1096f595479",
+      "yaw": 1.5707963267948966,
+      "note": "Individual doors occupied the space of the display window beside the side passage. The landing and escape were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-bays-n218",
+        "model": "eaa48579fea36a56785bb18f5b6e18ec09822d50b3d956345f0a5851bd98e0fb",
+        "note": "Three display panes face Broadway beside the passage. An iron landing and diagonal fire escape sit between raised bays. The gate across the passage remains unverified. Mapillary 692989357120570 by marker_geo1 on 2025-08-20."
+      },
+      "view": "Street view from the eastern end of the shop on Broadway"
+    },
+    {
+      "id": "0012426",
+      "segment": "13163201",
+      "baseline": "9fc3a11fa45bc1955fde4c7d370da44855240463",
+      "source": "6ffcc86fd30ec69ce9b815b910af2d6a034543439bd436bba6a572ec141745aa",
+      "date": "2025-08-20",
+      "photo": "9c1843d215534e837816c6d5d800aee44efad192ca5c8533c702ba2adad8d160",
+      "model": "991230251e5f3808a9b6d0fb0d47b415e0bae8eef39449fc7ae132252d1096dd",
+      "yaw": 1.5707963267948966,
+      "note": "Doors and dark window bays rose from the pavement in place of the shop windows below the corner bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-bays-n220",
+        "model": "e7654857da67e38412bb573df0d1d3b86e1f41294e485d705865ee62367304cf",
+        "note": "The windows share a dark base beneath raised white-trimmed bays. The blue sign band is approximate. Its text and the lamp position are unresolved. Mapillary 727294990344886 by marker_geo1 on 2025-08-20."
+      },
+      "view": "Street view from Broadway near the Van Ness return"
     }
   ]
 }
