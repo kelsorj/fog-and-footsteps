@@ -2994,8 +2994,17 @@ async function start() {
     if (c.code === '060750254023006')
       el('actions').append(link('Explore market ↗', './#alemany-market'))
     if (c.image === 'goldman') el('actions').append(link('Explore courts ↗', './#goldman-tennis'))
-    for (const button of el('switches').children)
+    const choices = el('switches')
+    for (const button of choices.children)
       button.setAttribute('aria-pressed', String(button.getAttribute('data-view') === c.image))
+    // Scroll only the list. Selecting a block must not move the whole page.
+    const active = choices.querySelector('button[aria-pressed="true"]')
+    if (active) {
+      const bounds = choices.getBoundingClientRect()
+      const item = active.getBoundingClientRect()
+      if (item.top < bounds.top || item.bottom > bounds.bottom)
+        choices.scrollTop += item.top - bounds.top - (bounds.height - item.height) / 2
+    }
   }
   for (const c of changes) {
     const b = document.createElement('button')
@@ -3017,10 +3026,10 @@ async function start() {
       render()
       el('results').scrollTop = 0
     }
-  show(changes.find((c) => c.code === selected) ?? changes[0])
-  filter()
   el('message').hidden = true
   document.querySelector('main')!.hidden = false
+  show(changes.find((c) => c.code === selected) ?? changes[0])
+  filter()
 }
 void start().catch((e) => {
   el('message').textContent = 'Cannot load the block inventory. ' + e.message

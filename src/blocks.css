@@ -144,6 +144,11 @@ p {
 }
 #switches {
   margin-top: 14px;
+  max-height: 9rem;
+  overflow-y: auto;
+  scrollbar-color: var(--line) transparent;
+  padding: 4px;
+  margin-inline: -4px;
   gap: 7px;
 }
 #switches button {
