@@ -181,6 +181,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Powhattan and the Nevada steps | 1,541 | 0 | The south crossing passed ten walks. The north connection is a stair in the photographs. Both curb checks remain outside tolerance. |
 | West Sansome between Pacific and Broadway | 1,547 | 6 | Six buildings passed including the Broadway corner. All 29 approaches stopped within 4 cm of the intended contact. |
 | Vista North and the Front Street drive | 1,547 | 0 | Compared the residential tower and booth. The 2023 survey places the booth roof at 6.31 m. Rechecked both drive paths and both arcade walks. |
+| Upper Nevada and the Powhattan corners | 1,550 | 3 | Two of three new east fronts passed. The red corner now clears the extended route through the east ramp. |
+
+## Upper Nevada and the Powhattan corners
+
+On [east Nevada](http://127.0.0.1:5175/blocks.html#060750252003011) and [west Nevada](http://127.0.0.1:5175/blocks.html#060750252003010), rebuilt the last six houses below Powhattan. Three passed the five checks. Moving the red corner back 1.2 m cleared the east landing. All ten longer crossing probes now travel 15.96 m or more with under 14 mm of sideways drift. Retested eleven approaches and both sidewalks.
+
+Red Powhattan corner ([before](../public/audit/changes/powhattanred-before.png), [after](../public/audit/changes/powhattanred-after.png)) · Nevada door hood ([before](../public/audit/changes/nevadahood-before.png), [after](../public/audit/changes/nevadahood-after.png)) · Yellow hip on Nevada ([before](../public/audit/changes/nevadahip-before.png), [after](../public/audit/changes/nevadahip-after.png)) · Blue projection on Nevada ([before](../public/audit/changes/nevadamint-before.png), [after](../public/audit/changes/nevadamint-after.png))
 
 ## Vista North and the Front Street drive
 

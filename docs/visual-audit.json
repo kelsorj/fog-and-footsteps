@@ -429571,6 +429571,204 @@
         "model": "8542becbc59bcbf29bfff231dce7c1c7b53222797504729959c04f51c21197ef",
         "note": "The lighter central wall and recessed flank glazing separate the repeated balconies. The park arch and other towers still differ."
       }
+    },
+    {
+      "id": "0120415",
+      "segment": "10719000",
+      "angle": 4,
+      "baseline": "4fced5a1b708ee19ab88c58478c377b3a16e554b",
+      "source": "4cccdc0033865b00d8860b664ddc023e4c3b8a5f24969177bcce60738c8aa70b",
+      "date": "2023-10-10",
+      "photo": "f6182a243ef3c20c670767bd7ea400e5c6650eee5e96db5cbfc82bb8cbf4fe32",
+      "model": "f54caca638a6155cbfcd6f71c9367be320b7aff6be2f85e8e524e8327c5028cb",
+      "yaw": 0.8154692392857427,
+      "note": "The old corner had two rows of beige sash windows on both streets, a flush pale door and no double garage. The footprint crowded the eastern crossing ramp.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powhattan-red-corner",
+        "model": "0bc6b592439072ec2329291712120ecad69cbd4a7b1950683ae2976fa528eee4",
+        "note": "Rebuilt the red Powhattan frontage with a shallow upper bay, screened recess and wide garage. On Nevada the barred lower sash and utility meters sit below the white-trimmed upper slider. The setback follows the west wall returns at about 8.2 m from the Nevada axis. Mapillary views 140176182518773 and 1813771489077857 by marker_geo show the front on 10 October 2023. Camera adjustment 2.91 m.",
+        "registration": {
+          "source": "4cccdc0033865b00d8860b664ddc023e4c3b8a5f24969177bcce60738c8aa70b",
+          "x": -1060.93,
+          "z": 5520.65,
+          "yaw": 0.8154692392857427,
+          "photoYaw": 0.8154692392857427,
+          "zoom": 1.16,
+          "lowRise": true,
+          "recordedX": -1059.78,
+          "recordedZ": 5517.98
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0bc6b592439072ec2329291712120ecad69cbd4a7b1950683ae2976fa528eee4",
+          "use": "Residential DAGid_27516_20261208. The garage, recessed private entry, upper residential windows and utility meters match the corner parcel.",
+          "doors": "A recessed screen lies left of a wide red garage with white horizontal divisions on Powhattan. The Nevada side has no street entrance.",
+          "windows": "The upper Powhattan bay has a front slider and narrow return. Two more upper lights lead toward the corner. The Nevada slider sits above a barred lower light.",
+          "roof": "The modeled flat roof matches the 2023 USGS median of 62.99 m from 95 returns in the sampled strip.",
+          "access": "Reached the entry recess at (-1047.16, 5530.99), garage at (-1052.26, 5529.05). Walked back to the start of each approach. Ten crossing walks now clear the red corner, including both 0.65 m extensions beyond the ramps. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada."
+        }
+      }
+    },
+    {
+      "id": "0127026",
+      "segment": "10717000",
+      "angle": 4,
+      "baseline": "4fced5a1b708ee19ab88c58478c377b3a16e554b",
+      "source": "c114183a945b860dd23bace3a348d094b8ede523f001db17b27626f95a596aa0",
+      "date": "2023-10-10",
+      "photo": "066e340fdb9b3480a99b13ab8d6893bedd021a5cf5cf404e02bfca3914e4d444",
+      "model": "c01774cee25dd58947fcc8f7080c2d7c3f493732009a4a93fb3b20d460574641",
+      "yaw": -3.1218428398778024,
+      "note": "A flat green wall with six matching window groups lacked the left garage, blue front gable, smaller rear gable and hedge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powhattan-blue-corner",
+        "model": "f2bab21e93f4d1a954ae95d1dd7a7b04e40ea52e5f6ef1aced8653892d0d1682",
+        "note": "Added blue-gray siding, dark divided lights, a paneled garage, intersecting roof ridges and a low hedge. The raised rear gable uses the 64.75 m upper decile of 29 returns. The side opening on Powhattan is shadowed, so the entrance behind it remains unresolved. Mapillary views 1378064063093621 and 1813771489077857 by marker_geo show the front on 10 October 2023. Camera adjustment 1.99 m. The modeled gable ridge matches the 2023 USGS median of 62.59 m from 22 returns in the sampled strip. Reached the garage at (-1075.52, 5533.28). Walked back to the start of each approach. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada.",
+        "registration": {
+          "source": "c114183a945b860dd23bace3a348d094b8ede523f001db17b27626f95a596aa0",
+          "x": -1067.3,
+          "z": 5530.69,
+          "yaw": -3.1218428398778024,
+          "photoYaw": -3.1218428398778024,
+          "zoom": 1,
+          "recordedX": -1065.83,
+          "recordedZ": 5529.35
+        }
+      }
+    },
+    {
+      "id": "0141635",
+      "segment": "9535000",
+      "angle": 4,
+      "baseline": "4fced5a1b708ee19ab88c58478c377b3a16e554b",
+      "source": "cb6162cc50b38860a7355521a7026b4821067d5b85cefca3a6e9d93b05400c35",
+      "date": "2023-10-10",
+      "photo": "b6e7ec302b96ef457244c3037be49047ef83270b92f380fdeafa9d1632319f6d",
+      "model": "266f4e475c8dbd36bfb31a7d16bbaa220fff550a024b362e8248e3ba9056e778",
+      "yaw": 0.033173879072505845,
+      "note": "Two nearly blank beige walls with dark ground doors omitted the elevated entry, stepped roof, broad upper windows and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nevada-gray-canopy",
+        "model": "82270bba13bdf1f4a4d7a96fe7b22761114cf9c0044e13fb91c7b4378af621fb",
+        "note": "Set a gray house behind a short stair with an ivory canopy, broad left window and white garage beneath the right light. An additional view from upslope shows the right sash and dark entry. Foliage still conceals the foot of the stair. Mapillary views 716413697073260 and 1066675624337872 by marker_geo show the front on 10 October 2023. Camera adjustment 2.15 m.",
+        "registration": {
+          "source": "cb6162cc50b38860a7355521a7026b4821067d5b85cefca3a6e9d93b05400c35",
+          "x": -1068.65,
+          "z": 5537.79,
+          "yaw": 0.033173879072505845,
+          "photoYaw": 0.033173879072505845,
+          "zoom": 1,
+          "lowRise": true,
+          "recordedX": -1067.51,
+          "recordedZ": 5535.97
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "82270bba13bdf1f4a4d7a96fe7b22761114cf9c0044e13fb91c7b4378af621fb",
+          "use": "Residential DAGid_27515_20261208. The elevated private entrance and garage with domestic windows above match the residential parcel.",
+          "doors": "A dark door under an ivory hood stands at the head of a flight, with a light garage door downhill to its right.",
+          "windows": "A broad white-trimmed upper group on the left is separated by the elevated landing from the smaller right group. Panorama 1066675624337872 clears the tree from the right light and shows the small low left sash.",
+          "roof": "The modeled flat roof matches the 2023 USGS median of 60.40 m from 41 returns in the sampled strip.",
+          "access": "Reached the stair landing at (-1055.22, 5538.70), garage at (-1057.09, 5540.58). Walked back to the start of each approach. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada."
+        }
+      }
+    },
+    {
+      "id": "0147028",
+      "segment": "9535000",
+      "angle": 4,
+      "baseline": "4fced5a1b708ee19ab88c58478c377b3a16e554b",
+      "source": "0bc56a0a323f0c1f6636d7951c93ef371aa6f21d3bcbe6498b802200d2c0aaaf",
+      "date": "2023-10-10",
+      "photo": "b5dc3c112abb676b52fa444833718e890e618c53fb41dd3231cdcf16c49eb9be",
+      "model": "dcc40794ac5a8224ca323eaabc4cce33bf70d8e2089ace71ffd41c5de2720565",
+      "yaw": -3.0272447344404942,
+      "note": "A tall narrow wall occupied the stair line, hiding a low garage and a yellow upper room beneath a hipped roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nevada-yellow-hip",
+        "model": "2b770fd9abe74a1565ea311c17aa4ced718e567f4f5225e309383d2b3192c267",
+        "note": "Replaced the projecting stub with a long stair and a recessed high doorway. Added the yellow room above the garage, white sash trim, hipped roof and right wing. A parked car hides the bottom of the garage. Mapillary views 240802302319880 and 716413697073260 by marker_geo show the front on 10 October 2023. Camera adjustment 2.15 m. The modeled hip ridge matches the 2023 USGS median of 62.41 m from 21 returns in the sampled strip. Reached the upper entrance at (-1080.91, 5540.85), garage at (-1079.70, 5538.68). Walked back to the start of each approach. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada.",
+        "registration": {
+          "source": "0bc56a0a323f0c1f6636d7951c93ef371aa6f21d3bcbe6498b802200d2c0aaaf",
+          "x": -1070.41,
+          "z": 5542.18,
+          "yaw": -3.0272447344404942,
+          "photoYaw": -3.0272447344404942,
+          "zoom": 1,
+          "recordedX": -1069.08,
+          "recordedZ": 5540.49
+        }
+      }
+    },
+    {
+      "id": "0079747",
+      "segment": "9535000",
+      "angle": 4,
+      "baseline": "4fced5a1b708ee19ab88c58478c377b3a16e554b",
+      "source": "89c809504dfac43e5d9fd7bc33f247f7ab2c7a4c3f957a0552ccfaa61bc3c3d0",
+      "date": "2023-10-10",
+      "photo": "54de4c9adbdaf60c9187edb924bc1d1be51f252ff6920c355e30fb1136a197bf",
+      "model": "374a71aa6750f64c571d386db9ab1a600a9acd276aae9040b813935a5650173a",
+      "yaw": -2.938019577953107,
+      "note": "The blue upper projection and pale wall were already recognizable. The red glazed door was lost in shadow and the neighboring stair appeared as a tower beside the planter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nevada-mint-box",
+        "model": "6443787d42ae7d93d18d7d93c0796672fd2a029c6b366c0c4e4d88a3ae59b744",
+        "note": "Rebuilt the pale mint wall and projecting blue upper bay, with a recessed red glazed door, concrete stair and dark garage. The planter and stair rails are simplified. The top edge is cropped in this view and visible beside the yellow stair in panorama 240802302319880. Mapillary views 316486577663511 and 295741163351265 by marker_geo show the front on 10 October 2023. Camera adjustment 1.56 m.",
+        "registration": {
+          "source": "89c809504dfac43e5d9fd7bc33f247f7ab2c7a4c3f957a0552ccfaa61bc3c3d0",
+          "x": -1071.44,
+          "z": 5547.53,
+          "yaw": -2.938019577953107,
+          "photoYaw": -2.938019577953107,
+          "zoom": 1,
+          "recordedX": -1070.4,
+          "recordedZ": 5546.37
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6443787d42ae7d93d18d7d93c0796672fd2a029c6b366c0c4e4d88a3ae59b744",
+          "use": "Residential DAGid_27442_20261208. The planter, concrete stair to a private entry, garage and broad domestic windows support residential use.",
+          "doors": "Steps lead to a glazed red door set back beneath the upper projection. A dark vehicle door occupies the separate recess on the left.",
+          "windows": "Three dark-framed upper lights span each of the pale mint and projecting blue sections. The lower three-part sash is to the right of the door.",
+          "roof": "The modeled flat roof matches the 2023 USGS median of 61.77 m from 46 returns in the sampled strip.",
+          "access": "Reached the red door at (-1079.90, 5545.74), garage at (-1079.96, 5548.00). Walked back to the start of each approach. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada."
+        }
+      }
+    },
+    {
+      "id": "0147042",
+      "segment": "9535000",
+      "angle": 4,
+      "baseline": "4fced5a1b708ee19ab88c58478c377b3a16e554b",
+      "source": "3666a43c69b511678a74188b8fef4b1ab78f90311194f48ae7907de0a801ddd2",
+      "date": "2023-10-10",
+      "photo": "7f01250fd74087cb08a11e9ec999b279e7c222cb708be008633bdef1388467a6",
+      "model": "8a2623f60f33128fde8db9bf5c69ad67f5b3ba509425dfea03013fe170709f37",
+      "yaw": 0.23468451086264905,
+      "note": "The old frontage put a dark pedestrian door in the right garage opening and omitted the shutters and shingled edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "nevada-blue-shutters",
+        "model": "2b92f05fdb4cc9bafef764cbaa9acc905fe9d348d669191047d750f2afa1e96d",
+        "note": "Added the cream upper front, dark blue shutters, recessed stair and divided garage door. Two trees conceal most of the left window, the door and the roof. Those details remain open. Mapillary views 295741163351265 and 316486577663511 by marker_geo show the front on 10 October 2023. Camera adjustment 1.04 m. The modeled flat roof matches the 2023 USGS median of 58.96 m from 52 returns in the sampled strip. Reached the covered landing at (-1056.53, 5545.34), garage at (-1058.45, 5547.64). Walked back to the start of each approach. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada.",
+        "registration": {
+          "source": "3666a43c69b511678a74188b8fef4b1ab78f90311194f48ae7907de0a801ddd2",
+          "x": -1070.2,
+          "z": 5544.3,
+          "yaw": 0.23468451086264905,
+          "photoYaw": 0.23468451086264905,
+          "zoom": 1,
+          "lowRise": true,
+          "recordedX": -1069.72,
+          "recordedZ": 5543.38
+        }
+      }
     }
   ]
 }

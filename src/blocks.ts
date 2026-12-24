@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750252003011',
+    image: 'powhattanred',
+    title: 'Red Powhattan corner',
+    note: 'The lower wall clears the east curb ramp. The garage faces Powhattan beside a recessed entry.',
+    id: '0120415',
+    shot: '140176182518773',
+  },
+  {
+    code: '060750252003011',
+    image: 'nevadahood',
+    title: 'Nevada door hood',
+    note: 'The raised door sits behind a light hood and the roofline has a stepped parapet.',
+    id: '0141635',
+    shot: '716413697073260',
+  },
+  {
+    code: '060750252003010',
+    image: 'nevadahip',
+    title: 'Yellow hip on Nevada',
+    note: 'The old solid projection now has a stair leading to the entrance. A car hides the garage in the photo.',
+    id: '0147028',
+    shot: '240802302319880',
+  },
+  {
+    code: '060750252003010',
+    image: 'nevadamint',
+    title: 'Blue projection on Nevada',
+    note: 'The red entrance sits back under the projecting upper windows next to a dark garage door.',
+    id: '0079747',
+    shot: '316486577663511',
+  },
+  {
     code: '060750105003000',
     image: 'vistawalk',
     title: 'Vista North on Jackson',
