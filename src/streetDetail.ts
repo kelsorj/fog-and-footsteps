@@ -426,7 +426,8 @@ export function paintWalkways(g: CanvasRenderingContext2D, cell?: Detail) {
     }
     g.fill('evenodd')
   }
-  for (const [, width, path, kind] of cell.paths) {
+  for (const [name, width, path, kind] of cell.paths) {
+    if (name === 'Lyon St' && path[0][0] > -3230 && path[0][0] < -3220 && path[0][1] < -610 && path[0][1] > -760) continue
     g.beginPath()
     for (const p of path) g.lineTo(...p)
     g.lineWidth = width + 0.34

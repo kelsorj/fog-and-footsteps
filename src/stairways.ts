@@ -86,6 +86,7 @@ export function stairways(b: Batch, paths: StreetData['paths'], west: number, no
     const [x, z] = path[0]
     // These mapped steps belong to the bridge, above the J Church tracks.
     if (name === '19Th St' && x === -2214.2 && z === 3280.9) continue
+    if (name === 'Lyon St' && x > -3230 && x < -3220 && z < -610 && z > -760) continue
     const mosaic = name === 'Moraga St' && x >= -6225 && x < -6157 && z > 3028 && z < 3037
     const mandalay = name === 'Mandalay Ln'
     const mayflower = name === 'Mayflower St' && x === -928.6 && z === 5427.5

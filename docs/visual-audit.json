@@ -409587,6 +409587,95 @@
           "access": "Walked up to the gate and separately crossed the short garage apron. Both directions along the 31 m sidewalk cleared the curb tree. Reached the closed grille at (-955.49, 5700.47) and the garage at (-956.32, 5703.89). Reversed at least 6.782 m from each stop."
         }
       }
+    },
+    {
+      "id": "0009856",
+      "segment": "13123000",
+      "baseline": "95e3cccfa3fe0f067ba9583c6840f7b1b13ef030",
+      "source": "35c25d3162b84361c689c1092a86d8208e46084498b3a46f36bc2cb03d61c62e",
+      "date": "2022-06-08",
+      "photo": "dc6d4fb38e2bda31452cae3ed5fc64de9d1446805c0230bd9c6cca3043db714e",
+      "model": "043d89a1387faf36dcb88385d7455b7199eb13a7dca640a479f3e56924ce6300",
+      "yaw": 1.767796160507925,
+      "note": "The sloping Vallejo frontage showed a single blue door, rows of windows and a weathered gray wall in place of the two tall arched vehicle doors and a smaller door on the left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lyon-vallejo-garages",
+        "model": "cdddda80a942bc3f7286a54aaf184d08c3029cad377537355c999efa3c96ee13",
+        "note": "Replaced the base with coursed stone, paired green arches, flanking lamps and the smaller eastern arch. The low shrubs and carving are simplified. The model slope hides a little more of the door bottoms.",
+        "registration": {
+          "source": "35c25d3162b84361c689c1092a86d8208e46084498b3a46f36bc2cb03d61c62e",
+          "x": -3202.09,
+          "z": -709.58,
+          "yaw": 1.767796160507925,
+          "recordedX": -3202.09,
+          "recordedZ": -709.58
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "cdddda80a942bc3f7286a54aaf184d08c3029cad377537355c999efa3c96ee13",
+          "use": "2460 Lyon is the private house on the uphill corner of Vallejo. The city land-use footprint DAGid_87986_20261208 is residential. The Lyon entrance and address post are visible from the garden in the Getty Images photograph published by SFGATE on July 1, 2025. https://www.sfgate.com/realestate/article/dianne-feinstein-billionaires-row-mansion-20403210.php",
+          "roof": "Three brick levels rise above the stone base. The pale projecting cornice fronts a shallow roof. The 2023 USGS median over the Vallejo end is 94.94 m from 1,555 returns, with a higher central section near 95.23 m.",
+          "doors": "Two paneled green arches open toward Vallejo. The smaller arched side door sits at their downhill end. Above the garden landing a low iron gate fronts the dark main entrance between four pale piers.",
+          "windows": "Five small sashes cross the pale stone base. The buff brick above has three dark balcony grilles, a single pale projecting balcony higher up and a closely spaced central group at the top. The Lyon entrance has a small window above a curved stone hood.",
+          "access": "Walked Vallejo and the east side of the Lyon landing in both directions. Reached the two vehicle doors and the service arch within 0.34 m and backed away more than 9 m from each. Climbed 0.36 m on two private treads to the closed gate and returned 2.57 m to the public terrace."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0009856",
+      "segment": "13123000",
+      "baseline": "95e3cccfa3fe0f067ba9583c6840f7b1b13ef030",
+      "source": "d4206fc761397a0b4f2c221e6a019f86b91ecb19aaa056817af5c7564d48c2ef",
+      "date": "2022-06-08",
+      "photo": "6ecdfcd457438f6bf2332c2f4061fe9c3686c0452607d07200491c9945a708d4",
+      "model": "4d020a3d164ae10da7006d6eba92a0905b4a9c7269c13ae1b48ff16365ba1305",
+      "yaw": 1.549243900676027,
+      "note": "The five small windows above the arches and three larger lights with dark balcony railings were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lyon-railings",
+        "model": "f0254f76211e60582af7609d69b0ef23002288887f54964da9914028dc316127",
+        "note": "Five narrow windows cross the pale base. Three dark grilles now face the street below the white projecting balcony. Walked along Vallejo in both directions."
+      },
+      "view": "Street view from Vallejo opposite the paired arches"
+    },
+    {
+      "id": "0009856",
+      "segment": "13123000",
+      "baseline": "95e3cccfa3fe0f067ba9583c6840f7b1b13ef030",
+      "source": "b015de6a71223b42753d8725bcc0195031ea0330305335b871a1f0ffb6db9f1e",
+      "date": "2022-06-08",
+      "photo": "7fea9a185fc5e87c3eed93e0358f173233cacf857326e915f358b0aa7e082a4d",
+      "model": "683b22703328e958749a0aa411ce45f11642edfc8b95703c2d118faa987636fc",
+      "yaw": 0.9628682325772728,
+      "note": "The gray window grid continued to an untrimmed roofline. The photograph shows three upper tiers of windows above the stone base, a projecting central balcony and a pale cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lyon-cornice",
+        "model": "8d07f09aff263e3743a99564c07f29d6575f0c5a47f363dec1f0bd69743b7aee",
+        "note": "Set the roof to the 2023 measured height and moved the Lyon wall behind the old outline. Reinstated the upper window group, bracketed balcony and cornice. The two low rear projections are approximate. Public steps are reviewed separately."
+      },
+      "view": "Street view from the turnaround looking toward the Lyon landing"
+    },
+    {
+      "id": "0009856",
+      "segment": "13123000",
+      "baseline": "95e3cccfa3fe0f067ba9583c6840f7b1b13ef030",
+      "source": "df65dbb654c7873dd288773bbe9cc399e14af5a7ed6f868e0a1a90284fea68ab",
+      "date": "2022-06-08",
+      "photo": "c560514c8842bcbcb3d998c9dc13347792e7cb4765e94a092dac342a86c143c9",
+      "model": "c914ed76f68ac28c7a2cfa46e1d1868727c4351879853c094eac3bbcf557e196",
+      "yaw": 2.325105079997228,
+      "note": "A small arched service door sits east of the two vehicle doors under a short pale parapet. The model omitted this extension.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "lyon-service",
+        "model": "8924396a0f292a491a7d7c3306554f8bcd649ce8e6343e4fd3f3d0a116eb11cc",
+        "note": "Added the separate service arch and approached it from the downhill side. The photograph does not resolve the fine details of the side door in shadow."
+      },
+      "view": "Street view from Vallejo looking west along the sidewalk"
     }
   ]
 }

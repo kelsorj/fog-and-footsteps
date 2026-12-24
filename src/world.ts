@@ -1,3 +1,6 @@
+import { gradeLyon, lyonHeight, lyonSteps, paintLyon } from './lyonSteps'
+import { gradeLower, lowerHeight, lyonLower, paintLower } from './lyonLower'
+import { lyonHouse, lyonHouseHeight } from './lyonHouse'
 import { washington1151, ongGrade } from './washington1151'
 import { bernalNext7 } from './bernalNext7'
 import { bernalNext6 } from './bernalNext6'
@@ -629,6 +632,10 @@ function groundTexture(
   }
   if (z === 6750 && (x === -5250 || x === -5500)) brightonGround(g)
   paintWalkways(g, block.details)
+  if (x === -3250 && z === -750) {
+    paintLyon(g)
+    paintLower(g)
+  }
   if (z === 6000 && (x === -1250 || x === -1000)) alemanyPaving(g)
   if (x === 1000 && z === 0) arcadePaving(g)
   for (const [color, pad] of [
@@ -650,6 +657,7 @@ function groundTexture(
   g.lineCap = 'round'
   paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
+  if (x === -3250 && z === -1000) paintLower(g)
   if (x === -250 && z === -500) {
     // The concrete alley meets the steps. The normal two gutter strokes
     // would cover the whole narrow apron with asphalt.
@@ -889,6 +897,7 @@ function architecture(
         taylorRest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        lyonHouse(batch, item, near, near && item.id === '0009856' ? { walker: world, colliders: entry.colliders } : undefined) ??
         washington1151(batch, item, near, near && (item.id === '0139052' || item.id === '0000837') ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         bernalNext7(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext6(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1802,8 +1811,10 @@ export class CityWorld {
     gradeShipyard(this.terrain, spaces.yard.shore)
     gradePalace(this.terrain)
     gradeHallidie(this.terrain)
-    gradeDolores(this.terrain)
     gradeKezar(this.terrain)
+    gradeDolores(this.terrain)
+    gradeLyon(this.terrain)
+    gradeLower(this.terrain)
     buildKezar(scene, this.terrain, finish, player)
     alignPresidioBuses(net.tables.muni, streetData, (x, z) => this.terrain.at(x, z))
     this.streets = new StreetDetail(streetData, net.atlas)
@@ -1872,6 +1883,9 @@ export class CityWorld {
       cathedralFloor(x, z) ??
       plazaHeight(x, z) ??
       terraceHeight(x, z) ??
+      lyonHouseHeight(x, z) ??
+      lyonHeight(x, z) ??
+      lowerHeight(x, z) ??
       doloresDeck(x, z, height, this.terrain) ??
       this.deckAt(x, z) ??
       this.land.bridgeHeight(x, z) ??
@@ -2223,6 +2237,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -3250 && z === -1000) cut([-3226.4, -802], [-3226.65, -795], 3.25)
         // The end garage west of the arched entries faces Yorba, despite the 39th Avenue address.
         if (x === -8750 && z === 5000) cut([-8598.4, 5078.3], [-8598.01, 5084.66], 1.48)
         // Two private drives facing different streets on the north side of Yorba.
@@ -2450,6 +2465,9 @@ export class CityWorld {
         stairways(b, data.details.paths, x, z, data.r)
         stairGardens(b, data.details.stairGardens, x, z)
       }
+      if (key === '-13_-3') {
+        block.colliders.push(...lyonSteps(b, this.player, block.owned), ...lyonLower(b, this.player))
+      }
       if (key === '-18_13') block.colliders.push(...towerFeet(this.player))
       if (key === '-29_20')
         groveTrees(b, (a, y, c, width) =>
@@ -2594,7 +2612,8 @@ export class CityWorld {
       }
       urbanTrees(
         b,
-        data.t.filter(([a, d]) => plazaHeight(a, d) === undefined),
+        data.t.filter(([a, d]) => plazaHeight(a, d) === undefined &&
+          !(d <= -613 && d >= -697 && Math.abs(a + 3227.1 + (d + 616) * 0.0373) < (d < -673 ? 10.6 : 4))),
         1,
         key === '-34_10' ? holyNameCanopies(limits) : limits,
       )

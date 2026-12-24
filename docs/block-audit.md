@@ -101,6 +101,11 @@ For each linked node, record the result of the visual corner and crossing review
 | Betty Ann Ong Chinese Recreation Center | 1,292 | 1 | Walked Mason, Washington and Truett, checked both court stairs and approached the three doors and two gates. All 76 probes passed. |
 | West Bradford toward Cortland | 1,295 | 3 | Walked the sidewalk 31.32 m each way and reached the eight entrances and garages. Three new passes. |
 | 19th and Church | 1,295 | 0 | Restored the pedestrian bridge over the J Church tracks, the park-side sidewalk and the three crossings. Checked 41 routes and barrier contacts. |
+| Lyon from Broadway to Green | 1,296 | 1 | Both sides of the steps passed 56 walking checks. The residence at 2460 Lyon passed five building checks and 34 access tests. |
+
+## Lyon from Broadway to Green
+
+The [Lyon review](lyon-steps.md) shows the stair flights, two returning paths, the garden, the house and the Green approach. Of these, only the house earns a building verification. All three curb comparisons are still open.
 
 ## 19th and Church
 

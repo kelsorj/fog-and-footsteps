@@ -10,7 +10,7 @@
 
 The [neighborhood report](visual-coverage.md) separates usable street detail, blocked views and overhead-only comparisons for each neighborhood. Run `npm run survey:coverage` after updating either log.
 
-As of December 23, 2026, **1,295 of 176,347 buildings (0.7343%) have passed all five street checks**. The 24,424 comparisons include two views of Unity Plaza and 24,422 pairs across 17,216 buildings. Street photographs showed usable detail for 15,535 buildings (8.81% of the city), including 11,171 original differences and 4,364 partial assessments. Another 1,681 had blocked or misaligned street views. The remaining 159,131 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
+As of December 23, 2026, **1,296 of 176,347 buildings (0.7349%) have passed all five street checks**. The 24,428 comparisons include two views of Unity Plaza and 24,426 pairs across 17,217 buildings. Street photographs showed usable detail for 15,536 buildings (8.81% of the city), including 11,172 original differences and 4,364 partial assessments. Another 1,681 had blocked or misaligned street views. The remaining 159,130 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
 
 ### Street verification
 
@@ -287,6 +287,8 @@ Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/
 On [west Bradford toward Cortland](http://127.0.0.1:5175/blocks.html#060750251003009), three of four additional homes passed. A [2016 close view](https://www.mapillary.com/app/?pKey=901365327310871) confirms the two doors behind grilles. A 2023 view shows a replacement garage panel on the rust house. The mint house stays open for its lower door.
 
 Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=1060561985122630), [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=871150344417858), [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=6756791377769892), [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=6596078893854597).
+
+The [Lyon review](lyon-steps.md) shows the stair flights, two returning paths, the garden, the house and the Green approach. Of these, only the house earns a building verification. All three curb comparisons are still open.
 
 At [1000 California](http://127.0.0.1:5175/survey.html#4556000/0001136), the [Flood Mansion](https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf) had a shop in place of its front steps. The rebuilt club uses the 2023 USGS roof elevations. I compared the [main entrance](https://www.mapillary.com/app/?pKey=766379542868202) and [service gate](https://www.mapillary.com/app/?pKey=1804233343551624) by marker_geo1, the [rear](https://www.mapillary.com/app/?pKey=307260864527440) by WavyPanels and the [Sacramento corner](https://www.mapillary.com/app/?pKey=206589228393805), [Mason wing](https://www.mapillary.com/app/?pKey=159885549843916), [southeast](https://www.mapillary.com/app/?pKey=532015242169325) and [southwest](https://www.mapillary.com/app/?pKey=174836181809234) views by GoProMAX3M on Mapillary ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Only the primary comparison counts in the log.
 
