@@ -156,6 +156,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Morrell Place | 1,493 | 0 | Rechecked both side walls and the restaurant at Pacific. |
 | North Pacific from Polk to Larkin | 1,497 | 4 | Compared eight Pacific fronts east of 1580. Four passed. Walked the raised landing, garage approaches and diagonal entrance. |
 | Washington at Sansome | 1,499 | 2 | Two of four more fronts passed. Checked the covered passage, approaches and both ends of Hotaling. |
+| 1580 Pacific at Polk | 1,499 | 0 | Restored the occupied corner at 1580 Pacific. Checked nine approaches, 39 m along Polk and 41 m along Pacific. The garage and walk-up fronts are estimates. |
+
+## 1580 Pacific at Polk
+
+At [1580 Pacific](http://127.0.0.1:5175/blocks.html#060750110021001), replaced the former store and open lot with the [completed six-story project](https://data.sf.gov/resource/i98e-djp9.json?permit_number=201912129356). Matched the [planning elevations and plans](https://commissions.sfplanning.org/cpcpackets/2018-008259CUASHD.pdf#page=63) to 2023 laser returns. The podium sits at 57.66 m, the main roof at 72.90 m and the core near 75.91 m. Tested nine approaches and walked both sidewalks in both directions. Compared seven angles from six August 2025 images. Only the two with the same building at the center before and after enter the ledger. The other five originally looked through the empty lot. Adjusting for photo position drift moved cameras up to 10.5 m along Polk. No pass pending clearer Pacific views.
+
+1580 Pacific ([before](../public/audit/changes/polk1580-before.png), [after](../public/audit/changes/polk1580-after.png)) · North Polk shopfront ([before](../public/audit/changes/polknorthshop-before.png), [after](../public/audit/changes/polknorthshop-after.png)) · Polk display window ([before](../public/audit/changes/polkcorner-before.png), [after](../public/audit/changes/polkcorner-after.png))
 
 ## Washington at Sansome
 

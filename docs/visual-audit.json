@@ -424788,6 +424788,42 @@
         "note": "Restored four bays on the low wing and a view through to Sansome. Reached four positions on Washington and cleared 85.32 m both ways. Trees mask the passage in this frame."
       },
       "view": "Street view from Washington toward the west wing"
+    },
+    {
+      "id": "0003838",
+      "segment": "10575000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "5c84618903127fd87c8f2b5df8b54a44be173c7665c18ad25a483e1ce161acc3",
+      "date": "2025-08-18",
+      "photo": "1ea8d3d203ce33bac9734ae7b91e8bd1d26c563e4b00099fd2170da268df2d28",
+      "model": "ea8e20f41416b116141082c67174996889bea90315e263b8de99093dc19eb8bc",
+      "yaw": 0,
+      "note": "A continuous pale wall with residential windows misses the dark shopfronts and palms below the projecting upper bays.",
+      "finding": "mismatch",
+      "view": "Street view from Polk at the palms",
+      "recheck": {
+        "revision": "polk-pacific-palm",
+        "model": "2e68c077cad6ed621f34af4b2e9c1ba1f6f51084872a47f542d089103bd799ad",
+        "note": "Replaced the previous store with the surveyed podium, raised residential bays and two palms. The southern garage and walk-up thresholds cannot be checked from Polk."
+      }
+    },
+    {
+      "id": "0003838",
+      "segment": "10575000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "fe14cf13ac03722511b8f8abefc03369708e2f52adc9ff9191a659f2258452bc",
+      "date": "2025-08-18",
+      "photo": "57ab57caf30a239e11512eb35b4f3f0aead1223895618d8adc3722125b7b44c4",
+      "model": "a409d9e0391d2fe95d95c58d53daf764413f0e4905fc8824953701e4dadae2da",
+      "yaw": 0,
+      "note": "The former low shop and strip awning occupy the north end. The street photo has tall storefront windows and a dark projecting bay above a palm.",
+      "finding": "mismatch",
+      "view": "Street view from Polk at the north storefront",
+      "recheck": {
+        "revision": "polk-pacific-wing",
+        "model": "5558d3f14aba589b6effce537ecd9f4b58d45ebc825a4961835bc010b6654f8b",
+        "note": "The steel bay now projects over a separate recessed opening and taller glass. The shop lettering, cladding and palm shape need closer comparison."
+      }
     }
   ]
 }

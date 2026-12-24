@@ -141,6 +141,7 @@ import {
   type Street,
 } from './streetDetail'
 import { stairGardens } from './stairGardens'
+import { polkPacificPlan, polkPacific } from './polkPacific'
 import { hydePlan } from './hydePlan'
 import { hotalingPaving } from './hotaling'
 import { stocktonPlan } from './stocktonPlan'
@@ -932,6 +933,7 @@ function architecture(
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
       : pineJones(batch, item, near) ?? goldmanClub(batch, item, near, entry.owned) ??
+        polkPacific(batch, item, near) ??
         engine24(batch, item, entry.owned, near) ??
         pierBuilding(batch, item) ??
         zephyr(batch, item, near, entry.owned) ??
@@ -2139,6 +2141,7 @@ export class CityWorld {
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
+                !(key === '-5_-3' && x === -1020.1 && z === -522.8) && // polkPacific palms
                 // The Bradford curb has a tall palm beside the blue gable.
                 !(key === '-4_21' && x === -889.2 && z === 5475) &&
                 // The 44th Avenue clinic apron and the relocated trunk at the scroll gable.
@@ -2207,6 +2210,7 @@ export class CityWorld {
                 const village = villagePlan(lot)
                 if (village) return [village]
               }
+              if (key === '-4_-3' && lot.id === '0003838') return [polkPacificPlan(lot)]
               if (key === '-3_-2') {
                 const plan = hydePlan(lot)
                 if (plan) return [plan]

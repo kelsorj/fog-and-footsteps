@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110021001',
+    image: 'polk1580',
+    title: '1580 Pacific',
+    note: 'The six-story building fills the former parking lot. The white corner turns into dark brick beside recessed doors.',
+    walk: './#walk--1026_-523',
+    shot: '2705654012971472',
+  },
+  {
+    code: '060750110021001',
+    image: 'polknorthshop',
+    title: 'North Polk shopfront',
+    note: 'Upper bays and storefront glazing step down Polk. Palm shapes and the shop lettering need more work.',
+    walk: './#walk--1026_-535',
+    shot: '759956916419008',
+  },
+  {
+    code: '060750110021001',
+    image: 'polkcorner',
+    title: 'Polk display window',
+    note: 'A large framed display wraps the corner. Confirm the walk-up and garage details on Pacific.',
+    walk: './#walk--1026_-521',
+    shot: '1110750300390860',
+  },
+  {
     code: '060750611012010',
     image: 'washington550',
     title: '550 Washington',
