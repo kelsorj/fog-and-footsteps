@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750131022004',
+    image: 'pacificstonebase',
+    title: 'Pacific stone base',
+    note: 'A white arch opens into the stone base below the projecting windows.',
+    id: '0015117',
+    shot: '564402318827893',
+  },
+  {
+    code: '060750131022004',
+    image: 'pacificredstairs',
+    title: 'Red door on Pacific',
+    note: 'A gated flight reaches the red door. The young tree is clear of the garage and the steps.',
+    id: '0014515',
+    shot: '540570874204041',
+  },
+  {
     code: '060750252003011',
     image: 'powhattanred',
     title: 'Red Powhattan corner',
@@ -100,7 +116,7 @@ const changes = [
   },
   {
     code: '060750106002008',
-    image: 'sansomeescape',
+    image: 'sansomewestescape',
     title: 'Sansome fire escape',
     note: 'Landings and rails project from the facade above the sloping sidewalk.',
     id: '0018204',

@@ -182,6 +182,13 @@ For each linked node, record the result of the visual corner and crossing review
 | West Sansome between Pacific and Broadway | 1,547 | 6 | Six buildings passed including the Broadway corner. All 29 approaches stopped within 4 cm of the intended contact. |
 | Vista North and the Front Street drive | 1,547 | 0 | Compared the residential tower and booth. The 2023 survey places the booth roof at 6.31 m. Rechecked both drive paths and both arcade walks. |
 | Upper Nevada and the Powhattan corners | 1,550 | 3 | Two of three new east fronts passed. The red corner now clears the extended route through the east ramp. |
+| North Pacific from Octavia to Gough | 1,552 | 2 | Checked five buildings, ten approaches and returns and the sidewalk in both directions. Two buildings passed. |
+
+## North Pacific from Octavia to Gough
+
+On [Pacific between Octavia and Gough](http://127.0.0.1:5175/blocks.html#060750131022004), matched five houses to 16 street views. Two passed all five checks. Tested 190 movements, including 75 m of sidewalk in both directions and 27 m under the balcony. Shifted the sapling out of the garage approach.
+
+Pacific stone base ([before](../public/audit/changes/pacificstonebase-before.png), [after](../public/audit/changes/pacificstonebase-after.png)) · Red door on Pacific ([before](../public/audit/changes/pacificredstairs-before.png), [after](../public/audit/changes/pacificredstairs-after.png))
 
 ## Upper Nevada and the Powhattan corners
 
@@ -199,7 +206,7 @@ Vista North on Jackson ([before](../public/audit/changes/vistawalk-before.png), 
 
 On [Sansome from Pacific to Broadway](http://127.0.0.1:5175/blocks.html#060750106002008), six buildings passed the five checks in nine views from eight street photographs. Five were new, and the sixth resolved the Broadway corner. Tested 29 approaches and walked 87.94 m of Sansome, 21.79 m of Pacific and 28.24 m of Broadway in both directions.
 
-825 Sansome ([before](../public/audit/changes/sansome825-before.png), [after](../public/audit/changes/sansome825-after.png)) · Uphill garage shutter ([before](../public/audit/changes/sansomeshutter-before.png), [after](../public/audit/changes/sansomeshutter-after.png)) · Sansome fire escape ([before](../public/audit/changes/sansomeescape-before.png), [after](../public/audit/changes/sansomeescape-after.png)) · Sansome balconies ([before](../public/audit/changes/sansomebalcony-before.png), [after](../public/audit/changes/sansomebalcony-after.png))
+825 Sansome ([before](../public/audit/changes/sansome825-before.png), [after](../public/audit/changes/sansome825-after.png)) · Uphill garage shutter ([before](../public/audit/changes/sansomeshutter-before.png), [after](../public/audit/changes/sansomeshutter-after.png)) · Sansome fire escape ([before](../public/audit/changes/sansomewestescape-before.png), [after](../public/audit/changes/sansomewestescape-after.png)) · Sansome balconies ([before](../public/audit/changes/sansomebalcony-before.png), [after](../public/audit/changes/sansomebalcony-after.png))
 
 ## Powhattan and the Nevada steps
 

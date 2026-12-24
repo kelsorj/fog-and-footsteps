@@ -418,6 +418,7 @@ import { vistaNorth } from './vistaNorth'
 import { vanNessGables } from './vanNessGables'
 import { vanNessMid } from './vanNessMid'
 import { vanNessBays } from './vanNessBays'
+import { pacificNext12, pacificNext12Site, pacificNext12Canopy, pacificNext12Tree } from './pacificNext12'
 import { pacificNext11, pacificNext11Site } from './pacificNext11'
 import { pacificNext10, pacificNext10Site } from './pacificNext10'
 import { pacificNext9, pacificNext9Site } from './pacificNext9'
@@ -1028,6 +1029,7 @@ function architecture(
         vanNessGables(batch, item, near) ??
         vanNessMid(batch, item, near, near && id === '0007417' ? { walker: world, colliders: entry.colliders } : undefined) ??
         vanNessBays(batch, item, near, near && (id === '0011786' || id === '0012426') ? { walker: world, colliders: entry.colliders } : undefined) ??
+        pacificNext12(batch, item, near, near && pacificNext12Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         pacificNext11(batch, item, near, near && pacificNext11Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext10(batch, item, near, near && pacificNext10Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext9(batch, item, near, near && pacificNext9Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
@@ -2176,6 +2178,7 @@ export class CityWorld {
               : key === '-31_22' ? trees.map(([x, z]): Point =>
                 x === -7667.6 && z === 5629.4 ? [-7676.57, 5631.65] : [x, z])
               : key === '-4_-3' ? pacificTrees(trees)
+              : key === '-7_-3' ? trees.map(pacificNext12Tree)
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
@@ -2651,6 +2654,7 @@ export class CityWorld {
           limits.set(tree, 0.65)
       }
       if (key === '-4_-3') pacificCanopies(limits)
+      if (key === '-7_-3') pacificNext12Canopy(limits)
       if (key === '0_-2') nobRow6Canopies(limits)
       if (key === '-2_-1') {
         limits.set('-337.63,-210.9', 0.47)
