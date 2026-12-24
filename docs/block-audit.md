@@ -184,6 +184,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Upper Nevada and the Powhattan corners | 1,550 | 3 | Two of three new east fronts passed. The red corner now clears the extended route through the east ramp. |
 | North Pacific from Octavia to Gough | 1,552 | 2 | Checked five buildings, ten approaches and returns and the sidewalk in both directions. Two buildings passed. |
 | East Sansome at Pacific | 1,555 | 3 | Three street fronts passed the five checks. Tested 24 approaches and the Sansome and Pacific sidewalks in both directions. |
+| Broadway from Sansome to Battery | 1,557 | 2 | Two more buildings passed at Broadway. Both previous return walks beside 840 Sansome now clear the passage. |
+
+## Broadway from Sansome to Battery
+
+On [Broadway between Sansome and Battery](http://127.0.0.1:5175/blocks.html#060750105001018), both records passed after 12 street comparisons. Tested 36 approaches, repeated 24 on Sansome and walked 23.60 m of Sansome, 86.96 m of Broadway and 41.38 m of Battery in both directions. The first 20 m beside 840 now rise about 22 cm. Both original return probes cleared. A separate test against the wall caught after 4.9 m and cleared with 43 cm of steering toward the center.
+
+799 Battery ([before](../public/audit/changes/battery799-before.png), [after](../public/audit/changes/battery799-after.png)) · 755 Battery ([before](../public/audit/changes/battery755-before.png), [after](../public/audit/changes/battery755-after.png)) · 255 Broadway ([before](../public/audit/changes/broadway255-before.png), [after](../public/audit/changes/broadway255-after.png)) · Beside 840 Sansome ([before](../public/audit/changes/sansomegap-before.png), [after](../public/audit/changes/sansomegap-after.png))
 
 ## East Sansome at Pacific
 

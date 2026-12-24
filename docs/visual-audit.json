@@ -1,5 +1,5 @@
 {
-  "inspected": "2026-12-23",
+  "inspected": "2026-12-24",
   "baseline": "e229b5fe89e8e162b4a6ffb3848926353e348091",
   "wallCatalog": "1797608021223536884",
   "entries": [
@@ -430310,7 +430310,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "sansome-brick-glazing",
-        "model": "6f5ef95679d680465f77c3977a7eb18ef32aa8bc6a695f1b99451e1249bd1a9f",
+        "model": "3ea19a1b151af55aa11018c1ef7e6e436dc1bb6cb18df52d7484c1bf1c4c6143",
         "note": "Separated the two brick facades and put the glazed bays, solid piers and right entrance beside the pale office.",
         "registration": {
           "source": "834950ce7bacb073bd252c8fe49d9bb2253265be348122d0a893f623b57053d0",
@@ -430321,8 +430321,8 @@
           "recordedZ": -547.67
         },
         "verification": {
-          "inspected": "2026-12-23",
-          "render": "6f5ef95679d680465f77c3977a7eb18ef32aa8bc6a695f1b99451e1249bd1a9f",
+          "inspected": "2026-12-24",
+          "render": "3ea19a1b151af55aa11018c1ef7e6e436dc1bb6cb18df52d7484c1bf1c4c6143",
           "use": "Office in the city land use record DAGid_76198_20261208. The brick office has street-level glazing with frosted lower panels. Camera moved 4.81 m east and 4.70 m north. The 7 sightlines including an adjacent wall fit within 0.17 m.",
           "roof": "The 2023 USGS returns put the deck near 31.09 m and a raised southern portion near 33.09 m, separate from the lower 840 roof.",
           "windows": "Dark framed panes have broad frosted lower sections. Multiple narrow upper lights appear above a horizontal band. Street trees hide parts of their spacing.",
@@ -430345,7 +430345,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "sansome-840",
-        "model": "853a8eafd71ac5eb4837a2bc652e353c45cdbb20ef3c6d4450f3ab5ee0b9742e",
+        "model": "937e0429f764c88fe0b1f59c46baaca222b6f541edaf54aae5c108b11d90124b",
         "note": "Separated the five-level brick building from the broad gray garage. Restored its screen, paired doors, planters, cornice and four escape platforms.",
         "registration": {
           "source": "f26138fa575a2d3a1af4b73dd3e1a5ef915a6eb7859cb9d7a304fc516cb746f6",
@@ -430356,13 +430356,13 @@
           "recordedZ": -557.42
         },
         "verification": {
-          "inspected": "2026-12-23",
-          "render": "853a8eafd71ac5eb4837a2bc652e353c45cdbb20ef3c6d4450f3ab5ee0b9742e",
+          "inspected": "2026-12-24",
+          "render": "937e0429f764c88fe0b1f59c46baaca222b6f541edaf54aae5c108b11d90124b",
           "use": "Mixed use in the city land use record DAGid_76201_20261208. The 840 address on the mixed-use building sits over the central grille. Shops and offices at other dates are not inferred from lease signs. Camera moved 3.73 m east and 7.24 m north. The 6 sightlines including an adjacent wall fit within 0.32 m.",
           "roof": "The 2023 USGS returns put the deck at 28.94 m. A projecting cornice at about 30.48 m is below the next office roof.",
           "windows": "Three tall, dark framed lights span each upper row of red brick, with a projecting metal escape in front of the central windows.",
           "doors": "A 2025 photograph shows the dark grille below 840 and a pale pair of doors at the right. A glazed bay is at the left. The 2021 view confirms all three positions.",
-          "access": "Reached the lower window, grille and right doors between the four planters, then checked the planter edges. Traversed 63.90 m on Sansome both ways. Walked the first 8.7 m of the passage to the north in both directions. Two probes 20.47 m into it snagged on return. The adjacent building still narrows it. Keep the deeper passage open for review."
+          "access": "Reached all three openings and the four planter edges and walked 63.90 m on Sansome both ways. After correcting the adjacent wall and grade, both 20 m probes returned clear. Re-entering against the wall at 840 can still catch after 4.9 m. Moving 0.43 m toward the middle cleared the snag and allowed a full return. No rear exit was verified."
         }
       },
       "angle": 4
@@ -430380,10 +430380,260 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "sansome-840-planters",
-        "model": "0c4b7f58a92585aeb589337d49b89cc9f2ccd4ad9f69830e4fb6fafe58be6ad2",
+        "model": "f85df6432d25a6e53c9e0e711cbfe457e19daa84f253942a6bbbf501422b36d2",
         "note": "Restored the four planters, the gridded entry at 840 and the separate light-colored doors on the right. The two dates show different material across the center opening."
       },
       "view": "Street view from Sansome under the older tree canopy"
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "2df1bb7529653d00663b17718f4730825401edfdf4752e38d17d552430c40f57",
+      "date": "2025-08-20",
+      "photo": "5ea9e5228b71633efc35d2751e3873dcafcfd14380b78444fc8a2e842df2ea6a",
+      "model": "d960da9362d18fe018967fa2623cbca7d1ac33342e878e10f7bf637871afb56f",
+      "yaw": 3.107754,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery",
+        "model": "3097cc2cb15f0b6d82bab4800fc6bbf655734b42aac3b86f36849b5b490a5c48",
+        "note": "Built the two roof levels, the glazed corner at 799 Battery, the entrance at 255 Broadway and the garage and passage beside 840 Sansome.",
+        "registration": {
+          "source": "2df1bb7529653d00663b17718f4730825401edfdf4752e38d17d552430c40f57",
+          "x": 815.55,
+          "z": -589.12,
+          "yaw": 3.107754,
+          "recordedX": 817.41,
+          "recordedZ": -590.06
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "3097cc2cb15f0b6d82bab4800fc6bbf655734b42aac3b86f36849b5b490a5c48",
+          "use": "Mixed retail in the city land use record DAGid_159104_20261208. The parcel includes 75 homes and retail. The 2021 and 2025 Battery views show the recessed storefront below apartments. Camera moved 1.86 m west and 0.94 m south. The 4 sightlines including an opposite corner fit within 0.29 m.",
+          "roof": "The 2023 USGS returns place the west deck at 32.96 m with parapet near 34.4 m and the long east deck near 27.05 m.",
+          "windows": "The gray west wing has narrow lights above tall ground bays, then large divided windows. The terracotta wing has smaller paired lights and a recessed upper band.",
+          "doors": "The lobby at 255 and shop at 799 have recessed glass doors. The large dark Sansome door has a vent and faces the uphill walk. The side passage beside 840 remains open at the street.",
+          "access": "Reached 27 frontage points, including the openings at 255 and 799. Walked 23.60 m on Sansome, 86.96 m on Broadway and 41.38 m on Battery in both directions. The middle of the passage cleared over 20 m both ways. Re-entering on the south edge can catch the wall at 840. No rear exit checked."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "f27e3133a31816b23ab87c810de67c0c25b6542959f96ff344633b5cdaae5d8e",
+      "date": "2022-06-13",
+      "photo": "98704f5205c3a5851d93a10ca8a4af4fba241f829f8784ee376bfa7337c379ed",
+      "model": "5d6395b6916ffa02cd072fcaefa97a05df39f5e38390d01330398ed73ce1dc37",
+      "yaw": -0.119335,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery-glazing",
+        "model": "6595c22d3f10693b0009889041c75188307d32c1bfae94229fb20d56f90bef14",
+        "note": "Matched the tall panes and narrow upper windows at the gray west corner. The real planting beds differ from the two street trees in the game."
+      },
+      "view": "Street view from Sansome by the shop windows"
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "02dc3df84f21d34817e10f8583f7d0c2b508bdaf8bb96e1e7d937408406ea3de",
+      "date": "2022-06-13",
+      "photo": "8006fcb0437356a7ffd67be71119bfcfae9293f47834949a7f987d1f1e65c4ad",
+      "model": "eb6305861d2f5ec9149c553c7e2065f2555431c9a9158fc2d8d850d8d153370f",
+      "yaw": 0.062493,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery-garage",
+        "model": "643ad44f98c0fc02f80a3d6140436b9166afcfae6276511bec4391abaa62eed6",
+        "note": "Recessed the dark garage door 1.07 m behind the wall. The vent and the setback shaft to its left distinguish it from the glazing."
+      },
+      "view": "Street view from Sansome facing the garage"
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "e2217c55870266cf9c5fea1d0d569bacc83cb33dd923694713777cfca2e2e822",
+      "date": "2021-08-11",
+      "photo": "a3b29c165be60c9f69ddb0f159d19c219c22cda2239187d8167c2f9ee492935c",
+      "model": "3356362c3e34766d5b29c98b63e1d5dc95a5dde0cf1a3d8ed0ab9e3ad8446bff",
+      "yaw": -0.509185,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery-slot",
+        "model": "f0f5ee37ac247746c26264cd65ca1c5d1d9dc7e4d6d0ab0620a6e0b5a469d7b8",
+        "note": "Set the south wall back to the survey line. This view and the 2025 view both show daylight between the garage and 840."
+      },
+      "view": "Street view from Sansome by the opening beside 840 in 2021"
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "f26138fa575a2d3a1af4b73dd3e1a5ef915a6eb7859cb9d7a304fc516cb746f6",
+      "date": "2025-08-23",
+      "photo": "fc5d0f3ff4d821dc86684de4566b6e80acb8b1f076bfba0042b214f3a0d4c3ff",
+      "model": "a8d18007109a9d8d671142d6c92ea877bdef4bd0f3b780b24d692829e80cb881",
+      "yaw": -0.610043,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery-gap",
+        "model": "333fb507b0418bcaebf229ad998d6a99703314ace1bd5d39dc1a8cf94cbeeb44",
+        "note": "Fitted the passage grade to a rise of about 0.22 m. Both former 20 m return snags cleared. The separate re-entry hugging 840 still needs a move toward the middle. No through exit was verified."
+      },
+      "view": "Street view from Sansome beside 840 in 2025"
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "631e50879667878a0c8fb7397fe4f7f0592101a6ddaaf18dd74070b926b08193",
+      "date": "2022-06-09",
+      "photo": "3577085b82a3a53e198591af8c8eecd578094a168492172e82669b8a19e4aa23",
+      "model": "8bc708b379c53fb108164f18c098ea48c723aed5aafcb345c6e97e717569738f",
+      "yaw": 1.489673,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery-entry",
+        "model": "8531ba30a678cc09f1dcbf80ed1e6ec03a98decfdbcf8e2b187b6439096d1e4e",
+        "note": "Placed the glazed lobby and number 255 under the central shaft. A poster column hides part of the door in the photo."
+      },
+      "view": "Street view from Broadway opposite 255"
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "c312bbf75f2bc1ac606800b862b3f3950aa7d170f492dd4b5f050141da77c791",
+      "date": "2022-06-09",
+      "photo": "40352413d506f203ad5a145d900667964e9bdc38be2fc8aea8f204e5d9b6a8e2",
+      "model": "b3ae223154ae5e5d304259c6cb0022e0b251956128ea5db7affcebbe07691d40",
+      "yaw": 1.747551,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery-join",
+        "model": "deeb29e7d15c87b4f48c1dd5c82b273910ca7925c5f8478956c26f7ed12f6f5e",
+        "note": "Separated the higher gray building from the lower terracotta wing at the vertical break. No public route is inferred from this break."
+      },
+      "view": "Street view from Broadway by the change of building height"
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "89362ed4e4b52c2efd3837beb2f7a03e1b720fa29cc241e73c555c4a00fbdb92",
+      "date": "2022-06-09",
+      "photo": "e5fcbe01ecca21bcd538a50dc6283675d427b8bf14470aed84d8e2a69a0e854a",
+      "model": "3f304572e59c259295e40377314eee20016c14c5d643cfeb447f206b5cca97f1",
+      "yaw": 1.123808,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery-apron",
+        "model": "93eb59e395a426c1f74ca11d455d70a124de91e55b5ea9f4f2f1f56b79855655",
+        "note": "The upper windows follow one level while the sidewalk falls toward the shop. Restored the change at the base and the line of round supports."
+      },
+      "view": "Street view from Broadway under the terracotta wing"
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "85664dd8037d435a7fce00e12d3b5fb93b80727b98869ff567d43cd99de40683",
+      "date": "2021-08-11",
+      "photo": "79e1746c65ab86a486367f0a9b6148780eb7c07d677327efd4de0967b96291dd",
+      "model": "9cdf9d342ad20df0a8163860965867289adbb5b4818062f376bd09bd1dd5008c",
+      "yaw": 3.039071,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery-retail",
+        "model": "5510a25e5b3df632948db6be1cebcb14cbb34df9d78435c50c6a98a4e408934c",
+        "note": "The older view confirms 799, its white supports and the recessed shop under projecting apartments."
+      },
+      "view": "Street view from Battery by 799 in 2021"
+    },
+    {
+      "id": "0001551",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "e87bbc076ae93ead3b9af97b3d738c4efcec7f64f2a3613cc47156b70eb89c8d",
+      "date": "2025-08-20",
+      "photo": "f783eef9f86523c64ddc0b04e7a1093be7b44129e2f4f2900f31cc50179355ae",
+      "model": "fb95423cc20737a026a9201d2d5c1eb5c749d177c6df7b1d8690503b811b4098",
+      "yaw": 3.058881,
+      "note": "A single gray block continued around three street fronts with repeated windows, a false flush shopfront and no visible break at the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "broadway-battery-relief",
+        "model": "9075d6a1e872d1555b93fa20ec8802c8dde35aee6024550063b3ba97e73a9780",
+        "note": "Set back the pale lower service wall behind the planting bed. Matched the solid doors and louver beside the corner glazing."
+      },
+      "view": "Street view from Battery at the service doors"
+    },
+    {
+      "id": "0002289",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "3a4ace2231932cd3d3b45e45fd4d1d73885ea35ff1acc05ea1da504e0e8ac52f",
+      "date": "2021-08-11",
+      "photo": "968834a05862701741113e35a5452bb8466268b0a86d76ff340306769f605de0",
+      "model": "b98bffb9280072863aedc1713608ef66ad18b724ffc8fc0ec0380efb09b04a3a",
+      "yaw": 2.999349,
+      "note": "The game carried a flat printed storefront to a blank return with a separate false door next door. It omitted the stair, raised landing and planting bed.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-755",
+        "model": "d1691ff760aa94fa5768df6bf86c6ca2fb6091a84b4028c668093130be038348",
+        "note": "Built the red piers, dark divided windows, recessed entrance at 755 Battery, brick steps and raised planter.",
+        "registration": {
+          "source": "3a4ace2231932cd3d3b45e45fd4d1d73885ea35ff1acc05ea1da504e0e8ac52f",
+          "x": 816.77,
+          "z": -571.47,
+          "yaw": 2.999349,
+          "recordedX": 818.51,
+          "recordedZ": -571.77
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "d1691ff760aa94fa5768df6bf86c6ca2fb6091a84b4028c668093130be038348",
+          "use": "Office in the city land use record DAGid_76200_20261208. The office record lists 63,000 square feet and no residential units. The entrance is on the north end beside the next building. Camera moved 1.74 m west and 0.30 m south. The 4 sightlines including an opposite corner fit within 0.27 m.",
+          "roof": "The 2023 USGS returns put the office deck near 25.50 m and the street parapet near 26.60 m.",
+          "windows": "Three upper rows of dark windows sit above tall divided panes with opaque lower sections. Trees obscure the exact spacing toward the south.",
+          "doors": "Red steps between the end pier and a raised planting bed lead to the glazed double door. The landing is near 7.85 m.",
+          "access": "Tested the planter face, three lines up to the glazed entrance and five further windows and piers. Walked 41.38 m both ways along Battery. The office sidewalk is still gray in the game."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0002289",
+      "segment": "2762000",
+      "baseline": "f605a7e6989b0b6adb4996f3e56b82fc60f6fa53",
+      "source": "4213bc1a340bd0461cad8b33ed94d6e47420501a8150cc78c567f31e082ed125",
+      "date": "2025-08-20",
+      "photo": "e7390df3f8f42ba8f7f67f2f68210e1fcfb3efef381a633a7485ba46f457e2a1",
+      "model": "cd3ccad89c4601a79b40ff3bf58382afc32d9ac714736f928b430b856c15f812",
+      "yaw": -2.558154,
+      "note": "The game carried a flat printed storefront to a blank return with a separate false door next door. It omitted the stair, raised landing and planting bed.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-755-piers",
+        "model": "030a970d98d3eff60817f2a150b8b55a3ab923f08791c6789d20f702828e0570",
+        "note": "Replaced the printed storefront with tall divided windows over opaque lower panels. Vehicles and trees still limit the detail visible at the left end."
+      },
+      "view": "Street view from Battery along the red brick piers"
     }
   ]
 }

@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750105001018',
+    image: 'battery799',
+    title: '799 Battery',
+    note: 'The red corner now has glass behind a round support and a separate service wall.',
+    id: '0001551',
+    shot: '2134084333747676',
+  },
+  {
+    code: '060750105001018',
+    image: 'battery755',
+    title: '755 Battery',
+    note: 'A red stair and raised landing reach the narrow glass entrance.',
+    id: '0002289',
+    shot: '133944518898583',
+  },
+  {
+    code: '060750105001018',
+    image: 'broadway255',
+    title: '255 Broadway',
+    note: 'The numbered lobby is recessed below the higher gray wing.',
+    id: '0001551',
+    shot: '694526461951140',
+  },
+  {
+    code: '060750105001018',
+    image: 'sansomegap',
+    title: 'Beside 840 Sansome',
+    note: 'The neighboring wall moved back. The passage now rises slightly instead of dropping two meters.',
+    id: '0001551',
+    shot: '1641313233721029',
+  },
+  {
+    code: '060750105001018',
     image: 'sansome840',
     title: '840 Sansome',
     note: 'The red wall now has a numbered grille, fire escape, display windows and planters.',

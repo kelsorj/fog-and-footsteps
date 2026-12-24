@@ -395,6 +395,7 @@ import { upperMore, upperMoreSite } from './upperMore'
 import { taylorWest } from './taylorWest'
 import { southernRow } from './southernRow'
 import { pacificWalls } from './pacificWalls'
+import { nobRow19, nobRow19Site, sansomePassage } from './nobRow19'
 import { nobRow18, nobRow18Site } from './nobRow18'
 import { nobRow17 } from './nobRow17'
 import { nobRow16 } from './nobRow16'
@@ -549,6 +550,7 @@ export class Relief extends Elevation {
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
+    if (x > 725 && x < 755 && z > -580 && z < -560) return sansomePassage(x, z, h)
     if (x >= -222 && x <= -190 && z >= -295 && z <= -253) return ongGrade(x, z, h)
     if (x > -7495 && x < -7341 && z > 6308 && z < 6465) return garageGrade(x, z, h)
     if (x > -8490 && x < -8410 && z > 3210 && z < 3245) return libraryGrade(x, z, h)
@@ -1008,6 +1010,7 @@ function architecture(
         bernalNext(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bradfordEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        nobRow19(batch, item, near, near && nobRow19Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         nobRow18(batch, item, near, near && nobRow18Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         nobRow17(batch, item, near, entry.owned) ??
         nobRow16(batch, item, near, entry.owned) ??
