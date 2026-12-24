@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002008',
+    image: 'eastbradfordblue',
+    title: 'Yellow entry',
+    note: 'A raised blue upper room spans the garage and the yellow door beside red steps.',
+    id: '0073740',
+    shot: '1423683854861242',
+  },
+  {
+    code: '060750251002008',
+    image: 'eastbradfordpink',
+    title: 'Blush projection',
+    note: 'A timber garage and a recessed entry sit below the projecting room.',
+    id: '0153147',
+    shot: '1132768134369861',
+  },
+  {
+    code: '060750251002008',
+    image: 'eastbradfordshutters',
+    title: 'Blue shutters',
+    note: 'White shutters flank the windows above a blue garage and dark gate.',
+    id: '0148198',
+    shot: '1466229544163746',
+  },
+  {
+    code: '060750251002008',
+    image: 'eastbradfordvine',
+    title: 'Flowering vine',
+    note: 'A gable and a flowering vine above a garage replace the flat wall.',
+    id: '0149473',
+    shot: '272472882443186',
+  },
+  {
     code: '060750113002004',
     image: 'sac850',
     title: '850 Powell',

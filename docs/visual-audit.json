@@ -407912,7 +407912,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-ochre-cottage",
-        "model": "cf9673567efe81641399db6b23066a9439c32ccb751955a1e23047cef11bf094",
+        "model": "5422e9ce1ca36a06a1720896cf4077de01e241f9f99355d9159e9aca8aba0f17",
         "note": "Compared the uphill view with the closer October 2023 photograph. Added ochre boards, a dark gable rising to 76.12 m, a triangular vent and a lower wing with an octagonal window and a level doorstep. The game view now looks across the return, hiding the recessed door. Parked cars obscure part of the threshold in the photograph. The depth of the recess and the side gate need a clearer view. Reached the door at (-885.02, 5455.58). Reversed at least 7.85 m from each stop.",
         "registration": {
           "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252",
@@ -408259,6 +408259,128 @@
           "zoom": 1,
           "recordedX": -910.71,
           "recordedZ": 5488.25
+        }
+      }
+    },
+    {
+      "id": "0153147",
+      "segment": "3060000",
+      "angle": 4,
+      "baseline": "47f21a1e237e7fc0431c397c9b3e2598069e4a4b",
+      "source": "f13f11beed2d3cc2e17b4941e6f2540f6dbdbfbc69345310cac5df4eb046cd1b",
+      "date": "2023-10-10",
+      "photo": "7a35e4732e891cd9ad88b6a2fdcb538f98f6fd8df8463ff46a42ff8b7af3db28",
+      "model": "13afc2990c2aaefb65fe89f1f135836d4b15ab8e0b5fe9343cc272bdbc872ade",
+      "yaw": 0.4140527081861368,
+      "note": "The white wall had three columns of openings, a flush left door and no garage. The blush upper room over the entrance was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-blush-projection",
+        "model": "837442ab4fc1818841ed3add3254d2cba909a3f332a193214012ea57e54b8998",
+        "note": "Rebuilt the timber-colored left garage, projecting right room over the recessed entry, low brick facing and planter. Main roof at 81.81 m. The adjacent view shows the brick and the opening, but a car and tree obscure the threshold and part of the upper window in the main view. Reached the door landing at (-867.19, 5400.76) and the garage at (-867.10, 5396.95). Reversed at least 8.512 m from each stop.",
+        "registration": {
+          "source": "f13f11beed2d3cc2e17b4941e6f2540f6dbdbfbc69345310cac5df4eb046cd1b",
+          "x": -877.74,
+          "z": 5394.54,
+          "yaw": 0.4140527081861368,
+          "photoYaw": 0.4140527081861368,
+          "zoom": 1,
+          "recordedX": -877.93,
+          "recordedZ": 5395.06
+        }
+      }
+    },
+    {
+      "id": "0148198",
+      "segment": "3060000",
+      "angle": 4,
+      "baseline": "47f21a1e237e7fc0431c397c9b3e2598069e4a4b",
+      "source": "5b4f0d38fbbc9bf0d62072adf30110ef57dc461b6ec5b498505a9492c4e5775c",
+      "date": "2023-10-10",
+      "photo": "0262fe46cb90970d5cdc87f79067f19c6f07619021519825f2c119def3f1c3cf",
+      "model": "65356ee687f5dd102ecb5633a0d86a716ae239ae0c4724ad966f7b83f490a84d",
+      "yaw": 0.5016013112673848,
+      "note": "A cream wall with three upper windows and a left-hand entrance replaced the blue house, its garage and the stepped front with shuttered upper windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-diamond-shutters",
+        "model": "fb0f818245b070e52726157b349b4d9dcc38f964af2246373fd4256ef66ec705",
+        "note": "Rebuilt the dark blue frontage with a white stripe, paired white shutters and blue diamond details. Restored the left garage and the projection over the right gate under the 81.69 m parapet. The dark grille leaves the door behind it uncertain. Reached the entry gate at (-869.17, 5408.02) and the garage at (-868.84, 5404.43). Reversed at least 8.420 m from each stop.",
+        "registration": {
+          "source": "5b4f0d38fbbc9bf0d62072adf30110ef57dc461b6ec5b498505a9492c4e5775c",
+          "x": -878.66,
+          "z": 5401.25,
+          "yaw": 0.5016013112673848,
+          "photoYaw": 0.5016013112673848,
+          "zoom": 1,
+          "recordedX": -879.32,
+          "recordedZ": 5401.87
+        }
+      }
+    },
+    {
+      "id": "0149473",
+      "segment": "3060000",
+      "angle": 4,
+      "baseline": "47f21a1e237e7fc0431c397c9b3e2598069e4a4b",
+      "source": "334334a31338c961748642f4a3971037ef3b4d2fe0a87919d888c70f9effd182",
+      "date": "2023-10-10",
+      "photo": "1b5016378dbc03318c9c313c0c8c65ba865df82bd07a06f353193022b5a7fda7",
+      "model": "ca7fb295d78ad181f9fb02c13ee4c13396c4d89ac04a989eadbc71793a05e1c0",
+      "yaw": 0.5009567258638912,
+      "note": "A flat masonry front with a left-hand door and dark windows replaced the brown gabled house. The garage and entrance behind the flowering vine were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-flowering-gable",
+        "model": "46f682907d14e05c5f8ae77e88300c350943417d7e50d6c53fd0144368eefd75",
+        "note": "Rebuilt the brown right gable above the 81.23 m main roof, the wide three-part upper window, dark garage and flowering vine. Deep shadow and planting obscure the door and the exact edges of the lower recess. Reached the door landing at (-870.59, 5415.49) and the garage at (-870.42, 5411.69). Reversed at least 8.998 m from each stop.",
+        "registration": {
+          "source": "334334a31338c961748642f4a3971037ef3b4d2fe0a87919d888c70f9effd182",
+          "x": -880.6,
+          "z": 5408.67,
+          "yaw": 0.5009567258638912,
+          "photoYaw": 0.5009567258638912,
+          "zoom": 1,
+          "recordedX": -881.07,
+          "recordedZ": 5409.04
+        }
+      }
+    },
+    {
+      "id": "0073740",
+      "segment": "3060000",
+      "angle": 4,
+      "baseline": "47f21a1e237e7fc0431c397c9b3e2598069e4a4b",
+      "source": "ba5c527781bd47699052d9933e99e3acae76f0d2eafe7b50d39c5bebdf85b737",
+      "date": "2023-10-10",
+      "photo": "b338af2ff05d8689723e15df5fa904e986932967d0a3819fe7e105f956a69cf6",
+      "model": "6faa7153f5bd267e5f68b6ce7f385c566d5ab23d27f1365e4d89775992a80063",
+      "yaw": -0.47123889803846897,
+      "note": "The low flat front placed two windows at ground level in place of the garage and recessed yellow entrance. It lacked the overhanging upper room and long horizontal windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-yellow-door",
+        "model": "8c2b205d50c71f3b9d08796a8762664dbf1460830a18f4d17e1576b98e0168ab",
+        "note": "Raised the main roof by 3.54 m. The first frontal view overshot the original roof. Both comparisons use the same downhill camera. The frontal photo by marker_geo on Mapillary (889797178697355) confirms the yellow door and steps partly hidden by a shrub in the downhill view. The brickwork and window divisions are simplified.",
+        "registration": {
+          "source": "ba5c527781bd47699052d9933e99e3acae76f0d2eafe7b50d39c5bebdf85b737",
+          "x": -885.75,
+          "z": 5426.29,
+          "yaw": -0.47123889803846897,
+          "photoYaw": -0.4527131762768699,
+          "zoom": 1.27,
+          "lowRise": true,
+          "recordedX": -885.84,
+          "recordedZ": 5426.17
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8c2b205d50c71f3b9d08796a8762664dbf1460830a18f4d17e1576b98e0168ab",
+          "use": "Residential DAGid_26930_20261208. Two-level blue house with a private garage on the east side of Bradford near Mayflower. A separate entrance sits under the broad upper projection.",
+          "roof": "The upper room projects over both approaches. A shallow white fascia frames its nearly flat roof at 80.84 m, the median of 67 filtered USGS 2023 returns.",
+          "doors": "A gray garage occupies the left bay. Red steps past a low brick wall rise to the recessed yellow door and its narrow adjoining window on the right.",
+          "windows": "Two wide, dark horizontal window groups sit high on the blue upper wall. Horizontal siding and the white trim at both corners follow the October 2023 views.",
+          "access": "Walked over 36 m in each direction between the curb and the corner house. Crossed the garage apron and climbed the entrance steps beside the brick wall. Reached the door landing at (-872.36, 5423.57) and the garage at (-872.27, 5419.14). Reversed at least 9.222 m from each stop."
         }
       }
     }

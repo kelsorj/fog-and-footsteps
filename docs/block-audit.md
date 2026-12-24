@@ -88,6 +88,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Powell from Sacramento to California | 1,283 | 0 | Walked Powell around the California corner and back, including the University Club door. Walked Joice in both directions. Reached the Powell stair, both service doors, garage and Sacramento wall. Checked 44 stops. |
 | West Bradford below Mayflower | 1,284 | 1 | Walked 48 m along Bradford in both directions and reached three more entries and garages. |
 | Powell and California east of the club | 1,284 | 0 | Checked 40 more walking stops along Powell, Sacramento and California, including the entrance at 850, garage thresholds, storefront and the two corner doors. |
+| East Bradford north of Mayflower | 1,285 | 1 | Walked 36 m along the curb in each direction and tested four garage approaches and four separate entries. |
+
+## East Bradford north of Mayflower
+
+On [east Bradford](http://127.0.0.1:5175/blocks.html#060750251002008) between Bernal Heights Boulevard and Mayflower, four houses now have separate upper rooms, garages and approaches. The low blue house was missing 3.54 m of height. Its [second view](https://www.mapillary.com/app/?pKey=889797178697355) confirms the yellow door and red steps, and it passed all five checks. Three entrances still need clearer photographs.
+
+Yellow entry ([before](../public/audit/changes/eastbradfordblue-before.png), [after](../public/audit/changes/eastbradfordblue-after.png)) · Blush projection ([before](../public/audit/changes/eastbradfordpink-before.png), [after](../public/audit/changes/eastbradfordpink-after.png)) · Blue shutters ([before](../public/audit/changes/eastbradfordshutters-before.png), [after](../public/audit/changes/eastbradfordshutters-after.png)) · Flowering vine ([before](../public/audit/changes/eastbradfordvine-before.png), [after](../public/audit/changes/eastbradfordvine-after.png))
 
 ## Powell and California east of the club
 
