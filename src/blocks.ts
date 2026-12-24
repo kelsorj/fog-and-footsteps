@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750611012007',
+    image: 'montgomery730',
+    title: '730 Montgomery',
+    note: 'A recessed double door and two tall displays replace the generic residential facade.',
+    id: '0012328',
+    shot: '1327881914655710',
+  },
+  {
+    code: '060750611012007',
+    image: 'canessaprinting',
+    title: 'Canessa Printing',
+    note: 'Four round windows sit over the paired green entrances beside the gallery.',
+    id: '0072241',
+    shot: '704929935940272',
+  },
+  {
+    code: '060750611012007',
+    image: 'montgomerybank',
+    title: 'Montgomery bank',
+    note: 'Five arched openings face Montgomery. The entrance turns onto the corner above short steps.',
+    id: '0014935',
+    shot: '791699663030906',
+  },
+  {
+    code: '060750611012007',
+    image: 'washingtonbank',
+    title: 'Washington arches',
+    note: 'Columns and six arches continue along Washington, with a separate pair of doors at the east end.',
+    id: '0014935',
+    shot: '787859501893646',
+  },
+  {
+    code: '060750611012007',
+    image: 'highhorse',
+    title: 'High Horse',
+    note: 'The storefront faces Washington beside two surveyed lamps. The planter positions are approximate.',
+    id: '0013408',
+    shot: '1279786056793741',
+  },
+  {
     code: '060750110021000',
     image: 'larkinstairs',
     title: 'Larkin landing',

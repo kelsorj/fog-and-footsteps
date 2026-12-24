@@ -151,6 +151,13 @@ For each linked node, record the result of the visual corner and crossing review
 | South Ripley west of Alabama | 1,478 | 1 | Nine Ripley fronts compared, one passed. Tested 20 approaches, returns and both directions of the south sidewalk. |
 | Pacific and Jackson crossings | 1,478 | 0 | Tested crossings and both sidewalks on Hyde. Checked the narrow alley approaches and updated the vehicle routes. |
 | North Pacific from Larkin to Hyde | 1,487 | 9 | Five of seven Pacific fronts west of Morrell passed. Tested walking, running and the Larkin stair landing. |
+| Montgomery at Washington | 1,493 | 6 | Compared nine more fronts on Montgomery and Washington. Six passed. All 33 stops and 12 walks were clear. |
+
+## Montgomery at Washington
+
+At [Montgomery and Washington](http://127.0.0.1:5175/blocks.html#060750611012007), compared nine additional buildings in 11 views. Six passed all five checks. Tested 33 entrances and 12 paths along Montgomery, Washington, Jackson and Hotaling. Fitted two more lamp positions to 2023 laser returns. The planters are approximate. No new credit for 463 Jackson.
+
+730 Montgomery ([before](../public/audit/changes/montgomery730-before.png), [after](../public/audit/changes/montgomery730-after.png)) · Canessa Printing ([before](../public/audit/changes/canessaprinting-before.png), [after](../public/audit/changes/canessaprinting-after.png)) · Montgomery bank ([before](../public/audit/changes/montgomerybank-before.png), [after](../public/audit/changes/montgomerybank-after.png)) · Washington arches ([before](../public/audit/changes/washingtonbank-before.png), [after](../public/audit/changes/washingtonbank-after.png)) · High Horse ([before](../public/audit/changes/highhorse-before.png), [after](../public/audit/changes/highhorse-after.png))
 
 ## North Pacific from Larkin to Hyde
 

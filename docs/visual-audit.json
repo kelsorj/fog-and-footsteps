@@ -423562,6 +423562,306 @@
         "note": "The dark red canopy now starts beyond the pale siding below metal landings. The complete Hyde elevation is unresolved."
       },
       "view": "Street view from Pacific at Hyde from the adjacent shop"
+    },
+    {
+      "id": "0011017",
+      "segment": "7366000",
+      "baseline": "8cc5bbd1ecbea225d65c47bcd04671ae8e6fa649",
+      "source": "0918059abd5b68dec0b21d4b079fac74fb383169c3a56b529780e17d263be4d5",
+      "date": "2022-06-10",
+      "photo": "d43a23335391176fcef800b66ec2c93c3715bec008a61998f835c2b6e946ddc5",
+      "model": "0e4e5637625e5a1fb02e6e947e5b070db36b501d917f6041ddbff5c04f506840",
+      "yaw": -0.282976,
+      "note": "The generic window grid and lone dark door missed the arched base on both streets.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-postscript-lot1",
+        "model": "502529e09fb0e049fab1b830a08f197f751ee67c19b7081b9bbb2dd9803b4fe9",
+        "note": "Dark shop glazing and a service door now sit under seven arches. The paired upper windows follow the 23.74 m deck. Two corner approaches and four other positions cleared, with 46.2 m each way on Jackson. The easternmost Jackson gate and blind bays remain uncertain. Keep open."
+      },
+      "view": "Street view from Montgomery just south of Jackson"
+    },
+    {
+      "id": "0012328",
+      "segment": "7025000",
+      "baseline": "8cc5bbd1ecbea225d65c47bcd04671ae8e6fa649",
+      "source": "8e3daccab1189b16b01862085e998fcdcfe03f51299a79f9c2850a18b1d8532a",
+      "date": "2022-12-08",
+      "photo": "0d895ea842925631e536dc87694a280772e4210c52ba779e3805d02f61f83cc1",
+      "model": "bb0fde041579dd43855f957cc42c910c26425bd5fb1968f0b7221f36a8916f24",
+      "yaw": -0.66936,
+      "note": "A stretched photograph of the next brick building hid the narrow black and gold front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-730",
+        "model": "5f0cabc5699f0fb840c1d1194990fa96e2dbe0bdf31e16c3ef9c1673f815862b",
+        "note": "Placed the centered entrance and divided side glazing under the dark cornice. Rebuilt the four tall upper sashes with curved hoods.",
+        "registration": {
+          "source": "8e3daccab1189b16b01862085e998fcdcfe03f51299a79f9c2850a18b1d8532a",
+          "x": 568.27,
+          "z": -367.01,
+          "yaw": -0.66936,
+          "recordedX": 564.62,
+          "recordedZ": -371.05
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "5f0cabc5699f0fb840c1d1194990fa96e2dbe0bdf31e16c3ef9c1673f815862b",
+          "use": "Office in the city land use record DAGid_76834_20261208. The numbered entrance and transparent lobby front at 730 are visible in adjoining views. Camera adjusted 3.65 m east and 4.04 m south. The fit includes another building edge with a residual of 0.07 m.",
+          "roof": "The 2023 USGS returns show a shallow slope behind the raised parapet, with a median near 16.94 m.",
+          "windows": "Black uprights edged with brass separate the ground glass. The four upper frames contrast with the pale wall.",
+          "doors": "Two dark glazed leaves share a recessed threshold under the high center transom. A sidewalk close-up confirms the 730 plate.",
+          "access": "Reached the double door and left window and backed away. Walked at least 88.7 m each way on Montgomery."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0004646",
+      "segment": "7025000",
+      "baseline": "8cc5bbd1ecbea225d65c47bcd04671ae8e6fa649",
+      "source": "df26d272c7211205fcb7ae8f77a844fb26e77ea2874b49f789d22d11728c36cf",
+      "date": "2022-06-10",
+      "photo": "7a3942c1a30f4fe4b0e574300e940288c82d19677458178e23004c85b2282ce4",
+      "model": "d754c2175c06e63165b07223ff9c87628529d1bb82ac38b7e5c1b9113fc0bd86",
+      "yaw": 0.035378,
+      "note": "An uninterrupted pale grid covered two brick elevations and closed off the passage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-filson-lot3",
+        "model": "654098e71c11a9bca217b1eebf66deb7d05e79a4414ce9f59d13f9cb53ba7050",
+        "note": "The 2023 median deck is near 17.97 m. The view shows the dark five-bay Filson frontage and deep brick passage. Four approaches cleared. The exact passage depth and which gridded shop panel opens are uncertain. Residential on the land index, with street retail visible. Keep open."
+      },
+      "view": "Street view from Montgomery opposite 722"
+    },
+    {
+      "id": "0004646",
+      "segment": "7025000",
+      "baseline": "8cc5bbd1ecbea225d65c47bcd04671ae8e6fa649",
+      "source": "cae3ce3198a55bbcc58475aafec6861cba5c77673df808468f906925c08aa284",
+      "date": "2025-08-20",
+      "photo": "f0597ebc52fddc1a55c6e41ed4ffae8b9ec3d268bc5fd48a80202de8d06a00df",
+      "model": "003a813a9995618e581931240c7d920d45b1306f9024ff13094fed8ce1bc72df",
+      "yaw": -0.015639,
+      "note": "An uninterrupted pale grid covered two brick elevations and closed off the passage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-filson-brick",
+        "model": "e9c5bde887218649395f4da5c75a3f6bcb39561d5e8f9bf087eb9dd4af66b6b3",
+        "note": "The same footprint includes four rectangular lower lights and two tiers of four sashes beside the shorter five-window frontage. The different cornices now follow both elevations."
+      },
+      "view": "Street view from Montgomery at the adjoining brick wall"
+    },
+    {
+      "id": "0026269",
+      "segment": "9306000",
+      "baseline": "8cc5bbd1ecbea225d65c47bcd04671ae8e6fa649",
+      "source": "dd3a6033e3b92f0d3dc3945756a1c025d237c9f09b6de0b4f0755f6ac7598bf0",
+      "date": "2022-06-10",
+      "photo": "56be0b93812c7e1b594f81b72409d25dd9a114bb12da16aab0e58d271150fcd5",
+      "model": "f97e6ae3bfcb628ff884ac68c525e857cf3c80a82f65da613eb276b5a61258c4",
+      "yaw": -0.489483,
+      "note": "The pale square-window grid missed a lower roof and the full-width awning.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-awning",
+        "model": "479f673dcf458f2c0056b1c24fd65f0e30535ae00cde9b8532ef38ac33635567",
+        "note": "Rebuilt the two-story front with a dentiled cap, narrow upper sash and a sloped awning above the dark wood base.",
+        "registration": {
+          "source": "dd3a6033e3b92f0d3dc3945756a1c025d237c9f09b6de0b4f0755f6ac7598bf0",
+          "x": 568.09,
+          "z": -342.59,
+          "yaw": -0.489483,
+          "recordedX": 564.52,
+          "recordedZ": -348.24
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "479f673dcf458f2c0056b1c24fd65f0e30535ae00cde9b8532ef38ac33635567",
+          "use": "Office in the city land use record DAGid_160941_20261208. The dated view shows the dark paneled entrances under a single awning. The office classification comes from the city index. Camera adjusted 3.57 m east and 5.65 m south. The fit includes another building edge with a residual of 0.01 m.",
+          "roof": "The 2023 USGS returns give a median near 15.17 m. The front cornice rises to about 15.66 m.",
+          "windows": "Five narrow windows stand above dark glazed openings below the awning.",
+          "doors": "Street close-ups show the central paneled entrance and a separate right door with an intercom, partly hidden by the street tree in the wider view.",
+          "access": "Reached both doors and the left window and reversed. Walked at least 88.7 m each way on Montgomery."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0025221",
+      "segment": "9306000",
+      "baseline": "8cc5bbd1ecbea225d65c47bcd04671ae8e6fa649",
+      "source": "e043c3b942bf7754b594c19adbf575187c124f1fa723d7cc2484e05bf59bd5b0",
+      "date": "2022-06-10",
+      "photo": "e82cffb09dacad3080bc01c0a8318f6ce68193062dabb8ef0cd7ae9ca6a752a5",
+      "model": "f44e5af067d6c248167060e7f35710346e68e23e0f2a5d64b0925bf860fa41ef",
+      "yaw": -0.416409,
+      "note": "A three-level pale front with a single entrance replaced the low terracotta gallery.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-714-712",
+        "model": "43bff8f0e2cb5fb03f2957e1a7cd2bbd3834506ad5009eb3ea1098bc0df25fc5",
+        "note": "Restored the four upstairs windows, dark base, deep railing recess and narrow gallery door at the right.",
+        "registration": {
+          "source": "e043c3b942bf7754b594c19adbf575187c124f1fa723d7cc2484e05bf59bd5b0",
+          "x": 567.95,
+          "z": -333.81,
+          "yaw": -0.416409,
+          "recordedX": 564.26,
+          "recordedZ": -340.62
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "43bff8f0e2cb5fb03f2957e1a7cd2bbd3834506ad5009eb3ea1098bc0df25fc5",
+          "use": "Retail in the city land use record DAGid_76833_20261208. The Foster Gwin Gallery sign and numbered doors at 714 and 712 mark the two frontages. Camera adjusted 3.69 m east and 6.81 m south. The fit includes another building edge with a residual of 0.02 m.",
+          "roof": "The 2023 USGS returns give a deck at 14.05 m below the dark parapet near 15.21 m.",
+          "windows": "Four dark upper frames have curved heads. Divided glazing runs behind the low railing.",
+          "doors": "The recessed double entry at 714 sits beside a railing. A narrow separate 712 door and sign are at the right.",
+          "access": "Reached the gallery and recessed pair, checked the window line behind the decorative railing and backed away. Walked at least 88.7 m each way on Montgomery."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0072241",
+      "segment": "9306000",
+      "baseline": "8cc5bbd1ecbea225d65c47bcd04671ae8e6fa649",
+      "source": "354503439cd9649b8c6092d91d98c616787e8e708f9b502c87265b1a5d4c0d02",
+      "date": "2025-08-20",
+      "photo": "928eedf17afbf4594b6cb5e34798d73f4111410fdeed637c4061ad68cf89cb62",
+      "model": "7ffe691de6b539a57ddbb5241855244ddcfac377b0215fa5b3c81b1d77280a27",
+      "yaw": 0.254448,
+      "note": "A single flat door and small square windows replaced the green shopfront and circular upper lights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-canessa",
+        "model": "4f8179d2343bb3f3499c885815f029e33d98f21a9faf7f77392f0e108d93e51e",
+        "note": "Restored the dark green recess, glazed side entry, print shop inscription and four round upper lights.",
+        "registration": {
+          "source": "354503439cd9649b8c6092d91d98c616787e8e708f9b502c87265b1a5d4c0d02",
+          "x": 568.43,
+          "z": -333.15,
+          "yaw": 0.254448,
+          "recordedX": 566.54,
+          "recordedZ": -338.73
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4f8179d2343bb3f3499c885815f029e33d98f21a9faf7f77392f0e108d93e51e",
+          "use": "Office in the city land use record DAGid_76832_20261208. Canessa Printing Co. is a historic inscription. The street view shows a shop at the office building. Camera adjusted 1.89 m east and 5.58 m south. The fit includes another building edge with a residual of 0.00 m.",
+          "roof": "The 2023 USGS returns put the roof at 16.34 m behind the raised sign and cornice.",
+          "windows": "The left display has divided panes. Four upright upper lights sit beneath four round openings with tan surrounds.",
+          "doors": "The central pair sits back between deep green posts. A second shallower door stands at the right.",
+          "access": "Approached the two entrances and the left display and returned. Walked at least 88.7 m each way on Montgomery."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0014935",
+      "segment": "9306000",
+      "baseline": "8cc5bbd1ecbea225d65c47bcd04671ae8e6fa649",
+      "source": "8f98e4e80c492db5ee057a40226885137ee4934eb18167160e950d0308a1685b",
+      "date": "2024-10-18",
+      "photo": "2b1e44620531b121becb14e700585dfc02be119ad0e4cb9d4ce1ba19a4cb384b",
+      "model": "034b2cba476199e42053ecf1a87348eae07222d42cc5d3d82ac58793e469d75d",
+      "yaw": 0.013322,
+      "note": "An enlarged crop of a single pier covered the whole Montgomery wall, without the five arch openings or corner stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-washington-arches",
+        "model": "d80737b6f2f788aabbd69fd55be1ff0e5ab3c28349e9002d3846f63606a8b51f",
+        "note": "Rebuilt five Montgomery arches, the cut corner with a climbable stair and the Washington return with two separate entries.",
+        "registration": {
+          "source": "8f98e4e80c492db5ee057a40226885137ee4934eb18167160e950d0308a1685b",
+          "x": 565.63,
+          "z": -320.08,
+          "yaw": 0.013322,
+          "recordedX": 566.17,
+          "recordedZ": -317.61
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d80737b6f2f788aabbd69fd55be1ff0e5ab3c28349e9002d3846f63606a8b51f",
+          "use": "Mixed use in the city land use record DAGid_155830_20261208. The office lettering and street-level business signs show the mix of uses on this corner. Camera adjusted 0.54 m west and 2.47 m north. The fit includes another building edge with a residual of 0.06 m.",
+          "roof": "The 2023 USGS returns show a deck near 15.94 m. The open balustrade rises to about 16.8 m.",
+          "windows": "Dark arched glazing between stone columns sits beneath five rectangular windows on Montgomery and six on Washington.",
+          "doors": "A short flight leads to the angled corner entrance. The green door and the dark entry under a canopy are on Washington.",
+          "access": "Climbed the diagonal stair and came back down. Reached both Washington entrances and three window bays and reversed. Walked at least 88.7 m each way on Montgomery. Continued 45.2 m each way on Washington."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0014935",
+      "segment": "9306000",
+      "baseline": "61591817a44e759bc7ff6009c36f3ad9ff96aad2",
+      "source": "73ea22d26fe0db413d512140b8e5028a2eefbb9ecbacf3d6d308b487af365248",
+      "date": "2021-08-10",
+      "photo": "17a9e9ad4ef4f6459caa8fb6bf19f1d9e6034f755b41078733667d2edd430a66",
+      "model": "84a6a55f5becf2fa73955da645ee73c027c5bc61df2c00e93e150e7358adedde",
+      "yaw": -1.56729,
+      "note": "An enlarged crop of a single pier covered the whole Montgomery wall, without the five arch openings or corner stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "montgomery-washington-arches-bank",
+        "model": "5f5ca41eec33376d73f46c5da8848853f867d2a7b517e3f72d71e1cc87453bb2",
+        "note": "The Washington face now has six arches with a green entry in the fourth and a separate doorway below the narrow canopy on the right."
+      },
+      "view": "Street view from Washington toward the chamfered corner"
+    },
+    {
+      "id": "0087623",
+      "segment": "13409000",
+      "baseline": "61591817a44e759bc7ff6009c36f3ad9ff96aad2",
+      "source": "96471ca6a41a0bd0fd90055b3436c8cd7e8a88bcc1cffec7b971b7dec512e53e",
+      "date": "2025-08-23",
+      "photo": "559b227a4e2c36d92f76432aaa1113feeaf04db43ec9689d7b35066b2edacdfb",
+      "model": "6fc98e77438d8f8677690097625ca2452d3ab5095b1754af27b00c81aeada336",
+      "yaw": -1.512431,
+      "note": "A peach wall with square apartment windows missed both entrances and the dark storefront.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-584",
+        "model": "809a44c1c8ba601a6e07a88f2f32a6b8284be5bf25e32b0afdb0ad53122ffe31",
+        "note": "Set the wall to the laser returns and restored the tall wood-framed storefront under two rows of four windows.",
+        "registration": {
+          "source": "96471ca6a41a0bd0fd90055b3436c8cd7e8a88bcc1cffec7b971b7dec512e53e",
+          "x": 601.45,
+          "z": -300.8,
+          "yaw": -1.512431,
+          "recordedX": 606.71,
+          "recordedZ": -301.89
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "809a44c1c8ba601a6e07a88f2f32a6b8284be5bf25e32b0afdb0ad53122ffe31",
+          "use": "Mixed use in the city land use record DAGid_155830_20261208. The narrow number 584 recess and the retail display are visible at street level. Camera adjusted 5.26 m west and 1.09 m south. The fit includes another building edge with a residual of 0.01 m.",
+          "roof": "The 2023 USGS returns give a level deck near 16.74 m behind a shallow cornice.",
+          "windows": "Dark brown framing divides the display. Two upper tiers have four narrow sashes each on a pale wall.",
+          "doors": "The deep opening at the left carries 584 in the close-up. A second glazed door sits back slightly at the right.",
+          "access": "Reached the deep left door, the other entry and the intervening display and reversed. Walked at least 45.2 m each way on Washington."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0013408",
+      "segment": "7025000",
+      "baseline": "61591817a44e759bc7ff6009c36f3ad9ff96aad2",
+      "source": "db319eee6efac2b019f3d939509a17652906f67c800d44a8a579a9eff3dbdad8",
+      "date": "2025-08-23",
+      "photo": "887ef56bfecb421b7db29de9c6eed05fdb2e4da076873c4a44dc89d2d683f614",
+      "model": "d4842ef578c26b4f4172574bac85a64b8804ef958cdd22a6e2ea2eb7cf2d8ffe",
+      "yaw": -2.032206,
+      "note": "A four-tier grid continued around the corner. The high recessed opening, side escape and two globe lamps were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-high-horse-lot9",
+        "model": "a45eb8868bd65aec7f35b4c31990adaacc27d8317d37c7f6ef837b551abfba3b",
+        "note": "The stepped parapet, broad upper windows and three narrow lights now follow the High Horse frontage. The escape and globe lamps flank the alley. Walked 88.5 m each way down the middle, 88.6 m at the west and 88.6 m at the east. Trucks and the outdoor shelter obscure the secondary door. Pot locations are estimates. Keep open."
+      },
+      "view": "Street view from Washington across from Hotaling"
     }
   ]
 }
