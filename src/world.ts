@@ -2,6 +2,7 @@ import { bakerHeight, bakerStair, bakerTree, gradeBaker, paintBaker } from './ba
 import { lyonGates } from './lyonGates'
 import { gradeLyon, lyonHeight, lyonSteps, paintLyon } from './lyonSteps'
 import { gradeLower, lowerHeight, lyonLower, paintLower } from './lyonLower'
+import { bakerEast, bakerEastTree } from './bakerEast'
 import { lyonEast, lyonEastSite, lyonEastHeight } from './lyonEast'
 import { lyonHouse, lyonHouseHeight } from './lyonHouse'
 import { washington1151, ongGrade } from './washington1151'
@@ -910,6 +911,7 @@ function architecture(
         upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         lyonEast(batch, item, near, near && lyonEastSite(item.id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        bakerEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         lyonHouse(batch, item, near, near && item.id === '0009856' ? { walker: world, colliders: entry.colliders } : undefined) ??
         washington1151(batch, item, near, near && (item.id === '0139052' || item.id === '0000837') ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         bernalNext11(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -1992,7 +1994,7 @@ export class CityWorld {
               // Match the two existing trunks to the Vallejo frontage east of Lyon.
               : key === '-13_-3' ? trees.map(([x, z]): Point =>
                 x === -3175.6 && z === -698.4 ? [-3179.25, -699.4]
-                  : x === -3183.1 && z === -698.9 ? [-3183.1, -699.7] : [x, z]).map(bakerTree)
+                  : x === -3183.1 && z === -698.9 ? [-3183.1, -699.7] : [x, z]).map(bakerEastTree).map(bakerTree)
               // The Clay gate is flanked by shrubs. No trunk blocks the entrance.
               : key === '-1_-1' ? trees.filter(([x, z]) => x !== -175 || z !== -197.6)
               // Clay at Taylor. The young tree stands uphill of the driveway.

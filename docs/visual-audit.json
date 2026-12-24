@@ -412302,6 +412302,327 @@
         "note": "The brick-colored base wraps onto Auburn beneath repeated rows of pale sash windows. Side opening spacing is approximate from this angle."
       },
       "view": "Street view from Pacific across the Auburn corner"
+    },
+    {
+      "id": "0024516",
+      "segment": "2628000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "deb6660ce9387a25eb8b9bcf193fb33468ab06a84f55abdb5a70bf09060e0188",
+      "date": "2022-06-09",
+      "photo": "2768bda4b36d27a459603fae09eaae37746ad2117d0fd9ea9961eb00260e00a4",
+      "model": "cd606dcc7028cab43534d860f0c0ba3be3fd340b45bff79d848b55c5e31fdd3e",
+      "yaw": 0.7986974623791562,
+      "note": "The old model stopped one band of windows short. The Baker wall had repeated sash windows and a door just off Vallejo.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-a0",
+        "model": "68f419417f0436e65d2d74b671c6eda6c32ef39db50a6f28f7ec918a6b45e8f0",
+        "note": "Restored the third glass band, dark spandrel and side windows. The gray side door opens onto a small landing partway up the public steps. The handrail and nearby planting are simplified.",
+        "registration": {
+          "source": "deb6660ce9387a25eb8b9bcf193fb33468ab06a84f55abdb5a70bf09060e0188",
+          "x": -3083.37,
+          "z": -710.31,
+          "yaw": 0.7986974623791562,
+          "zoom": 1.06,
+          "recordedX": -3083.37,
+          "recordedZ": -710.31
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "68f419417f0436e65d2d74b671c6eda6c32ef39db50a6f28f7ec918a6b45e8f0",
+          "use": "City parcel DAGid_87998_20261208 is residential. The gray corner house is immediately east of the public stair.",
+          "roof": "The three dark glass bands end below a flat cap. The 2023 USGS medians are 83.16 m over the main front and 80.09 m over the rear setback.",
+          "doors": "A narrow door and two dark garages face Vallejo. The gray side door meets a small landing on Baker.",
+          "windows": "Four pairs of tall lights repeat across the street face. Two pairs turn onto Baker, with narrow lower panes and a darker band between the upper floors.",
+          "access": "Walked Vallejo both ways, reached all three lower openings and the side door within 0.34 m, then returned to the sidewalk. Walked and ran the full east Baker stair both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0024516",
+      "segment": "2628000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "d58f182181f99252e098df2fe870a6acad11c708cf74ad98bff22c6346eddcb4",
+      "date": "2022-06-08",
+      "photo": "0cd34bdc78b3008954b88e10421323e1252502ddc22ba414be3a220328e004f1",
+      "model": "e4d2cfcc6da322123ff4842e215ef6ee28a23014a066435173a547829891eca0",
+      "yaw": 1.0804349672567557,
+      "note": "The flat corner roof sat low against the adjacent gable. The old side wall reached nearly to the stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-a3",
+        "model": "d5153bb48d6cf12f0793974f1992b39788b1497c5bfcd08b1bdf2d6a80beb683",
+        "note": "The taller house now steps down toward the uphill garden. The driveway farther up Baker serves a separate house."
+      },
+      "view": "Street view from Baker looking across Vallejo at 1.06×"
+    },
+    {
+      "id": "0024516",
+      "segment": "2628000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "a0ec7aa6fdd7f7e527e3cb45b00b12aadc62a31642ec9865ad82af5978ad66ae",
+      "date": "2021-08-05",
+      "photo": "a787d1eef2c020182073e37f3f2958c7b738434aad28d9478005f6b173d3e149",
+      "model": "6620cd1eca525a3ff0a46db6f3db5e912cfe5437348ae9054429b789c427f610",
+      "yaw": 1.4697516026451636,
+      "note": "The old front photograph showed the garage pair on a flat surface with the side return cut short.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-aa0",
+        "model": "4846eca6c928c6f4a18c2d99b2ef2d8ce722a1e2adcc2bdd8581fab9d433ef7c",
+        "note": "Separated the pedestrian door from two dark panel garages under four paired lights. Reflections and the young tree differ from the picture."
+      },
+      "view": "Street view from Vallejo opposite the two brown garages"
+    },
+    {
+      "id": "0050928",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "dd891aa81c73d0171d63cfbe71d0dce3cee793884db63c3bd714f03429ae88af",
+      "date": "2021-08-05",
+      "photo": "85f55907c5c14009fe3d851ac951d614e1ff38ae7d587566290d2d08ec156e55",
+      "model": "3355ab8b68f4dfc19ba8761347f0f7fff925960e485b194f80754a47fca49ee3",
+      "yaw": 0.971735722174503,
+      "note": "The tall half-timbered section and the white gable merged into rows of generic windows with a red entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-b1",
+        "model": "71bb1e7813e8aaf91da08c256df8871b24f9a33d2efe80f5786053465b60fb34",
+        "note": "Built the tall brown framing beside the white pointed window and fitted the dark sloping canopy. Flowers and timber joints are simplified."
+      },
+      "view": "Street view from Vallejo looking downhill past the first timbered house"
+    },
+    {
+      "id": "0050928",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "327b75e0a26387a50e852a44d6000480854518bcdf26abfb640f8a6295900a58",
+      "date": "2022-06-09",
+      "photo": "c8b7af7c2fc3d16ff4bd5585466ddbd9f057fe6535f8373dde702b5fddf8e5c4",
+      "model": "d599c81abed5cd0fe1ff0eedc0c8449c15f0a269860ab184bd6e8a64d3b15699",
+      "yaw": 1.463888418529147,
+      "note": "There was no white garage under the diagonal stair or covered entrance at its head.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-b3",
+        "model": "049cf86bbf50dfc2a1f45435e2866093c7a6a7feb52392139bee843dee1d0479",
+        "note": "The sloping cheek now rises above the garage and turns onto the raised doorway. Street trees partly mask the canopy and flowers."
+      },
+      "view": "Street view from Vallejo facing the narrow pale garage"
+    },
+    {
+      "id": "0050928",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "d80cb9483531d2e734b1e3860bd1fad7607ec42ceb1030382b06ace019049f22",
+      "date": "2021-08-05",
+      "photo": "e6b1c3fcb03572586ac74c937a7e0a57da438fe0771e10835adc0c8f05a6e810",
+      "model": "9dbcf7c23b33af4e5d42d014759eaa87623107a6cf0310b05ede65ca76f9215c",
+      "yaw": 1.6550171975373142,
+      "note": "A brick facade with rectangular windows occupied the white gable. Its exterior stair, raised door and narrow garage were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-bb0",
+        "model": "1c4b6938d3871849ea9ae34a96c7db962559fa6c1d8dd27d91c76c37982b5893",
+        "note": "Built the pointed light and covered stair between the gable and timbered tower. Walked up from Vallejo to the raised entrance and back. The larger tree crowns mask some stair details and the upper sash divisions are approximate.",
+        "registration": {
+          "source": "d80cb9483531d2e734b1e3860bd1fad7607ec42ceb1030382b06ace019049f22",
+          "x": -3058.9,
+          "z": -709.73,
+          "yaw": 1.6550171975373142,
+          "recordedX": -3058.9,
+          "recordedZ": -709.73
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1c4b6938d3871849ea9ae34a96c7db962559fa6c1d8dd27d91c76c37982b5893",
+          "use": "City parcel DAGid_87999_20261208 is residential. The white gable adjoins the gray corner house.",
+          "roof": "The street gable sits below the timbered tower. The 2023 USGS median on the taller section is 82.43 m.",
+          "doors": "A single pale garage sits below the covered stair. The entrance is reached from a raised landing beside the tower.",
+          "windows": "The tall pointed window has a divided upper light. Brown verticals separate smaller windows above flower boxes on the raised section.",
+          "access": "Walked the sidewalk in both directions, approached the garage, climbed more than 3.3 m to the raised door, stopped within 0.34 m of both and returned."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0056472",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "8a1e17175d2c2359a89edeba5534dff7515fc92ac053f76f40927bea0779b0bc",
+      "date": "2022-06-09",
+      "photo": "f091a07e5dc18558d60aff393daa38ab54ca4e38a1428f4f7f25f0f2457e8850",
+      "model": "ad1575f37ba871fa8688076e58f5f94fc24e4aec8ea7580afa64ec3aff5f2495",
+      "yaw": 2.0811611080365315,
+      "note": "A row of flat brick windows replaced the large projecting timbered gable and dark garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-c1",
+        "model": "e1a14be18557628ae3a13e4a306d1857bafcda2865f8cd56ed5d39cdcce6238a",
+        "note": "The upper floor projects over the row of arches. The entrance stair now sits between the raised garage wall and the neighboring white stair. The street trees obscure some trim."
+      },
+      "view": "Street view from Vallejo looking uphill at the brown gable"
+    },
+    {
+      "id": "0056472",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "955c3a7a80e3ad285dfebe65ba6aff1334ebfb77e655927a70c224d5c71f44dd",
+      "date": "2022-06-09",
+      "photo": "23f7b95e86343250856f469dd96e8ce462f073dbdc601189aee05c8fc0e6867b",
+      "model": "9bcd9ae3b0d6d14143ad738cf68ef6f9b5bb3e724c63e837db84ba35396379eb",
+      "yaw": 1.6133018301302455,
+      "note": "The door at the edge of the garage and the double arch above the hedge were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-c2",
+        "model": "4213574a8d8dc2c16d894b3dedfac4e6ca2adfdb89cfd9702ffd6e1e5fa9cbba",
+        "note": "Separated the dark garage and narrow side door from the higher pedestrian arch. Both lower doors are reachable."
+      },
+      "view": "Street view from Vallejo opposite the dark garage"
+    },
+    {
+      "id": "0056472",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "38adba6850c632b24e97c120e1c398fb095e57928e046079e66687e0166b4dce",
+      "date": "2021-08-05",
+      "photo": "ab670148ea100487b6d80c27258056ad681b3226bbec8ac46db1bc47d0ed1213",
+      "model": "7b2add0e7090726b65b7f5f1fdde3a6f277e470fcbfcdb4cf40bfea029ce32f9",
+      "yaw": 1.9362027156108368,
+      "note": "The model lacked the short approach stair, paired arched lights and smaller dormer beside the main gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-cc1",
+        "model": "f809ba9d676cd9d23aca608ae16f465dff2f2b4404761bc7b21fd286e9ff317a",
+        "note": "Fitted the main gable, lower dormer and row of timber supports above the recessed entrance. Trees partly obscure the door. The small attic lights are approximate.",
+        "registration": {
+          "source": "38adba6850c632b24e97c120e1c398fb095e57928e046079e66687e0166b4dce",
+          "x": -3045.21,
+          "z": -710.02,
+          "yaw": 1.9362027156108368,
+          "recordedX": -3045.21,
+          "recordedZ": -710.02
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f809ba9d676cd9d23aca608ae16f465dff2f2b4404761bc7b21fd286e9ff317a",
+          "use": "City parcel DAGid_88000_20261208 is residential. Its projecting upper story sits between the white gable and the balcony house.",
+          "roof": "A small dormer adjoins the main projecting gable. The higher rear roof has a 2023 USGS median of 82.86 m.",
+          "doors": "A dark garage and narrow secondary door face the street. A short stair reaches the high arch on the uphill side.",
+          "windows": "Two grouped upper windows sit over brackets. A pair of low arches and smaller single arched lights break up the brown stucco.",
+          "access": "Walked to the lower door and garage, then climbed the short stair and stopped within 0.34 m of the upper entrance. Returned to Vallejo and walked the frontage in both directions."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0070797",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "d4aed39af2845e9d2c6c8ef8edc7d529b5d8694dcfa028bb3311705eadcf7587",
+      "date": "2022-06-09",
+      "photo": "2f1a28a77822e0bb032ed3289e43d86e52ac3c0a36cb748031f742fd2409a723",
+      "model": "5ffb5c0029fa752f166d3e4cfce3fbc458eef74c71d93b570cb78d5b04394606",
+      "yaw": 2.210451300707125,
+      "note": "The balcony was part of the flat street photograph. The end wall had generic sash windows above a raw slope.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-d0",
+        "model": "752b679307f4615e63af8da03303f2d2e5f9523a8e505e16f3fa43ab3608b4f7",
+        "note": "Built the iron rail and brackets, grouped the side lights and kept the uphill garage beside the pedestrian arch. The neighboring stair starts at sidewalk level."
+      },
+      "view": "Street view from Vallejo looking uphill toward the iron balcony"
+    },
+    {
+      "id": "0070797",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "38adba6850c632b24e97c120e1c398fb095e57928e046079e66687e0166b4dce",
+      "date": "2021-08-05",
+      "photo": "0d14e1e95ebc8f50546c84cc98f8690e5e0100931c3c5d86d29d3fea845488fa",
+      "model": "d2938d50b696e94acdc474b7f112df286e03e7c4801354e612c600365c328e6c",
+      "yaw": 1.3235991426266824,
+      "note": "The photo projection compressed the garage and left the paired front dormers and balcony flat.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-dd0",
+        "model": "98768839d136b004c33991669f9729d168356f361718216280ff9606b56fff6f",
+        "note": "Rebuilt the two gables, cream diagonal timbers and three French windows above a narrow balcony. The garage is separated from the pointed opening. The railing pattern is simplified.",
+        "registration": {
+          "source": "38adba6850c632b24e97c120e1c398fb095e57928e046079e66687e0166b4dce",
+          "x": -3045.21,
+          "z": -710.02,
+          "yaw": 1.3235991426266824,
+          "recordedX": -3045.21,
+          "recordedZ": -710.02
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "98768839d136b004c33991669f9729d168356f361718216280ff9606b56fff6f",
+          "use": "City parcel DAGid_88001_20261208 is residential. The balcony house adjoins the stair to the yellow terrace.",
+          "roof": "Two white timbered gables sit in front of a pitched roof and the raised central window. A 2023 USGS strip near the ridge has median elevation 81.74 m.",
+          "doors": "A wide pale panel garage sits uphill from a narrower pointed entrance. The lower openings are separate from the adjacent terrace stair.",
+          "windows": "Three tall glazed pairs open onto the black balcony. Cream timbers frame the two smaller upper windows.",
+          "access": "Walked the frontage both ways, reached both the arch and garage within 0.34 m, then walked back out to the street from each."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0070797",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "2e7e355743b08e201d5090aed5bac045561379f08f8f1242ef706431957100ae",
+      "date": "2021-08-05",
+      "photo": "a8a053555f00025aab710e1d77e974c1b89b541d0204a129cdef5a657a6bd276",
+      "model": "66df40dadcab9cf6772b8bafe6c7476359ea85a8248f8457467ab80f3ef92651",
+      "yaw": 2.2783970897320076,
+      "note": "The front photo flattened the roof timbers and the side wall overlooked an empty slope instead of a separate stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-dd1",
+        "model": "b5c3668f49edb90994dba0d1540c2554fadbda94f41f1e95adb3de028153fecd",
+        "note": "The dark roof has paired gable fronts and a taller central dormer. The lower door and wide garage are separately reachable. A tree partly masks the side wall."
+      },
+      "view": "Street view from Vallejo looking uphill along the yellow terrace"
+    },
+    {
+      "id": "0119374",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "72675ef0f384374522d1ae94ca383dae26eb9ca1a6df5e48b63282db5adbd290",
+      "date": "2022-06-09",
+      "photo": "6201fbe293c1f6d447ba5900693e28d23f4df1299b6e7f894680cda0a31f05a1",
+      "model": "e6e65a31f488cc69ac8f57ee1cbe0461671a20da29780de9282eab425016f160",
+      "yaw": 1.951224967589005,
+      "note": "The game showed an open slope where two arched garage doors and a planted terrace stand below the house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-f0",
+        "model": "bc33263e2e9654da483bea7e09c08f0471a339599f0f8e6bc01c8e6653a0c8c5",
+        "note": "Added the garage level and rail below the planted upper yard. The recessed house and its entry are partly hidden and remain open."
+      },
+      "view": "Street view from Vallejo east of the yellow wall at 1.3×"
+    },
+    {
+      "id": "0119374",
+      "segment": "13122000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "d4aed39af2845e9d2c6c8ef8edc7d529b5d8694dcfa028bb3311705eadcf7587",
+      "date": "2022-06-09",
+      "photo": "df30361728ed501acec5fb0f42a40207c43d1461bc6cfd125fb83907b2c41919",
+      "model": "f015c97697f75d1f1b3ff1948da416a1a64195b4f3e94917fdf9bc7564d02545",
+      "yaw": 1.5598528512294296,
+      "note": "The narrow side stair, paired dark doors and light yellow retaining wall were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "baker-east-f1",
+        "model": "e679f2c8969616d0a70c176ddc1e3e388e992e37f7a560f7c6e3fa25ea27ab61",
+        "note": "Walked to both doors and climbed the private stair beside them. The garden and upper balcony are approximate. The path above the landing and final house door are unverified."
+      },
+      "view": "Street view from Vallejo facing the yellow terrace at 1.3×"
     }
   ]
 }

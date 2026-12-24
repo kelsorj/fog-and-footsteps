@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750132002006',
+    image: 'bakerglass',
+    title: 'Baker corner',
+    note: 'Three bands of dark windows overlook two garages and the separate public steps.',
+    id: '0024516',
+    shot: '815728319707459',
+  },
+  {
+    code: '060750132002006',
+    image: 'bakerpoint',
+    title: 'Pointed window',
+    note: 'A sheltered stair climbs past a pointed window and a single pale garage door.',
+    id: '0050928',
+    shot: '1186462075191060',
+  },
+  {
+    code: '060750132002006',
+    image: 'bakerproject',
+    title: 'Brown gable',
+    note: 'The projecting gable now has timber trim and two small arches.',
+    id: '0056472',
+    shot: '333512308479240',
+  },
+  {
+    code: '060750132002006',
+    image: 'bakerrail',
+    title: 'Balcony rails',
+    note: 'A dark railing wraps the cream house above its paneled garage.',
+    id: '0070797',
+    shot: '333512308479240',
+  },
+  {
+    code: '060750132002006',
+    image: 'bakeryellow',
+    title: 'Terrace steps',
+    note: 'A yellow stair wall rises beside the twin garage arches. The upper garden entrance is hidden.',
+    id: '0119374',
+    shot: '195136613075775',
+  },
+  {
     code: '060750108003001',
     image: 'jacksonolive',
     title: 'Jackson bays',
