@@ -20,7 +20,7 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750251003001',
-    image: 'bradfordcharcoal',
+    image: 'powhattancharcoal',
     title: 'Charcoal corner',
     note: 'The wall now leaves room for the sidewalk. A glazed bay projects over the garage, and planters step up the hill.',
     id: '0098876',

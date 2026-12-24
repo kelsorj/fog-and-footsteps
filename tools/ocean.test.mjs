@@ -26,9 +26,22 @@ test('Visual comparisons are traceable observations, separate from review decisi
   const gallery = JSON.parse(await readFile('public/ocean/views.json'))
   const digest = (bytes) => createHash('sha256').update(bytes).digest('hex')
   const seen = new Set()
+  const directions = new Set()
+  const crops = new Set()
   for (const entry of entries) {
     const { id, view, finding, note, recheck } = entry
-    const key = id + '/' + (view ?? entry.source)
+    // Several buildings have a second, separately aimed crop from the same
+    // panorama. Each observation must have both a distinct crop and bearing.
+    const panorama = id + '/' + entry.source
+    const key = view ? id + '/' + view : panorama + '/' + entry.photo
+    if (!Object.hasOwn(gallery, view)) {
+      const crop = panorama + '/' + entry.photo
+      assert.ok(!crops.has(crop), crop)
+      crops.add(crop)
+      const pose = panorama + '/' + entry.yaw
+      assert.ok(!directions.has(pose), pose)
+      directions.add(pose)
+    }
     assert.ok(!seen.has(key), key)
     seen.add(key)
     assert.ok(['mismatch', 'partial', 'obscured'].includes(finding) && note.trim())
@@ -43,6 +56,13 @@ test('Visual comparisons are traceable observations, separate from review decisi
       }
     }
     if (!view) continue
+    // Other street surveys use human-readable labels instead of Ocean asset keys.
+    if (!Object.hasOwn(gallery, view)) {
+      assert.match(entry.segment, /^\d+$/)
+      assert.ok(view.trim() && Number.isFinite(entry.yaw))
+      assert.ok(!sites.some((s) => s.id === id))
+      continue
+    }
     assert.ok(sites.some((s) => s.id === id && Object.hasOwn(s.views, view)))
     assert.equal(entry.source, digest(gallery[view].id))
     assert.equal(entry.photo, digest(await readFile('public/ocean/' + view + '.webp')))

@@ -158,7 +158,7 @@ For each linked node, record the result of the visual corner and crossing review
 
 At [Bradford and Powhattan](http://127.0.0.1:5175/blocks.html#060750251003001), rebuilt the five uphill fronts on the east side from October 2023 street photographs and laser measurements. Restored space for the sidewalk beside the charcoal house. Tested ten approaches and 42.71 m in both directions. All five remain open for obscured entry details.
 
-Charcoal corner ([before](../public/audit/changes/bradfordcharcoal-before.png), [after](../public/audit/changes/bradfordcharcoal-after.png)) · Shingled front ([before](../public/audit/changes/bradfordbrownhouse-before.png), [after](../public/audit/changes/bradfordbrownhouse-after.png)) · Slate stair ([before](../public/audit/changes/bradfordslatestair-before.png), [after](../public/audit/changes/bradfordslatestair-after.png))
+Charcoal corner ([before](../public/audit/changes/powhattancharcoal-before.png), [after](../public/audit/changes/powhattancharcoal-after.png)) · Shingled front ([before](../public/audit/changes/bradfordbrownhouse-before.png), [after](../public/audit/changes/bradfordbrownhouse-after.png)) · Slate stair ([before](../public/audit/changes/bradfordslatestair-before.png), [after](../public/audit/changes/bradfordslatestair-after.png))
 
 ## Montgomery at Washington
 

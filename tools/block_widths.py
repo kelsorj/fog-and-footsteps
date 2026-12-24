@@ -10,6 +10,8 @@ OUTPUT = Path("src/blockWidths.json")
 # Hand-modelled approaches are registered to these existing edges. Moving
 # just the roadway leaves apron cuts in the roadway or duplicates a planting.
 CUSTOM = {
+    # streetDetail.ts fits both Washington approaches to the Hotaling gutters.
+    ("Washington", (621, -300.6)),
     ("Balboa", (-7950.48, 565.45)),  # Theatre planter strip
     ("Cabrillo", (-7971.4, 771.85)),  # cabrilloDrives
     ("Cabrillo", (-7689.28, 800.48)),
