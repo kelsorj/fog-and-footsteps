@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750106002008',
+    image: 'sansome825',
+    title: '825 Sansome',
+    note: 'Recessed vehicle opening and grille under a teal arch and the monthly parking signs.',
+    id: '0002453',
+    shot: '142879351850970',
+  },
+  {
+    code: '060750106002008',
+    image: 'sansomeshutter',
+    title: 'Uphill garage shutter',
+    note: 'The uphill door follows the closed state in the 2022 view.',
+    id: '0002453',
+    shot: '187497583819016',
+  },
+  {
+    code: '060750106002008',
+    image: 'sansomeescape',
+    title: 'Sansome fire escape',
+    note: 'Landings and rails project from the facade above the sloping sidewalk.',
+    id: '0018204',
+    shot: '200474412453916',
+  },
+  {
+    code: '060750106002008',
+    image: 'sansomebalcony',
+    title: 'Sansome balconies',
+    note: 'The balconies step out over the street entrance.',
+    id: '0015693',
+    shot: '442233251419753',
+  },
+  {
     code: '060750252003010',
     image: 'nevadalines',
     title: 'Nevada south crossing',

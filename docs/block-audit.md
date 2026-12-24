@@ -179,6 +179,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific Avenue from Gough to Franklin | 1,541 | 3 | Three of six passed. Retested the Gough sidewalk and the approaches to steps, garages and shared entrances. |
 | Jackson Street at Front and Davis | 1,541 | 0 | Checked the Jackson and Front intersection on foot and against city curb lines. Junction 24697000 meets the curb tolerance. |
 | Powhattan and the Nevada steps | 1,541 | 0 | The south crossing passed ten walks. The north connection is a stair in the photographs. Both curb checks remain outside tolerance. |
+| West Sansome between Pacific and Broadway | 1,547 | 6 | Six buildings passed including the Broadway corner. All 29 approaches stopped within 4 cm of the intended contact. |
+
+## West Sansome between Pacific and Broadway
+
+On [Sansome from Pacific to Broadway](http://127.0.0.1:5175/blocks.html#060750106002008), six buildings passed the five checks in nine views from eight street photographs. Five were new, and the sixth resolved the Broadway corner. Tested 29 approaches and walked 87.94 m of Sansome, 21.79 m of Pacific and 28.24 m of Broadway in both directions.
+
+825 Sansome ([before](../public/audit/changes/sansome825-before.png), [after](../public/audit/changes/sansome825-after.png)) · Uphill garage shutter ([before](../public/audit/changes/sansomeshutter-before.png), [after](../public/audit/changes/sansomeshutter-after.png)) · Sansome fire escape ([before](../public/audit/changes/sansomeescape-before.png), [after](../public/audit/changes/sansomeescape-after.png)) · Sansome balconies ([before](../public/audit/changes/sansomebalcony-before.png), [after](../public/audit/changes/sansomebalcony-after.png))
 
 ## Powhattan and the Nevada steps
 

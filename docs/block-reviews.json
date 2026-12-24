@@ -491,5 +491,11 @@
     "checked": "Three of six passed. Retested the Gough sidewalk and the approaches to steps, garages and shared entrances.",
     "evidence": "https://www.mapillary.com/app/?pKey=2016952968504117",
     "open": "Check other doors at 0004331 and 0008368. Confirm the ramp at 0002822 and two questionable tree positions near the Franklin garage. Review remaining corners."
+  },
+  "060750106002008": {
+    "name": "West Sansome between Pacific and Broadway",
+    "checked": "Six buildings passed including the Broadway corner. All 29 approaches stopped within 4 cm of the intended contact.",
+    "evidence": "https://www.mapillary.com/app/?pKey=142879351850970",
+    "open": "Review the outer sidewalk drift near Broadway and the two intersections. Side window spacing and recess depths remain approximate. The 2022 shutter is open in a 2025 view."
   }
 }

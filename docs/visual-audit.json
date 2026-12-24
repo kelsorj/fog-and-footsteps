@@ -429037,6 +429037,270 @@
         "note": "A rectangular vehicle opening sits below a ribbed return on the slope. Trees conceal part of the side panel in this angle. Mapillary 2388097828604056 by marker_geo1 on 2026-10-05."
       },
       "view": "Street view from Pacific and Franklin facing the garage from downhill"
+    },
+    {
+      "id": "0027986",
+      "segment": "10120000",
+      "baseline": "1d06d241ad768ab521f5274f1a6e21b3f8e61533",
+      "source": "be7a90a0be2348b70a602f8810eb47c18ab40c4e422f436fe68881be7ca70f0b",
+      "date": "2021-08-11",
+      "photo": "a5f382fd53b6e1fddab2101f30a54f7419aa8cd62ba542cb7c2311fae3299280",
+      "model": "7262eb83665d393d9afe8d0bd744916d4f84cd17f56f3bf67b0f4d4a32c91107",
+      "yaw": 2.868149,
+      "note": "A dark flat photograph filled the corner and put the traffic lights on the brick. There were no usable entrance recesses.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-pacific-brick",
+        "model": "aea4564b136f16dc9b6a08804ad76dc2ae60e8302765eb7afc47ed812a7fc548",
+        "note": "Restored a three-level brick corner, shallow arched heads and the recessed entrances. A separate Pacific angle shows the return glazing.",
+        "registration": {
+          "source": "be7a90a0be2348b70a602f8810eb47c18ab40c4e422f436fe68881be7ca70f0b",
+          "x": 716.38,
+          "z": -517.38,
+          "yaw": 2.868149,
+          "recordedX": 711.93,
+          "recordedZ": -513.55
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "aea4564b136f16dc9b6a08804ad76dc2ae60e8302765eb7afc47ed812a7fc548",
+          "use": "Office in the city land use record DAGid_76178_20261208. The historic brick office has a dark entrance near Pacific. Camera moved 4.45 m east and 3.83 m north. The 5 sightlines including the opposite side of Sansome fit within 0.11 m.",
+          "roof": "The 2023 USGS returns give a 19.44 m deck and a narrow raised strip near 20.68 m.",
+          "windows": "Four dark paired frames under shallow arches repeat on both upper floors. Two small ground windows sit between the entrance bays. The tree hides part of the first doorway.",
+          "doors": "A glazed entrance below a projecting lintel is near the corner. A narrow second entrance is uphill. Photo 543408953651124 shows another recess on Pacific.",
+          "access": "Reached four Sansome openings and four Pacific bays, then backed away. Cleared 87.94 m on Sansome and 21.79 m on Pacific both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0018204",
+      "segment": "11554000",
+      "baseline": "1d06d241ad768ab521f5274f1a6e21b3f8e61533",
+      "source": "fd085dcdb4d5693eb8dc3c527eac00acb75cf2c66a2b981dc2ca2d0ad9f84cf8",
+      "date": "2022-06-13",
+      "photo": "825daf250030bcb30274cccc0d104a525383fce9a74bb09f857e821fb97202ce",
+      "model": "bfebfdb6877996eea76f02521fced03b5c7dc3db6ba264f21f9d272fd48f1b1f",
+      "yaw": 2.792584,
+      "note": "The three-level pale wall and single door at the left missed the high glazed opening, central doors and second entrance at the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-stone-escape",
+        "model": "77655e4dc8e701546242fcd1fcec4abc9fc6cb52cfdc2ad40e6a5eb36c004fd0",
+        "note": "Matched the two-level masonry front, narrow escape balcony and ladder, broad storefront and separate uphill grille.",
+        "registration": {
+          "source": "fd085dcdb4d5693eb8dc3c527eac00acb75cf2c66a2b981dc2ca2d0ad9f84cf8",
+          "x": 717.01,
+          "z": -528.59,
+          "yaw": 2.792584,
+          "recordedX": 712.5,
+          "recordedZ": -524.43
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "77655e4dc8e701546242fcd1fcec4abc9fc6cb52cfdc2ad40e6a5eb36c004fd0",
+          "use": "Office in the city land use record DAGid_76177_20261208. The masonry office sits between the brick corner and garage ramp. Camera moved 4.51 m east and 4.16 m north. The 5 sightlines including the opposite side of Sansome fit within 0.26 m.",
+          "roof": "The 2023 USGS returns place the deck near 17.97 m and edge near 18.36 m. The high strip to its north belongs to the garage.",
+          "windows": "Wide divided storefront glazing and a tall central upper window have dark frames. Smaller square windows flank the upper opening.",
+          "doors": "The pale pair sits between glazed panes under the escape. A dark grille fills the much narrower opening next to the garage.",
+          "access": "Reached both recesses and the two adjacent lower windows, reversed and cleared 87.94 m each way on Sansome."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0002453",
+      "segment": "11554000",
+      "baseline": "1d06d241ad768ab521f5274f1a6e21b3f8e61533",
+      "source": "78876b47f9922b12bcb657e3c241a97db7c0c741bd0d3a65931284e6f66c2cf5",
+      "date": "2022-06-13",
+      "photo": "671c8ea0f2dfd252655df4c9075a79e439b8e08ae23cf90f1abafa9e5b6d1f2c",
+      "model": "889dff517fcb8e899d6e37808361aa81c050fcfbf6e54e434311a6316b215d1c",
+      "yaw": 3.095349,
+      "note": "Four rows of residential windows and an isolated front door replaced the vehicle entrances and the high arched garage window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-825-garage",
+        "model": "b269ac09693d30268f877f77b59bc093c95e4ecb0e9b39349636a924832a7794",
+        "note": "Cut the side ramp and divided central vehicle entrances into a low garage, with the uphill shutter, fanlight, parking signs and raised parapet.",
+        "registration": {
+          "source": "78876b47f9922b12bcb657e3c241a97db7c0c741bd0d3a65931284e6f66c2cf5",
+          "x": 716.84,
+          "z": -543.56,
+          "yaw": 3.095349,
+          "recordedX": 712.37,
+          "recordedZ": -539.11
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "b269ac09693d30268f877f77b59bc093c95e4ecb0e9b39349636a924832a7794",
+          "use": "Garage in the city land use record DAGid_76176_20261208. The 825 Sansome lettering and monthly parking sign identify the garage. Camera moved 4.47 m east and 4.45 m north. The 5 sightlines including the opposite side of Sansome fit within 0.32 m.",
+          "roof": "The 2023 USGS returns show a 20.71 m deck. The edge rises from 21.85 m to 22.94 m over the arch. The next office starts at z -556.92.",
+          "windows": "The central arched fanlight has three gridded panels with teal trim. Two narrower round-headed lights flank it on each side.",
+          "doors": "An open ramp is downhill. A raised shutter and an adjacent grille divide the main entrance. The northern shutter is down in the 2022 view and raised in 2025. Recess depth represents the exterior only.",
+          "access": "Reached the four vehicle thresholds and both piers and withdrew. Cleared the 87.94 m Sansome approach both ways. Garage interiors remain closed."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0002453",
+      "segment": "11554000",
+      "baseline": "1d06d241ad768ab521f5274f1a6e21b3f8e61533",
+      "source": "834950ce7bacb073bd252c8fe49d9bb2253265be348122d0a893f623b57053d0",
+      "date": "2022-06-13",
+      "photo": "6b4f04131dd422f6302dde9fc9f683333b67ce1ec68ce19dae027b6025709ea9",
+      "model": "cd47ab8754187a6b98d7250ad8bc92ac0a3d84d2bdcec7c6fddd5d0c6e4ac4e6",
+      "yaw": 2.844938,
+      "note": "Four rows of residential windows and an isolated front door replaced the vehicle entrances and the high arched garage window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-825-garage-shutter",
+        "model": "557a936b3cf3c9748802088f4d478fd5346258558e91d158184f9b131506a9d1",
+        "note": "Matched the gray slatted shutter below two narrow round-headed windows. The neighboring arch and raised roof edge align with the adjacent office."
+      },
+      "view": "Street view from Sansome facing the north shutter"
+    },
+    {
+      "id": "0009086",
+      "segment": "11554000",
+      "baseline": "1d06d241ad768ab521f5274f1a6e21b3f8e61533",
+      "source": "f26138fa575a2d3a1af4b73dd3e1a5ef915a6eb7859cb9d7a304fc516cb746f6",
+      "date": "2025-08-23",
+      "photo": "76f77c644dbad5d3206c3de9ec293f5ca4535bb436665c1d3230bb334d312624",
+      "model": "77ddc191a47bcc271e687f535c4334c27e6e2322660b6e2bcc1a934438b4c009",
+      "yaw": 2.997158,
+      "note": "The generic office had a glazed shopping strip and a wide central entrance in place of the two outer doorways and the dark side balconies.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-recessed-office",
+        "model": "eddae273087707e8aae618128c7751b9d36a3913bee24cdcd8b9470ac3625d7b",
+        "note": "Restored the four-level brown facade with a narrow door on the left, deep recess under the solid canopy on the right, and three stacked railed openings.",
+        "registration": {
+          "source": "f26138fa575a2d3a1af4b73dd3e1a5ef915a6eb7859cb9d7a304fc516cb746f6",
+          "x": 716.71,
+          "z": -564.66,
+          "yaw": 2.997158,
+          "recordedX": 712.98,
+          "recordedZ": -557.42
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "eddae273087707e8aae618128c7751b9d36a3913bee24cdcd8b9470ac3625d7b",
+          "use": "Office in the city land use record DAGid_76175_20261208. A red-brown office frontage stands uphill of the garage. Camera moved 3.73 m east and 7.24 m north. The 6 sightlines including the opposite side of Sansome fit within 0.32 m.",
+          "roof": "The 2023 USGS returns give a 28.65 m deck, a 29.11 m front edge and a raised rear volume near 31.46 m.",
+          "windows": "Three broad dark frames on each upper floor stand next to recessed openings protected by railings. The street trees mask portions of the lower panels.",
+          "doors": "There is a dark door at the downhill end, then two windows and a deeper entrance below a dark canopy. The interior beyond the entrance is hidden.",
+          "access": "Reached the narrow door, the two intervening windows and the recess under the canopy. Reversed at all four and walked 87.94 m both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0009086",
+      "segment": "11554000",
+      "baseline": "1d06d241ad768ab521f5274f1a6e21b3f8e61533",
+      "source": "e2217c55870266cf9c5fea1d0d569bacc83cb33dd923694713777cfca2e2e822",
+      "date": "2021-08-11",
+      "photo": "9b97cba37de94a19c216a9844e334d27e26edc97b9351d2166c55d81a508a330",
+      "model": "9604e1c662071df5b5ee4094918e03114930128b11fcb4054ac00a1a9e08426d",
+      "yaw": 2.886572,
+      "note": "The generic office had a glazed shopping strip and a wide central entrance in place of the two outer doorways and the dark side balconies.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-recessed-office-shade",
+        "model": "ec7095f86ad2cc33b0fabd4bc3962f11cccbcef5c7c2a74e7587bc701085161d",
+        "note": "The older view has a parked van and dense leaves. The clear 2025 view confirms the two middle windows and the recessed opening at the right."
+      },
+      "view": "Street view from Sansome under tree cover"
+    },
+    {
+      "id": "0015693",
+      "segment": "11554000",
+      "baseline": "1d06d241ad768ab521f5274f1a6e21b3f8e61533",
+      "source": "02dc3df84f21d34817e10f8583f7d0c2b508bdaf8bb96e1e7d937408406ea3de",
+      "date": "2022-06-13",
+      "photo": "0618d4d2939e799a900b9ba3111e61226e82e7193e5c73af61b5d9ba3d29b38d",
+      "model": "1e875b16a71b33707b4b84b14ceb1f45bd055163de0731d4eac9dbe6f59dbbb4",
+      "yaw": 2.867019,
+      "note": "A four-level flat grid with a narrow door missed two broad balconies and the deep gated opening below them.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-office-balconies",
+        "model": "3fbe951be32fefa07e9eb1b11c40974720cdbe70203340cb8bc95c04b09c6cfd",
+        "note": "Matched three levels, a salmon-colored wall, paired balcony fronts and the divided window next to the partially screened entry.",
+        "registration": {
+          "source": "02dc3df84f21d34817e10f8583f7d0c2b508bdaf8bb96e1e7d937408406ea3de",
+          "x": 716.23,
+          "z": -576.57,
+          "yaw": 2.867019,
+          "recordedX": 712.3,
+          "recordedZ": -571.47
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "3fbe951be32fefa07e9eb1b11c40974720cdbe70203340cb8bc95c04b09c6cfd",
+          "use": "Office in the city land use record DAGid_76174_20261208. The narrow office frontage has two balconies above a ground level gate. Camera moved 3.93 m east and 5.10 m north. The 4 sightlines including the opposite side of Sansome fit within 0.27 m.",
+          "roof": "The 2023 USGS returns show a deck near 24.50 m, a 25.14 m roof edge and a localized rearward rise to 26.77 m.",
+          "windows": "Two large divided windows open onto each dark balcony. A pale four-panel window and the diagonal brace distinguish the first bay.",
+          "doors": "A wide recess occupies the right half of the front. A vertical grille screens the left part of it. No second door is inferred behind the gate.",
+          "access": "Reached the divided window and both sides of the gated recess. Backed away and cleared 87.94 m both ways on Sansome."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0015693",
+      "segment": "11554000",
+      "baseline": "1d06d241ad768ab521f5274f1a6e21b3f8e61533",
+      "source": "f27e3133a31816b23ab87c810de67c0c25b6542959f96ff344633b5cdaae5d8e",
+      "date": "2022-06-13",
+      "photo": "c4c8c0c10b6d665db4971f5011c5d6811615b96b6b6ec2542fa19503ea881a56",
+      "model": "136b258056b30147ca60967663a3a52bf177a0bfa57d6d81e97804f44ae2facb",
+      "yaw": 2.498417,
+      "note": "A four-level flat grid with a narrow door missed two broad balconies and the deep gated opening below them.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-office-balconies-balcony",
+        "model": "ec9e52cb09bcb74af87a5bc091da6b7b0a055cc6f27dbd1662ea985b5b828a6f",
+        "note": "Restored two projecting dark balcony fronts and the diagonal support over the pale divided window and recessed gate. This wider view shares a panorama with the Broadway corner."
+      },
+      "view": "Street view from Sansome looking down the slope"
+    },
+    {
+      "id": "0009853",
+      "segment": "3146000",
+      "baseline": "623c11e1c330a354a5693e0f0357bce1308c7fbd",
+      "source": "f27e3133a31816b23ab87c810de67c0c25b6542959f96ff344633b5cdaae5d8e",
+      "date": "2022-06-13",
+      "photo": "b3882b49d483a63ceba91c1d4e6eb28ec318cf94795230d5e82e89243b17f2c8",
+      "model": "1889ba5d7c0cbd1b0e9027ee9b626481625b398c102c9cd3b3d96c58e3e48357",
+      "yaw": -2.978366,
+      "note": "Five ordinary upper windows and a narrow door missed the ribbed white wall and grille. An earlier oblique Broadway inspection left this corner unresolved.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-broadway-ribs",
+        "model": "bd7f783ac38b28a3bbaf220105792ec39a5d0dd0608bf9488c271b1166ca0432",
+        "note": "Matched the full Sansome elevation. Four upper openings and three low horizontal windows sit beside a wide grille on the dark gray base.",
+        "registration": {
+          "source": "f27e3133a31816b23ab87c810de67c0c25b6542959f96ff344633b5cdaae5d8e",
+          "x": 716.79,
+          "z": -582.57,
+          "yaw": -2.978366,
+          "recordedX": 712.41,
+          "recordedZ": -577.6
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "bd7f783ac38b28a3bbaf220105792ec39a5d0dd0608bf9488c271b1166ca0432",
+          "use": "Office in the city land use record DAGid_76173_20261208. This office has a gated Sansome entrance. The separate 2025 Broadway view 1654512925241760 shows the fluted wall behind trees. Camera moved 4.38 m east and 4.97 m north. The 4 sightlines including the opposite side of Sansome fit within 0.20 m.",
+          "roof": "The 2023 USGS returns put the main roof at 20.50 m, street edge at 21.53 m and raised rear section at 22.73 m.",
+          "windows": "Four dark frames with low rails alternate with pale vertical ribs. Three shorter divided windows follow the street slope below. Broadway window spacing behind trees remains approximate.",
+          "doors": "The dark metal grille is at the south end of the Sansome face. The high narrow lights above the gate are also screened.",
+          "access": "Reached the gate and the three lower windows, reversed and walked both ways along 87.94 m of Sansome and 28.24 m of Broadway."
+        }
+      },
+      "angle": 4
     }
   ]
 }
