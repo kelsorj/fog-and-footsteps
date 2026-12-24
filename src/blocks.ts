@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251003009',
+    image: 'bradblue',
+    title: 'Corner siding',
+    note: 'Blue siding and four window groups wrap the corner above the white Bradford garage.',
+    id: '0092247',
+    shot: '1051100796132775',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradshade',
+    title: 'Shadowed entry',
+    note: 'The recessed entry is beside a white garage. Shadow hides the door detail.',
+    id: '0102769',
+    shot: '679496164154413',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradwood',
+    title: 'Timber door',
+    note: 'A recessed door and screen sit beside the wide white garage on Cortland.',
+    id: '0056111',
+    shot: '997379731528959',
+  },
+  {
     code: '060750108003005',
     image: 'washingtonturn',
     title: 'Arched porch',

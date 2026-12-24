@@ -104,6 +104,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Lyon from Broadway to Green | 1,296 | 1 | Both sides of the steps passed 56 walking checks. The residence at 2460 Lyon passed five building checks and 34 access tests. |
 | Vallejo between Lyon and Baker | 1,298 | 2 | Walked 84 checks along Vallejo and around Baker. Two more homes passed. Three of six buildings now pass. |
 | Washington and Taylor homes | 1,306 | 8 | Checked eight homes in 16 matched views. Passed 28 walks including the turning stair. |
+| Bradford at Cortland | 1,308 | 2 | Walked both sidewalks in both directions and reached all six approaches. Two more homes passed. |
+
+## Bradford at Cortland
+
+At [Bradford and Cortland](http://127.0.0.1:5175/blocks.html#060750251003009), the blue corner house and the downhill white house passed. The uphill entrance remains obscured. The two Cortland façades appear roughly 40–50 pixels to the right of the photograph at 640 pixels wide after fitting surveyed roof breaks. The model follows the measured locations.
+
+Corner siding ([before](../public/audit/changes/bradblue-before.png), [after](../public/audit/changes/bradblue-after.png)) · Shadowed entry ([before](../public/audit/changes/bradshade-before.png), [after](../public/audit/changes/bradshade-after.png)) · Timber door ([before](../public/audit/changes/bradwood-before.png), [after](../public/audit/changes/bradwood-after.png))
 
 ## Washington and Taylor homes
 

@@ -410329,6 +410329,108 @@
         "note": "The angled view shows the projecting bays above the porch and lower barred windows. The parked car hides part of the entrance base."
       },
       "view": "Street view from Taylor looking south past the pink stair"
+    },
+    {
+      "id": "0092247",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "0299f7359fb46e00d2d47fc58ad764676b76390e6cf911b99ccbdefd08373b95",
+      "date": "2023-10-10",
+      "photo": "e8e353f1d0ed822db42595056ae93a6cddcab029bdbc54507a0065ffcbe79549",
+      "model": "f97d39bcef4383f845342369955f77d71e86c3a3c3f2dd3d64d00ed151da0fad",
+      "yaw": -2.77563433019669,
+      "note": "A weathered slab replaced the blue overhang and vertical boards. The model showed a broad glass front door and a tan garage with seven lights where the photograph shows a dark narrow surround, a wood door and a plain white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-blue-corner",
+        "model": "6d00a24e26ea490f26bea90d9587abd86a3d8b4d608ba51c7c9411e1396a8cf8",
+        "note": "Rebuilt both exposed faces with a projecting upper room and a separate recessed entrance. Mapillary views 2143097996033333 and 1051153236030087 by marker_geo confirm the corner and the four windows along Cortland. The blinds and small door light are simplified. The second comparison follows the blue paint and raised lip more closely.",
+        "registration": {
+          "source": "0299f7359fb46e00d2d47fc58ad764676b76390e6cf911b99ccbdefd08373b95",
+          "x": -951.25,
+          "z": 5713.33,
+          "yaw": -2.77563433019669,
+          "photoYaw": -2.77563433019669,
+          "zoom": 1,
+          "recordedX": -953.47,
+          "recordedZ": 5711.82
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6d00a24e26ea490f26bea90d9587abd86a3d8b4d608ba51c7c9411e1396a8cf8",
+          "use": "Residential DAGid_27543_20261208. Two-level corner house on west Bradford immediately downhill from the red house at Cortland. Its private garage and separate entrance face Bradford.",
+          "roof": "The level roof follows the median of 220 USGS 2023 returns at 26.79 m. Seven strips locate the projecting blue cap 1.20 m beyond the garage. The edge sits near 26.98 m.",
+          "doors": "The recessed red-brown entrance on the left has a small high light, two dark sidelights and a transom. A wide white sectional garage without a glass band occupies the right.",
+          "windows": "Two wide white-trimmed sliders with three divisions and part-lowered blue shades face Bradford. Four smaller pairs face Cortland, including a shorter high opening.",
+          "access": "Walked over 13.6 m in both directions along Bradford and 38.8 m each way on Cortland. Reached both recessed entry and garage over their concrete aprons. Reached the recessed entrance at (-960.03, 5712.81) and the garage at (-958.79, 5709.41). Reversed at least 6.823 m from each stop."
+        }
+      }
+    },
+    {
+      "id": "0102769",
+      "segment": "4437000",
+      "angle": 4,
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "c00b8600aa6f28f087310eb3360f45b228fcf1258c8af0d52318056e4df9b19c",
+      "date": "2023-10-10",
+      "photo": "ecc4d9ac47789db7209c66162c306b09076e9069449039afd0017f26b4e3a2e6",
+      "model": "40ed1bbdac561c5b3fc04147d5b4376a6e456f156138eaddaee053d3d687062c",
+      "yaw": -1.390483007433408,
+      "note": "A narrow tan garage and green glass door sat below three vertical sashes. Two wide windows, white horizontal boards, a dark left recess and a much wider garage are visible in the street photographs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "cortland-curtained-pair",
+        "model": "9ed2df7d40f01190bdcbdb89c75e4a5641837ec478f90a2d22004d475b60fd5c",
+        "note": "Placed the white upper room above the recessed driveway and entrance. Added the wide pale curtains, vertical trim, flanking shrubs and twenty-four small garage lights. USGS 2023 roof returns cluster at 30.40 m below foliage reaching 40 m. The shared roof break is about 1.4 m downhill of the map edge. Mapillary views 1434772297381799 and 276425934756800 by marker_geo confirm the dark opening and garage. View 831611107469458 by bhousel predates the white finishes. The current leaf and any grille remain indistinct behind the hedge and shadow. The corrected house sits to the right in the original camera. Kept the door check open. Walked 38.8 m each way on Cortland. Reached the recessed entrance at (-995.04, 5705.24) and the garage at (-991.75, 5706.48). Reversed at least 7.380 m from each stop.",
+        "registration": {
+          "source": "c00b8600aa6f28f087310eb3360f45b228fcf1258c8af0d52318056e4df9b19c",
+          "x": -995.8,
+          "z": 5716.19,
+          "yaw": -1.390483007433408,
+          "photoYaw": -1.390483007433408,
+          "zoom": 1.06,
+          "recordedX": -996.63,
+          "recordedZ": 5715.35
+        }
+      }
+    },
+    {
+      "id": "0056111",
+      "segment": "4437000",
+      "angle": 4,
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "ba886efd40f103f1cbc81470c8136e1740a00ec5049682ac96f70226525169b8",
+      "date": "2023-10-10",
+      "photo": "7de4b97f7ec90771b619689020f361e20f535504070ef68a2a293a894a612f79",
+      "model": "9b2d3f8b35178f252b4ed7e4b3fbbda72d55bd7775cf81f6f2161035af468f01",
+      "yaw": -1.755544497030907,
+      "note": "The pink house had a central white door flanked by ground windows. The street view shows a wood entrance on the left, a white double garage on the right and a projecting room with two broad black-framed windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "cortland-wood-entry",
+        "model": "90b37bc26cdbab7d670905900a7a66fa3b2784f68899869537138e213dc66271",
+        "note": "Set the shared wall at the USGS roof break about 1.4 m downhill of the original line. Rebuilt the sloping apron, wood screen and two plant crowns beside the garage. Mapillary views 1008894063748652 and 638242131807367 by marker_geo supply the garage, entry and left window behind the tree. The white siding and new garage follow the 2023 views. The burgundy finish in view 831611107469458 by bhousel is older. The wood grain and plants are simplified. Holding the original camera fixed leaves the corrected facade slightly to the right of its photographic position.",
+        "registration": {
+          "source": "ba886efd40f103f1cbc81470c8136e1740a00ec5049682ac96f70226525169b8",
+          "x": -984.55,
+          "z": 5718.53,
+          "yaw": -1.755544497030907,
+          "photoYaw": -1.755544497030907,
+          "zoom": 1.04,
+          "recordedX": -984.8,
+          "recordedZ": 5717.71
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "90b37bc26cdbab7d670905900a7a66fa3b2784f68899869537138e213dc66271",
+          "use": "Residential DAGid_27544_20261208. Two-level house on north Cortland, downhill of the curtained house. A separate entrance shares the ground level with a private garage.",
+          "roof": "The main flat roof is at 29.82 m from the median of 146 USGS 2023 points near the dominant level. A second sample on the corrected footprint gives 29.81 m. The white lip projects about 0.30 m with a top near 29.99 m.",
+          "doors": "A warm wood entrance sits in the left recess. Four groups of gridded lights and two low vent groups cross the white garage to the right.",
+          "windows": "Two broad black sliders with green shades face Cortland in white horizontal boards. The angle from farther downhill reveals the upper left pane and its inner division clear of the tree.",
+          "access": "Walked 38.8 m each way on the north sidewalk past both trees. Used the entrance apron and crossed the sloping driveway separately. Reached the recessed entrance at (-987.87, 5707.00) and the garage at (-984.52, 5708.25). Reversed at least 7.376 m from each stop."
+        }
+      }
     }
   ]
 }
