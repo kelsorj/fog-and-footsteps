@@ -423862,6 +423862,146 @@
         "note": "The stepped parapet, broad upper windows and three narrow lights now follow the High Horse frontage. The escape and globe lamps flank the alley. Walked 88.5 m each way down the middle, 88.6 m at the west and 88.6 m at the east. Trucks and the outdoor shelter obscure the secondary door. Pot locations are estimates. Keep open."
       },
       "view": "Street view from Washington across from Hotaling"
+    },
+    {
+      "id": "0098876",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "2b93bf198f342cb2bd8d69301786e68bf576d540",
+      "source": "fece90856ebe418bb6fd067ea39adeddcc03955d80f3df0c58c243e2a8f4f098",
+      "date": "2023-10-10",
+      "photo": "7c9b348d7c187122076ad28331dfb67a55d4cdde7fcbaed441e0565dde97fb64",
+      "model": "da8834ca09a51e13ce5417962ba4d6b1d5d9550f75c010dca069e7f15e931fc2",
+      "yaw": 0.06307328561970563,
+      "note": "The old gray stucco wall extended into the sidewalk. Two flush doors and flat window pairs replaced the projecting charcoal bay, gable and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-charcoal-corner",
+        "model": "b462cec2f28ac9043eacba7b0d78a22193427fd44ec9662986d48b101b868be5",
+        "note": "Moved the wall back to free the walk. Added charcoal siding, three-sided bay, projecting gable, garage with a pale horizontal light and stepped planters. View 1455526718323351 from Powhattan confirms the hipped roof. The front tree and fence obscure the pedestrian entrance, so its position is approximate. Mapillary views 1258519414757088 and 340962108335503 by marker_geo show the front on 10 October 2023. Camera adjustment 2.67 m. The modeled hipped roof crown follows the 2023 USGS median of 58.19 m from 10 returns along the high strip. The small sample leaves the precise pitch uncertain. Reached the entry at (-908.23, 5565.31), garage at (-910.29, 5569.64). Walked back to the start of each approach. Walked over 42 m both uphill and downhill on the east Bradford sidewalk.",
+        "registration": {
+          "source": "fece90856ebe418bb6fd067ea39adeddcc03955d80f3df0c58c243e2a8f4f098",
+          "x": -919.95,
+          "z": 5568.25,
+          "yaw": 0.06307328561970563,
+          "photoYaw": 0.06307328561970563,
+          "zoom": 1,
+          "recordedX": -919.09,
+          "recordedZ": 5565.72
+        }
+      }
+    },
+    {
+      "id": "0145270",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "2b93bf198f342cb2bd8d69301786e68bf576d540",
+      "source": "8150402145023e95e433f8994759ae3aacb0f277d9a10bc94608598291dab598",
+      "date": "2023-10-10",
+      "photo": "2ee7cdbaabe32db07fe944cac02ee3b04db0f9656a571121898cda4e6c5be5ff",
+      "model": "1d17764227da53722d5972e96e06302425cec558f6f39cf1bcb53b2944201525",
+      "yaw": 0.10480121573498608,
+      "note": "The cream wall showed a flat roof, two matching upper windows, a plain left door and a low window in place of the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-brown-hip",
+        "model": "bc4e5cdcfe272da71c6d7ac82d2623e1331ed78a2a2842faebcc37334840a4f2",
+        "note": "Added a brown hipped roof, shingle courses, dark window groups of differing widths, garage at right and clipped planting at left. The hedge blocks the actual entry. Its placement and the steps behind the planting remain uncertain. Mapillary views 1487480212050321 and 340962108335503 by marker_geo show the front on 10 October 2023. Camera adjustment 2.05 m. The modeled hipped roof crown follows the 2023 USGS median of 55.41 m from 18 returns along the high strip. Reached the entry at (-910.10, 5573.50), garage at (-910.98, 5577.31). Walked back to the start of each approach. Walked over 42 m both uphill and downhill on the east Bradford sidewalk.",
+        "registration": {
+          "source": "8150402145023e95e433f8994759ae3aacb0f277d9a10bc94608598291dab598",
+          "x": -921.24,
+          "z": 5574.49,
+          "yaw": 0.10480121573498608,
+          "photoYaw": 0.10480121573498608,
+          "zoom": 1.08,
+          "recordedX": -920.93,
+          "recordedZ": 5572.46
+        }
+      }
+    },
+    {
+      "id": "0128404",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "2b93bf198f342cb2bd8d69301786e68bf576d540",
+      "source": "4b63eceff07af500580f6b48b4f1f1603ed16f81e2ad3303ca24a99edc7bd8e1",
+      "date": "2023-10-10",
+      "photo": "d4094692ccf80ff932a8e65db600a39df39126c52fd53650e9c84117b65d9ab2",
+      "model": "3757c27b70bc99ffc562edeb75d744fc0092fccbabf37624d9a7b28ed64ee318",
+      "yaw": -0.031170741208616754,
+      "note": "The pale wall had a two-story bay, flat roof, door close to the sidewalk and lower windows without a garage or stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-slate-stair",
+        "model": "2bb72ec8bc8bfc38e82bf13718998f5dc04bac4066a0272a3676ec953fc7cd83",
+        "note": "Added slate siding, barred left window, stair and projecting stair head, broad white-trimmed upper window, guard rail and gray garage under the shallow hip roof. The entry is recessed behind the projection in the photographs. Its exact orientation cannot be confirmed. Mapillary views 364903575882356 and 1404883337047883 by marker_geo show the front on 10 October 2023. Camera adjustment 2.43 m. The modeled hipped roof crown follows the 2023 USGS median of 52.18 m from 4 returns along the high strip. The small sample leaves the precise pitch uncertain. Reached the entry at (-910.47, 5583.97), garage at (-912.47, 5588.04). Walked back to the start of each approach. Walked over 42 m both uphill and downhill on the east Bradford sidewalk.",
+        "registration": {
+          "source": "4b63eceff07af500580f6b48b4f1f1603ed16f81e2ad3303ca24a99edc7bd8e1",
+          "x": -923.7,
+          "z": 5585.27,
+          "yaw": -0.031170741208616754,
+          "photoYaw": -0.031170741208616754,
+          "zoom": 1.04,
+          "recordedX": -923.94,
+          "recordedZ": 5582.85
+        }
+      }
+    },
+    {
+      "id": "0117283",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "2b93bf198f342cb2bd8d69301786e68bf576d540",
+      "source": "2802f1c83988e1780136173266988f34471449a80204f986abad686c6a2cbd0a",
+      "date": "2023-10-10",
+      "photo": "4ac54b0d01f60200c53c25b2d464638f4ccc3d31e25020696a21afde5564d25b",
+      "model": "fa44d79c82a97d578728a8aacecb7ecf6d62ec8ce1312e21340cc2d7a4434280",
+      "yaw": 0.3228101053601761,
+      "note": "A flat brown masonry roof and faceted walls continued to street level with dark windows above a flush door. The gable and garage were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-blue-bay",
+        "model": "861d0af3136371ecb1d3f4fc603c037fa91faec0ceaaa43e0362bb1bfb202b1a",
+        "note": "Built a blue gable and projecting bay, dark purplish garage at left, rising drive and recessed stair at right. A parked car hides part of the garage. The tree and hedge hide the right-hand access, whose steps and door are approximate. Mapillary views 1404883337047883 and 364903575882356 by marker_geo show the front on 10 October 2023. Camera adjustment 3.28 m. The modeled gable ridge follows the 2023 USGS median of 51.52 m from 15 returns along the high strip. Reached the garage at (-911.72, 5593.08), entry at (-911.66, 5596.91). Walked back to the start of each approach. Walked over 42 m both uphill and downhill on the east Bradford sidewalk.",
+        "registration": {
+          "source": "2802f1c83988e1780136173266988f34471449a80204f986abad686c6a2cbd0a",
+          "x": -924.7,
+          "z": 5589.8,
+          "yaw": 0.3228101053601761,
+          "photoYaw": 0.3228101053601761,
+          "zoom": 1.09,
+          "recordedX": -924.98,
+          "recordedZ": 5586.53
+        }
+      }
+    },
+    {
+      "id": "0110300",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "2b93bf198f342cb2bd8d69301786e68bf576d540",
+      "source": "f88ad0586dcbd680bf59b3c6c4a28f600b5f0d191267f6eae836da001ecc35cf",
+      "date": "2023-10-10",
+      "photo": "c4ba98ee44b11c8707bafbb05d1454ea2f0d4b79f858c45ee2d18fac4b829343",
+      "model": "7d1016a3fa882f3bf0db0ff844954758b8cc1a374cd43ad6996ceaee425b4ae3",
+      "yaw": 0.28907911412348997,
+      "note": "The original flat pale wall had a low red door and a narrow rectangular projection. It lacked the gable and colorful painted garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-painted-garage",
+        "model": "ec5e0b960187c7233387778fae0a20d695b2a546b4a2f8cfba1a7da111ff41d5",
+        "note": "Added the white gable with black trim, upper bay and low side window, abstract color bands on the garage and a dark red stair and landing. View 879287973561700 shows the stair but foliage hides the doorway. The artwork and entrance are simplified. Mapillary views 2606416082843009 and 879287973561700 by marker_geo show the front on 10 October 2023. Camera adjustment 3.22 m. The modeled gable ridge follows the 2023 USGS median of 50.04 m from 284 returns along the high strip. Reached the garage at (-913.33, 5599.89), entry at (-913.20, 5604.05). Walked back to the start of each approach. Walked over 42 m both uphill and downhill on the east Bradford sidewalk.",
+        "registration": {
+          "source": "f88ad0586dcbd680bf59b3c6c4a28f600b5f0d191267f6eae836da001ecc35cf",
+          "x": -927.05,
+          "z": 5597.02,
+          "yaw": 0.28907911412348997,
+          "photoYaw": 0.28907911412348997,
+          "zoom": 1.08,
+          "recordedX": -927.04,
+          "recordedZ": 5593.8
+        }
+      }
     }
   ]
 }

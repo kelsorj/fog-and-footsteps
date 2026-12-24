@@ -152,6 +152,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific and Jackson crossings | 1,478 | 0 | Tested crossings and both sidewalks on Hyde. Checked the narrow alley approaches and updated the vehicle routes. |
 | North Pacific from Larkin to Hyde | 1,487 | 9 | Five of seven Pacific fronts west of Morrell passed. Tested walking, running and the Larkin stair landing. |
 | Montgomery at Washington | 1,493 | 6 | Compared nine more fronts on Montgomery and Washington. Six passed. All 33 stops and 12 walks were clear. |
+| Bradford at Powhattan | 1,493 | 0 | Five more fronts compared. Tested ten approaches and the uphill and downhill sidewalk. No additional passes. |
+
+## Bradford at Powhattan
+
+At [Bradford and Powhattan](http://127.0.0.1:5175/blocks.html#060750251003001), rebuilt the five uphill fronts on the east side from October 2023 street photographs and laser measurements. Restored space for the sidewalk beside the charcoal house. Tested ten approaches and 42.71 m in both directions. All five remain open for obscured entry details.
+
+Charcoal corner ([before](../public/audit/changes/bradfordcharcoal-before.png), [after](../public/audit/changes/bradfordcharcoal-after.png)) · Shingled front ([before](../public/audit/changes/bradfordbrownhouse-before.png), [after](../public/audit/changes/bradfordbrownhouse-after.png)) · Slate stair ([before](../public/audit/changes/bradfordslatestair-before.png), [after](../public/audit/changes/bradfordslatestair-after.png))
 
 ## Montgomery at Washington
 

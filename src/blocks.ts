@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251003001',
+    image: 'bradfordcharcoal',
+    title: 'Charcoal corner',
+    note: 'The wall now leaves room for the sidewalk. A glazed bay projects over the garage, and planters step up the hill.',
+    id: '0098876',
+    shot: '1258519414757088',
+  },
+  {
+    code: '060750251003001',
+    image: 'bradfordbrownhouse',
+    title: 'Shingled front',
+    note: 'The hipped brown roof covers a shingled front and garage alongside the sloping walk.',
+    id: '0145270',
+    shot: '1487480212050321',
+  },
+  {
+    code: '060750251003001',
+    image: 'bradfordslatestair',
+    title: 'Slate stair',
+    note: 'A white rail follows the stair uphill to a landing partly concealed by the tree.',
+    id: '0128404',
+    shot: '364903575882356',
+  },
+  {
     code: '060750611012007',
     image: 'montgomery730',
     title: '730 Montgomery',
