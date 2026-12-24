@@ -362,6 +362,7 @@ import { taylorRest } from './taylorRest'
 import { upperMore, upperMoreSite } from './upperMore'
 import { taylorWest } from './taylorWest'
 import { southernRow } from './southernRow'
+import { nobRow, nobRowSite } from './nobRow'
 import { upperRow, upperRowSite } from './upperRow'
 import { powellCorner } from './powellCorner'
 import { oxfordRear } from './oxfordRear'
@@ -910,6 +911,7 @@ function architecture(
         bernalNext(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bradfordEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        nobRow(batch, item, near, near && nobRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperRow(batch, item, near, entry.owned, near && upperRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         powellCorner(batch, item, near, entry.owned) ??
         oxfordRear(batch, item, near) ??

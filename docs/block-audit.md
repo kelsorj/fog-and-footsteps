@@ -103,6 +103,13 @@ For each linked node, record the result of the visual corner and crossing review
 | 19th and Church | 1,295 | 0 | Restored the pedestrian bridge over the J Church tracks, the park-side sidewalk and the three crossings. Checked 41 routes and barrier contacts. |
 | Lyon from Broadway to Green | 1,296 | 1 | Both sides of the steps passed 56 walking checks. The residence at 2460 Lyon passed five building checks and 34 access tests. |
 | Vallejo between Lyon and Baker | 1,298 | 2 | Walked 84 checks along Vallejo and around Baker. Two more homes passed. Three of six buildings now pass. |
+| Washington and Taylor homes | 1,306 | 8 | Checked eight homes in 16 matched views. Passed 28 walks including the turning stair. |
+
+## Washington and Taylor homes
+
+On [Washington and Taylor](http://127.0.0.1:5175/blocks.html#060750108003005), eight homes passed. Two angles per home show the turning stair, cream row, garage openings and raised porches. Each home counts once. All 28 walks passed, including four sidewalk traversals, 23 approaches and a climb and descent of the turning stair. Camera alignment is approximate in oblique views. Hidden stair depths, rail profiles and carved details are estimates.
+
+Arched porch ([before](../public/audit/changes/washingtonturn-before.png), [after](../public/audit/changes/washingtonturn-after.png)) · Cream bays ([before](../public/audit/changes/washingtonwest-before.png), [after](../public/audit/changes/washingtonwest-after.png)) · Recessed grille ([before](../public/audit/changes/washingtonmid-before.png), [after](../public/audit/changes/washingtonmid-after.png)) · End of the row ([before](../public/audit/changes/washingtoneast-before.png), [after](../public/audit/changes/washingtoneast-after.png)) · Diamond transoms ([before](../public/audit/changes/taylordiamond-before.png), [after](../public/audit/changes/taylordiamond-after.png)) · Peaked trim ([before](../public/audit/changes/taylorpeak-before.png), [after](../public/audit/changes/taylorpeak-after.png)) · Sage porch ([before](../public/audit/changes/taylorsage-before.png), [after](../public/audit/changes/taylorsage-after.png)) · Blush porch ([before](../public/audit/changes/taylorblush-before.png), [after](../public/audit/changes/taylorblush-after.png))
 
 ## Vallejo between Lyon and Baker
 

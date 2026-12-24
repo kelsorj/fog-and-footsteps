@@ -409905,6 +409905,430 @@
         "note": "Restored the lower garage and the raised entrance at the top of the curved stair. Walked up to both doors. Some upper trim and the shrubs are approximate."
       },
       "view": "Street view from Vallejo looking downhill toward Baker at 1.4×"
+    },
+    {
+      "id": "0028234",
+      "segment": "13424000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "0cf19e13da34a34da900c7573abbdb49acbf7485e4b55f3c4ad180f2f984c87f",
+      "date": "2025-07-16",
+      "photo": "5957aae111b288c29d8b8f3d7dbfa197dac42c66d1599dece8d6024deff90d57",
+      "model": "3ef1cfcfaa293dc1bae3442ff513e3dfcaa9da24e18452e2bd7e6b8f4f53b5ce",
+      "yaw": -1.5321512529751802,
+      "note": "Two street doors stood under full-height bays. There was no arched stair or lower garage and the uphill gap was open.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-turning-stair",
+        "model": "b3df245d535fd1f1740a9b43ff9e8db9cd021cd4b1f060b40d2a507d0d5b7bba",
+        "note": "Raised the bays and built a turning stair under the lower arch, a second arch over the porch, the garage and the uphill gate. A closer August view shows the rail behind the stepped wall. The inner stair dimensions are estimates.",
+        "registration": {
+          "source": "0cf19e13da34a34da900c7573abbdb49acbf7485e4b55f3c4ad180f2f984c87f",
+          "x": -246.94,
+          "z": -300.14,
+          "yaw": -1.5321512529751802,
+          "recordedX": -246.94,
+          "recordedZ": -300.14
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "b3df245d535fd1f1740a9b43ff9e8db9cd021cd4b1f060b40d2a507d0d5b7bba",
+          "use": "Residential DAGid_76694_20261208. Washington Street apartments with separate ground openings.",
+          "roof": "The 2023 USGS returns put the flat main roof near 87.79 m with a small rear projection to 90.28 m.",
+          "windows": "Three tiers of sash windows face out from the white uphill bay. Two tiers project over the porch on the right.",
+          "doors": "The stair turns right to dark doors under the higher arch. A cream garage sits below the porch and a plain panel is uphill.",
+          "access": "Climbed 2.76 m around the turn to the porch at x = -243.41, z = -314.50 and returned. Checked the uphill gate, lower panel and garage. Walked Washington from x = -252.29 to -213.97 and back uphill from -215.81 to -253.46."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0028234",
+      "segment": "13424000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "a982de9dfcdea73ad5cfcf061d6d8ef3bae9df116a91da2f9dd9904bd70e541b",
+      "date": "2025-07-16",
+      "photo": "5c3c1ece8b580a3834660411a12ea0953369dfae0ed4e5d030c365bbe22e852a",
+      "model": "8954800a877f054640c2d3306e6dbc765bc664a19767e3302e0a6bf0d68fbe46",
+      "yaw": -1.078507166202566,
+      "note": "Two street doors stood under full-height bays. There was no arched stair or lower garage and the uphill gap was open.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-turning-stair-side",
+        "model": "31360df8936dcf38d2f8b97901db11b066a43f205f3d1b58161c00a3e7d8fb4f",
+        "note": "The oblique view shows the tall metal gate between the two houses and the red edge above the white bays. The neighboring gray building and street furniture remain open."
+      },
+      "view": "Street view from Washington looking downhill toward the two arches"
+    },
+    {
+      "id": "0027839",
+      "segment": "13424000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "b2709fdc5a7e4c00fb2713c60f88fb049bc290cdbddaa26f8c8aca975573396b",
+      "date": "2025-07-16",
+      "photo": "d2ae10ce7d43a00fa9b083db59e3295c77359f45b4aeee8a0fcaa9026edcfde9",
+      "model": "da788850991bddba83c932db2b9e32a2434eced4efc053a279c04b2897c4e29e",
+      "yaw": -1.3557281884036743,
+      "note": "An extra white window stack interrupted the uphill bay. The repeated street image included overhead wires.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-cream-west",
+        "model": "6d78cc65ce8b54ad72b603fafe08c8d13ebd938fb6ff10c1a1a14ec1f9d07d53",
+        "note": "Replaced the image and extra projection with two cream bays, a dark cornice band and the central iron gate. An adjoining view shows the downhill return.",
+        "registration": {
+          "source": "b2709fdc5a7e4c00fb2713c60f88fb049bc290cdbddaa26f8c8aca975573396b",
+          "x": -240.7,
+          "z": -300.16,
+          "yaw": -1.3557281884036743,
+          "recordedX": -240.7,
+          "recordedZ": -300.16
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6d78cc65ce8b54ad72b603fafe08c8d13ebd938fb6ff10c1a1a14ec1f9d07d53",
+          "use": "Residential DAGid_76693_20261208. Washington Street apartments with separate ground openings.",
+          "roof": "The 2023 USGS returns place the main plane near 84.15 m, the highest of the three cream roofs.",
+          "windows": "Three rows turn the angled bays. Two narrower divided lights sit at intermediate levels above the entrance.",
+          "doors": "A deep gray grille closes the middle opening under a shallow arch. A second narrow barred opening faces downhill.",
+          "access": "Reached the center gate at z = -312.34 and the downhill opening at -312.14. Reversed from both. Walked Washington from x = -252.29 to -213.97 and back uphill from -215.81 to -253.46."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0027839",
+      "segment": "13424000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "eee34ebf9581cac3b004bcfe33a65e7daa67c0fddcce3f6bb12cf41aeba85c19",
+      "date": "2025-07-16",
+      "photo": "7c7fb74f2fce7645cebfb9ccb28621f12527c06675f990de2447eb05d18dcd08",
+      "model": "c264259b5823765334f30d0f00eec6d6d86198052ae4bbd9efa857f6f7465371",
+      "yaw": -1.1597317794050312,
+      "note": "An extra white window stack interrupted the uphill bay. The repeated street image included overhead wires.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-cream-west-side",
+        "model": "2d6651df73b3e969f8a46ddd23e7891c786cbaeb5feecc1826c776cfa36d2342",
+        "note": "From farther uphill the black band now follows each projecting face. A street tree and parked car partly hide the gate in the photograph."
+      },
+      "view": "Street view from Washington beside the white porch"
+    },
+    {
+      "id": "0027215",
+      "segment": "13424000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "ae9376515a791e8c01125631f67500095ab8fd8b0c8c90fdbf2a94cc76e6982a",
+      "date": "2025-07-16",
+      "photo": "b9c61b7df1b60d981c22f38a6e180204b4724041fde4f4b5318474e78ab7767a",
+      "model": "f78b390204bc11d8013b7f7a8ffd32c63ea7c18d05d3c34d00599739abdf0f99",
+      "yaw": -1.4157496585123759,
+      "note": "A misplaced full-height white projection divided two pasted wall images. The central gate was flat.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-cream-middle",
+        "model": "30457b7aa108b17a83022e33b1c5effbee5cec5444da38de334c0f71697e2163",
+        "note": "Formed the two angled bays with a recessed center and an iron grille under the shallow arch. The small notice on the gate is omitted.",
+        "registration": {
+          "source": "ae9376515a791e8c01125631f67500095ab8fd8b0c8c90fdbf2a94cc76e6982a",
+          "x": -231.56,
+          "z": -300.3,
+          "yaw": -1.4157496585123759,
+          "recordedX": -231.56,
+          "recordedZ": -300.3
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "30457b7aa108b17a83022e33b1c5effbee5cec5444da38de334c0f71697e2163",
+          "use": "Residential DAGid_76693_20261208. Washington Street apartments with separate ground openings.",
+          "roof": "The 2023 USGS returns place the middle roof near 82.59 m, below its uphill neighbor.",
+          "windows": "Three tiers of windows wrap each cream bay. Two divided center windows step between these tiers beneath the black roof band.",
+          "doors": "The barred central entrance sits between the projecting windows. A narrow lower grille occupies the downhill return.",
+          "access": "Reached the iron gate at z = -312.24 and the downhill opening at -312.02 before reversing. Walked Washington from x = -252.29 to -213.97 and back uphill from -215.81 to -253.46."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0027215",
+      "segment": "13424000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "5b57af615ddb23de53cbd0075f628b9ee8119d5f7e155c2c50132467ed574c6f",
+      "date": "2025-07-16",
+      "photo": "07e03ac50165fb69006b7d7e4a7af90ab180bb87d22ada41c3049b4d2bcfd167",
+      "model": "bc16efe1abbee88bddf3853574bc167aaf64aa71a95c3ba85f642d309358762b",
+      "yaw": -1.1926927719133693,
+      "note": "A misplaced full-height white projection divided two pasted wall images. The central gate was flat.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-cream-middle-side",
+        "model": "5694258ec7b895226aa3b3b7916362d24bdf2360caeb86d39234c2a44e781e43",
+        "note": "The second angle shows the difference in height between the stepped roofs. A parked car partly masks the side opening."
+      },
+      "view": "Street view from Washington above the middle iron gate"
+    },
+    {
+      "id": "0024843",
+      "segment": "13424000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "e6975a8f4cd8c6cde8446487ca681a5d72518513e57f53cecbbfad810253ca35",
+      "date": "2025-07-16",
+      "photo": "833ac024a2353383d11db1514b7edadcda0dc89cf00e49372371ee936360614e",
+      "model": "7693a624dc2693497ef3ee77bb1545085bb4737210ca0f6d497b3946efa88483",
+      "yaw": -1.8532787155899861,
+      "note": "A flat tan brick wall with a single black door stood in place of the last cream home.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-cream-east",
+        "model": "2a08dc08bb07a6a02f062167f23e36a660e5d1c921b1bdb9ab79861eab28853c",
+        "note": "Restored the lower window, pale service panel and metal gate. The close angle confirms the notice at the top of the grille. Its lettering is omitted.",
+        "registration": {
+          "source": "e6975a8f4cd8c6cde8446487ca681a5d72518513e57f53cecbbfad810253ca35",
+          "x": -218.03,
+          "z": -300.2,
+          "yaw": -1.8532787155899861,
+          "recordedX": -218.03,
+          "recordedZ": -300.2
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2a08dc08bb07a6a02f062167f23e36a660e5d1c921b1bdb9ab79861eab28853c",
+          "use": "Residential DAGid_76693_20261208. Washington Street apartments with separate ground openings.",
+          "roof": "The 2023 USGS returns place the lowest of the three roofs near 81.34 m.",
+          "windows": "Two groups of three bay windows sit under a stepped dark band. This end unit has a separate low opening beneath the downhill bay.",
+          "doors": "A gray gate with a pale notice closes the middle opening. A small dark window and pale panel face the downhill end.",
+          "access": "Reached the gate at z = -312.22 and checked the low window and angled panel before backing away. Walked Washington from x = -252.29 to -213.97 and back uphill from -215.81 to -253.46."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0024843",
+      "segment": "13424000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "ae9376515a791e8c01125631f67500095ab8fd8b0c8c90fdbf2a94cc76e6982a",
+      "date": "2025-07-16",
+      "photo": "cf2ae958be1d0905818768f10ee7cf4bc2ae235c60a7a66534080cc634d18db5",
+      "model": "79033f68bd5ffce51e5c8e92c4239ecba35ff4b0a88f5b6881ddb52faebf3f1c",
+      "yaw": -0.907561780882219,
+      "note": "A flat tan brick wall with a single black door stood in place of the last cream home.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-cream-east-side",
+        "model": "89844a80457df0de114649baac259460729af64b0b731c143abfa0f839192be6",
+        "note": "The view down the row confirms the stepped band and the extra lower opening. The neighboring brick complex and its chimney remain open."
+      },
+      "view": "Street view from Washington above the end of the cream row"
+    },
+    {
+      "id": "0029606",
+      "segment": "12445000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "14b2cdd4f6b7afbdf660229294fe92bc65049f4f8b1867f580b3c8c0949400e3",
+      "date": "2022-06-08",
+      "photo": "6aa6857420c6151df241997ce32bb7326fb685510a7a4ac18dce05c6ba68dcd6",
+      "model": "ff7e15d5c2520aba1541f905a790e73c479096392e72e682604f2587fc2ef067",
+      "yaw": 0.02532138420558194,
+      "note": "Pink bays extended into the pavement. Windows occupied the garage and stair openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-diamond-sashes",
+        "model": "c1e03901e1a73d61776135e8a22741722fe0d58fe9ecd082b0d112943ff1138b",
+        "note": "Lifted both bays over a dark garage and a recessed stair. A second angle clears the tree enough to see the two shadowed door leaves. The inner trim is approximate.",
+        "registration": {
+          "source": "14b2cdd4f6b7afbdf660229294fe92bc65049f4f8b1867f580b3c8c0949400e3",
+          "x": -296.82,
+          "z": -325.36,
+          "yaw": 0.02532138420558194,
+          "recordedX": -296.82,
+          "recordedZ": -325.36
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c1e03901e1a73d61776135e8a22741722fe0d58fe9ecd082b0d112943ff1138b",
+          "use": "Residential DAGid_161465_20261208. Taylor Street apartments with separate ground openings.",
+          "roof": "The 2023 USGS returns place the front roof near 91.13 m with a raised section at the rear near 92.61 m.",
+          "windows": "Two tiers of angled windows have pale diamond patterns above the dark frames. A lower three-part window sits over the garage.",
+          "doors": "A roll-up garage is on the left with a narrow service door beside it. The right flight rises to a dark paired entrance.",
+          "access": "Climbed 1.18 m to x = -281.55 on the right, returned to the sidewalk and checked both ground openings. Walked Taylor from z = -319.5 to -354.97 and south from -354 to -318.44."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0029606",
+      "segment": "12445000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "67d0c6cef8cf075c56ba21dadca77feec23d25a3125d44c5961256f282b9c947",
+      "date": "2022-06-08",
+      "photo": "9b50862ec75bf25b22ae1c894267af6549f970eef0da3d546f04400618b0ee75",
+      "model": "cba03a4c89adf783955f0386668609f311522b73d0bb7570b50d5cbb90721ce5",
+      "yaw": 0.538594462754321,
+      "note": "Pink bays extended into the pavement. Windows occupied the garage and stair openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-diamond-sashes-side",
+        "model": "e2225c2398ead1064f4ae34c974842187b21cb8bf4899a545975cabaa025271f",
+        "note": "The oblique view separates the diamond transoms from the lower window above the dark garage. The game omits the curbside bins."
+      },
+      "view": "Street view from Taylor looking south toward Washington"
+    },
+    {
+      "id": "0026324",
+      "segment": "12445000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "67d0c6cef8cf075c56ba21dadca77feec23d25a3125d44c5961256f282b9c947",
+      "date": "2022-06-08",
+      "photo": "f3d0fdf724ba46662511f413dda66a5d1940a4ab6d27a077dc55273e189e1852",
+      "model": "cc749b49a7e908705f05ae51aaf73f84b765a960515c192c55bfb9274e2e9829",
+      "yaw": 0.048601432863885144,
+      "note": "A red door and an oversized brown garage replaced the columned stair and smaller white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-pale-pediments",
+        "model": "18dffa61e71fc5ec9f79429b64d9e6a241761811d209a399e23c331b5c49cbc7",
+        "note": "Built the left stair and white posts, added peaked trim on the two bays and reduced the garage span. The carved profiles are simplified.",
+        "registration": {
+          "source": "67d0c6cef8cf075c56ba21dadca77feec23d25a3125d44c5961256f282b9c947",
+          "x": -296.71,
+          "z": -333.11,
+          "yaw": 0.048601432863885144,
+          "recordedX": -296.71,
+          "recordedZ": -333.11
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "18dffa61e71fc5ec9f79429b64d9e6a241761811d209a399e23c331b5c49cbc7",
+          "use": "Residential DAGid_159665_20261208. Taylor Street apartments with separate ground openings.",
+          "roof": "The 2023 USGS returns place the broad main roof near 90.97 m. Small high returns farther back are irregular.",
+          "windows": "White trim outlines two tiers of projecting charcoal bays. A smaller glazed group with divided transoms sits above the garage.",
+          "doors": "The left stair leads to paired dark doors behind white posts. The white garage has small upper lights and a narrow service opening on the right.",
+          "access": "Climbed 1.57 m to x = -281.50 and backed down the stair. Checked the garage and service door. Walked Taylor from z = -319.5 to -354.97 and south from -354 to -318.44."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0026324",
+      "segment": "12445000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "fdf9d4d6a83b20214278d230d738b2fb916f3da0ced78df571ec6fbae4e1b77d",
+      "date": "2021-08-11",
+      "photo": "99acdcb6c5b395c2f5ca1dabfb41197ec7ad22f9bc6428d2915f83358e2a5dcc",
+      "model": "b2ce75b4fbc7e344428b8e806fcb299bd7e5631aaf3ef7e0db215916d98bebbe",
+      "yaw": 0.6527837696474987,
+      "note": "A red door and an oversized brown garage replaced the columned stair and smaller white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-pale-pediments-side",
+        "model": "2f980ff27e59f92773e3d7659dec6ae3ea31dc5db42aa25036c393b669e45143",
+        "note": "The view looking south shows the paired posts and the pale trim running around both bays. The car masks the bottom of the steps."
+      },
+      "view": "Street view from Taylor beside the green house"
+    },
+    {
+      "id": "0025310",
+      "segment": "12445000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "fdf9d4d6a83b20214278d230d738b2fb916f3da0ced78df571ec6fbae4e1b77d",
+      "date": "2021-08-11",
+      "photo": "5208c2443b004ead502383d1bd353979152a45d0253b5fe858ed8cee886d713a",
+      "model": "3936aca0c83ca0e384ac43af90783692eb955e8f92e041462e308eecd8e17d23",
+      "yaw": 0.10935924304132663,
+      "note": "A flat brown door replaced the steps on the right and the left garage was flush with a mottled wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-sage-porch",
+        "model": "404b01cd174f604e72c806b8aeb9c84699483401c8d1ef6d8e65cb1a2743a929",
+        "note": "Built the inset stair under a globe lamp and set the garage back under the ground window. The painted trim and diamond transom are simplified.",
+        "registration": {
+          "source": "fdf9d4d6a83b20214278d230d738b2fb916f3da0ced78df571ec6fbae4e1b77d",
+          "x": -296.42,
+          "z": -341.84,
+          "yaw": 0.10935924304132663,
+          "recordedX": -296.42,
+          "recordedZ": -341.84
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "404b01cd174f604e72c806b8aeb9c84699483401c8d1ef6d8e65cb1a2743a929",
+          "use": "Residential DAGid_76701_20261208. Taylor Street apartments with separate ground openings.",
+          "roof": "The 2023 USGS returns put the main roof near 90.50 m and a raised rear section near 92.86 m.",
+          "windows": "Two tiers of green bays carry light brackets. A diamond transom distinguishes the wider central light in the lower group.",
+          "doors": "Three glazed leaves face the right landing. A paneled garage is recessed on the left beside a narrower service opening.",
+          "access": "Climbed 1.57 m to x = -281.51, returned and stepped into the garage recess. Checked the service opening. Walked Taylor from z = -319.5 to -354.97 and south from -354 to -318.44."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0025310",
+      "segment": "12445000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "0517ee4c20827334f8767e28cec9dd5dfbc80115265444054e23e6d7e2f0f902",
+      "date": "2022-06-08",
+      "photo": "cbfebd56d9932d7bb3d7dacfab05830db6ec2334a0e8ae01a2e43a36ffc9578a",
+      "model": "b325b8eb22d4793c9e133b77b8adeab02cdcd0dffe81d9b3e607e14562ed2fc0",
+      "yaw": 0.05429441190830394,
+      "note": "A flat brown door replaced the steps on the right and the left garage was flush with a mottled wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-sage-porch-side",
+        "model": "766c20a7fdf06ea035182f689da0c633d3777b7a7cdb8d636129470099c4cca0",
+        "note": "The second view shows the garage side wall and dark panel grid beside the raised entrance. The small rail details remain approximate."
+      },
+      "view": "Street view from Taylor opposite the lower transom"
+    },
+    {
+      "id": "0024724",
+      "segment": "12445000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "89728e62099c3961d5c36f8bc7a3878657afa0db36f69d3abe1df2cd0e27a354",
+      "date": "2022-06-08",
+      "photo": "9498531878cce3216b043530ade231654fad46bc422b5e25a2d32a7858eb7f69",
+      "model": "7d6a7d37e724de3fd197bc2424fc8a5b6a14986aba4e02c4c543e8e23d782d0e",
+      "yaw": 0.015845212559269163,
+      "note": "Two generic bays reached the pavement in place of the red base and the broad left stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-pink-porch",
+        "model": "d53c3cff89edf2bbe5d7f30711e80319305eff4850e83b8315b64d12d0d4ad1d",
+        "note": "Restored the red base, stepped left recess, timber doors and pale garage. The brackets below the bays are simplified.",
+        "registration": {
+          "source": "89728e62099c3961d5c36f8bc7a3878657afa0db36f69d3abe1df2cd0e27a354",
+          "x": -296.41,
+          "z": -348.75,
+          "yaw": 0.015845212559269163,
+          "recordedX": -296.41,
+          "recordedZ": -348.75
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d53c3cff89edf2bbe5d7f30711e80319305eff4850e83b8315b64d12d0d4ad1d",
+          "use": "Residential DAGid_76696_20261208. Taylor Street apartments with separate ground openings.",
+          "roof": "The 2023 USGS returns place the main plane near 90.23 m beneath the small raised trim along the front.",
+          "windows": "The blush facade has white divided transoms, close-set brackets and three barred windows above the garage.",
+          "doors": "The flight on the left rises to paired timber doors. A pale garage and smaller white service door stand to the right.",
+          "access": "Climbed 2.03 m to x = -280.84 and returned to the sidewalk. Approached the garage and narrow service door. Walked Taylor from z = -319.5 to -354.97 and south from -354 to -318.44."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0024724",
+      "segment": "12445000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "fb73592f666dbf099cd1e9c3b6a9e3e2ea0b980725b9c0d9343a0ebfeb60ba9b",
+      "date": "2021-08-11",
+      "photo": "9a1c06d034cbf51c899fb28cc1e52267e7cfac87c98ebe53d52963b52e6e35ef",
+      "model": "fff191d392c5ed38c130943da78851513ffff3b29ce544c50a80ec2b25a6a160",
+      "yaw": 0.3670556444794497,
+      "note": "Two generic bays reached the pavement in place of the red base and the broad left stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-pink-porch-side",
+        "model": "2d7f51afd1ecd616f9634be67e63ecf7d99f9d14df2dc0790d1372c13d4f576b",
+        "note": "The angled view shows the projecting bays above the porch and lower barred windows. The parked car hides part of the entrance base."
+      },
+      "view": "Street view from Taylor looking south past the pink stair"
     }
   ]
 }
