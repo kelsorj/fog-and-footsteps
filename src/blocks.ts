@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110021001',
+    image: 'reliableautobody',
+    title: 'Reliable Auto Body',
+    note: 'Two recessed service bays flank the red door and shutter under the projecting shop sign.',
+    id: '0008438',
+    shot: '2129061457284063',
+  },
+  {
+    code: '060750110021001',
+    image: 'pacificdoublehood',
+    title: 'Twin awnings',
+    note: 'Two curved awnings shelter the window grilles. The raised entrance now has a landing.',
+    id: '0036816',
+    shot: '3476501269303614',
+  },
+  {
+    code: '060750110021001',
+    image: 'pacific1546',
+    title: '1546 Pacific',
+    note: 'White windows and a steel escape sit above the black canopy, gate and shop entrance.',
+    id: '0050383',
+    shot: '693286872411777',
+  },
+  {
+    code: '060750110021001',
+    image: 'pacificbluegarage',
+    title: 'Blue garage',
+    note: 'A cream bay projects over the blue garage and display window.',
+    id: '0041036',
+    shot: '700498064578900',
+  },
+  {
+    code: '060750110021001',
+    image: 'larkindiagonal',
+    title: 'Larkin corner',
+    note: 'The street faces meet at the diagonal entrance. The western edge remains partly hidden.',
+    id: '0016394',
+    shot: '5629285247189072',
+  },
+  {
     code: '060750110021003',
     image: 'morrellside',
     title: 'Morrell Place',

@@ -154,6 +154,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Montgomery at Washington | 1,493 | 6 | Compared nine more fronts on Montgomery and Washington. Six passed. All 33 stops and 12 walks were clear. |
 | Bradford at Powhattan | 1,493 | 0 | Five more fronts compared. Tested ten approaches and the uphill and downhill sidewalk. No additional passes. |
 | Morrell Place | 1,493 | 0 | Rechecked both side walls and the restaurant at Pacific. |
+| North Pacific from Polk to Larkin | 1,497 | 4 | Compared eight Pacific fronts east of 1580. Four passed. Walked the raised landing, garage approaches and diagonal entrance. |
+
+## North Pacific from Polk to Larkin
+
+On [Pacific from Polk to Larkin](http://127.0.0.1:5175/blocks.html#060750110021001), checked eight buildings in 28 views from 25 panoramas. Seven were first inspections and four passed all five checks. Tested 249 movements including 21 entrances, gates and garages. Matched the four primary views to the ends of the facades, with residuals up to 0.19 m. Shop signs reflect the photo dates.
+
+Reliable Auto Body ([before](../public/audit/changes/reliableautobody-before.png), [after](../public/audit/changes/reliableautobody-after.png)) · Twin awnings ([before](../public/audit/changes/pacificdoublehood-before.png), [after](../public/audit/changes/pacificdoublehood-after.png)) · 1546 Pacific ([before](../public/audit/changes/pacific1546-before.png), [after](../public/audit/changes/pacific1546-after.png)) · Blue garage ([before](../public/audit/changes/pacificbluegarage-before.png), [after](../public/audit/changes/pacificbluegarage-after.png)) · Larkin corner ([before](../public/audit/changes/larkindiagonal-before.png), [after](../public/audit/changes/larkindiagonal-after.png))
 
 ## Morrell Place
 
