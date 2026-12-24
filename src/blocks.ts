@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750113002005',
+    image: 'prattlane',
+    title: 'Pratt Place',
+    note: 'Surveyed curbs replace the centerline. Both sides have walkable pavement instead of asphalt against the walls.',
+    walk: './#walk-97_-14',
+    shot: '1271158888024641',
+  },
+  {
+    code: '060750113002005',
+    image: 'prattgrilles',
+    title: 'East grilles',
+    note: 'The footprint under the overhang now follows the surveyed wall. A cream cornice sits above the grilles.',
+    id: '0008846',
+    shot: '1271158888024641',
+  },
+  {
+    code: '060750113002005',
+    image: 'pratteast',
+    title: 'East corner',
+    note: 'Four angled bays and a central escape now stand above an arched door and a downhill garage.',
+    id: '0008846',
+    shot: '140559015435461',
+  },
+  {
+    code: '060750113002005',
+    image: 'pratt840',
+    title: '840 California',
+    note: 'Paired wings with dark trim flank the lower lobby and canopy. The entrance steps are walkable.',
+    id: '0008594',
+    shot: '5722981987820754',
+  },
+  {
+    code: '060750113002005',
+    image: 'prattwest',
+    title: 'Pratt canopy',
+    note: 'A bracketed canopy and paired basement windows now break up the west wall.',
+    id: '0008594',
+    shot: '1271158888024641',
+  },
+  {
     code: '060750254023006',
     image: 'alemanyarches',
     title: 'Loading arches',

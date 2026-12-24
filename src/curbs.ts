@@ -10,8 +10,8 @@ const width = 3.3
 const unit = (x: number) => Math.max(0, Math.min(1, x))
 
 export function sidewalkStreet(name: string, w: number) {
-  // Narrow concrete approach with two surveyed curbs below the stairs.
-  if (name === 'Codman Pl') return true
+  // Both alleys have two surveyed curbs despite the narrow pavement.
+  if (name === 'Codman Pl' || name === 'Pratt') return true
   return w >= 4 && !/^(Hwy |I-\d+ |Christmas Tree Point Rd$|Twin Peaks Blvd$)| (Ramp|On|Off)$/.test(name)
 }
 

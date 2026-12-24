@@ -50,6 +50,12 @@ measured.set('Joice,9,71.93,0.41,72.87,-9.9,72.45,-104.41', [
   'Joice', 3.15, [[71.93, 0.41], [72.87, -9.9], [72.76, -38], [72.36, -44], [72.27, -71], [72.61, -74], [72.45, -104.41]],
 ])
 
+// DataSF curb 59 places Pratt's gutters 3.20 m apart. The short
+// lane ends at a wall. Keep its dead end clear of through traffic.
+measured.set('Pratt,9,96.31,-48.02,96.51,0', [
+  'Pratt', 3.2, [[96.31, -48.02], [96.51, 0]],
+])
+
 // The traffic bake needs the same exceptions for surveyed narrow streets,
 // including individual curb corrections such as Malvina Place.
 export function narrowStreetPaths() {

@@ -407392,7 +407392,7 @@
       "angle": 4,
       "recheck": {
         "revision": "powell-yellow",
-        "model": "a955ce90dce3dc0724ff0fcce91c0463df1d043bc5643c09c29d48d3ffa790f4",
+        "model": "82ef565830ff93091f2eeb4c086f0bb6b49f5df5e6d21c8af415d85ee1d11a87",
         "note": "The false duplicate stair is gone. Restored a narrow yellow frontage and inset doorway with a glazed lower bay. The car, tree and shadows hide parts of the entry and upper windows. Walked to x 9.40 at the doorway and back. Keep open for another angle.",
         "registration": {
           "source": "20ed99397649d615e8847d9d0e675c2a186b36986f34ab3b91dd6f0d49a3ec64",
@@ -407455,7 +407455,7 @@
       "angle": 4,
       "recheck": {
         "revision": "powell-900",
-        "model": "8c6dc41e97d893bba361a4578ea62e6ced1d73ddb73731ba3e2cd466425b6008",
+        "model": "f711f5da240efe89789f55e043d381fea684a3188703b7d4c7c3345cdedee01c",
         "note": "The view around Sacramento now agrees with the Powell frame on the entrance, eaves, base and escape. Ornament, depth and rooftop equipment are simplified.",
         "registration": {
           "source": "8ac1e51cfd7b138c7e5b2136ff4ba74ed9cb6f5f55b97fd7a197aa80d81e35b9",
@@ -407467,7 +407467,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "8c6dc41e97d893bba361a4578ea62e6ced1d73ddb73731ba3e2cd466425b6008",
+          "render": "f711f5da240efe89789f55e043d381fea684a3188703b7d4c7c3345cdedee01c",
           "use": "Residential DAGid_77288_20261208. Number 900 has a single central apartment canopy and a downhill basement.",
           "roof": "The main roof at 77.10 m has projecting red tiled eaves near 77.62 m and a high room near 79.45 m in the laser returns.",
           "doors": "Steps lead to the recessed entrance below the dark 900 canopy. The downhill face has grilles and a distinct basement level.",
@@ -407701,7 +407701,7 @@
       "angle": 4,
       "recheck": {
         "revision": "club-powell",
-        "model": "8d62a682d3880e48b10769baec4a40c7c06634c6ae9cc1e1d5d953738a4fa489",
+        "model": "9ea0afa2d190c6df30499db14f40282cc12c4ff155844c0320ca0ba36b4fde7a",
         "note": "Recessed the Powell wall to the laser returns and restored the centered arched entrance, canopy, flagpoles and hedge. The street trees obscure portions of the trim and the walk next to the hedge remains narrow.",
         "registration": {
           "source": "bad34e6449fe561511417547a1480a0ad0afbc0a5fe4bae73b74026e386937bc",
@@ -407746,7 +407746,7 @@
       "angle": 4,
       "recheck": {
         "revision": "california-brick-wall",
-        "model": "c34ba3210f759ffbd420b399f4892b1ddd56800999e2862a713949590046e87e",
+        "model": "53bdd9f4212972264fccbcc538f1054f3101dffbf90f89a4930677468e7d4a00",
         "note": "The solid brick face on California now reaches the sidewalk, with a lane at the uphill end. The modeled brickwork is darker. Trees obscure the shallow upper recesses, so their spacing remains uncertain.",
         "registration": {
           "source": "e3ed4507a842082d31fc7c86439456595ba73166a152b6c5e9625f7a2282c17c",
@@ -407773,7 +407773,7 @@
       "angle": 4,
       "recheck": {
         "revision": "california-shop-awning",
-        "model": "5f6c634011ddd55d3942c083f9626abbae59c13a7d78be2f3213c0cfa8173816",
+        "model": "5e272d250709426ed9f6899cc50248c9f4c3ad514849a6edc9088725ea63c225",
         "note": "At 1.3× the dark curved awning sits below the transom panes and above a recessed pair of red doors. The lettering is missing. The storefront and streetlamp appear farther right in the game.",
         "registration": {
           "source": "a49a391d597d06e29d23ee096057eed1cea96ece626c9961d541a0fb92280382",
@@ -407801,7 +407801,7 @@
       "angle": 4,
       "recheck": {
         "revision": "california-joice-corner",
-        "model": "5e940e7ad48e3c75da8f188e1e81e2969492278155c748fdad2c12d098ff6d52",
+        "model": "03e4dce28b5bf30aa9418a24a45369867de46eb1acea3c00f1c308d192ddaf3f",
         "note": "Two pale upper bays and a dark cornice face California. They sit farther right in the game. Foliage obscures most of the doorway and the Joice side in the photograph.",
         "registration": {
           "source": "634d42d85544019c4439cd1baf15cb9830318a456892a478884a850d4a44e913",
@@ -407828,7 +407828,7 @@
       "angle": 4,
       "recheck": {
         "revision": "joice-dark-base",
-        "model": "769341cb09d405bafee4866262a21097144c8d5a547602b7209c7678eb9417dc",
+        "model": "eda079429e1bf862e68bb9d95e46daa9bccb2376439713beb86d84b8a9306eab",
         "note": "The Joice wall now has narrow rounded openings in a dark base with pale horizontal siding above. The pole aligns with the laser returns, but appears farther right than in the 2016 photo. The opening widths are approximate.",
         "registration": {
           "source": "352b298585040a536d78db17966fe27655563a42e8be9f3e4c815a2b6deacf1a",
@@ -407856,7 +407856,7 @@
       "angle": 4,
       "recheck": {
         "revision": "joice-overhangs",
-        "model": "0bfeb326cc7200948e4949fe92f117f74f8f25030cc4742927c39121e5f4d499",
+        "model": "6b2fd3495d435cbaf077c37bb26861bbd04eb1a01dd7b7cace3d06025331b4e3",
         "note": "A pale upper bay projects above the recessed opening. A separate light door interrupts the dark base. The door sits in roughly the right place in the uphill view. The bay spacing, depth of the recess and lower trim remain uncertain.",
         "registration": {
           "source": "5f8a53d7911524f4c637e35a80319e241132b24ea920f3fd61bb3c75fee59842",
@@ -407884,7 +407884,7 @@
       "angle": 4,
       "recheck": {
         "revision": "joice-service-doors",
-        "model": "ec830ad1c1e1cd2a3381cf79c5f0d8d83112e6d66357b5175918d48c3c72b5ae",
+        "model": "a51ccfc1a87ee0950572fbff6a2e0d731bcd9ac43c91e99720733406dce290f7",
         "note": "The Joice frontage now has a pale pink base, two red service doors, two posts and a recessed dark garage. The roof steps down between the upper wings. The exact door offsets and garage setback need a closer view. The Sacramento stair remains unresolved. LiDAR locates the curb about 70 cm farther into the lane. Both posts now sit on the walk and the curb lowers at the shutter.",
         "registration": {
           "source": "2a0b3be1dcb9df6b280c8864ca600ead3a6fff3faeb585fa91726738e4239644",
@@ -408445,6 +408445,113 @@
         "model": "806a2c5caed110a5bb1fd9946068a91adae3b9db2dc6d0629da205def95cc1a8",
         "note": "The second angle confirms pale steps below the canopy and a fire escape above it. A parked car and foliage obscure the uphill end. The step count and small ornaments remain approximate."
       }
+    },
+    {
+      "id": "0008846",
+      "segment": "10740000",
+      "baseline": "f994c47a5ffd970980332460dc65bc46c518e61d",
+      "source": "f78754a69e393a50a3fe8d48707f8adc39f8aafc565d8f93daba6485b6856500",
+      "date": "2022-06-08",
+      "photo": "d19aa9b0a07008cfece15b62c31a631a6f9a939b7a2d08e6fdcb92ea7ddc0bd8",
+      "model": "88327d17317c835097b2f35d0f5e4692fa1a0e37b9754d110d607d3ea458431e",
+      "yaw": -1.65,
+      "note": "The smeared wall image displaced the main entry and repeated the tree over the facade. The upper rooms were missing a floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pratt-california-entrance",
+        "model": "10c2021843b7ea5700db2c701e0d1a84bd13b2383641246ec5a758c2ef98da4e",
+        "note": "Four bays now project above an arched door and a downhill garage. The 2023 returns place the roof near 71.12 m. The entry appears slightly uphill in the game. Parked cars hide the threshold and the trees do not align exactly.",
+        "registration": {
+          "source": "f78754a69e393a50a3fe8d48707f8adc39f8aafc565d8f93daba6485b6856500",
+          "x": 109.34,
+          "z": 1.62,
+          "yaw": -1.65,
+          "lowRise": true,
+          "recordedX": 109.34,
+          "recordedZ": 1.62
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0008846",
+      "segment": "10740000",
+      "baseline": "f994c47a5ffd970980332460dc65bc46c518e61d",
+      "source": "954be0408a76e2e5a7b24023542e7fdfd19ad448aa756d33a1d2464613e3c507",
+      "date": "2025-08-06",
+      "photo": "4214d741108e2a8e222372e8e6c03b19259b6d53860b7f38b4d477fed8866d94",
+      "model": "f4928912ea233ead210590083dc787cd209e8fa02f9326b965a5be1fa892b092",
+      "yaw": -1.077516965869816,
+      "note": "The game put a door in the side wall and the corner cut across the east walk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pratt-grilles",
+        "model": "9b66fa3a4d21b3fb5f2647a70b57b27532174411b504eb49bbdc1ac2b717387f",
+        "note": "The east wall follows the 2023 returns near x98.83. Restored the grilles and brick courses below the cream wall. Walked the east sidewalk both ways, then reached the front and garage. The planter, trim and grille spacing remain approximate."
+      },
+      "view": "Street view from Pratt Place"
+    },
+    {
+      "id": "0008594",
+      "segment": "7560000",
+      "baseline": "f994c47a5ffd970980332460dc65bc46c518e61d",
+      "source": "26c734751b266b2021305a0d25ac8c5d4058f0f953e7c7154e50b0c7a64d73ef",
+      "date": "2022-06-08",
+      "photo": "08d71043582203bd6d03128b7ef325088fa32f615132371e6b481a227577b593",
+      "model": "f861d1dd042bc5be53c5f24f13ef317b139b9c45c0a0a3ad9a7e425f018f1a04",
+      "yaw": -1.649230408069474,
+      "note": "A stone wall and small windows filled the entrance recess in the game. The paired bays and contrasting base were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "california-840",
+        "model": "c8883ebf92175ca1f3be37bc60f1185a6f4a0df44af414395a93779e1515e86a",
+        "note": "Rebuilt the paired wings, checkerboard base, canopy and entrance steps. Walked from the west corner to the doorway and back. The front appears shifted to the right and the patterned finish is stronger than in the photograph.",
+        "registration": {
+          "source": "26c734751b266b2021305a0d25ac8c5d4058f0f953e7c7154e50b0c7a64d73ef",
+          "x": 85.81,
+          "z": 3.52,
+          "yaw": -1.649230408069474,
+          "recordedX": 85.81,
+          "recordedZ": 3.52
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0008594",
+      "segment": "7560000",
+      "baseline": "f994c47a5ffd970980332460dc65bc46c518e61d",
+      "source": "954be0408a76e2e5a7b24023542e7fdfd19ad448aa756d33a1d2464613e3c507",
+      "date": "2025-08-06",
+      "photo": "4193995db8faea14ebc1d650cbd344b8a86417abae50aca1b09174c1a91b20f0",
+      "model": "79bf22dc5d49f9919479ec6d77d7f4124d04d0cdd8dab1e56871a01dd7fe3f47",
+      "yaw": -2.04551119225234,
+      "note": "The game had a continuous wall below the high windows where the photograph shows low openings and a side entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pratt-awning",
+        "model": "deb32e8e540aa76434691db2351c238d4cc3ff2b32f745bad44cf5c30d7f11c5",
+        "note": "The west wall has paired basement lights and a dark bracketed canopy. Walked to the side entry and back. Brick courses and the entrance trim remain approximate and the conduit is missing."
+      },
+      "view": "Street view from Pratt Place"
+    },
+    {
+      "id": "0008594",
+      "segment": "7560000",
+      "baseline": "f994c47a5ffd970980332460dc65bc46c518e61d",
+      "source": "d4e4cbe1f02aef02defcd02958716d5bfd495e76d0e7e98be4b8656743fa2947",
+      "date": "2025-08-06",
+      "photo": "76af85e08058ccd228e9a36283a07ef32a2723a2b69a5e516f3c941aa005303d",
+      "model": "689cd43e732bf92b44c86add325bedb24a2be3461391635c4759f3819f7ed732",
+      "yaw": -1.264494729679683,
+      "note": "The alley had a generic repeated wall in place of the lighter finish and low openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "joice-rear-wall",
+        "model": "e167ebd4d3d76a171e117021232bee50811c75597fa00151156d9053e617917e",
+        "note": "The wall is now pale with varied sill heights. The first window appears larger and farther right than in the photograph. Lower details and vegetation remain incomplete. Walked Joice with steering in both directions."
+      },
+      "view": "Street view from Joice Street"
     }
   ]
 }

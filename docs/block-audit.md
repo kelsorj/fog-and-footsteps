@@ -90,6 +90,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Powell and California east of the club | 1,284 | 0 | Checked 40 more walking stops along Powell, Sacramento and California, including the entrance at 850, garage thresholds, storefront and the two corner doors. |
 | East Bradford north of Mayflower | 1,285 | 1 | Walked 36 m along the curb in each direction and tested four garage approaches and four separate entries. |
 | Powell canopy and Joice doors | 1,285 | 0 | Tested 34 additional stops on Powell and Joice, including the canopy stair and entrances on either side of the utility pole. All ten buildings have a comparison after corrections. |
+| California and Pratt Place | 1,285 | 0 | Compared five street views of two buildings and checked both curb ends. Walked the lane and both sides, reached the garage, both front entries and the west alley door. Passed 56 stops with steering. |
+
+## California and Pratt Place
+
+At [Pratt Place and California](http://127.0.0.1:5175/blocks.html#060750113002005) a 9 m two-way road ran through the sidewalks. [City curb lines](https://data.sf.gov/d/emxt-b6yg) put the gutters 3.20 m apart. The game now draws the narrow lane without a yellow line or simulated through traffic. Coverage within one metre at California rose from 67.9% and 73.7% to 100% in both directions. At the blind end it rose from zero to 100% of the survey and 93% of the game. Neither curb result establishes a visual pass. The east building had a false corner at ground level. The corrected wall follows the 2023 laser returns and clears the walk. Across the lane the two wings of 840 California flank the canopy.
+
+Pratt Place ([before](../public/audit/changes/prattlane-before.png), [after](../public/audit/changes/prattlane-after.png)) · East grilles ([before](../public/audit/changes/prattgrilles-before.png), [after](../public/audit/changes/prattgrilles-after.png)) · East corner ([before](../public/audit/changes/pratteast-before.png), [after](../public/audit/changes/pratteast-after.png)) · 840 California ([before](../public/audit/changes/pratt840-before.png), [after](../public/audit/changes/pratt840-after.png)) · Pratt canopy ([before](../public/audit/changes/prattwest-before.png), [after](../public/audit/changes/prattwest-after.png))
 
 ## Powell canopy and Joice doors
 

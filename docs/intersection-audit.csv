@@ -3991,7 +3991,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 24995000,CLAY ST / STOCKTON ST,145.44,-203.55,discrepancy,108.3,112.4,79.2,78.3,yes,4,0
 24996000,SACRAMENTO ST / STOCKTON ST / STOCKTON TUNL,145.38,-104.47,discrepancy,111.9,114.9,81.5,80.9,yes,4,0
 24997000,JOICE ST / SACRAMENTO ST,72.45,-104.41,discrepancy,136.6,93.9,48.2,67.9,unknown,0,0
-24999000,CALIFORNIA ST / JOICE ST,71.93,0.41,discrepancy,113.5,83.9,75.3,100.0,yes,1,0
+24999000,CALIFORNIA ST / JOICE ST,71.93,0.41,discrepancy,113.5,84.2,75.7,100.0,yes,1,0
 25000000,FELLA PL / POWELL ST,0.44,138.22,discrepancy,104.9,97.8,68.0,73.3,yes,0,0
 25002000,CALIFORNIA ST / POWELL ST,0.0,0.0,discrepancy,86.0,92.1,77.0,72.1,yes,4,0
 25003000,PINE ST / POWELL ST,0.34,107.18,within-tolerance,100.2,100.6,100.0,100.0,yes,4,0
@@ -6763,7 +6763,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 30766000,BEACH ST / HYDE ST,-735.24,-1759.05,discrepancy,95.8,109.5,59.3,52.7,unknown,4,1
 30767000,GREENWICH ST / IMPERIAL ALY,-1391.0,-1127.44,within-tolerance,69.2,71.7,99.3,95.8,unknown,0,0
 30768000,GRANT AVE / MARKET ST / OFARRELL ST,306.36,645.53,discrepancy,71.8,51.7,3.4,4.7,yes,1,0
-30769000,CALIFORNIA ST / PRATT PL,96.51,0.0,discrepancy,96.2,87.7,67.9,73.7,yes,0,0
+30769000,CALIFORNIA ST / PRATT PL,96.51,0.0,within-tolerance,96.2,94.7,100.0,100.0,yes,0,0
 30770000,CLAY ST / GRANT AVE,287.96,-203.72,within-tolerance,124.5,128.3,94.0,90.0,unknown,0,1
 30771000,BELDEN ST / PINE ST,455.73,107.06,discrepancy,102.0,97.4,69.7,74.1,yes,0,0
 30820000,BROADWAY / NORMANDIE TER,-2713.18,-600.88,discrepancy,89.9,91.6,81.1,79.7,unknown,0,0
@@ -7912,7 +7912,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 50231000,TREASURY PL,682.62,159.08,discrepancy,42.0,55.2,0.0,0.0,unknown,0,0
 50233000,MARK TWAIN PL,664.36,-252.95,insufficient-game,42.1,0.0,,,unknown,0,0
 50234000,SABIN PL,218.47,-54.83,discrepancy,42.2,54.7,0.0,0.0,unknown,0,0
-50235000,PRATT PL,96.31,-48.02,discrepancy,42.1,55.3,0.0,0.0,unknown,0,0
+50235000,PRATT PL,96.31,-48.02,within-tolerance,42.1,47.0,100.0,93.0,unknown,0,0
 50236000,STOCKTON ST,147.11,-53.73,discrepancy,81.0,82.1,40.5,31.5,unknown,0,0
 50237000,BROOKLYN PL,177.06,-64.09,insufficient-survey,0.0,55.1,,,unknown,0,0
 50238000,PAGODA PL,184.49,-129.74,discrepancy,42.4,94.3,0.0,0.4,unknown,0,0

@@ -917,3 +917,17 @@ test('Joice between Sacramento and California cannot carry two simulated lanes',
   assert.equal(cars.some(([id]) => id === 7560000), false)
   assert.ok(cars.some(([id]) => id === 7561000))
 })
+
+test('Pratt Place keeps both surveyed curbs and cannot carry opposing traffic', () => {
+  for (const key of ['0_-1', '0_0']) {
+    const roads = tile(key).roads.filter(([name]) => name === 'Pratt')
+    assert.deepEqual(roads, [['Pratt', 3.2, [[96.31, -48.02], [96.51, 0]]]])
+  }
+  const road = tile('0_-1').roads.filter(([name]) => name === 'Pratt')
+  const { gutter, positions } = curbMesh(0, -250, road, undefined, () => {}, () => 0)
+  // Check the actual mesh, including the dead end and both narrow walks.
+  for (const [x, z] of [[94.8, -30], [98, -30], [96.31, -49.62]]) {
+    assert.ok(gutter.some((i) => Math.hypot(positions[i * 3] - x, positions[i * 3 + 2] - z) < 0.55))
+  }
+  assert.equal(json('world/car-roads').some(([id]) => id === 10740000), false)
+})
