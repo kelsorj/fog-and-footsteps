@@ -416835,8 +416835,8 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-produce-canopy-lot1",
-        "model": "5f3022b729a14d76ef8af416eb6f49623d8c6f42d8fbde23ed3aeb2a53630ca7",
-        "note": "Restored the market opening, green fascia, produce counters and two tiers of three arched windows below a 43.75 m roof. Returned from three counter approaches. The north approach drops 1.22 m over 4.85 m in the game. Check the grade and concealed doors behind the truck before counting."
+        "model": "92d1235acabc0d67bf19e1e7e34f167e44bb701f782036e12a369e887a409127",
+        "note": "Restored the market opening, green fascia, produce counters and two tiers of three arched windows below a 43.75 m roof. Returned from three counter approaches. Following a survey correction the north approach rises 0.19 m over 4.85 m. Check concealed doors behind the truck before counting."
       },
       "view": "Street view from Stockton looking southeast toward the green market"
     },
@@ -416853,7 +416853,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-1108-city-super-lot2",
-        "model": "e5faf906a81362ddb67326f7d8a876b23d23b0091af5bf454586c246a653cd2c",
+        "model": "c4f31aa48052f13990bce70ea8ba6a80044b095ce1edf10b8dab4c3cb37411fc",
         "note": "Restored three dark windows, a 40.18 m front roof, higher rear and green 1108 Stockton sign. Checked the wide shutter and narrow side panel on foot. The closed shutter conceals the doors. A second view with the market open has a van in front. Keep the entrances open for review."
       },
       "view": "Street view from Stockton at the City Super shutter"
@@ -416871,7 +416871,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-photo-focus",
-        "model": "387b1124dbd8d456082272e5fc97c89f921d8e3e77cfdcb9e8cdef9738188a18",
+        "model": "cba350a455a88abe68c9d867510b0aaa70fbe75ea2becbc833d6ae58266f1298",
         "note": "Rebuilt the light tan corner with the red Photo Focus fascia, blue band, recessed entry, display windows and the long Jackson return.",
         "registration": {
           "source": "5058c50bf145f4c1887ce6057b384d1f6fcc358bf0e6bceaa933b3972ac1cb09",
@@ -416883,7 +416883,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "387b1124dbd8d456082272e5fc97c89f921d8e3e77cfdcb9e8cdef9738188a18",
+          "render": "cba350a455a88abe68c9d867510b0aaa70fbe75ea2becbc833d6ae58266f1298",
           "use": "Retail in the city land use record DAGid_76303_20261208. Photo Focus and EWS Enterprises occupy the Stockton shop. Jackson has separate jewelry, clothing and herbal storefronts.",
           "roof": "The 2023 USGS returns put the principal roof at 43.52 m. The cornice follows the corner and the rear notch remains.",
           "windows": "Three narrow windows per upper level on Stockton have dark red segmental headers. The upper tiers continue round the corner above a painted wall and separate awnings.",
@@ -419769,6 +419769,24 @@
         "note": "The angled corner door sits under a raised bay and awning. The door farther uphill on Jones needs a closer view."
       },
       "view": "Street view from Pacific at an angle to the dental corner"
+    },
+    {
+      "id": "0017319",
+      "segment": "10591000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "410bf4ff4a0e68e2c9247e755ffe8478641ccb886cd9143fb4cebaa8be398863",
+      "date": "2025-08-23",
+      "photo": "aea1576153973ff253f85ce61a3f4a75108c57e1cc0d08dd1aea4e0021b7dd85",
+      "model": "e5be97c21a55fc87328692fb63a173791b2f5395c03910145020a2fa1ba8524b",
+      "yaw": 0.36,
+      "note": "A 1.22 m dip pushed the produce counter bases below the curb line, toward the much lower courtyard.",
+      "finding": "mismatch",
+      "view": "Street view of Stockton produce stands from the north at 1.45×",
+      "recheck": {
+        "revision": "stockton-grade",
+        "model": "516c0ddfba6235fc8ee0b5a5fb0ba2644890436d282b9f0a8720b464277c3b78",
+        "note": "Restored the sidewalk, level counters, red lettering and raised valance. Eight approaches rose 0.14 to 0.21 m. The truck still hides the far side."
+      }
     }
   ]
 }

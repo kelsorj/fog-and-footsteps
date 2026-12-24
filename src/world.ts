@@ -137,6 +137,7 @@ import {
   type Street,
 } from './streetDetail'
 import { stairGardens } from './stairGardens'
+import { stocktonGrade } from './stocktonGrade'
 import { gradeTelegraphHill, stairways } from './stairways'
 import { buildSummit, gradeSummit, masts, radioLots } from './twinPeaks'
 import { courtCrossing } from './legion'
@@ -1862,6 +1863,7 @@ export class CityWorld {
     const tunnels = new ParkwayTunnels(streetData.parkwayTunnels,streetData.parkway)
     this.terrain = new Relief(info.grid, relief, player.terrain, tunnels)
     this.waterfront = new Waterfront(scene, this.terrain, finish, waterfront, player)
+    stocktonGrade(this.terrain)
     gradeTelegraphHill(this.terrain)
     gradeCoast(this.terrain, landscapes.west.shore)
     gradeFort(this.terrain)

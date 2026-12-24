@@ -342,7 +342,7 @@ function cloth(w: Wall, l: number, r: number, y: number, rise: number, d: number
   for (let i = 0; i < 4; i++) w.b.quad('flat', c, step(i, l), step(i, r), step(i + 1, r), step(i + 1, l))
   w.ledge(c, (l + r) / 2, y - 0.17, r - l, 0.34, 0.05, d)
 }
-function table(w: Wall, l: number, r: number, y: number, c: number) {
+function table(w: Wall, l: number, r: number, c: number, y = grade(w, (l + r) / 2)) {
   const width = r - l
   w.ledge(c, (l + r) / 2, y + 0.86, width, 0.11, 0.39, 0.094)
   for (const x of [l + 0.072, r - 0.072]) w.ledge(c, x, y + 0.25, 0.125, 1.25, 0.195, 0.107)
@@ -356,14 +356,21 @@ function table(w: Wall, l: number, r: number, y: number, c: number) {
 function produce(s: Front) {
   const { w, near } = s
   const [shop] = rooms(s, 35.42, 0xded2ba, 0x484038, [[0.58, 9.34, 1.29]])
-  fascia(w, 0, w.len, 33.1, 1.94, 1.69, jade)
-  cloth(w, 0.37, 9.48, 33.08, 0.63, 1.84, jade)
+  fascia(w, 0, w.len, 33.74, 1.63, 1.69, jade)
+  cloth(w, 0.37, 9.48, 33.57, 0.63, 1.84, jade)
   cornice(w, 43.48, 0x536558, 0.32, 0.49)
   if (!near) return
-  text(s, 0, 4.9, 33.34, 4.42, 1.33, 1.752, 0xffc8ba)
+  text(s, 0, 5.23, 33.94, 4.81, 1.23, 1.752, 0xffebd5)
+  text(s, 0, 5.23, 33.97, 4.75, 1.17, 1.759, 0xb62a46)
+  // The small repeated flowers are on the valance, below the main sign.
+  for (let i = 0; i < 9; i++) {
+    const u = 0.88 + i
+    w.ledge(0xf1bbc5, u, 33.4, 0.24, 0.08, 0.016, 1.874)
+    w.ledge(0xe77385, u, 33.4, 0.09, 0.23, 0.018, 1.889)
+  }
   opening(shop, 34.89)
-  table(shop, 1.15, 4.08, 29.83, bronze)
-  table(shop, 5.85, 8.47, 30.1, bronze)
+  table(shop, 1.15, 4.08, bronze)
+  table(shop, 5.85, 8.47, bronze)
   arched(w, [2.05, 4.86, 7.71], [35.94, 39.51], 1.61, 2.26, 0xb4ad9b, ivory)
   landing(w, 4.84, 3.14, 0xb6ac9e, [35.73, 39.34], -1)
   for (const x of [0.56, 3.38, 6.37, 9.11]) w.ledge(0xd2c3a4, x, 40.91, 0.203, 4.44, 0.18, 0.077)
@@ -504,7 +511,7 @@ function juice(s: Front) {
   fascia(w, 4.42, 9.88, 30.99, 1.43, 1.68, carmine)
   if (!near) return
   opening(fruit, 31.56)
-  table(fruit, 0.08, 3.95, 28.49, bronze)
+  table(fruit, 0.08, 3.95, bronze, 28.49)
   opening(entrance, 31.01)
   opening(drinks, 31.07)
   drinks.ledge(0x7ab8a4, drinks.len / 2, 28.07, drinks.len - 0.12, 1.15, 0.25, 0.13)

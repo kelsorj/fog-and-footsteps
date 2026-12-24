@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750611021000',
+    image: 'stocktongrade',
+    title: 'Produce counters',
+    note: 'The sidewalk rises gently toward the produce stands. Both counters now sit on the shop floor below the raised green awning.',
+    id: '0017319',
+    shot: '1290199696231943',
+  },
+  {
     code: '060750108002006',
     image: 'pacificyellowpair',
     title: 'Twin yellow bays',

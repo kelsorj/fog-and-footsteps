@@ -140,6 +140,13 @@ For each linked node, record the result of the visual corner and crossing review
 | East Franconia south of Samoset | 1,420 | 1 | Checked seven homes and 13 approaches on Franconia. One passed. |
 | Jackson from Beckett to Kearny | 1,428 | 8 | Compared ten buildings across 17 views and tested 37 approaches. Eight passed. |
 | North Pacific between Leavenworth and Jones | 1,440 | 12 | Compared 16 fronts from two angles each and tested 35 approaches. Twelve passed. |
+| Stockton north of Jackson | 1,440 | 0 | Checked the east Stockton grade and repeated eight approaches, plus both directions along the shops. |
+
+## Stockton north of Jackson
+
+On [Stockton from Pacific to Jackson](http://127.0.0.1:5175/blocks.html#060750611021000), 2023 USGS ground points separate the east sidewalk from a sunken courtyard. Corrected 18 terrain rows and the market awning and counters. The 4.85 m approach that dropped 1.22 m now rises 0.19 m. All eight approaches on the three frontages rose 0.14 to 0.21 m and allowed a return of at least 7.39 m. Walked 34 m each way on Stockton. No new building sign-offs.
+
+Produce counters ([before](../public/audit/changes/stocktongrade-before.png), [after](../public/audit/changes/stocktongrade-after.png))
 
 ## North Pacific between Leavenworth and Jones
 
