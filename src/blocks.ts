@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002006',
+    image: 'franconiaarch',
+    title: 'Sage arch',
+    note: 'The sloping parapet and arch follow the photo. The camera check still misses this home.',
+    id: '0086711',
+    shot: '202146444864820',
+  },
+  {
+    code: '060750251002006',
+    image: 'franconiasolar',
+    title: 'Square projecting bays',
+    note: 'The garage and doorway now face the lower lane behind a railing. Camera alignment remains open.',
+    id: '0092230',
+    shot: '309582133872691',
+  },
+  {
     code: '060750611021000',
     image: 'stocktongrade',
     title: 'Produce counters',

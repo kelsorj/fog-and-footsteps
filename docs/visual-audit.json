@@ -419787,6 +419787,151 @@
         "model": "516c0ddfba6235fc8ee0b5a5fb0ba2644890436d282b9f0a8720b464277c3b78",
         "note": "Restored the sidewalk, level counters, red lettering and raised valance. Eight approaches rose 0.14 to 0.21 m. The truck still hides the far side."
       }
+    },
+    {
+      "id": "0086711",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "afcca70bdf677f798db2451a6c0350fb8268cca9",
+      "source": "6d8c8464e895a1482fa6c409f1765e5c44349cd726a0228c84fb48fc695cd695",
+      "date": "2016-09-30",
+      "photo": "5ab3e3205ffef385c2177bea26d229bfdd90dea2dead41f23f52be26ad1ae923",
+      "model": "347ea18eb30ea30ea3e14c9c811a2297fcacd3bec7ba87124a8ce547b6c7a8bb",
+      "yaw": 0.7690031806138704,
+      "note": "A cream front with two tall windows and a left door replaced the rising sage parapet, broad white garage and right arch. The centerline did not identify a building. In plan the ray crosses 0086711 first, but the survey eye is above the original roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-sage-arch",
+        "model": "4b1d70e6511fcf3951c036bc84812673c49d38f9a00ec63b68edbbf9d3680dd4",
+        "note": "Built the sage shingled upper story with two curtained sliders and a sloping parapet over a white garage. The right arch shelters a dark radial grille and white utility doors. The gate hides the inner door. Added the service lane, wall and rail. The game terrain limits the height difference between the two roads. The centerline did not identify a building. In plan the ray crosses 0086711 first, but the survey eye is above the original roof. The camera alignment remains open. Mapillary views 202146444864820 and 1169472806829034 by bhousel show the front on 30 September 2016. Camera adjustment 2.95 m. The 2023 USGS main roof cluster contains 38 returns with median elevation 72.05 m. The modeled front cap reaches 72.19 m. Reached the gate at (-725.79, 5295.17), garage at (-725.07, 5291.35). Walked back to the start of each approach. Walked over 50 m both ways on the upper sidewalk and over 37 m both ways in the lower lane.",
+        "registration": {
+          "source": "6d8c8464e895a1482fa6c409f1765e5c44349cd726a0228c84fb48fc695cd695",
+          "x": -733.77,
+          "z": 5284.48,
+          "yaw": 0.7690031806138704,
+          "photoYaw": 0.7690031806138704,
+          "zoom": 1.318,
+          "lowRise": true,
+          "recordedX": -731.42,
+          "recordedZ": 5282.69
+        }
+      }
+    },
+    {
+      "id": "0092230",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "afcca70bdf677f798db2451a6c0350fb8268cca9",
+      "source": "febf9ef1892db4bd36ea19768aef2f1b8eebf32af4e68c0655bfd28ea12fb97a",
+      "date": "2016-09-30",
+      "photo": "93fec639c8c68d239b6e3748bf0bcf0b48858ca6fcc8259749802dcff0309d4f",
+      "model": "e19b421c29cd1f86a289bb660a636630db0263787d2fbc314f099061a469bd62",
+      "yaw": 0.3062896811238418,
+      "note": "A pink angled wall had two flush doors and no left passage, projecting bays, frosted garage or sloping roof panel. The centerline did not identify a building. In plan the ray crosses 0092230 first, but the survey eye is above the original roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-taupe-panel",
+        "model": "edeeba21af99a1eef2d9739dc98daba4b05f65cecf511ef0b7a5125bfa6f6d39",
+        "note": "Added the taupe square bays, paired dark window frames, inclined roof panel, lower light, pots, shaded left passage and black-framed frosted garage. The vehicle and railing hide parts of the base. The exact door inside the passage is unclear. The centerline did not identify a building. In plan the ray crosses 0092230 first, but the survey eye is above the original roof. The camera alignment remains open. Mapillary views 309582133872691 and 295907755343833 by bhousel show the front on 30 September 2016. Camera adjustment 2.29 m. The 2023 USGS main roof cluster contains 15 returns with median elevation 71.04 m. The modeled front cap reaches 71.24 m. Reached the passage at (-725.94, 5296.88), garage at (-729.54, 5301.06). Walked back to the start of each approach. Walked over 50 m both ways on the upper sidewalk and over 37 m both ways in the lower lane.",
+        "registration": {
+          "source": "febf9ef1892db4bd36ea19768aef2f1b8eebf32af4e68c0655bfd28ea12fb97a",
+          "x": -741.86,
+          "z": 5295.29,
+          "yaw": 0.3062896811238418,
+          "photoYaw": 0.3062896811238418,
+          "zoom": 1.33,
+          "lowRise": true,
+          "recordedX": -739.57,
+          "recordedZ": 5295.29
+        }
+      }
+    },
+    {
+      "id": "0091955",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "afcca70bdf677f798db2451a6c0350fb8268cca9",
+      "source": "febf9ef1892db4bd36ea19768aef2f1b8eebf32af4e68c0655bfd28ea12fb97a",
+      "date": "2016-09-30",
+      "photo": "0570d605c66c82ea8d4816923238b2f0c8a166f0d6e1502ad528dcfcc38857b1",
+      "model": "b4a5ce498f879a192a4efcc1d4e6a9f0ab3c941fe711530ba1ee7438dcb6ce7d",
+      "yaw": 0.7920007265706475,
+      "note": "A flat cream wall with a single ground window and flush door lacked the cobalt siding, projecting cream bays and garage. The centerline did not identify a building. In plan the ray crosses 0091955 first, but the survey eye is above the original roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-cobalt-bays",
+        "model": "edd8351f9497c54a57e3b2b36fb76d07cb8200cf05b1fba324658abb7c124273",
+        "note": "Built two cream projections with dark transoms above the cobalt lower wall, wide garage, slatted bench and left passage. A car hides most of the ground floor in the main view. Close views reveal the garage and partial door, but its inset is approximate. The centerline did not identify a building. In plan the ray crosses 0091955 first, but the survey eye is above the original roof. The camera alignment remains open. Mapillary views 309582133872691 and 284008053264820 by bhousel show the front on 30 September 2016. Camera adjustment 2.85 m. The 2023 USGS main roof cluster contains 34 returns with median elevation 70.60 m. The modeled front cap reaches 70.73 m. Reached the entry at (-729.38, 5303.77), garage at (-732.92, 5307.82). Walked back to the start of each approach. Walked over 50 m both ways on the upper sidewalk and over 37 m both ways in the lower lane.",
+        "registration": {
+          "source": "febf9ef1892db4bd36ea19768aef2f1b8eebf32af4e68c0655bfd28ea12fb97a",
+          "x": -742.13,
+          "z": 5296.55,
+          "yaw": 0.7920007265706475,
+          "photoYaw": 0.7920007265706475,
+          "zoom": 1.31,
+          "lowRise": true,
+          "recordedX": -739.57,
+          "recordedZ": 5295.29
+        }
+      }
+    },
+    {
+      "id": "0091700",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "afcca70bdf677f798db2451a6c0350fb8268cca9",
+      "source": "7e09b14e4410dedd66d7dff3352f6ea3ccbed3b35ef6110f266cce9dda7ab2d6",
+      "date": "2016-09-30",
+      "photo": "72aefeb993d16deb7bad640d1346c5988cb55ce9f90ca3436c7a89b6ce2d3638",
+      "model": "abfeb8ce5e494e3d22da0014c31afbe425b304aabc1ad839fe5516da6f7de5d3",
+      "yaw": 0.8829137034108072,
+      "note": "The old gray rectangle with a flush left door lacked the projecting upper bays, recessed entrance, planted bed and right garage. The centerline did not identify a building. In plan the ray crosses 0091700 first, but the survey eye is above the original roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-gray-green-bays",
+        "model": "6b3ad42308f20e703e9ff75052e2060db1790e31dde6fb70c138f78ff9e21738",
+        "note": "Added muted green-gray bays, dark divided windows, a recessed teal entrance and a planted bed left of the pale garage. The truck masks most of the lower front in the main photo. The alternate shows the entry, but only part of the garage. The centerline did not identify a building. In plan the ray crosses 0091700 first, but the survey eye is above the original roof. The camera alignment remains open. Mapillary views 956604798413525 and 299888524997508 by bhousel show the front on 30 September 2016. Camera adjustment 3.69 m. The 2023 USGS main roof cluster contains 35 returns with median elevation 69.64 m. The modeled front cap reaches 69.81 m. Reached the entry at (-732.77, 5310.54), garage at (-736.32, 5314.60). Walked back to the start of each approach. Walked over 50 m both ways on the upper sidewalk and over 37 m both ways in the lower lane.",
+        "registration": {
+          "source": "7e09b14e4410dedd66d7dff3352f6ea3ccbed3b35ef6110f266cce9dda7ab2d6",
+          "x": -745.92,
+          "z": 5301.17,
+          "yaw": 0.8829137034108072,
+          "photoYaw": 0.8829137034108072,
+          "zoom": 1.47,
+          "lowRise": true,
+          "recordedX": -742.66,
+          "recordedZ": 5299.44
+        }
+      }
+    },
+    {
+      "id": "0127472",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "afcca70bdf677f798db2451a6c0350fb8268cca9",
+      "source": "97b431ab43b0f11382fe1e5bc6f3f87807f59fc2c03a0cceef0bf2176507247d",
+      "date": "2016-09-30",
+      "photo": "8842281cb6ad103cd9f765b5ca03ddd3dfe3d36ff7244c93f90fe171061a00ec",
+      "model": "839e6c51bc87285ba1b726f9148899058c5264bf29adc51cd20ca3c2ae9a3aa2",
+      "yaw": 0.8724079368739441,
+      "note": "The tan angled end building lacked the violet siding, projecting triple white windows and glazed garage strip. The centerline did not identify a building. In plan the ray crosses 0127472 first, but the survey eye is above the original roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-violet-end",
+        "model": "0671d44ff51df5b1ed7a208bf643851c0ea184739326e2c0018ceb585517cb10",
+        "note": "Built a white-trimmed triple bay, narrow left sash, violet siding, lower band and garage with a high glazed strip. Plants and a parked car obscure the lower wall. The side entrance is unseen, so only the garage was tested. The centerline did not identify a building. In plan the ray crosses 0127472 first, but the survey eye is above the original roof. The camera alignment remains open. Mapillary views 296798295432491 and 1158560177905113 by bhousel show the front on 30 September 2016. Camera adjustment 4.52 m. The 2023 USGS main roof cluster contains 71 returns with median elevation 69.68 m. The modeled front cap reaches 69.84 m. Reached the garage at (-737.79, 5319.04). Walked back to the start of each approach. Walked over 50 m both ways on the upper sidewalk and over 37 m both ways in the lower lane.",
+        "registration": {
+          "source": "97b431ab43b0f11382fe1e5bc6f3f87807f59fc2c03a0cceef0bf2176507247d",
+          "x": -750.44,
+          "z": 5305.06,
+          "yaw": 0.8724079368739441,
+          "photoYaw": 0.8724079368739441,
+          "zoom": 1.64,
+          "lowRise": true,
+          "recordedX": -746.08,
+          "recordedZ": 5303.86
+        }
+      }
     }
   ]
 }

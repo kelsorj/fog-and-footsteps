@@ -10,7 +10,7 @@
 
 The [neighborhood report](visual-coverage.md) separates usable street detail, blocked views and overhead-only comparisons for each neighborhood. Run `npm run survey:coverage` after updating either log.
 
-As of December 23, 2026, **1,440 of 176,347 buildings (0.8166%) have passed all five street checks**. The 24,813 comparisons include two views of Unity Plaza and 24,811 pairs across 17,456 buildings. Street photographs showed usable detail for 15,773 buildings (8.94% of the city), including 11,409 original differences and 4,364 partial assessments. Another 1,683 had blocked or misaligned street views. The remaining 158,891 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
+As of December 23, 2026, **1,440 of 176,347 buildings (0.8166%) have passed all five street checks**. The 24,818 comparisons include two views of Unity Plaza and 24,816 pairs across 17,461 buildings. Street photographs showed usable detail for 15,778 buildings (8.95% of the city), including 11,414 original differences and 4,364 partial assessments. Another 1,683 had blocked or misaligned street views. The remaining 158,886 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
 
 ### Street verification
 
@@ -419,6 +419,10 @@ Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/
 On [Stockton from Pacific to Jackson](http://127.0.0.1:5175/blocks.html#060750611021000), 2023 USGS ground points separate the east sidewalk from a sunken courtyard. Corrected 18 terrain rows and the market awning and counters. The 4.85 m approach that dropped 1.22 m now rises 0.19 m. All eight approaches on the three frontages rose 0.14 to 0.21 m and allowed a return of at least 7.39 m. Walked 34 m each way on Stockton. No new building sign-offs.
 
 Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [marker_geo1 · 2025-08-23](https://www.mapillary.com/app/?pKey=1290199696231943), [marker_geo1 · 2025-08-23](https://www.mapillary.com/app/?pKey=945110007814922), [marker_geo1 · 2025-08-23](https://www.mapillary.com/app/?pKey=31322896144023588).
+
+Along the [Franconia lower lane](http://127.0.0.1:5175/blocks.html#060750251002006), rebuilt five more houses and the rail between street and lower access. Reached nine stops and walked at least 50 m each way on the sidewalk and 37 m on the lower lane. No camera center could be confirmed, so none was counted as verified.
+
+Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [bhousel · 2016-09-30](https://www.mapillary.com/app/?pKey=202146444864820), [bhousel · 2016-09-30](https://www.mapillary.com/app/?pKey=309582133872691), [bhousel · 2016-09-30](https://www.mapillary.com/app/?pKey=956604798413525), [bhousel · 2016-09-30](https://www.mapillary.com/app/?pKey=296798295432491).
 
 At [1000 California](http://127.0.0.1:5175/survey.html#4556000/0001136), the [Flood Mansion](https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf) had a shop in place of its front steps. The rebuilt club uses the 2023 USGS roof elevations. I compared the [main entrance](https://www.mapillary.com/app/?pKey=766379542868202) and [service gate](https://www.mapillary.com/app/?pKey=1804233343551624) by marker_geo1, the [rear](https://www.mapillary.com/app/?pKey=307260864527440) by WavyPanels and the [Sacramento corner](https://www.mapillary.com/app/?pKey=206589228393805), [Mason wing](https://www.mapillary.com/app/?pKey=159885549843916), [southeast](https://www.mapillary.com/app/?pKey=532015242169325) and [southwest](https://www.mapillary.com/app/?pKey=174836181809234) views by GoProMAX3M on Mapillary ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Only the primary comparison counts in the log.
 

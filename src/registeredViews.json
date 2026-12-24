@@ -3674,5 +3674,10 @@
   "0098941": {"ref": "registered/0098941", "source": "29257b93efacff93502a4b8a8568b616a87db6edb621d176f1bb5e656329dc8c", "x": -489.25, "z": -503.15, "yaw": -1.718241},
   "0102411": {"ref": "registered/0102411", "source": "418b6dc47ebde6ff17e02b177dbd3217c8ce71dd7bec13e9ba382188ec8a3d4a", "x": -485.01, "z": -503.15, "yaw": -1.293524},
   "0092163": {"ref": "registered/0092163", "source": "bfef83ca5c8e80b7ea59b487bc7b5d37b80d1585117f6e5ae81373899ee42af9", "x": -477.41, "z": -503.15, "yaw": -1.3578981},
-  "0070020": {"ref": "registered/0070020", "source": "be9bfa9eccbe4bcc6f57a515e17dd2e815462d0fc844cbdebb958e0398f23907", "x": -469.63, "z": -503.15, "yaw": -1.318148}
+  "0070020": {"ref": "registered/0070020", "source": "be9bfa9eccbe4bcc6f57a515e17dd2e815462d0fc844cbdebb958e0398f23907", "x": -469.63, "z": -503.15, "yaw": -1.318148},
+  "0086711": {"ref": "registered/0086711", "source": "6d8c8464e895a1482fa6c409f1765e5c44349cd726a0228c84fb48fc695cd695", "x": -733.77, "z": 5284.48, "yaw": 0.7690031806138704, "photoYaw": 0.7690031806138704, "zoom": 1.318, "lowRise": true},
+  "0092230": {"ref": "registered/0092230", "source": "febf9ef1892db4bd36ea19768aef2f1b8eebf32af4e68c0655bfd28ea12fb97a", "x": -741.86, "z": 5295.29, "yaw": 0.3062896811238418, "photoYaw": 0.3062896811238418, "zoom": 1.33, "lowRise": true},
+  "0091955": {"ref": "registered/0091955", "source": "febf9ef1892db4bd36ea19768aef2f1b8eebf32af4e68c0655bfd28ea12fb97a", "x": -742.13, "z": 5296.55, "yaw": 0.7920007265706475, "photoYaw": 0.7920007265706475, "zoom": 1.31, "lowRise": true},
+  "0091700": {"ref": "registered/0091700", "source": "7e09b14e4410dedd66d7dff3352f6ea3ccbed3b35ef6110f266cce9dda7ab2d6", "x": -745.92, "z": 5301.17, "yaw": 0.8829137034108072, "photoYaw": 0.8829137034108072, "zoom": 1.47, "lowRise": true},
+  "0127472": {"ref": "registered/0127472", "source": "97b431ab43b0f11382fe1e5bc6f3f87807f59fc2c03a0cceef0bf2176507247d", "x": -750.44, "z": 5305.06, "yaw": 0.8724079368739441, "photoYaw": 0.8724079368739441, "zoom": 1.64, "lowRise": true}
 }

@@ -141,6 +141,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Jackson from Beckett to Kearny | 1,428 | 8 | Compared ten buildings across 17 views and tested 37 approaches. Eight passed. |
 | North Pacific between Leavenworth and Jones | 1,440 | 12 | Compared 16 fronts from two angles each and tested 35 approaches. Twelve passed. |
 | Stockton north of Jackson | 1,440 | 0 | Checked the east Stockton grade and repeated eight approaches, plus both directions along the shops. |
+| Franconia lower lane | 1,440 | 0 | Compared five additional homes and tested nine approaches along the lower lane. All five remain partial. |
+
+## Franconia lower lane
+
+Along the [Franconia lower lane](http://127.0.0.1:5175/blocks.html#060750251002006), rebuilt five more houses and the rail between street and lower access. Reached nine stops and walked at least 50 m each way on the sidewalk and 37 m on the lower lane. No camera center could be confirmed, so none was counted as verified.
+
+Sage arch ([before](../public/audit/changes/franconiaarch-before.png), [after](../public/audit/changes/franconiaarch-after.png)) · Square projecting bays ([before](../public/audit/changes/franconiasolar-before.png), [after](../public/audit/changes/franconiasolar-after.png))
 
 ## Stockton north of Jackson
 
