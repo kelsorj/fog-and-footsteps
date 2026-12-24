@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750611011000',
+    image: 'jacksonstage',
+    title: 'Theater marquee',
+    note: 'The red marquee now hangs above a recessed gate. The next two restaurants have separate awnings.',
+    id: '0006859',
+    shot: '3754527511429154',
+  },
+  {
+    code: '060750611011000',
+    image: 'jacksoncafe',
+    title: 'Jackson at Beckett',
+    note: 'A corner cafe, two fire escapes and three separate shop openings replace a generic wall.',
+    id: '0062104',
+    shot: '1479893222674329',
+  },
+  {
+    code: '060750611011000',
+    image: 'jacksonnems',
+    title: 'North East Medical Services',
+    note: 'Narrow entrances flank the double doors under the bilingual canopy.',
+    id: '0034477',
+    shot: '445624314416397',
+  },
+  {
+    code: '060750611011000',
+    image: 'kearnynoodles',
+    title: 'Kearny shop row',
+    note: 'Distinct restaurant and liquor store fronts line the Kearny side. The far end still needs a clear view.',
+    id: '0008021',
+    shot: '283679784488264',
+  },
+  {
     code: '060750251002006',
     image: 'franconiaplanter',
     title: 'Charcoal shingles',

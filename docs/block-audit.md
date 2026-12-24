@@ -138,6 +138,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Duncombe Alley at Jackson | 1,419 | 0 | Checked the Duncombe gate from both sides of Jackson, all thirteen adjacent shop approaches and the 42 m alley route with steering. |
 | North of Pacific | 1,419 | 0 | Adjusted four road widths and two crossings. All 476 sidewalk targets passed. Four more junctions passed the curb comparison. |
 | East Franconia south of Samoset | 1,420 | 1 | Checked seven homes and 13 approaches on Franconia. One passed. |
+| Jackson from Beckett to Kearny | 1,428 | 8 | Compared ten buildings across 17 views and tested 37 approaches. Eight passed. |
+
+## Jackson from Beckett to Kearny
+
+On [Jackson between Beckett and Kearny](http://127.0.0.1:5175/blocks.html#060750611011000), matched 17 views to ten buildings. Converted 0166961 to a suspended marquee and removed the false house at 0174487 in front of two recessed shops. Checked 37 stops and returns and walked both ways on Jackson (94 m), Beckett (20 m) and Kearny (45 m). Eight buildings passed all five checks.
+
+Theater marquee ([before](../public/audit/changes/jacksonstage-before.png), [after](../public/audit/changes/jacksonstage-after.png)) · Jackson at Beckett ([before](../public/audit/changes/jacksoncafe-before.png), [after](../public/audit/changes/jacksoncafe-after.png)) · North East Medical Services ([before](../public/audit/changes/jacksonnems-before.png), [after](../public/audit/changes/jacksonnems-after.png)) · Kearny shop row ([before](../public/audit/changes/kearnynoodles-before.png), [after](../public/audit/changes/kearnynoodles-after.png))
 
 ## East Franconia south of Samoset
 

@@ -418545,6 +418545,448 @@
           "access": "Reached the entry at (-722.34, 5288.36), garage at (-720.66, 5283.48). Walked back to the start of each approach. Walked more than 52 m both ways on the east Franconia sidewalk, including the bend below Samoset."
         }
       }
+    },
+    {
+      "id": "0119332",
+      "segment": "2878000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "598507d0ac6f4bce9c37b14c58284f9cdeb0ba95c9318594f1ed93a87d206a09",
+      "date": "2022-06-08",
+      "photo": "48d3e7b7a96600cd99304fbf3873030657a6ae3806af4afbb3d4558b622b850f",
+      "model": "a3ce9c41a9103b32fbf8490e955adb816263bfc831d0f282b87569794056d69e",
+      "yaw": -1.716405,
+      "note": "A green door and a single window replaced the corner café. Two columns of dark windows lacked the prominent fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "beckett-lun-ting",
+        "model": "e7ff1e2d48667a11d86b095ffb9ef85d5e4ab71510984dd9671109b81e360add",
+        "note": "Restored the turquoise base, narrow red awning, entrance between two displays and three projecting escape levels.",
+        "registration": {
+          "source": "598507d0ac6f4bce9c37b14c58284f9cdeb0ba95c9318594f1ed93a87d206a09",
+          "x": 322.11,
+          "z": -401.56,
+          "yaw": -1.716405,
+          "recordedX": 319.19,
+          "recordedZ": -402.01
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e7ff1e2d48667a11d86b095ffb9ef85d5e4ab71510984dd9671109b81e360add",
+          "use": "Mixed retail in the city land use record DAGid_76278_20261208. The New Lun Ting Cafe sign and open door are clearest in the earlier view before the curb enclosure. The camera moved 2.92 m east. An edge outside this building checks within 0.01 m.",
+          "roof": "The 2023 USGS returns put the deck at 30.42 m. The escape rises above a dark intermediate cornice to the narrow top row.",
+          "windows": "The yellow wall has two low barred lights, three taller openings and a row of four under the parapet. A rose panel carries the café name.",
+          "doors": "The doorway sits left of center between the small left display and wider right window. A separate photo without the curb enclosure confirms the threshold. The depth is approximate.",
+          "access": "Reached the entry and display and reversed from both. Walked at least 94.4 m each way on Jackson. Continued 20.6 m each way on Beckett."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0062104",
+      "segment": "2878000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "01bf935923d764ce4194e94408f514d8dd5114ee570778689d38058f6f367307",
+      "date": "2024-10-18",
+      "photo": "b18307963815694e0c74599b584c9381fb1727069054cf7cf1e2803cd3e1ea12",
+      "model": "9406f250b1dfe07fa98d548caa047ee0129fbe7c3a822567ba7c1b6a9fac632c",
+      "yaw": -1.411278,
+      "note": "A giant image of a travel agency window occupied the full height of the building. Both arched floors were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-662",
+        "model": "3b3e8fd22b9b007308018833ce99e72ed020ced3cbf4d268767f446c718d9f6e",
+        "note": "Replaced the flat image with an entrance pair, shutter, pale yellow massage sign, two brick-trimmed floors and a taller rear wing.",
+        "registration": {
+          "source": "01bf935923d764ce4194e94408f514d8dd5114ee570778689d38058f6f367307",
+          "x": 325.86,
+          "z": -395.85,
+          "yaw": -1.411278,
+          "recordedX": 323.57,
+          "recordedZ": -395.97
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "3b3e8fd22b9b007308018833ce99e72ed020ced3cbf4d268767f446c718d9f6e",
+          "use": "Residential in the city land use record DAGid_76277_20261208. The 662 Jackson sign advertises massage below residential windows. The closer street view shows the lower openings. The camera moved 2.29 m east. An edge outside this building checks within 0.08 m.",
+          "roof": "The 2023 USGS returns put the main surface at 27.96 m and the raised rear west section near 30.3 m.",
+          "windows": "A pale brick wall has two tiers of three arched openings with wider outer windows, red brick surrounds and a narrow center escape.",
+          "doors": "Two adjacent entries sit on the left below the sign. A rolling shutter covers the wide right panel. The recess depths are estimates.",
+          "access": "Reached the stair recess, shop entry and shutter and reversed from each. Walked at least 94.4 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0062104",
+      "segment": "2878000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "eeb9a344cdeae506331573183e9291ae010b748841a46e10bfd088d869653370",
+      "date": "2022-06-08",
+      "photo": "f5ac30d6fa8e345579025b89bafbc95b4ba8e63915271f89b49106df0b47c082",
+      "model": "5762e3dc708a0450e8e544f380638201f6c80bd850bd1e69737deb75acb86490",
+      "yaw": -1.700542,
+      "note": "A giant image of a travel agency window occupied the full height of the building. Both arched floors were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-662-body",
+        "model": "eab568895519bfedde3ff7bc44665d15272fdc36342385e9d332cb89cf7dac38",
+        "note": "The closer 2022 view shows a recessed dark passage, the neighboring glazed door and a partial metal shutter to their right."
+      },
+      "view": "Street view from Jackson facing the 662 sign"
+    },
+    {
+      "id": "0131362",
+      "segment": "7370000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "1d02f4ca4cea56ccb64db3a4be35353149dab5728dbeb4acab953165cd8bff38",
+      "date": "2022-06-08",
+      "photo": "322125c8fcf85830e02b011d312297e3b23c30f97a51005d38ef44bfe68cb44b",
+      "model": "2fa7b323c4a915470fb589dd3df9ac1e9214a8a8ac8a7b998d7112c7ba3ccb7d",
+      "yaw": -1.808844,
+      "note": "The narrow lot showed a full-height white strip and dark glass without a recognizable shop, canopy or upstairs windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-dress-shop-lot3",
+        "model": "b7b504ad1677e9a56bd3d345927e995268ad3b4d75e8bfb4736508b4e17fe4d8",
+        "note": "Added the 2022 blue Ling Ling canopy, two distinct side doors and a metal shutter. Reached and backed out of all three bays. Keep the tenant and current entry arrangement open."
+      },
+      "view": "Street view from Jackson facing the narrow shop beside 662"
+    },
+    {
+      "id": "0131362",
+      "segment": "7370000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "5d2b6c3e7825fce704f1c9405f9609f3316d3deb1ac36228a7c92c0e34e2257b",
+      "date": "2024-10-18",
+      "photo": "ea73b73a8bc2636b779d743fe73a141b5166948358888d0902a8a26e60d6e4d6",
+      "model": "5e9e4bb1dad111d50735dee0b85631e8758ea15d2d522090e571adb3a0c0e330",
+      "yaw": -1.413994,
+      "note": "The narrow lot showed a full-height white strip and dark glass without a recognizable shop, canopy or upstairs windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-dress-shop-dress",
+        "model": "318674e212bfa0bc0dd411457317a7f3b869999e518e1a6c879e4c10308c1424",
+        "note": "The 2024 photo shows the same three upper windows but a pale replacement canopy. A truck obscures the central opening. The model retains the older documented finish."
+      },
+      "view": "Street view from Jackson facing the later pale awning"
+    },
+    {
+      "id": "0013384",
+      "segment": "7370000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "af86f62a09db4397831b40193af8619ce5e03ad32e6fbd220f4d5d00aa1b650d",
+      "date": "2024-10-18",
+      "photo": "e60bf0bfab93fc3a930c590c831890c74b80f07b04862cfc31a103aed10a164f",
+      "model": "2b16fd5439a7122e03b181829041b1ec51196409ef37a8266a193d6b4941f70e",
+      "yaw": -1.611599,
+      "note": "A dark storefront had paired central doors and two rows of two wide windows. There was no blade or marquee.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-fusion",
+        "model": "2d61754af60f73fa3836ccee0da9a3d19fdbde11457bc43e73d1d25b072d325a",
+        "note": "Added the black Fusion Dumpling fascia, projecting blade, two adjacent recesses and three arched windows below the cornice.",
+        "registration": {
+          "source": "af86f62a09db4397831b40193af8619ce5e03ad32e6fbd220f4d5d00aa1b650d",
+          "x": 342,
+          "z": -396.86,
+          "yaw": -1.611599,
+          "recordedX": 340.19,
+          "recordedZ": -396.55
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2d61754af60f73fa3836ccee0da9a3d19fdbde11457bc43e73d1d25b072d325a",
+          "use": "Mixed retail in the city land use record DAGid_76275_20261208. The 2024 views show Fusion Dumpling in the former Pot & Noodle space.",
+          "roof": "The 2023 USGS returns put the main plane near 23.77 m with a long narrow extension behind the restaurant.",
+          "windows": "Three narrow windows with segmental heads pierce the buff wall under a dentilled cornice. The vertical restaurant sign projects between the last two.",
+          "doors": "A separate narrow entry and dark restaurant opening sit left of the menu windows. The sidewalk view confirms the opening next to the display. The depth is estimated.",
+          "access": "Checked both recesses and the window from the street and reversed. Walked at least 94.4 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0006783",
+      "segment": "7370000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "1bf6bf13086c3e9d452cd5e70d0af5b9a449d47c5d45ecf6076de63daf60ed35",
+      "date": "2024-10-18",
+      "photo": "7a179dcf6c1aa3543dee4c2759d85e008f1abf4ad9650fed37be38dffd04af1b",
+      "model": "6df295bdf8af5a9fafb63f44ed874ffef7bc7dbba1ae45423b10718a25879ff5",
+      "yaw": -1.335428,
+      "note": "A stretched picture of a folding grille covered both floors, hiding the two shops and center doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-bund",
+        "model": "13036bc33daa8233d5217f0ed094b1bfbb99740bdaea179ef905e4f53e825173",
+        "note": "Added the two yellow signs, distinct shop openings and two narrow center doors below five arched sash windows.",
+        "registration": {
+          "source": "1bf6bf13086c3e9d452cd5e70d0af5b9a449d47c5d45ecf6076de63daf60ed35",
+          "x": 348.89,
+          "z": -396.14,
+          "yaw": -1.335428,
+          "recordedX": 346.44,
+          "recordedZ": -396.48
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "13036bc33daa8233d5217f0ed094b1bfbb99740bdaea179ef905e4f53e825173",
+          "use": "Mixed retail in the city land use record DAGid_76274_20261208. The views show Ng Hing Kee and the Bund Shanghai Restaurant. The storefront signage changed between views. The camera moved 2.45 m east. An edge outside this building checks within 0.03 m.",
+          "roof": "The 2023 USGS returns put the deck near 23.21 m. The rear wall narrows behind both shops.",
+          "windows": "Five evenly spaced arched windows sit in a pale brick wall with a light projecting cornice.",
+          "doors": "The left entry separates display panels. A dark barred door and a plain light door separate the shops. The right restaurant sits in a deeper opening. The depth and handrails are approximate.",
+          "access": "Walked up to the two shops and both middle doors. All four approaches allowed retreat. The restaurant threshold is simplified. Walked at least 94.4 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0006859",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "64db9d2a6e19a807726eb1dd401e4421a69fa15f1b69beeadfcf106d8ea7b0d6",
+      "date": "2024-10-18",
+      "photo": "c6d44e013750be2aba61546a26a5b292494f176599dd832a43f7d92e9c111da1",
+      "model": "b15e00e290247f06c81479b1ae5c970b112106c2040f1443ed1d89930dc1141a",
+      "yaw": -1.752238,
+      "note": "A second house stood across the theater entrance. The game lacked the marquee, lanterns, tiered eaves and adjacent food counter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-great-star",
+        "model": "a9fb8e3e8212f417c6fc057a51a781bb3da2e84ca643a1f5e9f8b61d3110ddd5",
+        "note": "Replaced the extra ground walls with a raised marquee, recessed grille, red doors and counter, blue tile color and tiered green eaves.",
+        "registration": {
+          "source": "64db9d2a6e19a807726eb1dd401e4421a69fa15f1b69beeadfcf106d8ea7b0d6",
+          "x": 365.27,
+          "z": -395.88,
+          "yaw": -1.752238,
+          "recordedX": 362.93,
+          "recordedZ": -396.27
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a9fb8e3e8212f417c6fc057a51a781bb3da2e84ca643a1f5e9f8b61d3110ddd5",
+          "use": "Institutional in the city land use record DAGid_76273_20261208. Great Star Theater shares the Jackson elevation with the red Beijing Hamburger storefront. The camera moved 2.34 m east. An edge outside this building checks within 0.06 m.",
+          "roof": "The 2023 USGS returns show a 21.23 m main deck with a 22.56 m raised center and a small raised section at the rear. The canopy hangs above the walk.",
+          "windows": "The blue lower wall gives way to cream plaster and wide bands of divided glass. Red brackets and turned-up eaves frame the taller center.",
+          "doors": "A red door stands beside the left counter, a broad closed grille fills the theater entrance and a red-framed door divides the shop windows at right. The model stops at the grille.",
+          "access": "Reached the red door, window, theater grille and shop door and reversed from each. Passed under the marquee in both directions. Walked at least 94.4 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0006859",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "68c749550984d2e7df8f3dda8915002e47c4e5e11b9ccdf0b6a307debe82f1b5",
+      "date": "2024-10-18",
+      "photo": "31a1b13389131873466f2b8fc9e4e04bacdfacaa3960bf1434ee2f5022f66f98",
+      "model": "fd30ef1355e08426cdd80cc9e5a3551124375a75ac635a518793ff5e792b52f3",
+      "yaw": -1.499086,
+      "note": "A second house stood across the theater entrance. The game lacked the marquee, lanterns, tiered eaves and adjacent food counter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-great-star-burger",
+        "model": "5e66eeadad45c65904cad90a6b30d5aaee76754cbdc67addde2a5ee095cd646b",
+        "note": "The second view confirms the lantern grid, yellow canopy soffit and the red shop door flanked by two pale windows."
+      },
+      "view": "Street view from Jackson looking toward the right wing of the theater"
+    },
+    {
+      "id": "0015637",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "d19db370d70cd0f339b1e6633e66a4ba0d1181cde73a646115372c00423a8a49",
+      "date": "2024-10-18",
+      "photo": "7e07a942307c7fc6a04ced04f07e744bb40cc9c391b3fa9118b830c0f07799e0",
+      "model": "bcb6c3f0928a258a7235f348bfed40df5c6a426f4a338c5fea705ddbd104c9e8",
+      "yaw": -1.573824,
+      "note": "A green strip ran beneath four windows on two upper floors. The curved canopy and vertical sign were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-taishan",
+        "model": "2a831d2a786d629b23578c1f7eb28819b75f82ef43b721002fad6d58c4384ea1",
+        "note": "Restored the two arched openings in tan brick, deep gray canopy and a shop entrance right of center.",
+        "registration": {
+          "source": "d19db370d70cd0f339b1e6633e66a4ba0d1181cde73a646115372c00423a8a49",
+          "x": 381.04,
+          "z": -395.66,
+          "yaw": -1.573824,
+          "recordedX": 378.37,
+          "recordedZ": -396.47
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2a831d2a786d629b23578c1f7eb28819b75f82ef43b721002fad6d58c4384ea1",
+          "use": "Retail in the city land use record DAGid_76272_20261208. Taishan Restaurant occupies the former Hunan Home’s Restaurant storefront in the October 2024 photo. The camera moved 2.67 m east. An edge outside this building checks within 0.25 m.",
+          "roof": "The 2023 USGS returns put the deck at 21.03 m above a single upper floor.",
+          "windows": "Two single sash windows have brick heads. A deep blade divides them above the rounded canopy.",
+          "doors": "An entrance sits right of center between the displays. Two dates confirm the opening despite the canopy replacement. The recess depth is approximate.",
+          "access": "Approached the entrance and left display and reversed. Walked at least 94.4 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0015637",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "01d479da9942e336eacdba7f0583d1f92840b055e972c22c0a3aad8e7555363a",
+      "date": "2022-06-08",
+      "photo": "fc829b59c004e37a2d0ebb4d0979a1cfa60e84a733cc3bb6c4c48461186b3c40",
+      "model": "c478d344b54567bfd80e8353b24b12c98cbabfc3c4a6031bdd1a9051a9a6f759",
+      "yaw": -1.583136,
+      "note": "A green strip ran beneath four windows on two upper floors. The curved canopy and vertical sign were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-taishan-hunan",
+        "model": "ad50ceecb9993d257135d97b5c4c3d306651b429e1214fc480e13d663390b0f1",
+        "note": "The 2022 view confirms the opening between the displays. The model follows the darker canopy shown in the 2024 photo."
+      },
+      "view": "Street view from Jackson at the former Hunan Home’s Restaurant canopy"
+    },
+    {
+      "id": "0034477",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "4faa1273fa5125dadd84e3edfb6f2ff1ad3eb8329d86228d5e52b62cac932981",
+      "date": "2022-06-08",
+      "photo": "045d4f8fd0aea744350534bc171b4cca9769217485c8ce9082660d77356862e6",
+      "model": "da7c2fc889d12decc41e74176f1807eb5d69a44ee4309fd4b40b573fe33025c4",
+      "yaw": -1.653281,
+      "note": "The game had a dark retail awning, wide dark upper lights and a single undivided shop.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-medical",
+        "model": "2b3844945032b1202ac98fdd133002cf42643e23a438e93addf9627570953641",
+        "note": "Added a pale gray round canopy with red trim, paired center doors and two narrower flank openings at 614 Jackson.",
+        "registration": {
+          "source": "4faa1273fa5125dadd84e3edfb6f2ff1ad3eb8329d86228d5e52b62cac932981",
+          "x": 389.62,
+          "z": -401.61,
+          "yaw": -1.653281,
+          "recordedX": 387.47,
+          "recordedZ": -401.65
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2b3844945032b1202ac98fdd133002cf42643e23a438e93addf9627570953641",
+          "use": "Retail in the city land use record DAGid_76271_20261208. North East Medical Services occupies the commercial ground floor. A close view confirms the 614 number. The camera moved 2.15 m east. An edge outside this building checks within 0.12 m.",
+          "roof": "The 2023 USGS returns show a deck near 19.77 m above the medical storefront.",
+          "windows": "The white wall has two paired upper windows, gold lintels and a small red central ornament above a gray canopy with red trim.",
+          "doors": "Dark glass doors occupy the middle under the canopy, with a light grille on the left and separate narrow glazed opening at right. The exact setbacks are approximate.",
+          "access": "Reached the grille and both glazed entrances and backed away. Walked at least 94.4 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0036490",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "10bf0f6324495efb5ffca033f455fcf57b8e38878d7a7e584c3bc416f3e4f565",
+      "date": "2024-10-18",
+      "photo": "3b3a90bf116faef744eaa0b673b7257d29b151b093eeacc75c13b1ca3ee78554",
+      "model": "1414700a439ce958ec686f93747a41436f39967db23f22ad8e98c1fc3875af63",
+      "yaw": -1.61165,
+      "note": "The frontage folded around an isolated door. A fragment of an old restaurant picture covered only the right part of the upper wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-peking",
+        "model": "0c584898856f5c860e3ee2b2cc0010ba2e195ef033b66e1043ba0a89423d1476",
+        "note": "Rebuilt the continuous restaurant frontage with a left grille, recessed opening, display, two light balconies and small red tile eaves.",
+        "registration": {
+          "source": "10bf0f6324495efb5ffca033f455fcf57b8e38878d7a7e584c3bc416f3e4f565",
+          "x": 396.53,
+          "z": -396.14,
+          "yaw": -1.61165,
+          "recordedX": 393.78,
+          "recordedZ": -397.08
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0c584898856f5c860e3ee2b2cc0010ba2e195ef033b66e1043ba0a89423d1476",
+          "use": "Retail in the city land use record DAGid_76270_20261208. The 2024 photo shows Z & Y Peking Duck at the former Z & Y Bistro storefront. The camera moved 2.75 m east. An edge outside this building checks within 0.14 m.",
+          "roof": "The 2023 USGS returns give a main plane near 22.71 m and a higher front edge reaching about 24 m.",
+          "windows": "Paired lights open onto two white balconies linked by an escape. A dark restaurant sign and turned-up tile eaves frame the upper wall.",
+          "doors": "The narrow 608 grille is left of the inset restaurant entrance. The display occupies the right bay. Two dated views confirm this arrangement. Depths remain estimates.",
+          "access": "Approached the 608 grille, restaurant and right display and reversed. Walked at least 94.4 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0008021",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "af8c2ece156ab977cc3af06bfcbef25797a7715c950575c4ac7eeb6e94338b21",
+      "date": "2024-10-18",
+      "photo": "85607c2939add5b6bd0ab41fc38047821613d9c701e2e5b74df960dacde4fa0a",
+      "model": "97b0ccbe5d59b3333dfb7a6a6612fe08c441c3f616d73b51bf5ebc779b662845",
+      "yaw": -1.436829,
+      "note": "The corner showed broad residential windows at street level and a projecting house over the Jackson doors. The Kearny shops were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-kearny-corner-lot10",
+        "model": "e1f6ef47ae23c18a119863d18bbde4016acb23df14a0a35b0131b152132df5ad",
+        "note": "Removed a spurious full-height ground projection. The charcoal wall has a narrow door and a broad grille adjoining the orange corner. The 23.34 m main roof rises over the rear. Walked three Jackson and seven Kearny approaches. The north end of the return remains partly hidden by a parklet. Keep the building open."
+      },
+      "view": "Street view from Jackson toward the Kearny corner"
+    },
+    {
+      "id": "0008021",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "c063987b457bc5174256a4d9ddbb8590a38cb16313d8a7f530fb7061d80187f9",
+      "date": "2023-10-03",
+      "photo": "17174a88ed5c1e01f1125825ca10efd06b77ba05ec3f5ecb5ad32ec34547555c",
+      "model": "91e8c95821c4010baf6cb735c8a57dfb0f92c412397be180b20423387cb950ba",
+      "yaw": 2.891067,
+      "note": "The corner showed broad residential windows at street level and a projecting house over the Jackson doors. The Kearny shops were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-kearny-corner-quick",
+        "model": "aebaa06cef70333cc3d6f198913f5da0641f4fb3aaa108b827575b273fd5adbc",
+        "note": "The Quickly entrance sits at the right end of its glass display. The next opening has a separate green awning."
+      },
+      "view": "Street view from Kearny at the orange corner"
+    },
+    {
+      "id": "0008021",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "30a64a2d460420f5dfaf914041921b75c85aae2b335c22df70fee61cdbee6c71",
+      "date": "2023-10-03",
+      "photo": "893f27061cbb8f15730dbfa9953d7135733fa98e1171ec2d82ab4f246b6c39a8",
+      "model": "70d9e41888825923a319203559ba081f7fd569b0f6f548e19363bc82b58b063f",
+      "yaw": 3.003608,
+      "note": "The corner showed broad residential windows at street level and a projecting house over the Jackson doors. The Kearny shops were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-kearny-corner-liquors",
+        "model": "6316b2626ec853eda66617ca01bf09888b4a37a668b61f8fbd385dcacd45c03f",
+        "note": "Restored the green awning, separate shopfronts and the recessed Wayne’s Liquors door behind the sign."
+      },
+      "view": "Street view from Kearny at the liquor store"
+    },
+    {
+      "id": "0008021",
+      "segment": "7369000",
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "18a2fcfc4d7091aecd0f0d05d6dab26094c0d32c5abc9e7744374d089d5fee30",
+      "date": "2023-10-03",
+      "photo": "fb80f2f40d2da7edc149171b2e6ea58e18ec27c11dc2bfeea71a4c1668cb54d2",
+      "model": "dccba0eea19aee1a910177aca3ea047a622431ad551ad6b95f33bd6f04716180",
+      "yaw": 3.064947,
+      "note": "The corner showed broad residential windows at street level and a projecting house over the Jackson doors. The Kearny shops were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-kearny-corner-noodles",
+        "model": "78544f890ea7bb0971b87802e0919800999468ac7bf5dde439266c490b8faa8b",
+        "note": "Added the dark Chong Qing Xiao Mian sign, opening between the glass panels and a separate doorway below the adjacent red band."
+      },
+      "view": "Street view from Kearny at the noodle restaurant"
     }
   ]
 }
