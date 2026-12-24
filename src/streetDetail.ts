@@ -104,6 +104,41 @@ measured.set('Himmelmann,9,-243.44,-611.29,-243.54,-500.81', [
   'Himmelmann', 2.29, [[-244.26, -611.29], [-244.36, -500.81]],
 ])
 
+// DataSF places the north and south gutters of Washington at
+// z=-307.18 and -293.16. Keep the routing nodes shared with Sansome,
+// Hotaling and Montgomery. Fit the long straight portions between them.
+measured.set('Washington,11,715.83,-299.21,621,-300.6', [
+  'Washington', 14.02, [[715.83, -299.21], [704.9, -300.19], [629, -300.17], [621, -300.6]],
+])
+measured.set('Washington,11,621,-300.6,569.88,-301.35', [
+  'Washington', 14.02, [[621, -300.6], [614, -300.17], [577, -300.16], [569.88, -301.35]],
+])
+
+// Burgoyne has a 5.34 m opening at Pacific. The through surface
+// between the garage aprons is much narrower. Keep the single access
+// strip within the east building line, with no simulated two-way cars.
+measured.set('Burgoyne,9,-618.53,-451.4,-618.66,-501.04', [
+  'Burgoyne', 3.36, [[-618.88, -451.4], [-618.9, -489], [-618.66, -501.04]],
+])
+
+// Morrell is one narrow lane, offset west from its routing node.
+// Its 2.59 m gutter span sits between the opposing wall returns.
+measured.set('Morrell,9,-806.82,-501.16,-805.94,-582.64', [
+  'Morrell', 2.59, [[-808.47, -501.16], [-808.23, -529], [-808.01, -564], [-807.83, -582.64]],
+])
+
+// Both Jackson Square lanes were 9 m wide, painting a centerline and
+// asphalt through the storefronts. On Hotaling the gutter returns span
+// 6.40 m but the two shop walls pinch the shared paving to about 6.06 m.
+measured.set('Hotaling,9,621,-300.6,621.28,-400.86', [
+  'Hotaling', 6.06, [[621, -300.6], [621.28, -400.86]], 1,
+])
+// Balance has a single 3.20 m strip between raised walks. Keep its
+// opening on the surveyed line, easing west to clear the Bentley wall.
+measured.set('Balance,9,667.22,-400.77,666.44,-429.21', [
+  'Balance', 3.2, [[666.6, -400.77], [666.44, -407], [665.75, -413], [665.58, -429.21]],
+])
+
 // The traffic bake needs the same exceptions for surveyed narrow streets,
 // including individual curb corrections such as Malvina Place.
 export function narrowStreetPaths() {
@@ -567,6 +602,8 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
     if (
       (Math.abs(centerX + 440.12) < 14 && Math.abs(centerZ - 0.29) < 14) || // California and Jones
       (Math.abs(centerX + 8659.19) < 14 && Math.abs(centerZ - 4652.45) < 14) || // 40th and Vicente
+      (Math.abs(centerX + 880.25) < 1 && Math.abs(centerZ + 508.34) < 1) || // north Larkin at Pacific
+      (Math.abs(centerX + 733.51) < 12 && Math.abs(centerZ + 501.11) < 12) || // Hyde and Pacific
       (Math.abs(centerX + 147.5) < 14 && Math.abs(centerZ + 501.9) < 14) // Pacific and Mason
     ) g.fillStyle = '#eabb56'
     g.translate(x, z)

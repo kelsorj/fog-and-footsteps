@@ -140,6 +140,8 @@ import {
   type Street,
 } from './streetDetail'
 import { stairGardens } from './stairGardens'
+import { hydePlan } from './hydePlan'
+import { hotalingPaving } from './hotaling'
 import { stocktonPlan } from './stocktonPlan'
 import { stocktonGrade } from './stocktonGrade'
 import { gradeTelegraphHill, stairways } from './stairways'
@@ -700,6 +702,7 @@ function groundTexture(
   g.lineCap = 'round'
   paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
+  if (x === 500 && z === -500) hotalingPaving(g)
   if (x === -3250 && z === -1000) paintLower(g)
   if (x === -250 && z === -500) {
     // The concrete alley meets the steps. The normal two gutter strokes
@@ -2195,6 +2198,10 @@ export class CityWorld {
               if (key === '-35_8') {
                 const village = villagePlan(lot)
                 if (village) return [village]
+              }
+              if (key === '-3_-2') {
+                const plan = hydePlan(lot)
+                if (plan) return [plan]
               }
               if (key === '0_-2') {
                 const plan = stocktonPlan(lot)

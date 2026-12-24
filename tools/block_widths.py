@@ -137,6 +137,14 @@ def fits(curbs, roads, previous, buildings):
                 # this buildings index after realigning Powell at Clay.
                 if name == "Powell" and path[0] == (-0.33, -104.34) and path[-1] == (-0.6, -203.38):
                     span = min(span, 14.49)
+                # 2023 ground returns continue behind the projecting
+                # east bays. hydePlan clears that walk at street level.
+                if name == "Hyde" and width == 11:
+                    span = {
+                        ((-733.51, -501.11), (-733.54, -529.5)): 11.94,
+                        ((-733.39, -400.4), (-733.51, -501.11)): 13.79,
+                        ((-733.46, -301.14), (-733.39, -400.4)): 13.79,
+                    }.get(tuple(map(tuple, path)), span)
                 # Along Stockton the source silhouettes include suspended
                 # awnings. stocktonPlan and nobRow8 restore the shop walls.
                 if name == "Stockton" and width == 11:

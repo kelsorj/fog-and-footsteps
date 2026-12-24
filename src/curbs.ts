@@ -17,6 +17,7 @@ const narrowWalks = new Set(lanes.map(([name, , , span]) => name + ':' + span))
 export function sidewalkStreet(name: string, w: number) {
   // These lanes have two surveyed curbs despite the narrow pavement.
   if (name === 'Codman Pl' || name === 'Pratt' || name === 'Auburn' || name === 'Salmon' || name === 'Himmelmann') return true
+  if (name === 'Balance' || name === 'Burgoyne' || name === 'Morrell') return true
   if (w < 4) return narrowWalks.has(name + ':' + w)
   return w >= 4 && !/^(Hwy |I-\d+ |Christmas Tree Point Rd$|Twin Peaks Blvd$)| (Ramp|On|Off)$/.test(name)
 }
@@ -179,6 +180,9 @@ export function curbMesh(
       dz = (v - b) * scale
     stroke(crossings, a - x - dx, b - z - dz, u - x + dx, v - z + dz, 0, 4)
   }
+  // The unstriped crossing of Balance has two yellow tactile pads and
+  // lowered lips (Mapillary 658387912541077). No zebra on Jackson.
+  if (x === 500 && z === -500) stroke(crossings, 163.6, 92.5, 169.3, 92.5, 0, 4)
   for (const [, w, p] of details?.paths ?? [])
     for (let i = 1; i < p.length; i++) cut(p[i - 1], p[i], w / 2 + 0.35)
   clear(cut)
