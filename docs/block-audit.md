@@ -100,6 +100,11 @@ For each linked node, record the result of the visual corner and crossing review
 | Bradford below the iron gate | 1,291 | 1 | Compared four more east fronts, walked 31.36 m each way, reached and reversed from four garages and four entries. One passed. |
 | Betty Ann Ong Chinese Recreation Center | 1,292 | 1 | Walked Mason, Washington and Truett, checked both court stairs and approached the three doors and two gates. All 76 probes passed. |
 | West Bradford toward Cortland | 1,295 | 3 | Walked the sidewalk 31.32 m each way and reached the eight entrances and garages. Three new passes. |
+| 19th and Church | 1,295 | 0 | Restored the pedestrian bridge over the J Church tracks, the park-side sidewalk and the three crossings. Checked 41 routes and barrier contacts. |
+
+## 19th and Church
+
+The [bridge audit](dolores-bridge.md) includes three matched views, the survey fit and the curb results for Church between 18th and 20th. Both park blocks remain open.
 
 ## West Bradford toward Cortland
 

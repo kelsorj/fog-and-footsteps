@@ -17,11 +17,11 @@ The change reserves space around the treads when the game builds a nearby tile. 
 | Dixie Alley at Market | [marker_geo1 · 2026-10-06](https://www.mapillary.com/app/?pKey=2942962889392662) | [Before](../public/audit/changes/stepsdixie-before.png) · [After](../public/audit/changes/stepsdixie-after.png) | Check the grade, separate sidewalk and tree cover. |
 | Liberty at Noe | [fryanpan · 2026-11-10](https://www.mapillary.com/app/?pKey=1693551662298994) | [Before](../public/audit/changes/noestairs-before.png) · [After](../public/audit/changes/noestairs-after.png) | Check the upper stair alignment and planting. |
 | 20th at Sanchez | [fryanpan · 2026-11-10](https://www.mapillary.com/app/?pKey=3205615836304801) | [Before](../public/audit/changes/sanchezstairs-before.png) · [After](../public/audit/changes/sanchezstairs-after.png) | Verify the landing and surrounding vegetation. |
-| 19th at Church | [marker_geo1 · 2026-10-08](https://www.mapillary.com/app/?pKey=1362202475783477) | [Before](../public/audit/changes/steps19th-before.png) · [After](../public/audit/changes/steps19th-after.png) | The game still lacks the pedestrian bridge visible in the photo. Review its elevation above the tracks. |
+| 19th at Church | [marker_geo1 · 2026-10-08](https://www.mapillary.com/app/?pKey=1362202475783477) | [Before](../public/audit/changes/steps19th-before.png) · [After](../public/audit/changes/steps19th-after.png) | The [subsequent bridge review](dolores-bridge.md) restored the arch and deck. The disused platform steps still need evidence. |
 
 ## Segments requiring individual review
 
-Eleven short segments now fall entirely within the area reserved for the street or sidewalk. The game leaves those paths at terrain level. Check for duplicate geometry, a flight continuing beyond the road, or a separate elevated structure before making further changes.
+In the initial clearance run, eleven short segments fell entirely within the area reserved for the street or sidewalk. The bridge at 19th below has since been modeled separately. Check for duplicate geometry, a flight continuing beyond the road, or a separate elevated structure before making further changes.
 
 | Street | Start in the game | Prior treads | Prior posts |
 |---|---|---:|---:|

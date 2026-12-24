@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750206011007',
+    image: 'dolores-south',
+    title: 'Concrete arch',
+    note: 'The colored sides and concrete bridge now span the rail cut. The underside is estimated.',
+    walk: './#walk--2224_3286',
+    shot: '4740081269609581',
+  },
+  {
+    code: '060750206011001',
+    image: 'dolores-church',
+    title: '19th promenade',
+    note: 'The park approach now crosses above both tracks with concrete piers, globe lamps and steps.',
+    walk: './#walk--2224_3280',
+    shot: '1362202475783477',
+  },
+  {
+    code: '060750206011001',
+    image: 'dolores-north',
+    title: 'Mesh screen',
+    note: 'The crown rises above the deck. The tracks remain accessible below.',
+    walk: './#walk--2224_3275',
+    shot: '1354674633244955',
+  },
+  {
     code: '060750251003009',
     image: 'bradbalcony',
     title: 'Iron balcony',

@@ -33,6 +33,26 @@ for (const [name, width, path, span] of blockWidths as [string, number, Point[],
   measured.set([name, width, ...path].join(), [name, span, path])
 }
 
+// Between 18th and 20th the city line on the park side includes the
+// embankment. The 2023 surface drops away east of the lamps on Church.
+// Share the shifted junctions with the side streets and the traffic bake.
+export const churchOriginals = new Map<string, Point[]>()
+const hancock: Point = [-2216.82, 3192.15]
+const bridge: Point = [-2224.17, 3280.79]
+const cumberland: Point = [-2231.54, 3369.62]
+function parkEdge(name: string, a: Point, b: Point, path: Point[]) {
+  const key = [name, 9, a, b].join()
+  measured.set(key, [name, name === 'Church' ? 8.2 : 10.36, path])
+  churchOriginals.set(path.join(), [a, b])
+}
+parkEdge('Church', [-2204.88, 3103.98], [-2212.23, 3192.53], [[-2204.88, 3103.98], [-2211.96, 3133.49], hancock])
+parkEdge('Church', [-2212.23, 3192.53], [-2219.58, 3281.17], [hancock, bridge])
+parkEdge('Church', [-2219.58, 3281.17], [-2226.95, 3370], [bridge, cumberland])
+parkEdge('Church', [-2226.95, 3370], [-2234.33, 3458.9], [cumberland, [-2236.44, 3428.62], [-2234.33, 3458.9]])
+parkEdge('Hancock', [-2212.23, 3192.53], [-2407.57, 3176.42], [hancock, [-2407.57, 3176.42]])
+parkEdge('19Th', [-2219.58, 3281.17], [-2414.86, 3265.12], [bridge, [-2414.86, 3265.12]])
+parkEdge('Cumberland', [-2226.95, 3370], [-2404.74, 3355.42], [cumberland, [-2404.74, 3355.42]])
+
 // Mason has the same curb span on both sides of Malvina. DataSF curbs
 // 97 and 98 bound the narrower alley, which the generic fit skipped.
 measured.set('Mason,9,-147.17,-150.18,-147.24,-174.1', ['Mason', 11.74, [[-147.17, -150.18], [-147.24, -174.1]]])
@@ -91,6 +111,18 @@ const paintInsets = new Map(
   (crosswalkInsets as [Mark, [number, number]][]).map(([mark, trims]) => [mark.join(), trims]),
 )
 const crossingFits = new Map((junctionCrossings as CrossingFit[]).map((fit) => [fit[0].join(), fit]))
+
+// The prior road clipped both zebras to the eastern lane. Keep their
+// position along Church and inset the paint 32 cm from each new curb.
+// 29246760531674619 shows six bars each way and seven across 19th.
+const acrossNineteenth: Mark = [-2231.54, 3275.31, -2232.36, 3285, 0]
+const churchNorth: Mark = [-2227.2, 3271.57, -2219.66, 3272.19, 0]
+const churchSouth: Mark = [-2228.55, 3287.84, -2221.01, 3288.47, 0]
+for (const fit of [
+  [[-2231.6, 3276, -2232.3, 3284.3, 0], acrossNineteenth, null],
+  [[-2223, 3271.9, -2220, 3272.2, 0], churchNorth, null],
+  [[-2224.4, 3288.2, -2221.6, 3288.4, 0], churchSouth, null],
+] as CrossingFit[]) crossingFits.set(fit[0].join(), fit)
 
 // Distance along an approach to the outer edge of its crossing. Do not
 // mistake a cross street's parallel markings for a stop line.
@@ -468,7 +500,13 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
     g.rotate(Math.atan2(v - z, u - x))
     const wear = Math.abs(Math.round(x * 37 + z * 17))
     g.globalAlpha = 0.82 + (wear % 13) * 0.011
-    if (parallel) {
+    const acrossChurch = (x === churchNorth[0] && z === churchNorth[1]) || (x === churchSouth[0] && z === churchSouth[1])
+    const across19th = x === acrossNineteenth[0] && z === acrossNineteenth[1]
+    if (acrossChurch || across19th) {
+      const bars = acrossChurch ? 6 : 7
+      for (let i = 0; i < bars; i++) g.fillRect(i * (length - 0.58) / (bars - 1), -1.49, 0.58, 2.98)
+      if (across19th) for (const y of [-1.49, 1.37]) g.fillRect(0, y, length, 0.12)
+    } else if (parallel) {
       for (const y of [-1.5, 1.3]) g.fillRect(0.14, y, length - 0.28, 0.2)
     } else {
       const count = Math.max(2, Math.round(length / 1.05))

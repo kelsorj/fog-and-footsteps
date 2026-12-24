@@ -13,6 +13,14 @@ CUSTOM = {
     ("Balboa", (-7950.48, 565.45)),  # Theatre planter strip
     ("Cabrillo", (-7971.4, 771.85)),  # cabrilloDrives
     ("Cabrillo", (-7689.28, 800.48)),
+    # The park-side curb polyline includes the J Church embankment.
+    # streetDetail.ts moves all three junctions with their side streets.
+    ("Church", (-2212.23, 3192.53)),
+    ("Church", (-2219.58, 3281.17)),
+    ("Church", (-2226.95, 3370)),
+    ("Hancock", (-2212.23, 3192.53)),
+    ("19Th", (-2219.58, 3281.17)),
+    ("Cumberland", (-2226.95, 3370)),
     ("Escolta", (-7767.26, 4874.38)),  # eastSite picket planting
 }
 

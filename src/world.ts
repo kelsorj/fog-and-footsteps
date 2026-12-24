@@ -122,6 +122,7 @@ import { gradeTelegraphHill, stairways } from './stairways'
 import { buildSummit, gradeSummit, masts, radioLots } from './twinPeaks'
 import { courtCrossing } from './legion'
 import { buildWest, hospital, gradeCoast } from './landsEnd'
+import { doloresBridge, doloresDeck, gradeDolores } from './doloresBridge'
 import { gradeKezar, stadiumLots, atKezar, terraceHeight } from './kezarSite'
 import { buildKezar } from './kezar'
 import { marketFront } from './marketBuildings'
@@ -1801,6 +1802,7 @@ export class CityWorld {
     gradeShipyard(this.terrain, spaces.yard.shore)
     gradePalace(this.terrain)
     gradeHallidie(this.terrain)
+    gradeDolores(this.terrain)
     gradeKezar(this.terrain)
     buildKezar(scene, this.terrain, finish, player)
     alignPresidioBuses(net.tables.muni, streetData, (x, z) => this.terrain.at(x, z))
@@ -1870,6 +1872,7 @@ export class CityWorld {
       cathedralFloor(x, z) ??
       plazaHeight(x, z) ??
       terraceHeight(x, z) ??
+      doloresDeck(x, z, height, this.terrain) ??
       this.deckAt(x, z) ??
       this.land.bridgeHeight(x, z) ??
       (onDock(x, z) ? 6.24 : this.terrain.at(x, z))
@@ -2435,6 +2438,7 @@ export class CityWorld {
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
+    if (key === '-9_13') block.colliders.push(...doloresBridge(b, near ? this.player : undefined, block.owned))
     if (key === '-19_6') block.colliders.push(...goldmanCourts(b, near, this.player))
     if (near) {
       this.land.details(b, x, z, (u, y, v, width) =>
@@ -2680,7 +2684,7 @@ export class CityWorld {
     )
   }
   roofAt(x: number, z: number) {
-    let top = this.highway.road(x, z)?.h ?? promenade(x, z) ?? hydeDeck(x, z) ?? this.deckAt(x, z) ?? this.terrain.at(x, z)
+    let top = this.highway.road(x, z)?.h ?? promenade(x, z) ?? hydeDeck(x, z) ?? doloresDeck(x, z, undefined, this.terrain) ?? this.deckAt(x, z) ?? this.terrain.at(x, z)
     if (x > -3801 && x < -3797.3 && z >= 20 && z <= 46.6) top = 89.09
     for (const [a, b] of masts) if (Math.hypot(x - a, z - b) < 5) top = 319
     if (Math.hypot(x - sutroX, z - sutroZ) < 24) top = 552.1
