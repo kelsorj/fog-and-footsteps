@@ -448,6 +448,14 @@ export class StreetDetail {
         }
       }
     }
+    // The gate on Duncombe Alley sits behind an uninterrupted Jackson curb.
+    // Leave the source network intact, omitting only its false asphalt mouth.
+    if (key === '0_-2') {
+      const i = roads.findIndex(([name, width, path]) => name === 'Duncombe' && width === 6 &&
+        path.length === 2 && path[0][0] === 207.22 && path[0][1] === -401.56 &&
+        path[1][0] === 206.89 && path[1][1] === -450.34)
+      if (i >= 0) roads.splice(i, 1)
+    }
     return { roads, details: this.cells.get(key) }
   }
 }

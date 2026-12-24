@@ -6,6 +6,7 @@ import { type Batch, type Building, type Point, Wall } from './geometry'
 import { ivory, panel, point, shell, type Part } from './houseDetails'
 import { bars, escapeFlight, light } from './clayEast'
 import { artwork } from './waterfrontGeometry'
+import { duncombe } from './duncombe'
 import { recordProfile } from './surveyLevels'
 
 const iron = 0x393635,
@@ -266,7 +267,7 @@ const lines = [
   'HERBS & GINSENG',
   '時新果汁',
   'ALL YOU CAN EAT',
-  'DELICIOUS DIM SUM',
+  'DELICIOUS',
   'MARK’S BEAUTY SALON',
   '雙喜髮廊',
   'Tung Shing Trading Co.',
@@ -280,7 +281,7 @@ const lines = [
   '得利點心',
   'Dick Lee Pastry',
   '1108 Stockton St.',
-  '754',
+  '756',
   'JUICY FRUIT',
   '福',
   '寶',
@@ -517,6 +518,7 @@ function juice(s: Front) {
   landing(w, 5.02, 4.14, ivory, [32.99, 36.39])
 }
 function marquee(s: Front) {
+  duncombe(s.w.b, s.parts, s.near)
   const { w, near } = s,
     red = 0xbb3e42,
     green = 0x168058
@@ -544,8 +546,8 @@ function marquee(s: Front) {
   }
   for (const x of [0.08, 8.73]) w.ledge(green, x, 30.41, 0.129, 1.69, 1.04, 0.52)
   if (!near) return
-  w.face('flat', gold, 7.88, 28.37, 0.77, 0.39, 0.04)
-  text(s, 25, 8.27, 28.41, 0.59, 0.27, 0.059, iron)
+  w.face('flat', gold, 7.88, 28.89, 0.77, 0.39, 0.04)
+  text(s, 25, 8.27, 28.93, 0.59, 0.27, 0.059, iron)
   opening(service, 29.71, red)
   opening(door, 29.69)
   glass(w, 1.71, 4.33, 29.61, bronze, 3)
@@ -576,7 +578,8 @@ function salon(s: Front) {
   opening(shop, 28.43)
   glass(w, 5.75, 7.68, 28.52, bronze, 1)
   doors(right, 28.47, bronze)
-  text(s, 11, 2.22, 28.83, 3.36, 0.32, 1.74)
+  text(s, 11, 1.4, 28.83, 1.77, 0.32, 1.74)
+  text(s, 31, 3.14, 28.83, 1.53, 0.32, 1.74)
   text(s, 12, 6.24, 28.56, 3.92, 0.47, 1.617)
   text(s, 13, 6.24, 29.03, 3.4, 0.83, 1.617)
   boards(w, 30.09, s.top, 0xc5b696)

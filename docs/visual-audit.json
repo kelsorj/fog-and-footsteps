@@ -411910,7 +411910,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-powder-blue",
-        "model": "a5594e9652e366e1f8e2a210198b06e315a2441051db174e39a924c7bf2d6a2f",
+        "model": "8f3eefbb58f329dd2436275ffdd201073e77306f052b26cb597696387c69b2f7",
         "note": "Added paired upper bays, white corner trim and distinct ground-level openings on the blue wall.",
         "registration": {
           "source": "24c1bef3f142655997d09315d7ca4812c30b189fe5b479a588688b53b45943d2",
@@ -411922,7 +411922,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "a5594e9652e366e1f8e2a210198b06e315a2441051db174e39a924c7bf2d6a2f",
+          "render": "8f3eefbb58f329dd2436275ffdd201073e77306f052b26cb597696387c69b2f7",
           "use": "Residential in the city land use record DAGid_76413_20261208. Residential building with two different street openings.",
           "roof": "The 2023 USGS returns place the main roof near 82.82 m. The upper bays project over the flat row below.",
           "windows": "The blue wall has white corner blocks and surrounds. Wide groups of three sashes run below paired projecting rooms.",
@@ -416131,7 +416131,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-next2-d2",
-        "model": "19bb9ff0d44832adb019da499f6d68e0a7bddd1be2459aba7b4bf33caaa60ea2",
+        "model": "74cdad39bdb13c0898d81e90e8c3b72124f7810ebd3f05d507324daace0dac64",
         "note": "The upper corner projects above a pair of windows. The green grille and pale trim mark the uphill entrance. The parked car masks part of the garage from here.",
         "registration": {
           "source": "a1f48e45f6cee022391883d26b831aff724d67205f03e4358b70a57e6304fd50",
@@ -416143,7 +416143,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "19bb9ff0d44832adb019da499f6d68e0a7bddd1be2459aba7b4bf33caaa60ea2",
+          "render": "74cdad39bdb13c0898d81e90e8c3b72124f7810ebd3f05d507324daace0dac64",
           "use": "City parcel DAGid_76465_20261208 is residential. The pale house with the green gate stands on the west side of Phoenix Terrace.",
           "roof": "One upper room projects above the garage side. The 2023 USGS front median of the flat roof is 85.64 m.",
           "doors": "A high green grille with a pale frame closes the entrance uphill of the white garage.",
@@ -416835,7 +416835,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-produce-canopy-lot1",
-        "model": "779ff0185cc98cd5af47759af619193acfdd94d68f322c2b6fb9d710ce4387d3",
+        "model": "5f3022b729a14d76ef8af416eb6f49623d8c6f42d8fbde23ed3aeb2a53630ca7",
         "note": "Restored the market opening, green fascia, produce counters and two tiers of three arched windows below a 43.75 m roof. Returned from three counter approaches. The north approach drops 1.22 m over 4.85 m in the game. Check the grade and concealed doors behind the truck before counting."
       },
       "view": "Street view from Stockton looking southeast toward the green market"
@@ -416871,7 +416871,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-photo-focus",
-        "model": "7050dad5c0c2f7e44b68bd45a2b44c68b24dd803ee0d4bc53267f6bb6a2fdc9c",
+        "model": "387b1124dbd8d456082272e5fc97c89f921d8e3e77cfdcb9e8cdef9738188a18",
         "note": "Rebuilt the light tan corner with the red Photo Focus fascia, blue band, recessed entry, display windows and the long Jackson return.",
         "registration": {
           "source": "5058c50bf145f4c1887ce6057b384d1f6fcc358bf0e6bceaa933b3972ac1cb09",
@@ -416883,7 +416883,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "7050dad5c0c2f7e44b68bd45a2b44c68b24dd803ee0d4bc53267f6bb6a2fdc9c",
+          "render": "387b1124dbd8d456082272e5fc97c89f921d8e3e77cfdcb9e8cdef9738188a18",
           "use": "Retail in the city land use record DAGid_76303_20261208. Photo Focus and EWS Enterprises occupy the Stockton shop. Jackson has separate jewelry, clothing and herbal storefronts.",
           "roof": "The 2023 USGS returns put the principal roof at 43.52 m. The cornice follows the corner and the rear notch remains.",
           "windows": "Three narrow windows per upper level on Stockton have dark red segmental headers. The upper tiers continue round the corner above a painted wall and separate awnings.",
@@ -416942,7 +416942,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "jackson-juice-stand",
-        "model": "63310b25126c9313b8530a4aea61ff4b04fd8800726ede743bd68ec12b95f729",
+        "model": "741040556410c5e797a00bf877a090d40fde86961c53a8e97532a3136d21f155",
         "note": "Added the green canopy, central recess, produce stall, mint counter and bright juice sign below an ochre wall.",
         "registration": {
           "source": "bb581c6bfa70ae8b01343cb0243b3ee811ac8b23c866a0b03c2f1dcc27f043e6",
@@ -416954,7 +416954,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "63310b25126c9313b8530a4aea61ff4b04fd8800726ede743bd68ec12b95f729",
+          "render": "741040556410c5e797a00bf877a090d40fde86961c53a8e97532a3136d21f155",
           "use": "Retail in the city land use record DAGid_76302_20261208. Produce and freshly prepared drinks occupy the ground floor. A second date shows the juice shutter closed.",
           "roof": "The 2023 USGS returns put the principal plane at 40.08 m. The rear wing extends west behind Pontiac.",
           "windows": "Four narrow sash windows per row face Jackson. The wall has horizontal boards and a pale central escape.",
@@ -416977,7 +416977,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "jackson-juice-stand-juice",
-        "model": "16f3e06a3f850bb5a1e8ebf443c6766c3abefbf8dae97c39a87ef1263c43b240",
+        "model": "f80e7ef7cd07540d237d92b8329ccf6e68641feefe77891c8133556e36560cca",
         "note": "The second angle shows the entrance, a small movable table and the mint counter under the raised shutter. The vehicle still obscures part of the produce side."
       },
       "view": "Street view from Jackson looking west toward the juice stall"
@@ -416994,8 +416994,8 @@
       "note": "The sign was a full height angular wall. Three generic residential doors stood directly on the sidewalk.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "jackson-754-marquee",
-        "model": "61f05e256843f32225fb4ee493c5c97c0a5d9f03af1bd3d800173cde7c0ab13a",
+        "revision": "jackson-756-marquee",
+        "model": "1110692e3b30cb934f7c175bc77fd10f114cc57927d69228f103419af1ef2957",
         "note": "Set the shop back to the observed wall. Added a rounded green marquee with pink trim, red ground floor and inset central entrance.",
         "registration": {
           "source": "08c2d01bbd8b7cc512414dcfdd4b50e9eec8d149adddd2a76488bbd4cb19e461",
@@ -417007,8 +417007,8 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "61f05e256843f32225fb4ee493c5c97c0a5d9f03af1bd3d800173cde7c0ab13a",
-          "use": "Retail in the city land use record DAGid_76301_20261208. The 754 plaque, Buddhist goods sign and display shelves identify this retail frontage beside Duncombe.",
+          "render": "1110692e3b30cb934f7c175bc77fd10f114cc57927d69228f103419af1ef2957",
+          "use": "Retail in the city land use record DAGid_76301_20261208. The 756 plaque, Buddhist goods sign and display shelves identify this retail frontage beside Duncombe.",
           "roof": "The 2023 USGS returns place the flat deck near 37.39 m. The broad projection is at canopy height only.",
           "windows": "Each upper row has two red trimmed groups with three lights against pale plaster.",
           "doors": "The small uphill door is separate from the wider central opening between the display cases. The dark threshold depth is approximate.",
@@ -417030,7 +417030,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "jackson-dim-sum-and-salon",
-        "model": "d2fe5786a6fa846c7c3d89430b101ad65481564f04596f140b5d9c3c3c22f55f",
+        "model": "c5fc5ac9b27e01250ee8d2a4dd26a14717ea64e3de5abde2b41667ad182df2f4",
         "note": "Restored separate rounded and flat pink canopies over the dim sum shop and salon. Added a pale upper wall and metal escape.",
         "registration": {
           "source": "3575e2204f189913234eaf18807c47e0c9aecf02bca67f49b65830c620e9c489",
@@ -417042,7 +417042,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "d2fe5786a6fa846c7c3d89430b101ad65481564f04596f140b5d9c3c3c22f55f",
+          "render": "c5fc5ac9b27e01250ee8d2a4dd26a14717ea64e3de5abde2b41667ad182df2f4",
           "use": "Residential in the city land use record DAGid_76300_20261208. Delicious Dim Sum and Mark’s Beauty Salon occupy the street level below the upper rooms. The camera moved 2.19 m east. An edge outside this building checks within 0.08 m.",
           "roof": "The 2023 USGS returns put the principal deck near 37.19 m. The two shop canopies stop below the windows.",
           "windows": "Four dark sash windows per row sit in a pale horizontal board finish, with an iron escape over the middle pair.",
@@ -417065,7 +417065,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "jackson-ochre-marquee",
-        "model": "680263c20f870c5fbe7ada33c7dc6813f72e644175e529c20801059ec7cd8b75",
+        "model": "a09c3eff530cd129fb96367a0053bb2e034ce3a928670d2960e0130f78acb2fd",
         "note": "Added the projecting ochre and mint marquee with its stepped center, narrow door, central pair and folding security grille.",
         "registration": {
           "source": "1aa53eca4465357d2db3f792d1d71bee62af44abd98bea2b931a4e03f075f700",
@@ -417077,7 +417077,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "680263c20f870c5fbe7ada33c7dc6813f72e644175e529c20801059ec7cd8b75",
+          "render": "a09c3eff530cd129fb96367a0053bb2e034ce3a928670d2960e0130f78acb2fd",
           "use": "Mixed retail in the city land use record DAGid_76299_20261208. A shop display sits behind the grille beside the double doors. The current operator and the use of the rooms above are uncertain. The camera moved 2.53 m east. An edge outside this building checks within 0.02 m.",
           "roof": "The 2023 USGS returns show a 35.52 m main deck and a raised front section near 38.16 m with a narrow high strip near 38.94 m.",
           "windows": "Two broad framed groups per level face Jackson. A wide metal balcony crosses the pale upper wall below a raised set of windows.",
@@ -418302,6 +418302,42 @@
           "roof": "The main roof follows the median of 175 USGS 2023 returns at 75.26 m. The front and rear samples each lie within 11 cm of the main roof. The sloped front reaches an estimated 75.90 m.",
           "access": "Reached the entry at (-789.71, 5326.97), garage at (-789.89, 5322.53). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster."
         }
+      }
+    },
+    {
+      "id": "0009600",
+      "segment": "5014000",
+      "baseline": "8a297f2b3a0e3a48653e0d822048391a24e9fe60",
+      "source": "08c2d01bbd8b7cc512414dcfdd4b50e9eec8d149adddd2a76488bbd4cb19e461",
+      "date": "2022-06-08",
+      "photo": "a706043893f7b1dbe1ccc60dc624ab40bc7ddc2ae1b7b18c837e2c251fb86d54",
+      "model": "cb0fbde3c8067a4ff18e326520d13780a7da214b872e120518937d46c7f5d268",
+      "yaw": -1.377,
+      "note": "Duncombe appeared to be a wide road between Delicious Dim Sum and the marquee. The projecting sign repeated its second line.",
+      "finding": "mismatch",
+      "view": "Street view from Jackson at the Duncombe gate at 1.28×",
+      "recheck": {
+        "revision": "duncombe-gate",
+        "model": "8dd47c7feb778fba61fdaa4a8463e48b7d1de8d045663394a8fc359abde7050b",
+        "note": "The barred gate has a spiked top, west panel, metal plate and narrow eastern pedestrian opening. Corrected the dim sum sign. The panel stops the player at z −409.85."
+      }
+    },
+    {
+      "id": "0011602",
+      "segment": "5014000",
+      "baseline": "8a297f2b3a0e3a48653e0d822048391a24e9fe60",
+      "source": "3575e2204f189913234eaf18807c47e0c9aecf02bca67f49b65830c620e9c489",
+      "date": "2022-06-09",
+      "photo": "426fe85fd9fec391e9115c05790341a3880e50aa05f0a44d67637875b554191d",
+      "model": "0ddebe971416e8274701877f56b0f387f05582b1450078e89be1426061b2720e",
+      "yaw": -2.22,
+      "note": "The Jackson curb turned into Duncombe and cut off the sidewalk below the curved marquee. The address was two numbers off.",
+      "finding": "mismatch",
+      "view": "Street view from Jackson at the Duncombe walk at 1.35×",
+      "recheck": {
+        "revision": "duncombe-walk",
+        "model": "d9de1a6368c3ec776605fbe074ea34bd776a24335a74bf9f14ca360446d266f3",
+        "note": "Restored continuous paving under the corrected 756 plaque and through to the next shop. On the east side of the gate the descending rail follows the passage. Walked 42 m each way with steering."
       }
     }
   ]

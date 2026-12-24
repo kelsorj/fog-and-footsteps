@@ -1170,7 +1170,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 21538000,CASSANDRA CT / WHITTIER ST,-4817.34,8481.79,discrepancy,82.5,106.6,92.2,71.1,unknown,0,0
 21539000,ELLINGTON AVE / WHIPPLE AVE,-4802.21,8326.88,within-tolerance,120.6,121.0,100.0,100.0,unknown,0,0
 21540000,MISSION ST / WHIPPLE AVE / WHIPPLE ST,-4768.84,8373.54,discrepancy,94.9,104.1,84.6,78.2,yes,0,0
-21541000,MISSION ST / MORSE ST / WHITTIER ST,-4836.73,8404.93,discrepancy,68.8,84.1,68.9,57.4,yes,0,0
+21541000,MISSION ST / MORSE ST / WHITTIER ST,-4836.73,8404.93,discrepancy,68.8,84.2,68.9,57.4,yes,0,0
 21542000,HURON AVE / WHIPPLE AVE,-4895.51,8192.24,within-tolerance,123.9,125.0,100.0,100.0,unknown,0,0
 21543000,RAE AVE / WHIPPLE AVE,-4849.3,8261.33,within-tolerance,125.3,123.1,95.4,96.6,unknown,0,0
 21544000,FARRAGUT AVE / RAE AVE,-4985.89,8354.56,within-tolerance,101.0,100.3,100.0,100.0,unknown,0,0
@@ -4006,7 +4006,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 25017000,WASHINGTON ST / WAVERLY PL,241.65,-302.51,within-tolerance,106.7,105.9,100.0,100.0,yes,0,0
 25018000,ROSS ALY / WASHINGTON ST,217.94,-302.5,discrepancy,81.9,77.7,86.3,87.7,yes,0,0
 25019000,CLAY ST / SPOFFORD ST,199.77,-203.61,discrepancy,83.3,104.8,83.9,66.4,unknown,0,0
-25021000,JACKSON ST / ROSS ALY,218.96,-401.55,discrepancy,85.4,90.7,79.1,73.1,yes,0,0
+25021000,JACKSON ST / ROSS ALY,218.96,-401.55,discrepancy,85.4,74.0,86.7,98.6,yes,0,0
 25022000,OLD CHINATOWN LN / SPOFFORD ST / WASHINGTON ST,198.46,-302.48,discrepancy,79.8,90.5,79.2,66.6,unknown,0,0
 25024000,JACKSON ST / SAINT LOUIS ALY,250.01,-401.53,discrepancy,112.1,82.0,71.4,98.8,yes,0,0
 25026000,STOCKTON ST / WASHINGTON ST,145.5,-302.45,discrepancy,106.9,115.0,73.3,71.2,yes,4,0
@@ -4015,7 +4015,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 25030000,GRANT AVE / JACKSON ST,288.46,-401.5,within-tolerance,124.2,128.1,98.4,97.5,yes,0,1
 25031000,GRANT AVE / JACK KEROUAC ALY,288.22,-563.79,within-tolerance,113.0,111.8,97.1,98.1,unknown,0,0
 25032000,GRANT AVE / PACIFIC AVE,288.51,-500.04,within-tolerance,125.2,127.3,100.0,100.0,yes,4,1
-25033000,JACKSON ST / JASON CT,228.96,-401.55,discrepancy,85.5,76.2,84.4,93.3,yes,0,0
+25033000,JACKSON ST / JASON CT,228.96,-401.55,discrepancy,85.5,74.0,86.7,98.6,yes,0,0
 25037000,PACIFIC AVE / PELTON PL,217.93,-500.27,discrepancy,84.5,71.9,86.8,100.0,unknown,0,0
 25040000,BEDFORD PL / JACKSON ST,105.52,-401.63,within-tolerance,87.2,82.1,90.5,96.9,yes,0,0
 25041000,JACKSON ST,102.08,-401.63,within-tolerance,87.2,82.0,90.5,96.9,yes,0,0
@@ -6684,7 +6684,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 30063000,BUSH ST / COTTAGE ROW,-2103.86,213.75,discrepancy,78.3,79.1,56.7,56.0,yes,0,0
 30064000,COTTAGE ROW / SUTTER ST,-2103.8,318.91,discrepancy,79.5,78.2,58.7,58.2,unknown,0,0
 30065000,GREEN ST / RENO PL,447.55,-814.93,discrepancy,84.2,86.5,16.6,13.7,unknown,0,0
-30066000,JACKSON ST / PONTIAC ST,186.4,-401.58,within-tolerance,81.7,84.8,96.3,92.8,yes,0,0
+30066000,JACKSON ST / PONTIAC ST,186.4,-401.58,within-tolerance,81.7,82.0,100.0,100.0,yes,0,0
 30067000,AUGUST ALY / UNION ST,-72.2,-921.14,discrepancy,80.5,73.0,66.9,73.9,unknown,0,0
 30068000,FISHER ALY,41.48,-548.13,insufficient-survey,0.0,55.1,,,unknown,0,0
 30069000,LAGUNA ST / OAK ST,-1758.09,1679.87,discrepancy,87.9,103.8,80.4,67.8,yes,4,0
@@ -6716,7 +6716,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 30718000,FILBERT ST / SANSOME ST,715.37,-1023.62,discrepancy,103.0,92.2,75.4,85.3,yes,1,0
 30719000,BATTERY ST / FILBERT ST,820.47,-1023.06,discrepancy,96.4,76.9,48.8,61.2,unknown,0,0
 30720000,BROADWAY / MORRELL PL,-805.94,-582.64,discrepancy,157.2,135.8,25.6,32.4,unknown,0,0
-30721000,DUNCOMBE ALY / JACKSON ST,207.22,-401.56,discrepancy,82.7,98.6,83.1,68.2,yes,0,0
+30721000,DUNCOMBE ALY / JACKSON ST,207.22,-401.56,within-tolerance,82.7,74.0,90.9,100.0,yes,0,0
 30722000,PACIFIC AVE / PHOENIX TER,-375.51,-500.89,within-tolerance,83.2,81.0,95.4,97.2,unknown,0,0
 30723000,BROADWAY / CYRUS PL,-618.18,-580.54,discrepancy,65.5,106.5,27.8,17.1,unknown,0,0
 30724000,CADELL PL / UNION ST,249.97,-920.17,discrepancy,106.3,93.5,60.0,67.7,unknown,0,0
@@ -7860,7 +7860,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 50172000,SALMON ST,-220.6,-581.88,discrepancy,35.5,81.7,85.9,35.9,unknown,0,0
 50174000,STARK ST,197.65,-570.45,within-tolerance,41.5,47.6,100.0,91.2,unknown,0,0
 50175000,PELTON PL,217.74,-537.16,insufficient-survey,0.0,0.0,,,unknown,0,0
-50176000,JASON CT,228.98,-450.99,insufficient-survey,0.0,11.8,,,unknown,0,0
+50176000,JASON CT,228.98,-450.99,insufficient-survey,0.0,0.0,,,unknown,0,0
 50177000,SAINT LOUIS ALY,250.15,-352.03,insufficient-game,41.9,0.0,,,unknown,0,0
 50178000,DORIC ALY,-106.33,-359.53,insufficient-survey,0.0,55.2,,,unknown,0,0
 50179000,TRENTON ST,72.31,-352.33,within-tolerance,42.1,46.7,100.0,92.6,unknown,0,0
@@ -7981,7 +7981,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 50306000,ICEHOUSE ALY,767.74,-871.15,insufficient-survey,0.0,0.0,,,unknown,0,0
 50307000,ICEHOUSE ALY,767.59,-867.12,insufficient-survey,0.0,0.0,,,unknown,0,0
 50308000,BANNAN PL,260.72,-840.45,insufficient-game,91.0,4.0,5.8,100.0,unknown,0,0
-50310000,PONTIAC ST,186.42,-436.6,insufficient-survey,0.0,23.4,,,unknown,0,0
+50310000,PONTIAC ST,186.42,-436.6,insufficient-survey,0.0,0.0,,,unknown,0,0
 50311000,GREEN ST,-351.74,-815.89,discrepancy,80.3,53.2,29.2,43.6,unknown,0,0
 50316000,HICKORY ST,-1648.82,1627.06,within-tolerance,83.1,83.5,100.0,100.0,unknown,0,0
 50320000,LILY ST,-1991.41,1732.49,discrepancy,56.5,50.7,80.7,90.4,unknown,0,0
@@ -8015,7 +8015,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 50353000,KEARNY ST,427.36,-1025.62,discrepancy,112.6,99.6,26.5,29.9,unknown,0,0
 50354000,FILBERT ST,677.6,-1023.63,discrepancy,82.0,50.9,53.9,82.5,unknown,0,0
 50355000,FILBERT ST,910.79,-1022.97,discrepancy,153.1,74.0,22.1,44.4,unknown,0,0
-50357000,DUNCOMBE ALY,206.89,-450.34,insufficient-survey,0.0,51.0,,,unknown,0,0
+50357000,DUNCOMBE ALY,206.89,-450.34,insufficient-survey,0.0,0.0,,,unknown,0,0
 50358000,PHOENIX TER,-375.48,-458.78,insufficient-survey,0.0,0.0,,,unknown,0,0
 50359000,CADELL PL,249.98,-972.27,insufficient-survey,0.0,50.9,,,unknown,0,0
 50362000,CHESTNUT ST,-908.68,-1336.57,discrepancy,81.1,54.8,28.3,41.4,unknown,0,0

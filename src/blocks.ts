@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750611021000',
+    image: 'duncombeleaf',
+    title: 'Duncombe gate',
+    note: 'A metal panel closes the west side of the alley. The pedestrian opening and descending rail are on the right.',
+    id: '0009600',
+    shot: '691009919047963',
+  },
+  {
+    code: '060750611021000',
+    image: 'duncombefoot',
+    title: 'Duncombe sidewalk',
+    note: 'A continuous sidewalk runs across the alley in front of 756 Jackson. Corrected the plaque and dim sum sign.',
+    id: '0011602',
+    shot: '830229861617771',
+  },
+  {
     code: '060750251002005',
     image: 'peraltamint',
     title: 'Mint balcony',
@@ -116,9 +132,9 @@ const changes = [
   },
   {
     code: '060750611021000',
-    image: 'jackson754',
-    title: '754 Jackson',
-    note: 'Curved green marquee over display windows and two entrances. The pavement at Duncombe remains under review.',
+    image: 'jackson756',
+    title: '756 Jackson',
+    note: 'Curved green marquee over display windows and two entrances. The pavement now continues across Duncombe.',
     id: '0011602',
     shot: '691009919047963',
   },
@@ -141,7 +157,7 @@ const changes = [
   {
     code: '060750251002004',
     image: 'peraltapowder',
-    title: 'Glazed garage',
+    title: 'Powder-blue garage',
     note: 'Two pairs of windows over a glazed garage and a sheltered entrance between planters.',
     id: '0149688',
     shot: '215168110028488',
@@ -197,7 +213,7 @@ const changes = [
   {
     code: '060750108003002',
     image: 'pacificarched',
-    title: 'Arched stair',
+    title: 'Pacific arched stair',
     note: 'Three upper windows project over the brick garage and arched entrance.',
     id: '0119404',
     shot: '6429336957092909',

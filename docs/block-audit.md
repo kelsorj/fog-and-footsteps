@@ -135,6 +135,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific west of Jones | 1,417 | 8 | Compared thirteen buildings on Pacific and walked and ran the row both ways. Eight passed. |
 | Pacific at Jones | 1,417 | 0 | Checked both walls from eight angles and reached ten openings. All 216 Pacific targets and 32 walking and running targets around the corner passed. No new building sign-off. |
 | East Peralta between Samoset and Esmeralda | 1,419 | 2 | Compared twelve buildings on east Peralta, checked 24 stops and returns and walked over 90 m each way. Two passed. |
+| Duncombe Alley at Jackson | 1,419 | 0 | Checked the Duncombe gate from both sides of Jackson, all thirteen adjacent shop approaches and the 42 m alley route with steering. |
+
+## Duncombe Alley at Jackson
+
+At [Jackson and Duncombe](http://127.0.0.1:5175/blocks.html#060750611021000) the north curb continues across the mouth, with a gate about 3.7 m behind it. Three straight lines cleared the right passage both ways. The full 42 m route needs steering on the return, where an unsteered walk clips the east wall. Thirteen shop approaches, six sidewalk walks and the 104 m Jackson walk passed. Corrected the plaque to 756 from two close views. Rechecked all fourteen prior views and added two angles without counting the same buildings again.
+
+Duncombe gate ([before](../public/audit/changes/duncombeleaf-before.png), [after](../public/audit/changes/duncombeleaf-after.png)) · Duncombe sidewalk ([before](../public/audit/changes/duncombefoot-before.png), [after](../public/audit/changes/duncombefoot-after.png))
 
 ## East Peralta between Samoset and Esmeralda
 
@@ -156,9 +163,9 @@ Golden City Building Supply ([before](../public/audit/changes/goldencitysupply-b
 
 ## Jackson east of Stockton
 
-On [Jackson east of Stockton](http://127.0.0.1:5175/blocks.html#060750611021000), matched 14 cameras to ten buildings and reached 38 openings or counters. Retraced Jackson, Stockton, Pontiac, Duncombe and Jason in both directions. Seven buildings passed the five facade and approach checks. The alley gate and pavement are separate open items. At the produce market, measured samples rise by 0.15 m across three metres while the terrain falls 0.64 m.
+On [Jackson east of Stockton](http://127.0.0.1:5175/blocks.html#060750611021000), matched 14 cameras to ten buildings and reached 38 openings or counters. Retraced Jackson, Stockton, Pontiac, Duncombe and Jason in both directions. Seven buildings passed the five facade and approach checks. The alley gate and pavement received a separate follow-up. At the produce market, measured samples rise by 0.15 m across three metres while the terrain falls 0.64 m.
 
-734 Jackson ([before](../public/audit/changes/jacksontrading-before.png), [after](../public/audit/changes/jacksontrading-after.png)) · 754 Jackson ([before](../public/audit/changes/jackson754-before.png), [after](../public/audit/changes/jackson754-after.png)) · Photo Focus ([before](../public/audit/changes/stocktonphoto-before.png), [after](../public/audit/changes/stocktonphoto-after.png)) · Filmstrip sign ([before](../public/audit/changes/jacksonmovie-before.png), [after](../public/audit/changes/jacksonmovie-after.png))
+734 Jackson ([before](../public/audit/changes/jacksontrading-before.png), [after](../public/audit/changes/jacksontrading-after.png)) · 756 Jackson ([before](../public/audit/changes/jackson756-before.png), [after](../public/audit/changes/jackson756-after.png)) · Photo Focus ([before](../public/audit/changes/stocktonphoto-before.png), [after](../public/audit/changes/stocktonphoto-after.png)) · Filmstrip sign ([before](../public/audit/changes/jacksonmovie-before.png), [after](../public/audit/changes/jacksonmovie-after.png))
 
 ## West Peralta between Ripley and Esmeralda
 
