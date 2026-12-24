@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108003000',
+    image: 'pacificyellow',
+    title: 'Pacific crosswalks',
+    note: 'The four marked crossings at Mason are yellow. The nearby Jackson stripes remain white.',
+    id: '0033945',
+    shot: '1043108099764651',
+  },
+  {
+    code: '060750353003005',
+    image: 'vicenteyellow',
+    title: '40th and Vicente',
+    note: 'Yellow stripe bands now mark the four approaches. The clubhouse across the road still needs work.',
+    id: '0017347',
+    shot: '1901752933928629',
+  },
+  {
     code: '060750113001001',
     image: 'powellgreen',
     title: 'Green awning',
@@ -181,7 +197,7 @@ const changes = [
   {
     code: '060750108003000',
     image: 'pacificred',
-    title: 'Red garage',
+    title: 'Pacific red garage',
     note: 'The red garage with inset panels moves back from the curb to make space for the sidewalk.',
     id: '0080117',
     shot: '2471136673073320',
@@ -189,7 +205,7 @@ const changes = [
   {
     code: '060750108003000',
     image: 'pacificcream',
-    title: 'Cream bays',
+    title: 'Pacific cream bays',
     note: 'The divided windows project over the recessed garage. The entrance sits to its left.',
     id: '0074128',
     shot: '457114779694706',
@@ -245,7 +261,7 @@ const changes = [
   {
     code: '060750113001003',
     image: 'jacksonpowell',
-    title: 'Powell corner',
+    title: 'Jackson at Powell',
     note: 'Three tiers of ochre bays stand over the dark red street level, with the return facing Powell.',
     id: '0023240',
     shot: '1690777695012204',
@@ -341,7 +357,7 @@ const changes = [
   {
     code: '060750132002006',
     image: 'bakerglass',
-    title: 'Baker corner',
+    title: 'Baker corner windows',
     note: 'Three bands of dark windows overlook two garages and the separate public steps.',
     id: '0024516',
     shot: '815728319707459',
@@ -381,7 +397,7 @@ const changes = [
   {
     code: '060750108003001',
     image: 'jacksonolive',
-    title: 'Jackson bays',
+    title: 'Olive bays on Jackson',
     note: 'The olive front has a projecting bay and a dark arched garage. Red steps lead into the ornate house next door.',
     id: '0058134',
     shot: '1305856941144616',
@@ -2053,7 +2069,7 @@ const changes = [
   {
     code: '060750112001004',
     image: 'washstair',
-    title: 'Arched stair',
+    title: 'Washington arched stair',
     note: 'The landing sits above a broad stair between garages on the hill.',
     id: '0011000',
     shot: '1502597630736441',

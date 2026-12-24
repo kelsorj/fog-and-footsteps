@@ -118,6 +118,8 @@ test('land without footprints needs a site review, including every intersecting 
 
 test('each tracker comparison owns its before and after files', () => {
   const source = readFileSync('src/blocks.ts', 'utf8')
+  const titles = [...source.matchAll(/^[ ]+title: (['"])(.*)\1,$/gm)].map(match => match[2])
+  assert.equal(new Set(titles).size, titles.length, 'comparison buttons need distinct names')
   const images = new Set()
   for (const [, name] of source.matchAll(/\bimage:\s*['"]([^'"]+)['"]/g)) {
     assert.ok(!images.has(name), 'duplicate comparison ' + name)
@@ -128,6 +130,7 @@ test('each tracker comparison owns its before and after files', () => {
     }
   }
   assert.ok(images.size > 0)
+  assert.equal(titles.length, images.size)
 })
 
 test('review queues exclude empty, untouched and signed blocks and keep perimeter work open', () => {

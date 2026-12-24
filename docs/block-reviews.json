@@ -232,7 +232,7 @@
     "name": "Washington and Taylor homes",
     "checked": "Checked eight homes in 16 matched views. Passed 28 walks including the turning stair. Three Mason buildings passed. Checked eight approaches, both sidewalk directions and the porch stair. Eleven of eighteen buildings now pass. Five more buildings passed in 15 views. Reached the corrected stairs and checked the barn and both courtyard wings. Sixteen of eighteen buildings now pass.",
     "evidence": "https://www.mapillary.com/app/?pKey=1099475352109417",
-    "open": "The two rear buildings 0123248 and 0157799 lack a clear street view. Confirm the rail openings, wall details and public spaces around the perimeter. The block remains open."
+    "open": "The two rear buildings 0123248 and 0157799 lack a clear street view. Confirm the rail openings, wall details and public spaces around the perimeter. The block remains open. The July 2025 view of 0123248 shows a hedge, and the camera hits 0024843. No street camera was available for 0157799."
   },
   "060750132002006": {
     "name": "East Baker at Vallejo",
@@ -242,8 +242,8 @@
   },
   "060750108003000": {
     "name": "Auburn from Jackson to Pacific",
-    "checked": "Replaced three 9 m roads with curb measurements. Four junctions now pass the one-metre curb check. Two end checks still fail. Adjusted 22 walls on three lanes. All 222 walking targets passed after the wall corrections. Checked seven more street fronts including the Mason turn. The full Pacific approach now passes both ways. Six buildings passed.",
-    "open": "Check the obscured windows and doorway at 0130527, corner sign lettering, surface finishes, tight east-side walks, ends of Salmon and Himmelmann and remaining perimeter crossings.",
+    "checked": "Replaced three 9 m roads with curb measurements. Four junctions now pass the one-metre curb check. Two end checks still fail. Adjusted 22 walls on three lanes. All 222 walking targets passed after the wall corrections. Checked seven more street fronts including the Mason turn. The full Pacific approach now passes both ways. Six buildings passed. Confirmed the crossing color at Pacific and Mason.",
+    "open": "Check the obscured windows and doorway at 0130527, corner sign lettering, surface finishes, tight east-side walks, ends of Salmon and Himmelmann and remaining perimeter crossings. Recheck stop bars, signal poles and the corner ramp alignments.",
     "evidence": "https://www.mapillary.com/app/?pKey=595756596704276"
   },
   "060750108002000": {
@@ -275,5 +275,11 @@
     "checked": "Compared six buildings across ten views. Tested the Powell landing and the route through Adele Court. All six passed.",
     "evidence": "https://www.mapillary.com/app/?pKey=3694186980889547",
     "open": "Check northern sites 0003733, 0014054, 0120907, 0111012 and 0114820. Reject the misplaced Sutter view at 0114820. Check courtyard walls, street fixtures, signs, remaining crossings and paths."
+  },
+  "060750353003005": {
+    "name": "South Sunset Playground",
+    "checked": "Checked the yellow crossings at Vicente and 40th Avenue against the September 2024 panorama.",
+    "open": "Check the clubhouse after renovation. The low building behind the trees differs from the game. Check the planting, path edges, courts, entries and remaining corners.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1901752933928629"
   }
 }

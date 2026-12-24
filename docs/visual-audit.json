@@ -413580,7 +413580,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "jackson-powell-round-corner",
-        "model": "f2c285161f78a03693e9af693b715a2448681a008b0522efc5a73e2c61bc251f",
+        "model": "6910d8d606347bb4ddcea462938091a34cd073e0fa4920a3e8f07f22c34e7d66",
         "note": "Rebuilt the yellow corner, white upper bays, metal galleries, gated Jackson entry and shuttered Powell frontage.",
         "registration": {
           "source": "907fe3115009d1b49231343825d2fd4b38d3b44733206e2f8b3082b6282a6367",
@@ -413592,7 +413592,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "f2c285161f78a03693e9af693b715a2448681a008b0522efc5a73e2c61bc251f",
+          "render": "6910d8d606347bb4ddcea462938091a34cd073e0fa4920a3e8f07f22c34e7d66",
           "use": "Residential in the city land use record DAGid_76338_20261208. The residential parcel includes a shuttered commercial frontage on Powell. The July 2025 view shows a lease sign. The tenant and interior are unverified.",
           "roof": "The 2023 USGS returns put the broad roof at 57.46 m. A small higher section rises to about 59.93 m.",
           "windows": "White sashes and contrasting trim wrap the rounded bay. Metal escape balconies cross the yellow upper floors above reddish masonry.",
@@ -413899,7 +413899,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-row-f0",
-        "model": "747d96f64000f19ad2d8a33ef32523b48a04b6a081c0f25366df32fa01e6955b",
+        "model": "3d5ba691aac5957ffb0f9d3cd18c75ffaa5d215a89d6171cc8273c8c534bcfa5",
         "note": "The pale corner room now projects over a clipped doorway between two shop windows. The projecting upper bays now leave the sidewalk clear. The nearer corner crops the uphill end, which is visible from Pacific.",
         "registration": {
           "source": "394691b8cbad5c764f6cdf0c67a248f730c873ee1c20e4f9abe66866903e5a6c",
@@ -413911,7 +413911,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "747d96f64000f19ad2d8a33ef32523b48a04b6a081c0f25366df32fa01e6955b",
+          "render": "3d5ba691aac5957ffb0f9d3cd18c75ffaa5d215a89d6171cc8273c8c534bcfa5",
           "use": "City parcel DAGid_76388_20261208 is mixed retail. The storefront wraps from Pacific onto Mason.",
           "roof": "Two floors of pale bays turn the corner above a tall ground floor. The flat roof has a 2023 USGS median of 66.26 m.",
           "doors": "The clipped shop door opens between two display windows. Mason has a separate stepped double entrance and another door faces uphill on Pacific.",
@@ -414938,7 +414938,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-next-g3",
-        "model": "98e9d8084e57dd8cbd9c8aba6625e3c7b2c18c35202a98ba832d15dc25554c42",
+        "model": "6368827c6bbc03b401487669a5bc0b4ad01040ce517c28ddc5f2ca548fffdb11",
         "note": "Added a dark gate and three groups of pale-framed windows above the white panel garage. The half-height tile base beside the window is simplified.",
         "registration": {
           "source": "21c9f11a199b36aef101fe58c088229b0d43c2dec2f1b72197e34a403cd31074",
@@ -414951,7 +414951,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "98e9d8084e57dd8cbd9c8aba6625e3c7b2c18c35202a98ba832d15dc25554c42",
+          "render": "6368827c6bbc03b401487669a5bc0b4ad01040ce517c28ddc5f2ca548fffdb11",
           "use": "City parcel DAGid_76022_20261208 is mixed retail. The two-story green front has a display beside the garage.",
           "roof": "The single upper floor ends in a low flat parapet. The 2023 USGS roof median is 63.12 m.",
           "doors": "An iron gate stands uphill of a white paneled garage. A short stair reaches a separate entrance at the downhill end.",
@@ -415045,7 +415045,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-next-j0",
-        "model": "25064b5994ee80118e9e75849e324e3f524e04ec144a14a9716835431b1f3448",
+        "model": "3e7ac852ea35594f2465a724d55997e157908663b658312dba2406f04fb06588",
         "note": "Used the exposed glass and red base visible in August 2025. Three projecting upper rooms stand over the Mason entrance, smaller utility door and garage. The masonry color and arch trim remain approximate.",
         "registration": {
           "source": "6254e0d1bd17a589a7fc7cafa38c501d89d76d344160d5957d3e130c2e434572",
@@ -415057,7 +415057,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "25064b5994ee80118e9e75849e324e3f524e04ec144a14a9716835431b1f3448",
+          "render": "3e7ac852ea35594f2465a724d55997e157908663b658312dba2406f04fb06588",
           "use": "City parcel DAGid_76021_20261208 is mixed retail. The shop faces the intersection of Mason and Pacific on the downhill end of the parcel.",
           "roof": "A rounded pink room turns the corner above the shop. Two upper floors reach a flat roof with a 2023 USGS median of 65.42 m.",
           "doors": "The corner entrance is flanked by glass with red bases. Mason has an arched stair, smaller service door and white garage farther downhill.",
@@ -415366,6 +415366,39 @@
         "note": "The blue market canopy wraps the corner. The clearer angle confirms the red storefront uphill and the wider opening to its left. The rear of the Trenton wall remains approximate."
       },
       "view": "Street view from Jackson facing Trenton"
+    },
+    {
+      "id": "0017347",
+      "segment": "1901000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2024-09-11",
+      "source": "90495a983af5a2123f2b260367dc0b844b9269556bc4e62ed8d8e5fe94a560a1",
+      "yaw": 2.2972804,
+      "photo": "c043c3d27c441789cef1bda2b742ac61929d274d2d8d12b197cc486adb1cd754",
+      "model": "4e5c357e722b51c02180e8ee684cb714a2a31aeb16fb02a5d6937623d317318c",
+      "finding": "mismatch",
+      "note": "The 2024 view from Vicente shows a low building behind trees and shrubs. The game instead has repeated full-height windows on a white frame, sparse planting and white crossings in place of visible yellow paint. The clubhouse reopened in August 2026 after a renovation. Check the new courtyard side before approving.",
+      "recheck": {
+        "model": "27cd6b2e9a630a8755b89d134fae71cf418426d24b9f57df22d32524b93b0599",
+        "revision": "vicente-yellow",
+        "note": "The game now has four yellow bands of crossing stripes. The tree cover, vegetation, clubhouse and path details still require correction. Obtain a view after the August 2026 renovation."
+      }
+    },
+    {
+      "id": "0123248",
+      "segment": "13424000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "wallCatalog": "1797628783228181608",
+      "angle": 0,
+      "date": "2025-07-16",
+      "source": "79d957ed448c330c7cfd157db1b480838c6231fbc74ade594051266e0b34a08b",
+      "yaw": -1.6941824,
+      "photo": "3aa7bedededa88e667e1e5e10087dab138caa6715fa5e9c7d625fd2f429bfc06",
+      "model": "4fa17a01f6989d20112d18538c9f79c9cdc86c30af72f43f89628ae59bb11044",
+      "finding": "obscured",
+      "note": "A close hedge, masonry and ironwork block the site. The game ray hits 0024843 instead. This position cannot verify 0123248."
     }
   ]
 }

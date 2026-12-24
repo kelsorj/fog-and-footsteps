@@ -536,9 +536,15 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
   for (const [x, z, u, v, parallel] of cell.paint) {
     const length = Math.hypot(u - x, v - z)
     g.save()
-    // Yellow continental markings at California and Jones. Pine is white.
-    if (Math.abs((x + u) / 2 + 440.12) < 14 && Math.abs((z + v) / 2 - 0.29) < 14)
-      g.fillStyle = '#eabb56'
+    // Yellow continental crossings identified from street panoramas. Limit
+    // the paint to the junction itself, including any adjacent tile copy.
+    const centerX = (x + u) / 2
+    const centerZ = (z + v) / 2
+    if (
+      (Math.abs(centerX + 440.12) < 14 && Math.abs(centerZ - 0.29) < 14) || // California and Jones
+      (Math.abs(centerX + 8659.19) < 14 && Math.abs(centerZ - 4652.45) < 14) || // 40th and Vicente
+      (Math.abs(centerX + 147.5) < 14 && Math.abs(centerZ + 501.9) < 14) // Pacific and Mason
+    ) g.fillStyle = '#eabb56'
     g.translate(x, z)
     g.rotate(Math.atan2(v - z, u - x))
     const wear = Math.abs(Math.round(x * 37 + z * 17))

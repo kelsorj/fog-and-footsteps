@@ -856,11 +856,17 @@ test('Presidio Parkway carries both directions through Battery and Main Post wit
   }
 })
 
-test('Jones has yellow crosswalks at California and white crosswalks at Pine on every tile', async () => {
+test('yellow crosswalks at Jones, Vicente and Pacific stop at the audited junctions', async () => {
   const { paintCrossings } = await import('../src/streetDetail.ts')
-  for (const [z, color] of [[0, '#eabb56'], [107, '#e7e5dc']]) {
+  for (const [easting, z, color] of [
+    [-440, 0, '#eabb56'],
+    [-440, 107, '#e7e5dc'],
+    [-8659.19, 4652.45, '#eabb56'],
+    [-147.5, -501.9, '#eabb56'],
+    [-147.5, -402, '#e7e5dc'],
+  ]) {
     const bands = map.marks.filter(([x, a, u, b]) =>
-      Math.abs((x + u) / 2 + 440) < 14 && Math.abs((a + b) / 2 - z) < 14)
+      Math.abs((x + u) / 2 - easting) < 14 && Math.abs((a + b) / 2 - z) < 14)
     assert.equal(bands.length, 4)
     for (const mark of bands) {
       const colors = new Set()
