@@ -85,7 +85,7 @@ const changes = [
     code: '060750113001003',
     image: 'jacksonredgate',
     title: 'Red double gate',
-    note: 'The low structure in the photograph has a red gate between two narrower doors. Its use remains uncertain.',
+    note: 'Woh Hei Yuen Playground at 922 Jackson has a low clubhouse with red gates under the curved canopy.',
     id: '0038673',
     shot: '1254713946459414',
   },

@@ -129,6 +129,8 @@ Auburn corner shop ([before](../public/audit/changes/pacificblue-before.png), [a
 
 ## Jackson east of Mason
 
+The red gates on 0038673 belong to the [Woh Hei Yuen Playground clubhouse at 922 Jackson](https://sfrecpark.org/facilities/facility/details/Woh-Hei-Yuen-Playground-272). The city lists a clubhouse and community rooms. The [park boundary](https://data.sf.gov/Culture-and-Recreation/Recreation-and-Parks-Properties/gtr9-ntp6) covers 163.46 of its 164.75 square metres (99.2%). Adjacent buildings overlap by at most 14.09 square metres. The playground behind it and the sign still need review.
+
 All 15 fronts on the north side of [Jackson between Mason and Powell](http://127.0.0.1:5175/blocks.html#060750113001003) passed across 21 photo pairs. Compared the photo alignment against a separate wall seam and adjusted five viewpoints to clear the opposite wall. Checked all 46 approaches and walks in both directions on Jackson (126.7 m), Mason (39.4 m), Powell (14.7 m) and John (14 m).
 
 Mason corner ([before](../public/audit/changes/masonochre-before.png), [after](../public/audit/changes/masonochre-after.png)) · Raised bays ([before](../public/audit/changes/jacksonmustard-before.png), [after](../public/audit/changes/jacksonmustard-after.png)) · Glazed garage ([before](../public/audit/changes/jacksonmint-before.png), [after](../public/audit/changes/jacksonmint-after.png)) · Red double gate ([before](../public/audit/changes/jacksonredgate-before.png), [after](../public/audit/changes/jacksonredgate-after.png)) · Powell corner ([before](../public/audit/changes/jacksonpowell-before.png), [after](../public/audit/changes/jacksonpowell-after.png))
