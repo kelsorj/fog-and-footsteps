@@ -1,3 +1,4 @@
+import { bakerHeight, bakerStair, bakerTree, gradeBaker, paintBaker } from './bakerStair'
 import { lyonGates } from './lyonGates'
 import { gradeLyon, lyonHeight, lyonSteps, paintLyon } from './lyonSteps'
 import { gradeLower, lowerHeight, lyonLower, paintLower } from './lyonLower'
@@ -641,6 +642,7 @@ function groundTexture(
   if (x === -3250 && z === -750) {
     paintLyon(g)
     paintLower(g)
+    paintBaker(g)
   }
   if (z === 6000 && (x === -1250 || x === -1000)) alemanyPaving(g)
   if (x === 1000 && z === 0) arcadePaving(g)
@@ -650,10 +652,10 @@ function groundTexture(
     ['#46474b', 0],
   ] as const) {
     g.strokeStyle = color
-    for (const [name, w, p, lanes] of block.r) {
+    for (const [name, w, p, lanes, shape] of block.r) {
       // Stop the pavement at the face of each Presidio tunnel.
       g.lineCap = lanes && name.startsWith('Hwy 101 ') ? 'butt' : 'round'
-      if (pad && name === 'Service alley') continue
+      if (shape === 'driveway' || (pad && name === 'Service alley')) continue
       if (pad && (name === 'Christmas Tree Point Rd' || name === 'Twin Peaks Blvd')) continue
       g.lineWidth = w + pad
       draw(p)
@@ -1826,6 +1828,7 @@ export class CityWorld {
     gradeDolores(this.terrain)
     gradeLyon(this.terrain)
     gradeLower(this.terrain)
+    gradeBaker(this.terrain)
     buildKezar(scene, this.terrain, finish, player)
     alignPresidioBuses(net.tables.muni, streetData, (x, z) => this.terrain.at(x, z))
     this.streets = new StreetDetail(streetData, net.atlas)
@@ -1894,6 +1897,7 @@ export class CityWorld {
       cathedralFloor(x, z) ??
       plazaHeight(x, z) ??
       terraceHeight(x, z) ??
+      bakerHeight(x, z) ??
       lyonEastHeight(x, z) ??
       lyonHouseHeight(x, z) ??
       lyonHeight(x, z) ??
@@ -1980,7 +1984,7 @@ export class CityWorld {
               // Match the two existing trunks to the Vallejo frontage east of Lyon.
               : key === '-13_-3' ? trees.map(([x, z]): Point =>
                 x === -3175.6 && z === -698.4 ? [-3179.25, -699.4]
-                  : x === -3183.1 && z === -698.9 ? [-3183.1, -699.7] : [x, z])
+                  : x === -3183.1 && z === -698.9 ? [-3183.1, -699.7] : [x, z]).map(bakerTree)
               // The Clay gate is flanked by shrubs. No trunk blocks the entrance.
               : key === '-1_-1' ? trees.filter(([x, z]) => x !== -175 || z !== -197.6)
               // Clay at Taylor. The young tree stands uphill of the driveway.
@@ -2482,7 +2486,7 @@ export class CityWorld {
         stairGardens(b, data.details.stairGardens, x, z)
       }
       if (key === '-13_-3') {
-        block.colliders.push(...lyonSteps(b, this.player, block.owned), ...lyonLower(b, this.player), ...lyonGates(b, this.player))
+        block.colliders.push(...lyonSteps(b, this.player, block.owned), ...lyonLower(b, this.player), ...lyonGates(b, this.player), ...bakerStair(b, this.player))
       }
       if (key === '-18_13') block.colliders.push(...towerFeet(this.player))
       if (key === '-29_20')

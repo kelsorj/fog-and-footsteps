@@ -10,7 +10,7 @@ import type { ApproachRoad } from './westApproach'
 import type { TollPlaza } from './tollPlaza'
 import type { Summit } from './twinPeaks'
 
-export type Street = [string, number, Point[], number?, 'apron'?]
+export type Street = [string, number, Point[], number?, ('apron' | 'driveway')?]
 // Only replace an exact match from the original survey. Moving the middle
 // of a stroke preserves its junctions and leaves transit routes untouched.
 type Run = [number, Point[], number, [Point, Point]]
@@ -176,6 +176,11 @@ type Detail = {
 // Identify the original routing segments by name and junction. The inset
 // atlas rounds coordinates to metres and includes each street's suffix.
 function replaced(name: string, p: Point[]) {
+  // Baker at Vallejo ends at a small parking area and the private
+  // driveway for 2448. Remove the through-width routing segment.
+  if ((name === 'Baker' || name === 'Baker St') && p.length === 2 &&
+      p.every(([x]) => Math.round(x) === -3085) &&
+      Math.round(p[0][1]) === -678 && Math.round(p[1][1]) === -707) return true
   // Mirror street_rules.py on the surface tiles and the rounded inset.
   if (name === 'Broadway' && p.every(([x]) => x > -890 && x < 0)) return true
   if (name === 'Robert C Levy' || name === 'Robert C Levy Tunl') return true
@@ -410,6 +415,14 @@ export class StreetDetail {
     // Keep the dead ends. Short supplemental pavement strokes follow the
     // 2023 laser returns without changing the routable streets or inset.
     if (key === '-13_-3') {
+      if (original.some(([name, , p]) => name === 'Baker' && p.length === 2 &&
+        p[0][0] === -3084.8 && p[0][1] === -678.18 && p[1][0] === -3084.84 && p[1][1] === -707.23)) {
+        // Keep the short parking apron. The narrower access cuts through
+        // the curb but never connects the road network to Broadway.
+        roads.push(['Baker', 9, [[-3084.84, -707.23], [-3084.84, -702.18]], 1, 'apron'])
+        roads.push(['Baker', 3.4, [[-3086.5, -701], [-3086.5, -695], [-3085, -683],
+          [-3084.8, -678.18]], 1, 'driveway'])
+      }
       for (const [name, , path] of roads.slice()) {
         const [x, z] = path[path.length - 1]
         if (name === 'Vallejo' && x === -3223.28 && z === -707.11) {

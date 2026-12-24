@@ -5554,7 +5554,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 26885000,JACKSON ST / LYON ST,-3230.67,-397.53,within-tolerance,105.5,107.7,92.5,91.7,yes,4,0
 26886000,LYON ST / PACIFIC AVE,-3231.19,-496.4,discrepancy,107.6,110.8,87.6,85.3,unknown,0,0
 26887000,BROADWAY / LYON ST,-3227.63,-600.59,discrepancy,89.6,82.3,59.6,65.7,unknown,0,0
-26888000,BAKER ST / VALLEJO ST,-3084.84,-707.23,discrepancy,99.1,111.5,84.1,74.2,unknown,0,0
+26888000,BAKER ST / VALLEJO ST,-3084.84,-707.23,discrepancy,99.1,85.8,80.1,92.0,unknown,0,0
 26889000,BAKER ST / GREEN ST,-3084.86,-812.3,within-tolerance,106.3,106.6,100.0,100.0,yes,4,0
 26890000,BAKER ST / UNION ST,-3084.88,-916.64,within-tolerance,107.2,106.3,100.0,100.0,unknown,0,0
 26891000,BAKER ST / FILBERT ST,-3084.89,-1021.39,within-tolerance,106.1,106.7,100.0,100.0,unknown,0,0
@@ -8042,7 +8042,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 50504000,CHERRY ST,-4237.95,-428.63,insufficient-survey,0.0,84.4,,,unknown,0,0
 50505000,RAYCLIFF TER,-2876.7,-555.13,insufficient-survey,0.0,55.1,,,unknown,0,0
 50506000,NORMANDIE TER,-2713.23,-683.52,discrepancy,86.1,74.0,23.8,26.1,unknown,0,0
-50507000,BAKER ST,-3084.8,-678.18,partial,14.9,53.1,26.5,7.2,unknown,0,0
+50507000,BAKER ST,-3084.8,-678.18,insufficient-game,14.9,0.4,0.0,,unknown,0,0
 50508000,MILEY ST,-3025.98,-1073.81,discrepancy,41.7,50.6,100.0,84.4,unknown,0,0
 50511000,BLAKE ST,-3823.13,332.33,discrepancy,41.3,55.1,100.0,76.9,unknown,0,0
 50512000,COOK ST,-3914.54,318.79,discrepancy,41.0,55.6,100.0,77.5,unknown,0,0

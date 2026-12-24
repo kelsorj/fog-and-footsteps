@@ -158,7 +158,7 @@ export function curbMesh(
         [u, v] = path[j]
       // The apron already traces a fitted corner. Smoothing it as a
       // second junction would enlarge the pavement beyond its outline.
-      stroke(distance, a - x, b - z, u - x, v - z, w / 2, 5, shape === 'apron' ? undefined : bearings, corners && crossings)
+      stroke(distance, a - x, b - z, u - x, v - z, w / 2, 5, shape ? undefined : bearings, corners && crossings)
       if (!raised) cut(path[j - 1], path[j], w / 2 + width)
     }
   }

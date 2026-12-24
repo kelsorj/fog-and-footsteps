@@ -108,6 +108,11 @@ For each linked node, record the result of the visual corner and crossing review
 | Presidio edge at Lyon | 1,308 | 0 | Checked Broadway, Vallejo and Green against laser returns and street photographs. Adjusted two street ends. All three curb comparisons remain open. |
 | Uphill on Bradford toward Powhattan | 1,309 | 1 | Reached eight more thresholds and walked the steep sidewalk in both directions. One new pass. |
 | Mason between Jackson and Washington | 1,312 | 3 | Three Mason buildings passed. Checked eight approaches, both sidewalk directions and the porch stair. Eleven of eighteen buildings now pass. |
+| Baker stairways at Vallejo | 1,312 | 0 | Added the two public stairs, driveway crossing and short parking area. Kept the street grades and retaining wall open. |
+
+## Baker stairways at Vallejo
+
+[The Baker stairway report](baker-stairs.md) records both routes, the grade fit, the narrow access to 2448 Baker and four matched views. The traffic simulation no longer sends vehicles up a private driveway.
 
 ## Mason between Jackson and Washington
 

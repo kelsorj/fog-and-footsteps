@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750132002019',
+    image: 'bakerhigh',
+    title: 'Broadway landing',
+    note: 'The sloped upper walk reaches Broadway. Retaining wall and street furniture still need work.',
+    walk: './#walk--3094_-604',
+    shot: '368074391372045',
+  },
+  {
+    code: '060750132002006',
+    image: 'bakertwin',
+    title: 'Two Baker stairways',
+    note: 'A short parking area gives way to a narrow entrance between two flights. Two yellow signs face Vallejo.',
+    walk: './#walk--3084_-710',
+    shot: '1213043692612506',
+  },
+  {
+    code: '060750132002006',
+    image: 'bakereast',
+    title: 'Garage landing',
+    note: 'The east stair crosses a driveway after 52 steps and continues another 150 steps beyond it.',
+    walk: './#walk--3083_-710',
+    shot: '815728319707459',
+  },
+  {
+    code: '060750132002005',
+    image: 'bakerwest',
+    title: 'Baker at Vallejo',
+    note: 'Straight public steps rise beside the curved private stair. A streetlamp and red box mark the foot.',
+    walk: './#walk--3091_-709',
+    shot: '608449906788094',
+  },
+  {
     code: '060750108003005',
     image: 'masonbluebays',
     title: 'Scalloped parapets',

@@ -212,14 +212,14 @@
   },
   "060750132002005": {
     "name": "Lyon at Vallejo",
-    "checked": "Both garden routes connect the Broadway stair flights to Vallejo. Checked the entrance wall, stone railings and garden against photos and survey elevations. Four street angles support the five building checks for 2460 Lyon. Walked the side doors and closed gate. Walked 84 checks along Vallejo and around Baker. Two more homes passed. Three of six buildings now pass. Checked the street end and the two marker posts.",
-    "open": "Check the curb profiles, individual risers at the turns, plantings, garden art and remaining buildings. The three street junctions remain open. Rear projections and carved trim remain approximate. 0056062 and 0020360 still need clearer entrance views. Construction obscures 0020877. Review the public Baker stair. Review the turn, western path and surface materials. The curb comparison still differs.",
+    "checked": "Both garden routes connect the Broadway stair flights to Vallejo. Checked the entrance wall, stone railings and garden against photos and survey elevations. Four street angles support the five building checks for 2460 Lyon. Walked the side doors and closed gate. Walked 84 checks along Vallejo and around Baker. Two more homes passed. Three of six buildings now pass. Checked the street end and the two marker posts. Walked and ran 95 western steps and the steep continuation. The private stair still works.",
+    "open": "Check the curb profiles, individual risers at the turns, plantings, garden art and remaining buildings. The three street junctions remain open. Rear projections and carved trim remain approximate. 0056062 and 0020360 still need clearer entrance views. Construction obscures 0020877. Review the turn, western path and surface materials. The curb comparison still differs. Check the Vallejo street grade at the first steps.",
     "evidence": "https://www.mapillary.com/app/?pKey=115499394153395"
   },
   "060750132002019": {
     "name": "Lyon at Broadway",
-    "checked": "Rebuilt eight 15-step runs, center handrails, a wider landing and planting beside the climb. Checked the gate, west approach and return beside the Broadway stair.",
-    "open": "Check the curb profiles, individual risers at the turns, plantings, garden art and remaining buildings. The three street junctions remain open. Curb comparison still differs. Check the gate apron, lighting and planting.",
+    "checked": "Rebuilt eight 15-step runs, center handrails, a wider landing and planting beside the climb. Checked the gate, west approach and return beside the Broadway stair. Reached Broadway from both Baker stairs and returned.",
+    "open": "Check the curb profiles, individual risers at the turns, plantings, garden art and remaining buildings. The three street junctions remain open. Curb comparison still differs. Check the gate apron, lighting and planting. Review the Broadway retaining wall, trees and signs.",
     "evidence": "https://www.mapillary.com/app/?pKey=230758485608836"
   },
   "060750132002004": {
@@ -233,5 +233,11 @@
     "checked": "Checked eight homes in 16 matched views. Passed 28 walks including the turning stair. Three Mason buildings passed. Checked eight approaches, both sidewalk directions and the porch stair. Eleven of eighteen buildings now pass.",
     "evidence": "https://www.mapillary.com/app/?pKey=1099475352109417",
     "open": "Review the remaining perimeter and crossings. Seven properties remain open, including two rear structures without a clear public view. Rail profiles and hidden stair dimensions are estimates."
+  },
+  "060750132002006": {
+    "name": "East Baker at Vallejo",
+    "checked": "Crossed the driveway and checked both flights up and down.",
+    "open": "The first steps, driveway and retaining walls still need review.",
+    "evidence": "https://www.mapillary.com/app/?pKey=815728319707459"
   }
 }
