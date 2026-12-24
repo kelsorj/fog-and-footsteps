@@ -145,6 +145,13 @@ For each linked node, record the result of the visual corner and crossing review
 | North Pacific between Jones and Taylor | 1,451 | 11 | Compared 14 fronts from 31 views and tested 38 stops and returns. Eleven passed. |
 | Jackson from Montgomery to Balance | 1,457 | 6 | Compared seven fronts and tested 26 approaches, plus eight walks on four sides. Six passed. |
 | Stockton at Jackson | 1,457 | 0 | Checked both sides of Stockton, ten approaches, the crossing and traffic geometry. |
+| South Ripley west of Peralta | 1,459 | 2 | Compared eight additional Ripley houses. Two passed the five checks. Tested 18 approaches and the full south walk both ways. |
+
+## South Ripley west of Peralta
+
+On [Ripley west of Peralta](http://127.0.0.1:5175/blocks.html#060750251002004), compared eight houses against September 2016 photos and the 2023 roof survey. Tested 18 approaches and 121 m uphill and downhill. Two buildings passed all five checks. The height of the red garage apron is approximate, about 0.9 m above the measured driveway.
+
+Ripley galleries ([before](../public/audit/changes/ripleygallery-before.png), [after](../public/audit/changes/ripleygallery-after.png)) · Ripley blue gable ([before](../public/audit/changes/ripleygable-before.png), [after](../public/audit/changes/ripleygable-after.png)) · Ripley arch ([before](../public/audit/changes/ripleyarch-before.png), [after](../public/audit/changes/ripleyarch-after.png))
 
 ## Stockton at Jackson
 

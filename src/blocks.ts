@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002004',
+    image: 'ripleygallery',
+    title: 'Ripley galleries',
+    note: 'Two paneled garages flank the entrance below two different lengths of balcony and the exterior ladder. The apron is still higher than surveyed.',
+    id: '0054158',
+    shot: '943394496418721',
+  },
+  {
+    code: '060750251002004',
+    image: 'ripleygable',
+    title: 'Ripley blue gable',
+    note: 'The garage has glazed blue leaves. A pale-railed flight climbs beside the three-sided bay.',
+    id: '0146445',
+    shot: '210054197292294',
+  },
+  {
+    code: '060750251002004',
+    image: 'ripleyarch',
+    title: 'Ripley arch',
+    note: 'A side stair climbs behind the cobalt arch, beside the recessed red garage and the balcony.',
+    id: '0135624',
+    shot: '2373728296105144',
+  },
+  {
     code: '060750113001000',
     image: 'stocktonacross',
     title: 'Crossing Stockton',

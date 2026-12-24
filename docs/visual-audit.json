@@ -421050,6 +421050,248 @@
         "model": "e4116fb356d95197482ce8ab892a7f2e1095c415ce5f38e922d9efb292c92c72",
         "note": "The game now follows both outer curbs, with 14.68 m south and 14.71 m north of Jackson. Retested four sidewalk runs and ten approaches. Signals, curb paint and frontage details need separate review."
       }
+    },
+    {
+      "id": "0081358",
+      "segment": "11038000",
+      "angle": 4,
+      "baseline": "f57960deca3b0194ea6a4f8362ddf3af0be0cff3",
+      "source": "85f5f1766bf98df3bada7c2d9e9b539347613afc282e0f96803b75048b082b73",
+      "date": "2016-09-30",
+      "photo": "ac9c4b651febd8b258f5481d6ad48b0011331b64ede62e474415a9d16ea406f3",
+      "model": "e80e7392f89ddc8b6dbc2a35db055c29c0c487c451bf98ce641a593354b534e4",
+      "yaw": 1.8068189340178016,
+      "note": "The old cream block had three upper window pairs, a dark garage and a single flat entry without the projecting bay or either stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ripley-cream-stair",
+        "model": "b139d9ee1ae7b03931c22ca0fdc48b4bd43220c0b299d87b9b0620b26e567d6e",
+        "note": "Built the cream clapboard gable with three-sided window bay, a light garage with high glazing, a recessed white door above dark steps and a separate stair across the right wall. View 561906848110322 confirms the stair. Foliage hides the upper landing and doorway. Mapillary views 223544096238688 and 143647691107247 by bhousel show the front on 30 September 2016. Camera adjustment 1.47 m. The highest half-metre strip on the 2023 USGS roof transect has median elevation 55.35 m from 19 returns. The model places the gable ridge there. Reached the garage at (-904.21, 5224.34), lower door at (-906.48, 5225.51), side stair at (-906.37, 5224.16). Walked back to the start of each approach. Walked over 120 m both uphill and downhill on the south Ripley sidewalk.",
+        "registration": {
+          "source": "85f5f1766bf98df3bada7c2d9e9b539347613afc282e0f96803b75048b082b73",
+          "x": -905.22,
+          "z": 5213.47,
+          "yaw": 1.8068189340178016,
+          "photoYaw": 1.8068189340178016,
+          "zoom": 1.03,
+          "recordedX": -906.6,
+          "recordedZ": 5212.97
+        }
+      }
+    },
+    {
+      "id": "0135624",
+      "segment": "11038000",
+      "angle": 4,
+      "baseline": "f57960deca3b0194ea6a4f8362ddf3af0be0cff3",
+      "source": "37905f18aeff3119a297ba03a9d245ababa10fff06a1a95f837028270a835226",
+      "date": "2016-09-30",
+      "photo": "17bcf680a1e9fd954d4575ba1de720441565671913fde0b0e8dc5a5b3782aaad",
+      "model": "2844b79ff905a683fabaaa0aa73a0dada500d92697720a2a81fbdff9e9c04422",
+      "yaw": 1.6931401294270394,
+      "note": "The flat cream masonry wall put a flush red door and a dark ground window where the arched stair, recessed garage and narrow lights belong.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ripley-blue-arch",
+        "model": "e8ab63652d06efa5b8e8f4e3766450307ddfbbbb38d9444373473409b38cff1d",
+        "note": "Added cobalt stucco, red garage and trim, two narrow windows, an upper triple window with iron balcony and the arched stair. View 943394496418721 shows an orange door at the high landing. Its exact orientation and the tile edging are uncertain. Mapillary views 2373728296105144 and 1494042374280326 by bhousel show the front on 30 September 2016. Camera adjustment 1.54 m. The 2023 USGS main roof transect contains 212 returns with median 54.14 m. The modeled main plate follows this height. Reached the arched stair at (-884.25, 5230.72), garage at (-887.27, 5225.75). Walked back to the start of each approach. Walked over 120 m both uphill and downhill on the south Ripley sidewalk.",
+        "registration": {
+          "source": "37905f18aeff3119a297ba03a9d245ababa10fff06a1a95f837028270a835226",
+          "x": -886.22,
+          "z": 5216.17,
+          "yaw": 1.6931401294270394,
+          "photoYaw": 1.6931401294270394,
+          "zoom": 1.035,
+          "recordedX": -887.65,
+          "recordedZ": 5215.6
+        }
+      }
+    },
+    {
+      "id": "0054158",
+      "segment": "11038000",
+      "angle": 4,
+      "baseline": "f57960deca3b0194ea6a4f8362ddf3af0be0cff3",
+      "source": "c4a15e8402be9eeffddb6a8bf1ae061e45f25accde1e70ea15dca3e2e0c917a2",
+      "date": "2016-09-30",
+      "photo": "7f1b04a1143734e143389039bc337489fbad44071c977ecd3661a5a4f09347cf",
+      "model": "5043e1b2500007dd3d500916383187a2e8b591bbe2fd85a179064fc18b3f05d9",
+      "yaw": 1.5920690154787502,
+      "note": "The former pale masonry wall had eight dark window groups and a single flush door. Both garages, two balconies and the exterior ladder were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ripley-red-galleries",
+        "model": "e9a1cdf6c6e6d6c9ee5f338ff45e1d660609bda48798464fa9722ade3726fa4f",
+        "note": "Added red horizontal siding, two garages flanking the recessed entrance, twin sliders on each upper floor, a long lower gallery and a shorter upper fire escape. The game hillside crosses the uphill garage, so the shared apron rises to about 51.09 m, roughly 0.9 m above the surveyed driveway at its level end. Ladder and railing details are simplified. Mapillary views 943394496418721 and 272761564533485 by bhousel show the front on 30 September 2016. Camera adjustment 4.94 m.",
+        "registration": {
+          "source": "c4a15e8402be9eeffddb6a8bf1ae061e45f25accde1e70ea15dca3e2e0c917a2",
+          "x": -879.37,
+          "z": 5217.32,
+          "yaw": 1.5920690154787502,
+          "photoYaw": 1.5920690154787502,
+          "zoom": 1.13,
+          "recordedX": -874.43,
+          "recordedZ": 5217.51
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e9a1cdf6c6e6d6c9ee5f338ff45e1d660609bda48798464fa9722ade3726fa4f",
+          "use": "Residential DAGid_25992_20261208. Three-level residential building on the south side of Ripley with garages at the base.",
+          "doors": "A white door with three nested square panels and brown sidelights is recessed between two red-framed garages. Each garage has two columns and five horizontal courses.",
+          "windows": "Two broad dark-framed sliding openings per upper story sit behind metal railings. The lower gallery is longer and the ladder extends above the flat parapet.",
+          "roof": "The 2023 USGS main roof transect contains 260 returns with median 59.20 m. The modeled main plate follows this height.",
+          "access": "Reached the left garage at (-876.21, 5231.98), entry at (-878.96, 5232.04), right garage at (-881.67, 5231.53). Walked back to the start of each approach. Walked over 120 m both uphill and downhill on the south Ripley sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0074479",
+      "segment": "11038000",
+      "angle": 4,
+      "baseline": "f57960deca3b0194ea6a4f8362ddf3af0be0cff3",
+      "source": "37eedcc7700a9fbcaf566db192dc326408f981c5b7cbefb7ad0e8cb9b5907a62",
+      "date": "2016-09-30",
+      "photo": "d7d187f53e76cbd64c2f378eb2e57dbe9e5f83f30eec5f4cca0345f7b469144d",
+      "model": "caab4babde163f97326db8d73902c3715a7a3253e77b633042ba70b30366e1a1",
+      "yaw": 1.2231056983837663,
+      "note": "The gray wall repeated dark glazing down the angled bays and left part of the lowest row below grade. There was no garage or red stoop.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ripley-paired-shingles",
+        "model": "036c7981397b7202b427b4f29abc58aedc06af391c5c089317419e35a8b55ebb",
+        "note": "Built twin shingled upper bays above the pale garage and the red steps to the recessed right entry. The oblique photo and backup show the general openings, but shade and a tree hide parts of the doorway and left bay. The larger position correction also warrants another view. Mapillary views 277685114054558 and 210054197292294 by bhousel show the front on 30 September 2016. Camera adjustment 8.89 m. The 2023 USGS main roof transect contains 181 returns with median 59.56 m. The modeled main plate follows this height. Reached the garage at (-869.38, 5230.36), stoop at (-872.30, 5231.16). Walked back to the start of each approach. Walked over 120 m both uphill and downhill on the south Ripley sidewalk.",
+        "registration": {
+          "source": "37eedcc7700a9fbcaf566db192dc326408f981c5b7cbefb7ad0e8cb9b5907a62",
+          "x": -876.08,
+          "z": 5216.95,
+          "yaw": 1.2231056983837663,
+          "photoYaw": 1.2231056983837663,
+          "zoom": 1.22,
+          "recordedX": -867.21,
+          "recordedZ": 5217.58
+        }
+      }
+    },
+    {
+      "id": "0146445",
+      "segment": "11038000",
+      "angle": 4,
+      "baseline": "f57960deca3b0194ea6a4f8362ddf3af0be0cff3",
+      "source": "1c86d7cc10b25fb00e75d0b6a014a49a2375cd0d06638cb71090366e0aee7025",
+      "date": "2016-09-30",
+      "photo": "13a4dc89c58c9c26f61087574a17c89def2c6ac60a30943686f0ecd940a21cda",
+      "model": "2a3b452fccc1f25dfcecffacf6434deca4aa879c2682f251b1a8a24d85ceaf88",
+      "yaw": 1.326084095936019,
+      "note": "A brown flat three-story wall with a low dark door omitted the high blue entrance, white-railed stair, gable, angled bay and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ripley-blue-gable",
+        "model": "6153acb2756b56a40ae58c07020269648fed326627a1b28d8b833995637b9c7a",
+        "note": "Built the powder-blue gable and white trim, side stair, screened blue entrance, angled bay and paired garage doors. View 3672011559588356 confirms the garage and the end of the white picket fence. Branches partly cover the uphill return. The approach follows the game slope and the rail detailing is approximate. Mapillary views 210054197292294 and 3672011559588356 by bhousel show the front on 30 September 2016. Camera adjustment 3.64 m.",
+        "registration": {
+          "source": "1c86d7cc10b25fb00e75d0b6a014a49a2375cd0d06638cb71090366e0aee7025",
+          "x": -865.56,
+          "z": 5216.72,
+          "yaw": 1.326084095936019,
+          "photoYaw": 1.326084095936019,
+          "zoom": 1.16,
+          "recordedX": -868.66,
+          "recordedZ": 5218.62
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6153acb2756b56a40ae58c07020269648fed326627a1b28d8b833995637b9c7a",
+          "use": "Residential DAGid_26015_20261208. Gabled home with a raised main floor above a garage on the south side of Ripley.",
+          "doors": "The pale-railed stair leads to a blue entry with a screened upper light. Lower on the right are paired blue garage leaves with two rows of small panes.",
+          "windows": "A white-trimmed single sash occupies the gable above the entrance. A three-sided projecting bay with divided sashes sits over the garage. The overlapping photos establish the outline despite branches on the left.",
+          "roof": "The highest half-metre strip on the 2023 USGS roof transect has median elevation 63.48 m from 11 returns. The model places the gable ridge there.",
+          "access": "Reached the stair at (-859.88, 5231.33), garage at (-862.82, 5231.09). Walked back to the start of each approach. Walked over 120 m both uphill and downhill on the south Ripley sidewalk."
+        }
+      }
+    },
+    {
+      "id": "0145223",
+      "segment": "11038000",
+      "angle": 4,
+      "baseline": "f57960deca3b0194ea6a4f8362ddf3af0be0cff3",
+      "source": "d61023a5a32dec65a88e6326f41200d6707495a4c2479cf98ba7c6d8780d9a15",
+      "date": "2016-09-30",
+      "photo": "81cf31f55e6f7e38c860e30aacd559f4de23fc508aa6ca72b0a65cd54473b679",
+      "model": "a3081fd66bba39ecce02afc706bda802144c9172a0c47aab107619c82625735b",
+      "yaw": 1.3854015799314316,
+      "note": "The gray rectangular wall with a low middle door and eight paired windows lacked the raised porch, exterior stair and dark upper-light garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ripley-shaded-porch",
+        "model": "3ba8eab32496f40fffa3f3c8f5b5d3d4b569140789fa36fc33ab9ecea9c75e1f",
+        "note": "Added a brown shingled face, pale stair and rail, shaded upper entry and slate double garage. Heavy foliage masks the left openings and the outline of the roof. The upper roof height and porch details remain approximate. Mapillary views 232542595310077 and 1484491258554056 by bhousel show the front on 30 September 2016. Camera adjustment 2.19 m. The 2023 USGS strip under the tree has median 66.47 m from 276 returns. Canopy interference prevents a confident ridge measurement. Reached the stair at (-851.90, 5232.80), garage at (-854.44, 5232.59). Walked back to the start of each approach. Walked over 120 m both uphill and downhill on the south Ripley sidewalk.",
+        "registration": {
+          "source": "d61023a5a32dec65a88e6326f41200d6707495a4c2479cf98ba7c6d8780d9a15",
+          "x": -855.7,
+          "z": 5218.98,
+          "yaw": 1.3854015799314316,
+          "photoYaw": 1.3854015799314316,
+          "zoom": 1.31,
+          "recordedX": -857.35,
+          "recordedZ": 5220.42
+        }
+      }
+    },
+    {
+      "id": "0155897",
+      "segment": "11038000",
+      "angle": 4,
+      "baseline": "f57960deca3b0194ea6a4f8362ddf3af0be0cff3",
+      "source": "d923431c232d281a8541ed6da5fc63e984adc17d9151f8b268fc54a818dc393d",
+      "date": "2016-09-30",
+      "photo": "a54a5cafef86c1534467db4d7b3dd33064723fa0afbd2f76d288e029bd90667d",
+      "model": "b042637375ea85f454e146e21018df7a4de3f59634da7dc6c7c741de3e489d48",
+      "yaw": 1.69966747685897,
+      "note": "A level tan rectangle had a low middle door and a regular grid of windows. The original image shows a cream gable, angled bay, raised porch and exposed bank.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ripley-red-trim",
+        "model": "31011a447df99547de144725065340d1cea67c16b6e974673e28a89b67164cf6",
+        "note": "Built the cream gable with red trim, high porch, short stair, right bay and lower side door. The exposed bank follows the grade toward the terrace. The 2016 photos do not show a continuous stair from the street. The current street connection is unconfirmed. Mapillary views 369500577772343 and 962027597924498 by bhousel show the front on 30 September 2016. Camera adjustment 4.30 m. The highest half-metre strip on the 2023 USGS roof transect has median elevation 74.78 m from 16 returns. The model places the gable ridge there. Reached the porch at (-834.36, 5234.39), lower door at (-836.62, 5234.21). Walked back to the start of each approach. Walked over 120 m both uphill and downhill on the south Ripley sidewalk.",
+        "registration": {
+          "source": "d923431c232d281a8541ed6da5fc63e984adc17d9151f8b268fc54a818dc393d",
+          "x": -833.53,
+          "z": 5220.25,
+          "yaw": 1.69966747685897,
+          "photoYaw": 1.69966747685897,
+          "zoom": 1.14,
+          "recordedX": -829.26,
+          "recordedZ": 5220.74
+        }
+      }
+    },
+    {
+      "id": "0086482",
+      "segment": "11038000",
+      "angle": 4,
+      "baseline": "f57960deca3b0194ea6a4f8362ddf3af0be0cff3",
+      "source": "fbddfe3cc3b3757f615c83f695e2b8d313215239ccc72f3bc8f09550627c8574",
+      "date": "2016-09-30",
+      "photo": "d26b9a10f6278844addcd0f58504ef8e50b740bd9f928dc2e236bf1cb6f27735",
+      "model": "9c45f888c7e25646ad4933110626a1904ef75c651226d6e29af9876c815aaacd",
+      "yaw": 1.5953534070082638,
+      "note": "The tan flat wall had a single ground entrance and no gray terrace garage or rising drive to the taller house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ripley-charcoal-terrace",
+        "model": "edbcde7a4d590889da8c755b41a1d1f5f277e4c19e5c7a010667fb7fcc37ce29",
+        "note": "Built the dark gable, white-trimmed projecting windows, upper driveway and low gray garage beneath the terrace. The low roof is visible near 70.2 m in the survey, but the precise property division and pedestrian entrance remain unclear. Only the two garage approaches were tested. Mapillary views 4047393761949950 and 462707555019066 by bhousel show the front on 30 September 2016. Camera adjustment 4.71 m. The highest half-metre strip on the 2023 USGS roof transect has median elevation 79.39 m from 15 returns. The model places the gable ridge there. Reached the terrace garage at (-820.60, 5230.46), back garage at (-824.43, 5236.10). Walked back to the start of each approach. Walked over 120 m both uphill and downhill on the south Ripley sidewalk.",
+        "registration": {
+          "source": "fbddfe3cc3b3757f615c83f695e2b8d313215239ccc72f3bc8f09550627c8574",
+          "x": -823.37,
+          "z": 5220.73,
+          "yaw": 1.5953534070082638,
+          "photoYaw": 1.5953534070082638,
+          "zoom": 1.07,
+          "recordedX": -818.85,
+          "recordedZ": 5222.05
+        }
+      }
     }
   ]
 }
