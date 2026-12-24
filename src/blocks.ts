@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002011',
+    image: 'powhattanolive',
+    title: 'Olive siding',
+    note: 'The low olive front sits below the stepped upper floor, with four white windows above the garage.',
+    id: '0095641',
+    shot: '2166138546910633',
+  },
+  {
+    code: '060750251002011',
+    image: 'powhattancream',
+    title: 'Powhattan brick piers',
+    note: 'Brick piers frame a cream garage and recessed grille below three white window groups.',
+    id: '0090386',
+    shot: '987225999052864',
+  },
+  {
+    code: '060750251003001',
+    image: 'powhattangray',
+    title: 'Powhattan gate',
+    note: 'A left-hand gate leads toward the partly hidden gray cottage.',
+    id: '0105100',
+    shot: '851334919916559',
+  },
+  {
+    code: '060750251003001',
+    image: 'powhattanblue',
+    title: 'Blue stair landing',
+    note: 'The stair rises 2.5 m to the entrance. A small side window faces the approach.',
+    id: '0127772',
+    shot: '851334919916559',
+  },
+  {
     code: '060750251002004',
     image: 'esmeraldapaint',
     title: 'Esmeralda crosswalk',

@@ -424992,6 +424992,176 @@
           "recordedZ": 5349.95
         }
       }
+    },
+    {
+      "id": "0095641",
+      "segment": "10723000",
+      "angle": 4,
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "31448bb65c7763a19fbfe514b6137f2094d55411bb23e6ee78e060eee7070473",
+      "date": "2023-10-10",
+      "photo": "f22c10a40e3bac2bfe8b927ee9fb51d2178b19cbf2560abd9ec0c0f98a48a0da",
+      "model": "00b3edfb7c3ad1476f523e0e05967905d492982528db9169dfc655f8022e7610",
+      "yaw": -1.3052906590852598,
+      "note": "The old pale tiled wall continued above the frame. A flush brown door and two tall lower windows replaced the recessed entrance and broad garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powhattan-four-lights",
+        "model": "bb32262bca03f5cf402ed07ebc1e5baf2fbc79993b5b791717fcb346111f0786",
+        "note": "Built a low olive front with vertical boards, a shallow sloping roof and the taller upper floor set back from the eave. Added four white-trimmed windows, a glazed garage, inset entrance and bamboo. The game terrain at the entrance is about one metre above the surveyed sidewalk. Mapillary views 2166138546910633 and 362677452854943 by marker_geo show the front on 10 October 2023. Camera adjustment 3.31 m.",
+        "registration": {
+          "source": "31448bb65c7763a19fbfe514b6137f2094d55411bb23e6ee78e060eee7070473",
+          "x": -899.76,
+          "z": 5556.02,
+          "yaw": -1.3052906590852598,
+          "photoYaw": -1.3052906590852598,
+          "zoom": 1,
+          "recordedX": -901.59,
+          "recordedZ": 5553.26
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "bb32262bca03f5cf402ed07ebc1e5baf2fbc79993b5b791717fcb346111f0786",
+          "use": "Residential DAGid_27024_20261208. The private garage, recessed pedestrian entrance and row of upper windows agree with the recorded residential use.",
+          "doors": "A narrow left entrance with a pale frame and dark glazed insert sits between bamboo clumps. The wide garage at the right has four columns, three glazed rows and a solid lower row.",
+          "windows": "Four large white-framed lights sit in olive vertical siding under a projecting eave. The taller roof stands back from the street.",
+          "roof": "The modeled setback upper roof matches the 2023 USGS median of 60.17 m from 41 returns in the sampled strip.",
+          "access": "Reached the entry at (-900.25, 5548.00), garage at (-896.77, 5549.45). Walked back to the start of each approach. Walked over 23 m each way on the north sidewalk and over 31 m each way on the south sidewalk of Powhattan."
+        }
+      }
+    },
+    {
+      "id": "0090386",
+      "segment": "10723000",
+      "angle": 4,
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "7a686788f2182b50677690cc9cb4d7e65fdb6688d7b537cabb2e5872c6cb7fec",
+      "date": "2023-10-10",
+      "photo": "025504ffa9356bf267c28182a70a545c9a3470994ed8e16039d00a1876429c80",
+      "model": "6c310b331c125d85ad314a1dbc2e5245683e2a12df7f671afade7b0173e545da",
+      "yaw": -1.1328960321129724,
+      "note": "The game showed two upper rows of dark windows over a plain tan door and gray garage with top lights. The brick piers and arched grille were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powhattan-brick-piers",
+        "model": "ed542a59b09ed04aab9b3a1fc6732170b7575268491ff0a3ca3247339a13a652",
+        "note": "Replaced the front with cream lap siding, three white slider groups, brick piers, light stone band, recessed entry grille and paneled garage. The ornamental metalwork and stone joints are simplified. The approach ends outside the closed grille. Mapillary views 987225999052864 and 291559007122011 by marker_geo show the front on 10 October 2023. Camera adjustment 3.85 m.",
+        "registration": {
+          "source": "7a686788f2182b50677690cc9cb4d7e65fdb6688d7b537cabb2e5872c6cb7fec",
+          "x": -893.08,
+          "z": 5557.89,
+          "yaw": -1.1328960321129724,
+          "photoYaw": -1.1328960321129724,
+          "zoom": 1,
+          "recordedX": -894.88,
+          "recordedZ": 5554.49
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ed542a59b09ed04aab9b3a1fc6732170b7575268491ff0a3ca3247339a13a652",
+          "use": "Residential DAGid_27023_20261208. A separate entrance beside the broad garage and the curtained upper windows agree with residential use.",
+          "doors": "The pale paneled entrance behind a dark grille is at the left between red brick piers. A broad cream sectional garage sits to the right below a pale stone band.",
+          "windows": "Three groups of white sliders have narrow side panes around broad central panes. Horizontal siding fills the wall below and between the windows.",
+          "roof": "The modeled setback upper roof matches the 2023 USGS median of 59.87 m from 33 returns in the sampled strip.",
+          "access": "Reached the grille at (-892.25, 5550.35), garage at (-888.54, 5551.19). Walked back to the start of each approach. Walked over 23 m each way on the north sidewalk and over 31 m each way on the south sidewalk of Powhattan."
+        }
+      }
+    },
+    {
+      "id": "0036997",
+      "segment": "10723000",
+      "angle": 4,
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "c1d8e943308e3f08e1521a914f99248014bc4b1cd94c2ab0f497cff04a65e67e",
+      "date": "2023-10-10",
+      "photo": "a649d06dd257340a2906159bf9780f1bc3704299d0c7271512ee77fc6a5655e7",
+      "model": "f0363b785a97d7bfe16ca2f58b020bd5073417a959b7dbc13e3986eab3c4bd86",
+      "yaw": 1.673708333393017,
+      "note": "The short gray wall had a left door and two tall ground windows. It omitted the garage and the raised dark window band.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powhattan-dark-surround",
+        "model": "8b442d9860bc79d12463972e9919011f2f6fddb41e1134a2943a368e92f4f33f",
+        "note": "Added the beige wall, projecting upper story, dark horizontal surround, two broad windows, high garage lights and recessed right entrance. The tree is in a different position in the game. The upper glazing and entry leaf are partly hidden in both photographs. Mapillary views 6428654180574072 and 2076561236038635 by marker_geo show the front on 10 October 2023. Camera adjustment 3.42 m. The modeled flat roof matches the 2023 USGS median of 56.35 m from 38 returns in the sampled strip. Reached the garage at (-878.60, 5568.59), entry at (-882.45, 5568.50). Walked back to the start of each approach. Walked over 23 m each way on the north sidewalk and over 31 m each way on the south sidewalk of Powhattan.",
+        "registration": {
+          "source": "c1d8e943308e3f08e1521a914f99248014bc4b1cd94c2ab0f497cff04a65e67e",
+          "x": -879.17,
+          "z": 5560.3,
+          "yaw": 1.673708333393017,
+          "photoYaw": 1.673708333393017,
+          "zoom": 1,
+          "lowRise": true,
+          "recordedX": -880.88,
+          "recordedZ": 5557.34
+        }
+      }
+    },
+    {
+      "id": "0105100",
+      "segment": "10723000",
+      "angle": 4,
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "def760376295cb4b706bfaf17370a1282cf17e6d458c31098e995620e8e01ee1",
+      "date": "2023-10-10",
+      "photo": "f8a01e64767908efb6e97e1899c685d19f2739df70b92a5bea27f60eec52f728",
+      "model": "1bb279bc0465c5b9dc2f7dd713c5fffe20c056882ebb80a3f60396bc9c066ff8",
+      "yaw": 1.9855835024686734,
+      "note": "A short flat wall had a blue door and a single window without the dark fence or pitched roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powhattan-gray-cottage",
+        "model": "189679dbdab6d5d2f501f39ddb60191214c776a9e972d4b3c856b6254effabec",
+        "note": "Added the gray cottage, a shallow street-facing roof below the higher gable, centered pale door, paired dark-trimmed sliders and black fence. The tree and fence conceal the lower door and the actual entrance through the fence. The opening and threshold positions are estimates. Mapillary views 851334919916559 and 714288707216861 by marker_geo show the front on 10 October 2023. Camera adjustment 3.87 m. The modeled gable ridge matches the 2023 USGS median of 56.69 m from 14 returns in the sampled strip. Reached the entry at (-872.32, 5573.88). Walked back to the start of each approach. Walked over 23 m each way on the north sidewalk and over 31 m each way on the south sidewalk of Powhattan.",
+        "registration": {
+          "source": "def760376295cb4b706bfaf17370a1282cf17e6d458c31098e995620e8e01ee1",
+          "x": -866.95,
+          "z": 5562.94,
+          "yaw": 1.9855835024686734,
+          "photoYaw": 1.9855835024686734,
+          "zoom": 1.42,
+          "lowRise": true,
+          "recordedX": -868.65,
+          "recordedZ": 5559.46
+        }
+      }
+    },
+    {
+      "id": "0127772",
+      "segment": "10351000",
+      "angle": 4,
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "def760376295cb4b706bfaf17370a1282cf17e6d458c31098e995620e8e01ee1",
+      "date": "2023-10-10",
+      "photo": "79bd5b0c0af0dd3a52e27d819898f02777dc730b049f18814198b07a3864680d",
+      "model": "2a00695bcbe920726faa544a3a3340d0484fea7a163e0a7da95131b56602cd5b",
+      "yaw": 1.3466836318616877,
+      "note": "The game showed a pale flat front with six regular windows and no visible entrance. The gable and the long exterior stair were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powhattan-blue-gable",
+        "model": "c19f82a8592f99713953e8822a98e49d46a2573e6e298c6681f7119ed7089263",
+        "note": "Added blue lap siding, a narrow attic sash, white window casings, a central dark door and the blue stair with white rails. The five measured high returns constrain the ridge. The view from 1034776744217232 confirms the entrance and small upper door lights. Mapillary views 851334919916559 and 714288707216861 by marker_geo show the front on 10 October 2023. Camera adjustment 3.87 m.",
+        "registration": {
+          "source": "def760376295cb4b706bfaf17370a1282cf17e6d458c31098e995620e8e01ee1",
+          "x": -866.95,
+          "z": 5562.94,
+          "yaw": 1.3466836318616877,
+          "photoYaw": 1.3466836318616877,
+          "zoom": 1.32,
+          "lowRise": true,
+          "recordedX": -868.65,
+          "recordedZ": 5559.46
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c19f82a8592f99713953e8822a98e49d46a2573e6e298c6681f7119ed7089263",
+          "use": "Residential DAGid_27592_20261208. The raised entrance, exterior stair, sash windows and front garden match a residence facing Powhattan at Peralta.",
+          "doors": "The dark blue front door with small lights at the head is raised above the front garden. A straight exterior flight and short landing with white rails reach it.",
+          "windows": "A paired left sash and single right sash flank the entry on the blue front. White casings frame the upper and lower windows and a narrow attic opening sits in the gable.",
+          "roof": "The modeled gable ridge matches the 2023 USGS median of 57.92 m from 5 returns in the sampled strip.",
+          "access": "Reached the top landing at (-862.10, 5578.27). Walked back to the start of each approach. Walked over 23 m each way on the north sidewalk and over 31 m each way on the south sidewalk of Powhattan."
+        }
+      }
     }
   ]
 }

@@ -159,6 +159,13 @@ For each linked node, record the result of the visual corner and crossing review
 | 1580 Pacific at Polk | 1,499 | 0 | Restored the occupied corner at 1580 Pacific. Checked nine approaches, 39 m along Polk and 41 m along Pacific. The garage and walk-up fronts are estimates. |
 | North Esmeralda at Bradford | 1,502 | 3 | Three of five Esmeralda fronts passed. Checked 16 approaches and both directions along the north sidewalk. |
 | Bradford, Esmeralda and Peralta | 1,502 | 0 | Restored the east crossing. Six walks passed and 21105000 meets the curb threshold. |
+| Powhattan from Bradford to Peralta | 1,505 | 3 | Two north Powhattan fronts passed. Checked the grille and the north sidewalk in both directions. |
+
+## Powhattan from Bradford to Peralta
+
+On [north Powhattan](http://127.0.0.1:5175/blocks.html#060750251002011) and the [opposite frontage](http://127.0.0.1:5175/blocks.html#060750251003001), rebuilt five homes and verified three from October 2023 photos. Tested eight approaches and returns including a 2.50 m stair climb. Walked 23.45 m on the north and 31.72 m on the south in each direction. Trees and fencing obscure two entrances.
+
+Olive siding ([before](../public/audit/changes/powhattanolive-before.png), [after](../public/audit/changes/powhattanolive-after.png)) · Powhattan brick piers ([before](../public/audit/changes/powhattancream-before.png), [after](../public/audit/changes/powhattancream-after.png)) · Powhattan gate ([before](../public/audit/changes/powhattangray-before.png), [after](../public/audit/changes/powhattangray-after.png)) · Blue stair landing ([before](../public/audit/changes/powhattanblue-before.png), [after](../public/audit/changes/powhattanblue-after.png))
 
 ## Bradford, Esmeralda and Peralta
 
