@@ -397,6 +397,8 @@ import { pacificRow, pacificRowSite } from './pacificRow'
 import { pacificNext, pacificNextSite } from './pacificNext'
 import { jonesCorner } from './jonesCorner'
 import { pacificNext2, pacificNext2Site } from './pacificNext2'
+import { pacificTrees, pacificCanopies } from './pacificTrees'
+import { pacificNext7, pacificNext7Site } from './pacificNext7'
 import { pacificNext6, pacificNext6Site } from './pacificNext6'
 import { pacificNext5, pacificNext5Site } from './pacificNext5'
 import { pacificNext4, pacificNext4Site } from './pacificNext4'
@@ -982,6 +984,7 @@ function architecture(
         pacificNext(batch, item, near, near && pacificNextSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         jonesCorner(batch, item, near) ??
         pacificNext2(batch, item, near, near && pacificNext2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        pacificNext7(batch, item, near, near && pacificNext7Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext6(batch, item, near, near && pacificNext6Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext5(batch, item, near, near && pacificNext5Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext4(batch, item, near, near && pacificNext4Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
@@ -2128,6 +2131,7 @@ export class CityWorld {
               // Keep it in the planting strip on the low wing instead.
               : key === '-31_22' ? trees.map(([x, z]): Point =>
                 x === -7667.6 && z === 5629.4 ? [-7676.57, 5631.65] : [x, z])
+              : key === '-4_-3' ? pacificTrees(trees)
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
@@ -2597,6 +2601,7 @@ export class CityWorld {
         for (const tree of ['-374.7,-489.8', '-374.7,-486.2', '-371.9,-486.1', '-371.9,-489.5'])
           limits.set(tree, 0.65)
       }
+      if (key === '-4_-3') pacificCanopies(limits)
       if (key === '0_-2') nobRow6Canopies(limits)
       if (key === '-2_-1') {
         limits.set('-337.63,-210.9', 0.47)

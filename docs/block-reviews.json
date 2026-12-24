@@ -407,5 +407,17 @@
     "checked": "Yellow bars replace the white ones on the north leg at Pacific.",
     "open": "Verify signs, signals, ramp positions and the remaining perimeter.",
     "evidence": "https://www.mapillary.com/app/?pKey=540062054263290"
+  },
+  "060750110021000": {
+    "name": "Pacific from Larkin to Morrell",
+    "checked": "Five of seven Pacific fronts west of Morrell passed. Tested walking, running and the Larkin stair landing.",
+    "evidence": "https://www.mapillary.com/app/?pKey=505209154690801",
+    "open": "Check the shadowed Larkin landing, modern house entrance and roof levels, side walls and remaining perimeter."
+  },
+  "060750110021003": {
+    "name": "Pacific from Morrell to Hyde",
+    "checked": "Four of eight Pacific fronts passed. Checked entrances, canopies and sidewalk travel in both directions.",
+    "open": "Check restaurant and garage use against parcel records, obscured entrance at 0095630, wine bar return on Hyde, sapling and remaining perimeter.",
+    "evidence": "https://www.mapillary.com/app/?pKey=529976825406332"
   }
 }

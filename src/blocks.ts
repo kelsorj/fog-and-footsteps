@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110021000',
+    image: 'larkinstairs',
+    title: 'Larkin landing',
+    note: 'The paired handrails rise to a sheltered landing. The shadowed door still needs a closer view.',
+    id: '0015616',
+    shot: '505209154690801',
+  },
+  {
+    code: '060750110021000',
+    image: 'morrellwhite',
+    title: 'Morrell corner',
+    note: 'A slender arched grille and horizontal siding meet the passage on the west corner.',
+    id: '0078805',
+    shot: '813984743199377',
+  },
+  {
+    code: '060750110021003',
+    image: 'mintarches',
+    title: 'Mint arches',
+    note: 'Dark green trim surrounds arched windows above the three ground-floor openings.',
+    id: '0047498',
+    shot: '529976825406332',
+  },
+  {
+    code: '060750110021003',
+    image: 'pacificpinkgate',
+    title: 'Pink frontage',
+    note: 'The paneled garage sits beside a deep arch with a looping metal gate.',
+    id: '0049594',
+    shot: '1319012288949263',
+  },
+  {
+    code: '060750110021003',
+    image: 'pacific1408',
+    title: '1408 Pacific',
+    note: 'A black awning and its lamps run beneath the shallow balcony.',
+    id: '0054520',
+    shot: '831081974634749',
+  },
+  {
     code: '060750110023000',
     image: 'hydepaint',
     title: 'Hyde yellow crossings',

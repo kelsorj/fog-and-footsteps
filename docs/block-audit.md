@@ -150,6 +150,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Jackson from Hotaling to Sansome | 1,477 | 7 | Of eight fronts in three blocks, seven passed. Tested 30 stops and 20 walks. At 463 Jackson the storefront and side return passed. |
 | South Ripley west of Alabama | 1,478 | 1 | Nine Ripley fronts compared, one passed. Tested 20 approaches, returns and both directions of the south sidewalk. |
 | Pacific and Jackson crossings | 1,478 | 0 | Tested crossings and both sidewalks on Hyde. Checked the narrow alley approaches and updated the vehicle routes. |
+| North Pacific from Larkin to Hyde | 1,487 | 9 | Five of seven Pacific fronts west of Morrell passed. Tested walking, running and the Larkin stair landing. |
+
+## North Pacific from Larkin to Hyde
+
+On Pacific from [Larkin](http://127.0.0.1:5175/blocks.html#060750110021000) past [Morrell](http://127.0.0.1:5175/blocks.html#060750110021003) to Hyde, compared 15 buildings in 34 views from 31 panoramas. Nine passed all five checks. Adjusted tree positions, stair geometry and roof heights. Tested 369 movements along 123 m of sidewalk, including approaches to 29 closed entrances. Aligned cameras with visible wall seams to correct position drift of 2.40 to 5.67 m.
+
+Larkin landing ([before](../public/audit/changes/larkinstairs-before.png), [after](../public/audit/changes/larkinstairs-after.png)) · Morrell corner ([before](../public/audit/changes/morrellwhite-before.png), [after](../public/audit/changes/morrellwhite-after.png)) · Mint arches ([before](../public/audit/changes/mintarches-before.png), [after](../public/audit/changes/mintarches-after.png)) · Pink frontage ([before](../public/audit/changes/pacificpinkgate-before.png), [after](../public/audit/changes/pacificpinkgate-after.png)) · 1408 Pacific ([before](../public/audit/changes/pacific1408-before.png), [after](../public/audit/changes/pacific1408-after.png))
 
 ## Pacific and Jackson crossings
 
