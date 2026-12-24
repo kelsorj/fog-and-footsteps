@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750131013004',
+    image: 'pacificfranklinblue',
+    title: 'Blue corner on Franklin',
+    note: 'The bay and arched light face the sidewalk above a low garden wall.',
+    id: '0010666',
+    shot: '1562986837477656',
+  },
+  {
+    code: '060750131013004',
+    image: 'pacific1770',
+    title: '1770 Pacific',
+    note: 'The numbered black canopy leads to an inset entrance. The sidewalk stays open between the posts and the curb.',
+    id: '0004982',
+    shot: '2149078011952596',
+  },
+  {
+    code: '060750131013004',
+    image: 'pacificstonearch',
+    title: 'Pacific stone arch',
+    note: 'The grille is set back beneath the arched stone surround.',
+    id: '0019783',
+    shot: '525187636154462',
+  },
+  {
+    code: '060750131013004',
+    image: 'pacificaptstair',
+    title: 'Apartment stair on Pacific',
+    note: 'The garage and entrance stair meet the sloping walk at different levels.',
+    id: '0013581',
+    shot: '4466747190044662',
+  },
+  {
     code: '060750110021002',
     image: 'vannessgables',
     title: 'Van Ness twin gables',

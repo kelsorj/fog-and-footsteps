@@ -467,5 +467,11 @@
     "checked": "Four east fronts compared. Three passed. Checked the stairs, garage approaches and sidewalk in both directions.",
     "open": "Confirm the lower opening and upper windows behind the tree at 0106135 and check the remaining perimeter.",
     "evidence": "https://www.mapillary.com/app/?pKey=349454784250743"
+  },
+  "060750131013004": {
+    "name": "Pacific Avenue between Franklin and Van Ness",
+    "checked": "Four of eight fronts passed. Checked all 17 approaches and three sidewalks in both directions.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1562986837477656",
+    "open": "Confirm ground windows at 0009614, the gate behind the palm at 0121738, the entry at 0007913 and corner business use at 0003548. Review the rest of the block and both junctions."
   }
 }

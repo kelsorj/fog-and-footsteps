@@ -426609,6 +426609,740 @@
           "access": "Reached the door between both planters with a 0.332 m contact offset. All three approaches returned within 1.5 cm. Three sidewalk lines cleared more than 75 m each way. The closer unsteered uphill line clears this wall and catches farther uphill at z −529.04."
         }
       }
+    },
+    {
+      "id": "0010666",
+      "segment": "5831000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "188956dc496b67394f6aea425e506ae280f26f6d25ce5831bb62242b821e826e",
+      "date": "2022-06-08",
+      "photo": "df5b226db4ccdc33510a4241e637d800f954a37f6c67e2811d523f0160c7132e",
+      "model": "cf7b4ac708c10099907b975c8c458a68b82957e10eee7af83a673fb74ad122cb",
+      "yaw": -1.6248088,
+      "note": "The corner was a mottled three-level block with two doors on the sidewalk and windows across the position of the stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-a0",
+        "model": "4d40f82efd387167dc40adf54658c0f2219d76ea3b3846aabf17460dca7643a7",
+        "note": "Two blue stories with paired projecting bays sit behind a low garden wall. A single dark entrance opens off a short stair between the bays. Mapillary 1562986837477656 by GoProMAX3M on 2022-06-08. Camera adjusted by 2.47 m.",
+        "registration": {
+          "source": "188956dc496b67394f6aea425e506ae280f26f6d25ce5831bb62242b821e826e",
+          "x": -1303.76,
+          "z": -500.65,
+          "yaw": -1.6248088,
+          "recordedX": -1305.08,
+          "recordedZ": -502.74
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4d40f82efd387167dc40adf54658c0f2219d76ea3b3846aabf17460dca7643a7",
+          "use": "The city residential parcel has a single central entrance between paired bays with a separate low garden wing on the east.",
+          "roof": "Two levels rise to a broad projecting cornice. The low wing is at 63.39 m and the rear steps up to 70.81 m. The 2023 USGS front median is 69.37 m.",
+          "doors": "A short flight behind the low garden wall rises to the dark recessed entry beneath a rounded transom. The fine garden ironwork is simplified.",
+          "windows": "White trim surrounds two blue angled bay stacks and the central arched light above a short rail. A third bay turns onto Franklin.",
+          "access": "Walked and ran Pacific in both directions. Climbed the front steps to the recessed entry and returned. Walked Franklin both ways for 29.25 m, clearing the side bay where the old wall projected into the road."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0010666",
+      "segment": "5831000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "1f5af785e7add70938139d0b563271b5941f5fff3e044c1db73fcb5182880d91",
+      "date": "2022-06-09",
+      "photo": "7a8f67b5954f990cb06a6c08c813a0f78d3db9c016d514e25161032c72c62cc4",
+      "model": "f9d134c8f330433fab1e3c759a2a3ff1d41b364b78ff7f2867bb4b5ac56c3622",
+      "yaw": -1.7007579,
+      "note": "The tall corner filled the garden and had flat glazing in place of an arched upper light.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-a1",
+        "model": "554272396cf1d028e417541ec04d38de6f2722e132a4183e41f1776a487e97ad",
+        "note": "A narrow upper arch and a small rail stand above the entrance. The two projecting bays carry white cornice trim. Mapillary 1125216284827337 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.50 m."
+      },
+      "view": "Street view from Pacific and Franklin from the opposite curb"
+    },
+    {
+      "id": "0010666",
+      "segment": "5831000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "d834a9301c837f960cef29a56964369f02c84164073b4536f3c7519f2f327556",
+      "date": "2021-08-05",
+      "photo": "25128431a3fbb509c7f79752c48281b8cf4b3a0d1b8af1f80f9aa9afe26e42fd",
+      "model": "9f630777eb4165e06cd2d8e2a897ff56e3c3e5773e7dff22d1dfd27e0b1411fd",
+      "yaw": -1.8543226,
+      "note": "A third tall bay occupied the east wing and the low wall and garden were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-a2",
+        "model": "ebb91f15092141bed06bec3064beecd1bb50310ae6f408d3e0796325d98f1274",
+        "note": "The main cornice ends above the second bay. The east wing sits below it, behind the garden. The vehicle in the older view obscures part of the frontage. Mapillary 995660364542486 by WavyPanels on 2021-08-05. Camera adjusted by 2.00 m."
+      },
+      "view": "Street view from Pacific and Franklin past the parked car"
+    },
+    {
+      "id": "0010666",
+      "segment": "5831000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "5d991581ce84b9149899a4603504039d884174b19fcbb86c212361e95c5e0c70",
+      "date": "2022-06-08",
+      "photo": "2cd3303364fd0f3ffdb92940ad8d0a458057fecf44b60a806e0439e04b0c8153",
+      "model": "aba39b23d8b0accf780b2ae7014ce5989d2fc151310e365be68ac731855062d3",
+      "yaw": -1.8908839,
+      "note": "A stack of tall windows filled the space of the separate low garden wing and its gable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-a3",
+        "model": "f488d1b7b01555deae1d8e9299cde200cd81d4107c370a2b19ce3c11e47383b2",
+        "note": "The wing steps down to 63.39 m. A short triangular trim piece sits over a bank of glazing. The planted edge is approximate. Mapillary 1501513910368935 by GoProMAX3M on 2022-06-08. Camera adjusted by 0.46 m."
+      },
+      "view": "Street view from Pacific and Franklin toward the low east wing"
+    },
+    {
+      "id": "0010666",
+      "segment": "5831000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "d9ae1c9bb6e53cc21508d5f136b75cd76bdca3e17e65207122ef83fd918f5ea9",
+      "date": "2022-06-10",
+      "photo": "2a917ade06b4f9bc4af8ce4671cf6609af7d678004ab6c1f25db07060e5c54e6",
+      "model": "7b99938badef7f9780a8595c8db56bda57afeee0bf31dad9bbe1de89ec510fda",
+      "yaw": -0.1107511,
+      "note": "A tall projection ran to street level at a door instead of the blue bay and narrow lights beside it.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-a4",
+        "model": "d4ab2fc03f8091de8e0db9b6cad73342dfdcb786326e32ace61d6d26b31033de",
+        "note": "The blue side wall sits at x −1310.20. The projecting window is farther north than the narrow stacked lights. The survey resolves clear sidewalk beneath the projecting trim. Mapillary 152451734172443 by GoProMAX3M on 2022-06-10."
+      },
+      "view": "Street view from Pacific and Franklin from Franklin looking southeast"
+    },
+    {
+      "id": "0010666",
+      "segment": "5831000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "f5de05ce2b0db242b12ca02d48cf3e9f193a6ad312153ced6f8c4b5a74c5686d",
+      "date": "2026-10-05",
+      "photo": "bd562957ec065ca0998c7dfa4e3930c2870ce667708e4436dcb8d8a24bce09bb",
+      "model": "c3ffcfee5e1e4849f44db8ebfb3d450af33920eaa396e266ed9fa968369a40ba",
+      "yaw": -0.0057251,
+      "note": "The corner wall projected into Franklin and omitted the setback north of the bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-a5",
+        "model": "ae833bd8f1b88d5f44e66c1bee0266908daceea3e966c8875db15a1832994f5f",
+        "note": "The projecting bay reaches x −1311.30. The back wall steps in to x −1308.45 north of the bay. The parked vehicles hide the lower part of the photograph. Mapillary 1410494500888312 by marker_geo1 on 2026-10-05."
+      },
+      "view": "Street view from Pacific and Franklin from Franklin facing the bay"
+    },
+    {
+      "id": "0004982",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "cf7fba35e42faf5cd6591df0121158cd6530b167bb458083836611185d2a0bca",
+      "date": "2022-06-08",
+      "photo": "f758d03253f02dcf0d09c7511f61da0fd1b64147518097d0aad5eb011ed1522a",
+      "model": "94b84e0dbadb5a621814cd6dde67d45a391212148886672d83d2f01c20d05ffe",
+      "yaw": -1.6315182,
+      "note": "The entire approach was a flat wall with high dark lights and no central entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-b0",
+        "model": "c58619b6014e52561355e99958b0a2a6f9737fa93dec649136175539efddd34e",
+        "note": "The covered approach leads to steps and recessed doors below the escape. There is a clear walking line behind the posts near the curb. Mapillary 5961101017255803 by GoProMAX3M on 2022-06-08. Camera adjusted by 1.50 m."
+      },
+      "view": "Street view from 1770 Pacific beneath the black canopy"
+    },
+    {
+      "id": "0004982",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "058163771c8840010f9ed0e1d2d80f10aa861793d950721deac0c5128740d5be",
+      "date": "2022-06-09",
+      "photo": "663ce64c1a3a309ef67b792ccfd6f7bd56a61fe416371e33efb369975be501b0",
+      "model": "947517796ad62378d8af3182db76e7c2d2c7240cdfe512b0ef5e4923fd9aea99",
+      "yaw": -1.5714491,
+      "note": "Three residential doors and repeated dark windows replaced the central hood and planted gray base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-b1",
+        "model": "90e1cad36d7a1fb8ec851b14fd379854f18b94ffbf58dd7e36bf97fad2a36540",
+        "note": "The black canopy reads 1770 Pacific and projects from the recessed center between two planted beds. The end and center windows project above the base. Mapillary 2149078011952596 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.44 m.",
+        "registration": {
+          "source": "058163771c8840010f9ed0e1d2d80f10aa861793d950721deac0c5128740d5be",
+          "x": -1283.96,
+          "z": -495.42,
+          "yaw": -1.5714491,
+          "recordedX": -1284.47,
+          "recordedZ": -498.82
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "90e1cad36d7a1fb8ec851b14fd379854f18b94ffbf58dd7e36bf97fad2a36540",
+          "use": "The black 1770 Pacific canopy identifies the central apartment lobby on the city residential parcel.",
+          "roof": "Three upper rows and their projecting end windows span a tall gray base. The roof stands 3.32 m above the original tile estimate. The 2023 USGS front median is 74.05 m.",
+          "doors": "A short staircase under the numbered entrance tunnel reaches recessed paired doors. A separate metal gate stands at the east end.",
+          "windows": "Four projecting window groups have pale trim and horizontal divisions. A dark metal escape links the levels above the entrance between the two middle bays.",
+          "access": "Walked and ran Pacific in both directions. Passed behind the canopy posts, reached the doors up the steps and returned. Reached the side gate separately."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0004982",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "872f10d6b107ed157fd68a33c1fd051db794ff93070195f14b76ffe6b2253893",
+      "date": "2021-08-05",
+      "photo": "41cf4706daf42aee18846322b9d4ad5bf9b54ec9b13f0604ecd0526a1254f7dc",
+      "model": "5ee5c7624cf0d3be0788918189096c3a9bd7f2fdf0a5985d26687c7e750659f5",
+      "yaw": -1.6293758,
+      "note": "Uniform dark glazing replaced the four projecting stacks and the central ladder.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-b2",
+        "model": "5b5e19159395b489ec7b8668f47d78440cb74bf917a0c97f52a28d8381b2d344",
+        "note": "A narrow escape links three upper rows between the two middle bays. The older cars hide much of the low planted edge. Mapillary 2915868358630464 by WavyPanels on 2021-08-05. Camera adjusted by 2.00 m."
+      },
+      "view": "Street view from 1770 Pacific past the parked cars"
+    },
+    {
+      "id": "0004982",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "58ed5e0787a6eeaeab2305bd8ed835451d3457c7b5da5143b0b24b16c31c9771",
+      "date": "2022-06-09",
+      "photo": "6f3774f32a6b2ef66f52fddd3e5bb16fca402ab3d66bf9d0012843e5a5f77865",
+      "model": "3859de983f926a42fb5889ebce8d0ea3bf498df0a943fbd6cd2cc8ea6ddac3d4",
+      "yaw": -1.5650119,
+      "note": "The game closed the gap beside the gray base and omitted its separate iron gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-b3",
+        "model": "431a2c95cef470a141e1e53de37e0c25d07d3fd53bb7ed253ac5207ca655e99d",
+        "note": "A narrow gate occupies the setback to the brick building. The planted strip ends before it. The adjacent corner windows project overhead. Mapillary 702319177978940 by GoProMAX3M on 2022-06-09. Camera adjusted by 1.95 m."
+      },
+      "view": "Street view from 1770 Pacific toward the brick building"
+    },
+    {
+      "id": "0009614",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "5180e1b06f11f90f090f7a05e5d0ecf7ea70718427448b0d2746da8df257cd1e",
+      "date": "2022-06-08",
+      "photo": "b5351a3c1a8e6873d41036a6b88e0603f73748df2dce29cc224b03739d6f709b",
+      "model": "8a3d2e7d900be17b0be8aa57f0bf169d2be00c3cba443f643833eefb43faac4f",
+      "yaw": -1.8428471,
+      "note": "A pale wall and square doors replaced the dark brick frontage and recessed arch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-c0",
+        "model": "90c7886b8f4da2fd664db2eefab155beba32f60fde76e63025243e1cb9f6dc52",
+        "note": "The brick base has a raised entrance beneath an arch, with paired arched lights above small basement openings to the east. The number of arched lights remains uncertain under the trees. Mapillary 435218758813318 by GoProMAX3M on 2022-06-08. Camera adjusted by 1.15 m."
+      },
+      "view": "Street view from Pacific at the brick apartments facing the dark arch"
+    },
+    {
+      "id": "0009614",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "eea1b26aa28655f128ccce0ea49816de1e48eecd30d213751caf7ca7c06b0ba3",
+      "date": "2022-06-08",
+      "photo": "649471f048c670ac079b6e490ed285f219f2d0cb385a6d372cc4faa6f533f27e",
+      "model": "eaab54bdac4110445680f85dd88d28108ff9614d8bd96cac03b67ae1e2f69015",
+      "yaw": -1.5803769,
+      "note": "The west end had two light framed doors instead of a broad gray garage opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-c1",
+        "model": "d9a6c0de416b32f5c2347ba44233c08970877c7bfa44460e1dfdfafcd2c7dce7",
+        "note": "A dark divided garage sits below a framed stack of windows. The tree hides part of the entrance beside it. Mapillary 534004151651585 by GoProMAX3M on 2022-06-08. Camera adjusted by 1.56 m."
+      },
+      "view": "Street view from Pacific at the brick apartments from beside 1770"
+    },
+    {
+      "id": "0009614",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "4b255cef8b57dcfdb2f07fa91e992d98535c919da9f865c8c6d554c3f6b9fb5d",
+      "date": "2022-06-09",
+      "photo": "5072af6002511c7189532036b36586d7fd53db9bd19e4aa97a1c950f8f4af58b",
+      "model": "c4225e6cda11b17e2d0833d3e3c62417fcf82b512e93bb0107b0631caf87e9d6",
+      "yaw": -1.385291,
+      "note": "Repeated narrow entrances and a flat upper wall replaced the brick pier and projecting window over the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-c2",
+        "model": "64850645d2fbcdd866b2e68166783ad86fa5b9a3e58525ae827204b1966bd13b",
+        "note": "The garage has a broad recessed shutter behind the west bay. The position of the upper panes remains uncertain behind the canopy. Mapillary 680799123599940 by GoProMAX3M on 2022-06-09. Camera adjusted by 1.30 m."
+      },
+      "view": "Street view from Pacific at the brick apartments across from the garage"
+    },
+    {
+      "id": "0009614",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "d9464da7d8e6dee0e6b03a9b517a9f4ab6e9f5a17723cd0203bf0b6e92093587",
+      "date": "2022-06-09",
+      "photo": "ec434a3c3dec475483e640becd8c7d2bad0084f25589498757ced05c185b840c",
+      "model": "386d4646d6bb743576151154a484f1906cb474d18f72663333ea0a127690e69e",
+      "yaw": -1.6884904,
+      "note": "Regular windows and a light stucco wall replaced the brick base with separate low arched openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-c3",
+        "model": "c95d34c35e250f696b93d61af1ebca5edc8babd355c53de142ef2031c3fedb93",
+        "note": "The upper bays follow the two visible edges of the brick frontage. The trees conceal some openings and the east end needs a clearer view. Mapillary 816018359509168 by GoProMAX3M on 2022-06-09. Camera adjusted by 2.29 m."
+      },
+      "view": "Street view from Pacific at the brick apartments looking past the parked car"
+    },
+    {
+      "id": "0019783",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "1bfe951220f73d7c571477d76364c5bbd3c27a165e80a4f2d2c9422b7bd00a7e",
+      "date": "2022-06-08",
+      "photo": "0fe868f02f0fbc0bd65c8fd6cbdd5b823b55ac475a5143fdc3ce2e43a96e5bca",
+      "model": "9ad7ad9cd29c2f62b8aa7db5d8dce2e5943560bcd549bdb5aac2ef40a6b3b679",
+      "yaw": -1.9121785,
+      "note": "A clear gap ran between the buff and gray buildings where a stone arch encloses a black grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-d0",
+        "model": "c582f6f749d2fbab97606b2a6cd0f322c3d53ced155b46a907c41ec62ea71e05",
+        "note": "The arch and gate close the mouth of the passage. A short rail stands above it. The passage beyond the grille remains outside the review. Mapillary 144838741645984 by GoProMAX3M on 2022-06-08. Camera adjusted by 1.74 m."
+      },
+      "view": "Street view from Pacific at the stone arch opposite the grille"
+    },
+    {
+      "id": "0019783",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "93132e0844db40124081ddcc2fdb100e63c1ffbb99dea9c493ad5f4271ddfbaa",
+      "date": "2022-06-08",
+      "photo": "04deff37127399e663894793ef3aa548e127a5f162c1ab542e04d89f2d8de657",
+      "model": "bb109f55a5ea2e3ab42094fa9d7fb00c6cb6f4a82557bece5c68092daf4ddd14",
+      "yaw": -1.4307208,
+      "note": "The lower left light stretched to grade and the side passage lacked its stone arch.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-d1",
+        "model": "7729d3ce60bd4609d47a8e087f670afb384aab0e2978e0525d7f3645300c233a",
+        "note": "Broad white trimmed ground windows align above the sloping base. Their small transom panes are separated from the main lights. Mapillary 5592305020848935 by GoProMAX3M on 2022-06-08. Camera adjusted by 2.18 m."
+      },
+      "view": "Street view from Pacific at the stone arch beside the brick building"
+    },
+    {
+      "id": "0019783",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "c88084f35babcbfa4865fbcf2eae86959de275d6de5a3d9b4557de3a8cac6478",
+      "date": "2021-08-05",
+      "photo": "c224fbb5b0b642c326b00ab1a340cd4f875b487ad5d762827ae4442da40179f6",
+      "model": "d7c9cf6a6d9ab2be3e93df68bdd725bceca22e2fd97d7dbf0e7ce740907c82e8",
+      "yaw": -1.8123909,
+      "note": "The three rows of windows ended at a blank wall with an open slot and no grille or iron landings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-d2",
+        "model": "f1887275cc61fc37bd8a1774ddd696ce65a77e6e350ceeca030c2df3747b6b6f",
+        "note": "Three pairs of divided windows end beside the arch. Iron landings sit in the recess along the upper east wall. Mapillary 1137510393408276 by WavyPanels on 2021-08-05. Camera adjusted by 1.71 m."
+      },
+      "view": "Street view from Pacific at the stone arch toward the upper stair"
+    },
+    {
+      "id": "0019783",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "b269f967cbe7c66eac0ed3169a1a3ae28c2532182bcbc35b88b0b7ff1e2f95c9",
+      "date": "2022-06-09",
+      "photo": "879766e5d1a34ea84a0f30eab0a3fdb4a8d1f5dafb5c7dba5ddc96ab583a6582",
+      "model": "06678daa7944cb37c923436c6f81d3e03eab4c6c688d9633756f93c0491ef1ed",
+      "yaw": -1.7257057,
+      "note": "The building stopped at its two window stacks and left a gap at the photographed gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-d3",
+        "model": "9fe4c8b719b487cc9aed41a9b47cfd4a2225e3b77ecc474a203299d91ddf290c",
+        "note": "The segmented stone surround extends across the narrow opening between the houses. The barred gate remains closed below the upper rail. Mapillary 525187636154462 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.49 m.",
+        "registration": {
+          "source": "b269f967cbe7c66eac0ed3169a1a3ae28c2532182bcbc35b88b0b7ff1e2f95c9",
+          "x": -1252.77,
+          "z": -495.58,
+          "yaw": -1.7257057,
+          "recordedX": -1253.61,
+          "recordedZ": -498.97
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "9fe4c8b719b487cc9aed41a9b47cfd4a2225e3b77ecc474a203299d91ddf290c",
+          "use": "The city residential parcel has a gated passage on its east side between the buff wall and the stepped cream apartments.",
+          "roof": "Three floors of equal window pairs rise to a narrow projecting cap. The adjoining arch stops just above the first floor. The 2023 USGS front median is 69.85 m.",
+          "doors": "A closed black grille fills the passage arch. Separate stone blocks frame the head and jambs and a low open rail caps the passage.",
+          "windows": "Each of the six broad openings has a divided transom over its main panes. Two iron landings project from the east return above the arch.",
+          "access": "Walked and ran Pacific in both directions. Reached the closed grille from the sidewalk and returned. The gate marks the limit of this check, with no assumed access through the passage."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0013581",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "0f77caa49bdd89d1eec0ef61e77846aaa8ad37cb823d550ae3c27635540886e1",
+      "date": "2022-06-08",
+      "photo": "1ee2b70c67635779a432c6a7cf9ebb1c621470522bda75a270b723817e1546aa",
+      "model": "f5962d7e8ddd1e586a04cd32da9b27e316c348eac2ce0c5e3e42c8b02fab1ea6",
+      "yaw": -1.3990032,
+      "note": "Two narrow doors at the bases of projecting walls replaced the recessed stair and single elevated doorway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-e0",
+        "model": "ad396fbbac65fbd25814ed0f62776788336def2f39c4141285bd6f1d31bac112",
+        "note": "The stair rises to a doorway between the two upper bays. A low hedge stands to its left and a separate garage to the right. Mapillary 882052066129480 by GoProMAX3M on 2022-06-08. Camera adjusted by 2.65 m."
+      },
+      "view": "Street view from Pacific beside the arch toward the central stairs"
+    },
+    {
+      "id": "0013581",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "07937079739354e0133c7461d49b8094370450b17df1fe502523985e97c11c66",
+      "date": "2022-06-09",
+      "photo": "a0306476ad39e41bf53cfc8eebf1f2ddcf73f4edd7e8e426593a529eaa19cb02",
+      "model": "8fd7f5b5ac3d0e5db310c50cedd67939b1a8f507afaaa029eea4f6ef41e05836",
+      "yaw": -1.514144,
+      "note": "Continuous projecting walls replaced the two suspended bays and iron landings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-e1",
+        "model": "c48cf6fb3e76e9f1bbe6a0df5cedca191d620f7475a23e8f61ba9c343af70e0a",
+        "note": "The two upper bays begin above ground windows. Pale ironwork and a diagonal stair connect the levels. Red edging follows the eaves. Mapillary 644755677343367 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.60 m."
+      },
+      "view": "Street view from Pacific beside the arch from the opposite curb"
+    },
+    {
+      "id": "0013581",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "07396d94fdb96d53c4a8db8d8293afde695cdd5c2e2cb376e89cebc2bfa9c9b7",
+      "date": "2021-08-05",
+      "photo": "435d4de1e16e5a181e1d3d1e5698823a13a6cf42da7d955bdada255596dfb7a7",
+      "model": "46b3aee0a5ccdf344c090ed9b3b21143f7c6952017f2c731d26768142aa01d8c",
+      "yaw": -1.9261548,
+      "note": "A house entrance stood against the sidewalk instead of the projecting garage and retaining wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-e2",
+        "model": "0ef444aec11831734c407139dcd88788219b0dc58605925dc69d40279e7552bc",
+        "note": "The tan garage stands in front of the right side below a short rail. The planted edge leaves the main steps open. Mapillary 4466747190044662 by WavyPanels on 2021-08-05. Camera adjusted by 3.05 m.",
+        "registration": {
+          "source": "07396d94fdb96d53c4a8db8d8293afde695cdd5c2e2cb376e89cebc2bfa9c9b7",
+          "x": -1241.26,
+          "z": -496.79,
+          "yaw": -1.9261548,
+          "recordedX": -1241.13,
+          "recordedZ": -499.84
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0ef444aec11831734c407139dcd88788219b0dc58605925dc69d40279e7552bc",
+          "use": "The residential building has a single raised entrance between a hedge and a private garage. The neighboring arch belongs to the passage on the uphill side.",
+          "roof": "Two suspended bay levels rise above a recessed ground floor. A narrow red edge caps each projecting bay. The 2023 USGS front median is 68.33 m.",
+          "doors": "A central stair reaches the dark recessed entrance. A separate tan garage shutter projects from the downhill base under a short guardrail.",
+          "windows": "Angled windows rise above two ground windows. A pale iron escape runs between the projecting stacks above the steps.",
+          "access": "Walked and ran Pacific in both directions. Climbed the central flight to the raised entrance and returned. Reached the garage separately and cleared both the hedge and the projecting garage wall."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0013581",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "bfe7b7c1658f7b25a6a0ea44680a3b85781508e02188d4812a6852328f05186c",
+      "date": "2022-06-09",
+      "photo": "007cbf83359749421acc4187563dca21a5f93e77676b494264c88c2c22cde931",
+      "model": "3fe776f83f09c18e2f43d7081d89357eecbc79fccce1837a66a774adade705f0",
+      "yaw": -1.6428283,
+      "note": "Narrow door panels at sidewalk height replaced the two upper bays, stair and separate garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-e3",
+        "model": "9ccca9753f0bb2426a429a84ff187df45f0dbcf411b407b1f05ac831b58e02e0",
+        "note": "A recessed doorway is reached from the central stairs. The garage has horizontal panels and a short guardrail. The fire escape stands above the entrance. Mapillary 111840758418995 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.49 m."
+      },
+      "view": "Street view from Pacific beside the arch looking past the palm"
+    },
+    {
+      "id": "0121738",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "9a83bd8524c72f571a72cd3551139574294f1e10d226ca6656de088a12d5f827",
+      "date": "2022-06-08",
+      "photo": "d38828e64c75b88956c55c216e9aa82c8555fa9ca61386b761982e1d36ff09f0",
+      "model": "368d36d49d456a339b1fd4eab377d64293f72fee258b225be8ff0bf3e8c1994b",
+      "yaw": -1.4841789,
+      "note": "A bare courtyard and tiny generic doors occupied the position of the palm, front fence and long stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-f0",
+        "model": "660fc2aae718e7e32954b5491d0435e7a11a4236129dcb0037631b275d2a0a87",
+        "note": "The house sits back behind a fenced yard. The stair rises to the east door. The palm and foreground trees conceal the precise entrance trim. Mapillary 2044192909111280 by GoProMAX3M on 2022-06-08. Camera adjusted by 1.77 m."
+      },
+      "view": "Street view from Pacific at the palm beside the west gatepost"
+    },
+    {
+      "id": "0121738",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "348250c75844b8f597e9af87c4ac2165e013e49cd5148e7d66e44a318a66bc2a",
+      "date": "2022-06-09",
+      "photo": "ea7b45fe063e0021f9c430ea77684dd53983cd95656c96fd1b3f411a5727ddd3",
+      "model": "d5cd78be7e17075539d29a1920579d95aed9cf0d35743ddb618656e2da04da62",
+      "yaw": -1.8374725,
+      "note": "A plain wall without the raised porch stood behind a vacant paved strip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-f1",
+        "model": "1497e572cb3feebc5a7e73f534cc3207a7cb42c689ac0d9c20908b918ad5ae67",
+        "note": "A low ridge runs north above the two-level house and its projecting front window. The survey places the ridge at 68.24 m. The van obscures the lower left fence. Mapillary 1439217693153265 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.76 m."
+      },
+      "view": "Street view from Pacific at the palm across the garden"
+    },
+    {
+      "id": "0121738",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "531f4836e4dbd8501c4f7e8f39ae058a1ecf0ca665cc9bc4d34382946d93197e",
+      "date": "2022-06-09",
+      "photo": "7db4f437e60aa74d4c455338b963d4ce44f4bb63d41582a73c4514e7273f11b7",
+      "model": "766bf5e2241be506f53a04a2bba79c930b3440ef95ca3ade1b56573bcdd933f2",
+      "yaw": -1.6493312,
+      "note": "A tree and continuous paving replaced the gate, steps and tall palm beside the narrower house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-f2",
+        "model": "d85734cb7f0e5eaf2a6438590d29648bb3e0ee5c3f22ac68d0431aec3629c665",
+        "note": "The fence closes the edge of the garden. The east stair and palm are set behind it. The exact latch and passage behind the fence remain open for review. Mapillary 1491909204641028 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.76 m."
+      },
+      "view": "Street view from Pacific at the palm toward the eastern boundary"
+    },
+    {
+      "id": "0007913",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "1639a0a85b429729abbd9c6cae1b26f5f278667c3be22704960f287f7b25250e",
+      "date": "2022-06-08",
+      "photo": "5bc1ea57ca6910f6cce850f5a305d25b97563195178846311668cc5ff7562c82",
+      "model": "2b2c41c624cdd2af901da3a62a421382df875d75ab2ec3da1fab1d5555ff6d71",
+      "yaw": -1.2579783,
+      "note": "Narrow individual doors under square windows replaced an elevated bay group, landing and barred entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-g0",
+        "model": "2c4ed216487deb490fa453fb4365a31a5e33b3902846f14d8c29f72ec61b13bf",
+        "note": "The three stacks of projecting bays begin above the lower windows. The escape is between the west and center stacks. The game trees hide more of the projecting windows than the trimmed trees in the photograph. Mapillary 509015587948052 by GoProMAX3M on 2022-06-08. Camera adjusted by 3.30 m."
+      },
+      "view": "Street view from Pacific at the cream apartments across the iron landing"
+    },
+    {
+      "id": "0007913",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "93df772c79b023fa04d1b68881afd0eb703e8de46efbfded37250729c15b9386",
+      "date": "2022-06-09",
+      "photo": "9616d68eac1491441518196c6692c048702b601f08ff0983d805962b9d076095",
+      "model": "1839e505d46f0c1e23815af5d201130b2ae9acfdd6e4f228027f875153b56754",
+      "yaw": -1.6635248,
+      "note": "The game repeated dark house doors instead of the continuous low cream wall and grille beneath the escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-g1",
+        "model": "2468e71fe618812a0b39f0b3de1180ed6eb6162c5fc46a86211ddb1506d5abfc",
+        "note": "The low wall breaks at a barred entrance and carries a narrow coping below the windows. The parked car and trees interrupt the view. Mapillary 1656023184832187 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.43 m."
+      },
+      "view": "Street view from Pacific at the cream apartments opposite the parapet"
+    },
+    {
+      "id": "0007913",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "f858268ed67dd4235fe84a6359916296ea82a47f3cefd3ae98233466725dcf6e",
+      "date": "2022-06-08",
+      "photo": "1c458c0f5eb73d2aed3df188ae014e86a4a2f48dd0e161154f16facc7e0071a2",
+      "model": "480aae4c7fb4180b8181ded896de6fd0a2376f8140a5944f145996b5b7de6a86",
+      "yaw": -1.6321228,
+      "note": "Plain doors filled the entrance grille and a square opening near the low east end.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-g2",
+        "model": "23bcae1bb9301c3ab88d45b6057c4c28b68aaf80b32b6f6cf3c2901a16c3fb1b",
+        "note": "The entrance has vertical bars. A small pale utility panel sits in the lower wall near the right edge. The tree crowns are larger in the game than in the photograph. Mapillary 194199636451338 by GoProMAX3M on 2022-06-08. Camera adjusted by 3.49 m."
+      },
+      "view": "Street view from Pacific at the cream apartments by the parking meter"
+    },
+    {
+      "id": "0007913",
+      "segment": "10148000",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "89b048da602ca4d67ab1b066ef17b2b70fe3412b14e9b371e133655f7a6bc851",
+      "date": "2022-06-09",
+      "photo": "eac7170401134397db191af89d31fb914ffb267ce0ebb46ae06d960c12ca8c15",
+      "model": "4e458834fde1faee432d6960a82e0b89093df504bcf53bd27d7a43a05bd9f484",
+      "yaw": -1.6047217,
+      "note": "The right side lacked the small white panel and the continuous base facing the passage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-g3",
+        "model": "7d3902f62ba11a4e4eeba7b665f590859233597f6d8b061dac5995a8eeb32210",
+        "note": "A pale panel is set into the base at the east end. The narrow space beside the next building remains visible. A truck hides the rear of the passage. Mapillary 651029909844397 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.91 m."
+      },
+      "view": "Street view from Pacific at the cream apartments toward Van Ness"
+    },
+    {
+      "id": "0003548",
+      "segment": "13163101",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "eb1df784fa8068acd63586ca17cf7a6d663545f7009b323df7c737ce242d33fa",
+      "date": "2022-06-09",
+      "photo": "36a6aaf1cec5f68e880f60c21068f63cea9e6fe4bebcf592005ac9f73092098b",
+      "model": "37e6f71a9182076e567a78a029f45309ef5f98cd1240d75c1ec2f42ab40b1c57",
+      "yaw": -1.3425573,
+      "note": "A regular row of dark windows covered the photographed blank ground wall and service opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-h0",
+        "model": "fcfd8bfa069ad209afb6d7384130378817261d2610ebb75f1d9cbf32508d3064",
+        "note": "Three projecting upper stacks rise above an orange belt. The ground face has a service door and high light. A red canopy covers the corner display. Mapillary 706062583972940 by GoProMAX3M on 2022-06-09. Camera adjusted by 3.90 m."
+      },
+      "view": "Street view from Pacific and Van Ness across the white frontage"
+    },
+    {
+      "id": "0003548",
+      "segment": "13163101",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "06fbf2fdb92710962e1ccf7b8223bd6021ce0d870fa85987af9bb75db2b03f3b",
+      "date": "2022-06-09",
+      "photo": "4c86f8119f990f73538b44d1db79c0ef4f2925dfdea3b5a51478e5f7e9d4c20f",
+      "model": "c8c74468eb1daab8855ffacbbd74ca191010a8e175c7b849eb39070fca6cbd4a",
+      "yaw": -1.5975756,
+      "note": "Dark shop lights repeated beneath a plain grid of windows with no orange cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-h1",
+        "model": "157dc977947946e3b4418934e32146f6f7d0b704a646e49303d5e294715bea41",
+        "note": "The pale upper wall steps forward at three window stacks. A deep orange edge follows the top and a narrower belt marks the base. Mapillary 1589628488174305 by GoProMAX3M on 2022-06-09. Camera adjusted by 4.26 m."
+      },
+      "view": "Street view from Pacific and Van Ness looking over the parked van"
+    },
+    {
+      "id": "0003548",
+      "segment": "13163101",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "0492b093cb59a932b936366b68cfc70ba25d8f4988ee677c042159122894bfcb",
+      "date": "2022-06-08",
+      "photo": "95c5c6bdc33a45d5fd3a28a4dd39643f114de4f97ade3f4b0e5637bf2db0e9a5",
+      "model": "39031e488ea2daefa9c1ccb7dbe1251db2bb524e40c05ff83515f592906afce0",
+      "yaw": -1.2192857,
+      "note": "A framed house door and broad windows replaced the pale service door with a high divided transom.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-h2",
+        "model": "05dbca11251f056bc9925033f35651f10c973afd0003e1a96b4ff4de49e1d9ab",
+        "note": "The service opening has a high dark transom and a gray plinth to either side. The small notices on the door are omitted. Mapillary 2386217611534409 by GoProMAX3M on 2022-06-08. Camera adjusted by 2.95 m."
+      },
+      "view": "Street view from Pacific and Van Ness toward the service door"
+    },
+    {
+      "id": "0003548",
+      "segment": "13163101",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "0eb690370a9e03db98e115152424dcd9f50563c954ab6502fc1a4e0377c0e85f",
+      "date": "2022-06-09",
+      "photo": "2fed1fa508bf982e02216b9b808cc8cb1728d40f00471f488044531287fbf5ba",
+      "model": "d85dc7ef6d2d63f2b078979d8c61edb306e0d461463cc2e4724c4442f8af7dc6",
+      "yaw": -1.7054964,
+      "note": "A glazed corner at street level omitted the red projecting canopy above the end display.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-h3",
+        "model": "1af18e41bb3da805db48424b551061a7ccdbc3a6a96eff14eba63376c7ef6639",
+        "note": "The red canopy returns around the corner above the gray base. No changes to the public crossing are counted here. Mapillary 946066663023823 by GoProMAX3M on 2022-06-09. Camera adjusted by 4.72 m."
+      },
+      "view": "Street view from Pacific and Van Ness from the crossing"
+    },
+    {
+      "id": "0003548",
+      "segment": "13163101",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "104c8705deb471cf07db6f1b68c5cd1953b89e02cd31c9eb2e45c4183e6de167",
+      "date": "2022-06-08",
+      "photo": "d271b783367ab731d78c8311d9a5705fe01c4ab63fad958402a5ffe92975a14d",
+      "model": "0f6290782cb47f22cb3c552bf247941b69889710436e2533da59044fd739be88",
+      "yaw": 3.1252624,
+      "note": "A high row of domestic windows replaced the corner entrance and glazed food displays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-h4",
+        "model": "c921a4c4a2879c11ff18798d130adf736ced062e51d0784368d0c7b15d13509e",
+        "note": "The entrance is set back under the red hood beside a broad dark display with colored panels. The small menu images are simplified. Mapillary 505344181623159 by GoProMAX3M on 2022-06-08."
+      },
+      "view": "Street view from Pacific and Van Ness from Van Ness facing the corner entrance"
+    },
+    {
+      "id": "0003548",
+      "segment": "13163101",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "9a738203f8694876216c0162ada1a28495ff79189f320a6662406ce4e81b0db0",
+      "date": "2022-06-08",
+      "photo": "09ac499bb9eb48bead0ab8911f1571594f483a54331d70d2bac8e3c75caa1e4d",
+      "model": "67a806af19db170170ee882119e54f5ca2d67bafc267fcef16884db9f4ee46fe",
+      "yaw": 3.130329,
+      "note": "Repeated house windows and a single framed door replaced the restaurant display and adjacent blue hood.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-h5",
+        "model": "7f9de21c58536673d3411bd66e5573aeb2805c120cce4edb23783ffdb7dc91a4",
+        "note": "The long red hood covers the corner entrance and display. A blue hood marks the next doorway. The display lettering remains unresolved. Mapillary 1573440659772356 by GoProMAX3M on 2022-06-08."
+      },
+      "view": "Street view from Pacific and Van Ness toward the blue canopy"
+    },
+    {
+      "id": "0003548",
+      "segment": "13163101",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "ac694b6f770f4f4e058752d6407778c29f6ef91b5569ae86e261e2a699c2be66",
+      "date": "2022-06-08",
+      "photo": "ff6909d32c9aef0c569e73b47bda5c0f9d897138048de9639efa6cee59f50a0c",
+      "model": "e6fb39cb91646cfc6c906fa04097f17f8e8aa9e5615e6cbead07cdc83fd1cbc7",
+      "yaw": 3.1391235,
+      "note": "The side wall had small windows instead of the dark shop bays, paired green hoods and recessed center entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-h6",
+        "model": "b98aeb7f0484969bc1257434040745d19f25a11fc7e2c2a0d7e9b3c20119a66b",
+        "note": "The dark lower wall has separate entries under the two short green hoods and a tall central recess. The individual uses require further checks. Mapillary 1289393255195097 by GoProMAX3M on 2022-06-08."
+      },
+      "view": "Street view from Pacific and Van Ness near the green awnings"
+    },
+    {
+      "id": "0003548",
+      "segment": "13163101",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "227c4296fa3440199c612850ff0c6b8f12f1f5343f2072978f1d3fd0453a52ae",
+      "date": "2022-06-09",
+      "photo": "021887bdb74db48479a96f63a9eb2c9d57f73986eeabbca9cba7e55e9aa3a1d5",
+      "model": "acf54101e745cd6238ae67d7114dfe8ce7ded02b7a197b85b2268a22da8099fe",
+      "yaw": -2.9871016,
+      "note": "One unbroken pale wall replaced the two upper light wells and the continuous orange cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next10-h7",
+        "model": "c74082fb7131deb7709e67fd259daf6653d0d98ba666b6d34ed5164169004cd2",
+        "note": "Two recesses divide the three upper groups. The cornice continues across them. The parcel is classified as office. The restaurant and shops are visible at street level but the upper use and the layout north of the green hoods remain unresolved. Mapillary 946076150110439 by GoProMAX3M on 2022-06-09."
+      },
+      "view": "Street view from Pacific and Van Ness across the median"
     }
   ]
 }

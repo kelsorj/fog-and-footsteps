@@ -171,6 +171,13 @@ For each linked node, record the result of the visual corner and crossing review
 | West Van Ness south of Vallejo | 1,517 | 0 | Checked both cabinet cases, two sidewalk lines in both directions and four approaches. This is a street furniture correction. |
 | West Nevada below Powhattan | 1,521 | 4 | Compared four west fronts. One passed. Tested the gate and garage recesses and the sidewalk in both directions. |
 | Twin gables on Van Ness | 1,522 | 1 | Verified the office frontage, both gables and the sidewalk at the recessed door. |
+| Pacific Avenue between Franklin and Van Ness | 1,526 | 4 | Four of eight fronts passed. Checked all 17 approaches and three sidewalks in both directions. |
+
+## Pacific Avenue between Franklin and Van Ness
+
+On [north Pacific from Franklin to Van Ness](http://127.0.0.1:5175/blocks.html#060750131013004), compared eight fronts in 37 distinct views. Four passed all five checks. The live walk covered 120 m of Pacific both ways at two speeds, 29.25 m of Franklin and 42 m on Van Ness. Reached and withdrew from 17 doors, gates and garages including four stair approaches.
+
+Blue corner on Franklin ([before](../public/audit/changes/pacificfranklinblue-before.png), [after](../public/audit/changes/pacificfranklinblue-after.png)) · 1770 Pacific ([before](../public/audit/changes/pacific1770-before.png), [after](../public/audit/changes/pacific1770-after.png)) · Pacific stone arch ([before](../public/audit/changes/pacificstonearch-before.png), [after](../public/audit/changes/pacificstonearch-after.png)) · Apartment stair on Pacific ([before](../public/audit/changes/pacificaptstair-before.png), [after](../public/audit/changes/pacificaptstair-after.png))
 
 ## Twin gables on Van Ness
 
