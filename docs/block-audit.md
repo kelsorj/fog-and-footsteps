@@ -161,6 +161,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Bradford, Esmeralda and Peralta | 1,502 | 0 | Restored the east crossing. Six walks passed and 21105000 meets the curb threshold. |
 | Powhattan from Bradford to Peralta | 1,505 | 3 | Two north Powhattan fronts passed. Checked the grille and the north sidewalk in both directions. |
 | Sansome and Jackson toward Battery | 1,510 | 5 | Five of eight fronts passed. Checked the stairs, walks and covered passage in both directions. |
+| Pacific from Van Ness to Polk | 1,515 | 5 | Five of seven fronts passed. Checked the drive, entrances and walking and running along Pacific in both directions. |
+
+## Pacific from Van Ness to Polk
+
+On [Pacific from Van Ness to Polk](http://127.0.0.1:5175/blocks.html#060750110021002), compared seven new buildings in 33 street views. Five passed all five checks. Tested 253 movements including walking and running 117 m both ways, 13 entrance checks and the drive at 1630. The game previously blocked the sidewalk with a solid canopy. The drive is modeled only as far as the observed rear wall. Signs reflect their photo dates.
+
+Harris’s on Pacific ([before](../public/audit/changes/harrispacific-before.png), [after](../public/audit/changes/harrispacific-after.png)) · Paired office entrances ([before](../public/audit/changes/pacificportals-before.png), [after](../public/audit/changes/pacificportals-after.png)) · 1630 Pacific ([before](../public/audit/changes/pacific1630-before.png), [after](../public/audit/changes/pacific1630-after.png)) · White house on Pacific ([before](../public/audit/changes/pacificwhite-before.png), [after](../public/audit/changes/pacificwhite-after.png)) · Star Glass ([before](../public/audit/changes/pacificglass-before.png), [after](../public/audit/changes/pacificglass-after.png))
 
 ## Sansome and Jackson toward Battery
 

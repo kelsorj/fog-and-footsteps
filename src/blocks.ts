@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110021002',
+    image: 'harrispacific',
+    title: 'Harris’s on Pacific',
+    note: 'Recessed entrances sit under two projecting hoods. The canopy no longer stops the player.',
+    id: '0003028',
+    shot: '248891953748384',
+  },
+  {
+    code: '060750110021002',
+    image: 'pacificportals',
+    title: 'Paired office entrances',
+    note: 'Two portals flank the central pier above the sidewalk.',
+    id: '0012393',
+    shot: '495565269304947',
+  },
+  {
+    code: '060750110021002',
+    image: 'pacific1630',
+    title: '1630 Pacific',
+    note: 'A covered motor court replaces the solid frontage. Checked the opening and the return to the sidewalk.',
+    id: '0004212',
+    shot: '220413003336823',
+  },
+  {
+    code: '060750110021002',
+    image: 'pacificwhite',
+    title: 'White house on Pacific',
+    note: 'The separate garage and balcony follow the street photograph.',
+    id: '0018637',
+    shot: '548175146649669',
+  },
+  {
+    code: '060750110021002',
+    image: 'pacificglass',
+    title: 'Star Glass',
+    note: 'A projecting sign and narrow service door identify the shop.',
+    id: '0025873',
+    shot: '674563537590203',
+  },
+  {
     code: '060750611012000',
     image: 'sansome712',
     title: '712 Sansome',
