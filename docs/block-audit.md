@@ -185,6 +185,13 @@ For each linked node, record the result of the visual corner and crossing review
 | North Pacific from Octavia to Gough | 1,552 | 2 | Checked five buildings, ten approaches and returns and the sidewalk in both directions. Two buildings passed. |
 | East Sansome at Pacific | 1,555 | 3 | Three street fronts passed the five checks. Tested 24 approaches and the Sansome and Pacific sidewalks in both directions. |
 | Broadway from Sansome to Battery | 1,557 | 2 | Two more buildings passed at Broadway. Both previous return walks beside 840 Sansome now clear the passage. |
+| Ellsworth above Eugenia | 1,563 | 6 | Three of five frontages passed. Tested all entries and the west sidewalk in both directions. |
+
+## Ellsworth above Eugenia
+
+On [west Ellsworth](http://127.0.0.1:5175/blocks.html#060750252003005) and [east Ellsworth](http://127.0.0.1:5175/blocks.html#060750252003006), compared nine homes to the October 2023 street images and checked the roof heights against laser returns. Six passed. All 19 approaches returned within 11 mm. Walked 37.37 m on the west sidewalk and 29.70 m on the east in both directions.
+
+Ochre door on Ellsworth ([before](../public/audit/changes/ellsworthochre-before.png), [after](../public/audit/changes/ellsworthochre-after.png)) · Blue gable on Ellsworth ([before](../public/audit/changes/ellsworthgable-before.png), [after](../public/audit/changes/ellsworthgable-after.png)) · Green portico on Ellsworth ([before](../public/audit/changes/ellsworthgreen-before.png), [after](../public/audit/changes/ellsworthgreen-after.png))
 
 ## Broadway from Sansome to Battery
 

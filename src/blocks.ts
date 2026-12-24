@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750252003005',
+    image: 'ellsworthochre',
+    title: 'Ochre door on Ellsworth',
+    note: 'Twin blue bays and small circular ornaments sit above a gently arched garage and recessed door.',
+    id: '0132498',
+    shot: '174635675699066',
+  },
+  {
+    code: '060750252003006',
+    image: 'ellsworthgable',
+    title: 'Blue gable on Ellsworth',
+    note: 'Three attic windows, raised bays and a red garage replace three equal rows of windows.',
+    id: '0115059',
+    shot: '263107230060527',
+  },
+  {
+    code: '060750252003006',
+    image: 'ellsworthgreen',
+    title: 'Green portico on Ellsworth',
+    note: 'The entrance steps rise above the street grade and the green windows project beyond the door.',
+    id: '0118333',
+    shot: '3582696545346683',
+  },
+  {
     code: '060750105001018',
     image: 'battery799',
     title: '799 Battery',
