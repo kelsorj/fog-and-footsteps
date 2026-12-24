@@ -21,14 +21,26 @@ function paint(g: CanvasRenderingContext2D) {
   g.scale(0.75, 0.75)
   for (let i = 0; i < 86; i++) {
     const [x, y] = plate(i)
-    g.fillStyle = '#173446'
-    g.fillRect(x, y, 64, 32)
-    g.fillStyle = '#f5e6b5'
-    g.fillRect(x + 4, y + 3, 56, 26)
-    g.fillStyle = '#183242'
+    if (i >= 8) {
+      g.fillStyle = '#173446'
+      g.fillRect(x, y, 64, 32)
+      g.fillStyle = '#f5e6b5'
+      g.fillRect(x + 4, y + 3, 56, 26)
+    }
+    g.fillStyle = i < 8 ? '#fff8ea' : '#183242'
     g.textAlign = 'center'
     g.font = 'bold 23px sans-serif'
     g.fillText(String(i < 54 ? 2 * i + 2 : 9 + (i - 54) * 2), x + 32, y + 24)
+  }
+  // The unused end of the last number strip holds the fluted awning.
+  const [start, row] = plate(86)
+  for (let x = start; x < 1024; x += 16) {
+    g.fillStyle = '#c9cbcc'
+    g.fillRect(x, row, 16, 32)
+    g.fillStyle = '#899196'
+    g.fillRect(x, row, 6, 32)
+    g.fillStyle = '#e8e9e9'
+    g.fillRect(x + 6, row, 3, 32)
   }
   for (let j = 0; j < 13; j++) {
     g.save()
@@ -240,39 +252,50 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     const mid = (x + end) / 2,
       top = roofAt(mid)
     solid(mid, depth / 2, end - x, depth, top - 0.17, top, wide ? 0x527da0 : 0xc1beb4)
+    // At the Tompkins end, photos 129652385855477 and 370027671003580
+    // show the front of each partition behind a numbered counter. The
+    // first counter is shorter and butts against the end wall.
+    const observed = !wide && stalls.length > 0 && stalls[0] <= 14
     if (near) {
       for (const edge of [0.05, depth - 0.05])
         w.ledge(wide ? blue : 0xb6b8b5, mid, top - 0.15, end - x, 0.33, 0.105, -edge)
-      if (!wide) w.ledge(lip, mid, top - 0.07, end - x, 0.12, 0.12, -depth)
-      if (!stalls.length) continue
-      if (detail) {
-        for (const [j, number] of stalls.entries()) {
-          const [a, v] = plate(wide ? 54 + (number - 9) / 2 : number / 2 - 1)
-          const at = u + run * (j ? 0.75 : 0.25)
-          edge.face(key, 0xffffff, (wide ? at : w.len - at) - 0.31, top - 0.31, 0.62, 0.31, wide ? 0.035 : 0.084, [
-            (a + 1) / 1024,
-            1 - (v + 31) / 1024,
-            (a + 63) / 1024,
-            1 - (v + 1) / 1024,
-          ])
-        }
-      }
-      const U = u + run / 2
-      // Split concrete counters and a central opening for loading. Leave
-      // the full covered customer walk clear along the outer edge.
-      for (const side of [-1, 1]) {
-        const cx = U + side * run * 0.26
-        const v = wide ? depth * 0.34 : depth - 0.98
-        const ground = b.at(...point(w, cx, -v))
-        w.ledge(0xd3b39b, cx, ground + 0.36, run * 0.36, 0.05, 0.64, -v)
+      if (!wide && !observed) w.ledge(lip, mid, top - 0.07, end - x, 0.12, 0.12, -depth)
+      if (observed && detail) {
+        const [a, v] = plate(86)
+        b.quad(
+          key,
+          0xffffff,
+          w.pt(end, top - 0.54, -depth - 0.76),
+          w.pt(x, top - 0.54, -depth - 0.76),
+          w.pt(x, top - 0.02, -depth - 0.06),
+          w.pt(end, top - 0.02, -depth - 0.06),
+          [(a + 1) / 1024, 1 / 1024, 1023 / 1024, 1 - (v + 1) / 1024],
+        )
       }
     }
-    if (!stalls.length) continue
-    for (const side of [-1, 1]) {
-      const cx = u + run * (0.5 + side * 0.26)
+    for (const [j, number] of stalls.entries()) {
+      const stub = observed && number === 2
+      const width = stub ? 1.2 : observed && number === 4 ? 2.04 : run * 0.36
+      const cx = observed ? u + (stub ? 0.105 + width / 2 : (j * run) / 2) : u + run * (j ? 0.76 : 0.24)
       const v = wide ? depth * 0.34 : depth - 0.98
       const ground = b.at(...point(w, cx, -v))
-      solid(cx, v, run * 0.36, 0.6, ground - 0.28, ground + 0.345, stone)
+      const height = observed ? 0.47 : 0.345
+      solid(cx, v, width, 0.6, ground - 0.28, ground + height, observed ? 0xb18e7e : stone)
+      if (near) w.ledge(observed ? 0x575966 : 0xd3b39b, cx, ground + height + 0.015, width, 0.05, 0.64, -v)
+      if (detail) {
+        const [a, row] = plate(wide ? 54 + (number - 9) / 2 : number / 2 - 1)
+        const at = u + run * (j ? 0.75 : 0.25)
+        const left = observed ? w.len - cx - width / 2 + 0.018 : (wide ? at : w.len - at) - 0.31
+        const y = observed ? ground + 0.274 : top - 0.31
+        const out = observed ? v + 0.308 - depth : wide ? 0.035 : 0.084
+        const size = observed ? 0.18 : 0.31
+        edge.face(key, 0xffffff, left, y, 2 * size, size, out, [
+          (a + 1) / 1024,
+          1 - (row + 31) / 1024,
+          (a + 63) / 1024,
+          1 - (row + 1) / 1024,
+        ])
+      }
     }
   }
   for (const u of [0.05, w.len - 0.05]) w.ledge(wide ? blue : lip, u, roofAt(u) - 0.11, 0.1, 0.24, depth, -depth / 2)

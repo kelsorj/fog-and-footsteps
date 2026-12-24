@@ -18,6 +18,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750254023006',
+    image: 'alemanycounter',
+    title: 'Counters 2 to 16',
+    note: 'White numbers sit low on the counters under a corrugated awning. The first counter is shorter.',
+    walk: './#walk--972_6088',
+    shot: '129652385855477',
+  },
+  {
     code: '060750113002003',
     image: 'millerlane',
     title: 'Miller Place',

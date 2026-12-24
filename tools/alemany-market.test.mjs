@@ -107,10 +107,20 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
         checkPath(w, mid, -1, depth + 1, 1.1, 'passage after ' + after)
         continue
       }
-      checkPath(w, mid, -0.5, depth + 0.5, 0.31, 'opening between ' + stalls.join(' and '))
+      const observed = !wide && i < 4
+      if (observed) {
+        // The numbered block is in front of the partition. Both side
+        // openings are accessible, including the one next to short #2.
+        const quarter = (end - start) / 4
+        checkPath(w, start + (i ? quarter : 1.69), -0.5, depth + 0.5, 0.34, 'before ' + stalls[1])
+        checkPath(w, end - quarter, -0.5, depth + 0.5, 0.34, 'after ' + stalls[1])
+      } else {
+        checkPath(w, mid, -0.5, depth + 0.5, 0.31, 'opening between ' + stalls.join(' and '))
+      }
       // Each stall has its own counter facing the common aisle.
+      const centers = observed ? [i ? start : start + 0.71, mid] : [(start + mid) / 2, (mid + end) / 2]
       for (const [j, number] of stalls.entries()) {
-        const u = start + ((j + 0.5) * (end - start)) / 2
+        const u = centers[j]
         assert.ok(blocked(w, u, counter), 'missing counter ' + number)
         checkPath(w, u, wide ? -1 : depth + 1, counter + (wide ? -0.7 : 0.7), 0.31, 'stall ' + number)
         approaches++
@@ -131,4 +141,41 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
   const b = along(gaps.get(43))
   assert.ok(Math.abs(a - b) < 1, 'crossing between canopies')
   checkPath(w, (a + b) / 2, -1, across(short.lot.p[0]) + 1, 1, 'shared crossing')
+})
+
+test('Alemany places the first eight white numbers on low counter faces and keeps the other plates high', async (t) => {
+  const server = await scene(t)
+  const { Batch } = await server.ssrLoadModule('/src/geometry.ts')
+  const { openRoof } = await server.ssrLoadModule('/src/openRoofs.ts')
+  const lots = read('-5_24').b
+  const original = globalThis.document
+  try {
+    // Supply an existing atlas to exercise near geometry without a browser.
+    globalThis.document = {}
+    for (const { id, stalls, wide } of rows) {
+      const b = new Batch({ at: () => 7 }, { 'alemany-art': {} })
+      const lot = lots.find((l) => l.id === id)
+      const parts = openRoof(b, lot, true)
+      const distant = new Batch({ at: () => 7 }, {})
+      assert.deepEqual(openRoof(distant, lot, false), parts)
+      assert.ok(!distant.surfaces.has('alemany-art'))
+      const { xyz, uv } = b.surfaces.get('alemany-art')
+      const heights = []
+      let fluted = 0
+      for (let i = 0; i < uv.length; i += 8) {
+        const span = uv[i + 2] - uv[i]
+        if (Math.abs(span - 62 / 1024) < 1e-6) heights.push(xyz[(i / 8) * 12 + 1] - 7)
+        if (span > 0.6) fluted++
+      }
+      assert.equal(heights.length, stalls)
+      assert.equal(fluted, wide ? 0 : 4)
+      heights.forEach((height, i) => {
+        if (!wide && i < 8) assert.ok(height > 0.25 && height < 0.29)
+        else assert.ok(height > 2)
+      })
+    }
+  } finally {
+    if (original === undefined) delete globalThis.document
+    else globalThis.document = original
+  }
 })
