@@ -44,6 +44,12 @@ measured.set('Miller,9,31.03,-104.37,30.86,-153.89', [
   'Miller', 5.6, [[31.03, -104.37], [30.65, -114.6], [30.6, -142], [30.86, -153.89]],
 ])
 
+// Joice is a single narrow lane. The downhill half has a recessed
+// garage apron. The 3.15 m clear span cannot fit two traffic lanes.
+measured.set('Joice,9,71.93,0.41,72.87,-9.9,72.45,-104.41', [
+  'Joice', 3.15, [[71.93, 0.41], [72.87, -9.9], [72.76, -38], [72.36, -44], [72.27, -71], [72.61, -74], [72.45, -104.41]],
+])
+
 // The traffic bake needs the same exceptions for surveyed narrow streets,
 // including individual curb corrections such as Malvina Place.
 export function narrowStreetPaths() {

@@ -174,9 +174,18 @@ def bake_surfaces(blocks, lawn, tiles):
     green = sh.contains_xy(lawn, *centers.T)
     ir = np.floor((centers[:, 0] - X) / SIZE).astype(int)
     jr = np.floor((centers[:, 1] - Z) / SIZE).astype(int)
+    # Joice south of Sacramento. The imported gutter runs 27 cm from
+    # the service doors and through the bollards. The 2023 ground returns
+    # place the step at x=70.95 to 71.02 until the next driveway. Move the
+    # shared edge only after classifying the faces so the two sides agree.
+    px, pz = pts.T
+    joice = (px > 70.20) & (px < 70.36) & (pz >= -98.46) & (pz <= -73)
+    px[joice] += 0.70
     y = street_ground(*pts.T)
     v = np.column_stack([pts[:, 0], y, pts[:, 1]])
     up = v + [0, SIDEWALK, 0]
+    # The shutter has a depressed apron between the two raised walks.
+    up[joice & (pz > -92) & (pz < -86.5), 1] -= 0.13
     # A shared triangulation gives the same curb line to the road and block.
     edges = np.concatenate([faces[land][:, [i, (i + 1) % 3]] for i in range(3)])
     _, ind, cnt = np.unique(np.sort(edges, axis=1), axis=0, return_index=True, return_counts=True)

@@ -908,3 +908,12 @@ test('Codman stops at the stair and continues to Clay on foot in both maps', () 
   assert.ok(!upper.roads.concat(lower.roads).some(([name]) => name === 'Codman'))
   assert.ok(!json('world/car-roads').some(([cnn]) => cnn === 4226000))
 })
+
+test('Joice between Sacramento and California cannot carry two simulated lanes', () => {
+  const road = tile('0_-1').roads.find(([name, , path]) => name === 'Joice' && path[0][0] === 71.93)
+  assert.equal(road[1], 3.15)
+  assert.deepEqual(road[2].at(-1), [72.45, -104.41])
+  const cars = json('world/car-roads')
+  assert.equal(cars.some(([id]) => id === 7560000), false)
+  assert.ok(cars.some(([id]) => id === 7561000))
+})

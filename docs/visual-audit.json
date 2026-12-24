@@ -407637,7 +407637,21 @@
       "model": "7a0a2906dde3c28c09b2b742e77133f9642c23a7693ef62e205c4f048a28f095",
       "yaw": -0.20229,
       "note": "The narrow Powell frontage has two angled bays over a paired window and a recessed stair on the right. The game shows two ground-floor windows and no entrance. A car hides the foot of the steps.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "angle": 4,
+      "recheck": {
+        "revision": "powell-twin-bays",
+        "model": "b68c59f5479754f0f2a217d9d179dd34855fd32ae7f768a9c0ef45d4b7c3abaa",
+        "note": "The two pale angled bays project above the paired ground-floor window and the right-hand stair. The main roof is near 82.4 m. A car hides the foot of the stair in the photograph. The recess depth, tread count and small cornice ornaments remain approximate.",
+        "registration": {
+          "source": "293046eafb1733c44699fc9cc0ed4b18cec92d3d18be52e7bc65f5217338bbc1",
+          "x": 2.06,
+          "z": -51.8,
+          "yaw": -0.20229,
+          "recordedX": 2.06,
+          "recordedZ": -51.8
+        }
+      }
     },
     {
       "id": "0004352",
@@ -407650,7 +407664,21 @@
       "model": "b83fc0d9e33d0c5fca51ef5e3807d0beb2b8d86384c76b73c7d74796cc075f37",
       "yaw": 0.18838,
       "note": "The University Club has a central arched entrance below a dark canopy and a line of flags on Powell. Repeated tall arches behind a stepped wall occupy the entrance in the game.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "angle": 4,
+      "recheck": {
+        "revision": "club-powell",
+        "model": "c1a3cf9f98265708683427387b13a7268c5428db1a4be94286a86bb58f70c465",
+        "note": "Recessed the Powell wall to the laser returns and restored the centered arched entrance, canopy, flagpoles and hedge. The street trees obscure portions of the trim and the walk next to the hedge remains narrow.",
+        "registration": {
+          "source": "bad34e6449fe561511417547a1480a0ad0afbc0a5fe4bae73b74026e386937bc",
+          "x": -2.93,
+          "z": -34.66,
+          "yaw": 0.18838,
+          "recordedX": -2.93,
+          "recordedZ": -34.66
+        }
+      }
     },
     {
       "id": "0004352",
@@ -407663,7 +407691,12 @@
       "model": "38005c92c4edcd171362dba44db120b3bce2bbaa59168f006166e7594ad49f94",
       "yaw": -1.45988,
       "note": "On California the club has four arches across each upper row, smaller rectangular openings below and a hedge. The model has six arches across and continues them down to the sidewalk.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "club-california",
+        "model": "3921bcbb174b97a54f0f202095ef42f1a08b4ae4c6c6462ca3a0390c33587239",
+        "note": "Four upper arches replace the repeated ground-level arches. Rectangular panes and a hedge line California. Small ornaments and interior detail remain approximate."
+      }
     },
     {
       "id": "0005269",
@@ -407741,7 +407774,21 @@
       "model": "7376e8f45aa33d1c181dfefbccf5920256dd46fed7a2e737035a2a4e0d5299c8",
       "yaw": 2.03682,
       "note": "On Joice two red service doors and a broad dark garage interrupt a pale pink wall. The game has windows above a blank base. Check the two red posts and the narrow sidewalk alongside the garage.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "angle": 4,
+      "recheck": {
+        "revision": "joice-service-doors",
+        "model": "751d288a69012bac19802b36b6529e4deb39e969b586675e5477e018aab5abd8",
+        "note": "The Joice frontage now has a pale pink base, two red service doors, two posts and a recessed dark garage. The roof steps down between the upper wings. The exact door offsets and garage setback need a closer view. The Sacramento stair remains unresolved. LiDAR locates the curb about 70 cm farther into the lane. Both posts now sit on the walk and the curb lowers at the shutter.",
+        "registration": {
+          "source": "2a0b3be1dcb9df6b280c8864ca600ead3a6fff3faeb585fa91726738e4239644",
+          "x": 73.25,
+          "z": -100.92,
+          "yaw": 2.03682,
+          "recordedX": 73.25,
+          "recordedZ": -100.92
+        }
+      }
     },
     {
       "id": "0017320",
@@ -407754,7 +407801,12 @@
       "model": "0c37024e68866a75a465a9a032fd7ffca0b02f12fb40febba3501001d896267a",
       "yaw": 1.45453,
       "note": "The Sacramento side has pale faceted bays above a dark base and a stair in the uphill gap. The model extends the windowed wall to grade and leaves that gap open. Confirm which property the stair serves.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sacramento-corner-bays",
+        "model": "0901a575993353bf8a1aaef8f5da786c631bae753194b14fde1ec4e278a87622",
+        "note": "On Sacramento two pale faceted bays now project over a dark base. Foliage obscures the lower windows. The stair in the uphill gap remains unmodeled until its position and the property it serves are clear."
+      }
     },
     {
       "id": "0140811",

@@ -1,3 +1,5 @@
+import { universityClub } from './universityClub'
+import { sacSouth } from './sacSouth'
 import { powellSacramento } from './powellSacramento'
 import { powellPair } from './powellPair'
 import { powellCream } from './powellCream'
@@ -102,6 +104,7 @@ export function architecture(
     if (physics && (
       powellSacramento(b, physics, item) ||
       powellPair(b, physics, item) || powellCream(b, physics, item) || joiceCorner(b, physics, item) ||
+      universityClub(b, physics, item) || sacSouth(b, physics, item) ||
       millerPlace(b, physics, item) || powellYwca(b, physics, item) ||
       powellUpper(b, physics, item) || powellNorth(b, physics, item, facades) ||
       taylorNorth(b, physics, item) || fairmontBlock(b, physics, item) ||
@@ -149,7 +152,7 @@ export function architecture(
           [0, 0, w.len / scale, h / scale],
           0.51,
         )
-        if (club) universityClub(w, top)
+        if (club) genericClubWall(w, top)
         else if (apartment && a === 1) {
           apartments(w, top)
           apartmentRoof(w, item, physics, top)
@@ -258,7 +261,7 @@ function tower(b: Batch, x: number, z: number, base: number, top: number, w: num
 }
 // Brick arches on the corner of Powell and California. Fit the strip to
 // the surveyed walls and keep the lower bays level as the street descends.
-function universityClub(w: Wall, top: number) {
+function genericClubWall(w: Wall, top: number) {
   const bays = Math.max(1, Math.round(w.len / 8.7)),
     pitch = w.len / bays
   const stone = 0xb59873,

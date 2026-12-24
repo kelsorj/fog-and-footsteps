@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750113002004',
+    image: 'clubpowell',
+    title: 'University Club',
+    note: 'The old arches reached the sidewalk. A setback brick wall now surrounds a recessed entrance, canopy, flags and low hedge.',
+    id: '0004352',
+    shot: '142389228290275',
+  },
+  {
+    code: '060750113002004',
+    image: 'clubcalifornia',
+    title: 'California arches',
+    note: 'Four upper arches per row stand above rectangular windows and a hedge facing the tracks.',
+    id: '0004352',
+    shot: '765997283039651',
+  },
+  {
+    code: '060750113002004',
+    image: 'powelltwin',
+    title: 'Twin bays',
+    note: 'The paired bays stand over a fenced ground-floor window and a recessed stair on the right.',
+    id: '0102456',
+    shot: '1286349275200027',
+  },
+  {
+    code: '060750113002004',
+    image: 'joicegarage',
+    title: 'Joice service doors',
+    note: 'Two red doors and two posts stand beside the broad garage.',
+    id: '0017320',
+    shot: '1413689703237933',
+  },
+  {
+    code: '060750113002004',
+    image: 'joicesac',
+    title: 'Sacramento bays',
+    note: 'Two angled bays project from the pale front above a dark base.',
+    id: '0017320',
+    shot: '1522369175412624',
+  },
+  {
     code: '060750251002010',
     image: 'mayflowerwhite',
     title: 'Mayflower corner',

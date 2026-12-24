@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,346 that also have [street comparisons](visual-audit.json). Follow-up checks cover 6,548 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,346 that also have [street comparisons](visual-audit.json). Follow-up checks cover 6,550 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 

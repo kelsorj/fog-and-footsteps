@@ -85,6 +85,15 @@ For each linked node, record the result of the visual corner and crossing review
 | Miller Place and the Powell frontage | 1,281 | 6 | Walked 26 stops at the YWCA and 84 more along Powell, Sacramento, Miller and Joice. Checked the seven corrected sites and approached both lobby and garage doors on Miller. |
 | Bradford above Mayflower | 1,282 | 1 | Walked the 63.7 m east sidewalk in both directions and checked 14 approaches, including four stairs. |
 | Bradford west at Mayflower | 1,283 | 1 | Walked 43 m along Bradford in both directions and reached three entries and three garages. |
+| Powell from Sacramento to California | 1,283 | 0 | Walked Powell around the California corner and back, including the University Club door. Walked Joice in both directions. Reached the Powell stair, both service doors, garage and Sacramento wall. Checked 44 stops. |
+
+## Powell from Sacramento to California
+
+On the [next block south of Sacramento](http://127.0.0.1:5175/blocks.html#060750113002004), the University Club walls followed the cornice out to the curb. Moving them to the 2023 laser returns opens the walk between the six trees and the hedge. The model now has an arched entrance, dark canopy, flags and four arches across the California side. The smaller Powell house has a stair. The building at Joice and Sacramento has red service doors, a wide garage and angled bays. All three remain open for review.
+
+West Joice had a 27 cm sidewalk with the two red posts in the lane. The 2023 USGS ground points drop near x 70.95–71.02 in local metres. Moving that curb 70 cm away from the doors opens a walk about 97 cm wide and preserves the garage cut. The 3.15 m lane cannot fit both simulated traffic streams, so this segment no longer spawns two-way traffic. The survey comparison improved in both directions at Sacramento and at California. Both intersections remain open, as do the two affected Pratt Place checks. Three curb records no longer project onto the narrower street.
+
+University Club ([before](../public/audit/changes/clubpowell-before.png), [after](../public/audit/changes/clubpowell-after.png)) · California arches ([before](../public/audit/changes/clubcalifornia-before.png), [after](../public/audit/changes/clubcalifornia-after.png)) · Twin bays ([before](../public/audit/changes/powelltwin-before.png), [after](../public/audit/changes/powelltwin-after.png)) · Joice service doors ([before](../public/audit/changes/joicegarage-before.png), [after](../public/audit/changes/joicegarage-after.png)) · Sacramento bays ([before](../public/audit/changes/joicesac-before.png), [after](../public/audit/changes/joicesac-after.png))
 
 ## Bradford west at Mayflower
 
