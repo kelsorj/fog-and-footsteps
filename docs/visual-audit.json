@@ -411150,6 +411150,294 @@
         "note": "Tall rectangular gridded windows sit below the horizontal brick bands. The railing slopes toward Mason."
       },
       "view": "Street view from Washington near the lower railing"
+    },
+    {
+      "id": "0097539",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "93117cf62a318f6f96dd22d46a284d55e16835f2937509a8341361bfb0b7f279",
+      "date": "2023-10-10",
+      "photo": "d9ef648f8c381f6461becb9975b8d433afbbfc3e7dbd0269efd789ca220b31f6",
+      "model": "52a3f04741dea9fb02f85598e9850f79729e1c65db53041698859c5799cea71d",
+      "yaw": -2.5303290625065156,
+      "note": "The pale mottled facade put three black sashes above a brown door at left and two more windows in the garage opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-olive-gold",
+        "model": "b41989a6ca3ad88bd20be426e1bd01fc4845998715c1859c2fa29282f987939c",
+        "note": "Restored the projecting olive room, horizontal boards, two dark three-part windows, yellow double garage and right entrance. The older view shows a lighter garage. Foliage screens the present grille and the inner door remains uncertain. Mapillary views 631833138872478 and 663024745919129 by marker_geo show the front in 2023. Earlier detail by bhousel appears in 238095888106227. The level main roof follows the median of 164 USGS 2023 returns at 42.27 m. The parapet projects about 1.35 m beyond the mapped front. The front cap reaches 42.46 m. A small roof projection rises to 43.44 m. Reached the gate at (-940.14, 5618.28) and the garage at (-941.01, 5621.70). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees.",
+        "registration": {
+          "source": "93117cf62a318f6f96dd22d46a284d55e16835f2937509a8341361bfb0b7f279",
+          "x": -931.68,
+          "z": 5627.34,
+          "yaw": -2.5303290625065156,
+          "photoYaw": -2.5303290625065156,
+          "zoom": 1.13,
+          "recordedX": -934.2,
+          "recordedZ": 5624.65
+        }
+      }
+    },
+    {
+      "id": "0098454",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "fb736dc648e2742a2ae5b07c9cdd153817aacf60a3b52c6a4439a7419268b169",
+      "date": "2023-10-10",
+      "photo": "1b8906f6483735bcd7b707905645096fbb16698f2632ff73a3fc42c9962ae601",
+      "model": "54ca649f98e54502442ce8f62c2b7e19a4ac9c280675a05e7e152466b3bc23fa",
+      "yaw": -2.915366104010828,
+      "note": "Three dark sashes on a faded pink wall and a door at left displaced the asymmetric window pair, geometric panels, garage and recessed right entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-faceted-skirt",
+        "model": "77251558fd54745db68d07519cd57aa4ecf06a9e6157f45482c87e4bab238f0f",
+        "note": "Rebuilt the charcoal board siding, opposing off-center mullions and faceted gray panels below and beside the uphill window. The garage sits left of the deep recess. The current entry remains too dark to establish the door finish. Mapillary views 1503538860446358 and 3724080921153134 by marker_geo show the front in 2023. Earlier detail by bhousel appears in 526872198305255 and 169459238404210. The level main roof follows the median of 165 USGS 2023 returns at 44.22 m. The parapet projects about 1.33 m beyond the mapped front. The front cap reaches 44.43 m. Reached the entrance at (-939.40, 5610.70) and the garage at (-939.27, 5614.34). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees.",
+        "registration": {
+          "source": "fb736dc648e2742a2ae5b07c9cdd153817aacf60a3b52c6a4439a7419268b169",
+          "x": -929.09,
+          "z": 5615.68,
+          "yaw": -2.915366104010828,
+          "photoYaw": -2.915366104010828,
+          "zoom": 1.08,
+          "recordedX": -931.29,
+          "recordedZ": 5612.51
+        }
+      }
+    },
+    {
+      "id": "0129309",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "728fd5047a4f2fd2af0784ce796c38097b480aca8553f7bbd57d52b90fae21ca",
+      "date": "2023-10-10",
+      "photo": "4f3c65882c91a538471a06c63e39b651ce4181dfec9b35f6410756e4a403ebee",
+      "model": "597aa1ee069af86ef18bd419d55af32f2a5647f9ca67389daeb035c8ae5accfe",
+      "yaw": -2.9970515465995704,
+      "note": "A flat pale front had three equal windows above a blue door and two ground windows. It lacked the raised parapet, recessed porch and right garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-sand-casement",
+        "model": "002f719294a78c34ca863ce4815fb6892d03314e133c15cf30d9e897c17fc215",
+        "note": "Restored the sand stucco, rounded shoulder, open casement, three-part window, low garden wall and deep left porch. The garage is closed in the recent view and open in the earlier view. The garden and casement hardware are simplified. Mapillary views 3724080921153134 and 333699882673642 by marker_geo show the front in 2023. Earlier detail by bhousel appears in 169459238404210 and 521113625554154.",
+        "registration": {
+          "source": "728fd5047a4f2fd2af0784ce796c38097b480aca8553f7bbd57d52b90fae21ca",
+          "x": -926.91,
+          "z": 5607.11,
+          "yaw": -2.9970515465995704,
+          "photoYaw": -2.9970515465995704,
+          "zoom": 1.04,
+          "recordedX": -929.53,
+          "recordedZ": 5604.58
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "002f719294a78c34ca863ce4815fb6892d03314e133c15cf30d9e897c17fc215",
+          "use": "Residential DAGid_27523_20261208. Two-story sand-colored house on west Bradford, with a garden behind the low wall and a private garage.",
+          "doors": "A dark red door with three horizontal glazed panels stands in the recessed left porch. The closed garage at right has two columns of blue-gray panels.",
+          "windows": "The narrow left casement opens outward. A broad white-framed three-part window sits above the garage.",
+          "roof": "The level main roof follows the median of 2,039 USGS 2023 returns at 45.83 m. The parapet projects about 1.17 m beyond the mapped front. The higher right shoulder reaches 46.71 m from 51 front returns.",
+          "access": "Turned behind the pier to reach the porch at (-937.98, 5608.50) and the garage at (-936.92, 5603.91). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees."
+        }
+      }
+    },
+    {
+      "id": "0155302",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "f88ad0586dcbd680bf59b3c6c4a28f600b5f0d191267f6eae836da001ecc35cf",
+      "date": "2023-10-10",
+      "photo": "667751d52dbc6a8051f9b591bb958321da2844f2897c254b925898a859c2bf2c",
+      "model": "1a06626b92bc9cd7591661a0e6eac1ee8edf07842ab7f18a9aaab55581d14683",
+      "yaw": 2.9388623130461555,
+      "note": "A mottled wall with two ground windows and a flush black door missed the covered porch, dark garage and raised blue roof edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-cypress-cream",
+        "model": "40103f240fe94a78a22cfb8f046724a15f3a7d0749f1bb88f7ec6352afa023bc",
+        "note": "Added cream lap siding, a blue parapet and a broad three-pane slider above the dark blue garage. The low porch wall and rail follow the visible portion under the cypress. The tree hides the left opening and door, so their details remain uncertain. Mapillary views 2606416082843009 and 312339324887148 by marker_geo show the front in 2023. Earlier detail by bhousel appears in 215608900330772 and 521113625554154. The level main roof follows the median of 1,211 USGS 2023 returns at 47.63 m. The parapet projects about 1.10 m beyond the mapped front. The higher right shoulder reaches 48.45 m from 9 front returns. Turned behind the pier to reach the porch at (-936.08, 5600.30) and the garage at (-935.11, 5596.22). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees.",
+        "registration": {
+          "source": "f88ad0586dcbd680bf59b3c6c4a28f600b5f0d191267f6eae836da001ecc35cf",
+          "x": -924.29,
+          "z": 5595.69,
+          "yaw": 2.9388623130461555,
+          "photoYaw": 2.9388623130461555,
+          "zoom": 1.12,
+          "recordedX": -927.04,
+          "recordedZ": 5593.8
+        }
+      }
+    },
+    {
+      "id": "0157091",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "2802f1c83988e1780136173266988f34471449a80204f986abad686c6a2cbd0a",
+      "date": "2023-10-10",
+      "photo": "979983e756e8bc5a25f74c6b2b5f83ba70a5c87f1a9dd83ba73dffce533f432f",
+      "model": "9aca7662a825e3784499d0ee9eacde091572adb63c3e0118deeed3d531bf10ca",
+      "yaw": 2.9788027792363745,
+      "note": "The flat gray house had two similar square windows and an exposed beige door. The garage, grille and swept roof edge were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-slate-sweep",
+        "model": "4f7e36d6d49b4e425364dddad8407c53a5f1bb94d013851e629f9c99f9af04e5",
+        "note": "Rebuilt the slate upper floor with vertical boards, a horizontal skirt and a concave rise on the right. The older close view resolves the pale paneled door, grille and small diamond by the garage. The ironwork and curtains are simplified. Mapillary views 1404883337047883 and 2606416082843009 by marker_geo show the front in 2023. Earlier detail by bhousel appears in 215608900330772 and 641739910118270.",
+        "registration": {
+          "source": "2802f1c83988e1780136173266988f34471449a80204f986abad686c6a2cbd0a",
+          "x": -922.3,
+          "z": 5588.95,
+          "yaw": 2.9788027792363745,
+          "photoYaw": 2.9788027792363745,
+          "zoom": 1.12,
+          "recordedX": -924.98,
+          "recordedZ": 5586.53
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4f7e36d6d49b4e425364dddad8407c53a5f1bb94d013851e629f9c99f9af04e5",
+          "use": "Residential DAGid_27521_20261208. Two-story slate-blue house with a small planted bed, sheltered left porch and private garage.",
+          "doors": "The pale paneled entrance is behind an iron grille on the left. A light blue garage occupies the right side beside a small white diamond.",
+          "windows": "The slim white-framed left window has a central mullion. The wider curtained slider at right has three sections.",
+          "roof": "The level main roof follows the median of 166 USGS 2023 returns at 49.37 m. The parapet projects about 1.17 m beyond the mapped front. The higher right shoulder reaches 50.24 m from 10 front returns.",
+          "access": "Turned behind the pier to reach the porch at (-934.29, 5592.78) and the garage at (-933.43, 5589.13). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees."
+        }
+      }
+    },
+    {
+      "id": "0152271",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "2802f1c83988e1780136173266988f34471449a80204f986abad686c6a2cbd0a",
+      "date": "2023-10-10",
+      "photo": "d70b4425147026f3ac720a876bb1fc6bae1907066a7f04b7949515a47a671a91",
+      "model": "0af14334d2e41714a6842a30440f3661e9f822f9f54dff3bba677e99e32b214d",
+      "yaw": -2.565775199289561,
+      "note": "Three matching dark upper windows took the place of the narrow sash and the wide slider. The lower door stood flush with the street beside two ground windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-coral-porch",
+        "model": "71140aecb962ce16f7d4b3b5d7039f7a2c49ae2aeb91cbf99af7ebe054bc1fb3",
+        "note": "Restored the blue lap boards, high right shoulder, white sash and slider, orange-red porch door, brick-edged garden and dark garage. The porch is partly screened by a tree and the garage by a car. The 2016 view shows different finishes. The current door details and exact shoulder height remain uncertain. Mapillary views 1404883337047883 and 364903575882356 by marker_geo show the front in 2023. Earlier detail by bhousel appears in 641739910118270. The level main roof follows the median of 175 USGS 2023 returns at 51.10 m. The parapet projects about 1.12 m beyond the mapped front. The upper outline is estimated from the photos where the returns overlap foliage or the next building. Turned behind the pier to reach the porch at (-932.71, 5586.06) and the garage at (-931.62, 5581.41). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees.",
+        "registration": {
+          "source": "2802f1c83988e1780136173266988f34471449a80204f986abad686c6a2cbd0a",
+          "x": -922.74,
+          "z": 5588.89,
+          "yaw": -2.565775199289561,
+          "photoYaw": -2.565775199289561,
+          "zoom": 1.03,
+          "recordedX": -924.98,
+          "recordedZ": 5586.53
+        }
+      }
+    },
+    {
+      "id": "0155158",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "8150402145023e95e433f8994759ae3aacb0f277d9a10bc94608598291dab598",
+      "date": "2023-10-10",
+      "photo": "29599685af8a1d4619389a1d8daf3995f133e274fb4cef1b96f795afe403306c",
+      "model": "0eac6de0af32e489714d240345e827ea89c188bdea0e239aaab0a18689455e1a",
+      "yaw": 3.024134278189174,
+      "note": "A gray flat wall with two upper windows and a door on the left missed the recessed brick porch, pale four-part window and gridded garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-peach-grid",
+        "model": "56d85731a693b11e15010ca2eeadd4480ea6e2c4f430b57ac8799e570185e945",
+        "note": "Rebuilt the peach stucco with square ends to the parapet, a white-framed four-part window and a pale grid around peach garage panels. The older red trim differs from the 2023 view. The garden tree screens the left side, leaving the door and upper wall there unresolved. Mapillary views 1487480212050321 and 323649016940427 by marker_geo show the front in 2023. Earlier detail by bhousel appears in 151430066916722. The level main roof follows the median of 129 USGS 2023 returns at 52.84 m. The parapet projects about 1.12 m beyond the mapped front. The upper outline is estimated from the photos where the returns overlap foliage or the next building. Turned behind the pier to reach the porch at (-930.81, 5577.96) and the garage at (-929.97, 5574.32). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees.",
+        "registration": {
+          "source": "8150402145023e95e433f8994759ae3aacb0f277d9a10bc94608598291dab598",
+          "x": -919.28,
+          "z": 5574.71,
+          "yaw": 3.024134278189174,
+          "photoYaw": 3.024134278189174,
+          "zoom": 1.08,
+          "recordedX": -920.93,
+          "recordedZ": 5572.46
+        }
+      }
+    },
+    {
+      "id": "0078388",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "8150402145023e95e433f8994759ae3aacb0f277d9a10bc94608598291dab598",
+      "date": "2023-10-10",
+      "photo": "b6a1572c1f3f85a69afe3fd40c70d066bafa8740e3468c5228d9540a97a71f54",
+      "model": "84a89d29daf91bcce3f66484ccd1195cda71a7a435678139082a068ff2c9d91b",
+      "yaw": -2.6037590794655205,
+      "note": "A violet flat roof and red door displaced the gray gable, white garage and porch staircase. Neither elevated entrance was present.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-gabled-landing",
+        "model": "9e173521fb052f9d6499c67c2308925f17a5e8081b0ddc638774bd8b91ca101b",
+        "note": "Rebuilt the gray clapboard gable, garage, lower fanlight door and covered landing. A flight on the right reaches both upper entrances. The close view resolves the railing, grille and canopy posts. The roof profile follows both pitches with a simplified rear termination. Mapillary views 1487480212050321 and 340962108335503 by marker_geo show the front in 2023. Earlier detail by bhousel appears in 151430066916722.",
+        "registration": {
+          "source": "8150402145023e95e433f8994759ae3aacb0f277d9a10bc94608598291dab598",
+          "x": -919.72,
+          "z": 5574.3,
+          "yaw": -2.6037590794655205,
+          "photoYaw": -2.6037590794655205,
+          "zoom": 1.16,
+          "recordedX": -920.93,
+          "recordedZ": 5572.46
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "9e173521fb052f9d6499c67c2308925f17a5e8081b0ddc638774bd8b91ca101b",
+          "use": "Residential DAGid_27518_20261208. Gray house with separate lower and upstairs entrances and a private garage on the downhill side.",
+          "doors": "The lower white door has a fanlight beside the white garage. The upper landing has a white door on the left and a gated entrance at the stairhead.",
+          "windows": "The broad left slider has a white grid. A second window faces the landing and a lower window sits beside the fanlight door.",
+          "roof": "The gray gable has a 56.20 m ridge from a two-plane fit to 336 USGS 2023 returns. The pitch is about 0.46 m per meter, with the eaves near 54.41 m.",
+          "access": "Reached the entrance at (-931.21, 5568.16) and the garage at (-931.65, 5570.17). Climbed the stairs to (-929.58, 5565.78) and crossed the landing to (-930.17, 5568.49). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees."
+        }
+      }
+    },
+    {
+      "id": "0122171",
+      "segment": "10722000",
+      "angle": 4,
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "bd5e0eafc67a14b729c1a04ed033a5a80736a5d7013ce268e7c3a9d07b6bf4ca",
+      "date": "2023-10-10",
+      "photo": "2fb1bae8381fc2dbc4a063e0094b0c7d4e4f2e850412d6514edec95c4ae88113",
+      "model": "4be0e8a85cd9d1ec26e71f33f467f79c16f9b7fa060693504991c4770f41dc39",
+      "yaw": -2.7919612850526474,
+      "note": "Three dark upper sashes and three ground windows left the corner house without its entrance or garage. The white diamond and vertical lilac boards were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powhattan-lilac-diamond",
+        "model": "de53835c439eab7dd44738bac660a469cbc2a1cf5514b3a7b74054ffa45daad5",
+        "note": "Rebuilt the Bradford-facing entry and garage, paired gridded sliders and prominent diamond. Marker_geo view 707766674187736 confirms the dark sidelight. The earlier broadside supplies the three high windows on Powhattan. The glazing and muntins are simplified. Mapillary views 340459135225619 and 340962108335503 by marker_geo show the front in 2023. Earlier detail by bhousel appears in 288217532950255.",
+        "registration": {
+          "source": "bd5e0eafc67a14b729c1a04ed033a5a80736a5d7013ce268e7c3a9d07b6bf4ca",
+          "x": -916.14,
+          "z": 5564.81,
+          "yaw": -2.7919612850526474,
+          "photoYaw": -2.7919612850526474,
+          "zoom": 1.08,
+          "recordedX": -918.3,
+          "recordedZ": 5562.71
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "de53835c439eab7dd44738bac660a469cbc2a1cf5514b3a7b74054ffa45daad5",
+          "use": "Residential DAGid_27517_20261208. Corner house catalogued on Powhattan. Both the pedestrian opening and private garage face Bradford.",
+          "doors": "A white door with dark oval glazing and a narrow sidelight sits under the left overhang. The broad white garage is on the right.",
+          "windows": "Two white-framed sliders have gridded central lights and flank a white diamond. Three smaller windows face Powhattan, with a short central light.",
+          "roof": "The level main roof follows the median of 185 USGS 2023 returns at 56.31 m. The parapet projects about 1.08 m beyond the mapped front. The front cap reaches 56.42 m.",
+          "access": "Reached the entrance at (-927.37, 5563.86) and the garage at (-925.55, 5560.31). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees."
+        }
+      }
     }
   ]
 }

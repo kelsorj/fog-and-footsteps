@@ -5,6 +5,7 @@ import { gradeLower, lowerHeight, lyonLower, paintLower } from './lyonLower'
 import { lyonEast, lyonEastSite, lyonEastHeight } from './lyonEast'
 import { lyonHouse, lyonHouseHeight } from './lyonHouse'
 import { washington1151, ongGrade } from './washington1151'
+import { bernalNext11 } from './bernalNext11'
 import { bernalNext10 } from './bernalNext10'
 import { bernalNext9 } from './bernalNext9'
 import { bernalNext8 } from './bernalNext8'
@@ -910,6 +911,7 @@ function architecture(
         lyonEast(batch, item, near, near && lyonEastSite(item.id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         lyonHouse(batch, item, near, near && item.id === '0009856' ? { walker: world, colliders: entry.colliders } : undefined) ??
         washington1151(batch, item, near, near && (item.id === '0139052' || item.id === '0000837') ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
+        bernalNext11(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext10(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext9(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext8(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??

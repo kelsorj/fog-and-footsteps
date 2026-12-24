@@ -112,6 +112,13 @@ For each linked node, record the result of the visual corner and crossing review
 | West Bradford above the cedar house | 1,312 | 0 | Walked two lines on the sidewalk in both directions and reached six entrances and garages. No new passes. |
 | Cable car barn and Taylor courtyard | 1,317 | 5 | Five more buildings passed in 15 views. Reached the corrected stairs and checked the barn and both courtyard wings. Sixteen of eighteen buildings now pass. |
 | Auburn, Salmon and Himmelmann | 1,317 | 0 | Replaced three 9 m roads with curb measurements. Four junctions now pass the one-metre curb check. Two end checks still fail. |
+| Bradford to Powhattan | 1,321 | 4 | Compared nine houses up to Powhattan. Reached the garage and door thresholds and walked the sidewalk uphill and downhill. Four passed. |
+
+## Bradford to Powhattan
+
+Nine neighboring houses now follow the slope to [Powhattan](http://127.0.0.1:5175/blocks.html#060750251003009). Four passed. The other five have shadowed doors, tree cover or changes between photographs. All 20 approaches and both directions along 69 m of sidewalk passed, including the turn across the gabled porch.
+
+Gabled porch ([before](../public/audit/changes/bradgable-before.png), [after](../public/audit/changes/bradgable-after.png)) · Lavender corner ([before](../public/audit/changes/powhattancorner-before.png), [after](../public/audit/changes/powhattancorner-after.png)) · Casement window ([before](../public/audit/changes/bradsand-before.png), [after](../public/audit/changes/bradsand-after.png)) · Slate blue front ([before](../public/audit/changes/bradgrille-before.png), [after](../public/audit/changes/bradgrille-after.png))
 
 ## Auburn, Salmon and Himmelmann
 

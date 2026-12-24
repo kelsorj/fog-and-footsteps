@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251003009',
+    image: 'bradgable',
+    title: 'Gabled porch',
+    note: 'Two doors share the raised porch. The outer steps lead up past the garage.',
+    id: '0078388',
+    shot: '1487480212050321',
+  },
+  {
+    code: '060750251003009',
+    image: 'powhattancorner',
+    title: 'Lavender corner',
+    note: 'The front faces Bradford and the side faces Powhattan. A white diamond separates the windows.',
+    id: '0122171',
+    shot: '340459135225619',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradsand',
+    title: 'Casement window',
+    note: 'A projecting casement sits above the recessed door beside a glazed garage.',
+    id: '0129309',
+    shot: '3724080921153134',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradgrille',
+    title: 'Slate blue front',
+    note: 'White grilles line the upper windows above the recessed garage.',
+    id: '0157091',
+    shot: '1404883337047883',
+  },
+  {
     code: '060750108002000',
     image: 'himmelmannlane',
     title: 'Himmelmann Place',
