@@ -98,6 +98,13 @@ For each linked node, record the result of the visual corner and crossing review
 | 1151 Washington and the recreation yard | 1,290 | 1 | Walked the sidewalk, west lane and 29 m fence line both ways. Reached the gate and garage and reversed over 7.5 m from both. All 22 probes passed. |
 | Noe and Sanchez stair approaches | 1,290 | 0 | Compared Liberty and Noe and 20th and Sanchez against street photos. Checked both sides of a crossing for continued rails across traffic. |
 | Bradford below the iron gate | 1,291 | 1 | Compared four more east fronts, walked 31.36 m each way, reached and reversed from four garages and four entries. One passed. |
+| Betty Ann Ong Chinese Recreation Center | 1,292 | 1 | Walked Mason, Washington and Truett, checked both court stairs and approached the three doors and two gates. All 76 probes passed. |
+
+## Betty Ann Ong Chinese Recreation Center
+
+At the [Betty Ann Ong Chinese Recreation Center](http://127.0.0.1:5175/blocks.html#060750112001003), nine street comparisons and the [city facility plan](https://sfrecpark.org/DocumentCenter/View/13964/Betty-Ann-Ong-Chinese-Recreation-Center-Features-List) support a glass link, two large wings and a two-level rear yard. The building passed once. Two additional views into the yard are for context. The yard and park stay open.
+
+Mason entry ([before](../public/audit/changes/ongdoors-before.png), [after](../public/audit/changes/ongdoors-after.png)) · Mason tower ([before](../public/audit/changes/ongtower-before.png), [after](../public/audit/changes/ongtower-after.png)) · Washington lobby ([before](../public/audit/changes/ongturn-before.png), [after](../public/audit/changes/ongturn-after.png)) · Gym windows ([before](../public/audit/changes/onggym-before.png), [after](../public/audit/changes/onggym-after.png))
 
 ## Bradford below the iron gate
 

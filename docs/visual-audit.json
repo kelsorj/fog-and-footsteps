@@ -409268,6 +409268,186 @@
           "recordedZ": 5651.21
         }
       }
+    },
+    {
+      "id": "0000837",
+      "segment": "12697000",
+      "baseline": "3f61282c114e1f7c8b23f1dff9101a7f85d5cc03",
+      "source": "e8120631bd0b89980da3d29c7cde4c714aed6e430a726255ab4fd9b87048cd92",
+      "date": "2022-06-08",
+      "photo": "118961b4a53bafe3aca156fd6a924680a2e5abfdf197bb720fa75337b45e5cbb",
+      "model": "660c69c7a825be864dcd61165854223ebc8bbbb2a1b2409d34b611654db89f95",
+      "yaw": 2.526357823825905,
+      "note": "A black rectangle stood on a strip of grass under the glass lobby. The recessed pair of entrance doors, planted bed and paved approach on Mason were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ong-mason-lobby",
+        "model": "27fe221400c0383576bedb8a55a272279225365e0eef4798383d60b55b755906",
+        "note": "Rebuilt the double doors, notices and handles under the narrow canopy. Restored the paving, tall lobby panes and pale tiled tower. The entrance falls farther left in the game and the planting is simplified. The yard and the rest of the block still need separate checks.",
+        "registration": {
+          "source": "e8120631bd0b89980da3d29c7cde4c714aed6e430a726255ab4fd9b87048cd92",
+          "x": -153.38,
+          "z": -284.88,
+          "yaw": 2.526357823825905,
+          "lowRise": true,
+          "recordedX": -153.38,
+          "recordedZ": -284.88
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "27fe221400c0383576bedb8a55a272279225365e0eef4798383d60b55b755906",
+          "use": "Betty Ann Ong Chinese Recreation Center at 1199 Mason. The city facility listing confirms the gym and public recreation use despite the retail land-use label. The survey indexes this lot to Truett. https://sfrecpark.org/Facilities/Facility/Details/Betty-Ann-Ong-Recreation-Center-84",
+          "roof": "Three levels of glass join two larger flat-roofed wings. The model follows the 2023 USGS medians at 75.69 m above the Washington wing (23,006 returns), 74.47 m above the hall (61,100) and 73.21 m above the lobby (2,230). The roofs project over the red upper walls.",
+          "doors": "The recessed Mason double doors have dark frames and paired notices beneath a shallow hood. The glass returns to a second entrance on Washington beside the planter. A separate deep opening sits uphill under the vertical hall glazing.",
+          "windows": "The tall curtain wall meets a patterned pale tower. A row of narrow windows crosses the vertical glazing on the orange hall. The darker red Washington wing has two tiers of gridded windows above a gray concrete base with vents.",
+          "access": "Walked the Mason, Washington and Truett frontages both ways. Reached the two Mason openings and the Washington lobby door within 0.333 m. Backed out over 9 m at each. Checked the two closed yard gates and walked the Truett entry and both court stairs in both directions."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0000837",
+      "segment": "12697000",
+      "baseline": "3f61282c114e1f7c8b23f1dff9101a7f85d5cc03",
+      "source": "feb548a144525564612599312e7acafc00dfd471bb90d837830afb28e81c5c37",
+      "date": "2021-08-11",
+      "photo": "d490a146e376854cd44d6e99678e6a5efbdcf52924d2eafdf9c08f12645eb29b",
+      "model": "a1c6da42293debe2cbd8327a74878b34477d5adc8ba25327b7033aeb7d3959a2",
+      "yaw": 2.913490025309847,
+      "note": "The close view shows separate dark frames with notices, a recessed sill and light pavement. The old game showed a single dark panel.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ong-lobby-pair",
+        "model": "ab616d4dbccbab02d7a2958c7ee6b08ab1415bc9b677df168698a807106bea20",
+        "note": "The walker now enters the recess and stops at the paired leaves. The glass panels beside them meet a low planter. The small signs and reflections are approximate."
+      },
+      "view": "Street view from Mason directly opposite the lobby"
+    },
+    {
+      "id": "0000837",
+      "segment": "12697000",
+      "baseline": "3f61282c114e1f7c8b23f1dff9101a7f85d5cc03",
+      "source": "bea4a60842ab69954c59351c310459d5f4d2936d1c4cf4a194b7ee799e4ab228",
+      "date": "2025-07-22",
+      "photo": "f2f83aa440eee58fc661c3884f299f912d687414f704d0787e37057aa97219f4",
+      "model": "071c02feca1c09cbc817e7848799b006e9d809958a6acbf77d03815b9109006b",
+      "yaw": 2.9883908390628964,
+      "note": "The lower window of the pale tower was missing. The adjoining lobby was a repeated window texture with a single flat door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ong-tower",
+        "model": "03501b4da1a6ff19cbf02b50c67255f73663596beb46509da24ff805305f271a",
+        "note": "Restored the lower light, panel pattern and building name. The curtain wall has a separate frame above the glazed entrance. The game tree hides more of the tower and the top edge is cropped."
+      },
+      "view": "Street view from Mason looking across the recreation center"
+    },
+    {
+      "id": "0000837",
+      "segment": "12697000",
+      "baseline": "3f61282c114e1f7c8b23f1dff9101a7f85d5cc03",
+      "source": "c6eab87683400a038c66c8e9718e4a2bd85b1bed37554296424cb32a93c7c468",
+      "date": "2022-06-08",
+      "photo": "d414cea19ca6567c381c78c6d5102eb8c8a7e1594db2afc0c2cd61da438847d5",
+      "model": "398d56d3bb4489e1e2f142e244e3c7d52f02c1358f25d3cb2cbda35a3fd971e2",
+      "yaw": 2.1801632006705565,
+      "note": "The corner had bare grass and a blank red return where the photograph shows a paved forecourt, a planted edge and tall glass beside the tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ong-corner",
+        "model": "88e74703f0696ea97a6732c4db8db6502e41b5b4cb5190669c0b361ee4210321",
+        "note": "The lobby glazing wraps onto Washington with a recessed opening and low planters. The shelter and the pale tower now face the paved corner. The signs and landscaping are simplified."
+      },
+      "view": "Street view from Mason and Washington looking uphill"
+    },
+    {
+      "id": "0000837",
+      "segment": "12697000",
+      "baseline": "3f61282c114e1f7c8b23f1dff9101a7f85d5cc03",
+      "source": "405fa80d2d04738a421a7f7f35e3b8b569919af726a9800b1f6a5426bd720dfd",
+      "date": "2022-06-09",
+      "photo": "00438f2aa83c11fa84e2bebcc0971669002b09a97827a0b8153cc6e42e8575bb",
+      "model": "3aec38982a4122da934032b001f6db53131a0e1fb3480f525140cf53e2ebca3f",
+      "yaw": 1.731670064451104,
+      "note": "The model lacked the recessed door on the Washington side, the adjoining glass, the overhanging roof and the red shelter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ong-plaza-door",
+        "model": "bc96dcb265ba09084e1a6536b0a608040444c858bec933f98cc4640af8a2a162",
+        "note": "The glazed return and doors are behind a wave-shaped shelter. Reached the doors from the open forecourt. The shelter sits farther left in the game. A pickup in the photograph masks part of the sidewalk."
+      },
+      "view": "Street view from Washington looking into the forecourt"
+    },
+    {
+      "id": "0000837",
+      "segment": "12697000",
+      "baseline": "3f61282c114e1f7c8b23f1dff9101a7f85d5cc03",
+      "source": "b9039dc106b138493396bb765356972e789d830ba4b54492991fc09e19a6761a",
+      "date": "2025-07-16",
+      "photo": "b309272e91800ac8f73281cd5f8bdd0df4bfad4e05b99f7167e3c195f2a1cf33",
+      "model": "06c0c9c76b669de970160fa101751569b60aa80c491f1ace8879abd77c379c98",
+      "yaw": 1.3322484431856338,
+      "note": "The near corner showed only a red wall and grass. A second photograph shows the corner glazing and paving behind the stop.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ong-shelter",
+        "model": "fe5fcc6486ba44490c7cfff83b1a573e8c59dccbe1e50a6bb5f636acc40d6758",
+        "note": "The corner now has glazing, paving and a planted bed. At this angle the new shelter blocks part of the doorway. The planter shape is approximate."
+      },
+      "view": "Street view from Washington looking toward the lobby"
+    },
+    {
+      "id": "0000837",
+      "segment": "12697000",
+      "baseline": "3f61282c114e1f7c8b23f1dff9101a7f85d5cc03",
+      "source": "a872f204d6d03d40d1b987a96d87357c62c531feab43d9894b96f138390b0010",
+      "date": "2025-07-22",
+      "photo": "7dc8f824b7a7b1606ec393f1a141859974f3fda9a5932078743bde2bf1a74401",
+      "model": "f8647da8e82b78ad03db621bbb2a620a5008e025ca21019ba2c0881934a2b9bc",
+      "yaw": 2.9888928252450695,
+      "note": "The concrete base appeared too low and the upper hall entrance was a black block below a narrow vertical window.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ong-upper-hall",
+        "model": "93a7651fa415a144a9f9b95a78fda692ddc9dc08f4f669d0cd98a43ef285b0f5",
+        "note": "Raised the base, added the dark canopy and recessed the entrance under the vertical glass. WavyPanels on Mapillary (326650522514725) shows the opening clear of parked vans. Its inner finish remains in shade."
+      },
+      "view": "Street view from Mason opposite the gym"
+    },
+    {
+      "id": "0000837",
+      "segment": "12697000",
+      "baseline": "3f61282c114e1f7c8b23f1dff9101a7f85d5cc03",
+      "source": "4b0fb9fe5615d49795d4fc23e83bc25e3791e669bb4e852f766f2f8cdd9e4263",
+      "date": "2022-06-08",
+      "photo": "fcb935fc77e571db167dd2cc4d255688cc66db62d413ecad3349647fe203625f",
+      "model": "d26a684f113d360c0ba9165b1ea5e16cc956c6e4aa50787150541dd69a8ede5a",
+      "yaw": 3.0996709203355697,
+      "note": "A van hides the sill, but the top of the recess and the dark projecting canopy are visible in the photo. The game omitted the projection.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ong-hall-canopy",
+        "model": "537067ce29f34c777de0df5df78d0c9e02a51ff62fbf8be368503e7f019c65c3",
+        "note": "The canopy projects above a recessed entrance. Reached it from the Mason sidewalk. Fine details of this upper opening are approximate."
+      },
+      "view": "Street view from Mason below Truett"
+    },
+    {
+      "id": "0000837",
+      "segment": "12697000",
+      "baseline": "3f61282c114e1f7c8b23f1dff9101a7f85d5cc03",
+      "source": "93017bd48818a6cbefddef9693858858cc0a7c8567539064bc81fa1f1359fac4",
+      "date": "2025-08-21",
+      "photo": "854ecb564776ecb587451d90a04d1df88572da3f1cfe27946cfa2a4978ccac76",
+      "model": "98d43fb624ead72a5bb4ade70b554ade0045bea51dfde6ab17fca7b7a2258dc4",
+      "yaw": 1.6063034640494318,
+      "note": "The long window bands lacked the tilted middle sashes and the arrangement of grilles in the concrete base differed.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ong-washington-awning",
+        "model": "b18d83f66f191ab51cbaedbe7695802df1cf67300c6d5a260178fded04e272ac",
+        "note": "Set the gym wall back from the roof edge. Restored the grilles, service panels and tilted sashes. The tree location differs. Walked in both directions to the gates uphill."
+      },
+      "view": "Street view from Washington facing the red wing"
     }
   ]
 }

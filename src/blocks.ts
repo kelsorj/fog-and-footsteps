@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112001003',
+    image: 'ongdoors',
+    title: 'Mason entry',
+    note: 'Double doors and notices under the shallow canopy replace an opaque entrance.',
+    id: '0000837',
+    shot: '403314008588063',
+  },
+  {
+    code: '060750112001003',
+    image: 'ongtower',
+    title: 'Mason tower',
+    note: 'The stone tower stands beside three levels of glass, with the doors recessed under the canopy.',
+    id: '0000837',
+    shot: '725597793595247',
+  },
+  {
+    code: '060750112001003',
+    image: 'ongturn',
+    title: 'Washington lobby',
+    note: 'A transparent corner lobby and red shelter face Washington.',
+    id: '0000837',
+    shot: '423306950010766',
+  },
+  {
+    code: '060750112001003',
+    image: 'onggym',
+    title: 'Gym windows',
+    note: 'The gym wall steps back from the roof edge. Tilted sashes face Washington.',
+    id: '0000837',
+    shot: '2229685097474728',
+  },
+  {
     code: '060750251003001',
     image: 'bradvisor',
     title: 'Projecting shade',

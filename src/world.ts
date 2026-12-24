@@ -1,4 +1,4 @@
-import { washington1151 } from './washington1151'
+import { washington1151, ongGrade } from './washington1151'
 import { bernalNext6 } from './bernalNext6'
 import { bernalNext5 } from './bernalNext5'
 import { prattCorner } from './prattEnd'
@@ -473,6 +473,7 @@ export class Relief extends Elevation {
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
+    if (x >= -222 && x <= -190 && z >= -295 && z <= -253) return ongGrade(x, z, h)
     if (x > -7495 && x < -7341 && z > 6308 && z < 6465) return garageGrade(x, z, h)
     if (x > -8490 && x < -8410 && z > 3210 && z < 3245) return libraryGrade(x, z, h)
     if (this.parkway && x > -4690 && x < -3645 && z > -1910 && z < -1710)
@@ -886,7 +887,7 @@ function architecture(
         taylorRest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
-        washington1151(batch, item, near, near && item.id === '0139052' ? { walker: world, colliders: entry.colliders } : undefined) ??
+        washington1151(batch, item, near, near && (item.id === '0139052' || item.id === '0000837') ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         bernalNext6(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext5(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext4(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??

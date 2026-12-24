@@ -5,6 +5,9 @@ import { type Part, panel, point, shell, volume } from './houseDetails'
 import { block } from './surveyDetails'
 import type { Access } from './portalSteps'
 import { recordProfile } from './surveyLevels'
+import type { MeshLambertMaterial } from 'three'
+import { ongCenter } from './ongCenter'
+export { ongGrade } from './ongCenter'
 
 const blush = 0xefd8d8,
   edge = 0x666572,
@@ -137,92 +140,10 @@ function rooftop(w: Wall, parts: Part[]) {
   w.ledge(tile, 0.36, 81.99, 0.87, 0.11, 1.17, -0.57)
 }
 
-// The original 0000837 ring wraps the open court and cuts through 1151.
-// The Washington wing stops 31 m short of the house. Behind the retaining
-// wall the laser returns drop to the two court levels at 69.3 and 71.4 m.
-function court(b: Batch, item: Building, near: boolean) {
-  const parts: Part[] = []
-  const concrete = 0xa39891,
-    red = 0xa85343,
-    iron = 0x373239
-  const north = new Wall(b, -164.45, -295.96, -190.05, -295.96)
-  const hall = new Wall(b, -158.51, -278.21, -196.08, -278.21)
-  const link = new Wall(b, -158.94, -286.66, -164.45, -286.66)
-  for (const [w, depth, top] of [
-    [north, 17.75, 75.69],
-    [hall, 24.4, 74.48],
-    [link, 8.45, 73.22],
-  ] as const) {
-    block(w, parts, w.len / 2, w.len, 0, depth, 57.5, 64.85, concrete)
-    block(w, parts, w.len / 2, w.len, 0, depth, 64.85, top, red, 0x706c64)
-    if (near) {
-      w.ledge(iron, w.len / 2, top - 0.14, w.len + 0.7, 0.29, 0.56)
-      const side = new Wall(b, ...point(w, 0, -depth), ...point(w, 0, 0))
-      side.ledge(iron, depth / 2, top - 0.14, depth, 0.29, 0.56)
-    }
-  }
-  const fence = (w: Wall, height: number, top?: number) => {
-    const n = Math.ceil(w.len / 2.65)
-    for (let i = 0; i < n; i++) {
-      const a = (i * w.len) / n,
-        r = ((i + 1) * w.len) / n
-      const lo = b.at(...point(w, a, 0)),
-        hi = b.at(...point(w, r, 0))
-      const y = top ?? Math.max(lo, hi) + 0.1
-      const part = volume(w, (a + r) / 2, -0.085, r - a, 0.17, Math.min(lo, hi) - 0.7, y + height)
-      parts.push(part)
-      w.ledge(concrete, (a + r) / 2, (part.base + y) / 2, r - a, y - part.base, 0.17, -0.085)
-      if (!near) continue
-      for (const u of [a, r]) w.ledge(iron, u, y + height / 2, 0.045, height, 0.045, -0.08)
-      for (let j = 0; j <= 6; j++) w.ledge(iron, (a + r) / 2, y + (height * j) / 6, r - a, 0.016, 0.018, -0.08)
-      for (let j = 1; j < 10; j++) w.ledge(iron, a + ((r - a) * j) / 10, y + height / 2, 0.013, height, 0.014, -0.08)
-    }
-  }
-  const curb = new Wall(b, -190.05, -294.72, -221.37, -294.72)
-  fence(panel(curb, 0, 25.46, 0), 2.18, 69.73)
-  fence(panel(curb, 25.46, curb.len, 0), 1.85)
-  fence(new Wall(b, -221.37, -254.35, -196.08, -254.35), 2.02)
-  fence(new Wall(b, -221.37, -282.02, -221.37, -254.35), 1.85)
-  if (near) {
-    const glazing = (w: Wall, u: number, y: number, width: number, h: number, nx: number, ny: number) => {
-      w.face('flat', iron, u - width / 2, y, width, h, 0.023)
-      w.face('glass', 0x95b7c9, u - width / 2 + 0.08, y + 0.08, width - 0.16, h - 0.16, 0.034, cell(16))
-      for (let i = 1; i < nx; i++) w.ledge(iron, u - width / 2 + (i * width) / nx, y + h / 2, 0.065, h, 0.056, 0.056)
-      for (let i = 1; i < ny; i++) w.ledge(iron, u, y + (i * h) / ny, width, 0.066, 0.056, 0.056)
-    }
-    for (const x of [6.46, 19.14]) {
-      glazing(north, x, 65.22, 9.2, 3.58, 8, 3)
-      glazing(north, x, 70.49, 9.2, 3.49, 8, 3)
-    }
-    for (const u of [2.1, 4.37, 7.06]) {
-      north.face('flat', iron, u - 0.57, 62.43, 1.14, 1.43, 0.029)
-      for (let j = 1; j <= 6; j++) north.ledge(concrete, u, 62.43 + j * 0.19, 1.14, 0.074, 0.18, 0.06)
-    }
-    const rear = new Wall(b, ...point(north, north.len, 0), ...point(north, north.len, -17.75))
-    glazing(rear, 6.14, 70.45, 8.54, 3.53, 7, 3)
-    const tower = new Wall(b, ...point(link, 0, -8.45), ...point(link, 0, 0))
-    glazing(tower, 4.34, 62.03, 7.98, 10.95, 4, 7)
-    tower.face('flat', 0xedd9ab, 5.94, 60.1, 2.6, 13.45, 0.11)
-    tower.face('flat', 0x834338, 6.43, 70.86, 1.64, 1.77, 0.14)
-    tower.face('flat', iron, 1.53, 60.36, 2.91, 2.96, 0.14)
-    tower.ledge(iron, 2.98, 63.32, 3.46, 0.22, 0.67, 0.26)
-    const east = new Wall(b, ...point(hall, 0, -24.4), ...point(hall, 0, 0))
-    east.face('flat', 0xd98267, 0, 64.85, east.len, 9.3, 0.013)
-    for (const x of [6.3, 18.3]) glazing(east, x, 71.54, 8.8, 1.27, 5, 1)
-    glazing(east, 12.26, 64.83, 3.14, 8.05, 2, 5)
-    east.face('flat', iron, 10.69, 62.3, 3.14, 2.61, 0.09)
-    curb.face('flat', iron, 7.19, 66.55, 1.84, 2.82, 0.02)
-    curb.face('flat', 0x43515b, 7.28, 66.68, 1.66, 2.53, 0.04)
-    curb.face('flat', cream, 7.91, 68.33, 0.4, 0.41, 0.06)
-    curb.face('flat', 0x255948, 25.93, 70.19, 0.81, 1.09, 0.05)
-    for (let i = 0; i < 4; i++) curb.face('flat', cream, 26.06, 70.46 + 0.16 * i, 0.54, 0.036, 0.066)
-  }
-  return recordProfile(item, parts)
-}
-
-export function washington1151(b: Batch, item: Building, near: boolean, route?: Access) {
+export function washington1151(b: Batch, item: Building, near: boolean, route?: Access, owned?: MeshLambertMaterial[]) {
   const p = item.p
-  if (item.id === '0000837' && p.length === 9 && p[0][0] === -222.46 && p[8][1] === -295.83) return court(b, item, near)
+  if (item.id === '0000837' && p.length === 9 && p[0][0] === -222.46 && p[8][1] === -295.83)
+    return ongCenter(b, item, near, route, owned)
   if (item.id !== '0139052' || p.length !== 4 || p[0][0] !== -222.27 || p[2][1] !== -295.8) return
   const parts: Part[] = []
   const f = new Wall(b, -221.37, -294.76, -228.98, -294.76)
