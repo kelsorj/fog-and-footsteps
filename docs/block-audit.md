@@ -85,6 +85,8 @@ For each linked node, record the result of the visual corner and crossing review
 
 ## Clay and Powell southeast corner
 
+On the [block between Powell, Clay, Joice and Sacramento](http://127.0.0.1:5175/blocks.html#060750113002003), eleven additional views cover the remaining nine footprints. Six have visible differences, two need further comparison and the distant building on Miller Place is obscured. Check the YWCA arches and lettering, the red wall on Clay, the Sacramento garage screens and the bay and fire escape positions before rechecking access. The comparison count now covers all ten buildings. Only the repaired Powell shops pass.
+
 At [Clay and Powell](http://127.0.0.1:5175/blocks.html#060750113002003) the upper cornice had been extended to ground level. Moving the shop walls back restores 1.67 m of clearance to the surveyed curb. Three shop entries and a separate grille follow the Powell slope. Brick inset panels, paired fire escapes and the projecting cornice turn onto Clay. Lettering and exact recess depths remain approximate.
 
 Powell shops ([before](../public/audit/changes/powellstudios-before.png), [after](../public/audit/changes/powellstudios-after.png)) · Corner clearance ([before](../public/audit/changes/powellturn-before.png), [after](../public/audit/changes/powellturn-after.png))
