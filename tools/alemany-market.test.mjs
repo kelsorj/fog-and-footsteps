@@ -107,14 +107,15 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
         checkPath(w, mid, -1, depth + 1, 1.1, 'passage after ' + after)
         continue
       }
-      const observed = !wide && i < 9
-      if (observed) {
+      const tompkins = !wide && stalls[0] <= 30
+      const putnam = !wide && stalls[0] >= 74
+      if (tompkins || putnam) {
         // The numbered block is in front of the partition. Both side
-        // openings are accessible, including the one next to short #2.
+        // openings are accessible, including those beside short 2 and 108.
         const quarter = (end - start) / 4
         const opening = stalls[0] === 2 ? 1.69 : stalls[0] === 18 ? 1.605 : quarter
         checkPath(w, start + opening, -0.5, depth + 0.5, 0.34, 'before ' + stalls[1])
-        checkPath(w, end - quarter, -0.5, depth + 0.5, 0.34, 'after ' + stalls[1])
+        checkPath(w, end - (stalls[1] === 108 ? 1.675 : quarter), -0.5, depth + 0.5, 0.34, 'after ' + stalls[1])
       } else if (wide) {
         // The rear deck spans each pair. The public approach stops at
         // the platform edge, with a single through-passage after 43.
@@ -126,7 +127,19 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
       }
       // Each stall has its own counter facing the common aisle.
       const offset = stalls[0] === 2 ? 0.71 : stalls[0] === 18 ? 0.41 : 0
-      const centers = observed ? [start + offset, mid] : [(start + mid) / 2, (mid + end) / 2]
+      const centers = tompkins
+        ? [start + offset, mid]
+        : putnam
+          ? [mid, end - (stalls[1] === 108 ? 0.585 : 0)]
+          : [(start + mid) / 2, (mid + end) / 2]
+      if (putnam) {
+        assert.ok(blocked(w, end, counter), 'counter at uphill partition ' + stalls[1])
+        if (stalls[1] === 108) {
+          assert.ok(blocked(w, end - 1.25, counter))
+          assert.ok(!blocked(w, end - 1.3, counter))
+          assert.ok(!blocked(w, end + 0.14, counter))
+        }
+      }
       for (const [j, number] of stalls.entries()) {
         const u = centers[j]
         assert.ok(blocked(w, u, counter), 'missing counter ' + number)
@@ -175,9 +188,9 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
   checkPath(w, (a + b) / 2, -1, across(short.lot.p[0]) + 1, 1, 'shared crossing')
 })
 
-test('Alemany places sixteen white numbers on low counter faces and marks vendor parking separately', async (t) => {
+test('Alemany places 34 white numbers on low counter faces and marks vendor parking separately', async (t) => {
   const server = await scene(t)
-  const { Batch } = await server.ssrLoadModule('/src/geometry.ts')
+  const { Batch, Wall } = await server.ssrLoadModule('/src/geometry.ts')
   const { openRoof } = await server.ssrLoadModule('/src/openRoofs.ts')
   const lots = read('-5_24').b
   const original = globalThis.document
@@ -193,24 +206,32 @@ test('Alemany places sixteen white numbers on low counter faces and marks vendor
       assert.ok(!distant.surfaces.has('alemany-art'))
       const { xyz, uv } = b.surfaces.get('alemany-art')
       const heights = []
+      const signs = []
       let fluted = 0,
         parking = 0
       for (let i = 0; i < uv.length; i += 8) {
         const span = uv[i + 2] - uv[i]
+        // The second illustration in the upper strip is the floral market sign.
+        if (uv[i] === 0.254 && uv[i + 1] === 0.756) signs.push(xyz.slice((i / 8) * 12, (i / 8) * 12 + 3))
         if (Math.abs(span - 46 / 1024) < 1e-6) heights.push(xyz[(i / 8) * 12 + 1] - 7)
         if (Math.abs(span - 446 / 1024) < 1e-6) fluted++
         if (Math.abs(span - 60 / 1024) < 1e-6) parking++
       }
       assert.equal(heights.length, wide ? 52 + 32 : stalls)
-      assert.equal(fluted, wide ? 0 : 9)
+      assert.equal(fluted, wide ? 0 : 18)
       assert.equal(parking, wide ? 52 : 0)
       if (wide) {
         assert.equal(heights.filter((y) => y < 2).length, 52)
         assert.equal(heights.filter((y) => y > 2).length, 32)
         continue
       }
+      assert.equal(signs.length, 1)
+      const w = new Wall(b, ...lot.p[1], ...lot.p[2])
+      const [[x, , z]] = signs
+      const at = (x - w.x) * w.dx + (z - w.z) * w.dz
+      assert.ok(at > w.len - 0.28 && at < w.len, 'outer face of the last partition')
       heights.forEach((height, i) => {
-        if (!wide && i < 16) assert.ok(height > 0.25 && height < 0.29)
+        if (i < 16 || i >= 36) assert.ok(height > 0.25 && height < 0.29)
         else assert.ok(height > 2)
       })
     }

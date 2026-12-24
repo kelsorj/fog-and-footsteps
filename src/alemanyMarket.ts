@@ -9,7 +9,21 @@ import { artwork } from './waterfrontGeometry'
 const blue = 0x42749a
 const stone = 0xba9981
 const lip = 0xe1c676
-const paintedCounters = 16
+// Even row only. Follow complete visible counters from each end.
+const putnamStart = 74
+const onCounter = (number: number) => number <= 32 || number >= putnamStart
+// Front edges from the Putnam end, in order from 108 back to 76.
+const putnamPaint: Record<number, number> = {
+  108: 0x254963,
+  104: 0x448662,
+  100: 0xded49a,
+  96: 0x975937,
+  92: 0x993731,
+  88: 0x983434,
+  84: 0x843337,
+  80: 0x244637,
+  76: 0x4f5b3d,
+}
 
 // Thirteen illustrations and the stall plates share one close-range sheet.
 function paint(g: CanvasRenderingContext2D) {
@@ -22,13 +36,14 @@ function paint(g: CanvasRenderingContext2D) {
   g.scale(0.75, 0.75)
   for (let i = 0; i < 106; i++) {
     const [x, y] = plate(i)
-    if (i >= paintedCounters && i < 54) {
+    const low = i < 54 && onCounter(2 * i + 2)
+    if (!low && i < 54) {
       g.fillStyle = '#173446'
       g.fillRect(x, y, 48, 32)
       g.fillStyle = '#f5e6b5'
       g.fillRect(x + 4, y + 3, 40, 26)
     }
-    g.fillStyle = i < paintedCounters ? '#fff8ea' : '#183242'
+    g.fillStyle = low ? '#fff8ea' : '#183242'
     g.textAlign = 'center'
     g.font = 'bold 23px sans-serif'
     g.fillText(String(i < 54 ? 2 * i + 2 : 1 + (i - 54) * 2), x + 24, y + 24, 42)
@@ -196,18 +211,22 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     w.ledge(c, u, (y + top) / 2, width, top - y, span, -d)
     parts.push(volume(w, u, -d, width, span, y, top))
   }
-  function panel(u: number, d: number, width: number, y: number, h: number, j: number) {
+  function panel(u: number, d: number, width: number, y: number, h: number, j: number, putnamEnd: boolean) {
     if (!detail) return
     const a = point(w, u, -d - width / 2),
       z = point(w, u, -d + width / 2)
-    const v = (3 - Math.floor(j / 4)) / 4
-    for (const face of [new Wall(b, ...a, ...z), new Wall(b, ...z, ...a)])
-      face.face(key, 0xffffff, 0, y, width, h, 0.108, [
-        (j % 4) / 4 + 0.004,
+    function draw(face: Wall, index: number, tint = 0xffffff) {
+      const v = (3 - Math.floor(index / 4)) / 4
+      face.face(key, tint, 0, y, width, h, 0.108, [
+        (index % 4) / 4 + 0.004,
         v + 0.006,
-        ((j % 4) + 1) / 4 - 0.004,
+        ((index % 4) + 1) / 4 - 0.004,
         v + 0.244,
       ])
+    }
+    draw(new Wall(b, ...a, ...z), j)
+    // 513324170077872 shows a floral market sign facing Putnam.
+    draw(new Wall(b, ...z, ...a), putnamEnd ? 1 : j, putnamEnd ? 0xabcbff : 0xffffff)
   }
   const edge = wide ? w : new Wall(b, ...point(w, w.len, -depth), ...point(w, 0, -depth))
   // bhousel, 2016-10-04: 740741896605196, 498163598045010,
@@ -264,7 +283,8 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     const span = wide ? 3.54 : 3.26
     const bottom = b.at(...point(w, u, -d))
     const color = wide ? blue : stone
-    solid(u, d, 0.21, span, base, h - 0.12, i % 2 ? 0x53675e : 0x865e53)
+    const paintEdge = !wide && i > 0 && bays[i - 1].stalls.length ? putnamPaint[bays[i - 1].stalls[1]] : undefined
+    solid(u, d, 0.21, span, base, h - 0.12, paintEdge ?? (i % 2 ? 0x53675e : 0x865e53))
     panel(
       u,
       d,
@@ -272,6 +292,7 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       bottom + 0.1,
       h - bottom - 0.37,
       i === 0 ? (wide ? 1 : 0) : 2 + ((i * 5 + (wide ? 7 : 0)) % 11),
+      !wide && i === count,
     )
     // Concrete returns flare out under the eaves of the blue roof.
     if (wide) {
@@ -328,7 +349,11 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     // first counter is shorter and butts against the end wall.
     // 3405285859697736 and 500303021152953 continue the same details
     // past the crossing to 32, where the parked truck obscures the row.
-    const observed = !wide && stalls.length > 0 && stalls[0] <= paintedCounters * 2
+    // Facing Putnam the order reverses. 1191632081289921 and
+    // 285027329831481 show the counters against the uphill divider
+    // and at mid-bay. The blue shed hides part of 72. Assign numbers
+    // from exhibit A-2 where the painted digits are indistinct.
+    const observed = !wide && stalls.length > 0 && onCounter(stalls[0])
     const awning = observed || (!wide && i === 4)
     if (near) {
       for (const edge of [0.05, depth - 0.05])
@@ -348,10 +373,18 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       }
     }
     for (const [j, number] of stalls.entries()) {
-      const stub = observed && number === 2
-      const width = stub ? 1.2 : number === 4 ? 2.04 : number === 18 ? 1.64 : run * 0.36
-      const offset = stub ? 0.105 + width / 2 : number === 18 ? 0.41 : (j * run) / 2
-      const cx = observed ? u + offset : u + run * (j ? 0.76 : 0.24)
+      let width = run * 0.36
+      let cx = u + run * (j ? 0.76 : 0.24)
+      if (observed) {
+        if (number === 4 || number === 106) width = 2.04
+        else if (number === 18) width = 1.64
+        else if (number === 2) width = 1.2
+        else if (number === 108) width = 1.38
+        if (number === 2) cx = u + 0.105 + width / 2
+        else if (number === 18) cx = u + 0.41
+        else if (number === 108) cx = limit + 0.105 - width / 2
+        else cx = u + ((j + (number >= putnamStart ? 1 : 0)) * run) / 2
+      }
       const v = wide ? depth * 0.34 : depth - 0.98
       const ground = b.at(...point(w, cx, -v))
       const height = observed ? 0.47 : 0.345
@@ -373,7 +406,20 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       }
     }
   }
-  for (const u of [0.05, w.len - 0.05]) w.ledge(wide ? blue : lip, u, roofAt(u) - 0.11, 0.1, 0.24, depth, -depth / 2)
+  for (const u of [0.05, w.len - 0.05]) {
+    const h = roofAt(u)
+    const putnam = !wide && u > w.len / 2
+    w.ledge(wide ? blue : putnam ? 0xb6b8b5 : lip, u, h - 0.11, 0.1, 0.24, depth, -depth / 2)
+    if (putnam && near) {
+      // Blue braces under the end eave in 1379001659151116.
+      for (const [a, z] of [
+        [0.64, 0.08],
+        [3.87, depth - 0.08],
+      ]) {
+        b.rod(putnamPaint[108], w.pt(w.len - 0.18, h - 0.91, -a), w.pt(u, h - 0.19, -z), 0.11, 'matte', 'box')
+      }
+    }
+  }
 }
 
 // Surveyed footprint axes in the local ground canvas. Draw on both
@@ -438,7 +484,10 @@ export function alemanyPaving(g: CanvasRenderingContext2D) {
   g.textBaseline = 'middle'
   g.font = '900 100px Arial'
   g.scale(0.011, -0.011)
-  for (const [u, d] of [[86.45, 43.35], [118.2, 42.3]]) {
+  for (const [u, d] of [
+    [86.45, 43.35],
+    [118.2, 42.3],
+  ]) {
     g.fillText('KEEP', u / 0.011, -d / 0.011 - 48)
     g.fillText('CLEAR', u / 0.011, -d / 0.011 + 48)
   }

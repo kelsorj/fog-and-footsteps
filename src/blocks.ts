@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750254023006',
+    image: 'alemany108',
+    title: 'Counter 108',
+    note: 'The short counter ends beside the floral market sign on the wall facing Putnam.',
+    walk: './#walk--1131_6203',
+    shot: '1379001659151116',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanygreen',
+    title: 'Counters 96 to 108',
+    note: 'The green, yellow and orange divider edges line up behind counters 104, 100 and 96.',
+    walk: './#walk--1087_6196',
+    shot: '1191632081289921',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanyred',
+    title: 'Counters 84 to 96',
+    note: 'The red dividers stand behind every other counter. The numbers sit on the low faces.',
+    walk: './#walk--1087_6196',
+    shot: '1191632081289921',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemany74',
+    title: 'Counters 74 to 92',
+    note: 'The photo shows all of 74 and part of 72. The blue shed overlaps the end of 74 in the game.',
+    walk: './#walk--1105_6202',
+    shot: '285027329831481',
+  },
+  {
     code: '060750113002005',
     image: 'prattlane',
     title: 'Pratt Place',
