@@ -18,6 +18,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750206021008',
+    image: 'sanchezstairs',
+    title: '20th and Sanchez',
+    note: 'The lower rail and stair run now stop behind the sidewalk. The flight still needs planting and landing details.',
+    walk: './#walk--2426_3447',
+    shot: '3205615836304801',
+  },
+  {
+    code: '060750206021008',
+    image: 'noestairs',
+    title: 'Liberty and Noe',
+    note: 'The cross street is clear. The alignment on the upper slope still needs work.',
+    walk: './#walk--2633_3523',
+    shot: '1693551662298994',
+  },
+  {
     code: '060750254023006',
     image: 'alemanyhill',
     title: 'Blue shed at Tompkins',

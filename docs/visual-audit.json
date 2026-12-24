@@ -403557,7 +403557,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bernal-powhattan",
-        "model": "79229d9adb1dd77bb8d0f88cb04f87465f9b177db5c37b7b3cfb2c288e08708f",
+        "model": "91cbc9b1c921d99ec39ea47f99e4b7934f2592d27d1c2b407573414b9cb15b9b",
         "note": "The 2016 frontal image resolves the gate and both drives behind the parked car in the 2023 view. The later image shows dark window trim and a pale base in place of the earlier stone facing.",
         "registration": {
           "source": "d85f342d86149d53c059cacb7256fe0969fd31f453fcdd32e8e9cb28d4a019c7",
@@ -403570,7 +403570,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "79229d9adb1dd77bb8d0f88cb04f87465f9b177db5c37b7b3cfb2c288e08708f",
+          "render": "91cbc9b1c921d99ec39ea47f99e4b7934f2592d27d1c2b407573414b9cb15b9b",
           "use": "Residential DAGid_27043_20261208. The residence immediately beside the shingle house has its own entrance and two separate garages.",
           "roof": "A slim flat cap above two projecting floors and a taller exposed garage wall on the downhill side. The modeled roof is at 63.12 m on the local elevation grid.",
           "doors": "A narrow left entrance with two white panel garage doors to its right. The grille pattern is simplified.",

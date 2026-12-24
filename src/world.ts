@@ -2438,7 +2438,7 @@ export class CityWorld {
       if (key === '-38_19' || key === '-37_19')
         block.colliders.push(...zooFront(b, key === '-38_19', this.player, block.owned))
       if (data.details) {
-        stairways(b, data.details.paths, x, z)
+        stairways(b, data.details.paths, x, z, data.r)
         stairGardens(b, data.details.stairGardens, x, z)
       }
       if (key === '-18_13') block.colliders.push(...towerFeet(this.player))

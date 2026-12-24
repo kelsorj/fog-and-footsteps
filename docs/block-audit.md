@@ -96,6 +96,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Bradford at the Mayflower stairs | 1,286 | 0 | Checked four street angles and walked a 38.5 m stair route and both Bradford sidewalks in both directions. |
 | East Bradford below Powhattan | 1,289 | 3 | Checked street photos and 2023 laser measurements for three houses. Walked 22.87 m or more each way with steering, approached all six doors and garages, and reversed at least 7.73 m from each. |
 | 1151 Washington and the recreation yard | 1,290 | 1 | Walked the sidewalk, west lane and 29 m fence line both ways. Reached the gate and garage and reversed over 7.5 m from both. All 22 probes passed. |
+| Noe and Sanchez stair approaches | 1,290 | 0 | Compared Liberty and Noe and 20th and Sanchez against street photos. Checked both sides of a crossing for continued rails across traffic. |
+
+## Noe and Sanchez stair approaches
+
+In [the block between Noe and Sanchez](http://127.0.0.1:5175/blocks.html#060750206021008), both the 20th and Liberty flights ran into traffic. The street photographs show open lanes. Citywide, 129 of 201 mapped flights generated tread centers or railing posts inside the ground road surface. The road clearance check reduced 3,769 such overlaps to zero. This tests game geometry only. It leaves the underlying routes in place. The 11 segments with no remaining room for steps are listed [for follow-up](stair-clearance.md).
+
+20th and Sanchez ([before](../public/audit/changes/sanchezstairs-before.png), [after](../public/audit/changes/sanchezstairs-after.png)) · Liberty and Noe ([before](../public/audit/changes/noestairs-before.png), [after](../public/audit/changes/noestairs-after.png))
 
 ## 1151 Washington and the recreation yard
 
