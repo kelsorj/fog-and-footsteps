@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108002007',
+    image: 'pacific1120',
+    title: '1120 Pacific',
+    note: 'A recessed landing with short white steps replaces a glass storefront. The first walk stalled here. Extending the stair run cleared it.',
+    id: '0118118',
+    shot: '862565594779401',
+  },
+  {
+    code: '060750108002007',
+    image: 'pacificredthree',
+    title: 'Three red doors',
+    note: 'A blue awning spans the three recessed doors below projecting bays.',
+    id: '0114717',
+    shot: '3098089003816628',
+  },
+  {
+    code: '060750108002007',
+    image: 'pacificrounded',
+    title: 'Rounded pink bay',
+    note: 'Five upper windows follow the curve of the bay above a garage, beside an arched stair.',
+    id: '0128196',
+    shot: '166042306118462',
+  },
+  {
+    code: '060750108002007',
+    image: 'pacificgoldpair',
+    title: 'Gold arches',
+    note: 'The garage fanlights and paired landing doors sit under separate arches.',
+    id: '0116874',
+    shot: '677721883734615',
+  },
+  {
+    code: '060750108002007',
+    image: 'pacific1126',
+    title: '1126–1130 Pacific',
+    note: 'Dark horizontal siding and two low vents frame the glazed entry on the blue front.',
+    id: '0099294',
+    shot: '6429336957092909',
+  },
+  {
     code: '060750251002006',
     image: 'franconiaarch',
     title: 'Sage arch',

@@ -142,6 +142,13 @@ For each linked node, record the result of the visual corner and crossing review
 | North Pacific between Leavenworth and Jones | 1,440 | 12 | Compared 16 fronts from two angles each and tested 35 approaches. Twelve passed. |
 | Stockton north of Jackson | 1,440 | 0 | Checked the east Stockton grade and repeated eight approaches, plus both directions along the shops. |
 | Franconia lower lane | 1,440 | 0 | Compared five additional homes and tested nine approaches along the lower lane. All five remain partial. |
+| North Pacific between Jones and Taylor | 1,451 | 11 | Compared 14 fronts from 31 views and tested 38 stops and returns. Eleven passed. |
+
+## North Pacific between Jones and Taylor
+
+On [Pacific from Jones to Taylor](http://127.0.0.1:5175/blocks.html#060750108002007), 31 views from 30 panoramas covered 14 fronts. Median alignment error across 22 controls fell from 1.17 m to 0.40 m. At 1120 a stair blocked the first walk. Extended its run by 42 cm and passed all 294 movement checks, including 38 approaches, 12 raised entries and the 130 m route both ways. Eleven buildings passed all five checks.
+
+1120 Pacific ([before](../public/audit/changes/pacific1120-before.png), [after](../public/audit/changes/pacific1120-after.png)) · Three red doors ([before](../public/audit/changes/pacificredthree-before.png), [after](../public/audit/changes/pacificredthree-after.png)) · Rounded pink bay ([before](../public/audit/changes/pacificrounded-before.png), [after](../public/audit/changes/pacificrounded-after.png)) · Gold arches ([before](../public/audit/changes/pacificgoldpair-before.png), [after](../public/audit/changes/pacificgoldpair-after.png)) · 1126–1130 Pacific ([before](../public/audit/changes/pacific1126-before.png), [after](../public/audit/changes/pacific1126-after.png))
 
 ## Franconia lower lane
 

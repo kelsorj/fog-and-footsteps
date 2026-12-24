@@ -341,5 +341,11 @@
     "checked": "Compared 16 fronts from two angles each and tested 35 approaches. Twelve passed.",
     "evidence": "https://www.mapillary.com/app/?pKey=654132239747362",
     "open": "Resolve the Leavenworth entrance at 0014632, gates and apron obscured by vans at 0100310 and 0109024, and the dental use and Jones entrance at 0020577. Check the remaining sides and intersections."
+  },
+  "060750108002007": {
+    "name": "North Pacific between Jones and Taylor",
+    "checked": "Compared 14 fronts from 31 views and tested 38 stops and returns. Eleven passed.",
+    "evidence": "https://www.mapillary.com/app/?pKey=862565594779401",
+    "open": "Check the Jones side of 0014116, landing at 0157426, Taylor side of 0023251, gated open lot and the rest of the perimeter and intersections."
   }
 }
