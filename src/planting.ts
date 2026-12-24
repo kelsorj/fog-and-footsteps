@@ -13,6 +13,17 @@ export type Planting = {
 // bake. Move only the affected trunks to the closest clear planting strip.
 // Coordinates are estimates. Preserve the original survey and young-tree scale.
 const curbTrees: Record<string, [number, number, number, number][]> = {
+  // Leave 0.64 m beside the fitted curb at Nevada below Powhattan
+  // and the wider east arm of Jackson at Front.
+  '-5_22': [[-1061.7, 5543.4, -1060.93, 5543.4]],
+  '3_-2': [
+    [933.7, -432.4, 933.88, -432.4],
+    [947.8, -396.6, 947.8, -396.05],
+    [952.6, -396.4, 952.6, -396.05],
+    [958.4, -396.9, 958.4, -396.05],
+    [964.3, -396.2, 964.3, -396.05],
+    [999.5, -396.5, 999.5, -396.05],
+  ],
   '-2_-3': [
     [-434.5, -567.7, -434, -567.7],
     [-445.8, -581.4, -447, -581.4],

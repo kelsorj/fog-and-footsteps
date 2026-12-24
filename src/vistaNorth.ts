@@ -3,6 +3,7 @@
 import type { MeshLambertMaterial } from 'three'
 import { type Batch, type Building, type Point, Wall } from './geometry'
 import { shell, type Part } from './houseDetails'
+import { isVistaNorth, vistaArcade, vistaDeck } from './vistaPlan'
 import { jacksonArch } from './nobRow16'
 import { recordProfile } from './surveyLevels'
 import { urbanTrees } from './trees'
@@ -112,11 +113,9 @@ function booth(s: Site) {
 }
 function podium(s: Site, owned: MeshLambertMaterial[]) {
   const { b, near } = s
-  const x = 936.34,
-    z = -392.06,
-    pitch = 6.09,
-    last = 5 * pitch
-  rect(s, x - 0.52, z - 0.52, x + last + 0.52, z + last + 0.52, lintel, 9.96, arcade)
+  const { x, z, pitch } = vistaArcade
+  const last = 5 * pitch
+  shell(b, s.parts, vistaDeck(), lintel, 9.96, arcade)
   b.quad(
     'flat',
     0x9a8a78,
@@ -158,9 +157,7 @@ function podium(s: Site, owned: MeshLambertMaterial[]) {
   new Wall(b, x + pitch, z - 0.52, x, z - 0.52).face(key, 0xf8f6ec, 1.57, 8.43, 2.95, 0.55, 0.025)
 }
 
-export function isVistaNorth(lot: Building) {
-  return lot.id === '0003629' && lot.p.length === 20 && lot.p[0][0] === 962.06
-}
+export { isVistaNorth }
 function core(): Part {
   return {
     p: [

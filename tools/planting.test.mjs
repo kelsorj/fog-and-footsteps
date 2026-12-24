@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import { streetTrees, parkTrees } from '../src/planting.ts'
+import { isVistaNorth, vistaDeck } from '../src/vistaPlan.ts'
 import { StreetDetail } from '../src/streetDetail.ts'
 
 const read = (name) => JSON.parse(readFileSync('public/world/' + name + '.json'))
@@ -138,7 +139,8 @@ test('Street and park trunks clear building footprints across streaming tile bou
   assert.ok(plan.remove['-27_13'].some(([x, z]) => x === -6515.5 && z === 3446))
   for (const b of buildings) {
     if (omit.has(b.id) && !ground[b.id]) continue
-    for (const ring of ground[b.id] ?? [spaces.yardRoofs[b.id]?.p ?? b.p]) {
+    const footprint = isVistaNorth(b) ? vistaDeck() : spaces.yardRoofs[b.id]?.p ?? b.p
+    for (const ring of ground[b.id] ?? [footprint]) {
       const xs = ring.map((p) => p[0]), zs = ring.map((p) => p[1])
       const left = Math.min(...xs) - 1, right = Math.max(...xs) + 1
       const top = Math.min(...zs) - 1, bottom = Math.max(...zs) + 1

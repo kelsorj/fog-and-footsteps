@@ -429405,9 +429405,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-j18",
-        "model": "2a909c6cb5026587608f30ec519f8e7963c69cf5c57ed27c9776ae18e3a94ce7",
-        "note": "The arcade is open at the corner and the glazing sits behind the white arch. The directional plaques are missing."
+        "revision": "vista-north-j18-curb-trees",
+        "model": "5bdd01167e8d42e0dea0821f3084ed43156fd5db6a4b8edd3ebee5a55ca24f32",
+        "note": "The arcade is open at the corner and the glazing sits behind the white arch. The directional plaques are missing.",
+        "previous": {
+          "revision": "vista-north-j18",
+          "model": "2a909c6cb5026587608f30ec519f8e7963c69cf5c57ed27c9776ae18e3a94ce7",
+          "note": "The arcade is open at the corner and the glazing sits behind the white arch. The directional plaques are missing."
+        }
       }
     },
     {
@@ -429423,9 +429428,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-j20",
-        "model": "5d0b6dbe3477483bcdd53f0ba0a822eaca75159a24bedfcf2b3ec45c4532ef6f",
-        "note": "The west return remains open behind the Vista North lettering. The corner notices and curb color are unresolved."
+        "revision": "vista-north-j20-curb-trees",
+        "model": "a4ef4a1a8359b545bdb42af54f80f718f00da3d2106d7a6afc6bd769d56a81b6",
+        "note": "The west return remains open behind the Vista North lettering. The corner notices and curb color are unresolved.",
+        "previous": {
+          "revision": "vista-north-j20",
+          "model": "5d0b6dbe3477483bcdd53f0ba0a822eaca75159a24bedfcf2b3ec45c4532ef6f",
+          "note": "The west return remains open behind the Vista North lettering. The corner notices and curb color are unresolved."
+        }
       }
     },
     {
@@ -429441,9 +429451,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-j21",
-        "model": "e504697e974221913e0fc98ed65fe22e4215fe351d259e99465ed4b091894240",
-        "note": "Restored five arched openings, the glass shop line and a clear walk toward the drive. The residential entrance is not identified."
+        "revision": "vista-north-j21-curb-trees",
+        "model": "8590a1450d1340e08e12763909e62dea524711b8a8777338618cffe7f1a66be3",
+        "note": "Restored five arched openings, the glass shop line and a clear walk toward the drive. The residential entrance is not identified.",
+        "previous": {
+          "revision": "vista-north-j21",
+          "model": "e504697e974221913e0fc98ed65fe22e4215fe351d259e99465ed4b091894240",
+          "note": "Restored five arched openings, the glass shop line and a clear walk toward the drive. The residential entrance is not identified."
+        }
       }
     },
     {
@@ -429459,9 +429474,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-j24",
-        "model": "6497a59d469af20346875dead1d1f2611580229cb8e5ba413c2f045970f8345e",
-        "note": "The balconies now project over the arcade, with the first dark band above the arches. Verify the upper window returns."
+        "revision": "vista-north-j24-curb-trees",
+        "model": "cb5fcb132e829a065d4b816134a95d726c6d066480c74d9e4dc1077f68b9d280",
+        "note": "The balconies now project over the arcade, with the first dark band above the arches. Verify the upper window returns.",
+        "previous": {
+          "revision": "vista-north-j24",
+          "model": "6497a59d469af20346875dead1d1f2611580229cb8e5ba413c2f045970f8345e",
+          "note": "The balconies now project over the arcade, with the first dark band above the arches. Verify the upper window returns."
+        }
       }
     },
     {
@@ -429477,9 +429497,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-j28",
-        "model": "9d6d3a4ff59b07b08d68af937fa12d87a76033b92e906775cf6a5e08abc371e8",
-        "note": "The five Jackson openings run behind the tree line. The glazing and positions of doors in the shade remain approximate."
+        "revision": "vista-north-j28-curb-trees",
+        "model": "86299076545a4a345067334bff3ac3cfa6ddd15e17e94019199f71d2afab5f1b",
+        "note": "The five Jackson openings run behind the tree line. The glazing and positions of doors in the shade remain approximate.",
+        "previous": {
+          "revision": "vista-north-j28",
+          "model": "9d6d3a4ff59b07b08d68af937fa12d87a76033b92e906775cf6a5e08abc371e8",
+          "note": "The five Jackson openings run behind the tree line. The glazing and positions of doors in the shade remain approximate."
+        }
       }
     },
     {
@@ -429495,9 +429520,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-j31",
-        "model": "dda1efce7430646517e57c506e8e39b9470fbf769b83956dd4c57a0ecf8dca09",
-        "note": "The closer view shows dark glass under the arcade. A van obscures the lower panels and sill."
+        "revision": "vista-north-j31-curb-trees",
+        "model": "7e9ad54d5e0d6926ed10f68a7e75294e2a46670cc3fdc683bbbc7f82f2cccdbf",
+        "note": "The closer view shows dark glass under the arcade. A van obscures the lower panels and sill.",
+        "previous": {
+          "revision": "vista-north-j31",
+          "model": "dda1efce7430646517e57c506e8e39b9470fbf769b83956dd4c57a0ecf8dca09",
+          "note": "The closer view shows dark glass under the arcade. A van obscures the lower panels and sill."
+        }
       }
     },
     {
@@ -429513,9 +429543,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-j35",
-        "model": "9cd5effcb328fb33f2884f5877bef17f25c8c29366572cf8e6be23b97db39733",
-        "note": "The Jackson shops sit back under shaded arches. Check the connection to the low eastern structure."
+        "revision": "vista-north-j35-curb-trees",
+        "model": "226327ee36795349c83c66beb61b72f270a42fb61deb8388a20ea0293ac8c8ee",
+        "note": "The Jackson shops sit back under shaded arches. Check the connection to the low eastern structure.",
+        "previous": {
+          "revision": "vista-north-j35",
+          "model": "9cd5effcb328fb33f2884f5877bef17f25c8c29366572cf8e6be23b97db39733",
+          "note": "The Jackson shops sit back under shaded arches. Check the connection to the low eastern structure."
+        }
       }
     },
     {
@@ -429531,9 +429566,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-north0",
-        "model": "444b6e002157e220bc62ad861a8994633e7c74e019d021d445bb080bf9dbd510",
-        "note": "The pale tower and repeated balcony slabs replace the blue curtain wall above Front. The top frame is not fully resolved."
+        "revision": "vista-north-north0-curb-trees",
+        "model": "a6b7fe8dc16cadab7ca23454a8f92458b1664dc1b10b3f256f44e29c7d3e4133",
+        "note": "The pale tower and repeated balcony slabs replace the blue curtain wall above Front. The top frame is not fully resolved.",
+        "previous": {
+          "revision": "vista-north-north0",
+          "model": "444b6e002157e220bc62ad861a8994633e7c74e019d021d445bb080bf9dbd510",
+          "note": "The pale tower and repeated balcony slabs replace the blue curtain wall above Front. The top frame is not fully resolved."
+        }
       }
     },
     {
@@ -429549,9 +429589,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-north1",
-        "model": "5beafb09e1cb56d60d98b6dced2bd16535e9e557cd79e9d82930dd43507085e7",
-        "note": "Checked the skyline from the north against the December 2022 image. Roof equipment and the open frame remain approximate."
+        "revision": "vista-north-north1-curb-trees",
+        "model": "2bd42ca63e2b5e965c26157b7d6031e2d43ad5b87af9dca6a56a5a23555335cd",
+        "note": "Checked the skyline from the north against the December 2022 image. Roof equipment and the open frame remain approximate.",
+        "previous": {
+          "revision": "vista-north-north1",
+          "model": "5beafb09e1cb56d60d98b6dced2bd16535e9e557cd79e9d82930dd43507085e7",
+          "note": "Checked the skyline from the north against the December 2022 image. Roof equipment and the open frame remain approximate."
+        }
       }
     },
     {
@@ -429567,9 +429612,14 @@
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "vista-north-north2",
-        "model": "8542becbc59bcbf29bfff231dce7c1c7b53222797504729959c04f51c21197ef",
-        "note": "The lighter central wall and recessed flank glazing separate the repeated balconies. The park arch and other towers still differ."
+        "revision": "vista-north-north2-curb-trees",
+        "model": "d10fd3f6577cba54887b20096697ab8e2bd835787226a95fa3196cf76f765b61",
+        "note": "The lighter central wall and recessed flank glazing separate the repeated balconies. The park arch and other towers still differ.",
+        "previous": {
+          "revision": "vista-north-north2",
+          "model": "8542becbc59bcbf29bfff231dce7c1c7b53222797504729959c04f51c21197ef",
+          "note": "The lighter central wall and recessed flank glazing separate the repeated balconies. The park arch and other towers still differ."
+        }
       }
     },
     {
@@ -429585,8 +429635,8 @@
       "note": "The old corner had two rows of beige sash windows on both streets, a flush pale door and no double garage. The footprint crowded the eastern crossing ramp.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "powhattan-red-corner",
-        "model": "0bc6b592439072ec2329291712120ecad69cbd4a7b1950683ae2976fa528eee4",
+        "revision": "powhattan-red-corner-curb-trees",
+        "model": "a0cd3353c135638935cbbb62446a40f6da2c2f65a3fd3b100bbf8efa32c417dd",
         "note": "Rebuilt the red Powhattan frontage with a shallow upper bay, screened recess and wide garage. On Nevada the barred lower sash and utility meters sit below the white-trimmed upper slider. The setback follows the west wall returns at about 8.2 m from the Nevada axis. Mapillary views 140176182518773 and 1813771489077857 by marker_geo show the front on 10 October 2023. Camera adjustment 2.91 m.",
         "registration": {
           "source": "4cccdc0033865b00d8860b664ddc023e4c3b8a5f24969177bcce60738c8aa70b",
@@ -429601,12 +429651,37 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "0bc6b592439072ec2329291712120ecad69cbd4a7b1950683ae2976fa528eee4",
+          "render": "a0cd3353c135638935cbbb62446a40f6da2c2f65a3fd3b100bbf8efa32c417dd",
           "use": "Residential DAGid_27516_20261208. The garage, recessed private entry, upper residential windows and utility meters match the corner parcel.",
           "doors": "A recessed screen lies left of a wide red garage with white horizontal divisions on Powhattan. The Nevada side has no street entrance.",
           "windows": "The upper Powhattan bay has a front slider and narrow return. Two more upper lights lead toward the corner. The Nevada slider sits above a barred lower light.",
           "roof": "The modeled flat roof matches the 2023 USGS median of 62.99 m from 95 returns in the sampled strip.",
           "access": "Reached the entry recess at (-1047.16, 5530.99), garage at (-1052.26, 5529.05). Walked back to the start of each approach. Ten crossing walks now clear the red corner, including both 0.65 m extensions beyond the ramps. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada."
+        },
+        "previous": {
+          "revision": "powhattan-red-corner",
+          "model": "0bc6b592439072ec2329291712120ecad69cbd4a7b1950683ae2976fa528eee4",
+          "note": "Rebuilt the red Powhattan frontage with a shallow upper bay, screened recess and wide garage. On Nevada the barred lower sash and utility meters sit below the white-trimmed upper slider. The setback follows the west wall returns at about 8.2 m from the Nevada axis. Mapillary views 140176182518773 and 1813771489077857 by marker_geo show the front on 10 October 2023. Camera adjustment 2.91 m.",
+          "registration": {
+            "source": "4cccdc0033865b00d8860b664ddc023e4c3b8a5f24969177bcce60738c8aa70b",
+            "x": -1060.93,
+            "z": 5520.65,
+            "yaw": 0.8154692392857427,
+            "photoYaw": 0.8154692392857427,
+            "zoom": 1.16,
+            "lowRise": true,
+            "recordedX": -1059.78,
+            "recordedZ": 5517.98
+          },
+          "verification": {
+            "inspected": "2026-12-23",
+            "render": "0bc6b592439072ec2329291712120ecad69cbd4a7b1950683ae2976fa528eee4",
+            "use": "Residential DAGid_27516_20261208. The garage, recessed private entry, upper residential windows and utility meters match the corner parcel.",
+            "doors": "A recessed screen lies left of a wide red garage with white horizontal divisions on Powhattan. The Nevada side has no street entrance.",
+            "windows": "The upper Powhattan bay has a front slider and narrow return. Two more upper lights lead toward the corner. The Nevada slider sits above a barred lower light.",
+            "roof": "The modeled flat roof matches the 2023 USGS median of 62.99 m from 95 returns in the sampled strip.",
+            "access": "Reached the entry recess at (-1047.16, 5530.99), garage at (-1052.26, 5529.05). Walked back to the start of each approach. Ten crossing walks now clear the red corner, including both 0.65 m extensions beyond the ramps. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada."
+          }
         }
       }
     },
@@ -429651,8 +429726,8 @@
       "note": "Two nearly blank beige walls with dark ground doors omitted the elevated entry, stepped roof, broad upper windows and garage.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "nevada-gray-canopy",
-        "model": "82270bba13bdf1f4a4d7a96fe7b22761114cf9c0044e13fb91c7b4378af621fb",
+        "revision": "nevada-gray-canopy-curb-trees",
+        "model": "1736e1de9b440461117ac7afd5cd3b18c465a4f28704d13a82f5563775e35d6d",
         "note": "Set a gray house behind a short stair with an ivory canopy, broad left window and white garage beneath the right light. An additional view from upslope shows the right sash and dark entry. Foliage still conceals the foot of the stair. Mapillary views 716413697073260 and 1066675624337872 by marker_geo show the front on 10 October 2023. Camera adjustment 2.15 m.",
         "registration": {
           "source": "cb6162cc50b38860a7355521a7026b4821067d5b85cefca3a6e9d93b05400c35",
@@ -429667,12 +429742,37 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "82270bba13bdf1f4a4d7a96fe7b22761114cf9c0044e13fb91c7b4378af621fb",
+          "render": "1736e1de9b440461117ac7afd5cd3b18c465a4f28704d13a82f5563775e35d6d",
           "use": "Residential DAGid_27515_20261208. The elevated private entrance and garage with domestic windows above match the residential parcel.",
           "doors": "A dark door under an ivory hood stands at the head of a flight, with a light garage door downhill to its right.",
           "windows": "A broad white-trimmed upper group on the left is separated by the elevated landing from the smaller right group. Panorama 1066675624337872 clears the tree from the right light and shows the small low left sash.",
           "roof": "The modeled flat roof matches the 2023 USGS median of 60.40 m from 41 returns in the sampled strip.",
           "access": "Reached the stair landing at (-1055.22, 5538.70), garage at (-1057.09, 5540.58). Walked back to the start of each approach. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada."
+        },
+        "previous": {
+          "revision": "nevada-gray-canopy",
+          "model": "82270bba13bdf1f4a4d7a96fe7b22761114cf9c0044e13fb91c7b4378af621fb",
+          "note": "Set a gray house behind a short stair with an ivory canopy, broad left window and white garage beneath the right light. An additional view from upslope shows the right sash and dark entry. Foliage still conceals the foot of the stair. Mapillary views 716413697073260 and 1066675624337872 by marker_geo show the front on 10 October 2023. Camera adjustment 2.15 m.",
+          "registration": {
+            "source": "cb6162cc50b38860a7355521a7026b4821067d5b85cefca3a6e9d93b05400c35",
+            "x": -1068.65,
+            "z": 5537.79,
+            "yaw": 0.033173879072505845,
+            "photoYaw": 0.033173879072505845,
+            "zoom": 1,
+            "lowRise": true,
+            "recordedX": -1067.51,
+            "recordedZ": 5535.97
+          },
+          "verification": {
+            "inspected": "2026-12-23",
+            "render": "82270bba13bdf1f4a4d7a96fe7b22761114cf9c0044e13fb91c7b4378af621fb",
+            "use": "Residential DAGid_27515_20261208. The elevated private entrance and garage with domestic windows above match the residential parcel.",
+            "doors": "A dark door under an ivory hood stands at the head of a flight, with a light garage door downhill to its right.",
+            "windows": "A broad white-trimmed upper group on the left is separated by the elevated landing from the smaller right group. Panorama 1066675624337872 clears the tree from the right light and shows the small low left sash.",
+            "roof": "The modeled flat roof matches the 2023 USGS median of 60.40 m from 41 returns in the sampled strip.",
+            "access": "Reached the stair landing at (-1055.22, 5538.70), garage at (-1057.09, 5540.58). Walked back to the start of each approach. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada."
+          }
         }
       }
     },
@@ -429754,8 +429854,8 @@
       "note": "The old frontage put a dark pedestrian door in the right garage opening and omitted the shutters and shingled edge.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "nevada-blue-shutters",
-        "model": "2b92f05fdb4cc9bafef764cbaa9acc905fe9d348d669191047d750f2afa1e96d",
+        "revision": "nevada-blue-shutters-curb-trees",
+        "model": "059c769f0413596b4b71e0ff06816f5ba678d194b3dec46ea0a760d1b3722ed6",
         "note": "Added the cream upper front, dark blue shutters, recessed stair and divided garage door. Two trees conceal most of the left window, the door and the roof. Those details remain open. Mapillary views 295741163351265 and 316486577663511 by marker_geo show the front on 10 October 2023. Camera adjustment 1.04 m. The modeled flat roof matches the 2023 USGS median of 58.96 m from 52 returns in the sampled strip. Reached the covered landing at (-1056.53, 5545.34), garage at (-1058.45, 5547.64). Walked back to the start of each approach. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada.",
         "registration": {
           "source": "3666a43c69b511678a74188b8fef4b1ab78f90311194f48ae7907de0a801ddd2",
@@ -429767,6 +429867,22 @@
           "lowRise": true,
           "recordedX": -1069.72,
           "recordedZ": 5543.38
+        },
+        "previous": {
+          "revision": "nevada-blue-shutters",
+          "model": "2b92f05fdb4cc9bafef764cbaa9acc905fe9d348d669191047d750f2afa1e96d",
+          "note": "Added the cream upper front, dark blue shutters, recessed stair and divided garage door. Two trees conceal most of the left window, the door and the roof. Those details remain open. Mapillary views 295741163351265 and 316486577663511 by marker_geo show the front on 10 October 2023. Camera adjustment 1.04 m. The modeled flat roof matches the 2023 USGS median of 58.96 m from 52 returns in the sampled strip. Reached the covered landing at (-1056.53, 5545.34), garage at (-1058.45, 5547.64). Walked back to the start of each approach. Walked 23.84 m of the west sidewalk and 20.77 m of the east sidewalk in both directions on Nevada.",
+          "registration": {
+            "source": "3666a43c69b511678a74188b8fef4b1ab78f90311194f48ae7907de0a801ddd2",
+            "x": -1070.2,
+            "z": 5544.3,
+            "yaw": 0.23468451086264905,
+            "photoYaw": 0.23468451086264905,
+            "zoom": 1,
+            "lowRise": true,
+            "recordedX": -1069.72,
+            "recordedZ": 5543.38
+          }
         }
       }
     },
