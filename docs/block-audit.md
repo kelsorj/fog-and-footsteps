@@ -123,6 +123,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Jackson east of Mason | 1,363 | 15 | Checked the 15 Jackson fronts and both corners against 21 angles. Tested 46 approaches and eight sidewalk walks. |
 | Pacific from Auburn to Mason | 1,369 | 6 | Checked seven more street fronts including the Mason turn. The full Pacific approach now passes both ways. Six buildings passed. |
 | East Peralta | 1,374 | 5 | Compared ten fronts and reached 23 approach targets. Walked the east sidewalk each way. Five buildings passed. |
+| Peralta uphill from Mayflower | 1,375 | 1 | Checked eight more homes, 19 approaches and both 60 m walks. One more building passed. |
+
+## Peralta uphill from Mayflower
+
+On [Peralta above Mayflower](http://127.0.0.1:5175/blocks.html#060750251002008), eight street fronts follow the hill. Only 0148099 passed all five checks. The 19 approach targets and the 60 m walk each way passed. The other seven inner doors remain unclear and the transitions from driveway to pavement are approximate.
+
+Octagonal panels ([before](../public/audit/changes/peraltaoctagon-before.png), [after](../public/audit/changes/peraltaoctagon-after.png)) · Rose entrance ([before](../public/audit/changes/peraltarosepier-before.png), [after](../public/audit/changes/peraltarosepier-after.png)) · Recessed garage ([before](../public/audit/changes/peraltataupe-before.png), [after](../public/audit/changes/peraltataupe-after.png)) · Blue panels ([before](../public/audit/changes/peraltapane-before.png), [after](../public/audit/changes/peraltapane-after.png))
 
 ## East Peralta
 

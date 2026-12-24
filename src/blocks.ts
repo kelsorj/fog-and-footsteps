@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002008',
+    image: 'peraltaoctagon',
+    title: 'Octagonal panels',
+    note: 'Two offset garage surrounds follow the hill under a single projecting frame.',
+    id: '0110244',
+    shot: '1357481681865807',
+  },
+  {
+    code: '060750251002008',
+    image: 'peraltarosepier',
+    title: 'Rose entrance',
+    note: 'A narrow window overlooks the planters beside the garage. The stair sits behind a grille on the left.',
+    id: '0142940',
+    shot: '1325018251709172',
+  },
+  {
+    code: '060750251002008',
+    image: 'peraltataupe',
+    title: 'Recessed garage',
+    note: 'The upper room projects over the entrance and dark garage between two planters.',
+    id: '0149993',
+    shot: '816221076914419',
+  },
+  {
+    code: '060750251002008',
+    image: 'peraltapane',
+    title: 'Blue panels',
+    note: 'An exposed paneled entrance and translucent garage share dark frames. A short driveway connects to the sidewalk.',
+    id: '0148099',
+    shot: '1739202626506125',
+  },
+  {
     code: '060750251002007',
     image: 'peraltacoral',
     title: 'Projecting coral room',
