@@ -411438,6 +411438,870 @@
           "access": "Reached the entrance at (-927.37, 5563.86) and the garage at (-925.55, 5560.31). Walked back to the start of each approach. Walked 69 m in each direction along the west Bradford sidewalk past the curb trees."
         }
       }
+    },
+    {
+      "id": "0027084",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "fd46837f7a2e712074cb2daccc2090a729d24ff5f76703e9fdc3fbff14ebc031",
+      "date": "2025-07-16",
+      "photo": "5b6a71a24af2b18c5706e2a7e453e4e01c18e73233d2a183326a601c303eb48f",
+      "model": "18d48cc363e1b2fe711bb4552fecfd5e4bf452bc06b28f74470aa1731d344e0c",
+      "yaw": -1.521433,
+      "note": "Tan walls carried the corner rooms down to the curb. Three unrelated doors replaced the angled entrance, shop and shared stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-taylor-shop",
+        "model": "f88a0f4c3c179a1ff4a1db929c6571bc2729572c10bde3298667358b4ee5eefe",
+        "note": "Raised the corner bay over a pale angled shop wall. Rebuilt the dark siding, separate Taylor storefront and inset double door under three narrow arches.",
+        "registration": {
+          "source": "fd46837f7a2e712074cb2daccc2090a729d24ff5f76703e9fdc3fbff14ebc031",
+          "x": -282.14,
+          "z": -397.26,
+          "yaw": -1.521433,
+          "recordedX": -282.14,
+          "recordedZ": -397.26
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f88a0f4c3c179a1ff4a1db929c6571bc2729572c10bde3298667358b4ee5eefe",
+          "use": "Mixed retail in the city land use record DAGid_76410_20261208. Mixed corner building with commercial windows and separate apartment entry on Taylor.",
+          "roof": "The 2023 USGS returns place the main plane near 87.22 m. The corner room starts above the pale ground story at about 80.13 m.",
+          "windows": "The round corner and three Taylor bay groups have pale trim and brackets. Two flights of metal fire escapes cross the dark upper siding. The pale paint on Jackson follows the later photo.",
+          "doors": "The corner door faces diagonally. Taylor has a separate shop between two large panes and a stepped entrance under three arches.",
+          "access": "Reached the shop, the shared landing below the three arches and the angled corner door. Backed away at each stop. Walked 63.1 m or more each way on Jackson. Checked 84.5 m or more each way on Taylor."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0027084",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "e017e43fb8e493bc06484b11df27346742521d7846e86d9cac8dd7c9bfc59632",
+      "date": "2021-08-11",
+      "photo": "d3c26c3147699d7fef273fd2d4563c3aab7ec891b0e1ce9cd867f7e6f140da8f",
+      "model": "b0d45c7543072f811b60c5ad252da92067331cb38de5eeade738663bf3dfe07e",
+      "yaw": 0.051292,
+      "note": "Tan walls carried the corner rooms down to the curb. Three unrelated doors replaced the angled entrance, shop and shared stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-taylor-shop-shop",
+        "model": "8c40f74fa95986a0fa6f6b61968b41c4876aa6644479532e580f9bcbcd455e71",
+        "note": "The shop glazing, lower bay and fire escape sit just north of the paired entrance. Lettering is unresolved."
+      },
+      "view": "Street view from Taylor beside the shop"
+    },
+    {
+      "id": "0027084",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "a0cea759f1d7b6a69093e0fc91b1fa7d9c66a3d63a175828b090a100163d4ee1",
+      "date": "2021-08-11",
+      "photo": "8d9d0dbe3664624196d221e8844ea4f384ce7c7f16d028b9cb78ff2a85e65d52",
+      "model": "364ebd5844aff843d8ae2d588d67bbc57b32abe9448a1d78ac46f30f755b245b",
+      "yaw": -0.374752,
+      "note": "Tan walls carried the corner rooms down to the curb. Three unrelated doors replaced the angled entrance, shop and shared stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-taylor-shop-tentry",
+        "model": "b3e698e667d15cf6a6936c94d76b27901d553f3228a2864c7e04f0def28c77ce",
+        "note": "Three narrow arches mark a recessed pair of doors between the shop and a long dark wall."
+      },
+      "view": "Street view from Taylor opposite the apartment entrance"
+    },
+    {
+      "id": "0027084",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "53888ef33a976b2736f2b6455beafbe87cc23e88a5e07ced0871288a738114cc",
+      "date": "2021-08-11",
+      "photo": "97b8e0bb1160f5010bc466fd9a8bea66571cb1a30b15ba5197e812a354471a97",
+      "model": "8e016260508fc90fda2c911a57b125d349403ee1ed190fd257a0b420f07929f8",
+      "yaw": 0.057727,
+      "note": "Tan walls carried the corner rooms down to the curb. Three unrelated doors replaced the angled entrance, shop and shared stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-taylor-shop-tcorner",
+        "model": "4f442034e83021cc3905ac109de0d7a1f72de2e92a61edefbf0b4b62976b3342",
+        "note": "The overhanging corner bay carries two rows of sash windows. The 2021 frame shows a darker shop wall than the July 2025 Jackson photo."
+      },
+      "view": "Street view from Taylor at the Jackson corner"
+    },
+    {
+      "id": "0067475",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "9788532ee4e15d9def6f1274f1d52df85af1ee3e6c0d3aa3133c7f006755d435",
+      "date": "2025-07-16",
+      "photo": "d0a2ab98bcaf3260fb87408f60eab16dd598eebaa4860ed25ba6a5609dcb3471",
+      "model": "74ff414f6eac1dd55555c2a3d4ec37f0fc37a5b372f60f26fc0a16efd86606d2",
+      "yaw": -1.616847,
+      "note": "The mottled flat front had no projecting rooms or garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-blue-black",
+        "model": "ee199180534109a567c0096796996049392b8dc363a97114d59d48084b26ce92",
+        "note": "Rebuilt paired slate blue bays above black trim, two lower entrances and the downhill garage.",
+        "registration": {
+          "source": "9788532ee4e15d9def6f1274f1d52df85af1ee3e6c0d3aa3133c7f006755d435",
+          "x": -273.3,
+          "z": -397.23,
+          "yaw": -1.616847,
+          "recordedX": -273.3,
+          "recordedZ": -397.23
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ee199180534109a567c0096796996049392b8dc363a97114d59d48084b26ce92",
+          "use": "Residential in the city land use record DAGid_76409_20261208. Apartments over a dark lower wall with vehicle access.",
+          "roof": "The 2023 USGS returns place the broad main roof at 86.30 m. The upper bays project above the flat first row of windows.",
+          "windows": "Black frames surround twin upper bays and the flat paired sash windows below. A dark band runs above the lower openings.",
+          "doors": "The uphill doors are next to each other. A segmented garage sits to their right. A parked vehicle obscures the lower panels.",
+          "access": "Approached the two doors and garage separately, then reversed. Walked 63.1 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0042330",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "70b54f14a256af2710fcc32c371a525dea328b39a47e3ef1056838b033017330",
+      "date": "2025-07-16",
+      "photo": "186d1a75c0e33f46de26a3e1b03ef2176089344ed69a83dd648b99452a945eb4",
+      "model": "7e9b6afbe8d9936e4292c24ac70cc6164221d21cfa6d74db466beadc58bd6dee",
+      "yaw": -1.47065,
+      "note": "The two angular bays extended to grade and a separate door occupied each bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-cream-basement",
+        "model": "459c460d68380dc839d98fc652e988fe35c6038fc9a7d19d13236fbbc20fa7a8",
+        "note": "Raised the cream bays above the dark uphill opening and blue basement strip. Added the lower windows on the downhill side.",
+        "registration": {
+          "source": "70b54f14a256af2710fcc32c371a525dea328b39a47e3ef1056838b033017330",
+          "x": -267.75,
+          "z": -397.86,
+          "yaw": -1.47065,
+          "recordedX": -267.75,
+          "recordedZ": -397.86
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "459c460d68380dc839d98fc652e988fe35c6038fc9a7d19d13236fbbc20fa7a8",
+          "use": "Residential in the city land use record DAGid_76408_20261208. Residential front with a tall uphill entrance and exposed basement downhill.",
+          "roof": "The 2023 USGS returns place the main roof at 85.34 m and a raised central section at about 88.14 m.",
+          "windows": "Pale siding and white sashes frame two tiers of projecting windows, a flat triple light and two smaller basement openings.",
+          "doors": "A broad dark gate occupies the uphill opening. The lower edge is partly obscured by parked cars. The smaller basement opening is farther downhill.",
+          "access": "Checked the uphill gate and reversed to the road. Walked 63.1 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0058134",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "601d18b9040b0ced26477cbee288283157b6c498377685c7dd8669fa8407e263",
+      "date": "2025-07-16",
+      "photo": "e039c91e494d7a760deabc4e929cbc3e9a21909bc036b35403c32f7e611fd494",
+      "model": "9ae6a143aa1ab87805853feac88c3ef190b0aaf675bd69364c2254d55fda511d",
+      "yaw": -1.607882,
+      "note": "The single photo surface flattened both projecting rooms and smeared a parked vehicle across the lower wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-olive-arch",
+        "model": "d7871d541e2e2ccf6d167628c11f48f17c14210697a94d8963edba5ebf7d34f9",
+        "note": "Built both projections, bracketed cornice, ground-floor windows and the arched gate in three dimensions.",
+        "registration": {
+          "source": "601d18b9040b0ced26477cbee288283157b6c498377685c7dd8669fa8407e263",
+          "x": -258.48,
+          "z": -397.91,
+          "yaw": -1.607882,
+          "recordedX": -258.48,
+          "recordedZ": -397.91
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d7871d541e2e2ccf6d167628c11f48f17c14210697a94d8963edba5ebf7d34f9",
+          "use": "Residential in the city land use record DAGid_76407_20261208. Apartments with a round-headed gate on the downhill side.",
+          "roof": "The 2023 USGS returns put the main roof around 83.16 m. The projecting rooms start near 75.86 m.",
+          "windows": "The olive bays have broad white window groups on the left and paired sashes on the right. A triple light sits to the left of the gate.",
+          "doors": "The gate is on the right under a semicircle of radiating trim. A vehicle partly obscures its foot.",
+          "access": "Reached the arched gate and backed out onto Jackson. Walked 63.1 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0061544",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "04ec0c090f97e1188d4ee8e0b10c8e0050b85d543973ca6a29db8d983a75fc99",
+      "date": "2025-07-16",
+      "photo": "72e461c1978699b282751385b554eefcd905dd5a7289e7d7f845191ec65e0539",
+      "model": "d04246b778db3dee009ede94af6b3e2dab75a2eeefd1e2a6f0639d6943ee4e14",
+      "yaw": -1.527415,
+      "note": "A pink projection and two street doors ran down to the sidewalk. The brick wall and steps were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-brick-white-bays",
+        "model": "0013e0b2b6cbacbbddbef12b528f87216de4131b13ec13c6f166521d16f75acc",
+        "note": "Reconstructed a red brick base under two gray bays with contrasting white brackets. Set the main entrance behind steps.",
+        "registration": {
+          "source": "04ec0c090f97e1188d4ee8e0b10c8e0050b85d543973ca6a29db8d983a75fc99",
+          "x": -252.14,
+          "z": -397.86,
+          "yaw": -1.527415,
+          "recordedX": -252.14,
+          "recordedZ": -397.86
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "0013e0b2b6cbacbbddbef12b528f87216de4131b13ec13c6f166521d16f75acc",
+          "use": "Residential in the city land use record DAGid_76406_20261208. Apartments over a red brick ground floor.",
+          "roof": "The 2023 USGS returns put the roof around 81.81 m. Both upper bays start at about 74.92 m.",
+          "windows": "Three ground windows sit below paired angular sash bays. White surrounds, brackets and circular trim contrast with gray paint.",
+          "doors": "A high opening on the left leads to a recessed landing. The lower service panel is on the right. The stair depth and hidden lower door detail are estimates.",
+          "access": "Climbed to the main landing at z = -411.99 m. Reversed and checked the lower service panel separately. Walked 63.1 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0069118",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "f531531166af1b6286a45b7334e1c13c00d7eec7abc7b700aa58b63fbb8d395e",
+      "date": "2025-07-16",
+      "photo": "798b7777ada8dcf8d9a508f9ae6ff20a065c61800f7c36a0035ee48667250c1d",
+      "model": "f6052ed1195ec897cb3eb6cc31af20ceae7ebd4d4f9a2c4e92e962f5099ca430",
+      "yaw": -1.668725,
+      "note": "The plain pale building had two doors under flat rows of equal windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-peach-grille",
+        "model": "9ef5a540bc764f2e07a529749853a20d115555c6eaa418d01a04938d494f9f75",
+        "note": "Raised two peach bays over a brick ground story with a triple window and broad gated arch.",
+        "registration": {
+          "source": "f531531166af1b6286a45b7334e1c13c00d7eec7abc7b700aa58b63fbb8d395e",
+          "x": -242.81,
+          "z": -397.84,
+          "yaw": -1.668725,
+          "recordedX": -242.81,
+          "recordedZ": -397.84
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "9ef5a540bc764f2e07a529749853a20d115555c6eaa418d01a04938d494f9f75",
+          "use": "Residential in the city land use record DAGid_76405_20261208. Residential building with a gated ground opening.",
+          "roof": "The 2023 USGS returns place the main roof at 80.52 m. The projecting upper rooms clear the brick wall at about 73.32 m.",
+          "windows": "Two tiers of pale angled bays rise above brick and contrasting corner accents. Three lower windows share the uphill side.",
+          "doors": "A wide metal grille sits below a shallow arch on the downhill side. The lower panels are partly hidden by a car.",
+          "access": "Walked to the metal grille and reversed. Walked 63.1 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0021090",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "4df79eed6ad13ca9b620fdb0c8dc40e8737a21d110ca4b0f8175261fcd92bf54",
+      "date": "2025-07-16",
+      "photo": "dd8eae5f0e732c5965ab2bfcd3161504cbf0907c7957958f7ae3a3a7bd6f4a47",
+      "model": "26252c7ae9d459b02279f3496a1fa1bfbfccf167beca1615037a7c8bd73f5dcf",
+      "yaw": -1.803415,
+      "note": "A centered rectangular door and square windows replaced the arch, balcony and set-back garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-roof-terrace",
+        "model": "c7cc97052dbd8fdfecc9e458eeffd5ded09705f9af753a35f116f1827d51f394",
+        "note": "Added the roof railing, arched upper lights, projecting balcony and the garage on the lower return.",
+        "registration": {
+          "source": "4df79eed6ad13ca9b620fdb0c8dc40e8737a21d110ca4b0f8175261fcd92bf54",
+          "x": -233.2,
+          "z": -398.32,
+          "yaw": -1.803415,
+          "recordedX": -233.2,
+          "recordedZ": -398.32
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c7cc97052dbd8fdfecc9e458eeffd5ded09705f9af753a35f116f1827d51f394",
+          "use": "Residential in the city land use record DAGid_76404_20261208. Residential terrace building with a recessed downhill garage.",
+          "roof": "The 2023 USGS returns place the main plane at 78.69 m with a higher central section near 81.72 m. The rear roof step remains approximate.",
+          "windows": "A shallow balcony and roof balustrade frame the creamy stucco. The top windows have rounded heads. A tree obscures the central lower glazing.",
+          "doors": "An arched entry sits just left of the tree. The garage and smaller side panel are on a separate wall set back from Jackson.",
+          "access": "Reached the gate and then the garage at z = -412.28 m. Backed out of both approaches. Walked 63.1 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0021090",
+      "segment": "7389000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "4df79eed6ad13ca9b620fdb0c8dc40e8737a21d110ca4b0f8175261fcd92bf54",
+      "date": "2025-07-16",
+      "photo": "75f91f502519b24682e6031610e86f46e3bbe68b331003bac9faaf66a98201d5",
+      "model": "4f349bdfd9d42f87100a6c7061f912432167ddf6390576c4a03505f696a92828",
+      "yaw": -1.342144,
+      "note": "A centered rectangular door and square windows replaced the arch, balcony and set-back garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-roof-terrace-jgarage",
+        "model": "a245a630cbe3e163fb68d63ae38d22f71ef03f8873e9f3fab25e010ff51552ef",
+        "note": "A short setback leads to the low garage door under two rectangular windows and an upper arch. The tree hides the main balcony."
+      },
+      "view": "Street view from Jackson near the gabled house"
+    },
+    {
+      "id": "0062419",
+      "segment": "2545000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "6c36f9a8bf4c5f55d29f9e8b04cfbda403f65473dc6df7f1b513de261386329d",
+      "date": "2025-07-16",
+      "photo": "762a290efc031f33d229936781ca207d7f7741b77c08c6fdbbeb63f531e906b2",
+      "model": "b462158104d43217b647c0c005a4c27832a8a533ae6da0ae5b216cc7bf0a1b18",
+      "yaw": -1.708356,
+      "note": "A box with a flat roof and four equal windows replaced the gable, central bay and stepped entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-auburn-gable",
+        "model": "e8779b1eae52350376ce7f3468460721729bf52d7c9ff7e916e3649dca536f69",
+        "note": "Rebuilt the pale gable, central projecting windows with diamond panes, timber supports and two recessed doors.",
+        "registration": {
+          "source": "6c36f9a8bf4c5f55d29f9e8b04cfbda403f65473dc6df7f1b513de261386329d",
+          "x": -223.45,
+          "z": -398.22,
+          "yaw": -1.708356,
+          "recordedX": -223.45,
+          "recordedZ": -398.22
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e8779b1eae52350376ce7f3468460721729bf52d7c9ff7e916e3649dca536f69",
+          "use": "Residential in the city land use record DAGid_76403_20261208. Corner home with its entrance on Jackson. The city segment is Auburn, where the side wall descends along the narrow lane.",
+          "roof": "The 2023 USGS returns show a ridge at about 77.51 m over eaves near 75.39 m. The rear termination is approximate.",
+          "windows": "The gable shelters a narrow bay with diamond glazing and brackets. The side along Auburn has horizontal siding and spaced single windows.",
+          "doors": "Two glazed doors share a short flight on the uphill side. A parked vehicle partly masks the bottom step.",
+          "access": "Reached the shared landing in front of the paired doors at z = -411.65 m. Checked the side wall and reversed across Auburn. Walked 63.1 m or more each way on Jackson. Also walked 84.8 m or more each way on Auburn."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0062419",
+      "segment": "2545000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "7ecfd8d5b33786fdbb9103d65a852e633b94e566ea65c02b676694791b004fa7",
+      "date": "2025-07-16",
+      "photo": "31d5cb8bdb746aff3d6ee2371a93cab035a6231f199f7c82c604c7c114f5dcd0",
+      "model": "424854a3da60b34ac2c843f2ae287fea67641f571cbdb2bdea63f3233f0d6960",
+      "yaw": -1.987377,
+      "note": "A box with a flat roof and four equal windows replaced the gable, central bay and stepped entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-auburn-gable-acorner",
+        "model": "0a7580774ed140ccd3ea05188d8ca3d0a9d849cb8d6a16b47c3cfc7d9d631392",
+        "note": "The pale side wall steps down the lane. The window spacing and small basement vents are estimates from this oblique view."
+      },
+      "view": "Street view from the south end of Auburn"
+    },
+    {
+      "id": "0062419",
+      "segment": "2545000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "3439dd39caddf7502f06000ef496d6f3eb7fa36d13a93ab7a6c572e2661e2e1d",
+      "date": "2025-07-16",
+      "photo": "398508db4acfc2735487ddc38df831ade3667ae17ef6f7cd2df9ef890ba73efe",
+      "model": "604d9cc1889d3cb402647454b04336ab994358e76756f7d31c9f32dd347cfbef",
+      "yaw": -1.4518,
+      "note": "A box with a flat roof and four equal windows replaced the gable, central bay and stepped entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-auburn-gable-jgable",
+        "model": "04c6bf5a7ba04566ac63141bb60f9e6b36f279cef8f21f07c5197d09678c277d",
+        "note": "The entrance is paired under the left side of the front wall. The projecting bay has brackets and diamond-shaped upper panes."
+      },
+      "view": "Street view from Jackson on the uphill side of Auburn"
+    },
+    {
+      "id": "0012609",
+      "segment": "12446000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "a0385ecfc8c7f06e96ca33a8f833987d11296c9c2b092e6ea003927e2790461a",
+      "date": "2021-08-11",
+      "photo": "073551ec859729257ed78718be0d312fd48c19638256983d6b74353c4ebf917e",
+      "model": "225adbb1d4aa0a755873bef636f0792e6ff4985f285d91baf0b392fac2af4bbc",
+      "yaw": 0.044986,
+      "note": "Two projections reached the ground and carried separate street doors between the trees.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-paired-sashes",
+        "model": "6c238f7a197a07d9f45ae65b0ac7c551502d1813e3bc4e1e14921f96a90ee64d",
+        "note": "Opened a single stepped entrance between lower windows. Raised the two bays and kept the lower roof on the eastern wing.",
+        "registration": {
+          "source": "a0385ecfc8c7f06e96ca33a8f833987d11296c9c2b092e6ea003927e2790461a",
+          "x": -294.16,
+          "z": -439.42,
+          "yaw": 0.044986,
+          "recordedX": -294.16,
+          "recordedZ": -439.42
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6c238f7a197a07d9f45ae65b0ac7c551502d1813e3bc4e1e14921f96a90ee64d",
+          "use": "Residential in the city land use record DAGid_76411_20261208. Residential wing with a shared Taylor stair.",
+          "roof": "The 2023 USGS returns put the western plane at 86.15 m. The eastern roof drops to roughly 85.37 m behind the side courts.",
+          "windows": "Light trim outlines paired bays above a dark lower band. A second angle down Taylor shows the upper sashes. Some lower glazing is hidden.",
+          "doors": "A recessed dark entrance sits just left of center with a short flight above the sidewalk. Two trees obscure the leaf and the lower steps. Their details are estimates.",
+          "access": "Walked up the central steps to x = -281.73 m and returned between the two street trees. Walked 84.5 m or more each way on Taylor."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0027319",
+      "segment": "12446000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "24c1bef3f142655997d09315d7ca4812c30b189fe5b479a588688b53b45943d2",
+      "date": "2021-08-11",
+      "photo": "e5df1e3c9ee3e94b31471cde10f91f82f179724f40f455baacf8979c8e2b9278",
+      "model": "1200da1f787c43d56f33a2dba4870099ae17d9f7f1f814932431ebdfc002b623",
+      "yaw": 0.280741,
+      "note": "A projecting wall reached grade and two separate flat doors replaced the broad stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-double-landing",
+        "model": "edcc9d7f9683fc61ccf5bc8cd57b061aa6a59c015f2e49e407b229cafa1ad902",
+        "note": "Raised the left-hand bay over the exposed basement. Set paired doors behind a wide flight and a small balcony.",
+        "registration": {
+          "source": "24c1bef3f142655997d09315d7ca4812c30b189fe5b479a588688b53b45943d2",
+          "x": -293.99,
+          "z": -467.85,
+          "yaw": 0.280741,
+          "recordedX": -293.99,
+          "recordedZ": -467.85
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "edcc9d7f9683fc61ccf5bc8cd57b061aa6a59c015f2e49e407b229cafa1ad902",
+          "use": "Residential in the city land use record DAGid_76412_20261208. Apartments with side-by-side residential doors.",
+          "roof": "The 2023 USGS returns place the main roof around 83.35 m. Its front edge projects over the sash bay.",
+          "windows": "A tall bay with light trim rises over the basement windows. A low balcony railing separates the door opening from a group of three windows.",
+          "doors": "A broad flight on the right leads to two glazed doors under a recessed lintel.",
+          "access": "Reached the paired landing at x = -281.35 m and reversed down the steps. Walked 84.5 m or more each way on Taylor."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0039663",
+      "segment": "12446000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "24c1bef3f142655997d09315d7ca4812c30b189fe5b479a588688b53b45943d2",
+      "date": "2021-08-11",
+      "photo": "0b17509e4f645b43672d701e955c2a6fa35cdecaff853f7d29aa0a19cdd0a8fb",
+      "model": "442cb0ee64908520edfe9f9f8aee945a052f39bd3a199fb3bf946e4dca454cb6",
+      "yaw": -0.612118,
+      "note": "Uniform gray openings and a single centered dark door replaced the blue front and its left gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-powder-blue",
+        "model": "a5594e9652e366e1f8e2a210198b06e315a2441051db174e39a924c7bf2d6a2f",
+        "note": "Added paired upper bays, white corner trim and distinct ground-level openings on the blue wall.",
+        "registration": {
+          "source": "24c1bef3f142655997d09315d7ca4812c30b189fe5b479a588688b53b45943d2",
+          "x": -293.99,
+          "z": -467.85,
+          "yaw": -0.612118,
+          "recordedX": -293.99,
+          "recordedZ": -467.85
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a5594e9652e366e1f8e2a210198b06e315a2441051db174e39a924c7bf2d6a2f",
+          "use": "Residential in the city land use record DAGid_76413_20261208. Residential building with two different street openings.",
+          "roof": "The 2023 USGS returns place the main roof near 82.82 m. The upper bays project over the flat row below.",
+          "windows": "The blue wall has white corner blocks and surrounds. Wide groups of three sashes run below paired projecting rooms.",
+          "doors": "An arched metal gate sits on the left. A barred window separates it from the narrow right-hand door. Parked vehicles obscure the sill.",
+          "access": "Approached the arched gate and the separate narrow door and reversed from both. Walked 84.5 m or more each way on Taylor."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0037166",
+      "segment": "12446000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "dd8399e812e3d344fb4a88546f0072fb123ba6ecfd2484650f00a23127e40cf5",
+      "date": "2021-08-11",
+      "photo": "d2160b6b94c1863d77726f087ff98e83a39ee1e025e663915cf54ff3cb078581",
+      "model": "9b14b0b5ed3c5b5e2b62c63d80104635a816047912f091b68c22202fb29a0441",
+      "yaw": 0.294901,
+      "note": "The flat pale street wall lacked the arched entrance, darker lower story and projecting window stacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "taylor-taupe-gate",
+        "model": "dc762fa5014db9ab4c6293d7694014a8113ab2f4b089e1622b2dbaaa2285ef26",
+        "note": "Separated the dark lower wall from the taupe bays. Added the arched gate, barred window and narrow service door.",
+        "registration": {
+          "source": "dd8399e812e3d344fb4a88546f0072fb123ba6ecfd2484650f00a23127e40cf5",
+          "x": -295.38,
+          "z": -484.01,
+          "yaw": 0.294901,
+          "recordedX": -295.38,
+          "recordedZ": -484.01
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "dc762fa5014db9ab4c6293d7694014a8113ab2f4b089e1622b2dbaaa2285ef26",
+          "use": "Residential in the city land use record DAGid_76414_20261208. Apartments over a dark lower wall.",
+          "roof": "The 2023 USGS returns put the main roof near 82.14 m. Two projecting rooms begin around 76 m.",
+          "windows": "Dark lower sash groups sit below the pale bands at the foot of the two projecting upper window stacks.",
+          "doors": "A dark arch leads into a gated entrance. A narrow service door is on the right. A parked car obscures part of the gate.",
+          "access": "Reached the arched entry and the service door and walked back from each. Walked 84.5 m or more each way on Taylor."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0017696",
+      "segment": "10138000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "32d6cadef02f4fcec2791a716958d8967d6682d32203a08799ed759c684af0e5",
+      "date": "2022-06-09",
+      "photo": "5174484fc8dac93e35354744342bab221dc63bd8a219772a252d933b6ade7055",
+      "model": "dc72be4700cccd96989ad909a21f3649a987713b57d430f7a0e69f29eb5bc2c4",
+      "yaw": 1.823788,
+      "note": "A continuous brick wall on Pacific hid two garage doors and a separate service entry. A projection reached the corner sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-taylor-brown",
+        "model": "9deac341b827c0c1c5ef2079f5ba03277bca06806330579a8f6cc3d302edb5a4",
+        "note": "Restored the split brown and tan wall, stepped Taylor entrance, two Pacific garages, small red door and metal fire escape.",
+        "registration": {
+          "source": "32d6cadef02f4fcec2791a716958d8967d6682d32203a08799ed759c684af0e5",
+          "x": -271.5,
+          "z": -504.57,
+          "yaw": 1.823788,
+          "recordedX": -271.5,
+          "recordedZ": -504.57
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "9deac341b827c0c1c5ef2079f5ba03277bca06806330579a8f6cc3d302edb5a4",
+          "use": "Residential in the city land use record DAGid_76415_20261208. Corner apartments with a stepped entrance on Taylor and garage access from Pacific.",
+          "roof": "The 2023 USGS returns place the main roof around 79.73 m. The upper bays start at the change of wall color around 73.19 m.",
+          "windows": "Tan bays rise above a reddish band. Smaller windows follow the sloping street under the taller sash pairs and the metal escape.",
+          "doors": "The main Taylor opening is recessed above several steps. Pacific has the red lower door and two garages at the downhill end.",
+          "access": "Climbed to the Taylor landing at x = -282.06 m. Reached both garage panels and the separate red door and backed out. Walked 63.7 m or more each way on Pacific. Also checked 84.5 m or more each way on Taylor."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0017696",
+      "segment": "10138000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "55ba0ffac18fee53f234e2542e03d0f115a0fd6ec689441d66e8d7115e069adc",
+      "date": "2021-08-11",
+      "photo": "e6d5b5de5218b4b5899b4fd7f9086e64dbdf8290e90631f46d089151b48edafb",
+      "model": "2406a2a7f051dd294ed8f02b9d07299c5810ebfb6eca35bfece44746d219383e",
+      "yaw": 0.503123,
+      "note": "A continuous brick wall on Pacific hid two garage doors and a separate service entry. A projection reached the corner sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-taylor-brown-twest",
+        "model": "1b28e910d09300295a0856ea510a144e243eb1d01b332f934f26c294a876898f",
+        "note": "A dark lower corner supports pairs of angled tan bays. The second Taylor group starts above the entrance."
+      },
+      "view": "Street view from Taylor approaching Pacific"
+    },
+    {
+      "id": "0017696",
+      "segment": "10138000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "dd8399e812e3d344fb4a88546f0072fb123ba6ecfd2484650f00a23127e40cf5",
+      "date": "2021-08-11",
+      "photo": "8029eae0c60b3f715dbb5eb0d53a8fc7d8bcd28716552cfc8892a3536263cb1f",
+      "model": "1fae7ebe60e8dc255a0b12eb11b6b6a4cdbacfba9a5e71f80de64e86134b3125",
+      "yaw": -0.366141,
+      "note": "A continuous brick wall on Pacific hid two garage doors and a separate service entry. A projection reached the corner sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-taylor-brown-twentry",
+        "model": "f82fad1030c47e782e7bc1e4d298fd64849ecac663c2754ce819e19d616b68c5",
+        "note": "A short flight rises to the shaded entry near the adjoining dark base. A pedestrian partly hides the steps."
+      },
+      "view": "Street view from Taylor opposite the main entrance"
+    },
+    {
+      "id": "0017696",
+      "segment": "10138000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "32d6cadef02f4fcec2791a716958d8967d6682d32203a08799ed759c684af0e5",
+      "date": "2022-06-09",
+      "photo": "13d259ac45f59931f2a9a8fb97d42673c8fb67d764250892035929ddeb8a11e6",
+      "model": "602742b6801bb861e97c8149e2cd7c4d76aeeb04d8912b5e38936c271c087b26",
+      "yaw": 0.797484,
+      "note": "A continuous brick wall on Pacific hid two garage doors and a separate service entry. A projection reached the corner sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-taylor-brown-pgarage",
+        "model": "2528bef053ca9600486de0cd20e343d976f7707c4672ed703fe5c4e7ac074517",
+        "note": "Two separately framed garages sit under the smaller paired windows. The slope exposes the full lower wall."
+      },
+      "view": "Street view from Pacific facing downhill"
+    },
+    {
+      "id": "0017696",
+      "segment": "10138000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "fcefd352d5ea91983c905b8fa903f183f79cde7c2b36cdfb9fb0f935c10bb5cb",
+      "date": "2022-06-09",
+      "photo": "12a29b916b8b49a6ed7738555e4ed9164ed4cd469528952e1ec7bcd652e96de1",
+      "model": "aad7509045027d339ef519382b227ed3b532bf6acd09781361e2785944d1a565",
+      "yaw": 1.8861,
+      "note": "A continuous brick wall on Pacific hid two garage doors and a separate service entry. A projection reached the corner sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-taylor-brown-pwest",
+        "model": "667ff0448728a05d634c73d9cf26986bec0423d90a87886ca7d5e9ffd008b91a",
+        "note": "The low windows become shorter as the sidewalk rises. A band runs below the corner bay."
+      },
+      "view": "Street view from the uphill end of Pacific"
+    },
+    {
+      "id": "0059288",
+      "segment": "10138000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "5d2ec909fe5d81c4c2d95605f027f6b68f0058cfc87f45e9a327dad113299733",
+      "date": "2022-06-09",
+      "photo": "1641e7d247a4459e171d0ae5573391b6f3de8e66769d5b92d7ed20dd893d224c",
+      "model": "91c7908bb90ab49d6808a8aaaf01a5f6d8f6c556e821ae139aa9bbd7c5475c21",
+      "yaw": 1.440597,
+      "note": "A flat pale front with two unconnected rectangular doors replaced the brick entry and gold upper bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-guardrails",
+        "model": "2a2c741613197bdd65774ca14ca0186afa6cb1cea40ad432ad43f48c298b774d",
+        "note": "Added the central arch and separate narrow gate under the projecting rooms and light metal guards.",
+        "registration": {
+          "source": "5d2ec909fe5d81c4c2d95605f027f6b68f0058cfc87f45e9a327dad113299733",
+          "x": -254.81,
+          "z": -504.47,
+          "yaw": 1.440597,
+          "recordedX": -254.81,
+          "recordedZ": -504.47
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "2a2c741613197bdd65774ca14ca0186afa6cb1cea40ad432ad43f48c298b774d",
+          "use": "Mixed retail in the city land use record DAGid_76416_20261208. The street photo shows barred ground openings and residential sash bays above. No active tenant was established.",
+          "roof": "The 2023 USGS returns place the main plane around 77.88 m. The lower projecting windows start at about 69.19 m.",
+          "windows": "Warm yellow bays project above the red brick. Light iron guards cross the lower bay windows. The higher glazing is partly obscured by foliage.",
+          "doors": "A broad centered arch and smaller gate on the right flank a narrow glazed panel. A parked vehicle hides part of the entrance.",
+          "access": "Reached the central gate, reversed and repeated at the smaller gate. Walked 63.7 m or more each way on Pacific."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0059288",
+      "segment": "10138000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "4d499d6416b43f7eebf7d1313fda2259b00e3e1339ebb46851bb77b76a54dc24",
+      "date": "2022-06-09",
+      "photo": "fd93077bc6e8d9d11bc421021a445b9dac2e563e07d592195a66946f2b508759",
+      "model": "c9cfeeb9c8dac2b66b04a168f20c05edc987d79fc1cd3af92eb4ad85359ac38a",
+      "yaw": 0.99488,
+      "note": "A flat pale front with two unconnected rectangular doors replaced the brick entry and gold upper bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-guardrails-pretail",
+        "model": "41778e4cf779a42e45bd19604ebe05a7475f7219aed74d7850a450dbb9e48b71",
+        "note": "An oblique view shows the upper corner sash and a light guardrail beyond the tree. The narrow gap to the next building stays clear."
+      },
+      "view": "Street view from Pacific beside the pair of downhill garages"
+    },
+    {
+      "id": "0059288",
+      "segment": "10138000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "4b420a3dadb88fb9c3aaf6203f8a4d2f97f31cbf4cbd0b4548f394656cf25868",
+      "date": "2022-06-09",
+      "photo": "53827a2268e403721f3a1d0a5a9d0bf1a732a871b1a0e9924d48db2a8e05dd9a",
+      "model": "9d0ced37447e2884b28779a215f1184b5790415e600519a819ab301ed44adc92",
+      "yaw": 1.8467,
+      "note": "A flat pale front with two unconnected rectangular doors replaced the brick entry and gold upper bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-guardrails-prt2",
+        "model": "f663f28ba3770a40e2d240d62583cd5b86f0b93039aff9175bf33c9233eb0c77",
+        "note": "The smaller barred gate and separate narrow light sit to the right of the larger central arch."
+      },
+      "view": "Street view from Pacific beyond the street tree"
+    },
+    {
+      "id": "0101361",
+      "segment": "10138000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "b29d0058373001c2261f28a460d1db900d572f230484866ea1473f47dce37a98",
+      "date": "2022-06-09",
+      "photo": "74b9724994e83d232242dd33d6ef634c59bd07febc7df352cba714bf3de622aa",
+      "model": "b73911ae4fd9dc4ddb6b22a5c88ffe38660ec2355e458ae81da6b61acfa22145",
+      "yaw": 1.765276,
+      "note": "A dark photographic surface flattened the two bays and the garage door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-pale-gate",
+        "model": "32ad331502ae586f9b6b6961fff4f87e143d5c37fffe1d68a599a411b7f17cee",
+        "note": "Separated the light blue upper projections from the ground wall. Built the left garage, paired window and tall arched opening.",
+        "registration": {
+          "source": "b29d0058373001c2261f28a460d1db900d572f230484866ea1473f47dce37a98",
+          "x": -244.78,
+          "z": -504.44,
+          "yaw": 1.765276,
+          "recordedX": -244.78,
+          "recordedZ": -504.44
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "32ad331502ae586f9b6b6961fff4f87e143d5c37fffe1d68a599a411b7f17cee",
+          "use": "Residential in the city land use record DAGid_76417_20261208. Residential frontage with one garage.",
+          "roof": "The 2023 USGS returns place the main plane near 76.04 m and the projecting rooms above the tall entry.",
+          "windows": "Dark sash frames line the paired light blue bays. A flat paired light sits over the segmented garage.",
+          "doors": "The garage is downhill of a dark arched recess. The closed frontage is modeled at the grille. The steps and glazing beyond it are unresolved.",
+          "access": "Reached the garage and tall grille, then reversed at each. Walked 63.7 m or more each way on Pacific."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0108988",
+      "segment": "10137000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "18c06b55376c91352a71c9adc7fab45c7ae81475a9e37eed5a60299ab82c8bdd",
+      "date": "2022-06-09",
+      "photo": "fd87333682f1042b09e4802288d0147ec5eea45c5222bd5c29bdac41f74af6df",
+      "model": "853124b494c92bb7a6bf0e6a0a048fce37a925d406568512dab8aca4efd5c707",
+      "yaw": 1.574998,
+      "note": "The upper rooms extended to the pavement, each with an identical door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-dark-scroll",
+        "model": "4812ab2cc755164653dc5d59060c2c475d21b561f30c66f2355a6de687194afb",
+        "note": "Raised the bays to unequal heights above a lower garage, service door and tall right-hand gate.",
+        "registration": {
+          "source": "18c06b55376c91352a71c9adc7fab45c7ae81475a9e37eed5a60299ab82c8bdd",
+          "x": -239.81,
+          "z": -504.42,
+          "yaw": 1.574998,
+          "recordedX": -239.81,
+          "recordedZ": -504.42
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4812ab2cc755164653dc5d59060c2c475d21b561f30c66f2355a6de687194afb",
+          "use": "Residential in the city land use record DAGid_76418_20261208. Darker half of two adjoining residential fronts.",
+          "roof": "The 2023 USGS returns place the main roof near 73.64 m. The right bay stops higher than the left above the gate.",
+          "windows": "The brown front has dark sashes and pale loop trim over the gate and between the windows on the longer bay.",
+          "doors": "A narrow service panel sits to the left of the garage. The tall entrance on the right is closed at the dark grille. Depth behind the grille is unresolved.",
+          "access": "Approached the service panel, garage and gate separately and reversed after each. Walked 63.7 m or more each way on Pacific."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0098011",
+      "segment": "10137000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "fed6027cea6eccddda8223e0407c9bcbbe46ad4b21ad54fb0f7a5997b968154a",
+      "date": "2022-06-09",
+      "photo": "039d7fb2a1047af257e2a35e68a845fdcc8da462841a38aa6d5d363c0a4d2bca",
+      "model": "c9e67e69658f71ac3bacdbf09e2ae3db8427d039d1a8ce1c05ff910a4edebcf5",
+      "yaw": 1.733554,
+      "note": "Generic doors ran under full-height projections. The light facade, garage and narrow service entrance were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-pale-scroll",
+        "model": "7de60e494461d047e5c38ba04434c8ef5d741e8ebb4a66bfd8385c99270b45c6",
+        "note": "Mirrored the different bay heights of the adjoining brown front. Added the gate, light garage and glazed service door.",
+        "registration": {
+          "source": "fed6027cea6eccddda8223e0407c9bcbbe46ad4b21ad54fb0f7a5997b968154a",
+          "x": -231.94,
+          "z": -504.45,
+          "yaw": 1.733554,
+          "recordedX": -231.94,
+          "recordedZ": -504.45
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "7de60e494461d047e5c38ba04434c8ef5d741e8ebb4a66bfd8385c99270b45c6",
+          "use": "Residential in the city land use record DAGid_76419_20261208. Pale half of two neighboring residential fronts.",
+          "roof": "The 2023 USGS returns place the main roof around 72.93 m. The shorter projecting room sits over the left gate.",
+          "windows": "White sashes and loop trim sit above a warm brick-colored base. The bay on the right begins just over the garage.",
+          "doors": "The tall gate sits on the left. The garage and narrow glazed service door are farther uphill. The shaded stair behind the grille is unresolved.",
+          "access": "Reached the gate, garage and service door and backed out from each. Walked 63.7 m or more each way on Pacific."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0029869",
+      "segment": "2545000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "0a81fcba935f8e501dcae1e3ae1231fa63fc9139c3a9ea3b8179745501d418c2",
+      "date": "2022-06-09",
+      "photo": "7afab2c9de7bf21b719c294d7c0298cba6619f0a596edac7044f2718eca816aa",
+      "model": "31ad54c6e384f902d647ed7b3b1ed01ab5606d43f2ab3aa71a4b9735d7f7ca44",
+      "yaw": 1.562331,
+      "note": "Two equal doors under full-height bays replaced a garage and a tall gate. The Auburn return had generic street doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-auburn-brick",
+        "model": "c24ab2262e9f102e2fb0680d974da4115ed0b2d0a3eb31927ec1a6ec48439783",
+        "note": "Lifted the two bays above a triple window and a tall gate. Added the garage and a brick-colored base with small windows on Auburn.",
+        "registration": {
+          "source": "0a81fcba935f8e501dcae1e3ae1231fa63fc9139c3a9ea3b8179745501d418c2",
+          "x": -225.44,
+          "z": -504.52,
+          "yaw": 1.562331,
+          "recordedX": -225.44,
+          "recordedZ": -504.52
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c24ab2262e9f102e2fb0680d974da4115ed0b2d0a3eb31927ec1a6ec48439783",
+          "use": "Residential in the city land use record DAGid_76420_20261208. Corner apartments. The inventory names Auburn. The main openings face Pacific.",
+          "roof": "The 2023 USGS returns put the roof around 73.81 m. The projecting rooms begin around 67.09 m.",
+          "windows": "Light upper siding, white sashes and brackets sit over a reddish base. Paired side windows face Auburn above smaller basement openings.",
+          "doors": "The garage opens on the downhill side of Pacific. A taller metal gate sits beside a narrow window on the right. The depth behind that gate is unresolved.",
+          "access": "Reached the garage and the tall gate. Walked back from the Auburn side wall across the narrow lane. Walked 63.7 m or more each way on Pacific. Also walked 84.8 m or more each way on Auburn."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0029869",
+      "segment": "2545000",
+      "baseline": "b3f2a221f43be111a256b2dd109478579bcd0309",
+      "source": "0f4fd6725afb52062bffb3c80f0f7d33459438dd3a518f0ff0980a0119a5a8f9",
+      "date": "2022-06-09",
+      "photo": "52a0133f9c9869c16fb7c9f66656dbbc61ee17db8c8fe1568c78afb8adfc7206",
+      "model": "3bfd08a16c3ffb304dd061245edac1d7029c8192a96d346b72060b8457892b59",
+      "yaw": 1.9591,
+      "note": "Two equal doors under full-height bays replaced a garage and a tall gate. The Auburn return had generic street doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-auburn-brick-pauburn",
+        "model": "7aed4f836ba4ce8d5e8b543a2fc8ac51192b6cf0261ad3dbb7b6daa7796cb058",
+        "note": "The brick-colored base wraps onto Auburn beneath repeated rows of pale sash windows. Side opening spacing is approximate from this angle."
+      },
+      "view": "Street view from Pacific across the Auburn corner"
     }
   ]
 }

@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108003001',
+    image: 'jacksonolive',
+    title: 'Jackson bays',
+    note: 'The olive front has a projecting bay and a dark arched garage. Red steps lead into the ornate house next door.',
+    id: '0058134',
+    shot: '1305856941144616',
+  },
+  {
+    code: '060750108003001',
+    image: 'jacksonauburn',
+    title: 'Auburn gable',
+    note: 'A covered entrance and a projecting bay face Jackson. The return wall follows Auburn.',
+    id: '0062419',
+    shot: '595756596704276',
+  },
+  {
+    code: '060750108003001',
+    image: 'taylorentry',
+    title: 'Taylor storefront',
+    note: 'Dark trim surrounds the shop and an adjoining stair entrance.',
+    id: '0027084',
+    shot: '150196087248581',
+  },
+  {
+    code: '060750108003001',
+    image: 'pacificgates',
+    title: 'Paired entrances',
+    note: 'Tall gates separate the covered stairs from neighboring garages.',
+    id: '0098011',
+    shot: '981075189534191',
+  },
+  {
+    code: '060750108003001',
+    image: 'pacificauburn',
+    title: 'Pacific corner',
+    note: 'The bay projects above a garage and a tall gate. The ground floor leaves the sidewalk clear.',
+    id: '0029869',
+    shot: '658319009369905',
+  },
+  {
     code: '060750251003009',
     image: 'bradgable',
     title: 'Gabled porch',

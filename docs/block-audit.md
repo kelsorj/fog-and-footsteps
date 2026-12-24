@@ -113,6 +113,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Cable car barn and Taylor courtyard | 1,317 | 5 | Five more buildings passed in 15 views. Reached the corrected stairs and checked the barn and both courtyard wings. Sixteen of eighteen buildings now pass. |
 | Auburn, Salmon and Himmelmann | 1,317 | 0 | Replaced three 9 m roads with curb measurements. Four junctions now pass the one-metre curb check. Two end checks still fail. |
 | Bradford to Powhattan | 1,321 | 4 | Compared nine houses up to Powhattan. Reached the garage and door thresholds and walked the sidewalk uphill and downhill. Four passed. |
+| Jackson to Pacific west of Auburn | 1,339 | 18 | Checked 18 of 25 buildings across 31 angles. Walked all four sides and reached six stair landings. |
+
+## Jackson to Pacific west of Auburn
+
+On the [block between Jackson and Pacific](http://127.0.0.1:5175/blocks.html#060750108003001) west of Auburn, 18 buildings passed using 31 comparisons. Recessed gates and stairs fit under the projecting window bays. Checked 38 approaches and eight sidewalk routes with reversals, including six stair landings. The walk along the south side of Pacific covered over 63 m each way and the west side of Auburn over 84 m each way. Two Taylor entrances and five mid-block Auburn buildings remain unresolved.
+
+Jackson bays ([before](../public/audit/changes/jacksonolive-before.png), [after](../public/audit/changes/jacksonolive-after.png)) · Auburn gable ([before](../public/audit/changes/jacksonauburn-before.png), [after](../public/audit/changes/jacksonauburn-after.png)) · Taylor storefront ([before](../public/audit/changes/taylorentry-before.png), [after](../public/audit/changes/taylorentry-after.png)) · Paired entrances ([before](../public/audit/changes/pacificgates-before.png), [after](../public/audit/changes/pacificgates-after.png)) · Pacific corner ([before](../public/audit/changes/pacificauburn-before.png), [after](../public/audit/changes/pacificauburn-after.png))
 
 ## Bradford to Powhattan
 

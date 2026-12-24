@@ -251,5 +251,11 @@
     "checked": "Replaced three 9 m roads with curb measurements. Four junctions now pass the one-metre curb check. Two end checks still fail.",
     "open": "Check wall and sidewalk clearances, particularly on the east sides. Review the ends of Salmon and Himmelmann.",
     "evidence": "https://www.mapillary.com/app/?pKey=658319009369905"
+  },
+  "060750108003001": {
+    "name": "Jackson to Pacific west of Auburn",
+    "checked": "Checked 18 of 25 buildings across 31 angles. Walked all four sides and reached six stair landings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1305856941144616",
+    "open": "Tree cover at 0017062 and scaffolding at 0018781 conceal the Taylor entrances. Auburn needs direct views of 0037455, 0098843, 0143864, 0131873 and 0130662. Review the remaining perimeter details and crossings."
   }
 }
