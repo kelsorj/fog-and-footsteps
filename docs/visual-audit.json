@@ -425162,6 +425162,271 @@
           "access": "Reached the top landing at (-862.10, 5578.27). Walked back to the start of each approach. Walked over 23 m each way on the north sidewalk and over 31 m each way on the south sidewalk of Powhattan."
         }
       }
+    },
+    {
+      "id": "0012380",
+      "segment": "11553000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "b0e58d98c2da30e10efd1fd5c50e1598fa46faa3e1b798344885273dcc147d39",
+      "date": "2022-06-13",
+      "photo": "953196ffa4466b2d3e88b6ee5d2285eec7e126c11cbd16ecafb149cd80f57e52",
+      "model": "5c92c7e0d33fe453ab1c569a325655ba5718e83fd46dfdbe6433792fefd019a6",
+      "yaw": -0.199983,
+      "note": "Three plain floors and a central entry missed the cream two-story wall, arched openings and address at the left.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-712",
+        "model": "54d9f6a4c59f36558bb9e88b40101a84dc01c456b64dbff3d7cc4c8fadddd5c0",
+        "note": "Rebuilt the three arch heads, left double door, right service opening, lettering and six upper sashes in pairs.",
+        "registration": {
+          "source": "b0e58d98c2da30e10efd1fd5c50e1598fa46faa3e1b798344885273dcc147d39",
+          "x": 716.38,
+          "z": -457.4,
+          "yaw": -0.199983,
+          "recordedX": 712.51,
+          "recordedZ": -455.35
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "54d9f6a4c59f36558bb9e88b40101a84dc01c456b64dbff3d7cc4c8fadddd5c0",
+          "use": "Office in the city land use record DAGid_76225_20261208. The 712 entrance and Harmless Harvest sign face Sansome. Camera moved 3.87 m east and 2.05 m north. The 3 sightlines including an adjacent wall fit within 0.03 m.",
+          "roof": "The 2023 USGS returns show a 15.83 m deck behind the 17.36 m front parapet.",
+          "windows": "The three lower arches have divided dark fanlights. Six tall windows in pairs sit above the lettering band.",
+          "doors": "The 712 pair is under the left arch. A dark service door occupies the right side of the last arch.",
+          "access": "Reached the entry pair, center display and right opening and returned. Cleared 60.55 m each way on Sansome and 26.4 m into and back along the covered passage."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0010158",
+      "segment": "11553000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "08a2c5ba8df17ed94e5371722a5878d04f3a73d0ce8c660abec52779a644600f",
+      "date": "2022-06-13",
+      "photo": "c1ebbb0606b3de9497c5c951e0b1bf6515e613c6329b7632400f765d5010a5d6",
+      "model": "c4121f3a47199e9f1b743691b963bde3d3783affc6648e53d4cb3357a6a03b5b",
+      "yaw": 0.523756,
+      "note": "A flat beige shop with a plain center entrance missed the three arches, tall divided windows, upper setback and passage canopy.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-710",
+        "model": "084ddd8fd147dad7f46c152a8d7978cc0e85562c09fd538c61d1204918582be2",
+        "note": "Moved the ochre street wall to the measured line, inset the central pair, stepped back the top floor and restored the canopy over the clear passage.",
+        "registration": {
+          "source": "08a2c5ba8df17ed94e5371722a5878d04f3a73d0ce8c660abec52779a644600f",
+          "x": 716.52,
+          "z": -449.43,
+          "yaw": 0.523756,
+          "recordedX": 712.62,
+          "recordedZ": -447.68
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "084ddd8fd147dad7f46c152a8d7978cc0e85562c09fd538c61d1204918582be2",
+          "use": "Office in the city land use record DAGid_76224_20261208. The 710 Sansome lettering and office frontage are visible between the arches. Camera moved 3.90 m east and 1.75 m north. The 3 sightlines including an adjacent wall fit within 0.01 m.",
+          "roof": "The 2023 USGS returns place the stepped roof near 19.17 m, with an edge near 20.31 m. The upper floor retreats to x727.15.",
+          "windows": "Each of the three arch heads has a dark fanlight below a divided upper window. The cornice runs below the setback.",
+          "doors": "The central dark pair is set back between two gridded outer arches. A separate covered passage runs along the north wall.",
+          "access": "Reached the central entry and both flanking bays. Walked 60.55 m each way on Sansome and 26.4 m each way in the passage. No claim about access beyond that stretch."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0013609",
+      "segment": "11553000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "de136b7ec25659d1fbfc30d2c19716f4892ae66eae534031590ec5639d151875",
+      "date": "2022-06-13",
+      "photo": "5bddb55160b2bf71238b3a6be49306e8526331413965dbfd7be20face9d448b0",
+      "model": "b37bc833ae368615444caefed640413c059bc4c06f15b90b756aaefc721a036e",
+      "yaw": 0.065401,
+      "note": "The plain gray front with two upper columns and a narrow left door omitted both broad glazed bays and the projecting escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-black-escape",
+        "model": "78205c46d480e0a31082bb5fe3c70cbf1d015cdc89f1fe2bea0850a3835b4032",
+        "note": "Restored red brick, two rows of three windows, a shallow black canopy and the right glazed pair.",
+        "registration": {
+          "source": "de136b7ec25659d1fbfc30d2c19716f4892ae66eae534031590ec5639d151875",
+          "x": 716.87,
+          "z": -434.08,
+          "yaw": 0.065401,
+          "recordedX": 712.79,
+          "recordedZ": -432.85
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "78205c46d480e0a31082bb5fe3c70cbf1d015cdc89f1fe2bea0850a3835b4032",
+          "use": "Office in the city land use record DAGid_76223_20261208. The dated image shows an office front with wide ground glazing. A later image has more opaque glass. Camera moved 4.08 m east and 1.23 m north. The 5 sightlines including an adjacent wall fit within 0.35 m.",
+          "roof": "The 2023 USGS returns put the deck at 17.25 m and brick parapet near 18.15 m.",
+          "windows": "Two rows of three dark frames have shallow curved heads. A black fire escape crosses the middle openings.",
+          "doors": "The glazed pair is in the right bay behind the brick pier. The left display extends nearly to the pavement.",
+          "access": "Reached the display and recessed pair, backed out and cleared 60.55 m of Sansome both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0015068",
+      "segment": "11553000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "f474fc776307d818c8f0fc8a4c15acd8bb0e501b4537d3db38d125d0db66f126",
+      "date": "2022-06-13",
+      "photo": "e351c0187a7f38015fefd1d402728ef71b7558cb208681cdf71434aca65975ac",
+      "model": "843a40fea0684ef5bb772e45d032aa7f76ba6589922b7d9f400882490b4759c8",
+      "yaw": 0.363114,
+      "note": "The entire beige wall was recessed to the upper floor line. Flat windows replaced the two flanking displays and stepped entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-white-escape",
+        "model": "8befe6a901fa6c7c8c767078559a1fe0b187b15db19ca88b347c97ee1d5b2848",
+        "note": "Brought the ground wall out about 2.3 m, inset a short stair between the divided windows and restored the white escape.",
+        "registration": {
+          "source": "f474fc776307d818c8f0fc8a4c15acd8bb0e501b4537d3db38d125d0db66f126",
+          "x": 716.96,
+          "z": -430.29,
+          "yaw": 0.363114,
+          "recordedX": 712.85,
+          "recordedZ": -429.0
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8befe6a901fa6c7c8c767078559a1fe0b187b15db19ca88b347c97ee1d5b2848",
+          "use": "Office in the city land use record DAGid_76221_20261208. The central office entry has display windows and plaques on the narrow brick frontage. Camera moved 4.11 m east and 1.29 m north. The 5 sightlines including an adjacent wall fit within 0.43 m.",
+          "roof": "The 2023 USGS returns show a 14.38 m front terrace and a setback roof near 17.98 m beginning at x728.18.",
+          "windows": "Two large pale frames flank the entrance. Three divided upper windows sit behind the white escape below the stepped terrace.",
+          "doors": "A short flight rises into a deep central recess. The modeled 0.37 m rise approximates the photo. Individual riser heights are uncertain.",
+          "access": "Walked up and back down the center stair, reached each flanking display and cleared 60.55 m of Sansome both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0008733",
+      "segment": "7363000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "17a3f7292feaa7f699ba04a181f56f2b76edb4da87f6307b76bff2b6be8dddcd",
+      "date": "2021-08-10",
+      "photo": "aab09845655f8e7cddf7df2e2da551b225c05b54fb40d1e59f4d1feb59c5d035",
+      "model": "279dc67620bd4c0e02734b8798b8030e3e0f0fb37f94f427bf5968729ee26e3e",
+      "yaw": -1.186283,
+      "note": "The mottled four-story grid missed the projecting corner glass, recessed balconies, 350 entrance, side door and separate shop shades.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-350",
+        "model": "4896822da390b59b5c8a8aa132f6f8a22add68c3b108aaf95bf7131cc72e7f49",
+        "note": "Replaced the generic grid with a tan corner facade, two pairs of inset balconies, dark canopies and distinct openings along both streets.",
+        "registration": {
+          "source": "17a3f7292feaa7f699ba04a181f56f2b76edb4da87f6307b76bff2b6be8dddcd",
+          "x": 734.63,
+          "z": -400.93,
+          "yaw": -1.186283,
+          "recordedX": 731.91,
+          "recordedZ": -401.6
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "4896822da390b59b5c8a8aa132f6f8a22add68c3b108aaf95bf7131cc72e7f49",
+          "use": "Mixed retail in the city land use record DAGid_76228_20261208. The glass shop bays and separately marked 350 entrance match the mixed frontage. Camera moved 2.72 m east and 0.67 m south. The 3 sightlines including an adjacent wall fit within 0.14 m.",
+          "roof": "The 2023 USGS returns put the main roof near 22.03 m. The adjacent raised structure retains its own footprint.",
+          "windows": "Dark shades shelter three frosted Jackson bays and two on Sansome. Two pairs of recessed balconies have horizontal rails, with corner glazing above the walk.",
+          "doors": "The 350 door sits behind a vertical screen under the broad canopy. The shutter is east of it and a vented door faces Sansome.",
+          "access": "Reached both doors, shutter and five display bays, reversed and cleared 60.55 m on Sansome and 87.85 m on Jackson both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0008733",
+      "segment": "7363000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "3eacf384380b52cafbab24f5acb12d3f8f6f6579c8fd827dce1386a22bf54e9c",
+      "date": "2022-06-08",
+      "photo": "74aa6beeacf108f1aa1cba381db50b3d5ef5d1bf1acc4853a529760afb983946",
+      "model": "5242243f2904f31a96d633e0e6dc73d38e5037d7b9eecd519ea74e2fc78aba42",
+      "yaw": -2.225061,
+      "note": "The mottled four-story grid missed the projecting corner glass, recessed balconies, 350 entrance, side door and separate shop shades.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-350-jackson",
+        "model": "3168af97aaec0e48bb6a7e3cecb285fcbc8af1a76611599cb9d40fd372440811",
+        "note": "Restored the wide black shutter and contrasting reveal below the horizontal windows. Reached the shutter and 350 entrance. The side door at the adjacent lower building remains unassigned."
+      },
+      "view": "Street view from Jackson toward the east shutter"
+    },
+    {
+      "id": "0008733",
+      "segment": "7363000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "48d8401ec3f89126d4ec1fca2dac8fe93e93bb6c04492317e7ddd7c082f8b86b",
+      "date": "2022-06-13",
+      "photo": "738a8a8eaec36076ca9e9e6e717ca979d7828a580638d160f9f9f33dc28a2eb7",
+      "model": "d126d38e036ae8f0ee3be73c2c5c05819d17b0c0ba5c373cf9a59058c1d173a7",
+      "yaw": 0.258911,
+      "note": "The mottled four-story grid missed the projecting corner glass, recessed balconies, 350 entrance, side door and separate shop shades.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-350-awnings",
+        "model": "a515180b66549c74a990bfa55eada030e50e897afe71f09f7d8905e566efca25",
+        "note": "Restored two separate awnings, frosted ground glazing, narrow high window, corner bay and inset service door. Tested all four ground bays and the clear path around the corner."
+      },
+      "view": "Street view from Sansome looking southeast"
+    },
+    {
+      "id": "0121401",
+      "segment": "7363000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "7984bcd0845782c465cc5d8a33b1a3e0becb53bddc8d9b602693ab9649a668da",
+      "date": "2021-08-11",
+      "photo": "91089f77c5a4f7581ec40ea7bbcb865b9d8b9b5b1f0a794da51268830d0c89f6",
+      "model": "a0c5907c854c6909e34e1997b2cf2590b88f28b57541714c0773b68b61a9ee9d",
+      "yaw": -2.029677,
+      "note": "Two doors and a stack of square windows occupied a nearly blank tan wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-low-return-low",
+        "model": "d8cbda9ba089f8f2feb24eff027fed540b8625c726175afa574a2c4be7b48574",
+        "note": "Matched the tan lower wall and single high light to the 15.16 m roof. Reached the wall below the high light and the single inset opening. The door falls on a building seam, so ownership and the exact threshold remain open."
+      },
+      "view": "Street view from Jackson near the change of roof height"
+    },
+    {
+      "id": "0003307",
+      "segment": "7362000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "a1b9b9314eb5a079e581a5816f13a85b974d47b94f194898b8234aa765926345",
+      "date": "2022-06-08",
+      "photo": "3dc87ffb4a5783236d0b2039cd23493be38cf4f77378581055a1d4db76c3a573",
+      "model": "2b12bcc342a3c8d66020cde82f3dcc934654dc534d6a0a79f352f291787f236e",
+      "yaw": -1.778999,
+      "note": "A blue-gray generic grid lacked the divided ground bays, horizontal bands, shades and adjacent entrances.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-330-gray",
+        "model": "19bdcbde1448389896bf8dcb84ab0f979706e67bcd3e01f58d6b6565be09a0b8",
+        "note": "Restored the six-level banded gray front, projecting bays, louvered panels and two canopy returns. Tested five Jackson approaches and four on Battery. The precise canopy entrance arrangements remain uncertain."
+      },
+      "view": "Street view from Jackson opposite the projecting yellow sign"
+    },
+    {
+      "id": "0001754",
+      "segment": "2761000",
+      "baseline": "4534dce60439ba559164f36ff0352b29090b97ca",
+      "source": "a21ec7f4af3790fb8263bd98ed9810413f419599e4d7ba61b6a7fe8a0e1d0dd2",
+      "date": "2025-08-20",
+      "photo": "f4cc6cea981740ac4e85fb0a8b6de8dc9f9ad8bcc1b0800ef74db4c18e2abce7",
+      "model": "41c51ce8583c8b65242a561439046ae02444a91840c1ef65d7d212527b6971f7",
+      "yaw": -2.538904,
+      "note": "A regular window grid missed the grouped arches, large displays and fire escape on the dark brick wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-dark-brick-palm",
+        "model": "06e18c26779f51da3bf912919b56ad1ae2f1fb5d31748cf445a88c04c9b35bfc",
+        "note": "Set the deck to 28.62 m and the raised northeast portion to 33.34 m. Restored grouped arch heads, the dark escape and the central recess. Five approaches and 57.8 m each way cleared. Palms obscure the actual doorway. Keep open."
+      },
+      "view": "Street view from Battery looking north"
     }
   ]
 }

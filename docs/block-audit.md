@@ -160,6 +160,13 @@ For each linked node, record the result of the visual corner and crossing review
 | North Esmeralda at Bradford | 1,502 | 3 | Three of five Esmeralda fronts passed. Checked 16 approaches and both directions along the north sidewalk. |
 | Bradford, Esmeralda and Peralta | 1,502 | 0 | Restored the east crossing. Six walks passed and 21105000 meets the curb threshold. |
 | Powhattan from Bradford to Peralta | 1,505 | 3 | Two north Powhattan fronts passed. Checked the grille and the north sidewalk in both directions. |
+| Sansome and Jackson toward Battery | 1,510 | 5 | Five of eight fronts passed. Checked the stairs, walks and covered passage in both directions. |
+
+## Sansome and Jackson toward Battery
+
+On [Jackson between Sansome and Battery](http://127.0.0.1:5175/blocks.html#060750611012000), eight buildings were compared in ten street views and five passed all five checks. Tested 35 approaches, the three sidewalks both ways for 60.55, 87.85 and 57.80 m, and 26.4 m of the passage at 710–712 Sansome. Passage depth beyond that point remains uncertain.
+
+712 Sansome ([before](../public/audit/changes/sansome712-before.png), [after](../public/audit/changes/sansome712-after.png)) · White fire escape ([before](../public/audit/changes/sansomeescape-before.png), [after](../public/audit/changes/sansomeescape-after.png)) · 350 Jackson ([before](../public/audit/changes/jackson350-before.png), [after](../public/audit/changes/jackson350-after.png))
 
 ## Powhattan from Bradford to Peralta
 

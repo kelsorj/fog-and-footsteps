@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750611012000',
+    image: 'sansome712',
+    title: '712 Sansome',
+    note: 'Three arched openings, a numbered left doorway and paired upper windows replace the flat shopfront.',
+    id: '0012380',
+    shot: '2221148771379881',
+  },
+  {
+    code: '060750611012000',
+    image: 'sansomeescape',
+    title: 'White fire escape',
+    note: 'The restored white escape stands above a stair with a 36 cm rise.',
+    id: '0015068',
+    shot: '837422540756959',
+  },
+  {
+    code: '060750611012000',
+    image: 'jackson350',
+    title: '350 Jackson',
+    note: 'A canopy and shutter mark the entrance. Checked this corner from three angles.',
+    id: '0008733',
+    shot: '1206434573279219',
+  },
+  {
     code: '060750251002011',
     image: 'powhattanolive',
     title: 'Olive siding',
