@@ -369,6 +369,7 @@ import { taylorRest } from './taylorRest'
 import { upperMore, upperMoreSite } from './upperMore'
 import { taylorWest } from './taylorWest'
 import { southernRow } from './southernRow'
+import { pacificWalls } from './pacificWalls'
 import { nobRow4, nobRow4Site } from './nobRow4'
 import { nobRow3, nobRow3Site } from './nobRow3'
 import { nobRow2, nobRow2Site } from './nobRow2'
@@ -910,8 +911,8 @@ function architecture(
         taylorRest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
-        lyonEast(batch, item, near, near && lyonEastSite(item.id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         bakerEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        lyonEast(batch, item, near, near && lyonEastSite(item.id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         lyonHouse(batch, item, near, near && item.id === '0009856' ? { walker: world, colliders: entry.colliders } : undefined) ??
         washington1151(batch, item, near, near && (item.id === '0139052' || item.id === '0000837') ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         bernalNext11(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -2190,6 +2191,7 @@ export class CityWorld {
                 return []
               if (lot.id === '0015294') return [] // 5th St ramp footprint
               if (lot.id === '0168809') return [] // Plaza infrastructure, not a residential lot
+              if (key === '-1_-2' || key === '-1_-3') lot = pacificWalls(lot)
               if (!skylineLots.has(lot.id)) {
                 const level = this.flatRoofs[lot.id]
                 if (level && low === undefined && !this.roofProfiles[lot.id]) setFlatRoof(lot, level, this.terrain)

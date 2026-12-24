@@ -115,6 +115,15 @@ For each linked node, record the result of the visual corner and crossing review
 | Bradford to Powhattan | 1,321 | 4 | Compared nine houses up to Powhattan. Reached the garage and door thresholds and walked the sidewalk uphill and downhill. Four passed. |
 | Jackson to Pacific west of Auburn | 1,339 | 18 | Checked 18 of 25 buildings across 31 angles. Walked all four sides and reached six stair landings. |
 | East side of Baker at Vallejo | 1,343 | 4 | Six sites corrected. Four more passed, with 14 comparisons across five properties and 158 movement checks including the public stair and driveway crossing. |
+| East walls of the Pacific lanes | 1,343 | 0 | Adjusted 22 walls on three lanes. All 222 walking targets passed after the wall corrections. |
+
+## East walls of the Pacific lanes
+
+Compared wall positions with the [2023 USGS laser survey](https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json). The pavement transitions suggest shifting the lanes west by up to 0.82 m relative to the curb survey. We retained the measured widths. The four passing junctions remain within tolerance, now at 96.7% or better in both directions. The two far ends still fail.
+
+Restored ten walls on Auburn, five on Salmon and seven on Himmelmann. Of 185 measured sections used for fitting, 160 now lie within 15 cm of the dominant return, up from six. This measures the fit to the input, not independent street verification. The revised Pacific route ends 2.25 m short of the previous eastern target. Holding the revised routes and curbs fixed, 52 of 222 waypoints failed with the old walls. All passed with the new walls, with a maximum error of 3.3 cm. Two lots east of Auburn still need review.
+
+Mapillary photos ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [Auburn](https://www.mapillary.com/app/?pKey=1421779159055472) by milam in July 2025, [Salmon](https://www.mapillary.com/app/?pKey=658319009369905) and [Himmelmann](https://www.mapillary.com/app/?pKey=114815157980008) by GoProMAX3M in June 2022.
 
 ## East side of Baker at Vallejo
 

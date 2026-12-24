@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108002000',
+    image: 'himmelwalls',
+    title: 'East side of Himmelmann',
+    note: 'The projecting wall above the narrow strip of pavement no longer blocks the walker.',
+    walk: './#walk--245_-504',
+    shot: '114815157980008',
+  },
+  {
+    code: '060750108002000',
+    image: 'salmonwalls',
+    title: 'East side of Salmon',
+    note: 'The wall moves back from the curb, leaving the walkway open at the corner.',
+    walk: './#walk--225_-505',
+    shot: '658319009369905',
+  },
+  {
+    code: '060750108003000',
+    image: 'auburnwalls',
+    title: 'Auburn sidewalk',
+    note: 'Wall returns now follow the measured setback. The opposite building also has a corrected street front.',
+    walk: './#walk--220_-411',
+    shot: '1421779159055472',
+  },
+  {
     code: '060750132002006',
     image: 'bakerglass',
     title: 'Baker corner',

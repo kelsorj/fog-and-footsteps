@@ -9,16 +9,16 @@ const streets = new StreetDetail(read('street-detail'), {})
 const traffic = new Set(read('car-roads').map(([id]) => id))
 
 for (const [name, id, span, x, z] of [
-  ['Auburn', 2545000, 3.66, -217.83, -450],
-  ['Salmon', 11324000, 3.2, -220.63, -550],
-  ['Himmelmann', 6932000, 2.29, -243.5, -550],
+  ['Auburn', 2545000, 3.66, -218.15, -450],
+  ['Salmon', 11324000, 3.2, -221.43, -550],
+  ['Himmelmann', 6932000, 2.29, -244.31, -550],
 ]) {
   test(name + ' keeps both curbs and excludes simulated through traffic', () => {
     const key = '-1_' + Math.floor(z / 250)
     const original = read(key).r.filter(([street]) => street === name)
     const [lane] = streets.routes(key, original)
     assert.equal(lane[1], span)
-    assert.deepEqual(lane[2], original[0][2])
+    assert.deepEqual(lane[2].map(p => p[1]), original[0][2].map(p => p[1]))
     assert.ok(sidewalkStreet(name, span))
     assert.ok(!traffic.has(id))
     const mesh = curbMesh(-250, Math.floor(z / 250) * 250, [lane], undefined, () => {}, () => 0)

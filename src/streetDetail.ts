@@ -78,15 +78,16 @@ measured.set('Pratt,9,96.31,-48.02,96.51,0', [
 
 // DataSF curb pairs along the three lanes at Pacific. The default
 // 9 m strokes ran through the adjoining doorways. The north and south
-// openings at Salmon and Auburn are offset, not a continuous road.
+// openings at Salmon and Auburn are offset. Align the three strokes
+// with pavement transitions and wall clearances in the 2023 lidar.
 measured.set('Auburn,9,-218.24,-401.47,-217.41,-500.79', [
-  'Auburn', 3.66, [[-218.24, -401.47], [-217.41, -500.79]],
+  'Auburn', 3.66, [[-218.24, -401.47], [-218.06, -500.79]],
 ])
 measured.set('Salmon,9,-220.68,-500.79,-220.6,-581.88', [
-  'Salmon', 3.2, [[-220.68, -500.79], [-220.6, -581.88]],
+  'Salmon', 3.2, [[-221.48, -500.79], [-221.4, -581.88]],
 ])
 measured.set('Himmelmann,9,-243.44,-611.29,-243.54,-500.81', [
-  'Himmelmann', 2.29, [[-243.44, -611.29], [-243.54, -500.81]],
+  'Himmelmann', 2.29, [[-244.26, -611.29], [-244.36, -500.81]],
 ])
 
 // The traffic bake needs the same exceptions for surveyed narrow streets,
