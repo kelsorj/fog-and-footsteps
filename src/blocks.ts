@@ -20,6 +20,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750110021002',
+    image: 'harrissidewalk',
+    title: 'Van Ness sidewalk',
+    note: 'The sidewalk continues around the corner by the green awnings. The divided road now has room for a median.',
+    id: '0003028',
+    shot: '667265084861601',
+  },
+  {
+    code: '060750611012011',
+    image: 'customjackson',
+    title: 'Jackson gate',
+    note: 'Ironwork, a canopy and yellow bollards mark the one-way entrance. The game stops cars and walkers at the closed gate.',
+    walk: './#walk-766_-402',
+    shot: '2929886960593891',
+  },
+  {
+    code: '060750611012012',
+    image: 'customwashington',
+    title: 'Washington gate',
+    note: 'Four yellow bollards stand outside the exit. Washington now has 15.92 m of roadway to Battery.',
+    walk: './#walk-767_-300',
+    shot: '1035152925211274',
+  },
+  {
+    code: '060750110021002',
     image: 'harrispacific',
     title: 'Harris’s on Pacific',
     note: 'Recessed entrances sit under two projecting hoods. The canopy no longer stops the player.',
@@ -52,7 +76,7 @@ const changes = [
   },
   {
     code: '060750110021002',
-    image: 'pacificglass',
+    image: 'pacificstarglass',
     title: 'Star Glass',
     note: 'A projecting sign and narrow service door identify the shop.',
     id: '0025873',
@@ -85,7 +109,7 @@ const changes = [
   {
     code: '060750251002011',
     image: 'powhattanolive',
-    title: 'Olive siding',
+    title: 'Powhattan olive siding',
     note: 'The low olive front sits below the stepped upper floor, with four white windows above the garage.',
     id: '0095641',
     shot: '2166138546910633',

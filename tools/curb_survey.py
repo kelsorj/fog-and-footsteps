@@ -341,7 +341,7 @@ def clearance_report(records, buildings, ids):
 def transit_island(name, runs):
     # The median narrows partway along Van Ness. Third's northbound
     # curb ends at Mendell. Fit the surveyed straight portions separately
-    # and retain the original taper endpoints on these two blocks.
+    # and retain the original taper endpoints on these blocks.
     if name == "Van Ness" and runs == [
         (((-1173.65, -399.47), (-1182.8, -409.94), (-1182.89, -488.13), (-1173.76, -498.62)), 18),
         (((-1173.65, -399.47), (-1164.52, -409.96), (-1164.61, -488.16), (-1173.76, -498.62)), 18),
@@ -349,6 +349,15 @@ def transit_island(name, runs):
         return ["island",
                 [18, runs[0][0], 11.65, [[-1181.98, -409.94], [-1182.12, -488.13]]],
                 [18, runs[1][0], 11.95, [[-1165.48, -409.96], [-1165.57, -488.16]]]]
+    # Pacific to Broadway. The surveyed outer curbs leave about four
+    # metres of sidewalk on each side of the original paired strokes.
+    if name == "Van Ness" and runs == [
+        (((-1173.76, -498.62), (-1182.91, -509.08), (-1183.0, -589.62), (-1173.87, -601.97)), 18),
+        (((-1173.76, -498.62), (-1164.63, -509.11), (-1164.71, -589.18), (-1173.87, -601.97)), 18),
+    ]:
+        return ["island",
+                [18, runs[0][0], 11.88, [[-1182.03, -509.08], [-1182.1, -589.62]]],
+                [18, runs[1][0], 11.85, [[-1165.54, -509.11], [-1165.63, -589.18]]]]
     if name == "03Rd" and runs == [
         (((609.81, 6528.22), (600.09, 6535.0), (573.05, 6594.17), (572.31, 6610.28)), 14),
         (((609.81, 6528.22), (608.99, 6543.63), (581.83, 6603.06), (572.31, 6610.28)), 14),

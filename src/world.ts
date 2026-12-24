@@ -145,6 +145,7 @@ import {
 import { stairGardens } from './stairGardens'
 import { polkPacificPlan, polkPacific } from './polkPacific'
 import { hydePlan } from './hydePlan'
+import { customHouseGate, customHouseGround } from './customHouse'
 import { hotalingPaving } from './hotaling'
 import { stocktonPlan } from './stocktonPlan'
 import { stocktonGrade } from './stocktonGrade'
@@ -713,6 +714,7 @@ function groundTexture(
   g.lineCap = 'round'
   paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
+  if (x === 750 && z === -500) customHouseGround(g)
   if (x === 500 && z === -500) hotalingPaving(g)
   if (x === -3250 && z === -1000) paintLower(g)
   if (x === -250 && z === -500) {
@@ -2578,6 +2580,7 @@ export class CityWorld {
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
+    if (key === '3_-2') block.colliders.push(...customHouseGate(b, near ? this.player : undefined))
     if (key === '-9_13') block.colliders.push(...doloresBridge(b, near ? this.player : undefined, block.owned))
     if (key === '-19_6') block.colliders.push(...goldmanCourts(b, near, this.player))
     if (near) {

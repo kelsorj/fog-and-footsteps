@@ -133,6 +133,10 @@ def fits(curbs, roads, previous, buildings):
                 (name, p) in CUSTOM for p in (path[0], path[-1])
             ):
                 continue
+            # Custom House Place to Battery uses the surveyed gutter
+            # alignment in streetDetail.ts. Keep both neighboring fits.
+            if name == "Washington" and path == ((822.05, -299.8), (766.33, -299.49)):
+                continue
             span = measure(curbs, sh.LineString(path), width, buildings)
             if span:
                 # Preserve walking space along the district lots outside

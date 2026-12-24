@@ -104,7 +104,7 @@
   },
   "060750254023006": {
     "name": "Alemany Farmers’ Market",
-    "checked": "Compared all 54 even counter fronts, both ends of the blue shed and the Putnam deck with photos. Located 20 outdoor recesses with the 2023 survey. Checked the office and both restroom approaches. All 274 walking checks passed. Rechecked four Mapillary tiles on December 23. All 212 images matched the prior inventory. The 33 newer frames are road or freeway views. Panoramax and KartaView yielded no usable aisle coverage.",
+    "checked": "Compared all 54 even counter fronts, both ends of the blue shed and the Putnam deck with photos. Located 20 outdoor recesses with the 2023 survey. Checked the office and both restroom approaches. All 274 walking checks passed. Rechecked four Mapillary tiles on December 23. All 212 images matched the prior inventory. The 33 newer frames are road or freeway views. Panoramax and KartaView yielded no usable aisle coverage. Screened 85 photos for the odd row. The best views from Putnam and Tompkins show only 9–13 pixels per end counter, and the aisle projections are from the freeway. No additional numbers can be resolved.",
     "evidence": "https://www.mapillary.com/app/?pKey=519278392788379",
     "open": "Compare the 32 covered odd counter fronts from 9 to 71 individually. Check the four Tompkins recesses in close photos, faint digits, walls beside the 60–62 crossing, divider dimensions, artwork, the office wall facing the stalls, outdoor vendors, gates and perimeter."
   },
@@ -146,7 +146,7 @@
   },
   "060750251002011": {
     "name": "Bradford above Mayflower",
-    "checked": "Walked the 63.7 m east sidewalk in both directions and checked 14 approaches, including four stairs. Compared twelve Peralta fronts, checked 24 stops and walked the sidewalk in both directions. Five passed. Two north Powhattan fronts passed. Checked the grille and the north sidewalk in both directions.",
+    "checked": "Walked the 63.7 m east sidewalk in both directions and checked 14 approaches, including four stairs. Compared twelve Peralta fronts, checked 24 stops and walked the sidewalk in both directions. Five passed. Two north Powhattan fronts passed. Checked the grille and the north sidewalk in both directions. Four October 2023 views confirm a planted bank on the surveyed Bradford line north of Powhattan. Keep the street closed to cars.",
     "evidence": "https://www.mapillary.com/app/?pKey=231646793251399",
     "open": "Obtain unobstructed views of the other six buildings. Check the trees and the crossing at Bernal Heights Boulevard. Review the doors, roofs or terrace at 0120890, 0146492, 0139614, 0143379, 0154305, 0135516 and 0139567. Confirm planting, the garage trim and the Bradford junction."
   },
@@ -428,8 +428,20 @@
   },
   "060750110021002": {
     "name": "Pacific from Van Ness to Polk",
-    "checked": "Five of seven fronts passed. Checked the drive, entrances and walking and running along Pacific in both directions.",
+    "checked": "Five of seven fronts passed. Checked the drive, entrances and walking and running along Pacific in both directions. Walked both sides of Van Ness and crossed at Pacific. The east path clears near the curb.",
     "evidence": "https://www.mapillary.com/app/?pKey=248891953748384",
-    "open": "Confirm the west panel, entrance and use of 0004269 and the corner glazing, mural, palm and seating at Cheese Plus. Review the Van Ness sidewalk, transit lanes, crossing paint and tactile pads."
+    "open": "Confirm the west panel and use of 0004269, Cheese Plus glazing, mural, palm and seating. Check the east obstruction near z −574, street trees, signals, transit lane paint, ramp locations and median against newer photographs."
+  },
+  "060750611012011": {
+    "name": "Custom House Place",
+    "checked": "Checked public approaches, closed gates and both sidewalks. Removed simulated through traffic.",
+    "evidence": "https://www.mapillary.com/app/?pKey=2929886960593891",
+    "open": "Check the two main building entrances and upper facades, the curb ramps, trees at Washington and parked vehicles behind the gates."
+  },
+  "060750611012012": {
+    "name": "Custom House Place toward Sansome",
+    "checked": "Checked the gate at Jackson and the Washington exit from the public sidewalks.",
+    "open": "Check the main front on Sansome, entrances, facade returns, plaza and remaining curb ramps.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1035152925211274"
   }
 }

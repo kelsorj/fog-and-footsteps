@@ -114,6 +114,12 @@ measured.set('Washington,11,621,-300.6,569.88,-301.35', [
   'Washington', 14.02, [[621, -300.6], [614, -300.17], [577, -300.16], [569.88, -301.35]],
 ])
 
+// Both sides of Custom House Place have a surveyed 15.92 m span along
+// Washington. Match the west block without moving the traffic nodes.
+measured.set('Washington,11,822.05,-299.8,766.33,-299.49', [
+  'Washington', 15.92, [[822.05, -299.8], [810, -299.24], [777, -299.16], [766.33, -299.49]],
+])
+
 // Burgoyne has a 5.34 m opening at Pacific. The through surface
 // between the garage aprons is much narrower. Keep the single access
 // strip within the east building line, with no simulated two-way cars.
@@ -443,6 +449,15 @@ export class StreetDetail {
     const details = this.cells.get(key)
     const roads = original.filter(([name, , path]) => !this.replaced(name, path))
     for (const [i, [name, width, path]] of roads.entries()) {
+      // Only the two driveway mouths have curb returns. The continuous
+      // nine-metre route used to send parked and moving cars through
+      // the closed gate on Jackson. Keep the interior flush and off the
+      // traffic graph, preserving each of the surveyed 5.34 m openings.
+      if (name === 'Custom House' && width === 9 && path.join() === '766.33,-299.49,766.07,-401.17') {
+        roads[i] = [name, 5.34, [path[0], [766.3, -309.63]], 1, 'apron']
+        roads.push([name, 5.34, [path[1], [766.09, -394.11]], 1, 'apron'])
+        continue
+      }
       const fitted = measured.get([name, width, ...path].join())
       if (fitted) {
         roads[i] = fitted

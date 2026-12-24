@@ -162,12 +162,26 @@ For each linked node, record the result of the visual corner and crossing review
 | Powhattan from Bradford to Peralta | 1,505 | 3 | Two north Powhattan fronts passed. Checked the grille and the north sidewalk in both directions. |
 | Sansome and Jackson toward Battery | 1,510 | 5 | Five of eight fronts passed. Checked the stairs, walks and covered passage in both directions. |
 | Pacific from Van Ness to Polk | 1,515 | 5 | Five of seven fronts passed. Checked the drive, entrances and walking and running along Pacific in both directions. |
+| Custom House Place | 1,515 | 0 | Checked public approaches, closed gates and both sidewalks. Removed simulated through traffic. |
+| Van Ness at Pacific | 1,515 | 0 | Walked both sides of Van Ness and crossed at Pacific. The east path clears near the curb. |
+
+## Van Ness at Pacific
+
+On [Van Ness at Pacific](http://127.0.0.1:5175/blocks.html#060750110021002), recovered about four metres of sidewalk on each side toward Broadway. Separated the original 18 m roadway strokes into 11.88 and 11.85 m widths measured between curbs. Tested both sidewalks, a median line, and two crossings each way. A path 1.1 m inside the east curb clears over 75 m both ways. An uphill path closer to the facades still catches near z −574. Curb agreement at Pacific rose from 43.5% and 68.7% to 91.0% and 89.0%. Both Pacific and Broadway remain open. No building passes added.
+
+Van Ness sidewalk ([before](../public/audit/changes/harrissidewalk-before.png), [after](../public/audit/changes/harrissidewalk-after.png))
+
+## Custom House Place
+
+At [Custom House Place](http://127.0.0.1:5175/blocks.html#060750611012011), removed the simulated through route and curb parking. Measured both 5.34 m driveway returns and the width of Washington east to Battery. Tested both sidewalks for over 41 m each way and stopped at each gate from two approaches. Both mouths now match 100% of the survey samples and 93.3% of the modeled curb samples within a metre. Battery at Washington reached 98.6% and 97.7%. The private interior remains approximate. No building checks awarded.
+
+Jackson gate ([before](../public/audit/changes/customjackson-before.png), [after](../public/audit/changes/customjackson-after.png)) · Washington gate ([before](../public/audit/changes/customwashington-before.png), [after](../public/audit/changes/customwashington-after.png))
 
 ## Pacific from Van Ness to Polk
 
 On [Pacific from Van Ness to Polk](http://127.0.0.1:5175/blocks.html#060750110021002), compared seven new buildings in 33 street views. Five passed all five checks. Tested 253 movements including walking and running 117 m both ways, 13 entrance checks and the drive at 1630. The game previously blocked the sidewalk with a solid canopy. The drive is modeled only as far as the observed rear wall. Signs reflect their photo dates.
 
-Harris’s on Pacific ([before](../public/audit/changes/harrispacific-before.png), [after](../public/audit/changes/harrispacific-after.png)) · Paired office entrances ([before](../public/audit/changes/pacificportals-before.png), [after](../public/audit/changes/pacificportals-after.png)) · 1630 Pacific ([before](../public/audit/changes/pacific1630-before.png), [after](../public/audit/changes/pacific1630-after.png)) · White house on Pacific ([before](../public/audit/changes/pacificwhite-before.png), [after](../public/audit/changes/pacificwhite-after.png)) · Star Glass ([before](../public/audit/changes/pacificglass-before.png), [after](../public/audit/changes/pacificglass-after.png))
+Harris’s on Pacific ([before](../public/audit/changes/harrispacific-before.png), [after](../public/audit/changes/harrispacific-after.png)) · Paired office entrances ([before](../public/audit/changes/pacificportals-before.png), [after](../public/audit/changes/pacificportals-after.png)) · 1630 Pacific ([before](../public/audit/changes/pacific1630-before.png), [after](../public/audit/changes/pacific1630-after.png)) · White house on Pacific ([before](../public/audit/changes/pacificwhite-before.png), [after](../public/audit/changes/pacificwhite-after.png)) · Star Glass ([before](../public/audit/changes/pacificstarglass-before.png), [after](../public/audit/changes/pacificstarglass-after.png))
 
 ## Sansome and Jackson toward Battery
 
@@ -179,7 +193,7 @@ On [Jackson between Sansome and Battery](http://127.0.0.1:5175/blocks.html#06075
 
 On [north Powhattan](http://127.0.0.1:5175/blocks.html#060750251002011) and the [opposite frontage](http://127.0.0.1:5175/blocks.html#060750251003001), rebuilt five homes and verified three from October 2023 photos. Tested eight approaches and returns including a 2.50 m stair climb. Walked 23.45 m on the north and 31.72 m on the south in each direction. Trees and fencing obscure two entrances.
 
-Olive siding ([before](../public/audit/changes/powhattanolive-before.png), [after](../public/audit/changes/powhattanolive-after.png)) · Powhattan brick piers ([before](../public/audit/changes/powhattancream-before.png), [after](../public/audit/changes/powhattancream-after.png)) · Powhattan gate ([before](../public/audit/changes/powhattangray-before.png), [after](../public/audit/changes/powhattangray-after.png)) · Blue stair landing ([before](../public/audit/changes/powhattanblue-before.png), [after](../public/audit/changes/powhattanblue-after.png))
+Powhattan olive siding ([before](../public/audit/changes/powhattanolive-before.png), [after](../public/audit/changes/powhattanolive-after.png)) · Powhattan brick piers ([before](../public/audit/changes/powhattancream-before.png), [after](../public/audit/changes/powhattancream-after.png)) · Powhattan gate ([before](../public/audit/changes/powhattangray-before.png), [after](../public/audit/changes/powhattangray-after.png)) · Blue stair landing ([before](../public/audit/changes/powhattanblue-before.png), [after](../public/audit/changes/powhattanblue-after.png))
 
 ## Bradford, Esmeralda and Peralta
 

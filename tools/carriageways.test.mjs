@@ -287,3 +287,17 @@ test('Both directions stay in lane, can turn at 14th, and stop clear of the zebr
   assert.ok(stripe > 15)
   assert.ok(west.lanes[0].stop >= stripe + 3)
 })
+
+test('Van Ness keeps the two surveyed sidewalks and median between Pacific and Broadway', () => {
+  const traffic = read('car-roads')
+  const { roads } = map.tile('-5_-3', read('-5_-3').r)
+  for (const [cnn, width, left, right] of [[13163101, 11.88, -1187.99, -1176.11], [13163201, 11.85, -1171.51, -1159.66]]) {
+    const [, , span, path] = traffic.find(r => r[0] === cnn)
+    assert.equal(span, -width)
+    assert.ok(roads.some(([name, w, p]) => name === 'Van Ness' && w === width &&
+      (p.join() === path.join() || p.join() === path.slice().reverse().join())))
+    const x = (path[1][0] + path[2][0]) / 2
+    assert.ok(Math.abs(x - width / 2 - left) < 0.04)
+    assert.ok(Math.abs(x + width / 2 - right) < 0.04)
+  }
+})
