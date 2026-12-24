@@ -430091,6 +430091,183 @@
         "note": "Pale pickets surround the tree beside the opening. The doorway and glazing at the back of the shaded area remain uncertain. Mapillary 668806131411506 by GoProMAX3M on 2022-06-08. Camera adjusted by 1.50 m."
       },
       "view": "Street view from Pacific at the blue balconies near Gough looking back toward the driveway"
+    },
+    {
+      "id": "0003237",
+      "segment": "10119000",
+      "baseline": "bf17c6d210d0f5af5d4e2b1dffb4557d2aeab24c",
+      "source": "78876b47f9922b12bcb657e3c241a97db7c0c741bd0d3a65931284e6f66c2cf5",
+      "date": "2022-06-13",
+      "photo": "031f1c1ebd12b8da84580c55207dcb84ed6e1b5ee59d7b70fcebb483b2ed87db",
+      "model": "20af721c8cb0480801b682f5a4cb359dd17b3dd9873a2922da396a948ece31f3",
+      "yaw": -0.361866,
+      "note": "The game put the main doors between two generic shop windows. The Sansome service recess and the outer grilles and steps on Pacific were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-394",
+        "model": "eb523dfef66a526a96c9ab2b2f33a38b4d8f0b63efea3ae0170de17cf9a58659",
+        "note": "Rebuilt the stepped gray base, triple windows and recessed service door along Sansome. Placed the entrance beneath the projecting canopy on Pacific.",
+        "registration": {
+          "source": "78876b47f9922b12bcb657e3c241a97db7c0c741bd0d3a65931284e6f66c2cf5",
+          "x": 716.84,
+          "z": -543.56,
+          "yaw": -0.361866,
+          "recordedX": 712.37,
+          "recordedZ": -539.11
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "eb523dfef66a526a96c9ab2b2f33a38b4d8f0b63efea3ae0170de17cf9a58659",
+          "use": "Office in the city land use record DAGid_76197_20261208. The office at 394 Pacific has a separate side entry on Sansome. Camera moved 4.47 m east and 4.45 m north. The 5 sightlines including an adjacent wall fit within 0.32 m.",
+          "roof": "The 2023 USGS returns place the main deck at 30.12 m. The trim runs near 30.42 m, with an east roof section near 33.54 m.",
+          "windows": "Three dark frames form each upper group in the pale facade above a gray base. Low windows follow the slope. The Pacific frontage has three groups across.",
+          "doors": "The narrow uphill doorway is set back from Sansome. On Pacific the canopy and steps distinguish the main entrance to the right of the two grille bays.",
+          "access": "Approached six points on Sansome and seven on Pacific including three lines up the steps. Walked 63.90 m along Sansome and 23.63 m along Pacific in both directions."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0003237",
+      "segment": "10119000",
+      "baseline": "bf17c6d210d0f5af5d4e2b1dffb4557d2aeab24c",
+      "source": "fd085dcdb4d5693eb8dc3c527eac00acb75cf2c66a2b981dc2ca2d0ad9f84cf8",
+      "date": "2022-06-13",
+      "photo": "ff359214b45a584af6590f146b59ec0df6bd263cbf0b1a4565cbf785ea4e36c9",
+      "model": "6a61b22adf52e77629ce44f405194fed5e9b5aec45003fe086c2e0aec02cfc51",
+      "yaw": 0.069611,
+      "note": "The game put the main doors between two generic shop windows. The Sansome service recess and the outer grilles and steps on Pacific were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-394-wall",
+        "model": "0cd33ef6a1e622d0f29f1c8104e2b3ad1f4e3df7c35f59cd3dc486576cd7a48a",
+        "note": "Aligned the cream upper groups and stepped window sills above the slope. The base changes height as the ground falls toward Pacific."
+      },
+      "view": "Street view from Sansome across from the lower windows"
+    },
+    {
+      "id": "0003237",
+      "segment": "10119000",
+      "baseline": "bf17c6d210d0f5af5d4e2b1dffb4557d2aeab24c",
+      "source": "17d65e10717f98a1e4b069be377d736e99cb75c6460a032f099b5a2bcb28ee4c",
+      "date": "2021-08-10",
+      "photo": "70bfb513bd15cab8de8c6d4c63d79c3689ff59a0b2f8449ca8c9123b3834f5c5",
+      "model": "0e3e784c1d2e210ace9f57679207fe161e0c1090e24218f1c9a50693b1436444",
+      "yaw": -1.554384,
+      "note": "The game put the main doors between two generic shop windows. The Sansome service recess and the outer grilles and steps on Pacific were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-394-address",
+        "model": "1c6e37b455d26c584df9fcf4626ebd4a80ab673b1e53c30828e098bcac1c5407",
+        "note": "The number 394 sits over three deep bays. Restored the metal screens at the first two, with the entrance farther east under the canopy."
+      },
+      "view": "Street view from Pacific facing the grille"
+    },
+    {
+      "id": "0003237",
+      "segment": "10119000",
+      "baseline": "bf17c6d210d0f5af5d4e2b1dffb4557d2aeab24c",
+      "source": "b56d50aa48ca10818217062da44ab0ec7b7a9276c627a07ca7bb4db0f355eebb",
+      "date": "2021-08-10",
+      "photo": "dbc40c640558ff6adf127b026191c2289a9e1345204f1242725aaa36ebe8179e",
+      "model": "53e19bcd9dd1bd6adbebc1e1865b1b4a450601203a375c594b588020fada7fa3",
+      "yaw": -2.206852,
+      "note": "The game put the main doors between two generic shop windows. The Sansome service recess and the outer grilles and steps on Pacific were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-394-covered",
+        "model": "8fccae1fe27d1bf0bd01e8a6d071176d34e555f1b7decc68439528807881180d",
+        "note": "Matched the brick steps and steel canopy over the east entrance. The second Pacific view supports the relative position of the piers. The fitted angle uses facade controls only."
+      },
+      "view": "Street view from Pacific opposite the canopy"
+    },
+    {
+      "id": "0019444",
+      "segment": "11554000",
+      "baseline": "bf17c6d210d0f5af5d4e2b1dffb4557d2aeab24c",
+      "source": "834950ce7bacb073bd252c8fe49d9bb2253265be348122d0a893f623b57053d0",
+      "date": "2022-06-13",
+      "photo": "7db720c568b57c4c4fc708f4197bb6395fcff2744a8a85bec2ab349cdfee075e",
+      "model": "dd21e76980b1e23ecb38d2a406c53616d5e6bfac00978905cbca33b40765906c",
+      "yaw": -0.323944,
+      "note": "A dark printed view of the neighboring 840 frontage covered this different brick building. The glass and door bays were indistinct.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-brick-glazing",
+        "model": "6f5ef95679d680465f77c3977a7eb18ef32aa8bc6a695f1b99451e1249bd1a9f",
+        "note": "Separated the two brick facades and put the glazed bays, solid piers and right entrance beside the pale office.",
+        "registration": {
+          "source": "834950ce7bacb073bd252c8fe49d9bb2253265be348122d0a893f623b57053d0",
+          "x": 717.08,
+          "z": -552.37,
+          "yaw": -0.323944,
+          "recordedX": 712.27,
+          "recordedZ": -547.67
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6f5ef95679d680465f77c3977a7eb18ef32aa8bc6a695f1b99451e1249bd1a9f",
+          "use": "Office in the city land use record DAGid_76198_20261208. The brick office has street-level glazing with frosted lower panels. Camera moved 4.81 m east and 4.70 m north. The 7 sightlines including an adjacent wall fit within 0.17 m.",
+          "roof": "The 2023 USGS returns put the deck near 31.09 m and a raised southern portion near 33.09 m, separate from the lower 840 roof.",
+          "windows": "Dark framed panes have broad frosted lower sections. Multiple narrow upper lights appear above a horizontal band. Street trees hide parts of their spacing.",
+          "doors": "The glazed entrance is on the right behind a short setback beside the pale end of the brick pier. The tree hides some hardware.",
+          "access": "Reached three glazed panels and the entrance and backed out. Walked 63.90 m in each direction on Sansome."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0031327",
+      "segment": "11554000",
+      "baseline": "bf17c6d210d0f5af5d4e2b1dffb4557d2aeab24c",
+      "source": "f26138fa575a2d3a1af4b73dd3e1a5ef915a6eb7859cb9d7a304fc516cb746f6",
+      "date": "2025-08-23",
+      "photo": "76fd151970a7d74a60dfd31119ce3a61a7b6ffa8eefe2c1b54682e82d3c600d2",
+      "model": "2e1df02b2335f98acc357073d553d279e1f8d7e60f0e6fa034500d4f4a3cd385",
+      "yaw": -0.035095,
+      "note": "A flat garage image covered 840. The actual red facade was displaced onto the office next door. The doors, upper fire escape and neighboring gap were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-840",
+        "model": "853a8eafd71ac5eb4837a2bc652e353c45cdbb20ef3c6d4450f3ab5ee0b9742e",
+        "note": "Separated the five-level brick building from the broad gray garage. Restored its screen, paired doors, planters, cornice and four escape platforms.",
+        "registration": {
+          "source": "f26138fa575a2d3a1af4b73dd3e1a5ef915a6eb7859cb9d7a304fc516cb746f6",
+          "x": 716.71,
+          "z": -564.66,
+          "yaw": -0.035095,
+          "recordedX": 712.98,
+          "recordedZ": -557.42
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "853a8eafd71ac5eb4837a2bc652e353c45cdbb20ef3c6d4450f3ab5ee0b9742e",
+          "use": "Mixed use in the city land use record DAGid_76201_20261208. The 840 address on the mixed-use building sits over the central grille. Shops and offices at other dates are not inferred from lease signs. Camera moved 3.73 m east and 7.24 m north. The 6 sightlines including an adjacent wall fit within 0.32 m.",
+          "roof": "The 2023 USGS returns put the deck at 28.94 m. A projecting cornice at about 30.48 m is below the next office roof.",
+          "windows": "Three tall, dark framed lights span each upper row of red brick, with a projecting metal escape in front of the central windows.",
+          "doors": "A 2025 photograph shows the dark grille below 840 and a pale pair of doors at the right. A glazed bay is at the left. The 2021 view confirms all three positions.",
+          "access": "Reached the lower window, grille and right doors between the four planters, then checked the planter edges. Traversed 63.90 m on Sansome both ways. Walked the first 8.7 m of the passage to the north in both directions. Two probes 20.47 m into it snagged on return. The adjacent building still narrows it. Keep the deeper passage open for review."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0031327",
+      "segment": "11554000",
+      "baseline": "bf17c6d210d0f5af5d4e2b1dffb4557d2aeab24c",
+      "source": "e2217c55870266cf9c5fea1d0d569bacc83cb33dd923694713777cfca2e2e822",
+      "date": "2021-08-11",
+      "photo": "a829b78e3c2c01da8c5ee6c4205a757e7bc3908089737ccadc9867050a599f93",
+      "model": "07fcd2037136bf8ab8edd85cc85c00f7ea28c97affcea1ed56edc6f54129d193",
+      "yaw": 0.096085,
+      "note": "A flat garage image covered 840. The actual red facade was displaced onto the office next door. The doors, upper fire escape and neighboring gap were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-840-planters",
+        "model": "0c4b7f58a92585aeb589337d49b89cc9f2ccd4ad9f69830e4fb6fafe58be6ad2",
+        "note": "Restored the four planters, the gridded entry at 840 and the separate light-colored doors on the right. The two dates show different material across the center opening."
+      },
+      "view": "Street view from Sansome under the older tree canopy"
     }
   ]
 }

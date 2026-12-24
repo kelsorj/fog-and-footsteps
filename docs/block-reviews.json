@@ -503,5 +503,11 @@
     "checked": "Checked five buildings, ten approaches and returns and the sidewalk in both directions. Two buildings passed.",
     "evidence": "https://www.mapillary.com/app/?pKey=564402318827893",
     "open": "Confirm upper windows at 0007093, the hidden entry and garage slope at 0030685 and the shaded court at 0006700. The sapling crown is fuller than in the street image. Check both corners."
+  },
+  "060750105001018": {
+    "name": "East Sansome at Pacific",
+    "checked": "Three street fronts passed the five checks. Tested 24 approaches and the Sansome and Pacific sidewalks in both directions.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1641313233721029",
+    "open": "Check the deeper passage beside 840 and the adjacent gray building 0001551. Confirm the deli using a second wall control and check the remaining east side and corners."
   }
 }

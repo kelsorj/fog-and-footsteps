@@ -1,22 +1,22 @@
 # Street verification by neighborhood
 
-**1,552 of 176,347 buildings (0.88%)** have passed all five street checks. **174,795** still need verification.
+**1,555 of 176,347 buildings (0.88%)** have passed all five street checks. **174,792** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 15,970 usable street comparisons, 11,609 buildings originally showed differences and 4,361 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 15,973 usable street comparisons, 11,612 buildings originally showed differences and 4,361 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 1,552 | 0.88% | 174,795 | 14,418 | 1,683 | 158,694 | 0 |
+| Citywide | 176,347 | 1,555 | 0.88% | 174,792 | 14,418 | 1,683 | 158,691 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 71 | 1.01% | 6,979 | 164 | 3 | 6,812 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
 | Chinatown | 1,046 | 83 | 7.93% | 963 | 149 | 3 | 811 | 0 |
 | Excelsior | 10,690 | 12 | 0.11% | 10,678 | 72 | 47 | 10,559 | 0 |
-| Financial District/South Beach | 1,225 | 9 | 0.73% | 1,216 | 26 | 2 | 1,188 | 0 |
+| Financial District/South Beach | 1,225 | 10 | 0.82% | 1,215 | 26 | 2 | 1,187 | 0 |
 | Glen Park | 3,188 | 0 | 0.00% | 3,188 | 15 | 2 | 3,171 | 0 |
 | Golden Gate Park | 369 | 1 | 0.27% | 368 | 119 | 7 | 242 | 0 |
 | Haight Ashbury | 2,991 | 0 | 0.00% | 2,991 | 12 | 0 | 2,979 | 0 |
@@ -33,7 +33,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Mission Bay | 420 | 0 | 0.00% | 420 | 7 | 0 | 413 | 0 |
 | Nob Hill | 1,792 | 216 | 12.05% | 1,576 | 64 | 6 | 1,506 | 0 |
 | Noe Valley | 6,356 | 0 | 0.00% | 6,356 | 56 | 14 | 6,286 | 0 |
-| North Beach | 1,664 | 6 | 0.36% | 1,658 | 38 | 0 | 1,620 | 0 |
+| North Beach | 1,664 | 8 | 0.48% | 1,656 | 38 | 0 | 1,618 | 0 |
 | Oceanview/Merced/Ingleside | 7,337 | 5 | 0.0681% | 7,332 | 96 | 4 | 7,232 | 0 |
 | Outer Mission | 6,269 | 0 | 0.00% | 6,269 | 107 | 20 | 6,142 | 0 |
 | Outer Richmond | 9,997 | 0 | 0.00% | 9,997 | 1,717 | 85 | 8,195 | 0 |
@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,815 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,020 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,818 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,023 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 

@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750105001018',
+    image: 'sansome840',
+    title: '840 Sansome',
+    note: 'The red wall now has a numbered grille, fire escape, display windows and planters.',
+    id: '0031327',
+    shot: '1641313233721029',
+  },
+  {
+    code: '060750105001018',
+    image: 'pacific394',
+    title: '394 Pacific',
+    note: 'The numbered entrance, canopy, grille, steps and handrails replace a continuous storefront.',
+    id: '0003237',
+    shot: '216991070240009',
+  },
+  {
+    code: '060750105001018',
+    image: 'sansomerecess',
+    title: 'Sansome office entrance',
+    note: 'The entrance sits behind the glass frontage.',
+    id: '0019444',
+    shot: '187497583819016',
+  },
+  {
     code: '060750131022004',
     image: 'pacificstonebase',
     title: 'Pacific stone base',

@@ -183,6 +183,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Vista North and the Front Street drive | 1,547 | 0 | Compared the residential tower and booth. The 2023 survey places the booth roof at 6.31 m. Rechecked both drive paths and both arcade walks. |
 | Upper Nevada and the Powhattan corners | 1,550 | 3 | Two of three new east fronts passed. The red corner now clears the extended route through the east ramp. |
 | North Pacific from Octavia to Gough | 1,552 | 2 | Checked five buildings, ten approaches and returns and the sidewalk in both directions. Two buildings passed. |
+| East Sansome at Pacific | 1,555 | 3 | Three street fronts passed the five checks. Tested 24 approaches and the Sansome and Pacific sidewalks in both directions. |
+
+## East Sansome at Pacific
+
+At [east Sansome and Pacific](http://127.0.0.1:5175/blocks.html#060750105001018), matched three buildings in seven street views. Three passed the five exterior checks. Tested 24 approaches, 63.90 m of Sansome and 23.63 m of Pacific in both directions. The first 8.7 m of the passage beside 840 are clear, but two longer returns from 20.47 m caught on the wall.
+
+840 Sansome ([before](../public/audit/changes/sansome840-before.png), [after](../public/audit/changes/sansome840-after.png)) · 394 Pacific ([before](../public/audit/changes/pacific394-before.png), [after](../public/audit/changes/pacific394-after.png)) · Sansome office entrance ([before](../public/audit/changes/sansomerecess-before.png), [after](../public/audit/changes/sansomerecess-after.png))
 
 ## North Pacific from Octavia to Gough
 
