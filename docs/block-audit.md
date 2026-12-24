@@ -125,6 +125,13 @@ For each linked node, record the result of the visual corner and crossing review
 | East Peralta | 1,374 | 5 | Compared ten fronts and reached 23 approach targets. Walked the east sidewalk each way. Five buildings passed. |
 | Peralta uphill from Mayflower | 1,375 | 1 | Checked eight more homes, 19 approaches and both 60 m walks. One more building passed. |
 | Pacific north from Himmelmann | 1,382 | 7 | Compared nine additional buildings from 21 viewpoints and checked the full northern sidewalk and the Mason return. Seven passed. |
+| Powell to Trenton via Adele Court | 1,388 | 6 | Compared six buildings across ten views. Tested the Powell landing and the route through Adele Court. All six passed. |
+
+## Powell to Trenton via Adele Court
+
+On [Powell and Jackson to Trenton](http://127.0.0.1:5175/blocks.html#060750113001001), six buildings passed across ten views. Checked 22 approaches and five routes each way. Corrected the window over the Powell awning and removed two misplaced trees at the market. Rejected a [Trenton photo lead](https://www.mapillary.com/app/?pKey=2074173623096951) displaced by 978 m because the sign identified the Sutter Street entrance of Holbrook House.
+
+Green awning ([before](../public/audit/changes/powellgreen-before.png), [after](../public/audit/changes/powellgreen-after.png)) · Yellow store sign ([before](../public/audit/changes/powellbaby-before.png), [after](../public/audit/changes/powellbaby-after.png)) · 890 Jackson ([before](../public/audit/changes/jackson890-before.png), [after](../public/audit/changes/jackson890-after.png)) · Adele Court gate ([before](../public/audit/changes/adelegate-before.png), [after](../public/audit/changes/adelegate-after.png)) · Market at Trenton ([before](../public/audit/changes/trentonmarket-before.png), [after](../public/audit/changes/trentonmarket-after.png))
 
 ## Pacific north from Himmelmann
 

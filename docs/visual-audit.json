@@ -415084,6 +415084,288 @@
         "note": "Set back the entrance above the stair, keeping the short windows each side of the arch. The parked vehicles obscure the downhill garage in this view."
       },
       "view": "Street view from Mason looking across the tracks"
+    },
+    {
+      "id": "0109266",
+      "segment": "2096000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "2c666bd938e2920500fea135c8ba385ead23a2e8d8c98bac68e0a601ab24d086",
+      "date": "2025-08-22",
+      "photo": "ccb06f981b0b34fbc9a00220910b762e3af86aaefb2817818bb999485a59099e",
+      "model": "ec91eb7124b41722f7864001042504c50ad8cf08ec38440b89a0d6637bd0f597",
+      "yaw": -0.2935,
+      "note": "A three-level pink front with a flush door and oversized square windows replaced the narrow two-level shop.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-blue-cornice",
+        "model": "8995cb45361616e9be5851d9f85194ccc6c9c11e1a8331565e13f85bedf39d3e",
+        "note": "Lowered the street front to two levels. Added a recessed shop, dark green canopy and two tall upper windows below a blue and cream cornice.",
+        "registration": {
+          "source": "2c666bd938e2920500fea135c8ba385ead23a2e8d8c98bac68e0a601ab24d086",
+          "x": 1.77,
+          "z": -447.21,
+          "yaw": -0.2935,
+          "recordedX": -4.9,
+          "recordedZ": -447.68
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8995cb45361616e9be5851d9f85194ccc6c9c11e1a8331565e13f85bedf39d3e",
+          "use": "Mixed retail in the city land use record DAGid_76321_20261208. Shop below a decorated upper room. The dark green August 2025 canopy replaces a pale one visible in 2022. The tenant remains uncertain.",
+          "roof": "The 2023 USGS returns put the front plane near 48.63 m. A raised section toward the rear reaches about 51.45 m with a smaller area above 52 m.",
+          "windows": "Blue reliefs run across the sill and cornice with tall pale panels below the dark upper windows. Only the clearest lettering is included.",
+          "doors": "The left door sits behind the broad opening. A separate glazed section and door run along the right. Cars hide the thresholds.",
+          "access": "Reached the inset left door and right frontage, then reversed from each. Walked 42.9 m or more each way on Powell."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0026509",
+      "segment": "2096000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "f4a6373007e1b3414c935065398fcbd4c258d9ac275eaa9ead6928781136376e",
+      "date": "2025-08-22",
+      "photo": "dc4ed0a98718f6c51df69567b81146a70677e6b75d58eb97873c2ce6c105f74a",
+      "model": "d98170d294e462829d55c73ab9a3cc13a6187e0004e2e17af4ed6c2b395bd3c0",
+      "yaw": 0.019944,
+      "note": "A dark photograph stretched the yellow panel across the facade. The display windows, shop recess and separate stair had no depth.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-sunshine-shop",
+        "model": "3f147ec830aad95e052f626240c4944f059d1bfcf8fefb749de6fafb733f8fde",
+        "note": "Built the yellow canopy over two barred displays and a recessed shop. Added the short apartment stair beneath the reliefs at the right.",
+        "registration": {
+          "source": "f4a6373007e1b3414c935065398fcbd4c258d9ac275eaa9ead6928781136376e",
+          "x": 1.43,
+          "z": -440.28,
+          "yaw": 0.019944,
+          "recordedX": -5.18,
+          "recordedZ": -440.61
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "3f147ec830aad95e052f626240c4944f059d1bfcf8fefb749de6fafb733f8fde",
+          "use": "Residential in the city land use record DAGid_76320_20261208. The city class covers the apartments. The Powell ground floor also contains a shop under a yellow sign.",
+          "roof": "The 2023 USGS returns place the broad plane at 52.09 m and a small raised section beside the court near 54.43 m.",
+          "windows": "Three groups of windows rise above the shop. Pale reliefs contrast with the dark wall on both sides of the central fire escape.",
+          "doors": "The shop doorway separates two guarded display windows. The wider entrance on the right has low steps to a pair of doors.",
+          "access": "Approached the shop and both positions on the raised landing and backed down the stair. Walked 42.9 m or more each way on Powell."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0027060",
+      "segment": "2096000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "fefe3d130786286d232edcb90e057317c1828b8e3c296e81ec8ec3d763091b84",
+      "date": "2025-08-22",
+      "photo": "c8cc2be21783b0821884d99ef507943301fde6af36a4c669ca88798dee48d582",
+      "model": "bb5afccd9b87ef46649ac0a65391a0648baeca182280816606a8dc6acfa0c4b4",
+      "yaw": -0.133302,
+      "note": "A flat photograph showed a dark shop with no traversable recesses and clipped much of the checker trim.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-checker-trim",
+        "model": "11a9ce352a3ce6eb8fb16877bf18574bfb29e94a2ee0c5ea871d3a1305fd0ff1",
+        "note": "Set three openings into the blue storefront, keeping two display sections between them. Added the checker band, light upper walls and metal escape.",
+        "registration": {
+          "source": "fefe3d130786286d232edcb90e057317c1828b8e3c296e81ec8ec3d763091b84",
+          "x": 1.53,
+          "z": -427.05,
+          "yaw": -0.133302,
+          "recordedX": -5.61,
+          "recordedZ": -427.32
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "11a9ce352a3ce6eb8fb16877bf18574bfb29e94a2ee0c5ea871d3a1305fd0ff1",
+          "use": "Residential in the city land use record DAGid_76319_20261208. Apartments over a commercial ground floor. The August 2025 image shows lease notices. The use of each individual shop bay remains uncertain.",
+          "roof": "The 2023 USGS returns place the main plane at 53.65 m. A small raised section reaches about 56.1 m near the southern court.",
+          "windows": "The lower display windows have black and white checkered bases. Four windows on each of the two upper levels have muted green surrounds.",
+          "doors": "Two shop recesses flank a wide central window. A separate deep door is at the right. The door leaves inside the shadows are approximate.",
+          "access": "Entered each of the three recesses and returned to the sidewalk. Walked 42.9 m or more each way on Powell."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0025228",
+      "segment": "2096000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "c242f7f78695cc97b2c1ec08cb614edd0e2f025082aca4e3bdc67123cd3784f2",
+      "date": "2025-07-16",
+      "photo": "9fe151d4ee826e721dc8c0c64a587c9354ef261d7f7b96d69ea35238034f4393",
+      "model": "ddf3650958068f2f9b47f3095996f0e6fe6035a980b9e985078fa843291b3272",
+      "yaw": -1.64284,
+      "note": "The corner was covered with rows of square windows, including on the brick ground floor. The front entrance sat at the wrong end.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-office-ribbons",
+        "model": "3351cbd7c00b8b1a4aa5da40d3489898429689a2ae3f7602566ef17fb593b800",
+        "note": "Rebuilt the central lobby at 890 Jackson, brick base and six vertical window strips. Added the Powell service door and metal escapes on the returns.",
+        "registration": {
+          "source": "c242f7f78695cc97b2c1ec08cb614edd0e2f025082aca4e3bdc67123cd3784f2",
+          "x": 18.5,
+          "z": -397.12,
+          "yaw": -1.64284,
+          "recordedX": 11.55,
+          "recordedZ": -397.18
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "3351cbd7c00b8b1a4aa5da40d3489898429689a2ae3f7602566ef17fb593b800",
+          "use": "Office in the city land use record DAGid_76318_20261208. The address panel and central glazed entrance match the office use in the city record.",
+          "roof": "The 2023 USGS returns place the main plane near 53.70 m with a raised central roof structure extending to about 57.98 m.",
+          "windows": "Six dark vertical window groups rise through the pale Jackson face. The narrower Powell side has four above red brick. Tall strips also face Adele Court.",
+          "doors": "Paired glass doors and sidelights sit behind two posts on Jackson. A narrow solid door faces Powell. The railing length and lobby depth are estimates.",
+          "access": "Reached both lobby doors and approached the narrow Powell service door. Walked 42.9 m or more each way on Powell. Walked 60.3 m or more each way on Jackson. Also checked 14.8 m or more each way along the west side of Adele Court."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0025228",
+      "segment": "2096000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "ac2ba9521a27916aecb1d36095b150f426f081a1f9bde932a949d287ddfb792c",
+      "date": "2022-06-11",
+      "photo": "bcddaf20728f1d887bf955c78a69ae52703e583691b25a3bfbe0b13d84a3d544",
+      "model": "7630c7f6dae4b6464c1d7c20d652e38209032e2326b141bde4ea179f8970ef27",
+      "yaw": 0.094084,
+      "note": "The corner was covered with rows of square windows, including on the brick ground floor. The front entrance sat at the wrong end.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-office-ribbons-west",
+        "model": "a980f8645eb3de68b5ec9c98435b8d81968f23224bde81ddba6ff13ad8598976",
+        "note": "The service door sits below the metal escape. Four vertical window strips replace the old grid on the return. A parked vehicle hides part of the base."
+      },
+      "view": "Street view from Powell toward the office"
+    },
+    {
+      "id": "0025228",
+      "segment": "2096000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "6d1c21ca40310c1bcf824b549dde4511639c2c5590c5d6b8317a36581ff4d123",
+      "date": "2025-07-16",
+      "photo": "7df830bbae8111d4c2fe86b1fc27027b5f66c437e786f733786c49a8c1d724a3",
+      "model": "4c5197262001585b4c28fc23396db996d53898bde5ddf863269282bd6c19a920",
+      "yaw": -1.853992,
+      "note": "The corner was covered with rows of square windows, including on the brick ground floor. The front entrance sat at the wrong end.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-office-ribbons-adele",
+        "model": "e1a8e2aa9981789f95dd9d64622b05be561bc041112e232448a5a27fb55c2c69",
+        "note": "The low rail follows the downhill footing beside the recessed entry. The tall window strips wrap onto the side wall at the court."
+      },
+      "view": "Street view from Jackson toward Adele Court"
+    },
+    {
+      "id": "0014565",
+      "segment": "2096000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "ba02e4c76e10dc1854e720c9b9ce3b971d26d2fb844841c36141ab5f03c56d1e",
+      "date": "2025-07-16",
+      "photo": "f485309ef145671496c49396f20cbde31bb7c55a56f0afcfd38d15ff44c73048",
+      "model": "435a94d26cc605a61874cd9c18128187785545fd2503b5154247a29daa12a721",
+      "yaw": -1.431466,
+      "note": "The corner had a single residential door. The arch and blue storefront were misplaced on the neighboring lot downhill.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-adele-arch",
+        "model": "85b434eb0fd19b3df464fd462ec4f0125a4922677fda361e268a38f2f9c30687",
+        "note": "Restored the four shop bays and the green arched gate on the yellow facade. Added the metal fire escape above the gate and the return on Adele Court.",
+        "registration": {
+          "source": "ba02e4c76e10dc1854e720c9b9ce3b971d26d2fb844841c36141ab5f03c56d1e",
+          "x": 39.8,
+          "z": -396.29,
+          "yaw": -1.431466,
+          "recordedX": 34.22,
+          "recordedZ": -396.83
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "85b434eb0fd19b3df464fd462ec4f0125a4922677fda361e268a38f2f9c30687",
+          "use": "Residential in the city land use record DAGid_76317_20261208. The city residential record includes upper apartments. Four separate shopfronts also face Jackson.",
+          "roof": "The 2023 USGS returns place the main plane around 54.02 m. Small irregular points above the rear of the roof remain unresolved.",
+          "windows": "Three levels of paired green-trimmed windows rise over white, yellow, green and blue fascias. An escape crosses the right-hand pairs.",
+          "doors": "A folding grille, two adjacent shop entrances and a gated arch lead downhill to the blue salon awning. The precise thresholds behind the signs are approximate.",
+          "access": "Approached the four shops, arched gate and side opening, checking both positions under the green canopy. Walked 60.3 m or more each way on Jackson. Also checked 15.5 m or more each way along the east side of Adele Court."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0014565",
+      "segment": "2096000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "22d567c21a1f5bb8006cbd0f416b096711ee94061ea30bd636003158298e2df5",
+      "date": "2025-07-16",
+      "photo": "b8b62824be934504e9d1ab17574df6347d896ca734ef5b68f8c0a0daac79c6ae",
+      "model": "6e5b08c6dcab7f01b8de4a4d39f494ba51e05dd36d4aa02c0e76fa3967882b1d",
+      "yaw": -1.742725,
+      "note": "The corner had a single residential door. The arch and blue storefront were misplaced on the neighboring lot downhill.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-adele-arch-arch",
+        "model": "1ecff05add7e4d56ce0f908a040f9617e10043421013bff8f05ca25e3a3acb60",
+        "note": "The blue canopy sits immediately downhill of the green arch on the same yellow wall. Part of the lower grille is hidden by traffic."
+      },
+      "view": "Street view from Jackson facing the salon"
+    },
+    {
+      "id": "0013978",
+      "segment": "12694000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "70832f0aa89830e083edb9318310265317879ff4d9ca0cb1d15cc5c93c4d5264",
+      "date": "2025-07-16",
+      "photo": "b519c5853bb14e931f85eaabcbad6d288149cdc7c9d55998d97ea0e3b4c28c52",
+      "model": "0da266c37613431cf5691a73844bb9a6dcef0a70b30793d45ad16a2bfe44c9d6",
+      "yaw": -1.884523,
+      "note": "The street photograph put the neighboring arch and blue salon sign here. The red shop was pushed against Trenton and the seafood market was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-trenton-market",
+        "model": "f30473c73568f82387299a55b00c7e298f3e6341ede5089a8ade41b6be5d98cd",
+        "note": "Placed the two smaller openings uphill, then the red shop and blue market awning at Trenton. Added recessed doors, a metal escape and the three upper window rows.",
+        "registration": {
+          "source": "70832f0aa89830e083edb9318310265317879ff4d9ca0cb1d15cc5c93c4d5264",
+          "x": 63.79,
+          "z": -395.79,
+          "yaw": -1.884523,
+          "recordedX": 59.32,
+          "recordedZ": -395.73
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f30473c73568f82387299a55b00c7e298f3e6341ede5089a8ade41b6be5d98cd",
+          "use": "Residential in the city land use record DAGid_76316_20261208. The city residential designation includes apartments above two visible commercial fronts on Jackson.",
+          "roof": "The 2023 USGS returns put the broad plane at 51.91 m. The street parapet rises to roughly 52.94 m and a raised central section reaches 53.12 m.",
+          "windows": "Three tiers of varied sash groups rise over a red canopy and a blue one with a short skirt. The escape stands above the metal gate.",
+          "doors": "A small left door and a wide metal gate precede the two shops. Their entrances open to the left of their broad display areas. The recessed leaves are approximate. Two mapped trees obscured the display and canopy and are absent from the July and August views.",
+          "access": "Reached the side door, metal gate and two inset shop entrances, returning to Jackson after each approach. Walked 60.3 m or more each way on Jackson. Also checked 17.1 m or more each way on Trenton."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0013978",
+      "segment": "12694000",
+      "baseline": "5667d4cc1302d87ced2a63d200e7c52c6465c9d5",
+      "source": "68e52bdc313aca0efc480557ec714ddb14f0583e279dd0f3576bf0250da4c480",
+      "date": "2025-07-16",
+      "photo": "e44bc7aa21be74ce91428c13e84658f9e6f296b162aa6273fde07a07fd813b17",
+      "model": "c777505f0c76d72a4fa09c5663c26f4248cfcf26bbc89456ddd47170badfab64",
+      "yaw": -1.872415,
+      "note": "The street photograph put the neighboring arch and blue salon sign here. The red shop was pushed against Trenton and the seafood market was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-trenton-market-trenton",
+        "model": "a520bac47eed19287ec815f532672f431b8a00f91d289c479882604af86e1d34",
+        "note": "The blue market canopy wraps the corner. The clearer angle confirms the red storefront uphill and the wider opening to its left. The rear of the Trenton wall remains approximate."
+      },
+      "view": "Street view from Jackson facing Trenton"
     }
   ]
 }

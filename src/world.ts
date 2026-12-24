@@ -373,6 +373,7 @@ import { upperMore, upperMoreSite } from './upperMore'
 import { taylorWest } from './taylorWest'
 import { southernRow } from './southernRow'
 import { pacificWalls } from './pacificWalls'
+import { nobRow6, nobRow6Canopies, nobRow6Site } from './nobRow6'
 import { nobRow5, nobRow5Site } from './nobRow5'
 import { nobRow4, nobRow4Site } from './nobRow4'
 import { pacificRow, pacificRowSite } from './pacificRow'
@@ -937,6 +938,7 @@ function architecture(
         bernalNext(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bradfordEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        nobRow6(batch, item, near, near && nobRow6Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         nobRow5(batch, item, near, near && nobRow5Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         nobRow4(batch, item, near, near && nobRow4Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         pacificRow(batch, item, near, near && pacificRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
@@ -2527,6 +2529,7 @@ export class CityWorld {
     }
     if (near) {
       const limits = canopyLimits(this.planting.young?.[key]) ?? new Map<string, number>()
+      if (key === '0_-2') nobRow6Canopies(limits)
       if (key === '-2_-1') {
         limits.set('-337.63,-210.9', 0.47)
         for (const x of [-311.3, -316, -320.3]) limits.set(x + ',-208.4', 0.58)

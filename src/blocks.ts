@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750113001001',
+    image: 'powellgreen',
+    title: 'Green awning',
+    note: 'The low frontage has blue trim above a deep green awning. The door glass stops below it.',
+    id: '0109266',
+    shot: '3694186980889547',
+  },
+  {
+    code: '060750113001001',
+    image: 'powellbaby',
+    title: 'Yellow store sign',
+    note: 'The storefront sits between two gated openings. A central fire escape crosses the upper windows.',
+    id: '0026509',
+    shot: '1063209409130070',
+  },
+  {
+    code: '060750113001001',
+    image: 'jackson890',
+    title: '890 Jackson',
+    note: 'Recessed glazing and a brick base mark the office entrance. The service door opens onto Powell.',
+    id: '0025228',
+    shot: '2572175236463442',
+  },
+  {
+    code: '060750113001001',
+    image: 'adelegate',
+    title: 'Adele Court gate',
+    note: 'Green trim and a pale fire escape stand above an arched entry between the shops.',
+    id: '0014565',
+    shot: '3972819936343244',
+  },
+  {
+    code: '060750113001001',
+    image: 'trentonmarket',
+    title: 'Market at Trenton',
+    note: 'Two projecting signs and the canopy replace a plain ground floor. Removed two misplaced trees.',
+    id: '0013978',
+    shot: '1959310691502847',
+  },
+  {
     code: '060750108002000',
     image: 'pacifichimmeltimber',
     title: 'Himmelmann timber bays',
