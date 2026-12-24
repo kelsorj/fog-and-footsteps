@@ -7,6 +7,7 @@ import {
   type Sites,
   auditBlocks,
   signedOff,
+  reviewQueue,
   labels,
   type AuditBlock,
   type Geography,
@@ -2689,6 +2690,16 @@ async function start() {
     num(boundary.reduce((n, b) => n + b.rows.length, 0)) +
     ' buildings. Blocks with five checks for every building · ' +
     num(all.filter((b) => b.rows.length && b.rows.length === b.passed).length)
+  const queues = new Map(all.map((b) => [b.code, reviewQueue(b, complete(b))]))
+  for (const [value, title] of [
+    ['perimeter', 'Buildings passed, block open'],
+    ['near', '1–2 buildings left'],
+  ]) {
+    const count = all.filter((b) => queues.get(b.code) === value).length
+    status.add(new Option(title + ' · ' + num(count) + ' blocks', value))
+  }
+  const initial = new URLSearchParams(location.search).get('queue')
+  if (initial === 'perimeter' || initial === 'near') status.value = initial
   status.add(new Option('Park property · ' + num(all.filter((b) => b.parks?.length).length) + ' blocks', 'park'))
   status.add(
     new Option('Curb mismatch · ' + num(all.filter((b) => b.nodes?.some(discrepancy)).length) + ' blocks', 'curb'),
@@ -2702,6 +2713,7 @@ async function start() {
   const size = 10
   let selected = location.hash.slice(1) || changes[0].code
   let list: AuditBlock[] = []
+  let shownBlock = ''
   function render() {
     const block = list.find((b) => b.code === selected)
     const results = el('results'),
@@ -2750,7 +2762,15 @@ async function start() {
           : 'No game buildings · ') + (complete(block) ? 'Signed off' : 'Block open')
       : 'Try another street or clear the filters.'
     if (!block) return
-    history.replaceState(null, '', '#' + selected)
+    const url = new URL(location.href)
+    url.hash = selected
+    if (status.value === 'perimeter' || status.value === 'near') url.searchParams.set('queue', status.value)
+    else url.searchParams.delete('queue')
+    history.replaceState(null, '', url)
+    if (shownBlock !== selected) {
+      const comparison = changes.find((c) => c.code === selected)
+      if (comparison) show(comparison)
+    }
     if (block.nodes?.length) {
       const count = block.nodes.filter(discrepancy).length
       const details = node('details', '')
@@ -2800,6 +2820,7 @@ async function start() {
     list = all.filter((b) => {
       const state = status.value
       if (
+        ((state === 'perimeter' || state === 'near') && queues.get(b.code) !== state) ||
         (state === 'empty' && b.rows.length) ||
         (state === 'curb' && !b.nodes?.some(discrepancy)) ||
         (state === 'park' && !b.parks?.length) ||
@@ -2827,6 +2848,7 @@ async function start() {
     render()
   }
   function show(c: (typeof changes)[number]) {
+    shownBlock = c.code
     el('title').textContent = c.title
     el('change').textContent = c.note
     for (const side of ['before', 'after']) {
@@ -2852,7 +2874,7 @@ async function start() {
     b.dataset.view = c.image
     b.textContent = c.title
     b.onclick = () => {
-      search.value = area.value = status.value = ''
+      if (!list.some((block) => block.code === c.code)) search.value = area.value = status.value = ''
       selected = c.code
       show(c)
       filter()

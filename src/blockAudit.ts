@@ -112,6 +112,14 @@ export function attachSites(blocks: Map<string, AuditBlock>, sites: Sites) {
   return properties
 }
 
+// These are work queues. A building pass alone never signs off a block.
+export function reviewQueue(block: AuditBlock, complete: boolean) {
+  if (complete || !block.passed) return
+  const remaining = block.rows.length - block.passed
+  if (remaining === 0) return 'perimeter'
+  if (remaining === 1 || remaining === 2) return 'near'
+}
+
 type Signoff = {
   ids: string[]
   inspected: string

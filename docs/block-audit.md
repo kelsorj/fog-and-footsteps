@@ -2,6 +2,8 @@
 
 [Open the tracker](http://127.0.0.1:5175/blocks.html) and search by street, building ID, park or Census block. Each building row opens the matching [street survey](city-survey.md). The filters select blocks with at least one match. The right panel always shows the whole block so the outstanding work stays visible.
 
+The [perimeter queue](http://127.0.0.1:5175/blocks.html?queue=perimeter) lists open blocks with every recorded building checked. The [short building queue](http://127.0.0.1:5175/blocks.html?queue=near) lists blocks in progress with one or two buildings left. Both exclude signed blocks and blocks without any building passes.
+
 ## What counts
 
 1. Inspect a dated, identifiable street photograph next to the same view in the game. Compare use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Fix mismatches and repeat the comparison. Record the source, original and current captures and all five observations in the street log. Count each building once. Street leads, overhead imagery, geometry tests and automatic appearance changes cannot grant a pass.

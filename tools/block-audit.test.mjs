@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { test } from 'node:test'
 import { readFileSync, statSync } from 'node:fs'
 import { gunzipSync } from 'node:zlib'
-import { attachSites, auditBlocks, signedOff } from '../src/blockAudit.ts'
+import { attachSites, auditBlocks, reviewQueue, signedOff } from '../src/blockAudit.ts'
 import { streetCheck } from '../src/streetEvidence.ts'
 
 test('block change log counts verified buildings independently of published pictures', () => {
@@ -128,4 +128,15 @@ test('each tracker comparison owns its before and after files', () => {
     }
   }
   assert.ok(images.size > 0)
+})
+
+test('review queues exclude empty, untouched and signed blocks and keep perimeter work open', () => {
+  const block = (total, passed) => ({ rows: Array(total), passed })
+  assert.equal(reviewQueue(block(0, 0), false), undefined)
+  assert.equal(reviewQueue(block(1, 0), false), undefined)
+  assert.equal(reviewQueue(block(8, 8), false), 'perimeter')
+  assert.equal(reviewQueue(block(8, 8), true), undefined)
+  assert.equal(reviewQueue(block(8, 7), false), 'near')
+  assert.equal(reviewQueue(block(8, 6), false), 'near')
+  assert.equal(reviewQueue(block(8, 5), false), undefined)
 })
