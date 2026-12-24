@@ -425448,18 +425448,18 @@
         "revision": "van-ness-harris-a0",
         "model": "977b092a499f9bbddeb3c816d25e070de7d9ec470b6a85ec4ac56e56847fe213",
         "note": "The Pacific entrance and carpet retain their positions after setting the Van Ness wall back.",
-        "alignedBaseline": {
+        "previousCamera": {
+          "source": "48570d0a43729a5192d1679a6792c422f8ebdc72226391a654351f9b52afd939",
+          "x": -1143.17,
+          "z": -501,
+          "yaw": -1.6310481
+        },
+        "previousRender": {
           "baseline": "d28f6abae829e8af10337e9d97247e9d48f99469",
           "model": "8d4f579183f4e6270039750fa55549777fef24ea040897a1cf8f48a572a30daf",
           "photo": "4ac8aba6a99d150585bae8bb3cc2ee764c733c28a238799c645c2ee78d6039cc",
           "source": "48570d0a43729a5192d1679a6792c422f8ebdc72226391a654351f9b52afd939",
           "date": "2022-06-09",
-          "yaw": -1.6310481
-        },
-        "registration": {
-          "source": "48570d0a43729a5192d1679a6792c422f8ebdc72226391a654351f9b52afd939",
-          "x": -1143.17,
-          "z": -501,
           "yaw": -1.6310481
         }
       },
@@ -425550,18 +425550,18 @@
         "revision": "van-ness-harris-a2",
         "model": "ba60630147d88a217e3d216eb14162b729b9006d73372870b17df88e1c48a430",
         "note": "The corner meets Pacific at x −1152.05. The diagonal wall now has a framed menu beside the hooded entrance. The two street angles do not resolve the exact recess or the second frame.",
-        "alignedBaseline": {
+        "previousCamera": {
+          "source": "ef59f14c9bc54471d18f5b22711bacd3ed5071bdfb92ef1f8f1f427d93f7bdb9",
+          "x": -1157.9,
+          "z": -501.09,
+          "yaw": -1.2170456
+        },
+        "previousRender": {
           "baseline": "d28f6abae829e8af10337e9d97247e9d48f99469",
           "model": "10246e05c4bcf02d15a6ea65fdd4cd0356b8ac80b6478fbb47e414888966df3f",
           "photo": "ce3eb185b2cb6903b6a7e505e6d5417bf56a09b00e299f2bb2d96890a211e8ae",
           "source": "ef59f14c9bc54471d18f5b22711bacd3ed5071bdfb92ef1f8f1f427d93f7bdb9",
           "date": "2022-06-09",
-          "yaw": -1.2170456
-        },
-        "registration": {
-          "source": "ef59f14c9bc54471d18f5b22711bacd3ed5071bdfb92ef1f8f1f427d93f7bdb9",
-          "x": -1157.9,
-          "z": -501.09,
           "yaw": -1.2170456
         }
       },
@@ -425587,18 +425587,18 @@
         "revision": "van-ness-harris-a3",
         "model": "fb33c194f1d0ced78a6688d9b58b611b6609b95515ba9c31c929249775d11dcb",
         "note": "The eastern service entrance and canopy are unchanged. The diagonal is farther west, outside the center of this view.",
-        "alignedBaseline": {
+        "previousCamera": {
+          "source": "a7140bec9bb2620b5b22243467dc26cd8d300739163ee594e627c466f34e9bb3",
+          "x": -1139.75,
+          "z": -501.06,
+          "yaw": -1.5066322
+        },
+        "previousRender": {
           "baseline": "d28f6abae829e8af10337e9d97247e9d48f99469",
           "model": "c3c68f935ab5da86cf20785b806a9802de79e09092b4da08b0d096c54a2f3497",
           "photo": "1fedf8ddb91339796602a2ad3adfc5f84ebaf24b539c85bdca7839466709de64",
           "source": "a7140bec9bb2620b5b22243467dc26cd8d300739163ee594e627c466f34e9bb3",
           "date": "2022-06-09",
-          "yaw": -1.5066322
-        },
-        "registration": {
-          "source": "a7140bec9bb2620b5b22243467dc26cd8d300739163ee594e627c466f34e9bb3",
-          "x": -1139.75,
-          "z": -501.06,
           "yaw": -1.5066322
         }
       },
@@ -425624,18 +425624,18 @@
         "revision": "van-ness-harris-a4",
         "model": "efad35c4664a5a61505ed5b49742269e0a856c1b212318629225e5ff9bb23d5d",
         "note": "The service entrance beside the gray building stays in place.",
-        "alignedBaseline": {
+        "previousCamera": {
+          "source": "d2ec95dd531271ad7dfcf31fba6407990dbe6c62c713dd2319ce302c32c0e2e3",
+          "x": -1124.89,
+          "z": -501.02,
+          "yaw": -1.7219599
+        },
+        "previousRender": {
           "baseline": "d28f6abae829e8af10337e9d97247e9d48f99469",
           "model": "3af80ec8dd261a288a135794e912ae8cdaff78af014a6a62b7c4b6cf43fa2847",
           "photo": "a46b9900d656a400643bf9f86eeabc9f11e2eaf09d035f64535e6e960b680883",
           "source": "d2ec95dd531271ad7dfcf31fba6407990dbe6c62c713dd2319ce302c32c0e2e3",
           "date": "2022-06-09",
-          "yaw": -1.7219599
-        },
-        "registration": {
-          "source": "d2ec95dd531271ad7dfcf31fba6407990dbe6c62c713dd2319ce302c32c0e2e3",
-          "x": -1124.89,
-          "z": -501.02,
           "yaw": -1.7219599
         }
       },
@@ -425661,18 +425661,18 @@
         "revision": "van-ness-harris-a5",
         "model": "3fd42dd3c9889dd07b49f32ef46a9d328c5c5d60b86ceeb184ff8c5e6575f75d",
         "note": "The wall under the two blind hoods sits at x −1154.87. The uphill line from z −588 now clears the former stop at z −529.04. The curb trees remain outside this adjustment.",
-        "alignedBaseline": {
+        "previousCamera": {
+          "source": "fece350b303d811ffd83e3014f4a9b6448ec34c355aff2c343fd2622ad74e2ba",
+          "x": -1164.22,
+          "z": -529.89,
+          "yaw": 0.1938318
+        },
+        "previousRender": {
           "baseline": "d28f6abae829e8af10337e9d97247e9d48f99469",
           "model": "9c204130631c6a30afe975ad858ef982f9d56a53e8dce10793a6ad9a36ef8c41",
           "photo": "7da035d15b82f619a576541c7a52d6e6d04eb4da800bf5c54bcd267795185750",
           "source": "fece350b303d811ffd83e3014f4a9b6448ec34c355aff2c343fd2622ad74e2ba",
           "date": "2022-06-09",
-          "yaw": 0.1938318
-        },
-        "registration": {
-          "source": "fece350b303d811ffd83e3014f4a9b6448ec34c355aff2c343fd2622ad74e2ba",
-          "x": -1164.22,
-          "z": -529.89,
           "yaw": 0.1938318
         }
       },
@@ -425698,18 +425698,18 @@
         "revision": "van-ness-harris-a6",
         "model": "1e228b1c011ab7012e5cfbf1d17d9a506fa51b8c3bf9367489782765b0154441",
         "note": "The ground wall and the green awnings move back together. A continuous walking line is clear beneath the curtained windows. The street trees are not present in this rendering.",
-        "alignedBaseline": {
+        "previousCamera": {
+          "source": "4bb249dc0ee3375e2f981bcdb775afbde31135b3a42210a409d68cbf9f17051a",
+          "x": -1164.17,
+          "z": -518.69,
+          "yaw": -0.0508877
+        },
+        "previousRender": {
           "baseline": "d28f6abae829e8af10337e9d97247e9d48f99469",
           "model": "6362c0a65f0c8312f941d81260f04d19613a93c8547fee4fe9114336f8f5a25e",
           "photo": "708a2e9d360d77fe04c47c56be10531d1734abfce6656191593478aad6dd595b",
           "source": "4bb249dc0ee3375e2f981bcdb775afbde31135b3a42210a409d68cbf9f17051a",
           "date": "2022-06-09",
-          "yaw": -0.0508877
-        },
-        "registration": {
-          "source": "4bb249dc0ee3375e2f981bcdb775afbde31135b3a42210a409d68cbf9f17051a",
-          "x": -1164.17,
-          "z": -518.69,
           "yaw": -0.0508877
         }
       },
@@ -425735,18 +425735,18 @@
         "revision": "van-ness-harris-a7",
         "model": "a34b49ac6c034acfa7e592de079009a2c32d29587d0013b808d0591e731be2e7",
         "note": "The framed menu and hooded corner door occupy separate parts of the diagonal face beneath the restaurant name. The door is accessible from the angle between the two sidewalks.",
-        "alignedBaseline": {
+        "previousCamera": {
+          "source": "c809b99963dfbf443ac0166746d05b0f33b75455abe947d5a5243ebe49402f90",
+          "x": -1164.01,
+          "z": -510.09,
+          "yaw": -0.0387585
+        },
+        "previousRender": {
           "baseline": "d28f6abae829e8af10337e9d97247e9d48f99469",
           "model": "f2a8611083890e6922e442bb7a6afd5eea91c26b06556714f6cf8df07f0306cc",
           "photo": "1cc40004ca1f454530f12ddd4f4608dd845858fc4f215110e241132b756c9520",
           "source": "c809b99963dfbf443ac0166746d05b0f33b75455abe947d5a5243ebe49402f90",
           "date": "2022-06-09",
-          "yaw": -0.0387585
-        },
-        "registration": {
-          "source": "c809b99963dfbf443ac0166746d05b0f33b75455abe947d5a5243ebe49402f90",
-          "x": -1164.01,
-          "z": -510.09,
           "yaw": -0.0387585
         }
       },
@@ -429311,7 +429311,7 @@
       "photo": "e136e635db223c1f90a23bf74a5d509cc458a2f053dd7a222d2830459325dbef",
       "model": "59c1c56f245b995c7fa076d71a63adae50e7f14d453025a1b73b3971d8975123",
       "yaw": 1.2375092540835952,
-      "view": "Jackson facing the drive",
+      "view": "Jackson facing the drive (920.8, -397.1 m)",
       "note": "A flat residential front fills the planted area in the middle of the drive.",
       "finding": "mismatch",
       "recheck": {
@@ -429329,7 +429329,7 @@
       "photo": "c1299571442aef46eabfc4a728b0f349b9fb49ce91b3e065187583ec14cdda64",
       "model": "e33d6bd2f4a3804b5ef565d0fb748c3d0e3d0ef994fcf3c1c0b582fcfff9025a",
       "yaw": 1.4555157789213757,
-      "view": "Jackson facing the drive",
+      "view": "Jackson facing the drive (923.7, -404.5 m)",
       "note": "A flat residential front fills the planted area in the middle of the drive.",
       "finding": "mismatch",
       "recheck": {
@@ -429347,7 +429347,7 @@
       "photo": "285553a184b18759869dd72f31538edce241c0d979994f9dd2b5025bccb6b8a1",
       "model": "e3a47ec582c417e3ce9db63c45fb5c9cdddb27f39baaa0c68544d5880183046d",
       "yaw": 1.6748869733830076,
-      "view": "Jackson facing the drive",
+      "view": "Jackson facing the drive (928.1, -396.9 m)",
       "note": "A flat residential front fills the planted area in the middle of the drive.",
       "finding": "mismatch",
       "recheck": {
@@ -429365,7 +429365,7 @@
       "photo": "d30c88c0c6f921822387fbc57dbce319c9496dfe4a57afe5676f1be7f24aa811",
       "model": "e9cdd91ae8e8cc82f2d60abb4384fae457f3e9fe318ad56182552eccc0512307",
       "yaw": 1.9714899849303893,
-      "view": "Jackson facing the drive",
+      "view": "Jackson facing the drive (933.1, -396.8 m)",
       "note": "A flat residential front fills the planted area in the middle of the drive.",
       "finding": "mismatch",
       "recheck": {
@@ -429383,7 +429383,7 @@
       "photo": "0ed7778ab68b96ce84b774c08d7012a43c183472342286dc04b5dabe76b5d2fa",
       "model": "27689be7305b67bf45824b152cd3ba6a0bafa4c6983e7bf414eac6640d6326e2",
       "yaw": 2.097880865017284,
-      "view": "Jackson facing the drive",
+      "view": "Jackson facing the drive (935.9, -397.3 m)",
       "note": "A flat residential front fills the planted area in the middle of the drive.",
       "finding": "mismatch",
       "recheck": {
@@ -429401,7 +429401,7 @@
       "photo": "f0aea65095cf5a34972db5d182e5ab3dc8456ebd3209475539f9ef38d5515177",
       "model": "6075aa83d05690df13b7280ebde8bbba21b4e65f13f0b2a095badc4cab3c9385",
       "yaw": 0.846419996073529,
-      "view": "Jackson facing Vista North",
+      "view": "Jackson facing Vista North (936.9, -404.4 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
@@ -429419,7 +429419,7 @@
       "photo": "3bedfb73edba051a138c1ade84ee882b06748a989cd96313d8e744f03792089a",
       "model": "fdbdcccfc357c015e5e1b325ddbdd21c706baea5adf818c405801e17e0b63d83",
       "yaw": 0.9252780749986664,
-      "view": "Jackson facing Vista North",
+      "view": "Jackson facing Vista North (938.6, -404.8 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
@@ -429437,7 +429437,7 @@
       "photo": "d68f1be474a784b72c50b352e79cb43e59735bd7fa2fe8badbe0130bd0cde3fb",
       "model": "5e2b52dff35c527d21dfde7bc4b5deb0e112df5c60e0e54d47371416e5a4d1ef",
       "yaw": 1.1250560079302134,
-      "view": "Jackson facing Vista North",
+      "view": "Jackson facing Vista North (941.2, -408.4 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
@@ -429455,7 +429455,7 @@
       "photo": "4c5f3f6e52be6745a3147992ab8b50f99234d7cda76bfa7031dff7c29fa2e4fb",
       "model": "78157e9f61c61c35db90f76afabf06478127f86a4deef5cb9e3249b8bbb27bba",
       "yaw": 1.3316992126666196,
-      "view": "Jackson facing Vista North",
+      "view": "Jackson facing Vista North (945.9, -407.8 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
@@ -429473,7 +429473,7 @@
       "photo": "a17b17874f7dfd480180071a4208845f925de2ff20002281c3176ea3aee3e54f",
       "model": "9c94011b8b29bb5b3660fca99a8f57f5a7cd0e3374d9316d4b5833a423f4c707",
       "yaw": 1.609574691498647,
-      "view": "Jackson facing Vista North",
+      "view": "Jackson facing Vista North (951.2, -407.3 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
@@ -429491,7 +429491,7 @@
       "photo": "bfbbec2433f650cb8f5a05288a5cc2d2fecb226a1b2678d6cbe6b068d2d6d940",
       "model": "8e338bf1492b7b5f47a55872dd6aa90aaa537f08fd35112133349e2fcf17da1a",
       "yaw": 1.7861348968895747,
-      "view": "Jackson facing Vista North",
+      "view": "Jackson facing Vista North (953.9, -404.6 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
@@ -429509,7 +429509,7 @@
       "photo": "4c888d3392bb9f8d9c6954516ff6051ed77a750b79124f30cf4b0f5725cad0fc",
       "model": "f84d9964fc8e642e1ef34de0292decab1b276e861937e774d05b3b2b1817dff8",
       "yaw": 2.1001333169120415,
-      "view": "Jackson facing Vista North",
+      "view": "Jackson facing Vista North (961.4, -407.7 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
@@ -429527,7 +429527,7 @@
       "photo": "19cf1a2250032a40df502634036e64bf216e1d842b0402778e6feec72f885d5a",
       "model": "8b7b6a36bcfac01295a7b1e26b57761386385d563e14709e0378514a706b1db0",
       "yaw": 1.417869186471796,
-      "view": "Front Street looking south",
+      "view": "Front Street looking south (925.6, -553.0 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
@@ -429545,7 +429545,7 @@
       "photo": "1854c2f71350d89e79bb816039c278ade1d2b60755a2553b2cb4c232598ceb11",
       "model": "71c78621c5d6300dd78458642764ac68db0945c7b8e58d9418599718c297adfa",
       "yaw": 1.3904811795388388,
-      "view": "Front Street looking south",
+      "view": "Front Street looking south (926.3, -523.3 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
@@ -429563,7 +429563,7 @@
       "photo": "52d71acf64cf11f5f3189bbe8ad1b30e37e03c58d25213a5f983286f7533d068",
       "model": "a89070ddf2a3307003003d1a971d439b073cbdc25422750bb5859f4efbbaea51",
       "yaw": 1.3156871533360504,
-      "view": "Front Street looking south",
+      "view": "Front Street looking south (926.4, -482.5 m)",
       "note": "A solid blue glass office wall replaces the arcade and residential tower.",
       "finding": "mismatch",
       "recheck": {
