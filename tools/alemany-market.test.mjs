@@ -107,18 +107,20 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
         checkPath(w, mid, -1, depth + 1, 1.1, 'passage after ' + after)
         continue
       }
-      const observed = !wide && i < 4
+      const observed = !wide && i < 9
       if (observed) {
         // The numbered block is in front of the partition. Both side
         // openings are accessible, including the one next to short #2.
         const quarter = (end - start) / 4
-        checkPath(w, start + (i ? quarter : 1.69), -0.5, depth + 0.5, 0.34, 'before ' + stalls[1])
+        const opening = stalls[0] === 2 ? 1.69 : stalls[0] === 18 ? 1.605 : quarter
+        checkPath(w, start + opening, -0.5, depth + 0.5, 0.34, 'before ' + stalls[1])
         checkPath(w, end - quarter, -0.5, depth + 0.5, 0.34, 'after ' + stalls[1])
       } else {
         checkPath(w, mid, -0.5, depth + 0.5, 0.31, 'opening between ' + stalls.join(' and '))
       }
       // Each stall has its own counter facing the common aisle.
-      const centers = observed ? [i ? start : start + 0.71, mid] : [(start + mid) / 2, (mid + end) / 2]
+      const offset = stalls[0] === 2 ? 0.71 : stalls[0] === 18 ? 0.41 : 0
+      const centers = observed ? [start + offset, mid] : [(start + mid) / 2, (mid + end) / 2]
       for (const [j, number] of stalls.entries()) {
         const u = centers[j]
         assert.ok(blocked(w, u, counter), 'missing counter ' + number)
@@ -133,6 +135,15 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
   // Compare the two facing passages in one surveyed frame. Test the
   // continuous path across both buildings as well as each local opening.
   const [long, short] = roofs
+  // The elevated slab carries vendor parking labels 1, 3, 5, 7.
+  // Keep both sides and the end approach clear of its collider.
+  for (const [i, u] of [-11, -7.8, -4.6, -1.4].entries()) {
+    assert.equal(measuredRoof(short.lot, ...point(short.w, u, -5.35)), 7.42 + 0.03 * i)
+    assert.ok(blocked(short.w, u, 5.35))
+    assert.ok(!blocked(short.w, u, 3.7))
+    assert.ok(!blocked(short.w, u, 7.05))
+  }
+  checkPath(short.w, -13.2, 0, 9, 0.37, 'around vendor platform')
   const { w } = long
   const along = ([x, z]) => (x - w.x) * w.dx + (z - w.z) * w.dz
   const across = ([x, z]) => (x - w.x) * w.dz - (z - w.z) * w.dx
@@ -143,7 +154,7 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
   checkPath(w, (a + b) / 2, -1, across(short.lot.p[0]) + 1, 1, 'shared crossing')
 })
 
-test('Alemany places the first eight white numbers on low counter faces and keeps the other plates high', async (t) => {
+test('Alemany places sixteen white numbers on low counter faces and marks vendor parking separately', async (t) => {
   const server = await scene(t)
   const { Batch } = await server.ssrLoadModule('/src/geometry.ts')
   const { openRoof } = await server.ssrLoadModule('/src/openRoofs.ts')
@@ -161,16 +172,19 @@ test('Alemany places the first eight white numbers on low counter faces and keep
       assert.ok(!distant.surfaces.has('alemany-art'))
       const { xyz, uv } = b.surfaces.get('alemany-art')
       const heights = []
-      let fluted = 0
+      let fluted = 0,
+        parking = 0
       for (let i = 0; i < uv.length; i += 8) {
         const span = uv[i + 2] - uv[i]
         if (Math.abs(span - 62 / 1024) < 1e-6) heights.push(xyz[(i / 8) * 12 + 1] - 7)
-        if (span > 0.6) fluted++
+        if (Math.abs(span - 318 / 1024) < 1e-6) fluted++
+        if (Math.abs(span - 30 / 1024) < 1e-6) parking++
       }
       assert.equal(heights.length, stalls)
-      assert.equal(fluted, wide ? 0 : 4)
+      assert.equal(fluted, wide ? 0 : 9)
+      assert.equal(parking, wide ? 4 : 0)
       heights.forEach((height, i) => {
-        if (!wide && i < 8) assert.ok(height > 0.25 && height < 0.29)
+        if (!wide && i < 16) assert.ok(height > 0.25 && height < 0.29)
         else assert.ok(height > 2)
       })
     }

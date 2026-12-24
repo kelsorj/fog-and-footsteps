@@ -18,6 +18,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750254023006',
+    image: 'alemanyparking',
+    title: 'Vendor parking',
+    note: 'The parking platform has marked faces at spaces 1, 3, 5 and 7.',
+    walk: './#walk--985_6115',
+    shot: '3405285859697736',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanysecond',
+    title: 'Counters 18 to 32',
+    note: 'The next eight counters now have low front numbers, dark caps and a corrugated awning.',
+    walk: './#walk--979_6108',
+    shot: '500303021152953',
+  },
+  {
     code: '060750113002004',
     image: 'clubpowell',
     title: 'University Club',

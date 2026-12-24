@@ -9,6 +9,7 @@ import { artwork } from './waterfrontGeometry'
 const blue = 0x42749a
 const stone = 0xba9981
 const lip = 0xe1c676
+const paintedCounters = 16
 
 // Thirteen illustrations and the stall plates share one close-range sheet.
 function paint(g: CanvasRenderingContext2D) {
@@ -21,27 +22,31 @@ function paint(g: CanvasRenderingContext2D) {
   g.scale(0.75, 0.75)
   for (let i = 0; i < 86; i++) {
     const [x, y] = plate(i)
-    if (i >= 8) {
+    if (i >= paintedCounters) {
       g.fillStyle = '#173446'
       g.fillRect(x, y, 64, 32)
       g.fillStyle = '#f5e6b5'
       g.fillRect(x + 4, y + 3, 56, 26)
     }
-    g.fillStyle = i < 8 ? '#fff8ea' : '#183242'
+    g.fillStyle = i < paintedCounters ? '#fff8ea' : '#183242'
     g.textAlign = 'center'
     g.font = 'bold 23px sans-serif'
     g.fillText(String(i < 54 ? 2 * i + 2 : 9 + (i - 54) * 2), x + 32, y + 24)
   }
-  // The unused end of the last number strip holds the fluted awning.
+  // The remaining strip holds the fluted awning and parking stencils.
   const [start, row] = plate(86)
-  for (let x = start; x < 1024; x += 16) {
+  for (let x = start; x < 704; x += 8) {
     g.fillStyle = '#c9cbcc'
-    g.fillRect(x, row, 16, 32)
+    g.fillRect(x, row, 8, 32)
     g.fillStyle = '#899196'
-    g.fillRect(x, row, 6, 32)
+    g.fillRect(x, row, 3, 32)
     g.fillStyle = '#e8e9e9'
-    g.fillRect(x + 6, row, 3, 32)
+    g.fillRect(x + 3, row, 1.5, 32)
   }
+  g.fillStyle = '#292d30'
+  for (let i = 0; i < 4; i++) g.fillText(String(1 + i * 2), 720 + 32 * i, row + 24)
+  g.font = 'bold 9px sans-serif'
+  for (const [i, word] of ['VENDOR', 'PARKING', 'ONLY'].entries()) g.fillText(word, 864, row + 9 + i * 10)
   for (let j = 0; j < 13; j++) {
     g.save()
     g.translate((j % 4) * 256, Math.floor(j / 4) * 256)
@@ -206,6 +211,37 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       ])
   }
   const edge = wide ? w : new Wall(b, ...point(w, w.len, -depth), ...point(w, 0, -depth))
+  // Mapillary 3405285859697736 shows a continuous loading platform
+  // outside the blue roof. The 2023 surface rises from 7.42 to 7.51 m.
+  if (wide) {
+    const rail = new Wall(b, ...point(w, 0.15, -6.68), ...point(w, -12.55, -6.68))
+    for (let i = 0; i < 4; i++) {
+      const span = rail.len / 4
+      const mid = (i + 0.5) * span
+      const top = 7.42 + i * 0.03
+      solid(-12.55 + mid, 5.36, span, 2.64, base, top, 0x9c9082)
+      if (!near) continue
+      const at = rail.len - mid
+      rail.ledge(0xe7e8e3, at, top - 0.17, span, 0.31, 0.051, 0.025)
+      rail.ledge(0x393638, at, top - 0.34, span, 0.04, 0.08, 0.04)
+      for (const dx of [-1.23, -0.62, 0.32, 1.3]) rail.ledge(0x393638, at + dx, top - 0.19, 0.037, 0.037, 0.025, 0.056)
+      if (detail) {
+        const u = 704 + 32 * i
+        rail.face(key, 0xffffff, at - 0.16, top - 0.24, 0.22, 0.23, 0.06, [
+          (u + 1) / 1024,
+          1 / 1024,
+          (u + 31) / 1024,
+          31 / 1024,
+        ])
+        rail.face(key, 0xffffff, at + 0.49, top - 0.296, 0.65, 0.26, 0.06, [
+          834 / 1024,
+          1 / 1024,
+          894 / 1024,
+          31 / 1024,
+        ])
+      }
+    }
+  }
   for (let i = 0; i <= count; i++) {
     const u = bays[i]?.start ?? w.len - 0.28,
       h = roofAt(u)
@@ -255,12 +291,15 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     // At the Tompkins end, photos 129652385855477 and 370027671003580
     // show the front of each partition behind a numbered counter. The
     // first counter is shorter and butts against the end wall.
-    const observed = !wide && stalls.length > 0 && stalls[0] <= 14
+    // 3405285859697736 and 500303021152953 continue the same details
+    // past the crossing to 32, where the parked truck obscures the row.
+    const observed = !wide && stalls.length > 0 && stalls[0] <= paintedCounters * 2
+    const awning = observed || (!wide && i === 4)
     if (near) {
       for (const edge of [0.05, depth - 0.05])
         w.ledge(wide ? blue : 0xb6b8b5, mid, top - 0.15, end - x, 0.33, 0.105, -edge)
-      if (!wide && !observed) w.ledge(lip, mid, top - 0.07, end - x, 0.12, 0.12, -depth)
-      if (observed && detail) {
+      if (!wide && !awning) w.ledge(lip, mid, top - 0.07, end - x, 0.12, 0.12, -depth)
+      if (awning && detail) {
         const [a, v] = plate(86)
         b.quad(
           key,
@@ -269,14 +308,15 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
           w.pt(x, top - 0.54, -depth - 0.76),
           w.pt(x, top - 0.02, -depth - 0.06),
           w.pt(end, top - 0.02, -depth - 0.06),
-          [(a + 1) / 1024, 1 / 1024, 1023 / 1024, 1 - (v + 1) / 1024],
+          [(a + 1) / 1024, 1 / 1024, 703 / 1024, 1 - (v + 1) / 1024],
         )
       }
     }
     for (const [j, number] of stalls.entries()) {
       const stub = observed && number === 2
-      const width = stub ? 1.2 : observed && number === 4 ? 2.04 : run * 0.36
-      const cx = observed ? u + (stub ? 0.105 + width / 2 : (j * run) / 2) : u + run * (j ? 0.76 : 0.24)
+      const width = stub ? 1.2 : number === 4 ? 2.04 : number === 18 ? 1.64 : run * 0.36
+      const offset = stub ? 0.105 + width / 2 : number === 18 ? 0.41 : (j * run) / 2
+      const cx = observed ? u + offset : u + run * (j ? 0.76 : 0.24)
       const v = wide ? depth * 0.34 : depth - 0.98
       const ground = b.at(...point(w, cx, -v))
       const height = observed ? 0.47 : 0.345
