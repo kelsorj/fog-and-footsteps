@@ -407755,6 +407755,212 @@
       "yaw": 1.45453,
       "note": "The Sacramento side has pale faceted bays above a dark base and a stair in the uphill gap. The model extends the windowed wall to grade and leaves that gap open. Confirm which property the stair serves.",
       "finding": "mismatch"
+    },
+    {
+      "id": "0140811",
+      "segment": "3061000",
+      "angle": 4,
+      "baseline": "f4f796bb6616f55002893899d53ad52294da815f",
+      "source": "bdbf325f645ce7a4e876ee592e4929af2530f5273de38b85b0933018d5d15234",
+      "date": "2023-10-10",
+      "photo": "9c0259188a462e3fba13632ead7399135bf4ad69ab73166e104ee93d661ae14e",
+      "model": "75629f128903dbbd5715837c2b2f2ecfdbe68c2ce5330474050aa2258d9e772c",
+      "yaw": 0.17424192026683727,
+      "note": "The dark street image stretched across the wall. The right window and garage ran off the edge and a white cap replaced the brown roof trim.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-olive-grille",
+        "model": "4c55876b400b52af73e2d7ee2f1d7aed924e0b767f5b36f829ee21cf591f4eab",
+        "note": "Rebuilt two white-trimmed sliders, alternating horizontal and vertical siding and a darker ground floor with a grille, diamond trim and green garage. The main roof measures 78.13 m. The grille conceals the inner doorway. Reached the grille at (-882.23, 5444.77) and the garage at (-883.01, 5448.46). Reversed at least 6.96 m from each stop.",
+        "registration": {
+          "source": "bdbf325f645ce7a4e876ee592e4929af2530f5273de38b85b0933018d5d15234",
+          "x": -891.28,
+          "z": 5445.23,
+          "yaw": 0.17424192026683727,
+          "photoYaw": 0.17424192026683727,
+          "zoom": 1,
+          "recordedX": -892.9,
+          "recordedZ": 5445.08
+        }
+      }
+    },
+    {
+      "id": "0131984",
+      "segment": "3061000",
+      "angle": 4,
+      "baseline": "f4f796bb6616f55002893899d53ad52294da815f",
+      "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252",
+      "date": "2023-10-10",
+      "photo": "69e763a5155552f19d55c1fa4d9c056488372b7b5bc8b0d0ec535b7c2829f805",
+      "model": "bd13cea681f676b7abcb9d832ce901ec7be84ea0aeb029f4c30f3cdb64a9f7c0",
+      "yaw": -0.8290313946973066,
+      "note": "A flat, pale wall had a door to the left of a tall window. The little gable, low entrance wing and octagonal opening were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-ochre-cottage",
+        "model": "cf9673567efe81641399db6b23066a9439c32ccb751955a1e23047cef11bf094",
+        "note": "Compared the uphill view with the closer October 2023 photograph. Added ochre boards, a dark gable rising to 76.12 m, a triangular vent and a lower wing with an octagonal window and a level doorstep. The game view now looks across the return, hiding the recessed door. Parked cars obscure part of the threshold in the photograph. The depth of the recess and the side gate need a clearer view. Reached the door at (-885.02, 5455.58). Reversed at least 7.85 m from each stop.",
+        "registration": {
+          "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252",
+          "x": -894.4,
+          "z": 5463.42,
+          "yaw": -0.8290313946973066,
+          "photoYaw": -0.7955524139744801,
+          "zoom": 1.52,
+          "lowRise": true,
+          "recordedX": -898.28,
+          "recordedZ": 5464.42
+        }
+      }
+    },
+    {
+      "id": "0021030",
+      "segment": "3061000",
+      "angle": 4,
+      "baseline": "f4f796bb6616f55002893899d53ad52294da815f",
+      "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252",
+      "date": "2023-10-10",
+      "photo": "a0833882bdaf80c5191fd036e5530438c71ca31a6e18ca0778f9d732aea8cfc8",
+      "model": "96b88fcab2642b31f5d9f51e135efdc2dcf01da89df8673eeeb55b6a5cf123d0",
+      "yaw": 0.1300128650066589,
+      "note": "Five regular window columns and a single flush door hid two distinct fronts within this footprint.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-paired-fronts",
+        "model": "f3e1b4863ce257895f7d1c29fc15d4bc8c6b16d7818e6b5ce088c423b9b2735e",
+        "note": "The nearly level roof is around 76.16 m. Twin angled bays with red tiled edges stand above the left grille and garage. The plainer half has a narrow horizontal window, a shuttered window and two boarded openings of unequal height. Vehicles and stored objects conceal parts of the ground floor, including the base of the left entrance. Reached the grille at (-886.20, 5460.58) and the garage at (-886.90, 5463.68) and the left boarded opening at (-887.90, 5468.17) and the right boarded opening at (-888.57, 5471.18). Reversed at least 6.96 m from each stop.",
+        "registration": {
+          "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252",
+          "x": -896.02,
+          "z": 5464.94,
+          "yaw": 0.1300128650066589,
+          "photoYaw": 0.1300128650066589,
+          "zoom": 1,
+          "recordedX": -898.28,
+          "recordedZ": 5464.42
+        }
+      }
+    },
+    {
+      "id": "0130175",
+      "segment": "3061000",
+      "angle": 4,
+      "baseline": "f4f796bb6616f55002893899d53ad52294da815f",
+      "source": "6c82105deaba8c6b85d774e5fa2893657f8daa235b8bfef7a9a87c2f54ae7973",
+      "date": "2023-10-10",
+      "photo": "4b00403d546bb13566ce2edb7510edfbf9a4f539f1303f04ac813f8596e4d177",
+      "model": "eadbc09d3036173fe5980b8e4a116b3d9a47cd3d9d72dcc64e593f5c55b8e107",
+      "yaw": 0.15344570545546626,
+      "note": "A pale flat-roofed house had a door behind the tree and a wide garage on the right. The steep gable and raised entrance were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-patterned-gable",
+        "model": "9a14a4002ba419b7ebf3f238ade65c88127c998df59961795f3ec1900c5cadb3",
+        "note": "Compared both October 2023 angles. The adjacent cream house view also shows the patterned gable and upper window past the game tree. Rebuilt the projecting lower room, window rail and short stair. The tree species, planting and small trim are simplified.",
+        "registration": {
+          "source": "6c82105deaba8c6b85d774e5fa2893657f8daa235b8bfef7a9a87c2f54ae7973",
+          "x": -896.72,
+          "z": 5475.26,
+          "yaw": 0.15344570545546626,
+          "photoYaw": 0.15344570545546626,
+          "zoom": 1.1,
+          "recordedX": -900.52,
+          "recordedZ": 5474.4
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "9a14a4002ba419b7ebf3f238ade65c88127c998df59961795f3ec1900c5cadb3",
+          "use": "Residential DAGid_27019_20261208. Blue-gray house on the east side of Bradford, between the boarded openings and the cream gabled residence.",
+          "roof": "The steep front gable has a small arched vent near its peak. The median of 18 USGS 2023 returns along the ridge is 77.52 m.",
+          "doors": "Short steps beside the low left projection lead to a dark door with a tall narrow glazed panel. A small window is on the right.",
+          "windows": "A white-trimmed paired slider and short guard sit below the checker pattern. Vertical blue-gray siding and dark horizontal trim divide the lower wall.",
+          "access": "Walked over 63.6 m each way along Bradford. Climbed the short stair to the 69.31 m landing and returned to the street. Reached the stair landing at (-886.92, 5477.91). Reversed at least 6.90 m from each stop."
+        }
+      }
+    },
+    {
+      "id": "0111510",
+      "segment": "3061000",
+      "angle": 4,
+      "baseline": "f4f796bb6616f55002893899d53ad52294da815f",
+      "source": "59eb7ea37a1a62e6da6b5d942c59be43fd5a0163b235d208ae0967bcdc41d7cd",
+      "date": "2023-10-10",
+      "photo": "1e7ec9f9611c6d9305271679661e5d661c0e9faf99f0170d5cb23c59588091c9",
+      "model": "fadb51c96dec933e8107bc94e85b8623b4e4376b8b3d88e09a2318dc16b7438a",
+      "yaw": 0.17977784112781228,
+      "note": "Repeated broad windows and a left ground door replaced the narrow upper lights, ground garage and high entrance at right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-cream-stair",
+        "model": "b77a66ae9a772e5779219f65f56f4bef1c46f0b55899e551a943b86d3b55fbc8",
+        "note": "The cream wall now has a 75.22 m ridge, a square attic window, brown trim, a paneled garage and a stair rising to the right-hand door. The raised sill meets the curb. A hedge covers part of the garage and a car cuts across the foot of the stair. The exact lower panel layout remains uncertain. Reached the garage at (-890.31, 5482.69) and the stair landing at (-888.95, 5486.21). Reversed at least 6.90 m from each stop.",
+        "registration": {
+          "source": "59eb7ea37a1a62e6da6b5d942c59be43fd5a0163b235d208ae0967bcdc41d7cd",
+          "x": -900.33,
+          "z": 5481.92,
+          "yaw": 0.17977784112781228,
+          "photoYaw": 0.17977784112781228,
+          "zoom": 1.15,
+          "recordedX": -903.45,
+          "recordedZ": 5480.64
+        }
+      }
+    },
+    {
+      "id": "0104297",
+      "segment": "3062000",
+      "angle": 4,
+      "baseline": "f4f796bb6616f55002893899d53ad52294da815f",
+      "source": "a202f6d0fe6eab4d8a3f63e62d35ae278a28e680b0d9d06fd2e51ca286264f97",
+      "date": "2023-10-10",
+      "photo": "420a3f310cd92eb315882ba90bea471193f4ec740c565319ad1349ff4ece04fb",
+      "model": "05b1d9c79777ab32ea7398209194af2f217401de846391b030a86cb65153369a",
+      "yaw": 0.14113238636760006,
+      "note": "The stretched photograph cut off part of the left entrance. The stair and the ribbed cap above the windows had no depth.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-ribbed-cap",
+        "model": "cc5c0c6e4fd7b4945789a12738776ef1620bbf4092324cbdee925339186547fb",
+        "note": "Added the brick base, pale garage, light upper walls, dark ribbed roof cap and separate hood above the metal stair. The front roof is near 76.71 m and the higher rear section is near 77.35 m. The shadowed door panels and the line of the lower steps behind the bins remain uncertain. Reached the stair landing at (-890.30, 5491.09) and the garage at (-892.40, 5493.30). Reversed at least 6.96 m from each stop.",
+        "registration": {
+          "source": "a202f6d0fe6eab4d8a3f63e62d35ae278a28e680b0d9d06fd2e51ca286264f97",
+          "x": -908.05,
+          "z": 5489.94,
+          "yaw": 0.14113238636760006,
+          "photoYaw": 0.14113238636760006,
+          "zoom": 1.5,
+          "recordedX": -910.71,
+          "recordedZ": 5488.25
+        }
+      }
+    },
+    {
+      "id": "0131185",
+      "segment": "3062000",
+      "angle": 4,
+      "baseline": "f4f796bb6616f55002893899d53ad52294da815f",
+      "source": "a202f6d0fe6eab4d8a3f63e62d35ae278a28e680b0d9d06fd2e51ca286264f97",
+      "date": "2023-10-10",
+      "photo": "7f2a3271bbeaf080958c0d0ddd078f2a8539c4c66c23695e18fd4e405dd8087e",
+      "model": "db3c5116ead9ac0ab9a752ed68b1a8d369459ed3bb10b0657540efb888fcbc11",
+      "yaw": 0.4985026971292119,
+      "note": "The pale flat wall had a ground door and stacked square windows. It lacked the raised stair, dormer and dark garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-blue-dormer",
+        "model": "257021a4e23e9a0552dfcf11e3ae358ed1bac964b1b023310f31a61d16dde702",
+        "note": "The blue front has a white-trimmed dormer, a broad three-part window and a separate stair to the glazed entry. The upper roof measures about 75.81 m. A parked car covers much of the garage, leaving its panels and threshold uncertain. Reached the stair landing at (-891.24, 5497.32) and the garage at (-893.19, 5500.58). Reversed at least 6.96 m from each stop.",
+        "registration": {
+          "source": "a202f6d0fe6eab4d8a3f63e62d35ae278a28e680b0d9d06fd2e51ca286264f97",
+          "x": -907.63,
+          "z": 5490.91,
+          "yaw": 0.4985026971292119,
+          "photoYaw": 0.4985026971292119,
+          "zoom": 1.55,
+          "recordedX": -910.71,
+          "recordedZ": 5488.25
+        }
+      }
     }
   ]
 }

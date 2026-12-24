@@ -3408,5 +3408,12 @@
   "0131489": {"ref": "registered/0131489", "source": "e8451542cf665e6e3c40a3cec158f9613eba8d91b1757037e69d534b9b1777c5", "x": -3.9, "z": -133.39, "yaw": 0.1892},
   "0013954": {"ref": "registered/0013954", "source": "8ac1e51cfd7b138c7e5b2136ff4ba74ed9cb6f5f55b97fd7a197aa80d81e35b9", "x": -3.75, "z": -118.91, "yaw": -0.136},
   "0007082": {"ref": "registered/0007082", "source": "ad64c9a135e88f34ebc875b680cb1afedd7c451629e5ea9a2a322e32bfa8bc77", "x": 43.4, "z": -100.58, "yaw": -1.5751},
-  "0015103": {"ref": "registered/0015103", "source": "1a86f95292bd24de1632597fb7322c876de9d822ac56b5e9b199945383d05ec2", "x": 56.74, "z": -100.74, "yaw": -1.2498}
+  "0015103": {"ref": "registered/0015103", "source": "1a86f95292bd24de1632597fb7322c876de9d822ac56b5e9b199945383d05ec2", "x": 56.74, "z": -100.74, "yaw": -1.2498},
+  "0140811": {"ref": "registered/0140811", "source": "bdbf325f645ce7a4e876ee592e4929af2530f5273de38b85b0933018d5d15234", "x": -891.28, "z": 5445.23, "yaw": 0.17424192026683727, "photoYaw": 0.17424192026683727, "zoom": 1},
+  "0131984": {"ref": "registered/0131984", "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252", "x": -894.4, "z": 5463.42, "yaw": -0.8290313946973066, "photoYaw": -0.7955524139744801, "zoom": 1.52, "lowRise": true},
+  "0021030": {"ref": "registered/0021030", "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252", "x": -896.02, "z": 5464.94, "yaw": 0.1300128650066589, "photoYaw": 0.1300128650066589, "zoom": 1},
+  "0130175": {"ref": "registered/0130175", "source": "6c82105deaba8c6b85d774e5fa2893657f8daa235b8bfef7a9a87c2f54ae7973", "x": -896.72, "z": 5475.26, "yaw": 0.15344570545546626, "photoYaw": 0.15344570545546626, "zoom": 1.1},
+  "0111510": {"ref": "registered/0111510", "source": "59eb7ea37a1a62e6da6b5d942c59be43fd5a0163b235d208ae0967bcdc41d7cd", "x": -900.33, "z": 5481.92, "yaw": 0.17977784112781228, "photoYaw": 0.17977784112781228, "zoom": 1.15},
+  "0104297": {"ref": "registered/0104297", "source": "a202f6d0fe6eab4d8a3f63e62d35ae278a28e680b0d9d06fd2e51ca286264f97", "x": -908.05, "z": 5489.94, "yaw": 0.14113238636760006, "photoYaw": 0.14113238636760006, "zoom": 1.5},
+  "0131185": {"ref": "registered/0131185", "source": "a202f6d0fe6eab4d8a3f63e62d35ae278a28e680b0d9d06fd2e51ca286264f97", "x": -907.63, "z": 5490.91, "yaw": 0.4985026971292119, "photoYaw": 0.4985026971292119, "zoom": 1.55}
 }

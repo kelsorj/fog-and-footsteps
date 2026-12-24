@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002011',
+    image: 'bradfordgable',
+    title: 'Blue gable',
+    note: 'The checkered gable, blue siding, dark steps and palm now face the sloping sidewalk.',
+    id: '0130175',
+    shot: '231646793251399',
+  },
+  {
+    code: '060750251002011',
+    image: 'bradfordcream',
+    title: 'Cream gable',
+    note: 'A low garage sits under the cream gable beside the long exterior stair.',
+    id: '0111510',
+    shot: '1346369502649807',
+  },
+  {
+    code: '060750251002011',
+    image: 'bradfordpair',
+    title: 'Bradford pair',
+    note: 'Paired bays under red tile sit uphill from the separate garage doors.',
+    id: '0021030',
+    shot: '707164324774570',
+  },
+  {
+    code: '060750251002011',
+    image: 'bradfordcap',
+    title: 'Metal cap',
+    note: 'A ribbed parapet and metal stairs replace the square dark facade.',
+    id: '0104297',
+    shot: '1477506309712906',
+  },
+  {
     code: '060750113002003',
     image: 'powellywca',
     title: 'YWCA on Powell',

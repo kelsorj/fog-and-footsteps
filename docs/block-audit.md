@@ -83,6 +83,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Grafton, Orizaba and Ashton | 1,274 | 5 | Walked Orizaba, Ashton and Grafton in both directions. Reached 11 entrances, nine garages and two carports and backed away. Checked stops at seven fences and two gates. |
 | Clay and Powell southeast corner | 1,275 | 1 | Walked the Clay and Powell corner in both directions and reached all four Powell entrances. |
 | Miller Place and the Powell frontage | 1,281 | 6 | Walked 26 stops at the YWCA and 84 more along Powell, Sacramento, Miller and Joice. Checked the seven corrected sites and approached both lobby and garage doors on Miller. |
+| Bradford above Mayflower | 1,282 | 1 | Walked the 63.7 m east sidewalk in both directions and checked 14 approaches, including four stairs. |
+
+## Bradford above Mayflower
+
+On [east Bradford](http://127.0.0.1:5175/blocks.html#060750251002011), seven house fronts now follow the grade with separate stairs, garage doors and rooflines. The checkered blue gable and its curbside palm passed all five checks. Obstructions in the street photos leave six other buildings open.
+
+Blue gable ([before](../public/audit/changes/bradfordgable-before.png), [after](../public/audit/changes/bradfordgable-after.png)) · Cream gable ([before](../public/audit/changes/bradfordcream-before.png), [after](../public/audit/changes/bradfordcream-after.png)) · Bradford pair ([before](../public/audit/changes/bradfordpair-before.png), [after](../public/audit/changes/bradfordpair-after.png)) · Metal cap ([before](../public/audit/changes/bradfordcap-before.png), [after](../public/audit/changes/bradfordcap-after.png))
 
 ## Miller Place and the Powell frontage
 

@@ -1,3 +1,4 @@
+import { bradfordEast } from './bradfordEast'
 import { pineJones } from './pineJones'
 import { goldmanCourts, goldmanPlan, goldmanClub, goldmanGrade } from './goldman'
 import { waterMaterial } from './bay'
@@ -875,6 +876,7 @@ function architecture(
         taylorRest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        bradfordEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperRow(batch, item, near, entry.owned, near && upperRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         powellCorner(batch, item, near, entry.owned) ??
@@ -1996,6 +1998,8 @@ export class CityWorld {
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
+                // The Bradford curb has a tall palm beside the blue gable.
+                !(key === '-4_21' && x === -889.2 && z === 5475) &&
                 // The 44th Avenue clinic apron and the relocated trunk at the scroll gable.
                 !(key === '-37_16' && x === -9003.3 && z === 4236.3) &&
                 !(key === '-37_18' && x === -9016.3 && z === 4510.6) &&
