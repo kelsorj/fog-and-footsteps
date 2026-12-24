@@ -120,6 +120,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Narrow lanes across the city | 1,348 | 0 | Corrected 91 lane widths. Another 125 intersection and street-end locations passed the two-way curb check. |
 | Jackson east of Mason | 1,363 | 15 | Checked the 15 Jackson fronts and both corners against 21 angles. Tested 46 approaches and eight sidewalk walks. |
 | Pacific from Auburn to Mason | 1,369 | 6 | Checked seven more street fronts including the Mason turn. The full Pacific approach now passes both ways. Six buildings passed. |
+| East Peralta | 1,374 | 5 | Compared ten fronts and reached 23 approach targets. Walked the east sidewalk each way. Five buildings passed. |
+
+## East Peralta
+
+Ten homes on [east Peralta](http://127.0.0.1:5175/blocks.html#060750251002007) have corrected entrances, window groups and garages along the hill. Five passed. All 23 stops were reachable, with less than 14 cm of drift on two 83 m walks.
+
+Projecting coral room ([before](../public/audit/changes/peraltacoral-before.png), [after](../public/audit/changes/peraltacoral-after.png)) · Clipped arch ([before](../public/audit/changes/peraltaarch-before.png), [after](../public/audit/changes/peraltaarch-after.png)) · Navy siding ([before](../public/audit/changes/peraltanavy-before.png), [after](../public/audit/changes/peraltanavy-after.png)) · Staggered green bays ([before](../public/audit/changes/peraltatwin-before.png), [after](../public/audit/changes/peraltatwin-after.png)) · Blue corner ([before](../public/audit/changes/peraltablue-before.png), [after](../public/audit/changes/peraltablue-after.png))
 
 ## Pacific from Auburn to Mason
 

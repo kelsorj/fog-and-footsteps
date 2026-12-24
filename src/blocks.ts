@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002007',
+    image: 'peraltacoral',
+    title: 'Projecting coral room',
+    note: 'The left room projects over two red garage frames. A screen at the stairs hides the entry.',
+    id: '0107577',
+    shot: '1494893804665082',
+  },
+  {
+    code: '060750251002007',
+    image: 'peraltaarch',
+    title: 'Clipped arch',
+    note: 'An ornamental grille sits in front of a red door under the clipped arch.',
+    id: '0138876',
+    shot: '594235722754904',
+  },
+  {
+    code: '060750251002007',
+    image: 'peraltanavy',
+    title: 'Navy siding',
+    note: 'A recessed yellow entrance and white rail flank the planter beside the garage.',
+    id: '0136515',
+    shot: '1028117181646952',
+  },
+  {
+    code: '060750251002007',
+    image: 'peraltatwin',
+    title: 'Staggered green bays',
+    note: 'The two upper rooms have divided windows, chocolate and green siding and shutters.',
+    id: '0143359',
+    shot: '1343920792997682',
+  },
+  {
+    code: '060750251002007',
+    image: 'peraltablue',
+    title: 'Blue corner',
+    note: 'The blue corner house sits above the last downhill garage. A narrow entry returns beside the side street.',
+    id: '0145064',
+    shot: '766150481985991',
+  },
+  {
     code: '060750108003000',
     image: 'pacificblue',
     title: 'Auburn corner shop',
