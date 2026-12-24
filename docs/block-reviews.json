@@ -335,5 +335,11 @@
     "checked": "Compared ten buildings across 17 views and tested 37 approaches. Eight passed.",
     "evidence": "https://www.mapillary.com/app/?pKey=3754527511429154",
     "open": "Check the tenant hidden behind the truck at 0131362, the northern parklet at 0008021, the rest of the perimeter and all crossings."
+  },
+  "060750108002006": {
+    "name": "North Pacific between Leavenworth and Jones",
+    "checked": "Compared 16 fronts from two angles each and tested 35 approaches. Twelve passed.",
+    "evidence": "https://www.mapillary.com/app/?pKey=654132239747362",
+    "open": "Resolve the Leavenworth entrance at 0014632, gates and apron obscured by vans at 0100310 and 0109024, and the dental use and Jones entrance at 0020577. Check the remaining sides and intersections."
   }
 }

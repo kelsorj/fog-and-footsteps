@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108002006',
+    image: 'pacificyellowpair',
+    title: 'Twin yellow bays',
+    note: 'Shutters and two entrances sit below gabled window bays. The arched passage runs alongside.',
+    id: '0116997',
+    shot: '654132239747362',
+  },
+  {
+    code: '060750108002006',
+    image: 'pacificpairedentry',
+    title: 'Paired landing doors',
+    note: 'A wide flight climbs under a high arch. Both top doors can be reached.',
+    id: '0109868',
+    shot: '3385252971762359',
+  },
+  {
+    code: '060750108002006',
+    image: 'pacificbrickentry',
+    title: 'Brick arches',
+    note: 'Three brick arches frame the stair and garages beneath projecting bays.',
+    id: '0120763',
+    shot: '8682602225084933',
+  },
+  {
+    code: '060750108002006',
+    image: 'pacificsteel',
+    title: 'Black window trim',
+    note: 'Two bracketed windows sit above a glazed garage and recessed doorway.',
+    id: '0098941',
+    shot: '129790749888650',
+  },
+  {
+    code: '060750108002006',
+    image: 'pacificfire',
+    title: 'Fire escape landing',
+    note: 'A central landing splits two bays over a barred door, window and garage.',
+    id: '0070020',
+    shot: '827108978563475',
+  },
+  {
     code: '060750611011000',
     image: 'jacksonstage',
     title: 'Theater marquee',

@@ -139,6 +139,13 @@ For each linked node, record the result of the visual corner and crossing review
 | North of Pacific | 1,419 | 0 | Adjusted four road widths and two crossings. All 476 sidewalk targets passed. Four more junctions passed the curb comparison. |
 | East Franconia south of Samoset | 1,420 | 1 | Checked seven homes and 13 approaches on Franconia. One passed. |
 | Jackson from Beckett to Kearny | 1,428 | 8 | Compared ten buildings across 17 views and tested 37 approaches. Eight passed. |
+| North Pacific between Leavenworth and Jones | 1,440 | 12 | Compared 16 fronts from two angles each and tested 35 approaches. Twelve passed. |
+
+## North Pacific between Leavenworth and Jones
+
+On [the north side of Pacific between Leavenworth and Jones](http://127.0.0.1:5175/blocks.html#060750108002006), checked 16 buildings with 32 views from 27 panoramas. At 23 visible seams the median alignment error along the street fell from 1.80 to 0.26 m after camera registration. Walked and ran both ways over 128 m. All 253 movement checks passed, including 35 approaches and five raised entrances. Twelve buildings passed all five checks.
+
+Twin yellow bays ([before](../public/audit/changes/pacificyellowpair-before.png), [after](../public/audit/changes/pacificyellowpair-after.png)) · Paired landing doors ([before](../public/audit/changes/pacificpairedentry-before.png), [after](../public/audit/changes/pacificpairedentry-after.png)) · Brick arches ([before](../public/audit/changes/pacificbrickentry-before.png), [after](../public/audit/changes/pacificbrickentry-after.png)) · Black window trim ([before](../public/audit/changes/pacificsteel-before.png), [after](../public/audit/changes/pacificsteel-after.png)) · Fire escape landing ([before](../public/audit/changes/pacificfire-before.png), [after](../public/audit/changes/pacificfire-after.png))
 
 ## Jackson from Beckett to Kearny
 
