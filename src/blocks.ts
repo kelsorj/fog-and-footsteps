@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750113002004',
+    image: 'sac850',
+    title: '850 Powell',
+    note: 'Two arched recesses flank the numbered dark entrance on Powell.',
+    id: '0003722',
+    shot: '883543339338231',
+  },
+  {
+    code: '060750113002004',
+    image: 'sacgarage',
+    title: 'Sacramento garage',
+    note: 'Low windows now follow the hill. The garage opens onto Sacramento.',
+    id: '0003722',
+    shot: '616789671465727',
+  },
+  {
+    code: '060750113002004',
+    image: 'sacbrick',
+    title: 'Brick and trees',
+    note: 'A tall brick wall reaches the sidewalk behind the street trees.',
+    id: '0005269',
+    shot: '204089932200737',
+  },
+  {
+    code: '060750113002004',
+    image: 'sacred',
+    title: 'Shop canopy',
+    note: 'The shop has red doors and a dark canopy with transom panes above it.',
+    id: '0038854',
+    shot: '714726733342176',
+  },
+  {
+    code: '060750113002004',
+    image: 'saccorner',
+    title: 'Joice corner',
+    note: 'Angled windows now project over a dark two-door base on the corner.',
+    id: '0049833',
+    shot: '2056216454976153',
+  },
+  {
     code: '060750251002010',
     image: 'bradfordred',
     title: 'Red garage',

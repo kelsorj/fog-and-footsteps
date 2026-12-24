@@ -87,6 +87,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Bradford west at Mayflower | 1,283 | 1 | Walked 43 m along Bradford in both directions and reached three entries and three garages. |
 | Powell from Sacramento to California | 1,283 | 0 | Walked Powell around the California corner and back, including the University Club door. Walked Joice in both directions. Reached the Powell stair, both service doors, garage and Sacramento wall. Checked 44 stops. |
 | West Bradford below Mayflower | 1,284 | 1 | Walked 48 m along Bradford in both directions and reached three more entries and garages. |
+| Powell and California east of the club | 1,284 | 0 | Checked 40 more walking stops along Powell, Sacramento and California, including the entrance at 850, garage thresholds, storefront and the two corner doors. |
+
+## Powell and California east of the club
+
+At [850 Powell and around the corner](http://127.0.0.1:5175/blocks.html#060750113002004) I restored a numbered entrance between arches, a sloping row of low windows and the Sacramento garage. On California the brick wall, shop canopy and corner bays now have individual models. The shop and corner sit farther to the right than in their photographs. None of these four earned a pass.
+
+850 Powell ([before](../public/audit/changes/sac850-before.png), [after](../public/audit/changes/sac850-after.png)) · Sacramento garage ([before](../public/audit/changes/sacgarage-before.png), [after](../public/audit/changes/sacgarage-after.png)) · Brick and trees ([before](../public/audit/changes/sacbrick-before.png), [after](../public/audit/changes/sacbrick-after.png)) · Shop canopy ([before](../public/audit/changes/sacred-before.png), [after](../public/audit/changes/sacred-after.png)) · Joice corner ([before](../public/audit/changes/saccorner-before.png), [after](../public/audit/changes/saccorner-after.png))
 
 ## West Bradford below Mayflower
 
