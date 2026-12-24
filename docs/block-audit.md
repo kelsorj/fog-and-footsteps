@@ -187,6 +187,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Broadway from Sansome to Battery | 1,557 | 2 | Two more buildings passed at Broadway. Both previous return walks beside 840 Sansome now clear the passage. |
 | Ellsworth above Eugenia | 1,563 | 6 | Three of five frontages passed. Tested all entries and the west sidewalk in both directions. |
 | Pacific between Laguna and Octavia | 1,567 | 4 | Four of seven passed after 31 views, 302 travel points and 19 closed-door or gate tests. |
+| Upper Ellsworth gables and bays | 1,571 | 4 | Two more homes passed on the west side. Tested the timber deck and enclosed stairs. |
+
+## Upper Ellsworth gables and bays
+
+Along [west Ellsworth](http://127.0.0.1:5175/blocks.html#060750252003005) and [east Ellsworth](http://127.0.0.1:5175/blocks.html#060750252003006), ten more houses now follow the 2023 photographs and measured roof profiles. Four passed. All 20 approaches returned within 12 mm. Walked both directions on 29.97 m of the west sidewalk and 44.44 m on the east.
+
+Upper Ellsworth timber deck ([before](../public/audit/changes/ellsworthdeck-before.png), [after](../public/audit/changes/ellsworthdeck-after.png)) · Narrow Ellsworth gable ([before](../public/audit/changes/ellsworthbrown-before.png), [after](../public/audit/changes/ellsworthbrown-after.png)) · Ellsworth twin aqua bays ([before](../public/audit/changes/ellsworthaqua-before.png), [after](../public/audit/changes/ellsworthaqua-after.png)) · Ellsworth double gable ([before](../public/audit/changes/ellsworthdouble-before.png), [after](../public/audit/changes/ellsworthdouble-after.png))
 
 ## Pacific between Laguna and Octavia
 

@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750252003005',
+    image: 'ellsworthdeck',
+    title: 'Upper Ellsworth timber deck',
+    note: 'An open staircase leads to the deck beside a shingled bay and green garage.',
+    id: '0110220',
+    shot: '1548837715521317',
+  },
+  {
+    code: '060750252003005',
+    image: 'ellsworthbrown',
+    title: 'Narrow Ellsworth gable',
+    note: 'The stair enclosure rises above the recessed garage to the red door.',
+    id: '0156124',
+    shot: '695280808929027',
+  },
+  {
+    code: '060750252003006',
+    image: 'ellsworthaqua',
+    title: 'Ellsworth twin aqua bays',
+    note: 'Cream tile hoods and medallions top two raised bays and an arched gate.',
+    id: '0128857',
+    shot: '1062709598499510',
+  },
+  {
+    code: '060750252003006',
+    image: 'ellsworthdouble',
+    title: 'Ellsworth double gable',
+    note: 'The front gable sits below the rear roof, beside a glazed door and timber rail.',
+    id: '0129426',
+    shot: '1391210218443542',
+  },
+  {
     code: '060750131022005',
     image: 'pacifictriplearc',
     title: 'Three arches on Pacific',

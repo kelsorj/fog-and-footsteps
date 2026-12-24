@@ -431566,6 +431566,322 @@
         "note": "The lower shutter now meets the side street beneath grouped upper windows. The August 2021 scaffold prevents a detailed review of the side glazing and finish. Mapillary 525877542017435 by WavyPanels on 2021-08-06."
       },
       "view": "Street view from Pacific at Octavia on Octavia beside the scaffold"
+    },
+    {
+      "id": "0128857",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "6f6d32feface9bdcb66a38e2ee8bb018f188186313a4303fe1102b58dea70891",
+      "date": "2023-10-10",
+      "photo": "8abc6974cf37576c4954b56eb4a7c3660d9ccd9368d4c0db671dcc5b0ee0247b",
+      "model": "827df5e822dc145e0e7f8986f0d13f11efbbc1e12d0893c100dd3eaaf0689d9f",
+      "yaw": 0.14826349877293182,
+      "note": "The pink projections continued down to the pavement. A single narrow entrance replaced the arched metal gate and paneled garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-aqua-tiles",
+        "model": "e78cffa3eb8e4d026a1557213e8ea449b3b3e5102cee34dc058cdb4f285b828b",
+        "note": "Raised two aqua bays above an arched gate and ivory garage. Added cream trim, medallions, two tile hoods and a curved parapet above the measured roof. The metal scrollwork is simplified. Mapillary views 1062709598499510 and 1114886032807238 by marker_geo show the front on 10 October 2023. Camera adjustment 3.62 m.",
+        "registration": {
+          "source": "6f6d32feface9bdcb66a38e2ee8bb018f188186313a4303fe1102b58dea70891",
+          "x": -1348.99,
+          "z": 5498.85,
+          "yaw": 0.14826349877293182,
+          "photoYaw": 0.14826349877293182,
+          "zoom": 1,
+          "recordedX": -1351.92,
+          "recordedZ": 5496.73
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "e78cffa3eb8e4d026a1557213e8ea449b3b3e5102cee34dc058cdb4f285b828b",
+          "use": "Residential DAGid_27342_20261208. The private arched entrance, small garage and paired upper bays agree with the residential parcel.",
+          "doors": "The left metal gate sits in a round-headed recess. The paneled ivory garage lies on the right, with a small utility box between the openings.",
+          "windows": "Two hanging bays each have a broad central light and two narrower angled lights with cream trim. Low diamond ornaments and red tile hoods identify both projections.",
+          "roof": "The modeled flat roof matches the 2023 USGS median of 95.72 m from 276 returns in the sampled strip.",
+          "access": "Reached the arched gate at (-1340.88, 5497.10), garage at (-1342.45, 5501.53). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth."
+        }
+      }
+    },
+    {
+      "id": "0137120",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "f77104e17681f1864daf0bca7205ea0f618278104a89ee0e8ba04ec9e8339984",
+      "date": "2023-10-10",
+      "photo": "5ccd4c401e20826099b5a53c51faf2611f95ffdfbc36c6e46684526d89d0fc89",
+      "model": "02e40d728daba1422e9cf87e990ce7f0a763e59131586e43ec6f408e69442144",
+      "yaw": 0.3356333882772465,
+      "note": "Two flush brown doors and plain upper windows occupied a cream wall where the gray tiled bays, yellow entrance recess and garage belong.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-yellow-recess",
+        "model": "89821835f55865c5992095da7758fd04bae25d3352f471800b4ce9860994ba22",
+        "note": "Set the pair of yellow doors back beneath the gray left bay and modeled the segmented garage beneath the right. Views 1062709598499510 and 1114886032807238 show the tile and entry from uphill. The tree still hides parts of the upper windows. Mapillary views 3729117153976957 and 693303396077949 by marker_geo show the front on 10 October 2023. Camera adjustment 3.10 m. The modeled flat roof matches the 2023 USGS median of 94.81 m from 175 returns in the sampled strip. Reached the left recess at (-1342.13, 5504.66), right recess at (-1342.39, 5505.79), garage at (-1344.15, 5508.99). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth.",
+        "registration": {
+          "source": "f77104e17681f1864daf0bca7205ea0f618278104a89ee0e8ba04ec9e8339984",
+          "x": -1350.62,
+          "z": 5504.94,
+          "yaw": 0.3356333882772465,
+          "photoYaw": 0.3356333882772465,
+          "zoom": 1,
+          "recordedX": -1353.11,
+          "recordedZ": 5503.1
+        }
+      }
+    },
+    {
+      "id": "0081436",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "3bdb8661420d1b2f5613df3fc3b30c7126f44b3e024022e3b5f0f4350fd7f61e",
+      "date": "2023-10-10",
+      "photo": "1446fa0cc6b7ec8959082d4a447bd5eff7fa286dd2856cd77707badf57c0ddc1",
+      "model": "07d0bbff3bcaa905b2c5a42fafc0aa302b25abca6b022e8fbc18bfe6397baa2f",
+      "yaw": 0.30092761369774224,
+      "note": "Three floors of regular windows and full-height pale facets replaced the brick base, broad garage and suspended bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-brick-base",
+        "model": "cb97b623069a63e6a668d7d8641ee3c72f9b98a5567bbf10a8c64d0700ae660e",
+        "note": "Built angled buff bays with divided windows above a red and cream brick base. Added a wide light garage and a narrow recessed opening at the right. The photographs do not show the door inside that opening clearly. Mapillary views 858937822360584 and 1505684970180454 by marker_geo show the front on 10 October 2023. Camera adjustment 2.33 m. The modeled flat roof matches the 2023 USGS median of 94.18 m from 260 returns in the sampled strip. Reached the garage at (-1345.25, 5513.86), narrow entrance at (-1345.56, 5517.74). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth.",
+        "registration": {
+          "source": "3bdb8661420d1b2f5613df3fc3b30c7126f44b3e024022e3b5f0f4350fd7f61e",
+          "x": -1352.56,
+          "z": 5511.41,
+          "yaw": 0.30092761369774224,
+          "photoYaw": 0.30092761369774224,
+          "zoom": 1,
+          "recordedX": -1354.23,
+          "recordedZ": 5509.78
+        }
+      }
+    },
+    {
+      "id": "0125101",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "2e49e36a9f3708c9234a23e265ba585d809a7b97a6dcf45fcaf274bf6a735db6",
+      "date": "2023-10-10",
+      "photo": "b38421bc3c63324fcbd4f30a37454a00e9adfb5bb0fbea2848a9b7db220d7220",
+      "model": "b2ec8396fe19de0195cb7265d2ac366fb947d4eddb568222f025d997d6136e49",
+      "yaw": -0.3961302151485166,
+      "note": "The beige wall had a dark lower window where the red garage belonged and lacked the paired upper sash and central gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-sage-gate",
+        "model": "972b7bc8b182cb4c18478ae7ce6bb256c1e439a34369d027159eec425225faa8",
+        "note": "Added a sage gable, clapboards, two cream-trimmed sash pairs, a low basement window and a dark recessed gate. Panorama 1391210218443542 shows the red garage past the parked vehicle. The upper garage panes are simplified and the stair beyond the gate is unresolved. Mapillary views 1597196530687073 and 695280808929027 by marker_geo show the front on 10 October 2023. Camera adjustment 4.42 m. The modeled gable ridge matches the 2023 USGS median of 95.35 m from 59 returns in the sampled strip. Reached the gated entry at (-1346.40, 5522.02), garage at (-1347.58, 5523.91). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth.",
+        "registration": {
+          "source": "2e49e36a9f3708c9234a23e265ba585d809a7b97a6dcf45fcaf274bf6a735db6",
+          "x": -1352.7,
+          "z": 5524.34,
+          "yaw": -0.3961302151485166,
+          "photoYaw": -0.3961302151485166,
+          "zoom": 1,
+          "recordedX": -1356.88,
+          "recordedZ": 5522.92
+        }
+      }
+    },
+    {
+      "id": "0129426",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "772ee658de01e6b3b51b54193c27de6fa090455397b9fb0d5d696f725ae49107",
+      "date": "2023-10-10",
+      "photo": "7b32dd1e4a12594eccddc2203c847c486e4d658dcb7d3992d1406bf2a823c538",
+      "model": "f441db1b28057b5891280c9a5cddae012799acdf3532d3f36fc04bd065876e2e",
+      "yaw": 0.2110596777034929,
+      "note": "A two-story flat beige wall replaced the low front gable, pale horizontal siding, left entry and deeper upper room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-blue-trim",
+        "model": "ae9b8160fd6ace0e1028f8ac9cd9dd918613b92b938940ed4785c443f6c95c12",
+        "note": "Set the low blue-trimmed front gable in front of the higher rear gable, with paired windows and a glazed wood entrance. Added a short deck rail and planted frontage. The fence profile and planting are simplified. Mapillary views 1391210218443542 and 1597196530687073 by marker_geo show the front on 10 October 2023. Camera adjustment 2.46 m.",
+        "registration": {
+          "source": "772ee658de01e6b3b51b54193c27de6fa090455397b9fb0d5d696f725ae49107",
+          "x": -1355.01,
+          "z": 5526.68,
+          "yaw": 0.2110596777034929,
+          "photoYaw": 0.2110596777034929,
+          "zoom": 1,
+          "recordedX": -1357.43,
+          "recordedZ": 5526.22
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "ae9b8160fd6ace0e1028f8ac9cd9dd918613b92b938940ed4785c443f6c95c12",
+          "use": "Residential DAGid_27338_20261208. A garden fence, individual entry and low front cottage match residential use.",
+          "doors": "The wood door with an upper glazed panel sits in the left recess by the garden fence. Two low window groups occupy the rest of the front.",
+          "windows": "Two pairs of divided sash have pale blue trim over white siding. A smaller paired light stands high in the recessed second gable.",
+          "roof": "The modeled gable ridge matches the 2023 USGS median of 92.96 m from 33 returns in the sampled strip.",
+          "access": "Reached the garden entry at (-1346.55, 5526.66). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth."
+        }
+      }
+    },
+    {
+      "id": "0141109",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "c50afd46089b4b767206918e799bc9d259e7d325b3b486ddc8be19e9f7cab572",
+      "date": "2023-10-10",
+      "photo": "33f7f00681af411bc2ff3ecda694f943f391cf29a2eb88c3766017cb1b8bb6ea",
+      "model": "7182488e4cdb0cd42b70e98ce5a6cd178ba1b0e9716e417e71c6d19824222d68",
+      "yaw": 0.28696243668001137,
+      "note": "A flat dark image across the wall stretched the bins over the garage and lost the depth of the right entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-navy-box",
+        "model": "e081e88dd33bc9d70340f08a4add3fc172d3f67dafc245ec412e1b6080aac17f",
+        "note": "Raised a navy box over a broad gray garage and independent deep right recess. Added two horizontal bands of windows. The far end of the entrance remains in shadow even from view 725401978934992. Mapillary views 1023762292178583 and 1548837715521317 by marker_geo show the front on 10 October 2023. Camera adjustment 1.76 m. The modeled flat roof matches the 2023 USGS median of 90.44 m from 227 returns in the sampled strip. Reached the garage at (-1350.11, 5535.83), entry recess at (-1349.73, 5539.58). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth.",
+        "registration": {
+          "source": "c50afd46089b4b767206918e799bc9d259e7d325b3b486ddc8be19e9f7cab572",
+          "x": -1357.33,
+          "z": 5533.71,
+          "yaw": 0.28696243668001137,
+          "photoYaw": 0.28696243668001137,
+          "zoom": 1,
+          "recordedX": -1358.72,
+          "recordedZ": 5532.63
+        }
+      }
+    },
+    {
+      "id": "0144701",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "cb8d430e0c8ba618c1eb03e4a2870ada2a9eafaf459f07f51ca0ffc51b6539ea",
+      "date": "2023-10-10",
+      "photo": "b4f72173488959cee40b2c27a4367dac450215e38f0042931001d401834bf368",
+      "model": "90d55cdf73d3789824d0ecc32c6e00adde28ed778c7c8a79526d8fea1912dc9d",
+      "yaw": -2.850084257648075,
+      "note": "A plain three-floor front with a low side door omitted the long gray staircase and both landings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-blue-cornice",
+        "model": "6471b0ff7c05fff6d34adec05b2c76b15b6f0c3af96b5e26135c17bdd1567e6d",
+        "note": "Added the white clapboards, blue bracketed cornice, upper triple window and narrow lower sash. Joined the gray lower door and upper porch with a second diagonal stair. The upper rail masks the bottoms of the three openings, so the precise upper door position is provisional. Mapillary views 1505684970180454 and 858937822360584 by marker_geo show the front on 10 October 2023. Camera adjustment 1.80 m. The modeled gable ridge matches the 2023 USGS median of 97.92 m from 86 returns in the sampled strip. Reached the lower landing at (-1359.75, 5512.17), upper landing at (-1358.86, 5508.25). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth.",
+        "registration": {
+          "source": "cb8d430e0c8ba618c1eb03e4a2870ada2a9eafaf459f07f51ca0ffc51b6539ea",
+          "x": -1353.22,
+          "z": 5513.51,
+          "yaw": -2.850084257648075,
+          "photoYaw": -2.850084257648075,
+          "zoom": 1,
+          "recordedX": -1354.88,
+          "recordedZ": 5512.8
+        }
+      }
+    },
+    {
+      "id": "0145612",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "7e4e33b5c837cc3d679926eba612a7bfaa894d0239478d2aff1bdc8efdae8202",
+      "date": "2023-10-10",
+      "photo": "dbea110579101aeb883b6b917e81bc40ea4b85eabc45a2f03eca560c17e6e1fb",
+      "model": "30beaccdb15e5847ca598522f6bc3a1edbfb3e54726b55b1c49f0d782f7c23f2",
+      "yaw": 3.097462772746058,
+      "note": "The plain beige wall put the red door at street level and omitted the upper bay, garage and side stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-white-flight",
+        "model": "4a2385b9685b02c8c6b3322a13c667a38d80863291f1078384037ce1b59fff20",
+        "note": "Added a white gable, light projecting bay, garage and dark-railed stair to a raised red door. View 695280808929027 confirms the upper entrance, but the tree masks parts of the bay and right windows and crosses the modeled landing. Mapillary views 1260145924673417 and 1597196530687073 by marker_geo show the front on 10 October 2023. Camera adjustment 2.20 m. The modeled gable ridge matches the 2023 USGS median of 97.32 m from 85 returns in the sampled strip. Reached the garage at (-1362.05, 5520.94), red door at (-1361.33, 5519.00). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth.",
+        "registration": {
+          "source": "7e4e33b5c837cc3d679926eba612a7bfaa894d0239478d2aff1bdc8efdae8202",
+          "x": -1353.81,
+          "z": 5517.64,
+          "yaw": 3.097462772746058,
+          "photoYaw": 3.097462772746058,
+          "zoom": 1,
+          "recordedX": -1355.69,
+          "recordedZ": 5516.49
+        }
+      }
+    },
+    {
+      "id": "0156124",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "b83792b4fc063952452d2008dfa9c6ee4dc67e55b174723800a3526bb581bc14",
+      "date": "2023-10-10",
+      "photo": "a49126f7580b0ef7b6a56e6fe9e15dd37a8840d2053aa088b3eceb217f810057",
+      "model": "7f672269dd7cb338f9221def0eb1dfb3a533c76e0083a6ff162834f2acbe3c9b",
+      "yaw": 2.76597492284092,
+      "note": "The flat roof and dark wall included part of the neighboring deck. The entrance was white at street level and lacked its diagonal stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-shingle-stair",
+        "model": "3993b23698c6bc712f748e33ab680a7b007f57b7702a2966cb358a9a2c9c65e2",
+        "note": "Built the narrow brown gable with a red upper door, paired windows and dark blue stair enclosure. The landing extends over a recessed garage. Panorama 1391210218443542 shows the garage head on. The oblique game camera catches only part of the garage and upper sash behind the stair wall. Mapillary views 695280808929027 and 1597196530687073 by marker_geo show the front on 10 October 2023. Camera adjustment 1.45 m.",
+        "registration": {
+          "source": "b83792b4fc063952452d2008dfa9c6ee4dc67e55b174723800a3526bb581bc14",
+          "x": -1357.29,
+          "z": 5520.99,
+          "yaw": 2.76597492284092,
+          "photoYaw": 2.76597492284092,
+          "zoom": 1,
+          "recordedX": -1356.39,
+          "recordedZ": 5519.86
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "3993b23698c6bc712f748e33ab680a7b007f57b7702a2966cb358a9a2c9c65e2",
+          "use": "Residential DAGid_27292_20261208. The raised private entrance, single garage and narrow shingled gable support residential use.",
+          "doors": "The dark garage is recessed underneath the red right-hand entrance. The diagonal stair rises behind a navy wall to the upper door with a glazed panel.",
+          "windows": "A pair of upper sash with reddish surrounds sits left of the door in the brown gable. The other photograph shows both lights past the tree.",
+          "roof": "The modeled gable ridge matches the 2023 USGS median of 94.46 m from 35 returns in the sampled strip.",
+          "access": "Reached the dark garage at (-1363.37, 5523.73), upper entrance at (-1363.32, 5523.53). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth."
+        }
+      }
+    },
+    {
+      "id": "0110220",
+      "segment": "5195000",
+      "angle": 4,
+      "baseline": "659e5ce5e833b31445d211363d9a9cb082081c4b",
+      "source": "aac8e7953e2e10db09315276b77c7ddee57e46ce83511b77084d412452076037",
+      "date": "2023-10-10",
+      "photo": "14a67c5f8213d9069156963296676d01a0a1152c018cb599bf1ef57aeae5ab1c",
+      "model": "997ff965e1b97c2d6d30c1c368cddf0c0519ac826004ecd8b0cde58c2dd5d699",
+      "yaw": 2.820944512439668,
+      "note": "A lavender flat-roofed wall with three upper windows and a low entrance omitted the timber stair, projecting left bay, gable and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ellsworth-timber-deck",
+        "model": "549f2b716f4e10821581139380d04694ef1e15d6680271706fae2f8d4d3052bb",
+        "note": "Built a square shingled bay above a green garage and a lower right gable behind the timber deck. Added open treads, posts and a return across the deck to the raised door. View 725401978934992 clears the garage. The shaded recess beneath the deck is approximate. Mapillary views 1548837715521317 and 1023762292178583 by marker_geo show the front on 10 October 2023. Camera adjustment 0.73 m.",
+        "registration": {
+          "source": "aac8e7953e2e10db09315276b77c7ddee57e46ce83511b77084d412452076037",
+          "x": -1357.99,
+          "z": 5530.37,
+          "yaw": 2.820944512439668,
+          "photoYaw": 2.820944512439668,
+          "zoom": 1,
+          "recordedX": -1358.11,
+          "recordedZ": 5529.65
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "549f2b716f4e10821581139380d04694ef1e15d6680271706fae2f8d4d3052bb",
+          "use": "Residential DAGid_27293_20261208. The individual stair, railed porch and private garage agree with residential use.",
+          "doors": "A green paneled garage sits beneath the left projection. A timber flight reaches the deck, which returns right to the white-trimmed entrance beneath the gable.",
+          "windows": "Six large lights form two rows of three in the square left projection. The smaller right gable has a glazed door above the deck.",
+          "roof": "The modeled flat roof matches the 2023 USGS median of 92.25 m from 62 returns in the sampled strip.",
+          "access": "Reached the green garage at (-1365.22, 5535.98), deck entrance at (-1365.05, 5530.50). Walked back to the start of each approach. Walked 29.97 m of the west sidewalk and 44.44 m of the east sidewalk in both directions on Ellsworth."
+        }
+      }
     }
   ]
 }
