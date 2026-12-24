@@ -173,6 +173,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Twin gables on Van Ness | 1,522 | 1 | Verified the office frontage, both gables and the sidewalk at the recessed door. |
 | Pacific Avenue between Franklin and Van Ness | 1,526 | 4 | Four of eight fronts passed. Checked all 17 approaches and three sidewalks in both directions. |
 | Front and Battery between Pacific and Jackson | 1,533 | 7 | Seven of eight building records passed. Checked all four sidewalks in both directions and 50 approaches. |
+| Nevada approaching Powhattan | 1,536 | 3 | Compared four more west fronts. Two passed. The adjacent street view confirms the pediment on 0120979. |
+
+## Nevada approaching Powhattan
+
+On [west Nevada](http://127.0.0.1:5175/blocks.html#060750252003010) and [east Nevada](http://127.0.0.1:5175/blocks.html#060750252003011), rebuilt the next eight houses. Three passed all five checks. Tested 15 approaches including a 2.02 m stair rise. Walked both directions over 33.88 m of west sidewalk and 30.80 m on the east.
+
+Nevada diamond pediment ([before](../public/audit/changes/nevadapediment-before.png), [after](../public/audit/changes/nevadapediment-after.png)) · Nevada entrance rails ([before](../public/audit/changes/nevadagreenrail-before.png), [after](../public/audit/changes/nevadagreenrail-after.png)) · Nevada cream bow ([before](../public/audit/changes/nevadabow-before.png), [after](../public/audit/changes/nevadabow-after.png)) · Nevada peach bay ([before](../public/audit/changes/nevadapeach-before.png), [after](../public/audit/changes/nevadapeach-after.png))
 
 ## Front and Battery between Pacific and Jackson
 

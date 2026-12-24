@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750252003010',
+    image: 'nevadapediment',
+    title: 'Nevada diamond pediment',
+    note: 'A second street angle shows the diamond above the sand-colored face and the right stair.',
+    id: '0120979',
+    shot: '1043281043480276',
+  },
+  {
+    code: '060750252003010',
+    image: 'nevadagreenrail',
+    title: 'Nevada entrance rails',
+    note: 'The steps rise between rails beside the recessed garage.',
+    id: '0102896',
+    shot: '648962270640107',
+  },
+  {
+    code: '060750252003011',
+    image: 'nevadabow',
+    title: 'Nevada cream bow',
+    note: 'A raised stair runs beside the garage. A tree still conceals the door.',
+    id: '0130556',
+    shot: '692000949268890',
+  },
+  {
+    code: '060750252003011',
+    image: 'nevadapeach',
+    title: 'Nevada peach bay',
+    note: 'The porch grille and panelled vehicle doors sit beneath the tile roof and projecting bay.',
+    id: '0106310',
+    shot: '1043281043480276',
+  },
+  {
     code: '060750105001019',
     image: 'frontkoret',
     title: 'Koret Building on Front',
