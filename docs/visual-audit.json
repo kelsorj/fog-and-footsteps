@@ -400540,7 +400540,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "malvina-mason",
-        "model": "5f205ad19e86fdec19b4412a2db9bcaeeb035cb30db35e2236195bd5574bb68c",
+        "model": "4a2720ad62b2069115f64cb6c823186c7496dfc0e078d9ddf9c28533407f2336",
         "note": "Compared the upper and lower Mason approaches and the close view of the number over the arched entrance. The three projecting bays, peach walls and two burgundy trees now align with the street views. Trim profiles and vegetation are simplified. The alley paving still changes colour.",
         "registration": {
           "source": "54a8088a0909e4b6ce4a2821bd03ed346ffbb261c313106ee29500fdb4c66b1f",
@@ -400552,7 +400552,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "5f205ad19e86fdec19b4412a2db9bcaeeb035cb30db35e2236195bd5574bb68c",
+          "render": "4a2720ad62b2069115f64cb6c823186c7496dfc0e078d9ddf9c28533407f2336",
           "use": "Residential DAGid_77257_20261208. Apartments at 1040 Mason with a single shared entrance on the slope.",
           "roof": "The 2023 lidar separates a low flat roof near 97.2 m and an inset volume near 100.1 m, behind the cornice.",
           "windows": "Five rows of projecting faceted bays above a flat base, with dark divided lights and a stepped lower window row following the slope.",
@@ -401686,7 +401686,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-at-dawson",
-        "model": "8744e75421551899b61a63f75909f0f0cc03712a0b5828a3be12a403f91392e6",
+        "model": "0a825f835d12c7589f0047e4524f822ed60d4978d4f9c8162abb4d5651221681",
         "note": "Compared the approach from downhill and the adjoining wider house. Rebuilt the clapboard front with two upper bays, an exposed brick base and a recessed entrance. Shrubs, window trim and the less-visible alley side are approximate.",
         "registration": {
           "source": "f91a8c6df683f1443a23c0560fb1c27dc15f2d1824c845c8e00e869cda15a105",
@@ -401698,7 +401698,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "8744e75421551899b61a63f75909f0f0cc03712a0b5828a3be12a403f91392e6",
+          "render": "0a825f835d12c7589f0047e4524f822ed60d4978d4f9c8162abb4d5651221681",
           "use": "Residential DAGid_77262_20261208. Narrow residence on the uphill side of Dawson Place, with an entrance on Mason.",
           "roof": "The 2023 USGS returns place the roof near 88.1 m, below the cornice of the house to its south.",
           "windows": "Two pale faceted bays begin above the first story. A wide three-light window faces the lower end of Mason beside the stairs.",
@@ -403423,7 +403423,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bernal-powhattan",
-        "model": "4aa33e5a2e118fb16ca94dc25b85d0d5973d8f7ab268aaac9375f6388298b60a",
+        "model": "0ca0ba43a9cd5b37e3344108ad3fd9379cd3f06b41ca1ed0cf43ab0eca0dcf0e",
         "note": "The angled view from beside the gray house clears the parked car. The frontal view confirms the two lower garage vents and the dark roof trim.",
         "registration": {
           "source": "6d67af2c7041c8e5b68c9e24bea74d5e905d7a4ae87145fc08851cbc009c47a3",
@@ -403435,7 +403435,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "4aa33e5a2e118fb16ca94dc25b85d0d5973d8f7ab268aaac9375f6388298b60a",
+          "render": "0ca0ba43a9cd5b37e3344108ad3fd9379cd3f06b41ca1ed0cf43ab0eca0dcf0e",
           "use": "Residential DAGid_27041_20261208. The tan end house by the trees has a private garage and its own entrance facing the boulevard.",
           "roof": "Two levels beneath a straight dark fascia, the highest of these five roofs. The modeled roof is at 71.96 m on the local elevation grid.",
           "doors": "Shaded entrance on the left and light blue sectional garage with two low vents on the right.",
@@ -404528,7 +404528,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-green-escape",
-        "model": "e5284441bf8bc7ca5cf7543e44bfdaa31dded28b97044e474f8a00035834c26a",
+        "model": "b042696ade24b1b535142a6ff4eda2e477aeee89c9709efa04c6adef861f59ba",
         "note": "Compared the neighboring June 2022 views and the July 2025 close views of the basement and sash trim. Set the central gate behind its canopy and added green-framed bays and an open stair. The grille and service door are simplified.",
         "registration": {
           "source": "442c28f089ec358b57fc1710a6d0aafe117c9ff577c0eb6ab7e0060eccc46482",
@@ -404540,7 +404540,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "e5284441bf8bc7ca5cf7543e44bfdaa31dded28b97044e474f8a00035834c26a",
+          "render": "b042696ade24b1b535142a6ff4eda2e477aeee89c9709efa04c6adef861f59ba",
           "use": "Residential DAGid_76961_20261208. Cream apartment frontage on Mason between the yellow Clay corner and the lighter house by Shephard Place.",
           "roof": "The 2023 USGS returns give a main roof near 81.0 m above three levels of projecting rooms.",
           "windows": "Two bays with dark green sash trim flank the central fire escape. Lower paired lights sit above the service entrance and foundation vent.",
@@ -404563,7 +404563,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-shephard-gate",
-        "model": "35e1205420ab0b78173412ef2a291d644376a67cbd760ca11166841a9e71c7ab",
+        "model": "66f567c53d113c9aad05a76be678556dda89bb6b286f25980957db73bb93487a",
         "note": "Checked the gate and basement opening against two adjacent June 2022 frames. Raised the two bays, added the grille, vent and lower window and placed openings along the alley. Parked cars hide the bottom of the gate in the main view. Return windows are approximate.",
         "registration": {
           "source": "eaa5ec6d56ca2e1adc31e07a6b8ef1e74a1ea1746629278ff02906c77929706c",
@@ -404575,7 +404575,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "35e1205420ab0b78173412ef2a291d644376a67cbd760ca11166841a9e71c7ab",
+          "render": "66f567c53d113c9aad05a76be678556dda89bb6b286f25980957db73bb93487a",
           "use": "Residential DAGid_76962_20261208. Light stucco house at the edge of Shephard Place on Mason.",
           "roof": "The 2023 USGS returns cluster around a nearly level 77.6 m roof below the taller green-trimmed house uphill.",
           "windows": "Two projecting bays over a pair of windows and a high gate face Mason. A lower barred basement window appears at the downhill edge.",
@@ -405324,7 +405324,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-shephard-gate",
-        "model": "3b43ab18fc74160d3f12366bbffaf9f97ffdd8f98ab60799c780ccb0f804a30c",
+        "model": "1ec0fe54bbe94a6764506b9d10238e80d725f6b8ac3883e444eb52ef6c2811ea",
         "note": "Rebuilt the raised cream box bays and paneled trim, then separated the arched gate from the garage and the glazed band above it. The crest is simplified.",
         "registration": {
           "source": "6663f2a3fff855ecce857b7162a0d4cb1eb86cc691f6032bfbabd33adfe599bc",
@@ -405336,7 +405336,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "3b43ab18fc74160d3f12366bbffaf9f97ffdd8f98ab60799c780ccb0f804a30c",
+          "render": "1ec0fe54bbe94a6764506b9d10238e80d725f6b8ac3883e444eb52ef6c2811ea",
           "use": "Residential DAGid_76965_20261208. Cream residence at the north lip of Shephard Place with the principal openings facing Mason.",
           "roof": "The 2023 USGS returns place the roof near 75.77 m above both box projections.",
           "windows": "Broad divided windows face Mason across two tiers of squared bays. A horizontal three-part light sits above the garage and secondary windows turn onto Shephard.",
@@ -405359,7 +405359,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-central-grille",
-        "model": "77ae8edacbbbdc98781f64597cacfca4b0882f461760e728f02da3d44fd291ea",
+        "model": "73d08564cff1d91d6e2d5b70165ed3a4e5451337a4c0c5b9e4f81c96ae2ab397",
         "note": "Checked the barred ground-floor windows against a closer side view. Replaced the projection with raised bays, a pale door surround and individual grilles. The utility panel is simplified.",
         "registration": {
           "source": "4b0fb9fe5615d49795d4fc23e83bc25e3791e669bb4e852f766f2f8cdd9e4263",
@@ -405371,7 +405371,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "77ae8edacbbbdc98781f64597cacfca4b0882f461760e728f02da3d44fd291ea",
+          "render": "73d08564cff1d91d6e2d5b70165ed3a4e5451337a4c0c5b9e4f81c96ae2ab397",
           "use": "Residential DAGid_164416_20261208. Apartment facade on Mason between the Shephard garage and the long corner building.",
           "roof": "The 2023 USGS returns cluster near 74.97 m across the main roof.",
           "windows": "Three tiers of angled bay windows flank a narrower vertical stack over the entrance. Paired grilles cover the lower windows.",
@@ -405717,7 +405717,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "shephard-end-arches",
-        "model": "e5799a58f2765818b4205b7556b143a0469f2ff6603c17a7f5f4301e5b78431f",
+        "model": "8465cf4db7b63a56628064fcbcc78aa8182d1a0119152e29fa331f81ed20bc66",
         "note": "Checked the end wall from the mouth of the alley at increased magnification and from two nearby views. Built the pale stucco arches, divided the upper opening and added a red roof edge. Fine trim is approximate. The view covers only the public end wall.",
         "registration": {
           "source": "40879305a59f7b66d25bdd1a8762b9073887fd47a64b5e80cdefa8d9fb17e0d7",
@@ -405730,7 +405730,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "e5799a58f2765818b4205b7556b143a0469f2ff6603c17a7f5f4301e5b78431f",
+          "render": "8465cf4db7b63a56628064fcbcc78aa8182d1a0119152e29fa331f81ed20bc66",
           "use": "Residential DAGid_76987_20261208. Residential parcel closing the view east from Mason along Shephard Place.",
           "roof": "The 2023 USGS returns place most of the roof near 71.55 m with a shallow rise to about 71.85 m by the red front edge.",
           "windows": "A large arched opening encloses three upright lights beneath a shallow red peak. A small dark light adjoins the garage.",
@@ -406774,7 +406774,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-jackson-shop-row",
-        "model": "0eb503ba9b0345f0dc0e7d963f74cc3183ceaf720cc9f48104527716ee843902",
+        "model": "fad58dc835d0b435d5b70432b092b235ef0727802b37f8f1f46ebda8b21364fa",
         "note": "Checked the shop divisions in closer Mason views and looked along Jackson. Rebuilt the pale and dark display surrounds, transoms and blue paneled bays, with an extra tier at the south end. The depth of the southern shop entry remains uncertain behind the trees. The Jackson return also needs a clearer corner comparison. Made five approaches along Mason between x = -138.92 and -138.82. Walked Mason north from z = -309.52 to -399.70 and south from -398.32 to -307.30. Walked the Jackson return from x = -142.00 to -116.88 and from -120.00 to -142.94.",
         "registration": {
           "source": "531ae8262b6d46f5d0c4fd1e42b93687d8771cd8e40e159c593d363180cde6ac",
@@ -406896,7 +406896,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "powell-navy-bow",
-        "model": "0ed87abe85eb1804f6b04fee3fd5707be09a124dd8e57f438dd15d11a52e9e95",
+        "model": "996c8d26b5a727279d4f8b930403b856a774d2aa35a8c7d14393dcb899eea7f8",
         "note": "Compared the shadowed entrance in a second Powell image. Closed the wall, added the broad five-part white-trimmed bow and placed two dark garage panels below it. A narrow opening is visible at the right edge, but its depth and door details remain uncertain. Reached the two garage panels and the right edge at x = -11.46, -11.43 and -11.41, then reversed. Walked Powell downhill from z = -309.77 to -391.85 and uphill from -390.15 to -307.98.",
         "registration": {
           "source": "20b607b691abcab9dbde1f7bdb1639487e22049a6d3ec2253ccdfbe2218d979a",
@@ -410409,7 +410409,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "cortland-wood-entry",
-        "model": "e4edf051c6a00b465dd6813785398aa6cf08a979794ed4018208437b410c9663",
+        "model": "2f968a146d95510d947994720bd68a737c62b4a62b48bc754ec9eca86aabe84a",
         "note": "Set the shared wall at the USGS roof break about 1.4 m downhill of the original line. Rebuilt the sloping apron, wood screen and two plant crowns beside the garage. Mapillary views 1008894063748652 and 638242131807367 by marker_geo supply the garage, entry and left window behind the tree. The white siding and new garage follow the 2023 views. The burgundy finish in view 831611107469458 by bhousel is older. The wood grain and plants are simplified. Holding the original camera fixed leaves the corrected facade slightly to the right of its photographic position.",
         "registration": {
           "source": "ba886efd40f103f1cbc81470c8136e1740a00ec5049682ac96f70226525169b8",
@@ -410423,7 +410423,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "e4edf051c6a00b465dd6813785398aa6cf08a979794ed4018208437b410c9663",
+          "render": "2f968a146d95510d947994720bd68a737c62b4a62b48bc754ec9eca86aabe84a",
           "use": "Residential DAGid_27544_20261208. Two-level house on north Cortland, downhill of the curtained house. A separate entrance shares the ground level with a private garage.",
           "roof": "The main flat roof is at 29.82 m from the median of 146 USGS 2023 points near the dominant level. A second sample on the corrected footprint gives 29.81 m. The white lip projects about 0.30 m with a top near 29.99 m.",
           "doors": "A warm wood entrance sits in the left recess. Four groups of gridded lights and two low vent groups cross the white garage to the right.",
@@ -410754,7 +410754,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-red-uprights",
-        "model": "7cdda69315c1fbe975b92c9e560a1122afb21393ab6d960f4657c480cd2378ce",
+        "model": "cf9a0fa24094e182fb33fe18accd3c27fdab8beeab1761053fd122cae1843544",
         "note": "Restored the cream horizontal boards, four red uprights, red roof edge and two broad windows. Mapillary views 346915664364891 and 855451269312204 by marker_geo show the garage open. The closed red grid and pale panels follow the 2016 views 471227023933114 and 537284453938860 by bhousel. Plants partly screen the grille and the door finish remains uncertain. The main roof median from 231 USGS 2023 returns is 38.62 m. The front cap reaches 38.81 m and projects 1.33 m beyond the survey front. A small roof projection reaches 40.01 m in the model. Reached the closed grille at (-943.59, 5633.06) and the garage at (-944.42, 5636.41). Reversed at least 6.774 m from each stop. Walked more than 24.4 m in each direction along two routes on the west sidewalk.",
         "registration": {
           "source": "cb598accd9bf3fdebeaac126e7579a91e834243199b6ccab07b57e6bb0996284",
@@ -410782,7 +410782,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-diamond-lights",
-        "model": "2d34aa4b433712063888094d119b808f8632aba5e6be533e9236051ba7cd2f43",
+        "model": "244bde06fb12f310f5610c94ca50c730d377d309a5b5d4f6feed661601cb7490",
         "note": "Rebuilt the gray vertical boards, white window trim, projecting cap, two wide sliders, white double garage with eight diamond lights and a grille on the right. Mapillary views 663024745919129 and 631833138872478 by marker_geo show the window pair and garage. Close views 487668445763377 and 537284453938860 by bhousel resolve the grille pattern. The shaded door behind it remains uncertain. The main roof median from 179 USGS 2023 returns is 40.44 m. The front cap reaches 40.65 m and projects 1.24 m beyond the survey front. A small roof projection reaches 41.54 m in the model. Reached the closed grille at (-941.91, 5625.70) and the garage at (-942.74, 5629.14). Reversed at least 6.816 m from each stop. Walked more than 24.4 m in each direction along two routes on the west sidewalk.",
         "registration": {
           "source": "d397512ac0178550eb18afd5942df77dc3d4f44e769520c490481842c7b5f778",
@@ -411093,7 +411093,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-cable-barn",
-        "model": "a7024a1ea89019451cc5a3db4cf9b3cdaaa9b74e7f4cb15eaf25b5bb593cf3a9",
+        "model": "b8175357c5a7136e875fd0ae29681686a761b474855cd4b8680b16f8ab988c9a",
         "note": "Rebuilt the museum canopy, workshop recess, Washington and Jackson rail portals and the round chimney. The portals stop at shaded back walls. No interior was verified.",
         "registration": {
           "source": "62a87310d31116dfea0797a628aea5b72ba6b79f7595e9b07ce1c923c3c58648",
@@ -411105,7 +411105,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "a7024a1ea89019451cc5a3db4cf9b3cdaaa9b74e7f4cb15eaf25b5bb593cf3a9",
+          "render": "b8175357c5a7136e875fd0ae29681686a761b474855cd4b8680b16f8ab988c9a",
           "use": "Institutional in the city land use record DAGid_76692_20261208. Cable car barn and museum. The parcel index points to Marcy Place. Mason, Washington and Jackson photographs show the workshop, museum entry and both rail approaches.",
           "roof": "The 2023 USGS returns place the main roof near 72.6 m. Raised sections reach about 75.53 m and 77.27 m. The circular chimney lip reaches 87.1 m.",
           "windows": "Two levels of large gridded windows face Mason with rounded upper openings. Brick bands wrap the corner above the sloped Washington railing.",
@@ -411576,7 +411576,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "jackson-cream-basement",
-        "model": "459c460d68380dc839d98fc652e988fe35c6038fc9a7d19d13236fbbc20fa7a8",
+        "model": "42d02467ac462478c564115cf74c7ebeeb5b909bc0bca68c17450df84da6d073",
         "note": "Raised the cream bays above the dark uphill opening and blue basement strip. Added the lower windows on the downhill side.",
         "registration": {
           "source": "70b54f14a256af2710fcc32c371a525dea328b39a47e3ef1056838b033017330",
@@ -411588,7 +411588,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "459c460d68380dc839d98fc652e988fe35c6038fc9a7d19d13236fbbc20fa7a8",
+          "render": "42d02467ac462478c564115cf74c7ebeeb5b909bc0bca68c17450df84da6d073",
           "use": "Residential in the city land use record DAGid_76408_20261208. Residential front with a tall uphill entrance and exposed basement downhill.",
           "roof": "The 2023 USGS returns place the main roof at 85.34 m and a raised central section at about 88.14 m.",
           "windows": "Pale siding and white sashes frame two tiers of projecting windows, a flat triple light and two smaller basement openings.",
@@ -411769,7 +411769,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "jackson-auburn-gable",
-        "model": "e8779b1eae52350376ce7f3468460721729bf52d7c9ff7e916e3649dca536f69",
+        "model": "23ef5a10ad56ebd47fdc428c5f833c367bf3ed0e9d10c8e7b9b928b29fa6a4d8",
         "note": "Rebuilt the pale gable, central projecting windows with diamond panes, timber supports and two recessed doors.",
         "registration": {
           "source": "6c36f9a8bf4c5f55d29f9e8b04cfbda403f65473dc6df7f1b513de261386329d",
@@ -411781,7 +411781,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "e8779b1eae52350376ce7f3468460721729bf52d7c9ff7e916e3649dca536f69",
+          "render": "23ef5a10ad56ebd47fdc428c5f833c367bf3ed0e9d10c8e7b9b928b29fa6a4d8",
           "use": "Residential in the city land use record DAGid_76403_20261208. Corner home with its entrance on Jackson. The city segment is Auburn, where the side wall descends along the narrow lane.",
           "roof": "The 2023 USGS returns show a ridge at about 77.51 m over eaves near 75.39 m. The rear termination is approximate.",
           "windows": "The gable shelters a narrow bay with diamond glazing and brackets. The side along Auburn has horizontal siding and spaced single windows.",
@@ -412193,7 +412193,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-dark-scroll",
-        "model": "4812ab2cc755164653dc5d59060c2c475d21b561f30c66f2355a6de687194afb",
+        "model": "b36ed80e3bbbf6736f51b4cc139c6d2e17c465cd6275a9726568ca1c9487aeb1",
         "note": "Raised the bays to unequal heights above a lower garage, service door and tall right-hand gate.",
         "registration": {
           "source": "18c06b55376c91352a71c9adc7fab45c7ae81475a9e37eed5a60299ab82c8bdd",
@@ -412205,7 +412205,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "4812ab2cc755164653dc5d59060c2c475d21b561f30c66f2355a6de687194afb",
+          "render": "b36ed80e3bbbf6736f51b4cc139c6d2e17c465cd6275a9726568ca1c9487aeb1",
           "use": "Residential in the city land use record DAGid_76418_20261208. Darker half of two adjoining residential fronts.",
           "roof": "The 2023 USGS returns place the main roof near 73.64 m. The right bay stops higher than the left above the gate.",
           "windows": "The brown front has dark sashes and pale loop trim over the gate and between the windows on the longer bay.",
@@ -412228,7 +412228,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-pale-scroll",
-        "model": "7de60e494461d047e5c38ba04434c8ef5d741e8ebb4a66bfd8385c99270b45c6",
+        "model": "9cd708956c5be3cf3e0313338d069c2712f28029ed7f631a008d6f6c56622cb1",
         "note": "Mirrored the different bay heights of the adjoining brown front. Added the gate, light garage and glazed service door.",
         "registration": {
           "source": "fed6027cea6eccddda8223e0407c9bcbbe46ad4b21ad54fb0f7a5997b968154a",
@@ -412240,7 +412240,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "7de60e494461d047e5c38ba04434c8ef5d741e8ebb4a66bfd8385c99270b45c6",
+          "render": "9cd708956c5be3cf3e0313338d069c2712f28029ed7f631a008d6f6c56622cb1",
           "use": "Residential in the city land use record DAGid_76419_20261208. Pale half of two neighboring residential fronts.",
           "roof": "The 2023 USGS returns place the main roof around 72.93 m. The shorter projecting room sits over the left gate.",
           "windows": "White sashes and loop trim sit above a warm brick-colored base. The bay on the right begins just over the garage.",
@@ -412263,7 +412263,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pacific-auburn-brick",
-        "model": "c24ab2262e9f102e2fb0680d974da4115ed0b2d0a3eb31927ec1a6ec48439783",
+        "model": "e4881c82f65c6a9d50c203e140bf832c00ee740a644f17eab3e45ea4b3479522",
         "note": "Lifted the two bays above a triple window and a tall gate. Added the garage and a brick-colored base with small windows on Auburn.",
         "registration": {
           "source": "0a81fcba935f8e501dcae1e3ae1231fa63fc9139c3a9ea3b8179745501d418c2",
@@ -412275,7 +412275,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "c24ab2262e9f102e2fb0680d974da4115ed0b2d0a3eb31927ec1a6ec48439783",
+          "render": "e4881c82f65c6a9d50c203e140bf832c00ee740a644f17eab3e45ea4b3479522",
           "use": "Residential in the city land use record DAGid_76420_20261208. Corner apartments. The inventory names Auburn. The main openings face Pacific.",
           "roof": "The 2023 USGS returns put the roof around 73.81 m. The projecting rooms begin around 67.09 m.",
           "windows": "Light upper siding, white sashes and brackets sit over a reddish base. Paired side windows face Auburn above smaller basement openings.",
