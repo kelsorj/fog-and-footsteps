@@ -207,13 +207,13 @@ function gate(g: Wall, id: Site, parts: Part[], near: boolean) {
 // The uphill end of each lot stands 1.5–1.9 m above the downhill end.
 // Match the transition to the actual sidewalk and use the same triangles
 // in physics. Preserve the tree strip outside the end of the apron.
-function apron(g: Wall, x: number, y: number, span: number, inset: number, access?: Access) {
+export function apron(g: Wall, x: number, y: number, span: number, inset: number, access?: Access, run = 4.46) {
   const vertices: V[] = [],
     indices: number[] = []
   const cols = 4
   for (let i = 0; i <= 10; i++) {
     const t = Math.max(i - 1, 0) / 9,
-      d = i === 0 ? -inset : 0.77 + t * 4.46
+      d = i === 0 ? -inset : 0.77 + t * run
     for (let j = 0; j <= cols; j++) {
       const u = x + (j / cols - 0.5) * span,
         ground = g.b.at(...point(g, u, d)) + 0.03,

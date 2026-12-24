@@ -109,6 +109,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Uphill on Bradford toward Powhattan | 1,309 | 1 | Reached eight more thresholds and walked the steep sidewalk in both directions. One new pass. |
 | Mason between Jackson and Washington | 1,312 | 3 | Three Mason buildings passed. Checked eight approaches, both sidewalk directions and the porch stair. Eleven of eighteen buildings now pass. |
 | Baker stairways at Vallejo | 1,312 | 0 | Added the two public stairs, driveway crossing and short parking area. Kept the street grades and retaining wall open. |
+| West Bradford above the cedar house | 1,312 | 0 | Walked two lines on the sidewalk in both directions and reached six entrances and garages. No new passes. |
+
+## West Bradford above the cedar house
+
+On [upper Bradford](http://127.0.0.1:5175/blocks.html#060750251003009), three more houses have corrected siding, windows, garages and gated entries. The [closed red garage](https://www.mapillary.com/app/?pKey=537284453938860) follows a 2016 view. The primary 2023 frame shows it open. All three inner doors are shaded. All three checks stay open.
+
+Green garage ([before](../public/audit/changes/bradgrid-before.png), [after](../public/audit/changes/bradgrid-after.png)) · Red uprights ([before](../public/audit/changes/bradcreamred-before.png), [after](../public/audit/changes/bradcreamred-after.png)) · Diamond lights ([before](../public/audit/changes/bradeight-before.png), [after](../public/audit/changes/bradeight-after.png))
 
 ## Baker stairways at Vallejo
 

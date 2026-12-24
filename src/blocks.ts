@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251003009',
+    image: 'bradgrid',
+    title: 'Green garage',
+    note: 'A projecting green upper floor and a gridded garage now step above the cedar house.',
+    id: '0097586',
+    shot: '346915664364891',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradcreamred',
+    title: 'Red uprights',
+    note: 'Four vertical red uprights divide the cream boards. The garage uses the closed appearance seen in 2016.',
+    id: '0098168',
+    shot: '346915664364891',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradeight',
+    title: 'Diamond lights',
+    note: 'Eight diamond lights cross the white garage below the gray siding.',
+    id: '0099436',
+    shot: '663024745919129',
+  },
+  {
     code: '060750132002019',
     image: 'bakerhigh',
     title: 'Broadway landing',

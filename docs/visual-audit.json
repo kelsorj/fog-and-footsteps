@@ -409463,7 +409463,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-cream-balcony",
-        "model": "415335eb5fb9af4828375d78a4d379d22ba9a463ff23a93b2e21c7b1fb2855d8",
+        "model": "8921b4352d7dd8b256de13cb36fc882360b474af66cf7dd4f57825f084b081d9",
         "note": "Set the cream house behind its long driveway. Added the low stepped flank wall and a six-panel balcony rail. Mapillary views 871150344417858 and 879751927004775 by marker_geo show the uphill slider beyond the tree. Older close views 777060999848248 and 901365327310871 by bhousel resolve the pale paneled door behind the grille. The final rendering simplifies the scrolls and roller blinds.",
         "registration": {
           "source": "a3d435a176f2e17143499b49542c346c08a8f2c4dee95e5b46c497d732216b13",
@@ -409477,7 +409477,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "415335eb5fb9af4828375d78a4d379d22ba9a463ff23a93b2e21c7b1fb2855d8",
+          "render": "8921b4352d7dd8b256de13cb36fc882360b474af66cf7dd4f57825f084b081d9",
           "use": "Residential DAGid_27539_20261208. Two-level cream house on the west side of Bradford. Its private garage sits about 3.7 m behind the neighboring driveway fronts.",
           "roof": "The straight projecting cap follows 231 USGS 2023 returns at a median roof elevation of 28.20 m. The edge extends 1.34 m beyond the source front.",
           "doors": "A pale paneled door is visible behind the ornamental grille on the right. The wide taupe garage on the left has a four-column white grid and a horizontal glass band.",
@@ -410409,7 +410409,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "cortland-wood-entry",
-        "model": "90b37bc26cdbab7d670905900a7a66fa3b2784f68899869537138e213dc66271",
+        "model": "e4edf051c6a00b465dd6813785398aa6cf08a979794ed4018208437b410c9663",
         "note": "Set the shared wall at the USGS roof break about 1.4 m downhill of the original line. Rebuilt the sloping apron, wood screen and two plant crowns beside the garage. Mapillary views 1008894063748652 and 638242131807367 by marker_geo supply the garage, entry and left window behind the tree. The white siding and new garage follow the 2023 views. The burgundy finish in view 831611107469458 by bhousel is older. The wood grain and plants are simplified. Holding the original camera fixed leaves the corrected facade slightly to the right of its photographic position.",
         "registration": {
           "source": "ba886efd40f103f1cbc81470c8136e1740a00ec5049682ac96f70226525169b8",
@@ -410423,7 +410423,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "90b37bc26cdbab7d670905900a7a66fa3b2784f68899869537138e213dc66271",
+          "render": "e4edf051c6a00b465dd6813785398aa6cf08a979794ed4018208437b410c9663",
           "use": "Residential DAGid_27544_20261208. Two-level house on north Cortland, downhill of the curtained house. A separate entrance shares the ground level with a private garage.",
           "roof": "The main flat roof is at 29.82 m from the median of 146 USGS 2023 points near the dominant level. A second sample on the corrected footprint gives 29.81 m. The white lip projects about 0.30 m with a top near 29.99 m.",
           "doors": "A warm wood entrance sits in the left recess. Four groups of gridded lights and two low vent groups cross the white garage to the right.",
@@ -410502,7 +410502,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-mint-grille",
-        "model": "8169369eaf3571c76f6551f935022698c5e6bf3bf1a1f4b85b4db51c561b8eb1",
+        "model": "d2a2eeffd53727e1cdc625227d13bf6a1c1595ce335a317df3c714afd624f029",
         "note": "Rebuilt the horizontal mint boards, four upright white trim strips and pale grille. Mapillary views 656634906537511 and 315926977826401 by marker_geo confirm both windows and the separate entry beyond the small tree. The closer views 497263721315124 and 306485057662863 by bhousel show the pale six-panel leaf and ornamental gate. The folds and metalwork are simplified.",
         "registration": {
           "source": "078bf085a2e93b313b3695c2ea8bd4bbd4710c30417c7097d2d1b760a5331768",
@@ -410516,7 +410516,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "8169369eaf3571c76f6551f935022698c5e6bf3bf1a1f4b85b4db51c561b8eb1",
+          "render": "d2a2eeffd53727e1cdc625227d13bf6a1c1595ce335a317df3c714afd624f029",
           "use": "Residential DAGid_27536_20261208. Two-level house on west Bradford uphill of the coral room. Its private garage and separate pedestrian entrance share the lower story.",
           "roof": "The main flat roof follows 176 USGS 2023 returns at a median of 33.05 m. The raised white cap reaches 33.24 m and extends 1.25 m beyond the survey front.",
           "doors": "A pale six-panel door stands behind an ornamental grille on the right. The wide mint garage on the left has four sections, a dark band of lights and two low vent groups.",
@@ -410539,7 +410539,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "bradford-honey-siding",
-        "model": "8c946bcb70f52b7a86e71a999d0f4afe1f9f53772c97ccf24bc561323d41fed2",
+        "model": "2170a01155eb9d01986bef987660b47de85bb1ac2b6c0be3cb29c400786e55ee",
         "note": "Added honey-colored horizontal boards over a charcoal ground wall, two dark-framed sliders, a white paneled garage and a separate right entry. Mapillary views 3664675730483197 and 3476632829241416 by marker_geo supply the second window beyond the streetlight. Close view 306485057662863 by bhousel shows the climbing plant and ironwork. The entry is in deep shade. The 35.17 m main plane follows 146 USGS 2023 returns. The narrow elevated outline at 36.32 m is drawn as a railing. Its construction and the raised rear features remain uncertain. Reached the closed grille at (-947.02, 5647.78) and the garage at (-947.87, 5651.23). Reversed at least 6.821 m from each stop. Walked more than 31.8 m each way on the west sidewalk past the curb trees.",
         "registration": {
           "source": "28229bcd7f50d006cbbdf7693816de1176280285c489e3df645315f1eb5e06b0",
@@ -410711,6 +410711,90 @@
         "note": "The closer view shows the depth of the right recess and the smaller panel. A parked car hides the thresholds, so their profiles remain estimates."
       },
       "view": "Street view from Mason looking past the turquoise service door"
+    },
+    {
+      "id": "0097586",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "550d8ce02c47515c9fcb939dab526d280406a167",
+      "source": "cb598accd9bf3fdebeaac126e7579a91e834243199b6ccab07b57e6bb0996284",
+      "date": "2023-10-10",
+      "photo": "d777a7b7b32de0167e0dc69cb4b77eae3b6feae9177f05e38084f3bf092e56a5",
+      "model": "6f4bba1982b52e787a3cee53e185b485b5f96061c72eebd93554cef9f2237527",
+      "yaw": 3.1147736052956523,
+      "note": "The mottled front had three upper sashes and a brown door on the left. Two ground windows occupied the green double garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-green-grid",
+        "model": "5246699a3dc3bb20d717221bc193d359bf9043d8227611e13cc131753f582684",
+        "note": "Restored the projecting mint upper floor, vertical boards, two broad sliders with dark connecting rails and a green garage with a dark grid. Mapillary views 346915664364891 and 325824000040144 by marker_geo show the white curtain on the left. The close view 471227023933114 by bhousel shows the ornamental grille at right. The door behind it remains in shadow. The main roof median from 174 USGS 2023 returns is 36.85 m. The front cap reaches 37.04 m and projects 1.36 m beyond the survey front. A small roof projection reaches 37.93 m in the model. Reached the closed grille at (-945.32, 5640.45) and the garage at (-946.17, 5643.92). Reversed at least 6.738 m from each stop. Walked more than 24.4 m in each direction along two routes on the west sidewalk.",
+        "registration": {
+          "source": "cb598accd9bf3fdebeaac126e7579a91e834243199b6ccab07b57e6bb0996284",
+          "x": -935.61,
+          "z": 5642.55,
+          "yaw": 3.1147736052956523,
+          "photoYaw": 3.1147736052956523,
+          "zoom": 1.1,
+          "recordedX": -937.88,
+          "recordedZ": 5640.22
+        }
+      }
+    },
+    {
+      "id": "0098168",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "550d8ce02c47515c9fcb939dab526d280406a167",
+      "source": "cb598accd9bf3fdebeaac126e7579a91e834243199b6ccab07b57e6bb0996284",
+      "date": "2023-10-10",
+      "photo": "6a11a99224ab99c62a71a66a5786f6d8944e611b65a2ee555fde159b216ec21c",
+      "model": "e46622f1e8b5f1c5a3edb953bd96a0950d57b2644f7c2f9fb8f5f0a8c29967dd",
+      "yaw": -2.4173702940307,
+      "note": "The masonry front put a red door on the left beneath three narrow windows. It missed both the wide garage and the right entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-red-uprights",
+        "model": "7cdda69315c1fbe975b92c9e560a1122afb21393ab6d960f4657c480cd2378ce",
+        "note": "Restored the cream horizontal boards, four red uprights, red roof edge and two broad windows. Mapillary views 346915664364891 and 855451269312204 by marker_geo show the garage open. The closed red grid and pale panels follow the 2016 views 471227023933114 and 537284453938860 by bhousel. Plants partly screen the grille and the door finish remains uncertain. The main roof median from 231 USGS 2023 returns is 38.62 m. The front cap reaches 38.81 m and projects 1.33 m beyond the survey front. A small roof projection reaches 40.01 m in the model. Reached the closed grille at (-943.59, 5633.06) and the garage at (-944.42, 5636.41). Reversed at least 6.774 m from each stop. Walked more than 24.4 m in each direction along two routes on the west sidewalk.",
+        "registration": {
+          "source": "cb598accd9bf3fdebeaac126e7579a91e834243199b6ccab07b57e6bb0996284",
+          "x": -936.11,
+          "z": 5642.9,
+          "yaw": -2.4173702940307,
+          "photoYaw": -2.4173702940307,
+          "zoom": 1.08,
+          "recordedX": -937.88,
+          "recordedZ": 5640.22
+        }
+      }
+    },
+    {
+      "id": "0099436",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "550d8ce02c47515c9fcb939dab526d280406a167",
+      "source": "d397512ac0178550eb18afd5942df77dc3d4f44e769520c490481842c7b5f778",
+      "date": "2023-10-10",
+      "photo": "3b57bc471fb5ce3d7b7392d1edae7710140c76903b2f3ede74b27fc96e243956",
+      "model": "56ca9b5c0353ad91285601c4c5b03c3c485b1be038b4c8b0f8d732b6ba67e7b0",
+      "yaw": 2.7085805667110723,
+      "note": "Three narrow upper windows and a door on the left displaced the two broad sliders and separate right entrance. The ground windows occupied the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-diamond-lights",
+        "model": "2d34aa4b433712063888094d119b808f8632aba5e6be533e9236051ba7cd2f43",
+        "note": "Rebuilt the gray vertical boards, white window trim, projecting cap, two wide sliders, white double garage with eight diamond lights and a grille on the right. Mapillary views 663024745919129 and 631833138872478 by marker_geo show the window pair and garage. Close views 487668445763377 and 537284453938860 by bhousel resolve the grille pattern. The shaded door behind it remains uncertain. The main roof median from 179 USGS 2023 returns is 40.44 m. The front cap reaches 40.65 m and projects 1.24 m beyond the survey front. A small roof projection reaches 41.54 m in the model. Reached the closed grille at (-941.91, 5625.70) and the garage at (-942.74, 5629.14). Reversed at least 6.816 m from each stop. Walked more than 24.4 m in each direction along two routes on the west sidewalk.",
+        "registration": {
+          "source": "d397512ac0178550eb18afd5942df77dc3d4f44e769520c490481842c7b5f778",
+          "x": -931,
+          "z": 5622.64,
+          "yaw": 2.7085805667110723,
+          "photoYaw": 2.7085805667110723,
+          "zoom": 1.38,
+          "recordedX": -933.24,
+          "recordedZ": 5620.66
+        }
+      }
     }
   ]
 }
