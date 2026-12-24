@@ -110,12 +110,16 @@ export function lyonSteps(b: Batch, player?: Walker, owned?: MeshLambertMaterial
     box(stone, (l + r) / 2, (a + c) / 2, h, r - l, c - a, depth)
     ramp(l, r, a, c, h, h)
   }
-  function flight(u: number, width: number, a: number, c: number, h: number, y: number, count: number) {
+  function flight(u: number, width: number, a: number, c: number, h: number, y: number, count: number, betweenLandings = false) {
     ramp(u - width / 2, u + width / 2, a, c, h, y)
     const run = (c - a) / (count || 1)
+    // At Vallejo the landing itself supplies the first edge. The thirteen
+    // intermediate treads divide the full drop into fourteen equal rises.
+    if (betweenLandings) box(cap, u, a - 0.009, h + 0.003, width, 0.047, 0.025)
     for (let j = 0; j < (count || 1); j++) {
-      const top = mix(h, y, (j + 0.5) / (count || 1))
-      box(count && j % 3 === 0 ? 0xb4aa98 : stone, u, a + run * (j + 0.5), top, width, run + 0.002, a >= 693.5 ? 1.75 : 1.15)
+      const f = betweenLandings ? (j + 1) / (count + 1) : (j + 0.5) / (count || 1)
+      const top = mix(h, y, f)
+      box(count && j % 3 === 0 ? 0xb4aa98 : stone, u, a + run * (j + 0.5), top, width, run + 0.002, betweenLandings ? 1.75 : 1.15)
       if (count) box(cap, u, a + run * (j + 1) - 0.009, top + 0.003, width, 0.047, 0.025)
     }
     if (!count) {
@@ -193,7 +197,8 @@ export function lyonSteps(b: Batch, player?: Walker, owned?: MeshLambertMaterial
   obstacle(center, 691.1, 83.37, 13.65, 0.28, 3.54)
   balustrade(center - 6.79, center + 6.79, 690.96, 83.36)
   landing(center - 1.48, center + 1.48, 691.2, 693.5, 80.39, 1.54)
-  flight(center, 2.96, 693.5, 697.8, 80.39, 78.2, 13)
+  // Mapillary 115499394153395 and 3023318597960820 show all 14 risers.
+  flight(center, 2.96, 693.5, 697.8, 80.39, 78.2, 13, true)
   // Lap the level contact surface 1 cm under the last riser so that
   // a downward ray cannot slip through the shared edge at city scale.
   box(stone, center, 698.4, 78.2, 2.98, 1.2, 1.1)

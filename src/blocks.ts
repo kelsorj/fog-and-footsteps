@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750132002005',
+    image: 'lyonrisers',
+    title: 'Lyon plaque flight',
+    note: 'Fourteen even rises connect the sidewalk and landing. Previously the two end rises were half as high.',
+    walk: './#walk--3222_-706',
+    shot: '115499394153395',
+  },
+  {
     code: '060750110021002',
     image: 'harrissidewalk',
     title: 'Van Ness sidewalk',

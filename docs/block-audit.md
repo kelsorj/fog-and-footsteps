@@ -164,6 +164,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific from Van Ness to Polk | 1,515 | 5 | Five of seven fronts passed. Checked the drive, entrances and walking and running along Pacific in both directions. |
 | Custom House Place | 1,515 | 0 | Checked public approaches, closed gates and both sidewalks. Removed simulated through traffic. |
 | Van Ness at Pacific | 1,515 | 0 | Walked both sides of Van Ness and crossed at Pacific. The east path clears near the curb. |
+| Lyon plaque flight at Vallejo | 1,515 | 0 | Confirmed 14 rises below the plaque and tested both sides uphill and downhill. |
+
+## Lyon plaque flight at Vallejo
+
+At the [Lyon Street Steps](http://127.0.0.1:5175/blocks.html#060750132002005), two independent high-resolution views show 14 risers below the plaque, with 13 treads between the landings. Dividing the surveyed drop evenly gives a modeled 15.64 cm rise. Four game walks up and down both sides cleared all 56 segments within 5.5 cm. Four camera pairs were checked. Other flights need independent counts. No building passes added.
+
+Lyon plaque flight ([before](../public/audit/changes/lyonrisers-before.png), [after](../public/audit/changes/lyonrisers-after.png))
 
 ## Van Ness at Pacific
 

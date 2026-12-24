@@ -88,7 +88,7 @@ test('Broadway has eight 15-step runs with attached posts and a wider halfway la
   assert.equal(height(0, 700), undefined)
 })
 
-test('Both switchbacks descend along the garden ends and return inward to the 13 Vallejo steps', async (t) => {
+test('Both switchbacks descend along the garden ends and return inward to the plaque landing', async (t) => {
   const { boxes, height, surface } = await fixture(t)
   for (const side of [-1, 1]) {
     const outer = side * 7.95
@@ -110,8 +110,35 @@ test('Both switchbacks descend along the garden ends and return inward to the 13
     }
     assert.equal(height(outer, 696), undefined)
   }
-  const last = boxes.filter((p) => p.t > 693.5 && p.t < 697.8 && p.width > 2.9 && p.depth > 0.3)
-  assert.equal(last.length, 13)
+})
+
+test('Fourteen equal risers connect the plaque landing to Vallejo on both sides of the rail', async (t) => {
+  const { boxes, surface, height, terrain } = await fixture(t)
+  const flight = boxes.filter((p) => Math.abs(p.u) < 0.01 && p.width > 2.9 && p.t >= 692 && p.t < 699)
+  const levels = flight.filter((p) => p.depth > 0.3).sort((a, b) => a.t - b.t)
+  const edges = flight.filter((p) => p.depth < 0.05).sort((a, b) => a.t - b.t)
+  // Include both landings so a half-height end riser cannot pass.
+  assert.equal(levels.length, 15)
+  assert.equal(edges.length, 14)
+  close(levels[0].y, 80.39)
+  close(levels.at(-1).y, 78.2)
+  for (const [i, edge] of edges.entries()) {
+    const t = 693.5 + i * 4.3 / 13
+    close(levels[i].y - levels[i + 1].y, 2.19 / 14)
+    close(edge.t, t - 0.009)
+    close(edge.y, levels[i].y + 0.003)
+    for (const u of [-0.65, 0.65]) {
+      if (i < 13) {
+        const step = levels[i + 1]
+        close(step.t, t + 4.3 / 26)
+        for (const sample of [t + 0.01, step.t, t + 4.3 / 13 - 0.01]) {
+          assert.ok(ground(terrain, xAt(u, sample), -sample) < step.y)
+        }
+      }
+      close(surface(u, t), 80.39 - i * 2.19 / 13)
+      close(height(u, t), surface(u, t))
+    }
+  }
 })
 
 test('The overlook, planting and retaining wall prevent shortcuts while both side passages remain open', async (t) => {
