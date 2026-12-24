@@ -18,6 +18,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750254023006',
+    image: 'alemanyeven',
+    title: 'Even stalls',
+    note: 'The longer row faces the shared aisle. The crossing below stalls 16 and 18 runs through the first gap.',
+    id: '0003202',
+    plan: 'https://www.sf.gov/sites/default/files/2024-03/LEASE%20OF%20REAL%20PROPERTY%20RED%20%E2%80%93%20RFP24%20%E2%80%93%20001%20AFM.pdf#page=69',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanyodd',
+    title: 'Odd stalls',
+    note: 'The gap between 43 and 45 faces the gap between 60 and 62. The city plan records vendor numbers. The signs are estimates.',
+    id: '0002891',
+    plan: 'https://www.sf.gov/sites/default/files/2024-03/LEASE%20OF%20REAL%20PROPERTY%20RED%20%E2%80%93%20RFP24%20%E2%80%93%20001%20AFM.pdf#page=69',
+  },
+  {
     code: '060750313013009',
     image: 'graftonred',
     title: 'Grafton corner',
@@ -1253,9 +1269,9 @@ async function start() {
     const r = blocks.get(c.code)!.rows.find((b) => b.id === c.id)
     el('actions').replaceChildren(
       r ? link('Survey record', './survey.html#' + r.segment + '/' + r.id) : link('Walk here', c.walk!),
-      link('Street photo ↗', 'https://www.mapillary.com/app/?pKey=' + c.shot),
+      c.plan ? link('City stall plan ↗', c.plan) : link('Street photo ↗', 'https://www.mapillary.com/app/?pKey=' + c.shot),
     )
-    if (c.image === 'alemanylong' || c.image === 'alemanyblue')
+    if (c.code === '060750254023006')
       el('actions').append(link('Explore market ↗', './#alemany-market'))
     if (c.image === 'goldman') el('actions').append(link('Explore courts ↗', './#goldman-tennis'))
     for (const button of el('switches').children)

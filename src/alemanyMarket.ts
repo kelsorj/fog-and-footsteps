@@ -1,5 +1,5 @@
 // Alemany Farmers' Market, 100 Alemany Blvd. The two runs are 174 m and
-// 102 m long. Measure along the roofs from the Putnam end of each run.
+// 102 m long. Measure along the roofs from the Tompkins end of each run.
 // Painted panels are original illustrations, not photographs of the murals.
 import { Wall, type Point } from './geometry'
 import { point, volume } from './houseDetails'
@@ -10,7 +10,7 @@ const blue = 0x42749a
 const stone = 0xba9981
 const lip = 0xe1c676
 
-// Sixteen illustrations share one small sheet on a close tile.
+// Thirteen illustrations and the stall plates share one close-range sheet.
 function paint(g: CanvasRenderingContext2D) {
   function oval(x: number, y: number, w: number, h: number, c: string, angle = 0) {
     g.beginPath()
@@ -19,7 +19,18 @@ function paint(g: CanvasRenderingContext2D) {
     g.fill()
   }
   g.scale(0.75, 0.75)
-  for (let j = 0; j < 16; j++) {
+  for (let i = 0; i < 86; i++) {
+    const [x, y] = plate(i)
+    g.fillStyle = '#173446'
+    g.fillRect(x, y, 64, 32)
+    g.fillStyle = '#f5e6b5'
+    g.fillRect(x + 4, y + 3, 56, 26)
+    g.fillStyle = '#183242'
+    g.textAlign = 'center'
+    g.font = 'bold 23px sans-serif'
+    g.fillText(String(i < 54 ? 2 * i + 2 : 9 + (i - 54) * 2), x + 32, y + 24)
+  }
+  for (let j = 0; j < 13; j++) {
     g.save()
     g.translate((j % 4) * 256, Math.floor(j / 4) * 256)
     g.beginPath()
@@ -129,10 +140,33 @@ function paint(g: CanvasRenderingContext2D) {
   }
 }
 
+function plate(i: number) {
+  return [256 + (i % 12) * 64, 768 + Math.floor(i / 12) * 32]
+}
+
+// SF Real Estate Division RFP 24-001, exhibit A-2 (2024). Numbered
+// vendor spaces share a structural bay in pairs. P is a pedestrian opening.
+// The divider spacing within each run is an estimate from the roof survey.
+export function marketBays(wide: boolean, length: number) {
+  const bays: { start: number; end: number; stalls: number[] }[] = []
+  const unit = (length - 0.56) / (wide ? 33 : 56)
+  let start = 0.28
+  function append(stalls: number[]) {
+    const end = start + unit * (stalls.length || 1)
+    bays.push({ start, end, stalls })
+    start = end
+  }
+  for (let number = wide ? 9 : 2; number <= (wide ? 71 : 108); number += 4) {
+    append([number, number + 2])
+    if (number === 14 || number === 58 || number === 41) append([])
+  }
+  return bays
+}
+
 export function marketPavilions(s: Scene, wide: boolean, depth: number) {
   const { b, w, parts, near, base, owned } = s
-  const count = wide ? 16 : 28
-  const run = (w.len - 0.56) / count
+  const bays = marketBays(wide, w.len)
+  const count = bays.length
   // The 2023 returns rise about 1.1 and 1.8 m up the two roofs. A
   // citywide median height leaves almost no headroom at the uphill end.
   const roofAt = (u: number) => (wide ? 10.52 + 0.011 * u : 9.85 + 0.0105 * u)
@@ -159,8 +193,9 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
         v + 0.244,
       ])
   }
+  const edge = wide ? w : new Wall(b, ...point(w, w.len, -depth), ...point(w, 0, -depth))
   for (let i = 0; i <= count; i++) {
-    const u = 0.28 + run * i,
+    const u = bays[i]?.start ?? w.len - 0.28,
       h = roofAt(u)
     const d = wide ? depth * 0.52 : depth * 0.42
     const span = wide ? 3.54 : 3.26
@@ -173,7 +208,7 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       span - 0.08,
       bottom + 0.1,
       h - bottom - 0.37,
-      i === 0 ? (wide ? 1 : 0) : 2 + ((i * 5 + (wide ? 7 : 0)) % 14),
+      i === 0 ? (wide ? 1 : 0) : 2 + ((i * 5 + (wide ? 7 : 0)) % 11),
     )
     // Concrete returns flare out under the eaves of the blue roof.
     if (wide) {
@@ -198,6 +233,8 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       }
     }
     if (i === count) break
+    const { end: limit, stalls } = bays[i]
+    const run = limit - u
     const x = i === 0 ? 0 : u,
       end = i + 1 === count ? w.len : u + run
     const mid = (x + end) / 2,
@@ -207,6 +244,19 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       for (const edge of [0.05, depth - 0.05])
         w.ledge(wide ? blue : 0xb6b8b5, mid, top - 0.15, end - x, 0.33, 0.105, -edge)
       if (!wide) w.ledge(lip, mid, top - 0.07, end - x, 0.12, 0.12, -depth)
+      if (!stalls.length) continue
+      if (detail) {
+        for (const [j, number] of stalls.entries()) {
+          const [a, v] = plate(wide ? 54 + (number - 9) / 2 : number / 2 - 1)
+          const at = u + run * (j ? 0.75 : 0.25)
+          edge.face(key, 0xffffff, (wide ? at : w.len - at) - 0.31, top - 0.31, 0.62, 0.31, wide ? 0.035 : 0.084, [
+            (a + 1) / 1024,
+            1 - (v + 31) / 1024,
+            (a + 63) / 1024,
+            1 - (v + 1) / 1024,
+          ])
+        }
+      }
       const U = u + run / 2
       // Split concrete counters and a central opening for loading. Leave
       // the full covered customer walk clear along the outer edge.
@@ -217,6 +267,7 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
         w.ledge(0xd3b39b, cx, ground + 0.36, run * 0.36, 0.05, 0.64, -v)
       }
     }
+    if (!stalls.length) continue
     for (const side of [-1, 1]) {
       const cx = u + run * (0.5 + side * 0.26)
       const v = wide ? depth * 0.34 : depth - 0.98
@@ -254,18 +305,26 @@ export function alemanyPaving(g: CanvasRenderingContext2D) {
   g.fillStyle = '#bbb3a7'
   g.fillRect(-0.4, -0.12, 174.5, 5.95)
   g.fillRect(40.1, 18.6, 103, 10.35)
+  // Both public crossings on exhibit A-1 line up with P on A-2.
+  // Leave the gaps open all the way across the loading lanes.
+  const bays = marketBays(false, 173.76)
   g.fillStyle = '#dad8cd'
-  for (const [left, right, y] of [
-    [1, 166, -7],
-    [2, 170, 5.95],
-    [41, 141, 29.3],
-  ]) {
-    for (let u = left; u < right; u += 3.08) {
-      if (Math.abs(u - 95) > 3.3) g.fillRect(u, y, 0.115, 5.12)
+  for (const { start, end, stalls } of bays) {
+    if (!stalls.length) {
+      for (let j = 0; j < 17; j++) g.fillRect(start + 0.24, 6.4 + j * 0.71, end - start - 0.48, 0.32)
+      continue
+    }
+    for (const u of [start, (start + end) / 2, end]) {
+      g.fillRect(u, -7, 0.115, 5.12)
+      g.fillRect(u, 5.95, 0.115, 5.12)
     }
   }
-  for (const x of [34, 94, 147]) for (let j = 0; j < 11; j++) g.fillRect(x, 11.3 + j * 0.66, 2.64, 0.29)
+  for (const { start, end, stalls } of marketBays(true, 101.69)) {
+    if (!stalls.length) continue
+    for (const u of [start, (start + end) / 2, end]) g.fillRect(40.675 + u, 29.3, 0.115, 5.12)
+  }
   g.fillStyle = '#d3c380'
-  for (let i = 3; i < 35; i += 3.08) g.fillRect(i, 18.3, 0.12, 5.3)
+  for (let i = 0; i <= 4; i++) g.fillRect(40.675 - i * 3.08, 18.3, 0.12, 5.3)
+  for (let i = 0; i <= 16; i++) g.fillRect(142.365 + i * 3.08, 18.3, 0.12, 5.3)
   g.restore()
 }
