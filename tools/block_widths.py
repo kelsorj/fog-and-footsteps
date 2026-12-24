@@ -137,6 +137,13 @@ def fits(curbs, roads, previous, buildings):
                 # this buildings index after realigning Powell at Clay.
                 if name == "Powell" and path[0] == (-0.33, -104.34) and path[-1] == (-0.6, -203.38):
                     span = min(span, 14.49)
+                # Along Stockton the source silhouettes include suspended
+                # awnings. stocktonPlan and nobRow8 restore the shop walls.
+                if name == "Stockton" and width == 11:
+                    span = {
+                        ((145.5, -302.45), (145.76, -401.61)): 14.68,
+                        ((145.76, -401.61), (145.66, -500.52)): 14.71,
+                    }.get(tuple(map(tuple, path)), span)
                 changes.append([name, width, path, span])
     print(len(changes), "additional blocks fitted to both outer curbs")
     return changes

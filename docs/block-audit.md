@@ -144,6 +144,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Franconia lower lane | 1,440 | 0 | Compared five additional homes and tested nine approaches along the lower lane. All five remain partial. |
 | North Pacific between Jones and Taylor | 1,451 | 11 | Compared 14 fronts from 31 views and tested 38 stops and returns. Eleven passed. |
 | Jackson from Montgomery to Balance | 1,457 | 6 | Compared seven fronts and tested 26 approaches, plus eight walks on four sides. Six passed. |
+| Stockton at Jackson | 1,457 | 0 | Checked both sides of Stockton, ten approaches, the crossing and traffic geometry. |
+
+## Stockton at Jackson
+
+At [Stockton and Jackson](http://127.0.0.1:5175/blocks.html#060750113001000), restored two block widths to 14.71 m north and 14.68 m south, moved five walls clear of the sidewalk, adjusted four crosswalks and updated the car routes. Tested ten entrances and both sides of each block for at least 78 m in both directions. The citywide comparison now finds both Jackson and Pacific within tolerance at Stockton. Washington remains open. These are street corrections only.
+
+Crossing Stockton ([before](../public/audit/changes/stocktonacross-before.png), [after](../public/audit/changes/stocktonacross-after.png))
 
 ## Jackson from Montgomery to Balance
 
@@ -161,7 +168,7 @@ On [Pacific from Jones to Taylor](http://127.0.0.1:5175/blocks.html#060750108002
 
 Along the [Franconia lower lane](http://127.0.0.1:5175/blocks.html#060750251002006), rebuilt five more houses and the rail between street and lower access. Reached nine stops and walked at least 50 m each way on the sidewalk and 37 m on the lower lane. No camera center could be confirmed, so none was counted as verified.
 
-Sage arch ([before](../public/audit/changes/franconiaarch-before.png), [after](../public/audit/changes/franconiaarch-after.png)) · Square projecting bays ([before](../public/audit/changes/franconiasolar-before.png), [after](../public/audit/changes/franconiasolar-after.png))
+Franconia sage arch ([before](../public/audit/changes/franconiaarch-before.png), [after](../public/audit/changes/franconiaarch-after.png)) · Square projecting bays ([before](../public/audit/changes/franconiasolar-before.png), [after](../public/audit/changes/franconiasolar-after.png))
 
 ## Stockton north of Jackson
 

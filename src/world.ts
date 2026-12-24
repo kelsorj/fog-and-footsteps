@@ -138,6 +138,7 @@ import {
   type Street,
 } from './streetDetail'
 import { stairGardens } from './stairGardens'
+import { stocktonPlan } from './stocktonPlan'
 import { stocktonGrade } from './stocktonGrade'
 import { gradeTelegraphHill, stairways } from './stairways'
 import { buildSummit, gradeSummit, masts, radioLots } from './twinPeaks'
@@ -2186,6 +2187,10 @@ export class CityWorld {
               if (key === '-35_8') {
                 const village = villagePlan(lot)
                 if (village) return [village]
+              }
+              if (key === '0_-2') {
+                const plan = stocktonPlan(lot)
+                if (plan) return [plan]
               }
               const measured = measuredPlan(lot)
               if (measured) return [measured]

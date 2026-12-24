@@ -415779,7 +415779,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-jackson-corner",
-        "model": "be58653bb9aac8478934be117c51f2e93ca380661dc6648876274e0969024109",
+        "model": "5aaa8224fc1a1da7c5b6f0fa66c3b74b26f711318ff9262413d3c84699aad45d",
         "note": "Restored the mint Stockton fascia, green awning with red edge, produce stand and stepped right entrance. Continued the market around the corner on Jackson.",
         "registration": {
           "source": "5058c50bf145f4c1887ce6057b384d1f6fcc358bf0e6bceaa933b3972ac1cb09",
@@ -415791,7 +415791,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "be58653bb9aac8478934be117c51f2e93ca380661dc6648876274e0969024109",
+          "render": "5aaa8224fc1a1da7c5b6f0fa66c3b74b26f711318ff9262413d3c84699aad45d",
           "use": "Residential in the city land use record DAGid_76313_20261208. The residential record includes upper rooms above a corner market with fruit and vegetables on both streets.",
           "roof": "The 2023 USGS returns locate a flat deck near 43.56 m. A shallow cornice wraps both faces and the small rear cut remains.",
           "windows": "Two pairs of red-trimmed windows on Stockton and four on Jackson per row, with shallow arches over both rows. A small metal escape faces Jackson.",
@@ -415832,7 +415832,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-tian-tian",
-        "model": "07eb463c8e5a892df7be760d69089cefff06b01ad19082ab4005ce3d1c700741",
+        "model": "5b208c55a14aeb2011f8ef8ab4bda32d28ec52701df00e885115c83bf96a0b84",
         "note": "Restored the broad teal sign, recessed openings and produce counters at 1117. Added a pale upper wall, three white escape landings and a covered gallery with raised eaves. Mixed retail in the city land use record DAGid_76310_20261208. Tian Tian Market occupies the Stockton ground floor. The upper gallery and enclosed flanking rooms are visible from the street. The 2023 USGS returns put the long roof plane near 47.45 m, with raised eaves and narrow courts on both sides. The upper gallery depth remains approximate. Three recessed areas alternate with two produce displays. Dark interiors and movable stock obscure the exact door leaves and stall depths. Two tiers of four window groups have dark green lintels. The gallery above has small enclosed end rooms, a central opening and a full-width rail. Approached three inset areas and both display counters, reversing from each. Walked at least 54.4 m each way on Stockton. Keep open for a clearer view of the frontage behind stock, vehicles or shadows.",
         "registration": {
           "source": "50d9ccb480ca0058b00dc884e640fa317a3dba52fcfc11a194af0c7b30950e03",
@@ -415876,7 +415876,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-wing-sing",
-        "model": "2881e0db6ad7438075ba5170f476ed773990e0add121da2a868ef78326dd9123",
+        "model": "e8307f200e12ce35926e5dfccba7c157640dffb4ef6653533ca93e0e5a0fcd0c",
         "note": "Built the scalloped red sign, blade, display shelves, two recessed entrances and an upper metal balcony with ladder at 1125 Stockton. Residential in the city land use record DAGid_76309_20261208. The city residential parcel has Wing Sing Dim Sum below upper rooms. The photograph shows a food display between the openings. The 2023 USGS returns put the roof plane near 42.60 m, with a shallow rise toward Stockton. The modeled roof uses the median deck elevation. Short inset at left and deeper right opening beside a central food counter. The shadowed doors and the narrow left passage are approximate. Two broad lower windows and a narrow opening between the two upper windows. A continuous balcony runs above the red canopy. Walked up to the two recesses and the counter and returned from each. Walked at least 54.4 m each way on Stockton. Keep open for a clearer view of the frontage behind stock, vehicles or shadows.",
         "registration": {
           "source": "410bf4ff4a0e68e2c9247e755ffe8478641ccb886cd9143fb4cebaa8be398863",
@@ -415902,7 +415902,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-rice-roll",
-        "model": "a8ba0ecb9f951f01e7ddab834b4b1d72b4349762ad49f586f590d5a6bdaf4ff9",
+        "model": "dbdfd1f0f6835e1d3af3d9e78ea007573e1f0380b5a3fae213089d83d2e1193f",
         "note": "Added physical storefront recesses below a projecting burgundy Rice Roll Express sign. Restored the central balcony and upper escape above the shop. Mixed retail in the city land use record DAGid_76308_20261208. Rice Roll Express occupies the ground floor. The sign and upper lettering are only partially reproduced. The 2023 USGS returns place the main deck at about 43.58 m. The long rear wall retains the court on its north side. A broad recessed entrance sits between narrower sections. A vehicle obscures parts of the lower frontage, so the side leaves remain approximate. Three openings per tier include the taller central pair behind the lower railing. The upper landing extends across the wall. Approached the center and both side openings and reversed back to the sidewalk. Walked at least 54.4 m each way on Stockton. Keep open for a clearer view of the frontage behind stock, vehicles or shadows.",
         "registration": {
           "source": "7eba33471c62cca7c622cc5737173db403625fdff0bc2c3eff44672a4ef9ebd9",
@@ -415928,7 +415928,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-seafood",
-        "model": "4ddeb564450b55dbcb200c63677fa551744f5620f55a59d7d510bba8735f8b0e",
+        "model": "b405d2ade49f025e7aeb92247ff699154a5564d3a0521d993611539b616c74ea",
         "note": "Restored brown masonry, two rows of four windows, the metal escape and a projected red fascia above the broad recessed opening. Mixed retail in the city land use record DAGid_76334_20261208. The red Stockton fascia advertises seafood and meat. The shop name and rear use are unresolved. The 2023 USGS returns put the principal deck near 41.93 m. The footprint retains the west wing at the end of Bedford Place. Repeated smaller raised strips remain unresolved. A partial roller shutter hangs over the wide opening and counter. A narrower side opening sits at the north end. Stock obscures the exact interior door positions. Four narrow windows per row have a central escape. A pale panel sits above the red sign and below the first tier. Reached two positions inside the broad recess and one at the side opening, then backed out. Walked at least 54.4 m each way on Stockton. Keep open for a clearer view of the frontage behind stock, vehicles or shadows.",
         "registration": {
           "source": "193391bfdd79e1aeb5da3566e95d1a42d70b1a45aec4f4bbaf57999fed2b4d63",
@@ -416835,7 +416835,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-produce-canopy-lot1",
-        "model": "92d1235acabc0d67bf19e1e7e34f167e44bb701f782036e12a369e887a409127",
+        "model": "acb7bbec03cef48d285b9b3f6a38212ac0ef648873e83719e7dfa6de5f34a6ff",
         "note": "Restored the market opening, green fascia, produce counters and two tiers of three arched windows below a 43.75 m roof. Returned from three counter approaches. Following a survey correction the north approach rises 0.19 m over 4.85 m. Check concealed doors behind the truck before counting."
       },
       "view": "Street view from Stockton looking southeast toward the green market"
@@ -416853,7 +416853,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-1108-city-super-lot2",
-        "model": "c4f31aa48052f13990bce70ea8ba6a80044b095ce1edf10b8dab4c3cb37411fc",
+        "model": "5df562fa926ade2104f47f55a6a91d102f523a8eab24589823dcdd641a0923b0",
         "note": "Restored three dark windows, a 40.18 m front roof, higher rear and green 1108 Stockton sign. Checked the wide shutter and narrow side panel on foot. The closed shutter conceals the doors. A second view with the market open has a van in front. Keep the entrances open for review."
       },
       "view": "Street view from Stockton at the City Super shutter"
@@ -416871,7 +416871,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "stockton-photo-focus",
-        "model": "cba350a455a88abe68c9d867510b0aaa70fbe75ea2becbc833d6ae58266f1298",
+        "model": "cdacc8262933777b01cf2b566282a4eda6e31dd4d83e68f155522d1139cf8ed0",
         "note": "Rebuilt the light tan corner with the red Photo Focus fascia, blue band, recessed entry, display windows and the long Jackson return.",
         "registration": {
           "source": "5058c50bf145f4c1887ce6057b384d1f6fcc358bf0e6bceaa933b3972ac1cb09",
@@ -416883,7 +416883,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "cba350a455a88abe68c9d867510b0aaa70fbe75ea2becbc833d6ae58266f1298",
+          "render": "cdacc8262933777b01cf2b566282a4eda6e31dd4d83e68f155522d1139cf8ed0",
           "use": "Retail in the city land use record DAGid_76303_20261208. Photo Focus and EWS Enterprises occupy the Stockton shop. Jackson has separate jewelry, clothing and herbal storefronts.",
           "roof": "The 2023 USGS returns put the principal roof at 43.52 m. The cornice follows the corner and the rear notch remains.",
           "windows": "Three narrow windows per upper level on Stockton have dark red segmental headers. The upper tiers continue round the corner above a painted wall and separate awnings.",
@@ -419784,7 +419784,7 @@
       "view": "Street view of Stockton produce stands from the north at 1.45×",
       "recheck": {
         "revision": "stockton-grade",
-        "model": "516c0ddfba6235fc8ee0b5a5fb0ba2644890436d282b9f0a8720b464277c3b78",
+        "model": "6e9638504cdae8f26890c346debd24dcb6edc2f3ac16b99297d9c6aff03accb9",
         "note": "Restored the sidewalk, level counters, red lettering and raised valance. Eight approaches rose 0.14 to 0.21 m. The truck still hides the far side."
       }
     },
@@ -421014,6 +421014,42 @@
         "note": "The return has barred openings and an arched entrance. Reached six positions across both faces and walked 23.2 m each way on Balance. The narrow raised pavement along the alley and the rear entry are unresolved."
       },
       "view": "Street view from Balance at Jackson"
+    },
+    {
+      "id": "0054781",
+      "segment": "12207000",
+      "baseline": "c99286a0257d728c23dc7a5f28e01a2a92f6cea4",
+      "source": "5d456f43bc831d1407ca8d75bb334c14398f91f984b64bea8b53b1ad34325626",
+      "date": "2022-06-08",
+      "photo": "17194690bf68de6d38c46730b3f0dcacb47e5b00350451d404e83158128f1464",
+      "model": "3a7a967376dc4a1554ef8849963a1df9fe4cbbb3bc898d40168089a5f12c35c7",
+      "yaw": -2.35,
+      "note": "Stockton narrowed to about twelve metres either side of Jackson and the stripes ended early. Street context only.",
+      "finding": "mismatch",
+      "view": "Street view looking west from Jackson at the crossing",
+      "recheck": {
+        "revision": "stockton-width-cross",
+        "model": "d7812ebc08fcf06f359e13f6f687e74524e6e4661466f825921e4891a54ef8eb",
+        "note": "The game now follows both outer curbs, with 14.68 m south and 14.71 m north of Jackson. Retested four sidewalk runs and ten approaches. Signals, curb paint and frontage details need separate review."
+      }
+    },
+    {
+      "id": "0061441",
+      "segment": "12206000",
+      "baseline": "c99286a0257d728c23dc7a5f28e01a2a92f6cea4",
+      "source": "70b8b232d1426c5297eebfce02d32ea46a2f9491c212591ce5836fa71dc79d52",
+      "date": "2025-08-23",
+      "photo": "512f52035f5f98b58210fd33db130a839bb3254d9e1621c170f18c6ad4633602",
+      "model": "09c243999915903e73a7747f31ee2b7f41fbed7a46e494f1e9e53ea23b7ce13a",
+      "yaw": 1.15,
+      "note": "Stockton narrowed to about twelve metres either side of Jackson and the stripes ended early. Street context only.",
+      "finding": "mismatch",
+      "view": "Street view looking south on Stockton at the crossing",
+      "recheck": {
+        "revision": "stockton-width-corner",
+        "model": "e4116fb356d95197482ce8ab892a7f2e1095c415ce5f38e922d9efb292c92c72",
+        "note": "The game now follows both outer curbs, with 14.68 m south and 14.71 m north of Jackson. Retested four sidewalk runs and ten approaches. Signals, curb paint and frontage details need separate review."
+      }
     }
   ]
 }

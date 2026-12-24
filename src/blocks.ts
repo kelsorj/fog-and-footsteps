@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750113001000',
+    image: 'stocktonacross',
+    title: 'Crossing Stockton',
+    note: 'The crosswalk now spans the measured 14.71 m roadway north of Jackson. Both sidewalks stay open beside the stores.',
+    id: '0054781',
+    shot: '555827283049755',
+  },
+  {
     code: '060750611012008',
     image: 'jacksonzimmermann',
     title: 'Zimmermann',
@@ -85,7 +93,7 @@ const changes = [
   {
     code: '060750251002006',
     image: 'franconiaarch',
-    title: 'Sage arch',
+    title: 'Franconia sage arch',
     note: 'The sloping parapet and arch follow the photo. The camera check still misses this home.',
     id: '0086711',
     shot: '202146444864820',
