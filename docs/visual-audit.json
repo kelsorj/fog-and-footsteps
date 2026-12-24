@@ -408552,6 +408552,71 @@
         "note": "The wall is now pale with varied sill heights. The first window appears larger and farther right than in the photograph. Lower details and vegetation remain incomplete. Walked Joice with steering in both directions."
       },
       "view": "Street view from Joice Street"
+    },
+    {
+      "id": "0036667",
+      "segment": "2155000",
+      "baseline": "47f21a1e237e7fc0431c397c9b3e2598069e4a4b",
+      "source": "292f9e3c985c9392cfeef839c97707f842adf707c736ddb18f0491018cecc4d0",
+      "date": "2016-10-04",
+      "photo": "5be4cd3d4abffdd9267209e0fbd35cd213253f02aaef9ad715447dfed9b415f9",
+      "model": "6f1ca10f54e972940a1fed6bee0412fbc866cd82b2cc0f541c51284d18714c4b",
+      "yaw": 3.5699,
+      "note": "The office was a rectangular shop with full-height windows. The street image shows projecting eaves, a sign, brick screen and separate restroom doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "alemany-office-restrooms",
+        "model": "73d48bf67f2d7bfcca92d78ffb90db6fc4d314a0f8e9f0062ba3db65b83a7105",
+        "note": "The low roof shelters the two doors beside a screen with three stacked openings. Walked up to both entrances and returned. The adjusted game camera is 9.30 m from the recorded pose. Lights, colors and fixtures are approximate.",
+        "registration": {
+          "source": "292f9e3c985c9392cfeef839c97707f842adf707c736ddb18f0491018cecc4d0",
+          "x": -1022.94,
+          "z": 6161.53,
+          "yaw": 3.5699,
+          "photoYaw": 3.5249,
+          "lowRise": true,
+          "zoom": 1.81,
+          "recordedX": -1021.5,
+          "recordedZ": 6152.34
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0036667",
+      "segment": "2155000",
+      "baseline": "47f21a1e237e7fc0431c397c9b3e2598069e4a4b",
+      "source": "8ec1786c91d73197e6233620b501e44b8f409e6c3f45807635de67804853f27a",
+      "date": "2016-10-04",
+      "photo": "9f2d250ba8a2bf2610574a79430c1658cee81ea80668a6afd0d32b21fd129fac",
+      "model": "07f4c8065599daf34b560b43b6f6e38755b3d649c5b75906a8cf4a9007717cee",
+      "yaw": 4.5034,
+      "note": "Repeated full-height windows filled the end of the building and the roof overhang and planting were missing.",
+      "finding": "partial",
+      "recheck": {
+        "revision": "alemany-office-office",
+        "model": "c3b851a1894550d4241585926335aa13c2d1cb67f971eaadf5683d1d55ef6b44",
+        "note": "The overhang, dark high windows, red brick and shrubs now face the exposed parking area. The adjusted camera is 4.79 m from the recorded position. Trees obscure the sill and much of the end wall."
+      },
+      "view": "Alemany market office · Putnam end"
+    },
+    {
+      "id": "0036667",
+      "segment": "2155000",
+      "baseline": "47f21a1e237e7fc0431c397c9b3e2598069e4a4b",
+      "source": "62c13acf64474cd596cceba8782ad5d6b9fd94c1a4a2b04ac193ccd455691370",
+      "date": "2016-10-04",
+      "photo": "b09cf94cdf82ef7ca2aef9002fcb6e23a78c9648a9b4d744577a697c8b51a3cc",
+      "model": "c93940d5ec13842600571dbe54570a7734514108c6995e3a9bfa00b09d9e93ae",
+      "yaw": 4.1506,
+      "note": "The photograph shows a solid red base and a strip of high windows behind trees. The game showed a storefront with tall windows.",
+      "finding": "partial",
+      "recheck": {
+        "revision": "alemany-office-wall",
+        "model": "d18fbbc1941ea5791096efe6f7cedbeb9c0d9070b1151b40e29b93d4e28d73e2",
+        "note": "The red base and dark clerestory are present. Trees, utilities and planting are incomplete. The street view is offset by 5.35 m and does not verify the wall facing the stalls."
+      },
+      "view": "Alemany market office · Street side"
     }
   ]
 }

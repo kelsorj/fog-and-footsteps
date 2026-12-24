@@ -212,6 +212,8 @@ Truck removed ([before](../public/audit/changes/appletontruck-before.png), [afte
 
 ## Alemany Farmers’ Market
 
+[Compare the office](http://127.0.0.1:5175/survey.html#2155000/0036667) at the restroom entrance or see the Putnam end ([before](../public/audit/changes/alemanyend-before.png), [after](../public/audit/changes/alemanyend-after.png)). The entrance camera needed a 9.30 m correction. Three matched views support the changes. None confirms the side facing the stalls.
+
 The raised loading deck runs through the blue shed, with a [passage between 43 and 45](https://www.mapillary.com/app/?pKey=498163598045010). [Nine arches on the Tompkins side](https://www.mapillary.com/app/?pKey=518262702515894) and [seven toward Putnam](https://www.mapillary.com/app/?pKey=475630146876856) cover 32 odd-numbered spaces. The white edge continues beyond both ends to [space 1](https://www.mapillary.com/app/?pKey=3405285859697736) and [space 103](https://www.mapillary.com/app/?pKey=469486921000999). The 52 parking labels include 20 outside the roof. Some digits are faint. The game estimates spacing and uses the 2023 USGS elevations at the exposed ends to estimate deck heights under the roof.
 
 The [restroom doors and market sign](https://www.mapillary.com/app/?pKey=873415936575541), [brick screen](https://www.mapillary.com/app/?pKey=187711363172203) and [office windows](https://www.mapillary.com/app/?pKey=381076709740380) are visible in the same October 4, 2016 Mapillary sequence by bhousel ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). The office wall facing the stalls is hidden. The block remains open for review.

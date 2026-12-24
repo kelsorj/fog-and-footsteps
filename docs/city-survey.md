@@ -10,7 +10,7 @@
 
 The [neighborhood report](visual-coverage.md) separates usable street detail, blocked views and overhead-only comparisons for each neighborhood. Run `npm run survey:coverage` after updating either log.
 
-As of December 23, 2026, **1,285 of 176,347 buildings (0.7287%) have passed all five street checks**. The 24,384 comparisons include two views of Unity Plaza and 24,382 pairs across 17,193 buildings. Street photographs showed usable detail for 15,512 buildings (8.80% of the city), including 11,148 original differences and 4,364 partial assessments. Another 1,681 had blocked or misaligned street views. The remaining 159,154 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
+As of December 23, 2026, **1,285 of 176,347 buildings (0.7287%) have passed all five street checks**. The 24,387 comparisons include two views of Unity Plaza and 24,385 pairs across 17,194 buildings. Street photographs showed usable detail for 15,513 buildings (8.80% of the city), including 11,149 original differences and 4,364 partial assessments. Another 1,681 had blocked or misaligned street views. The remaining 159,153 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
 
 ### Street verification
 

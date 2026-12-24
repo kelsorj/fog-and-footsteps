@@ -91,6 +91,14 @@ const changes = [
   },
   {
     code: '060750254023006',
+    image: 'alemanyend',
+    title: 'Office end wall',
+    note: 'A strip of high windows stands over a red base. The planting and end wall still need a clearer view.',
+    id: '0036667',
+    shot: '381076709740380',
+  },
+  {
+    code: '060750254023006',
     image: 'alemanyoffice',
     title: 'Market office',
     note: 'The restroom doors flank the market sign. A brick screen with three openings stands beside the nearer door.',

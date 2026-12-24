@@ -4,15 +4,15 @@
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 15,512 usable street comparisons, 11,148 buildings originally showed differences and 4,364 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 15,513 usable street comparisons, 11,149 buildings originally showed differences and 4,364 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 1,285 | 0.73% | 175,062 | 14,227 | 1,681 | 159,154 | 0 |
+| Citywide | 176,347 | 1,285 | 0.73% | 175,062 | 14,228 | 1,681 | 159,153 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
-| Bernal Heights | 7,050 | 18 | 0.26% | 7,032 | 51 | 3 | 6,978 | 0 |
+| Bernal Heights | 7,050 | 18 | 0.26% | 7,032 | 52 | 3 | 6,977 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
 | Chinatown | 1,046 | 18 | 1.72% | 1,028 | 128 | 3 | 897 | 0 |
 | Excelsior | 10,690 | 12 | 0.11% | 10,678 | 72 | 47 | 10,559 | 0 |
@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,355 that also have [street comparisons](visual-audit.json). Follow-up checks cover 6,566 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,356 that also have [street comparisons](visual-audit.json). Follow-up checks cover 6,567 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 
