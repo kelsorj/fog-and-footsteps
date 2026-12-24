@@ -46,6 +46,12 @@ const curbTrees: Record<string, [number, number, number, number][]> = {
     [-726.3, -459.4, -725.85, -459.4],
     [-740.3, -373.9, -741, -373.9],
   ],
+  // Keep the Bradford trunks between the fitted east curb and the
+  // diagonal corner wall, clear of the pedestrian crossing.
+  '-4_21': [
+    [-865.2, 5363.2, -864.15, 5361.6],
+    [-863.6, 5357.9, -863.25, 5357.9],
+  ],
   '-3_-3': [
     [-727, -512.7, -726.85, -512.7],
   ],
