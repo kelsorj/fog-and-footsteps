@@ -66,6 +66,8 @@ test('Concrete west walk widens after 95 steps and east crosses the garage after
   assert.ok(bakerHeight(-3093.91, -653) > 84)
   assert.equal(bakerHeight(-3080, -674.5), undefined)
   assert.ok(Math.abs(bakerHeight(-3080, -672.4) - 77.66) < 0.02)
+  for (let x = -3082.5; x < -3076; x += 0.2)
+    assert.equal(bakerHeight(x, -672.4), bakerHeight(east, -672.4))
   assert.equal(bakerHeight(-3084.84, -684), undefined)
   assert.equal(bakerHeight(-3097.08, -696.8), undefined)
   assert.equal(bakerHeight(east, -609.7), undefined)

@@ -409848,7 +409848,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "vallejo-ee0",
-        "model": "f13fa0b892424f62a26c8a416bc60a897a710c55e3bf0e8337df61c3e871b739",
+        "model": "dadbcdee80b036034b5b0014e7e3fc275443d5b71e83c91d57ed5345e6b2aec2",
         "note": "Restored the raised entrance, corner balcony, upper setback, shuttered windows and bank above the garage. Planting, roof trim and curve are simplified. The straight public Baker flight is separate and remains open.",
         "registration": {
           "source": "06f4f86be59cafe856e6601dff0bb93d0d9502ea03cbaa24fdf785224bf52949",
@@ -409860,7 +409860,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "f13fa0b892424f62a26c8a416bc60a897a710c55e3bf0e8337df61c3e871b739",
+          "render": "dadbcdee80b036034b5b0014e7e3fc275443d5b71e83c91d57ed5345e6b2aec2",
           "use": "City land use DAGid_87980_20261208 is residential. The house occupies the uphill corner of Baker and Vallejo.",
           "roof": "The dark eaves turn the corner below a setback upper volume. The 2023 USGS medians are 82.74 m above the front and 86.00 m over the setback.",
           "doors": "A dark garage opens through a tan retaining wall. The curved private stair climbs from the sidewalk to the raised entrance beside a broad window.",

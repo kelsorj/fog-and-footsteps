@@ -22,7 +22,9 @@ const runs = [
   [west, -613.12, -610.15, 99.22, 99.235, 0, -3094.03, -3091.15],
   [east, -697.22, -689, 70.09, 72.33, 17, east - half, east + half],
   [east, -689, -674.1, 72.33, 77.5, 35, east - half, east + half],
-  [east, -674.1, -670.77, 77.5, 77.81, 0, -3080.65, -3075.46],
+  // Carry the landing around the vehicle turn so there is no collision
+  // lip between the terrain and the concrete strip at the bend.
+  [east, -674.1, -670.77, 77.5, 77.81, 0, -3083.46, -3075.46],
   [east, -670.77, -664, 77.81, 81.56, 22, east - half, east + half],
   [east, -664, -656.4, 81.56, 84.0, 18, east - half, east + half],
   [east, -656.4, -624, 84.0, 95.37, 85, east - half, east + half],
