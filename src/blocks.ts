@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750132002005',
+    image: 'lyonwhite',
+    title: 'Tall glass',
+    note: 'Three dark glazed panels now rise above a recessed grille and a black slatted garage.',
+    id: '0038731',
+    shot: '136082585662602',
+  },
+  {
+    code: '060750132002005',
+    image: 'lyonbrown',
+    title: 'Turning steps',
+    note: 'Two garages frame the new stair. The doorway is still obscured.',
+    id: '0056062',
+    shot: '135958502578378',
+  },
+  {
+    code: '060750132002005',
+    image: 'lyonmansard',
+    title: 'Mansard roof',
+    note: 'The wall steps down to two dark doors, with trees obscuring the upper approach.',
+    id: '0020360',
+    shot: '204671928587451',
+  },
+  {
+    code: '060750132002005',
+    image: 'lyonbaker',
+    title: 'Baker corner',
+    note: 'The private stair curls uphill to the raised doorway. The rail wraps around the corner.',
+    id: '0073677',
+    shot: '608449906788094',
+  },
+  {
+    code: '060750132002005',
     image: 'lyon-arches',
     title: '2460 Lyon',
     note: 'Paired arched doors and lamps replace a single blue entrance. The smaller service entrance is at the left.',

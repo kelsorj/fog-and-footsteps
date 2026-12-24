@@ -409676,6 +409676,235 @@
         "note": "Added the separate service arch and approached it from the downhill side. The photograph does not resolve the fine details of the side door in shadow."
       },
       "view": "Street view from Vallejo looking west along the sidewalk"
+    },
+    {
+      "id": "0038731",
+      "segment": "13123000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "d67b6cbb0f0ad83fec72430d07e652f63de432995cffafbc6459fe4481661ac3",
+      "date": "2022-06-09",
+      "photo": "862235358e66f39be054e592fb11e495fdc740b8c323075b99ef01ccb8a81c02",
+      "model": "6c8f42a7dc0e3b491c6f31940fec7a408037f5c2c128a9ee3fe9110ac91e8bf1",
+      "yaw": 1.0781557701497309,
+      "note": "The model had a gray wall, repeated sashes and a white panel garage beside the stone corner house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-a1",
+        "model": "9603bef2746f1604f759a37beb11c90e54b1059998eb3678d9219dd716aaf6a3",
+        "note": "Restored the white projections, tall dark glazing, stepped parapet and black garage. The street tree covers less of the downhill bay in the game.",
+        "registration": {
+          "source": "d67b6cbb0f0ad83fec72430d07e652f63de432995cffafbc6459fe4481661ac3",
+          "x": -3196.88,
+          "z": -709.68,
+          "yaw": 1.0781557701497309,
+          "lowRise": true,
+          "zoom": 1.23,
+          "recordedX": -3196.88,
+          "recordedZ": -709.68
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "9603bef2746f1604f759a37beb11c90e54b1059998eb3678d9219dd716aaf6a3",
+          "use": "The white house immediately downhill from 2460 Lyon is residential in city land use DAGid_87987_20261208.",
+          "roof": "The low roof steps up over the narrow middle pane. The 2023 USGS median is 86.18 m over the west side and 86.67 m over the middle.",
+          "doors": "Short dark steps lead to a recessed grille between the low white planter and the wide black slatted garage.",
+          "windows": "Tall blue-black panes occupy projecting white surrounds. Narrower side windows face the gap toward Lyon.",
+          "access": "Walked the sloping sidewalk both ways, climbed the short flight and stopped within 0.34 m of the grille. Reached the wide garage and backed away more than 9.3 m at each opening."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0038731",
+      "segment": "13123000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "46ed7027297b8784ce0b5f381a790248cb7cef77ddc1586f1026408408eb2820",
+      "date": "2021-08-05",
+      "photo": "394779c23bac0f78dac88ae1bae3932a26d743992f14eb0fb572f7ca1f492827",
+      "model": "f752c737bba89f12cec8a0d3b4ed1be930b4547ed0f125c4fd67c358538443e2",
+      "yaw": 1.2480814525428863,
+      "note": "The game entrance stood at the downhill corner instead of in the recess between the raised planter and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-aa0",
+        "model": "af9765e46552e5c42d03cfb7fe36d838638f76648fb231f50e3e30f3479a181a",
+        "note": "Checked the 2021 view of the dark recessed grille and short flight. Both are reachable from the sidewalk. Reflections and the grille pattern remain approximate."
+      },
+      "view": "Street view from Vallejo near the dark grille at 1.19×"
+    },
+    {
+      "id": "0056062",
+      "segment": "13123000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "893b2d676c7572173377b2bd928d6d24ec36567a3a323beb9993b42ed20f9c07",
+      "date": "2022-06-08",
+      "photo": "3246f242ea8cbde93e3c6bada066ea835e472a68813be965becc2722d0064989",
+      "model": "76e212da576bedd657779a259f9f7618f20e0c37d534fe8d686628843d7bc137",
+      "yaw": 1.534395806218959,
+      "note": "A flat gray wall with a red door and windows replaced the projecting pair of brown garage doors and the planted terrace.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-b0",
+        "model": "9c2e936dc5252f229638fbf8ed4a6e26bf7ecc0f6d88f1083558c3fed021e08d",
+        "note": "Set the cream house behind two brown doors, a planted edge and the stair at the uphill end. Walked to each garage and turned on both landings."
+      },
+      "view": "Street view from Vallejo facing the paired brown doors at 1.21×"
+    },
+    {
+      "id": "0056062",
+      "segment": "13123000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "e654ebda29294593ec59ed3f94568471601c654911a91aa6b2bab1f999f6b189",
+      "date": "2022-06-09",
+      "photo": "ee6f1f65e68181fe4f8af073a42af5659922baa7481d402a5fc726f497ce4228",
+      "model": "bd03d3ccf2dec3e9cadefb7fb1baf2944799c1852c8c73356bd70745d895a0ee",
+      "yaw": 1.542988926847229,
+      "note": "The original upper rows lacked the three shallow arches, central narrow window and dark projecting eave.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-bb1",
+        "model": "c65a44ee923079484473924f89274a9d196f2db33c48ef3a3ece343006ca8179",
+        "note": "The three middle openings now have curved heads. The dark-framed upper row sits below the eave. A tree partly masks the stair."
+      },
+      "view": "Street view from Vallejo opposite the terrace at 1.22×"
+    },
+    {
+      "id": "0056062",
+      "segment": "13123000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "44bd27b8c543e644d07238071e59f95371bdd0119aab02c591e59ddd4be8dd49",
+      "date": "2022-06-09",
+      "photo": "13a27040143134c36cd68b6b330cdb7d41454061175b367c0b8f5e9774511572",
+      "model": "09401301595b9641d0097be0e6f943d7c3a83be7e005272de005627cf3d87a4f",
+      "yaw": 2.1272884808983408,
+      "note": "There was no side stair between the paired garage and the high planter of the next house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-bb2",
+        "model": "154cb109c6a4ae996a29c968a1b4c16fb54f23a345ecf773b44b4c6b5ab52089",
+        "note": "Rebuilt the turn along the retaining wall and the upper landing from the 2023 survey. The final doorway is in shadow and its finish remains uncertain."
+      },
+      "view": "Street view from Vallejo across the terrace looking uphill at 1.22×"
+    },
+    {
+      "id": "0020360",
+      "segment": "13123000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "ed177f216eef3ccee03af237f00448e87c301b680e61fa8c365a3a8003f7fd66",
+      "date": "2022-06-09",
+      "photo": "90596e4c21decfacc89516a8d61c5e03678e15a5837c1d81f5a869065acd2c77",
+      "model": "b33b99a488534ffed801aefa82c7c0c0fc1a11dae68b6810adaac24717f4ba43",
+      "yaw": 1.4481532596085258,
+      "note": "The pair of downhill-sloping garage openings was missing. The game showed windows and a single door under a plain rectangular roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-c1",
+        "model": "62a8400fda545420f7ad6d7e58adc8ce3e9158898ef3e43c080e93e8393ac76d",
+        "note": "Added two dark doors below the high pale wall and a dark mansard. Both garages are reachable. Trees hide most upper windows, so the dormer count is approximate and the house remains open."
+      },
+      "view": "Street view from Vallejo facing the white garage wall at 1.15×"
+    },
+    {
+      "id": "0020360",
+      "segment": "13123000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "645c1cf5fef71eb83b6e8dcebae1a6cb5f1eacf8324a50bb8805abbf839a9de0",
+      "date": "2021-08-05",
+      "photo": "6ae8df928411e656eda63034120857874b1e2bd58b0fe19ef3f75a4985f32650",
+      "model": "65b3f3c52e445aa23abf0c267032c497a1a07f1e097ce64e19755c7142511904",
+      "yaw": 1.7511892372288842,
+      "note": "Trees obscure the front door but a path, short planting bed and stepped pale wall are visible below. The model lacked those wall levels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-cc0",
+        "model": "3fd02963bc073909b7719b81ba50793c03cc47299cbe328fa95c1268fd950664",
+        "note": "Modeled the stepped retaining wall and the planting bed. The foot of the path is simplified. The upper walk and front door need a clearer view."
+      },
+      "view": "Street view from Vallejo facing the stepped courtyard wall"
+    },
+    {
+      "id": "0020877",
+      "segment": "13123000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "b8a4e759574f6ddcc979d96066acf8aa8bbed26a39fd94312c5f45aabc5bc548",
+      "date": "2022-06-08",
+      "photo": "359c9ccac6e357c670d95f91c966df2476251f03ffacf7380b432ba5d3f53501",
+      "model": "6e55220e29e5610531e841a7a83aff639d50c608a6cf2d83706d18687efff6da",
+      "yaw": 1.5821219397421047,
+      "note": "Temporary construction containers block almost the whole house. Neither the entrance nor the upper openings can be checked. Revisit after construction.",
+      "finding": "obscured",
+      "view": "Street view from Vallejo at the temporary site offices at 1.45×"
+    },
+    {
+      "id": "0073677",
+      "segment": "2628000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "06f4f86be59cafe856e6601dff0bb93d0d9502ea03cbaa24fdf785224bf52949",
+      "date": "2021-08-05",
+      "photo": "02914c784f07b1c65a60f7e3c83f5e9edd15ff2c6ccf3a506738108c7a6dce90",
+      "model": "6b0c6e075d6120c3002a81b2f6aad793fa9078adcca56267a904450b904423e5",
+      "yaw": 2.095816807443059,
+      "note": "The steep corner bank, curving private stair and turn of the dark wood balcony were missing. The game used a flat row of windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-ee0",
+        "model": "f13fa0b892424f62a26c8a416bc60a897a710c55e3bf0e8337df61c3e871b739",
+        "note": "Restored the raised entrance, corner balcony, upper setback, shuttered windows and bank above the garage. Planting, roof trim and curve are simplified. The straight public Baker flight is separate and remains open.",
+        "registration": {
+          "source": "06f4f86be59cafe856e6601dff0bb93d0d9502ea03cbaa24fdf785224bf52949",
+          "x": -3090.84,
+          "z": -708.54,
+          "yaw": 2.095816807443059,
+          "recordedX": -3090.84,
+          "recordedZ": -708.54
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f13fa0b892424f62a26c8a416bc60a897a710c55e3bf0e8337df61c3e871b739",
+          "use": "City land use DAGid_87980_20261208 is residential. The house occupies the uphill corner of Baker and Vallejo.",
+          "roof": "The dark eaves turn the corner below a setback upper volume. The 2023 USGS medians are 82.74 m above the front and 86.00 m over the setback.",
+          "doors": "A dark garage opens through a tan retaining wall. The curved private stair climbs from the sidewalk to the raised entrance beside a broad window.",
+          "windows": "A dark balcony wraps around the pale corner and faces the shuttered group across the front. The large lower pane has light trim.",
+          "access": "Walked both sides of the corner in both directions, reached the garage within 0.34 m and backed away over 9.3 m. Climbed more than 5.3 m on the curved approach, stopped at the raised door and returned to Vallejo."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0073677",
+      "segment": "2628000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "fa22517c63b9e567e6da05ad3358b71c06d6249a8d2972852c6cde2ffcdb5233",
+      "date": "2021-08-05",
+      "photo": "5aeb8e8259b900219eec02a667107cd5d1f7ead7496da28fa932e0c9191c814e",
+      "model": "45b86f8d16e43388c9f184d50dde03aa5b6cf31eb646ed58f71f75e5b88b11cb",
+      "yaw": 1.926628990470642,
+      "note": "A tree masks part of the garage but the tan retaining wall and rising brick treads are visible. The model had an uninterrupted slope here.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-e0",
+        "model": "4efdc3e53e2ecb1df6244ea33da14eba7a0f7790b09aa0d57f8ccb02ee7e5585",
+        "note": "Rebuilt the flight with a continuous curved walking surface and handrails. Walked up to the porch and back. The separate straight stair on the left is outside this building check."
+      },
+      "view": "Street view from Vallejo at the curved stair at 1.4×"
+    },
+    {
+      "id": "0073677",
+      "segment": "2628000",
+      "baseline": "fc60b715267250367e127a114387960f91c4c935",
+      "source": "ad615b13324551d5c4d8676bca6b05dc29973eddaf9c8655ed4b8fb51b302609",
+      "date": "2022-06-09",
+      "photo": "3deec69f04e603730d9bf6169bedbea86f439a5ac54e6162b7599ca34fbaf3d8",
+      "model": "520d53be50048f07014ac2005557fd2ccbd06d86aa68f11fce028ae11698f8f6",
+      "yaw": 1.1437851529092558,
+      "note": "The photograph shows a dark garage below a hedge, with a raised house entrance beside a wide window. The model put a single door near the sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-e2",
+        "model": "431792cbac670521ebca4be28bdfa303e47a3571523994fb353c23756daf7566",
+        "note": "Restored the lower garage and the raised entrance at the top of the curved stair. Walked up to both doors. Some upper trim and the shrubs are approximate."
+      },
+      "view": "Street view from Vallejo looking downhill toward Baker at 1.4×"
     }
   ]
 }

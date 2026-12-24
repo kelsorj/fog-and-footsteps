@@ -102,6 +102,15 @@ For each linked node, record the result of the visual corner and crossing review
 | West Bradford toward Cortland | 1,295 | 3 | Walked the sidewalk 31.32 m each way and reached the eight entrances and garages. Three new passes. |
 | 19th and Church | 1,295 | 0 | Restored the pedestrian bridge over the J Church tracks, the park-side sidewalk and the three crossings. Checked 41 routes and barrier contacts. |
 | Lyon from Broadway to Green | 1,296 | 1 | Both sides of the steps passed 56 walking checks. The residence at 2460 Lyon passed five building checks and 34 access tests. |
+| Vallejo between Lyon and Baker | 1,298 | 2 | Walked 84 checks along Vallejo and around Baker. Two more homes passed. Three of six buildings now pass. |
+
+## Vallejo between Lyon and Baker
+
+On [Vallejo between Lyon and Baker](http://127.0.0.1:5175/blocks.html#060750132002005), two additional houses passed the five building checks. The [white house beside 2460 Lyon](https://www.mapillary.com/app/?pKey=136082585662602) now has its stepped parapet, tall dark glass, recessed grille and wide slatted garage. The [Baker corner](https://www.mapillary.com/app/?pKey=608449906788094) has its dark wraparound balcony and [curved private stair](https://www.mapillary.com/app/?pKey=367100601518428) above the garage. The stair bends around the planted bank to a [raised doorway](https://www.mapillary.com/app/?pKey=666973231710440). Its 5.4 m climb from the sidewalk and the return to Vallejo passed with steering.
+
+All 84 walking checks passed, including the six garage approaches, three entrances reached by stairs, 49.5 m along the western sidewalk and 31 m around the Baker corner in both directions. The [cream house](https://www.mapillary.com/app/?pKey=135958502578378) has two brown garages and a rebuilt turning stair, but the top doorway is in shadow. The [mansard house](https://www.mapillary.com/app/?pKey=204671928587451) has the paired dark doors and stepped wall, but trees obscure the upper entrance. [Construction containers](https://www.mapillary.com/app/?pKey=126083886763944) blocked the fifth property in June 2022. This batch brings the count to three of six together with 2460 Lyon. The straight public Baker stair and the rest of the perimeter remain open.
+
+Tall glass ([before](../public/audit/changes/lyonwhite-before.png), [after](../public/audit/changes/lyonwhite-after.png)) · Turning steps ([before](../public/audit/changes/lyonbrown-before.png), [after](../public/audit/changes/lyonbrown-after.png)) · Mansard roof ([before](../public/audit/changes/lyonmansard-before.png), [after](../public/audit/changes/lyonmansard-after.png)) · Baker corner ([before](../public/audit/changes/lyonbaker-before.png), [after](../public/audit/changes/lyonbaker-after.png))
 
 ## Lyon from Broadway to Green
 
