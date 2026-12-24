@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110021003',
+    image: 'morrellside',
+    title: 'Morrell Place',
+    note: 'A narrow roadway and two sidewalks descend past the restaurant. Three rows of windows face the alley. Rear spacing is approximate.',
+    walk: './#walk--810_-504',
+    shot: '667451894852989',
+  },
+  {
     code: '060750251003001',
     image: 'powhattancharcoal',
     title: 'Charcoal corner',

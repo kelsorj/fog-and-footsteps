@@ -383,6 +383,25 @@ function scroll(w: Wall, c: number) {
       w.b.rod(c, w.pt(m, y, 0.19), at(0), 0.04)
     }
 }
+// Morrell drops away from Pacific, exposing the basement below the dining room.
+// Distances run north from the corner, opposite the alley wall's winding.
+function milanoAlley(side: Wall, s: House) {
+  const run = side.len - 2.28
+  side.face('flat', 0x908c85, 0, s.base, run, 64.43 - s.base, 0.016)
+  side.face('flat', 0xaaa8a4, 0, 64.43, run, 3.65, 0.016)
+  if (!s.near) return
+  side.ledge(0x948d84, run / 2, 64.43, run, 0.14, 0.09, 0.05)
+  for (const y of [68.08, 71.35]) band(side, y, 0x98958f, 0.085, 0.063)
+  band(side, s.top, white, 0.18, 0.22)
+  for (const d of [5.24, 9.12]) pane(side, side.len - d, 62.29, 0.94, 0.6, 0x494644, 0x78726b)
+  for (const d of [4.42, 7.07, 10.41, 13.38, 16.43, 18.57])
+    light(side, side.len - d, 65.16, 0.83, 1.67, 1, white, 0.68)
+  for (const y of [68.64, 71.87]) {
+    for (const d of [1.29, 6.96, 10.41, 13.38, 16.43, 18.57])
+      light(side, side.len - d, y, d === 6.96 ? 2.04 : 1.03, 1.92, d === 6.96 ? 3 : 1, white)
+    light(side, side.len - 4.42, y + 0.55, 0.63, 1.33, 1, white)
+  }
+}
 function milano(s: House) {
   const { w } = s,
     c = 0xa6a39f,
@@ -392,6 +411,8 @@ function milano(s: House) {
     [8.26, 10.12, 0.56],
   ])
   for (const x of [1.86, 8.29]) pair(w, s.parts, s.near, x, 3.48, 68.18, s.top, c, white)
+  const side = new Wall(w.b, ...s.ring.at(-1)!, ...s.ring[0])
+  milanoAlley(side, s)
   if (!s.near) return
   pane(w, 1.51, 64.47, 2.83, 2.33, 0x61636b, dark, 2)
   pane(w, 6.13, 64.47, 4.03, 2.33, 0x605e62, dark, 2)
@@ -400,9 +421,8 @@ function milano(s: House) {
   gate(archway, iron)
   opening(w, 8.26, 10.12, 67.05, 68.08, c, white)
   for (const x of [8.18, 10.2]) w.ledge(white, x, 65.86, 0.15, 2.59, 0.19, 0.09)
-  const side = new Wall(w.b, ...s.ring.at(-1)!, ...s.ring[0])
-  pane(side, side.len - 1.81, 64.49, 3.38, 2.31, 0x625f63, dark, 3)
-  side.ledge(metal, side.len - 1.96, 67.41, 3.96, 1.32, 0.54, 0.23)
+  pane(side, side.len - 1.16, 64.49, 2.09, 2.31, 0x625f63, dark, 2)
+  side.ledge(metal, side.len - 1.67, 67.41, 3.38, 1.32, 0.54, 0.23)
   w.ledge(metal, 3.85, 67.41, 8.7, 1.32, 1.2, 0.59)
   sign(w, s.owned, 'RISTORANTE', '#494849', 3.81, 67.39, 3.84, 0.35, 1.21)
   sign(w, s.owned, 'MILANO', '#474747', 3.81, 66.96, 3.88, 0.48, 1.21)

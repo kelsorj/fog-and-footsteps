@@ -423201,9 +423201,9 @@
       "note": "A flat apartment front replaced the glazed corner and restaurant canopy return.",
       "finding": "mismatch",
       "recheck": {
-        "revision": "pacific-next7-h2",
-        "model": "2a1e745c985126e699c02e3ced3942c964688dd1013296cfe69d2cf8883eafbf",
-        "note": "Both the canopy and glazing turn onto Morrell. The deeper alley frontage needs more evidence."
+        "revision": "pacific-next7-h2-morrell",
+        "model": "973880db4b70e825aef2e04ed62aa17deafe60f8efa4ed1b84a8934be482b767",
+        "note": "Only the corner glazing and canopy turn onto Morrell. Matched the gray base and window bands farther downhill to panorama 667451894852989. The rear window spacing is approximate."
       },
       "view": "Street view from Pacific at the east lip of Morrell from Morrell"
     },

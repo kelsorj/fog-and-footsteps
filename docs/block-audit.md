@@ -153,6 +153,13 @@ For each linked node, record the result of the visual corner and crossing review
 | North Pacific from Larkin to Hyde | 1,487 | 9 | Five of seven west of Morrell and four of eight east passed. Tested walking, running and the Larkin stair landing. |
 | Montgomery at Washington | 1,493 | 6 | Compared nine more fronts on Montgomery and Washington. Six passed. All 33 stops and 12 walks were clear. |
 | Bradford at Powhattan | 1,493 | 0 | Five more fronts compared. Tested ten approaches and the uphill and downhill sidewalk. No additional passes. |
+| Morrell Place | 1,493 | 0 | Rechecked both side walls and the restaurant at Pacific. |
+
+## Morrell Place
+
+At [Pacific](http://127.0.0.1:5175/blocks.html#060750110021003), the lane has two sidewalks and a 2.59 m road. The restaurant now has a gray base, vents and three window rows on Morrell. The rear window spacing is approximate. Rechecked three Pacific views and two alley angles. The pole, basement details and curb fit remain open.
+
+Morrell Place ([before](../public/audit/changes/morrellside-before.png), [after](../public/audit/changes/morrellside-after.png), [GoProMAX3M on Mapillary, June 9, 2022](https://www.mapillary.com/app/?pKey=667451894852989))
 
 ## Bradford at Powhattan
 
