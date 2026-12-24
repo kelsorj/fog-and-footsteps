@@ -410552,6 +410552,165 @@
           "recordedZ": 5654.79
         }
       }
+    },
+    {
+      "id": "0104792",
+      "segment": "8685000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "6b66d2edf85dc9d5e168506c949a76084131a63f0fb56df35ba4ea5d5f3c0b13",
+      "date": "2025-07-22",
+      "photo": "5cf10a192bcc434e96abd852bbbddc8b1ae3cceb2539d88e04c5eb794e7fc4dd",
+      "model": "8da507444aa4185afe58ff6b5d58e88a713d45e47f974c9e03eaff01efee6777",
+      "yaw": 3.0413248848668624,
+      "note": "A full-height lilac projection and a flat gray door replaced the two blue bays over the deep red base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-blue-parapets",
+        "model": "f82983265af2dd34150ef50f4304cb171fede22a719c0f1c626f1a5abff27079",
+        "note": "Raised the two bays above three ground openings and traced the two scalloped parapets above the flat roof. The moldings are simplified.",
+        "registration": {
+          "source": "6b66d2edf85dc9d5e168506c949a76084131a63f0fb56df35ba4ea5d5f3c0b13",
+          "x": -144.58,
+          "z": -372.14,
+          "yaw": 3.0413248848668624,
+          "recordedX": -144.58,
+          "recordedZ": -372.14
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f82983265af2dd34150ef50f4304cb171fede22a719c0f1c626f1a5abff27079",
+          "use": "Residential in parcel DAGid_76691_20261208. The index follows Marcy Place at the rear. The Mason face has two arched doors and a garage.",
+          "roof": "The 2023 USGS returns put the main roof near 66.85 m. The twin parapets reach about 68.16 m and the bays start near 60.12 m.",
+          "windows": "Two tiers of divided sash windows wrap the pale blue bays. Loop ornaments sit in the band under each higher window.",
+          "doors": "An opaque garage panel separates the two arches. A dark grille and low threshold distinguish the right opening.",
+          "access": "The left arch, garage and right grille all stopped the walker at x = -157.74. Reversed at least 7.39 m from each. Walked the Mason sidewalk both ways between z = -366.52 and -389.18."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0104792",
+      "segment": "8685000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "c77ee6831a9e72b32a44d3ea38a13e05f4d14c3f71e8c817a4560d4962aa2285",
+      "date": "2022-06-08",
+      "photo": "bc6e63e181d13cde25a74df90648914e675110d78eaa469753914ab1c55ba76b",
+      "model": "973a67327cae58ed03783043e2d06ef6c2e847f0639fc8f40bf55c83c2cff6f9",
+      "yaw": 2.9771005748989285,
+      "note": "A full-height lilac projection and a flat gray door replaced the two blue bays over the deep red base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-blue-parapets-side",
+        "model": "1ecd49c51a9b904fb49e477b21a2e997a2b673b5979b3e823cc0abce233a2aef",
+        "note": "The close view shows the garage between two dark arches, including the grille at the right. Small lettering remains omitted."
+      },
+      "view": "Street view from Mason beside the brick service bay"
+    },
+    {
+      "id": "0105274",
+      "segment": "8685000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "51e8070333b3886ea23cfde8758f6ea2b4ab35f25ff25858865fec10d7312055",
+      "date": "2022-06-08",
+      "photo": "ca2e3126e7ba9f463a83d0d6182f4a7cf27ff7ad562c907431e75d550a43b0fb",
+      "model": "029174212295eed2f8834e85f94c9bc1801e961d4f514e43a07947891f4e62b2",
+      "yaw": -2.9102035457551416,
+      "note": "Two gray bays extended down to basement windows. There was no transverse stair, porch, service door or garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-cross-stair",
+        "model": "1405e6485fb5cfa4eedfc40c54a73cf3cb28962174b9189bb43875b042d0c8db",
+        "note": "Raised two white bays above the side stair, porch and turquoise doors. The black rail follows the stair. Porch depth behind the stair remains approximate.",
+        "registration": {
+          "source": "51e8070333b3886ea23cfde8758f6ea2b4ab35f25ff25858865fec10d7312055",
+          "x": -150.33,
+          "z": -376,
+          "yaw": -2.9102035457551416,
+          "recordedX": -150.33,
+          "recordedZ": -376
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "1405e6485fb5cfa4eedfc40c54a73cf3cb28962174b9189bb43875b042d0c8db",
+          "use": "Mixed retail in parcel DAGid_76690_20261208. The index follows Marcy Place at the rear. The Mason face shows residential openings. No specific shop or tenant is visible.",
+          "roof": "The 2023 USGS returns put the main roof near 69 m. Two tiers of windows project from about 62.35 m with a raised landing near 59.36 m.",
+          "windows": "Two square sash windows face Mason above the garage. Both upper white bays have pale trim around three faces on each level.",
+          "doors": "The stair rises to the right, then turns to three dark glazed doors. A small green service door sits under the landing. The left garage has two columns of turquoise panels.",
+          "access": "Climbed 2.42 m to the porch, walked along it to z = -377.62, and descended. Checked the garage and service door at sidewalk level. Walked the Mason sidewalk both ways between z = -366.52 and -389.18."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0105274",
+      "segment": "8685000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "a39863d40a919fc64248b40d4e08b40c2a3aac002e436fabd9339b92365fff45",
+      "date": "2025-07-22",
+      "photo": "195131eb404ae60ab2de678f88302a82c7738f5c4d63d313fbd46f631b463287",
+      "model": "0330cc946c14294a3d51d4af806c75f1faf28052ef759437a37c40e5d307c5e5",
+      "yaw": 3.0120132312378143,
+      "note": "Two gray bays extended down to basement windows. There was no transverse stair, porch, service door or garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-cross-stair-side",
+        "model": "0b2867b0edfb866b33050d3991724f43aa67e849f6daed778e07e05283d678b8",
+        "note": "The farther view shows both bay stacks and the stair beside the garage. Street trees obscure trim and the photograph washes out some white details."
+      },
+      "view": "Street view from across Mason beside the white garage"
+    },
+    {
+      "id": "0081047",
+      "segment": "8685000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "13598921b24b3c8811a799546bc54b58648c1dcd9837b2209f8f8227d11362fa",
+      "date": "2025-07-22",
+      "photo": "98c889891158b5e579ce7e809d0201acfff72e51992ce16011ba20d25637f42d",
+      "model": "9160ab9430080220ce3352de65120efa97019006c9ad84311179088db61e9d99",
+      "yaw": -3.1306040849070613,
+      "note": "A single street door and one large ground window faced Mason beneath a flat wall with scattered windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-tan-recesses",
+        "model": "06e8d06ad3707f18c61e63a30577278cce3bb73874bcb7d0658d7306c85f09f9",
+        "note": "Set two pale tan bays over the small low window, narrow inset panel and deeper gated recess. A close view confirms the dark opening between the two piers.",
+        "registration": {
+          "source": "13598921b24b3c8811a799546bc54b58648c1dcd9837b2209f8f8227d11362fa",
+          "x": -144.15,
+          "z": -384.43,
+          "yaw": -3.1306040849070613,
+          "recordedX": -144.15,
+          "recordedZ": -384.43
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "06e8d06ad3707f18c61e63a30577278cce3bb73874bcb7d0658d7306c85f09f9",
+          "use": "Mixed retail in parcel DAGid_76689_20261208. The index follows Marcy Place at the rear. The Mason face shows residential openings. No specific shop or tenant is visible.",
+          "roof": "The 2023 USGS returns place the main roof near 67.46 m. The projecting bays start about 60.48 m with a shallow overhang above.",
+          "windows": "Two tiers of three-sided tan bays have dark sash windows. The lower left opening has paired panes with bars.",
+          "doors": "A narrow dark panel with small compartments sits between the low window and a deeper barred entrance on the right. The exact fittings are uncertain.",
+          "access": "Approached the low window and both recesses. The panel stopped the walker at x = -158.21 and the right gate at -158.7. Backed away from all three. Walked the Mason sidewalk both ways between z = -366.52 and -389.18."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0081047",
+      "segment": "8685000",
+      "baseline": "0feaa50b4fe121e659fc8a58cbb2feeb43bb40ee",
+      "source": "d4455f70f4bdecf2e58f3619c69e112b335876b9407f9e0469bcf9446939046b",
+      "date": "2022-06-08",
+      "photo": "1a97b42c58d3bf31d52caf4a44df443b1325a294a56a772557f8e7fdb2f4199f",
+      "model": "175c14fba5c43b1c66d90d04b327a3f21c392b0d63b2d7ead191e72bd9189554",
+      "yaw": -2.962815450918192,
+      "note": "A single street door and one large ground window faced Mason beneath a flat wall with scattered windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mason-tan-recesses-side",
+        "model": "8753948f3713135a2f7347b4c84ba415ef290fea826e88620940ac16e404b946",
+        "note": "The closer view shows the depth of the right recess and the smaller panel. A parked car hides the thresholds, so their profiles remain estimates."
+      },
+      "view": "Street view from Mason looking past the turquoise service door"
     }
   ]
 }

@@ -107,6 +107,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Bradford at Cortland | 1,308 | 2 | Walked both sidewalks in both directions and reached all six approaches. Two more homes passed. |
 | Presidio edge at Lyon | 1,308 | 0 | Checked Broadway, Vallejo and Green against laser returns and street photographs. Adjusted two street ends. All three curb comparisons remain open. |
 | Uphill on Bradford toward Powhattan | 1,309 | 1 | Reached eight more thresholds and walked the steep sidewalk in both directions. One new pass. |
+| Mason between Jackson and Washington | 1,312 | 3 | Three Mason buildings passed. Checked eight approaches, both sidewalk directions and the porch stair. Eleven of eighteen buildings now pass. |
+
+## Mason between Jackson and Washington
+
+On [Mason between Jackson and Washington](http://127.0.0.1:5175/blocks.html#060750108003005), the three fronts visible from the cable car tracks passed in six views. The parcel index places them on Marcy Place behind the houses. On Mason, the player can climb the 2.42 m stair beside the turquoise garage, reach the porch and return within 2 cm of the start. Hidden recess dimensions and trim remain estimates.
+
+Scalloped parapets ([before](../public/audit/changes/masonbluebays-before.png), [after](../public/audit/changes/masonbluebays-after.png)) · Turquoise garage ([before](../public/audit/changes/masoncrossstair-before.png), [after](../public/audit/changes/masoncrossstair-after.png)) · Mail panel ([before](../public/audit/changes/masontanbay-before.png), [after](../public/audit/changes/masontanbay-after.png))
 
 ## Uphill on Bradford toward Powhattan
 

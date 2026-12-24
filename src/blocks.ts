@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108003005',
+    image: 'masonbluebays',
+    title: 'Scalloped parapets',
+    note: 'A blue facade with two arches and a single garage replaces the flat lower wall.',
+    id: '0104792',
+    shot: '1636623243685539',
+  },
+  {
+    code: '060750108003005',
+    image: 'masoncrossstair',
+    title: 'Turquoise garage',
+    note: 'The stair rises across the white frontage to a porch above the service entrance.',
+    id: '0105274',
+    shot: '1529766570859394',
+  },
+  {
+    code: '060750108003005',
+    image: 'masontanbay',
+    title: 'Mail panel',
+    note: 'The tan frontage has a low barred opening, an inset panel and a recessed gate.',
+    id: '0081047',
+    shot: '3625632644411996',
+  },
+  {
     code: '060750251003009',
     image: 'bradboard',
     title: 'Weathered boards',
