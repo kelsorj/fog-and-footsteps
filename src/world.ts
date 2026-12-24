@@ -374,6 +374,7 @@ import { upperMore, upperMoreSite } from './upperMore'
 import { taylorWest } from './taylorWest'
 import { southernRow } from './southernRow'
 import { pacificWalls } from './pacificWalls'
+import { nobRow7, nobRow7Site } from './nobRow7'
 import { nobRow6, nobRow6Canopies, nobRow6Site } from './nobRow6'
 import { nobRow5, nobRow5Site } from './nobRow5'
 import { nobRow4, nobRow4Site } from './nobRow4'
@@ -940,6 +941,7 @@ function architecture(
         bernalNext(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bradfordEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        nobRow7(batch, item, near, near && nobRow7Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         nobRow6(batch, item, near, near && nobRow6Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         nobRow5(batch, item, near, near && nobRow5Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         nobRow4(batch, item, near, near && nobRow4Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??

@@ -415615,6 +415615,331 @@
           "access": "Reached the entry at (-820.36, 5429.94), entry at (-821.72, 5435.58), garage at (-821.87, 5432.45). Walked back to the start of each approach. Walked over 81 m both ways along the east Peralta sidewalk and the adjoining upper driveway."
         }
       }
+    },
+    {
+      "id": "0036343",
+      "segment": "12694000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "5b8218d1b2aef6457e8d0250cc95c7cf24cbc3108fb982d5988139c8ec4e1fd3",
+      "date": "2025-08-23",
+      "photo": "a87bc11895334189daa3424d5c8e9a129d2e857bda5821a75d17ed9e59f5b5c1",
+      "model": "7ed1499b5be4ce61ecf347c53f42db2853ad171323a80df667ebf4c9733a779e",
+      "yaw": -1.598656,
+      "note": "A fourth tier and a plain left door stood where a red canopy and produce counter face Jackson. A slot separated this front from the sage wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-trenton-produce",
+        "model": "220acb777d08eec051ec4b1839e4b3ffd063006e10a8f5355f59131b20fb79d9",
+        "note": "Aligned the adjoining walls. Replaced the extra tier with two upper rows above a produce counter, inset openings and a red awning with a dark green skirt. Mixed retail in the city land use record DAGid_76315_20261208. The August storefront displays produce beneath two upper floors. The name and use of the rooms above remain uncertain. The registered viewpoint moved 4.10 m east. A separate wall across Trenton checked within 0.39 m. The 2023 USGS returns put the main deck near 49.19 m. Kept the notch in the east return and the cornice above the escape. Small rear peaks remain approximate. The counter has narrow passages at its ends. Vehicles obscure parts of the base, so the recessed leaves and exact depths are estimates. Three dark sash windows on each of two floors, a central metal escape and a small blade sign face Jackson. Approached both recessed openings and the counter, then backed away from all three. Walked at least 61.9 m each way on Jackson. Checked at least 22.0 m each way on Trenton. Keep open for a clearer view of the frontage behind stock, vehicles or shadows.",
+        "registration": {
+          "source": "5b8218d1b2aef6457e8d0250cc95c7cf24cbc3108fb982d5988139c8ec4e1fd3",
+          "x": 80.07,
+          "z": -400.32,
+          "yaw": -1.598656,
+          "recordedX": 75.97,
+          "recordedZ": -400.48
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0036343",
+      "segment": "12694000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "6710f3423c7e44eab5b0afc094a9746c73b76afd4e82292d428ce3b5d69ea0f1",
+      "date": "2025-07-16",
+      "photo": "1ac22840ca4ac2e0ac5c751a96a718bff17af095647c3d07325d06416cb0bc4d",
+      "model": "d07b1baab4a1add946a3f85f8f31857372a3103b870199b80d70e80fe0ab640a",
+      "yaw": -1.529575,
+      "note": "A fourth tier and a plain left door stood where a red canopy and produce counter face Jackson. A slot separated this front from the sage wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-trenton-produce-trenton",
+        "model": "9fb607608fd0e79633eca45eed96a6d37e354b5c9991ced1e41a7ff4c5689d6c",
+        "note": "The July view confirms a dark central escape and three windows per upper floor over the red canopy. A white van hides much of the threshold."
+      },
+      "view": "Street view from Jackson opposite Trenton"
+    },
+    {
+      "id": "0007643",
+      "segment": "2879000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "c9e51a577dcf9748195532ffc37804f61196566457f18d9cf7e4ce89c7e38107",
+      "date": "2025-08-23",
+      "photo": "d9d298cbb2b7d9340b2522118840166cb92dd114d85b4df8a5dc22b78d1a613f",
+      "model": "59970d8fa128f97d36306c7c2d485273593409664d7ffd6395070cd8f3e0a56a",
+      "yaw": -1.570796,
+      "note": "A gray grid ran through the ground floor and replaced the grilles, shutter and arched service gate beside Bedford Place.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-bedford-sage",
+        "model": "f11cb79242bac74ed6a90f2b99111b7e2afb89a2fd7ac53629f6de092a2e981f",
+        "note": "Added the sage shop base, separate recessed entrances, metal grilles and downhill arch. Restored cream upper walls, red transoms and a central escape.",
+        "registration": {
+          "source": "c9e51a577dcf9748195532ffc37804f61196566457f18d9cf7e4ce89c7e38107",
+          "x": 93.78,
+          "z": -400.23,
+          "yaw": -1.570796,
+          "recordedX": 90.33,
+          "recordedZ": -399.71
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f11cb79242bac74ed6a90f2b99111b7e2afb89a2fd7ac53629f6de092a2e981f",
+          "use": "Residential in the city land use record DAGid_76314_20261208. Upper windows repeat over a mix of shuttered and gated bays. Current ground floor tenants are uncertain. The registered viewpoint moved 3.45 m east. The edge across Bedford Place checked within 0.22 m.",
+          "roof": "The 2023 USGS returns put the principal deck around 46.94 m, above two rows of windows. The rear wing retains its stepped outline.",
+          "windows": "Seven sash groups per row have red upper muntins. The escape crosses the middle pair of levels.",
+          "doors": "Uphill shutter and recessed entry, narrow grille, barred display, roller shutter with a side door and arched gate downhill. Gated leaves and depths are approximate.",
+          "access": "Checked six positions at the entrances, shutter and grilles with a return from each. Walked at least 61.9 m each way on Jackson. Checked at least 43.1 m each way along the center of Bedford Place. A straight uphill walk also cleared from two west-side starts. Starts farther east drifted to the wall without steering."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0007643",
+      "segment": "2879000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "f3934b7b4708e6afe7c176349282ba94de71459ca4b62a54be4bd536975e6d75",
+      "date": "2025-08-23",
+      "photo": "5ebb6ac63780822d67cfe67c26a1327c053a1085d85b970e47576a0c456961dd",
+      "model": "bbbfcb4879cf763c10f1a1a1088910d77ce9364011935b64a0b72e5cb030f3e9",
+      "yaw": -1.588281,
+      "note": "A gray grid ran through the ground floor and replaced the grilles, shutter and arched service gate beside Bedford Place.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-bedford-sage-green",
+        "model": "73cc05a16476ddfd4549742318d6396e4def238c2dec1d87792e47024f6f2fa2",
+        "note": "The downhill roller shutter and narrow leaf sit beside the arched gate. The gate ends before the open passage."
+      },
+      "view": "Street view from Jackson facing the west edge of Bedford Place"
+    },
+    {
+      "id": "0034982",
+      "segment": "2879000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "738796e5b9505eac7e8d62eb6583113462cc58d7b14a5256cdd4ccee000d4c6a",
+      "date": "2025-07-16",
+      "photo": "ab5157a9ef6587cab00dbb4f5e1ffceacc4eef380e174998b15a7b350b7429a3",
+      "model": "95c49538a6e5d15fa03b8b1b73e3e7161c43d84b39152b033e7069c439a79275",
+      "yaw": -1.784479,
+      "note": "The generic building had five tall windows per row and a narrow flush door where a broad stepped opening faces Jackson.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-818-office",
+        "model": "81bcbd36794a78c2d2f024a9846a44448efcc078bcf4c47468e918b121ad3d8d",
+        "note": "Moved the facade out to the measured wall line, added the stair and landing, charcoal header and high strip of four lower lights beneath two six-window rows.",
+        "registration": {
+          "source": "738796e5b9505eac7e8d62eb6583113462cc58d7b14a5256cdd4ccee000d4c6a",
+          "x": 115.39,
+          "z": -396.47,
+          "yaw": -1.784479,
+          "recordedX": 113.01,
+          "recordedZ": -395.75
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "81bcbd36794a78c2d2f024a9846a44448efcc078bcf4c47468e918b121ad3d8d",
+          "use": "Office in the city land use record DAGid_76312_20261208. 818 Jackson has an office entry beside Bedford Place. The other rooms are hidden by the tiled wall. After a 2.38 m eastward shift the edge across Bedford Place checked within 0.02 m.",
+          "roof": "The 2023 USGS returns put the main roof near 44.77 m. A raised central area reaches roughly 47.45 m, with smaller equipment unresolved.",
+          "windows": "Six nearly square windows per level in two rows above the dark header. Four high lights punctuate the tan street wall.",
+          "doors": "A broad left recess contains a short flight, handrails and an inset door. The landing height and inner door leaves are estimates.",
+          "access": "Climbed to the 34.66 m landing on two lines, backed down and checked the tiled wall. Walked at least 61.9 m each way on Jackson. Checked at least 43.1 m each way along the center of Bedford Place. A straight uphill walk also cleared from two west-side starts. Starts farther east drifted to the wall without steering."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0034982",
+      "segment": "2879000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "548e07bdb143f3405e78187ac80b5493086ca83f0029b63135a26908c9c4f04d",
+      "date": "2025-08-23",
+      "photo": "4a25410f644c013c26656f5e5e95bfca87b7c41df5d1b47e7ead30f5d8130884",
+      "model": "a89778ca003c21c16375e92a6fae2527b0e3eceae96e175461da1d04b8b7ef4e",
+      "yaw": -1.110268,
+      "note": "The generic building had five tall windows per row and a narrow flush door where a broad stepped opening faces Jackson.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-818-office-gate",
+        "model": "889ed8c6a18ab20b77633f6ed80d14e4979657da115c9be8166d8ce4d1e6532a",
+        "note": "The closer angle shows the low steps, rails and address beside the alley. The far end of the recess remains in shade."
+      },
+      "view": "Street view from Jackson across Bedford Place"
+    },
+    {
+      "id": "0044280",
+      "segment": "7379000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "5058c50bf145f4c1887ce6057b384d1f6fcc358bf0e6bceaa933b3972ac1cb09",
+      "date": "2025-08-23",
+      "photo": "bfff3ad53c72965e4a0b29a9427b67fe6fbcfeb9ef70da5afe47a18592a7f34b",
+      "model": "556dc42474675a4adf0651f506a811dcb1879601250449ee54048bb9161d7824",
+      "yaw": 2.916602,
+      "note": "A wall of three square windows per tier sealed the Stockton frontage. The sign, awnings, corner produce stands and raised entrance were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-jackson-corner",
+        "model": "be58653bb9aac8478934be117c51f2e93ca380661dc6648876274e0969024109",
+        "note": "Restored the mint Stockton fascia, green awning with red edge, produce stand and stepped right entrance. Continued the market around the corner on Jackson.",
+        "registration": {
+          "source": "5058c50bf145f4c1887ce6057b384d1f6fcc358bf0e6bceaa933b3972ac1cb09",
+          "x": 145.15,
+          "z": -416.22,
+          "yaw": 2.916602,
+          "recordedX": 143.48,
+          "recordedZ": -415.97
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "be58653bb9aac8478934be117c51f2e93ca380661dc6648876274e0969024109",
+          "use": "Residential in the city land use record DAGid_76313_20261208. The residential record includes upper rooms above a corner market with fruit and vegetables on both streets.",
+          "roof": "The 2023 USGS returns locate a flat deck near 43.56 m. A shallow cornice wraps both faces and the small rear cut remains.",
+          "windows": "Two pairs of red-trimmed windows on Stockton and four on Jackson per row, with shallow arches over both rows. A small metal escape faces Jackson.",
+          "doors": "Stockton has a produce opening and a raised right doorway. The Jackson shutter, narrow recess and two display spans are visible, but exact thresholds behind the produce remain estimates.",
+          "access": "Reached the Stockton landing and checked both counters, the corner opening, Jackson shutter and adjacent recess. Returned from all six approaches. Walked at least 61.9 m each way on Jackson. Walked at least 54.4 m each way on Stockton."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0044280",
+      "segment": "7379000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "26f60da2dc1e9d6b062ea2d6568d25e0b015a165f09a9bbdc71c96eb91d28e8c",
+      "date": "2025-07-16",
+      "photo": "d39c0a8875f19335e468eb32658a5b676887f04044f82298912e937f0049af42",
+      "model": "4392a7bca338d005ad1ea12fe57ebaec60f60c53acb1335ef76ce3cdcf7eef85",
+      "yaw": -1.716951,
+      "note": "A wall of three square windows per tier sealed the Stockton frontage. The sign, awnings, corner produce stands and raised entrance were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-jackson-corner-lot4",
+        "model": "c89ed870a0ff469309e1167cec281d24b2decbde1d8ab6d86015f97696209dfb",
+        "note": "The Jackson view confirms four arched groups and a long produce stand. The opposite wall limits camera placement. The external control misses by 1.12 m, so this is an approximate supplemental angle."
+      },
+      "view": "Street view from Jackson looking toward Stockton"
+    },
+    {
+      "id": "0011434",
+      "segment": "2879000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "50d9ccb480ca0058b00dc884e640fa317a3dba52fcfc11a194af0c7b30950e03",
+      "date": "2025-08-23",
+      "photo": "6bfd00e2de9c7c5b78ed79243a4a6d5f1010539222d3db5b70c9fb353383b6b3",
+      "model": "4209fab13627ecadade7a31f34a564d38d233be9582809bd042c21a25eece8c2",
+      "yaw": 2.787595,
+      "note": "A peach apartment grid replaced the wide market, its teal fascia and its covered upper gallery. The shop had a single small door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-tian-tian",
+        "model": "07eb463c8e5a892df7be760d69089cefff06b01ad19082ab4005ce3d1c700741",
+        "note": "Restored the broad teal sign, recessed openings and produce counters at 1117. Added a pale upper wall, three white escape landings and a covered gallery with raised eaves. Mixed retail in the city land use record DAGid_76310_20261208. Tian Tian Market occupies the Stockton ground floor. The upper gallery and enclosed flanking rooms are visible from the street. The 2023 USGS returns put the long roof plane near 47.45 m, with raised eaves and narrow courts on both sides. The upper gallery depth remains approximate. Three recessed areas alternate with two produce displays. Dark interiors and movable stock obscure the exact door leaves and stall depths. Two tiers of four window groups have dark green lintels. The gallery above has small enclosed end rooms, a central opening and a full-width rail. Approached three inset areas and both display counters, reversing from each. Walked at least 54.4 m each way on Stockton. Keep open for a clearer view of the frontage behind stock, vehicles or shadows.",
+        "registration": {
+          "source": "50d9ccb480ca0058b00dc884e640fa317a3dba52fcfc11a194af0c7b30950e03",
+          "x": 144.8,
+          "z": -437.1,
+          "yaw": 2.787595,
+          "recordedX": 143.17,
+          "recordedZ": -436.74
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0011434",
+      "segment": "2879000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "cf4651faadde11e7c80191e78cf3996dac8db00b7628ec02a5442fe1d70e5ba4",
+      "date": "2025-08-23",
+      "photo": "5cd38be54dc2c156f74f345495cf77ededdd431d54355620ebae3a74f11a9a53",
+      "model": "30459f9df3f81c901985b8f56d5a917dfda53136eb79070794236574db43fc81",
+      "yaw": -3.047428,
+      "note": "A peach apartment grid replaced the wide market, its teal fascia and its covered upper gallery. The shop had a single small door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-tian-tian-south",
+        "model": "7bf866d776f9712bbfedc43db6f61814619d95c203115fd3145d8a9d537d32e6",
+        "note": "The second angle shows the boundary with the low turquoise shop, a recessed approach and the white escape above the teal fascia."
+      },
+      "view": "Street view from Stockton facing the southern end of the market"
+    },
+    {
+      "id": "0027432",
+      "segment": "2879000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "410bf4ff4a0e68e2c9247e755ffe8478641ccb886cd9143fb4cebaa8be398863",
+      "date": "2025-08-23",
+      "photo": "a9f3b02a90b32594480acc2e947725045954d48e65f512f2aeb01c81c063ae1d",
+      "model": "269f9c00859f8b5b48e5edb21e156350e9223b4a18252de7388368e33b41cdca",
+      "yaw": 3.004632,
+      "note": "A photograph showed the Wing Sing awning and a pole flattened against the wall. Dark streaks replaced the base of the counter and both approaches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-wing-sing",
+        "model": "2881e0db6ad7438075ba5170f476ed773990e0add121da2a868ef78326dd9123",
+        "note": "Built the scalloped red sign, blade, display shelves, two recessed entrances and an upper metal balcony with ladder at 1125 Stockton. Residential in the city land use record DAGid_76309_20261208. The city residential parcel has Wing Sing Dim Sum below upper rooms. The photograph shows a food display between the openings. The 2023 USGS returns put the roof plane near 42.60 m, with a shallow rise toward Stockton. The modeled roof uses the median deck elevation. Short inset at left and deeper right opening beside a central food counter. The shadowed doors and the narrow left passage are approximate. Two broad lower windows and a narrow opening between the two upper windows. A continuous balcony runs above the red canopy. Walked up to the two recesses and the counter and returned from each. Walked at least 54.4 m each way on Stockton. Keep open for a clearer view of the frontage behind stock, vehicles or shadows.",
+        "registration": {
+          "source": "410bf4ff4a0e68e2c9247e755ffe8478641ccb886cd9143fb4cebaa8be398863",
+          "x": 144.2,
+          "z": -444.53,
+          "yaw": 3.004632,
+          "recordedX": 143.18,
+          "recordedZ": -444.11
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0045367",
+      "segment": "2879000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "7eba33471c62cca7c622cc5737173db403625fdff0bc2c3eff44672a4ef9ebd9",
+      "date": "2025-08-23",
+      "photo": "65e4f4d1d33d6b95e79475198657938d524a6d1bad330ff3a5dcdd05596a4a7e",
+      "model": "51d107cc1faaddc5a0f79e7b47725e2f2abf834478f83e14e74d4db44fd875c5",
+      "yaw": 2.888271,
+      "note": "The photographic wall showed the burgundy fascia and upper balcony but left the three lower bays flat, with vertical smearing below the display.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-rice-roll",
+        "model": "a8ba0ecb9f951f01e7ddab834b4b1d72b4349762ad49f586f590d5a6bdaf4ff9",
+        "note": "Added physical storefront recesses below a projecting burgundy Rice Roll Express sign. Restored the central balcony and upper escape above the shop. Mixed retail in the city land use record DAGid_76308_20261208. Rice Roll Express occupies the ground floor. The sign and upper lettering are only partially reproduced. The 2023 USGS returns place the main deck at about 43.58 m. The long rear wall retains the court on its north side. A broad recessed entrance sits between narrower sections. A vehicle obscures parts of the lower frontage, so the side leaves remain approximate. Three openings per tier include the taller central pair behind the lower railing. The upper landing extends across the wall. Approached the center and both side openings and reversed back to the sidewalk. Walked at least 54.4 m each way on Stockton. Keep open for a clearer view of the frontage behind stock, vehicles or shadows.",
+        "registration": {
+          "source": "7eba33471c62cca7c622cc5737173db403625fdff0bc2c3eff44672a4ef9ebd9",
+          "x": 144.4,
+          "z": -452.05,
+          "yaw": 2.888271,
+          "recordedX": 143.23,
+          "recordedZ": -451.97
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0009296",
+      "segment": "2879000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "193391bfdd79e1aeb5da3566e95d1a42d70b1a45aec4f4bbaf57999fed2b4d63",
+      "date": "2025-08-23",
+      "photo": "245f5b6c91beb3334cd41b8127bffb8cbda4ee1b2ba0a8863deba7c1d553551d",
+      "model": "901845cbc9d1588f631339fdc08d4f488b0df155b5557ff7af488f20b5659d0e",
+      "yaw": -2.961642,
+      "note": "The dark brick shop was a white wall of three windows across, with one small green door and no seafood sign or open loading area.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-seafood",
+        "model": "4ddeb564450b55dbcb200c63677fa551744f5620f55a59d7d510bba8735f8b0e",
+        "note": "Restored brown masonry, two rows of four windows, the metal escape and a projected red fascia above the broad recessed opening. Mixed retail in the city land use record DAGid_76334_20261208. The red Stockton fascia advertises seafood and meat. The shop name and rear use are unresolved. The 2023 USGS returns put the principal deck near 41.93 m. The footprint retains the west wing at the end of Bedford Place. Repeated smaller raised strips remain unresolved. A partial roller shutter hangs over the wide opening and counter. A narrower side opening sits at the north end. Stock obscures the exact interior door positions. Four narrow windows per row have a central escape. A pale panel sits above the red sign and below the first tier. Reached two positions inside the broad recess and one at the side opening, then backed out. Walked at least 54.4 m each way on Stockton. Keep open for a clearer view of the frontage behind stock, vehicles or shadows.",
+        "registration": {
+          "source": "193391bfdd79e1aeb5da3566e95d1a42d70b1a45aec4f4bbaf57999fed2b4d63",
+          "x": 144.8,
+          "z": -454.95,
+          "yaw": -2.961642,
+          "recordedX": 143.23,
+          "recordedZ": -455.03
+        }
+      },
+      "angle": 4
     }
   ]
 }

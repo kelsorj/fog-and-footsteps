@@ -128,6 +128,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Powell to Trenton via Adele Court | 1,388 | 6 | Compared six buildings across ten views. Tested the Powell landing and the route through Adele Court. All six passed. |
 | Vicente and Pacific crossing colors | 1,388 | 0 | Repainted eight crosswalks at two intersections. South Sunset Clubhouse and the rear buildings by Washington remain open. |
 | East Peralta above Mayflower | 1,390 | 2 | Compared seven more houses above Mayflower and reached 27 targets. Walked the 81.4 m sidewalk both ways. Two more buildings passed. |
+| Jackson from Trenton to Stockton | 1,393 | 3 | Compared eight buildings, tested 32 contacts and walked four streets both ways. Three buildings passed. |
+
+## Jackson from Trenton to Stockton
+
+Along [Jackson and Stockton](http://127.0.0.1:5175/blocks.html#060750113001000) 13 camera comparisons covered eight buildings. Only three passed all five checks. The Stockton angle anchors the corner because the Jackson angle missed an independent reference by 1.12 m. Reached 32 entrance and counter targets and retraced Jackson, Stockton, Trenton and Bedford. Centered steering cleared 43 m uphill on Bedford. Some unsteered approaches veer into the east wall.
+
+Trenton produce stand ([before](../public/audit/changes/trentonproduce-before.png), [after](../public/audit/changes/trentonproduce-after.png)) · 818 Jackson ([before](../public/audit/changes/bedford818-before.png), [after](../public/audit/changes/bedford818-after.png)) · Stockton corner market ([before](../public/audit/changes/stocktoncorner-before.png), [after](../public/audit/changes/stocktoncorner-after.png)) · 1117 Stockton ([before](../public/audit/changes/stocktontian-before.png), [after](../public/audit/changes/stocktontian-after.png)) · 1125 Stockton ([before](../public/audit/changes/stocktonwing-before.png), [after](../public/audit/changes/stocktonwing-after.png)) · Stockton seafood counter ([before](../public/audit/changes/stocktonfish-before.png), [after](../public/audit/changes/stocktonfish-after.png))
 
 ## East Peralta above Mayflower
 
