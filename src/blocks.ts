@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110021002',
+    image: 'vannessgables',
+    title: 'Van Ness twin gables',
+    note: 'The dark office has two short ridges over awnings. The roof behind them is flat.',
+    id: '0013595',
+    shot: '1096842697646409',
+  },
+  {
+    code: '060750110021002',
+    image: 'vannessplanters',
+    title: 'Recess between planters',
+    note: 'The recessed entrance and planters leave room on the east sidewalk.',
+    id: '0013595',
+    shot: '223027236417289',
+  },
+  {
     code: '060750252003010',
     image: 'nevadadiamond',
     title: 'Nevada diamond grille',

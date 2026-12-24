@@ -426572,6 +426572,43 @@
           "access": "Reached the grille at (-1072.58, 5598.66), garage at (-1071.08, 5595.83). Walked back to the start of each approach. Walked both ways along 38 m of the east sidewalk and 31 m of the west sidewalk on Nevada."
         }
       }
+    },
+    {
+      "id": "0013595",
+      "segment": "13163201",
+      "baseline": "0203de8bb195779c1b6318f629113e638fa6cde4",
+      "source": "0b04fb83737c46ebb38548fcd99e2c87ae6cc66076cd035ac12d0e361363b1c9",
+      "date": "2021-08-10",
+      "photo": "e252aa12e561ba5ec94d90c477e4f35ee32720a006504735217a8912bf663903",
+      "model": "8936250e0a625ac75edb8f465caa932861761b59e4292abe0c6f4b998db3fcfe",
+      "yaw": 0.5247694324065537,
+      "angle": 4,
+      "note": "The storefront extended across the walkway and lacked the paired gables, awnings and central entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "van-ness-paired-gables",
+        "model": "65cc09742d0458a3269076a6ab3488fc5b7f4acf1746a989d522ecab681faae8",
+        "note": "Set the lower wall back 1.44 m. Two short front gables and matching canvas hoods face Van Ness. WavyPanels 223027236417289, GoProMAX3M 110715071768638 and 851686159207256 show the entrance. The registered camera moved 1.57 m. Colors, the recessed door leaf, side gate and curb trees need closer views.",
+        "registration": {
+          "source": "0b04fb83737c46ebb38548fcd99e2c87ae6cc66076cd035ac12d0e361363b1c9",
+          "x": -1164.31,
+          "z": -561.49,
+          "yaw": 0.5247694324065537,
+          "photoYaw": 0.5247694324065537,
+          "zoom": 1,
+          "recordedX": -1164.22,
+          "recordedZ": -563.06
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "65cc09742d0458a3269076a6ab3488fc5b7f4acf1746a989d522ecab681faae8",
+          "use": "Office parcel DAGid_82408_20261208. The original game portrayed an open glazed storefront. Photos show a single recessed entrance with a plaque and barred lower windows.",
+          "roof": "The two short peaks reach 59.65 m in the USGS survey. The flat section has a 56.28 m median from 7,108 returns. The far camera shows both roof outlines.",
+          "doors": "A single dark entrance lies between low planters at the center of the masonry wall. The return and plaque are visible in oblique views. The shaded door finish is approximate.",
+          "windows": "Two small barred openings sit below two groups of upper windows under sloped beige hoods. The lower windows follow the uphill grade.",
+          "access": "Reached the door between both planters with a 0.332 m contact offset. All three approaches returned within 1.5 cm. Three sidewalk lines cleared more than 75 m each way. The closer unsteered uphill line clears this wall and catches farther uphill at z −529.04."
+        }
+      }
     }
   ]
 }

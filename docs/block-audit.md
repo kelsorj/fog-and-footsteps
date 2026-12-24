@@ -170,6 +170,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Van Ness apartment below Broadway | 1,517 | 1 | Verified the apartment, both entrance approaches and the sidewalk below the upper bays. |
 | West Van Ness south of Vallejo | 1,517 | 0 | Checked both cabinet cases, two sidewalk lines in both directions and four approaches. This is a street furniture correction. |
 | West Nevada below Powhattan | 1,521 | 4 | Compared four west fronts. One passed. Tested the gate and garage recesses and the sidewalk in both directions. |
+| Twin gables on Van Ness | 1,522 | 1 | Verified the office frontage, both gables and the sidewalk at the recessed door. |
+
+## Twin gables on Van Ness
+
+On [Van Ness between Broadway and Pacific](http://127.0.0.1:5175/blocks.html#060750110021002), compared eight angles from seven panoramas. The 2023 USGS returns put both peaks at 59.65 m and the flat roof at 56.28 m. Moving the wall 1.44 m back cleared the approach to 0013595. The unsteered uphill walk from z −588 at x −1157.1 advanced from 35.41 m to 58.96 m before the next obstruction. Three parallel lines cleared more than 75 m both ways. Checked the entrance and the two planters with returns within 1.5 cm.
+
+Van Ness twin gables ([before](../public/audit/changes/vannessgables-before.png), [after](../public/audit/changes/vannessgables-after.png)) · Recess between planters ([before](../public/audit/changes/vannessplanters-before.png), [after](../public/audit/changes/vannessplanters-after.png))
 
 ## West Nevada below Powhattan
 

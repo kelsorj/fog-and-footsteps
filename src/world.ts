@@ -409,6 +409,7 @@ import { pacificNext, pacificNextSite } from './pacificNext'
 import { jonesCorner } from './jonesCorner'
 import { pacificNext2, pacificNext2Site } from './pacificNext2'
 import { pacificTrees, pacificCanopies } from './pacificTrees'
+import { vanNessGables } from './vanNessGables'
 import { vanNessMid } from './vanNessMid'
 import { vanNessBays } from './vanNessBays'
 import { pacificNext9, pacificNext9Site } from './pacificNext9'
@@ -1010,6 +1011,7 @@ function architecture(
         pacificNext(batch, item, near, near && pacificNextSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         jonesCorner(batch, item, near) ??
         pacificNext2(batch, item, near, near && pacificNext2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        vanNessGables(batch, item, near) ??
         vanNessMid(batch, item, near, near && id === '0007417' ? { walker: world, colliders: entry.colliders } : undefined) ??
         vanNessBays(batch, item, near, near && (id === '0011786' || id === '0012426') ? { walker: world, colliders: entry.colliders } : undefined) ??
         pacificNext9(batch, item, near, near && pacificNext9Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
