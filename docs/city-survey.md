@@ -10,7 +10,7 @@
 
 The [neighborhood report](visual-coverage.md) separates usable street detail, blocked views and overhead-only comparisons for each neighborhood. Run `npm run survey:coverage` after updating either log.
 
-As of December 23, 2026, **1,282 of 176,347 buildings (0.7270%) have passed all five street checks**. The 24,368 comparisons include two views of Unity Plaza and 24,366 pairs across 17,181 buildings. Street photographs showed usable detail for 15,500 buildings (8.79% of the city), including 11,136 original differences and 4,364 partial assessments. Another 1,681 had blocked or misaligned street views. The remaining 159,166 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
+As of December 23, 2026, **1,283 of 176,347 buildings (0.7275%) have passed all five street checks**. The 24,371 comparisons include two views of Unity Plaza and 24,369 pairs across 17,184 buildings. Street photographs showed usable detail for 15,503 buildings (8.79% of the city), including 11,139 original differences and 4,364 partial assessments. Another 1,681 had blocked or misaligned street views. The remaining 159,163 have only overhead comparisons. Original findings are retained after repairs. These targeted observations cannot establish a citywide error rate.
 
 ### Street verification
 
@@ -203,6 +203,10 @@ Mapillary photographs ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa
 On [east Bradford](http://127.0.0.1:5175/blocks.html#060750251002011), seven house fronts now follow the grade with separate stairs, garage doors and rooflines. The checkered blue gable and its curbside palm passed all five checks. Obstructions in the street photos leave six other buildings open.
 
 Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=7417855764896284), [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=707164324774570), [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=231646793251399), [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=1346369502649807), [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=1477506309712906).
+
+On [west Bradford at Mayflower](http://127.0.0.1:5175/blocks.html#060750251002010) the original image of the blue house appeared on the neighboring house. Each now has its own facade and doorway. At the corner, the white projection, steps and garage replace a four-window wall. Only the corner passed all five checks.
+
+Mapillary references ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) include [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=7417855764896284), [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=707164324774570), [marker_geo · 2023-10-10](https://www.mapillary.com/app/?pKey=1675579366255353).
 
 At [1000 California](http://127.0.0.1:5175/survey.html#4556000/0001136), the [Flood Mansion](https://sfplanninggis.org/docs/landmarks_and_districts/LM64.pdf) had a shop in place of its front steps. The rebuilt club uses the 2023 USGS roof elevations. I compared the [main entrance](https://www.mapillary.com/app/?pKey=766379542868202) and [service gate](https://www.mapillary.com/app/?pKey=1804233343551624) by marker_geo1, the [rear](https://www.mapillary.com/app/?pKey=307260864527440) by WavyPanels and the [Sacramento corner](https://www.mapillary.com/app/?pKey=206589228393805), [Mason wing](https://www.mapillary.com/app/?pKey=159885549843916), [southeast](https://www.mapillary.com/app/?pKey=532015242169325) and [southwest](https://www.mapillary.com/app/?pKey=174836181809234) views by GoProMAX3M on Mapillary ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). Only the primary comparison counts in the log.
 

@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002010',
+    image: 'mayflowerwhite',
+    title: 'Mayflower corner',
+    note: 'A white projecting room shelters the door and stair beside the garage.',
+    id: '0150647',
+    shot: '7417855764896284',
+  },
+  {
+    code: '060750251002010',
+    image: 'mayflowernavy',
+    title: 'Bradford planters',
+    note: 'The navy house now has white corner trim, short steps between planters and a separate garage.',
+    id: '0149917',
+    shot: '707164324774570',
+  },
+  {
+    code: '060750251002010',
+    image: 'mayflowerblue',
+    title: 'Bradford rail',
+    note: 'The adjacent blue house has a projecting room above the entry, a rail and a paneled garage.',
+    id: '0136628',
+    shot: '1675579366255353',
+  },
+  {
     code: '060750254023006',
     image: 'alemanycounter',
     title: 'Counters 2 to 16',

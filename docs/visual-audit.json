@@ -407961,6 +407961,99 @@
           "recordedZ": 5488.25
         }
       }
+    },
+    {
+      "id": "0150647",
+      "segment": "8876000",
+      "angle": 4,
+      "baseline": "f47f09dfb608819e10678e93bcba52c0176e9592",
+      "source": "bdbf325f645ce7a4e876ee592e4929af2530f5273de38b85b0933018d5d15234",
+      "date": "2023-10-10",
+      "photo": "76a4cf2698a4c1a6f1cc44ba27ce07cbfe66690579c753b884125e9c74af3ba4",
+      "model": "bf4b7e834e7c1091ace3d1f4221538d6dfb59f857a4666163249b3f1d0406057",
+      "yaw": -2.8028345538764015,
+      "note": "Four dark windows occupied the entire Bradford elevation of the Mayflower corner. The entrance and garage below the white cladding were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mayflower-white-projection",
+        "model": "e423709abfc293ca797e8135fbc9d6c2107aa73d164b02a48b37670a831062eb",
+        "note": "The two October 2023 views confirm that this Mayflower parcel opens onto Bradford. Restored the dark entry steps, white sectional garage and overhanging upper room. The planting, hardware and stone joints are simplified.",
+        "registration": {
+          "source": "bdbf325f645ce7a4e876ee592e4929af2530f5273de38b85b0933018d5d15234",
+          "x": -889.94,
+          "z": 5446.62,
+          "yaw": -2.8028345538764015,
+          "photoYaw": -2.8028345538764015,
+          "zoom": 1,
+          "recordedX": -892.9,
+          "recordedZ": 5445.08
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e423709abfc293ca797e8135fbc9d6c2107aa73d164b02a48b37670a831062eb",
+          "use": "Residential DAGid_27026_20261208. White two-level home on the south side of Mayflower with its entrance and garage facing Bradford.",
+          "roof": "The stepped front edge projects above the entrance. The nearly level main surface is at 78.48 m, the median of 230 USGS 2023 returns.",
+          "doors": "A dark rectangular door sits above short dark steps between planting beds. A white garage with horizontal panels opens to a wider concrete approach on the right.",
+          "windows": "Black frames surround two horizontally divided upper windows. The narrower opening sits in the projecting room, with a band of vertical siding between horizontal courses.",
+          "access": "Walked over 43 m along Bradford in both directions and climbed the short steps under the projecting upper room. Reached the door landing at (-899.31, 5445.11) and the garage at (-898.48, 5441.39). Reversed at least 7.87 m from each stop."
+        }
+      }
+    },
+    {
+      "id": "0149917",
+      "segment": "3061000",
+      "angle": 4,
+      "baseline": "f47f09dfb608819e10678e93bcba52c0176e9592",
+      "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252",
+      "date": "2023-10-10",
+      "photo": "ca6ac3d7d9c8dd95bce8f84f1bad254e990dac03db132cb1061de8e9ec287a6b",
+      "model": "7b2d63d900f3a63cc42f6a27e02316a99cb5da0bdd0950e59050294815666807",
+      "yaw": -3.076684740139835,
+      "note": "The neighboring blue house appeared as a dark photograph across this wall. The navy projection, white trim, planted stair and white garage were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-navy-planters",
+        "model": "bd7aada716b811227952f1204088d962637bc7099e59a7829e42ba82b7c45f9b",
+        "note": "Compared the navy frontage with the view from the blue house. Restored a projecting upper room with white corner blocks, short stair between white planters, and a light garage. Shallow shingle caps rise above the flat 75.98 m roof. A tree crosses the upper window and deep shade obscures the entrance panels. Reached the door landing at (-904.40, 5467.61) and the garage at (-903.53, 5463.73). Reversed at least 7.92 m from each stop.",
+        "registration": {
+          "source": "5e15ec273a580ba1604fe95cf3d8031af72ef587af5ba18dff6265304de00252",
+          "x": -894.1,
+          "z": 5466.6,
+          "yaw": -3.076684740139835,
+          "photoYaw": -3.076684740139835,
+          "zoom": 1,
+          "recordedX": -898.28,
+          "recordedZ": 5464.42
+        }
+      }
+    },
+    {
+      "id": "0136628",
+      "segment": "3061000",
+      "angle": 4,
+      "baseline": "f47f09dfb608819e10678e93bcba52c0176e9592",
+      "source": "d96c5399e6021b80105e97013a0a4dca3b22d045724334d6b426b7d6beb07452",
+      "date": "2023-10-10",
+      "photo": "56cbcc4a56db811ddf432f0a4655d07b8cb790e91ccf8225800a06de5b8ba42b",
+      "model": "281cb958215a4c36d6287a13eb5809d5a2d39b7773178e53be4759294feff706",
+      "yaw": 3.1201153690621166,
+      "note": "The powder-blue facade appeared on the adjacent property. This front had a red rectangular wall with three columns of dark windows and a plain door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-blue-rail",
+        "model": "f5895152d462daf9928f3c20a57ea18d288a39cfe4d287b0d37a2ea8c2f5a1e3",
+        "note": "Rebuilt the projecting blue room over the left entry, shallow iron rail, three-column garage and thin cornice bands. The flat roof is at 74.98 m. The van stops short of the dark doorway in the closer angle. The recess and its inner detail remain uncertain. Reached the door landing at (-906.16, 5475.02) and the garage at (-905.34, 5471.31). Reversed at least 7.71 m from each stop.",
+        "registration": {
+          "source": "d96c5399e6021b80105e97013a0a4dca3b22d045724334d6b426b7d6beb07452",
+          "x": -896.53,
+          "z": 5472.75,
+          "yaw": 3.1201153690621166,
+          "photoYaw": 3.1201153690621166,
+          "zoom": 1,
+          "recordedX": -899.74,
+          "recordedZ": 5470.93
+        }
+      }
     }
   ]
 }

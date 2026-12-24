@@ -84,6 +84,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Clay and Powell southeast corner | 1,275 | 1 | Walked the Clay and Powell corner in both directions and reached all four Powell entrances. |
 | Miller Place and the Powell frontage | 1,281 | 6 | Walked 26 stops at the YWCA and 84 more along Powell, Sacramento, Miller and Joice. Checked the seven corrected sites and approached both lobby and garage doors on Miller. |
 | Bradford above Mayflower | 1,282 | 1 | Walked the 63.7 m east sidewalk in both directions and checked 14 approaches, including four stairs. |
+| Bradford west at Mayflower | 1,283 | 1 | Walked 43 m along Bradford in both directions and reached three entries and three garages. |
+
+## Bradford west at Mayflower
+
+On [west Bradford at Mayflower](http://127.0.0.1:5175/blocks.html#060750251002010) the original image of the blue house appeared on the neighboring house. Each now has its own facade and doorway. At the corner, the white projection, steps and garage replace a four-window wall. Only the corner passed all five checks.
+
+Mayflower corner ([before](../public/audit/changes/mayflowerwhite-before.png), [after](../public/audit/changes/mayflowerwhite-after.png)) · Bradford planters ([before](../public/audit/changes/mayflowernavy-before.png), [after](../public/audit/changes/mayflowernavy-after.png)) · Bradford rail ([before](../public/audit/changes/mayflowerblue-before.png), [after](../public/audit/changes/mayflowerblue-after.png))
 
 ## Bradford above Mayflower
 
