@@ -146,6 +146,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Jackson from Montgomery to Balance | 1,457 | 6 | Compared seven fronts and tested 26 approaches, plus eight walks on four sides. Six passed. |
 | Stockton at Jackson | 1,457 | 0 | Checked both sides of Stockton, ten approaches, the crossing and traffic geometry. |
 | South Ripley west of Peralta | 1,459 | 2 | Compared eight additional Ripley houses. Two passed the five checks. Tested 18 approaches and the full south walk both ways. |
+| North Pacific from Hyde to Leavenworth | 1,470 | 11 | Compared all 17 fronts in 40 views, with 11 passes. Walked and ran the block in both directions, including the passage behind the shelter. |
+
+## North Pacific from Hyde to Leavenworth
+
+On [Pacific between Hyde and Leavenworth](http://127.0.0.1:5175/blocks.html#060750110022002), 40 views from 37 panoramas cover the 17 buildings on this block. Rebuilt the grocery corner with the red transit shelter, 1368 Pacific and the residential approaches. Passed 424 movement checks, including 32 stops and both routes around the shelter. Eleven fronts passed all five checks.
+
+Hyde grocery ([before](../public/audit/changes/hydecorner-before.png), [after](../public/audit/changes/hydecorner-after.png)) · 1368 Pacific ([before](../public/audit/changes/pacific1368-before.png), [after](../public/audit/changes/pacific1368-after.png)) · Folding grille ([before](../public/audit/changes/pacificfolding-before.png), [after](../public/audit/changes/pacificfolding-after.png)) · Braced bays ([before](../public/audit/changes/pacificbaybraces-before.png), [after](../public/audit/changes/pacificbaybraces-after.png)) · Recessed glass ([before](../public/audit/changes/pacificrecess-before.png), [after](../public/audit/changes/pacificrecess-after.png))
 
 ## South Ripley west of Peralta
 

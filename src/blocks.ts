@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110022002',
+    image: 'hydecorner',
+    title: 'Hyde grocery',
+    note: 'The corner shop has a recessed entrance beside the shelter. Its side elevation still needs a clearer photograph.',
+    id: '0046949',
+    shot: '660120565611658',
+  },
+  {
+    code: '060750110022002',
+    image: 'pacific1368',
+    title: '1368 Pacific',
+    note: 'The red awning carries the name of the card and stationery shop above its display and recessed brown door.',
+    id: '0160721',
+    shot: '1431421890599694',
+  },
+  {
+    code: '060750110022002',
+    image: 'pacificfolding',
+    title: 'Folding grille',
+    note: 'The black balcony rail, narrow folding gate and grille are separate elements.',
+    id: '0063515',
+    shot: '1878575882491457',
+  },
+  {
+    code: '060750110022002',
+    image: 'pacificbaybraces',
+    title: 'Braced bays',
+    note: 'Two projecting bays flank a recessed pair of red doors above the stairs.',
+    id: '0025544',
+    shot: '1137320680250021',
+  },
+  {
+    code: '060750110022002',
+    image: 'pacificrecess',
+    title: 'Recessed glass',
+    note: 'A dark glazed ground floor sits under the blue-green bay with vertical paneling.',
+    id: '0130489',
+    shot: '160198460042898',
+  },
+  {
     code: '060750251002004',
     image: 'ripleygallery',
     title: 'Ripley galleries',

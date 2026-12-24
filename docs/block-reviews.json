@@ -353,5 +353,11 @@
     "checked": "Compared seven fronts and tested 26 approaches, plus eight walks on four sides. Six passed.",
     "evidence": "https://www.mapillary.com/app/?pKey=2328642660645235",
     "open": "Verify the hidden passage at 0015667, changes in sidewalk height on Balance, the rear elevation on Gold and corner geometry."
+  },
+  "060750110022002": {
+    "name": "North Pacific from Hyde to Leavenworth",
+    "checked": "Compared all 17 fronts in 40 views, with 11 passes. Walked and ran the block in both directions, including the passage behind the shelter.",
+    "evidence": "https://www.mapillary.com/app/?pKey=660120565611658",
+    "open": "Recheck the Hyde side of 0046949, the dark upper stairs of 0126078 and 0021504, the hidden windows of 0097166, the carport threshold of 0023656, the turret and return on 0071748, the fire alarm, side streets and crossings."
   }
 }

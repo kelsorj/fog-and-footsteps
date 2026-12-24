@@ -393,6 +393,7 @@ import { pacificRow, pacificRowSite } from './pacificRow'
 import { pacificNext, pacificNextSite } from './pacificNext'
 import { jonesCorner } from './jonesCorner'
 import { pacificNext2, pacificNext2Site } from './pacificNext2'
+import { pacificNext6, pacificNext6Site } from './pacificNext6'
 import { pacificNext5, pacificNext5Site } from './pacificNext5'
 import { pacificNext4, pacificNext4Site } from './pacificNext4'
 import { pacificNext3, pacificNext3Site } from './pacificNext3'
@@ -974,6 +975,7 @@ function architecture(
         pacificNext(batch, item, near, near && pacificNextSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         jonesCorner(batch, item, near) ??
         pacificNext2(batch, item, near, near && pacificNext2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        pacificNext6(batch, item, near, near && pacificNext6Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext5(batch, item, near, near && pacificNext5Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext4(batch, item, near, near && pacificNext4Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext3(batch, item, near, near && pacificNext3Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
