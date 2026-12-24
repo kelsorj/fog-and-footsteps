@@ -18,6 +18,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750113002003',
+    image: 'millerlane',
+    title: 'Miller Place',
+    note: 'The false curb and fourteen trees blocking the concrete lane are gone. Raised walks flank the road.',
+    walk: './#walk-31_-113',
+    shot: '616789671465727',
+  },
+  {
+    code: '060750113002003',
+    image: 'millerapron',
+    title: 'Miller lobby',
+    note: 'A red apron runs from the garage to the recessed entrance and the planters.',
+    walk: './#walk-31_-113',
+    shot: '616789671465727',
+  },
+  {
     code: '060750251002011',
     image: 'bradfordgable',
     title: 'Blue gable',

@@ -71,6 +71,13 @@ function podium(front: Wall, side: Wall) {
   }
   garage(side, side.len - 1.94, 3.18, 61.79)
   screen(side, side.len - 8.6, 65.61, 8, 1.72)
+  // Two narrow planters beyond the north pillar leave the entry clear.
+  for (const u of [side.len - 9.35, side.len - 10.55]) {
+    const h = side.b.at(...point(side, u, 0.22))
+    side.ledge(0x464340, u, h + 0.36, 1.11, 0.55, 0.42, 0.22)
+    for (const dx of [-0.3, 0, 0.3])
+      side.b.solid('crown', dx ? 0x4e662c : 0x718641, ...side.pt(u + dx, h + 0.99, 0.22), 0.62, 0.92, 0.62)
+  }
   const lobby = panel(side, side.len - 8.2, side.len - 4, -1.42)
   lobby.face('glass', 0x918c81, 0.08, 61.77, 4.04, 2.87, 0.035, cell(21))
   for (const x of [0.08, 1.35, 2.85, 4.12]) lobby.ledge(charcoal, x, 63.15, 0.07, 2.85, 0.09, 0.107)

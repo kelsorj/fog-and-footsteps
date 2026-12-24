@@ -38,6 +38,12 @@ for (const [name, width, path, span] of blockWidths as [string, number, Point[],
 measured.set('Mason,9,-147.17,-150.18,-147.24,-174.1', ['Mason', 11.74, [[-147.17, -150.18], [-147.24, -174.1]]])
 measured.set('Malvina,9,-147.24,-174.1,-199.82,-174.32', ['Malvina', 5.94, [[-147.24, -174.1], [-199.82, -174.32]]])
 
+// Miller Place ends against the back of the block. Keep both routing
+// nodes and follow the center of the concrete lane between the curbs.
+measured.set('Miller,9,31.03,-104.37,30.86,-153.89', [
+  'Miller', 5.6, [[31.03, -104.37], [30.65, -114.6], [30.6, -142], [30.86, -153.89]],
+])
+
 // The traffic bake needs the same exceptions for surveyed narrow streets,
 // including individual curb corrections such as Malvina Place.
 export function narrowStreetPaths() {

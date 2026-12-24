@@ -884,6 +884,13 @@ test('Mason stays full width across the narrow mouth of Malvina Place', () => {
   assert.deepEqual(malvina[3], near('Malvina')[0][2])
 })
 
+test('Miller Place uses the narrow concrete lane from Sacramento to the blind end', () => {
+  const road = tile('0_-1').roads.find(([name]) => name === 'Miller')
+  assert.deepEqual(road.slice(1, 3), [5.6, [[31.03, -104.37], [30.65, -114.6], [30.6, -142], [30.86, -153.89]]])
+  const car = json('world/car-roads').find(([id]) => id === 9030000)
+  assert.deepEqual(car.slice(2, 4), road.slice(1, 3))
+})
+
 test('Codman stops at the stair and continues to Clay on foot in both maps', () => {
   const lower = tile('-1_-2')
   const upper = tile('-1_-1')

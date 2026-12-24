@@ -400872,7 +400872,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "fairmont-garage",
-        "model": "4066474e2b8219b798d38b5f1574b5cb5364ce1f9ff71653e5e0589d22a2fa25",
+        "model": "e43e3194fc86e565764af3e837841d794d44216c934cd1309b242ab24a2db69b",
         "note": "Compared the Powell garage and arched doors with the screens downhill, then checked the separate California opening, medallion and adjoining classical window bays. The drives end at the first bay. Roof garden layout, planting and relief are approximations.",
         "registration": {
           "source": "bbcd49bbd14a52d8c5a4f2cc5e87b8c061f2fd23eca1631283cf94f5ab049796",
@@ -400884,7 +400884,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "4066474e2b8219b798d38b5f1574b5cb5364ce1f9ff71653e5e0589d22a2fa25",
+          "render": "e43e3194fc86e565764af3e837841d794d44216c934cd1309b242ab24a2db69b",
           "use": "Visitor DAGid_77520_20261208. Hotel parking and function wing below the terrace between the historic hotel and the Sacramento tower.",
           "roof": "The 2023 USGS returns show a low terrace around 88 to 91 m with a higher southeast corner near 93 m. The much taller slab stands north of this roof.",
           "windows": "Arched ground-floor glazing and perforated concrete screens on Powell. Five narrow openings high on the brick California corner beside a pale two-row wing with heavy lintels.",
@@ -401117,7 +401117,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "sacramento-arched-residence",
-        "model": "0c867fafe5ef687262b4a413a94b768af77dc0d9e87e864fa4c4d3a19b62a80a",
+        "model": "f4e71f439a5a27d60d3c48854d2d2f20773cf1a643462300f02a1783e2ba985b",
         "note": "Compared the arch and the downstairs window with both neighboring entrances. Built the arch over a climbable stair, the lower utility door and the two projecting three-sided bays. Brick and cornice details are simplified.",
         "registration": {
           "source": "8f050ddac90ed6b623212c0a0865df591f5a1db9c33102a72ba6b75b4ab267ae",
@@ -401129,7 +401129,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "0c867fafe5ef687262b4a413a94b768af77dc0d9e87e864fa4c4d3a19b62a80a",
+          "render": "f4e71f439a5a27d60d3c48854d2d2f20773cf1a643462300f02a1783e2ba985b",
           "use": "Residential DAGid_163600_20261208. The western house alongside the Brocklebank Garage has a recessed entrance at the uphill end.",
           "roof": "The 2023 USGS returns put the main roof around 85.1 m, higher than the paired house immediately downhill.",
           "windows": "Two three-sided projecting bays above a broad flat window with three lights. A small square opening sits below the main window.",
@@ -401152,7 +401152,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "sacramento-square-residence",
-        "model": "2227f68bcc1964f19936194cdf4c77aa1c4593d79ad4822587ec41bf0ba27e27",
+        "model": "f821cd69b4ecedccf066ae863db69ed09a5d08fa7f2913e94f35931b8e582a1e",
         "note": "Compared the lower window and steps with the arched entry next door and the striped garden wall on the other side. Built a recessed stair behind a pale square frame. The bay trim, doors and colors are approximate.",
         "registration": {
           "source": "44b7f6b1a7fec9e1cd48196df475f125eaa4dda7f3ea0e16edd4988595de12d9",
@@ -401164,7 +401164,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "2227f68bcc1964f19936194cdf4c77aa1c4593d79ad4822587ec41bf0ba27e27",
+          "render": "f821cd69b4ecedccf066ae863db69ed09a5d08fa7f2913e94f35931b8e582a1e",
           "use": "Residential DAGid_77259_20261208. This is the downhill house between the arched entrance and the striped corner apartments.",
           "roof": "The 2023 USGS returns show the roof plane around 83.2 m with higher points along the edge, below the adjacent house to the west.",
           "windows": "Two pale-trimmed faceted upper bays, with a single wider three-light window beside the steps.",
@@ -407271,7 +407271,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "powell-clay-shopfronts",
-        "model": "e4fca560b126756772ed1ffbe7822dece803595635207796447e0aac4d1a603d",
+        "model": "5a26d45b55a8ad6e4e8cbfaab311e14e506931cc8b396058b8ee9485362d013d",
         "note": "Compared three views of both street elevations. Door recess depths and lettering are approximate.",
         "registration": {
           "source": "1ce7cd7a5012bf51550b605fe782e3976dfab9d6241093d053a8589975910302",
@@ -407283,7 +407283,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "e4fca560b126756772ed1ffbe7822dece803595635207796447e0aac4d1a603d",
+          "render": "5a26d45b55a8ad6e4e8cbfaab311e14e506931cc8b396058b8ee9485362d013d",
           "use": "Mixed retail DAGid_77292_20261208. Three glazed shopfronts along Powell under two upper floors.",
           "roof": "The 2023 laser returns put the roof at 70.11 m behind an L-shaped 71.31 m cornice that projects over the sidewalk.",
           "doors": "Three splayed shop entries step uphill to a separate gated doorway. The four thresholds were reached at x = 10.19, 10.30, 10.53 and 9.83 m.",
@@ -407307,7 +407307,7 @@
       "angle": 4,
       "recheck": {
         "revision": "powell-ywca",
-        "model": "779aced745376ed23f4a9dd2dcc3d2270ce4de3c1fd810f6bb7965fd014055cf",
+        "model": "3d42e6c2a0c90ed5cfbbecebec0a7726213f70b5a0fa168bedb6ddeffddadca9",
         "note": "Compared the restored YWCA frontage on Powell and the arched entrance on Clay. The neighboring wall no longer repeats the canopy. A tree partly masks the Clay plaque. Its text and the setback depths are approximate.",
         "registration": {
           "source": "9f764863b3300fcd5602f352038193844c4c22e721eb0df0b1b5ce04bfa6bf2e",
@@ -407319,7 +407319,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "779aced745376ed23f4a9dd2dcc3d2270ce4de3c1fd810f6bb7965fd014055cf",
+          "render": "3d42e6c2a0c90ed5cfbbecebec0a7726213f70b5a0fa168bedb6ddeffddadca9",
           "use": "Residential DAGid_77298_20261208. The YWCA lettering, masonry lobby and two separate street entrances replace a generic apartment frontage.",
           "roof": "The west eave is about 86.8 m with a tiled ridge near 88.7 m, higher center at 92.6 m and lower Clay ridge around 86 m in the 2023 returns.",
           "doors": "The rounded canopy covers the uphill entrance. A separate lower service opening faces Powell and an arched lobby faces Clay.",
@@ -407356,7 +407356,7 @@
       "angle": 4,
       "recheck": {
         "revision": "powell-cream",
-        "model": "c04f32554d94641211a9f8f97f246a92aaf7dbb5a9dce0c9b3c62b168e51a85f",
+        "model": "765ad4be6c86208f03310ba805ce1db0333157d9762b348fa6ce60c9e015895f",
         "note": "Matched the three escape decks, basement grilles, recessed stair and two separate doors. The adjoining projection no longer repeats the stair. Tread count and landing depth are estimates.",
         "registration": {
           "source": "8568c002b195d73834a5cb5d3692a4d08ad04e704cb1fdac60148922bf7e495b",
@@ -407368,7 +407368,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "c04f32554d94641211a9f8f97f246a92aaf7dbb5a9dce0c9b3c62b168e51a85f",
+          "render": "765ad4be6c86208f03310ba805ce1db0333157d9762b348fa6ce60c9e015895f",
           "use": "Residential DAGid_77291_20261208. The pale apartment building steps up between the YWCA and the narrow yellow house.",
           "roof": "Laser returns distinguish a main roof near 77.55 m from a 77.78 m front lip and rooftop enclosure at about 80.54 m.",
           "doors": "The reddish stair climbs inside a glazed cream arch surround on the uphill right. A separate flush service door sits at the low end.",
@@ -407419,7 +407419,7 @@
       "angle": 4,
       "recheck": {
         "revision": "powell-arch",
-        "model": "6cbffc4e75de22ec4d59a911e069d7df8ed786eb5aa37f4638878d32c04477f4",
+        "model": "bce43a865f9e19d1c26bfbe765e58a1ad43154767a2fc3d6a7e7bfc31a7f63bc",
         "note": "Rechecked the round iron gate and pale frontage from two adjacent Powell camera positions. The grille pattern and recess depth are approximate.",
         "registration": {
           "source": "e8451542cf665e6e3c40a3cec158f9613eba8d91b1757037e69d534b9b1777c5",
@@ -407431,7 +407431,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "6cbffc4e75de22ec4d59a911e069d7df8ed786eb5aa37f4638878d32c04477f4",
+          "render": "bce43a865f9e19d1c26bfbe765e58a1ad43154767a2fc3d6a7e7bfc31a7f63bc",
           "use": "Residential DAGid_77289_20261208. A narrow apartment entrance adjoins the yellow house below the taller stack of escape platforms.",
           "roof": "The laser profile separates the roof near 81.40 m and 82.56 m lip from an elevated section and stair tower up to about 86 m.",
           "doors": "A closed iron gate fills the rounded recess on the left of the two lower windows. No retail or garage at the entry.",
@@ -407455,7 +407455,7 @@
       "angle": 4,
       "recheck": {
         "revision": "powell-900",
-        "model": "c36f4e02b815a5734d3e85ec3bf1c69ac25422989764ec1757f0642cfd1a5655",
+        "model": "9dbe82efe6963423bc988c8d169ae700ff1d68fda2197bc375807f6e5c5ba567",
         "note": "The view around Sacramento now agrees with the Powell frame on the entrance, eaves, base and escape. Ornament, depth and rooftop equipment are simplified.",
         "registration": {
           "source": "8ac1e51cfd7b138c7e5b2136ff4ba74ed9cb6f5f55b97fd7a197aa80d81e35b9",
@@ -407467,7 +407467,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "c36f4e02b815a5734d3e85ec3bf1c69ac25422989764ec1757f0642cfd1a5655",
+          "render": "9dbe82efe6963423bc988c8d169ae700ff1d68fda2197bc375807f6e5c5ba567",
           "use": "Residential DAGid_77288_20261208. Number 900 has a single central apartment canopy and a downhill basement.",
           "roof": "The main roof at 77.10 m has projecting red tiled eaves near 77.62 m and a high room near 79.45 m in the laser returns.",
           "doors": "Steps lead to the recessed entrance below the dark 900 canopy. The downhill face has grilles and a distinct basement level.",
@@ -407517,7 +407517,7 @@
       "angle": 4,
       "recheck": {
         "revision": "miller-place",
-        "model": "6ba722bcc9976ca00e544b83f27ef08c4cae730b8a97c181ce216ed461fb00b7",
+        "model": "5310f9fc4ba512a288c3b45cb76c948712670400c54fba1be4af7da56ec798e4",
         "note": "Compared the Sacramento garage and both Miller Place openings. The grille pattern, planters, upper window divisions and rooftop enclosure are approximations. The lobby is recessed under its own dark canopy.",
         "registration": {
           "source": "ad64c9a135e88f34ebc875b680cb1afedd7c451629e5ea9a2a322e32bfa8bc77",
@@ -407529,7 +407529,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "6ba722bcc9976ca00e544b83f27ef08c4cae730b8a97c181ce216ed461fb00b7",
+          "render": "5310f9fc4ba512a288c3b45cb76c948712670400c54fba1be4af7da56ec798e4",
           "use": "Residential DAGid_77297_20261208. 10 Miller Place has residential windows over a screened parking base with separate vehicle and lobby access.",
           "roof": "The laser survey shows the main tower near 130.12 m, raised equipment around 134 m, projecting front bays and a lower rear deck near 69.81 m.",
           "doors": "A broad garage faces Sacramento with two sidelights. The second garage and canopied recessed pedestrian entrance turn onto Miller Place.",
@@ -407553,7 +407553,7 @@
       "angle": 4,
       "recheck": {
         "revision": "joice-bays",
-        "model": "ecef77d3713adb2561e96ed17f6914498a2eef8a2b6e3be00fa660ff57e3f9b9",
+        "model": "a81fa5e1e0347c4a097ba4f2cc84bdd33caca49e18aeed8156d2fb8571cc29f4",
         "note": "Compared the light masonry, fire escapes, entry stair, basement screens and projecting bays from Sacramento and Joice. Removed the leaf cluster intersecting a window. Side window spacing and roof equipment are approximate.",
         "registration": {
           "source": "1a86f95292bd24de1632597fb7322c876de9d822ac56b5e9b199945383d05ec2",
@@ -407565,7 +407565,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "ecef77d3713adb2561e96ed17f6914498a2eef8a2b6e3be00fa660ff57e3f9b9",
+          "render": "a81fa5e1e0347c4a097ba4f2cc84bdd33caca49e18aeed8156d2fb8571cc29f4",
           "use": "Residential DAGid_77287_20261208. The corner apartment building has a recessed residential door with no street shops.",
           "roof": "Main laser roof near 73.95 m behind a parapet at 74.95 m and a smaller raised roof room. The two bays are separate above the ground floor.",
           "doors": "The narrow inset stair and landing sit under the main escape between the glazed openings. The basement openings step down toward Joice.",

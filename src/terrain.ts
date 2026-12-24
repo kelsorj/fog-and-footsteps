@@ -35,7 +35,7 @@ export async function tile(id: string, finish: Finish, walker: Walker, scene: T.
       v = g.getAttribute('position')
     const uv = [],
       occlusion = []
-    const scale = obj.name === 'asphalt' ? 5 : obj.name === 'lawn' ? 4 : 5.2
+    const scale = obj.name === 'apron' ? 1.65 : obj.name === 'asphalt' ? 5 : obj.name === 'lawn' ? 4 : 5.2
     for (let i = 0; i < v.count; i++) {
       uv.push(v.getX(i) / scale, -v.getZ(i) / scale)
       occlusion.push((v.getX(i) - west) / width, 1 - (v.getZ(i) - north) / depth)

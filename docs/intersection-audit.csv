@@ -3997,7 +3997,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 25003000,PINE ST / POWELL ST,0.34,107.18,within-tolerance,100.2,100.6,100.0,100.0,yes,4,0
 25004000,MASON ST / PINE ST,-146.47,107.22,within-tolerance,101.5,102.0,100.0,100.0,yes,4,0
 25009000,CLAY ST / JOICE ST,72.59,-203.46,discrepancy,109.3,102.8,66.7,70.6,yes,1,0
-25010000,MILLER PL / SACRAMENTO ST,31.03,-104.37,discrepancy,80.2,102.9,95.3,75.2,unknown,0,0
+25010000,MILLER PL / SACRAMENTO ST,31.03,-104.37,discrepancy,80.2,106.5,98.1,74.3,unknown,0,0
 25012000,MASON ST / SACRAMENTO ST,-147.05,-104.21,within-tolerance,110.2,111.4,97.0,97.1,yes,4,0
 25013000,POWELL ST / SACRAMENTO ST,-0.33,-104.34,discrepancy,105.7,113.2,73.4,68.9,yes,4,0
 25014000,CLAY ST / POWELL ST,-0.6,-203.38,within-tolerance,103.6,107.1,100.0,100.0,yes,4,0
@@ -7919,7 +7919,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 50239000,PARKHURST ALY,30.41,-252.79,insufficient-survey,0.0,54.7,,,unknown,0,0
 50240000,TRUETT ST,-199.85,-250.54,partial,21.0,55.1,0.0,0.0,unknown,0,0
 50241000,SHEPHARD PL,-103.49,-250.06,discrepancy,41.5,55.1,0.0,0.0,unknown,0,0
-50242000,MILLER PL,30.86,-153.89,insufficient-survey,0.0,55.0,,,unknown,0,0
+50242000,MILLER PL,30.86,-153.89,insufficient-survey,0.0,50.5,,,unknown,0,0
 50243000,FREEMAN CT,-35.7,-173.2,insufficient-game,41.9,0.0,,,unknown,0,0
 50244000,WETMORE ST,-74.01,-153.81,discrepancy,41.5,48.9,100.0,88.3,unknown,0,0
 50245000,DAWSON PL,-109.02,-174.34,discrepancy,41.9,55.4,0.0,0.0,unknown,0,0

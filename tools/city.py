@@ -24,6 +24,22 @@ AREA = box(X, Z, X + WIDTH, Z + DEPTH)
 CONTEXT = box(-720, -490, 1650, 510)
 SIDEWALK = 0.15
 
+# Survey line 101 stops on both sides of the mouth of Miller Place.
+# Its closing chord is a grid seam, not a curb. Keep the surveyed ends
+# and follow the 2023 ground returns to the grade break at the blind end.
+MILLER = LineString(
+    [
+        (27.117, -111.993),
+        (27.9, -114.55),
+        (27.8, -142),
+        (27.75, -154),
+        (33.5, -154),
+        (33.4, -142),
+        (33.4, -114.6),
+        (34.887, -111.994),
+    ]
+)
+
 
 def write(file, data):
     (OUT / file).write_text(json.dumps(data, separators=(",", ":"), allow_nan=False))
@@ -118,6 +134,29 @@ def street_ground(x, z):
     return y
 
 
+def miller_place(pts, faces, blocks):
+    # Adding the curb points to the district Delaunay pass flips unrelated
+    # grid diagonals. Reuse the existing boundary of this small patch.
+    x, z = pts.T
+    inside = (x >= 26) & (x <= 36) & (z >= -156) & (z <= -111.9)
+    indices = np.flatnonzero(inside)
+    if not all(np.any((pts[indices] == end).all(axis=1)) for end in (MILLER.coords[0], MILLER.coords[-1])):
+        return pts, faces, blocks
+    selected = inside[faces].all(axis=1)
+    patch = sh.coverage_union_all(sh.polygons(pts[faces[selected]]))
+    extra = np.round(sh.get_coordinates(sh.segmentize(MILLER, 1.25))[1:-1], 3)
+    # Retire interior grid points next to the curb. Otherwise a point
+    # just inside the road can pull a short curb segment into the lane.
+    interior = sh.contains_xy(patch, *pts[indices].T)
+    near = sh.dwithin(sh.points(pts[indices]), MILLER, 0.3)
+    indices = indices[~(interior & near)]
+    indices = np.r_[indices, len(pts) + np.arange(len(extra))]
+    pts = np.vstack((pts, extra))
+    local = indices[Delaunay(pts[indices]).simplices[:, ::-1]]
+    keep = sh.contains_xy(patch, *pts[local].mean(axis=1).T)
+    return pts, np.vstack((faces[~selected], local[keep])), blocks.difference(Polygon(MILLER))
+
+
 def bake_surfaces(blocks, lawn, tiles):
     x, z = np.meshgrid(np.arange(X, X + WIDTH + 1, 2.0), np.arange(Z, Z + DEPTH + 1, 2.0))
     grid = np.column_stack([x.ravel(), z.ravel()])
@@ -125,8 +164,13 @@ def bake_surfaces(blocks, lawn, tiles):
     borders = np.concatenate([sh.get_coordinates(sh.segmentize(line, 1.25)) for line in lines])
     pts = np.unique(np.round(np.concatenate([grid, borders]), 3), axis=0)
     faces = Delaunay(pts).simplices[:, ::-1].copy()
+    pts, faces, blocks = miller_place(pts, faces, blocks)
     centers = pts[faces].mean(axis=1)
     land = sh.contains_xy(blocks, *centers.T)
+    # Miller has a pale concrete roadway at street level, below the walks.
+    paved = ~land & sh.contains_xy(Polygon(MILLER), *centers.T)
+    # The brick-red apron continues under the canopy and into the lobby.
+    apron = land & sh.contains_xy(box(33.39, -130, 36.2, -112.65), *centers.T)
     green = sh.contains_xy(lawn, *centers.T)
     ir = np.floor((centers[:, 0] - X) / SIZE).astype(int)
     jr = np.floor((centers[:, 1] - Z) / SIZE).astype(int)
@@ -148,8 +192,10 @@ def bake_surfaces(blocks, lawn, tiles):
         delta = mid - center
         border = np.tile(((delta >= 0) & (delta < SIZE)).all(axis=1), 2)
         scene = trimesh.Scene()
-        mesh(scene, "asphalt", v, faces[in_tile & ~land])
-        mesh(scene, "concrete", up, faces[in_tile & land & ~green])
+        mesh(scene, "asphalt", v, faces[in_tile & ~land & ~paved])
+        mesh(scene, "paved", v, faces[in_tile & paved])
+        mesh(scene, "apron", up, faces[in_tile & apron])
+        mesh(scene, "concrete", up, faces[in_tile & land & ~green & ~apron])
         mesh(scene, "lawn", up, faces[in_tile & green])
         mesh(scene, "curb", np.concatenate([v, up]), walls[border])
         scene.export(str(OUT / (t["id"] + ".glb")))
@@ -157,6 +203,7 @@ def bake_surfaces(blocks, lawn, tiles):
     street_ground(x, z).astype("<f4").tofile(OUT / "heights.bin")
     x, z = np.meshgrid(np.arange(-720, 1650, 16), np.arange(-496, 512, 16))
     ground(x, z).astype("<f4").tofile(OUT / "horizon.bin")
+    return blocks
 
 
 def buildings():
@@ -238,7 +285,7 @@ def run():
         return parts[f"block-{i}-{j}"]
 
     blocks, lawn = lots()
-    bake_surfaces(blocks, lawn, tiles)
+    blocks = bake_surfaces(blocks, lawn, tiles)
     outer = []
     for b, p, detail in buildings():
         if detail:

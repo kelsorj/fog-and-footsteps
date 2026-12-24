@@ -503,6 +503,12 @@ export async function materials(scene: T.Scene) {
     new HDRLoader().loadAsync(base + 'kloofendal_38d_partly_cloudy_puresky_1k.hdr'),
     loadPhotos(loader),
   ])
+  // Reuse both pavement textures. The district sidewalk contact map
+  // darkens the recessed lobby and would turn the narrow lane black.
+  const apron = concrete.clone()
+  apron.color.setHex(0xbc6653)
+  const paved = concrete.clone()
+  paved.color.setHex(0xf1f1ef)
   pavement(asphalt, photos[photoKey('club')].map!)
   scene.environment = scene.background = sky
   sky.mapping = T.EquirectangularReflectionMapping
@@ -552,6 +558,8 @@ export async function materials(scene: T.Scene) {
     }),
     ...photos,
     asphalt,
+    paved,
+    apron,
     concrete,
     lawn,
     brick,
