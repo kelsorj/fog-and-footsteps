@@ -134,6 +134,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Jackson east of Stockton | 1,409 | 7 | Compared ten buildings and tested 38 approaches plus both directions on five streets and alleys. Seven passed. |
 | Pacific west of Jones | 1,417 | 8 | Compared thirteen buildings on Pacific and walked and ran the row both ways. Eight passed. |
 | Pacific at Jones | 1,417 | 0 | Checked both walls from eight angles and reached ten openings. All 216 Pacific targets and 32 walking and running targets around the corner passed. No new building sign-off. |
+| East Peralta between Samoset and Esmeralda | 1,419 | 2 | Compared twelve buildings on east Peralta, checked 24 stops and returns and walked over 90 m each way. Two passed. |
+
+## East Peralta between Samoset and Esmeralda
+
+On [east Peralta from Samoset to Esmeralda](http://127.0.0.1:5175/blocks.html#060750251002005), matched twelve houses against September 2016 views. Two passed all five checks. Tested 24 approaches and returns, walked the 90 m sidewalk around the palms in both directions and reproduced all fourteen views on the other side unchanged.
+
+Mint balcony ([before](../public/audit/changes/peraltamint-before.png), [after](../public/audit/changes/peraltamint-after.png)) · Gray corner house ([before](../public/audit/changes/peraltatile-before.png), [after](../public/audit/changes/peraltatile-after.png))
 
 ## Pacific at Jones
 

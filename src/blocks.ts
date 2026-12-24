@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002005',
+    image: 'peraltamint',
+    title: 'Mint balcony',
+    note: 'The little balcony sits above the glazed garage. Low planters border a yellow entrance.',
+    id: '0132746',
+    shot: '501336944386479',
+  },
+  {
+    code: '060750251002005',
+    image: 'peraltatile',
+    title: 'Gray corner house',
+    note: 'Three brackets sit above a green garage. The tiled eave wraps over the white projection.',
+    id: '0151090',
+    shot: '1973704352769979',
+  },
+  {
     code: '060750108003003',
     image: 'jonesgarages',
     title: 'Four Pacific garages',

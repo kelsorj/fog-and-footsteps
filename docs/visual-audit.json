@@ -417949,6 +417949,360 @@
         "note": "The third grille and paired lower windows sit below the stepped roof. Measured roof levels span about 95.4 to 97.9 m. All ten approaches stopped 0.33 m from their faces. The adjacent stair on the far side is outside this building."
       },
       "view": "Street view from Jones at the last grille"
+    },
+    {
+      "id": "0125732",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "3fa8afa83f5ceeecefe0658debe7294589d29f3441eb2251ff6af787ffc60565",
+      "date": "2016-09-30",
+      "photo": "aea761dafc114684c235502437608a28de15e19d0ba77cfa7675c9cdaef7ab95",
+      "model": "da7cedca2225872d0f313624e94f1affb55a83d0d960ae69aac458af5cacfcdb",
+      "yaw": 0.21495887908625155,
+      "note": "Five dark square windows and a central green door occupied the corner where the photograph shows two sash windows over a garage and a screened entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-cream-sashes",
+        "model": "ae88112f7e36516838954940fdbb29d6c7f738ad4a2c07eada4c298ceb8c012e",
+        "note": "Set the cream wall back with a sloped dark eave, two white sashes, a white garage with a horizontal glazed band and a screened entry on the right. The inner door behind the white grille remains unclear. Mapillary views 1622885834755703 and 1687746241426904 by bhousel show the front on 30 September 2016. Camera adjustment 6.42 m. The main roof follows the median of 158 USGS 2023 returns at 77.09 m. The front and rear samples each lie within 11 cm of the main roof. The sloped front reaches an estimated 77.77 m. Reached the gate at (-784.03, 5243.12), garage at (-783.76, 5239.07). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "3fa8afa83f5ceeecefe0658debe7294589d29f3441eb2251ff6af787ffc60565",
+          "x": -791.88,
+          "z": 5239.38,
+          "yaw": 0.21495887908625155,
+          "photoYaw": 0.21495887908625155,
+          "zoom": 1.02,
+          "recordedX": -793.02,
+          "recordedZ": 5233.06
+        }
+      }
+    },
+    {
+      "id": "0100818",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "081bd223270849f5fcf42e5a8bd1220f3b37c499745c099ef79212e92a0b90b5",
+      "date": "2016-09-30",
+      "photo": "57c48571ad8172426088adec1a960945719a68793621b871ec229fdf3f312b61",
+      "model": "90616e45e9b1f4d3d398cb94fa10bdc39ca2df2f9205ba0a3012a2edbd6c8e1a",
+      "yaw": 0.2862716743807783,
+      "note": "The old pink front had three upper windows and two lower windows instead of a pair of sliders and a white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-clipped-porch",
+        "model": "88a96e2d445f8e1ece64cfd1c0318e5d0b5b58a7874c418691d96155b3785ad2",
+        "note": "Restored pale green stucco, two paired windows, a clipped porch with silver gate and a right garage with four top lights. A van and the grille hide the door leaf. Mapillary views 1687746241426904 and 1152812138524358 by bhousel show the front on 30 September 2016. Camera adjustment 6.87 m. The main roof follows the median of 181 USGS 2023 returns at 77.33 m. The front and rear samples each lie within 11 cm of the main roof. The front cap is modeled at 77.69 m. Reached the gate at (-784.33, 5246.32), garage at (-784.63, 5250.47). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "081bd223270849f5fcf42e5a8bd1220f3b37c499745c099ef79212e92a0b90b5",
+          "x": -792.6,
+          "z": 5246.42,
+          "yaw": 0.2862716743807783,
+          "photoYaw": 0.2862716743807783,
+          "zoom": 1.02,
+          "recordedX": -793.36,
+          "recordedZ": 5239.59
+        }
+      }
+    },
+    {
+      "id": "0139712",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "0f7cd2643b99ff0e1c1704b157ce4b16f0e178ccc36bacac371744721fbf4827",
+      "date": "2016-09-30",
+      "photo": "83b25ec9b52c7b7c173ce88188a0a8b6752bac060c7d86fa269e5d7eaa972a22",
+      "model": "2df1ba2a40a37295f64a00bd3e21d726f4cb0b73eef0aa3a35b9e0b0e7437d11",
+      "yaw": 0.31745521239174,
+      "note": "A yellow masonry facade with three repeated windows and a brown door replaced white stucco and the white garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-blue-sash-panels",
+        "model": "3bb52856d46a77327f645c5dd0b68ebf57d3b8e2829944afa2328566fc992cb2",
+        "note": "Rebuilt the divided sash windows, small gable, clipped entry, dark grille and white vertical garage panels. The palm and parked car hide part of the wall and the entry. The gable outline and blue window trim are approximate. Mapillary views 1152812138524358 and 770739246968855 by bhousel show the front on 30 September 2016. Camera adjustment 7.38 m. The main roof follows 125 USGS 2023 returns at 77.53 m with a gable reaching 78.06 m. A palm and the apron complicate the front slice. The median of the inner front sample is 77.69 m. Reached the gate at (-784.94, 5253.78), garage at (-785.18, 5257.82). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "0f7cd2643b99ff0e1c1704b157ce4b16f0e178ccc36bacac371744721fbf4827",
+          "x": -792.83,
+          "z": 5253.69,
+          "yaw": 0.31745521239174,
+          "photoYaw": 0.31745521239174,
+          "zoom": 1.05,
+          "recordedX": -793.37,
+          "recordedZ": 5246.33
+        }
+      }
+    },
+    {
+      "id": "0138408",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "e0d9654a8cc8320db03db31090daf97bec690165adda396d712775d48a3ab50d",
+      "date": "2016-09-30",
+      "photo": "3c5610e8daa3ec813f438c908cb527621eab2b69ab6fe4670abea3765ce72a24",
+      "model": "3b1c29c2f3a9d04e25c2aaa3600fb800f4da1b100b66dd54a174f5ed471ee5ad",
+      "yaw": 0.36524495438478155,
+      "note": "A pink wall with three black framed openings omitted the wooden trim and the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-exposed-timber",
+        "model": "d30f6089d5083c38b0f872f4cf33e87472b4ca61a2dc9509303ae8ab162f793a",
+        "note": "Added two gridded sash groups, an exposed timber band, a recessed entry with a narrow light and a tan garage. The old frames appear to show unfinished trim. A truck and a palm obscure the lower facade, leaving the finished treatment and door uncertain. Mapillary views 770739246968855 and 4019590724826824 by bhousel show the front on 30 September 2016. Camera adjustment 7.08 m. The main roof follows the median of 162 USGS 2023 returns at 77.49 m. The front and rear samples each lie within 11 cm of the main roof. The front cap is modeled at 77.62 m. Reached the entry at (-784.78, 5261.33), garage at (-785.77, 5265.51). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "e0d9654a8cc8320db03db31090daf97bec690165adda396d712775d48a3ab50d",
+          "x": -793.51,
+          "z": 5260.87,
+          "yaw": 0.36524495438478155,
+          "photoYaw": 0.36524495438478155,
+          "zoom": 1.08,
+          "recordedX": -793.37,
+          "recordedZ": 5253.79
+        }
+      }
+    },
+    {
+      "id": "0125675",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "b96f5e9fa5eb0624155c5b73e28b8ba8bb50a63bd882f6253a7e4cd4204069ef",
+      "date": "2016-09-30",
+      "photo": "8704ddb30830f9534c9053076b9e8432ce9030260478f4124d77a55aef4995d4",
+      "model": "74dcf55205cfd843f89c0781569e5f0d2fc90e9938d570de59263db95a1152ab",
+      "yaw": 0.3055718180541189,
+      "note": "Three black windows and a bronze-trimmed door replaced the peach facade with paired windows and a coral garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-coral-garage",
+        "model": "f91d8583e0d290544d8e2588fed9a1592997a6b0ca8042e3d04be845600c8cfe",
+        "note": "Matched the pale courses and two dark sliders over a recessed left entry and coral vertical garage. The curb tree stands on the garage centerline so the walk reaches the left part of the same opening. The van and pruned trees obscure the door leaf. Mapillary views 4019590724826824 and 785458055490477 by bhousel show the front on 30 September 2016. Camera adjustment 7.49 m. The main roof follows the median of 145 USGS 2023 returns at 77.43 m. The front and rear samples each lie within 11 cm of the main roof. The front cap is modeled at 77.81 m. Reached the entry at (-785.30, 5269.27), garage at (-786.33, 5272.45). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "b96f5e9fa5eb0624155c5b73e28b8ba8bb50a63bd882f6253a7e4cd4204069ef",
+          "x": -794.63,
+          "z": 5268.87,
+          "yaw": 0.3055718180541189,
+          "photoYaw": 0.3055718180541189,
+          "zoom": 1.05,
+          "recordedX": -793.84,
+          "recordedZ": 5261.42
+        }
+      }
+    },
+    {
+      "id": "0133016",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "670b95149eb779e664279a0af0e21787f7d829de6cb95a854f5e39f332a33f8a",
+      "date": "2016-09-30",
+      "photo": "67487e66f6864f10767148d33bbaa21c8ee153c868430187e29ca955aca9c7a9",
+      "model": "d0fbcc1a2d4a71b487d2bd1a2195afc7ca507aa9f3b22f089682c853e817028e",
+      "yaw": 0.3854069102415827,
+      "note": "A repeated three-window masonry front with a brown flush door replaced a blue gable over a teal gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-blue-teal-gate",
+        "model": "eabad0596443a815f6801c8108e62a5d1c927ef53e66c9cafbde5d6d602e01d7",
+        "note": "Built the small blue gable over the left grille and a light panel garage on the right. The second frame resolves the upper right slider and the red flowering bush. The grille and tree conceal details of the entry. Mapillary views 785458055490477 and 218986616306065 by bhousel show the front on 30 September 2016. Camera adjustment 6.70 m. The main roof follows the median of 174 USGS 2023 returns at 77.26 m. The front and rear samples each lie within 11 cm of the main roof. The sloped front reaches an estimated 77.87 m. Reached the gate at (-786.67, 5276.30), garage at (-787.04, 5280.56). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "670b95149eb779e664279a0af0e21787f7d829de6cb95a854f5e39f332a33f8a",
+          "x": -794.84,
+          "z": 5275.71,
+          "yaw": 0.3854069102415827,
+          "photoYaw": 0.3854069102415827,
+          "zoom": 1.06,
+          "recordedX": -794.3,
+          "recordedZ": 5269.03
+        }
+      }
+    },
+    {
+      "id": "0123684",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "ffb8d0427af4e8c1dcb3e333a32786563a46676c925f3c0bef5e8b5a5ac25171",
+      "date": "2016-09-30",
+      "photo": "6bae1cc974525c94123e470a6d84f4c3ef49b5b1ba47519cde5289d40c0431fc",
+      "model": "443a2a7f33f2b35816d1473ee781beed1d8fc7d7e06ad9d2bed4db72ec7faa0d",
+      "yaw": 0.3117534480753763,
+      "note": "The mottled facade with three upper windows and a flush door left no space for the dark gate and gray garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-yellow-gray-garage",
+        "model": "a4db57986ad683baba663ca313feb39861b2f9156455fdbec7a1ff56533c87d2",
+        "note": "Restored a higher left parapet, two slider groups, short projecting room, black grille and gray three-column garage. The inner door is screened by the grille and flowers. Mapillary views 218986616306065 and 501336944386479 by bhousel show the front on 30 September 2016. Camera adjustment 7.53 m. The main roof follows the median of 171 USGS 2023 returns at 77.03 m. The front and rear samples each lie within 11 cm of the main roof. The front cap is modeled at 77.44 m. Reached the gate at (-787.40, 5284.18), garage at (-787.73, 5288.52). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "ffb8d0427af4e8c1dcb3e333a32786563a46676c925f3c0bef5e8b5a5ac25171",
+          "x": -795.88,
+          "z": 5284.05,
+          "yaw": 0.3117534480753763,
+          "photoYaw": 0.3117534480753763,
+          "zoom": 1.05,
+          "recordedX": -794.77,
+          "recordedZ": 5276.6
+        }
+      }
+    },
+    {
+      "id": "0132746",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "389e82e25b4c7c427fa0bb4b377e4eff7b5ecdb4bc33ffc0a5a4439d501b4daf",
+      "date": "2016-09-30",
+      "photo": "cfaf4632bd2c36f680a75bc8467bedbe64dfe18f6676cdafe7db46c90a2b178f",
+      "model": "dfc99b79c3da930ae9ae80aa8c8bca9fd0697e3da29b14c18ee388a4b2082d76",
+      "yaw": 0.4243802919375037,
+      "note": "A mottled gray wall and beige flush door replaced mint stucco and the left entrance. Both small windows and the balcony were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-mint-balcony",
+        "model": "509fa8506375afc07dd3639e22836cf8e3e20c4811f66fe24c17087fa0cbd2f7",
+        "note": "Restored the mint projection, small upper and lower lights, two sliders, iron balcony, planter rail, yellow entry and cream-framed glazed garage. The second view shows both parapets. The railing and decorative details are simplified. Mapillary views 501336944386479 and 1684310165089189 by bhousel show the front on 30 September 2016. Camera adjustment 6.26 m.",
+        "registration": {
+          "source": "389e82e25b4c7c427fa0bb4b377e4eff7b5ecdb4bc33ffc0a5a4439d501b4daf",
+          "x": -795.67,
+          "z": 5291.09,
+          "yaw": 0.4243802919375037,
+          "photoYaw": 0.4243802919375037,
+          "zoom": 1.06,
+          "recordedX": -794.89,
+          "recordedZ": 5284.88
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "509fa8506375afc07dd3639e22836cf8e3e20c4811f66fe24c17087fa0cbd2f7",
+          "use": "Residential DAGid_26031_20261208. Two-level mint residence on the east side of Peralta with an integrated garage.",
+          "doors": "The recessed yellow door on the left has three small upper lights. The right garage has two columns of pale glazed panels in a cream frame.",
+          "windows": "Paired sliders flank a small high light and the right pair has a shallow wrought-iron balcony. A smaller lower light faces the front planter.",
+          "roof": "The main roof follows the median of 211 USGS 2023 returns at 76.67 m. The front and rear samples each lie within 11 cm of the main roof. The front cap is modeled at 77.11 m.",
+          "access": "Reached the entry at (-786.80, 5291.83), garage at (-787.58, 5296.02). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster."
+        }
+      }
+    },
+    {
+      "id": "0151371",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "afe11f917b516a2aa5a7be6b7e34fc5e4d078117146a5b563d1b9450708d59aa",
+      "date": "2016-09-30",
+      "photo": "8658e11edf5865a88f58008cb1b6683c95fa8d449f1a4922a4f812042170a7f0",
+      "model": "4feed5305c6e9dad2a0c992ce2e2983205fa5ba25f2f43585462abf9e2a042ca",
+      "yaw": 0.3371539646365207,
+      "note": "Three upper openings on a flat stone front replaced the two larger sash groups and a small high light under a sloping roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-gray-small-lights",
+        "model": "0681869ef01fa15004719e5c4663f7b88ce8ff10f482087389b424ef3c769eda",
+        "note": "Matched the projecting gray entry room, white right garage and small lights. The side view reveals the high window. A tree and shadow limit the evidence for the recessed door and sidelight. Mapillary views 1684310165089189 and 365408578235909 by bhousel show the front on 30 September 2016. Camera adjustment 8.25 m. The main roof follows the median of 149 USGS 2023 returns at 76.34 m. The front and rear samples each lie within 11 cm of the main roof. The sloped front reaches an estimated 76.84 m. Reached the entry at (-787.46, 5299.46), garage at (-788.30, 5303.49). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "afe11f917b516a2aa5a7be6b7e34fc5e4d078117146a5b563d1b9450708d59aa",
+          "x": -796.29,
+          "z": 5299.21,
+          "yaw": 0.3371539646365207,
+          "photoYaw": 0.3371539646365207,
+          "zoom": 1.08,
+          "recordedX": -796.11,
+          "recordedZ": 5307.46
+        }
+      }
+    },
+    {
+      "id": "0153185",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "b8140cd9b4a49dabf347f6c3804c5b90956527bcc986a3ab842cb382a8de0618",
+      "date": "2016-09-30",
+      "photo": "cd6d295b03f96bc10b2bf27dd6722b09fa0740c17a138aadf5abe94dfa822ba0",
+      "model": "42188e2f510046e76338ab4b7e96057c40b922d93ca787fb3ab343e82dc14c02",
+      "yaw": 0.3291914698500231,
+      "note": "The blue and tan stepped facade split the olive home into two different fronts, with a lower window on the left and a door on the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-olive-radial",
+        "model": "dcb7b0ff32f18b35015524c23d0921543d432160546226e52a3e8391e62bc443",
+        "note": "Used the chord across the stepped survey edge for the olive facade. Restored projecting room, horizontal trim, two small lights, radial metal gate, hedges and right garage. The grille conceals the door and rear roof detail is approximate. Mapillary views 365408578235909 and 223486892910548 by bhousel show the front on 30 September 2016. Camera adjustment 3.46 m. The main roof follows the median of 140 USGS 2023 returns at 76.00 m. The front and rear samples each lie within 11 cm of the main roof. The front cap is modeled at 76.31 m. Reached the gate at (-788.74, 5307.05), garage at (-788.93, 5310.94). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "b8140cd9b4a49dabf347f6c3804c5b90956527bcc986a3ab842cb382a8de0618",
+          "x": -797.08,
+          "z": 5305.82,
+          "yaw": 0.3291914698500231,
+          "photoYaw": 0.3291914698500231,
+          "zoom": 1.1,
+          "recordedX": -794.34,
+          "recordedZ": 5303.71
+        }
+      }
+    },
+    {
+      "id": "0140316",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "f91bf9a9b14496efebc592c34077a0e9f4868311a127cef36a974ed919ba5de1",
+      "date": "2016-09-30",
+      "photo": "a48178584f596c689dd5c2c502e3f223e4bce06264085ad8bdaeb01333b78a03",
+      "model": "10e7983dbbe01e0b9f4071aa4a71e81e422d97c3b3735a35047e82d2dfee065d",
+      "yaw": -0.13941518022393207,
+      "note": "The stone facade had three upper groups and a brown garage with a row of dark lights instead of a cream front with two window groups.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-cream-palms",
+        "model": "98081c68b09f94a32ec8a7a59aa289884675e976d55e57c03a753d00786ee702",
+        "note": "Rebuilt the cream parapet, dark left gate, small lower window and pale right garage. The palms obscure much of the entry and the upper left window. Existing tree positions remain in place. Mapillary views 4457819704232085 and 223486892910548 by bhousel show the front on 30 September 2016. Camera adjustment 2.28 m. The main roof follows the median of 177 USGS 2023 returns at 75.60 m. The front and rear samples each lie within 11 cm of the main roof. The front cap is modeled at 76.07 m. Reached the gate at (-789.61, 5314.28), garage at (-789.59, 5318.71). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster.",
+        "registration": {
+          "source": "f91bf9a9b14496efebc592c34077a0e9f4868311a127cef36a974ed919ba5de1",
+          "x": -798.15,
+          "z": 5317.63,
+          "yaw": -0.13941518022393207,
+          "photoYaw": -0.13941518022393207,
+          "zoom": 1.09,
+          "recordedX": -795.91,
+          "recordedZ": 5318.04
+        }
+      }
+    },
+    {
+      "id": "0151090",
+      "segment": "10348000",
+      "angle": 4,
+      "baseline": "f28b384809e8d154e38596c378e11e9ad51d4402",
+      "source": "ab99d179ba1a8fa65f54bf96a9e1e0ddc397ef1f492d91b2b52e3826708e49ad",
+      "date": "2016-09-30",
+      "photo": "183f944bc36744b4a58b09890fbfd392afe4c5e5f2fbae03afe703ce0b161a59",
+      "model": "6058e34a767b0fb8d09734412db370fc9c2cd0e98fe348b83b5f424df8518aad",
+      "yaw": -0.05132746614734085,
+      "note": "Three upper windows and a centered brown door replaced a gray corner home with a dark green garage on the left and a projecting white room on the right.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "peralta-gray-corner",
+        "model": "547ec52778e74325b6fd05832fde818c66df131458c8fcd26655755867649361",
+        "note": "Added the tiled eave, right projection, small glazed openings, gridded sashes, meter, three garage corbels and dark recessed right entry. A second angle resolves the plain door. A third view by bhousel, 470377824285771, shows the small side window. The exact roof slope remains approximate. Mapillary views 1973704352769979 and 216703146569344 by bhousel show the front on 30 September 2016. Camera adjustment 8.59 m.",
+        "registration": {
+          "source": "ab99d179ba1a8fa65f54bf96a9e1e0ddc397ef1f492d91b2b52e3826708e49ad",
+          "x": -798.5,
+          "z": 5324.69,
+          "yaw": -0.05132746614734085,
+          "photoYaw": -0.05132746614734085,
+          "zoom": 1.05,
+          "recordedX": -794.52,
+          "recordedZ": 5317.08
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "547ec52778e74325b6fd05832fde818c66df131458c8fcd26655755867649361",
+          "use": "Residential DAGid_26028_20261208. Gray corner residence on the east side of Peralta with an integral left garage.",
+          "doors": "A dark green paneled garage sits below three short brackets. The plain dark door in the right recess has a mail slot visible in the second angle.",
+          "windows": "Two gridded sash groups flank a small square high light. The projecting right room shelters a short lower window beside the meter, and the side wall has one small upper light.",
+          "roof": "The main roof follows the median of 175 USGS 2023 returns at 75.26 m. The front and rear samples each lie within 11 cm of the main roof. The sloped front reaches an estimated 75.90 m.",
+          "access": "Reached the entry at (-789.71, 5326.97), garage at (-789.89, 5322.53). Walked back to the start of each approach. Walked over 90 m both ways along the east Peralta sidewalk, bending behind the palm cluster."
+        }
+      }
     }
   ]
 }
