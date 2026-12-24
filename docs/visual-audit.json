@@ -407746,7 +407746,7 @@
       "angle": 4,
       "recheck": {
         "revision": "california-brick-wall",
-        "model": "53bdd9f4212972264fccbcc538f1054f3101dffbf90f89a4930677468e7d4a00",
+        "model": "2682070877e3ad8b20cf376da04185c01f162172c5be1c1852818fc94134a944",
         "note": "The solid brick face on California now reaches the sidewalk, with a lane at the uphill end. The modeled brickwork is darker. Trees obscure the shallow upper recesses, so their spacing remains uncertain.",
         "registration": {
           "source": "e3ed4507a842082d31fc7c86439456595ba73166a152b6c5e9625f7a2282c17c",
@@ -407773,7 +407773,7 @@
       "angle": 4,
       "recheck": {
         "revision": "california-shop-awning",
-        "model": "5e272d250709426ed9f6899cc50248c9f4c3ad514849a6edc9088725ea63c225",
+        "model": "9cf6f0b9c01d90c52b63d963e148e2b0cc3379ee5c4bc4b56199b7578ff55924",
         "note": "At 1.3× the dark curved awning sits below the transom panes and above a recessed pair of red doors. The lettering is missing. The storefront and streetlamp appear farther right in the game.",
         "registration": {
           "source": "a49a391d597d06e29d23ee096057eed1cea96ece626c9961d541a0fb92280382",
@@ -407884,7 +407884,7 @@
       "angle": 4,
       "recheck": {
         "revision": "joice-service-doors",
-        "model": "a51ccfc1a87ee0950572fbff6a2e0d731bcd9ac43c91e99720733406dce290f7",
+        "model": "b0feadf660aada7a926de98a5a4fc9fa72df3fceef291d17f6631e504018c971",
         "note": "The Joice frontage now has a pale pink base, two red service doors, two posts and a recessed dark garage. The roof steps down between the upper wings. The exact door offsets and garage setback need a closer view. The Sacramento stair remains unresolved. LiDAR locates the curb about 70 cm farther into the lane. Both posts now sit on the walk and the curb lowers at the shutter.",
         "registration": {
           "source": "2a0b3be1dcb9df6b280c8864ca600ead3a6fff3faeb585fa91726738e4239644",
@@ -408459,7 +408459,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "pratt-california-entrance",
-        "model": "10c2021843b7ea5700db2c701e0d1a84bd13b2383641246ec5a758c2ef98da4e",
+        "model": "b0c1eea1228b2c3a9259cdc7e7adc7472ae16b8e368ea31463841f8ed02ac8c6",
         "note": "Four bays now project above an arched door and a downhill garage. The 2023 returns place the roof near 71.12 m. The entry appears slightly uphill in the game. Parked cars hide the threshold and the trees do not align exactly.",
         "registration": {
           "source": "f78754a69e393a50a3fe8d48707f8adc39f8aafc565d8f93daba6485b6856500",
@@ -408794,6 +408794,159 @@
           "access": "Walked both directions on the 36 m stretch above Mayflower and reversed past the planter after climbing the steps beneath the canopy. Reached the door landing at (-891.63, 5424.99) and the garage at (-891.68, 5427.46). Reversed at least 7.276 m from each stop."
         }
       }
+    },
+    {
+      "id": "0003140",
+      "segment": "10740000",
+      "baseline": "6baf5e951139756b7e2733b2165e19c7cb4268ca",
+      "source": "954be0408a76e2e5a7b24023542e7fdfd19ad448aa756d33a1d2464613e3c507",
+      "date": "2025-08-06",
+      "photo": "97d1dd74a9d54b6abac5d1e061577f4e3932acbed0736e75f7849121fb7f76ed",
+      "model": "f69b0467e6c3724d7099615178f3e997d8123d347e14500c61f93f4a41edf367",
+      "yaw": -1.610540159252811,
+      "note": "The game ends the lane with a full-height dark tower and wide windows. The photograph shows a lower pale wall with five small windows and a setback above.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pratt-end-wall",
+        "model": "a5a1a901cb159a7391f3bb6083b5ed99cea488814ed70c2e3b74a15a77560796",
+        "note": "The new wall has one vertical row of five windows above a brown base. The laser returns place the lower roof near 72.8 m and the taller one at 83.2 m. The magnified view cuts off the roof. The streetlight is missing. Walked to the end and back.",
+        "registration": {
+          "source": "954be0408a76e2e5a7b24023542e7fdfd19ad448aa756d33a1d2464613e3c507",
+          "x": 96.64,
+          "z": -13.89,
+          "yaw": -1.610540159252811,
+          "lowRise": true,
+          "zoom": 2.1,
+          "recordedX": 96.64,
+          "recordedZ": -13.89
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0003140",
+      "segment": "10740000",
+      "baseline": "6baf5e951139756b7e2733b2165e19c7cb4268ca",
+      "source": "eb9337004e2f2d4fea50b780ed60541edca00a756d6678ec2764a9d9ce70cfb3",
+      "date": "2025-08-22",
+      "photo": "ebd86725e74eaf54e1e7f998366ce1b73d20252ad0c1f3aa8b8264d2a02c881c",
+      "model": "145ba4c1f9c3adfb14cbe34803f20f66d4edae55d018a56551ef62ef06e5b3df",
+      "yaw": 1.5282888660469578,
+      "note": "The old bays reached the pavement. The barred door, pipes and notice boards on the dark lower wall were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sacramento-service-gate",
+        "model": "d0d22a4cdce0736455b459e365669734d5d87eb27af5de3d1d9932724c0a7aa8",
+        "note": "The service level now runs under the bays. Walked the sidewalk in both directions and reached the barred door. The gate appears higher in the game. A car hides the near curb in the photograph."
+      },
+      "view": "Street view from Sacramento Street"
+    },
+    {
+      "id": "0003140",
+      "segment": "10740000",
+      "baseline": "6baf5e951139756b7e2733b2165e19c7cb4268ca",
+      "source": "699a44cedfcdad89b11818ee74036da31fb578bb7abc61b77e515c0925488add",
+      "date": "2025-08-22",
+      "photo": "5ae321781fc5fac357ab080eb2063b434671987a4264200964f3a9ca103cae44",
+      "model": "6a07cc55d195d09096332cb9338c9990ec9cd31538412520769b6edab22bf3b4",
+      "yaw": 0.9340208885238612,
+      "note": "The second Sacramento angle shows pale bay returns and corner glass above a continuous brown base. The game carried the same dark finish down from the upper floors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sacramento-bay-returns",
+        "model": "d48b077c24b322bef0a5fcdc8d9c13cbd8a9cd6587e0b093b21ca935054dd1ad",
+        "note": "The uphill bays start one floor higher. Added corner glazing and the blue panels beside the gate. The tree positions and lower window widths differ. The edge of the sidewalk changes abruptly uphill."
+      },
+      "view": "Street view from Sacramento Street looking downhill"
+    },
+    {
+      "id": "0008933",
+      "segment": "12225000",
+      "baseline": "6baf5e951139756b7e2733b2165e19c7cb4268ca",
+      "source": "d5255aa05bce7af49c036995534004bd13867f9353918ee4097f0fca1d53dc56",
+      "date": "2024-10-28",
+      "photo": "110f4a0e90a0712597c8bb03178401e5756a8a32287534289276a1b70141780e",
+      "model": "507e90afc53fd7bde4b69467186030de68a2ebe2ec76052c2d26a96873552941",
+      "yaw": 3.1199459475233438,
+      "note": "An arched entrance and three garage openings face the upper street above the tunnel. The game put a small door near the uphill corner and repeated windows over the garages.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-arch",
+        "model": "c42df8a35c6e7804a1d82fec5fc5b7a5ed8818e016cb7d09a3c9496520411fa3",
+        "note": "The arch faces Stockton with three doors stepping down the hill. Walked to the arch and each garage and back. The openings appear farther left than in the photograph. Parked cars hide the thresholds.",
+        "registration": {
+          "source": "d5255aa05bce7af49c036995534004bd13867f9353918ee4097f0fca1d53dc56",
+          "x": 153.79,
+          "z": -25.68,
+          "yaw": 3.1199459475233438,
+          "lowRise": true,
+          "recordedX": 153.79,
+          "recordedZ": -25.68
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0008933",
+      "segment": "12225000",
+      "baseline": "6baf5e951139756b7e2733b2165e19c7cb4268ca",
+      "source": "a9c970bbf7a9874dddfd4d8d86880293fbebc08140f74992ff04c6ce9c94e220",
+      "date": "2022-06-08",
+      "photo": "08926eb9d6021a8ed0ef674bae11573a0ce3739ffc17762fff58794c64a579a5",
+      "model": "af99d6275dd9dac22d5c50305a910be78d07203d13659a24a8e52bb921e2724a",
+      "yaw": -1.3447668408733617,
+      "note": "A door and flat gray wall faced California. The photograph shows two shallow bays flanking a fire escape above a pale base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "california-stockton-bays",
+        "model": "3dca30fdd8700d1e2e1a1df11c68b03320ad68043b40f40e1a4dfeb27d8dca67",
+        "note": "The corner has paired projections, an escape and two small lower windows. The bays and trees sit farther right than in the photograph and the top is cropped out."
+      },
+      "view": "Street view from California Street"
+    },
+    {
+      "id": "0008933",
+      "segment": "12225000",
+      "baseline": "6baf5e951139756b7e2733b2165e19c7cb4268ca",
+      "source": "31ef469d7504691d82d84e07d14fea84236116ea7a1046e29cc15dae481bcf67",
+      "date": "2024-10-28",
+      "photo": "68a37c4bb1ae1335cfecbb7e46eef33c9abd3a998e8261414f33ce0ebced230b",
+      "model": "1d82ba6448f20ca028555f4b0f9da1bbf76250f4efd3ec7b26e530a0694500ff",
+      "yaw": 2.6085999849134565,
+      "note": "From downhill, a glazed door stands beside two plain garage doors. All three were missing in the game.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-garages",
+        "model": "f64150d06653d9cd750f74b25f6667a79215047dc177618e0882d81aa7750b7c",
+        "note": "The glazed garage and two solid doors now step down the street. The upper wall has narrow windows between wider groups. The return has paired lights beside the rear escape. The entrance recess and lower details remain approximate. Cars block the lower edge."
+      },
+      "view": "Street view from upper Stockton looking uphill"
+    },
+    {
+      "id": "0075829",
+      "segment": "12225000",
+      "baseline": "6baf5e951139756b7e2733b2165e19c7cb4268ca",
+      "source": "4d658beb0abf8c6ca3ed89e9a5453be3cd80f4f5bb2d903b33d9a9d05b48306b",
+      "date": "2024-10-28",
+      "photo": "2b1b415f2f9be05c09291ef6560db9374a23ef8265d17cba9eb9ffdf4db2c095",
+      "model": "e2eaf9a1eb8c5306b40dfbf6bb84e51f7dd300b358f438d6c93088169aa9900b",
+      "yaw": 3.0418212947876895,
+      "note": "The game split the white building into three finishes. A stretched photograph and a tree covered the wide garage and its pedestrian door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-pink-garage",
+        "model": "2ad5bdc3c3a977d168803d2680b8e466c1fc0ed3a70405280165b1473e4f1f51",
+        "note": "The square bay now projects above a pink base with an opening and a separate narrow door. Rebuilt three iron landings. The 2023 laser returns put the roof near 63.2 m. Walked to both openings and back. A tree covers much of the garage in the game and cars hide the threshold in the photo.",
+        "registration": {
+          "source": "4d658beb0abf8c6ca3ed89e9a5453be3cd80f4f5bb2d903b33d9a9d05b48306b",
+          "x": 154.02,
+          "z": -47.43,
+          "yaw": 3.0418212947876895,
+          "recordedX": 154.02,
+          "recordedZ": -47.43
+        }
+      },
+      "angle": 4
     }
   ]
 }

@@ -1,3 +1,4 @@
+import { prattEnd } from './prattEnd'
 import { prattWest } from './prattWest'
 import { sacThird } from './sacThird'
 import { universityClub } from './universityClub'
@@ -107,7 +108,7 @@ export function architecture(
     if (physics && (
       powellSacramento(b, physics, item) ||
       powellPair(b, physics, item) || powellCream(b, physics, item) || joiceCorner(b, physics, item) ||
-      prattWest(b, physics, item) || sacThird(b, physics, item, facades) || sacRest(b, physics, item, facades) ||
+      prattEnd(b, physics, item) || prattWest(b, physics, item) || sacThird(b, physics, item, facades) || sacRest(b, physics, item, facades) ||
       universityClub(b, physics, item) || sacSouth(b, physics, item) ||
       millerPlace(b, physics, item) || powellYwca(b, physics, item) ||
       powellUpper(b, physics, item) || powellNorth(b, physics, item, facades) ||

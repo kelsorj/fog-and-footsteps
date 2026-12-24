@@ -1,3 +1,4 @@
+import { prattCorner } from './prattEnd'
 import { bernalNext4 } from './bernalNext4'
 import { prattEast } from './prattEast'
 import { alemanyOffice } from './alemanyOffice'
@@ -1200,6 +1201,7 @@ function architecture(
         ) ??
         cabrilloBuilding(batch, item, near) ??
         lincolnBuilding(batch, item, near, entry.owned) ??
+        prattCorner(batch, item, near) ??
         prattEast(batch, item, near) ??
         alemanyOffice(batch, item, near, entry.owned) ??
         openRoof(batch, item, near, entry.owned) ??

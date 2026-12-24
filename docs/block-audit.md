@@ -92,6 +92,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Powell canopy and Joice doors | 1,285 | 0 | Tested 34 additional stops on Powell and Joice, including the canopy stair and entrances on either side of the utility pole. All ten buildings have a comparison after corrections. |
 | California and Pratt Place | 1,285 | 0 | Compared five street views of two buildings and checked both curb ends. Walked the lane and both sides, reached the garage, both front entries and the west alley door. Passed 56 stops with steering. |
 | West Bradford north of Mayflower | 1,286 | 1 | Walked both ways on the 15 m and 36 m sidewalk sections, tested six entries and six garages, and reversed from all twelve stops. |
+| Pratt Place and upper Stockton | 1,286 | 0 | Checked the blind end, Sacramento gate and two buildings above the tunnel. Reached all 50 walking targets within 0.04 m with steering. |
+
+## Pratt Place and upper Stockton
+
+At the [blind end of Pratt Place](http://127.0.0.1:5175/blocks.html#060750113002005) the formerly dark tower now steps back behind a lower pale wall with a vertical row of five windows. The 2023 laser returns put the near roof at 72.81 m and the upper tower at 83.15 m. The Sacramento side has a service gate. Above the Stockton tunnel the arch and three garage doors step downhill, and the next building has a white bay above a pink garage. Seven angles exposed residual differences at all three properties.
+
+End of Pratt ([before](../public/audit/changes/prattdeadend-before.png), [after](../public/audit/changes/prattdeadend-after.png)) · Service gate ([before](../public/audit/changes/prattservice-before.png), [after](../public/audit/changes/prattservice-after.png)) · Stockton bays ([before](../public/audit/changes/prattescapes-before.png), [after](../public/audit/changes/prattescapes-after.png)) · Stockton arch ([before](../public/audit/changes/prattarches-before.png), [after](../public/audit/changes/prattarches-after.png)) · Pink garage ([before](../public/audit/changes/prattpink-before.png), [after](../public/audit/changes/prattpink-after.png))
 
 ## West Bradford north of Mayflower
 
