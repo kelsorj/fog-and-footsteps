@@ -9504,16 +9504,16 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 54090000,03RD ST / NELSON RISING LN,1325.36,2714.43,discrepancy,47.5,98.8,31.6,15.0,unknown,1,0
 54091000,03RD ST / THE FEENEY WAY,1308.23,2923.22,discrepancy,118.9,97.2,0.0,0.0,yes,0,0
 54092000,04TH ST / NELSON RISING LN,1184.19,2702.85,insufficient-survey,0.0,130.4,,,yes,4,0
-54093000,04TH ST / GENE FRIEND WAY,1175.62,2807.26,insufficient-survey,0.0,130.0,,,yes,0,0
-54094000,04TH ST / THE FEENEY WAY,1167.05,2911.64,insufficient-survey,0.0,130.7,,,yes,3,0
+54093000,04TH ST / GENE FRIEND WAY,1175.62,2807.26,insufficient-survey,0.0,106.0,,,yes,0,0
+54094000,04TH ST / THE FEENEY WAY,1167.05,2911.64,insufficient-survey,0.0,106.5,,,yes,3,0
 54095000,NELSON RISING LN / OWENS ST,777.05,2669.44,insufficient-survey,0.0,104.7,,,yes,3,0
 54096000,GENE FRIEND WAY / OWENS ST,831.86,2781.7,insufficient-survey,0.0,104.8,,,unknown,1,0
 54097000,OWENS ST / THE FEENEY WAY,910.53,2890.59,insufficient-survey,0.0,101.4,,,yes,0,0
 54098000,NELSON RISING LN / SIXTH ST,913.98,2680.68,discrepancy,65.0,116.6,18.5,9.7,unknown,1,0
 54099000,GENE FRIEND WAY / SIXTH ST,905.41,2785.07,insufficient-survey,0.0,101.1,,,unknown,0,0
 54100000,FIFTH ST / NELSON RISING LN,1038.04,2690.85,insufficient-survey,0.0,137.6,,,unknown,1,0
-54101000,FIFTH ST / GENE FRIEND WAY,1029.47,2795.25,insufficient-survey,0.0,137.3,,,unknown,0,0
-54102000,FIFTH ST / THE FEENEY WAY,1020.9,2899.64,insufficient-survey,0.0,110.2,,,unknown,0,0
+54101000,FIFTH ST / GENE FRIEND WAY,1029.47,2795.25,insufficient-survey,0.0,81.8,,,unknown,0,0
+54102000,FIFTH ST / THE FEENEY WAY,1020.9,2899.64,insufficient-survey,0.0,50.8,,,unknown,0,0
 54103000,BRIDGEVIEW WAY / PIERPOINT LN,1485.37,2727.56,insufficient-survey,0.0,137.5,,,unknown,0,0
 54104000,BRIDGEVIEW WAY / WARRIORS WAY,1476.81,2831.95,insufficient-survey,0.0,106.2,,,unknown,2,0
 54105000,BRIDGEVIEW WAY / UNNAMED 191,1468.24,2936.35,insufficient-game,39.8,0.0,,,unknown,0,0

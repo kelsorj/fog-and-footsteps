@@ -433247,6 +433247,654 @@
           "recordedZ": 5493.22
         }
       }
+    },
+    {
+      "id": "0000286",
+      "segment": "15010000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "1c0e2cdc35b089fd406154d394bd70b157c1e95c837513a06ab9aa43d2bed594",
+      "date": "2022-10-20",
+      "photo": "1d40d911b70993198d377b53cc5bfef786f9e9e7c8c54e0e876520f43510f1da",
+      "model": "ead9cf9313f1d7b0b8395c7ba3d770d59f5c90b15af63bec4d553037b4b11a73",
+      "yaw": 5.270894341022875,
+      "view": "Mission Bay toward Sandler Neurosciences Center (1049.4, 2802.78 m)",
+      "note": "Brown repetitive windows hide the distinct glass returns and covered base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-north-n3",
+        "model": "62ae66623aac44babff02326dab9d6cf11b8f4555831d8282051ffe9a0c735f0",
+        "note": "The glass corner now stands above columns, with shrubs beside the pale wall. The hedge depth remains uncertain."
+      }
+    },
+    {
+      "id": "0000286",
+      "segment": "15010000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "263b648b7b6de4f96f164c11df7ad5266d6238866147a0f144909d40438a519c",
+      "date": "2022-10-20",
+      "photo": "cdb568a30a0c4ddeb50976005d846be664c34cc155236297b4a3b8ae20e30bac",
+      "model": "39ba85318601ea532c14f3caf675b9b0ba7c094e747ee5ed6230b7f8d76f81ed",
+      "yaw": 5.3930673886624785,
+      "view": "Mission Bay toward Sandler Neurosciences Center (1049.38, 2802.68 m)",
+      "note": "Brown repetitive windows hide the distinct glass returns and covered base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-north-n4",
+        "model": "a139119bbec1a8f8d58aeb3bf52adc46aa201ab8e22bf2ee9b569c5da935cfb1",
+        "note": "Trees hide much of the glass return and the covered walkway. Ground cover needs another view."
+      }
+    },
+    {
+      "id": "0000540",
+      "segment": "15034000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "fa49dc8401fbebf7c177d6f7bc3a2df6ff4f15ac1c0ccdfac30f001631c7d236",
+      "date": "2019-01-12",
+      "photo": "b9b39e28e7781f816fa5f53188eaec372c590b92132aa5427013fb0386c1b085",
+      "model": "a6ffa8692dbffcce2f6154f1ac3417dae8f4f054e4b8cffa9b275c596695ffd8",
+      "yaw": 2.0943951023931953,
+      "view": "Mission Bay toward Rock Hall (1174.25, 2727.62 m)",
+      "note": "Brown repetitive windows hide the distinct glass returns and covered base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-north-n16",
+        "model": "86ff52cc59559e25d3db93919e51d7e16a87e8b53c796dc0ab89d10deec18646",
+        "note": "Glazing extends to the Fourth Street corner. Curbside planting and parking differ."
+      }
+    },
+    {
+      "id": "0000540",
+      "segment": "15034000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "60e598fd939c1d3c1e5476ce169c37d72e23f3bd50fa4d7eebcf3dd17ff48e9e",
+      "date": "2016-09-24",
+      "photo": "58e787a568c1ceed249297e748ad8aa1d0d4b1e91a7a8c00f61777fcfad001d9",
+      "model": "613a35d40ec701c45930ae24fcc9c1badca9e6856847fe41548a6e6f9b93b79e",
+      "yaw": 2.059488517353309,
+      "view": "Mission Bay toward Rock Hall (1174.37, 2732.63 m)",
+      "note": "Brown repetitive windows hide the distinct glass returns and covered base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-north-n17",
+        "model": "cda98a2518cc8240d55bf558ccc27fdb2efc3a3876e0c5344344b920d3fc3e90",
+        "note": "The tall glass wall and inset base replace a brown grid. The camera crop cuts off the lower edge."
+      }
+    },
+    {
+      "id": "0000540",
+      "segment": "15034000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "7bbb0ed297ead317b36e80ea7564b9b6015d763cbb9a0b3345706e1ad50f5e88",
+      "date": "2019-01-12",
+      "photo": "7a05ba0cd60f6df7a59d5718b3ee5fe9e313224042f0b173d367290444ca495d",
+      "model": "46ac1d0b300628118711ff1fb6e4299f7347a22871413bab157b1eed82cb7900",
+      "yaw": 2.0420352248333655,
+      "view": "Mission Bay toward Rock Hall (1174.88, 2720.02 m)",
+      "note": "Brown repetitive windows hide the distinct glass returns and covered base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-north-n20",
+        "model": "221d3f63599ed45184df858a90b482382f809d3229cfcc34897f3d2a5b499c16",
+        "note": "The glass end rises beside the trees. Check the bicycle approach and parking."
+      }
+    },
+    {
+      "id": "0000540",
+      "segment": "15034000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "d8479f8586f94ff90f9b7d36e18e5b8927206a4ee7afa5a408170986732a0ead",
+      "date": "2015-11-16",
+      "photo": "88b9cd89e6eca5a05f6cb030d10603a8a14ae8cb690d4b46810cf2d955d9d042",
+      "model": "40eea7035bb0d285e174a66286cb26d4b62c4d4cc9f061052a031792937e5c45",
+      "yaw": 2.076941809873252,
+      "view": "Mission Bay toward Rock Hall (1188.35, 2728.26 m)",
+      "note": "Brown repetitive windows hide the distinct glass returns and covered base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-north-n30",
+        "model": "fa9dcccf39c8562593b5d83e60061bfb21bded4b4464567ff12f59d9550387ab",
+        "note": "Stone piers and glazing now turn the corner. Parked cars and glare obscure the entrance."
+      }
+    },
+    {
+      "id": "0000540",
+      "segment": "15034000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "cb14eb4b06922c4b0db59e6925333325c1eb9d0c58cfb9bcbe840f13e4344ebc",
+      "date": "2015-11-16",
+      "photo": "0902926ac32d86da4e185448417203c48c8b3b14f731da9c55549d179511a35b",
+      "model": "843d5a1d396f13867f3f7bcf0fe8f616673e10132446441621c968edab75bb5b",
+      "yaw": 2.1467549799530254,
+      "view": "Mission Bay toward Rock Hall (1188.53, 2725.77 m)",
+      "note": "Brown repetitive windows hide the distinct glass returns and covered base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-north-n33",
+        "model": "cb70d3ccc6d57c5fc549fbdf6a0b38565586d08aea73b308da5d67bd7fcf2d80",
+        "note": "The glass return and pale wall bands are visible behind the trees. Check lamps, curb and lower columns."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "22be13a41aff69b0e82812cb22aea97e4ee34b0ec969dc92a715adc55c4e24c0",
+      "date": "2022-10-20",
+      "photo": "36f2471fc99f5e21e8ccf36d6959e52e68fc8e5e41f42f7f365c81a24749a09b",
+      "model": "dc05246959df99d35391c64d8ec6bf8d23809a360536caf680a9acb913290c51",
+      "yaw": 0.7969428148620062,
+      "view": "Mission Bay toward Rutter Center and garage (889.28, 2791.04 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s55",
+        "model": "e85ef3c8e548162376871821ccffb5c2bf57aa35034827ea93d6b55919864f24",
+        "note": "An indigo grid and continuous light base replace the residential corner. Check the screen pattern."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "2efc7e027ce3722a8151fbbee4a03dec55448a1b441319b4df4aa789faae98d7",
+      "date": "2022-10-20",
+      "photo": "7e7af222831993c9364c0916063a0e86f867675f1c2f77382fcef3e8f78e0e4e",
+      "model": "696c13ebe16d084d9072ee011b42fad7976081db19044df3f8cfad21e15c9041",
+      "yaw": 1.5862261290847863,
+      "view": "Mission Bay toward Rutter Center and garage (889.4, 2791.05 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s57",
+        "model": "94f5ff0e980daa80135456ecb4541860804f3b187cb85e01e4922d25b7ac349b",
+        "note": "The loading entry now interrupts the screen. Check tree planters on the apron."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "24750b103c8770822bc34b762372b8df55326ffc17a6037df0501c7af8614791",
+      "date": "2016-09-24",
+      "photo": "cc4e561f8fa8f9f4d9f9f5e6983bfb823d5708349d6b3e5dcf31fb6573f7932f",
+      "model": "d6a267bb57fe3e2bd42dde94dedfa1434e4ac47d2be3f8989241553f9dcd15bf",
+      "yaw": -3.276730337632344,
+      "view": "Mission Bay toward Rutter Center and garage (917.47, 2795.26 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s71",
+        "model": "16bdbb53c2d5467568b9e5f02a495358c7f2a961f8d22b9350559288e08f17a7",
+        "note": "The indigo return now faces the path. Verify the hedge and the transition to the lobby."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "0b5b62dec9ea0010dbe96670db206b557f396975d2071f433a01678aa1ba5f6d",
+      "date": "2022-10-20",
+      "photo": "bea000b23f7d101103c302c7bc65e0a5340928bca3dc95c14e9a4a52a927675e",
+      "model": "41a03cbe05f2229b9ad220e0038836756c30b317c3e257033faa8d72f99742f2",
+      "yaw": 2.8281352848973462,
+      "view": "Mission Bay toward Rutter Center and garage (923.57, 2793.96 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s81",
+        "model": "36952d8c37c7668004702040a120d1dd0e7cf7d8ea02eeb4eccbf1898050cb04",
+        "note": "The long wall now has a screen and low sill. Confirm the plinth height and paver pattern."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "32cdc27dfcc26964a997a3d7267905b839a7255df6303e32e0d4dd2ac49cb278",
+      "date": "2016-09-24",
+      "photo": "03aa26b0fdb4feab58b556738768899064c39d880e4336aca147d31cd1e42ce4",
+      "model": "d27cbbf62d08afe30a205fef5622015dae5359e9397c03108c2cc6eade3a3f67",
+      "yaw": -0.16288038639783714,
+      "view": "Mission Bay toward Rutter Center and garage (929.71, 2892.54 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s96",
+        "model": "9e1b771a630effcf7d28cfc9e7cda3962a81b71f59031429f46b9c30aef6cad9",
+        "note": "Two inset service bays now face the lane. Verify equipment behind the doors."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "d00331afe5c6fcdb9da66b40e699bf213b5cf7b7dd96c72f40bddca296947624",
+      "date": "2016-09-24",
+      "photo": "c1ed3617732663e1ba74a8afd637e5f35e7be0cadebba173dfe45b5cd69c7acd",
+      "model": "ec8dce50629781018a12f84476cc6c3c8a5f05d9519f2c306f82587e93dbc839",
+      "yaw": -3.150599447142099,
+      "view": "Mission Bay toward Rutter Center and garage (964.43, 2799.21 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s118",
+        "model": "699a59f73dc34ec6874c9099623526b112ba1ee8b17766826716b062aecf2b36",
+        "note": "Recessed opening in the red wall is visible. Review the hedge across the path."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "5736f9831239212773011a04d27966428d197cfe104bff8d9f788bdd63e0396d",
+      "date": "2022-10-20",
+      "photo": "25af970a6ca90009e36ce24a7fddebdd6460a94e4dcbcc46c7ed81ae57558a6a",
+      "model": "23f3de6e34ca5cf35300a23074ae89c551519510a601b06dede2232298e4c041",
+      "yaw": -3.3108367548795767,
+      "view": "Mission Bay toward Rutter Center and garage (976.68, 2798.35 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s122",
+        "model": "8843e2090a2eb9bba6184e12e7b4e23eeb2b432ed13755d3b6d76efcb304ac7a",
+        "note": "The red facade now has separate service openings. Current paving and door spacing need a closer view."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "5d8e3726484ad1353862228ff36956a5c1a5baf019780212f136048db5bae227",
+      "date": "2016-09-24",
+      "photo": "868697578b8c11b7adaa3a67e3e1b5c5f6095459ba40ae55d2224fc1b81caf60",
+      "model": "83e6b1af56f4b45be6fc3ca908aaa4be7d51cd671a5440f7816451c1b44f93e2",
+      "yaw": -3.1015285007313445,
+      "view": "Mission Bay toward Rutter Center and garage (1017.52, 2804.66 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s141",
+        "model": "87db6afbade322d59f804b6ec34229df5dc75a6ab23992beb46476c06bf3860e",
+        "note": "Oblique view along the gym wall. The camera hugs the red wall too closely to confirm the window line."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "b80d01610961d3f9d0a1b5b154d09d87a8336689468e907b8f1ff601af066338",
+      "date": "2016-09-24",
+      "photo": "0af6d478a775aec5c94fc8576bef35112e29bafdc046ad809f52ee23d56f9be9",
+      "model": "fbd9c8003768e61d52d72d83bd2813ce08ffe3a8cce76850d59422a600dcab56",
+      "yaw": -3.195307230205811,
+      "view": "Mission Bay toward Rutter Center and garage (1029.88, 2805.9 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s153",
+        "model": "92ea6998dece3bb136de56b90bb2c70af4509dafdf095e0387ce2cf76db61e65",
+        "note": "Three low openings sit beneath the small upper windows. Confirm jamb depth and shade trees."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "6c99369fafba27eab2c8e67957034c75a23c0db43fa01acc3c140261e8d38e65",
+      "date": "2016-09-24",
+      "photo": "c1c72ddd31052091b1c0e6351a62da6e5cdf40a318f9266873298c66ce7b5be5",
+      "model": "a845246fd84055e4384dc6e55f925ddccd4a7e56cee97179c9ac6820df67081f",
+      "yaw": -3.271307535596495,
+      "view": "Mission Bay toward Rutter Center and garage (1039.23, 2806.49 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s155",
+        "model": "74b2c764ec3c80e677cfddfa7570dd67e5653659cb5f051fd60405f323045d0a",
+        "note": "Upper window groups now differ from the ground doors. Service equipment still needs a clear view."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "c8071ca5f5392e9634189352d86d53d6c2c28abccdc469e184e7b43a188c2ffa",
+      "date": "2016-09-24",
+      "photo": "7b767332bcde3725b481affa8b6c417b2bbd21894a863c3b85b2b803796c281d",
+      "model": "4b321501ee4d962f38c3c2420c79732604dcdf1409b0d3fb39906e3907d4fd62",
+      "yaw": -3.257582953070625,
+      "view": "Mission Bay toward Rutter Center and garage (1059.62, 2808.25 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s169",
+        "model": "f1885bd9ca404eed64b081ceeb36e24f99f57d14b4af8197b666f1976b5f1f94",
+        "note": "The Fifth Street sign and entry now face the quad. The tree obscures part of the sign and the paths need another pass."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "1e66acdab4b20ad58c573f5f4838418cada0b5b97d596bc7ded84f9c849c9655",
+      "date": "2022-10-20",
+      "photo": "b99b15dcecdbca870fc66e858e20981c9ed682948febfc7628ea6b8094a43b0c",
+      "model": "29119bd0804e3d3f52a0be77e7fd0e09722da6d28de062e89816045789b9ed27",
+      "yaw": -3.1540404862334888,
+      "view": "Mission Bay toward Rutter Center and garage (1063.72, 2801.49 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s174",
+        "model": "b319bb9fba532abd5775207139c66182c1c792df2dc3ca8fd9f7d29c56028e15",
+        "note": "The tall red wall and lobby adjoin the paved walk. The path lights and hedge are missing."
+      }
+    },
+    {
+      "id": "0000101",
+      "segment": "15039000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "233ce1b6d442359b83ccba4090f14ed87ea6a4f787e26c40dd57d42e273beed1",
+      "date": "2016-09-24",
+      "photo": "5d55766c82d1abdc24d9663386d3cf07ad1215b65503b8aacce7107690cebb13",
+      "model": "134c891f239c36a42f78b713dbbe81806d08b525fad0b8da74dd916ab8ed974a",
+      "yaw": -3.1450795975000507,
+      "view": "Mission Bay toward Rutter Center and garage (1067.83, 2809 m)",
+      "note": "The gym and parking decks read as one brown apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-west-s179",
+        "model": "aa815d6c11253663c0d88453974af50c9dcbce3175e3b41e9e92d29ccb81c3f3",
+        "note": "The plaster wall carries the inscription above the small windows. Verify benches and planting."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "556b2db57f58d21dca93d7eeab86ef384decaddf3fc9db2d474eeb5360f91049",
+      "date": "2025-08-18",
+      "photo": "9d27e7c3c6163d6eead20dcb99bd457e968c5b1c97152774515a660a6f25a69a",
+      "model": "63e53d051b5ccdc38e312495481ba1ec59dc65d20385efdee03a3ca13d1ae98b",
+      "yaw": -1.5031073173285254,
+      "view": "Mission Bay toward Genentech and Byers halls (994.15, 3012.04 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s0",
+        "model": "dc4b96b477fe4ca3474908a227f072c5fc3636d7f15d278d699ecf8a9f94c149",
+        "note": "Pale piers and horizontal bands now turn the corner. Traffic signals and foliage differ."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "1025e39e131c04e777c3212ab828067612d32442b30935bbeb8ca1045045acf0",
+      "date": "2025-08-18",
+      "photo": "db98898b533b88aed2557a10563418f9e0a0acc185405fc05a2b27af75be32eb",
+      "model": "4c91324e0607c0a81f240c24c0039a819d11f773e8d9f434d7940f75b9dd27ad",
+      "yaw": -1.0212363132685187,
+      "view": "Mission Bay toward Genentech and Byers halls (1002.91, 3012.8 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s5",
+        "model": "aa4da89f7905a0f4643dacdd69b21f066b194a5a6537a188068592e85879cdc9",
+        "note": "The stone frame continues along 16th. The bus obscures most of the ground floor."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "6c0ad2974ada021be0e5cfe96d97927f1795bf0a91ca1454b1b042780747b946",
+      "date": "2025-08-18",
+      "photo": "2f2680798537d35e9b96e36cb8aa07ccfaeeb8f2039ec50c6725ec7ec0ee8409",
+      "model": "12082a6e6c13697c2241923e11c3e7f912ceaae7ebedbe4b54fd93715aa4878d",
+      "yaw": -1.06090209843738,
+      "view": "Mission Bay toward Genentech and Byers halls (1007.23, 3013.2 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s8",
+        "model": "a9cc88ffeaeb733e04fb97775057e66edb2d919d49aef9139a6d9f1460f225c4",
+        "note": "Glass and piers line the projecting wing. A bus masks the door area."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "2e1564826bd7e2cd065e88c1f12cb013419910d85d825722d2c82019b97729c6",
+      "date": "2025-08-18",
+      "photo": "45157bcb51bc188771fd9fcbb9ad6cfb6b456825a59277cd7ca9c22e52e3939d",
+      "model": "58906b8c47b67c57a94778e18cafe43c2aa1e78370f89bfdcc13e9f759d5c2c6",
+      "yaw": -1.0980871321361911,
+      "view": "Mission Bay toward Genentech and Byers halls (1024.72, 3014.88 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s16",
+        "model": "a3b37a9a61c33ac4369cdc5ec71cca85e5b1ea015fbdb52f321f4fa2819f750a",
+        "note": "Recessed glass replaces the lower blank wall. Check red transit markings and shrubs."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "7e56ef01d0f45db63995fbb99113394bb1a4728c6ceb0cc88d564eb3eaad5fea",
+      "date": "2025-08-18",
+      "photo": "b5aa153afa1d5a45eaecd4e4755d4fae33d013d8504e23736f405a9ef0582b11",
+      "model": "4022def3b8ea83a45cb898a2a4fb101c0137f593514e1acd605cb37cf566283e",
+      "yaw": -1.2129509489343504,
+      "view": "Mission Bay toward Genentech and Byers halls (1039.81, 3016.25 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s25",
+        "model": "a209666bb839ec4d9b65f3a28b9343c9098302d519529ef4095a5df6f434be7a",
+        "note": "The window groups now sit behind a tree row. Hedge height and mast placement differ."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "bdfee8c454427c542b9fc098bd93a19f48c2980920a65aed6a463a51b3b8e357",
+      "date": "2025-08-18",
+      "photo": "c9f84d7430b07e4e007d70e4aa36ba9ca1067864cea0f87f58acd51eb0818729",
+      "model": "8bcb1feec306d9572458ee75c6133e012406dc9d9183584f2a21b08ba3930a77",
+      "yaw": -1.8573629471573179,
+      "view": "Mission Bay toward Genentech and Byers halls (1052.36, 3017.37 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s32",
+        "model": "92af66ca911afedc2c61945325020ed8600035b36284570d6e02dd910f8bac7c",
+        "note": "Continuous stone piers frame the upper windows. The verge is sparse and signal fixtures differ."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "531459c47c93e42d3ce358cabff8f3053c9418ea2973249af0d2ebd7c40e810f",
+      "date": "2025-08-18",
+      "photo": "c7d5bc7f77e51fb10a87a0ebb0596d9a1e0a96bae72cc62b8918f217132e9746",
+      "model": "5cd820920756639fcb63569d49e382f87ec9c7a0fca64bb85c8fd8f4b0c8c4c4",
+      "yaw": -1.4424036691293498,
+      "view": "Mission Bay toward Genentech and Byers halls (1065.46, 3018.42 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s39",
+        "model": "52c26b0910e0c56c4c6656dc3544f3fb168c1d3602ef786d7b59f82f4c1ae409",
+        "note": "The upper frame now continues to the next wing. The trees do not hide enough of the lower wall."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "dd95bccb78d4734ccf17dc02909bbf74eb19e0a976f4c576128c6327580dfc24",
+      "date": "2025-08-18",
+      "photo": "0f6966d8380ea4abba0c13fa3f8904e3b08593988869e71d681d9df6c9dfd7f3",
+      "model": "a6a5b266b085419afc65622c7d8dd624c853db1c1882c18f58eb504e927e2ac6",
+      "yaw": -1.2534317091870475,
+      "view": "Mission Bay toward Genentech and Byers halls (1079, 3019.4 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s46",
+        "model": "4013a18d91c51ec03a42764d817d18a2fede055552ed6b0bd6d769c7206231fb",
+        "note": "The two wings have distinct glass bands. Check separation, trees and curb paint."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "96d31419971b972caf397510f574fb292855f41523bd2bdd58c99971bdd9431a",
+      "date": "2025-08-18",
+      "photo": "6eca29f210a8bb0cd9141e36235af83684ee0d66ecb78fdc6d95464f6e923165",
+      "model": "6245fd12f375854c885059777628fd9748e55c2f6fb6273f80a2a873e561fead",
+      "yaw": -1.9605450016046848,
+      "view": "Mission Bay toward Genentech and Byers halls (1092.52, 3020.48 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s53",
+        "model": "7d1bbc11a0e25bb2db16d129254bfa7ba367ca01352f2a81e64dffd6b7597371",
+        "note": "The corner now has a return of pale piers. Check the recessed passage and street trees."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "4a5d8cdb2fe902e614b2f94921c7a5de85328ccbec15228ff9539c29b6af09f9",
+      "date": "2025-08-18",
+      "photo": "1c711ad07b0ca5568d74bf09534e4dc7b73a63931ad6231453277fb7777993c8",
+      "model": "7e098d5ea9b9e4b6882282b40f77cd0ed33fa08ec4941c1b631dffe5c8c49fa1",
+      "yaw": -1.6332302220224093,
+      "view": "Mission Bay toward Genentech and Byers halls (1102.58, 3021.27 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s59",
+        "model": "72fcdad3ba4724f2891a81583e0d0e77b0fc31f2e487e6d2778105d2ea3d9f2c",
+        "note": "The lower link is recessed between contrasting glass facades. Planting and the shelter need another pass."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "26e105e2b0cd7ef8cfdcdb4ca1c7c096da3b5c3b74bca54c223c6138653b3620",
+      "date": "2025-08-18",
+      "photo": "8037a624d1ca5462cbbff6d7216841581c01b9c3e40f9f474b096e24ce840a35",
+      "model": "ebd380f80f3e3b20b1dc6a188f3353b810bab6a2d4f02f3d78a0b58f7fd7fbdc",
+      "yaw": -1.1125322458650992,
+      "view": "Mission Bay toward Genentech and Byers halls (1109.36, 3021.76 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s63",
+        "model": "86a67a50c09af9b49c669ef03e6dfab471bdab87b36d856a277db0f54f3d5e54",
+        "note": "A glazed wing and dark roof edge now face 16th. The shelter and signals are missing."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "137959fdfd9fa0091cc0d4742e064665583790d1a2713610bb1ecae90385718a",
+      "date": "2025-08-18",
+      "photo": "404c1119875a43b152ed28e6dd22586e5f521fce632e91fcd2c2636bb5de056a",
+      "model": "ca26ec4c9f37a97be4ab80408eca924f386596183dadb3f0676a16cf4ace3ccf",
+      "yaw": -1.648945167874573,
+      "view": "Mission Bay toward Genentech and Byers halls (1122.87, 3022.65 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s71",
+        "model": "b184ddddc5307d6ca51852d60066e066b295a890a78f84cdc9f51c6d8bb78642",
+        "note": "The horizontal glass bands end at a taller glazed corner. Verify the shelter and road paint."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "27a032e5f566f3a44b868ee5ed876ba33f2906212769e0ea0f7fd85fe82eaf97",
+      "date": "2025-08-18",
+      "photo": "00ace150b032c03a95d60a97d3890580fad0695f2a98dddac7622f66d5b2d121",
+      "model": "db52616059c732c6c91703cbddd59c2ccadf5a704f5dbeacdbd7910582ae8af2",
+      "yaw": -1.5822806455068747,
+      "view": "Mission Bay toward Genentech and Byers halls (1136.42, 3023.57 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s80",
+        "model": "cad57d71d6ce05c76a22c30dd07aa31cbbb558099cb479e85f5b55f5f9882ad2",
+        "note": "Glazed corner beside the side street replaces brown flats. The opposite building and signals still differ."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "8059b182f810522be678c466c8e0529a3876f378ae8ff99ba92c0f58652c63cc",
+      "date": "2025-08-18",
+      "photo": "cc934133d2309b46db5551417c57d036ebd3f1ce8dbaa4d6bf14e189b939f608",
+      "model": "89e08c086c5363f1b862df8846d67c472051c2769a6f49a8098968b357b066a6",
+      "yaw": -1.530064777831163,
+      "view": "Mission Bay toward Genentech and Byers halls (1146.53, 3024.07 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s86",
+        "model": "21747f1eaa61e771b7a36152522733f3788799e0f1490545d79ae7cf1065cdd5",
+        "note": "Two wings now frame the street view. Opposite frontage, crossing and mast placement differ."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "5ff2f8d361e4d09295d8bb1d9150e21981d00ccc4d642fac156b37c37d8b2c70",
+      "date": "2025-08-18",
+      "photo": "c7af25c175acf9d30c1d0e5ed814265a03714f7edc0aa4804a9b118afa8b7615",
+      "model": "72215be7f9aec0c5d34e713c37b3c83d92561db0e81bc405489cc080f1856838",
+      "yaw": -1.8747620482020837,
+      "view": "Mission Bay toward Genentech and Byers halls (1159.72, 3024.55 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s93",
+        "model": "06fe9b96c6d2c27ba95a0e8fe33908c3cc1992996e633214d425f2e9fedef5ee",
+        "note": "The return now has glass bands, roof cap and an open ground level. The transit markings and opposite building are unfinished."
+      }
+    },
+    {
+      "id": "0000033",
+      "segment": "15042000",
+      "baseline": "d97a077e00e8e730f2acdd5888f60391cdee9716",
+      "source": "431db8f398e5d02f7355e6623bf824f33394eb93a154ab9f854d7aad29b21edc",
+      "date": "2025-08-18",
+      "photo": "0fe6b3fcb36b3c1911297ace6d733c12c6fcd0280d4cce4ee83a12f0598abaca",
+      "model": "64894a528bffabb38fa5214f5cc731e4da9d5181fa2363e109fcf402cd40242d",
+      "yaw": -1.8982930518346859,
+      "view": "Mission Bay toward Genentech and Byers halls (1169.65, 3017.84 m)",
+      "note": "A single block obscures the different laboratory wings, equipment and ground floor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-south-s99",
+        "model": "db3fe6fe91e0240011175e2bcb36c894401b951dc7338dcff0abc82db8c5908f",
+        "note": "The Fourth Street side now includes a recessed walk. Check column spacing, signs and the building across the street."
+      }
     }
   ]
 }

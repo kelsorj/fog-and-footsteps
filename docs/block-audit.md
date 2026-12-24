@@ -192,6 +192,11 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific between Buchanan and Laguna | 1,581 | 6 | Six passed. All 340 travel targets cleared within 52 mm and 24 approaches stopped at solid walls. |
 | Davis Court from Jackson to Washington | 1,581 | 0 | Checked the grocery arcade, west tower, fountain, crossings and both sides of the court. The Jackson curb passes the geometry test. |
 | Ellsworth below Powhattan | 1,585 | 4 | One more house passed on the west sidewalk. Tested stairs and garages. |
+| UCSF Mission Bay and Koret Quad | 1,585 | 0 | Four open building records, coverage gaps along pedestrian walks |
+
+## UCSF Mission Bay and Koret Quad
+
+At [Koret Quad](http://127.0.0.1:5175/#koret-quad), 36 street comparisons cover four [inventory footprints](http://127.0.0.1:5175/blocks.html#060750607012013). Genentech and Byers share one record, and Rutter and the garage share another. Rock Hall and Sandler have separate records. All four remain open. The [campus review](ucsf-mission-bay.md) covers the evidence, supplemental Weill model, unverified details and walks.
 
 ## Ellsworth below Powhattan
 

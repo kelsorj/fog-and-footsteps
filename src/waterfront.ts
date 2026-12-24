@@ -1,3 +1,5 @@
+import { weillBuilding } from './ucsfWeill'
+import { onQuad, quadGrade } from './koretQuad'
 import * as T from 'three'
 import { Batch, Wall, type Building, type Point, type Elevation, type Finish, white } from './geometry'
 import { ferryBuilding, ferryLocal, terminal } from './ferryBuilding'
@@ -125,8 +127,13 @@ function missionBay(b: Batch, data: WaterfrontData, lots: Building[]) {
   }
   for (const { id, p, height, style } of data.lots) {
     const ground = Math.max(2, Math.min(...p.map(([x, z]) => b.at(x, z))))
-    const roof = ground + height
+    const weill = id === 'osm-976652370'
+    const roof = weill ? 34.12 : ground + height
     lots.push({ id, p, base: ground, top: style === 'arena' ? roof + 3 : roof })
+    if (weill) {
+      weillBuilding(b, p, ground, roof)
+      continue
+    }
     if (style === 'arena') {
       // Use the mapped, slightly offset shell, including the two projecting corners.
       const scale = (r: number) => p.map(([x, z]): Point => [1470 + (x - 1470) * r, 2948 + (z - 2948) * r])
@@ -176,6 +183,7 @@ function missionBay(b: Batch, data: WaterfrontData, lots: Building[]) {
     }
   }
   for (const [i, [x, z]] of data.trees.entries()) {
+    if (onQuad(x, z)) continue
     const y = b.at(x, z)
     if (y < 0.7) continue
     const h = 5.4 + (i % 6)
@@ -326,6 +334,7 @@ export class Waterfront {
     walker: Walker,
   ) {
     grade(t, data)
+    quadGrade(t)
     this.omit = new Set(data.omit)
     ferryBuilding(scene, t, finish, this.lots)
     const build = (name: string, fn: (b: Batch) => void) => {
@@ -367,6 +376,7 @@ export class Waterfront {
   }
   keepTree(x: number, z: number) {
     if (!inBounds(x, z)) return true
+    if (x > 1000 && x < 1170 && z > 2790 && z < 2925 && onQuad(x, z)) return false
     if (z < 0) {
       const [u, v] = ferryLocal(x, z)
       return Math.abs(u) > 105 || v > 103

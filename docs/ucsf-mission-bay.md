@@ -1,0 +1,24 @@
+# UCSF Mission Bay, Koret Quad
+
+[Visit the quad](http://127.0.0.1:5175/#koret-quad) · [Open the block tracker](http://127.0.0.1:5175/blocks.html#060750607012013)
+
+The [UCSF site plan](https://realestate.ucsf.edu/document/mb-existing-pdf) identifies the buildings and walks. The [2023 USGS survey](https://s3-us-west-2.amazonaws.com/usgs-lidar-public/CA_SanFrancisco_1_B23/ept.json) supplies the changes in roof level, grade and canopy. Elevations are in metres above the game datum. The 36 comparisons cover four inventory records. None passed all five tests.
+
+| View | Original | Corrected | Mapillary reference |
+| --- | --- | --- | --- |
+| Sandler Neurosciences Center | [Before](../public/audit/changes/sandlereast-before.png) | [After](../public/audit/changes/sandlereast-after.png) | [kevinchen · 2022-10-20](https://www.mapillary.com/app/?pKey=593909602529908) |
+| Rock Hall on Fourth | [Before](../public/audit/changes/rockfourth-before.png) | [After](../public/audit/changes/rockfourth-after.png) | [richlv · 2015-11-16](https://www.mapillary.com/app/?pKey=1408248539515274) |
+| Byers Hall at 16th | [Before](../public/audit/changes/byersfourth-before.png) | [After](../public/audit/changes/byersfourth-after.png) | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=753005277709588) |
+| Genentech Hall and Byers Hall | [Before](../public/audit/changes/genentechsixteenth-before.png) | [After](../public/audit/changes/genentechsixteenth-after.png) | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=1516302916197737) |
+| Rutter Center loading bays | [Before](../public/audit/changes/rutterloading-before.png) | [After](../public/audit/changes/rutterloading-after.png) | [andrewsnow · 2016-09-24](https://www.mapillary.com/app/?pKey=1362697467426867) |
+| Rutter from the quad | [Before](../public/audit/changes/rutterquad-before.png) | [After](../public/audit/changes/rutterquad-after.png) | [andrewsnow · 2016-09-24](https://www.mapillary.com/app/?pKey=490074235637898) |
+
+Street references link to the contributors’ images on Mapillary under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The paired pictures are game renders.
+
+## Walk around the square
+
+- **North** — Two views of [Sandler](https://www.clarkconstruction.com/our-work/projects/ucsf-sandler-neurosciences-center) and five of [Rock Hall](https://www.herrero.com/projects/ucsf-mission-bay) show the curved glass and pale stone returns respectively. Five routes tested in both directions. The north and west faces, doors and hedge depths need better views.
+- **West** — The [Rutter Center](https://studentmentalhealth.ucsf.edu/about/location-directions-and-hours) and garage share 0000101. Thirteen centered views show the red gym, sheltered entry, recessed loading bays and indigo screen. Twelve walks reached their targets. Confirm the pool, paving, screen pattern and garage equipment.
+- **South** — [Genentech Hall](https://www.clarkconstruction.com/our-work/projects/ucsf-mission-bay-campus-genentech-hall) and Byers share 0000033. Sixteen views along 16th show two contrasting facades. Nine walks cover the [entry stair](https://madhanilab.ucsf.edu/contact), Fourth Street arcade, quad and south edge. Check the service and quad fronts, transit paint, shelter, signals and shrubs.
+- **East** — [Weill](https://www.cavagnero.com/project/ucsf-weill-institute-of-neurosciences/) uses the supplemental waterfront footprint osm-976652370. Its [Fourth Street frontage](https://weill.ucsf.edu/) and roof survey informed the model. This adds no city building record. The dated views found so far predate opening.
+- **Center** — [Koret Quad](https://www.pwpla.com/projects/uc-san-francisco-mission-bay-campus-) has a low west lawn and raised east side, connected by the central path. The [benches](https://artcollection.ucsf.edu/artist/roy-mcmakin), [Dreamcatcher](https://psychiatry.ucsf.edu/news/di-suveros-dreamcatcher-added-mission-bay-landscape) and trees are approximations. Thirty walks along five paths, in both directions at three offsets, ended within 2.6 cm of their targets. The campus segments of Fifth, Gene Friend Way and The Feeney Way are pedestrian spaces. Nodes 54093000, 54094000, 54101000 and 54102000 still lack adequate city curb evidence. Keep these open.

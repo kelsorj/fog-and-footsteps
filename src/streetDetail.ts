@@ -450,7 +450,17 @@ export class StreetDetail {
   }
   routes(key: string, original: Street[]) {
     const details = this.cells.get(key)
-    const roads = original.filter(([name, , path]) => !this.replaced(name, path))
+    const roads = original.filter(([name, , path]) => {
+      if (this.replaced(name, path)) return false
+      // UCSF's pedestrian plan and site survey show promenades on three
+      // sides of Koret Quad. Preserve Fourth and the service drives.
+      if (path.length === 2 && path[0][0] >= 1020 && path[0][0] < 1180) {
+        if (name === 'Gene Friend' && path.join() === '1175.62,2807.24,1029.47,2795.25') return false
+        if (name === 'The Feeney' && path.join() === '1167.05,2911.64,1020.9,2899.64') return false
+        if (name === 'Fifth' && path.join() === '1029.47,2795.25,1020.9,2899.64') return false
+      }
+      return true
+    })
     for (const [i, [name, width, path]] of roads.entries()) {
       // Only the two driveway mouths have curb returns. The continuous
       // nine-metre route used to send parked and moving cars through

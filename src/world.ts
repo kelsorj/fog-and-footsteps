@@ -151,6 +151,7 @@ import {
 import { stairGardens } from './stairGardens'
 import { polkPacificPlan, polkPacific } from './polkPacific'
 import { hydePlan } from './hydePlan'
+import { ucsfNorth } from './ucsfNorth'
 import { vanNessCabinet, vanNessCabinetPlan } from './vanNessCabinet'
 import { vanNessStops, vanNessPaint } from './vanNessStops'
 import { customHouseGate, customHouseGround } from './customHouse'
@@ -420,7 +421,10 @@ import { pacificNext, pacificNextSite } from './pacificNext'
 import { jonesCorner } from './jonesCorner'
 import { pacificNext2, pacificNext2Site } from './pacificNext2'
 import { pacificTrees, pacificCanopies } from './pacificTrees'
+import { ucsfSouth } from './ucsfSouth'
+import { ucsfWest } from './ucsfWest'
 import { davisArcade } from './davisArcade'
+import { koretQuad, quadPaving } from './koretQuad'
 import { courtPaving, davisCourt } from './davisCourt'
 import { vistaNorth } from './vistaNorth'
 import { vanNessGables } from './vanNessGables'
@@ -741,6 +745,7 @@ function groundTexture(
   paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
   if (x === -1250 && (z === -750 || z === -1000)) vanNessPaint(g)
+  if (x === 1000 && z === 2750) quadPaving(g, near)
   if (x === 1000 && z === -500) courtPaving(g, near)
   if (x === 750 && z === -500) customHouseGround(g)
   if (x === 500 && z === -500) hotalingPaving(g)
@@ -967,6 +972,7 @@ function architecture(
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
       : pineJones(batch, item, near) ?? goldmanClub(batch, item, near, entry.owned) ??
+        ucsfNorth(batch, item, near) ??
         vanNessCabinet(batch, item, near) ??
         polkPacific(batch, item, near) ??
         engine24(batch, item, entry.owned, near) ??
@@ -1043,6 +1049,8 @@ function architecture(
         pacificNext(batch, item, near, near && pacificNextSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         jonesCorner(batch, item, near) ??
         pacificNext2(batch, item, near, near && pacificNext2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        ucsfSouth(batch, item, near, entry.owned, near && id === '0000033' ? { walker: world, colliders: entry.colliders } : undefined) ??
+        ucsfWest(batch, item, near) ??
         davisArcade(batch, item, near, entry.owned) ??
         vistaNorth(batch, item, near, entry.owned) ??
         vanNessGables(batch, item, near) ??
@@ -2636,6 +2644,10 @@ export class CityWorld {
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
     if (key === '-5_-3' || key === '-5_-4') block.colliders.push(...vanNessStops(b, z, near, near ? this.player : undefined))
+    if (key === '4_11') {
+      for (const part of koretQuad(b, near))
+        if (near) block.colliders.push(this.player.wall(part.p, part.base, part.top))
+    }
     if (key === '4_-2') {
       for (const part of davisCourt(b, near))
         if (near) block.colliders.push(this.player.wall(part.p, part.base, part.top))

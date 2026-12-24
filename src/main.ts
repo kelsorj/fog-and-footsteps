@@ -162,6 +162,7 @@ function controls(player: Walker, traffic: Traffic, world: CityWorld, subway: Su
     ],
     ['mission-harbor', { name: 'Mission Creek Harbor', x: 800.69, z: 2379.98, yaw: 0.96, pitch: 0.65, zoom: 0.62 }],
     ['mission-bay', { name: 'Mission Bay', x: 1332, z: 2674, yaw: 2.62, pitch: 0.63, zoom: 1.171 }],
+    ['koret-quad', { name: 'UCSF Mission Bay · Koret Quad', x: 1095, z: 2856, yaw: 2.27, pitch: 0.56, zoom: 0.82 }],
     ['chase-center', { name: 'Chase Center', x: 1557, z: 2949, yaw: -2.72, pitch: 0.71, zoom: 0.765 }],
     ['rincon', { name: 'Rincon Hill', x: 1517, z: 879, yaw: 2.62, pitch: 0.55, zoom: 0.92 }],
     [

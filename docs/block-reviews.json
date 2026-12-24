@@ -545,5 +545,11 @@
     "checked": "Compared the cafe and east apartment tower. Tested both directions through the arcade, apron and court.",
     "open": "Confirm the door within the cafe, planter, stair, wall beside the east tower, signage at the bridge, Washington side, other perimeter and junctions.",
     "evidence": "https://www.mapillary.com/app/?pKey=540170765384130"
+  },
+  "060750607012013": {
+    "name": "UCSF Mission Bay and Koret Quad",
+    "checked": "Compared 36 street images covering four inventory footprints. Rebuilt Sandler, Rock, Genentech and Byers halls, Rutter and its garage. Walked the four quad edges and center path, lab stairs, covered entries and loading approaches.",
+    "open": "Check signals, curb ramps, transit markings, service doors and planting. The three pedestrian walks lack municipal curb coverage. Weill is a supplemental model. Verify the other fronts and the complete perimeter.",
+    "evidence": "https://realestate.ucsf.edu/document/mb-existing-pdf"
   }
 }
