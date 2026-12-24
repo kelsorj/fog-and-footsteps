@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750113001003',
+    image: 'masonochre',
+    title: 'Mason corner',
+    note: 'The wide ochre panels and recessed entrance sit beside the curve of the cable car tracks.',
+    id: '0006179',
+    shot: '30452651201048139',
+  },
+  {
+    code: '060750113001003',
+    image: 'jacksonmustard',
+    title: 'Raised bays',
+    note: 'The yellow bays overhang a recessed entrance and a small garage. The door next door sits up a broad staircase.',
+    id: '0059678',
+    shot: '1827877331487744',
+  },
+  {
+    code: '060750113001003',
+    image: 'jacksonmint',
+    title: 'Glazed garage',
+    note: 'A mint frame spans the garage under twin bays alongside a dark arched entrance.',
+    id: '0086681',
+    shot: '1438951647382738',
+  },
+  {
+    code: '060750113001003',
+    image: 'jacksonredgate',
+    title: 'Red double gate',
+    note: 'The low structure in the photograph has a red gate between two narrower doors. Its use remains uncertain.',
+    id: '0038673',
+    shot: '1254713946459414',
+  },
+  {
+    code: '060750113001003',
+    image: 'jacksonpowell',
+    title: 'Powell corner',
+    note: 'Three tiers of ochre bays stand over the dark red street level, with the return facing Powell.',
+    id: '0023240',
+    shot: '1690777695012204',
+  },
+  {
     code: '060750112002000',
     image: 'dawsoncorner',
     title: 'Dawson at Mason',

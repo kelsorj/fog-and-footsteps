@@ -118,6 +118,13 @@ For each linked node, record the result of the visual corner and crossing review
 | East walls of the Pacific lanes | 1,343 | 0 | Adjusted 22 walls on three lanes. All 222 walking targets passed after the wall corrections. |
 | West Peralta | 1,348 | 5 | Compared twelve Peralta fronts, checked 24 stops and walked the sidewalk in both directions. Five passed. |
 | Narrow lanes across the city | 1,348 | 0 | Corrected 91 lane widths. Another 125 intersection and street-end locations passed the two-way curb check. |
+| Jackson east of Mason | 1,363 | 15 | Checked the 15 Jackson fronts and both corners against 21 angles. Tested 46 approaches and eight sidewalk walks. |
+
+## Jackson east of Mason
+
+All 15 fronts on the north side of [Jackson between Mason and Powell](http://127.0.0.1:5175/blocks.html#060750113001003) passed across 21 photo pairs. Compared the photo alignment against a separate wall seam and adjusted five viewpoints to clear the opposite wall. Checked all 46 approaches and walks in both directions on Jackson (126.7 m), Mason (39.4 m), Powell (14.7 m) and John (14 m).
+
+Mason corner ([before](../public/audit/changes/masonochre-before.png), [after](../public/audit/changes/masonochre-after.png)) · Raised bays ([before](../public/audit/changes/jacksonmustard-before.png), [after](../public/audit/changes/jacksonmustard-after.png)) · Glazed garage ([before](../public/audit/changes/jacksonmint-before.png), [after](../public/audit/changes/jacksonmint-after.png)) · Red double gate ([before](../public/audit/changes/jacksonredgate-before.png), [after](../public/audit/changes/jacksonredgate-after.png)) · Powell corner ([before](../public/audit/changes/jacksonpowell-before.png), [after](../public/audit/changes/jacksonpowell-after.png))
 
 ## Narrow lanes across the city
 

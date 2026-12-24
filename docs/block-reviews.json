@@ -257,5 +257,11 @@
     "checked": "Checked 18 of 25 buildings across 31 angles. Walked all four sides and reached six stair landings.",
     "evidence": "https://www.mapillary.com/app/?pKey=1305856941144616",
     "open": "Tree cover at 0017062 and scaffolding at 0018781 conceal the Taylor entrances. Auburn needs direct views of 0037455, 0098843, 0143864, 0131873 and 0130662. Review the remaining perimeter details and crossings."
+  },
+  "060750113001003": {
+    "name": "Jackson east of Mason",
+    "checked": "Checked the 15 Jackson fronts and both corners against 21 angles. Tested 46 approaches and eight sidewalk walks.",
+    "evidence": "https://www.mapillary.com/app/?pKey=30452651201048139",
+    "open": "Nine John Street buildings remain open. The red gate at 0038673 is visible despite an open-space classification. Its use and lettering remain unclear. Check the corner treatments and street fixtures."
   }
 }

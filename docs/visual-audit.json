@@ -413004,6 +413004,639 @@
           "access": "Reached the entrance at (-865.56, 5555.07) and the garage at (-863.02, 5552.07). Walked back to the start of each approach. Walked over 106 m in each direction on the west Peralta sidewalk past the curb trees."
         }
       }
+    },
+    {
+      "id": "0006179",
+      "segment": "7529000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "a71941ca02ab919aa1b50cf52d03a841f059ed5a2cf79ddb199613ca47968c41",
+      "date": "2025-07-16",
+      "photo": "8a503201b0506c93e83d964cd9c6a3a5ec18fb92a83cfc36b8459bfec261dae2",
+      "model": "80c5360b89c2dbcea1b8d2f61851550aa7783000c7b5f84fe77e74cbec31c2d5",
+      "yaw": -1.837675,
+      "note": "The ochre corner had a single street door under identical square windows. A strip of photography formed the outer Mason wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-yellow-shutters",
+        "model": "a39fd463ca5d14f5a4dba36a8f112f302c0806bdf18039e1c849fbfca2627cde",
+        "note": "Cut separate entrances on Jackson and Mason. Added the yellow panels, small transoms, garage and two levels of projecting metal galleries.",
+        "registration": {
+          "source": "a71941ca02ab919aa1b50cf52d03a841f059ed5a2cf79ddb199613ca47968c41",
+          "x": -127.42,
+          "z": -397.15,
+          "yaw": -1.837675,
+          "recordedX": -131.57,
+          "recordedZ": -398.39
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "a39fd463ca5d14f5a4dba36a8f112f302c0806bdf18039e1c849fbfca2627cde",
+          "use": "Mixed retail in the city land use record DAGid_76352_20261208. Corner building indexed to John Street. The photographed fronts have boarded lower openings and upper sash windows. The current occupant is unresolved.",
+          "roof": "The 2023 USGS returns put the main front at about 64.85 m, a long raised section near 66.09 m and a smaller roof structure near 68.28 m.",
+          "windows": "Yellow panels sit below paired rectangular window groups. Two metal gallery levels run along the pale Mason wall.",
+          "doors": "Two doors sit in one tall Jackson recess. Mason has a segmented garage and a separate opening close to John.",
+          "access": "Reached both Jackson doors and reversed from the Mason garage and northern entrance. Walked 126.7 m or more each way on Jackson. Also walked 39.4 m or more each way on Mason and 14.0 m or more each way on John."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0006179",
+      "segment": "7529000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "596f4c79a99f5f52b3f2444734e8f2b547db7fe23f761605014c851c6255a7f9",
+      "date": "2025-08-21",
+      "photo": "41842c0248da2eed006c6bd223d78246361089678db81da8df8cc63011e9c17e",
+      "model": "4aa8e3035973594b45e186724ed5c4f450ae7a9f8db36c1bf57265283795bc7a",
+      "yaw": -0.059133,
+      "note": "The ochre corner had a single street door under identical square windows. A strip of photography formed the outer Mason wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-yellow-shutters-mrail",
+        "model": "cb6ac74ab453d9179f30b40cd1c5a4dbb224eacb577c89c958a213f547060c63",
+        "note": "A pair of tall metal galleries crosses the upper window rows above repeated yellow covers and dark transoms."
+      },
+      "view": "Street view from Mason facing the galleries"
+    },
+    {
+      "id": "0006179",
+      "segment": "7529000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "b180e9520ff27c3f010760e3436a1dccabd8ee9428fa150df089fa9241ea1168",
+      "date": "2025-07-16",
+      "photo": "8bf338b29612186f371ce90aadb47c59dc61aafded925d040708c3924582d7ba",
+      "model": "5501774c76774bdfb9ca529bf0013135b58e75330f960de0801d7302a3140d96",
+      "yaw": -0.745591,
+      "note": "The ochre corner had a single street door under identical square windows. A strip of photography formed the outer Mason wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-yellow-shutters-mcorner",
+        "model": "d85f29175c28efd582543e36a2be206dbea82c83074b73425bb8b11db08d05a8",
+        "note": "The shallow yellow garage door is set between the boarded window groups, with rails and a ladder on the upper stories."
+      },
+      "view": "Street view from Mason looking toward John"
+    },
+    {
+      "id": "0006179",
+      "segment": "7529000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "7435de341e90ab8c888a5eb41c12bbd4fa64f45df7943301c917d8914e5d0689",
+      "date": "2025-08-21",
+      "photo": "fb0b20c1009d7c953b02dfa9d2967e7dd7211d84b79e1da6e92480f02bb61de2",
+      "model": "f8cf9b5c79acaec23ffe16973ed37b197871962843c16cee83af4fd841ea6c33",
+      "yaw": 0.663868,
+      "note": "The ochre corner had a single street door under identical square windows. A strip of photography formed the outer Mason wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-yellow-shutters-mjohn",
+        "model": "d02c440ddfe9deeb82647e9e92a26610c7e019aac1ccbb76c81befc6793a47e4",
+        "note": "A high recess occupies the downhill end of the facade. The side windows and small lower openings follow the drop on John. The rear wall remains approximate."
+      },
+      "view": "Street view from Mason at John Street"
+    },
+    {
+      "id": "0006179",
+      "segment": "7529000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "d3279d8ffdd41152ec60216604657b51cb0a2f65518f975bc74368c84bb7ad0b",
+      "date": "2025-07-16",
+      "photo": "3643d0348382216241c086c2b0fed12dc5744f91cd97af343e03ae59936e1105",
+      "model": "7cc629672e7b327f59408bb190e821710fde8e7a474be717b621bd8c0faa0269",
+      "yaw": -0.8035,
+      "note": "The ochre corner had a single street door under identical square windows. A strip of photography formed the outer Mason wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-yellow-shutters-jwest",
+        "model": "a19370470f7b75a2ae69544f56947e63f0e72a57f4b29125792fbab9056b0857",
+        "note": "The deep double entrance is on the downhill side, separated from the yellow panels by a pale pier. The street sign obscures a narrow strip of the corner."
+      },
+      "view": "Street view from Jackson at Mason"
+    },
+    {
+      "id": "0068760",
+      "segment": "7386000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "5bd5cf4968fd63b32f65fc24af93c7e58cd0571a3b9eb1967747a29ef4202dca",
+      "date": "2025-07-16",
+      "photo": "f8856918d6c04041c171dcef1f84228ffd80282b85531f174d86c86116fa716f",
+      "model": "7b6d99d8833e88cd3d56cbe660d787b32f40893320d9a1f52937c1b2c69e64c4",
+      "yaw": -1.545684,
+      "note": "Two pink projections came down to grade, where basement windows hid the arched opening and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-medallions",
+        "model": "fcebddffb1bb2d12d65582f6c52649865cafd83004cca30d839a5f9d6c72476e",
+        "note": "Raised pale bays over a round-headed doorway and inset garage. Added circular reliefs and a low roof rail.",
+        "registration": {
+          "source": "5bd5cf4968fd63b32f65fc24af93c7e58cd0571a3b9eb1967747a29ef4202dca",
+          "x": -120.92,
+          "z": -397.23,
+          "yaw": -1.545684,
+          "recordedX": -125.64,
+          "recordedZ": -398.44
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "fcebddffb1bb2d12d65582f6c52649865cafd83004cca30d839a5f9d6c72476e",
+          "use": "Residential in the city land use record DAGid_76351_20261208. Apartments with an inset vehicle opening.",
+          "roof": "The 2023 USGS returns place the main roof at 65.24 m. Thin high points above the roof are excluded from the main volume.",
+          "windows": "Two tiers of pale angled bays have dark frames and circular reliefs. A shorter row of windows separates the projecting rooms from the garage.",
+          "doors": "An arched entrance sits to the left of a recessed garage and narrow door. Scaffolding partly obscures the doors.",
+          "access": "Approached the arched entrance, garage and narrow door and reversed from each. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0074013",
+      "segment": "7386000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "2e680f19ee4f530bfb57ddf2c2f1f3c4bec17c64b1b6757bc4c63661ad423ee2",
+      "date": "2025-07-16",
+      "photo": "788023e8c4c377983a3cfb1db5c8b77cdbce906b6ef297d11df7c11e90c528fb",
+      "model": "042315efc2a565223901cc8a4e4e3f3bc43757019449794bb3f4451b5bfd6bf4",
+      "yaw": -1.665275,
+      "note": "The two projections ran down to sidewalk level, obscuring the entire stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-gray-flight",
+        "model": "5ce1a41b9c70014c870f039e837a150bbcab1f5c9a9e7740fa7d777a38224faf",
+        "note": "Opened the wide left stair and separated the upper gray bays from two lower sash windows and a basement door.",
+        "registration": {
+          "source": "2e680f19ee4f530bfb57ddf2c2f1f3c4bec17c64b1b6757bc4c63661ad423ee2",
+          "x": -112.32,
+          "z": -396.99,
+          "yaw": -1.665275,
+          "recordedX": -116.88,
+          "recordedZ": -398.41
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "5ce1a41b9c70014c870f039e837a150bbcab1f5c9a9e7740fa7d777a38224faf",
+          "use": "Residential in the city land use record DAGid_76350_20261208. Residential frontage with a shared upper stair.",
+          "roof": "The 2023 USGS returns place the main plane at 66.07 m above a wide recessed flight.",
+          "windows": "Pale horizontal siding surrounds two tiers of projecting windows. The flat pair underneath has a light basement band.",
+          "doors": "The main stair is in a dark square opening on the left. A narrower opening with a grille sits downhill. The upper door leaves remain in shadow.",
+          "access": "Walked to the recessed landing, backed down the stair and checked the downhill door. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0059678",
+      "segment": "7385000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "9b1e376324ebf256cd73d383dfda66a667082057f883182de0a5e5bad34c93dd",
+      "date": "2025-07-16",
+      "photo": "4604d55c18e104a79894d8f54987786a62ec6a2c0f198f52418b831dba0dbf3c",
+      "model": "ad700a134835659a337e88bd83185cfcbeeee588d49c6dfb886a197f3116d8a9",
+      "yaw": -1.612563,
+      "note": "A flat mottled wall with two identical doors replaced the yellow projections and stair.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-yellow-pediments",
+        "model": "d8c8783ccd804708c2644d430d73c0401e73ecc4fad6e6e3a217126e29d0d170",
+        "note": "Restored two yellow bays with small triangular pediments, a guarded lower window and a stair next to a low service panel.",
+        "registration": {
+          "source": "9b1e376324ebf256cd73d383dfda66a667082057f883182de0a5e5bad34c93dd",
+          "x": -106.03,
+          "z": -396.57,
+          "yaw": -1.612563,
+          "recordedX": -110.71,
+          "recordedZ": -398.43
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d8c8783ccd804708c2644d430d73c0401e73ecc4fad6e6e3a217126e29d0d170",
+          "use": "Residential in the city land use record DAGid_76349_20261208. Apartments with a recessed entry on the uphill side.",
+          "roof": "The 2023 USGS returns put the main roof around 65.29 m. The projecting rooms sit above the recessed opening.",
+          "windows": "Gold trim frames the projecting upper windows. Both projections have pediments above their lower panes and a support underneath. Bars cover the broad lower window.",
+          "doors": "The low panel sits to the left of the main stair. The slim railing is omitted. Details inside the shaded entrance are approximate.",
+          "access": "Reached the low panel and the landing, then reversed down the steps. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0079617",
+      "segment": "7385000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "143dbdffe2171b1b200493347eefbe23182cc007b60912766e31afc76f8b7833",
+      "date": "2025-07-16",
+      "photo": "cfc255dda9f977746cd9ab3fb864cd079ccc1ef172ff489df4c8c8ce1ca059ff",
+      "model": "86b9088bd1b23a32b569c671631e4dd40840095a32f5d95d702f9545ec1898a8",
+      "yaw": -1.564772,
+      "note": "A gray rectangular front had two square window pairs and a pale garage door in the wrong position.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-blush-bay",
+        "model": "8ee60472f625b7c3a757942e082709727f55eef65b0c3ed622af9dbcacea9eef",
+        "note": "Added the side stair below an arch, a single projecting window group and a dark garage beside a narrow door.",
+        "registration": {
+          "source": "143dbdffe2171b1b200493347eefbe23182cc007b60912766e31afc76f8b7833",
+          "x": -99.61,
+          "z": -396.69,
+          "yaw": -1.564772,
+          "recordedX": -104.43,
+          "recordedZ": -398.61
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "8ee60472f625b7c3a757942e082709727f55eef65b0c3ed622af9dbcacea9eef",
+          "use": "Residential in the city land use record DAGid_76348_20261208. Home with a street garage and separate pedestrian access.",
+          "roof": "The 2023 USGS returns place the main plane at 62.36 m behind the projecting room.",
+          "windows": "A narrow arched opening and single light flank the blush bay. Its lower black-framed sashes have small projecting boxes.",
+          "doors": "The entrance flight is at the far left. A navy garage and matching narrow door are on the right. The upper end of the stair is estimated.",
+          "access": "Reached the stair landing, garage and side door on separate approaches. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0094979",
+      "segment": "7385000",
+      "baseline": "03e719274c26d173cceaa0e378937462dda40d7c",
+      "source": "925e3c8aa3d4cc2033ff107f75902a079fdfc4df17daa4f52e56dd37d6d12edf",
+      "date": "2025-07-16",
+      "photo": "c58c32937bef62b20ec4084ccf89859161224926c1c0bb98f5c979c88a72c53b",
+      "model": "7a6c57a28a85b9f9ddb2633c74a231c3e69c4b9ab02d41a763702b21d4897285",
+      "yaw": -1.533026,
+      "note": "Two plain rectangular doors replaced the gated entrance and the deeply inset garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-brick-arches",
+        "model": "75309f1c5812587facd682b3acf5a32dcf1311f80d94d03e393e75e2e36df9ff",
+        "note": "Cut the garage into a brick base. Rebuilt the adjoining gate and two bracketed upper bay groups.",
+        "registration": {
+          "source": "925e3c8aa3d4cc2033ff107f75902a079fdfc4df17daa4f52e56dd37d6d12edf",
+          "x": -92.95,
+          "z": -397.4,
+          "yaw": -1.533026,
+          "recordedX": -98.22,
+          "recordedZ": -398.2
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "75309f1c5812587facd682b3acf5a32dcf1311f80d94d03e393e75e2e36df9ff",
+          "use": "Residential in the city land use record DAGid_76347_20261208. Apartments above a garage with a smaller door beside it.",
+          "roof": "The 2023 USGS returns place the roof around 62.13 m. The upper bays begin at about 54.59 m.",
+          "windows": "Two pale bays with light trim and layered cornices project over the brick. A smaller square window sits downhill.",
+          "doors": "The grille on the left has a shallow arch. The garage and a small side door sit behind a separate opening to its right.",
+          "access": "Reached the gate and stepped into the vehicle recess to check the garage and side door. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0086681",
+      "segment": "7385000",
+      "baseline": "03e719274c26d173cceaa0e378937462dda40d7c",
+      "source": "31075d15cea9424922f39606048982952df308181b290c23a3e1dc0ec9976e51",
+      "date": "2025-07-16",
+      "photo": "dc6044664cf795ff8db88ace5ea5c00104eb34a0625bb738aa82997e6aad54a0",
+      "model": "e5ae74b5f6f1d769553db20d293a219cc82fc9cf38e4de2fb127b247061e7bb6",
+      "yaw": -1.740199,
+      "note": "The flat photographic wall showed the gray arched entrance of the adjoining property.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-green-garage",
+        "model": "d81f8980eea49c18c5f79666adbd0b759654594e6fcad77228fbfa10c4aa6b46",
+        "note": "Replaced it with the yellow front, green segmented garage and dark metal gate matched to this parcel.",
+        "registration": {
+          "source": "31075d15cea9424922f39606048982952df308181b290c23a3e1dc0ec9976e51",
+          "x": -83.31,
+          "z": -397.4,
+          "yaw": -1.740199,
+          "recordedX": -88.76,
+          "recordedZ": -398.19
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d81f8980eea49c18c5f79666adbd0b759654594e6fcad77228fbfa10c4aa6b46",
+          "use": "Residential in the city land use record DAGid_76346_20261208. Residential frontage with a garage and two smaller openings.",
+          "roof": "The 2023 USGS returns place the main roof near 61.61 m under the bracketed trim.",
+          "windows": "Two narrow yellow bays carry light molding above and below the sash windows. The base has short contrasting panels.",
+          "doors": "The gated entry sits left of a pale green garage. A thin service opening with a dark transom is on the right.",
+          "access": "Approached the grille, garage and narrow service opening separately. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0091386",
+      "segment": "7385000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "0a86805862476c884d9d8cbfd865da9ae77b5b0ad66f367f670b62452d2a4adc",
+      "date": "2025-07-16",
+      "photo": "5f29c2ce24ae336c765f12f2d11e54d31c81d333a885e751b5b7ce2c03e8def8",
+      "model": "fcafe2cdd152d4947234bc7a3d07d193a6cd1cc025987e6c692cb2a132bfb014",
+      "yaw": -1.699084,
+      "note": "The pale generic wall had two street doors under a high central recess. The gray arched stair and triple doors were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-gray-arch",
+        "model": "ca4dea684dc378b4170bc2bffbc6446b2bcce3819affc84d86f8a576c4f26ad2",
+        "note": "Opened the arched stair to three doors and raised the gray bays above a flat pair of sash windows and exposed basement.",
+        "registration": {
+          "source": "0a86805862476c884d9d8cbfd865da9ae77b5b0ad66f367f670b62452d2a4adc",
+          "x": -76.68,
+          "z": -396.52,
+          "yaw": -1.699084,
+          "recordedX": -82.36,
+          "recordedZ": -398.31
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ca4dea684dc378b4170bc2bffbc6446b2bcce3819affc84d86f8a576c4f26ad2",
+          "use": "Residential in the city land use record DAGid_76345_20261208. Gray apartment front opposite the cable tracks.",
+          "roof": "The 2023 USGS returns put the main roof around 61.60 m. Both bays clear the lower entry level.",
+          "windows": "Two tiers of pale gray bays have white surrounds, darker cap molding and round details between floors.",
+          "doors": "Three glazed entry doors share a flight beneath the left arch. A narrow grille is farther downhill in the basement strip.",
+          "access": "Reached each leaf of the shared stair and the small lower grille, then backed away. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0097136",
+      "segment": "7385000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "593c5b6f5f97abc4da805ab5b85891c3ec8beec267d18d2c752a7991dfe7763d",
+      "date": "2025-07-16",
+      "photo": "3a2ce9954188150a1130602f59f6ad6fa9b3d614ac2043289fdff118a6d1aa1b",
+      "model": "81d920acda717ab07da0cf6c04feb03235987282a43895b3c31f968d1a47c23f",
+      "yaw": -1.647625,
+      "note": "The two bays continued down to separate flush doors. A single arched stair should occupy the right side.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-pink-arch",
+        "model": "6bb90987e14b1db7923fa3842aaf509ec6a2a59b625151296b4cb5f24feb3ba8",
+        "note": "Lifted both projections over a pink base and opened a three-door landing behind a curved right-hand opening.",
+        "registration": {
+          "source": "593c5b6f5f97abc4da805ab5b85891c3ec8beec267d18d2c752a7991dfe7763d",
+          "x": -70.29,
+          "z": -396.46,
+          "yaw": -1.647625,
+          "recordedX": -76.13,
+          "recordedZ": -398.34
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "6bb90987e14b1db7923fa3842aaf509ec6a2a59b625151296b4cb5f24feb3ba8",
+          "use": "Residential in the city land use record DAGid_76344_20261208. Pink apartment building with a shared entry.",
+          "roof": "The 2023 USGS returns put the main roof at 61.11 m with a higher eastern section around 63.85 m.",
+          "windows": "Muted rose trim follows two tiers of sash windows and the left-hand pair below. Short basement lights follow the slope.",
+          "doors": "The recessed right-hand stair has three doors. A small tree in the game partially masks the steps when viewed from across Jackson.",
+          "access": "Reached all three positions on the landing and reversed to Jackson. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0143456",
+      "segment": "7385000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "36618ae663a2533daa4e911960972743f5841ddb0358e88f64e36ca9f5bf112d",
+      "date": "2025-07-16",
+      "photo": "6cba1d8f69fa88d30138c9c415bfffad0d0de6b2ca54e0a7453463cea272c568",
+      "model": "6529ba1639fbac1b8dc4999e4e8cacc721edb17608f08f188d6961c18438228e",
+      "yaw": -1.642433,
+      "note": "A plain flat wall with an off-center entrance omitted the pedimented bay and smaller downhill door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-green-pediment",
+        "model": "fa8f21e47aaa301a67a07e9d776acfbd22be8db9b7482b5ec5d4f25c42454d27",
+        "note": "Built the central bay, dark green bands and lightly inset entrance between a grille and a pale side door.",
+        "registration": {
+          "source": "36618ae663a2533daa4e911960972743f5841ddb0358e88f64e36ca9f5bf112d",
+          "x": -63.84,
+          "z": -397.01,
+          "yaw": -1.642433,
+          "recordedX": -70.23,
+          "recordedZ": -398.37
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "fa8f21e47aaa301a67a07e9d776acfbd22be8db9b7482b5ec5d4f25c42454d27",
+          "use": "Residential in the city land use record DAGid_76343_20261208. Residential frontage with two ground openings.",
+          "roof": "The 2023 USGS returns put the broad main roof near 61.53 m. The uppermost trim is only partly visible through the street tree.",
+          "windows": "Dark triangular trim caps the central sash groups. Narrow white-framed windows flank the bay. Horizontal joints mark the lower story.",
+          "doors": "The central entrance steps back under the bay. A narrower pale door sits on its downhill side.",
+          "access": "Reached the central recess and the downhill door and reversed from both. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0082898",
+      "segment": "7385000",
+      "baseline": "03e719274c26d173cceaa0e378937462dda40d7c",
+      "source": "8d55a6af7504c30950f97564446b68bef71175c931583c1a8bbdd5a86dcdc80e",
+      "date": "2025-07-16",
+      "photo": "7b3a226246a7b8b6237bb8532326bf470d31131e39de7d75a35b7dae906bf484",
+      "model": "08aa65761b96c904fa50a6fd65bee09532033e42cf4d84b3f92e4de8902e7830",
+      "yaw": -1.647416,
+      "note": "A flat white grid with a single narrow door replaced a raised blue projection, balcony rails and broad steps.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-blue-balconies",
+        "model": "c83c7ce14d9e237f8deaa936a21093baec3a3cb705a22c24f4f43cb479798ac9",
+        "note": "Added a square upper projection, two blue balcony fronts and a recessed pair of doors on the uphill side.",
+        "registration": {
+          "source": "8d55a6af7504c30950f97564446b68bef71175c931583c1a8bbdd5a86dcdc80e",
+          "x": -57.16,
+          "z": -397.4,
+          "yaw": -1.647416,
+          "recordedX": -64.05,
+          "recordedZ": -398.36
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c83c7ce14d9e237f8deaa936a21093baec3a3cb705a22c24f4f43cb479798ac9",
+          "use": "Residential in the city land use record DAGid_76342_20261208. Apartments with an elevated entrance and exposed basement.",
+          "roof": "The 2023 USGS returns place the main roof around 60.12 m above the stacked blue balconies.",
+          "windows": "A blue box with white window surrounds flanks two open balconies. A broad multi-pane window sits below. The street tree obscures some upper trim.",
+          "doors": "Paired glazed doors sit at the end of a broad flight. A lower service door and barred basement light are downhill.",
+          "access": "Reached both sides of the landing and the service door and backed away. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0083578",
+      "segment": "7385000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "3690179d9ceff5154c5bf0df0a4162854dc15d40670d2a5fe1e17fb105944530",
+      "date": "2025-07-16",
+      "photo": "e5812d1e66733130f5dcb2433f19978b4435f86ce7a25e65b7d4bec6c3fd26aa",
+      "model": "30a769f18b409d4f76c34b4ca27ef58cc39b2b9de81bdf85fd0e2e2df29a3b2c",
+      "yaw": -1.549755,
+      "note": "A tan front with two isolated dark doors carried upper rooms down to the sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-tan-triple",
+        "model": "81ff99f2e0cb832b52781484a669029c4c8822870d7e1dadfb96fea00dfdb6a2",
+        "note": "Reconstructed the paired tan bays over a recessed flight to three doors, a broad lower window and small downhill openings.",
+        "registration": {
+          "source": "3690179d9ceff5154c5bf0df0a4162854dc15d40670d2a5fe1e17fb105944530",
+          "x": -51.09,
+          "z": -397.14,
+          "yaw": -1.549755,
+          "recordedX": -57.89,
+          "recordedZ": -398.65
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "81ff99f2e0cb832b52781484a669029c4c8822870d7e1dadfb96fea00dfdb6a2",
+          "use": "Residential in the city land use record DAGid_76341_20261208. Residential building with three adjacent entrance leaves.",
+          "roof": "The 2023 USGS returns put the main plane at 59.70 m. The paired bays begin near 52.52 m.",
+          "windows": "Tan projections with pale sashes rise over the entry and a wide flat window. Smaller guarded basement lights follow the slope.",
+          "doors": "Three dark doors share a single wide stair on the left. A separate service door sits further downhill beside two low grilles.",
+          "access": "Reached all three places on the landing and the small service door. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0038673",
+      "segment": "7385000",
+      "baseline": "03e719274c26d173cceaa0e378937462dda40d7c",
+      "source": "24dd65af75a5674f37bdfea531c948dcfc123d8a8dd9b3b3cdfc7a68182aff98",
+      "date": "2025-07-16",
+      "photo": "1424e339f0f33440e098b59c90340f773437247983415ae6ed881f987d8af557",
+      "model": "ee3c46e4dc661e436597ec6be77c230fc089a9660de2d5977acf16741fbe474e",
+      "yaw": -1.385208,
+      "note": "A generic two-story apartment facade replaced the low building, open red gates and curved canopy.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-red-gates",
+        "model": "d3f0cdc7aac4969eecc78c2f69e15dd3bcc35dfcbdb1fb4dd5deb2b2556908f2",
+        "note": "Rebuilt the stepped parapet, dark plinth, red glazing bars and open entry under a mauve canopy. Left the center clear to the doors.",
+        "registration": {
+          "source": "24dd65af75a5674f37bdfea531c948dcfc123d8a8dd9b3b3cdfc7a68182aff98",
+          "x": -44.89,
+          "z": -397.4,
+          "yaw": -1.385208,
+          "recordedX": -51.75,
+          "recordedZ": -398.52
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d3f0cdc7aac4969eecc78c2f69e15dd3bcc35dfcbdb1fb4dd5deb2b2556908f2",
+          "use": "Open space in the city land use record DAGid_76340_20261208. The open-space designation conflicts with a visible low building. Two street angles show a public-facing entrance. The current operator and exact use remain unresolved.",
+          "roof": "The 2023 USGS returns put the broad plane near 52.11 m with higher sections around 54.6 m and 55.03 m. The rear edge is approximate.",
+          "windows": "Tall red-framed side windows rise above a dark strip. Three decorative panels and the stepped front parapet sit above the canopy.",
+          "doors": "A pair of red gates opens onto recessed glazed doors. The curved canopy and gate placement follow a closer August view. The lettering is omitted.",
+          "access": "Walked through the open center to each door and backed out to Jackson. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0098853",
+      "segment": "7385000",
+      "baseline": "03e719274c26d173cceaa0e378937462dda40d7c",
+      "source": "f71f21e596b7b355fd953ee67d4aa89d4f61edb41ed218a3d6eb6f293ab7637a",
+      "date": "2025-07-16",
+      "photo": "a56d0e0d7da7f8cf550242183c5f797a3aa7898778b2b84e1d92b8b3005cb1d3",
+      "model": "e6fecf621e2a1c6fbc71ce05a2f154a3eedc0607c3254064a493d4438850fc55",
+      "yaw": -1.680144,
+      "note": "Two uneven street doors and small isolated windows replaced the white central stair and escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-white-escape",
+        "model": "b53a4bd7ee662869a43a3568fcc4bd5973e0731ee7f29d151676853da9596c49",
+        "note": "Placed the flight between two lower window pairs and raised the bracketed bay groups over the stair.",
+        "registration": {
+          "source": "f71f21e596b7b355fd953ee67d4aa89d4f61edb41ed218a3d6eb6f293ab7637a",
+          "x": -31.88,
+          "z": -397.4,
+          "yaw": -1.680144,
+          "recordedX": -38.91,
+          "recordedZ": -398.13
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "b53a4bd7ee662869a43a3568fcc4bd5973e0731ee7f29d151676853da9596c49",
+          "use": "Residential in the city land use record DAGid_76339_20261208. Apartment building with a single shared stair.",
+          "roof": "The 2023 USGS returns place the main roof about 57.21 m above the survey datum.",
+          "windows": "Pale trim follows two upper bays and two flat lower pairs. A metal escape crosses the narrower central windows.",
+          "doors": "A recessed door sits above the central steps. A lower service panel is on the far right. The narrow yellow gate belongs to the adjacent frontage.",
+          "access": "Reached the landing and lower service panel and reversed. Walked 126.7 m or more each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0023240",
+      "segment": "7385000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "907fe3115009d1b49231343825d2fd4b38d3b44733206e2f8b3082b6282a6367",
+      "date": "2025-07-16",
+      "photo": "b5378701204c07ad217612d846809c5d533a7fb52e57bb7052c40d6356936893",
+      "model": "859dc70123682c1ee914ebd4ed2a8543ea42fc0deacdc4e417ceaca0f1fc1cee",
+      "yaw": -1.614634,
+      "note": "Several flush doors and rectangular walls replaced the gated brick base and the rounded room over Powell.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-powell-round-corner",
+        "model": "f2c285161f78a03693e9af693b715a2448681a008b0522efc5a73e2c61bc251f",
+        "note": "Rebuilt the yellow corner, white upper bays, metal galleries, gated Jackson entry and shuttered Powell frontage.",
+        "registration": {
+          "source": "907fe3115009d1b49231343825d2fd4b38d3b44733206e2f8b3082b6282a6367",
+          "x": -18.59,
+          "z": -396.52,
+          "yaw": -1.614634,
+          "recordedX": -26.08,
+          "recordedZ": -398.16
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f2c285161f78a03693e9af693b715a2448681a008b0522efc5a73e2c61bc251f",
+          "use": "Residential in the city land use record DAGid_76338_20261208. The residential parcel includes a shuttered commercial frontage on Powell. The July 2025 view shows a lease sign. The tenant and interior are unverified.",
+          "roof": "The 2023 USGS returns put the broad roof at 57.46 m. A small higher section rises to about 59.93 m.",
+          "windows": "White sashes and contrasting trim wrap the rounded bay. Metal escape balconies cross the yellow upper floors above reddish masonry.",
+          "doors": "A narrow yellow gate closes the uphill gap. A larger gate sits below the middle projection and another faces diagonally at the corner. Grilles cover the Powell openings.",
+          "access": "Approached the two Jackson gates, the corner and three shuttered sections on Powell. Walked 126.7 m or more each way on Jackson. Also checked 14.7 m or more each way on Powell."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0023240",
+      "segment": "7385000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "ac2ba9521a27916aecb1d36095b150f426f081a1f9bde932a949d287ddfb792c",
+      "date": "2022-06-11",
+      "photo": "432e69812756d4a12dd78bec7b87c411e95ea5649306c6c3510b3b49ed5f24e2",
+      "model": "2f65a1b5a8598234b7d2cf0981caefbadf16fb7de40fe15347b8a256856ce8f3",
+      "yaw": 3.098709,
+      "note": "Several flush doors and rectangular walls replaced the gated brick base and the rounded room over Powell.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-powell-round-corner-pstore",
+        "model": "c39b327f5af407f5d6defc5e082614abff400e9d087c9c134efa59e3eac41a6b",
+        "note": "The 2022 view shows metal grilles, a red awning and projecting sash bays. The awning was absent in July 2025 and is omitted here."
+      },
+      "view": "Street view from Powell facing the shop"
+    },
+    {
+      "id": "0023240",
+      "segment": "7385000",
+      "baseline": "23c5f0166f42b0626065ab68b5099095aaf11b56",
+      "source": "1161b800e696169ff0251236ded2ad2c97b3558932781a21e696b6342c82d2b7",
+      "date": "2025-07-16",
+      "photo": "b6c1dca0b8574bfdf9b2c4c847c10dc5b3288cd810c63892d806278d79d84664",
+      "model": "75df13934749c6dddb0dad0832b2f32e6aa641ce3df2f34fadd16fef4a8ba5dc",
+      "yaw": -2.666831,
+      "note": "Several flush doors and rectangular walls replaced the gated brick base and the rounded room over Powell.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-powell-round-corner-pcorner",
+        "model": "d1fe25a9a47b931597df601ba7fb097c9609b93bc8d824245f03cee27074fd6d",
+        "note": "The later view confirms the rounded corner and shuttered lower windows. A signal masks part of the upper facade."
+      },
+      "view": "Street view from Powell beside the crosswalk"
     }
   ]
 }
