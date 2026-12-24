@@ -137,6 +137,13 @@ For each linked node, record the result of the visual corner and crossing review
 | East Peralta between Samoset and Esmeralda | 1,419 | 2 | Compared twelve buildings on east Peralta, checked 24 stops and returns and walked over 90 m each way. Two passed. |
 | Duncombe Alley at Jackson | 1,419 | 0 | Checked the Duncombe gate from both sides of Jackson, all thirteen adjacent shop approaches and the 42 m alley route with steering. |
 | North of Pacific | 1,419 | 0 | Adjusted four road widths and two crossings. All 476 sidewalk targets passed. Four more junctions passed the curb comparison. |
+| East Franconia south of Samoset | 1,420 | 1 | Checked seven homes and 13 approaches on Franconia. One passed. |
+
+## East Franconia south of Samoset
+
+On [east Franconia south of Samoset](http://127.0.0.1:5175/blocks.html#060750251002006), matched seven homes to September 2016 street views. Reached and backed away from all 13 doors, gates and garages, tested both stairways and walked 52 m each way. One home passed all five checks.
+
+Charcoal shingles ([before](../public/audit/changes/franconiaplanter-before.png), [after](../public/audit/changes/franconiaplanter-after.png)) · Orange clapboard ([before](../public/audit/changes/franconiaochre-before.png), [after](../public/audit/changes/franconiaochre-after.png)) · Mint siding ([before](../public/audit/changes/franconiamint-before.png), [after](../public/audit/changes/franconiamint-after.png))
 
 ## North of Pacific
 

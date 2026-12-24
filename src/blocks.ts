@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002006',
+    image: 'franconiaplanter',
+    title: 'Charcoal shingles',
+    note: 'A pale frame surrounds recessed upper windows above a garage, planter and side door.',
+    id: '0148584',
+    shot: '202146444864820',
+  },
+  {
+    code: '060750251002006',
+    image: 'franconiaochre',
+    title: 'Orange clapboard',
+    note: 'Two barred windows flank the landing beneath white gable trim.',
+    id: '0114118',
+    shot: '272527431267664',
+  },
+  {
+    code: '060750251002006',
+    image: 'franconiamint',
+    title: 'Mint siding',
+    note: 'Two directions of siding, contrasting trim and small vents distinguish this house.',
+    id: '0144724',
+    shot: '1368664033500045',
+  },
+  {
     code: '060750108003003',
     image: 'jonesnorth',
     title: 'Jones at Pacific',

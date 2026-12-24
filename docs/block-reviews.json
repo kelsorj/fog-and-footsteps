@@ -323,5 +323,11 @@
     "checked": "Compared twelve buildings on east Peralta, checked 24 stops and returns and walked over 90 m each way. Two passed.",
     "evidence": "https://www.mapillary.com/app/?pKey=501336944386479",
     "open": "Ten homes need further evidence of upper floors, hidden entrances or work in progress. Confirm the changes since the 2016 images and the remaining perimeter, including both junctions."
+  },
+  "060750251002006": {
+    "name": "East Franconia south of Samoset",
+    "checked": "Checked seven homes and 13 approaches on Franconia. One passed.",
+    "evidence": "https://www.mapillary.com/app/?pKey=202146444864820",
+    "open": "Confirm the six partial fronts including hidden entrances, changes since 2016, houses farther downhill, the Samoset junction and remaining perimeter."
   }
 }

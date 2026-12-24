@@ -418339,6 +418339,212 @@
         "model": "d9de1a6368c3ec776605fbe074ea34bd776a24335a74bf9f14ca360446d266f3",
         "note": "Restored continuous paving under the corrected 756 plaque and through to the next shop. On the east side of the gate the descending rail follows the passage. Walked 42 m each way with steering."
       }
+    },
+    {
+      "id": "0126586",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "e5d6c15cd0ddde731700b862843092017935a23923a3dbfa3cc983b8970cb483",
+      "date": "2016-09-30",
+      "photo": "5570591147005789336f41a36a61595b08741b19559fa0f12fed536b7f48b403",
+      "model": "5772b3ec05eeb8032b5c3dcd4992eeb2fd471a7b24656a623d71539d2ba96845",
+      "yaw": 0.275623530492191,
+      "note": "A flat stucco front with one large right window and a low left door omitted the teal gable, raised porch and timber fence.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-green-cottage",
+        "model": "50ff2fc6ff5fa3f6167ef6b2730fc13dde2b2745043d3c53d27c459152bfcc5d",
+        "note": "Added the teal shingle gable with green rake trim, bracket row, shaded windows, wood fence and blue retaining wall. The second photo shows the fence opening. Parked vehicles and deep shade leave the door, the porch depth and individual steps uncertain. Mapillary views 2915452862109376 and 223715375752283 by bhousel show the front on 30 September 2016. Camera adjustment 2.00 m. USGS 2023 transverse roof medians rise from 70.83 m on the left to 72.54 m near the ridge and fall to 71.35 m on the right. The rear profile is approximate. Reached the porch at (-697.90, 5246.71). Walked back to the start of each approach. Walked more than 52 m both ways on the east Franconia sidewalk, including the bend below Samoset.",
+        "registration": {
+          "source": "e5d6c15cd0ddde731700b862843092017935a23923a3dbfa3cc983b8970cb483",
+          "x": -710.09,
+          "z": 5241.81,
+          "yaw": 0.275623530492191,
+          "photoYaw": 0.275623530492191,
+          "zoom": 1.2,
+          "recordedX": -710.84,
+          "recordedZ": 5243.66
+        }
+      }
+    },
+    {
+      "id": "0114118",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "618515b922a45133ea180854973a4d080c5285685d52e07176385804adbe1a51",
+      "date": "2016-09-30",
+      "photo": "632088114abc4079400fe810802cf12b97a5d7c9515b3291c61a019ae1ce1fc5",
+      "model": "924ca62569fbae7704f95d0abfec5fec45a91d01918cc6a015b182febd4fcdc0",
+      "yaw": 0.4718829381377292,
+      "note": "The old house put a door at ground level on the left and repeated three large flat windows around it. The high central entry, garage, stair and gable were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-ochre-stair",
+        "model": "acd80d7f572d98472aa98e1db254e96bacd1a2d00ebc763285542a582b7e3093",
+        "note": "Built the orange clapboard front with white rake trim, two barred windows around the high entry, a lower light, a right garage, planter and two stair runs. The outer wall and cars hide the turn. The exact tread layout and the door behind the grille need a closer view. Mapillary views 272527431267664 and 291246002590540 by bhousel show the front on 30 September 2016. Camera adjustment 2.69 m. USGS 2023 transverse roof medians rise from 72.65 m on the left to 74.42 m near the ridge and fall to 72.60 m on the right. The rear profile is approximate. Reached the stair at (-703.35, 5252.57), garage at (-705.56, 5253.33). Walked back to the start of each approach. Walked more than 52 m both ways on the east Franconia sidewalk, including the bend below Samoset.",
+        "registration": {
+          "source": "618515b922a45133ea180854973a4d080c5285685d52e07176385804adbe1a51",
+          "x": -713.57,
+          "z": 5246.89,
+          "yaw": 0.4718829381377292,
+          "photoYaw": 0.4718829381377292,
+          "zoom": 1.075,
+          "recordedX": -711.49,
+          "recordedZ": 5248.59
+        }
+      }
+    },
+    {
+      "id": "0144724",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "8bf4c3b5bad2c7d567fe3d3ad3e80f4e46e720f5d85173cc35e52e4e9e0639c2",
+      "date": "2016-09-30",
+      "photo": "a3ca0cbbb38f463edabf89a49ab0020c3ae408240067dfd0a0a50df8a26aeb99",
+      "model": "a9462624e016713f94b02e25fb5dde9b1e38a6c63bc60af200c3ed0adcac07fa",
+      "yaw": 0.6712842480472556,
+      "note": "The pink masonry wall had two dark square upper windows and a flush blue door. The salmon garage and right recess were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-mint-vents",
+        "model": "7d0c6b1eb064d8cca715d5f99ceb6abae944beda4d4364bfd3752ff9fa5cf752",
+        "note": "Restored the mint horizontal and vertical siding, small outer ventilators on the upper sliders, salmon double-leaf garage, stone base, screened sidelight and recessed warm door with four high lights. The alternate view shows the upper panels. Vehicles hide the lower entry. Mapillary views 1368664033500045 and 3011061755847463 by bhousel show the front on 30 September 2016. Camera adjustment 3.81 m. The 2023 USGS main roof median is 72.61 m from 46 returns. Front and rear samples agree within 11 cm. The modeled front cap reaches 72.80 m. Reached the entry at (-708.50, 5260.40), garage at (-707.19, 5256.47). Walked back to the start of each approach. Walked more than 52 m both ways on the east Franconia sidewalk, including the bend below Samoset.",
+        "registration": {
+          "source": "8bf4c3b5bad2c7d567fe3d3ad3e80f4e46e720f5d85173cc35e52e4e9e0639c2",
+          "x": -716.57,
+          "z": 5251.58,
+          "yaw": 0.6712842480472556,
+          "photoYaw": 0.6712842480472556,
+          "zoom": 1.09,
+          "recordedX": -713.04,
+          "recordedZ": 5253.01
+        }
+      }
+    },
+    {
+      "id": "0144508",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "833ff78fe83c73a0571c4982fff2e84a2826a8e9c34baf52f9f757ad60945de0",
+      "date": "2016-09-30",
+      "photo": "b4a481fdff366d571ab6c40f60a5d43a8dbfa22a92077689cd066c0378cbf64c",
+      "model": "d70fae2bc96bde8f323642a7d6df010e0939ff6c35c5fe3ff15b51a9dcae5e1e",
+      "yaw": -0.07362539147783953,
+      "note": "The light stone wall had a centered door and two ground windows in place of a wooden garage and a narrow recessed right entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-slate-wood",
+        "model": "d04e61092c6bd6b62e9bb0cd144125756683aacea556a1c0a97aca3ead3940d5",
+        "note": "Built the two wide white slider groups with blinds and the projecting slate upper floor. Added the horizontal wood garage, two wall lights and recessed entry beside a narrow white light. Shadow and a car obscure the door. Mapillary views 1236509480128115 and 3011061755847463 by bhousel show the front on 30 September 2016. Camera adjustment 1.89 m. The 2023 USGS main roof median is 72.51 m from 41 returns. Front and rear samples agree within 11 cm. The modeled front cap reaches 72.68 m. Reached the entry at (-712.22, 5267.96), garage at (-710.50, 5262.88). Walked back to the start of each approach. Walked more than 52 m both ways on the east Franconia sidewalk, including the bend below Samoset.",
+        "registration": {
+          "source": "833ff78fe83c73a0571c4982fff2e84a2826a8e9c34baf52f9f757ad60945de0",
+          "x": -723.69,
+          "z": 5264.7,
+          "yaw": -0.07362539147783953,
+          "photoYaw": -0.07362539147783953,
+          "zoom": 1.16,
+          "recordedX": -722.42,
+          "recordedZ": 5266.1
+        }
+      }
+    },
+    {
+      "id": "0151498",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "fa8245f71b07612a7e4723849e24abcfb0c8652e9fe3a53e2ef9cc41229da6c9",
+      "date": "2016-09-30",
+      "photo": "9989a469c3293cdbbfe5eaa33348386526f44b6a82b101effef1a231b2f26b44",
+      "model": "d29a558be6fffebf7e88123aa4c7ff324bfbb0108c91c05d9b6cab13174ba9a8",
+      "yaw": 0.354631152413458,
+      "note": "The pink masonry facade had three small upper openings and a flush green door. It lacked the tan siding, garage and iron grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-tan-fans",
+        "model": "b43de3d2b847758bc41b8e782276fc554e0ef832685ca18f13cb12fb2099dca1",
+        "note": "Restored tan lap siding, two dark three-part windows, warm stonework, twin garage fanlights, a screened lower light and the right iron gate. The inner door is obscured. Mapillary views 826157404921867 and 805873993379711 by bhousel show the front on 30 September 2016. Camera adjustment 0.89 m. The 2023 USGS main roof median is 72.61 m from 41 returns. Front and rear samples agree within 11 cm. The modeled front cap reaches 72.73 m. Reached the gate at (-716.15, 5273.97), garage at (-714.04, 5269.98). Walked back to the start of each approach. Walked more than 52 m both ways on the east Franconia sidewalk, including the bend below Samoset.",
+        "registration": {
+          "source": "fa8245f71b07612a7e4723849e24abcfb0c8652e9fe3a53e2ef9cc41229da6c9",
+          "x": -726.58,
+          "z": 5267.11,
+          "yaw": 0.354631152413458,
+          "photoYaw": 0.354631152413458,
+          "zoom": 1.246,
+          "recordedX": -725.93,
+          "recordedZ": 5267.72
+        }
+      }
+    },
+    {
+      "id": "0150570",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "3570325f91e39e1083f6c347a93dc1a136cf929af382842f926e6776a956fd6f",
+      "date": "2016-09-30",
+      "photo": "ca48b4d005bae5d5fd6840a6ea609c0a7ce524b9bca17be5fa5613d26603f780",
+      "model": "f1c8006daf21fb3a6593d6acc0c3855005ffb4e7a8a47abef99e34eea5f42dbf",
+      "yaw": 0.4416661627520737,
+      "note": "Three raised dark windows and a blue flush door replaced the pale yellow upper panels, white band, yellow garage and iron entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-yellow-iron",
+        "model": "9911afed25dae34e5317d523fd90a8e4a53874f2e5bb08ab29391039453ed150",
+        "note": "The alternate view clears the vehicle in front of the yellow paneled garage. Added the yellow upper face, two white-framed window groups with curtains, a broad white band and decorative right grille. The grille obscures the inner door. Mapillary views 4144502335670093 and 1551415498393975 by bhousel show the front on 30 September 2016. Camera adjustment 1.54 m. The 2023 USGS main roof median is 72.48 m from 43 returns. Front and rear samples agree within 11 cm. The modeled front cap reaches 72.69 m. Reached the gate at (-719.54, 5280.77), garage at (-717.35, 5276.61). Walked back to the start of each approach. Walked more than 52 m both ways on the east Franconia sidewalk, including the bend below Samoset.",
+        "registration": {
+          "source": "3570325f91e39e1083f6c347a93dc1a136cf929af382842f926e6776a956fd6f",
+          "x": -728.81,
+          "z": 5273.27,
+          "yaw": 0.4416661627520737,
+          "photoYaw": 0.4416661627520737,
+          "zoom": 1.19,
+          "recordedX": -727.38,
+          "recordedZ": 5273.85
+        }
+      }
+    },
+    {
+      "id": "0148584",
+      "segment": "5787000",
+      "angle": 4,
+      "baseline": "f50591ffb4f3f43ad4765f03ad2656edd9a2577e",
+      "source": "6d8c8464e895a1482fa6c409f1765e5c44349cd726a0228c84fb48fc695cd695",
+      "date": "2016-09-30",
+      "photo": "b31e12fe4c5213a5c3c1c09d15d0f3027fd4eeb202b8f16724a7a41a4914cc45",
+      "model": "e94a20e83f3298334e8bb21fa81aba421b296c58a54f70fc8986356b43e3c3c5",
+      "yaw": 0.24345387489454695,
+      "note": "The cream masonry facade with three high windows and a flush door lacked the dark shingled upper floor, charcoal garage and recessed right entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "franconia-shingle-planter",
+        "model": "c3ddd572d0d52d828dfdd6ad39fc61e98f84546e1f94d6eb2780086e6c7ef4d9",
+        "note": "Rebuilt the white projecting frame around the charcoal shingles, two dark sliders, vented garage, black planter, recessed door and tall sidelight. The approach now rises from pavement near 66.31 m to a modeled 66.51 m threshold, between local returns of 66.48 and 66.54 m. The shingle pattern and planting are approximate. Mapillary views 202146444864820 and 4144502335670093 by bhousel show the front on 30 September 2016. Camera adjustment 2.04 m.",
+        "registration": {
+          "source": "6d8c8464e895a1482fa6c409f1765e5c44349cd726a0228c84fb48fc695cd695",
+          "x": -733.32,
+          "z": 5281.95,
+          "yaw": 0.24345387489454695,
+          "photoYaw": 0.24345387489454695,
+          "zoom": 1.294,
+          "lowRise": true,
+          "recordedX": -731.42,
+          "recordedZ": 5282.69
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c3ddd572d0d52d828dfdd6ad39fc61e98f84546e1f94d6eb2780086e6c7ef4d9",
+          "use": "Residential DAGid_26098_20261208. Two-level home with an integrated garage on the east side of Franconia.",
+          "doors": "A charcoal garage with two low vents sits left of a black planter. The right recess has a dark horizontal-panel door and tall narrow glazing above a white sill to its left.",
+          "windows": "Two broad black-framed upper sliders have narrow outer panes. Dark textured shingles surround them inside the projecting white frame, above a deep white horizontal band.",
+          "roof": "The 2023 USGS main roof median is 72.40 m from 43 returns. Front and rear samples agree within 11 cm. The modeled front cap reaches 72.50 m.",
+          "access": "Reached the entry at (-722.34, 5288.36), garage at (-720.66, 5283.48). Walked back to the start of each approach. Walked more than 52 m both ways on the east Franconia sidewalk, including the bend below Samoset."
+        }
+      }
     }
   ]
 }
