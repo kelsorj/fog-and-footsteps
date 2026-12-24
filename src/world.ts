@@ -1,3 +1,4 @@
+import { phoenixPaving, phoenixSteps, phoenixTrees } from './phoenixTerrace'
 import { bakerHeight, bakerStair, bakerTree, gradeBaker, paintBaker } from './bakerStair'
 import { lyonGates } from './lyonGates'
 import { gradeLyon, lyonHeight, lyonSteps, paintLyon } from './lyonSteps'
@@ -380,6 +381,7 @@ import { nobRow5, nobRow5Site } from './nobRow5'
 import { nobRow4, nobRow4Site } from './nobRow4'
 import { pacificRow, pacificRowSite } from './pacificRow'
 import { pacificNext, pacificNextSite } from './pacificNext'
+import { pacificNext2, pacificNext2Site } from './pacificNext2'
 import { nobRow3, nobRow3Site } from './nobRow3'
 import { nobRow2, nobRow2Site } from './nobRow2'
 import { nobRow, nobRowSite } from './nobRow'
@@ -654,6 +656,7 @@ function groundTexture(
   }
   if (z === 6750 && (x === -5250 || x === -5500)) brightonGround(g)
   paintWalkways(g, block.details)
+  if (x === -500 && z === -500) phoenixPaving(g)
   if (x === -3250 && z === -750) {
     paintLyon(g)
     paintLower(g)
@@ -947,6 +950,7 @@ function architecture(
         nobRow4(batch, item, near, near && nobRow4Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         pacificRow(batch, item, near, near && pacificRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext(batch, item, near, near && pacificNextSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        pacificNext2(batch, item, near, near && pacificNext2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         nobRow3(batch, item, near, near && nobRow3Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         nobRow2(batch, item, near, near && nobRow2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         nobRow(batch, item, near, near && nobRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -2021,8 +2025,8 @@ export class CityWorld {
                 x === -331.7 && z === -210.9 ? [-337.63, -210.9] : [x, z])
               // Washington west of Taylor. Move the trunk beside the gable
               // and clear the duplicated planting in front of the red door.
-              : key === '-2_-2' ? trees.filter(([x, z]) => x !== -346.1 || z !== -308.7)
-                .map(([x, z]): Point => x === -373.3 && z === -307.8 ? [-369.15, -307.8] : [x, z])
+              : key === '-2_-2' ? phoenixTrees(trees.filter(([x, z]) => x !== -346.1 || z !== -308.7)
+                .map(([x, z]): Point => x === -373.3 && z === -307.8 ? [-369.15, -307.8] : [x, z]), data.t)
               : key === '-37_19' ? sloatCafeTrees(trees)
               // Match the planted edges of the driveways on east 44th.
               : key === '-36_7' ? trees.map(([x, z]): Point =>
@@ -2287,6 +2291,7 @@ export class CityWorld {
       data.details,
       (cut) => {
         houseCuts(x, z, cut)
+        if (x === -500 && z === -500) cut([-373.89, -496.43], [-373.9, -494.14], 2.285)
         if (x === -3250 && z === -1000) cut([-3226.4, -802], [-3226.65, -795], 3.25)
         // The end garage west of the arched entries faces Yorba, despite the 39th Avenue address.
         if (x === -8750 && z === 5000) cut([-8598.4, 5078.3], [-8598.01, 5084.66], 1.48)
@@ -2511,6 +2516,7 @@ export class CityWorld {
       )
       if (key === '-38_19' || key === '-37_19')
         block.colliders.push(...zooFront(b, key === '-38_19', this.player, block.owned))
+      if (key === '-2_-2') block.colliders.push(...phoenixSteps(b, this.player))
       if (data.details) {
         stairways(b, data.details.paths, x, z, data.r)
         stairGardens(b, data.details.stairGardens, x, z)
@@ -2533,6 +2539,13 @@ export class CityWorld {
     }
     if (near) {
       const limits = canopyLimits(this.planting.young?.[key]) ?? new Map<string, number>()
+      if (key === '-2_-2') {
+        limits.set('-380.8,-496.06', 0.45)
+        for (const x of [-365.4, -337.7, -310.7, -317.3, -322.4, -328.1])
+          limits.set(x + ',-496.06', x === -337.7 ? 0.65 : 0.85)
+        for (const tree of ['-374.7,-489.8', '-374.7,-486.2', '-371.9,-486.1', '-371.9,-489.5'])
+          limits.set(tree, 0.65)
+      }
       if (key === '0_-2') nobRow6Canopies(limits)
       if (key === '-2_-1') {
         limits.set('-337.63,-210.9', 0.47)

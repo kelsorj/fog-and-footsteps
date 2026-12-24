@@ -415940,6 +415940,468 @@
         }
       },
       "angle": 4
+    },
+    {
+      "id": "0049946",
+      "segment": "10140000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "531df6047b67e728c5138879678be60577a49a7bc4fd83f1ba116b04ff97403c",
+      "date": "2022-06-09",
+      "photo": "16d6896bdd4ad9c4d4ed4523f36e41038c2209b19c2857c29466d916971f8d8c",
+      "model": "0d14d576d6a38be3bd690ccc79eb50a6edc9ae53b08abac94d02c2b306302860",
+      "yaw": 1.5029657651324206,
+      "note": "The repeated gray walls had three doors at grade, including one below each projecting room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-a1",
+        "model": "e74f11914806591ccaea4f20e48b5932bff478b88adc7f9dde7bc85dcce62297",
+        "note": "The brown house now has a central raised arch between a service door and dark garage. Both bow windows stop above the lower sash. The parked car hides the first steps and stair depth is estimated."
+      },
+      "view": "Street view from Pacific facing the tall arch"
+    },
+    {
+      "id": "0049946",
+      "segment": "10140000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "3d333934fa4cf81b6e4f3e1c4b71ff02260f995c1a29b24c2130da38b37d3bb8",
+      "date": "2021-08-10",
+      "photo": "403ccd919010938c80d48491a5ef8f0fb0731cd8d4564e99235a65cb7cb2c4bf",
+      "model": "d0ef7082d261ceec1ff1414c150adc5a983d5592154722a01eb604f63d1e0136",
+      "yaw": 0.819274929971459,
+      "note": "The full-height projections hid the stair, pale molding and brown garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-a2",
+        "model": "917e745aa9884a14ecf86fb25c99eb04c2b9f4d8496f044a023f9e90366a95d2",
+        "note": "The two tall curved bays and cream bands now span the upper floors. The long stair is recessed into the lower wall. The landing and ornamental carving are simplified.",
+        "registration": {
+          "source": "3d333934fa4cf81b6e4f3e1c4b71ff02260f995c1a29b24c2130da38b37d3bb8",
+          "x": -413.06,
+          "z": -505.54,
+          "yaw": 0.819274929971459,
+          "recordedX": -413.06,
+          "recordedZ": -505.54
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "917e745aa9884a14ecf86fb25c99eb04c2b9f4d8496f044a023f9e90366a95d2",
+          "use": "City parcel DAGid_76456_20261208 is residential. The brown house uphill of the striped garage has a single garage of its own.",
+          "roof": "Two rounded upper floors stand above a plain residential floor and the darker base. The flat roof at the front has a 2023 USGS median of 92.05 m.",
+          "doors": "A narrow service door is downhill of the stair under the tall arch. The garage occupies the uphill end. The depth of the entrance is approximate.",
+          "windows": "Two bowed stacks with cream bands project above a narrow light and a pair of larger windows.",
+          "access": "Walked and ran both directions under the bows. Climbed to the upper entrance and approached the service door and garage, then returned from each."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0111624",
+      "segment": "10140000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "0c51fbf76083c1705699413f879ae28d5f715f246c013df1629584a16e83292b",
+      "date": "2021-08-10",
+      "photo": "f34c24c0112fdf6f1dacc38b6a39176f778606c8010b53986e1a5799fa5fad45",
+      "model": "f65b66773f6159886264beaee875ca8dceee5627dec33b233be29770a6129b1f",
+      "yaw": 1.2128820956683184,
+      "note": "A green brick front had three separate upper windows and a flush door, without the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-b0",
+        "model": "9309cd32a2cee63f7fdbe1d77e7d20720c64f242d25da3201529bc16eeeb6cfc",
+        "note": "Two horizontal window bands run across plain gray stucco. A striped garage separates the glazed entry from an uphill pier with a small sign.",
+        "registration": {
+          "source": "0c51fbf76083c1705699413f879ae28d5f715f246c013df1629584a16e83292b",
+          "x": -398.63,
+          "z": -505.17,
+          "yaw": 1.2128820956683184,
+          "recordedX": -398.63,
+          "recordedZ": -505.17
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "9309cd32a2cee63f7fdbe1d77e7d20720c64f242d25da3201529bc16eeeb6cfc",
+          "use": "City parcel DAGid_76457_20261208 is residential. The gray house stands between the rounded bays and the square dark-framed windows.",
+          "roof": "Two floors above the garage end in a flat roof at the 2023 USGS front median of 87.66 m.",
+          "doors": "A recessed glazed entry stands beside the striped garage. A small sign faces the street. The narrow service panel faces into the garage recess.",
+          "windows": "The plain gray front has a lower band of broad windows and an upper strip of six smaller openings, all with white frames.",
+          "access": "Walked and ran past the frontage both ways. Approached the glazed entrance, garage and inset side panel separately and returned to the sidewalk."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0111624",
+      "segment": "10140000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "a1f48e45f6cee022391883d26b831aff724d67205f03e4358b70a57e6304fd50",
+      "date": "2021-08-10",
+      "photo": "71c17b0407d68720aa1f0e2db780e61acadadd7f9553ce4649b0df6e4a7b3d35",
+      "model": "5ecc3b6ed7c53a22f227b37c2b48225bef00e9188e075d78678cba38d8c2f1bc",
+      "yaw": 2.0059886203183845,
+      "note": "No recessed pedestrian entrance or striped door was visible under the repeated lights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-b1",
+        "model": "39a737ef61b7925fc74358e175afa0938c56a800b29a6c94089627c0c988b3d3",
+        "note": "The garage and glazed entrance are set back independently. A small glazed panel faces downhill inside the garage recess. Its depth is estimated."
+      },
+      "view": "Street view from Pacific looking uphill toward the striped door"
+    },
+    {
+      "id": "0136236",
+      "segment": "10140000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "a1f48e45f6cee022391883d26b831aff724d67205f03e4358b70a57e6304fd50",
+      "date": "2021-08-10",
+      "photo": "ae297242f2e265ea44db53301569d9a6b5e79173a76158dee4608d1b82586908",
+      "model": "240648a1c4eb928334621c24b3edd71391490b1a72813f39d8df8fb70feffd80",
+      "yaw": 1.3171860265094373,
+      "note": "A flat gray house had a single door below the downhill windows. Neither the ornamental iron gate nor the garage was present.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-c0",
+        "model": "66619b5aedc288d8b642ed5910652080a4321215b29306d9e733f7ed7a04976b",
+        "note": "Two shallow square bays now project only at the upper floor. The pale barred arch is uphill of the black garage. The iron pattern is simplified.",
+        "registration": {
+          "source": "a1f48e45f6cee022391883d26b831aff724d67205f03e4358b70a57e6304fd50",
+          "x": -389.83,
+          "z": -505.62,
+          "yaw": 1.3171860265094373,
+          "recordedX": -389.83,
+          "recordedZ": -505.62
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "66619b5aedc288d8b642ed5910652080a4321215b29306d9e733f7ed7a04976b",
+          "use": "City parcel DAGid_156701_20261208 is residential. The light house with a high gate and dark garage sits just uphill of the green gate.",
+          "roof": "Two square upper bays end beneath dark trim. The 2023 USGS front roof median is 86.58 m. A smaller raised structure farther back reaches 89.29 m.",
+          "doors": "A dark garage stands downhill of a high pale gate with a rounded head. The gate marks the visible limit of the entry.",
+          "windows": "The upper floor has two shallow square bays with paired dark sashes and smaller upper lights. A single broad divided window sits above the garage.",
+          "access": "Walked and ran beneath the projecting rooms both ways. Reached the barred gate and the garage and returned from each."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0136236",
+      "segment": "10140000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "195782debc0fbe927c4a11cea7afae1ea0c21f6d19c3514379579ece075ce32e",
+      "date": "2022-06-09",
+      "photo": "f2ea2999b6551fc0f6e18419c90d2e29072fd4b29a2aed03be5ec37adacd7a1e",
+      "model": "97b731ac939c2afc5cba6a310554d7d410c3268ad84288dc280b62f64806f734",
+      "yaw": 1.6791604122978372,
+      "note": "Repeated square openings missed the broad window above the garage and the dark top trim.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-c1",
+        "model": "a73ca2850c8e2254e6c612bf92fec6f887123d8f9e0069b3667f8c7fc98bdf4a",
+        "note": "Raised the projecting windows and added a dark cornice. The decorative gate closes the uphill approach. No stair layout is assumed behind it."
+      },
+      "view": "Street view from Pacific facing the two square bays"
+    },
+    {
+      "id": "0083884",
+      "segment": "10413000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "d00cb28953ee295d72dd3da9827b030c8cbf49de3bd9452aa8ff793041488f16",
+      "date": "2021-08-10",
+      "photo": "fb67f806d12f159da5ca553cc61e90b9308cefd693f114910a7c23451eb25ba6",
+      "model": "0ce2f06126aa2f2e7271ba88d4b3eb11e308483bbff13dc22971910b2ab7f186",
+      "yaw": 1.821406829454533,
+      "note": "The ground floor had two flush doors and a projecting wall in place of the garage. A large tree obscured the entry.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-d1",
+        "model": "a4fc338eb62fd19926f3e9ea1a193a43623dcec997c70a1ef666a4e9ac9e7047",
+        "note": "The white garage now sits below the paired windows. A pale rectangular surround and metal gate mark the entrance beside the smaller tree."
+      },
+      "view": "Street view from Pacific opposite the garage west of Phoenix Terrace"
+    },
+    {
+      "id": "0083884",
+      "segment": "10413000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "a1f48e45f6cee022391883d26b831aff724d67205f03e4358b70a57e6304fd50",
+      "date": "2021-08-10",
+      "photo": "0ed3a1d1bde2dd5719c9685f60385b737847d0a2de52d1f4f83222d1f6523936",
+      "model": "a7ea1541c0034d1be78783769bc7c98a4fd2954eb40be25a0cd02f536bfda89b",
+      "yaw": 0.7997925626220593,
+      "note": "Two tall door towers reached the walk instead of one short bay over the garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-d2",
+        "model": "19bb9ff0d44832adb019da499f6d68e0a7bddd1be2459aba7b4bf33caaa60ea2",
+        "note": "The upper corner projects above a pair of windows. The green grille and pale trim mark the uphill entrance. The parked car masks part of the garage from here.",
+        "registration": {
+          "source": "a1f48e45f6cee022391883d26b831aff724d67205f03e4358b70a57e6304fd50",
+          "x": -389.83,
+          "z": -505.62,
+          "yaw": 0.7997925626220593,
+          "recordedX": -389.83,
+          "recordedZ": -505.62
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "19bb9ff0d44832adb019da499f6d68e0a7bddd1be2459aba7b4bf33caaa60ea2",
+          "use": "City parcel DAGid_76465_20261208 is residential. The pale house with the green gate stands on the west side of Phoenix Terrace.",
+          "roof": "One upper room projects above the garage side. The 2023 USGS front median of the flat roof is 85.64 m.",
+          "doors": "A high green grille with a pale frame closes the entrance uphill of the white garage.",
+          "windows": "The upper bay projects above paired sash windows and the upstairs pair over the gate sits flush. Smaller lights turn onto the alley.",
+          "access": "Walked and ran past the corner both ways. Approached the green gate and garage independently and returned to the sidewalk."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0092675",
+      "segment": "10413000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "d00cb28953ee295d72dd3da9827b030c8cbf49de3bd9452aa8ff793041488f16",
+      "date": "2021-08-10",
+      "photo": "aef955edc8d6b7868b3d6ad4370a9fdd770aeb2bc79e52b21bfb3b0a0765744c",
+      "model": "1d8a632d077c57796ebe32a055dc4bcc398841edd509129e023aa17566818a19",
+      "yaw": 0.7918432898200248,
+      "note": "The gray corner had a single flat door where the yellow garage should face Pacific.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-e1",
+        "model": "bc2dfe37c287a998dca35621d9c38becdddc8ecc22681640657b2e0231d5b2f8",
+        "note": "Added the upper corner bay, a red cornice band and narrow lights along Phoenix. The tree hides the opposite end of the frontage."
+      },
+      "view": "Street view from Pacific looking downhill along the east corner of Phoenix Terrace"
+    },
+    {
+      "id": "0092675",
+      "segment": "10413000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "faab89316071eeb8ca72c55fe3f838083d9e22a2ceaa73881d72149c9f80672b",
+      "date": "2022-06-09",
+      "photo": "01c552c9e7d1d82788d745e6e6af63711b6d517e9d27ac4484bdda1ec06d9ca6",
+      "model": "44dd33a1b7ffe6b9a0080fc16b61a0445b4bad49da41904794497f3726bb0991",
+      "yaw": 1.9826586321107251,
+      "note": "A plain wall and a narrow projection replaced the garage and the entry beside its neighbor.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-e2",
+        "model": "7da27aba035ff7ac768d224bf83077f6b9664abd385020ae4e241265a0a21074",
+        "note": "The yellow garage and staircase are separate from the adjoining gray-green house. The tree and parked car obscure the entrance and its upper landing remains approximate."
+      },
+      "view": "Street view from Pacific facing the yellow and gray-green stairs"
+    },
+    {
+      "id": "0120396",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "faab89316071eeb8ca72c55fe3f838083d9e22a2ceaa73881d72149c9f80672b",
+      "date": "2022-06-09",
+      "photo": "209bc164edd3a0e4d74727540fc5ee8cf8db006d7e58db3428b1e51a8241f93c",
+      "model": "4fc146f8d5a0151a1becaeff7e412fa93d47b7482bc6ee68a27aab3a5c02ff77",
+      "yaw": 1.2954087892108006,
+      "note": "A flat wall photograph showed part of the entrance, but the steps had no depth and the bay extended to the sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-f0",
+        "model": "cd02bbcaf87441ade8ff132f36e292efab163772e9e70737b1d1db26e3b228d0",
+        "note": "The staircase and upper landing now sit inside the front wall. A single bay projects above paired sash windows and the garage.",
+        "registration": {
+          "source": "faab89316071eeb8ca72c55fe3f838083d9e22a2ceaa73881d72149c9f80672b",
+          "x": -362.27,
+          "z": -505.86,
+          "yaw": 1.2954087892108006,
+          "recordedX": -362.27,
+          "recordedZ": -505.86
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "cd02bbcaf87441ade8ff132f36e292efab163772e9e70737b1d1db26e3b228d0",
+          "use": "City parcel DAGid_76467_20261208 is residential. The gray-green house and its yellow neighbor have separate flights of stairs.",
+          "roof": "Two residential floors stand above the low garage. The front roof has a 2023 USGS median of 83.54 m.",
+          "doors": "A separate narrow service door and panel garage lie downhill of a deep stair to the dark front door.",
+          "windows": "A single upper bay projects above two sash windows, with a second pair on the flat wall above the stair. The trim is cream.",
+          "access": "Walked and ran beneath the upper room both ways. Climbed to the recessed landing, approached the service door and garage, and returned from each."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0120396",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "3039cac50636bcf0bcdf8dae1c164077420a1de910b34a06c6f001aec02811af",
+      "date": "2022-06-09",
+      "photo": "4755a2384df9d1169bd1f4b7b5ebdcb4d028dddcaf7fd0788b30b897fa148273",
+      "model": "0db5eea6c4bb046e9b304634422a22676253af4fccf2d3356d3b8e221e8c18a9",
+      "yaw": 1.9543238427518876,
+      "note": "A narrow tower occupied the space over the garage and the short service door was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-f1",
+        "model": "2260c822e0749901cdf6e387b23217737b8c06bd7ab66fcead70979f65d9daef",
+        "note": "The cream garage and small door are set below the two windows. The gray stair leads to its own dark entry. The stair rail and relief are simplified."
+      },
+      "view": "Street view from Pacific looking uphill at the adjoining flights"
+    },
+    {
+      "id": "0120184",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "3039cac50636bcf0bcdf8dae1c164077420a1de910b34a06c6f001aec02811af",
+      "date": "2022-06-09",
+      "photo": "ee895ed5a18dda56d3ecaa13cf4bb9b913db1d4c374224d535ccae5a18372c64",
+      "model": "8fb85b60fcfb5b32a0d2c30299dcb19756aaafe05333d2bc91fd850c680361ac",
+      "yaw": 1.348862419560525,
+      "note": "The photograph on a flat wall had no usable clearance under the projecting upper room.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-g0",
+        "model": "719444f6a091547453345e52d9891969eaea8ee729e6b73194105ce477fce465",
+        "note": "Raised the wide room over the garage and gave the corner windows separate returns. The garage is reachable. The entrance on the passage side is unclear."
+      },
+      "view": "Street view from Pacific facing the broad white garage"
+    },
+    {
+      "id": "0120184",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "083b22fb27b05d2725307ef395e97749add716f23b9024a2d33296ad3e89bfb6",
+      "date": "2021-08-10",
+      "photo": "35186ffe2af34054b95f2ed2a7e7437da398608623c44d05db6a098246fb3adf",
+      "model": "ef3880729594efc333855e179608f96f1abf932bbe7631e23c0f82a665e75814",
+      "yaw": 0.7454194762741572,
+      "note": "The dark side windows and projecting upper corner were merged with a flat image.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-g3",
+        "model": "ede3f87fb1435ef58952e2def2d4b22da36ffc7cc28e6b68bed84000255c88ee",
+        "note": "The garage now has four panels below a white stack with narrow black corner glazing. The wall facing the passage still needs a closer view."
+      },
+      "view": "Street view from Pacific across the gray-green bay toward the white house"
+    },
+    {
+      "id": "0119404",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "bf3d82e71188d5d600747fa9f881b8fc76133dffeda1a1a8282389f0af4d0207",
+      "date": "2022-06-09",
+      "photo": "026276f5dc65b31ed0e2e092ae380c72bb274988fe0fae5069747aa98f64f190",
+      "model": "5d4d33612bee96e7f5eda9a11b5b68869f66a96f80d86a2f22266a147927f7d2",
+      "yaw": 1.5746722763775802,
+      "note": "The flat brown house lacked a separate garage, arched stair and both upper bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-h0",
+        "model": "ea4672fcab94b6cf192004a336f7a61dca26caac96500c694b99056d3c9b3197",
+        "note": "The brick base now has a cream and black garage with a separate service door. An arch stands over the recessed stair at the uphill edge.",
+        "registration": {
+          "source": "bf3d82e71188d5d600747fa9f881b8fc76133dffeda1a1a8282389f0af4d0207",
+          "x": -343.67,
+          "z": -505.63,
+          "yaw": 1.5746722763775802,
+          "recordedX": -343.67,
+          "recordedZ": -505.63
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ea4672fcab94b6cf192004a336f7a61dca26caac96500c694b99056d3c9b3197",
+          "use": "City parcel DAGid_76469_20261208 is residential. This tan house is immediately downhill of the narrow passage beside the modern garage.",
+          "roof": "Two upper bays and a low cornice cap three levels. The 2023 USGS front roof median is 82.51 m.",
+          "doors": "A centered garage with dark rails sits between a service door and a recessed stair under an arch at the passage.",
+          "windows": "A broad window with a grille sits over the garage. Two smaller angled bays above it have dark frames. The side wall has sparse windows.",
+          "access": "Walked and ran past the house in both directions. Walked the passage both ways, reached the garage and small door and climbed the arched stair before returning."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0119404",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "4699c35b4b03d0403502d65ef9ec9cae97aa6aee2a0425b5622aff4ed8b2fa63",
+      "date": "2022-06-09",
+      "photo": "d1db67c5f93d74f8cfa9d5695d62207edbb37b6658494a20006d34a6ae97384e",
+      "model": "b4ad2889b8e43219fd7f1492a9cfbe4ed2d5ee32bfda18936d91c08d79816d45",
+      "yaw": 0.9369582588761788,
+      "note": "The plain wall had regular paired windows instead of the broad grille and shallow upper bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-h1",
+        "model": "28bceb723ff86a3d236a706c0360f84381e7795809ca24fe04101eb54812828d",
+        "note": "Two bays project above a broad divided window with bars. A small number of side windows face the sloping passage. The brickwork is simplified."
+      },
+      "view": "Street view from Pacific looking downhill across the passage"
+    },
+    {
+      "id": "0110807",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "a0f2b6a72c8bb5e689aa3d1ababc9dee0e818ef759b7b3af06f10841605e527b",
+      "date": "2021-08-10",
+      "photo": "d277e2047b32adfd6d511a0eed5a09f475ae0f9abb7beed8d7b4bfee423e31fb",
+      "model": "575ef01121ab5d0bee6517c56939306f8cc7e8811e1d0f98eeb5b91ac5e91739",
+      "yaw": 1.6580163416669218,
+      "note": "Door towers replaced a short garage door, utility door and high dark grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-i1",
+        "model": "fa492a79eab3922a6f78015ae334e845996eb544f26e198ede977e4b1987eb34",
+        "note": "The garage now lies downhill of the iron gate beside a low service door. The tree masks the stair behind the gate."
+      },
+      "view": "Street view from Pacific facing the tree beside the pale house"
+    },
+    {
+      "id": "0110807",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "17bc04657de8695947f397834a5a51fb9a80e84807ba016626804e8b55f91d5a",
+      "date": "2022-06-09",
+      "photo": "51a962a8d3f5e04d96e5399baeb9917d84c25eb582aa25fb211554a646c84a04",
+      "model": "d776188ebd0c963a0b767a35e1e6f73c77e85b278a1dfb4874f32b7f8a2dbaf1",
+      "yaw": 2.2990416107724636,
+      "note": "The upper windows were split across walls extending to the ground.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-i2",
+        "model": "72fd9739813d8d3f1ab00f81645eeef84b2d85355cef9dc42efa3456b963a0c7",
+        "note": "A single pale bay spans the upper floors. The grille and lower garage are distinct. A parked car and tree prevent a full inspection of the entrance."
+      },
+      "view": "Street view from Pacific uphill past the projecting pale bay"
+    },
+    {
+      "id": "0009669",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "3a11b6fa5dd84e53564fc2ecd551417be06c8af74d0796aa7e693aab387eeb4e",
+      "date": "2022-06-09",
+      "photo": "0d9dc2b07eabea1075624c816b396d53fba4be7fe724a095c7f065bda1581bcb",
+      "model": "095b887786dc3d716ac168a6d02fe5816dfc537e9e0bad7c62708d64a339100d",
+      "yaw": 1.8767244350288574,
+      "note": "Repeated flush doors were spread across the whole base of the apartment building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-j0",
+        "model": "7c3b88cb15008a957feb224bef39ba7ac7f6c90ddf03221401dee0193e5e4061",
+        "note": "The central entrance sits in a recess interrupting the horizontal scoring of the darker base. The small sign above it is unlettered. Curb trees hide many upper windows."
+      },
+      "view": "Street view from Pacific at the inset apartment entrance"
+    },
+    {
+      "id": "0009669",
+      "segment": "10139000",
+      "baseline": "128fd25c41cdeb31dd6686a909eabfcfe1e75977",
+      "source": "fbf3fd76dad0a90173fc96f1227588aa46656b4a6379a7859d89dea66a2bb568",
+      "date": "2022-06-09",
+      "photo": "3589da5d023581cd37453b6483327c0540374b22a48a8ea5a79e1a9ff988a7a2",
+      "model": "9e0c90b0b7599bc2232a87817f1a41a2be3d18decc725d7b9e44ad900bddef39",
+      "yaw": 2.7978727498692466,
+      "note": "Full-height projections and repeated doors left no sign of the tall plain base or separate Taylor garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-next2-j3",
+        "model": "be8d9e42d0545c85e294e5cc703918f93a95c9f6a827676bdff0a724de48d598",
+        "note": "The upper rooms project over the scored base and garage on Taylor. The center door faces Pacific. A clearer view of the upper stacks and side openings is still needed."
+      },
+      "view": "Street view from Taylor looking across Pacific at the corner apartments"
     }
   ]
 }

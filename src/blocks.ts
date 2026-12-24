@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108003002',
+    image: 'pacificstripe',
+    title: 'Striped garage',
+    note: 'Two horizontal window bands sit above the glazed entrance. The side door is inside the garage recess.',
+    id: '0111624',
+    shot: '131943872443164',
+  },
+  {
+    code: '060750108003002',
+    image: 'phoenixgreen',
+    title: 'Phoenix gate',
+    note: 'A high green gate and narrow side lights replace plain windows beside the terrace.',
+    id: '0083884',
+    shot: '970684593769099',
+  },
+  {
+    code: '060750108003002',
+    image: 'phoenixcourt',
+    title: 'Phoenix Terrace',
+    note: 'Three steps rise between the yellow corner and the pale garage. Restored trees suppressed by the former building edges.',
+    id: '0092675',
+    shot: '189184263596445',
+  },
+  {
+    code: '060750108003002',
+    image: 'pacificgray',
+    title: 'Gray-green entrance',
+    note: 'A raised stair leads to the recessed entrance beside a garage and narrow service door.',
+    id: '0120396',
+    shot: '189184263596445',
+  },
+  {
+    code: '060750108003002',
+    image: 'pacificarched',
+    title: 'Arched stair',
+    note: 'Three upper windows project over the brick garage and arched entrance.',
+    id: '0119404',
+    shot: '6429336957092909',
+  },
+  {
     code: '060750113001000',
     image: 'trentonproduce',
     title: 'Trenton produce stand',

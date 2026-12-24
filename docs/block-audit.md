@@ -129,6 +129,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Vicente and Pacific crossing colors | 1,388 | 0 | Repainted eight crosswalks at two intersections. South Sunset Clubhouse and the rear buildings by Washington remain open. |
 | East Peralta above Mayflower | 1,390 | 2 | Compared seven more houses above Mayflower and reached 27 targets. Walked the 81.4 m sidewalk both ways. Two more buildings passed. |
 | Jackson from Trenton to Stockton | 1,393 | 3 | Compared eight buildings, tested 32 contacts and walked four streets both ways. Three buildings passed. |
+| Pacific on both sides of Phoenix Terrace | 1,399 | 6 | Compared ten fronts around Phoenix, tested the 115.7 m walk each way and checked the pedestrian passage. Six passed. |
+
+## Pacific on both sides of Phoenix Terrace
+
+On [Pacific at Phoenix Terrace](http://127.0.0.1:5175/blocks.html#060750108003002) ten homes were compared against 20 views, with six passes. Checked 211 movement targets including 25 stops and four landings, with walking and running in both directions. The first 216 sidewalk targets had 79 misses before and one after at the neighboring building 0004592. Phoenix is a pedestrian passage with three entrance steps and a 4.57 m opening at the Pacific curb. The 2023 USGS returns constrain its grade. Step edges are approximate. All 66 checks on the three clear walking lines passed. The obsolete road center at x −375.5 crosses the west house and missed 17 of 22 targets. It is excluded from traffic.
+
+Striped garage ([before](../public/audit/changes/pacificstripe-before.png), [after](../public/audit/changes/pacificstripe-after.png)) · Phoenix gate ([before](../public/audit/changes/phoenixgreen-before.png), [after](../public/audit/changes/phoenixgreen-after.png)) · Phoenix Terrace ([before](../public/audit/changes/phoenixcourt-before.png), [after](../public/audit/changes/phoenixcourt-after.png)) · Gray-green entrance ([before](../public/audit/changes/pacificgray-before.png), [after](../public/audit/changes/pacificgray-after.png)) · Arched stair ([before](../public/audit/changes/pacificarched-before.png), [after](../public/audit/changes/pacificarched-after.png))
 
 ## Jackson from Trenton to Stockton
 

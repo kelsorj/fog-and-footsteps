@@ -287,5 +287,11 @@
     "checked": "Compared eight buildings, tested 32 contacts and walked four streets both ways. Three buildings passed.",
     "evidence": "https://www.mapillary.com/app/?pKey=1334973488190033",
     "open": "Resolve stock, shade or vehicle obstructions at 0036343, 0011434, 0027432, 0045367 and 0009296. Check the upper terrace, market signs, unsteered Bedford drift, remaining streets and junctions."
+  },
+  "060750108003002": {
+    "name": "Pacific on both sides of Phoenix Terrace",
+    "checked": "Compared ten fronts around Phoenix, tested the 115.7 m walk each way and checked the pedestrian passage. Six passed.",
+    "evidence": "https://www.mapillary.com/app/?pKey=131943872443164",
+    "open": "Check the yellow corner landing, side entrance, grille and upper levels at 0092675, 0120184, 0110807 and 0009669. Check precise handrails, rear terrace, tree sizes and the full block perimeter."
   }
 }
