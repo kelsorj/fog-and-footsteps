@@ -186,6 +186,13 @@ For each linked node, record the result of the visual corner and crossing review
 | East Sansome at Pacific | 1,555 | 3 | Three street fronts passed the five checks. Tested 24 approaches and the Sansome and Pacific sidewalks in both directions. |
 | Broadway from Sansome to Battery | 1,557 | 2 | Two more buildings passed at Broadway. Both previous return walks beside 840 Sansome now clear the passage. |
 | Ellsworth above Eugenia | 1,563 | 6 | Three of five frontages passed. Tested all entries and the west sidewalk in both directions. |
+| Pacific between Laguna and Octavia | 1,567 | 4 | Four of seven passed after 31 views, 302 travel points and 19 closed-door or gate tests. |
+
+## Pacific between Laguna and Octavia
+
+On [north Pacific from Laguna to Octavia](http://127.0.0.1:5175/blocks.html#060750131022005), matched seven fronts in 31 street views. Four passed all five checks. Tested 302 travel points within 36 mm and 19 stops including the three uphill garage approaches and the Octavia gate.
+
+Three arches on Pacific ([before](../public/audit/changes/pacifictriplearc-before.png), [after](../public/audit/changes/pacifictriplearc-after.png)) · Pacific stair screen ([before](../public/audit/changes/pacificscreen-before.png), [after](../public/audit/changes/pacificscreen-after.png)) · Pacific porch gate ([before](../public/audit/changes/pacificporchgate-before.png), [after](../public/audit/changes/pacificporchgate-after.png)) · 2090 Pacific ([before](../public/audit/changes/pacific2090-before.png), [after](../public/audit/changes/pacific2090-after.png))
 
 ## Ellsworth above Eugenia
 

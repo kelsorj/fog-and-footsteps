@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750131022005',
+    image: 'pacifictriplearc',
+    title: 'Three arches on Pacific',
+    note: 'The two garage doors and entrance are set beneath three arched bays.',
+    id: '0006554',
+    shot: '124267429919999',
+  },
+  {
+    code: '060750131022005',
+    image: 'pacificscreen',
+    title: 'Pacific stair screen',
+    note: 'A green screen follows the raised stairs by the drive.',
+    id: '0004918',
+    shot: '167955892530225',
+  },
+  {
+    code: '060750131022005',
+    image: 'pacificporchgate',
+    title: 'Pacific porch gate',
+    note: 'The gate stops the walker at the foot of the columned porch.',
+    id: '0024509',
+    shot: '553354266632275',
+  },
+  {
+    code: '060750131022005',
+    image: 'pacific2090',
+    title: '2090 Pacific',
+    note: 'The numbered canopy shelters a recessed doorway. The shaded entry still needs another view.',
+    id: '0003430',
+    shot: '191600809660653',
+  },
+  {
     code: '060750252003005',
     image: 'ellsworthochre',
     title: 'Ochre door on Ellsworth',

@@ -521,5 +521,11 @@
     "checked": "Three of four frontages passed. Walked the east sidewalk in both directions and tested doors and garages.",
     "open": "The lower openings of 0100240 on Eugenia are obstructed. Check the corners and the rest of the block.",
     "evidence": "https://www.mapillary.com/app/?pKey=263107230060527"
+  },
+  "060750131022005": {
+    "name": "Pacific between Laguna and Octavia",
+    "checked": "Four of seven passed after 31 views, 302 travel points and 19 closed-door or gate tests.",
+    "evidence": "https://www.mapillary.com/app/?pKey=124267429919999",
+    "open": "Check the shaded entrance and uphill garage offsets of 0003430, dark passage at 0004086, tree cover at 0006331, Octavia windows under scaffolding and remaining perimeter."
   }
 }
