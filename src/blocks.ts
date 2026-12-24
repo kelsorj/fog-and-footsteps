@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750611021000',
+    image: 'jacksontrading',
+    title: '734 Jackson',
+    note: 'Tung Shing and Wong Lee Bakery have separate openings under the balcony beside Jason Court.',
+    id: '0009725',
+    shot: '5563658257014479',
+  },
+  {
+    code: '060750611021000',
+    image: 'jackson754',
+    title: '754 Jackson',
+    note: 'Curved green marquee over display windows and two entrances. The pavement at Duncombe remains under review.',
+    id: '0011602',
+    shot: '691009919047963',
+  },
+  {
+    code: '060750611021000',
+    image: 'stocktonphoto',
+    title: 'Photo Focus',
+    note: 'A recessed entrance between shop windows replaces matching doors. A separate narrow entrance remains on the left.',
+    id: '0012593',
+    shot: '31322896144023588',
+  },
+  {
+    code: '060750611021000',
+    image: 'jacksonmovie',
+    title: 'Filmstrip sign',
+    note: 'A narrow central door separates the purple salon sign and blue filmstrip.',
+    id: '0027171',
+    shot: '967343547571186',
+  },
+  {
     code: '060750251002004',
     image: 'peraltapowder',
     title: 'Glazed garage',

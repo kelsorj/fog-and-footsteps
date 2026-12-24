@@ -131,6 +131,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Jackson from Trenton to Stockton | 1,393 | 3 | Compared eight buildings, tested 32 contacts and walked four streets both ways. Three buildings passed. |
 | Pacific on both sides of Phoenix Terrace | 1,399 | 6 | Compared ten fronts around Phoenix, tested the 115.7 m walk each way and checked the pedestrian passage. Six passed. |
 | West Peralta between Ripley and Esmeralda | 1,402 | 3 | Compared fourteen west Peralta fronts, checked 30 approaches and walked the 105 m run both ways. Three passed. |
+| Jackson east of Stockton | 1,409 | 7 | Compared ten buildings and tested 38 approaches plus both directions on five streets and alleys. Seven passed. |
+
+## Jackson east of Stockton
+
+On [Jackson east of Stockton](http://127.0.0.1:5175/blocks.html#060750611021000), matched 14 cameras to ten buildings and reached 38 openings or counters. Retraced Jackson, Stockton, Pontiac, Duncombe and Jason in both directions. Seven buildings passed the five facade and approach checks. The alley gate and pavement are separate open items. At the produce market, measured samples rise by 0.15 m across three metres while the terrain falls 0.64 m.
+
+734 Jackson ([before](../public/audit/changes/jacksontrading-before.png), [after](../public/audit/changes/jacksontrading-after.png)) · 754 Jackson ([before](../public/audit/changes/jackson754-before.png), [after](../public/audit/changes/jackson754-after.png)) · Photo Focus ([before](../public/audit/changes/stocktonphoto-before.png), [after](../public/audit/changes/stocktonphoto-after.png)) · Filmstrip sign ([before](../public/audit/changes/jacksonmovie-before.png), [after](../public/audit/changes/jacksonmovie-after.png))
 
 ## West Peralta between Ripley and Esmeralda
 

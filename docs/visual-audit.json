@@ -416821,6 +416821,377 @@
           "recordedZ": 5333.71
         }
       }
+    },
+    {
+      "id": "0017319",
+      "segment": "10591000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "410bf4ff4a0e68e2c9247e755ffe8478641ccb886cd9143fb4cebaa8be398863",
+      "date": "2025-08-23",
+      "photo": "86c6a51d7dcaeeb93a22ee420a0ef324cd1afa96fe3509ce74eba74a1892219b",
+      "model": "c6e0d7650ffd077212b926de10ac099ea3034c8414e27002057500cbffb37662",
+      "yaw": 0.58485,
+      "note": "A uniform mauve wall with a left door occupied the market and its canopy. The upper windows lacked arches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-produce-canopy-lot1",
+        "model": "779ff0185cc98cd5af47759af619193acfdd94d68f322c2b6fb9d710ce4387d3",
+        "note": "Restored the market opening, green fascia, produce counters and two tiers of three arched windows below a 43.75 m roof. Returned from three counter approaches. The north approach drops 1.22 m over 4.85 m in the game. Check the grade and concealed doors behind the truck before counting."
+      },
+      "view": "Street view from Stockton looking southeast toward the green market"
+    },
+    {
+      "id": "0011886",
+      "segment": "10591000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "24a6349cf76c96a7dfde5149a521e985d0866ddd1ff7393e57465766182df843",
+      "date": "2025-08-23",
+      "photo": "ba66b208441ef53320eb820f55c26a575882fecb8d2ace93c808be45784ae787",
+      "model": "23c6ed96874ea30c0e4e666108088901f7e44bb9ba7e3009cc9829755c0e9d8e",
+      "yaw": -0.289337,
+      "note": "Two upper rows of four windows and a small door replaced the low white shop and its wide shutter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-1108-city-super-lot2",
+        "model": "e5faf906a81362ddb67326f7d8a876b23d23b0091af5bf454586c246a653cd2c",
+        "note": "Restored three dark windows, a 40.18 m front roof, higher rear and green 1108 Stockton sign. Checked the wide shutter and narrow side panel on foot. The closed shutter conceals the doors. A second view with the market open has a van in front. Keep the entrances open for review."
+      },
+      "view": "Street view from Stockton at the City Super shutter"
+    },
+    {
+      "id": "0012593",
+      "segment": "10591000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "5058c50bf145f4c1887ce6057b384d1f6fcc358bf0e6bceaa933b3972ac1cb09",
+      "date": "2025-08-23",
+      "photo": "a4fc275afbeac0f6cb5807192076a24a2cbd5049457872ead0634b907c1c73f1",
+      "model": "36bb306be8085b34b5ad9af346827a6e2ebf17b9138b1b8ce78f6903b18da900",
+      "yaw": 0.042836,
+      "note": "The model had two identical doors, four square windows across and a dark green return without any shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-photo-focus",
+        "model": "7050dad5c0c2f7e44b68bd45a2b44c68b24dd803ee0d4bc53267f6bb6a2fdc9c",
+        "note": "Rebuilt the light tan corner with the red Photo Focus fascia, blue band, recessed entry, display windows and the long Jackson return.",
+        "registration": {
+          "source": "5058c50bf145f4c1887ce6057b384d1f6fcc358bf0e6bceaa933b3972ac1cb09",
+          "x": 144.18,
+          "z": -415.82,
+          "yaw": 0.042836,
+          "recordedX": 143.48,
+          "recordedZ": -415.97
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "7050dad5c0c2f7e44b68bd45a2b44c68b24dd803ee0d4bc53267f6bb6a2fdc9c",
+          "use": "Retail in the city land use record DAGid_76303_20261208. Photo Focus and EWS Enterprises occupy the Stockton shop. Jackson has separate jewelry, clothing and herbal storefronts.",
+          "roof": "The 2023 USGS returns put the principal roof at 43.52 m. The cornice follows the corner and the rear notch remains.",
+          "windows": "Three narrow windows per upper level on Stockton have dark red segmental headers. The upper tiers continue round the corner above a painted wall and separate awnings.",
+          "doors": "A separate narrow door stands at the left. A second angle shows the broad, dark entrance between the two displays. The truck hides part of the threshold in the primary view. Depths are estimates.",
+          "access": "Reached both Stockton entrances and the display. Checked six more positions along the Jackson return, reversing from all nine. Walked at least 104.8 m each way on Jackson. Walked at least 34.7 m each way on Stockton. Cleared 23.1 m in both directions on Pontiac."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0012593",
+      "segment": "10591000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "820479f7f94a5d8c466e5a7d5add9e7d86eab93db295e2994d949b439246bfd8",
+      "date": "2022-06-08",
+      "photo": "f415d63771f979fbbc4f06f93d493eadb156de926775e0e966a5d8418b64b7b1",
+      "model": "b7b2c9f56d1f7400c23d0b5af9e51da180143cf44d466012e5d275adb3170b59",
+      "yaw": -1.781117,
+      "note": "The model had two identical doors, four square windows across and a dark green return without any shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-photo-focus-herbs",
+        "model": "a19bb88ab9478cd17dd69307fa8627f06835f54480f30690bd639014602ec50c",
+        "note": "The blue Hue An fascia and left door sit below a row of arched windows. A display conceals the neighboring clothing shop entrance, which remains unresolved."
+      },
+      "view": "Street view from Jackson facing the herbal shop beside Pontiac"
+    },
+    {
+      "id": "0012593",
+      "segment": "10591000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "80bb5616cd4bbf974c119cad3a06f82818d4568f61cbeb807f3623d97aa4628c",
+      "date": "2022-06-09",
+      "photo": "4ec4fcc6ac1bc615830e49eeafc82d1a3951c433c6fd3cc4684868ba428433d6",
+      "model": "dfaa9c8016c9879154055bb610aebcbe87609545a5c84d3e24bdcef44477b806",
+      "yaw": -1.740735,
+      "note": "The model had two identical doors, four square windows across and a dark green return without any shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "stockton-photo-focus-wall",
+        "model": "6eb2272033d2a095577bf7595455059d161d5be796326ea9112e1b92ff6222a5",
+        "note": "The dark wall has three narrow openings, white botanical shapes and a separate recess at the downhill end. The mural is simplified."
+      },
+      "view": "Street view from Jackson facing the painted side of Photo Focus"
+    },
+    {
+      "id": "0007678",
+      "segment": "10591000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "bb581c6bfa70ae8b01343cb0243b3ee811ac8b23c866a0b03c2f1dcc27f043e6",
+      "date": "2022-06-08",
+      "photo": "4fcb23ba29b44fd86e3497d56cb68eac4456524511648e372d6568d597b04ff2",
+      "model": "b18ff94dccda55ca81798f39de71c292074da4b9e6eec5e344ef4e613731b703",
+      "yaw": -1.552095,
+      "note": "A single green door faced the slope below three columns of broad windows. Both open counters were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-juice-stand",
+        "model": "63310b25126c9313b8530a4aea61ff4b04fd8800726ede743bd68ec12b95f729",
+        "note": "Added the green canopy, central recess, produce stall, mint counter and bright juice sign below an ochre wall.",
+        "registration": {
+          "source": "bb581c6bfa70ae8b01343cb0243b3ee811ac8b23c866a0b03c2f1dcc27f043e6",
+          "x": 191.77,
+          "z": -401.67,
+          "yaw": -1.552095,
+          "recordedX": 190.28,
+          "recordedZ": -401.26
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "63310b25126c9313b8530a4aea61ff4b04fd8800726ede743bd68ec12b95f729",
+          "use": "Retail in the city land use record DAGid_76302_20261208. Produce and freshly prepared drinks occupy the ground floor. A second date shows the juice shutter closed.",
+          "roof": "The 2023 USGS returns put the principal plane at 40.08 m. The rear wing extends west behind Pontiac.",
+          "windows": "Four narrow sash windows per row face Jackson. The wall has horizontal boards and a pale central escape.",
+          "doors": "A narrow entrance separates the open produce display from the juice counter. The second angle confirms the approach beside the mint counter. The exact depth behind the merchandise is estimated.",
+          "access": "Visited both counters and the recessed entrance, returning from each. Walked at least 104.8 m each way on Jackson. Cleared 23.1 m in both directions on Pontiac."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0007678",
+      "segment": "10591000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "b0183ce724b764072cd0e98cc08acbdcf9c0a71f588851cf9b34a8cb69beafb0",
+      "date": "2022-06-08",
+      "photo": "b3a58777bdea6c13b27da9b6a61ebcd5d9a4e5259e8b0b3705f29b01e36fe3f1",
+      "model": "79e969e8c8fa55f625ddbdb2a99ce9ea60e45f87545351d28d5dc9218cfa4d83",
+      "yaw": -1.868683,
+      "note": "A single green door faced the slope below three columns of broad windows. Both open counters were missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-juice-stand-juice",
+        "model": "16f3e06a3f850bb5a1e8ebf443c6766c3abefbf8dae97c39a87ef1263c43b240",
+        "note": "The second angle shows the entrance, a small movable table and the mint counter under the raised shutter. The vehicle still obscures part of the produce side."
+      },
+      "view": "Street view from Jackson looking west toward the juice stall"
+    },
+    {
+      "id": "0011602",
+      "segment": "5014000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "08c2d01bbd8b7cc512414dcfdd4b50e9eec8d149adddd2a76488bbd4cb19e461",
+      "date": "2022-06-08",
+      "photo": "51a25a1274c3894bd85b1ae2612ab28f013e08d23aea025bd3a2eaef75dcfe09",
+      "model": "10323cbd89b664fc9a636218e5868d3e7fb1feffabcb3f0ebb0b01a8e67df10e",
+      "yaw": -2.075581,
+      "note": "The sign was a full height angular wall. Three generic residential doors stood directly on the sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-754-marquee",
+        "model": "61f05e256843f32225fb4ee493c5c97c0a5d9f03af1bd3d800173cde7c0ab13a",
+        "note": "Set the shop back to the observed wall. Added a rounded green marquee with pink trim, red ground floor and inset central entrance.",
+        "registration": {
+          "source": "08c2d01bbd8b7cc512414dcfdd4b50e9eec8d149adddd2a76488bbd4cb19e461",
+          "x": 205.41,
+          "z": -401.95,
+          "yaw": -2.075581,
+          "recordedX": 203.51,
+          "recordedZ": -401.54
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "61f05e256843f32225fb4ee493c5c97c0a5d9f03af1bd3d800173cde7c0ab13a",
+          "use": "Retail in the city land use record DAGid_76301_20261208. The 754 plaque, Buddhist goods sign and display shelves identify this retail frontage beside Duncombe.",
+          "roof": "The 2023 USGS returns place the flat deck near 37.39 m. The broad projection is at canopy height only.",
+          "windows": "Each upper row has two red trimmed groups with three lights against pale plaster.",
+          "doors": "The small uphill door is separate from the wider central opening between the display cases. The dark threshold depth is approximate.",
+          "access": "Reached both recessed openings and the display between them and backed away. Walked at least 104.8 m each way on Jackson. Cleared 42.3 m each way in the game on Duncombe. The street photo shows a gate there. Its operation remains unverified."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0009600",
+      "segment": "5014000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "3575e2204f189913234eaf18807c47e0c9aecf02bca67f49b65830c620e9c489",
+      "date": "2022-06-09",
+      "photo": "d6ff061ca75fbf4efcac5ab92c5f862784aef9d2b043d9a6468a776183966e77",
+      "model": "ba774be0f963a6b97b008d914defee48fff6d250361d8dbddbbac1c18fa8c72c",
+      "yaw": -1.637533,
+      "note": "A projecting mauve wall split the building into disconnected panels. A single door replaced the two businesses.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-dim-sum-and-salon",
+        "model": "d2fe5786a6fa846c7c3d89430b101ad65481564f04596f140b5d9c3c3c22f55f",
+        "note": "Restored separate rounded and flat pink canopies over the dim sum shop and salon. Added a pale upper wall and metal escape.",
+        "registration": {
+          "source": "3575e2204f189913234eaf18807c47e0c9aecf02bca67f49b65830c620e9c489",
+          "x": 213.47,
+          "z": -401.55,
+          "yaw": -1.637533,
+          "recordedX": 211.28,
+          "recordedZ": -401.22
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "d2fe5786a6fa846c7c3d89430b101ad65481564f04596f140b5d9c3c3c22f55f",
+          "use": "Residential in the city land use record DAGid_76300_20261208. Delicious Dim Sum and Mark’s Beauty Salon occupy the street level below the upper rooms. The camera moved 2.19 m east. An edge outside this building checks within 0.08 m.",
+          "roof": "The 2023 USGS returns put the principal deck near 37.19 m. The two shop canopies stop below the windows.",
+          "windows": "Four dark sash windows per row sit in a pale horizontal board finish, with an iron escape over the middle pair.",
+          "doors": "Both shops have left entries next to display windows. A narrow separate entrance is at the right. A car hides the base of the right opening in this view.",
+          "access": "Approached three doorways and the food display, backing out at each. Walked at least 104.8 m each way on Jackson. Cleared 42.3 m each way in the game on Duncombe. The street photo shows a gate there. Its operation remains unverified."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0010451",
+      "segment": "7450000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "1aa53eca4465357d2db3f792d1d71bee62af44abd98bea2b931a4e03f075f700",
+      "date": "2022-06-09",
+      "photo": "53fe03d450148f3e17fd214256b0beffd7b65f4d21f184e4c29c4b1e0f9a8350",
+      "model": "3b6e8296bd2e80220af4af78ce4e5fb4d6042309c21768c85c163ee3b8340497",
+      "yaw": -1.510192,
+      "note": "A flush cream wall and left green door replaced the deep sign, paired doors and metal security grille.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-ochre-marquee",
+        "model": "680263c20f870c5fbe7ada33c7dc6813f72e644175e529c20801059ec7cd8b75",
+        "note": "Added the projecting ochre and mint marquee with its stepped center, narrow door, central pair and folding security grille.",
+        "registration": {
+          "source": "1aa53eca4465357d2db3f792d1d71bee62af44abd98bea2b931a4e03f075f700",
+          "x": 221.86,
+          "z": -401.44,
+          "yaw": -1.510192,
+          "recordedX": 219.33,
+          "recordedZ": -401.29
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "680263c20f870c5fbe7ada33c7dc6813f72e644175e529c20801059ec7cd8b75",
+          "use": "Mixed retail in the city land use record DAGid_76299_20261208. A shop display sits behind the grille beside the double doors. The current operator and the use of the rooms above are uncertain. The camera moved 2.53 m east. An edge outside this building checks within 0.02 m.",
+          "roof": "The 2023 USGS returns show a 35.52 m main deck and a raised front section near 38.16 m with a narrow high strip near 38.94 m.",
+          "windows": "Two broad framed groups per level face Jackson. A wide metal balcony crosses the pale upper wall below a raised set of windows.",
+          "doors": "The narrow left entrance and wider central pair under the gold transom are both recessed. A separate grille covers the right display above a blue base.",
+          "access": "Checked the left opening, central pair and grille, returning from each. Walked at least 104.8 m each way on Jackson. Cleared 42.7 m each way on Jason Court in the game."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0009725",
+      "segment": "7450000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "8246c235152920475359df267d6474ce623359cd945d284bca4394910845c279",
+      "date": "2022-06-08",
+      "photo": "4fac011ea3f29f1b7daf9320aaeb780b0e8ec0bae096963caa7591879fde0929",
+      "model": "59e8ce835fedb712cc6e6bf31b92fe385ba764033236446d6f2c1d964cfdb2da",
+      "yaw": -1.180806,
+      "note": "A smeared street photograph sealed both businesses and blurred the lower half of the front beside Jason Court.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-734-trading-and-bakery",
+        "model": "86afe25563828fd62fcd933d804f2c0c09261d7ce0a07c7182d80d84ee2842c7",
+        "note": "Replaced the flat photograph with two recessed shops, red and orange signs, separate grille, three balcony levels and exterior stairs.",
+        "registration": {
+          "source": "8246c235152920475359df267d6474ce623359cd945d284bca4394910845c279",
+          "x": 230.04,
+          "z": -401.96,
+          "yaw": -1.180806,
+          "recordedX": 227.22,
+          "recordedZ": -401.37
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "86afe25563828fd62fcd933d804f2c0c09261d7ce0a07c7182d80d84ee2842c7",
+          "use": "Mixed retail in the city land use record DAGid_76298_20261208. Tung Shing Trading Co. at 734 Jackson adjoins Wong Lee Bakery. The camera moved 2.82 m east. An edge outside this building checks within 0.03 m.",
+          "roof": "The 2023 USGS returns place the principal deck near 39.48 m. The short raised strip farther back remains approximate.",
+          "windows": "Brown brick surrounds five arched sash windows per floor over three floors. The broad white balconies and stair project above the shops.",
+          "doors": "A wide left entry and display sit under the trading company sign. The bakery has a separate recessed opening, narrow display and right grille. The closer view shows this grille.",
+          "access": "Walked up to both shops, the trading display and bakery grille and reversed from each. Walked at least 104.8 m each way on Jackson. Cleared 42.7 m each way on Jason Court in the game."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0009725",
+      "segment": "7450000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "f530820e23bd15b87779e98af6d117554230c72f59570a399ec2f416dbb8a1ed",
+      "date": "2022-06-08",
+      "photo": "dc7f2242ac3ef631eb17e4345f9c2a00ad1c01b998f17429cfa113429bbb93a5",
+      "model": "f29e37305225d16f45a162b3999b97925de47024f73a3c5d420510b631d7c825",
+      "yaw": -1.786927,
+      "note": "A smeared street photograph sealed both businesses and blurred the lower half of the front beside Jason Court.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-734-trading-and-bakery-bakery",
+        "model": "a132bc607cc37fc58dbba64491832a97324791bb3fdc7a24f76cb435b3afef70",
+        "note": "The closer view confirms the orange valance, upper divided transom, opening on the left and a tall narrow metal gate at right."
+      },
+      "view": "Street view from Jackson looking toward the bakery door"
+    },
+    {
+      "id": "0027171",
+      "segment": "7374000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "d3d357aa7e2f5d92799afd450c3f45282bb3073ed3022b81c9ce06e1debb0986",
+      "date": "2022-06-08",
+      "photo": "68e7ca6c2c5f9efc7de971b70ce1be29c3be4545b880439a6f0f44ac27a30491",
+      "model": "f439cfafdb21b1f72f8efcdda8e50ce0cfd2d6a721fe0b764ecd7a6cb65d321f",
+      "yaw": -1.678164,
+      "note": "Two generic teal strips covered blank panes at the ground. A single central door on the right replaced the divided frontage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-filmstrip",
+        "model": "766e2f18599261a65b2b3e0dd627bb2bddf1da44881ea07522af42fc52166286",
+        "note": "Added lavender and yellow salon signage, a cyan filmstrip sign, separate recessed entrances and a darker brick upper wall.",
+        "registration": {
+          "source": "d3d357aa7e2f5d92799afd450c3f45282bb3073ed3022b81c9ce06e1debb0986",
+          "x": 244.98,
+          "z": -401.63,
+          "yaw": -1.678164,
+          "recordedX": 241.55,
+          "recordedZ": -401.35
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "766e2f18599261a65b2b3e0dd627bb2bddf1da44881ea07522af42fc52166286",
+          "use": "Mixed retail in the city land use record DAGid_76297_20261208. The salon and foot reflexology shop faces Jackson beside Gift Entertainment. The camera moved 3.43 m east. An edge outside this building checks within 0.11 m.",
+          "roof": "The 2023 USGS returns place the principal roof near 34.14 m. A small raised patch near the middle reaches about 36.37 m.",
+          "windows": "Five narrow arched sash windows per floor have darker brick heads. The black escape runs over the middle and right windows.",
+          "doors": "A wide opening under the salon sign, narrow central door and separate shop opening under the filmstrip are distinct. The exact interior depths are unknown.",
+          "access": "Approached three entrances and the salon display and backed away at each. Walked at least 104.8 m each way on Jackson."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0022150",
+      "segment": "7373000",
+      "baseline": "e100ff22be8292f9a6e03d29db978b1be4950b8f",
+      "source": "4557c16290c64f948b9de4add0aba2e65d7d60060c54dad4938b57f7fc6c0b50",
+      "date": "2022-06-08",
+      "photo": "77eff01809009f7f1ed6879b6b8860659551ab884c30153216709546824de6ac",
+      "model": "c57756ae166191044badcd2e806868b5bc67199b7d91146351674a74787fa055",
+      "yaw": -1.347329,
+      "note": "The photographic frontage included the parklet and floated above a solid strip of wall where an inset doorway and grille meet Jackson.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-dick-lee-lot10",
+        "model": "fa4eefd9c883670c8af04746f42cbdb55040874ab6cbd62b12b5215553f56fdc",
+        "note": "Restored the yellow sign, projecting blade, left doorway, grille and two rows of five arched windows. The 34.02 m deck steps up near the middle. Reached three frontage positions and reversed. Keep open because the parklet conceals part of the right frontage."
+      },
+      "view": "Street view from Jackson facing Dick Lee Pastry"
     }
   ]
 }
