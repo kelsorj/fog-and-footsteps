@@ -405516,19 +405516,19 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "washington-wetmore-white",
-        "model": "8d4951a6e6c1fb0a4b8fff622b38df1bad4e019d6a3e159a02d93a07095f538b",
-        "note": "Used two closer views to separate the hedge and both passages from the three garage doors. Added four raised bays, narrow lights behind the fire escape and a separate Wetmore wall. The hedges and grille patterns are simplified. An oblique view along Wetmore also shows the edge of the downhill door.",
+        "model": "01a0b107d1bd8eff1955e30cc1128dfde6d7c10db972e5fbf64ca1858c6251d1",
+        "note": "Used two closer views to separate the hedge and both passages from the three garage doors. Added four raised bays, narrow lights behind the fire escape and a separate Wetmore wall. The hedges and grille patterns are simplified. An oblique view along Wetmore also shows the edge of the downhill door. The opposite yellow bay covered the original game camera. Moved the camera one meter toward Washington, keeping the same photo crop and heading. All four bays, both passages and three garage doors remain visible.",
         "registration": {
           "source": "c8bc61f4c8f62efb55ccc394ac8d5b8f31bff562aa314d1177856cd077946308",
           "x": -80.46,
-          "z": -310.79,
+          "z": -309.79,
           "yaw": 1.93,
           "recordedX": -84.66,
           "recordedZ": -312.01
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "8d4951a6e6c1fb0a4b8fff622b38df1bad4e019d6a3e159a02d93a07095f538b",
+          "render": "01a0b107d1bd8eff1955e30cc1128dfde6d7c10db972e5fbf64ca1858c6251d1",
           "use": "Residential DAGid_76972_20261208. White apartment building with several garages on the uphill corner of Washington and Wetmore.",
           "roof": "The 2023 USGS returns give a main roof near 67.74 m and a raised section near 69.13 m.",
           "windows": "Four stacks of angled windows flank an external metal stair. Narrow lights rise behind the landings and paired sash windows continue along Wetmore.",

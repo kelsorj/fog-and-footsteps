@@ -216,3 +216,23 @@ test('Visible wall signs are allocated once at close range', async (t) => {
   assert.equal(owned.length, labels.length)
   for (const label of labels) assert.ok(b.surfaces.has('survey-sign-' + label))
 })
+
+test('The Washington survey camera at Wetmore clears the opposite upper bay', async (t) => {
+  const { Batch, contains, Elevation, upperRow } = await scene(t)
+  const { grid } = read('index')
+  const raw = readFileSync('public/world/relief.bin')
+  const elevation = new Elevation(
+    grid,
+    Float32Array.from(new Int16Array(raw.buffer, raw.byteOffset, raw.length / 2), (h) => h / 100),
+  )
+  const { x, z, yaw } = JSON.parse(readFileSync('src/registeredViews.json'))['0008831']
+  const eye = elevation.at(x, z) + 2.45
+  const parts = upperRow(new Batch(elevation, {}), lots.get('0020766'), true)
+  // A center-building pick only checks footprints. A projecting room can
+  // obscure the whole frame while the picker still sees the intended lot.
+  for (const { p, base, top } of parts) {
+    if (base > eye || top < eye) continue
+    for (let d = -0.15; d <= 1; d += 0.05)
+      assert.ok(!contains(p, x + d * Math.cos(yaw), z + d * Math.sin(yaw)), 'camera intersects 0020766')
+  }
+})
