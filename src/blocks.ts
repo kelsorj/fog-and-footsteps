@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108002008',
+    image: 'goldencitysupply',
+    title: 'Golden City Building Supply',
+    note: 'Two arches and a small arcade frame the loading opening, shop door and sign.',
+    id: '0010780',
+    shot: '573440133655871',
+  },
+  {
+    code: '060750108002008',
+    image: 'pacificportal',
+    title: 'Arch and steps',
+    note: 'A broad arch opens onto the stair below twin projecting windows.',
+    id: '0088512',
+    shot: '1497205690656102',
+  },
+  {
+    code: '060750108002008',
+    image: 'pacificstrips',
+    title: 'Window bands',
+    note: 'Two long bands of glazing sit above a garage with a door on each side.',
+    id: '0039894',
+    shot: '521627995599234',
+  },
+  {
+    code: '060750108002008',
+    image: 'pacificlow',
+    title: 'Low garage',
+    note: 'A gate beside a one-story garage replaces a full-height wall at the curb.',
+    id: '0162321',
+    shot: '112312238259331',
+  },
+  {
+    code: '060750108002008',
+    image: 'pacificochre',
+    title: 'Ochre bays',
+    note: 'A short stair rises between the garage and barred windows.',
+    id: '0019361',
+    shot: '129790749888650',
+  },
+  {
     code: '060750611021000',
     image: 'jacksontrading',
     title: '734 Jackson',

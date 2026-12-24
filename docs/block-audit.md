@@ -132,6 +132,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific on both sides of Phoenix Terrace | 1,399 | 6 | Compared ten fronts around Phoenix, tested the 115.7 m walk each way and checked the pedestrian passage. Six passed. |
 | West Peralta between Ripley and Esmeralda | 1,402 | 3 | Compared fourteen west Peralta fronts, checked 30 approaches and walked the 105 m run both ways. Three passed. |
 | Jackson east of Stockton | 1,409 | 7 | Compared ten buildings and tested 38 approaches plus both directions on five streets and alleys. Seven passed. |
+| Pacific west of Jones | 1,417 | 8 | Compared thirteen buildings on Pacific and walked and ran the row both ways. Eight passed. |
+
+## Pacific west of Jones
+
+On [Pacific west of Jones](http://127.0.0.1:5175/blocks.html#060750108002008), 26 matched views covered thirteen buildings. Of 342 sidewalk targets, 157 passed before and all 342 passed after lifting projections and restoring the ground walls. A further 278 movement checks passed, including walks and runs over 120 m each way, 36 stops and returns, and five stairs. Eight buildings passed all five checks.
+
+Golden City Building Supply ([before](../public/audit/changes/goldencitysupply-before.png), [after](../public/audit/changes/goldencitysupply-after.png)) · Arch and steps ([before](../public/audit/changes/pacificportal-before.png), [after](../public/audit/changes/pacificportal-after.png)) · Window bands ([before](../public/audit/changes/pacificstrips-before.png), [after](../public/audit/changes/pacificstrips-after.png)) · Low garage ([before](../public/audit/changes/pacificlow-before.png), [after](../public/audit/changes/pacificlow-after.png)) · Ochre bays ([before](../public/audit/changes/pacificochre-before.png), [after](../public/audit/changes/pacificochre-after.png))
 
 ## Jackson east of Stockton
 
