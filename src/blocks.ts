@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750254023006',
+    image: 'alemany34',
+    title: 'Counter 34',
+    note: 'In the photo, the counter is in shadow beside the truck. It lines up with 30 and 32.',
+    walk: './#walk--979_6108',
+    shot: '500303021152953',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemany36',
+    title: 'Counter 36',
+    note: 'The opening between the painted piers reveals 36 beyond the loading deck.',
+    walk: './#walk--1026_6163',
+    shot: '187711363172203',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemany46',
+    title: 'Counter 46',
+    note: 'The blue divider lines up with the center of the low counter in the right arch.',
+    walk: './#walk--1010_6149',
+    shot: '284521596636163',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemany60',
+    title: 'Counters 58 and 60',
+    note: 'A yellow divider stands behind 58. Counter 60 sits to its left beside the crossing.',
+    walk: './#walk--1023_6162',
+    shot: '873415936575541',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemany72',
+    title: 'Counters 70 and 72',
+    note: 'The first full arch reveals the blue divider behind 72. The oblique view from Putnam hid part of this counter.',
+    walk: './#walk--1061_6183',
+    shot: '475630146876856',
+  },
+  {
     code: '060750113002005',
     image: 'prattdeadend',
     title: 'End of Pratt',

@@ -107,31 +107,30 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
         checkPath(w, mid, -1, depth + 1, 1.1, 'passage after ' + after)
         continue
       }
-      const tompkins = !wide && stalls[0] <= 30
-      const putnam = !wide && stalls[0] >= 74
-      if (tompkins || putnam) {
+      const putnam = !wide && stalls[0] >= 62
+      if (!wide) {
         // The numbered block is in front of the partition. Both side
         // openings are accessible, including those beside short 2 and 108.
         const quarter = (end - start) / 4
         const opening = stalls[0] === 2 ? 1.69 : stalls[0] === 18 ? 1.605 : quarter
         checkPath(w, start + opening, -0.5, depth + 0.5, 0.34, 'before ' + stalls[1])
         checkPath(w, end - (stalls[1] === 108 ? 1.675 : quarter), -0.5, depth + 0.5, 0.34, 'after ' + stalls[1])
-      } else if (wide) {
+      } else {
         // The rear deck spans each pair. The public approach stops at
         // the platform edge, with a single through-passage after 43.
         checkPath(w, mid, -0.5, 3.74, 0.31, 'pair ' + stalls[0])
         for (const d of [4.1, 5.36, 6.6]) assert.ok(blocked(w, mid, d))
         checkPath(w, mid, 7.1, depth + 1, 1.1, 'parking aisle ' + stalls[0])
-      } else {
-        checkPath(w, mid, -0.5, depth + 0.5, 0.31, 'opening between ' + stalls.join(' and '))
       }
       // Each stall has its own counter facing the common aisle.
       const offset = stalls[0] === 2 ? 0.71 : stalls[0] === 18 ? 0.41 : 0
-      const centers = tompkins
-        ? [start + offset, mid]
+      const centers = wide
+        ? [(start + mid) / 2, (mid + end) / 2]
         : putnam
           ? [mid, end - (stalls[1] === 108 ? 0.585 : 0)]
-          : [(start + mid) / 2, (mid + end) / 2]
+          : [start + offset, mid]
+      if (!wide && !putnam && stalls[0] !== 2)
+        assert.ok(blocked(w, start, counter), 'counter at downhill partition ' + stalls[0])
       if (putnam) {
         assert.ok(blocked(w, end, counter), 'counter at uphill partition ' + stalls[1])
         if (stalls[1] === 108) {
@@ -188,7 +187,7 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
   checkPath(w, (a + b) / 2, -1, across(short.lot.p[0]) + 1, 1, 'shared crossing')
 })
 
-test('Alemany places 34 white numbers on low counter faces and marks vendor parking separately', async (t) => {
+test('Alemany places 54 white numbers on low counter faces and marks vendor parking separately', async (t) => {
   const server = await scene(t)
   const { Batch, Wall } = await server.ssrLoadModule('/src/geometry.ts')
   const { openRoof } = await server.ssrLoadModule('/src/openRoofs.ts')
@@ -218,7 +217,7 @@ test('Alemany places 34 white numbers on low counter faces and marks vendor park
         if (Math.abs(span - 60 / 1024) < 1e-6) parking++
       }
       assert.equal(heights.length, wide ? 52 + 32 : stalls)
-      assert.equal(fluted, wide ? 0 : 18)
+      assert.equal(fluted, wide ? 0 : 29)
       assert.equal(parking, wide ? 52 : 0)
       if (wide) {
         assert.equal(heights.filter((y) => y < 2).length, 52)
@@ -230,10 +229,7 @@ test('Alemany places 34 white numbers on low counter faces and marks vendor park
       const [[x, , z]] = signs
       const at = (x - w.x) * w.dx + (z - w.z) * w.dz
       assert.ok(at > w.len - 0.28 && at < w.len, 'outer face of the last partition')
-      heights.forEach((height, i) => {
-        if (i < 16 || i >= 36) assert.ok(height > 0.25 && height < 0.29)
-        else assert.ok(height > 2)
-      })
+      for (const height of heights) assert.ok(height > 0.25 && height < 0.29)
     }
   } finally {
     if (original === undefined) delete globalThis.document

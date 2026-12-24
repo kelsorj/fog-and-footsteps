@@ -9,10 +9,9 @@ import { artwork } from './waterfrontGeometry'
 const blue = 0x42749a
 const stone = 0xba9981
 const lip = 0xe1c676
-// Even row only. Follow complete visible counters from each end.
-const putnamStart = 74
-const onCounter = (number: number) => number <= 32 || number >= putnamStart
-// Front edges from the Putnam end, in order from 108 back to 76.
+// The alignment reverses at the pedestrian passage between 60 and 62.
+const putnamStart = 62
+// Narrow edges along the Putnam run, seen through the blue arches.
 const putnamPaint: Record<number, number> = {
   108: 0x254963,
   104: 0x448662,
@@ -23,6 +22,17 @@ const putnamPaint: Record<number, number> = {
   84: 0x843337,
   80: 0x244637,
   76: 0x4f5b3d,
+  72: 0x476889,
+  68: 0x3c6172,
+  64: 0x773737,
+}
+const tompkinsPaint: Record<number, number> = {
+  38: 0x833c39,
+  42: 0x843b34,
+  46: 0x4a5372,
+  50: 0x5b5861,
+  54: 0x9d3b32,
+  58: 0xe2d79c,
 }
 
 // Thirteen illustrations and the stall plates share one close-range sheet.
@@ -36,14 +46,7 @@ function paint(g: CanvasRenderingContext2D) {
   g.scale(0.75, 0.75)
   for (let i = 0; i < 106; i++) {
     const [x, y] = plate(i)
-    const low = i < 54 && onCounter(2 * i + 2)
-    if (!low && i < 54) {
-      g.fillStyle = '#173446'
-      g.fillRect(x, y, 48, 32)
-      g.fillStyle = '#f5e6b5'
-      g.fillRect(x + 4, y + 3, 40, 26)
-    }
-    g.fillStyle = low ? '#fff8ea' : '#183242'
+    g.fillStyle = i < 54 ? '#fff8ea' : '#183242'
     g.textAlign = 'center'
     g.font = 'bold 23px sans-serif'
     g.fillText(String(i < 54 ? 2 * i + 2 : 1 + (i - 54) * 2), x + 24, y + 24, 42)
@@ -283,7 +286,11 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     const span = wide ? 3.54 : 3.26
     const bottom = b.at(...point(w, u, -d))
     const color = wide ? blue : stone
-    const paintEdge = !wide && i > 0 && bays[i - 1].stalls.length ? putnamPaint[bays[i - 1].stalls[1]] : undefined
+    let paintEdge: number | undefined
+    if (!wide) {
+      if (i > 0 && bays[i - 1].stalls.length) paintEdge = putnamPaint[bays[i - 1].stalls[1]]
+      if (bays[i]?.stalls.length) paintEdge ??= tompkinsPaint[bays[i].stalls[0]]
+    }
     solid(u, d, 0.21, span, base, h - 0.12, paintEdge ?? (i % 2 ? 0x53675e : 0x865e53))
     panel(
       u,
@@ -348,18 +355,17 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     // show the front of each partition behind a numbered counter. The
     // first counter is shorter and butts against the end wall.
     // 3405285859697736 and 500303021152953 continue the same details
-    // past the crossing to 32, where the parked truck obscures the row.
-    // Facing Putnam the order reverses. 1191632081289921 and
-    // 285027329831481 show the counters against the uphill divider
-    // and at mid-bay. The blue shed hides part of 72. Assign numbers
-    // from exhibit A-2 where the painted digits are indistinct.
-    const observed = !wide && stalls.length > 0 && onCounter(stalls[0])
-    const awning = observed || (!wide && i === 4)
+    // past the first crossing. The truck obscures part of 36.
+    // Through the blue arches, 187711363172203, 284521596636163,
+    // 498163598045010 and 873415936575541 fill in the row to 60.
+    // 791850975102028 and 475630146876856 show 62 through 72.
+    // As in 1191632081289921 and 285027329831481 at Putnam,
+    // the uphill run has the divider behind the second counter.
+    // Where digits are indistinct, use the order on exhibit A-2.
     if (near) {
       for (const edge of [0.05, depth - 0.05])
         w.ledge(wide ? blue : 0xb6b8b5, mid, top - 0.15, end - x, 0.33, 0.105, -edge)
-      if (!wide && !awning) w.ledge(lip, mid, top - 0.07, end - x, 0.12, 0.12, -depth)
-      if (awning && detail) {
+      if (!wide && detail) {
         const [a, v] = plate(112)
         b.quad(
           key,
@@ -375,7 +381,7 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     for (const [j, number] of stalls.entries()) {
       let width = run * 0.36
       let cx = u + run * (j ? 0.76 : 0.24)
-      if (observed) {
+      if (!wide) {
         if (number === 4 || number === 106) width = 2.04
         else if (number === 18) width = 1.64
         else if (number === 2) width = 1.2
@@ -387,17 +393,13 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       }
       const v = wide ? depth * 0.34 : depth - 0.98
       const ground = b.at(...point(w, cx, -v))
-      const height = observed ? 0.47 : 0.345
-      solid(cx, v, width, 0.6, ground - 0.28, ground + height, observed ? 0xb18e7e : stone)
-      if (near) w.ledge(observed ? 0x575966 : 0xd3b39b, cx, ground + height + 0.015, width, 0.05, 0.64, -v)
+      const height = wide ? 0.345 : 0.47
+      solid(cx, v, width, 0.6, ground - 0.28, ground + height, wide ? stone : 0xb18e7e)
+      if (near) w.ledge(wide ? 0xd3b39b : 0x575966, cx, ground + height + 0.015, width, 0.05, 0.64, -v)
       if (detail && !wide) {
         const [a, row] = plate(number / 2 - 1)
-        const at = u + run * (j ? 0.75 : 0.25)
-        const left = observed ? w.len - cx - width / 2 + 0.018 : w.len - at - 0.31
-        const y = observed ? ground + 0.274 : top - 0.31
-        const out = observed ? v + 0.308 - depth : 0.084
-        const size = observed ? 0.18 : 0.31
-        edge.face(key, 0xffffff, left, y, 2 * size, size, out, [
+        const left = w.len - cx - width / 2 + 0.018
+        edge.face(key, 0xffffff, left, ground + 0.274, 0.36, 0.18, v + 0.308 - depth, [
           (a + 1) / 1024,
           1 - (row + 31) / 1024,
           (a + 47) / 1024,
