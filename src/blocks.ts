@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002011',
+    image: 'peraltasix',
+    title: 'Six window pairs',
+    note: 'Six pairs of white window frames sit over a recessed entrance and wide garage.',
+    id: '0147704',
+    shot: '594235722754904',
+  },
+  {
+    code: '060750251002011',
+    image: 'peraltaslate',
+    title: 'Stepped slate front',
+    note: 'Two upper windows in contrasting surrounds project over a dark garage and gated entry.',
+    id: '0135320',
+    shot: '1291711311502332',
+  },
+  {
+    code: '060750251002011',
+    image: 'peraltapistachio',
+    title: 'Pale green siding',
+    note: 'Six small lights line the eave above a ribbed front and a white garage. The door behind the grille remains unclear.',
+    id: '0135516',
+    shot: '755509466406809',
+  },
+  {
+    code: '060750251002011',
+    image: 'peraltaplanter',
+    title: 'Ribbon windows',
+    note: 'Twin bands of glass face the hill above the broad garage and white entry planter.',
+    id: '0139936',
+    shot: '803883604822894',
+  },
+  {
+    code: '060750251002011',
+    image: 'peraltaochre',
+    title: 'Ochre corner',
+    note: 'The entrance sits under the overhang at the corner. Narrow white posts frame the garage.',
+    id: '0142609',
+    shot: '766150481985991',
+  },
+  {
     code: '060750108002000',
     image: 'himmelwalls',
     title: 'East side of Himmelmann',

@@ -116,6 +116,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Jackson to Pacific west of Auburn | 1,339 | 18 | Checked 18 of 25 buildings across 31 angles. Walked all four sides and reached six stair landings. |
 | East side of Baker at Vallejo | 1,343 | 4 | Six sites corrected. Four more passed, with 14 comparisons across five properties and 158 movement checks including the public stair and driveway crossing. |
 | East walls of the Pacific lanes | 1,343 | 0 | Adjusted 22 walls on three lanes. All 222 walking targets passed after the wall corrections. |
+| West Peralta | 1,348 | 5 | Compared twelve Peralta fronts, checked 24 stops and walked the sidewalk in both directions. Five passed. |
+
+## West Peralta
+
+Twelve houses between [Mayflower and Powhattan](http://127.0.0.1:5175/blocks.html#060750251002011) have distinct street fronts. Five passed all checks. All 24 entrance stops and two 106 m sidewalk walks passed. Seven need clearer views of doors, roof details or a terrace.
+
+Six window pairs ([before](../public/audit/changes/peraltasix-before.png), [after](../public/audit/changes/peraltasix-after.png)) · Stepped slate front ([before](../public/audit/changes/peraltaslate-before.png), [after](../public/audit/changes/peraltaslate-after.png)) · Pale green siding ([before](../public/audit/changes/peraltapistachio-before.png), [after](../public/audit/changes/peraltapistachio-after.png)) · Ribbon windows ([before](../public/audit/changes/peraltaplanter-before.png), [after](../public/audit/changes/peraltaplanter-after.png)) · Ochre corner ([before](../public/audit/changes/peraltaochre-before.png), [after](../public/audit/changes/peraltaochre-after.png))
 
 ## East walls of the Pacific lanes
 
