@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750113002004',
+    image: 'powellbrackets',
+    title: 'Powell canopy',
+    note: 'The stair sits below a curved canopy. The apartment windows now have arches and the left garage is recessed.',
+    id: '0002936',
+    shot: '920762365574951',
+  },
+  {
+    code: '060750113002004',
+    image: 'powellsteps25',
+    title: 'Powell steps',
+    note: 'A second angle shows the pale steps under the canopy with a fire escape overhead.',
+    id: '0002936',
+    shot: '1263772315227829',
+  },
+  {
+    code: '060750113002004',
+    image: 'joicerounded',
+    title: 'Rounded openings',
+    note: 'Pale siding stands over a dark base with narrow openings beside the pole.',
+    id: '0118140',
+    shot: '3684080375053805',
+  },
+  {
+    code: '060750113002004',
+    image: 'joicegable',
+    title: 'Joice gable',
+    note: 'The projecting bay and gable now frame the shallow entry.',
+    id: '0044794',
+    shot: '162446779135306',
+  },
+  {
     code: '060750251002008',
     image: 'eastbradfordblue',
     title: 'Yellow entry',

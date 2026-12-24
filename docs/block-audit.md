@@ -89,6 +89,13 @@ For each linked node, record the result of the visual corner and crossing review
 | West Bradford below Mayflower | 1,284 | 1 | Walked 48 m along Bradford in both directions and reached three more entries and garages. |
 | Powell and California east of the club | 1,284 | 0 | Checked 40 more walking stops along Powell, Sacramento and California, including the entrance at 850, garage thresholds, storefront and the two corner doors. |
 | East Bradford north of Mayflower | 1,285 | 1 | Walked 36 m along the curb in each direction and tested four garage approaches and four separate entries. |
+| Powell canopy and Joice doors | 1,285 | 0 | Tested 34 additional stops on Powell and Joice, including the canopy stair and entrances on either side of the utility pole. All ten buildings have a comparison after corrections. |
+
+## Powell canopy and Joice doors
+
+On the [Powell and Joice block](http://127.0.0.1:5175/blocks.html#060750113002004), the last three buildings in the ten-building inventory have new models. Two Powell views show a curved canopy, recessed garage and a stair rising 0.66 m. Two Joice walls now have separate projections and entrances. Both slopes were walkable, with a maximum miss of 3 cm over 34 stops. All ten buildings still have unresolved details.
+
+Powell canopy ([before](../public/audit/changes/powellbrackets-before.png), [after](../public/audit/changes/powellbrackets-after.png)) · Powell steps ([before](../public/audit/changes/powellsteps25-before.png), [after](../public/audit/changes/powellsteps25-after.png)) · Rounded openings ([before](../public/audit/changes/joicerounded-before.png), [after](../public/audit/changes/joicerounded-after.png)) · Joice gable ([before](../public/audit/changes/joicegable-before.png), [after](../public/audit/changes/joicegable-after.png))
 
 ## East Bradford north of Mayflower
 

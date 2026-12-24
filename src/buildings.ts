@@ -1,3 +1,4 @@
+import { sacThird } from './sacThird'
 import { universityClub } from './universityClub'
 import { sacRest } from './sacRest'
 import { sacSouth } from './sacSouth'
@@ -105,7 +106,8 @@ export function architecture(
     if (physics && (
       powellSacramento(b, physics, item) ||
       powellPair(b, physics, item) || powellCream(b, physics, item) || joiceCorner(b, physics, item) ||
-      sacRest(b, physics, item, facades) || universityClub(b, physics, item) || sacSouth(b, physics, item) ||
+      sacThird(b, physics, item, facades) || sacRest(b, physics, item, facades) ||
+      universityClub(b, physics, item) || sacSouth(b, physics, item) ||
       millerPlace(b, physics, item) || powellYwca(b, physics, item) ||
       powellUpper(b, physics, item) || powellNorth(b, physics, item, facades) ||
       taylorNorth(b, physics, item) || fairmontBlock(b, physics, item) ||

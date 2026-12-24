@@ -407602,7 +407602,7 @@
       "angle": 4,
       "recheck": {
         "revision": "powell-850-entry",
-        "model": "6ac36fa638d7824b24e05074bf7cef736c07681257cb7640b63c7bd70125f113",
+        "model": "352f239e997fbff47ffa3c4e42525e44b81250d7aa1a6cbc148629674513616c",
         "note": "The dark entrance marked 850 now sits between two arched windows. The modeled tree covers part of the left window. The stonework is brighter and the trim simpler than in the Powell photo.",
         "registration": {
           "source": "3210845e9c62d07acfdb5ca95bc74057da87d8bab55a42873b9502cd570c2abc",
@@ -407643,7 +407643,21 @@
       "model": "fdfa773e880f5524a4b5467233b21714a5345e5cfb098953c47510072bf85799",
       "yaw": -0.07394,
       "note": "Both Powell views show a garage on the left, arched windows and a central canopy. Deep shadow in the game hides the canopy supports and the stair landing. Confirm the entry and garage clearance.",
-      "finding": "partial"
+      "finding": "partial",
+      "angle": 4,
+      "recheck": {
+        "revision": "powell-canopy-stair",
+        "model": "26ff8aee86e52835b5c42d2d86bfc8a1a590c9c8867daff5250ed0a970bd5e67",
+        "note": "The central stair rises beneath a curved canopy with brackets. The left garage now has a recessed opening. The stair is usable. Four arched windows flank the canopy, with simpler glazing and brighter trim than in the photo.",
+        "registration": {
+          "source": "3e76ceeec0df222f36e1c5300cf9c907c5dd0859ffb419d3c26cfa4e498ddf8c",
+          "x": -1.79,
+          "z": -65.66,
+          "yaw": -0.07394,
+          "recordedX": -1.79,
+          "recordedZ": -65.66
+        }
+      }
     },
     {
       "id": "0102456",
@@ -407660,7 +407674,7 @@
       "angle": 4,
       "recheck": {
         "revision": "powell-twin-bays",
-        "model": "b68c59f5479754f0f2a217d9d179dd34855fd32ae7f768a9c0ef45d4b7c3abaa",
+        "model": "e8b71056adbaa3c36aeb495d0af31a817e69f0c96458436bec70c62df030dc98",
         "note": "The two pale angled bays project above the paired ground-floor window and the right-hand stair. The main roof is near 82.4 m. A car hides the foot of the stair in the photograph. The recess depth, tread count and small cornice ornaments remain approximate.",
         "registration": {
           "source": "293046eafb1733c44699fc9cc0ed4b18cec92d3d18be52e7bc65f5217338bbc1",
@@ -407732,7 +407746,7 @@
       "angle": 4,
       "recheck": {
         "revision": "california-brick-wall",
-        "model": "f83d0f6173bd4ef347df9d4696b5a0bc3870a504b4f7e4ee54f776393250df43",
+        "model": "c34ba3210f759ffbd420b399f4892b1ddd56800999e2862a713949590046e87e",
         "note": "The solid brick face on California now reaches the sidewalk, with a lane at the uphill end. The modeled brickwork is darker. Trees obscure the shallow upper recesses, so their spacing remains uncertain.",
         "registration": {
           "source": "e3ed4507a842082d31fc7c86439456595ba73166a152b6c5e9625f7a2282c17c",
@@ -407759,7 +407773,7 @@
       "angle": 4,
       "recheck": {
         "revision": "california-shop-awning",
-        "model": "d2c2cfb6a02912f8b3279278521041b93d09929886da4f958d6f25eca32fdff2",
+        "model": "5f6c634011ddd55d3942c083f9626abbae59c13a7d78be2f3213c0cfa8173816",
         "note": "At 1.3× the dark curved awning sits below the transom panes and above a recessed pair of red doors. The lettering is missing. The storefront and streetlamp appear farther right in the game.",
         "registration": {
           "source": "a49a391d597d06e29d23ee096057eed1cea96ece626c9961d541a0fb92280382",
@@ -407787,7 +407801,7 @@
       "angle": 4,
       "recheck": {
         "revision": "california-joice-corner",
-        "model": "95f65ef71f38d28c782f5e2197a7df7c8ea2ced43819bba480f851b9ccaafe46",
+        "model": "5e940e7ad48e3c75da8f188e1e81e2969492278155c748fdad2c12d098ff6d52",
         "note": "Two pale upper bays and a dark cornice face California. They sit farther right in the game. Foliage obscures most of the doorway and the Joice side in the photograph.",
         "registration": {
           "source": "634d42d85544019c4439cd1baf15cb9830318a456892a478884a850d4a44e913",
@@ -407810,7 +407824,22 @@
       "model": "b6398d1d4ea10a6c011c0d9baf213f28338bfcbcf3a7cf13ef90cdaaee564fab",
       "yaw": 1.95314,
       "note": "The oblique 2016 Joice view shows dark lower walls, narrow openings and pale siding on the right. The game shows red brick and square windows. The pole and angle make the frontage limits uncertain.",
-      "finding": "partial"
+      "finding": "partial",
+      "angle": 4,
+      "recheck": {
+        "revision": "joice-dark-base",
+        "model": "769341cb09d405bafee4866262a21097144c8d5a547602b7209c7678eb9417dc",
+        "note": "The Joice wall now has narrow rounded openings in a dark base with pale horizontal siding above. The pole aligns with the laser returns, but appears farther right than in the 2016 photo. The opening widths are approximate.",
+        "registration": {
+          "source": "352b298585040a536d78db17966fe27655563a42e8be9f3e4c815a2b6deacf1a",
+          "x": 72.01,
+          "z": -48.61,
+          "yaw": 1.95314,
+          "zoom": 1.7,
+          "recordedX": 72.01,
+          "recordedZ": -48.61
+        }
+      }
     },
     {
       "id": "0044794",
@@ -407823,7 +407852,22 @@
       "model": "552fb28ce0032f7ab41064eb5fec3868f305d82b070a7643dac7fc07338986bc",
       "yaw": 1.81983,
       "note": "Looking uphill on Joice in 2016, a dark base and doorway sit below a light projecting upper floor. The game shows a continuous tan wall. The near projection and adjoining entrances are hard to assign from this angle.",
-      "finding": "partial"
+      "finding": "partial",
+      "angle": 4,
+      "recheck": {
+        "revision": "joice-overhangs",
+        "model": "0bfeb326cc7200948e4949fe92f117f74f8f25030cc4742927c39121e5f4d499",
+        "note": "A pale upper bay projects above the recessed opening. A separate light door interrupts the dark base. The door sits in roughly the right place in the uphill view. The bay spacing, depth of the recess and lower trim remain uncertain.",
+        "registration": {
+          "source": "5f8a53d7911524f4c637e35a80319e241132b24ea920f3fd61bb3c75fee59842",
+          "x": 72.4,
+          "z": -62.6,
+          "yaw": 1.81983,
+          "zoom": 1.7,
+          "recordedX": 72.4,
+          "recordedZ": -62.6
+        }
+      }
     },
     {
       "id": "0017320",
@@ -407840,7 +407884,7 @@
       "angle": 4,
       "recheck": {
         "revision": "joice-service-doors",
-        "model": "8b5a17dee8a8d95f04436fd9d605b17c060b6837a2c6629f0283cf4b1bd9b918",
+        "model": "ec830ad1c1e1cd2a3381cf79c5f0d8d83112e6d66357b5175918d48c3c72b5ae",
         "note": "The Joice frontage now has a pale pink base, two red service doors, two posts and a recessed dark garage. The roof steps down between the upper wings. The exact door offsets and garage setback need a closer view. The Sacramento stair remains unresolved. LiDAR locates the curb about 70 cm farther into the lane. Both posts now sit on the walk and the curb lowers at the shutter.",
         "registration": {
           "source": "2a0b3be1dcb9df6b280c8864ca600ead3a6fff3faeb585fa91726738e4239644",
@@ -408382,6 +408426,24 @@
           "windows": "Two wide, dark horizontal window groups sit high on the blue upper wall. Horizontal siding and the white trim at both corners follow the October 2023 views.",
           "access": "Walked over 36 m in each direction between the curb and the corner house. Crossed the garage apron and climbed the entrance steps beside the brick wall. Reached the door landing at (-872.36, 5423.57) and the garage at (-872.27, 5419.14). Reversed at least 9.222 m from each stop."
         }
+      }
+    },
+    {
+      "id": "0002936",
+      "segment": "7560000",
+      "view": "Street view from Powell, uphill angle",
+      "baseline": "e6215863adae3f32a7f7f58476f0117c6b673583",
+      "source": "c869f085a123a274c2e6dd74b0e5bf48342843023c9f08232c140d0228fed6fa",
+      "date": "2025-08-21",
+      "photo": "beb12538ae75ca01c0dc78e4f6bb14881bf4e1df3ef509103374d8604c0ab7fe",
+      "model": "ef26fc1a79252c1ade098b389b21a7f85932d8e4137e7d053e8c7c857330ca54",
+      "yaw": -0.20598,
+      "note": "The 2025 photo shows light steps and dark brackets beneath the canopy. The entrance is in deep shadow in the game, and the steps appear flat.",
+      "finding": "partial",
+      "recheck": {
+        "revision": "powell-canopy-2025",
+        "model": "806a2c5caed110a5bb1fd9946068a91adae3b9db2dc6d0629da205def95cc1a8",
+        "note": "The second angle confirms pale steps below the canopy and a fire escape above it. A parked car and foliage obscure the uphill end. The step count and small ornaments remain approximate."
       }
     }
   ]
