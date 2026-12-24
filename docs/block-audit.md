@@ -99,6 +99,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Noe and Sanchez stair approaches | 1,290 | 0 | Compared Liberty and Noe and 20th and Sanchez against street photos. Checked both sides of a crossing for continued rails across traffic. |
 | Bradford below the iron gate | 1,291 | 1 | Compared four more east fronts, walked 31.36 m each way, reached and reversed from four garages and four entries. One passed. |
 | Betty Ann Ong Chinese Recreation Center | 1,292 | 1 | Walked Mason, Washington and Truett, checked both court stairs and approached the three doors and two gates. All 76 probes passed. |
+| West Bradford toward Cortland | 1,295 | 3 | Walked the sidewalk 31.32 m each way and reached the eight entrances and garages. Three new passes. |
+
+## West Bradford toward Cortland
+
+On [west Bradford toward Cortland](http://127.0.0.1:5175/blocks.html#060750251003009), three of four additional homes passed. A [2016 close view](https://www.mapillary.com/app/?pKey=901365327310871) confirms the two doors behind grilles. A 2023 view shows a replacement garage panel on the rust house. The mint house stays open for its lower door.
+
+Iron balcony ([before](../public/audit/changes/bradbalcony-before.png), [after](../public/audit/changes/bradbalcony-after.png)) · Curtained windows ([before](../public/audit/changes/bradsliders-before.png), [after](../public/audit/changes/bradsliders-after.png)) · Diamond gate ([before](../public/audit/changes/bradgreen-before.png), [after](../public/audit/changes/bradgreen-after.png)) · Rust siding ([before](../public/audit/changes/bradred-before.png), [after](../public/audit/changes/bradred-after.png))
 
 ## Betty Ann Ong Chinese Recreation Center
 

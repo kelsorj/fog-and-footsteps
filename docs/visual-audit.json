@@ -409448,6 +409448,145 @@
         "note": "Set the gym wall back from the roof edge. Restored the grilles, service panels and tilted sashes. The tree location differs. Walked in both directions to the gates uphill."
       },
       "view": "Street view from Washington facing the red wing"
+    },
+    {
+      "id": "0096560",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "faae12090c1403f112d5edf7ed5dca35f3a2b457",
+      "source": "a3d435a176f2e17143499b49542c346c08a8f2c4dee95e5b46c497d732216b13",
+      "date": "2023-10-10",
+      "photo": "38e594022b8bf366a93dec836684443d06a676ed8d74f8fde21b4d706d2c1f10",
+      "model": "462e66a4ab777f5eeb0973b0673b9aacc49a4658c64c932b37adb6ed87b47e6a",
+      "yaw": -2.804271473772585,
+      "note": "The blue door was on the downhill side. Three tall window groups and two ground windows took the places of the broad upstairs sliders, long iron rail and left garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-cream-balcony",
+        "model": "415335eb5fb9af4828375d78a4d379d22ba9a463ff23a93b2e21c7b1fb2855d8",
+        "note": "Set the cream house behind its long driveway. Added the low stepped flank wall and a six-panel balcony rail. Mapillary views 871150344417858 and 879751927004775 by marker_geo show the uphill slider beyond the tree. Older close views 777060999848248 and 901365327310871 by bhousel resolve the pale paneled door behind the grille. The final rendering simplifies the scrolls and roller blinds.",
+        "registration": {
+          "source": "a3d435a176f2e17143499b49542c346c08a8f2c4dee95e5b46c497d732216b13",
+          "x": -944.51,
+          "z": 5683.56,
+          "yaw": -2.804271473772585,
+          "photoYaw": -2.804271473772585,
+          "zoom": 1.03,
+          "recordedX": -946.41,
+          "recordedZ": 5681.83
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "415335eb5fb9af4828375d78a4d379d22ba9a463ff23a93b2e21c7b1fb2855d8",
+          "use": "Residential DAGid_27539_20261208. Two-level cream house on the west side of Bradford. Its private garage sits about 3.7 m behind the neighboring driveway fronts.",
+          "roof": "The straight projecting cap follows 231 USGS 2023 returns at a median roof elevation of 28.20 m. The edge extends 1.34 m beyond the source front.",
+          "doors": "A pale paneled door is visible behind the ornamental grille on the right. The wide taupe garage on the left has a four-column white grid and a horizontal glass band.",
+          "windows": "Two broad three-part sliders with pale blinds face a continuous black rail. Thin vertical boards cover the cream upper projection.",
+          "access": "Followed the long concrete approach beside the stepped wall up to the grille and crossed the sloping drive. Walked over 31 m each way on the west sidewalk past the tree. Reached the closed grille at (-953.96, 5677.45) and the garage at (-954.74, 5680.74). Reversed at least 6.795 m from each stop."
+        }
+      }
+    },
+    {
+      "id": "0095108",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "faae12090c1403f112d5edf7ed5dca35f3a2b457",
+      "source": "23ca6f3bbd5425171bca588e1348ef9d3fce341a83973c3f80e23d5a03f6ef8d",
+      "date": "2023-10-10",
+      "photo": "d8496ca9e310286de1417559ff871dd54e887443ad4c2342e89f3eb4115b4560",
+      "model": "6d0daddc6a9d531cca81b3a248851a07a08c6474f7089b4c946b6a82a60e6d3e",
+      "yaw": 3.0522530502496363,
+      "note": "Three tall sash windows and a brown paneled garage replaced two wide sliders and a white garage. A flat black door omitted the grille and deep return.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-curtained-sliders",
+        "model": "f4d19f49a30c69bcc1681e5f64625b32442e3dafa6d66f7cbf9baaf02f342122",
+        "note": "Rebuilt the pale horizontal siding around two wide curtained windows. Mapillary views 1060561985122630 and 1388298852032588 by marker_geo confirm the opening and garage band above the parked car. Close view 901365327310871 by bhousel shows the white door with narrow upper glass. The final comparison follows the drapery and the gate pattern more closely. The folds and curls are simplified.",
+        "registration": {
+          "source": "23ca6f3bbd5425171bca588e1348ef9d3fce341a83973c3f80e23d5a03f6ef8d",
+          "x": -944.4,
+          "z": 5687.44,
+          "yaw": 3.0522530502496363,
+          "photoYaw": 3.0522530502496363,
+          "zoom": 1,
+          "recordedX": -947.04,
+          "recordedZ": 5685.17
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "f4d19f49a30c69bcc1681e5f64625b32442e3dafa6d66f7cbf9baaf02f342122",
+          "use": "Residential DAGid_27540_20261208. Two-level house near Cortland on west Bradford. A private garage shares the ground level with a separate uphill entrance.",
+          "roof": "A level white fascia projects above the horizontal siding. The main roof reaches 27.63 m from the median of 245 USGS 2023 points. Seven samples across the edge indicate a 1.31 m projection.",
+          "doors": "The right grille stands in front of a white door with a narrow vertical pane and dark side glazing. The white garage has four columns with a light band near the top and low ventilation slots.",
+          "windows": "Two wide three-part window groups with dark frames and gathered pale curtains sit above the drive and grille. Horizontal lap siding continues on the exposed side.",
+          "access": "Approached the closed grille and returned across the drive from the garage. Walked the 31 m section of west sidewalk in both directions. Reached the closed grille at (-952.06, 5685.71) and the garage at (-952.89, 5689.21). Reversed at least 6.804 m from each stop."
+        }
+      }
+    },
+    {
+      "id": "0107057",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "faae12090c1403f112d5edf7ed5dca35f3a2b457",
+      "source": "e353bc3e432cd8ad2c0fe19e5575e16625fdd6a82b65d80cf19c6cf5ba7d14e8",
+      "date": "2023-10-10",
+      "photo": "dff376197443b1a5228ba75baf2e9f74a34ffa0a106c4305d34de4932cf22999",
+      "model": "9ecf523d47a4e1a0f1912bac8395bbd0b0a21fee7ca69c421010ba9a24a61278",
+      "yaw": -2.6425467830712557,
+      "note": "The generated model had a brown door, beige blockwork and a blind tan garage. The projecting mint upper room and four arched garage lights were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-mint-fanlights",
+        "model": "98286d860cc579536e8def52ad9acb1ad0f2b6393d9f06aca5317487165526b7",
+        "note": "Restored the two wide sliders, tall white trim, darker green ground wall, white garage and diamond grille. The main roof follows 244 USGS 2023 returns at 27.12 m. Mapillary views 735969015211959 and 6596078893854597 by marker_geo supply the upper edge and second window. Close view 917221572464770 by bhousel shows the dark recess under the transom. The lower door is hidden by a car in that image and stays in shadow in 2023, so its finish remains open. Walked the west sidewalk in both directions for over 31 m. Reached the closed grille at (-953.78, 5693.15) and the garage at (-954.59, 5696.49). Reversed at least 6.731 m from each stop.",
+        "registration": {
+          "source": "e353bc3e432cd8ad2c0fe19e5575e16625fdd6a82b65d80cf19c6cf5ba7d14e8",
+          "x": -947.12,
+          "z": 5699.75,
+          "yaw": -2.6425467830712557,
+          "photoYaw": -2.6425467830712557,
+          "zoom": 1,
+          "recordedX": -950.12,
+          "recordedZ": 5697.92
+        }
+      }
+    },
+    {
+      "id": "0098863",
+      "segment": "3063000",
+      "angle": 4,
+      "baseline": "faae12090c1403f112d5edf7ed5dca35f3a2b457",
+      "source": "ffde791e32627333f85119074bf98a5963e7e60d335b32da442066f917e590e1",
+      "date": "2023-10-10",
+      "photo": "4c0e06fb138a9e54f29db47cc5249b4c3b555a5f592852c4a441fe6ba5de904c",
+      "model": "756f7f30d514cef38ab2ac002c585cb289f47a6be1ae89ef4654973a3eccffa2",
+      "yaw": -2.6870798320840548,
+      "note": "A flat red photographic panel clipped the upper windows at the roof. The stretched lower picture replaced the separate gate, recessed doorway and garage ramp.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "bradford-rust-vertical",
+        "model": "ecaed8d543702c3f3c924d79c735562a964a270e4fe4741f456955c3cf56c7c4",
+        "note": "Modeled the rust-colored upper projection and separate white ground wall. The crown is clearer in Mapillary view 1051100796132775 by marker_geo. View 6756791377769892 by the same contributor shows the pale door through the grille, with the dark left-side opening also visible in 917221572464770 by bhousel. The 2016 image 134888461900432 by bhousel shows four glazed garage sections. The 2023 view shows a solid third section, which the model uses. Gate scrollwork and curtain folds are simplified.",
+        "registration": {
+          "source": "ffde791e32627333f85119074bf98a5963e7e60d335b32da442066f917e590e1",
+          "x": -948.62,
+          "z": 5706.81,
+          "yaw": -2.6870798320840548,
+          "photoYaw": -2.6870798320840548,
+          "zoom": 1,
+          "recordedX": -951.94,
+          "recordedZ": 5704.86
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ecaed8d543702c3f3c924d79c735562a964a270e4fe4741f456955c3cf56c7c4",
+          "use": "Residential DAGid_27542_20261208. Two-level west Bradford house directly uphill of the blue corner house at Cortland, with a double garage beside a separate entrance.",
+          "roof": "The white projecting edge extends 1.33 m beyond the survey front. The flat roof is at 26.96 m from the median of 256 USGS 2023 points.",
+          "doors": "A pale door and dark left-side glazing sit behind the ornamental gray grille at the uphill end. The broad garage has three dark panes across four columns and two low vent groups.",
+          "windows": "Two three-pane sliders with dark divisions, white surrounds and pale curtains sit in the rust red vertical siding. The downhill angle supplies the top edge cropped from the primary.",
+          "access": "Walked up to the gate and separately crossed the short garage apron. Both directions along the 31 m sidewalk cleared the curb tree. Reached the closed grille at (-955.49, 5700.47) and the garage at (-956.32, 5703.89). Reversed at least 6.782 m from each stop."
+        }
+      }
     }
   ]
 }

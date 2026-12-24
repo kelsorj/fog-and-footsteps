@@ -1,4 +1,5 @@
 import { washington1151, ongGrade } from './washington1151'
+import { bernalNext7 } from './bernalNext7'
 import { bernalNext6 } from './bernalNext6'
 import { bernalNext5 } from './bernalNext5'
 import { prattCorner } from './prattEnd'
@@ -888,6 +889,7 @@ function architecture(
         upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         washington1151(batch, item, near, near && (item.id === '0139052' || item.id === '0000837') ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
+        bernalNext7(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext6(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext5(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext4(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??

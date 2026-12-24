@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251003009',
+    image: 'bradbalcony',
+    title: 'Iron balcony',
+    note: 'A narrow balcony crosses the two window groups above the garage and matching iron gate.',
+    id: '0096560',
+    shot: '1060561985122630',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradsliders',
+    title: 'Curtained windows',
+    note: 'Two wide windows look down on a white garage and a recessed grilled doorway.',
+    id: '0095108',
+    shot: '871150344417858',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradgreen',
+    title: 'Diamond gate',
+    note: 'The pale mint siding, green base and white fanlight garage replace a generic facade. The door behind the grille is in shadow.',
+    id: '0107057',
+    shot: '6756791377769892',
+  },
+  {
+    code: '060750251003009',
+    image: 'bradred',
+    title: 'Rust siding',
+    note: 'The solid panel in the white garage follows the 2023 photograph.',
+    id: '0098863',
+    shot: '6596078893854597',
+  },
+  {
     code: '060750112001003',
     image: 'ongdoors',
     title: 'Mason entry',
