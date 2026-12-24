@@ -189,6 +189,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific between Laguna and Octavia | 1,567 | 4 | Four of seven passed after 31 views, 302 travel points and 19 closed-door or gate tests. |
 | Upper Ellsworth gables and bays | 1,571 | 4 | Two more homes passed on the west side. Tested the timber deck and enclosed stairs. |
 | Battery north of Pacific | 1,575 | 4 | Seven of eight buildings now pass. Crossed the west Battery and Pacific frontages in both directions. |
+| Pacific between Buchanan and Laguna | 1,581 | 6 | Six passed. All 340 travel targets cleared within 52 mm and 24 approaches stopped at solid walls. |
+
+## Pacific between Buchanan and Laguna
+
+On [north Pacific from Buchanan to Laguna](http://127.0.0.1:5175/blocks.html#060750132004004), compared eight buildings across 31 views. Six passed. Correcting the wall return on Buchanan cleared the five failed movement targets. Tested both directions on 129 m of Pacific, 9 m of Buchanan and 24 m of Laguna, including three stair approaches.
+
+Rounded bay on Pacific ([before](../public/audit/changes/pacificroundbay-before.png), [after](../public/audit/changes/pacificroundbay-after.png)) · Paired bays on Pacific ([before](../public/audit/changes/pacificiron-before.png), [after](../public/audit/changes/pacificiron-after.png)) · Pink house on Pacific ([before](../public/audit/changes/pacificpink-before.png), [after](../public/audit/changes/pacificpink-after.png)) · Pacific at Laguna ([before](../public/audit/changes/pacificrib-before.png), [after](../public/audit/changes/pacificrib-after.png))
 
 ## Battery north of Pacific
 

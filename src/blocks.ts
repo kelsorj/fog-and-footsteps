@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750132004004',
+    image: 'pacificroundbay',
+    title: 'Rounded bay on Pacific',
+    note: 'A stair rises to the dark doorway beside the curved bay.',
+    id: '0024409',
+    shot: '675693323911145',
+  },
+  {
+    code: '060750132004004',
+    image: 'pacificiron',
+    title: 'Paired bays on Pacific',
+    note: 'Separate shutters flank the pedestrian grille below the white bays and ironwork.',
+    id: '0040898',
+    shot: '217019164004983',
+  },
+  {
+    code: '060750132004004',
+    image: 'pacificpink',
+    title: 'Pink house on Pacific',
+    note: 'The front steps back from its neighbors with two narrow posts and a deep entry.',
+    id: '0014318',
+    shot: '1827088514293023',
+  },
+  {
+    code: '060750132004004',
+    image: 'pacificrib',
+    title: 'Pacific at Laguna',
+    note: 'The tall door sits behind a ribbed arch beside three clipped trees.',
+    id: '0004287',
+    shot: '6099227246775750',
+  },
+  {
     code: '060750105001018',
     image: 'battery701',
     title: '701 Battery Street',

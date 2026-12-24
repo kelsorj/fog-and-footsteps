@@ -3859,5 +3859,11 @@
   "0002584": {"ref": "registered/0002584", "source": "ebd6842e7f2d66d410a4d6de065071831441c3ab05aa462595411614ad26136e", "x": 819.14, "z": -543.36, "yaw": -2.976002},
   "0021683": {"ref": "registered/0021683", "source": "b8a87673d687b5d2ad7569fcc2c4f7217883f96d85d207ae5090ef1e9aa67bf9", "x": 817.14, "z": -495.55, "yaw": -2.486689},
   "0007236": {"ref": "registered/0007236", "source": "321b5c9cc169142ebb06c33fb57eef5843b9b5b59f58f2784f94d475cdf88634", "x": 819.83, "z": -536.02, "yaw": -0.587019},
-  "0041060": {"ref": "registered/0041060", "source": "7fa7b0f4c67cda577a0c86a6f580e616dca7be7f6afa827847545c5c145078f9", "x": 819.35, "z": -518.84, "yaw": 0.076744}
+  "0041060": {"ref": "registered/0041060", "source": "7fa7b0f4c67cda577a0c86a6f580e616dca7be7f6afa827847545c5c145078f9", "x": 819.35, "z": -518.84, "yaw": 0.076744},
+  "0024409": {"ref": "registered/0024409", "source": "b770fc00b35bea7b4bc9d67846d0edae7f01f9bb4620c443dfa39275ad1493f5", "x": -1874.94, "z": -499.75, "yaw": -1.4902861},
+  "0040898": {"ref": "registered/0040898", "source": "acc7b1395783e87e056b34faa3f64cc21a22183911b96a81f5b8d3c7cb19b8af", "x": -1848.61, "z": -500.06, "yaw": -1.5007959},
+  "0014318": {"ref": "registered/0014318", "source": "82e04d9958509ada8cc369c5f60a37a33cd0944018e87422d78c164cb6f2b18d", "x": -1837.31, "z": -499.3, "yaw": -1.6802742},
+  "0004179": {"ref": "registered/0004179", "source": "00144e17f4be25eac8b62670ca6fc52dee7d04c812029c27d6fd4fd8c0dbc9c2", "x": -1823.34, "z": -499, "yaw": -1.6068213},
+  "0003489": {"ref": "registered/0003489", "source": "c09fd2f7dc2681c54b58e0f45cdfa7603e691ed6d9af3408ba9e547d9a3ba4a3", "x": -1808.87, "z": -496.58, "yaw": -1.6151751},
+  "0004287": {"ref": "registered/0004287", "source": "813bd8d5a2f256041ae2481f78ce065ed053d786d48c3dca7529debb47906236", "x": -1773.25, "z": -500.1, "yaw": -1.6447354}
 }

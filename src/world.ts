@@ -423,6 +423,7 @@ import { vistaNorth } from './vistaNorth'
 import { vanNessGables } from './vanNessGables'
 import { vanNessMid } from './vanNessMid'
 import { vanNessBays } from './vanNessBays'
+import { pacificNext14, pacificNext14Site, pacificNext14Tree, pacificNext14Canopy } from './pacificNext14'
 import { pacificNext13, pacificNext13Site } from './pacificNext13'
 import { pacificNext12, pacificNext12Site, pacificNext12Canopy, pacificNext12Tree } from './pacificNext12'
 import { pacificNext11, pacificNext11Site } from './pacificNext11'
@@ -1041,6 +1042,7 @@ function architecture(
         vanNessGables(batch, item, near) ??
         vanNessMid(batch, item, near, near && id === '0007417' ? { walker: world, colliders: entry.colliders } : undefined) ??
         vanNessBays(batch, item, near, near && (id === '0011786' || id === '0012426') ? { walker: world, colliders: entry.colliders } : undefined) ??
+        pacificNext14(batch, item, near, near && pacificNext14Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         pacificNext13(batch, item, near, near && pacificNext13Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         pacificNext12(batch, item, near, near && pacificNext12Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         pacificNext11(batch, item, near, near && pacificNext11Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
@@ -2191,6 +2193,7 @@ export class CityWorld {
               : key === '-31_22' ? trees.map(([x, z]): Point =>
                 x === -7667.6 && z === 5629.4 ? [-7676.57, 5631.65] : [x, z])
               : key === '-4_-3' ? pacificTrees(trees)
+              : key === '-8_-3' ? trees.filter(pacificNext14Tree)
               : key === '-7_-3' ? trees.map(pacificNext12Tree)
               : marketTrees(key, trees)
             data.t = planted.filter(
@@ -2667,6 +2670,7 @@ export class CityWorld {
           limits.set(tree, 0.65)
       }
       if (key === '-4_-3') pacificCanopies(limits)
+      if (key === '-8_-3') pacificNext14Canopy(limits)
       if (key === '-7_-3') pacificNext12Canopy(limits)
       if (key === '0_-2') nobRow6Canopies(limits)
       if (key === '-2_-1') {

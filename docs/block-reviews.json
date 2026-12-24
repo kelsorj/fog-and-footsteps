@@ -533,5 +533,11 @@
     "checked": "Two of seven pass, including the Old Ship Saloon. Checked both frontages and the Battery and Pacific sidewalks.",
     "open": "Check the three other street fronts and reconcile old records 0110180 and 0170246 with the newer building seen across the gap. Verify corners, current signs and planting.",
     "evidence": "https://www.mapillary.com/app/?pKey=381553323487268"
+  },
+  "060750132004004": {
+    "name": "Pacific between Buchanan and Laguna",
+    "checked": "Six passed. All 340 travel targets cleared within 52 mm and 24 approaches stopped at solid walls.",
+    "evidence": "https://www.mapillary.com/app/?pKey=675693323911145",
+    "open": "Check the stair door at 0016797, shaded recess at 0051660, lower Laguna drive, tree positions on Buchanan, corners and remaining perimeter."
   }
 }
