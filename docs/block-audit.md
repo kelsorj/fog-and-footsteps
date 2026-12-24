@@ -79,6 +79,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Washington between Codman and Wetmore | 1,240 | 4 | Walked Washington both ways, checked the recessed landings and walked the connecting alleys. |
 | Washington between Wetmore and Mason | 1,246 | 6 | Walked Mason and Washington in both directions and checked the steps from the sidewalk. The three adjacent blocks had 50 approaches and 16 street and alley trials. |
 | Washington west of Taylor | 1,252 | 6 | Completed six through walks and 56 return probes of stairways, garden edges, entrances and garages. |
+| North side of Washington between Mason and Powell | 1,269 | 17 | Checked 62 entrances and gates, walked eight sidewalk routes and followed each switchback to the Powell door and back. |
+
+## North side of Washington between Mason and Powell
+
+On the [north side of Washington, Mason to Powell](http://127.0.0.1:5175/blocks.html#060750113001006), seventeen of twenty-three buildings pass all five checks. Four of the twenty-one photo comparisons remain partial. Two rear buildings have no direct view. Camera positions were adjusted by 2.66 to 9.00 m using visible corners and entrances. The original photo locations remain in the records.
+
+Powell brick stairs ([before](../public/audit/changes/powelltwinstairs-before.png), [after](../public/audit/changes/powelltwinstairs-after.png)) · Tiled porch ([before](../public/audit/changes/washtiled-before.png), [after](../public/audit/changes/washtiled-after.png)) · Yellow recess ([before](../public/audit/changes/washyellow-before.png), [after](../public/audit/changes/washyellow-after.png)) · Rounded bays ([before](../public/audit/changes/washbrickarch-before.png), [after](../public/audit/changes/washbrickarch-after.png)) · Mason columns ([before](../public/audit/changes/masoncolumn-before.png), [after](../public/audit/changes/masoncolumn-after.png)) · Mason shop ([before](../public/audit/changes/masonsalmon-before.png), [after](../public/audit/changes/masonsalmon-after.png))
 
 ## Washington west of Taylor
 
