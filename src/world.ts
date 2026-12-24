@@ -1,3 +1,4 @@
+import { bernalWest2 } from './bernalWest2'
 import { bernalNext } from './bernalNext'
 import { bradfordEast } from './bradfordEast'
 import { pineJones } from './pineJones'
@@ -877,6 +878,7 @@ function architecture(
         taylorRest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        bernalWest2(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bradfordEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??

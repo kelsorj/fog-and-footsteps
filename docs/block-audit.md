@@ -86,6 +86,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Bradford above Mayflower | 1,282 | 1 | Walked the 63.7 m east sidewalk in both directions and checked 14 approaches, including four stairs. |
 | Bradford west at Mayflower | 1,283 | 1 | Walked 43 m along Bradford in both directions and reached three entries and three garages. |
 | Powell from Sacramento to California | 1,283 | 0 | Walked Powell around the California corner and back, including the University Club door. Walked Joice in both directions. Reached the Powell stair, both service doors, garage and Sacramento wall. Checked 44 stops. |
+| West Bradford below Mayflower | 1,284 | 1 | Walked 48 m along Bradford in both directions and reached three more entries and garages. |
+
+## West Bradford below Mayflower
+
+Three more homes on [west Bradford](http://127.0.0.1:5175/blocks.html#060750251002010) have distinct fronts. A red garage replaces a window in the taupe house. Its recessed entry sits beside a light planter. The neighboring home has a charcoal gable and grille, and the corner has angled windows and brick planting beds. Roof levels follow the 2023 laser survey. Only the taupe house passed all five checks.
+
+Red garage ([before](../public/audit/changes/bradfordred-before.png), [after](../public/audit/changes/bradfordred-after.png)) · Charcoal gable ([before](../public/audit/changes/bradfordcharcoal-before.png), [after](../public/audit/changes/bradfordcharcoal-after.png)) · Angled windows ([before](../public/audit/changes/bradfordangled-before.png), [after](../public/audit/changes/bradfordangled-after.png))
 
 ## Powell from Sacramento to California
 

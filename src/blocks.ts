@@ -18,6 +18,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002010',
+    image: 'bradfordred',
+    title: 'Red garage',
+    note: 'A red garage replaces a ground-floor window. Steps lead under the overhang beside a planter.',
+    id: '0150943',
+    shot: '276834351380324',
+  },
+  {
+    code: '060750251002010',
+    image: 'bradfordcharcoal',
+    title: 'Charcoal gable',
+    note: 'The upper window sits in the gable above a stone-framed grille. Flower pots stand above the garage.',
+    id: '0148079',
+    shot: '1584655632067957',
+  },
+  {
+    code: '060750251002010',
+    image: 'bradfordangled',
+    title: 'Angled windows',
+    note: 'Vertical siding and two angled window walls follow the corner above brick planting beds.',
+    id: '0029641',
+    shot: '1477506309712906',
+  },
+  {
     code: '060750254023006',
     image: 'alemanyparking',
     title: 'Vendor parking',
