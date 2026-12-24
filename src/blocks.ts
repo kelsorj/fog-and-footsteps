@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750252002008',
+    image: 'ripleywhitecorner',
+    title: 'Alabama corner',
+    note: 'The white overhang, blue siding, garage and glazed entrance follow the corner photo.',
+    id: '0094482',
+    shot: '460388511920865',
+  },
+  {
+    code: '060750252002008',
+    image: 'ripleydiamond',
+    title: 'Diamond garage',
+    note: 'The diamond now sits on the correct white garage below a band of windows. An arched gate screens the entrance.',
+    id: '0111421',
+    shot: '3893942750725381',
+  },
+  {
+    code: '060750252002008',
+    image: 'ripleytiles',
+    title: 'Tiled Ripley front',
+    note: 'A row of tiles runs under the shop-style glazing. The separate doors lead to residential space.',
+    id: '0058875',
+    shot: '388790618852790',
+  },
+  {
     code: '060750611012007',
     image: 'hotalinglamps',
     title: 'Hotaling lamps',

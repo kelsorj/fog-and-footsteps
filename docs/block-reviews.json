@@ -377,5 +377,11 @@
     "checked": "Four fronts compared, three passed. Tested the approaches and the south sidewalk in both directions.",
     "open": "Check outer thresholds of the two wings of 0004798, Hotaling, Sansome and remaining frontage.",
     "evidence": "https://www.mapillary.com/app/?pKey=585566860039825"
+  },
+  "060750252002008": {
+    "name": "South Ripley west of Alabama",
+    "checked": "Nine Ripley fronts compared, one passed. Tested 20 approaches, returns and both directions of the south sidewalk.",
+    "evidence": "https://www.mapillary.com/app/?pKey=460388511920865",
+    "open": "Check the gated entry, foliage, changes since 2016, garage slopes, upper windows and the remaining perimeter."
   }
 }

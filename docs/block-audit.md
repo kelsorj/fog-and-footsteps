@@ -148,6 +148,13 @@ For each linked node, record the result of the visual corner and crossing review
 | South Ripley west of Peralta | 1,459 | 2 | Compared eight additional Ripley houses. Two passed the five checks. Tested 18 approaches and the full south walk both ways. |
 | North Pacific from Hyde to Leavenworth | 1,470 | 11 | Compared all 17 fronts in 40 views, with 11 passes. Walked and ran the block in both directions, including the passage behind the shelter. |
 | Jackson from Hotaling to Sansome | 1,477 | 7 | Of eight fronts in three blocks, seven passed. Tested 30 stops and 20 walks. At 463 Jackson the storefront and side return passed. |
+| South Ripley west of Alabama | 1,478 | 1 | Nine Ripley fronts compared, one passed. Tested 20 approaches, returns and both directions of the south sidewalk. |
+
+## South Ripley west of Alabama
+
+On [Ripley west of Alabama](http://127.0.0.1:5175/blocks.html#060750252002008), checked nine houses against nine matched views. One passed all five checks. Walked 76.85 m each way and reached 20 stops and returned. The other eight remain open for obscured entrances or incomplete views.
+
+Alabama corner ([before](../public/audit/changes/ripleywhitecorner-before.png), [after](../public/audit/changes/ripleywhitecorner-after.png)) · Diamond garage ([before](../public/audit/changes/ripleydiamond-before.png), [after](../public/audit/changes/ripleydiamond-after.png)) · Tiled Ripley front ([before](../public/audit/changes/ripleytiles-before.png), [after](../public/audit/changes/ripleytiles-after.png))
 
 ## Jackson from Hotaling to Sansome
 
