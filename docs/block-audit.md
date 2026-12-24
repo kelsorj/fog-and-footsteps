@@ -80,6 +80,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Washington between Wetmore and Mason | 1,246 | 6 | Walked Mason and Washington in both directions and checked the steps from the sidewalk. The three adjacent blocks had 50 approaches and 16 street and alley trials. |
 | Washington west of Taylor | 1,252 | 6 | Completed six through walks and 56 return probes of stairways, garden edges, entrances and garages. |
 | North side of Washington between Mason and Powell | 1,269 | 17 | Checked 62 entrances and gates, walked eight sidewalk routes and followed each switchback to the Powell door and back. |
+| Grafton, Orizaba and Ashton | 1,274 | 5 | Walked Orizaba, Ashton and Grafton in both directions. Reached 11 entrances, nine garages and two carports and backed away. Checked stops at seven fences and two gates. |
+
+## Grafton, Orizaba and Ashton
+
+On the [Grafton to Lakeview block](http://127.0.0.1:5175/blocks.html#060750313013009), all eleven buildings now have a comparison to September 2016 imagery. Five pass all checks. The carports, raised decks and stairs follow the grade from Orizaba to Ashton.
+
+Grafton corner ([before](../public/audit/changes/graftonred-before.png), [after](../public/audit/changes/graftonred-after.png)) · Timber deck ([before](../public/audit/changes/orizabadeck-before.png), [after](../public/audit/changes/orizabadeck-after.png)) · Slate siding ([before](../public/audit/changes/orizabaslate-before.png), [after](../public/audit/changes/orizabaslate-after.png)) · Blue house on Ashton ([before](../public/audit/changes/ashtonblue-before.png), [after](../public/audit/changes/ashtonblue-after.png))
 
 ## North side of Washington between Mason and Powell
 

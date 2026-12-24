@@ -406907,6 +406907,355 @@
           "recordedZ": -384.54
         }
       }
+    },
+    {
+      "id": "0040407",
+      "segment": "6365000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "5afefd11898aa4e3d911bd564d57f14ca5b04da9e5d68c59621c953094985971",
+      "date": "2016-09-19",
+      "photo": "f5620356851bcddb9fd5af12124f180d42dacbcc7bba0076890e526f2c25d540",
+      "model": "09d899accd92c7ccda1cc60b1c458a737bf97d0f03a02ccfa8b1349b2ef0d491",
+      "yaw": 1.676338876669763,
+      "note": "The blue Grafton wall showed two small dark doors and repeated windows in place of the wide garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "89191109becd13a729131f1d51eef46f17b7a430df17695ae5e18f706a02aeac",
+        "note": "The corner view confirms the red projection above the garage. The cream half sits farther back. The low masonry band, glass blocks and gate are simplified.",
+        "registration": {
+          "source": "5afefd11898aa4e3d911bd564d57f14ca5b04da9e5d68c59621c953094985971",
+          "x": -5896.21,
+          "z": 7147.55,
+          "yaw": 1.676338876669763,
+          "photoYaw": 1.0144798163384372,
+          "recordedX": -5892.75,
+          "recordedZ": 7154.86
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "89191109becd13a729131f1d51eef46f17b7a430df17695ae5e18f706a02aeac",
+          "use": "Residential DAGid_57447_20261208. This corner home faces Grafton. A barred ground floor window turns onto Orizaba.",
+          "roof": "Two levels with a flat cap over a stepped plan. The right upper wall projects toward Grafton. The modeled roof is at 117.51 m. The median of 63 nearby 2023 lidar returns is 117.53 m on the same grid.",
+          "doors": "A dark grille near the middle and three small boxes precede a wide white garage with a glazed top row. The window at the left has bars.",
+          "windows": "A broad window and a small square grid fill the cream recess. Two groups of three lights sit in red horizontal siding above the low stone facing.",
+          "access": "The entrance has a short rise behind the shrubs. The concrete apron reaches the garage on the Orizaba side. I walked the Grafton sidewalk both ways past the corner. In the game I reached the gate at (-5895.53, 7161.33) and the garage at (-5901.02, 7159.49). The shortest return from these stops was 6.93 m."
+        }
+      }
+    },
+    {
+      "id": "0152256",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "0193a496d162c793cf3da40f6a0bddbcab6cc0bbcac35103b0c0b52f6f1a5f92",
+      "date": "2016-09-19",
+      "photo": "6aeb6e0d770515cb2ae31fe33ed881fd43ed0f8eb752489f2add1f704de39932",
+      "model": "eea9c70f1ad8956e96ea68b4cb13ed73c74fd2c41b8fc7f6235a602f3818fe8d",
+      "yaw": 3.2469755880840387,
+      "note": "A cream wall with dark repeated openings missed the porch and the garage under the angled bay on Ashton.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "30d972f7a6ecef7184eea732670708dd1abe5ab9698b223ef90016c8725bfa5c",
+        "note": "A close view shows the two narrow sidelights, white gabled hood and pale green horizontal siding. An uphill view resolves the long railed stair on the left. A parked vehicle and a timber screen hide the base of the right garage and part of the drive. The lower panels and approach remain estimates. In the game I reached the porch at (-5898.39, 7192.78) and the garage at (-5898.77, 7187). The shortest return from these stops was 14.57 m. The fence stopped the walker at (-5911.64, 7187.78).",
+        "registration": {
+          "source": "0193a496d162c793cf3da40f6a0bddbcab6cc0bbcac35103b0c0b52f6f1a5f92",
+          "x": -5883.71,
+          "z": 7191.76,
+          "yaw": 3.2469755880840387,
+          "photoYaw": 3.1874454989240566,
+          "zoom": 1.38,
+          "lowRise": true,
+          "recordedX": -5885.44,
+          "recordedZ": 7187.22
+        }
+      }
+    },
+    {
+      "id": "0094472",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "a876594ebd1e973d80d95267b0c203e695df06c730d3bdee83b7cee159f44865",
+      "date": "2016-09-19",
+      "photo": "cf47077add2e9f1704c57ddb94fd88896946a4f67680d26a4fe5e58d9f52e8d9",
+      "model": "718b01895c13f86faa38a53a1115baf3c96ea74b9d83ab393bdd676a1e9e4d1b",
+      "yaw": 3.2299794414327807,
+      "note": "The pale front used the same dark windows across the ground floor where the porch and garage meet Ashton.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "ecdf996d4ff5cb32502c2a780012b7bfd5ae52a3f7fda325f69265ea54c91615",
+        "note": "Two angles separate the blue house from its olive neighbor. A view past the parked vehicles confirms the white grid on the garage. The wooden screens, porch glazing and planting are simplified.",
+        "registration": {
+          "source": "a876594ebd1e973d80d95267b0c203e695df06c730d3bdee83b7cee159f44865",
+          "x": -5882.56,
+          "z": 7204.57,
+          "yaw": 3.2299794414327807,
+          "photoYaw": 2.9258275190832275,
+          "zoom": 1.38,
+          "lowRise": true,
+          "recordedX": -5885.84,
+          "recordedZ": 7192.14
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ecdf996d4ff5cb32502c2a780012b7bfd5ae52a3f7fda325f69265ea54c91615",
+          "use": "Residential DAGid_57449_20261208. The entrance and single garage of this blue home face Ashton. The Orizaba side has a stepped fenced yard.",
+          "roof": "A shallow transverse roof covers the main floor above the garage. A smaller gable projects over the porch. The modeled ridge is at 126.05 m. The median of 61 nearby 2023 lidar returns is 125.94 m on the same grid.",
+          "doors": "Pale door below a white hood on the left, with a separate pale blue garage door and a white rectangular grid on the right.",
+          "windows": "Blue lap siding, two large pale framed windows and three small high openings on the downhill return.",
+          "access": "A short white railed stair reaches the porch. The concrete drive slopes gently down to the right bay. Both walks started 14 m out, across the Ashton sidewalk. In the game I reached the porch at (-5900.38, 7205.48) and the garage at (-5900.52, 7199.25). The shortest return from these stops was 14.40 m. The fence stopped the walker at (-5913.6, 7199.08)."
+        }
+      }
+    },
+    {
+      "id": "0095907",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "d9b96c9b7c4893b6eb6070e29de7218aed44f1a01b4549cc4f0387298ee79b04",
+      "date": "2016-09-19",
+      "photo": "2d80bd993780673702790e31f921a03ea56661a0493f00e2bd6bb2204d8fc03e",
+      "model": "5bb7feddc3093e8ec67c40cd4ea6dced6345b6ec18309faf46813cd835f56e3d",
+      "yaw": 0.05712228120008493,
+      "note": "A solid pink three story wall and a single door closed the two open parking spaces beneath the Orizaba deck.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "2f298cc78dde6b9adc45626f08bc162ad39358da51848a55e88d4ff9843b9008",
+        "note": "The rear gable has two narrow windows above the enclosed extension. Horizontal boards span the two bays. I walked under both halves of the deck to the wall 4.11 m behind the footprint edge. Parked vehicles hide the recesses and a dark screen crosses the Ashton stair. The bay depths and front landing remain estimates. In the game I reached the porch at (-5901.63, 7211.17) and the carport at (-5911.88, 7209.16) and the carport at (-5912.36, 7212.46). The shortest return from these stops was 6.97 m. The fence stopped the walker at (-5915.87, 7215.17).",
+        "registration": {
+          "source": "d9b96c9b7c4893b6eb6070e29de7218aed44f1a01b4549cc4f0387298ee79b04",
+          "x": -5924.4,
+          "z": 7210.13,
+          "yaw": 0.05712228120008493,
+          "photoYaw": -0.0031553535032778496,
+          "recordedX": -5921.7,
+          "recordedZ": 7208.32
+        }
+      }
+    },
+    {
+      "id": "0132742",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "9913fce86e696c106fb99e76f4f681542cfa89270519fbc20ecbda2f393d4b67",
+      "date": "2016-09-19",
+      "photo": "1ee1b69c46a47d25562d8b4c0037df818bba643f90eb9a27ce5efade266e9e5f",
+      "model": "ab3ad314f2c61592e5a2dacb75409bc2bc4fe2e52e040acfe7475fc0556e417f",
+      "yaw": 3.2360943066255197,
+      "note": "The beige flat front and little doors missed the tall gable, left garage and white pickets on Ashton.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "14c9b4e95d827a9e79cb5372d1bb4c9faca62df915462c0191729eff95a0fca1",
+        "note": "An uphill view beyond the covered car shows the garage. A second angle reveals the stair rail by the dark door. The picket spacing and porch details are approximate.",
+        "registration": {
+          "source": "9913fce86e696c106fb99e76f4f681542cfa89270519fbc20ecbda2f393d4b67",
+          "x": -5886.12,
+          "z": 7228.06,
+          "yaw": 3.2360943066255197,
+          "photoYaw": 3.2088382629167236,
+          "zoom": 1.38,
+          "lowRise": true,
+          "recordedX": -5889.65,
+          "recordedZ": 7212.99
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "14c9b4e95d827a9e79cb5372d1bb4c9faca62df915462c0191729eff95a0fca1",
+          "use": "Residential DAGid_57451_20261208. This white home faces Ashton with a single garage in the lower uphill wing. A red board fence lines the Orizaba yard.",
+          "roof": "A steep central gable with an upper sash rises above the main floor. The shallower garage wing peaks separately at 131.36 m. The modeled ridge is at 132.88 m. The median of 324 nearby 2023 lidar returns is 132.69 m on the same grid.",
+          "doors": "A dark door sits to the right of the window group. A pale panel garage door fills the low left wing.",
+          "windows": "White siding, dark gable trim, a broad divided window with a narrow neighbor, and a single sash under the peak.",
+          "access": "The pickets end before the stairs to the right door. The driveway is uphill to the left. I walked both from 14 m out and passed along Ashton in both directions. In the game I reached the door at (-5903, 7222.92) and the garage at (-5904.37, 7230.34). The shortest return from these stops was 14.47 m. The fence stopped the walker at (-5917.41, 7224.1)."
+        }
+      }
+    },
+    {
+      "id": "0125108",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "9e4972cabb0bced9e8c3f869e96f5e819ca9946966d6ca55a247fcdcff4d2926",
+      "date": "2016-09-19",
+      "photo": "44b010070c8a86d9d25c4655469529e276b2672d58beb61390a9c0807736922b",
+      "model": "bb5255cb20053ac771ba5429a5409e66eb4df0d46785839f6d7ca7acb9007927",
+      "yaw": 0.11892369221264122,
+      "note": "A tan rectangle with a lone low door and even rows of dark windows stood where the red shingled gable faces Orizaba.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "3b85aa125078081e592361fe4bdaa880223cb64356d92d4c00dab33a86c4629a",
+        "note": "Two pipes, two narrow white sashes and a broad divided window now rise above a stepped wood fence. The 137.61 m ridge covers the left rooms. A side view shows high windows over the narrow drive. Trees conceal the Ashton approach. Its door and steps are provisional. In the game I reached the door at (-5904.78, 7242.34). The shortest return from these stops was 14.44 m. The fence stopped the walker at (-5919.79, 7241.52).",
+        "registration": {
+          "source": "9e4972cabb0bced9e8c3f869e96f5e819ca9946966d6ca55a247fcdcff4d2926",
+          "x": -5929.99,
+          "z": 7240.54,
+          "yaw": 0.11892369221264122,
+          "photoYaw": -0.12068429205316196,
+          "recordedX": -5925.34,
+          "recordedZ": 7234.88
+        }
+      }
+    },
+    {
+      "id": "0139284",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "57dd6a0724d6ead728db432b0350e774318f22c3fd4f2c0f347fe32705667fa0",
+      "date": "2016-09-19",
+      "photo": "d5983ca8a0a3bfe72e82e4b0bada001c7020175ccdae7ac5318005f3f78398ef",
+      "model": "fc597403118f5523e77c059b7b1aead389b92b1c8dfeb89d70531cd21946391d",
+      "yaw": 0.13658939266392156,
+      "note": "The blue wall and low red door on Orizaba missed the pale projecting upper room and the tall lattice fence.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "a378435b27082b6eb8140043a2fef4f1c13379d5704bd285e5c80adf90a99fb2",
+        "note": "The upper left window has a broad center pane and the right window sits farther back. Stepped wooden panels with diagonal lattice follow the hill. The lower wall and the Ashton entrance remain obscured by the fence and vegetation. In the game I reached the door at (-5907.45, 7278.27). The shortest return from these stops was 14.60 m. The fence stopped the walker at (-5924.22, 7275.73).",
+        "registration": {
+          "source": "57dd6a0724d6ead728db432b0350e774318f22c3fd4f2c0f347fe32705667fa0",
+          "x": -5933.47,
+          "z": 7273.32,
+          "yaw": 0.13658939266392156,
+          "photoYaw": 0.21612966961392452,
+          "lowRise": true,
+          "recordedX": -5933.94,
+          "recordedZ": 7265.13
+        }
+      }
+    },
+    {
+      "id": "0097568",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "f9a2fa92f8bea70c60d6932f91c89ba9fc39f88994943fe1aa1eff3335f6752a",
+      "date": "2016-09-19",
+      "photo": "3c4a9a4453c0c68ce8435be710f3582554cb8cd2ce7f38af7f0612fd019047ed",
+      "model": "e2766c51cf9753172bedf6893ec90b6473417b942c798278ad9125202a1680ef",
+      "yaw": 0.048441122884112425,
+      "note": "A white wall with a single small door and ground floor windows replaced the two rising green garages on Orizaba.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "74d7d4a04710b69137a0f2a4f1831fdbd7bf3682d8997a02e8a9725eab3f352a",
+        "note": "The two garage aprons step uphill beneath the divided sliders, vertical green siding and exposed roof joists. An oblique image shows the iron gate at the uphill hedge. A parked car obscures the lower right door and the pedestrian entrance beyond the hedge remains uncertain. In the game I reached the door at (-5909.09, 7287.79) and the garage at (-5923.55, 7281.44) and the garage at (-5924.24, 7285.46). The shortest return from these stops was 6.97 m. The side gate stopped the walker at (-5925.25, 7289.23).",
+        "registration": {
+          "source": "f9a2fa92f8bea70c60d6932f91c89ba9fc39f88994943fe1aa1eff3335f6752a",
+          "x": -5936.52,
+          "z": 7283.26,
+          "yaw": 0.048441122884112425,
+          "photoYaw": 0.032760965401771244,
+          "recordedX": -5935.93,
+          "recordedZ": 7279.51
+        }
+      }
+    },
+    {
+      "id": "0100700",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "98b20c1e67e8c0b970b581fa670697f02732b03427dafdb24cc835a3b86cf854",
+      "date": "2016-09-19",
+      "photo": "9ba32b4ca402071bf8a469819e7d232ce10fa30f754a817a7a7afd2736980260",
+      "model": "7b85fcbc094a23cd97b5d3f5a2394bcdf3aae9d992e046a49d1367c91f8de3ef",
+      "yaw": 0.1809368391504469,
+      "note": "A green door under repeated windows in the beige wall replaced the pink garage front and the iron entrance gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "5313b9b69c6486382762f7e8115f0a808a753a8e3ee6798a7f57e1d749a57184",
+        "note": "The downhill photograph clears the garage and middle grille. Another view shows a separate narrow gate between this building and the slate one. The game trees overlap different windows and the masonry pattern is simplified.",
+        "registration": {
+          "source": "98b20c1e67e8c0b970b581fa670697f02732b03427dafdb24cc835a3b86cf854",
+          "x": -5936.46,
+          "z": 7295.26,
+          "yaw": 0.1809368391504469,
+          "photoYaw": 0.26958220158497825,
+          "recordedX": -5937.32,
+          "recordedZ": 7294.92
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "5313b9b69c6486382762f7e8115f0a808a753a8e3ee6798a7f57e1d749a57184",
+          "use": "Residential DAGid_57455_20261208. This pink house faces Orizaba with living space over a single wide garage.",
+          "roof": "Two levels with a flat cap. The upper floor projects above the garage and central gate. The modeled roof is at 152.37 m. The median of 210 nearby 2023 lidar returns is 152.38 m on the same grid.",
+          "doors": "Cream garage with top lights and two low vents on the left. A tall grille covers the entrance and the uphill lower window has bars.",
+          "windows": "Two light framed sliders on the left and one on the right flank a textured pink panel. Similar masonry surrounds the garage.",
+          "access": "A sloped drive leads up from Orizaba. Steps rise beside it to the central grille. I walked the sidewalk both uphill and downhill past the separate side passage. In the game I reached the gate at (-5925.82, 7298.62) and the garage at (-5925.06, 7294.44). The shortest return from these stops was 6.92 m. The side gate stopped the walker at (-5927.02, 7302.99)."
+        }
+      }
+    },
+    {
+      "id": "0065935",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "de6ba40290a406d7598c2a280967d6e8d1300cf83827591bb38d6c15533e1690",
+      "date": "2016-09-19",
+      "photo": "b30e790f470028091c8f4a8c7ec7286d328a250fa163e31ae9b16cafc95c95c2",
+      "model": "90d406ea151d6e7e0d24232c69196522a03c258486307a20fffa1733ba458922",
+      "yaw": 0.10236497008331903,
+      "note": "The stretched photograph on the slope clipped both ends of the slate front and left the right entrance unreadable.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "7e085cfcc5227958b3594104a7f587f38be9248e3b746cf12d1232135f2299d3",
+        "note": "The downhill angle clears the garage door above the parked van. The uphill view shows the gate, lower window bars and concrete retaining walls. The ironwork and top lights are simplified.",
+        "registration": {
+          "source": "de6ba40290a406d7598c2a280967d6e8d1300cf83827591bb38d6c15533e1690",
+          "x": -5939.6,
+          "z": 7308.35,
+          "yaw": 0.10236497008331903,
+          "photoYaw": 0.18635258713702696,
+          "recordedX": -5938.06,
+          "recordedZ": 7312
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "7e085cfcc5227958b3594104a7f587f38be9248e3b746cf12d1232135f2299d3",
+          "use": "Residential DAGid_57456_20261208. The slate home has a wide garage below the downhill rooms and a separate entrance facing Orizaba.",
+          "roof": "Two levels under a pale overhang. The right projection sits higher than the larger left bay. The modeled roof is at 155.41 m. The median of 53 nearby 2023 lidar returns is 155.40 m on the same grid.",
+          "doors": "A white panel garage with a row of top lights on the left. The entrance grille is set between the projections beside a barred lower sash.",
+          "windows": "Vertical slate siding with four tall white framed windows on the left. A shorter pair fills the upper right projection.",
+          "access": "Low concrete walls flank the sloped garage approach. A narrower apron reaches the grille uphill. I walked past both on Orizaba in each direction. In the game I reached the gate at (-5928.74, 7310.4) and the garage at (-5928.15, 7306.62). The shortest return from these stops was 6.96 m."
+        }
+      }
+    },
+    {
+      "id": "0016369",
+      "segment": "9994000",
+      "angle": 4,
+      "baseline": "1a9b42f508d4e9a4b5bbac6298e7da761d24f658",
+      "source": "957830023996f82bbf5a1fd4d50310fec5d2a4702676ba6501d311096c9e861f",
+      "date": "2016-09-19",
+      "photo": "0a886a45eab1b9f2c13cdc8eb291950a675595c4593e60227259a97964389310",
+      "model": "476c50bb28529324fb8b41a17c4ca3527dd571cfd1491cb031aec4d43de6a7c1",
+      "yaw": -0.30419577092809746,
+      "note": "The beige box with repeated windows and one dark door lacked the staggered roof, balcony, white garage and low shed.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "grafton-ashton-orizaba",
+        "model": "7fd7b7e8cfbbd665159759613fb60f29d394806fda404184fa6d1bcce4c0c857",
+        "note": "The dark upper walls step from 161.71 to 162.62 m above the cream base. The shed rises to 158.81 m by the uphill garage. Another view shows the white entry over the shrubs. The modeled route turns from the drive behind the red fence and climbs a short side stair. The real flight is hidden and the turn is an estimate. In the game I reached the door at (-5928.95, 7323.63) and the garage at (-5930.38, 7332.15). The shortest return from these stops was 6.98 m. The fence stopped the walker at (-5931.55, 7323.83).",
+        "registration": {
+          "source": "957830023996f82bbf5a1fd4d50310fec5d2a4702676ba6501d311096c9e861f",
+          "x": -5945.81,
+          "z": 7332.67,
+          "yaw": -0.30419577092809746,
+          "photoYaw": -0.3514132010459865,
+          "recordedX": -5944.93,
+          "recordedZ": 7336.3
+        }
+      }
     }
   ]
 }

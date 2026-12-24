@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750313013009',
+    image: 'graftonred',
+    title: 'Grafton corner',
+    note: 'A red upper wing projects above the double garage.',
+    id: '0040407',
+    shot: '1700561930127889',
+  },
+  {
+    code: '060750313013009',
+    image: 'orizabadeck',
+    title: 'Timber deck',
+    note: 'A timber deck shelters a sloped carport. Its depth is approximate.',
+    id: '0095907',
+    shot: '787347681919422',
+  },
+  {
+    code: '060750313013009',
+    image: 'orizabaslate',
+    title: 'Slate siding',
+    note: 'The divided upper windows and recessed stair step up the hill.',
+    id: '0065935',
+    shot: '285590023241184',
+  },
+  {
+    code: '060750313013009',
+    image: 'ashtonblue',
+    title: 'Blue house on Ashton',
+    note: 'The low garage and entrance canopy face Ashton.',
+    id: '0094472',
+    shot: '5582684711804406',
+  },
+  {
     code: '060750113001006',
     image: 'powelltwinstairs',
     title: 'Powell brick stairs',

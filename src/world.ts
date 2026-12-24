@@ -344,6 +344,7 @@ import { southernMore } from './southernMore'
 import { taylorRest } from './taylorRest'
 import { upperMore, upperMoreSite } from './upperMore'
 import { taylorWest } from './taylorWest'
+import { southernRow } from './southernRow'
 import { upperRow, upperRowSite } from './upperRow'
 import { oxfordRear } from './oxfordRear'
 import { southernNext } from './southernNext'
@@ -857,6 +858,7 @@ function architecture(
         taylorRest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperMore(batch, item, near, entry.owned, near && upperMoreSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperRow(batch, item, near, entry.owned, near && upperRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         oxfordRear(batch, item, near) ??
         southernNext(batch, item, near) ??
