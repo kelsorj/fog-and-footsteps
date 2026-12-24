@@ -127,6 +127,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific north from Himmelmann | 1,382 | 7 | Compared nine additional buildings from 21 viewpoints and checked the full northern sidewalk and the Mason return. Seven passed. |
 | Powell to Trenton via Adele Court | 1,388 | 6 | Compared six buildings across ten views. Tested the Powell landing and the route through Adele Court. All six passed. |
 | Vicente and Pacific crossing colors | 1,388 | 0 | Repainted eight crosswalks at two intersections. South Sunset Clubhouse and the rear buildings by Washington remain open. |
+| East Peralta above Mayflower | 1,390 | 2 | Compared seven more houses above Mayflower and reached 27 targets. Walked the 81.4 m sidewalk both ways. Two more buildings passed. |
+
+## East Peralta above Mayflower
+
+On [east Peralta above Mayflower](http://127.0.0.1:5175/blocks.html#060750251002007), seven corrected houses follow the slope. Checked 27 approaches including both sides of the glazed garage, plus the 81.4 m sidewalk in both directions. Only 0136408 and 0116222 have enough entrance detail to pass all five checks.
+
+Lavender siding ([before](../public/audit/changes/peraltalavender-before.png), [after](../public/audit/changes/peraltalavender-after.png)) · Olive siding ([before](../public/audit/changes/peraltaolive-before.png), [after](../public/audit/changes/peraltaolive-after.png)) · Vented gable ([before](../public/audit/changes/peraltavent-before.png), [after](../public/audit/changes/peraltavent-after.png)) · Blue courtyard ([before](../public/audit/changes/peraltayard-before.png), [after](../public/audit/changes/peraltayard-after.png))
 
 ## Vicente and Pacific crossing colors
 

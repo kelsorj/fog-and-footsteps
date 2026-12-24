@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251002007',
+    image: 'peraltalavender',
+    title: 'Lavender siding',
+    note: 'Two recessed garages and the brown door sit below four pairs of dark-framed windows.',
+    id: '0136408',
+    shot: '1325018251709172',
+  },
+  {
+    code: '060750251002007',
+    image: 'peraltaolive',
+    title: 'Olive siding',
+    note: 'Three metal canopies mark the glazed garage and two dark entrances.',
+    id: '0116222',
+    shot: '289758413883670',
+  },
+  {
+    code: '060750251002007',
+    image: 'peraltavent',
+    title: 'Vented gable',
+    note: 'The small gable rises over paired windows. The right grille still hides the inner door.',
+    id: '0141709',
+    shot: '1739202626506125',
+  },
+  {
+    code: '060750251002007',
+    image: 'peraltayard',
+    title: 'Blue courtyard',
+    note: 'The setback and fence separate the front yard from the pavement. Glazing is approximate.',
+    id: '0099851',
+    shot: '1479460149292123',
+  },
+  {
     code: '060750108003000',
     image: 'pacificyellow',
     title: 'Pacific crosswalks',
