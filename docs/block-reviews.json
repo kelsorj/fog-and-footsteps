@@ -485,5 +485,11 @@
     "checked": "Two of four records passed. Matched 13 arches, the recessed entrances at 205 and 209 and the upper terrace. Tested the public walk and drive edge.",
     "evidence": "https://www.mapillary.com/app/?pKey=1948720615603357",
     "open": "Check the shaded theater display and door, separate access for 0148465 and the roof-only view at 0148863. Review the rest of the block."
+  },
+  "060750131014002": {
+    "name": "Pacific Avenue from Gough to Franklin",
+    "checked": "Three of six passed. Retested the Gough sidewalk and the approaches to steps, garages and shared entrances.",
+    "evidence": "https://www.mapillary.com/app/?pKey=2016952968504117",
+    "open": "Check other doors at 0004331 and 0008368. Confirm the ramp at 0002822 and two questionable tree positions near the Franklin garage. Review remaining corners."
   }
 }

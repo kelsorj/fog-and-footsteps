@@ -176,6 +176,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Nevada approaching Powhattan | 1,536 | 3 | Compared four more west fronts. Two passed. The adjacent street view confirms the pediment on 0120979. |
 | Southwest arcade at Jackson and Front | 1,538 | 2 | Two of four records passed. Matched 13 arches, the recessed entrances at 205 and 209 and the upper terrace. Tested the public walk and drive edge. |
 | Harris’s on Van Ness | 1,538 | 0 | Retested the restaurant doors, wall stops and four uphill and downhill routes. |
+| Pacific Avenue from Gough to Franklin | 1,541 | 3 | Three of six passed. Retested the Gough sidewalk and the approaches to steps, garages and shared entrances. |
+
+## Pacific Avenue from Gough to Franklin
+
+On [Pacific from Gough to Franklin](http://127.0.0.1:5175/blocks.html#060750131014002), checked six buildings in 33 street views and 360 movement samples. Three passed all five checks. Set back the tower wall to clear the Gough sidewalk where four checks had failed. The [assessor block book](https://sfplanninggis.org/BlockBooks/AssessorBlock0576.pdf#page=2) supports the 1896 address and condominium use.
+
+1896 Pacific ([before](../public/audit/changes/pacific1896-before.png), [after](../public/audit/changes/pacific1896-after.png)) · Twin garages on Pacific ([before](../public/audit/changes/pacificshutters-before.png), [after](../public/audit/changes/pacificshutters-after.png)) · Pink bays on Pacific ([before](../public/audit/changes/pacificpinkbay-before.png), [after](../public/audit/changes/pacificpinkbay-after.png))
 
 ## Harris’s on Van Ness
 

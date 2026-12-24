@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750131014002',
+    image: 'pacific1896',
+    title: '1896 Pacific',
+    note: 'The canopy carries the street number over the recessed entrance, steps and planting beds.',
+    id: '0004481',
+    shot: '2016952968504117',
+  },
+  {
+    code: '060750131014002',
+    image: 'pacificshutters',
+    title: 'Twin garages on Pacific',
+    note: 'A shared entry stands between a pair of garage shutters.',
+    id: '0005068',
+    shot: '813506079969756',
+  },
+  {
+    code: '060750131014002',
+    image: 'pacificpinkbay',
+    title: 'Pink bays on Pacific',
+    note: 'The centered stair rises between hedges. Two angled bays and a fire escape face the street.',
+    id: '0007405',
+    shot: '171589472218660',
+  },
+  {
     code: '060750110021002',
     image: 'harriswidth',
     title: 'Harris’s uphill sidewalk',
