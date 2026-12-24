@@ -1,3 +1,9 @@
+import { powellSacramento } from './powellSacramento'
+import { powellPair } from './powellPair'
+import { powellCream } from './powellCream'
+import { joiceCorner } from './joiceCorner'
+import { millerPlace } from './millerPlace'
+import { powellYwca } from './powellYwca'
 import { powellUpper } from './powellUpper'
 import { powellNorth } from './powellNorth'
 import { fairmontBlock } from './fairmontBlock'
@@ -94,6 +100,9 @@ export function architecture(
     const { p, id, base } = item
     const r = random(Number(id))
     if (physics && (
+      powellSacramento(b, physics, item) ||
+      powellPair(b, physics, item) || powellCream(b, physics, item) || joiceCorner(b, physics, item) ||
+      millerPlace(b, physics, item) || powellYwca(b, physics, item) ||
       powellUpper(b, physics, item) || powellNorth(b, physics, item, facades) ||
       taylorNorth(b, physics, item) || fairmontBlock(b, physics, item) ||
       parkHouse(b, physics, item) || chapterHouse(b, physics, item) || nobHillSite(b, physics, item) ||

@@ -56,10 +56,18 @@ export function groves(b: Batch, world: Walker, trees: V[]) {
     // Either side of the 1170 Sacramento approach, in line with the piers.
     const x = tx === -246.72 && tz === -108.86 ? -248.45 : tx === -241 && tz === -108.96 ? -242.55 : tx
     const z = x === tx ? tz : -109
-    // Two mapped trunks stood across the Sacramento arcade in the game.
+    const count = Math.abs(z) < 110 ? 7 : 4
+    // Two mapped trunks stood across the Sacramento arcade. At Joice one
+    // trunk was inside the building. The July 2025 views from both streets
+    // show the full sidewalk in front of the two bays. Powell is clear
+    // immediately beside the projecting entry canopy at the corner.
     // Preserve the random sequence for all other trees in the block.
-    if ((x === -261.75 && z === -109.12) || (x === -264.43 && z === -109.1)) {
-      for (let i = 0; i < 2 + 7 * (3 + 12 * 5); i++) r()
+    if (
+      (x === -261.75 && z === -109.12) || (x === -264.43 && z === -109.1) ||
+      (x === 64.89 && z === -109.49) || (x === 62.4 && z === -113.48) ||
+      (x === 8.11 && z === -124.14)
+    ) {
+      for (let i = 0; i < 2 + count * (3 + 12 * 5); i++) r()
       continue
     }
     const y = b.at(x, z) + 0.15
@@ -71,7 +79,6 @@ export function groves(b: Batch, world: Walker, trees: V[]) {
     // The two trees above Pine on Mason have burgundy foliage.
     const plum = x > -155 && x < -153 && z > 84 && z < 89
     const color = choose(plum ? [0x692e3d, 0x673544] : [0x8caa5b, 0x79a255, 0x587e43, 0x6b9146, 0xaeb871], r)
-    const count = Math.abs(z) < 110 ? 7 : 4
     for (let j = 0; j < count; j++) {
       const a = 2.4 * j + r() * 0.4
       const span = (0.9 + r() * 0.79) * scale

@@ -82,6 +82,17 @@ For each linked node, record the result of the visual corner and crossing review
 | North side of Washington between Mason and Powell | 1,269 | 17 | Checked 62 entrances and gates, walked eight sidewalk routes and followed each switchback to the Powell door and back. |
 | Grafton, Orizaba and Ashton | 1,274 | 5 | Walked Orizaba, Ashton and Grafton in both directions. Reached 11 entrances, nine garages and two carports and backed away. Checked stops at seven fences and two gates. |
 | Clay and Powell southeast corner | 1,275 | 1 | Walked the Clay and Powell corner in both directions and reached all four Powell entrances. |
+| Miller Place and the Powell frontage | 1,281 | 6 | Walked 26 stops at the YWCA and 84 more along Powell, Sacramento, Miller and Joice. Checked the seven corrected sites and approached both lobby and garage doors on Miller. |
+
+## Miller Place and the Powell frontage
+
+On the [Clay to Sacramento block](http://127.0.0.1:5175/blocks.html#060750113002003) the YWCA and four neighbors now have distinct doors. The neighboring walls no longer duplicate the canopy or stair. The tower on Miller has garage screens and a separate canopied lobby. The Joice apartment has two bays and a recessed stair. Six of these seven corrections passed the five checks. The yellow house remains partial. The block now has seven passes across ten buildings. The Miller road and curbs still need work.
+
+YWCA on Powell ([before](../public/audit/changes/powellywca-before.png), [after](../public/audit/changes/powellywca-after.png)) · Cream stair ([before](../public/audit/changes/powellcream-before.png), [after](../public/audit/changes/powellcream-after.png)) · Arched gate ([before](../public/audit/changes/powellpair-before.png), [after](../public/audit/changes/powellpair-after.png)) · 900 Powell ([before](../public/audit/changes/powell900-before.png), [after](../public/audit/changes/powell900-after.png)) · Sacramento return ([before](../public/audit/changes/powellsac-before.png), [after](../public/audit/changes/powellsac-after.png)) · 10 Miller Place ([before](../public/audit/changes/millerscreen-before.png), [after](../public/audit/changes/millerscreen-after.png)) · Joice bays ([before](../public/audit/changes/joicebays-before.png), [after](../public/audit/changes/joicebays-after.png))
+
+## Sacramento and Powell southeast corner
+
+On the [block bounded by Sacramento, Powell, California and Joice](http://127.0.0.1:5175/blocks.html#060750113002004), thirteen street comparisons cover ten buildings. Seven show differences. The game blocks low windows on Sacramento, omits the University Club entrance on Powell and adds openings to a largely solid brick wall on California. The other three buildings have only partial assessments. Shadow hides the entrance at 0002936. Two oblique 2016 photographs on Joice leave the boundaries of 0118140 and 0044794 uncertain. This first inspection adds no passes.
 
 ## Clay and Powell southeast corner
 
