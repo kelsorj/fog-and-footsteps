@@ -71,6 +71,20 @@ test('Both distances preserve rear vertices, measured roof heights and clearance
       assert.deepEqual(lot, saved)
       if (previous) assert.deepEqual(parts, previous)
       previous = parts
+      if (lot.id === '0121738') {
+        // Ridge heights are elevations. Check the two actual gable peaks,
+        // since the footprint profile records only the walls and eave.
+        const peaks = new Set()
+        for (const surface of b.surfaces.values()) {
+          const p = surface.xyz
+          for (let j = 0; j < p.length; j += 3) {
+            assert.ok(p[j + 1] > 45, 'No gable vertices below the foundation')
+            if (Math.abs(p[j] + 1236.75) < 0.01 && Math.abs(p[j + 1] - 68.24) < 0.001)
+              peaks.add(p[j + 2].toFixed(2))
+          }
+        }
+        assert.deepEqual([...peaks].sort(), ['-515.93', '-525.09'])
+      }
       for (const [x, z, y] of roofs[i]) assert.ok(Math.abs(measuredRoof(lot, x, z) - y) < 0.002, [i, x, z].join(','))
 
       if (i !== 0 && i !== 7)

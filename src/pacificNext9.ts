@@ -53,9 +53,12 @@ export function pacificNext9(
   const left: Point = [p[west][0], z],
     right: Point = [p[east][0], z]
   // On the two corners the tile follows awnings over the sidewalk.
+  // At Harris’s, ground returns cluster around x −1154.87 and the
+  // diagonal cornice meets Pacific near x −1152.05. Keep the original
+  // west datum for the surveyed locations of the Pacific openings.
   const ring: Point[] =
     lot.id === '0003028'
-      ? [left, right, p[0], p[1], [-1156.12, -511.15]]
+      ? [[-1152.05, z], right, p[0], [-1154.87, p[1][1]], [-1154.87, -512.44]]
       : [left, right, ...p.slice(east + 1), ...p.slice(0, west)]
   const parts: Part[] = []
   build({ w: new Wall(b, ...left, ...right), ring, parts, near, top, base: lot.base - 2, access, owned })
@@ -150,19 +153,21 @@ function harris(s: House) {
     band(f, 60.94, cream, 0.16, 0.49)
     band(f, 61.63, brown, 0.09, 0.16)
   }
-  for (const f of [w, side, bevel]) cap(f)
+  const start = ring[0][0] - w.x
+  for (const f of [panel(w, start, w.len, 0), side, bevel]) cap(f)
   const base = (f: Wall, l: number, r: number) => {
     f.face('flat', brown, l, s.base, r - l, 54.83 - s.base, 0.018)
     f.ledge(brown, (l + r) / 2, 54.89, r - l, 0.14, 0.11, 0.046)
   }
   for (const [l, r] of [
-    [0, 9.61],
+    [start, 9.61],
     [12.22, 17.89],
     [20.05, 28.3],
     [29.82, w.len],
   ])
     base(w, l, r)
   base(side, 0, side.len)
+  base(bevel, 0, 2.03)
   const trim = (f: Wall, x: number, width: number) => {
     for (const a of [-1, 1]) f.ledge(brown, x + (a * width) / 2, 57.25, 0.095, 4.6, 0.08, 0.04)
     for (const y of [58.97, 59.54]) f.ledge(brown, x, y, width, 0.09, 0.12, 0.06)
@@ -202,8 +207,14 @@ function harris(s: House) {
   }
   entry(lobby, 0x9d603a, 0x362824, 2, 53.95, 2.94)
   for (const x of [0.23, 2.37]) lobby.ledge(brown, x, 55.42, 0.42, 2.98, 0.09, 0.11)
-  entry(bevel, brown, 0x37312c, 1, 54.07, 2.73)
-  canopy(bevel, 56.76, green, 1.18, 0.66)
+  // The entrance is on the Pacific half of the diagonal. The framed
+  // menu occupies the Van Ness half in Mapillary 1455003768322701.
+  const angled = panel(bevel, 2.03, 3.83, 0)
+  entry(angled, brown, 0x37312c, 1, 54.07, 2.73)
+  grid(angled, 0.9, 55.04, 1.49, 1.54, brown, glass)
+  grid(bevel, 1.34, 55.02, 0.97, 1.43, brown, 0xc9c4ad)
+  bevel.ledge(brown, bevel.len / 2, 57.46, bevel.len, 0.15, 0.67, 0.29)
+  canopy(angled, 56.76, green, 1.18, 0.66)
   sign(bevel, owned, 'Harris’', '#ffdd90', bevel.len / 2, 58.11, 4.7, 0.99)
   // The long entrance tunnel is supported at its outer corners, clear of the through walk.
   const arc = (i: number, d: number) =>
@@ -230,10 +241,10 @@ function harris(s: House) {
       carpet(12.29, d),
     )
   }
-  bevel.ledge(iron, 1.07, 63, 0.05, 3.67, 0.05, -0.31)
+  bevel.ledge(iron, 1.99, 63, 0.05, 3.67, 0.05, -0.31)
   for (let i = 0; i < 9; i++)
-    w.face('flat', i % 2 ? ivory : 0xac3439, -0.39, 63.82 + i * 0.096, 1.38, 0.097, -1.074)
-  w.face('flat', 0x24355e, -0.39, 64.2, 0.59, 0.49, -1.064)
+    bevel.face('flat', i % 2 ? ivory : 0xac3439, 1.99, 63.82 + i * 0.096, 1.38, 0.097, -0.31)
+  bevel.face('flat', 0x24355e, 1.99, 64.2, 0.59, 0.49, -0.30)
 }
 
 function parapet(s: House) {

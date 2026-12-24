@@ -175,6 +175,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Front and Battery between Pacific and Jackson | 1,533 | 7 | Seven of eight building records passed. Checked all four sidewalks in both directions and 50 approaches. |
 | Nevada approaching Powhattan | 1,536 | 3 | Compared four more west fronts. Two passed. The adjacent street view confirms the pediment on 0120979. |
 | Southwest arcade at Jackson and Front | 1,538 | 2 | Two of four records passed. Matched 13 arches, the recessed entrances at 205 and 209 and the upper terrace. Tested the public walk and drive edge. |
+| Harris’s on Van Ness | 1,538 | 0 | Retested the restaurant doors, wall stops and four uphill and downhill routes. |
+
+## Harris’s on Van Ness
+
+At [Harris’s on Van Ness](http://127.0.0.1:5175/blocks.html#060750110021002), the wall extended 1.29 m beyond the surveyed line. Set it back and checked eight existing views. The uphill walk extends 16.81 m farther. Four routes and returns each cleared 75.55 m or more. On the west side of Van Ness, corrected an excessive roof ridge height and refreshed ten existing comparisons. Neither change adds to coverage.
+
+Harris’s uphill sidewalk ([before](../public/audit/changes/harriswidth-before.png), [after](../public/audit/changes/harriswidth-after.png))
 
 ## Southwest arcade at Jackson and Front
 

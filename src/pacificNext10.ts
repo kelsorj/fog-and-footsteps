@@ -457,7 +457,7 @@ function gable(s: House) {
   const [door] = lower({ ...s, ring: [s.ring[0], s.ring[1], rear[1], rear[0]] }, 61.6, c, [[5.25, 6.92, 0.25]])
   upper(s, 61.6, c, [s.ring[0], s.ring[1], rear[1], rear[0]])
   shell(w.b, parts, rear, s.base, 65.94, c)
-  ridge(w, 0, w.len, 65.34, 2.9, 8.99, 0x665b4c, c, false, 0.17)
+  ridge(w, 0, w.len, 65.34, 68.24, 8.99, 0x665b4c, c, false, 0.17)
   const faces = projection(s, w, 2.65, 3.49, 1.22, 58.4, 65.26, c, t, [58.95, 62.16], 2.14)
   steps(s, door, 4.46, 2.19, 0x798c8b)
   for (const d of [5.22, 6.98]) w.b.rod(t, w.pt(d, 59.39, -0.23), w.pt(d, 57.19, 4.29), 0.06)

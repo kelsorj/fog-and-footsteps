@@ -81,7 +81,10 @@ test('Both distances preserve rear vertices, measured roof heights and clearance
       previous = parts
       for (const [x, z, y] of roofs[i])
         assert.ok(Math.abs(measuredRoof(lot, x, z) - y) < 0.002, [i, x, z].join(','))
-      for (const [x, z] of lot.p.filter(([x, z]) => z < -520 && (i !== 0 || z < -537)))
+      // The NW corner of Harris’s belongs to the corrected Van Ness frontage.
+      const rear = i === 0 ? lot.p.slice(0, 1) : lot.p.filter(([, z]) => z < -520)
+      if (i === 0) assert.ok(parts.every(({ p }) => p.some(([x, z]) => x === -1154.87 && z === lot.p[1][1])))
+      for (const [x, z] of rear)
         assert.ok(parts.flatMap((part) => part.p).some(([u, v]) => u === x && v === z))
       for (const { p, base, top } of parts) {
         assert.ok(base < top)
@@ -187,7 +190,7 @@ test('Walk Pacific, turn back and return from the drive court and thirteen doors
   }
   // Diagonal approaches on the two corner sites.
   const angles = [
-    [-1155.375, -510.385, 0.7164, -0.6977],
+    [-1152.798, -510.368, 0.7071, -0.7071],
     [-1039.9422, -511.0022, -0.7071, -0.7071],
   ]
   for (const [x, z, dx, dz] of angles) {

@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110021002',
+    image: 'harriswidth',
+    title: 'Harris’s uphill sidewalk',
+    note: 'The wall and green awnings moved back together, clearing the uphill route all the way to Pacific.',
+    id: '0003028',
+    shot: '135066746017332',
+  },
+  {
     code: '060750105003000',
     image: 'frontarcade',
     title: 'Front Street arcade',
