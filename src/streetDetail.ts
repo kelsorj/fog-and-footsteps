@@ -38,6 +38,16 @@ for (const [name, width, path, span] of blockWidths as [string, number, Point[],
 measured.set('Mason,9,-147.17,-150.18,-147.24,-174.1', ['Mason', 11.74, [[-147.17, -150.18], [-147.24, -174.1]]])
 measured.set('Malvina,9,-147.24,-174.1,-199.82,-174.32', ['Malvina', 5.94, [[-147.24, -174.1], [-199.82, -174.32]]])
 
+// The traffic bake needs the same exceptions for surveyed narrow streets,
+// including individual curb corrections such as Malvina Place.
+export function narrowStreetPaths() {
+  const paths = new Set<string>()
+  for (const [, width, path] of measured.values()) {
+    if (width < 6) paths.add(path.join())
+  }
+  return paths
+}
+
 // Match the fitted route, including the bends. The two lane ends are
 // physically separate even when the traffic graph uses one shared node.
 type JunctionFit = [string, number, Point[], Point | null, Point | null, [number, Point[]][]]

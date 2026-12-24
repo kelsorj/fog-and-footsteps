@@ -125,6 +125,10 @@ def fits(curbs, roads, previous, buildings):
                 continue
             span = measure(curbs, sh.LineString(path), width, buildings)
             if span:
+                # Preserve walking space along the district lots outside
+                # this buildings index after realigning Powell at Clay.
+                if name == "Powell" and path[0] == (-0.33, -104.34) and path[-1] == (-0.6, -203.38):
+                    span = min(span, 14.49)
                 changes.append([name, width, path, span])
     print(len(changes), "additional blocks fitted to both outer curbs")
     return changes

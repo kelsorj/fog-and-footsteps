@@ -346,6 +346,7 @@ import { upperMore, upperMoreSite } from './upperMore'
 import { taylorWest } from './taylorWest'
 import { southernRow } from './southernRow'
 import { upperRow, upperRowSite } from './upperRow'
+import { powellCorner } from './powellCorner'
 import { oxfordRear } from './oxfordRear'
 import { southernNext } from './southernNext'
 import { powellUpperWorld } from './powellUpper'
@@ -635,6 +636,22 @@ function groundTexture(
   g.lineCap = 'round'
   paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
+  if (x === -250 && z === -500) {
+    // The concrete alley meets the steps. The normal two gutter strokes
+    // would cover the whole narrow apron with asphalt.
+    g.save()
+    g.strokeStyle = '#aaa69f'
+    g.lineCap = 'butt'
+    for (const [name, width, path] of block.r) {
+      if (name !== 'Codman Pl') continue
+      g.lineWidth = width - 0.35
+      draw([path[0], [path[1][0], -297.76]])
+      g.stroke()
+      g.fillStyle = '#cf9e32'
+      for (const u of [-34.7, -29.8]) g.fillRect(u - 0.46, -297.61, 0.92, 0.83)
+    }
+    g.restore()
+  }
   if (z === 6750 && (x === -5250 || x === -5000)) unityGround(g)
   // Keep the narrow parking aisles inside the mapped Marine Drive loop.
   if (x === -5750 && z === -3000) {
@@ -860,6 +877,7 @@ function architecture(
         taylorWest(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         upperRow(batch, item, near, entry.owned, near && upperRowSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        powellCorner(batch, item, near, entry.owned) ??
         oxfordRear(batch, item, near) ??
         southernNext(batch, item, near) ??
         oxfordNorth(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??

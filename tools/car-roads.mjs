@@ -1,11 +1,10 @@
 // Invoked by car_roads.py. Bake only streets surviving the same replacements
 // as the game. A signed decimetre is distance from the start, right (+) or left (-).
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
-import { StreetDetail, dividedPavement } from '../src/streetDetail.ts'
+import { StreetDetail, dividedPavement, narrowStreetPaths } from '../src/streetDetail.ts'
 import surveyed from '../src/carriageways.json' with { type: 'json' }
 import { openingTiles } from '../src/curbOpenings.ts'
 import curbFits from '../src/curbFits.json' with { type: 'json' }
-import blockWidths from '../src/blockWidths.json' with { type: 'json' }
 const world = 'public/world/'
 const read = (name) => JSON.parse(readFileSync(world + name))
 const detail = read('street-detail.json')
@@ -17,23 +16,18 @@ for (const [p, ...row] of JSON.parse(readFileSync(0))) {
   metadata.get(key).push(row)
 }
 const originals = new Map()
-const narrowed = new Set()
-for (const [, , path, width] of blockWidths) {
-  if (width < 6) narrowed.add(path.join())
-}
+const narrowed = narrowStreetPaths()
 for (const [, , a, b] of surveyed) {
-  for (const [, path, width, mid] of [a, b]) {
+  for (const [, path, , mid] of [a, b]) {
     const key = [path[0], ...mid, path.at(-1)].join()
     originals.set(key, path)
-    if (width < 6) narrowed.add(key)
   }
 }
 // Preserve the survey IDs on split boulevards and keep side streets
 // connected to the same adjusted junction as the through traffic.
 const divided = new Map()
 const moved = new Map()
-for (const [, , original, width, fitted, side] of curbFits) {
-  if (width < 6) narrowed.add((fitted ?? original).join())
+for (const [, , original, , fitted, side] of curbFits) {
   if (!side) continue
   divided.set(fitted.join(), { original, side })
   for (const i of [0, original.length - 1]) {

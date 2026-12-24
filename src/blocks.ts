@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750112001000',
+    image: 'codmanalley',
+    title: 'Washington at Codman',
+    note: 'The concrete alley ends at the stairs. Cars can no longer drive through to Clay.',
+    walk: './#walk--32_-303',
+    shot: '435384888802041',
+  },
+  {
+    code: '060750112001000',
+    image: 'codmanstairs',
+    title: 'Codman steps',
+    note: 'A stair and a narrow passage connect the alley to Clay on foot.',
+    walk: './#walk--32_-263',
+    plan: 'https://www.sfstairways.com/stairways/codman-place/',
+  },
+  {
+    code: '060750113002003',
+    image: 'powellstudios',
+    title: 'Powell shops',
+    note: 'Three recessed shops and a separate gated entrance stand below the projecting cornice.',
+    id: '0009216',
+    shot: '1406326270596370',
+  },
+  {
+    code: '060750113002003',
+    image: 'powellturn',
+    title: 'Corner clearance',
+    note: 'Setting back the ground wall to the laser survey leaves room to walk around the corner.',
+    id: '0009216',
+    shot: '1242919690369197',
+  },
+  {
     code: '060750254023006',
     image: 'alemanyeven',
     title: 'Even stalls',
@@ -1269,7 +1301,9 @@ async function start() {
     const r = blocks.get(c.code)!.rows.find((b) => b.id === c.id)
     el('actions').replaceChildren(
       r ? link('Survey record', './survey.html#' + r.segment + '/' + r.id) : link('Walk here', c.walk!),
-      c.plan ? link('City stall plan ↗', c.plan) : link('Street photo ↗', 'https://www.mapillary.com/app/?pKey=' + c.shot),
+      c.plan
+        ? link(c.code === '060750254023006' ? 'City stall plan ↗' : 'Stairway photos ↗', c.plan)
+        : link('Street photo ↗', 'https://www.mapillary.com/app/?pKey=' + c.shot),
     )
     if (c.code === '060750254023006')
       el('actions').append(link('Explore market ↗', './#alemany-market'))

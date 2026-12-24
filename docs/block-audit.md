@@ -81,6 +81,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Washington west of Taylor | 1,252 | 6 | Completed six through walks and 56 return probes of stairways, garden edges, entrances and garages. |
 | North side of Washington between Mason and Powell | 1,269 | 17 | Checked 62 entrances and gates, walked eight sidewalk routes and followed each switchback to the Powell door and back. |
 | Grafton, Orizaba and Ashton | 1,274 | 5 | Walked Orizaba, Ashton and Grafton in both directions. Reached 11 entrances, nine garages and two carports and backed away. Checked stops at seven fences and two gates. |
+| Clay and Powell southeast corner | 1,275 | 1 | Walked the Clay and Powell corner in both directions and reached all four Powell entrances. |
+
+## Clay and Powell southeast corner
+
+At [Clay and Powell](http://127.0.0.1:5175/blocks.html#060750113002003) the upper cornice had been extended to ground level. Moving the shop walls back restores 1.67 m of clearance to the surveyed curb. Three shop entries and a separate grille follow the Powell slope. Brick inset panels, paired fire escapes and the projecting cornice turn onto Clay. Lettering and exact recess depths remain approximate.
+
+Powell shops ([before](../public/audit/changes/powellstudios-before.png), [after](../public/audit/changes/powellstudios-after.png)) · Corner clearance ([before](../public/audit/changes/powellturn-before.png), [after](../public/audit/changes/powellturn-after.png))
 
 ## Grafton, Orizaba and Ashton
 
@@ -113,6 +120,10 @@ On the [Washington between Codman and Wetmore block](http://127.0.0.1:5175/block
 Arched grille ([before](../public/audit/changes/washgrille-before.png), [after](../public/audit/changes/washgrille-after.png)) · Red posts ([before](../public/audit/changes/washposts-before.png), [after](../public/audit/changes/washposts-after.png))
 
 ## Washington and Powell
+
+[Codman Place](http://127.0.0.1:5175/#walk--32_-303) no longer carries a two-way road through the buildings. A 3.2 m concrete alley from Washington meets the stairs and a narrow footway to Clay. The route needs steering near the wall. Compare the [Washington entrance before](../public/audit/changes/codmanalley-before.png) and [after](../public/audit/changes/codmanalley-after.png) and the [stairs before](../public/audit/changes/codmanstairs-before.png) and [after](../public/audit/changes/codmanstairs-after.png). See [GoProMAX3M, June 9, 2022](https://www.mapillary.com/app/?pKey=435384888802041), [SF Stairways](https://www.sfstairways.com/stairways/codman-place/) and [OpenStreetMap](https://www.openstreetmap.org/way/66643533).
+
+At Washington and Codman, 67.2% of surveyed points and 71.5% of game points were within one metre of the other curb line. Both are now 100%. At Clay and Codman the results rose from 61.8% and 68.9% to 70.4% and 100%. Clay at Freeman still has only 70.1% survey coverage. The two Clay discrepancies remain open.
 
 On the [Washington and Powell block](http://127.0.0.1:5175/blocks.html#060750112001000), all eight buildings now pass the five building checks. Five new comparisons include the two storefronts of the brick corner. The complete block is still open.
 

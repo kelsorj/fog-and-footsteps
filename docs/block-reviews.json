@@ -98,9 +98,9 @@
   },
   "060750112001000": {
     "name": "Clay and Powell north corner",
-    "checked": "Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell. Walked Powell both ways and reached the entrances on Powell, Washington and Codman.",
+    "checked": "Checked the storefront and separate doors from Clay, climbed the inset stair and approached the garages along Powell. Walked Powell both ways and reached the entrances on Powell, Washington and Codman. Walked the 97 m Codman route both ways along the center after connecting the concrete alley, steps and passage.",
     "evidence": "https://www.mapillary.com/app/?pKey=1471519873879316",
-    "open": "Review curb returns, signals and crossings. Codman is passable along the center. Three straight uphill approaches touched the wall near z = -240.55. Check the service walls and the alley width."
+    "open": "Check signals, crossing paint and both curb returns on Clay. The center walk needs steering near the service wall. Freeman Court still needs a separate check."
   },
   "060750254023006": {
     "name": "Alemany Farmers’ Market",
@@ -131,5 +131,11 @@
     "checked": "Walked Orizaba, Ashton and Grafton in both directions. Reached 11 entrances, nine garages and two carports and backed away. Checked stops at seven fences and two gates.",
     "evidence": "https://www.mapillary.com/app/?pKey=1700561930127889",
     "open": "Check six obscured sites for openings, including the carport depth and the stair behind the red fence. Check for changes since 2016 and review the perimeter crossings."
+  },
+  "060750113002003": {
+    "name": "Clay and Powell southeast corner",
+    "checked": "Walked the Clay and Powell corner in both directions and reached all four Powell entrances.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1406326270596370",
+    "open": "Review the other nine buildings on the block, crosswalk paint, signals and curb access."
   }
 }

@@ -403126,7 +403126,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "clay-cream-box-bays",
-        "model": "fbca562112caec1ceeb820b6a93253947835aac44d5219671a9b21679fac2d84",
+        "model": "7bae598458df9cd9ef34793c319a867afa06a41a443cdd1a1da8d62b2f2c4994",
         "note": "Added the framed overhead door, narrower grilled entry, low planting and projecting pale upper rooms. The decorative grille and vegetation are simplified. The separate side-yard gate is outside the modeled house.",
         "registration": {
           "source": "4c294b4711222992753d1087ce9d17530261eb6ef968b8adfdd209e94f2c84d8",
@@ -403138,7 +403138,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "fbca562112caec1ceeb820b6a93253947835aac44d5219671a9b21679fac2d84",
+          "render": "7bae598458df9cd9ef34793c319a867afa06a41a443cdd1a1da8d62b2f2c4994",
           "use": "Residential DAGid_77274_20261208. Cream house on the uphill edge of a narrow side yard off Clay.",
           "roof": "The 2023 USGS returns place the level roof near 73.7 m. The two street bays rise to the same cornice.",
           "windows": "Two rectangular projecting upper bays have broad, dark red-framed windows. Smaller paired openings face the side yard.",
@@ -403161,7 +403161,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "clay-powell-salon",
-        "model": "32026c13bf43cc6854394bc56ab449b0ab262064f82a2ca830f27fc799b4ddb1",
+        "model": "6d2c09467a5fc402c33004127913e39bc6b4ae749e713fb60f5ad49f57a125db",
         "note": "Compared the June 2022 Clay view with the uphill garage and the August 2025 Powell view. Rebuilt the lower yellow shop with its persistent upper sign, mauve fascia, adjacent projecting bay and higher service wing. Omitted changing tenant names, smaller lettering and interior detail.",
         "registration": {
           "source": "1c34d23ba5ad12522d7b18ae39563dc2bcb649f85d6a73c1fc8f48b9f150db66",
@@ -403173,7 +403173,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "32026c13bf43cc6854394bc56ab449b0ab262064f82a2ca830f27fc799b4ddb1",
+          "render": "6d2c09467a5fc402c33004127913e39bc6b4ae749e713fb60f5ad49f57a125db",
           "use": "Mixed retail DAGid_77266_20261208. A salon occupies the Clay and Powell corner with a distinct taller section uphill along Clay.",
           "roof": "The 2023 USGS returns split the footprint into a low corner roof at about 66.5 m and a higher service wing at about 70 m.",
           "windows": "A broad glazed shopfront wraps the corner. Shorter framed windows line the upper level, followed uphill by a projecting bay above the red canopy.",
@@ -403196,7 +403196,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "powell-boarded-bays",
-        "model": "3ee513d892916fe395e84431426eb58a0de27eab20d003ea109ef890a4258ffd",
+        "model": "264f7c8d2a17f7702ff832325ad30596a881ce03c9f4944c25bd1669a567724b",
         "note": "Compared the August 2025 Powell facade with a wide July 2025 view. Rebuilt the paired projecting rooms, upper transoms, iron landings and closed street frontage. Boarding reflects the dated imagery. Stair details and roof equipment are approximate.",
         "registration": {
           "source": "1ce7cd7a5012bf51550b605fe782e3976dfab9d6241093d053a8589975910302",
@@ -403208,7 +403208,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "3ee513d892916fe395e84431426eb58a0de27eab20d003ea109ef890a4258ffd",
+          "render": "264f7c8d2a17f7702ff832325ad30596a881ce03c9f4944c25bd1669a567724b",
           "use": "Residential DAGid_77256_20261208. This Powell residence abuts the salon and faces the cable tracks on the slope south of Clay.",
           "roof": "The 2023 USGS points show an almost level roof near 72.1 m with a small rise near the center. Both bays terminate at the parapet.",
           "windows": "Wide windows with three-light transoms flank a central stack of iron fire escapes. The upper downhill-facing Powell view also shows a boarded top opening on the left.",
@@ -404318,7 +404318,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "clay-olive-oval",
-        "model": "b046022e7730b8bb9c922bdf40a526a70735c4819a177a0d8620aad35211f5cc",
+        "model": "cd9e6ab5586a8795a2623a34f51ba5e41aef42a05b74656345c3f17971bb5914",
         "note": "Cross-checked both gates against views from the yellow houses. Added gold-framed olive bays, a framed oval, a three-part window and a lower service gate. The textured base and metal scrollwork are simplified.",
         "registration": {
           "source": "7ebe33d42799000ca17ed4a65a1b53c56088b44822939d3fe5a4bd7f529aedb6",
@@ -404330,7 +404330,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "b046022e7730b8bb9c922bdf40a526a70735c4819a177a0d8620aad35211f5cc",
+          "render": "cd9e6ab5586a8795a2623a34f51ba5e41aef42a05b74656345c3f17971bb5914",
           "use": "Residential DAGid_76952_20261208. Olive house with gold trim and a green foundation between two yellow houses.",
           "roof": "The 2023 USGS returns place the nearly level roof around 76.4 m with its highest returns toward Clay.",
           "windows": "A small vertical oval sits uphill of the gate. A broad three-light window faces Clay over the lower opening. Two upper bays have contrasting gold trim.",
@@ -404353,7 +404353,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "clay-green-arch",
-        "model": "e52ba965f2956a96615746893f6c5580f6e09a0cf909216ac6ffe318b07cbb76",
+        "model": "21b1fa101801269528445f2c48375237533ab7eefbd4160833e89893004177ef",
         "note": "Compared the two upper projections in the wider July 2025 view. Rebuilt the green arch, paired garage panels and side gate, leaving the fine grille and molded trim simplified.",
         "registration": {
           "source": "79afeaad454c361da1aa972638bbb239446d65f7583023381dc1b7e9bfcb8641",
@@ -404365,7 +404365,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "e52ba965f2956a96615746893f6c5580f6e09a0cf909216ac6ffe318b07cbb76",
+          "render": "21b1fa101801269528445f2c48375237533ab7eefbd4160833e89893004177ef",
           "use": "Residential DAGid_76951_20261208. Yellow and green residence immediately uphill of the light blue house beside Codman Place.",
           "roof": "The 2023 USGS returns give a low, nearly level front around 72.0 m, below both neighboring roofs.",
           "windows": "Two angular green-trimmed bays project above a pair of wide sash windows and a band of yellow siding.",
@@ -404388,7 +404388,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "clay-codman-blue",
-        "model": "ae01591c4774893d9a357fb8dad26d61238553af28393ab1ce7d6150747d8e1e",
+        "model": "6285f1b419bf76a8a288e8d4147fcaa64f44d6b7fefe7a0cb0b3ba091a46b726",
         "note": "Compared the entire front with the closer 2022 view of the adjoining gate. Raised a single pale bay and added horizontal siding, a grille between posts and the vent. The ironwork and post bases are simplified.",
         "registration": {
           "source": "241ffa23ca8771eca6ffc41c9ff15c61832a9c582aecb46a24a74250c70da293",
@@ -404400,7 +404400,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "ae01591c4774893d9a357fb8dad26d61238553af28393ab1ce7d6150747d8e1e",
+          "render": "6285f1b419bf76a8a288e8d4147fcaa64f44d6b7fefe7a0cb0b3ba091a46b726",
           "use": "Residential DAGid_76950_20261208. Narrow pale blue residence on the uphill side of Codman Place.",
           "roof": "The 2023 USGS returns cluster around 73.6 m over the main body with some returns near 74.1 m at the rear.",
           "windows": "A single projecting room above two lower sash windows has narrow sidelights. A green vent punctures the siding below the pair.",
@@ -404423,7 +404423,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "powell-clay-floral",
-        "model": "5a7965ad1a6a515598362addf5af481df14496d8a0c3464324bf511a8a20f6f1",
+        "model": "26bef52f0e598764ebf705d0404b72f681464a58159d98d03f7dfefa238194be",
         "note": "Compared July 2025 views from both streets with older construction views. Added a shared floral motif, dark glazing and an inset Powell stair. Opened the lightwell above the mural and added the raised rear roof. The artwork is an approximation without lettering. Door trim and railings are simplified.",
         "registration": {
           "source": "9979b9dba199e2a2e26d51d9f86ca12ddcd681793016548e8fac9021291e1aaa",
@@ -404435,7 +404435,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "5a7965ad1a6a515598362addf5af481df14496d8a0c3464324bf511a8a20f6f1",
+          "render": "26bef52f0e598764ebf705d0404b72f681464a58159d98d03f7dfefa238194be",
           "use": "Residential DAGid_76949_20261208. Apartments with dark shopfront glazing below the projecting rooms at Clay and Powell. No tenant is inferred.",
           "roof": "The 2023 USGS returns give a main roof near 73.5 m, a covered section at the entrance to the lightwell around 63.8 m and a small raised section near 76.5 m.",
           "windows": "Four projecting bays flank two stacks of metal landings along Clay. Five pale box bays face Powell above tall glazing and the floral corner.",
@@ -405149,7 +405149,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "powell-vermilion",
-        "model": "1527a4de72114793dd1d2c039d5179bae22cb14137c3d0d2e50dfe2b58ab0598",
+        "model": "7e40576aa3642505fddab749775ca71bf1c9929ad3072134b1d99391b8d8fb5f",
         "note": "Checked the arches against a second Powell view. Rebuilt the red and gold front with shallow pediments, two angled bays and an external stair. The gate tracery is simplified.",
         "registration": {
           "source": "f4a15b91c0b895bdb70853f53535888d11dc79a9fc12629cda9e5052bb7a0067",
@@ -405161,7 +405161,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "1527a4de72114793dd1d2c039d5179bae22cb14137c3d0d2e50dfe2b58ab0598",
+          "render": "7e40576aa3642505fddab749775ca71bf1c9929ad3072134b1d99391b8d8fb5f",
           "use": "Residential DAGid_76946_20261208. Red apartments above an arched gate and yellow garage on the west side of Powell.",
           "roof": "The 2023 USGS returns cluster around 65.89 m behind the two raised gable edges.",
           "windows": "Gold trim outlines the angled bay windows on either side of a red fire escape. A three-part arched opening spans the wall above the garage.",
@@ -405254,7 +405254,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "powell-ramen",
-        "model": "38c6f03fad4a0f7c4ff576f188891e252e2fd47b62842e63761a8f85a81e5f3c",
+        "model": "4f57a5ceadd5a229633a5561f2f9760086258c4930779dc2ecc6906ea8c5e735",
         "note": "Rebuilt the restaurant front beneath the continuous brick cornice. The lettering follows the dated view. Grillwork and brackets are simplified.",
         "registration": {
           "source": "839988fa094542f9b3052ade233351e4996e0a70a613706286cb80ef7aeb4b1b",
@@ -405266,7 +405266,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "38c6f03fad4a0f7c4ff576f188891e252e2fd47b62842e63761a8f85a81e5f3c",
+          "render": "4f57a5ceadd5a229633a5561f2f9760086258c4930779dc2ecc6906ea8c5e735",
           "use": "Residential DAGid_76943_20261208. The city lists residential use. The July 2025 image also shows RURAL Ramen Bar at street level below two upper rows.",
           "roof": "The 2023 USGS returns place the roof near 61.14 m with a raised edge at about 61.9 m shared with the corner.",
           "windows": "Two rows of single and paired windows sit behind a metal fire escape. Dark shop glazing fills the ground floor.",
@@ -405289,7 +405289,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "powell-cable-car",
-        "model": "ab089824a744ab5406537327f1a8244ef330c2bdc58ac610b1cdee2938042f19",
+        "model": "a3ae10582d79685bc4d01b05e0ffa78d8558c989a2ef01a3fadbde37e775240d",
         "note": "Continued the bracketed cornice around Washington. Wrapped the blue Cable Car Corner sign onto the return and placed barred displays and a separate uphill gate. Lettering on the neighboring blue sign was unclear and remains omitted.",
         "registration": {
           "source": "f19f5e383a022d6d91ad88731058640d0325516d0b3d92db2d9c2fac08737f0b",
@@ -405301,7 +405301,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "ab089824a744ab5406537327f1a8244ef330c2bdc58ac610b1cdee2938042f19",
+          "render": "a3ae10582d79685bc4d01b05e0ffa78d8558c989a2ef01a3fadbde37e775240d",
           "use": "Mixed retail DAGid_76942_20261208. Two shops step down Powell toward the Cable Car Corner frontage at Washington, with additional floors above.",
           "roof": "The 2023 USGS returns place the main roof near 61.35 m behind a brick edge around 61.9 m.",
           "windows": "Three groups of upper windows repeat across Powell behind the fire escape. Smaller lights continue along Washington and metal bars cover the shop displays.",
@@ -405621,7 +405621,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "washington-graphite",
-        "model": "f985bd375c4644b1a172439e1f87ed345ed583cff38783cd9ff110c24dfbc1e5",
+        "model": "8c49e1d68517c4e2279bba49344ecc5d8b981fe4f4d4179b348f2589b404954c",
         "note": "Built a square white-trimmed bay over the garage, a narrow grille and a recessed uphill flight. The roof is near 61.90 m with a raised section around 64.12 m. The upper landing remains dark across the available views. Its depth and door are estimates pending another view. Stopped at the grille and garage at z = -296.56. Climbed 2.07 m into the recess to -292.18 and returned. Walked Washington from x = -138.97 to -9.70 and from -10.85 to -139.16.",
         "registration": {
           "source": "64966286e94b77db021443545abd5fd55765dffb4118c6be8b443aa281d0f62f",
@@ -405647,7 +405647,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "washington-red-posts",
-        "model": "65fed74e5ad861e477d896b82491cbabb776f64d911f46ff5c1c2d75bb3eec0a",
+        "model": "325e83a74fd9ce47b7dd47f5b4d807ddb7ef3c68a6c6f6e43c92f7aa6e57083d",
         "note": "Compared the lower doors against a second Washington angle. Recessed the stair, set paired doors behind the red posts and placed one lower bay beneath two upper projections. The interior finish and stair depth are approximate.",
         "registration": {
           "source": "9c494d7c4e3eea56da761006d0d7c19a9107b5225ef646a2817e3f8a22c45cc6",
@@ -405659,7 +405659,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "65fed74e5ad861e477d896b82491cbabb776f64d911f46ff5c1c2d75bb3eec0a",
+          "render": "325e83a74fd9ce47b7dd47f5b4d807ddb7ef3c68a6c6f6e43c92f7aa6e57083d",
           "use": "Residential DAGid_76982_20261208. Red-trimmed residence between the graphite house and the Codman corner.",
           "roof": "The 2023 USGS returns place the principal roof near 62.23 m and a small top section near 64.41 m.",
           "windows": "Two angled upper bays with red bands sit over a single lower projection. A short glazed row crosses the white garage.",
@@ -405682,7 +405682,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "washington-codman-canopy",
-        "model": "23a1866fe171ff8f229048cd5fe99852cec94a1b2ab36cba8880c73a162aab06",
+        "model": "a6ad9bbeefbaeb175ad06638897934dc673b10b41380f059901c2389f188cea3",
         "note": "Checked a second view from near the alley. Centered the entrance below a shallow green canopy, divided the upper openings into pairs and reduced the side lights. The canopy brackets are simplified.",
         "registration": {
           "source": "0bddb04d30e20ae2f9934f103988752de6d6f2082eaa430647437d1f17382846",
@@ -405694,7 +405694,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "23a1866fe171ff8f229048cd5fe99852cec94a1b2ab36cba8880c73a162aab06",
+          "render": "a6ad9bbeefbaeb175ad06638897934dc673b10b41380f059901c2389f188cea3",
           "use": "Residential DAGid_76983_20261208. Beige residence with a narrow front beside the west lip of Codman Place.",
           "roof": "The 2023 USGS returns place the low flat roof near 61.49 m behind a narrow dark edge.",
           "windows": "Two paired sash groups repeat on both upper floors. Two slimmer barred windows flank the door and small upper lights turn onto Codman.",
@@ -407254,6 +407254,41 @@
           "photoYaw": -0.3514132010459865,
           "recordedX": -5944.93,
           "recordedZ": 7336.3
+        }
+      }
+    },
+    {
+      "id": "0009216",
+      "segment": "4094000",
+      "angle": 4,
+      "baseline": "26c8c6cf9ff5a9af8d560c01f4688e0c5fc4065b",
+      "source": "1ce7cd7a5012bf51550b605fe782e3976dfab9d6241093d053a8589975910302",
+      "date": "2025-08-21",
+      "photo": "7cfeb77e1da93025603fc0e8aa8d8c2b77f54de73d8b64c9a6601006c3882375",
+      "model": "a8d28861a5f3e845e6ec131306ff7ddda20a872d9419ff7950e01c8045336758",
+      "yaw": -0.24,
+      "note": "The cornice-sized wall cut into the sidewalk. The blank elevation missed three shops and a separate gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "powell-clay-shopfronts",
+        "model": "e4fca560b126756772ed1ffbe7822dece803595635207796447e0aac4d1a603d",
+        "note": "Compared three views of both street elevations. Door recess depths and lettering are approximate.",
+        "registration": {
+          "source": "1ce7cd7a5012bf51550b605fe782e3976dfab9d6241093d053a8589975910302",
+          "x": -4.8,
+          "z": -182.75,
+          "yaw": -0.24,
+          "recordedX": -5.42,
+          "recordedZ": -187.53
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "e4fca560b126756772ed1ffbe7822dece803595635207796447e0aac4d1a603d",
+          "use": "Mixed retail DAGid_77292_20261208. Three glazed shopfronts along Powell under two upper floors.",
+          "roof": "The 2023 laser returns put the roof at 70.11 m behind an L-shaped 71.31 m cornice that projects over the sidewalk.",
+          "doors": "Three splayed shop entries step uphill to a separate gated doorway. The four thresholds were reached at x = 10.19, 10.30, 10.53 and 9.83 m.",
+          "windows": "Two rows of framed windows flank red brick insets on both walls with a fire escape on each face.",
+          "access": "Walked the Clay and Powell corner both ways, all four Powell recesses and four stops on the Clay wall. All 26 waypoints within 0.018 m. Survey curb clearance now 1.67 m."
         }
       }
     }

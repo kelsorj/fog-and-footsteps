@@ -148,6 +148,10 @@ def generate():
                 "8199000": 15.24,
             }.get(str(row.get("cnn")), w)
         points = np.round(line.coords, 2).tolist()
+        # Powell between Sacramento and Clay. The survey centerline
+        # veers across the sidewalk just south of the Clay crossing.
+        if name == "Powell" and points == [[-0.33, -104.34], [-1.5, -195.07], [-0.6, -203.38]]:
+            points[1][0] = -0.83
         for key in bounds(line, 16):
             if key in tiles:
                 tiles[key]["r"].append([name, w, points])

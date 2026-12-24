@@ -21,6 +21,7 @@ def endpoints(line):
 
 
 RETIRED = {
+    (-33, -203, -32, -303),  # Codman Place stops at the stairs above Washington.
     *hillside_routes.RETIRED,
     *presidio.RETIRED,
     *neighborhoods.RETIRED,
@@ -333,6 +334,9 @@ def mall_ground(lots):
 # 960 Baker. The west end of Elm terminates at the garage portal.
 SURVEY_PATHS = [
     *hillside_routes.PATHS,
+    # OSM 66643532/3, fitted inside the narrow gap between the Clay buildings.
+    ["Codman Pl", 1.1, [[-32.78, -208.02], [-32.78, -241.15], [-32.69, -244.68]], "footway"],
+    ["Codman Pl", 1.86, [[-32.69, -244.68], [-32.15, -260.05]], "steps"],
     [
         "Pinar Ln",
         1.55,
@@ -342,6 +346,8 @@ SURVEY_PATHS = [
 ]
 SURVEY_ROADS = [
     *hillside_routes.ROADS,
+    # OSM 8917140. DataSF curbs 136 and 137 are 3.2 m apart.
+    ["Codman Pl", 3.2, [[-32.15, -260.05], [-32.24, -302.58]], 1],
     ["Elm St", 3.8, [[-1319.2, 998], [-1312, 998]], 1],
 ]
 
