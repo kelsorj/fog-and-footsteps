@@ -409072,7 +409072,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "washington-1151-balcony",
-        "model": "59bd292fb5a92a1bba88c97d1573f674eaad5b72e06b9f7b81953a133b91a2f5",
+        "model": "ada005dc3e896357a2b7614c63532eedd78753b6083ff768428cbd9c9eb9e3d1",
         "note": "Rebuilt the garage, gated entrance, pale pink facade, dark corner strips and shallow metal balcony. A second August 2025 view by marker_geo1 on Mapillary (3979644175621643) shows the grille and center plate clear of pedestrians. The 2022 views show the apron and roof. The model appears slightly smaller in the frame and the grille ornament is simplified.",
         "registration": {
           "source": "f23a113a4b14e6a283989d2b942c6c8f91ab2552adccda46d1400dc97af0816c",
@@ -409084,7 +409084,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "59bd292fb5a92a1bba88c97d1573f674eaad5b72e06b9f7b81953a133b91a2f5",
+          "render": "ada005dc3e896357a2b7614c63532eedd78753b6083ff768428cbd9c9eb9e3d1",
           "use": "Residential DAGid_77015_20261208. Two residential levels above a private garage and a separate numbered entrance on Washington.",
           "roof": "The uphill view shows a dark sloping front with a chimney at the left. The 2023 USGS medians are 79.95 m on the flat roof behind it (5,308 returns), 80.76 m at the ridge (160) and 81.82 m on the chimney (109). The model reaches 79.95, 80.79 and 81.94 m respectively.",
           "doors": "The wide left garage has two dark lights and a recessed paneled door. The narrower entry at right has a light metal security door below 1151, with vertical bars, a central plate and diamonds at the foot. The public approach ends at this grille.",
