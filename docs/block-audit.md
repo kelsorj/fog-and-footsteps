@@ -91,6 +91,13 @@ For each linked node, record the result of the visual corner and crossing review
 | East Bradford north of Mayflower | 1,285 | 1 | Walked 36 m along the curb in each direction and tested four garage approaches and four separate entries. |
 | Powell canopy and Joice doors | 1,285 | 0 | Tested 34 additional stops on Powell and Joice, including the canopy stair and entrances on either side of the utility pole. All ten buildings have a comparison after corrections. |
 | California and Pratt Place | 1,285 | 0 | Compared five street views of two buildings and checked both curb ends. Walked the lane and both sides, reached the garage, both front entries and the west alley door. Passed 56 stops with steering. |
+| West Bradford north of Mayflower | 1,286 | 1 | Walked both ways on the 15 m and 36 m sidewalk sections, tested six entries and six garages, and reversed from all twelve stops. |
+
+## West Bradford north of Mayflower
+
+On [west Bradford](http://127.0.0.1:5175/blocks.html#060750251002009) six adjacent homes now follow individual roof heights and street photographs. The garage and entrance no longer share a flat image. The [front](https://www.mapillary.com/app/?pKey=1423683854861242) and [return](https://www.mapillary.com/app/?pKey=7417855764896284) confirm the corner house at Mayflower. It passed all five checks. The elevated wood door next door needed a second pass to lower the stair wall.
+
+Teal bays ([before](../public/audit/changes/westbradteal-before.png), [after](../public/audit/changes/westbradteal-after.png)) · Orange garage ([before](../public/audit/changes/westbradorange-before.png), [after](../public/audit/changes/westbradorange-after.png)) · Diamond inset ([before](../public/audit/changes/westbraddiamond-before.png), [after](../public/audit/changes/westbraddiamond-after.png)) · Third floor ([before](../public/audit/changes/westbradthird-before.png), [after](../public/audit/changes/westbradthird-after.png)) · Turning stair ([before](../public/audit/changes/westbradturn-before.png), [after](../public/audit/changes/westbradturn-after.png)) · Mayflower overhang ([before](../public/audit/changes/westbradcorner-before.png), [after](../public/audit/changes/westbradcorner-after.png))
 
 ## California and Pratt Place
 
