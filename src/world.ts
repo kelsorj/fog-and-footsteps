@@ -7,6 +7,7 @@ import { bakerEast, bakerEastTree } from './bakerEast'
 import { lyonEast, lyonEastSite, lyonEastHeight } from './lyonEast'
 import { lyonHouse, lyonHouseHeight } from './lyonHouse'
 import { washington1151, ongGrade } from './washington1151'
+import { bernalNext30 } from './bernalNext30'
 import { bernalNext29 } from './bernalNext29'
 import { bernalNext28 } from './bernalNext28'
 import { bernalNext27 } from './bernalNext27'
@@ -989,6 +990,7 @@ function architecture(
         lyonEast(batch, item, near, near && lyonEastSite(item.id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         lyonHouse(batch, item, near, near && item.id === '0009856' ? { walker: world, colliders: entry.colliders } : undefined) ??
         washington1151(batch, item, near, near && (item.id === '0139052' || item.id === '0000837') ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
+        bernalNext30(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext29(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext28(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bernalNext27(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??

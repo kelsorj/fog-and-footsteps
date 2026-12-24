@@ -191,6 +191,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Battery north of Pacific | 1,575 | 4 | Seven of eight buildings now pass. Crossed the west Battery and Pacific frontages in both directions. |
 | Pacific between Buchanan and Laguna | 1,581 | 6 | Six passed. All 340 travel targets cleared within 52 mm and 24 approaches stopped at solid walls. |
 | Davis Court from Jackson to Washington | 1,581 | 0 | Checked the grocery arcade, west tower, fountain, crossings and both sides of the court. The Jackson curb passes the geometry test. |
+| Ellsworth below Powhattan | 1,585 | 4 | One more house passed on the west sidewalk. Tested stairs and garages. |
+
+## Ellsworth below Powhattan
+
+On [west](http://127.0.0.1:5175/blocks.html#060750252003005) and [east Ellsworth below Powhattan](http://127.0.0.1:5175/blocks.html#060750252003006), six more fronts now follow the 2023 photographs and measured roof heights. Four passed all five checks. All 13 approaches returned within 10 mm. Walked 27.22 m west and 22.78 m east in both directions.
+
+Blue entry below Powhattan ([before](../public/audit/changes/ellsworthblueentry-before.png), [after](../public/audit/changes/ellsworthblueentry-after.png)) · Cedar entrance on Ellsworth ([before](../public/audit/changes/ellsworthcedar-before.png), [after](../public/audit/changes/ellsworthcedar-after.png)) · Ellsworth attic lights ([before](../public/audit/changes/ellsworthplum-before.png), [after](../public/audit/changes/ellsworthplum-after.png)) · Hipped roof below Powhattan ([before](../public/audit/changes/ellsworthhip-before.png), [after](../public/audit/changes/ellsworthhip-after.png))
 
 ## Davis Court from Jackson to Washington
 

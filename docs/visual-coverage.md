@@ -1,18 +1,18 @@
 # Street verification by neighborhood
 
-**1,581 of 176,347 buildings (0.90%)** have passed all five street checks. **174,766** still need verification.
+**1,585 of 176,347 buildings (0.90%)** have passed all five street checks. **174,762** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,017 usable street comparisons, 11,656 buildings originally showed differences and 4,361 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,023 usable street comparisons, 11,662 buildings originally showed differences and 4,361 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 1,581 | 0.90% | 174,766 | 14,436 | 1,683 | 158,647 | 0 |
+| Citywide | 176,347 | 1,585 | 0.90% | 174,762 | 14,438 | 1,683 | 158,641 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
-| Bernal Heights | 7,050 | 81 | 1.15% | 6,969 | 173 | 3 | 6,793 | 0 |
+| Bernal Heights | 7,050 | 85 | 1.21% | 6,965 | 175 | 3 | 6,787 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
 | Chinatown | 1,046 | 83 | 7.93% | 963 | 149 | 3 | 811 | 0 |
 | Excelsior | 10,690 | 12 | 0.11% | 10,678 | 72 | 47 | 10,559 | 0 |
@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,862 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,064 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,868 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,070 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 

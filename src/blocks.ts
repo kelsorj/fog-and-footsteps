@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750252003005',
+    image: 'ellsworthblueentry',
+    title: 'Blue entry below Powhattan',
+    note: 'A gable and staggered green bays rise above a white garage and red stairs.',
+    id: '0087112',
+    shot: '346448311196907',
+  },
+  {
+    code: '060750252003006',
+    image: 'ellsworthcedar',
+    title: 'Cedar entrance on Ellsworth',
+    note: 'The cedar colored entrance and garage now sit back under a white box with paired openings.',
+    id: '0146478',
+    shot: '1336893327224427',
+  },
+  {
+    code: '060750252003006',
+    image: 'ellsworthplum',
+    title: 'Ellsworth attic lights',
+    note: 'The green gable has plum trim, three attic lights and a recessed central stair.',
+    id: '0124083',
+    shot: '631677739159162',
+  },
+  {
+    code: '060750252003006',
+    image: 'ellsworthhip',
+    title: 'Hipped roof below Powhattan',
+    note: 'A turning porch with a louvered utility door sits to the left of the garage.',
+    id: '0123790',
+    shot: '2045111822548575',
+  },
+  {
     code: '060750105003000',
     image: 'davissafeway',
     title: 'Grocery arcade on Jackson',
