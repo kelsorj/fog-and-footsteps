@@ -133,6 +133,27 @@ def opening(curbs, marks, origin, axis, left, right, distance):
     return [round(2 * radius, 2), np.round(points, 2).tolist()]
 
 
+# 2023 lidar and post-construction panoramas, Broadway to Green.
+# The two red lanes merge around the planted tip. The boarding platforms
+# north of Vallejo are on opposite sides of the paired lanes.
+BUSWAY = {
+    ((-1173.87, -601.97), (-1173.59, -709.1)): ({10.65, 7.32}, [
+        [5.6, [[-1175.0, -602], [-1175.0, -635], [-1175.2, -657], [-1175.0, -673], [-1175.0, -709.1]]],
+        [4.2, [[-1168, -602], [-1168.1, -630], [-1169.1, -657], [-1170.5, -685], [-1170.8, -709.1]]],
+        [5, [[-1171.9, -657], [-1172, -709.1]]],
+        [8.6, [[-1172, -602], [-1172, -612]]],
+        [8.6, [[-1171, -704], [-1171, -709.1]]],
+    ]),
+    ((-1173.59, -709.1), (-1174.1, -813.17)): ({8.43, 7.25}, [
+        [7.4, [[-1173.3, -709.1], [-1173.3, -763], [-1173.75, -813.17]]],
+        [6.0, [[-1177, -709.1], [-1177, -718]]],
+        [6.0, [[-1169.6, -709.1], [-1169.6, -718]]],
+        [5.2, [[-1167.0, -787], [-1167.5, -813.17]]],
+        [6.0, [[-1177, -807], [-1177, -813.17]]],
+    ]),
+}
+
+
 def junctions(routes, curbs, buildings, marks):
     ends = defaultdict(list)
     for road in routes:
@@ -176,6 +197,17 @@ def junctions(routes, curbs, buildings, marks):
             left, right = (
                 (oa + wa / 2, ob - wb / 2) if oa < ob else (ob + wb / 2, oa - wa / 2)
             )
+            # At Vallejo the gap between car routes contains a dedicated
+            # busway and two boarding islands. Retain the shared graph
+            # nodes, but only pave the BRT strokes between these curbs.
+            section = (pa[0], pa[-1])
+            if name == "Van Ness" and section in BUSWAY and {wa, wb} == BUSWAY[section][0]:
+                for road, side, _, _, _, tip in (a, b):
+                    change = changes.setdefault(road, [None, None, []])
+                    change[0 if side == 1 else 1] = tip.tolist()
+                    if side == 1 and road[2][1][0] < node[0]:
+                        change[2] = BUSWAY[section][1]
+                continue
             if right - left > min(9, 2 * min(wa, wb) - 4):
                 continue
             fill = opening(curbs, marks, node, axis, left, right, (la + lb) / 2)

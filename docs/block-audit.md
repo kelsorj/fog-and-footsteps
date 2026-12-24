@@ -165,6 +165,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Custom House Place | 1,515 | 0 | Checked public approaches, closed gates and both sidewalks. Removed simulated through traffic. |
 | Van Ness at Pacific | 1,515 | 0 | Walked both sides of Van Ness and crossed at Pacific. The east path clears near the curb. |
 | Lyon plaque flight at Vallejo | 1,515 | 0 | Confirmed 14 rises below the plaque and tested both sides uphill and downhill. |
+| Van Ness at Vallejo toward Green | 1,515 | 0 | Walked both platforms in both directions and crossed both sides of Vallejo, north Broadway and south Green. Checked car routes and no parking on the four new approaches. |
+
+## Van Ness at Vallejo toward Green
+
+On [Van Ness between Broadway and Green](http://127.0.0.1:5175/blocks.html#060750130011007), compared nine angles against seven panoramas. The old median survey conflicts with the completed transit lanes. Used 2023 laser returns for six roofs and the railings, and kept the surveyed outer curb positions. Both 43 m platform aisles are passable in both directions over a 2.07 m grade change. Tested four crossings in both directions. Broadway passes the one-metre curb comparison at 96.0% and 90.8%. Vallejo and Green remain open. No building passes were awarded.
+
+Vallejo boarding islands ([before](../public/audit/changes/vallejostop-before.png), [after](../public/audit/changes/vallejostop-after.png)) · Vallejo from Broadway ([before](../public/audit/changes/vallejolanes-before.png), [after](../public/audit/changes/vallejolanes-after.png)) · Van Ness at Green ([before](../public/audit/changes/greenbus-before.png), [after](../public/audit/changes/greenbus-after.png))
 
 ## Lyon plaque flight at Vallejo
 

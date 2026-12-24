@@ -641,6 +641,7 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
     const centerX = (x + u) / 2
     const centerZ = (z + v) / 2
     if (
+      (Math.abs(centerX + 1173.87) < 22 && Math.abs(centerZ + 601.97) < 15) || // Broadway and Van Ness
       (Math.abs(centerX + 440.12) < 14 && Math.abs(centerZ - 0.29) < 14) || // California and Jones
       (Math.abs(centerX + 8659.19) < 14 && Math.abs(centerZ - 4652.45) < 14) || // 40th and Vicente
       (Math.abs(centerX + 880.25) < 1 && Math.abs(centerZ + 508.34) < 1) || // north Larkin at Pacific

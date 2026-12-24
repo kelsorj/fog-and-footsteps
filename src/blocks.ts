@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750130011007',
+    image: 'vallejostop',
+    title: 'Vallejo boarding islands',
+    note: 'Six staggered canopy roofs shelter two platforms flanking the paired bus lanes.',
+    walk: './#walk--1165_-721',
+    shot: '28654323717575385',
+  },
+  {
+    code: '060750130011007',
+    image: 'vallejolanes',
+    title: 'Vallejo from Broadway',
+    note: 'Cars use the outer lanes. The red bus lanes meet at the end of the divider.',
+    walk: './#walk--1164_-692',
+    shot: '2415909529158847',
+  },
+  {
+    code: '060750130011007',
+    image: 'greenbus',
+    title: 'Van Ness at Green',
+    note: 'Railing and a yellow platform edge lead to white crosswalks. Check the remaining curb returns.',
+    walk: './#walk--1167_-806',
+    shot: '910006472138305',
+  },
+  {
     code: '060750132002005',
     image: 'lyonrisers',
     title: 'Lyon plaque flight',

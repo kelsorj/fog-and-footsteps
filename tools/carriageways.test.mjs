@@ -301,3 +301,21 @@ test('Van Ness keeps the two surveyed sidewalks and median between Pacific and B
     assert.ok(Math.abs(x + width / 2 - right) < 0.04)
   }
 })
+
+test('Vallejo bus lanes connect through the tile seam but carry no general traffic or parking', () => {
+  const traffic = read('car-roads')
+  for (const cnn of [13164101, 13164201, 13165101, 13165201]) {
+    const [, , width, path, stalls, , link] = traffic.find(r => r[0] === cnn)
+    assert.ok(width < 0 && Math.abs(width) < 11)
+    assert.deepEqual(stalls, [])
+    assert.ok(link.nodes.some(p => p.join() === '-1173.59,-709.1'))
+    for (const [x] of path) assert.ok(x < -1182 || x > -1164)
+  }
+  for (const key of ['-5_-3', '-5_-4']) {
+    const { roads } = map.tile(key, read(key).r)
+    const lanes = roads.filter(([name, w, path]) => name === 'Van Ness' && w === 7.4 && path[0][0] === -1173.3)
+    assert.equal(lanes.length, 1)
+    assert.equal(lanes[0][2][0][1], -709.1)
+    assert.equal(lanes[0][2].at(-1)[1], -813.17)
+  }
+})

@@ -443,5 +443,11 @@
     "checked": "Checked the gate at Jackson and the Washington exit from the public sidewalks.",
     "open": "Check the main front on Sansome, entrances, facade returns, plaza and remaining curb ramps.",
     "evidence": "https://www.mapillary.com/app/?pKey=1035152925211274"
+  },
+  "060750130011007": {
+    "name": "Van Ness at Vallejo toward Green",
+    "checked": "Walked both platforms in both directions and crossed both sides of Vallejo, north Broadway and south Green. Checked car routes and no parking on the four new approaches.",
+    "evidence": "https://www.mapillary.com/app/?pKey=28654323717575385",
+    "open": "Check turn lanes, rail ends, platform ramps, planted dividers, traffic signals, poles, overhead wires, street furniture, individual buildings and remaining perimeter. Green and Vallejo disagree with older curb data. Shelter details and paint extents are approximate."
   }
 }
