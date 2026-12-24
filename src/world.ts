@@ -145,6 +145,7 @@ import {
 import { stairGardens } from './stairGardens'
 import { polkPacificPlan, polkPacific } from './polkPacific'
 import { hydePlan } from './hydePlan'
+import { vanNessCabinet, vanNessCabinetPlan } from './vanNessCabinet'
 import { vanNessStops, vanNessPaint } from './vanNessStops'
 import { customHouseGate, customHouseGround } from './customHouse'
 import { hotalingPaving } from './hotaling'
@@ -943,6 +944,7 @@ function architecture(
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
       : pineJones(batch, item, near) ?? goldmanClub(batch, item, near, entry.owned) ??
+        vanNessCabinet(batch, item, near) ??
         polkPacific(batch, item, near) ??
         engine24(batch, item, entry.owned, near) ??
         pierBuilding(batch, item) ??
@@ -2226,6 +2228,7 @@ export class CityWorld {
                 const village = villagePlan(lot)
                 if (village) return [village]
               }
+              if (key === '-5_-3' && lot.id === '0175871') return [vanNessCabinetPlan(lot)]
               if (key === '-4_-3' && lot.id === '0003838') return [polkPacificPlan(lot)]
               if (key === '-3_-2') {
                 const plan = hydePlan(lot)

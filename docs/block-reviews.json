@@ -449,5 +449,11 @@
     "checked": "Walked both platforms in both directions and crossed both sides of Vallejo, north Broadway and south Green. Checked car routes and no parking on the four new approaches.",
     "evidence": "https://www.mapillary.com/app/?pKey=28654323717575385",
     "open": "Check turn lanes, rail ends, platform ramps, planted dividers, traffic signals, poles, overhead wires, street furniture, individual buildings and remaining perimeter. Green and Vallejo disagree with older curb data. Shelter details and paint extents are approximate."
+  },
+  "060750131013000": {
+    "name": "West Van Ness south of Vallejo",
+    "checked": "Checked both cabinet cases, two sidewalk lines in both directions and four approaches. This is a street furniture correction.",
+    "evidence": "https://www.mapillary.com/app/?pKey=243488854720931",
+    "open": "Confirm the post locations, pad boundaries, trees and curb ramps. Compare 0015065 and the neighboring corner separately. Keep the original 0175871 record in the denominator pending inventory reconciliation."
   }
 }

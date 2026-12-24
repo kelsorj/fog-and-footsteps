@@ -168,6 +168,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Van Ness at Vallejo toward Green | 1,515 | 0 | Walked both platforms in both directions and crossed both sides of Vallejo, north Broadway and south Green. Checked car routes and no parking on the four new approaches. |
 | Van Ness just south of Broadway | 1,516 | 1 | Removed two false obstructions below projecting bays and tested the recessed doors and east sidewalk. One of two fronts passed. |
 | Van Ness apartment below Broadway | 1,517 | 1 | Verified the apartment, both entrance approaches and the sidewalk below the upper bays. |
+| West Van Ness south of Vallejo | 1,517 | 0 | Checked both cabinet cases, two sidewalk lines in both directions and four approaches. This is a street furniture correction. |
+
+## West Van Ness south of Vallejo
+
+At [Vallejo and Van Ness](http://127.0.0.1:5175/blocks.html#060750131013000), three matched directions and 402 elevation returns inside footprint 0175871 showed utility cabinets. Replaced the nine-metre building and its map outline. A 325-tick walk along the sidewalk improved from 6.42 to 15.85 m southbound and from 5.30 to 16.02 m northbound. The camera now looks past the cabinets to 0015065. Neither record gets a building pass.
+
+Vallejo utility cabinets ([before](../public/audit/changes/vannessutility-before.png), [after](../public/audit/changes/vannessutility-after.png))
 
 ## Van Ness apartment below Broadway
 

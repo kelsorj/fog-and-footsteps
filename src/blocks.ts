@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750131013000',
+    image: 'vannessutility',
+    title: 'Vallejo utility cabinets',
+    note: 'Two steel cabinets and slender protective posts replace a nine-metre building on the sidewalk.',
+    walk: './#walk--1181_-687',
+    shot: '243488854720931',
+  },
+  {
     code: '060750110021002',
     image: 'vannesspaired',
     title: 'Paired bays on Van Ness',
