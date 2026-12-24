@@ -153,6 +153,28 @@ test('Alemany canopies follow the hill and leave every counter and pedestrian pa
   // Compare the two facing passages in one surveyed frame. Test the
   // continuous path across both buildings as well as each local opening.
   const [long, short] = roofs
+  // The public side has a short recess at every uncovered stall.
+  // A walker can reach the back of the recess, not pass through it.
+  for (const [first, n, center] of [
+    [1, 4, -11.09],
+    [73, 16, 101.86],
+  ]) {
+    for (let i = 0; i < n; i++) {
+      const label = 'recess at ' + (first + 2 * i)
+      const u = center + i * 3.048
+      checkPath(short.w, u, 0, 5.03, 0.34, label)
+      assert.ok(blocked(short.w, u, 5.17), label)
+      for (const edge of [u - 0.5, u + 0.5]) {
+        assert.ok(blocked(short.w, edge, 4.15), label + ' shoulder')
+        assert.ok(blocked(short.w, edge, 4.95), label + ' shoulder')
+      }
+    }
+  }
+  for (const i of [1, 2, 15, 16, 17]) {
+    const u = short.bays[i]?.start ?? short.bays.at(-1).end - 0.155
+    assert.ok(blocked(short.w, u + 0.22, 3.22), 'public pier ' + i)
+    assert.ok(!blocked(short.w, u + 0.29, 3.22), 'beside pier ' + i)
+  }
   // The elevated slab carries vendor parking labels 1, 3, 5, 7.
   // Keep both sides and the end approach clear of its collider.
   for (const [i, u] of [-11, -7.8, -4.6, -1.4].entries()) {
@@ -220,6 +242,7 @@ test('Alemany places 54 white numbers on low counter faces and marks vendor park
       assert.equal(fluted, wide ? 0 : 29)
       assert.equal(parking, wide ? 52 : 0)
       if (wide) {
+        assert.equal(signs.length, 0, 'no floral market sign on the green end of the blue canopy')
         assert.equal(heights.filter((y) => y < 2).length, 52)
         assert.equal(heights.filter((y) => y > 2).length, 32)
         continue

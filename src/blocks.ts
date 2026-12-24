@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750254023006',
+    image: 'alemanyhill',
+    title: 'Blue shed at Tompkins',
+    note: 'The end panel shows green hills. Red piers rise behind the deck. A parked car hides part of the row.',
+    walk: './#walk--964_6073',
+    shot: '2976686802609876',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanypoles',
+    title: 'Blue shed at Putnam',
+    note: 'Beyond the floral sign, three red piers face the public aisle. The counter numbers are indistinct.',
+    walk: './#walk--1155_6171',
+    shot: '935111783914504',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanyslots',
+    title: 'Putnam platform',
+    note: 'Recesses break up the concrete edge of the outdoor platform. The game camera looks down more steeply than the photograph.',
+    walk: './#walk--1145_6157',
+    shot: '519278392788379',
+  },
+  {
+    code: '060750254023006',
+    image: 'alemanytail',
+    title: 'End of the loading deck',
+    note: 'The last section beyond the final recess is shorter than the others. The white parking labels face the opposite way.',
+    walk: './#walk--1145_6157',
+    shot: '519278392788379',
+  },
+  {
     code: '060750112001003',
     image: 'wash1151now',
     title: '1151 Washington',

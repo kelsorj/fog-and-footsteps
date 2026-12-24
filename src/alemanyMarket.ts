@@ -239,10 +239,21 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
   // laser samples. Interpolate beneath the opaque roof.
   if (wide) {
     const rail = new Wall(b, ...point(w, 149.5, -6.68), ...point(w, -12.55, -6.68))
-    function deck(start: number, end: number, top: number, number: number) {
+    function deck(start: number, end: number, top: number, number: number, recess?: number) {
       const span = end - start
       const mid = (start + end) / 2
-      solid(mid, 5.36, span, 2.64, base, top, 0x9c9082)
+      if (recess === undefined) {
+        solid(mid, 5.36, span, 2.64, base, top, 0x9c9082)
+      } else {
+        // 519278392788379 and 855075365222355 show the Putnam
+        // shoulders. At both exposed ends the 2023 returns drop to
+        // pavement in 0.88 m slots at roughly 3.05 m intervals.
+        // The back of each slot stops short of the loading edge.
+        solid(mid, 5.89, span, 1.58, base, top, 0x9c9082)
+        const shoulder = (a: number, b: number) => solid((a + b) / 2, 4.57, b - a, 1.06, base, top, 0xada49a)
+        if (number !== 73) shoulder(start, recess - 0.44)
+        shoulder(recess + 0.44, end)
+      }
       if (!near) return
       const at = 149.5 - mid
       rail.ledge(0xe7e8e3, at, top - 0.17, span, 0.31, 0.051, 0.025)
@@ -266,7 +277,8 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       rail.face(key, 0xffffff, label - 0.078, y0 + 0.014, 0.156, 0.152, 0.021, uv)
     }
     const first = (bays[0].start + 12.55) / 4
-    for (let i = 0; i < 4; i++) deck(-12.55 + first * i, -12.55 + first * (i + 1), 7.42 + i * 0.03, 1 + i * 2)
+    for (let i = 0; i < 4; i++)
+      deck(-12.55 + first * i, -12.55 + first * (i + 1), 7.42 + i * 0.03, 1 + i * 2, -11.09 + i * 3.048)
     for (const { start, end, stalls } of bays) {
       const half = (end - start) / 2
       for (const [i, number] of stalls.entries()) {
@@ -277,7 +289,8 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
     const tail = [8.54, 8.6, 8.65, 8.7, 8.73, 8.7, 8.66, 8.64, 8.65, 8.68, 8.73, 8.81, 8.88, 8.96, 9.01, 9.05]
     const last = bays[count - 1].end
     const span = (149.5 - last) / tail.length
-    for (const [i, top] of tail.entries()) deck(last + i * span, last + (i + 1) * span, top, 73 + 2 * i)
+    for (const [i, top] of tail.entries())
+      deck(last + i * span, last + (i + 1) * span, top, 73 + 2 * i, 101.86 + i * 3.048)
   }
   for (let i = 0; i <= count; i++) {
     const u = bays[i]?.start ?? w.len - 0.28,
@@ -298,11 +311,19 @@ export function marketPavilions(s: Scene, wide: boolean, depth: number) {
       span - 0.08,
       bottom + 0.1,
       h - bottom - 0.37,
-      i === 0 ? (wide ? 1 : 0) : 2 + ((i * 5 + (wide ? 7 : 0)) % 11),
+      // 740741896605196 shows green hills on the short end.
+      i === 0 ? (wide ? 12 : 0) : 2 + ((i * 5 + (wide ? 7 : 0)) % 11),
       !wide && i === count,
     )
     // Concrete returns flare out under the eaves of the blue roof.
     if (wide) {
+      // Red piers on the public side in 2976686802609876 and
+      // 935111783914504. The center is obscured from both ends.
+      if (i === 1 || i === 2 || i >= count - 2) {
+        // The last pier ends flush with the wall beside the first recess.
+        const center = i === count ? u - 0.155 : u
+        solid(center, 3.3, 0.52, 0.42, base, h - 0.3, i === 1 || i === count ? 0x942933 : 0x79312e)
+      }
       for (const sign of [-1, 1]) {
         const v = d + (sign * span) / 2
         const curve = [0, 0.18, 0.43, 0.78, 1.24]
