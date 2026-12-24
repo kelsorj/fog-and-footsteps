@@ -97,6 +97,13 @@ For each linked node, record the result of the visual corner and crossing review
 | East Bradford below Powhattan | 1,289 | 3 | Checked street photos and 2023 laser measurements for three houses. Walked 22.87 m or more each way with steering, approached all six doors and garages, and reversed at least 7.73 m from each. |
 | 1151 Washington and the recreation yard | 1,290 | 1 | Walked the sidewalk, west lane and 29 m fence line both ways. Reached the gate and garage and reversed over 7.5 m from both. All 22 probes passed. |
 | Noe and Sanchez stair approaches | 1,290 | 0 | Compared Liberty and Noe and 20th and Sanchez against street photos. Checked both sides of a crossing for continued rails across traffic. |
+| Bradford below the iron gate | 1,291 | 1 | Compared four more east fronts, walked 31.36 m each way, reached and reversed from four garages and four entries. One passed. |
+
+## Bradford below the iron gate
+
+On [Bradford downhill from Powhattan](http://127.0.0.1:5175/blocks.html#060750251003001), all four upper walls now stand 1.23 to 1.66 m behind the footprint edges. Roof elevations step from 39.89 m down to 34.30 m. The [slate house](https://www.mapillary.com/app/?pKey=325824000040144) passed the five checks. A cart hides some garage panels. The other three remain open because the street photos do not resolve the inner doors.
+
+Projecting shade ([before](../public/audit/changes/bradvisor-before.png), [after](../public/audit/changes/bradvisor-after.png)) · Garage fanlights ([before](../public/audit/changes/bradfan-before.png), [after](../public/audit/changes/bradfan-after.png)) · Blue sidelight ([before](../public/audit/changes/bradslate-before.png), [after](../public/audit/changes/bradslate-after.png)) · Low garden wall ([before](../public/audit/changes/bradgate-before.png), [after](../public/audit/changes/bradgate-after.png))
 
 ## Noe and Sanchez stair approaches
 

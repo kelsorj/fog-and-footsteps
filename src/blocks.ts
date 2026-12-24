@@ -18,6 +18,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750251003001',
+    image: 'bradvisor',
+    title: 'Projecting shade',
+    note: 'The entrance sits in shade beside a white panel garage. A low planter borders the uphill side.',
+    id: '0149560',
+    shot: '644485874229060',
+  },
+  {
+    code: '060750251003001',
+    image: 'bradfan',
+    title: 'Garage fanlights',
+    note: 'A stone ground floor carries pale siding above. Two fanlights face the street.',
+    id: '0148811',
+    shot: '855451269312204',
+  },
+  {
+    code: '060750251003001',
+    image: 'bradslate',
+    title: 'Blue sidelight',
+    note: 'A narrow sidelight and dark garage sit under two asymmetric window groups.',
+    id: '0146761',
+    shot: '325824000040144',
+  },
+  {
+    code: '060750251003001',
+    image: 'bradgate',
+    title: 'Low garden wall',
+    note: 'The grille and a pale garage replace blurred windows behind the clipped shrubs.',
+    id: '0144449',
+    shot: '3664675730483197',
+  },
+  {
     code: '060750206021008',
     image: 'sanchezstairs',
     title: '20th and Sanchez',
