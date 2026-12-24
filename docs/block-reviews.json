@@ -479,5 +479,11 @@
     "checked": "Seven of eight building records passed. Checked all four sidewalks in both directions and 50 approaches.",
     "evidence": "https://www.mapillary.com/app/?pKey=131836352460208",
     "open": "Confirm the entrance threshold at 0008857. Check the corner curbs, signs and paint. Review the remaining public space before closing the block."
+  },
+  "060750105003000": {
+    "name": "Southwest arcade at Jackson and Front",
+    "checked": "Two of four records passed. Matched 13 arches, the recessed entrances at 205 and 209 and the upper terrace. Tested the public walk and drive edge.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1948720615603357",
+    "open": "Check the shaded theater display and door, separate access for 0148465 and the roof-only view at 0148863. Review the rest of the block."
   }
 }

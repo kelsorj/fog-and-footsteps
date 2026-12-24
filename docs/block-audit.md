@@ -174,6 +174,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific Avenue between Franklin and Van Ness | 1,526 | 4 | Four of eight fronts passed. Checked all 17 approaches and three sidewalks in both directions. |
 | Front and Battery between Pacific and Jackson | 1,533 | 7 | Seven of eight building records passed. Checked all four sidewalks in both directions and 50 approaches. |
 | Nevada approaching Powhattan | 1,536 | 3 | Compared four more west fronts. Two passed. The adjacent street view confirms the pediment on 0120979. |
+| Southwest arcade at Jackson and Front | 1,538 | 2 | Two of four records passed. Matched 13 arches, the recessed entrances at 205 and 209 and the upper terrace. Tested the public walk and drive edge. |
+
+## Southwest arcade at Jackson and Front
+
+At the [southwest corner of Jackson and Front](http://127.0.0.1:5175/blocks.html#060750105003000), checked four building records from 11 angles. Two passed all five checks. Tested 25 approaches to glass, doors and piers. Walked 47.43 m inside and outside along Jackson, 41.13 m inside the Front arcade and 39.58 m outside, in both directions.
+
+Front Street arcade ([before](../public/audit/changes/frontarcade-before.png), [after](../public/audit/changes/frontarcade-after.png)) · 205 Jackson ([before](../public/audit/changes/jackson205-before.png), [after](../public/audit/changes/jackson205-after.png)) · Jackson covered walk ([before](../public/audit/changes/jacksonwalk-before.png), [after](../public/audit/changes/jacksonwalk-after.png))
 
 ## Nevada approaching Powhattan
 

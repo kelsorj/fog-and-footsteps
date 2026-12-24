@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750105003000',
+    image: 'frontarcade',
+    title: 'Front Street arcade',
+    note: 'Six arches face the drive, and seven wrap the corner along Jackson. The terrace sits behind a dark glass screen.',
+    id: '0148258',
+    shot: '1948720615603357',
+  },
+  {
+    code: '060750105003000',
+    image: 'jackson205',
+    title: '205 Jackson',
+    note: 'The recessed entrance faces the covered walk behind the arch.',
+    id: '0011570',
+    shot: '559906489864043',
+  },
+  {
+    code: '060750105003000',
+    image: 'jacksonwalk',
+    title: 'Jackson covered walk',
+    note: 'The sidewalk continues behind the piers to the shops and the drive.',
+    id: '0148258',
+    shot: '548802179493446',
+  },
+  {
     code: '060750252003010',
     image: 'nevadapediment',
     title: 'Nevada diamond pediment',

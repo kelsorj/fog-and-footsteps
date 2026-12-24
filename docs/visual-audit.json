@@ -427930,6 +427930,238 @@
           "recordedZ": 5624.36
         }
       }
+    },
+    {
+      "id": "0011570",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "8fcd8280c3f782aeb067840abbb2cee47c7558e8a26b2d7cae2947c8af48d3a4",
+      "date": "2024-10-18",
+      "photo": "756d71fa971d040fdef5b2db6632f004522b74c35424e259bfa3fd69ee014095",
+      "model": "ef04093de89ac4c51ad7f14bd0164e332104dc524136c83ffc2ab5694adb4167",
+      "yaw": 1.537868,
+      "note": "A wall and an unrelated yellow doorway filled the approach to 205. Other shop windows and archways were flat images.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-gallery",
+        "model": "c2e2afddf359f0bee3732dd5709e3fe8f58165936755c09b2832aed312c7668a",
+        "note": "Opened the arches and set the glass shopfronts behind the piers. Restored the pale gallery display, 205 and 209 pairs, theater sign, upper bays and gabled roofs.",
+        "registration": {
+          "source": "8fcd8280c3f782aeb067840abbb2cee47c7558e8a26b2d7cae2947c8af48d3a4",
+          "x": 892.66,
+          "z": -395.07,
+          "yaw": 1.537868,
+          "recordedX": 890.62,
+          "recordedZ": -396.25
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "c2e2afddf359f0bee3732dd5709e3fe8f58165936755c09b2832aed312c7668a",
+          "use": "Mixed retail in the city land use record DAGid_76845_20261208. The mixed frontage includes a gallery, shop doors at 205 and 209 and theater signage below the raised terraces. Camera moved 2.04 m east and 1.18 m south. The 3 surveyed arcade controls fit within 0.15 m.",
+          "roof": "The 2023 USGS returns show a 9.91 m terrace and four short pitched roofs with eaves around 15.43 m and ridges around 17.42 m.",
+          "windows": "Dark frames and broad pale columns line the gallery behind white-edged arches. Upper glazed projections rise above a dark terrace screen.",
+          "doors": "The frosted door pair at 205 lies at x893.44 z -386.12. Three views agree within 0.12 m. The darker pair at 209 is one bay west. The covered route continues to the theater.",
+          "access": "Reached six recessed bays including both door pairs and checked six Jackson piers. Walked 47.43 m under cover and 47.43 m outside on Jackson both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0011570",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "53b526180c067c5d3a3abf83dcfef1fa3f2f32bb6e95be6197e04e32307171a6",
+      "date": "2024-10-18",
+      "photo": "31129ce6254a04472771a66294a23240e7803903cc1a591613ab5ed8904b471d",
+      "model": "75fa2c10e278948b06d0a04c5de0b91ea54e61cae88b4bcb166f666921b36212",
+      "yaw": 1.545862,
+      "note": "A wall and an unrelated yellow doorway filled the approach to 205. Other shop windows and archways were flat images.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-gallery-display",
+        "model": "c9482e250606530059c6e0325d69a02e11349a5733fcf3fc8fb4e1a05f3e6394",
+        "note": "Recessed the gallery to the shop line. Pale columns flank the lit display. Three photographs place the 205 doors within 0.12 m of the fitted point."
+      },
+      "view": "Street view from the gallery opposite Jackson"
+    },
+    {
+      "id": "0011570",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "48a616a70638391250f8ecc1a77b3c02442201fc95623b202d15768990ee2b03",
+      "date": "2024-10-18",
+      "photo": "4a391633905f7c2ca7c6238e170f39fa7b06c2d4cdd2b51018c7f1ebd6f5259c",
+      "model": "bb8571e430f7c839523516aa1f330c28da1113936a861c0bd12e5f92ec311701",
+      "yaw": 1.31634,
+      "note": "A wall and an unrelated yellow doorway filled the approach to 205. Other shop windows and archways were flat images.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-gallery-glass",
+        "model": "d1ee5f66d40ef3dfc7459781606025de4fceaf2045031a44dbe3c91076f53439",
+        "note": "Separated the 205 frosted pair and the darker glazed doors at 209. Both open approaches and returns cleared."
+      },
+      "view": "Street view from Jackson facing 209"
+    },
+    {
+      "id": "0011570",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "4b5a976d5850ba9db3a6ecdccfa8751b11b27ad84cd46a5522c68b23daf2ba60",
+      "date": "2024-10-18",
+      "photo": "bacfc15b30b05080126c6f1074b2f77ba55b7412c61a7ba43d50570bafa93d4d",
+      "model": "64a66631536c334bbf7e0ef68c22c1740d9c27b46adf7a5e691f639195ac082a",
+      "yaw": 1.897781,
+      "note": "A wall and an unrelated yellow doorway filled the approach to 205. Other shop windows and archways were flat images.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-gallery-sign",
+        "model": "72092a9750f95838cda40d87139aefa6bef662e2265ab5d55992fd373b8c13d2",
+        "note": "Matched the theater sign behind the arch, with dark ground glazing. The closer 2024 view locates the sign where the older photograph shows a freestanding poster."
+      },
+      "view": "Street view from Jackson opposite the theater sign"
+    },
+    {
+      "id": "0011570",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "2923349e3a13f54e6a28cc4385ae8866b45d2aa64df5c556c81c3146667435ea",
+      "date": "2022-06-08",
+      "photo": "f22a736b5cd76f101ab5072a288d310dafc807b59bd013b1ed8dc1fdefea1049",
+      "model": "6b31796624a9e01a01722537a1f2a323ca77bedc6e831efde5b5865a7fceb388",
+      "yaw": 1.639879,
+      "note": "A wall and an unrelated yellow doorway filled the approach to 205. Other shop windows and archways were flat images.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-gallery-gallery",
+        "model": "097b2c433af7b3753f7bcec93c3277476048d6e7fb0c47c99f088f9b56101d42",
+        "note": "Replaced the flat dark wall with a row of white-edged openings and the dark terrace screen. The earlier view has red trim at the gallery."
+      },
+      "view": "Street view from Jackson near the gallery corner"
+    },
+    {
+      "id": "0011570",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "da37332c6597d71d0386027ded0f303f8f17913e05e52c808e71419e7287722f",
+      "date": "2022-06-08",
+      "photo": "a573df07766576e567d8b63f880dbc2a8313a50d4159f1b5b9b0ca7dc6880654",
+      "model": "0b7fccadcc8722a5faa91e180b97906facc252b60b3fc9338516b07c8e7d24bd",
+      "yaw": 1.343718,
+      "note": "A wall and an unrelated yellow doorway filled the approach to 205. Other shop windows and archways were flat images.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-gallery-theater",
+        "model": "63387b0f6642b8b79fb53e0bcc4825151d51b4b5124a7a6d202fefe544c8b7bf",
+        "note": "Continued the covered route past the theater. The old game left this end open to the sky and blocked other arches with a wall."
+      },
+      "view": "Street view from Jackson toward the west end of the arcade"
+    },
+    {
+      "id": "0011570",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "b200fb905f16bc37ea2cbaa5feeaaacdc251a26dbc921e6db1e5d328c3936fd1",
+      "date": "2021-08-10",
+      "photo": "3177de785dd2d291b81a09270a83b5e01d86481481d336663a07d043729727bd",
+      "model": "875b2f61066dbbbb7dae4662c86288f591f810ab60af364e1849a4ec457ad025",
+      "yaw": 1.425139,
+      "note": "A wall and an unrelated yellow doorway filled the approach to 205. Other shop windows and archways were flat images.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-gallery-row",
+        "model": "11e1afca934862e4fb95885c8d0c802d650abaf45d3ad992455b851017f9720b",
+        "note": "Restored the curved white reveals below the two offset ranks of gabled fronts. Walked through the arcades and back along the shop line."
+      },
+      "view": "Street view from Jackson opposite the center arches"
+    },
+    {
+      "id": "0148258",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "484f849c5b37cac9526ca82ce043ee0fbd00b0c7dbbd1e9311a371b73fd2c3b7",
+      "date": "2021-08-11",
+      "photo": "cd5a789fead3300c08fe2a9170ee3fea3dc1b1a1d71f2df2c8dab26813d29369",
+      "model": "c87e0ad2ac60be3f5fb2e7db6a938255563b7b9af40e52266a0284e7d6a94790",
+      "yaw": 1.469735,
+      "note": "A solid pale building with a conventional door occupied the open corner through which pedestrians enter the covered walk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-drive-arcade",
+        "model": "ff5c5403477048d2069a08b1939bc60500a3d43bb286b71cef93e629327d1a03",
+        "note": "Rebuilt the white-trimmed arch opening, open corner, screened terrace and pitched roof with a tall glazed projection at the gable.",
+        "registration": {
+          "source": "484f849c5b37cac9526ca82ce043ee0fbd00b0c7dbbd1e9311a371b73fd2c3b7",
+          "x": 909.14,
+          "z": -401.76,
+          "yaw": 1.469735,
+          "recordedX": 908.19,
+          "recordedZ": -403.57
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "ff5c5403477048d2069a08b1939bc60500a3d43bb286b71cef93e629327d1a03",
+          "use": "Mixed retail in the city land use record DAGid_76845_20261208. The corner of this mixed parcel is an open continuation of the shop arcade at street level, with a distinct gabled volume above. Camera moved 0.95 m east and 1.81 m south. The 4 surveyed arcade controls fit within 0.10 m.",
+          "roof": "The 2023 USGS returns put the screened terrace near 9.91 m and the roof ridge near x909.6 at 17.38 m. Eaves are near 15.43 m.",
+          "windows": "White borders and pale reveals surround the openings in the muted brown arcade. A projecting divided bay on the gable rises above the black terrace screen.",
+          "doors": "The opening on Jackson leads straight down the covered passage. The first arch on the drive opens into the same corner. Neither has a door leaf. Interior access to the upper floors is outside this check.",
+          "access": "Passed through both open corner arches and reached the glazing beyond the second side arch. The reverse walk from the pier there reached the opposite wall at 0156698 after 7.11 m. Cleared 47.43 m under cover along Jackson and 41.13 m on the perpendicular walk, both ways."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0148258",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "fc8692572c3cb37e56cd4b9ae569c08093e65d7848b131642864f1004acf1350",
+      "date": "2024-10-18",
+      "photo": "62d1e283918a128fee36270977ad39878dbd57fd0b4d47cb17a88eff98907b90",
+      "model": "952f481d8fef594973e5e870341b960517805eedd35ee0694aab2f43cdfa7ed8",
+      "yaw": 2.307456,
+      "note": "A solid pale building with a conventional door occupied the open corner through which pedestrians enter the covered walk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-drive-arcade-outside",
+        "model": "c04e70e793456dd6274582acd38c2c34f68482a3b20701c7172526577f86d803",
+        "note": "Replaced the isolated four-story corner with a continuous arcade beneath a screened terrace and white gable. The return beyond the corner is shared with two further records."
+      },
+      "view": "Street view from Front looking southwest"
+    },
+    {
+      "id": "0148258",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "fb66edb425e088e7ad923d90775341e3b6041c4c071c0857b3bcf2c74c2a999a",
+      "date": "2021-08-11",
+      "photo": "3a26d1b6ff3e99d4b5b559f336992a070c8b85b2787650ce77de2ba7c4668677",
+      "model": "5cef14e1501b1f776ea4aa9ec30e94672a5fc20cff5b3fda53c799aa0ff90f12",
+      "yaw": 2.091356,
+      "note": "A solid pale building with a conventional door occupied the open corner through which pedestrians enter the covered walk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-drive-arcade-both",
+        "model": "9959d70fc5396a004924f823edc024f2c3e617780f82017cc65f04a4d8afc074",
+        "note": "Matched the glazed corner projection and the covered turn from Jackson onto the Front drive. Kept the crosswalk approaches clear."
+      },
+      "view": "Street view from Front north of Jackson"
+    },
+    {
+      "id": "0148465",
+      "segment": "7361000",
+      "baseline": "b06591272c071fc018fbf5164ca25a63c6b9ce91",
+      "source": "9f863c0c0c6938e3300ad767a7d59aeea06e0fd6050e8b148e82288af9a82054",
+      "date": "2024-10-18",
+      "photo": "ff8509ffc11d32decc538a99b3875d65d7fbef7efee348a91d28ba744cacebb7",
+      "model": "07aec53ce7831f1a347354741534ac4b1d0ac3530690146570873fbeaf50a8cf",
+      "yaw": 2.043262,
+      "note": "The game showed separate solid buildings along the drive instead of the continuous covered arcade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "jackson-drive-return-south",
+        "model": "9ae4956ab3912ed1180958a252e9064d7d3b47c730c8318200718ee8bd60d673",
+        "note": "Rebuilt the covered return and white-edged openings. The southward walk and all pier approaches cleared. The two roofs farther south have independent ridges, but the oblique image does not establish separate doors for this record or adjoining 0148863. Both remain open."
+      },
+      "view": "Street view from the west side of the Front drive"
     }
   ]
 }
