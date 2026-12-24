@@ -383,5 +383,29 @@
     "checked": "Nine Ripley fronts compared, one passed. Tested 20 approaches, returns and both directions of the south sidewalk.",
     "evidence": "https://www.mapillary.com/app/?pKey=460388511920865",
     "open": "Check the gated entry, foliage, changes since 2016, garage slopes, upper windows and the remaining perimeter."
+  },
+  "060750110023000": {
+    "name": "Hyde at Pacific",
+    "checked": "Tested crossings and both sidewalks on Hyde. Checked the narrow alley approaches and updated the vehicle routes.",
+    "evidence": "https://www.mapillary.com/app/?pKey=2499568633558919",
+    "open": "Verify signals and the fire alarm, then check the rest of the perimeter."
+  },
+  "060750611012001": {
+    "name": "Balance at Jackson",
+    "checked": "The narrow passage has room for pedestrians at the sides. The curb check now passes at Jackson and Gold.",
+    "open": "Check the alley surface, signs and remaining block perimeter.",
+    "evidence": "https://www.mapillary.com/app/?pKey=658387912541077"
+  },
+  "060750110022003": {
+    "name": "Burgoyne at Pacific",
+    "checked": "The sidewalk follows the narrow roadway around the corner. The entrance still needs a closer fit.",
+    "open": "Check the shape of the entrance, building returns and the rest of the perimeter.",
+    "evidence": "https://www.mapillary.com/app/?pKey=656036749407805"
+  },
+  "060750110021001": {
+    "name": "Larkin at Pacific",
+    "checked": "Yellow bars replace the white ones on the north leg at Pacific.",
+    "open": "Verify signs, signals, ramp positions and the remaining perimeter.",
+    "evidence": "https://www.mapillary.com/app/?pKey=540062054263290"
   }
 }

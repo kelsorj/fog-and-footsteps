@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750110023000',
+    image: 'hydepaint',
+    title: 'Hyde yellow crossings',
+    note: 'All four approaches have yellow crossings. The two sides of Hyde follow the measured street widths.',
+    walk: './#walk--724_-504',
+    shot: '2499568633558919',
+  },
+  {
+    code: '060750611012001',
+    image: 'balancecurbs',
+    title: 'Balance sidewalks',
+    note: 'The narrow passage has room for pedestrians at the sides. The curb check now passes at Jackson and Gold.',
+    walk: './#walk-667_-401',
+    shot: '658387912541077',
+  },
+  {
+    code: '060750110022003',
+    image: 'burgoynewalk',
+    title: 'Burgoyne entrance',
+    note: 'The sidewalk follows the narrow roadway around the corner. The entrance still needs a closer fit.',
+    walk: './#walk--621_-505',
+    shot: '656036749407805',
+  },
+  {
+    code: '060750110021001',
+    image: 'larkinpaint',
+    title: 'Larkin north crossing',
+    note: 'Yellow bars replace the white ones on the north leg at Pacific.',
+    walk: './#walk--878_-504',
+    shot: '540062054263290',
+  },
+  {
     code: '060750252002008',
     image: 'ripleywhitecorner',
     title: 'Alabama corner',

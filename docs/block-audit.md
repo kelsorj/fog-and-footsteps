@@ -149,6 +149,13 @@ For each linked node, record the result of the visual corner and crossing review
 | North Pacific from Hyde to Leavenworth | 1,470 | 11 | Compared all 17 fronts in 40 views, with 11 passes. Walked and ran the block in both directions, including the passage behind the shelter. |
 | Jackson from Hotaling to Sansome | 1,477 | 7 | Of eight fronts in three blocks, seven passed. Tested 30 stops and 20 walks. At 463 Jackson the storefront and side return passed. |
 | South Ripley west of Alabama | 1,478 | 1 | Nine Ripley fronts compared, one passed. Tested 20 approaches, returns and both directions of the south sidewalk. |
+| Pacific and Jackson crossings | 1,478 | 0 | Tested crossings and both sidewalks on Hyde. Checked the narrow alley approaches and updated the vehicle routes. |
+
+## Pacific and Jackson crossings
+
+At [Hyde and Pacific](http://127.0.0.1:5175/blocks.html#060750110023000), adjusted the width of Hyde, restored the yellow crossings and kept the sidewalks open. Four new curb checks pass within one metre at Hyde and Balance. Checked the approaches, both sides of Hyde for at least 80 m each way and 43 m into Burgoyne and back. Both ends of Hotaling, Morrell at Pacific and Burgoyne at Pacific remain below the curb threshold. No building checks awarded for these street changes.
+
+Hyde yellow crossings ([before](../public/audit/changes/hydepaint-before.png), [after](../public/audit/changes/hydepaint-after.png)) · Balance sidewalks ([before](../public/audit/changes/balancecurbs-before.png), [after](../public/audit/changes/balancecurbs-after.png)) · Burgoyne entrance ([before](../public/audit/changes/burgoynewalk-before.png), [after](../public/audit/changes/burgoynewalk-after.png)) · Larkin north crossing ([before](../public/audit/changes/larkinpaint-before.png), [after](../public/audit/changes/larkinpaint-after.png))
 
 ## South Ripley west of Alabama
 
