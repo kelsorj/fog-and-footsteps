@@ -403663,7 +403663,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-sky-gallery",
-        "model": "b95ad11427cece6ad9c572810e0e71fca7cdf3ad8a604cfab72e80c9e814cea8",
+        "model": "93dc70f4a6a47b0ab381d6a2e11b28ed3ba502ad832804173068a2e60017cb85",
         "note": "Compared the blue frontage and two-level stair. The left bay has white trim, with a separate open gallery on the right. Walked into the porch and turned to ascend under the gallery to z = -269.47 m and y = 87.56 m. The main roof is near 94.23 m in 2023 returns. The upper doorway is in deep shadow and remains approximate.",
         "registration": {
           "source": "31918ba3d436c8a7c227be4e7dc6e62f481b18e6f19fe24a688318fd8bb462a1",
@@ -403759,7 +403759,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-dormer",
-        "model": "b92d915b4a96af737aee415ea82deef13987313a4251f9f66a401d34f1a55040",
+        "model": "e26383b61d7358127d838c19d976053e2ffd5acb332afd03abce528b2fec0fa8",
         "note": "Compared the cream frontage, solid paneled opening and the projecting bays with brown sashes. The roof rises from about 95.39 m to a steep front with a small dormer near 98.19 m. Entered the right recess at z = -276.02 m to x = -304.78 m. A tree and shadows hide the inner door, which remains approximate.",
         "registration": {
           "source": "45b1178cdbb90ea3c2be2e9ad443633fc7201070fffe4ccf5732c90d43faef8b",
@@ -403916,7 +403916,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "taylor-washington-balconies",
-        "model": "cb28b1bbd8c3255d8b77c3df4665bb6ea78be1398cb48e91db744bf6071a6606",
+        "model": "8f95eb122f543fad1a7985fb7bf7754859e8399816ee73a28c13c47b9a364244",
         "note": "Checked both sides of the corner. The 2025 Washington photos show a black glazed door between planters and lamps. The canopy in the 2022 view is gone. The Taylor side has an arched opening with divided lights, a separate stair, stacked balconies and a barred corner opening. The main roof sits near 95.64 m, with bay caps near 96.31 m. Walked both sidewalks in each direction and reached the Washington door at z = -295.52 m and the Taylor stair at x = -305.93 m and y = 83.31 m. The inner Taylor door is in shadow and remains approximate.",
         "registration": {
           "source": "c380225d97a3907279fc6ed80ddc43855dcf041c43e00fd8cdafc40a544a70c1",
@@ -404563,7 +404563,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-shephard-gate",
-        "model": "72a1453c4a74e6466b34be84869da032dd1ba9002b1c6a96e6a84e327d772129",
+        "model": "35e1205420ab0b78173412ef2a291d644376a67cbd760ca11166841a9e71c7ab",
         "note": "Checked the gate and basement opening against two adjacent June 2022 frames. Raised the two bays, added the grille, vent and lower window and placed openings along the alley. Parked cars hide the bottom of the gate in the main view. Return windows are approximate.",
         "registration": {
           "source": "eaa5ec6d56ca2e1adc31e07a6b8ef1e74a1ea1746629278ff02906c77929706c",
@@ -404575,7 +404575,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "72a1453c4a74e6466b34be84869da032dd1ba9002b1c6a96e6a84e327d772129",
+          "render": "35e1205420ab0b78173412ef2a291d644376a67cbd760ca11166841a9e71c7ab",
           "use": "Residential DAGid_76962_20261208. Light stucco house at the edge of Shephard Place on Mason.",
           "roof": "The 2023 USGS returns cluster around a nearly level 77.6 m roof below the taller green-trimmed house uphill.",
           "windows": "Two projecting bays over a pair of windows and a high gate face Mason. A lower barred basement window appears at the downhill edge.",
@@ -405324,7 +405324,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "mason-shephard-gate",
-        "model": "85b670f5207623d3d7aeb84f4de880f2724f04e781f8b0505abc5c2bcdfbca60",
+        "model": "3b43ab18fc74160d3f12366bbffaf9f97ffdd8f98ab60799c780ccb0f804a30c",
         "note": "Rebuilt the raised cream box bays and paneled trim, then separated the arched gate from the garage and the glazed band above it. The crest is simplified.",
         "registration": {
           "source": "6663f2a3fff855ecce857b7162a0d4cb1eb86cc691f6032bfbabd33adfe599bc",
@@ -405336,7 +405336,7 @@
         },
         "verification": {
           "inspected": "2026-12-23",
-          "render": "85b670f5207623d3d7aeb84f4de880f2724f04e781f8b0505abc5c2bcdfbca60",
+          "render": "3b43ab18fc74160d3f12366bbffaf9f97ffdd8f98ab60799c780ccb0f804a30c",
           "use": "Residential DAGid_76965_20261208. Cream residence at the north lip of Shephard Place with the principal openings facing Mason.",
           "roof": "The 2023 USGS returns place the roof near 75.77 m above both box projections.",
           "windows": "Broad divided windows face Mason across two tiers of squared bays. A horizontal three-part light sits above the garage and secondary windows turn onto Shephard.",
@@ -409058,6 +409058,95 @@
           "access": "Climbed the red steps to the gate and reversed between the planters. Crossed the garage apron and passed the tree in both directions on the 23 m sidewalk section. Reached the arched gate at (-921.30, 5624.92) and the garage at (-922.11, 5621.54). Reversed at least 8.140 m from each stop."
         }
       }
+    },
+    {
+      "id": "0139052",
+      "segment": "13424000",
+      "baseline": "7442f6fbfd1f47ce107430505f3fcd977dddcfea",
+      "source": "f23a113a4b14e6a283989d2b942c6c8f91ab2552adccda46d1400dc97af0816c",
+      "date": "2025-08-21",
+      "photo": "0e9026cbc343f130ddb8627cccaf0aaf8638e90bb1759815988697787c17917b",
+      "model": "472f89c906d825cd3c1d74bb26f677dae4a37d8e05a70a2627c464619e517528",
+      "yaw": 1.072430898881362,
+      "note": "The game showed a flat gray wall and a small brown door on the downhill side. The pink house has a garage there and a separate recessed entrance uphill under the number 1151.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-1151-balcony",
+        "model": "59bd292fb5a92a1bba88c97d1573f674eaad5b72e06b9f7b81953a133b91a2f5",
+        "note": "Rebuilt the garage, gated entrance, pale pink facade, dark corner strips and shallow metal balcony. A second August 2025 view by marker_geo1 on Mapillary (3979644175621643) shows the grille and center plate clear of pedestrians. The 2022 views show the apron and roof. The model appears slightly smaller in the frame and the grille ornament is simplified.",
+        "registration": {
+          "source": "f23a113a4b14e6a283989d2b942c6c8f91ab2552adccda46d1400dc97af0816c",
+          "x": -231.66,
+          "z": -306.21,
+          "yaw": 1.072430898881362,
+          "recordedX": -231.66,
+          "recordedZ": -306.21
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "59bd292fb5a92a1bba88c97d1573f674eaad5b72e06b9f7b81953a133b91a2f5",
+          "use": "Residential DAGid_77015_20261208. Two residential levels above a private garage and a separate numbered entrance on Washington.",
+          "roof": "The uphill view shows a dark sloping front with a chimney at the left. The 2023 USGS medians are 79.95 m on the flat roof behind it (5,308 returns), 80.76 m at the ridge (160) and 81.82 m on the chimney (109). The model reaches 79.95, 80.79 and 81.94 m respectively.",
+          "doors": "The wide left garage has two dark lights and a recessed paneled door. The narrower entry at right has a light metal security door below 1151, with vertical bars, a central plate and diamonds at the foot. The public approach ends at this grille.",
+          "windows": "A broad central pane and two narrow sidelights sit below two pairs of glazed balcony doors. Dark banded corners frame the pink wall. The 2025 repaint and light grille are visible in both August views.",
+          "access": "Walked 17.3 m of Washington sidewalk and 13.4 m along the west wall in both directions. Entered each recess and stopped 0.332 m from the exterior gate at (−227.675, −293.60) and the garage at (−224.135, −293.63). Backed out over 7.48 m at each opening."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0139052",
+      "segment": "13424000",
+      "baseline": "7442f6fbfd1f47ce107430505f3fcd977dddcfea",
+      "source": "bb38580eb1e09cc10bc05c66488046574ab6f193e99f000488821a3772771749",
+      "date": "2022-06-09",
+      "photo": "618520679700626dd2dc6d9de44ba708ba717d05fd18ecfbdcad8af4cbd0cd91",
+      "model": "ab273f42d1018e42f1147a801dd0d2ec3c3b1751b14dab931066e249394ec4bf",
+      "yaw": 1.0472834280779684,
+      "note": "The game omitted the open garage apron and the upstairs balcony. A neighboring building filled the fenced yard beside the house.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-1151-apron",
+        "model": "ee7f2ab9e9de0824ef9c7dafcb3f152dcbdad85eaf8f0c62cfc4a691503e3a15",
+        "note": "The apron now follows the slope. The yard fence ends at the east garage jamb. The downhill view by GoProMAX3M on Mapillary (862349918525463) also shows the side windows. The newer paint replaces the gray finish in this view. The adjacent recreation building, play equipment and surfaces need their own review."
+      },
+      "view": "Street view from Washington Street west of the side lane"
+    },
+    {
+      "id": "0139052",
+      "segment": "13424000",
+      "baseline": "7442f6fbfd1f47ce107430505f3fcd977dddcfea",
+      "source": "af3870c593c59fcaf0fdf792d2d4cc95a872405dbc78b133616ec355656a9881",
+      "date": "2022-06-09",
+      "photo": "881a5a7d48f64dd3a9f45056a084a90221eaea89ad4f41280ac8af325a99d04f",
+      "model": "b79a7fb613e2e2ebdf0ed08d13722b4044221ce10723c973ff0d723884098800",
+      "yaw": 1.6154339304901162,
+      "note": "A square window occupied the uphill entrance. The two dark rectangular garage lights, deep dividing pier and house number were absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-1151-openings",
+        "model": "2d6bd26da309dcc77ded2ece65f56f756fc39a3b8563845eea3203e0b11f6824",
+        "note": "The garage and the inset gate now have separate openings and both can be reached from Washington. The broad middle window has narrow flanking lights. This older photo shows the gate in shade."
+      },
+      "view": "Street view from Washington Street opposite the garage"
+    },
+    {
+      "id": "0139052",
+      "segment": "13424000",
+      "baseline": "7442f6fbfd1f47ce107430505f3fcd977dddcfea",
+      "source": "cf62d7a65daa0ac3b2d763d3623fbcd6c2c4ff3d79cf0929ad870254f25f6788",
+      "date": "2022-06-09",
+      "photo": "956eecfc9f7dfd5ba6f3519abe727aaeeb6a716582c5cb78782d62b5f1e562cb",
+      "model": "40da0e77eeee0b61e0f12b7fe48df99165304a2c75efdcb7d23c1c004f4362e4",
+      "yaw": 0.8008374451478103,
+      "note": "The old model repeated full windows down the west wall and had a level roof edge. The photo shows horizontal seams, a pitched front and a chimney on the downhill end.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-1151-roof",
+        "model": "5d30092519c173b90ac35333a42a5a6339eb79f9708ee6e7673c47ef747b8438",
+        "note": "The game now shows the narrow pitched strip, capped chimney and scored west wall with pale patches. Walked along that wall and back. The pole beside the lane is missing and the car in the photo hides the near sidewalk."
+      },
+      "view": "Street view from Washington Street uphill looking along the west wall"
     }
   ]
 }

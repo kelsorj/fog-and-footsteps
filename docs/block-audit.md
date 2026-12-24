@@ -95,6 +95,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pratt Place and upper Stockton | 1,286 | 0 | Checked the blind end, Sacramento gate and two buildings above the tunnel. Reached all 50 walking targets within 0.04 m with steering. |
 | Bradford at the Mayflower stairs | 1,286 | 0 | Checked four street angles and walked a 38.5 m stair route and both Bradford sidewalks in both directions. |
 | East Bradford below Powhattan | 1,289 | 3 | Checked street photos and 2023 laser measurements for three houses. Walked 22.87 m or more each way with steering, approached all six doors and garages, and reversed at least 7.73 m from each. |
+| 1151 Washington and the recreation yard | 1,290 | 1 | Walked the sidewalk, west lane and 29 m fence line both ways. Reached the gate and garage and reversed over 7.5 m from both. All 22 probes passed. |
+
+## 1151 Washington and the recreation yard
+
+At [1151 Washington](http://127.0.0.1:5175/blocks.html#060750112001003), four comparisons show the current pink finish, garage, barred entry and short front ridge. The 2022 photographs show the older paint and the unobstructed driveway. The 2025 photographs show the new paint. The neighboring recreation building overlapped the garage by nearly a metre. Its footprint now stops at the surveyed wall, leaving the fenced yard clear. Only the house passed all five checks.
+
+1151 Washington ([before](../public/audit/changes/wash1151now-before.png), [after](../public/audit/changes/wash1151now-after.png)) · Washington roofline ([before](../public/audit/changes/wash1151roof-before.png), [after](../public/audit/changes/wash1151roof-after.png))
 
 ## East Bradford below Powhattan
 

@@ -179,5 +179,11 @@
     "checked": "Checked street photos and 2023 laser measurements for three houses. Walked 22.87 m or more each way with steering, approached all six doors and garages, and reversed at least 7.73 m from each.",
     "evidence": "https://www.mapillary.com/app/?pKey=3724080921153134",
     "open": "Review the remaining buildings and curbs. Setbacks, window block texture, ironwork and planting are approximate."
+  },
+  "060750112001003": {
+    "name": "1151 Washington and the recreation yard",
+    "checked": "Walked the sidewalk, west lane and 29 m fence line both ways. Reached the gate and garage and reversed over 7.5 m from both. All 22 probes passed.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1270735654502711",
+    "open": "Check the recreation building 0000837, court finish and equipment. Verify the utility pole, grille details and the remaining perimeter."
   }
 }
