@@ -169,6 +169,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Van Ness just south of Broadway | 1,516 | 1 | Removed two false obstructions below projecting bays and tested the recessed doors and east sidewalk. One of two fronts passed. |
 | Van Ness apartment below Broadway | 1,517 | 1 | Verified the apartment, both entrance approaches and the sidewalk below the upper bays. |
 | West Van Ness south of Vallejo | 1,517 | 0 | Checked both cabinet cases, two sidewalk lines in both directions and four approaches. This is a street furniture correction. |
+| West Nevada below Powhattan | 1,521 | 4 | Compared four west fronts. One passed. Tested the gate and garage recesses and the sidewalk in both directions. |
+
+## West Nevada below Powhattan
+
+On [west Nevada](http://127.0.0.1:5175/blocks.html#060750252003010) and [east Nevada](http://127.0.0.1:5175/blocks.html#060750252003011), rebuilt eight houses below Powhattan from October 2023 street views. Four passed all five checks. Reached and returned from 17 door and garage approaches. Walked both directions along 31.33 m of the west sidewalk and 38.57 m on the east.
+
+Nevada diamond grille ([before](../public/audit/changes/nevadadiamond-before.png), [after](../public/audit/changes/nevadadiamond-after.png)) · Nevada stair landing ([before](../public/audit/changes/nevadayellow-before.png), [after](../public/audit/changes/nevadayellow-after.png)) · Nevada mesh gate ([before](../public/audit/changes/nevadamesh-before.png), [after](../public/audit/changes/nevadamesh-after.png)) · Nevada tiled bays ([before](../public/audit/changes/nevadatile-before.png), [after](../public/audit/changes/nevadatile-after.png))
 
 ## West Van Ness south of Vallejo
 

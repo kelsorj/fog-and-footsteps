@@ -455,5 +455,17 @@
     "checked": "Checked both cabinet cases, two sidewalk lines in both directions and four approaches. This is a street furniture correction.",
     "evidence": "https://www.mapillary.com/app/?pKey=243488854720931",
     "open": "Confirm the post locations, pad boundaries, trees and curb ramps. Compare 0015065 and the neighboring corner separately. Keep the original 0175871 record in the denominator pending inventory reconciliation."
+  },
+  "060750252003010": {
+    "name": "West Nevada below Powhattan",
+    "checked": "Compared four west fronts. One passed. Tested the gate and garage recesses and the sidewalk in both directions.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1299532197595160",
+    "open": "Check the hidden upper door of 0148139, pediment tip at 0120573, shaded entry at 0148229 and remaining perimeter."
+  },
+  "060750252003011": {
+    "name": "East Nevada below Powhattan",
+    "checked": "Four east fronts compared. Three passed. Checked the stairs, garage approaches and sidewalk in both directions.",
+    "open": "Confirm the lower opening and upper windows behind the tree at 0106135 and check the remaining perimeter.",
+    "evidence": "https://www.mapillary.com/app/?pKey=349454784250743"
   }
 }

@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750252003010',
+    image: 'nevadadiamond',
+    title: 'Nevada diamond grille',
+    note: 'Three broad windows run above the green front and the recessed white garage.',
+    id: '0090794',
+    shot: '1299532197595160',
+  },
+  {
+    code: '060750252003011',
+    image: 'nevadayellow',
+    title: 'Nevada stair landing',
+    note: 'The stair rises sideways toward the turquoise door. The peak appears lower in the game view.',
+    id: '0051301',
+    shot: '349454784250743',
+  },
+  {
+    code: '060750252003011',
+    image: 'nevadamesh',
+    title: 'Nevada mesh gate',
+    note: 'A fine screen and garage open onto the sloping sidewalk below the projecting upper floor.',
+    id: '0129199',
+    shot: '975402293562526',
+  },
+  {
+    code: '060750252003011',
+    image: 'nevadatile',
+    title: 'Nevada tiled bays',
+    note: 'A tiled band, two angled bays and the iron gate frame the recessed garage.',
+    id: '0081289',
+    shot: '2347881388747247',
+  },
+  {
     code: '060750131013000',
     image: 'vannessutility',
     title: 'Vallejo utility cabinets',
