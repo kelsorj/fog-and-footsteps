@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750105003000',
+    image: 'davissafeway',
+    title: 'Grocery arcade on Jackson',
+    note: 'Open arches wrap around the shop below the raised homes. The upper window layout remains approximate.',
+    id: '0006559',
+    shot: '1170273687243073',
+  },
+  {
+    code: '060750105003000',
+    image: 'davisplaza',
+    title: 'Davis Court fountain',
+    note: 'A paved court and a fountain with a central opening replace the asphalt spur. A residential arcade faces the plaza.',
+    id: '0003630',
+    shot: '431664353297610',
+  },
+  {
+    code: '060750105002007',
+    image: 'daviscoffee',
+    title: 'Coffee shop at Davis',
+    note: 'The recessed cafe sits behind the planter and four arched openings. The entrance remains in shadow.',
+    id: '0147991',
+    shot: '540170765384130',
+  },
+  {
+    code: '060750105002007',
+    image: 'davisbridge',
+    title: 'Davis Court from Jackson',
+    note: 'Bollards mark the delivery lane between the two arcades. The pedestrian bridge joins the upper terraces.',
+    id: '0001105',
+    shot: '540170765384130',
+  },
+  {
     code: '060750132004004',
     image: 'pacificroundbay',
     title: 'Rounded bay on Pacific',

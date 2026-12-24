@@ -1,3 +1,4 @@
+import { courtTower, courtSkyline } from './davisArcade'
 import { isVistaNorth, vistaSkyline } from './vistaNorth'
 import { marketFront } from './marketBuildings'
 import * as T from 'three'
@@ -463,7 +464,9 @@ export class Skyline {
     ])
     for (const lot of this.lots.values()) {
       if (!lot.site) {
-        if (isVistaNorth(lot)) vistaSkyline(b)
+        const court = courtTower(lot)
+        if (court) courtSkyline(b, court)
+        else if (isVistaNorth(lot)) vistaSkyline(b)
         else highRise(b, lot)
         continue
       }

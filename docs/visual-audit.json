@@ -432808,6 +432808,240 @@
         "note": "The west wall follows the measured corner behind the sidewalk. The positions of individual trees in this side view remain unresolved. The walker now clears the corner in both directions at the same lateral position. Mapillary 809227673496096 by GoProMAX3M on 2022-06-08."
       },
       "view": "Street view from Pacific at Buchanan looking along Buchanan"
+    },
+    {
+      "id": "0006559",
+      "segment": "7360000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "547bd9b1792e244f24572bc2bc0a1cd5bbe80ba83798f35de196622ed83dcd7b",
+      "date": "2022-06-08",
+      "photo": "5cb196614a3f8399afd35dde97772b3c62a3e5091d0312c53e055c6f108d810c",
+      "model": "873fd46e6f7b3ab0fdec72f307b2c9d5eb475d8b8ffb28e3b0c966f66ae5c662",
+      "yaw": 2.5712938438844106,
+      "view": "Jackson at Davis Court toward the grocery (1030.39, -404.78 m)",
+      "note": "A solid generic wall replaces the grocery arcade and raised homes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d24a",
+        "model": "72c2e725f8b56fbe5d4fcad72dbc5a0476b05816c7009f43d4a8b766c1c3be7a",
+        "note": "Opened the corner and added the two-level housing above the grocery arcade. The fire box and upper side glazing differ."
+      }
+    },
+    {
+      "id": "0006559",
+      "segment": "7360000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "e13fe459ce5a0259ac9f4bb8652372f34e9d6ca3b46eb203a41c30456bfa6fd8",
+      "date": "2024-10-18",
+      "photo": "503ab380ae39de44e8056ff5ebd60d04b9c5cdc52e8c8cb57eb504fe5c44a9ee",
+      "model": "eef5c2791ecdd1ef6a8d7a87095faea3667853537535e6245392830864468258",
+      "yaw": 2.3538262293742336,
+      "view": "Jackson at Davis Court toward the grocery (1035.85, -402.93 m)",
+      "note": "A solid generic wall replaces the grocery arcade and raised homes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d28b",
+        "model": "b0aadac382edfd82fa309d0caa81522875d9abe7928c7f5ad560e68771246919",
+        "note": "The grocery sign and return arches now face the court. The canopy behind the shop and the upper terrace remain approximate."
+      }
+    },
+    {
+      "id": "0006559",
+      "segment": "7360000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "61df689ec8dc566aaeb72036b6c7356775b3c3f1fde44df344ffb5faa75f6057",
+      "date": "2024-10-18",
+      "photo": "cddd7c0a34ec5bdff103bc0aab2402b4af1564dbc2ff1e22a24203400577cd5e",
+      "model": "957362208482880800fa413663eaa430f310aa9254feb9d3c0ea034d1bbead1e",
+      "yaw": 2.65711472455277,
+      "view": "Jackson at Davis Court toward the grocery (1042.94, -398.6 m)",
+      "note": "A solid generic wall replaces the grocery arcade and raised homes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d37b",
+        "model": "c753ae9cd3196641c2cc200ac52e30c19716dec7b4aacbcd1b982384b00b5a4e",
+        "note": "Four side arches face the planted strip. The upper wall now has a narrow vertical recess. Verify foliage and the setback at the bridge."
+      }
+    },
+    {
+      "id": "0006559",
+      "segment": "7360000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "6857a03e9ae62297a83a9a264b7e2d516387681e269aafa02aa5659d62336992",
+      "date": "2022-06-13",
+      "photo": "29d89e273cc72b1c47c957a653e14f4f69d36050747150fcfd7ee16beba5453d",
+      "model": "a3a557930e993e82e5bb2de2b967af4782351cc320a3a0da1e1007140c8a065d",
+      "yaw": 2.496490265140301,
+      "view": "Jackson at Davis Court toward the grocery (1031.36, -407.62 m)",
+      "note": "A solid generic wall replaces the grocery arcade and raised homes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d25a",
+        "model": "11ee523aa2e2648cc8b453106c8ca659d7cf280abfa2bfdd443ddae82b126b23",
+        "note": "The repeated arches run along Jackson behind the street trees. Upper windows and the corner signpost still differ."
+      }
+    },
+    {
+      "id": "0006559",
+      "segment": "7360000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "f7a1f4688fe9c1b51e76118260514187ba4a88e46f392a67ecd4905c48e92d54",
+      "date": "2024-10-18",
+      "photo": "8b224614efdeeb09eaa999b03a186ae73c7e6c0ad4f6a66292b6aa6805a8197b",
+      "model": "80db969af58a2ebe9e026c9b995a5eb1c81ddfc72e94a9981696c8427591a865",
+      "yaw": 2.439279690254769,
+      "view": "Jackson at Davis Court toward the grocery (1019.4, -399.37 m)",
+      "note": "A solid generic wall replaces the grocery arcade and raised homes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d6a",
+        "model": "f1b5d37f79e85ed511db0ddde8b87e9f195d48b78f41518c2037849b038a5af6",
+        "note": "The glazing sits behind the piers at the grocery entrance. The notices and red box are missing and the shop door in shadow needs another photo."
+      }
+    },
+    {
+      "id": "0147991",
+      "segment": "7359000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "c062818feb282ef85c6acda127da93539250a0895237b36514f208e309f5ee4a",
+      "date": "2024-10-18",
+      "photo": "67b4ba3fe030f991b6077a43b8a7aa8c5376435bed7fd9829ef85ce59e789c80",
+      "model": "b9c529ff577e72f9917aaba1305c736557cd8b39972ffc666f6be8d44ece5e75",
+      "yaw": 0.7414216899183583,
+      "view": "Jackson at Davis Court toward the cafe (1028.57, -397.84 m)",
+      "note": "The cafe arcade is painted on a box with the wrong return.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d22c",
+        "model": "0b0df4553fd718eeb239aa09cbdb940a6546fe13cf7ff29d1189595d74176d53",
+        "note": "The four openings, rail and gold lettering now face the court. Confirm the door in shadow and planter depth."
+      }
+    },
+    {
+      "id": "0147991",
+      "segment": "7359000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "85a8b295b5108cd0fa07f347c2e56a6dc7cd66ca9ca9991c591612d9ec57df17",
+      "date": "2024-10-18",
+      "photo": "09ab5ebf3a05a31560e5a7ece5b3b0957019fc4308bca749b46aa8b1060ae511",
+      "model": "c2f062109ceefb81bed85b8e6787b90607a4d118095d3fb405b25a93f117c0eb",
+      "yaw": 0.6861118031118395,
+      "view": "Jackson at Davis Court toward the cafe (1027.26, -397.66 m)",
+      "note": "The cafe arcade is painted on a box with the wrong return.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d20c",
+        "model": "1c78b21860bc3fb4aa7892caf41a50dcf3d210a32414ce3f10497bbdad067983",
+        "note": "The cafe on the east side has a raised planter and inward shop line. The planting and side wall are approximate."
+      }
+    },
+    {
+      "id": "0147991",
+      "segment": "7359000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "547bd9b1792e244f24572bc2bc0a1cd5bbe80ba83798f35de196622ed83dcd7b",
+      "date": "2022-06-08",
+      "photo": "f6d6ddcb38f3da607ff82d221a09ab3124d6f447a83944127fc273a9e3ac8640",
+      "model": "441a328cbe5796b2bae94f4bc21c8097762f187e2ec5536a4345f9bbe60e03e3",
+      "yaw": 0.6192222927451312,
+      "view": "Jackson at Davis Court toward the cafe (1030.39, -404.78 m)",
+      "note": "The cafe arcade is painted on a box with the wrong return.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d24e",
+        "model": "1003eb9182e58a7c657274b9e838ae4ae153419e5e7ebd9ee01ba72cd33c4fb0",
+        "note": "Added a wraparound dark rail above the cafe. Check the adjoining facade, street trees and Jackson curb paint."
+      }
+    },
+    {
+      "id": "0147991",
+      "segment": "7359000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "e13fe459ce5a0259ac9f4bb8652372f34e9d6ca3b46eb203a41c30456bfa6fd8",
+      "date": "2024-10-18",
+      "photo": "9bc64ce6640422e7c218dff6d415eb740e8f3bdd3982098d1bbb541536c7375b",
+      "model": "6336fa0ad48246138c80188d7b451c4fb1266ad6deab462c18f353d0cb951157",
+      "yaw": 0.7228695537862232,
+      "view": "Jackson at Davis Court toward the cafe (1035.85, -402.93 m)",
+      "note": "The cafe arcade is painted on a box with the wrong return.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d28e",
+        "model": "bbc22dbd54e7a5001cfecdf7db5ecb5b55501f38d42a193269b8fed45469f076",
+        "note": "Both signs are above the corner arches. The door location and narrow service opening behind the arch remain unresolved."
+      }
+    },
+    {
+      "id": "0147991",
+      "segment": "7359000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "f7a1f4688fe9c1b51e76118260514187ba4a88e46f392a67ecd4905c48e92d54",
+      "date": "2024-10-18",
+      "photo": "5f10675991cf375bccedd4f52d5cef9ae9d5aec0dafc8a59b6b90b9879e3b00b",
+      "model": "19d79bafd04a6fd175b2ff4cf508c7b123f37ff2610fdfb3f0579a4c26b73bfa",
+      "yaw": 0.5440712999859433,
+      "view": "Jackson at Davis Court toward the cafe (1019.4, -399.37 m)",
+      "note": "The cafe arcade is painted on a box with the wrong return.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d6c",
+        "model": "396ac48bce67d15e81a9e854347ba2f629f0351ea75402eccbe7fd47fff1fe5d",
+        "note": "Views from across the apron show four openings toward the bridge. Refine planting, stucco tone and notices."
+      }
+    },
+    {
+      "id": "0003630",
+      "segment": "19959000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "f9a1ee0649a227debc3f9e8ec295f396084f292a904c7b55c83c9679692b774f",
+      "date": "2024-10-18",
+      "photo": "b8fed04e2b2cd8854215806d2f357308b28302300697571a38c343cd72c06c70",
+      "model": "1f84a4d6d6a28fe3e56486e588e93b0502610df7cb5123b2ceede174b7e01762",
+      "yaw": -2.275235927772636,
+      "view": "Washington at Davis Court toward the west tower (1039.44, -313.34 m)",
+      "note": "Blue curtain walls cover the arcade and the residential balconies are absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-w38",
+        "model": "69fb0dbe61a35c5a2f1d8747202dfc96c91e87fe20fd764350ee5e88e3e08451",
+        "note": "The pale residential slab has projecting balconies above an arcade that faces the fountain. Verify the ground-floor entrances, paving and corner posts."
+      }
+    },
+    {
+      "id": "0001105",
+      "segment": "19959000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "c062818feb282ef85c6acda127da93539250a0895237b36514f208e309f5ee4a",
+      "date": "2024-10-18",
+      "photo": "2396a836a727de097e31c80a8ce5ba6327a09c9cc1f8d491e763dd2ab2e384d8",
+      "model": "7a3fd7a5991d2ded752a41e333cb26b84b6b104b86ebcae671d064a013458598",
+      "yaw": 1.3414837516084563,
+      "view": "Jackson at Davis Court toward the east tower (1028.57, -397.84 m)",
+      "note": "Office glazing faces an asphalt street where balconies and a pedestrian court should be.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-d22",
+        "model": "6a094f0acf69b43b7688dc5abbd5076ef23934e68bb5c13f023d86cff61973d1",
+        "note": "The projecting east tower balconies rise above the bridge and pavers. The wall beneath and the bridge sign still need work."
+      }
+    },
+    {
+      "id": "0001105",
+      "segment": "19959000",
+      "baseline": "9569b05c79fce2c6548d8498a949c154a1d51fbf",
+      "source": "387ba67426e06980afeae95a3b1245fbd0be6428620c4acdc37718ad5bc12f75",
+      "date": "2022-06-09",
+      "photo": "ead0df189bbedc8327a8e2f8d9b67806ff13e7c4b4091417c61899848bc0717d",
+      "model": "3f34fe43fea301a7e736da2a8cba208d246da1aa51b7c70faddf3b23ae6abe27",
+      "yaw": -1.0462330712229535,
+      "view": "Washington at Davis Court toward the east tower (1021.55, -308.74 m)",
+      "note": "Office glazing faces an asphalt street where balconies and a pedestrian court should be.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-court-w16",
+        "model": "02d92cc08a2a43b82cb3644dc519990616c24a1c9112cd4c82f08c354c8531dc",
+        "note": "Replaced the eastern office grid with projecting balconies. The west edge of this view is obstructed by the arcade. Confirm the side stair and garden wall at Washington."
+      }
     }
   ]
 }

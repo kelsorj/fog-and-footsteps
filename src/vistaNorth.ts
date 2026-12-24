@@ -201,21 +201,26 @@ export function vistaSkyline(b: Batch) {
   const support = core()
   // The solid interior supports the tower even when the street tile is out of range.
   shell(b, [], support.p, support.base, base, bronze)
+  vistaFloors(b, { p, base, top }, cap, 23)
+}
+
+export function vistaFloors(b: Batch, { p, base, top }: Part, cap: Part, count: number) {
   shell(b, [], p, base, top, stone)
   shell(b, [], cap.p, cap.base, cap.top, 0xb4ac9f)
   // USGS returns repeat every 3.04 m. Keep railings as flat bands.
   for (let side = 0; side < 4; side++) {
     const w = new Wall(b, ...p[side], ...p[(side + 1) % 4])
-    for (let level = 0; level < 23; level++) {
-      const y = 9.96 + level * 3.04
-      for (let j = 0; j < 8; j++) {
-        const u = (j * w.len) / 8 + 0.28
+    for (let level = 0; level < count; level++) {
+      const y = base + level * Math.min(3.04, (top - base) / count)
+      const bays = Math.round(w.len / 3.2)
+      for (let j = 0; j < bays; j++) {
+        const u = (j * w.len) / bays + 0.28
         const glass = [0x60656c, 0x56595e, 0x65686f, 0x7b7c7b, 0x52585e][(level * level + 3 * j + side) % 5]
         w.face('flat', glass, u, y + 0.63, 2.64, 1.93, 0.022)
         w.face('flat', stone, u + 1.3, y + 0.63, 0.058, 1.93, 0.038)
         w.face('flat', stone, u, y + 2.08, 2.64, 0.048, 0.039)
       }
-      for (const u of [0.52, w.len - 6.52]) {
+      for (const u of w.len > 50 ? [0.52, 11, 21, w.len - 27, w.len - 17, w.len - 6.52] : [0.52, w.len - 6.52]) {
         w.ledge(0xaba396, u + 3, y, 6, 0.21, 2.13, 1.03)
         w.face('flat', 0x8d8981, u, y, 6, 1.12, 2.08)
         w.face('flat', 0x504e4e, u, y + 1.12, 6, 0.082, 2.08)
@@ -231,6 +236,6 @@ export function vistaSkyline(b: Batch) {
         }
       }
     }
-    w.ledge(0xb6ad9d, w.len / 2, 80.28, w.len + 0.21, 0.31, 0.24)
+    w.ledge(0xb6ad9d, w.len / 2, top - 0.12, w.len + 0.21, 0.31, 0.24)
   }
 }

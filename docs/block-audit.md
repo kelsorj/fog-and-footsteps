@@ -190,6 +190,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Upper Ellsworth gables and bays | 1,571 | 4 | Two more homes passed on the west side. Tested the timber deck and enclosed stairs. |
 | Battery north of Pacific | 1,575 | 4 | Seven of eight buildings now pass. Crossed the west Battery and Pacific frontages in both directions. |
 | Pacific between Buchanan and Laguna | 1,581 | 6 | Six passed. All 340 travel targets cleared within 52 mm and 24 approaches stopped at solid walls. |
+| Davis Court from Jackson to Washington | 1,581 | 0 | Checked the grocery arcade, west tower, fountain, crossings and both sides of the court. The Jackson curb passes the geometry test. |
+
+## Davis Court from Jackson to Washington
+
+At [west Davis Court](http://127.0.0.1:5175/blocks.html#060750105003000) and [the east arcade](http://127.0.0.1:5175/blocks.html#060750105002007), 13 street comparisons cover two shops and two towers. The 2023 laser survey puts the main roofs at 80.43 and 70.33 m. Replaced the asphalt spur with a delivery apron, pavers and the fountain, and added the elevated bridge. All 36 walk targets cleared within 3 cm. The citywide curb rescore moved Jackson and Davis from 92.2% and 75.3% to 100% in both directions. Washington improved from 55.1% to 68.2% on the game side and the plaza end from 41.3% to 81.9%. Both remain below tolerance. No new five-check passes.
+
+Grocery arcade on Jackson ([before](../public/audit/changes/davissafeway-before.png), [after](../public/audit/changes/davissafeway-after.png)) · Davis Court fountain ([before](../public/audit/changes/davisplaza-before.png), [after](../public/audit/changes/davisplaza-after.png)) · Coffee shop at Davis ([before](../public/audit/changes/daviscoffee-before.png), [after](../public/audit/changes/daviscoffee-after.png)) · Davis Court from Jackson ([before](../public/audit/changes/davisbridge-before.png), [after](../public/audit/changes/davisbridge-after.png))
 
 ## Pacific between Buchanan and Laguna
 

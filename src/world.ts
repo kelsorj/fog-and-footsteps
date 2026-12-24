@@ -419,6 +419,8 @@ import { pacificNext, pacificNextSite } from './pacificNext'
 import { jonesCorner } from './jonesCorner'
 import { pacificNext2, pacificNext2Site } from './pacificNext2'
 import { pacificTrees, pacificCanopies } from './pacificTrees'
+import { davisArcade } from './davisArcade'
+import { courtPaving, davisCourt } from './davisCourt'
 import { vistaNorth } from './vistaNorth'
 import { vanNessGables } from './vanNessGables'
 import { vanNessMid } from './vanNessMid'
@@ -738,6 +740,7 @@ function groundTexture(
   paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
   if (x === -1250 && (z === -750 || z === -1000)) vanNessPaint(g)
+  if (x === 1000 && z === -500) courtPaving(g, near)
   if (x === 750 && z === -500) customHouseGround(g)
   if (x === 500 && z === -500) hotalingPaving(g)
   if (x === -3250 && z === -1000) paintLower(g)
@@ -1038,6 +1041,7 @@ function architecture(
         pacificNext(batch, item, near, near && pacificNextSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         jonesCorner(batch, item, near) ??
         pacificNext2(batch, item, near, near && pacificNext2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        davisArcade(batch, item, near, entry.owned) ??
         vistaNorth(batch, item, near, entry.owned) ??
         vanNessGables(batch, item, near) ??
         vanNessMid(batch, item, near, near && id === '0007417' ? { walker: world, colliders: entry.colliders } : undefined) ??
@@ -2483,6 +2487,7 @@ export class CityWorld {
           cut([-5771, 4853], [-5770, 4846], 3.25)
           cut([-5749, 4839], [-5756, 4835], 3.25)
         }
+        if (x === 1000 && z === -500) cut([1025.55, -396.91], [1035.18, -396.91], 1.8)
         // 46th Avenue entrance between the two motel wings.
         if (x === -9250 && z === 4750) cut([-9235.15, 4757.6], [-9235.84, 4764.45], 1.08)
         // Ocean Avenue, across both tiles at the apparatus driveway.
@@ -2629,6 +2634,10 @@ export class CityWorld {
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
     if (key === '-5_-3' || key === '-5_-4') block.colliders.push(...vanNessStops(b, z, near, near ? this.player : undefined))
+    if (key === '4_-2') {
+      for (const part of davisCourt(b, near))
+        if (near) block.colliders.push(this.player.wall(part.p, part.base, part.top))
+    }
     if (key === '3_-2') block.colliders.push(...customHouseGate(b, near ? this.player : undefined))
     if (key === '-9_13') block.colliders.push(...doloresBridge(b, near ? this.player : undefined, block.owned))
     if (key === '-19_6') block.colliders.push(...goldmanCourts(b, near, this.player))

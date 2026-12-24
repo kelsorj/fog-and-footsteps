@@ -482,9 +482,9 @@
   },
   "060750105003000": {
     "name": "Southwest arcade at Jackson and Front",
-    "checked": "Two of four records passed. Matched 13 arches, the recessed entrances at 205 and 209 and the upper terrace. Tested the public walk and drive edge. Compared the residential tower and booth. The 2023 survey places the booth roof at 6.31 m. Rechecked both drive paths and both arcade walks.",
+    "checked": "Two of four records passed. Matched 13 arches, the recessed entrances at 205 and 209 and the upper terrace. Tested the public walk and drive edge. Compared the residential tower and booth. The 2023 survey places the booth roof at 6.31 m. Rechecked both drive paths and both arcade walks. Checked the grocery arcade, west tower, fountain, crossings and both sides of the court. The Jackson curb passes the geometry test.",
     "evidence": "https://www.mapillary.com/app/?pKey=1948720615603357",
-    "open": "Check the shaded theater display and door, separate access for 0148465 and the roof-only view at 0148863. Review the rest of the block. Confirm entrances at Vista North, the roof frame, booth use and controls, island paving and the park arch north of Jackson."
+    "open": "Check the shaded theater display and door, separate access for 0148465 and the roof-only view at 0148863. Review the rest of the block. Confirm entrances at Vista North, the roof frame, booth use and controls, island paving and the park arch north of Jackson. Verify grocery doors, residential openings, planting, fire box, west arcade extent and the Washington curb. Confirm paint and signs independently."
   },
   "060750131014002": {
     "name": "Pacific Avenue from Gough to Franklin",
@@ -539,5 +539,11 @@
     "checked": "Six passed. All 340 travel targets cleared within 52 mm and 24 approaches stopped at solid walls.",
     "evidence": "https://www.mapillary.com/app/?pKey=675693323911145",
     "open": "Check the stair door at 0016797, shaded recess at 0051660, lower Laguna drive, tree positions on Buchanan, corners and remaining perimeter."
+  },
+  "060750105002007": {
+    "name": "Davis Court east arcade",
+    "checked": "Compared the cafe and east apartment tower. Tested both directions through the arcade, apron and court.",
+    "open": "Confirm the door within the cafe, planter, stair, wall beside the east tower, signage at the bridge, Washington side, other perimeter and junctions.",
+    "evidence": "https://www.mapillary.com/app/?pKey=540170765384130"
   }
 }

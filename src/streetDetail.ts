@@ -491,6 +491,13 @@ export class StreetDetail {
   }
   tile(key: string, original: Street[]) {
     const roads = this.routes(key, original).flatMap((r) => dividedPavement(r) ?? [r])
+    // The Gateway court has a flush, bollard-lined delivery entrance on
+    // Jackson and a pedestrian plaza on Washington. Neither has curb returns.
+    if (key === '4_-2') {
+      const court = roads.findIndex(([name, width, p]) =>
+        name === 'Davis' && width === 6 && p.length === 2 && p.join() === '1030.38,-315.03,1030.41,-403.4')
+      if (court >= 0) roads.splice(court, 1)
+    }
     // Front ends at Jackson. End the wide stroke inside the junction
     // so its round cap cannot create a bulge through the opposite curb.
     // The surveyed north edge steps 3.4 m between the west and east arms.
