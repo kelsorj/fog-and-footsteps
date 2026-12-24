@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750611012010',
+    image: 'washington550',
+    title: '550 Washington',
+    note: 'Red doors, arched displays and dark window trim replace three generic floors.',
+    id: '0002950',
+    shot: '3248323551985961',
+  },
+  {
+    code: '060750611012010',
+    image: 'washingtonarcade',
+    title: '500 Washington',
+    note: 'The red wings now frame a passage through to Washington beside the loading door.',
+    id: '0001613',
+    shot: '156303483784810',
+  },
+  {
+    code: '060750611012010',
+    image: 'sansomeblue',
+    title: 'Sansome blue storefront',
+    note: 'Five upper windows face Sansome. A folding grille and separate narrow blue door sit below.',
+    id: '0117767',
+    shot: '1388252415983824',
+  },
+  {
+    code: '060750611012010',
+    image: 'sansome619',
+    title: '619 Sansome',
+    note: 'Seven upper openings sit above pale double doors, a dark central entrance and the service bay.',
+    id: '0015801',
+    shot: '789512780236858',
+  },
+  {
     code: '060750110021001',
     image: 'reliableautobody',
     title: 'Reliable Auto Body',

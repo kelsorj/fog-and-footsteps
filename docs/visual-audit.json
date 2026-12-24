@@ -424574,6 +424574,220 @@
         "note": "Two projecting pairs now flank a vertical light above a recessed entrance. There is a separate low garage at the downhill end, partly hidden by cars in this view."
       },
       "view": "Street view from Pacific at Larkin across from the side door"
+    },
+    {
+      "id": "0117767",
+      "segment": "11551000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "22f5ddfc54105ee310cf779cfffa9f5dc05279bad07bcc84524506d6f06e37d2",
+      "date": "2025-08-23",
+      "photo": "97db69e7abd7df1d1a3dbe18a9f734acd331c521bdb3f6cdb5996443cc63c919",
+      "model": "f453ca2157fea1be893014769644e757c99bec647659985b953ea38b1bdb7f19",
+      "yaw": -3.080109,
+      "note": "A generic three-window grid and single left door replaced a narrow blue storefront with two rows of five windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-blue-grille",
+        "model": "30d9a3c29dbd6ea057aad9b310bcdbb8eb77985c6a5627bed5a1869511f76bb6",
+        "note": "Set the wall to the measured seam, restored the blue and cream upper front, grille and paired openings toward the right.",
+        "registration": {
+          "source": "22f5ddfc54105ee310cf779cfffa9f5dc05279bad07bcc84524506d6f06e37d2",
+          "x": 715.56,
+          "z": -355.82,
+          "yaw": -3.080109,
+          "recordedX": 715.04,
+          "recordedZ": -350.66
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "30d9a3c29dbd6ea057aad9b310bcdbb8eb77985c6a5627bed5a1869511f76bb6",
+          "use": "Mixed use in the city land use record DAGid_165375_20261208. The legal office and bail bond signage appear on the blue commercial frontage. Camera adjusted 0.52 m east and 5.16 m north. The third control on a neighboring building is within 0.16 m.",
+          "roof": "The 2023 USGS returns put the deck near 14.35 m behind a narrow parapet at 15.4 m.",
+          "windows": "Five tan sashes above five pale frames span the blue lower wall. A folding security grille runs across the display.",
+          "doors": "A dark inset approach is immediately beside the gridded display, followed by a narrow blue door. An oblique view from the north clears the truck in the primary image.",
+          "access": "Reached both entrances and the grille, then reversed. Walked the 88.19 m block both ways on two Sansome lines."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0015801",
+      "segment": "11551000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "fed01e9549439d2bb6a72489836dd4175a83dcaa2c6b5c671a18d81af393fcb6",
+      "date": "2025-08-23",
+      "photo": "4b993b72f1c28c475b7ab7ec0015f8ba4809df412424ee43ded9da4c1e520faf",
+      "model": "35c4bd689210143d3d8ac720459c0fbaef6f2115c16d75729e079a21e27213ad",
+      "yaw": -2.859013,
+      "note": "The office had three equal rows of square windows and a lone door instead of a dark two-story shopfront.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-619",
+        "model": "01d7f85dff20a46fa7ee3ce7905ba129bd618a7eb5028e165527c0c8fd414fa3",
+        "note": "Rebuilt the seven bays and pale trim, with a louver, arched heads, a projecting cornice and separate pale and dark doors.",
+        "registration": {
+          "source": "fed01e9549439d2bb6a72489836dd4175a83dcaa2c6b5c671a18d81af393fcb6",
+          "x": 715.99,
+          "z": -363.98,
+          "yaw": -2.859013,
+          "recordedX": 715.07,
+          "recordedZ": -358.52
+        },
+        "verification": {
+          "inspected": "2026-12-23",
+          "render": "01d7f85dff20a46fa7ee3ce7905ba129bd618a7eb5028e165527c0c8fd414fa3",
+          "use": "Office in the city land use record DAGid_76830_20261208. The dated storefront carries Schott lettering and a 619 entry under the upstairs office windows. Camera adjusted 0.92 m east and 5.46 m north. The third control on a neighboring building is within 0.15 m.",
+          "roof": "The 2023 USGS returns show a 14.13 m roof behind the parapet near 15.21 m.",
+          "windows": "Seven tall openings have contrasting pale trim on the nearly black upper wall. The south opening has a grille and the others have horizontal divisions.",
+          "doors": "The dark central entrance sits between raised displays. Pale glazed pairs flank the shop near the south service opening and at the north end by the parking lot.",
+          "access": "Approached the four separate openings and two displays and returned. Cleared 88.19 m of Sansome both ways along two lines."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0015801",
+      "segment": "11551000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "4e66673280f01dae0e268dd6cf4648d195816acd250e539958559351248b2915",
+      "date": "2025-08-23",
+      "photo": "2826b95e8ca2f15db3226a6686536c2b1b27a8675af10b2abe15793c3b4e9ae9",
+      "model": "1903eee8bea771e954b63259faa64e89fa8a64bc7c3df92d53e3bac4f08c1140",
+      "yaw": 3.038639,
+      "note": "The office had three equal rows of square windows and a lone door instead of a dark two-story shopfront.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "sansome-619-lot",
+        "model": "f561403824eef434b756ec288716393349a4ea9a30484e53ae43f6c3f8e4c32e",
+        "note": "The other end of the storefront now has the pale recessed pair, with the dark side wall ending the row at the lot. Car parking and the side mural remain outside this check."
+      },
+      "view": "Street view from Sansome at the parking lot"
+    },
+    {
+      "id": "0002950",
+      "segment": "7025000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "2fc02da90fc6c0111687e3090d817bc30d4b38f8b65c4b07c712141feb7374cd",
+      "date": "2025-08-23",
+      "photo": "ab5696cc0090b21709705463a6714bfd07d89acd3cf0b54a068f8f70b8a10d02",
+      "model": "ff564829ba41a5405c4bd55f4a892e4bf0dc115c726d2146348617ad700065a7",
+      "yaw": -0.783198,
+      "note": "The original wall stood too far from the curb. Three stories of square windows concealed the arches and red corner door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-550-red",
+        "model": "4777eb2dcfcb5d37a4d18085de28b0c4cf97cacf0ba0870db0a7328f09043caa",
+        "note": "Replaced the tiled facade with a cream two-story wall and a red door on the chamfer. Reached the corner entrance and cleared 88.19 m both ways along three Hotaling lines. Foliage hides several alley openings. Keep open."
+      },
+      "view": "Street view from the west side of Hotaling"
+    },
+    {
+      "id": "0002950",
+      "segment": "7025000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "db9b23c049e34ba69bb8ff235a6e6ceefa87011d038bcb615aa160e1a2433c44",
+      "date": "2025-08-23",
+      "photo": "4b772a6859ae5184f869904b0ed4d40432ebae73dd96a982dd195f2e8816ff1d",
+      "model": "b4e5f7b0b5a1147446e9398478ab523912238d40033e58eeb2f6bb9a6bd6b6d9",
+      "yaw": -1.113965,
+      "note": "The original wall stood too far from the curb. Three stories of square windows concealed the arches and red corner door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-550-arch",
+        "model": "220b236143fbb15091998b57a4fcc230bb3eaa0b22a2e143fe9091b2d57182c4",
+        "note": "The 13.39 m west roof, narrow sashes and dark arches now follow the survey and photograph. Both inset Washington entries and a display were reachable."
+      },
+      "view": "Street view from Washington opposite the red door"
+    },
+    {
+      "id": "0002950",
+      "segment": "7025000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "9e63438348b594e3b5c662bad3e331b8008e0f7eb00706e994dc3094b10e463d",
+      "date": "2025-08-23",
+      "photo": "cb02fe54ab04901d76df0dc35dbf993bd1fb35139ce645f700ef35df6b58dbcf",
+      "model": "7d575b58f290a45807be2008a07ed3c76794319f2f227e0fe997a43f3222e347",
+      "yaw": -2.349701,
+      "note": "The original wall stood too far from the curb. Three stories of square windows concealed the arches and red corner door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-550-east",
+        "model": "63a59abf533a1c1056c734e4fa7dedc6cb592371523204f048d92f0fd7ca4d44",
+        "note": "Rebuilt the lower eastern roof near 12.86 m, short glazed canopy, rectangular displays and distinct side door. Checked two doors and the display, with 85.32 m each way on Washington. Some thresholds remain obscured."
+      },
+      "view": "Street view from Washington toward the Branch storefront"
+    },
+    {
+      "id": "0001613",
+      "segment": "11551000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "f3cfe422e8b731faceaf317f53f9945bfd14009183f6fbf40910467e2610f9e5",
+      "date": "2022-06-13",
+      "photo": "bd06cd19efb7a5f72640283a9a17c3cc5b18aeca47ba77aae8b82faa8c3db8c7",
+      "model": "aa057fd7b17057b9dfc66e4014c960eaf9cbaf20d548e7ec9d3cd81658d5b130",
+      "yaw": 2.90664,
+      "note": "A uniform blue glass tower enclosed the visible shortcut and continued over both low brick wings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-500-garage",
+        "model": "4f96ffe913ac2e0fdfbbed79a76ff1ae9009da7ca6d0bb4d2b7a7bc0dc28e86b",
+        "note": "Rebuilt a low red wing with a broad inset shutter, four upper lights and a setback to a roof near 25.85 m. The shutter and adjoining wall were reachable."
+      },
+      "view": "Street view from Sansome at the loading door"
+    },
+    {
+      "id": "0001613",
+      "segment": "11551000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "145dae67a7588ae616ea0de5a3444af85c8e7a5fbb3c86b5bdfcbc0f2a2a784f",
+      "date": "2025-08-23",
+      "photo": "14eafd27677fbd83031e9150cc511b3af552e49f79edd06751cbde177578037a",
+      "model": "0d43842bb9583e91f32bd18230cdd30533ed96a537972d03be2a24e4f9b9fb8c",
+      "yaw": 3.032807,
+      "note": "A uniform blue glass tower enclosed the visible shortcut and continued over both low brick wings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-500-cut",
+        "model": "c829ae1ee6356df440aa403085102050ebf1d68d9df3836d2a0394c2ea87c69f",
+        "note": "The angled opening now continues under the office to Washington. Cleared the 39.65 m diagonal both ways. Interior doors and exact passage width remain uncertain. Keep open."
+      },
+      "view": "Street view from Sansome toward the covered passage"
+    },
+    {
+      "id": "0001613",
+      "segment": "11551000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "331fcaeb8f9cec62c70ea318305bbd3b40dadc3359802b6fbb2fc3a3dd58b27f",
+      "date": "2025-08-23",
+      "photo": "5f739af034a7e8c443092154e186faffdedd33c3794fdf59571c7448cdd9ce3a",
+      "model": "93a47dde4c09783d947926c4cbe692cd80daaa6a2e717d7896d30099d92c9260",
+      "yaw": 2.793216,
+      "note": "A uniform blue glass tower enclosed the visible shortcut and continued over both low brick wings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-500-south",
+        "model": "786e99cceb65c265df96fe11f4b35cccfa70c49384122d3b98542a653a67ea70",
+        "note": "Replaced continuous blue glass with four framed bays on each side below the 36.56 m office roof and 41.17 m raised core. Checked two bays and both Sansome walking lines."
+      },
+      "view": "Street view from Sansome at Washington"
+    },
+    {
+      "id": "0001613",
+      "segment": "11551000",
+      "baseline": "7adee538131b32a1acc13b749d89e5f1be39b6e4",
+      "source": "72a329701bc2a9c43e42076bbc1541c75c17b5c961460e3366816fbb963a4919",
+      "date": "2025-08-23",
+      "photo": "7dbeb952f3c0f45fbbbb2b4472b23d2aa8e193e7c71cce84ce54acb304a6ecc9",
+      "model": "108b9f8689e02f1d8d561f2826cea26d826f412acdb7ecc1145cd5d3dbd05634",
+      "yaw": -1.351167,
+      "note": "A uniform blue glass tower enclosed the visible shortcut and continued over both low brick wings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "washington-500-court",
+        "model": "2ce074fb3f0b812e3ece479ff57123497089efe62ba3b81d6a52bb0715c5ba54",
+        "note": "Restored four bays on the low wing and a view through to Sansome. Reached four positions on Washington and cleared 85.32 m both ways. Trees mask the passage in this frame."
+      },
+      "view": "Street view from Washington toward the west wing"
     }
   ]
 }

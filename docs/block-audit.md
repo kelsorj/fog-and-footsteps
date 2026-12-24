@@ -155,6 +155,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Bradford at Powhattan | 1,493 | 0 | Five more fronts compared. Tested ten approaches and the uphill and downhill sidewalk. No additional passes. |
 | Morrell Place | 1,493 | 0 | Rechecked both side walls and the restaurant at Pacific. |
 | North Pacific from Polk to Larkin | 1,497 | 4 | Compared eight Pacific fronts east of 1580. Four passed. Walked the raised landing, garage approaches and diagonal entrance. |
+| Washington at Sansome | 1,499 | 2 | Two of four more fronts passed. Checked the covered passage, approaches and both ends of Hotaling. |
+
+## Washington at Sansome
+
+At [Washington and Sansome](http://127.0.0.1:5175/blocks.html#060750611012010), compared four more sites in ten views. Two Sansome fronts passed all five checks. Walked 39.65 m through the arcade in both directions and checked Washington, Hotaling and Sansome. All 24 approaches and 14 route checks passed. The arcade width and inner doors remain estimates. The game route implies no right of access.
+
+550 Washington ([before](../public/audit/changes/washington550-before.png), [after](../public/audit/changes/washington550-after.png)) · 500 Washington ([before](../public/audit/changes/washingtonarcade-before.png), [after](../public/audit/changes/washingtonarcade-after.png)) · Sansome blue storefront ([before](../public/audit/changes/sansomeblue-before.png), [after](../public/audit/changes/sansomeblue-after.png)) · 619 Sansome ([before](../public/audit/changes/sansome619-before.png), [after](../public/audit/changes/sansome619-after.png))
 
 ## North Pacific from Polk to Larkin
 
