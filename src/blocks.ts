@@ -18,6 +18,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750108003000',
+    image: 'pacificblue',
+    title: 'Auburn corner shop',
+    note: 'A dark blue awning projects over the corner entrance. The lettering is unclear.',
+    id: '0155722',
+    shot: '629458381352846',
+  },
+  {
+    code: '060750108003000',
+    image: 'pacificred',
+    title: 'Red garage',
+    note: 'The red garage with inset panels moves back from the curb to make space for the sidewalk.',
+    id: '0080117',
+    shot: '2471136673073320',
+  },
+  {
+    code: '060750108003000',
+    image: 'pacificcream',
+    title: 'Cream bays',
+    note: 'The divided windows project over the recessed garage. The entrance sits to its left.',
+    id: '0074128',
+    shot: '457114779694706',
+  },
+  {
+    code: '060750108003000',
+    image: 'pacificshop',
+    title: 'Two bays over the shop',
+    note: 'Dark bands of windows rise above a light sign and a centered doorway.',
+    id: '0083824',
+    shot: '130903829788270',
+  },
+  {
+    code: '060750108003000',
+    image: 'pacificmasonarch',
+    title: 'Mason arch',
+    note: 'Steps lead up to the tall arch on the right. A separate entrance faces the lower sidewalk.',
+    id: '0068847',
+    shot: '1332531994896554',
+  },
+  {
     code: '060750113001003',
     image: 'masonochre',
     title: 'Mason corner',

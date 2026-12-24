@@ -119,6 +119,13 @@ For each linked node, record the result of the visual corner and crossing review
 | West Peralta | 1,348 | 5 | Compared twelve Peralta fronts, checked 24 stops and walked the sidewalk in both directions. Five passed. |
 | Narrow lanes across the city | 1,348 | 0 | Corrected 91 lane widths. Another 125 intersection and street-end locations passed the two-way curb check. |
 | Jackson east of Mason | 1,363 | 15 | Checked the 15 Jackson fronts and both corners against 21 angles. Tested 46 approaches and eight sidewalk walks. |
+| Pacific from Auburn to Mason | 1,369 | 6 | Checked seven more street fronts including the Mason turn. The full Pacific approach now passes both ways. Six buildings passed. |
+
+## Pacific from Auburn to Mason
+
+On [Pacific from Auburn to Mason](http://127.0.0.1:5175/blocks.html#060750108003000), seven buildings were rebuilt across 16 comparisons. Six passed. Two wall setbacks increased the usable sidewalk from 0.72 and 0.29 m to 2.30 and 2.33 m. The city curb outline implies about 2.08 m at both. All 205 new movement checks passed along with 222 earlier ones. They cover the full 59.36 m approach, both ways at a walk and a run, 15 entrances and three stair landings.
+
+Auburn corner shop ([before](../public/audit/changes/pacificblue-before.png), [after](../public/audit/changes/pacificblue-after.png)) · Red garage ([before](../public/audit/changes/pacificred-before.png), [after](../public/audit/changes/pacificred-after.png)) · Cream bays ([before](../public/audit/changes/pacificcream-before.png), [after](../public/audit/changes/pacificcream-after.png)) · Two bays over the shop ([before](../public/audit/changes/pacificshop-before.png), [after](../public/audit/changes/pacificshop-after.png)) · Mason arch ([before](../public/audit/changes/pacificmasonarch-before.png), [after](../public/audit/changes/pacificmasonarch-after.png))
 
 ## Jackson east of Mason
 
