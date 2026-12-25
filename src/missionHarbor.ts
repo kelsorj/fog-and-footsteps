@@ -1,3 +1,4 @@
+import type { HarborTide } from './harborTide'
 import * as T from 'three'
 import { Batch, Wall, type Building, type Point, type Elevation } from './geometry'
 import type { Walker } from './physics'
@@ -19,22 +20,25 @@ const ramps = [
 ] as const
 const point = (u: number, v: number): Point => [800 + dx * u - dz * v, 2379 + dz * u + dx * v]
 
-export function harborDeck(x: number, z: number, ground: Pick<Elevation, 'at'>) {
+export function harborDeck(x: number, z: number, ground: Pick<Elevation, 'at'>, level = 0) {
+  const surface = deck + level
   if (x < 660 || x > 960 || z < 2260 || z > 2490) return
   const u = (x - 800) * dx + (z - 2379) * dz,
     v = (z - 2379) * dx - (x - 800) * dz
-  if (v >= 0 && v <= 2.4 && u >= startU && u <= endU) return deck
+  if (v >= 0 && v <= 2.4 && u >= startU && u <= endU) return surface
   for (const [at, end] of ramps) {
     if (Math.abs(u - at) <= 1 && v > 2.4 && v <= end)
-      return deck + ((ground.at(...point(at, end)) - deck) * (v - 2.4)) / (end - 2.4)
+      return surface + ((ground.at(...point(at, end)) - surface) * (v - 2.4)) / (end - 2.4)
   }
 }
 
-export function harborPier(b: Batch, walker: Walker) {
+export function harborPier(b: Batch, walker: Walker, tide: HarborTide, scene: T.Scene) {
   const w = new Wall(b, 800, 2379, 800 + dx, 2379 + dz)
   const centerU = (startU + endU) / 2
   w.ledge(timber, centerU, deck - 0.12, endU - startU, 0.24, 2.4, 1.2)
-  walker.box(...w.pt(centerU, deck - 0.12, 1.2), endU - startU, 0.24, 2.4, w.yaw)
+  const platform = walker.box(...w.pt(centerU, deck - 0.12, 1.2), endU - startU, 0.24, 2.4, w.yaw)
+  const center = platform.translation()
+  tide.follow((level) => platform.setTranslation({ ...center, y: deck - 0.12 + level }))
   for (let u = -160; u < endU; u += 5) {
     w.ledge(0x554d44, u, 0.35, 4.76, 1.02, 2, 1.2)
     w.ledge(0x72533b, u, deck + 0.005, 0.035, 0.015, 2.4, 1.2)
@@ -47,7 +51,8 @@ export function harborPier(b: Batch, walker: Walker) {
   for (const [u, end] of ramps) {
     const start = point(u, 2.4),
       finish = point(u, end)
-    const gangway = new Wall(b, ...start, ...finish)
+    const ramp = new Batch(b.terrain, b.materials)
+    const gangway = new Wall(ramp, ...start, ...finish)
     const rise = b.at(...finish) - deck,
       pitch = Math.atan2(rise, gangway.len)
     const q = new T.Quaternion()
@@ -55,8 +60,16 @@ export function harborPier(b: Batch, walker: Walker) {
       .multiply(new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 0, 1), pitch))
     const center = gangway.pt(gangway.len / 2, deck + rise / 2 - 0.1 / Math.cos(pitch))
     const length = Math.hypot(gangway.len, rise) + 0.13
-    b.solid('box', 0x91968e, ...center, length, 0.2, 2, 0, 'matte', q)
-    walker.box(...center, length, 0.2, 2, q)
+    ramp.solid('box', 0x91968e, ...center, length, 0.2, 2, 0, 'matte', q)
+    const floor = walker.box(...center, length, 0.2, 2, q)
+    const yaw = new T.Quaternion().setFromAxisAngle(new T.Vector3(0, 1, 0), gangway.yaw)
+    const axis = new T.Vector3(0, 0, 1)
+    tide.follow((level) => {
+      const angle = Math.atan2(rise - level, gangway.len)
+      floor.setTranslation({ x: center[0], y: deck + (level + rise) / 2 - 0.1 / Math.cos(angle), z: center[2] })
+      floor.setRotation(q.setFromAxisAngle(axis, angle).premultiply(yaw))
+      floor.setHalfExtents({ x: (Math.hypot(gangway.len, rise - level) + 0.13) / 2, y: 0.1, z: 1 })
+    })
     for (const side of [-0.96, 0.96]) {
       const n = Math.ceil(gangway.len / 2.1)
       for (let j = 0; j <= n; j++) {
@@ -64,8 +77,9 @@ export function harborPier(b: Batch, walker: Walker) {
         gangway.ledge(steel, t * gangway.len, deck + rise * t + 0.49, 0.075, 1.05, 0.075, side)
       }
       for (const h of [0.52, 1.02])
-        b.rod(steel, gangway.pt(0, deck + h, side), gangway.pt(gangway.len, deck + rise + h, side), 0.075)
+        ramp.rod(steel, gangway.pt(0, deck + h, side), gangway.pt(gangway.len, deck + rise + h, side), 0.075)
     }
+    tide.gangway(scene, ramp, finish, start)
   }
 }
 
@@ -132,6 +146,11 @@ function rail(w: Wall, y: number, length: number, v: number, gap: boolean) {
     for (let i = 0; i <= n; i++)
       w.ledge(steel, s * (from + ((to - from) * i) / n), y + 0.47, 0.048, 0.94, 0.048, v)
   }
+}
+
+export function isFloatingHome(lot: Building) {
+  const spec = homes[lot.id]
+  return !!spec && spec[0] === lot.p[0]?.[0] && spec[1] === lot.p.length
 }
 
 export function floatingHome(b: Batch, lot: Building, near: boolean) {

@@ -1,3 +1,4 @@
+import type { HarborTide } from './harborTide'
 import { griffith } from './griffith'
 import { workingDecks, pierFittings } from './workingPiers'
 import { pierGate, wharfDeck, locustPassage, fishingHarbor, pierSheds } from './wharf'
@@ -197,7 +198,7 @@ function memorial(b: Batch, lots: Building[]) {
   b.post(0x96866c, 467, 11.95, 867, 0.29, 12.7)
 }
 
-export function buildDowntown(scene: T.Scene, t: Elevation, finish: Finish, data: SpaceData, player: Walker) {
+export function buildDowntown(scene: T.Scene, t: Elevation, finish: Finish, data: SpaceData, player: Walker, tide: HarborTide) {
   const lots: Building[] = []
   function build(name: string, fn: (b: Batch) => void) {
     const group = new T.Group()
@@ -229,7 +230,9 @@ export function buildDowntown(scene: T.Scene, t: Elevation, finish: Finish, data
   build('Locust Street passage', (b) => locustPassage(b, player))
   build('Hyde Street entrance', (b) => pierGate(b, player))
   build('Pier 45 sheds', (b) => pierSheds(b, lots, data.harbor.sheds))
-  build('Hyde Street Harbor', (b) => fishingHarbor(b, data.harbor))
+  build('Hyde Street breakwater and pilings', (fixed) => {
+    tide.float(build('Hyde Street Harbor', (b) => fishingHarbor(b, data.harbor, fixed)))
+  })
   const names = {
     scoma: 'Pier 47',
     hyde: 'Hyde Street Pier',

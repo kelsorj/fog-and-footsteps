@@ -1,3 +1,4 @@
+import { HarborTide } from './harborTide'
 import { phoenixPaving, phoenixSteps, phoenixTrees } from './phoenixTerrace'
 import { bakerHeight, bakerStair, bakerTree, gradeBaker, paintBaker } from './bakerStair'
 import { lyonGates } from './lyonGates'
@@ -130,7 +131,7 @@ import { cityHall, hallStepHeight, hallColliders } from './civic'
 import { deckHeight } from './transbay'
 import { OpenSpaces, type SpaceData } from './openSpaces'
 import { creekDeck, Waterfront, type WaterfrontData } from './waterfront'
-import { floatingHome, harborDeck } from './missionHarbor'
+import { floatingHome, isFloatingHome, harborDeck } from './missionHarbor'
 import { westApproach } from './westApproach'
 import { buildTollPlaza, tollHeight, lowerRoad, portalCell, tollPaving } from './tollPlaza'
 import { ParkwayTunnels } from './presidio'
@@ -512,6 +513,7 @@ type Block = {
 type Loaded = {
   data: Block
   root: T.Group
+  releaseTide?: () => void
   colliders: R.Collider[]
   owned: T.MeshLambertMaterial[]
   near: boolean
@@ -1119,7 +1121,6 @@ function architecture(
         rossiBleachers(batch, item, near, near && id === '0154382' ? { walker: world, colliders: entry.colliders } : undefined) ??
         grantBuilding(batch, item, near, entry.owned, near && id === '0002205' ? { walker: world, colliders: entry.colliders } : undefined) ??
         internetArchive(batch, item, near, near && id === '0002068' ? { walker: world, colliders: entry.colliders } : undefined) ??
-        floatingHome(batch, item, near) ??
         (lincoln42WestSite(id) ? lincoln42West(batch, item, near,
           near ? { walker: world, colliders: entry.colliders } : undefined) : undefined) ??
         (id === '0004367' ? chisholmVillage(batch, item, near) : undefined) ??
@@ -1804,7 +1805,11 @@ export class CityWorld {
   readonly waterfront: Waterfront
   private additions: Building[]
   private central: Building[]
+  private readonly tide = new HarborTide()
   readonly sea: T.Mesh
+  setTide(level: number) {
+    this.sea.position.y = this.tide.set(level)
+  }
   readonly wetPavement = { value: 0 }
   readonly decks: Pick<StreetData['approach'][number], 'name' | 'points'>[]
   private streets: StreetDetail
@@ -1980,7 +1985,7 @@ export class CityWorld {
     this.known = new Set(info.tiles)
     const tunnels = new ParkwayTunnels(streetData.parkwayTunnels,streetData.parkway)
     this.terrain = new Relief(info.grid, relief, player.terrain, tunnels)
-    this.waterfront = new Waterfront(scene, this.terrain, finish, waterfront, player)
+    this.waterfront = new Waterfront(scene, this.terrain, finish, waterfront, player, this.tide)
     stocktonGrade(this.terrain)
     gradeTelegraphHill(this.terrain)
     gradeCoast(this.terrain, landscapes.west.shore)
@@ -2046,7 +2051,7 @@ export class CityWorld {
     this.additions = buildWest(scene, this.terrain, finish, landscapes.west, landscapes.basins)
     hallColliders(player)
     cathedralColliders(player)
-    this.central = buildDowntown(scene, this.terrain, finish, spaces, player)
+    this.central = buildDowntown(scene, this.terrain, finish, spaces, player, this.tide)
     this.central.push(...buildTollPlaza(scene, this.terrain, finish, player, streetData.toll))
     tunnels.build(scene, this.terrain, finish, player)
     this.additions.push(...ortega44CornerHomes(), ...this.central, ...islandData.lots, ...this.waterfront.lots)
@@ -2421,6 +2426,7 @@ export class CityWorld {
     this.photoUpdates.delete(key)
     const entry = this.loaded.get(key)
     if (!entry) return
+    entry.releaseTide?.()
     this.scene.remove(entry.root)
     for (const c of entry.colliders) this.player.world.removeCollider(c, false)
     entry.root.traverse((obj) => {
@@ -2552,9 +2558,21 @@ export class CityWorld {
       const rail = key === '-7_29' ? universityFence(b, near) : universityBarrier(b)
       if (near) block.colliders.push(this.player.wall(rail.p, rail.base, rail.top))
     }
+    let floats: Batch | undefined
+    const hulls: R.Collider[] = []
     const swatches = Object.values(this.paint[key] ?? {}).flatMap((sources) => sources.map((s) => s.rgb))
     for (const item of data.b) {
       if (item.id === '0003030' || item.id === davidsonCross.id || tankPlans.has(item.id)) continue // Permanent hilltop models
+      if (isFloatingHome(item)) {
+        floats ??= new Batch(this.terrain, b.materials)
+        const [part] = floatingHome(floats, item, near)!
+        if (near) {
+          const hull = this.player.wall(part.p, part.base, part.top)
+          hulls.push(hull)
+          block.colliders.push(hull)
+        }
+        continue
+      }
       const platform = thirdPlatform(b, item, near ? this.player : undefined)
       if (platform) {
         block.colliders.push(...platform)
@@ -2605,6 +2623,16 @@ export class CityWorld {
             ? undefined : this.clearance,
           renderedDrives,
         )
+    }
+    if (floats) {
+      const group = new T.Group()
+      group.name = 'Mission Creek floating homes'
+      floats.build(group, near)
+      block.root.add(group)
+      block.releaseTide = this.tide.follow((level) => {
+        group.position.y = level
+        for (const hull of hulls) hull.setTranslation({ x: 0, y: level, z: 0 })
+      })
     }
   }
   private install(key: string, data: Block, near: boolean) {
@@ -2936,7 +2964,7 @@ export class CityWorld {
     return (
       davidsonFloor(x, z) ??
       tennisLanding(x, z) ??
-      harborDeck(x, z, this.terrain) ??
+      harborDeck(x, z, this.terrain, this.tide.level) ??
       creekDeck(x, z) ??
       pierHeight(this.land.spaces.data.harbor.piers, x, z) ??
       workingHeight(x, z)
@@ -2950,7 +2978,7 @@ export class CityWorld {
     if (Math.hypot(x - cx, z - cz) < 27) top = palaceFloor + 49.38
     const check = (buildings: Building[]) => {
       for (const b of buildings) {
-        if (contains(b.p, x, z)) top = Math.max(top, measuredRoof(b, x, z))
+        if (contains(b.p, x, z)) top = Math.max(top, measuredRoof(b, x, z) + (isFloatingHome(b) ? this.tide.level : 0))
         // Bakar extends past the source polygon. Only a measured part can raise the camera here.
         else if (b.id === '0000036' && x >= 1130 && x <= 1290 && z >= 3030 && z <= 3301)
           top = Math.max(top, measuredRoof(b, x, z, -Infinity))

@@ -1443,12 +1443,12 @@ function run(
       camera.near = near
       camera.updateProjectionMatrix()
     }
-    world.sea.position.y = T.MathUtils.damp(
+    world.setTide(T.MathUtils.damp(
       world.sea.position.y,
       traffic.map.city.data.tide?.level ?? 0,
       1.2,
       dt,
-    )
+    ))
     bay.tick(world, traffic.map, camera)
     conditions.tick(dt, camera, sun, x, y, z, zoom)
     cars.tick(dt, x, z, camera, traffic, conditions, zoom <= 1.23 && !photos.open, !high && !follow)

@@ -259,25 +259,25 @@ function pampanito(b: Batch, [a, q]: Harbor['sub']) {
   }
 }
 
-export function fishingHarbor(b: Batch, harbor: Harbor) {
+export function fishingHarbor(b: Batch, harbor: Harbor, fixed: Batch = b) {
   for (const p of [harbor.breakwater, ...harbor.docks]) {
     const stone = p === harbor.breakwater
     for (let i = 1; i < p.length; i++) {
-      const w = new Wall(b, ...p[i - 1], ...p[i])
+      const w = new Wall(stone ? fixed : b, ...p[i - 1], ...p[i])
       w.ledge(
         stone ? 0x796f60 : 0x937a62,
         w.len / 2,
-        stone ? 0.54 : 0.68,
+        stone ? 0.54 : 0.4,
         w.len + 0.21,
-        stone ? 2.2 : 0.53,
+        stone ? 2.2 : 1.09,
         stone ? 4.1 : 1.68,
       )
       const n = Math.ceil(w.len / 8)
       for (let j = 0; j < n; j++) {
-        b.post(
+        fixed.post(
           stone ? 0xb6b0a2 : 0x50483e,
           ...w.pt((j * w.len) / n, -0.65, 0.61),
-          stone ? 2.56 : 2.8,
+          stone ? 2.56 : 4.1,
           stone ? 1.86 : 0.31,
         )
       }

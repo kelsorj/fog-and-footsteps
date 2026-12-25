@@ -1,3 +1,4 @@
+import type { HarborTide } from './harborTide'
 import * as T from 'three'
 import {
   Batch,
@@ -190,7 +191,7 @@ function palm(b: Batch, u: number, v: number, h: number) {
       b.quad('flat', c, p(0, 0), p(r * 0.52, 0.79, 0.63 * side), p(r, 1.4 - (i % 5) * 0.86), p(r * 0.53, 1.2))
   }
 }
-function market(b: Batch) {
+function market(b: Batch, group: T.Group, tide: HarborTide) {
   for (const s of [-1, 1]) {
     for (let i = 0; i < 6; i++) palm(b, s * (24 + i * 13), 42, 9 + (i % 3))
     const u = s * 14
@@ -217,22 +218,25 @@ function market(b: Batch) {
     b.solid('spire', color, x, 3.16, z, 6.53, 1.2, 6.53, Math.PI / 4)
     b.box(0xad8459, x, 0.35, z, 3.7, 1.24, 1.23)
   }
+  const vessels = new Batch(b.terrain, b.materials)
+  const berths = new T.Group()
+  berths.name = 'Ferry docks and moored vessels'
   // Moored catamarans, with a separate hull on each side of the cabin.
   for (const [u, v] of [
     [-109, -84],
     [148, -104],
   ]) {
-    for (const s of [-1, 1]) b.box(0x294552, u + s * 4, -2.53, v, 2.8, 2.85, 37)
-    b.box(cream, u, -1.12, v, 12, 1, 37)
+    for (const s of [-1, 1]) vessels.box(0x294552, u + s * 4, -2.53, v, 2.8, 2.85, 37)
+    vessels.box(cream, u, -1.12, v, 12, 1, 37)
     for (const h of [0.6, 3.65]) {
       const l = h < 1 ? 30 : 21
-      b.box(white, u, h, v, 10, 3, l)
-      b.box(0x2b4757, u, h + 0.15, v, 10.25, 1.52, l + 0.22)
-      b.box(0x337593, u, h + 1.61, v, 11.6, 0.29, l + 1.2)
-      for (let k = -9; k <= 9; k += 3) b.box(cream, u, h + 0.15, v + k, 10.34, 1.55, 0.14)
+      vessels.box(white, u, h, v, 10, 3, l)
+      vessels.box(0x2b4757, u, h + 0.15, v, 10.25, 1.52, l + 0.22)
+      vessels.box(0x337593, u, h + 1.61, v, 11.6, 0.29, l + 1.2)
+      for (let k = -9; k <= 9; k += 3) vessels.box(cream, u, h + 0.15, v + k, 10.34, 1.55, 0.14)
     }
-    b.post(cream, u, 5.1, v - 4, 4, 0.22)
-    b.box(white, u, 8.2, v - 4, 2.9, 0.41, 0.46)
+    vessels.post(cream, u, 5.1, v - 4, 4, 0.22)
+    vessels.box(white, u, 8.2, v - 4, 2.9, 0.41, 0.46)
   }
   for (const [u, v] of [
     [-95, -82],
@@ -242,10 +246,13 @@ function market(b: Batch) {
     [183, -102],
     [233, -101],
   ]) {
-    b.box(0x9d988f, u, -2.61, v, 13, 1.22, 40)
-    for (const a of [-1, 1]) for (let j = -16; j <= 16; j += 8) b.post(metal, u + a * 5.7, -3, v + j, 5, 0.47)
-    b.box(0xc6d2ca, u, 2.1, v, 12, 0.49, 31)
+    vessels.box(0x9d988f, u, -2.85, v, 13, 1.7, 40)
+    for (const a of [-1, 1]) for (let j = -16; j <= 16; j += 8) vessels.post(metal, u + a * 5.7, -3, v + j, 5, 0.47)
+    vessels.box(0xc6d2ca, u, 2.1, v, 12, 0.49, 31)
   }
+  vessels.build(berths)
+  group.add(berths)
+  tide.float(berths)
   // Continuous waterside apron and sloping gangways to the floating berths.
   b.box(shade, 0, -0.64, -29.6, 204, 1.16, 12.2)
   for (let x = -98; x < 99; x += 5) b.post(metal, x, -3.6, -35, 3.6, 0.5)
@@ -258,11 +265,12 @@ function market(b: Batch) {
     [233, -81],
   ]) {
     const start = u > 110 ? -7 : -32
+    const ramp = new Batch(b.terrain, b.materials)
     for (const dx of [-2.4, 2.4]) {
-      b.rod(metal, [u + dx, 1.1, start], [u + dx, -0.84, v], 0.14)
-      b.rod(metal, [u + dx, -0.2, start], [u + dx, -2, v], 0.39)
+      ramp.rod(metal, [u + dx, 1.1, start], [u + dx, -0.84, v], 0.14)
+      ramp.rod(metal, [u + dx, -0.2, start], [u + dx, -2, v], 0.39)
     }
-    b.quad(
+    ramp.quad(
       'flat',
       0xaaa89e,
       [u - 2.5, -0.09, start],
@@ -270,6 +278,7 @@ function market(b: Batch) {
       [u + 2.5, -1.96, v],
       [u - 2.5, -1.96, v],
     )
+    tide.gangway(group, ramp, [u, start], [u, v])
   }
   for (const n of [133, 183, 233]) {
     for (let i = 0; i < 6; i++) {
@@ -280,14 +289,14 @@ function market(b: Batch) {
   }
 }
 
-export function ferryBuilding(scene: T.Scene, terrain: Elevation, finish: Finish, lots: Building[]) {
+export function ferryBuilding(scene: T.Scene, terrain: Elevation, finish: Finish, lots: Building[], tide: HarborTide) {
   const group = new T.Group()
   group.name = 'Ferry Building'
   group.rotation.y = yaw
   group.position.set(1430, 3.4, -165)
   const b = new Batch(terrain, { ...finish })
   terminalHall(b, lots)
-  market(b)
+  market(b, group, tide)
   b.build(group)
   scene.add(group)
 }

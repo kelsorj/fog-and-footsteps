@@ -1,3 +1,4 @@
+import type { HarborTide } from './harborTide'
 import { weillBuilding, weillId } from './ucsfWeill'
 import { onQuad, quadGrade } from './koretQuad'
 import * as T from 'three'
@@ -105,16 +106,16 @@ function bridgeDecks(b: Batch, walker: Walker) {
     }
   }
 }
-function missionBay(b: Batch, data: WaterfrontData, lots: Building[]) {
+function marina(b: Batch, data: WaterfrontData) {
   for (const [i, p] of data.piers.entries()) {
     // Mission Creek has its own floating deck and sloping gangways.
     if (p[0][0] === 668.82 && p[0][1] === 2471.92) continue
     for (let j = 1; j < p.length; j++) {
       const w = new Wall(b, ...p[j - 1], ...p[j])
-      w.ledge(0xb3ab96, w.len / 2, 1, w.len + 0.7, 1.24, 3)
+      w.ledge(0xb3ab96, w.len / 2, 0.74, w.len + 0.7, 1.76, 3)
       if (i < 2 || w.len < 50) continue
       for (let u = 9; u < w.len - 5; u += 9) {
-        w.ledge(0xbeb7a4, u, 1.04, 1.35, 0.66, 26)
+        w.ledge(0xbeb7a4, u, 0.61, 1.35, 1.52, 26)
         if (u % 4 === 1) continue
         const v = u % 5 < 3 ? -8 : 8
         w.ledge(0x40546a, u + 4, 0.54, 3.6, 1.26, 12, v)
@@ -125,6 +126,8 @@ function missionBay(b: Batch, data: WaterfrontData, lots: Building[]) {
       }
     }
   }
+}
+function missionBay(b: Batch, data: WaterfrontData, lots: Building[]) {
   for (const { id, p, height, style } of data.lots) {
     const ground = Math.max(2, Math.min(...p.map(([x, z]) => b.at(x, z))))
     const weill = id === weillId
@@ -332,11 +335,12 @@ export class Waterfront {
     finish: Finish,
     public data: WaterfrontData,
     walker: Walker,
+    tide: HarborTide,
   ) {
     grade(t, data)
     quadGrade(t)
     this.omit = new Set(data.omit)
-    ferryBuilding(scene, t, finish, this.lots)
+    ferryBuilding(scene, t, finish, this.lots, tide)
     const build = (name: string, fn: (b: Batch) => void) => {
       const group = new T.Group()
       group.name = name
@@ -344,6 +348,7 @@ export class Waterfront {
       fn(b)
       b.build(group)
       scene.add(group)
+      return group
     }
     build('Market Street approach', (b) => {
       for (const [a, d, x, z] of [
@@ -366,9 +371,10 @@ export class Waterfront {
         b.box(0xb29580, 1259, 2.53 - 0.13 * i, -164 + 0.85 * i, 16, 0.95, 0.89, -0.32)
     })
     build('Oracle Park', (b) => oraclePark(b, data.field, this.lots))
+    tide.float(build('South Beach Harbor', (b) => marina(b, data)))
+    tide.float(build('Mission Creek float', (b) => harborPier(b, walker, tide, scene)))
     build('Mission Bay waterfront', (b) => {
       missionBay(b, data, this.lots)
-      harborPier(b, walker)
       bridgeDecks(b, walker)
     })
     for (const l of this.lots) this.models.add(l.id)
