@@ -167,9 +167,9 @@ for (const file of readdirSync(world)
     // A divided approach can have a short tangent extension inside
     // the zebra. Search along the full tangent at the shifted end.
     const start = Math.max(streets.stopDistance(path[0], path[1]),
-      pavement && path[0] !== nodes[0] ? streets.stopDistance(path[0], path[2]) : 0)
+      pavement && path[0].join() !== nodes[0].join() ? streets.stopDistance(path[0], path[2]) : 0)
     const end = Math.max(streets.stopDistance(path.at(-1), path.at(-2)),
-      pavement && path.at(-1) !== nodes[1] ? streets.stopDistance(path.at(-1), path.at(-3)) : 0)
+      pavement && path.at(-1).join() !== nodes[1].join() ? streets.stopDistance(path.at(-1), path.at(-3)) : 0)
     if (pavement || start > 14 || end > 14) {
       entry.push({
         nodes: pavement ? nodes : undefined,

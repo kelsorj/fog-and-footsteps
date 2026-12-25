@@ -53,3 +53,20 @@ test('King curbs remain continuous across the tile boundary with room for the ra
   assert.equal(crossings.length, 5)
   assert.equal(crossings.filter(([x,z,u,v]) => Math.abs(local([x,z])[0]-local([u,v])[0]) < 0.04).length, 4)
 })
+
+test('all divided approaches reserve the full crossing beyond a short tangent extension', () => {
+  let extended = 0
+  for (const [id, , , path, , , meta] of rows.values()) {
+    if (!meta?.nodes || path.length < 3 || String(meta.nodes[1]) === String(path.at(-1))) continue
+    const [x, z] = path.at(-1)
+    const [u, v] = path.at(-2)
+    const [a, b] = path.at(-3)
+    const deviation = Math.abs((a - x) * (v - z) - (b - z) * (u - x)) / Math.hypot(a - x, b - z)
+    if (deviation > 0.01) continue
+    const near = map.stopDistance([x, z], [u, v])
+    const full = map.stopDistance([x, z], [a, b])
+    if (full > near) extended++
+    assert.ok((meta.stop?.[1] ?? 14) >= Math.max(near, full), 'stop clearance on ' + id)
+  }
+  assert.ok(extended > 200)
+})
