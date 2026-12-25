@@ -22,3 +22,12 @@ Street references link to the contributors’ images on Mapillary under [CC BY-S
 - **South** — [Genentech Hall](https://www.clarkconstruction.com/our-work/projects/ucsf-mission-bay-campus-genentech-hall) and Byers share 0000033. Sixteen views along 16th show two contrasting facades. Nine walks cover the [entry stair](https://madhanilab.ucsf.edu/contact), Fourth Street arcade, quad and south edge. Check the service and quad fronts, transit paint, shelter, signals and shrubs.
 - **East** — [Weill](https://www.cavagnero.com/project/ucsf-weill-institute-of-neurosciences/) uses the supplemental waterfront footprint osm-976652370. Its [Fourth Street frontage](https://weill.ucsf.edu/) and roof survey informed the model. This adds no city building record. The dated views found so far predate opening.
 - **Center** — [Koret Quad](https://www.pwpla.com/projects/uc-san-francisco-mission-bay-campus-) has a low west lawn and raised east side, connected by the central path. The [benches](https://artcollection.ucsf.edu/artist/roy-mcmakin), [Dreamcatcher](https://psychiatry.ucsf.edu/news/di-suveros-dreamcatcher-added-mission-bay-landscape) and trees are approximations. Thirty walks along five paths, in both directions at three offsets, ended within 2.6 cm of their targets. The campus segments of Fifth, Gene Friend Way and The Feeney Way are pedestrian spaces. Nodes 54093000, 54094000, 54101000 and 54102000 still lack adequate city curb evidence. Keep these open.
+
+## Matched game cameras
+
+| Place | Before | After |
+| --- | --- | --- |
+| Koret Quad looking southwest | ![Original campus](koret-before.webp) | ![New promenades and labs](koret-after.webp) |
+| Weill looking across Fourth | ![Original office shell](weill-before.webp) | ![Setback terraces and screens](weill-after.webp) |
+
+Above the 27.35 m terrace the two upper screens turn away from Fourth in plan. Their outside corners rise to about 34.2 m. The recessed lobby leaves a covered walkway on both sides of the columns. Eighteen additional walks along the gallery and up to the doors finished within 2.6 cm of their targets. The screen spacing, glazing, doors, canopy and roof equipment are approximations.

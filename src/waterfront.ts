@@ -1,4 +1,4 @@
-import { weillBuilding } from './ucsfWeill'
+import { weillBuilding, weillId } from './ucsfWeill'
 import { onQuad, quadGrade } from './koretQuad'
 import * as T from 'three'
 import { Batch, Wall, type Building, type Point, type Elevation, type Finish, white } from './geometry'
@@ -127,7 +127,7 @@ function missionBay(b: Batch, data: WaterfrontData, lots: Building[]) {
   }
   for (const { id, p, height, style } of data.lots) {
     const ground = Math.max(2, Math.min(...p.map(([x, z]) => b.at(x, z))))
-    const weill = id === 'osm-976652370'
+    const weill = id === weillId
     const roof = weill ? 34.12 : ground + height
     lots.push({ id, p, base: ground, top: style === 'arena' ? roof + 3 : roof })
     if (weill) {

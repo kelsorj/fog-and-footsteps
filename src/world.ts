@@ -151,6 +151,7 @@ import {
 import { stairGardens } from './stairGardens'
 import { polkPacificPlan, polkPacific } from './polkPacific'
 import { hydePlan } from './hydePlan'
+import { weillId, weillSolids } from './ucsfWeill'
 import { ucsfNorth } from './ucsfNorth'
 import { vanNessCabinet, vanNessCabinetPlan } from './vanNessCabinet'
 import { vanNessStops, vanNessPaint } from './vanNessStops'
@@ -2547,6 +2548,13 @@ export class CityWorld {
         continue
       }
       if (railShelter(b, item, this.railways)) continue
+      if (item.id === weillId) {
+        if (near) {
+          for (const part of weillSolids(item.p, item.base - 4, item.top))
+            block.colliders.push(this.player.wall(part.p, part.base, part.top))
+        }
+        continue
+      }
       if (
         item.id.startsWith('central-') ||
         this.land.islands.lots.has(item.id) ||

@@ -102,3 +102,23 @@ test('Weill keeps the Fourth Street recess and two rooftop stacks in a single ba
   assert.ok(Math.max(...high) - Math.min(...high) > 22)
   assert.ok(count < 6500, count + ' triangles')
 })
+
+test('Weill gallery stays open under the wings, with columns, recessed lobby and two diagonal setbacks', () => {
+  const { p } = data('waterfront').lots.find((t) => t.id === weill.weillId)
+  const solids = weill.weillSolids(p, 0, 34.12)
+  const occupied = (u, v, y) =>
+    solids.some((s) => y > s.base && y < s.top && geom.contains(s.p, ...quad.campusPoint(u, v)))
+  for (let v = 18; v < 93; v += 0.25) {
+    assert.ok(!occupied(157.3, v, 6))
+    assert.ok(!occupied(161.8, v, 6))
+  }
+  assert.ok(occupied(160.1, 36.1, 6))
+  assert.ok(!occupied(164, 55.5, 6))
+  assert.ok(occupied(165, 55.5, 6))
+  for (const v of [43, 68]) {
+    assert.ok(occupied(158, v, 19))
+    assert.ok(!occupied(158, v, 31))
+    assert.ok(occupied(175, v, 31))
+  }
+  for (const v of [20, 89]) assert.ok(occupied(160, v, 31))
+})
