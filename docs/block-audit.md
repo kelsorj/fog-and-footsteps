@@ -197,6 +197,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Battery at Pacific and Broadway | 1,594 | 4 | Four more records passed. All 57 approaches and eight sidewalk walks passed after closing two gaps behind planters at 750 Battery. |
 | Mission Hall between Fourth and Third | 1,594 | 0 | Compared 19 views along 16th and Third. Tested ten walking routes along the covered sidewalk, plaza, lobby and court. |
 | Vallejo to Broadway between Battery and Front | 1,599 | 5 | Checked eight buildings, 33 approaches and eight sidewalk walks. Five street records passed. |
+| One Maritime Plaza at Washington and Davis | 1,599 | 0 | Tested 24 walks at the three crossings and adjoining sidewalks. Reviewed the garage on Washington, Davis and Clay. |
+
+## One Maritime Plaza at Washington and Davis
+
+At [One Maritime Plaza](http://127.0.0.1:5175/blocks.html#060750105002009), 26 photographed views of one garage showed ribbed concrete, open bays and a roof garden. Moving the corner out of the landing reduced the worst west crossing error from 18.31 m to under 3 cm. The fitted Davis width is 9.82 m. Three crossings now run to the adjusted curbs. Washington and Davis (30056000) improved from 71.9% and 68.2% to 83.1% and 78.3% in the two directions of the curb comparison. The park edge differs from the city outline. This intersection and the Davis Court plaza remain open.
+
+Washington at Davis ([before](../public/audit/changes/daviswashwall-before.png), [after](../public/audit/changes/daviswashwall-after.png)) · Washington entrance ([before](../public/audit/changes/washgaragebay-before.png), [after](../public/audit/changes/washgaragebay-after.png)) · Davis service entrance ([before](../public/audit/changes/davisslot-before.png), [after](../public/audit/changes/davisslot-after.png)) · Clay Street garage exit ([before](../public/audit/changes/claybay-before.png), [after](../public/audit/changes/claybay-after.png))
 
 ## Vallejo to Broadway between Battery and Front
 

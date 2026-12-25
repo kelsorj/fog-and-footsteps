@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750105002009',
+    image: 'daviswashwall',
+    title: 'Washington at Davis',
+    note: 'The ribbed garage and planted parapet sit behind the landing. The west crossing now clears the building.',
+    id: '0000237',
+    shot: '1350921883124677',
+  },
+  {
+    code: '060750105002009',
+    image: 'washgaragebay',
+    title: 'Washington entrance',
+    note: 'The pair of parking bays includes a separate shutter and recessed gate.',
+    id: '0000237',
+    shot: '201514368692258',
+  },
+  {
+    code: '060750105002009',
+    image: 'davisslot',
+    title: 'Davis service entrance',
+    note: 'The service door interrupts the ribbed concrete panels below the roof garden.',
+    id: '0000237',
+    shot: '1209690123588782',
+  },
+  {
+    code: '060750105002009',
+    image: 'claybay',
+    title: 'Clay Street garage exit',
+    note: 'The two portals are open at the sidewalk. Loading and footbridge details are incomplete.',
+    id: '0000237',
+    shot: '3068724566750979',
+  },
+  {
     code: '060750105001012',
     image: 'vallejoservice',
     title: 'Vallejo and Battery',

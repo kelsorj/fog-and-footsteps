@@ -16,6 +16,13 @@ const curbTrees: Record<string, [number, number, number, number][]> = {
   // Leave 0.64 m beside the fitted curb at Nevada below Powhattan
   // and the wider east arm of Jackson at Front.
   '-5_22': [[-1061.7, 5543.4, -1060.93, 5543.4]],
+  // Preserve the planted strips on either side of Davis south of Washington.
+  '4_-1': [[1033.5, -242.5, 1033.9, -242.5]],
+  '4_-2': [
+    [1037.5, -308.6, 1036.45, -308.6],
+    [1022.7, -279.1, 1022.35, -279.1],
+    [1022.6, -257.1, 1022.35, -257.1],
+  ],
   '3_-2': [
     [933.7, -432.4, 933.88, -432.4],
     [947.8, -396.6, 947.8, -396.05],

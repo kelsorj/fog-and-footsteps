@@ -435897,6 +435897,474 @@
         "note": "A shallow brown loading recess now sits beneath divided upper windows. Both approaches passed. The northern entrance remains obscured."
       },
       "view": "Street view from Front near the white garage"
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "9f15e1ef9c0f22595f7afe7fb6322f28b46a35d5b0907e0e7467f4cd66142e81",
+      "date": "2025-08-23",
+      "photo": "8e5c959192f33e724b58981f9f6337fa73b17b2c5215c7c9a88e80d755b91a2a",
+      "model": "042b4318036b09a81b5054c1e7ae0f6c635086ba0f45cf29290c19cbf0442116",
+      "yaw": 2.2319332339280247,
+      "view": "Washington and Davis toward the east garage of One Maritime Plaza (1035.49, -303.77 m)",
+      "note": "The generic corner shop occupied the landing at the west crosswalk and omitted the concrete garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-w31",
+        "model": "cfe360e0fb53c9cf966572dc67720f4f3a2931dbdec4c0f8187e4125982a0680",
+        "note": "The corrected wall clears the landing. Concrete flutes and a two-level ventilation slot face Davis, with a smaller canopy than the photo."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "f9a1ee0649a227debc3f9e8ec295f396084f292a904c7b55c83c9679692b774f",
+      "date": "2024-10-18",
+      "photo": "8315ca5c6792b84beba89a87b2acfba8516c3754ff9ef7e00e956ccb9dabbfb7",
+      "model": "033df5ba73b173ab78f6f0f0f980fe98d812169b87f8cf14d0464400b30fe717",
+      "yaw": 2.358913352443375,
+      "view": "Washington and Davis toward the east garage of One Maritime Plaza (1039.44, -313.34 m)",
+      "note": "The generic corner shop occupied the landing at the west crosswalk and omitted the concrete garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-w38",
+        "model": "7e301a9ad3da0ae29284153ccc2a76dfcb253aa1ba96550512ceaa5c432fe653",
+        "note": "Both sides of the garage now meet behind the curb. The large tree in the reference partly hides the corner."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "0020234edeca81b489e12f898ac7c262f64b2d04e01fcb1aae64bec88ee620b4",
+      "date": "2024-10-18",
+      "photo": "2708e6a15d88cd883a3ed402872ea2bf5eb309953c418e47019ca4db110f8db5",
+      "model": "443d97cc906cbd501eeb3ee759cd75a4dc1bbefbbc93454d2e8ff676f68a7222",
+      "yaw": 2.952384819131374,
+      "view": "Washington and Davis toward the east garage of One Maritime Plaza (1039.29, -302.46 m)",
+      "note": "The generic corner shop occupied the landing at the west crosswalk and omitted the concrete garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-w39",
+        "model": "602b64914fac23a39f133cb043a78a24a80d448f83289550c28e1a598d8157b8",
+        "note": "The corner grille and planted parapet replace shop windows. Verify the Washington signal and curbside tree placement."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "a0d936ca7c8f4d708de9703a34533af0b4eb3a5deab9c1892c590a94cc720968",
+      "date": "2024-10-18",
+      "photo": "e2c5584a453d541a0099d55b3a93a9dfdb749bd153b48fb4dbe0dcda2f1d49f7",
+      "model": "de03f9433a7bb9a7e098a3b21b498e908a112c2919e390dd7cf650febfbb3da8",
+      "yaw": 1.867300349497426,
+      "view": "Washington and Davis toward the east garage of One Maritime Plaza (1032.43, -313.32 m)",
+      "note": "The generic corner shop occupied the landing at the west crosswalk and omitted the concrete garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-w24",
+        "model": "271559c4a6d5a15adacadc85a4c2e1282c31e83a1d2db1935f3818712c65e744",
+        "note": "The garage edge now sits behind the Washington crossing. Sun glare and the tree limit the visible detail."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "3d78aa4ea1f87f05e7972fcc9a91c06bc924b3d7c8fa7bed54ab3422a2b5f230",
+      "date": "2022-06-09",
+      "photo": "23ab579324c43bab2019b29af0a85cb3e3c5100b343315fc95739997557ed372",
+      "model": "95ed1eda928fa5813beae6cf0ba887d254629e3d6b2bba3158b1c5e97246a9b0",
+      "yaw": 1.3006332591118301,
+      "view": "Washington Street toward the east garage of One Maritime Plaza (951.99, -304.48 m)",
+      "note": "The repeated windows concealed the Washington parking structure, its narrow openings and planted edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g21",
+        "model": "0425c88eeb76fdfc5918feeab445a90e024acb42823506aa1b8bd3c6c44e9f92",
+        "note": "The narrow opening returns at the west end. The tree guard and the pedestrian gate remain simplified."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "bec0b03bacbb3c9949b86900e45be9aeb139406bb79885cba7ff2b1c89fa6400",
+      "date": "2021-08-11",
+      "photo": "804faad8fb076adea6954a1b2dfe238084d762fd300fa50f1b51ff56987697a7",
+      "model": "dfa15b65f12ebd494b2d97393a39e83d4fdcdaba667c6a613266405364778e98",
+      "yaw": 1.1236534087972676,
+      "view": "Washington Street toward the east garage of One Maritime Plaza (957.97, -304.66 m)",
+      "note": "The repeated windows concealed the Washington parking structure, its narrow openings and planted edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g30",
+        "model": "fa4794374f2fcc5da44fac579f37f2d1ea977a3bd57f0eaf208426be39096414",
+        "note": "The twin Washington bays have a rolling shutter and opposite blue and red signs. Sign text and the parking controls need closer views."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "17cce1f9f31a2d9d051d4fdc964825860fbcd5312cc50bc49531874e3486fe81",
+      "date": "2022-06-09",
+      "photo": "8a79a87484cb85b1490152535ff107703e0d570ca2390d6919fcfc7b0a6e7dc9",
+      "model": "4ad94a8e97e90e01579bef1ce03bfad7bd31ac16230b68c43239a47f90889a86",
+      "yaw": 0.8454735185556367,
+      "view": "Washington Street toward the east garage of One Maritime Plaza (967.64, -305.07 m)",
+      "note": "The repeated windows concealed the Washington parking structure, its narrow openings and planted edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g38",
+        "model": "80e0b2affd9bf9185b6cfc75bb08279498f853dcf78049bec259da99d0c8b661",
+        "note": "The wall now breaks at the garage gate and the rate sign. The overhead walkway west of the view center still needs work."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "76d05343107f38e0cbf9d158d156f17218f01f9fbfd4ca5318d944f9380546b8",
+      "date": "2022-06-09",
+      "photo": "46838823cdbe54b4443db40bc40e2c7378f41be6c200ce94aabbd75c299a00bc",
+      "model": "cff25ab3d5574498a86c1e3121f300be2c264a45bdcf07d7bda77510640fdd7c",
+      "yaw": 1.4312560481087901,
+      "view": "Washington Street toward the east garage of One Maritime Plaza (975.83, -305.45 m)",
+      "note": "The repeated windows concealed the Washington parking structure, its narrow openings and planted edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g47",
+        "model": "d82d774fac40cd3ea25ccbc725aa17bf301ee5fdccb0d90fb65210d023f38b4e",
+        "note": "A dark split opening interrupts the fluted panels. Parked vehicles hide the bottom edge in the photo."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "0144670408a12fb0b6733576f75d09fcfe867a59b94864e5180caa1365126da8",
+      "date": "2022-06-09",
+      "photo": "e0d0852589ddd89e999499687191cfc6b22a927a87ea6c880f0ea06e5a64fc64",
+      "model": "1977d8f5ed8cc52825fe88948d95437baa3983d3b18e546a0171a8c6ec8e8025",
+      "yaw": 0.9789769478821079,
+      "view": "Washington Street toward the east garage of One Maritime Plaza (980.46, -305.68 m)",
+      "note": "The repeated windows concealed the Washington parking structure, its narrow openings and planted edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g55",
+        "model": "5ab4a3f65bade903d3cfdbe4ce6e4dae4125799221c83aff57fc9f765da003e1",
+        "note": "The side recess and floor joint return beneath the trees. Check the Washington footbridge landing and pole."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "e5cb1de2b8a6144c74eeee80157af4ae8b528ae7e29822cf9820330f72036f85",
+      "date": "2022-06-09",
+      "photo": "a388548ff20abdc57cc4baa74c820e7ece91c62c9f5c7511f3cc8b42790c16c3",
+      "model": "a191ed6738d6e291e88317042edf7b455fa84e7296edf623caac3ce39a4fb1f4",
+      "yaw": 0.9776641016625822,
+      "view": "Washington Street toward the east garage of One Maritime Plaza (991.12, -306.14 m)",
+      "note": "The repeated windows concealed the Washington parking structure, its narrow openings and planted edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g67",
+        "model": "392c62fd00d0ae80e740b07e0b3bf194955dca85ed2f3bf156f016a1770da4be",
+        "note": "A sequence of concrete panels now lines the north edge. Trees and the overhead sign frame differ."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "43f32cdace5d3571d4339c39af9e80748409c34ff05ca133d99a266ecd3ee74c",
+      "date": "2022-06-09",
+      "photo": "81921193f7d60324dcb5e9a19bcf09f345ad47787d84111194c94d7ff66d5ab9",
+      "model": "2705746c81bd5320b64bf27deeff2a513d87c3374063f50524cb07550cfb5426",
+      "yaw": 0.9928943898354229,
+      "view": "Washington Street toward the east garage of One Maritime Plaza (998.2, -306.56 m)",
+      "note": "The repeated windows concealed the Washington parking structure, its narrow openings and planted edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g76",
+        "model": "6c82de7ce455345d951b16e80c8296b3143ebf79e61449094c9bc1c24277988a",
+        "note": "The parapet continues over two ventilation openings. The photo has heavier tree cover and deeper shadow."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "04e150793dae000d1d75812a4f6162218a286dd3b18e7e820a6e37fd6003440a",
+      "date": "2025-08-23",
+      "photo": "17216cf6cc21b3459c589697ee811e0dd5e2343a82e2197c87b5eaa8a7784446",
+      "model": "d0ac20be05f45e1f91bb7b848c535ae23f8e2a4011940358967b1f40607a2ed3",
+      "yaw": 1.3133059034836878,
+      "view": "Washington Street toward the east garage of One Maritime Plaza (1012.89, -301.81 m)",
+      "note": "The repeated windows concealed the Washington parking structure, its narrow openings and planted edge.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g92",
+        "model": "53566efb90b7ca6517d98ab2b7b242dcf2b6f2e8d949e7795e46756c12473db5",
+        "note": "A corner vent and vertical slot replace lower windows. Check the utility panel and meter position."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "d64d2f6af995b089f29e7f49ddf615c0bcc9b387620ed27b230c4fa819cd79cf",
+      "date": "2024-10-18",
+      "photo": "4b84dcb7a028f4bde2c5c86fc08d424dd08a51025f1b35074e94ed78b84fc232",
+      "model": "292def15afb0d00fd9f16c19c8bb8277b1bb151b1bff039a615b084107bbeef1",
+      "yaw": 3.0911371741215325,
+      "view": "Davis Street toward the east garage of One Maritime Plaza (1034.05, -286.76 m)",
+      "note": "A residential window grid replaced the garage ventilation slots and concrete panels facing the park.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g147",
+        "model": "06787cebc0f251bf011587630ca25824369718897ac08f55a292f8bb24fe649d",
+        "note": "The end vent and dark opening now face the park. The pale patch of paint beside the vent remains absent."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "fc36bb8992cf54329905838a69259bb6d29d0a308b4f757d64ea872634d99e8b",
+      "date": "2024-10-18",
+      "photo": "4d43a300caf3e2102c27b32eb69c0f8a9cdae9c08cbbd3fad79f8090e371f249",
+      "model": "9c291118598a4e2c6e014d13523da277f2c516fa5380c2a668ed5e53dc2c50c3",
+      "yaw": 3.004737247150725,
+      "view": "Davis Street toward the east garage of One Maritime Plaza (1033.45, -281.99 m)",
+      "note": "A residential window grid replaced the garage ventilation slots and concrete panels facing the park.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g139",
+        "model": "5ee494e192df5f8890610888e51020f823e9b7f7c6f3b0740f916b84b4308b15",
+        "note": "The slab joint continues past two tall narrow openings. Check the curbside tree spacing."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "f21b58082efc724b011c8c29502580d7fe3d81aa064ef3fe857ea4ef7722c326",
+      "date": "2024-10-18",
+      "photo": "d406b3beeab8f684c99805d020f8c01e29ce5ab8bc88ea635dab7e0b1fbb3b78",
+      "model": "f5e9d3341ba17f93041701ad5df147219dea7a1030d2db375e2dc3bdfd76415d",
+      "yaw": 2.7622759023764774,
+      "view": "Davis Street toward the east garage of One Maritime Plaza (1033.5, -272.78 m)",
+      "note": "A residential window grid replaced the garage ventilation slots and concrete panels facing the park.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g138",
+        "model": "27f5bc7eef62ee14f373e051d5e274a78e0416dbf89404d07a30a1b1aa021d06",
+        "note": "The repeated vertical gaps now follow the parking levels. The meter and patches on the lower panels are absent."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "b4d33054e210abb3e454eefaa5fa4bcad6ceb4c77a39091eb1515380faa245b8",
+      "date": "2024-10-18",
+      "photo": "52ece04fc62273bd76968ae3af9984af430269b195cad9bc8cf5cc9d1a68b6e9",
+      "model": "f440a499903f720992fd16d8e7fd039b9b7fa0c81b08f7223a259a0ad7cbfbdc",
+      "yaw": 3.0992619001932757,
+      "view": "Davis Street toward the east garage of One Maritime Plaza (1034.11, -258.64 m)",
+      "note": "A residential window grid replaced the garage ventilation slots and concrete panels facing the park.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g145",
+        "model": "888d313eccff3748687be55597e8bc3788b5b5e4fe6ceb7bf7c624cc8929bf74",
+        "note": "The middle bay contains a service door. Door hardware and notice lettering remain unresolved."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "b2d429b32a218207bc44869ea09ac2a083979e9f2be35e42477c408acb8eff23",
+      "date": "2024-10-18",
+      "photo": "e6b8929109af07fba60f0d22a962728539d07c326e5858b9ee1672a95387f663",
+      "model": "93ca00e6ca150408e42248bb88d1fdbac4f2d68c5462a3a52867ca3e61f32dab",
+      "yaw": -3.041125598092749,
+      "view": "Davis Street toward the east garage of One Maritime Plaza (1033.88, -242.5 m)",
+      "note": "A residential window grid replaced the garage ventilation slots and concrete panels facing the park.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g144",
+        "model": "3e524281ee704733ec8728c337626e1470f6384cd0495714ed72810794eaa42f",
+        "note": "The mid-level seam runs through the slotted wall. The recessed area above one opening needs a closer view."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "220adbd6d771555f64f76f3b7a9e19fbb74f9b79f98877e669d2f1cb7b8a5bd8",
+      "date": "2024-10-18",
+      "photo": "207eb2288860cba0a591c5a0fd5c694a06d4780b1557be9f0ab23b2c6b6dd02a",
+      "model": "9f5f8bb97b4b494cfaddd65e4f59248622fc7a9068e200b9d84034d2c688f208",
+      "yaw": 2.9730094077128264,
+      "view": "Davis Street toward the east garage of One Maritime Plaza (1034.1, -235.57 m)",
+      "note": "A residential window grid replaced the garage ventilation slots and concrete panels facing the park.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g148",
+        "model": "35f4bbf0b40ed54b792dcf9e7a40a6c9a8958445dd77010ac6b31f2fa9aeeb50",
+        "note": "The southern return has a grille and ventilation slots. The garage interior and parked van are unmodeled."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "b80b144328d0439ce662a1c6af7856ec335300ccbbea8cf4a436502f4b0b4923",
+      "date": "2024-10-18",
+      "photo": "2a423721d7572503c7fc80a09ced3dc86bf9724fe35c6172445cb1158d5be1f7",
+      "model": "d482da8c86a7079dd2e1382bfbd924571897f49b9e5689650359793d72125162",
+      "yaw": -2.662234223826535,
+      "view": "Davis Street toward the east garage of One Maritime Plaza (1034.66, -219.86 m)",
+      "note": "A residential window grid replaced the garage ventilation slots and concrete panels facing the park.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g150",
+        "model": "c842f6ad0c9dc090fb61b7ddf204c6dcc76d86e3125a5b008556811195774912",
+        "note": "Vertical ribs meet the corner grille on the way to Clay. The nearby sign and hydrant remain unconfirmed."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "46c64e3e02c5a7cdf761b9c775c2ed14780281d7bd3956162e24bab17e9172e3",
+      "date": "2021-08-11",
+      "photo": "8697f25407e0f31e34b6f1b13c43a18bcf84f3fc2269a98fb646bb3f7b85485e",
+      "model": "e462c981bfe719db9f9711525230d6da0f27e42620735c76c54373fa41517066",
+      "yaw": -2.6508548992907612,
+      "view": "Davis Street toward the east garage of One Maritime Plaza (1033.29, -210.83 m)",
+      "note": "A residential window grid replaced the garage ventilation slots and concrete panels facing the park.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g141",
+        "model": "1ac36731e7bfe299fe6da512348a3b6c61edc6f2ebec321c4275a9e338ad1c81",
+        "note": "The planter now wraps the southeast corner. The Clay crossing and overhead path require separate checks."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "a92353c83c72b6966f1071d31e6356b82f43362e3d56c08f651fdbb9080682f0",
+      "date": "2022-12-08",
+      "photo": "f1cc8877c7343a08ffdd2fc992c36976439c8bfeb7964a30eb52acda23c7998c",
+      "model": "06413d39f0284dfa5a7425348145dc18142fd56933c2622b7ec0cc158017d438",
+      "yaw": -2.138539693761602,
+      "view": "Clay Street toward the east garage of One Maritime Plaza (1015.54, -204.61 m)",
+      "note": "The generic facade omitted the slotted two-level parking frontage and its planted parapet along Clay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g96",
+        "model": "1430e8dafdd79aef0baae2661ef5bc9213d8c78214110f7824a8ae7da587513f",
+        "note": "The south wall now has slots below the planted edge. Dark shade and the passing bus limit comparison."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "e0efe472cf90fa5a2aeaaafcb56431f2bbc9957a7d7ce9864e905fca4600d011",
+      "date": "2022-06-13",
+      "photo": "593b12247a7d57c9e2a7b4473a8e01224ecfffcc74c2d24f4902ec4c0bbbd5ee",
+      "model": "a9fca1d416d90044b5383975b91f824eeacfcc9da9b730d0228e2d2429cbd53c",
+      "yaw": -2.406308152016962,
+      "view": "Clay Street toward the east garage of One Maritime Plaza (1006.18, -205.27 m)",
+      "note": "The generic facade omitted the slotted two-level parking frontage and its planted parapet along Clay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g85",
+        "model": "b8b4b3dd88d583bd4b83b1e36126186ccbb94a03e48d9cf9229ee6a042c5d62b",
+        "note": "A narrow opening breaks the facade under the garden. Verify how the pedestrian bridge meets the parapet."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "f1ff29db3840e5cde00c159b018e50a0b4d77fd40bdab7c3ecca9c05c505447a",
+      "date": "2022-06-13",
+      "photo": "e5951305c18f47977457dba3d3354a4e1056a1c413c17e5a860daa451311e2ed",
+      "model": "9ab48a52c70b920963158980403a083362b0e44730f93c09e2ec15c9babeb6ea",
+      "yaw": -1.9580899300026726,
+      "view": "Clay Street toward the east garage of One Maritime Plaza (989.58, -205.32 m)",
+      "note": "The generic facade omitted the slotted two-level parking frontage and its planted parapet along Clay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g65",
+        "model": "8045cedd1f7a7a58e0b95708c5288b86528d59087c1a2503978ad646f12deb27",
+        "note": "Two vertical gaps appear on the Clay side. The footbridge connection and curbside signs are still missing."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "5f73269e125de14875634f80e4200fc122bd441b6432b95a5ff2380ce4dc0c05",
+      "date": "2022-12-08",
+      "photo": "60888c25cc4ec1bb0b235ec21d8864ad6e819405811b255fa26a2d76c4b29ad7",
+      "model": "1e551f210b3c439dc3ec7ed16712ef5e5c80c62f5f031117e7a604d0b12d3d34",
+      "yaw": -1.7680457519058634,
+      "view": "Clay Street toward the east garage of One Maritime Plaza (977.63, -205.84 m)",
+      "note": "The generic facade omitted the slotted two-level parking frontage and its planted parapet along Clay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g52",
+        "model": "263abc4d0c3e5efadfd6a608d10499cda86638b6b56e15da26de57a0e2c28af3",
+        "note": "The double entrance and small rate board replace the window grid. The projecting parking sign and controls differ."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "3b80f0303f66aedc6f9ac6e7eaa813358b020abb9441cb5a07fc8af36febc760",
+      "date": "2022-06-13",
+      "photo": "70a2f6a91c37d1db48fd825796c60d17dc5a6c306abe4f85009b8c25582cca45",
+      "model": "4b1f92644e69dac3233f73c91436d9c8461f6f186019bf573e7e5b136f17ac5b",
+      "yaw": -2.016224827776533,
+      "view": "Clay Street toward the east garage of One Maritime Plaza (968.24, -205.93 m)",
+      "note": "The generic facade omitted the slotted two-level parking frontage and its planted parapet along Clay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g39",
+        "model": "529eafbc973809980d94c657e177e0d0afcf7b6ad7eb8e2dca33aca9aa959aec",
+        "note": "Both Clay portals are open to recessed back walls. Nearby trees and the loading apron need refinement."
+      }
+    },
+    {
+      "id": "0000237",
+      "segment": "13405000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "8b974a855f6f245609caa1c806234d769b2551f7d1d44df560effb6b40094fd6",
+      "date": "2021-08-11",
+      "photo": "1f9a518efc1ee5fb5aabe319f9dd82019ed2dcfcc6705e72fdf643c2505a7eb3",
+      "model": "1b7e3147b3efc151a7d1bda8be1a5c68d0caf76ec0f44a6c499174f3e3302ef2",
+      "yaw": -1.8399342582770664,
+      "view": "Clay Street toward the east garage of One Maritime Plaza (955.99, -208.16 m)",
+      "note": "The generic facade omitted the slotted two-level parking frontage and its planted parapet along Clay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "davis-garage-g27",
+        "model": "394927e942de53f0e40225f9bbe9585201b0920d2eeb8f14ecb1e9563430dcce",
+        "note": "The western Clay end has a narrow slot and vent. The recess at the adjacent property boundary needs another view."
+      }
     }
   ]
 }

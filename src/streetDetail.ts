@@ -508,6 +508,19 @@ export class StreetDetail {
         name === 'Davis' && width === 6 && p.length === 2 && p.join() === '1030.38,-315.03,1030.41,-403.4')
       if (court >= 0) roads.splice(court, 1)
     }
+    // The north curb is continuous across Davis. The south curb steps
+    // toward the park. USGS gutter breaks at x 1023.1 and 1032.9 put the
+    // park-side walk well inside the older municipal curb outline.
+    if (key === '4_-2' || key === '3_-2' || key === '4_-1') {
+      for (const [i, [name, width, path]] of roads.entries()) {
+        if (name === 'Washington' && width === 12.38 && path.join() === '1030.37,-301.62,822.05,-299.8')
+          roads[i] = [name, 12.38, [[1028, -300.84], [990, -300.78], [974, -301.13], path[1]]]
+        if (name === 'Washington' && width === 9 && path.join() === '1137.01,-302.73,1030.37,-301.62')
+          roads[i] = [name, 9, [path[0], [1104, -302.39], [1060, -302.95], [1028, -302.95]]]
+        if (name === 'Davis St' && width === 6.8 && path.join() === '1026.9,-301.6,1026.6,-216.1,1027.9,-206.9')
+          roads[i] = [name, 9.82, [[1028.02, -301], [1028.08, -266], [1028.15, -218], path[2]], 1]
+      }
+    }
     // Front ends at Jackson. End the wide stroke inside the junction
     // so its round cap cannot create a bulge through the opposite curb.
     // The surveyed north edge steps 3.4 m between the west and east arms.

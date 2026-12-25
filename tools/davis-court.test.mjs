@@ -95,3 +95,23 @@ test('Davis Court has through walks under each side of the arches at both detail
     }
   }
 })
+
+test('the Davis and Washington junction has one continuous north curb and three fitted crossings', async () => {
+  const { StreetDetail } = await import('../src/streetDetail.ts')
+  const streets = new StreetDetail(JSON.parse(readFileSync('public/world/street-detail.json')), {})
+  const tile = (key) => streets.tile(key, JSON.parse(readFileSync('public/world/' + key + '.json')).r)
+  const { roads, details } = tile('4_-2')
+  const davis = roads.find(([name]) => name === 'Davis St')
+  assert.equal(davis[1], 9.82)
+  assert.deepEqual(
+    tile('4_-1').roads.find(([name]) => name === 'Davis St'),
+    davis,
+  )
+  const arms = roads.filter(([name, , p]) => name === 'Washington' && p.some(([x]) => x === 1028))
+  assert.equal(arms.length, 2)
+  const curb = arms.map(([, width, p]) => p.find(([x]) => x === 1028)[1] - width / 2)
+  assert.ok(Math.abs(curb[0] - curb[1]) < 0.5)
+  const marks = details.marks.filter(([x, z]) => x > 1015 && x < 1040 && z < -288 && z > -312)
+  assert.equal(marks.length, 3)
+  for (const [x, z, u, v] of marks) assert.ok(Math.hypot(x - u, z - v) > 8.5)
+})

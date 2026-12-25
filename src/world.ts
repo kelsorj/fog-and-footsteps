@@ -427,6 +427,7 @@ import { pacificTrees, pacificCanopies } from './pacificTrees'
 import { ucsfMissionHall } from './ucsfMissionHall'
 import { ucsfSouth } from './ucsfSouth'
 import { ucsfWest } from './ucsfWest'
+import { davisGarage } from './davisGarage'
 import { davisArcade } from './davisArcade'
 import { koretQuad, quadCanopy, quadPaving } from './koretQuad'
 import { courtPaving, davisCourt } from './davisCourt'
@@ -1059,6 +1060,7 @@ function architecture(
         ucsfMissionHall(batch, item, near, entry.owned) ??
         ucsfSouth(batch, item, near, entry.owned, near && id === '0000033' ? { walker: world, colliders: entry.colliders } : undefined) ??
         ucsfWest(batch, item, near) ??
+        davisGarage(batch, item, near) ??
         davisArcade(batch, item, near, entry.owned) ??
         vistaNorth(batch, item, near, entry.owned) ??
         vanNessGables(batch, item, near) ??

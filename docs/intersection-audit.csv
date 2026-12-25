@@ -6672,10 +6672,10 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 30047000,SACRAMENTO ST / SPROULE LN,-229.37,-104.13,within-tolerance,130.1,129.8,100.0,100.0,unknown,0,0
 30048000,SANSOME ST / SUTTER ST,717.92,315.88,discrepancy,101.6,108.2,77.7,73.4,yes,3,0
 30049000,CALIFORNIA ST / DRUMM ST,1139.61,-0.88,discrepancy,94.3,93.1,16.0,16.2,yes,3,0
-30050000,CLAY ST / DAVIS ST,1030.58,-203.49,discrepancy,100.6,123.6,25.4,20.7,unknown,4,0
+30050000,CLAY ST / DAVIS ST,1030.58,-203.49,discrepancy,100.6,120.3,25.7,21.7,unknown,4,0
 30053000,POST ST / SHANNON ST,-366.72,422.01,discrepancy,105.3,117.9,47.4,44.6,yes,0,0
 30055000,BREEN PL / MCALLISTER ST,-805.12,1155.72,discrepancy,80.2,95.1,87.0,73.1,yes,0,0
-30056000,DAVIS ST / WASHINGTON ST,1030.37,-301.62,discrepancy,93.3,101.0,71.9,68.2,yes,0,0
+30056000,DAVIS ST / WASHINGTON ST,1030.37,-301.62,discrepancy,93.3,97.8,83.1,78.3,yes,0,0
 30057000,PINE ST / TOUCHARD ST,-474.04,107.43,discrepancy,78.9,101.4,52.5,41.2,unknown,0,0
 30059000,BAY ST / NORTH VIEW CT,-945.18,-1547.05,discrepancy,77.7,98.2,7.7,6.3,yes,0,0
 30060000,CHESTNUT ST / CULEBRA TER,-956.86,-1337.47,discrepancy,59.5,129.0,6.6,4.2,unknown,0,0
@@ -9449,7 +9449,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 54033000,BRUNSWICK ST,-5113.71,8637.25,insufficient-survey,0.0,82.4,,,unknown,0,0
 54034000,ALEMANY BLVD / CHANCERY LN,-4234.9,7718.49,discrepancy,126.9,157.7,45.5,35.4,unknown,0,0
 54035000,CHANCERY LN,-4209.05,7806.33,insufficient-survey,0.0,50.9,,,unknown,0,0
-54036000,DAVIS CT,1030.38,-315.03,discrepancy,47.1,51.5,88.2,81.9,unknown,0,0
+54036000,DAVIS CT,1030.38,-315.03,discrepancy,47.1,51.9,94.4,84.4,unknown,0,0
 54037000,GUTTENBERG ST / NADELL CT,-4344.19,8655.19,discrepancy,82.1,107.0,90.3,68.7,unknown,0,0
 54038000,NADELL CT,-4378.44,8663.83,insufficient-survey,0.0,67.4,,,unknown,0,0
 54039000,GUTTENBERG ST / LINCOLN CT,-4338.73,8676.81,discrepancy,82.1,107.3,90.3,68.6,unknown,0,0
