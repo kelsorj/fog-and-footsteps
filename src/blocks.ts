@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607012011',
+    image: 'dillerlab',
+    title: 'Diller laboratories',
+    note: 'Deep shades and a tall core flank the stepped glazed wing along Third.',
+    id: '0000622',
+    shot: '734070799622928',
+  },
+  {
+    code: '060750607012011',
+    image: 'dillerend',
+    title: 'Diller at Mission Bay Boulevard South',
+    note: 'The north end steps down over a recessed brick base.',
+    id: '0000622',
+    shot: '1177154174245394',
+  },
+  {
+    code: '060750607013015',
+    image: 'owensentry',
+    title: '1700 Owens entrance',
+    note: 'A projecting glass corner, canopy and recessed doors face the intersection.',
+    id: '0000575',
+    shot: '747447008080573',
+  },
+  {
+    code: '060750607013015',
+    image: 'owensdock',
+    title: '1700 Owens loading deck',
+    note: 'The low loading deck sits in front of a splayed glazed wing.',
+    id: '0000575',
+    shot: '790628223463049',
+  },
+  {
     code: '060750607012014',
     image: 'friendwalk',
     title: 'Gene Friend Way',

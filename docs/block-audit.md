@@ -202,6 +202,20 @@ For each linked node, record the result of the visual corner and crossing review
 | Green to Vallejo between Battery and Front | 1,605 | 6 | Compared 31 views on four streets and checked 119 survey tiles. Six buildings passed all five checks. |
 | UCSF Medical Center south of 16th | 1,605 | 0 | Compared 22 street views with the rebuilt medical center. A separate view centered on a neighbor was excluded. |
 | Mission Bay housing and Gene Friend Way | 1,605 | 0 | Checked 17 views from three sides and the paired steel sculptures. Removed the non-vehicular connection from both road tiles. |
+| 1700 Owens at 16th | 1,605 | 0 | Rechecked three views along 16th against the glazed corner, loading deck and entrance. |
+| Diller Building on Third | 1,605 | 0 | Compared 17 Third Street views, including both corners. Checked the roof steps and projected upper floors. |
+
+## Diller Building on Third
+
+At the [Helen Diller Family Cancer Research Building](http://127.0.0.1:5175/blocks.html#060750607012011), horizontal sunshades, a recessed entrance and a stepped glass wing replace the repeated window grid. The roof profile follows the elevation survey.
+
+Diller laboratories ([before](../public/audit/changes/dillerlab-before.png), [after](../public/audit/changes/dillerlab-after.png)) · Diller at Mission Bay Boulevard South ([before](../public/audit/changes/dillerend-before.png), [after](../public/audit/changes/dillerend-after.png))
+
+## 1700 Owens at 16th
+
+At [1700 Owens](http://127.0.0.1:5175/blocks.html#060750607013015), the glass entrance and the low service deck replace a stock apartment facade. The 16th Street views retain the matching wall photographs.
+
+1700 Owens entrance ([before](../public/audit/changes/owensentry-before.png), [after](../public/audit/changes/owensentry-after.png)) · 1700 Owens loading deck ([before](../public/audit/changes/owensdock-before.png), [after](../public/audit/changes/owensdock-after.png))
 
 ## Mission Bay housing and Gene Friend Way
 

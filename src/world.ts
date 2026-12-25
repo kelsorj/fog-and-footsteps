@@ -153,6 +153,7 @@ import { stairGardens } from './stairGardens'
 import { polkPacificPlan, polkPacific } from './polkPacific'
 import { hydePlan } from './hydePlan'
 import { weillId, weillSolids } from './ucsfWeill'
+import { owensCorner } from './owensCorner'
 import { ucsfNorth } from './ucsfNorth'
 import { vanNessCabinet, vanNessCabinetPlan } from './vanNessCabinet'
 import { vanNessStops, vanNessPaint } from './vanNessStops'
@@ -429,6 +430,7 @@ import { pacificTrees, pacificCanopies } from './pacificTrees'
 import { ucsfMissionHall } from './ucsfMissionHall'
 import { ucsfHousing } from './ucsfHousing'
 import { ucsfMedical } from './ucsfMedical'
+import { ucsfDiller } from './ucsfDiller'
 import { ucsfSouth } from './ucsfSouth'
 import { ucsfWest } from './ucsfWest'
 import { davisGarage } from './davisGarage'
@@ -984,6 +986,13 @@ function architecture(
     id === '0002297' && p[0][0] === -9165.52
       ? sloatGarden(batch, near)
       : pineJones(batch, item, near) ?? goldmanClub(batch, item, near, entry.owned) ??
+        (id === '0000575' ? owensCorner(batch, item, near, (key, source) => {
+          const face = faces[key]
+          const i = Number(key.split('-')[1])
+          if (!face || face.photo !== source || face.reviewed || !matches(face, p[i], p[i + 1])) return false
+          if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x547989)
+          return true
+        }) : undefined) ??
         ucsfNorth(batch, item, near) ??
         vanNessCabinet(batch, item, near) ??
         polkPacific(batch, item, near) ??
@@ -1067,6 +1076,7 @@ function architecture(
         ucsfMissionHall(batch, item, near, entry.owned) ??
         ucsfHousing(batch, item, near, entry.owned) ??
         ucsfMedical(batch, item, near, entry.owned) ??
+        ucsfDiller(batch, item, near, entry.owned) ??
         ucsfSouth(batch, item, near, entry.owned, near && id === '0000033' ? { walker: world, colliders: entry.colliders } : undefined) ??
         ucsfWest(batch, item, near) ??
         davisGarage(batch, item, near) ??

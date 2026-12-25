@@ -590,8 +590,8 @@
   },
   "060750607013015": {
     "name": "Laboratory frontage near Owens",
-    "checked": "Three views show seams in the existing image panels and a missing corner of glass.",
-    "open": "Check base ventilation, end walls, glazing, entrance recesses, service paths and crossings.",
+    "checked": "Three views show seams in the existing image panels and a missing corner of glass. Rechecked three views along 16th against the glazed corner, loading deck and entrance.",
+    "open": "Check the west end, base vents, service paths, signals, red pavement and crossings.",
     "evidence": "https://www.mapillary.com/app/?pKey=1199119695315814"
   },
   "060750105001006": {
@@ -599,5 +599,11 @@
     "checked": "Compared 31 views on four streets and checked 119 survey tiles. Six buildings passed all five checks.",
     "evidence": "https://www.mapillary.com/app/?pKey=3167849293525837",
     "open": "The upper wall at 69 Green is behind trees. Measure the Front Street warehouse steps and check the corners."
+  },
+  "060750607012011": {
+    "name": "Diller Building on Third",
+    "checked": "Compared 17 Third Street views, including both corners. Checked the roof steps and projected upper floors.",
+    "evidence": "https://www.mapillary.com/app/?pKey=734070799622928",
+    "open": "Check the west elevation and service entrances. Signals, red lane markings and crossings need further work."
   }
 }

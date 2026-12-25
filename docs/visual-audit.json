@@ -436524,7 +436524,12 @@
       "yaw": -0.8243198961519931,
       "view": "Mission Bay toward the lab at Owens (856.87, 3003.22 m)",
       "note": "Photo panels stop abruptly at an end wall with generic windows.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-gladstone-mb575sw",
+        "model": "20189f486fcb1b36a28af3ed94d973cb87ce11fc6a03f6d014737129d350ffe8",
+        "note": "The low loading deck sits in front of a splayed glazed wing. Red pavement and bollards still need review."
+      }
     },
     {
       "id": "0000575",
@@ -436537,7 +436542,12 @@
       "yaw": -1.5065910377898801,
       "view": "Mission Bay toward the lab at Owens (907.11, 3004.95 m)",
       "note": "Trim the spurious strip of apartment windows through dark vents.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-gladstone-mb575s",
+        "model": "f149af72388b5cf46b939373cdc21d6db22cca138c513c873e839315188e143e",
+        "note": "Horizontal glazing and a solid return replace narrow strips of isolated openings. Check the louver spacing."
+      }
     },
     {
       "id": "0000575",
@@ -436550,7 +436560,12 @@
       "yaw": -2.359673601403484,
       "view": "Mission Bay toward the lab at Owens (974.38, 3003.1 m)",
       "note": "At Owens the glazed corner is missing.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-gladstone-mb575se",
+        "model": "13568958a8ab0f08b414db1f67d6b4cb5fe5d3e7c9be7ae96be91b8a20ab8fa1",
+        "note": "The glazed entry and canopy replace the blue apartment corner. Verify signals and markings."
+      }
     },
     {
       "id": "0001634",
@@ -437805,6 +437820,312 @@
         "note": "The brick corner now turns onto Front. Five door approaches passed and the grade of the Front steps remains unverified."
       },
       "view": "Street view from Vallejo east of the last balcony"
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "f6e26ef7600a961da60a1dcc62484b246a241d2177133e5946bb74160421fd79",
+      "date": "2025-08-20",
+      "photo": "277c08f37d9bff9a474b730c800a4838ae25a23f7eb1452baecdff8e715dd6d4",
+      "model": "78d625e2c482422e737d64dfbdc4fc3d914509aead1f3ad7642dd9153ec0b82b",
+      "yaw": -2.2308333550559754,
+      "view": "Mission Bay toward Diller Building (1339, 2738.94 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl45",
+        "model": "7a064246a6674d9771e274154241946d9124c848c0e6f49c7156bf664764ff29",
+        "note": "The long laboratory wing has continuous sunshades, a taller return and roof screens. Check service doors."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "f4b79e2231a6f9c0505a66113ac26b17d90d553d4ff807a49bc76372da9d45ac",
+      "date": "2025-08-20",
+      "photo": "e0cefba7166b1d90926d52548fff6b267b1fa39fa294099649f582533e5a84bb",
+      "model": "4cead824e4bc1e52cf9667986819554d7a7d1c0876d8d813f87ed3c61e0fc1db",
+      "yaw": -2.3490168930971134,
+      "view": "Mission Bay toward Diller Building (1339.58, 2731.08 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl47",
+        "model": "122ea5d2639a8b41fb7963ae4c67252bfe6875d526b3406fb698aa9bd9e08fd9",
+        "note": "The palm and stepped corner replace rows of small windows. The loading bay needs a closer view."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "b38d19108f4bd3c168f16b1de4c0466879f6fb80493aa6698d50b2d4375b7969",
+      "date": "2025-08-20",
+      "photo": "845d904a42067bb266d9fb5a60e5f4177395d09e02373da5dbb2aecb4b45d8ca",
+      "model": "1a277bc9f321f9a246ea92062f3d4d9897a0ef834da45f0afee5fd771ac23e3e",
+      "yaw": -2.6149291897572646,
+      "view": "Mission Bay toward Diller Building (1340.22, 2723.13 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl49",
+        "model": "ca5badbe4b5705d0a10396ce283d41d642a2c3392c3e141a8e2f892ec02111ac",
+        "note": "Deep horizontal slabs now continue toward the alley. Verify curb and transit markings."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "eb05d08beb303f28b871fe107bb8a6b79bad9421baf2b441d7b97bb6160f41da",
+      "date": "2025-08-20",
+      "photo": "73d07fbf3688374bf527ef94e8438bd578b073247598349398d3d124ec61b0ac",
+      "model": "71da21a21c2a838c012e5c6ad2448f8f6f397b3a725c88b658a7c0a39a77e36c",
+      "yaw": -2.828044940073202,
+      "view": "Mission Bay toward Diller Building (1340.94, 2715.22 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl51",
+        "model": "51dccb62d99470d85e54d7650b0e5d149dc6b02e0839b7c76b2663519ac78e5a",
+        "note": "The return has a projecting shade above the lower wall. The lane markings and corner sign are unresolved."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "8e386cc206ba00b467a23b02823b6b8ad1a28f5f746a85e15ba9ebff68f255c7",
+      "date": "2025-08-20",
+      "photo": "4f2292f9b70ae9eccad10499f3d9d2ed1fdf5a5b172532a80dced6639bbf4bee",
+      "model": "eecb6f940c6bf1abb562245bbc00473292a4c67f85513b87c9be111067fd1ad7",
+      "yaw": -2.8419409269851243,
+      "view": "Mission Bay toward Diller Building (1342.03, 2703.66 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl54",
+        "model": "428c4793e65e1322bed4b185f399725d71278f2a3dee340a5635ccabdbe0012f",
+        "note": "The tower and recessed facade replace the flat generic corner. Check the pale panels and lettering."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "4e8332e2d5e3ed4a987221d248abe026f4e2dd54da6e7084c1f69a5d3b64c6d5",
+      "date": "2025-08-20",
+      "photo": "38dd94b78e4d46ae977877fc94b73601db235f74bde8a66b010b7dddfb31b9c9",
+      "model": "fd75334590c78ecc2c6fffe2d2a78c6b6b1dbc5836d725e1a6762b4e6af2b068",
+      "yaw": -3.02427783547632,
+      "view": "Mission Bay toward Diller Building (1342.97, 2693.65 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl56",
+        "model": "b23bb935be928698a9a8985592fe0c29e8aa763facbd75a2b41d7818a9bfacf8",
+        "note": "The core divides the wings beside the palm row. Confirm the setbacks behind the trees."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "f2f4ccc6b3c92fd1ee2c51a7e17f3377a490bbe0db08674234b68b29cf4d8311",
+      "date": "2025-08-20",
+      "photo": "522d9d5ebc915c2b640a95ed8b78d000b436f3ca6cbe7ac9f948e61df488cfda",
+      "model": "3adb466f23f670b3d6b6b8d3b30b598e8f8bef533fa7980618ad7ad5d3d9fc09",
+      "yaw": -3.1257048762637534,
+      "view": "Mission Bay toward Diller Building (1343.58, 2687.47 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl59",
+        "model": "6e66914654083cd93432122e89cc9e69a15c904288e75cdd3512bc700014c083",
+        "note": "The recessed entrance and strong verticals are now present. Check signals and the boarding island."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "bb99c7757f5a14a04f4753ee21c8b9f936a039ba5db5d7626bb130975f6b6d82",
+      "date": "2025-08-20",
+      "photo": "ee52b019a57afa4eeadfb91667509a42b8be06932db23cf8ac0ba91515fe5a0b",
+      "model": "b6b675efe87571b32d9c57321e3314298ac2683392bae4f4ac9056aa171eb878",
+      "yaw": -3.0470537609620267,
+      "view": "Mission Bay toward Diller Building (1344.58, 2676.71 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl62",
+        "model": "688d37507635676f6d2bc0f160a2c9892cf454ea8cad6f01deefccedaacc6364",
+        "note": "The shaded ground floor and palms now frame the doors. Verify the lobby depth."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "dd3034436aff6d5763749e2ee7ca53c8c0c17e1b0fc7cdd8d5a876fe60a6643f",
+      "date": "2025-08-20",
+      "photo": "e8764be181eee4a53069f899183d1306c9cdcac07cc0342dc55334c51331869b",
+      "model": "307051d0292e53f1d70a899cec42bc754cb8984491589888246d114c9f0516e7",
+      "yaw": -2.9662648181295515,
+      "view": "Mission Bay toward Diller Building (1345.58, 2666.24 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl65",
+        "model": "c9d1bea908e27d705bd12bd36f12792840e2b3c0177ad5780279baac7bacb24a",
+        "note": "Long glazing bands replace the uniform apartment windows. Trees obscure part of the base."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "9d591a84e938e511dfd491b887a6cbadce44f5204d2f692fa0953d7779fa5a6f",
+      "date": "2025-08-20",
+      "photo": "3c2dcce61c543f2703f41ae449b06dc60d9582f7e1ca6d240ec7aaed7ef96e4a",
+      "model": "ce9d58a413caad6516eb8ca91c577c59a0e9bd133640760be34d20277367cf9e",
+      "yaw": -3.0073919027320164,
+      "view": "Mission Bay toward Diller Building (1346.59, 2655.86 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl68",
+        "model": "29f836d464b2652a6b5498e0e9791ce079f58246b46a02c1a5fe267d3e7b5ab1",
+        "note": "Glazing extends above the brick ground floor. Review tree placement and brickwork."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "8287fdcaf1d2deb0da0414cb6b6e92cfb900f3f4ece3cd08a197d4fe978ee66a",
+      "date": "2025-08-20",
+      "photo": "3972e5437b652fdb248c8b4aea480cea6b9cb35e26636f35d316233d145afa98",
+      "model": "a25be52fe21341bc34a315d119bd3f4aed9efe98a221a646dccbe0f9dc115c86",
+      "yaw": 3.0332728009522882,
+      "view": "Mission Bay toward Diller Building (1347.53, 2645.68 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl71",
+        "model": "00c44608905823ebcb7ef06250ee50ee3b9a9a72a0caebfb812415ee087e4b9b",
+        "note": "The brick return now has narrow openings under ribbon glazing. Check openings behind foliage."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "c5472eed7ea8d186634d9a59b6047c72cbbcf24273b889d0db8e579a01ba4eae",
+      "date": "2025-08-20",
+      "photo": "2ba86f7cd5d5168eeed556f601eae0c277adc39ee8bf16f1a6898040ddcfb8e2",
+      "model": "21a2c8b033608937ce256067c9f24605ebefd6aebe39810114c020ec6ef0fef8",
+      "yaw": 3.0668308098642014,
+      "view": "Mission Bay toward Diller Building (1348.44, 2635.72 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl74",
+        "model": "146bda47640afe771a39b80937ef536e5b95557a286469f8ca383572876d7126",
+        "note": "The upper levels step down toward the boulevard. The lane markings and signal poles differ."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "b1a1258c6f587c5afe7c91217c6d2abc20a70eacdca59c5be19653d7b9df4cd2",
+      "date": "2025-08-20",
+      "photo": "e523be733caa142eaeba822b1a7fac8a1e0d649ec06ef554b357a43264e6a7ce",
+      "model": "41e303e489e82ac45fd1c015e36f2834a0fab6034c5e33045936ff1231d2194f",
+      "yaw": -3.050473592394358,
+      "view": "Mission Bay toward Diller Building (1349.38, 2626.05 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl77",
+        "model": "b170f949cb2aa34254a267b35f67907a870ede80de887115826b3bea25d22d22",
+        "note": "The projecting floor now shelters the base at the corner. Crosswalks and transit markings are incomplete."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "7a5830c23cd3711fbeeae03f6cf51c64968c58720348d3316c283ac13cd8cef3",
+      "date": "2025-08-20",
+      "photo": "6de0655ec102a4fbc8923b6db32456a0128c48ca0fbc7953ef28169fa8fea4f0",
+      "model": "2f7d11924673c4b2664cf6b7939f499cbba06063ac00da7867d06f94cc32f17a",
+      "yaw": 2.7310656178372077,
+      "view": "Mission Bay toward Diller Building (1350.27, 2616.26 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl80",
+        "model": "fb0b0daec3b3443f39c882bc226e19bf6a0320e7a1180ac7cf0f8ab55b63a2a7",
+        "note": "Successive setbacks follow the north end of Third. The corner is missing signals."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "2a32b10c48f5f6e31284facbc0bfcb26a5ba051b4ecf64a4188961e4a21b12c5",
+      "date": "2025-08-20",
+      "photo": "a7798fc073b64a65f3d8b0ab2f3d1cb9bbfcd5e19aa99788a458d32e625baab2",
+      "model": "b78f04d88ba851a934b8c15eb06cb6ebb19ca336c7bb34fe4c6bae0f4f503808",
+      "yaw": 2.723321298381632,
+      "view": "Mission Bay toward Diller Building (1351.46, 2602.46 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl83",
+        "model": "13cf86fb816a1adb7aeacba45f2d40810d405ed1cb785ed7c0e57062cdad8382",
+        "note": "The glass and metal facade steps back by the intersection. Check the ground floor from the boulevard."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "677a81c96385295aa5901acae6a7e9095aa9ee7c030c93a8ee8167f356a0abdc",
+      "date": "2025-08-20",
+      "photo": "2ddd2db69aca39dd81eb0db3dc23f0b6e9d2e6acad7986f9dbf51e5615bc0020",
+      "model": "d5c7d7ee20d67e12cd1a76d5dbe762ea8400fda6a75dcc9d7790833381dd4786",
+      "yaw": 2.3755622091568975,
+      "view": "Mission Bay toward Diller Building (1352.68, 2587.79 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl85",
+        "model": "2826890552f2aefe929f12004ecfb6a40f360443794e68e2500aee74a9b2cc41",
+        "note": "The longer wing and lower projecting corner appear separately. The adjacent site is unresolved."
+      }
+    },
+    {
+      "id": "0000622",
+      "segment": "15019101",
+      "baseline": "f7d9ef86d8bbc7f083db27bafa5e101a97cbe9e2",
+      "source": "27688e9ef9e8dbfb9df8fa8ac3d2767afd50bad38d1dda7c0d2c0d2aef9af309",
+      "date": "2025-08-20",
+      "photo": "ddb244542e3cb27e222ace72879c0237a9cc4cbbc5edbc4d92b4fad2c71a2ee0",
+      "model": "034d8700940c41345302bc506e30084cc584bd0452722213978d4ea31b34fa08",
+      "yaw": 2.2861633534003714,
+      "view": "Mission Bay toward Diller Building (1353.86, 2573.07 m)",
+      "note": "A uniform apartment block replaced the stepped laboratory wings and horizontal sunshades on Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfdiller-mgl87",
+        "model": "2bd85cd44e5259933e583f82ad5981cb19a0d0329f80a1d3f3ad74b5160c60ea",
+        "note": "The stepped roof replaces a generic block. The west facade and equipment need other viewpoints."
+      }
     }
   ]
 }
