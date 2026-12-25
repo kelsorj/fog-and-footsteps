@@ -1,5 +1,5 @@
 {
-  "inspected": "2026-12-24",
+  "inspected": "2026-12-25",
   "baseline": "e229b5fe89e8e162b4a6ffb3848926353e348091",
   "wallCatalog": "1797608021223536884",
   "entries": [
@@ -436377,7 +436377,12 @@
       "yaw": 0.8978163787375721,
       "view": "Mission Bay toward the UCSF hospitals and Gateway (1160.23, 3017.18 m)",
       "note": "Gateway glass overhang and roof shade are missing.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-mb36nw",
+        "model": "570ca6bebb489c01e7fe9f89bf0a80dd9b96a81009b4cf596bfacba06aa61bae",
+        "note": "Green horizontal strips and a recessed wall now turn the Gateway corner. The entrance signs and traffic lights differ."
+      }
     },
     {
       "id": "0000036",
@@ -436390,7 +436395,12 @@
       "yaw": 1.5978632001598445,
       "view": "Mission Bay toward the UCSF hospitals and Gateway (1200.63, 3019.73 m)",
       "note": "The upper glass projects over a planted setback. The game places a dark grid beside a vacant parcel.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-mb36n",
+        "model": "ea3ce1c666bc1637491f7a303bfa629a6e6e253123ee518d8d128dead9a5833c",
+        "note": "The glass projects above a planted base. The western wall has too few visible mullions."
+      }
     },
     {
       "id": "0000036",
@@ -436403,7 +436413,12 @@
       "yaw": 2.587982698442496,
       "view": "Mission Bay toward the UCSF hospitals and Gateway (1300.3, 3023.82 m)",
       "note": "Large projecting glass Bakar wing at 16th and Third is missing.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-mb36ne",
+        "model": "89966bb18e24846188dc48b68c266fef6e8dad1aca41c2b851ae3448c0ef3e7b",
+        "note": "The Bakar wing now fills the vacant corner with finned glass over a recessed base. Recheck the projecting sign, cycle lane and signals."
+      }
     },
     {
       "id": "0000036",
@@ -436416,7 +436431,12 @@
       "yaw": 2.9064377762265377,
       "view": "Mission Bay toward the UCSF hospitals and Gateway (1284.42, 3177.92 m)",
       "note": "Foliage obscures the low hospital facade, which should include green glass.",
-      "finding": "partial"
+      "finding": "partial",
+      "recheck": {
+        "revision": "mb-ucsfmedical-mb36e",
+        "model": "0d08c9dd845b85b73f38c46f3bbb431d4d376d6a792148291b70575dfb399321",
+        "note": "The tree still obscures much of the medical wall. Only the lower green glass and pale cladding can be compared."
+      }
     },
     {
       "id": "0000036",
@@ -436429,7 +436449,12 @@
       "yaw": -2.5003097582662814,
       "view": "Mission Bay toward the UCSF hospitals and Gateway (1276.8, 3293.15 m)",
       "note": "A pale wall and campus sign replace the continuous dark glass here.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-mb36se",
+        "model": "da8004ff8f54217236956f6e207b5bc5880d1ca45c4c5d97420ec2c56fc9cc12",
+        "note": "A pale wall return and freestanding medical center sign are visible. The eastern wall and sign sit at a different angle."
+      }
     },
     {
       "id": "0000036",
@@ -436442,7 +436467,12 @@
       "yaw": -1.5435615918966268,
       "view": "Mission Bay toward the UCSF hospitals and Gateway (1202.97, 3300.81 m)",
       "note": "Trees obscure the south wing. Check the continuous light cladding and trees.",
-      "finding": "partial"
+      "finding": "partial",
+      "recheck": {
+        "revision": "mb-ucsfmedical-mb36s",
+        "model": "e6f957ca202b44653a4afd16decc71f46f1fed67d6a4c5629d9f340c75855a94",
+        "note": "A low glazed wall and trees replace the south grid. Dense foliage hides the upper portion in the reference."
+      }
     },
     {
       "id": "0000967",
@@ -436533,7 +436563,12 @@
       "yaw": 2.7141924644903823,
       "view": "Mission Bay toward Mission Bay housing (1341.66, 2707.47 m)",
       "note": "Pale ochre and white wings meet the tree-lined corner.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1634",
+        "model": "d5219a7d9300073dbc8fa3b53ceaee3d9790f81710aef43b837cb274f17fdd33",
+        "note": "The ochre UCSF Lane wing now has a projecting roof, glass bays and tall piers over a shadowed shopfront. The Diller building across the lane still appears as housing."
+      }
     },
     {
       "id": "0004350",
@@ -436546,7 +436581,12 @@
       "yaw": -3.105289742542748,
       "view": "Mission Bay toward Mission Bay housing (1336.49, 2766.18 m)",
       "note": "Bright east tower has white panels, palms and a deep base.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb4350",
+        "model": "f73d40624e3708620b44027bc875ba163a5ec8a19b6f37a2ee5e95bf125153e3",
+        "note": "Horizontal sunshades and groups of pale windows now rise above the palm-lined glass base. The delivery truck hides some of the reference storefront."
+      }
     },
     {
       "id": "0001629",
@@ -436559,7 +436599,1212 @@
       "yaw": -2.3937867497549634,
       "view": "Mission Bay toward Mission Bay housing (1329.66, 2824.77 m)",
       "note": "The south wing should have ochre strips with a strong shadow at ground level.",
-      "finding": "mismatch"
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1629",
+        "model": "341888b75dd663fc8abe283689fff0f710e815b487ff329f6c830bc73559410a",
+        "note": "Four projecting bays now interrupt the ochre facade above shaded shops. The tower partly occludes this view and the crossing layout still differs."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "dbc729fdff5cc988da8810d7aa9971ebe6fea6d40ce9e16e838b8d84a7497a52",
+      "date": "2025-08-18",
+      "photo": "f6d10ec9c16d08aa9eb5fac16474294c79be10d7c982a1dfdefe5eee8c86f3cc",
+      "model": "78a5b5ff9569cae02af6524060f0a062c385519aebe004832cd4adbb75cb5691",
+      "yaw": 0.7567408407508031,
+      "view": "Mission Bay toward UCSF Medical Center (1139.43, 3015.75 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-atfourth",
+        "model": "32a55790df7383ea7403d2c1b93b2fd2a0666185aaf5066ba0d48ccac6a5d1b2",
+        "note": "The corner now includes the Gateway tower and a sheltered entrance beside a distinct pale hospital facade. The entry sequence needs direct imagery from Fourth."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "3fe305343567120d3099fc5ee5ab33a328ee42e17d8979ac4aa782fcd72db5e0",
+      "date": "2025-08-18",
+      "photo": "775c3df69e573c849517a91f69157930003dfcd0cce621ba320c9919091abc12",
+      "model": "7671c9b94276c6d557487e4af35dbbbcc6216d7d330e6032942013c1e5672c44",
+      "yaw": 0.604965205463246,
+      "view": "Mission Bay toward UCSF Medical Center (1173.09, 3025.17 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-front",
+        "model": "d0d3a4a0d7ca208b8f3a82af327b708d105ffe7ccc9337ee794fe58116b4bad7",
+        "note": "The projecting green glass corner replaces the uniform grid. Low planting and the planter height differ."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "0db052ca5003835e59cb4cb464fb03a82ca2f11c65d8ded279166e3f67892d66",
+      "date": "2025-08-18",
+      "photo": "09028e4799752a827c2f13c1b1b9a167f920e86af9e2d9c5d1ae5b6ad495ec34",
+      "model": "67b62cdb5a540dfc73382b8b1b141f6960d35e9c3f420b7b298ebe42974bede1",
+      "yaw": 0.7773947771487971,
+      "view": "Mission Bay toward UCSF Medical Center (1193.33, 3026.69 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-projection",
+        "model": "6c03d809f6e9866b771e0d55902fe008844d2efeb241bf18097c2a429e446db1",
+        "note": "A dark reveal and cantilever now mark the building junction. The stair beside the service entrance is missing."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "457fc8d2a7d63d61771d5fe1b9977c40bbb6b34bd143cd7bbcb82314e9dac74f",
+      "date": "2025-08-18",
+      "photo": "85e889c311a14dbe210789f5088fe819612e882654d0deab2da2a5188a662cb2",
+      "model": "f00dec8962ac73aaeef960d5b87d17bd1ad4cbc82aea1c269054b390439598b8",
+      "yaw": 1.6866863453603513,
+      "view": "Mission Bay toward UCSF Medical Center (1243.88, 3021.67 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-center",
+        "model": "a90b759500c9e484b1106c5848a9645d8ca15bd653b8f9843a29c2f4d7eefec2",
+        "note": "The sloping glass base now spans the planter and reveals the lower wall. The pedestrian railing is absent."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "99ac9bc52df7be703e4c780c8c8accb3fe614f275b8a1ef6ff658bc3502b9f19",
+      "date": "2025-08-18",
+      "photo": "4b45741f5abf9268c4e83c8dc5693d123c2d8d63639888759dcfff2499de6eb8",
+      "model": "d2245a552c17da0c9d0940d4cf27be7100c3ab0786e5a864a9d0046e002d94c2",
+      "yaw": 2.609914901496393,
+      "view": "Mission Bay toward UCSF Medical Center (1259.18, 3022.25 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-towardwest",
+        "model": "665cc5cc68260cad3a302ec7a4d1a353841bc13d27dc01fb93e45779305d7a8e",
+        "note": "The extension meets the taller glazed corner. Verify the upper edge of the fins and the painted transit lane."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "687f5bdedd5edd9a962569f65ec92c803fbfd87986b40c2bd140b120abe94e18",
+      "date": "2025-08-18",
+      "photo": "9b27d87ecdb75860efa240f681eac70b2895436f3439e56aff4b6167448dd4d3",
+      "model": "a51f9f26445e80d26802de5f7aeee0989f952a632338490f2e3cc4e70e566f86",
+      "yaw": 2.2576762185894026,
+      "view": "Mission Bay toward UCSF Medical Center (1285.21, 3023.26 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-corner",
+        "model": "3e17451e1fc60968fef6bf33f13bf8606ca7170feca99928c39b019159713eef",
+        "note": "UCSF signage now projects beneath the glass corner. Check the size and second line of lettering."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "6bb394a97f61a007b0fedc84ceac1dda301723b370349868bcee2c699e112b84",
+      "date": "2025-08-20",
+      "photo": "bed0306dff0ba0d7bf7be1a301ed087080bc11fa854ed5479384250c45b41792",
+      "model": "3386064f1eafae4f1e9c808a8171bedf64474cfb7aafa089052635c59ba232a3",
+      "yaw": 3.0773487645419864,
+      "view": "Mission Bay toward UCSF Medical Center (1311.41, 3058.95 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-face",
+        "model": "df5bcb9790c26ae9163db626cf922638a7cf1c2d453ab885da8e4b846bd5dfdf",
+        "note": "A red return, pale core and an east glass wall now face Third. The palms and sidewalk furniture need closer comparison."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "2763329c2237c2c3653b7e05c9a3013b8b78c67eeaa87f3945274275e4508428",
+      "date": "2025-08-20",
+      "photo": "d9ae6398ab25f7d9bf2591aaa72b019ad7932bebafb69e0a9a3421bedc55e542",
+      "model": "d5cecd08189856b8da58c30aeaf875696783dc7585c2970b553e25c59c176e03",
+      "yaw": -2.7661881180877215,
+      "view": "Mission Bay toward UCSF Medical Center (1309.89, 3080.42 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-upper",
+        "model": "2324ddad4135cb070d9992f5dc2a28b690df722414cc0862c650e56780a6845c",
+        "note": "The tall glazed mass now rises beside its neighboring Energy Center. The white core width and lower planting differ."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "a3f8954d3fe3a1855fec7ac6832e4ca77eed5d48c2a0640b11481442803fc9e9",
+      "date": "2025-08-20",
+      "photo": "aade3c0c4d6759614e5785c10f69d4a767c02615064ae28b1a47e5e34c1bf8e9",
+      "model": "a97ea5138d5a9169428d6252a82f0ff4a772b2558ee92b9ee29cebb9e7566141",
+      "yaw": 3.0932212799416314,
+      "view": "Mission Bay toward UCSF Medical Center (1300.23, 3189.52 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-third",
+        "model": "f936b46d4a912b670b2e834ee307ad115d5323083723c16f851913cf0051cedf",
+        "note": "The adult hospital has a glazed end behind palms. The panel grid, landscaping and street rail markings are simplified."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "ef060db410aaf6207bf8a9af2d8a62182972296a67cf062ae7669a2e3a6f00bf",
+      "date": "2025-08-20",
+      "photo": "b9cb29861503e2af2b6252179076f843446c89defc20765fdbb6262aea5115e2",
+      "model": "41fcff33ee1d9e64bd50c5d236d68dd8fd0799ebe8d4ededb430f8f99922ed94",
+      "yaw": -2.6593961935132517,
+      "view": "Mission Bay toward UCSF Medical Center (1299.26, 3220.4 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-strips",
+        "model": "b136ce443ed218e879acc0839d248b35a0826cdbf09663c6f11677a60279d71e",
+        "note": "The low connector returns between the two glass wings. The sloping upper garden and foreground palms are approximate."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "a41819646a49b19f7c6bf6a56ed977b54828ada87cc4b53efb426ac9c266db92",
+      "date": "2025-08-20",
+      "photo": "f8ef8baf7b2b3d1b699b20c7ffb0df4323f9bff2d0a49fad82885c6c6d96136f",
+      "model": "6efd5a70a73e3b6908706e57e68a944386ca7156d52fe6312dfb5b65db3abb74",
+      "yaw": -2.640686794687699,
+      "view": "Mission Bay toward UCSF Medical Center (1297.92, 3251.71 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-southwing",
+        "model": "1ee6329115945941d040528f679fd2338c40cda2137df4af0b3337662421006b",
+        "note": "The station sign obscures the reference. The corner wing is now pale with blue-green glass, but station fixtures are missing."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "aeed2ae71db0a98b90f31c6d25673c5632289d4de6c5948a083f8f7d0b97f1e0",
+      "date": "2025-08-20",
+      "photo": "4e135f6100a891d0f13a17a8096b0926f5128423722227175d07c7bb02d3124c",
+      "model": "10c9cf075df92cae85069dc0c58db0d549a7347dc2beefe6e11700aad0130764",
+      "yaw": -2.663355502341342,
+      "view": "Mission Bay toward UCSF Medical Center (1296.24, 3273.19 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-benioff",
+        "model": "13b46156efd32f69dbf03bad4db687fc8cb73363325636135d8810fb37066c85",
+        "note": "The platform blocks the lower facade in the reference. Verify the waiting shelter and tree spacing separately."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "e183129fea208b4159a9b5559c8b0dcb1170b74769744e50531691b8687dec0c",
+      "date": "2025-08-18",
+      "photo": "3e45065f0f5a54b2ddeb99828796a0a58e4223e70f3de500260ac26b7a071f5e",
+      "model": "6164d330d87e969d0d570d0836727938063cd74a9d70b5073740e753881278f3",
+      "yaw": -2.4308809949471026,
+      "view": "Mission Bay toward UCSF Medical Center (1239.64, 3302.45 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-emergency",
+        "model": "3d76a20db3bd9045fb8f879e860d6ac9a964f1d4e97b4c58c45bf18173f30ecc",
+        "note": "The low south wing and planted border replace the tall dark wall. The red hydrant and planting beds differ."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "df30bf2db1353d9d5893907efcd601048f928c7c64383f1a0f54d23953969181",
+      "date": "2025-08-18",
+      "photo": "670a7009b9263165b763dcfcc8b891b0199ea9be688f8b22538d90265ef8d302",
+      "model": "eb849dc4a078299c52ff41c8bf39f32a497403c89aeaa178f6b901b58320da20",
+      "yaw": -0.8214119190981819,
+      "view": "Mission Bay toward UCSF Medical Center (1159.65, 3298.74 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-child",
+        "model": "8024b5e40fd243eb15ee37245458cac7727028edf4dd945c291a24df2237d3ef",
+        "note": "Stepped pale walls and trees replace the uniform grid. The dense foreground canopy masks the entrance in the photo."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "85ef56fcc4ae58b8204d4af5870ea1930a91f1a12ad1ca622347daa2daec61fe",
+      "date": "2025-08-18",
+      "photo": "0445d5f7112ba1e3ad2110c92841033b93e88dbbf18b4690e9f90d7b23076819",
+      "model": "b539ec9a77a25a01824bb5c9bb7576a515d81e2a819e8175ac80c67ba592d8e1",
+      "yaw": -0.4077772572473685,
+      "view": "Mission Bay toward UCSF Medical Center (1122.92, 3297.25 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-chopper",
+        "model": "090d8bcfeff8e400b536364c6fdd32d03bd1f7addd8e62c930e2ec9d575d0edf",
+        "note": "The hospital now has a separate glazed west end and a light return. Verify the top overhang and street signs."
+      }
+    },
+    {
+      "id": "0000036",
+      "segment": "697000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "adb87530261eb0586d247b1bd28e992364ea74959112cca58f489b09af7b8251",
+      "date": "2025-08-18",
+      "photo": "7aacce50aee90b70f02a0a4d0d6ea7ce7581422509f4cf83b11d96f0c5b987e1",
+      "model": "2e6740b3dc12c68353911f1700f79bd64bb2a9b9ef37d6303b8cd8c68b305aee",
+      "yaw": -0.8318860204827444,
+      "view": "Mission Bay toward UCSF Medical Center (1114.5, 3296.94 m)",
+      "note": "The generic dark block missed the glass projection on 16th, the stepped clinical wings and their setbacks.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfmedical-approach",
+        "model": "e364a1dac35722a2933f2d9d555a79d648691821cfe6a12214ed7fa1bcae2fe0",
+        "note": "The pale corner and upper windows now distinguish the children’s wing. The upper canopy, logo and wayfinding need more detail."
+      }
+    },
+    {
+      "id": "0001634",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "029220732fa663d785bcf416b6f4351a75c00f7541d981e11cc21e4aa997768d",
+      "date": "2025-08-20",
+      "photo": "6cc796532cdc9e3b0f97b18414caa0a65ea86a57d9fbdde4c7833e0d67894f75",
+      "model": "dd1cead1a53fb615f4149939a69953ad19553355e1d5c83f5b6427259f076142",
+      "yaw": 2.65037185230158,
+      "view": "Mission Bay toward UCSF housing (1343.22, 2691.18 m)",
+      "note": "A single stock window grid obscured the actual bay pattern and roof steps.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1634_60",
+        "model": "9d4233381aa31c505db8d00ba48e3af346149da44826528d4e9f6ffc3f923403",
+        "note": "The corner now pairs a white end wall with a recessed top floor and deep eave. The generic Diller facade opposite cuts off part of the view."
+      }
+    },
+    {
+      "id": "0001634",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "82779b381c19d44bae91441400eeb66b6d754f0e4ddb0dc1af735f475e736767",
+      "date": "2025-08-20",
+      "photo": "af102cc7e7d75072ce3b59058e5c6eb99f4a5765433262cb0552deb9e9229456",
+      "model": "54ab10a3b709ca000c285d0ff9664831b7f27beaae6de29b29b569b1236c48e6",
+      "yaw": 2.890621437733985,
+      "view": "Mission Bay toward UCSF housing (1340.58, 2719.16 m)",
+      "note": "A single stock window grid obscured the actual bay pattern and roof steps.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1634_52",
+        "model": "41768fea44e8617f915ae15c72d80f983f5a26fdc4bd2f8e4f63a4c408f98d60",
+        "note": "A vertical window band now turns the corner above the colonnade. The building opposite still lacks the horizontal sunshades on Diller and the lane markings differ."
+      }
+    },
+    {
+      "id": "0001634",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "06974123b9a2b58dcae40557bbb0fc43b103437a187d2ab6d4f227237238b8ac",
+      "date": "2025-08-20",
+      "photo": "fd8e6d3d5bd8af3c48c42908eb4919989387aa584142ad2ceccf99e13a8fb7bc",
+      "model": "59e9ebf3e9c7eba2fe466376302da40cfbda70b1dae0f5f7517d40af422f0383",
+      "yaw": -3.005485839103635,
+      "view": "Mission Bay toward UCSF housing (1339.28, 2735.01 m)",
+      "note": "A single stock window grid obscured the actual bay pattern and roof steps.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1634_48",
+        "model": "8f6aae8235d3c6e6dbc14d67ee11e358153e674ea45d22b210730af564f5f39b",
+        "note": "The two offset white ends, service opening and palm are visible. Check the lower glazing, which is obscured by a tree in the photograph."
+      }
+    },
+    {
+      "id": "0001634",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "8eb2e425c6d716ffdd31e7401a8c7351d61cffeca7507388cf47a522d259768c",
+      "date": "2025-08-20",
+      "photo": "57ae214a9f2e5687ae7819030a7bd9e4b8039a6508ac533f5bf862894b62857b",
+      "model": "18eb79ffb527d93a31dde989ed339a1dc6896123b0b371cc3194d806cd575aa9",
+      "yaw": -2.634494149197455,
+      "view": "Mission Bay toward UCSF housing (1338.35, 2746.75 m)",
+      "note": "A single stock window grid obscured the actual bay pattern and roof steps.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1634_45",
+        "model": "3309ec3aee1c326021c5e52f971d137b0abb2807010af79d879d9d95a28d7973",
+        "note": "A narrow gap separates the stepped housing end from Hearst Tower. The matching trees, streetlights and Diller frontage opposite need more work."
+      }
+    },
+    {
+      "id": "0004350",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "4c873c6303aa04a066eef747ddc9e1c738fba3967f1ef5a356f6cec2d9c5252a",
+      "date": "2025-08-20",
+      "photo": "a14d32d680437a2ee06da715bd9a11d180186cf2a594c51f614f7553c8dfb457",
+      "model": "dee61a05ff77ff0a31d5582994b5b8a55b601e0fac81fce83b199f4e78567e9f",
+      "yaw": 2.8509739062654065,
+      "view": "Mission Bay toward UCSF housing (1338.66, 2742.83 m)",
+      "note": "The dark building missed the white projecting bays, recessed glazing and the base along Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb4350_61",
+        "model": "260110c71f1d349dde8e4737959d6dedfac554328319aebe4a8ae5aa3f839b3a",
+        "note": "The tower now has a light end panel and a recessed strip of glass along Third. The facade needs stronger shade and the transit wires are missing."
+      }
+    },
+    {
+      "id": "0004350",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "e113513ad1ff69b7007b5b850e582aaf9e4fce69a1f849deeba0afef41b193bf",
+      "date": "2025-08-20",
+      "photo": "28766b899a4e6e60409e5f95048200f36ea98928760ddcb64047ea4674106370",
+      "model": "46865222ed7c1d9502ac983d83a1c424ab764c49db51a0825488eca361e93bfd",
+      "yaw": 3.0238563787409336,
+      "view": "Mission Bay toward UCSF housing (1337.66, 2754.61 m)",
+      "note": "The dark building missed the white projecting bays, recessed glazing and the base along Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb4350_58",
+        "model": "62894dbd5537a924a8094f1209dfe37134328ba4e09098d49934b0f8c72eb13c",
+        "note": "The lower transoms and columns now align beneath the paired windows and glass panels. Palm crowns and the canopy of smaller trees remain simplified."
+      }
+    },
+    {
+      "id": "0004350",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "36d4d7440652acb9483fb4385b80fb8b4360a491f6e5b719e35a69c78598c702",
+      "date": "2025-08-20",
+      "photo": "9815e22843148cf1e1d6a113021c07b0c4461a672dd42e1512bbc382ddc8b861",
+      "model": "6b4d98823a6e06258a7a8df7fbe462b0d8c4d3ec462c592005861f2f55050d0e",
+      "yaw": -2.971286326865261,
+      "view": "Mission Bay toward UCSF housing (1335.33, 2777.7 m)",
+      "note": "The dark building missed the white projecting bays, recessed glazing and the base along Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb4350_52",
+        "model": "5aa2f7a6c57448ec0bae86cd7c988c0bbc76b64ccc843f6df6817a3258143e21",
+        "note": "The tall palms and horizontal fins replace a dark stepped grid. A truck obscures the central entrance and the overhead transit equipment remains absent."
+      }
+    },
+    {
+      "id": "0004350",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "bef7c34cfb0836b0a666ab214ef75e5b1136ad5738b3f808dbb2f441ba57c94f",
+      "date": "2025-08-20",
+      "photo": "7639b48fc77a81b4ffbccfbf5fa40876d7f414ce9d8bbe9042f9727d0ef34567",
+      "model": "e55489c3da51ceb66e48c697fbaaeab989204d14db2528851531b971bc0571d8",
+      "yaw": -2.7028147832601674,
+      "view": "Mission Bay toward UCSF housing (1333.7, 2792.53 m)",
+      "note": "The dark building missed the white projecting bays, recessed glazing and the base along Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb4350_48",
+        "model": "ac2415903b6d705fe091cb3eb4fc54a048782b976e32f82c3609328e08738525",
+        "note": "The narrow windows return on the southern white panel above the plaza. The size and density of the street trees still differ."
+      }
+    },
+    {
+      "id": "0004350",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "ccee0d9a43352e6d0f3903eec4fc8cfae6e45c4d9577fb7285bcf744f4ab033f",
+      "date": "2025-08-20",
+      "photo": "9cb1e94b2856f0b748802453517db4560d0505f086b1f51b067b8a0c9172962f",
+      "model": "0f91a6f74e77e4df7e2abbe781a05d8a10835529d0cf0306af2fcc0503705bdf",
+      "yaw": -2.5231646592172785,
+      "view": "Mission Bay toward UCSF housing (1332.04, 2807.24 m)",
+      "note": "The dark building missed the white projecting bays, recessed glazing and the base along Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb4350_44",
+        "model": "8f25991dfa64b4b1cba535a2917a6d65631c2841bee51a9fd1b3deb556e52e63",
+        "note": "The stepped south end now frames the red entry and the two steel plates on Gene Friend Way. The crosswalk and signal equipment are incomplete."
+      }
+    },
+    {
+      "id": "0004350",
+      "segment": "185207",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "800728d365f94be2a7533df30d7ed28d7aa8de12756012dd7eb6fb49ca6b6047",
+      "date": "2025-08-20",
+      "photo": "90556f5b7c8e81667177a7c9c098e8aae61d4371121584cf7060ec6926ccf48a",
+      "model": "115a26dcb2c686c00ced6c0160887f866523c12401ba7c3c91cac743da5de73a",
+      "yaw": -2.107798586723278,
+      "view": "Mission Bay toward UCSF housing (1329.16, 2828.26 m)",
+      "note": "The dark building missed the white projecting bays, recessed glazing and the base along Third.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb4350_38",
+        "model": "5719f2ae613e10703762a737cad9714a29bca337f6d131f061c1d48fbc3472ba",
+        "note": "The glazed southern bay projects past the lower sand-colored wing. Check the corner canopy, bicycle racks and track paving."
+      }
+    },
+    {
+      "id": "0001629",
+      "segment": "19987000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "cae9b376ae653c67c36c299823325ec4dc43a26fca4c5a44a4b1d3386518aa7c",
+      "date": "2025-08-20",
+      "photo": "aba711a32d75a57bcd429ae4e5d9ea2adfe4438af59c7b3101bf28042414a2f2",
+      "model": "6ae20654f3053931e1a62ef68d0b3c7139f3113dbd9b11c127beb5a7c2cda6c4",
+      "yaw": -2.452697955704781,
+      "view": "Mission Bay toward UCSF housing (1305.03, 2828.61 m)",
+      "note": "Generic punched windows and a roadway occupied the view toward the shops and plaza.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1629_1",
+        "model": "efea8dbf5d30870ebd365ac63ca440d8072866df0b5e9d4f9cb7940178808572",
+        "note": "The pedestrian plaza has a planted strip and a line of seats. The reference trees hide most of the housing and the foreground bollards are missing."
+      }
+    },
+    {
+      "id": "0001629",
+      "segment": "19987000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "7d2ee4fdb912e9f7bfb97d3a6045e62ea006a8d679d9f51edf2013ce394d7007",
+      "date": "2025-08-20",
+      "photo": "6640d12e9876ed94e844515aee5f84ea7f4708169d1a11d6b3bde06216fa5df1",
+      "model": "9aa9eb0209cab6fb3f77da9d8a07327b28fb20f3b6e501fea86a4699560e2078",
+      "yaw": -2.582547470657924,
+      "view": "Mission Bay toward UCSF housing (1306.51, 2817.61 m)",
+      "note": "Generic punched windows and a roadway occupied the view toward the shops and plaza.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1629_4",
+        "model": "2d535fe474b78bd8d0d3fea3fd882c52fe4a973854ce2b53217807d826e9506c",
+        "note": "The shop awnings, tree row and weathering-steel plates now replace the road. The first trees and entrance posts need a closer placement check."
+      }
+    },
+    {
+      "id": "0001629",
+      "segment": "19987000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "d1746b7b99535723bf8e889efecfcff6892ad0cde4d75d1ad4ddb73404aa9d0d",
+      "date": "2025-08-20",
+      "photo": "df2c12cb9319a16b0c737b5bc14daf1b736f392dbf3a0de8efd62945205c4430",
+      "model": "42603ce84089d2b5201d8a3eb207a37ee9d6edb0538f9e185013c02b6a1b79ae",
+      "yaw": -2.6565116969570752,
+      "view": "Mission Bay toward UCSF housing (1307.61, 2809.73 m)",
+      "note": "Generic punched windows and a roadway occupied the view toward the shops and plaza.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1629_6",
+        "model": "5e1a1240bb834c7c42958599cf858e9b001877dbc7cae0c1a8636c149d825944",
+        "note": "The projecting bays and roof cap now face a clear walkway between the steel plates. A signal pole masks the photo center and has no counterpart here."
+      }
+    },
+    {
+      "id": "0001629",
+      "segment": "19987000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "767d3231a94ee1a723219719e79543cec5ad5bd2d5db9ad8cbbc77e7875d9fb1",
+      "date": "2025-08-20",
+      "photo": "0e5cb6e8bc5b97eedbe44edc52af1f05a9f69ed2176953b9e7cd500cea8133ea",
+      "model": "4f788660988a09999c4d22271b43d06c24296be04ed7de0682ea7918e5438a06",
+      "yaw": -2.670589054380325,
+      "view": "Mission Bay toward UCSF housing (1308.84, 2800.76 m)",
+      "note": "Generic punched windows and a roadway occupied the view toward the shops and plaza.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "mb-ucsfhousing-mb1629_8",
+        "model": "80184dc99f60ca4df6ecd07b0c8f43042f7fb97418ec536341af6bed4b785f62",
+        "note": "The stepped corner, glazed base and roof overhang now face the promenade. The canopy and steel bollards at the plaza entrance remain incomplete."
+      }
+    },
+    {
+      "id": "0005250",
+      "segment": "6439000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "e7702b226477bc53829970b52afc3876418eab56614be902e8fb13645a002b8a",
+      "date": "2021-08-11",
+      "photo": "44b7b539ee802f749c43b1e37f31892a0ce0dd9d0344a0b610e73155ee00a9ee",
+      "model": "d21f5a6dd26ad0ca81ef58d26699af797f677b1dc0953c8fe42c9b54ff1740ce",
+      "yaw": 0.369901,
+      "note": "The pale stone wall repeated a regular grid down to the sidewalk. Neither the rusticated gray base nor the separate corner entrances were present.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "green-79",
+        "model": "b95116fb6552342d2d97a3562187a6fea4f841da81513ee04c4392dd8913f85b",
+        "note": "Rebuilt the gray corner with banded lower piers, grouped windows, two separate entrances and a raised roof section.",
+        "registration": {
+          "source": "e7702b226477bc53829970b52afc3876418eab56614be902e8fb13645a002b8a",
+          "x": 817.34,
+          "z": -799.91,
+          "yaw": 0.369901,
+          "recordedX": 814.65,
+          "recordedZ": -800.33
+        },
+        "verification": {
+          "inspected": "2026-12-25",
+          "render": "b95116fb6552342d2d97a3562187a6fea4f841da81513ee04c4392dd8913f85b",
+          "use": "Retail in the city land use record DAGid_75435_20261208. The commercial street frontage has an entry on Battery and another on Green, marked 79. Current retail occupancy was not checked. Camera moved 2.69 m east and 0.42 m south. The 3 sightlines fit within 0.26 m.",
+          "roof": "The 2023 USGS returns place the deck near 19.65 m and parapet near 20.8 m with a small raised roof at about 22.26 m.",
+          "windows": "Long horizontal joints run across the base between taller windows. Three groups of divided windows repeat above the Battery openings.",
+          "doors": "A narrow dark door sits beside the tan building. The Green frontage includes a separate recessed double door near the east end.",
+          "access": "Walked the Battery and Green sidewalks both directions for over 88 m. The two doors and two solid bays each passed approach and retreat checks."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0005250",
+      "segment": "6439000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "1992143f17efce3f06ef5b153993f99379ce6ca77b979344d841ff3e5cc4210f",
+      "date": "2021-08-11",
+      "photo": "2a42d525b8b91349b4bc0a25c9460de9f0c4e141c22fdcbe0bb5ff119097ef09",
+      "model": "62468ad4f1d097483236976f8d005f782cc9d8808fb2cd647f0deb539c46dad6",
+      "yaw": -0.141736,
+      "note": "The pale stone wall repeated a regular grid down to the sidewalk. Neither the rusticated gray base nor the separate corner entrances were present.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "green-79-rustic",
+        "model": "8df31bce92271e865aa970165b1277433d4b0429df445fe5a8651de46f2727e0",
+        "note": "The rusticated base has grouped glazed bays up to a narrow dark doorway beside the tan building."
+      },
+      "view": "Street view from Battery at the gray corner"
+    },
+    {
+      "id": "0005250",
+      "segment": "6439000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "0cdb3a4f43583baf70ddb2a46b6b5fac87a616900cf7f4e16798c3f76682f888",
+      "date": "2021-08-11",
+      "photo": "f98fef392798b7c474578bff03caf61095778285080e8a70a027e92af41808b9",
+      "model": "c7533e9811ae9cd253673eb8d3517d3a9a42a2e00139082ceb3d322cd0c186f9",
+      "yaw": 1.699891,
+      "note": "The pale stone wall repeated a regular grid down to the sidewalk. Neither the rusticated gray base nor the separate corner entrances were present.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "green-79-dark",
+        "model": "f0059a2861a2e40e63fa3244117ad1fcf1c84c8d7f63ac6bbb1ab71c86158022",
+        "note": "The inset doors marked 79 adjoin the paired brick arches. The trees cover much of the upper street frontage."
+      },
+      "view": "Street view from Green near the trees outside 79"
+    },
+    {
+      "id": "0005563",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "69c13a50d373855f1dbf5225473bfa12917730c2997641051e50c1613d9c8f2f",
+      "date": "2022-06-09",
+      "photo": "b51c6edb308a0b7e440d01156fca6090711856552da1f9bbf9362d95dcc986a8",
+      "model": "2b820522f96a48effe69f22a222e664c9d55a522600beba96ccea05f0cb58547",
+      "yaw": 0.112541,
+      "note": "The tan street image ended abruptly at a dark corner and the recessed glazed door and fire escape lacked depth.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-coffee",
+        "model": "b7396f1f44925fc609e51d1ab8d6fdb669b0975730249f25692679e4a09bd4db",
+        "note": "Rebuilt the tan storefront, recessed doors, coffee sign, projecting balcony rails and raised roof behind the front wall.",
+        "registration": {
+          "source": "69c13a50d373855f1dbf5225473bfa12917730c2997641051e50c1613d9c8f2f",
+          "x": 816.95,
+          "z": -782.47,
+          "yaw": 0.112541,
+          "recordedX": 814.96,
+          "recordedZ": -782.89
+        },
+        "verification": {
+          "inspected": "2026-12-25",
+          "render": "b7396f1f44925fc609e51d1ab8d6fdb669b0975730249f25692679e4a09bd4db",
+          "use": "Office in the city land use record DAGid_75436_20261208. The office parcel has a historical Coffee Roastery sign on the photographed ground floor. The 2022 sign does not establish current tenancy. Camera moved 1.99 m east and 0.42 m south. The 4 sightlines fit within 0.06 m.",
+          "roof": "The 2023 USGS returns put the street deck around 21.51 m. The taller rear mass rises to about 27.12 m, with a smaller step near 24.54 m.",
+          "windows": "A broad center window is flanked by narrow storefront bays. The upper double windows have pale trim and the right-hand bay has fire escape landings.",
+          "doors": "A dark glazed opening sits below the brown sign at the southern end and is set deeper than the other ground-floor bays.",
+          "access": "Approached the storefront on three lines including the south recess and backed out over 8 m. Walked Battery both directions for over 88 m."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0005563",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "4cf5dc92fe392c68271bb636378dda1efe99212bc0f6899bb9a3dab052898da2",
+      "date": "2025-08-20",
+      "photo": "cf2c7732cc0bd95eeddf319223d83c3a7fc4d15196853c0b3c04ac6362c09ec7",
+      "model": "94599db4bb781b857e39b037bc798ebc95729e02228a063d3e4f978e3b87c7a3",
+      "yaw": 0.532366,
+      "note": "The tan street image ended abruptly at a dark corner and the recessed glazed door and fire escape lacked depth.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-coffee-cafe",
+        "model": "324ab5fbe20a58aabf635ed4bbb5071ce86c6b717a04c061940b643589a95897",
+        "note": "The broad center window and deeper southern opening meet the real sidewalk grade. A tree hides part of the northern glazing."
+      },
+      "view": "Street view from Battery northwest of the coffee sign"
+    },
+    {
+      "id": "0005563",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "b369f947b986f57fdaaec15493b5f710f5ade8eb9ff807f93f885404168eae27",
+      "date": "2021-08-11",
+      "photo": "fc83fa7041aaf7879ca3c01a56c4ef83809426fcb6b7a260daa68e036471a92c",
+      "model": "e3e75cb3f0832b067ec41473804f5a4724182782bf3e3a966af67f37f0e98e8d",
+      "yaw": -0.450439,
+      "note": "The tan street image ended abruptly at a dark corner and the recessed glazed door and fire escape lacked depth.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-coffee-exit",
+        "model": "87607ff815a193b1c94b7431b55e5e60a657cafde901c10a50e9a73f6e375bb4",
+        "note": "The dark recessed opening under the coffee sign and projecting pale balconies now line up with the adjacent office."
+      },
+      "view": "Street view from Battery south of the fire escape"
+    },
+    {
+      "id": "0004911",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "76d583de3d5f6dd7e7baabf749e22dc1c42e3a5eaadd2210c942f8e0a0d3db7d",
+      "date": "2025-08-20",
+      "photo": "d5cb44c19d8dd71a05b1fbc44cb072243be4186fee6619f0073ca650f12f063d",
+      "model": "f231b39124b3dc2df363e45922a73f325f4ba24edc86440e8c7cde6d7b4d0cb2",
+      "yaw": 0.272149,
+      "note": "A light-colored solid base cut across the photographed ground level and blocked the lower opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-940",
+        "model": "5c42790a1ba40d1c6fc7cc42a65aafb77d03fbda68cca3e72c84fdbc675cb9eb",
+        "note": "Removed the false plinth and added the inset opening, four upper bays, lighter top floor and rear roof steps.",
+        "registration": {
+          "source": "76d583de3d5f6dd7e7baabf749e22dc1c42e3a5eaadd2210c942f8e0a0d3db7d",
+          "x": 817.71,
+          "z": -770.43,
+          "yaw": 0.272149,
+          "recordedX": 815.38,
+          "recordedZ": -770.87
+        },
+        "verification": {
+          "inspected": "2026-12-25",
+          "render": "5c42790a1ba40d1c6fc7cc42a65aafb77d03fbda68cca3e72c84fdbc675cb9eb",
+          "use": "Office in the city land use record DAGid_75434_20261208. The office frontage has an address above a broad dark opening and a separate adjacent storefront to its south. Camera moved 2.33 m east and 0.44 m south. The 4 sightlines fit within 0.17 m.",
+          "roof": "The 2023 USGS returns place the broad roof near 20.95 m with a small step near 23.44 m. The adjoining taller roof tapers along the north end.",
+          "windows": "Four separate dark windows make up the middle row. The upper tier has wider banks of divided glass above a light belt.",
+          "doors": "One broad dark opening lies toward the south, between two smaller ground-floor windows. A parked vehicle hides part of the threshold.",
+          "access": "Walked Battery over 88 m both ways. Checked the broad opening and two flanking solid bays, with over 8 m of retreat at each."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0004911",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "facfc86cffdc21170f8b234b4a323cd39a3d10b4dbfd80f27b0013b075bf554b",
+      "date": "2021-08-11",
+      "photo": "b4955895dca4d901ff1742140bd4cdba67686cfd99bbacdcdd5f2898d5721e27",
+      "model": "f78c09a594bea1f78af06a1f5cbc5b2e5a546612f2a47a4fac83489fd31a5209",
+      "yaw": -0.612675,
+      "note": "A light-colored solid base cut across the photographed ground level and blocked the lower opening.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-940-entry",
+        "model": "7a3ea0ce53a8e6522007d910be83b6eb122ec00f7ac93dbcdebd336ae289c123",
+        "note": "The office opening sits under the second upper window from the right. The lower wall now meets the sidewalk instead of a high blank plinth."
+      },
+      "view": "Street view from Battery near the yellow sign"
+    },
+    {
+      "id": "0001539",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "bf06e5ddcf310d3dee057b43ee5504e1a9138cadb13ff6400702510f6b0b6376",
+      "date": "2022-06-09",
+      "photo": "65928edb98c2ac392c2a98b07109dd38794a3be5bbe0542d382b21e66fcab48c",
+      "model": "5d326b9542b13fcbff405c7ccd191bb08061489728c60b23bcc756fcdd76132c",
+      "yaw": -1.463075,
+      "note": "A blank plinth ran along Battery and a generic dark office grid on Vallejo obscured the rolling shutters and fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-busvan",
+        "model": "531b14b54c5c5486bc1428325ddfce526f4fdf2e5145f844106631da2262b15a",
+        "note": "Rebuilt both service frontages with pale walls, rose trim, inset loading doors, metal fire escapes and yellow historical Busvan signs.",
+        "registration": {
+          "source": "bf06e5ddcf310d3dee057b43ee5504e1a9138cadb13ff6400702510f6b0b6376",
+          "x": 852.07,
+          "z": -713.2,
+          "yaw": -1.463075,
+          "recordedX": 849.61,
+          "recordedZ": -712.96
+        },
+        "verification": {
+          "inspected": "2026-12-25",
+          "render": "531b14b54c5c5486bc1428325ddfce526f4fdf2e5145f844106631da2262b15a",
+          "use": "Retail in the city land use record DAGid_75433_20261208. The dated views show Busvan furniture signage, display windows and several loading shutters. Current store operations were not checked. Camera moved 2.46 m east and 0.24 m north. The 3 sightlines fit within 0.29 m.",
+          "roof": "The 2023 USGS returns put most of the roof near 19.46 m and a small raised southern mass near 22.41 m.",
+          "windows": "Divided industrial panes alternate with service openings below the rose belt. Narrow gridded windows repeat along the upper row.",
+          "doors": "Three roll-up shutters and three plainer closures span the Vallejo side. The Battery wall has a salmon loading door beside the yellow projecting sign.",
+          "access": "Checked four points on Battery and seven on Vallejo, including the rolling doors, with more than 8 m of retreat. Both sidewalks passed in each direction."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0001539",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "13b14191856764f60ab355521cfc0c6b66f2b1ca1b00e5bd803556049b97b2bd",
+      "date": "2021-08-11",
+      "photo": "ca8ed6424ad5a2d7f7147d105624e1232dd126f9b369c5756306e740742fd164",
+      "model": "2bda7dfb69302f633ef61f494722440ea7dd52937c476c3a52a7b162e642868e",
+      "yaw": 0.474731,
+      "note": "A blank plinth ran along Battery and a generic dark office grid on Vallejo obscured the rolling shutters and fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-busvan-busvan",
+        "model": "a79bacb4686c56c00138b1a5c962646b0dfe009baaf13f6765fc0376dc10db50",
+        "note": "The pale window grid and yellow blade follow the former furniture frontage. Small sign text is omitted."
+      },
+      "view": "Street view from Battery by the loading door"
+    },
+    {
+      "id": "0001539",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "af95551d9b7f376bc336f31df76f8f130249bcb5862949db973257e6707f0504",
+      "date": "2021-08-11",
+      "photo": "e19599464150e9d13695a0d57919c68cab21dd15547a56822b4611e7b4057ef6",
+      "model": "b174d5731d418304a0732728ae9034a5c04fcfa97bfe199f30c8c12506fe36e2",
+      "yaw": 0.040676,
+      "note": "A blank plinth ran along Battery and a generic dark office grid on Vallejo obscured the rolling shutters and fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-busvan-gate",
+        "model": "6c8895a8f2588d9f6b27000a6fe9625ddf108bbc6e9e423e1f1abd8e5721bbca",
+        "note": "A recessed salmon door now sits between divided lights with the steel escape above and to the right."
+      },
+      "view": "Street view from Battery opposite the fire escape"
+    },
+    {
+      "id": "0001539",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "667b3ec9081be4b22c74a10f4e2540e18a75128106ad897c8917e4080ff11e8a",
+      "date": "2021-08-11",
+      "photo": "6fde9c2e548eb6d02b343f5d6ad7def941a92f4d1b3c5cdc5d04c467bf5dbd15",
+      "model": "5e8d84bcae81e98a8dd6398faab67afc106b90ebf241d56ea6eacdf64530cb93",
+      "yaw": -0.425488,
+      "note": "A blank plinth ran along Battery and a generic dark office grid on Vallejo obscured the rolling shutters and fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-busvan-blade",
+        "model": "a9873a214f2300c685bc311b2cadae20aa10e2855ec6269b0f7532def741a74a",
+        "note": "A projecting yellow sign faces both sides of Battery. The lettering represents the dated view only."
+      },
+      "view": "Street view from Battery looking toward Green"
+    },
+    {
+      "id": "0001539",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "9742b46d795f8b88fb2f3675df95900b7df2a257f23ff01edb9fbdb7e2a28a57",
+      "date": "2021-08-11",
+      "photo": "5dcad81f4cc36bca6fc88c46acbe631c786a5250e5c104520ad6533ff160b1e0",
+      "model": "858d59bd518617d6a385f7f8e8c5fdaadde60ac910e6a60a9009c99ee90b2ff8",
+      "yaw": 0.282453,
+      "note": "A blank plinth ran along Battery and a generic dark office grid on Vallejo obscured the rolling shutters and fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-busvan-corner",
+        "model": "df5170948928ea7080362321fad0bff7e94e8e329af9017fd4c03e0de2ca5091",
+        "note": "The service door and final window lead to the corner. The false lower barrier is removed."
+      },
+      "view": "Street view from Battery near Vallejo"
+    },
+    {
+      "id": "0001539",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "6a28f3b5acf3eb44d2a0b3cb6a9ac54e1faccd4cb34e5006d34e12197d1fd631",
+      "date": "2021-08-11",
+      "photo": "15e8f42885104b1a9e7f1d77633e853ad3a4ccf1e55a87cf170f89855b67e820",
+      "model": "daa477526aa8f8a5a9a0e2725929a1439948390342dd43df04dd17007deb6369",
+      "yaw": -2.272955,
+      "note": "A blank plinth ran along Battery and a generic dark office grid on Vallejo obscured the rolling shutters and fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-busvan-bracket",
+        "model": "ae5c416e3abd30d61d3cfce40a6f0023784d5d1ccc33ee60d140911a72f272d3",
+        "note": "The yellow sign and pale loading bays return along Vallejo under the pink trim."
+      },
+      "view": "Street view from Vallejo at the corner"
+    },
+    {
+      "id": "0001539",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "5ec2f0a5f374734acc56593c7be3b2c4359f061e57b062641b3b96d625f2f530",
+      "date": "2022-12-08",
+      "photo": "1fb8127672a9494fbf3a05a9081bb6cc9fe24ccafadd05db3913e641e02109cc",
+      "model": "57e3f8df4d6b7112b59cc521a6a0b20b374262deef2d66ba208986a744d085a7",
+      "yaw": -1.355013,
+      "note": "A blank plinth ran along Battery and a generic dark office grid on Vallejo obscured the rolling shutters and fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-busvan-southeast",
+        "model": "99ad25db29fe8b20fb95ce5352cfc7540a556b08fab7654fa96c077a68ec3e6d",
+        "note": "Pale service doors alternate with transomed windows near the end of the wall."
+      },
+      "view": "Street view from Vallejo east of the shutters"
+    },
+    {
+      "id": "0001539",
+      "segment": "2764000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "56b71d05077b1d8d9bbd85a6dd76020309c8ed9bb7ead5b25275d2777377f65e",
+      "date": "2022-12-08",
+      "photo": "62790dce47863772a698cbf0f6c2de521cbbb9b96da822a8fb328da16bdef4d6",
+      "model": "7dd17867e1db3604c769c50ff2c5d15c5d653772241089c3a1856b4d575f93f2",
+      "yaw": -1.925672,
+      "note": "A blank plinth ran along Battery and a generic dark office grid on Vallejo obscured the rolling shutters and fire escape.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-busvan-alley",
+        "model": "36db1dda3e37c6745ce06cad4b153fcd2dc25c31ecb38e612991352d65b409b0",
+        "note": "The end wall is set forward of the neighboring brick building. Access beyond the photographed gap was not assessed."
+      },
+      "view": "Street view from Vallejo at the end of the pale wall"
+    },
+    {
+      "id": "0012604",
+      "segment": "6439000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "bfacfa830fe220ea5706e38f7b20c55616e8784923ad70bc8f6697c5ab13956d",
+      "date": "2022-06-13",
+      "photo": "05861fae47a105d81c01814d1f70f36a9a9f181b97d015b15239e2bae7b86748",
+      "model": "f8d90207c912513ace9ab9439512078b0ffa52327dec5cbaa183e3813ff4508d",
+      "yaw": 1.457783,
+      "note": "The narrow red brick frontage had been drawn as a pale retail strip without the pair of fanlights.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "green-69-arch",
+        "model": "01c560b554aea6e02814eea4a364e0eb19914881f407c99aac47ec82a78f6eaf",
+        "note": "Restored the paired arched transoms, the 69 number and two recessed bays with a taller setback roof. Both approaches passed. Dense canopy obscures much of the upper wall, so window verification remains open."
+      },
+      "view": "Street view from Green opposite the fanlight"
+    },
+    {
+      "id": "0003825",
+      "segment": "6439000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "b68cabcdbf4f51878d14726d6607e0c0c9220bd539334f97908d6bde12d6611d",
+      "date": "2021-08-11",
+      "photo": "cc4f2fb91e3703669050a794b95bc8984c297ee668aec9fc616b9714f29d41f9",
+      "model": "1c3b5ddbed8ba9e4d46d9921ce61a963327be6e114e6eed1d8619aba8bbfb461",
+      "yaw": 2.622552,
+      "note": "The earlier pale regular window grid lacked the rolling door and the adjacent service entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "green-front-brick",
+        "model": "a10e2ab3c3fc89f0d846414e5623fc2f5883f227ca2154fb8a098ff959416ee1",
+        "note": "Restored the red corner with broad ribbon panes, a separate narrow door beside the shutter and an inset Green entrance.",
+        "registration": {
+          "source": "b68cabcdbf4f51878d14726d6607e0c0c9220bd539334f97908d6bde12d6611d",
+          "x": 927.36,
+          "z": -789.2,
+          "yaw": 2.622552,
+          "recordedX": 924.44,
+          "recordedZ": -790.67
+        },
+        "verification": {
+          "inspected": "2026-12-25",
+          "render": "a10e2ab3c3fc89f0d846414e5623fc2f5883f227ca2154fb8a098ff959416ee1",
+          "use": "Office in the city land use record DAGid_75430_20261208. The office frontage has a wide lobby opening on Green and a vehicle opening on Front. Interior occupancy was not assessed. Camera moved 2.92 m east and 1.47 m south. The 4 sightlines fit within 0.44 m.",
+          "roof": "The 2023 USGS returns put the main roof near 22.62 m. Raised areas along the rear and side reach roughly 24.9 to 25.6 m.",
+          "windows": "Broad window banks divided by thin dark mullions wrap the corner. The upper ribbon glazing sits between brick bands.",
+          "doors": "A pale shutter stands beside a narrow personnel opening on Front. The Green entrance is set into a broader bay.",
+          "access": "Tested the shutter and narrow door on Front and the lobby on Green, plus two solid window bays. Both sidewalks passed over 88 m in each direction."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0003825",
+      "segment": "6439000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "8c863097434828a70d59d06c1f10c1a889fe9053036b42cae0e072aa6ec7d830",
+      "date": "2021-08-10",
+      "photo": "d07b5e0c928f1311386ff6b82fee84498c9fce18f4b2f721ae274f419e76d4d7",
+      "model": "e2a28a6a59652ccd2ca46b2165ededebf66993d04f5b2b32f7d9279e5b19b62f",
+      "yaw": 1.708964,
+      "note": "The earlier pale regular window grid lacked the rolling door and the adjacent service entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "green-front-brick-green",
+        "model": "da67b2f12120ebe340e019a114086ac8b3b70ef1417a611e9c86c0c828540dae",
+        "note": "The broad dark window groups and wide recessed entry now sit in a red brick grid. Trees cover some window divisions."
+      },
+      "view": "Street view from Green near the recessed lobby"
+    },
+    {
+      "id": "0002445",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "f1fd969f6617f5246919545bce29ea7400db72e3eae89dadb8484636d1711af7",
+      "date": "2021-08-11",
+      "photo": "dcb9584d83223dee9d61b2b130276c28b5ee5a36b8f4a350daa648351c1e812e",
+      "model": "6bac3a6e6e9c402082fa4a7c007700c228fa2ea2932905a36bc0131f9e2037d1",
+      "yaw": 2.801309,
+      "note": "A pink three-tier office strip stood in place of the low light-colored frontage with a double-height entry and roof panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-solar",
+        "model": "18a6c3bb0b63b94c5db72c9601340bd16828f7a3b7b1cd765d792b4c1e023756",
+        "note": "Replaced the dark retail band with a low pale facade, tall glazed entrance, divided upper strips and a raised solar roof.",
+        "registration": {
+          "source": "f1fd969f6617f5246919545bce29ea7400db72e3eae89dadb8484636d1711af7",
+          "x": 927.59,
+          "z": -773.17,
+          "yaw": 2.801309,
+          "recordedX": 924.47,
+          "recordedZ": -774.08
+        },
+        "verification": {
+          "inspected": "2026-12-25",
+          "render": "18a6c3bb0b63b94c5db72c9601340bd16828f7a3b7b1cd765d792b4c1e023756",
+          "use": "Office in the city land use record DAGid_75431_20261208. The city office record is consistent with the broad glazed entrance and low street wing. The occupant was not identified. Camera moved 3.12 m east and 0.91 m south. The 3 sightlines fit within 0.03 m.",
+          "roof": "The 2023 USGS returns show a low front edge around 10.67 m rising to about 12.87 and 14.56 m farther back. The panel rows follow the visible roof slope approximately.",
+          "windows": "Short horizontal upper strips align with broad lower panes. A larger divided transom rises over the principal entry.",
+          "doors": "A tall recessed glazed opening sits north of center. Narrower dark doorways are visible beside the lower window banks.",
+          "access": "Tried four approaches including the tall glass entrance and narrow doors. Walked the Front sidewalk in both directions for over 88 m."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0002445",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "2a7ec302441a5dbf9e2525cbec5317c683803b3e39430e6a850b0851c0694351",
+      "date": "2022-06-09",
+      "photo": "c54e5b92571ab25c5654aaf4d3318fcc683fde1629bd818e487ff56e64f32f7a",
+      "model": "a3cf5fb23aa89aa6a9eb4965b0b8a2279b9b07df414ec1482adcbd1b7dabbe87",
+      "yaw": 2.731782,
+      "note": "A pink three-tier office strip stood in place of the low light-colored frontage with a double-height entry and roof panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-solar-glass",
+        "model": "4be8aabdd203a0fe03650e1f3d2d829ec85c80dd030ae220d08dbf14fe371520",
+        "note": "The tall recessed entrance is now aligned under a broad gridded transom. A truck obscures part of the threshold."
+      },
+      "view": "Street view from Front below the rooftop array"
+    },
+    {
+      "id": "0002445",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "2142a4f7a964951a05826e69f377a76b0ab9ac7387e7a94a8a18c6c9197c75ea",
+      "date": "2022-06-09",
+      "photo": "e21a9d72d1f8a606584178e6a4ff9f39c8a3968667c03b3ab509af8692cff3a0",
+      "model": "3415371131aa1b05519894d0614d9b7934c1982b47f8ff4877488e5bda549824",
+      "yaw": -2.802655,
+      "note": "A pink three-tier office strip stood in place of the low light-colored frontage with a double-height entry and roof panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-solar-pane",
+        "model": "59c1a16bdd3dc9d43efb55c5247b529f036eef0f8be910e6334f82036111d7ba",
+        "note": "Narrow upper ribbons sit over brown lower panels, with a larger blue glass section over the door."
+      },
+      "view": "Street view from Front near the tall central opening"
+    },
+    {
+      "id": "0002445",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "a390ffce16d22efe3d764703ea76f2e3d9e40f1fac8bab7970c9da2e540cde6a",
+      "date": "2021-08-11",
+      "photo": "7d26ed530b6d1fbc1c8d02b0aa739013d5b5b3a8f51f4f532908b6f22c7e3578",
+      "model": "beef5654a17c0b21297444d05ea13bf8c52b5710c27689271b55d18c9e6643dd",
+      "yaw": -2.972187,
+      "note": "A pink three-tier office strip stood in place of the low light-colored frontage with a double-height entry and roof panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-solar-sky",
+        "model": "137642d60bc74af927d49941bbf9ac0ad80ab29766b2ef8b1f3cba988d6030b0",
+        "note": "The roof steps behind the pale wall and carries inclined panels. The flagpole and movable furniture are omitted."
+      },
+      "view": "Street view from Front beside the brick warehouse"
+    },
+    {
+      "id": "0002974",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "8c3a9f34c3d333193d46626c4f58352865d3516bdce98dc9bcad04c9f41b3751",
+      "date": "2022-06-09",
+      "photo": "71a3b5a71de88fecad1e8191cfc9e2961f32d13e34f681ec24717432738b5775",
+      "model": "c3c6788d3d9aaf4a1eb13c4ed0d4076a38a59ddd61eb6981db6a85d9e4f515f8",
+      "yaw": 2.79986,
+      "note": "The photo-based wall had shallow openings, no projecting rails and a mismatched corner return. The doors and balconies needed a dimensional model.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-vallejo-balconies-north",
+        "model": "08511f795549b213479f09ee8d79ac687b500b93b77b78ae5075b1c2ae79f747",
+        "note": "Rebuilt the lamp pair beside the northern entry and added the upper iron balcony. The short entry steps remain unresolved."
+      },
+      "view": "Street view from Front at the warehouse junction"
+    },
+    {
+      "id": "0002974",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "ef6e325de359272aedd7d51f4c4f435ce6a58d9066c3682b97bfaac930a6b463",
+      "date": "2021-08-11",
+      "photo": "ceceb68f543462fdbcb36bb3bc16ef44dd5f57cc891ec059359b6b78b515d5a9",
+      "model": "1ac96a5728518f3dacca6007553512b7203e1c0b506b66df27ba13406897a584",
+      "yaw": 2.620755,
+      "note": "The photo-based wall had shallow openings, no projecting rails and a mismatched corner return. The doors and balconies needed a dimensional model.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-vallejo-balconies-pair",
+        "model": "c0ffcb18874c54c806b9330c77f6c6a11d4fda46a29d9a29d4d4519e3513c742",
+        "note": "The broader southern entry and adjacent tall windows now have recessed walls below three small balconies. Stair heights remain unconfirmed."
+      },
+      "view": "Street view from Front between the two portals"
+    },
+    {
+      "id": "0002974",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "41ff7457bbe1360d16f902ebc8ef40d00ffd9432a166c5ba534736c15c8fa93b",
+      "date": "2022-06-09",
+      "photo": "b57fbb2753ee81fb341b450e43943ad68ab0e2b4b969e533c6eb876748a60cff",
+      "model": "1599a96815565d264f082eae3982896901c3ebb5d58fa3f5c9169d9665b727ba",
+      "yaw": 2.962283,
+      "note": "The photo-based wall had shallow openings, no projecting rails and a mismatched corner return. The doors and balconies needed a dimensional model.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-vallejo-balconies-door",
+        "model": "e520b5bade4f46bb225ebc84f135cfd6b47446a49cc328673d0738dcf235e93a",
+        "note": "The inset door between lanterns is approachable, but the short stair run still needs a measured collision profile."
+      },
+      "view": "Street view from Front opposite the southern entry"
+    },
+    {
+      "id": "0002974",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "4311d9482b46f13ce740ac0fe1690a55f7080ba051cc0b1660167c7ba43d3936",
+      "date": "2021-08-11",
+      "photo": "533466ddb677c1dab9f2d164cf493ddcb52e4ccff2d47708f9bb90ce0557ca29",
+      "model": "fb3fc0cb322895676dd23626fd2f63f6c5066918087f6e7a022c294cf69d93e8",
+      "yaw": -1.137178,
+      "note": "The photo-based wall had shallow openings, no projecting rails and a mismatched corner return. The doors and balconies needed a dimensional model.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-vallejo-balconies-south",
+        "model": "374cd7ac3cf1f41c2af57948510dd36f1fc8d4c61cdc3227d9a47101dd17ea40",
+        "note": "The separate western opening sits below a small balcony. The shutter material is estimated."
+      },
+      "view": "Street view from Vallejo west of the brick bays"
+    },
+    {
+      "id": "0002974",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "4dc563f9c6de947c4ef23cc505048788ead31fdbf8cd9f946bb58cb7c32090d0",
+      "date": "2022-12-08",
+      "photo": "864286930c3581a9ba8181806be3a1dfc2532b4e7bb7af441b5eba5330b76f62",
+      "model": "e267e75ecb1cabba440d11cac1f93966d8f8f832730c98d35ac516c39cafc463",
+      "yaw": -0.904791,
+      "note": "The photo-based wall had shallow openings, no projecting rails and a mismatched corner return. The doors and balconies needed a dimensional model.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-vallejo-balconies-shade",
+        "model": "8a459ffb1894747ad75bd0aa540476c0e1f0bca6f9cf37b2e712948c02d230be",
+        "note": "Iron railings project above the recessed openings. The near trees and temporary parked cars are omitted."
+      },
+      "view": "Street view from Vallejo opposite the first two balconies"
+    },
+    {
+      "id": "0002974",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "9884b50021a601ddc47f50b0b7b2bc60630ed1abe21a23e2e066712bfcc6536c",
+      "date": "2022-12-08",
+      "photo": "15b6d80703a10b1414cdc81c89c3b02b663c24b0155c77a8e5166079e292b791",
+      "model": "3b62f288b955f4e813c9cbb44e3352a3973d95d1423e59fabd92d56ce639c059",
+      "yaw": -1.469369,
+      "note": "The photo-based wall had shallow openings, no projecting rails and a mismatched corner return. The doors and balconies needed a dimensional model.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-vallejo-balconies-center",
+        "model": "0858a4e744006d0d530ece7b5664e06f2d000cc9bbe8cc8ae34c51b44f78ab8a",
+        "note": "The central opening is inset under a balcony. The street edge now follows the oblique wall."
+      },
+      "view": "Street view from Vallejo at the center doorway"
+    },
+    {
+      "id": "0002974",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "7f2c336631c3a29fc301528d50fc3c02af56edffcc3103054666e073c4921ab8",
+      "date": "2022-12-08",
+      "photo": "5578b63b5917fdf935b141dc049f87b7d044963b3b33bb84009c580b830e7da9",
+      "model": "32791ab628ef177774a2b543e7a2d78b6ce1e327e831499255eb1fb3d73f9941",
+      "yaw": -1.302039,
+      "note": "The photo-based wall had shallow openings, no projecting rails and a mismatched corner return. The doors and balconies needed a dimensional model.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-vallejo-balconies-windows",
+        "model": "16e2a85f49f4810bc71afd04b33e8e807d05d3f17339f9a2add07f37acc94cb6",
+        "note": "Narrow upper doors with metal rails alternate with taller divided windows at sidewalk level."
+      },
+      "view": "Street view from Vallejo near Front"
+    },
+    {
+      "id": "0002974",
+      "segment": "5875000",
+      "baseline": "a509fc3c9d963644196c7a07c475ac27a4c6a279",
+      "source": "9f89de8c9b32d4a5da3219c442614da71665dbadee9a0d6b5a346297b075c6e7",
+      "date": "2021-08-11",
+      "photo": "0de336c83ff4b81985c22e38c6236ccf1e7a63f16d97f65801d7d90f6947d61e",
+      "model": "87771884408c72e1c1d0de0150250e2903a63568f1f79d137d83615327c243f0",
+      "yaw": -1.806676,
+      "note": "The photo-based wall had shallow openings, no projecting rails and a mismatched corner return. The doors and balconies needed a dimensional model.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-vallejo-balconies-returnE",
+        "model": "4126af9718e0350208a140103c9ab2dc8c094f5b6787740ec86f26a37edb308d",
+        "note": "The brick corner now turns onto Front. Five door approaches passed and the grade of the Front steps remains unverified."
+      },
+      "view": "Street view from Vallejo east of the last balcony"
     }
   ]
 }

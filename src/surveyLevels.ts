@@ -27,10 +27,10 @@ export function recordProfile(lot: Building, parts: Part[]) {
   return parts
 }
 
-export function measuredRoof(lot: Building, x: number, z: number) {
+export function measuredRoof(lot: Building, x: number, z: number, outside?: number) {
   const parts = profiles.get(lot)
-  if (!parts) return lot.top
-  let roof = lot.base
+  if (!parts) return outside ?? lot.top
+  let roof = outside ?? lot.base
   for (const part of parts) if (part.top > roof && contains(part.p, x, z)) roof = part.top
   return roof
 }

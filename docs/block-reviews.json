@@ -578,14 +578,14 @@
   },
   "060750226002004": {
     "name": "Health campus south of 16th Street",
-    "checked": "Compared nine views of Gateway, the hospital, Energy Center, garage and Owens frontage. The 2023 survey found a roof over an area shown as vacant.",
-    "open": "Restore the missing Bakar wing, check Gateway and hospital heights, remove duplicate planting, compare garage screens, mural fence and entrances. Check crossings and public walks.",
+    "checked": "Compared nine views of Gateway, the hospital, Energy Center, garage and Owens frontage. The 2023 survey found a roof over an area shown as vacant. Compared 22 street views with the rebuilt medical center. A separate view centered on a neighbor was excluded.",
+    "open": "Check the entrance signs, plantings, unobstructed ground floor, signal locations, transit lanes and curb ramps. The footprint remains open.",
     "evidence": "https://realestate.ucsf.edu/document/mb-existing-pdf"
   },
   "060750607012014": {
     "name": "Mission Bay housing",
-    "checked": "Three views show pale, ochre and white buildings with tall corner elements.",
-    "open": "Check all four housing buildings, especially the unsampled fourth structure, palm planting, entrances and intersections.",
+    "checked": "Three views show pale, ochre and white buildings with tall corner elements. Checked 17 views from three sides and the paired steel sculptures. Removed the non-vehicular connection from both road tiles.",
+    "open": "Check the Fourth Street facade directly, the research building across UCSF Lane, plaza bollards, signs, pedestrian signals and crossings.",
     "evidence": "https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-housing"
   },
   "060750607013015": {
@@ -593,5 +593,11 @@
     "checked": "Three views show seams in the existing image panels and a missing corner of glass.",
     "open": "Check base ventilation, end walls, glazing, entrance recesses, service paths and crossings.",
     "evidence": "https://www.mapillary.com/app/?pKey=1199119695315814"
+  },
+  "060750105001006": {
+    "name": "Green to Vallejo between Battery and Front",
+    "checked": "Compared 31 views on four streets and checked 119 survey tiles. Six buildings passed all five checks.",
+    "evidence": "https://www.mapillary.com/app/?pKey=3167849293525837",
+    "open": "The upper wall at 69 Green is behind trees. Measure the Front Street warehouse steps and check the corners."
   }
 }

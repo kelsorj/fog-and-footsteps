@@ -199,6 +199,27 @@ For each linked node, record the result of the visual corner and crossing review
 | Vallejo to Broadway between Battery and Front | 1,599 | 5 | Checked eight buildings, 33 approaches and eight sidewalk walks. Five street records passed. |
 | One Maritime Plaza at Washington and Davis | 1,599 | 0 | Tested 24 walks at the three crossings and adjoining sidewalks. Reviewed the garage on Washington, Davis and Clay. |
 | Mission Bay south campus, housing and Owens | 1,599 | 0 | Eight open records across three more blocks. [Street comparisons](ucsf-mission-bay.md#open-comparisons-south-and-east-of-the-quad) |
+| Green to Vallejo between Battery and Front | 1,605 | 6 | Compared 31 views on four streets and checked 119 survey tiles. Six buildings passed all five checks. |
+| UCSF Medical Center south of 16th | 1,605 | 0 | Compared 22 street views with the rebuilt medical center. A separate view centered on a neighbor was excluded. |
+| Mission Bay housing and Gene Friend Way | 1,605 | 0 | Checked 17 views from three sides and the paired steel sculptures. Removed the non-vehicular connection from both road tiles. |
+
+## Mission Bay housing and Gene Friend Way
+
+On [Gene Friend Way east of Fourth](http://127.0.0.1:5175/blocks.html#060750607012014), the game now keeps traffic out of the pedestrian plaza. The four housing wings have stepped roofs, distinct bays and a recessed shopfront. The 17 views show three wings. The fourth still needs a direct photograph.
+
+Gene Friend Way ([before](../public/audit/changes/friendwalk-before.png), [after](../public/audit/changes/friendwalk-after.png)) · Housing on Third ([before](../public/audit/changes/thirdhousing-before.png), [after](../public/audit/changes/thirdhousing-after.png)) · UCSF Lane ([before](../public/audit/changes/lanehousing-before.png), [after](../public/audit/changes/lanehousing-after.png))
+
+## UCSF Medical Center south of 16th
+
+At [UCSF Medical Center](http://127.0.0.1:5175/blocks.html#060750226002004), a missing wing of Bakar now reaches 16th near Third. Gateway and the stepped hospital wings have separate roofs and recesses. The survey tile groups the connected buildings into one open record. The checks covered 22 matched street views, 17 walking routes and six roof probes.
+
+Bakar at Third ([before](../public/audit/changes/bakarcorner-before.png), [after](../public/audit/changes/bakarcorner-after.png)) · Gateway on Fourth ([before](../public/audit/changes/gatewayfourth-before.png), [after](../public/audit/changes/gatewayfourth-after.png))
+
+## Green to Vallejo between Battery and Front
+
+On [Green to Vallejo between Battery and Front](http://127.0.0.1:5175/blocks.html#060750105001006), six of eight buildings passed. All 37 approaches and eight sidewalk runs passed in the game. The audit covers 31 views, including nine panoramas shared with the block across Vallejo.
+
+Warehouse doors ([before](../public/audit/changes/greenrolls-before.png), [after](../public/audit/changes/greenrolls-after.png)) · Blade sign ([before](../public/audit/changes/greenblade-before.png), [after](../public/audit/changes/greenblade-after.png)) · Front Street ([before](../public/audit/changes/frontsolar-before.png), [after](../public/audit/changes/frontsolar-after.png))
 
 ## One Maritime Plaza at Washington and Davis
 

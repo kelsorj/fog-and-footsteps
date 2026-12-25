@@ -62,3 +62,16 @@ These 15 additional camera positions cover eight previously unreviewed records. 
 | 0001634 | [marker_geo1 · 2025-08-20](https://www.mapillary.com/app/?pKey=1290597745808097) | Pale ochre and white wings meet the tree-lined corner. |
 | 0004350 | [marker_geo1 · 2025-08-20](https://www.mapillary.com/app/?pKey=1130888662292482) | Bright east tower has white panels, palms and a deep base. |
 | 0001629 | [marker_geo1 · 2025-08-20](https://www.mapillary.com/app/?pKey=1044313264211084) | The south wing should have ochre strips with a strong shadow at ground level. |
+
+## Rechecks south and east of the quad
+
+The table above records the initial findings. The [medical center](http://127.0.0.1:5175/blocks.html#060750226002004) has 22 matched rechecks, including all six original cameras. The [site plan](https://realestate.ucsf.edu/document/mb-existing-pdf), [Bakar design](https://www.stantec.com/en/projects/united-states-projects/u/ucsf-precision-cancer-medicine-building), [helipad description](https://safety.ucsf.edu/safety/fire-prevention/helipad-emergency-response) and 4,244,582 returns from the 2023 USGS survey informed the rebuild. Seventeen game walks and six height probes covered the entrances, upper decks, open court and missing wing. A 23rd view centered on a neighbor and was excluded.
+
+The [housing block](http://127.0.0.1:5175/blocks.html#060750607012014) has 17 matched rechecks, including all three original cameras. The [housing directory](https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-housing) identifies four buildings. The Fourth Street frontage still needs a direct comparison. The pedestrian plaza east of Fourth is off the traffic network in both tiles. The two Cor-Ten plates, tree line and pedestrian paving use the same local axes. These changes earn no verification credit while frontage and crossing details remain unresolved.
+
+| View | Original | Corrected |
+| --- | --- | --- |
+| Bakar wing | [Before](../public/audit/changes/bakarcorner-before.png) | [After](../public/audit/changes/bakarcorner-after.png) |
+| Gateway | [Before](../public/audit/changes/gatewayfourth-before.png) | [After](../public/audit/changes/gatewayfourth-after.png) |
+| Gene Friend Way | [Before](../public/audit/changes/friendwalk-before.png) | [After](../public/audit/changes/friendwalk-after.png) |
+| Housing on Third | [Before](../public/audit/changes/thirdhousing-before.png) | [After](../public/audit/changes/thirdhousing-after.png) |

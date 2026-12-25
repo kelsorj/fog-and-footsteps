@@ -400,6 +400,7 @@ import { upperMore, upperMoreSite } from './upperMore'
 import { taylorWest } from './taylorWest'
 import { southernRow } from './southernRow'
 import { pacificWalls } from './pacificWalls'
+import { nobRow23 } from './nobRow23'
 import { nobRow22 } from './nobRow22'
 import { nobRow21, nobRow21Site, nobRow21Plan } from './nobRow21'
 import { nobRow20, nobRow20Site } from './nobRow20'
@@ -425,6 +426,8 @@ import { jonesCorner } from './jonesCorner'
 import { pacificNext2, pacificNext2Site } from './pacificNext2'
 import { pacificTrees, pacificCanopies } from './pacificTrees'
 import { ucsfMissionHall } from './ucsfMissionHall'
+import { ucsfHousing } from './ucsfHousing'
+import { ucsfMedical } from './ucsfMedical'
 import { ucsfSouth } from './ucsfSouth'
 import { ucsfWest } from './ucsfWest'
 import { davisGarage } from './davisGarage'
@@ -1035,6 +1038,7 @@ function architecture(
         bernalNext(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bradfordEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        nobRow23(batch, item, near, entry.owned) ??
         nobRow22(batch, item, near, entry.owned) ??
         nobRow21(batch, item, near, near && nobRow21Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         nobRow20(batch, item, near, near && nobRow20Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
@@ -1059,6 +1063,8 @@ function architecture(
         jonesCorner(batch, item, near) ??
         pacificNext2(batch, item, near, near && pacificNext2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         ucsfMissionHall(batch, item, near, entry.owned) ??
+        ucsfHousing(batch, item, near, entry.owned) ??
+        ucsfMedical(batch, item, near, entry.owned) ??
         ucsfSouth(batch, item, near, entry.owned, near && id === '0000033' ? { walker: world, colliders: entry.colliders } : undefined) ??
         ucsfWest(batch, item, near) ??
         davisGarage(batch, item, near) ??
@@ -2943,7 +2949,12 @@ export class CityWorld {
     if (Math.hypot(x - sutroX, z - sutroZ) < 24) top = 552.1
     if (Math.hypot(x - cx, z - cz) < 27) top = palaceFloor + 49.38
     const check = (buildings: Building[]) => {
-      for (const b of buildings) if (contains(b.p, x, z)) top = Math.max(top, measuredRoof(b, x, z))
+      for (const b of buildings) {
+        if (contains(b.p, x, z)) top = Math.max(top, measuredRoof(b, x, z))
+        // Bakar extends past the source polygon. Only a measured part can raise the camera here.
+        else if (b.id === '0000036' && x >= 1130 && x <= 1290 && z >= 3030 && z <= 3301)
+          top = Math.max(top, measuredRoof(b, x, z, -Infinity))
+      }
     }
     if (x > -50 && x < 1850 && z > -1150 && z < 1350) {
       for (const lot of this.skyline.lots.values()) {
