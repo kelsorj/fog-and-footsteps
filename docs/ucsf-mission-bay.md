@@ -31,3 +31,12 @@ Street references link to the contributors’ images on Mapillary under [CC BY-S
 | Weill looking across Fourth | ![Original office shell](weill-before.webp) | ![Setback terraces and screens](weill-after.webp) |
 
 Above the 27.35 m terrace the two upper screens turn away from Fourth in plan. Their outside corners rise to about 34.2 m. The recessed lobby leaves a covered walkway on both sides of the columns. Eighteen additional walks along the gallery and up to the doors finished within 2.6 cm of their targets. The screen spacing, glazing, doors, canopy and roof equipment are approximations.
+
+## Fourth and 16th
+
+The [Mission Hall block](http://127.0.0.1:5175/blocks.html#060750607012015) adds 19 more comparisons, all of 0000378. The [UCSF entrance guide](https://globalhealthsciences.ucsf.edu/about-us/contact-us/) and measured roof profiles helped locate the lobby, terraces and garden. All ten walking checks passed. The Fourth and Campus Way faces still need direct, matched views.
+
+| Place | Before | After |
+| --- | --- | --- |
+| Fourth Street overhang | ![Original brown wing](mission-before.webp) | ![Open corner and concrete frame](mission-after.webp) |
+| Ground view across the quad | ![Original lawn](lawn-before.webp) | ![Raised lawn and shared street foliage](lawn-after.webp) |

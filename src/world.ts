@@ -423,10 +423,11 @@ import { pacificNext, pacificNextSite } from './pacificNext'
 import { jonesCorner } from './jonesCorner'
 import { pacificNext2, pacificNext2Site } from './pacificNext2'
 import { pacificTrees, pacificCanopies } from './pacificTrees'
+import { ucsfMissionHall } from './ucsfMissionHall'
 import { ucsfSouth } from './ucsfSouth'
 import { ucsfWest } from './ucsfWest'
 import { davisArcade } from './davisArcade'
-import { koretQuad, quadPaving } from './koretQuad'
+import { koretQuad, quadCanopy, quadPaving } from './koretQuad'
 import { courtPaving, davisCourt } from './davisCourt'
 import { vistaNorth } from './vistaNorth'
 import { vanNessGables } from './vanNessGables'
@@ -1053,6 +1054,7 @@ function architecture(
         pacificNext(batch, item, near, near && pacificNextSite(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
         jonesCorner(batch, item, near) ??
         pacificNext2(batch, item, near, near && pacificNext2Site(id) ? { walker: world, colliders: entry.colliders } : undefined) ??
+        ucsfMissionHall(batch, item, near, entry.owned) ??
         ucsfSouth(batch, item, near, entry.owned, near && id === '0000033' ? { walker: world, colliders: entry.colliders } : undefined) ??
         ucsfWest(batch, item, near) ??
         davisArcade(batch, item, near, entry.owned) ??
@@ -2658,6 +2660,7 @@ export class CityWorld {
     this.buildings(key, data, near, b, block)
     if (key === '-5_-3' || key === '-5_-4') block.colliders.push(...vanNessStops(b, z, near, near ? this.player : undefined))
     if (key === '4_11') {
+      if (near) urbanTrees(b, quadCanopy)
       for (const part of koretQuad(b, near))
         if (near) block.colliders.push(this.player.wall(part.p, part.base, part.top))
     }

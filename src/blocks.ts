@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607012015',
+    image: 'missionfourth',
+    title: 'Fourth and 16th',
+    note: 'Pale piers support the new cantilever above an open walkway. The ground floor has dark glazing.',
+    id: '0000378',
+    shot: '753005277709588',
+  },
+  {
+    code: '060750607012015',
+    image: 'missionentry',
+    title: 'Plaza on 16th',
+    note: 'The white frame narrows at the corner marker and benches. Check transit markings and lamp positions.',
+    id: '0000378',
+    shot: '1819448971975757',
+  },
+  {
+    code: '060750607012015',
+    image: 'missionatrium',
+    title: 'Mission Hall court',
+    note: 'A recessed glazed link connects the wings and opens toward the garden.',
+    id: '0000378',
+    shot: '2225851517930534',
+  },
+  {
+    code: '060750607012015',
+    image: 'missionthird',
+    title: 'Mission Hall from Third',
+    note: 'The upper levels step down beside the lawn. Parked vehicles and planting still need review.',
+    id: '0000378',
+    shot: '1276045890682695',
+  },
+  {
     code: '060750105001017',
     image: 'pacificbronze',
     title: 'Pacific beside the Old Ship Saloon',

@@ -81,6 +81,9 @@ export function quadPaving(g: CanvasRenderingContext2D, near: boolean) {
   g.restore()
 }
 
+// The street renderer accepts [x, z, height] and reuses its leaf texture.
+export const quadCanopy: V[] = survey.canopy.map(([u, v, h]) => [...campusPoint(u, v), h])
+
 export function koretQuad(b: Batch, near: boolean) {
   const parts: Part[] = []
   function solid(u: number, v: number, dx: number, dz: number, y: number, top: number) {
@@ -92,23 +95,22 @@ export function koretQuad(b: Batch, near: boolean) {
     ]
     parts.push({ p, base: y - 0.25, top })
   }
-  // Keep the crossing between the two lawns free of trunks. Reuse the
-  // existing tree materials at both levels of detail.
+  // Match the street trees with inexpensive distant crowns and keep
+  // the same trunk positions at both levels of detail.
   for (const [i, [u, v, h]] of survey.canopy.entries()) {
     const [x, z] = campusPoint(u, v),
       y = b.at(x, z)
+    solid(u, v, 0.2, 0.2, y, y + 4)
+    if (near) continue
     const pine = h > 11
     const radius = Math.min(h * 0.33, 5.1)
     b.post(0x615243, x, y - 0.38, z, h * 0.84, pine ? 0.5 : 0.28)
-    solid(u, v, 0.2, 0.2, y, y + 4)
-    const n = near ? 5 : 3
-    for (let j = 0; j < n; j++) {
+    for (let j = 0; j < 3; j++) {
       const a = i * 4.11 + j * 2.4,
         r = j === 0 ? 0 : radius * 0.55
       const X = x + Math.cos(a) * r,
         Z = z + Math.sin(a) * r
       const Y = y + h * (j === 0 ? 0.87 : 0.66 + 0.09 * Math.sin(a))
-      if (near && j) b.rod(0x67584b, [x, y + h * 0.39, z], [X, Y, Z], 0.16)
       const w = radius * (j === 0 ? 1.5 : 1.16)
       b.solid(
         'crown',

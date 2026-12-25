@@ -434948,6 +434948,348 @@
         "note": "A separate frontal photograph resolves the recessed door numbered 733 Front. A street tree partly obscures the sign in this comparison."
       },
       "view": "Street view from Front looking north to 733"
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "71569542b9b950e882f1ce02e3679000b10864f4b4cf1694fe9578f40e7b8812",
+      "date": "2025-08-18",
+      "photo": "4cb70832a54691aa7c7a35b635995b8d2babf3a7865e3b31e53c4e1f19b0ec8c",
+      "model": "efa98fe35198b8c7525397b4a5beaadde858bbd66c2558c398990109b0634300",
+      "yaw": -1.252069475453109,
+      "view": "16th Street toward UCSF Mission Hall (1152.32, 3016.61 m)",
+      "note": "The brown wall closed the covered arcade and left the landscaped seating area empty.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m0",
+        "model": "699f2fb499ce2eec058d16d91089b24296a19a648a366bc657841fe2f7e2b431",
+        "note": "The recessed walk now runs under the pale Fourth Street facade. Traffic lights and corner paving still differ."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "fbd2f2b77dfb81fba049142cf92959a8fb39a9cbf2f637b9d403b401d320732b",
+      "date": "2025-08-18",
+      "photo": "ec244ee240a386d7d38a6c2aed57e9e093aee83300074ea90be50351f45a8ead",
+      "model": "a97d8d1149ac6ccbd8797c18ffbee0adc5e0b04ef30d6c80294851a27f78ca14",
+      "yaw": -0.901767524680527,
+      "view": "16th Street toward UCSF Mission Hall (1153.12, 3024.32 m)",
+      "note": "The brown wall closed the covered arcade and left the landscaped seating area empty.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m1",
+        "model": "8fe79e038a31f70821779569f59d64436d3aa580479ee7b4384539d9f42d1fb2",
+        "note": "A cantilever shades the corner marker and glass base. Check the overhead wires and setout of the crossing."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "5ff2f8d361e4d09295d8bb1d9150e21981d00ccc4d642fac156b37c37d8b2c70",
+      "date": "2025-08-18",
+      "photo": "c89532a184885aa06c466b4676363fd253babc7ce8cc055fdd42a41b88ef6af9",
+      "model": "e7f84da3e04d5902b711bb34cb377fa2a57323ce0ad58c235e5784091e5b3e66",
+      "yaw": -1.2473590410251552,
+      "view": "16th Street toward UCSF Mission Hall (1159.72, 3024.55 m)",
+      "note": "The brown wall closed the covered arcade and left the landscaped seating area empty.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m4",
+        "model": "27347aa985ef1dab6382adbd860063eda63f1ba7746a35a93a2edcc556be0910",
+        "note": "Stone piers now support the overhang beside the low plaza wall. A closer view is needed to resolve the stone inscription."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "07c653fe105eab6f3c26961ab6be281e82e2dbff86512872f213692ad1f67952",
+      "date": "2025-08-18",
+      "photo": "945a3bf62fa64f686d0e3745c860b6e9b04c9a73e69cb8aded38c4903f82c6fb",
+      "model": "6aed6a2bff4f08b82933b7ebc72f092e9a6331c2ad2deaae804d24768b29f3ca",
+      "yaw": -0.9964064481427675,
+      "view": "16th Street toward UCSF Mission Hall (1169.76, 3025 m)",
+      "note": "The brown wall closed the covered arcade and left the landscaped seating area empty.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m9",
+        "model": "52cf2634825235c557ac446332c114cfc4db1daed124cc996818f9a423350087",
+        "note": "Two rows of seats face the sidewalk under smaller trees. The low planting and bicycle racks remain sparse."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "0135dab8647285ba22e8081937dfd8c46409ca0bb7b07f08667d560f50dec958",
+      "date": "2025-08-18",
+      "photo": "52c70e081b1449778a79f6f90b836c3e2e3ae78f36cdf8697d143a69e48aaf5a",
+      "model": "8263b9761534d5292d0ce3e512d6c611d62dcf954568b8a7ad7b24042fd713b9",
+      "yaw": -1.544821395881115,
+      "view": "16th Street toward UCSF Mission Hall (1179, 3018.49 m)",
+      "note": "The brown wall closed the covered arcade and left the landscaped seating area empty.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m15",
+        "model": "909830554fab29d312ea50972f85132f37383180039feee6ba86c4ecb5723a6c",
+        "note": "The stone marker and ribbed wall frame the seating garden. The signboard is missing and the bench framing is simplified."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "c3be5c85bf54c75da96a969c042af14331d4ef9f2eb1e0c4e30e438057fb7a26",
+      "date": "2025-08-18",
+      "photo": "bfae59c31beacd6097004e0bae11f737f7c183230fd159fd7045dc01a85830ad",
+      "model": "073f5c6419c31fb638c1cf87665753fdb165514c4d0c1ae453052797c4349cb5",
+      "yaw": -1.6815603912826633,
+      "view": "16th Street toward UCSF Mission Hall (1186.57, 3026.09 m)",
+      "note": "The brown wall closed the covered arcade and left the landscaped seating area empty.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m19",
+        "model": "575c085c79489aef8a69af201f11199e2a90a7c0e8a8cb1162c02e63eb7325b1",
+        "note": "The long bands turn into an upper glazed corner above the benches. Lamp placement and canopy size differ."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "0db052ca5003835e59cb4cb464fb03a82ca2f11c65d8ded279166e3f67892d66",
+      "date": "2025-08-18",
+      "photo": "08ea1326e8416a028996e7701f67402fc619dbd4af70824b40053500c49e03bd",
+      "model": "818bbbc59034f2922c748ee926c8ea4798e65626f2c2b1f1451e8cabf21be2ca",
+      "yaw": -1.5307601640030346,
+      "view": "16th Street toward UCSF Mission Hall (1193.33, 3026.69 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m23",
+        "model": "38ff8766edb304d7ebe005146edf3d7aad85b074e67304a20317579d61ebb75b",
+        "note": "The south wing has an open connection to the court. Verify the exposed metal wall behind the trees."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "ebb13f8a2c832a68b203450678a999ffd37009fc5ed1c5a18d62e1be2e93ae18",
+      "date": "2025-08-18",
+      "photo": "06e048dd665159c2742b16f5247b6b40c0dc50713db73174dd3d9a19a0ba69ff",
+      "model": "7b57d252ece3101f75643bdc19a343d1078e6f4bdf55953e6cc5c1dc42cc1f7d",
+      "yaw": -1.8420388863833552,
+      "view": "16th Street toward UCSF Mission Hall (1203.7, 3019.88 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m28",
+        "model": "20c1a9bb30779ad2952068e4c6e6a80eb6608d305b60972988a6af1d96fdf157",
+        "note": "The main path now leads between the seating area and raised lawn. The bicycle hoops and hydrant are absent."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "3d0d06b14f6874cec87c089ae0a7c26ccef143c2b84e306b0d295de8888f6bdd",
+      "date": "2025-08-18",
+      "photo": "339c048f461ac2b6c7c358518d9c2af3331dd95b02210a2650ff1b281599e696",
+      "model": "4f977a3a201d6fb2c3aa801ddb04b4943c0483e1416dd3feb07bbf84e9646cb6",
+      "yaw": -1.970424460587824,
+      "view": "16th Street toward UCSF Mission Hall (1209.85, 3020.16 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m32",
+        "model": "3f199198f21b20991a6732bb342102c8988254a02b6d084dcf655117fe761c0b",
+        "note": "The glazed upper return and red atrium frame the path. The planting bed and mature tree cover remain understated."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "4a0c09572f11cc2cca2152ffb16386f102bde2cb10f372210d4e693b57cbd872",
+      "date": "2025-08-18",
+      "photo": "b4978ec1264708deba91278677b434573b119e49b0f64caa0aa5ac82980971e1",
+      "model": "2a126b48cefd820113b23957daa9d333aef00577a937c874f8be951d11aea30b",
+      "yaw": -1.6026317213030303,
+      "view": "16th Street toward UCSF Mission Hall (1217.07, 3029 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m36",
+        "model": "bdd71b22e195db0fd0aabbe93b2117ba6960c31a2531537a4aee59b23930ef74",
+        "note": "The lower wing now reads behind the open lawn. The rows of trees are less dense than the photograph."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "825ba33e632298518481e3ce6f7333239b6368b2199ab2c63b39ea54ad2d9e41",
+      "date": "2025-08-18",
+      "photo": "328e2b89a48eeb21fe33adced4722e670b4597b17d72a25ed942dbdb8a5c4140",
+      "model": "f1b305cace97b8d17769ccd7107d857a9a8d18d4779592fddf358069c4c4b338",
+      "yaw": -1.5958914590564,
+      "view": "16th Street toward UCSF Mission Hall (1223.75, 3029.72 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m40",
+        "model": "81df0c3addcb77d09fa05457da474ecca30171e99940d996f26ce8f49ac13845",
+        "note": "The separate rooflines and open court replace the brown east projection. Check the shaded walk behind the foliage."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "1d8651f00b377677c921565d99cac9d018ac75c5c5641de41732a0d11f03128e",
+      "date": "2025-08-18",
+      "photo": "fd11d8430a7cd243ab05eb211d326f4a9ed5507d99bcb01cebb9682b0c0f8c00",
+      "model": "5f8301a15b124648cc4cc2879cc22de94e682824546dc9fa889c585b65d16d71",
+      "yaw": -1.3476102026843524,
+      "view": "16th Street toward UCSF Mission Hall (1231.53, 3021.13 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m45",
+        "model": "d012681cdf88a94f32f3bc1812f14cf1887b3773cf96e94f1de25174aef522d7",
+        "note": "The lawn and lower facade replace the false wing at the garden edge. Foliage obscures much of the reference."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "c7610f88eda0ae948b899eaae6cd292799dedad6661d9016e5ece775e6d045d9",
+      "date": "2025-08-18",
+      "photo": "2d681d0aa6882a281f9bb9dfa7a5f33e4095c926466a1c889dd0f4ff8876b1a6",
+      "model": "23689592593126edb6c129fd91ac59f6c3b7a53c1a9ac73bb5267af94dda3d40",
+      "yaw": -1.6098909470967413,
+      "view": "16th Street toward UCSF Mission Hall (1240.82, 3021.53 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m51",
+        "model": "aeeaa554c8253fb0faf0ea178c77182a12d816361929afd3178da0ddd3daa83c",
+        "note": "The garden now opens beside the eastern approach. The parking court and hedge outside the footprint still differ."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "95962055ea7b2bf25908dd2d3cd6c6b842073cd0288e72b1b0ae0e451cd81b36",
+      "date": "2025-08-18",
+      "photo": "b547b3e3ce937e6cd84f11e3b0d0936aaa232ce9478017015bbc882e5d72cdfc",
+      "model": "633de7312b52e16c32cdffcb595c3ebba3483d78a8812f8b048ddb5d051d624f",
+      "yaw": -1.7093643033225623,
+      "view": "16th Street toward UCSF Mission Hall (1249.98, 3032.22 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m56",
+        "model": "8ad75a4c76ee4acfd29d67f6b7b4abec1a60282ed2d26a047335cab4a503affd",
+        "note": "The recessed court and projecting west corner now frame the lawn. Verify the streetlight and adjacent parking layout."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "99ac9bc52df7be703e4c780c8c8accb3fe614f275b8a1ef6ff658bc3502b9f19",
+      "date": "2025-08-18",
+      "photo": "d0d956f65123304d7f898bcbf5c2673094d301d25c2aa8634895a973e459c06b",
+      "model": "ced27f0b0cca231666d996f0c70f3c904b51a47ef4fd17d905964544de0c5b40",
+      "yaw": -1.974435845595852,
+      "view": "16th Street toward UCSF Mission Hall (1259.18, 3022.25 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m62",
+        "model": "97f1c102157c7896f944ae3ef1736b102f3ef6d3d87d261d60d8f1ba1bc7b1ee",
+        "note": "The fine vertical panels continue around the east end. The foreground parking and planting strip remain unfinished."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "6312c3514e02d22031cf763b4ea1445b02249cedfeebb8dd984d7c042aae372a",
+      "date": "2025-08-18",
+      "photo": "4de9edeba62d1b396675537ec3ee986cec4f6cff1d8d8823f64305c270fdd150",
+      "model": "aff39dc8474848297df3bdb7e1bc3f3eb851e781bb7bda928a690f1b21a16cff",
+      "yaw": -2.1232959637921818,
+      "view": "16th Street toward UCSF Mission Hall (1272.67, 3022.72 m)",
+      "note": "The brown wings falsely extended into the southeast garden and obscured the glazed atrium.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m70",
+        "model": "f8505f8176996bb49fba70046900a47e6df335efa7265cfa142ef531ed05bcf9",
+        "note": "Two stepped wings and a recessed glazed link face the open space. Verify the bike separators and curbside equipment."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "bf4aa21ce397fb9c7ef394cabb50d1c9500b2afce1c881facff55590cb6c04f2",
+      "date": "2025-08-20",
+      "photo": "bb7a8cb45773c76b64c920ad1a016e1186511d90900ddfa4845d4877652ab7f5",
+      "model": "5ecf31a449d10b762a63706e5e22ad8522a9c8335bbb641dbd27e51eac11e315",
+      "yaw": 2.419427539166477,
+      "view": "Third Street toward UCSF Mission Hall (1288.44, 2914.64 m)",
+      "note": "The brown east end omitted the blank central core and the alternating narrow panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m92",
+        "model": "cd9f3c64618bac9c078f9f2690d86df426a8d39492ce512a4ff713996ba0e7f9",
+        "note": "The pale blank stair core now separates two window groups facing Third. Parking and street trees differ."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "9f59131b88dbf8fb8bac30c20c455e41cb7ff9ba684880793533a9ffb0be0e05",
+      "date": "2025-08-20",
+      "photo": "53471c3a29dd64476d0b8943946f7b1981e8eb5cbb29fb3d68a9590aa027a526",
+      "model": "d04aa4602123355e9f0b26d24d702e71bdbdb7c0fe3f0440c5e939482be70ef7",
+      "yaw": 2.513560922634286,
+      "view": "Third Street toward UCSF Mission Hall (1288.74, 2920.26 m)",
+      "note": "The brown east end omitted the blank central core and the alternating narrow panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m93",
+        "model": "f2d4364d17b776a9b601f52b27149a177fb95aeb1911ce2866800cc223d81490",
+        "note": "A recessed central panel and rooftop enclosure replace the brown grid. The lower wall is partly hidden behind cars in the photograph."
+      }
+    },
+    {
+      "id": "0000378",
+      "segment": "19989000",
+      "baseline": "5cc55eea4c809c40e79372967a46fff90c0d162f",
+      "source": "839f114979c10fc760a9bef76a4c45a939f9af176b1dc332556aaee54275ea93",
+      "date": "2025-08-20",
+      "photo": "f602924b947852af20a008089f7e8df417fa6335067a651acdf4722a5cc0284d",
+      "model": "0fbdc90b5ff9d8c77a327c245f29220e313d6cd0f1723d2fffddbb1a509fb37e",
+      "yaw": 2.5835928254039833,
+      "view": "Third Street toward UCSF Mission Hall (1288.94, 2924.01 m)",
+      "note": "The brown east end omitted the blank central core and the alternating narrow panels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "ucsf-mission-hall-m94",
+        "model": "b736408331ef6295b0961c9d79c8f6620b04a6b2da207b9d6e963d5b366adf18",
+        "note": "The offset east bays now terminate beside the Campus Way windows. Check the service base and intersection markings."
+      }
     }
   ]
 }

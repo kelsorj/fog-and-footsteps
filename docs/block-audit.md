@@ -195,6 +195,13 @@ For each linked node, record the result of the visual corner and crossing review
 | UCSF Mission Bay and Koret Quad | 1,585 | 0 | Four open building records, coverage gaps along pedestrian walks |
 | Pacific between Webster and Buchanan | 1,590 | 5 | Walked all three adjoining sidewalks and checked residential entries, shutters and terraces. |
 | Battery at Pacific and Broadway | 1,594 | 4 | Four more records passed. All 57 approaches and eight sidewalk walks passed after closing two gaps behind planters at 750 Battery. |
+| Mission Hall between Fourth and Third | 1,594 | 0 | Compared 19 views along 16th and Third. Tested ten walking routes along the covered sidewalk, plaza, lobby and court. |
+
+## Mission Hall between Fourth and Third
+
+At [UCSF Mission Hall](http://127.0.0.1:5175/blocks.html#060750607012015), the southeast wing that covered a garden is gone. Two stepped wings, concrete fins and a glass atrium now face 16th Street. The public walk under the Fourth Street overhang is open. All 19 comparisons refer to one building. It remains open for the Fourth Street and Campus Way views.
+
+Fourth and 16th ([before](../public/audit/changes/missionfourth-before.png), [after](../public/audit/changes/missionfourth-after.png)) · Plaza on 16th ([before](../public/audit/changes/missionentry-before.png), [after](../public/audit/changes/missionentry-after.png)) · Mission Hall court ([before](../public/audit/changes/missionatrium-before.png), [after](../public/audit/changes/missionatrium-after.png)) · Mission Hall from Third ([before](../public/audit/changes/missionthird-before.png), [after](../public/audit/changes/missionthird-after.png))
 
 ## Battery at Pacific and Broadway
 
