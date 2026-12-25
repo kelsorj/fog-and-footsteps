@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750105001017',
+    image: 'pacificbronze',
+    title: 'Pacific beside the Old Ship Saloon',
+    note: 'Four window bays and a bronze brick base now fill the missing tower site. The west entrance still needs another angle.',
+    id: '0170246',
+    shot: '1453972512316575',
+  },
+  {
+    code: '060750105001017',
+    image: 'battery750',
+    title: '750 Battery',
+    note: 'The trellis and inset glass courtyard now sit behind iron panels. The planter edges prevent a walker becoming trapped.',
+    id: '0001732',
+    shot: '23925085380507274',
+  },
+  {
+    code: '060750105001017',
+    image: 'front747',
+    title: '747 Front',
+    note: 'The dark frontage now has pale sills, five upper bays and two recessed glass openings.',
+    id: '0001579',
+    shot: '176665334982830',
+  },
+  {
+    code: '060750105001017',
+    image: 'pacificpair733',
+    title: '733 Front at Pacific',
+    note: 'Two garage openings beside a smaller doorway turn the corner to a recessed lobby.',
+    id: '0001370',
+    shot: '135172188811092',
+  },
+  {
     code: '060750132003000',
     image: 'pacificwebsterbrick',
     title: 'Webster brick corner',

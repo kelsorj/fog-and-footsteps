@@ -194,6 +194,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Ellsworth below Powhattan | 1,585 | 4 | One more house passed on the west sidewalk. Tested stairs and garages. |
 | UCSF Mission Bay and Koret Quad | 1,585 | 0 | Four open building records, coverage gaps along pedestrian walks |
 | Pacific between Webster and Buchanan | 1,590 | 5 | Walked all three adjoining sidewalks and checked residential entries, shutters and terraces. |
+| Battery at Pacific and Broadway | 1,594 | 4 | Four more records passed. All 57 approaches and eight sidewalk walks passed after closing two gaps behind planters at 750 Battery. |
+
+## Battery at Pacific and Broadway
+
+On [Battery, Broadway, Front and Pacific](http://127.0.0.1:5175/blocks.html#060750105001017), restored the missing tower beside the saloon and corrected the Battery court and Front Street entrances. Fifteen comparisons from 14 panoramas added four passes. The two historic tower footprints represent one structure. Only the clearly visible wing passed.
+
+Pacific beside the Old Ship Saloon ([before](../public/audit/changes/pacificbronze-before.png), [after](../public/audit/changes/pacificbronze-after.png)) · 750 Battery ([before](../public/audit/changes/battery750-before.png), [after](../public/audit/changes/battery750-after.png)) · 747 Front ([before](../public/audit/changes/front747-before.png), [after](../public/audit/changes/front747-after.png)) · 733 Front at Pacific ([before](../public/audit/changes/pacificpair733-before.png), [after](../public/audit/changes/pacificpair733-after.png))
 
 ## Pacific between Webster and Buchanan
 

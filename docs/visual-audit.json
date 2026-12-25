@@ -432038,7 +432038,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "battery-transoms",
-        "model": "c5d7659cff599c770a74712a2c8f0f1d95f48911b6fd558aae3675d02d4a153a",
+        "model": "35a3bdde385c56a47e9002c578e5fc81bf3fa17eb048b075becc6e7d90f916de",
         "note": "Rebuilt two levels of red brick with three divided window banks, a glazed entrance at the left and a narrow recess on the right.",
         "registration": {
           "source": "321b5c9cc169142ebb06c33fb57eef5843b9b5b59f58f2784f94d475cdf88634",
@@ -432050,12 +432050,12 @@
         },
         "verification": {
           "inspected": "2026-12-24",
-          "render": "c5d7659cff599c770a74712a2c8f0f1d95f48911b6fd558aae3675d02d4a153a",
+          "render": "35a3bdde385c56a47e9002c578e5fc81bf3fa17eb048b075becc6e7d90f916de",
           "use": "Office in the city land use record DAGid_76205_20261208. The parcel lists 9,138 square feet of office space and no homes. The ground floor has display glazing and changed signs between 2022 and 2025. Camera moved 2.24 m west and 0.40 m south. The 4 sightlines including an opposite corner fit within 0.30 m.",
-          "roof": "The 2023 USGS returns place the flat roof at 14.53 m and the street parapet near 15.52 m. The taller infill to the south remains missing.",
+          "roof": "The 2023 USGS returns place the flat roof at 14.53 m and the street parapet near 15.52 m. The taller infill to the south is now present.",
           "windows": "Three groups of dark divided upper lights line up above transoms and tall street panes.",
           "doors": "The recessed left door has glazing on both sides. A second dark reveal beside the right display has no clearly visible door hardware.",
-          "access": "Reached four positions including the two reveals and walked 46.78 m in both directions. The taller neighbor is missing and the gap beside the right wall is unverified."
+          "access": "Reached four positions including the two reveals and walked 46.78 m in both directions. The new tower now closes the false gap beside the right wall."
         }
       },
       "angle": 4
@@ -432073,7 +432073,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "battery-transoms-brick",
-        "model": "e44a07e598b916eeb32ccf3a0cde64c8a57c8dafad836b1df21e2c6a396c216f",
+        "model": "fbf8eb3ae9900c0156b4d1dabec53786c7820db50134c1ae202ddb432044352c",
         "note": "Three banks of dark divided windows sit above the storefront. The van obscures the lower openings here, which the 2025 view resolves."
       },
       "view": "Street view from Battery opposite the three transoms"
@@ -432091,7 +432091,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "old-ship-saloon",
-        "model": "6a24a4130f4786023a0304d55927535c03cf7d5863afd6497d9cf114b5d5e20c",
+        "model": "6f794c9877538080dfc632293982924f31648ade9e4419c42dc4d008d0cdfa4f",
         "note": "Rebuilt the red brick saloon with paired north doors, dark cornice, narrow sash windows and the long Old Ship sign.",
         "registration": {
           "source": "7fa7b0f4c67cda577a0c86a6f580e616dca7be7f6afa827847545c5c145078f9",
@@ -432103,7 +432103,7 @@
         },
         "verification": {
           "inspected": "2026-12-24",
-          "render": "6a24a4130f4786023a0304d55927535c03cf7d5863afd6497d9cf114b5d5e20c",
+          "render": "6f794c9877538080dfc632293982924f31648ade9e4419c42dc4d008d0cdfa4f",
           "use": "Residential in the city land use record DAGid_76204_20261208. The city lists two dwellings. The photos resolve the saloon below them and the separate door marked 712. Camera moved 2.05 m west and 0.81 m south. The 4 sightlines including an opposite corner fit within 0.38 m.",
           "roof": "The 2023 USGS returns put the roof near 15.33 m and the parapet near 16.33 m.",
           "windows": "The ground floor has unevenly spaced shop panes below two rows of narrow dark sash windows. A tree obscures the exact pane divisions at the corner.",
@@ -432126,8 +432126,8 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "old-ship-saloon-blade",
-        "model": "377303f52ba8db4ba5c8362c7deb2c5c3da498a60cd00b4e5f23c311d30df271",
-        "note": "The number 712 is visible on the left door and the pale sign border ends beyond the windows. The taller adjoining building still needs a model."
+        "model": "bc1c3509b6969639e0b3947d08e65ce795fd3fd93dfb1b5f9f0337c5a1b07a75",
+        "note": "The number 712 is visible on the left door and the pale sign border ends beyond the windows. The adjoining tower now closes the former gap."
       },
       "view": "Street view from Battery by the paired north doors"
     },
@@ -432144,7 +432144,7 @@
       "finding": "mismatch",
       "recheck": {
         "revision": "old-ship-saloon-saloonDoor",
-        "model": "f255dd75766daa608db94cab0bdce8e9dd9c0da3b9b06601aa405086b694ea95",
+        "model": "ef5b405a5f637aa730365e234967639016353eee40d6ae9aebcf539896fa0814",
         "note": "Placed the dark entrance on the short return. Trees hide some upper windows and the 2021 outdoor seating is omitted."
       },
       "view": "Street view from Pacific toward the saloon entrance"
@@ -434610,6 +434610,344 @@
         "note": "A paneled shutter sits in the broad dark base under narrow vertical windows. The exact positions of the side recess and planting are unresolved. Mapillary 172810708685810 by GoProMAX3M on 2022-06-08."
       },
       "view": "Street view from Pacific at the Buchanan tower on Buchanan facing the vehicle entrance"
+    },
+    {
+      "id": "0170246",
+      "segment": "10118000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "321b5c9cc169142ebb06c33fb57eef5843b9b5b59f58f2784f94d475cdf88634",
+      "date": "2025-08-20",
+      "photo": "a8b9ddc4ab6745d5311280cd59f95d11ae05e398f91805b8d46f3484ea395767",
+      "model": "ad6ba997ab8bb7d6cbfa9e7fa7856225b6a1f6372d0e82e77d780084d26601c1",
+      "yaw": 0.307701,
+      "note": "The camera looked through a false passage to the far building 0001370. Only two old courtyard outlines remained on this occupied parcel.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-infill",
+        "model": "fafe47164c20302dd0e04e2f0ed8c90b230ec32c52530caa40e8ecfc46166be6",
+        "note": "Restored the Battery wing and low south entrance of the shared tower, with four bronze bays, blue upper glazing and a rooftop enclosure.",
+        "registration": {
+          "source": "321b5c9cc169142ebb06c33fb57eef5843b9b5b59f58f2784f94d475cdf88634",
+          "x": 819.83,
+          "z": -536.02,
+          "yaw": 0.307701,
+          "recordedX": 822.07,
+          "recordedZ": -536.42
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "fafe47164c20302dd0e04e2f0ed8c90b230ec32c52530caa40e8ecfc46166be6",
+          "use": "Mixed retail in the city land use record DAGid_161367_20261208. The parcel has 33 homes and retail. This is its Battery wing beside the saloon, sharing one structure with 0110180. Camera moved 2.24 m west and 0.40 m south. The 4 sightlines fit within 0.30 m.",
+          "roof": "The 2023 USGS returns show the main deck near 31.14 m, front parapet near 32.2 m and equipment near 35.2 m across the two wings. The portal has a lower roof.",
+          "windows": "A pale upper frame surrounds four blue panes over the bronze lower floors. The right end steps down beside the saloon.",
+          "doors": "Four tall dark window bays lead to a recessed portal on the right. Trees partially cover the entrance plaques.",
+          "access": "Walked both ways for over 88 m on Battery and checked all five approach lines including two in the portal. There is no side passage."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0170246",
+      "segment": "10118000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "15a3e864b9d30fed32912038f95f8147cc4c599bd153be627e53737706d62283",
+      "date": "2025-08-20",
+      "photo": "7741d3e011a71100ff0b1bd6128cc46191685a1d8f63e744aeab73ec56bb79f8",
+      "model": "6384f8378ac84fdf77cfa1d33e95adb11ad81b4deab61d23f9c6cffcf5f615a5",
+      "yaw": 0.04997,
+      "note": "The camera looked through a false passage to the far building 0001370. Only two old courtyard outlines remained on this occupied parcel.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-infill-portal",
+        "model": "97562c8233ac8d4a4857b342bc2876ef07ff012ac8d50531eafd47744296d485",
+        "note": "The brick saloon now meets the low portal directly. Two plaques flank the recessed dark entrance and four glazed bays sit to the left."
+      },
+      "view": "Street view from Battery opposite the low entrance"
+    },
+    {
+      "id": "0110180",
+      "segment": "10118000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "0a9be3315921ec9aeaecc559dc36038a1f1fc17b718426cb88744603f568f55a",
+      "date": "2021-08-10",
+      "photo": "7b7692e5f1becae69656080804cff73a91e4994b310a0b082611761f67ffb39b",
+      "model": "c8be8321e8874dcec389aef85bf5bea904d7cb6d6d4486c84395444f77f64984",
+      "yaw": -2.86848,
+      "note": "The old camera looked through a missing tower wing to the saloon 0041060 on Pacific. The occupied parcel shares a tower with 0170246.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "pacific-infill-high",
+        "model": "f4d0fdb03bd1976fec9dd178905449331726ce4e2a5e791d471d5d68ebe300d0",
+        "note": "Restored the inset upper glass, projecting pale bays, bronze lower frontage and east garage. Six approaches passed. The western entry remains too oblique to verify."
+      },
+      "view": "Street view from Pacific opposite the paired garage doors at 733 Front"
+    },
+    {
+      "id": "0001732",
+      "segment": "2762000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "4213bc1a340bd0461cad8b33ed94d6e47420501a8150cc78c567f31e082ed125",
+      "date": "2025-08-20",
+      "photo": "b5918f496412242730ebb3ad94e5d0362970b4c58845dfd42ae5d6882d70a4f0",
+      "model": "0b7138f4996f074fef281c64506c8356b73e27a74745282efa9d9e33a71e850b",
+      "yaw": 0.042561,
+      "note": "A pale flat apartment wall stood in place of the stepped brick office, without its deep entrance court or iron trellis.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-750",
+        "model": "16c5b837f9d5c6a6ad14e142644a0af25e58a3ef08c65a8be31369ad4c8064b5",
+        "note": "Rebuilt 750 Battery with four stepped brick bays, segmental arches, planted beds, iron screens and the recessed glass court entrance.",
+        "registration": {
+          "source": "4213bc1a340bd0461cad8b33ed94d6e47420501a8150cc78c567f31e082ed125",
+          "x": 819.82,
+          "z": -558.95,
+          "yaw": 0.042561,
+          "recordedX": 821.13,
+          "recordedZ": -559.53
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "16c5b837f9d5c6a6ad14e142644a0af25e58a3ef08c65a8be31369ad4c8064b5",
+          "use": "Office in the city land use record DAGid_76206_20261208. An office lobby is visible beyond the trellis. The street number is 750. Camera moved 1.31 m west and 0.58 m south. The 4 sightlines fit within 0.36 m.",
+          "roof": "The 2023 USGS returns show a high deck near 31.84 m, the east wing near 24.41 m and a setback enclosure near 36.91 m.",
+          "windows": "The brick piers step back along Battery. Arched dark glazing has opaque lower inserts, with wider divided panes above.",
+          "doors": "The glass doors sit deep inside the southern opening of the trellis. The north elevation has two lower recessed openings toward Front.",
+          "access": "Walked both ways along Battery and Broadway and tried 20 approaches. Trellis panels and beds block the planted sections. Two paths reached the court doors and backed out."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0001732",
+      "segment": "2762000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "2df1bb7529653d00663b17718f4730825401edfdf4752e38d17d552430c40f57",
+      "date": "2025-08-20",
+      "photo": "e7798293ecbbe80f60d05a42fc46e066c4f564d258feea3e801ac49358580f17",
+      "model": "b2292c7e63b022b5de1ff0bd1f55e5f3d9be907640f9e16830be25954f3bd0b1",
+      "yaw": -0.039613,
+      "note": "A pale flat apartment wall stood in place of the stepped brick office, without its deep entrance court or iron trellis.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-750-broadway",
+        "model": "d8520a280417c0717b2b71f1d0dc28bd556eec44e94dcc9e02a8bb9370afbd68",
+        "note": "The first red brick bay and pale lower panels now meet Broadway. The image also shows a bicycle crossing outside the scope of this facade check."
+      },
+      "view": "Street view from Battery by the Broadway crossing"
+    },
+    {
+      "id": "0001732",
+      "segment": "2762000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "e87bbc076ae93ead3b9af97b3d738c4efcec7f64f2a3613cc47156b70eb89c8d",
+      "date": "2025-08-20",
+      "photo": "45e65176e50027db90ad7167ab603ff49e570a192065993caf645ca90cf11319",
+      "model": "9e02493f231d6a93cff280ed26115417e29c1b2b2ed0f291b20610da5d7457ed",
+      "yaw": -0.09503,
+      "note": "A pale flat apartment wall stood in place of the stepped brick office, without its deep entrance court or iron trellis.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-750-arch",
+        "model": "0070c492e404a752d2f71c126ae3ef3face125871da13527912457a2f2bdf743",
+        "note": "Broad segmental heads rise over pale panels and planted brick beds. The trellis spans are blocked and the southern approach remains open."
+      },
+      "view": "Street view from Battery at the iron trellis"
+    },
+    {
+      "id": "0001732",
+      "segment": "2762000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "257c389a4d70f966fbd4807b73864b2483f0749f6974d5b092b7769857858e63",
+      "date": "2025-08-20",
+      "photo": "74573cf803f605147abd81aafa71313754038db9caa70de39df5465eedd00251",
+      "model": "2eee922aa6d0320cc6d4bb557539708d705fecb2bbd29a02dbfc126bda9fa7de",
+      "yaw": 1.595254,
+      "note": "A pale flat apartment wall stood in place of the stepped brick office, without its deep entrance court or iron trellis.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-750-band",
+        "model": "26a558f85a4ddab87f6471a6d6b82ceac400c68f742b099e7949f3d7a3f44d92",
+        "note": "Dark divided lights and a pale lower band replace the generic square windows. Parked bicycles were omitted."
+      },
+      "view": "Street view from Broadway facing the corner piers"
+    },
+    {
+      "id": "0001732",
+      "segment": "2762000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "01c06ed0febf56515437faa0e0fb59fe8baae049b95f3930443b487ce4c849ba",
+      "date": "2025-08-20",
+      "photo": "12b1a69287b32118c0574929c2305a60cf747e1c7f30e3bb7ead2489dc60da33",
+      "model": "0c233a58502700371b38ec08d03763daab96917cfe2d27b37513a97a33142f44",
+      "yaw": 1.715982,
+      "note": "A pale flat apartment wall stood in place of the stepped brick office, without its deep entrance court or iron trellis.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-750-entry",
+        "model": "d4cedcf1ccdd25f9e46e39da503a6f6fce0402d0b9635f14d2fe20d1e0850362",
+        "note": "The side has two recessed dark openings at the lower end and three taller bays uphill."
+      },
+      "view": "Street view from Broadway looking west"
+    },
+    {
+      "id": "0001579",
+      "segment": "3144000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "cc7dcc7a420e99dd906c816fc554a1effd41069ea39e26b83cc7a65e42930a2c",
+      "date": "2022-12-08",
+      "photo": "24963260145ccdca676c7642b235e135566588ea793d55b7ee2092aad222f372",
+      "model": "0ad4fe48e0140e5762afbe346dab6d0281b9a2dd9f406ff509dc06b56c536a8f",
+      "yaw": 2.93452,
+      "note": "The pale generic wall had small windows, a continuous strip below and no recessed pair of glazed openings on Front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-747",
+        "model": "c84d39e250a34d1280e8664dbd017991465e3212c47a11e69e3e2c7589bb5b85",
+        "note": "Rebuilt the dark four-level office shell with five broad industrial bays, pale horizontal trim, recessed Front entrances and the Broadway loading door.",
+        "registration": {
+          "source": "cc7dcc7a420e99dd906c816fc554a1effd41069ea39e26b83cc7a65e42930a2c",
+          "x": 925.62,
+          "z": -576.42,
+          "yaw": 2.93452,
+          "recordedX": 925.3,
+          "recordedZ": -574.36
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "c84d39e250a34d1280e8664dbd017991465e3212c47a11e69e3e2c7589bb5b85",
+          "use": "Office in the city land use record DAGid_76203_20261208. The dated views show office signs and a separate glazed bay marked 747 on Front. Current occupants were not checked. Camera moved 0.32 m east and 2.06 m north. The 3 sightlines fit within 0.28 m.",
+          "roof": "The 2023 USGS returns put the broad roof near 20.27 m, the parapet near 21.2 m and scattered high points near 22.6 m. Small equipment is simplified.",
+          "windows": "Five wide banks of divided windows repeat across each side in three upper rows. Pale sills contrast with the charcoal wall.",
+          "doors": "Two recessed glazed openings face Front beside narrow service doors. A broad dark loading door faces Broadway beside the red brick building.",
+          "access": "Checked twelve approaches including both glazed openings and the Broadway loading recess. Both sidewalks passed in each direction for over 88 m."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0001579",
+      "segment": "3144000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "bcf6c3f0d6f0875311a5db947691c1053fa76eaf7706106617e68d0533d18d07",
+      "date": "2025-08-20",
+      "photo": "5eeadb95854710f8548fe8738f4c66cc69e27a2343be999607636b66f5344282",
+      "model": "9be79be62c3d138d47247cc812ec53c074d6404c591aac2bbabc843bf187600f",
+      "yaw": 1.95602,
+      "note": "The pale generic wall had small windows, a continuous strip below and no recessed pair of glazed openings on Front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-747-ne",
+        "model": "5292f4bf688f85376a999227bc007ec7d12c96a2f8149c77384c3967af6b624d",
+        "note": "Matched the dark corner, pale sills and divided window banks. Historic tenant lettering is omitted."
+      },
+      "view": "Street view from Broadway east of Front"
+    },
+    {
+      "id": "0001579",
+      "segment": "3144000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "c9eb83d419a9a794feaff57bf0487a3a5f405d3d414da49eeb0a5d36785ad797",
+      "date": "2025-08-20",
+      "photo": "9089b6141144da07f3faf4dc433c86ce052b799c833cd6a37fdaa9f19e5d0117",
+      "model": "630ce192be5f2a4e5d612a8606899bf1968cc4cc2f07276ce60acf64ad31aaf1",
+      "yaw": 1.952449,
+      "note": "The pale generic wall had small windows, a continuous strip below and no recessed pair of glazed openings on Front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-747-windows",
+        "model": "1335261de0c9d9aaa6a52277d59a2cbd9993bb230dac0db1b062331942182ffe",
+        "note": "Five broad upper bays sit above the dark loading recess and the glazed street openings."
+      },
+      "view": "Street view from Broadway near the red brick transition"
+    },
+    {
+      "id": "0001579",
+      "segment": "3144000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "f6327e2ff0503e61570e3625aa11c2f6b95fbd77cc5e430dbc6d71777aa13086",
+      "date": "2022-12-08",
+      "photo": "eabfb32b8cb80d4a630bcbde31a691aa86540cf2e23cc9fe6b66f4156c2a917a",
+      "model": "431bebdf30e14239026f17394564a22fc7090265c41e63717b3a6837df110355",
+      "yaw": 2.595036,
+      "note": "The pale generic wall had small windows, a continuous strip below and no recessed pair of glazed openings on Front.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-747-loading",
+        "model": "1fc37a4dfe62e3d605bc71eb6d5764192d70d63a584da186e0bebc94506a8ab3",
+        "note": "The recessed glazed opening at 747 sits beside the narrower dark service opening. Temporary planters are omitted."
+      },
+      "view": "Street view from Front south of the lobby"
+    },
+    {
+      "id": "0001370",
+      "segment": "10118000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "0a9be3315921ec9aeaecc559dc36038a1f1fc17b718426cb88744603f568f55a",
+      "date": "2021-08-10",
+      "photo": "07a9e086750747917c8eceff5cfbdd8b85e2a61270173a6dd6fc948890bb55cf",
+      "model": "3adfffd3dd9aa123948008e29d166b40fff78cb2b50b277bdc6012a3920ac096",
+      "yaw": -1.247918,
+      "note": "The salmon apartment wall had an extra row of small windows and a retail strip where the paired roll-up gates should have been.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-733",
+        "model": "fa1ec73cec7d167a358d6e3393a43c8bf3306aef6b6dbfc563a7d4b0978d225d",
+        "note": "Rebuilt the charcoal corner with paired roller doors, separate narrow entrance, inset lobby at 733 Front and a succession of roof setbacks.",
+        "registration": {
+          "source": "0a9be3315921ec9aeaecc559dc36038a1f1fc17b718426cb88744603f568f55a",
+          "x": 876.22,
+          "z": -499.92,
+          "yaw": -1.247918,
+          "recordedX": 874.08,
+          "recordedZ": -500.38
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "fa1ec73cec7d167a358d6e3393a43c8bf3306aef6b6dbfc563a7d4b0978d225d",
+          "use": "Mixed retail in the city land use record DAGid_76211_20261208. The ground floor has shop glazing and the separate 733 Front entrance, with two Pacific vehicle bays. Current tenant use was not checked. Camera moved 2.14 m east and 0.46 m south. The 3 sightlines fit within 0.10 m.",
+          "roof": "The 2023 USGS returns show setbacks near 20, 23, 26.6 and 30.25 m. The center enclosure rises to about 35 m.",
+          "windows": "Broad divided upper panes and a dark horizontal strip sit over the paired shutters. Setback rows are visible above the street wall.",
+          "doors": "The wider western garage is left of a narrower garage and a pedestrian doorway on Pacific. The main recessed lobby is midway along Front.",
+          "access": "Checked fourteen positions including both garage recesses, the narrow door and 733. Walked Pacific and Front for over 88 m in each direction."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0001370",
+      "segment": "10118000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "ae871f82a138f5348e402b816f2d4e6999c93e1d2da537358eb94918e08245a6",
+      "date": "2021-08-10",
+      "photo": "5ab17f5bd1e71657f1bdbf94fd60f08c3ce435c7ccfab2124d4fa6b040e74305",
+      "model": "feee148354006dc17e42be8b2b9f8024b4809f29253fcfc7e34fd525f21a826f",
+      "yaw": -2.272192,
+      "note": "The salmon apartment wall had an extra row of small windows and a retail strip where the paired roll-up gates should have been.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-733-gray",
+        "model": "86b92eec2bd8e334d7e0479ce42e966c7fe64975c55a4d3d2511179541d5151e",
+        "note": "Two dark garage openings and a personnel door meet the retail frontage. Foliage hides some upper panes."
+      },
+      "view": "Street view from Pacific east of the garage pair"
+    },
+    {
+      "id": "0001370",
+      "segment": "10118000",
+      "baseline": "4f314b70f54556943fde64b6b57feab6f76dae2d",
+      "source": "b7165c9b281ce7f5243a8abea76be4348aefc598983349bd2d395bcb5874c906",
+      "date": "2022-06-13",
+      "photo": "aa91a8b9594d37e69559c886d3e208d34496c5eb88cd7cf91977ffda5418f4b7",
+      "model": "58fff163281cf6b3b9400f3f0ad69f0f8991b85c08437a2adf5fc82186c094e2",
+      "yaw": -2.392396,
+      "note": "The salmon apartment wall had an extra row of small windows and a retail strip where the paired roll-up gates should have been.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-733-office733",
+        "model": "a7b9f1619b0449169bde969facd4b20ec6c5254564ded4d20b21bdd6a3ec4768",
+        "note": "A separate frontal photograph resolves the recessed door numbered 733 Front. A street tree partly obscures the sign in this comparison."
+      },
+      "view": "Street view from Front looking north to 733"
     }
   ]
 }

@@ -399,6 +399,7 @@ import { upperMore, upperMoreSite } from './upperMore'
 import { taylorWest } from './taylorWest'
 import { southernRow } from './southernRow'
 import { pacificWalls } from './pacificWalls'
+import { nobRow21, nobRow21Site, nobRow21Plan } from './nobRow21'
 import { nobRow20, nobRow20Site } from './nobRow20'
 import { nobRow19, nobRow19Site, sansomePassage } from './nobRow19'
 import { nobRow18, nobRow18Site } from './nobRow18'
@@ -1029,6 +1030,7 @@ function architecture(
         bernalNext(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         bradfordEast(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
         southernRow(batch, item, near, near ? { walker: world, colliders: entry.colliders } : undefined) ??
+        nobRow21(batch, item, near, near && nobRow21Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         nobRow20(batch, item, near, near && nobRow20Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         nobRow19(batch, item, near, near && nobRow19Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
         nobRow18(batch, item, near, near && nobRow18Site(id) ? { walker: world, colliders: entry.colliders } : undefined, entry.owned) ??
@@ -2293,6 +2295,7 @@ export class CityWorld {
                 const plan = stocktonPlan(lot)
                 if (plan) return [plan]
               }
+              if (key === '3_-3' && (lot.id === '0170246' || lot.id === '0110180')) return nobRow21Plan(lot) ?? [lot]
               const measured = measuredPlan(lot)
               if (measured) return [measured]
               if (key === '3_7') {
