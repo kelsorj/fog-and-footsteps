@@ -193,6 +193,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Davis Court from Jackson to Washington | 1,581 | 0 | Checked the grocery arcade, west tower, fountain, crossings and both sides of the court. The Jackson curb passes the geometry test. |
 | Ellsworth below Powhattan | 1,585 | 4 | One more house passed on the west sidewalk. Tested stairs and garages. |
 | UCSF Mission Bay and Koret Quad | 1,585 | 0 | Four open building records, coverage gaps along pedestrian walks |
+| Pacific between Webster and Buchanan | 1,590 | 5 | Walked all three adjoining sidewalks and checked residential entries, shutters and terraces. |
+
+## Pacific between Webster and Buchanan
+
+On [Pacific Avenue from Webster to Buchanan](http://127.0.0.1:5175/blocks.html#060750132003000), 35 comparisons added nine first inspections and five passes. The brick corner, ivory apartments, narrow white and cream houses and green apartments have distinct entrances and rooflines. All 354 walking targets and 24 wall stops passed. Four records stay open.
+
+Webster brick corner ([before](../public/audit/changes/pacificwebsterbrick-before.png), [after](../public/audit/changes/pacificwebsterbrick-after.png)) · Ivory apartments on Pacific ([before](../public/audit/changes/pacificwebsterivory-before.png), [after](../public/audit/changes/pacificwebsterivory-after.png)) · White bay on Pacific ([before](../public/audit/changes/pacificwhitebay-before.png), [after](../public/audit/changes/pacificwhitebay-after.png)) · Cream parapet near Buchanan ([before](../public/audit/changes/pacificcreambay-before.png), [after](../public/audit/changes/pacificcreambay-after.png)) · Green apartments near Buchanan ([before](../public/audit/changes/pacificgreenbay-before.png), [after](../public/audit/changes/pacificgreenbay-after.png))
 
 ## UCSF Mission Bay and Koret Quad
 

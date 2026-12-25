@@ -551,5 +551,11 @@
     "checked": "Compared 36 street images covering four inventory footprints. Rebuilt Sandler, Rock, Genentech and Byers halls, Rutter and its garage. Walked the four quad edges and center path, lab stairs, covered entries and loading approaches.",
     "open": "Check signals, curb ramps, transit markings, service doors and planting. The three pedestrian walks lack municipal curb coverage. Weill is a supplemental model. Verify the other fronts and the complete perimeter.",
     "evidence": "https://realestate.ucsf.edu/document/mb-existing-pdf"
+  },
+  "060750132003000": {
+    "name": "Pacific between Webster and Buchanan",
+    "checked": "Walked all three adjoining sidewalks and checked residential entries, shutters and terraces.",
+    "evidence": "https://www.mapillary.com/app/?pKey=693348948761939",
+    "open": "Resolve the hidden terrace and doorway, scaffolded facade, remaining ground-floor differences, other frontages and corners."
   }
 }

@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750132003000',
+    image: 'pacificwebsterbrick',
+    title: 'Webster brick corner',
+    note: 'Pale arches, lower sash, steps and a planted entrance replace the uniform wall.',
+    id: '0006165',
+    shot: '693348948761939',
+  },
+  {
+    code: '060750132003000',
+    image: 'pacificwebsterivory',
+    title: 'Ivory apartments on Pacific',
+    note: 'Two recessed vehicle doors flank a planted entrance.',
+    id: '0007814',
+    shot: '1021698232565934',
+  },
+  {
+    code: '060750132003000',
+    image: 'pacificwhitebay',
+    title: 'White bay on Pacific',
+    note: 'A dark separate entry sits beside the garage and below a projecting bay.',
+    id: '0044439',
+    shot: '658487835906547',
+  },
+  {
+    code: '060750132003000',
+    image: 'pacificcreambay',
+    title: 'Cream parapet near Buchanan',
+    note: 'The four arched garage lights sit beneath narrow upper window groups.',
+    id: '0027356',
+    shot: '803172564077979',
+  },
+  {
+    code: '060750132003000',
+    image: 'pacificgreenbay',
+    title: 'Green apartments near Buchanan',
+    note: 'Angled bays flank the fire escape above a glazed entrance and service panel.',
+    id: '0010928',
+    shot: '883143582853306',
+  },
+  {
     code: '060750607012013',
     image: 'sandlereast',
     title: 'Sandler Neurosciences Center',

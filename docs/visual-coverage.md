@@ -1,16 +1,16 @@
 # Street verification by neighborhood
 
-**1,585 of 176,347 buildings (0.90%)** have passed all five street checks. **174,762** still need verification.
+**1,590 of 176,347 buildings (0.90%)** have passed all five street checks. **174,757** still need verification.
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,027 usable street comparisons, 11,666 buildings originally showed differences and 4,361 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,036 usable street comparisons, 11,675 buildings originally showed differences and 4,361 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 1,585 | 0.90% | 174,762 | 14,442 | 1,683 | 158,637 | 0 |
+| Citywide | 176,347 | 1,590 | 0.90% | 174,757 | 14,446 | 1,683 | 158,628 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 85 | 1.21% | 6,965 | 175 | 3 | 6,787 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
@@ -38,7 +38,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Outer Mission | 6,269 | 0 | 0.00% | 6,269 | 107 | 20 | 6,142 | 0 |
 | Outer Richmond | 9,997 | 0 | 0.00% | 9,997 | 1,717 | 85 | 8,195 | 0 |
 | Outside neighborhood polygons | 1,459 | 0 | 0.00% | 1,459 | 7 | 4 | 1,448 | 0 |
-| Pacific Heights | 3,276 | 26 | 0.79% | 3,250 | 42 | 3 | 3,205 | 0 |
+| Pacific Heights | 3,276 | 31 | 0.95% | 3,245 | 46 | 3 | 3,196 | 0 |
 | Portola | 4,364 | 48 | 1.10% | 4,316 | 50 | 5 | 4,261 | 0 |
 | Potrero Hill | 3,433 | 1 | 0.0291% | 3,432 | 16 | 1 | 3,415 | 0 |
 | Presidio | 807 | 0 | 0.00% | 807 | 262 | 100 | 445 | 0 |
@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,872 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,070 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,881 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,078 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 
