@@ -6,6 +6,20 @@ import type { TrafficMap } from './traffic/map'
 
 export const swell = { value: new T.Vector3(0, 0, 10) }
 
+// One horizon-sized triangle can lose more depth precision than the
+// 10 cm between the lowest tide and the harbor floor. Keep a single draw
+// with 600 m cells across the city, stretching only the far perimeter.
+export function waterGeometry() {
+  const sea = new T.PlaneGeometry(24000, 24000, 40, 40)
+  const p = sea.getAttribute('position')
+  for (let i = 0; i < p.count; i++) {
+    const x = p.getX(i), y = p.getY(i)
+    if (Math.abs(x) === 12000) p.setX(i, x * 5)
+    if (Math.abs(y) === 12000) p.setY(i, y * 5)
+  }
+  return sea
+}
+
 // Perturb only the existing plane's lighting. Offshore conditions decay
 // into sheltered water and short ripples fade out before they alias.
 export function waterMaterial() {

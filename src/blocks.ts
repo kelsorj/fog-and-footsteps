@@ -19,6 +19,24 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607011000',
+    image: 'kingsecond',
+    title: 'Second and King',
+    note: 'King stays straight past Oracle Park. Within 21 m of the junction, 90.3% of surveyed curb is within a metre of the game. Signs and signals remain open.',
+    walk: './#walk-1491_1606',
+    reference: 'https://data.sf.gov/resource/gmfx-8h6i.json?cnntext=23589000',
+    referenceLabel: 'City street node ↗',
+  },
+  {
+    code: '060750102021004',
+    image: 'hydetide',
+    title: 'Hyde Street Harbor',
+    note: 'Same high tide of +1.24 m in both views. Fishing boats and finger docks now rise together. The shore end of the ramp stays fixed.',
+    walk: './#walk--735_-1968',
+    reference: 'https://tidesandcurrents.noaa.gov/stationhome.html?id=9414290',
+    referenceLabel: 'Tide station ↗',
+  },
+  {
     code: '060750607012011',
     image: 'dillerlab',
     title: 'Diller laboratories',
@@ -4987,7 +5005,7 @@ async function start() {
     const r = blocks.get(c.code)!.rows.find((b) => b.id === c.id)
     el('actions').replaceChildren(
       r ? link('Survey record', './survey.html#' + r.segment + '/' + r.id) : link('Walk here', c.walk!),
-      c.plan
+      c.reference ? link(c.referenceLabel, c.reference) : c.plan
         ? link(c.code === '060750254023006' ? 'City stall plan ↗' : 'Stairway photos ↗', c.plan)
         : link('Street photo ↗', 'https://www.mapillary.com/app/?pKey=' + c.shot),
     )

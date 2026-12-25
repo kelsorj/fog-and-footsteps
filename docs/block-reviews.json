@@ -605,5 +605,17 @@
     "checked": "Compared 17 Third Street views, including both corners. Checked the roof steps and projected upper floors.",
     "evidence": "https://www.mapillary.com/app/?pKey=734070799622928",
     "open": "Check the west elevation and service entrances. Signals, red lane markings and crossings need further work."
+  },
+  "060750607011000": {
+    "name": "Oracle Park at Second and King",
+    "checked": "Compared curb profiles and crossing bands at city node 23589000. Checked both directions of traffic across the tile seam.",
+    "open": "Verify signals, turn signs, the rail platform and the remaining frontage on foot.",
+    "evidence": "https://data.sf.gov/resource/gmfx-8h6i.json?cnntext=23589000"
+  },
+  "060750102021004": {
+    "name": "Hyde Street Harbor",
+    "checked": "Checked the in-game boats, piers and gangway at low and high water.",
+    "open": "Verify the shore buildings and public pedestrian approaches against current street photographs.",
+    "evidence": "https://tidesandcurrents.noaa.gov/stationhome.html?id=9414290"
   }
 }

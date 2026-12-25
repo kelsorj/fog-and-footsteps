@@ -79,3 +79,21 @@ test('all three Mission Creek gangways meet both the fixed bank and the moving c
   }
   world.free()
 })
+
+test('the sea retains the horizon but uses short triangles over all playable harbor tiles', async () => {
+  const { waterGeometry } = await server.ssrLoadModule('/src/bay.ts')
+  const sea = waterGeometry()
+  const positions = sea.getAttribute('position')
+  for (const axis of ['getX', 'getY']) {
+    const values = Array.from({ length: positions.count }, (_, i) => positions[axis](i))
+    const coords = [...new Set(values)].sort((x, y) => x - y)
+    assert.equal(coords[0], -60000)
+    assert.equal(coords.at(-1), 60000)
+    for (let i = 1; i < coords.length; i++) {
+      if (coords[i] >= -10000 && coords[i - 1] <= 10000)
+        assert.ok(coords[i] - coords[i - 1] <= 600)
+    }
+  }
+  assert.ok(sea.index.count <= 3200 * 3)
+  sea.dispose()
+})

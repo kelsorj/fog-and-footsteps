@@ -44,7 +44,7 @@ import { bernalNext } from './bernalNext'
 import { bradfordEast } from './bradfordEast'
 import { pineJones } from './pineJones'
 import { goldmanCourts, goldmanPlan, goldmanClub, goldmanGrade } from './goldman'
-import { waterMaterial } from './bay'
+import { waterGeometry, waterMaterial } from './bay'
 import { grantBuilding } from './grantAvenue'
 import { townsendEquipment, townsendPlan } from './townsend'
 import { fortScott } from './fortScott'
@@ -2098,7 +2098,7 @@ export class CityWorld {
         !inLagoon(x, z) &&
         !this.land.submerged(x, z)
       )
-    const sea = new T.Mesh(new T.PlaneGeometry(120000, 120000), waterMaterial())
+    const sea = new T.Mesh(waterGeometry(), waterMaterial())
     this.sea = sea
     sea.rotation.x = -Math.PI / 2
     scene.add(sea)
