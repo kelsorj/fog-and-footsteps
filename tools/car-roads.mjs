@@ -146,12 +146,16 @@ for (const file of readdirSync(world)
         if (path[i].join() === p[i].join()) path[i] = nodes[j]
       }
     }
-    if (direction === 'T') {
+    // East of Second the two King CNN directions put both through
+    // movements across the Muni tracks. Keep the ballpark side eastbound.
+    const kingPair = name === 'King' && pavement && (id === 7831101 || id === 7831201)
+    const reverse = kingPair ? id === 7831101 : direction === 'T'
+    if (reverse) {
       path.reverse()
       nodes.reverse()
     }
     const core = name === 'California' && Math.abs(z) < 10 && x > -390 && x < 150
-    let outer = split ? split.side * (direction === 'T' ? -1 : 1) : 0
+    let outer = split ? split.side * (reverse ? -1 : 1) : 0
     if (pavement && !outer) {
       const start = path[0].join() !== nodes[0].join()
       const [a, b] = start ? path : path.slice(-2)
@@ -160,8 +164,12 @@ for (const file of readdirSync(world)
     }
     const spaces = parking(path, width, core ? 0 : capacity, id, outer)
     const entry = [id, rank, direction === 'B' ? width : -width, path, spaces, profile]
-    const start = streets.stopDistance(path[0], path[1])
-    const end = streets.stopDistance(path.at(-1), path.at(-2))
+    // A divided approach can have a short tangent extension inside
+    // the zebra. Search along the full tangent at the shifted end.
+    const start = Math.max(streets.stopDistance(path[0], path[1]),
+      pavement && path[0] !== nodes[0] ? streets.stopDistance(path[0], path[2]) : 0)
+    const end = Math.max(streets.stopDistance(path.at(-1), path.at(-2)),
+      pavement && path.at(-1) !== nodes[1] ? streets.stopDistance(path.at(-1), path.at(-3)) : 0)
     if (pavement || start > 14 || end > 14) {
       entry.push({
         nodes: pavement ? nodes : undefined,

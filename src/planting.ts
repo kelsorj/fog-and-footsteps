@@ -13,6 +13,29 @@ export type Planting = {
 // bake. Move only the affected trunks to the closest clear planting strip.
 // Coordinates are estimates. Preserve the original survey and young-tree scale.
 const curbTrees: Record<string, [number, number, number, number][]> = {
+  // Maintain both planting strips on Second and the bend onto King.
+  // Keep the median trees outside the light rail bed.
+  '6_6': [
+    [1520, 1594.8, 1521.4, 1596.75],
+    [1540.7, 1579.3, 1542.1, 1581.23],
+    [1553.1, 1557.8, 1555.5, 1570.74],
+    [1559.3, 1565.5, 1560.36, 1566.96],
+  ],
+  '5_6': [
+    [1460.2, 1576.8, 1458.32, 1578.16],
+    [1480.1, 1576.2, 1481.15, 1575.44],
+    [1475.2, 1570.0, 1476.52, 1569.05],
+    [1470.5, 1563.3, 1471.72, 1562.42],
+    [1466.4, 1557.6, 1467.6, 1556.73],
+    [1462.2, 1551.9, 1463.45, 1550.99],
+    [1456.3, 1543.9, 1457.63, 1542.94],
+    [1452.5, 1538.3, 1453.66, 1537.46],
+    [1448.6, 1531.7, 1449.19, 1531.27],
+    [1443.6, 1525.5, 1444.52, 1524.83],
+  ],
+  '6_5': [
+    [1591.1, 1495.4, 1590.86, 1495.25],
+  ],
   // Leave 0.64 m beside the fitted curb at Nevada below Powhattan
   // and the wider east arm of Jackson at Front.
   '-5_22': [[-1061.7, 5543.4, -1060.93, 5543.4]],

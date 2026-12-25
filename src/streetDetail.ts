@@ -160,11 +160,20 @@ export function narrowStreetPaths() {
 // Match the fitted route, including the bends. The two lane ends are
 // physically separate even when the traffic graph uses one shared node.
 type JunctionFit = [string, number, Point[], Point | null, Point | null, [number, Point[]][]]
+// The inset simplifies each block separately, sometimes in reverse order.
+// Match both the shared node and its neighbor to distinguish the four legs.
+const kingTips = new Map<string, Point>()
+const insetKey = (a: Point, b: Point) => [...a, ...b].map(Math.round).join()
 const pavement = new Map<string, Street[]>()
 for (const [name, width, path, start, end, openings] of junctions as JunctionFit[]) {
   const line = path.slice()
   if (start) line[0] = start
   if (end) line[line.length - 1] = end
+  if (name === 'King') {
+    const source = (curbFits as CurbFit[]).find((r) => r[0] === name && r[4]?.join() === path.join())?.[2] ?? path
+    if (start) kingTips.set(insetKey(source[0], source[1]), start)
+    if (end) kingTips.set(insetKey(source.at(-1)!, source.at(-2)!), end)
+  }
   pavement.set([name, width, ...path].join(), [
     [name, width, line, 1],
     ...openings.map(([w, p]): Street => [name, w, p, 1]),
@@ -365,6 +374,8 @@ export class StreetDetail {
     // All tiles sharing a corner must paint the same inset along each axis.
     data = nevadaCrossing(data)
     for (const [index, original] of data.marks.entries()) {
+      // The extra stripe runs lengthwise along the Oracle Park sidewalk.
+      if (original.join() === '1514.5,1616,1525.2,1607.1,0') continue
       const fit = crossingFits.get(original.join())
       const m = fit ? fit[1] : original
       const inset = paintInsets.get(m.join()) ?? (fit ? fit[2] : data.trims?.[index])
@@ -423,6 +434,11 @@ export class StreetDetail {
       atlas.streets = atlas.streets.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[2]))
       atlas.names = names.filter((_, i) => keep[i]).concat(data.roads.map((r) => r[0]))
       atlas.streets = atlas.streets.map((path, i) => {
+        if (atlas.names![i] === 'King St' && path.length > 1) {
+          const start = kingTips.get(insetKey(path[0], path[1]))
+          const end = kingTips.get(insetKey(path.at(-1)!, path.at(-2)!))
+          if (start || end) return [start ?? path[0], ...path.slice(1, -1), end ?? path.at(-1)!]
+        }
         const turn = upperPacheco(atlas.names![i], path)
         return turn ? turn.upper.concat(turn.lower.slice(1)) : path
       })

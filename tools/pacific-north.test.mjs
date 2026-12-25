@@ -71,7 +71,8 @@ for (const [name, index, original, fitted] of [
 ]) {
   test('Pacific at ' + name + ' extends the north crossing on both tiles and keeps paint clear of the gutters', () => {
     assert.deepEqual(source.marks[index], original)
-    assert.deepEqual(streets.marks[index], fitted)
+    // The Oracle Park sidewalk stripe is retired before these marks.
+    assert.deepEqual(streets.marks[index - 1], fitted)
     for (const { details } of [north, south]) {
       for (const marks of [details.marks, details.paint]) {
         const matches = marks.filter(m => m.join() === original.join() || m.join() === fitted.join())

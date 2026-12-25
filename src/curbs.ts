@@ -291,5 +291,27 @@ export function curbMesh(
       triangle(k, k + stride, k + 1)
       triangle(k + 1, k + stride, k + stride + 1)
     }
+  // The surveyed strip between the tracks east of Second is only 61 cm
+  // wide. It falls between grid samples, so build its four sides directly.
+  if (x === 1500 && z === 1500 && roads.some(([name, , path]) =>
+    name === 'King' && path.some(([a, b]) => a === 1510.53 && b === 1612.27))) {
+    const rim: number[] = []
+    for (const side of [0, 1]) {
+      for (let i = 0; i <= 5; i++) {
+        const t = side ? 1 - i / 5 : i / 5
+        rim.push(vertex(4.47 + 2.46 * t + 0.5 * side, 97.47 + 3.4 * t - 0.35 * side, 0, 4, 4))
+      }
+    }
+    for (let i = 0; i < 5; i++) {
+      face(rim[i], rim[i + 1], rim[11 - i])
+      face(rim[i + 1], rim[10 - i], rim[11 - i])
+    }
+    for (let i = 0; i < rim.length; i++) {
+      const a = rim[i], b = rim[(i + 1) % rim.length]
+      gutter.push(a, b)
+      face(a, foot(a), b)
+      face(b, foot(a), foot(b))
+    }
+  }
   if (indices.length) return { positions, indices, profile, gutter, infill }
 }
