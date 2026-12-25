@@ -23,7 +23,7 @@ after(() => server.close())
 test('Koret Quad removes exactly the pedestrian links and retains adjacent drives and Fourth', () => {
   const s = new StreetDetail(data('street-detail'), {})
   const removed = new Set()
-  for (const key of ['3_11', '4_11', '4_10']) {
+  for (const key of ['3_11', '4_11', '4_10', '5_11']) {
     const original = data(key).r
     const copy = structuredClone(original)
     const routes = s.routes(key, original)
@@ -32,8 +32,9 @@ test('Koret Quad removes exactly the pedestrian links and retains adjacent drive
     for (const [name, , p] of copy) {
       if (!['Gene Friend', 'Fifth', 'The Feeney', '04Th'].includes(name)) continue
       const walk =
+        (name === 'Gene Friend' && p.join() === '1306.48,2817.98,1175.62,2807.24') ||
         p.length === 2 && p.every(([x, z]) => x >= 1020 && x < 1176 && z >= 2795 && z < 2912) && name !== '04Th'
-      if (walk) removed.add(name)
+      if (walk) removed.add(p.join())
       for (const network of [routes, roads]) {
         assert.equal(
           network.some(([n, , path]) => n === name && path.join() === p.join()),
@@ -43,7 +44,7 @@ test('Koret Quad removes exactly the pedestrian links and retains adjacent drive
       }
     }
   }
-  assert.equal(removed.size, 3)
+  assert.equal(removed.size, 4)
 })
 
 test('preserve the west basin, east rise and grade outside the survey', () => {

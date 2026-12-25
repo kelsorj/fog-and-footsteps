@@ -429,7 +429,7 @@ import { ucsfSouth } from './ucsfSouth'
 import { ucsfWest } from './ucsfWest'
 import { davisGarage } from './davisGarage'
 import { davisArcade } from './davisArcade'
-import { koretQuad, quadCanopy, quadPaving } from './koretQuad'
+import { friendPaving, koretQuad, quadCanopy, quadPaving } from './koretQuad'
 import { courtPaving, davisCourt } from './davisCourt'
 import { vistaNorth } from './vistaNorth'
 import { vanNessGables } from './vanNessGables'
@@ -752,6 +752,7 @@ function groundTexture(
   if (curbs) gutters(g, curbs)
   if (x === -1250 && (z === -750 || z === -1000)) vanNessPaint(g)
   if (x === 1000 && z === 2750) quadPaving(g, near)
+  if ((x === 1000 || x === 1250) && z === 2750) friendPaving(g, near)
   if (x === 1000 && z === -500) courtPaving(g, near)
   if (x === 750 && z === -500) customHouseGround(g)
   if (x === 500 && z === -500) hotalingPaving(g)

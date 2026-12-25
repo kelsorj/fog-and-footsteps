@@ -452,9 +452,10 @@ export class StreetDetail {
     const details = this.cells.get(key)
     const roads = original.filter(([name, , path]) => {
       if (this.replaced(name, path)) return false
-      // UCSF's pedestrian plan and site survey show promenades on three
-      // sides of Koret Quad. Preserve Fourth and the service drives.
-      if (path.length === 2 && path[0][0] >= 1020 && path[0][0] < 1180) {
+      // UCSF's pedestrian plan and site survey show promenades around
+      // Koret Quad and the plaza east of Fourth. Preserve the service drives.
+      if (path.length === 2 && path[0][0] >= 1020 && path[0][0] <= 1306.48) {
+        if (name === 'Gene Friend' && path.join() === '1306.48,2817.98,1175.62,2807.24') return false
         if (name === 'Gene Friend' && path.join() === '1175.62,2807.24,1029.47,2795.25') return false
         if (name === 'The Feeney' && path.join() === '1167.05,2911.64,1020.9,2899.64') return false
         if (name === 'Fifth' && path.join() === '1029.47,2795.25,1020.9,2899.64') return false

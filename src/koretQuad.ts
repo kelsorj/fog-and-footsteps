@@ -163,3 +163,34 @@ export function koretQuad(b: Batch, near: boolean) {
   }
   return parts
 }
+
+// Gene Friend Way east of Fourth. The vehicle centerline runs through a
+// double row of trees, south of the pedestrian mall and two steel plates.
+// Both terrain tiles use the same origin so the joints line up at x=1250.
+export function friendPaving(g: CanvasRenderingContext2D, near: boolean) {
+  g.save()
+  g.translate(1175.62, 2807.24)
+  g.rotate(angle)
+  g.fillStyle = '#c7bba9'
+  g.fillRect(5.4, -30, 128, 47.6)
+  g.fillStyle = '#97948e'
+  g.fillRect(5.4, -22.1, 127, 10.6)
+  g.fillStyle = '#b19c80'
+  g.fillRect(12, -9.8, 118, 13.2)
+  g.fillStyle = '#827255'
+  for (const x of [12, 51, 95]) {
+    const width = x === 51 ? 38 : 33
+    g.fillRect(x, -6.8, width, 3.2)
+    g.fillRect(x, -1.1, width, 2.7)
+  }
+  if (near) {
+    g.fillStyle = '#a89e8e'
+    for (let x = 6.6; x < 133; x += 2.4) {
+      g.fillRect(x, -29.7, 0.065, 7.6)
+      g.fillRect(x, 3.4, 0.065, 14.2)
+    }
+    g.fillStyle = '#ddd4c8'
+    for (const v of [-22.1, -11.6, 3.4]) g.fillRect(5.4, v, 127, 0.2)
+  }
+  g.restore()
+}
