@@ -575,5 +575,23 @@
     "checked": "Tested 24 walks at the three crossings and adjoining sidewalks. Reviewed the garage on Washington, Davis and Clay.",
     "evidence": "https://www.mapillary.com/app/?pKey=1350921883124677",
     "open": "Check the footbridges, roof garden, signs, loading apron, shutter details, planting, signals and current park-side curb. Keep 30056000, 30050000 and 54036000 open."
+  },
+  "060750226002004": {
+    "name": "Health campus south of 16th Street",
+    "checked": "Compared nine views of Gateway, the hospital, Energy Center, garage and Owens frontage. The 2023 survey found a roof over an area shown as vacant.",
+    "open": "Restore the missing Bakar wing, check Gateway and hospital heights, remove duplicate planting, compare garage screens, mural fence and entrances. Check crossings and public walks.",
+    "evidence": "https://realestate.ucsf.edu/document/mb-existing-pdf"
+  },
+  "060750607012014": {
+    "name": "Mission Bay housing",
+    "checked": "Three views show pale, ochre and white buildings with tall corner elements.",
+    "open": "Check all four housing buildings, especially the unsampled fourth structure, palm planting, entrances and intersections.",
+    "evidence": "https://campuslifeserviceshome.ucsf.edu/housing/mission-bay-housing"
+  },
+  "060750607013015": {
+    "name": "Laboratory frontage near Owens",
+    "checked": "Three views show seams in the existing image panels and a missing corner of glass.",
+    "open": "Check base ventilation, end walls, glazing, entrance recesses, service paths and crossings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1199119695315814"
   }
 }

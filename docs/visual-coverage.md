@@ -4,13 +4,13 @@
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,051 usable street comparisons, 11,690 buildings originally showed differences and 4,361 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,059 usable street comparisons, 11,697 buildings originally showed differences and 4,362 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 1,599 | 0.91% | 174,748 | 14,452 | 1,683 | 158,613 | 0 |
+| Citywide | 176,347 | 1,599 | 0.91% | 174,748 | 14,460 | 1,683 | 158,605 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 85 | 1.21% | 6,965 | 175 | 3 | 6,787 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
@@ -30,7 +30,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Marina | 4,415 | 0 | 0.00% | 4,415 | 19 | 2 | 4,394 | 0 |
 | McLaren Park | 233 | 36 | 15.45% | 197 | 141 | 39 | 17 | 0 |
 | Mission | 8,139 | 1 | 0.0123% | 8,138 | 67 | 15 | 8,056 | 0 |
-| Mission Bay | 420 | 0 | 0.00% | 420 | 12 | 0 | 408 | 0 |
+| Mission Bay | 420 | 0 | 0.00% | 420 | 16 | 0 | 404 | 0 |
 | Nob Hill | 1,792 | 216 | 12.05% | 1,576 | 64 | 6 | 1,506 | 0 |
 | Noe Valley | 6,356 | 0 | 0.00% | 6,356 | 56 | 14 | 6,286 | 0 |
 | North Beach | 1,664 | 8 | 0.48% | 1,656 | 38 | 0 | 1,618 | 0 |
@@ -40,7 +40,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Outside neighborhood polygons | 1,459 | 0 | 0.00% | 1,459 | 7 | 4 | 1,448 | 0 |
 | Pacific Heights | 3,276 | 31 | 0.95% | 3,245 | 46 | 3 | 3,196 | 0 |
 | Portola | 4,364 | 48 | 1.10% | 4,316 | 50 | 5 | 4,261 | 0 |
-| Potrero Hill | 3,433 | 1 | 0.0291% | 3,432 | 16 | 1 | 3,415 | 0 |
+| Potrero Hill | 3,433 | 1 | 0.0291% | 3,432 | 20 | 1 | 3,411 | 0 |
 | Presidio | 807 | 0 | 0.00% | 807 | 262 | 100 | 445 | 0 |
 | Presidio Heights | 2,219 | 0 | 0.00% | 2,219 | 42 | 1 | 2,176 | 0 |
 | Russian Hill | 2,433 | 32 | 1.32% | 2,401 | 33 | 1 | 2,367 | 0 |
@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,896 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,090 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,904 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,090 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 

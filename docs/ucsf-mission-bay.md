@@ -40,3 +40,25 @@ The [Mission Hall block](http://127.0.0.1:5175/blocks.html#060750607012015) adds
 | --- | --- | --- |
 | Fourth Street overhang | ![Original brown wing](mission-before.webp) | ![Open corner and concrete frame](mission-after.webp) |
 | Ground view across the quad | ![Original lawn](lawn-before.webp) | ![Raised lawn and shared street foliage](lawn-after.webp) |
+
+## Open comparisons south and east of the quad
+
+These 15 additional camera positions cover eight previously unreviewed records. They have no verification credit. The [UCSF map](https://realestate.ucsf.edu/document/mb-existing-pdf), [project photographs](https://www.stantec.com/en/projects/united-states-projects/u/ucsf-precision-cancer-medicine-building) and 2023 elevation returns show a missing Bakar Precision Cancer Medicine Building beside Gateway. A 55 by 25 metre area inside that wing has a median return elevation of 39.18 m and no game footprint. This is one measured patch within the missing wing.
+
+| Inventory record | Mapillary reference | Outstanding difference |
+| --- | --- | --- |
+| 0000036 | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=1409765010132236) | Gateway glass overhang and roof shade are missing. |
+| 0000036 | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=1077328164510779) | The upper glass projects over a planted setback. The game places a dark grid beside a vacant parcel. |
+| 0000036 | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=1295741468846292) | Large projecting glass Bakar wing at 16th and Third is missing. |
+| 0000036 | [marker_geo1 · 2025-08-20](https://www.mapillary.com/app/?pKey=1100215495406769) | Foliage obscures the low hospital facade, which should include green glass. |
+| 0000036 | [marker_geo1 · 2025-08-20](https://www.mapillary.com/app/?pKey=1813427659290617) | A pale wall and campus sign replace the continuous dark glass here. |
+| 0000036 | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=1048247700722820) | Trees obscure the south wing. Check the continuous light cladding and trees. |
+| 0000967 | [marker_geo1 · 2025-08-20](https://www.mapillary.com/app/?pKey=751363614292912) | Photographic base already exists, but the game overlays trees over the palms. |
+| 0001967 | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=2546738272379172) | Pale one-storey building and fence in the photo, repetitive brick in the game. |
+| 0001004 | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=1329825985486509) | Garage screens with bronze panels are missing. Low building masks base. |
+| 0000575 | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=790628223463049) | Photo panels stop abruptly at an end wall with generic windows. |
+| 0000575 | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=1199119695315814) | Trim the spurious strip of apartment windows through dark vents. |
+| 0000575 | [marker_geo1 · 2025-08-18](https://www.mapillary.com/app/?pKey=747447008080573) | At Owens the glazed corner is missing. |
+| 0001634 | [marker_geo1 · 2025-08-20](https://www.mapillary.com/app/?pKey=1290597745808097) | Pale ochre and white wings meet the tree-lined corner. |
+| 0004350 | [marker_geo1 · 2025-08-20](https://www.mapillary.com/app/?pKey=1130888662292482) | Bright east tower has white panels, palms and a deep base. |
+| 0001629 | [marker_geo1 · 2025-08-20](https://www.mapillary.com/app/?pKey=1044313264211084) | The south wing should have ochre strips with a strong shadow at ground level. |

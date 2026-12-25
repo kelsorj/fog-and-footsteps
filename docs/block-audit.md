@@ -198,6 +198,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Mission Hall between Fourth and Third | 1,594 | 0 | Compared 19 views along 16th and Third. Tested ten walking routes along the covered sidewalk, plaza, lobby and court. |
 | Vallejo to Broadway between Battery and Front | 1,599 | 5 | Checked eight buildings, 33 approaches and eight sidewalk walks. Five street records passed. |
 | One Maritime Plaza at Washington and Davis | 1,599 | 0 | Tested 24 walks at the three crossings and adjoining sidewalks. Reviewed the garage on Washington, Davis and Clay. |
+| Mission Bay south campus, housing and Owens | 1,599 | 0 | Eight open records across three more blocks. [Street comparisons](ucsf-mission-bay.md#open-comparisons-south-and-east-of-the-quad) |
 
 ## One Maritime Plaza at Washington and Davis
 
