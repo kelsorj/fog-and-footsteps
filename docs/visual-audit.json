@@ -435290,6 +435290,613 @@
         "model": "b736408331ef6295b0961c9d79c8f6620b04a6b2da207b9d6e963d5b366adf18",
         "note": "The offset east bays now terminate beside the Campus Way windows. Check the service base and intersection markings."
       }
+    },
+    {
+      "id": "0008914",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "bf06e5ddcf310d3dee057b43ee5504e1a9138cadb13ff6400702510f6b0b6376",
+      "date": "2022-06-09",
+      "photo": "4912a708ffc6624075c861f4308dbe8c1903e246ada7aad5abb923b55aaadc41",
+      "model": "398f95883a6217eec27c9204b50fceabb38589ed3e5901359947a4565c8633e6",
+      "yaw": 1.496417,
+      "note": "The gray industrial corner had a grid of individual windows, missing both long bands and the rolling door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-battery",
+        "model": "d220487bf979389c66c73ef8f6b742e8e40903b8c218af59cae2ccebe09b9fc2",
+        "note": "Replaced the generic grid with charcoal walls, two banks of horizontal glazing and the pair of recessed Vallejo doors.",
+        "registration": {
+          "source": "bf06e5ddcf310d3dee057b43ee5504e1a9138cadb13ff6400702510f6b0b6376",
+          "x": 852.07,
+          "z": -713.2,
+          "yaw": 1.496417,
+          "recordedX": 849.61,
+          "recordedZ": -712.96
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "d220487bf979389c66c73ef8f6b742e8e40903b8c218af59cae2ccebe09b9fc2",
+          "use": "Mixed use in the city land use record DAGid_159483_20261208. The city records mixed use. The two-level gray frontage has a vehicle door and separate street entry. Camera moved 2.46 m east and 0.24 m north. The 3 sightlines fit within 0.29 m.",
+          "roof": "The 2023 USGS returns place the front roof near 15.58 m, with a rear step and two white projections reaching 18.72 m.",
+          "windows": "Long bands wrap from Vallejo to Battery, interrupted near the service bay by a short upper strip. Trees cover several panes.",
+          "doors": "The wide roll-up door adjoins the vehicle court. A narrower dark glass entry sits between that door and the longer window band.",
+          "access": "Walked Battery and Vallejo in both directions for over 88 m. Approached the west wall and both recessed doors, then backed out."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0008914",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "6a28f3b5acf3eb44d2a0b3cb6a9ac54e1faccd4cb34e5006d34e12197d1fd631",
+      "date": "2021-08-11",
+      "photo": "7781b22a63ffbb0afe9c6c36036c63c39307e6131a355b87912543869facc725",
+      "model": "96ce610ccb6f0f1de3e3612191192cd11496c39e0f29b2d4265ba7e281ab0f13",
+      "yaw": 1.461829,
+      "note": "The gray industrial corner had a grid of individual windows, missing both long bands and the rolling door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-battery-strip",
+        "model": "79566d5a47a37c20b1c4ef0879082d765e5c7e717292894792c8e512aa8a4ed9",
+        "note": "The long horizontal window runs now terminate beside a narrow personnel door. Some panes are hidden behind the tree."
+      },
+      "view": "Street view from Vallejo opposite the gray corner"
+    },
+    {
+      "id": "0008914",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "a67a2e0d661c1425da4bacbeb890f9742020777eca3cb8be766313bf80034079",
+      "date": "2022-06-09",
+      "photo": "f291e5fe0c498d4573e1a712c69828b68436ee2de01659877b0874287eea5ba3",
+      "model": "f50a58194d1c751409947ac04db1653d0f7b09fd50a55feb060689bf6079673e",
+      "yaw": 0.105863,
+      "note": "The gray industrial corner had a grid of individual windows, missing both long bands and the rolling door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-battery-west",
+        "model": "caf4fc3e9d00453e687a66d77bad7bf1a19653ec03d9baab97ad70ff0b02ee05",
+        "note": "Two broad window banks return along Battery under the stepped white roof."
+      },
+      "view": "Street view from Battery just south of Vallejo"
+    },
+    {
+      "id": "0001764",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "484342ca68aff1eb18631277171241306fcf8780cedaf706a5409a683cc96f24",
+      "date": "2022-06-09",
+      "photo": "7f9a5fe48b326cfb511e8984ee748dc5602672113347770214964a19a46fac7f",
+      "model": "d4286a103721256201b02ef18e7d436224f3d43730de70deb2c0236a22b836fb",
+      "yaw": -0.349318,
+      "note": "The previous white wall on Battery adjoined the wrong corner building and projected out to Vallejo across the vehicle court.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-840",
+        "model": "6c281187d2a986aa400e9f800f1b640874d07e148c0396b411402e059d4d9353",
+        "note": "Opened the Vallejo court, restored the stepped roof, and adjusted both recessed doorways and transoms on Battery.",
+        "registration": {
+          "source": "484342ca68aff1eb18631277171241306fcf8780cedaf706a5409a683cc96f24",
+          "x": 821.06,
+          "z": -680.74,
+          "yaw": -0.349318,
+          "recordedX": 819.76,
+          "recordedZ": -681.74
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "6c281187d2a986aa400e9f800f1b640874d07e148c0396b411402e059d4d9353",
+          "use": "Office in the city land use record DAGid_75442_20261208. The pale office frontage has two glazed entrances, one marked 840. Occupancy was not checked. Camera moved 1.30 m east and 1.00 m south. The 3 sightlines fit within 0.16 m.",
+          "roof": "The 2023 USGS returns place the main deck near 16.11 m. Two long raised sections reach about 17.79 m.",
+          "windows": "Three broad ground-floor bays have divided upper and side panes. Thirteen narrower windows repeat across the upper wall.",
+          "doors": "A deep glazed entry at the north end and a narrower one at the south end both have flat projecting canopies.",
+          "access": "Walked Battery in both directions for over 88 m. Checked both inset doors and all three window bays. The rear court is only modeled from outside."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0001764",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "5ec2f0a5f374734acc56593c7be3b2c4359f061e57b062641b3b96d625f2f530",
+      "date": "2022-12-08",
+      "photo": "c90bdd34caa1fc98b46d66ab5cd012b9cfa393f143b6678293f734be251710ec",
+      "model": "c198eef0c50fbbc349ab7bcc2459c40e88fe4c49b602a766b7aba3bf64e32733",
+      "yaw": 1.472727,
+      "note": "The previous white wall on Battery adjoined the wrong corner building and projected out to Vallejo across the vehicle court.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-840-cut",
+        "model": "ad9f6436e0475364e459dc60bd514776cb53079331a33fef981cdb5d6c75bd24",
+        "note": "The court now extends to a pale wall with two tiers of divided windows. The gate and movable barriers are omitted."
+      },
+      "view": "Street view from Vallejo opposite the open vehicle court"
+    },
+    {
+      "id": "0001764",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "b3a60cafb2a8421ef3a6833e43bf95d81a304243efe1f7f4276374920606fe1c",
+      "date": "2022-06-09",
+      "photo": "d1cbfc7761d6eb79c84c8c0962ba3d624ab1c83e48e64ad6a3216be7275c6b32",
+      "model": "4bfc6a5e7716d55c1164eaa003e528cf3e7662138008a8b863bdf64c1a68d57d",
+      "yaw": 0.39906,
+      "note": "The previous white wall on Battery adjoined the wrong corner building and projected out to Vallejo across the vehicle court.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-840-office",
+        "model": "b414872bba5900e895a7c64266d61b1e294f22ffbc700271dc93c8ba676d58b7",
+        "note": "The white wall now abuts the corrected horizontal glazing and shares its rear wall with the vehicle court."
+      },
+      "view": "Street view from Battery beside the gray corner"
+    },
+    {
+      "id": "0001764",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "2bb659219eb324e14df6e38215f73b8d2113c0fce6d906e197fc882c480bef8c",
+      "date": "2022-06-09",
+      "photo": "7516b55419c1b1fc4c9ec082d29f19eb555e4f933ef7eb9873cec7ceb1f333c8",
+      "model": "9a3153be605668a10b16a04c320dcf3611ab25c9a04b3b2d651cc2df90843baf",
+      "yaw": -0.015837,
+      "note": "The previous white wall on Battery adjoined the wrong corner building and projected out to Vallejo across the vehicle court.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-840-factory",
+        "model": "455e9957fe9d6428529ba01158ed435ebf82df5c72b4eeba458d0498ea09dd80",
+        "note": "The three dark windows have divided transoms and narrow side lights, beneath a longer row of small openings."
+      },
+      "view": "Street view from Battery opposite the three large bays"
+    },
+    {
+      "id": "0001764",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "0a52bc0f4d1985d019051dbc792294d88908d2a38a81255a9aa68e4aaa4b9655",
+      "date": "2022-06-09",
+      "photo": "ef2c2b7ee023869a2391dc4930b9dd8e22582bf7903d0dde704160f417ef8e6d",
+      "model": "825a0cc7f025db7b363e094067a2f91d6f9a1db775eb6c1a0826f2802628811c",
+      "yaw": 0.349344,
+      "note": "The previous white wall on Battery adjoined the wrong corner building and projected out to Vallejo across the vehicle court.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-840-southdoor",
+        "model": "56278c6fb68850b918cb87ace338d53df59ef44118542a5aa234fbfc83a4bda4",
+        "note": "The south return is inset under a shallow canopy with the small number beside it."
+      },
+      "view": "Street view from Battery near the southern glazed entrance"
+    },
+    {
+      "id": "0108492",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "4311d9482b46f13ce740ac0fe1690a55f7080ba051cc0b1660167c7ba43d3936",
+      "date": "2021-08-11",
+      "photo": "0b47ba716cc3eaf1bd9ea853816bddeddeb58e37a9b1d473183a0aa5838d0cfa",
+      "model": "cd13c798f8d50c2edefebb5ea56086ee6e10d1f548122104c151ddc4d2bc0d88",
+      "yaw": 1.669705,
+      "note": "The single-story shop had a red awning, broad glass strip and central paired doors. The vehicle court side was blocked.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-pub",
+        "model": "c8bce61af50db681eec6e2c834e0d30d3b0e9e161d28aacc8ce585d3d6c03878",
+        "note": "Restored the low cream panel, dark canopy with the historical Grumpy’s lettering, covered opening and inset right door.",
+        "registration": {
+          "source": "4311d9482b46f13ce740ac0fe1690a55f7080ba051cc0b1660167c7ba43d3936",
+          "x": 876.18,
+          "z": -712.43,
+          "yaw": 1.669705,
+          "recordedX": 874.18,
+          "recordedZ": -713.44
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "c8bce61af50db681eec6e2c834e0d30d3b0e9e161d28aacc8ce585d3d6c03878",
+          "use": "Retail in the city land use record DAGid_75444_20261208. The August 2021 photograph identifies Grumpy’s. December 2022 shows boards, so the sign represents the earlier view and makes no claim of current operation. Camera moved 2.00 m east and 1.01 m south. The 4 sightlines fit within 0.30 m.",
+          "roof": "The 2023 USGS returns put the main roof at about 9.86 m with a front parapet near 10.53 m, well below both neighboring walls.",
+          "windows": "The street opening to the left of the door is boarded. Pale lower panels and dark dividers sit below the cream cornice.",
+          "doors": "The dark recessed opening sits at the right end beside the vehicle court under the canopy.",
+          "access": "Walked Vallejo both ways for over 88 m, approached the boarded opening and the entrance and returned to the street."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0108492",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "56b71d05077b1d8d9bbd85a6dd76020309c8ed9bb7ead5b25275d2777377f65e",
+      "date": "2022-12-08",
+      "photo": "b2403dbde990bec045208d9346ba8c31afacfdff59f48ae8e9836e80f17d5d2c",
+      "model": "60e652ef45903e882b29a1cbbf687439cc55cd03eb51c4149ccf9f1f3ba88f65",
+      "yaw": 1.364686,
+      "note": "The single-story shop had a red awning, broad glass strip and central paired doors. The vehicle court side was blocked.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-pub-stall",
+        "model": "9919fa7e95dae961261429d721e3b496be551125aba4a772b3f9978bab794ddd",
+        "note": "The low stepped cornice and shuttered front window follow the street views. December 2022 shows boards over the opening."
+      },
+      "view": "Street view from Vallejo beside the court"
+    },
+    {
+      "id": "0108492",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "4dc563f9c6de947c4ef23cc505048788ead31fdbf8cd9f946bb58cb7c32090d0",
+      "date": "2022-12-08",
+      "photo": "2076607f32590d733a86067bbc023f931cb3d7b96f4b4430220d2ae3fb8c4421",
+      "model": "ebceffabed69b4559a4dd97ca2d1ac1ad41ceaf3937f83db8937d8e00d763130",
+      "yaw": 2.047794,
+      "note": "The single-story shop had a red awning, broad glass strip and central paired doors. The vehicle court side was blocked.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-pub-board",
+        "model": "440d06ad4be572043398599d2c91955483bc62a0f133d87c933cbf22e4ea02f2",
+        "note": "The December 2022 photo shows covered glazing. The lettering follows the 2021 view only."
+      },
+      "view": "Street view from Vallejo looking west along the red brick side"
+    },
+    {
+      "id": "0007371",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "7f2c336631c3a29fc301528d50fc3c02af56edffcc3103054666e073c4921ab8",
+      "date": "2022-12-08",
+      "photo": "b15a6d5680378fd3edc9c587d00f0f20362f3ac4de26adc452de1a89524e1bfb",
+      "model": "8cf5f958c33234e6e0a7fd9491d3d7acd3b56357f114b1d8f966eb6edb7e7d1c",
+      "yaw": 1.617013,
+      "note": "A pale three-tier wall with a uniform window grid replaced the two red brick elevations and their three distinct portals.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-arches",
+        "model": "0d94306a85e06144b74f530856e9bc631a6c3ea1a06237e1966ce498be12b679",
+        "note": "Restored the brick corner with two stone arches on Vallejo, a square portal on Front and a raised western roof.",
+        "registration": {
+          "source": "7f2c336631c3a29fc301528d50fc3c02af56edffcc3103054666e073c4921ab8",
+          "x": 903.56,
+          "z": -712.51,
+          "yaw": 1.617013,
+          "recordedX": 900.29,
+          "recordedZ": -713.05
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "0d94306a85e06144b74f530856e9bc631a6c3ea1a06237e1966ce498be12b679",
+          "use": "Office in the city land use record DAGid_75445_20261208. The city office record agrees with the two-story converted warehouse appearance. The occupants are unconfirmed. Camera moved 3.27 m east and 0.54 m south. The 4 sightlines fit within 0.16 m.",
+          "roof": "The 2023 USGS returns place the low deck near 14.72 m, the western roof near 16.85 m and a long raised monitor near 19.39 m.",
+          "windows": "Nine bays on Vallejo have narrow dark upper windows and taller barred lower openings. Three bays return along Front.",
+          "doors": "Two arches on Vallejo and one square lintel on Front surround recessed dark openings. The piers are pale against the brick.",
+          "access": "Walked Vallejo and Front both ways for over 88 m. Tested the three recessed doors and a solid bay on Vallejo."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0007371",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "9884b50021a601ddc47f50b0b7b2bc60630ed1abe21a23e2e066712bfcc6536c",
+      "date": "2022-12-08",
+      "photo": "30a6b8274f7c928485110260e84a0f620681f3373e21ade1d552507a10c26148",
+      "model": "2eb61c182502f57ad8082ffa8e9d89b299f2d4bcb5d14adbc82f383d863eb93d",
+      "yaw": 1.387679,
+      "note": "A pale three-tier wall with a uniform window grid replaced the two red brick elevations and their three distinct portals.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-arches-portal",
+        "model": "6295c4e62ab888513b37d0c67cd1d8818bc0a6bdcefc7bad0a73f6302c873bd8",
+        "note": "The first pale arch now interrupts the row of narrow barred windows. Street furniture is omitted."
+      },
+      "view": "Street view from Vallejo near the shop"
+    },
+    {
+      "id": "0007371",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "9f89de8c9b32d4a5da3219c442614da71665dbadee9a0d6b5a346297b075c6e7",
+      "date": "2021-08-11",
+      "photo": "f1a4e8e3f27441c7b33d608a2fe04dc2c5857dac4b17085f7285b75b4169fd94",
+      "model": "57d7ef24a971240c2aabcb4e499f3e150cd5e80a77d82e3bc80e982303c5d5c7",
+      "yaw": 1.887583,
+      "note": "A pale three-tier wall with a uniform window grid replaced the two red brick elevations and their three distinct portals.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-arches-gate",
+        "model": "cf144f1519682b738f24abe56f23dff81d5a8e5f08049151a6d9dd09ace39c2e",
+        "note": "The last two bays wrap around the corner. The second arch rises above an inset door."
+      },
+      "view": "Street view from Vallejo near the corner of Front"
+    },
+    {
+      "id": "0007371",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "b6c3778f2a7d20407584fdee3ea357b8d1bea77e2383bae6e09295cf368234ee",
+      "date": "2022-12-08",
+      "photo": "4d085d1cf4744c38db39cc6ee5c4eaa50a34903eead9194c36b2e4aee132c2f1",
+      "model": "bca8c529de6db1e17de5c6629cb0ca6cd06b921cfada267088d7d0393f330c17",
+      "yaw": -2.751591,
+      "note": "A pale three-tier wall with a uniform window grid replaced the two red brick elevations and their three distinct portals.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-arches-entry",
+        "model": "c4af92790f80e6f7542cedfc439435102bf0c3a1660d8b351e2a05f593773407",
+        "note": "A broad square lintel and side piers frame a recessed doorway. A simulated tree obscures part of the opening."
+      },
+      "view": "Street view from Front beyond the parking entrance"
+    },
+    {
+      "id": "0007371",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "24b2fb92f5e9c246c9433d70eac5ec31d8c667cf71b25d7b113465d54b56c645",
+      "date": "2022-12-08",
+      "photo": "91175eaba388f936774b37c32e98fcdabf3a5c0c6c6f7dbe8498d7d051fde641",
+      "model": "a64a63b0efd826f55a7c4573bf043ef0e5c9c2008a966815ca43c34b3a3f1a2e",
+      "yaw": 2.889607,
+      "note": "A pale three-tier wall with a uniform window grid replaced the two red brick elevations and their three distinct portals.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-arches-trim",
+        "model": "01105aa94722e37758586bca93352c1c603a05f4d02c0cc207d3eed1c321831f",
+        "note": "The portal sits between two tall windows with three smaller windows in the upper row."
+      },
+      "view": "Street view from Front facing the central lintel"
+    },
+    {
+      "id": "0007371",
+      "segment": "13081000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "231fb134385dd818025707a82803313e47339bbc62f52b20c37bb6a24ca12cad",
+      "date": "2022-12-08",
+      "photo": "7cd6648880a98ef5886c4ebbfc6aa6d0420e51286a3c592d8bf14a5a8e47c5be",
+      "model": "8aedae77368c661974c9f99a2fdb81df742892f715c0982dcbe0191a30e247ef",
+      "yaw": 2.597719,
+      "note": "A pale three-tier wall with a uniform window grid replaced the two red brick elevations and their three distinct portals.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "vallejo-arches-turn",
+        "model": "9ff5b36d9b061fef14bf847a6a48fb1642c9812a7de7ebc80ac4707ee2d156e6",
+        "note": "The two brick walls join at the corner immediately north of the white parking facade."
+      },
+      "view": "Street view from Front at the Vallejo crossing"
+    },
+    {
+      "id": "0002885",
+      "segment": "5874000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "f04108ec7d4ca9192956c0a707ee838f0e89c7efe7ef439d66ccca33e6ae73b2",
+      "date": "2022-12-08",
+      "photo": "3278725fcd04b95f66ca3c91b1119a6e70cd04ae02c623463df7ebe9c755d186",
+      "model": "a97d1f0ff92b899b0596a0293169af3c42670a1a5ec26284db5a217ec9dd7acb",
+      "yaw": -3.032486,
+      "note": "The three-story generic wall lacked vehicle openings, industrial glazing and parking signage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-parking",
+        "model": "6de5d71001b870718249ea9681fa160a74331fe39e2d8302e31d7e0e4d59884b",
+        "note": "Restored two closed garage doors, one open shaded bay, the narrow personnel door and the indoor public parking sign.",
+        "registration": {
+          "source": "f04108ec7d4ca9192956c0a707ee838f0e89c7efe7ef439d66ccca33e6ae73b2",
+          "x": 925.56,
+          "z": -674.73,
+          "yaw": -3.032486,
+          "recordedX": 923.61,
+          "recordedZ": -674.8
+        },
+        "verification": {
+          "inspected": "2026-12-24",
+          "render": "6de5d71001b870718249ea9681fa160a74331fe39e2d8302e31d7e0e4d59884b",
+          "use": "Office in the city land use record DAGid_75442_20261208. The parcel is classified as office. The photographed Front frontage specifically advertises indoor public parking, so it is rendered as a garage. Camera moved 1.95 m east and 0.07 m south. The 3 sightlines fit within 0.05 m.",
+          "roof": "The 2023 USGS returns show the street deck near 12.81 m and higher rear sections at 14.86 and 16.26 m.",
+          "windows": "Five divided industrial windows span the upper level of the pale wall. The parking sign lies below the second and third windows.",
+          "doors": "Two pale closed shutters stand beside an open vehicle bay. A narrow personnel door sits just to the right under the final window.",
+          "access": "Walked Front over 88 m in each direction. Checked both shutters, the personnel door and the open bay. The latter stops at a modeled back wall 6.65 m inside."
+        }
+      },
+      "angle": 4
+    },
+    {
+      "id": "0002885",
+      "segment": "5874000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "13b4d19bbef5035d37d986794b87913a1efb661e7f038d556df316af6427cba5",
+      "date": "2022-12-08",
+      "photo": "1003f675ad717b12f5dea000db8e13c96bc0c70d4c3a9483a9c63da924e3b0b8",
+      "model": "898361eef8f6cc2b595393d8cd6636207dee9929f86b0da13178c0e7fe644ca1",
+      "yaw": -3.130642,
+      "note": "The three-story generic wall lacked vehicle openings, industrial glazing and parking signage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-parking-open",
+        "model": "587962d6a3a8365c5c9bd9ded93f39c0f81c9097a798ae42e4b6b3ec55c25b5b",
+        "note": "The open bay now leads to a dark recess beside the narrow service door. The parking interior is omitted."
+      },
+      "view": "Street view from Front beside the parking ramp"
+    },
+    {
+      "id": "0002885",
+      "segment": "5874000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "af1dd4e0c9ddc4bd20aff69b0bd597c353329c7bc02616198dbbf22f0446666e",
+      "date": "2022-12-08",
+      "photo": "162bff40fd9daf15b229040c067cfd937f634dbed229e39f6448ecaa5f1be0c2",
+      "model": "7b7c9e8143be9143cf2a7819ccd18e99ca9fbde77a02d4ce594b1c03660b0af9",
+      "yaw": -2.925167,
+      "note": "The three-story generic wall lacked vehicle openings, industrial glazing and parking signage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-parking-sign",
+        "model": "88b8f2fdbba3c4f496db1c9e12960e0e1c36ed75542773ecb0617961cfc522ed",
+        "note": "The white elevation now has a dark blue indoor parking sign below the upper window grids."
+      },
+      "view": "Street view from Front facing the paired closed doors"
+    },
+    {
+      "id": "0001301",
+      "segment": "2763000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "3dfaf562025ac8af5fd981b3da99faf61422058b1eba70cf1f22ec9ba4818b8b",
+      "date": "2022-06-09",
+      "photo": "3eafab50f21e0f38e460c9aebab61df4fc0a59550b7898ad6f734a24dac18243",
+      "model": "c3c42e0546a06a18c8411dd896bc63ffdf192acb17d0d7793a1432deccf3f55f",
+      "yaw": 0.094602,
+      "note": "The original low apartment grid filled the gap between the tall brick wing and the smaller pale building and lacked the inset Battery entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-810-mid",
+        "model": "52576397fad9200357d6c088d2eb0c1283cf8d887ed1548837bfbe9a39d8b7a9",
+        "note": "Restored the 810 entrance and flanking brick wings. Trees obscure a substantial portion of both street openings."
+      },
+      "view": "Street view from Battery at the inset center entrance"
+    },
+    {
+      "id": "0001301",
+      "segment": "2763000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "01c06ed0febf56515437faa0e0fb59fe8baae049b95f3930443b487ce4c849ba",
+      "date": "2025-08-20",
+      "photo": "278c8329b7400a6ec93df03064d15bc8b4596fe555c9dea33b6fcb12438fa776",
+      "model": "9669b85b1a327b4f4f9bdfdf2c1431717bf788325c47323db83eb940ac430124",
+      "yaw": -2.041798,
+      "note": "The original low apartment grid filled the gap between the tall brick wing and the smaller pale building and lacked the inset Battery entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-810-doors",
+        "model": "32a52386f19e4f3045dc7b07e4c8a22f46563062927d478dbd5e76275fcca1da",
+        "note": "The two inset street openings and stepped brick profile replace a continuous pale wall. The trees obscure the doorway details."
+      },
+      "view": "Street view from Broadway near the open court"
+    },
+    {
+      "id": "0001301",
+      "segment": "2763000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "ca6c6b1985b9555a575c2cc15baa81397acbd6e5e938a0dbe5169f630e7a8cc1",
+      "date": "2025-08-20",
+      "photo": "c25b057ba22c95d6196ba7aa9a3de72bf9accd257231f42deb8c90ba3c32f702",
+      "model": "f7f1f69f8c1efeaa57ce0ae3eacb4e13cca94a5f5e4ff22b0d1786e002bd4f34",
+      "yaw": -1.28768,
+      "note": "The original low apartment grid filled the gap between the tall brick wing and the smaller pale building and lacked the inset Battery entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-810-court",
+        "model": "1f3a20d23cbd11cb800e52d2730f8eec4eb944fed4fa8d4a94684f5df0c1270a",
+        "note": "Separated the low wing from the taller brick block. The gate and inner court remain unconfirmed."
+      },
+      "view": "Street view from Broadway facing the pale east wing"
+    },
+    {
+      "id": "0001301",
+      "segment": "2763000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "257c389a4d70f966fbd4807b73864b2483f0749f6974d5b092b7769857858e63",
+      "date": "2025-08-20",
+      "photo": "8318ed51d2a9a4bf3f698d2221f2b83c33d51ac03e4bcca69aeeb6d48d67525e",
+      "model": "ebaabc5ff0fc1b231609919f1dc5aae3133d987ecb882d8d34f939c67550dc55",
+      "yaw": -2.026601,
+      "note": "The original low apartment grid filled the gap between the tall brick wing and the smaller pale building and lacked the inset Battery entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "battery-810-cornerB",
+        "model": "dabc5af0cfe49f09ef5d2fcdb9b7a3c594fe1cc2e4bc96f96de2bc02eb2dc2c3",
+        "note": "The higher red brick corner steps down to a pale wall. Six approach checks passed, but the entry behind the tree is only approximate."
+      },
+      "view": "Street view from Broadway beside Battery"
+    },
+    {
+      "id": "0004992",
+      "segment": "5874000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "99f542243318c3831f3e34fd4c7be51d7a698c4d1bcdfea640794791e8311a79",
+      "date": "2022-12-08",
+      "photo": "d2f5f9aa9b85b47c47522691b32daea46a3f57eb20476e13376f7d1d8d52305f",
+      "model": "4cd92872ebd49158deb5d211879b9ebfb45f0f8888c7fb70ffa44f006c9377fe",
+      "yaw": 2.863987,
+      "note": "The corner was a pale grid of small windows with no red canopy or stepped office roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-broadway-shade",
+        "model": "d324eac6e02f849310a2475974096523cdc5c7a41e4652f3cd77a7658bbf52d2",
+        "note": "A red canopy wraps the broad window banks on Front. The doors are largely hidden under the trees."
+      },
+      "view": "Street view from Front just north of Broadway"
+    },
+    {
+      "id": "0004992",
+      "segment": "5874000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "c9eb83d419a9a794feaff57bf0487a3a5f405d3d414da49eeb0a5d36785ad797",
+      "date": "2025-08-20",
+      "photo": "74884f340e3053b272c1cf30a0e1accca6a994f7e126fa3b28c13e8bb77fff60",
+      "model": "66666a17862f55d66d4667f22313796d3d91a14d5259a1f8c1b33e54fb05a307",
+      "yaw": -1.193903,
+      "note": "The corner was a pale grid of small windows with no red canopy or stepped office roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-broadway-upper",
+        "model": "7d13d365227686ad72b9ba8deb87f94e5cd59ecb95ac42998d176b5fe4ce180a",
+        "note": "The red wall now has two rows of wide upper windows and a recessed entry. The leafy canopy hides parts of the upper floor."
+      },
+      "view": "Street view from Broadway facing the office entrance"
+    },
+    {
+      "id": "0004992",
+      "segment": "5874000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "bcf6c3f0d6f0875311a5db947691c1053fa76eaf7706106617e68d0533d18d07",
+      "date": "2025-08-20",
+      "photo": "029666105d2a47a2ca86c4bb4cd40f8142c52bbabd98041267b0fa9f688cfbf0",
+      "model": "a97f295315047177510014320cfb0d7d4bd05e818b75e126da1e1daee39f3128",
+      "yaw": -2.245811,
+      "note": "The corner was a pale grid of small windows with no red canopy or stepped office roof.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-broadway-front",
+        "model": "ebaa92ce5ca4c8e072f0723da7017425b7375101ae63b99aa7d4f3edf35b0493",
+        "note": "Replaced uniform small openings with divided glass bays on both sides. Four approaches passed. Shade still prevents checking the corner door."
+      },
+      "view": "Street view from Broadway at the Front intersection"
+    },
+    {
+      "id": "0007101",
+      "segment": "5874000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "d02f5ffe6a8530f3bea44576d7fd182a91742a723e1c539f2505e51b75254777",
+      "date": "2022-12-08",
+      "photo": "c91aa848ba95ba727d9d6649bb920cc2e4fe40bfed54d4b344bde67cce2388e1",
+      "model": "016d42f3ac97ebd25786d35b6df92952fae0e6b86afb6571d9d1d73ec706864c",
+      "yaw": -3.133382,
+      "note": "The regular office grid lacked the projecting pale bays and loading recess.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-tan-red",
+        "model": "de8ce2d53cff51a683261c8a542e2c6a14e7702106a18c0822a21a536ad9123f",
+        "note": "Separated the pale setbacks and inset glazing from the neighboring red facade. A street tree still hides the door."
+      },
+      "view": "Street view from Front near the red awning"
+    },
+    {
+      "id": "0007101",
+      "segment": "5874000",
+      "baseline": "54c2887d88f16ee28598a1984a75c5d04f76711f",
+      "source": "06a0c2fbcf2d8577a3df13987e29139a7c52037f4e96e47a2328735135212ba5",
+      "date": "2022-12-08",
+      "photo": "52dc3b14801aa0d5618d853bbc39812f0c82b34d8daf29cc82394a8db1f9aa47",
+      "model": "3ef1b3f0cf3ca6da3e72ac3adb0df70ddc85441aec4ad02fc8c72578989182e8",
+      "yaw": -3.031273,
+      "note": "The regular office grid lacked the projecting pale bays and loading recess.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "front-tan-brown",
+        "model": "3eb95d0dd3be59b5bc3288e36b9c39674490763c9c0113ab712d8db4887e0c5a",
+        "note": "A shallow brown loading recess now sits beneath divided upper windows. Both approaches passed. The northern entrance remains obscured."
+      },
+      "view": "Street view from Front near the white garage"
     }
   ]
 }

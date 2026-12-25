@@ -196,6 +196,13 @@ For each linked node, record the result of the visual corner and crossing review
 | Pacific between Webster and Buchanan | 1,590 | 5 | Walked all three adjoining sidewalks and checked residential entries, shutters and terraces. |
 | Battery at Pacific and Broadway | 1,594 | 4 | Four more records passed. All 57 approaches and eight sidewalk walks passed after closing two gaps behind planters at 750 Battery. |
 | Mission Hall between Fourth and Third | 1,594 | 0 | Compared 19 views along 16th and Third. Tested ten walking routes along the covered sidewalk, plaza, lobby and court. |
+| Vallejo to Broadway between Battery and Front | 1,599 | 5 | Checked eight buildings, 33 approaches and eight sidewalk walks. Five street records passed. |
+
+## Vallejo to Broadway between Battery and Front
+
+Between [Vallejo, Front, Broadway and Battery](http://127.0.0.1:5175/blocks.html#060750105001012), 29 panoramas cover eight buildings. Five passed. The public garage on Front has its open bay and a separate door, and the Battery vehicle court is recessed. The pub sign reflects August 2021. A December 2022 image shows boarding and current occupancy is unknown.
+
+Vallejo and Battery ([before](../public/audit/changes/vallejoservice-before.png), [after](../public/audit/changes/vallejoservice-after.png)) · 840 Battery ([before](../public/audit/changes/battery840lobby-before.png), [after](../public/audit/changes/battery840lobby-after.png)) · Historic pub front on Vallejo ([before](../public/audit/changes/vallejopub-before.png), [after](../public/audit/changes/vallejopub-after.png)) · Vallejo arches ([before](../public/audit/changes/vallejoarchrow-before.png), [after](../public/audit/changes/vallejoarchrow-after.png)) · Public parking on Front ([before](../public/audit/changes/frontpublicgarage-before.png), [after](../public/audit/changes/frontpublicgarage-after.png))
 
 ## Mission Hall between Fourth and Third
 

@@ -563,5 +563,11 @@
     "checked": "Compared 19 views along 16th and Third. Tested ten walking routes along the covered sidewalk, plaza, lobby and court.",
     "evidence": "https://www.mapillary.com/app/?pKey=753005277709588",
     "open": "Confirm the entrances on Fourth and Campus Way. Check the transit lanes, bus stops, street markings, neighboring parking and remaining corners."
+  },
+  "060750105001012": {
+    "name": "Vallejo to Broadway between Battery and Front",
+    "checked": "Checked eight buildings, 33 approaches and eight sidewalk walks. Five street records passed.",
+    "evidence": "https://www.mapillary.com/app/?pKey=3167849293525837",
+    "open": "Resolve the three occluded fronts at 0001301, 0004992 and 0007101, verify current storefront conditions and check all corner geometry and paint."
   }
 }

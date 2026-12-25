@@ -19,6 +19,46 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750105001012',
+    image: 'vallejoservice',
+    title: 'Vallejo and Battery',
+    note: 'Two bands of horizontal glazing and a roll-up door replace rows of apartment windows.',
+    id: '0008914',
+    shot: '3167849293525837',
+  },
+  {
+    code: '060750105001012',
+    image: 'battery840lobby',
+    title: '840 Battery',
+    note: 'The lobby and vehicle court now have distinct openings.',
+    id: '0001764',
+    shot: '1816487945382573',
+  },
+  {
+    code: '060750105001012',
+    image: 'vallejopub',
+    title: 'Historic pub front on Vallejo',
+    note: 'The sign follows the 2021 view. A later image shows boarding. Current occupancy is unknown.',
+    id: '0108492',
+    shot: '885397572066016',
+  },
+  {
+    code: '060750105001012',
+    image: 'vallejoarchrow',
+    title: 'Vallejo arches',
+    note: 'Pale arches break up the row of narrow barred openings.',
+    id: '0007371',
+    shot: '208671801562699',
+  },
+  {
+    code: '060750105001012',
+    image: 'frontpublicgarage',
+    title: 'Public parking on Front',
+    note: 'Two shutters, a smaller door and an open vehicle bay now sit below divided windows.',
+    id: '0002885',
+    shot: '186032760760776',
+  },
+  {
     code: '060750607012015',
     image: 'missionfourth',
     title: 'Fourth and 16th',
