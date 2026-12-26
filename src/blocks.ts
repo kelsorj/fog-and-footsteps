@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022010',
+    image: 'clarenceplace',
+    title: 'Clarence Place',
+    note: 'The unmarked alley passes between a low warehouse and the brick return of 180 Townsend.',
+    id: '0001245',
+    shot: '1091432236427240',
+  },
+  {
+    code: '060750615022010',
+    image: 'clarenceentry',
+    title: 'Warehouse entrance',
+    note: 'A central arch and paired planters replace rows of generic windows.',
+    id: '0001245',
+    shot: '3421111574695274',
+  },
+  {
+    code: '060750615022010',
+    image: 'door180',
+    title: '180 Townsend',
+    note: 'The doors and sills extend to the sidewalk below the cropped wall image.',
+    id: '0003782',
+    shot: '1857188631867557',
+  },
+  {
+    code: '060750615022010',
+    image: 'clarencearches',
+    title: 'Brick return at 180',
+    note: 'Arched windows turn into Clarence. The side spacing remains approximate.',
+    id: '0003782',
+    shot: '779615161179924',
+  },
+  {
+    code: '060750615022010',
     image: 'door164',
     title: '164 Townsend',
     note: 'The numbered entrance is clear of the next warehouse. The last glazed bay repeats a complete panel.',

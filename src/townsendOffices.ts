@@ -215,3 +215,30 @@ export function townsendTowersPhoto(w: Wall, photo: string, adjacent: string | u
   w.ledge(0xc9c3b5,w.len-width/2,y+(roof-y)*0.626,width*0.82,0.1,0.46,0.21)
   return true
 }
+
+// The bottom of the 180 Townsend photograph is obscured by cars. Extend
+// the arched door and the four window sills below the unobstructed crop.
+export function townsend180(w: Wall, photo: string, floor: number, roof: number) {
+  if (photo !== '1723161938333092' || w.x !== 1222.24 || w.z !== 1637.82) return false
+  const y = floor - 0.13
+  const bottom = y + 1.16
+  const pitch = w.len/5
+  const tint: [number,number,number] = [1.64,1.68,1.78]
+  w.face('flat',0x51494c,0,y,w.len,bottom-y+0.04,0.05)
+  for (let i=0;i<5;i++) {
+    const center = [0.22,0.418,0.616,0.812,0.418][i]
+    const x = (i+0.5)*pitch
+    w.face('0003782-3',tint,x-pitch/2,bottom,pitch,roof-bottom,0.065,[center-0.098,0.151,center+0.098,1])
+    if (i===2) {
+      w.face('flat',0x282526,x-1.44,y,2.88,1.23,0.081)
+      for (const u of [-0.8,0,0.8]) w.face('flat',0x887d76,x+u,y,0.06,1.22,0.098)
+    } else {
+      w.face('flat',0x28272b,x-1.04,y+0.68,2.08,0.54,0.089)
+      w.ledge(0x8b5243,x,y+0.67,2.22,0.11,0.26,0.13)
+    }
+  }
+  const cornice = roof - (roof-bottom)*0.264
+  w.ledge(0xaca29a,w.len/2,cornice,w.len,0.19,0.73,0.35)
+  for (let i=0;i<28;i++) w.ledge(0x978b82,w.len*(i+0.5)/28,cornice-0.22,0.16,0.31,0.48,0.24)
+  return true
+}

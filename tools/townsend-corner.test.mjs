@@ -21,7 +21,8 @@ const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModu
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
-const { townsendOffices, townsendPhoto, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
+const { clarenceWarehouse, clarenceSide, unstripedClarence } = await server.ssrLoadModule('/src/clarenceWarehouse.ts')
+const { townsend180, townsendOffices, townsendPhoto, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
 const { king188, kingArcade, baseballCorner, thirdKingSignal, paintThirdKing } = await server.ssrLoadModule('/src/kingThird.ts')
 const { hotelVia, kingGarage } = await server.ssrLoadModule('/src/kingHotel.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
@@ -476,4 +477,31 @@ test('the east tower requires both original photos and uses only the adjacent ma
   assert.ok(b.surfaces.get('0002044-2').uv.every((v,i) => i%2 || v < 0.23))
   assert.ok(b.surfaces.has('0001102-1'))
   checkBudget(b,4,3)
+})
+
+test('Clarence warehouse separates the low gable from the taller rear wing', () => {
+  const site = JSON.parse(readFileSync('public/world/4_6.json')).b.find(v => v.id === '0001245')
+  assert.equal(clarenceWarehouse(batch(),{...site,id:'0003782'},true),undefined)
+  for (const near of [true,false]) {
+    const b = batch()
+    const parts = clarenceWarehouse(b,site,near)
+    assert.equal(parts[0].top,13.94)
+    assert.equal(parts.at(-2).top,22.86)
+    assert.equal(parts.at(-1).top,26.47)
+    assert.ok(contains(parts[0].p,1259,1609))
+    assert.ok(!contains(parts.at(-2).p,1259,1609))
+    checkBudget(b,near ? 1100 : 310,100)
+  }
+})
+
+test('Clarence Place retains an unstriped approach and arched side windows at 180', () => {
+  assert.ok(unstripedClarence(1196.91,1556.24,1252.5,1633.3))
+  assert.ok(!unstripedClarence(1196.91,1556.24,1252.5,1634))
+  const b = batch()
+  assert.ok(clarenceSide(new Wall(b,1240.01,1625.21,1217.78,1594.89),6,21.35,true))
+  const front = new Wall(b,1222.24,1637.82,1240.01,1625.21)
+  assert.equal(townsend180(front,'other',7,21.35),false)
+  assert.ok(townsend180(front,'1723161938333092',7,21.35))
+  assert.ok(b.surfaces.get('0003782-3').uv.every((v,i) => i%2 === 0 || v >= 0.15))
+  checkBudget(b,750,45)
 })

@@ -1,6 +1,7 @@
+import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
 import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
 import { king188, baseballCorner, kingArcade, paintThirdKing } from './kingThird'
-import { townsend164, townsendTowersPhoto, northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
+import { townsend180, townsend164, townsendTowersPhoto, northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
 import { hotelVia, kingGarage } from './kingHotel'
 import { garciaWarehouse, townsendBuilding } from './kingWarehouses'
 import { kingPatio, secondApartments } from './kingCorner'
@@ -846,7 +847,7 @@ function groundTexture(
         continue
       }
       // Only simple spans get a center stripe. Routing endpoints are not crossings.
-      if (w < 8 || p.length > 3) continue
+      if (w < 8 || p.length > 3 || unstripedClarence(ax, az, bx, bz)) continue
       const a = p[0],
         b = p[p.length - 1]
       if (Math.hypot(a[0] - b[0], a[1] - b[1]) < 34) continue
@@ -1102,6 +1103,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        clarenceWarehouse(batch, item, near) ??
         townsendGarage(batch, item, near, entry.owned) ??
         thirdTownsend(batch, item, near, entry.owned) ??
         townsendOffices(batch, item, near, entry.owned) ??
@@ -1661,6 +1663,7 @@ function architecture(
       w.ledge(0x736e69, l/2, top-0.14, l, 0.28, 0.26)
       continue
     }
+    if (id === '0003782' && i === 0 && clarenceSide(w, base, top, near)) continue
     if (duneWall(w, id, i, base, top)) continue
     if (stationWall(w, id, i, base, top)) continue
     const name = id + '-' + i,
@@ -1723,7 +1726,8 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, faces[key], color)
         continue
       }
-      if ((name === '0002005-0' && townsend164(w, photo.photo, floor, photoTop)) ||
+      if ((name === '0003782-3' && townsend180(w, photo.photo, floor, photoTop)) ||
+          (name === '0002005-0' && townsend164(w, photo.photo, floor, photoTop)) ||
           (name === '0006227-2' && townsendPhoto(w, name, photo.photo, base, floor, photoTop)) ||
           northTownsendPhoto(w, name, photo.photo, floor, photoTop)) {
         if (!batch.materials[name]) wallMaterial(batch, entry, name, photo, color)

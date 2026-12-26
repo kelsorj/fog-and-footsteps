@@ -440322,6 +440322,186 @@
         "model": "beeb9f6d801d8cc9ec670d695fe77aef823fdd7e66f4d6cba6ad741006c60b7c",
         "note": "The garage opening is now framed by the western tower. Check the parking blade and curb."
       }
+    },
+    {
+      "id": "0003782",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "f71e1c9438c652e3c0ee9207e990aeea2d5ff178484900974f22b0c9b127938d",
+      "date": "2025-08-18",
+      "photo": "451364a18ef417c19fcdbd716ae7d4bcfdc00c4e42b045fb3e53f165b360f4dd",
+      "model": "dbfadfe0ee4a7305fa67cbff2246ef9e2b6a4117e163b2f7fe8defcaf4dd5554",
+      "yaw": -1.6018838032800833,
+      "view": "Townsend at Clarence Place (1238.28, 1646.14 m)",
+      "note": "A concrete band cut off the doors and windows at 180 and an invented center stripe ran up the alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brick560",
+        "model": "66c519037e216fa78f63825dd4c3c16395d4a6a2ce1c9c8d7f55a05c9bc31d95",
+        "note": "The cornice and garage now meet the lower warehouse at the mouth of Clarence. Check roof details and curb alignment."
+      }
+    },
+    {
+      "id": "0001245",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "707b765960deb170618550b520fa03b1d8ff58b3d862fb707b3601cabe29776d",
+      "date": "2025-08-18",
+      "photo": "64420925c02a2b5f18777606dd3e8c52fc91a1351c524771361640ea9246435d",
+      "model": "7d6888d4ca99c8396329f10ee1c3602623cf89ca0d4775834084b778fe690198",
+      "yaw": -1.7846184478397935,
+      "view": "Townsend at Clarence Place (1247.71, 1631.89 m)",
+      "note": "A tall generic facade replaced a low stepped brick warehouse in front of a taller wing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brick561",
+        "model": "67f0b9475074d27e6df2f4f4658792e7af053c2b5e995fa95c18a6a64274bbe5",
+        "note": "The sloped brick front steps down from the taller glass wing and there is no yellow stripe. Verify the alley curb and rear height."
+      }
+    },
+    {
+      "id": "0001245",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "58cd3b254cbb91e39656f0a8d72df31632057d4ad70c461511e5c1333d3e73f8",
+      "date": "2025-08-18",
+      "photo": "e7d099a6796ea31f2819211f6552335b1e7bd3f62d2ddc6213606412298a7b80",
+      "model": "32694562667d1fe987e84a7bd3cf1aeef57ba04f7db8aaa623df1eaf13e602aa",
+      "yaw": -1.915607239931087,
+      "view": "Townsend at Clarence Place (1253.67, 1627.5 m)",
+      "note": "A tall generic facade replaced a low stepped brick warehouse in front of a taller wing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brick562",
+        "model": "4ecf43423785119c2d2a1acd3e3ee1af280ca95febf400a66a2ea6e47403bac3",
+        "note": "Corner piers, low pitched roof and a tall dark opening face the unstriped alley. Check the upper setback."
+      }
+    },
+    {
+      "id": "0001245",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "4e5f651c598c3a4c791122279296dca44f1acce18d9a7ae751ecacc8f217d840",
+      "date": "2025-08-23",
+      "photo": "f19d82011479b2c849299f2e10a310d5c7d45c1f026a483f5fba6ddba6991a6f",
+      "model": "1793fec6dbe2b228c6cba6b65e07b6501012fdb8c6425668ff267e6c9f061b3f",
+      "yaw": -2.0286371909319807,
+      "view": "Townsend at Clarence Place (1258.04, 1623.17 m)",
+      "note": "A tall generic facade replaced a low stepped brick warehouse in front of a taller wing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brick563",
+        "model": "2ed1c21b651483b4d336831585ce28e4d1a11e39109e0ec61ea42a11b235c9d2",
+        "note": "The left opening replaces rows of residential windows. Compare the arch, hydrant and curb ramp."
+      }
+    },
+    {
+      "id": "0001245",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "c172287139e1d3e5a8b7dc4393cc4f523d560c52ce1e92dc20ef751ea43900b5",
+      "date": "2025-08-23",
+      "photo": "450657d06e17aa6526fc316667594350e00c86c3b93a98c042f6febc9b6edeba",
+      "model": "da446a847e00d80732aa2a8d3f71deec238181a77bc34c5e6c20e681f0af1d2a",
+      "yaw": -2.2474618141125773,
+      "view": "Townsend at Clarence Place (1266.77, 1616.9 m)",
+      "note": "A tall generic facade replaced a low stepped brick warehouse in front of a taller wing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brick564",
+        "model": "b4510605bb0a9f5595860aeb31e66ec54ec8106cdc30eb63383772c358334264",
+        "note": "A centered entrance sits under the stepped parapet. Verify its recess and the planting."
+      }
+    },
+    {
+      "id": "0001245",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "7cf9093d53ba2941ab3279ee18c3ac350639f4348b3720b55725df11eded362b",
+      "date": "2025-08-23",
+      "photo": "1be9b37b55951eb9c0df3447d51d499c15b75946e702db0368b8dce05fb30c68",
+      "model": "97d7dea4dca2459eedd9b2828d8da5ad4b314f87709605bb9c5dd3fe7ef05372",
+      "yaw": -2.469563302852589,
+      "view": "Townsend at Clarence Place (1275.83, 1610.36 m)",
+      "note": "A tall generic facade replaced a low stepped brick warehouse in front of a taller wing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brick565",
+        "model": "3cc36dda42d98ee8855f30d78b9df43b6d2e7f1a08218d291013424158cf1469",
+        "note": "The right-hand industrial window and masonry return meet 164. Check exact sill height."
+      }
+    },
+    {
+      "id": "0003782",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "156d2aee70928b73438ed8bd9f4063e4c4d66045f8d9a4148f0c36e594c111cd",
+      "date": "2025-08-23",
+      "photo": "0bb058d0dde3235f7603f3ecab40fd38cc1a0473feb58ddee97daa8c18dd93f2",
+      "model": "f0ea5b69a9694813cd2f3fa3744a1aa26c153b57ce7922be0e573c71b034f252",
+      "yaw": -1.9929144814198523,
+      "view": "Townsend at Clarence Place (1231.7, 1641.99 m)",
+      "note": "A concrete band cut off the doors and windows at 180 and an invented center stripe ran up the alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-alley562",
+        "model": "6edc764e02b430791708304bd20e163a72fd5b2b33cca1bb8ea72624dda12a39",
+        "note": "The left arched windows now reach reconstructed sills. Verify trim and street furniture."
+      }
+    },
+    {
+      "id": "0003782",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "c3a87daaa46c3340ea287ef4a2efc4a42f807eab3446b6c957d4a87fbaee4332",
+      "date": "2025-08-18",
+      "photo": "8ae47455366fd37c786ed72030fcf75a69ac9284a32f61c5f2fdcbe43ef859de",
+      "model": "ec84090482f4742615a4b06da5c3fa686ef77ce758905bd292e69cb069420979",
+      "yaw": -2.1519536374790613,
+      "view": "Townsend at Clarence Place (1235.62, 1639.88 m)",
+      "note": "A concrete band cut off the doors and windows at 180 and an invented center stripe ran up the alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-alley563",
+        "model": "c4675c90459f24a35a1d6b337bd513e2e9ffe47b37b480294583949e54baa2b2",
+        "note": "The 180 entry now reaches grade. The bottom section hidden by cars is approximate."
+      }
+    },
+    {
+      "id": "0003782",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "c87a3176a08de62013730e825f012bffff85f5a0e243a9db021d97decf983ce6",
+      "date": "2025-08-18",
+      "photo": "d44215d6f7fba6dd437699bce8f07a727e0fe1d59416259539354696346a8025",
+      "model": "29fce25e8f6fbca8e7abef95ba1297aca62de2a2401473b41050925c68e6976f",
+      "yaw": -2.5183950637509596,
+      "view": "Townsend at Clarence Place (1244.61, 1633.97 m)",
+      "note": "A concrete band cut off the doors and windows at 180 and an invented center stripe ran up the alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-alley564",
+        "model": "f2347410bdb311ecb662b76ee9ceb81d7ddf83239d5a31ff85006a25e62f8ee1",
+        "note": "The reconstructed right bay completes the five openings. Check window details and meter positions."
+      }
+    },
+    {
+      "id": "0003782",
+      "segment": "4066000",
+      "baseline": "a88572e09b69830939d6062015bf5c42303af233",
+      "source": "58cd3b254cbb91e39656f0a8d72df31632057d4ad70c461511e5c1333d3e73f8",
+      "date": "2025-08-18",
+      "photo": "7c10d873deb636d1df39e6338a3b458696d1d9f1baf54c88e38ebee3b79af8ce",
+      "model": "1b4c36b2dcae46ac963b923f23ad7fe62eff68752cfd792f4382d7bfb04150d0",
+      "yaw": -2.8223359251817186,
+      "view": "Townsend at Clarence Place (1253.67, 1627.5 m)",
+      "note": "A concrete band cut off the doors and windows at 180 and an invented center stripe ran up the alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-alley565",
+        "model": "eccbeb4fe77631ded7c43b8fd129714038fbf1fdf23db70ef79f1bd19bc065a6",
+        "note": "The side now uses brick and arched windows and the unmarked alley reaches Townsend. Check the openings and curb geometry."
+      }
     }
   ]
 }
