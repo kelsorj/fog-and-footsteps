@@ -12,14 +12,19 @@ export function paintThirdTransit(g: CanvasRenderingContext2D) {
   g.translate(1198.19,1672.49)
   g.rotate(Math.atan2(-113.26,157.08))
   g.fillStyle = '#ad4447'
+  // Separate Brannan approach with broken red paint past the driveways.
+  g.fillRect(4.75,-180,3.5,38)
+  for (let y=-140;y<-114;y+=6) g.fillRect(4.75,y,3.5,1.35)
   g.fillRect(4.75,-112,3.5,101)
   g.fillStyle = '#eeeae3'
+  g.fillRect(4.6,-180,0.15,38)
+  g.fillRect(8.25,-180,0.14,38)
   g.fillRect(8.25,-112,0.14,101)
   g.fillRect(4.6,-112,0.15,70)
   for (let y=-42;y<-12;y+=3) g.fillRect(4.6,y,0.15,1.55)
   g.textAlign = 'center'
   g.font = 'bold 1px Arial'
-  for (const y of [-104,-34]) {
+  for (const y of [-171,-104,-34]) {
     g.save()
     g.translate(6.5,y)
     g.scale(1,2.2)

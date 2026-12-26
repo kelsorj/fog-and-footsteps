@@ -19,5 +19,5 @@ test('transit paint ends before the crossing and restores the canvas', () => {
   })
   assert.equal(depth,0)
   assert.ok(rects.every(([x,y,w,h])=>x>0 && y+h<=-11 && w>0 && h>0))
-  assert.deepEqual(text,['ONLY','ONLY'])
+  assert.deepEqual(text,['ONLY','ONLY','ONLY'])
 })

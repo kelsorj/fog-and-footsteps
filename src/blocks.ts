@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022010',
+    image: 'brannanbays',
+    title: 'Brannan factory windows',
+    note: 'Three window grids and a cream cornice now meet the industrial frontage on Third.',
+    id: '0004051',
+    shot: '1017457940324648',
+  },
+  {
+    code: '060750615022010',
+    image: 'brannanyard',
+    title: 'Brannan service elevation',
+    note: 'The cream wall still needs loading yard details.',
+    id: '0004051',
+    shot: '1652995815385508',
+  },
+  {
+    code: '060750615022010',
+    image: 'brannancanopy',
+    title: 'Third factory canopy',
+    note: 'The canopy projects over the doorway beside the transit lane.',
+    id: '0004051',
+    shot: '1248211573708606',
+  },
+  {
+    code: '060750615022010',
+    image: 'brannanbars',
+    title: 'Third driveway paint',
+    note: 'Broken red paint crosses the driveway area. Exact spacing remains open.',
+    id: '0002680',
+    shot: '1425446485197011',
+  },
+  {
+    code: '060750615022010',
     image: 'thirdentry',
     title: 'Third Street wooden entrance',
     note: 'Removed four trees obscuring the entrance and factory windows.',

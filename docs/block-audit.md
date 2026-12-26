@@ -220,6 +220,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Clarence Place at Townsend | 1,605 | 0 | Ten matched views cover the alley, the stepped warehouse and 180 Townsend. Curb alignment, arches and rear roof levels remain open. |
 | Third and Townsend store | 1,605 | 0 | Six matched views cover the storefront and mural. Portrait, billboard and transit markings remain open. |
 | Third transit lane | 1,605 | 0 | Six frontage views cover curb trees and transit paint. Verify lane ends and glazing. |
+| Third and Brannan | 1,605 | 0 | Eleven views cover industrial bays and driveway paint. Check the yard, doors and signal equipment. |
 
 ## Diller Building on Third
 

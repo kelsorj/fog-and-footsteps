@@ -21,6 +21,7 @@ const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModu
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
+const { brannanReturn, thirdIndustrial } = await server.ssrLoadModule('/src/brannanCorner.ts')
 const { townsendStore } = await server.ssrLoadModule('/src/townsendStore.ts')
 const { clarenceWarehouse, clarenceSide, unstripedClarence } = await server.ssrLoadModule('/src/clarenceWarehouse.ts')
 const { townsend180, townsendOffices, townsendPhoto, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
@@ -520,5 +521,18 @@ test('Third and Townsend store keeps the surveyed shell and uses a single close-
     assert.equal(b.surfaces.has('third-townsend-store'),near)
     checkBudget(b,near ? 175 : 70,55)
     for (const material of owned) material.dispose()
+  }
+})
+
+test('Third and Brannan keeps both faces aligned and guards replacement photos', () => {
+  const site = JSON.parse(readFileSync('public/world/4_6.json')).b.find(v => v.id === '0004051')
+  for (const near of [true,false]) {
+    const b = batch()
+    const walls = site.p.slice(0,3).map((p,i)=>new Wall(b,...p,...site.p[i+1]))
+    for (const i of [0,1]) assert.ok(brannanReturn(walls[i],i,6,site.top,near))
+    assert.equal(brannanReturn(walls[2],1,6,site.top,near),false)
+    assert.equal(thirdIndustrial(walls[2],'new',7,site.top),false)
+    assert.ok(thirdIndustrial(walls[2],'1462094381499666',7,site.top))
+    checkBudget(b,near ? 280 : 60,12)
   }
 })

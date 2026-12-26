@@ -1,3 +1,4 @@
+import { brannanReturn, thirdIndustrial } from './brannanCorner'
 import { obscuresThirdEntry, paintThirdTransit } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1669,6 +1670,7 @@ function architecture(
       w.ledge(0x736e69, l/2, top-0.14, l, 0.28, 0.26)
       continue
     }
+    if (id === '0004051' && brannanReturn(w, i, base, top, near)) continue
     if (id === '0003782' && i === 0 && clarenceSide(w, base, top, near)) continue
     if (duneWall(w, id, i, base, top)) continue
     if (stationWall(w, id, i, base, top)) continue
@@ -1732,7 +1734,8 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, faces[key], color)
         continue
       }
-      if ((name === '0003782-3' && townsend180(w, photo.photo, floor, photoTop)) ||
+      if ((name === '0004051-2' && thirdIndustrial(w, photo.photo, floor, photoTop)) ||
+          (name === '0003782-3' && townsend180(w, photo.photo, floor, photoTop)) ||
           (name === '0002005-0' && townsend164(w, photo.photo, floor, photoTop)) ||
           (name === '0006227-2' && townsendPhoto(w, name, photo.photo, base, floor, photoTop)) ||
           northTownsendPhoto(w, name, photo.photo, floor, photoTop)) {

@@ -440718,6 +440718,204 @@
         "model": "7bb0f3ff52f50b3bf50d81455917388a58734b59bf1d5c888e21cf9276ab0fbb",
         "note": "The red surface continues past the industrial windows. Remaining tree positions need confirmation."
       }
+    },
+    {
+      "id": "0004051",
+      "segment": "3076000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "ac7a594f457ad5c771832d0f530ba74544906567f596f7b51de3be5f3ef8d3c3",
+      "date": "2025-08-20",
+      "photo": "832bb0b000100d3142fb65b83a859db517ffcf8bde79173a202cf891b8af3fb7",
+      "model": "cc45a2717571919f345e3dd3d8e7870e7155ec09621de4dd131416ceb4338212",
+      "yaw": 0.3294699699672445,
+      "view": "Third and Brannan (1098.52, 1540.78 m)",
+      "note": "The Brannan bays and cornice were missing and Third lacked red transit paint.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-red591",
+        "model": "e734e2add7095e9ea29f19d6655132237c1dc252c24daef0b2d4c4068f352487",
+        "note": "The cream cornice and red lane now pass the entrance. Check the roof edge, exit and canopy depth."
+      }
+    },
+    {
+      "id": "0002680",
+      "segment": "179000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "27ee0b26401fb9bd8756083e87829017a9264ebdca85314703e6fa47f4224c44",
+      "date": "2025-08-20",
+      "photo": "b693dc05a80a46b05ace20265d41d3e6088c05e2a02ec08faf8db73cca23ba2d",
+      "model": "9b74d8b7d504a53ccf153a56848b003b5728124f206f8a794c3fc989a46d63d0",
+      "yaw": 0.08492153259179118,
+      "view": "Third and Brannan (1107.98, 1554.61 m)",
+      "note": "The broken red transit paint was absent in front of the red building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-red592",
+        "model": "1b25647e7f1dd443db6339a9736ab4eebad18875c5a39b6a04b8662102c17b47",
+        "note": "The solid lane transitions to broken red paint. Verify the opening at the driveway and curb line."
+      }
+    },
+    {
+      "id": "0002680",
+      "segment": "179000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "0a553d1e773e61280ce59274395439c47103b2b41d071260ca031dab486e1512",
+      "date": "2025-08-20",
+      "photo": "a4eed51c815c533342b164c21b98f136610068b85ea3ebb4fad8140ab2871a47",
+      "model": "09d7da6f2249912a14353001740334c3489b20d9439354ed78407fc4f77b15b2",
+      "yaw": -0.23974695747156058,
+      "view": "Third and Brannan (1116.07, 1566.23 m)",
+      "note": "The broken red transit paint was absent in front of the red building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-red593",
+        "model": "c03c24fba77048455288e02d9be6c979024f0561cd65f4685e112126e449a31a",
+        "note": "The painted bars pass the stone-framed entrance. Extra curb planting and the hydrant remain open."
+      }
+    },
+    {
+      "id": "0002680",
+      "segment": "179000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "6c5a34012c03407535cb9f2361b5752ed10fb4fe0d52a2b49823df7be902dd00",
+      "date": "2025-08-20",
+      "photo": "807fecf431922ed965c638158191fc37aacb202fb944a7de3d36e349b1e8978d",
+      "model": "73b2a487b52abc5b6a19107192d6315939a0b3c7aec0e4a43f21076ad82af209",
+      "yaw": -0.7797109360147199,
+      "view": "Third and Brannan (1126.24, 1580.86 m)",
+      "note": "The broken red transit paint was absent in front of the red building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-red594",
+        "model": "53a37db9a2f8f69e91f1d2f60ce49f042e9ed9d64c0f754e318eb489b0998855",
+        "note": "The lane resumes near the fire escape. Confirm the tree spacing, storefront glass and exact paint break."
+      }
+    },
+    {
+      "id": "0002680",
+      "segment": "179000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "2c63a39132229aff7ffc64c2528e0a05b7fcb9d644917bedcadd2e4bc7269588",
+      "date": "2025-08-20",
+      "photo": "d831e7f4ababd5462b1cc266a77525555be25445330c731e3a38660616a3629a",
+      "model": "9cc6f91cfe09ad89fd6431c325258a61861b566639f51ab2d11ef7a148aec41c",
+      "yaw": -1.3062299476820152,
+      "view": "Third and Brannan (1138.41, 1598.09 m)",
+      "note": "The broken red transit paint was absent in front of the red building.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-red595",
+        "model": "ec5a4eab7f686ba543b587ee0e5dc0af836dcd42a8c1a66b45d1379ed3b882ef",
+        "note": "Red pavement continues toward the lofts. The adjacent white frontage and side passage still need review."
+      }
+    },
+    {
+      "id": "0004051",
+      "segment": "3076000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "a22ad2bde187f27be3e4ead5a011224022a9f5ba08cfda0935d9c61d1212e55f",
+      "date": "2025-08-18",
+      "photo": "634f0ddf09747645cc3e3870bc95d5f7cc9753a760a50c6018d893c7ac0dcb0f",
+      "model": "8bcaec6d03f821ee8da0420e9a89e1e7dcc2e4dfa7c6f7fa42470d1aac86ccd2",
+      "yaw": 0.40856402072612563,
+      "view": "Third and Brannan (1084.46, 1512.96 m)",
+      "note": "The Brannan bays and cornice were missing and Third lacked red transit paint.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-north590",
+        "model": "7fe3a724fa59fdeed535b36dcb848afa2cad85b6d05d8121314f22a13fd1401d",
+        "note": "Three tall gridded bays now meet the Third elevation beneath a cream cornice. Check signal poles and overhead lines."
+      }
+    },
+    {
+      "id": "0004051",
+      "segment": "3076000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "993b4f9aac1f1984ebe57c917dfd585f45dc5f36f372539ea0a4ee21bd382f3a",
+      "date": "2025-08-20",
+      "photo": "ec20c8c6e7fdd1d5e7bbe02a888d10294009ecb528ef8fdb22773423fe90cf0e",
+      "model": "e9e916d5fea197891acf3de55d9550912b494584ed6696cb7c1e7d3a4dbcdf1e",
+      "yaw": -0.10863370476504554,
+      "view": "Third and Brannan (1092.75, 1532.34 m)",
+      "note": "The Brannan bays and cornice were missing and Third lacked red transit paint.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-north591",
+        "model": "d9f35e2d66cdeee9a6e9f249ee15d82ca45a9138521737f978e8a105bfd947dd",
+        "note": "The transit paint now reaches the industrial windows. Confirm lettering and curb fixtures."
+      }
+    },
+    {
+      "id": "0004051",
+      "segment": "3076000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "52a36e1667a63e5dc701aba4d2540ec50a883cd22f774147265323debf2f40f0",
+      "date": "2025-08-20",
+      "photo": "334cad3aaf3a83ef9e2ea963b81611caf8a69bbfbd55dca14cfba91dd445e081",
+      "model": "e15478d9d0926e2560a9c58c527782f30a16b6bbfedb0d308964f8acb40a3e86",
+      "yaw": -0.7169984783920663,
+      "view": "Third and Brannan (1102.25, 1546.28 m)",
+      "note": "The Brannan bays and cornice were missing and Third lacked red transit paint.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-north592",
+        "model": "990da0a25fda464177282e1aba1a1c538c053988459c68f4ed677ef2f90d8763",
+        "note": "The main entrance has a projecting canopy. Check its height and the position of the bus markings."
+      }
+    },
+    {
+      "id": "0004051",
+      "segment": "3076000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "c8b1e82109120ecad87ab48020a238282bf849036be82771bcbf50f410e2a0c2",
+      "date": "2025-08-20",
+      "photo": "99038700e85154c49b20543ddee69e2c3c018137d46338fc23575c80361ddb8d",
+      "model": "e0677217b2bf5c2ab845f50b9da0dfa20223a6bdf75daa49c9a97fe52597b1c4",
+      "yaw": -1.2129875345717906,
+      "view": "Third and Brannan (1110.83, 1558.73 m)",
+      "note": "The Brannan bays and cornice were missing and Third lacked red transit paint.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-north593",
+        "model": "8c7b422a6800e3b8c652fff81d7548749e02f4158468bc7b2782747132f7b15a",
+        "note": "The painted lane ends beside the exit. The exact driveway clearance needs a closer view."
+      }
+    },
+    {
+      "id": "0004051",
+      "segment": "3076000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "69279950918d1ce7721c17664274e97f6f5ac840f4e3948e97c1b13866f23f98",
+      "date": "2025-08-18",
+      "photo": "a0a43d385b5b2a6d1c7c339574f1c4c072d58e37e78663d312f013a2bc2c8139",
+      "model": "1a86ccf157ca11d2bc2bfc7e4bae26862ed81bb0a067f960e44996bdfc4ece3e",
+      "yaw": 1.240838199981217,
+      "view": "Third and Brannan (1112.1, 1500.59 m)",
+      "note": "The Brannan bays and cornice were missing and Third lacked red transit paint.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-north594",
+        "model": "4f11b0b06e93ac36b68ad8067305916d9d96ad17b6d6195b7c315cd9e3f3484a",
+        "note": "The industrial window grids replace storefronts. Check the end pier, curb trees and fence."
+      }
+    },
+    {
+      "id": "0004051",
+      "segment": "3076000",
+      "baseline": "5cc50905902fca8e7ee9a5d6c43fc2e6a864e8e2",
+      "source": "58697b3630ccf2dd6181e6d11ab658f16bcf8e8f503284634101d5252d2ffbaf",
+      "date": "2025-08-18",
+      "photo": "86fdff2c9f077c4f6d6a2cc7a860000ae1d1df54cfaa2bc840fd7de6a0eca5f0",
+      "model": "f1634468af699e30c941a20491c745b06126084ad95bc828b1efd35e0ac99e44",
+      "yaw": 1.672280969771756,
+      "view": "Third and Brannan (1125.79, 1490.82 m)",
+      "note": "The Brannan bays and cornice were missing and Third lacked red transit paint.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-north595",
+        "model": "ac0b5ba9f8c05f88d0842baf32617a40340a29a5ea39e551906c84fa89677a6a",
+        "note": "A cream service wall and raised windows replace repeated apartments. The loading yard and rear wall are estimates."
+      }
     }
   ]
 }
