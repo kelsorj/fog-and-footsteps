@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750615022010',
+    image: 'bricklane',
+    title: '130 Townsend at Stanford',
+    note: 'The brick hall now turns the corner with one level of windows, a projecting sign and a raised parapet.',
+    id: '0003024',
+    shot: '1301089624713568',
+  },
+  {
+    code: '060750615022010',
+    image: 'bricknear',
+    title: 'Merkado entrance',
+    note: 'The photographed entrance is aligned to the projecting canopy. A fourth opening fills the missing corner bay.',
+    id: '0003024',
+    shot: '1337674954440267',
+  },
+  {
     code: '060750615022011',
     image: 'stanfordstn',
     title: 'Stanford at Brannan',

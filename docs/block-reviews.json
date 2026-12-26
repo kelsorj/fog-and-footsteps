@@ -629,5 +629,11 @@
     "checked": "Compared the gray hall from eight matched street views. Added both entrances, the gated service lane, red glazing and the raised central roof strip. Checked both ends of one-way Stanford against street photos and elevation breaks. Marked the exit at Brannan, restored the west sidewalk and moved parking to the east curb.",
     "open": "Check flags, signage, entrance depth and bays hidden by trees. The side street survey has a gap at both ends of Stanford. Check the remaining frontages separately.",
     "evidence": "https://www.mapillary.com/app/?pKey=732812189537070"
+  },
+  "060750615022010": {
+    "name": "Merkado at 130 Townsend",
+    "checked": "Compared five matched views of the storefront and corner. Aligned the canopy to the doorway and rebuilt the Stanford side and three roof ridges.",
+    "open": "Check the rear openings, exact Stanford window spacing, service signs, street furniture and adjoining buildings. The western camera centered the neighbor and was excluded.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1276587553969551"
   }
 }

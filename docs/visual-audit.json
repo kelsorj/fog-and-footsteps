@@ -438378,6 +438378,96 @@
         "model": "273944fcd5c88caa903abb7fd2582b8fbfddeb5d62cae45bfb8f7ac6d82f7400",
         "note": "Rechecked the lower corner silhouette from across the intersection. The flags and signal poles are still absent."
       }
+    },
+    {
+      "id": "0003024",
+      "segment": "12068000",
+      "baseline": "70ac1c930403ead87004266aa6ba775cbefc9f39",
+      "source": "65de4fc284ebc724c58fc63982ad6edb3eec2ea98d596d25594d421175d130dd",
+      "date": "2025-08-18",
+      "photo": "7c66b6e46d9aadcce27b6574c7b32bddc825e55182b693a4bfe0e12f24b2ce36",
+      "model": "4086765ad39675951161a867ae1614174e4941a3725d5a4b7234df3821a1b033",
+      "yaw": -2.806233876691187,
+      "view": "130 Townsend seen from Townsend (1375.28, 1547.69 m)",
+      "note": "The roof sign was absent and the return had two storeys of generic shops instead of a single brick hall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brickend",
+        "model": "4201321efd3de64a2768765101b5018b37a53958ec59026b075354ba6ff0c465",
+        "note": "The single-storey brick return, raised nameboard, canopy and corner now replace the repeated upper floor and glass shops along Stanford. Side bay count remains approximate."
+      }
+    },
+    {
+      "id": "0003024",
+      "segment": "12068000",
+      "baseline": "70ac1c930403ead87004266aa6ba775cbefc9f39",
+      "source": "7dc85e6e302bf736dbaa3c6de5147c698bed0dd9966733ad4ec44bf88b0f78e2",
+      "date": "2025-08-18",
+      "photo": "d2af2a617a391c715e7c927157ecde2bc299813a4d4604aea8a17affc7ac3202",
+      "model": "c378b33d748645cf6687d74fa7d2958e98dfe6ab87c90a0a361c94294ac0d413",
+      "yaw": -1.9415564238246654,
+      "view": "130 Townsend seen from Townsend (1346.01, 1559.75 m)",
+      "note": "The roof sign was absent and the return had two storeys of generic shops instead of a single brick hall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brickfront",
+        "model": "b0c170920534cdac0875be78b93048d87eabda9a081cc976f47242b2de8b3f4d",
+        "note": "The photo no longer extends the gray neighbor into the brick bay. The sign now projects over the cornice. Street fixtures need checking."
+      }
+    },
+    {
+      "id": "0003024",
+      "segment": "12068000",
+      "baseline": "70ac1c930403ead87004266aa6ba775cbefc9f39",
+      "source": "455e852277823a614435c4401f7927af3cff3153b4f92b29002f93b30a48acfc",
+      "date": "2025-08-18",
+      "photo": "222935616ecd5825c5c1ec202dfa7e7b7cce7b660890e1b31de24aad21cda72d",
+      "model": "a72cd3586f3fb644642f2d5bdd3a2e957ddb36d09741e42f25cc1a3c9ab123e1",
+      "yaw": -2.727795250329742,
+      "view": "130 Townsend seen from Townsend (1364.35, 1546.45 m)",
+      "note": "The roof sign was absent and the return had two storeys of generic shops instead of a single brick hall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bricklane",
+        "model": "99d7d2cbb41079f60cb3b5efc888b390a2e40513f8fcd8f40463f59b258f1d4c",
+        "note": "The smaller arched window and projecting blade complete the corner. Exact blade lettering and deeper Stanford openings are unresolved."
+      }
+    },
+    {
+      "id": "0003024",
+      "segment": "12068000",
+      "baseline": "70ac1c930403ead87004266aa6ba775cbefc9f39",
+      "source": "c9ee2834970bd061ac465957083ae322578cd229152969d2e6d5a01746943f4f",
+      "date": "2025-08-23",
+      "photo": "cadc1d8203024be2edaf3c4bc4c084fbaa247a4599d5f380146619e0e6123f2f",
+      "model": "b4dba3f49279521cf9a2027ad721a242f2c6f237810576220ffb40daa64bc94a",
+      "yaw": -2.367940230350213,
+      "view": "130 Townsend seen from Townsend (1355.38, 1552.93 m)",
+      "note": "The roof sign was absent and the return had two storeys of generic shops instead of a single brick hall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bricknear",
+        "model": "8595c71f7555c3fa1d77d93b5181db3be1e6a6176c05b9a458f12585e8f2cb6c",
+        "note": "The canopy now sits over the entrance and the fourth window is separate. Lighting and planter geometry are approximate."
+      }
+    },
+    {
+      "id": "0003024",
+      "segment": "12068000",
+      "baseline": "70ac1c930403ead87004266aa6ba775cbefc9f39",
+      "source": "6a0b1a47906f272c4590fd6968b433f8e769cf44bfeafa84770d0a0239337bf2",
+      "date": "2025-08-18",
+      "photo": "af7b523a92fb80d712111c3d3ae08e2ad44e29d1b56d532715fb274f5d9b5b94",
+      "model": "b246b908fa89e25e295134f9249fd0df62c0b17dfe788f0d30e05f7bc31981ae",
+      "yaw": -3.063302914161391,
+      "view": "130 Townsend seen from Townsend (1388.39, 1538.11 m)",
+      "note": "The roof sign was absent and the return had two storeys of generic shops instead of a single brick hall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bricklong",
+        "model": "4917b495cea959628943416d54350c49f3006eacfb8f7472b3fb74c8fb5a62ec",
+        "note": "Both low corner silhouettes are now distinct. The gray hall still lacks flags and some trees obscure this view."
+      }
     }
   ]
 }

@@ -1,3 +1,4 @@
+import { merkado } from './merkado'
 import { paintStanford, stanfordSign } from './stanfordStreet'
 import { townsendArches } from './townsendArches'
 import { townsendCorner } from './townsendCorner'
@@ -1082,6 +1083,12 @@ function architecture(
         ucsfMissionHall(batch, item, near, entry.owned) ??
         ucsfHousing(batch, item, near, entry.owned) ??
         ucsfMedical(batch, item, near, entry.owned) ??
+        (id === '0003024' ? merkado(batch, item, near, entry.owned, (key, source) => {
+          const face = faces[key]
+          if (!face || face.photo !== source || face.reviewed || !matches(face, p[2], p[3])) return false
+          if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
+          return true
+        }) : undefined) ??
         townsendArches(batch, item, near) ??
         townsendCorner(batch, item, near, entry.owned) ??
         ucsfDiller(batch, item, near, entry.owned) ??

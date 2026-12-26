@@ -12,6 +12,7 @@ after(() => server.close())
 const { Batch, contains } = await server.ssrLoadModule('/src/geometry.ts')
 const { townsendCorner } = await server.ssrLoadModule('/src/townsendCorner.ts')
 const { townsendArches } = await server.ssrLoadModule('/src/townsendArches.ts')
+const { merkado } = await server.ssrLoadModule('/src/merkado.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
 const batch = () => new Batch({ at: () => 5.35 }, {})
 
@@ -55,4 +56,25 @@ test('Gray Townsend hall keeps its surveyed raised roof and alley gate at both d
     return triangles
   })
   assert.ok(counts[0] < 5000 && counts[1] < 1000 && counts[1] < counts[0] / 3, String(counts))
+})
+
+test('130 Townsend preserves the storefront source and three roof ridges without loading a distant photo', () => {
+  const corner = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0003024')
+  const visits = []
+  const bind = (key, source) => {
+    visits.push([key, source])
+    return true
+  }
+  assert.equal(merkado(batch(), lot, true, [], bind), undefined)
+  for (const near of [false, true]) {
+    const b = batch()
+    const parts = merkado(b, corner, near, [], bind)
+    assert.equal(parts.length, 4)
+    assert.deepEqual(parts[0].p, corner.p)
+    assert.ok(parts.slice(1).every(r => r.top > 14.8 && r.top < 15.3 && r.base === parts[0].top))
+    assert.equal(b.surfaces.has('0003024-2'), near)
+    assert.equal(visits.length, near ? 1 : 0)
+    for (const surface of b.surfaces.values()) assert.ok(surface.xyz.every(Number.isFinite))
+  }
+  assert.deepEqual(visits, [['0003024-2', '773820305152730']])
 })
