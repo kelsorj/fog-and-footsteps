@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607011002',
+    image: 'kinggreen',
+    title: 'Townsend Building on King',
+    note: 'The five green bays frame a central entrance beneath the building name. An iron fire escape runs up the right side.',
+    id: '0001103',
+    shot: '780875537853067',
+  },
+  {
+    code: '060750607011002',
+    image: 'townsendrear',
+    title: 'Townsend Street loading doors',
+    note: 'Dark garage doors and a central entry meet the higher pavement on Townsend.',
+    id: '0001103',
+    shot: '4907588557260484',
+  },
+  {
+    code: '060750607011002',
+    image: 'kingrecess',
+    title: 'Garcia and Maggini warehouse',
+    note: 'The entrance angles into the brick warehouse below the painted sign. The recess depth is estimated.',
+    id: '0001817',
+    shot: '1501518824359296',
+  },
+  {
+    code: '060750607011002',
+    image: 'kingboards',
+    title: '128 King storefronts',
+    note: 'Tall windows, planters and two banners replace a continuous shopfront. Removable signs follow the August 2025 photographs.',
+    id: '0001817',
+    shot: '1278749763737075',
+  },
+  {
+    code: '060750607011002',
     image: 'momos',
     title: 'MoMo’s at Second and King',
     note: 'Steps face the crossing. The low dining terrace wraps around both sides of the entrance.',

@@ -4,13 +4,13 @@
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,075 usable street comparisons, 11,713 buildings originally showed differences and 4,362 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,077 usable street comparisons, 11,715 buildings originally showed differences and 4,362 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 1,605 | 0.91% | 174,742 | 14,470 | 1,683 | 158,589 | 0 |
+| Citywide | 176,347 | 1,605 | 0.91% | 174,742 | 14,472 | 1,683 | 158,587 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 85 | 1.21% | 6,965 | 175 | 3 | 6,787 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
@@ -30,7 +30,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Marina | 4,415 | 0 | 0.00% | 4,415 | 19 | 2 | 4,394 | 0 |
 | McLaren Park | 233 | 36 | 15.45% | 197 | 141 | 39 | 17 | 0 |
 | Mission | 8,139 | 1 | 0.0123% | 8,138 | 67 | 15 | 8,056 | 0 |
-| Mission Bay | 420 | 0 | 0.00% | 420 | 22 | 0 | 398 | 0 |
+| Mission Bay | 420 | 0 | 0.00% | 420 | 24 | 0 | 396 | 0 |
 | Nob Hill | 1,792 | 216 | 12.05% | 1,576 | 64 | 6 | 1,506 | 0 |
 | Noe Valley | 6,356 | 0 | 0.00% | 6,356 | 56 | 14 | 6,286 | 0 |
 | North Beach | 1,664 | 8 | 0.48% | 1,656 | 38 | 0 | 1,618 | 0 |
@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,920 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,105 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,922 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,106 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 

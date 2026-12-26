@@ -438900,6 +438900,150 @@
         "model": "e6dae6271872dc3f4da43f2c468c16c3d22ab9a9f87b26cf95898218c6033f7e",
         "note": "The clipped corner now has a raised entrance with step rails and striped awning. The exact signage, stair dimensions and landscaping remain open."
       }
+    },
+    {
+      "id": "0001103",
+      "segment": "7832201",
+      "baseline": "f5ed51ace88997db5b941743433ed60c2b811b96",
+      "source": "ca5ad211aa635c5b774a21c37e9d65883df6d51c3df864d4b46c4ba397c01ca0",
+      "date": "2025-08-18",
+      "photo": "a5eed9763cdcaa2d1e3e0625d5ed99de5a58af6d5e58f3295b7386fd4010ed08",
+      "model": "b5a9feabe94d759870b8767ae946d33bd39480f1f805bb96f7d21c7fb283f727",
+      "yaw": 1.0591906483335136,
+      "view": "King and Townsend warehouse block (1370.83, 1542.26 m)",
+      "note": "Generic storefronts replaced the masonry arches, five loading bays and iron stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brickking0",
+        "model": "cd095b76783c7dfeadfa50dde9bb3e02bd8ba7d7d6445988ad9f044641eddcfc",
+        "note": "The rear entrance and four dark loading doors follow the slope. The iron stair is on the left. Small signs, colors and access hardware remain open."
+      }
+    },
+    {
+      "id": "0001103",
+      "segment": "7832201",
+      "baseline": "f5ed51ace88997db5b941743433ed60c2b811b96",
+      "source": "c2f7e32be6e9edde00396f5a004bf893ce24e379c901bd5916492795649d3b56",
+      "date": "2025-08-18",
+      "photo": "4dbad64c3aca95169b1a2614c28f7586d2ab1f9da596fffb820a74b8696308d5",
+      "model": "35e8ba14eb85bacb1e15325e52782370edb4587f8e8ee79bb020f28d730675cd",
+      "yaw": 0.8619454773174262,
+      "view": "King and Townsend warehouse block (1361.24, 1548.69 m)",
+      "note": "Generic storefronts replaced the masonry arches, five loading bays and iron stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brickking1",
+        "model": "083b4228534a0e4288885f299d543e32a9abc030217504a364171c29a7d955b1",
+        "note": "The central rear doorway reaches grade between garage bays. Sidewalk equipment and the adjoining wall need checking."
+      }
+    },
+    {
+      "id": "0001103",
+      "segment": "7832201",
+      "baseline": "f5ed51ace88997db5b941743433ed60c2b811b96",
+      "source": "6960c0817982cfc1749833372c3349086c9f395276d5c9d54712090e232fa949",
+      "date": "2025-08-20",
+      "photo": "bbe05d492f28898d111f2daef00ffd5f6c8b765d520e145fa24a915c96f03d94",
+      "model": "4cc00ff6bce3b4c76058b18a02fc47ed62bce9f887989c350834c83269e2a90c",
+      "yaw": -2.0044974188409466,
+      "view": "King and Townsend warehouse block (1421.39, 1640.6 m)",
+      "note": "Generic storefronts replaced the masonry arches, five loading bays and iron stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brickking3",
+        "model": "d7dd3d41b133685c2e4fce0b756134c9d3553d6784a3241d97361184a4ea3b37",
+        "note": "Green metal surrounds, upper sash windows and a taller ground floor replace the low shopfront. Street furniture and trim remain approximate."
+      }
+    },
+    {
+      "id": "0001103",
+      "segment": "7832201",
+      "baseline": "f5ed51ace88997db5b941743433ed60c2b811b96",
+      "source": "41fc7add5a2d4cc1352c90e6e560382cf3410e331c730aafcf1d9fd3c77be909",
+      "date": "2025-08-20",
+      "photo": "b7044bdbde62e8621c4e3ef95c7f0891a0a99518f9ca1ff21e2637a83afa07ae",
+      "model": "64b3dc40f667941695bc32fc6cf4ed046dfb3618b0cf1cd666cdc3fa090b67ad",
+      "yaw": -2.259104319078506,
+      "view": "King and Townsend warehouse block (1431.9, 1632.7 m)",
+      "note": "Generic storefronts replaced the masonry arches, five loading bays and iron stairs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brickking5",
+        "model": "155edf2aed1a5334f0f2964fa8bdadec7858bf22b2d7383acc3e7b08d396926d",
+        "note": "Five green bays, an entrance sign, two heart outlines and a right-hand fire escape now face King. Entry depth and window details remain open."
+      }
+    },
+    {
+      "id": "0001817",
+      "segment": "7832201",
+      "baseline": "f5ed51ace88997db5b941743433ed60c2b811b96",
+      "source": "10d38923938d4455346617f07d4a892ba13816c0ffb5d72b4c377bca6fd19153",
+      "date": "2025-08-18",
+      "photo": "e5832b58c5f5bbfd7390450ee56aec90e46f5097ff07ba21346c661e28e802de",
+      "model": "93d5f5a6fcc64967383483e044e78a38a2544dc0e6c93238fc5c1664afa48571",
+      "yaw": -1.7639355716221066,
+      "view": "King and Townsend warehouse block (1409.76, 1645.87 m)",
+      "note": "A continuous wall of pale shops replaced the brick warehouse, historic lettering and recessed loading bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-brickking4",
+        "model": "3b07727d2709ace45251b5058406aa1d87dcf392d6d5dede504227eec366e84c",
+        "note": "Two hanging flags, a menu case and shop banners mark the restaurant end. The doorway recess and removable signs remain approximate."
+      }
+    },
+    {
+      "id": "0001817",
+      "segment": "7832201",
+      "baseline": "f5ed51ace88997db5b941743433ed60c2b811b96",
+      "source": "9d6d309584560b9cab0ec7682c11b75971924ae14e80d31d5f920d8ae44de510",
+      "date": "2025-08-18",
+      "photo": "608054701f221ea1ac04cce9b361fe1d1499a8a1917d28bd9bafadbc957353cf",
+      "model": "1fa669e697bef0e67f15243c40897cb6bf513896905a8b9a7dcf467afea13cd4",
+      "yaw": -1.6085698305842557,
+      "view": "King and Townsend warehouse block (1388.44, 1661.93 m)",
+      "note": "A continuous wall of pale shops replaced the brick warehouse, historic lettering and recessed loading bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-westking1",
+        "model": "14239617ec9389bf890bd4f1e277b71ba93dace74588ef0c1a17f643ad9999f3",
+        "note": "A recessed loading entrance replaces the flat wall beneath the painted lettering. The recess depth and interior windows need review."
+      }
+    },
+    {
+      "id": "0001817",
+      "segment": "7832201",
+      "baseline": "f5ed51ace88997db5b941743433ed60c2b811b96",
+      "source": "63b207a7f5521452122893b0380ab8dd5318173ec80c88a0df20a457dd32f91b",
+      "date": "2025-08-18",
+      "photo": "291b5151d4f1cc90f196a59e5844f529ec772c116a7e938dbb78a8a90a22ac0b",
+      "model": "3e4efe7d2c6dc9b47d21a8a3171b60b7a3fcedda47c59443471579a9bdc08caf",
+      "yaw": -2.084324829496929,
+      "view": "King and Townsend warehouse block (1400.62, 1652.89 m)",
+      "note": "A continuous wall of pale shops replaced the brick warehouse, historic lettering and recessed loading bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-westking2",
+        "model": "1ca83080a2502db5c08a42d0d2f097730780665a4f73b508f126b8a31ec7a6d4",
+        "note": "The brick piers now frame a tall dark entry, with painted signage above. Parking meters and lease signs are still unmodeled."
+      }
+    },
+    {
+      "id": "0001817",
+      "segment": "7832201",
+      "baseline": "f5ed51ace88997db5b941743433ed60c2b811b96",
+      "source": "81767c2cdc56b377db6f4419da6e06840b9cd9683398d5f8994d1be8b07bf7fd",
+      "date": "2025-08-18",
+      "photo": "446cd3c97afe1ee31f3934b5bcce0a1b3859756e4c30b2f6a17844a935f65d42",
+      "model": "a0a31a433184f4c98cd791569535f229ceb264acbe92b443d55210f033b4fc6b",
+      "yaw": -2.7405945546393826,
+      "view": "King and Townsend warehouse block (1415.8, 1641.22 m)",
+      "note": "A continuous wall of pale shops replaced the brick warehouse, historic lettering and recessed loading bay.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-westking3",
+        "model": "110bd713666c0677837c0cac47e06cf95257412a7472293081509e9a31a4d773",
+        "note": "The seating, planters and two commercial entrances now sit under the historic warehouse sign. Fixture positions, banners and window decals remain approximate."
+      }
     }
   ]
 }

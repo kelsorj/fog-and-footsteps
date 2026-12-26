@@ -19,6 +19,7 @@ const { townsendTowers } = await server.ssrLoadModule('/src/townsendTowers.ts')
 const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModule('/src/townsendBikes.ts')
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
+const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
 const batch = () => new Batch({ at: () => 5.35 }, {})
 
@@ -180,16 +181,20 @@ function checkBudget(b, faces, instances) {
   assert.ok(count <= instances, String(count))
 }
 
-test('the restaurant terrace stays outside the crossing and below the canopy', t => {
-  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0003726')
-  assert.equal(kingPatio(batch(), lot, false, []), undefined)
-  assert.equal(kingPatio(batch(), { ...site, p: site.p.slice(1) }, false, []), undefined)
+function mockSigns(t) {
   const previous = Object.getOwnPropertyDescriptor(globalThis, 'document')
   t.after(() => {
     if (previous) Object.defineProperty(globalThis, 'document', previous)
     else delete globalThis.document
   })
-  globalThis.document = { createElement: () => ({ getContext: () => ({ fillText() {} }) }) }
+  globalThis.document = { createElement: () => ({ getContext: () => ({ fillText() {}, fillRect() {} }) }) }
+}
+
+test('the restaurant terrace stays outside the crossing and below the canopy', t => {
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0003726')
+  assert.equal(kingPatio(batch(), lot, false, []), undefined)
+  assert.equal(kingPatio(batch(), { ...site, p: site.p.slice(1) }, false, []), undefined)
+  mockSigns(t)
   for (const near of [false, true]) {
     const b = batch(), owned = []
     const [hall, entry, terrace, canopy] = kingPatio(b, site, near, owned)
@@ -224,5 +229,51 @@ test('the apartment podium retains the original footprint with a lower rear notc
     assert.equal(contains(upper.p, ...kingPoint(40, 48)), false)
     assert.ok(contains(upper.p, ...kingPoint(40, 54)))
     checkBudget(b, near ? 1500 : 340, near ? 85 : 3)
+  }
+})
+
+test('the Townsend Building keeps the original walls and roof structures at both distances', t => {
+  mockSigns(t)
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0001103')
+  assert.equal(townsendBuilding(batch(), lot, false, []), undefined)
+  assert.equal(townsendBuilding(batch(), { ...site, p: site.p.slice(1) }, false, []), undefined)
+  for (const near of [false, true]) {
+    const b = new Batch({ at: (x, z) => z > 1600 ? 4.71 : 7.22 }, {}), owned = []
+    const [main, ...roofs] = townsendBuilding(b, site, near, owned)
+    assert.deepEqual(main.p, site.p)
+    assert.equal(roofs.length, 4)
+    for (const roof of roofs) {
+      assert.equal(roof.base, main.top)
+      assert.ok(roof.p.every(([x,z]) => contains(site.p, x, z)))
+    }
+    assert.equal(owned.length, near ? 1 : 0)
+    if (near) {
+      // The rear doors use the local grade independently of King Street.
+      const coords = b.surfaces.get('flat').xyz
+      for (const floor of [4.84, 7.35]) assert.ok(coords.some((y, i) => i % 3 === 1 && Math.abs(y - floor) < 0.001))
+    }
+    checkBudget(b, near ? 2300 : 530, near ? 280 : 8)
+  }
+})
+
+test('the recessed Garcia and Maggini entrance stays open below the sign', t => {
+  mockSigns(t)
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0001817')
+  assert.equal(garciaWarehouse(batch(), lot, false, []), undefined)
+  assert.equal(garciaWarehouse(batch(), { ...site, p: site.p.slice(1) }, false, []), undefined)
+  for (const near of [false, true]) {
+    const b = batch(), owned = []
+    const [base, upper] = garciaWarehouse(b, site, near, owned)
+    assert.deepEqual(upper.p, site.p)
+    assert.equal(base.top, upper.base)
+    assert.ok(contains(upper.p, ...kingPoint(110, 24)))
+    assert.ok(!contains(base.p, ...kingPoint(110, 24)))
+    assert.ok(contains(base.p, ...kingPoint(110, 28)))
+    assert.equal(owned.length, near ? 2 : 0)
+    if (near) {
+      const uv = b.surfaces.get('king-boards').uv
+      assert.deepEqual([uv[0], uv[2], uv[8], uv[10]], [0, 0.5, 0.5, 1])
+    }
+    checkBudget(b, near ? 900 : 280, near ? 65 : 6)
   }
 })

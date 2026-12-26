@@ -1,3 +1,4 @@
+import { garciaWarehouse, townsendBuilding } from './kingWarehouses'
 import { kingPatio, secondApartments } from './kingCorner'
 import { townsendRack } from './townsendBikes'
 import { townsendTowers } from './townsendTowers'
@@ -1095,6 +1096,8 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        garciaWarehouse(batch, item, near, entry.owned) ??
+        townsendBuilding(batch, item, near, entry.owned) ??
         secondApartments(batch, item, near) ??
         kingPatio(batch, item, near, entry.owned) ??
         townsendTowers(batch, item, near) ??
