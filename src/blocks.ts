@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607011002',
+    image: 'thirdking',
+    title: 'Third and King bike crossing',
+    note: 'A green bike lane and broken crossing follow the changing curb offset. A real pole replaces the signal in the old wall image.',
+    id: '0007874',
+    shot: '1183693500466080',
+  },
+  {
+    code: '060750607011002',
+    image: 'kingcoffee',
+    title: 'Bravado arcade',
+    note: 'The cafe sits behind brick piers with palms and planters. The carved band remains approximate.',
+    id: '0003007',
+    shot: '24946168931641936',
+  },
+  {
+    code: '060750607011002',
+    image: 'king188',
+    title: '188 King Street',
+    note: 'A garage and recessed entrance now fit under the numbered canopy beside the retail bays.',
+    id: '0002549',
+    shot: '774778678439780',
+  },
+  {
+    code: '060750607011002',
+    image: 'kingcorner',
+    title: 'Looking up Third Street',
+    note: 'The storefront wraps the corner beneath two signs. The mural, service doors and lane separators need another check.',
+    id: '0007874',
+    shot: '691723560585934',
+  },
+  {
+    code: '060750607011002',
     image: 'townbrick',
     title: '139 Townsend Street',
     note: 'Six brick bays and balcony rails now frame the numbered canopy. Its exact position remains approximate.',

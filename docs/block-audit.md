@@ -213,6 +213,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Townsend Building and Garcia and Maggini warehouse | 1,605 | 0 | Eight comparisons cover loading doors, fire escapes, signs and the recessed entrance. Rear and sidewalk details remain open. |
 | Hotel VIA and 153 Townsend | 1,605 | 0 | Eleven comparisons cover hotel height, street glazing, office windows, garage and bakery. Roof equipment, doors and curb details remain open. |
 | Three more Townsend frontages | 1,605 | 0 | Fifteen views cover the 139 canopy, paired windows at 135 and a missing driveway. Canopy and driveway dimensions remain open. |
+| King at Third | 1,605 | 0 | Seventeen views cover the Bravado arcade, 188 King, the corner shop and bicycle crossing. Signal placement, curb details and recesses remain open. |
 
 ## Diller Building on Third
 

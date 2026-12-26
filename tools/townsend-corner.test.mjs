@@ -21,6 +21,7 @@ const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
 const { townsendOffices, townsendPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
+const { king188, kingArcade, baseballCorner, thirdKingSignal, paintThirdKing } = await server.ssrLoadModule('/src/kingThird.ts')
 const { hotelVia, kingGarage } = await server.ssrLoadModule('/src/kingHotel.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
 const batch = () => new Batch({ at: () => 5.35 }, {})
@@ -351,4 +352,51 @@ test('the narrow Townsend frontage excludes the neighboring wall from its source
   const uv = b.surfaces.get(key).uv.filter((_, i) => i % 2 === 0)
   assert.ok(Math.min(...uv) > 0 && Math.max(...uv) < 0.75)
   checkBudget(b, 110, 2)
+})
+
+test('King frontages preserve the two recesses and restrict photo crops to close views', t => {
+  mockSigns(t)
+  const sites = JSON.parse(readFileSync('public/world/5_6.json')).b
+  for (const [id, make, faces, instances, textures, source] of [
+    ['0002549', king188, [340,1080], [66,160], 2],
+    ['0003007', kingArcade, [500,2640], [15,84], 1, '25073152618948531'],
+    ['0007874', baseballCorner, [72,405], [4,25], 1, '713704638367978'],
+  ]) {
+    const site = sites.find(b => b.id === id)
+    assert.equal(make(batch(), lot, false, []), undefined)
+    assert.equal(make(batch(), {...site, p: site.p.slice(1)}, false, []), undefined)
+    for (const near of [false, true]) {
+      const b = batch(), owned = [], requests = []
+      const parts = make(b, site, near, owned, (key, photo) => {
+        requests.push(photo)
+        return true
+      })
+      assert.equal(owned.length, near ? textures : 0)
+      assert.deepEqual(requests, near && source ? [source] : [])
+      checkBudget(b, faces[+near], instances[+near])
+      if (id !== '0007874') {
+        const [ground, upper] = parts
+        assert.deepEqual(upper.p, site.p)
+        assert.equal(ground.top, upper.base)
+        const pt = kingPoint(id === '0002549' ? 224 : 195, 22.7)
+        assert.ok(contains(upper.p, ...pt))
+        assert.equal(contains(ground.p, ...pt), false)
+      }
+    }
+  }
+})
+
+test('Third and King lamp sits on its housing and the bicycle crossing follows the curb shift', () => {
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0007874')
+  const w = new Wall(batch(), ...site.p[9], ...site.p[0])
+  const h = thirdKingSignal(() => 5.35)
+  const [x,y,z] = w.pt(3.2, 5.35 + 0.12 + 4.61, 4.31)
+  assert.ok(Math.hypot(h.x - x, h.y - y, h.z - z) < 0.001)
+  assert.ok(Math.abs(Math.cos(h.angle) + w.dz) < 1e-5)
+  const rectangles = []
+  paintThirdKing({save(){},restore(){},rotate(){},translate(){},fillRect(...r){rectangles.push(r)}})
+  const dashes = rectangles.filter(r => r[2] === 1.94)
+  assert.equal(dashes.length, 8)
+  assert.ok(dashes[0][0] > 7 && dashes.at(-1)[0] < 5.3)
+  assert.ok(dashes.every(([u,v,width]) => u > 5 && v >= -13 && v < 18 && u + width < 9.74))
 })

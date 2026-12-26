@@ -1,7 +1,9 @@
+import { thirdKingSignal } from './kingThird'
 import type { SignalHead } from './streets'
 import { StreetActivity } from './streetActivity'
 import * as T from 'three'
 import {
+  signalPhase,
   deckCars,
   demand,
   peakMix,
@@ -140,7 +142,7 @@ export class MotorTraffic {
       this.layer,
       new T.CylinderGeometry(0.148, 0.148, 0.02, 12).rotateZ(Math.PI / 2),
       new T.MeshBasicMaterial(),
-      heads.length,
+      heads.length + 1,
     )
     this.streetActivity = new StreetActivity(scene)
     this.decks = deckCars(world.decks)
@@ -354,6 +356,12 @@ export class MotorTraffic {
     )
     const batches = this.layer.children as T.InstancedMesh[]
     for (const mesh of batches) mesh.count = 0
+    if (Math.abs(x - 1269) < 400 && Math.abs(z - 1744) < 400 && this.world.loaded.get('5_6')?.near) {
+      const head = thirdKingSignal((u, v) => this.world.terrain.at(u, v))
+      const lens = lenses[this.flow.signal(signalPhase(1264.63, 1764.62), false)]
+      this.local.makeRotationY(head.angle).setPosition(head.x, head.y + lens.offset, head.z)
+      add(this.signals, this.local, lens.color)
+    }
     for (const head of this.heads) {
       if (Math.abs(x - head.x) > 400 || Math.abs(z - head.z) > 400) continue
       const lens = lenses[this.flow.signal(head.phase, true)]

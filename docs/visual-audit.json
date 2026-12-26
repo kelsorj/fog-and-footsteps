@@ -439512,6 +439512,312 @@
         "model": "4430b487106208e0094c24a3a99bfbf13c05b9c68f7782c4da5b6507c1b5765c",
         "note": "The upper wall now spans three paired window groups. The left pair reuses the adjacent panes and remains approximate."
       }
+    },
+    {
+      "id": "0003007",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "6685ad309f91452b2a42407da57fd02d5953cab1aa3e933dfd990fbf049cefd8",
+      "date": "2025-08-18",
+      "photo": "0e5de1cb1ef5a9a90ace47ac89192b3b5749d96dd541b79b79be32997d4e9b0d",
+      "model": "73924fee3ea21021eece77ad929f2cf0c597b2a2ef1b714995c7634b2fd3996c",
+      "yaw": -1.4075174462625797,
+      "view": "King Street approaching Third (1303.89, 1727.47 m)",
+      "note": "A flat photograph with parked cars, palms and a pole covered the recessed Bravado arcade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52east0",
+        "model": "e2ab5e99609578651a8dcf293a8ab8cb43746348156906ebf1461b7519b1961f",
+        "note": "The modeled arcade now steps forward from the wings. The racks and side door remain open."
+      }
+    },
+    {
+      "id": "0003007",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "d7d08ea80e2644121fc86be7d7b7515471b342091ca6fc1cb622df85439e479e",
+      "date": "2025-08-18",
+      "photo": "106141b3034785711b49cf5892326605bbd2d603c6564acefc3bd35766b0af67",
+      "model": "070767d0919da807a35f661de07469e28b76caf029f8acbead20c4cbeb8cbf76",
+      "yaw": -1.632399460317085,
+      "view": "King Street approaching Third (1311.15, 1722.04 m)",
+      "note": "A flat photograph with parked cars, palms and a pole covered the recessed Bravado arcade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52east1",
+        "model": "99935a44957e19a8fe950b3d193bf853c541267a61b2b1db61c041493f6e685c",
+        "note": "Four palms and individual pots stand outside a shaded arcade. The stone relief and planting positions are approximate."
+      }
+    },
+    {
+      "id": "0003007",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "14a0d363be76c8a82547edd3e1a967632aed57ae00bd1a9e21a26442fef3a4dd",
+      "date": "2025-08-20",
+      "photo": "3b8d9406ca8a08d9f6557a69ae0c69bb4d02fd54d2e9e9c54efa607e674575cb",
+      "model": "ffa2df2c6375accc2bbd0a6283e225296f7302bd7c6d26e0e8c8c94a7aad4ba0",
+      "yaw": -1.890052553253115,
+      "view": "King Street approaching Third (1318.19, 1720.47 m)",
+      "note": "A flat photograph with parked cars, palms and a pole covered the recessed Bravado arcade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52east2",
+        "model": "aa26d25752bafe30600bdfdf2c4478152bd0527f4cce7e0564112f9ce2fa4d35",
+        "note": "A dark canopy marks the arcade entry. Confirm the actual door setback, glazing and scooters."
+      }
+    },
+    {
+      "id": "0003007",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "b86cf967b3d773088077b0b8e4d63d6e312f28162545846abc1d11d40b3c13aa",
+      "date": "2025-08-18",
+      "photo": "5d2d984d7ccc5f68fcbd3f80355cfcceeafcf2c55827a3dd811a3e3d77178246",
+      "model": "9e07a6c7e734f2d2a1a12b28325806261fcadec9167d18125eb234cf1cc24be7",
+      "yaw": -2.4348710353584306,
+      "view": "King Street approaching Third (1327.01, 1708.95 m)",
+      "note": "A flat photograph with parked cars, palms and a pole covered the recessed Bravado arcade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52east3",
+        "model": "ad12bd66477883f6093ad6d16b3d6bff7c93e5b2e6b6bd343565279ce8e0b72e",
+        "note": "The cafe sign spans the recessed Bravado storefront. Medallions survive from the wall image. Continuous scrollwork remains open."
+      }
+    },
+    {
+      "id": "0003007",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "2bc4ae69e73651b3896e0410d59e0a4a0ffcb360dd8306f393e7e083a0515ffe",
+      "date": "2025-08-18",
+      "photo": "2dec8a94d4972c1901a64576049a1beb797095d0aeb254df320f9830037589a4",
+      "model": "d809d2728c08acfe72f2f14ebff1c92a7ae8577a9db2bd7291f78be33bb3d7f6",
+      "yaw": -2.5648437681616083,
+      "view": "King Street approaching Third (1329.05, 1706.7 m)",
+      "note": "A flat photograph with parked cars, palms and a pole covered the recessed Bravado arcade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52east4",
+        "model": "cbc9371fd0a78c35679676d588c97280974a59e099eb8c239fdd256043d4b23f",
+        "note": "Five brick piers with light bases support the facade. Check the projecting blade sign and sidewalk tables."
+      }
+    },
+    {
+      "id": "0003007",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "5147ffba3f93af13f3df2f1242894564b8b87dce75293a3bae2ce3c6fb387bfa",
+      "date": "2025-08-23",
+      "photo": "0d35b1c7636cb13f15bc8d52abadcda8da4ec64a64c7b9eba1a2d8ea81f46c8b",
+      "model": "679ae601041ac291c610674e3ad3d67914ddfcacaf4e839fbee4dbcf238d059e",
+      "yaw": -2.246394856430185,
+      "view": "King Street approaching Third (1341.29, 1733.7 m)",
+      "note": "A flat photograph with parked cars, palms and a pole covered the recessed Bravado arcade.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52east5",
+        "model": "e1222c0533bc217850ac01c4ac1cad2b40ef081754956d558e6cc3f0ff6c5b2f",
+        "note": "The four palms and projected bays return at street scale. The top floor and the railings across King need checking."
+      }
+    },
+    {
+      "id": "0002549",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "34f8901a152155678117037a4f192f4ee17abf29128a64844ec4f4b9f8b40d0e",
+      "date": "2025-08-20",
+      "photo": "242f1672c8424729ef5bb30835fbe363057ef2896625ce2a222d15127dada0b7",
+      "model": "ad761c21354e1f660ffa46844648f6effee198b081f82af9e3a8ad5281d6263f",
+      "yaw": -1.598348159534401,
+      "view": "King Street approaching Third (1276.29, 1751.53 m)",
+      "note": "Repeated narrow windows replaced the five framed bays and garage at 188 King.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52mid0",
+        "model": "7d4630ea12d4667f97a93c895a8d7d17c9167970a9e42ffa9e7d1301d0055dcc",
+        "note": "The new service door abuts the corner shop. Verify the freestanding sign and curb paint."
+      }
+    },
+    {
+      "id": "0002549",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "a564157248e1da5dc42e92decaa6dc1fdf18396ebb307adc81b3d3ae456617e0",
+      "date": "2025-08-20",
+      "photo": "46dfc0eaeaa345240df3ab6d937442ef5686a3e891c3c8c753a26a0d3af3967b",
+      "model": "37d496dc69373e83ea5d5d787fee58f247148eb82483fc1a77109d746166fab3",
+      "yaw": -1.8382735038167533,
+      "view": "King Street approaching Third (1284.32, 1745.62 m)",
+      "note": "Repeated narrow windows replaced the five framed bays and garage at 188 King.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52mid1",
+        "model": "4d664e3b6dccfa9b64a6e71eeaa39a43910da70cbc8ff06458af4a5a9574706c",
+        "note": "Five wide bays replace the narrow windows. The ground floor lettering follows the August 2025 view."
+      }
+    },
+    {
+      "id": "0002549",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "5aec76bb75548ce897e0871013317217b8806db3909b254a854e9304d4336eff",
+      "date": "2025-08-20",
+      "photo": "e86ce30b7eebc6d3a5f05bcf0e94d926768eac7342b2ca7844c04df68270e62c",
+      "model": "729995c4870346bfbb684819a247bbd3155483c0e1562fa8da88faf6dd276141",
+      "yaw": -2.0583703695443742,
+      "view": "King Street approaching Third (1290.44, 1741.1 m)",
+      "note": "Repeated narrow windows replaced the five framed bays and garage at 188 King.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52mid2",
+        "model": "57e70123234b192164f5106f3af921ba4785bd842b18939a05553e11b6b8f66d",
+        "note": "Two retail notices, silver canopies and a service door return. Check glazing reflections, storefront colors and hardware."
+      }
+    },
+    {
+      "id": "0002549",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "f840eeb918a01a9031f8fde6448c38d0452bf83fefa37ad0006f0a72ddb76b7d",
+      "date": "2025-08-20",
+      "photo": "9d44096b3211e1e313778b003da5d1b85662bdf4b012a686fb9b4d39f2fefcd3",
+      "model": "9dfc0d77ed9723111f3e63810a5eaa99f803dbe00e59eec5fded6e61e8e181ad",
+      "yaw": -2.3995183995718885,
+      "view": "King Street approaching Third (1299.4, 1734.56 m)",
+      "note": "Repeated narrow windows replaced the five framed bays and garage at 188 King.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52mid3",
+        "model": "6c0fe079502f92f7d5e94c6b9a4129065afd746ad24a351a5355361cf9bb8061",
+        "note": "A numbered lobby canopy now stands beside the roll-up door. Entrance depth remains estimated."
+      }
+    },
+    {
+      "id": "0002549",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "ca0adb66d23fc4127f7c9812746f5efc5e4db3aa0970fe354a28357928a3a4d8",
+      "date": "2025-08-20",
+      "photo": "eacd1ce40d0bee04e16a87ef3f8086b2e3161e9a98d991c62f2464389be2cabf",
+      "model": "24765434feb15b6d4feae79be8144e7c4e8a5383e81458852f954b11bae6e9bc",
+      "yaw": -2.673626391721814,
+      "view": "King Street approaching Third (1307.44, 1728.67 m)",
+      "note": "Repeated narrow windows replaced the five framed bays and garage at 188 King.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52mid4",
+        "model": "e30df9237db2d5912f6d99f80960170374c24eb4864e68da48d3577cf37ec578",
+        "note": "The recessed doorway now faces the sidewalk. Bike parking and adjacent service window remain open."
+      }
+    },
+    {
+      "id": "0002549",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "dd8a45488fd4c0f4e6c247730659671396daff431b3e2a7286e512c38cc12e1a",
+      "date": "2023-05-21",
+      "photo": "01561381f6ed0ca97b64fe0b28e7e969dafa735bdfd4993895d26ea92cb6e9fe",
+      "model": "5156cf6e410ceb2478382b21341ef0d1bd878a6094a2ad7348f2315b5c5a6719",
+      "yaw": -2.2153731871719406,
+      "view": "King Street approaching Third (1308.63, 1756.84 m)",
+      "note": "Repeated narrow windows replaced the five framed bays and garage at 188 King.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52mid5",
+        "model": "b16ef8680a57a77e0ac6eb4940741ad3e9f8587c43aeebd774ceee50fcdc408a",
+        "note": "Five framed upper bays match the broad 2023 view. Flat railings and roof structures remain approximate."
+      }
+    },
+    {
+      "id": "0007874",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "0ff445d718135deac5dcfd0447289daabb300a6f0011b94980ee2b64abb4f3ad",
+      "date": "2025-08-20",
+      "photo": "4467bae5fc414732ecf8f9dfb3fa3a9cdc6af7dcb152dad1a7f61f7230a51efc",
+      "model": "2d0582e3b884c74378bbba80291fd94e6920200853b5dea9fa4db59f77a0ba68",
+      "yaw": -1.5998994129107722,
+      "view": "King Street approaching Third (1257.66, 1762.45 m)",
+      "note": "A cropped sign and baked-in signal obscured the corner store. The bike crossing was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52west0",
+        "model": "5e1bbb9938fb5674a41759f5bb75559e053fb35debcb43bb45820e6f0cff20f3",
+        "note": "The intersection view now includes the green bicycle crossing, two shop signs and part of the adjacent mural. Confirm signals and traffic island details."
+      }
+    },
+    {
+      "id": "0007874",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "0539ffb898acd75e59bac02eb02a25edec58ab301a2fb6b24afeeee905d90c2b",
+      "date": "2025-08-18",
+      "photo": "a91dee7ffefb74283337bd4a57331755c666bf0b3a8c451bc68acbeddca071d5",
+      "model": "ef585c7f7e89efa5633469d9c3e558d3d0ab5b71868fad121e0d1a191104b35f",
+      "yaw": -1.6702624064282676,
+      "view": "King Street approaching Third (1260.28, 1759.9 m)",
+      "note": "A cropped sign and baked-in signal obscured the corner store. The bike crossing was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52west1",
+        "model": "d212b5b0b0c46d3e219e1376684c93f5b8a30f5bd1efb05ce7c859ca2fd09a20",
+        "note": "Corner glazing turns onto Third. Check lane separators, the projecting sign and the street poles."
+      }
+    },
+    {
+      "id": "0007874",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "2cb03dd2a0e6970e15fbe53cea3ae4af18efc58acbad781320314a092b1980ca",
+      "date": "2025-08-18",
+      "photo": "555f16166b49128187f9006d1fb860872f2f4e18fe1c6dab91304f395bdf071d",
+      "model": "97652e3c01d3674b1116909e9bc389ba85df2bcf3ef35b295d13f1c397a5d090",
+      "yaw": -1.944840150127109,
+      "view": "King Street approaching Third (1268.8, 1753.18 m)",
+      "note": "A cropped sign and baked-in signal obscured the corner store. The bike crossing was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52west2",
+        "model": "2cb4e220efe955195f00e09de224f6efc799ce8ed61d8d1590844020fef6cc51",
+        "note": "The signal is on the pavement outside the corner, independent of the glazing. Verify the curb ramp and branding."
+      }
+    },
+    {
+      "id": "0007874",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "7b8aa0150d3b67898adc9069306c6e46e02651b8c81a43a072f91be5bec79bcd",
+      "date": "2025-08-20",
+      "photo": "2b0d1ae501f8eceb0362016a9a5a364f67bdb1060d683bb1a23d365ec677196e",
+      "model": "9e5b9686155be870c7f79939ece0753b4817f3c44f6a3055dc08da5cca886f17",
+      "yaw": -2.0822504431651274,
+      "view": "King Street approaching Third (1274.07, 1753.13 m)",
+      "note": "A cropped sign and baked-in signal obscured the corner store. The bike crossing was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52west3",
+        "model": "ed23e3d9ae43a140bb4156a16abd67b71e1d23822579c7d86a35e1239ac3929d",
+        "note": "The sign now fits on the tan upper fascia. Check the hydrant, door hardware and pedestrian signal."
+      }
+    },
+    {
+      "id": "0007874",
+      "segment": "7832201",
+      "baseline": "e20e660be3c69a6fde0f96eb168396dce4be65f2",
+      "source": "d7dd254e6bd3e25922c8348a0d41fb07595fd11371714cb30527de089aa5dcc7",
+      "date": "2025-08-20",
+      "photo": "2b6f911f45fef88d7a815b33ec3df456ae6127a51f41afa3281c7d3e72bb82ef",
+      "model": "004b4c2ef7d4333bb7f4698fcc62eaa2bf0cad9d178024ff523a8928f0eb9a4e",
+      "yaw": -2.350068226911034,
+      "view": "King Street approaching Third (1281.84, 1747.46 m)",
+      "note": "A cropped sign and baked-in signal obscured the corner store. The bike crossing was missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-k52west4",
+        "model": "6d86298a813f56656bdb9ab2793381c9c50cdd7aafe1d8300db1bee06a80a0a8",
+        "note": "The side service door and the adjacent tower entrance are distinct. Confirm the curbside poster case."
+      }
     }
   ]
 }

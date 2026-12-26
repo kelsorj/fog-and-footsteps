@@ -1,3 +1,4 @@
+import { king188, baseballCorner, kingArcade, paintThirdKing } from './kingThird'
 import { townsendOffices, townsendPhoto } from './townsendOffices'
 import { hotelVia, kingGarage } from './kingHotel'
 import { garciaWarehouse, townsendBuilding } from './kingWarehouses'
@@ -860,6 +861,7 @@ function groundTexture(
     }
     if (x >= -6000 && x <= -5750 && z >= -250 && z <= 1000) parkPresidioLines(g, block.r)
     if (x === 1250 && z === 1250) paintSecondBikeLane(g)
+    if ((x === 1000 || x === 1250) && (z === 1500 || z === 1750)) paintThirdKing(g)
     paintCrossings(g, block.details)
     if (z === 1250 && (x === 1000 || x === 1250)) paintStanford(g)
     if (x === 1250 && (z === 1250 || z === 1500)) paintTownsend(g)
@@ -1100,6 +1102,19 @@ function architecture(
         }) : undefined) ??
         townsendOffices(batch, item, near, entry.owned) ??
         hotelVia(batch, item, near, entry.owned) ??
+        (id === '0007874' ? baseballCorner(batch, item, near, entry.owned, (key, source) => {
+          const face = faces[key]
+          if (!face || face.photo !== source || face.reviewed || !matches(face, p[8], p[9])) return false
+          if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x766057)
+          return true
+        }) : undefined) ??
+        (id === '0003007' ? kingArcade(batch, item, near, entry.owned, (key, source) => {
+          const face = faces[key]
+          if (!face || face.photo !== source || face.reviewed || !matches(face, p[12], p[13])) return false
+          if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0xcebc9e)
+          return true
+        }) : undefined) ??
+        king188(batch, item, near, entry.owned) ??
         kingGarage(batch, item, near, entry.owned) ??
         garciaWarehouse(batch, item, near, entry.owned) ??
         townsendBuilding(batch, item, near, entry.owned) ??
@@ -2283,6 +2298,8 @@ export class CityWorld {
             data.t = planted.filter(
               ([x, z]) =>
                 // Three coincident trunks cover the corner stair at MoMo’s.
+                // The four arcade palms replace generic curb trees.
+                !(key === '5_6' && x >= 1304 && x <= 1329 && Math.abs(z - (1716.4 - (x - 1305.9) * 0.72)) < 3.21) &&
                 !(key === '5_6' && x === 1459.8 && z === 1600.3) &&
                 !(key === '-5_-3' && x === -1020.1 && z === -522.8) && // polkPacific palms
                 // The Bradford curb has a tall palm beside the blue gable.
