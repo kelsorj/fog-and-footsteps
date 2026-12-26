@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022010',
+    image: 'storemural',
+    title: 'Townsend mural',
+    note: 'The lettering is approximate and the portrait is still missing.',
+    id: '0005523',
+    shot: '1116788053715766',
+  },
+  {
+    code: '060750615022010',
+    image: 'storethird',
+    title: 'Third Street retail bays',
+    note: 'Two glazed bays now lead to the corner shop. The rooftop sign remains open.',
+    id: '0005523',
+    shot: '1283539943264595',
+  },
+  {
+    code: '060750615022010',
+    image: 'storesign',
+    title: 'Corner store',
+    note: 'A sign wraps the red corner piers above the window.',
+    id: '0005523',
+    shot: '831187729571881',
+  },
+  {
+    code: '060750615022010',
+    image: 'storeshutter',
+    title: 'Townsend shutter',
+    note: 'The ladder and roller shutter now separate the mural and 180 Townsend.',
+    id: '0005523',
+    shot: '24125042837188670',
+  },
+  {
+    code: '060750615022010',
     image: 'clarenceplace',
     title: 'Clarence Place',
     note: 'The unmarked alley passes between a low warehouse and the brick return of 180 Townsend.',

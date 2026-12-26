@@ -440502,6 +440502,114 @@
         "model": "eccbeb4fe77631ded7c43b8fd129714038fbf1fdf23db70ef79f1bd19bc065a6",
         "note": "The side now uses brick and arched windows and the unmarked alley reaches Townsend. Check the openings and curb geometry."
       }
+    },
+    {
+      "id": "0005523",
+      "segment": "179000",
+      "baseline": "122de8cbfefbc83714093829b4e6a08d630a14bd",
+      "source": "0c3f9b8a300b9385db767e403c189e4130e35b3a2170714955b59a7f5184edb9",
+      "date": "2025-08-20",
+      "photo": "8ef46cdc3dfcdc91679cb594a9e1ef88371a7a9570ba7b9ff55b6e41ad2664d1",
+      "model": "b167543f97bc4aa564acf9b9ddcaa40f43012c54b71cb697ea812785914ced95",
+      "yaw": -0.20876924190668933,
+      "view": "Third and Townsend (1171.26, 1643.54 m)",
+      "note": "Generic apartment windows replaced a corner shop, painted wall and roller shutter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-corner570",
+        "model": "a139d91e741b66bbb560a519d6ac646fbb92b0d894494934c5b3193642eeccaf",
+        "note": "Two broad dark retail bays replace residential windows. Check the recessed frontage."
+      }
+    },
+    {
+      "id": "0005523",
+      "segment": "179000",
+      "baseline": "122de8cbfefbc83714093829b4e6a08d630a14bd",
+      "source": "c24abff245be5434689b2aa4ae646cc3f9bc21533987dcfb74d637ad2253c8ba",
+      "date": "2025-08-20",
+      "photo": "198eeb715b412654e26a4f8316cd8da7f0a00fdca581e69d2ee66c3a38959d1c",
+      "model": "4f58eb99943b8d10eb9c447ada44aadd353f93a72344bcbf8e40c527c315124c",
+      "yaw": -1.0894331351384843,
+      "view": "Third and Townsend (1188.64, 1667.65 m)",
+      "note": "Generic apartment windows replaced a corner shop, painted wall and roller shutter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-corner571",
+        "model": "7a714c8e5d685162a45b2f214acd23894bdeaca9323cf96b634ddc556da9ac1e",
+        "note": "The sign wraps the corner. Billboard and doorway remain open."
+      }
+    },
+    {
+      "id": "0005523",
+      "segment": "179000",
+      "baseline": "122de8cbfefbc83714093829b4e6a08d630a14bd",
+      "source": "fd03ddf68b8926b179b8c13ed05e9e12d3545a2cfca3ac24f6a0c32f3bbca935",
+      "date": "2025-08-23",
+      "photo": "5d3ce60ec8b196247ddf4b0d18806df0258108092501136a6f69cd6521bf823a",
+      "model": "4bb184b251ca93a319ce0b242a88f8721beba1520320028076084a96946707d0",
+      "yaw": -1.70067229740179,
+      "view": "Third and Townsend (1207.88, 1658.73 m)",
+      "note": "Generic apartment windows replaced a corner shop, painted wall and roller shutter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-corner572",
+        "model": "b297fedfd9d2ddcf78a50ae48eb0d9029bce148a51f9c8567cf26f45ebb4d7d4",
+        "note": "Corner opening and sign now line up with the mural wall. Check curb paint and signals."
+      }
+    },
+    {
+      "id": "0005523",
+      "segment": "179000",
+      "baseline": "122de8cbfefbc83714093829b4e6a08d630a14bd",
+      "source": "01c062419611406ccd28e3ad4c3c9f7264bb1a3dff5a2383fa06a00694082a20",
+      "date": "2025-08-18",
+      "photo": "afa74548eca9c32d854e27e7ad4d6ab38a1920e4a24c827f453d23f298eec331",
+      "model": "704d45382bebbf993b48364dc91df158b0e5173b55123a6213fe77314fee755e",
+      "yaw": -1.8311368358546274,
+      "view": "Third and Townsend (1212.71, 1665.48 m)",
+      "note": "Generic apartment windows replaced a corner shop, painted wall and roller shutter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-corner573",
+        "model": "19160506857b7a2e8cd586c1ad3d920249ab387ed440bbeea6fca99280aa3005",
+        "note": "The five sections and painted lower wall replace a generic apartment front. The portrait is omitted."
+      }
+    },
+    {
+      "id": "0005523",
+      "segment": "179000",
+      "baseline": "122de8cbfefbc83714093829b4e6a08d630a14bd",
+      "source": "a67570150fdb4fa7f2e9b867ea610179f0b4738995313363c675da28816a254c",
+      "date": "2025-08-18",
+      "photo": "930a1ab37b6e04f04e571fed895619fb5cff894799be228f58ee820b8937d436",
+      "model": "0d4ca37e476401e9ac0f2d890e40c3f40c2afc8fa2046ff899718d9ebf962d83",
+      "yaw": -2.5803583203995983,
+      "view": "Third and Townsend (1223.67, 1648.16 m)",
+      "note": "Generic apartment windows replaced a corner shop, painted wall and roller shutter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-corner574",
+        "model": "97fbcb6fa5e7fd3c221d0a21a6fd83adad7fd0a223b8766b83d8b046d7586187",
+        "note": "The ladder and shutter meet the mural. Lettering and artwork are approximate."
+      }
+    },
+    {
+      "id": "0005523",
+      "segment": "179000",
+      "baseline": "122de8cbfefbc83714093829b4e6a08d630a14bd",
+      "source": "44f45d13fb22fb15b12dec8ba0fdea954e0e164b79075315be90bc182196555b",
+      "date": "2025-08-18",
+      "photo": "cab6cf9f479d53f6859134235ceba9402b871fab20c50886339c8754d1231395",
+      "model": "aa7353e545f164da85c48626743f3e28e182dd0e53d66c533ff9a41e9a0da6b1",
+      "yaw": -2.720728038116615,
+      "view": "Third and Townsend (1226.59, 1646.08 m)",
+      "note": "Generic apartment windows replaced a corner shop, painted wall and roller shutter.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-corner575",
+        "model": "758a75756b4237a5e81d3ea9eea6c3560a696ebe11b4c2154b1ef7ee23982eb1",
+        "note": "The right shutter and wall length are visible. Check the exact spacing and upper trim."
+      }
     }
   ]
 }

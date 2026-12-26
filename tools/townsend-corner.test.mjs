@@ -21,6 +21,7 @@ const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModu
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
+const { townsendStore } = await server.ssrLoadModule('/src/townsendStore.ts')
 const { clarenceWarehouse, clarenceSide, unstripedClarence } = await server.ssrLoadModule('/src/clarenceWarehouse.ts')
 const { townsend180, townsendOffices, townsendPhoto, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
 const { king188, kingArcade, baseballCorner, thirdKingSignal, paintThirdKing } = await server.ssrLoadModule('/src/kingThird.ts')
@@ -504,4 +505,20 @@ test('Clarence Place retains an unstriped approach and arched side windows at 18
   assert.ok(townsend180(front,'1723161938333092',7,21.35))
   assert.ok(b.surfaces.get('0003782-3').uv.every((v,i) => i%2 === 0 || v >= 0.15))
   checkBudget(b,750,45)
+})
+
+test('Third and Townsend store keeps the surveyed shell and uses a single close-range lettering sheet', t => {
+  mockSigns(t)
+  const site = JSON.parse(readFileSync('public/world/4_6.json')).b.find(v => v.id === '0005523')
+  assert.equal(townsendStore(batch(),{...site,id:'0009133'},true,[]),undefined)
+  for (const near of [true,false]) {
+    const b = batch(), owned = []
+    const [shell] = townsendStore(b,site,near,owned)
+    assert.deepEqual(shell.p,site.p)
+    assert.equal(shell.top,site.top)
+    assert.equal(owned.length,Number(near))
+    assert.equal(b.surfaces.has('third-townsend-store'),near)
+    checkBudget(b,near ? 175 : 70,55)
+    for (const material of owned) material.dispose()
+  }
 })

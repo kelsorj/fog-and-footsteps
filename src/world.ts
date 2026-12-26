@@ -1,3 +1,4 @@
+import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
 import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
 import { king188, baseballCorner, kingArcade, paintThirdKing } from './kingThird'
@@ -1103,6 +1104,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        townsendStore(batch, item, near, entry.owned) ??
         clarenceWarehouse(batch, item, near) ??
         townsendGarage(batch, item, near, entry.owned) ??
         thirdTownsend(batch, item, near, entry.owned) ??
