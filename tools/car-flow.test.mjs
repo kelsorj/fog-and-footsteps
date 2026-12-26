@@ -50,13 +50,16 @@ test('street data has unique blocks, plausible profiles and separated curb posit
   assert.ok(rows.length > 13000)
   let spaces = 0,
     measured = 0
-  for (const [, rank, width, path, slots, [am, pm, mph, source]] of rows) {
+  for (const [id, rank, width, path, slots, [am, pm, mph, source]] of rows) {
     assert.ok(rank >= 2 && rank <= 5 && am > 0 && pm > 0 && mph > 0)
     if (source === 2) measured++
     const length = path
       .slice(1)
       .reduce((sum, [x, z], i) => sum + Math.hypot(x - path[i][0], z - path[i][1]), 0)
-    if (slots.length) assert.ok(Math.abs(width) >= 8.9)
+    if (id === 12068000) {
+      assert.equal(width, -6.8)
+      assert.ok(slots.length > 0 && slots.every(s => s > 0))
+    } else if (slots.length) assert.ok(Math.abs(width) >= 8.9)
     const sorted = slots.slice().sort((a, b) => a - b)
     for (const [i, d] of sorted.entries()) {
       assert.ok(Math.abs(d) >= 110 && Math.abs(d) <= 50000 && Math.abs(d) / 10 <= length - 10.94)

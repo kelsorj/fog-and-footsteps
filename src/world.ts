@@ -1,3 +1,4 @@
+import { paintStanford, stanfordSign } from './stanfordStreet'
 import { townsendArches } from './townsendArches'
 import { townsendCorner } from './townsendCorner'
 import { paintTownsend } from './secondStreet'
@@ -850,6 +851,7 @@ function groundTexture(
     }
     if (x >= -6000 && x <= -5750 && z >= -250 && z <= 1000) parkPresidioLines(g, block.r)
     paintCrossings(g, block.details)
+    if (z === 1250 && (x === 1000 || x === 1250)) paintStanford(g)
     if (x === 1250 && (z === 1250 || z === 1500)) paintTownsend(g)
     g.lineCap = 'round'
     for (const { p, id } of block.b) {
@@ -2723,6 +2725,7 @@ export class CityWorld {
       for (const part of davisCourt(b, near))
         if (near) block.colliders.push(this.player.wall(part.p, part.base, part.top))
     }
+    if (near && key === '5_5') stanfordSign(b)
     if (key === '3_-2') block.colliders.push(...customHouseGate(b, near ? this.player : undefined))
     if (key === '-9_13') block.colliders.push(...doloresBridge(b, near ? this.player : undefined, block.owned))
     if (key === '-19_6') block.colliders.push(...goldmanCourts(b, near, this.player))

@@ -53,3 +53,25 @@ test('four crossings reach both sidewalks and parking follows each separate curb
   }
   assert.equal(parkingOffset(147000, 19.04, 1, 20), 19.04 / 2 - 1.21)
 })
+
+test('Stanford retains both junctions, a single parking curb and space to stop before Brannan', () => {
+  const [id, , width, path, spaces, , ends] = read('world/car-roads').find(([n]) => n === 12068000)
+  assert.equal(width, -6.8)
+  assert.deepEqual(path, [[1367.93, 1549.97], [1254.86, 1392.64]])
+  assert.ok(ends.stop[1] > 17)
+  assert.ok(spaces.length && spaces.every(d => d >= 180 && d < 1710))
+  const offset = parkingOffset(id, Math.abs(width), 1, 40)
+  assert.ok(offset > 2.6 && offset < 2.9)
+  for (const key of ['5_5', '5_6']) {
+    const { roads } = map.tile(key, read('world/' + key).r)
+    const [, span, route, lanes] = roads.find(([name]) => name === 'Stanford')
+    assert.equal(span, -width)
+    assert.equal(lanes, 1)
+    for (let i = 0; i < 2; i++) {
+      const [a, b] = route[i], [x, z] = path[1 - i]
+      const shift = (a - x) * 0.812 - (b - z) * 0.584
+      assert.ok(Math.abs(shift - 0.6) < 0.01)
+      assert.ok(shift + span / 2 - offset >= 1.2)
+    }
+  }
+})

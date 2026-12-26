@@ -20,6 +20,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022011',
+    image: 'stanfordstn',
+    title: 'Stanford at Brannan',
+    note: 'The zebra crossing now reaches both ramps. Stop paint faces outbound traffic and a no-entry sign faces Brannan.',
+    walk: './#walk-1255_1393',
+    shot: '23967582996260044',
+  },
+  {
+    code: '060750615022011',
+    image: 'stanfordarchalleyroad',
+    title: 'Stanford at Townsend',
+    note: 'The one-way street now leaves room for both sidewalks. Parking is on the right toward Brannan. Both junctions remain open in the curb audit.',
+    walk: './#walk-1368_1550',
+    shot: '1301089624713568',
+  },
+  {
+    code: '060750615022011',
+    image: 'stanfordstr',
+    title: 'Brannan bike crossing',
+    note: 'Green dashed pavement markings follow Brannan across Stanford.',
+    walk: './#walk-1255_1393',
+    shot: '1083313556811514',
+  },
+  {
+    code: '060750615022011',
     image: 'archcorner',
     title: 'Second and Townsend arches',
     note: 'The gray corner hall has tall red arched windows on three sides. The survey shows a raised roof strip behind the cornice.',

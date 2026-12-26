@@ -1,5 +1,5 @@
 // @ts-expect-error Node runs the street survey and tests directly from TypeScript.
-import { secondEdges } from './secondStreet.ts'
+import { secondEdges, stanford } from './secondStreet.ts'
 import crosswalkInsets from './crosswalkInsets.json' with { type: 'json' }
 import surveyed from './carriageways.json' with { type: 'json' }
 import curbFits from './curbFits.json' with { type: 'json' }
@@ -148,6 +148,9 @@ measured.set('Hotaling,9,621,-300.6,621.28,-400.86', [
 measured.set('Balance,9,667.22,-400.77,666.44,-429.21', [
   'Balance', 3.2, [[666.6, -400.77], [666.44, -407], [665.75, -413], [665.58, -429.21]],
 ])
+
+const stanfordPath: Point[] = [[1254.86, 1392.64], [1367.93, 1549.97]]
+measured.set(['Stanford', 9, ...stanfordPath].join(), ['Stanford', stanford.width, stanfordPath, 1])
 
 // The traffic bake needs the same exceptions for surveyed narrow streets,
 // including individual curb corrections such as Malvina Place.
@@ -520,6 +523,14 @@ export class StreetDetail {
   }
   tile(key: string, original: Street[]) {
     const roads = this.routes(key, original).flatMap((r) => dividedPavement(r) ?? [r])
+    // Keep the routing endpoints at the junctions. Offset only the
+    // pavement and parking, using the same normal on every streamed copy.
+    for (const [i, [name, width, path]] of roads.entries()) {
+      if (name === 'Stanford' && path === stanfordPath) {
+        roads[i] = [name, width, path.map(([x, z]) =>
+          [x + 0.812 * stanford.shift, z - 0.584 * stanford.shift]), 1]
+      }
+    }
     // The Gateway court has a flush, bollard-lined delivery entrance on
     // Jackson and a pedestrian plaza on Washington. Neither has curb returns.
     if (key === '4_-2') {

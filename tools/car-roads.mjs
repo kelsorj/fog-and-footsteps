@@ -1,4 +1,4 @@
-import { parkingOffset } from '../src/secondStreet.ts'
+import { parkingOffset, stanford } from '../src/secondStreet.ts'
 // Invoked by car_roads.py. Bake only streets surviving the same replacements
 // as the game. A signed decimetre is distance from the start, right (+) or left (-).
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
@@ -70,7 +70,9 @@ for (const [, x, z] of Object.values(JSON.parse(readFileSync('public/transit/mun
 
 function parking(path, w, limit, cnn, outer) {
   let spaces = []
-  if (limit <= 0 || w < 8.9) return spaces
+  const singleCurb = cnn === stanford.id && w === stanford.width
+  if (limit <= 0 || (w < 8.9 && !singleCurb)) return spaces
+  if (singleCurb) outer = 1
   let run = 0
   for (let i = 1; i < path.length; i++) {
     const [x, z] = path[i - 1],
@@ -81,7 +83,9 @@ function parking(path, w, limit, cnn, outer) {
     // Reserve both intersections. Stay back from sharp bends.
     for (const side of [-1, 1]) {
       if (outer && side !== outer) continue
-      for (let d = i === 1 ? 11 : 3; d <= length - (i === path.length - 1 ? 11 : 3);) {
+      // Leave the Townsend ramp and the Brannan stop marking clear.
+      const start = singleCurb ? 18 : 11, end = singleCurb ? 23 : 11
+      for (let d = i === 1 ? start : 3; d <= length - (i === path.length - 1 ? end : 3);) {
         const offset = parkingOffset(cnn, w, side, run + d)
         const a = x + dx * d - dz * offset,
           b = z + dz * d + dx * offset

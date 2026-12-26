@@ -7,7 +7,13 @@ const profile = [
   [Math.hypot(68.47, 94.63), 9.21, 9.21],
 ]
 
+// The Stanford curb survey ends just inside the two junctions.
+// Elevation breaks put the sidewalk edges near -2.8 and +4 m from the
+// one-way route, with parking on the right toward Brannan.
+export const stanford = { id: 12068000, width: 6.8, shift: 0.6 }
+
 export function parkingOffset(id: number, width: number, side: number, distance: number) {
+  if (id === stanford.id) return stanford.shift + side * (width / 2 - 1.21)
   if (id !== 148000) return side * (width / 2 - 1.21)
   const i = distance <= profile[1][0] ? 0 : 1
   const a = profile[i], b = profile[i + 1], curb = side > 0 ? 1 : 2
