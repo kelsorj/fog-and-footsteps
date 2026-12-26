@@ -6,7 +6,7 @@ import { artwork } from './waterfrontGeometry'
 
 const basalt = 0x35373a, brick = 0xaa604b, cream = 0xe5dece, silver = 0xadb4b2
 
-function glazing(w: Wall, mid: number, y: number, width: number, h: number, near: boolean, depth = 0.08, dark = false) {
+export function glazing(w: Wall, mid: number, y: number, width: number, h: number, near: boolean, depth = 0.08, dark = false) {
   const left = mid - width / 2
   w.face('flat', dark ? 0x334045 : 0x627d89, left, y, width, h, depth)
   if (!near) return
@@ -15,7 +15,7 @@ function glazing(w: Wall, mid: number, y: number, width: number, h: number, near
   for (const f of [0,0.63,1]) w.face('flat', silver, left, y + f * h, width, 0.064, depth + 0.026)
 }
 
-function masonry(w: Wall, base: number, roof: number) {
+export function masonry(w: Wall, base: number, roof: number) {
   w.face('brick', [1.9,1.31,1.08], 0, base, w.len, roof - base, 0.019, [0,0,w.len / 1.03,(roof - base) / 1.03])
 }
 

@@ -439818,6 +439818,258 @@
         "model": "6d86298a813f56656bdb9ab2793381c9c50cdd7aafe1d8300db1bee06a80a0a8",
         "note": "The side service door and the adjacent tower entrance are distinct. Confirm the curbside poster case."
       }
+    },
+    {
+      "id": "0016436",
+      "segment": "12658000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "d454572839f41eeb84cef7d62a31f85d53afe479005884fa2b5b72d10941889b",
+      "date": "2025-08-18",
+      "photo": "581a3e973f545f7f61437d4889b1fdc7839ca8265de4b2045de494f347d776c4",
+      "model": "d8ff2a3767e79d1bdcbbd96676ccaf1bc1aceb7e123b252adb458a4895f045ae",
+      "yaw": 0.2530965604200057,
+      "view": "Third and Townsend (1204.27, 1672.21 m)",
+      "note": "A one-story store replaced both hotel wings and the bike lane stopped before the crossing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-third530",
+        "model": "04ff96b7c9cc61370ff49e1e2e772f05c5868a893cd513a1257c23c69a3cfd05",
+        "note": "Both hotel wings, corner glazing and green bike markings now meet here. The island and separators are open."
+      }
+    },
+    {
+      "id": "0016436",
+      "segment": "12658000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "3c98bd0b075e785b6ded9dd40b38e946d049f63631d18419d1dc0d8462856a4b",
+      "date": "2025-08-18",
+      "photo": "6e0ed126ee018aa6d1da83328e0512c82f59992e3d5a0ba75c0ef091c2d2aead",
+      "model": "1681a9c826bdad83364a22f568b884f1fc74acfe8e156dfa8e934f4bc83603a3",
+      "yaw": 0.392913396498861,
+      "view": "Third and Townsend (1207.09, 1669.93 m)",
+      "note": "A one-story store replaced both hotel wings and the bike lane stopped before the crossing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-third531",
+        "model": "6db54568a1acbfd9c8430fd80267faa4d3c29c0b683228cd23e73c492f831412",
+        "note": "The dark base and narrow entrance sit below projecting bays. Check the corner canopy and signals."
+      }
+    },
+    {
+      "id": "0016436",
+      "segment": "12658000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "9ea0cc87f2c29b0f3b1e68769572cbcd71a386d885096f5dbd24afe01ef57909",
+      "date": "2025-08-18",
+      "photo": "5c6ebf492d8f2210a56916c6a94a8b3e686557e004a919363d608316ea41e8b5",
+      "model": "1a43f7e35b6a20f386c4f41af7c09d551883443911e5927d8f25e8d46842a829",
+      "yaw": 0.938358539136543,
+      "view": "Third and Townsend (1215.59, 1663.18 m)",
+      "note": "A one-story store replaced both hotel wings and the bike lane stopped before the crossing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-third532",
+        "model": "af304e4640b3d84f9bb6effd428b4d08393cc12aa207efb1345d9236c26cd6ca",
+        "note": "The KAIYO corner panel and framed glass now replace the low store. Hydrant and planting remain open."
+      }
+    },
+    {
+      "id": "0016436",
+      "segment": "12658000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "053e9198fc8814cf55d665e603bd90a68618a75e290e17912848fa7629f73e73",
+      "date": "2025-08-18",
+      "photo": "2ab67e4c41b98a187f753598f366582d8d5bed907882770c88e4624e24e850e1",
+      "model": "7a7c2e84e306b9cc7c22ec0d1606e073dff0cac4cab61ee9e5a6dd67f94f4da9",
+      "yaw": 1.3229450316193452,
+      "view": "Third and Townsend (1221.49, 1658.52 m)",
+      "note": "A one-story store replaced both hotel wings and the bike lane stopped before the crossing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-third533",
+        "model": "3869d457a78efda982c7d0120a484887907ddc61fe9d98ccbbd7a2868dbdaa06",
+        "note": "Brick piers separate the ground windows. Curb paint and street trees remain open."
+      }
+    },
+    {
+      "id": "0016436",
+      "segment": "12658000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "a59577e1e4576f9fc27921e23e101423f3e2a0b8dc9efede832e215c12549968",
+      "date": "2025-08-20",
+      "photo": "715364dc48a7c45155e819521457373ff0c48cc1a01546b1a722e38b4e801e6c",
+      "model": "981e2682b841073419db96e0c4cd6876cd9108daa80f637f2b25ab3c581f3451",
+      "yaw": -1.4088027193779387,
+      "view": "Third and Townsend (1220.79, 1712.28 m)",
+      "note": "A one-story store replaced both hotel wings and the bike lane stopped before the crossing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-third534",
+        "model": "7032f7389e8ec175ec4aec93369dd841a60e690a8e4891a0d65520b6ade1e590",
+        "note": "The hotel entrance is framed beneath the projecting bays. Confirm canopy depth and the garage."
+      }
+    },
+    {
+      "id": "0016436",
+      "segment": "12658000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "7f706310a2dd7a22f8ea0ac0698e277f46e0223ac7f9163aa9a257f2e1eeb69f",
+      "date": "2025-08-18",
+      "photo": "fc2934a6a6642938a23bc41b6e353d6876672771f1454098b2f44c3c1e037a7e",
+      "model": "eb52a14e7f70fc48d6662696d7ade368e62cc6c2c74e88f59368afe205682bc2",
+      "yaw": 1.1335910996495047,
+      "view": "Third and Townsend (1215.24, 1654.05 m)",
+      "note": "A one-story store replaced both hotel wings and the bike lane stopped before the crossing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-hotel537",
+        "model": "b2370662e5f8478f71e79912f1de4e2ae399ab246c0987a093986820954e769e",
+        "note": "The corner now turns behind the restaurant. Small signs and the signal arm remain open."
+      }
+    },
+    {
+      "id": "0001773",
+      "segment": "12657000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "f71e1c9438c652e3c0ee9207e990aeea2d5ff178484900974f22b0c9b127938d",
+      "date": "2025-08-18",
+      "photo": "75404e734f2ba2d27f3eb721aac712650b2f255ea5cafb7baad3f3d9a02b3ce8",
+      "model": "d81501e58721ea157576a7c302068b293390ffdb174d407422f12bfc954e1840",
+      "yaw": 0.22522411437631254,
+      "view": "Third and Townsend (1238.28, 1646.14 m)",
+      "note": "The repeated dark facade lacked the garage, louvers, glazed bays and shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-west530",
+        "model": "94540515873845efe11957bfcf462830638db9af3b7bc3c82dc9c3295e141198",
+        "note": "Cream panels and commercial glazing line the sidewalk. The end canopy and planting remain open."
+      }
+    },
+    {
+      "id": "0001773",
+      "segment": "12657000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "6fbdfca4127686f1489b35c00cbf5174b1ed74984d317b488fee2c2ae947d772",
+      "date": "2025-08-18",
+      "photo": "52fe97f302276afb44679255ac2612455977f35fdd318df6254712c02c77a79a",
+      "model": "11779a27d384ab225c839bc528d110896acafa7def44aca6e5eec80e72bcf7f5",
+      "yaw": 0.4725988175040785,
+      "view": "Third and Townsend (1246.68, 1639.93 m)",
+      "note": "The repeated dark facade lacked the garage, louvers, glazed bays and shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-west531",
+        "model": "e5e718e73b79742ffb5d0daab5bc9e64dc243c34a36a81c2995950271a29f25e",
+        "note": "The canopy extends along the shops. Check the glass return and planters."
+      }
+    },
+    {
+      "id": "0001773",
+      "segment": "12657000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "487367dccd8d27c24fc0015c1692e0e7656cdc965c7e6a27620ad0989ba568ee",
+      "date": "2025-08-18",
+      "photo": "cb5aca96b3ea90d0634c1ec5d70c2f93264701d417525eb1744cd5527c245a14",
+      "model": "a448b1ff04a511a1c1354dd730cb8e1a3a897aebf689e6beea07e483943a1832",
+      "yaw": 0.9253686257088947,
+      "view": "Third and Townsend (1258.05, 1631.48 m)",
+      "note": "The repeated dark facade lacked the garage, louvers, glazed bays and shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-west532",
+        "model": "6807fa9b029b12289b454b923bed3fd5e42fc9c10b4a385c7b9954f069c59b86",
+        "note": "The sandwich shop has its own sign and door. Check door offset and glazing."
+      }
+    },
+    {
+      "id": "0001773",
+      "segment": "12657000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "2bddb18e0aa2a2948c13d816b9ff3c9cea0dd5569666dc5e8ebd59984840aea3",
+      "date": "2025-08-18",
+      "photo": "5ca6222bc2ca2b63b562d231be9a66f30727401cdfdcc15e9ec35b95c1846d74",
+      "model": "05ed7b741788da24fcd8a385d32633a12a8034278e8f2c61a5814eb9cb2d891a",
+      "yaw": 1.1294899461532146,
+      "view": "Third and Townsend (1262.73, 1627.61 m)",
+      "note": "The repeated dark facade lacked the garage, louvers, glazed bays and shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-west533",
+        "model": "e4214850cbd31dbd0cb90699bd6eae96ce0d1f9a3820dd60f41ff42495a2e665",
+        "note": "Louvers and light service doors now separate the garage and shop. Trees obscure some of the wall."
+      }
+    },
+    {
+      "id": "0001773",
+      "segment": "12657000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "55671b2f8029d910122113527cd3f77c2faa95f82f96d730ec82cd7989105b3c",
+      "date": "2025-08-18",
+      "photo": "8e186953d0582f21b708207d35a186b539ddee1c28a669c0eef2f7d46b49348a",
+      "model": "f99ca10dbbc6588cc8a9de3ee285dde14f58eb305b69cc0023184f60c56ea165",
+      "yaw": 1.4579302613396012,
+      "view": "Third and Townsend (1271.66, 1620.68 m)",
+      "note": "The repeated dark facade lacked the garage, louvers, glazed bays and shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-west534",
+        "model": "5f3557d23f5395366fccc3be087679a0bb5d0ac53e1c5446940b2ad64600b3d9",
+        "note": "The entrance sits below the left grille. Depth and interior lighting remain estimates."
+      }
+    },
+    {
+      "id": "0001773",
+      "segment": "12657000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "974e0df07eb40daf6a3e4747a13da008e1ccafdd93de7ff837fc948ab894eb6a",
+      "date": "2025-08-18",
+      "photo": "206ef89091b50a4e5688469fdaf89172021fcf2faf8a99903f93657f26cf1bda",
+      "model": "bed7f12630fdab5cea200b8d9b4fbe07669649236352a8e063142dadd9faae8c",
+      "yaw": 1.6731569520291862,
+      "view": "Third and Townsend (1279.6, 1614.88 m)",
+      "note": "The repeated dark facade lacked the garage, louvers, glazed bays and shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-west535",
+        "model": "589b7f3ff367d12173b5a43b342b8edaf90267adb528779b3f2d010995d785d1",
+        "note": "The garage is recessed beneath the louvers. The side door and hydrant need review."
+      }
+    },
+    {
+      "id": "0001773",
+      "segment": "12657000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "9e2d2ad0fc1575cfbd6f33aa60bb4ec8e8c02b656384afb530b1cad872b87eb9",
+      "date": "2025-08-18",
+      "photo": "0cc83d08c0eba380775d9a9327894b247394ec1a9499604d1166ed4dd0577f42",
+      "model": "b8bc021ea4f382ff83d18048767fc995c3cd34f0ba8d472869e46f8e71623046",
+      "yaw": 1.831299191319297,
+      "view": "Third and Townsend (1287.66, 1609.1 m)",
+      "note": "The repeated dark facade lacked the garage, louvers, glazed bays and shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-west536",
+        "model": "6fcce835433b3d01a2550a8af55f9d7bfa7c3444fb6d4fa2a9d593b51c7808b7",
+        "note": "The end wall steps back beside the garage. Check the junction with the adjoining building."
+      }
+    },
+    {
+      "id": "0001773",
+      "segment": "12657000",
+      "baseline": "132a63f6a9b92496f4c8a41c888aca2f4344eef9",
+      "source": "bad98c1fe8fb9c2cdbe07d1ade88f4c8a53ae8326a4540229c7e6d91a8ec1ec7",
+      "date": "2025-08-23",
+      "photo": "e980e0bdfa8e70117d69a74ba4109e274c8c8778091b069a0a80eb4a5195e65d",
+      "model": "eae7763273a8917edd685244d9925ff4afe96f1524a5a2c6479029b17ca282ef",
+      "yaw": 0.777369593100065,
+      "view": "Third and Townsend (1249.63, 1629.2 m)",
+      "note": "The repeated dark facade lacked the garage, louvers, glazed bays and shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-west537",
+        "model": "1db1aee0d8015dcdcee8981a9a6e4dfb0ef16018a101375977fbe717d059a985",
+        "note": "Glazed bays rise above a pale band and the sandwich shop. Check the upper planters and trim."
+      }
     }
   ]
 }

@@ -1,3 +1,4 @@
+import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
 import { king188, baseballCorner, kingArcade, paintThirdKing } from './kingThird'
 import { townsendOffices, townsendPhoto } from './townsendOffices'
 import { hotelVia, kingGarage } from './kingHotel'
@@ -862,6 +863,7 @@ function groundTexture(
     if (x >= -6000 && x <= -5750 && z >= -250 && z <= 1000) parkPresidioLines(g, block.r)
     if (x === 1250 && z === 1250) paintSecondBikeLane(g)
     if ((x === 1000 || x === 1250) && (z === 1500 || z === 1750)) paintThirdKing(g)
+    if (x === 1000 && z === 1500) paintThirdTownsend(g)
     paintCrossings(g, block.details)
     if (z === 1250 && (x === 1000 || x === 1250)) paintStanford(g)
     if (x === 1250 && (z === 1250 || z === 1500)) paintTownsend(g)
@@ -1100,6 +1102,8 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        townsendGarage(batch, item, near, entry.owned) ??
+        thirdTownsend(batch, item, near, entry.owned) ??
         townsendOffices(batch, item, near, entry.owned) ??
         hotelVia(batch, item, near, entry.owned) ??
         (id === '0007874' ? baseballCorner(batch, item, near, entry.owned, (key, source) => {
@@ -2381,6 +2385,10 @@ export class CityWorld {
                 if (plan) return [plan]
               }
               if (key === '3_-3' && (lot.id === '0170246' || lot.id === '0110180')) return nobRow21Plan(lot) ?? [lot]
+              if (key === '4_6' && lot.id === '0016436') {
+                const plan = hotelPlan(lot)
+                if (plan) return [plan]
+              }
               const measured = measuredPlan(lot)
               if (measured) return [measured]
               if (key === '3_7') {

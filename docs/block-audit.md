@@ -214,6 +214,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Hotel VIA and 153 Townsend | 1,605 | 0 | Eleven comparisons cover hotel height, street glazing, office windows, garage and bakery. Roof equipment, doors and curb details remain open. |
 | Three more Townsend frontages | 1,605 | 0 | Fifteen views cover the 139 canopy, paired windows at 135 and a missing driveway. Canopy and driveway dimensions remain open. |
 | King at Third | 1,605 | 0 | Seventeen views cover the Bravado arcade, 188 King, the corner shop and bicycle crossing. Signal placement, curb details and recesses remain open. |
+| Third and Townsend | 1,605 | 0 | Fourteen views cover two hotel wings, a bike crossing and the Townsend shops and garage. Rear sites, roof details and the island remain open. |
 
 ## Diller Building on Third
 

@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607011002',
+    image: 'hotelcorner',
+    title: 'Third and Townsend',
+    note: 'Two brick hotel wings now meet at a glazed corner, with green paint at the bicycle crossing.',
+    id: '0016436',
+    shot: '1672143310138193',
+  },
+  {
+    code: '060750607011002',
+    image: 'hotelthird',
+    title: 'Third Street entrance',
+    note: 'A framed canopy and metal bays now face Third. The garage remains approximate.',
+    id: '0016436',
+    shot: '791107783262694',
+  },
+  {
+    code: '060750607011002',
+    image: 'townsendshop',
+    title: 'Townsend storefront',
+    note: 'The shop has a separate sign and entrance beneath the upper windows.',
+    id: '0001773',
+    shot: '1350027239890904',
+  },
+  {
+    code: '060750607011002',
+    image: 'townsendvent',
+    title: 'Townsend garage',
+    note: 'Louvers span the recessed garage and service doors. The interior depth is an estimate.',
+    id: '0001773',
+    shot: '1091562469734837',
+  },
+  {
+    code: '060750607011002',
     image: 'thirdking',
     title: 'Third and King bike crossing',
     note: 'A green bike lane and broken crossing follow the changing curb offset. A real pole replaces the signal in the old wall image.',

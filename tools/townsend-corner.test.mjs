@@ -10,6 +10,7 @@ const server = await createServer({
 })
 after(() => server.close())
 const { Batch, contains, Wall } = await server.ssrLoadModule('/src/geometry.ts')
+const { hotelPlan, thirdTownsend, townsendGarage, paintThirdTownsend } = await server.ssrLoadModule('/src/thirdTownsend.ts')
 const { townsendCorner } = await server.ssrLoadModule('/src/townsendCorner.ts')
 const { townsendArches } = await server.ssrLoadModule('/src/townsendArches.ts')
 const { merkado } = await server.ssrLoadModule('/src/merkado.ts')
@@ -399,4 +400,44 @@ test('Third and King lamp sits on its housing and the bicycle crossing follows t
   assert.equal(dashes.length, 8)
   assert.ok(dashes[0][0] > 7 && dashes.at(-1)[0] < 5.3)
   assert.ok(dashes.every(([u,v,width]) => u > 5 && v >= -13 && v < 18 && u + width < 9.74))
+})
+
+
+test('Third and Townsend hotel replaces the obsolete footprint at both distances', t => {
+  mockSigns(t)
+  const original = JSON.parse(readFileSync('public/world/4_6.json')).b.find(v => v.id === '0016436')
+  assert.equal(hotelPlan({...original,id:'0001773'}), undefined)
+  assert.equal(thirdTownsend(batch(),original,false,[]), undefined)
+  const hotel = hotelPlan(original)
+  assert.equal(hotel.top,44.6)
+  for (const near of [true,false]) {
+    const b = batch()
+    const parts = thirdTownsend(b,hotel,near,[])
+    assert.deepEqual(parts.map(part => part.top),[31.25,39.4,44.6,42.25])
+    assert.deepEqual(parts[0].p,hotel.p)
+    assert.ok(contains(hotel.p,1243,1700))
+    assert.ok(!contains(original.p,1243,1700))
+    checkBudget(b,near ? 3050 : 430,20)
+  }
+})
+
+test('Townsend garage has a four metre recess below the upper floors', t => {
+  mockSigns(t)
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(v => v.id === '0001773')
+  for (const near of [true,false]) {
+    const b = batch()
+    const [ground,upper] = townsendGarage(b,site,near,[])
+    const w = new Wall(b,...site.p[4],...site.p[5])
+    const [x,,z] = w.pt(5,6,-4)
+    assert.ok(!contains(ground.p,x,z))
+    assert.ok(contains(upper.p,x,z))
+    checkBudget(b,near ? 1900 : 400,26)
+  }
+})
+
+test('Third bicycle crossing connects to the lane before the corner', () => {
+  const paint = []
+  paintThirdTownsend({save(){},restore(){},translate(){},rotate(){},fillRect(...r){ paint.push(r) }})
+  assert.equal(paint.filter(r => r[3] === 1.88 && r[2] > 3).length,5)
+  assert.ok(paint.some(([x,y,w,h]) => x < 7.25 && x+w >= 9.23 && y < 9.6 && y+h > 9.6))
 })
