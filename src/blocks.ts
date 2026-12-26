@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022010',
+    image: 'brannanload',
+    title: 'Brannan loading wall',
+    note: 'Three dark shutters sit under a projecting canopy. Signs and painted lettering remain open.',
+    id: '0001461',
+    shot: '1687247225273099',
+  },
+  {
+    code: '060750615022010',
+    image: 'brannanalley',
+    title: 'Brannan alley entrance',
+    note: 'Pale piers separate the entrance and grilles. Check the tree line.',
+    id: '0001907',
+    shot: '1457929565548306',
+  },
+  {
+    code: '060750615022010',
+    image: 'brannangrid',
+    title: 'Brannan industrial bays',
+    note: 'The framed door sits between barred bays. The surround still lacks ornament.',
+    id: '0002014',
+    shot: '4112358769082640',
+  },
+  {
+    code: '060750615022010',
+    image: 'brannan345',
+    title: '345 Brannan',
+    note: 'Red piers frame dark window bands beneath the surveyed roof. Check the entrance recess.',
+    id: '0001639',
+    shot: '1066065435737938',
+  },
+  {
+    code: '060750615022010',
     image: 'brannanbays',
     title: 'Brannan factory windows',
     note: 'Three window grids and a cream cornice now meet the industrial frontage on Third.',

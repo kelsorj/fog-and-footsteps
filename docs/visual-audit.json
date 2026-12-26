@@ -440916,6 +440916,222 @@
         "model": "ac0b5ba9f8c05f88d0842baf32617a40340a29a5ea39e551906c84fa89677a6a",
         "note": "A cream service wall and raised windows replace repeated apartments. The loading yard and rear wall are estimates."
       }
+    },
+    {
+      "id": "0001461",
+      "segment": "3076000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "c5aaa6434478e01c34001331fab49b7e2a0d88360b546eb73c95c161827e3d6d",
+      "date": "2025-08-18",
+      "photo": "0af269ef1cd3613c8ad5e180954187f89f150927877f939c799108c4faff0291",
+      "model": "abb1300038b2f20351bc773cd6535bf2b72b4995d30cf0feaa13a2e8eec47ac6",
+      "yaw": 0.4423741279048742,
+      "view": "Brannan between Third and Stanford (1129.98, 1480.69 m)",
+      "note": "Apartment windows covered the loading wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60a0",
+        "model": "9c7f1e5f3d296088541dbfc4402a0bb6fd91466e4cfceda64cb39c6604dc7d77",
+        "note": "Three shutters replace windows. Check graffiti."
+      }
+    },
+    {
+      "id": "0001461",
+      "segment": "3076000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "3d28394d2c652cea5e9fc3b202d4d2eff430ea0525ad8b34329caaba5518ee63",
+      "date": "2025-08-18",
+      "photo": "2e345fb5849c1b813bbdeec5220f5ef7ff4239705f788f8f11affa5cb4bfafd3",
+      "model": "947e6cdd0c5cec8e8ba98a5f98bb5ab3b1f07d34f0932ea58b2211d22bad573d",
+      "yaw": 0.7888271183142319,
+      "view": "Brannan between Third and Stanford (1141.14, 1472.92 m)",
+      "note": "Apartment windows covered the loading wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60a1",
+        "model": "456f5ad324d77472cc82a591a50aa7e353644bb83843dec4adc36a5e357b7ec5",
+        "note": "Blank wall restored. Check signs."
+      }
+    },
+    {
+      "id": "0001461",
+      "segment": "3076000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "088feb743e93b4719ab71c32d042ca9b94138fc787fc6ba62e03a4acf8f4749e",
+      "date": "2025-08-18",
+      "photo": "04ddf5af9f03855bb6654da4be6b4952773bba96cdcbab53ca1ff1e1b8644a46",
+      "model": "dc17dc77154619a8777f9bd4a7b248739f641bdc9cc82dc7d3aca849441bee2f",
+      "yaw": 1.1607893413134918,
+      "view": "Brannan between Third and Stanford (1151.59, 1465.28 m)",
+      "note": "Apartment windows covered the loading wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60a2",
+        "model": "3904972535d4a92f6ca2131fc99d007438727ae07e465eb657a0198ee5287bdc",
+        "note": "Blue gray wall runs to canopy. Check utility lines."
+      }
+    },
+    {
+      "id": "0001461",
+      "segment": "3076000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "d9a3075d302a70cf5c9c7be76761de94174b8a3f99a96f437a332cd5a86d6c9f",
+      "date": "2025-08-18",
+      "photo": "54ed772297808c28b78d7f44e9a92bfea8ddffef798e4fc253c41049e1acfd1d",
+      "model": "5823f52abda1ebcf00c006b3d20b87c15beaa8ba181b9161f8f233726fffd7e5",
+      "yaw": 1.4821923773500791,
+      "view": "Brannan between Third and Stanford (1162.08, 1457.65 m)",
+      "note": "Apartment windows covered the loading wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60a3",
+        "model": "a42c209dead2e626ec9e511c1be8439963f9e8245b99cc6e13bb664f180fe0b1",
+        "note": "Loading end meets pale neighbor. Check trees."
+      }
+    },
+    {
+      "id": "0001907",
+      "segment": "3076000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "a1c79902c50e3e065a5c4b02ba5ce5696e58a82645f0fb599e1e3335b47c1fd0",
+      "date": "2025-08-18",
+      "photo": "5d51f98f91e5309a29440a4031afca2e8e802572d1d52e8c15db3d3bb3c88f73",
+      "model": "62aa8572ad2633d95c22c776375deac11a9042e1648f2c1694152c0a6f111f30",
+      "yaw": 0.9103739193597352,
+      "view": "Brannan between Third and Stanford (1169.1, 1452.54 m)",
+      "note": "The dark image obscured the pale industrial piers.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60b1",
+        "model": "a90e4ddacf20148cf68b3a348ab6d26b2b86ae450fe9c5cfd8f9878b8f904a41",
+        "note": "Pale piers frame two grilles. Check alley spacing."
+      }
+    },
+    {
+      "id": "0002014",
+      "segment": "3075000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "d90bb5a784cc55b4d37fdcc384e76c869028c17eaa9ed04b8c7ab76565fd9c66",
+      "date": "2025-08-18",
+      "photo": "f10c0d36cf973d53c4d8027be55254c9add97fcdd2853e61caee8fbe4a4ca3b6",
+      "model": "cdda89532c7f633a61731b3dc62736679563fec8d1f6ffeb83d90e7d0ebd4f9c",
+      "yaw": 0.7301441613090645,
+      "view": "Brannan between Third and Stanford (1179.7, 1444.83 m)",
+      "note": "The photo baked in shadows across the barred bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60c0",
+        "model": "571c5080928186ebdde5c568cd5f987e8cc1ef6d7f45442a1af57def48dcfb72",
+        "note": "Side glazing returns along alley. Check bay alignment."
+      }
+    },
+    {
+      "id": "0002014",
+      "segment": "3075000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "7839e8381b4d732e4e25bbb1e2919801de05b72f912a4c67dce1a2906d17c623",
+      "date": "2025-08-18",
+      "photo": "57ea12deae6cda4d37ce069ed46eb8d93f73b05466dd8d4dacdf2931ddc943a7",
+      "model": "fb42756fdbc10734568e7edefcfca8ea90f5d2fb218f83fb2738f11f514aa701",
+      "yaw": 0.8236479022962343,
+      "view": "Brannan between Third and Stanford (1187.85, 1446.3 m)",
+      "note": "The photo baked in shadows across the barred bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60c1",
+        "model": "6102384cc20e12be61f88f9568a230236cd05d36968a127a6d26de660b717d78",
+        "note": "Framed entry between grilles. Check ornament."
+      }
+    },
+    {
+      "id": "0002014",
+      "segment": "3075000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "5017c81fced76a8fb46401309c17a25bff321485e99e8a0c7b628f47aa39fad8",
+      "date": "2025-08-18",
+      "photo": "34177975d5a5cb61b7f2a9a8bf976e94c27969a5316783311321972711a53a4d",
+      "model": "295c659a6863af9f46491049ce71206a659cef7886f5484e3980e113e7a88525",
+      "yaw": 1.0671197159227277,
+      "view": "Brannan between Third and Stanford (1194.05, 1434.33 m)",
+      "note": "The photo baked in shadows across the barred bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60c2",
+        "model": "5b7d72385b54e56700f1a936457f55e8f9112cbe351496dde7a0a60d1383edcc",
+        "note": "Three bays meet red office piers. Check pole."
+      }
+    },
+    {
+      "id": "0001639",
+      "segment": "3075000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "67f97acb63b37f4d0fe8e811240edc4cebdbe8c9e6f3f4b3ca62f0210ca1bcac",
+      "date": "2025-08-18",
+      "photo": "5b6ccbc2b52a8f9cf41abc7a150c68afbb49468e539ebcfcf35777fe467eca14",
+      "model": "ef281fe05b193e9bfc0a5b2badc490c20a68f45e964e733bbc32c6c960bba0e6",
+      "yaw": 1.2841230078633028,
+      "view": "Brannan between Third and Stanford (1203.76, 1427.21 m)",
+      "note": "The low generic facade lacked the red piers and ribbon windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60c3",
+        "model": "27ce3494314e4166946f2d0a3b429349932e57e34af6fa70061e9e64f104627c",
+        "note": "Glazed base wraps to neighbor. Check poster."
+      }
+    },
+    {
+      "id": "0001639",
+      "segment": "3075000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "0fed24c1499e2f0b3ba3457800d72e6abeb3bae8014a0896efbbb89c4c9a8a59",
+      "date": "2025-08-18",
+      "photo": "8ca4ae4ff71f283fb60b755942a17cf71f3dad40be85657fd52db6c566fe2b4a",
+      "model": "46f778327db54eb9ecc9b22088fd0e04e77734391ac8b9a2108ce8827f13ce7b",
+      "yaw": 0.8641526099919408,
+      "view": "Brannan between Third and Stanford (1201.3, 1429 m)",
+      "note": "The low generic facade lacked the red piers and ribbon windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60d0",
+        "model": "e4c0c23adf7f524cab3d92d0ae4cc0120e2c6f52c2a22c342cba683cd00f765a",
+        "note": "Horizontal bands restored above dark base. Check recess."
+      }
+    },
+    {
+      "id": "0001639",
+      "segment": "3075000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "af8c6ffc0921bb9084a12fa5f4cd9b1e09832b7e26ed616a7fc1ec8d301d97da",
+      "date": "2025-08-18",
+      "photo": "7cbd9903211d408da246be4070f7538364e50e857fa163229e52b0b03fcb8ec4",
+      "model": "a4cd84aca6a92d8882eb060a046fcfc87fdba6455754daaa267288e83fda1457",
+      "yaw": 1.0340483598702064,
+      "view": "Brannan between Third and Stanford (1208.69, 1423.66 m)",
+      "note": "The low generic facade lacked the red piers and ribbon windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60d1",
+        "model": "aaa78a8d3a6c07e2d3eb6790d7eb339c28c7c5090be0348564982593ee593019",
+        "note": "345 entry under red piers. Check storefront finish."
+      }
+    },
+    {
+      "id": "0001639",
+      "segment": "3075000",
+      "baseline": "0a267617fc7132312dc9f5a11ca11802e3c918eb",
+      "source": "9e1224c777809fa31451096aad9d7c28e75b9061cff1fc200fee3d9080e1ef7d",
+      "date": "2025-08-18",
+      "photo": "11946ebef45b738568c26b90f3ab0394374ab0c37248c50137839fa6209df84e",
+      "model": "c8eeed0fcadc356eed9ae99afc6e2bea3dfdab4c93da118d6a111ccf364f14d5",
+      "yaw": 1.1465282753082149,
+      "view": "Brannan between Third and Stanford (1213.67, 1420.03 m)",
+      "note": "The low generic facade lacked the red piers and ribbon windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br60d2",
+        "model": "56b316e70abcb06fcb484c9b8eb6c99d5d039df65f68658f0d4e134ca53e2203",
+        "note": "Left bay meets adjoining wall. Check canopy tree."
+      }
     }
   ]
 }

@@ -21,6 +21,7 @@ const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModu
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
+const { brannanRow } = await server.ssrLoadModule("/src/brannanRow.ts")
 const { brannanReturn, thirdIndustrial } = await server.ssrLoadModule('/src/brannanCorner.ts')
 const { townsendStore } = await server.ssrLoadModule('/src/townsendStore.ts')
 const { clarenceWarehouse, clarenceSide, unstripedClarence } = await server.ssrLoadModule('/src/clarenceWarehouse.ts')
@@ -534,5 +535,22 @@ test('Third and Brannan keeps both faces aligned and guards replacement photos',
     assert.equal(thirdIndustrial(walls[2],'new',7,site.top),false)
     assert.ok(thirdIndustrial(walls[2],'1462094381499666',7,site.top))
     checkBudget(b,near ? 280 : 60,12)
+  }
+})
+
+test('Brannan industrial row keeps surveyed roofs and footprints at both distances', t => {
+  mockSigns(t)
+  const sites = JSON.parse(readFileSync('public/world/4_5.json')).b
+  for (const [id,top] of Object.entries({'0001461':14.35,'0001907':19.1,'0002014':19.3,'0001639':31.15})) {
+    const site = sites.find(v => v.id === id)
+    assert.equal(brannanRow(batch(), {...site,p:site.p.slice(1)}, true, []), undefined)
+    for (const near of [true,false]) {
+      const b = batch(), owned = []
+      const [main] = brannanRow(b,site,near,owned)
+      assert.deepEqual(main.p,site.p)
+      assert.equal(main.top,top)
+      checkBudget(b,near ? 950 : 360,120)
+      for (const m of owned) m.dispose()
+    }
   }
 })

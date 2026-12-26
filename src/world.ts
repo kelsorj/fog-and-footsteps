@@ -1,3 +1,4 @@
+import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
 import { obscuresThirdEntry, paintThirdTransit } from './thirdTransit'
 import { townsendStore } from './townsendStore'
@@ -1109,6 +1110,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        brannanRow(batch, item, near, entry.owned) ??
         townsendStore(batch, item, near, entry.owned) ??
         clarenceWarehouse(batch, item, near) ??
         townsendGarage(batch, item, near, entry.owned) ??

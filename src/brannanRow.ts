@@ -1,0 +1,97 @@
+import type { MeshLambertMaterial } from 'three'
+import { type Batch, type Building, Wall } from './geometry'
+import { type Part, point, shell, volume } from './houseDetails'
+import { recordProfile } from './surveyLevels'
+import { artwork } from './waterfrontGeometry'
+
+const iron = 0x34363c, brick = 0x914c41
+// August 2025 street views, with roof planes from the B23 laser survey.
+// Guard edge order because the two industrial entrances face opposite ways.
+const sites: Record<string, [number, number, number, number]> = {
+  '0001461':[2,1171.07,1468.6,14.35],
+  '0001907':[1,1185.94,1458,19.1],
+  '0002014':[1,1205.13,1443.63,19.3],
+  '0001639':[1,1220.98,1432.19,31.15],
+}
+
+function grid(w: Wall, x: number, y: number, width: number, h: number, near: boolean) {
+  w.face('flat',0x44535c,x,y,width,h,0.08)
+  if (!near) return
+  w.face('flat',0x6e7e84,x,y+h*0.65,width,h*0.35,0.09)
+  for (let k=0;k<=6;k++) w.face('flat',iron,x+width*k/6,y,0.056,h,0.11)
+  for (let k=0;k<=4;k++) w.face('flat',iron,x,y+h*k/4,width,0.055,0.12)
+}
+
+function number(w: Wall, label: string, x: number, y: number, owned: MeshLambertMaterial[]) {
+  const key = artwork(w.b,'brannan-'+label,128,64,g=>{
+    g.fillStyle='#eee7d6'
+    g.textAlign='center'
+    g.font='bold 49px Arial'
+    g.fillText(label,64,50)
+  })
+  owned.push(w.b.materials[key] as MeshLambertMaterial)
+  w.face(key,0xffffff,x-0.54,y,1.08,0.54,0.47,[0,0,1,1])
+}
+
+export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+  const site = sites[lot.id]
+  if (!site) return
+  const [edge,x,z,top] = site, p = lot.p
+  if (p[edge]?.[0] !== x || p[edge][1] !== z) return
+  const w = new Wall(b,...p[edge],...p[edge+1])
+  const parts: Part[] = []
+  const y = b.at(...point(w,w.len/2,0.35))
+  const warehouse = lot.id==='0001461', office = lot.id==='0001639', east = lot.id==='0002014'
+  const plaster = east ? 0x91897c : 0xbbc7c5
+  shell(b,parts,p,7,top,warehouse ? 0x59636d : office ? iron : plaster)
+  if (warehouse) {
+    w.ledge(iron,w.len/2,top,w.len,0.16,0.24,0.1)
+    for (let i=0;i<3;i++) {
+      const start = w.len-14+i*4.28
+      w.face('flat',0x22242b,start,8,3.99,4.75,0.12)
+      if (near) for (let j=0;j<15;j++) w.face('flat',iron,start,8.95+j*0.24,3.99,0.035,0.15)
+    }
+    w.ledge(0x424953,w.len-7.5,12.99,15,0.42,1.25,0.61)
+    w.ledge(0x313945,w.len/2,13.35,w.len,0.085,0.1,0.13)
+  } else if (office) {
+    shell(b,parts,volume(w,2.8,-29,4.5,7,0,0).p,top,35.8,iron)
+    const pitch = w.len/4
+    for (let j=0;j<4;j++) {
+      const start = pitch*j
+      w.ledge(brick,start+0.27,20.93,0.55,20.46,0.58,0.25)
+      for (let k=0;k<5;k++) {
+        const bottom = k ? 15.84+(k-1)*3.83 : y-0.15
+        grid(w,start+0.57,bottom,pitch-0.62,k ? 2.34 : 3.24,near)
+      }
+    }
+    w.ledge(iron,w.len/2,14.85,w.len,0.19,1.35,0.62)
+    w.face('flat',0x222629,0.59,y-0.17,pitch-0.69,3.5,0.18)
+    if (near) number(w,'345',pitch/2,15.04,owned)
+    for (const j of [0,2]) {
+      const side = new Wall(b,...p[j],...p[j+1])
+      for (let k=0;k<4;k++) side.face('flat',0x44535c,0,15.84+k*3.83,side.len,2.34,0.05)
+    }
+  } else {
+    const pitch = w.len/3
+    for (let j=0;j<3;j++) {
+      const start = j*pitch
+      grid(w,start+0.72,top-3.68,pitch-1.44,2.34,near)
+      w.face('flat',east ? 0xbfb6a4 : 0xe4e5db,start+0.47,top-4.81,pitch-0.94,0.79,0.1)
+      if (j===1) {
+        const mid = start+pitch/2
+        w.face('flat',iron,mid-1.22,y-0.24,2.44,top-5.01-y,0.1)
+        for (const s of [-1,1]) w.ledge(plaster,mid+s*1.34,y+1.55,0.21,3.71,0.53,0.23)
+        w.ledge(plaster,mid,top-5.09,3.06,0.18,0.69,0.29)
+        if (near && east) number(w,'355',mid,top-4.68,owned)
+      } else {
+        grid(w,start+0.49,y+0.24,pitch-0.98,top-y-5.43,near)
+        if (near) for (let k=0;k<18;k++) w.face('flat',0x777976,start+0.5+k*(pitch-1)/18,y+0.16,0.064,top-y-5.27,0.17)
+      }
+    }
+    for (let j=0;j<=3;j++) w.ledge(plaster,j*pitch,top-4.28,0.48,9.25,0.51,0.23)
+    const i = east ? 2 : 0
+    const side = new Wall(b,...p[i],...p[i+1])
+    for (let j=0;j<8;j++) grid(side,0.89+j*side.len/8,top-3.69,3.14,2.31,false)
+  }
+  return recordProfile(lot,parts)
+}
