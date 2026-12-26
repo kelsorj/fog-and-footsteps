@@ -1,3 +1,4 @@
+import { parkingOffset } from '../src/secondStreet.ts'
 // Invoked by car_roads.py. Bake only streets surviving the same replacements
 // as the game. A signed decimetre is distance from the start, right (+) or left (-).
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
@@ -80,8 +81,8 @@ function parking(path, w, limit, cnn, outer) {
     // Reserve both intersections. Stay back from sharp bends.
     for (const side of [-1, 1]) {
       if (outer && side !== outer) continue
-      const offset = side * (w * 0.5 - 1.21)
       for (let d = i === 1 ? 11 : 3; d <= length - (i === path.length - 1 ? 11 : 3);) {
+        const offset = parkingOffset(cnn, w, side, run + d)
         const a = x + dx * d - dz * offset,
           b = z + dz * d + dx * offset
         const blocked = obstacles

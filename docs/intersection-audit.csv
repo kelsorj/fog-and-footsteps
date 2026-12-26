@@ -2866,7 +2866,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 23578000,03RD ST / 16TH ST,1307.65,3032.21,discrepancy,75.4,57.1,35.0,47.7,yes,5,0
 23579000,03RD ST / MISSION ROCK ST,1358.88,2363.21,discrepancy,46.2,90.0,19.9,11.1,yes,4,0
 23586000,03RD ST / MISSION CREEK,1381.62,1940.75,insufficient-survey,0.0,79.2,,,yes,0,0
-23589000,02ND ST / KING ST,1490.53,1605.54,within-tolerance,56.3,49.3,90.3,100.0,yes,4,0
+23589000,02ND ST / KING ST,1490.53,1605.54,within-tolerance,56.3,51.7,90.3,100.0,yes,4,0
 23590000,BERRY ST,1543.38,1677.61,discrepancy,42.5,55.0,0.0,0.0,unknown,0,0
 23591000,BERRY ST,1630.03,1614.03,partial,11.9,54.9,0.0,0.0,unknown,0,0
 23592000,KING ST / THE EMBARCADERO / TOWNSEND ST,1635.98,1411.04,discrepancy,47.1,96.2,37.7,18.9,yes,2,0
@@ -3049,7 +3049,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 23797000,04TH ST / BERRY ST,1092.17,1999.91,discrepancy,69.5,118.0,12.1,7.1,yes,4,0
 23798000,04TH ST / KING ST,1042.54,1930.72,discrepancy,36.9,70.1,42.2,25.3,yes,0,0
 23799000,03RD ST / KING ST,1264.63,1764.62,discrepancy,64.7,61.9,41.4,38.0,yes,3,0
-23800000,02ND ST / TOWNSEND ST,1422.06,1510.91,discrepancy,70.2,68.7,86.6,87.6,yes,4,0
+23800000,02ND ST / TOWNSEND ST,1422.06,1510.91,within-tolerance,70.2,74.1,97.8,94.8,yes,4,0
 23802000,BRANNAN ST / COLIN P KELLY JR ST,1386.3,1297.7,discrepancy,63.9,88.5,80.0,59.2,yes,1,0
 23803000,02ND ST / BRANNAN ST,1308.82,1353.67,within-tolerance,72.2,69.1,95.1,96.5,yes,4,0
 23804000,CLARENCE PL / TOWNSEND ST,1252.5,1633.3,discrepancy,70.9,85.9,100.0,82.8,unknown,0,0

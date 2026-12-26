@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607011002',
+    image: 'secondtownsend',
+    title: 'Second and Townsend',
+    note: 'The crossing on the King Street side now spans the road. Both curbs widen gradually toward King. Surveyed curb within one metre of the game rose from 86.6% to 97.8%.',
+    walk: './#walk-1422_1511',
+    shot: '1321342606055188',
+  },
+  {
     code: '060750607011000',
     image: 'kingsecond',
     title: 'Second and King',

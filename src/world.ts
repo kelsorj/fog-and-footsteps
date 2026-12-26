@@ -1,3 +1,4 @@
+import { paintTownsend } from './secondStreet'
 import { HarborTide } from './harborTide'
 import { phoenixPaving, phoenixSteps, phoenixTrees } from './phoenixTerrace'
 import { bakerHeight, bakerStair, bakerTree, gradeBaker, paintBaker } from './bakerStair'
@@ -847,6 +848,7 @@ function groundTexture(
     }
     if (x >= -6000 && x <= -5750 && z >= -250 && z <= 1000) parkPresidioLines(g, block.r)
     paintCrossings(g, block.details)
+    if (x === 1250 && (z === 1250 || z === 1500)) paintTownsend(g)
     g.lineCap = 'round'
     for (const { p, id } of block.b) {
       if (palaceLots.has(id) || id === '0003030' || id === davidsonCross.id) continue

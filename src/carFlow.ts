@@ -1,3 +1,5 @@
+// @ts-expect-error Node runs the street survey and tests directly from TypeScript.
+import { parkingOffset } from './secondStreet.ts'
 import type { RoadEvent } from './cityFeeds'
 import type { ApproachRoad } from './westApproach'
 
@@ -389,7 +391,7 @@ export class CarFlow {
         const p = sample(
           r,
           Math.abs(station) / 10,
-          Math.sign(station) * (r.width / 2 - 1.21),
+          parkingOffset(r.id, r.width, Math.sign(station), Math.abs(station) / 10),
           !r.oneWay && station < 0,
         )
         if (sq(x - p.x) + sq(z - p.z) < sq(470)) this.parked.push({ ...p, id, parked: true, braking: false })

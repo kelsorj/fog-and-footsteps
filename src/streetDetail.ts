@@ -1,3 +1,5 @@
+// @ts-expect-error Node runs the street survey and tests directly from TypeScript.
+import { secondEdges } from './secondStreet.ts'
 import crosswalkInsets from './crosswalkInsets.json' with { type: 'json' }
 import surveyed from './carriageways.json' with { type: 'json' }
 import curbFits from './curbFits.json' with { type: 'json' }
@@ -536,6 +538,14 @@ export class StreetDetail {
           roads[i] = [name, 9, [path[0], [1104, -302.39], [1060, -302.95], [1028, -302.95]]]
         if (name === 'Davis St' && width === 6.8 && path.join() === '1026.9,-301.6,1026.6,-216.1,1027.9,-206.9')
           roads[i] = [name, 9.82, [[1028.02, -301], [1028.08, -266], [1028.15, -218], path[2]], 1]
+      }
+    }
+    if (key === '5_5' || key === '5_6') {
+      const i = roads.findIndex(([name, , path]) =>
+        name === '02Nd' && path.join() === '1422.06,1510.91,1490.53,1605.54')
+      if (i >= 0) {
+        roads[i] = ['02Nd', 12, roads[i][2]]
+        for (const edge of secondEdges()) roads.push(['02Nd', 10, edge, 1, 'apron'])
       }
     }
     // Front ends at Jackson. End the wide stroke inside the junction
