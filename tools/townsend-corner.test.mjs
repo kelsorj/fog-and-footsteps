@@ -18,6 +18,7 @@ const { secondPlatform } = await server.ssrLoadModule('/src/secondPlatform.ts')
 const { townsendTowers } = await server.ssrLoadModule('/src/townsendTowers.ts')
 const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModule('/src/townsendBikes.ts')
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
+const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
 const batch = () => new Batch({ at: () => 5.35 }, {})
 
@@ -161,5 +162,67 @@ test('the 39 fixed docks on Second get live bikes without a duplicate rack or ki
     assert.equal(scene.getObjectByName('dock').count, 0)
     assert.equal(scene.getObjectByName('kiosk').count, 0)
     assert.equal(scene.getObjectByName('bike').count, expected)
+  }
+})
+
+const kingPoint = (u, v) => [1490.53 - 0.81 * u - 0.586 * v, 1605.54 + 0.586 * u - 0.81 * v]
+function checkBudget(b, faces, instances) {
+  let triangles = 0, count = 0
+  for (const surface of b.surfaces.values()) {
+    assert.ok(surface.xyz.every(Number.isFinite))
+    triangles += surface.index.length / 3
+  }
+  for (const group of b.instances.values()) {
+    assert.ok(group.matrices.every(Number.isFinite))
+    count += group.matrices.length / 16
+  }
+  assert.ok(triangles > 0 && triangles <= faces, String(triangles))
+  assert.ok(count <= instances, String(count))
+}
+
+test('the restaurant terrace stays outside the crossing and below the canopy', t => {
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0003726')
+  assert.equal(kingPatio(batch(), lot, false, []), undefined)
+  assert.equal(kingPatio(batch(), { ...site, p: site.p.slice(1) }, false, []), undefined)
+  const previous = Object.getOwnPropertyDescriptor(globalThis, 'document')
+  t.after(() => {
+    if (previous) Object.defineProperty(globalThis, 'document', previous)
+    else delete globalThis.document
+  })
+  globalThis.document = { createElement: () => ({ getContext: () => ({ fillText() {} }) }) }
+  for (const near of [false, true]) {
+    const b = batch(), owned = []
+    const [hall, entry, terrace, canopy] = kingPatio(b, site, near, owned)
+    assert.deepEqual(hall.p, site.p)
+    assert.ok(entry.top > hall.top && entry.base === hall.top)
+    assert.ok(canopy.base - terrace.top > 2.5)
+    assert.ok(contains(terrace.p, ...kingPoint(34, 23)))
+    assert.ok(contains(canopy.p, ...kingPoint(34, 23)))
+    for (const { p } of [terrace, canopy]) {
+      for (const [x, z] of p) {
+        assert.ok((1490.53 - x) * 0.586 + (1605.54 - z) * 0.81 > 21)
+        assert.ok((1490.53 - x) * 0.81 + (z - 1605.54) * 0.586 > 11)
+      }
+    }
+    assert.equal(owned.length, near ? 1 : 0)
+    assert.equal(b.surfaces.has('king-patio'), near)
+    checkBudget(b, near ? 950 : 140, near ? 210 : 6)
+  }
+})
+
+test('the apartment podium retains the original footprint with a lower rear notch', () => {
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0005658')
+  assert.equal(secondApartments(batch(), lot, true), undefined)
+  assert.equal(secondApartments(batch(), { ...site, p: site.p.slice(1) }, true), undefined)
+  for (const near of [true, false]) {
+    const b = batch()
+    const [base, upper] = secondApartments(b, site, near)
+    assert.deepEqual(base.p, site.p)
+    assert.equal(upper.base, base.top)
+    assert.ok(upper.top > 34 && upper.top < 35.5)
+    assert.ok(contains(base.p, ...kingPoint(40, 48)))
+    assert.equal(contains(upper.p, ...kingPoint(40, 48)), false)
+    assert.ok(contains(upper.p, ...kingPoint(40, 54)))
+    checkBudget(b, near ? 1500 : 340, near ? 85 : 3)
   }
 })

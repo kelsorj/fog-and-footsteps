@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607011002',
+    image: 'momos',
+    title: 'MoMo’s at Second and King',
+    note: 'Steps face the crossing. The low dining terrace wraps around both sides of the entrance.',
+    id: '0003726',
+    shot: '3290952151057846',
+  },
+  {
+    code: '060750607011002',
+    image: 'kingawnings',
+    title: 'King Street awnings',
+    note: 'Two striped awnings and dark window openings replace a pair of garage doors.',
+    id: '0003726',
+    shot: '1420263152613981',
+  },
+  {
+    code: '060750607011002',
+    image: 'kingdining',
+    title: 'Covered dining terrace',
+    note: 'The rail, canopy, posts and lighting follow the King Street side. Table positions are approximate.',
+    id: '0003726',
+    shot: '1872841356908081',
+  },
+  {
+    code: '060750607011002',
+    image: 'secondred',
+    title: 'Apartments beside MoMo’s',
+    note: 'Glass balconies, steel window frames and an overhead door face Second beside the existing alley gate.',
+    id: '0005658',
+    shot: '3014574695380087',
+  },
+  {
     code: '060750607011000',
     image: 'eastwide',
     title: 'Towers east of Second',

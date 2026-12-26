@@ -1,3 +1,4 @@
+import { kingPatio, secondApartments } from './kingCorner'
 import { townsendRack } from './townsendBikes'
 import { townsendTowers } from './townsendTowers'
 import { paintSecondBikeLane, secondPlatform } from './secondPlatform'
@@ -1094,6 +1095,8 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        secondApartments(batch, item, near) ??
+        kingPatio(batch, item, near, entry.owned) ??
         townsendTowers(batch, item, near) ??
         secondLofts(batch, item, near) ??
         townsendArches(batch, item, near) ??
@@ -2267,6 +2270,8 @@ export class CityWorld {
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
+                // Three coincident trunks cover the corner stair at MoMo’s.
+                !(key === '5_6' && x === 1459.8 && z === 1600.3) &&
                 !(key === '-5_-3' && x === -1020.1 && z === -522.8) && // polkPacific palms
                 // The Bradford curb has a tall palm beside the blue gable.
                 !(key === '-4_21' && x === -889.2 && z === 5475) &&

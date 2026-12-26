@@ -438756,6 +438756,150 @@
         "model": "d518cc8485b018bfbaef3a0b5e9e02c51b8d796214696cdaec921a2c0d6d746a",
         "note": "Paired overhead doors and stacked balconies now face Townsend. The end wall and service entrance dimensions remain uncertain."
       }
+    },
+    {
+      "id": "0005658",
+      "segment": "148000",
+      "baseline": "13736537f4eac2a622f524e7f5eae6711b19fc59",
+      "source": "1cdf60801f3fc1337acd5d58a87c9bc0828d63e26ae002820aae590c94d5b974",
+      "date": "2025-08-22",
+      "photo": "02d763e935ccf910a7ff5140f99cf6ac5fb18dc3ee9a21f07a37d66b55ba0da5",
+      "model": "aced8af7d7a35cbecb5181c802e35bd97878ecce7b4caab2194b14e916273b55",
+      "yaw": 2.2714743890852405,
+      "view": "Second and King opposite Oracle Park (1457.18, 1552.27 m)",
+      "note": "The apartment block had a grey shop facade and repeated square windows instead of red walls and glass balconies.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-upper1",
+        "model": "2ab2cec92e182b0d21688f59b9d3ef02096d2e54309a021272aa68efd25b9f8a",
+        "note": "The overhead door, metal framing and glass balconies now adjoin the alley gate. Panel divisions and individual entry hardware need review."
+      }
+    },
+    {
+      "id": "0005658",
+      "segment": "148000",
+      "baseline": "13736537f4eac2a622f524e7f5eae6711b19fc59",
+      "source": "029902c91d3b70e410211358bbfffc7ff356afa265953f71274fb2d87f214e3a",
+      "date": "2025-08-22",
+      "photo": "28e0b0b1229f68a43bffd2fb6780e7db6c5336267172686deb7a2f8d5850d2f4",
+      "model": "e772154c5cdd9232778f4420d6b72abf6c6ef8ad16886dbc0772763db6d1b547",
+      "yaw": 2.833662750484004,
+      "view": "Second and King opposite Oracle Park (1468.61, 1568.59 m)",
+      "note": "The apartment block had a grey shop facade and repeated square windows instead of red walls and glass balconies.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-upper2",
+        "model": "c6f7617021451df0afad31de06737e57513ee06c4fb58c43d30232d8ee00e965",
+        "note": "The lower balcony stack and narrow overhead door now rise next to the planted restaurant wall. The building setback, tree position and parking meters are approximate."
+      }
+    },
+    {
+      "id": "0003726",
+      "segment": "7832201",
+      "baseline": "13736537f4eac2a622f524e7f5eae6711b19fc59",
+      "source": "bc9823075d01bdd6f061c757b63c9ce3556c1f252a78a514370c48b3587fcf10",
+      "date": "2025-08-22",
+      "photo": "cc7de6105a9c2ab7b51dd89c9ee4f31189c256069c283f63e0a6f5ad4de55f6a",
+      "model": "588e217eaf720b39bbf3fed033f8a07dcd60c7b559b92a230c37ee45b77b9c27",
+      "yaw": -3.106301414371009,
+      "view": "Second and King opposite Oracle Park (1479.19, 1581.13 m)",
+      "note": "A two-storey garage occupied the one-storey restaurant and its corner terrace.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-upper3",
+        "model": "9ea0f6db0f8da9c2629d9a384c962b874ff0c433eae17295f7c886b96fdd5469",
+        "note": "The single-storey patio has striped awnings and clipped greenery along Second. Planters, furniture and poles need review."
+      }
+    },
+    {
+      "id": "0003726",
+      "segment": "7832201",
+      "baseline": "13736537f4eac2a622f524e7f5eae6711b19fc59",
+      "source": "e29901990d71a3e6c3a0988a51dda470c6875105c39eab16571cf2f3348c0971",
+      "date": "2025-08-20",
+      "photo": "83031a21167c39fa36d8e697990b954b4a60a1d6d407c021451c9d1442b9730e",
+      "model": "cb0ac497200a55e42e74521739fd54f43f75b4d618c3f64f9b22a66cb25b2070",
+      "yaw": -2.818257267716899,
+      "view": "Second and King opposite Oracle Park (1482.61, 1595.77 m)",
+      "note": "A two-storey garage occupied the one-storey restaurant and its corner terrace.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-upper4",
+        "model": "b226bdf32295d913cfe79f293f797a97d7809b747c7e7a5cdac4ebf86533e7a9",
+        "note": "The signed entrance now faces the crossing with a broad stair and terrace. The signal heads, signs, bins and exact curb geometry remain open."
+      }
+    },
+    {
+      "id": "0003726",
+      "segment": "7832201",
+      "baseline": "13736537f4eac2a622f524e7f5eae6711b19fc59",
+      "source": "4bc4e50e30fc0d25013ffd563209373710699531b31eef6172453f8f90e446f6",
+      "date": "2025-08-18",
+      "photo": "781aed47377a54a347b7253b859fd5f61dec7922ce55c2c8588da8b16e138a86",
+      "model": "c0e230003981e1b76231730b900f22e83667ef6981f1b9bd09b1a59243ee8c2d",
+      "yaw": -2.6066163838733787,
+      "view": "Second and King opposite Oracle Park (1458.02, 1609.82 m)",
+      "note": "A two-storey garage occupied the one-storey restaurant and its corner terrace.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-lower0",
+        "model": "131585d88b2f0877fdf949f68a858f1f9ccbf88065275245446551a1fa346919",
+        "note": "A covered dining terrace with railing replaces garage frontage on King. Furniture and canopy support positions are approximate."
+      }
+    },
+    {
+      "id": "0003726",
+      "segment": "7832201",
+      "baseline": "13736537f4eac2a622f524e7f5eae6711b19fc59",
+      "source": "74b78c6eae062c3995f7ea6d284496f7958ac4cb01508f61c15e3cecbf78a7fa",
+      "date": "2025-08-20",
+      "photo": "63353f289c54651eb6ea03eebc6176b6611798624a4a9a67a59248ec1650be80",
+      "model": "355ddf4424ad92659e41f378777d1b61c447905babe939c8eb591c09c3231179",
+      "yaw": -1.9894254976515509,
+      "view": "Second and King opposite Oracle Park (1447.7, 1620.94 m)",
+      "note": "A two-storey garage occupied the one-storey restaurant and its corner terrace.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-lower1",
+        "model": "969157018d7cceb8c5d2aa2219f3d64e5c881028b567263b5e6ae339a9ab523c",
+        "note": "The pale parapet, dark bands and sloping striped canopy now meet the covered dining area. Parking paint and street signs need review."
+      }
+    },
+    {
+      "id": "0003726",
+      "segment": "7832201",
+      "baseline": "13736537f4eac2a622f524e7f5eae6711b19fc59",
+      "source": "06ef7d9ee0b74ef848f9d70366c42692d1bb4081ff475bcccab89cd9a0a4cdf2",
+      "date": "2025-08-20",
+      "photo": "16f664121c2ae6d6c62624ed56bff761e4abb99b190120e115df4fdd56d164c7",
+      "model": "24824305aa8a5afd303fa7c0ae1be8009cee692f355b1ee857c9ed1c9c1dcdac",
+      "yaw": -1.6594352838796247,
+      "view": "Second and King opposite Oracle Park (1439.88, 1626.73 m)",
+      "note": "A two-storey garage occupied the one-storey restaurant and its corner terrace.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-lower2",
+        "model": "68c548b451d67a12c866ec8dfa7ab0c17923780256a58a85fc1b473caa2d800e",
+        "note": "Two hooded openings now face King instead of garage doors. Wall lighting and individual trim dimensions remain approximate."
+      }
+    },
+    {
+      "id": "0003726",
+      "segment": "7832201",
+      "baseline": "13736537f4eac2a622f524e7f5eae6711b19fc59",
+      "source": "5eeeefeffab1bb77cf686622c634b19df50c919d11eff25251bd275d78efacf3",
+      "date": "2025-08-20",
+      "photo": "4c6172142c5b11031ca532b3610b6454f498b9a03a256c6dcf871eeb0b8b7e90",
+      "model": "b23c10a6bee2166fa050ea3625adb31404fb7ce25957889dbb1122cf1a06c9be",
+      "yaw": -3.0165654028027986,
+      "view": "Second and King opposite Oracle Park (1473.63, 1602.1 m)",
+      "note": "A two-storey garage occupied the one-storey restaurant and its corner terrace.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-lower4",
+        "model": "e6dae6271872dc3f4da43f2c468c16c3d22ab9a9f87b26cf95898218c6033f7e",
+        "note": "The clipped corner now has a raised entrance with step rails and striped awning. The exact signage, stair dimensions and landscaping remain open."
+      }
     }
   ]
 }
