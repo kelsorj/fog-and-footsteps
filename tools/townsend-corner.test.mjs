@@ -9,7 +9,7 @@ const server = await createServer({
   optimizeDeps: { noDiscovery: true },
 })
 after(() => server.close())
-const { Batch, contains } = await server.ssrLoadModule('/src/geometry.ts')
+const { Batch, contains, Wall } = await server.ssrLoadModule('/src/geometry.ts')
 const { townsendCorner } = await server.ssrLoadModule('/src/townsendCorner.ts')
 const { townsendArches } = await server.ssrLoadModule('/src/townsendArches.ts')
 const { merkado } = await server.ssrLoadModule('/src/merkado.ts')
@@ -20,6 +20,7 @@ const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModu
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
+const { townsendOffices, townsendPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
 const { hotelVia, kingGarage } = await server.ssrLoadModule('/src/kingHotel.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
 const batch = () => new Batch({ at: () => 5.35 }, {})
@@ -318,4 +319,36 @@ test('the brick garage keeps the King and Townsend thresholds on their own grade
     for (const y of [4.51, 5.92]) assert.ok(coords.some((v, i) => i % 3 === 1 && Math.abs(v - y) < 0.001))
     checkBudget(b, near ? 3250 : 780, near ? 140 : 9)
   }
+})
+
+test('135 and 139 Townsend retain separate footprints, street grades and roof heights', t => {
+  mockSigns(t)
+  const sites = JSON.parse(readFileSync('public/world/5_6.json')).b
+  assert.equal(townsendOffices(batch(), lot, false, []), undefined)
+  for (const [id, key, roof] of [['0002604','townsend-139',31.92],['0002920','townsend-sap',28.69]]) {
+    const site = sites.find(b => b.id === id)
+    assert.equal(townsendOffices(batch(), {...site, p: site.p.slice(1)}, true, []), undefined)
+    for (const near of [false, true]) {
+      const b = new Batch({at: () => 6.18}, {}), owned = []
+      const [main, ...plant] = townsendOffices(b, site, near, owned)
+      assert.deepEqual(main.p, site.p)
+      assert.equal(main.top, roof)
+      assert.equal(plant.length, id === '0002604' ? 3 : 0)
+      for (const r of plant) assert.ok(r.base === roof && r.p.every(([x,z]) => contains(main.p, x, z)))
+      assert.equal(b.surfaces.has(key), near)
+      assert.equal(owned.length, near ? 1 : 0)
+      checkBudget(b, near ? 1500 : 330, near ? 135 : 4)
+    }
+  }
+})
+
+test('the narrow Townsend frontage excludes the neighboring wall from its source photo', () => {
+  const b = batch(), key = '0006227-2'
+  const w = new Wall(b, 1396.1, 1543.15, 1384.43, 1551.77)
+  assert.equal(townsendPhoto(w, key, 'replacement', 5.28, 6.15, 19.24), false)
+  assert.equal(b.surfaces.size, 0)
+  assert.equal(townsendPhoto(w, key, '1370409137838304', 5.28, 6.15, 19.24), true)
+  const uv = b.surfaces.get(key).uv.filter((_, i) => i % 2 === 0)
+  assert.ok(Math.min(...uv) > 0 && Math.max(...uv) < 0.75)
+  checkBudget(b, 110, 2)
 })

@@ -1,0 +1,155 @@
+import type { MeshLambertMaterial } from 'three'
+import { type Batch, type Building, Wall } from './geometry'
+import { type Part, point, shell, volume } from './houseDetails'
+import { recordProfile } from './surveyLevels'
+import { artwork } from './waterfrontGeometry'
+
+const iron = 0x303033
+function windowGrid(w: Wall, x: number, y: number, width: number, h: number, near: boolean, nx = 1, ny = 1) {
+  const left = x - width / 2
+  w.face('flat', 0x414b58, left, y, width, h, 0.07)
+  if (!near) return
+  w.face('flat', 0x6d8192, left, y + h * 0.64, width, h * 0.36, 0.08)
+  for (let j = 0; j <= nx; j++) w.face('flat', iron, left + width * j / nx - 0.028, y, 0.056, h, 0.092)
+  for (let j = 0; j <= ny; j++) w.face('flat', iron, left, y + h * j / ny - 0.028, width, 0.056, 0.094)
+}
+
+function rail(w: Wall, x: number, y: number, width: number, depth: number) {
+  w.ledge(iron, x, y, width, 0.18, depth, depth / 2)
+  w.ledge(iron, x, y + 1, width, 0.05, 0.05, depth)
+  for (const s of [-1,1]) w.ledge(iron, x + s * width / 2, y + 1, 0.05, 0.05, depth, depth / 2)
+  for (let i = 0; i <= 14; i++) w.face('flat', iron, x - width / 2 + i * width / 14, y, 0.035, 1, depth)
+}
+
+function office139(w: Wall, near: boolean, owned: MeshLambertMaterial[]) {
+  const pitch = w.len / 6
+  const mid = pitch * 2.5
+  w.ledge(iron, w.len / 2, 12.58, w.len, 0.34, 0.52, 0.24)
+  w.ledge(iron, w.len / 2, 9.36, w.len - 2, 0.29, 0.31, 0.15)
+  for (let j = 0; j < 6; j++) {
+    const x = (j + 0.5) * pitch
+    const y = w.b.at(...point(w, x, 0.45)) + 0.12
+    const start = j === 0 || j === 5 ? y + 0.69 : y - 0.2
+    windowGrid(w, x, start, pitch - 1.26, 12.31 - start, near, j === 2 ? 3 : 1, 2)
+    for (let i = 0; i < 5; i++) {
+      windowGrid(w, x, 13.03 + i * 3.8, 2.37, 2.68, near)
+      if (near && i === 0) rail(w, x, 12.99, 2.51, 0.71)
+    }
+    if (!near) continue
+    if (j !== 0) for (let k = 0; k < 9; k++)
+      w.face('flat', 0x754137, x - pitch / 2 - 0.49, 6.85 + k * 0.64, 0.98, 0.045, 0.05)
+    if (j === 2) {
+      w.ledge(iron, mid, 9.59, 4.13, 0.32, 2.08, 1.02)
+      for (const dx of [-0.21, 0.21]) w.ledge(0xb5a996, mid + dx, y + 1.32, 0.045, 0.95, 0.05, 0.18)
+      w.b.rod(iron, w.pt(mid + 0.25, 12.31, 0.13), w.pt(mid + 1.48, y, 0.13), 0.19)
+    }
+  }
+  if (!near) return
+  const key = artwork(w.b, 'townsend-139', 256, 128, g => {
+    g.fillStyle = '#e9dbc1'
+    g.font = '48px Georgia'
+    g.textAlign = 'center'
+    g.fillText('139', 128, 47)
+    g.fillStyle = '#164d7f'
+    g.fillRect(0, 64, 256, 64)
+    g.fillStyle = '#e3e7e9'
+    g.font = 'bold 24px Arial'
+    g.fillText('FOR LEASE', 128, 104)
+  })
+  owned.push(w.b.materials[key] as MeshLambertMaterial)
+  w.face(key, 0xffffff, mid - 0.84, 9.36, 1.68, 0.44, 2.09, [0, 0.5, 1, 1])
+  w.face(key, 0xffffff, w.len - 1.08, 10.14, 1.01, 1.15, 0.14, [0, 0, 1, 0.5])
+}
+
+function office135(w: Wall, near: boolean, owned: MeshLambertMaterial[]) {
+  const pitch = w.len / 5
+  w.face('flat', 0x84929d, 0, 5.42, w.len, 7.01, 0.031)
+  for (const y of [11.16,12.46,28.48]) w.ledge(0x81909c, w.len / 2, y, w.len, 0.16, 0.43, 0.2)
+  for (let j = 0; j < 5; j++) {
+    const x = pitch * (j + 0.5)
+    const floor = w.b.at(...point(w, x, 0.38)) + 0.12
+    const door = j === 0 || j === 4
+    windowGrid(w, x, floor - 0.25, pitch - 0.76, 11.15 - floor, near, door ? 3 : 2, 1)
+    if (near && door) {
+      const h = j === 0 ? 2.99 : 3.42
+      w.face('flat', 0x2e343b, x - 1.36, floor - 0.18, 2.72, h, 0.143)
+      for (const dx of [-1.31,0,1.31]) w.face('flat', iron, x + dx, floor, 0.076, h, 0.158)
+      for (const dx of [-0.14,0.14]) w.ledge(0xbab2a6, x + dx, floor + 1.14, 0.045, 0.62, 0.05, 0.21)
+    }
+    if (near && j === 1) {
+      for (let k = 0; k < 8; k++) w.face('flat', 0xc59b65, x - 1.46 + k * 0.38, floor + 1.86, 0.032, 0.41, 0.115)
+      w.face('flat', 0x71523e, x - 1.52, floor + 0.11, 3.04, 0.49, 0.125)
+    }
+    if (near && j < 2) {
+      w.face('flat', 0x728391, x - pitch / 2, 9.46, pitch, 0.38, 0.15)
+      for (const dx of [-1.68,1.68]) for (let k = 0; k < 7; k++)
+        w.face('flat', iron, x + dx - 0.42, 9.89 + 0.13 * k, 0.84, 0.092, 0.13)
+    }
+    for (let i = 0; i < 4; i++) {
+      const y = 12.93 + 3.86 * i
+      for (const dx of [-0.91,0.91]) windowGrid(w, x + dx, y, 1.49, 2.69, near, 3, 5)
+      if (!near || !door) continue
+      const f = y - 0.46
+      rail(w, x, f, 3.86, 1.02)
+      if (i === 3) continue
+      const direction = j ? 1 : -1
+      for (const d of [0.26,0.95]) w.b.rod(iron, w.pt(x - direction * 1.4, f, d), w.pt(x + direction * 1.4, f + 3.86, d), 0.077)
+      for (let k = 1; k < 14; k++) w.ledge(iron, x + direction * (k - 7) * 0.2, f + 3.86 * k / 14, 0.22, 0.044, 0.71, 0.6)
+    }
+  }
+  if (!near) return
+  const key = artwork(w.b, 'townsend-sap', 256, 128, g => {
+    for (let k = 0; k < 64; k++) {
+      g.fillStyle = k < 30 ? '#51a8da' : '#2084c8'
+      g.fillRect(0, 2 * k, 256 - k * 1.91, 2)
+    }
+    g.fillStyle = '#ffffff'
+    g.font = 'bold 82px Arial'
+    g.fillText('SAP', 4, 87)
+  })
+  owned.push(w.b.materials[key] as MeshLambertMaterial)
+  w.face(key, 0xffffff, w.len / 2 - 0.94, 11.31, 1.88, 0.94, 0.23)
+}
+
+export function townsendOffices(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+  const p = lot.p
+  if (p.length !== 4) return
+  const sap = lot.id === '0002920' && p[0][0] === 1386.87 && p[0][1] === 1597.11
+  if (!sap && (lot.id !== '0002604' || p[0][0] !== 1365.83 || p[0][1] !== 1612.19)) return
+  const parts: Part[] = []
+  const front = new Wall(b, ...p[1], ...p[2])
+  const roof = sap ? 28.69 : 31.92
+  shell(b, parts, p, 5.36, roof, sap ? 0xcfd3d4 : 0x994d41)
+  for (let i = 0; i < 4; i++) {
+    const w = new Wall(b, ...p[i], ...p[(i + 1) % 4])
+    if (near && !sap) w.face('brick', [1.78,1.19,1.04], 0, 5.37, w.len, 26.5, 0.019, [0,0,w.len / 0.81,31])
+    if (i === 1) (sap ? office135 : office139)(w, near, owned)
+    if (i === 3 || (i === 2 && !sap)) {
+      const n = i === 2 ? 10 : 7
+      for (let j = 0; j < n; j++) for (let k = 0; k < (sap ? 5 : 6); k++)
+        windowGrid(w, (j + 0.5) * w.len / n, k ? 9.23 + k * 3.8 : 7.24, 1.82, k ? 2.62 : 4.6, false)
+    }
+  }
+  if (!sap) for (const [x,y,width,depth,top] of [[11,-22,8,10,35.87],[8,-12,4,6,34.6],[23,-26,5,5,34.8]])
+    shell(b, parts, volume(front, x, y, width, depth, 0, 0).p, 31.92, top, 0xa2998f)
+  return recordProfile(lot, parts)
+}
+
+// This specific rectification includes most of the neighboring brick wall
+// on its right. Keep the two complete window pairs and rebuild the lost bay.
+export function townsendPhoto(w: Wall, name: string, photo: string, base: number, floor: number, roof: number) {
+  if (name !== '0006227-2' || photo !== '1370409137838304' || w.x !== 1396.1 || w.z !== 1543.15) return false
+  const cut = 4.44
+  const ledge = floor + (roof - floor) * 0.383
+  const tint: [number, number, number] = [2.18, 2.07, 1.92]
+  w.face(name, tint, cut, floor - 0.22, w.len - cut, roof - floor + 0.22, 0.041, [0.047, 0.024, 0.747, 1])
+  // Repeat the adjacent pair above the driveway, where the image ends.
+  w.face(name, tint, 0, ledge, cut, roof - ledge, 0.041, [0.07, 0.407, 0.35, 1])
+  w.face('flat', 0x333742, 0, base, w.len, ledge - base, 0.036)
+  w.face('flat', 0xadb8c1, 0, ledge, cut, roof - ledge, 0.035)
+  w.face('flat', 0x746f69, 0.68, floor - 0.29, 3.14, 3.98, 0.05)
+  w.face('flat', 0x343338, 0.71, floor - 0.27, 0.78, 3.95, 0.066)
+  w.ledge(0x353a43, w.len / 2, ledge, w.len, 0.19, 0.32, 0.14)
+  w.ledge(0x676f76, w.len / 2, roof - 0.21, w.len, 0.21, 0.56, 0.28)
+  return true
+}

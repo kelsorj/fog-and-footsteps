@@ -1,3 +1,4 @@
+import { townsendOffices, townsendPhoto } from './townsendOffices'
 import { hotelVia, kingGarage } from './kingHotel'
 import { garciaWarehouse, townsendBuilding } from './kingWarehouses'
 import { kingPatio, secondApartments } from './kingCorner'
@@ -1097,6 +1098,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        townsendOffices(batch, item, near, entry.owned) ??
         hotelVia(batch, item, near, entry.owned) ??
         kingGarage(batch, item, near, entry.owned) ??
         garciaWarehouse(batch, item, near, entry.owned) ??
@@ -1691,6 +1693,10 @@ function architecture(
       // Preserve the photographed extent without stretching it over a rooftop.
       const photoTop = persistent ? Math.min(item.top, photo.roof) : top
       const span = photo.roof - photo.bottom
+      if (name === '0006227-2' && townsendPhoto(w, name, photo.photo, base, floor, photoTop)) {
+        wallMaterial(batch, entry, name, photo, color)
+        continue
+      }
       const aligned = photo.recovery && !photo.cut && !persistent
         ? maskedEntry(w, name, photo.photo, base, floor, photoTop)
         : undefined

@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607011002',
+    image: 'townbrick',
+    title: '139 Townsend Street',
+    note: 'Six brick bays and balcony rails now frame the numbered canopy. Its exact position remains approximate.',
+    id: '0002604',
+    shot: '1713157012739154',
+  },
+  {
+    code: '060750607011002',
+    image: 'townsap',
+    title: '135 Townsend storefront',
+    note: 'Tall commercial glazing replaces the blue stucco and small windows.',
+    id: '0002920',
+    shot: '773820305152730',
+  },
+  {
+    code: '060750607011002',
+    image: 'townstairs',
+    title: '135 Townsend fire escapes',
+    note: 'Two fire escapes flank five pairs of steel windows. The roof details remain open.',
+    id: '0002920',
+    shot: '619896121178086',
+  },
+  {
+    code: '060750607011002',
+    image: 'townpaired',
+    title: 'Townsend driveway and windows',
+    note: 'The old wall image included part of the next building. A driveway and a repeated window pair fill the missing bay.',
+    id: '0006227',
+    shot: '794306886410093',
+  },
+  {
+    code: '060750607011002',
     image: 'viahotel',
     title: 'Hotel VIA on King',
     note: 'The tower rises above a glass corner and steps down at the rear. The rooftop enclosure is approximate.',

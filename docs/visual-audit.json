@@ -439242,6 +439242,276 @@
         "model": "12c37710b820f4722d7b130e91ea49227aad196d6176414c71d37524990bd63a",
         "note": "The garage identification panel is beside the hotel alley. Sign supports, hydrant and curb paint remain open."
       }
+    },
+    {
+      "id": "0002604",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "fd6836082a02dac3c3be64e7a16c17c0bb4f4d2ed3c59ee5c141162ad4503356",
+      "date": "2025-08-18",
+      "photo": "ffacf49c5cbaa5e7081386ceb0465f80d6da463ffaec8382768893520a7cd774",
+      "model": "ebc94942ccd1ea472d6d9e1cc3495a10405cfdbaf6edd1e9ebbb4f9c63291c3b",
+      "yaw": 0.5068835612956969,
+      "view": "Townsend Street between Second and Third (1315.74, 1590.02 m)",
+      "note": "Dark generic shops omitted the brick facade, canopy and railings at 139.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-hotelback0",
+        "model": "69b15d32e689adf519752d79ccc55627e8b606ee8cd6daccd1525b132bc580e9",
+        "note": "The red brick corner has dark storefront windows, a blue sign and narrow balconies. Inspect the alley setback and temporary signs."
+      }
+    },
+    {
+      "id": "0002604",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "27c2ebd82f3b17f4c177bfb789f5545b35cd3bee28180123ad6fafb09b4aca7a",
+      "date": "2025-08-18",
+      "photo": "c66ee1a17da2af37a4325ca4a7fae6dff0305cf183fa34e65c3eadc428d10513",
+      "model": "19ce4a0bb51e95608a014933aeb3a9637c160fee9c244d1d843510cc38b2d81f",
+      "yaw": 0.6208096428834123,
+      "view": "Townsend Street between Second and Third (1318.88, 1587.9 m)",
+      "note": "Dark generic shops omitted the brick facade, canopy and railings at 139.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-hotelback1",
+        "model": "3cf92e7272c0b143a7906758a62f4d0805d34f2449417b15e8d6cc310171c1ba",
+        "note": "The end window sits above a low brick sill below the cornice. Side-door and alley details remain open."
+      }
+    },
+    {
+      "id": "0002604",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "64e508624d8e8e7504aff029abb21edea20fa9b6058386e1927fcf9f2a80d61a",
+      "date": "2025-08-18",
+      "photo": "dfff45ab177d78f17c19892cabec130a02a1a7692bd848150bd7241efcdf600e",
+      "model": "7270081aed9f37b34445b9e1509cad25580161b43eda3a41e20da52d123d85f1",
+      "yaw": 0.8743994636028071,
+      "view": "Townsend Street between Second and Third (1325.06, 1583.67 m)",
+      "note": "Dark generic shops omitted the brick facade, canopy and railings at 139.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-hotelback2",
+        "model": "3a35ee00d5649a427900ad18aab4f3dea0794f066a44f5447bf1f35fcb06d3e5",
+        "note": "Canopy, doors and diagonal support return to the central area. Precise offset varies across the panoramas."
+      }
+    },
+    {
+      "id": "0002604",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "edd4de905f139eb48edc23713c3b7c66be4c515778a6d8bf4b6f11a3f3305a63",
+      "date": "2025-08-18",
+      "photo": "f246f30e093898cdead837a3edbddc93cf2ba9d90983fdda2a881927cfe90519",
+      "model": "295474bd3a2ae6244a9d86d3d6faa02d24624c3e66f40c2bef9eeaf988f95f12",
+      "yaw": 1.258667000173918,
+      "view": "Townsend Street between Second and Third (1334.09, 1577.42 m)",
+      "note": "Dark generic shops omitted the brick facade, canopy and railings at 139.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-hotelback3",
+        "model": "e8fd434b67dfb43a8b52c0fd202cc4eb333f65ea58c63b22d61086cf337d3a7b",
+        "note": "The 139 canopy sits over the third bay from the left. The panorama and model still differ in the apparent entry position."
+      }
+    },
+    {
+      "id": "0002604",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "874ba55fa7cfc03ffbdf2089887ef433cb0ca9fb5dff4c1e4b4e9c7ec2ead2f2",
+      "date": "2025-08-18",
+      "photo": "8f8a96463adb5bc495f77ec3325ca05441334be23b9d386e4548a5420e8f4691",
+      "model": "27282fc3dee5d4982578be81b3cc3eff95a015cff5ee331575fa83cec63e3bc8",
+      "yaw": 1.5665575125599427,
+      "view": "Townsend Street between Second and Third (1342.91, 1572.45 m)",
+      "note": "Dark generic shops omitted the brick facade, canopy and railings at 139.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-hotelback4",
+        "model": "f6fa94fc85f73211597899f402555d3062d593712bc483fec0b3d85fa62d19d4",
+        "note": "Dark rails run along the lowest row of upper windows. Confirm the boundary with the office next door."
+      }
+    },
+    {
+      "id": "0002604",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "8227ea5984fd05807931550d8d01fad413c51d145dca56fe5548e06e2b97bf28",
+      "date": "2025-08-18",
+      "photo": "f93bdcaea6050890fe60536ec4e40c91596c4e9db4621356872d81a5636be6b4",
+      "model": "85129782e08c3666c1cee746246bb6706b4bd6a38248c2f4a223bf7487057c5c",
+      "yaw": 0.898944004234545,
+      "view": "Townsend Street between Second and Third (1321.12, 1577.61 m)",
+      "note": "Dark generic shops omitted the brick facade, canopy and railings at 139.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-widebrick0",
+        "model": "1109e8aa2aa3865138704a31c1b729d56e7b978ef4fb8e11aca54e26a278c95e",
+        "note": "Six bays now line the brick front. The entry position is approximate and roof equipment is inferred from laser returns."
+      }
+    },
+    {
+      "id": "0002920",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "874ba55fa7cfc03ffbdf2089887ef433cb0ca9fb5dff4c1e4b4e9c7ec2ead2f2",
+      "date": "2025-08-18",
+      "photo": "58cf38e3e5aac87c92b09aebaef34ada9abc58f8b3ef2317209e862003c90883",
+      "model": "7784dfb8de1f5b89e077a5f1c5bbbeb170b7457f9c93c9c03da7ed86a8858825",
+      "yaw": 0.6432073875577261,
+      "view": "Townsend Street between Second and Third (1342.91, 1572.45 m)",
+      "note": "Purple apartments replaced the pale office with paired steel windows and two fire escapes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-townmid0",
+        "model": "324a960a56098e3df57db8c4fd664dcd8c1c2507f23bed2beeb4497d9cc8a6c8",
+        "note": "The east fire escape now sits over the right doorway. Door numbers, access signs and parking fixtures remain open."
+      }
+    },
+    {
+      "id": "0002920",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "775317be0b475a393a3ca962e5b4147b109fdeffdae9188d140c8621c57ad784",
+      "date": "2025-08-18",
+      "photo": "1cab96c731cfa9014445d0c679314c68dd5305ce3949961c872b87f0b82473ba",
+      "model": "133fe41269c7a3868faccf59c88460de557879944c782f05e3503cb0b9e0249a",
+      "yaw": 0.7705125663697193,
+      "view": "Townsend Street between Second and Third (1345.83, 1570.35 m)",
+      "note": "Purple apartments replaced the pale office with paired steel windows and two fire escapes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-townmid1",
+        "model": "a3505d3abe7ff44505a3f832abab7809a2a8a306880e398ecb22d98a9c9a9aae",
+        "note": "Five bays meet the paving below paired industrial windows. Confirm the bicycle rack and curb equipment."
+      }
+    },
+    {
+      "id": "0002920",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "b8f97b33467f30962e04fcb6418f788f22c5a04e5122e5f88444dbfe5660a6cb",
+      "date": "2025-08-18",
+      "photo": "df28dbaba750d3ba58adc0970b8d599e628ce8c2fc0bee8d5b5125b75ed23072",
+      "model": "4534db53153b8f1a0068b9b140d02af57826cec1f33a11f2a13b05ccc24a4051",
+      "yaw": 1.0317435997997102,
+      "view": "Townsend Street between Second and Third (1351.5, 1566.23 m)",
+      "note": "Purple apartments replaced the pale office with paired steel windows and two fire escapes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-townmid2",
+        "model": "62f26d00d5ff4e72d5d3d6e1445c4346c1e5a2f85f37434e628f72187ac3e882",
+        "note": "The SAP sign hangs over the central panes. Check glazing reflections and the exact position of the interior lighting."
+      }
+    },
+    {
+      "id": "0002920",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "86c3cd01f5df13995d404c429329b3ca0e8278ef6d3a9368201bc6a71da678f7",
+      "date": "2025-08-18",
+      "photo": "4376f8a2c8436836b64ebaa621050384aab870e28de6322e54d7654101146b85",
+      "model": "35d1d7029bc936cbb2cd8a3582a30fd65d192730b09349ed895238f0c213bed4",
+      "yaw": 1.3854448392843464,
+      "view": "Townsend Street between Second and Third (1359.79, 1560.19 m)",
+      "note": "Purple apartments replaced the pale office with paired steel windows and two fire escapes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-townmid3",
+        "model": "8d052dd1f4bd7e0db14101915added17493a51cc67cd7af0f9595b6b5f40b024",
+        "note": "Vents and a darker entry occupy the two left bays. Compare the entry setback and interior finishes again."
+      }
+    },
+    {
+      "id": "0002920",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "3c551a4b0b51998f88b950ea07574e0aaebaaa1a09b1e0beff2004ae0498adf1",
+      "date": "2025-08-18",
+      "photo": "0b6dbd046734421ddbefcdeb562a8b5e0bed030c5aa6503e9e483d97fff38d09",
+      "model": "741fc6ccc4c34a06da800399a02631c41fab3ff5b53d1a5462dd7154bfc96a8a",
+      "yaw": 1.4819764303460847,
+      "view": "Townsend Street between Second and Third (1362.47, 1558.24 m)",
+      "note": "Purple apartments replaced the pale office with paired steel windows and two fire escapes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-townmid4",
+        "model": "818223266db423495466bf2b4caea22284a7c6fd5753bec06bd3ab8304d13f6e",
+        "note": "The fire escapes bracket the facade. Confirm the stairs, railings and junction with the garage next door."
+      }
+    },
+    {
+      "id": "0002920",
+      "segment": "12657000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "7dc85e6e302bf736dbaa3c6de5147c698bed0dd9966733ad4ec44bf88b0f78e2",
+      "date": "2025-08-18",
+      "photo": "c6874bd2f956fa7c195bbc561d46085c145ef7729080d760690cbd202ab1a6ab",
+      "model": "efa2468a66a79fa058dd6c6b476eb3a1beb5a3f0c7e60bf91f5d2c6d65d49c49",
+      "yaw": 0.9923196831679728,
+      "view": "Townsend Street between Second and Third (1346.01, 1559.75 m)",
+      "note": "Purple apartments replaced the pale office with paired steel windows and two fire escapes.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-widesap0",
+        "model": "6dd6a2f6e9b0ca7a0a503ec45b9c38389530f1dd6cf5ec4f7dcbc079c148b426",
+        "note": "The paired steel windows, five lower bays and two fire escapes follow the opposite curb view. Roof details remain unconfirmed."
+      }
+    },
+    {
+      "id": "0006227",
+      "segment": "12656000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "5230d82ba87db34419086910356440a6b867dad975a99779a73a49d22741444a",
+      "date": "2025-08-18",
+      "photo": "4342d47fdbb494e2f61023fdbabfe47d9a8257141fd10c747f1155dce89d2f15",
+      "model": "153e6c1775e61226b5fd4af62b0c16b280140c5fcac4fa16e67089b629479ac5",
+      "yaw": 0.7231275184854875,
+      "view": "Townsend Street between Second and Third (1380.37, 1543.97 m)",
+      "note": "The wall image included the adjacent brick building and omitted the driveway and left windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-townend1",
+        "model": "52ec65bf38a0e2d4ce6c40bb81517a194cd1a32b5b61c9afda0319fcdb37bd67",
+        "note": "The adjacent brick wall no longer stretches onto the last quarter of the facade. The doorway, street pole and small plaque need checking."
+      }
+    },
+    {
+      "id": "0006227",
+      "segment": "12656000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "232462dafc79e05d445113e4926c5785bf6fd2537bea1c19775cc3356951a180",
+      "date": "2025-08-18",
+      "photo": "bf1a9de6453cda126029236947ca35af006ff82996eabf01104d9f5b412b14da",
+      "model": "1a81b50cbf47a98be777194a5b6a84d2a8ffc64026a48b133c030301692b51ac",
+      "yaw": 0.9568960510688397,
+      "view": "Townsend Street between Second and Third (1385.67, 1540.11 m)",
+      "note": "The wall image included the adjacent brick building and omitted the driveway and left windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-townend2",
+        "model": "e83a5cd1a539d902c2deb9d059d0fad46abc74c18db213f675802cfb65e01ea0",
+        "note": "A modeled driveway restores the missing left bay. Check threshold, door recess and actual driveway depth."
+      }
+    },
+    {
+      "id": "0006227",
+      "segment": "12656000",
+      "baseline": "7bdcbc0ffb49949c0a91cd4269d2356884f73e06",
+      "source": "d21253b10b515c180e1eb8925412d779ee4d2997c7b86bf1413d2cfeda45f5de",
+      "date": "2025-08-23",
+      "photo": "002fd007b3dfbb59646c7d5e1ad135293f1e5ef44326ba99da50ff2054a9fdfd",
+      "model": "30e5e31c4b66232b7940f3bcb575cdd3ff2d8dd068bed62dd46d94b0d8f1fafd",
+      "yaw": 0.6392666636501356,
+      "view": "Townsend Street between Second and Third (1372.24, 1540.88 m)",
+      "note": "The wall image included the adjacent brick building and omitted the driveway and left windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-wideend0",
+        "model": "4430b487106208e0094c24a3a99bfbf13c05b9c68f7782c4da5b6507c1b5765c",
+        "note": "The upper wall now spans three paired window groups. The left pair reuses the adjacent panes and remains approximate."
+      }
     }
   ]
 }
