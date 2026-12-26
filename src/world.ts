@@ -1,3 +1,5 @@
+import { townsendRack } from './townsendBikes'
+import { townsendTowers } from './townsendTowers'
 import { paintSecondBikeLane, secondPlatform } from './secondPlatform'
 import { secondLofts } from './secondLofts'
 import { merkado } from './merkado'
@@ -1092,6 +1094,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        townsendTowers(batch, item, near) ??
         secondLofts(batch, item, near) ??
         townsendArches(batch, item, near) ??
         townsendCorner(batch, item, near, entry.owned) ??
@@ -2736,6 +2739,7 @@ export class CityWorld {
       for (const part of davisCourt(b, near))
         if (near) block.colliders.push(this.player.wall(part.p, part.base, part.top))
     }
+    if (near && key === '5_6') townsendRack(b)
     if (near && key === '5_5') {
       stanfordSign(b)
       block.colliders.push(...secondPlatform(b, this.player))

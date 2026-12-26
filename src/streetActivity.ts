@@ -1,3 +1,4 @@
+import { rackSize, townsendSlot, townsendStation } from './townsendBikes'
 import type { CityWorld } from './world'
 import * as T from 'three'
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
@@ -143,6 +144,17 @@ export class StreetActivity {
     for (const b of data.bikes ?? []) {
       if ((x - b.point[0]) ** 2 + (z - b.point[1]) ** 2 > 140 ** 2) continue
       if (/^virtual station/i.test(b.name)) continue
+      if (b.id === townsendStation) {
+        if (b.rent) {
+          const count = Math.min(rackSize, b.bikes)
+          for (let i = 0; i < count; i++) {
+            const slot = townsendSlot(Math.floor(i * rackSize / count))
+            this.pose.makeRotationY(slot.yaw).setPosition(slot.x, at(slot.x, slot.z) + 0.035, slot.z)
+            put(this.bike)
+          }
+        }
+        continue
+      }
       const key = b.point.join(',')
       const a = this.locations.get(key) ?? world.bikeCurb(b.point)
       if (!a) continue

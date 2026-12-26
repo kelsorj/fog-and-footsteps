@@ -438612,6 +438612,150 @@
         "model": "7ab1a8459104c5cbb97df1dc35d7cc9f0f325e8269efe0d0f09c8d2cb9d439fb",
         "note": "The long brick frontage steps back behind a two-storey corner on the Townsend approach. Signal hardware and street furniture remain open."
       }
+    },
+    {
+      "id": "0000294",
+      "segment": "12655000",
+      "baseline": "653923ad276a5f900bcc4fd6c0eb40858b8c084c",
+      "source": "594acdeab5fc5c9fcbd4ea35fe489c7dfc64b2ed3a82fd11285839a1aa3c15fc",
+      "date": "2025-08-23",
+      "photo": "70df313ed2028e99ab9f9ba02e3260eb1a8752d907acaee141953cd8a04a05f4",
+      "model": "16b2caa9e1f1895adb94de089d085870e08ec0eae333e66a688de5cf34e0d9b0",
+      "yaw": 0.2625610561575331,
+      "view": "East corner of Second at Townsend (1410.47, 1495.55 m)",
+      "note": "The single grey facade missed the taller towers, stacked balconies and brick base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-eastwide",
+        "model": "0db9561bbd08b32c47660bbabdec76d4fbbb7e6c8bc81a0e784cd0b0f1340c14",
+        "note": "The central corner now steps down from the two high wings. The shapes of the bay projections and balcony recesses are approximate."
+      }
+    },
+    {
+      "id": "0000294",
+      "segment": "12655000",
+      "baseline": "653923ad276a5f900bcc4fd6c0eb40858b8c084c",
+      "source": "8601f67752c7409e5ff4b22b2d7455c57c848e55b59f9c31af5356e51435cc4b",
+      "date": "2025-08-18",
+      "photo": "e930241a08671d67784d829960e1e34a71e887e750f7e58df829e35fc572de96",
+      "model": "47a06d870da54a249afa6ea1cc840be76364bbbdc5f885cd932fa8dc223a18db",
+      "yaw": 0.1750602471067289,
+      "view": "East corner of Second at Townsend (1421.97, 1505.26 m)",
+      "note": "The single grey facade missed the taller towers, stacked balconies and brick base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-eastturn",
+        "model": "68595545f89c8ddcf60f8d44b6a28b2c9dedc59f349dff36e5aa4d498ba544e4",
+        "note": "The diagonal corner has stacked dark balconies, a framed shop entrance and brickwork. The 39 bike docks now occupy the curb lane. Traffic lights still need review."
+      }
+    },
+    {
+      "id": "0000294",
+      "segment": "12655000",
+      "baseline": "653923ad276a5f900bcc4fd6c0eb40858b8c084c",
+      "source": "d25c2133d292b736e21c51d1d1a018d5f8e9ddab5dd6b8caad29ed718bfea116",
+      "date": "2025-08-22",
+      "photo": "22d27f5399551dbcc21ca4b3d12ffda09242038a032e1b6017e3391c6a117e16",
+      "model": "83985667e2c769f60997bfd35a262f0ea66914a5db7ccc0fb7f1694e572fff00",
+      "yaw": -0.1909458961029177,
+      "view": "East corner of Second at Townsend (1440.56, 1528.33 m)",
+      "note": "The single grey facade missed the taller towers, stacked balconies and brick base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-eastalong",
+        "model": "89ff7055d77ca0d0f167b5e2d959e420956ae47d3fbfe6ae9cb40273824e8e26",
+        "note": "Raised entries, railings and tall framed glazing now line Second. The exact sequence of bay windows, stairs and trees is unresolved."
+      }
+    },
+    {
+      "id": "0000294",
+      "segment": "12655000",
+      "baseline": "653923ad276a5f900bcc4fd6c0eb40858b8c084c",
+      "source": "81d0b7f5d6967b04ef93ee9e3bca64510a11ac78151956b72b8431fa2fedd63b",
+      "date": "2025-08-22",
+      "photo": "bae15fd6004016607c4291da8823d832c1e2b05317b438bb2ec8a8b99ca5c7bb",
+      "model": "71e4f6f7901309bd870e8fcd640a5efa3c7c8c052c855cd6248aaa07ef19d644",
+      "yaw": -0.9050860421619104,
+      "view": "East corner of Second at Townsend (1461.85, 1558.94 m)",
+      "note": "The single grey facade missed the taller towers, stacked balconies and brick base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-eastside",
+        "model": "a9f07da66da0ce04b95fc416c3fe413efb364d49d264aff3e2b4172672997061",
+        "note": "A masonry terrace with rails replaces the plain low windows. Street trees obscure the entrances and exact dimensions."
+      }
+    },
+    {
+      "id": "0000294",
+      "segment": "12655000",
+      "baseline": "653923ad276a5f900bcc4fd6c0eb40858b8c084c",
+      "source": "379da310797ecb28e087c9dc6358ecc5e4dfdde5c9e378a436156f2b28959457",
+      "date": "2025-08-18",
+      "photo": "034c441f6e5c0bba27d848d0051647cde556db2bdaf3dabfdcab37f41855ea92",
+      "model": "332e75922010982a900d81ebf422cb456323dfbe7945c7531dc957b70d9d02cb",
+      "yaw": -1.431243866739405,
+      "view": "East corner of Second at Townsend (1483.68, 1591.47 m)",
+      "note": "The single grey facade missed the taller towers, stacked balconies and brick base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-eastend",
+        "model": "be93f1a4c75eb978d35bc1a4fee0388c2208f35f9102fac00d5ffe2a7b7afbde",
+        "note": "Both returns now include a raised brick base and framed residential windows. The planting, corner fence and curb markings need review."
+      }
+    },
+    {
+      "id": "0000294",
+      "segment": "12655000",
+      "baseline": "653923ad276a5f900bcc4fd6c0eb40858b8c084c",
+      "source": "9cc60963d16a71094cc878578b2422f1502817f448d35fc890f2b6e15511b756",
+      "date": "2025-08-18",
+      "photo": "df86c0618e6deba422547487e856f8e88155ed53c818a2a71958b24fa3357cfd",
+      "model": "d8599dc66d95a6f822d291fabaee3cae38c1b3039a54c411457c15c8b005c1e4",
+      "yaw": 0.5514913473106737,
+      "view": "East corner of Second at Townsend (1449.67, 1490.73 m)",
+      "note": "The single grey facade missed the taller towers, stacked balconies and brick base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-eastdoor",
+        "model": "ac0fd73485c78b56010b557c89bcf90359cf4f7fc9d30b09de81ec20831279c3",
+        "note": "The Townsend side has dark shop windows below pale brick bands. Angled parking, trees, and individual signs remain open."
+      }
+    },
+    {
+      "id": "0000294",
+      "segment": "12655000",
+      "baseline": "653923ad276a5f900bcc4fd6c0eb40858b8c084c",
+      "source": "a524aa39a9a8fd05804291d3c33730d088cffe4ac6df6486d228f5e12cce1be6",
+      "date": "2025-08-18",
+      "photo": "697e22b4b0534edf9f0e9ebc60e5d374db2e38245fa1ce0ac281b2d7854d47c6",
+      "model": "9a82e39b896b6b7c5d4ca1a97272fc960103be129cbd1cc833da9becb35646f5",
+      "yaw": 1.0709370872991681,
+      "view": "East corner of Second at Townsend (1469.37, 1472.9 m)",
+      "note": "The single grey facade missed the taller towers, stacked balconies and brick base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-eastrow",
+        "model": "192f58b13a16add041b9b96117159389edcbafb2d153cc9be0943d39f7523480",
+        "note": "Garage and ventilation bays now break up the Townsend wall. Service door and exact louver positions remain open."
+      }
+    },
+    {
+      "id": "0000294",
+      "segment": "12655000",
+      "baseline": "653923ad276a5f900bcc4fd6c0eb40858b8c084c",
+      "source": "d8c4995315ca11b162cf9cd52941e9d1163630aaf130d67f1c0bdc355175bbed",
+      "date": "2025-08-18",
+      "photo": "1af6aac35564fe832e8418b822c0bdbd3b226e32cd385f8ec086fbae00a5deb9",
+      "model": "85dbd442026856e0a16d25b9fa17723e508ad495476028e7c4c80b4a2a189061",
+      "yaw": 1.582432729405106,
+      "view": "East corner of Second at Townsend (1494.75, 1453.55 m)",
+      "note": "The single grey facade missed the taller towers, stacked balconies and brick base.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-eastlast",
+        "model": "d518cc8485b018bfbaef3a0b5e9e02c51b8d796214696cdaec921a2c0d6d746a",
+        "note": "Paired overhead doors and stacked balconies now face Townsend. The end wall and service entrance dimensions remain uncertain."
+      }
     }
   ]
 }

@@ -97,3 +97,24 @@ test('northbound Second leaves the platform and bike bypass clear', async () => 
   }
   assert.ok(seen)
 })
+
+test('parking and through traffic on Second clear the entire Townsend bike station', async () => {
+  const { CarFlow } = await import('../src/carFlow.ts')
+  const rows = read('world/car-roads')
+  const [, , , path, spaces] = rows.find(([id]) => id === 148000)
+  assert.deepEqual(path[0], [x, z])
+  assert.ok(spaces.every(s => s > 0 || s < -460))
+  assert.ok(spaces.some(s => s > 0 && s < 460) && spaces.some(s => s < 0))
+  const flow = new CarFlow(rows)
+  let seen = false
+  for (let i = 0; i < 300; i++) {
+    const { moving } = flow.tick(0.1, 1446, 1532, 480, false, false, [], i === 0)
+    for (const car of moving) {
+      const [u, v] = local(car.x, car.z)
+      if (v < 19 || v > 43 || u < 0 || u > 9.5) continue
+      assert.ok(u + 1.25 < 5.5, [u, v].join())
+      seen = true
+    }
+  }
+  assert.ok(seen)
+})

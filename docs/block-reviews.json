@@ -607,9 +607,9 @@
     "open": "Check the west elevation and service entrances. Signals, red lane markings and crossings need further work."
   },
   "060750607011000": {
-    "name": "Oracle Park at Second and King",
-    "checked": "Compared curb profiles and crossing bands at city node 23589000. Checked both directions of traffic across the tile seam.",
-    "open": "Verify signals, turn signs, the rail platform and the remaining frontage on foot.",
+    "name": "Second from Townsend to King",
+    "checked": "Compared curb profiles and crossing bands at city node 23589000. Checked both directions of traffic across the tile seam. Compared eight street views at Townsend and matched the stepped roofs, brick frontage and 39 bike docks to the survey and station inventory.",
+    "open": "Verify signals, turn signs, the rail platform and the remaining frontage on foot. Confirm service openings, courtyard, balcony depths, individual stairs, signs, trees and parking angles.",
     "evidence": "https://data.sf.gov/resource/gmfx-8h6i.json?cnntext=23589000"
   },
   "060750102021004": {

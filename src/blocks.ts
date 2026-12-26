@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607011000',
+    image: 'eastwide',
+    title: 'Towers east of Second',
+    note: 'Two taller wings rise behind the lower corner. A single flat roof previously covered the site.',
+    id: '0000294',
+    shot: '1316216636740797',
+  },
+  {
+    code: '060750607011000',
+    image: 'eastturn',
+    title: 'Townsend bike station',
+    note: 'The corner now has stacked balconies and 39 docks. Live bicycles appear in the game when current counts are available.',
+    id: '0000294',
+    shot: '31258234280457879',
+  },
+  {
+    code: '060750607011000',
+    image: 'eastalong',
+    title: 'Second Street terraces',
+    note: 'Steps, raised terraces and railings now sit below tall windows and pale frames.',
+    id: '0000294',
+    shot: '2746718555719352',
+  },
+  {
+    code: '060750607011000',
+    image: 'eastrow',
+    title: 'Townsend service frontage',
+    note: 'The shop windows give way to ventilation grilles and two garage doors.',
+    id: '0000294',
+    shot: '1776584729890791',
+  },
+  {
     code: '060750615021001',
     image: 'loftcorner',
     title: 'Second at Townsend',

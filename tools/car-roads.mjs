@@ -115,6 +115,8 @@ function parking(path, w, limit, cnn, outer) {
     { length: limit },
     (_, i) => spaces[Math.floor(((i + (cnn % 97) / 97) * spaces.length) / limit)],
   )
+  // Allow for the length of a parked car at the south end of the bike rack.
+  if (cnn === 148000) return capped.filter(d => d > 0 || d < -460)
   return cnn === 147000 ? capped.filter(d => d > 0 || Math.abs(d) / 10 < run - 92) : capped
 }
 const roads = new Map()

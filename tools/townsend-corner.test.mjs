@@ -15,6 +15,9 @@ const { townsendArches } = await server.ssrLoadModule('/src/townsendArches.ts')
 const { merkado } = await server.ssrLoadModule('/src/merkado.ts')
 const { secondLofts } = await server.ssrLoadModule('/src/secondLofts.ts')
 const { secondPlatform } = await server.ssrLoadModule('/src/secondPlatform.ts')
+const { townsendTowers } = await server.ssrLoadModule('/src/townsendTowers.ts')
+const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModule('/src/townsendBikes.ts')
+const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
 const batch = () => new Batch({ at: () => 5.35 }, {})
 
@@ -116,5 +119,47 @@ test('Second boarding island and shelter fit between traffic and the bicycle byp
   for (let i = 0; i < xyz.length; i += 3) {
     const u = 0.81 * (xyz[i] - 1422.06) - 0.586 * (xyz[i+2] - 1510.91)
     assert.ok(u > 4.5 && u < 6.84, String(u))
+  }
+})
+
+test('east corner retains the court and both measured high wings at both distances', () => {
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0000294')
+  assert.equal(townsendTowers(batch(), lot, true), undefined)
+  assert.equal(townsendTowers(batch(), { ...site, p: site.p.slice(1) }, true), undefined)
+  for (const near of [true, false]) {
+    const b = batch()
+    const parts = townsendTowers(b, site, near)
+    assert.deepEqual(parts[0].p, site.p)
+    const roofAt = (u, v) => Math.max(...parts.filter(({ p }) =>
+      contains(p, 1441.52 + 0.81 * u + 0.586 * v, 1510.16 - 0.586 * u + 0.81 * v)
+    ).map(r => r.top))
+    assert.equal(roofAt(12, 13), 30.78)
+    assert.equal(roofAt(40, 5), 45.32)
+    assert.equal(roofAt(4, 50), 48.48)
+    assert.equal(roofAt(47, 46), -Infinity)
+    assert.equal(roofAt(20, 60), 55)
+    let triangles = 0
+    for (const surface of b.surfaces.values()) {
+      assert.ok(surface.xyz.every(Number.isFinite))
+      triangles += surface.index.length / 3
+    }
+    assert.ok(triangles < (near ? 9000 : 1900), String(triangles))
+  }
+})
+
+test('the 39 fixed docks on Second get live bikes without a duplicate rack or kiosk', async () => {
+  const { Scene } = await import('three')
+  const b = batch()
+  townsendRack(b)
+  assert.equal(Array.from(b.instances.values()).reduce((n, group) => n + group.matrices.length / 16, 0), 39 * 4 + 3)
+  const scene = new Scene()
+  const activity = new StreetActivity(scene)
+  const { x, z } = townsendSlot(19)
+  for (const [bikes, rent, expected] of [[7, true, 7], [43, true, 39], [9, false, 0], [0, true, 0]]) {
+    const station = { id: townsendStation, point: [x, z], name: '2nd St at Townsend St', bikes, rent }
+    activity.tick({ bikes: [station] }, { workSites: [] }, x, z, { terrain: { at: () => 5 } }, true, true)
+    assert.equal(scene.getObjectByName('dock').count, 0)
+    assert.equal(scene.getObjectByName('kiosk').count, 0)
+    assert.equal(scene.getObjectByName('bike').count, expected)
   }
 })
