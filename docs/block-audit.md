@@ -204,6 +204,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Mission Bay housing and Gene Friend Way | 1,605 | 0 | Checked 17 views from three sides and the paired steel sculptures. Removed the non-vehicular connection from both road tiles. |
 | 1700 Owens at 16th | 1,605 | 0 | Rechecked three views along 16th against the glazed corner, loading deck and entrance. |
 | Diller Building on Third | 1,605 | 0 | Compared 17 Third Street views, including both corners. Checked the roof steps and projected upper floors. |
+| Second and Townsend | 1,605 | 0 | All four crosswalks adjusted and both curb directions passed. Rechecked 101 Townsend in six views. The roof, entrance recess, service lane and signal arms remain open. |
 
 ## Diller Building on Third
 

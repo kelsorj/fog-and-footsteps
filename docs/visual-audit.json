@@ -438126,6 +438126,114 @@
         "model": "2bd85cd44e5259933e583f82ad5981cb19a0d0329f80a1d3f3ad74b5160c60ea",
         "note": "The stepped roof replaces a generic block. The west facade and equipment need other viewpoints."
       }
+    },
+    {
+      "id": "0002572",
+      "segment": "148000",
+      "baseline": "4167789fb00686fc919d3e1525545add32011b51",
+      "source": "fe72db4e035dddb946e87b9cf2b813d3c91c94c6e4b297ae78196b4297eadda3",
+      "date": "2025-08-23",
+      "photo": "52dfd052b13b79cb28376d0eb048117963fcd583e1631c39eeed05b81b8e5794",
+      "model": "fbb2d696377015e001226729b9c561e82476958fea035f84677b88b587dac1a6",
+      "yaw": 0.81372090714395,
+      "view": "101 Townsend from Townsend (1394.82, 1524.41 m)",
+      "note": "Four residential floors with small windows replaced the three-storey industrial corner and the two glazed loading doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bay",
+        "model": "d6778c7ba259a0cdd8ed1a504e483eb06ab8017bad73cec4912ab312f5e4d6ed",
+        "note": "The entrance and address now sit at the west end below two levels of broad steel windows. The entrance recess is approximate."
+      }
+    },
+    {
+      "id": "0002572",
+      "segment": "148000",
+      "baseline": "4167789fb00686fc919d3e1525545add32011b51",
+      "source": "24267edc037ee4498421f45ae61aacb88534635ce0c96220181f2d446289c67b",
+      "date": "2025-08-18",
+      "photo": "f32c88445aa34d247d255f7dfdc64337a32ff2b685953c6c7917e715383a3a38",
+      "model": "3bb075b166cc6b84104d9c734dbe5ae304bba66d28643a0460901aeccff8b31c",
+      "yaw": 1.1693349335935912,
+      "view": "101 Townsend from Townsend (1404.94, 1516.88 m)",
+      "note": "Four residential floors with small windows replaced the three-storey industrial corner and the two glazed loading doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-industrial",
+        "model": "30d217de21a110699fcd927d77af1912ff6650eea5e820759f72cca9ed62e3f3",
+        "note": "Four bays on each upper floor match the industrial frontage. The dark plinth and entrance canopy are present. Storefront details remain approximate."
+      }
+    },
+    {
+      "id": "0002572",
+      "segment": "148000",
+      "baseline": "4167789fb00686fc919d3e1525545add32011b51",
+      "source": "ea91ac66e133252bbd21bb6652f1b6754631d3b22f58a4f3981dd9c1471ae6a0",
+      "date": "2025-08-22",
+      "photo": "15e0d8fb17d2551b1dd6917db24c7e39182447b694a25cab47df46b6a45d13df",
+      "model": "c555394ad226b8181268208418698106ff0cede2f563e03b09dfe78703e78a98",
+      "yaw": 1.8272610125523214,
+      "view": "101 Townsend from the intersection (1429.07, 1511.6 m)",
+      "note": "Four residential floors with small windows replaced the three-storey industrial corner and the two glazed loading doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-end",
+        "model": "8a971e2c85bb92fc03189bd28691bb672cc4d5d5a1c3f4e74c89e980dda7ff51",
+        "note": "Checked the three-floor silhouette, corner blade and different window spacing along Second and Townsend. Signal arms are missing."
+      }
+    },
+    {
+      "id": "0002572",
+      "segment": "148000",
+      "baseline": "4167789fb00686fc919d3e1525545add32011b51",
+      "source": "41ee2a138b7e9438a87f91dd4694e9de33cf3fe6305b37b039c027114d5dd2cb",
+      "date": "2025-08-22",
+      "photo": "98802626b2818e50fa6afd1f1d3320059280568712afb15652d42e82e73980d6",
+      "model": "51956b31c1d324c6d56d451200f3e5234fe63591372ff217d08a618238e31d1b",
+      "yaw": 2.5943348737710266,
+      "view": "101 Townsend from Second (1444.7, 1534.34 m)",
+      "note": "Four residential floors with small windows replaced the three-storey industrial corner and the two glazed loading doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-second",
+        "model": "68b98ed4277943a8ecc307ce2827e41e5416e6694f8beaf04d69dc8ac7b9e665",
+        "note": "The midblock elevation has broad multipane industrial windows instead of apartment windows. Trees and glazing still differ."
+      }
+    },
+    {
+      "id": "0002572",
+      "segment": "148000",
+      "baseline": "4167789fb00686fc919d3e1525545add32011b51",
+      "source": "1cdf60801f3fc1337acd5d58a87c9bc0828d63e26ae002820aae590c94d5b974",
+      "date": "2025-08-22",
+      "photo": "8a0d62791102de4752bf95b7641757bbdcc533ec11db834e04be943ef38aeec9",
+      "model": "2675bf0fac28e64e6b6391d2a3f2d8107e898c4977bfdd3e08707023186ea4a4",
+      "yaw": -3.082207349741855,
+      "view": "101 Townsend from Second (1457.18, 1552.27 m)",
+      "note": "Four residential floors with small windows replaced the three-storey industrial corner and the two glazed loading doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-side",
+        "model": "c979a9dd93c5ec0ce4b8549c29e7bec66af4393ebc1d2b4430fe00f7f2f0e1a0",
+        "note": "The two pale glazed loading doors, yellow posts and lane gate are in place. The adjoining building still differs."
+      }
+    },
+    {
+      "id": "0002572",
+      "segment": "148000",
+      "baseline": "4167789fb00686fc919d3e1525545add32011b51",
+      "source": "20737fe1933a3e3f40d30f33d4db9d292fc74ece96a2626d6228f71083c42b9d",
+      "date": "2025-08-22",
+      "photo": "e9f5e2ef6037b678ffaf425ed18569f26380c55155796727ff9b22630e59acf9",
+      "model": "ce4ae869df809e40aa14ffb25b604494e83b9b1fd1b6f6695af072c506761c0e",
+      "yaw": -2.8251578319359756,
+      "view": "101 Townsend from Second (1466.49, 1565.55 m)",
+      "note": "Four residential floors with small windows replaced the three-storey industrial corner and the two glazed loading doors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-southend",
+        "model": "96ebd0f07a296300004458ab7bf6de203e994f151abce42d86db6a8e79c4030f",
+        "note": "The long elevation now ends at the gated lane with two loading doors. Its return and the towers behind still need review."
+      }
     }
   ]
 }

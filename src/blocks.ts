@@ -20,6 +20,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607011002',
+    image: 'townsendend',
+    title: '101 Townsend',
+    note: 'Three floors with steel sash windows replace the four-storey apartment façade. The corner banner and entrance canopies are visible from the intersection.',
+    id: '0002572',
+    shot: '784687444012024',
+  },
+  {
+    code: '060750607011002',
+    image: 'townsendside',
+    title: 'Second Street loading doors',
+    note: 'Two glazed loading doors, protective posts and a steel gate line Second. The adjacent tower and trees still need review.',
+    id: '0002572',
+    shot: '3014574695380087',
+  },
+  {
+    code: '060750607011002',
+    image: 'townsendindustrial',
+    title: 'Townsend entrance',
+    note: 'Four wide window bays line each upper floor. The address and entrance canopy are now at the west end. The recess depth is approximate.',
+    id: '0002572',
+    shot: '1280588603728112',
+  },
+  {
+    code: '060750607011002',
     image: 'secondtownsend',
     title: 'Second and Townsend',
     note: 'The crossing on the King Street side now spans the road. Both curbs widen gradually toward King. Surveyed curb within one metre of the game rose from 86.6% to 97.8%.',
