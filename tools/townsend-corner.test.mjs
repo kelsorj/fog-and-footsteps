@@ -21,7 +21,7 @@ const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModu
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
-const { townsendOffices, townsendPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
+const { townsendOffices, townsendPhoto, northTownsendPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
 const { king188, kingArcade, baseballCorner, thirdKingSignal, paintThirdKing } = await server.ssrLoadModule('/src/kingThird.ts')
 const { hotelVia, kingGarage } = await server.ssrLoadModule('/src/kingHotel.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
@@ -440,4 +440,20 @@ test('Third bicycle crossing connects to the lane before the corner', () => {
   paintThirdTownsend({save(){},restore(){},translate(){},rotate(){},fillRect(...r){ paint.push(r) }})
   assert.equal(paint.filter(r => r[3] === 1.88 && r[2] > 3).length,5)
   assert.ok(paint.some(([x,y,w,h]) => x < 7.25 && x+w >= 9.23 && y < 9.6 && y+h > 9.6))
+})
+
+test('north Townsend garage images omit neighbouring walls and reach grade', () => {
+  for (const [key,source,left,x,z,endX,endZ] of [
+    ['0002044-2','1713157012739154',0.23,1305.81,1578.15,1318.5,1569],
+    ['0003021-0','3648978492073464',0.11,1320.23,1568.8,1336.91,1555.82],
+  ]) {
+    const b = batch(), w = new Wall(b,x,z,endX,endZ)
+    assert.equal(northTownsendPhoto(w,key,'new photo',7,17),false)
+    assert.equal(b.surfaces.size,0)
+    assert.ok(northTownsendPhoto(w,key,source,7,17))
+    const { uv, xyz } = b.surfaces.get(key)
+    assert.ok(uv.every((v,i) => v >= (i%2 ? 0.12 : left) && v <= 1))
+    assert.ok(Math.min(...xyz.filter((_,i) => i%3 === 1)) < 7)
+    checkBudget(b,32,3)
+  }
 })

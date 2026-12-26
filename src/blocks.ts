@@ -19,6 +19,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750615022010',
+    image: 'northgrid',
+    title: 'Townsend garage bays',
+    note: 'Four upper bays replace a repeated neighboring arch. The garage doors reach sidewalk level.',
+    id: '0002044',
+    shot: '2169146946902505',
+  },
+  {
+    code: '060750615022010',
+    image: 'northpier',
+    title: 'The garage return',
+    note: 'The narrow wall now has a solid face beside a modeled fourth entrance.',
+    id: '0002044',
+    shot: '1713157012739154',
+  },
+  {
+    code: '060750615022010',
+    image: 'northparking',
+    title: 'Parking entrance',
+    note: 'The side door opens at sidewalk level and the wall starts at the garage corner.',
+    id: '0003021',
+    shot: '24886205164330821',
+  },
+  {
+    code: '060750615022010',
+    image: 'northmetal',
+    title: 'Metal siding on Townsend',
+    note: 'The road-facing windows now sit above the sidewalk without the false concrete base.',
+    id: '0003021',
+    shot: '765393912804975',
+  },
+  {
     code: '060750607011002',
     image: 'hotelcorner',
     title: 'Third and Townsend',

@@ -153,3 +153,33 @@ export function townsendPhoto(w: Wall, name: string, photo: string, base: number
   w.ledge(0x676f76, w.len / 2, roof - 0.21, w.len, 0.21, 0.56, 0.28)
   return true
 }
+
+// The north side garage photos include the adjoining building on the left
+// and parked cars at the bottom. Anchor the retained door panels at grade.
+export function northTownsendPhoto(w: Wall, name: string, photo: string, floor: number, roof: number) {
+  const grid = name === '0002044-2' && photo === '1713157012739154' && w.x === 1305.81 && w.z === 1578.15
+  const parking = name === '0003021-0' && photo === '3648978492073464' && w.x === 1320.23 && w.z === 1568.8
+  if (!grid && !parking) return false
+  const y = floor - 0.16
+  const h = roof - y
+  if (grid) {
+    const span = w.len * 0.75
+    const tint: [number,number,number] = [1.35,1.73,1.06]
+    w.face(name,tint,0,y,span,h,0.052,[0.237,0.129,0.991,1])
+    // The camera stopped at the third bay. Repeat the upper grid once
+    // and model the narrower pedestrian entry visible from the east.
+    const split = y + h * 0.455
+    w.face(name,tint,span,split,w.len-span,roof-split,0.052,[0.751,0.525,0.991,1])
+    w.face('flat',0x827c75,span,y,w.len-span,split-y,0.049)
+    w.face('flat',0x232528,span+1.06,y,1.94,2.99,0.074)
+    w.face('flat',0x939593,span+2,y,0.052,2.99,0.091)
+    for (let j=0;j<4;j++) w.face('flat',0x364049,span+0.3+j*0.87,split-1.18,0.72,0.83,0.075)
+    w.ledge(0x49494a,w.len/2,y+h*0.437,w.len,0.16,0.4,0.18)
+    for (const x of [span+1.85,span+2.22]) w.ledge(0xaea99c,x,y+1.38,0.045,0.56,0.12,0.15)
+  } else {
+    w.face(name,[1.54,1.56,1.62],0,y,w.len,h,0.052,[0.12,0.145,1,1])
+    w.ledge(0x424647,w.len/2,y+h*0.502,w.len,0.12,0.29,0.12)
+    w.ledge(0x414448,w.len*0.235,y+h*0.385,0.11,1.97,1.53,0.74)
+  }
+  return true
+}

@@ -1,6 +1,6 @@
 import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
 import { king188, baseballCorner, kingArcade, paintThirdKing } from './kingThird'
-import { townsendOffices, townsendPhoto } from './townsendOffices'
+import { northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
 import { hotelVia, kingGarage } from './kingHotel'
 import { garciaWarehouse, townsendBuilding } from './kingWarehouses'
 import { kingPatio, secondApartments } from './kingCorner'
@@ -1655,6 +1655,12 @@ function architecture(
       w = new Wall(batch, ...a, ...end),
       l = w.len
     if (l < 0.04) continue
+    // The short return between the two Townsend garages is a solid pier.
+    if (id === '0002044' && i === 3 && a[0] === 1318.5 && a[1] === 1569 && l < 1.8) {
+      w.face('flat', 0xa5a29b, 0, base, l, top - base)
+      w.ledge(0x736e69, l/2, top-0.14, l, 0.28, 0.26)
+      continue
+    }
     if (duneWall(w, id, i, base, top)) continue
     if (stationWall(w, id, i, base, top)) continue
     const name = id + '-' + i,
@@ -1712,7 +1718,8 @@ function architecture(
       // Preserve the photographed extent without stretching it over a rooftop.
       const photoTop = persistent ? Math.min(item.top, photo.roof) : top
       const span = photo.roof - photo.bottom
-      if (name === '0006227-2' && townsendPhoto(w, name, photo.photo, base, floor, photoTop)) {
+      if ((name === '0006227-2' && townsendPhoto(w, name, photo.photo, base, floor, photoTop)) ||
+          northTownsendPhoto(w, name, photo.photo, floor, photoTop)) {
         wallMaterial(batch, entry, name, photo, color)
         continue
       }

@@ -440070,6 +440070,114 @@
         "model": "1db1aee0d8015dcdcee8981a9a6e4dfb0ef16018a101375977fbe717d059a985",
         "note": "Glazed bays rise above a pale band and the sandwich shop. Check the upper planters and trim."
       }
+    },
+    {
+      "id": "0002044",
+      "segment": "12657000",
+      "baseline": "d4cd701441f67edb3d9ada97b87d5ad52bf77830",
+      "source": "69b954e0c0ffdc3c6a835854de7a48cdd001f81147719dbb67bb685504447fda",
+      "date": "2025-08-23",
+      "photo": "12ac76e42857fda85573315375b8fb475165f6c5341852ac7d45d547aab3d370",
+      "model": "adc20a582978d744981855854d1e8e86d2e12714148cc59cab5b9370cb9c302f",
+      "yaw": -2.219084166759266,
+      "view": "Townsend near Stanford (1318.59, 1579.3 m)",
+      "note": "The adjacent tower intruded into the window grid and the doors floated over a concrete strip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-north545",
+        "model": "230a18c8ae2ff7d503ce0134e5f282c49097bd02605ded5f1aca44b9974abd96",
+        "note": "The three glazed door bays now reach the sidewalk. The right pedestrian entry remains approximate."
+      }
+    },
+    {
+      "id": "0002044",
+      "segment": "12657000",
+      "baseline": "d4cd701441f67edb3d9ada97b87d5ad52bf77830",
+      "source": "1a1e6c88b3ae0af05671e99511a74c367ad66bfd3d6b352c110231db1ff2bef8",
+      "date": "2025-08-18",
+      "photo": "0d6ee9747ad9f358762041a3309ce17ee2e24c50df3515a2409d08ef5e0607f4",
+      "model": "2d769293f4eee4296dbd7a45e822077fdbd798127aa3310861185672587734c8",
+      "yaw": -1.3513226668363987,
+      "view": "Townsend near Stanford (1302.95, 1598.68 m)",
+      "note": "The adjacent tower intruded into the window grid and the doors floated over a concrete strip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-east540",
+        "model": "af7f2ff2b9bdcc05f5b57adda05daf3bed2f6ab1be1b79da35da8d0b1d1acf7a",
+        "note": "The tower from next door no longer repeats on the industrial wall. Verify trim and roof."
+      }
+    },
+    {
+      "id": "0002044",
+      "segment": "12657000",
+      "baseline": "d4cd701441f67edb3d9ada97b87d5ad52bf77830",
+      "source": "fd6836082a02dac3c3be64e7a16c17c0bb4f4d2ed3c59ee5c141162ad4503356",
+      "date": "2025-08-18",
+      "photo": "7ce9909c54f41677f6768ffb6a589966c1f0032b948247e15d13e9156c59474e",
+      "model": "13b8c992476ba40dac35ad4a3a2efdc4f4716f6e0e2d9aee4325c7dbc8a059fd",
+      "yaw": -1.581928489677776,
+      "view": "Townsend near Stanford (1315.74, 1590.02 m)",
+      "note": "The adjacent tower intruded into the window grid and the doors floated over a concrete strip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-east541",
+        "model": "92aa57a43dd0b72a6ac1d0e30f331b3fd1e23b610beb2dbd764c3f9b62740428",
+        "note": "Four upper window grids now meet the parking building behind a solid return. Color and sill details remain open."
+      }
+    },
+    {
+      "id": "0002044",
+      "segment": "12657000",
+      "baseline": "d4cd701441f67edb3d9ada97b87d5ad52bf77830",
+      "source": "8227ea5984fd05807931550d8d01fad413c51d145dca56fe5548e06e2b97bf28",
+      "date": "2025-08-18",
+      "photo": "81e137abfcec22ccdc899db951282a0950877dfda946c58b99b846560066000e",
+      "model": "1fe15e99ac7f3e44026cf571260c4ea6a01e7e10e0544b48c8f38bf160ace05f",
+      "yaw": -1.7427365864145439,
+      "view": "Townsend near Stanford (1321.12, 1577.61 m)",
+      "note": "The adjacent tower intruded into the window grid and the doors floated over a concrete strip.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-east542",
+        "model": "1e26d70fceb635c0384a651ef22f9271d2afba35c26ecffd7e51b210cc48eea1",
+        "note": "The last pedestrian door now replaces the cropped edge and the return has no invented windows. Check hardware."
+      }
+    },
+    {
+      "id": "0003021",
+      "segment": "12657000",
+      "baseline": "d4cd701441f67edb3d9ada97b87d5ad52bf77830",
+      "source": "f6778b5bcc15423c49e04466b1caf49e8c33e6bd756f07b7e58da7283ebb3055",
+      "date": "2025-08-23",
+      "photo": "0ee8053854423521e72aa3274bda2a8961f2f91fa9e63643d0d6b8c01fdeec2f",
+      "model": "3d9b420d093eebbbecaf2310f5e2ff82ba3181490d1b7511cf11a2f20bc34d47",
+      "yaw": -2.2740467288682438,
+      "view": "Townsend near Stanford (1335.27, 1567.3 m)",
+      "note": "The parking garage photo included the adjoining wall and the lower doors stopped above the sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-east543",
+        "model": "0dc755d8a1bfb375322c93cfdf31c67386fa1c9d1d9fc0bd246cf4e3970cd660",
+        "note": "Parking signs remain over the low windows and the side entrance now meets grade. Check blade sign depth."
+      }
+    },
+    {
+      "id": "0003021",
+      "segment": "12657000",
+      "baseline": "d4cd701441f67edb3d9ada97b87d5ad52bf77830",
+      "source": "ee788c210be91a792b0bea41b448904f2870ead48b74d1fc872dbc923f586a00",
+      "date": "2025-08-18",
+      "photo": "bfe3f524e29b3792c7d9c365b643e560417d8d16d5b756c78e4933b3138d6eaf",
+      "model": "72c095ad163d4f0c8630fbbf0fb378a5a6d218726df42643cf892af1742dfc2f",
+      "yaw": -2.559708144863592,
+      "view": "Townsend near Stanford (1342.97, 1561.91 m)",
+      "note": "The parking garage photo included the adjoining wall and the lower doors stopped above the sidewalk.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-east544",
+        "model": "626c200436ebbe1af45f053489b1c62fe494b5bf004581176033331ff08ffb58",
+        "note": "The metal frontage reaches the sidewalk without a concrete strip. Hydrant and curb markings remain open."
+      }
     }
   ]
 }
