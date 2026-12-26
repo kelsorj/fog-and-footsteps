@@ -183,3 +183,35 @@ export function northTownsendPhoto(w: Wall, name: string, photo: string, floor: 
   }
   return true
 }
+
+// The 164 Townsend image starts on the neighboring brick warehouse and
+// stops just inside the last garage. Repeat one complete garage bay there.
+export function townsend164(w: Wall, photo: string, floor: number, roof: number) {
+  if (photo !== '752310547611055' || w.x !== 1269.52 || w.z !== 1604.82) return false
+  const y = floor - 0.12, step = w.len/4
+  const tint: [number,number,number] = [1.38,1.44,1.62]
+  for (let i=0;i<4;i++) {
+    const left = [0.198,0.44,0.683,0.683][i]
+    w.face('0002005-0',tint,i*step,y,step,roof-y,0.055,[left,0.097,left+0.242,1])
+  }
+  w.ledge(0x464446,w.len/2,y+(roof-y)*0.798,w.len,0.14,0.29,0.12)
+  return true
+}
+
+// Both narrow towers belong to the parking building. Its eastern tower
+// is fully visible only in the left margin of the next wall photograph.
+export function townsendTowersPhoto(w: Wall, photo: string, adjacent: string | undefined, floor: number, roof: number) {
+  if (photo !== '1264286958507753' || adjacent !== '1713157012739154' ||
+      w.x !== 1283.23 || w.z !== 1594.86) return false
+  const y = floor - 0.16, width = w.len*0.132
+  const tint: [number,number,number] = [1.18,1.28,1.45]
+  w.face('0001102-1',tint,0,y,w.len-width,roof-y,0.058,[0.155,0.064,0.938,1])
+  w.face('0002044-2',[1.33,1.59,1.21],w.len-width,y,width,roof-y,0.059,[0.022,0.089,0.217,0.921])
+  const band = y + (roof-y)*0.78
+  w.ledge(0xbbb5aa,w.len/2,band,w.len-2*width,0.13,0.28,0.12)
+  // The photographed balustrades already include the rails. Only
+  // project their slabs, following the separate scales of the two crops.
+  w.ledge(0xc9c3b5,width/2,y+(roof-y)*0.762,width*0.82,0.1,0.46,0.21)
+  w.ledge(0xc9c3b5,w.len-width/2,y+(roof-y)*0.626,width*0.82,0.1,0.46,0.21)
+  return true
+}

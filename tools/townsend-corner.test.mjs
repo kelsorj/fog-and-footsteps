@@ -21,7 +21,7 @@ const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModu
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
-const { townsendOffices, townsendPhoto, northTownsendPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
+const { townsendOffices, townsendPhoto, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
 const { king188, kingArcade, baseballCorner, thirdKingSignal, paintThirdKing } = await server.ssrLoadModule('/src/kingThird.ts')
 const { hotelVia, kingGarage } = await server.ssrLoadModule('/src/kingHotel.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
@@ -456,4 +456,24 @@ test('north Townsend garage images omit neighbouring walls and reach grade', () 
     assert.ok(Math.min(...xyz.filter((_,i) => i%3 === 1)) < 7)
     checkBudget(b,32,3)
   }
+})
+
+test('164 Townsend uses its own entrance and three full garage panels', () => {
+  const b = batch(), w = new Wall(b,1269.52,1604.82,1283.23,1594.86)
+  assert.equal(townsend164(w,'new',7,16),false)
+  assert.ok(townsend164(w,'752310547611055',7,16))
+  const s = b.surfaces.get('0002005-0')
+  assert.equal(s.index.length,24)
+  assert.ok(s.uv.every((v,i) => i%2 || v >= 0.19))
+  checkBudget(b,8,1)
+})
+
+test('the east tower requires both original photos and uses only the adjacent margin', () => {
+  const b = batch(), w = new Wall(b,1283.23,1594.86,1305.81,1578.15)
+  assert.equal(townsendTowersPhoto(w,'1264286958507753',undefined,7,16),false)
+  assert.equal(b.surfaces.size,0)
+  assert.ok(townsendTowersPhoto(w,'1264286958507753','1713157012739154',7,16))
+  assert.ok(b.surfaces.get('0002044-2').uv.every((v,i) => i%2 || v < 0.23))
+  assert.ok(b.surfaces.has('0001102-1'))
+  checkBudget(b,4,3)
 })

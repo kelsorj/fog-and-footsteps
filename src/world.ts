@@ -1,6 +1,6 @@
 import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
 import { king188, baseballCorner, kingArcade, paintThirdKing } from './kingThird'
-import { northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
+import { townsend164, townsendTowersPhoto, northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
 import { hotelVia, kingGarage } from './kingHotel'
 import { garciaWarehouse, townsendBuilding } from './kingWarehouses'
 import { kingPatio, secondApartments } from './kingCorner'
@@ -1718,9 +1718,15 @@ function architecture(
       // Preserve the photographed extent without stretching it over a rooftop.
       const photoTop = persistent ? Math.min(item.top, photo.roof) : top
       const span = photo.roof - photo.bottom
-      if ((name === '0006227-2' && townsendPhoto(w, name, photo.photo, base, floor, photoTop)) ||
+      if (name === '0001102-1' && townsendTowersPhoto(w, photo.photo, faces['0002044-2']?.photo, floor, photoTop)) {
+        for (const key of [name, '0002044-2'])
+          if (!batch.materials[key]) wallMaterial(batch, entry, key, faces[key], color)
+        continue
+      }
+      if ((name === '0002005-0' && townsend164(w, photo.photo, floor, photoTop)) ||
+          (name === '0006227-2' && townsendPhoto(w, name, photo.photo, base, floor, photoTop)) ||
           northTownsendPhoto(w, name, photo.photo, floor, photoTop)) {
-        wallMaterial(batch, entry, name, photo, color)
+        if (!batch.materials[name]) wallMaterial(batch, entry, name, photo, color)
         continue
       }
       const aligned = photo.recovery && !photo.cut && !persistent

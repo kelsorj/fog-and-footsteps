@@ -216,6 +216,7 @@ For each linked node, record the result of the visual corner and crossing review
 | King at Third | 1,605 | 0 | Seventeen views cover the Bravado arcade, 188 King, the corner shop and bicycle crossing. Signal placement, curb details and recesses remain open. |
 | Third and Townsend | 1,605 | 0 | Fourteen views cover two hotel wings, a bike crossing and the Townsend shops and garage. Rear sites, roof details and the island remain open. |
 | Townsend near Stanford | 1,605 | 0 | Six views cover garage doors, a solid return and metal siding. The fourth bay, sign and curb remain open. |
+| 148–164 Townsend | 1,605 | 0 | Eight views cover the glazed bays and parking entrance towers. The garage light, balcony levels and street furniture need review. |
 
 ## Diller Building on Third
 

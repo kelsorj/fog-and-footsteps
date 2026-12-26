@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022010',
+    image: 'door164',
+    title: '164 Townsend',
+    note: 'The numbered entrance is clear of the next warehouse. The last glazed bay repeats a complete panel.',
+    id: '0002005',
+    shot: '798479055850177',
+  },
+  {
+    code: '060750615022010',
+    image: 'panels164',
+    title: 'Three garage bays',
+    note: 'Three full bays replace the clipped end and part of a car. The repeated light needs checking.',
+    id: '0002005',
+    shot: '1961843517977304',
+  },
+  {
+    code: '060750615022010',
+    image: 'door148',
+    title: '148 Townsend',
+    note: 'The eastern entrance and balcony now use the tower visible at the edge of the next photo.',
+    id: '0001102',
+    shot: '641587071977307',
+  },
+  {
+    code: '060750615022010',
+    image: 'parking148',
+    title: 'West parking entrance',
+    note: 'The garage now starts at its own tower. The interior depth is still unknown.',
+    id: '0001102',
+    shot: '807184135171328',
+  },
+  {
+    code: '060750615022010',
     image: 'northgrid',
     title: 'Townsend garage bays',
     note: 'Four upper bays replace a repeated neighboring arch. The garage doors reach sidewalk level.',

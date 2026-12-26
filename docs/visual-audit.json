@@ -440178,6 +440178,150 @@
         "model": "626c200436ebbe1af45f053489b1c62fe494b5bf004581176033331ff08ffb58",
         "note": "The metal frontage reaches the sidewalk without a concrete strip. Hydrant and curb markings remain open."
       }
+    },
+    {
+      "id": "0002005",
+      "segment": "12657000",
+      "baseline": "3462080c643fe3607d657a1617752afae70e4487",
+      "source": "ab2e20daae5b873f3be3f49ec44aaa65a5be1ec76271294972aa7fe8c29161d4",
+      "date": "2025-08-18",
+      "photo": "2345345c7df5049061e42d8914bf3a9459287ec0aa34a720e57cc0835ea986ee",
+      "model": "eb70ec49d22a74e5421e06fac67affd817785e4479be4385186d074bf95ef420",
+      "yaw": -1.6157291825879743,
+      "view": "148–164 Townsend (1274.62, 1612.02 m)",
+      "note": "The numbered entry included a neighboring brick wall and part of a parked vehicle while the last bay was clipped.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loft550",
+        "model": "734f768289262ddaf43f93e61bba898376fbbcb2adc4e4a75e4bc3ede494a86c",
+        "note": "The numbered entrance meets three garage panels. The last is a repetition and the adjacent warehouse is open."
+      }
+    },
+    {
+      "id": "0002005",
+      "segment": "12657000",
+      "baseline": "3462080c643fe3607d657a1617752afae70e4487",
+      "source": "28bb873766fdec414ab04eb20b049b683d0e96e32ba28cd5eb41a3b4651f9fa2",
+      "date": "2025-08-23",
+      "photo": "1c72853efb7213484db4192db3edfac469b680365c9eedc4dd71c817ef7edfaf",
+      "model": "71961ca921210fa8fac9cb5c89e697cf9a32d7a3cb40dac8b786e4b7f0b35722",
+      "yaw": -1.7657407573866688,
+      "view": "148–164 Townsend (1282.09, 1605.85 m)",
+      "note": "The numbered entry included a neighboring brick wall and part of a parked vehicle while the last bay was clipped.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loft551",
+        "model": "a7842dcaa68bc33ca0fc4a144624d582be16d985b743d848e696f696e2943ebe",
+        "note": "The last glazed bay no longer repeats the parking tower. Check upper vents and bollards."
+      }
+    },
+    {
+      "id": "0001102",
+      "segment": "12657000",
+      "baseline": "3462080c643fe3607d657a1617752afae70e4487",
+      "source": "7f2684829dccd58f848843dc6f7b8180abf5d496c5f808d40b3a331bb8be91e5",
+      "date": "2025-08-23",
+      "photo": "af6aba16095369fd3c2736653e3b202422c85345ce60faaa7b4568a8a733781e",
+      "model": "3a84951933187720380244730e4545ea6188c3db1e73240a36998ca2bf61c28c",
+      "yaw": -1.9954361275322299,
+      "view": "148–164 Townsend (1291.82, 1598.75 m)",
+      "note": "The garage image included the neighboring white wall and lost the eastern balcony tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loft552",
+        "model": "7d8483e0a9c91d1bb6e1abf05770cb170a703a16fdb4eb9f0ea418c8b98f33e4",
+        "note": "The left garage portal meets the adjacent white garage facade. Confirm the interior depth."
+      }
+    },
+    {
+      "id": "0001102",
+      "segment": "12657000",
+      "baseline": "3462080c643fe3607d657a1617752afae70e4487",
+      "source": "669a319a13b2cfc91dfa89e2f41cff4ae1bbc76a5bd7104687055d11c7c9ab5c",
+      "date": "2025-08-23",
+      "photo": "373b1de535cad2bc5d54a549cad5946553e720ea83a936684066baf5733984dc",
+      "model": "110a17625e7e8b8dcd7afa37bffe5c190aa3eaa96dfb92281b0d02ec6e9cfdff",
+      "yaw": -2.2579480032129977,
+      "view": "148–164 Townsend (1301.94, 1591.46 m)",
+      "note": "The garage image included the neighboring white wall and lost the eastern balcony tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loft553",
+        "model": "9c038113b62d645e74866585ae210d6a22a599959733345852428dd228d47014",
+        "note": "The central service doors and dark panes now span the main wall. Check steps, meters and racks."
+      }
+    },
+    {
+      "id": "0001102",
+      "segment": "12657000",
+      "baseline": "3462080c643fe3607d657a1617752afae70e4487",
+      "source": "dcfac85b29e0075a9810a0624c5e3d9b1731f27c8650ef547c7b3e00903b3d7b",
+      "date": "2025-08-23",
+      "photo": "3203183b43e2a5ad7c3db2af821e28aab3756364fb1b00973efab6ef1310e0d7",
+      "model": "c7a63d02b12d429599c7fd85964dc893088b2ca1a1325fc80eb2f19464f8c9d8",
+      "yaw": -2.4304629653481022,
+      "view": "148–164 Townsend (1308.63, 1586.55 m)",
+      "note": "The garage image included the neighboring white wall and lost the eastern balcony tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loft554",
+        "model": "ef9009a12be05ae2cdad1651b0a0fbec92adcabeeb1eb70f7dc246a30c8158e1",
+        "note": "The 148 entrance and stacked balconies return at the east end. Verify the slab heights."
+      }
+    },
+    {
+      "id": "0002005",
+      "segment": "12657000",
+      "baseline": "3462080c643fe3607d657a1617752afae70e4487",
+      "source": "8c59784b8b26a3682b151f4b2dbf2fbbda9e4143f46b9ef0624f1768e7caa20e",
+      "date": "2025-08-18",
+      "photo": "7c9a6fad62eac2ec30b431220eb5f313a9906697a1a40c48b3b6fc64dc404f2c",
+      "model": "c77dc18fcd9aba3337a682c58595c0b3b4cd3750f5b32830f000439d14ee0108",
+      "yaw": -2.090907727288853,
+      "view": "148–164 Townsend (1277.7, 1609.81 m)",
+      "note": "The numbered entry included a neighboring brick wall and part of a parked vehicle while the last bay was clipped.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-shop553",
+        "model": "2b2e9d429373b0775feeb943888df3c2b1ec03d8c75f737d9ca572c3b42ef491",
+        "note": "The 164 entrance no longer includes a slice of brick wall or car. Check the adjacent warehouse."
+      }
+    },
+    {
+      "id": "0002005",
+      "segment": "12657000",
+      "baseline": "3462080c643fe3607d657a1617752afae70e4487",
+      "source": "d12bbe071213f4de5ca785636d26c44090b492500f8e448775d3235affc6436b",
+      "date": "2025-08-18",
+      "photo": "c84448715d36e2722fb957c9dcf67396e218dd22a857692777c02efd2d6c7abe",
+      "model": "da3f82799e389ab74086ddbc2f45a2184419aa97a5b7e5d9a61ee824bdd868d4",
+      "yaw": -2.3266634669246806,
+      "view": "148–164 Townsend (1287, 1603.28 m)",
+      "note": "The numbered entry included a neighboring brick wall and part of a parked vehicle while the last bay was clipped.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-shop554",
+        "model": "42274bdcff823c1c0447585763cd0eb8925e0672e34c08946d2465900aea503a",
+        "note": "Three complete garage panels replace the cut panel. The light fixture repeats and needs checking."
+      }
+    },
+    {
+      "id": "0001102",
+      "segment": "12657000",
+      "baseline": "3462080c643fe3607d657a1617752afae70e4487",
+      "source": "8152de29a4d55217c2ade11756a411eb3d1af02284d1a9edab6ebb61615aa455",
+      "date": "2025-08-23",
+      "photo": "f2fae37bef47e7d6dea7fb6daf397192c0dfacc6439b629af792d7d1a4d341e4",
+      "model": "af4c0bf81e4c173ab6753807587914699a2a17920bfe6bb2ae61973f3f06b373",
+      "yaw": -2.5409993162158573,
+      "view": "148–164 Townsend (1295.16, 1596.38 m)",
+      "note": "The garage image included the neighboring white wall and lost the eastern balcony tower.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-shop555",
+        "model": "beeb9f6d801d8cc9ec670d695fe77aef823fdd7e66f4d6cba6ad741006c60b7c",
+        "note": "The garage opening is now framed by the western tower. Check the parking blade and curb."
+      }
     }
   ]
 }
