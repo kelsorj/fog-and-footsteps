@@ -1,3 +1,4 @@
+import { obscuresThirdEntry, paintThirdTransit } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
 import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
@@ -865,7 +866,10 @@ function groundTexture(
     if (x >= -6000 && x <= -5750 && z >= -250 && z <= 1000) parkPresidioLines(g, block.r)
     if (x === 1250 && z === 1250) paintSecondBikeLane(g)
     if ((x === 1000 || x === 1250) && (z === 1500 || z === 1750)) paintThirdKing(g)
-    if (x === 1000 && z === 1500) paintThirdTownsend(g)
+    if (x === 1000 && z === 1500) {
+      paintThirdTransit(g)
+      paintThirdTownsend(g)
+    }
     paintCrossings(g, block.details)
     if (z === 1250 && (x === 1000 || x === 1250)) paintStanford(g)
     if (x === 1250 && (z === 1250 || z === 1500)) paintTownsend(g)
@@ -2320,6 +2324,7 @@ export class CityWorld {
               : marketTrees(key, trees)
             data.t = planted.filter(
               ([x, z]) =>
+                !(key === '4_6' && obscuresThirdEntry(x, z)) &&
                 // Three coincident trunks cover the corner stair at MoMo’s.
                 // The four arcade palms replace generic curb trees.
                 !(key === '5_6' && x >= 1304 && x <= 1329 && Math.abs(z - (1716.4 - (x - 1305.9) * 0.72)) < 3.21) &&

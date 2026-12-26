@@ -4,19 +4,19 @@
 
 Verification requires an identifiable, dated street photograph and a matching in-game recheck. The [street log](visual-audit.json) records evidence for building use, height and roof, doors and ground floor, windows and finishes, and sidewalk access. Each assessment applies to the recorded exterior, capture date and render. See the [survey methods and corrections](city-survey.md).
 
-- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,094 usable street comparisons, 11,732 buildings originally showed differences and 4,362 had partial views. Earlier findings remain on file after correction.
+- **Street evidence only** includes buildings with usable detail still awaiting one or more checks. Across all 16,096 usable street comparisons, 11,734 buildings originally showed differences and 4,362 had partial views. Earlier findings remain on file after correction.
 - **Blocked** includes obstructed and misaligned views. **Overhead only** counts buildings with aerial evidence and no street comparison. **Unseen** counts buildings with neither kind of comparison.
 - **Outstanding** is the sum of the last four columns. Each footprint belongs to one neighborhood by its assigned street segment. Multiple angles count once. Unity Plaza is excluded.
 
 | Neighborhood | Buildings | Verified | Verified share | Outstanding | Street evidence only | Blocked | Overhead only | Unseen |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Citywide | 176,347 | 1,605 | 0.91% | 174,742 | 14,489 | 1,683 | 158,570 | 0 |
+| Citywide | 176,347 | 1,605 | 0.91% | 174,742 | 14,491 | 1,683 | 158,568 | 0 |
 | Bayview Hunters Point | 11,181 | 0 | 0.00% | 11,181 | 54 | 35 | 11,092 | 0 |
 | Bernal Heights | 7,050 | 85 | 1.21% | 6,965 | 175 | 3 | 6,787 | 0 |
 | Castro/Upper Market | 4,937 | 1 | 0.0203% | 4,936 | 15 | 1 | 4,920 | 0 |
 | Chinatown | 1,046 | 83 | 7.93% | 963 | 149 | 3 | 811 | 0 |
 | Excelsior | 10,690 | 12 | 0.11% | 10,678 | 72 | 47 | 10,559 | 0 |
-| Financial District/South Beach | 1,225 | 31 | 2.53% | 1,194 | 49 | 2 | 1,143 | 0 |
+| Financial District/South Beach | 1,225 | 31 | 2.53% | 1,194 | 50 | 2 | 1,142 | 0 |
 | Glen Park | 3,188 | 0 | 0.00% | 3,188 | 15 | 2 | 3,171 | 0 |
 | Golden Gate Park | 369 | 1 | 0.27% | 368 | 119 | 7 | 242 | 0 |
 | Haight Ashbury | 2,991 | 0 | 0.00% | 2,991 | 12 | 0 | 2,979 | 0 |
@@ -45,7 +45,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | Presidio Heights | 2,219 | 0 | 0.00% | 2,219 | 42 | 1 | 2,176 | 0 |
 | Russian Hill | 2,433 | 32 | 1.32% | 2,401 | 33 | 1 | 2,367 | 0 |
 | Seacliff | 1,013 | 0 | 0.00% | 1,013 | 28 | 3 | 982 | 0 |
-| South of Market | 1,907 | 0 | 0.00% | 1,907 | 28 | 4 | 1,875 | 0 |
+| South of Market | 1,907 | 0 | 0.00% | 1,907 | 29 | 4 | 1,874 | 0 |
 | Sunset/Parkside | 24,602 | 994 | 4.04% | 23,608 | 7,813 | 789 | 15,006 | 0 |
 | Tenderloin | 796 | 0 | 0.00% | 796 | 8 | 0 | 788 | 0 |
 | Treasure Island | 641 | 0 | 0.00% | 641 | 3 | 1 | 637 | 0 |
@@ -54,7 +54,7 @@ Verification requires an identifiable, dated street photograph and a matching in
 | West of Twin Peaks | 13,757 | 9 | 0.0654% | 13,748 | 759 | 221 | 12,768 | 0 |
 | Western Addition | 1,161 | 0 | 0.00% | 1,161 | 89 | 2 | 1,070 | 0 |
 
-Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,939 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,118 distinct buildings across both logs. Repeat visits alone never qualify a site.
+Across the city, 165,509 buildings have [aerial comparisons](aerial-checks.json), including 6,941 that also have [street comparisons](visual-audit.json). Follow-up checks cover 7,119 distinct buildings across both logs. Repeat visits alone never qualify a site.
 
 ## Automated roof screening
 

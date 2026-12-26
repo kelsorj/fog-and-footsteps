@@ -440610,6 +440610,114 @@
         "model": "758a75756b4237a5e81d3ea9eea6c3560a696ebe11b4c2154b1ef7ee23982eb1",
         "note": "The right shutter and wall length are visible. Check the exact spacing and upper trim."
       }
+    },
+    {
+      "id": "0001165",
+      "segment": "4066000",
+      "baseline": "520574b20d004201943adb698b4d5e38afa64f96",
+      "source": "f06081dbe595316da46970bef1744f5049569c31e739c241422c68ed45f79be4",
+      "date": "2025-08-20",
+      "photo": "d6c7869d1b1a76c203a051f4fc1f6f3430bd3930bf4b4b9980141e4cd1222399",
+      "model": "065160947e5bae5a8a334c797ca40201ba1368daa32358c0ee4b49d7399aaeba",
+      "yaw": 0.27200684679940695,
+      "view": "Third and Townsend (1145.07, 1607.49 m)",
+      "note": "Trees covered the industrial frontage and the red transit lane was absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-third570",
+        "model": "5baf1614bb88bc17fa33880bc10884c2d625eab34f02450e75d4157dc4406ddd",
+        "note": "The red lane and clear entrance now show together. Check the wood trim color and fire escape."
+      }
+    },
+    {
+      "id": "0001165",
+      "segment": "4066000",
+      "baseline": "520574b20d004201943adb698b4d5e38afa64f96",
+      "source": "b1d51a8e2ad5bfb7577d3bb445ea74eb38d17497cad299fb6d5939b2815bd20d",
+      "date": "2025-08-20",
+      "photo": "8da59528f39e31642d7e00be8ebe42dd28f993171446ea2ccfd43a5ab6ba16b9",
+      "model": "11f004d4b0806403b3b06c1df7eb8bcd36622d4d4bf3f8778a768a168ae6030b",
+      "yaw": -0.07136926403428552,
+      "view": "Third and Townsend (1156.79, 1623.76 m)",
+      "note": "Trees covered the industrial frontage and the red transit lane was absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-third571",
+        "model": "3a9d69f2b2b7e7e26b2c880ab8a83ef25cdff3a15f2d686a2991d14bacb485f2",
+        "note": "The window grid is visible with less tree cover. Check the sidewalk bins and remaining planting."
+      }
+    },
+    {
+      "id": "0009133",
+      "segment": "179000",
+      "baseline": "520574b20d004201943adb698b4d5e38afa64f96",
+      "source": "a6e38e1e70f6c0ed88e79a26d529f2549873bce8900024e1619913e76835f647",
+      "date": "2025-08-20",
+      "photo": "8cffac48fb78cdecd6914135fec3c2afaf420c64ad4da6211509c49bc8760bca",
+      "model": "61ee5aae9cfe29d4cf0ea1843d00eb86ade19c0ac3280417777312819bfd15e1",
+      "yaw": -0.16772630256501728,
+      "view": "Third and Townsend (1159.15, 1626.99 m)",
+      "note": "Missing red transit lane and approach markings at Alchemist.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-third572",
+        "model": "37bd472e53bb84ddec722b2e1fb23ed0c7abaae697c37e691d415faa7f32f89a",
+        "note": "The painted lane runs past the storefront. Check the raised sill and signal equipment."
+      }
+    },
+    {
+      "id": "0009133",
+      "segment": "179000",
+      "baseline": "520574b20d004201943adb698b4d5e38afa64f96",
+      "source": "0c3f9b8a300b9385db767e403c189e4130e35b3a2170714955b59a7f5184edb9",
+      "date": "2025-08-20",
+      "photo": "1afc1cf08a87be2f2ce0a6e0c3083e9b7ae856202873a5ac65b7bb761e103a49",
+      "model": "2c92a500d087a3b0f553f96accf3ddc4dec1b8a1519fc12fe1f6f6b339855e4d",
+      "yaw": -0.7809627112587839,
+      "view": "Third and Townsend (1171.26, 1643.54 m)",
+      "note": "Missing red transit lane and approach markings at Alchemist.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-third573",
+        "model": "88ef09e211caeeb8c80edd93adab81285746e0ff4e91607de8f61364a1c69130",
+        "note": "The lane marking is visible beside Alchemist. Door glazing and the exact marking position remain estimates."
+      }
+    },
+    {
+      "id": "0001165",
+      "segment": "4066000",
+      "baseline": "520574b20d004201943adb698b4d5e38afa64f96",
+      "source": "6c5a34012c03407535cb9f2361b5752ed10fb4fe0d52a2b49823df7be902dd00",
+      "date": "2025-08-20",
+      "photo": "cfb167d273b7ff99ff630feec7c0318ea001dcee7419ecf81939184a2e2894df",
+      "model": "0d59b69ad865fd990164adca419a03bd7fc6c43c5d3c78104a47473f2c373fc5",
+      "yaw": 0.17648726412525587,
+      "view": "Third and Townsend (1126.24, 1580.86 m)",
+      "note": "Trees covered the industrial frontage and the red transit lane was absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-thirdside571",
+        "model": "5562d749796fefa93604ad2e32cbfc54d2aae6363fdf2396b53548fae08661e8",
+        "note": "The lane now starts near the side opening. The exact start, loading breaks and neighboring buildings need review."
+      }
+    },
+    {
+      "id": "0001165",
+      "segment": "4066000",
+      "baseline": "520574b20d004201943adb698b4d5e38afa64f96",
+      "source": "2c63a39132229aff7ffc64c2528e0a05b7fcb9d644917bedcadd2e4bc7269588",
+      "date": "2025-08-20",
+      "photo": "2d6404f55825f6d9f82c70e24bd230a4206604308e453b96756c15bf0b6933f7",
+      "model": "0d8fe55c364ae4b54dfb3e21724ad370206a146001abfc6479df933e1237d994",
+      "yaw": -0.13711935123591748,
+      "view": "Third and Townsend (1138.41, 1598.09 m)",
+      "note": "Trees covered the industrial frontage and the red transit lane was absent.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-thirdside572",
+        "model": "7bb0f3ff52f50b3bf50d81455917388a58734b59bf1d5c888e21cf9276ab0fbb",
+        "note": "The red surface continues past the industrial windows. Remaining tree positions need confirmation."
+      }
     }
   ]
 }

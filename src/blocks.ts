@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022010',
+    image: 'thirdentry',
+    title: 'Third Street wooden entrance',
+    note: 'Removed four trees obscuring the entrance and factory windows.',
+    id: '0001165',
+    shot: '1098896628431975',
+  },
+  {
+    code: '060750615022010',
+    image: 'thirdonly',
+    title: 'Alchemist frontage',
+    note: 'The red lane and white lettering are now visible.',
+    id: '0009133',
+    shot: '688584747533855',
+  },
+  {
+    code: '060750615022010',
+    image: 'thirdstart',
+    title: 'Transit lane approach',
+    note: 'The lane start remains approximate.',
+    id: '0001165',
+    shot: '1469112050793729',
+  },
+  {
+    code: '060750615022010',
+    image: 'thirdgrid',
+    title: 'Industrial windows',
+    note: 'Check remaining trees and curb furniture.',
+    id: '0001165',
+    shot: '1420377315918551',
+  },
+  {
+    code: '060750615022010',
     image: 'storemural',
     title: 'Townsend mural',
     note: 'The lettering is approximate and the portrait is still missing.',
