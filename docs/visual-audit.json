@@ -438234,6 +438234,150 @@
         "model": "96ebd0f07a296300004458ab7bf6de203e994f151abce42d86db6a8e79c4030f",
         "note": "The long elevation now ends at the gated lane with two loading doors. Its return and the towers behind still need review."
       }
+    },
+    {
+      "id": "0002333",
+      "segment": "12068000",
+      "baseline": "e07924a4d4420591ad4bba3a1182baf4b84f288a",
+      "source": "29e1e0db469cd0d4c0508b81917345f15548a8e314f07e9a7b14f166f6c0d121",
+      "date": "2025-08-18",
+      "photo": "f075dcf2dff895c25360c8981a58a678fb11ea77d0ffab33e466580596ea1231",
+      "model": "79221475b76270640aa75fd61ea07421a39737f26b92982a8e98e10ab04c342f",
+      "yaw": -3.040944703317901,
+      "view": "Second and Townsend, gray hall (1421.47, 1514.39 m)",
+      "note": "A repetitive four-storey apartment replaced the gray hall with red arched windows and a gated service alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-archcorner",
+        "model": "4f75dac77e1f9c8bc1e1bc815131095797fdae36f2625fadd0ef3b95bf3952cb",
+        "note": "The corner now joins the red arches on both visible streets. The entrance, cornice and gray piers match the main forms. Flags and signals remain open."
+      }
+    },
+    {
+      "id": "0002333",
+      "segment": "12068000",
+      "baseline": "e07924a4d4420591ad4bba3a1182baf4b84f288a",
+      "source": "669b829405994465243b781c5465bb8bb093c2ec0d593828339d71920190e72b",
+      "date": "2025-08-22",
+      "photo": "269ec36bcc96d6fba5ddfd51b6c3c1cf7985809066aff7773125f8bfd4e1937b",
+      "model": "46d9d316f8bc25bc0094f97bd8df6dea7f547065cd3e354d0b3d7bae25544250",
+      "yaw": 2.7629583491734286,
+      "view": "Second and Townsend, gray hall (1416.71, 1494.6 m)",
+      "note": "A repetitive four-storey apartment replaced the gray hall with red arched windows and a gated service alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-archsecond",
+        "model": "992e0779dc509747366caa5f0d7e4902a6afdcf6997377376c4d565de9f6ead4",
+        "note": "Five tall openings face Second with a central entry arch, two side pairs and contrasting end panels. Door depth and lettering are approximate."
+      }
+    },
+    {
+      "id": "0002333",
+      "segment": "12068000",
+      "baseline": "e07924a4d4420591ad4bba3a1182baf4b84f288a",
+      "source": "a7069970f4794fb1e7665491e13bbe323dbe2f1b71751afa0fbc37f58af6cef2",
+      "date": "2025-08-22",
+      "photo": "9f0f74aba683d692fbc69d3d14d372ec86a33f2bafa8dc876ed468423ec6f1c9",
+      "model": "816d486f8d7051140ce9d6daadf471ce038cb01a9a7fff355bf7042275a8fd61",
+      "yaw": 2.13549861789198,
+      "view": "Second and Townsend, gray hall (1400.68, 1474.2 m)",
+      "note": "A repetitive four-storey apartment replaced the gray hall with red arched windows and a gated service alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-archend",
+        "model": "0cf4b32225e951ad92f2ca731bde505b822fa9c58feb79a6e3f4f22b212b41e6",
+        "note": "The narrow red gate closes the service alley beside the end pier. The setback and adjoining brick block need review."
+      }
+    },
+    {
+      "id": "0002333",
+      "segment": "12068000",
+      "baseline": "e07924a4d4420591ad4bba3a1182baf4b84f288a",
+      "source": "e7a79a141fcfee0077e4bf350368cc4ff4b0a657fa739f8cffa1f2a773f256dc",
+      "date": "2025-08-18",
+      "photo": "c70e1e2dbb9a425fe9118e8252ebe7336cb8184ed93bb6c3b8a16a5e1180f528",
+      "model": "538fe25528c3290e6f532c3bd6fe16c93f6288120f48d5d0bddb7ca75b59f534",
+      "yaw": -2.77762644129109,
+      "view": "Second and Townsend, gray hall (1410.63, 1522.43 m)",
+      "note": "A repetitive four-storey apartment replaced the gray hall with red arched windows and a gated service alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-archside",
+        "model": "f1db30aa360a9c8759b225543cdf574751fdd4751ad1115f3014b87007f82f02",
+        "note": "The long Townsend wall now has tall divided red glazing, a shadow band and red diamond relief. The trees differ from the photograph."
+      }
+    },
+    {
+      "id": "0002333",
+      "segment": "12068000",
+      "baseline": "e07924a4d4420591ad4bba3a1182baf4b84f288a",
+      "source": "a6dd667beb7eed33bb356746b1d20fc9fa8badb2c3b02cb0c5ad4d2bb9502a0c",
+      "date": "2025-08-18",
+      "photo": "63b94d993c91f56e38902c2a502446fbfd7570e9292949438d6f7e4160f5ae4b",
+      "model": "89df5850c83590211db6b63393269a05bfd1f1df6053f9c6a2adfbf89ef364fb",
+      "yaw": -2.156782029504513,
+      "view": "Second and Townsend, gray hall (1393.97, 1534.06 m)",
+      "note": "A repetitive four-storey apartment replaced the gray hall with red arched windows and a gated service alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-archmid",
+        "model": "ff1411461aff067217170cd114350922ed558b4c412c1e27688cfbe3bdfe049e",
+        "note": "Compared sill level, pane divisions and pilaster spacing. The exact count behind the trees and the upper railing remain approximate."
+      }
+    },
+    {
+      "id": "0002333",
+      "segment": "12068000",
+      "baseline": "e07924a4d4420591ad4bba3a1182baf4b84f288a",
+      "source": "c89dd70d7c9eeead1fc98e2b512acae7df5207f7f640d87a8e129389fcba4563",
+      "date": "2025-08-23",
+      "photo": "32d116c9e19591d5f7cbbd10089ea9bdb78be533e49e30f5f0665be6dca83b9f",
+      "model": "7f414169960b4271a28ce8d3d440ad5d2df2c57e88f7a153f6ac09f2c1894689",
+      "yaw": -1.30479847184287,
+      "view": "Second and Townsend, gray hall (1368.93, 1543.29 m)",
+      "note": "A repetitive four-storey apartment replaced the gray hall with red arched windows and a gated service alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-archwest",
+        "model": "6a967a45df0eb22d7835d20d45510d02f295abe4f7ef8f1f938622c994c21000",
+        "note": "Stanford and Townsend now meet at the double gray pier. Vegetation obscures part of the Townsend side."
+      }
+    },
+    {
+      "id": "0002333",
+      "segment": "12068000",
+      "baseline": "e07924a4d4420591ad4bba3a1182baf4b84f288a",
+      "source": "455e852277823a614435c4401f7927af3cff3153b4f92b29002f93b30a48acfc",
+      "date": "2025-08-18",
+      "photo": "51d87e1228acf198517e5e67b5b60b2d7ebc0fe539d09b02ce9685fb97609781",
+      "model": "f31607b10a83c23f88444acb06bdf3fe1ed8638ed6dc75a66a0c9f2263c12d9d",
+      "yaw": -1.2124767164847112,
+      "view": "Second and Townsend, gray hall (1364.35, 1546.45 m)",
+      "note": "A repetitive four-storey apartment replaced the gray hall with red arched windows and a gated service alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-archalley",
+        "model": "fc551118e1e487916aad7c7b7713dbb70ac2efbef168cfbbaf72c48fdaccc38f",
+        "note": "The Stanford return now has five bays with an entrance at the Townsend end. The real sidewalk and roadway need a separate check."
+      }
+    },
+    {
+      "id": "0002333",
+      "segment": "12068000",
+      "baseline": "e07924a4d4420591ad4bba3a1182baf4b84f288a",
+      "source": "0d867576df1ffd882e0a634021e2a443af895570a77931d667960daf65bf0f72",
+      "date": "2025-08-18",
+      "photo": "98a5b397f24723f5074bb8540c3fac02bed27f02fe84a6674b41d4f2162c80fa",
+      "model": "93a3a7aedf07750d0f465978af6de1e00a4cc8c62984077502d966e274828e14",
+      "yaw": 3.057794522057073,
+      "view": "Second and Townsend, gray hall (1432.17, 1505.45 m)",
+      "note": "A repetitive four-storey apartment replaced the gray hall with red arched windows and a gated service alley.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-archfar",
+        "model": "273944fcd5c88caa903abb7fd2582b8fbfddeb5d62cae45bfb8f7ac6d82f7400",
+        "note": "Rechecked the lower corner silhouette from across the intersection. The flags and signal poles are still absent."
+      }
     }
   ]
 }

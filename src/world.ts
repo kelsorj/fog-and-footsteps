@@ -1,3 +1,4 @@
+import { townsendArches } from './townsendArches'
 import { townsendCorner } from './townsendCorner'
 import { paintTownsend } from './secondStreet'
 import { HarborTide } from './harborTide'
@@ -1079,6 +1080,7 @@ function architecture(
         ucsfMissionHall(batch, item, near, entry.owned) ??
         ucsfHousing(batch, item, near, entry.owned) ??
         ucsfMedical(batch, item, near, entry.owned) ??
+        townsendArches(batch, item, near) ??
         townsendCorner(batch, item, near, entry.owned) ??
         ucsfDiller(batch, item, near, entry.owned) ??
         ucsfSouth(batch, item, near, entry.owned, near && id === '0000033' ? { walker: world, colliders: entry.colliders } : undefined) ??

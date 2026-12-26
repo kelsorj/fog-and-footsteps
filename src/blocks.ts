@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750615022011',
+    image: 'archcorner',
+    title: 'Second and Townsend arches',
+    note: 'The gray corner hall has tall red arched windows on three sides. The survey shows a raised roof strip behind the cornice.',
+    id: '0002333',
+    shot: '732812189537070',
+  },
+  {
+    code: '060750615022011',
+    image: 'archend',
+    title: 'Second Street gate',
+    note: 'Five bays frame the entrance on Second. A red gate spans the service lane.',
+    id: '0002333',
+    shot: '4095821664080669',
+  },
+  {
+    code: '060750615022011',
+    image: 'archalley',
+    title: 'Stanford Street return',
+    note: 'The arched windows continue around the corner. The closest bay has a ground-level door.',
+    id: '0002333',
+    shot: '1301089624713568',
+  },
+  {
     code: '060750607011002',
     image: 'townsendend',
     title: '101 Townsend',
