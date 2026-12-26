@@ -20,6 +20,7 @@ const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModu
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
+const { hotelVia, kingGarage } = await server.ssrLoadModule('/src/kingHotel.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
 const batch = () => new Batch({ at: () => 5.35 }, {})
 
@@ -275,5 +276,46 @@ test('the recessed Garcia and Maggini entrance stays open below the sign', t => 
       assert.deepEqual([uv[0], uv[2], uv[8], uv[10]], [0, 0.5, 0.5, 1])
     }
     checkBudget(b, near ? 900 : 280, near ? 65 : 6)
+  }
+})
+
+test('VIA replaces the old low roof, steps down at the rear and keeps the alley clear', t => {
+  mockSigns(t)
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0004743')
+  assert.equal(hotelVia(batch(), lot, true, []), undefined)
+  assert.equal(hotelVia(batch(), { ...site, p: site.p.slice(1) }, false, []), undefined)
+  for (const near of [false, true]) {
+    const b = batch(), owned = []
+    const [base, tower, plant] = hotelVia(b, site, near, owned)
+    assert.deepEqual(base.p, site.p)
+    assert.equal(base.top, tower.base)
+    assert.equal(tower.top, plant.base)
+    assert.ok(tower.top > 41 && tower.top < 42)
+    assert.ok(plant.p.every(([x,z]) => contains(tower.p, x, z)))
+    assert.ok(contains(tower.p, ...kingPoint(129, 33)))
+    assert.ok(contains(base.p, ...kingPoint(129, 57)))
+    assert.equal(contains(tower.p, ...kingPoint(129, 57)), false)
+    assert.equal(contains(base.p, ...kingPoint(138, 34)), false)
+    assert.equal(owned.length, near ? 2 : 0)
+    checkBudget(b, near ? 1650 : 360, near ? 80 : 5)
+  }
+})
+
+test('the brick garage keeps the King and Townsend thresholds on their own grades', t => {
+  mockSigns(t)
+  const site = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0000645')
+  assert.equal(kingGarage(batch(), lot, true, []), undefined)
+  assert.equal(kingGarage(batch(), { ...site, p: site.p.slice(1) }, true, []), undefined)
+  for (const near of [false, true]) {
+    const b = new Batch({ at: (x, z) => z > 1640 ? 4.71 : 6.12 }, {}), owned = []
+    const [main, ...roofs] = kingGarage(b, site, near, owned)
+    assert.deepEqual(main.p, site.p)
+    assert.equal(contains(main.p, ...kingPoint(138, 34)), false)
+    assert.ok(roofs.length === 2 && roofs.every(r => r.base === main.top && r.p.every(([x,z]) => contains(main.p, x, z))))
+    assert.equal(owned.length, near ? 7 : 0)
+    assert.equal(b.surfaces.has('king-leasing'), near)
+    const coords = b.surfaces.get('flat').xyz
+    for (const y of [4.51, 5.92]) assert.ok(coords.some((v, i) => i % 3 === 1 && Math.abs(v - y) < 0.001))
+    checkBudget(b, near ? 3250 : 780, near ? 140 : 9)
   }
 })

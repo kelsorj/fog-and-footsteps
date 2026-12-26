@@ -20,6 +20,38 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607011002',
+    image: 'viahotel',
+    title: 'Hotel VIA on King',
+    note: 'The tower rises above a glass corner and steps down at the rear. The rooftop enclosure is approximate.',
+    id: '0004743',
+    shot: '1706532003396352',
+  },
+  {
+    code: '060750607011002',
+    image: 'viabar',
+    title: 'Bar VIA entrance',
+    note: 'A tile surround, tall glazing and a service grille replace the previous low shopfront.',
+    id: '0004743',
+    shot: '777190778061082',
+  },
+  {
+    code: '060750607011002',
+    image: 'kingoffice',
+    title: 'King Street opposite the ballpark',
+    note: 'Three levels of parking openings sit below office windows. The leasing panels reflect August 2025.',
+    id: '0000645',
+    shot: '2006513446683650',
+  },
+  {
+    code: '060750607011002',
+    image: 'townsendbakery',
+    title: 'Bakery and garage on Townsend',
+    note: 'The bakery and screened garage share the brick frontage. The garage interior remains unmodeled.',
+    id: '0000645',
+    shot: '1319139823210692',
+  },
+  {
+    code: '060750607011002',
     image: 'kinggreen',
     title: 'Townsend Building on King',
     note: 'The five green bays frame a central entrance beneath the building name. An iron fire escape runs up the right side.',

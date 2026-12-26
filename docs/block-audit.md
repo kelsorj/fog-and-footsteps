@@ -211,6 +211,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Second and Townsend, east corner | 1,605 | 0 | Eight comparisons cover both towers, the brick frontage and the bike station. Courtyard, curb details and signal equipment remain open. |
 | MoMo’s and the adjacent apartments on Second | 1,605 | 0 | Six views cover the restaurant and two show the apartment frontage. Rear details, street furnishings, signs and signal positions remain open. |
 | Townsend Building and Garcia and Maggini warehouse | 1,605 | 0 | Eight comparisons cover loading doors, fire escapes, signs and the recessed entrance. Rear and sidewalk details remain open. |
+| Hotel VIA and 153 Townsend | 1,605 | 0 | Eleven comparisons cover hotel height, street glazing, office windows, garage and bakery. Roof equipment, doors and curb details remain open. |
 
 ## Diller Building on Third
 

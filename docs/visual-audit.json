@@ -439044,6 +439044,204 @@
         "model": "110bd713666c0677837c0cac47e06cf95257412a7472293081509e9a31a4d773",
         "note": "The seating, planters and two commercial entrances now sit under the historic warehouse sign. Fixture positions, banners and window decals remain approximate."
       }
+    },
+    {
+      "id": "0004743",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "ab83114ea93e27a0ae2628e5a734063537540e3da31d83de93006228528f2780",
+      "date": "2025-08-18",
+      "photo": "029d62af78d7f9bd388026c66fb95744700fe8f8324240bc8275b187a95d444d",
+      "model": "375425b401dbd43fae7b8f413380e434c7cf58f3b501da96597f64ae78ef059f",
+      "yaw": -1.830961991432917,
+      "view": "Hotel VIA and 153 Townsend (1371.35, 1673.98 m)",
+      "note": "A two-storey storefront replaced the tiled hotel tower and glass bar entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-narrowking2",
+        "model": "9d9cde86688edd7ddb55cac2c075c946801f7d8e8203792d813e28274fa2b0ca",
+        "note": "Glass wraps the alley corner under the cantilevered rooms. Reflections, lighting and paving remain approximate."
+      }
+    },
+    {
+      "id": "0004743",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "bec7a3c2ee0da77ad601432c2dac3ee76541b728645b795dffd99f8010ac89c0",
+      "date": "2025-08-18",
+      "photo": "25c01c569894f4eaa510f4a2788eb2c07963577ca6cc47cc94486e317758e751",
+      "model": "6f8f464ae4694a5e5dc315f829a6f7a86c99730e1a0ff1a72dfcfb57c67f2ae2",
+      "yaw": -2.211291140444314,
+      "view": "Hotel VIA and 153 Townsend (1379.67, 1668.15 m)",
+      "note": "A two-storey storefront replaced the tiled hotel tower and glass bar entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-narrowking3",
+        "model": "ed37f491b1ed8bab78c61cdb2956156cfc0e2ecf9a5569a7f27a24835a5b1ed8",
+        "note": "Bar VIA has a signed glass entrance and a louvered service bay under the terracotta piers. Confirm entrance depth, boards and hardware."
+      }
+    },
+    {
+      "id": "0004743",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "e347a94bcf10c2a64a98c5feecdafc501c44865638563ca9e66788568574af23",
+      "date": "2025-08-18",
+      "photo": "6e92edcfd4dc05288637262e90d4b87f446bbd5b609f31b049e26bef023bedf9",
+      "model": "53c3ffcc348edb8bf8b69064e9f304a89331c62a34f37993751b9f40f8cf1008",
+      "yaw": -0.9857188578375385,
+      "view": "Hotel VIA and 153 Townsend (1363.48, 1679.39 m)",
+      "note": "A two-storey storefront replaced the tiled hotel tower and glass bar entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-viaeast",
+        "model": "61680807775c97b32b01c6143cfb2ae0f1b84fbae0f587aa0bb5828a763f2371",
+        "note": "The hotel rises above the alley with projecting shades and a stepped rear roof. Upper wall and roof fixtures remain approximate."
+      }
+    },
+    {
+      "id": "0004743",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "051d33694789459ed2a0fded18044f298fb8ad4c34c42a0c2e07e8f25436d59e",
+      "date": "2025-08-18",
+      "photo": "36a938000bfbdce4254b2ae0117fbb5d503ed94b3d89807218db7a0b4feae521",
+      "model": "50fb601a49742b4a26560ac6a970809d0877c45edb5c4b17e98325c8c6892718",
+      "yaw": 2.915879662749452,
+      "view": "Hotel VIA and 153 Townsend (1394.51, 1657.52 m)",
+      "note": "A two-storey storefront replaced the tiled hotel tower and glass bar entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-viacorner",
+        "model": "18a71ead76685eacbb38cb167823bb06ca1e89fc8efcd96f100d67bd7f90e401",
+        "note": "Bands of pale infill and clay edging now frame the upper windows. Confirm the setback at the utility door."
+      }
+    },
+    {
+      "id": "0000645",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "b371608bd0563388a62f7e70f3f8b0d0c52d5ecbb1352ae4458f7eb23414a21d",
+      "date": "2025-08-23",
+      "photo": "87952c9cb345e79fd6a39489d2bf8e7087781dd9ee3283534082e5a2d31fca10",
+      "model": "7b148ffd77b019c3b4397411d1b090b79131b6713d492b9f6892cb0b8f8828ba",
+      "yaw": -2.2747251106404733,
+      "view": "Hotel VIA and 153 Townsend (1375.75, 1707.99 m)",
+      "note": "Plain apartment windows replaced the brick office, garage openings and ground-floor shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bigking4top",
+        "model": "13b35674f1e81215e8552c9a6c5e9e2afe5771270aa012d06c97dd21f5866b5c",
+        "note": "The tram stop view shows three levels of garage openings and lighter office glazing with an arched crown. Verify roof fittings and transit furniture."
+      }
+    },
+    {
+      "id": "0000645",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "cbc18942ad602a5ca56e1e166d0685a6adeaed23288236877df2e3b49d36a251",
+      "date": "2025-08-18",
+      "photo": "88b9b8e188b985ec1371e46a24aa00d634bbe761ca36c222f7db7612b7fc4c1d",
+      "model": "d25a1dbda0cdecbca21dd39a168c0b200635fa4132ac3b751c9da9ab03c6751b",
+      "yaw": -1.75039559878991,
+      "view": "Hotel VIA and 153 Townsend (1334.08, 1701.47 m)",
+      "note": "Plain apartment windows replaced the brick office, garage openings and ground-floor shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bigking1",
+        "model": "a98e84dddd4dbefd9b849eb0eb1c6ac395698472c317b27e5484a7b8cccc608c",
+        "note": "Brick piers and the first leasing window now meet the sidewalk. Side gate, kiosk and adjacent facade remain open."
+      }
+    },
+    {
+      "id": "0000645",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "ea48f82e6efc5e3fa6d18c987d1a399854e48a7b08bb3131bb6fe03a24ba05f9",
+      "date": "2025-08-18",
+      "photo": "377def09c760d31079c5931f1b4253c59363f2c34abc56313906004070ea0068",
+      "model": "9521d8e12b5853f2f34728d6d6d35c26d49c48ecabfc2caed8e5e8dd1b88b7e4",
+      "yaw": -2.032021404932184,
+      "view": "Hotel VIA and 153 Townsend (1346.33, 1691.76 m)",
+      "note": "Plain apartment windows replaced the brick office, garage openings and ground-floor shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bigking2",
+        "model": "11f2142b7b5b2d85453a91ba53067bd43beaf57661f3d0edc5eb3b716b22558e",
+        "note": "Large lower panes and leasing panels now flank the curved central opening. The removable graphics follow August 2025."
+      }
+    },
+    {
+      "id": "0000645",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "f27b808753a5bb7f1a3adf92bff43f6f34391b7050882896f7c7fd3fb4c9c2bc",
+      "date": "2025-08-18",
+      "photo": "8698870e9b6f63c71cec6ae4c1fe472d76ff52c1f15645fcaa9ec3e2edd24681",
+      "model": "42260f92930f53913c0a979b5a82edd5b349c1f3fdc63c5a787ef6ed30ee82be",
+      "yaw": -2.300935991198357,
+      "view": "Hotel VIA and 153 Townsend (1357.02, 1683.94 m)",
+      "note": "Plain apartment windows replaced the brick office, garage openings and ground-floor shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bigking3",
+        "model": "930242a90f5fe914daa6c86b4efd0bcfee5f69908dcbcdf1dd2a8c8f22685a36",
+        "note": "The central doorway now separates two display windows. Confirm the side lights, rails and step at the threshold."
+      }
+    },
+    {
+      "id": "0000645",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "9ec3c477fb38758cf731ec49f93ae3e10ef90ec0701c1fce82274abd5e5f7ac1",
+      "date": "2025-08-18",
+      "photo": "a813db12b12f262dad7451cf7f6f1387a8e081eb7e2582e61c0b34475cdefd3b",
+      "model": "a8ca5df444bc99baf4c38740081c1159fa5ff698ef43f05033c9e86ee6d65313",
+      "yaw": 0.9413621662459453,
+      "view": "Hotel VIA and 153 Townsend (1293.48, 1605.08 m)",
+      "note": "Plain apartment windows replaced the brick office, garage openings and ground-floor shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bigking5",
+        "model": "b048c82cfb0999b9b7b2580b01450984920e0b8c6d8108bc7edc05075143a5d8",
+        "note": "Number 153 is back on glass beside the screened parking entry. Trees obscure the dental office, whose position still needs checking."
+      }
+    },
+    {
+      "id": "0000645",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "f3d85e0cfb61bf5f74467d87fcf92531e4be7656b29dc0c6c7c71db23fe97ac7",
+      "date": "2025-08-18",
+      "photo": "ecbb4ff01b53c20f86d3d9a67d9c112f966ef3e95c412aa96cdb14f9f3a10a11",
+      "model": "9b4d8d7e1e9ae1c1bbae5d383c303fd6ef914120fa1305293b467b018cc832f9",
+      "yaw": 1.2968111918444367,
+      "view": "Hotel VIA and 153 Townsend (1309.36, 1594.35 m)",
+      "note": "Plain apartment windows replaced the brick office, garage openings and ground-floor shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-bigking6",
+        "model": "52d04f5e2f1e847ade92a36c69687d4323e3bca031f187105c612ca5be144efc",
+        "note": "The bakery sign, office lettering and patterned garage screen replace residential windows. Confirm driveway depth and projecting shop signs."
+      }
+    },
+    {
+      "id": "0000645",
+      "segment": "7832201",
+      "baseline": "f846db9eca23cb9d5b92c5024d4d7017493a1232",
+      "source": "f43df147b62212d358244e7070ff48ffde6860bcf9c3d8fb48318624dba5fc4d",
+      "date": "2025-08-18",
+      "photo": "6c4a5a91fa73e6253e88d1ad6c8c914b8e352467115174a032524a0bf18affae",
+      "model": "060510161b86b1a015dd0e4533c99d4ebef09ac4fc4246afb8d34761122259a3",
+      "yaw": -1.294785612185131,
+      "view": "Hotel VIA and 153 Townsend (1353.24, 1686.64 m)",
+      "note": "Plain apartment windows replaced the brick office, garage openings and ground-floor shops.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-narrowking0",
+        "model": "12c37710b820f4722d7b130e91ea49227aad196d6176414c71d37524990bd63a",
+        "note": "The garage identification panel is beside the hotel alley. Sign supports, hydrant and curb paint remain open."
+      }
     }
   ]
 }
