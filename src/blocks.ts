@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022010',
+    image: 'stanfordglass',
+    title: 'Brannan and Stanford',
+    note: 'Glazing wraps the corner above a concrete support. Check the upper floor setbacks and crossing.',
+    id: '0000517',
+    shot: '23967582996260044',
+  },
+  {
+    code: '060750615022010',
+    image: 'stanfordbrick',
+    title: 'Brannan entrance',
+    note: 'Red framing and a blue panel replace pale sills. The parklet remains missing.',
+    id: '0000517',
+    shot: '1265434805075626',
+  },
+  {
+    code: '060750615022010',
     image: 'brannanload',
     title: 'Brannan loading wall',
     note: 'Three dark shutters sit under a projecting canopy. Signs and painted lettering remain open.',

@@ -441132,6 +441132,96 @@
         "model": "56b316e70abcb06fcb484c9b8eb6c99d5d039df65f68658f0d4e134ca53e2203",
         "note": "Left bay meets adjoining wall. Check canopy tree."
       }
+    },
+    {
+      "id": "0000517",
+      "segment": "12068000",
+      "baseline": "1ac5b9f3d914fd6b97dc3f6f037e5f27e8d0319b",
+      "source": "1b5d82c22b25a462a131aaecbc52b88522421803a6c76334336bcfad0f2c5670",
+      "date": "2025-08-18",
+      "photo": "102d46a10de4119306be897bbf5187287696fa6017755d22df9a5625894ee458",
+      "model": "d9f02ca2b73da9ef0d78a82abcc1cf54621983088922541df6f4f0a786961215",
+      "yaw": 0.7817320699486401,
+      "view": "Brannan at Stanford (1229.1, 1416.71 m)",
+      "note": "Generic punched windows and pale sills replaced the brick frame and glazed corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br610",
+        "model": "9d042c08ac6f1c145a47b6efb98f048c0dcbd66fb4a9b6ed95f2d3ff40eea899",
+        "note": "Red bays restored. Blue parklet missing."
+      }
+    },
+    {
+      "id": "0000517",
+      "segment": "12068000",
+      "baseline": "1ac5b9f3d914fd6b97dc3f6f037e5f27e8d0319b",
+      "source": "d42fcc25bdbccde51c16e5ec0ecb29177fa8aa52982e0c974da55144c3e598bb",
+      "date": "2025-08-18",
+      "photo": "0c34464a17f44f4f615ffca1fe22cfbac83e92b37552906445a50b2f8f773dfa",
+      "model": "66a91aa175882b957a1ad9f81751be9c14f93f7510bfd7e4c42b574f4d9abc1e",
+      "yaw": 1.04550539288247,
+      "view": "Brannan at Stanford (1239.12, 1409.5 m)",
+      "note": "Generic punched windows and pale sills replaced the brick frame and glazed corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br611",
+        "model": "bc55504b7a766e436bc1139ed2c09635b1ee16d680d52913cd335ccfd94e464e",
+        "note": "Blue entrance panel restored. Check recess and curb."
+      }
+    },
+    {
+      "id": "0000517",
+      "segment": "12068000",
+      "baseline": "1ac5b9f3d914fd6b97dc3f6f037e5f27e8d0319b",
+      "source": "e00c1bcdd8cccae97348745bec96661a8d96d782198b75df32309519028203ce",
+      "date": "2025-08-18",
+      "photo": "cd2f331ab20263e0d1420283b60fceec9f4bcd67e3a031c4753320be2b069378",
+      "model": "8d61b942c8251fd34c2e49356e5f418c3a087addb558b6aa2116b7df4c9ccf54",
+      "yaw": 1.2240963898363095,
+      "view": "Brannan at Stanford (1243.88, 1398.26 m)",
+      "note": "Generic punched windows and pale sills replaced the brick frame and glazed corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br612",
+        "model": "cacd8b14a0928f5959800e4ea42b0f72b6877b32f50423afd061c5fac5e2576b",
+        "note": "Glazing turns corner. Check tree positions."
+      }
+    },
+    {
+      "id": "0000517",
+      "segment": "12068000",
+      "baseline": "1ac5b9f3d914fd6b97dc3f6f037e5f27e8d0319b",
+      "source": "b8ef87b9c59b2e91b67a88382181c9971dc1ccad6624a70fb4e6d68a17d7ffbc",
+      "date": "2025-08-18",
+      "photo": "649597271da3d6cd241bb1aa3d214bf5c7a626d9d4279cc56c9866d67cf84fb5",
+      "model": "e149cd40866b3a07745ac0c4fc82d562dd684cde4639a151689d5d2f2e7820e1",
+      "yaw": 1.4747958182810235,
+      "view": "Brannan at Stanford (1257.4, 1396.54 m)",
+      "note": "Generic punched windows and pale sills replaced the brick frame and glazed corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br613",
+        "model": "d1ecc50f20fb66effbe64346f548a7189cac9f7e37832c64c90945cf7f9fd81c",
+        "note": "Column supports the corner. Check crossing paint."
+      }
+    },
+    {
+      "id": "0000517",
+      "segment": "12068000",
+      "baseline": "1ac5b9f3d914fd6b97dc3f6f037e5f27e8d0319b",
+      "source": "7e7ecc0a70de12cc851229514c0b0507d0553c3cac06764310e8a33cf5adc282",
+      "date": "2025-08-18",
+      "photo": "037a37431a76ffdce4f13c06a155fd4987956a1f371b19200efbc6768be37122",
+      "model": "0f283cbf236ad4ae5a866fc6851364d19837e0e6ffdd18a10adef7e8f3aee2a2",
+      "yaw": 1.5785058275074688,
+      "view": "Brannan at Stanford (1262.98, 1392.68 m)",
+      "note": "Generic punched windows and pale sills replaced the brick frame and glazed corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br614",
+        "model": "9970fd4677e93b0165f488174bcc2d77686984c955382bed9264496398656ec2",
+        "note": "Stanford glazing meets red bays. Check upper setbacks."
+      }
     }
   ]
 }

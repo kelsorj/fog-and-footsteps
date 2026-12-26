@@ -8,6 +8,7 @@ const iron = 0x34363c, brick = 0x914c41
 // August 2025 street views, with roof planes from the B23 laser survey.
 // Guard edge order because the two industrial entrances face opposite ways.
 const sites: Record<string, [number, number, number, number]> = {
+  '0000517':[3,1258.34,1405.27,31.4],
   '0001461':[2,1171.07,1468.6,14.35],
   '0001907':[1,1185.94,1458,19.1],
   '0002014':[1,1205.13,1443.63,19.3],
@@ -44,7 +45,40 @@ export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLa
   const warehouse = lot.id==='0001461', office = lot.id==='0001639', east = lot.id==='0002014'
   const plaster = east ? 0x91897c : 0xbbc7c5
   shell(b,parts,p,7,top,warehouse ? 0x59636d : office ? iron : plaster)
-  if (warehouse) {
+  if (lot.id==='0000517') {
+    // The glass corner turns down Stanford, with a concrete column below.
+    const side = new Wall(b,...p[2],...p[3])
+    for (const wall of [w,side]) {
+      const front = wall === w
+      const span = front ? 6.8 : 15.5
+      const offset = front ? span : 0
+      const corner = front ? 0 : wall.len-span
+      const count = front ? 10 : 11
+      const pitch = (wall.len-span)/count
+      wall.face('flat',0x883f34,offset,7,wall.len-span,top-7,0.03)
+      wall.face('flat',0x253436,corner,7,span,top-7,0.04)
+      for (let floor=0;floor<5;floor++) {
+        const low = floor ? 15.46+(floor-1)*3.78 : y-0.42
+        const height = floor ? 2.88 : 14.72-low
+        grid(wall,corner,low,span,height,near)
+        wall.ledge(iron,corner+span/2,low+height,span,0.22,0.79,0.35)
+        for (let j=0;j<count;j++) {
+          const start = offset+j*pitch
+          if (!floor && front && j===2) wall.face('flat',0x20345e,start,low,pitch, height,0.14)
+          else {
+            if (near) wall.face('flat',0x23282a,start+0.37,low-0.09,pitch-0.74,height+0.18,0.06)
+            wall.face('flat',floor ? 0x495961 : 0x293639,start+0.5,low,pitch-1,height,0.09)
+            if (near) {
+              wall.face('flat',iron,start+pitch/2,low,0.07,height,0.12)
+              wall.ledge(iron,start+pitch/2,low+height-0.17,pitch-0.72,0.32,0.4,0.18)
+            }
+          }
+        }
+      }
+      wall.ledge(iron,wall.len/2,top,wall.len,0.35,0.6,0.25)
+    }
+    w.ledge(0x999994,0.32,12.1,0.57,5.8,0.61,0.31)
+  } else if (warehouse) {
     w.ledge(iron,w.len/2,top,w.len,0.16,0.24,0.1)
     for (let i=0;i<3;i++) {
       const start = w.len-14+i*4.28
