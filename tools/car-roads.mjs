@@ -109,12 +109,13 @@ function parking(path, w, limit, cnn, outer) {
   }
   // The first or last polyline leg may be shorter than the junction buffer.
   spaces = spaces.filter((d) => Math.abs(d) >= 110 && Math.abs(d) <= run * 10 - 110)
-  // Keep the census cap, distributed across both curbs.
-  if (spaces.length <= limit) return spaces
-  return Array.from(
+  // Distribute the census cap before excluding the transit platform
+  // and protected bike lane so existing spaces on the opposite curb stay put.
+  const capped = spaces.length <= limit ? spaces : Array.from(
     { length: limit },
     (_, i) => spaces[Math.floor(((i + (cnn % 97) / 97) * spaces.length) / limit)],
   )
+  return cnn === 147000 ? capped.filter(d => d > 0 || Math.abs(d) / 10 < run - 92) : capped
 }
 const roads = new Map()
 for (const file of readdirSync(world)

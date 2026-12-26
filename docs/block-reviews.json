@@ -635,5 +635,11 @@
     "checked": "Compared five matched views of the storefront and corner. Aligned the canopy to the doorway and rebuilt the Stanford side and three roof ridges.",
     "open": "Check the rear openings, exact Stanford window spacing, service signs, street furniture and adjoining buildings. The western camera centered the neighbor and was excluded.",
     "evidence": "https://www.mapillary.com/app/?pKey=1276587553969551"
+  },
+  "060750615021001": {
+    "name": "Second and Townsend, north corner",
+    "checked": "Compared eight views of the glazed corner, both street elevations, garage and northbound transit stop. Checked roof and shelter heights against laser returns.",
+    "open": "Check the courtyard, service openings, signs, curb extension, angled parking, trees, signal equipment and full extent of the protected bicycle lane.",
+    "evidence": "https://www.mapillary.com/app/?pKey=784687444012024"
   }
 }

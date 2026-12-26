@@ -1,3 +1,5 @@
+import { paintSecondBikeLane, secondPlatform } from './secondPlatform'
+import { secondLofts } from './secondLofts'
 import { merkado } from './merkado'
 import { paintStanford, stanfordSign } from './stanfordStreet'
 import { townsendArches } from './townsendArches'
@@ -851,6 +853,7 @@ function groundTexture(
       g.stroke()
     }
     if (x >= -6000 && x <= -5750 && z >= -250 && z <= 1000) parkPresidioLines(g, block.r)
+    if (x === 1250 && z === 1250) paintSecondBikeLane(g)
     paintCrossings(g, block.details)
     if (z === 1250 && (x === 1000 || x === 1250)) paintStanford(g)
     if (x === 1250 && (z === 1250 || z === 1500)) paintTownsend(g)
@@ -1089,6 +1092,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        secondLofts(batch, item, near) ??
         townsendArches(batch, item, near) ??
         townsendCorner(batch, item, near, entry.owned) ??
         ucsfDiller(batch, item, near, entry.owned) ??
@@ -2732,7 +2736,10 @@ export class CityWorld {
       for (const part of davisCourt(b, near))
         if (near) block.colliders.push(this.player.wall(part.p, part.base, part.top))
     }
-    if (near && key === '5_5') stanfordSign(b)
+    if (near && key === '5_5') {
+      stanfordSign(b)
+      block.colliders.push(...secondPlatform(b, this.player))
+    }
     if (key === '3_-2') block.colliders.push(...customHouseGate(b, near ? this.player : undefined))
     if (key === '-9_13') block.colliders.push(...doloresBridge(b, near ? this.player : undefined, block.owned))
     if (key === '-19_6') block.colliders.push(...goldmanCourts(b, near, this.player))

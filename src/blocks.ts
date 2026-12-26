@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750615021001',
+    image: 'loftcorner',
+    title: 'Second at Townsend',
+    note: 'A cream two-storey corner supports a setback brick wing with three storeys of glass at the corner.',
+    id: '0000830',
+    shot: '784687444012024',
+  },
+  {
+    code: '060750615021001',
+    image: 'loftnorth',
+    title: 'Second Street boarding island',
+    note: 'The red shelter stands on a raised island with the bicycle lane behind it. Northbound cars pass to its left.',
+    id: '0000830',
+    shot: '1863602327538215',
+  },
+  {
+    code: '060750615021001',
+    image: 'loftfront',
+    title: 'Townsend loft entrance',
+    note: 'The paired doors, projecting canopy and raised pediment replace a continuous row of generic shops.',
+    id: '0000830',
+    shot: '1081982257244446',
+  },
+  {
     code: '060750615022010',
     image: 'bricklane',
     title: '130 Townsend at Stanford',

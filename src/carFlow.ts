@@ -110,6 +110,8 @@ function sample(road: Road, s: number, offset: number, reverse = false): Locatio
 
 function along(lane: Lane, d: number) {
   const r = lane.road
+  // Northbound Second runs to the left of the boarding island.
+  if (r.id === 147000 && lane.reverse) return sample(r, r.length - d, -2.64, true)
   const offset = r.oneWay
     ? r.width >= 10.5
       ? 1.48

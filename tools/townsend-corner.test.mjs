@@ -13,6 +13,8 @@ const { Batch, contains } = await server.ssrLoadModule('/src/geometry.ts')
 const { townsendCorner } = await server.ssrLoadModule('/src/townsendCorner.ts')
 const { townsendArches } = await server.ssrLoadModule('/src/townsendArches.ts')
 const { merkado } = await server.ssrLoadModule('/src/merkado.ts')
+const { secondLofts } = await server.ssrLoadModule('/src/secondLofts.ts')
+const { secondPlatform } = await server.ssrLoadModule('/src/secondPlatform.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
 const batch = () => new Batch({ at: () => 5.35 }, {})
 
@@ -77,4 +79,42 @@ test('130 Townsend preserves the storefront source and three roof ridges without
     for (const surface of b.surfaces.values()) assert.ok(surface.xyz.every(Number.isFinite))
   }
   assert.deepEqual(visits, [['0003024-2', '773820305152730']])
+})
+
+test('Second lofts preserve the surveyed courts and step back at the glazed corner', () => {
+  const site = JSON.parse(readFileSync('public/world/5_5.json')).b.find(b => b.id === '0000830')
+  assert.equal(secondLofts(batch(), lot, true), undefined)
+  assert.equal(secondLofts(batch(), { ...site, p: site.p.slice(1) }, true), undefined)
+  const counts = [true, false].map(near => {
+    const b = batch()
+    const [base, upper] = secondLofts(b, site, near)
+    assert.deepEqual(base.p, site.p)
+    assert.equal(base.top, upper.base)
+    assert.ok(upper.top > 23 && upper.top < 23.5)
+    assert.equal(contains(upper.p, ...site.p[12]), false)
+    for (const v of [29, 60]) {
+      for (const { p } of [base, upper]) {
+        assert.equal(contains(p, 1425.36 + 0.811 * 30 - 0.585 * v, 1491.89 - 0.585 * 30 - 0.811 * v), false)
+      }
+    }
+    let count = 0
+    for (const surface of b.surfaces.values()) {
+      assert.ok(surface.xyz.every(Number.isFinite))
+      count += surface.index.length / 3
+    }
+    return count
+  })
+  assert.ok(counts[0] < 2700 && counts[1] < 1100 && counts[1] < counts[0] / 2, String(counts))
+})
+
+test('Second boarding island and shelter fit between traffic and the bicycle bypass', () => {
+  const b = batch()
+  const barriers = secondPlatform(b, { box: (...args) => args })
+  assert.equal(barriers.length, 2)
+  const xyz = b.surfaces.get('flat').xyz
+  assert.ok(xyz.length && xyz.every(Number.isFinite))
+  for (let i = 0; i < xyz.length; i += 3) {
+    const u = 0.81 * (xyz[i] - 1422.06) - 0.586 * (xyz[i+2] - 1510.91)
+    assert.ok(u > 4.5 && u < 6.84, String(u))
+  }
 })

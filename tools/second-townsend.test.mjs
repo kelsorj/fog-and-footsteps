@@ -75,3 +75,25 @@ test('Stanford retains both junctions, a single parking curb and space to stop b
     }
   }
 })
+
+test('northbound Second leaves the platform and bike bypass clear', async () => {
+  const { CarFlow } = await import('../src/carFlow.ts')
+  const rows = read('world/car-roads')
+  const [, , , path, spaces] = rows.find(([id]) => id === 147000)
+  assert.deepEqual(path.at(-1), [x, z])
+  const run = Math.hypot(path[0][0] - x, path[0][1] - z)
+  assert.ok(spaces.some(s => s < 0) && spaces.some(s => s / 10 > run - 92))
+  assert.ok(spaces.every(s => s > 0 || run + s / 10 >= 92))
+  const flow = new CarFlow(rows)
+  let seen = false
+  for (let i = 0; i < 300; i++) {
+    const { moving } = flow.tick(0.1, 1395, 1460, 480, false, false, [], i === 0)
+    for (const car of moving) {
+      const [u, v] = local(car.x, car.z)
+      if (v > -38 || v < -71 || u < 0 || u > 9.5) continue
+      assert.ok(u + 1.25 < 4.61, String(u))
+      seen = true
+    }
+  }
+  assert.ok(seen)
+})

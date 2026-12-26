@@ -207,6 +207,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Second and Townsend | 1,605 | 0 | All four crosswalks adjusted and both curb directions passed. Rechecked 101 Townsend in six views. The roof, entrance recess, service lane and signal arms remain open. |
 | Townsend from Second to Stanford | 1,605 | 0 | Eight rechecks cover the gray hall and service gate. Check obscured bays, signs, flags and entrance depth. |
 | Merkado at 130 Townsend | 1,605 | 0 | Five rechecks cover the storefront and corner. Rear openings, bay spacing and curbside fixtures remain open. |
+| Second and Townsend, north corner | 1,605 | 0 | Eight comparisons cover the corner, garage and boarding island. Courtyard, curb and street details remain open. |
 
 ## Diller Building on Third
 

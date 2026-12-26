@@ -1,5 +1,5 @@
 {
-  "inspected": "2026-12-25",
+  "inspected": "2026-12-26",
   "baseline": "e229b5fe89e8e162b4a6ffb3848926353e348091",
   "wallCatalog": "1797608021223536884",
   "entries": [
@@ -438467,6 +438467,150 @@
         "revision": "soma-secondtown-bricklong",
         "model": "4917b495cea959628943416d54350c49f3006eacfb8f7472b3fb74c8fb5a62ec",
         "note": "Both low corner silhouettes are now distinct. The gray hall still lacks flags and some trees obscure this view."
+      }
+    },
+    {
+      "id": "0000830",
+      "segment": "12655000",
+      "baseline": "def73bd6fa7ace0f4698e47989be8aad084c5f6e",
+      "source": "ea91ac66e133252bbd21bb6652f1b6754631d3b22f58a4f3981dd9c1471ae6a0",
+      "date": "2025-08-22",
+      "photo": "689ed399b53e3aa87194a7ca25dae972bd8bbe8ae857b3c866ee7c082c24850d",
+      "model": "2d4521a0c06a0b65a275ae2a4c0f399ea0cb828438d80a55aeebc41aaea9e4ab",
+      "yaw": -1.627293515262091,
+      "view": "North corner of Second at Townsend (1429.07, 1511.6 m)",
+      "note": "A generic green apartment facade hid the cream lower floors, brick setback and glass corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loftcorner",
+        "model": "9c40c1916939c7fa0559ff9ee68c98a2b48748f06ba60978f233d0ff6e3abcf2",
+        "note": "The stepped cream parapet now sits below a recessed brick upper wing with a glazed corner. Street signals and small signs remain open."
+      }
+    },
+    {
+      "id": "0000830",
+      "segment": "12655000",
+      "baseline": "def73bd6fa7ace0f4698e47989be8aad084c5f6e",
+      "source": "594acdeab5fc5c9fcbd4ea35fe489c7dfc64b2ed3a82fd11285839a1aa3c15fc",
+      "date": "2025-08-23",
+      "photo": "8220cc2f2eb909f74e5c980ea01e1bfbcb8e1423c7d783a6b7824df32ba03a07",
+      "model": "28e4bf18e3de40d3c43b2a4797fd20f2075c642b747642eba674b52447954a37",
+      "yaw": -0.8933906191609493,
+      "view": "North corner of Second at Townsend (1410.47, 1495.55 m)",
+      "note": "A generic green apartment facade hid the cream lower floors, brick setback and glass corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loftsecond",
+        "model": "38bc6a6402526a187d68e1e650cee1102d800cb08198cf481f2392c506b65790",
+        "note": "Paired doors and an entrance canopy now face Second. Bike racks and hardware still need review."
+      }
+    },
+    {
+      "id": "0000830",
+      "segment": "12655000",
+      "baseline": "def73bd6fa7ace0f4698e47989be8aad084c5f6e",
+      "source": "e0b263c2f716e8a9153334849ffdc3105e0e45dc172e92692d87efd31758b0d2",
+      "date": "2025-08-22",
+      "photo": "adffd8f5b658ec08875746af94690f3f2baf06a6b5e65382c74b8473113564bb",
+      "model": "8628aa3c9604279e9de460c053db2137201dd372e6436c476e04884ec1d698df",
+      "yaw": 0.37015672784503734,
+      "view": "North corner of Second at Townsend (1390.2, 1460.72 m)",
+      "note": "A generic green apartment facade hid the cream lower floors, brick setback and glass corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loftnorth",
+        "model": "de98286ac92b71f1f8e95b2f13ebb94afd9bb54821d7e0a0dc1cb450818e9e37",
+        "note": "The view toward Townsend now includes the red wave roof, bench, island and bicycle bypass. Panel graphics and bollards remain open."
+      }
+    },
+    {
+      "id": "0000830",
+      "segment": "12655000",
+      "baseline": "def73bd6fa7ace0f4698e47989be8aad084c5f6e",
+      "source": "1290e02b6be1bcb4401ff547ed253045eb261cd9b689f55fc93f1ab8997ee7cc",
+      "date": "2025-08-18",
+      "photo": "48d52b4670ac242bca23d9c7b08c3e8e19c68795708dce691ece3a0b045b875b",
+      "model": "7dff25adc749b8fb730dc0ba7154968cc4d1d39074f531b538f9209a00686738",
+      "yaw": -2.844589521141176,
+      "view": "North corner of Second at Townsend (1457.55, 1484.35 m)",
+      "note": "A generic green apartment facade hid the cream lower floors, brick setback and glass corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-lofteast",
+        "model": "83ec1d8867ead7efa1d0b83a2026731cc02997d55af90fbd0302203fc43c77cf",
+        "note": "There is now a recessed dark garage opening near the east end of the cream frontage. Angled parking and service doors remain open."
+      }
+    },
+    {
+      "id": "0000830",
+      "segment": "12655000",
+      "baseline": "def73bd6fa7ace0f4698e47989be8aad084c5f6e",
+      "source": "87627e60ca48d38fd87128e0d73e8acf2d299ad2f230376dfa4d5c025ba30d5d",
+      "date": "2025-08-18",
+      "photo": "60bd8e3c13eee6181f7837e59bd83a4e683b0e21e2704c3a72814dee6b6c5158",
+      "model": "878cb4b53c8e75efb69f4bb56555f53eabc0542a5be275fdd5c030892bef8c31",
+      "yaw": -2.169873935543041,
+      "view": "North corner of Second at Townsend (1442.11, 1497.13 m)",
+      "note": "A generic green apartment facade hid the cream lower floors, brick setback and glass corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loftfront",
+        "model": "6a9b1c8d1e100878e4eedac42b00788754294caa67847c8198765f373f2bceaf",
+        "note": "The entrance sits below paired windows and a shallow pediment. The sidewalk extension and paving still differ."
+      }
+    },
+    {
+      "id": "0000830",
+      "segment": "12655000",
+      "baseline": "def73bd6fa7ace0f4698e47989be8aad084c5f6e",
+      "source": "0559df8f0870e14a88445abf20bff73b7286de1196da8aa7c757177a97c360f5",
+      "date": "2025-08-22",
+      "photo": "78cb5dff4c3378fa86bbf1b022033eaca57f6befa9e4a2aff1eb3e3b2e7b9326",
+      "model": "0bb980b3cdfc608c0896e0ce5a20f48ef46305666dd2857c438812233d45378b",
+      "yaw": -0.07617246552839932,
+      "view": "North corner of Second at Townsend (1402.76, 1476.85 m)",
+      "note": "A generic green apartment facade hid the cream lower floors, brick setback and glass corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loftmid",
+        "model": "6227ecb3dabc384baa43ec7a82b42e97c5455fae1f497b77243700316d46b5c8",
+        "note": "Low horizontal window bands now follow the Second Street grade above the green bicycle lane. Tree placement and curb fixtures are approximate."
+      }
+    },
+    {
+      "id": "0000830",
+      "segment": "12655000",
+      "baseline": "def73bd6fa7ace0f4698e47989be8aad084c5f6e",
+      "source": "ba0dc36c495ef43044138e4b22b6e89b1a0134d52dcf5970f3f3df3091d45716",
+      "date": "2025-08-22",
+      "photo": "6cb6483cbee8a5fab3f14039d3d7c92046ce37ce1dd69877e11b846a44c7fa7a",
+      "model": "561a815eccadc43181ad965fb4cbaed5ad18610111ec68b3d379f70a50988a16",
+      "yaw": 0.532536987088408,
+      "view": "North corner of Second at Townsend (1378.64, 1446.5 m)",
+      "note": "A generic green apartment facade hid the cream lower floors, brick setback and glass corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loftwest",
+        "model": "b8cc2dae55ec977543cc1ce853e8ff17dc4a018bdca15f5a1b09734843d36b41",
+        "note": "The brick return leads to the cream facade and a separate boarding island. The exact end of the cycle lane remains open."
+      }
+    },
+    {
+      "id": "0000830",
+      "segment": "12655000",
+      "baseline": "def73bd6fa7ace0f4698e47989be8aad084c5f6e",
+      "source": "e7a79a141fcfee0077e4bf350368cc4ff4b0a657fa739f8cffa1f2a773f256dc",
+      "date": "2025-08-18",
+      "photo": "03c3fa3806264a83bc8a3daecc0095b05d45b5cc21a395ecb84cda9967c95a2c",
+      "model": "2ad85cd62aec13b9aa05d8478edbe52dd66f270c0642207d4bb64877fdb44dcc",
+      "yaw": -1.2384574879097883,
+      "view": "North corner of Second at Townsend (1410.63, 1522.43 m)",
+      "note": "A generic green apartment facade hid the cream lower floors, brick setback and glass corner.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-loftfar",
+        "model": "7ab1a8459104c5cbb97df1dc35d7cc9f0f325e8269efe0d0f09c8d2cb9d439fb",
+        "note": "The long brick frontage steps back behind a two-storey corner on the Townsend approach. Signal hardware and street furniture remain open."
       }
     }
   ]
