@@ -243,6 +243,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Local Tap and neighbor | 1,605 | 0 | Five comparisons of two fronts. Check trees, patio and door depth. |
 | Third between Brannan and Townsend | 1,605 | 0 | Six views of two industrial fronts. Check arch, stairs and signs. |
 | Townsend corners | 1,605 | 0 | Six views. Check lobby, side windows and Ritch curbs. |
+| Townsend at Clyde and Lusk | 1,605 | 0 | Eight views. Check repeated bay, glass curvature and Lusk curb widths. |
 
 ## Diller Building on Third
 

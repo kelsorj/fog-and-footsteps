@@ -442932,6 +442932,150 @@
         "model": "86a444964aa212c176d1a570b0d8e764a345bd749972a58e5061013fc03a7c27",
         "note": "Ritch brick return replaces green awning. Verify service openings."
       }
+    },
+    {
+      "id": "0002834",
+      "segment": "4225000",
+      "baseline": "07d74279dd9f379772c0405d87e1abdaeddad114",
+      "source": "ad1b2778ad19a4f7ff66a9b68c141fd3b22df5961a27a071178d02d4be1dd056",
+      "date": "2025-08-18",
+      "photo": "8a25105b9aa592201d7dd7af3a2c6a30eeed3274650e4e3ae5ab84224a1c73ce",
+      "model": "d3eb71ee3ac80f6ac5f58bde78a8aab748f6529abc71745230b616daa97c404c",
+      "yaw": -2.572722929818681,
+      "view": "Townsend at Clyde and Lusk (1142.79, 1714.69 m)",
+      "note": "Photo includes building across Clyde and misses the crown.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br82a0",
+        "model": "ed448715bc256e3b93a02081833f569d24f5187b3e967c9299d6907525e327b9",
+        "note": "Crown and piers added. Verify alley doors."
+      }
+    },
+    {
+      "id": "0002834",
+      "segment": "4225000",
+      "baseline": "07d74279dd9f379772c0405d87e1abdaeddad114",
+      "source": "0180f6e4cfc99709ff526990657698952f0f095cbdd50df3a18389b2d887ef9e",
+      "date": "2025-08-18",
+      "photo": "26ec4168e070ce0171c6bbe9396e2e4ab08291081b9a25d5bd973860c6901d5a",
+      "model": "541648d55d6cc1bbed5518730715ce7945c4aee75596d5fd79587cf094ccbfd1",
+      "yaw": -2.302273176183508,
+      "view": "Townsend at Clyde and Lusk (1133.71, 1720.22 m)",
+      "note": "Photo includes building across Clyde and misses the crown.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br82a1",
+        "model": "bbb79ace5a28d60d92fcd03656cbf4ec0069b46a145f0f714928b3cec8547b7e",
+        "note": "Across-alley image removed. Last bay approximated from another window."
+      }
+    },
+    {
+      "id": "0002834",
+      "segment": "4225000",
+      "baseline": "07d74279dd9f379772c0405d87e1abdaeddad114",
+      "source": "5359cd1511680289b59120487198c79d1b2bce829b0150f49a849e94cf85c8d1",
+      "date": "2025-08-18",
+      "photo": "6fc8e396f2014bd01cf8d3cc5c3ca10bcf427343d7294cffcd65b5e889a8982c",
+      "model": "8fa52236f2daff35494cff9bb9027d905a9ddf54db32ee84b471d2aaabcaae3a",
+      "yaw": -1.9952600649271583,
+      "view": "Townsend at Clyde and Lusk (1124.58, 1726.25 m)",
+      "note": "Photo includes building across Clyde and misses the crown.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br82a2",
+        "model": "6d0c71e416fc046c875b2784ff13dbac778fadb0dfb4eae3849b503e597bf160",
+        "note": "Green piers restored. Verify sign proportions."
+      }
+    },
+    {
+      "id": "0002834",
+      "segment": "4225000",
+      "baseline": "07d74279dd9f379772c0405d87e1abdaeddad114",
+      "source": "c7e2643f6ac500b78037171fbef9023d2be4212ff394c715db8bd57ee24a9552",
+      "date": "2025-08-18",
+      "photo": "ae2a06884de099e8cf0805548559453083b9213bcd3f894dfa37446f4c671f2f",
+      "model": "2228f7c44a12802a19a1ae80dc5d81904deac35e0a676d38e3f5b7732a2d4d2e",
+      "yaw": -1.892727591824316,
+      "view": "Townsend at Clyde and Lusk (1121.45, 1728.45 m)",
+      "note": "Photo includes building across Clyde and misses the crown.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br82a3",
+        "model": "f4f324aa675ab590ef0519d4635003e7b2dfdf33f10f7a0c16407e13a4a959a5",
+        "note": "Alley color corrected. Service openings remain open."
+      }
+    },
+    {
+      "id": "0003464",
+      "segment": "8548000",
+      "baseline": "07d74279dd9f379772c0405d87e1abdaeddad114",
+      "source": "94a3ee2cd67607ae77af766145fc472e350360e5d34f1b72ceefa63002bf0faf",
+      "date": "2025-08-18",
+      "photo": "2b51d7ab8103a8738c6d89eccf449894cdd53cfe778c4cfd88529d5028d91946",
+      "model": "3a37fb66f31079d44977363e1872d21e470fa3067ce91996a076a3578e7d1ee7",
+      "yaw": -2.758213990968808,
+      "view": "Townsend at Clyde and Lusk (1087.49, 1752.37 m)",
+      "note": "Flat dark tower without glazed lobby or stepped roofs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br82b0",
+        "model": "ec9e93c26651740b8edd75a07c2ab7e67624d4ced68b30553a9cb361e7f7072f",
+        "note": "Terracotta bands and setback upper floor added. Check curb offset."
+      }
+    },
+    {
+      "id": "0003464",
+      "segment": "8548000",
+      "baseline": "07d74279dd9f379772c0405d87e1abdaeddad114",
+      "source": "ed82a4ecab643d76837ab60a1205aff25bf9ee22a9710449fcf4c51c3779959f",
+      "date": "2025-08-18",
+      "photo": "242c670baaf429f576ebdcf63b09edd8dc3c3035771dfff369ebffa48c3b2227",
+      "model": "6c95462728e4983bc880a58056f529645398500e52bd8744ea6452e852f79803",
+      "yaw": -2.5295916375690326,
+      "view": "Townsend at Clyde and Lusk (1078.32, 1758.66 m)",
+      "note": "Flat dark tower without glazed lobby or stepped roofs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br82b1",
+        "model": "9f9f417f30a1370f0f97319faeaac94ec7a13b360705b00ca278da91691dfc09",
+        "note": "Glazed lobby and terrace restored. Verify curved glass and door details."
+      }
+    },
+    {
+      "id": "0003464",
+      "segment": "8548000",
+      "baseline": "07d74279dd9f379772c0405d87e1abdaeddad114",
+      "source": "b016b638154d6025895e525c37078b479219b664b21dc421ba401089ae938577",
+      "date": "2025-08-18",
+      "photo": "bde90123fb7567c7ef0a6b3551ad8ef9dd1bd307081b8b0352f63dfb4e14307a",
+      "model": "eb74bd1d4d115475e7d49b80e39b725724222a2c0927f31e3a8c954dd098c2dd",
+      "yaw": -1.9428167251420887,
+      "view": "Townsend at Clyde and Lusk (1059.17, 1771.84 m)",
+      "note": "Flat dark tower without glazed lobby or stepped roofs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br82b2",
+        "model": "6ef24a79bd931e3eb04af01275f72acaeb81ad49464aad705e511e5705156e36",
+        "note": "Terrace wall and roof step added. Check planting and flagpoles."
+      }
+    },
+    {
+      "id": "0003464",
+      "segment": "8548000",
+      "baseline": "07d74279dd9f379772c0405d87e1abdaeddad114",
+      "source": "17349d42424efe9d9876d087179cbc701920e8c4c9c4252bc3be868c2da2edb6",
+      "date": "2025-08-18",
+      "photo": "672f704159d716ebcdd3679032e38c89ea8647a784cfb5fa826ccb36955e689d",
+      "model": "016b1dbe48c942d53c27569c3a82db5f1da6236c314e03ec83b8948041ee2974",
+      "yaw": -1.7257901311882788,
+      "view": "Townsend at Clyde and Lusk (1051.44, 1777.26 m)",
+      "note": "Flat dark tower without glazed lobby or stepped roofs.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br82b3",
+        "model": "4a68932c553958c1aec0b818868549cb204e6a3b9259e4fb04f62dec4152a69f",
+        "note": "Side banding continues around corner. Verify retaining wall."
+      }
     }
   ]
 }

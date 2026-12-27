@@ -752,3 +752,19 @@ test('Townsend corners keep their photo frontage separate from side walls',()=>{
   assert.ok(Math.min(...b.surfaces.get('0002210-0').uv)>-0.01)
   checkBudget(b,60,1)
 })
+
+test('Townsend at Lusk steps back above the parapet and Clyde excludes the next building',()=>{
+  const lots=JSON.parse(readFileSync('public/world/4_6.json')).b
+  const tower=lots.find(v=>v.id==='0003464')
+  for(const near of [true,false]){
+    const b=batch(), parts=townsendOffices(b,tower,near,[])
+    assert.deepEqual(parts.map(v=>v.top),[27.18,31.25,35.76,8.64,8.64,14.1])
+    checkBudget(b,near ? 710 : 310,near ? 55 : 1)
+  }
+  const p=lots.find(v=>v.id==='0002834').p
+  const b=batch(), w=new Wall(b,...p[3],...p[0])
+  assert.equal(northTownsendPhoto(w,'0002834-3','different',6,14),false)
+  assert.ok(northTownsendPhoto(w,'0002834-3','1108405397926479',6,14))
+  assert.ok(b.surfaces.get('0002834-3').uv.every((v,i)=>i%2 || v>=0.28))
+  checkBudget(b,40,14)
+})

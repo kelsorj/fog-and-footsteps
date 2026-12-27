@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750180001005',
+    image: 'clydecrown',
+    title: 'Townsend at Clyde',
+    note: 'Green relief and a stepped crown restore the entrance. The last window repeats a complete bay from the same frontage.',
+    id: '0002834',
+    shot: '1348507013561281',
+  },
+  {
+    code: '060750180001005',
+    image: 'luskterrace',
+    title: 'Townsend at Lusk',
+    note: 'Terracotta bands and a garden terrace flank a projecting lobby. Glass curvature remains approximate.',
+    id: '0003464',
+    shot: '770567965448108',
+  },
+  {
     code: '060750180001007',
     image: 'townsendwrap',
     title: '200 Townsend from Third',

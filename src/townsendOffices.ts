@@ -113,6 +113,7 @@ function office135(w: Wall, near: boolean, owned: MeshLambertMaterial[]) {
 
 export function townsendOffices(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
   const p = lot.p
+  if (lot.id==='0003464' && p.length===11 && p[0][0]===1044.84) return luskTower(b,lot,near)
   if (p.length !== 4) return
   const sap = lot.id === '0002920' && p[0][0] === 1386.87 && p[0][1] === 1597.11
   if (!sap && (lot.id !== '0002604' || p[0][0] !== 1365.83 || p[0][1] !== 1612.19)) return
@@ -157,6 +158,27 @@ export function townsendPhoto(w: Wall, name: string, photo: string, base: number
 // The north side garage photos include the adjoining building on the left
 // and parked cars at the bottom. Anchor the retained door panels at grade.
 export function northTownsendPhoto(w: Wall, name: string, photo: string, floor: number, roof: number) {
+  // The left quarter of the source is across Clyde. Reuse a complete
+  // window bay at the cropped right end and give the flutes real relief.
+  if(name==='0002834-3' && photo==='1108405397926479' && w.x===1112.15){
+    const bay=w.len/5, jade=0x278372, stone=0xc6c1ae
+    const spans=[[0.28,0.435],[0.435,0.61],[0.61,0.825],[0.825,0.989],[0.435,0.61]]
+    w.face('flat',jade,0,floor-0.45,w.len,1.29,0.03)
+    for(const [i,[left,right]] of spans.entries()){
+      w.face(name,0xffffff,i*bay,floor-0.11,bay,roof-floor+0.11,0.06,[left,0.025,right,1])
+    }
+    for(let i=0;i<=5;i++){
+      const x=0.19+(w.len-0.38)*i/5
+      const h=roof-floor+(i===2 || i===3 ? 1.19 : 0.48)
+      w.ledge(stone,x,floor+h/2,0.59,h,0.38,0.2)
+      w.face('flat',jade,x-0.15,floor,0.3,h-0.14,0.41)
+    }
+    for(let i=-3;i<=3;i++){
+      const h=1.74-Math.abs(i)*0.32
+      w.ledge(i%2 ? jade : 0x459a88,w.len/2+i*0.45,roof+h/2-0.12,0.45,h,0.54,0.25)
+    }
+    return true
+  }
   // Exclude the parked car and the image of Third wrapping around the right edge.
   if(name==='0002210-0' && photo==='4211364599108605' && w.x===1160.53){
     const start=floor+4.83
@@ -259,6 +281,11 @@ export function townsend180(w: Wall, photo: string, floor: number, roof: number)
 // Third and Ritch returns at Townsend, August 2025. Keep the existing
 // photographic Townsend walls separate from their perpendicular returns.
 export function townsendReturns(w: Wall,id:string,i:number,base:number,top:number,near:boolean){
+  if(id==='0002834' && (i===0 || i===2)){
+    w.face('flat',0xbcb7a9,0,base,w.len,top-base)
+    w.face('flat',0x327465,0,base,w.len,1.48,0.06)
+    return true
+  }
   const third=id==='0002210' && i===1 && w.x===1180.24
   const ritch=id==='0006267' && i===1 && w.x===1126.57
   if(!third && !ritch) return false
@@ -298,4 +325,45 @@ export function townsendReturns(w: Wall,id:string,i:number,base:number,top:numbe
     }
   }
   return true
+}
+
+// B23 returns at Townsend and Lusk put the main parapet below the inset
+// upper floor and the mechanical room. Dimensions here are in frontage axes.
+function luskTower(b:Batch,lot:Building,near:boolean){
+  const p=lot.p, parts:Part[]=[]
+  const w=new Wall(b,...p[0],...p[1])
+  const clay=0xb97560, glass=0x293137
+  shell(b,parts,p,lot.base,27.18,clay)
+  for(let i=0;i<p.length;i++){
+    const side=new Wall(b,...p[i],...p[(i+1)%p.length])
+    const bays=Math.max(1,Math.round(side.len/7.6))
+    for(let k=0;k<5;k++){
+      const y=9.24+3.65*k
+      side.face('flat',glass,0,y,side.len,2.24,0.045)
+      if(!near || bays===1) continue
+      for(let n=1;n<bays;n++) side.ledge(clay,n*side.len/bays,y+1.12,0.56,2.28,0.29,0.08)
+      for(let n=1;n<bays*4;n++) if(n%4) side.face('flat',0x171f26,n*side.len/(4*bays),y,0.07,2.24,0.075)
+    }
+  }
+  const inset=volume(w,11,-16.7,21.4,24.8,27.18,31.25)
+  shell(b,parts,inset.p,27.18,31.25,clay)
+  for(let i=0;i<4;i++){
+    const wall=new Wall(b,...inset.p[i],...inset.p[(i+1)%4])
+    wall.face('flat',glass,0.32,27.63,wall.len-0.64,2.47,0.04)
+  }
+  shell(b,parts,volume(w,4.8,-13.4,8.2,9.8,31.25,35.76).p,31.25,35.76,0x91877e)
+  // Low terrace and two wings leave a recessed approach to the glass lobby.
+  for(const [left,right,depth] of [[-0.8,10.2,6.8],[17.9,24.2,4.9]]){
+    shell(b,parts,volume(w,(left+right)/2,depth/2,right-left,depth,lot.base,8.64).p,lot.base,8.64,clay)
+    w.face('flat',0x663f36,left,7.54,right-left,0.22,depth+0.06)
+    if(near) w.ledge(0x596340,(left+right)/2,8.98,right-left-0.45,0.69,0.95,depth-0.84)
+  }
+  shell(b,parts,volume(w,14.05,1.76,7.6,3.52,lot.base,14.1).p,lot.base,14.1,0x475562)
+  w.face('flat',glass,11.82,lot.base,4.46,3.42,3.56)
+  w.ledge(0x858786,14.05,8.1,5.12,0.32,2.36,4.62)
+  if(near){
+    for(let j=0;j<=6;j++) w.face('flat',0xb4b6b4,10.25+j*1.26,lot.base,0.07,14.1-lot.base,3.61)
+    for(let j=0;j<5;j++) w.face('flat',0x8b9399,10.25,8.32+j*1.4,7.6,0.07,3.62)
+  }
+  return recordProfile(lot,parts)
 }
