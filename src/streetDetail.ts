@@ -631,6 +631,16 @@ export class StreetDetail {
         }
       }
     }
+    // The two Channel carriageways leave a gap under the Muni tracks.
+    // Fill the rail reservation through the bend without routing cars onto it.
+    if (key === '4_8' || key === '5_8') {
+      roads.push(['Channel', 9, [[1206, 2155], [1211, 2161], [1218, 2166],
+        [1226, 2169.5], [1237, 2171.75], [1308, 2177.4], [1347, 2180.6]], 1, 'apron'])
+      // B23 gutter breaks at x=1235 sit at z=2161 and z=2182.
+      roads.push(['Channel', 11, [[1212, 2163], [1221, 2165], [1235, 2166.5],
+        [1250, 2168], [1265, 2169]], 1, 'apron'])
+      roads.push(['Channel', 11, [[1215, 2178], [1235, 2177], [1250, 2178.5]], 1, 'apron'])
+    }
     // Third retains the wider King approach up to the bridge taper.
     if (key === '5_7') {
       const edge = (run: number, offset: number): Point =>

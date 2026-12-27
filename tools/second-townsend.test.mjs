@@ -180,3 +180,30 @@ test('Fourth widens south of the bridge without losing the Channel stop line', (
   const approach = read('world/car-roads').find(r => r[0] === 19980000)
   assert.ok(approach[6].stop[1] >= 21)
 })
+
+test('Channel rail bend stays clear of sidewalk on both sides of the tile boundary', () => {
+  const tracks = read('world/railways').paths.filter(r => [145486768,685523690].includes(r[3]))
+  assert.equal(tracks.length, 2)
+  for (const key of ['4_8', '5_8']) {
+    const raw = read('world/' + key).r
+    const { roads, details } = map.tile(key, raw)
+    const x0 = key === '4_8' ? 1000 : 1250
+    const { positions, gutter } = curbMesh(x0, 2000, roads, details, () => {}, () => 0)
+    const edges = gutter.map(i => [positions[3*i], positions[3*i+2]])
+    for (const [, , path] of tracks) {
+      let checked = 0
+      for (let i = 1; i < path.length; i++) {
+        const [x,z] = path[i-1], [u,v] = path[i]
+        if (Math.min(x,u) > 1345 || Math.max(x,u) < 1210) continue
+        const steps = Math.ceil(Math.hypot(u-x,v-z))
+        for (let j = 0; j < steps; j++) {
+          const a = x+(u-x)*j/steps, b = z+(v-z)*j/steps
+          if (a < Math.max(1210,x0) || a >= Math.min(1345,x0+250) || b < 2154 || b > 2185) continue
+          assert.ok(!edges.some(([p,q]) => (p-a)**2+(q-b)**2 < 1.5**2), [key,a,b].join())
+          checked++
+        }
+      }
+      assert.ok(checked > 30)
+    }
+  }
+})

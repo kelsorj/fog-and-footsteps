@@ -695,5 +695,11 @@
     "checked": "Three street views and B23 elevations. Widened the landing around the tracks and extended the north crossing at Channel.",
     "open": "Conflicting curb inventory. Check the median, parking, signals and the tracks through Channel. No building accepted.",
     "evidence": "https://www.mapillary.com/app/?pKey=1063453342437406"
+  },
+  "060750607032002": {
+    "name": "Channel rail bend",
+    "checked": "Three street views and B23 profiles. Cleared the rail bend across two map tiles and extended the east crossing.",
+    "open": "Verify the south curb, median limits, transit paint, signals and missing corner buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=2057801044626213"
   }
 }

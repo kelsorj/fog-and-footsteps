@@ -7601,7 +7601,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 34164000,MISSION BAY BLVD / TERRY A FRANCOIS BLVD,1603.37,2586.67,insufficient-survey,0.0,103.1,,,yes,2,0
 34165000,MISSION BAY BLVD / TERRY A FRANCOIS BLVD,1606.62,2637.54,insufficient-survey,0.0,102.4,,,yes,1,0
 34166000,TERRY A FRANCOIS BLVD / WARRIORS WAY,1587.97,2841.07,insufficient-survey,0.0,103.0,,,yes,3,0
-34167000,04TH ST / CHANNEL ST,1216.43,2183.66,discrepancy,41.9,112.8,9.5,3.8,yes,3,0
+34167000,04TH ST / CHANNEL ST,1216.43,2183.66,discrepancy,41.9,83.3,9.5,4.5,yes,3,0
 34168000,04TH ST / LONG BRIDGE ST,1218.82,2280.73,insufficient-survey,0.0,101.3,,,yes,2,0
 34169000,04TH ST / MISSION ROCK ST,1213.03,2351.25,insufficient-survey,0.0,102.7,,,yes,4,0
 34170000,04TH ST / CHINA BASIN ST,1204.54,2454.81,insufficient-survey,0.0,123.4,,,yes,4,0

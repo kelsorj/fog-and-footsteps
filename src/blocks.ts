@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607032002',
+    image: 'channelrail',
+    title: 'Channel looking toward Fourth',
+    note: 'Removed the sidewalk crossing the Muni tracks. The south curb needs more work.',
+    walk: './#walk-1221_2169',
+    shot: '2057801044626213',
+  },
+  {
     code: '060750607012000',
     image: 'channelsouth',
     title: 'Fourth toward Channel',
