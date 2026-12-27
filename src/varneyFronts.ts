@@ -7,6 +7,7 @@ import { artwork } from './waterfrontGeometry'
 // August 2025 Brannan panoramas and B23 roof planes. These three lots
 // are indexed to Varney Place even though their entrances face Brannan.
 export function varneyFronts(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+  if (lot.id==='0001270' || lot.id==='0001081') return thirdIndustrial(b,lot,near)
   if (lot.id==='0035580' || lot.id==='0022641') return localTap(b,lot,near,owned)
   if (lot.id==='0003387' || lot.id==='0000949') return southBrannan(b,lot,near)
   if (lot.id==='0001274' || lot.id==='0016827' || lot.id==='0002778') return thirdRow(b,lot,near)
@@ -373,6 +374,78 @@ function localTap(b: Batch,lot: Building,near: boolean,owned: MeshLambertMateria
       owned.push(b.materials[sign] as MeshLambertMaterial)
       front.face('flat',0xd0c9bf,1.85,8.43,2.97,2.24,0.16)
       front.face(sign,0xffffff,1.92,8.5,2.83,2.1,0.19,[0,0,1,1])
+    }
+  }
+  return recordProfile(lot,parts)
+}
+
+// Third between Brannan and Townsend. August 2025 panoramas and B23 roof returns.
+function thirdIndustrial(b: Batch,lot: Building,near: boolean) {
+  const brick=lot.id==='0001081', p=lot.p, parts:Part[]=[]
+  if(p.length!==(brick ? 4 : 8) || p[0][0] !== (brick ? 1157.05 : 1104.17)) return
+  const w=new Wall(b,...p[brick ? 0 : 7],...p[brick ? 1 : 0])
+  const top=brick ? 22.56 : 16.4, trim=brick ? 0xaa6747 : 0xd4b684
+  const steel=0x343938, ivory=0xe6dfcd
+  shell(b,parts,p,lot.base,top,brick ? 0xb97c59 : 0xd6b98c)
+  const pane=(x:number,y:number,width:number,h:number,n:number,glass:number)=>{
+    w.face('flat',steel,x,y,width,h,0.07)
+    if(!near) return
+    w.face('flat',glass,x+0.08,y+0.08,width-0.16,h-0.16,0.1)
+    for(let j=1;j<n;j++) w.face('flat',steel,x+j*width/n,y,0.064,h,0.14)
+    const rows=n===1 ? 2 : 4
+    for(let j=1;j<rows;j++) w.face('flat',steel,x,y+j*h/rows,width,0.05,0.15)
+  }
+  const bay=w.len/(brick ? 7 : 6)
+  for(let j=0;j<(brick ? 7 : 6);j++){
+    const x=j*bay
+    if(brick){
+      for(const y of [12.71,16.1,19.48]){
+        for(const offset of [0.88,3.87]){
+          pane(x+offset,y,1.53,2.18,1,0x454847)
+          if(near) w.ledge(0x915338,x+offset+0.765,y,1.77,0.12,0.23,0.11)
+        }
+      }
+      for(let k=0;k<3;k++){
+        const u=x+0.48+1.81*k
+        const door=k===1 || (j===3 && k===0)
+        pane(u,door ? lot.base : 7.61,1.75,door ? 3.17 : 2.42,1,door ? 0x294042 : j>=5 ? 0x7492a5 : 0x80928c)
+        pane(u,10.06,1.75,1.44,near ? 4 : 1,0x4a5452)
+      }
+      w.face('flat',trim,x,lot.base,0.36,12.26-lot.base,0.18)
+    } else {
+      pane(x+0.49,12.9,bay-1.02,2.6,4,j===4 ? 0x9cafab : 0x617078)
+      w.face('flat',trim,x,lot.base,0.41,top-lot.base,0.18)
+      if(near) w.face('flat',ivory,x+0.08,15.33,0.24,1.05,0.23)
+      if(j===3){
+        const mid=x+bay/2
+        w.face('flat',ivory,x+0.48,lot.base,bay-1,12.81-lot.base,0.06)
+        pane(mid-1.01,lot.base,2.02,3.68,1,0x384c4d)
+        if(near){
+          for(const dx of [-1.46,1.46]) w.ledge(ivory,mid+dx,9.1,0.26,4.64,0.33,0.17)
+          w.ledge(ivory,mid,11.53,3.38,0.27,0.38,0.19)
+          for(let k=0;k<16;k++){
+            const dx=(k+0.5)/8-1
+            w.face('flat',0x847869,mid-1.24+k*0.155,10.18,0.156,0.47*Math.sqrt(1-dx*dx),0.24)
+          }
+        }
+      } else {
+        if(j===0 || j===5){
+          pane(x+0.49,7.56,1.31,2.97,1,0x314c50)
+          pane(x+4.58,7.56,bay-5.11,2.97,1,0x314c50)
+          pane(x+1.91,lot.base,2.57,3.4,2,0x243334)
+        } else pane(x+0.49,7.56,bay-1.02,2.97,3,0x314c50)
+        pane(x+0.49,10.6,bay-1.02,1.12,4,0x53605e)
+      }
+    }
+  }
+  if(brick){
+    w.ledge(trim,w.len/2,12.13,w.len,0.24,0.34,0.17)
+    w.ledge(steel,w.len/2,9.64,bay,0.29,1.16,0.58)
+    if(near) for(const x of [bay*1.5,bay*5.5]) for(const y of [12.5,15.89,19.28]){
+      w.ledge(steel,x,y,4.92,0.11,1.15,0.57)
+      w.ledge(steel,x,y+1,4.92,0.06,0.06,1.1)
+      for(let k=-5;k<=5;k++) w.ledge(steel,x+k*0.48,y+0.5,0.05,1,0.05,1.1)
+      if(y<19) b.rod(steel,w.pt(x-1.5,y,1),w.pt(x+1.5,y+3.39,1),0.12)
     }
   }
   return recordProfile(lot,parts)

@@ -718,3 +718,18 @@ test('Local Tap and narrow Brannan neighbor use only one close-up sign', t=>{
     }
   }
 })
+
+test('Third Street industrial pair keeps the roof step and drops fire escapes at distance',()=>{
+  const lots=JSON.parse(readFileSync('public/world/4_6.json')).b
+  for(const [id,top] of Object.entries({'0001270':16.4,'0001081':22.56})){
+    const site=lots.find(v=>v.id===id)
+    for(const near of [true,false]){
+      const b=batch(), owned=[]
+      const [roof]=varneyFronts(b,site,near,owned)
+      assert.equal(roof.top,top)
+      assert.deepEqual(roof.p,site.p)
+      assert.equal(owned.length,0)
+      checkBudget(b,near ? 860 : 220,near ? 130 : 2)
+    }
+  }
+})

@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750180001007',
+    image: 'thirdivory',
+    title: 'Third Street ivory portal',
+    note: 'Two levels of broad industrial glazing flank the portal. Check arch depth and fixtures.',
+    id: '0001270',
+    shot: '1099575482263192',
+  },
+  {
+    code: '060750180001007',
+    image: 'thirdlanding',
+    title: 'Third Street brick shop bays',
+    note: 'Transoms and landing rails replace the repeated brown window grid. Check stair runs and storefronts.',
+    id: '0001081',
+    shot: '767684356184401',
+  },
+  {
+    code: '060750180001007',
     image: 'localtapfront',
     title: 'Local Tap on Brannan',
     note: 'Two levels, a brick base and a wall sign replace generic retail. Check patio and trees.',

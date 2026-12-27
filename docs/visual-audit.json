@@ -442716,6 +442716,114 @@
         "model": "e8d166376e864492d2b99ec7f3530e79c5804292dab1ebf02eb24f51a0eb7231",
         "note": "Lower middle roof now sits between taller neighbors. Tree obscures glazing."
       }
+    },
+    {
+      "id": "0001270",
+      "segment": "11040000",
+      "baseline": "b4865d4ab5c89d7c041b6fbada76a702bd439372",
+      "source": "de390873c0797602093b05edf47ea21b416ec8a94e13cbb44c73af9ad4ade612",
+      "date": "2025-08-20",
+      "photo": "f0a92f58c5068e958a1d636b1a58b6a33509583141b05ffe44120d918f097fe4",
+      "model": "16cce6c241bf5af1edbd56822c160cfabf0579b6df416d207b6e2d495cf2e66c",
+      "yaw": 2.2105368266167993,
+      "view": "Third between Brannan and Townsend (1114.24, 1563.62 m)",
+      "note": "Brown grid instead of two pale industrial floors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br80a0",
+        "model": "1983c88571170745e613f05461e08ebfe56f3969ecafa8bde710c8e8a27dfadf",
+        "note": "Pale wall and wide glazing. Truck obscures the lower frontage."
+      }
+    },
+    {
+      "id": "0001270",
+      "segment": "11040000",
+      "baseline": "b4865d4ab5c89d7c041b6fbada76a702bd439372",
+      "source": "1625ec86ac0c5d8f09d9ffb989e73638b116e3d9198afe16bc597a68de21cea8",
+      "date": "2025-08-20",
+      "photo": "b58161701ea9cccd56501be2779f71844cb8e84c7e88192361155f2e6c1e79c4",
+      "model": "98ac0782fade391b7848c8a15c21e61e8405b62e2057f370f0a9959c4f70f50a",
+      "yaw": 2.605633483074696,
+      "view": "Third between Brannan and Townsend (1121.78, 1574.43 m)",
+      "note": "Brown grid instead of two pale industrial floors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br80a1",
+        "model": "eb62dfef1526a2373b24e54978c4f0cf4ec8cb939815d1dfd7bca59e679cfd7b",
+        "note": "Ivory entrance surround and divided glazing restored. Arch depth unresolved."
+      }
+    },
+    {
+      "id": "0001270",
+      "segment": "11040000",
+      "baseline": "b4865d4ab5c89d7c041b6fbada76a702bd439372",
+      "source": "1a8968a1822d36ea551bb1800b79cb9cc0686c64b52115eddd3bca9868b3272c",
+      "date": "2025-08-20",
+      "photo": "417485d1d26890475284d84d0f3e99883a9a26d59f37018953007dec2f0b6244",
+      "model": "6e98b81bc955c6ef1e3b30facae49b2a0ebf963308ff87b626b0d88efde0f493",
+      "yaw": 3.094390254849002,
+      "view": "Third between Brannan and Townsend (1132.12, 1589.21 m)",
+      "note": "Brown grid instead of two pale industrial floors.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br80a2",
+        "model": "072c83e6161e678a2af2d2aef7935729cd2f87753aa639d279b4ef058f6e7149",
+        "note": "End doors added. Check entrance recess and roof equipment."
+      }
+    },
+    {
+      "id": "0001081",
+      "segment": "11040000",
+      "baseline": "b4865d4ab5c89d7c041b6fbada76a702bd439372",
+      "source": "2c63a39132229aff7ffc64c2528e0a05b7fcb9d644917bedcadd2e4bc7269588",
+      "date": "2025-08-20",
+      "photo": "f31144049e9575f2c932ce20e8ee1629f509ce021546d9ed812fca8b67fdcb08",
+      "model": "362769519d606eced29b4ff8d7a634a8df5c4142f434193d10de6ed5826f6a89",
+      "yaw": 1.9591711343689315,
+      "view": "Third between Brannan and Townsend (1138.41, 1598.09 m)",
+      "note": "Missing brick shop bays and escape landings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br80b0",
+        "model": "60244acf2a472aaffe7d4313190ae05e06c16d0c4d77dd77f482d2a6123c6727",
+        "note": "Brick piers and landing restored. Check poster panels and stair runs."
+      }
+    },
+    {
+      "id": "0001081",
+      "segment": "11040000",
+      "baseline": "b4865d4ab5c89d7c041b6fbada76a702bd439372",
+      "source": "86c31f7bec5695d16c12e0626eef2fb333c7271cde486aecddf1483e03d95548",
+      "date": "2025-08-20",
+      "photo": "53dfa4263bfd9d1ec4770cebc7c632c0643821d4b001e6fba868e402acb1dddf",
+      "model": "f37f3576989682ac49140d26956bcf3d973272dcfcdcd0ecb9bf43c2ee263f5d",
+      "yaw": 2.633879351128321,
+      "view": "Third between Brannan and Townsend (1152.05, 1617.22 m)",
+      "note": "Missing brick shop bays and escape landings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br80b1",
+        "model": "904659167668e9039049be7fd551ae1927cb8afdb80df4468ab76f6cb27b262f",
+        "note": "Storefront transoms and canopy restored. Signs and tree positions unresolved."
+      }
+    },
+    {
+      "id": "0001081",
+      "segment": "11040000",
+      "baseline": "b4865d4ab5c89d7c041b6fbada76a702bd439372",
+      "source": "a6e38e1e70f6c0ed88e79a26d529f2549873bce8900024e1619913e76835f647",
+      "date": "2025-08-20",
+      "photo": "38d281a69254c4e0822549fd0cd8af671d249baaabbfe20c56198d9b43566e04",
+      "model": "1591e1e9f782d442834d3d3cf3efbbea660e01a76eb87349a38014ee56ce49b2",
+      "yaw": 2.9798508612407253,
+      "view": "Third between Brannan and Townsend (1159.15, 1626.99 m)",
+      "note": "Missing brick shop bays and escape landings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br80b2",
+        "model": "b54e6f01ec199949f72a6f100e1d700497988a445b34d7d714e9810fe1027cab",
+        "note": "Broad ground glazing beneath paired upper windows. Check landing placement."
+      }
     }
   ]
 }
