@@ -26,7 +26,7 @@ const { brannanRow } = await server.ssrLoadModule("/src/brannanRow.ts")
 const { brannanReturn, thirdIndustrial } = await server.ssrLoadModule('/src/brannanCorner.ts')
 const { townsendStore } = await server.ssrLoadModule('/src/townsendStore.ts')
 const { clarenceWarehouse, clarenceSide, unstripedClarence } = await server.ssrLoadModule('/src/clarenceWarehouse.ts')
-const { townsend180, townsendOffices, townsendPhoto, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
+const { townsend180, townsendOffices, townsendPhoto, townsendReturns, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
 const { king188, kingArcade, baseballCorner, thirdKingSignal, paintThirdKing } = await server.ssrLoadModule('/src/kingThird.ts')
 const { hotelVia, kingGarage } = await server.ssrLoadModule('/src/kingHotel.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
@@ -732,4 +732,23 @@ test('Third Street industrial pair keeps the roof step and drops fire escapes at
       checkBudget(b,near ? 860 : 220,near ? 130 : 2)
     }
   }
+})
+
+test('Townsend corners keep their photo frontage separate from side walls',()=>{
+  const lots=JSON.parse(readFileSync('public/world/4_6.json')).b
+  for(const id of ['0002210','0006267']){
+    const lot=lots.find(v=>v.id===id)
+    for(const near of [true,false]){
+      const b=batch(), w=new Wall(b,...lot.p[1],...lot.p[2])
+      assert.equal(townsendReturns(w,id,0,lot.base,lot.top,near),false)
+      assert.equal(townsendReturns(w,id,1,lot.base,lot.top,near),true)
+      checkBudget(b,near ? 300 : 84,near ? 64 : 1)
+    }
+  }
+  const lot=lots.find(v=>v.id==='0002210')
+  const b=batch(), w=new Wall(b,...lot.p[0],...lot.p[1])
+  assert.equal(northTownsendPhoto(w,'0002210-0','changed',7,27),false)
+  assert.equal(northTownsendPhoto(w,'0002210-0','4211364599108605',7,27),true)
+  assert.ok(Math.min(...b.surfaces.get('0002210-0').uv)>-0.01)
+  checkBudget(b,60,1)
 })

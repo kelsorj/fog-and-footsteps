@@ -442824,6 +442824,114 @@
         "model": "b54e6f01ec199949f72a6f100e1d700497988a445b34d7d714e9810fe1027cab",
         "note": "Broad ground glazing beneath paired upper windows. Check landing placement."
       }
+    },
+    {
+      "id": "0002210",
+      "segment": "11040000",
+      "baseline": "d096e17cf1bada15b0e7fc8652ddd365797fd533",
+      "source": "0c3f9b8a300b9385db767e403c189e4130e35b3a2170714955b59a7f5184edb9",
+      "date": "2025-08-20",
+      "photo": "5090260e811caf048a82cce6aa16cb19105d7c4ce7c7e69d552b1071dcc07730",
+      "model": "d7bc1cfa50fd9e301798cc8b40530424d9f9d9f615af20ff5d42395542d24d91",
+      "yaw": 2.4197557466005546,
+      "view": "Townsend between Third and Ritch (1171.26, 1643.54 m)",
+      "note": "Generic Third wall and car embedded on Townsend.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br81a0",
+        "model": "18b7b99360033244dc954cc635fca063ec8507f39df121bf741f63fe8d18d968",
+        "note": "Salmon frontage and dark framing replace generic stone. Trees obscure bay spacing."
+      }
+    },
+    {
+      "id": "0002210",
+      "segment": "11040000",
+      "baseline": "d096e17cf1bada15b0e7fc8652ddd365797fd533",
+      "source": "8060b331ab5c424e1c9cd447612560aa9fb02e087b1c7f999b9413f3a1660c9c",
+      "date": "2025-08-20",
+      "photo": "7086c8b9790900c6ca79d03589976a33b108c54c7667239b0eb7fcc162272116",
+      "model": "23a8a47d99bc743282901c1fb1fee4de1a742771c668a898ee8a99d7f50dd9b7",
+      "yaw": 2.7442764990457396,
+      "view": "Townsend between Third and Ritch (1176.25, 1650.44 m)",
+      "note": "Generic Third wall and car embedded on Townsend.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br81a1",
+        "model": "d942b27f0ff1c8ddee350d4f7d146dac7f5e9ddc037823f67af95406095d3bc1",
+        "note": "Divided shop glazing and rails added. Check planting."
+      }
+    },
+    {
+      "id": "0002210",
+      "segment": "11040000",
+      "baseline": "d096e17cf1bada15b0e7fc8652ddd365797fd533",
+      "source": "c24abff245be5434689b2aa4ae646cc3f9bc21533987dcfb74d637ad2253c8ba",
+      "date": "2025-08-20",
+      "photo": "9fbf9fa6cb97687926f75e40cf01e7241836fdacd4c8192d4048baf44d9074fe",
+      "model": "b8f5de6644a0a794d0b900b315faa6e1227d0f9a76251ed02e85cd347abcbaf2",
+      "yaw": -2.9561315406760142,
+      "view": "Townsend between Third and Ritch (1188.64, 1667.65 m)",
+      "note": "Generic Third wall and car embedded on Townsend.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br81a2",
+        "model": "97c3e95b740bd4262835665c411c4d83d3c344e350fb504d62b3056d50a390ea",
+        "note": "Light corner panels wrap onto Third. Verify signals and mullions."
+      }
+    },
+    {
+      "id": "0002210",
+      "segment": "11040000",
+      "baseline": "d096e17cf1bada15b0e7fc8652ddd365797fd533",
+      "source": "ac7439f5e1d6d7c2653c7005c5c3383fd1cb4c719a9b7ce435e280e1b7901147",
+      "date": "2025-08-18",
+      "photo": "0be7043a93d27f9f1f696b815e5fc177b1ce076e06e561163de9cbac668a53d9",
+      "model": "11fabae500516fc0c96c7e779f8359b78de7122b359ba073e17028377a8ede9c",
+      "yaw": -2.5287595031998378,
+      "view": "Townsend between Third and Ritch (1178.65, 1679.65 m)",
+      "note": "Generic Third wall and car embedded on Townsend.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br81a3",
+        "model": "a6f8b16ea7d8dc834d08ef07694b4535fea9a090fe165a9968af4fd35d844c30",
+        "note": "Lower shop panels replace photographed traffic. Check entry alignment."
+      }
+    },
+    {
+      "id": "0002210",
+      "segment": "11040000",
+      "baseline": "d096e17cf1bada15b0e7fc8652ddd365797fd533",
+      "source": "a4b199506422721806444a439dce69ee36c7bf74ce25d696a6c9033417bb4f6a",
+      "date": "2025-08-18",
+      "photo": "8ec7016b681cf936deed6984aa5e49465656ef7f1935bd6ad2de1b76f0f62df1",
+      "model": "75701ae628310145866d86619c491bfe1db532d8ebb3d656aa9765e1ddab85d7",
+      "yaw": -2.045821913994717,
+      "view": "Townsend between Third and Ritch (1170.65, 1697.5 m)",
+      "note": "Generic Third wall and car embedded on Townsend.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br81a4",
+        "model": "64c6af21a67715eb7ec6d4ad0ed4b4c9bfdcdff92383d561e740023bc48cb456",
+        "note": "Townsend image now ends at corner. Check glazing and lettering."
+      }
+    },
+    {
+      "id": "0006267",
+      "segment": "11040000",
+      "baseline": "d096e17cf1bada15b0e7fc8652ddd365797fd533",
+      "source": "ad1b2778ad19a4f7ff66a9b68c141fd3b22df5961a27a071178d02d4be1dd056",
+      "date": "2025-08-18",
+      "photo": "ee4b91e4fe5e140cebfce87012ebd7afc3ee07215c7e4d4b25255aaa0e7493ed",
+      "model": "d0a28529b65d88c937678a15b551ac091e37102b2083cf032adf78459e478ccd",
+      "yaw": -1.5645464267078035,
+      "view": "Townsend between Third and Ritch (1142.79, 1714.69 m)",
+      "note": "Generic Ritch return instead of brick.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br81b2",
+        "model": "86a444964aa212c176d1a570b0d8e764a345bd749972a58e5061013fc03a7c27",
+        "note": "Ritch brick return replaces green awning. Verify service openings."
+      }
     }
   ]
 }

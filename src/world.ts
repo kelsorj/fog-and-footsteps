@@ -7,7 +7,7 @@ import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
 import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
 import { king188, baseballCorner, kingArcade, paintThirdKing } from './kingThird'
-import { townsend180, townsend164, townsendTowersPhoto, northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
+import { townsendReturns, townsend180, townsend164, townsendTowersPhoto, northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
 import { hotelVia, kingGarage } from './kingHotel'
 import { garciaWarehouse, townsendBuilding } from './kingWarehouses'
 import { kingPatio, secondApartments } from './kingCorner'
@@ -1704,6 +1704,7 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
+    if (!mapped && townsendReturns(w,id,i,base,top,near)) continue
     if (near && !mapped && id === '0021146' && i === 6 &&
       eucalyptusPorch(w, base, top, { walker: world, colliders: entry.colliders })) continue
     if (near && !mapped && hasSideSteps(id) &&

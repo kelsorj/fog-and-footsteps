@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750180001007',
+    image: 'townsendwrap',
+    title: '200 Townsend from Third',
+    note: 'Salmon walls and dark windows wrap the corner. Check lobby and signals.',
+    id: '0002210',
+    shot: '1283539943264595',
+  },
+  {
+    code: '060750180001007',
+    image: 'townsendritch',
+    title: 'Ritch side of Townsend',
+    note: 'Brick bays replace the generic awning. Check service openings and spacing.',
+    id: '0006267',
+    shot: '2217233195354426',
+  },
+  {
+    code: '060750180001007',
     image: 'thirdivory',
     title: 'Third Street ivory portal',
     note: 'Two levels of broad industrial glazing flank the portal. Check arch depth and fixtures.',

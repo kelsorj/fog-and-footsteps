@@ -242,6 +242,7 @@ For each linked node, record the result of the visual corner and crossing review
 | South Brannan at Ritch | 1,605 | 0 | Six views of two industrial buildings. Check signs, side wall and rear roof. Ritch curb traces incomplete. |
 | Local Tap and neighbor | 1,605 | 0 | Five comparisons of two fronts. Check trees, patio and door depth. |
 | Third between Brannan and Townsend | 1,605 | 0 | Six views of two industrial fronts. Check arch, stairs and signs. |
+| Townsend corners | 1,605 | 0 | Six views. Check lobby, side windows and Ritch curbs. |
 
 ## Diller Building on Third
 

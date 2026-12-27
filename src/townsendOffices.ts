@@ -157,6 +157,19 @@ export function townsendPhoto(w: Wall, name: string, photo: string, base: number
 // The north side garage photos include the adjoining building on the left
 // and parked cars at the bottom. Anchor the retained door panels at grade.
 export function northTownsendPhoto(w: Wall, name: string, photo: string, floor: number, roof: number) {
+  // Exclude the parked car and the image of Third wrapping around the right edge.
+  if(name==='0002210-0' && photo==='4211364599108605' && w.x===1160.53){
+    const start=floor+4.83
+    w.face('flat',0x98959d,0,floor-1,w.len,5.85,0.028)
+    for(const [x,width,n] of [[0,4.58,8],[6.54,2.12,2],[10.9,3.75,3],[15.74,7.88,6]]){
+      w.face('flat',0x374850,x,floor-0.24,width,4.79,0.04)
+      for(let j=1;j<n;j++) w.face('flat',0x22292f,x+width*j/n,floor,0.09,4.55,0.05)
+      w.face('flat',0x22292f,x,floor+3.23,width,0.12,0.06)
+    }
+    w.ledge(0x323239,12.77,floor+3.34,4.16,0.18,0.88,0.44)
+    w.face(name,0xffffff,0,start,w.len,roof-start,0.06,[0,0.264,0.85,1])
+    return true
+  }
   const grid = name === '0002044-2' && photo === '1713157012739154' && w.x === 1305.81 && w.z === 1578.15
   const parking = name === '0003021-0' && photo === '3648978492073464' && w.x === 1320.23 && w.z === 1568.8
   if (!grid && !parking) return false
@@ -240,5 +253,49 @@ export function townsend180(w: Wall, photo: string, floor: number, roof: number)
   const cornice = roof - (roof-bottom)*0.264
   w.ledge(0xaca29a,w.len/2,cornice,w.len,0.19,0.73,0.35)
   for (let i=0;i<28;i++) w.ledge(0x978b82,w.len*(i+0.5)/28,cornice-0.22,0.16,0.31,0.48,0.24)
+  return true
+}
+
+// Third and Ritch returns at Townsend, August 2025. Keep the existing
+// photographic Townsend walls separate from their perpendicular returns.
+export function townsendReturns(w: Wall,id:string,i:number,base:number,top:number,near:boolean){
+  const third=id==='0002210' && i===1 && w.x===1180.24
+  const ritch=id==='0006267' && i===1 && w.x===1126.57
+  if(!third && !ritch) return false
+  const steel=0x343841, brick=0x985343
+  w.face('flat',third ? 0xcc7869 : brick,0,base,w.len,top-base)
+  if(ritch){
+    for(let j=0;j<6;j++){
+      const x=j*w.len/6
+      w.face('flat',0x393337,x+0.3,8.65,w.len/6-0.59,2.52,0.04)
+      if(near) w.ledge(brick,x+0.16,9.6,0.27,5.68,0.22,0.1)
+    }
+    w.ledge(0x714637,w.len/2,top-0.21,w.len,0.36,0.56,0.26)
+    return true
+  }
+  w.face('flat',0x74717a,0,base,w.len,11.54-base,0.03)
+  w.face('flat',0xbac0c4,0,11.54,5.52,top-11.54,0.05)
+  const bay=w.len/7
+  for(let j=0;j<7;j++){
+    const x=j*bay+0.52, width=bay-1.13
+    w.face('flat',steel,x,base,width,11.21-base,0.07)
+    w.face('flat',j===0 ? 0x54575c : 0x788785,x+0.12,7.22,width-0.24,3.36,0.1)
+    if(near) for(let n=1;n<3;n++) w.face('flat',steel,x+n*width/3,7.22,0.08,3.36,0.14)
+    for(let k=0;k<3;k++){
+      const y=11.65+k*5.04
+      const wide=j===0 || j%2===1
+      const u=wide ? x : x+0.7, span=wide ? width : width-1.4
+      w.face('flat',steel,u,y,span,4.55,0.09)
+      if(!near) continue
+      w.face('flat',j===0 ? 0x91a6ac : 0x696979,u+0.1,y+0.65,span-0.2,3.78,0.12)
+      for(let n=1;n<3;n++) w.face('flat',steel,u+n*span/3,y+0.65,0.074,3.78,0.15)
+      w.face('flat',steel,u,y+3.42,span,0.09,0.16)
+      if(wide && j>0){
+        w.ledge(steel,u+span-0.76,y+0.09,1.54,0.15,0.69,0.34)
+        w.ledge(steel,u+span-0.76,y+1.03,1.54,0.06,0.06,0.66)
+        for(let m=0;m<5;m++) w.ledge(steel,u+span-1.49+m*0.36,y+0.57,0.04,0.93,0.04,0.66)
+      }
+    }
+  }
   return true
 }
