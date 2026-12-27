@@ -53,7 +53,7 @@ export function channelCorner(b: Batch, near: boolean) {
   top(b,p,23.45,0x858581)
   for (const i of [0,2,3,4,5,7,10]) {
     const w = new Wall(b,...p[i],...p[(i+1)%p.length])
-    const red = i === 2 || i === 3
+    const red = i === 2 || i === 3 || i === 7
     if (red) w.face('flat',0x99584b,0,1,w.len,22.3,.01)
     elevation(w,near,red)
   }
@@ -174,15 +174,30 @@ export function thirdResidences(b: Batch, near: boolean) {
   const cap = [point(109,93),point(128,93),point(128,105),point(117,115),point(109,107)]
   rim(b,cap,53,58,0x838789)
   top(b,cap,58,0x777878)
-  for (const p of [low, high]) {
+  // July 2025 creek views 583254461333300 and 1693055898055093.
+  // B23 returns step from the podium to the west wing at v=65–81.
+  const west = [point(71,81),point(85,65),high[5],high[4]]
+  const court = [[38,20],[90,20],[90,46],[115,46],[115,80],[106,83],
+    [85,65],[76,75],[69,65],[72,55]].map(([u,v]) => point(u,v))
+  rim(b,court,0,13.2,0x948f86)
+  top(b,court,13.2,0x989788)
+  for (const p of [low, high, west]) {
     const tall = p === high
     const roof = tall ? 53 : 32
-    rim(b,p,0,roof,tall ? 0xa69b8c : 0x857b71)
+    rim(b,p,0,roof,p === west ? 0x625659 : tall ? 0xa69b8c : 0x857b71)
     top(b,p,roof,0x858688)
     for (const [i,a] of p.entries()) {
       if ((!tall && i === 2) || (tall && i === 0)) continue
       const w = new Wall(b,...a,...p[(i+1)%p.length])
-      const n = Math.max(2,Math.round(w.len/3.3))
+      const creek = tall && i === 3
+      if (creek) {
+        w.face('flat',0x553c39,0,8.5,w.len,44.4,.02)
+        for (const x of [0,w.len/2,w.len])
+          w.ledge(0xbabcb9,x,34.95,.42,36.3,.55,.26)
+        w.ledge(0xbabcb9,w.len/2,16.9,w.len,.46,.54,.25)
+        w.ledge(0xbabcb9,w.len/2,53,w.len,.4,.56,.25)
+      }
+      const n = creek ? 12 : Math.max(2,Math.round(w.len/3.3))
       const pitch = w.len/n
       const floors = tall ? 13 : 7
       const height = (roof-8.6)/floors
@@ -190,7 +205,7 @@ export function thirdResidences(b: Batch, near: boolean) {
       w.ledge(0x554f4b,w.len/2,8.43,w.len,.27,.46,.2)
       for (let j=0; j<n; j++) {
         const x = j*pitch
-        const glazed = tall && (i === 2 || (i === 1 && (j<3 || j>=n-3)))
+        const curtain = tall && (i === 2 || (i === 1 && (j<3 || j>=n-3)))
         if (near) {
           w.face('flat',0x9d9c97,x,3.3,.12,5,.1)
           w.face('flat',0x626b6e,x,6.4,pitch,.13,.1)
@@ -198,6 +213,7 @@ export function thirdResidences(b: Batch, near: boolean) {
           if (i===2 && tall) w.face('flat',0x87224d,x,5.55,pitch,.52,.12)
         }
         for (let k=0; k<floors; k++) {
+          const glazed = curtain || (creek && k >= 2)
           const y = 8.6+k*height
           const width = glazed ? pitch-.08 : pitch*.59
           const left = x+(pitch-width)/2
@@ -205,7 +221,7 @@ export function thirdResidences(b: Batch, near: boolean) {
           const bottom = y+(height-h)/2
           const out = near && !glazed && i===1 ? .34 : .07
           if (out>.1) w.ledge(0xc9c7bd,x+pitch/2,bottom+h/2,width+.16,h+.16,out,out/2)
-          w.face('flat',glazed ? 0x385c73 : 0x304853,left,bottom,width,h,out+.02)
+          w.face('flat',glazed ? ((k+3*j)%7 === 0 ? 0x294760 : 0x385c73) : 0x304853,left,bottom,width,h,out+.02)
           if (!near) continue
           w.face('flat',glazed ? 0x547994 : 0x647f88,left,bottom+h*.68,width,h*.32,out+.035)
           w.face('flat',0xb2b9b9,left+width*.71,bottom,.055,h,out+.05)
@@ -230,5 +246,5 @@ export function thirdResidences(b: Batch, near: boolean) {
     lobby.face('flat',0x161e22,11,3.3,5.2,3.3,.21)
     for (const u of [12.2,13.6,15]) lobby.face('flat',0xa89d85,u,3.3,.08,3.3,.25)
   }
-  return [{p:low,roof:32},{p:high,roof:53}]
+  return [{p:low,roof:32},{p:high,roof:53},{p:west,roof:32},{p:court,roof:13.2}]
 }

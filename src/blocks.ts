@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607032002',
+    image: 'creekglass',
+    title: 'Mission Creek glass bays',
+    note: 'Two framed glass sections face the creek. The lower wing steps down west of the tower.',
+    walk: './#walk-1263_1986',
+    shot: '583254461333300',
+  },
+  {
+    code: '060750607032002',
+    image: 'creekwest',
+    title: 'West wing from Mission Creek',
+    note: 'Restored the intermediate roof height and revised the red creek frontage. Check the courtyard finishes.',
+    walk: './#walk-1263_1986',
+    shot: '1693055898055093',
+  },
+  {
+    code: '060750607032002',
     image: 'thirdgarage',
     title: 'Third Street garage opposite Toni Stone',
     note: 'The garage, projecting windows and palm replace the empty frontage.',
