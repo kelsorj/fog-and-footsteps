@@ -231,6 +231,7 @@ For each linked node, record the result of the visual corner and crossing review
 | South Park boarding island | 1,605 | 0 | Five repeated views. Shelter and bike bypass added. Check ramps and flexible posts. |
 | Brannan gated court | 1,605 | 0 | Five views of the garage and courtyard. Check entry depth, artwork and planting. |
 | 340 Brannan | 1,605 | 0 | Five views show the entrance and corner. Check alley base, sidewalk fixtures and crossing. |
+| Jack London Alley crossing | 1,605 | 0 | Four repeat views. Check curb ramps, signs and parking after narrowing the road. |
 
 ## Diller Building on Third
 

@@ -967,3 +967,13 @@ test('Mayflower steps stay behind the Bradford sidewalk on foot and on the inset
   assert.ok(other.length >= 2)
   for (const [name, , line] of other) assert.ok(atlas.streets.some((p, i) => atlas.names[i] === name && p === line))
 })
+
+test('Jack London at Brannan keeps the walking route but fits stripes inside the curbs', () => {
+  const {roads,details}=tile('4_5')
+  const road=roads.find(([name,,p])=>name==='Jack London' && p[0][0]===1172.78)
+  assert.equal(road[1],6.1)
+  const i=details.marks.findIndex(m=>m[0]===1192.59)
+  const span=([x,z,u,v])=>Math.hypot(u-x,v-z)
+  assert.ok(span(details.marks[i])>8)
+  assert.ok(span(details.paint[i])>5.7 && span(details.paint[i])<6.1)
+})

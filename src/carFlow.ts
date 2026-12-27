@@ -247,7 +247,7 @@ export class CarFlow {
         )
       const length = distances.at(-1)!
       if (length < 1) continue
-      const width = Math.abs(w)
+      const width = id === 7358000 ? 6.1 : Math.abs(w)
       // Some full-width boulevards (including central California St) have
       // residential CNN codes. Use a collector-level floor only for estimates.
       const floor = !source && width >= 17 ? 520 : 0
@@ -388,6 +388,7 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        if (r.id === 7358000) continue
         if ((r.id === 145000 || r.id === 146000) && station > 0) continue
         // Eastbound Brannan has a bike lane and turn pocket at Second.
         if (r.id === 3074000 && station < 0) continue

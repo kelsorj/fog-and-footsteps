@@ -149,6 +149,11 @@ measured.set('Balance,9,667.22,-400.77,666.44,-429.21', [
   'Balance', 3.2, [[666.6, -400.77], [666.44, -407], [665.75, -413], [665.58, -429.21]],
 ])
 
+// Jack London at Brannan. B23 gutter breaks are about 3 m either side.
+measured.set('Jack London,9,1172.78,1400.9,1196.98,1434.46', [
+  'Jack London', 6.1, [[1172.78,1400.9],[1196.98,1434.46]], 1,
+])
+
 const stanfordPath: Point[] = [[1254.86, 1392.64], [1367.93, 1549.97]]
 measured.set(['Stanford', 9, ...stanfordPath].join(), ['Stanford', stanford.width, stanfordPath, 1])
 
@@ -195,6 +200,8 @@ type CrossingFit = [Mark, Mark, [number, number] | null]
 const paintInsets = new Map(
   (crosswalkInsets as [Mark, [number, number]][]).map(([mark, trims]) => [mark.join(), trims]),
 )
+// Keep the full walking route while stopping the stripes at the alley curbs.
+paintInsets.set('1192.59,1421.23,1185.85,1426.17,0',[1.23,1.23])
 const crossingFits = new Map((junctionCrossings as CrossingFit[]).map((fit) => [fit[0].join(), fit]))
 
 // The prior road clipped both zebras to the eastern lane. Keep their

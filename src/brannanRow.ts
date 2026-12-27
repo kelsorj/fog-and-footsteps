@@ -76,6 +76,10 @@ export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLa
         }
       }
     }
+    const alley = new Wall(b,...p[1],...p[2])
+    alley.face('flat',glass,0,11.56,alley.len,1.4,0.09)
+    for (let j=0;j<5;j++) alley.face('flat',0x272d30,(j+0.2)*alley.len/5,13.49,3.65,1.31,0.09)
+    alley.ledge(zinc,alley.len/2,13.2,alley.len,0.45,0.27,0.12)
     for (const start of [0,right]) {
       w.face('flat',glass,start,11.44,left,1.48,0.07)
       w.face('flat',0x20292a,start,13.51,left,1.23,0.07)

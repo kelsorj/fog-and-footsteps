@@ -874,6 +874,19 @@ function groundTexture(
       paintThirdTownsend(g)
     }
     if (x === 1250 && z === 1250) paintSouthParkBikeLane(g)
+    if (x === 1000 && z === 1250) {
+      g.save()
+      g.translate(1172.78,1400.9)
+      g.rotate(Math.atan2(-24.2,33.56))
+      g.fillStyle='#ebe9e4'
+      g.fillRect(-2.92,25.95,3.11,0.29)
+      g.translate(-1.42,24.7)
+      g.scale(-0.01,-0.022)
+      g.textAlign='center'
+      g.font='bold 94px sans-serif'
+      g.fillText('STOP',0,0)
+      g.restore()
+    }
     paintCrossings(g, block.details)
     if (z === 1250 && (x === 1000 || x === 1250)) paintStanford(g)
     if (x === 1250 && z === 1250) paintBrannanApproach(g)
