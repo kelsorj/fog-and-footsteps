@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102011008',
+    image: 'lombterrace',
+    title: 'Lombard terrace opposite Montclair',
+    note: 'Added the wraparound railing and gridded windows. The driveway recess is shaded and needs a depth check.',
+    walk: './#walk--678_-1240_0150617',
+    shot: '593365739187896',
+  },
+  {
+    code: '060750102011008',
     image: 'lombpair',
     title: 'Upper Lombard bay windows',
     note: 'Cream and terracotta fronts with green trim, arched openings and a window box. Entry steps remain open.',

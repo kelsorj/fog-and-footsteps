@@ -1,5 +1,5 @@
 import { Wall, type Batch, type Building } from './geometry'
-import { shell, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
+import { shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
 import { artwork } from './waterfrontGeometry'
 import type { Material } from 'three'
@@ -110,6 +110,8 @@ export function lombardBeds(b: Batch, near: boolean, owned: Material[]) {
 // Hyde and Leavenworth views 1595204320876096 and 237643288386085.
 // Retain the surveyed outlines and roof heights. Window divisions are estimates.
 const paints: Record<string, number> = {
+  '0150617': 0xccc2aa,
+  '0020610': 0xc6bdac,
   '0009299': 0x997f6c,
   '0016872': 0x918b83,
   '0017533': 0xeed7a5,
@@ -165,6 +167,37 @@ function upperPair(w: Wall, id: string, edge: number, top: number, near: boolean
   return true
 }
 
+// Compassdata 593365739187896. The terrace follows the two angled
+// frontage edges. Use shaded openings behind the rail and support piers.
+function middleTurn(w: Wall, id: string, edge: number, top: number, near: boolean) {
+  if (id === '0150617') {
+    if (edge > 1) return false
+    const floor = top - 2.83
+    const mid = w.len / 2
+    w.face('flat', 0x242522, 0, floor - 4.25, w.len, 4.25, 0.045)
+    w.face('flat', 0x393832, 0, floor, w.len, 2.7, 0.045)
+    w.ledge(0xe7e2d4, mid, top - 0.13, w.len, 0.26, 0.91, 0.35)
+    w.ledge(0xcfc7b2, mid, floor - 0.18, w.len, 0.36, 1.06, 0.4)
+    w.ledge(0xa99579, 0.16, floor - 1.95, 0.32, 3.9, 0.48, 0.22)
+    if (near) {
+      railing(w, mid + (edge === 0 ? 0.13 : -0.13), floor, w.len + 0.26, 0.84, 0xedece1)
+      w.ledge(0xe7e6df, mid, floor + 1.33, 0.075, 2.66, 0.075, 0.79)
+    }
+    return true
+  }
+  if (id !== '0020610' || edge < 8 || edge > 12) return false
+  const upper = edge === 11
+  const y = top - (upper ? 2.97 : 6.21)
+  const width = w.len - 0.26
+  const trim = 0xede9df
+  if (upper) w.ledge(0xd5cbb7, w.len / 2, y + 0.83, w.len, 3.25, 0.39, 0.19)
+  const out = upper ? 0.41 : 0.06
+  windowPane(w, w.len / 2, y, width, 2.13, Math.max(2, Math.round(width / 0.55)), out, trim)
+  if (near) for (const h of [0.48, 0.94, 1.8]) w.face('flat', trim, 0.13, y + h, width, 0.04, out + 0.065)
+  w.ledge(trim, w.len / 2, top - 0.08, w.len, 0.16, 0.28, 0.12)
+  return true
+}
+
 export function lombardHouse(b: Batch, lot: Building, near: boolean) {
   const paint = paints[lot.id]
   if (!paint) return
@@ -176,7 +209,8 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
     foot = id === '0078342'
   for (let i = 0; i < p.length; i++) {
     const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
-    if (upperPair(w, id, i, top, near)) continue
+    if (upperPair(w, id, i, top, near) || middleTurn(w, id, i, top, near)) continue
+    if (id === '0150617') continue
     if (w.len < 2) continue
     w.ledge(0xf3ecdb, w.len / 2, top - 0.12, w.len, 0.24, 0.36, 0.09)
     const front = north ? w.dx > 0.8 && w.z > -1250 : w.dx < -0.8 && w.z < -1224
