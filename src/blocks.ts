@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750615022004',
+    image: 'secondchamfer',
+    title: 'Second and Brannan corner',
+    note: 'Pale piers rise over the dark ground floor. Check the recess behind the corner railing.',
+    id: '0002471',
+    shot: '775330225034420',
+  },
+  {
+    code: '060750615022004',
+    image: 'brannanescape',
+    title: 'Brannan fire escape',
+    note: 'Two bands of windows meet the canopy and fire escape. Check the entrance lettering.',
+    id: '0002471',
+    shot: '2134936443667747',
+  },
+  {
     code: '060750615022011',
     image: 'brannanturn',
     title: 'Brannan at Second',

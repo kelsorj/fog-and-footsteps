@@ -641,5 +641,11 @@
     "checked": "Compared eight views of the glazed corner, both street elevations, garage and northbound transit stop. Checked roof and shelter heights against laser returns.",
     "open": "Check the courtyard, service openings, signs, curb extension, angled parking, trees, signal equipment and full extent of the protected bicycle lane.",
     "evidence": "https://www.mapillary.com/app/?pKey=784687444012024"
+  },
+  "060750615022004": {
+    "name": "Second and Brannan toward Bryant",
+    "checked": "Six views of the clipped corner show the dark base, pale piers and the Brannan canopy. Checked the raised central roof against USGS B23.",
+    "open": "Check the entrance recess, lettering, fire escape landings, trees, lane markings and remaining buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=775330225034420"
   }
 }

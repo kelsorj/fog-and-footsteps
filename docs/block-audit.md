@@ -226,6 +226,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Brannan parklet | 1,605 | 0 | Existing observation revisited. Check dimensions and end barriers. |
 | Brannan toward Second | 1,605 | 0 | Six views of red bays and raised base. Entrance depth and curb paint remain open. |
 | Second turn pocket | 1,605 | 0 | Three views rechecked. Arrow rows, curb, crossing and parking corrected. Verify taper and stop line. |
+| Second toward Bryant | 1,605 | 0 | Six views of the clipped corner. Entrance and fire escape details remain open. |
 
 ## Diller Building on Third
 

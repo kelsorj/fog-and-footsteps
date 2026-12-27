@@ -441330,6 +441330,114 @@
         "model": "8d698a7cef825297bfc23a6ec90528cbc8cd60bb8c003daf773fd8f91d6a6cbf",
         "note": "Brannan window rhythm restored. Check Second corner signal."
       }
+    },
+    {
+      "id": "0002471",
+      "segment": "146000",
+      "baseline": "15f92f662823e7fdf8b622a861e96881b5968df6",
+      "source": "b62b0104b2e964932078e21286ba8e31d98e129a52d79d14fffc46f5907c15ae",
+      "date": "2025-08-22",
+      "photo": "1e5ed4e6bdbb2cba58ad811964842f891c949457ea145ce3895097e09a5a795c",
+      "model": "ff70b9bcb40f0ffcab0c6e8e49bd44231cfd48eeaba6289f74aa1a05324491cb",
+      "yaw": 2.012743032816409,
+      "view": "Second at Brannan (1282.21, 1319.19 m)",
+      "note": "Brown storefront rows replaced the tall dark bays and white piers.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br650",
+        "model": "2af0533c275712074429e734a87a0c3a8749359830cb75e9de8bee6a27b18786",
+        "note": "Pale piers and end infill. Check upper glazing."
+      }
+    },
+    {
+      "id": "0002471",
+      "segment": "146000",
+      "baseline": "15f92f662823e7fdf8b622a861e96881b5968df6",
+      "source": "860fbc3f7ea194003055ae39764edf2daca9b1ffc8d931760ca567011f013028",
+      "date": "2025-08-22",
+      "photo": "ff122b906aaf8af90dfdd23f4d0a4d8df43250080a2204eefa1695010f97f858",
+      "model": "6c5efff2a700c8aa603fbde9cb546bb36ffe87a054b580ef930bd3fc756fa0fb",
+      "yaw": 2.444325983993894,
+      "view": "Second at Brannan (1289.83, 1330.89 m)",
+      "note": "Brown storefront rows replaced the tall dark bays and white piers.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br651",
+        "model": "9b81999a0593a66f2ba601b3a28ff00c82f1963280c88b4f5b23f1e782e182ec",
+        "note": "Tall bays restored. Check trees and lane paint."
+      }
+    },
+    {
+      "id": "0002471",
+      "segment": "146000",
+      "baseline": "15f92f662823e7fdf8b622a861e96881b5968df6",
+      "source": "574b4ed646637fa43c1f45c4c4739e2dcd04f156e623f88f005f11966ad88da1",
+      "date": "2025-08-22",
+      "photo": "b76aa9785c69d33aa166ef6d131da7f3e095ef54e0f1af2e70f28bb7d24b0e03",
+      "model": "ce63f115c33e45c17876a8fbb8c2819a1e0600fd566c9dd3b0ec77d18a8e4665",
+      "yaw": 2.8185329693910677,
+      "view": "Second at Brannan (1295.71, 1339.88 m)",
+      "note": "Brown storefront rows replaced the tall dark bays and white piers.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br652",
+        "model": "3fa99d483d918dd538c8765de9e0a614e723683b238d6ad7a7fee92b5b5d531b",
+        "note": "Corner wraps toward Second. Check street signs."
+      }
+    },
+    {
+      "id": "0002471",
+      "segment": "146000",
+      "baseline": "15f92f662823e7fdf8b622a861e96881b5968df6",
+      "source": "38738e4c9cd915be6262d5d15e7ee727081a55a1cd93afd716993ebd50becc9f",
+      "date": "2025-08-18",
+      "photo": "25ec53565758fbc33eef10f8f1a36b951e19f57d4b2f9de2a1fec1751c663c08",
+      "model": "4ef477fd166a0a693ed582be9dd4a5cfd0a3d3c80f2994a173b88f452b7608e1",
+      "yaw": -3.0573025657665265,
+      "view": "Second at Brannan (1307.63, 1352.49 m)",
+      "note": "Brown storefront rows replaced the tall dark bays and white piers.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br653",
+        "model": "6eb678f911f47af456d0c55f163108236f5272f49d86ea4821853593b804c46f",
+        "note": "Clipped corner has upper glazing. Check recess depth."
+      }
+    },
+    {
+      "id": "0002471",
+      "segment": "146000",
+      "baseline": "15f92f662823e7fdf8b622a861e96881b5968df6",
+      "source": "4794c77d9ea2d18e57ccd97cd5386a54de816b26485fa6c9c14f8ba05cfb14c9",
+      "date": "2025-08-18",
+      "photo": "fde1f05e58f9216a7fe0e06cd9bb4cdc4e371c8b45f6de831ed7ff797b01a685",
+      "model": "1fceafe1cde1cdd54ba9fbce47c83e611a1f441ab11d62c2763a7aca1464db33",
+      "yaw": -2.3729626130858668,
+      "view": "Second at Brannan (1291.93, 1372.25 m)",
+      "note": "Brown storefront rows replaced the tall dark bays and white piers.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br654",
+        "model": "1e95a1c97bd225fbf463bd88a81e27ddc52f5f67076d27b19217196be2aaf01f",
+        "note": "Canopy and escape added. Check curb parking."
+      }
+    },
+    {
+      "id": "0002471",
+      "segment": "146000",
+      "baseline": "15f92f662823e7fdf8b622a861e96881b5968df6",
+      "source": "6c4a0474cbc82fc2f60ecd731712c4ee5670b499dfc9963e7c534e3f6eb2c746",
+      "date": "2025-08-18",
+      "photo": "bb6e8632bd2f249892e74a72dee80855c9c29e9f72853883af4616a3e6ff2b9f",
+      "model": "f08b26dbef5d32c514c0a29d12bd6ccbc6e9551969d3d24fa22a725bdab4c47f",
+      "yaw": -1.7825031550558172,
+      "view": "Second at Brannan (1275.5, 1383.87 m)",
+      "note": "Brown storefront rows replaced the tall dark bays and white piers.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br655",
+        "model": "f42ae764fdd6786b940a1cb1d71e41186ab4cbb4d8f8bd0d1fdeb67def2ef947",
+        "note": "Double band of windows restored. Verify entrance lettering."
+      }
     }
   ]
 }
