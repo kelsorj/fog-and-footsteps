@@ -171,3 +171,12 @@ test('Fourth traffic stays connected between the two Muni tracks over Mission Cr
     assert.ok(Math.abs((x - start[0]) * dz - (z - start[1]) * dx) / Math.hypot(dx, dz) < 0.15)
   }
 })
+
+test('Fourth widens south of the bridge without losing the Channel stop line', () => {
+  const { roads } = map.tile('4_8', read('world/4_8').r)
+  const arms = roads.filter(([name, , path]) => name === '04Th' &&
+    path.some(([x, z]) => Math.hypot(x - 1194.8,z - 2143.46) < 0.2))
+  assert.deepEqual(arms.map(r => r[1]).sort((a,b)=>a-b), [14.4, 15])
+  const approach = read('world/car-roads').find(r => r[0] === 19980000)
+  assert.ok(approach[6].stop[1] >= 21)
+})

@@ -612,6 +612,25 @@ export class StreetDetail {
         roads.push(['04Th', 8, [edge(0, d), edge(62, d), edge(85, 0.7 + side * 3.2)], 1, 'apron'])
       }
     }
+    // Fourth south of Mission Creek. The curb inventory continues straight
+    // past Channel. B23 gutter breaks instead widen around the rail bend.
+    // Keep the vehicle path independent of the asymmetric pavement.
+    if (key === '4_8') {
+      const edge = (u: number, v: number): Point =>
+        [1167 + 0.574 * u - 0.819 * v, 2097 + 0.819 * u + 0.574 * v]
+      for (const [i, [name, , path]] of roads.entries()) {
+        if (name !== '04Th') continue
+        if (path === fourthRoutes[1][2]) {
+          roads[i] = [name, 14.4, [edge(0, 3.4), edge(40, 3.4), edge(54, 3.9)]]
+        } else if (path.join() === '1198.45,2141.16,1204.84,2152.08,1210.14,2163.56,1216.43,2183.66') {
+          roads[i] = [name, 15, [edge(54, 3.9), edge(74, 3.7), edge(84, 4.7), path[3]]]
+          for (const side of [-1, 1]) {
+            roads.push([name, 8, [edge(54, 3.9 + side * 3.5), edge(68, 3.8 + side * 4.8),
+              edge(77, 3.5 + side * 6.6), edge(85, 4.5 + side * 7.4), path[3]], 1, 'apron'])
+          }
+        }
+      }
+    }
     // Third retains the wider King approach up to the bridge taper.
     if (key === '5_7') {
       const edge = (run: number, offset: number): Point =>

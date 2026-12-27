@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607012000',
+    image: 'channelsouth',
+    title: 'Fourth toward Channel',
+    note: 'The pavement follows the measured gutter steps across the south landing. Check the parking edge and median.',
+    walk: './#walk-1198_2141',
+    shot: '1063453342437406',
+  },
+  {
     code: '060750607031002',
     image: 'fourthtrack',
     title: 'Fourth Street rail clearance',

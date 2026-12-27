@@ -689,5 +689,11 @@
     "evidence": "https://www.mapillary.com/app/?pKey=1014404454101478",
     "checked": "Six street views. Adjusted three crossings and widened the Berry approach. Added the bridge portal, concrete counterweight and side trusses. Added the low gatehouse and raised operator cabin from two Berry-side panoramas. USGS B23 profiles place the counterweight seven metres closer to Berry. Widened the bridge and adjusted both entrances. Moved the deck 3.4 m upstream and fitted the shared road to the track pair.",
     "open": "Verify south approach curbs, house dimensions, rail deck, overhead lines, signals, corner ramps and station facade."
+  },
+  "060750607012000": {
+    "name": "Fourth south landing",
+    "checked": "Three street views and B23 elevations. Widened the landing around the tracks and extended the north crossing at Channel.",
+    "open": "Conflicting curb inventory. Check the median, parking, signals and the tracks through Channel. No building accepted.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1063453342437406"
   }
 }
