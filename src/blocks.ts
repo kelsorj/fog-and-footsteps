@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102011008',
+    image: 'lombpair',
+    title: 'Upper Lombard bay windows',
+    note: 'Cream and terracotta fronts with green trim, arched openings and a window box. Entry steps remain open.',
+    walk: './#walk--707_-1241_0021655',
+    shot: '1070879093834025',
+  },
+  {
+    code: '060750102011008',
     image: 'lombexit',
     title: 'Leavenworth exit at Lombard',
     note: 'Added the no-entry sign, dark garage, green bay trim and narrow stair windows. Check the curb ramp and pole offset.',

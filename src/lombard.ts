@@ -1,5 +1,5 @@
 import { Wall, type Batch, type Building } from './geometry'
-import { shell, bow, palm, garage, windowPane, type Part } from './houseDetails'
+import { shell, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
 import { artwork } from './waterfrontGeometry'
 import type { Material } from 'three'
@@ -47,7 +47,7 @@ export function lombardBrick(g: CanvasRenderingContext2D, near: boolean) {
 function exitSign(b: Batch, owned: Material[]) {
   const w = new Wall(b, -598.62, -1234.04, -598.62, -1235.04)
   const y = b.at(w.x, w.z)
-  const key = artwork(b, 'lombardExit', 128, 128, g => {
+  const key = artwork(b, 'lombardExit', 128, 128, (g) => {
     g.fillStyle = '#f9f6eb'
     g.fillRect(0, 0, 128, 128)
     g.fillStyle = '#bf292d'
@@ -114,6 +114,8 @@ const paints: Record<string, number> = {
   '0016872': 0x918b83,
   '0017533': 0xeed7a5,
   '0032105': 0x9ab5c5,
+  '0021655': 0xe3e0ce,
+  '0046886': 0xc78058,
   '0067998': 0xd6d2c6,
   '0078342': 0xf3e6ca,
   '0042184': 0xeae8d8,
@@ -121,6 +123,48 @@ const paints: Record<string, number> = {
   '0080952': 0xe6dfcc,
   '0033339': 0xd6ddd5,
 }
+// Looking southeast from the upper turn, Mapillary 1070879093834025.
+// Both projecting bays are in the survey outline. Use the existing faces.
+function upperPair(w: Wall, id: string, edge: number, top: number, near: boolean) {
+  const clay = id === '0046886'
+  if (clay ? edge > 1 : id !== '0021655' || edge < 9 || edge > 12) return false
+  const band = clay ? 0x984f37 : 0x91957c
+  const frame = clay ? 0xe4b68c : 0xf4f0df
+  const broad = clay && edge === 1
+  const span = broad ? 2.22 : w.len
+  const mid = span / 2
+  for (const drop of [0.18, 3.28, 6.43]) {
+    w.ledge(band, w.len / 2, top - drop, w.len, 0.22, 0.25, 0.1)
+    if (near) w.ledge(frame, w.len / 2, top - drop + 0.14, w.len, 0.065, 0.29, 0.11)
+  }
+  for (const drop of [2.78, 5.88]) {
+    const width = edge === 12 ? 1.45 : span * 0.76
+    windowPane(w, mid, top - drop, width, 1.92, width > 1.2 ? 2 : 1, 0.04, frame)
+  }
+  if (!clay) {
+    if (edge !== 12) windowPane(w, mid, top - 8.88, span * 0.83, 1.82, 2, 0.04, frame)
+    return true
+  }
+  if (!broad) return true
+  for (const u of [0.42, 1.12, 1.82]) {
+    arch(w, u, top - 8.94, 0.27, 1.49, 0.36, 0.055, frame, 0x49302b)
+    w.ledge(frame, u, top - 7.94, 0.54, 0.07, 0.09, 0.09)
+  }
+  const door = (span + w.len) / 2
+  w.face('flat', 0x382622, door - 1.14, top - 6.24, 2.28, 2.55, 0.08)
+  w.face('flat', 0x61372d, door - 0.5, top - 6.24, 1, 2.21, 0.105)
+  for (const offset of [-1.21, 1.21]) w.ledge(frame, door + offset, top - 4.98, 0.16, 2.52, 0.32, 0.18)
+  windowPane(w, door, top - 2.86, 2.18, 1.97, 3, 0.04, 0x794733)
+  if (near) {
+    w.ledge(0x76402c, door, top - 2.93, 2.32, 0.25, 0.48, 0.24)
+    for (let j = -2; j <= 2; j++) {
+      const [x, y, z] = w.pt(door + j * 0.39, top - 2.72, 0.28)
+      w.b.solid('crown', 0x415d2d, x, y, z, 0.52, 0.34, 0.46, j)
+    }
+  }
+  return true
+}
+
 export function lombardHouse(b: Batch, lot: Building, near: boolean) {
   const paint = paints[lot.id]
   if (!paint) return
@@ -132,6 +176,7 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
     foot = id === '0078342'
   for (let i = 0; i < p.length; i++) {
     const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
+    if (upperPair(w, id, i, top, near)) continue
     if (w.len < 2) continue
     w.ledge(0xf3ecdb, w.len / 2, top - 0.12, w.len, 0.24, 0.36, 0.09)
     const front = north ? w.dx > 0.8 && w.z > -1250 : w.dx < -0.8 && w.z < -1224
@@ -177,7 +222,7 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
       for (let floor = 0; floor < 3; floor++) {
         const y = top - 2.48 - floor * 2.96
         if (front && id === '0017533' && floor === 1) continue
-        if (floor === 2 && ((north && top - base < 12.35) || (garageBay || (j === 0 && end && !foot)))) continue
+        if (floor === 2 && ((north && top - base < 12.35) || garageBay || (j === 0 && end && !foot))) continue
         if (!near) w.face('flat', 0x394752, u - step * 0.29, y, step * 0.58, 1.63, projecting ? 0.94 : 0.06)
         else if (projecting) {
           for (const f of faces) windowPane(f, f.len / 2, y, f.len * 0.94, 1.78, f.len > 1.5 ? 2 : 1)
