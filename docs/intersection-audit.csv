@@ -3045,10 +3045,10 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 23791000,07TH ST / HOOPER ST,555.06,2672.39,discrepancy,84.5,101.6,14.4,11.6,yes,1,0
 23792000,04TH ST / MISSION CREEK,1166.68,2097.19,insufficient-survey,0.0,81.9,,,unknown,0,0
 23795000,06TH ST / BERRY ST,644.23,2323.63,discrepancy,79.1,80.2,28.8,27.6,unknown,0,0
-23796000,03RD ST / BERRY ST,1317.2,1837.28,discrepancy,72.8,94.8,0.0,0.0,yes,3,0
+23796000,03RD ST / BERRY ST,1317.2,1837.28,discrepancy,72.8,90.4,37.8,30.4,yes,3,0
 23797000,04TH ST / BERRY ST,1092.17,1999.91,discrepancy,69.5,104.9,34.8,22.8,yes,4,0
 23798000,04TH ST / KING ST,1042.54,1930.72,within-tolerance,36.9,43.4,100.0,91.8,yes,3,0
-23799000,03RD ST / KING ST,1264.63,1764.62,discrepancy,64.7,62.0,40.9,37.9,yes,3,0
+23799000,03RD ST / KING ST,1264.63,1764.62,within-tolerance,64.7,61.6,100.0,100.0,yes,3,0
 23800000,02ND ST / TOWNSEND ST,1422.06,1510.91,within-tolerance,70.2,74.1,97.8,94.8,yes,4,0
 23802000,BRANNAN ST / COLIN P KELLY JR ST,1386.3,1297.7,discrepancy,63.9,88.5,80.0,59.2,yes,1,0
 23803000,02ND ST / BRANNAN ST,1308.82,1353.67,within-tolerance,72.2,69.1,95.1,96.5,yes,4,0

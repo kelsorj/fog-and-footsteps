@@ -88,3 +88,18 @@ test('Fourth keeps both King approaches straight on their own side of the rail b
   assert.equal(marks.length,7)
   assert.ok(marks.every(m=>m[4]===0))
 })
+
+test('King through lanes stay on their own side of the tracks at Third', () => {
+  const center = [1264.63, 1764.62]
+  for (const [id, side] of [[7832101,1],[7832201,-1],[7833101,1],[7833201,-1]]) {
+    const [, , , path, , , {nodes}] = rows.get(id)
+    const end = nodes.findIndex(p => String(p) === String(center))
+    assert.ok(end >= 0)
+    for (const [x,z] of end ? path.slice(-2) : path.slice(0,2)) {
+      assert.ok(side*((x-center[0])*0.585 + (z-center[1])*0.811)>5)
+    }
+  }
+  const crossings=map.marks.filter(([x,z])=>Math.hypot(x-center[0],z-center[1])<33)
+  assert.equal(crossings.length,6)
+  assert.ok(crossings.every(([x,z,u,v])=>Math.hypot(u-x,v-z)>9))
+})

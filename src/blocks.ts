@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607011002',
+    image: 'thirdkingapproach',
+    title: 'Third at King',
+    note: 'The crossing reaches across Third toward Berry. Check the signal heads.',
+    walk: './#walk-1265_1765',
+    shot: '31004037285907725',
+  },
+  {
+    code: '060750607011002',
+    image: 'kingthirdisland',
+    title: 'King at Third',
+    note: 'The approaches stay on separate sides of the rail islands. Check the boarding edges.',
+    walk: './#walk-1265_1765',
+    shot: '1219264749960000',
+  },
+  {
     code: '060750607031000',
     image: 'kingfourthsouth',
     title: 'Fourth at King',
