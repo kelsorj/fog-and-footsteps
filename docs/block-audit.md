@@ -256,7 +256,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Fourth and Berry | 1,605 | 0 | Three crosswalks, wider approach, steelwork and two bridge houses. Revised setback and deck width from B23 profiles. Deck and rail axes corrected separately. South approach and station frontage remain open. |
 | Fourth south landing | 1,605 | 0 | Three street views and B23 gutter breaks. Both the approach and Channel remain open. |
 | Channel rail bend | 1,605 | 0 | Three matched views. Cleared the Muni turn. Adjusted south curb and separated traffic paths. Added the corner building, LUMA and two wings north on Third. Added the west wing and podium. Restored the Third approach and Toni Stone crossing. Added bike paint, a low separator and distinct corner storefronts. Dimensions and signals remain open. Courtyard finishes, window bays and curb returns remain open. |
-| Lombard at Hyde to Leavenworth | 1,605 | 0 | Eight brick bends, planting, stair runs and sixteen exteriors including the lower north garden, the upper pair and Montclair terrace. Added the Leavenworth exit sign and Hyde warning sign. Revised both corner garages. Both sides remain open. |
+| Lombard at Hyde to Leavenworth | 1,605 | 0 | Eight brick bends, planting, stair runs and sixteen exteriors including the lower north garden, the upper pair and Montclair terrace. Added the Leavenworth exit sign and Hyde warning sign. Revised both corner garages. Revised the Leavenworth wall and adjacent home. Both sides remain open. |
 
 ## Diller Building on Third
 

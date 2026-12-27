@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102011001',
+    image: 'leavenwall',
+    title: 'Leavenworth north of Lombard',
+    note: 'Cream retaining wall, arched recess and banded upper windows. Check grade and gate position.',
+    walk: './#walk--588_-1279_0031502',
+    shot: '155933517036666',
+  },
+  {
+    code: '060750102011001',
     image: 'lombgarden',
     title: 'Lower Lombard garden',
     note: 'Hedge, entrance and terrace above the north stairs. Check wall heights and openings.',

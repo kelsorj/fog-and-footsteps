@@ -129,7 +129,12 @@ function lowerGarden(b: Batch, near: boolean) {
     if (i >= 7 && i <= 12) b.solid('crown', 0x963565, x, h + 0.84, z - 0.55, 1.69, 1.12, 1.62, i)
   }
   if (near) {
-    urbanTrees(b, [[-627,-1249,7.6],[-614,-1249,8],[-608,-1249,7.3],[-602,-1249,8.2]])
+    urbanTrees(b, [
+      [-627, -1249, 7.6],
+      [-614, -1249, 8],
+      [-608, -1249, 7.3],
+      [-602, -1249, 8.2],
+    ])
     return
   }
   for (const x of [-627, -614, -608, -602]) {
@@ -197,6 +202,7 @@ export function lombardBeds(b: Batch, near: boolean, owned: Material[]) {
 // Hyde and Leavenworth views 1595204320876096 and 237643288386085.
 // Retain the surveyed outlines and roof heights. Window divisions are estimates.
 const paints: Record<string, number> = {
+  '0031502': 0xeadbc4,
   '0093585': 0xeee6d2,
   '0020805': 0xd8bd9b,
   '0150617': 0xccc2aa,
@@ -332,6 +338,33 @@ function lowerFacade(w: Wall, id: string, top: number, near: boolean) {
   }
 }
 
+// Leavenworth above Lombard, Mapillary 482022340036874,
+// 175302525177658 and 155933517036666. The curb runs near x=-593.25.
+function leavenworthWall(b: Batch, parts: Part[], near: boolean) {
+  const wall = new Wall(b, -596.6, -1249, -596.6, -1278)
+  const cap = b.at(-596.6, -1265) + 5.1
+  const cream = 0xe6d8c3,
+    trim = 0x77766b
+  const outline: [number, number][] = [
+    [-596.6, -1249],
+    [-596.6, -1278],
+    [-597.1, -1278],
+    [-597.1, -1249],
+  ]
+  shell(b, parts, outline, Math.min(b.at(-596.6, -1278), b.at(-596.6, -1249)) - 1, cap, cream)
+  wall.ledge(trim, 14.5, cap, 29, 0.17, 0.64, -0.2)
+  wall.ledge(0xd6c5aa, 14.5, cap - 0.29, 29, 0.22, 0.56, -0.18)
+  const sill = b.at(-596.6, -1275) + 1.02
+  arch(wall, 25.7, sill, 1.36, cap - sill - 1.26, 0.49, 0.042, 0xf1e4d2, 0xb4987d)
+  wall.ledge(cream, 25.7, cap - 2.31, 3.45, 3.72, 0.28, -0.13)
+  for (const offset of [-1.55, 1.55]) wall.ledge(cream, 25.7 + offset, cap - 2.55, 0.25, 4.18, 0.44, -0.02)
+  for (const u of [1, 2.8, 4.5, 6.1, 7.9, 10, 22.3, 24, 25.7, 27.4, 28.4]) {
+    const y = u > 20 ? b.at(-596.6, -1249-u)+.66 : cap+.15
+    b.solid('crown', u%2<1?0x364c27:0x293f22,-596.96,y,-1249-u,2.1,2.32,2.85,u)
+    if (near && u < 11) b.solid('crown', 0x344524, -596.47, cap - 0.88, -1249 - u, 0.52, 2.61, 0.86, u)
+  }
+}
+
 export function lombardHouse(b: Batch, lot: Building, near: boolean) {
   const paint = paints[lot.id]
   if (!paint) return
@@ -343,6 +376,18 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
     foot = id === '0078342'
   for (let i = 0; i < p.length; i++) {
     const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
+    if (id === '0031502') {
+      if (i === 0) leavenworthWall(b, parts, near)
+      if (w.len > 2) {
+        const count = Math.ceil(w.len / 4.5)
+        const span = w.len / count
+        for (const drop of [0.27, 3.6, 6.92]) w.ledge(0x888578, w.len / 2, top - drop, w.len, 0.21, 0.39, 0.1)
+        for (let j = 0; j < count; j++)
+          for (const drop of [2.91, 6.12])
+            windowPane(w, span * (j + 0.5), top - drop, Math.min(2.68, span * 0.74), 1.92, 3, 0.05, 0xf6ebd7)
+      }
+      continue
+    }
     if (id === '0093585' || id === '0020805') {
       if (w.len > 2) lowerFacade(w, id, top, near)
       continue
