@@ -250,6 +250,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Fourth at Brannan | 1,605 | 0 | Four views. Check stairs, roof extent and curb geometry. |
 | Fourth Street curbs | 1,605 | 0 | Brannan passes. Verify the rail crossing, Bluxome and Townsend. |
 | Bluxome and Townsend | 1,605 | 0 | Both pass at Fourth. Verify station transition, ramps and transit paint. King remains open. |
+| Fourth and King | 1,605 | 0 | Both curb checks pass. Verify platforms, signals and barriers. |
 
 ## Diller Building on Third
 

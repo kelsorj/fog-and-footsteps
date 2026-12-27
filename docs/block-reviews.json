@@ -663,7 +663,7 @@
   "060750180001005": {
     "name": "Brannan south at Ritch",
     "checked": "Six views of two industrial buildings. B23 front roof samples support a step from 16.08 to 14.4 metres. Eight further comparisons cover Townsend at Clyde and Lusk. Clyde passes curb proximity. B23 samples distinguish the upper floor and roof room. The 5.5 m Townsend leg and 2.4 m Clyde return now pass both curb checks on Lusk. Five more views cover the Townsend warehouse. USGS B23 supports a roof level of 12.65 m. Four Fourth Street views show three distinct frontages with stepped roof levels. Four more comparisons cover the industrial building at Fourth and Brannan. Fourth at Brannan now passes the curb check in both directions (23827000). Bluxome and Townsend at Fourth now pass the curb comparison.",
-    "open": "Check lettering, tree positions, entry depth, Ritch side wall and rear roof. Survey curb traces stop short on Ritch. Keep 23813000 open. Check Clyde side doors and repeated bay, Lusk lobby curvature, terrace and crossing fixtures. Check the panel graphics, gate spacing and Fourth at Townsend curbs (23821000). Check the Fourth Street trees, door widths, signs, vents and rear roof steps. Check stair recesses, rear roof extent, tree placement and Fourth at Brannan curb discrepancy 23827000. Recheck the rail gap and ramp locations, Bluxome and Townsend. Check station transition, ramps, transit paint and King regression (25.3% to 23.5%).",
+    "open": "Check lettering, tree positions, entry depth, Ritch side wall and rear roof. Survey curb traces stop short on Ritch. Keep 23813000 open. Check Clyde side doors and repeated bay, Lusk lobby curvature, terrace and crossing fixtures. Check the panel graphics, gate spacing and Fourth at Townsend curbs (23821000). Check the Fourth Street trees, door widths, signs, vents and rear roof steps. Check stair recesses, rear roof extent, tree placement and Fourth at Brannan curb discrepancy 23827000. Recheck the rail gap and ramp locations, Bluxome and Townsend. Check station transition, ramps, transit paint and King platform details.",
     "evidence": "https://www.mapillary.com/app/?pKey=1143372271016896"
   },
   "060750180001007": {
@@ -671,5 +671,11 @@
     "checked": "Five matched views cover two Brannan buildings. B23 front roof samples support 15.6 and 13.4 metres. Third and Brannan passes the curb proximity check. Six additional views cover the pale industrial front and taller brick shops on Third. Third and Townsend passes the curb proximity check. Six views cover both Townsend corners. Ritch survey lines end inside the 21 m comparison radius.",
     "open": "Verify the patio, trees, door recesses, side openings and signal. Adjacent photo walls on Third and at Ritch need further review. Check arch depth, stair runs, shop signs, trees and roof equipment. Check lobby signage, upper photo artifacts, service openings and Ritch curb geometry (23812000).",
     "evidence": "https://www.mapillary.com/app/?pKey=1400277487709916"
+  },
+  "060750607031000": {
+    "name": "Fourth and King station corner",
+    "checked": "Four street views and city curb comparison at 23798000. Both directions of King stay on separate sides of the rail corridor. Street review only.",
+    "open": "Check platform ends, rail barriers, exact crosswalk positions, signals and station buildings. Third and King remains outside tolerance.",
+    "evidence": "https://www.mapillary.com/app/?pKey=814873767590538"
   }
 }

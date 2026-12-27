@@ -70,3 +70,21 @@ test('all divided approaches reserve the full crossing beyond a short tangent ex
   }
   assert.ok(extended > 200)
 })
+
+test('Fourth keeps both King approaches straight on their own side of the rail bed', () => {
+  const center = [1042.54, 1930.72]
+  const offsets = []
+  for (const id of [7833101, 7833201, 7834101, 7834201]) {
+    const [, , width, path, , , { nodes }] = rows.get(id)
+    assert.equal(width, -10.2)
+    const end = nodes.findIndex(p => String(p) === String(center))
+    assert.ok(end >= 0)
+    const [x,z] = end ? path.at(-1) : path[0]
+    offsets.push((x-center[0])*0.585 + (z-center[1])*0.811)
+  }
+  assert.equal(offsets.filter(x=>x>12 && x<14).length, 2)
+  assert.equal(offsets.filter(x=>x< -12 && x> -14).length, 2)
+  const marks = map.marks.filter(([x,z])=>Math.hypot(x-center[0],z-center[1])<30)
+  assert.equal(marks.length,7)
+  assert.ok(marks.every(m=>m[4]===0))
+})
