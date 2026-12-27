@@ -202,6 +202,10 @@ export function lombardBeds(b: Batch, near: boolean, owned: Material[]) {
 // Hyde and Leavenworth views 1595204320876096 and 237643288386085.
 // Retain the surveyed outlines and roof heights. Window divisions are estimates.
 const paints: Record<string, number> = {
+  '0123176': 0xd49372,
+  '0147367': 0xe5d6b8,
+  '0150764': 0xe8dcc3,
+  '0143715': 0xe2bf92,
   '0031502': 0xeadbc4,
   '0093585': 0xeee6d2,
   '0020805': 0xd8bd9b,
@@ -376,6 +380,32 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
     foot = id === '0078342'
   for (let i = 0; i < p.length; i++) {
     const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
+    // Leavenworth east, Mapillary 175302525177658 and 155933517036666.
+    // The street runs below the homes here. Keep the lower masonry blind.
+    if (id === '0123176' || id === '0147367' || id === '0150764' || id === '0143715') {
+      const corner = id === '0123176'
+      const front = i === (corner ? 3 : id === '0147367' ? 8 : 4)
+      const cap = 57.8
+      if (front || (corner && i >= 4 && i <= 6)) {
+        w.face('flat', 0xb6aa96, -0.16, base - 4, w.len + 0.32, cap - base + 4, 0.035)
+        w.ledge(0xd2c5ae, w.len / 2, cap, w.len, 0.17, 0.27, 0.06)
+        if (near)
+          for (let y = cap - 0.28; y > base - 1; y -= 0.23)
+            w.face('flat', 0x908573, -0.16, y, w.len + 0.32, 0.019, 0.044)
+      }
+      if (w.len > 2) {
+        w.ledge(0xe9d7bb, w.len / 2, top - 0.2, w.len, 0.29, 0.46, 0.09)
+        const count = Math.ceil(w.len / 4)
+        for (let j = 0; j < count; j++)
+          for (const y of [cap + 0.52, cap + 3.69])
+            windowPane(w, (j + 0.5) * w.len / count, y, 2.12, 1.87, 3, 0.04, 0xf9efdc)
+        if (front && id === '0147367') {
+          w.ledge(paint, 4.7, cap + 1.19, 1.52, 1.91, 0.84, 0.39)
+          windowPane(w, 4.7, cap + 0.46, 1.36, 1.51, 2, 0.83, 0xf9efdc)
+        }
+      }
+      continue
+    }
     if (id === '0031502') {
       if (i === 0) leavenworthWall(b, parts, near)
       if (w.len > 2) {

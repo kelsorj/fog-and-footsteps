@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750103001005',
+    image: 'leaveneast',
+    title: 'East side of Leavenworth north of Lombard',
+    note: 'Replaced street-level doors and windows with coursed masonry below four homes. Check wall height and upper bays.',
+    walk: './#walk--588_-1279_0147367',
+    shot: '155933517036666',
+  },
+  {
     code: '060750102011001',
     image: 'leavenwall',
     title: 'Leavenworth north of Lombard',
