@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022004',
+    image: 'entry340',
+    title: '340 Brannan entrance',
+    note: 'A column and planter flank the recessed entry. Check the exact depth and bicycle rack.',
+    id: '0003676',
+    shot: '1471416770979676',
+  },
+  {
+    code: '060750615022004',
+    image: 'london340',
+    title: 'Jack London Alley at Brannan',
+    note: 'Gray bands wrap the corner. The alley base and street trees still need checking.',
+    id: '0003676',
+    shot: '1536294064396978',
+  },
+  {
+    code: '060750615022004',
     image: 'brannangarage',
     title: 'Brannan garage west of 318',
     note: 'A broad garage and narrow blue entrance replace the storefront. Check the doorway recess.',

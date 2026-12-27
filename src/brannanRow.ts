@@ -8,6 +8,7 @@ const iron = 0x34363c, brick = 0x914c41
 // August 2025 street views, with roof planes from the B23 laser survey.
 // Guard edge order because the two industrial entrances face opposite ways.
 const sites: Record<string, [number, number, number, number]> = {
+  '0003676':[2,1194.91,1419.86,26.05],
   '0007711':[2,1218.73,1402.76,23.75],
   '0135574':[1,1235.02,1390.61,17.48],
   '0002174':[4,1273.7,1324.42,29.5],
@@ -29,7 +30,7 @@ function grid(w: Wall, x: number, y: number, width: number, h: number, near: boo
   for (let k=0;k<=4;k++) w.face('flat',iron,x,y+h*k/4,width,0.055,0.12)
 }
 
-function number(w: Wall, label: string, x: number, y: number, owned: MeshLambertMaterial[]) {
+function number(w: Wall, label: string, x: number, y: number, owned: MeshLambertMaterial[], size=1, offset=0.47) {
   const key = artwork(w.b,'brannan-'+label,128,64,g=>{
     g.fillStyle='#eee7d6'
     g.textAlign='center'
@@ -37,7 +38,7 @@ function number(w: Wall, label: string, x: number, y: number, owned: MeshLambert
     g.fillText(label,64,50)
   })
   owned.push(w.b.materials[key] as MeshLambertMaterial)
-  w.face(key,0xffffff,x-0.54,y,1.08,0.54,0.47,[0,0,1,1])
+  w.face(key,0xffffff,x-0.54*size,y,1.08*size,0.54*size,offset,[0,0,1,1])
 }
 
 export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
@@ -50,6 +51,53 @@ export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLa
   const y = b.at(...point(w,w.len/2,0.35))
   const warehouse = lot.id==='0001461', office = lot.id==='0001639', east = lot.id==='0002014'
   const plaster = east ? 0x91897c : 0xbbc7c5
+  if (lot.id==='0003676') {
+    const zinc=0x747f7c, band=0x8a9597, glass=0x23333a
+    const mid=w.len/2, left=mid-5.4, right=mid+5.4
+    // Pull the ground-floor entrance behind the upper wall at 340 Brannan.
+    const recess=[...p.slice(0,3),point(w,left,0),point(w,left,-2.3),
+      point(w,right,-2.3),point(w,right,0),p[3]]
+    shell(b,parts,recess,9,15.46,0x393e3e)
+    shell(b,parts,p,15.46,top,zinc)
+    shell(b,parts,volume(w,12,-9.5,5.7,5.1,0,0).p,top,28.6,band)
+    b.quad('flat',iron,w.pt(left,15.46,0),w.pt(right,15.46,0),
+      w.pt(right,15.46,-2.3),w.pt(left,15.46,-2.3))
+    for (const face of [w,new Wall(b,...p[1],...p[2])]) {
+      const pitch=face.len/5
+      for (const low of [16.97,20.45,23.86]) {
+        face.face('flat',band,0,low-1.48,face.len,1.44,0.03)
+        for (let j=0;j<5;j++) {
+          const start=(j+0.21)*pitch
+          face.face('flat',low<19 ? glass : 0x84949b,start,low,pitch*0.58,1.67,0.08)
+          if (near) {
+            face.face('flat',0xb0b8b7,start,low+1.34,pitch*0.58,0.055,0.1)
+            face.face('flat',iron,start+pitch*0.29,low,0.05,1.67,0.11)
+          }
+        }
+      }
+    }
+    for (const start of [0,right]) {
+      w.face('flat',glass,start,11.44,left,1.48,0.07)
+      w.face('flat',0x20292a,start,13.51,left,1.23,0.07)
+      w.ledge(zinc,start+left/2,13.2,left,0.53,0.25,0.11)
+      if (near) for (let i=1;i<5;i++) w.face('flat',iron,start+i*left/5,11.44,0.045,1.5,0.09)
+    }
+    w.ledge(iron,mid,13.12,0.51,4.68,0.43,-0.24)
+    w.ledge(iron,mid+2.7,14.83,5.4,1.19,0.39,-0.08)
+    w.ledge(band,mid,15.46,w.len,0.14,0.35,0.13)
+    w.face('flat',glass,left+0.65,11.18,3.5,3.35,-2.21)
+    w.ledge(iron,mid+2.7,y+0.12,4.61,0.39,1.15,-1.13)
+    w.ledge(0x425131,mid+2.7,y+0.51,4.44,0.48,0.92,-1.13)
+    parts.push(volume(w,mid,-0.24,0.51,0.43,10.78,15.46),
+      volume(w,mid+2.7,-1.13,4.61,1.15,y-0.08,y+0.75))
+    if (near) {
+      number(w,'340',mid+2.7,14.39,owned,1.83,0.13)
+      for (const u of [left+0.66,left+2.4,left+4.08])
+        w.face('flat',band,u,11.18,0.07,3.35,-2.15)
+      w.face('flat',band,left+0.65,13.64,3.5,0.06,-2.14)
+    }
+    return recordProfile(lot,parts)
+  }
   if (lot.id==='0135574') {
     // B23 shows open pavement for eight metres before the low rear roof.
     const mid=w.len/2

@@ -441690,6 +441690,96 @@
         "model": "86dab694c53356ff6a6b3426c90565df033711a759cdf8ae14127a3cc5af889c",
         "note": "Rear roof set back. Check the side gap."
       }
+    },
+    {
+      "id": "0003676",
+      "segment": "7358000",
+      "baseline": "3435e15e504cc4d63c7d7ce8e74bddea9ecb02ea",
+      "source": "5017c81fced76a8fb46401309c17a25bff321485e99e8a0c7b628f47aa39fad8",
+      "date": "2025-08-18",
+      "photo": "f9214d6da98cee31a055cb2b7db30787967e8390c6a95d812c01f38f72ad1125",
+      "model": "3d2ac2cb84e9bad54a3b13dcb0c7014157482d4daba07870980d0a39bc479b7a",
+      "yaw": -1.4418097383017914,
+      "view": "340 Brannan (1194.05, 1434.33 m)",
+      "note": "Generic repeated windows replaced gray bands and the recessed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br690",
+        "model": "cf1b923d0edbc4336775d4667b669aa5bfe257970b3815b032ac8c10b4196d47",
+        "note": "Horizontal gray bands wrap the corner. Check alley base and striped crossing."
+      }
+    },
+    {
+      "id": "0003676",
+      "segment": "7358000",
+      "baseline": "3435e15e504cc4d63c7d7ce8e74bddea9ecb02ea",
+      "source": "0fed24c1499e2f0b3ba3457800d72e6abeb3bae8014a0896efbbb89c4c9a8a59",
+      "date": "2025-08-18",
+      "photo": "671f16bd9fcf3c220edc3b25695bb0081e1f91f3902b5cea8cf091a5db523522",
+      "model": "82d512ddccd7549a7d7ce230a837fa65c2eea6c2681e766f80bd8469c8fdc178",
+      "yaw": -1.6661184796666388,
+      "view": "340 Brannan (1201.3, 1429 m)",
+      "note": "Generic repeated windows replaced gray bands and the recessed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br691",
+        "model": "1ee224c9e7fa7234ab0cbfb37dcb080a308e3d5a338f8c066123576f7f6f01aa",
+        "note": "Entrance now set back. Check tree canopy."
+      }
+    },
+    {
+      "id": "0003676",
+      "segment": "7358000",
+      "baseline": "3435e15e504cc4d63c7d7ce8e74bddea9ecb02ea",
+      "source": "af8c6ffc0921bb9084a12fa5f4cd9b1e09832b7e26ed616a7fc1ec8d301d97da",
+      "date": "2025-08-18",
+      "photo": "d3c110c6bc0ab23bb8ee248fdc451bad26f82540e62c157253733cdf417afc21",
+      "model": "dc07e60438cfb39f21dc182ea75d349861930264077d358ed01327ba0722b442",
+      "yaw": -1.975213694296063,
+      "view": "340 Brannan (1208.69, 1423.66 m)",
+      "note": "Generic repeated windows replaced gray bands and the recessed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br692",
+        "model": "3b927e91438c21372f0c3164a0109b87cac0d144735dce8838ead0c2afc86f56",
+        "note": "Number and planter restored. Check bike rack."
+      }
+    },
+    {
+      "id": "0003676",
+      "segment": "7358000",
+      "baseline": "3435e15e504cc4d63c7d7ce8e74bddea9ecb02ea",
+      "source": "9e1224c777809fa31451096aad9d7c28e75b9061cff1fc200fee3d9080e1ef7d",
+      "date": "2025-08-18",
+      "photo": "bc4e5d8d0b51754e0f066923a11ce8eb3548253940ed4395acfd1127e6815630",
+      "model": "d4f8a1d5c68377bb1c688aaf97a9adfff8fdc485a09e20592dcc9d9ab2d6133c",
+      "yaw": -2.2158628340872872,
+      "view": "340 Brannan (1213.67, 1420.03 m)",
+      "note": "Generic repeated windows replaced gray bands and the recessed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br693",
+        "model": "683728970efabf86f0ea7d3fd3e5e349aa816c99637133a233f298efdee3482e",
+        "note": "Pillar separates glazing from the planter. Check exact depth."
+      }
+    },
+    {
+      "id": "0003676",
+      "segment": "7358000",
+      "baseline": "3435e15e504cc4d63c7d7ce8e74bddea9ecb02ea",
+      "source": "66a895bdd18939088eef481753cfb5f8112837d1fc5fc305eb81d990ca5e512f",
+      "date": "2025-08-18",
+      "photo": "66c5435047a230df5c8c546a53f1c203bfad4b2dc9495ecfd8b17f13191b10f4",
+      "model": "1c84068d45854980eb2542f8bb390a83da09273258bc805366558b52d96568ce",
+      "yaw": -2.564693594783603,
+      "view": "340 Brannan (1221.15, 1414.62 m)",
+      "note": "Generic repeated windows replaced gray bands and the recessed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br694",
+        "model": "304c3ff5f9eb81d6d2379de05bc27d3745fd2116e873fbe02b6a1e7849fa95d0",
+        "note": "Dark base meets the garage. Check hydrant and sidewalk trees."
+      }
     }
   ]
 }

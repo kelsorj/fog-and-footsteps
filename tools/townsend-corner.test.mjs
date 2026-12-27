@@ -587,3 +587,23 @@ test('Brannan gate leaves an open court before the rear roof', t => {
     for (const m of owned) m.dispose()
   }
 })
+
+test('340 Brannan has a walkable recessed entrance with a solid pillar and planter', t => {
+  mockSigns(t)
+  const site = JSON.parse(readFileSync('public/world/4_5.json')).b.find(v=>v.id==='0003676')
+  for (const near of [true,false]) {
+    const b=batch(), owned=[]
+    const [base,upper,cap,column,planter] = brannanRow(b,site,near,owned)
+    const w=new Wall(b,...site.p[2],...site.p[3])
+    const inside=(part,u,d)=>{
+      const [x,,z]=w.pt(w.len/2+u,0,-d)
+      return contains(part.p,x,z)
+    }
+    assert.equal(upper.top,26.05)
+    assert.equal(cap.top,28.6)
+    assert.ok(inside(column,0,0.24) && inside(planter,2.7,1))
+    assert.ok(inside(base,-2,2.5) && !inside(base,-2,1))
+    checkBudget(b,near ? 350 : 180,30)
+    for (const m of owned) m.dispose()
+  }
+})
