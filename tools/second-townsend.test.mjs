@@ -130,3 +130,21 @@ test('South Park west pavement matches across both tiles without adding a drivin
   })
   assert.deepEqual(paths[0],paths[1])
 })
+
+test('Berry shifts pavement and parked cars together, keeping the one-way junctions', () => {
+  for (const key of ['5_7','4_7']) {
+    const raw = read('world/'+key).r
+    const {roads} = map.tile(key,raw)
+    const berry = roads.find(([name,,p])=>name==='Berry' && p[0][0]>1317)
+    assert.equal(berry[1],10.8)
+    assert.equal(berry[3],1)
+    assert.ok(Math.abs(berry[2][0][0]-1318.31)<0.01)
+  }
+  const [, , width, path] = read('world/car-roads').find(r=>r[0]===2953000)
+  assert.equal(width,-10.8)
+  assert.deepEqual(path,[[1092.17,1999.91],[1317.2,1837.28]])
+  for (const side of [-1,1]) {
+    const offset = parkingOffset(2953000,10.8,side,80)
+    assert.ok(Math.abs(offset-1.9-side*4.19)<0.001)
+  }
+})

@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607031001',
+    image: 'berrythirdroad',
+    title: 'Third at Berry',
+    note: 'Crossings extend to the wider bridge approach. Verify the ramps.',
+    walk: './#walk-1317_1837',
+    shot: '1177974817491269',
+  },
+  {
+    code: '060750607031001',
+    image: 'berrywalk',
+    title: 'Berry toward Third',
+    note: 'One-way pavement follows the measured gutter breaks. Check the station frontage.',
+    walk: './#walk-1317_1837',
+    shot: '2038272573247474',
+  },
+  {
     code: '060750607011002',
     image: 'thirdkingapproach',
     title: 'Third at King',

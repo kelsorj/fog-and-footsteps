@@ -677,5 +677,11 @@
     "checked": "Four street views and city curb comparison at 23798000. Both directions of King stay on separate sides of the rail corridor. Street review only.",
     "open": "Check platform ends, rail barriers, exact crosswalk positions, signals and station buildings. Third and King now passes the curb comparison.",
     "evidence": "https://www.mapillary.com/app/?pKey=814873767590538"
+  },
+  "060750607031001": {
+    "name": "Third at Berry",
+    "checked": "Three street views and USGS B23 elevations. Moved the one-way pavement and parking together. Adjusted three crossings.",
+    "open": "The mapped curb conflicts with the buildings and elevation breaks. Verify the ballpark plaza, bollards, bridge transition and curb ramps. Keep Third and Fourth at Berry open.",
+    "evidence": "https://www.mapillary.com/app/?pKey=2038272573247474"
   }
 }

@@ -12,7 +12,12 @@ const profile = [
 // one-way route, with parking on the right toward Brannan.
 export const stanford = { id: 12068000, width: 6.8, shift: 0.6 }
 
+// Berry between Fourth and Third. The B23 gutter breaks put the
+// pavement centre 1.9 m toward the creek from the one-way route.
+export const berry = { id: 2953000, width: 10.8, shift: 1.9 }
+
 export function parkingOffset(id: number, width: number, side: number, distance: number) {
+  if (id === berry.id && width === berry.width) return berry.shift + side * (width / 2 - 1.21)
   if (id === stanford.id) return stanford.shift + side * (width / 2 - 1.21)
   if (id !== 148000) return side * (width / 2 - 1.21)
   const i = distance <= profile[1][0] ? 0 : 1

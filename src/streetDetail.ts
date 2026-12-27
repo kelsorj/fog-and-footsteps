@@ -1,5 +1,5 @@
 // @ts-expect-error Node runs the street survey and tests directly from TypeScript.
-import { secondEdges, stanford } from './secondStreet.ts'
+import { berry, secondEdges, stanford } from './secondStreet.ts'
 import crosswalkInsets from './crosswalkInsets.json' with { type: 'json' }
 import surveyed from './carriageways.json' with { type: 'json' }
 import curbFits from './curbFits.json' with { type: 'json' }
@@ -154,6 +154,8 @@ measured.set('Jack London,9,1172.78,1400.9,1196.98,1434.46', [
   'Jack London', 6.1, [[1172.78,1400.9],[1196.98,1434.46]], 1,
 ])
 
+const berryPath: Point[] = [[1317.2, 1837.28], [1092.17, 1999.91]]
+measured.set(['Berry', 9, ...berryPath].join(), ['Berry', berry.width, berryPath, 1])
 const stanfordPath: Point[] = [[1254.86, 1392.64], [1367.93, 1549.97]]
 measured.set(['Stanford', 9, ...stanfordPath].join(), ['Stanford', stanford.width, stanfordPath, 1])
 
@@ -541,6 +543,10 @@ export class StreetDetail {
     // Keep the routing endpoints at the junctions. Offset only the
     // pavement and parking, using the same normal on every streamed copy.
     for (const [i, [name, width, path]] of roads.entries()) {
+      if (name === 'Berry' && path === berryPath) {
+        roads[i] = [name, width, path.map(([x,z]) =>
+          [x + 0.586 * berry.shift, z + 0.811 * berry.shift]), 1]
+      }
       if (name === 'Stanford' && path === stanfordPath) {
         roads[i] = [name, width, path.map(([x, z]) =>
           [x + 0.812 * stanford.shift, z - 0.584 * stanford.shift]), 1]
@@ -580,6 +586,15 @@ export class StreetDetail {
       if (i >= 0) {
         roads[i] = ['02Nd', 12, roads[i][2]]
         for (const edge of secondEdges()) roads.push(['02Nd', 10, edge, 1, 'apron'])
+      }
+    }
+    // Third retains the wider King approach up to the bridge taper.
+    if (key === '5_7') {
+      const edge = (run: number, offset: number): Point =>
+        [1317.2 + 0.591 * run + 0.807 * offset, 1837.28 + 0.807 * run - 0.591 * offset]
+      for (const side of [-1, 1]) {
+        const outer = 4.5 * side
+        roads.push(['03Rd', 10, [edge(0, outer), edge(60, outer), edge(84, 1.9 * side)], 1, 'apron'])
       }
     }
     // The Caltrain corner reaches 13.1 m from the Townsend centerline.
