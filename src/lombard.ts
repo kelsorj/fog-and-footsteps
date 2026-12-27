@@ -733,3 +733,35 @@ export function chestnutCorner(w: Wall, edge: number, base: number, top: number,
   }
   return true
 }
+
+// Northbound Leavenworth, Mapillary 647602989722572. The small plate is indistinct.
+export function chestnutStop(b: Batch, owned: Material[]) {
+  const sign = new Wall(b, -581.33, -1328.14, -580.33, -1328.14)
+  const y = b.at(sign.x, sign.z)
+  const key = artwork(b, 'chestnutStop', 128, 128, (g) => {
+    g.beginPath()
+    for (let i = 0; i < 8; i++) {
+      const angle = (i + 0.5) * Math.PI / 4
+      g.lineTo(64 + 66 * Math.cos(angle), 64 + 66 * Math.sin(angle))
+    }
+    g.closePath()
+    g.fillStyle = '#bf2024'
+    g.fill()
+    g.lineWidth = 4
+    g.strokeStyle = '#fffaf2'
+    g.stroke()
+    g.fillStyle = '#fffaf2'
+    g.textAlign = 'center'
+    g.font = 'bold 47px sans-serif'
+    g.fillText('STOP', 64, 81, 106)
+  })
+  owned.push(b.materials[key])
+  b.post(0x505150, sign.x, y - 0.15, sign.z, 2.99, 0.06)
+  sign.face(key, 0xffffff, -0.4, y + 2.14, 0.8, 0.8, 0.044)
+  sign.ledge(0x992423, 0, y + 2.04, 0.45, 0.14, 0.04, 0.045)
+
+  const pole = b.at(-581.35, -1329.64)
+  b.post(0x584337, -581.35, pole - 0.2, -1329.64, 10.8, 0.24)
+  b.box(0x514336, -581.35, pole + 9.53, -1329.64, 2.24, 0.13, 0.14)
+  for (const x of [-582.24, -580.46]) b.post(0x777875, x, pole + 9.57, -1329.64, 0.19, 0.1)
+}

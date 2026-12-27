@@ -182,6 +182,12 @@ export function curbMesh(
       dz = (v - b) * scale
     stroke(crossings, a - x - dx, b - z - dz, u - x + dx, v - z + dz, 0, 4)
   }
+  // Chestnut at Leavenworth, southeast corner (Mapillary 647602989722572).
+  // The two landings turn around the curb before the stripe ends.
+  if (x === -750 && z === -1500) {
+    stroke(crossings, 167.5, 168.6, 169.65, 169.3, 0, 4)
+    stroke(crossings, 170.25, 165.87, 171.27, 167.67, 0, 4)
+  }
   // The unstriped crossing of Balance has two yellow tactile pads and
   // lowered lips (Mapillary 658387912541077). No zebra on Jackson.
   if (x === 500 && z === -500) stroke(crossings, 163.6, 92.5, 169.3, 92.5, 0, 4)

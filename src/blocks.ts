@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001005',
+    image: 'chestnutstop',
+    title: 'Leavenworth northbound at Chestnut',
+    note: 'Added the stop sign, utility pole and two curb ramp landings. The intersection remains open for review.',
+    walk: './#walk--588_-1322',
+    shot: '647602989722572',
+  },
+  {
+    code: '060750103001005',
     image: 'chestnutentry',
     title: 'Chestnut and Leavenworth',
     note: 'Moved the entrance uphill, added steps and a dark stepped base. Check the corner bay and curb ramps.',
