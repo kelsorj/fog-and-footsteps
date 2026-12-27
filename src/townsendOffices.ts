@@ -490,3 +490,40 @@ export function fourthWorkshops(b: Batch, lot: Building, near: boolean, owned: M
   }
   return recordProfile(lot, parts)
 }
+
+// Fourth and Brannan. The tall ground floor includes a raised loading level.
+export function fourthBrannan(b: Batch, lot: Building, near: boolean) {
+  const p = lot.p
+  if (lot.id !== '0000596' || p.length !== 16 || p[3][0] !== 877.99) return
+  const parts: Part[] = [], stone = 0xdacdbb
+  shell(b, parts, p, lot.base, 18.88, stone)
+  const side = new Wall(b, ...p[3], ...p[4])
+  const plant = volume(side, 55, -26, 24, 10, 18.88, 22.56)
+  shell(b, parts, plant.p, plant.base, plant.top, 0x988f82)
+  for (const i of [2,3,4]) {
+    const w = new Wall(b,...p[i],...p[i+1])
+    const bays = i === 3 ? 14 : 7, pitch = w.len / bays
+    for (const y of [9.65,18.51]) w.ledge(0xeee3cf, w.len/2, y, w.len, 0.27, 0.42, 0.17)
+    for (let j=0; j<bays; j++) {
+      const u = (j+0.5)*pitch, width = pitch-1.14, left = u-width/2
+      w.face('flat', 0xbb9f95, left, 13.23, width, 1.32, 0.04)
+      for (const y of [10.03,14.49]) windowGrid(w,u,y,width,3.43,near && i!==4,6,5)
+      const entry = i===3 && [5,6,8,9,11,12].includes(j)
+      if (!entry) {
+        windowGrid(w,u,5.71,width-0.39,3.21,near && i!==4,6,4)
+        w.face('flat',0x262528,left+0.19,4.01,width-0.38,0.68,0.08)
+        continue
+      }
+      w.face('flat',0x3d3835,left,3.69,width,5.45,0.03)
+      windowGrid(w,u,5.36,width-0.65,3.57,near,4,3)
+      if (!near) continue
+      // Model the stair profile inside the bay without blocking the sidewalk.
+      for (let k=0; k<9; k++) {
+        w.face('flat',stone,left+0.1+k*0.29,3.67,width-0.2-k*0.29,0.19*(k+1),0.11+k*0.01)
+      }
+      b.rod(iron,w.pt(left+0.16,4.71,0.23),w.pt(left+2.7,6.32,0.23),0.06)
+      for (const x of [0.16,1.43,2.7]) b.post(iron,...w.pt(left+x,3.8+(x-0.16)*0.63,0.23),0.95,0.055)
+    }
+  }
+  return recordProfile(lot, parts)
+}

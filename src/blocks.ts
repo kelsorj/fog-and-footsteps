@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750180001005',
+    image: 'fourthfactory',
+    title: 'Fourth at Brannan',
+    note: 'Three tall levels of factory windows replace five rows of small windows.',
+    id: '0000596',
+    shot: '1986297278573340',
+  },
+  {
+    code: '060750180001005',
+    image: 'brannansteps',
+    title: 'Raised Fourth Street entries',
+    note: 'Stair profiles and rails mark the raised entrances. Recess depths remain approximate.',
+    id: '0000596',
+    shot: '1429860944905447',
+  },
+  {
+    code: '060750180001005',
     image: 'fourthshops',
     title: 'Fourth near Townsend',
     note: 'Green walls and a ribbon of windows rise over the adjoining shop.',

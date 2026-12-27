@@ -7,7 +7,7 @@ import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
 import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
 import { king188, baseballCorner, kingArcade, paintThirdKing } from './kingThird'
-import { fourthWorkshops, buttercupWarehouse, townsendReturns, townsend180, townsend164, townsendTowersPhoto, northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
+import { fourthBrannan, fourthWorkshops, buttercupWarehouse, townsendReturns, townsend180, townsend164, townsendTowersPhoto, northTownsendPhoto, townsendOffices, townsendPhoto } from './townsendOffices'
 import { hotelVia, kingGarage } from './kingHotel'
 import { garciaWarehouse, townsendBuilding } from './kingWarehouses'
 import { kingPatio, secondApartments } from './kingCorner'
@@ -1127,6 +1127,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        fourthBrannan(batch, item, near) ??
         fourthWorkshops(batch, item, near, entry.owned) ??
         buttercupWarehouse(batch, item, near, entry.owned) ??
         varneyFronts(batch, item, near, entry.owned) ??

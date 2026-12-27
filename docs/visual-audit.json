@@ -443238,6 +443238,78 @@
         "model": "d717df49065de6940deedc50fcaa9505d72e6b3ff2e58431676ff8ab618579d4",
         "note": "Low brown end wall. Confirm rear roof transition and trees."
       }
+    },
+    {
+      "id": "0000596",
+      "segment": "3079000",
+      "baseline": "f2dfa52882f81abb3bb1f498cadaf70535999842",
+      "source": "abaaa130d294d503c62523b057289a5ab0e4d18a44029942433c6eccb05f982f",
+      "date": "2025-08-18",
+      "photo": "dd06ac047aca41c258ec1ab109fc14789d909ac10220b723fc49ad1b5fdd3286",
+      "model": "d5362b2c5339a7760c4d899b77bf482f4a90bcd09402d24917b10aae929d908f",
+      "yaw": 1.2853495562835358,
+      "view": "Fourth at Brannan (903.83, 1650.26 m)",
+      "note": "Five rows of small windows instead of three industrial levels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br86a0",
+        "model": "81dc8e3065dbb114520f99b08e331049529f316f9bf2b15f13722964ff3d0af6",
+        "note": "Raised sill and broader windows. Steps at the adjoining garage need checking."
+      }
+    },
+    {
+      "id": "0000596",
+      "segment": "3079000",
+      "baseline": "f2dfa52882f81abb3bb1f498cadaf70535999842",
+      "source": "b827086751fa5c7525e74dab3bf15cb66aeff77724c43630e9376da3730a50ff",
+      "date": "2025-08-18",
+      "photo": "13f182e0a589df3317f37bbec25a593124aa69aff7496df9c9a9aeedfaffa537",
+      "model": "261368c1f2bb1e2091e5c0c5cd74bf84666e176bd0285b45f038fad8838b5bbb",
+      "yaw": 0.628253543853344,
+      "view": "Fourth at Brannan (869.66, 1666.04 m)",
+      "note": "Five rows of small windows instead of three industrial levels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br86a1",
+        "model": "1ff4ee9a099b54927757dcdddfe587ff6089f1c4ff9e9bc4de15a0a14d0b478d",
+        "note": "Grid now wraps the corner. Shadow and trees obscure the lower openings."
+      }
+    },
+    {
+      "id": "0000596",
+      "segment": "3079000",
+      "baseline": "f2dfa52882f81abb3bb1f498cadaf70535999842",
+      "source": "f38097ee143d33a842984cdd5bba433605c6e7087f0b76e2463b36e81aff2ac4",
+      "date": "2025-08-22",
+      "photo": "e710fe27b5a86c03833201de054211fe0d2a1a0b7556773da9a96d971ff6ab98",
+      "model": "7129e56e1d064066f622715d68d4fd9d00fd6fb1c2cf2a45aa82a8382a49367e",
+      "yaw": -0.049770114926150584,
+      "view": "Fourth at Brannan (880.7, 1703.77 m)",
+      "note": "Five rows of small windows instead of three industrial levels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br86a2",
+        "model": "cebacb96d97ab3faa916cecfb3cc8cf34ebb3a912dfec3bfb770e44c6ac70cf9",
+        "note": "Three tall levels and raised entrances. Confirm exact bay count."
+      }
+    },
+    {
+      "id": "0000596",
+      "segment": "3079000",
+      "baseline": "f2dfa52882f81abb3bb1f498cadaf70535999842",
+      "source": "bbdf9c45b4abbcf73e88152ba579f93bc21cb2e9e53a0fb478826a6589e78423",
+      "date": "2025-08-22",
+      "photo": "e0fe8fbe0298ecec2686a71c536896023bab6b7efc9c1251234819fa775cc6a9",
+      "model": "ae32085702cc2ca48c627b18ed2b2e9d4fe1bf3b3d8bb83bc164d38ad0531c4c",
+      "yaw": -1.124787208775828,
+      "view": "Fourth at Brannan (903.56, 1734.1 m)",
+      "note": "Five rows of small windows instead of three industrial levels.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br86a3",
+        "model": "038c23cfaf41ea2b3a26b8a2f93a052552442ff9d83563735de449c1c3d1e084",
+        "note": "Stair profiles and rails open toward Fourth. Recesses and tree placement remain approximate."
+      }
     }
   ]
 }
