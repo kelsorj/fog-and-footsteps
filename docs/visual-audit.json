@@ -443076,6 +443076,96 @@
         "model": "4a68932c553958c1aec0b818868549cb204e6a3b9259e4fb04f62dec4152a69f",
         "note": "Side banding continues around corner. Verify retaining wall."
       }
+    },
+    {
+      "id": "0003204",
+      "segment": "12662000",
+      "baseline": "6cdb88e35795dbedf50776f85c275e1ecf145971",
+      "source": "7356a1a22d418bb2a4ecff0cf9cdcc5742ddd74797988a6955753b3ff47469b4",
+      "date": "2025-08-18",
+      "photo": "a276adb110aa78b70ad070f5fb9cb82fcad7a09208ddad4e7341737ed3014072",
+      "model": "7879dded5b210e6c66c36a9d6079174a38d204fec2217070f3aa68a79522a4dc",
+      "yaw": -3.1083860355561854,
+      "view": "Townsend near Fourth (1042.59, 1783.49 m)",
+      "note": "Residential grid instead of glass blocks and loading gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br84a0",
+        "model": "3a53432e8af86d46f4e1ea0baf217fd18e2ff59b543bc0918154809b956ccbed",
+        "note": "Long glass block bands replace residential bays. Trees obscure the return."
+      }
+    },
+    {
+      "id": "0003204",
+      "segment": "12662000",
+      "baseline": "6cdb88e35795dbedf50776f85c275e1ecf145971",
+      "source": "b1eae685ffdc337c02a4c73db1104017fa8c1a72afc9bcfc644e64c69c409a2b",
+      "date": "2025-08-23",
+      "photo": "aca757bc146d18cda1b6781144608cc9c0c4fd087a648ff1ae0f9c91b319dfba",
+      "model": "6bbfe5980162165fbc7e97bb8f8816ff67c449cec0d9f6f4010710a6b9daec1d",
+      "yaw": -2.820233580815711,
+      "view": "Townsend near Fourth (1024.51, 1788.39 m)",
+      "note": "Residential grid instead of glass blocks and loading gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br84a1",
+        "model": "d98d4dca1076ff01b7a86346e3f787fc05ab3eacf7fa618debd4ba915ea5eb0e",
+        "note": "Tall barred loading gate and lintel. Truck obscures part of the entry."
+      }
+    },
+    {
+      "id": "0003204",
+      "segment": "12662000",
+      "baseline": "6cdb88e35795dbedf50776f85c275e1ecf145971",
+      "source": "4fdba829d5fc829ea4d3664d22c3f20323778754a652c2dee62d12e41b778e67",
+      "date": "2025-08-18",
+      "photo": "485c7d4aeb6c75b22c66322b4b5634f04a9a3480a2e758f7a0ba275de58388b0",
+      "model": "6c5bfeefefddab9b6501babaa5e30c47dfbbcb24912904157809c5204b5f6527",
+      "yaw": -2.066326598787483,
+      "view": "Townsend near Fourth (1013.69, 1796.22 m)",
+      "note": "Residential grid instead of glass blocks and loading gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br84a2",
+        "model": "43813162953ef77e759e309aaff64d24eee5fd26fb2ecb17e86117b982ec58c7",
+        "note": "Furniture panel between glass blocks. Artwork approximate."
+      }
+    },
+    {
+      "id": "0003204",
+      "segment": "12662000",
+      "baseline": "6cdb88e35795dbedf50776f85c275e1ecf145971",
+      "source": "147c9628f4e69f9e7c1f38313e01f0741cf765bceb226aa3c35dbce8f73c6c3a",
+      "date": "2025-08-23",
+      "photo": "4736bc06adfe89e23d99dfd88ae399a03d6778a8276580082a4b3dd5e9015a75",
+      "model": "812af6347bcd4d51a0d700bab836fa70950fa7d900b04778c9b3e982e953e341",
+      "yaw": -1.4640933552150273,
+      "view": "Townsend near Fourth (1003.97, 1802.68 m)",
+      "note": "Residential grid instead of glass blocks and loading gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br84a3",
+        "model": "ce8992d7fbc75ddf33fa3ba72c689d937afe1f6ccf17454cfd328302c556778f",
+        "note": "Repeated panels above dark openings. Check individual graphics."
+      }
+    },
+    {
+      "id": "0003204",
+      "segment": "12662000",
+      "baseline": "6cdb88e35795dbedf50776f85c275e1ecf145971",
+      "source": "c6df8f5447abf7cdf239d2c5886ebc17289772bbb37bd5c7b31ff2d7681bea60",
+      "date": "2025-08-18",
+      "photo": "3c5f814d3c3e0409be910d467eda12446a72acbe72be1d862d2e7aa084ca8cb7",
+      "model": "6a7521a3d4f6d5936e250bd62c338d38e55f5afb5948e49a5c7767b8aeb91b83",
+      "yaw": -1.2001722392294856,
+      "view": "Townsend near Fourth (991.35, 1820.38 m)",
+      "note": "Residential grid instead of glass blocks and loading gate.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br84a4",
+        "model": "7964ec2b18ec48fe3b5f26171a20299ecd6891f7b2e0e5e24920de9f727cc071",
+        "note": "Muted red gates on the end wall. Check exact spacing."
+      }
     }
   ]
 }

@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750180001005',
+    image: 'townsendblocks',
+    title: 'Townsend near Fourth',
+    note: 'Glass blocks and two furniture panels replace the residential windows. Panel graphics are approximate.',
+    id: '0003204',
+    shot: '741612348844109',
+  },
+  {
+    code: '060750180001005',
+    image: 'townsendgate',
+    title: 'Townsend warehouse entrance',
+    note: 'The loading gate rises to the upper band of glass blocks. Check the truck-obscured opening.',
+    id: '0003204',
+    shot: '1526711418327769',
+  },
+  {
+    code: '060750180001005',
     image: 'luskcurb',
     title: 'Lusk Street from Townsend',
     note: 'Surveyed curbs leave a 5.5 m approach and a 2.4 m passage toward Clyde. The former through car route is removed.',

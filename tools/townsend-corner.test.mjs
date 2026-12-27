@@ -26,7 +26,7 @@ const { brannanRow } = await server.ssrLoadModule("/src/brannanRow.ts")
 const { brannanReturn, thirdIndustrial } = await server.ssrLoadModule('/src/brannanCorner.ts')
 const { townsendStore } = await server.ssrLoadModule('/src/townsendStore.ts')
 const { clarenceWarehouse, clarenceSide, unstripedClarence } = await server.ssrLoadModule('/src/clarenceWarehouse.ts')
-const { townsend180, townsendOffices, townsendPhoto, townsendReturns, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
+const { buttercupWarehouse, townsend180, townsendOffices, townsendPhoto, townsendReturns, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
 const { king188, kingArcade, baseballCorner, thirdKingSignal, paintThirdKing } = await server.ssrLoadModule('/src/kingThird.ts')
 const { hotelVia, kingGarage } = await server.ssrLoadModule('/src/kingHotel.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
@@ -767,4 +767,18 @@ test('Townsend at Lusk steps back above the parapet and Clyde excludes the next 
   assert.ok(northTownsendPhoto(w,'0002834-3','1108405397926479',6,14))
   assert.ok(b.surfaces.get('0002834-3').uv.every((v,i)=>i%2 || v>=0.28))
   checkBudget(b,40,14)
+})
+
+test('Townsend warehouse shares glass blocks and draws furniture panels only nearby',t=>{
+  mockSigns(t)
+  const site=JSON.parse(readFileSync('public/world/4_7.json')).b.find(v=>v.id==='0003204')
+  for(const near of [true,false]){
+    const b=batch(), owned=[]
+    const [roof]=buttercupWarehouse(b,site,near,owned)
+    assert.equal(roof.top,12.65)
+    assert.equal(owned.length,2*Number(near))
+    assert.equal(b.surfaces.has('townsend-furniture'),near)
+    checkBudget(b,near ? 560 : 130,0)
+    for(const m of owned) m.dispose()
+  }
 })

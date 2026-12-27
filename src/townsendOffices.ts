@@ -367,3 +367,84 @@ function luskTower(b:Batch,lot:Building,near:boolean){
   }
   return recordProfile(lot,parts)
 }
+
+// The older oblique image indexed to the end wall shows the long Townsend
+// frontage. Retain only the furniture banner still visible in August 2025.
+export function buttercupWarehouse(b:Batch,lot:Building,near:boolean,owned:MeshLambertMaterial[]){
+  const p=lot.p
+  if(lot.id!=='0003204' || p.length!==4 || p[3][0]!==991.61) return
+  const parts:Part[]=[], graphite=0x434442, trim=0xaaa99e
+  shell(b,parts,p,lot.base,12.65,graphite)
+  let panel=''
+  let block=''
+  if(near){
+    panel=artwork(b,'townsend-furniture',256,256,g=>{
+      g.fillStyle='#e3dfd6'
+      g.fillRect(0,0,256,256)
+      g.fillStyle='#3c4043'
+      g.textAlign='center'
+      g.font='bold 19px serif'
+      g.fillText('HD BUTTERCUP',128,33)
+      g.fillRect(38,61,71,83)
+      g.fillRect(117,61,26,83)
+      g.fillStyle='#afb2ac'
+      g.fillRect(45,68,57,70)
+      g.fillRect(124,68,12,70)
+      g.fillRect(10,177,235,11)
+      g.fillStyle='#454950'
+      g.fillRect(52,124,124,48)
+      g.fillRect(36,139,17,33)
+      g.fillRect(176,139,17,33)
+      g.fillRect(44,172,5,9)
+      g.fillRect(181,172,5,9)
+      g.fillRect(214,89,4,87)
+      g.fillRect(199,83,34,21)
+      g.fillStyle='#818284'
+      g.fillRect(54,148,119,12)
+      g.fillStyle='#933f37'
+      g.fillRect(150,131,20,16)
+    })
+    owned.push(b.materials[panel] as MeshLambertMaterial)
+    block=artwork(b,'townsend-glass-blocks',512,160,g=>{
+      g.fillStyle='#343f40'
+      g.fillRect(0,0,512,160)
+      for(let i=0;i<32;i++) for(let j=0;j<10;j++){
+        g.fillStyle=['#586364','#4c5859','#505959'][(i*j+i+j)%3]
+        g.fillRect(i*16+1,j*16+1,14,14)
+        g.fillStyle='#77817e'
+        g.fillRect(i*16+1,j*16+1,14,1)
+      }
+    })
+    owned.push(b.materials[block] as MeshLambertMaterial)
+  }
+  for(const i of [3,2,0]){
+    const w=new Wall(b,...p[i],...p[(i+1)%4])
+    const n=i===3 ? 7 : 3, bay=w.len/n
+    w.face('flat',0x333432,0,lot.base,w.len,1.34,0.03)
+    w.face('flat',iron,0,12.5,w.len,0.18,0.07)
+    for(let j=0;j<n;j++){
+      const x=j*bay+0.49, width=bay-0.98
+      const banner=i===3 && (j===1 || j===3)
+      const gate=i===3 && j===4
+      for(const y of [7.61,10.18]){
+        if(banner || (gate && y<10)) continue
+        w.face(block || 'flat',near ? 0xffffff : 0x535e60,x,y,width,1.78,0.06,[0,0,1,1])
+      }
+      w.face('flat',trim,x-0.21,4.06,0.19,7.98,0.09)
+      if(banner){
+        w.face(panel || 'flat',near ? 0xffffff : 0xcac7bd,x,6.68,width,5.24,0.16,[0,0,1,1])
+      }
+      const opening=gate ? width : 2.19, left=x+(width-opening)/2
+      w.face('flat',i===2 ? 0x724e59 : 0x252628,left,lot.base,opening,gate ? 5.34 : 2.94,0.11)
+      if(!near) continue
+      if(gate){
+        w.face('flat',0xc4c0b7,x,9.1,width,1.06,0.12)
+        for(let k=0;k<18;k++) w.face('flat',0x646461,x+k*width/18,4,0.039,4.93,0.16)
+      } else if(!banner){
+        for(let k=0;k<8;k++) w.face('flat',0x636464,left+k*opening/8,4,0.036,2.64,0.16)
+        for(let k=0;k<9;k++) w.face('flat',0x636464,left,4+k*0.29,opening,0.04,0.17)
+      }
+    }
+  }
+  return recordProfile(lot,parts)
+}
