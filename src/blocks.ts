@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001005',
+    image: 'leavenentry',
+    title: 'Garden entrance on Leavenworth north of Lombard',
+    note: 'Extended the fence around the path and added a second pavilion and flower beds. Check entrance width.',
+    walk: './#walk--588_-1317',
+    shot: '130762939580607',
+  },
+  {
+    code: '060750103001005',
     image: 'leavengarden',
     title: 'Garden garage on Leavenworth north of Lombard',
     note: 'One-story gabled garage, sloping fence and garden pavilion. Verify roof and garden dimensions.',

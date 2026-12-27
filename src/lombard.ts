@@ -403,7 +403,8 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
       b.quad('flat', 0x675d54, [a, eave, z], [a, eave + 0.5, -1298.44], [c, eave + 0.5, -1298.44], [c, eave, z])
     }
     for (const [start, end] of [
-      [-1306, -1300.24],
+      [-1322.5, -1316.1],
+      [-1314.1, -1300.24],
       [-1296.7, -1289.1],
     ]) {
       const height = (z: number) => b.at(-578.52, z) + 1.44
@@ -415,22 +416,48 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
         [-578.52, height(end), end],
         [-578.52, height(start), start],
       )
+      if (near) {
+        const panels = new Wall(b, -578.52, start, -578.52, end)
+        for (let u = 0; u < panels.len; u += 0.46)
+          panels.ledge(0xd3caba, u, height(start + u) - 0.86, 0.024, 1.68, 0.035, 0.02)
+      }
       for (let z = start + 0.8; z < end; z += 1.7)
-        if (z > -1300.3 || z < -1304.4) b.solid('crown', 0x405524, -576.79, height(z) + 0.48, z, 3.2, 2.35, 3.2, z)
+        if (z > -1300.3 || z < -1316.1) b.solid('crown', 0x405524, -576.79, height(z) + 0.48, z, 3.2, 2.35, 3.2, z)
+    }
+    // The downhill entrance separates the two runs of fence (130762939580607).
+    const gate = new Wall(b, -578.52, -1316.1, -578.52, -1314.1)
+    for (const u of [0, 2]) gate.ledge(paint, u, b.at(-578.52, -1316.1 + u) + 0.65, 0.29, 2.05, 0.32, 0)
+    for (const z of [-1317.2, -1313.1, -1301]) {
+      const y = b.at(-578.9, z)
+      b.solid('crown', 0x4b5835, -578.93, y + 0.23, z, 0.83, 0.68, 1.84, z)
+      if (near)
+        for (let n = -2; n <= 2; n++)
+          b.solid('crown', 0x96658a, -579.07, y + 0.42 + 0.08 * Math.cos(n), z + n * 0.32, 0.45, 0.32, 0.49, n)
+    }
+    for (let z = -1314; z < -1299; z += 2.6) {
+      b.solid('crown', 0x354826, -569, b.at(-569, z) + 2.7, z, 6.5, 6.9, 6, z)
     }
     // Garden pavilion visible behind the downhill fence in 388057883400950.
-    const edge = (angle: number): [number, number, number] => [
-      -576.7 + 1.62 * Math.cos(angle),
-      floor + 2.42,
-      -1302.6 + 1.62 * Math.sin(angle),
-    ]
-    for (let i = 0; i < 8; i++) {
-      const a = edge((i * Math.PI) / 4),
-        c = edge(((i + 1) * Math.PI) / 4)
-      b.triangle('flat', 0x908a78, c, a, [-576.7, floor + 4.21, -1302.6])
-      const rail = new Wall(b, a[0], a[2], c[0], c[2])
-      rail.ledge(paint, 0, floor + 0.94, 0.11, 3, 0.11, 0)
-      rail.ledge(paint, rail.len / 2, floor + 2.4, rail.len, 0.13, 0.16, 0)
+    for (const [cx, cz, radius, level] of [
+      [-576.7, -1304.1, 1.62, floor],
+      [-574.4, -1309.9, 1.37, floor - 1.34],
+    ]) {
+      const edge = (angle: number, scale = 1, rise = 0): [number, number, number] => [
+        cx + scale * radius * Math.cos(angle),
+        level + 2.42 + rise,
+        cz + scale * radius * Math.sin(angle),
+      ]
+      for (let i = 0; i < 8; i++) {
+        const a = edge((i * Math.PI) / 4),
+          c = edge(((i + 1) * Math.PI) / 4)
+        const innerA = edge((i * Math.PI) / 4, 0.38, 0.77)
+        const innerC = edge(((i + 1) * Math.PI) / 4, 0.38, 0.77)
+        b.quad('flat', 0x908a78, c, a, innerA, innerC)
+        b.triangle('flat', 0x908a78, innerC, innerA, [cx, level + 4.21, cz])
+        const rail = new Wall(b, a[0], a[2], c[0], c[2])
+        rail.ledge(paint, 0, level + 0.94, 0.11, 3, 0.11, 0)
+        rail.ledge(paint, rail.len / 2, level + 2.4, rail.len, 0.13, 0.16, 0)
+      }
     }
     return recordProfile(lot, parts)
   }
