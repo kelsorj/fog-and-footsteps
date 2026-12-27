@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750180001005',
+    image: 'fourthbrannancurb',
+    title: 'Fourth and Brannan curbs',
+    note: 'Fourth stays 19.05 m wide to Townsend. The striped crossings reach the new sidewalk edges. Check the rail gap and ramps.',
+    id: '0000596',
+    shot: '1100152791675015',
+  },
+  {
+    code: '060750180001005',
     image: 'fourthfactory',
     title: 'Fourth at Brannan',
     note: 'Three tall levels of factory windows replace five rows of small windows.',

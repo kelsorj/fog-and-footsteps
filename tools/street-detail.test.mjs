@@ -987,3 +987,21 @@ test('Lusk keeps sidewalks on the narrow Clyde leg and no through car route', ()
   }
   assert.ok(!json('world/car-roads').some(r=>r[0]===8548000))
 })
+
+test('Fourth keeps the surveyed span through Brannan and Bluxome with a split rail crossing', () => {
+  const spans = new Map()
+  for (const key of ['3_6','3_7']) {
+    for (const [name,width,path] of tile(key).roads) {
+      if (name==='04Th' && [821.43,860.22,917.7].includes(path[0][0])) {
+        assert.equal(width,19.05)
+        spans.set(path[0][0],path.at(-1)[0])
+      }
+    }
+  }
+  assert.deepEqual([...spans].sort(),[[821.43,860.22],[860.22,917.7],[917.7,973.4]])
+  const crossings=tile('3_6').details.paint.filter(([x,z])=>Math.hypot(x-860.22,z-1677.74)<21)
+  assert.equal(crossings.length,5)
+  const lengths=crossings.map(([x,z,u,v])=>Math.hypot(u-x,v-z))
+  assert.equal(lengths.filter(l=>l>18 && l<20).length,3)
+  assert.equal(lengths.filter(l=>l>6 && l<10).length,2)
+})
