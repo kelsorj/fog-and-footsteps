@@ -19,6 +19,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102011008',
+    image: 'lombfoot',
+    title: 'Lombard from Leavenworth',
+    note: 'One brick lane winds uphill between planted beds and projecting bays.',
+    walk: './#walk--590_-1235',
+    shot: '237643288386085',
+  },
+  {
+    code: '060750102011008',
+    image: 'lombcrest',
+    title: 'Lombard from Hyde',
+    note: 'The brick entry curves past the light corner home. Verify garages and crosswalk ends.',
+    walk: './#walk--735_-1234',
+    shot: '1595204320876096',
+  },
+  {
+    code: '060750102011001',
+    image: 'lombsun',
+    title: 'North side of Lombard',
+    note: 'Pale yellow sunroom and blue neighbor. Window counts remain approximate.',
+    walk: './#walk--649_-1241',
+    shot: '1191647527140629',
+  },
+  {
     code: '060750607032002',
     image: 'toniboth',
     title: 'Toni Stone storefronts',

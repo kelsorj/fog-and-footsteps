@@ -1,0 +1,271 @@
+import { Wall, type Batch, type Building } from './geometry'
+import { shell, bow, palm, garage, windowPane, type Part } from './houseDetails'
+import { recordProfile } from './surveyLevels'
+import route from './lombardPath.json'
+
+// The brick run stops at the two crosswalks. Keep the joint texture on
+// the existing ground canvas, with no additional render pass.
+export function lombardBrick(g: CanvasRenderingContext2D, near: boolean) {
+  g.save()
+  g.beginPath()
+  g.rect(-726.5, -1247, 128, 22)
+  g.clip()
+  g.lineJoin = 'round'
+  g.lineCap = 'round'
+  g.beginPath()
+  for (const [x, z] of route) g.lineTo(x, z)
+  g.strokeStyle = '#c1b39d'
+  g.lineWidth = 5.84
+  g.stroke()
+  g.strokeStyle = '#984f3f'
+  g.lineWidth = 5.29
+  g.stroke()
+  if (near) {
+    const c = document.createElement('canvas')
+    c.width = 32
+    c.height = 16
+    const tile = c.getContext('2d')!
+    tile.fillStyle = '#774639'
+    tile.fillRect(0, 0, 32, 16)
+    for (let j = 0; j < 4; j++)
+      for (let i = -1; i < 4; i++) {
+        tile.fillStyle = ['#a15b4b', '#955343', '#a96350', '#955141'][(i + 1 + j * 3) % 4]
+        tile.fillRect(8 * i + (j % 2) * 4, 4 * j, 7, 3)
+      }
+    const pattern = g.createPattern(c, 'repeat')!
+    pattern.setTransform(new DOMMatrix().scale(0.045))
+    g.strokeStyle = pattern
+    g.stroke()
+  }
+  g.restore()
+}
+
+// Rounded shrubs in the spaces between successive turns. Leave the stair
+// runs, the opening to Montclair and the inside of the bends clear.
+export function lombardBeds(b: Batch, near: boolean) {
+  if (near) stairs(b)
+  palm(new Wall(b, -688, -1225, -683, -1225), 1, 0, 11)
+  for (let x = -723; x < -600; x += 1.27)
+    for (let z = -1243; z < -1229; z += 1.28) {
+      if (x > -607 || (x > -683 && x < -670 && z < -1237)) continue
+      if (route.some(([a, c]) => (x - a) ** 2 + (z - c) ** 2 < 17)) continue
+      const n = Math.abs(Math.round(x * 59 + z * 113))
+      const y = b.at(x, z)
+      const h = 1.15 + (n % 9) * 0.09
+      b.solid(
+        'crown',
+        [0x466128, 0x375627, 0x617832][n % 3],
+        x + 0.19 * Math.cos(n),
+        y + 0.37,
+        z + 0.22 * Math.sin(n),
+        1.87,
+        h,
+        1.75,
+        n,
+      )
+      if (!near || n % 3 === 0) continue
+      for (let k = 0; k < 3; k++)
+        b.solid(
+          'crown',
+          [0xe2dfc8, 0xc387ad, 0xa599d4, 0xdbb1bd][n % 4],
+          x + 0.43 * Math.cos(n + k * 2),
+          y + 0.31 + h * 0.46,
+          z + 0.42 * Math.sin(n + k * 2),
+          0.42,
+          0.32,
+          0.39,
+          k,
+        )
+    }
+}
+
+// Hyde and Leavenworth views 1595204320876096 and 237643288386085.
+// Retain the surveyed outlines and roof heights. Window divisions are estimates.
+const paints: Record<string, number> = {
+  '0009299': 0x997f6c,
+  '0016872': 0x918b83,
+  '0017533': 0xeed7a5,
+  '0032105': 0x9ab5c5,
+  '0067998': 0xd6d2c6,
+  '0078342': 0xf3e6ca,
+  '0042184': 0xeae8d8,
+  '0015325': 0xf0d79c,
+  '0080952': 0xe6dfcc,
+  '0033339': 0xd6ddd5,
+}
+export function lombardHouse(b: Batch, lot: Building, near: boolean) {
+  const paint = paints[lot.id]
+  if (!paint) return
+  const { p, base, top, id } = lot
+  const north = p[0][1] < -1245
+  const parts: Part[] = []
+  shell(b, parts, p, base - 4, top, paint, 0x918678)
+  const hyde = id === '0067998',
+    foot = id === '0078342'
+  for (let i = 0; i < p.length; i++) {
+    const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
+    if (w.len < 2) continue
+    w.ledge(0xf3ecdb, w.len / 2, top - 0.12, w.len, 0.24, 0.36, 0.09)
+    const front = north ? w.dx > 0.8 && w.z > -1250 : w.dx < -0.8 && w.z < -1224
+    if (north && front && (id === '0009299' || id === '0016872')) {
+      w.face('flat', 0x8b5041, 0, base - 4, w.len, 7, 0.08)
+      w.ledge(0x604135, w.len / 2, base + 3, w.len, 0.17, 0.34, 0.12)
+      if (near)
+        for (let u = 1; u < w.len; u += 2.3) {
+          const [x, , z] = w.pt(u, 0, 0.85)
+          const y = Math.max(base + 3, b.at(x, z))
+          b.box(0x855a46, x, (base - 3 + y) / 2, z, 2.32, y - base + 3, 0.88, w.yaw)
+          b.solid('crown', 0x455827, x, y + 0.44, z, 2.68, 1.85, 1.6, u)
+        }
+    }
+    if (front && id === '0017533') {
+      w.ledge(0xf5ead5, w.len / 2, top - 3.22, w.len, 0.22, 1.12, 0.46)
+      windowPane(w, w.len / 2, top - 5.92, w.len - 0.48, 2.42, 10, 0.18)
+    }
+    const end = (hyde && w.dz > 0.9) || (foot && w.dz < -0.9)
+    const count = Math.max(1, Math.round(w.len / 3.8))
+    const step = w.len / count
+    for (let j = 0; j < count; j++) {
+      const u = (j + 0.5) * step
+      const projecting =
+        (north && front && id === '0009299' && j === 1) ||
+        (front && (foot || hyde || id === '0015325') && j % 2 === 0) ||
+        (end && j === 1)
+      const garageBay = foot && front && j === 0
+      const faces = projecting
+        ? bow(w, parts, u, step * 0.89, top - (garageBay ? 6.2 : 9.1), top - 0.26, paint)
+        : []
+      for (let floor = 0; floor < 3; floor++) {
+        const y = top - 2.48 - floor * 2.96
+        if (front && id === '0017533' && floor === 1) continue
+        if (floor === 2 && ((north && top - base < 12.35) || (j === 0 && (end || (foot && front))))) continue
+        if (!near) w.face('flat', 0x394752, u - step * 0.29, y, step * 0.58, 1.63, projecting ? 0.94 : 0.06)
+        else if (projecting) {
+          for (const f of faces) windowPane(f, f.len / 2, y, f.len * 0.94, 1.78, f.len > 1.5 ? 2 : 1)
+        } else windowPane(w, u, y, Math.min(2.35, step * 0.68), 1.63, 2)
+      }
+      if (near && !north && (front || end) && step > 3 && j === 0) {
+        const [x, , z] = w.pt(u, 0)
+        const ground = b.at(x, z)
+        if (end || (foot && front)) garage(w, u, ground, step - 0.36, foot ? 0x686e69 : 0xdddcd6, true)
+        else if (ground + 2.65 < top - 9) garage(w, u, ground, step - 0.36, 0xd5d2c6, true)
+      }
+    }
+  }
+  return recordProfile(lot, parts)
+}
+
+// OSM stair ways flanking Lombard. Follow the local grade at each tread.
+const flights = [
+  {
+    count: 0,
+    path: [
+      [-683.2, -1246.06],
+      [-724.97, -1245.8],
+    ],
+  }, // 110803261
+  {
+    count: 0,
+    path: [
+      [-597.24, -1244.49],
+      [-614.18, -1244.67],
+      [-623.6, -1245.67],
+      [-638.97, -1244.43],
+      [-640.43, -1244.32],
+      [-643.44, -1244.25],
+      [-646.24, -1244.7],
+      [-648.3, -1245.26],
+    ],
+  }, // 119458101
+  {
+    count: 0,
+    path: [
+      [-648.3, -1245.26],
+      [-651.32, -1245.18],
+      [-658.16, -1245.11],
+      [-660.65, -1244.86],
+      [-664.04, -1244.08],
+      [-666.89, -1244.22],
+      [-669.88, -1244.89],
+      [-671.42, -1244.18],
+    ],
+  }, // 179749156
+  {
+    count: 169,
+    path: [
+      [-677.19, -1228.04],
+      [-669.75, -1227.58],
+      [-663.52, -1227.87],
+      [-659.71, -1228.28],
+      [-656.15, -1228.58],
+      [-651.44, -1228.56],
+      [-641.99, -1227.69],
+      [-633.33, -1227.51],
+      [-625.31, -1228.22],
+      [-622.53, -1228.32],
+      [-620.09, -1228.15],
+      [-618.04, -1227.75],
+      [-615.9, -1227.09],
+      [-613.59, -1226.67],
+      [-602.07, -1226.8],
+      [-596.59, -1229.1],
+    ],
+  }, // 198877614
+  {
+    count: 29,
+    path: [
+      [-724.54, -1227.45],
+      [-709.76, -1227.91],
+    ],
+  }, // 1011562143
+  {
+    count: 36,
+    path: [
+      [-702.15, -1227.76],
+      [-697.18, -1227.78],
+      [-686.55, -1228.48],
+    ],
+  }, // 1011562145
+  {
+    count: 5,
+    path: [
+      [-679.4, -1228.13],
+      [-678.22, -1228.08],
+      [-677.19, -1228.04],
+    ],
+  }, // 1011562146
+  {
+    count: 11,
+    path: [
+      [-686.55, -1228.48],
+      [-683.94, -1228.24],
+      [-681.85, -1228.06],
+    ],
+  }, // 1011562147
+  {
+    count: 16,
+    path: [
+      [-681.85, -1228.06],
+      [-679.4, -1228.13],
+    ],
+  }, // 1011562148
+]
+
+function stairs(b: Batch) {
+  for (const { count, path } of flights) {
+    const run = Math.abs(path.at(-1)![0] - path[0][0])
+    for (let j = 1; j < path.length; j++) {
+      const [x, z] = path[j - 1],
+        [a, c] = path[j]
+      const wall = new Wall(b, x, z, a, c)
+      const n = Math.max(1, Math.round(wall.len * (count ? count / run : 2)))
+      const step = wall.len / n
+      for (let i = 0; i < n; i++) {
+        const u = (i + 0.5) * step
+        const [px, , pz] = wall.pt(u, 0)
+        const y = b.at(px, pz)
+        wall.ledge(0xbdb3a2, u, y + 0.035, step + 0.012, 0.36, 1.14)
+      }
+    }
+  }
+}

@@ -2,6 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
+import { lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -780,6 +781,7 @@ function groundTexture(
   g.lineCap = 'round'
   paintDriveways(g, x, z, approaches, near)
   if (curbs) gutters(g, curbs)
+  if (x === -750 && z === -1250) lombardBrick(g, near)
   if (x === -1250 && (z === -750 || z === -1000)) vanNessPaint(g)
   if (x === 1000 && z === 2750) quadPaving(g, near)
   if ((x === 1000 || x === 1250) && z === 2750) friendPaving(g, near)
@@ -1157,6 +1159,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0xcebc9e)
           return true
         }) : undefined) ??
+        lombardHouse(batch, item, near) ??
         king188(batch, item, near, entry.owned) ??
         kingGarage(batch, item, near, entry.owned) ??
         garciaWarehouse(batch, item, near, entry.owned) ??
@@ -2829,6 +2832,7 @@ export class CityWorld {
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
+    if (key === '-3_-5') lombardBeds(b, near)
     if (key === '5_8') {
       const [footprint, patio] = channelCorner(b, near)
       const hotel = channelHotel(b, near, block.owned)

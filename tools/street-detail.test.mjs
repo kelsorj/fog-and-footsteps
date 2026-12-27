@@ -1030,3 +1030,23 @@ test('Third holds its width across Toni Stone and both zebras reach the curbs', 
     assert.ok(Math.abs(Math.hypot(a-u,b-v)-(width-0.6))<0.05)
   }
 })
+
+test('Crooked Lombard keeps eight bends, one lane and the shared Montclair junction', () => {
+  const roads = tile('-3_-5').roads
+  const segments = roads.filter(([name,,p]) => name === 'Lombard' &&
+    p.some(([x,z]) => x === -679.12 && z === -1240.13))
+  assert.equal(segments.length, 2)
+  for (const [,width,,lanes] of segments) {
+    assert.equal(width, 5.75)
+    assert.equal(lanes, 1)
+  }
+  const east = segments.find(r => r[2][0][0] === -587.51)[2]
+  const west = segments.find(r => r[2][0][0] === -679.12)[2]
+  assert.deepEqual(east.at(-1), west[0])
+  assert.equal(west.at(-1)[0], -734.36)
+  const turns = east.slice(0,-1).concat(west)
+  const extrema = turns.filter(([x,z], i) => x > -720 && x < -603 &&
+    (turns[i-1][1]-z)*(turns[i+1][1]-z)>0)
+  assert.equal(extrema.length, 8)
+  assert.ok(roads.some(([name,width]) => name === 'Lombard' && width > 6))
+})

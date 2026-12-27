@@ -1,5 +1,6 @@
 // @ts-expect-error Node runs the street survey and tests directly from TypeScript.
 import { berry, secondEdges, stanford } from './secondStreet.ts'
+import lombardPath from './lombardPath.json' with { type: 'json' }
 import crosswalkInsets from './crosswalkInsets.json' with { type: 'json' }
 import surveyed from './carriageways.json' with { type: 'json' }
 import curbFits from './curbFits.json' with { type: 'json' }
@@ -522,6 +523,14 @@ export class StreetDetail {
       return true
     })
     for (const [i, [name, width, path]] of roads.entries()) {
+      // OSM way 402111597, width from B23. Keep both street IDs and
+      // the shared Montclair node, running opposite the downhill survey.
+      if (name === 'Lombard' && width === 18 && path.some(([x,z]) => x === -679.12 && z === -1240.13)) {
+        const east = path[0][0] === -587.51
+        const turns = east ? lombardPath.slice(60,-1) : lombardPath.slice(1,56)
+        roads[i] = [name, 5.75, [path[0], ...turns.reverse() as Point[], path[path.length-1]], 1]
+        continue
+      }
       // The city survey places the two curbs 2.7 and 2.8 m from the
       // Townsend approach, then 1.2 m either side of the return to Clyde.
       // Keep the bend shared, without a through car route into the passage.
