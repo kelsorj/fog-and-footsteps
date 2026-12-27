@@ -21,6 +21,7 @@ const { townsendSlot, townsendStation, townsendRack } = await server.ssrLoadModu
 const { StreetActivity } = await server.ssrLoadModule('/src/streetActivity.ts')
 const { kingPatio, secondApartments } = await server.ssrLoadModule('/src/kingCorner.ts')
 const { townsendBuilding, garciaWarehouse } = await server.ssrLoadModule('/src/kingWarehouses.ts')
+const { varneyFronts } = await server.ssrLoadModule("/src/varneyFronts.ts")
 const { brannanRow } = await server.ssrLoadModule("/src/brannanRow.ts")
 const { brannanReturn, thirdIndustrial } = await server.ssrLoadModule('/src/brannanCorner.ts')
 const { townsendStore } = await server.ssrLoadModule('/src/townsendStore.ts')
@@ -621,6 +622,25 @@ test('Brannan mural belongs only to the narrow red frontage', () => {
       assert.equal(b.surfaces.has('0007166-3'),near && red)
       if (!red) assert.equal(raised[0].top,16.64)
       checkBudget(b,near ? 250 : 140,10)
+    }
+  }
+})
+
+test('Varney Place lots have separate Brannan frontages and surveyed roof levels', t => {
+  mockSigns(t)
+  const lots=JSON.parse(readFileSync('public/world/4_5.json')).b
+  const hallCount={'0007304':2,'0046862':1}
+  for(const [id,top] of Object.entries({'0007304':19.54,'0046862':16.72,'0033316':16.51})) {
+    const site=lots.find(v=>v.id===id)
+    assert.equal(varneyFronts(batch(),{...site,p:site.p.slice(1)},true,[]),undefined)
+    for(const near of [true,false]) {
+      const b=batch(), owned=[]
+      const [roof]=varneyFronts(b,site,near,owned)
+      assert.equal(roof.top,top)
+      assert.deepEqual(roof.p,site.p)
+      assert.equal(owned.length,near ? (hallCount[id] ?? 0) : 0)
+      checkBudget(b,near ? 680 : 100,32)
+      for(const m of owned) m.dispose()
     }
   }
 })

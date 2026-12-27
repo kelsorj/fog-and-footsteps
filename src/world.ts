@@ -1,3 +1,4 @@
+import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
@@ -1126,6 +1127,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
+        varneyFronts(batch, item, near, entry.owned) ??
         brannanRow(batch, item, near, entry.owned, () => {
           const key='0007166-3', face=faces[key]
           if (!face || face.reviewed || face.photo!=='2434824853554418') return false

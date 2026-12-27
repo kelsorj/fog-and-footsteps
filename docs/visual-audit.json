@@ -441942,6 +441942,150 @@
         "model": "141ac3069d0ebb1216dcc7867b16034f87833342a9b15323d91ef3929d057ac6",
         "note": "Window grid stops before the painted shutter. Check parapet relief."
       }
+    },
+    {
+      "id": "0033316",
+      "segment": "13180000",
+      "baseline": "4c8110162c8e511afc670f17776ab23c5674e785",
+      "source": "ffbad3c5d00934138876d1e6e0fe0aa4dabd9badac47a9374a67383e539669b2",
+      "date": "2025-08-18",
+      "photo": "d27bf05b87e315bbf2593ada69b960f3bba1762fff9483c64e85519fef16dc52",
+      "model": "3b579c256be3818b8d698c06130168328a6b2a6202625abdc8049fa3284f3d3f",
+      "yaw": -2.1580646118746567,
+      "view": "Brannan near Varney Place (1148.11, 1467.82 m)",
+      "note": "A gap in the pale warehouse glazing and a generic door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br73a1",
+        "model": "acce68f631486b8bf36b4ef77dbd1ea9e4ba09e6d889ef55f796cd9cd365d70c",
+        "note": "Warehouse entry at west end. Check meter."
+      }
+    },
+    {
+      "id": "0033316",
+      "segment": "13180000",
+      "baseline": "4c8110162c8e511afc670f17776ab23c5674e785",
+      "source": "088feb743e93b4719ab71c32d042ca9b94138fc787fc6ba62e03a4acf8f4749e",
+      "date": "2025-08-18",
+      "photo": "60adc3da3034481ddd43c423e0a8c280cc2996db6c47a57f05d08b1affb7a099",
+      "model": "a76f88df9299cdeaf09090ae3041fed07b02bcc51331c3f2d0ada46dbf892e77",
+      "yaw": -2.3405500238078374,
+      "view": "Brannan near Varney Place (1151.59, 1465.28 m)",
+      "note": "A gap in the pale warehouse glazing and a generic door.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br73a2",
+        "model": "8ca5a5f79c0c7f144d1513ca4b9bdd931060fec2124e6bfcc6ad4e000b227ae2",
+        "note": "High grids restored. Check parapet detail."
+      }
+    },
+    {
+      "id": "0007304",
+      "segment": "13180000",
+      "baseline": "4c8110162c8e511afc670f17776ab23c5674e785",
+      "source": "53e43ad765d4a28a5d52a884dd0ef77f99defc7546e5b79a10367db1dda82b07",
+      "date": "2025-08-18",
+      "photo": "7f68e9b74995c65e39669c51b53513d7e0eb8702adfa53edd14c0ea0d2bca0ab",
+      "model": "128b142b164b93c85f5497b8154d70f7479fe5938b681b231bcb90bce90387b2",
+      "yaw": -1.8606258648166478,
+      "view": "Brannan near Varney Place (1136.45, 1475.97 m)",
+      "note": "Uniform bays replaced the blue garage and gray entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br73b0",
+        "model": "17032025e54e5659e55890d737c502ced5fdab2bd2cc92ec6523f3c2236629fc",
+        "note": "Gray inset beside blue building. Check tree."
+      }
+    },
+    {
+      "id": "0046862",
+      "segment": "13180000",
+      "baseline": "4c8110162c8e511afc670f17776ab23c5674e785",
+      "source": "3d28394d2c652cea5e9fc3b202d4d2eff430ea0525ad8b34329caaba5518ee63",
+      "date": "2025-08-18",
+      "photo": "9973ff82ad7137d45c314569f3be217367b3ad486cd084f7fa778bbdf8a75327",
+      "model": "00c59981369840e97a024745d2c489f36725374f13f090f047cb9c047d91c75b",
+      "yaw": -2.0867468455087703,
+      "view": "Brannan near Varney Place (1141.14, 1472.92 m)",
+      "note": "Blue door and boarded panel at 370 missing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br73b1",
+        "model": "a7ee6b6c20fe5af1f0f12a43fd7222b0c2b597e2a80bb307b561edce3314ba44",
+        "note": "370 blue door restored. Verify boarding."
+      }
+    },
+    {
+      "id": "0007304",
+      "segment": "13180000",
+      "baseline": "4c8110162c8e511afc670f17776ab23c5674e785",
+      "source": "d210190703a2a6a24c3ef506fa880193a96fffafba56db017bbaff51eb57af23",
+      "date": "2025-08-18",
+      "photo": "bd4dcb64af41b33f92c5bec441e4e493364bfe45b66edbf983a2a567bbfadfa4",
+      "model": "8ef746e30fc811eaa88c3b75331fea05dc30d73a370d9bf4c56ef7df8cb7034a",
+      "yaw": -1.5492538320347595,
+      "view": "Brannan near Varney Place (1117.99, 1489.81 m)",
+      "note": "Uniform bays replaced the blue garage and gray entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br73c0",
+        "model": "e87f2580ff9585d39370984bee5344af126feaad14de6439a621b8a1a8577a1d",
+        "note": "Garage under red band restored. Check lane paint."
+      }
+    },
+    {
+      "id": "0007304",
+      "segment": "13180000",
+      "baseline": "4c8110162c8e511afc670f17776ab23c5674e785",
+      "source": "6bdcb8ec86899df9e78db7e923045c7afbdc1aff1983e3657b03c8e870f72db2",
+      "date": "2025-08-18",
+      "photo": "f84d0cb17d9f0315f6153a9464dcfd4b0ffa30c09f0ba2ca0dbf60fb59be9af2",
+      "model": "a52315e6da6a1c7d952aab3970473d9f35546d19291e25cae0f719235f3666e9",
+      "yaw": -1.7605468664061081,
+      "view": "Brannan near Varney Place (1123.58, 1485.74 m)",
+      "note": "Uniform bays replaced the blue garage and gray entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br73c1",
+        "model": "2320fef1a935f4c3d4ebd6fec87f8f6e2d00faf5d7e506df4fa919d9aaf67ab8",
+        "note": "Gate restored. Check curved header."
+      }
+    },
+    {
+      "id": "0007304",
+      "segment": "13180000",
+      "baseline": "4c8110162c8e511afc670f17776ab23c5674e785",
+      "source": "c5aaa6434478e01c34001331fab49b7e2a0d88360b546eb73c95c161827e3d6d",
+      "date": "2025-08-18",
+      "photo": "c3da3b53d3dc74d7f623f9b7a094000afe8a89acb7b5d60531e311ae479e2e4c",
+      "model": "2dcabe2e4ecc9599b56a312188ffb1905c12aa6b5971858d84a65be3d001cef6",
+      "yaw": -2.072056737572776,
+      "view": "Brannan near Varney Place (1129.98, 1480.69 m)",
+      "note": "Uniform bays replaced the blue garage and gray entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br73c2",
+        "model": "b3ba127659d4e4499ac7c95c94ee2f4c143b8c03d424a20e84bc5cc8011aee9c",
+        "note": "Blue bays and balcony restored. Check grilles."
+      }
+    },
+    {
+      "id": "0007304",
+      "segment": "13180000",
+      "baseline": "4c8110162c8e511afc670f17776ab23c5674e785",
+      "source": "3d28394d2c652cea5e9fc3b202d4d2eff430ea0525ad8b34329caaba5518ee63",
+      "date": "2025-08-18",
+      "photo": "e31824b1c30f9d1fe8256dc87db20225b1764973c27b7c40cab139d42ae93ced",
+      "model": "fcce0e8b66d858062afdab95fc087b4d341b4de517b8a3b37b60d784e187e4a2",
+      "yaw": -2.6198476803460604,
+      "view": "Brannan near Varney Place (1141.14, 1472.92 m)",
+      "note": "Uniform bays replaced the blue garage and gray entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br73c3",
+        "model": "f5c23e057a4851c26cda8058241fb9679976b36f47dd6efdaa8fdc4b7a583f18",
+        "note": "Gray entry and addresses restored. Check upper trim."
+      }
     }
   ]
 }

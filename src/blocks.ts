@@ -20,6 +20,30 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022009',
+    image: 'varneyhall',
+    title: 'Warehouse beside 370 Brannan',
+    note: 'The narrow entry sits below the high window grid. Check the parking meter and parapet.',
+    id: '0033316',
+    shot: '4020781244841701',
+  },
+  {
+    code: '060750615022009',
+    image: 'varneyblue',
+    title: '370 Brannan',
+    note: 'A blue door sits beside a boarded panel. Check the adjacent gray shop trim.',
+    id: '0046862',
+    shot: '789313437111859',
+  },
+  {
+    code: '060750615022009',
+    image: 'varney380',
+    title: '380 Brannan',
+    note: 'The garage, grilles and upper balcony replace generic windows. Check the curved lintels.',
+    id: '0007304',
+    shot: '1687247225273099',
+  },
+  {
+    code: '060750615022009',
     image: 'varneymural',
     title: 'Brannan batting cage mural',
     note: 'The shutter image now sits below two projecting red bays. Check trim and doorway depth.',

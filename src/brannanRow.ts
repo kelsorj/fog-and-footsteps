@@ -99,7 +99,6 @@ export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLa
       }
       if (j) w.face('flat',iron,x+1.1,11.81,1.1,0.36,0.12)
     }
-    grid(w,0.56,10.57,2.44,2.61,near)
     return recordProfile(lot,parts)
   }
   if (lot.id==='0006271') {
