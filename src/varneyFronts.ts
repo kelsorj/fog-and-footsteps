@@ -7,6 +7,7 @@ import { artwork } from './waterfrontGeometry'
 // August 2025 Brannan panoramas and B23 roof planes. These three lots
 // are indexed to Varney Place even though their entrances face Brannan.
 export function varneyFronts(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+  if (lot.id==='0027442' || lot.id==='0030230' || lot.id==='0032909') return ritchRow(b,lot,near)
   if (lot.id==='0007274') return kinoko(b,lot,near,owned)
   if (lot.id==='0003446') return cornerLofts(b,lot,near)
   const hall=lot.id==='0033316', shop=lot.id==='0046862'
@@ -175,6 +176,52 @@ function kinoko(b: Batch, lot: Building, near: boolean, owned: MeshLambertMateri
       if(!near) continue
       w.ledge(ink,x+width/2,10.435,width,0.95,0.84,0.45)
       if(width>2 && (front || x<19)) w.face(sign,0xffffff,x,9.98,width,0.91,0.88,[0,yoga ? 0 : 0.5,1,yoga ? 0.5 : 1])
+    }
+  }
+  return recordProfile(lot,parts)
+}
+
+// August 2025 Brannan and Ritch panoramas. B23 roof samples five metres
+// behind the street wall show a taller middle volume behind the navy front.
+function ritchRow(b: Batch,lot: Building,near: boolean) {
+  const east=lot.id==='0027442', middle=lot.id==='0030230'
+  const p=lot.p, i=middle ? 3 : 2, parts:Part[]=[]
+  if(p.length!==4 || p[i][0] !== (east ? 1041.21 : middle ? 1034.16 : 1027.67)) return
+  const navy=0x34405a, frame=0x171e29, top=middle ? 19.72 : 16.81
+  shell(b,parts,p,lot.base,top,navy)
+  const front=new Wall(b,...p[i],...p[(i+1)%4])
+  const windowBay=(w:Wall,x:number,y:number,width:number,h:number)=>{
+    w.face('flat',frame,x,y,width,h,0.05)
+    if(!near) return
+    w.face('flat',y>11 ? 0x8896a2 : 0x364552,x+0.11,y+0.12,width-0.22,h-0.26,0.08)
+    w.face('flat',frame,x,y+h*0.67,width,0.09,0.11)
+    w.face('flat',frame,x+width/2,y,0.065,h*0.67,0.11)
+  }
+  front.face('flat',0x252e41,0,top-0.26,front.len,0.22,0.05)
+  if(east || middle){
+    for(let j=0;j<4;j++){
+      const x=0.48+j*front.len/4
+      windowBay(front,x,12.53,1.36,2.48)
+      if(middle) windowBay(front,x,16.38,1.36,2.18)
+    }
+    for(const x of (east ? [0.42,1.95,4.06] : [3.02,4.25,6.03,7.26])) windowBay(front,x,7.65,1.05,3.52)
+    if(east){
+      windowBay(front,5.88,lot.base,2.36,4.45)
+      for(let j=0;j<16;j++){
+        const x=(j+0.5)/8-1
+        front.face('flat',frame,5.88+j*0.1475,lot.base+4.45,0.148,1.16*Math.sqrt(1-x*x),0.07)
+      }
+    }
+  } else {
+    const side=new Wall(b,...p[1],...p[2])
+    for(const x of [3,5.1,7.2,9.3,17.42]) windowBay(side,x,12.42,1.54,2.63)
+    windowBay(side,17.42,lot.base,2.85,4.94)
+    windowBay(side,8.4,7.7,2.02,3.63)
+    side.face('flat',frame,2.86,lot.base,3.72,5.5,0.06)
+    if(near){
+      side.ledge(frame,18.19,12.37,2.34,0.14,1.04,0.51)
+      side.ledge(frame,18.19,13.36,2.34,0.08,0.08,1)
+      for(let j=0;j<=8;j++) side.ledge(frame,17.06+j*0.28,12.86,0.04,1,0.04,1)
     }
   }
   return recordProfile(lot,parts)

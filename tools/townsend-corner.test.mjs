@@ -658,3 +658,17 @@ test('Third and Brannan shops share one near atlas and no far textures', t => {
     for(const m of owned) m.dispose()
   }
 })
+
+test('Ritch corner preserves the higher middle roof without per-building textures',()=>{
+  const lots=JSON.parse(readFileSync('public/world/4_6.json')).b
+  for(const id of ['0027442','0030230','0032909']){
+    const site=lots.find(v=>v.id===id)
+    for(const near of [true,false]){
+      const b=batch(), owned=[]
+      const [roof]=varneyFronts(b,site,near,owned)
+      assert.equal(roof.top,id==='0030230' ? 19.72 : 16.81)
+      assert.equal(owned.length,0)
+      checkBudget(b,near ? 150 : 70,12)
+    }
+  }
+})

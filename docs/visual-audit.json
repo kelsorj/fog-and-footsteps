@@ -442284,6 +442284,114 @@
         "model": "3efbc174c9f8d863c053cec5cace8e629750a70c0873b8d7dbb66f9d20fd6b5f",
         "note": "Garage and separate door at west. Check grade."
       }
+    },
+    {
+      "id": "0027442",
+      "segment": "3077000",
+      "baseline": "209bd70b2583d8fa4a555f1fd6db1025758f6e44",
+      "source": "41a2cb9b7cb3e274480028a7e2e1ebbe9d9593eb9186aeb8033f9dd242a2e36f",
+      "date": "2025-08-18",
+      "photo": "4f4b002230b4a6c61755e8ebbd1350bd4e3b8def21023f89198303a8bfadc415",
+      "model": "5d41faea4ea1cd2d52d0002c68db34e408f17e7837900405af29a0647a3d07c2",
+      "yaw": -2.288827523995617,
+      "view": "Brannan at Ritch (1051.93, 1534.98 m)",
+      "note": "Missing arched doorway.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br76a0",
+        "model": "c29d118cc0263573268e8d53eeaaa86979a639441bcc02342ee8ad7bbb181824",
+        "note": "Arch and navy window frames added. Check doorway depth."
+      }
+    },
+    {
+      "id": "0030230",
+      "segment": "3077000",
+      "baseline": "209bd70b2583d8fa4a555f1fd6db1025758f6e44",
+      "source": "0db88a5fd4a875c10d319f57465cfe9545f126d99f328acdaea8fd6ee315f433",
+      "date": "2025-08-18",
+      "photo": "fa1aea0bce76d2d85a41d9a745533a49300a6757d54a681a8851fe63c808d8d6",
+      "model": "884edc465a03069a796dd08a3c97ebe3b18cac957422d9810983e9f00a3398a2",
+      "yaw": -2.1204859741294846,
+      "view": "Brannan at Ritch (1042.07, 1541.99 m)",
+      "note": "Brick instead of navy wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br76b0",
+        "model": "6cd238f9cf37d8850577669ed80d5dde2987072416eac3b17a12edc29f61ceb9",
+        "note": "Tall grouped windows added. Upper level behind trees remains approximate."
+      }
+    },
+    {
+      "id": "0030230",
+      "segment": "3077000",
+      "baseline": "209bd70b2583d8fa4a555f1fd6db1025758f6e44",
+      "source": "e7229104cc910ebf99c86d6ccdc3907d06a2cccc276ffd86db4a9233e85ceb56",
+      "date": "2025-08-18",
+      "photo": "f9dfcaeabd811eb82da42c249ec30da288ceb964d8093a9bdad5af29805b9061",
+      "model": "50f9312536f87f5b8d8ad2d2052348d9d86fea82ef3d09ba8bab9271b37cf351",
+      "yaw": -1.9236173245450867,
+      "view": "Brannan at Ritch (1038.77, 1544.4 m)",
+      "note": "Brick instead of navy wall.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br76b1",
+        "model": "c729528e3bba2f65c38cf322e3d6668fcd3db0a76201a47e9462709cbf29daef",
+        "note": "Navy wall continues to adjoining lot. Check upper setback."
+      }
+    },
+    {
+      "id": "0032909",
+      "segment": "11039000",
+      "baseline": "209bd70b2583d8fa4a555f1fd6db1025758f6e44",
+      "source": "e7229104cc910ebf99c86d6ccdc3907d06a2cccc276ffd86db4a9233e85ceb56",
+      "date": "2025-08-18",
+      "photo": "e18466332a86696ecbcd7e7244dbe88d54854e245ed4fb552d959d16e75ee9eb",
+      "model": "1ed7f29c6a07d4a8e6e2db5cade23f4562e9ef91ed06ee7b5d971023c1f42ff1",
+      "yaw": -2.330863200110284,
+      "view": "Brannan at Ritch (1038.77, 1544.4 m)",
+      "note": "Wrong corner openings and missing balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br76c0",
+        "model": "57d3818608d8238624066dfb0af95daa53bbeb626de12b8c03c00cf28f8b67a5",
+        "note": "Blank wall beside tree replaces brick windows. Verify canopy."
+      }
+    },
+    {
+      "id": "0032909",
+      "segment": "11039000",
+      "baseline": "209bd70b2583d8fa4a555f1fd6db1025758f6e44",
+      "source": "46f53b7e1f97e21afaa45bff14fa84f8d92baef9e7b8e1785beb95247bccec38",
+      "date": "2025-08-18",
+      "photo": "fda0d2338046526adfad7ab76dbbe1ece65abb322a77a4c0325f270f215b871e",
+      "model": "f1f4510ae2a6efe94e1d9a7afc9c4e877e72ae26b59f0cfa3d78843af7991a4d",
+      "yaw": -1.9372274057483359,
+      "view": "Brannan at Ritch (1032.25, 1549.34 m)",
+      "note": "Wrong corner openings and missing balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br76c1",
+        "model": "e5c3df959e911d2f8aee9848db865eb76aa06f88962cdf3055742dce6e038ef4",
+        "note": "Corner finish corrected. Check signs and curb ramp."
+      }
+    },
+    {
+      "id": "0032909",
+      "segment": "11039000",
+      "baseline": "209bd70b2583d8fa4a555f1fd6db1025758f6e44",
+      "source": "c81d97de57629c0a75558b8046bc731d96e4615e53857d9a7660d2d7cf10781e",
+      "date": "2025-08-18",
+      "photo": "5e7a22835d7cb34cace895681a590b4d9f396951e36aba238841fedb335a6b6a",
+      "model": "c2d59a1511257c0bea1484ba14fe7f99d1ba5390a5722b80bba57df9df5b4b6e",
+      "yaw": -1.6104131679157376,
+      "view": "Brannan at Ritch (1025.64, 1554.37 m)",
+      "note": "Wrong corner openings and missing balcony.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-side760",
+        "model": "32d1d6cad44856f35a17413b3c0661a51d5ce23efb7323cf0bb1b835e09b0b21",
+        "note": "Added Ritch balcony and side opening. Rail curvature and crossing length unresolved."
+      }
     }
   ]
 }

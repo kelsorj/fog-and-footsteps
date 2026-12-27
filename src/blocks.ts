@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750180001000',
+    image: 'ritcharch',
+    title: 'Arched entrance on Brannan',
+    note: 'An arched entry replaces the rectangular opening beside the garage. Check depth.',
+    id: '0027442',
+    shot: '1109294754462261',
+  },
+  {
+    code: '060750180001000',
+    image: 'ritchbalcony',
+    title: 'Ritch Street balcony',
+    note: 'The side wall has a balcony and garage. Check rail shape and crossing length.',
+    id: '0032909',
+    shot: '1158749959608455',
+  },
+  {
+    code: '060750180001000',
     image: 'brannanyoga',
     title: 'Divine Yoga Studio on Brannan',
     note: 'The garage and two storefronts replace the dark brick wall. Door recesses remain approximate.',
