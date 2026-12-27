@@ -67,10 +67,48 @@ function exitSign(b: Batch, owned: Material[]) {
   w.face(key, 0xffffff, -0.39, y + 2.23, 0.78, 0.78, 0.086)
 }
 
+// Hyde approach, Mapillary 1595204320876096. The small restriction
+// plates are indistinct in this panorama. Only recreate the legible warning.
+function hydeWarning(b: Batch, owned: Material[]) {
+  const w = new Wall(b, -725.2, -1230.45, -725.2, -1229.45)
+  const y = b.at(w.x, w.z)
+  const key = artwork(b, 'lombardWarning', 128, 128, (g) => {
+    g.translate(64, 64)
+    g.rotate(Math.PI / 4)
+    g.fillStyle = '#efaf23'
+    g.fillRect(-44, -44, 88, 88)
+    g.strokeStyle = '#302924'
+    g.lineWidth = 2
+    g.strokeRect(-41, -41, 82, 82)
+    g.rotate(-Math.PI / 4)
+    g.lineWidth = 9
+    g.beginPath()
+    g.moveTo(-5, 33)
+    g.bezierCurveTo(22, -1, -38, 16, -11, -10)
+    g.lineTo(0, -22)
+    g.lineTo(0, -32)
+    g.stroke()
+    g.fillStyle = '#302924'
+    g.beginPath()
+    g.moveTo(-14, -26)
+    g.lineTo(0, -46)
+    g.lineTo(14, -26)
+    g.fill()
+    g.font = 'bold 31px sans-serif'
+    g.fillText('5', 14, 12)
+  })
+  owned.push(b.materials[key])
+  b.post(0x777675, w.x, y - 0.2, w.z, 2.53, 0.065)
+  w.face(key, 0xffffff, -0.5, y + 1.66, 1, 1, 0.05)
+}
+
 // Rounded shrubs in the spaces between successive turns. Leave the stair
 // runs, the opening to Montclair and the inside of the bends clear.
 export function lombardBeds(b: Batch, near: boolean, owned: Material[]) {
-  if (near) exitSign(b, owned)
+  if (near) {
+    exitSign(b, owned)
+    hydeWarning(b, owned)
+  }
   if (near) stairs(b)
   palm(new Wall(b, -688, -1225, -683, -1225), 1, 0, 11)
   for (let x = -723; x < -600; x += 1.27)
@@ -118,7 +156,7 @@ const paints: Record<string, number> = {
   '0032105': 0x9ab5c5,
   '0021655': 0xe3e0ce,
   '0046886': 0xc78058,
-  '0067998': 0xd6d2c6,
+  '0067998': 0xbabdc1,
   '0078342': 0xf3e6ca,
   '0042184': 0xeae8d8,
   '0015325': 0xf0d79c,
@@ -198,6 +236,35 @@ function middleTurn(w: Wall, id: string, edge: number, top: number, near: boolea
   return true
 }
 
+function hydeCorner(w: Wall, edge: number, top: number, near: boolean, parts: Part[]) {
+  const street = edge === 4
+  const trim = 0xece7da
+  const y = w.b.at(w.x, w.z)
+  w.ledge(trim, w.len / 2, top - 0.13, w.len, 0.24, 0.42, 0.2)
+  if (street) {
+    garage(w, 2.66, y, 3.5, 0xbebcb4, false)
+    arch(w, 5.85, y, 0.67, 2.42, 0.37, 0.09, trim, 0x373130)
+  } else {
+    const [x, , z] = w.pt(10, 0)
+    const floor = w.b.at(x, z)
+    arch(w, 10, floor, 0.65, 2.48, 0.4, 0.1, trim, 0x302c29)
+    for (const u of [8.32, 11.65]) windowPane(w, u, floor + 1.18, 0.85, 1.13, 2)
+  }
+  const u = street ? 1.56 : w.len - 1.56
+  const start = top - 6.23
+  w.ledge(0xbabdc1, u, (top + start) / 2, 3.12, top - start, 0.59, 0.26)
+  const bay = bow(w, parts, street ? 5.65 : 9.94, 3.32, top - 6.23, top - 0.29, 0xaaaeb2)
+  for (let j = 0; j < 3; j++) {
+    const sill = top - 2.63 - j * 3.05
+    if (j < 2) windowPane(w, u, sill, 1.86, 1.8, 1, 0.57, trim)
+    if (!street) for (const at of [2, 5.6]) windowPane(w, at, sill, 1.42, 1.72, 2)
+    if (j === 2) continue
+    for (const panel of bay) windowPane(panel, panel.len / 2, sill, panel.len * 0.91, 1.85, 2)
+  }
+  if (near)
+    for (const side of [-1, 1]) w.ledge(trim, (street ? 5.65 : 9.94) + side, top - 6.4, 0.19, 0.37, 0.6, 0.25)
+}
+
 export function lombardHouse(b: Batch, lot: Building, near: boolean) {
   const paint = paints[lot.id]
   if (!paint) return
@@ -209,6 +276,10 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
     foot = id === '0078342'
   for (let i = 0; i < p.length; i++) {
     const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
+    if (hyde && (i === 3 || i === 4)) {
+      hydeCorner(w, i, top, near, parts)
+      continue
+    }
     if (upperPair(w, id, i, top, near) || middleTurn(w, id, i, top, near)) continue
     if (id === '0150617') continue
     if (w.len < 2) continue

@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102011008',
+    image: 'lombhyde',
+    title: 'Hyde and Lombard entrance',
+    note: 'Gray corner bays, arched doors, a paneled garage and the downhill warning sign.',
+    walk: './#walk--735_-1234_0067998',
+    shot: '1595204320876096',
+  },
+  {
+    code: '060750102011008',
     image: 'lombterrace',
     title: 'Lombard terrace opposite Montclair',
     note: 'Added the wraparound railing and gridded windows. The driveway recess is shaded and needs a depth check.',
