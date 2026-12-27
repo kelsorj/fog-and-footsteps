@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750180001005',
+    image: 'fourthshops',
+    title: 'Fourth near Townsend',
+    note: 'Green walls and a ribbon of windows rise over the adjoining shop.',
+    id: '0001787',
+    shot: '1279087579883530',
+  },
+  {
+    code: '060750180001005',
+    image: 'fourthshutter',
+    title: 'Fourth Street workshops',
+    note: 'The shop door and workshop shutter now sit under separate facade colors. Check tree locations.',
+    id: '0001787',
+    shot: '2449289535441943',
+  },
+  {
+    code: '060750180001005',
     image: 'townsendblocks',
     title: 'Townsend near Fourth',
     note: 'Glass blocks and two furniture panels replace the residential windows. Panel graphics are approximate.',

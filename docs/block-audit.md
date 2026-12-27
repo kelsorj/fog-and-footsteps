@@ -246,6 +246,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Townsend at Clyde and Lusk | 1,605 | 0 | Eight views. Check repeated bay, glass curvature and Lusk curb widths. |
 | Lusk curb correction | 1,605 | 0 | Both ends pass the curb check. Street recheck only. Verify ramps and crossing fixtures. |
 | Townsend warehouse | 1,605 | 0 | Five views. Check gate spacing, furniture illustrations and Fourth intersection. |
+| Fourth workshops | 1,605 | 0 | Four views. Check trees, signs, vents and rear roof levels. |
 
 ## Diller Building on Third
 

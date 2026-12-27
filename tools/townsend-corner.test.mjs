@@ -26,7 +26,7 @@ const { brannanRow } = await server.ssrLoadModule("/src/brannanRow.ts")
 const { brannanReturn, thirdIndustrial } = await server.ssrLoadModule('/src/brannanCorner.ts')
 const { townsendStore } = await server.ssrLoadModule('/src/townsendStore.ts')
 const { clarenceWarehouse, clarenceSide, unstripedClarence } = await server.ssrLoadModule('/src/clarenceWarehouse.ts')
-const { buttercupWarehouse, townsend180, townsendOffices, townsendPhoto, townsendReturns, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
+const { fourthWorkshops, buttercupWarehouse, townsend180, townsendOffices, townsendPhoto, townsendReturns, northTownsendPhoto, townsend164, townsendTowersPhoto } = await server.ssrLoadModule('/src/townsendOffices.ts')
 const { king188, kingArcade, baseballCorner, thirdKingSignal, paintThirdKing } = await server.ssrLoadModule('/src/kingThird.ts')
 const { hotelVia, kingGarage } = await server.ssrLoadModule('/src/kingHotel.ts')
 const lot = JSON.parse(readFileSync('public/world/5_6.json')).b.find(b => b.id === '0002572')
@@ -780,5 +780,18 @@ test('Townsend warehouse shares glass blocks and draws furniture panels only nea
     assert.equal(b.surfaces.has('townsend-furniture'),near)
     checkBudget(b,near ? 560 : 130,0)
     for(const m of owned) m.dispose()
+  }
+})
+
+test('Fourth workshops step down toward Townsend with one nearby sign', t => {
+  mockSigns(t)
+  const lot = JSON.parse(readFileSync('public/world/3_7.json')).b.find(v=>v.id==='0001787')
+  for (const near of [true,false]) {
+    const b=batch(), owned=[]
+    const parts=fourthWorkshops(b,lot,near,owned)
+    assert.deepEqual(parts.map(p=>p.top),[13.5,9.55,7.65])
+    assert.equal(owned.length,Number(near))
+    checkBudget(b,near ? 360 : 80,0)
+    for (const m of owned) m.dispose()
   }
 })

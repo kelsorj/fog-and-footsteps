@@ -443166,6 +443166,78 @@
         "model": "7964ec2b18ec48fe3b5f26171a20299ecd6891f7b2e0e5e24920de9f727cc071",
         "note": "Muted red gates on the end wall. Check exact spacing."
       }
+    },
+    {
+      "id": "0001787",
+      "segment": "266000",
+      "baseline": "b08a5b146ac02620a66ad049f11f1ca6e9a2956f",
+      "source": "5ccfb152a5322c054ec64a579547e3236c3551a5c90d33738c4de0719d891fe7",
+      "date": "2025-08-22",
+      "photo": "dfbe8efb522314cd598c9f206a13c78c568d18efed0f0661656770f5e37786a8",
+      "model": "4b2c4ee0f0d870114db5da1d96db25f23d87c8a0c55f7141c64bf9944007b846",
+      "yaw": 0.01578910439869686,
+      "view": "Fourth near Townsend (921.99, 1759.85 m)",
+      "note": "Continuous garage doors in place of three Fourth Street frontages.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br85a0",
+        "model": "ac1b1dcc5f1b8f5010fad2e2c2150b38a0408fcceef11fb1461dbbcd16811d58",
+        "note": "Raised green frontage and ribbon windows. Check sign and tree position."
+      }
+    },
+    {
+      "id": "0001787",
+      "segment": "266000",
+      "baseline": "b08a5b146ac02620a66ad049f11f1ca6e9a2956f",
+      "source": "b1df3c007dc54f67eba522baa0116e96d19b98271bdf287de917b8827a7d79b4",
+      "date": "2025-08-22",
+      "photo": "57a03c5a38ddfd0d234930bdf7a5f452d146accb73af60d451eb4cf1e11d46cd",
+      "model": "ca93fada58b822eca22d7420962bcacaf91ab02156b3e82890d37a931cb99ce5",
+      "yaw": -0.5919905263812243,
+      "view": "Fourth near Townsend (934.03, 1776.59 m)",
+      "note": "Continuous garage doors in place of three Fourth Street frontages.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br85a1",
+        "model": "5656dd552bacaf9a1df0ff3aef8bb3c0b2d5dd48945b693c715c213633458466",
+        "note": "White shop and side door now separate the green and brown fronts. Check door width."
+      }
+    },
+    {
+      "id": "0001787",
+      "segment": "266000",
+      "baseline": "b08a5b146ac02620a66ad049f11f1ca6e9a2956f",
+      "source": "78a63d1fcd01b7a6ddce2ae57196766e0e60941848a69fdec7aa2fb308521ef8",
+      "date": "2025-08-22",
+      "photo": "ed8275b082bc0d46220e00c04f519b7e0046c29909d3df9f9d7ed659e7aef7ef",
+      "model": "ad85ef375c9d6195966f4f8904ffaca81c6f047ad467ab3279d54abe3211cc5a",
+      "yaw": -1.2107870641974827,
+      "view": "Fourth near Townsend (945.93, 1792.69 m)",
+      "note": "Continuous garage doors in place of three Fourth Street frontages.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br85a2",
+        "model": "ce0af756cd74cbc5ac2dc0da73bf8d4d26b74dfd166a98b18b8517e05de5ee82",
+        "note": "Brown shutter and pale window. Vent shapes approximate."
+      }
+    },
+    {
+      "id": "0001787",
+      "segment": "266000",
+      "baseline": "b08a5b146ac02620a66ad049f11f1ca6e9a2956f",
+      "source": "11d494b67d5fc4a2bf9ab638ad72e8fa85c355cc93641ab4f55d688409e8d649",
+      "date": "2025-08-22",
+      "photo": "ddbc45d7ddc74f28e68f91afd62fa74c20b4573d2cfd50fafd40a32504b9a99a",
+      "model": "3b0005435b922a856009f8854eb3c332f6964a05aa74b0da19e7272b1c98c13b",
+      "yaw": -1.5281835339833696,
+      "view": "Fourth near Townsend (956.11, 1806.55 m)",
+      "note": "Continuous garage doors in place of three Fourth Street frontages.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br85a3",
+        "model": "d717df49065de6940deedc50fcaa9505d72e6b3ff2e58431676ff8ab618579d4",
+        "note": "Low brown end wall. Confirm rear roof transition and trees."
+      }
     }
   ]
 }

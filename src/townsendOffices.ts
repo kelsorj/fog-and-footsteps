@@ -448,3 +448,45 @@ export function buttercupWarehouse(b:Batch,lot:Building,near:boolean,owned:MeshL
   }
   return recordProfile(lot,parts)
 }
+
+// Fourth Street, north of Townsend. The cadastral outline groups three fronts.
+export function fourthWorkshops(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+  const p = lot.p
+  if (lot.id !== '0001787' || p.length !== 11 || p[0][0] !== 932.75) return
+  const w = new Wall(b, ...p[0], ...p[1])
+  const parts: Part[] = []
+  const split = point(w, 19, 0), end = point(w, 42.8, 0)
+  const back: typeof split = [(p[6][0]+p[7][0])/2, (p[6][1]+p[7][1])/2]
+  const green = 0x00895e, brown = 0x584942
+  shell(b, parts, [p[0], split, back, ...p.slice(7)], lot.base, 13.5, green)
+  shell(b, parts, [split, end, ...p.slice(4,7), back], lot.base, 9.55, brown)
+  shell(b, parts, [end, ...p.slice(1,5)], lot.base, 7.65, brown)
+  w.face('flat', 0xf2eee6, 19, lot.base, 11.5, 9.55-lot.base, 0.03)
+  windowGrid(w, 9.5, 9.38, 18.85, 1.87, near, 15, 3)
+  windowGrid(w, 3.2, 5.26, 4.3, 2.51, near, 5, 3)
+  for (const x of [9.5,15.8]) windowGrid(w, x, 3.78, 5.84, 3.99, near, 5, 3)
+  for (const x of [21.35,27.72]) windowGrid(w, x, 3.72, 4.33, 3.97, near, 4, 2)
+  windowGrid(w, 24.43, 3.7, 1.32, 2.93, near, 1, 1)
+  w.face('flat', 0x342c28, 30.9, 3.67, 5.44, 3.86, 0.06)
+  w.face('flat', 0xe0dace, 36.85, 4.76, 5.58, 3.27, 0.07)
+  if (near) {
+    for (let i=0; i<=6; i++) w.face('flat', iron, 36.85+i*0.93, 4.76, 0.05, 3.27, 0.09)
+    for (let i=0; i<=4; i++) w.face('flat', iron, 36.85, 4.76+i*0.81, 5.58, 0.04, 0.09)
+  }
+  if (near) {
+    const logo = artwork(b, 'fourth-payjoy', 512, 96, g => {
+      g.fillStyle = '#00895e'
+      g.fillRect(0,0,512,96)
+      g.font = 'bold 92px sans-serif'
+      g.fillStyle = 'white'
+      g.fillText('PAY',66,81)
+      g.fillStyle = '#ffe025'
+      g.fillText('JOY',254,81)
+    })
+    owned.push(b.materials[logo] as MeshLambertMaterial)
+    w.face(logo, 0xffffff, 5.5, 11.64, 8, 1.5, 0.08, [0,0,1,1])
+    for (let i=0; i<20; i++) w.face('flat', 0x66564b, 30.9, 3.7+i*0.19, 5.44, 0.15, 0.09)
+    for (let i=0; i<5; i++) w.face('flat', iron, 31+i*2.65, 8.52, 0.39, 0.39, 0.09)
+  }
+  return recordProfile(lot, parts)
+}
