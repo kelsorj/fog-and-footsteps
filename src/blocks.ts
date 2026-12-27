@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102011001',
+    image: 'lombgarden',
+    title: 'Lower Lombard garden',
+    note: 'Hedge, entrance and terrace above the north stairs. Check wall heights and openings.',
+    walk: './#walk--610_-1230_0020805',
+    shot: '902725550396390',
+  },
+  {
     code: '060750102011008',
     image: 'lombhyde',
     title: 'Hyde and Lombard entrance',

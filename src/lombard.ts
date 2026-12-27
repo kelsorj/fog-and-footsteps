@@ -1,3 +1,4 @@
+import { urbanTrees } from './trees'
 import { Wall, type Batch, type Building } from './geometry'
 import { shell, railing, arch, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
@@ -102,6 +103,53 @@ function hydeWarning(b: Batch, owned: Material[]) {
   w.face(key, 0xffffff, -0.5, y + 1.66, 1, 1, 0.05)
 }
 
+// Mapillary 430871918857490 and 902725550396390. Retaining wall
+// behind the north stair run, with a recessed gate below flowering shrubs.
+function lowerGarden(b: Batch, near: boolean) {
+  const gate = new Wall(b, -623, -1248.65, -618.8, -1248.65)
+  const base = b.at(-620.9, -1247)
+  gate.ledge(0x342e25, 2.1, base + 0.96, 4.2, 3.7, 0.25)
+  gate.ledge(0x715942, 2.1, base + 2.8, 4.4, 0.33, 2.4, 1.04)
+  for (const u of [0.16, 3.02, 4.04]) gate.ledge(0xb7a083, u, base + 0.98, 0.28, 3.74, 1.8, 0.78)
+  if (near) {
+    for (let i = 0; i < 16; i++) gate.ledge(0x514335, 0.39 + i * 0.16, base + 1, 0.12, 3.1, 0.07, 0.15)
+    gate.ledge(0xe7c08e, 3.52, base + 2, 0.18, 0.24, 0.14, 0.2)
+  }
+  for (let i = 0; i < 26; i++) {
+    const x = -634.5 + i * 1.25
+    const z = -1247.95
+    const y = b.at(x, z)
+    const entry = x > -624 && x < -618.8
+    const h = entry ? base + 3.15 : y + (x < -623 ? 1.48 : 2.18)
+    if (!entry) b.box(0xded4be, x, (y + h) / 2 - 0.63, z, 1.27, h - y + 1.26, 0.52)
+    const color = [0x3d592b, 0x4a6129, 0x394e22][i % 3]
+    b.solid('crown', color, x, h + 0.18, z, 2.32, 1.48, 1.85, i)
+    if (!near) continue
+    if (!entry) b.solid('crown', color, x + 0.12, h - 0.43, z + 0.24, 1.3, 1.53, 1.04, i)
+    if (i >= 7 && i <= 12) b.solid('crown', 0x963565, x, h + 0.84, z - 0.55, 1.69, 1.12, 1.62, i)
+  }
+  if (near) {
+    urbanTrees(b, [[-627,-1249,7.6],[-614,-1249,8],[-608,-1249,7.3],[-602,-1249,8.2]])
+    return
+  }
+  for (const x of [-627, -614, -608, -602]) {
+    const y = b.at(x, -1249)
+    b.post(0x796044, x, y - 0.35, -1249, 5.6, 0.34)
+    for (let k = 0; k < 4; k++)
+      b.solid(
+        'crown',
+        k % 2 ? 0x758039 : 0x687234,
+        x + 1.1 * Math.cos(k * 2),
+        y + 5.1 + k * 0.38,
+        -1249 + Math.sin(k * 2),
+        3.9,
+        4.1,
+        3.6,
+        k,
+      )
+  }
+}
+
 // Rounded shrubs in the spaces between successive turns. Leave the stair
 // runs, the opening to Montclair and the inside of the bends clear.
 export function lombardBeds(b: Batch, near: boolean, owned: Material[]) {
@@ -110,6 +158,7 @@ export function lombardBeds(b: Batch, near: boolean, owned: Material[]) {
     hydeWarning(b, owned)
   }
   if (near) stairs(b)
+  lowerGarden(b, near)
   palm(new Wall(b, -688, -1225, -683, -1225), 1, 0, 11)
   for (let x = -723; x < -600; x += 1.27)
     for (let z = -1243; z < -1229; z += 1.28) {
@@ -148,6 +197,8 @@ export function lombardBeds(b: Batch, near: boolean, owned: Material[]) {
 // Hyde and Leavenworth views 1595204320876096 and 237643288386085.
 // Retain the surveyed outlines and roof heights. Window divisions are estimates.
 const paints: Record<string, number> = {
+  '0093585': 0xeee6d2,
+  '0020805': 0xd8bd9b,
   '0150617': 0xccc2aa,
   '0020610': 0xc6bdac,
   '0009299': 0x997f6c,
@@ -265,6 +316,22 @@ function hydeCorner(w: Wall, edge: number, top: number, near: boolean, parts: Pa
     for (const side of [-1, 1]) w.ledge(trim, (street ? 5.65 : 9.94) + side, top - 6.4, 0.19, 0.37, 0.6, 0.25)
 }
 
+function lowerFacade(w: Wall, id: string, top: number, near: boolean) {
+  const west = id === '0093585'
+  const count = Math.max(1, Math.round(w.len / 4))
+  const step = w.len / count
+  w.ledge(west ? 0xe6d9be : 0xa45d42, w.len / 2, top - 0.14, w.len, 0.28, 0.69, 0.21)
+  if (near) w.ledge(0xeee3ce, w.len / 2, top - 0.38, w.len, 0.17, 0.54, 0.14)
+  for (let j = 0; j < count; j++) {
+    for (const drop of [3.13, 6.36])
+      windowPane(w, (j + 0.5) * step, top - drop, step * 0.65, 2.09, 3, 0.04, west ? 0xf0ede1 : 0x624e3a)
+  }
+  if (near && w.dx > 0.8 && w.len > 4) {
+    w.ledge(0xe5d4ba, w.len / 2, top - 3.55, w.len, 0.18, 0.89, 0.38)
+    railing(w, w.len / 2, top - 3.46, w.len, 0.73, west ? 0xe7dbc6 : 0x4e4337)
+  }
+}
+
 export function lombardHouse(b: Batch, lot: Building, near: boolean) {
   const paint = paints[lot.id]
   if (!paint) return
@@ -276,6 +343,10 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
     foot = id === '0078342'
   for (let i = 0; i < p.length; i++) {
     const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
+    if (id === '0093585' || id === '0020805') {
+      if (w.len > 2) lowerFacade(w, id, top, near)
+      continue
+    }
     if (hyde && (i === 3 || i === 4)) {
       hydeCorner(w, i, top, near, parts)
       continue
