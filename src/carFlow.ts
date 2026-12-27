@@ -387,6 +387,8 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        // Keep car bodies clear of the two covered Brannan parklet bays.
+        if (r.id === 3075000 && Math.abs(station + 380) < 65) continue
         // Reserve ±5 km of signed decimetres per block for stable collider IDs.
         const id = r.id * 100003 + station
         if (noise(id) >= fraction) continue

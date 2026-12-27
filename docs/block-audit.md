@@ -223,6 +223,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Third and Brannan | 1,605 | 0 | Eleven views cover industrial bays and driveway paint. Check the yard, doors and signal equipment. |
 | Brannan industrial row | 1,605 | 0 | Twelve views of four buildings. Check doors, trees and alley spacing. Stanford crossing 23806000 remains open. |
 | Stanford glass corner | 1,605 | 0 | Five angles show the red bays and glazing. Check parklet, roof steps and crossing paint. |
+| Brannan parklet | 1,605 | 0 | Existing observation revisited. Check dimensions and end barriers. |
 
 ## Diller Building on Third
 

@@ -37,3 +37,30 @@ export function stanfordSign(b: Batch) {
   }
   w.face('flat', 0xfbf8ef, -0.315, y - 0.069, 0.63, 0.138, 0.075)
 }
+
+// Approximate the two covered bays in August 2025 panorama 677440235462875.
+// Use the same signed station convention as the Brannan parking places.
+export function brannanParklet(b: Batch) {
+  const w = new Wall(b,1254.86,1392.64,1196.98,1434.46)
+  const [x,,z] = w.pt(38,0,-8.57)
+  const y = b.at(x,z)+0.18
+  const steel = 0x929da4, blue = 0x303976
+  w.ledge(0x665854,38,y-0.13,7,0.26,1.88,-8.57)
+  for (const u of [36,40]) {
+    w.ledge(blue,u,y+0.51,3,1.02,0.09,-7.69)
+    w.ledge(0x475360,u,y+2.27,3,0.09,1.87,-8.57)
+    for (const side of [-1,1]) {
+      for (const off of [-7.69,-9.43])
+        w.ledge(steel,u+side*1.45,y+1.13,0.064,2.26,0.064,off)
+      w.ledge(0x33312e,u+side*0.75,y+0.37,0.085,0.74,0.085,-8.56)
+      w.ledge(0x715343,u+side*0.75,y+0.76,0.75,0.07,0.71,-8.56)
+    }
+    const plaque = u+(u<38?0.64:-0.64)
+    w.ledge(0xb9a26f,plaque,y+0.68,0.68,0.32,0.025,-7.63)
+    w.ledge(0x222749,plaque,y+0.68,0.63,0.27,0.02,-7.61)
+    w.ledge(steel,u,y+1.54,3,0.045,0.046,-7.69)
+    w.ledge(steel,u,y+1.64,0.044,1.18,0.045,-7.69)
+    w.ledge(blue,u+(u<38?-1.46:1.46),y+0.51,0.08,1.02,1.76,-8.57)
+  }
+  return { p: [w.pt(34.5,0,-9.5),w.pt(41.5,0,-9.5),w.pt(41.5,0,-7.64),w.pt(34.5,0,-7.64)].map(([a,,c]): [number,number]=>[a,c]), base:y-0.26, top:y+2.32 }
+}

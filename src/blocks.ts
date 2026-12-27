@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022010',
+    image: 'brannanparklet',
+    title: 'Brannan parklet',
+    note: 'Two covered seating bays replace parking. The game camera is set back to show both bays. Check the deck length and end barriers.',
+    id: '0000517',
+    shot: '677440235462875',
+  },
+  {
+    code: '060750615022010',
     image: 'stanfordglass',
     title: 'Brannan and Stanford',
     note: 'Glazing wraps the corner above a concrete support. Check the upper floor setbacks and crossing.',
@@ -30,7 +38,7 @@ const changes = [
     code: '060750615022010',
     image: 'stanfordbrick',
     title: 'Brannan entrance',
-    note: 'Red framing and a blue panel replace pale sills. The parklet remains missing.',
+    note: 'Red framing and a blue panel replace pale sills. See the later parklet comparison.',
     id: '0000517',
     shot: '1265434805075626',
   },

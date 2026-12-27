@@ -309,3 +309,18 @@ test('California and Powell clears traffic in both directions with the walker at
   }
   assert.deepEqual(passed, new Set([-1, 1]))
 })
+
+test('Brannan parklet keeps both spaces clear while nearby parking remains available', () => {
+  const road = rows.find(([id]) => id === 3075000)
+  const flow = new CarFlow([road])
+  const stations = new Set()
+  for (const minute of [0,480,720,1020,1320]) {
+    for (const car of flow.tick(0.1,1224,1415,minute,false,false,[],true).parked)
+      stations.add(car.id - road[0]*100003)
+  }
+  assert.ok(stations.size > 0)
+  for (const station of [-348,-408]) {
+    assert.ok(road[4].includes(station))
+    assert.ok(!stations.has(station))
+  }
+})

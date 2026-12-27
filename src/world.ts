@@ -14,7 +14,7 @@ import { townsendTowers } from './townsendTowers'
 import { paintSecondBikeLane, secondPlatform } from './secondPlatform'
 import { secondLofts } from './secondLofts'
 import { merkado } from './merkado'
-import { paintStanford, stanfordSign } from './stanfordStreet'
+import { brannanParklet, paintStanford, stanfordSign } from './stanfordStreet'
 import { townsendArches } from './townsendArches'
 import { townsendCorner } from './townsendCorner'
 import { paintTownsend } from './secondStreet'
@@ -2813,6 +2813,8 @@ export class CityWorld {
     if (near && key === '5_6') townsendRack(b)
     if (near && key === '5_5') {
       stanfordSign(b)
+      const deck = brannanParklet(b)
+      block.colliders.push(this.player.wall(deck.p,deck.base,deck.top))
       block.colliders.push(...secondPlatform(b, this.player))
     }
     if (key === '3_-2') block.colliders.push(...customHouseGate(b, near ? this.player : undefined))
