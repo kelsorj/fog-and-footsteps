@@ -442518,6 +442518,114 @@
         "model": "9113f811b922bc8b173884347403d16993b4ff18d25751206c532aa5352e839f",
         "note": "Dark plinth and broad panes. Verify corner return."
       }
+    },
+    {
+      "id": "0003387",
+      "segment": "11040000",
+      "baseline": "f1e1ed3e70756ecbe4e35ecc3061fd77d6719774",
+      "source": "c81d97de57629c0a75558b8046bc731d96e4615e53857d9a7660d2d7cf10781e",
+      "date": "2025-08-18",
+      "photo": "86ad5e24efb91437262c7dedbbcc6eef4fbf482c93395967066f1c25514c4c20",
+      "model": "018f96fb044113cfb524aa94e0203dca5de50810fe40d1963340cd586961e2e4",
+      "yaw": 1.3222872836237387,
+      "view": "Brannan south at Ritch (1025.64, 1554.37 m)",
+      "note": "Three brick levels instead of charcoal industrial bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br78a0",
+        "model": "44ede41ee80e80923a7c8bd5b09a82c8c978ab6cde8ee64304fa44c0de132a3d",
+        "note": "Two bands of glazing and a stepped cornice. Side wall needs further evidence."
+      }
+    },
+    {
+      "id": "0003387",
+      "segment": "11040000",
+      "baseline": "f1e1ed3e70756ecbe4e35ecc3061fd77d6719774",
+      "source": "62d2b5ceef115bb1d5badf8b36eae9b2202426ef348935eadb5468018cc03ca5",
+      "date": "2025-08-18",
+      "photo": "435733cf1cc999ac8c2dc7a9a2dafa52c3c90f466ed60770a34ab6ea213c01e2",
+      "model": "b8fd9817a97bf692b566053f561429383d29ec787c8089f6269fe72ac7552578",
+      "yaw": 0.9643437418603428,
+      "view": "Brannan south at Ritch (1015.29, 1561.88 m)",
+      "note": "Three brick levels instead of charcoal industrial bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br78a1",
+        "model": "aa463a221e5d10325ce1bb6ce9c11aefeece8f65864349d4378f58cd4dc9f3e6",
+        "note": "Five bays and offset entries restored. Verify trim and signs."
+      }
+    },
+    {
+      "id": "0003387",
+      "segment": "11040000",
+      "baseline": "f1e1ed3e70756ecbe4e35ecc3061fd77d6719774",
+      "source": "6e15f7271daf871611cb61d65c1bd76c6fad445d5e1b3e6ae43947366174dff4",
+      "date": "2025-08-18",
+      "photo": "2013fb41e7e070381299b9cd5e09cfa033a2b66692ad2ca5d35e6311e9c7b820",
+      "model": "2db387eab7fbbfc77b4963b527ffc5c31ccd735edab8906015bdaf3435dd9e6d",
+      "yaw": 0.7146906723331491,
+      "view": "Brannan south at Ritch (1008.27, 1566.88 m)",
+      "note": "Three brick levels instead of charcoal industrial bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br78a2",
+        "model": "0ae70a11caa76908ee9e74f287c67714704b0b8dc312ca33bada9b6b55d4be06",
+        "note": "Blue door panel distinguishes the right entrance. Verify setback."
+      }
+    },
+    {
+      "id": "0000949",
+      "segment": "3078000",
+      "baseline": "f1e1ed3e70756ecbe4e35ecc3061fd77d6719774",
+      "source": "9d7b48347301e26d7d47c9b562babad38ab5ce9c8cc5d64d7810ac6082481992",
+      "date": "2025-08-18",
+      "photo": "e37a1d7d980a5a8e1622ae552b31e31a26d4112b8c17d41c7114a1e76ac74bad",
+      "model": "e5c4e77ab915f1028b51ab378374104cfa489dcf1bb063e88169bc629789e597",
+      "yaw": 1.2380133476758428,
+      "view": "Brannan south at Ritch (1004.76, 1569.38 m)",
+      "note": "Dark grid instead of tan ribbon windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br78b0",
+        "model": "9bfb6f3c29232bc9f05c6c7052e4ec38f00311233b2bf3aece15718b2c25084d",
+        "note": "Ribbon glazing and projecting sign restored. Lettering unresolved."
+      }
+    },
+    {
+      "id": "0000949",
+      "segment": "3078000",
+      "baseline": "f1e1ed3e70756ecbe4e35ecc3061fd77d6719774",
+      "source": "39a127fba664173acaa64a81d26582a024d1033045e4183e833f8eb6905c5acb",
+      "date": "2025-08-18",
+      "photo": "05b0325fb4ae5f2034d9e512e8c76c5b662e302f47142ab94329e88dc083f1a6",
+      "model": "a2b5b69f53ae416e4e19e767e4c75f5637ad52f4a60e5e7e68306447427e878a",
+      "yaw": 0.9178676733614649,
+      "view": "Brannan south at Ritch (990.95, 1579.28 m)",
+      "note": "Dark grid instead of tan ribbon windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br78b1",
+        "model": "e3c141dc4a4d8be2dea09ac304a15e707cbce4b7ac12d02ce643c1bbc1c72523",
+        "note": "Tan frontage and central entrance. Trees obscure door depth."
+      }
+    },
+    {
+      "id": "0000949",
+      "segment": "3078000",
+      "baseline": "f1e1ed3e70756ecbe4e35ecc3061fd77d6719774",
+      "source": "fdb854a53e6f72d99404417265b34cde6e4f36adb7444b4e4ba7524fab39f2cc",
+      "date": "2025-08-18",
+      "photo": "b4e6e94c666a534212372632092dc44bed47bc43409778ff817650eea07ce7a4",
+      "model": "c29b76475652264a79dbec09ae0e8137160f885bf590e8828b0347a334c070cf",
+      "yaw": 0.6821878647489807,
+      "view": "Brannan south at Ritch (980.82, 1586.62 m)",
+      "note": "Dark grid instead of tan ribbon windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br78b2",
+        "model": "209c8953671471e272da6a8b56348594d95bb96525c7f2e91ae4abe9c9e0c0e9",
+        "note": "Window bands end before corner. Return and rear roof need review."
+      }
     }
   ]
 }

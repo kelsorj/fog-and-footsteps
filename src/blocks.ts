@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750180001005',
+    image: 'ritchindustrial',
+    title: 'South Brannan charcoal corner',
+    note: 'Five broad bays replace three floors of brick. Entrance depth and lettering remain open.',
+    id: '0003387',
+    shot: '1143372271016896',
+  },
+  {
+    code: '060750180001005',
+    image: 'ritchribbon',
+    title: 'South Brannan ribbon windows',
+    note: 'Long window bands wrap the entrance and its projecting sign. Check tree spacing and the rear roof.',
+    id: '0000949',
+    shot: '578637068550460',
+  },
+  {
     code: '060750180001000',
     image: 'thirdloftentry',
     title: 'Third Street brick loft entrance',

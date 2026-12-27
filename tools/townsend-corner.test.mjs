@@ -687,3 +687,18 @@ test('Third Street row separates brick lofts from two lower shop roofs',()=>{
     }
   }
 })
+
+test('South Brannan industrial fronts retain their roof step and low detail budgets',()=>{
+  const lots=JSON.parse(readFileSync('public/world/4_6.json')).b
+  for(const [id,top] of Object.entries({'0003387':16.08,'0000949':14.4})){
+    const site=lots.find(v=>v.id===id)
+    for(const near of [true,false]){
+      const b=batch(), owned=[]
+      const [roof]=varneyFronts(b,site,near,owned)
+      assert.equal(roof.top,top)
+      assert.deepEqual(roof.p,site.p)
+      assert.equal(owned.length,0)
+      checkBudget(b,near ? 180 : 74,3)
+    }
+  }
+})
