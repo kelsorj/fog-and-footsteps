@@ -702,3 +702,19 @@ test('South Brannan industrial fronts retain their roof step and low detail budg
     }
   }
 })
+
+test('Local Tap and narrow Brannan neighbor use only one close-up sign', t=>{
+  mockSigns(t)
+  const lots=JSON.parse(readFileSync('public/world/4_6.json')).b
+  for(const [id,top] of Object.entries({'0035580':15.6,'0022641':13.4})){
+    const site=lots.find(v=>v.id===id)
+    for(const near of [true,false]){
+      const b=batch(), owned=[]
+      const [roof]=varneyFronts(b,site,near,owned)
+      assert.equal(roof.top,top)
+      assert.equal(owned.length,near && id==='0035580' ? 1 : 0)
+      checkBudget(b,near ? 180 : 72,2)
+      for(const m of owned) m.dispose()
+    }
+  }
+})

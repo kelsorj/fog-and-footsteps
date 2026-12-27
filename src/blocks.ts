@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750180001007',
+    image: 'localtapfront',
+    title: 'Local Tap on Brannan',
+    note: 'Two levels, a brick base and a wall sign replace generic retail. Check patio and trees.',
+    id: '0035580',
+    shot: '1400277487709916',
+  },
+  {
+    code: '060750180001007',
+    image: 'localtapnext',
+    title: 'Low frontage beside Local Tap',
+    note: 'A narrow slate frontage with red trim sits between taller neighbors. Check door recesses.',
+    id: '0022641',
+    shot: '1109294754462261',
+  },
+  {
     code: '060750180001005',
     image: 'ritchindustrial',
     title: 'South Brannan charcoal corner',

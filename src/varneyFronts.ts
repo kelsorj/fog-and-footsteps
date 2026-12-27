@@ -7,6 +7,7 @@ import { artwork } from './waterfrontGeometry'
 // August 2025 Brannan panoramas and B23 roof planes. These three lots
 // are indexed to Varney Place even though their entrances face Brannan.
 export function varneyFronts(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+  if (lot.id==='0035580' || lot.id==='0022641') return localTap(b,lot,near,owned)
   if (lot.id==='0003387' || lot.id==='0000949') return southBrannan(b,lot,near)
   if (lot.id==='0001274' || lot.id==='0016827' || lot.id==='0002778') return thirdRow(b,lot,near)
   if (lot.id==='0027442' || lot.id==='0030230' || lot.id==='0032909') return ritchRow(b,lot,near)
@@ -319,6 +320,60 @@ function southBrannan(b: Batch,lot: Building,near: boolean) {
     glass(mid-1.86,lot.base,3.72,9.01-lot.base,4)
     w.ledge(trim,mid,9.17,5.14,0.25,1.36,0.67)
     if(near) w.ledge(0xd6d2c6,mid,12.02,0.44,5.09,1.5,0.76)
+  }
+  return recordProfile(lot,parts)
+}
+
+// Brannan between Third and Ritch. August 2025 street views, B23 front roof samples.
+function localTap(b: Batch,lot: Building,near: boolean,owned: MeshLambertMaterial[]) {
+  const pub=lot.id==='0035580', p=lot.p, parts:Part[]=[]
+  if(p.length!==(pub ? 6 : 4) || p[1][0] !== (pub ? 1082.03 : 1063.31)) return
+  const top=pub ? 15.6 : 13.4
+  shell(b,parts,p,lot.base,top,pub ? 0x949e9d : 0x78838c)
+  const slate=0x38414b
+  const pane=(w:Wall,x:number,y:number,width:number,h:number,n:number)=>{
+    w.face('flat',slate,x,y,width,h,0.09)
+    if(!near) return
+    w.face('flat',y>11 ? 0x677686 : 0x233039,x+0.07,y+0.07,width-0.14,h-0.14,0.11)
+    for(let i=1;i<n;i++) w.face('flat',0xacafb0,x+width*i/n,y,0.045,h,0.14)
+    w.face('flat',0x989b9d,x,y+h*0.77,width,0.04,0.14)
+  }
+  const front=new Wall(b,...p[1],...p[2])
+  if(!pub){
+    front.ledge(0x954c35,front.len/2,13.26,front.len,0.3,0.42,0.2)
+    for(const x of [0.47,4.91]){
+      pane(front,x,10.73,3.56,1.91,3)
+      pane(front,x,7.65,3.56,2.04,3)
+    }
+    for(const x of [0.34,4.46]) pane(front,x,lot.base,1.14,2.86,1)
+  } else {
+    for(const w of [front,new Wall(b,...p[0],...p[1])]){
+      w.face('flat',slate,0,lot.base,w.len,4.09,0.04)
+      w.face('flat',0x894a39,0,lot.base,w.len,1.17,0.06)
+      w.face('flat',0x36484a,0,15.12,w.len,0.48,0.06)
+      for(let x=0.61;x+1.85<w.len;x+=3.65) pane(w,x,12.78,1.85,1.35,3)
+    }
+    for(const x of [0.62,5.74,7.15,10.45,13.94,17.33,20.48]) {
+      const door=x===20.48
+      pane(front,x,door ? lot.base : 8.52,x<8 ? 0.78 : 2.23,door ? 3.12 : 1.58,1)
+    }
+    if(near){
+      const sign=artwork(b,'brannan-local-tap',256,192,g=>{
+        g.fillStyle='#151c28'
+        g.fillRect(0,0,256,192)
+        g.textAlign='center'
+        g.fillStyle='#eeeae1'
+        g.font='48px serif'
+        g.fillText('LOCAL',128,59)
+        g.font='86px serif'
+        g.fillText('TAP',128,145)
+        g.font='16px sans-serif'
+        g.fillText('BAR & GRILL',128,173)
+      })
+      owned.push(b.materials[sign] as MeshLambertMaterial)
+      front.face('flat',0xd0c9bf,1.85,8.43,2.97,2.24,0.16)
+      front.face(sign,0xffffff,1.92,8.5,2.83,2.1,0.19,[0,0,1,1])
+    }
   }
   return recordProfile(lot,parts)
 }

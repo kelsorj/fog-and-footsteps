@@ -442626,6 +442626,96 @@
         "model": "209c8953671471e272da6a8b56348594d95bb96525c7f2e91ae4abe9c9e0c0e9",
         "note": "Window bands end before corner. Return and rear roof need review."
       }
+    },
+    {
+      "id": "0035580",
+      "segment": "3077000",
+      "baseline": "0b7719661a04d780ddb2cb04b65261b165fbc011",
+      "source": "0deefd288366fb68640326ac0ae226f9541ff456b0d889e7c868260dbedbb0af",
+      "date": "2025-08-20",
+      "photo": "f216dcad0a1416940d612966976751b2362e95c3f68070e9f33c2ff39f70314f",
+      "model": "4e93fd7b169c60a4f6fcc0e024021f01c5ce2f459b0a3594430533cb4bcba163",
+      "yaw": 1.61885385502151,
+      "view": "Brannan between Third and Ritch (1076.68, 1509.39 m)",
+      "note": "Three generic floors instead of Local Tap.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br79a0",
+        "model": "1d11664202fb007248eba3565ab4618a6cd8db27945351eb119fccac96522989",
+        "note": "Two stories and corner color break restored. Verify side openings and signal."
+      }
+    },
+    {
+      "id": "0035580",
+      "segment": "3077000",
+      "baseline": "0b7719661a04d780ddb2cb04b65261b165fbc011",
+      "source": "a8842a49a9c863822df1b289c42bbf72cbd9e420f1d3a3fcf9f0daa4de4d53a8",
+      "date": "2025-08-18",
+      "photo": "892e653b38889840f667786bdb6565c0ea8093215b724c6c850dbbb4ecc63d7d",
+      "model": "47a4e24030964cd7d41507013e63d602901ab9dd6f2c75ef7e0c2a35e64bd383",
+      "yaw": 1.1808783691469382,
+      "view": "Brannan between Third and Ritch (1067.79, 1523.92 m)",
+      "note": "Three generic floors instead of Local Tap.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br79a1",
+        "model": "cbe54c8c6d50867d9d80f653c5654719448bbce7d2c1bc48186d6c5664b72585",
+        "note": "Local Tap wall sign and small windows restored. Check patio and tree placement."
+      }
+    },
+    {
+      "id": "0035580",
+      "segment": "3077000",
+      "baseline": "0b7719661a04d780ddb2cb04b65261b165fbc011",
+      "source": "f0daa488cb5184616edae60c276aee90e2036245dc3efbbd1614485d98f78f59",
+      "date": "2025-08-18",
+      "photo": "a1de646c13b566bfe387c36acc2d0c5781f2c6307c15e0fffa84cd78de61f0bf",
+      "model": "28e55d8938c894fddc27e9de2da8dafa8cb4e7f4dedc437750029aff2ad08233",
+      "yaw": 0.6002234138615095,
+      "view": "Brannan between Third and Ritch (1058.55, 1530.42 m)",
+      "note": "Three generic floors instead of Local Tap.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br79a2",
+        "model": "537609d9831439d972485192714b33c1b336a5fb1c6fc136c34fa2951b190f16",
+        "note": "Brick base and dark lower band replace retail grid. Door recess unresolved."
+      }
+    },
+    {
+      "id": "0022641",
+      "segment": "3077000",
+      "baseline": "0b7719661a04d780ddb2cb04b65261b165fbc011",
+      "source": "41a2cb9b7cb3e274480028a7e2e1ebbe9d9593eb9186aeb8033f9dd242a2e36f",
+      "date": "2025-08-18",
+      "photo": "7929fb6294ecacb4dc47fd2e394e4ad8d5c5f5328c25db7cccce2bc53810b90c",
+      "model": "50da19a071dff887d9be3305448972b4694acf75a64bab236aeb53c5440bcda3",
+      "yaw": 1.0071364996573664,
+      "view": "Brannan between Third and Ritch (1051.93, 1534.98 m)",
+      "note": "Missing low slate frontage and terracotta trim.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br79c0",
+        "model": "4eaf34003f6ebc388c41648f81b398ce682947b08d03b88432478ea5658da0f5",
+        "note": "Narrow frontage has a terracotta cornice and divided windows. Check entrance."
+      }
+    },
+    {
+      "id": "0022641",
+      "segment": "3077000",
+      "baseline": "0b7719661a04d780ddb2cb04b65261b165fbc011",
+      "source": "0db88a5fd4a875c10d319f57465cfe9545f126d99f328acdaea8fd6ee315f433",
+      "date": "2025-08-18",
+      "photo": "753d4aea6a90fff1628fd526d6ee4fd47fbd18f896c7c64424204798a54b8d87",
+      "model": "740a740ed7e1642cd35f2131ed26a9dc7d68c44d9077ecaf0c649434ec1798f1",
+      "yaw": 0.5748909647833891,
+      "view": "Brannan between Third and Ritch (1042.07, 1541.99 m)",
+      "note": "Missing low slate frontage and terracotta trim.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br79c1",
+        "model": "e8d166376e864492d2b99ec7f3530e79c5804292dab1ebf02eb24f51a0eb7231",
+        "note": "Lower middle roof now sits between taller neighbors. Tree obscures glazing."
+      }
     }
   ]
 }
