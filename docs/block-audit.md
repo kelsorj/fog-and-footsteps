@@ -229,6 +229,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Second toward Bryant | 1,605 | 0 | Six views of the clipped corner. Entrance and fire escape details remain open. |
 | South Park and 318 Brannan | 1,605 | 0 | Nine views across two buildings. Check shelter, bicycle paint, tree placement and adjacent garage. |
 | South Park boarding island | 1,605 | 0 | Five repeated views. Shelter and bike bypass added. Check ramps and flexible posts. |
+| Brannan gated court | 1,605 | 0 | Five views of the garage and courtyard. Check entry depth, artwork and planting. |
 
 ## Diller Building on Third
 

@@ -8,6 +8,8 @@ const iron = 0x34363c, brick = 0x914c41
 // August 2025 street views, with roof planes from the B23 laser survey.
 // Guard edge order because the two industrial entrances face opposite ways.
 const sites: Record<string, [number, number, number, number]> = {
+  '0007711':[2,1218.73,1402.76,23.75],
+  '0135574':[1,1235.02,1390.61,17.48],
   '0002174':[4,1273.7,1324.42,29.5],
   '0008516':[3,1242.24,1385.62,19.77],
   '0002471':[0,1288.65,1346.41,32.48],
@@ -48,8 +50,62 @@ export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLa
   const y = b.at(...point(w,w.len/2,0.35))
   const warehouse = lot.id==='0001461', office = lot.id==='0001639', east = lot.id==='0002014'
   const plaster = east ? 0x91897c : 0xbbc7c5
+  if (lot.id==='0135574') {
+    // B23 shows open pavement for eight metres before the low rear roof.
+    const mid=w.len/2
+    shell(b,parts,[p[0],point(w,0,-8),point(w,w.len,-8),p[3]],10,top,0x77746a)
+    shell(b,parts,volume(w,mid,-0.09,w.len,0.18,0,0).p,10,14.18,0x22242a)
+    for (const d of [0.8,2.6,4.4]) w.ledge(iron,mid,15.11,w.len,0.14,0.17,-d)
+    for (const u of [0.34,w.len-0.34]) w.ledge(iron,u,15.08,0.11,0.12,7.9,-4)
+    w.ledge(0x385337,mid,14.18,w.len-0.2,1.32,1.05,-2.3)
+    if (near) {
+      const key=artwork(b,'brannan-gate',512,192,g=>{
+        g.fillStyle='#171922'
+        g.fillRect(0,0,512,192)
+        g.textAlign='center'
+        for (let i=0;i<8;i++) {
+          const x=32+64*i
+          g.fillStyle='#45464e'
+          g.fillRect(x-18,24,36,144)
+          g.fillRect(x-6,0,12,192)
+          g.fillStyle='#20232b'
+          g.fillRect(x-16,26,32,140)
+          g.fillStyle='#e2dcce'
+          g.font='14px Georgia'
+          g.fillText('jax',x,50+i%2*90)
+        }
+        g.fillStyle='#af2634'
+        g.font='90px Arial'
+        g.fillText('●',416,102)
+        g.fillStyle='#171922'
+        g.font='bold 25px Georgia'
+        g.fillText('jax',416,80)
+      })
+      owned.push(b.materials[key] as MeshLambertMaterial)
+      w.face(key,0xffffff,0,11.51,w.len,2.65,0.04,[0,0,1,1])
+    }
+    return recordProfile(lot,parts)
+  }
   shell(b,parts,p,7,top,warehouse ? 0x59636d : office ? iron : plaster)
-  if (lot.id==='0002174') {
+  if (lot.id==='0007711') {
+    const concrete=0x948e80, blue=0x627880
+    shell(b,parts,volume(w,17,-8,5.6,6.1,0,0).p,top,27.23,blue)
+    w.face('flat',concrete,0,10,w.len,top-10,0.06)
+    w.face('flat',blue,15,10,w.len-15,top-10,0.07)
+    w.face('flat',0x343b40,0.42,11,9.62,4.65,0.13)
+    w.ledge(iron,7.5,16.03,15,0.21,0.58,0.29)
+    w.face('flat',0x22242b,16.28,11.1,2.92,4.68,0.14)
+    for (let j=0;j<3;j++) grid(w,10.64+j*1.22,12.91,1.13,2.14,near)
+    for (const low of [16.57,20.26]) {
+      for (let j=0;j<6;j++) grid(w,j*2.47+0.34,low,1.97,2.89,near)
+      for (let j=0;j<2;j++) grid(w,16.29+j*1.52,low,1.38,2.89,near)
+    }
+    for (let j=0;j<=6;j++) w.ledge(concrete,j*2.47+0.1,19.84,0.26,7.54,0.36,0.19)
+    for (let j=0;j<10;j++) {
+      const arc=(i:number)=>w.pt(16.28+i*0.292,15.7+0.26*Math.sin(i*Math.PI/10),0.22)
+      b.rod(iron,arc(j),arc(j+1),0.1)
+    }
+  } else if (lot.id==='0002174') {
     const cream=0xe0ddd6, glass=0x233e44
     shell(b,parts,volume(w,7,-13,7,16,0,0).p,top,31.9,cream)
     for (const i of [0,2,4,5,6,7]) {

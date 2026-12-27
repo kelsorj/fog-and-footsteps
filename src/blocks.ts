@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022004',
+    image: 'brannangarage',
+    title: 'Brannan garage west of 318',
+    note: 'A broad garage and narrow blue entrance replace the storefront. Check the doorway recess.',
+    id: '0007711',
+    shot: '1690483461661352',
+  },
+  {
+    code: '060750615022004',
+    image: 'brannangate',
+    title: 'Brannan courtyard',
+    note: 'The low rear roof sits behind a dark gate and open court. The artwork and planting are approximate.',
+    id: '0135574',
+    shot: '1265434805075626',
+  },
+  {
+    code: '060750615022004',
     image: 'southparkshelter',
     title: 'South Park boarding island',
     note: 'A red shelter stands on the boarding island. The bike lane runs behind it. Check the ramp ends.',

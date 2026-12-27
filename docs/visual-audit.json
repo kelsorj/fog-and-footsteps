@@ -441600,6 +441600,96 @@
         "model": "554eea6c4c0fb0729da6888ee57bfff190f4a418d6436c8c9a543715081ba50e",
         "note": "Blue frontage ends at lot. Check neighboring garage."
       }
+    },
+    {
+      "id": "0007711",
+      "segment": "3075000",
+      "baseline": "e324d0e6895f0c58ed88889f3d228112d40e3c02",
+      "source": "66a895bdd18939088eef481753cfb5f8112837d1fc5fc305eb81d990ca5e512f",
+      "date": "2025-08-18",
+      "photo": "a7bf39d184e07b6fae63f98d3851cba37acdd412f4db6bb29ec0d01226281436",
+      "model": "3465b7a14526bae96a50ed36fbed74163436634202777e2b1081c49d66e3f82b",
+      "yaw": -1.6085369492240458,
+      "view": "Brannan west of 318 (1221.15, 1414.62 m)",
+      "note": "Generic glazing replaced the garage and narrow blue entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br68a1",
+        "model": "f933b429bdcfd961108d903497fe630cf6e064b496dea8b95829bbffd288b376",
+        "note": "Garage and upper grids restored. Check curb signs."
+      }
+    },
+    {
+      "id": "0007711",
+      "segment": "3075000",
+      "baseline": "e324d0e6895f0c58ed88889f3d228112d40e3c02",
+      "source": "4355b4703093cec809422baf68110348b32ce3213ffdcf77ff953f54e9103100",
+      "date": "2025-08-18",
+      "photo": "608af9cf4417c721df1292db20a4b5f555ab2d79a6092b104934b1ef51249c12",
+      "model": "15af73135de3b9783b37790c253303c954680751e71fc34b02ab9ab570d1a830",
+      "yaw": -2.079127417332414,
+      "view": "Brannan west of 318 (1231.19, 1407.37 m)",
+      "note": "Generic glazing replaced the garage and narrow blue entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br68a2",
+        "model": "fe1c8797a80e3517dab63b04b000091038fe604c95a1336c51516e747cc793a2",
+        "note": "Blue portal now separates gridded bays. Door depth still open."
+      }
+    },
+    {
+      "id": "0007711",
+      "segment": "3075000",
+      "baseline": "e324d0e6895f0c58ed88889f3d228112d40e3c02",
+      "source": "773e14427261e29af8204af9acec3d9992a3079077794da6fb96684b45b24ca1",
+      "date": "2025-08-18",
+      "photo": "3ce8824439dc60bb87bbd001834de8e6fcd9830608ab85fca13d05a14be62ccd",
+      "model": "e1fbf8d9bd1f6b27de4b70f22addb1a05a2278c7ac436117ac61e8e24ee56ad0",
+      "yaw": -2.4842135246370174,
+      "view": "Brannan west of 318 (1238.79, 1401.92 m)",
+      "note": "Generic glazing replaced the garage and narrow blue entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br68a3",
+        "model": "379208a441272513696342fcd4300346453f0fce5cce196d7422ad65df8dce51",
+        "note": "Blue entrance meets the gate. Check ivy."
+      }
+    },
+    {
+      "id": "0135574",
+      "segment": "3075000",
+      "baseline": "e324d0e6895f0c58ed88889f3d228112d40e3c02",
+      "source": "e00c1bcdd8cccae97348745bec96661a8d96d782198b75df32309519028203ce",
+      "date": "2025-08-18",
+      "photo": "607a5d0e73202889924ad329b92f88486f43d1250947982ed0d7dadcadb30270",
+      "model": "43a52c4785f5a72902e33d924d866d5ad19884eb36090b88e3eaf1c897f15fa1",
+      "yaw": -2.1054705017119923,
+      "view": "Brannan west of 318 (1243.88, 1398.26 m)",
+      "note": "A solid building filled the gated court.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-gate681",
+        "model": "7fd6e22aab5d35ec10ed8ed89084cdb8579069fccd9f1c558cad627f2ef995b0",
+        "note": "Open court replaces solid frontage. Verify gate graphics and planting."
+      }
+    },
+    {
+      "id": "0135574",
+      "segment": "3075000",
+      "baseline": "e324d0e6895f0c58ed88889f3d228112d40e3c02",
+      "source": "92c2e4fa1aaf5e2799108ac15faf857a9dbd1c9e0060a319015bbc476c73007a",
+      "date": "2025-08-18",
+      "photo": "e0cb414f1ee1e3db8de8470fddc590a36f03742567dd708448c6702a5456c9f2",
+      "model": "4ba82a4145c8bbe5835968a691a9b1179f9a8569c53979441830311b9b3b904c",
+      "yaw": -2.6330234481910986,
+      "view": "Brannan west of 318 (1249.06, 1394.61 m)",
+      "note": "A solid building filled the gated court.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-gate682",
+        "model": "86dab694c53356ff6a6b3426c90565df033711a759cdf8ae14127a3cc5af889c",
+        "note": "Rear roof set back. Check the side gap."
+      }
     }
   ]
 }
