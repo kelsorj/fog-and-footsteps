@@ -97,7 +97,7 @@ import { arcadePaving, openRoof } from './openRoofs'
 import { nineteenthPaving, nineteenthAprons } from './lincolnWest'
 import { fultonBuilding, fultonGround, fultonOpening } from './fulton'
 import { bridgeTheatre } from './bridgeTheatre'
-import { channelCorner } from './channelCorner'
+import { channelCorner, channelHotel } from './channelCorner'
 import { hasBowSteps, sunsetBows } from './sunsetBows'
 import { irvingCorner } from './irvingCorner'
 import { gableDrives, gableYards, hasSouthernGable, southernGables } from './southernGables'
@@ -2830,6 +2830,8 @@ export class CityWorld {
     this.buildings(key, data, near, b, block)
     if (key === '5_8') {
       const [footprint, patio] = channelCorner(b, near)
+      const hotel = channelHotel(b, near, block.owned)
+      if (near) block.colliders.push(this.player.wall(hotel, 0, 16.1))
       if (near) block.colliders.push(this.player.wall(footprint, 0, 23.45), this.player.wall(patio, 0, 5.1))
     }
     if (key === '-5_-3' || key === '-5_-4') block.colliders.push(...vanNessStops(b, z, near, near ? this.player : undefined))

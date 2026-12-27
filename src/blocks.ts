@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607032002',
+    image: 'lumaentry',
+    title: 'LUMA entrance on Channel',
+    note: 'The entrance canopy, patterned panels and lobby glazing replace the empty block. Artwork and street trees need review.',
+    walk: './#walk-1342_2181',
+    shot: '1466689944750080',
+  },
+  {
+    code: '060750607032002',
+    image: 'lumatower',
+    title: 'LUMA from Third Street',
+    note: 'The L-shaped tower and glass corner follow the laser roof sections. The rear wing remains open.',
+    walk: './#walk-1342_2181',
+    shot: '1863122414270455',
+  },
+  {
+    code: '060750607032002',
     image: 'channelcorner',
     title: 'Fourth and Channel storefronts',
     note: 'Restored the missing tan corner and red wing. Window spacing and signs remain approximate.',

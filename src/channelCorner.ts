@@ -1,5 +1,6 @@
 import { Wall, type Batch, type Point } from './geometry'
-import { rim, top } from './waterfrontGeometry'
+import type { MeshLambertMaterial } from 'three'
+import { artwork, rim, top } from './waterfrontGeometry'
 
 // USGS B23 roof returns in a frame parallel to Channel. Street elevations
 // from Mapillary 1877838562779980, 2057801044626213 and 1164963698798644.
@@ -70,4 +71,95 @@ export function channelCorner(b: Batch, near: boolean) {
   rim(b,penthouse,23.45,26.9,0x99948a)
   top(b,penthouse,26.9,0x747675)
   return [p, [point(-3.2,.2), point(0,.2), point(0,15.8), point(-3.2,15.8)]]
+}
+
+// Channel and Third. B23 elevations plus the two street-facing approaches.
+// One atlas for the perforated screens and the sign, owned by the tile.
+export function channelHotel(b: Batch, near: boolean, owned: MeshLambertMaterial[]) {
+  const base = [point(79,-1),point(137,-1),point(137,46),point(90,46),point(90,20),point(79,20)]
+  const tower = [point(93,0),point(131,0),point(131,8),point(137,8),
+    point(137,40),point(125,40),point(125,36),point(117,36),point(117,19),point(93,19)]
+  rim(b,base,0,16.1,0xbdbebd)
+  top(b,base,16.1,0xa4a6a6)
+  rim(b,tower,16.1,53,0xe2e0db)
+  top(b,tower,53,0x858983)
+  const cap = [point(94,9),point(136,9),point(136,18),point(126,18),point(126,35),point(117,35),point(117,18),point(94,18)]
+  rim(b,cap,53,58,0x9d9fa2)
+  top(b,cap,58,0x8d8f8f)
+  for (const [index, start] of tower.entries()) {
+    const w = new Wall(b,...start,...tower[(index+1)%tower.length])
+    const count = Math.max(1, Math.round(w.len/3.35))
+    const pitch = w.len/count
+    const glass = index === 1 || index === 2
+    for (let j=0; j<11; j++) {
+      const y = 16.1+j*3.34
+      if (near) w.face('flat',0xbebdb9,0,y,w.len,.08,.045)
+      for (let i=0; i<count; i++) {
+        const x = i*pitch
+        const inset = glass ? .04 : .52
+        const width = pitch-2*inset
+        w.face('flat',0x334451,x+inset,y+.32,width,glass ? 3.02 : 2.32,.06)
+        if (near) {
+          w.face('flat',glass ? 0x598493 : 0x57727f,x+inset+.1,y+.4,width-.2,1.9,.08)
+          w.face('flat',0x9aabb2,x+inset,y+.32,width,.09,.1)
+        }
+      }
+    }
+    if (index < 4) w.ledge(0xf1eee7,w.len/2,53,w.len,.36,.6,.2)
+  }
+  let atlas = ''
+  if (near && typeof document !== 'undefined') {
+    atlas = artwork(b,'channel-hotel',512,512,g => {
+      g.fillStyle='#ddddda'
+      g.fillRect(0,0,512,416)
+      g.fillStyle='#7c8389'
+      for (let j=0; j<23; j++) for (let i=0; i<28; i++) {
+        const x = 10+i*18+(j%2)*6, y = 10+j*18
+        g.beginPath()
+        for (let k=0; k<6; k++) {
+          const t = i+j+k*Math.PI/3
+          const r = 6.8+1.6*Math.cos(17*i+5*j+k)
+          g.lineTo(x+r*Math.cos(t),y+r*Math.sin(t))
+        }
+        g.closePath()
+        g.fill()
+      }
+      g.fillStyle='#ffffff'
+      g.font='64px Arial'
+      g.textAlign='center'
+      g.fillText('L U M A',256,492)
+    })
+    owned.push(b.materials[atlas] as MeshLambertMaterial)
+  }
+  for (const index of [0,1]) {
+    const w = new Wall(b,...base[index],...base[index+1])
+    const lo = index === 0 ? 0 : 15
+    const hi = index === 0 ? 34 : w.len
+    w.face('flat',0x375764,0,3.1,w.len,12.85,.07)
+    if (near) {
+      for (let y=4; y<16; y+=1.6) w.face('flat',0x809da2,0,y,w.len,.1,.09)
+      for (let x=0; x<w.len; x+=2.6) w.face('flat',0x202e34,x,3.1,.11,12.9,.1)
+    }
+    const pitch = (hi-lo)/3
+    for (let i=0; i<3; i++) {
+      const x = lo+i*pitch
+      w.ledge(0xd6d5ce,x+.2,9.5,.42,13,.52,.23)
+      if (atlas) w.face(atlas,0xffffff,x+.4,7.3,pitch-.4,8.4,.25,[0,.19,1,1])
+      else w.face('flat',0xbcbfbe,x+.4,7.3,pitch-.4,8.4,.25)
+    }
+    w.ledge(0xe3e1db,w.len/2,16,w.len,.36,.9,.32)
+    if (index === 0) {
+      w.face('flat',0x181d22,34,3.15,9,4.5,.14)
+      w.ledge(0xe6e5df,38.5,7.7,10,.32,3.2,1.55)
+      if (atlas) {
+        w.face(atlas,0xffffff,35.9,7.96,5.2,.92,3.04,[0,0,1,.18])
+        for (const u of [34,43]) w.ledge(0xc7c5be,u,5.4,.36,4.38,.65,.38)
+        w.face('flat',0x39444c,35,3.48,7,3.45,.17)
+        for (let j=0; j<4; j++) w.face('flat',0x52636a,35.1+j*1.72,3.53,1.62,2.71,.19)
+        for (const u of [38.36,38.64]) w.ledge(0xdddacb,u,4.8,.04,.86,.08,.25)
+        for (let j=0; j<6; j++) w.ledge(0x939693,38.5,7.49,9.3,.11,.09,.32+j*.48)
+      }
+    }
+  }
+  return base
 }
