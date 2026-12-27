@@ -87,9 +87,39 @@ function grade(t: Elevation, { field, creek }: WaterfrontData) {
     return inside(creek, x, z) ? -0.6 : y
   })
 }
+// Fourth Street, looking south from Berry (Mapillary 805302145264378).
+// Approximate the raised concrete weight, portal and side trusses in the
+// existing deck batch. Keep the track envelope clear under the weight.
+function fourthLift(b: Batch, w: Wall) {
+  const steel = 0x414849
+  const stone = 0xafa99d
+  w.ledge(stone, -19, 13.65, 4.4, 4.7, 11.6)
+  w.ledge(0x948f85, -19, 15.95, 4.7, 0.36, 11.9)
+  for (const u of [-21.1, -16.9]) {
+    w.ledge(steel, u, 11.15, 0.38, 0.36, 12.35)
+    for (const side of [-1, 1]) w.ledge(steel, u, 7.64, 0.42, 7.04, 0.38, side * 6)
+  }
+  for (const side of [-1, 1]) {
+    const d = side * 6
+    const beam = (a: number, h: number, z: number, top: number, width: number) =>
+      b.rod(steel, w.pt(a, h, d), w.pt(z, top, d), width, 'matte', 'box')
+    beam(-17, 11.1, -10, 4.6, 0.52)
+    beam(-21, 11.1, -11, 11.1, 0.44)
+    beam(-11, 11.1, -11, 4.6, 0.54)
+    beam(-11, 11.1, 14, 5.4, 0.36)
+    w.ledge(steel, 1.5, 4.55, 25, 0.65, 0.38, d)
+    for (let u = -11; u < 14; u += 5) {
+      const h = 11.1 - (u + 11) * 0.228
+      beam(u, h, u + 5, 4.6, 0.19)
+      beam(u + 5, h - 1.14, u + 5, 4.6, 0.22)
+    }
+  }
+}
+
 function bridgeDecks(b: Batch, walker: Walker) {
   for (const [i, c] of crossings.entries()) {
     const w = new Wall(b, c.x, c.z, c.x + c.dx, c.z + c.dz)
+    if (i === 1) fourthLift(b, w)
     const half = c.width / 2
     w.ledge(0x606965, 0, roadLevel - 0.59, c.length, 1.1, c.width)
     w.ledge(0x444449, 0, roadLevel - 0.05, c.length, 0.1, c.width - 5)

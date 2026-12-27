@@ -153,5 +153,5 @@ test('Fourth and Berry crossings span the four modeled approach widths', () => {
   const stripes = map.marks.filter(([a,b,c,d]) =>
     Math.hypot((a+c)/2-1092.17,(b+d)/2-1999.91)<18)
   const widths = stripes.map(([a,b,c,d]) => Math.round(Math.hypot(c-a,d-b)*10)).sort((a,b)=>a-b)
-  assert.deepEqual(widths,[90,108,126,174])
+  assert.deepEqual(widths,[108,126,174,175])
 })

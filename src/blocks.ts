@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607031002',
+    image: 'fourthlift',
+    title: 'Fourth Street bridge from Berry',
+    note: 'Concrete counterweight and steel frame added. Gatehouses and overhead wires remain open.',
+    walk: './#walk-1167_2097',
+    shot: '805302145264378',
+  },
+  {
+    code: '060750607031002',
+    image: 'fourthtruss',
+    title: 'Fourth Street looking north',
+    note: 'Steel trusses flank the tracks. Check the portal and rail clearances.',
+    walk: './#walk-1167_2097',
+    shot: '24326162507043907',
+  },
+  {
+    code: '060750607031002',
     image: 'berryfourth',
     title: 'Berry looking toward Fourth',
     note: 'Crosswalks reach the modeled curb edges. The rail deck and corner ramps need review.',

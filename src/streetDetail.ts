@@ -588,6 +588,16 @@ export class StreetDetail {
         for (const edge of secondEdges()) roads.push(['02Nd', 10, edge, 1, 'apron'])
       }
     }
+    // Fourth at Berry. The 17.5 m surveyed approach meets an 11.6 m
+    // roadway between the two 2.5 m walks on the moving span.
+    if (key === '4_7' || key === '4_8') {
+      const edge = (run: number, offset: number): Point =>
+        [1092.17 + 0.585 * run + 0.811 * offset, 1999.91 + 0.811 * run - 0.585 * offset]
+      for (const side of [-1, 1]) {
+        const d = 1.1 + side * 4.75
+        roads.push(['04Th', 8, [edge(0, d), edge(62, d), edge(85, 0.7 + side * 1.8)], 1, 'apron'])
+      }
+    }
     // Third retains the wider King approach up to the bridge taper.
     if (key === '5_7') {
       const edge = (run: number, offset: number): Point =>
