@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607032002',
+    image: 'channelcorner',
+    title: 'Fourth and Channel storefronts',
+    note: 'Restored the missing tan corner and red wing. Window spacing and signs remain approximate.',
+    walk: './#walk-1221_2169',
+    shot: '1877838562779980',
+  },
+  {
+    code: '060750607032002',
+    image: 'channelpatio',
+    title: 'Fourth Street patio',
+    note: 'Added the west frontage, timber screen and two shades. Check the rear courtyard.',
+    walk: './#walk-1221_2169',
+    shot: '1164963698798644',
+  },
+  {
+    code: '060750607032002',
     image: 'channelcurb',
     title: 'Channel south curb at Fourth',
     note: 'The south curb follows the laser profile and the two traffic paths now approach Fourth separately.',
