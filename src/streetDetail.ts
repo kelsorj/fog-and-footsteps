@@ -409,6 +409,13 @@ export class StreetDetail {
     // Tile membership and tree clearance still use the full pedestrian route.
     // All tiles sharing a corner must paint the same inset along each axis.
     data = nevadaCrossing(data)
+    // The north zebra is in the inventory but the east leg opened later.
+    // Mapillary 786175383946533 shows a zebra and no yellow centerline.
+    if (data.marks.some(m => m.join() === '1386.6,2086.9,1378.3,2086.3,0') &&
+        !data.marks.some(([x,z,u,v]) => Math.hypot((x+u)/2-1395, (z+v)/2-2096.3) < 4)) {
+      data = { ...data, marks: [...data.marks, [1395.49,2091.79,1394.75,2100.76,0]],
+        trims: { ...data.trims, [data.marks.length]: [0.3,0.3] } }
+    }
     for (const [index, original] of data.marks.entries()) {
       // The extra stripe runs lengthwise along the Oracle Park sidewalk.
       if (original.join() === '1514.5,1616,1525.2,1607.1,0') continue

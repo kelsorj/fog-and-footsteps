@@ -76,12 +76,16 @@ def bake(points, marks, city, ct, model, mt):
     # Retain source indices because the original trims are keyed by position.
     retired = [1514.5, 1616, 1525.2, 1607.1, 0]
     originals = [(i, m) for i, m in enumerate(source["marks"]) if m != retired]
-    # Replay only this known addition and its paint trims from nevadaCorner.ts.
-    # An extra or displaced mark anywhere else must still fail the strict zip.
-    nevada = [-1071.69, 5525.42, -1057.25, 5527.98, 1]
-    if len(marks) == len(originals) + 1 and marks[-1] == nevada:
-        source["trims"][str(len(source["marks"]))] = [2.65, 1.02]
-        originals.append((len(source["marks"]), nevada))
+    # Mirror the two camera-confirmed additions in StreetDetail order.
+    additions = [
+        ([-1071.69, 5525.42, -1057.25, 5527.98, 1], [2.65, 1.02]),
+        ([1395.49, 2091.79, 1394.75, 2100.76, 0], [0.3, 0.3]),
+    ]
+    for mark, trim in additions:
+        if len(marks) > len(originals) and marks[len(originals)] == mark:
+            index = len(originals) + 1  # include the retired stripe
+            source["trims"][str(index)] = trim
+            originals.append((index, mark))
     fitted = {
         tuple(a): (b, t)
         for file in ("src/junctionCrossings.json", "src/churchCrossings.json", "src/pacificCrossings.json")

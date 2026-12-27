@@ -33,9 +33,9 @@ test('Waterfront carriageways stay separate through Chestnut and Lombard on both
 })
 
 test('Mapped crossings persist at tile seams and contain no zero-length spans', () => {
-  // The south crossing at Powhattan and Nevada is registered at runtime.
+  // Nevada and Toni Stone each add a crossing at runtime.
   // The stray longitudinal stripe on the ballpark sidewalk is removed.
-  assert.equal(map.marks.length, data.marks.length)
+  assert.equal(map.marks.length, data.marks.length + 1)
   assert.ok(!map.marks.some((m) => m.join() === '1514.5,1616,1525.2,1607.1,0'))
   assert.ok(map.marks.some((m) => m.join() === '-1071.69,5525.42,-1057.25,5527.98,1'))
   assert.ok(map.marks.length > 10000)
@@ -1016,4 +1016,17 @@ test('Fourth at Bluxome and Townsend keeps station paving separate from car rout
     .map(([x,z,u,v])=>Math.hypot(u-x,v-z))
   assert.deepEqual(lengths(917.7,1757.47).map(Math.round),[15])
   assert.deepEqual(lengths(973.4,1834.76).map(Math.round).sort(),[18,18,19,23])
+})
+
+test('Third holds its width across Toni Stone and both zebras reach the curbs', () => {
+  const {roads, details} = tile('5_8')
+  const third = roads.filter(([name,,path]) => name === '03Rd' &&
+    path.some(([x,z]) => x === 1381.74 && z === 2095.19))
+  assert.deepEqual(third.map(r => r[1]), [18.28, 18.28])
+  for (const [x,z,width] of [[1382.45,2086.6,18.28],[1395.12,2096.28,9]]) {
+    const marks = details.paint.filter(([a,b,u,v]) => Math.hypot((a+u)/2-x,(b+v)/2-z)<1)
+    assert.equal(marks.length,1)
+    const [[a,b,u,v]] = marks
+    assert.ok(Math.abs(Math.hypot(a-u,b-v)-(width-0.6))<0.05)
+  }
 })

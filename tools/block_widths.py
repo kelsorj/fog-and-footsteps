@@ -138,6 +138,10 @@ def fits(curbs, roads, previous, buildings):
             if name == "Washington" and path == ((822.05, -299.8), (766.33, -299.49)):
                 continue
             span = measure(curbs, sh.LineString(path), width, buildings)
+            # Third continues at the Channel width past Toni Stone.
+            # Outer gutters are 8.6 m west and 9.7 m east of the axis.
+            if name == "03Rd" and path == ((1390.74, 1989.75), (1381.74, 2095.19)):
+                span = 18.28
             if span:
                 # Preserve walking space along the district lots outside
                 # this buildings index after realigning Powell at Clay.

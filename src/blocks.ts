@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607032002',
+    image: 'tonieast',
+    title: 'Third at Toni Stone',
+    note: 'Restored the east zebra and removed the yellow centerline. Verify the corner island.',
+    walk: './#walk-1384_2098',
+    shot: '786175383946533',
+  },
+  {
+    code: '060750607032002',
+    image: 'toninorth',
+    title: 'Third looking south',
+    note: 'The north crossing spans the full 18.28 m roadway.',
+    walk: './#walk-1384_2098',
+    shot: '1206444814572406',
+  },
+  {
+    code: '060750607032002',
     image: 'creekglass',
     title: 'Mission Creek glass bays',
     note: 'Two framed glass sections face the creek. The lower wing steps down west of the tower.',

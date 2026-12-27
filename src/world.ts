@@ -854,7 +854,7 @@ function groundTexture(
         continue
       }
       // Only simple spans get a center stripe. Routing endpoints are not crossings.
-      if (w < 8 || p.length > 3 || unstripedClarence(ax, az, bx, bz)) continue
+      if (w < 8 || p.length > 3 || (ax === 1462.34 && az === 2101.8 && bx === 1381.74 && bz === 2095.19) || unstripedClarence(ax, az, bx, bz)) continue
       const a = p[0],
         b = p[p.length - 1]
       if (Math.hypot(a[0] - b[0], a[1] - b[1]) < 34) continue

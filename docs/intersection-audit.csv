@@ -6655,7 +6655,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 30018000,ESSEX ST / HARRISON ST / I-80 E ON RAMP,1190.52,963.77,discrepancy,83.0,88.7,42.7,39.6,yes,1,0
 30019000,MISSION CREEK,704.17,2406.6,insufficient-game,47.0,0.0,,,unknown,0,0
 30020000,MISSION CREEK,936.77,2256.35,insufficient-game,26.5,0.0,,,unknown,0,0
-30021000,03RD ST,1390.74,1989.75,discrepancy,80.5,81.7,0.0,0.0,yes,1,0
+30021000,03RD ST,1390.74,1989.75,discrepancy,80.5,78.4,34.9,37.4,yes,1,0
 30023000,HYDE ST / TONQUIN ST,-734.58,-1968.49,partial,105.3,17.6,0.0,0.0,unknown,0,0
 30027000,HYDE ST,-734.42,-1486.72,discrepancy,97.8,79.5,72.1,89.2,unknown,0,0
 30028000,ALLEN ST / HYDE ST,-734.0,-952.69,discrepancy,130.1,96.0,74.8,100.0,unknown,0,0
