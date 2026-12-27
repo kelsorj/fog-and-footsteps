@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022009',
+    image: 'varneymural',
+    title: 'Brannan batting cage mural',
+    note: 'The shutter image now sits below two projecting red bays. Check trim and doorway depth.',
+    id: '0037428',
+    shot: '2434824853554418',
+  },
+  {
+    code: '060750615022009',
+    image: 'varneygrid',
+    title: 'Brannan warehouse glazing',
+    note: 'High metal windows continue to the end of the pale warehouse. Check door proportions and parapet relief.',
+    id: '0007166',
+    shot: '1419495929106447',
+  },
+  {
+    code: '060750615022009',
     image: 'varneyarches',
     title: 'Brannan west of Jack London',
     note: 'Two arches bookend the darker lower windows. Check the entrance trim and lettering.',

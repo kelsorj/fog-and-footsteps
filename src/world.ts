@@ -1126,7 +1126,12 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0x954c39, face.roof - face.bottom)
           return true
         }) : undefined) ??
-        brannanRow(batch, item, near, entry.owned) ??
+        brannanRow(batch, item, near, entry.owned, () => {
+          const key='0007166-3', face=faces[key]
+          if (!face || face.reviewed || face.photo!=='2434824853554418') return false
+          if (!batch.materials[key]) wallMaterial(batch,entry,key,face,0xb65349)
+          return true
+        }) ??
         townsendStore(batch, item, near, entry.owned) ??
         clarenceWarehouse(batch, item, near) ??
         townsendGarage(batch, item, near, entry.owned) ??

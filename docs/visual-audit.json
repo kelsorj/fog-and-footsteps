@@ -441870,6 +441870,78 @@
         "model": "71580a614ab5f26de789e0f99cbff6966200e2d9e11773838860913727133bf5",
         "note": "Side openings and ladder added. Check rear service bays."
       }
+    },
+    {
+      "id": "0037428",
+      "segment": "13180000",
+      "baseline": "7ca1303c3d5981f11a8a1fa56d9a49f1bb2dcc16",
+      "source": "bad18e9ce02f3e8d2d444d469df27677e7b439b5a8b7f0cd9486a18f2af64dbd",
+      "date": "2025-08-18",
+      "photo": "424049ba4c865eeb239a06623ad846f548b87660ad9cf54d57cf0581e4e98f63",
+      "model": "8415d98d0cfe9fb00b7c77b3d516f9f9430c19cf21f9782a6fd9a97ae9fbf8c5",
+      "yaw": -1.9267638168124932,
+      "view": "Brannan near Varney Place (1165.58, 1455.08 m)",
+      "note": "A pale extra floor replaced the two red bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br72a1",
+        "model": "2ed4a10df96b84df7b2a21eb0a5ea7bc28cdd94136a45c889dac59afa541aa5f",
+        "note": "Mural moved beneath two red bays. Check trim."
+      }
+    },
+    {
+      "id": "0037428",
+      "segment": "13180000",
+      "baseline": "7ca1303c3d5981f11a8a1fa56d9a49f1bb2dcc16",
+      "source": "fa4653395d1f83441d4346b7508ce8cd7d84d5fd105a1f6125b5a005b9d273a3",
+      "date": "2025-08-18",
+      "photo": "89c2b6ccdb5eb67142e808dcce6ca002dbcbbc07ddb1d7db1019c0e708946413",
+      "model": "4d25ee5639b45c0add27b2e32da0f0965e10a53e08a15583f0c29e2f9f7c78f0",
+      "yaw": -2.2966611808427757,
+      "view": "Brannan near Varney Place (1172.61, 1450 m)",
+      "note": "A pale extra floor replaced the two red bays.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br72a2",
+        "model": "07611ae943ff9e337a85833de8938dd78aa3bd274de4ff335596f32161f61a4f",
+        "note": "Red bays meet the arched neighbor. Check tree locations."
+      }
+    },
+    {
+      "id": "0007166",
+      "segment": "13180000",
+      "baseline": "7ca1303c3d5981f11a8a1fa56d9a49f1bb2dcc16",
+      "source": "088feb743e93b4719ab71c32d042ca9b94138fc787fc6ba62e03a4acf8f4749e",
+      "date": "2025-08-18",
+      "photo": "6fbff9a016756755d53d439cee9842e34c87f972d1183ba0d62cc7ac98595ac1",
+      "model": "d75dbdc51d4403d17e42186884dbdfb0d7c93bbe3ba0075f7a46c03e7e52c499",
+      "yaw": -1.7877359876616612,
+      "view": "Brannan near Varney Place (1151.59, 1465.28 m)",
+      "note": "The wall image included the neighboring mural instead of continuous warehouse windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br72b1",
+        "model": "b84b362706a12d2ad8ed6b984af70b95f01ccaa9d4ea15e9a9f2f76201d2803e",
+        "note": "Upper warehouse glazing restored. Check door proportions."
+      }
+    },
+    {
+      "id": "0007166",
+      "segment": "13180000",
+      "baseline": "7ca1303c3d5981f11a8a1fa56d9a49f1bb2dcc16",
+      "source": "81cda531bb18ae4835b9708b0d1c10ba5bb0f3e8c64204f39cd6e057f2779868",
+      "date": "2025-08-18",
+      "photo": "465d977456a88e4a1c06f2a7108f9c67d3b8ad097d39501d5db56b040042bcb4",
+      "model": "4db2ce2f742c39e73d3a1de9ab7a1d1014c57d6a0f2f194ae47fdec11647f7eb",
+      "yaw": -2.134888366803059,
+      "view": "Brannan near Varney Place (1158.57, 1460.19 m)",
+      "note": "The wall image included the neighboring mural instead of continuous warehouse windows.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br72b2",
+        "model": "141ac3069d0ebb1216dcc7867b16034f87833342a9b15323d91ef3929d057ac6",
+        "note": "Window grid stops before the painted shutter. Check parapet relief."
+      }
     }
   ]
 }

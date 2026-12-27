@@ -233,6 +233,7 @@ For each linked node, record the result of the visual corner and crossing review
 | 340 Brannan | 1,605 | 0 | Five views show the entrance and corner. Check alley base, sidewalk fixtures and crossing. |
 | Jack London Alley crossing | 1,605 | 0 | Four repeat views. Check curb ramps, signs and parking after narrowing the road. |
 | West corner of Jack London Alley | 1,605 | 0 | Five views show arches and the fire escape. Check service doors and street fixtures. |
+| Brannan mural and warehouse | 1,605 | 0 | Four matched views. Check mural edges, bay trim and warehouse entry. |
 
 ## Diller Building on Third
 

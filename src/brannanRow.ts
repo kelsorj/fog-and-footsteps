@@ -8,6 +8,8 @@ const iron = 0x34363c, brick = 0x914c41
 // August 2025 street views, with roof planes from the B23 laser survey.
 // Guard edge order because the two industrial entrances face opposite ways.
 const sites: Record<string, [number, number, number, number]> = {
+  '0007166':[3,1145.96,1455.84,16.64],
+  '0037428':[7,1161.37,1444.47,18.16],
   '0006271':[1,1167.32,1439.7,22.68],
   '0003676':[2,1194.91,1419.86,26.05],
   '0007711':[2,1218.73,1402.76,23.75],
@@ -42,7 +44,7 @@ function number(w: Wall, label: string, x: number, y: number, owned: MeshLambert
   w.face(key,0xffffff,x-0.54*size,y,1.08*size,0.54*size,offset,[0,0,1,1])
 }
 
-export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[], mural?: () => boolean) {
   const site = sites[lot.id]
   if (!site) return
   const [edge,x,z,top] = site, p = lot.p
@@ -52,6 +54,54 @@ export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLa
   const y = b.at(...point(w,w.len/2,0.35))
   const warehouse = lot.id==='0001461', office = lot.id==='0001639', east = lot.id==='0002014'
   const plaster = east ? 0x91897c : 0xbbc7c5
+  if (lot.id==='0037428') {
+    const red=0xb65349
+    const front = new Wall(b,...p[7],...p[0])
+    if (p.length!==12) return
+    shell(b,parts,p.slice(0,8),9,top,red)
+    const key='0007166-3'
+    // Only the red ground floor belongs here. Drop the car, adjacent
+    // warehouse and stone arch from the original rectified image.
+    if (near && mural?.()) {
+      front.face(key,0xffffff,0,10.62,front.len,3.63,0.05,[590/1192,1-373/435,1083/1192,1-138/435])
+    } else {
+      front.face('flat',iron,0.62,10.62,3.13,2.92,0.05)
+      front.face('flat',0x424e61,front.len-1.49,10.62,1.28,2.56,0.05)
+    }
+    for (const u of [front.len/4,3*front.len/4]) {
+      const corners=[point(front,u-1.54,0),point(front,u-0.68,1.08),
+        point(front,u+0.68,1.08),point(front,u+1.54,0)]
+      for (let j=0;j<3;j++) {
+        const face=new Wall(b,...corners[j],...corners[j+1])
+        face.face('flat',red,0,14.24,face.len,3.92,0.01)
+        face.face('flat',0xc3b9ac,0.15,15.04,face.len-0.3,2.01,0.03)
+        face.face('flat',0x87959e,0.21,15.11,face.len-0.42,1.87,0.05)
+        face.face('flat',iron,0.21,16.08,face.len-0.42,0.06,0.07)
+        face.ledge(red,face.len/2,14.31,face.len,0.14,0.19,0.06)
+      }
+      front.ledge(red,u,18.15,3.13,0.14,1.22,0.52)
+      front.ledge(red,u,14.27,3.13,0.13,1.22,0.52)
+    }
+    return recordProfile(lot,parts)
+  }
+  if (lot.id==='0007166') {
+    const plaster=0xcac1a8
+    shell(b,parts,p,9,14.82,plaster)
+    shell(b,parts,volume(w,w.len/2,-3,w.len,6,0,0).p,14.82,top,plaster)
+    shell(b,parts,volume(w,13.6,-10.1,9.65,8.2,0,0).p,14.82,16.5,plaster)
+    w.ledge(0x415549,w.len/2,11.08,w.len,0.13,0.18,0.09)
+    for (let j=0;j<5;j++) {
+      const x=0.56+j*3.56
+      grid(w,x,13.56,3.51,2.08,false)
+      if (near) {
+        for (let k=0;k<=7;k++) w.face('flat',0xbebcaf,x+k*0.5,13.56,0.045,2.08,0.13)
+        for (let k=1;k<4;k++) w.face('flat',0xbebcaf,x,13.56+k*0.52,3.51,0.04,0.14)
+      }
+      if (j) w.face('flat',iron,x+1.1,11.81,1.1,0.36,0.12)
+    }
+    grid(w,0.56,10.57,2.44,2.61,near)
+    return recordProfile(lot,parts)
+  }
   if (lot.id==='0006271') {
     const stucco=0xdddcd3, trim=0xbba991, frame=0x30383a
     shell(b,parts,p,9,top,stucco)

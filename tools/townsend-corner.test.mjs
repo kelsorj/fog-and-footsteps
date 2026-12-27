@@ -608,3 +608,19 @@ test('340 Brannan has a walkable recessed entrance with a solid pillar and plant
     for (const m of owned) m.dispose()
   }
 })
+
+test('Brannan mural belongs only to the narrow red frontage', () => {
+  const lots=JSON.parse(readFileSync('public/world/4_5.json')).b
+  for (const id of ['0037428','0007166']) {
+    const site=lots.find(v=>v.id===id)
+    for (const near of [true,false]) {
+      const b=batch()
+      const [main,...raised]=brannanRow(b,site,near,[],()=>true)
+      const red=id==='0037428'
+      assert.equal(main.top,red ? 18.16 : 14.82)
+      assert.equal(b.surfaces.has('0007166-3'),near && red)
+      if (!red) assert.equal(raised[0].top,16.64)
+      checkBudget(b,near ? 250 : 140,10)
+    }
+  }
+})
