@@ -202,6 +202,8 @@ export function lombardBeds(b: Batch, near: boolean, owned: Material[]) {
 // Hyde and Leavenworth views 1595204320876096 and 237643288386085.
 // Retain the surveyed outlines and roof heights. Window divisions are estimates.
 const paints: Record<string, number> = {
+  '0143888': 0xbfc3a2,
+  '0167721': 0xf6efde,
   '0123176': 0xd49372,
   '0147367': 0xe5d6b8,
   '0150764': 0xe8dcc3,
@@ -363,8 +365,8 @@ function leavenworthWall(b: Batch, parts: Part[], near: boolean) {
   wall.ledge(cream, 25.7, cap - 2.31, 3.45, 3.72, 0.28, -0.13)
   for (const offset of [-1.55, 1.55]) wall.ledge(cream, 25.7 + offset, cap - 2.55, 0.25, 4.18, 0.44, -0.02)
   for (const u of [1, 2.8, 4.5, 6.1, 7.9, 10, 22.3, 24, 25.7, 27.4, 28.4]) {
-    const y = u > 20 ? b.at(-596.6, -1249-u)+.66 : cap+.15
-    b.solid('crown', u%2<1?0x364c27:0x293f22,-596.96,y,-1249-u,2.1,2.32,2.85,u)
+    const y = u > 20 ? b.at(-596.6, -1249 - u) + 0.66 : cap + 0.15
+    b.solid('crown', u % 2 < 1 ? 0x364c27 : 0x293f22, -596.96, y, -1249 - u, 2.1, 2.32, 2.85, u)
     if (near && u < 11) b.solid('crown', 0x344524, -596.47, cap - 0.88, -1249 - u, 0.52, 2.61, 0.86, u)
   }
 }
@@ -375,6 +377,63 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
   const { p, base, top, id } = lot
   const north = p[0][1] < -1245
   const parts: Part[] = []
+  // The little garden garage has a shallow gable, not a second floor.
+  if (id === '0167721') {
+    const floor = b.at(-578.6, -1298.5)
+    const eave = floor + 2.68
+    shell(b, parts, p, base - 4, eave, paint)
+    const door = new Wall(b, ...p[2], ...p[3])
+    garage(door, door.len / 2, floor, 3.03, 0xeeeadd, false)
+    door.ledge(0x766353, door.len / 2, floor + 2.35, 3.12, 0.12, 0.16, 0.08)
+    for (const [i, j] of [
+      [2, 3],
+      [0, 1],
+    ]) {
+      b.triangle(
+        'flat',
+        paint,
+        [p[i][0], eave, p[i][1]],
+        [p[j][0], eave, p[j][1]],
+        [(p[i][0] + p[j][0]) / 2, eave + 0.46, (p[i][1] + p[j][1]) / 2],
+      )
+    }
+    for (const side of [-1, 1]) {
+      const z = -1298.44 + side * 1.98
+      const [a, c] = side < 0 ? [-578.86, -573.43] : [-573.43, -578.86]
+      b.quad('flat', 0x675d54, [a, eave, z], [a, eave + 0.5, -1298.44], [c, eave + 0.5, -1298.44], [c, eave, z])
+    }
+    for (const [start, end] of [
+      [-1306, -1300.24],
+      [-1296.7, -1289.1],
+    ]) {
+      const height = (z: number) => b.at(-578.52, z) + 1.44
+      b.quad(
+        'flat',
+        paint,
+        [-578.52, base - 4, start],
+        [-578.52, base - 4, end],
+        [-578.52, height(end), end],
+        [-578.52, height(start), start],
+      )
+      for (let z = start + 0.8; z < end; z += 1.7)
+        if (z > -1300.3 || z < -1304.4) b.solid('crown', 0x405524, -576.79, height(z) + 0.48, z, 3.2, 2.35, 3.2, z)
+    }
+    // Garden pavilion visible behind the downhill fence in 388057883400950.
+    const edge = (angle: number): [number, number, number] => [
+      -576.7 + 1.62 * Math.cos(angle),
+      floor + 2.42,
+      -1302.6 + 1.62 * Math.sin(angle),
+    ]
+    for (let i = 0; i < 8; i++) {
+      const a = edge((i * Math.PI) / 4),
+        c = edge(((i + 1) * Math.PI) / 4)
+      b.triangle('flat', 0x908a78, c, a, [-576.7, floor + 4.21, -1302.6])
+      const rail = new Wall(b, a[0], a[2], c[0], c[2])
+      rail.ledge(paint, 0, floor + 0.94, 0.11, 3, 0.11, 0)
+      rail.ledge(paint, rail.len / 2, floor + 2.4, rail.len, 0.13, 0.16, 0)
+    }
+    return recordProfile(lot, parts)
+  }
   shell(b, parts, p, base - 4, top, paint, 0x918678)
   const hyde = id === '0067998',
     foot = id === '0078342'
@@ -382,11 +441,11 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
     const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
     // Leavenworth east, Mapillary 175302525177658 and 155933517036666.
     // The street runs below the homes here. Keep the lower masonry blind.
-    if (id === '0123176' || id === '0147367' || id === '0150764' || id === '0143715') {
+    if (id === '0123176' || id === '0147367' || id === '0150764' || id === '0143715' || id === '0143888') {
       const corner = id === '0123176'
-      const front = i === (corner ? 3 : id === '0147367' ? 8 : 4)
+      const front = i === (corner ? 3 : id === '0147367' ? 8 : id === '0143888' ? 6 : 4)
       const cap = 57.8
-      if (front || (corner && i >= 4 && i <= 6)) {
+      if (front || (id === '0143888' && i === 4) || (corner && i >= 4 && i <= 6)) {
         w.face('flat', 0xb6aa96, -0.16, base - 4, w.len + 0.32, cap - base + 4, 0.035)
         w.ledge(0xd2c5ae, w.len / 2, cap, w.len, 0.17, 0.27, 0.06)
         if (near)
@@ -398,7 +457,7 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
         const count = Math.ceil(w.len / 4)
         for (let j = 0; j < count; j++)
           for (const y of [cap + 0.52, cap + 3.69])
-            windowPane(w, (j + 0.5) * w.len / count, y, 2.12, 1.87, 3, 0.04, 0xf9efdc)
+            windowPane(w, ((j + 0.5) * w.len) / count, y, 2.12, 1.87, 3, 0.04, 0xf9efdc)
         if (front && id === '0147367') {
           w.ledge(paint, 4.7, cap + 1.19, 1.52, 1.91, 0.84, 0.39)
           windowPane(w, 4.7, cap + 0.46, 1.36, 1.51, 2, 0.83, 0xf9efdc)
