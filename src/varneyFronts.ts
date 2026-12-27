@@ -7,6 +7,7 @@ import { artwork } from './waterfrontGeometry'
 // August 2025 Brannan panoramas and B23 roof planes. These three lots
 // are indexed to Varney Place even though their entrances face Brannan.
 export function varneyFronts(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+  if (lot.id==='0003446') return cornerLofts(b,lot,near)
   const hall=lot.id==='0033316', shop=lot.id==='0046862'
   if (!hall && !shop && lot.id!=='0007304') return
   const p=lot.p, i=hall ? 2 : shop ? 3 : 0
@@ -90,5 +91,41 @@ export function varneyFronts(b: Batch, lot: Building, near: boolean, owned: Mesh
       w.face(key,0xffffff,shop ? 0.87 : mid-0.42,shop ? 12.43 : 12.44,0.84,0.42,0.25,[0,0,1,1])
     }
   }
+  return recordProfile(lot,parts)
+}
+
+// Brannan and Third, from both public faces in the August 2025 panoramas.
+function cornerLofts(b: Batch, lot: Building, near: boolean) {
+  const p=lot.p, parts: Part[]=[]
+  if (p.length!==12 || p[11][0]!==1087.68) return
+  const sand=0xc5b99f, gold=0xc5a467, steel=0x384554
+  shell(b,parts,p,lot.base,lot.top,sand)
+  const glass=(w:Wall,x:number,y:number,width:number,h:number,n:number,door=false)=>{
+    w.face('flat',door ? 0x273039 : 0x8196a1,x,y,width,h,0.09)
+    if (!near) return
+    for(let i=0;i<=n;i++) w.face('flat',door ? steel : 0xc1c6c3,x+i*width/n,y,0.065,h,0.13)
+    const rows=door ? 5 : 3
+    for(let j=0;j<=rows;j++) w.face('flat',door ? steel : 0xc1c6c3,x,y+h*j/rows,width,0.06,0.14)
+  }
+  const front=new Wall(b,...p[11],...p[0])
+  const bay=front.len/6
+  for(let i=0;i<6;i++){
+    const x=i*bay
+    if(i>=4) front.face('flat',0x455970,x,14.6,bay,lot.top-14.6,0.03)
+    if (near) front.face('flat',gold,x,8.5,0.83,lot.top-8.5,0.06)
+    for(const y of [15,19]) glass(front,x+1.28,y,bay-1.84,3.2,4)
+    const garage=i===1 || i===4
+    if(garage) glass(front,x+0.94,lot.base,bay-1.1,11.78-lot.base,4,true)
+    glass(front,x+1.28,garage ? 12.6 : 10.4,bay-1.84,garage ? 1.32 : 3.43,4)
+  }
+  for(const i of [2,10]){
+    const side=new Wall(b,...p[i],...p[i+1])
+    for(const y of [10.4,15,19]) glass(side,1,y,side.len-2,3.2,6)
+    side.face('flat',gold,0,8.5,0.8,lot.top-8.5,0.05)
+  }
+  const entry=new Wall(b,...p[6],...p[7])
+  entry.face('flat',steel,0,8,entry.len,lot.top-8,0.04)
+  glass(entry,0.14,lot.base,entry.len-0.28,12.6-lot.base,2,true)
+  if (near) entry.ledge(steel,0,12.65,entry.len,0.21,1.22,0.06)
   return recordProfile(lot,parts)
 }

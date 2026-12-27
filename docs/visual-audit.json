@@ -442086,6 +442086,114 @@
         "model": "f5c23e057a4851c26cda8058241fb9679976b36f47dd6efdaa8fdc4b7a583f18",
         "note": "Gray entry and addresses restored. Check upper trim."
       }
+    },
+    {
+      "id": "0003446",
+      "segment": "13180000",
+      "baseline": "fc61772451b1aab1eb017dc51656e8a65e58d5a5",
+      "source": "d210190703a2a6a24c3ef506fa880193a96fffafba56db017bbaff51eb57af23",
+      "date": "2025-08-18",
+      "photo": "c880e8cbe98c562e7eff1caf1632c64550e6a86ceb869c13887716423bce46e9",
+      "model": "aa959b290811a3c0bada59362a23eb280a7c0a57bf5768ed616c6fab82529015",
+      "yaw": -2.603202520346583,
+      "view": "Brannan at Third (1117.99, 1489.81 m)",
+      "note": "Dark repeating brick bays in place of pale stucco and two garage openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br740",
+        "model": "544c64c7fb062194f766d4dd935cca59273c87db5301acd8f3e611c184872033",
+        "note": "Right garage and blue upper band added. Garage depth uncertain."
+      }
+    },
+    {
+      "id": "0003446",
+      "segment": "13180000",
+      "baseline": "fc61772451b1aab1eb017dc51656e8a65e58d5a5",
+      "source": "0d008751b7a98fafdcad5381de963f6cab8d36efa0769ac94a16d2c74baf4b0b",
+      "date": "2025-08-18",
+      "photo": "6f62d7c5b7c92e4e9542f9310df7aacade9dd04f085e548772871c5f39a69685",
+      "model": "3084e3bf892c9b219caa817dcf9b8ba49d4efcffa54fd1d2d2530e9f5deba0c2",
+      "yaw": -2.2186768223105076,
+      "view": "Brannan at Third (1110.06, 1495.57 m)",
+      "note": "Dark repeating brick bays in place of pale stucco and two garage openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br741",
+        "model": "a2b799c93bab3bd478a0e1d53198a9d65ecf5e4f609f17824f20323c78077aef",
+        "note": "Gold piers and broad upper panes replace brick. Curvature unresolved."
+      }
+    },
+    {
+      "id": "0003446",
+      "segment": "13180000",
+      "baseline": "fc61772451b1aab1eb017dc51656e8a65e58d5a5",
+      "source": "b21aa643faede061aa9b66c543246ccec92e1776b4d2df81cac517f1ce5ad9bc",
+      "date": "2025-08-18",
+      "photo": "7662a5ba5fdad1d80df6cc5ba4764fe3a1a44c85f55064100fe8036c45155599",
+      "model": "37a2947f87c3b63f4ed48152538ed6992a0ef1efb075758e65a83cf9aeb0a662",
+      "yaw": -1.955495832379406,
+      "view": "Brannan at Third (1104.84, 1499.33 m)",
+      "note": "Dark repeating brick bays in place of pale stucco and two garage openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br742",
+        "model": "15510db58f6b6691a6ca5e084e9e7ed41c2f0207d160b88248ada9dff21d6491",
+        "note": "Two garage bays separated by tall glazing. Tree locations unresolved."
+      }
+    },
+    {
+      "id": "0003446",
+      "segment": "13180000",
+      "baseline": "fc61772451b1aab1eb017dc51656e8a65e58d5a5",
+      "source": "17e14a2c0ef12f74f9a2a5aa7136992595fd1dd7297a99c31e4b392783bd178e",
+      "date": "2025-08-18",
+      "photo": "e736555ef6165e26049147486bd0c6daed8aa56bb24ba7cbbfce4867581f6422",
+      "model": "21f99ed95d855fe68f1e399137c19982f58385b5bc40b12e270bec22f06bc937",
+      "yaw": -1.6617426457017646,
+      "view": "Brannan at Third (1098.09, 1504.13 m)",
+      "note": "Dark repeating brick bays in place of pale stucco and two garage openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br743",
+        "model": "31cf1a36b5a7df59872bf7f93fbed6f70883e2d7b23ffe0aa0f2470b20e5baf6",
+        "note": "Low horizontal windows above garage. Utility box still absent."
+      }
+    },
+    {
+      "id": "0003446",
+      "segment": "13180000",
+      "baseline": "fc61772451b1aab1eb017dc51656e8a65e58d5a5",
+      "source": "c4c07fec9071e246a929124eb806bbedb45fac2b44f1f3f1785f1987bae8dbf9",
+      "date": "2025-08-18",
+      "photo": "9e7cbdb378f04f91d97dc16b91f1700686d92bc24fb6bc060cb866bc24ec56c3",
+      "model": "5c7e0653ee50e2f4b9e1451392d2e8a84436bd6362fc34a3538cdd9f6e615b98",
+      "yaw": -1.4822373385728398,
+      "view": "Brannan at Third (1092.79, 1507.64 m)",
+      "note": "Dark repeating brick bays in place of pale stucco and two garage openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br744",
+        "model": "678b45de49ca44fae99e12239e48b22ab1a457f52a6ec4d0edfa436879112237",
+        "note": "Pale corner and tall side glazing added. Check grade and signal."
+      }
+    },
+    {
+      "id": "0003446",
+      "segment": "13180000",
+      "baseline": "fc61772451b1aab1eb017dc51656e8a65e58d5a5",
+      "source": "26ef4c0d3b43071e956749931c5892e1ae0184741d0ba608e2af148dce365dda",
+      "date": "2025-08-20",
+      "photo": "7eeb845186826290c77d48b47adae1cb346cc4d78e1ebd123fd05fe88501ea03",
+      "model": "0851e1264d1f700179aecbf8340def6cac17e3b1aae3497fe6d24eaec874bb68",
+      "yaw": -0.4695805659825662,
+      "view": "Brannan at Third (1064.85, 1492 m)",
+      "note": "Dark repeating brick bays in place of pale stucco and two garage openings.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br745",
+        "model": "1346c1210c066653ab48821a212361f54a7db764c81c0d24193fe6c9d22e8f5d",
+        "note": "Dark central doorway between two window banks. Portal profile still approximate."
+      }
     }
   ]
 }

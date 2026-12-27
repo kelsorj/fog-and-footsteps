@@ -630,7 +630,7 @@ test('Varney Place lots have separate Brannan frontages and surveyed roof levels
   mockSigns(t)
   const lots=JSON.parse(readFileSync('public/world/4_5.json')).b
   const hallCount={'0007304':2,'0046862':1}
-  for(const [id,top] of Object.entries({'0007304':19.54,'0046862':16.72,'0033316':16.51})) {
+  for(const [id,top] of Object.entries({'0007304':19.54,'0046862':16.72,'0033316':16.51,'0003446':22.79})) {
     const site=lots.find(v=>v.id===id)
     assert.equal(varneyFronts(batch(),{...site,p:site.p.slice(1)},true,[]),undefined)
     for(const near of [true,false]) {

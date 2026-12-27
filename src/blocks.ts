@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022009',
+    image: 'varneygold',
+    title: 'Brannan garage bays',
+    note: 'Pale walls and gold piers divide two garage openings. Check window curvature and tree spacing.',
+    id: '0003446',
+    shot: '1292109875600779',
+  },
+  {
+    code: '060750615022009',
+    image: 'varneyentry',
+    title: 'Third Street entrance at Brannan',
+    note: 'A central portal flanked by glazing replaces the repeating brick bays. The canopy profile remains approximate.',
+    id: '0003446',
+    shot: '778513358210167',
+  },
+  {
+    code: '060750615022009',
     image: 'varneyhall',
     title: 'Warehouse beside 370 Brannan',
     note: 'The narrow entry sits below the high window grid. Check the parking meter and parapet.',
