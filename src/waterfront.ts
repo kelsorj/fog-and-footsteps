@@ -1,4 +1,5 @@
 import type { HarborTide } from './harborTide'
+import { toniFront } from './toniFronts'
 import { weillBuilding, weillId } from './ucsfWeill'
 import { onQuad, quadGrade } from './koretQuad'
 import * as T from 'three'
@@ -261,6 +262,14 @@ function missionBay(b: Batch, data: WaterfrontData, lots: Building[]) {
     // Glazed lobbies and vertical fins on the wider faces of the new blocks.
     for (let i = 0; i < p.length; i++) {
       const w = new Wall(b, ...p[i], ...p[(i + 1) % p.length])
+      // The corner footprints run clockwise in screen coordinates.
+      const north = id === 'osm-1311373439'
+      const podium = id === 'osm-1311373440' && i === 15
+      const south = id === 'osm-1204801750' && (i === 2 || i === 3)
+      if ((north && (i === 12 || i === 13)) || podium || south) {
+        toniFront(b, new Wall(b, ...p[(i+1)%p.length], ...p[i]), ground, roof, !south)
+        continue
+      }
       if (w.len < 12) continue
       w.ledge(0x273c47, w.len / 2, ground + 2.1, w.len - 0.1, 4.3, 0.38)
       w.ledge(0xddddd2, w.len / 2, ground + 4.45, w.len, 0.36, 1.8)

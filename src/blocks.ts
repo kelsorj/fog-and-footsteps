@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607032002',
+    image: 'toniboth',
+    title: 'Toni Stone storefronts',
+    note: 'Separate red and pale finishes flank the bike turn.',
+    walk: './#walk-1384_2098',
+    shot: '786175383946533',
+  },
+  {
+    code: '060750607032002',
+    image: 'tonired',
+    title: 'Third Street red corner',
+    note: 'Changed the window spacing and carried the red finish onto the north wing.',
+    walk: './#walk-1384_2098',
+    shot: '1125092782849925',
+  },
+  {
+    code: '060750607032002',
     image: 'toniturn',
     title: 'Toni Stone protected bike turn',
     note: 'Added the bike turn, separator and stop bar. Double yellow begins beyond the crossing.',
