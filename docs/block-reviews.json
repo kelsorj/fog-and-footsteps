@@ -698,8 +698,8 @@
   },
   "060750607032002": {
     "name": "Channel rail bend",
-    "checked": "Three street views and B23 profiles. Cleared the rail bend across two map tiles and extended the east crossing.",
-    "open": "Verify the south curb, median limits, transit paint, signals and missing corner buildings.",
+    "checked": "Three street views and B23 profiles. Cleared the rail bend across two map tiles and extended the east crossing. Realigned both traffic paths and the south curb with the B23 section at x 1235.",
+    "open": "Check the full curb returns, median limits, signals, transit paint and missing corner buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=2057801044626213"
   }
 }

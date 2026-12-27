@@ -44,6 +44,14 @@ for (const [name, width, path, span] of blockWidths.concat(lanes) as [string, nu
 // Route traffic between their surveyed centerlines, which run downstream
 // of the deck midpoint. Preserve both inventory IDs in the traffic bake.
 export const fourthOriginals = new Map<string, Point[]>()
+// Channel eastbound: retain the inventory endpoints and the Third Street
+// tangent, then follow the south gutter into Fourth instead of crossing
+// the opposite traffic stream. The two mouths share a logical node.
+const channelSource: Point[] = [[1374.2,2183.61],[1362.31,2189.67],[1246.84,2180.19],[1216.43,2183.66]]
+const channelPath: Point[] = [channelSource[0], channelSource[1], [1270,2182.09], [1235,2178.35], channelSource[3]]
+measured.set(['Channel', 9, ...channelSource].join(), ['Channel', 9, channelPath])
+fourthOriginals.set(channelPath.join(), channelSource)
+
 const fourthPivot: Point = [1165.59, 2097.99]
 const fourthRoutes: [Point, Point, Point[]][] = [
   [[1092.17, 1999.91], [1166.68, 2097.19], [[1092.17, 1999.91], [1120.43, 2035.67], [1147.72, 2072.8], fourthPivot]],

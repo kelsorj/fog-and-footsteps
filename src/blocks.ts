@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607032002',
+    image: 'channelcurb',
+    title: 'Channel south curb at Fourth',
+    note: 'The south curb follows the laser profile and the two traffic paths now approach Fourth separately.',
+    walk: './#walk-1221_2169',
+    shot: '2057801044626213',
+  },
+  {
+    code: '060750607032002',
     image: 'channelrail',
     title: 'Channel looking toward Fourth',
     note: 'Removed the sidewalk crossing the Muni tracks. The south curb needs more work.',

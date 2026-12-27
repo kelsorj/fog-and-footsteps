@@ -207,3 +207,16 @@ test('Channel rail bend stays clear of sidewalk on both sides of the tile bounda
     }
   }
 })
+
+test('Channel traffic stays on separate sides of the rail turn and meets the south gutter', () => {
+  const roads = read('world/car-roads')
+  const [east, west] = [19991101, 19991201].map(id => roads.find(r => r[0] === id))
+  assert.deepEqual(east[6].nodes[0], west[6].nodes[1])
+  assert.ok(east[3][0][1] - west[3].at(-1)[1] > 12)
+  assert.ok(east[6].stop[0] >= 16 && west[6].stop[1] >= 17)
+  const tile = map.tile('4_8', read('world/4_8').r)
+  const { positions, gutter } = curbMesh(1000, 2000, tile.roads, tile.details, () => {}, () => 0)
+  for (const z of [2161, 2182]) {
+    assert.ok(gutter.some(i => Math.abs(positions[3*i]-1235) < 1 && Math.abs(positions[3*i+2]-z) < 1))
+  }
+})
