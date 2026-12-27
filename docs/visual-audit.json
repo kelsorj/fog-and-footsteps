@@ -442390,7 +442390,133 @@
       "recheck": {
         "revision": "soma-secondtown-side760",
         "model": "32d1d6cad44856f35a17413b3c0661a51d5ce23efb7323cf0bb1b835e09b0b21",
-        "note": "Added Ritch balcony and side opening. Rail curvature and crossing length unresolved."
+        "note": "Added Ritch balcony and side opening. Rail curvature and curb geometry unresolved."
+      }
+    },
+    {
+      "id": "0001274",
+      "segment": "11039000",
+      "baseline": "849589262c47abd21d9a8c758baf8df936c4838f",
+      "source": "8aaa1e5c448e0234b2f27602e9d562801f3a9eeaed05a78e6c366094d8444f01",
+      "date": "2025-08-20",
+      "photo": "751fad3dcc64549dcc0eac70a03c8c33172b52190dc2784a3600d40cdaec5460",
+      "model": "2ba096315a8e419221d3c8692e0ea76350c77a3cc153eb9305ac803596b55452",
+      "yaw": 2.796391555461659,
+      "view": "Third near Brannan (1056.62, 1480.34 m)",
+      "note": "Green regular grid instead of brick lofts.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br77a0",
+        "model": "955783168b0ffb506f7a2a667a22d12665e658fdb7ca19c6cb8b108c4021751b",
+        "note": "Brick upper level and cream base added. Check fire escape details."
+      }
+    },
+    {
+      "id": "0001274",
+      "segment": "11039000",
+      "baseline": "849589262c47abd21d9a8c758baf8df936c4838f",
+      "source": "ea2869768c287796fd988ed7567219e8e58438c3bd8518bb9ae0d0af57195b66",
+      "date": "2025-08-20",
+      "photo": "dd9cf3f7616ba64478ff81da0789462bb52f828856e5bc42f6228960370d71f5",
+      "model": "570227fabc9bcc51c84548437f8231da959cf91872e46a4e72065b974319a67e",
+      "yaw": 2.5547099574701133,
+      "view": "Third near Brannan (1051.13, 1473.36 m)",
+      "note": "Green regular grid instead of brick lofts.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br77a1",
+        "model": "460f07470afc06b4888893f3ce9bbde6e1634b3e0ff39cd4906db76be67de621",
+        "note": "Ground vents and pilasters restored. Verify bay rhythm."
+      }
+    },
+    {
+      "id": "0001274",
+      "segment": "11039000",
+      "baseline": "849589262c47abd21d9a8c758baf8df936c4838f",
+      "source": "9ae653c4503614ec23ae1221d3b523769b3c711e8db62c8f239f389513dd1d4d",
+      "date": "2025-08-20",
+      "photo": "ad2c090bcb8d6f8c09c6a0ce647cf4bdb97846c57c63693b897d105875461ee5",
+      "model": "686d89970e7b98e9e1d781cdcd1a6a70977153b7d1e887dd9d553b6f2fdd1c4f",
+      "yaw": 2.1927234575051533,
+      "view": "Third near Brannan (1042.98, 1463.33 m)",
+      "note": "Green regular grid instead of brick lofts.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br77a2",
+        "model": "6bb9f50934e6d1312252ef3ab66c81d7012b15e314e7e9f3bb5a4f323f1d30c4",
+        "note": "Added entrance and landing. Sign and stair treads remain open."
+      }
+    },
+    {
+      "id": "0016827",
+      "segment": "177000",
+      "baseline": "849589262c47abd21d9a8c758baf8df936c4838f",
+      "source": "49f8fe987396610bc064d7ad0baed03bc07618a5010c0a02cd8cef6b3415b306",
+      "date": "2025-08-20",
+      "photo": "c3e4a83f77dc59459bfe3e02e48c8c813752c2a1c8f1aca48235138a5476188e",
+      "model": "05283eb3cc35bdaa567e2af673556dfda49f1e8cd1fa8181dc5698dc57655b40",
+      "yaw": 2.187917500567524,
+      "view": "Third near Brannan (1032.36, 1451 m)",
+      "note": "Missing charcoal storefront and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br77b1",
+        "model": "f91d1879d59228dbc6adf21398b429981fe347a11bbd8f4954c038c597c95aec",
+        "note": "Dark glazed storefront beside lofts. Tree obscures entrance."
+      }
+    },
+    {
+      "id": "0002778",
+      "segment": "11039000",
+      "baseline": "849589262c47abd21d9a8c758baf8df936c4838f",
+      "source": "49f8fe987396610bc064d7ad0baed03bc07618a5010c0a02cd8cef6b3415b306",
+      "date": "2025-08-20",
+      "photo": "b2745f06e12d3b0dd1aca1e2af797fb278df27668ac73953ecbb761299be2c22",
+      "model": "fd9fd9bea9f5afec9eca4a012204abcc666291faf42be0be0d68aa77bfe48803",
+      "yaw": 2.7771622413614394,
+      "view": "Third near Brannan (1032.36, 1451 m)",
+      "note": "Generic two-story windows instead of large industrial glazing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br77c0",
+        "model": "5ce2bdb54b7b016699e9cb53cb5c75e5fbca5ef77c9e126dbca83bfb68e141da",
+        "note": "Pale wall and industrial sash added. Check utility fixtures."
+      }
+    },
+    {
+      "id": "0002778",
+      "segment": "11039000",
+      "baseline": "849589262c47abd21d9a8c758baf8df936c4838f",
+      "source": "d41d07194394fc0076d8925fa20aaf5fd44a0382377918c4129d87c00c45632e",
+      "date": "2025-08-20",
+      "photo": "493cb968b9f462a90e1bf7b0f7365d7819e71b6608530cef7426934d86fd9db0",
+      "model": "29d34bd8717c17247719a45882f536e2df6da2d11bbf0720f8d98bb994e18ac2",
+      "yaw": 2.591582712231517,
+      "view": "Third near Brannan (1028.69, 1446.09 m)",
+      "note": "Generic two-story windows instead of large industrial glazing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br77c1",
+        "model": "bfd7bdede10b381deab5a1cda630a8e35265dea6ca0d6332a7b940aeb716c0db",
+        "note": "Tall central opening added. Gate depth unresolved."
+      }
+    },
+    {
+      "id": "0002778",
+      "segment": "11039000",
+      "baseline": "849589262c47abd21d9a8c758baf8df936c4838f",
+      "source": "b514a7627a1cae21524a0ef9fe3cdabf0eb9009aeb04be910ba7dc087223a7a3",
+      "date": "2025-08-20",
+      "photo": "b750245267528d6fde8f785f80de30a86ae583107e444dff5063c5a4331a90df",
+      "model": "c8d008e6fcf52afd555895f483337214fa0f243e6fdc113fb22e77361e12741e",
+      "yaw": 2.287393183695754,
+      "view": "Third near Brannan (1023.08, 1437.96 m)",
+      "note": "Generic two-story windows instead of large industrial glazing.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br77c2",
+        "model": "9113f811b922bc8b173884347403d16993b4ff18d25751206c532aa5352e839f",
+        "note": "Dark plinth and broad panes. Verify corner return."
       }
     }
   ]

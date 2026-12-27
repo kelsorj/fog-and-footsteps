@@ -237,7 +237,8 @@ For each linked node, record the result of the visual corner and crossing review
 | 370–380 Brannan | 1,605 | 0 | Eight views across three mapped lots. Check lintels, sidewalk fixtures and roof transition. |
 | Brannan and Third corner | 1,605 | 0 | Six comparisons. Two garages and side entrance corrected. Check canopy, grade and signal. |
 | Third, Brannan and Ritch | 1,605 | 0 | Five views of Kinoko and Divine Yoga Studio. Check doors, trees and crossing hardware. |
-| Brannan at Ritch | 1,605 | 0 | Six views across three navy fronts. Check rail curvature, setback and crossing lengths. |
+| Brannan at Ritch | 1,605 | 0 | Six views across three navy fronts. Check rail curvature, setback and curb geometry. |
+| Third near Brannan | 1,605 | 0 | Seven views across three buildings. All seven on the block have comparisons. Gate, signs and stairs remain open. |
 
 ## Diller Building on Third
 

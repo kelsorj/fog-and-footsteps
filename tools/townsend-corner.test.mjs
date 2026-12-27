@@ -672,3 +672,18 @@ test('Ritch corner preserves the higher middle roof without per-building texture
     }
   }
 })
+
+test('Third Street row separates brick lofts from two lower shop roofs',()=>{
+  const lots=JSON.parse(readFileSync('public/world/4_5.json')).b
+  for(const [id,top] of Object.entries({'0001274':18.4,'0016827':13.2,'0002778':13.4})){
+    const site=lots.find(v=>v.id===id)
+    for(const near of [true,false]){
+      const b=batch(), owned=[]
+      const [roof]=varneyFronts(b,site,near,owned)
+      assert.equal(roof.top,top)
+      assert.deepEqual(roof.p,site.p)
+      assert.equal(owned.length,0)
+      checkBudget(b,near ? 360 : 150,64)
+    }
+  }
+})
