@@ -324,3 +324,11 @@ test('Brannan parklet keeps both spaces clear while nearby parking remains avail
     assert.ok(!stations.has(station))
   }
 })
+
+test('the Brannan turn pocket and bicycle crossing stay clear of parking', () => {
+  const road = rows.find(([id]) => id === 3074000)
+  const flow = new CarFlow([road])
+  const { parked } = flow.tick(0.1,1282,1373,480,false,false,[],true)
+  assert.ok(parked.length > 0)
+  assert.ok(parked.every(car => car.id - road[0]*100003 > 0))
+})

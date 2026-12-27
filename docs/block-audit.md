@@ -225,6 +225,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Stanford glass corner | 1,605 | 0 | Five angles show the red bays and glazing. Check parklet, roof steps and crossing paint. |
 | Brannan parklet | 1,605 | 0 | Existing observation revisited. Check dimensions and end barriers. |
 | Brannan toward Second | 1,605 | 0 | Six views of red bays and raised base. Entrance depth and curb paint remain open. |
+| Second turn pocket | 1,605 | 0 | Three views rechecked. Arrow rows, curb, crossing and parking corrected. Verify taper and stop line. |
 
 ## Diller Building on Third
 

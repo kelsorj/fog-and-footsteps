@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022011',
+    image: 'brannanturn',
+    title: 'Brannan at Second',
+    note: 'Two arrows and the red curb mark the right turn. Parking stays clear of the bicycle lane.',
+    id: '0002332',
+    shot: '775716811649358',
+  },
+  {
+    code: '060750615022011',
+    image: 'brannancycle',
+    title: 'Brannan from Stanford',
+    note: 'The broken green crossing continues toward the bike lane. The taper is approximate.',
+    id: '0002332',
+    shot: '23967582996260044',
+  },
+  {
+    code: '060750615022011',
     image: 'brannanstone',
     title: 'Brannan entrance near Second',
     note: 'A stone frame and two lights mark the entry. The recess remains shallow.',

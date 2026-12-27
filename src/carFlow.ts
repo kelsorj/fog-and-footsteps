@@ -387,6 +387,8 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        // Eastbound Brannan has a bike lane and turn pocket at Second.
+        if (r.id === 3074000 && station < 0) continue
         // Keep car bodies clear of the two covered Brannan parklet bays.
         if (r.id === 3075000 && Math.abs(station + 380) < 65) continue
         // Reserve ±5 km of signed decimetres per block for stable collider IDs.

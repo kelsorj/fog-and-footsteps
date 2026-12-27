@@ -21,3 +21,21 @@ test('transit paint ends before the crossing and restores the canvas', () => {
   assert.ok(rects.every(([x,y,w,h])=>x>0 && y+h<=-11 && w>0 && h>0))
   assert.deepEqual(text,['ONLY','ONLY','ONLY'])
 })
+
+import { paintBrannanApproach } from '../src/brannanApproach.ts'
+
+test('Brannan cycle lane reaches the Second stop line between the two arrow rows', () => {
+  const lines=[], arrows=[], marks=[]
+  let depth=0
+  paintBrannanApproach({
+    save(){depth++},restore(){depth--},translate(){},rotate(){},
+    fillRect(...r){marks.push(r)},beginPath(){},moveTo(){},
+    lineTo(x,y){if(x===53) lines.push(y)},
+    quadraticCurveTo(x,y){arrows.push(y)},stroke(){},fill(){},
+  })
+  assert.equal(depth,0)
+  assert.deepEqual(lines,[4.19,6.13])
+  assert.equal(arrows.length,2)
+  assert.ok(arrows.every(y=>y>lines[1]))
+  assert.ok(marks.every(([x,y,w,h])=>x+w<56 && y+h<=9.52))
+})

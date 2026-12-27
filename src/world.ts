@@ -1,3 +1,4 @@
+import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
 import { obscuresThirdEntry, paintThirdTransit } from './thirdTransit'
@@ -874,6 +875,7 @@ function groundTexture(
     }
     paintCrossings(g, block.details)
     if (z === 1250 && (x === 1000 || x === 1250)) paintStanford(g)
+    if (x === 1250 && z === 1250) paintBrannanApproach(g)
     if (x === 1250 && (z === 1250 || z === 1500)) paintTownsend(g)
     g.lineCap = 'round'
     for (const { p, id } of block.b) {
