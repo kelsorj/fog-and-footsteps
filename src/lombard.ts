@@ -1,6 +1,8 @@
 import { Wall, type Batch, type Building } from './geometry'
 import { shell, bow, palm, garage, windowPane, type Part } from './houseDetails'
 import { recordProfile } from './surveyLevels'
+import { artwork } from './waterfrontGeometry'
+import type { Material } from 'three'
 import route from './lombardPath.json'
 
 // The brick run stops at the two crosswalks. Keep the joint texture on
@@ -40,9 +42,35 @@ export function lombardBrick(g: CanvasRenderingContext2D, near: boolean) {
   g.restore()
 }
 
+// Mapillary 237643288386085. Face uphill arrivals on Leavenworth.
+// The plate belongs to this streamed tile and unloads with it.
+function exitSign(b: Batch, owned: Material[]) {
+  const w = new Wall(b, -598.62, -1234.04, -598.62, -1235.04)
+  const y = b.at(w.x, w.z)
+  const key = artwork(b, 'lombardExit', 128, 128, g => {
+    g.fillStyle = '#f9f6eb'
+    g.fillRect(0, 0, 128, 128)
+    g.fillStyle = '#bf292d'
+    g.beginPath()
+    g.arc(64, 64, 62, 0, 2 * Math.PI)
+    g.fill()
+    g.fillStyle = '#fffdfa'
+    g.fillRect(11, 56, 106, 16)
+    g.textAlign = 'center'
+    g.font = 'bold 21px sans-serif'
+    g.fillText('DO NOT', 64, 44, 89)
+    g.fillText('ENTER', 64, 100, 86)
+  })
+  owned.push(b.materials[key])
+  b.post(0x767878, w.x, y - 0.15, w.z, 3.04, 0.066)
+  w.ledge(0x959794, 0, y + 2.62, 0.78, 0.78, 0.045, 0.055)
+  w.face(key, 0xffffff, -0.39, y + 2.23, 0.78, 0.78, 0.086)
+}
+
 // Rounded shrubs in the spaces between successive turns. Leave the stair
 // runs, the opening to Montclair and the inside of the bends clear.
-export function lombardBeds(b: Batch, near: boolean) {
+export function lombardBeds(b: Batch, near: boolean, owned: Material[]) {
+  if (near) exitSign(b, owned)
   if (near) stairs(b)
   palm(new Wall(b, -688, -1225, -683, -1225), 1, 0, 11)
   for (let x = -723; x < -600; x += 1.27)
@@ -123,6 +151,11 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
       windowPane(w, w.len / 2, top - 5.92, w.len - 0.48, 2.42, 10, 0.18)
     }
     const end = (hyde && w.dz > 0.9) || (foot && w.dz < -0.9)
+    if (foot && front) {
+      // Two narrow windows follow the dark garage along the stair frontage.
+      const floor = b.at(w.x, w.z)
+      if (near) for (const u of [4.92, 6.38]) windowPane(w, u, floor + 1.48, 0.48, 1.05, 2)
+    }
     const count = Math.max(1, Math.round(w.len / 3.8))
     const step = w.len / count
     for (let j = 0; j < count; j++) {
@@ -135,10 +168,16 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
       const faces = projecting
         ? bow(w, parts, u, step * 0.89, top - (garageBay ? 6.2 : 9.1), top - 0.26, paint)
         : []
+      if (foot && front && projecting) {
+        for (const f of faces) {
+          for (const y of [top - (garageBay ? 6.2 : 9.1), top - 3.23, top - 0.24])
+            f.ledge(0x42564b, f.len / 2, y, f.len + 0.07, 0.17, 0.24, 0.065)
+        }
+      }
       for (let floor = 0; floor < 3; floor++) {
         const y = top - 2.48 - floor * 2.96
         if (front && id === '0017533' && floor === 1) continue
-        if (floor === 2 && ((north && top - base < 12.35) || (j === 0 && (end || (foot && front))))) continue
+        if (floor === 2 && ((north && top - base < 12.35) || (garageBay || (j === 0 && end && !foot)))) continue
         if (!near) w.face('flat', 0x394752, u - step * 0.29, y, step * 0.58, 1.63, projecting ? 0.94 : 0.06)
         else if (projecting) {
           for (const f of faces) windowPane(f, f.len / 2, y, f.len * 0.94, 1.78, f.len > 1.5 ? 2 : 1)
@@ -147,7 +186,9 @@ export function lombardHouse(b: Batch, lot: Building, near: boolean) {
       if (near && !north && (front || end) && step > 3 && j === 0) {
         const [x, , z] = w.pt(u, 0)
         const ground = b.at(x, z)
-        if (end || (foot && front)) garage(w, u, ground, step - 0.36, foot ? 0x686e69 : 0xdddcd6, true)
+        if (foot && end) continue
+        if (foot && front) garage(w, u, ground, step - 0.26, 0x46554d, false)
+        else if (end) garage(w, u, ground, step - 0.36, 0xdddcd6, true)
         else if (ground + 2.65 < top - 9) garage(w, u, ground, step - 0.36, 0xd5d2c6, true)
       }
     }

@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102011008',
+    image: 'lombexit',
+    title: 'Leavenworth exit at Lombard',
+    note: 'Added the no-entry sign, dark garage, green bay trim and narrow stair windows. Check the curb ramp and pole offset.',
+    walk: './#walk--590_-1235',
+    shot: '237643288386085',
+  },
+  {
+    code: '060750102011008',
     image: 'lombfoot',
     title: 'Lombard from Leavenworth',
     note: 'One brick lane winds uphill between planted beds and projecting bays.',

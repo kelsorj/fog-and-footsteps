@@ -2832,7 +2832,7 @@ export class CityWorld {
       block.colliders.push(...noriega.walls(b, x, z, near ? this.player : undefined))
     railDetails(b, this.railways, x, z)
     this.buildings(key, data, near, b, block)
-    if (key === '-3_-5') lombardBeds(b, near)
+    if (key === '-3_-5') lombardBeds(b, near, block.owned)
     if (key === '5_8') {
       const [footprint, patio] = channelCorner(b, near)
       const hotel = channelHotel(b, near, block.owned)
