@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, existsSync } from 'node:fs'
 import { StreetDetail } from '../src/streetDetail.ts'
-import { curbMesh } from '../src/curbs.ts'
+import { curbMesh, sidewalkStreet } from '../src/curbs.ts'
 const json = (path) => JSON.parse(readFileSync('public/' + path + '.json'))
 const data = json('world/street-detail')
 const atlas = json('transit/map')
@@ -976,4 +976,14 @@ test('Jack London at Brannan keeps the walking route but fits stripes inside the
   const span=([x,z,u,v])=>Math.hypot(u-x,v-z)
   assert.ok(span(details.marks[i])>8)
   assert.ok(span(details.paint[i])>5.7 && span(details.paint[i])<6.1)
+})
+
+test('Lusk keeps sidewalks on the narrow Clyde leg and no through car route', () => {
+  assert.ok(sidewalkStreet("Lusk",2.4))
+  const a=[1086.64,1753.02], bend=[1031.73,1676.67], b=[1063.97,1653.26]
+  for(const key of ['4_6','4_7']){
+    const roads=tile(key).roads.filter(r=>r[0]==='Lusk')
+    assert.deepEqual(roads,[['Lusk',5.5,[a,bend],1],['Lusk',2.4,[bend,b],1]])
+  }
+  assert.ok(!json('world/car-roads').some(r=>r[0]===8548000))
 })

@@ -491,6 +491,14 @@ export class StreetDetail {
       return true
     })
     for (const [i, [name, width, path]] of roads.entries()) {
+      // The city survey places the two curbs 2.7 and 2.8 m from the
+      // Townsend approach, then 1.2 m either side of the return to Clyde.
+      // Keep the bend shared, without a through car route into the passage.
+      if (name === 'Lusk' && width === 9 && path.join() === '1086.64,1753.02,1031.73,1676.67,1063.97,1653.26') {
+        roads[i] = [name, 5.5, [path[0], path[1]], 1]
+        roads.push([name, 2.4, [path[1], path[2]], 1])
+        continue
+      }
       // Only the two driveway mouths have curb returns. The continuous
       // nine-metre route used to send parked and moving cars through
       // the closed gate on Jackson. Keep the interior flush and off the

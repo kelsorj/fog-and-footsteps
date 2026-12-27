@@ -14,6 +14,8 @@ const unit = (x: number) => Math.max(0, Math.min(1, x))
 // promoting unrelated pedestrian paths or driveways to raised sidewalks.
 const narrowWalks = new Set(lanes.map(([name, , , span]) => name + ':' + span))
 
+narrowWalks.add('Lusk:2.4')
+
 export function sidewalkStreet(name: string, w: number) {
   // These lanes have two surveyed curbs despite the narrow pavement.
   if (name === 'Codman Pl' || name === 'Pratt' || name === 'Auburn' || name === 'Salmon' || name === 'Himmelmann') return true

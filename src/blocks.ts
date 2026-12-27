@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750180001005',
+    image: 'luskcurb',
+    title: 'Lusk Street from Townsend',
+    note: 'Surveyed curbs leave a 5.5 m approach and a 2.4 m passage toward Clyde. The former through car route is removed.',
+    id: '0003464',
+    shot: '1888545911692530',
+  },
+  {
+    code: '060750180001005',
     image: 'clydecrown',
     title: 'Townsend at Clyde',
     note: 'Green relief and a stepped crown restore the entrance. The last window repeats a complete bay from the same frontage.',
