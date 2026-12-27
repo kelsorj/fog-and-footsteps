@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607031002',
+    image: 'fourthsetback',
+    title: 'Fourth Street cabin setback',
+    note: 'The operator cabin and entrance move seven metres toward Berry with the frame.',
+    walk: './#walk-1142_2072',
+    shot: '2583346295336195',
+  },
+  {
+    code: '060750607031002',
+    image: 'fourthspan',
+    title: 'Fourth Street span width',
+    note: 'The wider portal and revised setback follow laser measurements. Check alignment with the rails.',
+    walk: './#walk-1142_2072',
+    shot: '805302145264378',
+  },
+  {
+    code: '060750607031002',
     image: 'fourthcabin',
     title: 'Fourth Street operator cabin',
     note: 'The raised windowed cabin has a creek platform and metal stairs. Position and scale remain approximate.',

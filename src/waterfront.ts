@@ -30,7 +30,7 @@ const inBounds = (x: number, z: number) =>
 // Local frame of each bascule span. Keep the ground under the deck wet.
 const crossings = [
   { x: 1380, z: 1941, angle: Math.atan2(82, 35), width: 23.2, length: 76 },
-  { x: 1167, z: 2097, angle: Math.atan2(47, 33), width: 16.6, length: 76 },
+  { x: 1167, z: 2097, angle: Math.atan2(47, 33), width: 19.4, length: 76 },
   // Islais Creek. The T runs on Third Street, west of the freight bridge.
   { x: 1122, z: 5197, angle: Math.atan2(67, -5.6), width: 29, length: 86 },
   { x: 1218, z: 5198, angle: Math.atan2(159, -13.2), width: 11, length: 172 },
@@ -90,13 +90,18 @@ function grade(t: Elevation, { field, creek }: WaterfrontData) {
 // Fourth Street, looking south from Berry (Mapillary 805302145264378).
 // Approximate the raised concrete weight, portal and side trusses in the
 // existing deck batch. Keep the track envelope clear under the weight.
+// USGS B23, local deck axis. Counterweight returns run from -29 to
+// -23 m. Keep the traffic and rail axis fixed until both are rechecked.
+const fourthShift = -7
+const fourthEntrance = -21.5 + fourthShift
+
 // Berry end, August 2025 panoramas 805302145264378 and 2583346295336195.
 // The operator cabin is on the upstream side. Both platforms sit outside
 // the through walks, with the creek railing interrupted at their entrances.
 function fourthHouses(b: Batch, w: Wall, walker: Walker) {
   const cream = 0xd6cebc, trim = 0xb8ad97, iron = 0x434848
   for (const side of [-1, 1]) {
-    const d = side * 10
+    const d = side * 11.4
     w.ledge(0x807a71, -19, 3.83, 7, 0.88, 3.6, d)
     walker.box(...w.pt(-19, 3.83, d), 7, 0.88, 3.6, w.yaw)
     for (const u of [-21.8, -16.2]) w.ledge(0x726f69, u, 1.25, 0.9, 4.4, 2.8, d)
@@ -129,18 +134,20 @@ function fourthHouses(b: Batch, w: Wall, walker: Walker) {
   }
 }
 
-function fourthLift(b: Batch, w: Wall, walker: Walker) {
+function fourthLift(b: Batch, deck: Wall, walker: Walker) {
+  const [x, , z] = deck.pt(fourthShift, 0)
+  const w = new Wall(b, x, z, x + deck.dx, z + deck.dz)
   fourthHouses(b, w, walker)
   const steel = 0x414849
   const stone = 0xafa99d
-  w.ledge(stone, -19, 13.65, 4.4, 4.7, 11.6)
-  w.ledge(0x948f85, -19, 15.95, 4.7, 0.36, 11.9)
-  for (const u of [-21.1, -16.9]) {
-    w.ledge(steel, u, 11.15, 0.38, 0.36, 12.35)
-    for (const side of [-1, 1]) w.ledge(steel, u, 7.64, 0.42, 7.04, 0.38, side * 6)
+  w.ledge(stone, -19, 13.65, 5.8, 4.7, 14.6)
+  w.ledge(0x948f85, -19, 15.95, 6, 0.36, 14.9)
+  for (const u of [-21.85, -16.15]) {
+    w.ledge(steel, u, 11.15, 0.38, 0.36, 15.1)
+    for (const side of [-1, 1]) w.ledge(steel, u, 7.64, 0.42, 7.04, 0.38, side * 7.4)
   }
   for (const side of [-1, 1]) {
-    const d = side * 6
+    const d = side * 7.4
     const beam = (a: number, h: number, z: number, top: number, width: number) =>
       b.rod(steel, w.pt(a, h, d), w.pt(z, top, d), width, 'matte', 'box')
     beam(-17, 11.1, -10, 4.6, 0.52)
@@ -174,11 +181,12 @@ function bridgeDecks(b: Batch, walker: Walker) {
         walker.box(...w.pt(u, 4.65, d), length, 1.2, 0.22, w.yaw)
       }
       if (i === 1) {
-        rail(-30.25, 15.5)
-        rail(8.75, 58.5)
+        const start = fourthEntrance - 1, end = fourthEntrance + 1
+        rail((start - c.length / 2) / 2, start + c.length / 2)
+        rail((end + c.length / 2) / 2, c.length / 2 - end)
       } else rail(0, c.length)
       for (let u = 1 - c.length / 2; u <= c.length / 2; u += 3) {
-        if (i !== 1 || Math.abs(u + 21.5) >= 1) w.ledge(0x506962, u, 4.68, 0.16, 1.12, 0.17, d)
+        if (i !== 1 || Math.abs(u - fourthEntrance) >= 1) w.ledge(0x506962, u, 4.68, 0.16, 1.12, 0.17, d)
       }
       if (i === 1) w.ledge(0xe2b156, 0, 4.14, c.length, 0.04, 0.11, side * 0.14)
     }
