@@ -40,6 +40,20 @@ for (const [name, width, path, span] of blockWidths.concat(lanes) as [string, nu
   measured.set([name, width, ...path].join(), [name, span, path])
 }
 
+// Fourth Street shares its moving span with the two Muni tracks.
+// Route traffic between their surveyed centerlines, which run downstream
+// of the deck midpoint. Preserve both inventory IDs in the traffic bake.
+export const fourthOriginals = new Map<string, Point[]>()
+const fourthPivot: Point = [1165.59, 2097.99]
+const fourthRoutes: [Point, Point, Point[]][] = [
+  [[1092.17, 1999.91], [1166.68, 2097.19], [[1092.17, 1999.91], [1120.43, 2035.67], [1147.72, 2072.8], fourthPivot]],
+  [[1166.68, 2097.19], [1198.45, 2141.16], [fourthPivot, [1181.34, 2120.15], [1198.45, 2141.16]]],
+]
+for (const [a, b, path] of fourthRoutes) {
+  measured.set(['04Th', 9, a, b].join(), ['04Th', 11.5, path])
+  fourthOriginals.set(path.join(), [a, b])
+}
+
 // Between 18th and 20th the city line on the park side includes the
 // embankment. The 2023 surface drops away east of the lamps on Church.
 // Share the shifted junctions with the side streets and the traffic bake.

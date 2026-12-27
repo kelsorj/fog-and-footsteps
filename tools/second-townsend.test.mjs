@@ -155,3 +155,19 @@ test('Fourth and Berry crossings span the four modeled approach widths', () => {
   const widths = stripes.map(([a,b,c,d]) => Math.round(Math.hypot(c-a,d-b)*10)).sort((a,b)=>a-b)
   assert.deepEqual(widths,[108,126,174,175])
 })
+
+test('Fourth traffic stays connected between the two Muni tracks over Mission Creek', () => {
+  const roads = read('world/car-roads')
+  const [north, south] = [270002, 271000].map(id => roads.find(r => r[0] === id)[3])
+  assert.deepEqual(north.at(-1), south[0])
+  assert.deepEqual(north[0], [1092.17, 1999.91])
+  assert.deepEqual(south.at(-1), [1198.45, 2141.16])
+  const tracks = read('world/railways').paths
+  const [a, b] = [52432935, 160313261].map(id => tracks.find(r => r[3] === id)[2])
+  const mid = (p, q) => p.map((n, i) => (n + q[i]) / 2)
+  const start = mid(a[0], b[1]), end = mid(a[1], b[0])
+  const dx = end[0] - start[0], dz = end[1] - start[1]
+  for (const [x, z] of [north.at(-2), south[0], south[1]]) {
+    assert.ok(Math.abs((x - start[0]) * dz - (z - start[1]) * dx) / Math.hypot(dx, dz) < 0.15)
+  }
+})

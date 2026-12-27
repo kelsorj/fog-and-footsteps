@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607031002',
+    image: 'fourthtrack',
+    title: 'Fourth Street rail clearance',
+    note: 'The deck and cabin move upstream to clear the rail corridor.',
+    walk: './#walk-1142_2072',
+    shot: '2583346295336195',
+  },
+  {
+    code: '060750607031002',
+    image: 'fourthaxis',
+    title: 'Mission Creek deck alignment',
+    note: 'The frame follows the measured midpoint. Traffic follows the offset tracks.',
+    walk: './#walk-1142_2072',
+    shot: '805302145264378',
+  },
+  {
+    code: '060750607031002',
     image: 'fourthsetback',
     title: 'Fourth Street cabin setback',
     note: 'The operator cabin and entrance move seven metres toward Berry with the frame.',

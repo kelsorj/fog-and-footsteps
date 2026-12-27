@@ -253,7 +253,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Fourth and King | 1,605 | 0 | Both curb checks pass. Verify platforms, signals and barriers. |
 | Third and King | 1,605 | 0 | Four views. Curbs pass. Verify platforms and signals. Third at Berry remains open. |
 | Third and Berry | 1,605 | 0 | Three street views. Curb inventory conflicts with elevation breaks. Both Berry crossings remain open for review. |
-| Fourth and Berry | 1,605 | 0 | Three crosswalks, wider approach, steelwork and two bridge houses. Revised setback and deck width from B23 profiles. Lateral alignment and station frontage remain open. |
+| Fourth and Berry | 1,605 | 0 | Three crosswalks, wider approach, steelwork and two bridge houses. Revised setback and deck width from B23 profiles. Deck and rail axes corrected separately. South approach and station frontage remain open. |
 
 ## Diller Building on Third
 

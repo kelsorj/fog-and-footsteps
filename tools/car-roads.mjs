@@ -2,7 +2,7 @@ import { parkingOffset, stanford } from '../src/secondStreet.ts'
 // Invoked by car_roads.py. Bake only streets surviving the same replacements
 // as the game. A signed decimetre is distance from the start, right (+) or left (-).
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
-import { churchOriginals, StreetDetail, dividedPavement, narrowStreetPaths } from '../src/streetDetail.ts'
+import { churchOriginals, fourthOriginals, StreetDetail, dividedPavement, narrowStreetPaths } from '../src/streetDetail.ts'
 import surveyed from '../src/carriageways.json' with { type: 'json' }
 import { openingTiles } from '../src/curbOpenings.ts'
 import curbFits from '../src/curbFits.json' with { type: 'json' }
@@ -16,7 +16,7 @@ for (const [p, ...row] of JSON.parse(readFileSync(0))) {
   if (!metadata.has(key)) metadata.set(key, [])
   metadata.get(key).push(row)
 }
-const originals = new Map(churchOriginals)
+const originals = new Map([...churchOriginals, ...fourthOriginals])
 const narrowed = narrowStreetPaths()
 for (const [, , a, b] of surveyed) {
   for (const [, path, , mid] of [a, b]) {

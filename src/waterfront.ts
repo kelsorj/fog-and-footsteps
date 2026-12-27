@@ -30,7 +30,7 @@ const inBounds = (x: number, z: number) =>
 // Local frame of each bascule span. Keep the ground under the deck wet.
 const crossings = [
   { x: 1380, z: 1941, angle: Math.atan2(82, 35), width: 23.2, length: 76 },
-  { x: 1167, z: 2097, angle: Math.atan2(47, 33), width: 19.4, length: 76 },
+  { x: 1164.22, z: 2098.95, angle: Math.atan2(47, 33), width: 19.4, length: 76 },
   // Islais Creek. The T runs on Third Street, west of the freight bridge.
   { x: 1122, z: 5197, angle: Math.atan2(67, -5.6), width: 29, length: 86 },
   { x: 1218, z: 5198, angle: Math.atan2(159, -13.2), width: 11, length: 172 },
@@ -91,7 +91,7 @@ function grade(t: Elevation, { field, creek }: WaterfrontData) {
 // Approximate the raised concrete weight, portal and side trusses in the
 // existing deck batch. Keep the track envelope clear under the weight.
 // USGS B23, local deck axis. Counterweight returns run from -29 to
-// -23 m. Keep the traffic and rail axis fixed until both are rechecked.
+// -23 m. The deck midpoint lies 3.4 m upstream of the old road axis.
 const fourthShift = -7
 const fourthEntrance = -21.5 + fourthShift
 
@@ -188,7 +188,7 @@ function bridgeDecks(b: Batch, walker: Walker) {
       for (let u = 1 - c.length / 2; u <= c.length / 2; u += 3) {
         if (i !== 1 || Math.abs(u - fourthEntrance) >= 1) w.ledge(0x506962, u, 4.68, 0.16, 1.12, 0.17, d)
       }
-      if (i === 1) w.ledge(0xe2b156, 0, 4.14, c.length, 0.04, 0.11, side * 0.14)
+      if (i === 1) w.ledge(0xe2b156, 0, 4.14, c.length, 0.04, 0.11, side * 0.14 - 1.7)
     }
   }
 }
