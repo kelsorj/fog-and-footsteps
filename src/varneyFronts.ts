@@ -7,6 +7,7 @@ import { artwork } from './waterfrontGeometry'
 // August 2025 Brannan panoramas and B23 roof planes. These three lots
 // are indexed to Varney Place even though their entrances face Brannan.
 export function varneyFronts(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+  if (lot.id==='0007274') return kinoko(b,lot,near,owned)
   if (lot.id==='0003446') return cornerLofts(b,lot,near)
   const hall=lot.id==='0033316', shop=lot.id==='0046862'
   if (!hall && !shop && lot.id!=='0007304') return
@@ -127,5 +128,54 @@ function cornerLofts(b: Batch, lot: Building, near: boolean) {
   entry.face('flat',steel,0,8,entry.len,lot.top-8,0.04)
   glass(entry,0.14,lot.base,entry.len-0.28,12.6-lot.base,2,true)
   if (near) entry.ledge(steel,0,12.65,entry.len,0.21,1.22,0.06)
+  return recordProfile(lot,parts)
+}
+
+// Third and Brannan, August 18 and 20, 2025. One sign atlas per near tile.
+function kinoko(b: Batch, lot: Building, near: boolean, owned: MeshLambertMaterial[]) {
+  const p=lot.p, parts: Part[]=[]
+  if (p.length!==10 || p[8][0]!==1048.51) return
+  const ink=0x17191f, trim=0xc9ced0
+  shell(b,parts,p,lot.base,lot.top,0xb9bfbd)
+  let sign=''
+  if (near) {
+    sign=artwork(b,'brannan-kinoko',512,128,g=>{
+      g.fillStyle='#17191f'
+      g.fillRect(0,0,512,128)
+      g.textAlign='center'
+      g.fillStyle='white'
+      g.font='bold 52px sans-serif'
+      g.fillText('kinoko',256,51)
+      g.font='bold 32px sans-serif'
+      g.fillText('DIVINE YOGA STUDIO',256,111)
+    })
+    owned.push(b.materials[sign] as MeshLambertMaterial)
+  }
+  for(const i of [8,9]){
+    const w=new Wall(b,...p[i],...p[(i+1)%10]), front=i===8
+    w.face('flat',0x69777e,0,lot.base,w.len,11.05-lot.base,0.03)
+    w.face('flat',ink,0,lot.base,w.len,7.96-lot.base,0.05)
+    for(const y of [10.96,14.5]) w.face('flat',ink,0,y,w.len,0.17,0.07)
+    const centers=front ? [1.92,5.86,10.05,13.09,15.8,18.48,21.63] : [2.18,5.67,9.28,13.27,17.1,21.26]
+    for(const [j,x] of centers.entries()){
+      const width=front && j>=3 && j<=5 ? 1.04 : 2.82
+      w.face('flat',0x87959e,x-width/2,12,width,1.65,0.06)
+      if(!near) continue
+      for(let k=0;k<=3;k++) w.face('flat',trim,x-width/2+k*width/3,12,0.05,1.65,0.09)
+      if(front && j<3) w.ledge(0x878a88,x+0.75,12,0.58,0.39,0.42,0.1)
+    }
+    if(front) w.face('flat',ink,0.38,lot.base,4.19,10.13-lot.base,0.1)
+    const bays=front ? [[5.72,1.2],[7,6.32],[13.55,4.5],[18.42,4.54]] : [[0.18,4.66],[5.1,4.72],[10,4.4],[14.7,4.2],[19.15,4.55]]
+    for(const [x,width] of bays){
+      const yoga=front && x===7, door=width<2 || (!front && x===10)
+      const y=door ? lot.base : 8.36
+      w.face('flat',trim,x+0.11,y,width-0.22,10.1-y,0.08)
+      w.face('flat',door ? 0x38474d : 0x253339,x+0.19,y+0.06,width-0.38,9.98-y,0.1)
+      if(yoga) for(const offset of [3,4.9]) w.face('flat',0x37464b,x+offset,lot.base,1.02,10-lot.base,0.14)
+      if(!near) continue
+      w.ledge(ink,x+width/2,10.435,width,0.95,0.84,0.45)
+      if(width>2 && (front || x<19)) w.face(sign,0xffffff,x,9.98,width,0.91,0.88,[0,yoga ? 0 : 0.5,1,yoga ? 0.5 : 1])
+    }
+  }
   return recordProfile(lot,parts)
 }

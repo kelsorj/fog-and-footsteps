@@ -442194,6 +442194,96 @@
         "model": "1346c1210c066653ab48821a212361f54a7db764c81c0d24193fe6c9d22e8f5d",
         "note": "Dark central doorway between two window banks. Portal profile still approximate."
       }
+    },
+    {
+      "id": "0007274",
+      "segment": "178000",
+      "baseline": "3d5826e7c81a196d1870c66e6e1b37617c9c6cd0",
+      "source": "196c81ab1a7e4b0978f160a34669cef3955a4531483ec4a4c3c459282df11313",
+      "date": "2025-08-20",
+      "photo": "5fa2c9cece1b7702e180233b1872a4e004eb2f4dbcf1d72c10c0d987fd6a3e8c",
+      "model": "9d4d645a7d84a02e22ebc765ffbd458b344e22b838e5bfe47a0d9ff8feaaeff5",
+      "yaw": 2.9791640295743687,
+      "view": "Brannan at Third (1074.65, 1506.39 m)",
+      "note": "Brick window grid obscures two distinct retail fronts and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br750",
+        "model": "8bfe716ef69ec55ead9ba4819e60421e934e5c86ba27ae1f0b19d97342bcb44a",
+        "note": "Third awnings and pale upper story. Check tree alignment and side tenant."
+      }
+    },
+    {
+      "id": "0007274",
+      "segment": "178000",
+      "baseline": "3d5826e7c81a196d1870c66e6e1b37617c9c6cd0",
+      "source": "0deefd288366fb68640326ac0ae226f9541ff456b0d889e7c868260dbedbb0af",
+      "date": "2025-08-20",
+      "photo": "67864ec4e6f765365a6df30dc89704f71fa43b772bbb7462df8cb7be3330ce47",
+      "model": "10ab3650fee1119017ec621f99ee98fb5f19180bcbea382b41bc3e7a6b69ceba",
+      "yaw": 3.111405234836987,
+      "view": "Brannan at Third (1076.68, 1509.39 m)",
+      "note": "Brick window grid obscures two distinct retail fronts and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br752",
+        "model": "a07596a60ec4ff5fc01370861df6995d580a050ce45aeda993f42458ee85e730",
+        "note": "Storefront wraps the corner. Verify signal and ramp positions."
+      }
+    },
+    {
+      "id": "0007274",
+      "segment": "178000",
+      "baseline": "3d5826e7c81a196d1870c66e6e1b37617c9c6cd0",
+      "source": "a8842a49a9c863822df1b289c42bbf72cbd9e420f1d3a3fcf9f0daa4de4d53a8",
+      "date": "2025-08-18",
+      "photo": "c23257d40716c04f7ed34ccf0a4d2f1fcde194dcfbd1f12e9703bbf4adce1c08",
+      "model": "0e326e42385428dbb1890d6ed1e5aaeaf49b71e3334687a807d64a69e3f95d2f",
+      "yaw": -2.431968253148291,
+      "view": "Brannan at Third (1067.79, 1523.92 m)",
+      "note": "Brick window grid obscures two distinct retail fronts and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br753",
+        "model": "6ad3a4bf3d5da4213364e9cd1cc433ecad57f6f62674766416baed22bcdc0710",
+        "note": "Dark band and narrow upstairs windows. Check utility lines."
+      }
+    },
+    {
+      "id": "0007274",
+      "segment": "178000",
+      "baseline": "3d5826e7c81a196d1870c66e6e1b37617c9c6cd0",
+      "source": "f0daa488cb5184616edae60c276aee90e2036245dc3efbbd1614485d98f78f59",
+      "date": "2025-08-18",
+      "photo": "6a14d4c08a91b93445a9b9108e67a04f379c07c53ef7aad8be35a68152046f90",
+      "model": "e6998e66fdea624b0a80b72e4da23c4b3b87d2e976d70b62cc94d5983b7fef03",
+      "yaw": -1.8944044852079842,
+      "view": "Brannan at Third (1058.55, 1530.42 m)",
+      "note": "Brick window grid obscures two distinct retail fronts and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br754",
+        "model": "aa2afa02df2ffd4aaa1fb06b32e2f576c179acde73ce641e17c70249028b2ce3",
+        "note": "Studio and adjoining store separated. Door numbers and recesses unresolved."
+      }
+    },
+    {
+      "id": "0007274",
+      "segment": "178000",
+      "baseline": "3d5826e7c81a196d1870c66e6e1b37617c9c6cd0",
+      "source": "41a2cb9b7cb3e274480028a7e2e1ebbe9d9593eb9186aeb8033f9dd242a2e36f",
+      "date": "2025-08-18",
+      "photo": "3f84c3568f89c14d7ab235fa2513a1b37220564a56d11a6ba2c595bbaa96ba27",
+      "model": "8edcfc6cf99bfd8b79c14799173ee886297042144d4a5be35f83a9c569a906d9",
+      "yaw": -1.5780810478068694,
+      "view": "Brannan at Third (1051.93, 1534.98 m)",
+      "note": "Brick window grid obscures two distinct retail fronts and garage.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br755",
+        "model": "3efbc174c9f8d863c053cec5cace8e629750a70c0873b8d7dbb66f9d20fd6b5f",
+        "note": "Garage and separate door at west. Check grade."
+      }
     }
   ]
 }

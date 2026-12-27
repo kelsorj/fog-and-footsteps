@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750180001000',
+    image: 'brannanyoga',
+    title: 'Divine Yoga Studio on Brannan',
+    note: 'The garage and two storefronts replace the dark brick wall. Door recesses remain approximate.',
+    id: '0007274',
+    shot: '819209117341266',
+  },
+  {
+    code: '060750180001000',
+    image: 'thirdkinoko',
+    title: 'Kinoko at Third and Brannan',
+    note: 'Awnings continue around the corner. Check the far tenant and corner signal.',
+    id: '0007274',
+    shot: '552226511249721',
+  },
+  {
     code: '060750615022009',
     image: 'varneygold',
     title: 'Brannan garage bays',

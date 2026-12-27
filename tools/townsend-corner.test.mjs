@@ -644,3 +644,17 @@ test('Varney Place lots have separate Brannan frontages and surveyed roof levels
     }
   }
 })
+
+test('Third and Brannan shops share one near atlas and no far textures', t => {
+  mockSigns(t)
+  const site=JSON.parse(readFileSync('public/world/4_6.json')).b.find(v=>v.id==='0007274')
+  for(const near of [true,false]) {
+    const b=batch(), owned=[]
+    const [roof]=varneyFronts(b,site,near,owned)
+    assert.equal(roof.top,site.top)
+    assert.deepEqual(roof.p,site.p)
+    assert.equal(owned.length,near ? 1 : 0)
+    checkBudget(b,near ? 280 : 140,14)
+    for(const m of owned) m.dispose()
+  }
+})
