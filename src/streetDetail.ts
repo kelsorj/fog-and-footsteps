@@ -857,6 +857,9 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
     // parked cars follow the spacing visible in panorama 343377941399067.
     if (Math.abs(centerX + 859.73) < 0.1 && Math.abs(centerZ - 5345.91) < 0.1) {
       for (let i = 0; i < 9; i++) g.fillRect(i * (length - 0.62) / 8, -1.49, 0.62, 2.98)
+    } else if (Math.hypot(centerX - 1395.12, centerZ - 2096.28) < 0.15) {
+      // Six widely separated bars at the Toni Stone stop line.
+      for (let i = 0; i < 6; i++) g.fillRect(i * (length - 0.6) / 5, -1.5, 0.6, 3)
     } else if (acrossChurch || across19th) {
       const bars = acrossChurch ? 6 : 7
       for (let i = 0; i < bars; i++) g.fillRect(i * (length - 0.58) / (bars - 1), -1.49, 0.58, 2.98)

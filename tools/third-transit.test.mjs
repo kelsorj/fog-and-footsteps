@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { obscuresThirdEntry, paintThirdTransit } from '../src/thirdTransit.ts'
+import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from '../src/thirdTransit.ts'
 
 test('Third industrial frontage excludes only the four surveyed tree positions', () => {
   for (const p of [[1172.5,1619.2],[1162.4,1605.2],[1157.8,1599.2],[1167,1612.6]]) {
@@ -38,4 +38,21 @@ test('Brannan cycle lane reaches the Second stop line between the two arrow rows
   assert.equal(arrows.length,2)
   assert.ok(arrows.every(y=>y>lines[1]))
   assert.ok(marks.every(([x,y,w,h])=>x+w<56 && y+h<=9.52))
+})
+
+test('Toni Stone leaves the zebra clear and frames the turn with two posts', () => {
+  const bars = [], posts = [], pieces = []
+  let depth = 0
+  paintToniStone({
+    save() { depth++ }, restore() { depth-- }, rotate() {}, translate() {},
+    beginPath() {}, moveTo() {}, quadraticCurveTo() {}, stroke() {},
+    fillRect(...args) { if (this.fillStyle === '#d9a33e') bars.push(args) },
+  })
+  assert.equal(depth, 0)
+  assert.equal(bars.length, 2)
+  assert.ok(bars.every(([x,,width]) => x > 15 && x + width < 70))
+  toniIsland({at: () => 3, post: (...p) => posts.push(p), box: (...p) => pieces.push(p)})
+  assert.equal(posts.length, 2)
+  assert.equal(pieces.length, 4)
+  assert.ok(pieces.every(([,x,y,z]) => x < 1394 && y > 3 && z > 2088))
 })

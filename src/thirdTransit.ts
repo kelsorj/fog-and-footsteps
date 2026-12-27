@@ -33,3 +33,46 @@ export function paintThirdTransit(g: CanvasRenderingContext2D) {
   }
   g.restore()
 }
+
+// Third and Toni Stone, August 2025 (786175383946533, 1206444814572406).
+// Local axes follow the east arm and Third southbound, in metres.
+const turn = Math.atan2(6.61, 80.6)
+export function paintToniStone(g: CanvasRenderingContext2D) {
+  g.save()
+  g.translate(1381.74, 2095.19)
+  g.rotate(turn)
+  g.fillStyle = '#d9a33e'
+  for (const z of [-0.21, 0.07]) g.fillRect(17, z, 49, 0.14)
+  g.fillStyle = '#ece9dd'
+  g.fillRect(16.8, -4.5, 0.3, 4.5)
+  g.fillRect(16.9, -3.13, 36, 0.14)
+  g.fillRect(8.55, -28, 0.14, 17.8)
+  g.fillRect(6.4, -28, 0.14, 17.8)
+  g.fillStyle = '#509960'
+  g.fillRect(17.1, -4.46, 9, 1.3)
+  g.fillRect(6.6, -16, 1.88, 5.8)
+  g.beginPath()
+  g.moveTo(7.65, -6.72)
+  g.quadraticCurveTo(8.1, -4.04, 11.45, -3.78)
+  g.strokeStyle = '#549654'
+  g.lineWidth = 1.25
+  g.stroke()
+  g.restore()
+}
+
+export function toniIsland(b: import('./geometry').Batch) {
+  const local = (u: number, v: number) => [
+    1381.74 + u*Math.cos(turn) - v*Math.sin(turn),
+    2095.19 + u*Math.sin(turn) + v*Math.cos(turn),
+  ]
+  const edge = [[6.68,-6.46],[7.25,-4.96],[8.34,-3.8],[9.78,-3.14],[11.35,-2.98]]
+  for (const [i, [u,v]] of edge.entries()) {
+    const [x,z] = local(u,v)
+    const y = b.at(x,z)
+    if (!i || i === edge.length-1) b.post(0xe5e1d7,x,y+0.16,z,0.82,0.09)
+    if (!i) continue
+    const [a,c] = local(...edge[i-1] as [number,number])
+    b.box(0xb9b7ae,(a+x)/2,(y+b.at(a,c))/2+0.06,(c+z)/2,
+      Math.hypot(x-a,z-c)+0.08,0.21,0.42,Math.atan2(c-z,x-a))
+  }
+}

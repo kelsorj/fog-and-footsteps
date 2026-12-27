@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607032002',
+    image: 'toniturn',
+    title: 'Toni Stone protected bike turn',
+    note: 'Added the bike turn, separator and stop bar. Double yellow begins beyond the crossing.',
+    walk: './#walk-1384_2098',
+    shot: '786175383946533',
+  },
+  {
+    code: '060750607032002',
     image: 'tonieast',
     title: 'Third at Toni Stone',
     note: 'Restored the east zebra and removed the yellow centerline. Verify the corner island.',

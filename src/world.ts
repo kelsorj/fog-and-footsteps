@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { obscuresThirdEntry, paintThirdTransit } from './thirdTransit'
+import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
 import { hotelPlan, paintThirdTownsend, thirdTownsend, townsendGarage } from './thirdTownsend'
@@ -889,6 +889,7 @@ function groundTexture(
       g.fillText('STOP',0,0)
       g.restore()
     }
+    if (x === 1250 && z === 2000) paintToniStone(g)
     paintCrossings(g, block.details)
     if (z === 1250 && (x === 1000 || x === 1250)) paintStanford(g)
     if (x === 1250 && z === 1250) paintBrannanApproach(g)
@@ -2831,6 +2832,7 @@ export class CityWorld {
     if (key === '5_8') {
       const [footprint, patio] = channelCorner(b, near)
       const hotel = channelHotel(b, near, block.owned)
+      if (near) toniIsland(b)
       const residences = thirdResidences(b, near)
       if (near) for (const { p, roof } of residences) block.colliders.push(this.player.wall(p, 0, roof))
       if (near) block.colliders.push(this.player.wall(hotel, 0, 16.1))
