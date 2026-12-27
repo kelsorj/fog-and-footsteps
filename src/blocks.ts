@@ -20,9 +20,25 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607031002',
+    image: 'fourthcabin',
+    title: 'Fourth Street operator cabin',
+    note: 'The raised windowed cabin has a creek platform and metal stairs. Position and scale remain approximate.',
+    walk: './#walk-1142_2072',
+    shot: '2583346295336195',
+  },
+  {
+    code: '060750607031002',
+    image: 'fourthhouses',
+    title: 'Fourth Street bridge houses',
+    note: 'The low house and raised cabin now flank the steel portal. Check setback against the approach.',
+    walk: './#walk-1142_2072',
+    shot: '805302145264378',
+  },
+  {
+    code: '060750607031002',
     image: 'fourthlift',
     title: 'Fourth Street bridge from Berry',
-    note: 'Concrete counterweight and steel frame added. Gatehouses and overhead wires remain open.',
+    note: 'Concrete counterweight and steel frame added. Gatehouses added in a later pass. Overhead wires remain open.',
     walk: './#walk-1167_2097',
     shot: '805302145264378',
   },

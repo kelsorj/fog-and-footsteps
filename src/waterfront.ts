@@ -90,7 +90,47 @@ function grade(t: Elevation, { field, creek }: WaterfrontData) {
 // Fourth Street, looking south from Berry (Mapillary 805302145264378).
 // Approximate the raised concrete weight, portal and side trusses in the
 // existing deck batch. Keep the track envelope clear under the weight.
-function fourthLift(b: Batch, w: Wall) {
+// Berry end, August 2025 panoramas 805302145264378 and 2583346295336195.
+// The operator cabin is on the upstream side. Both platforms sit outside
+// the through walks, with the creek railing interrupted at their entrances.
+function fourthHouses(b: Batch, w: Wall, walker: Walker) {
+  const cream = 0xd6cebc, trim = 0xb8ad97, iron = 0x434848
+  for (const side of [-1, 1]) {
+    const d = side * 10
+    w.ledge(0x807a71, -19, 3.83, 7, 0.88, 3.6, d)
+    walker.box(...w.pt(-19, 3.83, d), 7, 0.88, 3.6, w.yaw)
+    for (const u of [-21.8, -16.2]) w.ledge(0x726f69, u, 1.25, 0.9, 4.4, 2.8, d)
+    for (const [u, length, depth, offset] of [[-21.5, 2, 0.09, d + side * 1.75], [-22.45, 0.09, 3.5, d]]) {
+      w.ledge(iron, u, 5.22, length, 0.1, depth, offset)
+      w.ledge(iron, u, 4.76, length, 0.07, depth, offset)
+      walker.box(...w.pt(u, 4.77, offset), length, 1, depth, w.yaw)
+    }
+    for (const e of [-1, 1]) w.ledge(iron, -22.45, 4.77, 0.1, 1, 0.1, d + e * 1.75)
+    w.ledge(cream, -18, 5.67, 4.9, 2.8, 3.3, d)
+    walker.box(...w.pt(-18, 5.67, d), 4.9, 2.8, 3.3, w.yaw)
+    w.ledge(trim, -18, 7.08, 5.2, 0.25, 3.6, d)
+    w.ledge(0x504b43, -20.47, 5.39, 0.06, 2.24, 1.14, d)
+    for (const e of [-1, 1]) w.ledge(cream, -20.56, 5.56, 0.24, 2.57, 0.26, d + e * 0.76)
+    w.ledge(trim, -20.58, 6.77, 0.3, 0.23, 1.92, d)
+    if (side < 0) continue
+    w.ledge(0x283d43, -18, 8.13, 4.8, 1.94, 3.22, d)
+    for (const e of [-1, 1]) {
+      for (let j = -2; j <= 2; j++) w.ledge(cream, -18 + j * 1.19, 8.13, 0.13, 2, 0.14, d + e * 1.61)
+      for (const j of [-1, 1]) w.ledge(cream, -18 + e * 2.38, 8.13, 0.15, 2, 0.13, d + j * 0.54)
+    }
+    w.ledge(cream, -18, 9.17, 5.3, 0.22, 3.75, d)
+    w.ledge(iron, -18, 9.36, 5, 0.18, 3.52, d)
+    for (let i = 0; i < 12; i++) w.ledge(iron, -22.38 + i * 0.16, 4.34 + i * 0.245, 0.21, 0.12, 0.91, d + 1)
+    for (const e of [0.55, 1.45]) {
+      const a = w.pt(-22.38, 5.28, d + e)
+      b.rod(iron, a, w.pt(-20.5, 8.14, d + e), 0.06, 'matte', 'box')
+      w.ledge(iron, -22.38, 4.78, 0.07, 1, 0.07, d + e)
+    }
+  }
+}
+
+function fourthLift(b: Batch, w: Wall, walker: Walker) {
+  fourthHouses(b, w, walker)
   const steel = 0x414849
   const stone = 0xafa99d
   w.ledge(stone, -19, 13.65, 4.4, 4.7, 11.6)
@@ -119,7 +159,7 @@ function fourthLift(b: Batch, w: Wall) {
 function bridgeDecks(b: Batch, walker: Walker) {
   for (const [i, c] of crossings.entries()) {
     const w = new Wall(b, c.x, c.z, c.x + c.dx, c.z + c.dz)
-    if (i === 1) fourthLift(b, w)
+    if (i === 1) fourthLift(b, w, walker)
     const half = c.width / 2
     w.ledge(0x606965, 0, roadLevel - 0.59, c.length, 1.1, c.width)
     w.ledge(0x444449, 0, roadLevel - 0.05, c.length, 0.1, c.width - 5)
@@ -129,9 +169,17 @@ function bridgeDecks(b: Batch, walker: Walker) {
       const walk = side * (half - 1.25)
       w.ledge(0xc0b7a7, 0, roadLevel + 0.065, c.length, 0.17, 2.5, walk)
       walker.box(...w.pt(0, roadLevel + 0.065, walk), c.length, 0.17, 2.5, w.yaw)
-      w.ledge(0x506962, 0, 5.18, c.length, 0.18, 0.24, d)
-      walker.box(...w.pt(0, 4.65, d), c.length, 1.2, 0.22, w.yaw)
-      for (let u = 1 - c.length / 2; u <= c.length / 2; u += 3) w.ledge(0x506962, u, 4.68, 0.16, 1.12, 0.17, d)
+      const rail = (u: number, length: number) => {
+        w.ledge(0x506962, u, 5.18, length, 0.18, 0.24, d)
+        walker.box(...w.pt(u, 4.65, d), length, 1.2, 0.22, w.yaw)
+      }
+      if (i === 1) {
+        rail(-30.25, 15.5)
+        rail(8.75, 58.5)
+      } else rail(0, c.length)
+      for (let u = 1 - c.length / 2; u <= c.length / 2; u += 3) {
+        if (i !== 1 || Math.abs(u + 21.5) >= 1) w.ledge(0x506962, u, 4.68, 0.16, 1.12, 0.17, d)
+      }
       if (i === 1) w.ledge(0xe2b156, 0, 4.14, c.length, 0.04, 0.11, side * 0.14)
     }
   }
