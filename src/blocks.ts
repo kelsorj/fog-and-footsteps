@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750180001005',
+    image: 'bluxomecurb',
+    title: 'Fourth at Bluxome',
+    note: 'The opening spans 15.24 m. Check the ramps and transit paint.',
+    walk: './#walk-918_1757',
+    shot: '587957571063773',
+  },
+  {
+    code: '060750180001005',
+    image: 'townsendcurb88',
+    title: 'Fourth at Townsend',
+    note: 'Four crossings reach the wider approaches. The station transition remains approximate.',
+    walk: './#walk-973_1835',
+    shot: '643164015511055',
+  },
+  {
+    code: '060750180001005',
     image: 'fourthbrannancurb',
     title: 'Fourth and Brannan curbs',
     note: 'Fourth stays 19.05 m wide to Townsend. The striped crossings reach the new sidewalk edges. Check the rail gap and ramps.',

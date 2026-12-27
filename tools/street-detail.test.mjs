@@ -1005,3 +1005,15 @@ test('Fourth keeps the surveyed span through Brannan and Bluxome with a split ra
   assert.equal(lengths.filter(l=>l>18 && l<20).length,3)
   assert.equal(lengths.filter(l=>l>6 && l<10).length,2)
 })
+
+test('Fourth at Bluxome and Townsend keeps station paving separate from car routes', () => {
+  const {roads,details}=tile('3_7')
+  assert.ok(roads.some(([n,w])=>n==='Bluxome' && w===15.24))
+  assert.ok(roads.some(([n,w])=>n==='Townsend' && w===22))
+  assert.ok(roads.some(([n,w,,,kind])=>n==='Townsend' && w===6 && kind==='apron'))
+  assert.ok(!map.routes('3_7',json('world/3_7').r).some(r=>r[4]==='apron' && r[0]==='Townsend'))
+  const lengths=(a,b)=>details.paint.filter(([x,z])=>Math.hypot(x-a,z-b)<21)
+    .map(([x,z,u,v])=>Math.hypot(u-x,v-z))
+  assert.deepEqual(lengths(917.7,1757.47).map(Math.round),[15])
+  assert.deepEqual(lengths(973.4,1834.76).map(Math.round).sort(),[18,18,19,23])
+})

@@ -582,6 +582,14 @@ export class StreetDetail {
         for (const edge of secondEdges()) roads.push(['02Nd', 10, edge, 1, 'apron'])
       }
     }
+    // The Caltrain corner reaches 13.1 m from the Townsend centerline.
+    // Blend the surveyed landing back into the station frontage beyond
+    // the last survey point. Keep the apron out of the traffic graph.
+    if (key === '3_7') {
+      const edge = (along: number, offset: number): Point =>
+        [973.4 - 0.811 * along + 0.585 * offset, 1834.76 + 0.585 * along + 0.811 * offset]
+      roads.push(['Townsend', 6, [edge(6,10.1), edge(14,10.1), edge(34,7.9)], 1, 'apron'])
+    }
     // Front ends at Jackson. End the wide stroke inside the junction
     // so its round cap cannot create a bulge through the opposite curb.
     // The surveyed north edge steps 3.4 m between the west and east arms.
