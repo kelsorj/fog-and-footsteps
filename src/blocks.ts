@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001005',
+    image: 'chestnutentry',
+    title: 'Chestnut and Leavenworth',
+    note: 'Moved the entrance uphill, added steps and a dark stepped base. Check the corner bay and curb ramps.',
+    walk: './#walk--588_-1322_0030603',
+    shot: '647602989722572',
+  },
+  {
+    code: '060750103001005',
     image: 'leavenentry',
     title: 'Garden entrance on Leavenworth north of Lombard',
     note: 'Extended the fence around the path and added a second pavilion and flower beds. Check entrance width.',

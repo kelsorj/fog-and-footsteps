@@ -692,3 +692,44 @@ function stairs(b: Batch) {
     }
   }
 }
+
+// Leavenworth and Chestnut, views 647602989722572 and 150640240544047.
+// Leave the photographed Chestnut elevation in place.
+export function chestnutCorner(w: Wall, edge: number, base: number, top: number, near: boolean) {
+  if (edge < 4 || edge > 6) return false
+  const cream = 0xebe5d7,
+    trim = 0xfff6e3,
+    stone = 0x576170
+  const mid = w.len / 2
+  const threshold = w.b.at(-579.5, -1324.4) + 0.48
+  w.face('flat', cream, 0, base - 2, w.len, top - base + 2)
+  w.face('flat', stone, 0, base - 2, w.len, threshold - base + 1.96, 0.018)
+  for (const drop of [0.17, 0.51]) w.ledge(trim, mid, top - drop, w.len, 0.16, 0.31, 0.07)
+  if (edge !== 6) {
+    w.ledge(trim, mid, threshold, w.len, 0.14, 0.21, 0.06)
+    for (const drop of [2.82, 5.94])
+      windowPane(w, mid, top - drop, Math.min(w.len - 0.42, 1.42), 1.86, 1, 0.02, trim)
+    if (edge === 4) windowPane(w, mid, threshold + 0.32, 1.05, 0.83, 2, 0.02, trim)
+    return true
+  }
+  const door = 3.04
+  for (const [u, span, lift] of [[0.74, 1.48, 0.23], [1.72, 0.48, 0.5], [4.78, 1.46, 0.78]]) {
+    w.face('flat', stone, u - span / 2, threshold - 0.06, span, lift, 0.03)
+    w.ledge(trim, u, threshold + lift - 0.06, span, 0.1, 0.18, 0.06)
+  }
+  w.ledge(trim, door, threshold + 3.41, 2.8, 0.13, 0.63, 0.18)
+  windowPane(w, door, top - 2.82, 1.42, 1.86, 1, 0.02, trim)
+  w.face('flat', 0x514c45, door - 0.92, threshold, 1.84, 2.91, 0.035)
+  w.face('flat', 0xd5cdba, door - 0.65, threshold, 1.3, 2.42, 0.06)
+  for (const offset of [-1.04, 1.04]) {
+    w.ledge(trim, door + offset, threshold + 1.44, 0.26, 2.92, 0.34, 0.15)
+    w.ledge(trim, door + offset, threshold + 2.8, 0.38, 0.23, 0.42, 0.17)
+  }
+  w.ledge(trim, door, threshold + 3.04, 2.63, 0.35, 0.55, 0.2)
+  if (near) {
+    for (let i = 0; i < 4; i++)
+      w.ledge(0x93918a, door, threshold - 0.09 - i * 0.16, 2.15, 0.18, 0.29, 0.16 + i * 0.27)
+    w.ledge(0x59422b, door - 0.46, threshold + 1.02, 0.09, 0.13, 0.07, 0.1)
+  }
+  return true
+}

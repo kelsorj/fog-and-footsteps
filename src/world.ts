@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1712,6 +1712,7 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
+    if (!mapped && id === '0030603' && chestnutCorner(w, i, base, top, near)) continue
     if (!mapped && townsendReturns(w,id,i,base,top,near)) continue
     if (near && !mapped && id === '0021146' && i === 6 &&
       eucalyptusPorch(w, base, top, { walker: world, colliders: entry.colliders })) continue
