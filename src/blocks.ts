@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750615022011',
+    image: 'brannanstone',
+    title: 'Brannan entrance near Second',
+    note: 'A stone frame and two lights mark the entry. The recess remains shallow.',
+    id: '0002332',
+    shot: '1817655435492584',
+  },
+  {
+    code: '060750615022011',
+    image: 'brannanreturn',
+    title: 'Stanford and Brannan',
+    note: 'The red facade and stone base turn onto Stanford. Check signs and curb paint.',
+    id: '0002332',
+    shot: '23967582996260044',
+  },
+  {
     code: '060750615022010',
     image: 'brannanparklet',
     title: 'Brannan parklet',

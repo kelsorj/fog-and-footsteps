@@ -8,6 +8,7 @@ const iron = 0x34363c, brick = 0x914c41
 // August 2025 street views, with roof planes from the B23 laser survey.
 // Guard edge order because the two industrial entrances face opposite ways.
 const sites: Record<string, [number, number, number, number]> = {
+  '0002332':[1,1306.75,1371.61,34.2],
   '0000517':[3,1258.34,1405.27,31.4],
   '0001461':[2,1171.07,1468.6,14.35],
   '0001907':[1,1185.94,1458,19.1],
@@ -45,7 +46,52 @@ export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLa
   const warehouse = lot.id==='0001461', office = lot.id==='0001639', east = lot.id==='0002014'
   const plaster = east ? 0x91897c : 0xbbc7c5
   shell(b,parts,p,7,top,warehouse ? 0x59636d : office ? iron : plaster)
-  if (lot.id==='0000517') {
+  if (lot.id==='0002332') {
+    const stone = 0xb9ad9b, red = 0x9f5645
+    shell(b,parts,volume(w,22.5,-11,14.5,6,0,0).p,top,38,stone)
+    for (const i of [0,1,2,3]) {
+      const wall = new Wall(b,...p[i],...p[(i+1)%4])
+      const mid = wall.len/2, count = i%2 ? 17 : 9
+      wall.face('flat',red,0,7,wall.len,top-7,0.04)
+      wall.face('flat',stone,0,7,wall.len,5.94,0.07)
+      wall.ledge(stone,mid,16.55,wall.len,0.29,0.52,0.22)
+      wall.ledge(red,mid,top,wall.len,0.37,0.41,0.19)
+      if (near) for (let k=0;k<8;k++) wall.face('flat',0x723a32,0,13.08+k*0.41,wall.len,0.036,0.08)
+      for (let j=0;j<count;j++) {
+        const u = (j+0.5)*wall.len/count
+        for (let level=0;level<6;level++) {
+          if (!level && i===1 && Math.abs(u-mid)<2.5) continue
+          const low = level ? 16.88+(level-1)*3.36 : 12.95
+          const h = level ? 2.28 : 2.88
+          wall.face('flat',0x262629,u-0.7,low,1.4,h,0.1)
+          if (!near) continue
+          wall.face('flat',0x44484c,u-0.61,low+0.1,1.22,h-0.25,0.12)
+          wall.face('flat',iron,u-0.64,low+h*0.68,1.28,0.09,0.14)
+          wall.face('flat',stone,u-0.76,low-0.09,1.52,0.1,0.16)
+        }
+      }
+    }
+    const mid = w.len/2
+    w.face('flat',0x262224,mid-2.03,y-0.5,4.06,15.48-y+0.5,0.17)
+    w.ledge(stone,mid,15.94,4.84,1.19,0.62,0.32)
+    w.face('flat',0x262224,mid-1.69,15.62,3.38,0.58,0.65)
+    for (const side of [-1,1]) {
+      w.ledge(stone,mid+side*2.15,13.48,0.44,6.1,0.83,0.4)
+      w.ledge(iron,mid+side*2.91,15.46,0.39,0.85,0.56,0.35)
+      w.ledge(0xeadcb9,mid+side*2.91,15.46,0.31,0.67,0.57,0.4)
+      w.face('flat',0x434047,mid+side*0.58-0.52,y,1.04,2.72,0.19)
+    }
+    if (near) {
+      const key = artwork(b,'brannan-entry',256,48,g=>{
+        g.fillStyle='#e2d8bf'
+        g.font='32px Georgia'
+        g.textAlign='center'
+        g.fillText('BRANNAN',128,36)
+      })
+      owned.push(b.materials[key] as MeshLambertMaterial)
+      w.face(key,0xffffff,mid-1.63,15.63,3.26,0.56,0.67,[0,0,1,1])
+    }
+  } else if (lot.id==='0000517') {
     // The glass corner turns down Stanford, with a concrete column below.
     const side = new Wall(b,...p[2],...p[3])
     for (const wall of [w,side]) {

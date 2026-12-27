@@ -541,7 +541,7 @@ test('Third and Brannan keeps both faces aligned and guards replacement photos',
 test('Brannan industrial row keeps surveyed roofs and footprints at both distances', t => {
   mockSigns(t)
   const sites = ['4_5','5_5'].flatMap(tile => JSON.parse(readFileSync(`public/world/${tile}.json`)).b)
-  for (const [id,top] of Object.entries({'0000517':31.4,'0001461':14.35,'0001907':19.1,'0002014':19.3,'0001639':31.15})) {
+  for (const [id,top] of Object.entries({'0002332':34.2,'0000517':31.4,'0001461':14.35,'0001907':19.1,'0002014':19.3,'0001639':31.15})) {
     const site = sites.find(v => v.id === id)
     assert.equal(brannanRow(batch(), {...site,p:site.p.slice(1)}, true, []), undefined)
     for (const near of [true,false]) {
@@ -549,7 +549,7 @@ test('Brannan industrial row keeps surveyed roofs and footprints at both distanc
       const [main] = brannanRow(b,site,near,owned)
       assert.deepEqual(main.p,site.p)
       assert.equal(main.top,top)
-      checkBudget(b,near ? 950 : 360,120)
+      checkBudget(b,near ? (id === '0002332' ? 2700 : 950) : (id === '0002332' ? 740 : 360),120)
       for (const m of owned) m.dispose()
     }
   }

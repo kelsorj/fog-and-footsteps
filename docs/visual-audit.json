@@ -441222,6 +441222,114 @@
         "model": "9970fd4677e93b0165f488174bcc2d77686984c955382bed9264496398656ec2",
         "note": "Stanford glazing meets red bays. Check upper setbacks."
       }
+    },
+    {
+      "id": "0002332",
+      "segment": "12068000",
+      "baseline": "eb71c417ab2193e52fc7425c9ffee96f6cd9ccc4",
+      "source": "b8ef87b9c59b2e91b67a88382181c9971dc1ccad6624a70fb4e6d68a17d7ffbc",
+      "date": "2025-08-18",
+      "photo": "61ad5adae12bf782a26bc1cda3bc96a3621deaed79d66fd69058ebfb410ebeb8",
+      "model": "dfcacfa5ba49f69bfab452935943f0550136eb1d501e63a2705dd97a4855aac6",
+      "yaw": -0.025377209210014635,
+      "view": "Brannan at Stanford (1257.4, 1396.54 m)",
+      "note": "Brown generic walls lacked the red brick bays, raised base and framed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br630",
+        "model": "65d67411d99912ec38b4658d21913a36b288007cc7aaf7ab71adf7cec0b6e0b4",
+        "note": "Red corner returns to Stanford. Check side windows."
+      }
+    },
+    {
+      "id": "0002332",
+      "segment": "12068000",
+      "baseline": "eb71c417ab2193e52fc7425c9ffee96f6cd9ccc4",
+      "source": "7e7ecc0a70de12cc851229514c0b0507d0553c3cac06764310e8a33cf5adc282",
+      "date": "2025-08-18",
+      "photo": "668dba65cc6a6308d5204bd90c0624b91e347690deaa26250e6a525213650720",
+      "model": "6c7a7e12c44e88f8612688681c44858cb2941e4ec1bd08149a0662d28c6b91b4",
+      "yaw": 0.09182153973648453,
+      "view": "Brannan at Stanford (1262.98, 1392.68 m)",
+      "note": "Brown generic walls lacked the red brick bays, raised base and framed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br631",
+        "model": "213bfa1aa951af7b162b9ecb32392716671f6f6197230f607049fb3a83ee776c",
+        "note": "Cornice restored. Check curb paint."
+      }
+    },
+    {
+      "id": "0002332",
+      "segment": "12068000",
+      "baseline": "eb71c417ab2193e52fc7425c9ffee96f6cd9ccc4",
+      "source": "e7a7337de85c69bf00ffe80db2ac75f3f95679b3afbcf988bb1c5ee02a5ed763",
+      "date": "2025-08-18",
+      "photo": "f93303a2d2b7d960c050697137399f2dce226f95ff507d42dd07ae6ad4f9497b",
+      "model": "40701447bf62c99ab94f42e8a3af632eadae025e3e2d3d64642e93ff0f8c73aa",
+      "yaw": 0.42481215763265623,
+      "view": "Brannan at Stanford (1272.85, 1385.74 m)",
+      "note": "Brown generic walls lacked the red brick bays, raised base and framed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br632",
+        "model": "9af1a01cf660180c53beddf7ff73b3a0713bdaeb3b5076f70ef06afac2e888b6",
+        "note": "Framed entry and lamps added. Recess depth open."
+      }
+    },
+    {
+      "id": "0002332",
+      "segment": "12068000",
+      "baseline": "eb71c417ab2193e52fc7425c9ffee96f6cd9ccc4",
+      "source": "3ac1d94e01b451dc3840d526b3ca657a0970057b3feec5e5c21b7ab0cabd1bd0",
+      "date": "2025-08-18",
+      "photo": "3ac6fe050e2e45377bdfc37a4870df8a19ff82938b40146bed3d3c457edff916",
+      "model": "769cb093f33631e0cedd2165a2146308b85174bd30a041f36c7bb1e63f70afd0",
+      "yaw": 1.0143470557941046,
+      "view": "Brannan at Stanford (1283.71, 1378.03 m)",
+      "note": "Brown generic walls lacked the red brick bays, raised base and framed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br633",
+        "model": "906a49fb3b484d846e521c8ea266cc19e5b3d856bf0e6bb7d3c929b6d53d6912",
+        "note": "Stone base and red courses restored. Check lettering."
+      }
+    },
+    {
+      "id": "0002332",
+      "segment": "12068000",
+      "baseline": "eb71c417ab2193e52fc7425c9ffee96f6cd9ccc4",
+      "source": "4794c77d9ea2d18e57ccd97cd5386a54de816b26485fa6c9c14f8ba05cfb14c9",
+      "date": "2025-08-18",
+      "photo": "41a582024b1631eb55ba6859f0e2cae216daa0061cd66dcd8cfb02319ddaace1",
+      "model": "4ca5ef212366059cd93110e7541e7727212bfe30028d19554bd0d9bbcd0bfed1",
+      "yaw": 1.4554144260573907,
+      "view": "Brannan at Stanford (1291.93, 1372.25 m)",
+      "note": "Brown generic walls lacked the red brick bays, raised base and framed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br634",
+        "model": "1ecef9b5345880c0d999a1669327bd1463ed008d5962ce92f60899963482871b",
+        "note": "Ground openings raised. Check signposts."
+      }
+    },
+    {
+      "id": "0002332",
+      "segment": "12068000",
+      "baseline": "eb71c417ab2193e52fc7425c9ffee96f6cd9ccc4",
+      "source": "15caef1cba1f88ee2ef6e9b38cfd7580e343a0e021ab501b5e1eb833da3aa18d",
+      "date": "2025-08-18",
+      "photo": "08529ac2cffc94870dbe39d651921f2b4647b7e9cb2c4e9154ccb861b519e956",
+      "model": "be00988346e96be2f07b58579a4e03d03cb3d59c7802931beeff27093e6a01a2",
+      "yaw": 1.7534936029603885,
+      "view": "Brannan at Stanford (1300, 1366.56 m)",
+      "note": "Brown generic walls lacked the red brick bays, raised base and framed entrance.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br635",
+        "model": "8d698a7cef825297bfc23a6ec90528cbc8cd60bb8c003daf773fd8f91d6a6cbf",
+        "note": "Brannan window rhythm restored. Check Second corner signal."
+      }
     }
   ]
 }
