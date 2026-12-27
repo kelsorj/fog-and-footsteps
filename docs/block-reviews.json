@@ -683,5 +683,11 @@
     "checked": "Three street views and USGS B23 elevations. Moved the one-way pavement and parking together. Adjusted three crossings.",
     "open": "The mapped curb conflicts with the buildings and elevation breaks. Verify the ballpark plaza, bollards, bridge transition and curb ramps. Keep Third and Fourth at Berry open.",
     "evidence": "https://www.mapillary.com/app/?pKey=2038272573247474"
+  },
+  "060750607031002": {
+    "name": "Fourth at Berry",
+    "evidence": "https://www.mapillary.com/app/?pKey=1014404454101478",
+    "checked": "Three street views. Extended the station crossing across Fourth and fitted the bridge and east Berry stripes to the rendered curbs.",
+    "open": "Bridge width, rail deck, signals, corner ramps and station facade remain unresolved."
   }
 }

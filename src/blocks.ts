@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750607031002',
+    image: 'berryfourth',
+    title: 'Berry looking toward Fourth',
+    note: 'Crosswalks reach the modeled curb edges. The rail deck and corner ramps need review.',
+    walk: './#walk-1092_2000',
+    shot: '1014404454101478',
+  },
+  {
     code: '060750607031001',
     image: 'berrythirdroad',
     title: 'Third at Berry',

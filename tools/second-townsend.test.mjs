@@ -148,3 +148,10 @@ test('Berry shifts pavement and parked cars together, keeping the one-way juncti
     assert.ok(Math.abs(offset-1.9-side*4.19)<0.001)
   }
 })
+
+test('Fourth and Berry crossings span the four modeled approach widths', () => {
+  const stripes = map.marks.filter(([a,b,c,d]) =>
+    Math.hypot((a+c)/2-1092.17,(b+d)/2-1999.91)<18)
+  const widths = stripes.map(([a,b,c,d]) => Math.round(Math.hypot(c-a,d-b)*10)).sort((a,b)=>a-b)
+  assert.deepEqual(widths,[90,108,126,174])
+})
