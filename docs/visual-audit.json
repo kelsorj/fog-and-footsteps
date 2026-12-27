@@ -441780,6 +441780,96 @@
         "model": "304c3ff5f9eb81d6d2379de05bc27d3745fd2116e873fbe02b6a1e7849fa95d0",
         "note": "Dark base meets the garage. Check hydrant and sidewalk trees."
       }
+    },
+    {
+      "id": "0006271",
+      "segment": "13180000",
+      "baseline": "a24339f7bb60b7a6e654e828a81f71ed7c36c98e",
+      "source": "fa4653395d1f83441d4346b7508ce8cd7d84d5fd105a1f6125b5a005b9d273a3",
+      "date": "2025-08-18",
+      "photo": "8d4f8a0c3174d864dc99898dcc8a002f564608aeae51dda8a6024707733a8fee",
+      "model": "bdee790a460b6a8e5966d4537ada58e18d948522baea9a588358da4b4c011d45",
+      "yaw": -1.7183630932680456,
+      "view": "Brannan west of Jack London Alley (1172.61, 1450 m)",
+      "note": "Generic brown windows and rectangular doors replaced a pale industrial facade and two arches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br711",
+        "model": "2d2e8e6902eb7042f9bdf75a07dee20a3032081a5702c71809d0ac4537a27f6f",
+        "note": "Pale frame and dark lower panels restored. Check tree cover."
+      }
+    },
+    {
+      "id": "0006271",
+      "segment": "13180000",
+      "baseline": "a24339f7bb60b7a6e654e828a81f71ed7c36c98e",
+      "source": "d90bb5a784cc55b4d37fdcc384e76c869028c17eaa9ed04b8c7ab76565fd9c66",
+      "date": "2025-08-18",
+      "photo": "95f0790f8112b28b075848644706e985fcb4ef66a6afd0c2aee8522c854397c8",
+      "model": "c5a85052675fd5ad9fea8731e27ae4528a03985e12f2555a8368f9ccdf9c124c",
+      "yaw": -2.053349244774845,
+      "view": "Brannan west of Jack London Alley (1179.7, 1444.83 m)",
+      "note": "Generic brown windows and rectangular doors replaced a pale industrial facade and two arches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br712",
+        "model": "7493089424d356ae07f24b516d2f984871f0c0e9e56051f71754433b72211334",
+        "note": "Arch wraps the corner. Check the hydrant and address."
+      }
+    },
+    {
+      "id": "0006271",
+      "segment": "13180000",
+      "baseline": "a24339f7bb60b7a6e654e828a81f71ed7c36c98e",
+      "source": "7839e8381b4d732e4e25bbb1e2919801de05b72f912a4c67dce1a2906d17c623",
+      "date": "2025-08-18",
+      "photo": "c70ac0d9ef4b3dc2af2e247194a573a4ee842a0c2f2fbfc8af149f2c305a4fdd",
+      "model": "4c17bf1ba3dbea780e53c52c478f645853529e31e5835a386f089ace52389ea7",
+      "yaw": -2.2770949789551365,
+      "view": "Brannan west of Jack London Alley (1187.85, 1446.3 m)",
+      "note": "Generic brown windows and rectangular doors replaced a pale industrial facade and two arches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br713",
+        "model": "dd95c5301e9268892c95ea658dae2d67a1cd47b7cd32a5e4011e5c7f7fe5b180",
+        "note": "Twin arches and gridded upper bays restored. Verify trim detail."
+      }
+    },
+    {
+      "id": "0006271",
+      "segment": "13180000",
+      "baseline": "a24339f7bb60b7a6e654e828a81f71ed7c36c98e",
+      "source": "5017c81fced76a8fb46401309c17a25bff321485e99e8a0c7b628f47aa39fad8",
+      "date": "2025-08-18",
+      "photo": "84cdb430773e84ac17460968cb34b23399fa6a07fb9789c40856d6eaf8785b14",
+      "model": "593cc5e8f88ac9ea85577176b295779ce7a0263b600d65a0102bbd8cc95885d7",
+      "yaw": -2.7503943057089737,
+      "view": "Brannan west of Jack London Alley (1194.05, 1434.33 m)",
+      "note": "Generic brown windows and rectangular doors replaced a pale industrial facade and two arches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br714",
+        "model": "04427a8a79615abae838b7613fbefd1055cbbc78b5cd16fa5eb66a0b7dfc23df",
+        "note": "Fire escape added on Jack London. Check lane signs."
+      }
+    },
+    {
+      "id": "0006271",
+      "segment": "13180000",
+      "baseline": "a24339f7bb60b7a6e654e828a81f71ed7c36c98e",
+      "source": "0fed24c1499e2f0b3ba3457800d72e6abeb3bae8014a0896efbbb89c4c9a8a59",
+      "date": "2025-08-18",
+      "photo": "a226eeaa8ff34b978d94a9514f08d77a9a6d35ec3aa65d75b2de3a399345cbca",
+      "model": "fbaad08d4bdaa5885a0d4daa359591e8e1518339120b966e15c8bce2311e9d97",
+      "yaw": -2.985852908154948,
+      "view": "Brannan west of Jack London Alley (1201.3, 1429 m)",
+      "note": "Generic brown windows and rectangular doors replaced a pale industrial facade and two arches.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br715",
+        "model": "71580a614ab5f26de789e0f99cbff6966200e2d9e11773838860913727133bf5",
+        "note": "Side openings and ladder added. Check rear service bays."
+      }
     }
   ]
 }

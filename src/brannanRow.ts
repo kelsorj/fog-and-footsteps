@@ -8,6 +8,7 @@ const iron = 0x34363c, brick = 0x914c41
 // August 2025 street views, with roof planes from the B23 laser survey.
 // Guard edge order because the two industrial entrances face opposite ways.
 const sites: Record<string, [number, number, number, number]> = {
+  '0006271':[1,1167.32,1439.7,22.68],
   '0003676':[2,1194.91,1419.86,26.05],
   '0007711':[2,1218.73,1402.76,23.75],
   '0135574':[1,1235.02,1390.61,17.48],
@@ -51,6 +52,54 @@ export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLa
   const y = b.at(...point(w,w.len/2,0.35))
   const warehouse = lot.id==='0001461', office = lot.id==='0001639', east = lot.id==='0002014'
   const plaster = east ? 0x91897c : 0xbbc7c5
+  if (lot.id==='0006271') {
+    const stucco=0xdddcd3, trim=0xbba991, frame=0x30383a
+    shell(b,parts,p,9,top,stucco)
+    shell(b,parts,volume(w,10,-15,4.8,5.2,0,0).p,top,24.2,stucco)
+    const side = new Wall(b,...p[2],...p[3])
+    for (const wall of [w,side]) {
+      wall.ledge(stucco,wall.len/2,top,wall.len,0.68,0.3,0.06)
+      wall.ledge(stucco,wall.len/2,21.69,wall.len,0.19,0.46,0.22)
+      wall.ledge(stucco,wall.len/2,15.12,wall.len,0.18,0.39,0.17)
+    }
+    const pitch=w.len/6
+    for (let j=0;j<6;j++) {
+      const mid=(j+0.5)*pitch
+      for (const low of [15.68,19.03]) grid(w,mid-1.38,low,2.76,2.14,near)
+      if (j>0 && j<5) {
+        w.face('flat',frame,mid-1.54,11.52,3.08,3.13,0.08)
+        for (const dx of [-1.5,0.03]) w.face('flat',0x506a72,mid+dx,11.59,1.47,1.82,0.11)
+      } else {
+        w.face('flat',trim,mid-1.44,11.18,2.88,3.82,0.06)
+        w.face('flat',frame,mid-1.02,11.08,2.04,2.43,0.12)
+        w.face('flat',j ? 0x57727c : 0x303d40,mid-0.96,11.26,1.92,1.88,0.14)
+        const edge=(k:number)=>w.pt(mid+1.03*Math.cos(k*Math.PI/12),13.51+1.03*Math.sin(k*Math.PI/12),0.13)
+        for (let k=0;k<12;k++) {
+          b.triangle('flat',frame,w.pt(mid,13.51,0.13),edge(k),edge(k+1))
+          if (near) b.rod(stucco,edge(k),edge(k+1),0.16)
+        }
+        for (const dx of [-1.08,1.08]) w.ledge(stucco,mid+dx,12.31,0.17,2.56,0.23,0.15)
+      }
+      w.ledge(stucco,j*pitch+0.13,19.21,0.24,7.84,0.29,0.13)
+    }
+    for (const [u,width] of [[1,5.1],[7.6,4.9],[13.9,1.35],[16.7,1.36],[19.35,4.14]]) {
+      for (const h of [12.39,15.71,19.02]) {
+        if (h<13 && u>15) side.face('flat',0x625c55,u-0.48,10.85,width+0.91,3.68,0.09)
+        else grid(side,u,h,width,2.04,near)
+      }
+    }
+    if (near) {
+      for (const h of [15.33,18.71]) {
+        side.ledge(iron,6.27,h,4.63,0.11,1.15,0.6)
+        side.ledge(iron,6.27,h+0.85,4.63,0.06,0.06,1.16)
+        for (let j=0;j<=10;j++) side.ledge(iron,4+j*0.45,h+0.43,0.04,0.84,0.04,1.16)
+      }
+      b.rod(iron,side.pt(5,18.7,1),side.pt(7.2,15.34,1),0.1)
+      for (const u of [6.1,6.7]) side.ledge(iron,u,21.1,0.06,4.85,0.08,0.29)
+      for (let j=0;j<14;j++) side.ledge(iron,6.4,19+j*0.32,0.61,0.045,0.07,0.29)
+    }
+    return recordProfile(lot,parts)
+  }
   if (lot.id==='0003676') {
     const zinc=0x747f7c, band=0x8a9597, glass=0x23333a
     const mid=w.len/2, left=mid-5.4, right=mid+5.4

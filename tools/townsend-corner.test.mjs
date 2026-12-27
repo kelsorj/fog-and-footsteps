@@ -541,7 +541,7 @@ test('Third and Brannan keeps both faces aligned and guards replacement photos',
 test('Brannan industrial row keeps surveyed roofs and footprints at both distances', t => {
   mockSigns(t)
   const sites = ['4_5','5_5'].flatMap(tile => JSON.parse(readFileSync(`public/world/${tile}.json`)).b)
-  for (const [id,top] of Object.entries({'0007711':23.75,'0002174':29.5,'0008516':19.77,'0002471':32.48,'0002332':34.2,'0000517':31.4,'0001461':14.35,'0001907':19.1,'0002014':19.3,'0001639':31.15})) {
+  for (const [id,top] of Object.entries({'0006271':22.68,'0007711':23.75,'0002174':29.5,'0008516':19.77,'0002471':32.48,'0002332':34.2,'0000517':31.4,'0001461':14.35,'0001907':19.1,'0002014':19.3,'0001639':31.15})) {
     const site = sites.find(v => v.id === id)
     assert.equal(brannanRow(batch(), {...site,p:site.p.slice(1)}, true, []), undefined)
     for (const near of [true,false]) {
@@ -550,6 +550,7 @@ test('Brannan industrial row keeps surveyed roofs and footprints at both distanc
       assert.deepEqual(main.p,site.p)
       assert.equal(main.top,top)
       const [close,far,instances] = {
+        '0006271':[1100,200,100],
         '0002471':[3500,740,150],
         '0002332':[2700,740,120],
         '0002174':[2500,520,100],

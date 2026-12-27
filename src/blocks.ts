@@ -19,6 +19,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750615022009',
+    image: 'varneyarches',
+    title: 'Brannan west of Jack London',
+    note: 'Two arches bookend the darker lower windows. Check the entrance trim and lettering.',
+    id: '0006271',
+    shot: '4112358769082640',
+  },
+  {
+    code: '060750615022009',
+    image: 'londonladder',
+    title: 'Jack London fire escape',
+    note: 'Wide gridded panes and two landings face the alley. Confirm service door widths.',
+    id: '0006271',
+    shot: '1165327942101908',
+  },
+  {
     code: '060750615022004',
     image: 'londonstop',
     title: 'Jack London Alley stop line',
