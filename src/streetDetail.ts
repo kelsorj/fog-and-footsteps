@@ -531,6 +531,14 @@ export class StreetDetail {
           [x + 0.812 * stanford.shift, z - 0.584 * stanford.shift]), 1]
       }
     }
+    // The narrower route north of South Park omits the boarding island
+    // and cycle bypass. Extend just the west pavement to the through curb.
+    if (key === '4_5' || key === '5_5') {
+      roads.push(['02Nd', 5, [-22,-18,3,6].map((s,i) => {
+        const u = i === 0 ? 3 : 6.22
+        return [1269.73+0.584*s-0.812*u,1299.38+0.812*s+0.584*u] as Point
+      }), 1, 'apron'])
+    }
     // The Gateway court has a flush, bollard-lined delivery entrance on
     // Jackson and a pedestrian plaza on Washington. Neither has curb returns.
     if (key === '4_-2') {

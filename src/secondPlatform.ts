@@ -3,7 +3,7 @@ import type { Walker } from './physics'
 
 // Metres north from Townsend, then east from the Second Street axis.
 // CA_SanFrancisco_1_B23 returns put the canopy at stations 54–57.
-const axis = (s: number, u: number): [number, number] =>
+const townsendAxis = (s: number, u: number): [number, number] =>
   [1422.06 - 0.586 * s + 0.81 * u, 1510.91 - 0.81 * s - 0.586 * u]
 
 export function paintSecondBikeLane(g: CanvasRenderingContext2D) {
@@ -26,14 +26,35 @@ export function paintSecondBikeLane(g: CanvasRenderingContext2D) {
   g.restore()
 }
 
-export function secondPlatform(b: Batch, walker: Walker) {
+// B23 canopy returns centre 5.4 m north of the South Park junction.
+// Reverse both axes to reuse the shelter on the west side of Second.
+export function paintSouthParkBikeLane(g: CanvasRenderingContext2D) {
+  g.save()
+  g.translate(1269.73,1299.38)
+  g.rotate(Math.atan2(-.584,.812))
+  g.fillStyle='#4c9168'
+  g.fillRect(-8.5,-19,1.86,69)
+  g.fillStyle='#ecece5'
+  for (const x of [-8.59,-6.65]) g.fillRect(x,-19,0.12,69)
+  for (let s=3;s<26;s+=4) {
+    g.fillRect(-6.52,s,2.45,0.12)
+    g.fillRect(-4.18,s,0.12,4)
+  }
+  g.restore()
+}
+
+export function secondPlatform(b: Batch, walker: Walker, southPark=false) {
+  const axis = southPark ? (s:number,u:number):[number,number] => {
+    const d=s-60.57, offset=u-0.51
+    return [1269.73+0.584*d-0.812*offset,1299.38+0.812*d+0.584*offset]
+  } : townsendAxis
   const floor = (s: number) => b.at(...axis(s, 5.7))
   const pt = (s: number, u: number, h: number): V => {
     const [x, z] = axis(s, u)
     return [x, floor(s) + h, z]
   }
   // Slab follows the hill, narrowing to a short nose at both ends.
-  const stations = [[38, 5.27, 5.92], [41, 4.61, 6.71], [68, 4.61, 6.71], [71, 5.27, 5.92]]
+  const stations = southPark ? [[43,5.6,6.35],[44,4.68,6.92],[58.9,4.68,6.92],[59.6,5.1,6.5]] : [[38, 5.27, 5.92], [41, 4.61, 6.71], [68, 4.61, 6.71], [71, 5.27, 5.92]]
   for (let j = 1; j < stations.length; j++) {
     const [a, l, r] = stations[j - 1], [c, m, n] = stations[j]
     b.quad('flat', 0xbbb5aa, pt(a, l, 0.22), pt(a, r, 0.22), pt(c, n, 0.22), pt(c, m, 0.22))

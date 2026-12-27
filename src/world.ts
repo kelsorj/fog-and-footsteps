@@ -12,7 +12,7 @@ import { garciaWarehouse, townsendBuilding } from './kingWarehouses'
 import { kingPatio, secondApartments } from './kingCorner'
 import { townsendRack } from './townsendBikes'
 import { townsendTowers } from './townsendTowers'
-import { paintSecondBikeLane, secondPlatform } from './secondPlatform'
+import { paintSouthParkBikeLane, paintSecondBikeLane, secondPlatform } from './secondPlatform'
 import { secondLofts } from './secondLofts'
 import { merkado } from './merkado'
 import { brannanParklet, paintStanford, stanfordSign } from './stanfordStreet'
@@ -873,6 +873,7 @@ function groundTexture(
       paintThirdTransit(g)
       paintThirdTownsend(g)
     }
+    if (x === 1250 && z === 1250) paintSouthParkBikeLane(g)
     paintCrossings(g, block.details)
     if (z === 1250 && (x === 1000 || x === 1250)) paintStanford(g)
     if (x === 1250 && z === 1250) paintBrannanApproach(g)
@@ -2817,7 +2818,7 @@ export class CityWorld {
       stanfordSign(b)
       const deck = brannanParklet(b)
       block.colliders.push(this.player.wall(deck.p,deck.base,deck.top))
-      block.colliders.push(...secondPlatform(b, this.player))
+      block.colliders.push(...secondPlatform(b, this.player), ...secondPlatform(b, this.player, true))
     }
     if (key === '3_-2') block.colliders.push(...customHouseGate(b, near ? this.player : undefined))
     if (key === '-9_13') block.colliders.push(...doloresBridge(b, near ? this.player : undefined, block.owned))

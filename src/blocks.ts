@@ -20,9 +20,25 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022004',
+    image: 'southparkshelter',
+    title: 'South Park boarding island',
+    note: 'A red shelter stands on the boarding island. The bike lane runs behind it. Check the ramp ends.',
+    id: '0002174',
+    shot: '2248906888892024',
+  },
+  {
+    code: '060750615022004',
+    image: 'southparkbike',
+    title: 'Second Street bicycle lane',
+    note: 'The green lane and striped buffer continue toward the island. Check flexible posts and curb paint.',
+    id: '0002174',
+    shot: '2120639731764340',
+  },
+  {
+    code: '060750615022004',
     image: 'southparkarches',
     title: 'South Park and Second',
-    note: 'Arches continue around the inset corner under two rows of gridded windows. Check the bus shelter and bike lane.',
+    note: 'Arches continue around the inset corner under two rows of gridded windows. See the later boarding island comparison.',
     id: '0002174',
     shot: '2248906888892024',
   },

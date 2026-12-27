@@ -110,6 +110,7 @@ function sample(road: Road, s: number, offset: number, reverse = false): Locatio
 
 function along(lane: Lane, d: number) {
   const r = lane.road
+  if (r.id === 146000 && !lane.reverse) return sample(r,d,2.24)
   // Keep northbound Second clear of the bike docks and boarding island.
   if ((r.id === 147000 || r.id === 148000) && lane.reverse) return sample(r, r.length - d, -2.64, true)
   const offset = r.oneWay
@@ -387,6 +388,7 @@ export class CarFlow {
     for (const r of next) {
       const fraction = occupancy(minutes, r.rank)
       for (const station of r.spaces) {
+        if ((r.id === 145000 || r.id === 146000) && station > 0) continue
         // Eastbound Brannan has a bike lane and turn pocket at Second.
         if (r.id === 3074000 && station < 0) continue
         // Keep car bodies clear of the two covered Brannan parklet bays.

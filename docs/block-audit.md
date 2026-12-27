@@ -228,6 +228,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Second turn pocket | 1,605 | 0 | Three views rechecked. Arrow rows, curb, crossing and parking corrected. Verify taper and stop line. |
 | Second toward Bryant | 1,605 | 0 | Six views of the clipped corner. Entrance and fire escape details remain open. |
 | South Park and 318 Brannan | 1,605 | 0 | Nine views across two buildings. Check shelter, bicycle paint, tree placement and adjacent garage. |
+| South Park boarding island | 1,605 | 0 | Five repeated views. Shelter and bike bypass added. Check ramps and flexible posts. |
 
 ## Diller Building on Third
 

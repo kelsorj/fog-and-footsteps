@@ -17,7 +17,7 @@ test('Second widens toward King without changing the traffic centreline', () => 
     assert.equal(routes.length, 1)
     assert.equal(routes[0][1], 18.42)
     const { roads, details } = map.tile(key, raw)
-    assert.equal(roads.filter(([name, , , , kind]) => name === '02Nd' && kind === 'apron').length, 2)
+    assert.equal(roads.filter(([name, , path, , kind]) => name === '02Nd' && kind === 'apron' && path[0][1] > 1500).length, 2)
     if (key === '5_5') continue
     const { positions, gutter } = curbMesh(1250, 1500, roads, details, () => {}, () => 0)
     const points = gutter.map(i => local(positions[3 * i], positions[3 * i + 2]))
@@ -117,4 +117,16 @@ test('parking and through traffic on Second clear the entire Townsend bike stati
     }
   }
   assert.ok(seen)
+})
+
+test('South Park west pavement matches across both tiles without adding a driving route', () => {
+  const paths = ['4_5','5_5'].map(key => {
+    const raw = read('world/' + key).r
+    const bypass = ([name, , path, , kind]) => name === '02Nd' && kind === 'apron' && path[0][1] < 1300
+    assert.equal(map.routes(key,raw).filter(bypass).length,0)
+    const found = map.tile(key,raw).roads.filter(bypass)
+    assert.equal(found.length,1)
+    return found[0][2]
+  })
+  assert.deepEqual(paths[0],paths[1])
 })

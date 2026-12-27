@@ -560,3 +560,14 @@ test('Brannan industrial row keeps surveyed roofs and footprints at both distanc
     }
   }
 })
+
+test('South Park shelter sits on the west island clear of the cycle bypass', () => {
+  const b = batch()
+  const posts = secondPlatform(b, {box: (...args) => args},true)
+  assert.equal(posts.length,2)
+  const xyz = b.surfaces.get('flat').xyz
+  for (let i=0;i<xyz.length;i+=3) {
+    const u = -.812*(xyz[i]-1269.73)+.584*(xyz[i+2]-1299.38)
+    assert.ok(u>4 && u<6.62,String(u))
+  }
+})
