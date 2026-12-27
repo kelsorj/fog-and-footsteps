@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750607032002',
+    image: 'thirdgarage',
+    title: 'Third Street garage opposite Toni Stone',
+    note: 'The garage, projecting windows and palm replace the empty frontage.',
+    walk: './#walk-1384_2104',
+    shot: '797659419358075',
+  },
+  {
+    code: '060750607032002',
+    image: 'thirdglass',
+    title: 'Glass corner north of LUMA',
+    note: 'Restored the taller wing and street glazing. The courtyard remains open.',
+    walk: './#walk-1384_2104',
+    shot: '1552231739485374',
+  },
+  {
+    code: '060750607032002',
     image: 'lumaentry',
     title: 'LUMA entrance on Channel',
     note: 'The entrance canopy, patterned panels and lobby glazing replace the empty block. Artwork and street trees need review.',

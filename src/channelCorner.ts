@@ -1,3 +1,4 @@
+import { palm } from './houseDetails'
 import { Wall, type Batch, type Point } from './geometry'
 import type { MeshLambertMaterial } from 'three'
 import { artwork, rim, top } from './waterfrontGeometry'
@@ -162,4 +163,72 @@ export function channelHotel(b: Batch, near: boolean, owned: MeshLambertMaterial
     }
   }
   return base
+}
+
+// Third opposite Toni Stone. B23 roof sections at 32 m and 53 m.
+// Mapillary 797659419358075 shows the roll-up door below projecting bays.
+export function thirdResidences(b: Batch, near: boolean) {
+  const low = [point(115,46),point(136.3,46),point(136.3,80),point(115,80)]
+  const high = [[115,80],[136.7,80],[136.7,108],[117.5,123],[92,100],[106,83]]
+    .map(([u,v]) => point(u,v))
+  const cap = [point(109,93),point(128,93),point(128,105),point(117,115),point(109,107)]
+  rim(b,cap,53,58,0x838789)
+  top(b,cap,58,0x777878)
+  for (const p of [low, high]) {
+    const tall = p === high
+    const roof = tall ? 53 : 32
+    rim(b,p,0,roof,tall ? 0xa69b8c : 0x857b71)
+    top(b,p,roof,0x858688)
+    for (const [i,a] of p.entries()) {
+      if ((!tall && i === 2) || (tall && i === 0)) continue
+      const w = new Wall(b,...a,...p[(i+1)%p.length])
+      const n = Math.max(2,Math.round(w.len/3.3))
+      const pitch = w.len/n
+      const floors = tall ? 13 : 7
+      const height = (roof-8.6)/floors
+      w.face('flat',0x243439,0,1,w.len,7.4,.05)
+      w.ledge(0x554f4b,w.len/2,8.43,w.len,.27,.46,.2)
+      for (let j=0; j<n; j++) {
+        const x = j*pitch
+        const glazed = tall && (i === 2 || (i === 1 && (j<3 || j>=n-3)))
+        if (near) {
+          w.face('flat',0x9d9c97,x,3.3,.12,5,.1)
+          w.face('flat',0x626b6e,x,6.4,pitch,.13,.1)
+          w.face('flat',0x75797c,x+pitch/2,3.3,.055,5,.1)
+          if (i===2 && tall) w.face('flat',0x87224d,x,5.55,pitch,.52,.12)
+        }
+        for (let k=0; k<floors; k++) {
+          const y = 8.6+k*height
+          const width = glazed ? pitch-.08 : pitch*.59
+          const left = x+(pitch-width)/2
+          const h = glazed ? height-.12 : height*.63
+          const bottom = y+(height-h)/2
+          const out = near && !glazed && i===1 ? .34 : .07
+          if (out>.1) w.ledge(0xc9c7bd,x+pitch/2,bottom+h/2,width+.16,h+.16,out,out/2)
+          w.face('flat',glazed ? 0x385c73 : 0x304853,left,bottom,width,h,out+.02)
+          if (!near) continue
+          w.face('flat',glazed ? 0x547994 : 0x647f88,left,bottom+h*.68,width,h*.32,out+.035)
+          w.face('flat',0xb2b9b9,left+width*.71,bottom,.055,h,out+.05)
+          if (glazed) w.face('flat',0x273f51,x,y,pitch,.22,out+.06)
+        }
+      }
+    }
+  }
+  const street = new Wall(b,...low[1],...low[2])
+  street.face('flat',0xbabcb9,13.5,3.25,7.2,4.85,.19)
+  street.face('flat',0x6d7174,13.9,3.25,6.4,4.1,.21)
+  if (near) for (let k=0; k<19; k++) street.face('flat',0x989995,13.9,3.4+k*.21,6.4,.036,.23)
+  if (near) {
+    palm(street,22.9,3.6,8.4)
+    for (const x of [10.2,23.4]) {
+      street.face('flat',0x797c7c,x,3.34,2.3,2.95,.16)
+      street.face('flat',0x464648,x+1.13,3.34,.04,2.95,.18)
+    }
+    const lobby = new Wall(b,...high[1],...high[2])
+    lobby.ledge(0x53443e,13.6,6.8,7.2,.38,1.9,.94)
+    for (const u of [10.3,16.9]) lobby.ledge(0x897e72,u,5.1,.4,3.6,.65,.31)
+    lobby.face('flat',0x161e22,11,3.3,5.2,3.3,.21)
+    for (const u of [12.2,13.6,15]) lobby.face('flat',0xa89d85,u,3.3,.08,3.3,.25)
+  }
+  return [{p:low,roof:32},{p:high,roof:53}]
 }
