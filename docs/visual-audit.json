@@ -441438,6 +441438,168 @@
         "model": "f42ae764fdd6786b940a1cb1d71e41186ab4cbb4d8f8bd0d1fdeb67def2ef947",
         "note": "Double band of windows restored. Verify entrance lettering."
       }
+    },
+    {
+      "id": "0002174",
+      "segment": "12009201",
+      "baseline": "f0ab2e405ab2001d62b600fe4c3211aca6d2a607",
+      "source": "b62b0104b2e964932078e21286ba8e31d98e129a52d79d14fffc46f5907c15ae",
+      "date": "2025-08-22",
+      "photo": "94dde428115bee8c35dc5341824a08d34d92dbb2fcd51cd382c2b4c2c37eef54",
+      "model": "1acbf00c8223524a213b3c35248617e4105e790d1d3605cd05586dfba0556b64",
+      "yaw": -3.1206351384492304,
+      "view": "South Park and Brannan block (1282.21, 1319.19 m)",
+      "note": "Plain bays replaced the tall ground floor arches and pale cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br66a0",
+        "model": "99fafaecc1173c3b31742e2383dd5d7d023ec684837cb7c0ed0d59ebb5f9bfe9",
+        "note": "Arches restored. Check frontage trees."
+      }
+    },
+    {
+      "id": "0002174",
+      "segment": "12009201",
+      "baseline": "f0ab2e405ab2001d62b600fe4c3211aca6d2a607",
+      "source": "e90340724b3205111d8996348a9c1055ab5928d91972fc6ec4f7dd0210d810ad",
+      "date": "2025-08-22",
+      "photo": "b730d89d3618943d0e3c63fc5f3d206d79b14ead0feff147843815557f4d1a08",
+      "model": "58d4e70aed69f43812685de7f5c693bfa2309f97fca9fe1dcc06c40dc250714d",
+      "yaw": 2.7978911820077172,
+      "view": "South Park and Brannan block (1275.18, 1308.44 m)",
+      "note": "Plain bays replaced the tall ground floor arches and pale cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br66a1",
+        "model": "1e005d7cd6f29ccd773d4dc4e5754364f55a215b3cc918a96560c0b83e445d31",
+        "note": "Grids under cornice. Check bike paint."
+      }
+    },
+    {
+      "id": "0002174",
+      "segment": "12009201",
+      "baseline": "f0ab2e405ab2001d62b600fe4c3211aca6d2a607",
+      "source": "77dd33a68828d632c3fbd006f90e07d9e5754b69347658fed276202e05cde8bb",
+      "date": "2025-08-22",
+      "photo": "e0d2f041dd3a00de86580faf85af8d9cd96003487d561c640807512f214b9d5a",
+      "model": "989c758baf1d2aafccf3aaec2946cd6627a7c16a9badce0b84819fd3ca2cca45",
+      "yaw": 2.4592080376318437,
+      "view": "South Park and Brannan block (1269.71, 1300.16 m)",
+      "note": "Plain bays replaced the tall ground floor arches and pale cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br66a2",
+        "model": "02c6cb2c2cf06791b15b5da4f6faa4e67e66a4ceda41d02dc420ed3eb4df2e8d",
+        "note": "Arched return added. Shelter missing."
+      }
+    },
+    {
+      "id": "0002174",
+      "segment": "12009201",
+      "baseline": "f0ab2e405ab2001d62b600fe4c3211aca6d2a607",
+      "source": "6eff3493b4a9c285a1469891b7799b8aa0d65650b3ee9dcfec968f254e62cb26",
+      "date": "2025-08-22",
+      "photo": "91717803a3a45ebf44ffb1a2a81d0633995ebe00bc2e20dfea060b898ea311cf",
+      "model": "fef9c43776a28f7489a0f53b0f58db21741fb907fc2955d5118c1bfa449a0f9a",
+      "yaw": 1.8399632887483066,
+      "view": "South Park and Brannan block (1257.18, 1282.26 m)",
+      "note": "Plain bays replaced the tall ground floor arches and pale cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br66a3",
+        "model": "5486ea63b353aba6eeb85668f7375fa23ac969fe33eeca193e44362d0a98b09c",
+        "note": "Pale corner wraps to South Park. Check curb ramp."
+      }
+    },
+    {
+      "id": "0002174",
+      "segment": "12009201",
+      "baseline": "f0ab2e405ab2001d62b600fe4c3211aca6d2a607",
+      "source": "3ebc1fbf81b467289f37809d71890302868e2c080d972dfb6f02d4deaf7f04f3",
+      "date": "2025-08-22",
+      "photo": "f73d9285a155ba81f976da00c8b7bf4eea6677d5f84282726e867bbd2c848b86",
+      "model": "71b49d6b3761b295e72eea6de02e16a111d2582086eac44e8c99edb687eced19",
+      "yaw": 1.7099168856492077,
+      "view": "South Park and Brannan block (1253.06, 1276.57 m)",
+      "note": "Plain bays replaced the tall ground floor arches and pale cornice.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br66a4",
+        "model": "aff0696fcd2d992eede0cf185a22fa5c7c2044e8a62c17b3af176e1967c809e0",
+        "note": "Corner opening restored. Check crossing."
+      }
+    },
+    {
+      "id": "0008516",
+      "segment": "3074000",
+      "baseline": "f0ab2e405ab2001d62b600fe4c3211aca6d2a607",
+      "source": "ed2ebf4486e64fff6cffeab49047ff086b4d5c22108cdb8ebe87c074658bb380",
+      "date": "2025-08-18",
+      "photo": "9872205e46ff00b2b8269fc9481d1352e04374020e2fbfe0dbb2f766848e909f",
+      "model": "0922ebfbdb7fd51b7b2d7bc1d0a463841caa5515095beb0f82e5885ac410170b",
+      "yaw": -1.3787673141667331,
+      "view": "South Park and Brannan block (1236.24, 1403.73 m)",
+      "note": "The image misplaced the 318 sign and included adjacent walls.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br66b0",
+        "model": "3771e7d9217baeb0f63497547c15f982bfd3356596ec07e6c13de30022abffb7",
+        "note": "Blue wall replaces false side windows. Check lettering."
+      }
+    },
+    {
+      "id": "0008516",
+      "segment": "3074000",
+      "baseline": "f0ab2e405ab2001d62b600fe4c3211aca6d2a607",
+      "source": "e00c1bcdd8cccae97348745bec96661a8d96d782198b75df32309519028203ce",
+      "date": "2025-08-18",
+      "photo": "cf9349c749e36d265be3373693df758c449b4dd4ed6546bf86efb56ba1c14c94",
+      "model": "46f2b0b7ba22ec93219507effc95a212c44a633fce8c734922cf422b939fd079",
+      "yaw": -1.6146079019544164,
+      "view": "South Park and Brannan block (1243.88, 1398.26 m)",
+      "note": "The image misplaced the 318 sign and included adjacent walls.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br66b1",
+        "model": "510b779105eb9881d6712d3d86c7a6b868f6f6eb6d0283c3027a066100b99b43",
+        "note": "Black canopy and frosted panels added. Check mullions."
+      }
+    },
+    {
+      "id": "0008516",
+      "segment": "3074000",
+      "baseline": "f0ab2e405ab2001d62b600fe4c3211aca6d2a607",
+      "source": "c86e607f67fe4e1303c0c584e11c5c611af930f2548d6903fdf64df047d7ae06",
+      "date": "2025-08-18",
+      "photo": "ef67ff94834b7daf398cc1fbee46bc02426456faa29e6e9bed4a303a775199af",
+      "model": "1dba17100e63e9d4ca1fcf3dfb976ae256202047b9c421745e069f79f0c4d246",
+      "yaw": -1.9560236387281058,
+      "view": "South Park and Brannan block (1251.64, 1392.78 m)",
+      "note": "The image misplaced the 318 sign and included adjacent walls.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br66b2",
+        "model": "b944c7dc5dc5c58e9ad58d84450abb959796afc10736374ca3366457a24a5e88",
+        "note": "318 sign aligned to entrance. Check trees."
+      }
+    },
+    {
+      "id": "0008516",
+      "segment": "3074000",
+      "baseline": "f0ab2e405ab2001d62b600fe4c3211aca6d2a607",
+      "source": "7e7ecc0a70de12cc851229514c0b0507d0553c3cac06764310e8a33cf5adc282",
+      "date": "2025-08-18",
+      "photo": "141d30e0eba8c6e30b974c680cd8c5ef47a65ab8e768d14fbd3cc831f0e8263d",
+      "model": "d7d5d0656fb608311644401b7c873d60ed3547179bd6277a46e7470367f7bd3f",
+      "yaw": -2.315782663088545,
+      "view": "South Park and Brannan block (1262.98, 1392.68 m)",
+      "note": "The image misplaced the 318 sign and included adjacent walls.",
+      "finding": "mismatch",
+      "recheck": {
+        "revision": "soma-secondtown-br66b3",
+        "model": "554eea6c4c0fb0729da6888ee57bfff190f4a418d6436c8c9a543715081ba50e",
+        "note": "Blue frontage ends at lot. Check neighboring garage."
+      }
     }
   ]
 }

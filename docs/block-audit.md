@@ -227,6 +227,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Brannan toward Second | 1,605 | 0 | Six views of red bays and raised base. Entrance depth and curb paint remain open. |
 | Second turn pocket | 1,605 | 0 | Three views rechecked. Arrow rows, curb, crossing and parking corrected. Verify taper and stop line. |
 | Second toward Bryant | 1,605 | 0 | Six views of the clipped corner. Entrance and fire escape details remain open. |
+| South Park and 318 Brannan | 1,605 | 0 | Nine views across two buildings. Check shelter, bicycle paint, tree placement and adjacent garage. |
 
 ## Diller Building on Third
 

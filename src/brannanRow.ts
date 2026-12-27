@@ -8,6 +8,8 @@ const iron = 0x34363c, brick = 0x914c41
 // August 2025 street views, with roof planes from the B23 laser survey.
 // Guard edge order because the two industrial entrances face opposite ways.
 const sites: Record<string, [number, number, number, number]> = {
+  '0002174':[4,1273.7,1324.42,29.5],
+  '0008516':[3,1242.24,1385.62,19.77],
   '0002471':[0,1288.65,1346.41,32.48],
   '0002332':[1,1306.75,1371.61,34.2],
   '0000517':[3,1258.34,1405.27,31.4],
@@ -41,13 +43,53 @@ export function brannanRow(b: Batch, lot: Building, near: boolean, owned: MeshLa
   if (!site) return
   const [edge,x,z,top] = site, p = lot.p
   if (p[edge]?.[0] !== x || p[edge][1] !== z) return
-  const w = new Wall(b,...p[edge],...p[edge+1])
+  const w = new Wall(b,...p[edge],...p[(edge+1)%p.length])
   const parts: Part[] = []
   const y = b.at(...point(w,w.len/2,0.35))
   const warehouse = lot.id==='0001461', office = lot.id==='0001639', east = lot.id==='0002014'
   const plaster = east ? 0x91897c : 0xbbc7c5
   shell(b,parts,p,7,top,warehouse ? 0x59636d : office ? iron : plaster)
-  if (lot.id==='0002471') {
+  if (lot.id==='0002174') {
+    const cream=0xe0ddd6, glass=0x233e44
+    shell(b,parts,volume(w,7,-13,7,16,0,0).p,top,31.9,cream)
+    for (const i of [0,2,4,5,6,7]) {
+      const wall = new Wall(b,...p[i],...p[(i+1)%p.length])
+      wall.face('flat',cream,0,7,wall.len,top-7,0.04)
+      for (const h of [21.17,29.37]) wall.ledge(cream,wall.len/2,h,wall.len,0.33,0.72,0.3)
+      const count = Math.round(wall.len/5.3), span=wall.len/count
+      for (let j=0;j<count;j++) {
+        const mid=(j+0.5)*span, r=span*0.345
+        for (const level of [21.86,25.89]) grid(wall,mid-r,level,r*2,2.41,near)
+        const spring=20.48-r
+        const low=i===4 && j===0 || i===6 && j===1 ? 12.1 : 14.42
+        wall.face('flat',glass,mid-r,low,2*r,spring-low,0.09)
+        const steps=near ? 14 : 6
+        const edge=(k:number)=>wall.pt(mid+r*Math.cos(k*Math.PI/steps),spring+r*Math.sin(k*Math.PI/steps),0.09)
+        for (let k=0;k<steps;k++) b.triangle('flat',glass,wall.pt(mid,spring,0.09),edge(k),edge(k+1))
+        if (near) {
+          for (let k=-3;k<=3;k++) wall.face('flat',iron,mid+k*r/4,low,0.055,spring-low+r*Math.sqrt(1-k*k/16),0.12)
+          for (let h=low+0.49;h<=spring;h+=0.53) wall.face('flat',iron,mid-r,h,2*r,0.053,0.13)
+          wall.ledge(cream,mid,low,2*r,0.14,0.28,0.12)
+        }
+      }
+    }
+  } else if (lot.id==='0008516') {
+    const blue=0x658197, black=0x22272c
+    w.face('flat',blue,0,8,w.len,top-8,0.05)
+    for (const start of [0.37,7.57]) {
+      w.face('flat',0x9baeb3,start,12.24,6.65,2.61,0.09)
+      w.face('flat',0x586772,start,16.8,6.65,1.77,0.09)
+      for (let k=1;k<6;k++) w.face('flat',0xb9bdba,start+6.65*k/6,16.8,0.064,1.77,0.12)
+      for (let k=1;k<3;k++) w.face('flat',0xb9bdba,start,16.8+k*0.59,6.65,0.06,0.13)
+    }
+    w.ledge(black,7.3,15.61,14.6,1.61,0.72,0.31)
+    w.ledge(black,w.len/2,19.21,w.len,1.15,0.85,0.36)
+    w.face('flat',black,15.28,11.3,2.07,3.71,0.08)
+    w.ledge(black,16.31,15.57,2.54,1.67,0.47,0.2)
+    if (near) number(w,'318',16.31,15.32,owned)
+    const side=new Wall(b,...p[2],...p[3])
+    side.face('flat',blue,0,8,side.len,top-8,0.04)
+  } else if (lot.id==='0002471') {
     const ash = 0x575e67, tile = 0xc9ccca
     shell(b,parts,volume(w,14,-18,4.6,4.8,0,0).p,top,37.2,ash)
     for (const i of [0,2,5,7,8]) {

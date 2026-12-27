@@ -20,6 +20,22 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750615022004',
+    image: 'southparkarches',
+    title: 'South Park and Second',
+    note: 'Arches continue around the inset corner under two rows of gridded windows. Check the bus shelter and bike lane.',
+    id: '0002174',
+    shot: '2248906888892024',
+  },
+  {
+    code: '060750615022004',
+    image: 'blue318',
+    title: '318 Brannan',
+    note: 'The entrance sign and black canopy now sit on the blue building. Check the adjacent garage.',
+    id: '0008516',
+    shot: '1433351001253858',
+  },
+  {
+    code: '060750615022004',
     image: 'secondchamfer',
     title: 'Second and Brannan corner',
     note: 'Pale piers rise over the dark ground floor. Check the recess behind the corner railing.',
