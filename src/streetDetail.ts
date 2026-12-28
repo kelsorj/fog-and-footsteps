@@ -8,6 +8,7 @@ import lanes from './surveyedLanes.json' with { type: 'json' }
 import blockWidths from './blockWidths.json' with { type: 'json' }
 import junctions from './junctions.json' with { type: 'json' }
 import chestnutCrossings from './chestnutCrossings.json' with { type: 'json' }
+import bayCrossings from './bayCrossings.json' with { type: 'json' }
 import churchCrossings from './churchCrossings.json' with { type: 'json' }
 import pacificCrossings from './pacificCrossings.json' with { type: 'json' }
 import junctionCrossings from './junctionCrossings.json' with { type: 'json' }
@@ -232,6 +233,7 @@ const crossingFits = new Map((junctionCrossings as CrossingFit[]).map((fit) => [
 
 // Chestnut north crossing spans the surveyed 13.2 m approach.
 for (const fit of chestnutCrossings as CrossingFit[]) crossingFits.set(fit[0].join(), fit)
+for (const fit of bayCrossings as CrossingFit[]) crossingFits.set(fit[0].join(), fit)
 
 // The prior road clipped both zebras to the eastern lane. Keep their
 // position along Church and inset the paint 32 cm from each new curb.
@@ -585,6 +587,10 @@ export class StreetDetail {
     // Keep the routing endpoints at the junctions. Offset only the
     // pavement and parking, using the same normal on every streamed copy.
     for (const [i, [name, width, path]] of roads.entries()) {
+      // Bay's surveyed curbs stay about 16.1 m apart either side of Leavenworth.
+      if (name === 'Bay' && width === 14 && path.length === 2 &&
+          path.some(([x, z]) => x === -587.76 && z === -1549.21))
+        roads[i] = [name, 16.15, path]
       // Chestnut to the Francisco split. Survey offsets from the node
       // are 6 m west and 7.2 m east. Keep routing on the original path.
       if (name === 'Leavenworth' && width === 9 && path.length === 2 &&

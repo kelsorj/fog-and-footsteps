@@ -1082,3 +1082,14 @@ test('Upper Francisco keeps its surveyed width and offset across streamed copies
     assert.ok(Math.abs(path[0][1] + width / 2 + 1439.9) < 0.05)
   }
 })
+
+test('Bay follows surveyed curbs on both sides of Leavenworth', () => {
+  const segments = tile('-3_-7').roads.filter(([name,,path]) =>
+    name === 'Bay' && path.some(([x,z]) => x === -587.76 && z === -1549.21))
+  assert.equal(segments.length, 2)
+  for (const [,width] of segments) assert.equal(width, 16.15)
+  for (const x of [-597.1, -578.5]) {
+    const [,z,,end] = map.marks.find(([a,,b]) => a === x && b === x)
+    assert.ok(Math.abs(Math.abs(end - z) - 16.15) < 0.01)
+  }
+})

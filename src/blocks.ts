@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021016',
+    image: 'bayleaven',
+    title: 'Bay at Leavenworth',
+    note: 'Widened Bay to match surveyed curbs and realigned the crosswalks. Corner homes remain open.',
+    walk: './#walk--590_-1535',
+    shot: '1602757618554719',
+  },
+  {
+    code: '060750102021016',
     image: 'garagehill',
     title: 'Leavenworth hillside garages',
     note: 'Lowered the driveway to expose both garage openings and added the garden stairs. Check threshold heights.',

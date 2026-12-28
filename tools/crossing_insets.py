@@ -88,7 +88,7 @@ def bake(points, marks, city, ct, model, mt):
             originals.append((index, mark))
     fitted = {
         tuple(a): (b, t)
-        for file in ("src/junctionCrossings.json", "src/churchCrossings.json", "src/pacificCrossings.json", "src/chestnutCrossings.json")
+        for file in ("src/junctionCrossings.json", "src/churchCrossings.json", "src/pacificCrossings.json", "src/chestnutCrossings.json", "src/bayCrossings.json")
         for a, b, t in json.loads(Path(file).read_bytes())
     }
     nodes = list(points)
