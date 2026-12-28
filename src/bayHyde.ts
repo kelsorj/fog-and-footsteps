@@ -25,6 +25,12 @@ export const bayJunctions = [
     { x: -1037.1, z: -1537.1, dx: 1, dz: -1 },
     { x: -1019.2, z: -1537.1, dx: -1, dz: -1 },
   ] },
+  { tile: '-5_-7', x: -1174.6, z: -1546.81, poles: [
+    { x: -1191.4, z: -1558.1, dx: 1, dz: 1 },
+    { x: -1158.2, z: -1557, dx: -1, dz: 1 },
+    { x: -1192, z: -1535, dx: 1, dz: -1 },
+    { x: -1158.2, z: -1536.4, dx: -1, dz: -1 },
+  ] },
   { tile: '-4_-7', x: -880.9, z: -1547.11, poles: [
     { x: -889.9, z: -1557.1, dx: 1, dz: 1 },
     { x: -873.3, z: -1557.6, dx: -1, dz: 1 },
@@ -90,9 +96,11 @@ export const jonesArms = [
 ]
 
 // Shared bases with the far-side heads at Polk.
-export const polkArms = [
+export const westBayArms = [
   { ...bayJunctions[0].poles[0], reach: 7.5 },
   { ...bayJunctions[0].poles[3], reach: -7.5 },
+  { ...bayJunctions[1].poles[0], reach: 7.1 },
+  { ...bayJunctions[1].poles[3], reach: -7.1 },
 ]
 
 export function bayMasts(b: Batch, arms: typeof jonesArms) {

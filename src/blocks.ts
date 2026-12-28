@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022005',
+    image: 'bayvanness',
+    title: 'Bay and Van Ness',
+    note: 'Fitted curbs and medians, yellow crossings and signal arms.',
+    walk: './#walk--1182_-1566_0000295',
+    shot: '535727671015446',
+  },
+  {
     code: '060750102022002',
     image: 'galileogym',
     title: 'Galileo Gymnasium',

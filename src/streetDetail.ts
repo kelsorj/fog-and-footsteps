@@ -239,6 +239,14 @@ const hydeNorthFits: CrossingFit[] = [
   [[-726.5,-1658.9,-726.3,-1648.5,0],[-723,-1662,-723,-1645.6,0],[1.1,1.1]],
   [[-739.2,-1664.3,-730.9,-1664.3,0],[-742.8,-1666,-727.4,-1666,0],[1.1,1.1]],
 ]
+// Bay and Van Ness. Extend the walking paths onto the surveyed returns.
+const bayVanNessFits: CrossingFit[] = [
+  [[-1194.1,-1541.6,-1194.3,-1552,0],[-1194.5,-1536.1,-1194.5,-1557.3,0],[1.65,1.65]],
+  [[-1161.7,-1538.1,-1192,-1536.1,0],[-1159.1,-1535.4,-1191.4,-1534.6,0],[1.85,1.85]],
+  [[-1160,-1556.6,-1159.3,-1539.8,0],[-1157,-1556.4,-1157,-1537.3,0],[1.66,1.66]],
+  [[-1191.5,-1560.2,-1164,-1559,0],[-1190.7,-1559.3,-1159,-1559.3,0],[2.1,1.85]],
+]
+for (const fit of bayVanNessFits) crossingFits.set(fit[0].join(), fit)
 for (const fit of hydeNorthFits) crossingFits.set(fit[0].join(), fit)
 
 // Chestnut north crossing spans the surveyed 13.2 m approach.
@@ -907,6 +915,18 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
     g.globalAlpha = 0.82 + (wear % 13) * 0.011
     const acrossChurch = (x === churchNorth[0] && z === churchNorth[1]) || (x === churchSouth[0] && z === churchSouth[1])
     const across19th = x === acrossNineteenth[0] && z === acrossNineteenth[1]
+    if (Math.abs(centerX+1174.6)<21 && Math.abs(centerZ+1546.81)<15) {
+      g.fillStyle='#eabb56'
+      const n=Math.round(length/1.86)
+      for (let i=0;i<n;i++) {
+        const t=(i+0.5)/n
+        const a=x+(u-x)*t
+        if (length>24 && (centerZ<-1547 ? a>-1177.5 && a<-1172.2 : a>-1177.9 && a<-1175.1)) continue
+        g.fillRect(t*length-0.33,-1.5,0.66,3)
+      }
+      g.restore()
+      continue
+    }
     // Bay and Polk, Mapillary 904511770956882. Broad yellow bars on all four arms.
     if (Math.abs(centerX + 1028.07) < 14 && Math.abs(centerZ + 1546.96) < 14) {
       g.fillStyle = '#eabb56'

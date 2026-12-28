@@ -5394,7 +5394,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 26702000,FRANCISCO ST / POLK ST,-1027.91,-1441.07,discrepancy,101.4,108.5,72.9,69.5,yes,4,0
 26703000,BEACH ST / POLK ST,-1028.41,-1756.77,discrepancy,90.7,92.6,74.3,74.3,unknown,3,0
 26704000,NORTH POINT ST / POLK ST,-1028.24,-1651.71,discrepancy,94.7,99.6,63.1,60.2,unknown,4,0
-26705000,BAY ST / VAN NESS AVE,-1174.6,-1546.81,partial,81.9,11.8,5.1,29.9,yes,3,0
+26705000,BAY ST / VAN NESS AVE,-1174.6,-1546.81,within-tolerance,81.9,80.9,100.0,100.0,yes,3,0
 26706000,FRANCISCO ST / VAN NESS AVE,-1174.43,-1441.14,discrepancy,93.0,27.8,9.1,29.1,yes,5,0
 26708000,NORTH POINT ST / VAN NESS AVE,-1174.77,-1651.56,partial,76.0,23.0,2.6,0.0,yes,2,0
 26709000,GOUGH ST / UNION ST,-1467.28,-918.07,within-tolerance,101.9,103.7,100.0,100.0,yes,4,0
@@ -7954,7 +7954,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 50274000,MEACHAM PL,-764.11,474.37,discrepancy,41.5,49.1,100.0,88.4,unknown,0,0
 50275000,ADA CT,-680.32,579.39,discrepancy,42.3,49.0,25.6,25.0,unknown,0,0
 50277000,FORT MASON 13 / FORT MASON 15 / FRANKLIN ST,-1322.82,-1585.12,insufficient-survey,0.0,119.7,,,unknown,0,0
-50278000,FORT MASON 17 / FORT MASON 21 / MACARTHUR AVE,-1204.51,-1594.48,discrepancy,27.9,132.0,0.0,0.0,unknown,0,0
+50278000,FORT MASON 17 / FORT MASON 21 / MACARTHUR AVE,-1204.51,-1594.48,discrepancy,27.9,133.9,0.0,0.0,unknown,0,0
 50279000,FRANKLIN ST / FUNSTON RD,-1355.2,-1905.58,insufficient-survey,0.0,81.0,,,unknown,0,0
 50280000,FUNSTON RD / POPE RD,-1398.28,-1902.82,insufficient-survey,0.0,102.9,,,unknown,0,0
 50281000,FORT MASON 8 / MACARTHUR AVE,-1440.53,-1714.18,insufficient-survey,0.0,74.7,,,unknown,0,0
@@ -9585,7 +9585,7 @@ cnn,streets,x,z,status,survey_m,game_m,survey_near_game_pct,game_near_survey_pct
 54176000,CATHERINE CT,-1408.6,3575.16,insufficient-survey,0.0,0.0,,,unknown,0,0
 54177000,FORT MASON 17 / FORT MASON 18 / FORT MASON 20,-1261.8,-1572.22,discrepancy,26.8,121.4,0.0,0.0,unknown,0,0
 54178000,FORT MASON 18 / FORT MASON 19 / FORT MASON 20,-1305.59,-1683.27,insufficient-survey,0.0,120.8,,,unknown,0,0
-54179000,BAY ST / FORT MASON 21,-1203.13,-1546.78,discrepancy,55.4,102.8,7.5,4.3,yes,1,0
+54179000,BAY ST / FORT MASON 21,-1203.13,-1546.78,discrepancy,55.4,94.7,41.2,24.6,yes,1,0
 54180000,VAN NESS AVE,-1174.92,-1750.57,discrepancy,92.2,92.6,7.0,9.8,unknown,0,0
 54181000,LAGUNA ST / LARCH ST,-1758.81,895.15,discrepancy,80.5,101.8,91.9,72.7,unknown,0,0
 54182000,MEDICAL CENTER WAY / PARNASSUS AVE,-4565.71,2423.49,discrepancy,78.2,100.8,61.7,47.6,yes,1,0

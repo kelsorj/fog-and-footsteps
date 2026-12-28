@@ -1,4 +1,4 @@
-import { baySignalPosts, baySignals, bayMasts, jonesArms, polkArms, jonesPaint } from "./bayHyde"
+import { baySignalPosts, baySignals, bayMasts, jonesArms, westBayArms, jonesPaint } from "./bayHyde"
 import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
@@ -3040,7 +3040,7 @@ export class CityWorld {
       northPointStop(b, block.owned)
     }
     if (near && (key === "-4_-7" || key === "-5_-7")) baySignalPosts(b, key)
-    if (near && key === "-5_-7") bayMasts(b, polkArms)
+    if (near && key === "-5_-7") bayMasts(b, westBayArms)
     if (near && key === "-4_-7") northViewCourt(b, block.owned)
     if (near && key === "-2_-7") bayMasts(b, jonesArms)
     if (near && key === "-3_-7") for (let x = -526.45; x < -511.45; x += 2)

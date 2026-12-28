@@ -332,6 +332,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Galileo on Bay | 1,605 | 0 | Classroom front and arched gate. |
 | Galileo field | 1,605 | 0 | Field boundary and gate. |
 | Galileo Gymnasium | 1,605 | 0 | Restored windows and inscription. |
+| Bay and Van Ness | 1,605 | 0 | Fitted curbs and islands, yellow stripes and signals. |
 
 ## Diller Building on Third
 

@@ -1,4 +1,4 @@
-import { bayJunctions, bayPoles, polkArms, jonesArms } from "./bayHyde"
+import { bayJunctions, bayPoles, westBayArms, jonesArms } from "./bayHyde"
 import { thirdKingSignal } from './kingThird'
 import type { SignalHead } from './streets'
 import { StreetActivity } from './streetActivity'
@@ -143,7 +143,7 @@ export class MotorTraffic {
       this.layer,
       new T.CylinderGeometry(0.148, 0.148, 0.02, 12).rotateZ(Math.PI / 2),
       new T.MeshBasicMaterial(),
-      heads.length + 1 + 2 * bayPoles.length + jonesArms.length + polkArms.length,
+      heads.length + 1 + 2 * bayPoles.length + jonesArms.length + westBayArms.length,
     )
     this.streetActivity = new StreetActivity(scene)
     this.decks = deckCars(world.decks)
@@ -376,7 +376,8 @@ export class MotorTraffic {
       const phase = signalPhase(junction.x, junction.z)
       const bay = lenses[this.flow.signal(phase, true)]
       const crossStreet = lenses[this.flow.signal(phase, false)]
-      if (junction.tile === '-5_-7') for (const {x,z,dx,reach} of polkArms) {
+      if (junction.tile === '-5_-7') for (const {x,z,dx,reach} of westBayArms) {
+        if (!junction.poles.some(p => p.x === x && p.z === z)) continue
         const height = this.world.terrain.at(x,z) + 6.15
         add(this.signals, this.local.makeTranslation(x+dx*0.27,height+bay.offset,z+reach),bay.color)
       }
