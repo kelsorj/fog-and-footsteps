@@ -1066,6 +1066,10 @@ function architecture(
   clearance?: Uint32Array,
   renderedDrives?: Set<string>,
 ) {
+  // Leave walking space behind the Bay curb. Keep the surveyed bay rhythm
+  // and apply the same approximate setback to roof, facade and collisions.
+  if (item.id === '0004480' && item.p[37]?.[1] === -1540.62)
+    item = { ...item, p: item.p.map(([x,z], i): Point => [x, i >= 37 ? z + 2.55 : z]) }
   const { p, id } = item,
     r = random(+id)
   if (oceanBuilding(batch, item, world, entry.owned, near ? entry.colliders : undefined)) return
@@ -1750,7 +1754,7 @@ function architecture(
     const h = top - base
     const mapped = near && photo && matches(photo, a, end)
     if (persistent && !mapped) continue
-    if (!mapped && id === "0004480" && bayApartments(w, i, base, top, near)) continue
+    if (!mapped && id === '0004480' && bayApartments(w, i, base, top, near)) continue
     if (!mapped && id === '0023796' && lookoutHouse(w, i, base, top, near)) continue
     if (!mapped && id === '0030603' && chestnutCorner(w, i, base, top, near)) continue
     if (!mapped && townsendReturns(w,id,i,base,top,near)) continue

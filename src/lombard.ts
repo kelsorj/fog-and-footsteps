@@ -938,6 +938,37 @@ export function leavenworthApron(b: Batch, near: boolean) {
 
 // Leavenworth frontage at Bay. Keep the surveyed angled and square bays.
 export function bayApartments(w: Wall, i: number, base: number, top: number, near: boolean) {
+  if (i >= 37 && i <= 45) {
+    const grade = w.b.at(-610, -1539)
+    const sill = grade + 4.4
+    const projected = i === 39 || i === 45
+    const color = projected ? 0xb6c1ca : 0xe1e1dc
+    w.face('flat', color, 0, base, w.len, top - base)
+    if (w.len < 1) return true
+    const panels = Math.ceil(w.len / 4.5)
+    const span = w.len / panels
+    const levels = Math.max(1, Math.round((top - sill) / 3))
+    const pitch = (top - sill) / levels
+    for (let j = 0; j < panels; j++) {
+      const x = j * span
+      const u = x + span / 2
+      w.face('flat', 0x989490, x, base, span, sill - base, 0.02)
+      w.face('flat', 0xbcc3c7, x + 0.18, base, span - 0.36, grade + 1.7 - base, 0.04)
+      w.face('flat', 0x24292a, x + 0.18, grade + 1.7, span - 0.36, 2.32, 0.04)
+      if (near) {
+        for (let t = 0.24; t < span - 0.18; t += 0.19)
+          w.ledge(0x656563, x + t, grade + 2.86, 0.026, 2.32, 0.035, 0.08)
+        w.ledge(0x777673, u, grade + 2.9, span, 0.05, 0.05, 0.08)
+      }
+      for (let k = 0; k < levels; k++) {
+        const y = sill + k * pitch + 0.28
+        windowPane(w, u, y, span - 0.47, pitch * 0.68, 3, 0, 0xecebe7)
+        if (near) railing(w, u, y, span - 0.38, 0.14, 0x646b71)
+      }
+    }
+    w.ledge(color, w.len / 2, sill, w.len, 0.22, 0.38, 0.14)
+    return true
+  }
   if (i < 13 || i > 36) return false
   const u = w.len / 2
   const grade = w.b.at(w.x + u * w.dx, w.z + u * w.dz)

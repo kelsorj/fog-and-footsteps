@@ -263,6 +263,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Leavenworth hillside garages | 1,605 | 0 | Cleared two garage openings at 0059032. Thresholds and garden steps remain open. |
 | Bay at Leavenworth | 1,605 | 0 | Widened Bay and adjusted crossings. Hyde and Leavenworth now pass curb checks. Columbus remains open. |
 | Leavenworth apartments near Bay | 1,605 | 0 | Reworked 0004480 street frontage. Bay side and garage spacing open. |
+| Bay frontage west of Leavenworth | 1,605 | 0 | Restored sidewalk space and screened parking at 0004480. Setback and panel dimensions approximate. |
 
 ## Diller Building on Third
 

@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021016',
+    image: 'baygrilles',
+    title: 'Bay Street apartment frontage',
+    note: 'Restored the sidewalk, screened parking and wide upper windows. Setback and panel dimensions remain estimates.',
+    walk: './#walk--603_-1552_0004480',
+    shot: '8872486639436032',
+  },
+  {
+    code: '060750102021016',
     image: 'bayflats',
     title: 'Leavenworth apartments near Bay',
     note: 'Replaced repeated entry doors with garage bays, wider windows, rails and fire escapes. Bay frontage remains open.',
