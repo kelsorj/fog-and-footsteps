@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102022005',
+    image: 'galileobay',
+    title: 'Galileo on Bay Street',
+    note: 'Restored classroom windows and the recessed arched entrance.',
+    walk: './#walk--1085_-1548_0000956',
+    shot: '1432082481381457',
+  },
+  {
     code: '060750102022003',
     image: 'baypolkarch',
     title: 'Bay and Polk northeast',

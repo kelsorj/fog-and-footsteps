@@ -329,6 +329,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay and Polk southeast | 1,605 | 0 | Fitted curbs and rebuilt corner. |
 | Bay and Polk crossings | 1,605 | 0 | Added yellow crossings and traffic signals. |
 | Bay and Polk northeast | 1,605 | 0 | Restored corner bays, fire escapes and entrance. |
+| Galileo on Bay | 1,605 | 0 | Classroom front and arched gate. |
 
 ## Diller Building on Third
 

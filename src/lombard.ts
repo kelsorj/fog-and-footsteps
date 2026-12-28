@@ -3421,3 +3421,61 @@ export function bayPolkArch(b: Batch, lot: Building, near: boolean) {
     windowPane(w,u,y+1.19,1.14,2.13,2,0.12,stone)
   return recordProfile(lot,parts)
 }
+
+// Bay-facing classroom wing only. Keep the other school elevations and
+// courtyard on the existing footprint and roof model.
+export function galileoBayWall(w: Wall, base: number, top: number, near: boolean) {
+  const y=w.b.at(w.x,w.z)
+  const peach=0xca9883, plaster=0xeee0c9, trim=0xe2c7a8
+  const band=y+4.46
+  w.face('flat',peach,0,base,w.len,band-base)
+  w.face('flat',plaster,0,band,w.len,top-band)
+  w.ledge(trim,w.len/2,band,w.len,0.21,0.31,0.12)
+  w.ledge(trim,w.len/2,top-0.16,w.len,0.29,0.4,0.16)
+  const step=(top-band-0.41)/3
+  for (let j=0;j<4;j++) {
+    const h=j===0?y+0.99:band+(j-1)*step+0.59
+    const height=j===0?2.51:step-1.12
+    for (let k=0;k<13;k++) {
+      const center=1.86+k*3.33
+      const single=k===0 || k===12
+      for (const dx of single?[0]:[-0.68,0.68]) {
+        const u=center+dx
+        windowPane(w,u,h,1.12,height,near?2:1,0.04,0x302f31)
+        if (near) w.ledge(0x302f31,u,h+height*0.34,1.1,0.058,0.04,0.12)
+      }
+    }
+  }
+  for (const u of [1.86,w.len-2.06]) {
+    for (const dx of [-1.23,1.23])
+      w.ledge(trim,u+dx,(top+band)/2,0.24,top-band,0.27,0.12)
+    w.ledge(peach,u,band-0.37,3.03,0.89,0.36,0.16)
+    w.ledge(trim,u,band+step-0.24,3.14,0.22,0.47,0.2)
+  }
+  if (near) for (const u of [5.8,12.48,29.13,35.79]) shrub(w,u,0.76,1.37)
+}
+
+export function galileoGate(w: Wall, i: number, base: number, top: number, near: boolean) {
+  const y=w.b.at(-1086,-1535)
+  const trim=0xe4c9ac, peach=0xc59580
+  w.face('flat',peach,0,base,w.len,y+4.54-base)
+  w.face('flat',0xe9d8be,0,y+4.54,w.len,top-y-4.54)
+  w.ledge(trim,w.len/2,y+4.54,w.len,0.2,0.32,0.13)
+  if (i===0) {
+    arch(w,1.82,y-0.24,1.09,3.65,0.36,0.08,peach,0x302728)
+    if (near) for (let j=0;j<11;j++) w.ledge(0x504642,0.85+j*0.19,y+1.71,0.04,3.42,0.05,0.15)
+  }
+  if (i===2) {
+    w.face('flat',0x382e2b,0,y-0.31,w.len,4.1,0.06)
+    w.ledge(0x776456,w.len/2,y+4,w.len,0.18,3.3,1.63)
+  }
+  for (let j=0;j<3;j++) {
+    const h=y+4.75+j*(top-y-4.72)/3
+    const count=i===2?3:1
+    for (let k=0;k<count;k++) {
+      const u=w.len*(k+0.5)/count
+      arch(w,u,h,1.16,1.69,1.14,0.08,trim,0x524841)
+      railing(w,u,h,2.32,0.18,0x453d38)
+    }
+  }
+}
