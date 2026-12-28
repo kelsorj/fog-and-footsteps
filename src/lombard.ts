@@ -747,9 +747,9 @@ export function chestnutCorner(w: Wall, edge: number, base: number, top: number,
 }
 
 // Northbound Leavenworth, Mapillary 647602989722572. The small plate is indistinct.
-function stopPost(b: Batch, owned: Material[], sign: Wall) {
+function stopPost(b: Batch, owned: Material[], sign: Wall, shared?: string) {
   const y = b.at(sign.x, sign.z)
-  const key = artwork(b, 'chestnutStop', 128, 128, (g) => {
+  const key = shared ?? artwork(b, 'chestnutStop', 128, 128, (g) => {
     g.beginPath()
     for (let i = 0; i < 8; i++) {
       const angle = ((i + 0.5) * Math.PI) / 4
@@ -766,10 +766,11 @@ function stopPost(b: Batch, owned: Material[], sign: Wall) {
     g.font = 'bold 47px sans-serif'
     g.fillText('STOP', 64, 81, 106)
   })
-  owned.push(b.materials[key])
+  if (!shared) owned.push(b.materials[key])
   b.post(0x505150, sign.x, y - 0.15, sign.z, 2.99, 0.06)
   sign.face(key, 0xffffff, -0.4, y + 2.14, 0.8, 0.8, 0.044)
   sign.ledge(0x992423, 0, y + 2.04, 0.45, 0.14, 0.04, 0.045)
+  return key
 
 }
 
@@ -3806,4 +3807,12 @@ export function lombardWhite(b: Batch, lot: Building, near: boolean) {
     }
   }
   return recordProfile(lot,parts)
+}
+
+// Approximate positions from the four-way stop at Polk and Lombard.
+export function polkStops(b: Batch, owned: Material[]) {
+  const key = stopPost(b,owned,new Wall(b,-1040,-1224.45,-1040,-1223.45))
+  stopPost(b,owned,new Wall(b,-1015.6,-1239.4,-1015.6,-1240.4),key)
+  stopPost(b,owned,new Wall(b,-1020.2,-1220.5,-1019.2,-1220.5),key)
+  stopPost(b,owned,new Wall(b,-1035.3,-1244.8,-1036.3,-1244.8),key)
 }

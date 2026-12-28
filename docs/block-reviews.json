@@ -815,5 +815,11 @@
     "checked": "Compared 0013919 in six views. Rebuilt yellow frontage with tile edge, iron stairs, two garage doors and balconies. Compared three views of 0023512, rebuilt stepped upper story, balconies, entry and garden stair.",
     "open": "Confirm roof elevation relative to sidewalk, side and rear openings, driveway slopes and stair dimensions. Verify 0023512 stair dimensions, roof profile and hidden elevations.",
     "evidence": "https://www.mapillary.com/app/?pKey=373481564239076"
+  },
+  "060750102011003": {
+    "name": "Lombard at Polk",
+    "checked": "Compared three views of 26691000. Fitted all four corners and crossings, added stop signs and KEEP CLEAR.",
+    "open": "Verify pole offsets, ramp positions, stripe spacing and neighboring buildings.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1109327963008521"
   }
 }

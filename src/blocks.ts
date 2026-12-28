@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102011003',
+    image: 'polklombard',
+    title: 'Lombard and Polk',
+    note: 'Surveyed corners, four crossings, stop signs and KEEP CLEAR paint.',
+    walk: './#walk--1011_-1233',
+    shot: '1109327963008521',
+  },
+  {
     code: '060750102011002',
     image: 'lombardwhite',
     title: 'Lombard garden stair',
