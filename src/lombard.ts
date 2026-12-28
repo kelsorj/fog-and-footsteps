@@ -2438,3 +2438,46 @@ export function northPointCottage(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Paired North Point views, June 2022. The taller western house has
+// a projecting window stack. The eastern garage sits back from it.
+export function northPointPair(b: Batch, lot: Building, near: boolean) {
+  const west=lot.id==='0077196'
+  const parts: Part[]=[]
+  const index=west?10:12
+  const w=new Wall(b,...lot.p[index],...lot.p[index+1])
+  const base=b.at(w.x,w.z)
+  const floors=west?3:2
+  const top=base+3.1+floors*3.1
+  const trim=0xe6dfd4, paint=west?0xc6ae8e:0x918d85
+  shell(b,parts,lot.p,lot.base-4,top,paint,0x6c6965)
+  const ground=west?panel(w,-1.95,w.len+0.56,-0.91):w
+  if (west) {
+    // The bay projects above the garage only.
+    w.ledge(trim,2.15,base+2.82,4.4,0.19,0.35,0.08)
+    garage(w,1.66,base,3.15,trim,true)
+    w.face('flat',0x453834,3.42,base-0.16,0.85,2.53,0.06)
+  } else {
+    garage(w,4,base,4.76,0x403e3d,false)
+    w.face('flat',0x342d2a,0.23,base-0.15,1.13,2.51,0.06)
+    w.ledge(0x696561,3.36,base+2.83,6.82,0.27,1.05,0.46)
+  }
+  for (let j=0;j<floors;j++) {
+    const y=base+3.02+3.1*j
+    if (west) {
+      windowPane(w,2.15,y+0.48,3.21,1.99,5,0.07,trim)
+      windowPane(ground,0.95,y+0.48,1.38,1.99,2,0.06,trim)
+      if (near) for (const h of [0.96,1.98])
+        w.ledge(trim,2.15,y+h,3.22,0.045,0.05,0.16)
+    } else {
+      windowPane(w,1.91,y+0.78,2.84,1.46,3,0.08,trim)
+      windowPane(w,5.13,y+0.14,1.87,2.16,2,0.06,trim)
+      w.ledge(0x45464a,5.13,y,2.3,0.13,0.93,0.42)
+      if (near) railing(w,5.13,y,2.27,0.83)
+    }
+  }
+  ground.ledge(trim,ground.len/2,top,ground.len+0.23,0.18,0.83,0.33)
+  if (west) w.ledge(trim,2.15,top,4.6,0.23,0.54,0.21)
+  else w.ledge(paint,5.22,top+0.12,3,0.29,1.2,0.39)
+  return recordProfile(lot,parts)
+}

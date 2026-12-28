@@ -304,6 +304,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Leavenworth at North Point | 1,605 | 0 | Restored STOP lettering and two signs from August 2021. |
 | Leavenworth corner homes | 1,605 | 0 | Rebuilt the corner wing of 0004753. |
 | North Point cottage | 1,605 | 0 | Rebuilt gable, dormers and terrace of 0036669. |
+| North Point west of Leavenworth | 1,605 | 0 | Rebuilt the garages, window bays and balconies of 0015186 and 0077196. |
 
 ## Diller Building on Third
 

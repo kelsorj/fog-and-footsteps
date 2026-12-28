@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021008',
+    image: 'northpointpair',
+    title: 'North Point west of Leavenworth',
+    note: 'Matched the staggered rooflines, divided windows, balconies and contrasting garage doors.',
+    walk: './#walk--608_-1655_0015186',
+    shot: '5394578057336209',
+  },
+  {
+    code: '060750102021008',
     image: 'northpointcottage',
     title: 'North Point corner cottage',
     note: 'Rebuilt the pitched roof, dormers, pink walls and outdoor dining area.',

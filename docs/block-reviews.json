@@ -758,8 +758,8 @@
   },
   "060750102021008": {
     "name": "North Point at Columbus",
-    "checked": "Compared North Point and Leavenworth approaches and tested curb proximity at 25573000, 25575000 and 25576000. Compared 0036669 from North Point and Leavenworth.",
-    "open": "Check crossing stripes, stop markings, poles and buildings. No buildings verified. Confirm rear roof, entry dimensions and current patio layout.",
+    "checked": "Compared North Point and Leavenworth approaches and tested curb proximity at 25573000, 25575000 and 25576000. Compared 0036669 from North Point and Leavenworth. Compared 0015186 from two North Point views.",
+    "open": "Check crossing stripes, stop markings, poles and buildings. No buildings verified. Confirm rear roof, entry dimensions and current patio layout. Verify rear elevation and balcony depths of 0015186.",
     "evidence": "https://www.mapillary.com/app/?pKey=375183414803296"
   },
   "060750101011020": {
@@ -767,5 +767,11 @@
     "checked": "Matched northbound STOP lettering and paired signs to WavyPanels 251557706632890, August 2021.",
     "open": "Confirm current restrictions, traffic behavior, refuge posts, crossing stripes and buildings.",
     "evidence": "https://www.mapillary.com/app/?pKey=251557706632890"
+  },
+  "060750102021007": {
+    "name": "North Point west of Leavenworth",
+    "checked": "Compared 0077196 garage and projecting bay in two June 2022 views.",
+    "open": "Check roof and rear, entry recess, remaining buildings and utilities.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1377898559679757"
   }
 }
