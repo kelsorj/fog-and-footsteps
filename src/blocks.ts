@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102022002',
+    image: 'galileogym',
+    title: 'Galileo Gymnasium',
+    note: 'Restored the 1925 inscription and gym windows on Bay and Van Ness.',
+    walk: './#walk--1147_-1547_0001683',
+    shot: '661656858938619',
+  },
+  {
+    code: '060750102022002',
     image: 'galileofield',
     title: 'Galileo athletic field',
     note: 'Added the field boundary and gate along Bay and the return on Polk.',

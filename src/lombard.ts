@@ -3482,21 +3482,65 @@ export function galileoGate(w: Wall, i: number, base: number, top: number, near:
 
 // Athletic field across Bay. The east wing sits behind the perimeter wall
 // and below street sightlines. Keep the gate closed as photographed.
-export function galileoField(b: Batch, lot: Building, near: boolean) {
+export function galileoField(b: Batch, lot: Building, near: boolean, owned: Material[]) {
   const parts: Part[]=[]
   const p=lot.p
   const sand=0xd6ac88, cap=0xe2c39e, shadow=0x9f795e
   const grade=b.at(-1094,-1558)
   const annex=[p[0],p[1],p[2],[-1105.24,-1585.29] as [number,number]]
-  const main=[annex[3],...p.slice(3),p[0]]
+  const main=[annex[3],...p.slice(3,6),p[10],p[11],p[0]]
   shell(b,parts,annex,lot.base-4,grade+1.35,sand,0x805444)
-  shell(b,parts,main,lot.base-4,grade+8.16,0xe4c5aa,0x704737)
+  const bone=0xf0e4d2, frame=0x59514a
   const hall=new Wall(b,...p[10],...p[11])
-  hall.ledge(cap,hall.len/2,grade+7.88,hall.len,0.28,0.57,0.15)
-  for (let j=0;j<7;j++) {
-    const u=2.2+j*4.4
-    arch(hall,u,grade+2.21,1.78,2.81,1.74,0.1,cap,0xb87962)
-    hall.ledge(cap,u,grade+2.18,3.81,0.21,0.19,0.08)
+  const floor=b.at(hall.x,hall.z)
+  shell(b,parts,main,lot.base-4,floor+7.28,bone,0x704737)
+  hall.ledge(cap,hall.len/2,floor+7.06,hall.len,0.28,0.57,0.15)
+  hall.face('flat',sand,0,lot.base-4,hall.len,floor+6.37-lot.base,0.04)
+  arch(hall,2.14,floor-0.24,1.77,5.33,0.62,0.13,cap,0x272423)
+  railing(hall,2.14,floor+1.28,3.49,0.24)
+  for (let j=0;j<4;j++) for (const dx of [-0.84,0.84])
+    windowPane(hall,8.28+j*4.56+dx,floor+2.69,1.34,3.81,2,0.07,0x302d2b)
+  arch(hall,27.72,floor+2.55,1.54,2.31,1.49,0.1,cap,0xad705c)
+  for (const u of [25.32,30.06]) hall.ledge(sand,u,floor+4.63,0.53,4.29,0.24,0.13)
+
+  const front=new Wall(b,...p[8],...p[9])
+  const west=new Wall(b,...p[7],...p[8])
+  const y=b.at(front.x,front.z)
+  const top=y+11.31
+  shell(b,parts,p.slice(5,10),lot.base-5,top,bone,0x866754)
+  for (const w of [front,west]) {
+    const south=w===front
+    const band=y+2.71
+    w.face('flat',sand,0,lot.base-5,w.len,band-lot.base+5,0.03)
+    for (const h of [band,top-0.29,top])
+      w.ledge(cap,w.len/2,h,w.len+0.22,0.18,0.41,0.17)
+    const count=south?3:5
+    for (let k=0;k<count;k++) {
+      const u=w.len/2+(k-(count-1)/2)*4.92
+      const high=south || k===0 || k===4
+      const bottom=high?y+8.42:y+5.18
+      for (const dx of [-1.74,1.74]) w.ledge(cap,u+dx,band+3.93,0.12,7.18,0.16,0.09)
+      w.ledge(cap,u,band+0.53,3.46,0.12,0.16,0.09)
+      windowPane(w,u,bottom,3.35,top-bottom-0.88,3,0.11,frame)
+      if (near) for (let h=bottom+0.63;h<top-0.9;h+=0.66)
+        w.ledge(frame,u,h,3.24,0.05,0.05,0.21)
+      w.ledge(shadow,u,bottom-0.08,3.56,0.15,0.29,0.18)
+    }
+    for (const u of (south?[3.55,6.08,8.57,11.11,13.62,16.15]:[2.52,10.42,12.27,15.96,17.85,22.78]))
+      windowPane(w,u,y+1.02,1.05,1.23,1,0.06,shadow)
+  }
+  west.face('flat',0x403b38,5.92,y-0.53,1.84,2.68,0.09)
+  front.ledge(0x353342,4.94,y+6.35,2.67,1.48,0.48,0.32)
+  if (near) {
+    const key=artwork(b,'galileoGym',384,192,g=>{
+      g.fillStyle='#443a35'
+      g.textAlign='center'
+      g.font='bold 48px sans-serif'
+      for (const [i,label] of ['GALILEO','GYMNASIUM','1925'].entries())
+        g.fillText(label,192,52+55*i)
+    })
+    owned.push(b.materials[key])
+    front.face(key,0xffffff,8.24,y+5.26,3.12,1.56,0.19)
   }
   const bay=new Wall(b,-1105,-1558.42,-1037.8,-1558.42)
   const polk=new Wall(b,-1037.8,-1558.42,-1037.8,-1583.62)

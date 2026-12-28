@@ -331,6 +331,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay and Polk northeast | 1,605 | 0 | Restored corner bays, fire escapes and entrance. |
 | Galileo on Bay | 1,605 | 0 | Classroom front and arched gate. |
 | Galileo field | 1,605 | 0 | Field boundary and gate. |
+| Galileo Gymnasium | 1,605 | 0 | Restored windows and inscription. |
 
 ## Diller Building on Third
 

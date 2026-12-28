@@ -1246,7 +1246,7 @@ function architecture(
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
         (id === "0031302" ? bayBalcony(batch, item) : undefined) ??
-        (id === "0001683" ? galileoField(batch, item, near) : undefined) ??
+        (id === "0001683" ? galileoField(batch, item, near, entry.owned) : undefined) ??
         (id === "0006211" ? bayPolkArch(batch, item, near) : undefined) ??
         (id === "0009729" ? bayPolkHouse(batch, item, near) : undefined) ??
         (id === "0054594" || id === "0051837" ? northViewHomes(batch, item, near) : undefined) ??
