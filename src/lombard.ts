@@ -1222,3 +1222,44 @@ export function hydeGarage(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot, parts)
 }
+
+// Hyde above the yellow garage. Limit the pitched roof to the street wing.
+export function hydeDormer(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const p = lot.p
+  const w = new Wall(b, ...p[1], ...p[2])
+  const grade = b.at(-725.95, -1508.7)
+  const eave = grade + 4.62
+  const ridge = eave + 3.32
+  const siding = 0xa58e7c
+  const trim = 0xf0e6d9
+  const end = w.len
+  const rear: [number, number][] = [[-717.9,-1514.4],[-717.98,-1503.04]]
+  shell(b, parts, [p[1], p[2], rear[1], rear[0]], grade - 4, eave, siding)
+  shell(b, parts, [rear[0], rear[1], p[3], p[0]], grade - 4, lot.top, siding)
+  for (const u of [0, end]) {
+    b.triangle('flat', siding, w.pt(u,eave,0), w.pt(u,ridge,-4), w.pt(u,eave,-8))
+  }
+  for (const depth of [0.22, -8.22])
+    b.quad('flat', 0x484548, w.pt(-0.13,eave,depth), w.pt(-0.13,ridge,-4),
+      w.pt(end+0.13,ridge,-4), w.pt(end+0.13,eave,depth))
+  w.ledge(0x64584e, end / 2, eave, end + 0.28, 0.15, 0.42, 0.09)
+  w.ledge(siding, end / 2, eave + 1.28, 6.45, 3, 3.78, -1.76)
+  w.ledge(trim, end / 2, eave + 2.8, 6.64, 0.13, 3.85, -1.74)
+  for (const u of [3.65, 5.68, 7.71]) {
+    windowPane(w, u, eave + 0.46, u === 5.68 ? 0.85 : 1.07, 1.98, 1, 0.14, trim)
+    if (u === 5.68) {
+      w.face('flat', trim, u - 0.64, grade + 0.7, 1.28, 2.64, 0.04)
+      w.face('flat', 0x52483b, u - 0.55, grade + 0.7, 1.1, 2.55, 0.06)
+      windowPane(w, u, grade + 1.54, 0.92, 1.58, 1, 0.08, trim)
+    } else windowPane(w, u, eave - 3.29, 1.19, 2.01, 1, 0, trim)
+  }
+  w.ledge(siding, 7.5, ridge + 0.24, 0.68, 1.4, 0.72, -3.8)
+  w.ledge(0x817b73, 7.5, ridge + 1.4, 0.21, 1.1, 0.21, -3.8)
+  if (near) {
+    w.ledge(trim, end / 2, eave - 0.35, end, 0.12, 0.18, 0.05)
+    for (let n = 0; n < 4; n++)
+      w.ledge(0x927b67, 5.68, grade + 0.22 - n * 0.18, 1.55, 1.0, 0.34 + n * 0.28, 0.14 + n * 0.14)
+  }
+  return recordProfile(lot, parts)
+}

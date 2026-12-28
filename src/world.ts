@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1209,6 +1209,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0xcebc9e)
           return true
         }) : undefined) ??
+        (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
         (id === '0048658' || id === '0094576' ? bayHydeHomes(batch, item, near) : undefined) ??
         (id === '0027022' ? bayShingles(batch, item, near) : undefined) ??
@@ -3119,6 +3120,10 @@ export class CityWorld {
         limits.set('-9019.9,4344.1', 0.35)
         limits.set('-9001.8,4354.3', 0.43)
         limits.set('-9001.6,4351.7', 0.32)
+      }
+      if (key === '-3_-7') {
+        for (const [x,z] of data.t)
+          if (Math.abs(x + 727) < 1.5 && Math.abs(z + 1510.4) < 1.5) limits.set(x + ',' + z, 0.62)
       }
       // Both crowns stop below the upper windows beside the Vicente stair galleries.
       if (key === '-36_18') {

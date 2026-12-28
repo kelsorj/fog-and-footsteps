@@ -270,6 +270,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay near Hyde | 1,605 | 0 | Rebuilt four projecting window bays at 0027022. Entry and roof details open. |
 | Bay and Hyde homes | 1,605 | 0 | Rebuilt 0048658 and 0094576. Check garage grades and rear walls. |
 | Hyde garage above Bay | 1,605 | 0 | Restored 0075412 windows, garage and side gate. Threshold height open. |
+| Hyde dormer | 1,605 | 0 | Rebuilt street wing at 0007257. Roof depth and entry open. |
 
 ## Diller Building on Third
 
