@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750101011021',
+    image: 'marriottgarage',
+    title: 'Marriott motor court',
+    note: 'Extended the red canopy and added a shaded garage frontage, planters and neighboring storefront.',
+    walk: './#walk--514_-1600_0000587',
+    shot: '681851630127123',
+  },
+  {
+    code: '060750101011021',
     image: 'marriottcolumbus',
     title: 'Marriott on Columbus',
     note: 'Rebuilt the canopy, projecting upper bays and lobby doors. Restored the Bay clock.',

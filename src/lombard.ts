@@ -2173,28 +2173,65 @@ export function bayHotel(b: Batch, lot: Building, near: boolean, owned: Material
   }) : ''
   if (sign) owned.push(b.materials[sign])
   for (let i=0;i<lot.p.length;i++) {
-    const w=new Wall(b,...lot.p[i],...lot.p[(i+1)%lot.p.length])
+    const w=new Wall(b,...lot.p[i],...lot.p[i===54?61:(i+1)%lot.p.length])
     if (w.len<0.5) continue
-    if (i===61) {
+    // Columbus motor court and adjacent shop, June 2022 panoramas.
+    if (i>=55 && i<=60) continue
+    if (i===54) {
+      const court = new Wall(b,...lot.p[54],...lot.p[61])
+      const grade=b.at(-505,-1609)
+      court.ledge(0xbc604c,9,11.43,15.6,1.02,3.3,1.54)
+      court.ledge(0x913d36,9,11.85,15.7,0.1,3.42,1.54)
+      court.face('flat',0x242326,2,grade-0.2,10.7,11.2-grade,0.68)
+      court.ledge(cream,1,9.16,2,3.6,0.84,0.36)
+      if (near) {
+        court.face('flat',0x514942,6.7,grade,6,10.83-grade,0.71)
+        court.ledge(0x80776a,7.3,grade+0.16,10.9,0.32,2.6,1.62)
+        for (const u of [2.4,10.7]) {
+          court.ledge(0x90806d,u,grade+0.53,0.83,0.6,0.83,1.45)
+          court.ledge(0x39432d,u,grade+1,0.8,0.54,0.8,1.45)
+        }
+      }
+    }
+    if (i===61 || i===53 || i===54) {
       // Columbus, facing the garage. Keep the windows above the
       // continuous canopy separate from the recessed lobby glazing.
-      const pitch = w.len/9
+      const bays = i===54 ? 3 : i===53 ? 10 : 9
+      const pitch = w.len/bays
       w.ledge(cream,w.len/2,11.35,w.len,0.84,1.66,0.75)
-      w.ledge(0xb9664b,2,11.35,4,0.94,2.55,1.2)
-      for (let j=0;j<9;j++) {
+      if (i===53) {
+        w.ledge(0x165b97,20,10.47,4.5,0.87,1.82,0.89)
+        if (near) {
+          const shop=artwork(b,'columbusShop',256,48,g=>{
+            g.fillStyle='#165b97'
+            g.fillRect(0,0,256,48)
+            g.fillStyle='white'
+            g.font='bold 30px sans-serif'
+            g.fillText('The UPS Store',15,35,226)
+          })
+          owned.push(b.materials[shop])
+          w.face(shop,0xffffff,17.9,10.07,4.2,0.78,1.82)
+        }
+      }
+      for (let j=0;j<bays;j++) {
         const u=(j+0.5)*pitch
         const grade=b.at(w.x+w.dx*u,w.z+w.dz*u)
         const door=j===3 || j===1
-        w.face('flat',j===0?0x403d36:0x374447,u-pitch*0.34,grade,pitch*0.68,10.95-grade,0.04)
-        if (near && j>0) {
-          if (door) w.face('flat',0xc4b9ac,u-1,grade,2,2.43,0.06)
-          w.ledge(0x252629,u,grade+1.6,0.07,3.2,0.13,0.09)
-          w.ledge(0x252629,u,grade+2.43,2.6,0.07,0.13,0.09)
-          if (!door) w.ledge(0x535039,u,grade+0.37,pitch-0.26,0.74,0.9,1.25)
+        if (i===53) {
+          w.face('flat',0x344448,u-pitch*0.43,grade,pitch*0.86,10.94-grade,0.04)
+          if (near) w.ledge(0x212628,u,grade+2.35,pitch,0.08,0.14,0.08)
+        } else if (i===61 && j>0) {
+          w.face('flat',0x374447,u-pitch*0.34,grade,pitch*0.68,10.95-grade,0.04)
+          if (near) {
+            if (door) w.face('flat',0xc4b9ac,u-1,grade,2,2.43,0.06)
+            w.ledge(0x252629,u,grade+1.6,0.07,3.2,0.13,0.09)
+            w.ledge(0x252629,u,grade+2.43,2.6,0.07,0.13,0.09)
+            if (!door) w.ledge(0x535039,u,grade+0.37,pitch-0.26,0.74,0.9,1.25)
+          }
         }
         for (let k=0;k<3;k++) {
           const y=11.77+k*2.44
-          const out=(j+k)%2?0.12:0.79
+          const out=(i===54?0.58:0)+((j+k)%2?0.12:0.79)
           w.ledge(cream,u,y+1.22,pitch-0.03,2.44,out,out/2)
           w.face('flat',0x405961,u-1.17,y+0.37,2.34,1.71,out+0.03)
           if (near) for (const f of [-1,0,1])

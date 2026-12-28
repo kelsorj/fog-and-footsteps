@@ -299,6 +299,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Marriott at Bay and Columbus | 1,605 | 0 | Rebuilt the hotel frontage. Rear and roof remain open. |
 | Marriott on North Point and Jones | 1,605 | 0 | Raised sills and divided the glazing on both sides. |
 | Marriott on Columbus | 1,605 | 0 | Rebuilt canopy and upper bays. Restored Bay clock. |
+| Marriott motor court | 1,605 | 0 | Added garage frontage and shop canopy from 2022 views. |
 
 ## Diller Building on Third
 
