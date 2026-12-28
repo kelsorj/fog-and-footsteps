@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021007',
+    image: 'northpointrow',
+    title: 'North Point rounded bays',
+    note: 'Restored three rounded window bays, balcony rails, fire escapes and garages.',
+    walk: './#walk--643_-1654_0025652',
+    shot: '3249665981954245',
+  },
+  {
+    code: '060750102021007',
     image: 'northpointarches',
     title: 'North Point arched bays',
     note: 'Rebuilt the two-storey arched bay, garage and neighboring horizontal windows.',

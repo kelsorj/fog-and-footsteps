@@ -2580,3 +2580,49 @@ export function northPointArches(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Three linked North Point fronts. Replace angular survey outlines
+// with the rounded projections visible above the garage level.
+export function northPointRow(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[]=[]
+  const east=lot.id==='0025652'
+  const middle=lot.id==='0018227'
+  const start=east?3:middle?4:5
+  const end=east?0:middle?8:0
+  const w=new Wall(b,...lot.p[start],...lot.p[end])
+  const ground=lot.p.filter((_,i)=>i<=start || (end!==0 && i>=end))
+  const paint=0x937862, steel=0x939591
+  const base=b.at(w.x+w.dx*w.len/2,w.z+w.dz*w.len/2)
+  const top=base+12.45
+  shell(b,parts,ground,lot.base-4,top,paint,0x55514e)
+  const center=w.len/2
+  const u=east?1.5:w.len-1.5
+  const bayCenter=east?(w.len+3)/2:(w.len-3)/2
+  const panes=bow(w,parts,bayCenter,w.len-3.22,base+3.08,top,paint,5)
+  for (const door of [center/2,center*1.5]) {
+    w.face('flat',0x282624,door-center/2+0.18,base-0.38,center-0.36,2.99,0.03)
+    w.ledge(0x453c34,door,base+2.63,center-0.33,0.13,0.33,0.14)
+  }
+  for (let j=0;j<3;j++) {
+    const y=base+3.12+j*3.1
+    for (const pane of panes) {
+      pane.face('flat',0x506779,0,y+0.42,pane.len,1.98,0.035)
+      if (near) {
+        pane.ledge(0xe4dfd2,0,y+1.41,0.08,2,0.09,0.05)
+        for (const h of [0.43,1.02,1.73,2.39])
+          pane.ledge(0xd9d6c9,pane.len/2,y+h,pane.len,0.043,0.08,0.06)
+      }
+    }
+    w.face('flat',0x312e2d,u-1.27,y,2.54,2.45,0.04)
+    w.ledge(paint,u,y-0.19,2.8,0.4,0.93,0.42)
+    if (!near) continue
+    railing(w,u,y,2.54,0.85,steel)
+    for (const offset of [-0.41,0.41])
+      b.rod(steel,w.pt(u+offset+0.62,y,0.49),w.pt(u+offset-0.62,y+2.5,0.49),0.068)
+    for (let k=1;k<8;k++)
+      w.ledge(steel,u+0.62-1.24*k/8,y+k*2.5/8,0.85,0.045,0.1,0.49)
+  }
+  w.ledge(paint,u,top,2.9,0.33,0.94,0.42)
+  if (near) railing(w,u,top,2.81,0.85,steel)
+  return recordProfile(lot,parts)
+}
