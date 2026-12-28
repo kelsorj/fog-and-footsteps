@@ -268,6 +268,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay garden wall | 1,605 | 0 | Replaced the exposed hillside with garage fronts and planted wall. Check gates behind trees. |
 | Blue house on Bay | 1,605 | 0 | Restored stepped frontage of 0015938. Roof and garage dimensions open. |
 | Bay near Hyde | 1,605 | 0 | Rebuilt four projecting window bays at 0027022. Entry and roof details open. |
+| Bay and Hyde homes | 1,605 | 0 | Rebuilt 0048658 and 0094576. Check garage grades and rear walls. |
 
 ## Diller Building on Third
 

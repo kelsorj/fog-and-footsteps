@@ -1133,3 +1133,51 @@ export function bayShingles(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot, parts)
 }
+
+// The two homes east of Hyde share a sidewalk but have different floor counts.
+export function bayHydeHomes(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const corner = lot.id === '0094576'
+  const east = corner ? -717.46 : -702.01
+  const west = corner ? -724.8 : -716.42
+  const front = new Wall(b, east, -1538.3, west, -1538.3)
+  const y = b.at((east + west) / 2, front.z)
+  const levels = corner ? 2 : 3
+  const top = y + 3 + levels * 2.92
+  const paint = corner ? 0xe1dcba : 0xeac696
+  const trim = corner ? 0xf6f4e8 : 0x483b32
+  const rear = corner ? [lot.p[6], ...lot.p.slice(0, 3)] : [lot.p[3], lot.p[0]]
+  shell(b, parts, [[east,front.z],[west,front.z],...rear], y - 2, top, paint)
+  const windowRow = (wall: Wall, u: number, width: number) => {
+    for (let i = 0; i < levels; i++)
+      windowPane(wall, u, y + 3.46 + i * 2.92, width, 1.68, width > 1.4 ? 2 : 1, 0, trim)
+  }
+  for (const u of corner ? [2.35] : [3.38, 11.03]) {
+    const faces = bow(front, parts, u, 3.74, y + 2.85, top, paint)
+    for (const f of faces) windowRow(f, f.len / 2, f.len - 0.14)
+  }
+  front.ledge(paint, front.len / 2, top, front.len + 0.14, 0.17, 1.15, 0.49)
+  if (!corner) {
+    for (const u of [5.99, 8.42]) windowRow(front, u, 1.58)
+    for (const u of [1.61, 4.5, 9.91, 12.8])
+      garage(front, u, b.at(east - u, front.z), 2.72, 0xc89c65, false)
+    front.face('flat', 0x433026, 6.04, y - 0.4, 2.32, 3.15, 0.03)
+    front.ledge(paint, 7.2, y + 1.24, 0.14, 3, 0.2, 0.24)
+  } else {
+    garage(front, 2.35, y, 4.13, 0xe1dfd7, false)
+    front.face('flat', 0x514941, 5.84, y - 0.2, 1.18, 2.64, 0.03)
+    windowRow(front, 6.07, 1.46)
+    const side = new Wall(b, west, front.z, ...lot.p[6])
+    for (const u of [1.49, 6.87, 11.52]) windowRow(side, u, 2.29)
+    const door = b.at(west, -1529)
+    side.face('flat', 0x973c2a, 8.58, door - 0.42, 1.28, 2.66, 0.04)
+    windowPane(side, 6.87, b.at(west, -1531.43) + 0.4, 1.28, 0.85, 1, 0, trim)
+    if (near) {
+      side.ledge(0x575550, 11.52, y + 6.18, 2.88, 0.1, 0.83, 0.38)
+      railing(side, 11.52, y + 6.2, 2.83, 0.77)
+      for (const u of [12.35, 12.88]) side.ledge(0x655f57, u, top - 1.05, 0.04, 3.65, 0.04, 0.86)
+      for (let i = 0; i < 12; i++) side.ledge(0x655f57, 12.62, top - 2.72 + i * 0.3, 0.55, 0.035, 0.04, 0.86)
+    }
+  }
+  return recordProfile(lot, parts)
+}

@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'bayhyde',
+    title: 'Bay and Hyde homes',
+    note: 'Rebuilt projecting windows, garage doors and the lower corner building. Verify driveway grades.',
+    walk: './#walk--704_-1554_0048658',
+    shot: '2902404000159052',
+  },
+  {
+    code: '060750102021015',
     image: 'baybows',
     title: 'Four window bays near Hyde',
     note: 'Restored four projecting bays, pale trim and paired garages. Verify the entry and side elevations.',
