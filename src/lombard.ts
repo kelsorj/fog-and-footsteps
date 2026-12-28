@@ -1096,3 +1096,40 @@ export function bayBlueHouse(b: Batch, lot: Building, near: boolean) {
     front.ledge(0x445663, 4.1, grade + 2.48 + n * 0.15, 8.2, 0.025, 0.04, 0.03)
   return recordProfile(lot, parts)
 }
+
+// Four projecting bays along Bay Street. Retain the narrow rear lightwell.
+export function bayShingles(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const wall = new Wall(b, -683.37, -1538, -700.4, -1538)
+  const y = b.at(-691.9, -1538)
+  const top = y + 11.32
+  const siding = 0x55443e
+  const cream = 0xe7d6bd
+  const rust = 0x8c4230
+  shell(b, parts, [[-683.37,-1538],[-700.4,-1538],...lot.p.slice(12)], y - 3, top, siding)
+  wall.ledge(0x352a26, wall.len / 2, top, wall.len, 0.18, 0.3, 0.1)
+  for (const [index, u] of [1.95, 6.02, 10.85, 15.05].entries()) {
+    const floor = b.at(wall.x - u, wall.z)
+    if (index < 2) garage(wall, u, floor, 2.9, 0xb7a994, false)
+    else if (index === 2) {
+      wall.face('flat', rust, u - 1.14, floor - 0.35, 2.28, 2.95, 0.04)
+      wall.face('flat', 0x352728, u - 0.82, floor - 0.35, 1.64, 2.65, 0.06)
+      if (near) wall.ledge(0xd8ba85, u + 0.53, floor + 1, 0.06, 0.32, 0.09, 0.1)
+    }
+    if (index !== 2) {
+      for (const shift of [-1, 0, 1]) windowPane(wall, u + shift, y + 3.13, 0.89, 1.52, 1, 0, cream)
+      wall.ledge(rust, u, y + 3, 3.35, 0.16, 0.43, 0.18)
+      if (near) railing(wall, u, y + 3.08, 3.25, 0.34, 0x392b25)
+    }
+    const faces = bow(wall, parts, u, 3.46, y + 5.14, top + 0.13, siding)
+    for (const face of faces) {
+      for (const level of [y + 5.59, y + 8.58]) {
+        face.face('flat', cream, 0, level, face.len, 1.97, 0.015)
+        windowPane(face, face.len / 2, level + 0.1, face.len - 0.19, 1.76, 1, 0.03, cream)
+        face.ledge(rust, face.len / 2, level, face.len, 0.12, 0.16, 0.07)
+      }
+      face.ledge(0x392b25, face.len / 2, top + 0.1, face.len, 0.15, 0.23, 0.07)
+    }
+  }
+  return recordProfile(lot, parts)
+}

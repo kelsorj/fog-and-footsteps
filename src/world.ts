@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -600,8 +600,8 @@ export class Relief extends Elevation {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
     // Keep the Bay sidewalk and garage thresholds below the planted bank.
-    if (x > -689 && x < -617 && z > -1545 && z < -1530) {
-      const fit = Math.min(1, (x + 689) / 6, (-617 - x) / 4, (z + 1545) / 4, (-1530 - z) / 5)
+    if (x > -706 && x < -617 && z > -1545 && z < -1530) {
+      const fit = Math.min(1, (x + 706) / 6, (-617 - x) / 4, (z + 1545) / 4, (-1530 - z) / 5)
       return h + fit * (super.at(x, -1543) + 0.14 - h)
     }
     // The five-metre relief grid carries the hillside through both
@@ -1209,6 +1209,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0xcebc9e)
           return true
         }) : undefined) ??
+        (id === '0027022' ? bayShingles(batch, item, near) : undefined) ??
         (id === '0015938' ? bayBlueHouse(batch, item, near) : undefined) ??
         lombardHouse(batch, item, near) ??
         king188(batch, item, near, entry.owned) ??
@@ -2365,6 +2366,8 @@ export class CityWorld {
               : key === '-13_-3' ? trees.map(([x, z]): Point =>
                 x === -3175.6 && z === -698.4 ? [-3179.25, -699.4]
                   : x === -3183.1 && z === -698.9 ? [-3183.1, -699.7] : [x, z]).map(bakerEastTree).map(bakerTree)
+              // Both Bay views show an unobstructed entrance.
+              : key === '-3_-7' ? trees.filter(([x, z]) => Math.abs(x + 695.3) > 2 || Math.abs(z + 1539.4) > 2)
               // The Clay gate is flanked by shrubs. No trunk blocks the entrance.
               : key === '-1_-1' ? trees.filter(([x, z]) => x !== -175 || z !== -197.6)
               // Clay at Taylor. The young tree stands uphill of the driveway.

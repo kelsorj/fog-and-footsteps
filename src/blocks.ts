@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102021015',
+    image: 'baybows',
+    title: 'Four window bays near Hyde',
+    note: 'Restored four projecting bays, pale trim and paired garages. Verify the entry and side elevations.',
+    walk: './#walk--699_-1554_0027022',
+    shot: '1818683636087003',
+  },
+  {
+    code: '060750102021015',
     image: 'bayblue',
     title: 'Blue house on Bay Street',
     note: 'Lowered the garage wing, set back the upper floor and restored broad windows. Verify roof pitch.',

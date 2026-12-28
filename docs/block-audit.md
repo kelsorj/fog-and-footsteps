@@ -267,6 +267,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Bay courtyard homes | 1,605 | 0 | 0135171 and 0142526 now have garage fronts and a shared stair. Grade and openings remain open. |
 | Bay garden wall | 1,605 | 0 | Replaced the exposed hillside with garage fronts and planted wall. Check gates behind trees. |
 | Blue house on Bay | 1,605 | 0 | Restored stepped frontage of 0015938. Roof and garage dimensions open. |
+| Bay near Hyde | 1,605 | 0 | Rebuilt four projecting window bays at 0027022. Entry and roof details open. |
 
 ## Diller Building on Third
 
