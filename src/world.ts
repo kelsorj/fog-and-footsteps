@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -599,6 +599,12 @@ export class Relief extends Elevation {
   at(x: number, z: number) {
     if (this.district(x, z)) return this.core.at(x, z)
     const h = super.at(x, z)
+    // The five-metre relief grid carries the hillside through both
+    // garage openings at 0059032. Follow the street across the apron.
+    if (x > -605 && x < -590 && z > -1505 && z < -1480) {
+      const fit = Math.min(1, (x+605)/5, (-590-x)/5, (z+1505)/5, (-1480-z)/5)
+      return h + fit * (super.at(-590,z) + 0.14 - h)
+    }
     if (x > -615 && x < -575 && z < -1390 && z > -1460) {
       // Preserve the two street grades across the five-metre relief grid.
       const edge = -592 - Math.max(0, -1438 - z) * 0.87
@@ -1828,6 +1834,19 @@ function architecture(
         )
         w.ledge(trim, l / 2, start - 0.04, l, 0.095, 0.12, 0.06)
       }
+      if (id === '0059032' && (i === 0 || i === 2)) {
+        // Keep the window band level and fit just the lower image to the grade.
+        const y = Math.min(photoTop, start + 2.7)
+        const uv = (y - photo.bottom) / span
+        const ink = clayPhoto(w, id, i, photo.photo)
+        w.face('flat', 0x86919b, 0, base, l, photoTop-base, 0.069)
+        batch.quad(name, ink,
+          w.pt(0, batch.at(...a) - 0.08, 0.08), w.pt(l, batch.at(...end) - 0.08, 0.08),
+          w.pt(l, y, 0.08), w.pt(0, y, 0.08), [0, photo.cut ?? 0, 1, uv], 1)
+        w.face(name, ink, 0, y, l, photoTop-y, 0.08, [0, uv, 1, Math.min(1,(photoTop-photo.bottom)/span)], 1)
+        wallMaterial(batch,entry,name,photo,color)
+        continue
+      }
       w.face(
         name,
         clayPhoto(w, id, i, photo.photo),
@@ -2868,6 +2887,7 @@ export class CityWorld {
     this.buildings(key, data, near, b, block)
     if (key === '-3_-6') {
       franciscoWall(b, near)
+      leavenworthApron(b, near)
       lookoutGarden(b, near, block.owned)
       if (near) {
         block.colliders.push(this.player.box(-597.3, 36, -1477, 0.5, 12, 16))

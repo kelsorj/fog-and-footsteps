@@ -902,3 +902,36 @@ export function lookoutGarden(b: Batch, near: boolean, owned: Material[]) {
   new Wall(b, -599.9, -1469, -597.3, -1469).face(key, 0x907978, 0, 31, 2.6, 9.2, 0)
   palm(ivy, 16.8, 1.3, 11, 0.94)
 }
+
+// Driveway and planted separation between 0059032 and the next building downhill.
+export function leavenworthApron(b: Batch, near: boolean) {
+  const joints = [-1487.6, -1490.8, -1493.5, -1495.9, -1498.2]
+  for (let i = 1; i < joints.length; i++) {
+    const z = joints[i - 1],
+      end = joints[i]
+    const x = z === -1487.6 ? -599.95 : -598.91
+    const at = (u: number, v: number): [number, number, number] => [u, b.at(u, v) + 0.04, v]
+    b.quad('flat', 0xafa99e, at(x, z), at(-596, z), at(-596, end), at(x, end))
+  }
+  for (let i = 0; i < 5; i++) {
+    const x = -598.8 - i * 1.4
+    const h = b.at(x, -1502)
+    for (let n = 0; n < 7; n++)
+      b.solid(
+        'crown',
+        n % 2 ? 0x304726 : 0x253b20,
+        x + 0.46 * Math.cos(n),
+        h + 0.42 + n * 0.72,
+        -1502.1 + Math.sin(n) * 0.54,
+        2.3,
+        2.28,
+        2.64,
+        i + n,
+      )
+  }
+  if (!near) return
+  const y = b.at(-599, -1499.4)
+  for (let i = 0; i < 13; i++) b.box(0x908a80, -599 - i * 0.32, y + 0.19 * i, -1499.4, 0.33, 0.28, 1.34)
+  b.rod(0x555559, [-599, y + 1, -1499.98], [-602.84, y + 3.28, -1499.98], 0.06)
+  for (let i = 0; i <= 12; i += 4) b.post(0x555559, -599 - i * 0.32, y + 0.19 * i, -1499.98, 1, 0.05)
+}

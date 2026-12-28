@@ -731,5 +731,11 @@
     "checked": "Compared 0023796 from the street and lookout. Replaced repeated doorways and exposed slope with a planted bank and ivy. Revised the upper windows and balconies.",
     "open": "Check the south terrace curve, building height, planting and exact sign locations. The sign text is unreadable.",
     "evidence": "https://www.mapillary.com/app/?pKey=1830025007916760"
+  },
+  "060750102021016": {
+    "name": "Leavenworth hillside garages",
+    "checked": "Compared 0059032 uphill and downhill. Lowered the terrain at the garage openings and added driveway paving, steps, railing and garden.",
+    "open": "Verify thresholds, stair dimensions and planting. Bay and Leavenworth still fails the curb check.",
+    "evidence": "https://www.mapillary.com/app/?pKey=1461202995538038"
   }
 }

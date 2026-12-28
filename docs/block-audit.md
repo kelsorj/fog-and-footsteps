@@ -260,6 +260,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Leavenworth east | 1,605 | 0 | Eleven panoramas, Chestnut corner entrance, stop sign, paired ramp landings and widened north crossing, five revised homes above masonry, garden garage, entry path and two pavilions. Wall height and access remain open. |
 | Francisco above Leavenworth | 1,605 | 0 | Restored the wall, separate grades, lookout and steps. Northern junction passes the curb check. Verify step count and landing heights. |
 | Leavenworth north of Francisco | 1,605 | 0 | Revised 0023796 and ivy along the slope. Terrace shape and sign details remain open. |
+| Leavenworth hillside garages | 1,605 | 0 | Cleared two garage openings at 0059032. Thresholds and garden steps remain open. |
 
 ## Diller Building on Third
 

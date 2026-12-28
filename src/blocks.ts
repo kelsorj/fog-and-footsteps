@@ -19,6 +19,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
   openReviews
 const changes = [
   {
+    code: '060750102021016',
+    image: 'garagehill',
+    title: 'Leavenworth hillside garages',
+    note: 'Lowered the driveway to expose both garage openings and added the garden stairs. Check threshold heights.',
+    walk: './#walk--590_-1492_0059032',
+    shot: '1461202995538038',
+  },
+  {
     code: '060750102021015',
     image: 'lookoutivy',
     title: 'Leavenworth north of the Francisco steps',
