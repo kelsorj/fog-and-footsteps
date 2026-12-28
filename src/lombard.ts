@@ -1181,3 +1181,44 @@ export function bayHydeHomes(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot, parts)
 }
+
+// Hyde immediately uphill of Bay. The two gridded windows share a sill
+// even though the sidewalk climbs across the garage.
+export function hydeGarage(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const p = lot.p
+  const w = new Wall(b, ...p[0], ...p[1])
+  const grade = b.at(w.x + 2.65 * w.dx, w.z + 2.65 * w.dz)
+  const top = grade + 6.32
+  const trim = 0xf7f3e9
+  shell(b, parts, p, grade - 2, top, 0xead588)
+  const gate = new Wall(b, -725.3, -1517.62, -725.3, -1514.41)
+  const gateBase = b.at(-725.3, -1516)
+  parts.push({ p: [[-725.3,-1517.62],[-725.3,-1514.41],[-725.2,-1514.41],[-725.2,-1517.62]],
+    base: gateBase - 1, top: gateBase + 2.45 })
+  for (const height of [0.5, 1.52, 2.27])
+    gate.ledge(0x393734, gate.len / 2, gateBase + height, gate.len, 0.05, 0.06)
+  if (near) for (let n = 0; n <= 20; n++) {
+    const u = n * gate.len / 20
+    const low = b.at(-725.3, gate.z + u) - 0.16
+    const high = gateBase + 2.44
+    gate.ledge(0x393734, u, (low + high) / 2, 0.032, high - low, 0.035)
+  }
+  garage(w, 1.95, grade, 3.04, 0xf3eee7, false)
+  w.ledge(0xddc784, 1.95, grade + 2.46, 3.45, 0.18, 0.44, 0.2)
+  for (const [u, width, columns, rows] of [[1.95, 2.96, 6, 6], [5.47, 2.64, 2, 3]]) {
+    const sill = grade + 2.76
+    w.face('flat', 0x394853, u - width / 2, sill, width, 2.69, 0.04)
+    for (let j = 0; j <= columns; j++)
+      w.ledge(trim, u - width / 2 + width * j / columns, sill + 1.345, 0.066, 2.74, 0.07, 0.09)
+    for (let j = 0; j <= rows; j++)
+      w.ledge(trim, u, sill + 2.69 * j / rows, width, 0.069, 0.07, 0.09)
+  }
+  w.ledge(trim, w.len / 2, top, w.len, 0.14, 0.47, 0.17)
+  if (near) {
+    for (let i = 0; i <= 5; i++)
+      w.ledge(0x747879, i * w.len / 5, top + 0.54, 0.045, 1.08, 0.045)
+    for (const y of [0.4, 1.02]) w.ledge(0x747879, w.len / 2, top + y, w.len, 0.045, 0.045)
+  }
+  return recordProfile(lot, parts)
+}

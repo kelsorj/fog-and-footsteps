@@ -2,7 +2,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1209,6 +1209,7 @@ function architecture(
           if (!batch.materials[key]) wallMaterial(batch, entry, key, face, 0xcebc9e)
           return true
         }) : undefined) ??
+        (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
         (id === '0048658' || id === '0094576' ? bayHydeHomes(batch, item, near) : undefined) ??
         (id === '0027022' ? bayShingles(batch, item, near) : undefined) ??
         (id === '0015938' ? bayBlueHouse(batch, item, near) : undefined) ??

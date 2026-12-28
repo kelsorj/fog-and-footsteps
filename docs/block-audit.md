@@ -269,6 +269,7 @@ For each linked node, record the result of the visual corner and crossing review
 | Blue house on Bay | 1,605 | 0 | Restored stepped frontage of 0015938. Roof and garage dimensions open. |
 | Bay near Hyde | 1,605 | 0 | Rebuilt four projecting window bays at 0027022. Entry and roof details open. |
 | Bay and Hyde homes | 1,605 | 0 | Rebuilt 0048658 and 0094576. Check garage grades and rear walls. |
+| Hyde garage above Bay | 1,605 | 0 | Restored 0075412 windows, garage and side gate. Threshold height open. |
 
 ## Diller Building on Third
 
