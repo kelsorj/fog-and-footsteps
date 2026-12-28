@@ -2046,3 +2046,47 @@ export function bayReliefs(b: Batch, lot: Building, near: boolean) {
   }
   return recordProfile(lot,parts)
 }
+
+// Pale stucco house beside the low courtyard building. The grilles
+// and small circular reliefs are only visible from street distance.
+export function bayGrilles(b: Batch, lot: Building, near: boolean) {
+  const parts: Part[] = []
+  const w = new Wall(b,...lot.p[0],...lot.p[2])
+  const y = b.at(-541.7,w.z)
+  const top = y+9.98
+  const stucco = 0xdad7cc, trim = 0xece9e1, blue = 0x50667a
+  shell(b,parts,lot.p.filter((_,i)=>i!==1),y-4,top,stucco)
+  garage(w,4.45,y,3.41,blue,false)
+  w.face('flat',blue,7.07,y-1.02,0.94,2.83,0.07)
+  arch(w,0.86,y-0.57,0.68,5.21,0.84,0.06,stucco,0x231f1d)
+  stair(w,0.86,y+0.39,1.16,1.65,0x514b46,parts,near)
+  windowPane(w,0.88,top-2.98,1.03,1.65,2,0,trim)
+  const faces = bow(w,parts,4.63,5.77,y+2.85,top,stucco)
+  for (const f of faces) {
+    const u = f.len/2
+    const width = f.len>2 ? 2.16 : f.len-0.2
+    f.ledge(blue,u,y+2.87,f.len+0.05,0.1,0.2,0.1)
+    for (const h of [y+3.55,y+6.86]) {
+      arch(f,u,h,width/2,1.76,0.52,0.034,0xc4bfb4,trim)
+      windowPane(f,u,h,width,1.78,width>1.7 ? 3 : 2,0.08,trim)
+      f.ledge(blue,u,h,width+0.12,0.08,0.26,0.12)
+      if (near) {
+        b.rod(0x728486,f.pt(u,h+2,0.07),f.pt(u,h+2,0.15),0.19)
+        for (let j=1;j<5;j++) f.ledge(trim,u,h+j*0.35,width,0.032,0.035,0.17)
+        const n = width>1.7 ? 6 : 4
+        for (let j=1;j<n;j++) f.ledge(trim,u+width*(j/n-0.5),h+0.89,0.035,1.78,0.035,0.17)
+      }
+    }
+  }
+  hip(w,w.len,9,top,0.76,0x945238)
+  hip(panel(w,1.68,7.58,0.98),5.9,5.5,top+0.06,1.66,0x9b573d)
+  if (near) {
+    shrub(w,2.31,0.72,0.86)
+    shrub(w,6.55,0.57,1.54)
+    const pole = b.at(-537.7,-1558)
+    b.post(0x696864,-537.7,pole,-1558,8.12,0.14)
+    b.rod(0x696864,[-537.7,pole+8,-1558],[-537.7,pole+8.8,-1555.1],0.08)
+    b.box(0x606364,-537.7,pole+8.8,-1555,0.31,0.15,0.82)
+  }
+  return recordProfile(lot,parts)
+}

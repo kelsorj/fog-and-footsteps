@@ -3,7 +3,7 @@ import { varneyFronts } from './varneyFronts'
 import { paintBrannanApproach } from './brannanApproach'
 import { brannanRow } from './brannanRow'
 import { brannanReturn, thirdIndustrial } from './brannanCorner'
-import { bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
+import { bayGrilles, bayReliefs, bayTileCorner, bayGlass, baySage, bayPorches, bayTerrace, bayTwins, bayArches, bayGable, bayHydePaint, franciscoGarage, franciscoHedge, franciscoGarden, franciscoVilla, franciscoCourt, hydeGables, hydeGarden, hydeDormer, hydeGarage, bayHydeHomes, bayShingles, bayBlueHouse, bayGardenWall, bayCourt, bayApartments, leavenworthApron, lookoutHouse, lookoutGarden, franciscoWall, chestnutStop, chestnutCorner, lombardHouse, lombardBeds, lombardBrick } from './lombard'
 import { obscuresThirdEntry, paintThirdTransit, paintToniStone, toniIsland } from './thirdTransit'
 import { townsendStore } from './townsendStore'
 import { clarenceSide, clarenceWarehouse, unstripedClarence } from './clarenceWarehouse'
@@ -1232,6 +1232,7 @@ function architecture(
         (id === '0035749' ? hydeGables(batch, item, near) : undefined) ??
         (id === '0007257' ? hydeDormer(batch, item, near) : undefined) ??
         (id === '0075412' ? hydeGarage(batch, item, near) : undefined) ??
+        (id === "0049625" ? bayGrilles(batch, item, near) : undefined) ??
         (id === "0059082" || id === "0085684" ? bayReliefs(batch, item, near) : undefined) ??
         (id === "0131250" || id === "0148759" ? bayTileCorner(batch, item, near) : undefined) ??
         (id === "0016806" || id === "0054429" ? bayGlass(batch, item, near) : undefined) ??
@@ -3202,6 +3203,7 @@ export class CityWorld {
       urbanTrees(
         b,
         data.t.filter(([a, d]) => plazaHeight(a, d) === undefined &&
+          !(a === -542.9 && d === -1560) &&
           !(key === "-3_-7" && ((a === -709.9 && d === -1558) || (a === -699.7 && d === -1558.1))) &&
           !(d <= -613 && d >= -697 && Math.abs(a + 3227.1 + (d + 616) * 0.0373) < (d < -673 ? 10.6 : 4))),
         1,

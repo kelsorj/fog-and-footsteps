@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750103001000',
+    image: 'baystuccogrid',
+    title: 'Bay Street stucco house',
+    note: 'Added gridded windows, arched reliefs, recessed steps and a blue garage. Side billboard pending.',
+    walk: './#walk--548_-1549_0049625',
+    shot: '1185909025349591',
+  },
+  {
+    code: '060750103001000',
     image: 'bayreliefs',
     title: 'Bay Street paired projections',
     note: 'Restored the peach and blue homes, including the arched reliefs, projecting windows and garages. Roof heights estimated.',
