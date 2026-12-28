@@ -1,4 +1,4 @@
-import { bayJunctions, bayPoles, jonesArms } from "./bayHyde"
+import { bayJunctions, bayPoles, polkArms, jonesArms } from "./bayHyde"
 import { thirdKingSignal } from './kingThird'
 import type { SignalHead } from './streets'
 import { StreetActivity } from './streetActivity'
@@ -143,7 +143,7 @@ export class MotorTraffic {
       this.layer,
       new T.CylinderGeometry(0.148, 0.148, 0.02, 12).rotateZ(Math.PI / 2),
       new T.MeshBasicMaterial(),
-      heads.length + 1 + 2 * bayPoles.length + jonesArms.length,
+      heads.length + 1 + 2 * bayPoles.length + jonesArms.length + polkArms.length,
     )
     this.streetActivity = new StreetActivity(scene)
     this.decks = deckCars(world.decks)
@@ -371,11 +371,15 @@ export class MotorTraffic {
       }
     }
     for (const junction of bayJunctions) {
-      if (!this.world.loaded.get(junction.x < -750 ? '-4_-7' : '-3_-7')?.near) continue
+      if (!this.world.loaded.get(junction.tile)?.near) continue
       if (Math.abs(x-junction.x) > 400 || Math.abs(z-junction.z) > 400) continue
       const phase = signalPhase(junction.x, junction.z)
       const bay = lenses[this.flow.signal(phase, true)]
       const crossStreet = lenses[this.flow.signal(phase, false)]
+      if (junction.tile === '-5_-7') for (const {x,z,dx,reach} of polkArms) {
+        const height = this.world.terrain.at(x,z) + 6.15
+        add(this.signals, this.local.makeTranslation(x+dx*0.27,height+bay.offset,z+reach),bay.color)
+      }
       for (const { x, z, dx, dz } of junction.poles) {
         const height = this.world.terrain.at(x, z) + 4
         add(this.signals, this.local.makeTranslation(x + dx*0.47, height + bay.offset, z), bay.color)

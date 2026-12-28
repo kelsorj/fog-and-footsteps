@@ -327,6 +327,7 @@ For each linked node, record the result of the visual corner and crossing review
 | North View Court at Bay | 1,605 | 0 | Concrete paving, signs and planting. |
 | North View Court homes | 1,605 | 0 | Rebuilt two stucco fronts, roofs and garages. |
 | Bay and Polk southeast | 1,605 | 0 | Fitted curbs and rebuilt corner. |
+| Bay and Polk crossings | 1,605 | 0 | Added yellow crossings and traffic signals. |
 
 ## Diller Building on Third
 

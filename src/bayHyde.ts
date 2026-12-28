@@ -19,14 +19,20 @@ const leavenworth = [
 ]
 
 export const bayJunctions = [
-  { x: -880.9, z: -1547.11, poles: [
+  { tile: '-5_-7', x: -1028.07, z: -1546.96, poles: [
+    { x: -1037.1, z: -1556.7, dx: 1, dz: 1 },
+    { x: -1019.2, z: -1556.7, dx: -1, dz: 1 },
+    { x: -1037.1, z: -1537.1, dx: 1, dz: -1 },
+    { x: -1019.2, z: -1537.1, dx: -1, dz: -1 },
+  ] },
+  { tile: '-4_-7', x: -880.9, z: -1547.11, poles: [
     { x: -889.9, z: -1557.1, dx: 1, dz: 1 },
     { x: -873.3, z: -1557.6, dx: -1, dz: 1 },
     { x: -889.9, z: -1537, dx: 1, dz: -1 },
     { x: -873.3, z: -1537.3, dx: -1, dz: -1 },
   ] },
-  { x: -734.63, z: -1549.14, poles: hyde },
-  { x: -587.76, z: -1549.21, poles: leavenworth },
+  { tile: "-3_-7", x: -734.63, z: -1549.14, poles: hyde },
+  { tile: "-3_-7", x: -587.76, z: -1549.21, poles: leavenworth },
 ]
 export const bayPoles = bayJunctions.flatMap(j => j.poles)
 
@@ -51,14 +57,13 @@ export function baySignals(b: Batch) {
     ]
     for (let i=0; i<6; i++) b.rod(0x312e28,wire(i/6),wire((i+1)/6),0.028)
   }
-  baySignalPosts(b, false)
+  baySignalPosts(b, '-3_-7')
 }
 
-export function baySignalPosts(b: Batch, larkin: boolean) {
-  for (const { x, z, dx, dz } of bayPoles) {
-    if ((x < -750) !== larkin) continue
+export function baySignalPosts(b: Batch, tile: string) {
+  for (const { x, z, dx, dz } of bayJunctions.filter(j => j.tile === tile).flatMap(j => j.poles)) {
     const y = b.at(x, z)
-    const tall = dx === dz
+    const tall = tile !== "-5_-7" && dx === dz
     b.post(0x515453, x, y, z, tall ? 7.8 : 5.1, 0.16)
     b.post(0x494946, x, y, z, 0.6, 0.32)
     if (tall) {
@@ -84,11 +89,19 @@ export const jonesArms = [
   { x: -447.1, z: -1540.1, dx: -1, reach: -7.1 },
 ]
 
-export function jonesSignals(b: Batch) {
-  for (const {x,z,dx,reach} of jonesArms) {
+// Shared bases with the far-side heads at Polk.
+export const polkArms = [
+  { ...bayJunctions[0].poles[0], reach: 7.5 },
+  { ...bayJunctions[0].poles[3], reach: -7.5 },
+]
+
+export function bayMasts(b: Batch, arms: typeof jonesArms) {
+  for (const {x,z,dx,reach} of arms) {
     const y = b.at(x,z)
-    b.post(0x565957,x,y-0.15,z,5.3,0.2)
-    b.post(0x424643,x,y-0.15,z,0.77,0.36)
+    if (arms === jonesArms) {
+      b.post(0x565957,x,y-0.15,z,5.3,0.2)
+      b.post(0x424643,x,y-0.15,z,0.77,0.36)
+    }
     const arc = (t: number): [number,number,number] =>
       [x,y+4.9+1.25*t*(2-t),z+reach*t]
     for (let i=0;i<6;i++) b.rod(0x656965,arc(i/6),arc((i+1)/6),0.135)

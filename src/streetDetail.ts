@@ -907,6 +907,14 @@ export function paintCrossings(g: CanvasRenderingContext2D, cell?: Detail) {
     g.globalAlpha = 0.82 + (wear % 13) * 0.011
     const acrossChurch = (x === churchNorth[0] && z === churchNorth[1]) || (x === churchSouth[0] && z === churchSouth[1])
     const across19th = x === acrossNineteenth[0] && z === acrossNineteenth[1]
+    // Bay and Polk, Mapillary 904511770956882. Broad yellow bars on all four arms.
+    if (Math.abs(centerX + 1028.07) < 14 && Math.abs(centerZ + 1546.96) < 14) {
+      g.fillStyle = '#eabb56'
+      const bars = Math.max(2, Math.round(length / 1.85))
+      for (let i=0; i<bars; i++) g.fillRect(0.75+i*(length-2.14)/(bars-1), -1.5, 0.64, 3)
+      g.restore()
+      continue
+    }
     // White bars on the east arm at Bradford. The final bars behind
     // parked cars follow the spacing visible in panorama 343377941399067.
     if (Math.abs(centerX + 859.73) < 0.1 && Math.abs(centerZ - 5345.91) < 0.1) {

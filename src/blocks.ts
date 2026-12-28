@@ -20,6 +20,14 @@ const reviews: Record<string, { name: string; checked: string; open: string; evi
 const changes = [
   {
     code: '060750102022004',
+    image: 'baypolksignals',
+    title: 'Bay and Polk crossings',
+    note: 'Added four yellow crossings and signals with curved mast arms.',
+    walk: './#walk--1026_-1549_0009729',
+    shot: '4165999966864686',
+  },
+  {
+    code: '060750102022004',
     image: 'baypolkhouse',
     title: 'Bay and Polk southeast',
     note: 'Fitted surveyed curbs and rebuilt the corner apartments.',
